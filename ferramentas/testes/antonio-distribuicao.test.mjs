@@ -386,3 +386,69 @@ describe('Santo Antônio, Etapa 2: publicação e dias no calendário (2025–20
     assert.equal(ref('TC-30-sabado-II'), 'Lc 14,1.7-11');
   });
 });
+
+describe('Santo Antônio: encerramento (decisões finais de 29/11/2026)', () => {
+  const E = DIST.encerramento;
+  const PROLOGOS = { sd01: 'Parte I, n.º 1', sd27: 'Parte II, n.º 27', sd36: 'Parte II, n.º 36', sd41: 'Parte II, n.º 41', sd46: 'Parte II, n.º 46', sd51: 'Parte II, n.º 51', sd56: 'Parte III, n.º 56' };
+
+  test('decisões 1.1 a 1.5 registradas, com a conferência do site como pendência do responsável', () => {
+    assert.equal(E.data, '2026-11-29');
+    assert.deepEqual(E.decisoes.map((d) => d.id), ['1.1', '1.2', '1.3', '1.4', '1.5']);
+    for (const d of E.decisoes) assert.ok(d.questao && d.decisao && d.aplicacao, d.id);
+    for (const s of ['2/2/2027', '85 itens', 'Fonte', '29/10/2027', 'Lc 14,1-6']) assert.ok(E.pendente.includes(s), `pendência sem “${s}”`);
+    assert.match(E.ressalva_mantida, /dez traduções próprias/);
+    const enc = REG.etapas.encerramento;
+    assert.equal(enc.data_de_conclusao, '2026-11-29');
+    assert.match(enc.pendente, /conferência manual do site/);
+    assert.ok(REG.historico.some((x) => x.data === '2026-11-29' && /Encerramento de Santo Antônio/.test(x.origem)));
+    // a ressalva da Etapa 1 continua como estava
+    assert.ok(REG.etapas.etapa_1.ressalva && REG.etapas.etapa_1.validacao_final);
+  });
+
+  test('1.1: a nota histórica da Anunciação continua no sm03 e no sm07', () => {
+    for (const cod of ['sm03', 'sm07']) {
+      const c = porCod.get(cod).correspondencias.find((x) => x.tipo === 'liturgica' && x.celebracao === 'anunciacao');
+      for (const s of ['25 de março', 'Anunciação da Bem-aventurada Virgem Maria', '1969', 'Anunciação do Senhor', 'Lc 1,26-38']) assert.ok(c.observacao_historica.includes(s), `${cod}: nota sem “${s}”`);
+      assert.equal(c.observacao_historica, DEC.get(cod).liturgicas.find((x) => x.celebracao === 'anunciacao').observacao_historica);
+    }
+  });
+
+  test('1.2: os sete “Prólogo” mostram parte e número; o título histórico não muda', () => {
+    assert.deepEqual(Object.fromEntries(ANT.filter((h) => h.complemento_do_titulo).map((h) => [h.codigo, h.complemento_do_titulo])), PROLOGOS);
+    for (const [cod, comp] of Object.entries(PROLOGOS)) {
+      const h = porCod.get(cod), it = CAT.itens.find((x) => x.codigo === cod);
+      assert.equal(h.titulo, 'Prólogo');
+      assert.equal(h.titulo, it.titulo);
+      const m = it.lirio.rotulo.match(/Parte (I{1,3}) · Sermão n\.º (\d+)$/);
+      assert.equal(comp, `Parte ${m[1]}, n.º ${m[2]}`, `${cod}: complemento diferente do catálogo`);
+    }
+    // nenhum outro título se repete na obra
+    const cont = {};
+    for (const h of ANT) cont[h.titulo] = (cont[h.titulo] || 0) + 1;
+    assert.deepEqual(Object.keys(cont).filter((t) => cont[t] > 1), ['Prólogo']);
+  });
+
+  test('1.3: o sd66 aparece no catálogo como “1º de janeiro, pela leitura do Evangelho (Lc 2,21)”, sem virar litúrgico', () => {
+    const h = porCod.get('sd66');
+    assert.equal(h.rotulo_no_catalogo, '1º de janeiro, pela leitura do Evangelho (Lc 2,21)');
+    assert.deepEqual(ANT.filter((x) => x.rotulo_no_catalogo).map((x) => x.codigo), ['sd66']);
+    assert.equal(h.titulo, 'Circuncisão do Senhor');
+    assert.deepEqual(h.correspondencias.map((c) => [c.tipo, c.leituras]), [['biblica', 'santamaria']]);
+    assert.match(h.correspondencias[0].descricao, /Circuncisão do Senhor/);
+    assert.match(h.correspondencias[0].descricao, /não foi pregado para a atual solenidade de Santa Maria, Mãe de Deus/);
+    assert.ok(DEC.get('sd66').nao_usadas.some((x) => /Santa Maria, Mãe de Deus/.test(x.alvo) && /D4b/.test(x.motivo)));
+    // continua aparecendo em 1º de janeiro
+    HM.definirPrevia(false);
+    for (const iso of ['2026-01-01', '2027-01-01', '2045-01-01']) {
+      const l = HM.homiliasDoDia(LD.resolver(cal.dia(iso), null)).filter((x) => x.homilia.id === 'antonio-sd66');
+      assert.equal(l.length, 1, iso);
+      assert.deepEqual(l[0].motivos.map((m) => m.tipo), ['biblica'], `${iso}: o sd66 só pode estar pela leitura`);
+    }
+  });
+
+  test('o site usa os dois campos novos (catálogo, página do sermão e cartão do dia)', () => {
+    const app = fs.readFileSync(path.join(RAIZ, 'js', 'app.js'), 'utf8');
+    assert.equal((app.match(/complementoTitulo\(h\)/g) || []).length, 3, 'complemento no catálogo, na página do sermão e no cartão');
+    assert.equal((app.match(/h\.rotulo_no_catalogo/g) || []).length, 4, 'rótulo do sd66 no catálogo e na página do sermão');
+  });
+});

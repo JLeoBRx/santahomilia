@@ -29,6 +29,18 @@ leituras, 30ª semana do Tempo Comum, ano I) foi aplicada no mesmo dia, como
 alteração independente, depois de o responsável conferir a ordem numa fonte
 litúrgica; o registro está em `dados/leituras/indice.json` (`corrigidas`).
 
+**Encerramento: 29/11/2026.** O responsável deu cinco decisões finais
+(registradas em `distribuicao.json`, campo `encerramento`, e em
+`DISTRIBUICAO.md`): a nota histórica da Anunciação (sm03, sm07) fica; os
+sete “Prólogo” mostram parte e número na coleção ao lado do título
+(`complemento_do_titulo`; o título não muda); o sd66 aparece no catálogo
+como “1º de janeiro, pela leitura do Evangelho (Lc 2,21)”
+(`rotulo_no_catalogo`); a D8 foi corrigida também no índice do
+LiturgiadasHoras, com registro lá, sem retomar o projeto; e o salmo de
+sábado da 30ª semana do Tempo Comum, ano I, foi completado no índice das
+leituras (`corrigidas`). Fica pendente só a conferência manual do site pelo
+responsável. A ressalva da Etapa 1 continua.
+
 ## Fontes e crédito
 
 - **Tradução de base:** Lírio Católico (liriocatolico.com.br), seção “Sermões

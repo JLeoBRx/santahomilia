@@ -91,7 +91,7 @@ describe('Leituras de cada dia (2025–2031)', () => {
     const conj = (k) => IND.conjuntos[k][0];
     // conferido pelo responsável na Liturgia Diária de 29 e 30/10/2027 e no índice do Lecionário (Ano I)
     assert.deepEqual(conj('TC-30-sexta-I'), [['Primeira leitura', 'Rm 9,1-5'], ['Salmo responsorial', 'Sl 147(147B),12-13.14-15.19-20'], ['Evangelho', 'Lc 14,1-6']]);
-    assert.deepEqual(conj('TC-30-sabado-I'), [['Primeira leitura', 'Rm 11,1-2a.11-12.25-29'], ['Salmo responsorial', 'Sl 93'], ['Evangelho', 'Lc 14,1.7-11']]);
+    assert.deepEqual(conj('TC-30-sabado-I'), [['Primeira leitura', 'Rm 11,1-2a.11-12.25-29'], ['Salmo responsorial', 'Sl 93(94),12-13a.14-15.17-18'], ['Evangelho', 'Lc 14,1.7-11']]);
     // o ano II não foi alterado
     assert.deepEqual(conj('TC-30-sexta-II'), [['Primeira leitura', 'Fl 1,1-11'], ['Salmo responsorial', 'Sl 110'], ['Evangelho', 'Lc 14,1-6']]);
     assert.deepEqual(conj('TC-30-sabado-II'), [['Primeira leitura', 'Fl 1,18b-26'], ['Salmo responsorial', 'Sl 41(42),2.3.5bcd'], ['Evangelho', 'Lc 14,1.7-11']]);
@@ -103,6 +103,17 @@ describe('Leituras de cada dia (2025–2031)', () => {
     assert.deepEqual(ev('2026-10-31'), ['Lc 14,1.7-11']);
     // a correção está registrada no índice
     assert.match(IND.corrigidas['TC-30-sexta-I e TC-30-sabado-I (conjuntos inteiros)'], /O ano II .* não foi alterado/);
+  });
+
+  test('salmos de 29 e 30/10/2027 (decisão 1.5 do encerramento, 29/11/2026): referências confirmadas e fontes registradas', () => {
+    const salmo = (k) => IND.conjuntos[k][0].find(([s]) => s === 'Salmo responsorial')[1];
+    assert.equal(salmo('TC-30-sexta-I'), 'Sl 147(147B),12-13.14-15.19-20');
+    assert.equal(salmo('TC-30-sabado-I'), 'Sl 93(94),12-13a.14-15.17-18');
+    const r = IND.corrigidas['TC-30-sabado-I / Salmo responsorial'];
+    for (const s of ['refrão: v. 14a', 'refrão: v. 12a', 'decisão do responsável', 'Rm915Lc1416.txt', 'Rm1112a11122529Lc141711.txt', 'Limitação', 'Nenhum outro salmo foi alterado']) assert.ok(r.includes(s), `registro sem “${s}”`);
+    // o ano II não mudou
+    assert.equal(salmo('TC-30-sexta-II'), 'Sl 110');
+    assert.equal(salmo('TC-30-sabado-II'), 'Sl 41(42),2.3.5bcd');
   });
 
   test('o link geral da CNBB é o indicado pelo responsável', () => {

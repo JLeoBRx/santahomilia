@@ -492,6 +492,7 @@ h4.subsecao .ref { color: var(--texto-3); font-weight: 500; margin-left: .4em; }
 .catalogo-lista li { padding: 10px 0; border-top: 1px solid var(--linha); }
 .catalogo-lista a { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; color: var(--texto); text-decoration: none; }
 .catalogo-lista a strong { font-weight: 600; }
+.complemento-titulo { font-weight: 500; }
 .catalogo-lista a span { color: var(--texto-2); font-size: .88rem; }
 .catalogo-lista a:hover strong { text-decoration: underline; }
 .catalogo-lista p { margin: 3px 0 0; color: var(--texto-3); font-size: .8rem; line-height: 1.45; }

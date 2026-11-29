@@ -7,7 +7,8 @@
   "liturgicas: o sermão foi pregado para esta celebração, e a mesma celebração existe no calendário do site ('celebracao' = id do santoral); fundamento (título da edição crítica), descricao (mostrada no site) e observacao_historica (quando a celebração mudou de título, de acento ou de data: D4).",
   "biblicas: o dia proclama a leitura que o sermão comenta ('leituras' = chave de dados/leituras/indice.json). Referência do dia, versículos em comum, percentuais e critério são calculados pelo script e registrados em DISTRIBUICAO.md. Toda correspondência bíblica é mostrada como tal: nunca como se o sermão tivesse sido pregado para aquele dia.",
   "nao_usadas: correspondências examinadas e recusadas (ocasião antiga, paralela, parcial, fora do calendário), com o motivo. Nada aqui aparece no site.",
-  "situacao: 'calendario' ou 'catalogo' (com motivo_catalogo). estado_da_publicacao: 'previa' enquanto o responsável não aprova a publicação (as entradas do índice ficam com estado 'previa' e o site só as mostra com ?previa); 'publicada' depois da aprovação expressa, registrada em publicacao."
+  "situacao: 'calendario' ou 'catalogo' (com motivo_catalogo). estado_da_publicacao: 'previa' enquanto o responsável não aprova a publicação (as entradas do índice ficam com estado 'previa' e o site só as mostra com ?previa); 'publicada' depois da aprovação expressa, registrada em publicacao.",
+  "complemento_do_titulo: identificação mostrada ao lado do título histórico quando o mesmo título se repete na obra (os sete “Prólogo”: parte e número na coleção, tirados do rótulo do catálogo); o título não muda. rotulo_no_catalogo: texto que substitui, no catálogo geral e na página do sermão aberta pelo catálogo, a lista calculada dos dias (sd66). Ambos: decisões do encerramento, 29/11/2026."
  ],
  "etapa": "Etapa 2 — distribuição no calendário",
  "data": "2026-11-28",
@@ -19,6 +20,44 @@
   "fora_da_publicacao": "D8 (correção do índice das leituras, sexta e sábado da 30ª semana do Tempo Comum, ano I) continua interrompida até a conferência numa fonte litúrgica; o índice das leituras não foi alterado.",
   "estado_anterior": "previa (de 28/11/2026 até a aprovação)",
   "depois_da_publicacao": "D8 aplicada em 28/11/2026, como alteração independente, depois de o responsável conferir a ordem numa fonte litúrgica (ver decisoes, D8, e lecionario)."
+ },
+ "encerramento": {
+  "data": "2026-11-29",
+  "origem": "Decisões finais do responsável, dadas como definitivas, no encerramento de Santo Antônio.",
+  "decisoes": [
+   {
+    "id": "1.1",
+    "questao": "Nota histórica da Anunciação (sm03 e sm07).",
+    "decisao": "Manter.",
+    "aplicacao": "A nota continua como estava (observacao_historica das correspondências litúrgicas do sm03 e do sm07 com a Anunciação), com a distinção entre a festa de 25 de março no tempo de Santo Antônio (Anunciação da Bem-aventurada Virgem Maria) e a solenidade atual (Anunciação do Senhor, desde 1969). Nenhuma mudança."
+   },
+   {
+    "id": "1.2",
+    "questao": "Sete itens com o título “Prólogo” (sd01, sd27, sd36, sd41, sd46, sd51, sd56).",
+    "decisao": "Mostrar parte e número.",
+    "aplicacao": "Campo complemento_do_titulo (parte e número na coleção, tirados do rótulo do catálogo: “Parte I, n.º 1”, “Parte II, n.º 27”, “Parte II, n.º 36”, “Parte II, n.º 41”, “Parte II, n.º 46”, “Parte II, n.º 51”, “Parte III, n.º 56”), mostrado ao lado do título no catálogo geral, na página do sermão e no cartão do dia. O título histórico não muda; o gerador confere o complemento com o catálogo e recusa título repetido sem ele. Nenhum texto mudou."
+   },
+   {
+    "id": "1.3",
+    "questao": "Rótulo do sd66 (Circuncisão do Senhor) no catálogo.",
+    "decisao": "Substituir “No calendário: Santa Maria, Mãe de Deus” por “1º de janeiro, pela leitura do Evangelho (Lc 2,21)”.",
+    "aplicacao": "Campo rotulo_no_catalogo no sd66, mostrado no catálogo geral e na lista de dias da página do sermão aberta pelo catálogo. A correspondência continua só bíblica (D4b): a explicação sobre a Circuncisão segue no cartão do dia 1º de janeiro e na página do sermão, e a correspondência litúrgica com Santa Maria, Mãe de Deus, continua recusada."
+   },
+   {
+    "id": "1.4",
+    "questao": "Correção D8 no projeto LiturgiadasHoras.",
+    "decisao": "Corrigir, com registro.",
+    "aplicacao": "A inversão estava presente no índice do LiturgiadasHoras e foi corrigida só no Ano I (TC-30-sexta-I e TC-30-sabado-I), com registro no histórico editorial daquele projeto, a causa fixada no gerador e um teste; o Ano II não mudou. O projeto continua parado e não foi publicado: a correção está só no ramo de trabalho claude/elegant-curie-391c31 (commit a225b1a)."
+   },
+   {
+    "id": "1.5",
+    "questao": "Referências dos salmos de 29 e 30/10/2027.",
+    "decisao": "Confirmadas: sexta, Sl 147(147B),12-13.14-15.19-20 (refrão 12a); sábado, Sl 93(94),12-13a.14-15.17-18 (refrão 14a).",
+    "aplicacao": "dados/leituras/indice.json: o salmo de TC-30-sabado-I, que estava só como “Sl 93”, foi completado; o da sexta já estava certo e não mudou. Fontes e refrões registrados em corrigidas (“TC-30-sabado-I / Salmo responsorial”). Nenhum outro salmo foi alterado."
+   }
+  ],
+  "pendente": "Conferência manual do site pelo responsável (o endereço não foi informado nesta etapa): em 2/2/2027, os três sermões de Santo Antônio (as duas Purificações, sm04 e sm06, e o Domingo I depois do Natal, sd65); no catálogo de homilias, os 85 itens, sem “Em preparação”; a página de um sermão, com a seção “Fonte” no fim; em 29/10/2027, o Evangelho Lc 14,1-6.",
+  "ressalva_mantida": "A revisão humana independente das dez traduções próprias continua como ressalva editorial aceita na Etapa 1 (etapas.etapa_1 do registro); não impede o encerramento."
  },
  "criterios": {
   "liturgica": "O sermão foi pregado para uma celebração, segundo o título da edição crítica (Centro Studi Antoniani, 1979), e a mesma celebração existe hoje no calendário do site: a mesma festa ou solenidade. Celebrações antigas não são convertidas em atuais: os domingos que não existem mais (Septuagésima, depois de Pentecostes, depois da Epifania, depois da Páscoa) e os domingos numerados do Advento e da Quaresma entram só pela leitura (D1, D6). Quando a celebração mudou de título, de acento ou de data, a observação histórica é registrada e mostrada (D4).",
@@ -139,6 +178,7 @@
    "codigo": "sd01",
    "titulo_historico": "Prólogo",
    "titulo_latino": "Prologus",
+   "complemento_do_titulo": "Parte I, n.º 1",
    "colecao": "Sermões dominicais",
    "tipo": "prologo",
    "leitura_do_dia": null,
@@ -984,6 +1024,7 @@
    "codigo": "sd27",
    "titulo_historico": "Prólogo",
    "titulo_latino": "Prologus",
+   "complemento_do_titulo": "Parte II, n.º 27",
    "colecao": "Sermões dominicais",
    "tipo": "prologo",
    "leitura_do_dia": null,
@@ -1289,6 +1330,7 @@
    "codigo": "sd36",
    "titulo_historico": "Prólogo",
    "titulo_latino": "Prologus",
+   "complemento_do_titulo": "Parte II, n.º 36",
    "colecao": "Sermões dominicais",
    "tipo": "prologo",
    "leitura_do_dia": null,
@@ -1440,6 +1482,7 @@
    "codigo": "sd41",
    "titulo_historico": "Prólogo",
    "titulo_latino": "Prologus",
+   "complemento_do_titulo": "Parte II, n.º 41",
    "colecao": "Sermões dominicais",
    "tipo": "prologo",
    "leitura_do_dia": null,
@@ -1602,6 +1645,7 @@
    "codigo": "sd46",
    "titulo_historico": "Prólogo",
    "titulo_latino": "Prologus",
+   "complemento_do_titulo": "Parte II, n.º 46",
    "colecao": "Sermões dominicais",
    "tipo": "prologo",
    "leitura_do_dia": null,
@@ -1746,6 +1790,7 @@
    "codigo": "sd51",
    "titulo_historico": "Prólogo",
    "titulo_latino": "Prologus",
+   "complemento_do_titulo": "Parte II, n.º 51",
    "colecao": "Sermões dominicais",
    "tipo": "prologo",
    "leitura_do_dia": null,
@@ -1881,6 +1926,7 @@
    "codigo": "sd56",
    "titulo_historico": "Prólogo",
    "titulo_latino": "Prologus",
+   "complemento_do_titulo": "Parte III, n.º 56",
    "colecao": "Sermões dominicais",
    "tipo": "prologo",
    "leitura_do_dia": null,
@@ -2197,6 +2243,7 @@
     }
    ],
    "situacao": "calendario",
+   "rotulo_no_catalogo": "1º de janeiro, pela leitura do Evangelho (Lc 2,21)",
    "justificativa": "A festa da Circuncisão não existe mais com esse título; aparece em 1º de janeiro pela leitura do Evangelho (decisão D4b)."
   },
   {

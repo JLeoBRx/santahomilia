@@ -26,7 +26,8 @@
   "TC-9-domingo-A (domingo inteiro)": "Dt 11,18.26-28.32; Sl 30(31),2-3a.3bc-4.17.25; Rm 3,21-25a.28; Mt 7,21-27 (o índice anterior não tinha este domingo)"
  },
  "corrigidas": {
-  "TC-30-sexta-I e TC-30-sabado-I (conjuntos inteiros)": "Trocados entre si em 28/11/2026 (decisão D8 da Etapa 2 de Santo Antônio, como correção independente). O índice anterior trazia na sexta Rm 11,1-2a.11-12.25-29; Sl 93; Lc 14,1.7-11 e no sábado Rm 9,1-5; Sl 147(147B),12-13.14-15.19-20; Lc 14,1-6; a ordem correta é sexta Rm 9,1-5; Sl 147(147B),12-13.14-15.19-20; Lc 14,1-6 e sábado Rm 11,1-2a.11-12.25-29; Sl 93; Lc 14,1.7-11. Causa: o gerador do índice anterior escolhia o arquivo de cada dia pelo primeiro versículo do Evangelho, e a sexta e o sábado começam ambos em Lc 14,1. Ordem conferida pelo responsável na Liturgia Diária de 29 e 30/10/2027 (Lírio Católico, que a publica com autorização da CNBB) e no índice do Lecionário dos dias de semana, Ano I; coincide com a sequência das leituras contínuas (Rm 8,31b-39, Rm 9,1-5, Rm 11,1-2a.11-12.25-29, Rm 11,29-36; Lc 13,31-35, Lc 14,1-6, Lc 14,1.7-11, Lc 14,12-14). Cada salmo continua com a sua primeira leitura. O ano II (TC-30-sexta-II e TC-30-sabado-II) não foi alterado."
+  "TC-30-sexta-I e TC-30-sabado-I (conjuntos inteiros)": "Trocados entre si em 28/11/2026 (decisão D8 da Etapa 2 de Santo Antônio, como correção independente). O índice anterior trazia na sexta Rm 11,1-2a.11-12.25-29; Sl 93; Lc 14,1.7-11 e no sábado Rm 9,1-5; Sl 147(147B),12-13.14-15.19-20; Lc 14,1-6; a ordem correta é sexta Rm 9,1-5; Sl 147(147B),12-13.14-15.19-20; Lc 14,1-6 e sábado Rm 11,1-2a.11-12.25-29; Sl 93; Lc 14,1.7-11. Causa: o gerador do índice anterior escolhia o arquivo de cada dia pelo primeiro versículo do Evangelho, e a sexta e o sábado começam ambos em Lc 14,1. Ordem conferida pelo responsável na Liturgia Diária de 29 e 30/10/2027 (Lírio Católico, que a publica com autorização da CNBB) e no índice do Lecionário dos dias de semana, Ano I; coincide com a sequência das leituras contínuas (Rm 8,31b-39, Rm 9,1-5, Rm 11,1-2a.11-12.25-29, Rm 11,29-36; Lc 13,31-35, Lc 14,1-6, Lc 14,1.7-11, Lc 14,12-14). Cada salmo continua com a sua primeira leitura. O ano II (TC-30-sexta-II e TC-30-sabado-II) não foi alterado.",
+  "TC-30-sabado-I / Salmo responsorial": "Sl 93(94),12-13a.14-15.17-18 (refrão: v. 14a), em 29/11/2026; o índice anterior trazia só “Sl 93”, sem versículos. Na mesma conferência, o salmo da sexta (TC-30-sexta-I) foi confirmado como estava: Sl 147(147B),12-13.14-15.19-20 (refrão: v. 12a). Fontes: (1) decisão do responsável, que deu as duas referências como confirmadas (29/11/2026); (2) o lecionário do acervo do projeto anterior (LiturgiadasHoras, uso interno de consulta), arquivos dados/liturgia-diaria/leituras/Rm915Lc1416.txt (cabeçalho “Salmo responsorial | Sl 147(147B),12-13.14-15.19-20 (R. 12a)”) e dados/liturgia-diaria/leituras/Rm1112a11122529Lc141711.txt (cabeçalho “Salmo responsorial | Sl 93 (94),12-13a. 14-15. 17-18 (R. 14a)”), conferidos em 29/11/2026. Limitação: a página da Liturgia Diária usada pelo responsável para conferir as leituras de 29 e 30/10/2027 (Lírio Católico) não pôde ser aberta neste ambiente, por isso não foi conferida aqui. Este índice só guarda a referência de cada leitura; o refrão fica registrado aqui. Nenhum outro salmo foi alterado."
  },
  "conjuntos": {
   "ADV-1-domingo-A": [
@@ -8637,7 +8638,7 @@
     ],
     [
      "Salmo responsorial",
-     "Sl 93"
+     "Sl 93(94),12-13a.14-15.17-18"
     ],
     [
      "Evangelho",

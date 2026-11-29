@@ -145,6 +145,8 @@ function blocoLeituras(res, chaveAtual) {
 const faixaPrevia = () => (HM.emPrevia() && HM.temPrevia()
   ? `<div class="faixa-previa" role="note">${ICONE_INFO}<span><strong>Prévia.</strong> Os textos marcados como prévia ainda não estão publicados; esta visualização serve só para conferência.</span></div>`
   : '');
+/** Título histórico + identificação quando o título se repete na obra (ex.: “Prólogo — Parte II, n.º 27”); o título não muda. */
+const complementoTitulo = (h) => (h.complemento_do_titulo ? ` <span class="complemento-titulo">— ${esc(h.complemento_do_titulo)}</span>` : '');
 const seloPrevia = (h) => (h.estado === 'previa' ? '<span class="selo-previa">prévia · não publicado</span>' : '');
 function itemMotivo(m, h) {
   const d = HM.descreverMotivo(m, h);
@@ -156,7 +158,7 @@ function cartaoHomilia(h, motivos, href) {
   const sermao = HM.ehSermaoAntonio(h);
   return `<div class="homilia-cartao">
     <p class="homilia-autor">${esc(a.nome || '')}${a.titulo ? `<span>${esc(a.titulo)}</span>` : ''}${seloPrevia(h)}</p>
-    <p class="homilia-titulo">${esc(h.titulo)} · <em>${esc(ob.titulo || '')}</em></p>
+    <p class="homilia-titulo">${esc(h.titulo)}${complementoTitulo(h)} · <em>${esc(ob.titulo || '')}</em></p>
     <ul class="homilia-motivos">${motivos.map((m) => itemMotivo(m, h)).join('')}</ul>
     <a class="botao" href="${href}">${svg('livro')} ${sermao ? 'Ler o sermão' : 'Ler a homilia'}</a>
   </div>`;
@@ -306,7 +308,8 @@ function telaSermao(iso, h, t, doDia, voltar) {
   const trecho = h.pericope
     ? `${esc(h.pericope)}${h.reducao ? `<br><small>Leitura do dia no missal da época: ${esc(h.leitura_do_dia)}. ${esc(h.reducao)}</small>` : ''}${h.leitura_comentada && h.leitura_comentada !== 'Evangelho' ? `<br><small>O sermão comenta a ${h.leitura_comentada === 'Segunda leitura' ? 'epístola (2ª leitura)' : '1ª leitura'}.</small>` : ''}`
     : (h.sem_trecho ? `Nenhum.<br><small>${esc(h.sem_trecho)}</small>` : '—');
-  const ondeHTML = onde.length ? `<ul>${onde.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : `Sem data litúrgica: fica só no catálogo geral. ${esc(h.motivo_catalogo || '')}`;
+  const ondeHTML = h.rotulo_no_catalogo ? `<ul><li>${esc(h.rotulo_no_catalogo)}</li></ul>`
+    : onde.length ? `<ul>${onde.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : `Sem data litúrgica: fica só no catálogo geral. ${esc(h.motivo_catalogo || '')}`;
   const temVoz = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
   app.innerHTML = `<div class="pagina leitura">
     ${faixaPrevia()}
@@ -314,7 +317,7 @@ function telaSermao(iso, h, t, doDia, voltar) {
     <header class="cab-oficio cab-homilia">
       <span class="rotulo-tempo" style="display:flex"><span class="ponto-cor"></span>Sermões dos santos${seloPrevia(h)}</span>
       <h1>${esc(a.nome || '')}</h1>
-      <div class="sub">${esc(a.titulo || '')}${a.datas ? ` · ${esc(a.datas)}` : ''}<br><strong>${esc(h.titulo)}</strong> — ${esc(ob.titulo || '')}${h.titulo_latino ? `<br><em>${esc(h.titulo_latino)}</em>` : ''}</div>
+      <div class="sub">${esc(a.titulo || '')}${a.datas ? ` · ${esc(a.datas)}` : ''}<br><strong>${esc(h.titulo)}</strong>${complementoTitulo(h)} — ${esc(ob.titulo || '')}${h.titulo_latino ? `<br><em>${esc(h.titulo_latino)}</em>` : ''}</div>
     </header>
     <dl class="homilia-meta">
       <div><dt>Ocasião em que foi pregado</dt><dd>${esc(h.ocasiao || 'Sem ocasião litúrgica: texto de abertura ou fecho da coleção.')}</dd></div>
@@ -371,8 +374,8 @@ function telaCatalogoHomilias() {
         <p class="catalogo-obra-titulo">${esc(ob.titulo || '')}${ob.titulo_latino ? ` · <em>${esc(ob.titulo_latino)}</em>` : ''}</p>
         <ul class="catalogo-lista">${hs.map((h) => {
           const onde = HM.ondeAparece(h);
-          return `<li><a href="#/homilias/${encodeURIComponent(h.id)}"><strong>${esc(h.titulo)}</strong><span>${esc(h.pericope || '')}</span></a>
-            <p>${onde.length ? `No calendário: ${esc(onde.join('; '))}.` : 'Sem data litúrgica (só no catálogo).'}</p></li>`;
+          return `<li><a href="#/homilias/${encodeURIComponent(h.id)}"><strong>${esc(h.titulo)}${complementoTitulo(h)}</strong><span>${esc(h.pericope || '')}</span></a>
+            <p>${h.rotulo_no_catalogo ? `${esc(h.rotulo_no_catalogo)}.` : onde.length ? `No calendário: ${esc(onde.join('; '))}.` : 'Sem data litúrgica (só no catálogo).'}</p></li>`;
         }).join('')}</ul>
       </section>`;
     }).join('')}

@@ -415,9 +415,17 @@ export async function gerarDistribuicaoAntonio(indiceBase) {
     calculo.set(cod, calc);
     if (s.situacao === 'catalogo' ? corr.length || !s.motivo_catalogo : !corr.length) erros.push(`${cod}: situação '${s.situacao}' incoerente com as correspondências`);
     const { avisos, notas } = avisosENotas(REG, cod);
+    // decisão 1.2 do encerramento: título repetido na obra -> parte e número na coleção, conferidos com o rótulo do catálogo
+    const repetido = CAT.itens.filter((x) => x.titulo === it.titulo).length > 1;
+    const parteNum = (it.lirio?.rotulo || '').match(/Parte (I{1,3}) · Sermão n\.º (\d+)$/);
+    if (repetido && !s.complemento_do_titulo) erros.push(`${cod}: título repetido na obra (“${it.titulo}”) sem complemento_do_titulo`);
+    if (s.complemento_do_titulo && !(repetido && parteNum && s.complemento_do_titulo === `Parte ${parteNum[1]}, n.º ${parteNum[2]}`)) erros.push(`${cod}: complemento_do_titulo “${s.complemento_do_titulo}” não confere com o catálogo`);
+    // decisão 1.3: rótulo que substitui a lista dos dias no catálogo (só para sermão que está no calendário)
+    if (s.rotulo_no_catalogo && s.situacao !== 'calendario') erros.push(`${cod}: rotulo_no_catalogo num item sem data litúrgica`);
     return {
       id: idAntonio(cod), obra: OBRA_ANTONIO, numero: it.ordem, codigo: cod,
       titulo: s.titulo_historico, titulo_latino: s.titulo_latino, colecao: it.colecao,
+      ...(s.complemento_do_titulo ? { complemento_do_titulo: s.complemento_do_titulo } : {}),
       ...(it.lirio?.rotulo ? { rotulo: it.lirio.rotulo } : {}),
       pericope: s.trecho_comentado || null, leitura_do_dia: s.leitura_do_dia || null, leitura_comentada: s.tipo === 'sermao' ? secao : null,
       ...(s.reducao ? { reducao: s.reducao } : {}), ...(s.sem_trecho ? { sem_trecho: s.sem_trecho } : {}),
@@ -425,6 +433,7 @@ export async function gerarDistribuicaoAntonio(indiceBase) {
       arquivo: `homilias/antonio/revisada/${cod}`,
       estado: s.estado || estado, situacao: s.situacao,
       ...(s.situacao === 'catalogo' ? { motivo_catalogo: s.motivo_catalogo } : {}),
+      ...(s.rotulo_no_catalogo ? { rotulo_no_catalogo: s.rotulo_no_catalogo } : {}),
       avisos, notas,
       correspondencias: corr,
     };
@@ -485,6 +494,12 @@ function relatorioAntonio(DIST, CAT, indice, calculo, datas, SAN) {
   L.push('## Decisões do responsável (D1–D8)', '');
   for (const d of DIST.decisoes) L.push(`- **${d.id}** (${d.data.split('-').reverse().join('/')}) — ${d.questao} ${d.decisao} *Aplicação:* ${d.aplicacao}`);
   L.push('');
+  if (DIST.encerramento) {
+    const E = DIST.encerramento;
+    L.push(`## Encerramento (${E.data.split('-').reverse().join('/')})`, '', E.origem, '');
+    for (const d of E.decisoes) L.push(`- **${d.id}** — ${d.questao} **${d.decisao}** *Aplicação:* ${d.aplicacao}`);
+    L.push('', `**Pendente:** ${E.pendente}`, '', `**Ressalva mantida:** ${E.ressalva_mantida}`, '');
+  }
   L.push('## Resumo', '', '| | Quantidade |', '|---|---|');
   L.push(`| Itens no calendário (página do dia) | ${noCal.length} |`, `| Itens só no catálogo geral | ${cat.length} (${cat.map((h) => h.codigo).join(', ')}) |`);
   L.push(`| Correspondências litúrgicas registradas | ${lits.length} (em ${new Set(lits.map((x) => x.h.codigo)).size} sermões) |`);
