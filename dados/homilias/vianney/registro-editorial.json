@@ -1,0 +1,136 @@
+{
+ "_leia": [
+  "Registro editorial dos sermões de São João Maria Vianney (Cura d’Ars). Editado à mão; nada daqui está publicado no site.",
+  "Etapa 0 (levantamento das fontes): só leitura e comparação. Nenhum texto foi copiado para o site."
+ ],
+ "obra": {
+  "autor": "São João Maria Vianney (1786–1859)",
+  "titulo": "Sermons (sermões dominicais e festivos)",
+  "observacao": "Os manuscritos são 85 cadernos, compostos entre 1818 e 1827, segundo o prefácio da edição de 1925."
+ },
+ "politica_de_fontes": {
+  "data": "2026-11-29",
+  "decisao": "Decisão do responsável: o projeto foca no que está em domínio público. Quando um texto não estiver numa fonte de domínio público, mas estiver no Livres-Mystiques (livres-mystiques.com), será traduzido do texto de lá, citando o site como fonte daquele trecho ou sermão. Nesses casos, de preferência, procura-se o livro de onde o Livres-Mystiques tirou o texto, para citar a fonte correta (por exemplo, pesquisando o próprio texto).",
+  "complemento": "Complemento (29/11/2026): transcrições de terceiros usadas só para consulta ficam em repositório privado e não são citadas publicamente, a menos que ofereçam material novo."
+ },
+ "edicoes": [
+  {
+   "id": "1883",
+   "descricao": "Primeira edição: Sermons du vénérable serviteur de Dieu Jean-Baptiste-Marie Vianney, curé d’Ars, 4 tomos. Paris, Victor Lecoffre; Lyon, Librairie chrétienne, 1883 (aprovação de Lyon, 20/08/1882). Domínio público.",
+   "sermoes": 77
+  },
+  {
+   "id": "1893",
+   "descricao": "Sermons du saint serviteur de Dieu, Jean-Baptiste-Marie Vianney, curé d’Ars, publiés par les soins de M. le chanoine Étienne Delaroche (archiprêtre d’Ainay à Lyon) et du R. P. Dom Marie-Augustin Delaroche (chanoine régulier de l’Immaculée Conception). Nouvelle édition augmentée de plusieurs sermons inédits, 4 tomos. Paris (13, rue de l’Abbaye) e Lyon (3, avenue de l’Archevêché), Delhomme et Briguet, 1893. Imprimatur: Lyon, 8/09/1893; aprovação do arcebispo de Lyon: 26/09/1893; prefácio: Saint-Antoine (Isère), 4/08/1893. Domínio público.",
+   "sermoes": 85,
+   "ineditos": [
+    "tomo 1: Sur la Pénitence",
+    "tomo 1: Sur l’aumône",
+    "tomo 4: Sermon sur l’examen de conscience",
+    "tomo 4: Sermon sur les qualités de la confession",
+    "tomo 4: Sermon sur le péché mortel",
+    "tomo 4: Sermon sur la communion indigne",
+    "tomo 4: Sermon sur les devoirs des parents",
+    "tomo 4: Sermon sur les indulgences"
+   ],
+   "marcacao_dos_ineditos": "No tomo 1, nota “Ce sermon est inédit” nos dois sermões; no tomo 4, seção “Sermons inédits” com a nota dos editores: “Nous avons déjà donné au tome premier deux sermons inédits : Sur la pénitence et sur l’aumône. Nous réunissons ici à la fin de l’ouvrage les autres sermons qui n’ont pas de jour assignés.”"
+  },
+  {
+   "id": "reedicoes",
+   "descricao": "Reedições com o mesmo subtítulo registradas em catálogos: 1901 (J. Briguet) e 1908 (G. Beauchesne); e uma “nouvelle édition” com prefácio datado de Roma, 22/04/1925, “à la veille de la canonisation”, que declara não diferir das anteriores quanto ao texto.",
+   "a_confirmar": true
+  }
+ ],
+ "fontes": [
+  {
+   "id": "scan-1883",
+   "descricao": "Digitalização da edição de 1883 (4 tomos), com texto reconhecido por OCR (ABBYY). Bibliothèque Saint Libère (liberius.net); cópia também no Internet Archive. Nota no arquivo: “© Bibliothèque Saint Libère 2011. Toute reproduction à but non lucratif est autorisée.”",
+   "arquivos": [
+    {
+     "arquivo": "Homilia dos Santos/Homilia de Santos/São João Maria Vianney (1786–1859)/Sermons_du_venerable_serviteur_de_Dieu_Jean-Baptiste-Marie_Vianney_cure_d_Ars_(tome_1)_000000934.pdf",
+     "sha256": "5969f7dfae0e160e37ca6485024a5c1eaa82c938edd377c3fc00c935307d83fd"
+    },
+    {
+     "arquivo": "Homilia dos Santos/Homilia de Santos/São João Maria Vianney (1786–1859)/Sermons_du_venerable_serviteur_de_Dieu_Jean-Baptiste-Marie_Vianney_cure_d_Ars_(tome_2)_000000935.pdf",
+     "sha256": "9b8faf322347ebbd66ad20dd8c51b5f108bcd4a22760d2c44c78bfdac9d727ce"
+    },
+    {
+     "arquivo": "Homilia dos Santos/Homilia de Santos/São João Maria Vianney (1786–1859)/Sermons_du_venerable_serviteur_de_Dieu_Jean-Baptiste-Marie_Vianney_cure_d_Ars_(tome_3)_000000936.pdf",
+     "sha256": "70aec332851e6f0bb3578ccef1bfff01b3c0c64d4b2a2b5a3ce666808a211975"
+    },
+    {
+     "arquivo": "Homilia dos Santos/Homilia de Santos/São João Maria Vianney (1786–1859)/Sermons_du_venerable_serviteur_de_Dieu_Jean-Baptiste-Marie_Vianney_cure_d_Ars_(tome_4)_000000937.pdf",
+     "sha256": "cc751c338fdbc746d1d2335515c4d91e50ee967ff470e1d66253df354a53562b"
+    }
+   ],
+   "uso": "Texto de referência dos 77 sermões da primeira edição; conferência automática dos textos digitados."
+  },
+  {
+   "id": "transcricao-1893",
+   "descricao": "Transcrição digitada (sem OCR) da edição de 1893, em 4 tomos, recebida do responsável em 29/11/2026. É uma edição de terceiros: por decisão do responsável, fica guardada fora deste repositório público, só para consulta interna, e não é citada publicamente, salvo se trouxer material que não esteja nas edições de domínio público. A procedência completa está registrada no repositório interno do projeto.",
+   "uso": "Texto de trabalho dos 85 sermões (consulta interna). A fonte citada é sempre a edição impressa: 1883 para os 77 sermões da primeira edição e 1893 para os 8 inéditos."
+  },
+  {
+   "id": "transcricao-word",
+   "descricao": "Quatro PDFs gerados do Word (“Sermons du Saint Curé d’Ars Tome 1–4”), sem folha de rosto, recebidos antes. Coincidem de 94 a 100% com a transcrição de 1893 em todos os sermões: provavelmente a mesma linhagem de transcrição.",
+   "arquivos": [
+    {
+     "arquivo": "Homilia dos Santos/Homilia de Santos/São João Maria Vianney (1786–1859)/sermons du saint cure d ars tome 1.pdf",
+     "sha256": "756bd291863a0c098f823a67d01d9e0bd213bc9bb7f4ccda22702d41e69404df"
+    },
+    {
+     "arquivo": "Homilia dos Santos/Homilia de Santos/São João Maria Vianney (1786–1859)/sermons du saint cure d arstome 2.pdf",
+     "sha256": "cfe3134e24601fbdf74337f8ff9fcbfcc0d22344c7ecd5742af9819a44e57f6c"
+    },
+    {
+     "arquivo": "Homilia dos Santos/Homilia de Santos/São João Maria Vianney (1786–1859)/sermons du saint cure d ars tome 3.pdf",
+     "sha256": "2dba8f76a222ce3bb791ada96b4fda1288ad538fc1f96c19070c8fe5d8cb1a6d"
+    },
+    {
+     "arquivo": "Homilia dos Santos/Homilia de Santos/São João Maria Vianney (1786–1859)/sermons du saint cure d ars tome 4.pdf",
+     "sha256": "6acd55050f16aad57e8e586f7727f9c87659400cc46d897761b1923980636fe5"
+    }
+   ],
+   "uso": "Reserva."
+  },
+  {
+   "id": "livres-mystiques",
+   "descricao": "livres-mystiques.com, “Les sermons et intuitions du Curé d’Ars”: os 4 tomos em HTML, com as aprovações (1882, 1893) e o prefácio da edição de 1925. O tomo 3 está com os acentos corrompidos nas próprias páginas do site. Marca “© Livres-Mystiques 1997-2020”; não foi achada página de condições de uso.",
+   "url": "https://livres-mystiques.com/partieTEXTES/Ars/table.htm",
+   "uso": "Consulta. Pela política de fontes, nada precisa ser citado dele: todos os 85 sermões estão em edições de domínio público (1883 e 1893)."
+  }
+ ],
+ "achados_da_etapa_0": [
+  "Os 85 sermões do Livres-Mystiques estão todos na transcrição de 1893 (92 a 100% de coincidência por sermão, em sequências de 6 palavras).",
+  "A edição de 1883 está praticamente toda na transcrição de 1893: só ficam de fora uma página do prefácio de 1883 (substituído pelo de 1893) e o índice do tomo 2.",
+  "8 sermões não estão em 1883 e foram publicados pela primeira vez na edição de 1893 (ver edicoes, 1893, ineditos).",
+  "O sumário atual (sumario.json, 75 sermões) contou menos: as transcrições em Word trazem os 85. A corrigir na Etapa 1.",
+  "No Livres-Mystiques, o tomo 3 tem os acentos corrompidos; os tomos 1, 2 e 4 coincidem com 1883 (78 a 92%, com o ruído do OCR)."
+ ],
+ "pendencias": [
+  "Conferir os 8 inéditos numa digitalização da edição de 1893 (ou das reedições de 1901 ou 1908), porque deles só há transcrições.",
+  "Divergência: o prefácio de 1925 diz que a primeira edição tinha 80 sermões; a comparação encontra 77 em 1883 (85 menos os 8 inéditos). Pode ser outra forma de contar (por exemplo, os “fragments”).",
+  "Corrigir sumario.json (85 sermões) e identificar a edição na Etapa 1."
+ ],
+ "etapas": {
+  "etapa_0": {
+   "nome": "Levantamento das fontes",
+   "estado": "em andamento",
+   "iniciada_em": "2026-11-29"
+  }
+ },
+ "historico": [
+  {
+   "data": "2026-11-29",
+   "origem": "Etapa 0: fontes e política de fontes",
+   "decisao": "O responsável fixou a política de fontes (ver politica_de_fontes) e enviou a transcrição da edição de 1893 em 4 tomos.",
+   "alteracoes": "Registro criado. A transcrição da edição de 1893 foi guardada no repositório interno, não neste. Nada publicado."
+  },
+  {
+   "data": "2026-11-29",
+   "origem": "Etapa 0: guarda da transcrição de 1893",
+   "decisao": "O responsável decidiu guardar a transcrição de 1893 só para uso interno, em repositório privado, e não citá-la publicamente salvo se oferecer material novo.",
+   "alteracoes": "A transcrição saiu deste repositório; ficou registrada como fonte de consulta interna. Nada publicado."
+  }
+ ]
+}

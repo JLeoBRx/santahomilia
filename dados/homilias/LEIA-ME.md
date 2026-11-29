@@ -159,9 +159,11 @@ preferível a uma associação incorreta.
 
 ## Outros autores
 
-- `vianney/sumario.json`: os 75 sermões dos quatro tomos em francês enviados.
-  Não há tradução portuguesa nem identificação segura da edição, por isso
-  nada é publicado.
+- `vianney/sumario.json`: sumário tirado das transcrições em Word (75 sermões;
+  a contagem certa é 85, a corrigir na Etapa 1). `vianney/registro-editorial.json`:
+  a política de fontes do responsável e o levantamento da Etapa 0 (edições de
+  1883 e de 1893, transcrições e o Livres-Mystiques). Não há tradução
+  portuguesa; nada é publicado.
 - `antonio/`: os 85 sermões de Santo Antônio de Pádua. A tradução de base é a
   do Lírio Católico (creditada a ele), conferida por inteiro com o latim da
   edição crítica de 1979 (Etapa 1). A distribuição no calendário (Etapa 2)
