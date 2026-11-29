@@ -108,7 +108,7 @@
   "No Livres-Mystiques, o tomo 3 tem os acentos corrompidos; os tomos 1, 2 e 4 coincidem com 1883 (78 a 92%, com o ruído do OCR)."
  ],
  "pendencias": [
-  "Conferir os 8 inéditos numa digitalização da edição de 1893 (ou das reedições de 1901 ou 1908), porque deles só há transcrições.",
+  "Os 8 inéditos ficam com a ressalva “conferidos só com transcrição” (decisão V1). Se aparecer uma digitalização da edição de 1893, 1901, 1908 ou 1925 (de preferência o tomo 4, que tem 6 deles), conferir e retirar a ressalva. Arquivos recebidos e descartados por serem da edição de 1883: os tomos 1 e 4 da Bibliothèque Saint Libère (idênticos aos que já temos).",
   "Divergência: o prefácio de 1925 diz que a primeira edição tinha 80 sermões; a comparação encontra 77 em 1883 (85 menos os 8 inéditos). Pode ser outra forma de contar (por exemplo, os “fragments”).",
   "Corrigir sumario.json (85 sermões) e identificar a edição na Etapa 1."
  ],
@@ -131,6 +131,21 @@
    "origem": "Etapa 0: guarda da transcrição de 1893",
    "decisao": "O responsável decidiu guardar a transcrição de 1893 só para uso interno, em repositório privado, e não citá-la publicamente salvo se oferecer material novo.",
    "alteracoes": "A transcrição saiu deste repositório; ficou registrada como fonte de consulta interna. Nada publicado."
+  },
+  {
+   "data": "2026-11-29",
+   "origem": "Etapa 0: decisão V1 (sermões inéditos)",
+   "decisao": "O responsável decidiu usar os 8 inéditos conferidos só com a transcrição, trocando o texto de conferência se encontrar a edição impressa.",
+   "alteracoes": "decisoes (V1) e pendencias atualizados. Nada publicado."
+  }
+ ],
+ "decisoes": [
+  {
+   "id": "V1",
+   "data": "2026-11-29",
+   "questao": "Os 8 sermões inéditos da edição de 1893 só existem, para o projeto, em transcrições digitadas; não há digitalização da edição impressa de 1893 (nem das reedições de 1901, 1908 ou 1925).",
+   "decisao": "Usar os 8 com a ressalva “conferidos só com transcrição”. Se o responsável encontrar no futuro uma digitalização da edição de 1893 (ou de uma reedição com o mesmo texto), o texto será conferido com ela e a ressalva sai.",
+   "aplicacao": "Ressalva a aplicar aos 8 sermões nas próximas etapas (registro e página de cada sermão)."
   }
  ]
 }
