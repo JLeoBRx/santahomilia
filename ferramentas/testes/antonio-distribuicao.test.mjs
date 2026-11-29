@@ -391,15 +391,23 @@ describe('Santo Antônio: encerramento (decisões finais de 29/11/2026)', () => 
   const E = DIST.encerramento;
   const PROLOGOS = { sd01: 'Parte I, n.º 1', sd27: 'Parte II, n.º 27', sd36: 'Parte II, n.º 36', sd41: 'Parte II, n.º 41', sd46: 'Parte II, n.º 46', sd51: 'Parte II, n.º 51', sd56: 'Parte III, n.º 56' };
 
-  test('decisões 1.1 a 1.5 registradas, com a conferência do site como pendência do responsável', () => {
+  test('decisões 1.1 a 1.5 registradas, e a conferência do site feita pelo responsável', () => {
     assert.equal(E.data, '2026-11-29');
     assert.deepEqual(E.decisoes.map((d) => d.id), ['1.1', '1.2', '1.3', '1.4', '1.5']);
     for (const d of E.decisoes) assert.ok(d.questao && d.decisao && d.aplicacao, d.id);
-    for (const s of ['2/2/2027', '85 itens', 'Fonte', '29/10/2027', 'Lc 14,1-6']) assert.ok(E.pendente.includes(s), `pendência sem “${s}”`);
+    // a conferência manual do site, antes pendente, foi feita pelo responsável (o texto anterior fica em atualizacoes)
+    for (const s of ['2/2/2027', '85 itens', 'Fonte', '29/10/2027', 'Lc 14,1-6']) assert.ok(E.atualizacoes[0].antes.includes(s), `pendência anterior sem “${s}”`);
+    assert.match(E.pendente, /^nenhum/);
+    assert.equal(E.conferencia_do_site.data, '2026-11-29');
+    assert.equal(E.conferencia_do_site.pontos.length, 4);
+    assert.match(E.conferencia_do_site.site, /GitHub Pages/);
     assert.match(E.ressalva_mantida, /dez traduções próprias/);
     const enc = REG.etapas.encerramento;
     assert.equal(enc.data_de_conclusao, '2026-11-29');
-    assert.match(enc.pendente, /conferência manual do site/);
+    assert.equal(enc.estado, 'concluído em 29/11/2026');
+    assert.equal(enc.pendente, 'nenhum');
+    assert.match(enc.atualizacoes[1].antes, /conferência manual do site/);
+    assert.ok(REG.historico.some((x) => x.data === '2026-11-29' && /conferência manual do site/.test(x.origem)));
     assert.ok(REG.historico.some((x) => x.data === '2026-11-29' && /Encerramento de Santo Antônio/.test(x.origem)));
     // a ressalva da Etapa 1 continua como estava
     assert.ok(REG.etapas.etapa_1.ressalva && REG.etapas.etapa_1.validacao_final);

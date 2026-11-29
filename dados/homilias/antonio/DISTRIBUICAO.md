@@ -40,7 +40,9 @@ Decisões finais do responsável, dadas como definitivas, no encerramento de San
 - **1.4** — Correção D8 no projeto LiturgiadasHoras. **Corrigir, com registro.** *Aplicação:* A inversão estava presente no índice do LiturgiadasHoras e foi corrigida só no Ano I (TC-30-sexta-I e TC-30-sabado-I), com registro no histórico editorial daquele projeto, a causa fixada no gerador e um teste; o Ano II não mudou. O projeto continua parado e não foi publicado: a correção está só no ramo de trabalho claude/elegant-curie-391c31 (commit a225b1a).
 - **1.5** — Referências dos salmos de 29 e 30/10/2027. **Confirmadas: sexta, Sl 147(147B),12-13.14-15.19-20 (refrão 12a); sábado, Sl 93(94),12-13a.14-15.17-18 (refrão 14a).** *Aplicação:* dados/leituras/indice.json: o salmo de TC-30-sabado-I, que estava só como “Sl 93”, foi completado; o da sexta já estava certo e não mudou. Fontes e refrões registrados em corrigidas (“TC-30-sabado-I / Salmo responsorial”). Nenhum outro salmo foi alterado.
 
-**Pendente:** Conferência manual do site pelo responsável (o endereço não foi informado nesta etapa): em 2/2/2027, os três sermões de Santo Antônio (as duas Purificações, sm04 e sm06, e o Domingo I depois do Natal, sd65); no catálogo de homilias, os 85 itens, sem “Em preparação”; a página de um sermão, com a seção “Fonte” no fim; em 29/10/2027, o Evangelho Lc 14,1-6.
+**Pendente:** nenhum (a conferência manual do site foi feita pelo responsável em 29/11/2026)
+
+**Conferência do site (29/11/2026):** Conferido e aprovado pelo responsável: “estou satisfeito e considere conferido”. Publicado no GitHub Pages, segundo o responsável (o endereço não foi informado ao projeto). Pontos conferidos: 2/2/2027: os três sermões de Santo Antônio (sm04, sm06 e sd65); catálogo de homilias: os 85 itens, sem “Em preparação”; página de um sermão: a seção “Fonte” no fim; 29/10/2027: o Evangelho Lc 14,1-6.
 
 **Ressalva mantida:** A revisão humana independente das dez traduções próprias continua como ressalva editorial aceita na Etapa 1 (etapas.etapa_1 do registro); não impede o encerramento.
 

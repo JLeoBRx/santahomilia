@@ -498,7 +498,9 @@ function relatorioAntonio(DIST, CAT, indice, calculo, datas, SAN) {
     const E = DIST.encerramento;
     L.push(`## Encerramento (${E.data.split('-').reverse().join('/')})`, '', E.origem, '');
     for (const d of E.decisoes) L.push(`- **${d.id}** — ${d.questao} **${d.decisao}** *Aplicação:* ${d.aplicacao}`);
-    L.push('', `**Pendente:** ${E.pendente}`, '', `**Ressalva mantida:** ${E.ressalva_mantida}`, '');
+    L.push('', `**Pendente:** ${E.pendente}`);
+    if (E.conferencia_do_site) L.push('', `**Conferência do site (${E.conferencia_do_site.data.split('-').reverse().join('/')}):** ${E.conferencia_do_site.resultado} ${E.conferencia_do_site.site} Pontos conferidos: ${E.conferencia_do_site.pontos.join('; ')}.`);
+    L.push('', `**Ressalva mantida:** ${E.ressalva_mantida}`, '');
   }
   L.push('## Resumo', '', '| | Quantidade |', '|---|---|');
   L.push(`| Itens no calendário (página do dia) | ${noCal.length} |`, `| Itens só no catálogo geral | ${cat.length} (${cat.map((h) => h.codigo).join(', ')}) |`);

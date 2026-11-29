@@ -128,11 +128,36 @@
   },
   "encerramento": {
    "nome": "Encerramento",
-   "estado": "concluído em 29/11/2026, com a conferência manual do site pendente",
+   "estado": "concluído em 29/11/2026",
    "data_de_conclusao": "2026-11-29",
    "decisoes": "Decisões finais 1.1 a 1.5 do responsável (29/11/2026), registradas em dados/homilias/antonio/distribuicao.json (encerramento).",
-   "pendente": "conferência manual do site pelo responsável (2/2/2027; catálogo com os 85 itens; seção “Fonte” de um sermão; Evangelho de 29/10/2027)",
-   "observacao": "A ressalva da Etapa 1 (revisão humana independente das dez traduções próprias) continua, como já aceita."
+   "pendente": "nenhum",
+   "conferencia_do_site": {
+    "data": "2026-11-29",
+    "resultado": "Conferido e aprovado pelo responsável: “estou satisfeito e considere conferido”.",
+    "site": "Publicado no GitHub Pages, segundo o responsável (o endereço não foi informado ao projeto).",
+    "pontos": [
+     "2/2/2027: os três sermões de Santo Antônio (sm04, sm06 e sd65)",
+     "catálogo de homilias: os 85 itens, sem “Em preparação”",
+     "página de um sermão: a seção “Fonte” no fim",
+     "29/10/2027: o Evangelho Lc 14,1-6"
+    ]
+   },
+   "observacao": "A ressalva da Etapa 1 (revisão humana independente das dez traduções próprias) continua, como já aceita.",
+   "atualizacoes": [
+    {
+     "data": "2026-11-29",
+     "campo": "estado",
+     "antes": "concluído em 29/11/2026, com a conferência manual do site pendente",
+     "motivo": "Conferência manual do site feita pelo responsável."
+    },
+    {
+     "data": "2026-11-29",
+     "campo": "pendente",
+     "antes": "conferência manual do site pelo responsável (2/2/2027; catálogo com os 85 itens; seção “Fonte” de um sermão; Evangelho de 29/10/2027)",
+     "motivo": "Conferência manual do site feita pelo responsável."
+    }
+   ]
   }
  },
  "historico": [
@@ -207,6 +232,12 @@
    "origem": "Encerramento de Santo Antônio: decisões finais 1.1 a 1.5",
    "decisao": "O responsável deu como definitivas cinco decisões: 1.1 manter a nota histórica da Anunciação (sm03, sm07); 1.2 mostrar parte e número nos sete “Prólogo”; 1.3 substituir o rótulo do sd66 no catálogo por “1º de janeiro, pela leitura do Evangelho (Lc 2,21)”; 1.4 corrigir a D8 também no LiturgiadasHoras, com registro, sem retomar nem publicar o projeto; 1.5 referências dos salmos de 29 e 30/10/2027 confirmadas. Autorizou a aplicação direta, sem prévia, e o encerramento editorial e técnico, com a conferência manual do site como pendência dele.",
    "alteracoes": "distribuicao.json: complemento_do_titulo nos sete “Prólogo”, rotulo_no_catalogo no sd66 e o bloco encerramento. Índice do site e DISTRIBUICAO.md gerados de novo. js/app.js e css/style.css: o complemento ao lado do título e o rótulo do sd66 no catálogo. dados/leituras/indice.json: salmo de TC-30-sabado-I completado (Sl 93(94),12-13a.14-15.17-18), com as fontes em corrigidas. etapas.encerramento acrescentado. LiturgiadasHoras: D8 corrigida no ramo de trabalho, com registro lá. Nenhum texto dos sermões ou das traduções mudou; nenhuma decisão da Etapa 1 mudou."
+  },
+  {
+   "data": "2026-11-29",
+   "origem": "Encerramento de Santo Antônio: conferência manual do site",
+   "decisao": "O responsável conferiu o site publicado (GitHub Pages) e deu a conferência por feita: “estou satisfeito e considere conferido”.",
+   "alteracoes": "etapas.encerramento: estado “concluído em 29/11/2026”, sem pendência, com o registro da conferência (conferencia_do_site); os textos anteriores ficam em atualizacoes. distribuicao.json (encerramento): a mesma atualização. Nenhum dado do site, texto ou tradução mudou."
   }
  ],
  "registros": [

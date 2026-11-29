@@ -38,8 +38,9 @@ como “1º de janeiro, pela leitura do Evangelho (Lc 2,21)”
 (`rotulo_no_catalogo`); a D8 foi corrigida também no índice do
 LiturgiadasHoras, com registro lá, sem retomar o projeto; e o salmo de
 sábado da 30ª semana do Tempo Comum, ano I, foi completado no índice das
-leituras (`corrigidas`). Fica pendente só a conferência manual do site pelo
-responsável. A ressalva da Etapa 1 continua.
+leituras (`corrigidas`). No mesmo dia, o responsável conferiu o site publicado
+(GitHub Pages) e deu a conferência por feita: não há pendência. A ressalva da
+Etapa 1 continua.
 
 ## Fontes e crédito
 

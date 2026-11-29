@@ -56,8 +56,27 @@
     "aplicacao": "dados/leituras/indice.json: o salmo de TC-30-sabado-I, que estava só como “Sl 93”, foi completado; o da sexta já estava certo e não mudou. Fontes e refrões registrados em corrigidas (“TC-30-sabado-I / Salmo responsorial”). Nenhum outro salmo foi alterado."
    }
   ],
-  "pendente": "Conferência manual do site pelo responsável (o endereço não foi informado nesta etapa): em 2/2/2027, os três sermões de Santo Antônio (as duas Purificações, sm04 e sm06, e o Domingo I depois do Natal, sd65); no catálogo de homilias, os 85 itens, sem “Em preparação”; a página de um sermão, com a seção “Fonte” no fim; em 29/10/2027, o Evangelho Lc 14,1-6.",
-  "ressalva_mantida": "A revisão humana independente das dez traduções próprias continua como ressalva editorial aceita na Etapa 1 (etapas.etapa_1 do registro); não impede o encerramento."
+  "pendente": "nenhum (a conferência manual do site foi feita pelo responsável em 29/11/2026)",
+  "conferencia_do_site": {
+   "data": "2026-11-29",
+   "resultado": "Conferido e aprovado pelo responsável: “estou satisfeito e considere conferido”.",
+   "site": "Publicado no GitHub Pages, segundo o responsável (o endereço não foi informado ao projeto).",
+   "pontos": [
+    "2/2/2027: os três sermões de Santo Antônio (sm04, sm06 e sd65)",
+    "catálogo de homilias: os 85 itens, sem “Em preparação”",
+    "página de um sermão: a seção “Fonte” no fim",
+    "29/10/2027: o Evangelho Lc 14,1-6"
+   ]
+  },
+  "ressalva_mantida": "A revisão humana independente das dez traduções próprias continua como ressalva editorial aceita na Etapa 1 (etapas.etapa_1 do registro); não impede o encerramento.",
+  "atualizacoes": [
+   {
+    "data": "2026-11-29",
+    "campo": "pendente",
+    "antes": "Conferência manual do site pelo responsável (o endereço não foi informado nesta etapa): em 2/2/2027, os três sermões de Santo Antônio (as duas Purificações, sm04 e sm06, e o Domingo I depois do Natal, sd65); no catálogo de homilias, os 85 itens, sem “Em preparação”; a página de um sermão, com a seção “Fonte” no fim; em 29/10/2027, o Evangelho Lc 14,1-6.",
+    "motivo": "O responsável conferiu o site e deu a conferência por feita."
+   }
+  ]
  },
  "criterios": {
   "liturgica": "O sermão foi pregado para uma celebração, segundo o título da edição crítica (Centro Studi Antoniani, 1979), e a mesma celebração existe hoje no calendário do site: a mesma festa ou solenidade. Celebrações antigas não são convertidas em atuais: os domingos que não existem mais (Septuagésima, depois de Pentecostes, depois da Epifania, depois da Páscoa) e os domingos numerados do Advento e da Quaresma entram só pela leitura (D1, D6). Quando a celebração mudou de título, de acento ou de data, a observação histórica é registrada e mostrada (D4).",
