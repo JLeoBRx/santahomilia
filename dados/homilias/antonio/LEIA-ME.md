@@ -13,8 +13,8 @@ Em 27/11/2026 o responsável encerrou a Etapa 1 **com ressalva**: as dez
 traduções próprias do programa de retradução foram conferidas frase a frase
 com o latim (auditoria complementar, revisão corretiva e reavaliação, abaixo)
 e comparadas com a tradução da Vozes, sem nenhum afastamento do latim em
-comum, mas não passaram por revisor humano independente, por falta de
-recursos. A ressalva está em `etapas.etapa_1` do registro.
+comum; ainda precisam de revisão humana independente. A ressalva está em
+`etapas.etapa_1` do registro.
 
 **Etapa 2 (distribuição no calendário): publicada em 28/11/2026.**
 Em 28/11/2026 o responsável aprovou as decisões D1–D8 da auditoria das

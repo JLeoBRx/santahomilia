@@ -460,3 +460,18 @@ describe('Santo Antônio: encerramento (decisões finais de 29/11/2026)', () => 
     assert.equal((app.match(/h\.rotulo_no_catalogo/g) || []).length, 4, 'rótulo do sd66 no catálogo e na página do sermão');
   });
 });
+
+describe('Revisão humana: redação pedida pelo responsável (29/11/2026)', () => {
+  test('a ressalva e a página Sobre dizem que o conteúdo precisa de revisão humana, sem tratar do motivo', () => {
+    const r = REG.etapas.etapa_1.ressalva;
+    assert.match(r, /ainda precisam de revisão humana independente\.$/);
+    assert.ok(!/recursos/i.test(r), 'a ressalva não deve tratar de recursos');
+    assert.equal(INDICE.obras['antonio-sermones'].etapa_1, r, 'a página do sermão mostra a ressalva do registro');
+    // o texto anterior continua registrado
+    assert.ok(REG.etapas.etapa_1.atualizacoes.some((u) => u.campo === 'ressalva' && /recursos/.test(u.antes)));
+    const app = fs.readFileSync(path.join(RAIZ, 'js', 'app.js'), 'utf8');
+    assert.ok(app.includes('O conteúdo do site ainda precisa de revisão humana independente.'));
+    const leia = fs.readFileSync(path.join(RAIZ, 'dados', 'homilias', 'antonio', 'LEIA-ME.md'), 'utf8');
+    assert.ok(!/falta de\s+recursos/.test(leia));
+  });
+});

@@ -83,7 +83,7 @@
    "data_de_conclusao": "2026-11-24",
    "aprovacao": "Aprovada pelo responsável do projeto em 24/11/2026, com as deliberações finais (D.1, questões 1–15; D.2, 39 sugestões), aplicadas no mesmo dia.",
    "resultado": "85 itens colacionados por inteiro com o latim; deliberações aplicadas na revisada; nenhum sermão publicado. Pendências fora da etapa: remoção dos PDFs protegidos (a cargo do responsável) e o programa de retradução independente (executado em 25/11/2026).",
-   "ressalva": "As dez traduções próprias do programa de retradução (SD19-02, SM04-05, SD33-03, SD50-01, SD59-02, SM03-06, SD02-13, SD40-20, SD54-08 e SD61-09) foram conferidas frase a frase com o latim (auditoria complementar, revisão corretiva e reavaliação, 25 a 27/11/2026) e comparadas com a tradução da Vozes quanto a afastamentos do latim em comum, sem que se encontrasse nenhum; não passaram por revisor humano independente, porque o projeto não dispõe de recursos para isso.",
+   "ressalva": "As dez traduções próprias do programa de retradução (SD19-02, SM04-05, SD33-03, SD50-01, SD59-02, SM03-06, SD02-13, SD40-20, SD54-08 e SD61-09) foram conferidas frase a frase com o latim (auditoria complementar, revisão corretiva e reavaliação, 25 a 27/11/2026) e comparadas com a tradução da Vozes quanto a afastamentos do latim em comum, sem que se encontrasse nenhum; ainda precisam de revisão humana independente.",
    "validacao_final": {
     "data": "2026-11-27",
     "texto": "Etapa 1 encerrada pelo responsável em 27/11/2026, com a ressalva registrada; a espera pela revisão independente foi substituída por essa ressalva."
@@ -94,6 +94,12 @@
      "campo": "pendente",
      "antes": "validação final das dez retraduções: auditoria e revisão corretiva feitas em 26/11/2026; aguarda revisão independente",
      "motivo": "O responsável decidiu encerrar a Etapa 1 com uma ressalva transparente, em lugar de aguardar uma revisão independente que o projeto não tem recursos para fazer."
+    },
+    {
+     "data": "2026-11-29",
+     "campo": "ressalva",
+     "antes": "As dez traduções próprias do programa de retradução (SD19-02, SM04-05, SD33-03, SD50-01, SD59-02, SM03-06, SD02-13, SD40-20, SD54-08 e SD61-09) foram conferidas frase a frase com o latim (auditoria complementar, revisão corretiva e reavaliação, 25 a 27/11/2026) e comparadas com a tradução da Vozes quanto a afastamentos do latim em comum, sem que se encontrasse nenhum; não passaram por revisor humano independente, porque o projeto não dispõe de recursos para isso.",
+     "motivo": "Redação pedida pelo responsável: a ressalva diz que as traduções ainda precisam de revisão humana independente, sem tratar do motivo."
     }
    ]
   },
@@ -238,6 +244,12 @@
    "origem": "Encerramento de Santo Antônio: conferência manual do site",
    "decisao": "O responsável conferiu o site publicado (GitHub Pages) e deu a conferência por feita: “estou satisfeito e considere conferido”.",
    "alteracoes": "etapas.encerramento: estado “concluído em 29/11/2026”, sem pendência, com o registro da conferência (conferencia_do_site); os textos anteriores ficam em atualizacoes. distribuicao.json (encerramento): a mesma atualização. Nenhum dado do site, texto ou tradução mudou."
+  },
+  {
+   "data": "2026-11-29",
+   "origem": "Redação da ressalva sobre a revisão humana",
+   "decisao": "O responsável pediu que o projeto diga que o site precisa de revisão humana, sem tratar do motivo.",
+   "alteracoes": "etapas.etapa_1.ressalva: a frase final passou a “ainda precisam de revisão humana independente” (o texto anterior fica em atualizacoes). Página Sobre do site: “O conteúdo do site ainda precisa de revisão humana independente.” LEIA-ME de Santo Antônio com a mesma redação. A ressalva em si (a decisão da Etapa 1) não mudou; nenhum texto dos sermões mudou."
   }
  ],
  "registros": [
