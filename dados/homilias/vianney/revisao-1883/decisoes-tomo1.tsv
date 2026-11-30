@@ -1,0 +1,619 @@
+# id	acao	arg1	arg2	# acao: A=aplica a leitura de 1883 proposta (ou apaga, se 1883 não tem nada); M=mantém (ruído do OCR); T=troca o trecho por arg1; S=troca arg1 por arg2 perto do item; D=dúvida (mantém e vai para o relatório)
+v01-001	M	cabeçalho do sermão em 1883; epígrafe igual
+v01-002	T	Dieu
+v01-003	M	letra capitular
+v01-004	S	soleil et de	soleil, de
+v01-005	A
+v01-006	A
+v01-007	S	Hélas !	moment malheureux, hélas !
+v01-008	A
+v01-009	A
+v01-010	A
+v01-011	A
+v01-012	A
+v01-013	A
+v01-014	A
+v01-015	A
+v01-016	A
+v01-017	A
+v01-018	A
+v01-019	A
+v01-020	A
+v01-021	A
+v01-022	A
+v01-023	A
+v01-024	A
+v01-025	A
+v01-026	S	prêtres ? Autant ils	prêtres ; autant qu’ils
+v01-027	A
+v01-028	A
+v01-029	S	homme ; de celui	Homme, à celui
+v01-030	S	qui l’a roulée et traînée	qui a roulé et traîné
+v01-031	A
+v01-032	A
+v01-033	S	croix marchant devant	croix, qui marchera devant
+v01-034	A
+v01-035	A
+v01-036	A
+v01-037	A
+v01-038	A
+v01-039	A
+v01-040	A
+v01-041	S	Le voilà, votre argent, et comptez-le ; voilà	Le voilà, lisez, et comptez-le. Voilà
+v01-042	A
+v01-043	A
+v01-044	M	1883 «fini,» (OCR «uni»)
+v01-045	A
+v01-046	A
+v01-047	A
+v01-048	A
+v01-049	A
+v01-050	A
+v01-051	S	Les uns prétextent l’ignorance	Les uns, c’est l’ignorance
+v01-052	S	celui qui, le flambeau à la main, a tout vu, tout compté, tout pesé.	celui qui a le flambeau à la main, qui a tout vu, et tout compté, et tout pesé.
+v01-053	X	v01-052
+v01-054	X	v01-052
+v01-055	S	l’on a si souvent parlé de votre bonheur éternel !	l’on parle de votre bonheur éternel ?
+v01-056	A
+v01-057	A
+v01-058	A
+v01-059	A
+v01-060	A
+v01-061	A
+v01-062	S	dangers et offrent de ces occasions.	dangers.
+v01-063	A
+v01-064	A
+v01-065	A
+v01-066	A
+v01-067	A
+v01-068	A
+v01-069	A
+v01-070	A
+v01-071	A
+v01-072	A
+v01-073	A
+v01-074	S	siècles ses biens	siècles, ils
+v01-075	A
+v01-076	S	éternité, qu’il est content en attendant le grand jour du jugement, de voir	éternité et qu’il est content, en attendant ce grand jour, de voir
+v01-077	X	v01-076
+v01-078	A
+v01-079	A
+v01-080	A
+v01-081	A
+v01-082	A
+v01-083	A
+v01-084	A
+v01-085	A
+v01-086	A
+v01-087	S	et n’avons point fait de pénitence ? Hélas	et (qui n’avons) point fait de pénitence ; hélas
+v01-088	A
+v01-089	S	Crions du fond de l’âme : Mon Dieu !. faites-moi	Mon Dieu ! faites-moi
+v02-001	M	cabeçalho do sermão em 1883; epígrafe igual
+v02-002	M	1883 «VII,» (OCR «vu,»)
+v02-003	M	letra capitular
+v02-004	A
+v02-005	A
+v02-006	A
+v02-007	A
+v02-008	A
+v02-009	A
+v02-010	A
+v02-011	A
+v02-012	S	que des choses présentes.\n\n@paragrafo 6\nJe dis donc que la brièveté	que des choses présentes, et non à venir.\n\n@paragrafo 6\nJe dis donc 1° que la brièveté
+v02-013	A
+v02-014	S	3° Je dis que le jugement, bien loin de jeter le chrétien	2° Je dis que le jugement, bien loin de le jeter
+v02-015	A
+v02-016	A
+v02-017	A
+v02-018	A
+v02-019	A
+v02-020	A
+v02-021	A
+v02-022	A
+v02-023	A
+v02-024	A
+v02-025	S	biens, disait : “ Ah !	biens : “ Ah !
+v02-026	T	Ah !
+v02-027	A
+v02-028	A
+v02-029	A
+v02-030	A
+v02-031	A
+v02-032	A
+v02-033	S	qui l’ont imité.	qui les ont imités.
+v02-034	A
+v02-035	A
+v02-036	A
+v02-037	A
+v02-038	S	lui disait : “ J’ai eu une vision	“ J’ai vu, dit saint Ambroise, dans une vision
+v02-039	A
+v02-040	A
+v02-041	T	l’a
+v02-042	A
+v02-043	A
+v02-044	A
+v02-045	A
+v02-046	A
+v02-047	S	qui voudrait s’enrichir par des moyens injustes, s’il était bien convaincu	qui, étant bien convaincu
+v02-048	A
+v02-049	A
+v02-050	A
+v02-051	A
+v02-052	A
+v02-053	A
+v02-054	A
+v02-055	S	du néant de ce monde, l’ont méprisé	du néant de ce monde et de la grandeur des vérités éternelles, l’ont méprisé
+v02-056	S	le moyen de méditer ces vérités avec	le moyen de les méditer avec
+v02-057	A
+v02-058	A
+v02-059	T	de larmes et des
+v02-060	A
+v02-061	A
+v02-062	S	tribunal de Jésus-Christ. Elle demandait	tribunal de Jésus-Christ avec son péché. Elle demandait
+v02-063	A
+v02-064	A
+v02-065	S	à nous qui sommes si pécheurs et... point de pénitence	à nous qui, étant si pécheurs, et point de pénitence
+v02-066	A
+v02-067	A
+v02-068	A
+v02-069	A
+v02-070	A
+v02-071	A
+v02-072	A
+v02-073	A
+v02-074	A
+v02-075	S	tandis que nous, nous n’y pensons pas même : n’étant	tandis que nous n’y pensons pas même. N’étant
+v02-076	A
+v02-077	A
+v02-078	A
+v02-079	A
+v02-080	A
+v02-081	A
+v02-082	S	par de bonnes pensées !	des bonnes pensées ?
+v02-083	A
+v02-084	S	mille ans n’auraient pas été trop longs	mille ans ne seraient pas trop longs
+v02-085	S	éternel : il va	éternel qui va
+v02-086	A
+v02-087	S	et, pour l’éternité, j’ai fait	et j’ai fait
+v02-088	A
+v02-089	A
+v02-090	A
+v02-091	A
+v02-092	A
+v02-093	A
+v02-094	A
+v02-095	A
+v02-096	S	C’est ce que je vous souhaite	Ce que je vous souhaite
+v03-001	M	cabeçalho do sermão em 1883; epígrafe igual
+v03-002	A
+v03-003	A
+v03-004	A
+v03-005	A
+v03-006	A
+v03-007	A
+v03-008	S	plaisanteries, par exemple, sur	plaisanteries sur
+v03-009	A
+v03-010	A
+v03-011	S	l’aveuglement de l’âme. Je dis en premier lieu,	l’aveuglement. Je dis,
+v03-012	A
+v03-013	A
+v03-014	A
+v03-015	A
+v03-016	S	En deuxième lieu, je dis	En troisième lieu : je dis
+v03-017	A
+v03-018	A
+v03-019	A
+v03-020	S	mais cela n’empêcha	mais, la crainte n’empêcha
+v03-021	A
+v03-022	A
+v03-023	A
+v03-024	A
+v03-025	T	n’avez-vous
+v03-026	A
+v03-027	S	ou vous êtes sorti pour le dire dehors !	ou êtes-vous sorti pour le dire dehors ?
+v03-028	A
+v03-029	A
+v03-030	A
+v03-031	A
+v03-032	A
+v03-033	A
+v03-034	A
+v03-035	A
+v03-036	A
+v03-037	A
+v03-038	A
+v03-039	S	confiance en elle, comme on dit : Où	confiance en elle : où
+v03-040	S	ne seraient pas si bien, si elles ne savaient pas	ne seraient pas si bien ce qu’elles (sont) si elles ne savaient pas
+v03-041	A
+v03-042	A
+v03-043	A
+v03-044	S	par terre ou se jette dans	par terre, se jetant dans
+v03-045	A
+v03-046	S	Savez-vous pourquoi les autres vous raillent ? C’est	Savez-vous pourquoi l’on vous raille ? c’est
+v03-047	A
+v03-048	A
+v03-049	A
+v03-050	A
+v03-051	A
+v03-052	A
+v03-053	S	Ah ! M.F., c’est que la vie des personnes, de piété qui sont sérieuses, est la condamnation de notre vie lâche et indifférente : Il est	Hélas ! M.F., c’est que la vie d’une personne de piété qui est sérieuse est la condamnation de notre vie lâche et indifférente. Il est
+v03-054	A
+v03-055	M	1883 tem «tomber dessus» em itálico (o OCR não leu)
+v03-056	S	la leur propre ? Mais	la leur. Mais
+v03-057	A
+v03-058	A
+v03-059	A
+v03-060	A
+v03-061	A
+v03-062	A
+v03-063	S	heureux, et aussi ceux qui sont autour d’eux !	heureux et ceux qui sont autour !
+v03-064	X	v03-063
+v03-065	A
+v03-066	A
+v03-067	S	écrasés par sa justice. Mais,	écrasés par la justice de Dieu. Mais,
+v03-068	S	Mais, direz-vous, pour faire	Mais pour faire
+v03-069	A
+v03-070	A
+v03-071	A
+v03-072	S	tant souffert que, vous ne pourrez jamais le comprendre, dans la crainte	souffert tout ce que vous ne pourrez jamais comprendre, crainte
+v03-073	X	v03-072
+v03-074	S	Sont-ils, M.F., maintenant fâchés d’avoir méprisé	Sont-ils fâchés, M.F., maintenant, d’avoir méprisé
+v03-075	X	v03-074
+v03-076	A
+v03-077	S	pourquoi aimer le monde, tandis que nous avons promis avec serment de le haïr et de le mépriser	pourquoi (aimer) le monde que nous avons promis avec serment de haïr et de mépriser
+v03-078	X	v03-077
+v03-079	X	v03-077
+v03-080	S	en portant notre croix tous	portant (sa croix) tous
+v04-001	M	a epígrafe está em 1883 (o OCR não a leu)
+v04-002	S	vous soient remis. C’est-à-dire, M.F., quiconque	vous soient remis ; c’est-à-dire quiconque
+v04-003	S	déjà pardonnés. En effet, nos péchés, remis	déjà pardonnés ; de sorte que nos péchés remis
+v04-004	S	celui de la pénitence, que dans celui du baptême, Dieu	celui de la pénitence. Dans celui du baptême Dieu
+v04-005	A
+v04-006	A
+v04-007	A
+v04-008	A
+v04-009	A
+v04-010	A
+v04-011	A
+v04-012	S	les larmes ; prions donc et pleurons en pensant	les larmes, en pensant
+v04-013	A
+v04-014	A
+v04-015	A
+v04-016	A
+v04-017	S	sans cela, ce que nous faisons de fait que	sans cela tout ce que nous faisons ne fait que
+v04-018	T	avoir bien
+v04-019	A
+v04-020	A
+v04-021	S	le Seigneur lui pardonné et cependant il pleure	le Seigneur lui pardonne. Il pleure
+v04-022	A
+v04-023	A
+v04-024	A
+v04-025	S	rien de si facile, comme vous allez	rien de si facile à faire, comme vous allez
+v04-026	M	1883 tem «de pénitence» em itálico (o OCR não leu)
+v04-027	A
+v04-028	A
+v04-029	A
+v04-030	T	autant
+v04-031	A
+v04-032	A
+v04-033	A
+v04-034	A
+v04-035	S	mortels et que la pénitence imposée soit en soi considérable ; il doit	mortels ; il doit
+v04-036	A
+v04-037	A
+v04-038	S	retournez vous confesser. Si, par exemple, il vous ordonne de faire	y retournez. Par exemple, il vous aura ordonné de faire
+v04-039	X	v04-038
+v04-040	S	au bon Dieu ; s’il vous commande de vous mortifier	au bon Dieu. Il vous aura commandé de vous mortifier
+v04-041	A
+v04-042	A
+v04-043	A
+v04-044	A
+v04-045	A
+v04-046	M	1883 repete «dans» na quebra de linha (erro tipográfico)
+v04-047	A
+v04-048	A
+v04-049	A
+v04-050	S	contre vous, mon Sauveur	contre vous qui étiez mon Sauveur
+v04-051	A
+v04-052	A
+v04-053	A
+v04-054	S	celles qui regardent le corps	ce qui regarde le corps
+v04-055	S	qu’au corps : on les appelle aumônes spirituelles.	qu’au corps.
+v04-056	A
+v04-057	A
+v04-058	S	damnation certaine ?	damnation ?
+v04-059	A
+v04-060	A
+v04-061	A
+v04-062	A
+v04-063	A
+v04-064	A
+v04-065	A
+v04-066	A
+v04-067	A
+v04-068	A
+v04-069	A
+v04-070	T	que l’on
+v04-071	A
+v04-072	S	perdu de valeur :	perdu :
+v04-073	A
+v04-074	S	autant que vous avez pu en donner de mauvais, en disant	autant que de mauvais que vous avez pu en donner, en disant
+v04-075	A
+v04-076	S	et les prier de ne pas les croire	que vous les priez de ne pas les croire
+v04-077	S	les ont-ils vus travailler	vous ont-ils vu travailler
+v04-078	A
+v04-079	A
+v05-001	M	cabeçalho do sermão em 1883; epígrafe igual
+v05-002	A
+v05-003	A
+v05-004	A
+v05-005	A
+v05-006	A
+v05-007	A
+v05-008	A
+v05-009	M	1883 também tem «1°» (o OCR leu mal)
+v05-010	A
+v05-011	A
+v05-012	A
+v05-013	S	la demeure même des animaux	une demeure, même des animaux
+v05-014	A
+v05-015	A
+v05-016	A
+v05-017	A
+v05-018	S	dans leur repos et leur abondance	dans le repos et l’abondance
+v05-019	A
+v05-020	A
+v05-021	S	faire de même, aimer ce qu’il a aimé	faire de même si nous voulons aimer ce qu’il a aimé
+v05-022	A
+v05-023	S	commodités, même de celles qui paraissent nécessaires	commodités qui paraissent si nécessaires
+v05-024	S	l’indigence. Il va même	l’indigence et va même
+v05-025	A
+v05-026	A
+v05-027	A
+v05-028	A
+v05-029	S	3° parce que les richesses	3° Que les richesses
+v05-030	M	1883 omite «nous» em «pourrions refuser» (erro tipográfico evidente)
+v05-031	A
+v05-032	A
+v05-033	A
+v05-034	A
+v05-035	S	avec eux, tous les ennemis	et tous les ennemis
+v05-036	M	1883 tem «aurait bien de quoi» em itálico (o OCR não leu)
+v05-037	A
+v05-038	S	le plus grand nombre se livrer à des crimes	le plus grand nombre qui se livrent à des crimes
+v05-039	A
+v05-040	A
+v05-041	A
+v05-042	A
+v05-043	S	peuples, même à ceux dont	peuples dont
+v05-044	S	qui veut nous combler	qui nous comble
+v05-045	A
+v05-046	A
+v05-047	A
+v05-048	A
+v05-049	A
+v05-050	S	toute charnelle et toute païenne. Voyez, malheureux, quelle ressemblance entre vous et moi ! Voici mon Évangile, et voilà votre foi. Voici mon humilité et mon anéantissement, et voilà votre orgueil, votre ambition et votre vanité. Voilà votre avarice, avec mon détachement des choses de ce monde. Voilà votre dureté pour les pauvres et le mépris que vous en avez fait ; voici ma charité et mon amour pour eux. Voilà toutes vos intempérances, avec-mes jeûnes et mes mortifications. Voilà toutes vos froideurs et toutes vos irrévérences dans le temple de mon Père ; voilà toutes vos profanations, tous vos sacrilèges, et tous les scandales que vous avez donnés à mes enfants ; voilà toutes les âmes que vous avez perdues, avec toutes les souffrances et tous les tourments que j’ai endurés pour les sauver !	toute charnelle et toute païenne. Voilà, misérable, mon Évangile, et voilà votre foi. Voilà mon humilité et mon anéantissement, et voilà votre orgueil. Voyez, malheureux, quelle ressemblance entre vous et moi ! Voilà votre ambition et votre vanité. Voilà mon Évangile, et voilà votre foi. Voilà votre avarice avec mon détachement des choses de ce monde. Voilà votre dureté pour les pauvres et le mépris que vous en avez fait. Voilà ma charité et mon amour pour eux. Voilà toutes vos intempérances avec mes jeûnes et mes mortifications. Voilà toutes vos froideurs et toutes vos irrévérences dans le lieu saint avec le respect que j’ai fait paraître dans le temple de mon Père. Voilà toutes vos profanations, tous vos sacrilèges et tous les scandales que vous avez donnés à mes enfants. Voilà toutes les œuvres que vous avez perdues avec toutes mes souffrances et mes tourments que j’ai endurés pour les sauver !	passagem reordenada em 1883; «les-œuvres» de 1883 lido como «les œuvres» (hífen tipográfico)
+v05-051	X	v05-050
+v05-052	X	v05-050
+v05-053	X	v05-050
+v05-054	X	v05-050
+v05-055	X	v05-050
+v05-056	A
+v05-057	A
+v05-058	S	leurs imprécations, de leurs malédictions, de leurs blasphèmes et de leur désespoir	ses imprécations, de ses malédictions, de ses blasphèmes et de son désespoir
+v05-059	X	v05-058
+v05-060	A
+v05-061	S	notre chair, qui a passé	notre chair et a passé
+v05-062	A
+v05-063	T	de
+v05-064	A
+v06-001	M	cabeçalho do sermão em 1883; epígrafe igual
+v06-002	A
+v06-003	A
+v06-004	S	au lieu que nous, nous le connaissons	au lieu que nous le connaissons
+v06-005	A
+v06-006	A
+v06-007	A
+v06-008	S	enflé d’orgueil et rempli	enflé, animé, rempli
+v06-009	S	qui déjà verse des larmes	déjà versant des larmes
+v06-010	A
+v06-011	A
+v06-012	A
+v06-013	S	soit tombée dans l’indigence. Il ne s’en tient pas	tombât dans l’indigence. Il ne s’en tint pas
+v06-014	A
+v06-015	T	dû
+v06-016	S	va-t-il aller, ce divin	il va aller ce divin
+v06-017	A
+v06-018	A
+v06-019	A
+v06-020	A
+v06-021	S	misère bien volontairement. Il	misère, quoique bien volontaire. Il
+v06-022	A
+v06-023	A
+v06-024	A
+v06-025	A
+v06-026	A
+v06-027	A
+v06-028	A
+v06-029	A
+v06-030	A
+v06-031	A
+v06-032	A
+v06-033	A
+v06-034	A
+v06-035	A
+v06-036	S	En premier lieu, un bon chrétien	Un bon chrétien
+v06-037	A
+v06-038	T	ne
+v07-001	A
+v07-002	A
+v07-003	A
+v07-004	A
+v07-005	A
+v07-006	S	nous sommes créés ? – Eh !	nous sommes créés au milieu de tant de misères ? Eh !
+v07-007	S	combien, depuis hier	combien qui, depuis hier
+v07-008	A
+v07-009	A
+v07-010	A
+v07-011	A
+v07-012	A
+v07-013	A
+v07-014	A
+v07-015	A
+v07-016	S	M.F., à ce que, tant que	M.F., que tant que
+v07-017	A
+v07-018	A
+v07-019	S	quand nous ne le savons pas nous-mêmes ? – Mais	quand nous ne le savions pas ? Mais
+v07-020	A
+v07-021	A
+v07-022	A
+v07-023	A
+v07-024	S	nous dit lui-même : “ Si deux ou trois personnes s’unissent ensemble “ pour prier	nous dit lui-même que “ si deux ou trois personnes s’unissent ensemble pour prier
+v07-025	A
+v07-026	A
+v07-027	A
+v07-028	A
+v07-029	A
+v07-030	S	intention, vous disent-ils ; et encore : “ C’est pour rire	intention, vous disent-ils encore ; c’est pour rire
+v07-031	A
+v07-032	A
+v07-033	S	en vous disant : “ Si votre œil droit	en vous disant que “ si votre œil droit
+v07-034	A
+v07-035	T	Malheureux, que fais-tu ?
+v07-036	M	1883 tem «ingrate» (o OCR leu «ingratc»)
+v07-037	T	Osée. Il
+v07-038	A
+v07-039	A
+v07-040	A
+v07-041	A
+v07-042	A
+v07-043	A
+v08-001	M	cabeçalho do sermão em 1883; epígrafe igual
+v08-002	M	epígrafe igual; letra capitular
+v08-003	A
+v08-004	S	Nous sommes encore peut-être plus indignes de ce bonheur que ce peuple infortuné des Juifs. Si nous sommes nés dans le sein de l’Église catholique, pendant que tant d’autres périssent en dehors, c’est par un effet de la bonté de Dieu pour nous. Parlons donc de la vocation à la foi. Considérant la foi dans les Mages, nous verrons qu’ils en pratiquaient les œuvres et que leur fidélité à la grâce fut prompte, généreuse et persévérante. Ensuite nous comparerons notre foi si faible à celle des Mages qui était si vive. Enfin nous parlerons de la reconnaissance que nous devons à Dieu pour le don de la foi qu’il nous a accordé. Pourrions-nous jamais assez remercier le Seigneur d’un tel bonheur ?	Nous sommes encore peut-être plus indignes de ce bonheur que ce peuple infortuné, si nous sommes nés dans le sein de l’Église catholique, pendant que tant d’autres périssent en dehors, c’est par un effet de sa bonté pour nous : pourrions-nous jamais remercier le Seigneur d’un tel bonheur ? Cependant, M.F., toute notre reconnaissance ne doit pas se terminer là ; il faut encore, si nous voulons la conserver, en pratiquer les œuvres à l’exemple des Mages. Oui, leur fidélité à la grâce fut prompte, généreuse et persévérante. Telles sont les qualités que doit avoir la nôtre.	o fim do parágrafo foi reescrito em 1893; volta o texto de 1883
+v08-005	X	v08-004
+v08-006	X	v08-004
+v08-007	X	v08-004
+v08-008	S	I. – 1° Nous disons d’abord que la fidélité des Mages à la grâce fut prompte	Nous disons d’abord que leur vocation à la foi fut prompte
+v08-009	A
+v08-010	S	2° En deuxième lieu, M. .F.,	En deuxième lieu, M.F.,
+v08-011	A
+v08-012	A
+v08-013	T	espérance
+v08-014	A
+v08-015	S	et ils leur demandent dans	et leur demander dans
+v08-016	M	1883 tem «qu’en-dira-t-on» em itálico (o OCR não leu)
+v08-017	A
+v08-018	A
+v08-019	A
+v08-020	A
+v08-021	A
+v08-022	A
+v08-023	A
+v08-024	A
+v08-025	A
+v08-026	S	ôte comme aux Juifs ce don précieux de la foi, pour	ôte ce don précieux de la foi comme aux Juifs pour
+v08-027	X	v08-026
+v08-028	A
+v08-029	S	ou plutôt, c’est ce que disent tous	ou plutôt c’est le raisonnement de tous
+v08-030	S	moins mérités que nous, ou en avaient fait meilleur usage que nous qui avions été mis à la place des Juifs, et d’où cependant la foi a été transportée ailleurs.	moins mérités que nous, d’où la foi a été transportée ailleurs, ou en ont fait meilleur usage que nous qui avions été mis à la place des Juifs.
+v08-031	X	v08-030
+v08-032	A
+v08-033	A
+v08-034	A
+v08-035	A
+v08-036	S	qui en avait soin. Il leur raconta que le Sauveur avait	qui en avait soin. Mais que, pour le Sauveur, il avait
+v08-037	A
+v08-038	S	III. – Et que devons-nous	Et, que devons-nous
+v08-039	A
+v08-040	A
+v08-041	A
+v08-042	A
+v08-043	A
+v08-044	A
+v08-045	A
+v08-046	A
+v09-001	M	cabeçalho do sermão em 1883; epígrafe igual
+v09-002	A
+v09-003	A
+v09-004	A
+v09-005	S	encore avec de plus criminelles.	encore plus criminels.
+v09-006	A
+v09-007	A
+v09-008	A
+v09-009	A
+v09-010	A
+v09-011	S	créés, chacun dans celui que Dieu nous a destiné, si nous y apportons les dispositions que Dieu demande de nous :	créés, (si c’est celui que Dieu nous a destiné ;) si nous y apportons les dispositions que Dieu demande de nous ;
+v09-012	A
+v09-013	S	il semble qu’on n’aura jamais assez fait	il semble qu’ils n’auront jamais assez fait
+v09-014	A
+v09-015	A
+v09-016	A
+v09-017	A
+v09-018	S	demande d’eux ; il leur accordera par ses sacrements les grâces qui leur sont promises	demande d’eux pour leur accorder les grâces qui leur sont promises par ses sacrements
+v09-019	X	v09-018
+v09-020	A
+v09-021	A
+v09-022	S	garçons fut archevêque, et il a été un saint ; un second ; religieux ; un autre, président dans une chambre, lequel fit	garçons fut archevêque qui a été un saint ; un, religieux ; un autre, président dans une chambre, qui fit
+v09-023	X	v09-022
+v09-024	X	v09-022
+v09-025	A
+v09-026	A
+v09-027	A
+v09-028	S	1° C’est d’être suffisamment instruit des devoirs de son état et des misères qu’on y éprouve. 2° C’est d’être en état de grâce, c’est-à-dire d’avoir fait	1° C’est d’être en état de grâce, c’est-à-dire avoir fait	1883 só tem uma disposição neste ponto
+v09-029	X	v09-028
+v09-030	S	sacrement des vivants ; il faut donc que notre âme soit exempte de péchés, ; 2° A défaut d’être en état de grâce, on commet	sacrement des vivants, c’est-à-dire qu’il faut que notre âme soit exempte de péchés ; 2° à défaut d’être en état de grâce, il commet
+v09-031	X	v09-030
+v09-032	S	ne sait pas ce qu’est le sacrement qu’elle va recevoir, qui l’a institué, quelles grâces	ne sait pas quel est le sacrement qu’elle va recevoir, qui l’a institué, et quelles grâces
+v09-033	X	v09-032
+v09-034	A
+v09-035	A
+v09-036	S	et que c’est le 25 mars ; que c’est le 25 décembre que ce Jésus est venu	et que c’est le 25 mars ; que c’est le 25 décembre qu’il est venu
+v09-037	S	institué les prêtres en leur disant ces paroles : “ Faites ceci en mémoire de moi. Toutes les fois que vous direz les mêmes paroles, vous changerez comme moi le pain en mon corps, le vin en mon sang.[^1] ” Peut-être	institué les prêtres, par ces paroles, en leur disant : Faites ceci en mémoire de moi. Toutes les fois que vous direz les mêmes paroles vous changerez comme moi, le pain en mon corps, le vin en mon sang.[^1] Peut-être
+v09-038	X	v09-037
+v09-039	A
+v09-040	A
+v09-041	A
+v09-042	A
+v09-043	S	que les sacrements n’ont eu	que les.... n’ont eu
+v09-044	A
+v09-045	S	ils sont toujours après elles, les disputent	ils sont toujours après ; les disputent
+v09-046	A
+v09-047	M	1883 tem «les disputer» em itálico (o OCR não leu)
+v09-048	S	sauver, qu’il a attachées à votre vocation, vous rendraient	sauver, votre vocation vous rendraient
+v09-049	A
+v09-050	A
+v09-051	A
+v09-052	S	bénira votre mariage ; au lieu que pour ceux qui	bénit votre mariage. Au lieu que ceux qui
+v09-053	M	1883 tem «épais !» em itálico (o OCR não leu)
+v09-054	A
+v09-055	A
+v09-056	S	qu’il n’y a pas un mariage, pas un ménage tous les deux cents, qui soit véritablement	qu’il n’y en a pas un tous les deux cents qui soit véritablement
+v09-057	X	v09-056
+v09-058	S	Mon Dieu, sont-ce bien là des chrétiens	Mon Dieu, est-ce là bien des chrétiens
+v09-059	S	ou, s’ils les ont fréquentés, ne l’ont fait que pour les profaner ?	ou, s’ils les ont fréquentés, cela n’a été que pour les profaner.
+v09-060	A
+v09-061	A
+v09-062	S	se font l’une à l’autre de s’épouser	se font l’une l’autre de s’épouser
+v09-063	A
+v09-064	A
+v09-065	A
+v09-066	A
+v09-067	S	que le nombre en est grand, de ces malheureux, et qui dorment	que le nombre en est grand et qui dorment
+v09-068	A
+v09-069	A
+v09-070	A
+v09-071	A
+v09-072	A
+v09-073	S	les païens pour modèles, lesquels même ne font pas	les païens pour modèles, puisqu’ils ne font pas
+v09-074	A
+v09-075	S	ce n’est pas votre argent que nous dépensons ; nous ne vous devons rien.	ce n’est pas votre argent, nous ne vous devons rien.
+v09-076	S	sans parler de tout ce qui se passe entre les femmes. Mon Dieu, sont-ce là des chrétiens	sans parler de tout ce qui se passe entre les femmes. Hélas ! mon Dieu, est-ce là des chrétiens
+v09-077	S	tout ce que je sais, c’est que ce sont de pauvres âmes	tout ce que je sais, ce sont de pauvres âmes
+v09-078	A
+v09-079	A
+v09-080	S	mais de se réjouir dans le Seigneur	mais c’est permis dans le Seigneur
+v09-081	S	le bon Dieu nous punirait ; pourtant nous en voyons	le bon Dieu nous punirait : puisque nous en voyons
+v09-082	S	et, ce qu’il aurait pu dépenser, le donner aux pauvres pour attirer les divines bénédictions	et, ce qu’il aurait pu dépenser, donner aux pauvres pour attirer les bénédictions
+v09-083	X	v09-082

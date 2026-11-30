@@ -1,0 +1,513 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+Revisão do texto francês de Vianney pela edição de 1883 (edição de referência), tomo a tomo.
+
+  preparar <tomo> <saida-dir>
+      Alinha cada sermão do tomo (frances/vNN.txt: epígrafe e parágrafos) com as palavras da
+      digitalização de 1883 (com a posição de cada palavra na página), separa o ruído do OCR
+      e, para cada diferença que sobra, grava em <saida-dir>/itens.json: o trecho do texto de
+      trabalho, o trecho do OCR, a leitura proposta de 1883 e o recorte da página. Monta
+      folhas de conferência (PNG) com os recortes, para conferir cada diferença na imagem.
+
+  aplicar <tomo> <saida-dir> <decisoes.json>
+      Aplica as decisões: por padrão, a leitura proposta de 1883 quando 1883 tem texto naquele
+      ponto; quando 1883 não tem nada ali, mantém o texto de trabalho, a menos que a decisão
+      diga "1883" (apagar). Cada troca é registrada em dados/homilias/vianney/revisao-1883/tomoN.json
+      (antes, depois, página, motivo); as leituras substituídas ficam como variantes.
+
+Decisões (JSON): {"<id>": {"acao": "1883" | "manter" | "texto", "texto": "...", "motivo": "..."}}
+"""
+import json
+import os
+import re
+import statistics
+import sys
+import unicodedata
+
+import pymupdf
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, AQUI)
+import colacionar_1883 as C  # noqa: E402
+
+RAIZ = os.path.dirname(os.path.dirname(os.path.dirname(AQUI)))
+V = os.path.join(RAIZ, 'dados', 'homilias', 'vianney')
+PDF = os.path.join(RAIZ, 'Homilia dos Santos', 'Homilia de Santos', 'São João Maria Vianney (1786–1859)')
+LETRAS = re.compile(r"[A-Za-zÀ-ÖØ-öø-ÿŒœÆæ]+|\d+")
+
+
+def ler_sermao(cod):
+    """-> (cabeçalho do arquivo, blocos [(rótulo, texto)])"""
+    t = open(os.path.join(V, 'frances', cod + '.txt'), encoding='utf-8').read()
+    partes = t.split('\n\n')
+    return partes
+
+
+def blocos_conferidos(partes):
+    """índices das partes que entram na conferência (epígrafe e parágrafos) e o texto de cada uma"""
+    out = []
+    for k, p in enumerate(partes):
+        linhas = p.split('\n')
+        if linhas[0] in ('@epigrafe',) or linhas[0].startswith('@paragrafo '):
+            out.append((k, linhas[0], '\n'.join(linhas[1:])))
+    return out
+
+
+def tokens_trans(partes):
+    """tokens normalizados do texto de trabalho, com (parte, início e fim da palavra inteira)"""
+    toks = []
+    for k, rot, txt in blocos_conferidos(partes):
+        base = len(rot) + 1  # o texto começa depois do rótulo e da quebra de linha
+        limpo = re.sub(r'\[\^[\d?]+\]', lambda m: ' ' * len(m.group(0)), txt)
+        for w in re.finditer(r'\S+', limpo):
+            for m in LETRAS.finditer(w.group(0)):
+                toks.append({'n': C.norm_palavra(m.group(0)), 'parte': k, 'ini': base + w.start(), 'fim': base + w.end(), 'rot': rot})
+    return toks
+
+
+def palavras_1883(doc, p0, p1):
+    """palavras do corpo do texto (sem cabeçalho de página e sem notas), com página e caixa.
+    Junta as palavras cortadas por hífen no fim da linha quando a junção é palavra conhecida
+    e lê como "!" o "1"/"l"/"I" solto que o OCR põe no lugar do ponto de exclamação."""
+    out = []
+    for pg in range(p0 - 1, p1):
+        ws = doc[pg].get_text('words')
+        if not ws:
+            continue
+        alt = statistics.median([w[3] - w[1] for w in ws]) or 1
+        pag = []
+        H = doc[pg].rect.height
+        for x0, y0, x1, y1, txt, b, l, n in ws:
+            if y0 < 35 or y0 > H - 40:  # cabeçalho corrente e assinatura do caderno
+                continue
+            if (y1 - y0) < 0.8 * alt and y0 > 250:
+                continue
+            pag.append({'p': pg + 1, 'bbox': [(x0, y0, x1, y1)], 'linha': (b, l), 't': txt})
+        k = 0
+        while k < len(pag):
+            w = pag[k]
+            prox = pag[k + 1] if k + 1 < len(pag) else None
+            if (prox and w['t'].endswith('-') and len(w['t']) > 1 and prox['linha'] != w['linha']
+                    and prox['t'][:1].islower()):
+                junto = w['t'][:-1] + prox['t']
+                base = re.match(r"[A-Za-zÀ-ÖØ-öø-ÿŒœÆæ’']+", junto)
+                if base and C.norm_palavra(base.group(0).split("'")[-1].split('’')[-1]) in C.VOCABULARIO:
+                    w = {'p': w['p'], 'bbox': w['bbox'] + prox['bbox'], 'linha': prox['linha'], 't': junto}
+                    k += 1
+            if w['t'] in ('1', 'l', 'I') and out and out[-1]['t'][-1:].isalpha():
+                w = dict(w, t='!')
+            out.append(w)
+            k += 1
+    return out
+
+
+def tokens_ocr(palavras):
+    toks = []
+    for i, w in enumerate(palavras):
+        for m in LETRAS.finditer(w['t']):
+            toks.append({'n': C.norm_palavra(m.group(0)), 'w': i})
+    return toks
+
+
+def vocabulario_superficie():
+    """forma normalizada -> forma mais frequente no texto de trabalho (para restaurar acentos)"""
+    from collections import Counter
+    cont = {}
+    for f in os.listdir(os.path.join(V, 'frances')):
+        if not f.startswith('v') or f.startswith('v00'):
+            continue
+        for m in LETRAS.finditer(open(os.path.join(V, 'frances', f), encoding='utf-8').read()):
+            w = m.group(0)
+            cont.setdefault(C.norm_palavra(w), Counter())[w.lower()] += 1
+    return {k: c.most_common(1)[0][0] for k, c in cont.items()}
+
+
+def convencoes(t):
+    """grafia do texto de trabalho: apóstrofo tipográfico e espaço antes de ; : ! ?"""
+    t = t.replace("'", '’')
+    t = re.sub(r'\bM\. ?F\.', 'M.F.', t)  # o texto de trabalho escreve "M.F."
+    t = re.sub(r'\s*([;:!?])', r' \1', t)
+    return re.sub(r'\s+', ' ', t).strip()
+
+
+SUPERFICIES = set()
+
+
+def proposta(palavras_ocr, superficie):
+    """leitura de 1883 proposta: palavras do OCR, com a grafia (acentos) do vocabulário quando reconhecida
+    (só quando a forma lida pelo OCR não existe no vocabulário: "a" fica "a", não vira "à")"""
+    if not SUPERFICIES:
+        for f in os.listdir(os.path.join(V, 'frances')):
+            if f.startswith('v') and not f.startswith('v00'):
+                SUPERFICIES.update(m.group(0).lower() for m in LETRAS.finditer(open(os.path.join(V, 'frances', f), encoding='utf-8').read()))
+    out = []
+    for w in palavras_ocr:
+        def troca(m):
+            s = m.group(0)
+            n = C.norm_palavra(s)
+            if n in superficie and not s.isdigit() and s.lower() not in SUPERFICIES:
+                f = superficie[n]
+                if s.isupper() and len(s) > 1:
+                    return f.upper()
+                return f[0].upper() + f[1:] if s[0].isupper() else f
+            return s
+        out.append(LETRAS.sub(troca, w['t']))
+    return convencoes(' '.join(out))
+
+
+def so_pontuacao(t):
+    return not LETRAS.search(t) and not t.startswith('[^')
+
+
+def classificar_op(op, ta, tb):
+    """mesma triagem de colacionar_1883: devolve None (ruído) ou o tipo"""
+    limpo_b = [w for w in tb if not C.lixo(w)]
+    if op == 'replace' and len(ta) == len(tb) and all(C.parecida(x, y) for x, y in zip(ta, tb)):
+        return None
+    if op == 'replace' and (C.mesmo_texto(ta, tb) or (abs(len(ta) - len(tb)) <= 2 and C.difflib.SequenceMatcher(None, ''.join(ta), ''.join(tb)).ratio() >= 0.75)):
+        return None
+    if op == 'replace' and any(w not in C.VOCABULARIO for w in tb) and len(tb) <= 3 and len(ta) <= 3:
+        return None
+    if op == 'insert':
+        if tb and len(tb) < 6 and all(w in C.VOCABULARIO and not C.lixo(w) for w in tb):
+            return 'variante-pequena' if len(tb) == 1 else 'variante'  # palavras que só 1883 tem
+        conhecidas = [w for w in limpo_b if w in C.VOCABULARIO]
+        if len(conhecidas) < 6 or len(conhecidas) < 0.7 * len(limpo_b):
+            return None
+        return 'falta-na-transcricao'
+    if op == 'delete':
+        return 'variante-pequena' if len(ta) <= 1 else ('variante' if len(ta) < 6 else 'falta-em-1883')
+    if not limpo_b:
+        return None
+    return 'variante' if max(len(ta), len(tb)) < 6 else 'trecho-divergente'
+
+
+def recortar(a, b, n=3):
+    """posição, no OCR, do começo e do fim do sermão: a primeira sequência de n palavras iguais
+    entre as 12 primeiras do texto de trabalho, e a última entre as 12 últimas"""
+    ini, fim = 0, len(b)
+    achou = False
+    for k in range(0, 12):
+        alvo = a[k:k + n]
+        for j in range(len(b) - n + 1):
+            if b[j:j + n] == alvo:
+                ini, achou = max(0, j - k), True
+                break
+        if achou:
+            break
+    achou = False
+    for k in range(0, 12):
+        alvo = a[len(a) - n - k:len(a) - k]
+        for j in range(len(b) - n, ini, -1):
+            if b[j:j + n] == alvo:
+                fim, achou = min(len(b), j + n + k), True
+                break
+        if achou:
+            break
+    return ini, fim
+
+
+def montar_itens(cod, partes, doc, pags, superficie, n_ini):
+    tt = tokens_trans(partes)
+    pal = palavras_1883(doc, pags[0], pags[1])
+    to = tokens_ocr(pal)
+    a = [x['n'] for x in tt]
+    b_todo = [x['n'] for x in to]
+    j0, j9 = recortar(a, b_todo)
+    to = to[j0:j9]
+    b = b_todo[j0:j9]
+    sm = C.difflib.SequenceMatcher(None, a, b, autojunk=False)
+    ops = []
+    for op, i1, i2, j1, j2 in sm.get_opcodes():
+        if op == 'equal':
+            ops.append(['equal', i1, i2, j1, j2, None])
+            continue
+        tipo = classificar_op(op, a[i1:i2], b[j1:j2])
+        ops.append([op, i1, i2, j1, j2, tipo])
+    # junta diferenças vizinhas (separadas por até 2 palavras iguais, no mesmo bloco)
+    grupos = []
+    for k, o in enumerate(ops):
+        if o[0] == 'equal' or o[5] is None:
+            continue
+        if grupos:
+            g = grupos[-1]
+            entre = ops[g['ult'] + 1:k]
+            if (all(e[0] == 'equal' for e in entre) and sum(e[2] - e[1] for e in entre) <= 2
+                    and tt[min(o[1], len(tt) - 1)]['parte'] == tt[min(g['i1'], len(tt) - 1)]['parte']):
+                g.update(i2=o[2], j2=o[4], ult=k, tipos=g['tipos'] + [o[5]])
+                continue
+        grupos.append({'i1': o[1], 'i2': o[2], 'j1': o[3], 'j2': o[4], 'ult': k, 'tipos': [o[5]]})
+    itens = []
+    for g in grupos:
+        i1, i2, j1, j2 = g['i1'], g['i2'], g['j1'], g['j2']
+        tipos = g['tipos']
+        tipo = tipos[0] if len(tipos) == 1 else ('trecho-divergente' if max(i2 - i1, j2 - j1) >= 6 else 'variante')
+        # palavras inteiras: se o trecho começa ou termina no meio de uma palavra (de um lado ou do outro),
+        # estende-o pelas partes iguais da palavra ("tombez sur nous" × "tombez-nous dessus")
+        def mesma_palavra_t(x, y):
+            return 0 <= x < len(tt) and 0 <= y < len(tt) and tt[x]['parte'] == tt[y]['parte'] and tt[x]['ini'] == tt[y]['ini']
+        def mesma_palavra_o(x, y):
+            return 0 <= x < len(to) and 0 <= y < len(to) and to[x]['w'] == to[y]['w']
+        while i1 > 0 and j1 > 0 and a[i1 - 1] == b[j1 - 1] and (mesma_palavra_t(i1 - 1, i1) or mesma_palavra_o(j1 - 1, j1)):
+            i1, j1 = i1 - 1, j1 - 1
+        while i2 < len(tt) and j2 < len(to) and a[i2] == b[j2] and (mesma_palavra_t(i2 - 1, i2) or mesma_palavra_o(j2 - 1, j2)):
+            i2, j2 = i2 + 1, j2 + 1
+        if i2 > i1:
+            parte = tt[i1]['parte']
+            ini = tt[i1]['ini']
+            fim = max(x['fim'] for x in tt[i1:i2] if x['parte'] == parte)
+        else:  # só em 1883: entra antes da palavra i1 (ou depois da última)
+            if i1 < len(tt):
+                ref = tt[i1]
+                parte, ini, fim = ref['parte'], ref['ini'], ref['ini']
+            else:
+                ref = tt[-1]
+                parte, ini, fim = ref['parte'], ref['fim'], ref['fim']
+        txt = partes[parte]
+        # pontuação solta logo depois do trecho entra no trecho
+        if fim > ini:
+            m = re.match(r'(\s+[^\sA-Za-zÀ-ÖØ-öø-ÿŒœÆæ0-9\[]+)+', txt[fim:])
+            if m:
+                fim += m.end()
+        if j2 > j1:
+            wc, wd = to[j1]['w'], to[j2 - 1]['w']
+            while wd + 1 < len(pal) and so_pontuacao(pal[wd + 1]['t']):
+                wd += 1
+            pal_ocr = pal[wc:wd + 1]
+            ponto = None
+        else:
+            wc = to[j1]['w'] if j1 < len(to) else to[-1]['w'] + 1
+            wd = wc - 1
+            pal_ocr = []
+            ponto = wc - 1  # a diferença fica entre a palavra wc-1 e a wc
+        ctx0, ctx1 = max(0, min(wc, wd + 1) - 1), min(len(pal) - 1, max(wd, wc) + 1)
+        rot = txt.split('\n')[0]
+        com = len(rot) + 1
+        itens.append({'id': '%s-%03d' % (cod, n_ini + len(itens) + 1), 'codigo': cod, 'tipo': tipo, 'parte': parte, 'bloco': rot,
+                      'ini': ini, 'fim': fim, 'antes': txt[ini:fim],
+                      'ocr': ' '.join(w['t'] for w in pal_ocr),
+                      'proposta': proposta(pal_ocr, superficie) if pal_ocr else '',
+                      'ctx_trabalho': [txt[max(com, ini - 70):ini].replace('\n', ' '), txt[fim:fim + 70].replace('\n', ' ')],
+                      'ctx_ocr': [' '.join(w['t'] for w in pal[ctx0:min(wc, wd + 1)]), ' '.join(w['t'] for w in pal[max(wd, wc - 1) + 1:ctx1 + 1])],
+                      'marcar': [[p, list(bb)] for w in pal_ocr for p, bb in [(w['p'], x) for x in w['bbox']]],
+                      'ponto': ([pal[ponto]['p'], list(pal[ponto]['bbox'][-1])] if ponto is not None and 0 <= ponto < len(pal) else None),
+                      'recorte': [[w['p'], list(x)] for w in pal[ctx0:ctx1 + 1] for x in w['bbox']],
+                      'padrao': '1883' if pal_ocr else 'manter'})
+    return itens
+
+
+def preparar(tomo, saida):
+    from collections import Counter
+    os.makedirs(saida, exist_ok=True)
+    cat = json.load(open(os.path.join(V, 'catalogo.json'), encoding='utf-8'))['sermoes']
+    for f in os.listdir(os.path.join(V, 'frances')):
+        if f.startswith('v') and not f.startswith('v00'):
+            for m in LETRAS.finditer(open(os.path.join(V, 'frances', f), encoding='utf-8').read()):
+                C.VOCABULARIO.add(C.norm_palavra(m.group(0)))
+    superficie = vocabulario_superficie()
+    pdf = [n for n in os.listdir(PDF) if n.startswith('Sermons_du_venerable') and '(tome_%d)' % tomo in n][0]
+    doc = pymupdf.open(os.path.join(PDF, pdf))
+    itens = []
+    for s in cat:
+        if s['tomo'] != tomo or s['inedito']:
+            continue
+        itens += montar_itens(s['codigo'], ler_sermao(s['codigo']), doc, s['paginas_1883_pdf'], superficie, 0)
+    json.dump(itens, open(os.path.join(saida, 'itens.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    folhas = desenhar(doc, itens, saida)
+    print('itens:', len(itens), dict(Counter(i['tipo'] for i in itens)), '| folhas:', folhas)
+
+
+def desenhar(doc, itens, saida, altura=2000, prefixo='folha'):
+    from PIL import Image, ImageDraw, ImageFont
+    fonte = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf', 16)
+    fonte_b = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 16)
+    LARG, ZOOM = 1100, 1.6
+    blocos = []
+    for it in itens:
+        por_pag = {}
+        for p, bb in it['recorte'] + it['marcar'] + ([it['ponto']] if it['ponto'] else []):
+            por_pag.setdefault(p, []).append(bb)
+        imgs = []
+        for p, bbs in sorted(por_pag.items()):
+            pg = doc[p - 1]
+            y0, y1 = max(0, min(b[1] for b in bbs) - 3), min(pg.rect.height, max(b[3] for b in bbs) + 3)
+            clip = pymupdf.Rect(0, y0, pg.rect.width, y1)
+            pix = pg.get_pixmap(matrix=pymupdf.Matrix(ZOOM, ZOOM), clip=clip)
+            im = Image.frombytes('RGB', (pix.width, pix.height), pix.samples)
+            d = ImageDraw.Draw(im)
+            for q, b in it['marcar']:
+                if q == p:
+                    d.rectangle([(b[0] - 2) * ZOOM, (b[1] - y0 - 1) * ZOOM, (b[2] + 2) * ZOOM, (b[3] - y0 + 1) * ZOOM], outline=(220, 0, 0), width=2)
+            if it['ponto'] and it['ponto'][0] == p:
+                b = it['ponto'][1]
+                d.rectangle([(b[2] + 1) * ZOOM, (b[1] - y0) * ZOOM, (b[2] + 4) * ZOOM, (b[3] - y0) * ZOOM], fill=(0, 90, 255))
+            if im.width > LARG:
+                im = im.resize((LARG, int(im.height * LARG / im.width)))
+            imgs.append(im)
+        def corta(s, n):
+            return s if len(s) <= n else s[:n - 1] + '…'
+        l1 = '%s  [%s] %s · pág. %s' % (it['id'], it['tipo'], it['bloco'], ','.join(str(p) for p in sorted(por_pag)))
+        l2 = 'T: …%s⟦%s⟧%s…' % (corta(it['ctx_trabalho'][0], 40)[-40:], it['antes'] or '∅', corta(it['ctx_trabalho'][1], 40))
+        l3 = '1883 → «%s»' % (it['proposta'] or '∅ (nada)')
+        h = 22 * 3 + 6 + sum(im.height for im in imgs) + 6
+        bloco = Image.new('RGB', (LARG, h), 'white')
+        d = ImageDraw.Draw(bloco)
+        d.text((6, 2), l1, fill=(0, 0, 160), font=fonte_b)
+        d.text((6, 24), corta(l2, 125), fill=(150, 0, 0), font=fonte)
+        d.text((6, 46), corta(l3, 125), fill=(0, 110, 0), font=fonte_b)
+        y = 70
+        for im in imgs:
+            bloco.paste(im, (0, y))
+            y += im.height
+        d.line([(0, h - 2), (LARG, h - 2)], fill=(90, 90, 90), width=3)
+        blocos.append(bloco)
+    grupos, atual = [], []
+    for b in blocos:
+        if atual and sum(x.height for x in atual) + b.height > altura:
+            grupos.append(atual)
+            atual = []
+        atual.append(b)
+    if atual:
+        grupos.append(atual)
+    n = 0
+    indice = []
+    for grupo in grupos:
+        folha = Image.new('RGB', (LARG, sum(b.height for b in grupo)), 'white')
+        y = 0
+        for b in grupo:
+            folha.paste(b, (0, y))
+            y += b.height
+        n += 1
+        folha.save(os.path.join(saida, '%s-%03d.png' % (prefixo, n)))
+    k = 0
+    for i, grupo in enumerate(grupos, 1):
+        indice.append({'folha': i, 'itens': [it['id'] for it in itens[k:k + len(grupo)]]})
+        k += len(grupo)
+    json.dump(indice, open(os.path.join(saida, prefixo + 's.json'), 'w'), indent=0)
+    return n
+
+
+def ler_decisoes(arq):
+    """decisões em TSV: id, ação (A, M, T, S, X, D) e até dois argumentos (\n nos argumentos = quebra de linha)"""
+    dec = {}
+    for linha in open(arq, encoding='utf-8'):
+        linha = linha.rstrip('\n')
+        if not linha or linha.startswith('#'):
+            continue
+        campos = linha.split('\t')
+        args = [c.replace('\\n', '\n') for c in campos[2:]]
+        assert campos[0] not in dec, 'decisão repetida: ' + campos[0]
+        dec[campos[0]] = {'acao': campos[1], 'args': args}
+    return dec
+
+
+MOTIVOS = {
+    'A': 'leitura de 1883, conferida na imagem da página',
+    'T': 'leitura de 1883 conferida na imagem (o OCR errou; o texto foi tirado da imagem)',
+    'S': 'leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho',
+    'M': 'o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR)',
+    'X': 'resolvido junto com outro item',
+    'D': 'em dúvida: mantido o texto de trabalho até decisão do responsável',
+}
+CHAMADA = re.compile(r'\[\^[\d?]+\]')
+
+
+def aplicar(tomo, saida, arq_decisoes, destino=None):
+    itens = json.load(open(os.path.join(saida, 'itens.json'), encoding='utf-8'))
+    dec = ler_decisoes(arq_decisoes)
+    sem = [it['id'] for it in itens if it['id'] not in dec]
+    sobra = [k for k in dec if k not in {it['id'] for it in itens}]
+    assert not sobra, 'decisões de itens que não existem: %s' % sobra
+    if sem:
+        print('itens sem decisão:', len(sem), sem[:5])
+        return
+    por_sermao = {}
+    for it in itens:
+        por_sermao.setdefault(it['codigo'], []).append(it)
+    registro = []
+    erros = []
+    for cod, lista in por_sermao.items():
+        partes = ler_sermao(cod)
+        base = [0]
+        for p in partes[:-1]:
+            base.append(base[-1] + len(p) + 2)
+        texto = '\n\n'.join(partes)
+        ops = []
+        for it in lista:
+            d = dec[it['id']]
+            a, args = d['acao'], d['args']
+            ini, fim = base[it['parte']] + it['ini'], base[it['parte']] + it['fim']
+            reg = {'id': it['id'], 'codigo': cod, 'bloco': it['bloco'], 'tipo': it['tipo'], 'acao': a,
+                   'paginas_1883_pdf': sorted({p for p, _ in it['recorte'] + it['marcar']})}
+            if a in ('M', 'X', 'D'):
+                reg.update(antes=it['antes'], depois=it['antes'], ocr=it['ocr'])
+                reg['motivo'] = MOTIVOS[a] + ((': ' + args[0]) if args and args[0] else '')
+                registro.append(reg)
+                continue
+            if a == 'S':
+                de, para = args[0], args[1]
+                achados = [m.start() for m in re.finditer(re.escape(de), texto)]
+                if not achados:
+                    erros.append('%s: trecho não encontrado: %r' % (it['id'], de))
+                    continue
+                pos = min(achados, key=lambda x: abs(x - ini))
+                if abs(pos - ini) > 600:
+                    erros.append('%s: trecho longe do item (%d)' % (it['id'], pos - ini))
+                    continue
+                ini, fim, novo = pos, pos + len(de), para
+                reg['antes'], reg['depois'] = de, para
+            else:
+                novo = args[0] if a == 'T' else it['proposta']
+                if ini == fim and novo:
+                    novo = novo + ' '
+                reg['antes'], reg['depois'] = it['antes'], (args[0] if a == 'T' else it['proposta'])
+            faltam = [c for c in CHAMADA.findall(texto[ini:fim]) if c not in novo]
+            if faltam:
+                erros.append('%s: a troca apagaria a chamada de nota %s' % (it['id'], faltam))
+                continue
+            reg['ocr'] = it['ocr']
+            reg['motivo'] = MOTIVOS[a] + ((': ' + args[2]) if a == 'S' and len(args) > 2 else (': ' + args[1]) if a == 'T' and len(args) > 1 else '')
+            ops.append((ini, fim, novo, it['id']))
+            registro.append(reg)
+        ops.sort(reverse=True)
+        limite = len(texto) + 1
+        for ini, fim, novo, iid in ops:
+            if fim > limite:
+                erros.append('%s: troca sobreposta a outra' % iid)
+                continue
+            texto = texto[:ini] + novo + texto[fim:]
+            limite = ini
+        # espaços que sobram das trocas
+        texto = re.sub(r'[  ]{2,}', ' ', texto)
+        texto = re.sub(r' +([,.])', r'\1', texto)
+        texto = re.sub(r'(?m)^ +| +$', '', texto)
+        texto = re.sub(r'\n{3,}', '\n\n', texto)
+        if not texto.endswith('\n'):
+            texto += '\n'
+        alvo = destino or os.path.join(V, 'frances')
+        os.makedirs(alvo, exist_ok=True)
+        open(os.path.join(alvo, cod + '.txt'), 'w', encoding='utf-8').write(texto)
+    if erros:
+        print('\n'.join(erros))
+        return
+    registro.sort(key=lambda r: r['id'])
+    if destino is None:
+        os.makedirs(os.path.join(V, 'revisao-1883'), exist_ok=True)
+        arq = os.path.join(V, 'revisao-1883', 'tomo%d.json' % tomo)
+    else:
+        arq = os.path.join(destino, 'tomo%d.json' % tomo)
+    json.dump({'_leia': ['Revisão do texto francês pela edição de 1883 (edição de referência), tomo %d.' % tomo,
+                         'Cada item é uma diferença achada na conferência do texto de trabalho (transcrição da edição de 1893) com a digitalização de 1883, conferida na imagem da página.',
+                         'acao: A = leitura de 1883 aplicada; T = leitura de 1883 tirada da imagem (o OCR errou); S = trecho trocado pela leitura de 1883 com a pontuação de 1883; M = mantido (o texto de trabalho já está de acordo com 1883; a diferença é erro do OCR); X = resolvido junto com outro item; D = em dúvida (mantido até decisão).',
+                         '"antes" é a leitura do texto de trabalho (1893): quando foi trocada, fica aqui como variante. "ocr" é o que o OCR leu em 1883. "paginas_1883_pdf" são as páginas do PDF de 1883.'],
+               'itens': registro}, open(arq, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    from collections import Counter
+    print('aplicado:', dict(Counter(r['acao'] for r in registro)))
+
+
+if __name__ == '__main__':
+    if sys.argv[1] == 'preparar':
+        preparar(int(sys.argv[2]), sys.argv[3])
+    elif sys.argv[1] == 'aplicar':
+        aplicar(int(sys.argv[2]), sys.argv[3], sys.argv[4], sys.argv[5] if len(sys.argv) > 5 else None)

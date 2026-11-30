@@ -88,7 +88,17 @@ def juntar(linhas):
             txt += s
         else:
             txt += ' ' + s
-    return re.sub(r'[  ]{2,}', ' ', txt).strip()
+    return re.sub(r'[  ]{2,}', ' ', glifos(txt)).strip()
+
+
+def glifos(txt):
+    """A transcrição usa um glifo da fonte Times-Roman sem correspondência Unicode (sai como U+0000; no
+    PDF não aparece) depois de números: é o sinal de ordinal. Lido como ° depois de algarismo ("1°") e
+    como "e" depois de numeral romano ("XXIIIe dimanche"); "!" seguido dele é o algarismo 1 trocado."""
+    txt = re.sub(r'([0-9])\x00', r'\1°', txt)
+    txt = re.sub(r'\b([IVXLC]+)\x00', r'\1e', txt)
+    txt = txt.replace('!\x00', '1°')
+    return re.sub(r'\x00\s*', '', txt)
 
 
 NOEL_II = re.compile(r'^(POUR LE JOUR DE NOËL)(\(DEUXIÈME SERMON\))(\[\^[\d.]+\])?(Sur le Mystère)(.*)$')
