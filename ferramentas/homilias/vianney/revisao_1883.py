@@ -195,6 +195,23 @@ def classificar_op(op, ta, tb):
     return 'variante' if max(len(ta), len(tb)) < 6 else 'trecho-divergente'
 
 
+def palavra_trocada(op, ta, tb):
+    """segunda passada: troca curta entre palavras reais, que a triagem da primeira passada tomou por ruído do OCR
+    (nous × vous, le × les, notre × votre...). Fica de fora o que o OCR explica: as mesmas letras com junção ou
+    separação de palavras, e as trocas de letras que ele costuma confundir (classe_ocr)."""
+    if op != 'replace' or classificar_op(op, ta, tb) is not None:
+        return None
+    if not (len(ta) <= 3 and len(tb) <= 3):
+        return None
+    if not all(w in C.VOCABULARIO and not C.lixo(w) for w in ta + tb):
+        return None
+    def classe(x):  # outras confusões do OCR desta digitalização: cl × d, j × l, ii × il
+        return C.classe_ocr(x.replace('cl', 'd').replace('j', 'l').replace('ii', 'il'))
+    if ''.join(ta) == ''.join(tb) or classe(''.join(ta)) == classe(''.join(tb)):
+        return None
+    return 'palavra-trocada'
+
+
 def recortar(a, b, n=3):
     """posição, no OCR, do começo e do fim do sermão: a primeira sequência de n palavras iguais
     entre as 12 primeiras do texto de trabalho, e a última entre as 12 últimas"""
@@ -221,7 +238,7 @@ def recortar(a, b, n=3):
     return ini, fim
 
 
-def montar_itens(cod, partes, doc, pags, superficie, n_ini):
+def montar_itens(cod, partes, doc, pags, superficie, n_ini, passada='a'):
     tt = tokens_trans(partes)
     texto = '\n\n'.join(partes)
     base = [0]
@@ -240,7 +257,7 @@ def montar_itens(cod, partes, doc, pags, superficie, n_ini):
         if op == 'equal':
             ops.append(['equal', i1, i2, j1, j2, None])
             continue
-        tipo = classificar_op(op, a[i1:i2], b[j1:j2])
+        tipo = classificar_op(op, a[i1:i2], b[j1:j2]) if passada == 'a' else palavra_trocada(op, a[i1:i2], b[j1:j2])
         ops.append([op, i1, i2, j1, j2, tipo])
     # junta diferenças vizinhas (separadas por até 2 palavras iguais, no mesmo bloco)
     grupos = []
@@ -302,7 +319,7 @@ def montar_itens(cod, partes, doc, pags, superficie, n_ini):
         ctx0, ctx1 = max(0, min(wc, wd + 1) - 1), min(len(pal) - 1, max(wd, wc) + 1)
         rot = txt.split('\n')[0]
         com = len(rot) + 1
-        itens.append({'id': '%s-%03d' % (cod, n_ini + len(itens) + 1), 'codigo': cod, 'tipo': tipo, 'parte': parte, 'bloco': rot,
+        itens.append({'id': '%s-%s%03d' % (cod, '' if passada == 'a' else passada, n_ini + len(itens) + 1), 'codigo': cod, 'tipo': tipo, 'parte': parte, 'bloco': rot,
                       'atravessa': '\n\n' in txt[ini:fim],
                       'ini': ini, 'fim': fim, 'antes': txt[ini:fim],
                       'ocr': ' '.join(w['t'] for w in pal_ocr),
@@ -316,7 +333,7 @@ def montar_itens(cod, partes, doc, pags, superficie, n_ini):
     return itens
 
 
-def preparar(tomo, saida):
+def preparar(tomo, saida, passada='a'):
     from collections import Counter
     os.makedirs(saida, exist_ok=True)
     cat = json.load(open(os.path.join(V, 'catalogo.json'), encoding='utf-8'))['sermoes']
@@ -331,7 +348,7 @@ def preparar(tomo, saida):
     for s in cat:
         if s['tomo'] != tomo or s['inedito']:
             continue
-        itens += montar_itens(s['codigo'], ler_sermao(s['codigo']), doc, s['paginas_1883_pdf'], superficie, 0)
+        itens += montar_itens(s['codigo'], ler_sermao(s['codigo']), doc, s['paginas_1883_pdf'], superficie, 0, passada)
     json.dump(itens, open(os.path.join(saida, 'itens.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     folhas = desenhar(doc, itens, saida)
     print('itens:', len(itens), dict(Counter(i['tipo'] for i in itens)), '| folhas:', folhas)
@@ -566,7 +583,7 @@ def catalogo(tomo):
 
 if __name__ == '__main__':
     if sys.argv[1] == 'preparar':
-        preparar(int(sys.argv[2]), sys.argv[3])
+        preparar(int(sys.argv[2]), sys.argv[3], sys.argv[4] if len(sys.argv) > 4 else 'a')
     elif sys.argv[1] == 'aplicar':
         aplicar(int(sys.argv[2]), sys.argv[3], sys.argv[4], sys.argv[5] if len(sys.argv) > 5 else None)
     elif sys.argv[1] == 'catalogo':
