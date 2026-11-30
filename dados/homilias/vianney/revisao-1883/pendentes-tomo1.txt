@@ -3,3 +3,5 @@
 - notas: v10 «Note du Vén.» × «Note du Saint»; conferir notas do tomo 1 e Notes justificatives
 - v11 epígrafe: 1883 «Ubi erit fletus», Vulgata e texto de trabalho «Ibi»: decisão do responsável
 - segunda passada: trocas de uma palavra que o filtro de ruído escondeu (nous/vous, notre/votre, le/les…), p.ex. v11 «votre sentence» × 1883 «notre sentence»: gerar itens e conferir na imagem
+- v21 «approcher de lui 2.»: chamada de nota digitada como número solto no texto de trabalho (verificar na etapa das notas)
+- v16: a revisão abre um parágrafo novo («En troisième lieu…»), como em 1883; conferir a numeração dos parágrafos e as traduções/sumário que dependam dela

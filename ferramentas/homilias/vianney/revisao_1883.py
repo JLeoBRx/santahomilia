@@ -495,13 +495,18 @@ def aplicar(tomo, saida, arq_decisoes, destino=None):
             if fim > limite:
                 erros.append('%s: troca sobreposta a outra' % iid)
                 continue
-            texto = texto[:ini] + novo + texto[fim:]
+            esq, dir_ = texto[:ini], texto[fim:]
+            if not novo.strip():  # trecho apagado: tira um dos dois espaços que ficariam juntos
+                novo = ''
+                if esq.endswith(' ') and (dir_.startswith(' ') or dir_[:1] in (',', '.', '\n')):
+                    esq = esq[:-1]
+                elif esq.endswith('\n') and dir_.startswith(' '):
+                    dir_ = dir_[1:]
+            texto = esq + novo + dir_
             limite = ini
-        # espaços que sobram das trocas
-        texto = re.sub(r'[  ]{2,}', ' ', texto)
-        texto = re.sub(r' +([,.])', r'\1', texto)
-        texto = re.sub(r'(?m)^ +| +$', '', texto)
-        texto = re.sub(r'\n{3,}', '\n\n', texto)
+        # parágrafos novos (abertos por uma troca, como em 1883) e renumeração em sequência
+        contador = iter(range(1, 10000))
+        texto = re.sub(r'(?m)^@paragrafo \d+$', lambda m: '@paragrafo %d' % next(contador), texto)
         if not texto.endswith('\n'):
             texto += '\n'
         alvo = destino or os.path.join(V, 'frances')
@@ -511,11 +516,12 @@ def aplicar(tomo, saida, arq_decisoes, destino=None):
         print('\n'.join(erros))
         return
     registro.sort(key=lambda r: r['id'])
+    nome = os.path.basename(arq_decisoes).replace('decisoes-', 'registro-').rsplit('.', 1)[0] + '.json'
     if destino is None:
         os.makedirs(os.path.join(V, 'revisao-1883'), exist_ok=True)
-        arq = os.path.join(V, 'revisao-1883', 'tomo%d.json' % tomo)
+        arq = os.path.join(V, 'revisao-1883', nome)
     else:
-        arq = os.path.join(destino, 'tomo%d.json' % tomo)
+        arq = os.path.join(destino, nome)
     json.dump({'_leia': ['Revisão do texto francês pela edição de 1883 (edição de referência), tomo %d.' % tomo,
                          'Cada item é uma diferença achada na conferência do texto de trabalho (transcrição da edição de 1893) com a digitalização de 1883, conferida na imagem da página.',
                          'acao: A = leitura de 1883 aplicada; T = leitura de 1883 tirada da imagem (o OCR errou); S = trecho trocado pela leitura de 1883 com a pontuação de 1883; M = mantido (o texto de trabalho já está de acordo com 1883; a diferença é erro do OCR); X = resolvido junto com outro item; D = em dúvida (mantido até decisão).',
@@ -525,8 +531,43 @@ def aplicar(tomo, saida, arq_decisoes, destino=None):
     print('aplicado:', dict(Counter(r['acao'] for r in registro)))
 
 
+def catalogo(tomo):
+    """depois de aplicar: atualiza no catálogo as contagens (parágrafos, notas, palavras) dos sermões revistos,
+    registra o estado da revisão e troca a linha @conferencia do cabeçalho de cada arquivo"""
+    from collections import Counter, OrderedDict
+    arq_cat = os.path.join(V, 'catalogo.json')
+    cat = json.load(open(arq_cat, encoding='utf-8'), object_pairs_hook=OrderedDict)
+    regs = []
+    for nome in sorted(os.listdir(os.path.join(V, 'revisao-1883'))):
+        if nome.startswith('registro-tomo%d' % tomo) and nome.endswith('.json'):
+            regs.append(('revisao-1883/' + nome, json.load(open(os.path.join(V, 'revisao-1883', nome), encoding='utf-8'))['itens']))
+    for s in cat['sermoes']:
+        if s['tomo'] != tomo or s['inedito']:
+            continue
+        cod = s['codigo']
+        arq = os.path.join(V, 'frances', cod + '.txt')
+        t = open(arq, encoding='utf-8').read()
+        linha = '@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (%s)' % ', '.join(n for n, _ in regs)
+        t = re.sub(r'(?m)^@conferencia .*$', linha, t, count=1)
+        open(arq, 'w', encoding='utf-8').write(t)
+        pars = re.findall(r'(?m)^@paragrafo \d+\n(.*)$', t)
+        s['paragrafos'] = len(pars)
+        s['notas'] = len(re.findall(r'(?m)^@nota \d+$', t))
+        s['palavras'] = len(re.findall(r"[A-Za-zÀ-ÖØ-öø-ÿŒœÆæ]+", ' '.join(pars)))
+        cont = Counter(r['acao'] for _, rr in regs for r in rr if r['codigo'] == cod)
+        s['revisao_1883'] = OrderedDict([('estado', 'aplicada'), ('registros', [n for n, _ in regs]),
+                                         ('diferencas_conferidas', sum(cont.values())),
+                                         ('trocadas', cont['A'] + cont['T'] + cont['S']),
+                                         ('mantidas_ruido_do_ocr', cont['M']), ('agrupadas', cont['X']), ('em_duvida', cont['D'])])
+    json.dump(cat, open(arq_cat, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    open(arq_cat, 'a', encoding='utf-8').write('\n')
+    print('catálogo atualizado (tomo %d)' % tomo)
+
+
 if __name__ == '__main__':
     if sys.argv[1] == 'preparar':
         preparar(int(sys.argv[2]), sys.argv[3])
     elif sys.argv[1] == 'aplicar':
         aplicar(int(sys.argv[2]), sys.argv[3], sys.argv[4], sys.argv[5] if len(sys.argv) > 5 else None)
+    elif sys.argv[1] == 'catalogo':
+        catalogo(int(sys.argv[2]))

@@ -132,6 +132,11 @@ def main():
     frente = [x for x in extraido if eh_frente(x)]
     assert len(sermoes) == 85, len(sermoes)
     os.makedirs(os.path.join(V, 'frances'), exist_ok=True)
+    # não reescreve textos já revistos pela edição de 1883 (revisao_1883.py): a revisão se perderia
+    revistos = [f for f in os.listdir(os.path.join(V, 'frances'))
+                if '@conferencia revisto' in open(os.path.join(V, 'frances', f), encoding='utf-8').read(2000)]
+    if revistos and '--sobrescrever-revistos' not in sys.argv:
+        sys.exit('frances/ tem %d textos já revistos por 1883 (%s...); use --sobrescrever-revistos só para refazer tudo e reaplicar as decisões' % (len(revistos), ', '.join(sorted(revistos)[:3])))
     catalogo, problemas = [], []
     ordem_tomo = Counter()
     for i, x in enumerate(sermoes, 1):
