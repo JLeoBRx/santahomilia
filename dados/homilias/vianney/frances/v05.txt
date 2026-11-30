@@ -3,7 +3,7 @@
 @ordem-no-tomo 5
 @edicao-de-referencia 1883
 @texto-de-trabalho transcrição digitada da edição de 1893 (uso interno)
-@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo1-b.json, revisao-1883/registro-tomo1.json)
+@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo1-b.json, revisao-1883/registro-tomo1-c.json, revisao-1883/registro-tomo1.json)
 @paragrafos divisão em parágrafos restaurada (a transcrição não a marca neste sermão); ver paragrafacao-restaurada.json
 
 @cabecalho

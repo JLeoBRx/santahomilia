@@ -1,0 +1,52 @@
+{
+ "_leia": [
+  "Revisão do texto francês pela edição de 1883 (edição de referência), tomo 1.",
+  "Cada item é uma diferença achada na conferência do texto de trabalho (transcrição da edição de 1893) com a digitalização de 1883, conferida na imagem da página.",
+  "acao: A = leitura de 1883 aplicada; T = leitura de 1883 tirada da imagem (o OCR errou); S = trecho trocado pela leitura de 1883 com a pontuação de 1883; M = mantido (o texto de trabalho já está de acordo com 1883; a diferença é erro do OCR); X = resolvido junto com outro item; D = em dúvida (mantido até decisão).",
+  "\"antes\" é a leitura do texto de trabalho (1893): quando foi trocada, fica aqui como variante. \"ocr\" é o que o OCR leu em 1883. \"paginas_1883_pdf\" são as páginas do PDF de 1883."
+ ],
+ "itens": [
+  {
+   "id": "v02-c001",
+   "codigo": "v02",
+   "bloco": "@paragrafo 9",
+   "tipo": "numeral",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    45
+   ],
+   "antes": "4° La pensée de l’éternité met le comble",
+   "depois": "3° La pensée de l’éternité met le comble",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: numeração de 1883, conferida na imagem"
+  },
+  {
+   "id": "v04-c002",
+   "codigo": "v04",
+   "bloco": "@paragrafo 29",
+   "tipo": "numeral",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    101
+   ],
+   "antes": "5° Nous avons dit que les indulgences",
+   "depois": "4° Nous avons dit que les indulgences",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: numeração de 1883, conferida na imagem"
+  },
+  {
+   "id": "v20-c003",
+   "codigo": "v20",
+   "bloco": "@paragrafo 8",
+   "tipo": "numeral",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    375
+   ],
+   "antes": "3° Troisième condition de la contrition",
+   "depois": "Troisième condition de la contrition",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: numeração de 1883, conferida na imagem"
+  }
+ ]
+}

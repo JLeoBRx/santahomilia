@@ -3,7 +3,7 @@
 @ordem-no-tomo 2
 @edicao-de-referencia 1883
 @texto-de-trabalho transcrição digitada da edição de 1893 (uso interno)
-@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo1-b.json, revisao-1883/registro-tomo1.json)
+@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo1-b.json, revisao-1883/registro-tomo1-c.json, revisao-1883/registro-tomo1.json)
 
 @cabecalho
 1er DIMANCHE DE L’AVENT
@@ -40,7 +40,7 @@ Heureuse nouvelle, s’écria saint Jérôme, quand on vint lui annoncer qu’il
 2° Je dis que le jugement, bien loin de le jeter dans le désespoir, ne fait que le consoler. Il va trouver non un juge sévère, mais son père et son sauveur : Oui, son père, qui l’attend pour lui ouvrir les entrailles de sa miséricorde, afin de le recevoir dans son sein paternel ; qui va, dis-je, manifester à la face de tout l’univers toutes ses larmes, ses pénitences et toutes les bonnes œuvres qu’il a faites pendant tous les jours de sa vie ;
 
 @paragrafo 9
-4° La pensée de l’éternité met le comble à sa joie. Si son bonheur est infini dans ses douceurs et ses grandeurs, l’éternité lui assure qu’il ne finira jamais. Que cette pensée, M.F., doit nous encourager à bien servir le bon Dieu et à supporter avec patience toutes les misères de la vie, puisque, une fois dans le ciel, nous n’en sortirons jamais ! Hélas ! M.F., toutes les misères de ce monde passent, tout cela ne dure qu’un moment, au lieu que la récompense durera toujours. Courage ! nous dit saint Paul, tout à l’heure nous serons au bout de la route.
+3° La pensée de l’éternité met le comble à sa joie. Si son bonheur est infini dans ses douceurs et ses grandeurs, l’éternité lui assure qu’il ne finira jamais. Que cette pensée, M.F., doit nous encourager à bien servir le bon Dieu et à supporter avec patience toutes les misères de la vie, puisque, une fois dans le ciel, nous n’en sortirons jamais ! Hélas ! M.F., toutes les misères de ce monde passent, tout cela ne dure qu’un moment, au lieu que la récompense durera toujours. Courage ! nous dit saint Paul, tout à l’heure nous serons au bout de la route.
 
 @paragrafo 10
 Mais pour un chrétien, M.F., qui a perdu de vue la pensée de ses fins dernières, ce n’est plus de même :

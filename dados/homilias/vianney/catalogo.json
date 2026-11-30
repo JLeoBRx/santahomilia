@@ -46,6 +46,7 @@
     "estado": "aplicada",
     "registros": [
      "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
      "revisao-1883/registro-tomo1.json"
     ],
     "diferencas_conferidas": 106,
@@ -95,10 +96,11 @@
     "estado": "aplicada",
     "registros": [
      "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
      "revisao-1883/registro-tomo1.json"
     ],
-    "diferencas_conferidas": 117,
-    "trocadas": 116,
+    "diferencas_conferidas": 118,
+    "trocadas": 117,
     "mantidas_ruido_do_ocr": 1,
     "agrupadas": 0,
     "em_duvida": 0
@@ -143,6 +145,7 @@
     "estado": "aplicada",
     "registros": [
      "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
      "revisao-1883/registro-tomo1.json"
     ],
     "diferencas_conferidas": 101,
@@ -191,10 +194,11 @@
     "estado": "aplicada",
     "registros": [
      "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
      "revisao-1883/registro-tomo1.json"
     ],
-    "diferencas_conferidas": 109,
-    "trocadas": 107,
+    "diferencas_conferidas": 110,
+    "trocadas": 108,
     "mantidas_ruido_do_ocr": 1,
     "agrupadas": 1,
     "em_duvida": 0
@@ -245,6 +249,7 @@
     "estado": "aplicada",
     "registros": [
      "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
      "revisao-1883/registro-tomo1.json"
     ],
     "diferencas_conferidas": 77,
@@ -293,6 +298,7 @@
     "estado": "aplicada",
     "registros": [
      "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
      "revisao-1883/registro-tomo1.json"
     ],
     "diferencas_conferidas": 51,
@@ -341,6 +347,7 @@
     "estado": "aplicada",
     "registros": [
      "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
      "revisao-1883/registro-tomo1.json"
     ],
     "diferencas_conferidas": 59,
@@ -389,6 +396,7 @@
     "estado": "aplicada",
     "registros": [
      "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
      "revisao-1883/registro-tomo1.json"
     ],
     "diferencas_conferidas": 59,
@@ -437,6 +445,7 @@
     "estado": "aplicada",
     "registros": [
      "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
      "revisao-1883/registro-tomo1.json"
     ],
     "diferencas_conferidas": 99,
@@ -485,6 +494,7 @@
     "estado": "aplicada",
     "registros": [
      "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
      "revisao-1883/registro-tomo1.json"
     ],
     "diferencas_conferidas": 66,
@@ -534,6 +544,7 @@
     "estado": "aplicada",
     "registros": [
      "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
      "revisao-1883/registro-tomo1.json"
     ],
     "diferencas_conferidas": 70,
@@ -581,6 +592,7 @@
     "estado": "aplicada",
     "registros": [
      "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
      "revisao-1883/registro-tomo1.json"
     ],
     "diferencas_conferidas": 68,
@@ -611,7 +623,7 @@
     147
    ],
    "paragrafos": 20,
-   "notas": 13,
+   "notas": 14,
    "palavras": 7731,
    "arquivo": "homilias/vianney/frances/v13",
    "colacao_1883": {
@@ -629,6 +641,7 @@
     "estado": "aplicada",
     "registros": [
      "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
      "revisao-1883/registro-tomo1.json"
     ],
     "diferencas_conferidas": 111,
@@ -701,6 +714,7 @@
     "estado": "aplicada",
     "registros": [
      "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
      "revisao-1883/registro-tomo1.json"
     ],
     "diferencas_conferidas": 42,
@@ -750,6 +764,7 @@
     "estado": "aplicada",
     "registros": [
      "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
      "revisao-1883/registro-tomo1.json"
     ],
     "diferencas_conferidas": 47,
@@ -821,6 +836,7 @@
     "estado": "aplicada",
     "registros": [
      "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
      "revisao-1883/registro-tomo1.json"
     ],
     "diferencas_conferidas": 13,
@@ -868,6 +884,7 @@
     "estado": "aplicada",
     "registros": [
      "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
      "revisao-1883/registro-tomo1.json"
     ],
     "diferencas_conferidas": 28,
@@ -915,10 +932,11 @@
     "estado": "aplicada",
     "registros": [
      "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
      "revisao-1883/registro-tomo1.json"
     ],
-    "diferencas_conferidas": 33,
-    "trocadas": 25,
+    "diferencas_conferidas": 34,
+    "trocadas": 26,
     "mantidas_ruido_do_ocr": 4,
     "agrupadas": 4,
     "em_duvida": 0
@@ -962,6 +980,7 @@
     "estado": "aplicada",
     "registros": [
      "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
      "revisao-1883/registro-tomo1.json"
     ],
     "diferencas_conferidas": 45,
@@ -1008,6 +1027,7 @@
     "estado": "aplicada",
     "registros": [
      "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
      "revisao-1883/registro-tomo1.json"
     ],
     "diferencas_conferidas": 20,

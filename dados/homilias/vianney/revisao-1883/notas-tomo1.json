@@ -1,0 +1,128 @@
+{
+ "_leia": [
+  "Notas editoriais da edição de 1883 (tomo 1, «Notes», p. 409–414 impressas; p. 427–432 do PDF), conferidas com as notas do texto de trabalho.",
+  "Todas estão no texto de trabalho como notas de rodapé, na redação da edição de 1893, exceto a nota M nº 2, que faltava e foi acrescentada (marcada «Note de l’édition de 1883»).",
+  "As notas de rodapé de 1883 dentro das páginas dos sermões («Note du Vén.») aparecem no texto de trabalho como «Note du Saint»."
+ ],
+ "notas": [
+  {
+   "nota_1883": "A nº 1",
+   "pagina_impressa_1883": 7,
+   "sermao": "v01",
+   "nota_no_texto": 1,
+   "estado": "presente no texto de trabalho como nota de rodapé (redação de 1893: «le Saint» em vez de «le Vénérable», com pequenos ajustes)"
+  },
+  {
+   "nota_1883": "A nº 2",
+   "pagina_impressa_1883": 13,
+   "sermao": "v01",
+   "nota_no_texto": 2,
+   "estado": "presente no texto de trabalho como nota de rodapé (redação de 1893: «le Saint» em vez de «le Vénérable», com pequenos ajustes)"
+  },
+  {
+   "nota_1883": "A nº 3",
+   "pagina_impressa_1883": 22,
+   "sermao": "v01",
+   "nota_no_texto": 3,
+   "estado": "presente no texto de trabalho como nota de rodapé (redação de 1893: «le Saint» em vez de «le Vénérable», com pequenos ajustes)"
+  },
+  {
+   "nota_1883": "D nº 1",
+   "pagina_impressa_1883": 68,
+   "sermao": "v04",
+   "nota_no_texto": 1,
+   "estado": "presente no texto de trabalho como nota de rodapé (redação de 1893: «le Saint» em vez de «le Vénérable», com pequenos ajustes)"
+  },
+  {
+   "nota_1883": "D nº 2",
+   "pagina_impressa_1883": 68,
+   "sermao": "v04",
+   "nota_no_texto": 2,
+   "estado": "presente no texto de trabalho como nota de rodapé (redação de 1893: «le Saint» em vez de «le Vénérable», com pequenos ajustes)"
+  },
+  {
+   "nota_1883": "D nº 3",
+   "pagina_impressa_1883": 79,
+   "sermao": "v04",
+   "nota_no_texto": 3,
+   "estado": "presente no texto de trabalho como nota de rodapé (redação de 1893: «le Saint» em vez de «le Vénérable», com pequenos ajustes)"
+  },
+  {
+   "nota_1883": "D nº 4",
+   "pagina_impressa_1883": 84,
+   "sermao": "v04",
+   "nota_no_texto": 6,
+   "estado": "presente no texto de trabalho como nota de rodapé (redação de 1893: «le Saint» em vez de «le Vénérable», com pequenos ajustes)"
+  },
+  {
+   "nota_1883": "D nº 4 (litanies de la sainte Vierge)",
+   "pagina_impressa_1883": 84,
+   "sermao": "v04",
+   "nota_no_texto": 7,
+   "estado": "presente no texto de trabalho como nota de rodapé (redação de 1893: «le Saint» em vez de «le Vénérable», com pequenos ajustes)"
+  },
+  {
+   "nota_1883": "G",
+   "pagina_impressa_1883": 137,
+   "sermao": "v07",
+   "nota_no_texto": 4,
+   "estado": "presente no texto de trabalho como nota de rodapé (redação de 1893: «le Saint» em vez de «le Vénérable», com pequenos ajustes)"
+  },
+  {
+   "nota_1883": "H",
+   "pagina_impressa_1883": 161,
+   "sermao": "v08",
+   "nota_no_texto": 7,
+   "estado": "presente no texto de trabalho como nota de rodapé (redação de 1893: «le Saint» em vez de «le Vénérable», com pequenos ajustes)"
+  },
+  {
+   "nota_1883": "I",
+   "pagina_impressa_1883": 189,
+   "sermao": "v09",
+   "nota_no_texto": 5,
+   "estado": "presente no texto de trabalho como nota de rodapé (redação de 1893: «le Saint» em vez de «le Vénérable», com pequenos ajustes)"
+  },
+  {
+   "nota_1883": "M nº 1",
+   "pagina_impressa_1883": 275,
+   "sermao": "v13",
+   "nota_no_texto": 1,
+   "estado": "presente no texto de trabalho como nota de rodapé (redação de 1893: «le Saint» em vez de «le Vénérable», com pequenos ajustes)"
+  },
+  {
+   "nota_1883": "M nº 2",
+   "pagina_impressa_1883": 273,
+   "sermao": "v13",
+   "nota_no_texto": 11,
+   "estado": "faltava no texto de trabalho; acrescentada com o texto de 1883"
+  },
+  {
+   "nota_1883": "N nº 1",
+   "pagina_impressa_1883": 280,
+   "sermao": "v15",
+   "nota_no_texto": 6,
+   "estado": "presente no texto de trabalho como nota de rodapé (redação de 1893: «le Saint» em vez de «le Vénérable», com pequenos ajustes)"
+  },
+  {
+   "nota_1883": "N nº 2",
+   "pagina_impressa_1883": 280,
+   "sermao": "v15",
+   "nota_no_texto": 7,
+   "estado": "presente no texto de trabalho como nota de rodapé (redação de 1893: «le Saint» em vez de «le Vénérable», com pequenos ajustes)"
+  },
+  {
+   "nota_1883": "O",
+   "pagina_impressa_1883": 310,
+   "sermao": "v16",
+   "nota_no_texto": 2,
+   "estado": "presente no texto de trabalho como nota de rodapé (redação de 1893: «le Saint» em vez de «le Vénérable», com pequenos ajustes)"
+  },
+  {
+   "nota_1883": "R",
+   "pagina_impressa_1883": 357,
+   "sermao": "v20",
+   "nota_no_texto": 4,
+   "estado": "presente no texto de trabalho como nota de rodapé (redação de 1893: «le Saint» em vez de «le Vénérable», com pequenos ajustes)"
+  }
+ ]
+}
