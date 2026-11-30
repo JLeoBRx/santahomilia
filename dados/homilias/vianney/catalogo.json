@@ -624,7 +624,7 @@
    ],
    "paragrafos": 20,
    "notas": 14,
-   "palavras": 7731,
+   "palavras": 7730,
    "arquivo": "homilias/vianney/frances/v13",
    "colacao_1883": {
     "cobertura": 98.4,
@@ -644,8 +644,8 @@
      "revisao-1883/registro-tomo1-c.json",
      "revisao-1883/registro-tomo1.json"
     ],
-    "diferencas_conferidas": 111,
-    "trocadas": 84,
+    "diferencas_conferidas": 112,
+    "trocadas": 85,
     "mantidas_ruido_do_ocr": 3,
     "agrupadas": 24,
     "em_duvida": 0

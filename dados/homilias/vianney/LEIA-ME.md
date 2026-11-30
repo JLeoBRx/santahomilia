@@ -23,6 +23,7 @@ decidido e feito está em `registro-editorial.json`.
 | `frances/vNN.txt` | texto francês de cada sermão: cabeçalho, epígrafe, parágrafos, notas (gerado) |
 | `frances/v00-*.txt` | imprimatur, aprovações e prefácio da edição de 1893 (gerado) |
 | `colacao-1883.json`, `COLACAO.md` | diferenças entre o texto de trabalho e a edição de 1883 (gerado) |
+| `revisao-1883/` | revisão pela edição de 1883, tomo a tomo: decisões (`decisoes-tomoN*.tsv`), registros de cada troca com a leitura de 1893 (`registro-tomoN*.json`), notas de 1883 (`notas-tomoN.json`) e relatório |
 | `paragrafacao-restaurada.json` | começos de parágrafo usados para restaurar a divisão do v05 |
 | `sumario.json` | sumário dos 85, com a página nas transcrições em Word |
 
@@ -47,6 +48,8 @@ conferência, ressalva) e blocos `@cabecalho`, `@epigrafe`, `@paragrafo N`,
 
 ## Estado
 
-A Etapa 1 está em andamento: o texto de trabalho está montado e conferido com
-a edição de 1883. Falta aplicar a leitura de 1883 nas diferenças reais,
-conferindo a imagem de cada página.
+A Etapa 1 está em andamento. O tomo 1 já foi revisto pela edição de 1883
+(Etapa 1A): cada diferença foi conferida na imagem da página e decidida; ver
+`revisao-1883/RELATORIO-TOMO1.md`. Os tomos 2 a 4 ainda têm o texto de
+trabalho (Etapas 1B e 1C). `colacao-1883.json` e `COLACAO.md` descrevem o texto
+antes da revisão.

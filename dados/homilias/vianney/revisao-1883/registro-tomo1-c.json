@@ -47,6 +47,20 @@
    "depois": "Troisième condition de la contrition",
    "ocr": "",
    "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: numeração de 1883, conferida na imagem"
+  },
+  {
+   "id": "v13-c004",
+   "codigo": "v13",
+   "bloco": "@paragrafo 12",
+   "tipo": "variante",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    285
+   ],
+   "antes": "en a pris pour parer son corps",
+   "depois": "en a pris pour son corps",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: 1883 não tem «parer» (achado na conferência do resíduo)"
   }
  ]
 }

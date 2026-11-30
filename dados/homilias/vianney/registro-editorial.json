@@ -121,7 +121,7 @@
   },
   "etapa_1": {
    "nome": "Texto francês dos 85 sermões e conferência com a edição de 1883",
-   "estado": "em andamento: texto de trabalho montado e conferido; aplicação das leituras de 1883 pendente",
+   "estado": "em andamento: tomo 1 revisto pela edição de 1883 (Etapa 1A, aguardando aprovação); tomos 2 a 4 pendentes (Etapas 1B e 1C)",
    "iniciada_em": "2026-11-30",
    "autorizacao": "O responsável autorizou a Etapa 1 em 30/11/2026: montar o texto francês de referência dos 85 sermões e corrigir o sumário (de 75 para 85).",
    "feito": [
@@ -136,7 +136,34 @@
     "Na transcrição de trabalho, o 1º sermão de Natal (v05) não tem divisão em parágrafos: foi restaurada (20 de 21 parágrafos achados; ver paragrafacao-restaurada.json); o 2º (v06) emendava cabeçalho, título e epígrafe no primeiro parágrafo: separados na extração.",
     "14 sermões têm nota de rodapé sem chamada ou chamada sem nota na transcrição (lista em COLACAO.md); nada foi perdido: as notas sem chamada ficam no fim do sermão."
    ],
-   "pendente": "Aplicar a leitura de 1883 (edição de referência) em cada diferença real, conferindo a imagem da página da digitalização; registrar cada troca (antes, depois, página). Os 8 inéditos de 1893 ficam com a ressalva V1."
+   "pendente": "Aprovação da Etapa 1A e decisões listadas em subetapas.1A.para_decidir; depois, tomos 2 a 4. Os 8 inéditos de 1893 ficam com a ressalva V1.",
+   "subetapas": {
+    "1A": {
+     "nome": "Tomo 1: leituras de 1883 aplicadas nos 20 sermões de 1883 (v01–v22, menos os inéditos v14 e v17)",
+     "estado": "concluída em 2026-11-30, aguardando aprovação do responsável",
+     "feito": [
+      "1.325 diferenças conferidas uma a uma na imagem da página de 1883 (três verificações); 1.194 trocadas pela leitura de 1883, 43 mantidas (erro do OCR ou erro evidente de 1883), 88 resolvidas junto com outra, nenhuma em dúvida.",
+      "Diferenças reais com 1883 (medida automática): 1.498 antes, 48 depois, todas explicadas.",
+      "Decisões, registros (com a leitura de 1893 de cada troca), notas de 1883 e relatório em revisao-1883/ (RELATORIO-TOMO1.md).",
+      "188 caracteres nulos do texto de trabalho (glifo do ordinal) corrigidos em todos os tomos; a extração foi corrigida.",
+      "Notas editoriais de 1883 do tomo 1 conferidas: todas presentes na redação de 1893, menos a nota M nº 2 (v13), acrescentada."
+     ],
+     "para_decidir": [
+      "Epígrafe de v11: «Ubi» (1883) ou «Ibi» (Vulgata e texto de trabalho).",
+      "Redação das notas: «le Vénérable» / «Note du Vén.» (1883) ou «le Saint» / «Note du Saint» (1893).",
+      "Cabeçalhos com acréscimos de 1893: «(PREMIER SERMON)», subtítulos de v07 e v08.",
+      "Critério para erros evidentes de 1883 (não reproduzidos)."
+     ]
+    },
+    "1B": {
+     "nome": "Tomo 2 (22 sermões)",
+     "estado": "pendente: aguarda a aprovação da 1A"
+    },
+    "1C": {
+     "nome": "Tomos 3 e 4 e fechamento (problemas de notas, paragrafação de v05, relatório final, registro e testes)",
+     "estado": "pendente"
+    }
+   }
   }
  },
  "historico": [
@@ -163,6 +190,12 @@
    "origem": "Etapa 1: texto francês e conferência com 1883",
    "decisao": "O responsável autorizou a Etapa 1.",
    "alteracoes": "Criados catalogo.json, frances/ (85 sermões e as páginas iniciais de 1893), colacao-1883.json, COLACAO.md, paragrafacao-restaurada.json e as ferramentas de extração, conferência e montagem; sumario.json corrigido para 85; documentos gerados atualizados. Nenhum texto publicado; nenhuma leitura de 1883 aplicada ainda."
+  },
+  {
+   "data": "2026-11-30",
+   "origem": "Etapa 1A: tomo 1 pela edição de 1883",
+   "decisao": "O responsável autorizou a Etapa 1A («Pode começar 1A»), com conferência de cada troca na imagem.",
+   "alteracoes": "frances/v01–v22 (menos v14 e v17) revistos por 1883; revisao-1883/ criado (decisões, registros, notas e relatório); catalogo.json com o estado da revisão; caracteres nulos corrigidos em todos os tomos; nota M nº 2 de 1883 acrescentada em v13. Nada publicado."
   }
  ],
  "decisoes": [

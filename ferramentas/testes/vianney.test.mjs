@@ -52,6 +52,35 @@ describe('Vianney, Etapa 1: catálogo e texto francês', () => {
     assert.ok(REG.decisoes.some((d) => d.id === 'V1'));
   });
 
+  test('Etapa 1A: tomo 1 revisto por 1883, cada diferença com decisão e registro, nenhuma em dúvida', () => {
+    const RD = path.join(V, 'revisao-1883');
+    const acoes = new Set(['A', 'T', 'S', 'M', 'X', 'D']);
+    const registro = [];
+    for (const f of fs.readdirSync(RD).filter((n) => /^registro-tomo1(-[a-z])?\.json$/.test(n))) registro.push(...ler(path.join('revisao-1883', f)).itens);
+    const decididos = new Set();
+    for (const f of fs.readdirSync(RD).filter((n) => /^decisoes-tomo1(-[a-z])?\.tsv$/.test(n))) {
+      for (const l of fs.readFileSync(path.join(RD, f), 'utf8').split('\n')) {
+        if (!l.trim() || l.startsWith('#')) continue;
+        const [id, acao] = l.split('\t');
+        assert.ok(acoes.has(acao), `${f}: ação desconhecida em ${id}`);
+        assert.ok(!decididos.has(id), `${id}: decisão repetida`);
+        decididos.add(id);
+      }
+    }
+    assert.equal(registro.length, decididos.size, 'cada decisão tem um registro');
+    for (const r of registro) {
+      assert.ok(decididos.has(r.id), `${r.id}: registro sem decisão`);
+      assert.notEqual(r.acao, 'D', `${r.id}: em dúvida`);
+      assert.ok(r.paginas_1883_pdf.length > 0 && 'antes' in r && 'depois' in r, `${r.id}: registro incompleto`);
+    }
+    for (const s of CAT.filter((x) => x.tomo === 1 && !x.inedito)) {
+      assert.equal(s.revisao_1883?.estado, 'aplicada', `${s.codigo}: revisão não aplicada`);
+      assert.match(texto(s.codigo), /^@conferencia revisto pela edição de 1883/m, s.codigo);
+    }
+    for (const s of CAT.filter((x) => x.inedito)) assert.ok(!s.revisao_1883, `${s.codigo}: inédito não tem 1883`);
+    assert.ok(!/\u0000/.test(CAT.map((s) => texto(s.codigo)).join('')), 'caractere nulo no texto');
+  });
+
   test('cada arquivo francês: cabeçalho do código, parágrafos numerados e notas com chamada', () => {
     for (const s of CAT) {
       const t = texto(s.codigo);
@@ -102,7 +131,8 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
   test('registro: Etapa 0 concluída, Etapa 1 em andamento e nada publicado', () => {
     assert.equal(REG.etapas.etapa_0.estado, 'concluída');
     assert.match(REG.etapas.etapa_1.estado, /em andamento/);
-    assert.match(REG.etapas.etapa_1.pendente, /leitura de 1883/);
+    assert.match(REG.etapas.etapa_1.subetapas['1A'].estado, /concluída/);
+    assert.match(REG.etapas.etapa_1.subetapas['1B'].estado, /pendente/);
     const indice = JSON.parse(fs.readFileSync(path.join(RAIZ, 'dados', 'homilias', 'indice.json'), 'utf8'));
     assert.ok(!indice.homilias.some((h) => /vianney/i.test(h.obra || '') || /vianney/i.test(h.id)), 'nenhum sermão de Vianney no índice do site');
   });
