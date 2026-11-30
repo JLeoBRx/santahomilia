@@ -7,7 +7,7 @@
 | Santo | Material recebido | Textos | No site | Motivo principal |
 |---|---|---|---|---|
 | São Gregório Magno | tradução portuguesa (40 homilias), texto latino de Migne (PL 76), texto latino crítico (CCSL 141, só consulta, fora deste repositório), planilha de inventário | 40 homilias | 40 (37 no calendário, 3 só no catálogo geral) | as 40 estão colacionadas com o latim (Etapa 1) e distribuídas no calendário (Etapa 2, ver DISTRIBUICAO.md) |
-| São João Maria Vianney | texto francês dos 4 tomos (transcrição em Word) | 75 sermões | 0 | não há tradução portuguesa; edição de origem não identificada |
+| São João Maria Vianney | edição de 1883 digitalizada (Bibliothèque Saint Libère; reprodução sem fins lucrativos autorizada); transcrições em Word; texto francês de trabalho dos 85 sermões (Etapa 1) | 85 sermões | 0 | não há tradução portuguesa; texto francês em conferência com a edição de 1883 |
 | Santo Antônio de Pádua | tradução portuguesa do Lírio Católico (85 itens); edição crítica de 1979 em PDF (só consulta, fora deste repositório); traduções da Vozes e de Spilsbury (só consulta, fora deste repositório) | 85 itens | 0 | os 85 estão colacionados com o latim (Etapa 1 concluída em 24/11/2026, com as deliberações do responsável aplicadas); a distribuição no calendário é a Etapa 2 |
 
 ## Critérios
@@ -134,7 +134,7 @@ Publicadas no catálogo geral do site (#/homilias), sem dia no calendário: não
 
 ## São João Maria Vianney — Sermons
 
-Nenhum sermão foi inserido. Motivos: (1) não foi enviada tradução portuguesa, e traduzir 75 sermões seria produzir um texto novo, que precisa da sua decisão e revisão; (2) os PDFs são transcrições em Word, sem folha de rosto, editor ou data, de modo que a edição de origem não pode ser identificada a partir do material; (3) o tomo 4 inclui uma seção de “sermões inéditos”, cuja procedência precisa ser verificada; (4) a dependência destes sermões de coletâneas de outros pregadores do século XVIII é questão a investigar antes de apresentá-los como textos do Cura d’Ars (ver a auditoria).
+Nenhum sermão está publicado. Edições identificadas na Etapa 0: a primeira, de 1883 (77 sermões), e a de 1893, “nouvelle édition augmentée de plusieurs sermons inédits” (85 sermões). O texto francês dos 85 está em `vianney/frances/`, conferido com a edição de 1883 (`vianney/COLACAO.md`); os 8 inéditos de 1893 ficam conferidos só com transcrição (decisão V1). Não há tradução portuguesa: traduzir é produzir um texto novo, que depende da decisão do responsável. O registro está em `vianney/registro-editorial.json`; a questão da dependência destes sermões de coletâneas de outros pregadores continua a investigar (ver a auditoria).
 
 | Tomo, p. | Ocasião (como no texto) | Título | Ocasião atual provável (não verificada) |
 |---|---|---|---|
@@ -156,17 +156,26 @@ Nenhum sermão foi inserido. Motivos: (1) não foi enviada tradução portuguesa
 | 1, 113 | PREMIER DIMANCHE DE CARÊME | Sur les Indulgences | 1º Domingo da Quaresma |
 | 1, 120 | DEUXIÈME DIMANCHE DE CARÊME | Sur l'aumône | — (domingo do calendário antigo ou tema; sem correspondência definida) |
 | 1, 128 | QUATRIÈME DIMANCHE DE CARÊME | Sur la mort du pécheur | — (domingo do calendário antigo ou tema; sem correspondência definida) |
+| 1, 130 | 4ÈME DIMANCHE DE CARÊME | Délai de la Conversion | — (domingo do calendário antigo ou tema; sem correspondência definida) |
 | 1, 138 | DIMANCHE DE LA PASSION | Sur la Contrition | — (domingo do calendário antigo ou tema; sem correspondência definida) |
+| 1, 147 | JEUDI SAINT | JEUDI SAINT | — (domingo do calendário antigo ou tema; sem correspondência definida) |
+| 1, 153 | VENDREDI SAINT | Le péché renouvelle la passion de Jésus-Christ | — (domingo do calendário antigo ou tema; sem correspondência definida) |
 | 2, 3 | DIMANCHE DE QUASIMODO | Sur la Confession Pascale | 2º Domingo da Páscoa (oitava) |
 | 2, 8 | 2ème DIMANCHE APRES PÂQUES | Sur la Persévérance | — (domingo do calendário antigo ou tema; sem correspondência definida) |
 | 2, 16 | 3ème DIMANCHE APRES PÂQUES | Sur les Afflictions | — (domingo do calendário antigo ou tema; sem correspondência definida) |
 | 2, 22 | 5ème DIMANCHE APRES PÂQUES | Sur la Prière | — (domingo do calendário antigo ou tema; sem correspondência definida) |
 | 2, 30 | 5ème DIMANCHE APRES PÂQUES | Sur les Rogations et les Processions | — (domingo do calendário antigo ou tema; sem correspondência definida) |
+| 2, 37 | POUR LE JOUR DE L'ASCENSION | Pour le jour de l’Ascension | — (domingo do calendário antigo ou tema; sem correspondência definida) |
+| 2, 45 | POUR LE JOUR DE LA FÊTE-DIEU. | Pour le jour de la Fête-Dieu | — (domingo do calendário antigo ou tema; sem correspondência definida) |
 | 2, 52 | 2ème dimanche après la Pentecôte | Sur la sainte Messe | — (domingo do calendário antigo ou tema; sem correspondência definida) |
+| 2, 61 | 3ÈME DIMANCHE APRÈS LA PENTECÔTE | Sur la miséricorde de Dieu | — (domingo do calendário antigo ou tema; sem correspondência definida) |
+| 2, 68 | 3ÈME DIMANCHE APRÈS LA PENTECÔTE | Sur la miséricorde de Dieu envers le Pécheur. | — (domingo do calendário antigo ou tema; sem correspondência definida) |
+| 2, 72 | 4ÈME DIMANCHE APRÈS LA PENTECÔTE | Sur l’Espérance | — (domingo do calendário antigo ou tema; sem correspondência definida) |
 | 2, 80 | 5ème dimanche après la Pentecôte | Sur le deuxième Commandement de Dieu | — (domingo do calendário antigo ou tema; sem correspondência definida) |
 | 2, 89 | 6ème dimanche après la Pentecôte | Sur la Communion | — (domingo do calendário antigo ou tema; sem correspondência definida) |
 | 2, 98 | 7ème dimanche après la Pentecôte | Sur la fausse et vraie Vertu | — (domingo do calendário antigo ou tema; sem correspondência definida) |
 | 2, 106 | 7ème dimanche après la Pentecôte | Sur le Mensonge | — (domingo do calendário antigo ou tema; sem correspondência definida) |
+| 2, 114 | 7ÈME DIMANCHE APRÈS LA PENTECÔTE | Nécessité de faire de bonnes œuvres | — (domingo do calendário antigo ou tema; sem correspondência definida) |
 | 2, 123 | 8ème dimanche après la Pentecôte | Sur le jugement particulier | — (domingo do calendário antigo ou tema; sem correspondência definida) |
 | 2, 129 | 9ème dimanche après la Pentecôte | Sur les larmes de Jésus‐Christ | — (domingo do calendário antigo ou tema; sem correspondência definida) |
 | 2, 138 | 10ème dimanche après la Pentecôte | Sur l’orgueil | — (domingo do calendário antigo ou tema; sem correspondência definida) |
@@ -187,6 +196,7 @@ Nenhum sermão foi inserido. Motivos: (1) não foi enviada tradução portuguesa
 | 3, 77 | 18ème DIMANCHE APRÈS LA PENTECÔTE | Sur la Tiédeur | — (domingo do calendário antigo ou tema; sem correspondência definida) |
 | 3, 83 | 18ème DIMANCHE APRÈS LA PENTECÔTE | Sur l'Envie | — (domingo do calendário antigo ou tema; sem correspondência definida) |
 | 3, 90 | 19ème DIMANCHE APRÈS LA PENTECÔTE | Sur l'Impureté | — (domingo do calendário antigo ou tema; sem correspondência definida) |
+| 3, 97 | 20ÈME DIMANCHE APRÈS LA PENTECÔTE | Devoirs des parents envers les enfants | — (domingo do calendário antigo ou tema; sem correspondência definida) |
 | 3, 104 | 20ème DIMANCHE APRÈS LA PENTECÔTE | Sur l'Ivrognerie | — (domingo do calendário antigo ou tema; sem correspondência definida) |
 | 3, 110 | 21ème DIMANCHE APRÈS LA PENTECÔTE | Sur la colère | — (domingo do calendário antigo ou tema; sem correspondência definida) |
 | 3, 117 | 22ème DIMANCHE APRÈS LA PENTECÔTE | Sur la restitution | — (domingo do calendário antigo ou tema; sem correspondência definida) |
@@ -212,7 +222,7 @@ Nenhum sermão foi inserido. Motivos: (1) não foi enviada tradução portuguesa
 | 4, 114 | SERMONS INÉDITS — SERMON SUR LE PÉCHÉ MORTEL | Malheur à nous, parce que nous avons péché. | — (domingo do calendário antigo ou tema; sem correspondência definida) |
 | 4, 121 | SERMONS INÉDITS — SERMON SUR LA COMMUNION INDIGNE | L'âme qui péchera, mourra | — (domingo do calendário antigo ou tema; sem correspondência definida) |
 | 4, 129 | SERMONS INÉDITS — SERMON SUR LES DEVOIRS DES PARENTS | Pères et mères, élevez vos enfants… | — (domingo do calendário antigo ou tema; sem correspondência definida) |
-| 4, 138 | SERMONS INÉDITS — SERMON SUR LES INDULGENCES |  | — (domingo do calendário antigo ou tema; sem correspondência definida) |
+| 4, 139 | SERMON | SUR LES INDULGENCES | — (domingo do calendário antigo ou tema; sem correspondência definida) |
 
 ## Santo Antônio de Pádua — Sermones dominicales et festivi
 

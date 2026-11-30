@@ -1,0 +1,34 @@
+{
+ "_leia": [
+  "Começo (6 primeiras palavras, sem acento e sem caixa) de cada parágrafo do sermão v05 (1º sermão de Natal) em que a transcrição de trabalho não marca parágrafos. Fonte da divisão: livres-mystiques.com (consulta), páginas indicadas. Só a divisão em parágrafos vem daí; o texto é o da transcrição, conferido com a edição de 1883.",
+  "O sermão v85 (inédito) parecia ter poucos parágrafos, mas a diferença vinha das notas de rodapé, que o site também põe em parágrafos: a transcrição já tem a divisão certa e não foi mexida."
+ ],
+ "sermoes": {
+  "v05": {
+   "pagina": "https://livres-mystiques.com/partieTEXTES/Ars/Sermons/tome1/mystere6.html",
+   "inicios": [
+    "apprendre m f a un moribond",
+    "nous voyons qu il nous prepare",
+    "i je dis donc m f",
+    "non seulement il veut dependre de",
+    "je dis que jesus christ bien",
+    "ii nous disons m f que",
+    "dites moi pouvait il nous apprendre",
+    "mais si vous me demandez qui",
+    "iii cette passion consiste dans l",
+    "mais aussi m f que les",
+    "voila donc m f cette troisieme",
+    "mais m f pour meriter cette",
+    "iv d abord m f nous",
+    "je me borne a deux points",
+    "helas m f ces reproches ne",
+    "ecoutez encore les ennemis de notre",
+    "helas m f quelle honte pour",
+    "mais ecoutez encore les ennemis de",
+    "je n ai pas m f",
+    "oui m f les mauvais maudiront",
+    "nazareth est a lieues de bethleem"
+   ]
+  }
+ }
+}

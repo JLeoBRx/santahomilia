@@ -1,0 +1,44 @@
+@texto prefácio da edição de 1893 (Saint-Antoine, Isère, 4/08/1893)
+@texto-de-trabalho transcrição digitada da edição de 1893 (uso interno)
+
+@cabecalho
+PRÉFACE
+
+@paragrafo 1
+L’accueil fait par le public aux Sermons du Saint Curé d’Ars, les bienveillants suffrages que leur ont accordés d’Éminents Prélats nous engagent à en donner une seconde édition. Celle-ci vient à propos, ce nous semble, au moment où, grâce au zèle de Sa Grandeur Monseigneur l’Évêque de Belley, la Sacrée Congrégation des Rites achève l’examen des écrits du Serviteur de Dieu.
+
+@paragrafo 2
+D’après le témoignage d’un de ses confidents, feu Monsieur Dubois, curé de Fareins, la plupart de ces sermons furent composés pendant les premières années de son ministère, entre 1818 et 1827, avant les grands travaux suscités par la foule des pèlerins qui venaient le visiter.
+
+@paragrafo 3
+Quelles furent les sources habituelles où il puisa ? Si nous en jugeons par les notes marginales écrites de la main du Saint, et par l’étude attentive de ses manuscrits, il consulta principalement l’Écriture sainte, une Théologie élémentaire, la Vie des Saints de Ribadeneyra, la Vie des Pères du désert, quelques abrégés des Saints Pères, l’Histoire de l’Église, la Perfection chrétienne de Rodriguez et les Œuvres du P. Lejeune.
+
+@paragrafo 4
+“ M. Vianney, dit son biographe, le R. P. Monnin, écrivit longtemps ses prônes du Dimanche, il a avoué que ce travail lui causait des peines et des fatigues inouïes. Ce fut une des plus rudes mortifications de sa vie. Il les composait tout d’une haleine, y employait les nuits, renfermé dans sa sacristie, et écrivait quelquefois sept heures de suite sans désemparer[^1]. ”
+
+@paragrafo 5
+Mais comme il était plus préoccupé d’instruire et d’édifier ses ouailles que de produire une œuvre littéraire, il revoyait peu ses sermons. Son humilité ne lui permettait pas de penser qu’un jour ils seraient admirés et livrés à la publicité. D’ailleurs, il n’eût jamais consenti à les faire imprimer de son vivant, sans les avoir auparavant soumis à une sévère correction, et sans les avoir déférés au jugement doctrinal de l’Église. Il l’avait déclaré avec une extrême vivacité à un prêtre de ses amis, dans un moment où l’on cherchait à lui soustraire quelques sermons, pour les répandre dans le public. Jamais non plus ils n’eussent paru au jour sans des encouragements venus de haut.
+
+@paragrafo 6
+C’est donc pour répondre tout à la fois, et à ces intentions et à ces encouragements, qu’un modeste travail a été entrepris sur ces manuscrits. L’orthographe et la ponctuation ont été réformées, les idiotismes ont été conservés, ainsi que certains barbarismes dont le Saint Curé se servait familièrement, afin de rendre sa pensée avec plus d’énergie. Un grand nombre de phrases étaient incomplètes, mal construites, et, partant inintelligibles ; on a redressé la construction ou introduit quelques mots indispensables. Certains passages obscurs, douteux ou inexacts ont été éclaircis par des notes. Bref, on s’est fait scrupule de ne modifier en rien la pensée de l’auteur.
+
+@paragrafo 7
+La collection n’est malheureusement pas complète ; un grand nombre ont été perdus ou détruits. S’ils nous étaient tous parvenus, deux volumes de plus augmenteraient cette publication, et permettraient d’admirer davantage le travail long et opiniâtre auquel s’était condamné sans relâche et sans dégoût le serviteur de Dieu.
+
+@paragrafo 8
+Mais tels qu’ils sont présentés ici, ils attesteront suffisamment la profonde connaissance que le saint Curé avait de ses paroissiens, le soin religieux qu’il mettait à les instruire, la liberté apostolique avec laquelle il flagellait leurs désordres, cette éloquence vive, ardente, passionnée, que les saints savent puiser à la source intarissable du Cœur de Jésus.
+
+@paragrafo 9
+Ils auront ainsi l’avantage de faire connaître le Saint sous un jour nouveau. Jusqu’à présent, beaucoup de gens, amateurs outrés du merveilleux, lui avaient refusé presque totalement les dons naturels, pour lui attribuer dans un degré suréminent les dons surnaturels. Sans doute, les grâces extraordinaires lui furent départies, sur la fin de sa vie, avec une souveraine abondance ; mais n’est-ce pas à cause de sa prudence à faire fructifier le modeste talent que Dieu lui avait confié ? Tout d’abord, il avait employé avec une fidélité jalouse, les temps libres des premières années de son ministère ; il avait exercé les ressources d’un esprit, qui était peu cultivé encore, mais qui ne manquait ni de pénétration, ni de mémoire, ni d’observation. Au prix d’un travail infatigable, il avait acquis la vraie science du pasteur des âmes ; Dieu l’en récompensa plus tard par des dons supérieurs, quand la foule toujours croissante des pèlerins, ne lui laissa plus le loisir d’étudier et d’écrire[^2].
+
+@paragrafo 10
+La Providence qui avait voulu rétablir le diocèse de Belley, en avait préparé de longue main les éléments fondateurs. Ce furent de savants et pieux évêques dont la mémoire est restée bénie par le clergé comme par les populations. Ce fut aussi une phalange de prêtres humbles, laborieux et zélés. Au premier rang brilla le Saint Curé d’Ars, et nul mieux que lui, ne justifia la parole de l’Écriture “ Les lèvres du prêtre garderont la science du salut, et de sa bouche on recueillera les enseignements du Seigneur. ”
+
+@paragrafo 11
+Saint-Antoine (Isère), le 4 août 1893, 34ème anniversaire de la mort du Saint Serviteur de Dieu.
+
+@nota 1
+“ Prœdicationi impensissimam operam dabat. Quamvis magnas difficultates in illâ offenderet in præparandis concionibus, nihil eum fastidiebat ; sed integros dies et noctes insumebat. ” 1er procès : Tém.
+
+@nota 2
+Quand nous parlons ici de ces faveurs surnaturelles, il est bien évident que nous exprimons une appréciation personnelle, et que nous ne prétendons en rien prévenir les décisions de l’Église, sur les vertus et les écrits du Saint Curé d’Ars.

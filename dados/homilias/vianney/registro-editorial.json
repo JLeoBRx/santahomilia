@@ -110,13 +110,33 @@
  "pendencias": [
   "Os 8 inéditos ficam com a ressalva “conferidos só com transcrição” (decisão V1). Se aparecer uma digitalização da edição de 1893, 1901, 1908 ou 1925 (de preferência o tomo 4, que tem 6 deles), conferir e retirar a ressalva. Arquivos recebidos e descartados por serem da edição de 1883: os tomos 1 e 4 da Bibliothèque Saint Libère (idênticos aos que já temos).",
   "Divergência: o prefácio de 1925 diz que a primeira edição tinha 80 sermões; a comparação encontra 77 em 1883 (85 menos os 8 inéditos). Pode ser outra forma de contar (por exemplo, os “fragments”).",
-  "Corrigir sumario.json (85 sermões) e identificar a edição na Etapa 1."
+  "Etapa 1: aplicar as leituras de 1883 nas diferenças reais listadas em colacao-1883.json, conferindo as imagens das páginas."
  ],
  "etapas": {
   "etapa_0": {
    "nome": "Levantamento das fontes",
-   "estado": "em andamento",
-   "iniciada_em": "2026-11-29"
+   "estado": "concluída",
+   "iniciada_em": "2026-11-29",
+   "concluida_em": "2026-11-29"
+  },
+  "etapa_1": {
+   "nome": "Texto francês dos 85 sermões e conferência com a edição de 1883",
+   "estado": "em andamento: texto de trabalho montado e conferido; aplicação das leituras de 1883 pendente",
+   "iniciada_em": "2026-11-30",
+   "autorizacao": "O responsável autorizou a Etapa 1 em 30/11/2026: montar o texto francês de referência dos 85 sermões e corrigir o sumário (de 75 para 85).",
+   "feito": [
+    "catalogo.json: os 85 sermões (v01–v85), com ocasião, título, edição de referência, páginas na edição de 1883 e resumo da conferência.",
+    "frances/v01–v85.txt: texto de cada sermão (cabeçalho, epígrafe, parágrafos e notas), extraído da transcrição de trabalho da edição de 1893; frances/v00-*.txt: imprimatur, aprovações e prefácio da edição de 1893.",
+    "sumario.json: 85 sermões (74 do sumário anterior, 11 que faltavam).",
+    "colacao-1883.json e COLACAO.md: conferência palavra por palavra dos 77 sermões de 1883 com a digitalização; depois de descontado o ruído do OCR, 1572 diferenças a revisar (trecho-divergente 138, variante 867, variante-pequena 409, falta-na-transcricao 117, falta-em-1883 41).",
+    "Ferramentas: ferramentas/homilias/vianney/extrair_transcricao.py, colacionar_1883.py e montar_etapa1.py (requerem PyMuPDF; a transcrição de trabalho fica fora deste repositório)."
+   ],
+   "achados": [
+    "O texto de trabalho difere da edição de 1883 em cerca de 1% das palavras, além do ruído do OCR: são mudanças de redação (ex.: “Hélas” × “Oh”, “était” × “est”, “afin qu’elle ait” × “pour avoir”) e palavras ou trechos que só estão de um lado. Sem uma digitalização de 1893 não se sabe se vêm da edição de 1893 ou da transcrição.",
+    "Na transcrição de trabalho, o 1º sermão de Natal (v05) não tem divisão em parágrafos: foi restaurada (20 de 21 parágrafos achados; ver paragrafacao-restaurada.json); o 2º (v06) emendava cabeçalho, título e epígrafe no primeiro parágrafo: separados na extração.",
+    "14 sermões têm nota de rodapé sem chamada ou chamada sem nota na transcrição (lista em COLACAO.md); nada foi perdido: as notas sem chamada ficam no fim do sermão."
+   ],
+   "pendente": "Aplicar a leitura de 1883 (edição de referência) em cada diferença real, conferindo a imagem da página da digitalização; registrar cada troca (antes, depois, página). Os 8 inéditos de 1893 ficam com a ressalva V1."
   }
  },
  "historico": [
@@ -137,6 +157,12 @@
    "origem": "Etapa 0: decisão V1 (sermões inéditos)",
    "decisao": "O responsável decidiu usar os 8 inéditos conferidos só com a transcrição, trocando o texto de conferência se encontrar a edição impressa.",
    "alteracoes": "decisoes (V1) e pendencias atualizados. Nada publicado."
+  },
+  {
+   "data": "2026-11-30",
+   "origem": "Etapa 1: texto francês e conferência com 1883",
+   "decisao": "O responsável autorizou a Etapa 1.",
+   "alteracoes": "Criados catalogo.json, frances/ (85 sermões e as páginas iniciais de 1893), colacao-1883.json, COLACAO.md, paragrafacao-restaurada.json e as ferramentas de extração, conferência e montagem; sumario.json corrigido para 85; documentos gerados atualizados. Nenhum texto publicado; nenhuma leitura de 1883 aplicada ainda."
   }
  ],
  "decisoes": [

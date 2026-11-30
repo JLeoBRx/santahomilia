@@ -1,0 +1,109 @@
+/**
+ * São João Maria Vianney — Etapa 1 (texto francês e conferência com 1883).
+ * Executar:  node --test "ferramentas/testes/*.test.mjs"
+ *
+ * Confere a integridade dos arquivos gerados: catálogo dos 85 sermões, texto
+ * francês de cada um (cabeçalho, parágrafos, notas), os 8 inéditos de 1893 com
+ * a ressalva V1, o sumário corrigido para 85 e a conferência com a edição de
+ * 1883. Nada disto está publicado no site.
+ */
+import { test, describe } from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
+const V = path.join(RAIZ, 'dados', 'homilias', 'vianney');
+const ler = (p) => JSON.parse(fs.readFileSync(path.join(V, p), 'utf8'));
+const CAT = ler('catalogo.json').sermoes;
+const REG = ler('registro-editorial.json');
+const SUM = ler('sumario.json').sermoes;
+const COL = ler('colacao-1883.json').sermoes;
+const INEDITOS = ['v14', 'v17', 'v80', 'v81', 'v82', 'v83', 'v84', 'v85'];
+const texto = (c) => fs.readFileSync(path.join(V, 'frances', c + '.txt'), 'utf8');
+
+describe('Vianney, Etapa 1: catálogo e texto francês', () => {
+  test('85 sermões, v01 a v85, na ordem dos tomos (22, 22, 19, 22)', () => {
+    assert.deepEqual(CAT.map((s) => s.codigo), Array.from({ length: 85 }, (_, i) => `v${String(i + 1).padStart(2, '0')}`));
+    const porTomo = [1, 2, 3, 4].map((t) => CAT.filter((s) => s.tomo === t).length);
+    assert.deepEqual(porTomo, [22, 22, 19, 22]);
+    for (const s of CAT) assert.ok(s.titulo && s.ocasiao && s.paragrafos > 0, `${s.codigo}: catálogo incompleto`);
+  });
+
+  test('os 8 inéditos de 1893: edição de referência 1893 e ressalva V1; os outros 77: 1883, com as páginas da digitalização', () => {
+    assert.deepEqual(CAT.filter((s) => s.inedito).map((s) => s.codigo), INEDITOS);
+    for (const s of CAT) {
+      if (s.inedito) {
+        assert.equal(s.edicao_de_referencia, '1893');
+        assert.match(s.ressalva, /decisão V1/);
+        assert.equal(s.paginas_1883_pdf, null);
+        assert.match(texto(s.codigo), /^@ressalva .*decisão V1/m);
+      } else {
+        assert.equal(s.edicao_de_referencia, '1883');
+        assert.ok(Array.isArray(s.paginas_1883_pdf) && s.paginas_1883_pdf[0] <= s.paginas_1883_pdf[1], `${s.codigo}: páginas de 1883`);
+      }
+    }
+    // as páginas de 1883 avançam dentro de cada tomo
+    for (const t of [1, 2, 3, 4]) {
+      const ps = CAT.filter((s) => s.tomo === t && !s.inedito).map((s) => s.paginas_1883_pdf[0]);
+      assert.deepEqual(ps, [...ps].sort((a, b) => a - b), `tomo ${t}: páginas fora de ordem`);
+    }
+    assert.ok(REG.decisoes.some((d) => d.id === 'V1'));
+  });
+
+  test('cada arquivo francês: cabeçalho do código, parágrafos numerados e notas com chamada', () => {
+    for (const s of CAT) {
+      const t = texto(s.codigo);
+      assert.match(t, new RegExp(`^@sermao ${s.codigo}\\n@tomo ${s.tomo}\\n`), s.codigo);
+      const pars = [...t.matchAll(/^@paragrafo (\d+)$/gm)].map((m) => Number(m[1]));
+      assert.deepEqual(pars, Array.from({ length: pars.length }, (_, i) => i + 1), `${s.codigo}: parágrafos fora de ordem`);
+      assert.equal(pars.length, s.paragrafos, `${s.codigo}: número de parágrafos`);
+      const chamadas = new Set([...t.matchAll(/\[\^(\d+)\]/g)].map((m) => m[1]));
+      const notas = new Set([...t.matchAll(/^@nota (\d+)$/gm)].map((m) => m[1]));
+      assert.deepEqual([...chamadas].sort(), [...notas].sort(), `${s.codigo}: chamadas e notas não batem`);
+      assert.ok(!/@@/.test(t), `${s.codigo}: marca interna da extração no texto`);
+    }
+    for (const f of ['v00-aprovacoes-1893.txt', 'v00-prefacio-1893.txt']) assert.ok(fs.existsSync(path.join(V, 'frances', f)), f);
+    // nenhum arquivo a mais
+    assert.equal(fs.readdirSync(path.join(V, 'frances')).length, 87);
+  });
+
+  test('defeitos da transcrição tratados: v05 com parágrafos restaurados; v06 com cabeçalho e epígrafe separados', () => {
+    const r = ler('paragrafacao-restaurada.json').sermoes;
+    assert.deepEqual(Object.keys(r), ['v05']);
+    const v05 = CAT.find((s) => s.codigo === 'v05');
+    assert.ok(v05.paragrafos >= 15 && v05.paragrafacao_restaurada.inicios_achados >= 18, 'v05: parágrafos não restaurados');
+    const t6 = texto('v06');
+    assert.match(t6, /@cabecalho\nPOUR LE JOUR DE NOËL\n\(DEUXIÈME SERMON\)(\[\^\d+\])?\nSur le Mystère\n/);
+    assert.match(t6, /@epigrafe\nEvangelizo vobis/);
+    assert.match(t6, /@paragrafo 1\nApprendre à un moribond/);
+  });
+});
+
+describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
+  test('sumário com os 85 sermões, na ordem do catálogo', () => {
+    assert.equal(SUM.length, 85);
+    assert.deepEqual(SUM.map((s) => s.codigo), CAT.map((s) => s.codigo));
+    for (const s of SUM) assert.ok(s.ocasiao && s.titulo && s.pagina, `${s.codigo}: sumário incompleto`);
+  });
+
+  test('conferência: os 77 sermões de 1883, com cobertura alta e diferenças classificadas', () => {
+    assert.deepEqual(COL.map((s) => s.codigo), CAT.filter((s) => !s.inedito).map((s) => s.codigo));
+    const tipos = new Set(['variante', 'variante-pequena', 'trecho-divergente', 'falta-na-transcricao', 'falta-em-1883']);
+    for (const s of COL) {
+      assert.ok(s.cobertura >= 95, `${s.codigo}: cobertura ${s.cobertura}%`);
+      for (const i of s.itens) assert.ok(tipos.has(i.tipo) && i.pagina_1883_pdf && i.contexto, `${s.codigo}: item mal formado`);
+    }
+    const md = fs.readFileSync(path.join(V, 'COLACAO.md'), 'utf8');
+    for (const s of COL) assert.ok(md.includes(`| ${s.codigo} |`), `${s.codigo} fora do relatório`);
+  });
+
+  test('registro: Etapa 0 concluída, Etapa 1 em andamento e nada publicado', () => {
+    assert.equal(REG.etapas.etapa_0.estado, 'concluída');
+    assert.match(REG.etapas.etapa_1.estado, /em andamento/);
+    assert.match(REG.etapas.etapa_1.pendente, /leitura de 1883/);
+    const indice = JSON.parse(fs.readFileSync(path.join(RAIZ, 'dados', 'homilias', 'indice.json'), 'utf8'));
+    assert.ok(!indice.homilias.some((h) => /vianney/i.test(h.obra || '') || /vianney/i.test(h.id)), 'nenhum sermão de Vianney no índice do site');
+  });
+});
