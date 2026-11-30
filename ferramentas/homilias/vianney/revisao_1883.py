@@ -78,10 +78,22 @@ def palavras_1883(doc, p0, p1):
         alt = statistics.median([w[3] - w[1] for w in ws]) or 1
         pag = []
         H = doc[pg].rect.height
+        # notas de rodapé: o bloco final de linhas de letra menor (a epígrafe, também menor, vem antes do corpo e fica)
+        linhas = {}
+        for w in ws:
+            if 35 <= w[1] <= H - 40:
+                linhas.setdefault((w[5], w[6]), []).append(w)
+        ordem = sorted(linhas.values(), key=lambda ls: min(x[1] for x in ls))
+        notas = set()
+        for ls in reversed(ordem):
+            if max(x[3] - x[1] for x in ls) < 0.8 * alt:
+                notas.add((ls[0][5], ls[0][6]))
+            else:
+                break
         for x0, y0, x1, y1, txt, b, l, n in ws:
             if y0 < 35 or y0 > H - 40:  # cabeçalho corrente e assinatura do caderno
                 continue
-            if (y1 - y0) < 0.8 * alt and y0 > 250:
+            if (b, l) in notas:
                 continue
             pag.append({'p': pg + 1, 'bbox': [(x0, y0, x1, y1)], 'linha': (b, l), 't': txt})
         k = 0
@@ -187,10 +199,11 @@ def recortar(a, b, n=3):
     """posição, no OCR, do começo e do fim do sermão: a primeira sequência de n palavras iguais
     entre as 12 primeiras do texto de trabalho, e a última entre as 12 últimas"""
     ini, fim = 0, len(b)
+    margem = max(300, len(b) // 6)  # o começo e o fim só podem estar perto das pontas do OCR
     achou = False
     for k in range(0, 12):
         alvo = a[k:k + n]
-        for j in range(len(b) - n + 1):
+        for j in range(min(len(b) - n + 1, margem)):
             if b[j:j + n] == alvo:
                 ini, achou = max(0, j - k), True
                 break
@@ -199,7 +212,7 @@ def recortar(a, b, n=3):
     achou = False
     for k in range(0, 12):
         alvo = a[len(a) - n - k:len(a) - k]
-        for j in range(len(b) - n, ini, -1):
+        for j in range(len(b) - n, max(ini, len(b) - margem), -1):
             if b[j:j + n] == alvo:
                 fim, achou = min(len(b), j + n + k), True
                 break
@@ -210,6 +223,10 @@ def recortar(a, b, n=3):
 
 def montar_itens(cod, partes, doc, pags, superficie, n_ini):
     tt = tokens_trans(partes)
+    texto = '\n\n'.join(partes)
+    base = [0]
+    for p in partes[:-1]:
+        base.append(base[-1] + len(p) + 2)
     pal = palavras_1883(doc, pags[0], pags[1])
     to = tokens_ocr(pal)
     a = [x['n'] for x in tt]
@@ -256,7 +273,8 @@ def montar_itens(cod, partes, doc, pags, superficie, n_ini):
         if i2 > i1:
             parte = tt[i1]['parte']
             ini = tt[i1]['ini']
-            fim = max(x['fim'] for x in tt[i1:i2] if x['parte'] == parte)
+            # o trecho pode atravessar parágrafos: "fim" é contado a partir do início do primeiro
+            fim = base[tt[i2 - 1]['parte']] - base[parte] + tt[i2 - 1]['fim']
         else:  # só em 1883: entra antes da palavra i1 (ou depois da última)
             if i1 < len(tt):
                 ref = tt[i1]
@@ -264,10 +282,10 @@ def montar_itens(cod, partes, doc, pags, superficie, n_ini):
             else:
                 ref = tt[-1]
                 parte, ini, fim = ref['parte'], ref['fim'], ref['fim']
-        txt = partes[parte]
+        txt = texto[base[parte]:]
         # pontuação solta logo depois do trecho entra no trecho
         if fim > ini:
-            m = re.match(r'(\s+[^\sA-Za-zÀ-ÖØ-öø-ÿŒœÆæ0-9\[]+)+', txt[fim:])
+            m = re.match(r'([ \u00a0]+[^\sA-Za-zÀ-ÖØ-öø-ÿŒœÆæ0-9\[@]+)+', txt[fim:])
             if m:
                 fim += m.end()
         if j2 > j1:
@@ -285,6 +303,7 @@ def montar_itens(cod, partes, doc, pags, superficie, n_ini):
         rot = txt.split('\n')[0]
         com = len(rot) + 1
         itens.append({'id': '%s-%03d' % (cod, n_ini + len(itens) + 1), 'codigo': cod, 'tipo': tipo, 'parte': parte, 'bloco': rot,
+                      'atravessa': '\n\n' in txt[ini:fim],
                       'ini': ini, 'fim': fim, 'antes': txt[ini:fim],
                       'ocr': ' '.join(w['t'] for w in pal_ocr),
                       'proposta': proposta(pal_ocr, superficie) if pal_ocr else '',
