@@ -3,11 +3,11 @@
 @ordem-no-tomo 19
 @edicao-de-referencia 1883
 @texto-de-trabalho transcrição digitada da edição de 1893 (uso interno)
-@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo2-b.json, revisao-1883/registro-tomo2-c.json, revisao-1883/registro-tomo2.json)
+@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo2-b.json, revisao-1883/registro-tomo2-c.json, revisao-1883/registro-tomo2-d.json, revisao-1883/registro-tomo2.json)
 
 @cabecalho
-10ème dimanche après la Pentecôte
-Sur l’orgueil
+DIXIÈME DIMANCHE APRÈS LA PENTECÔTE
+Sur l’Orgueil
 
 @epigrafe
 Non sum sicut cæteri hominum.
@@ -108,7 +108,7 @@ Tollens ergo membra Christi, faciam membra meretricis ? Absit. I COR. VI, 15.
 MATTH. XI, 25.
 
 @nota 4
-Rodriguez rapporte (p.213, tome III), que Pallade… le démon sous la forme d’une femme qui le traîna. (Note du Saint)
+Rodriguez rapporte (p. 313, tom. IV), que Pallade... le démon sous la forme d’une femme qui le traîna. (Note du Vénérable.)
 
 @nota 5
 JUDITH, III, 13.
@@ -135,10 +135,10 @@ Ce solitaire orgueilleux ne revint point vers saint Palémon après sa faille, m
 MATTH. XXIII, 5-6.
 
 @nota 13
-Origène… Pasteur apostolique, tome I, p.261.  (Note du Saint)
+Origène... Pasteur apostolique, tome I, p. 261. (Note du Vénérable.)
 
 @nota 14
-Des petits montagnards et des bergers de cochons n’en sont pas exempts.   (Note du Saint)
+Des petits montagnards et des bergers de cochons n’en sont pas exempts. (Note du Vénérable.)
 
 @nota 15
 ECCLI. X, 15.
@@ -165,7 +165,7 @@ Vie des Pères du désert, t. Ier, p.52.
 Vie des Pères du désert, saint Macaire d’Egypte, t.II, p.358.
 
 @nota 23
-“ Vous ne laisserez pas d’être damnés, si vous n’avez pas l’humilité, ” c’est-à-dire vous vous exposerez au péril d’être damnés, si vous n’avez pas l’humilité que Dieu demande de vous.
+“ Vous ne laisserez pas d’être damnés, si vous n’avez l’humilité, ” c’est-à-dire, vous vous exposerez au péril d’être damnés, si vous n’avez pas l’humilité que Dieu demande de vous.
 
 @nota 24
 I TIM I, 13 ; I COR. XV, 8-9.

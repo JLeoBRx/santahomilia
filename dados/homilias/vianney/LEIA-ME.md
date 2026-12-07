@@ -48,8 +48,8 @@ conferência, ressalva) e blocos `@cabecalho`, `@epigrafe`, `@paragrafo N`,
 
 ## Estado
 
-A Etapa 1 está em andamento. O tomo 1 já foi revisto pela edição de 1883
-(Etapa 1A): cada diferença foi conferida na imagem da página e decidida; ver
-`revisao-1883/RELATORIO-TOMO1.md`. Os tomos 2 a 4 ainda têm o texto de
-trabalho (Etapas 1B e 1C). `colacao-1883.json` e `COLACAO.md` descrevem o texto
+A Etapa 1 está em andamento. Os tomos 1 e 2 já foram revistos pela edição de
+1883 (Etapas 1A e 1B): cada diferença foi conferida na imagem da página e
+decidida; ver `revisao-1883/RELATORIO-TOMO1.md` e `RELATORIO-TOMO2.md`. Os
+tomos 3 e 4 ainda têm o texto de trabalho (Etapa 1C). `colacao-1883.json` e `COLACAO.md` descrevem o texto
 antes da revisão.

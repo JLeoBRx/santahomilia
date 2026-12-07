@@ -3,10 +3,10 @@
 @ordem-no-tomo 21
 @edicao-de-referencia 1883
 @texto-de-trabalho transcrição digitada da edição de 1893 (uso interno)
-@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo2-b.json, revisao-1883/registro-tomo2-c.json, revisao-1883/registro-tomo2.json)
+@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo2-b.json, revisao-1883/registro-tomo2-c.json, revisao-1883/registro-tomo2-d.json, revisao-1883/registro-tomo2.json)
 
 @cabecalho
-11ème dimanche après la Pentecôte
+ONZIÈME DIMANCHE APRÈS LA PENTECÔTE
 Sur la Médisance
 
 @epigrafe
@@ -93,7 +93,7 @@ Que devons-nous conclure de tout cela, M.F. ? Le voici. C’est de ne pas prendr
 ISAI. VI, 6-7.
 
 @nota 2
-Médire en se confessant..., médire d’une personne qui veut s’établir. (Note du Saint)
+Médire en se confessant..., médire d’une personne qui veut s’établir. (Note du Vénérable.)
 
 @nota 3
 GEN. IX, 21 ; XIX, 32-34.
@@ -108,10 +108,10 @@ LUC. VII, 39.
 LUC. XVIII, 11, 14.
 
 @nota 7
-Dire du mal du prochain dans son cœur.  (Note du Saint) Melius est nomen bonum quam divitiae multae : super argentum et aurum, gratia bona. PROV. XXII, 1.
+Dire du mal du prochain dans son cœur. (Note du Vénérable.)
 
 @nota 8
-L’on peut faire connaître les défauts d’une personne si l’on vous demande ce que c’est qu’une telle personne, parce que l’on voudrait faire un établissement. Vous pouvez dire la vérité ; mais jamais par vengeance, ni n’étant pas sûr de ce que vous dites. (Note du Saint.) Sex sunt quæ odit Dominus, et septimum delestatur anima ejus : oculos sublimes,... et eum qui seminat inter fratres discordias. PROV. VI, 16-19.
+L’on peut faire connaître les défauts d’une personne si l’on vous demande ce que c’est qu’une telle personne, parce que l’on voudrait faire un établissement. Vous pouvez dire la vérité ; mais, jamais par vengeance, ni n’étant pas sûr de ce que vous dites. (Note du Vénérable.)
 
 @nota 9
 I COR. VI, 10.
@@ -126,7 +126,7 @@ ZACH. II, 8.
 LUC. X, 16.
 
 @nota 13
-Où l’on médit le plus, c’est dans les ventes : on commence à dire de bonnes choses, et l’on finit par dire toutes sortes de médisances... dans les cabarets... (Note du Saint.) In multiloquio non deerit peccatum. PROV. X, 19.
+Où l’on médit le plus, c’est dans les ventes : on commence à dire de bonnes choses, et l’on finit par dire toutes sortes de médisances... dans les cabarets... (Note du Vénérable.)
 
 @nota 14
 JAC. III, 8.

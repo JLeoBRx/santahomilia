@@ -3,11 +3,11 @@
 @ordem-no-tomo 20
 @edicao-de-referencia 1883
 @texto-de-trabalho transcrição digitada da edição de 1893 (uso interno)
-@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo2-b.json, revisao-1883/registro-tomo2-c.json, revisao-1883/registro-tomo2.json)
+@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo2-b.json, revisao-1883/registro-tomo2-c.json, revisao-1883/registro-tomo2-d.json, revisao-1883/registro-tomo2.json)
 
 @cabecalho
-11ème dimanche après la Pentecôte
-Sur le jugement téméraire
+ONZIÈME DIMANCHE APRÈS LA PENTECÔTE
+Sur le Jugement téméraire
 
 @epigrafe
 Deus, gratias ago tibi, quia non sum sicut coeteri hominum : raptores, injusti, adulteri, velut hic
@@ -131,7 +131,7 @@ MATTH. VII, 1-2.
 MATTH. VII ; TOB. IV, 16.
 
 @nota 13
-Ici le Saint répète le trait d’histoire cité plus haut.
+Ici le Vénérable répète le trait d’histoire cité plus haut, p. 405.
 
 @nota 14
 Qui diligit proximum, legem implevit. Cette parole est de saint Paul, ROM. XIII, 8.

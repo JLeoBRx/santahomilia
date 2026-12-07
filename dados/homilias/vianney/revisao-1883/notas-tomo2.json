@@ -1,0 +1,801 @@
+{
+ "_leia": [
+  "Notas da edição de 1883 no tomo 2: rodapés dentro dos sermões («Note du Vén.» e outros) e as notas do fim do volume («Notes», p. 467–470 impressas; p. 475–478 do PDF).",
+  "Decisões V3 (07/12/2026): as notas que vêm de 1883 têm o texto de 1883; «antes» guarda a redação de 1893 (variante). Duas notas de 1883 faltavam e foram acrescentadas (v33 «Marques, preuves.»; v30 nota G bis, cuja chamada estava sem nota e cujo texto a extração tinha emendado em outra nota); em v30 o rodapé de 1883 «Lorsque la messe est d’obligation.» e a nota H passaram a ser duas notas na mesma chamada.",
+  "Decisão V4: cabeçalhos de 1883; o de 1893 fica no catálogo (cabecalho_1893).",
+  "Os acréscimos de 1893 dentro dessas notas (ex.: «Melius est nomen bonum…», «In multiloquio…») ficam só em «antes». As demais notas do texto de trabalho no tomo 2 não existem em 1883 e aguardam decisão.",
+  "Rodapés com número diferente de 1893 seguem 1883 (v30 «Rodriguez, t. III, p. 73», 1893 «p. 573»; v41 «p. 313, tom. IV», 1893 «p.213, tome III»)."
+ ],
+ "notas": [
+  {
+   "nota_1883": "Notes, note A",
+   "pagina_1883_pdf": 475,
+   "sermao": "v23",
+   "nota_no_texto": 2
+  },
+  {
+   "nota_1883": "Notes, note B",
+   "pagina_1883_pdf": 475,
+   "sermao": "v24",
+   "nota_no_texto": 5
+  },
+  {
+   "nota_1883": "Notes, note E",
+   "pagina_1883_pdf": 476,
+   "sermao": "v27",
+   "nota_no_texto": 10
+  },
+  {
+   "nota_1883": "Notes, note G",
+   "pagina_1883_pdf": 476,
+   "sermao": "v29",
+   "nota_no_texto": 24
+  },
+  {
+   "nota_1883": "Notes, note G bis",
+   "pagina_1883_pdf": 476,
+   "sermao": "v30",
+   "nota_no_texto": 3
+  },
+  {
+   "nota_1883": "Notes, note H",
+   "pagina_1883_pdf": 477,
+   "sermao": "v30",
+   "nota_no_texto": 5
+  },
+  {
+   "nota_1883": "Notes, note J",
+   "pagina_1883_pdf": 477,
+   "sermao": "v34",
+   "nota_no_texto": 1
+  },
+  {
+   "nota_1883": "Notes, note O",
+   "pagina_1883_pdf": 477,
+   "sermao": "v37",
+   "nota_no_texto": 3
+  },
+  {
+   "nota_1883": "Notes, note O bis",
+   "pagina_1883_pdf": 478,
+   "sermao": "v40",
+   "nota_no_texto": 6
+  },
+  {
+   "nota_1883": "Notes, note P",
+   "pagina_1883_pdf": 478,
+   "sermao": "v41",
+   "nota_no_texto": 23
+  }
+ ],
+ "rodapes_1883": [
+  {
+   "sermao": "v24",
+   "pagina_1883_pdf": 38
+  },
+  {
+   "sermao": "v24",
+   "pagina_1883_pdf": 44
+  },
+  {
+   "sermao": "v26",
+   "pagina_1883_pdf": 82
+  },
+  {
+   "sermao": "v26",
+   "pagina_1883_pdf": 84
+  },
+  {
+   "sermao": "v27",
+   "pagina_1883_pdf": 91
+  },
+  {
+   "sermao": "v27",
+   "pagina_1883_pdf": 92
+  },
+  {
+   "sermao": "v27",
+   "pagina_1883_pdf": 93
+  },
+  {
+   "sermao": "v27",
+   "pagina_1883_pdf": 99
+  },
+  {
+   "sermao": "v28",
+   "pagina_1883_pdf": 109
+  },
+  {
+   "sermao": "v30",
+   "pagina_1883_pdf": 149
+  },
+  {
+   "sermao": "v30",
+   "pagina_1883_pdf": 154
+  },
+  {
+   "sermao": "v30",
+   "pagina_1883_pdf": 157
+  },
+  {
+   "sermao": "v30",
+   "pagina_1883_pdf": 165
+  },
+  {
+   "sermao": "v33",
+   "pagina_1883_pdf": 213
+  },
+  {
+   "sermao": "v34",
+   "pagina_1883_pdf": 232
+  },
+  {
+   "sermao": "v34",
+   "pagina_1883_pdf": 247
+  },
+  {
+   "sermao": "v39",
+   "pagina_1883_pdf": 343
+  },
+  {
+   "sermao": "v39",
+   "pagina_1883_pdf": 354
+  },
+  {
+   "sermao": "v39",
+   "pagina_1883_pdf": 359
+  },
+  {
+   "sermao": "v41",
+   "pagina_1883_pdf": 388
+  },
+  {
+   "sermao": "v41",
+   "pagina_1883_pdf": 394
+  },
+  {
+   "sermao": "v41",
+   "pagina_1883_pdf": 394
+  },
+  {
+   "sermao": "v42",
+   "pagina_1883_pdf": 423
+  },
+  {
+   "sermao": "v43",
+   "pagina_1883_pdf": 429
+  },
+  {
+   "sermao": "v43",
+   "pagina_1883_pdf": 431
+  },
+  {
+   "sermao": "v43",
+   "pagina_1883_pdf": 432
+  },
+  {
+   "sermao": "v43",
+   "pagina_1883_pdf": 440
+  },
+  {
+   "sermao": "v44",
+   "pagina_1883_pdf": 458
+  }
+ ],
+ "alteracoes": [
+  {
+   "sermao": "v23",
+   "o_que": "nota",
+   "antes": "Le Vénérable semble insinuer que la circonstance du dimanche aggrave le péché. Bien que plusieurs théologiens soient de cet avis, le plus grand nombre admettent le contraire. La circonstance du dimanche, à moins qu’elle ne soit entendue et voulue positivement par le pécheur dans son péché, n’augmente pas la malice de la faute.",
+   "depois": "“ Avez-vous commis de ces péchés dans l’Église ? Est-ce un saint jour de dimanche. ” Le Vénérable semble insinuer que la circonstance du dimanche aggrave le péché. Bien que plusieurs théologiens soient de cet avis, le plus grand nombre admettent le contraire. La circonstance du dimanche, à moins qu’elle ne soit entendue et voulue positivement par le pécheur dans son péché, n’augmente pas la malice de la faute.",
+   "origem_1883": "Notes, note A",
+   "pagina_1883_pdf": 475,
+   "motivo": "texto da nota como em 1883 (decisão V3)"
+  },
+  {
+   "sermao": "v23",
+   "o_que": "cabeçalho",
+   "antes": [
+    "Dimanche de Quasimodo",
+    "Sur la Confession pascale."
+   ],
+   "depois": [
+    "DIMANCHE DE QUASIMODO",
+    "Sur la Confession pascale"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v24",
+   "o_que": "nota",
+   "antes": "Saint Grégoire le Grand, – saint Léon le Grand, – saint Augustin, Massillon. – Il est vrai que Voltaire et d’autres, à la mort, ont avoué qu’il se sont trompés : c’est-à-dire, qu’ils ont vécu en impies et qu’ils sont morts dans leur impiété. (Note du Vénérable.) Le Vénérable est d’accord avec le livre de la Sagesse, qui nous montre les impies parlant ainsi des justes au jour du jugement : “ Voilà ceux que nous avons autrefois tournés en dérision, et dont nous nous sommes moqués. Nous, insensés, nous regardions leur vie comme une folie et leur mort comme déshonorante. Mais maintenant ils sont comptés au nombre des enfants de Dieu, et ils ont leur héritage parmi les saints... ” Sap. V, 3 et seq.",
+   "depois": "Saint Grégoire le Grand, – saint Léon le Grand, – saint Augustin, – Massillon. – Il est vrai que Voltaire et d’autres, à la mort, ont avoué qu’ils se sont trompés : c’est-à-dire, qu’ils ont vécu en impies et qu’ils sont morts dans leur impiété. (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 38,
+   "motivo": "texto da nota como em 1883 (decisão V3)"
+  },
+  {
+   "sermao": "v24",
+   "o_que": "nota",
+   "antes": "Voyez sainte Thérèse et saint Martin. (Note du Vénérable)",
+   "depois": "Voyez sainte Thérèse et saint Martin. (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 44,
+   "motivo": "texto da nota como em 1883 (decisão V3)"
+  },
+  {
+   "sermao": "v24",
+   "o_que": "nota",
+   "antes": "Le contexte semble indiquer plutôt la persévérance dans la pratique de la piété, que la persévérance dans la pratique de la vertu, comme le montrent ces mots : “ Vos confessions sont-elles bien faites ?... ” Et plus bas “ Avez-vous pris toutes les précautions que vous deviez prendre pour bien faire et confession et communion ? ” Ou bien le Vénérable veut-il parler d’une persévérance apparente seulement ?",
+   "depois": "“ Vos confessions sont-elles bien faites ? car vous pouvez persévérer dans la pratique de la vertu et être damnés. ” Le contexte semble indiquer plutôt la persévérance dans la pratique de la piété, que la persévérance dans la pratique de la vertu, comme le montrent ces mots : “ Vos confessions sont-elles bien faites ?... ” Et plus bas, “ avez-vous pris toutes les précautions que vous deviez prendre pour bien faire confession et communion. ” Ou bien le Vénérable veut-il parler d’une persévérance apparente seulement.",
+   "origem_1883": "Notes, note B",
+   "pagina_1883_pdf": 475,
+   "motivo": "texto da nota como em 1883 (decisão V3)"
+  },
+  {
+   "sermao": "v24",
+   "o_que": "cabeçalho",
+   "antes": [
+    "2ème Dimanche après Pâques",
+    "Sur la Persévérance"
+   ],
+   "depois": [
+    "DEUXIÈME DIMANCHE APRÈS PÂQUES",
+    "Sur la Persévérance"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v25",
+   "o_que": "cabeçalho",
+   "antes": [
+    "3ème dimanche après Pâques",
+    "Sur les Afflictions"
+   ],
+   "depois": [
+    "TROISIÈME DIMANCHE APRÈS PÂQUES",
+    "Sur les Afflictions"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v26",
+   "o_que": "nota",
+   "antes": "Citer le reste du Pater…Exemple du Berger.  (Note du Saint)",
+   "depois": "Citer le reste du Pater... Exemple du Berger. (Note du Vén.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 82,
+   "motivo": "texto da nota como em 1883 (decisão V3)"
+  },
+  {
+   "sermao": "v26",
+   "o_que": "cabeçalho",
+   "antes": [
+    "5ème dimanche après Pâques",
+    "Sur la Prière"
+   ],
+   "depois": [
+    "CINQUIÈME DIMANCHE APRÈS PÂQUES",
+    "Sur la Prière"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v27",
+   "o_que": "nota",
+   "antes": "Rodriguez, t. IV, p. 519.   (Note du Saint)",
+   "depois": "Rodriguez, t. IV, p. 519. (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 91,
+   "motivo": "texto da nota como em 1883 (decisão V3)"
+  },
+  {
+   "sermao": "v27",
+   "o_que": "nota",
+   "antes": "Rodriguez, t. III, p. 599. (Note du Saint)",
+   "depois": "Rodriguez, t. III, p. 599. (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 92,
+   "motivo": "texto da nota como em 1883 (decisão V3)"
+  },
+  {
+   "sermao": "v27",
+   "o_que": "nota",
+   "antes": "Rodriguez, t. III, p. 521. (Note du Saint)",
+   "depois": "Rodriguez, tome III, p. 521. (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 93,
+   "motivo": "texto da nota como em 1883 (decisão V3)"
+  },
+  {
+   "sermao": "v27",
+   "o_que": "nota",
+   "antes": "Rodriguez, t. IV, p. 620. (Note du Saint)",
+   "depois": "Rodriguez, tome IV, page 620. (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 99,
+   "motivo": "texto da nota como em 1883 (decisão V3)"
+  },
+  {
+   "sermao": "v27",
+   "o_que": "nota",
+   "antes": "Les vogues sont des fêtes mondaines et bruyantes, données à certaines époques de l’année dans la région Lyonnaise, et qui durent deux et quelques huit jours. Des spectacles forains, des danses publiques, forment l’attrait et le danger de ces fêtes.",
+   "depois": "Les vogues sont des fêtes mondaines et bruyantes, données à certaines époques de l’année dans la région Lyonnaise, et qui durent deux et quelquefois huit jours. Des spectacles forains, des danses publiques, forment l’attrait et le danger de ces fêtes.",
+   "origem_1883": "Notes, note E",
+   "pagina_1883_pdf": 476,
+   "motivo": "texto da nota como em 1883 (decisão V3)"
+  },
+  {
+   "sermao": "v27",
+   "o_que": "cabeçalho",
+   "antes": [
+    "Sur les Rogations et",
+    "les Processions",
+    "L’Abstinence et les Quatre-Temps"
+   ],
+   "depois": [
+    "SUR LES ROGATIONS, LES PROCESSIONS,",
+    "L’Abstinence et les Quatre-Temps"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v28",
+   "o_que": "nota",
+   "antes": "Il est certain que nous sommes fait pour être heureux : chacun, depuis le plus pauvre jusqu’au plus riche, cherche quelques chose qui le contente et remplisse ses désirs. (Note du Saint)",
+   "depois": "Il est certain que nous sommes faits pour être heureux : (chacun) depuis le plus pauvre jusqu’au plus riche, cherche quelque chose qui le contente et remplisse ses désirs. (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 109,
+   "motivo": "texto da nota como em 1883 (decisão V3)"
+  },
+  {
+   "sermao": "v28",
+   "o_que": "cabeçalho",
+   "antes": [
+    "Pour le jour de l’Ascension"
+   ],
+   "depois": [
+    "POUR LE JOUR DE L’ASCENSION"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v29",
+   "o_que": "nota",
+   "antes": "Il s’agit ici, non pas de tout péché, mais du péché mortel.",
+   "depois": "“ Hélas ! que de chrétiens le traitent encore plus cruellement ! Mais, me direz-vous, comment est-ce que l’on pourrait se comporter de cette manière ?... – Toutes les fois que vous consentez au péché... ” Il s’agit ici, non pas de tout péché, mais du péché mortel.",
+   "origem_1883": "Notes, note G",
+   "pagina_1883_pdf": 476,
+   "motivo": "texto da nota como em 1883 (decisão V3)"
+  },
+  {
+   "sermao": "v29",
+   "o_que": "cabeçalho",
+   "antes": [
+    "Pour le jour de",
+    "la Fête-Dieu."
+   ],
+   "depois": [
+    "FÊTE-DIEU"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v30",
+   "o_que": "nota acrescentada",
+   "antes": "",
+   "depois": "1° Dans le saint sacrifice de la Messe, Jésus-Christ est le souverain prêtre et le principal ministre. Il offre le sacrifice en son nom et par sa puissance propre ; sans doute, il se sert de mains étrangères pour l’offrir, mais lui seul communique toute l’efficacité au sacrifice. 2° Le prêtre qui célèbre est vraiment prêtre, et ministre du sacrifice. Il a été appelé et ordonné dans ce but ; il a reçu ce pouvoir de Jésus-Christ. Il est le ministre de Jésus-Christ et tient la place du Sauveur. Il offre donc immédiatement le sacrifice par l’action et le ministère qui lui sont personnels. Il l’offre seul, sans qu’il soit besoin des assistants. 3° Les fidèles, en effet, ne sont pas vraiment, strictement, les ministres du sacrifice. Si quelquefois ils sont appelés ministres offrant le saint sacrifice, c’est dans un sens large, ils ne l’offrent point par eux-mêmes, mais par le ministère du prêtre. Et voici comment ils y concourent. 1° D’une façon générale, comme membres de l’Église qui députe le prêtre pour offrir le sacrifice en son nom ; 2° d’une façon spéciale, lorsque les fidèles assistant à la messe, s’y unissent d’intention au prêtre pour offrir à Dieu ce sacrifice ; 3° d’une façon très spéciale, lorsqu’ils concourent d’une manière plus prochaine au sacrifice, soit servant le prêtre à l’autel, soit en donnant des aumônes pour faire célébrer des messes.",
+   "chamada": "les prêtres et le peuple[^?] → les prêtres et le peuple[^…]",
+   "origem_1883": "Notes, note G bis (chamada «Voir Note G bis» no rodapé)",
+   "pagina_1883_pdf": 476,
+   "motivo": "nota da edição de 1883 que faltava no texto de trabalho (decisão V3)"
+  },
+  {
+   "sermao": "v30",
+   "o_que": "nota",
+   "antes": "Ce trait d’histoire est aussi rapporté par le P. Rossignoli, Merveilles divines dans la Sainte Eucharistie, LXIIe  merveille. 2 1° Dans le saint sacrifice de la Messe, Jésus-Christ est le souverain prêtre et le principal ministre. Il offre le sacrifice en son nom et par sa puissance propre ; sans doute, il se sert de mains étrangères pour l’offrir, mais lui seul communique toute l’efficacité au sacrifice. 2° Le prêtre qui célèbre est vraiment prêtre et ministre du sacrifice. Il a été appelé et ordonné dans ce but ; il a reçu ce pouvoir de Jésus-Christ. Il est le ministre de Jésus-Christ et tient la place du Sauveur. II offre donc immédiatement le sacrifice par l’action et le ministère qui lui sont personnels. Il l’offre seul, sans qu’il soit besoin du concours des assistants. 3° Les fidèles, en effet, ne sont pas vraiment, strictement, les ministres du sacrifice. Si quelquefois ils sont appelés ministres offrant le saint sacrifice, c’est dans un sens large, ils ne l’offrent point par eux-mêmes, mais par le ministère du prêtre. Et voici comment ils y concourent : 1° D’une façon générale, comme membres de l’Église qui députe le prêtre pour offrir le sacrifice en son nom ; 2° d’une façon spéciale, lorsque les fidèles assistant à la messe, s’unissent d’intention au prêtre pour offrir à Dieu ce sacrifice ; 3° d’une façon très spéciale, lorsqu’ils concourent d’une manière plus prochaine au sacrifice, soit en servant le prêtre à l’autel, soit en donnant des aumônes pour faire célébrer des messes.",
+   "depois": "Ce trait d’histoire est aussi rapporté par le P. Rossignoli, Merveilles divines dans la Sainte Eucharistie, LXIIe  merveille.",
+   "origem_1883": "—",
+   "pagina_1883_pdf": 476,
+   "motivo": "a extração tinha emendado nesta nota (de 1893) o texto da nota G bis de 1883, que voltou para a sua chamada («le peuple»)"
+  },
+  {
+   "sermao": "v30",
+   "o_que": "nota acrescentada",
+   "antes": "",
+   "depois": "“ Si nous étions distraits volontairement pendant une de ces parties, nous commettrions un péché mortel. ” Cette assertion du Vénérable curé d’Ars est sévère. Les fidèles ne doivent pas être traités plus rigoureusement que les prêtres. Or, les prêtres sont taxés de péché mortel seulement, s’ils se rendent coupables d’une distraction volontaire pendant la consécration.",
+   "chamada": "logo depois da chamada do rodapé em «péché mortel»",
+   "origem_1883": "Notes, note H",
+   "pagina_1883_pdf": 477,
+   "motivo": "em 1883 o rodapé deste ponto é «Lorsque la messe est d’obligation.» e o comentário está na nota H do fim do volume; o texto de trabalho tinha só o comentário (com a redação de 1893)"
+  },
+  {
+   "sermao": "v30",
+   "o_que": "nota",
+   "antes": "Rodriguez, t. III, p.575. Saint Grégoire. (Note du Saint)",
+   "depois": "Rodriguez, t. III, p. 575. Saint Grégoire. (Note du Vén.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 149,
+   "motivo": "texto da nota como em 1883 (decisão V3)"
+  },
+  {
+   "sermao": "v30",
+   "o_que": "nota",
+   "antes": "Saint Ambroise… “ Où vas-tu ? – Je vais à l’église. – Va, malheureux, pour y pleurer… ”  (Note du Saint)",
+   "depois": "Saint Ambroise..... “ Où vas-tu ? – Je vais à l’église. – Va, malheureux, pour y pleurer... ” (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 157,
+   "motivo": "texto da nota como em 1883 (decisão V3)"
+  },
+  {
+   "sermao": "v30",
+   "o_que": "nota",
+   "antes": "Saint Bonaventure…Rodriguez, t. III, p. 573.",
+   "depois": "Saint Bonaventure... Rodriguez, t. III, p. 73. (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 165,
+   "motivo": "texto da nota como em 1883 (decisão V3)"
+  },
+  {
+   "sermao": "v30",
+   "o_que": "nota",
+   "antes": "“ Si nous étions distraits volontairement pendant une de ces parties, nous commettrions un péché mortel. ” Cette assertion du Saint curé d’Ars est sévère. Les fidèles ne doivent pas être traités plus rigoureusement que les prêtres. Or les prêtres sont taxés de péché mortel seulement s’ils se rendent coupables d’une distraction volontaire pendant la consécration.",
+   "depois": "Lorsque la messe est d’obligation.",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 154,
+   "motivo": "texto da nota como em 1883 (decisão V3)"
+  },
+  {
+   "sermao": "v30",
+   "o_que": "cabeçalho",
+   "antes": [
+    "2ème dimanche après la Pentecôte",
+    "Sur la sainte Messe"
+   ],
+   "depois": [
+    "DEUXIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la sainte Messe"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v31",
+   "o_que": "cabeçalho",
+   "antes": [
+    "3ème dimanche après la Pentecôte",
+    "(PREMIER SERMON)",
+    "Sur la miséricorde de Dieu"
+   ],
+   "depois": [
+    "TROISIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la miséricorde de Dieu"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v32",
+   "o_que": "cabeçalho",
+   "antes": [
+    "3ème dimanche après la Pentecôte",
+    "(DEUXIÈME SERMON)",
+    "Sur la miséricorde de Dieu envers le Pécheur."
+   ],
+   "depois": [
+    "TROISIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la miséricorde de Dieu envers le Pécheur"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v33",
+   "o_que": "nota acrescentada",
+   "antes": "",
+   "depois": "Marques, preuves.",
+   "chamada": "ce sont là les montres que → ce sont là les montres[^…] que",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 213,
+   "motivo": "nota da edição de 1883 que faltava no texto de trabalho (decisão V3)"
+  },
+  {
+   "sermao": "v33",
+   "o_que": "cabeçalho",
+   "antes": [
+    "4ème dimanche après la Pentecôte",
+    "Sur l’Espérance"
+   ],
+   "depois": [
+    "QUATRIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Espérance"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v34",
+   "o_que": "nota",
+   "antes": "Truffes : pomme de terre.",
+   "depois": "Truffes ; pommes de terre.",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 232,
+   "motivo": "texto da nota como em 1883 (decisão V3)"
+  },
+  {
+   "sermao": "v34",
+   "o_que": "nota",
+   "antes": "Il y encore ces jurements déguisés en disant : S….di, c’est comme si vous disiez S…..Dieu.  (Note du Saint)",
+   "depois": "Il y a encore ces jurements déguisés en disant : S....di, c’est comme si vous disiez : S... Dieu. (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 247,
+   "motivo": "texto da nota como em 1883 (decisão V3)"
+  },
+  {
+   "sermao": "v34",
+   "o_que": "cabeçalho",
+   "antes": [
+    "5ème dimanche après la Pentecôte.",
+    "Sur le deuxième Commandement de Dieu"
+   ],
+   "depois": [
+    "CINQUIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le deuxième Commandement de Dieu"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v35",
+   "o_que": "cabeçalho",
+   "antes": [
+    "6ème dimanche après la Pentecôte",
+    "Sur la Communion"
+   ],
+   "depois": [
+    "SIXIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la Communion"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v36",
+   "o_que": "cabeçalho",
+   "antes": [
+    "7ème dimanche après la Pentecôte",
+    "Sur la fausse et vraie Vertu"
+   ],
+   "depois": [
+    "SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la fausse et vraie Vertu"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v37",
+   "o_que": "nota",
+   "antes": "Mentir par orgueil, dit le Saint, c’est raconter ce que l’on a fait ou ce que l’on a dit, et qu’on l’augmente. ” Et plus loin, il ajoute : “ Mentir par orgueil, c’est un péché mortel, en disant plus que nous n’avons fait ou dit, pour nous faire estimer. ” Pour qu’il y eut péché mortel dans cette circonstance, il faudrait que les choses augmentées, amplifiées, scandalisassent gravement les personnes présentes, ou que le sentiment d’orgueil fût extrêmement grave dans le cœur de celui qui profère le mensonge.",
+   "depois": "“ Mentir par orgueil, dit le Vénérable (p. 289), c’est raconter ce que l’on a fait ou ce que l’on a dit, et qu’on l’augmente. ” Et plus loin (p. 290), il ajoute : “ Mentir par orgueil, c’est un péché mortel, en disant plus que nous n’avons fait ou dit, pour nous faire estimer. ” Pour qu’il y eût péché mortel dans cette circonstance, il faudrait que les choses augmentées, amplifiées, scandalisassent gravement les personnes présentes, ou que le sentiment d’orgueil fût extrêmement grave dans le cœur de celui qui profère le mensonge.",
+   "origem_1883": "Notes, note O",
+   "pagina_1883_pdf": 477,
+   "motivo": "texto da nota como em 1883 (decisão V3)"
+  },
+  {
+   "sermao": "v37",
+   "o_que": "cabeçalho",
+   "antes": [
+    "7ème dimanche après la Pentecôte",
+    "Sur le Mensonge"
+   ],
+   "depois": [
+    "SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le Mensonge"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v38",
+   "o_que": "cabeçalho",
+   "antes": [
+    "7ème dimanche après la Pentecôte",
+    "(TROISIÈME SERMON)",
+    "Nécessité de faire de bonnes œuvres"
+   ],
+   "depois": [
+    "SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la nécessité de faire de bonnes œuvres"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v39",
+   "o_que": "nota",
+   "antes": "Saint Jérôme.  (Note du Saint)",
+   "depois": "Saint Jérôme. (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 343,
+   "motivo": "texto da nota como em 1883 (decisão V3)"
+  },
+  {
+   "sermao": "v39",
+   "o_que": "nota",
+   "antes": "Hélas ! ce ne sera qu’au jugement général que nous connaîtrons bien les péchés que nous avons fait commettre aux autres.   (Note du Saint.)",
+   "depois": "Hélas ! ce ne sera qu’au jugement général que nous connaîtrons bien les péchés que nous avons fait commettre aux autres. (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 354,
+   "motivo": "texto da nota como em 1883 (decisão V3)"
+  },
+  {
+   "sermao": "v39",
+   "o_que": "cabeçalho",
+   "antes": [
+    "8ème dimanche après la Pentecôte",
+    "Sur le jugement particulier"
+   ],
+   "depois": [
+    "HUITIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le jugement particulier"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v40",
+   "o_que": "nota",
+   "antes": "Jésus-Christ a établi la preuve la plus incontestable de l’amour dans le don de sa propre vie : “ On ne peut témoigner une plus grande affection à ses amis qu’en mourant pour eux. ”",
+   "depois": "“ Combien le bon Dieu estime notre âme, puisqu’il a fait tout ce qu’il était possible à Dieu de faire pour rendre heureuse une créature. ” Jésus-Christ a établi la preuve la plus incontestable de l’amour dans le don de sa propre vie. “ On ne peut témoigner une plus grande affection à ses amis, qu’en mourant pour eux. ”",
+   "origem_1883": "Notes, note O bis",
+   "pagina_1883_pdf": 478,
+   "motivo": "texto da nota como em 1883 (decisão V3)"
+  },
+  {
+   "sermao": "v40",
+   "o_que": "cabeçalho",
+   "antes": [
+    "9ème dimanche après la Pentecôte",
+    "Sur les larmes de Jésus-Christ"
+   ],
+   "depois": [
+    "NEUVIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur les larmes de Jésus-Christ"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v41",
+   "o_que": "nota",
+   "antes": "Rodriguez rapporte (p.213, tome III), que Pallade… le démon sous la forme d’une femme qui le traîna. (Note du Saint)",
+   "depois": "Rodriguez rapporte (p. 313, tom. IV), que Pallade... le démon sous la forme d’une femme qui le traîna. (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 388,
+   "motivo": "texto da nota como em 1883 (decisão V3)"
+  },
+  {
+   "sermao": "v41",
+   "o_que": "nota",
+   "antes": "Origène… Pasteur apostolique, tome I, p.261.  (Note du Saint)",
+   "depois": "Origène... Pasteur apostolique, tome I, p. 261. (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 394,
+   "motivo": "texto da nota como em 1883 (decisão V3)"
+  },
+  {
+   "sermao": "v41",
+   "o_que": "nota",
+   "antes": "Des petits montagnards et des bergers de cochons n’en sont pas exempts.   (Note du Saint)",
+   "depois": "Des petits montagnards et des bergers de cochons n’en sont pas exempts. (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 394,
+   "motivo": "texto da nota como em 1883 (decisão V3)"
+  },
+  {
+   "sermao": "v41",
+   "o_que": "nota",
+   "antes": "“ Vous ne laisserez pas d’être damnés, si vous n’avez pas l’humilité, ” c’est-à-dire vous vous exposerez au péril d’être damnés, si vous n’avez pas l’humilité que Dieu demande de vous.",
+   "depois": "“ Vous ne laisserez pas d’être damnés, si vous n’avez l’humilité, ” c’est-à-dire, vous vous exposerez au péril d’être damnés, si vous n’avez pas l’humilité que Dieu demande de vous.",
+   "origem_1883": "Notes, note P",
+   "pagina_1883_pdf": 478,
+   "motivo": "texto da nota como em 1883 (decisão V3)"
+  },
+  {
+   "sermao": "v41",
+   "o_que": "cabeçalho",
+   "antes": [
+    "10ème dimanche après la Pentecôte",
+    "Sur l’orgueil"
+   ],
+   "depois": [
+    "DIXIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Orgueil"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v42",
+   "o_que": "nota",
+   "antes": "Ici le Saint répète le trait d’histoire cité plus haut.",
+   "depois": "Ici le Vénérable répète le trait d’histoire cité plus haut, p. 405.",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 423,
+   "motivo": "texto da nota como em 1883 (decisão V3)"
+  },
+  {
+   "sermao": "v42",
+   "o_que": "cabeçalho",
+   "antes": [
+    "11ème dimanche après la Pentecôte",
+    "Sur le jugement téméraire"
+   ],
+   "depois": [
+    "ONZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le Jugement téméraire"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v43",
+   "o_que": "nota",
+   "antes": "Médire en se confessant..., médire d’une personne qui veut s’établir. (Note du Saint)",
+   "depois": "Médire en se confessant..., médire d’une personne qui veut s’établir. (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 429,
+   "motivo": "texto da nota como em 1883 (decisão V3)"
+  },
+  {
+   "sermao": "v43",
+   "o_que": "nota",
+   "antes": "Dire du mal du prochain dans son cœur.  (Note du Saint) Melius est nomen bonum quam divitiae multae : super argentum et aurum, gratia bona. PROV. XXII, 1.",
+   "depois": "Dire du mal du prochain dans son cœur. (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 431,
+   "motivo": "texto da nota como em 1883 (decisão V3)"
+  },
+  {
+   "sermao": "v43",
+   "o_que": "nota",
+   "antes": "L’on peut faire connaître les défauts d’une personne si l’on vous demande ce que c’est qu’une telle personne, parce que l’on voudrait faire un établissement. Vous pouvez dire la vérité ; mais jamais par vengeance, ni n’étant pas sûr de ce que vous dites. (Note du Saint.) Sex sunt quæ odit Dominus, et septimum delestatur anima ejus : oculos sublimes,... et eum qui seminat inter fratres discordias. PROV. VI, 16-19.",
+   "depois": "L’on peut faire connaître les défauts d’une personne si l’on vous demande ce que c’est qu’une telle personne, parce que l’on voudrait faire un établissement. Vous pouvez dire la vérité ; mais, jamais par vengeance, ni n’étant pas sûr de ce que vous dites. (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 432,
+   "motivo": "texto da nota como em 1883 (decisão V3)"
+  },
+  {
+   "sermao": "v43",
+   "o_que": "nota",
+   "antes": "Où l’on médit le plus, c’est dans les ventes : on commence à dire de bonnes choses, et l’on finit par dire toutes sortes de médisances... dans les cabarets... (Note du Saint.) In multiloquio non deerit peccatum. PROV. X, 19.",
+   "depois": "Où l’on médit le plus, c’est dans les ventes : on commence à dire de bonnes choses, et l’on finit par dire toutes sortes de médisances... dans les cabarets... (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 440,
+   "motivo": "texto da nota como em 1883 (decisão V3)"
+  },
+  {
+   "sermao": "v43",
+   "o_que": "cabeçalho",
+   "antes": [
+    "11ème dimanche après la Pentecôte",
+    "Sur la Médisance"
+   ],
+   "depois": [
+    "ONZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la Médisance"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v44",
+   "o_que": "nota",
+   "antes": "Et le bien d’autrui (Note du Saint)",
+   "depois": "Et le bien d’autrui... (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 458,
+   "motivo": "texto da nota como em 1883 (decisão V3)"
+  },
+  {
+   "sermao": "v44",
+   "o_que": "cabeçalho",
+   "antes": [
+    "11ème dimanche après la Pentecôte",
+    "Sur les péchés cachés en confession"
+   ],
+   "depois": [
+    "ONZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur les péchés cachés en confession"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  }
+ ]
+}

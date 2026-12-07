@@ -1129,9 +1129,13 @@
    "codigo": "v23",
    "tomo": 2,
    "ordem_no_tomo": 1,
-   "ocasiao": "Dimanche de Quasimodo",
-   "titulo": "Sur la Confession pascale.",
+   "ocasiao": "DIMANCHE DE QUASIMODO",
+   "titulo": "Sur la Confession pascale",
    "cabecalho": [
+    "DIMANCHE DE QUASIMODO",
+    "Sur la Confession pascale"
+   ],
+   "cabecalho_1893": [
     "Dimanche de Quasimodo",
     "Sur la Confession pascale."
    ],
@@ -1164,10 +1168,11 @@
     "registros": [
      "revisao-1883/registro-tomo2-b.json",
      "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
      "revisao-1883/registro-tomo2.json"
     ],
-    "diferencas_conferidas": 28,
-    "trocadas": 27,
+    "diferencas_conferidas": 29,
+    "trocadas": 28,
     "mantidas_ruido_do_ocr": 1,
     "agrupadas": 0,
     "em_duvida": 0
@@ -1177,9 +1182,13 @@
    "codigo": "v24",
    "tomo": 2,
    "ordem_no_tomo": 2,
-   "ocasiao": "2ème Dimanche après Pâques",
+   "ocasiao": "DEUXIÈME DIMANCHE APRÈS PÂQUES",
    "titulo": "Sur la Persévérance",
    "cabecalho": [
+    "DEUXIÈME DIMANCHE APRÈS PÂQUES",
+    "Sur la Persévérance"
+   ],
+   "cabecalho_1893": [
     "2ème Dimanche après Pâques",
     "Sur la Persévérance"
    ],
@@ -1212,6 +1221,7 @@
     "registros": [
      "revisao-1883/registro-tomo2-b.json",
      "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
      "revisao-1883/registro-tomo2.json"
     ],
     "diferencas_conferidas": 61,
@@ -1225,9 +1235,13 @@
    "codigo": "v25",
    "tomo": 2,
    "ordem_no_tomo": 3,
-   "ocasiao": "3ème dimanche après Pâques",
+   "ocasiao": "TROISIÈME DIMANCHE APRÈS PÂQUES",
    "titulo": "Sur les Afflictions",
    "cabecalho": [
+    "TROISIÈME DIMANCHE APRÈS PÂQUES",
+    "Sur les Afflictions"
+   ],
+   "cabecalho_1893": [
     "3ème dimanche après Pâques",
     "Sur les Afflictions"
    ],
@@ -1261,6 +1275,7 @@
     "registros": [
      "revisao-1883/registro-tomo2-b.json",
      "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
      "revisao-1883/registro-tomo2.json"
     ],
     "diferencas_conferidas": 35,
@@ -1274,9 +1289,13 @@
    "codigo": "v26",
    "tomo": 2,
    "ordem_no_tomo": 4,
-   "ocasiao": "5ème dimanche après Pâques",
+   "ocasiao": "CINQUIÈME DIMANCHE APRÈS PÂQUES",
    "titulo": "Sur la Prière",
    "cabecalho": [
+    "CINQUIÈME DIMANCHE APRÈS PÂQUES",
+    "Sur la Prière"
+   ],
+   "cabecalho_1893": [
     "5ème dimanche après Pâques",
     "Sur la Prière"
    ],
@@ -1309,6 +1328,7 @@
     "registros": [
      "revisao-1883/registro-tomo2-b.json",
      "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
      "revisao-1883/registro-tomo2.json"
     ],
     "diferencas_conferidas": 48,
@@ -1322,9 +1342,14 @@
    "codigo": "v27",
    "tomo": 2,
    "ordem_no_tomo": 5,
-   "ocasiao": "Sur les Rogations et",
-   "titulo": "Sur les Rogations et",
+   "ocasiao": "SUR LES ROGATIONS, LES PROCESSIONS,",
+   "titulo": "Sur les Rogations, les Processions, l’Abstinence et les Quatre-Temps",
+   "titulo_origem": "as linhas do cabeçalho de 1883 reunidas numa frase",
    "cabecalho": [
+    "SUR LES ROGATIONS, LES PROCESSIONS,",
+    "L’Abstinence et les Quatre-Temps"
+   ],
+   "cabecalho_1893": [
     "Sur les Rogations et",
     "les Processions",
     "L’Abstinence et les Quatre-Temps"
@@ -1359,6 +1384,7 @@
     "registros": [
      "revisao-1883/registro-tomo2-b.json",
      "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
      "revisao-1883/registro-tomo2.json"
     ],
     "diferencas_conferidas": 36,
@@ -1372,9 +1398,12 @@
    "codigo": "v28",
    "tomo": 2,
    "ordem_no_tomo": 6,
-   "ocasiao": "Pour le jour de l’Ascension",
-   "titulo": "Pour le jour de l’Ascension",
+   "ocasiao": "POUR LE JOUR DE L’ASCENSION",
+   "titulo": "POUR LE JOUR DE L’ASCENSION",
    "cabecalho": [
+    "POUR LE JOUR DE L’ASCENSION"
+   ],
+   "cabecalho_1893": [
     "Pour le jour de l’Ascension"
    ],
    "inedito": false,
@@ -1407,6 +1436,7 @@
     "registros": [
      "revisao-1883/registro-tomo2-b.json",
      "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
      "revisao-1883/registro-tomo2.json"
     ],
     "diferencas_conferidas": 20,
@@ -1420,9 +1450,12 @@
    "codigo": "v29",
    "tomo": 2,
    "ordem_no_tomo": 7,
-   "ocasiao": "Pour le jour de la Fête-Dieu.",
-   "titulo": "Pour le jour de la Fête-Dieu",
+   "ocasiao": "FÊTE-DIEU",
+   "titulo": "FÊTE-DIEU",
    "cabecalho": [
+    "FÊTE-DIEU"
+   ],
+   "cabecalho_1893": [
     "Pour le jour de",
     "la Fête-Dieu."
    ],
@@ -1455,10 +1488,11 @@
     "registros": [
      "revisao-1883/registro-tomo2-b.json",
      "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
      "revisao-1883/registro-tomo2.json"
     ],
-    "diferencas_conferidas": 20,
-    "trocadas": 18,
+    "diferencas_conferidas": 21,
+    "trocadas": 19,
     "mantidas_ruido_do_ocr": 2,
     "agrupadas": 0,
     "em_duvida": 0
@@ -1468,9 +1502,13 @@
    "codigo": "v30",
    "tomo": 2,
    "ordem_no_tomo": 8,
-   "ocasiao": "2ème dimanche après la Pentecôte",
+   "ocasiao": "DEUXIÈME DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur la sainte Messe",
    "cabecalho": [
+    "DEUXIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la sainte Messe"
+   ],
+   "cabecalho_1893": [
     "2ème dimanche après la Pentecôte",
     "Sur la sainte Messe"
    ],
@@ -1485,7 +1523,7 @@
     77
    ],
    "paragrafos": 27,
-   "notas": 18,
+   "notas": 20,
    "palavras": 7634,
    "arquivo": "homilias/vianney/frances/v30",
    "colacao_1883": {
@@ -1504,10 +1542,11 @@
     "registros": [
      "revisao-1883/registro-tomo2-b.json",
      "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
      "revisao-1883/registro-tomo2.json"
     ],
-    "diferencas_conferidas": 20,
-    "trocadas": 17,
+    "diferencas_conferidas": 21,
+    "trocadas": 18,
     "mantidas_ruido_do_ocr": 3,
     "agrupadas": 0,
     "em_duvida": 0
@@ -1517,9 +1556,13 @@
    "codigo": "v31",
    "tomo": 2,
    "ordem_no_tomo": 9,
-   "ocasiao": "3ème dimanche après la Pentecôte",
+   "ocasiao": "TROISIÈME DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur la miséricorde de Dieu",
    "cabecalho": [
+    "TROISIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la miséricorde de Dieu"
+   ],
+   "cabecalho_1893": [
     "3ème dimanche après la Pentecôte",
     "(PREMIER SERMON)",
     "Sur la miséricorde de Dieu"
@@ -1553,6 +1596,7 @@
     "registros": [
      "revisao-1883/registro-tomo2-b.json",
      "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
      "revisao-1883/registro-tomo2.json"
     ],
     "diferencas_conferidas": 35,
@@ -1566,9 +1610,13 @@
    "codigo": "v32",
    "tomo": 2,
    "ordem_no_tomo": 10,
-   "ocasiao": "3ème dimanche après la Pentecôte",
-   "titulo": "Sur la miséricorde de Dieu envers le Pécheur.",
+   "ocasiao": "TROISIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur la miséricorde de Dieu envers le Pécheur",
    "cabecalho": [
+    "TROISIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la miséricorde de Dieu envers le Pécheur"
+   ],
+   "cabecalho_1893": [
     "3ème dimanche après la Pentecôte",
     "(DEUXIÈME SERMON)",
     "Sur la miséricorde de Dieu envers le Pécheur."
@@ -1602,6 +1650,7 @@
     "registros": [
      "revisao-1883/registro-tomo2-b.json",
      "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
      "revisao-1883/registro-tomo2.json"
     ],
     "diferencas_conferidas": 19,
@@ -1615,9 +1664,13 @@
    "codigo": "v33",
    "tomo": 2,
    "ordem_no_tomo": 11,
-   "ocasiao": "4ème dimanche après la Pentecôte",
+   "ocasiao": "QUATRIÈME DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur l’Espérance",
    "cabecalho": [
+    "QUATRIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Espérance"
+   ],
+   "cabecalho_1893": [
     "4ème dimanche après la Pentecôte",
     "Sur l’Espérance"
    ],
@@ -1632,7 +1685,7 @@
     102
    ],
    "paragrafos": 20,
-   "notas": 12,
+   "notas": 13,
    "palavras": 7298,
    "arquivo": "homilias/vianney/frances/v33",
    "colacao_1883": {
@@ -1651,6 +1704,7 @@
     "registros": [
      "revisao-1883/registro-tomo2-b.json",
      "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
      "revisao-1883/registro-tomo2.json"
     ],
     "diferencas_conferidas": 31,
@@ -1664,9 +1718,13 @@
    "codigo": "v34",
    "tomo": 2,
    "ordem_no_tomo": 12,
-   "ocasiao": "5ème dimanche après la Pentecôte.",
+   "ocasiao": "CINQUIÈME DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur le deuxième Commandement de Dieu",
    "cabecalho": [
+    "CINQUIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le deuxième Commandement de Dieu"
+   ],
+   "cabecalho_1893": [
     "5ème dimanche après la Pentecôte.",
     "Sur le deuxième Commandement de Dieu"
    ],
@@ -1698,10 +1756,11 @@
     "registros": [
      "revisao-1883/registro-tomo2-b.json",
      "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
      "revisao-1883/registro-tomo2.json"
     ],
-    "diferencas_conferidas": 54,
-    "trocadas": 49,
+    "diferencas_conferidas": 55,
+    "trocadas": 50,
     "mantidas_ruido_do_ocr": 3,
     "agrupadas": 2,
     "em_duvida": 0
@@ -1711,9 +1770,13 @@
    "codigo": "v35",
    "tomo": 2,
    "ordem_no_tomo": 13,
-   "ocasiao": "6ème dimanche après la Pentecôte",
+   "ocasiao": "SIXIÈME DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur la Communion",
    "cabecalho": [
+    "SIXIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la Communion"
+   ],
+   "cabecalho_1893": [
     "6ème dimanche après la Pentecôte",
     "Sur la Communion"
    ],
@@ -1747,6 +1810,7 @@
     "registros": [
      "revisao-1883/registro-tomo2-b.json",
      "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
      "revisao-1883/registro-tomo2.json"
     ],
     "diferencas_conferidas": 16,
@@ -1760,9 +1824,13 @@
    "codigo": "v36",
    "tomo": 2,
    "ordem_no_tomo": 14,
-   "ocasiao": "7ème dimanche après la Pentecôte",
+   "ocasiao": "SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur la fausse et vraie Vertu",
    "cabecalho": [
+    "SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la fausse et vraie Vertu"
+   ],
+   "cabecalho_1893": [
     "7ème dimanche après la Pentecôte",
     "Sur la fausse et vraie Vertu"
    ],
@@ -1796,6 +1864,7 @@
     "registros": [
      "revisao-1883/registro-tomo2-b.json",
      "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
      "revisao-1883/registro-tomo2.json"
     ],
     "diferencas_conferidas": 22,
@@ -1809,9 +1878,13 @@
    "codigo": "v37",
    "tomo": 2,
    "ordem_no_tomo": 15,
-   "ocasiao": "7ème dimanche après la Pentecôte",
+   "ocasiao": "SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur le Mensonge",
    "cabecalho": [
+    "SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le Mensonge"
+   ],
+   "cabecalho_1893": [
     "7ème dimanche après la Pentecôte",
     "Sur le Mensonge"
    ],
@@ -1845,6 +1918,7 @@
     "registros": [
      "revisao-1883/registro-tomo2-b.json",
      "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
      "revisao-1883/registro-tomo2.json"
     ],
     "diferencas_conferidas": 17,
@@ -1858,9 +1932,13 @@
    "codigo": "v38",
    "tomo": 2,
    "ordem_no_tomo": 16,
-   "ocasiao": "7ème dimanche après la Pentecôte",
-   "titulo": "Nécessité de faire de bonnes œuvres",
+   "ocasiao": "SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur la nécessité de faire de bonnes œuvres",
    "cabecalho": [
+    "SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la nécessité de faire de bonnes œuvres"
+   ],
+   "cabecalho_1893": [
     "7ème dimanche après la Pentecôte",
     "(TROISIÈME SERMON)",
     "Nécessité de faire de bonnes œuvres"
@@ -1895,6 +1973,7 @@
     "registros": [
      "revisao-1883/registro-tomo2-b.json",
      "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
      "revisao-1883/registro-tomo2.json"
     ],
     "diferencas_conferidas": 17,
@@ -1908,9 +1987,13 @@
    "codigo": "v39",
    "tomo": 2,
    "ordem_no_tomo": 17,
-   "ocasiao": "8ème dimanche après la Pentecôte",
+   "ocasiao": "HUITIÈME DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur le jugement particulier",
    "cabecalho": [
+    "HUITIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le jugement particulier"
+   ],
+   "cabecalho_1893": [
     "8ème dimanche après la Pentecôte",
     "Sur le jugement particulier"
    ],
@@ -1943,6 +2026,7 @@
     "registros": [
      "revisao-1883/registro-tomo2-b.json",
      "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
      "revisao-1883/registro-tomo2.json"
     ],
     "diferencas_conferidas": 11,
@@ -1956,9 +2040,13 @@
    "codigo": "v40",
    "tomo": 2,
    "ordem_no_tomo": 18,
-   "ocasiao": "9ème dimanche après la Pentecôte",
+   "ocasiao": "NEUVIÈME DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur les larmes de Jésus-Christ",
    "cabecalho": [
+    "NEUVIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur les larmes de Jésus-Christ"
+   ],
+   "cabecalho_1893": [
     "9ème dimanche après la Pentecôte",
     "Sur les larmes de Jésus-Christ"
    ],
@@ -1991,6 +2079,7 @@
     "registros": [
      "revisao-1883/registro-tomo2-b.json",
      "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
      "revisao-1883/registro-tomo2.json"
     ],
     "diferencas_conferidas": 8,
@@ -2004,9 +2093,13 @@
    "codigo": "v41",
    "tomo": 2,
    "ordem_no_tomo": 19,
-   "ocasiao": "10ème dimanche après la Pentecôte",
-   "titulo": "Sur l’orgueil",
+   "ocasiao": "DIXIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur l’Orgueil",
    "cabecalho": [
+    "DIXIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Orgueil"
+   ],
+   "cabecalho_1893": [
     "10ème dimanche après la Pentecôte",
     "Sur l’orgueil"
    ],
@@ -2039,6 +2132,7 @@
     "registros": [
      "revisao-1883/registro-tomo2-b.json",
      "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
      "revisao-1883/registro-tomo2.json"
     ],
     "diferencas_conferidas": 14,
@@ -2052,9 +2146,13 @@
    "codigo": "v42",
    "tomo": 2,
    "ordem_no_tomo": 20,
-   "ocasiao": "11ème dimanche après la Pentecôte",
-   "titulo": "Sur le jugement téméraire",
+   "ocasiao": "ONZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur le Jugement téméraire",
    "cabecalho": [
+    "ONZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le Jugement téméraire"
+   ],
+   "cabecalho_1893": [
     "11ème dimanche après la Pentecôte",
     "Sur le jugement téméraire"
    ],
@@ -2086,6 +2184,7 @@
     "registros": [
      "revisao-1883/registro-tomo2-b.json",
      "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
      "revisao-1883/registro-tomo2.json"
     ],
     "diferencas_conferidas": 14,
@@ -2099,9 +2198,13 @@
    "codigo": "v43",
    "tomo": 2,
    "ordem_no_tomo": 21,
-   "ocasiao": "11ème dimanche après la Pentecôte",
+   "ocasiao": "ONZIÈME DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur la Médisance",
    "cabecalho": [
+    "ONZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la Médisance"
+   ],
+   "cabecalho_1893": [
     "11ème dimanche après la Pentecôte",
     "Sur la Médisance"
    ],
@@ -2133,6 +2236,7 @@
     "registros": [
      "revisao-1883/registro-tomo2-b.json",
      "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
      "revisao-1883/registro-tomo2.json"
     ],
     "diferencas_conferidas": 16,
@@ -2146,9 +2250,13 @@
    "codigo": "v44",
    "tomo": 2,
    "ordem_no_tomo": 22,
-   "ocasiao": "11ème dimanche après la Pentecôte",
+   "ocasiao": "ONZIÈME DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur les péchés cachés en confession",
    "cabecalho": [
+    "ONZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur les péchés cachés en confession"
+   ],
+   "cabecalho_1893": [
     "11ème dimanche après la Pentecôte",
     "Sur les péchés cachés en confession"
    ],
@@ -2179,6 +2287,7 @@
     "registros": [
      "revisao-1883/registro-tomo2-b.json",
      "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
      "revisao-1883/registro-tomo2.json"
     ],
     "diferencas_conferidas": 15,

@@ -3,10 +3,10 @@
 @ordem-no-tomo 4
 @edicao-de-referencia 1883
 @texto-de-trabalho transcrição digitada da edição de 1893 (uso interno)
-@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo2-b.json, revisao-1883/registro-tomo2-c.json, revisao-1883/registro-tomo2.json)
+@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo2-b.json, revisao-1883/registro-tomo2-c.json, revisao-1883/registro-tomo2-d.json, revisao-1883/registro-tomo2.json)
 
 @cabecalho
-5ème dimanche après Pâques
+CINQUIÈME DIMANCHE APRÈS PÂQUES
 Sur la Prière
 
 @epigrafe
@@ -91,7 +91,7 @@ Ce texte n’est pas tiré des Psaumes, mais de l’Ecclésiastique : “ Quis i
 Jonas, prêchant dans Ninive, disait : “ Encore quarante jours, et Ninive sera détruite, ” sans indiquer par quel châtiment. (JON. III, 6.) Peut-être le Saint confond-il la destruction de Ninive avec la ruine de Sodome annoncée à Loth par un ange, et que décrit ainsi la Genèse : “ Le Seigneur fit tomber du ciel une pluie de soufre et de feu sur Sodome et Gomorrhe. ” (GEN. XIX, 24.)
 
 @nota 3
-Citer le reste du Pater…Exemple du Berger.  (Note du Saint)
+Citer le reste du Pater... Exemple du Berger. (Note du Vén.)
 
 @nota 4
 Se lasser.

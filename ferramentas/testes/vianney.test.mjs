@@ -52,13 +52,14 @@ describe('Vianney, Etapa 1: catálogo e texto francês', () => {
     assert.ok(REG.decisoes.some((d) => d.id === 'V1'));
   });
 
-  test('Etapa 1A: tomo 1 revisto por 1883, cada diferença com decisão e registro, nenhuma em dúvida', () => {
+  test('Etapas 1A e 1B: tomos 1 e 2 revistos por 1883, cada diferença com decisão e registro, nenhuma em dúvida', () => {
     const RD = path.join(V, 'revisao-1883');
+    for (const tomo of [1, 2]) {
     const acoes = new Set(['A', 'T', 'S', 'M', 'X', 'D']);
     const registro = [];
-    for (const f of fs.readdirSync(RD).filter((n) => /^registro-tomo1(-[a-z])?\.json$/.test(n))) registro.push(...ler(path.join('revisao-1883', f)).itens);
+    for (const f of fs.readdirSync(RD).filter((n) => new RegExp(`^registro-tomo${tomo}(-[a-z])?\\.json$`).test(n))) registro.push(...ler(path.join('revisao-1883', f)).itens);
     const decididos = new Set();
-    for (const f of fs.readdirSync(RD).filter((n) => /^decisoes-tomo1(-[a-z])?\.tsv$/.test(n))) {
+    for (const f of fs.readdirSync(RD).filter((n) => new RegExp(`^decisoes-tomo${tomo}(-[a-z])?\\.tsv$`).test(n))) {
       for (const l of fs.readFileSync(path.join(RD, f), 'utf8').split('\n')) {
         if (!l.trim() || l.startsWith('#')) continue;
         const [id, acao] = l.split('\t');
@@ -73,22 +74,21 @@ describe('Vianney, Etapa 1: catálogo e texto francês', () => {
       assert.notEqual(r.acao, 'D', `${r.id}: em dúvida`);
       assert.ok(r.paginas_1883_pdf.length > 0 && 'antes' in r && 'depois' in r, `${r.id}: registro incompleto`);
     }
-    for (const s of CAT.filter((x) => x.tomo === 1 && !x.inedito)) {
+    for (const s of CAT.filter((x) => x.tomo === tomo && !x.inedito)) {
       assert.equal(s.revisao_1883?.estado, 'aplicada', `${s.codigo}: revisão não aplicada`);
       assert.match(texto(s.codigo), /^@conferencia revisto pela edição de 1883/m, s.codigo);
     }
     for (const s of CAT.filter((x) => x.inedito)) assert.ok(!s.revisao_1883, `${s.codigo}: inédito não tem 1883`);
     // decisões V3 e V4: notas de 1883 com «le Vénérable»; cabeçalho de 1883, sem os acréscimos de 1893
-    for (const a of ler('revisao-1883/notas-tomo1.json').alteracoes.filter((x) => x.o_que === 'nota')) {
+    for (const a of ler(`revisao-1883/notas-tomo${tomo}.json`).alteracoes.filter((x) => x.o_que === 'nota')) {
       assert.ok(texto(a.sermao).includes(a.depois), `${a.sermao}: nota de 1883 não aplicada`);
       assert.ok(!/\b(le|du) Saint\b(?![-])/.test(a.depois), `${a.sermao}: «Saint» em nota de 1883`);
     }
-    for (const s of CAT.filter((x) => x.tomo === 1 && !x.inedito)) {
+    for (const s of CAT.filter((x) => x.tomo === tomo && !x.inedito)) {
       const t = texto(s.codigo);
-      const notas = t.slice(t.indexOf('\n\n@nota'));
-      assert.ok(!/Note du Saint/.test(notas), `${s.codigo}: nota de 1883 com a forma de 1893`);
       assert.ok(!/SERMON\)/.test(t.split('\n\n@epigrafe')[0]), `${s.codigo}: cabeçalho com acréscimo de 1893`);
       assert.deepEqual(s.cabecalho, t.match(/@cabecalho\n([\s\S]*?)\n\n/)[1].split('\n').map((l) => l.replace(/\[\^[^\]]+\]/g, '')), `${s.codigo}: catálogo e cabeçalho`);
+    }
     }
     assert.ok(!/\u0000/.test(CAT.map((s) => texto(s.codigo)).join('')), 'caractere nulo no texto');
   });

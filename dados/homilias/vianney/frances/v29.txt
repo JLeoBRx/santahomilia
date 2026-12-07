@@ -3,16 +3,15 @@
 @ordem-no-tomo 7
 @edicao-de-referencia 1883
 @texto-de-trabalho transcrição digitada da edição de 1893 (uso interno)
-@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo2-b.json, revisao-1883/registro-tomo2-c.json, revisao-1883/registro-tomo2.json)
+@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo2-b.json, revisao-1883/registro-tomo2-c.json, revisao-1883/registro-tomo2-d.json, revisao-1883/registro-tomo2.json)
 
 @cabecalho
-Pour le jour de
-la Fête-Dieu.
+FÊTE-DIEU
 
 @epigrafe
 Incola ego sum in terra.
 Je suis comme un étranger sur la terre.
-(PS. CXVIII, !9.)
+(PS. CXVIII, 19.)
 
 @paragrafo 1
 Ces paroles, M.F., nous montrent toutes les misères de la vie, le mépris que nous devons faire des choses créées et périssables, et le désir que nous devons ressentir d’en sortir pour aller dans notre véritable patrie, puisque ce monde n’est pas la nôtre.
@@ -162,4 +161,4 @@ C’est le miracle des saintes Hosties de Faverney, dans le diocèse de Besanço
 Ce miracle célèbre arriva à Paris en l’année 1290. Voir Rohrbacher, Histoire universelle…, livre LXXXVI.
 
 @nota 24
-Il s’agit ici, non pas de tout péché, mais du péché mortel.
+“ Hélas ! que de chrétiens le traitent encore plus cruellement ! Mais, me direz-vous, comment est-ce que l’on pourrait se comporter de cette manière ?... – Toutes les fois que vous consentez au péché... ” Il s’agit ici, non pas de tout péché, mais du péché mortel.

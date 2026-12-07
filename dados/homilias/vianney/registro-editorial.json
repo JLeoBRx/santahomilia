@@ -122,7 +122,7 @@
   },
   "etapa_1": {
    "nome": "Texto francês dos 85 sermões e conferência com a edição de 1883",
-   "estado": "em andamento: tomo 1 revisto e aprovado (1A); tomo 2 em andamento (1B); tomos 3 e 4 pendentes (1C)",
+   "estado": "em andamento: tomos 1 (1A, aprovada) e 2 (1B, aguardando aprovação) revistos pela edição de 1883; tomos 3 e 4 pendentes (1C)",
    "iniciada_em": "2026-11-30",
    "autorizacao": "O responsável autorizou a Etapa 1 em 30/11/2026: montar o texto francês de referência dos 85 sermões e corrigir o sumário (de 75 para 85).",
    "feito": [
@@ -137,7 +137,7 @@
     "Na transcrição de trabalho, o 1º sermão de Natal (v05) não tem divisão em parágrafos: foi restaurada (20 de 21 parágrafos achados; ver paragrafacao-restaurada.json); o 2º (v06) emendava cabeçalho, título e epígrafe no primeiro parágrafo: separados na extração.",
     "14 sermões têm nota de rodapé sem chamada ou chamada sem nota na transcrição (lista em COLACAO.md); nada foi perdido: as notas sem chamada ficam no fim do sermão."
    ],
-   "pendente": "Tomos 2 a 4 (1B e 1C), aplicando também V2–V5. Notas que só existem na edição de 1893 aguardam decisão. Os 8 inéditos de 1893 ficam com a ressalva V1. Publicação (main) aguarda autorização.",
+   "pendente": "Aprovação da Etapa 1B; depois, tomos 3 e 4 (1C). Notas que só existem na edição de 1893 aguardam decisão. Os 8 inéditos de 1893 ficam com a ressalva V1. Publicação (main) aguarda autorização.",
    "subetapas": {
     "1A": {
      "nome": "Tomo 1: leituras de 1883 aplicadas nos 20 sermões de 1883 (v01–v22, menos os inéditos v14 e v17)",
@@ -158,8 +158,21 @@
      ]
     },
     "1B": {
-     "nome": "Tomo 2 (22 sermões)",
-     "estado": "autorizada em 2026-12-07; em andamento"
+     "nome": "Tomo 2: leituras de 1883 aplicadas nos 22 sermões (v23–v44), com as decisões V2–V6",
+     "estado": "concluída em 2026-12-07, aguardando aprovação do responsável",
+     "feito": [
+      "561 diferenças conferidas uma a uma na imagem da página de 1883 (quatro verificações); 458 trocadas pela leitura de 1883, 77 mantidas (erro do OCR ou erro evidente de 1883), 26 resolvidas junto com outra, nenhuma em dúvida.",
+      "Diferenças reais com 1883 (medida automática): 582 antes, 79 depois, todas explicadas.",
+      "Estrutura: continuação de nota de 1883 posta no corpo de v30 devolvida à nota; parágrafos partidos pela extração reunidos (v36 e, no tomo 1, v01, v08, v13).",
+      "38 notas de 1883 com o texto de 1883 (V3), duas acrescentadas (v33, v30); cabeçalhos de 1883 (V4).",
+      "Relatório em revisao-1883/RELATORIO-TOMO2.md."
+     ],
+     "para_decidir": [
+      "v24: plano com três meios e corpo com cinco (1883) × «cinq principaux» (1893).",
+      "v35: «saint .....» (1883) × «saint Cyrille d’Alexandrie» (1893).",
+      "Referências de rodapé diferentes (v30, v41).",
+      "Notas que só existem em 1893 (pendente desde o tomo 1)."
+     ]
     },
     "1C": {
      "nome": "Tomos 3 e 4 e fechamento (problemas de notas, paragrafação de v05, relatório final, registro e testes)",
@@ -204,6 +217,12 @@
    "origem": "Aprovação da Etapa 1A",
    "decisao": "O responsável aprovou a Etapa 1A, decidiu V2–V6 e autorizou a Etapa 1B; a publicação aguarda.",
    "alteracoes": "Tomo 1: notas de 1883 com o texto de 1883 («le Vénérable»), cabeçalhos de 1883, chamada da nota de v21 restaurada, variante «Ubi» registrada; catálogo com cabecalho_1893; PDFs da transcrição em Word retirados no ramo de trabalho."
+  },
+  {
+   "data": "2026-12-07",
+   "origem": "Etapa 1B: tomo 2 pela edição de 1883",
+   "decisao": "O responsável aprovou a Etapa 1A e autorizou a 1B.",
+   "alteracoes": "frances/v23–v44 revistos por 1883 com notas e cabeçalhos de 1883; v01, v08 e v13 com parágrafos reunidos; registros em revisao-1883/. Nada publicado."
   }
  ],
  "decisoes": [

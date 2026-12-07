@@ -3,11 +3,10 @@
 @ordem-no-tomo 5
 @edicao-de-referencia 1883
 @texto-de-trabalho transcrição digitada da edição de 1893 (uso interno)
-@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo2-b.json, revisao-1883/registro-tomo2-c.json, revisao-1883/registro-tomo2.json)
+@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo2-b.json, revisao-1883/registro-tomo2-c.json, revisao-1883/registro-tomo2-d.json, revisao-1883/registro-tomo2.json)
 
 @cabecalho
-Sur les Rogations et
-les Processions
+SUR LES ROGATIONS, LES PROCESSIONS,
 L’Abstinence et les Quatre-Temps
 
 @epigrafe
@@ -79,13 +78,13 @@ Eh bien ! voilà des saints qui n’avaient qu’une âme à sauver, qu’un Die
 L’arche avait d’abord été à Silo (I REG., I-IV) ; mais lorsque David conçut le dessein de l’amener à Jérusalem, l’arche n’était plus à Silo, mais à Cariathiarim (I PARAL. XIII, 5).
 
 @nota 2
-Rodriguez, t. IV, p. 519.   (Note du Saint)
+Rodriguez, t. IV, p. 519. (Note du Vénérable.)
 
 @nota 3
-Rodriguez, t. III, p. 599. (Note du Saint)
+Rodriguez, t. III, p. 599. (Note du Vénérable.)
 
 @nota 4
-Rodriguez, t. III, p. 521. (Note du Saint)
+Rodriguez, tome III, p. 521. (Note du Vénérable.)
 
 @nota 5
 Le texte du prophète Zacharie : “ Jejunium quarti, et jejunium quinti et jejunium septimi, et jejunium decimi erit domui Juda... ” (ZACH. VIII, 19), s’entend, d’après les interprètes, du jeûne du quatrième, du cinquième, du septième et du dixième mois. Les Juifs jeûnaient le neuvième jour du quatrième mois, le dixième jour du cinquième mois, le troisième jour du septième mois, et le dixième jour du dixième mois, pour diverses raisons que l’on peut voir dans la Bible de Carrières et Ménochius, sur ce passage de Zacharie. Cette différence d’interprétation n’infirme nullement, comme il est évident, la valeur de l’exemple proposé par le Saint.
@@ -94,7 +93,7 @@ Le texte du prophète Zacharie : “ Jejunium quarti, et jejunium quinti et jeju
 Saint Ambroise… “ Où vas-tu ? – Je vais à l’église. – Va, malheureux, pour y pleurer… ”  (Note du Saint)
 
 @nota 7
-Rodriguez, t. IV, p. 620. (Note du Saint)
+Rodriguez, tome IV, page 620. (Note du Vénérable.)
 
 @nota 8
 Jos. VI
@@ -103,4 +102,4 @@ Jos. VI
 L’abstinence est encore prescrite pour les trois jours des Rogations et les évêques n’en dispensent leurs diocésains qu’en vertu d’un indult qu’ils doivent solliciter de Rome.
 
 @nota 10
-Les vogues sont des fêtes mondaines et bruyantes, données à certaines époques de l’année dans la région Lyonnaise, et qui durent deux et quelques huit jours. Des spectacles forains, des danses publiques, forment l’attrait et le danger de ces fêtes.
+Les vogues sont des fêtes mondaines et bruyantes, données à certaines époques de l’année dans la région Lyonnaise, et qui durent deux et quelquefois huit jours. Des spectacles forains, des danses publiques, forment l’attrait et le danger de ces fêtes.

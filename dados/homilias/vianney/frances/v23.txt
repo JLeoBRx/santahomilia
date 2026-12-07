@@ -3,14 +3,14 @@
 @ordem-no-tomo 1
 @edicao-de-referencia 1883
 @texto-de-trabalho transcrição digitada da edição de 1893 (uso interno)
-@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo2-b.json, revisao-1883/registro-tomo2-c.json, revisao-1883/registro-tomo2.json)
+@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo2-b.json, revisao-1883/registro-tomo2-c.json, revisao-1883/registro-tomo2-d.json, revisao-1883/registro-tomo2.json)
 
 @cabecalho
-Dimanche de Quasimodo
-Sur la Confession pascale.
+DIMANCHE DE QUASIMODO
+Sur la Confession pascale
 
 @epigrafe
-Erat autem proximum Pascha, (liés festus Judœorum.
+Erat autem proximum Pascha, dies festus Judœorum.
 La fête de Pâques, qui était la grande fête des Juifs, était proche.
 (S. Jean, VI, 4.)
 
@@ -54,7 +54,7 @@ Que devons-nous conclure de tout cela ? Le voici, M.F. C’est que si vous voule
 Matth. VII, 14.
 
 @nota 2
-Le Vénérable semble insinuer que la circonstance du dimanche aggrave le péché. Bien que plusieurs théologiens soient de cet avis, le plus grand nombre admettent le contraire. La circonstance du dimanche, à moins qu’elle ne soit entendue et voulue positivement par le pécheur dans son péché, n’augmente pas la malice de la faute.
+“ Avez-vous commis de ces péchés dans l’Église ? Est-ce un saint jour de dimanche. ” Le Vénérable semble insinuer que la circonstance du dimanche aggrave le péché. Bien que plusieurs théologiens soient de cet avis, le plus grand nombre admettent le contraire. La circonstance du dimanche, à moins qu’elle ne soit entendue et voulue positivement par le pécheur dans son péché, n’augmente pas la malice de la faute.
 
 @nota 3
 Rom. VI, 9.

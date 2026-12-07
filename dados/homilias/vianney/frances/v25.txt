@@ -3,10 +3,10 @@
 @ordem-no-tomo 3
 @edicao-de-referencia 1883
 @texto-de-trabalho transcrição digitada da edição de 1893 (uso interno)
-@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo2-b.json, revisao-1883/registro-tomo2-c.json, revisao-1883/registro-tomo2.json)
+@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo2-b.json, revisao-1883/registro-tomo2-c.json, revisao-1883/registro-tomo2-d.json, revisao-1883/registro-tomo2.json)
 
 @cabecalho
-3ème dimanche après Pâques
+TROISIÈME DIMANCHE APRÈS PÂQUES
 Sur les Afflictions
 
 @epigrafe
@@ -73,3 +73,5 @@ Si nous avons dit, M.F., en commençant, que les croix, ainsi que toutes les mis
 
 @paragrafo 20
 Telle est la fin malheureuse de celui qui souffre sans se tourner du côté de Dieu, qui seul peut le consoler et le soulager. Mais regardez une personne qui aime Dieu, qui désire de l’aller voir dans le ciel : O mon Dieu, dit-elle, que mes souffrances sont peu de chose en comparaison de ce que mes péchés méritent de souffrir dans l’autre vie ! Vous me faites souffrir un petit moment dans ce monde pour me rendre heureux pendant toute l’éternité. Que vous êtes bon, mon Dieu ! faites-moi souffrir, que je sois un objet de mépris et d’horreur aux yeux du monde ; pourvu que j’aie le bonheur de vous plaire, je ne veux rien autre. Concluons de cela que celui qui aime Dieu est heureux même au milieu de toutes les tempêtes de ce monde. Mon Dieu, faites que nous souffrions toujours, afin qu’après vous avoir imité ici-bas, nous allions avec vous dans le ciel !
+
+

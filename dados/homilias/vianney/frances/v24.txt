@@ -3,10 +3,10 @@
 @ordem-no-tomo 2
 @edicao-de-referencia 1883
 @texto-de-trabalho transcrição digitada da edição de 1893 (uso interno)
-@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo2-b.json, revisao-1883/registro-tomo2-c.json, revisao-1883/registro-tomo2.json)
+@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo2-b.json, revisao-1883/registro-tomo2-c.json, revisao-1883/registro-tomo2-d.json, revisao-1883/registro-tomo2.json)
 
 @cabecalho
-2ème Dimanche après Pâques
+DEUXIÈME DIMANCHE APRÈS PÂQUES
 Sur la Persévérance
 
 @epigrafe
@@ -75,7 +75,7 @@ III Reg. IV, 31.
 I Reg. XXXI, 6.
 
 @nota 5
-Le contexte semble indiquer plutôt la persévérance dans la pratique de la piété, que la persévérance dans la pratique de la vertu, comme le montrent ces mots : “ Vos confessions sont-elles bien faites ?... ” Et plus bas “ Avez-vous pris toutes les précautions que vous deviez prendre pour bien faire et confession et communion ? ” Ou bien le Vénérable veut-il parler d’une persévérance apparente seulement ?
+“ Vos confessions sont-elles bien faites ? car vous pouvez persévérer dans la pratique de la vertu et être damnés. ” Le contexte semble indiquer plutôt la persévérance dans la pratique de la piété, que la persévérance dans la pratique de la vertu, comme le montrent ces mots : “ Vos confessions sont-elles bien faites ?... ” Et plus bas, “ avez-vous pris toutes les précautions que vous deviez prendre pour bien faire confession et communion. ” Ou bien le Vénérable veut-il parler d’une persévérance apparente seulement.
 
 @nota 6
 I COR. IX, 27.
@@ -90,10 +90,10 @@ II TIM. IV, 8.
 DEUT. XXXI.
 
 @nota 10
-Saint Grégoire le Grand, – saint Léon le Grand, – saint Augustin, Massillon. – Il est vrai que Voltaire et d’autres, à la mort, ont avoué qu’il se sont trompés : c’est-à-dire, qu’ils ont vécu en impies et qu’ils sont morts dans leur impiété. (Note du Vénérable.) Le Vénérable est d’accord avec le livre de la Sagesse, qui nous montre les impies parlant ainsi des justes au jour du jugement : “ Voilà ceux que nous avons autrefois tournés en dérision, et dont nous nous sommes moqués. Nous, insensés, nous regardions leur vie comme une folie et leur mort comme déshonorante. Mais maintenant ils sont comptés au nombre des enfants de Dieu, et ils ont leur héritage parmi les saints... ” Sap. V, 3 et seq.
+Saint Grégoire le Grand, – saint Léon le Grand, – saint Augustin, – Massillon. – Il est vrai que Voltaire et d’autres, à la mort, ont avoué qu’ils se sont trompés : c’est-à-dire, qu’ils ont vécu en impies et qu’ils sont morts dans leur impiété. (Note du Vénérable.)
 
 @nota 11
 Gen. XXI, 17.
 
 @nota 12
-Voyez sainte Thérèse et saint Martin. (Note du Vénérable)
+Voyez sainte Thérèse et saint Martin. (Note du Vénérable.)
