@@ -3,7 +3,7 @@
 @ordem-no-tomo 13
 @edicao-de-referencia 1883
 @texto-de-trabalho transcrição digitada da edição de 1893 (uso interno)
-@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo2-b.json, revisao-1883/registro-tomo2.json)
+@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo2-b.json, revisao-1883/registro-tomo2-c.json, revisao-1883/registro-tomo2.json)
 
 @cabecalho
 6ème dimanche après la Pentecôte

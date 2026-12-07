@@ -467,6 +467,7 @@ def aplicar(tomo, saida, arq_decisoes, destino=None):
         por_sermao.setdefault(it['codigo'], []).append(it)
     registro = []
     erros = []
+    prontos = {}
     for cod, lista in por_sermao.items():
         partes = ler_sermao(cod)
         base = [0]
@@ -530,12 +531,14 @@ def aplicar(tomo, saida, arq_decisoes, destino=None):
         texto = re.sub(r'(?m)^@paragrafo \d+$', lambda m: '@paragrafo %d' % next(contador), texto)
         if not texto.endswith('\n'):
             texto += '\n'
-        alvo = destino or os.path.join(V, 'frances')
-        os.makedirs(alvo, exist_ok=True)
-        open(os.path.join(alvo, cod + '.txt'), 'w', encoding='utf-8').write(texto)
-    if erros:
+        prontos[cod] = texto
+    if erros:  # nada é gravado se alguma decisão não se aplica
         print('\n'.join(erros))
         return
+    alvo = destino or os.path.join(V, 'frances')
+    os.makedirs(alvo, exist_ok=True)
+    for cod, texto in prontos.items():
+        open(os.path.join(alvo, cod + '.txt'), 'w', encoding='utf-8').write(texto)
     registro.sort(key=lambda r: r['id'])
     nome = os.path.basename(arq_decisoes).replace('decisoes-', 'registro-').rsplit('.', 1)[0] + '.json'
     if destino is None:
@@ -585,10 +588,38 @@ def catalogo(tomo):
     print('catálogo atualizado (tomo %d)' % tomo)
 
 
+def manual(tomo, arq_decisoes):
+    """correções feitas à mão depois das passadas (números de seção, parágrafos partidos pela extração,
+    notas): o arquivo de decisões só tem ações S (trocar arg1 por arg2), conferidas na imagem; os itens
+    são montados a partir delas e aplicados como os das passadas"""
+    import tempfile
+    dec = ler_decisoes(arq_decisoes)
+    itens = []
+    for iid, d in dec.items():
+        assert d['acao'] == 'S', iid + ': só ações S nas correções manuais'
+        cod = iid.split('-')[0]
+        partes = ler_sermao(cod)
+        achadas = [k for k, p in enumerate(partes) if d['args'][0] in p]
+        texto = '\n\n'.join(partes)
+        assert texto.count(d['args'][0]) == 1, '%s: o trecho deve aparecer uma vez (%d)' % (iid, texto.count(d['args'][0]))
+        k = achadas[0] if achadas else [k for k in range(len(partes)) if d['args'][0].split('\n')[0] in partes[k]][0]
+        pag = d['args'][3] if len(d['args']) > 3 else ''
+        pos = partes[k].find(d['args'][0].split('\n')[0])
+        itens.append({'id': iid, 'codigo': cod, 'tipo': 'correção', 'parte': k, 'bloco': partes[k].split('\n')[0],
+                      'ini': pos, 'fim': pos, 'antes': d['args'][0], 'ocr': '', 'proposta': d['args'][1],
+                      'recorte': [[int(x), [0, 0, 0, 0]] for x in pag.split(',') if x.strip()] or [[0, [0, 0, 0, 0]]],
+                      'marcar': [], 'ponto': None, 'padrao': '1883'})
+    pasta = tempfile.mkdtemp()
+    json.dump(itens, open(os.path.join(pasta, 'itens.json'), 'w', encoding='utf-8'), ensure_ascii=False)
+    aplicar(tomo, pasta, arq_decisoes)
+
+
 if __name__ == '__main__':
     if sys.argv[1] == 'preparar':
         preparar(int(sys.argv[2]), sys.argv[3], sys.argv[4] if len(sys.argv) > 4 else 'a')
     elif sys.argv[1] == 'aplicar':
         aplicar(int(sys.argv[2]), sys.argv[3], sys.argv[4], sys.argv[5] if len(sys.argv) > 5 else None)
+    elif sys.argv[1] == 'manual':
+        manual(int(sys.argv[2]), sys.argv[3])
     elif sys.argv[1] == 'catalogo':
         catalogo(int(sys.argv[2]))
