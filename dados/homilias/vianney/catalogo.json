@@ -1127,7 +1127,7 @@
    ],
    "paragrafos": 12,
    "notas": 3,
-   "palavras": 5140,
+   "palavras": 5138,
    "arquivo": "homilias/vianney/frances/v23",
    "colacao_1883": {
     "cobertura": 99.3,
@@ -1138,6 +1138,18 @@
      "variante": 5,
      "variante-pequena": 10
     }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2.json"
+    ],
+    "diferencas_conferidas": 28,
+    "trocadas": 27,
+    "mantidas_ruido_do_ocr": 1,
+    "agrupadas": 0,
+    "em_duvida": 0
    }
   },
   {
@@ -1162,7 +1174,7 @@
    ],
    "paragrafos": 16,
    "notas": 12,
-   "palavras": 6906,
+   "palavras": 6895,
    "arquivo": "homilias/vianney/frances/v24",
    "colacao_1883": {
     "cobertura": 99.3,
@@ -1173,6 +1185,18 @@
      "variante": 23,
      "variante-pequena": 15
     }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2.json"
+    ],
+    "diferencas_conferidas": 61,
+    "trocadas": 47,
+    "mantidas_ruido_do_ocr": 3,
+    "agrupadas": 11,
+    "em_duvida": 0
    }
   },
   {
@@ -1197,7 +1221,7 @@
    ],
    "paragrafos": 20,
    "notas": 0,
-   "palavras": 5548,
+   "palavras": 5552,
    "arquivo": "homilias/vianney/frances/v25",
    "colacao_1883": {
     "cobertura": 98.8,
@@ -1209,6 +1233,18 @@
      "variante": 17,
      "variante-pequena": 7
     }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2.json"
+    ],
+    "diferencas_conferidas": 35,
+    "trocadas": 33,
+    "mantidas_ruido_do_ocr": 0,
+    "agrupadas": 2,
+    "em_duvida": 0
    }
   },
   {
@@ -1233,7 +1269,7 @@
    ],
    "paragrafos": 23,
    "notas": 5,
-   "palavras": 7491,
+   "palavras": 7478,
    "arquivo": "homilias/vianney/frances/v26",
    "colacao_1883": {
     "cobertura": 99.2,
@@ -1244,6 +1280,18 @@
      "variante": 25,
      "variante-pequena": 7
     }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2.json"
+    ],
+    "diferencas_conferidas": 48,
+    "trocadas": 41,
+    "mantidas_ruido_do_ocr": 5,
+    "agrupadas": 2,
+    "em_duvida": 0
    }
   },
   {
@@ -1269,7 +1317,7 @@
    ],
    "paragrafos": 20,
    "notas": 10,
-   "palavras": 5829,
+   "palavras": 5815,
    "arquivo": "homilias/vianney/frances/v27",
    "colacao_1883": {
     "cobertura": 99.4,
@@ -1281,6 +1329,18 @@
      "variante": 10,
      "variante-pequena": 9
     }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2.json"
+    ],
+    "diferencas_conferidas": 36,
+    "trocadas": 34,
+    "mantidas_ruido_do_ocr": 1,
+    "agrupadas": 1,
+    "em_duvida": 0
    }
   },
   {
@@ -1316,6 +1376,18 @@
      "variante": 3,
      "variante-pequena": 5
     }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2.json"
+    ],
+    "diferencas_conferidas": 20,
+    "trocadas": 16,
+    "mantidas_ruido_do_ocr": 4,
+    "agrupadas": 0,
+    "em_duvida": 0
    }
   },
   {
@@ -1340,7 +1412,7 @@
    ],
    "paragrafos": 26,
    "notas": 24,
-   "palavras": 5668,
+   "palavras": 5665,
    "arquivo": "homilias/vianney/frances/v29",
    "colacao_1883": {
     "cobertura": 100.5,
@@ -1351,6 +1423,18 @@
      "variante": 5,
      "variante-pequena": 2
     }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2.json"
+    ],
+    "diferencas_conferidas": 20,
+    "trocadas": 18,
+    "mantidas_ruido_do_ocr": 2,
+    "agrupadas": 0,
+    "em_duvida": 0
    }
   },
   {
@@ -1375,7 +1459,7 @@
    ],
    "paragrafos": 32,
    "notas": 18,
-   "palavras": 7770,
+   "palavras": 7771,
    "arquivo": "homilias/vianney/frances/v30",
    "colacao_1883": {
     "cobertura": 98.0,
@@ -1387,6 +1471,18 @@
      "variante": 5,
      "variante-pequena": 4
     }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2.json"
+    ],
+    "diferencas_conferidas": 18,
+    "trocadas": 15,
+    "mantidas_ruido_do_ocr": 3,
+    "agrupadas": 0,
+    "em_duvida": 0
    }
   },
   {
@@ -1412,7 +1508,7 @@
    ],
    "paragrafos": 23,
    "notas": 23,
-   "palavras": 5992,
+   "palavras": 5986,
    "arquivo": "homilias/vianney/frances/v31",
    "colacao_1883": {
     "cobertura": 99.4,
@@ -1423,6 +1519,18 @@
      "variante": 13,
      "variante-pequena": 12
     }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2.json"
+    ],
+    "diferencas_conferidas": 35,
+    "trocadas": 29,
+    "mantidas_ruido_do_ocr": 4,
+    "agrupadas": 2,
+    "em_duvida": 0
    }
   },
   {
@@ -1448,7 +1556,7 @@
    ],
    "paragrafos": 17,
    "notas": 20,
-   "palavras": 3819,
+   "palavras": 3821,
    "arquivo": "homilias/vianney/frances/v32",
    "colacao_1883": {
     "cobertura": 99.4,
@@ -1459,6 +1567,18 @@
      "variante": 6,
      "variante-pequena": 5
     }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2.json"
+    ],
+    "diferencas_conferidas": 19,
+    "trocadas": 18,
+    "mantidas_ruido_do_ocr": 1,
+    "agrupadas": 0,
+    "em_duvida": 0
    }
   },
   {
@@ -1483,7 +1603,7 @@
    ],
    "paragrafos": 20,
    "notas": 12,
-   "palavras": 7280,
+   "palavras": 7298,
    "arquivo": "homilias/vianney/frances/v33",
    "colacao_1883": {
     "cobertura": 99.6,
@@ -1495,6 +1615,18 @@
      "variante": 13,
      "variante-pequena": 3
     }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2.json"
+    ],
+    "diferencas_conferidas": 31,
+    "trocadas": 24,
+    "mantidas_ruido_do_ocr": 6,
+    "agrupadas": 1,
+    "em_duvida": 0
    }
   },
   {
@@ -1519,7 +1651,7 @@
    ],
    "paragrafos": 28,
    "notas": 9,
-   "palavras": 7461,
+   "palavras": 7451,
    "arquivo": "homilias/vianney/frances/v34",
    "colacao_1883": {
     "cobertura": 100.0,
@@ -1529,6 +1661,18 @@
      "variante": 16,
      "variante-pequena": 8
     }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2.json"
+    ],
+    "diferencas_conferidas": 51,
+    "trocadas": 46,
+    "mantidas_ruido_do_ocr": 3,
+    "agrupadas": 2,
+    "em_duvida": 0
    }
   },
   {
@@ -1553,7 +1697,7 @@
    ],
    "paragrafos": 25,
    "notas": 15,
-   "palavras": 7611,
+   "palavras": 7608,
    "arquivo": "homilias/vianney/frances/v35",
    "colacao_1883": {
     "cobertura": 99.5,
@@ -1565,6 +1709,18 @@
      "variante": 8,
      "variante-pequena": 2
     }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2.json"
+    ],
+    "diferencas_conferidas": 16,
+    "trocadas": 10,
+    "mantidas_ruido_do_ocr": 5,
+    "agrupadas": 1,
+    "em_duvida": 0
    }
   },
   {
@@ -1589,7 +1745,7 @@
    ],
    "paragrafos": 28,
    "notas": 9,
-   "palavras": 7462,
+   "palavras": 7466,
    "arquivo": "homilias/vianney/frances/v36",
    "colacao_1883": {
     "cobertura": 99.7,
@@ -1601,6 +1757,18 @@
      "variante": 3,
      "variante-pequena": 5
     }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2.json"
+    ],
+    "diferencas_conferidas": 18,
+    "trocadas": 17,
+    "mantidas_ruido_do_ocr": 0,
+    "agrupadas": 1,
+    "em_duvida": 0
    }
   },
   {
@@ -1625,7 +1793,7 @@
    ],
    "paragrafos": 23,
    "notas": 17,
-   "palavras": 6681,
+   "palavras": 6677,
    "arquivo": "homilias/vianney/frances/v37",
    "colacao_1883": {
     "cobertura": 99.6,
@@ -1637,6 +1805,18 @@
      "variante": 8,
      "variante-pequena": 2
     }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2.json"
+    ],
+    "diferencas_conferidas": 17,
+    "trocadas": 11,
+    "mantidas_ruido_do_ocr": 4,
+    "agrupadas": 2,
+    "em_duvida": 0
    }
   },
   {
@@ -1662,7 +1842,7 @@
    ],
    "paragrafos": 22,
    "notas": 20,
-   "palavras": 7632,
+   "palavras": 7631,
    "arquivo": "homilias/vianney/frances/v38",
    "colacao_1883": {
     "cobertura": 99.5,
@@ -1674,6 +1854,18 @@
      "variante": 2,
      "variante-pequena": 2
     }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2.json"
+    ],
+    "diferencas_conferidas": 17,
+    "trocadas": 14,
+    "mantidas_ruido_do_ocr": 3,
+    "agrupadas": 0,
+    "em_duvida": 0
    }
   },
   {
@@ -1698,7 +1890,7 @@
    ],
    "paragrafos": 17,
    "notas": 7,
-   "palavras": 5870,
+   "palavras": 5868,
    "arquivo": "homilias/vianney/frances/v39",
    "colacao_1883": {
     "cobertura": 99.7,
@@ -1709,6 +1901,18 @@
      "variante": 7,
      "variante-pequena": 3
     }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2.json"
+    ],
+    "diferencas_conferidas": 11,
+    "trocadas": 6,
+    "mantidas_ruido_do_ocr": 5,
+    "agrupadas": 0,
+    "em_duvida": 0
    }
   },
   {
@@ -1744,6 +1948,18 @@
      "variante": 4,
      "variante-pequena": 2
     }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2.json"
+    ],
+    "diferencas_conferidas": 8,
+    "trocadas": 6,
+    "mantidas_ruido_do_ocr": 2,
+    "agrupadas": 0,
+    "em_duvida": 0
    }
   },
   {
@@ -1768,7 +1984,7 @@
    ],
    "paragrafos": 28,
    "notas": 28,
-   "palavras": 6730,
+   "palavras": 6743,
    "arquivo": "homilias/vianney/frances/v41",
    "colacao_1883": {
     "cobertura": 99.6,
@@ -1779,6 +1995,18 @@
      "trecho-divergente": 1,
      "variante": 4
     }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2.json"
+    ],
+    "diferencas_conferidas": 14,
+    "trocadas": 9,
+    "mantidas_ruido_do_ocr": 4,
+    "agrupadas": 1,
+    "em_duvida": 0
    }
   },
   {
@@ -1803,7 +2031,7 @@
    ],
    "paragrafos": 26,
    "notas": 17,
-   "palavras": 7210,
+   "palavras": 7212,
    "arquivo": "homilias/vianney/frances/v42",
    "colacao_1883": {
     "cobertura": 99.4,
@@ -1813,6 +2041,18 @@
      "trecho-divergente": 1,
      "variante": 7
     }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2.json"
+    ],
+    "diferencas_conferidas": 14,
+    "trocadas": 7,
+    "mantidas_ruido_do_ocr": 7,
+    "agrupadas": 0,
+    "em_duvida": 0
    }
   },
   {
@@ -1837,7 +2077,7 @@
    ],
    "paragrafos": 25,
    "notas": 16,
-   "palavras": 6365,
+   "palavras": 6366,
    "arquivo": "homilias/vianney/frances/v43",
    "colacao_1883": {
     "cobertura": 99.5,
@@ -1847,6 +2087,18 @@
      "trecho-divergente": 1,
      "variante": 3
     }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2.json"
+    ],
+    "diferencas_conferidas": 16,
+    "trocadas": 10,
+    "mantidas_ruido_do_ocr": 6,
+    "agrupadas": 0,
+    "em_duvida": 0
    }
   },
   {
@@ -1880,6 +2132,18 @@
      "trecho-divergente": 2,
      "variante": 4
     }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2.json"
+    ],
+    "diferencas_conferidas": 15,
+    "trocadas": 7,
+    "mantidas_ruido_do_ocr": 8,
+    "agrupadas": 0,
+    "em_duvida": 0
    }
   },
   {
