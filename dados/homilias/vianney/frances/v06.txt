@@ -7,7 +7,7 @@
 
 @cabecalho
 POUR LE JOUR DE NOËL
-(DEUXIÈME SERMON)[^1]
+(Deuxième Sermon)[^1]
 Sur le Mystère
 
 @epigrafe
@@ -110,7 +110,7 @@ MATTH., XIII, 55.
 Luc., VI, 24.
 
 @nota 7
-Flagellation de Jésus-Christ, exemple du libertin dans le tombeau. Père le Jeune, t. XII, p. 210 (Note du Saint.).
+Flagellation de Jésus-Christ, exemple du libertin dans le tombeau. Père le Jeune, t. XII, p. 210. (Note du Vén.)
 
 @nota 8
 MATTH., XI, 12.
@@ -164,4 +164,4 @@ MATTH., X, 25 ; XXVII, 63.
 MATTH., XVII, 17.
 
 @nota 25
-Sainte Rose de Lima. Pasteur apostolique, t. II, p. 38. (Note du Saint)
+Sainte Rose de Lima. Pasteur apostolique, t. II, p. 38. (Note du Vén.)

@@ -1,8 +1,10 @@
 {
  "_leia": [
-  "Notas editoriais da edição de 1883 (tomo 1, «Notes», p. 409–414 impressas; p. 427–432 do PDF), conferidas com as notas do texto de trabalho.",
-  "Todas estão no texto de trabalho como notas de rodapé, na redação da edição de 1893, exceto a nota M nº 2, que faltava e foi acrescentada (marcada «Note de l’édition de 1883»).",
-  "As notas de rodapé de 1883 dentro das páginas dos sermões («Note du Vén.») aparecem no texto de trabalho como «Note du Saint»."
+  "Notas da edição de 1883 no tomo 1 e cabeçalhos dos sermões.",
+  "notas: as notas editoriais do fim do volume de 1883 («Notes», p. 409–414 impressas; p. 427–432 do PDF). Todas estavam no texto de trabalho como notas de rodapé, na redação de 1893, exceto a nota M nº 2 (v13), acrescentada.",
+  "alteracoes: decisões V3 e V4 (07/12/2026). As 29 notas que vêm de 1883 (rodapés «Note du Vén.» e as «Notes» do fim do volume) passaram a ter o texto de 1883; «antes» guarda a redação de 1893 (variante). Os cabeçalhos seguem 1883; o de 1893 fica no catálogo (cabecalho_1893).",
+  "Os acréscimos de 1893 dentro dessas notas (ex.: «Ce Saint est saint Pierre d’Alcantara», «Ces paroles sont tirées de la parabole des deux amis») ficam só em «antes». Em 1883 há ainda uma chamada «Voir note O» depois de «cabossés» (v16, p. 308 impressa) que parece deslocada e não foi reproduzida.",
+  "As demais notas do texto de trabalho no tomo 1 não existem em 1883 (referências bíblicas e comentários da edição de 1893): aguardam decisão do responsável."
  ],
  "notas": [
   {
@@ -10,84 +12,84 @@
    "pagina_impressa_1883": 7,
    "sermao": "v01",
    "nota_no_texto": 1,
-   "estado": "presente no texto de trabalho como nota de rodapé (redação de 1893: «le Saint» em vez de «le Vénérable», com pequenos ajustes)"
+   "estado": "com o texto de 1883 (decisão V3)"
   },
   {
    "nota_1883": "A nº 2",
    "pagina_impressa_1883": 13,
    "sermao": "v01",
    "nota_no_texto": 2,
-   "estado": "presente no texto de trabalho como nota de rodapé (redação de 1893: «le Saint» em vez de «le Vénérable», com pequenos ajustes)"
+   "estado": "com o texto de 1883 (decisão V3)"
   },
   {
    "nota_1883": "A nº 3",
    "pagina_impressa_1883": 22,
    "sermao": "v01",
    "nota_no_texto": 3,
-   "estado": "presente no texto de trabalho como nota de rodapé (redação de 1893: «le Saint» em vez de «le Vénérable», com pequenos ajustes)"
+   "estado": "com o texto de 1883 (decisão V3)"
   },
   {
    "nota_1883": "D nº 1",
    "pagina_impressa_1883": 68,
    "sermao": "v04",
    "nota_no_texto": 1,
-   "estado": "presente no texto de trabalho como nota de rodapé (redação de 1893: «le Saint» em vez de «le Vénérable», com pequenos ajustes)"
+   "estado": "com o texto de 1883 (decisão V3)"
   },
   {
    "nota_1883": "D nº 2",
    "pagina_impressa_1883": 68,
    "sermao": "v04",
    "nota_no_texto": 2,
-   "estado": "presente no texto de trabalho como nota de rodapé (redação de 1893: «le Saint» em vez de «le Vénérable», com pequenos ajustes)"
+   "estado": "com o texto de 1883 (decisão V3)"
   },
   {
    "nota_1883": "D nº 3",
    "pagina_impressa_1883": 79,
    "sermao": "v04",
    "nota_no_texto": 3,
-   "estado": "presente no texto de trabalho como nota de rodapé (redação de 1893: «le Saint» em vez de «le Vénérable», com pequenos ajustes)"
+   "estado": "com o texto de 1883 (decisão V3)"
   },
   {
    "nota_1883": "D nº 4",
    "pagina_impressa_1883": 84,
    "sermao": "v04",
    "nota_no_texto": 6,
-   "estado": "presente no texto de trabalho como nota de rodapé (redação de 1893: «le Saint» em vez de «le Vénérable», com pequenos ajustes)"
+   "estado": "com o texto de 1883 (decisão V3)"
   },
   {
    "nota_1883": "D nº 4 (litanies de la sainte Vierge)",
    "pagina_impressa_1883": 84,
    "sermao": "v04",
    "nota_no_texto": 7,
-   "estado": "presente no texto de trabalho como nota de rodapé (redação de 1893: «le Saint» em vez de «le Vénérable», com pequenos ajustes)"
+   "estado": "com o texto de 1883 (decisão V3)"
   },
   {
    "nota_1883": "G",
    "pagina_impressa_1883": 137,
    "sermao": "v07",
    "nota_no_texto": 4,
-   "estado": "presente no texto de trabalho como nota de rodapé (redação de 1893: «le Saint» em vez de «le Vénérable», com pequenos ajustes)"
+   "estado": "com o texto de 1883 (decisão V3)"
   },
   {
    "nota_1883": "H",
    "pagina_impressa_1883": 161,
    "sermao": "v08",
    "nota_no_texto": 7,
-   "estado": "presente no texto de trabalho como nota de rodapé (redação de 1893: «le Saint» em vez de «le Vénérable», com pequenos ajustes)"
+   "estado": "com o texto de 1883 (decisão V3)"
   },
   {
    "nota_1883": "I",
    "pagina_impressa_1883": 189,
    "sermao": "v09",
    "nota_no_texto": 5,
-   "estado": "presente no texto de trabalho como nota de rodapé (redação de 1893: «le Saint» em vez de «le Vénérable», com pequenos ajustes)"
+   "estado": "com o texto de 1883 (decisão V3)"
   },
   {
    "nota_1883": "M nº 1",
    "pagina_impressa_1883": 275,
    "sermao": "v13",
    "nota_no_texto": 1,
-   "estado": "presente no texto de trabalho como nota de rodapé (redação de 1893: «le Saint» em vez de «le Vénérable», com pequenos ajustes)"
+   "estado": "com o texto de 1883 (decisão V3)"
   },
   {
    "nota_1883": "M nº 2",
@@ -101,28 +103,518 @@
    "pagina_impressa_1883": 280,
    "sermao": "v15",
    "nota_no_texto": 6,
-   "estado": "presente no texto de trabalho como nota de rodapé (redação de 1893: «le Saint» em vez de «le Vénérable», com pequenos ajustes)"
+   "estado": "com o texto de 1883 (decisão V3)"
   },
   {
    "nota_1883": "N nº 2",
    "pagina_impressa_1883": 280,
    "sermao": "v15",
    "nota_no_texto": 7,
-   "estado": "presente no texto de trabalho como nota de rodapé (redação de 1893: «le Saint» em vez de «le Vénérable», com pequenos ajustes)"
+   "estado": "com o texto de 1883 (decisão V3)"
   },
   {
    "nota_1883": "O",
    "pagina_impressa_1883": 310,
    "sermao": "v16",
    "nota_no_texto": 2,
-   "estado": "presente no texto de trabalho como nota de rodapé (redação de 1893: «le Saint» em vez de «le Vénérable», com pequenos ajustes)"
+   "estado": "com o texto de 1883 (decisão V3)"
   },
   {
    "nota_1883": "R",
    "pagina_impressa_1883": 357,
    "sermao": "v20",
    "nota_no_texto": 4,
-   "estado": "presente no texto de trabalho como nota de rodapé (redação de 1893: «le Saint» em vez de «le Vénérable», com pequenos ajustes)"
+   "estado": "com o texto de 1883 (decisão V3)"
+  }
+ ],
+ "alteracoes": [
+  {
+   "sermao": "v01",
+   "o_que": "nota",
+   "antes": "“ Chaos de la mer ”, expression biblique : – “ Abyssus vallavit me ; l’abîme de la mer m’a englouti. ” Jon., II, 6.",
+   "depois": "“ Chaos de la mer, ” expression biblique. – “ Abyssus vallavit me ; l’abîme de la mer m’a englouti. ” Jonas, c. II, v. 6.",
+   "origem_1883": "Notes, note A nº 1",
+   "pagina_1883_pdf": 427,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v01",
+   "o_que": "nota",
+   "antes": "Les péchés des enfants deviennent ceux des parents, quand les parents “ vivent tranquilles, ” c’est-à-dire, s’endorment sur ces péchés qu’ils sont tenus de prévenir. Les paroles qui suivent expliquent ce que la pensée du Saint parait avoir de sévère : “ Où sont les vertus que tu leur as fait pratiquer ? Où sont les bons exemples que tu leur as donnés ? Où, les bonnes œuvres que tu leur as fait faire ? Hélas ! que vont devenir ces parents qui voient que leurs enfants, les uns s’en vont danser, les autres dans les jeux et les cabarets, et qui vivent tranquilles ? ”",
+   "depois": "“ Les péchés de tes enfants sont les tiens. ” Les péchés des enfants deviennent ceux des parents, quand les parents “ vivent tranquilles, ” c’est-à-dire s’endorment sur ces péchés, qu’ils sont tenus de prévenir. Les paroles qui suivent, expliquent ce que la pensée du Vénérable paraît avoir de sévère : “ Où sont les vertus que tu leur as fait pratiquer ? Où sont les bons exemples que tu leur as donnés, ou les bonnes œuvres que tu leur as fait faire ? Hélas ! que vont devenir ces parents qui voient que leurs enfants, les uns s’en vont danser, les autres dans les jeux et les cabarets, et qui vivent tranquilles. ”",
+   "origem_1883": "Notes, note A nº 2",
+   "pagina_1883_pdf": 427,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v01",
+   "o_que": "nota",
+   "antes": "Chacun est “ responsable des péchés qu’il n’a pas commis lui-même ” mais que, par sa faute, il a fait ou laissé commettre aux autres. Il y a encore, outre les péchés de commission, les péchés d’omission, beaucoup plus  nombreux, dit saint Thomas (sur Job) : Homo quotidie plus peccat omittendo opera bona quæ facere obligatur aut posset, quam mala committendo.",
+   "depois": "Chacun est “ responsable des péchés qu’il n’a pas commis lui-même, ” mais que par sa faute, il a fait ou laissé commettre aux autres. Il y a encore, outre les péchés de commission, les péchés d’omission, beaucoup plus nombreux, dit saint Thomas (sur Job) : Homo quotidie plus peccat omittendo opera bona quæ facere obligatur aut posset, quam mala committendo.",
+   "origem_1883": "Notes, note A nº 3",
+   "pagina_1883_pdf": 427,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v01",
+   "o_que": "cabeçalho",
+   "antes": [
+    "1er DIMANCHE DE L’AVENT",
+    "(PREMIER SERMON)",
+    "Sur le Jugement dernier"
+   ],
+   "depois": [
+    "PREMIER DIMANCHE DE L’AVENT",
+    "Sur le Jugement dernier"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v02",
+   "o_que": "cabeçalho",
+   "antes": [
+    "1er DIMANCHE DE L’AVENT",
+    "(DEUXIÈME SERMON)",
+    "Sur les vérités éternelles"
+   ],
+   "depois": [
+    "PREMIER DIMANCHE DE L’AVENT",
+    "(Deuxième Sermon)",
+    "Sur les vérités éternelles"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v03",
+   "o_que": "cabeçalho",
+   "antes": [
+    "2ème DIMANCHE DE L’AVENT",
+    "Sur le respect humain"
+   ],
+   "depois": [
+    "DEUXIÈME DIMANCHE DE L’AVENT",
+    "Sur le respect humain"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v04",
+   "o_que": "nota",
+   "antes": "Il est plus exact de dire qu’une personne qui ne demande pas les lumières du Saint-Esprit, s’expose à faire une confession sacrilège, à cause de la faiblesse de sa mémoire, des ruses du démon, de l’illusion des passions, surtout du respect humain, de la vanité et de la routine.",
+   "depois": "“ Toute personne qui, dans son examen, ne demande pas les lumières du Saint-Esprit, ne peut faire qu’une confession sacrilège. ” Il est plus exact de dire qu’une personne qui ne demande pas les lumières du Saint-Esprit, s’expose à faire une confession sacrilège, à cause de la faiblesse de sa mémoire, des ruses du démon, de l’illusion des passions, surtout du respect humain, de la vanité et de la routine.",
+   "origem_1883": "Notes, note D nº 1",
+   "pagina_1883_pdf": 428,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v04",
+   "o_que": "nota",
+   "antes": "Le Saint entend le mot impossible dans le sens de difficile. Il n’est pas absolument impossible de déclarer ses péchés sans une prière préalable, mais cette accusation est souvent très difficile sans une grâce particulière de sincérité, qui ne s’obtient que par la prière ; et, en tout cas, une bonne confession est une œuvre surnaturelle qui ne peut pas se faire sans la grâce ; or, le moyen ordinaire d’obtenir la grâce, c’est la prière.",
+   "depois": "“ Cette accusation ne sera faite comme il faut, qu’autant que vous en aurez demandé la force au bon Dieu ; sans cela, il vous est impossible de les déclarer comme vous le devez, pour en recevoir le pardon. ” Le Vénérable entend le mot impossible, dans le sens de difficile. Il n’est pas absolument impossible de déclarer ses péchés sans une prière préalable, mais cette accusation est souvent très difficile sans une grâce particulière de sincérité, qui ne s’obtient que par la prière ; et en tout cas, une bonne confession est une œuvre surnaturelle, qui ne peut pas se faire sans la grâce ; or, le moyen ordinaire d’obtenir la grâce est la prière.",
+   "origem_1883": "Notes, note D nº 2",
+   "pagina_1883_pdf": 428,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v04",
+   "o_que": "nota",
+   "antes": "Le Saint prend ce mot de jeûne, non dans le sens rigoureux et strict, mais dans le sens large et étendu. Dans le sens rigoureux et strict, le jeûne consiste à ne prendre qu’un seul repas par jour, auquel on peut joindre une légère collation, suivant la tolérance de l’Église. Dans le sens large et étendu, le jeûne “ comprend, comme dit le Saint, tout ce qui peut mortifier le corps et l’esprit. ”",
+   "depois": "“ L’on comprend sous le nom de jeûne. ” Le Vénérable prend ce mot de jeûne, non dans le sens rigoureux et strict, mais dans le sens large et étendu. Dans le sens rigoureux et strict, le jeûne consiste à ne prendre qu’un seul repas, auquel on peut joindre une légère collation, suivant la tolérance de l’Église. Dans le sens large et étendu, le jeûne “ comprend, comme dit le Vénérable, tout ce qui peut mortifier le corps et l’esprit. ”",
+   "origem_1883": "Notes, note D nº 3",
+   "pagina_1883_pdf": 428,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v04",
+   "o_que": "nota",
+   "antes": "Pie IX accorda, en 1862, sur la requête d’un grand nombre d’évêques et pour leurs diocésains, une indulgence de 300 jours à la récitation des litanies du Saint Nom de Jésus (Décret de la S. Congrég. des Rites, du 21 août I862).",
+   "depois": "Litanies du saint Nom de Jésus. Pie IX accorda, en 1862, sur la requête d’un grand nombre d’évêques et pour leurs diocésains, une indulgence de 300 jours, à la récitation des litanies du saint Nom de Jésus. Décret de la S. Cong. des Rites, du 21 août 1862.",
+   "origem_1883": "Notes, note D nº 4",
+   "pagina_1883_pdf": 429,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v04",
+   "o_que": "nota",
+   "antes": "Les litanies de la sainte Vierge appelées “ Litanies de Lorette ” en plusieurs Constitutions des Papes, sont approuvées et enrichies de 300 jours d’indulgences pour chaque fois, et d’une indulgence plénière, aux cinq fêtes suivantes : l’Immaculée-Conception, la Nativité, l’Annonciation, la Purification et l’Assomption (toutes cinq de précepte dans le calendrier romain), pour tous les fidèles qui les disant chaque jour, pourvu qu’ils s’approchent ces jours-là des Sacrements, qu’ils visitent une église publique, et y prient à l’intention du Pontife Romain (Pie VII, décret du 30 septembre 1817).",
+   "depois": "Litanies de la sainte Vierge. Les litanies de la sainte Vierge, appelées “ litanies de Lorette ” en plusieurs Constitutions des Papes, sont approuvées et enrichies de 300 jours d’indulgence, chaque fois qu’on les récite, et d’une indulgence plénière aux cinq fêtes de précepte du Calendrier romain, savoir : l’Immaculée Conception, la Nativité, l’Annonciation, la Purification et l’Assomption, pour tous les fidèles qui les disent chaque jour, pourvu qu’ils s’approchent ces jours-là des Sacrements, qu’ils visitent une église publique, et y prient à l’intention du Pontife Romain. Pie VII, décret du 30 septembre 1817.",
+   "origem_1883": "Notes, note D nº 4",
+   "pagina_1883_pdf": 429,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v04",
+   "o_que": "cabeçalho",
+   "antes": [
+    "4ème DIMANCHE DE L’AVENT",
+    "Sur la Satisfaction"
+   ],
+   "depois": [
+    "QUATRIÈME DIMANCHE DE L’AVENT",
+    "Sur la Satisfaction"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v05",
+   "o_que": "cabeçalho",
+   "antes": [
+    "POUR LE JOUR DE NOËL",
+    "(PREMIER SERMON)",
+    "Sur le Mystère"
+   ],
+   "depois": [
+    "POUR LE JOUR DE NOËL",
+    "Sur le Mystère"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v06",
+   "o_que": "nota",
+   "antes": "Flagellation de Jésus-Christ, exemple du libertin dans le tombeau. Père le Jeune, t. XII, p. 210 (Note du Saint.).",
+   "depois": "Flagellation de Jésus-Christ, exemple du libertin dans le tombeau. Père le Jeune, t. XII, p. 210. (Note du Vén.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 134,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v06",
+   "o_que": "nota",
+   "antes": "Sainte Rose de Lima. Pasteur apostolique, t. II, p. 38. (Note du Saint)",
+   "depois": "Sainte Rose de Lima. Pasteur apostolique, t. II, p. 38. (Note du Vén.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 144,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v06",
+   "o_que": "cabeçalho",
+   "antes": [
+    "POUR LE JOUR DE NOËL",
+    "(DEUXIÈME SERMON)[^1]",
+    "Sur le Mystère"
+   ],
+   "depois": [
+    "POUR LE JOUR DE NOËL",
+    "(Deuxième Sermon)[^1]",
+    "Sur le Mystère"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v07",
+   "o_que": "nota",
+   "antes": "Les veilles, les veillées, dans les Dombes et dans d’autres campagnes, sont des réunions organisées pendant les soirées d’hiver, pour faire en commun et plus gaîment quelques travaux faciles. Mais, comme dit le Saint, “ ces assemblées nocturnes sont ordinairement l’école où les jeunes gens perdent toutes les vertus de leur âge et apprennent toutes sortes de vices. ”",
+   "depois": "Les veilles, les veillées dans les Dombes et dans d’autres campagnes, sont des réunions organisées pendant les soirées d’hiver, pour faire en commun et plus gaîment quelques travaux faciles. Mais, comme dit le Vénérable, “ ces assemblées nocturnes sont ordinairement l’école où les jeunes gens perdent toutes les vertus de leur âge, et apprennent toutes sortes de vices. ”",
+   "origem_1883": "Notes, note G",
+   "pagina_1883_pdf": 429,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v07",
+   "o_que": "cabeçalho",
+   "antes": [
+    "1er DIMANCHE DE L’ANNÉE",
+    "Sur la Sanctification du Chrétien"
+   ],
+   "depois": [
+    "PREMIER DIMANCHE DE L’ANNÉE"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v08",
+   "o_que": "nota",
+   "antes": "Les quatre fins dernières, la mort, le jugement, l’enfer, le Paradis.  (Note du Saint)",
+   "depois": "Les quatre fins dernières, la mort, le jugement, l’enfer et le paradis. (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 173,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v08",
+   "o_que": "nota",
+   "antes": "Le P. Giry, dans sa Vie des Saints, cite le fait de la sépulture commune des Rois Mages, d’après le Calendrier de Cologne ; mais il ajoute : “ Ces choses sont peu sûres, car il n’y a point d’auteur ancien qui en fasse mention. ” (tom. I, p. 372, édit. Palmé.)",
+   "depois": "Le P. Giry, dans sa Vie des Saints, cite le fait de la sépulture commune des Rois Mages, d’après le Calendrier de Cologne, mais il ajoute : “ Ces choses sont peu sûres, car il n’y a point d’auteur ancien qui en fasse mention. ” P. Giry, tom. I, p. 372, édit. Palmé.",
+   "origem_1883": "Notes, note H",
+   "pagina_1883_pdf": 429,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v08",
+   "o_que": "nota",
+   "antes": "Citer les Saints Innocents. (Note du Saint)",
+   "depois": "Citer les saints Innocents. (Note du Vén. J.-B. Vianney.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 186,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v08",
+   "o_que": "cabeçalho",
+   "antes": [
+    "ÉPIPHANIE",
+    "Sur les Rois Mages"
+   ],
+   "depois": [
+    "ÉPIPHANIE"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v09",
+   "o_que": "nota",
+   "antes": "Exemple de Sainte Monique et de tant d’autres.  (Note du Saint)",
+   "depois": "Exemple de sainte Monique, et tant d’autres, etc... (Note du Vénérable J.-B. V.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 196,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v09",
+   "o_que": "nota",
+   "antes": "“ Une dispense obtenue sans des raisons légitimes rend le mariage nul. ” (Instruction du père Jean Gibert, docteur de Sorbonne, sur le mariage, page 335. (Note du Saint.) Une dispense obtenue sans raisons légitimes est une dispense qui a été obtenue en ne déclarant pas ce que l’on devrait découvrir, ou en alléguant faussement des raisons demandées par le droit, la coutume ou le style de la Chancellerie romaine.",
+   "depois": "Une dispense obtenue sans des raisons légitimes rend le mariage nul. (Instruction du père Jean Gibert sur le mariage, page 335.) (Note du Vénérable.) Le Vénérable cite en note ce passage de Jean Gibert, docteur de Sorbonne : “ Une dispense obtenue sans des raisons légitimes, rend le mariage nul. ” Une dispense sans raisons légitimes, est une dispense qui a été obtenue en ne déclarant pas ce que l’on devrait découvrir, ou en alléguant faussement des raisons demandées par le droit, la coutume ou le style de la Chancellerie romaine.",
+   "origem_1883": "rodapé e Notes, note I",
+   "pagina_1883_pdf": 207,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v09",
+   "o_que": "cabeçalho",
+   "antes": [
+    "2ème DIMANCHE APRÈS L’ÉPIPHANIE",
+    "Sur le Mariage"
+   ],
+   "depois": [
+    "DEUXIÈME DIMANCHE APRÈS L’ÉPIPHANIE",
+    "Sur le Mariage"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v10",
+   "o_que": "nota",
+   "antes": "“ Cessez de m’importuner. ” “ Mon ami, donne moi du pain, un de mes amis vient de venir, je n’ai rien pour le recevoir. ” (Note du Saint) Ces paroles sont tirées de la parabole des deux amis. (LUC. XI.)",
+   "depois": "Cessez de m’importuner. “ Mon ami, donne-moi du pain, un de mes amis vient de venir, je n’ai rien pour le recevoir. ” (Note du Vén.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 214,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v10",
+   "o_que": "nota",
+   "antes": "Il y a cette différence que dans un bal on ne voudrait pas en sortir, et que, dans une église, on n’y pas encore qu’on voudrait être dehors.  (Note du Saint)",
+   "depois": "Il y a cette différence que dans un bal on voudrait ne pas en sortir et que, dans une église, on n’y est pas encore qu’on voudrait être dehors. (Note du Vén.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 217,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v10",
+   "o_que": "nota",
+   "antes": "Un saint qui n’avait pas regardé le toit de sa cellule pendant quatre ans. Ce Saint est saint Pierre d’Alcantara.",
+   "depois": "Un saint qui n’avait pas regardé le toit de sa cellule pendant quatre ans. (Note du Vén.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 218,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v10",
+   "o_que": "cabeçalho",
+   "antes": [
+    "3ème DIMANCHE APRÈS L’ÉPIPHANIE",
+    "(PREMIER SERMON)",
+    "Sur la prière d’un pécheur qui ne veut pas quitter le péché"
+   ],
+   "depois": [
+    "TROISIÈME DIMANCHE APRÈS L’ÉPIPHANIE",
+    "Sur la prière d’un pécheur qui ne veut pas quitter le péché"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v11",
+   "o_que": "cabeçalho",
+   "antes": [
+    "3ème DIMANCHE APRÈS L’ÉPIPHANIE",
+    "(DEUXIÈME SERMON)",
+    "Sur l’enfer des Chrétiens"
+   ],
+   "depois": [
+    "TROISIÈME DIMANCHE APRÈS L’ÉPIPHANIE",
+    "Sur l’enfer des Chrétiens"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v12",
+   "o_que": "cabeçalho",
+   "antes": [
+    "4ème DIMANCHE APRÈS L’ÉPIPHANIE",
+    "Sur les ennemis de notre salut"
+   ],
+   "depois": [
+    "QUATRIÈME DIMANCHE APRÈS L’ÉPIPHANIE",
+    "Sur les ennemis de notre salut"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v13",
+   "o_que": "nota",
+   "antes": "Sur ce passage nous ferons remarquer : 1° Jésus-Christ, dans le texte indiqué de Saint Luc, a désigné la sainte Vierge, et non pas l’âme communiante ; mais le Saint passe naturellement de la sainte Vierge portant Jésus-Christ dans son sein, au chrétien qui le reçoit dans la communion. 2° Il est peut-être hasardé de dire : “ Que celui qui écoute la parole de Dieu est plus agréable à Dieu que celui qui le reçoit dans la sainte communion ” Mais il est vrai de dire que celui qui écoute la parole de Dieu, qui la garde et la met en pratique, est plus agréable à Dieu qu’un grand nombre de personnes qui communient. 3° “ La parole sainte est préférable à la sainte communion, ” c’est-à-dire qu’elle est plus nécessaire que l’Eucharistie, comme l’explique le Saint un peu plus loin : “ Combien de personnes sont allées au ciel, sans avoir reçu le sacrement du Corps adorable et du Sang précieux de Jésus-Christ... ” Mais pour l’instruction qui est la parole de Dieu, dès que nous avons l’âge capable de nous faire instruire, il nous est aussi difficile d’y aller sans être instruits que sans être baptisés. ” 4° Bossuet, dans son Sermon du 2° Dimanche de Carême, établit sur l’autorité de saint Césaire, de Tertullien, d’Origène et de saint Jean Chrysostome, le rapport étroit de similitude qui existe entre la parole de Dieu et l’Eucharistie, rapport qui exige les mêmes dispositions pour écouter l’une et recevoir l’autre.",
+   "depois": "“ Cela vous étonne, que Jésus-Christ nous dise, que celui qui écoute la parole de Dieu avec un vrai désir d’en profiter, est plus agréable à Dieu que celui qui le reçoit dans la communion. ” 1° Jésus-Christ, dans le texte indiqué de saint Luc, a désigné la sainte Vierge, et non pas l’âme communiante ; mais le Vénérable passe naturellement de la sainte Vierge portant Jésus-Christ dans son sein, au chrétien qui le reçoit dans la communion. 2° Il est peut-être hasardé de dire : “ Que celui qui écoute la parole de Dieu est plus agréable à Dieu que celui qui le reçoit dans la sainte communion (p. 254). ” Mais il est vrai de dire que celui qui écoute la parole de Dieu, la garde et la met en pratique, est plus agréable à Dieu qu’un grand nombre de personnes qui communient (p. 275). 3° “ La parole sainte est préférable à la sainte communion, ” c’est-à-dire, qu’elle est plus nécessaire que l’Eucharistie, comme l’explique le Vénérable un peu plus loin : “ Combien de personnes sont allées au ciel, sans avoir reçu le sacrement du Corps adorable et du Sang précieux de Jésus-Christ... Mais pour l’instruction qui est la parole de Dieu, dès que nous avons l’âge capable de nous faire instruire, il nous est aussi difficile d’y aller sans être instruits que sans être baptisés. ” 4° Bossuet, dans son Sermon du 2e Dimanche de Carême, établit sur l’autorité de saint Césaire, de Tertullien, d’Origène et de saint Jean Chrysostome, le rapport étroit de similitude qui existe entre la parole de Dieu et l’Eucharistie, rapport qui exige les mêmes dispositions pour écouter l’une et recevoir l’autre.",
+   "origem_1883": "Notes, note M nº 1",
+   "pagina_1883_pdf": 430,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v15",
+   "o_que": "nota",
+   "antes": "A tous les offices, c’est-à-dire, à la messe, comme étant de précepte ; et aux autres offices, comme les vêpres, la prière du soir, comme étant de conseil et bien utiles.",
+   "depois": "“ Le bon Dieu veut que vous passiez saintement le saint jour de Dimanche à prier, c’est-à-dire, à assister à tous les offices. ” A tous les offices, c’est-à-dire à la messe, comme étant de précepte, et aux autres offices, comme les vêpres, la prière du soir, comme étant de conseil et bien utiles.",
+   "origem_1883": "Notes, note N nº 1",
+   "pagina_1883_pdf": 431,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v15",
+   "o_que": "nota",
+   "antes": "Il ne faudrait point prendre cette proposition dans toute sa rigueur. Pourvu que nous ne fassions pas d’exclusion pour nos ennemis dans notre charité, Jésus-Christ ne nous défend pas d’avoir certaines préférences justifiées par la parenté, l’amitié. Le Sauveur lui-même n’a-t-il point manifesté des préférences d’affection vis-à-vis de saint Pierre, de saint Jacques et de saint Jean ?",
+   "depois": "“ Le bon Dieu veut que vous aimiez tout le monde, que vous fassiez du bien à tout le monde, sans aucune préférence, même à vos ennemis. ” Il ne faudrait point prendre cette proposition dans toute sa rigueur. Pourvu que nous ne fassions pas d’exclusion pour nos ennemis dans notre charité, Jésus-Christ ne nous défend pas d’avoir certaines préférences justifiées par la parenté, l’amitié. Le Sauveur lui-même n’a-t-il point manifesté de préférences d’affection vis-à-vis de saint Pierre, de saint Jacques et de saint Jean ?",
+   "origem_1883": "Notes, note N nº 2",
+   "pagina_1883_pdf": 431,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v15",
+   "o_que": "nota",
+   "antes": "I Petr. v, 8.",
+   "depois": "I. Petr., v, 8.",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 310,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v15",
+   "o_que": "nota",
+   "antes": "Matth. xxvi, 41.",
+   "depois": "Matth., xxvi, 41.",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 310,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v15",
+   "o_que": "cabeçalho",
+   "antes": [
+    "1er DIMANCHE DE CARÊME",
+    "(PREMIER SERMON)",
+    "Sur les tentations"
+   ],
+   "depois": [
+    "PREMIER DIMANCHE DE CARÊME",
+    "Sur les Tentations"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v16",
+   "o_que": "nota",
+   "antes": "C’est une question controversée entre les théologiens, si l’état de grâce est nécessaire pour gagner les indulgences en faveur des âmes du purgatoire. Néanmoins, il semble plus probable que l’état de grâce est nécessaire, c’est le sentiment de saint Liguori. Gury recommande également cette opinion. Gury, tom. II, pag. 511, 512",
+   "depois": "“ Si nous ne sommes pas en état de grâce, nous ne pouvons pas gagner les indulgences pour nous ; mais, quoique nous soyons dans le péché, nous pouvons les gagner pour les âmes du purgatoire. ” C’est une question controversée entre les théologiens, si l’état de grâce est nécessaire pour gagner les indulgences en faveur des âmes du purgatoire. Néanmoins, il semble plus probable que l’état de grâce est nécessaire, c’est le sentiment de saint Liguori. Gury recommande également cette opinion. Gury, tom. II, p. 511, 512.",
+   "origem_1883": "Notes, note O",
+   "pagina_1883_pdf": 432,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v16",
+   "o_que": "cabeçalho",
+   "antes": [
+    "1er  DIMANCHE DE CARÊME",
+    "(DEUXIÈME SERMON)",
+    "Sur les Indulgences."
+   ],
+   "depois": [
+    "PREMIER DIMANCHE DE CARÊME",
+    "Sur les Indulgences"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v18",
+   "o_que": "cabeçalho",
+   "antes": [
+    "4ème DIMANCHE DE CARÊME",
+    "Sur la mort du pécheur",
+    "(INACHEVÉ)"
+   ],
+   "depois": [
+    "QUATRIÈME DIMANCHE DE CARÊME",
+    "Sur la mort du pécheur",
+    "(Inachevé)"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v19",
+   "o_que": "cabeçalho",
+   "antes": [
+    "4ème DIMANCHE DE CARÊME",
+    "Délai de la Conversion"
+   ],
+   "depois": [
+    "QUATRIÈME DIMANCHE DE CARÊME",
+    "Délai de la Conversion"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v20",
+   "o_que": "nota",
+   "antes": "Cette contrition qui naît de la pensée des châtiments mérités par le péché, pourvu qu’elle soit surnaturelle, dispose le pécheur à recevoir sa justification par l’absolution, dans le sacrement de Pénitence ; mais elle ne le justifie pas toute seule. CONCILE DE TRENTE, Session XIV, c. IV.",
+   "depois": "“ Mais pour celui qui n’a le repentir de ses péchés qu’à cause des châtiments que ses péchés lui attirent, il n’a qu’une contrition imparfaite qui ne le justifie point, mais elle le dispose seulement à recevoir sa justification dans le sacrement de Pénitence. ” Cette contrition qui naît de la pensée des châtiments mérités par le péché, pourvu qu’elle soit surnaturelle, dispose le pécheur à recevoir sa justification par l’absolution, dans le sacrement de Pénitence ; mais elle ne le justifie pas toute seule. Concile de Trente, Ses. XIV, c. IV.",
+   "origem_1883": "Notes, note R",
+   "pagina_1883_pdf": 432,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v21",
+   "o_que": "chamada",
+   "antes": "approcher de lui 2.",
+   "depois": "approcher de lui[^…].",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 396,
+   "motivo": "em 1883 a nota «Pour nous montrer deux choses» é chamada aqui; no texto de trabalho a chamada estava digitada como «2» e a nota ficava sem chamada"
+  },
+  {
+   "sermao": "v21",
+   "o_que": "nota",
+   "antes": "Hélas ! combien qui n’ont pas la foi des démons qui tremblent en sa présence ! Hélas ! nous n’avons qu’une foi languissante et presque morte. (Note du Saint.)",
+   "depois": "Hélas ! combien qui n’ont pas la foi des démons qui tremblent en sa présence. Hélas ! nous n’avons qu’une foi languissante et presque morte. (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 399,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v21",
+   "o_que": "nota",
+   "antes": "Voyez le prophète dans le désert, Zachée, la belle-mère de Saint-Pierre, Madeleine, la femme malade d’une perte de sang, Lazare ressuscité. (Note du Saint.)",
+   "depois": "Voyez le prophète dans le désert, Zachée, la B. M. de Saint-Pierre, Magdeleine, la femme malade d’une perte de sang, Lazare ressuscité. (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 410,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v21",
+   "o_que": "nota",
+   "antes": "Pour nous montrer deux choses : la pureté et l’humilité. (Note du Saint.)",
+   "depois": "Pour nous montrer deux choses : la pureté et l’humilité. (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 396,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
   }
  ]
 }

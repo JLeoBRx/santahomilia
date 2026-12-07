@@ -6,7 +6,7 @@
 @conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo1-b.json, revisao-1883/registro-tomo1-c.json, revisao-1883/registro-tomo1.json)
 
 @cabecalho
-2ème DIMANCHE APRÈS L’ÉPIPHANIE
+DEUXIÈME DIMANCHE APRÈS L’ÉPIPHANIE
 Sur le Mariage
 
 @epigrafe
@@ -108,10 +108,10 @@ I Cor, xi, 23-26.
 Matth. xxviii, 19.
 
 @nota 3
-Exemple de Sainte Monique et de tant d’autres.  (Note du Saint)
+Exemple de sainte Monique, et tant d’autres, etc... (Note du Vénérable J.-B. V.)
 
 @nota 4
 C’est-à-dire nombreux.
 
 @nota 5
-“ Une dispense obtenue sans des raisons légitimes rend le mariage nul. ” (Instruction du père Jean Gibert, docteur de Sorbonne, sur le mariage, page 335. (Note du Saint.) Une dispense obtenue sans raisons légitimes est une dispense qui a été obtenue en ne déclarant pas ce que l’on devrait découvrir, ou en alléguant faussement des raisons demandées par le droit, la coutume ou le style de la Chancellerie romaine.
+Une dispense obtenue sans des raisons légitimes rend le mariage nul. (Instruction du père Jean Gibert sur le mariage, page 335.) (Note du Vénérable.) Le Vénérable cite en note ce passage de Jean Gibert, docteur de Sorbonne : “ Une dispense obtenue sans des raisons légitimes, rend le mariage nul. ” Une dispense sans raisons légitimes, est une dispense qui a été obtenue en ne déclarant pas ce que l’on devrait découvrir, ou en alléguant faussement des raisons demandées par le droit, la coutume ou le style de la Chancellerie romaine.

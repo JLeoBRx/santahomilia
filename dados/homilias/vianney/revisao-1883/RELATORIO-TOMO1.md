@@ -1,6 +1,6 @@
 # Revisão do tomo 1 pela edição de 1883 (Etapa 1A)
 
-Concluída em 30/11/2026, no ramo de trabalho; nada foi publicado. Falta a aprovação do responsável antes do tomo 2 (Etapa 1B).
+Concluída em 30/11/2026 e **aprovada pelo responsável em 07/12/2026**, com as decisões V2–V6 (abaixo), já aplicadas. Tudo no ramo de trabalho; nada foi publicado.
 
 ## O que foi feito
 
@@ -62,12 +62,17 @@ Por sermão:
 
 As notas editoriais do fim do tomo 1 de 1883 («Notes», notas A, D, G, H, I, M, N, O e R) foram conferidas uma a uma (`notas-tomo1.json`). Todas já estavam no texto de trabalho como notas de rodapé, na redação de 1893, exceto a **nota M nº 2** (v13: «Ces paroles, que le Vénérable attribue à saint Thomas, sont de saint Paul…»), que foi acrescentada e marcada «Note de l’édition de 1883».
 
-## Para o responsável decidir
+## Decisões do responsável (07/12/2026)
 
-1. **Epígrafe de v11**: 1883 imprime «Ubi erit fletus et stridor dentium»; a Vulgata e o texto de trabalho, «Ibi». Ficou «Ibi» até a decisão.
-2. **Redação das notas**: nas notas, 1883 diz «le Vénérable» e «Note du Vén.»; o texto de trabalho (1893) diz «le Saint» e «Note du Saint». Restaurar a redação de 1883 ou manter a de 1893?
-3. **Cabeçalhos**: 1893 acrescenta «(PREMIER SERMON)» onde há dois sermões no mesmo dia e os subtítulos «Sur la Sanctification du Chrétien» (v07) e «Sur les Rois Mages» (v08), que 1883 não tem. Manter no texto francês ou seguir 1883 (usando os subtítulos só no catálogo)?
-4. **Erros evidentes de 1883**: não foram reproduzidos (ficou a forma correta e o caso está registrado como M): «n’aie» por «n’ait» (2 vezes, v09), «ils commença» (v18), «veux-tu reste» (v19), «représentant» por «représentent» (v20), palavras repetidas na quebra de linha («dans dans», «de de»). Confirmar o critério para os tomos 2 a 4.
+1. **V2 — Epígrafe de v11**: mantido «Ibi» (Vulgata, Mt 8,12); o «Ubi» de 1883 ficou registrado como variante (`registro-tomo1-c.json`, v11-c005).
+2. **V3 — Notas de 1883 com a redação de 1883**: as 29 notas que vêm da edição de 1883 (rodapés «Note du Vén.» e as «Notes» do fim do volume) passaram a ter o texto de 1883, com «le Vénérable»; a redação de 1893 ficou registrada como variante (`notas-tomo1.json`, «alteracoes»). Na mesma conferência: a nota de v21 «Pour nous montrer deux choses» voltou ao seu lugar (no texto de trabalho a chamada estava digitada como «2» e a nota ficava sem chamada), e os acréscimos de 1893 dentro dessas notas (ex.: «Ce Saint est saint Pierre d’Alcantara») saíram do texto e ficaram no registro.
+3. **V4 — Cabeçalhos de 1883**: o cabeçalho de cada sermão segue 1883 («PREMIER DIMANCHE DE L’AVENT», «(Deuxième Sermon)» só onde 1883 o põe, sem subtítulo em v07 e v08). O cabeçalho de 1893 fica no catálogo (`cabecalho_1893`); os títulos de v07 e v08, que só existem em 1893, ficam no catálogo marcados (`titulo_origem`).
+4. **V5 — Erros evidentes de 1883**: corrigidos e registrados (ação M), critério que vale para todo o projeto.
+5. **V6 — PDFs da transcrição em Word**: retirados do repositório no ramo de trabalho; chegam ao main quando a publicação for autorizada. Continuam no histórico do git.
+
+## Ainda para decidir
+
+**Notas que só existem na edição de 1893.** Das 183 notas do texto de trabalho no tomo 1, 150 não estão em 1883: 136 são referências curtas (sobretudo bíblicas) e 14 são comentários dos editores de 1893. Uma delas, em v21 (Miracle des Billettes), termina com um comentário polêmico que não tem cara de nota de 1893 («Il est bon de le rappeler à notre époque où les repentances pour des crimes imaginaires sont de mode…»): recomenda-se retirá-lo. Para as outras, a recomendação é mantê-las, marcando que são da edição de 1893.
 
 ## Como refazer
 

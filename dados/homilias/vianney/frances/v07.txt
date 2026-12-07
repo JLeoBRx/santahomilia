@@ -6,8 +6,7 @@
 @conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo1-b.json, revisao-1883/registro-tomo1-c.json, revisao-1883/registro-tomo1.json)
 
 @cabecalho
-1er DIMANCHE DE L’ANNÉE
-Sur la Sanctification du Chrétien
+PREMIER DIMANCHE DE L’ANNÉE
 
 @epigrafe
 Domine, dimitte illam et hoc anno.
@@ -105,7 +104,7 @@ MATTH., XVIII, 20.
 I COR., XI, 31.
 
 @nota 4
-Les veilles, les veillées, dans les Dombes et dans d’autres campagnes, sont des réunions organisées pendant les soirées d’hiver, pour faire en commun et plus gaîment quelques travaux faciles. Mais, comme dit le Saint, “ ces assemblées nocturnes sont ordinairement l’école où les jeunes gens perdent toutes les vertus de leur âge et apprennent toutes sortes de vices. ”
+Les veilles, les veillées dans les Dombes et dans d’autres campagnes, sont des réunions organisées pendant les soirées d’hiver, pour faire en commun et plus gaîment quelques travaux faciles. Mais, comme dit le Vénérable, “ ces assemblées nocturnes sont ordinairement l’école où les jeunes gens perdent toutes les vertus de leur âge, et apprennent toutes sortes de vices. ”
 
 @nota 5
 Dans certaines contrées, les veillées se faisaient dans les écuries, où l’haleine et la chaleur naturelle des animaux entretenaient une douce atmosphère.

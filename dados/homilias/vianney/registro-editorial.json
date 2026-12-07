@@ -91,7 +91,8 @@
      "sha256": "6acd55050f16aad57e8e586f7727f9c87659400cc46d897761b1923980636fe5"
     }
    ],
-   "uso": "Reserva."
+   "uso": "Reserva. Retirados da árvore do repositório público em 2026-12-07 por decisão do responsável (V6), no ramo de trabalho; continuam no histórico do git (para tirá-los também do histórico seria preciso reescrever o histórico do main, o que não foi feito). sumario.json guarda as páginas desses PDFs.",
+   "estado": "retirados do repositório (decisão V6)"
   },
   {
    "id": "livres-mystiques",
@@ -121,7 +122,7 @@
   },
   "etapa_1": {
    "nome": "Texto francês dos 85 sermões e conferência com a edição de 1883",
-   "estado": "em andamento: tomo 1 revisto pela edição de 1883 (Etapa 1A, aguardando aprovação); tomos 2 a 4 pendentes (Etapas 1B e 1C)",
+   "estado": "em andamento: tomo 1 revisto e aprovado (1A); tomo 2 em andamento (1B); tomos 3 e 4 pendentes (1C)",
    "iniciada_em": "2026-11-30",
    "autorizacao": "O responsável autorizou a Etapa 1 em 30/11/2026: montar o texto francês de referência dos 85 sermões e corrigir o sumário (de 75 para 85).",
    "feito": [
@@ -136,11 +137,11 @@
     "Na transcrição de trabalho, o 1º sermão de Natal (v05) não tem divisão em parágrafos: foi restaurada (20 de 21 parágrafos achados; ver paragrafacao-restaurada.json); o 2º (v06) emendava cabeçalho, título e epígrafe no primeiro parágrafo: separados na extração.",
     "14 sermões têm nota de rodapé sem chamada ou chamada sem nota na transcrição (lista em COLACAO.md); nada foi perdido: as notas sem chamada ficam no fim do sermão."
    ],
-   "pendente": "Aprovação da Etapa 1A e decisões listadas em subetapas.1A.para_decidir; depois, tomos 2 a 4. Os 8 inéditos de 1893 ficam com a ressalva V1.",
+   "pendente": "Tomos 2 a 4 (1B e 1C), aplicando também V2–V5. Notas que só existem na edição de 1893 aguardam decisão. Os 8 inéditos de 1893 ficam com a ressalva V1. Publicação (main) aguarda autorização.",
    "subetapas": {
     "1A": {
      "nome": "Tomo 1: leituras de 1883 aplicadas nos 20 sermões de 1883 (v01–v22, menos os inéditos v14 e v17)",
-     "estado": "concluída em 2026-11-30, aguardando aprovação do responsável",
+     "estado": "aprovada pelo responsável em 2026-12-07; decisões V2–V6 aplicadas",
      "feito": [
       "1.325 diferenças conferidas uma a uma na imagem da página de 1883 (três verificações); 1.194 trocadas pela leitura de 1883, 43 mantidas (erro do OCR ou erro evidente de 1883), 88 resolvidas junto com outra, nenhuma em dúvida.",
       "Diferenças reais com 1883 (medida automática): 1.498 antes, 48 depois, todas explicadas.",
@@ -148,16 +149,17 @@
       "188 caracteres nulos do texto de trabalho (glifo do ordinal) corrigidos em todos os tomos; a extração foi corrigida.",
       "Notas editoriais de 1883 do tomo 1 conferidas: todas presentes na redação de 1893, menos a nota M nº 2 (v13), acrescentada."
      ],
-     "para_decidir": [
-      "Epígrafe de v11: «Ubi» (1883) ou «Ibi» (Vulgata e texto de trabalho).",
-      "Redação das notas: «le Vénérable» / «Note du Vén.» (1883) ou «le Saint» / «Note du Saint» (1893).",
-      "Cabeçalhos com acréscimos de 1893: «(PREMIER SERMON)», subtítulos de v07 e v08.",
-      "Critério para erros evidentes de 1883 (não reproduzidos)."
+     "decisoes": [
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
      ]
     },
     "1B": {
      "nome": "Tomo 2 (22 sermões)",
-     "estado": "pendente: aguarda a aprovação da 1A"
+     "estado": "autorizada em 2026-12-07; em andamento"
     },
     "1C": {
      "nome": "Tomos 3 e 4 e fechamento (problemas de notas, paragrafação de v05, relatório final, registro e testes)",
@@ -196,6 +198,12 @@
    "origem": "Etapa 1A: tomo 1 pela edição de 1883",
    "decisao": "O responsável autorizou a Etapa 1A («Pode começar 1A»), com conferência de cada troca na imagem.",
    "alteracoes": "frances/v01–v22 (menos v14 e v17) revistos por 1883; revisao-1883/ criado (decisões, registros, notas e relatório); catalogo.json com o estado da revisão; caracteres nulos corrigidos em todos os tomos; nota M nº 2 de 1883 acrescentada em v13. Nada publicado."
+  },
+  {
+   "data": "2026-12-07",
+   "origem": "Aprovação da Etapa 1A",
+   "decisao": "O responsável aprovou a Etapa 1A, decidiu V2–V6 e autorizou a Etapa 1B; a publicação aguarda.",
+   "alteracoes": "Tomo 1: notas de 1883 com o texto de 1883 («le Vénérable»), cabeçalhos de 1883, chamada da nota de v21 restaurada, variante «Ubi» registrada; catálogo com cabecalho_1893; PDFs da transcrição em Word retirados no ramo de trabalho."
   }
  ],
  "decisoes": [
@@ -205,6 +213,41 @@
    "questao": "Os 8 sermões inéditos da edição de 1893 só existem, para o projeto, em transcrições digitadas; não há digitalização da edição impressa de 1893 (nem das reedições de 1901, 1908 ou 1925).",
    "decisao": "Usar os 8 com a ressalva “conferidos só com transcrição”. Se o responsável encontrar no futuro uma digitalização da edição de 1893 (ou de uma reedição com o mesmo texto), o texto será conferido com ela e a ressalva sai.",
    "aplicacao": "Ressalva a aplicar aos 8 sermões nas próximas etapas (registro e página de cada sermão)."
+  },
+  {
+   "id": "V2",
+   "data": "2026-12-07",
+   "questao": "Epígrafe de v11: 1883 imprime «Ubi erit fletus et stridor dentium»; a Vulgata (Mt 8,12) e o texto de trabalho trazem «Ibi».",
+   "decisao": "Manter «Ibi» e registrar «Ubi» como variante (erro) da edição de 1883.",
+   "aplicacao": "v11: texto sem mudança; variante registrada em revisao-1883/registro-tomo1-c.json (v11-c005)."
+  },
+  {
+   "id": "V3",
+   "data": "2026-12-07",
+   "questao": "Notas editoriais: 1883 diz «le Vénérable» e «Note du Vén.»; o texto de trabalho (1893) diz «le Saint» e «Note du Saint».",
+   "decisao": "Restaurar a forma de 1883 nas notas que vêm da edição de 1883 (voz dos editores de 1883); a forma de 1893 fica registrada como variante.",
+   "aplicacao": "Tomo 1: as 29 notas que vêm de 1883 (rodapés e «Notes» do fim do volume) com o texto de 1883; ver revisao-1883/notas-tomo1.json. Tomos 2 a 4: nas Etapas 1B e 1C."
+  },
+  {
+   "id": "V4",
+   "data": "2026-12-07",
+   "questao": "Cabeçalhos acrescentados em 1893: «(PREMIER SERMON)» e subtítulos ausentes em 1883 (v07, v08).",
+   "decisao": "Não incorporar ao texto dos sermões; o cabeçalho do texto francês segue 1883. Os acréscimos de 1893 podem aparecer no catálogo, marcados como de 1893.",
+   "aplicacao": "Tomo 1: cabeçalhos de 1883 em frances/; catalogo.json com cabecalho_1893 e titulo_origem (v07, v08)."
+  },
+  {
+   "id": "V5",
+   "data": "2026-12-07",
+   "questao": "Erros evidentes da edição de 1883 (ex.: «n’aie» por «n’ait», palavras repetidas na quebra de linha).",
+   "decisao": "Corrigir em favor da forma correta e registrar cada caso, como já feito no tomo 1; vale para todo o projeto.",
+   "aplicacao": "Registrados como ação M nos registros de revisao-1883/."
+  },
+  {
+   "id": "V6",
+   "data": "2026-12-07",
+   "questao": "PDFs da transcrição em Word no repositório público.",
+   "decisao": "Retirar do repositório; são arquivos de trabalho.",
+   "aplicacao": "Retirados no ramo de trabalho; chegam ao main quando o responsável autorizar a publicação. Permanecem no histórico do git."
   }
  ]
 }

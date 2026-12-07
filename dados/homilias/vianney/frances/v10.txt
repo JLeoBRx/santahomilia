@@ -6,8 +6,7 @@
 @conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo1-b.json, revisao-1883/registro-tomo1-c.json, revisao-1883/registro-tomo1.json)
 
 @cabecalho
-3ème DIMANCHE APRÈS L’ÉPIPHANIE
-(PREMIER SERMON)
+TROISIÈME DIMANCHE APRÈS L’ÉPIPHANIE
 Sur la prière d’un pécheur qui ne veut pas quitter le péché
 
 @epigrafe
@@ -123,16 +122,16 @@ Joan. xx. 15.
 Matth. xv.
 
 @nota 13
-“ Cessez de m’importuner. ” “ Mon ami, donne moi du pain, un de mes amis vient de venir, je n’ai rien pour le recevoir. ” (Note du Saint) Ces paroles sont tirées de la parabole des deux amis. (LUC. XI.)
+Cessez de m’importuner. “ Mon ami, donne-moi du pain, un de mes amis vient de venir, je n’ai rien pour le recevoir. ” (Note du Vén.)
 
 @nota 14
 Conf. Lib. Viii, c. viii.
 
 @nota 15
-Il y a cette différence que dans un bal on ne voudrait pas en sortir, et que, dans une église, on n’y pas encore qu’on voudrait être dehors.  (Note du Saint)
+Il y a cette différence que dans un bal on voudrait ne pas en sortir et que, dans une église, on n’y est pas encore qu’on voudrait être dehors. (Note du Vén.)
 
 @nota 16
-Un saint qui n’avait pas regardé le toit de sa cellule pendant quatre ans. Ce Saint est saint Pierre d’Alcantara.
+Un saint qui n’avait pas regardé le toit de sa cellule pendant quatre ans. (Note du Vén.)
 
 @nota 17
 HEB. VI, 6.

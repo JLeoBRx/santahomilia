@@ -78,6 +78,18 @@ describe('Vianney, Etapa 1: catálogo e texto francês', () => {
       assert.match(texto(s.codigo), /^@conferencia revisto pela edição de 1883/m, s.codigo);
     }
     for (const s of CAT.filter((x) => x.inedito)) assert.ok(!s.revisao_1883, `${s.codigo}: inédito não tem 1883`);
+    // decisões V3 e V4: notas de 1883 com «le Vénérable»; cabeçalho de 1883, sem os acréscimos de 1893
+    for (const a of ler('revisao-1883/notas-tomo1.json').alteracoes.filter((x) => x.o_que === 'nota')) {
+      assert.ok(texto(a.sermao).includes(a.depois), `${a.sermao}: nota de 1883 não aplicada`);
+      assert.ok(!/\b(le|du) Saint\b(?![-])/.test(a.depois), `${a.sermao}: «Saint» em nota de 1883`);
+    }
+    for (const s of CAT.filter((x) => x.tomo === 1 && !x.inedito)) {
+      const t = texto(s.codigo);
+      const notas = t.slice(t.indexOf('\n\n@nota'));
+      assert.ok(!/Note du Saint/.test(notas), `${s.codigo}: nota de 1883 com a forma de 1893`);
+      assert.ok(!/SERMON\)/.test(t.split('\n\n@epigrafe')[0]), `${s.codigo}: cabeçalho com acréscimo de 1893`);
+      assert.deepEqual(s.cabecalho, t.match(/@cabecalho\n([\s\S]*?)\n\n/)[1].split('\n').map((l) => l.replace(/\[\^[^\]]+\]/g, '')), `${s.codigo}: catálogo e cabeçalho`);
+    }
     assert.ok(!/\u0000/.test(CAT.map((s) => texto(s.codigo)).join('')), 'caractere nulo no texto');
   });
 
@@ -104,7 +116,7 @@ describe('Vianney, Etapa 1: catálogo e texto francês', () => {
     const v05 = CAT.find((s) => s.codigo === 'v05');
     assert.ok(v05.paragrafos >= 15 && v05.paragrafacao_restaurada.inicios_achados >= 18, 'v05: parágrafos não restaurados');
     const t6 = texto('v06');
-    assert.match(t6, /@cabecalho\nPOUR LE JOUR DE NOËL\n\(DEUXIÈME SERMON\)(\[\^\d+\])?\nSur le Mystère\n/);
+    assert.match(t6, /@cabecalho\nPOUR LE JOUR DE NOËL\n\(Deuxième Sermon\)(\[\^\d+\])?\nSur le Mystère\n/);
     assert.match(t6, /@epigrafe\nEvangelizo vobis/);
     assert.match(t6, /@paragrafo 1\nApprendre à un moribond/);
   });
@@ -131,8 +143,8 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
   test('registro: Etapa 0 concluída, Etapa 1 em andamento e nada publicado', () => {
     assert.equal(REG.etapas.etapa_0.estado, 'concluída');
     assert.match(REG.etapas.etapa_1.estado, /em andamento/);
-    assert.match(REG.etapas.etapa_1.subetapas['1A'].estado, /concluída/);
-    assert.match(REG.etapas.etapa_1.subetapas['1B'].estado, /pendente/);
+    assert.match(REG.etapas.etapa_1.subetapas['1A'].estado, /aprovada/);
+    for (const id of ['V2', 'V3', 'V4', 'V5', 'V6']) assert.ok(REG.decisoes.some((d) => d.id === id), id);
     const indice = JSON.parse(fs.readFileSync(path.join(RAIZ, 'dados', 'homilias', 'indice.json'), 'utf8'));
     assert.ok(!indice.homilias.some((h) => /vianney/i.test(h.obra || '') || /vianney/i.test(h.id)), 'nenhum sermão de Vianney no índice do site');
   });

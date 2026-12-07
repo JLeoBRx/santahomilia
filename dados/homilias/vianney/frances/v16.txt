@@ -6,9 +6,8 @@
 @conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo1-b.json, revisao-1883/registro-tomo1-c.json, revisao-1883/registro-tomo1.json)
 
 @cabecalho
-1er  DIMANCHE DE CARÊME
-(DEUXIÈME SERMON)
-Sur les Indulgences.
+PREMIER DIMANCHE DE CARÊME
+Sur les Indulgences
 
 @epigrafe
 Cum immundus spiritus exierit de homine, dicit : Revertar in domum meam unde exivi.
@@ -89,4 +88,4 @@ Je vous laisse à penser, M.F., combien toutes ces confréries sont capables de 
 Matth. xvi, 49.
 
 @nota 2
-C’est une question controversée entre les théologiens, si l’état de grâce est nécessaire pour gagner les indulgences en faveur des âmes du purgatoire. Néanmoins, il semble plus probable que l’état de grâce est nécessaire, c’est le sentiment de saint Liguori. Gury recommande également cette opinion. Gury, tom. II, pag. 511, 512
+“ Si nous ne sommes pas en état de grâce, nous ne pouvons pas gagner les indulgences pour nous ; mais, quoique nous soyons dans le péché, nous pouvons les gagner pour les âmes du purgatoire. ” C’est une question controversée entre les théologiens, si l’état de grâce est nécessaire pour gagner les indulgences en faveur des âmes du purgatoire. Néanmoins, il semble plus probable que l’état de grâce est nécessaire, c’est le sentiment de saint Liguori. Gury recommande également cette opinion. Gury, tom. II, p. 511, 512.

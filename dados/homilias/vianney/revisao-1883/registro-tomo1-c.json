@@ -61,6 +61,20 @@
    "depois": "en a pris pour son corps",
    "ocr": "",
    "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: 1883 não tem «parer» (achado na conferência do resíduo)"
+  },
+  {
+   "id": "v11-c005",
+   "codigo": "v11",
+   "bloco": "@epigrafe",
+   "tipo": "variante",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    230
+   ],
+   "antes": "Ibi erit fletus",
+   "depois": "Ibi erit fletus",
+   "ocr": "Ubi erit fletus",
+   "motivo": "1883 imprime «Ubi»; mantido «Ibi», como na Vulgata (Mt 8,12): decisão V2. «Ubi» fica como variante da edição de 1883."
   }
  ]
 }

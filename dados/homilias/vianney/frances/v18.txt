@@ -6,9 +6,9 @@
 @conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo1-b.json, revisao-1883/registro-tomo1-c.json, revisao-1883/registro-tomo1.json)
 
 @cabecalho
-4ème DIMANCHE DE CARÊME
+QUATRIÈME DIMANCHE DE CARÊME
 Sur la mort du pécheur
-(INACHEVÉ)
+(Inachevé)
 
 @epigrafe
 Quæretis me, et in peccato vestro moriemini.

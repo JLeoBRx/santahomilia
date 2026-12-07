@@ -6,9 +6,8 @@
 @conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo1-b.json, revisao-1883/registro-tomo1-c.json, revisao-1883/registro-tomo1.json)
 
 @cabecalho
-1er DIMANCHE DE CARÊME
-(PREMIER SERMON)
-Sur les tentations
+PREMIER DIMANCHE DE CARÊME
+Sur les Tentations
 
 @epigrafe
 Ductus est Jesus in desertum a Spiritu Sancto, ut tentaretur a diabolo.
@@ -100,10 +99,10 @@ Luc. viii, 2.
 Luc. vi, 26.
 
 @nota 6
-A tous les offices, c’est-à-dire, à la messe, comme étant de précepte ; et aux autres offices, comme les vêpres, la prière du soir, comme étant de conseil et bien utiles.
+“ Le bon Dieu veut que vous passiez saintement le saint jour de Dimanche à prier, c’est-à-dire, à assister à tous les offices. ” A tous les offices, c’est-à-dire à la messe, comme étant de précepte, et aux autres offices, comme les vêpres, la prière du soir, comme étant de conseil et bien utiles.
 
 @nota 7
-Il ne faudrait point prendre cette proposition dans toute sa rigueur. Pourvu que nous ne fassions pas d’exclusion pour nos ennemis dans notre charité, Jésus-Christ ne nous défend pas d’avoir certaines préférences justifiées par la parenté, l’amitié. Le Sauveur lui-même n’a-t-il point manifesté des préférences d’affection vis-à-vis de saint Pierre, de saint Jacques et de saint Jean ?
+“ Le bon Dieu veut que vous aimiez tout le monde, que vous fassiez du bien à tout le monde, sans aucune préférence, même à vos ennemis. ” Il ne faudrait point prendre cette proposition dans toute sa rigueur. Pourvu que nous ne fassions pas d’exclusion pour nos ennemis dans notre charité, Jésus-Christ ne nous défend pas d’avoir certaines préférences justifiées par la parenté, l’amitié. Le Sauveur lui-même n’a-t-il point manifesté de préférences d’affection vis-à-vis de saint Pierre, de saint Jacques et de saint Jean ?
 
 @nota 8
 Matth. xxvi, 33.
@@ -118,10 +117,10 @@ Voie les Confessions du saint docteur.
 Epist. 22a ad Eustochium.
 
 @nota 12
-I Petr. v, 8.
+I. Petr., v, 8.
 
 @nota 13
-Matth. xxvi, 41.
+Matth., xxvi, 41.
 
 @nota 14
 Matth. iv.

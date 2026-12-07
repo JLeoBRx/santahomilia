@@ -3,16 +3,21 @@
   "Catálogo dos 85 sermões de São João Maria Vianney (Etapa 1). Gerado por ferramentas/homilias/vianney/montar_etapa1.py; não editar à mão.",
   "Ordem e numeração (v01–v85): as da edição de 1893, igual à de 1883 com os 8 inéditos de 1893 nos seus lugares (v14 e v17 no tomo 1; v80–v85 no fim do tomo 4).",
   "paginas_1883_pdf: páginas do sermão no PDF da digitalização de 1883 (Bibliothèque Saint Libère), achadas pela conferência; paginas_transcricao: páginas na transcrição de trabalho (uso interno).",
-  "colacao_1883: resumo da conferência palavra por palavra com a edição de 1883 (lista completa em colacao-1883.json)."
+  "colacao_1883: resumo da conferência palavra por palavra com a edição de 1883 (lista completa em colacao-1883.json).",
+  "cabecalho, ocasiao e titulo seguem a edição de 1883 nos sermões já revistos (decisão V4); cabecalho_1893 guarda o cabeçalho da edição de 1893, e titulo_origem marca o título que só existe em 1893."
  ],
  "sermoes": [
   {
    "codigo": "v01",
    "tomo": 1,
    "ordem_no_tomo": 1,
-   "ocasiao": "1er DIMANCHE DE L’AVENT",
+   "ocasiao": "PREMIER DIMANCHE DE L’AVENT",
    "titulo": "Sur le Jugement dernier",
    "cabecalho": [
+    "PREMIER DIMANCHE DE L’AVENT",
+    "Sur le Jugement dernier"
+   ],
+   "cabecalho_1893": [
     "1er DIMANCHE DE L’AVENT",
     "(PREMIER SERMON)",
     "Sur le Jugement dernier"
@@ -60,9 +65,14 @@
    "codigo": "v02",
    "tomo": 1,
    "ordem_no_tomo": 2,
-   "ocasiao": "1er DIMANCHE DE L’AVENT",
+   "ocasiao": "PREMIER DIMANCHE DE L’AVENT",
    "titulo": "Sur les vérités éternelles",
    "cabecalho": [
+    "PREMIER DIMANCHE DE L’AVENT",
+    "(Deuxième Sermon)",
+    "Sur les vérités éternelles"
+   ],
+   "cabecalho_1893": [
     "1er DIMANCHE DE L’AVENT",
     "(DEUXIÈME SERMON)",
     "Sur les vérités éternelles"
@@ -110,9 +120,13 @@
    "codigo": "v03",
    "tomo": 1,
    "ordem_no_tomo": 3,
-   "ocasiao": "2ème DIMANCHE DE L’AVENT",
+   "ocasiao": "DEUXIÈME DIMANCHE DE L’AVENT",
    "titulo": "Sur le respect humain",
    "cabecalho": [
+    "DEUXIÈME DIMANCHE DE L’AVENT",
+    "Sur le respect humain"
+   ],
+   "cabecalho_1893": [
     "2ème DIMANCHE DE L’AVENT",
     "Sur le respect humain"
    ],
@@ -159,9 +173,13 @@
    "codigo": "v04",
    "tomo": 1,
    "ordem_no_tomo": 4,
-   "ocasiao": "4ème DIMANCHE DE L’AVENT",
+   "ocasiao": "QUATRIÈME DIMANCHE DE L’AVENT",
    "titulo": "Sur la Satisfaction",
    "cabecalho": [
+    "QUATRIÈME DIMANCHE DE L’AVENT",
+    "Sur la Satisfaction"
+   ],
+   "cabecalho_1893": [
     "4ème DIMANCHE DE L’AVENT",
     "Sur la Satisfaction"
    ],
@@ -211,6 +229,10 @@
    "ocasiao": "POUR LE JOUR DE NOËL",
    "titulo": "Sur le Mystère",
    "cabecalho": [
+    "POUR LE JOUR DE NOËL",
+    "Sur le Mystère"
+   ],
+   "cabecalho_1893": [
     "POUR LE JOUR DE NOËL",
     "(PREMIER SERMON)",
     "Sur le Mystère"
@@ -267,6 +289,11 @@
    "titulo": "Sur le Mystère",
    "cabecalho": [
     "POUR LE JOUR DE NOËL",
+    "(Deuxième Sermon)",
+    "Sur le Mystère"
+   ],
+   "cabecalho_1893": [
+    "POUR LE JOUR DE NOËL",
     "(DEUXIÈME SERMON)",
     "Sur le Mystère"
    ],
@@ -312,9 +339,13 @@
    "codigo": "v07",
    "tomo": 1,
    "ordem_no_tomo": 7,
-   "ocasiao": "1er DIMANCHE DE L’ANNÉE",
+   "ocasiao": "PREMIER DIMANCHE DE L’ANNÉE",
    "titulo": "Sur la Sanctification du Chrétien",
+   "titulo_origem": "edição de 1893 (a edição de 1883 não dá título a este sermão)",
    "cabecalho": [
+    "PREMIER DIMANCHE DE L’ANNÉE"
+   ],
+   "cabecalho_1893": [
     "1er DIMANCHE DE L’ANNÉE",
     "Sur la Sanctification du Chrétien"
    ],
@@ -363,7 +394,11 @@
    "ordem_no_tomo": 8,
    "ocasiao": "ÉPIPHANIE",
    "titulo": "Sur les Rois Mages",
+   "titulo_origem": "edição de 1893 (a edição de 1883 não dá título a este sermão)",
    "cabecalho": [
+    "ÉPIPHANIE"
+   ],
+   "cabecalho_1893": [
     "ÉPIPHANIE",
     "Sur les Rois Mages"
    ],
@@ -410,9 +445,13 @@
    "codigo": "v09",
    "tomo": 1,
    "ordem_no_tomo": 9,
-   "ocasiao": "2ème DIMANCHE APRÈS L’ÉPIPHANIE",
+   "ocasiao": "DEUXIÈME DIMANCHE APRÈS L’ÉPIPHANIE",
    "titulo": "Sur le Mariage",
    "cabecalho": [
+    "DEUXIÈME DIMANCHE APRÈS L’ÉPIPHANIE",
+    "Sur le Mariage"
+   ],
+   "cabecalho_1893": [
     "2ème DIMANCHE APRÈS L’ÉPIPHANIE",
     "Sur le Mariage"
    ],
@@ -459,9 +498,13 @@
    "codigo": "v10",
    "tomo": 1,
    "ordem_no_tomo": 10,
-   "ocasiao": "3ème DIMANCHE APRÈS L’ÉPIPHANIE",
+   "ocasiao": "TROISIÈME DIMANCHE APRÈS L’ÉPIPHANIE",
    "titulo": "Sur la prière d’un pécheur qui ne veut pas quitter le péché",
    "cabecalho": [
+    "TROISIÈME DIMANCHE APRÈS L’ÉPIPHANIE",
+    "Sur la prière d’un pécheur qui ne veut pas quitter le péché"
+   ],
+   "cabecalho_1893": [
     "3ème DIMANCHE APRÈS L’ÉPIPHANIE",
     "(PREMIER SERMON)",
     "Sur la prière d’un pécheur qui ne veut pas quitter le péché"
@@ -508,9 +551,13 @@
    "codigo": "v11",
    "tomo": 1,
    "ordem_no_tomo": 11,
-   "ocasiao": "3ème DIMANCHE APRÈS L’ÉPIPHANIE",
+   "ocasiao": "TROISIÈME DIMANCHE APRÈS L’ÉPIPHANIE",
    "titulo": "Sur l’enfer des Chrétiens",
    "cabecalho": [
+    "TROISIÈME DIMANCHE APRÈS L’ÉPIPHANIE",
+    "Sur l’enfer des Chrétiens"
+   ],
+   "cabecalho_1893": [
     "3ème DIMANCHE APRÈS L’ÉPIPHANIE",
     "(DEUXIÈME SERMON)",
     "Sur l’enfer des Chrétiens"
@@ -558,9 +605,13 @@
    "codigo": "v12",
    "tomo": 1,
    "ordem_no_tomo": 12,
-   "ocasiao": "4ème DIMANCHE APRÈS L’ÉPIPHANIE",
+   "ocasiao": "QUATRIÈME DIMANCHE APRÈS L’ÉPIPHANIE",
    "titulo": "Sur les ennemis de notre salut",
    "cabecalho": [
+    "QUATRIÈME DIMANCHE APRÈS L’ÉPIPHANIE",
+    "Sur les ennemis de notre salut"
+   ],
+   "cabecalho_1893": [
     "4ème DIMANCHE APRÈS L’ÉPIPHANIE",
     "Sur les ennemis de notre salut"
    ],
@@ -678,9 +729,13 @@
    "codigo": "v15",
    "tomo": 1,
    "ordem_no_tomo": 15,
-   "ocasiao": "1er DIMANCHE DE CARÊME",
-   "titulo": "Sur les tentations",
+   "ocasiao": "PREMIER DIMANCHE DE CARÊME",
+   "titulo": "Sur les Tentations",
    "cabecalho": [
+    "PREMIER DIMANCHE DE CARÊME",
+    "Sur les Tentations"
+   ],
+   "cabecalho_1893": [
     "1er DIMANCHE DE CARÊME",
     "(PREMIER SERMON)",
     "Sur les tentations"
@@ -728,9 +783,13 @@
    "codigo": "v16",
    "tomo": 1,
    "ordem_no_tomo": 16,
-   "ocasiao": "1er  DIMANCHE DE CARÊME",
-   "titulo": "Sur les Indulgences.",
+   "ocasiao": "PREMIER DIMANCHE DE CARÊME",
+   "titulo": "Sur les Indulgences",
    "cabecalho": [
+    "PREMIER DIMANCHE DE CARÊME",
+    "Sur les Indulgences"
+   ],
+   "cabecalho_1893": [
     "1er  DIMANCHE DE CARÊME",
     "(DEUXIÈME SERMON)",
     "Sur les Indulgences."
@@ -801,9 +860,14 @@
    "codigo": "v18",
    "tomo": 1,
    "ordem_no_tomo": 18,
-   "ocasiao": "4ème DIMANCHE DE CARÊME",
+   "ocasiao": "QUATRIÈME DIMANCHE DE CARÊME",
    "titulo": "Sur la mort du pécheur",
    "cabecalho": [
+    "QUATRIÈME DIMANCHE DE CARÊME",
+    "Sur la mort du pécheur",
+    "(Inachevé)"
+   ],
+   "cabecalho_1893": [
     "4ème DIMANCHE DE CARÊME",
     "Sur la mort du pécheur",
     "(INACHEVÉ)"
@@ -850,9 +914,13 @@
    "codigo": "v19",
    "tomo": 1,
    "ordem_no_tomo": 19,
-   "ocasiao": "4ème DIMANCHE DE CARÊME",
+   "ocasiao": "QUATRIÈME DIMANCHE DE CARÊME",
    "titulo": "Délai de la Conversion",
    "cabecalho": [
+    "QUATRIÈME DIMANCHE DE CARÊME",
+    "Délai de la Conversion"
+   ],
+   "cabecalho_1893": [
     "4ème DIMANCHE DE CARÊME",
     "Délai de la Conversion"
    ],
@@ -962,7 +1030,7 @@
     227
    ],
    "paragrafos": 18,
-   "notas": 10,
+   "notas": 11,
    "palavras": 5791,
    "arquivo": "homilias/vianney/frances/v21",
    "colacao_1883": {
