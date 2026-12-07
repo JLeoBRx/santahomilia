@@ -235,6 +235,10 @@ def recortar(a, b, n=3):
                 break
         if achou:
             break
+    # se o fim achado deixa muitas palavras de 1883 de fora, o trecho achado não era o fim do sermão
+    # (o final difere entre as edições): compara até o fim das páginas do sermão
+    if len(b) - fim > 40:
+        fim = len(b)
     return ini, fim
 
 

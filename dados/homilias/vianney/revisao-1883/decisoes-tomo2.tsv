@@ -1,0 +1,380 @@
+# Etapa 1B, primeira passada do tomo 2: uma decisão por diferença, conferida na imagem da página de 1883
+# id	acao	arg1	arg2	(A=leitura de 1883; T=texto tirado da imagem; S=trocar arg1 por arg2; M=manter; X=junto com outro item; D=dúvida)
+v23-001	M	letra capitular; o texto de trabalho está de acordo com 1883
+v23-002	A
+v23-003	A
+v23-004	A
+v23-005	A
+v23-006	A
+v23-007	A
+v23-008	A
+v23-009	A
+v23-010	A
+v23-011	A
+v23-012	A
+v23-013	A
+v23-014	S	de mauvais désirs ? Cet autre	de mauvais désirs de commettre ? Cet autre
+v23-015	A
+v23-016	A
+v23-017	A
+v23-018	A
+v24-001	M	letra capitular; o texto de trabalho está de acordo com 1883
+v24-002	M	letra capitular; o texto de trabalho está de acordo com 1883 («combattra»)
+v24-003	A
+v24-004	S	J’en trouve cinq principaux qui sont : la fidélité à suivre les mouvements de la grâce de Dieu, la fuite des mauvaises compagnies, la prière, la fréquentation des sacrements et enfin la mortification.	J’en trouve trois principaux qui sont la prière, la fuite des mauvaises compagnies, et enfin la fréquentation des sacrements.	1883 enumera três meios; 1893 enumera cinco
+v24-005	X	v24-004
+v24-006	X	v24-004
+v24-007	X	v24-004
+v24-008	A
+v24-009	A
+v24-010	A
+v24-011	A
+v24-012	A
+v24-013	X	v24-014
+v24-014	S	la terre[^3] ; il semblait être parfaitement assuré de son salut, et cependant, il nous laisse sur ce point dans une grande incertitude.	la terre[^3], qui semblait être parfaitement assuré de son salut, et qui, cependant, nous laisse dans une grande incertitude de son salut.
+v24-015	X	v24-014
+v24-016	A
+v24-017	A
+v24-018	M	o texto de trabalho está de acordo com 1883 («Oui, M.F., une âme»); o alinhamento deslocou a palavra
+v24-019	A
+v24-020	A
+v24-021	A
+v24-022	S	Auriez-vous préféré la mort plutôt que de recommettre	Auriez-vous plutôt préféré la mort que de recommettre
+v24-023	X	v24-022
+v24-024	A
+v24-025	S	dont les yeux se troublaient à chaque instant par	dont à chaque instant les yeux se troublaient par
+v24-026	X	v24-025
+v24-027	A
+v24-028	A
+v24-029	A
+v24-030	A
+v24-031	S	II. – Je dis 2° que vous devez fuir	Je dis 1° que vous devez fuir	1883 numera assim (o plano do sermão em 1883 anuncia três meios e o corpo desenvolve cinco; 1893 harmonizou)
+v24-032	S	aller conter à un homme ce qu’on avait fait ; que tous	aller conter ce qu’on avait fait à un homme ; que tous
+v24-033	X	v24-032
+v24-034	A
+v24-035	A
+v24-036	S	III. – J’ai dit 3° que la prière	II. J’ai dit 2° que la prière	numeração de 1883
+v24-037	A
+v24-038	A
+v24-039	A
+v24-040	A
+v24-041	A
+v24-042	S	personne ne le fera pour lui. Il ne quitte	personne après lui ne le fera. Il ne quitte
+v24-043	X	v24-042
+v24-044	A
+v24-045	S	IV. – En quatrième lieu	III. En troisième lieu	numeração de 1883
+v24-046	S	un dragon monté sur un coursier, les yeux étincelants, armé de sa cuirasse, de son sabre et de ses pistolets, en présence	un dragon monté sur un coursier, armé de sa cuirasse, de son sabre et de ses pistolets, les yeux étincelants, en présence
+v24-047	X	v24-046
+v24-048	A
+v24-049	A
+v24-050	A
+v24-051	S	V. – Je dis 5° que pour avoir	IV. Je dis que pour avoir	numeração de 1883
+v24-052	S	pour qu’à la fin de chaque repas, nous puissions offrir à Dieu quelque privation. Pour notre sommeil	afin qu’à la fin de chaque repas, nous puissions offrir quelque privation à Dieu. Dans notre sommeil
+v24-053	X	v24-052
+v24-054	A
+v24-055	A
+v25-001	A
+v25-002	S	elle me répondra qu’elle est accusée de choses auxquelles elle n’a jamais pensé. Dans un endroit, ce sont de pauvres vieillards rejetés et méprisés de leurs enfants, réduits à mourir de chagrin et de misères. Enfin,	elle me répondra qu’elle est accusée de choses auxquelles elle n’a jamais pensé. Enfin,	em 1883 a frase dos velhos vem antes («Dans un autre endroit…»); ver v25-003
+v25-003	S	par le chagrin qu’elle éprouve de la part d’un mari brutal et sans religion. Si je me tourne	par le chagrin qu’elle éprouve de la part d’un mari brutal et sans religion. Dans un autre endroit, ce sont de pauvres vieillards rejetés et méprisés de leurs enfants, réduits à mourir de chagrin et de misères. Si je me tourne	frase deslocada em 1893; volta ao lugar de 1883
+v25-004	S	II. – Ensuite, je vous dirai que	D’abord, je commencerai à vous dire que	1883 não numera esta seção
+v25-005	S	ou à perdre sur un gibet leur vie languissante, portera	ou à perdre leur vie languissante sur un poteau ; portera
+v25-006	X	v25-005
+v25-007	A
+v25-008	A
+v25-009	S	si nous avons reçu avec actions de grâces les biens de sa main bienfaisante, pourquoi	si nous avons reçu les biens de sa main bienfaisante avec actions de grâces, pourquoi
+v25-010	X	v25-009
+v25-011	A
+v25-012	A
+v25-013	A
+v25-014	A
+v25-015	A
+v25-016	A
+v25-017	A
+v25-018	A
+v25-019	A
+v25-020	A
+v25-021	A
+v25-022	A
+v25-023	A
+v25-024	A
+v25-025	A
+v25-026	S	III. – Dites-moi, M.F.	Dites-moi, M.F.	1883 não numera esta seção
+v25-027	A
+v25-028	A
+v25-029	A
+v25-030	A
+v26-001	M	letra capitular; o texto de trabalho está de acordo com 1883 («Non, M.F.»)
+v26-002	A
+v26-003	A
+v26-004	A
+v26-005	A
+v26-006	A
+v26-007	M	o texto de trabalho está de acordo com 1883 («M.F.,»); o OCR leu mal
+v26-008	A
+v26-009	A
+v26-010	A
+v26-011	A
+v26-012	A
+v26-013	S	son incarnation, sa naissance, sa fuite en Égypte ; ou bien	son incarnation, sa fuite en Égypte, sa naissance ; ou bien
+v26-014	X	v26-013
+v26-015	A
+v26-016	M	o «ce» do OCR é a aspa «, que o texto de trabalho já tem
+v26-017	A
+v26-018	A
+v26-019	A
+v26-020	A
+v26-021	A
+v26-022	A
+v26-023	S	fait à Dieu ; 2° Pour qu’une prière	fait à Dieu. Pour qu’une prière	1883 não numera aqui
+v26-024	S	plus nous le rendons furieux ”. Un autre	plus nous le faisons.... ” Un autre
+v26-025	A
+v26-026	M	o «ce» do OCR é a aspa «, que o texto de trabalho já tem
+v26-027	A
+v26-028	S	vos demandes ne sont formées que	vos demandes ne sont que des demandes qui ne sont formées que
+v26-029	A
+v26-030	A
+v26-031	M	o «a» do OCR é a aspa «, que o texto de trabalho já tem
+v26-032	S	l’on mit près de là un bain chaud.	l’on mit un bain chaud près de là.
+v26-033	X	v26-032
+v26-034	A
+v26-035	A
+v26-036	A
+v26-037	S	se rendit en foule au cimetière.	se rendit en foule (au sépulcre).
+v26-038	A
+v26-039	A
+v26-040	S	ce malheureux hérétique était un trompeur, dit au mort : “ Dors	ce malheureux (hérétique) était un trompeur : “ Dors
+v26-041	S	nous ne pouvons pas fré-quenter dignement les sacrements ;	nous ne pouvons pas fréquenter les sacrements dignement ;
+v27-001	A
+v27-002	M	letra capitular; o texto de trabalho está de acordo com 1883
+v27-003	A
+v27-004	A
+v27-005	A
+v27-006	A
+v27-007	S	afin de satisfaire au moins ainsi pour nos péchés à la justice de Dieu.	afin de satisfaire à la justice de Dieu pour nos péchés.
+v27-008	X	v27-007
+v27-009	A
+v27-010	A
+v27-011	A
+v27-012	A
+v27-013	A
+v27-014	A
+v27-015	A
+v27-016	A
+v27-017	A
+v27-018	A
+v27-019	A
+v27-020	A
+v27-021	A
+v27-022	A
+v27-023	A
+v27-024	A
+v28-001	A
+v28-002	A
+v28-003	A
+v28-004	A
+v28-005	A
+v28-006	A
+v28-007	A
+v28-008	M	1883 tem «l’église,» (o OCR não leu o «l’»)
+v28-009	A
+v28-010	A
+v29-001	A
+v29-002	A
+v29-003	A
+v29-004	A
+v29-005	A
+v29-006	A
+v29-007	S	que tu es peu goûté ! Non, M.F., il ne	que tu es peu goûté ! Non, non, M.F., il ne
+v29-008	M	1883 tem «êtes» (o OCR leu «Mes»)
+v29-009	A
+v29-010	A
+v29-011	A
+v29-012	A
+v30-001	M	letra capitular; o texto de trabalho está de acordo com 1883
+v30-002	A
+v30-003	M	defeito da extração: é a continuação da nota 2 (nota de 1883), que a extração pôs no corpo; corrigido na verificação de estrutura (estrutura-tomo2)
+v30-004	A
+v30-005	A
+v30-006	A
+v30-007	A
+v30-008	A
+v30-009	A
+v30-010	A
+v30-011	M	o texto de trabalho está de acordo com 1883 («M.F.,»); o OCR leu mal
+v30-012	A
+v30-013	A
+v30-014	A
+v30-015	A
+v31-001	M	é o título do sermão em 1883 («Sur la miséricorde de Dieu.»), tratado com os cabeçalhos (decisão V4)
+v31-002	S	pour mériter le bonheur de l’obtenir.	pour mériter ce bonheur.
+v31-003	A
+v31-004	A
+v31-005	A
+v31-006	A
+v31-007	A
+v31-008	A
+v31-009	A
+v31-010	A
+v31-011	A
+v31-012	M	o texto de trabalho está de acordo com 1883 («M.F.,»); o OCR leu mal
+v31-013	A
+v31-014	A
+v31-015	S	d’un air de bonté dit : “ Qui est-ce qui me touche ? Allez, mon enfant, lui dit-il, ayez confiance, vous êtes guérie	d’un air de bonté : “ Qui est-ce qui me touche ? Allez, mon enfant, ayez confiance, lui dit-il, vous êtes guérie
+v31-016	X	v31-015
+v31-017	X	v31-015
+v31-018	A
+v31-019	A
+v31-020	A
+v31-021	A
+v31-022	A
+v31-023	A
+v31-024	A
+v31-025	A
+v31-026	A
+v31-027	A
+v32-001	A
+v32-002	A
+v32-003	A
+v32-004	S	hélas ! vont-ils dans peu servir d’exemple	hélas ! dans peu vont-ils servir d’exemple
+v32-005	A
+v32-006	A
+v32-007	A
+v32-008	A
+v32-009	A
+v32-010	A
+v32-011	A
+v32-012	A
+v32-013	A
+v33-001	M	letra capitular; o texto de trabalho está de acordo com 1883
+v33-002	M	o texto de trabalho está de acordo com 1883 («d’aimer»); o OCR leu mal a linha da capitular
+v33-003	A
+v33-004	A
+v33-005	A
+v33-006	M	o texto de trabalho está de acordo com 1883 («qu’à»); o OCR leu mal
+v33-007	A
+v33-008	A
+v33-009	A
+v33-010	T	montres	1883 «montres» com a nota «Marques, preuves.» (acrescentada na conferência das notas de 1883); 1893 trocou por «marques»
+v33-011	A
+v33-012	A
+v33-013	S	– Oh ! jamais je ne me corrigerai	– Oh ! mon père, lui dit-il, je suis damné, je vois bien que jamais je ne me corrigerai
+v33-014	A
+v33-015	T	très
+v33-016	S	consoler dans ses maux une personne malade, sinon	consoler une personne malade dans ses maux, sinon
+v33-017	X	v33-016
+v33-018	A
+v33-019	A
+v33-020	A
+v33-021	A
+v33-022	A
+v33-023	M	o texto de trabalho está de acordo com 1883 («nous l’aurons commis»); o OCR leu mal
+v33-024	A
+v34-001	A
+v34-002	A
+v34-003	A
+v34-004	A
+v34-005	A
+v34-006	A
+v34-007	A
+v34-008	S	qu’elle ne nous trompe. Ses	qu’elle ne nous trompe pas. Ses
+v34-009	A
+v34-010	A
+v34-011	A
+v34-012	A
+v34-013	A
+v34-014	A
+v34-015	A
+v34-016	A
+v34-017	A
+v34-018	A
+v34-019	S	qu’il y avait dans la ville d’Hippone, un bourgeois qui était	qu’il y avait un bourgeois dans la ville d’Hippone, qui était
+v34-020	X	v34-019
+v34-021	A
+v34-022	A
+v34-023	A
+v34-024	S	II – 1° Si vous me demandez	II. Si vous me demandez	numeração de 1883
+v34-025	A
+v34-026	A
+v34-027	A
+v34-028	A
+v34-029	A
+v34-030	A
+v34-031	S	ne jamais donner à leurs parents occasion de les maudire	ne jamais donner occasion à leurs parents de les maudire
+v34-032	X	v34-031
+v35-001	M	o texto de trabalho está de acordo com 1883 («la fin,»); o OCR leu mal
+v35-002	S	Est-ce parce que votre âme	Est-ce que parce que votre âme
+v35-003	M	o texto de trabalho está de acordo com 1883 («M.F.,»); o OCR leu mal
+v35-004	A
+v35-005	S	écoutez saint Cyrille d’Alexandrie qui nous dit	écoutez saint ..... qui nous dit	1883 deixa o nome em branco («saint .....»); 1893 completou «Cyrille d’Alexandrie»
+v35-006	A
+v35-007	S	elles peuvent aller avec tout leur étalage de vanité recevoir un Dieu humilié et méprisé.	elles peuvent aller recevoir un Dieu humilié et méprisé avec tout leur étalage de vanité.
+v35-008	X	v35-007
+v35-009	M	o texto de trabalho está de acordo com 1883 («ne»); o OCR leu mal
+v35-010	A
+v36-001	A
+v36-002	A
+v36-003	A
+v36-004	A
+v36-005	A
+v36-006	A
+v36-007	S	elles seront inconnues, qu’elles ne trouveront pas à s’établir.	elles seront inconnues, qu’elles ne pourront pas trouver à s’établir.
+v36-008	S	oui, M.F., elles ne pourront pas trouver à s’établir avec	oui, M.F., elles ne trouveront pas à s’établir avec
+v36-009	S	ils ont peine à voir de bonne grâce leur prochain, ils aiment	ils ont peine à voir (leur prochain) de bonne grâce, ils aiment
+v36-010	X	v36-009
+v36-011	A
+v36-012	S	vous n’en avez point 1. ” Hélas	vous n’en avez point. ” Hélas	o «1» solto era a chamada da nota (a nota fica sem chamada; tratar na conferência das notas)
+v36-013	A
+v36-014	A
+v37-001	S	Combien de péchés qui sont des mensonges mortels	Combien de mensonges qui sont des péchés mortels
+v37-002	X	v37-001
+v37-003	A
+v37-004	S	Que vous dira-t-on ? “ Misérables	Que vous dira-t-il ? “ Misérables
+v37-005	A
+v37-006	M	o texto de trabalho está de acordo com 1883 («êtes»); o OCR leu mal
+v37-007	S	et qu’ils iraient demander à cet évêque de quoi se divertir.	et qu’ils iraient demander de quoi se divertir à cet évêque.
+v37-008	X	v37-007
+v37-009	S	n’aurait pas été offensé. ” (RIBADENEIRA, 15 juillet.)	n’aurait pas été offensé. ”	a referência «(RIBADENEIRA, 15 juillet.)» é acréscimo de 1893; fica como variante
+v37-010	A
+v37-011	M	o texto de trabalho está de acordo com 1883 («nos»); o OCR leu mal
+v38-001	M	é o cabeçalho do sermão em 1883 («SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE. Sur la nécessité de faire de bonnes œuvres.»), tratado com os cabeçalhos (decisão V4)
+v38-002	M	letra capitular; o texto de trabalho está de acordo com 1883
+v38-003	M	o «o» do OCR é a aspa «, que o texto de trabalho já tem
+v38-004	S	qui sème pour recueillir, qui ne cueille que s’il sème,, et qui	qui sème pour recueillir, et qui ne cueille que s’il sème, et qui
+v38-005	A
+v38-006	A
+v38-007	A
+v38-008	A
+v38-009	A
+v39-001	M	letra capitular; o texto de trabalho está de acordo com 1883
+v39-002	M	letra capitular; o texto de trabalho está de acordo com 1883 («sévérité du jugement»)
+v39-003	A
+v39-004	A
+v39-005	M	o texto de trabalho está de acordo com 1883 («d’approuver», em itálico em 1883); o OCR leu mal
+v39-006	A
+v40-001	A
+v40-002	A
+v41-001	M	o texto de trabalho está de acordo com 1883 («XVIII, 11.»); o resto é a letra capitular
+v41-002	S	chacun se loue et se flatte de ce qu’il n’est pas et de ce qu’il n’a pas fait.	chacun se loue et se flatte de ce qu’il est ou de ce qu’il fait, ou plutôt de ce qu’il n’est pas et de ce qu’il n’a pas fait.
+v41-003	A
+v41-004	M	o texto de trabalho está de acordo com 1883 («de bien dit»); o OCR leu mal
+v41-005	S	ce péché jette dans les âmes des ténèbres si épaisses, que	ce péché jette des ténèbres si épaisses dans les âmes, que
+v41-006	X	v41-005
+v42-001	A
+v42-002	A
+v42-003	A
+v42-004	M	o texto de trabalho está de acordo com 1883 («M.F.,»); o OCR leu mal
+v42-005	M	o texto de trabalho está de acordo com 1883 («M.F.,»); o OCR leu mal
+v42-006	M	o texto de trabalho está de acordo com 1883 («M.F.,»); o OCR leu mal
+v42-007	M	o texto de trabalho está de acordo com 1883 («M.F.,»); o OCR leu mal
+v42-008	M	o texto de trabalho está de acordo com 1883 («M.F.,»); o OCR leu mal
+v43-001	M	o texto de trabalho está de acordo com 1883 («VII, 35.)»); o resto é a letra capitular
+v43-002	A
+v43-003	A
+v43-004	S	II. – Voyons maintenant	II. Voyons maintenant	o «(1)» de 1883 é a chamada da nota que o texto de trabalho já tem ([^13])
+v43-005	A
+v44-001	M	letra capitular; o texto de trabalho está de acordo com 1883
+v44-002	M	letra capitular; o texto de trabalho está de acordo com 1883 («peinture»)
+v44-003	M	o texto de trabalho está de acordo com 1883 («à»); o OCR leu mal
+v44-004	A
+v44-005	A
+v44-006	M	em 1883 o «à» não saiu na impressão (espaço em branco); mantido «à» (decisão V5)
