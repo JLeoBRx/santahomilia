@@ -18,12 +18,12 @@ decidido e feito está em `registro-editorial.json`.
 
 | Arquivo | O que é |
 |---|---|
-| `registro-editorial.json` | política de fontes, edições, fontes, decisões (V1), etapas, histórico |
+| `registro-editorial.json` | política de fontes, edições, fontes, decisões (V1–V10), etapas, histórico |
 | `catalogo.json` | os 85 sermões (v01–v85): ocasião, título, edição de referência, páginas em 1883, resumo da conferência (gerado) |
 | `frances/vNN.txt` | texto francês de cada sermão: cabeçalho, epígrafe, parágrafos, notas (gerado) |
 | `frances/v00-*.txt` | imprimatur, aprovações e prefácio da edição de 1893 (gerado) |
 | `colacao-1883.json`, `COLACAO.md` | diferenças entre o texto de trabalho e a edição de 1883 (gerado) |
-| `revisao-1883/` | revisão pela edição de 1883, tomo a tomo: decisões (`decisoes-tomoN*.tsv`), registros de cada troca com a leitura de 1893 (`registro-tomoN*.json`), notas de 1883 (`notas-tomoN.json`) e relatório |
+| `revisao-1883/` | revisão pela edição de 1883, tomo a tomo: decisões (`decisoes-tomoN*.tsv`), registros de cada troca com a leitura de 1893 (`registro-tomoN*.json`), notas por origem e mudanças nas notas (`notas-tomoN.json`) e relatório |
 | `paragrafacao-restaurada.json` | começos de parágrafo usados para restaurar a divisão do v05 |
 | `sumario.json` | sumário dos 85, com a página nas transcrições em Word |
 
@@ -46,10 +46,22 @@ conferência, ressalva) e blocos `@cabecalho`, `@epigrafe`, `@paragrafo N`,
 `@secao`, `@nota N` e `@nota-sem-chamada`. As chamadas de nota no texto são
 `[^N]`; `[^?]` marca chamada sem nota na transcrição.
 
+Nos tomos já revistos, cada nota traz a origem no cabeçalho (decisão V10):
+
+- `@nota N 1883` — nota da edição de 1883 (rodapé ou «Notes» do fim do
+  volume), com o texto de 1883 (decisão V3);
+- `@nota N 1893` — nota que só existe na edição de 1893 (texto da transcrição
+  de trabalho); ao mostrar, indicar «Edição de 1893»;
+- `@nota N projeto` — nota do projeto (ex.: v35, decisão V8);
+- `@nota-sem-chamada 1893` — o mesmo, para nota sem chamada.
+
+As marcas são postas por `ferramentas/homilias/vianney/notas_origem.py marcar N`,
+a partir das listas de `revisao-1883/notas-tomoN.json`.
+
 ## Estado
 
 A Etapa 1 está em andamento. Os tomos 1 e 2 já foram revistos pela edição de
-1883 (Etapas 1A e 1B): cada diferença foi conferida na imagem da página e
-decidida; ver `revisao-1883/RELATORIO-TOMO1.md` e `RELATORIO-TOMO2.md`. Os
-tomos 3 e 4 ainda têm o texto de trabalho (Etapa 1C). `colacao-1883.json` e `COLACAO.md` descrevem o texto
-antes da revisão.
+1883 (Etapas 1A e 1B, aprovadas): cada diferença foi conferida na imagem da
+página e decidida; ver `revisao-1883/RELATORIO-TOMO1.md` e `RELATORIO-TOMO2.md`.
+Os tomos 3 e 4 ainda têm o texto de trabalho (Etapas 1C1 e 1C2); o fechamento é a
+Etapa 1C3. `colacao-1883.json` e `COLACAO.md` descrevem o texto antes da revisão.

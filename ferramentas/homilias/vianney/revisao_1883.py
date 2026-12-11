@@ -576,7 +576,10 @@ def catalogo(tomo):
         open(arq, 'w', encoding='utf-8').write(t)
         pars = re.findall(r'(?m)^@paragrafo \d+\n(.*)$', t)
         s['paragrafos'] = len(pars)
-        s['notas'] = len(re.findall(r'(?m)^@nota \d+$', t))
+        s['notas'] = len(re.findall(r'(?m)^@nota \d+(?: (?:1883|1893|projeto))?$', t))
+        origens = Counter(re.findall(r'(?m)^@nota(?: \d+|-sem-chamada) (1883|1893|projeto)$', t))
+        if origens:  # origem das notas (decisão V10; notas_origem.py)
+            s['notas_por_origem'] = OrderedDict((o, origens[o]) for o in ('1883', '1893', 'projeto') if origens[o])
         s['palavras'] = len(re.findall(r"[A-Za-zÀ-ÖØ-öø-ÿŒœÆæ]+", ' '.join(pars)))
         cont = Counter(r['acao'] for _, rr in regs for r in rr if r['codigo'] == cod)
         s['revisao_1883'] = OrderedDict([('estado', 'aplicada'), ('registros', [n for n, _ in regs]),

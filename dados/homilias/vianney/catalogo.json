@@ -60,6 +60,9 @@
     "mantidas_ruido_do_ocr": 2,
     "agrupadas": 3,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 3
    }
   },
   {
@@ -116,6 +119,9 @@
     "mantidas_ruido_do_ocr": 1,
     "agrupadas": 0,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1893": 1
    }
   },
   {
@@ -170,6 +176,9 @@
     "mantidas_ruido_do_ocr": 2,
     "agrupadas": 5,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1893": 1
    }
   },
   {
@@ -224,6 +233,10 @@
     "mantidas_ruido_do_ocr": 1,
     "agrupadas": 1,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 5,
+    "1893": 2
    }
   },
   {
@@ -284,6 +297,9 @@
     "mantidas_ruido_do_ocr": 5,
     "agrupadas": 6,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1893": 9
    }
   },
   {
@@ -339,6 +355,10 @@
     "mantidas_ruido_do_ocr": 0,
     "agrupadas": 0,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 3,
+    "1893": 22
    }
   },
   {
@@ -393,6 +413,10 @@
     "mantidas_ruido_do_ocr": 0,
     "agrupadas": 0,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 13
    }
   },
   {
@@ -447,6 +471,10 @@
     "mantidas_ruido_do_ocr": 2,
     "agrupadas": 5,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 3,
+    "1893": 8
    }
   },
   {
@@ -501,6 +529,10 @@
     "mantidas_ruido_do_ocr": 2,
     "agrupadas": 9,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 2,
+    "1893": 3
    }
   },
   {
@@ -555,6 +587,10 @@
     "mantidas_ruido_do_ocr": 3,
     "agrupadas": 10,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 3,
+    "1893": 15
    }
   },
   {
@@ -610,6 +646,9 @@
     "mantidas_ruido_do_ocr": 1,
     "agrupadas": 5,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1893": 5
    }
   },
   {
@@ -663,6 +702,9 @@
     "mantidas_ruido_do_ocr": 1,
     "agrupadas": 5,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1893": 14
    }
   },
   {
@@ -713,6 +755,10 @@
     "mantidas_ruido_do_ocr": 3,
     "agrupadas": 24,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 3,
+    "1893": 11
    }
   },
   {
@@ -736,7 +782,10 @@
    "notas": 29,
    "palavras": 8303,
    "arquivo": "homilias/vianney/frances/v14",
-   "ressalva": "Sermão inédito da edição de 1893 (não está na de 1883): conferido só com transcrição (decisão V1). Se aparecer uma digitalização da edição de 1893 (ou de 1901, 1908, 1925), conferir e retirar esta ressalva."
+   "ressalva": "Sermão inédito da edição de 1893 (não está na de 1883): conferido só com transcrição (decisão V1). Se aparecer uma digitalização da edição de 1893 (ou de 1901, 1908, 1925), conferir e retirar esta ressalva.",
+   "notas_por_origem": {
+    "1893": 29
+   }
   },
   {
    "codigo": "v15",
@@ -791,6 +840,10 @@
     "mantidas_ruido_do_ocr": 2,
     "agrupadas": 3,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 4,
+    "1893": 13
    }
   },
   {
@@ -846,6 +899,10 @@
     "mantidas_ruido_do_ocr": 4,
     "agrupadas": 0,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 1
    }
   },
   {
@@ -869,7 +926,10 @@
    "notas": 20,
    "palavras": 7724,
    "arquivo": "homilias/vianney/frances/v17",
-   "ressalva": "Sermão inédito da edição de 1893 (não está na de 1883): conferido só com transcrição (decisão V1). Se aparecer uma digitalização da edição de 1893 (ou de 1901, 1908, 1925), conferir e retirar esta ressalva."
+   "ressalva": "Sermão inédito da edição de 1893 (não está na de 1883): conferido só com transcrição (decisão V1). Se aparecer uma digitalização da edição de 1893 (ou de 1901, 1908, 1925), conferir e retirar esta ressalva.",
+   "notas_por_origem": {
+    "1893": 20
+   }
   },
   {
    "codigo": "v18",
@@ -924,6 +984,9 @@
     "mantidas_ruido_do_ocr": 3,
     "agrupadas": 0,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1893": 5
    }
   },
   {
@@ -977,6 +1040,9 @@
     "mantidas_ruido_do_ocr": 8,
     "agrupadas": 1,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1893": 11
    }
   },
   {
@@ -1026,6 +1092,10 @@
     "mantidas_ruido_do_ocr": 4,
     "agrupadas": 4,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 8
    }
   },
   {
@@ -1075,6 +1145,10 @@
     "mantidas_ruido_do_ocr": 0,
     "agrupadas": 7,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 3,
+    "1893": 8
    }
   },
   {
@@ -1123,6 +1197,9 @@
     "mantidas_ruido_do_ocr": 0,
     "agrupadas": 0,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1893": 1
    }
   },
   {
@@ -1176,6 +1253,10 @@
     "mantidas_ruido_do_ocr": 1,
     "agrupadas": 0,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 2
    }
   },
   {
@@ -1229,6 +1310,10 @@
     "mantidas_ruido_do_ocr": 3,
     "agrupadas": 11,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 3,
+    "1893": 9
    }
   },
   {
@@ -1336,6 +1421,10 @@
     "mantidas_ruido_do_ocr": 5,
     "agrupadas": 2,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 2,
+    "1893": 3
    }
   },
   {
@@ -1392,6 +1481,10 @@
     "mantidas_ruido_do_ocr": 1,
     "agrupadas": 1,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 5,
+    "1893": 5
    }
   },
   {
@@ -1444,6 +1537,9 @@
     "mantidas_ruido_do_ocr": 4,
     "agrupadas": 0,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 1
    }
   },
   {
@@ -1496,6 +1592,10 @@
     "mantidas_ruido_do_ocr": 2,
     "agrupadas": 0,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 23
    }
   },
   {
@@ -1550,6 +1650,10 @@
     "mantidas_ruido_do_ocr": 3,
     "agrupadas": 0,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 6,
+    "1893": 14
    }
   },
   {
@@ -1604,6 +1708,9 @@
     "mantidas_ruido_do_ocr": 4,
     "agrupadas": 2,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1893": 23
    }
   },
   {
@@ -1658,6 +1765,9 @@
     "mantidas_ruido_do_ocr": 1,
     "agrupadas": 0,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1893": 20
    }
   },
   {
@@ -1712,6 +1822,10 @@
     "mantidas_ruido_do_ocr": 6,
     "agrupadas": 1,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 12
    }
   },
   {
@@ -1764,6 +1878,10 @@
     "mantidas_ruido_do_ocr": 3,
     "agrupadas": 2,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 3,
+    "1893": 6
    }
   },
   {
@@ -1791,7 +1909,7 @@
     124
    ],
    "paragrafos": 25,
-   "notas": 15,
+   "notas": 16,
    "palavras": 7608,
    "arquivo": "homilias/vianney/frances/v35",
    "colacao_1883": {
@@ -1818,6 +1936,10 @@
     "mantidas_ruido_do_ocr": 5,
     "agrupadas": 1,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1893": 15,
+    "projeto": 1
    }
   },
   {
@@ -1872,6 +1994,10 @@
     "mantidas_ruido_do_ocr": 0,
     "agrupadas": 1,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 9
    }
   },
   {
@@ -1926,6 +2052,10 @@
     "mantidas_ruido_do_ocr": 4,
     "agrupadas": 2,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 16
    }
   },
   {
@@ -1981,6 +2111,9 @@
     "mantidas_ruido_do_ocr": 3,
     "agrupadas": 0,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1893": 20
    }
   },
   {
@@ -2034,6 +2167,10 @@
     "mantidas_ruido_do_ocr": 5,
     "agrupadas": 0,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 3,
+    "1893": 4
    }
   },
   {
@@ -2087,6 +2224,10 @@
     "mantidas_ruido_do_ocr": 2,
     "agrupadas": 0,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 10
    }
   },
   {
@@ -2140,6 +2281,10 @@
     "mantidas_ruido_do_ocr": 4,
     "agrupadas": 1,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 4,
+    "1893": 24
    }
   },
   {
@@ -2192,6 +2337,10 @@
     "mantidas_ruido_do_ocr": 7,
     "agrupadas": 0,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 16
    }
   },
   {
@@ -2244,6 +2393,10 @@
     "mantidas_ruido_do_ocr": 6,
     "agrupadas": 0,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 4,
+    "1893": 12
    }
   },
   {
@@ -2295,6 +2448,10 @@
     "mantidas_ruido_do_ocr": 8,
     "agrupadas": 0,
     "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 2
    }
   },
   {

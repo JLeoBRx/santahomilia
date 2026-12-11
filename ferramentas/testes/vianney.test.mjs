@@ -93,6 +93,46 @@ describe('Vianney, Etapa 1: catálogo e texto francês', () => {
     assert.ok(!/\u0000/.test(CAT.map((s) => texto(s.codigo)).join('')), 'caractere nulo no texto');
   });
 
+  test('decisão V10: nos tomos revistos, cada nota tem a origem (1883, 1893, projeto), conferida com as listas de notas-tomoN.json', () => {
+    const notasDe = (cod) => [...texto(cod).matchAll(/^@nota(?: (\d+)|-sem-chamada) (1883|1893|projeto)\n(.*)$/gm)].map((m) => ({ num: m[1] || 'sem chamada', origem: m[2], texto: m[3] }));
+    for (const tomo of [1, 2]) {
+      const N = ler(`revisao-1883/notas-tomo${tomo}.json`);
+      const listas = { 1883: N.notas_1883, 1893: N.notas_1893, projeto: N.notas_projeto };
+      for (const s of CAT.filter((x) => x.tomo === tomo)) {
+        const t = texto(s.codigo);
+        assert.equal((t.match(/^@nota/gm) || []).length, notasDe(s.codigo).length, `${s.codigo}: nota sem origem`);
+        const cont = { 1883: 0, 1893: 0, projeto: 0 };
+        for (const n of notasDe(s.codigo)) {
+          cont[n.origem]++;
+          const naLista = listas[n.origem].filter((x) => x.sermao === s.codigo && x.texto === n.texto && String(x.nota_no_texto) === n.num);
+          assert.equal(naLista.length, 1, `${s.codigo}, nota ${n.num}: não está (ou está repetida) na lista «${n.origem}»`);
+        }
+        for (const o of ['1883', '1893', 'projeto']) assert.equal(listas[o].filter((x) => x.sermao === s.codigo).length, cont[o], `${s.codigo}: lista «${o}»`);
+        const porOrigem = Object.fromEntries(Object.entries(cont).filter(([, v]) => v));
+        if (Object.keys(porOrigem).length) assert.deepEqual(s.notas_por_origem, porOrigem, `${s.codigo}: notas_por_origem no catálogo`);
+        if (s.inedito) assert.equal(cont['1883'], 0, `${s.codigo}: inédito com nota de 1883`);
+      }
+      for (const n of N.notas_1883) assert.ok(n.origem_1883 && n.pagina_1883_pdf, `${n.sermao}: nota de 1883 sem origem ou página`);
+    }
+    // V8: v35 conserva a lacuna de 1883, com a nota do projeto
+    const v35 = texto('v35');
+    const k = v35.match(/écoutez saint \.\.\.\.\.\[\^(\d+)\] qui nous dit/)[1];
+    assert.match(v35, new RegExp(`^@nota ${k} projeto\\nNota do projeto: .*1883.*1893 traz «saint Cyrille d’Alexandrie»`, 'm'));
+    // V10: v21 sem o comentário retirado, com o registro do trecho retirado
+    const v21 = texto('v21');
+    assert.match(v21, /^Ce célèbre prodige est connu sous le nom de Miracle des Billettes\.$/m);
+    assert.ok(!/repentances|arrogants/.test(v21), 'v21: comentário retirado continua no texto');
+    const ret = ler('revisao-1883/notas-tomo1.json').alteracoes.filter((a) => a.sermao === 'v21' && a.decisao === 'V10');
+    assert.equal(ret.length, 1);
+    assert.match(ret[0].trecho_retirado, /repentances/);
+    assert.match(ret[0].motivo, /antijudaico/);
+    // V7 e V9: variantes de 1893 registradas
+    assert.deepEqual(ler('revisao-1883/notas-tomo2.json').variantes_1893.map((v) => `${v.sermao} ${v.decisao}`).sort(), ['v24 V7', 'v30 V9', 'v35 V8', 'v41 V9']);
+    assert.match(texto('v24'), /J’en trouve trois principaux qui sont la prière/);
+    assert.match(texto('v30'), /Rodriguez, t\. III, p\. 73\. \(Note du Vénérable\.\)/);
+    assert.match(texto('v41'), /Rodriguez rapporte \(p\. 313, tom\. IV\)/);
+  });
+
   test('cada arquivo francês: cabeçalho do código, parágrafos numerados e notas com chamada', () => {
     for (const s of CAT) {
       const t = texto(s.codigo);
@@ -101,7 +141,8 @@ describe('Vianney, Etapa 1: catálogo e texto francês', () => {
       assert.deepEqual(pars, Array.from({ length: pars.length }, (_, i) => i + 1), `${s.codigo}: parágrafos fora de ordem`);
       assert.equal(pars.length, s.paragrafos, `${s.codigo}: número de parágrafos`);
       const chamadas = new Set([...t.matchAll(/\[\^(\d+)\]/g)].map((m) => m[1]));
-      const notas = new Set([...t.matchAll(/^@nota (\d+)$/gm)].map((m) => m[1]));
+      const notas = new Set([...t.matchAll(/^@nota (\d+)(?: (?:1883|1893|projeto))?$/gm)].map((m) => m[1]));
+      for (const l of t.match(/^@nota.*$/gm) || []) assert.match(l, /^@nota(?: \d+|-sem-chamada)(?: (?:1883|1893|projeto))?$/, `${s.codigo}: cabeçalho de nota «${l}»`);
       assert.deepEqual([...chamadas].sort(), [...notas].sort(), `${s.codigo}: chamadas e notas não batem`);
       assert.ok(!/@@/.test(t), `${s.codigo}: marca interna da extração no texto`);
     }
@@ -144,7 +185,9 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.equal(REG.etapas.etapa_0.estado, 'concluída');
     assert.match(REG.etapas.etapa_1.estado, /em andamento/);
     assert.match(REG.etapas.etapa_1.subetapas['1A'].estado, /aprovada/);
-    for (const id of ['V2', 'V3', 'V4', 'V5', 'V6']) assert.ok(REG.decisoes.some((d) => d.id === id), id);
+    assert.match(REG.etapas.etapa_1.subetapas['1B'].estado, /aprovada/);
+    for (const k of ['1C1', '1C2', '1C3']) assert.ok(REG.etapas.etapa_1.subetapas[k], k);
+    for (const id of ['V2', 'V3', 'V4', 'V5', 'V6', 'V7', 'V8', 'V9', 'V10']) assert.ok(REG.decisoes.some((d) => d.id === id), id);
     const indice = JSON.parse(fs.readFileSync(path.join(RAIZ, 'dados', 'homilias', 'indice.json'), 'utf8'));
     assert.ok(!indice.homilias.some((h) => /vianney/i.test(h.obra || '') || /vianney/i.test(h.id)), 'nenhum sermão de Vianney no índice do site');
   });

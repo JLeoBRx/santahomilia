@@ -122,7 +122,7 @@
   },
   "etapa_1": {
    "nome": "Texto francês dos 85 sermões e conferência com a edição de 1883",
-   "estado": "em andamento: tomos 1 (1A, aprovada) e 2 (1B, aguardando aprovação) revistos pela edição de 1883; tomos 3 e 4 pendentes (1C)",
+   "estado": "em andamento: tomos 1 (1A) e 2 (1B) revistos pela edição de 1883 e aprovados; tomo 3 (1C1), tomo 4 (1C2) e fechamento (1C3) pendentes",
    "iniciada_em": "2026-11-30",
    "autorizacao": "O responsável autorizou a Etapa 1 em 30/11/2026: montar o texto francês de referência dos 85 sermões e corrigir o sumário (de 75 para 85).",
    "feito": [
@@ -137,7 +137,7 @@
     "Na transcrição de trabalho, o 1º sermão de Natal (v05) não tem divisão em parágrafos: foi restaurada (20 de 21 parágrafos achados; ver paragrafacao-restaurada.json); o 2º (v06) emendava cabeçalho, título e epígrafe no primeiro parágrafo: separados na extração.",
     "14 sermões têm nota de rodapé sem chamada ou chamada sem nota na transcrição (lista em COLACAO.md); nada foi perdido: as notas sem chamada ficam no fim do sermão."
    ],
-   "pendente": "Aprovação da Etapa 1B; depois, tomos 3 e 4 (1C). Notas que só existem na edição de 1893 aguardam decisão. Os 8 inéditos de 1893 ficam com a ressalva V1. Publicação (main) aguarda autorização.",
+   "pendente": "Etapa 1C1 (tomo 3), depois 1C2 (tomo 4) e 1C3 (fechamento), cada uma com aprovação do responsável. Os 8 inéditos de 1893 ficam com a ressalva V1. Publicação (main) aguarda autorização; a conferência manual final do site é etapa distinta.",
    "subetapas": {
     "1A": {
      "nome": "Tomo 1: leituras de 1883 aplicadas nos 20 sermões de 1883 (v01–v22, menos os inéditos v14 e v17)",
@@ -159,24 +159,56 @@
     },
     "1B": {
      "nome": "Tomo 2: leituras de 1883 aplicadas nos 22 sermões (v23–v44), com as decisões V2–V6",
-     "estado": "concluída em 2026-12-07, aguardando aprovação do responsável",
+     "estado": "aprovada pelo responsável em 2026-12-11; decisões V7–V10 aplicadas",
      "feito": [
       "561 diferenças conferidas uma a uma na imagem da página de 1883 (quatro verificações); 458 trocadas pela leitura de 1883, 77 mantidas (erro do OCR ou erro evidente de 1883), 26 resolvidas junto com outra, nenhuma em dúvida.",
       "Diferenças reais com 1883 (medida automática): 582 antes, 79 depois, todas explicadas.",
       "Estrutura: continuação de nota de 1883 posta no corpo de v30 devolvida à nota; parágrafos partidos pela extração reunidos (v36 e, no tomo 1, v01, v08, v13).",
       "38 notas de 1883 com o texto de 1883 (V3), duas acrescentadas (v33, v30); cabeçalhos de 1883 (V4).",
-      "Relatório em revisao-1883/RELATORIO-TOMO2.md."
+      "Relatório em revisao-1883/RELATORIO-TOMO2.md.",
+      "Depois da aprovação: decisões V7–V10 aplicadas nos tomos 1 e 2 (origem de cada nota marcada; nota do projeto em v35; comentário antijudaico retirado da nota de v21); quatro notas de 1883 que estavam fora das listas conferidas na imagem (v06, v13 ×2, v36)."
      ],
-     "para_decidir": [
-      "v24: plano com três meios e corpo com cinco (1883) × «cinq principaux» (1893).",
-      "v35: «saint .....» (1883) × «saint Cyrille d’Alexandrie» (1893).",
-      "Referências de rodapé diferentes (v30, v41).",
-      "Notas que só existem em 1893 (pendente desde o tomo 1)."
+     "decidido": {
+      "v24": "V7",
+      "v35": "V8",
+      "v30 e v41": "V9",
+      "notas só de 1893": "V10"
+     },
+     "decisoes": [
+      "V7",
+      "V8",
+      "V9",
+      "V10"
      ]
     },
-    "1C": {
-     "nome": "Tomos 3 e 4 e fechamento (problemas de notas, paragrafação de v05, relatório final, registro e testes)",
-     "estado": "pendente"
+    "1C1": {
+     "nome": "Tomo 3: leituras de 1883 nos 19 sermões (v45–v63, todos da edição de 1883), com as decisões V2–V10",
+     "estado": "em andamento desde 2026-12-11",
+     "plano": [
+      "Mesmo método dos tomos 1 e 2: passadas a e b, cada diferença conferida na imagem; números de seção e estrutura; revisão dos registros à procura de leituras do OCR aplicadas por engano.",
+      "Notas de 1883 (rodapés e «Notes» do fim do volume) com o texto de 1883 (V3); cabeçalhos de 1883 (V4); origem de cada nota marcada (V10).",
+      "Defeito de estrutura já conhecido: v51 §17.",
+      "Relatório RELATORIO-TOMO3.md; parar para aprovação."
+     ]
+    },
+    "1C2": {
+     "nome": "Tomo 4: leituras de 1883 nos 16 sermões de 1883 (v64–v79) e marcação das notas dos 6 inéditos (v80–v85, ressalva V1)",
+     "estado": "pendente",
+     "plano": [
+      "Mesmo método do tomo 3.",
+      "Já conhecidos: epígrafes de v68 («!6») e v76 («!2»); estrutura de v64 §16 e v74 §9/§10.",
+      "Relatório RELATORIO-TOMO4.md; parar para aprovação."
+     ]
+    },
+    "1C3": {
+     "nome": "Fechamento da Etapa 1",
+     "estado": "pendente",
+     "plano": [
+      "Revisão das notas só de 1893 de todos os tomos (procurar comentários que não pareçam da edição de 1893, como o de v21).",
+      "Notas sem chamada e chamadas sem nota (14 sermões, COLACAO.md).",
+      "Paragrafação: v05 e a divisão de parágrafos em geral comparada com 1883 (recuo das linhas na imagem).",
+      "Relatório final da Etapa 1, com a retirada do comentário de v21 (V10); registro e testes."
+     ]
     }
    }
   }
@@ -223,6 +255,12 @@
    "origem": "Etapa 1B: tomo 2 pela edição de 1883",
    "decisao": "O responsável aprovou a Etapa 1A e autorizou a 1B.",
    "alteracoes": "frances/v23–v44 revistos por 1883 com notas e cabeçalhos de 1883; v01, v08 e v13 com parágrafos reunidos; registros em revisao-1883/. Nada publicado."
+  },
+  {
+   "data": "2026-12-11",
+   "origem": "Aprovação da Etapa 1B",
+   "decisao": "O responsável aprovou a Etapa 1B, decidiu V7–V10, dividiu a Etapa 1C em 1C1 (tomo 3), 1C2 (tomo 4) e 1C3 (fechamento) e autorizou a 1C com as mesmas diretrizes; a publicação aguarda.",
+   "alteracoes": "Tomos 1 e 2: origem de cada nota no cabeçalho (1883, 1893, projeto), listas em revisao-1883/notas-tomoN.json; v35 com nota do projeto; v21 sem o comentário antijudaico da nota de 1893; notas de 1883 de v06, v13 e v36 conferidas e listadas (v13 nota M nº 2 e v36 com o texto de 1883); catalogo.json com notas_por_origem; ferramenta notas_origem.py. Nada publicado."
   }
  ],
  "decisoes": [
@@ -245,7 +283,7 @@
    "data": "2026-12-07",
    "questao": "Notas editoriais: 1883 diz «le Vénérable» e «Note du Vén.»; o texto de trabalho (1893) diz «le Saint» e «Note du Saint».",
    "decisao": "Restaurar a forma de 1883 nas notas que vêm da edição de 1883 (voz dos editores de 1883); a forma de 1893 fica registrada como variante.",
-   "aplicacao": "Tomo 1: as 29 notas que vêm de 1883 (rodapés e «Notes» do fim do volume) com o texto de 1883; ver revisao-1883/notas-tomo1.json. Tomos 2 a 4: nas Etapas 1B e 1C."
+   "aplicacao": "Tomo 1: as 29 notas que vêm de 1883 (rodapés e «Notes» do fim do volume) com o texto de 1883; ver revisao-1883/notas-tomo1.json. Tomos 2 a 4: nas Etapas 1B e 1C. Em 11/12/2026, a conferência página por página dos rodapés de 1883 achou mais quatro notas de 1883 fora das listas (tomo 1: v06 p. 127, v13 p. 275 e a nota M nº 2, que ficou com o texto de 1883; tomo 2: v36 p. 283, «Tiré des Pères du désert.», que substituiu a redação de 1893): 32 notas de 1883 no tomo 1 e 39 no tomo 2, com o texto em notas-tomoN.json («notas_1883»)."
   },
   {
    "id": "V4",
@@ -267,6 +305,34 @@
    "questao": "PDFs da transcrição em Word no repositório público.",
    "decisao": "Retirar do repositório; são arquivos de trabalho.",
    "aplicacao": "Retirados no ramo de trabalho; chegam ao main quando o responsável autorizar a publicação. Permanecem no histórico do git."
+  },
+  {
+   "id": "V7",
+   "data": "2026-12-11",
+   "questao": "v24: em 1883 o plano anuncia três meios de perseverar («J’en trouve trois principaux…»), mas o corpo desenvolve cinco; 1893 harmonizou («cinq principaux»).",
+   "decisao": "Manter o texto de 1883; a leitura de 1893 fica registrada só como variante.",
+   "aplicacao": "v24 sem mudança (já com 1883 desde a Etapa 1B); variante em revisao-1883/registro-tomo2.json e notas-tomo2.json («variantes_1893»)."
+  },
+  {
+   "id": "V8",
+   "data": "2026-12-11",
+   "questao": "v35: 1883 imprime «écoutez saint ..... qui nous dit», com o nome em branco; 1893 traz «saint Cyrille d’Alexandrie».",
+   "decisao": "Conservar «saint .....» no texto e acrescentar uma nota editorial do projeto informando que a edição de 1893 nomeia «Cyrille d’Alexandrie», claramente atribuída a 1893.",
+   "aplicacao": "v35: nota do projeto (@nota N projeto) depois de «saint .....»; registrada em notas-tomo2.json («notas_projeto», «variantes_1893», «alteracoes»). A leitura de 1893 vem da transcrição de trabalho dessa edição."
+  },
+  {
+   "id": "V9",
+   "data": "2026-12-11",
+   "questao": "Referências de rodapé diferentes: v30 «Rodriguez, t. III, p. 73» (1893: p. 573); v41 «p. 313, tom. IV» (1893: p. 213, tome III).",
+   "decisao": "Manter as referências de 1883 e registrar as divergências de 1893 sem decidir qual está correta.",
+   "aplicacao": "v30 e v41 sem mudança; divergências em notas-tomo2.json («variantes_1893»). Limitação: a obra de Rodriguez, na edição citada, não foi consultada; por isso não se diz qual referência é a correta."
+  },
+  {
+   "id": "V10",
+   "data": "2026-12-11",
+   "questao": "Notas que só existem na edição de 1893 (comentários dos editores de 1893 e referências, sobretudo bíblicas).",
+   "decisao": "Manter todas como notas de rodapé, marcadas como da edição de 1893 (também nos arquivos de revisão), sem fundi-las ao texto de 1883. Exceção: retirar o comentário polêmico da nota de v21 sobre o «Miracle des Billettes», documentando a retirada no arquivo de revisão e no relatório final.",
+   "aplicacao": "Cada nota leva a origem no cabeçalho: @nota N 1883, @nota N 1893 ou @nota N projeto (ferramentas/homilias/vianney/notas_origem.py); listas com o texto em revisao-1883/notas-tomoN.json («notas_1883», «notas_1893», «notas_projeto»). Tomos 1 e 2 marcados; tomos 3 e 4 nas Etapas 1C1 e 1C2. v21: ficou «Ce célèbre prodige est connu sous le nom de Miracle des Billettes.»; o comentário antijudaico retirado e o motivo estão em notas-tomo1.json («alteracoes»). O texto das notas de 1893 vem da transcrição de trabalho e não foi conferido com a impressão de 1893 (mesma limitação de V1)."
   }
  ]
 }

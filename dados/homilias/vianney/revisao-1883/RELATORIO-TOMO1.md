@@ -60,7 +60,7 @@ Por sermão:
 
 ## Notas de 1883
 
-As notas editoriais do fim do tomo 1 de 1883 («Notes», notas A, D, G, H, I, M, N, O e R) foram conferidas uma a uma (`notas-tomo1.json`). Todas já estavam no texto de trabalho como notas de rodapé, na redação de 1893, exceto a **nota M nº 2** (v13: «Ces paroles, que le Vénérable attribue à saint Thomas, sont de saint Paul…»), que foi acrescentada e marcada «Note de l’édition de 1883».
+As notas editoriais do fim do tomo 1 de 1883 («Notes», notas A, D, G, H, I, M, N, O e R) e os rodapés de 1883 foram conferidos um a um (`notas-tomo1.json`, «notas_1883», com o texto de cada uma). Todas já estavam no texto de trabalho como notas de rodapé, na redação de 1893, exceto a **nota M nº 2** (v13), que foi acrescentada na Etapa 1A. Depois da aprovação do tomo 2 (11/12/2026), uma nova conferência página por página dos rodapés de 1883 achou três notas de 1883 que não estavam na lista da Etapa 1A: o rodapé de v06 «Ce sermon est, sur plusieurs points, semblable au précédent.» (p. 127 do PDF) e o de v13 «En marge : La destruction de Jérusalem.» (p. 275), ambos já com o texto de 1883, e a própria nota M nº 2, que tinha entrado com a marca «(Note de l’édition de 1883.)» e sem a citação do sermão que a abre; ficou com o texto de 1883 (p. 431). São 32 notas de 1883 no tomo 1.
 
 ## Decisões do responsável (07/12/2026)
 
@@ -70,9 +70,11 @@ As notas editoriais do fim do tomo 1 de 1883 («Notes», notas A, D, G, H, I, M,
 4. **V5 — Erros evidentes de 1883**: corrigidos e registrados (ação M), critério que vale para todo o projeto.
 5. **V6 — PDFs da transcrição em Word**: retirados do repositório no ramo de trabalho; chegam ao main quando a publicação for autorizada. Continuam no histórico do git.
 
-## Ainda para decidir
+## Decisões do responsável (11/12/2026), na aprovação do tomo 2
 
-**Notas que só existem na edição de 1893.** Das 183 notas do texto de trabalho no tomo 1, 150 não estão em 1883: 136 são referências curtas (sobretudo bíblicas) e 14 são comentários dos editores de 1893. Uma delas, em v21 (Miracle des Billettes), termina com um comentário polêmico que não tem cara de nota de 1893 («Il est bon de le rappeler à notre époque où les repentances pour des crimes imaginaires sont de mode…»): recomenda-se retirá-lo. Para as outras, a recomendação é mantê-las, marcando que são da edição de 1893.
+**V10 — Notas que só existem na edição de 1893.** Ficam todas, como notas de rodapé, com a origem no cabeçalho de cada nota (`@nota N 1893`; as de 1883, `@nota N 1883`; ver `notas_origem.py`), para serem mostradas com a indicação «Edição de 1893». A lista com o texto de cada uma está em `notas-tomo1.json` («notas_1893»). No tomo 1: nos 20 sermões de 1883, 183 notas, 32 de 1883 e 151 só de 1893 (a maior parte, referências curtas, sobretudo bíblicas); nos inéditos v14 e v17, 49 notas, todas de 1893. O texto dessas notas vem da transcrição de trabalho da edição de 1893 e não foi conferido com a impressão de 1893 (mesma limitação da decisão V1).
+
+**Exceção: v21, nota sobre o «Miracle des Billettes».** Comentário antijudaico retirado do texto de 1893. A nota (só de 1893) era: «Ce célèbre prodige est connu sous le nom de Miracle des Billettes. Il est bon de le rappeler à notre époque où les repentances pour des crimes imaginaires sont de mode, et où d’autres arrogants demandent que l’on n’oublie pas des faits exagérés ou inventés.» Ficou só a primeira frase, que identifica o milagre; o trecho retirado e o motivo (afirmação polêmica, sem fundamento e ofensiva) estão em `notas-tomo1.json` («alteracoes»). Observação: a redação do trecho retirado parece aludir a debates recentes e não à época da edição de 1893; como o projeto só tem a transcrição de trabalho dessa edição, não foi possível conferir se ele está na impressão de 1893.
 
 ## Como refazer
 

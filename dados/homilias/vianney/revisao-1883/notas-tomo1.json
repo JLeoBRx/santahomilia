@@ -1,130 +1,1237 @@
 {
  "_leia": [
   "Notas da edição de 1883 no tomo 1 e cabeçalhos dos sermões.",
-  "notas: as notas editoriais do fim do volume de 1883 («Notes», p. 409–414 impressas; p. 427–432 do PDF). Todas estavam no texto de trabalho como notas de rodapé, na redação de 1893, exceto a nota M nº 2 (v13), acrescentada.",
-  "alteracoes: decisões V3 e V4 (07/12/2026). As 29 notas que vêm de 1883 (rodapés «Note du Vén.» e as «Notes» do fim do volume) passaram a ter o texto de 1883; «antes» guarda a redação de 1893 (variante). Os cabeçalhos seguem 1883; o de 1893 fica no catálogo (cabecalho_1893).",
-  "Os acréscimos de 1893 dentro dessas notas (ex.: «Ce Saint est saint Pierre d’Alcantara», «Ces paroles sont tirées de la parabole des deux amis») ficam só em «antes». Em 1883 há ainda uma chamada «Voir note O» depois de «cabossés» (v16, p. 308 impressa) que parece deslocada e não foi reproduzida.",
-  "As demais notas do texto de trabalho no tomo 1 não existem em 1883 (referências bíblicas e comentários da edição de 1893): aguardam decisão do responsável."
+  "Origem das notas (decisão V10, 11/12/2026): cada nota de frances/ tem a origem no cabeçalho — «@nota N 1883» (nota da edição de 1883, com o texto de 1883, decisão V3), «@nota N 1893» (só existe na edição de 1893; texto da transcrição de trabalho, não conferido com a impressão de 1893), «@nota N projeto» (nota do projeto). As marcas são postas por ferramentas/homilias/vianney/notas_origem.py a partir das listas abaixo.",
+  "notas_1883: todas as notas de 1883 do tomo (rodapés e «Notes» do fim do volume), com o texto exato, a página do PDF de 1883 e o número atual da nota no sermão. notas_projeto: notas do projeto. notas_1893: as demais, com o texto (lista gerada). alteracoes: cada mudança feita nas notas e cabeçalhos, com o texto anterior («antes»).",
+  "Decisão V10, exceção: na nota de 1893 de v21 sobre o «Miracle des Billettes» foi retirado o comentário antijudaico (ver «alteracoes», com o trecho retirado e o motivo)."
  ],
- "notas": [
+ "notas_1883": [
   {
-   "nota_1883": "A nº 1",
-   "pagina_impressa_1883": 7,
    "sermao": "v01",
-   "nota_no_texto": 1,
-   "estado": "com o texto de 1883 (decisão V3)"
+   "nota_no_texto": "1",
+   "origem_1883": "Notes, note A nº 1",
+   "pagina_1883_pdf": 427,
+   "texto": "“ Chaos de la mer, ” expression biblique. – “ Abyssus vallavit me ; l’abîme de la mer m’a englouti. ” Jonas, c. II, v. 6."
   },
   {
-   "nota_1883": "A nº 2",
-   "pagina_impressa_1883": 13,
    "sermao": "v01",
-   "nota_no_texto": 2,
-   "estado": "com o texto de 1883 (decisão V3)"
+   "nota_no_texto": "2",
+   "origem_1883": "Notes, note A nº 2",
+   "pagina_1883_pdf": 427,
+   "texto": "“ Les péchés de tes enfants sont les tiens. ” Les péchés des enfants deviennent ceux des parents, quand les parents “ vivent tranquilles, ” c’est-à-dire s’endorment sur ces péchés, qu’ils sont tenus de prévenir. Les paroles qui suivent, expliquent ce que la pensée du Vénérable paraît avoir de sévère : “ Où sont les vertus que tu leur as fait pratiquer ? Où sont les bons exemples que tu leur as donnés, ou les bonnes œuvres que tu leur as fait faire ? Hélas ! que vont devenir ces parents qui voient que leurs enfants, les uns s’en vont danser, les autres dans les jeux et les cabarets, et qui vivent tranquilles. ”"
   },
   {
-   "nota_1883": "A nº 3",
-   "pagina_impressa_1883": 22,
    "sermao": "v01",
-   "nota_no_texto": 3,
-   "estado": "com o texto de 1883 (decisão V3)"
+   "nota_no_texto": "3",
+   "origem_1883": "Notes, note A nº 3",
+   "pagina_1883_pdf": 427,
+   "texto": "Chacun est “ responsable des péchés qu’il n’a pas commis lui-même, ” mais que par sa faute, il a fait ou laissé commettre aux autres. Il y a encore, outre les péchés de commission, les péchés d’omission, beaucoup plus nombreux, dit saint Thomas (sur Job) : Homo quotidie plus peccat omittendo opera bona quæ facere obligatur aut posset, quam mala committendo."
   },
   {
-   "nota_1883": "D nº 1",
-   "pagina_impressa_1883": 68,
    "sermao": "v04",
-   "nota_no_texto": 1,
-   "estado": "com o texto de 1883 (decisão V3)"
+   "nota_no_texto": "1",
+   "origem_1883": "Notes, note D nº 1",
+   "pagina_1883_pdf": 428,
+   "texto": "“ Toute personne qui, dans son examen, ne demande pas les lumières du Saint-Esprit, ne peut faire qu’une confession sacrilège. ” Il est plus exact de dire qu’une personne qui ne demande pas les lumières du Saint-Esprit, s’expose à faire une confession sacrilège, à cause de la faiblesse de sa mémoire, des ruses du démon, de l’illusion des passions, surtout du respect humain, de la vanité et de la routine."
   },
   {
-   "nota_1883": "D nº 2",
-   "pagina_impressa_1883": 68,
    "sermao": "v04",
-   "nota_no_texto": 2,
-   "estado": "com o texto de 1883 (decisão V3)"
+   "nota_no_texto": "2",
+   "origem_1883": "Notes, note D nº 2",
+   "pagina_1883_pdf": 428,
+   "texto": "“ Cette accusation ne sera faite comme il faut, qu’autant que vous en aurez demandé la force au bon Dieu ; sans cela, il vous est impossible de les déclarer comme vous le devez, pour en recevoir le pardon. ” Le Vénérable entend le mot impossible, dans le sens de difficile. Il n’est pas absolument impossible de déclarer ses péchés sans une prière préalable, mais cette accusation est souvent très difficile sans une grâce particulière de sincérité, qui ne s’obtient que par la prière ; et en tout cas, une bonne confession est une œuvre surnaturelle, qui ne peut pas se faire sans la grâce ; or, le moyen ordinaire d’obtenir la grâce est la prière."
   },
   {
-   "nota_1883": "D nº 3",
-   "pagina_impressa_1883": 79,
    "sermao": "v04",
-   "nota_no_texto": 3,
-   "estado": "com o texto de 1883 (decisão V3)"
+   "nota_no_texto": "3",
+   "origem_1883": "Notes, note D nº 3",
+   "pagina_1883_pdf": 428,
+   "texto": "“ L’on comprend sous le nom de jeûne. ” Le Vénérable prend ce mot de jeûne, non dans le sens rigoureux et strict, mais dans le sens large et étendu. Dans le sens rigoureux et strict, le jeûne consiste à ne prendre qu’un seul repas, auquel on peut joindre une légère collation, suivant la tolérance de l’Église. Dans le sens large et étendu, le jeûne “ comprend, comme dit le Vénérable, tout ce qui peut mortifier le corps et l’esprit. ”"
   },
   {
-   "nota_1883": "D nº 4",
-   "pagina_impressa_1883": 84,
    "sermao": "v04",
-   "nota_no_texto": 6,
-   "estado": "com o texto de 1883 (decisão V3)"
+   "nota_no_texto": "6",
+   "origem_1883": "Notes, note D nº 4",
+   "pagina_1883_pdf": 429,
+   "texto": "Litanies du saint Nom de Jésus. Pie IX accorda, en 1862, sur la requête d’un grand nombre d’évêques et pour leurs diocésains, une indulgence de 300 jours, à la récitation des litanies du saint Nom de Jésus. Décret de la S. Cong. des Rites, du 21 août 1862."
   },
   {
-   "nota_1883": "D nº 4 (litanies de la sainte Vierge)",
-   "pagina_impressa_1883": 84,
    "sermao": "v04",
-   "nota_no_texto": 7,
-   "estado": "com o texto de 1883 (decisão V3)"
+   "nota_no_texto": "7",
+   "origem_1883": "Notes, note D nº 4",
+   "pagina_1883_pdf": 429,
+   "texto": "Litanies de la sainte Vierge. Les litanies de la sainte Vierge, appelées “ litanies de Lorette ” en plusieurs Constitutions des Papes, sont approuvées et enrichies de 300 jours d’indulgence, chaque fois qu’on les récite, et d’une indulgence plénière aux cinq fêtes de précepte du Calendrier romain, savoir : l’Immaculée Conception, la Nativité, l’Annonciation, la Purification et l’Assomption, pour tous les fidèles qui les disent chaque jour, pourvu qu’ils s’approchent ces jours-là des Sacrements, qu’ils visitent une église publique, et y prient à l’intention du Pontife Romain. Pie VII, décret du 30 septembre 1817."
   },
   {
-   "nota_1883": "G",
-   "pagina_impressa_1883": 137,
+   "sermao": "v06",
+   "nota_no_texto": "1",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 127,
+   "texto": "Ce sermon est, sur plusieurs points, semblable au précédent."
+  },
+  {
+   "sermao": "v06",
+   "nota_no_texto": "7",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 134,
+   "texto": "Flagellation de Jésus-Christ, exemple du libertin dans le tombeau. Père le Jeune, t. XII, p. 210. (Note du Vén.)"
+  },
+  {
+   "sermao": "v06",
+   "nota_no_texto": "25",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 144,
+   "texto": "Sainte Rose de Lima. Pasteur apostolique, t. II, p. 38. (Note du Vén.)"
+  },
+  {
    "sermao": "v07",
-   "nota_no_texto": 4,
-   "estado": "com o texto de 1883 (decisão V3)"
+   "nota_no_texto": "4",
+   "origem_1883": "Notes, note G",
+   "pagina_1883_pdf": 429,
+   "texto": "Les veilles, les veillées dans les Dombes et dans d’autres campagnes, sont des réunions organisées pendant les soirées d’hiver, pour faire en commun et plus gaîment quelques travaux faciles. Mais, comme dit le Vénérable, “ ces assemblées nocturnes sont ordinairement l’école où les jeunes gens perdent toutes les vertus de leur âge, et apprennent toutes sortes de vices. ”"
   },
   {
-   "nota_1883": "H",
-   "pagina_impressa_1883": 161,
    "sermao": "v08",
-   "nota_no_texto": 7,
-   "estado": "com o texto de 1883 (decisão V3)"
+   "nota_no_texto": "2",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 173,
+   "texto": "Les quatre fins dernières, la mort, le jugement, l’enfer et le paradis. (Note du Vénérable.)"
   },
   {
-   "nota_1883": "I",
-   "pagina_impressa_1883": 189,
+   "sermao": "v08",
+   "nota_no_texto": "11",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 186,
+   "texto": "Citer les saints Innocents. (Note du Vén. J.-B. Vianney.)"
+  },
+  {
+   "sermao": "v08",
+   "nota_no_texto": "7",
+   "origem_1883": "Notes, note H",
+   "pagina_1883_pdf": 429,
+   "texto": "Le P. Giry, dans sa Vie des Saints, cite le fait de la sépulture commune des Rois Mages, d’après le Calendrier de Cologne, mais il ajoute : “ Ces choses sont peu sûres, car il n’y a point d’auteur ancien qui en fasse mention. ” P. Giry, tom. I, p. 372, édit. Palmé."
+  },
+  {
    "sermao": "v09",
-   "nota_no_texto": 5,
-   "estado": "com o texto de 1883 (decisão V3)"
+   "nota_no_texto": "3",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 196,
+   "texto": "Exemple de sainte Monique, et tant d’autres, etc... (Note du Vénérable J.-B. V.)"
   },
   {
-   "nota_1883": "M nº 1",
-   "pagina_impressa_1883": 275,
+   "sermao": "v09",
+   "nota_no_texto": "5",
+   "origem_1883": "rodapé e Notes, note I",
+   "pagina_1883_pdf": 207,
+   "texto": "Une dispense obtenue sans des raisons légitimes rend le mariage nul. (Instruction du père Jean Gibert sur le mariage, page 335.) (Note du Vénérable.) Le Vénérable cite en note ce passage de Jean Gibert, docteur de Sorbonne : “ Une dispense obtenue sans des raisons légitimes, rend le mariage nul. ” Une dispense sans raisons légitimes, est une dispense qui a été obtenue en ne déclarant pas ce que l’on devrait découvrir, ou en alléguant faussement des raisons demandées par le droit, la coutume ou le style de la Chancellerie romaine."
+  },
+  {
+   "sermao": "v10",
+   "nota_no_texto": "13",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 214,
+   "texto": "Cessez de m’importuner. “ Mon ami, donne-moi du pain, un de mes amis vient de venir, je n’ai rien pour le recevoir. ” (Note du Vén.)"
+  },
+  {
+   "sermao": "v10",
+   "nota_no_texto": "15",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 217,
+   "texto": "Il y a cette différence que dans un bal on voudrait ne pas en sortir et que, dans une église, on n’y est pas encore qu’on voudrait être dehors. (Note du Vén.)"
+  },
+  {
+   "sermao": "v10",
+   "nota_no_texto": "16",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 218,
+   "texto": "Un saint qui n’avait pas regardé le toit de sa cellule pendant quatre ans. (Note du Vén.)"
+  },
+  {
    "sermao": "v13",
-   "nota_no_texto": 1,
-   "estado": "com o texto de 1883 (decisão V3)"
+   "nota_no_texto": "5",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 275,
+   "texto": "En marge : La destruction de Jérusalem."
   },
   {
-   "nota_1883": "M nº 2",
-   "pagina_impressa_1883": 273,
    "sermao": "v13",
-   "nota_no_texto": 11,
-   "estado": "faltava no texto de trabalho; acrescentada com o texto de 1883"
+   "nota_no_texto": "1",
+   "origem_1883": "Notes, note M nº 1",
+   "pagina_1883_pdf": 430,
+   "texto": "“ Cela vous étonne, que Jésus-Christ nous dise, que celui qui écoute la parole de Dieu avec un vrai désir d’en profiter, est plus agréable à Dieu que celui qui le reçoit dans la communion. ” 1° Jésus-Christ, dans le texte indiqué de saint Luc, a désigné la sainte Vierge, et non pas l’âme communiante ; mais le Vénérable passe naturellement de la sainte Vierge portant Jésus-Christ dans son sein, au chrétien qui le reçoit dans la communion. 2° Il est peut-être hasardé de dire : “ Que celui qui écoute la parole de Dieu est plus agréable à Dieu que celui qui le reçoit dans la sainte communion (p. 254). ” Mais il est vrai de dire que celui qui écoute la parole de Dieu, la garde et la met en pratique, est plus agréable à Dieu qu’un grand nombre de personnes qui communient (p. 275). 3° “ La parole sainte est préférable à la sainte communion, ” c’est-à-dire, qu’elle est plus nécessaire que l’Eucharistie, comme l’explique le Vénérable un peu plus loin : “ Combien de personnes sont allées au ciel, sans avoir reçu le sacrement du Corps adorable et du Sang précieux de Jésus-Christ... Mais pour l’instruction qui est la parole de Dieu, dès que nous avons l’âge capable de nous faire instruire, il nous est aussi difficile d’y aller sans être instruits que sans être baptisés. ” 4° Bossuet, dans son Sermon du 2e Dimanche de Carême, établit sur l’autorité de saint Césaire, de Tertullien, d’Origène et de saint Jean Chrysostome, le rapport étroit de similitude qui existe entre la parole de Dieu et l’Eucharistie, rapport qui exige les mêmes dispositions pour écouter l’une et recevoir l’autre."
   },
   {
-   "nota_1883": "N nº 1",
-   "pagina_impressa_1883": 280,
+   "sermao": "v13",
+   "nota_no_texto": "11",
+   "origem_1883": "Notes, note M nº 2",
+   "pagina_1883_pdf": 431,
+   "texto": "“ Je vous avertis, de la part de Jésus-Christ même, que les hommes subiront un jugement. ” Ces paroles, que le Vénérable attribue à saint Thomas, sont de saint Paul, en plusieurs endroits de ses épîtres."
+  },
+  {
    "sermao": "v15",
-   "nota_no_texto": 6,
-   "estado": "com o texto de 1883 (decisão V3)"
+   "nota_no_texto": "12",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 310,
+   "texto": "I. Petr., v, 8."
   },
   {
-   "nota_1883": "N nº 2",
-   "pagina_impressa_1883": 280,
    "sermao": "v15",
-   "nota_no_texto": 7,
-   "estado": "com o texto de 1883 (decisão V3)"
+   "nota_no_texto": "13",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 310,
+   "texto": "Matth., xxvi, 41."
   },
   {
-   "nota_1883": "O",
-   "pagina_impressa_1883": 310,
+   "sermao": "v15",
+   "nota_no_texto": "6",
+   "origem_1883": "Notes, note N nº 1",
+   "pagina_1883_pdf": 431,
+   "texto": "“ Le bon Dieu veut que vous passiez saintement le saint jour de Dimanche à prier, c’est-à-dire, à assister à tous les offices. ” A tous les offices, c’est-à-dire à la messe, comme étant de précepte, et aux autres offices, comme les vêpres, la prière du soir, comme étant de conseil et bien utiles."
+  },
+  {
+   "sermao": "v15",
+   "nota_no_texto": "7",
+   "origem_1883": "Notes, note N nº 2",
+   "pagina_1883_pdf": 431,
+   "texto": "“ Le bon Dieu veut que vous aimiez tout le monde, que vous fassiez du bien à tout le monde, sans aucune préférence, même à vos ennemis. ” Il ne faudrait point prendre cette proposition dans toute sa rigueur. Pourvu que nous ne fassions pas d’exclusion pour nos ennemis dans notre charité, Jésus-Christ ne nous défend pas d’avoir certaines préférences justifiées par la parenté, l’amitié. Le Sauveur lui-même n’a-t-il point manifesté de préférences d’affection vis-à-vis de saint Pierre, de saint Jacques et de saint Jean ?"
+  },
+  {
    "sermao": "v16",
-   "nota_no_texto": 2,
-   "estado": "com o texto de 1883 (decisão V3)"
+   "nota_no_texto": "2",
+   "origem_1883": "Notes, note O",
+   "pagina_1883_pdf": 432,
+   "texto": "“ Si nous ne sommes pas en état de grâce, nous ne pouvons pas gagner les indulgences pour nous ; mais, quoique nous soyons dans le péché, nous pouvons les gagner pour les âmes du purgatoire. ” C’est une question controversée entre les théologiens, si l’état de grâce est nécessaire pour gagner les indulgences en faveur des âmes du purgatoire. Néanmoins, il semble plus probable que l’état de grâce est nécessaire, c’est le sentiment de saint Liguori. Gury recommande également cette opinion. Gury, tom. II, p. 511, 512."
   },
   {
-   "nota_1883": "R",
-   "pagina_impressa_1883": 357,
    "sermao": "v20",
-   "nota_no_texto": 4,
-   "estado": "com o texto de 1883 (decisão V3)"
+   "nota_no_texto": "4",
+   "origem_1883": "Notes, note R",
+   "pagina_1883_pdf": 432,
+   "texto": "“ Mais pour celui qui n’a le repentir de ses péchés qu’à cause des châtiments que ses péchés lui attirent, il n’a qu’une contrition imparfaite qui ne le justifie point, mais elle le dispose seulement à recevoir sa justification dans le sacrement de Pénitence. ” Cette contrition qui naît de la pensée des châtiments mérités par le péché, pourvu qu’elle soit surnaturelle, dispose le pécheur à recevoir sa justification par l’absolution, dans le sacrement de Pénitence ; mais elle ne le justifie pas toute seule. Concile de Trente, Ses. XIV, c. IV."
+  },
+  {
+   "sermao": "v21",
+   "nota_no_texto": "3",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 396,
+   "texto": "Pour nous montrer deux choses : la pureté et l’humilité. (Note du Vénérable.)"
+  },
+  {
+   "sermao": "v21",
+   "nota_no_texto": "5",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 399,
+   "texto": "Hélas ! combien qui n’ont pas la foi des démons qui tremblent en sa présence. Hélas ! nous n’avons qu’une foi languissante et presque morte. (Note du Vénérable.)"
+  },
+  {
+   "sermao": "v21",
+   "nota_no_texto": "10",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 410,
+   "texto": "Voyez le prophète dans le désert, Zachée, la B. M. de Saint-Pierre, Magdeleine, la femme malade d’une perte de sang, Lazare ressuscité. (Note du Vénérable.)"
+  }
+ ],
+ "notas_projeto": [],
+ "notas_1893": [
+  {
+   "sermao": "v02",
+   "nota_no_texto": "1",
+   "texto": "L’Échelle sainte, cinquième degré."
+  },
+  {
+   "sermao": "v03",
+   "nota_no_texto": "1",
+   "texto": "Conf. lib. II, c. II, 7."
+  },
+  {
+   "sermao": "v04",
+   "nota_no_texto": "4",
+   "texto": "Dan. IV, 24."
+  },
+  {
+   "sermao": "v04",
+   "nota_no_texto": "5",
+   "texto": "Luc. VII, 47."
+  },
+  {
+   "sermao": "v05",
+   "nota_no_texto": "1",
+   "texto": "Nazareth est à 35 lieues de Bethléem, d’après MM. Bacuez et Vigouroux, Manuel biblique, t. III, p. 127."
+  },
+  {
+   "sermao": "v05",
+   "nota_no_texto": "2",
+   "texto": "Matth., XI, 29."
+  },
+  {
+   "sermao": "v05",
+   "nota_no_texto": "3",
+   "texto": "In Nativ. Domini, Sermo V, I."
+  },
+  {
+   "sermao": "v05",
+   "nota_no_texto": "4",
+   "texto": "Luc., VI, 25."
+  },
+  {
+   "sermao": "v05",
+   "nota_no_texto": "5",
+   "texto": "MATTH., XI,12."
+  },
+  {
+   "sermao": "v05",
+   "nota_no_texto": "6",
+   "texto": "MATTH., V, 5."
+  },
+  {
+   "sermao": "v05",
+   "nota_no_texto": "7",
+   "texto": "JOAN., XX, 17 ; XIII, 33."
+  },
+  {
+   "sermao": "v05",
+   "nota_no_texto": "8",
+   "texto": "I COR., II, 8."
+  },
+  {
+   "sermao": "v05",
+   "nota_no_texto": "9",
+   "texto": "MATTH., X, 15. –"
+  },
+  {
+   "sermao": "v06",
+   "nota_no_texto": "2",
+   "texto": "Voir la note de la page 89."
+  },
+  {
+   "sermao": "v06",
+   "nota_no_texto": "3",
+   "texto": "MATTH., XXI, 9."
+  },
+  {
+   "sermao": "v06",
+   "nota_no_texto": "4",
+   "texto": "I TIM., VI, 10."
+  },
+  {
+   "sermao": "v06",
+   "nota_no_texto": "5",
+   "texto": "MATTH., XIII, 55."
+  },
+  {
+   "sermao": "v06",
+   "nota_no_texto": "6",
+   "texto": "Luc., VI, 24."
+  },
+  {
+   "sermao": "v06",
+   "nota_no_texto": "8",
+   "texto": "MATTH., XI, 12."
+  },
+  {
+   "sermao": "v06",
+   "nota_no_texto": "9",
+   "texto": "MATTH., V, 5."
+  },
+  {
+   "sermao": "v06",
+   "nota_no_texto": "10",
+   "texto": "JOAN., XVII, 25."
+  },
+  {
+   "sermao": "v06",
+   "nota_no_texto": "11",
+   "texto": "LUC, XXIII, 45."
+  },
+  {
+   "sermao": "v06",
+   "nota_no_texto": "12",
+   "texto": "Luc, XXII, 42."
+  },
+  {
+   "sermao": "v06",
+   "nota_no_texto": "13",
+   "texto": "JOAN., VI, 69."
+  },
+  {
+   "sermao": "v06",
+   "nota_no_texto": "14",
+   "texto": "Luc, XIX, 10."
+  },
+  {
+   "sermao": "v06",
+   "nota_no_texto": "15",
+   "texto": "JOAN., XIII, 15."
+  },
+  {
+   "sermao": "v06",
+   "nota_no_texto": "16",
+   "texto": "MATTH., III, 17."
+  },
+  {
+   "sermao": "v06",
+   "nota_no_texto": "17",
+   "texto": "JOAN., VIII, 29."
+  },
+  {
+   "sermao": "v06",
+   "nota_no_texto": "18",
+   "texto": "MATTH., XI, 29."
+  },
+  {
+   "sermao": "v06",
+   "nota_no_texto": "19",
+   "texto": "Jesus mei in ore, in aure melos, in corde jubilus. S. BERN. Serm. XV in Cant."
+  },
+  {
+   "sermao": "v06",
+   "nota_no_texto": "20",
+   "texto": "Luc, IX, 52-56."
+  },
+  {
+   "sermao": "v06",
+   "nota_no_texto": "21",
+   "texto": "MATTH., V, 6."
+  },
+  {
+   "sermao": "v06",
+   "nota_no_texto": "22",
+   "texto": "Is., LIII, 3."
+  },
+  {
+   "sermao": "v06",
+   "nota_no_texto": "23",
+   "texto": "MATTH., X, 25 ; XXVII, 63."
+  },
+  {
+   "sermao": "v06",
+   "nota_no_texto": "24",
+   "texto": "MATTH., XVII, 17."
+  },
+  {
+   "sermao": "v07",
+   "nota_no_texto": "1",
+   "texto": "I PET., V, 8."
+  },
+  {
+   "sermao": "v07",
+   "nota_no_texto": "2",
+   "texto": "MATTH., XVIII, 20."
+  },
+  {
+   "sermao": "v07",
+   "nota_no_texto": "3",
+   "texto": "I COR., XI, 31."
+  },
+  {
+   "sermao": "v07",
+   "nota_no_texto": "5",
+   "texto": "Dans certaines contrées, les veillées se faisaient dans les écuries, où l’haleine et la chaleur naturelle des animaux entretenaient une douce atmosphère."
+  },
+  {
+   "sermao": "v07",
+   "nota_no_texto": "6",
+   "texto": "On peut citer, entre autres exemples, celui d’Achab et de Jézabel qui furent punis dans le champ même de Naboth, qu’ils y avaient fait lapider : “ Hæc dicit Dominus : In loco hoc, in quo linxerunt canes sanguinem Naboth, lambent quoque sanguinem tuum... Canes comedent Jezabel in agro Jezræl. ” III REG., XXI, 19, 23."
+  },
+  {
+   "sermao": "v07",
+   "nota_no_texto": "7",
+   "texto": "MATTH., XII, 33."
+  },
+  {
+   "sermao": "v07",
+   "nota_no_texto": "8",
+   "texto": "GEN. VI, 11-12."
+  },
+  {
+   "sermao": "v07",
+   "nota_no_texto": "9",
+   "texto": "TOB. II, 18."
+  },
+  {
+   "sermao": "v07",
+   "nota_no_texto": "10",
+   "texto": "I Tim., V, 8."
+  },
+  {
+   "sermao": "v07",
+   "nota_no_texto": "11",
+   "texto": "MATTH., V, 29-30."
+  },
+  {
+   "sermao": "v07",
+   "nota_no_texto": "12",
+   "texto": "Luc, X, 42."
+  },
+  {
+   "sermao": "v07",
+   "nota_no_texto": "13",
+   "texto": "II REG. XVIII."
+  },
+  {
+   "sermao": "v07",
+   "nota_no_texto": "14",
+   "texto": "Is. XLIX, 15."
+  },
+  {
+   "sermao": "v08",
+   "nota_no_texto": "1",
+   "texto": "HEB., VIII, 9."
+  },
+  {
+   "sermao": "v08",
+   "nota_no_texto": "3",
+   "texto": "Matth. viii. 10."
+  },
+  {
+   "sermao": "v08",
+   "nota_no_texto": "4",
+   "texto": "Jac. ii, 19."
+  },
+  {
+   "sermao": "v08",
+   "nota_no_texto": "5",
+   "texto": "Rom. x, 20."
+  },
+  {
+   "sermao": "v08",
+   "nota_no_texto": "6",
+   "texto": "Luc. xxiv, 32."
+  },
+  {
+   "sermao": "v08",
+   "nota_no_texto": "8",
+   "texto": "Deut. xxii, 11."
+  },
+  {
+   "sermao": "v08",
+   "nota_no_texto": "9",
+   "texto": "Deut. xxxii, 13, 14."
+  },
+  {
+   "sermao": "v08",
+   "nota_no_texto": "10",
+   "texto": "II Reg. xii, 7-8."
+  },
+  {
+   "sermao": "v09",
+   "nota_no_texto": "1",
+   "texto": "I Cor, xi, 23-26."
+  },
+  {
+   "sermao": "v09",
+   "nota_no_texto": "2",
+   "texto": "Matth. xxviii, 19."
+  },
+  {
+   "sermao": "v09",
+   "nota_no_texto": "4",
+   "texto": "C’est-à-dire nombreux."
+  },
+  {
+   "sermao": "v10",
+   "nota_no_texto": "1",
+   "texto": "Ps. l, 19."
+  },
+  {
+   "sermao": "v10",
+   "nota_no_texto": "2",
+   "texto": "Prov. xxviii, 9."
+  },
+  {
+   "sermao": "v10",
+   "nota_no_texto": "3",
+   "texto": "Exod. xxxii, 28-34."
+  },
+  {
+   "sermao": "v10",
+   "nota_no_texto": "4",
+   "texto": "Jos. x."
+  },
+  {
+   "sermao": "v10",
+   "nota_no_texto": "5",
+   "texto": "Jon. i-iv."
+  },
+  {
+   "sermao": "v10",
+   "nota_no_texto": "6",
+   "texto": "III Reg. xvii, 1 ; xviii, 44."
+  },
+  {
+   "sermao": "v10",
+   "nota_no_texto": "7",
+   "texto": "Luc. vii, 47 ; viii, 2."
+  },
+  {
+   "sermao": "v10",
+   "nota_no_texto": "8",
+   "texto": "Luc. xxii, 21-22."
+  },
+  {
+   "sermao": "v10",
+   "nota_no_texto": "9",
+   "texto": "Luc. xxiii, 42-43"
+  },
+  {
+   "sermao": "v10",
+   "nota_no_texto": "10",
+   "texto": "Joan, xiv. 13-14."
+  },
+  {
+   "sermao": "v10",
+   "nota_no_texto": "11",
+   "texto": "Joan. xx. 15."
+  },
+  {
+   "sermao": "v10",
+   "nota_no_texto": "12",
+   "texto": "Matth. xv."
+  },
+  {
+   "sermao": "v10",
+   "nota_no_texto": "14",
+   "texto": "Conf. Lib. Viii, c. viii."
+  },
+  {
+   "sermao": "v10",
+   "nota_no_texto": "17",
+   "texto": "HEB. VI, 6."
+  },
+  {
+   "sermao": "v10",
+   "nota_no_texto": "18",
+   "texto": "PROV. XXVIII, 9."
+  },
+  {
+   "sermao": "v11",
+   "nota_no_texto": "1",
+   "texto": "Saint Paul (Rom. II, 14,15) nous dit que les gentils qui n’ont pas d’autre loi que la loi naturelle sont à eux-mêmes leur loi : ils ne sont donc pas absolument sans loi, ni excusables lorsqu’ils la transgressent en faisant le mal."
+  },
+  {
+   "sermao": "v11",
+   "nota_no_texto": "2",
+   "texto": "Origène et quelques auteurs anciens, dont parle saint Augustin (Lib. de Fide et Oper. c. XV et quelques auteurs modernes, parmi lesquels Mgr Bougaud (La Vie chrétienne, c. XV,) ont soutenu la mitigation ou la non-éternité des peines de l’enfer : mais ces erreurs sont condamnées par des textes nombreux et formels de la Sainte-Écriture et par plusieurs conciles. Voir Dom BENOIT, Les Erreurs modernes, t. II, Le latitudinarisme."
+  },
+  {
+   "sermao": "v11",
+   "nota_no_texto": "3",
+   "texto": "I COR. VI, 15."
+  },
+  {
+   "sermao": "v11",
+   "nota_no_texto": "4",
+   "texto": "MATTH. XII, 41."
+  },
+  {
+   "sermao": "v11",
+   "nota_no_texto": "5",
+   "texto": "Joab, pour avoir suivi le parti d’Adonias, fut mis à mort dans le temple, non par l’ordre de David, mais par ordre de Salomon, auquel David avait commandé de “ ne pas laisser mourir en paix ” l’assassin d’Abner et d’Amasa. (III REG. II.)"
+  },
+  {
+   "sermao": "v12",
+   "nota_no_texto": "1",
+   "texto": "JOB, VII, 1."
+  },
+  {
+   "sermao": "v12",
+   "nota_no_texto": "2",
+   "texto": "I JOAN. II, 16."
+  },
+  {
+   "sermao": "v12",
+   "nota_no_texto": "3",
+   "texto": "Rom. VII, 24."
+  },
+  {
+   "sermao": "v12",
+   "nota_no_texto": "4",
+   "texto": "Ps. LIV, 7."
+  },
+  {
+   "sermao": "v12",
+   "nota_no_texto": "5",
+   "texto": "MATTH. XIX, 25."
+  },
+  {
+   "sermao": "v12",
+   "nota_no_texto": "6",
+   "texto": "MATTH. XXIV, 43."
+  },
+  {
+   "sermao": "v12",
+   "nota_no_texto": "7",
+   "texto": "EPH. V, 15."
+  },
+  {
+   "sermao": "v12",
+   "nota_no_texto": "8",
+   "texto": "PROV. VI, 16."
+  },
+  {
+   "sermao": "v12",
+   "nota_no_texto": "9",
+   "texto": "EXOD. XVII."
+  },
+  {
+   "sermao": "v12",
+   "nota_no_texto": "10",
+   "texto": "Ps. CXXVI, 1."
+  },
+  {
+   "sermao": "v12",
+   "nota_no_texto": "11",
+   "texto": "MARC. XI, 24."
+  },
+  {
+   "sermao": "v12",
+   "nota_no_texto": "12",
+   "texto": "ACT. VIII, 8 ; III, 7."
+  },
+  {
+   "sermao": "v12",
+   "nota_no_texto": "13",
+   "texto": "ACT. IX, 34."
+  },
+  {
+   "sermao": "v12",
+   "nota_no_texto": "14",
+   "texto": "II Tim. iv, 7-8."
+  },
+  {
+   "sermao": "v13",
+   "nota_no_texto": "2",
+   "texto": "Exod. xiii, 21-22. ; xl, 34-35."
+  },
+  {
+   "sermao": "v13",
+   "nota_no_texto": "3",
+   "texto": "Lucerna pedibus meis verbum tuum. PS. CXVIII, 105."
+  },
+  {
+   "sermao": "v13",
+   "nota_no_texto": "4",
+   "texto": "Jon. iii, 4."
+  },
+  {
+   "sermao": "v13",
+   "nota_no_texto": "6",
+   "texto": "Conf. Lib. VI, c. III-IV."
+  },
+  {
+   "sermao": "v13",
+   "nota_no_texto": "7",
+   "texto": "Vie des Pères du désert. T.VI, ch. XVIII."
+  },
+  {
+   "sermao": "v13",
+   "nota_no_texto": "8",
+   "texto": "Act. iii, 19."
+  },
+  {
+   "sermao": "v13",
+   "nota_no_texto": "9",
+   "texto": "Ibid, ii, 41."
+  },
+  {
+   "sermao": "v13",
+   "nota_no_texto": "10",
+   "texto": "Ibid. IV, 4."
+  },
+  {
+   "sermao": "v13",
+   "nota_no_texto": "12",
+   "texto": "Joan. ii, 4."
+  },
+  {
+   "sermao": "v13",
+   "nota_no_texto": "13",
+   "texto": "Luc. ix, 12."
+  },
+  {
+   "sermao": "v13",
+   "nota_no_texto": "14",
+   "texto": "Voir la note placée au commencement du sermon."
+  },
+  {
+   "sermao": "v14",
+   "nota_no_texto": "1",
+   "texto": "Ce sermon est inédit."
+  },
+  {
+   "sermao": "v14",
+   "nota_no_texto": "2",
+   "texto": "Marc. ii, 16."
+  },
+  {
+   "sermao": "v14",
+   "nota_no_texto": "3",
+   "texto": "Joan. iii, 5."
+  },
+  {
+   "sermao": "v14",
+   "nota_no_texto": "4",
+   "texto": "Luc. xiii, 3-5."
+  },
+  {
+   "sermao": "v14",
+   "nota_no_texto": "5",
+   "texto": "Gen. iii, 17 ; v, 5."
+  },
+  {
+   "sermao": "v14",
+   "nota_no_texto": "6",
+   "texto": "Genua mea infirmata sunt a jejunio. PS. CVIII, 24."
+  },
+  {
+   "sermao": "v14",
+   "nota_no_texto": "7",
+   "texto": "Ps. ci, 10 ; vi, 7."
+  },
+  {
+   "sermao": "v14",
+   "nota_no_texto": "8",
+   "texto": "“ Saint Pierre ”. Ces mots placés en marge indiquent que le Saint pensait à raconter la pénitence du prince des apôtres, qui “ pleura amèrement ” son triple reniement tous les jours de sa vie."
+  },
+  {
+   "sermao": "v14",
+   "nota_no_texto": "9",
+   "texto": "Jer, xvii, 17."
+  },
+  {
+   "sermao": "v14",
+   "nota_no_texto": "10",
+   "texto": "II Mach. ix, 12."
+  },
+  {
+   "sermao": "v14",
+   "nota_no_texto": "11",
+   "texto": "Ibid."
+  },
+  {
+   "sermao": "v14",
+   "nota_no_texto": "12",
+   "texto": "i Reg. xv, 23."
+  },
+  {
+   "sermao": "v14",
+   "nota_no_texto": "13",
+   "texto": "Esther, vii, 9."
+  },
+  {
+   "sermao": "v14",
+   "nota_no_texto": "14",
+   "texto": "Dan. v, 23."
+  },
+  {
+   "sermao": "v14",
+   "nota_no_texto": "15",
+   "texto": "Dan. xii, 61."
+  },
+  {
+   "sermao": "v14",
+   "nota_no_texto": "16",
+   "texto": "L’Echelle Sainte, cinquième degré."
+  },
+  {
+   "sermao": "v14",
+   "nota_no_texto": "17",
+   "texto": "Judic. vii, 6."
+  },
+  {
+   "sermao": "v14",
+   "nota_no_texto": "18",
+   "texto": "Luc, ix, 23."
+  },
+  {
+   "sermao": "v14",
+   "nota_no_texto": "19",
+   "texto": "Dan. ix, 3-22."
+  },
+  {
+   "sermao": "v14",
+   "nota_no_texto": "20",
+   "texto": "Ces deux missionnaires sont saint François de Borgia et le père Bustamance."
+  },
+  {
+   "sermao": "v14",
+   "nota_no_texto": "21",
+   "texto": "Catapotia dentibus eadem de caussa mandere solitus : “ Il avait coutume de mâcher des pilules avec les dents, par mortification. ” Vita S. Franc. Borgiæ, CAP. XV. ACT. SS. T. V OCT., P. 286."
+  },
+  {
+   "sermao": "v14",
+   "nota_no_texto": "22",
+   "texto": "Luc. i, 34-38"
+  },
+  {
+   "sermao": "v14",
+   "nota_no_texto": "23",
+   "texto": "Ibid. 46."
+  },
+  {
+   "sermao": "v14",
+   "nota_no_texto": "24",
+   "texto": "Ibid. ii, 48."
+  },
+  {
+   "sermao": "v14",
+   "nota_no_texto": "25",
+   "texto": "Joan. ii, 3."
+  },
+  {
+   "sermao": "v14",
+   "nota_no_texto": "26",
+   "texto": "Cette parole est d’abord de l’apôtre saint Jacques : “ Si quis in verbo non offendit, hic perfectus est vir. ” JAC. III, 2."
+  },
+  {
+   "sermao": "v14",
+   "nota_no_texto": "27",
+   "texto": "Vie des Pères du désert. T. V p.208."
+  },
+  {
+   "sermao": "v14",
+   "nota_no_texto": "28",
+   "texto": "L’Echelle Sainte."
+  },
+  {
+   "sermao": "v14",
+   "nota_no_texto": "29",
+   "texto": "Vie des Pères du désert. T.I, chap. XV, Saint Paphnuce."
+  },
+  {
+   "sermao": "v15",
+   "nota_no_texto": "1",
+   "texto": "Gen. iii, 1."
+  },
+  {
+   "sermao": "v15",
+   "nota_no_texto": "2",
+   "texto": "Ibid. IV, 8."
+  },
+  {
+   "sermao": "v15",
+   "nota_no_texto": "3",
+   "texto": "Job, i, 7."
+  },
+  {
+   "sermao": "v15",
+   "nota_no_texto": "4",
+   "texto": "Luc. viii, 2."
+  },
+  {
+   "sermao": "v15",
+   "nota_no_texto": "5",
+   "texto": "Luc. vi, 26."
+  },
+  {
+   "sermao": "v15",
+   "nota_no_texto": "8",
+   "texto": "Matth. xxvi, 33."
+  },
+  {
+   "sermao": "v15",
+   "nota_no_texto": "9",
+   "texto": "On trouve dans la Vie des Pères des déserts une histoire semblable à la précédente. N’est-ce point même celle que rapporte le Saint avec quelque changement dans certains détails ?"
+  },
+  {
+   "sermao": "v15",
+   "nota_no_texto": "10",
+   "texto": "Voie les Confessions du saint docteur."
+  },
+  {
+   "sermao": "v15",
+   "nota_no_texto": "11",
+   "texto": "Epist. 22a ad Eustochium."
+  },
+  {
+   "sermao": "v15",
+   "nota_no_texto": "14",
+   "texto": "Matth. iv."
+  },
+  {
+   "sermao": "v15",
+   "nota_no_texto": "15",
+   "texto": "Saint Benoît et Saint François d’Assise."
+  },
+  {
+   "sermao": "v15",
+   "nota_no_texto": "16",
+   "texto": "Saint Macaire d’Alexandrie."
+  },
+  {
+   "sermao": "v15",
+   "nota_no_texto": "17",
+   "texto": "II Tim. iv, 8."
+  },
+  {
+   "sermao": "v16",
+   "nota_no_texto": "1",
+   "texto": "Matth. xvi, 49."
+  },
+  {
+   "sermao": "v17",
+   "nota_no_texto": "1",
+   "texto": "Ce sermon est inédit"
+  },
+  {
+   "sermao": "v17",
+   "nota_no_texto": "2",
+   "texto": "Matth. xv, 32-38."
+  },
+  {
+   "sermao": "v17",
+   "nota_no_texto": "3",
+   "texto": "En Assyrie"
+  },
+  {
+   "sermao": "v17",
+   "nota_no_texto": "4",
+   "texto": "Le livre de Daniel ne dit pas que Nabuchodonosor fit des aumônes ; et des bonnes œuvres, mais seulement qu’après les sept années de punition prédites par le prophète, le roi leva les yeux au ciel, bénit le Très-Haut et exalta sa puissance éternelle, et qu’alors le sens lui revint et il fut rétabli dans son royaume. (DAN. IV)"
+  },
+  {
+   "sermao": "v17",
+   "nota_no_texto": "5",
+   "texto": "ACT. II, 44-45."
+  },
+  {
+   "sermao": "v17",
+   "nota_no_texto": "6",
+   "texto": "Luc. VI, 38."
+  },
+  {
+   "sermao": "v17",
+   "nota_no_texto": "7",
+   "texto": "PROV. XXIX, 15."
+  },
+  {
+   "sermao": "v17",
+   "nota_no_texto": "8",
+   "texto": "PROV. XVII, 5."
+  },
+  {
+   "sermao": "v17",
+   "nota_no_texto": "9",
+   "texto": "Ps. xl, 1."
+  },
+  {
+   "sermao": "v17",
+   "nota_no_texto": "10",
+   "texto": "Ps. cxi, 1."
+  },
+  {
+   "sermao": "v17",
+   "nota_no_texto": "11",
+   "texto": "III Reg. xvii."
+  },
+  {
+   "sermao": "v17",
+   "nota_no_texto": "12",
+   "texto": "Jœl. ii, 2."
+  },
+  {
+   "sermao": "v17",
+   "nota_no_texto": "13",
+   "texto": "Matth. xxv."
+  },
+  {
+   "sermao": "v17",
+   "nota_no_texto": "14",
+   "texto": "Matth. v, 7."
+  },
+  {
+   "sermao": "v17",
+   "nota_no_texto": "15",
+   "texto": "Matth. vii, 2."
+  },
+  {
+   "sermao": "v17",
+   "nota_no_texto": "16",
+   "texto": "Le Saint semble dire que saint Pierre se trouvait déjà à Joppé. D’après les Actes (chap. IX), saint Pierre était dans une ville voisine de Joppé, à Lydda, où deux hommes, envoyés par les fidèles de Joppé, vinrent le prier de se rendre dans cette dernière ville et de ressusciter la sainte veuve, nommée Tabithe. Saint Pierre les suivit en effet et ce fut alors qu’on lui montra les habits confectionnés par Tabithe et qu’il rappela à la vie cette bienfaitrice des pauvres."
+  },
+  {
+   "sermao": "v17",
+   "nota_no_texto": "17",
+   "texto": "Matth. xviii."
+  },
+  {
+   "sermao": "v17",
+   "nota_no_texto": "18",
+   "texto": "Saint Grégoire le grand."
+  },
+  {
+   "sermao": "v17",
+   "nota_no_texto": "19",
+   "texto": "Act. x."
+  },
+  {
+   "sermao": "v17",
+   "nota_no_texto": "20",
+   "texto": "La vie de saint Jean l’Aumônier rapporte autrement quelques détails : le pauvre craignant de fâcher le riche ne dit pas un mot pour lui demander l’aumône, mais son humble contenance montrait assez ce qu’il désirait ; le riche vit venir de la boulangerie le mulet chargé de pain excellent, destiné à sa table “ animal portans siligines a mancipio, caussa prandii ipsius. ” Ce n’était donc pas du pain destiné aux chiens. Voir Act. SS., Jan. t. III, 30 jan., Vita S. Joan. Eleemosyn, p.119 et 137. L’histoire donne à ce riche le nom de “ Saint Pierre le Publicain. ”"
+  },
+  {
+   "sermao": "v18",
+   "nota_no_texto": "1",
+   "texto": "Is. xxxviii, 10."
+  },
+  {
+   "sermao": "v18",
+   "nota_no_texto": "2",
+   "texto": "Ps. ci, 25."
+  },
+  {
+   "sermao": "v18",
+   "nota_no_texto": "3",
+   "texto": "Ps. cxi, 10."
+  },
+  {
+   "sermao": "v18",
+   "nota_no_texto": "4",
+   "texto": "Sap. v, 8, 13."
+  },
+  {
+   "sermao": "v18",
+   "nota_no_texto": "5",
+   "texto": "II Mach. ix."
+  },
+  {
+   "sermao": "v19",
+   "nota_no_texto": "1",
+   "texto": "Sap. v, 6."
+  },
+  {
+   "sermao": "v19",
+   "nota_no_texto": "2",
+   "texto": "Joan. xii, 35."
+  },
+  {
+   "sermao": "v19",
+   "nota_no_texto": "3",
+   "texto": "Marc. xiii, 33."
+  },
+  {
+   "sermao": "v19",
+   "nota_no_texto": "4",
+   "texto": "Ibid. 27."
+  },
+  {
+   "sermao": "v19",
+   "nota_no_texto": "5",
+   "texto": "Gen. xxv, 34."
+  },
+  {
+   "sermao": "v19",
+   "nota_no_texto": "6",
+   "texto": "Judic. iv."
+  },
+  {
+   "sermao": "v19",
+   "nota_no_texto": "7",
+   "texto": "I Reg. xv, 24,30."
+  },
+  {
+   "sermao": "v19",
+   "nota_no_texto": "8",
+   "texto": "La Genèse ne rapporte aucune parole marquant le repentir de Caïn elle lui fait dire au contraire cette parole de désespoir : “ Mon iniquité est trop grande pour mériter d’être pardonnée. ” GEN. IV, 13."
+  },
+  {
+   "sermao": "v19",
+   "nota_no_texto": "9",
+   "texto": "Matth. xxvii, 3."
+  },
+  {
+   "sermao": "v19",
+   "nota_no_texto": "10",
+   "texto": "II Cor. iii, 5."
+  },
+  {
+   "sermao": "v19",
+   "nota_no_texto": "sem chamada",
+   "texto": "Matth. xxiv, 43."
+  },
+  {
+   "sermao": "v20",
+   "nota_no_texto": "1",
+   "texto": "Ce texte ne se rencontre pas à l’endroit cité des Confessions. La dernière partie est tirée du 1er Nocturne de l’Office des Morts."
+  },
+  {
+   "sermao": "v20",
+   "nota_no_texto": "2",
+   "texto": "JŒL. II, 13."
+  },
+  {
+   "sermao": "v20",
+   "nota_no_texto": "3",
+   "texto": "MATTH. XV, 19."
+  },
+  {
+   "sermao": "v20",
+   "nota_no_texto": "5",
+   "texto": "II REG. III, 13."
+  },
+  {
+   "sermao": "v20",
+   "nota_no_texto": "6",
+   "texto": "Ps. CXVIII, 106."
+  },
+  {
+   "sermao": "v20",
+   "nota_no_texto": "7",
+   "texto": "Is. LV, 7."
+  },
+  {
+   "sermao": "v20",
+   "nota_no_texto": "8",
+   "texto": "MATTH. V, 30."
+  },
+  {
+   "sermao": "v20",
+   "nota_no_texto": "9",
+   "texto": "Luc. XV."
+  },
+  {
+   "sermao": "v21",
+   "nota_no_texto": "1",
+   "texto": "“ Quam magnificata sunt opera tua, Domine !... Animalia pusilla cum magnis. ” Ps. CIII, 23-24."
+  },
+  {
+   "sermao": "v21",
+   "nota_no_texto": "2",
+   "texto": "Luc. XXII, 15."
+  },
+  {
+   "sermao": "v21",
+   "nota_no_texto": "4",
+   "texto": "Voir Les merveilles divines dans la Sainte Eucharistie, par le P. Rossignoli, S. J., CXIIIe merveille."
+  },
+  {
+   "sermao": "v21",
+   "nota_no_texto": "6",
+   "texto": "S. Thomas, Rhythmus Adoro te devote."
+  },
+  {
+   "sermao": "v21",
+   "nota_no_texto": "7",
+   "texto": "APOC. XV."
+  },
+  {
+   "sermao": "v21",
+   "nota_no_texto": "8",
+   "texto": "MATTH. XVI, 27, 28."
+  },
+  {
+   "sermao": "v21",
+   "nota_no_texto": "9",
+   "texto": "Ce célèbre prodige est connu sous le nom de Miracle des Billettes."
+  },
+  {
+   "sermao": "v21",
+   "nota_no_texto": "11",
+   "texto": "Voir Mgr de Ségur, La France au pied du Saint-Sacrement, IX, l’Hostie miraculeuse de Saint-Gervais, à Paris."
+  },
+  {
+   "sermao": "v22",
+   "nota_no_texto": "1",
+   "texto": "I COR. II, 8."
   }
  ],
  "alteracoes": [
@@ -615,6 +1722,25 @@
    "origem_1883": "rodapé",
    "pagina_1883_pdf": 396,
    "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v13",
+   "o_que": "nota",
+   "antes": "Ces paroles, que le Vénérable attribue à saint Thomas, sont de saint Paul, en plusieurs endroits de ses épîtres. (Note de l’édition de 1883.)",
+   "depois": "“ Je vous avertis, de la part de Jésus-Christ même, que les hommes subiront un jugement. ” Ces paroles, que le Vénérable attribue à saint Thomas, sont de saint Paul, en plusieurs endroits de ses épîtres.",
+   "origem_1883": "Notes, note M nº 2",
+   "pagina_1883_pdf": 431,
+   "motivo": "texto da nota como em 1883, com a citação do sermão que a abre (como as outras notas do fim do volume); a marca «(Note de l’édition de 1883.)», posta na Etapa 1A ao acrescentar a nota, sai: a origem agora está no cabeçalho da nota (decisão V10)"
+  },
+  {
+   "sermao": "v21",
+   "o_que": "nota de 1893: trecho retirado",
+   "antes": "Ce célèbre prodige est connu sous le nom de Miracle des Billettes. Il est bon de le rappeler à notre époque où les repentances pour des crimes imaginaires sont de mode, et où d’autres arrogants demandent que l’on n’oublie pas des faits exagérés ou inventés.",
+   "depois": "Ce célèbre prodige est connu sous le nom de Miracle des Billettes.",
+   "trecho_retirado": "Il est bon de le rappeler à notre époque où les repentances pour des crimes imaginaires sont de mode, et où d’autres arrogants demandent que l’on n’oublie pas des faits exagérés ou inventés.",
+   "decisao": "V10",
+   "motivo": "Comentário antijudaico retirado da nota de 1893 (decisão V10 do responsável, 11/12/2026): afirmação polêmica, sem fundamento e ofensiva, alheia ao sermão. Fica a frase que identifica o milagre. A nota não existe em 1883.",
+   "observacao": "A redação («repentances pour des crimes imaginaires sont de mode») parece aludir a debates recentes e não à época da edição de 1893; não foi possível conferir se o trecho está na impressão de 1893, porque o projeto só tem a transcrição de trabalho dessa edição (mesma limitação da decisão V1)."
   }
  ]
 }
