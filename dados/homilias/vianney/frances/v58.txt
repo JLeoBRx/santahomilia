@@ -3,10 +3,10 @@
 @ordem-no-tomo 14
 @edicao-de-referencia 1883
 @texto-de-trabalho transcrição digitada da edição de 1893 (uso interno)
-@conferencia com a edição de 1883: diferenças em colacao-1883.json (revisão pendente)
+@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo3-b.json, revisao-1883/registro-tomo3-c.json, revisao-1883/registro-tomo3.json)
 
 @cabecalho
-19ème DIMANCHE APRÈS LA PENTECÔTE
+DIX-NEUVIÈME DIMANCHE APRÈS LA PENTECÔTE
 Sur l’Impureté
 
 @epigrafe
@@ -86,73 +86,76 @@ Je dis qu’il faut aimer la retraite, je ne veux pas dire qu’il faille se cac
 Nous disons qu’il faut aimer la prière, si nous voulons conserver la pureté de notre âme. Si vous me demandez pourquoi il faut prier, je vous en donnerai la raison : c’est que cette belle vertu de pureté vient du ciel, c’est donc par la prière que nous devons la demander et la conserver. Il est certain qu’une personne qui n’a pas recours à la prière ne conservera jamais son âme pure aux yeux de Dieu. Par la prière, nous conversons avec le bon Dieu, les anges et les saints, et par cet entretien céleste nous devenons nécessairement spirituels ; notre esprit et notre cœur se détachent peu à peu des choses créées pour ne considérer et n’aimer que les biens du ciel. Cependant il ne faut pas croire que, toutes les fois que l’on est tenté, l’on offense le bon Dieu ; le péché ne se trouve que dans le consentement et dans le plaisir que l’on y prend. Quand nous serions tentés huit ou quinze jours, si cela nous fait horreur, nous faisons comme les enfants dans la fournaise de Babylone, qui n’en sortirent que plus beaux[^11]. IL nous faut vite avoir recours au bon Dieu en lui disant : “ Mon Dieu, venez à mon aide ; vous savez que sans vous, je ne peux que me perdre ; mais, aidé de votre grâce, je suis sûr de sortir victorieux du combat. Ah ! Vierge sainte, devons-nous dire, ne permettez pas que le démon ravisse mon âme qui a coûté tant de souffrances à votre divin Fils. ”
 
 @paragrafo 24
-Pour conserver la pureté, il faut avoir recours aux sacrements, et les recevoir avec de bonnes dispositions. Oui, M.F., une personne qui a le bonheur de fréquenter les sacrements souvent et saintement, peut très facilement conserver cette belle vertu. Nous avons une preuve que les sacrements nous sont d’un grand secours, dans les efforts du démon pour nous en éloigner ou nous les faire profaner. Voyez, quand nous voulons nous en approcher, combien le démon suscite en nous de craintes, de troubles, de dégoûts. Tantôt il nous dit que nous agissons presque toujours mal, tantôt, que le prêtre ne nous connaît pas, ou bien que nous ne nous faisons pas assez connaître, que sais-je ? Mais, pour nous moquer de lui, il faut redoubler de soins, nous en approcher encore plus souvent, et ensuite nous ensevelir dans le sein de la miséricorde de Dieu, en lui disant : “ Vous savez, mon Dieu, que je ne cherche que vous et le salut de ma pauvre âme. ” Non, M.F., il n’y a rien qui nous rende si redoutables au démon que la fréquentation des sacrements ; en voici la preuve. Voyez sainte Thérèse. Le démon avoua, par la bouche d’un possédé, que cette sainte lui était devenue si redoutable par la sainteté puisée dans la sainte communion, qu’il ne pouvait pas même respirer l’air où elle avait passé. Si vous en cherchez la raison, elle est très facile à comprendre : le sacrement adorable de l’Eucharistie, n’est-il pas ce vin qui produit la virginité[^?] ? Comment n’être pas vierge en recevant le roi de la pureté ? Voulez-vous conserver ou acquérir cette belle vertu qui rend semblable aux anges ? Fréquentez souvent et saintement les sacrements, vous êtes sûrs que, malgré tous les efforts du démon, vous aurez le grand bonheur de conserver la pureté de votre âme.
+Pour conserver la pureté, il faut avoir recours aux sacrements, et les recevoir avec de bonnes dispositions. Oui, M.F., une personne qui a le bonheur de fréquenter les sacrements souvent et saintement, peut très facilement conserver cette belle vertu. Nous avons une preuve que les sacrements nous sont d’un grand secours, dans les efforts du démon pour nous en éloigner ou nous les faire profaner. Voyez, quand nous voulons nous en approcher, combien le démon suscite en nous de craintes, de troubles, de dégoûts. Tantôt il nous dit que nous agissons presque toujours mal, tantôt, que le prêtre ne nous connaît pas, ou bien que nous ne nous faisons pas assez connaître, que sais-je ? Mais, pour nous moquer de lui, il faut redoubler de soins, nous en approcher encore plus souvent, et ensuite nous ensevelir dans le sein de la miséricorde de Dieu, en lui disant : “ Vous savez, mon Dieu, que je ne cherche que vous et le salut de ma pauvre âme. ” Non, M.F., il n’y a rien qui nous rende si redoutables au démon que la fréquentation des sacrements ; en voici la preuve. Voyez sainte Thérèse. Le démon avoua, par la bouche d’un possédé, que cette sainte lui était devenue si redoutable par la sainteté puisée dans la sainte communion, qu’il ne pouvait pas même respirer l’air où elle avait passé. Si vous en cherchez la raison, elle est très facile à comprendre : le sacrement adorable de l’Eucharistie, n’est-il pas ce vin qui produit la virginité[^12] ? Comment n’être pas vierge en recevant le roi de la pureté ? Voulez-vous conserver ou acquérir cette belle vertu qui rend semblable aux anges ? Fréquentez souvent et saintement les sacrements, vous êtes sûrs que, malgré tous les efforts du démon, vous aurez le grand bonheur de conserver la pureté de votre âme.
 
 @paragrafo 25
-Si nous voulons conserver pur ce temple du Saint-Esprit, il faut avoir une grande dévotion à la très sainte Vierge, puisqu’elle est la Reine des vierges. C’est elle qui, la première, a levé l’étendard de cette incomparable vertu. Voyez combien le bon Dieu en fait d’estime : il n’a pas dédaigné de naître d’une mère pauvre, inconnue dans le monde, d’avoir pour père nourricier un père pauvre ; mais il lui fallait une mère pure et sans tâche, un père d’une pureté telle que la sainte Vierge seule pouvait le surpasser en pureté. Saint Jean Damascène nous encourage grandement à avoir une tendre dévotion envers la pureté de la sainte Vierge ; il nous dit que tout ce que l’on demande au bon Dieu en l’honneur de la pureté de la sainte Vierge on l’obtient toujours. Il nous dit que cette vertu est si agréable aux anges qu’ils chantent sans cesse dans le ciel : “ O Vierge des vierges, nous vous louons ; nous vous bénissons, ô Mère du bel amour. ” Saint Bernard, ce grand serviteur de Marie, nous dit qu’il a converti plus d’âmes par l’Ave Maria, que par tous ses sermons. Êtes-vous tentés ? nous dit-il, appelez Marie à votre secours, et vous êtes sûrs de ne pas succomber à la tentation[^12]. Lorsque nous récitons l’Ave Maria, nous dit-il, tout le ciel se réjouit et tressaille de joie, et tout l’enfer frémit en se rappelant, que Marié a été l’instrument dont Dieu s’est servi pour l’enchaîner. C’est pour cela que ce grand saint nous recommande tant la dévotion : à la Mère de Dieu, afin que Marie nous regarde comme ses enfants. Si vous êtes bien aimés de Marie, vous êtes sûrs d’être bien aimés de son Fils. Plusieurs saints Pères nous recommandent d’avoir une grande dévotion envers Marie, et de faire de temps en temps quelques communions en son honneur, et surtout en l’honneur de sa sainte Pureté ; ce qui, lui est si agréable qu’elle ne manquera pas de nous faire sentir son intercession auprès de son divin Fils.
+Si nous voulons conserver pur ce temple du Saint-Esprit, il faut avoir une grande dévotion à la très sainte Vierge, puisqu’elle est la Reine des vierges. C’est elle qui, la première, a levé l’étendard de cette incomparable vertu. Voyez combien le bon Dieu en fait d’estime : il n’a pas dédaigné de naître d’une mère pauvre, inconnue dans le monde, d’avoir pour père nourricier un père pauvre ; mais il lui fallait une mère pure et sans tâche, un père d’une pureté telle que la sainte Vierge seule pouvait le surpasser en pureté. Saint Jean Damascène nous encourage grandement à avoir une tendre dévotion envers la pureté de la sainte Vierge ; il nous dit que tout ce que l’on demande au bon Dieu en l’honneur de la pureté de la sainte Vierge on l’obtient toujours. Il nous dit que cette vertu est si agréable aux anges qu’ils chantent sans cesse dans le ciel : “ O Vierge des vierges, nous vous louons ; nous vous bénissons, ô Mère du bel amour. ” Saint Bernard, ce grand serviteur de Marie, nous dit qu’il a converti plus d’âmes par l’Ave Maria, que par tous ses sermons. Êtes-vous tentés ? nous dit-il, appelez Marie à votre secours, et vous êtes sûrs de ne pas succomber à la tentation[^13]. Lorsque nous récitons l’Ave Maria, nous dit-il, tout le ciel se réjouit et tressaille de joie, et tout l’enfer frémit en se rappelant, que Marié a été l’instrument dont Dieu s’est servi pour l’enchaîner. C’est pour cela que ce grand saint nous recommande tant la dévotion : à la Mère de Dieu, afin que Marie nous regarde comme ses enfants. Si vous êtes bien aimés de Marie, vous êtes sûrs d’être bien aimés de son Fils. Plusieurs saints Pères nous recommandent d’avoir une grande dévotion envers Marie, et de faire de temps en temps quelques communions en son honneur, et surtout en l’honneur de sa sainte Pureté ; ce qui, lui est si agréable qu’elle ne manquera pas de nous faire sentir son intercession auprès de son divin Fils.
 
 @paragrafo 26
-Pour conserver cette vertu angélique nous devons combattre les tentations et fuir les occasions, comme ont fait les saints, qui ont mieux aimé mourir que de perdre cette belle vertu. Voyez ce que fit le patriarche Joseph, lorsque la femme de Putiphar voulut le solliciter au péché, il lui laissa la moitié de son manteau entre les mains[^13]. Voyez la chaste Suzanne, qui aima mieux perdre sa réputation, celle de sa famille et sa vie même, que de perdre cette vertu qui est si agréable à Dieu[^14]. Voyez encore ce qui arriva à saint Martinien, qui s’était retiré dans un bois, pour ne penser qu’à plaire à Dieu. Une femme de mauvaise vie vint le trouver, feignant de s’être égarée dans les forêts et le priant de vouloir bien avoir pitié d’elle. Le saint la reçut dans sa solitude et la laissa seule. Le lendemain étant revenu voir ce qu’elle était devenue, il la trouva bien parée. Alors elle lui dit que le bon Dieu l’avait envoyée pour faire alliance avec lui ; qu’elle avait de grands biens dans la ville, qu’il pourrait faire beaucoup d’aumônes. Le saint voulut savoir si cela venait de Dieu ou du démon ; il lui dit d’attendre, parce que tous les jours il venait des gens pour se recommander à ses prières et qu’il ne fallait pas leur laisser faire un voyage inutile ; il allait sur la montagne pour voir s’il en arrivait quelques-uns. Lorsqu’il fut sur la montagne, il entendit une voix qui lui dit : “ Martinien, Martinien, que fais-tu ? tu écoutes la voix de Satan. ” Il en fut si effrayé qu’il retourna dans sa solitude, fit un grand feu et se mit dedans ; la douleur du péché qu’il était exposé à commettre et la douleur du feu lui firent pousser de grands cris. Cette malheureuse étant venue à ce bruit, lui demanda ce qui l’avait mis dans un tel état. “ Ah ! lui répondit le saint, je ne puis pas supporter le feu de ce monde, comment pourrais-je endurer celui de l’enfer, si j’ai le malheur de pécher comme vous le désirez ? ” Ce qui frappa tellement cette femme qu’elle resta dans la cellule du saint, fit pénitence toute sa vie, et Martinien alla plus loin pour continuer ses austérités[^15].
+Pour conserver cette vertu angélique nous devons combattre les tentations et fuir les occasions, comme ont fait les saints, qui ont mieux aimé mourir que de perdre cette belle vertu. Voyez ce que fit le patriarche Joseph, lorsque la femme de Putiphar voulut le solliciter au péché, il lui laissa la moitié de son manteau entre les mains[^14]. Voyez la chaste Suzanne, qui aima mieux perdre sa réputation, celle de sa famille et sa vie même, que de perdre cette vertu qui est si agréable à Dieu[^15]. Voyez encore ce qui arriva à saint Martinien, qui s’était retiré dans un bois, pour ne penser qu’à plaire à Dieu. Une femme de mauvaise vie vint le trouver, feignant de s’être égarée dans les forêts et le priant de vouloir bien avoir pitié d’elle. Le saint la reçut dans sa solitude et la laissa seule. Le lendemain étant revenu voir ce qu’elle était devenue, il la trouva bien parée. Alors elle lui dit que le bon Dieu l’avait envoyée pour faire alliance avec lui ; qu’elle avait de grands biens dans la ville, qu’il pourrait faire beaucoup d’aumônes. Le saint voulut savoir si cela venait de Dieu ou du démon ; il lui dit d’attendre, parce que tous les jours il venait des gens pour se recommander à ses prières et qu’il ne fallait pas leur laisser faire un voyage inutile ; il allait sur la montagne pour voir s’il en arrivait quelques-uns. Lorsqu’il fut sur la montagne, il entendit une voix qui lui dit : “ Martinien, Martinien, que fais-tu ? tu écoutes la voix de Satan. ” Il en fut si effrayé qu’il retourna dans sa solitude, fit un grand feu et se mit dedans ; la douleur du péché qu’il était exposé à commettre et la douleur du feu lui firent pousser de grands cris. Cette malheureuse étant venue à ce bruit, lui demanda ce qui l’avait mis dans un tel état. “ Ah ! lui répondit le saint, je ne puis pas supporter le feu de ce monde, comment pourrais-je endurer celui de l’enfer, si j’ai le malheur de pécher comme vous le désirez ? ” Ce qui frappa tellement cette femme qu’elle resta dans la cellule du saint, fit pénitence toute sa vie, et Martinien alla plus loin pour continuer ses austérités[^16].
 
 @paragrafo 27
-Il est rapporté dans la vie de saint Thomas d’Aquin[^16] qu’on lui envoya une femme de mauvaise vie pour le porter au péché. On la fit entrer dans sa chambre pendant qu’il était absent. Lorsqu’il aperçut cette créature, il prit un tison ardent et la chassa honteusement. Voyez encore saint Benoît, qui, pour se délivrer de ses mauvaises pensées, se roulait dans les ronces où il se mettait tout en sang. D’autres fois, il se plongeait dans l’eau glacée jusqu’au cou pour éteindre ce feu impur[^17]. Mais je ne trouve rien dans la vie des saints qui soit comparable au récit de saint Jérôme. Du fond de son désert, il écrit à un de ses amis, et lui fait la peinture des combats qu’il éprouve et des pénitences qu’il exerce sur son corps ; on ne peut le lire sans pleurer de compassion : “ Dans cette vaste solitude que les ardeurs du soleil rendent insupportable, dit-il, ne me nourrissant que d’un peu de pain noir et d’herbes crues, couchant sur la terre nue, ne buvant que de l’eau, même dans mes maladies, je ne cesse de pleurer aux pieds de mon crucifix. Lorsque mes larmes manquent, je prends une pierre, je m’en frappe la poitrine jusqu’à ce que le sang me sorte par la bouche, et malgré cela, le démon ne me laisse point de repos ; il faut toujours avoir les armes à la main[^18]. ”
+Il est rapporté dans la vie de saint Thomas d’Aquin[^17] qu’on lui envoya une femme de mauvaise vie pour le porter au péché. On la fit entrer dans sa chambre pendant qu’il était absent. Lorsqu’il aperçut cette créature, il prit un tison ardent et la chassa honteusement. Voyez encore saint Benoît, qui, pour se délivrer de ses mauvaises pensées, se roulait dans les ronces où il se mettait tout en sang. D’autres fois, il se plongeait dans l’eau glacée jusqu’au cou pour éteindre ce feu impur[^18]. Mais je ne trouve rien dans la vie des saints qui soit comparable au récit de saint Jérôme. Du fond de son désert, il écrit à un de ses amis, et lui fait la peinture des combats qu’il éprouve et des pénitences qu’il exerce sur son corps ; on ne peut le lire sans pleurer de compassion : “ Dans cette vaste solitude que les ardeurs du soleil rendent insupportable, dit-il, ne me nourrissant que d’un peu de pain noir et d’herbes crues, couchant sur la terre nue, ne buvant que de l’eau, même dans mes maladies, je ne cesse de pleurer aux pieds de mon crucifix. Lorsque mes larmes manquent, je prends une pierre, je m’en frappe la poitrine jusqu’à ce que le sang me sorte par la bouche, et malgré cela, le démon ne me laisse point de repos ; il faut toujours avoir les armes à la main[^19]. ”
 
 @paragrafo 28
-Que conclure, M.F., de tout ce que nous venons de dire ? Il n’y a point de vertu qui nous rende si agréable au bon Dieu, que la vertu de pureté, et point de vice qui plaise tant au démon que le péché d’impureté. Cet ennemi ne peut souffrir qu’une personne qui est à Dieu possède cette vertu ; et c’est ce qui doit vous engager à ne rien négliger pour la conserver. Pour cela, veillez avec soin sur vos regards, vos pensées et tous les mouvements de votre cœur ; ayez fréquemment recours à la prière ; fuyez les mauvaises compagnies, les danses, les jeux ; pratiquez la mortification ; recourez à la très sainte Vierge ; fréquentez souvent les sacrements. Quel bonheur ! si nous sommes assez heureux pour ne pas laisser souiller notre cœur par ce maudit péché, puisque Jésus-Christ nous dit qu’il n’y aura que ceux qui ont le cœur pur qui verront Dieu[^19] ! ” Demandons, M.F., chaque matin au bon Dieu de purifier nos yeux, nos mains et généralement tous nos sens ; afin que nous puissions paraître avec confiance devant Jésus-Christ, qui est le partage des âmes pures ; c’est tout le bonheur que je vous souhaite.
+Que conclure, M.F., de tout ce que nous venons de dire ? Il n’y a point de vertu qui nous rende si agréable au bon Dieu, que la vertu de pureté, et point de vice qui plaise tant au démon que le péché d’impureté. Cet ennemi ne peut souffrir qu’une personne qui est à Dieu possède cette vertu ; et c’est ce qui doit vous engager à ne rien négliger pour la conserver. Pour cela, veillez avec soin sur vos regards, vos pensées et tous les mouvements de votre cœur ; ayez fréquemment recours à la prière ; fuyez les mauvaises compagnies, les danses, les jeux ; pratiquez la mortification ; recourez à la très sainte Vierge ; fréquentez souvent les sacrements. Quel bonheur ! si nous sommes assez heureux pour ne pas laisser souiller notre cœur par ce maudit péché, puisque Jésus-Christ nous dit qu’il n’y aura que ceux qui ont le cœur pur qui verront Dieu[^20] ! ” Demandons, M.F., chaque matin au bon Dieu de purifier nos yeux, nos mains et généralement tous nos sens ; afin que nous puissions paraître avec confiance devant Jésus-Christ, qui est le partage des âmes pures ; c’est tout le bonheur que je vous souhaite.
 
-@nota 1
+@nota 1 1893
 I COR . VI, 15, 19.
 
-@nota 2
+@nota 2 1893
 Omnis mulier, quæ est fornicaria, quasi stercus in via conculcabitur. PROV. IX, 10.
 
-@nota 3
+@nota 3 1893
 GEN. VI.
 
-@nota 4
+@nota 4 1893
 Ibid. XIX.
 
-@nota 5
+@nota 5 1893
 NUM. XXV, 9.
 
-@nota 6
+@nota 6 1893
 APOC. XVII, 3.
 
-@nota 7
+@nota 7 1893
 Le Saint a sans doute emprunté du P. Lejeune, t. II, Sermon LIV, De la luxure, cette application de la figure de l’Apocalypse au vice de l’impureté.
 
-@nota 8
+@nota 8 1893
 Pepigi fœdus cum oculis meis, ut ne cogitarem quidem de virgine. JOB. XXXI, 1.
 
-@nota 9
+@nota 9 1893
 Tenent tympanum et citharum, et gaudent ad sonitum organi. Ducunt in bonis dies suos, et in puncto ad inferna descundunt. JOB. XXI, 12, 13. Ce texte est de Job et non du prophète Isaïe. Nous ferons remarquer que ce n’est pas la seule fois que le Saint attribue à un auteur des textes qui appartiennent à un autre.
 
-@nota 10
+@nota 10 1893
 RIBADÉNÉRIA, au 31 juillet.
 
-@nota 11
-DAN. III, 94. 2Quid enim bonum ejus est, et quid pulchrum ejus, nisi frumentum electorum, et vinum germinans virgines ? ZACH. IX, 17.
+@nota 11 1893
+DAN. III, 94.
 
-@nota 12
+@nota 12 1893
+Quid enim bonum ejus est, et quid pulchrum ejus, nisi frumentum electorum, et vinum germinans virgines ? ZACH. IX, 17.
+
+@nota 13 1893
 Hom. 2e super Missus est, 17.
 
-@nota 13
+@nota 14 1893
 GEN. XXXIX, 12.
 
-@nota 14
+@nota 15 1893
 DAN. XIII.
 
-@nota 15
+@nota 16 1893
 RIBADENERIA, au 13 février.
 
-@nota 16
+@nota 17 1893
 Ibid, au 7 mars.
 
-@nota 17
+@nota 18 1893
 Ibid, au 21 mars.
 
-@nota 18
+@nota 19 1893
 Lettre 22e, à Eustochie, citée dans la Vie des Pères du désert, t. V, p. 263.
 
-@nota 19
+@nota 20 1893
 MATTH. V, 8.

@@ -52,9 +52,9 @@ describe('Vianney, Etapa 1: catálogo e texto francês', () => {
     assert.ok(REG.decisoes.some((d) => d.id === 'V1'));
   });
 
-  test('Etapas 1A e 1B: tomos 1 e 2 revistos por 1883, cada diferença com decisão e registro, nenhuma em dúvida', () => {
+  test('Etapas 1A, 1B e 1C1: tomos 1, 2 e 3 revistos por 1883, cada diferença com decisão e registro, nenhuma em dúvida', () => {
     const RD = path.join(V, 'revisao-1883');
-    for (const tomo of [1, 2]) {
+    for (const tomo of [1, 2, 3]) {
     const acoes = new Set(['A', 'T', 'S', 'M', 'X', 'D']);
     const registro = [];
     for (const f of fs.readdirSync(RD).filter((n) => new RegExp(`^registro-tomo${tomo}(-[a-z])?\\.json$`).test(n))) registro.push(...ler(path.join('revisao-1883', f)).itens);
@@ -95,7 +95,7 @@ describe('Vianney, Etapa 1: catálogo e texto francês', () => {
 
   test('decisão V10: nos tomos revistos, cada nota tem a origem (1883, 1893, projeto), conferida com as listas de notas-tomoN.json', () => {
     const notasDe = (cod) => [...texto(cod).matchAll(/^@nota(?: (\d+)|-sem-chamada) (1883|1893|projeto)\n(.*)$/gm)].map((m) => ({ num: m[1] || 'sem chamada', origem: m[2], texto: m[3] }));
-    for (const tomo of [1, 2]) {
+    for (const tomo of [1, 2, 3]) {
       const N = ler(`revisao-1883/notas-tomo${tomo}.json`);
       const listas = { 1883: N.notas_1883, 1893: N.notas_1893, projeto: N.notas_projeto };
       for (const s of CAT.filter((x) => x.tomo === tomo)) {
@@ -131,6 +131,22 @@ describe('Vianney, Etapa 1: catálogo e texto francês', () => {
     assert.match(texto('v24'), /J’en trouve trois principaux qui sont la prière/);
     assert.match(texto('v30'), /Rodriguez, t\. III, p\. 73\. \(Note du Vénérable\.\)/);
     assert.match(texto('v41'), /Rodriguez rapporte \(p\. 313, tom\. IV\)/);
+    // 1C1 (tomo 3): nota de 1883 que faltava, chamada no lugar de 1883, nota I e notas de 1893 com a sua chamada
+    const v61 = texto('v61');
+    const k61 = v61.match(/je veux qu’il soit mis à mort\[\^(\d+)\]\. Pendant/)[1];
+    assert.match(v61, new RegExp(`^@nota ${k61} 1883\\nPère Le Jeune, t\\. II, page 234\\. \\(Note du Vénérable\\.\\)$`, 'm'));
+    assert.match(texto('v62'), /Une fille\[\^\d+\] ou un garçon\[\^\d+\] ont dépensé/);
+    const N3 = ler('revisao-1883/notas-tomo3.json');
+    const notaI = N3.notas_1883.filter((n) => n.sermao === 'v50' && n.origem_1883 === 'Notes, note I');
+    assert.equal(notaI.length, 1);
+    assert.match(notaI[0].observacao, /v53/);
+    for (const [cod, re] of [['v47', /poignée de foin\[\^\d+\]/], ['v58', /produit la virginité\[\^\d+\]/], ['v51', /l’impératrice Élisabeth\[\^\d+\], femme/], ['v52', /secours du Saint-Esprit\[\^\d+\]\./], ['v55', /mourir martyrs\[\^\d+\]\./]]) {
+      assert.match(texto(cod), re, cod);
+      assert.ok(!/\[\^\?\]/.test(texto(cod)), `${cod}: chamada sem número`);
+    }
+    assert.match(texto('v51'), /comme nous l’avons dit dans la Préface, que le Vénérable se servait de la Vie des Saints de Ribadénéira\.$/m);
+    assert.match(texto('v51'), /qu’ils l’y conduiraient avec eux/);
+    assert.match(texto('v52'), /^@nota-sem-chamada 1893\nMATTH\. XV, 25\.$/m);
   });
 
   test('cada arquivo francês: cabeçalho do código, parágrafos numerados e notas com chamada', () => {
@@ -187,6 +203,7 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.match(REG.etapas.etapa_1.subetapas['1A'].estado, /aprovada/);
     assert.match(REG.etapas.etapa_1.subetapas['1B'].estado, /aprovada/);
     for (const k of ['1C1', '1C2', '1C3']) assert.ok(REG.etapas.etapa_1.subetapas[k], k);
+    assert.match(REG.etapas.etapa_1.subetapas['1C1'].estado, /aguardando aprovação|aprovada/);
     for (const id of ['V2', 'V3', 'V4', 'V5', 'V6', 'V7', 'V8', 'V9', 'V10']) assert.ok(REG.decisoes.some((d) => d.id === id), id);
     const indice = JSON.parse(fs.readFileSync(path.join(RAIZ, 'dados', 'homilias', 'indice.json'), 'utf8'));
     assert.ok(!indice.homilias.some((h) => /vianney/i.test(h.obra || '') || /vianney/i.test(h.id)), 'nenhum sermão de Vianney no índice do site');

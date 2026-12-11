@@ -3,10 +3,10 @@
 @ordem-no-tomo 7
 @edicao-de-referencia 1883
 @texto-de-trabalho transcrição digitada da edição de 1893 (uso interno)
-@conferencia com a edição de 1883: diferenças em colacao-1883.json (revisão pendente)
+@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo3-b.json, revisao-1883/registro-tomo3-c.json, revisao-1883/registro-tomo3.json)
 
 @cabecalho
-15ème DIMANCHE APRÈS LA PENTECÔTE
+QUINZIÈME DIMANCHE APRÈS LA PENTECÔTE
 Sur la pensée de la mort
 
 @epigrafe
@@ -56,22 +56,22 @@ Oh ! que la pensée de la mort est puissante pour nous garantir du péché, et n
 Dites-moi, si cet ambitieux pensait bien à ce moment de la mort, qui lui fera voir tout le néant des grandeurs humaines, pourrait-il bien ne pas faire ces réflexions, que bientôt il sera couvert de terre et foulé aux pieds des passants, n’ayant pour toute marque de grandeur, que ces deux mots : “ Ici repose un tel ? ” O mon Dieu ! que l’homme est aveugle ! Nous lisons dans l’histoire, qu’un homme, pendant toute sa vie, n’avait nullement pensé à son salut ; mais seulement à se divertir et à amasser du bien. Étant près de mourir, il reconnut bien son aveuglement de n’avoir point travaillé à faire une bonne mort. Il recommanda que l’on mît sur sa tombe : “ ici repose l’insensé, qui est sorti de ce monde sans savoir pourquoi le bon Dieu l’y avait mis. ” Si, M.F., tous ces pécheurs qui se raillent de toutes les grâces que le bon Dieu leur fait pour sortir du péché et qui les méprisent ; s’ils pensaient bien que, dans le moment où ils sortiront de ce monde, ces grâces leur seront refusées, et que, le bon Dieu qu’ils ont fui, les fuira à son, tour, et les laissera mourir dans leurs péchés ; dites-moi, auraient-ils le courage de mépriser tant de grâces que le bon Dieu leur présente maintenant pour sauver leur pauvre âme ?
 
 @paragrafo 14
-Ah ! M.F., que de péchés ne se commettraient pas, si l’on avait le bonheur de penser souvent à la mort. C’est pourquoi le Saint-Esprit nous recommande si fort de ne jamais perdre le souvenir de nos fins dernières, parce que nous ne pécherions jamais[^9]. Ce fut encore cette pensée, M.F., qui acheva de convertir saint François de Borgia. Étant encore dans le monde, il se trouvait à la cour d’Espagne, lorsque l’impératrice Élisabeth , femme de Charles-Quint, mourut. Comme on devait l’enterrer dans le tombeau de ses prédécesseurs, qui était à Grenade, l’on donna la conduite de ce corps à François de Borgia. A l’arrivée à Grenade, on voulut faire la cérémonie, et l’on ouvrit le cercueil où était le corps. François de Borgia devait protester que c’était bien le même que l’on avait mis dans le cercueil. Quand on eut découvert ce visage qui avait été si beau, il se trouva tout noir et à demi pourri ; les yeux étaient tout fondus ; il en sortait une odeur insupportable. Alors il dit : “ Oui, je jure que c’est le corps qu’on a mis dans le cercueil, et que c’est celui de la princesse ; mais je ne le reconnais plus. ” Dès ce moment, il fit réflexion sur le néant des grandeurs humaines et combien elles sont peu de chose ; il prit la résolution de quitter le monde, pour ne plus penser qu’à sauver son âme. “ Ah ! disait-il, qu’est devenue la beauté de cette princesse, qui était la plus belle créature du monde ? O mon Dieu ! que l’homme est aveugle de s’attacher à de viles créatures en perdant son âme ! ” Heureuse pensée, M.F., qui lui a valu le ciel !
+Ah ! M.F., que de péchés ne se commettraient pas, si l’on avait le bonheur de penser souvent à la mort. C’est pourquoi le Saint-Esprit nous recommande si fort de ne jamais perdre le souvenir de nos fins dernières, parce que nous ne pécherions jamais[^9]. Ce fut encore cette pensée, M.F., qui acheva de convertir saint François de Borgia. Étant encore dans le monde, il se trouvait à la cour d’Espagne, lorsque l’impératrice Élisabeth[^10], femme de Charles-Quint, mourut. Comme on devait l’enterrer dans le tombeau de ses prédécesseurs, qui était à Grenade, l’on donna la conduite de ce corps à François de Borgia. A l’arrivée à Grenade, on voulut faire la cérémonie, et l’on ouvrit le cercueil où était le corps. François de Borgia devait protester que c’était bien le même que l’on avait mis dans le cercueil. Quand on eut découvert ce visage qui avait été si beau, il se trouva tout noir et à demi pourri ; les yeux étaient tout fondus ; il en sortait une odeur insupportable. Alors il dit : “ Oui, je jure que c’est le corps qu’on a mis dans le cercueil, et que c’est celui de la princesse ; mais je ne le reconnais plus. ” Dès ce moment, il fit réflexion sur le néant des grandeurs humaines et combien elles sont peu de chose ; il prit la résolution de quitter le monde, pour ne plus penser qu’à sauver son âme. “ Ah ! disait-il, qu’est devenue la beauté de cette princesse, qui était la plus belle créature du monde ? O mon Dieu ! que l’homme est aveugle de s’attacher à de viles créatures en perdant son âme ! ” Heureuse pensée, M.F., qui lui a valu le ciel !
 
 @paragrafo 15
-Mais pourquoi est-ce, M.F., que nous oublions cette mort, qui nous ferait toujours tenir prêts à bien mourir ? Hélas ! l’on ne veut pas y penser, l’on meurt sans y avoir pensé, et nous regardons cette mort comme bien éloignée de nous. Le démon ne nous dit pas, comme autrefois, à nos premiers parents : “ Vous ne mourrez pas[^10] ; ” parce que cette tentation serait trop grossière, elle ne tromperait personne ; “ mais, nous dit-il, vous ne mourrez pas si tôt ; ” et par cette illusion, nous renvoyons la pensée de nous convertir à notre dernière maladie, où nous ne serons plus en état de rien faire. C’est ainsi, M.F., que la mort en a tant surpris, et en surprendra tant jusqu’à la fin du monde. C’est cependant cette pensée qui en a tant tiré du péché ; en voici un exemple bien frappant. Il est rapporté dans l’histoire qu’un jeune homme et une jeune fille avaient eu ensemble un commerce infâme. Il arriva que ce jeune homme, passant dans un bois, fut égorgé. Un petit chien qui le suivait, voyant son maître tué, va trouver cette fille, la prend par son tablier, la tirant comme pour lui dire de le suivre. Étonnée de cela, elle suit ce petit chien, qui la mène au lieu où était son maître. Il s’arrêta auprès d’un tas de feuilles. Ayant regardé ce qu’il y avait, elle vit ce pauvre jeune homme tout ensanglanté : des voleurs l’avaient poignardé. Rentrant en elle-même, elle se mit à pleurer, se disant : “ Ah ! malheureuse, si le même sort t’était arrivé, où serais-tu ? hélas ! tu brûlerais en enfer. Peut-être ce jeune homme brûle-t-il maintenant dans les abîmes à cause de toi !... Ah ! malheureuse, comment as-tu pu mener une vie si criminelle ? Ah ! dans quel état est ta pauvre âme !... Mon Dieu ! je vous remercie, de ne m’avoir pas fait servir d’exemple aux autres ! ” Elle quitta le monde, alla s’ensevelir dans un monastère pour toute sa vie, et mourut comme une sainte. Ah ! M.F., combien y a-t-il de pécheurs que de semblables exemples ont convertis ! O mon Dieu ! qu’il faut que nos cœurs soient durs et insensibles pour n’être touchés de rien, et vivre dans le péché, peut-être, sans penser à en sortir !
+Mais pourquoi est-ce, M.F., que nous oublions cette mort, qui nous ferait toujours tenir prêts à bien mourir ? Hélas ! l’on ne veut pas y penser, l’on meurt sans y avoir pensé, et nous regardons cette mort comme bien éloignée de nous. Le démon ne nous dit pas, comme autrefois, à nos premiers parents : “ Vous ne mourrez pas[^11] ; ” parce que cette tentation serait trop grossière, elle ne tromperait personne ; “ mais, nous dit-il, vous ne mourrez pas si tôt ; ” et par cette illusion, nous renvoyons la pensée de nous convertir à notre dernière maladie, où nous ne serons plus en état de rien faire. C’est ainsi, M.F., que la mort en a tant surpris, et en surprendra tant jusqu’à la fin du monde. C’est cependant cette pensée qui en a tant tiré du péché ; en voici un exemple bien frappant. Il est rapporté dans l’histoire qu’un jeune homme et une jeune fille avaient eu ensemble un commerce infâme. Il arriva que ce jeune homme, passant dans un bois, fut égorgé. Un petit chien qui le suivait, voyant son maître tué, va trouver cette fille, la prend par son tablier, la tirant comme pour lui dire de le suivre. Étonnée de cela, elle suit ce petit chien, qui la mène au lieu où était son maître. Il s’arrêta auprès d’un tas de feuilles. Ayant regardé ce qu’il y avait, elle vit ce pauvre jeune homme tout ensanglanté : des voleurs l’avaient poignardé. Rentrant en elle-même, elle se mit à pleurer, se disant : “ Ah ! malheureuse, si le même sort t’était arrivé, où serais-tu ? hélas ! tu brûlerais en enfer. Peut-être ce jeune homme brûle-t-il maintenant dans les abîmes à cause de toi !... Ah ! malheureuse, comment as-tu pu mener une vie si criminelle ? Ah ! dans quel état est ta pauvre âme !... Mon Dieu ! je vous remercie, de ne m’avoir pas fait servir d’exemple aux autres ! ” Elle quitta le monde, alla s’ensevelir dans un monastère pour toute sa vie, et mourut comme une sainte. Ah ! M.F., combien y a-t-il de pécheurs que de semblables exemples ont convertis ! O mon Dieu ! qu’il faut que nos cœurs soient durs et insensibles pour n’être touchés de rien, et vivre dans le péché, peut-être, sans penser à en sortir !
 
 @paragrafo 16
-Hélas ! M.F., il est à craindre que, dans le moment où nous voudrons revenir au bon Dieu, nous ne le puissions pas ; le bon Dieu, en punition de nos péchés, nous aura abandonnés. Je vais vous le montrer dans un exemple. Nous lisons dans l’histoire[^11], qu’un homme avait vécu longtemps dans le désordre. S’étant converti, il retomba au bout de quelque temps dans ses anciens péchés. Ses amis, qui en étaient bien chagrinés, firent tout ce qu’ils purent pour le ramener au bon Dieu ; il leur promettait toujours et n’en faisait rien. Ils lui dirent qu’il y avait une retraite dans la paroisse voisine ; qu’ils l’y conduiraient avec eux, et qu’il devait s’y préparer. L’autre, qui depuis longtemps se moquait de Dieu et de tous leurs conseils, leur répondit en riant, que oui ; qu’ils n’avaient qu’à venir le prendre le matin du jour où elle devait commencer, et qu’ils partiraient tous ensemble. Les autres ne manquèrent pas d’aller le trouver, dans l’espérance de le ramener au bon Dieu ; mais en entrant, ils le virent étendu au milieu de sa maison : il était mort, la nuit, de mort subite sans avoir eu le temps ni de se confesser, ni de donner le moindre signe de repentir. Hélas ! M.F., où alla cette pauvre âme qui avait tant méprisé les grâces du bon Dieu ?
+Hélas ! M.F., il est à craindre que, dans le moment où nous voudrons revenir au bon Dieu, nous ne le puissions pas ; le bon Dieu, en punition de nos péchés, nous aura abandonnés. Je vais vous le montrer dans un exemple. Nous lisons dans l’histoire[^12], qu’un homme avait vécu longtemps dans le désordre. S’étant converti, il retomba au bout de quelque temps dans ses anciens péchés. Ses amis, qui en étaient bien chagrinés, firent tout ce qu’ils purent pour le ramener au bon Dieu ; il leur promettait toujours et n’en faisait rien. Ils lui dirent qu’il y avait une retraite dans la paroisse voisine ; qu’ils l’y conduiraient avec eux, et qu’il devait s’y préparer. L’autre, qui depuis longtemps se moquait de Dieu et de tous leurs conseils, leur répondit en riant, que oui ; qu’ils n’avaient qu’à venir le prendre le matin du jour où elle devait commencer, et qu’ils partiraient tous ensemble. Les autres ne manquèrent pas d’aller le trouver, dans l’espérance de le ramener au bon Dieu ; mais en entrant, ils le virent étendu au milieu de sa maison : il était mort, la nuit, de mort subite sans avoir eu le temps ni de se confesser, ni de donner le moindre signe de repentir. Hélas ! M.F., où alla cette pauvre âme qui avait tant méprisé les grâces du bon Dieu ?
 
 @paragrafo 17
-II. – Nous avons dit qu’il est très utile de penser souvent à la mort : 1° pour nous faire éviter le péché et nous faire expier ceux que nous avons eu le malheur de commettre, et 2° pour nous détacher de la vie. Saint Augustin nous dit qu’il ne faut pas seulement penser à la mort des martyrs, chez qui, par une grâce admirable, la peine du péché est devenue comme un instrument de mérite, mais à la mort de tous les hommes. Cette pensée de la mort serait pour nous un des plus puissants moyens de salut, et un des plus grands remèdes à nos maux, si nous en savions tirer les avantages que la miséricorde divine veut nous procurer par le châtiment que sa justice exige de nous. Nous ne sommes condamnés à mourir que parce que nous avons péché[^12] ; mais il nous suffirait, pour ne plus pécher, de bien penser à la mort ; comme nous dit l’Esprit-Saint[^13].
+II. – Nous avons dit qu’il est très utile de penser souvent à la mort : 1° pour nous faire éviter le péché et nous faire expier ceux que nous avons eu le malheur de commettre, et 2° pour nous détacher de la vie. Saint Augustin nous dit qu’il ne faut pas seulement penser à la mort des martyrs, chez qui, par une grâce admirable, la peine du péché est devenue comme un instrument de mérite, mais à la mort de tous les hommes. Cette pensée de la mort serait pour nous un des plus puissants moyens de salut, et un des plus grands remèdes à nos maux, si nous en savions tirer les avantages que la miséricorde divine veut nous procurer par le châtiment que sa justice exige de nous. Nous ne sommes condamnés à mourir que parce que nous avons péché[^13] ; mais il nous suffirait, pour ne plus pécher, de bien penser à la mort ; comme nous dit l’Esprit-Saint[^14].
 
 @paragrafo 18
 Nous disons, M.F., que la pensée de la mort produit en nous trois effets : 1° elle nous détache du monde 2° elle arrête nos passions ; 3° elle nous engage à mener une vie plus sainte. Si le monde, M.F., peut nous tromper pendant quelque temps, cela certainement ne durera pas toujours ; car il est sûr que toutes les choses du monde n’ont pas grande force contre la pensée de la mort. Si nous pensons que, dans quelques moments ; nous aurons dit adieu à la vie pour n’y reparaître jamais ! L’homme qui a la mort toujours présente à l’esprit ne peut se regarder que comme un voyageur sur la terre, qui ne fait qu’y passer, et qui laisse sans peine tout ce qu’il rencontre, parce qu’il tend à un autre terme et qu’il avance vers une autre patrie. Telle fut, M. F :, la disposition de saint Jérôme : comme il voyait qu’une fois mort il ne pourrait plus animer ses disciples par ses exemples de secrètes vertus, il voulut, en mourant, leur laisser de saintes instructions : “ Mes enfants, leur dit-il, si vous voulez, comme moi, ne rien regretter à la mort, accoutumez-vous à vous détacher de tout pendant la vie. Voulez-vous encore ne rien craindre dans ce terrible moment ? N’aimez rien de ce, qu’il vous faudra quitter. Quand on est bien détrompé du monde et de toutes ses illusions, qu’on a méprisé ses biens, ses fausses douceurs et ses folles promesses ; quand on n’a pas mis sa félicité dans la jouissance des créatures, l’on n’a point de peine à les quitter et à s’en séparer pour toujours. ” O heureux état, s’écriait ce grand saint, que celui d’un homme, qui, plein d’une juste confiance en Dieu, ne se trouve retenu par aucun attachement au monde et aux biens de la terre ! Voilà, M.F., les dispositions auxquelles nous conduit la pensée de la mort.
 
 @paragrafo 19
-Le second effet que la pensée de la mort produit en nous, c’est d’arrêter nos passions. Oui, M.F., si nous sommes tentés, nous n’avons qu’à penser vite à la mort, et de suite, nous sentirons tomber la passion : c’était la pratique des saints. Saint Paul nous dit qu’il meurt tous les jours[^14]. Notre-Seigneur étant encore sur la terre, parlait souvent de sa passion[^15]. Sainte Marie Égyptienne étant tentée, pensait vite à la mort ; et de suite, la tentation la quittait[^16]. Saint Jérôme ne perdait pas plus cette pensée que la respiration. Il est rapporté dans la Vie des Pères du désert, qu’un solitaire qui avait vécu quelque temps dans le grand monde, étant touché de la grâce, alla s’ensevelir dans un désert. Le démon ne cessa de lui rappeler la jeune personne pour laquelle il avait eu un amour criminel. Un moment avant qu’elle mourût, Dieu le lui fit connaître. Il sort de sa solitude, il va la voir : elle était prête à être mise en terre ; il s’approche du cercueil, lui découvre le visage, prend dans son mouchoir un abcès qui sortait de sa bouche. Après cela, il retourne dans son désert, et toutes les fois qu’il était tenté, il prenait ce mouchoir et se disait à lui-même, en se représentant les ordures de cette pauvre créature : “ Insensé que tu es, voilà la douce faveur de l’objet que tu as tant aimé aux dépens de ton âme ; si à présent, tu ne peux supporter cette horrible puanteur qui est sortie du corps de cette créature, quelle n’a donc, pas été ta, folie de l’avoir aimée pendant sa vie, au préjudice de ton salut. ; mais quel serait ton aveuglement que d’y penser encore après sa mort ! ” Saint Augustin nous dit que quand il se sentait violemment porté au mal, la seule chose qui le retenait, c’était de penser qu’un jour il mourrait, et qu’après sa mort, il serait jugé. “ Je disais souvent à mon cher ami Alype, lorsque je m’entretenais avec lui de ce qui devait faire le différent partage des bons et des méchants, je lui avouais que, malgré tout ce que pouvaient me dire autrefois les impies, j’ai toujours cru, qu’à l’heure de notre mort, le bon Dieu nous fera rendre compte de tout le mal que nous aurons fait pendant notre vie[^17]. ”
+Le second effet que la pensée de la mort produit en nous, c’est d’arrêter nos passions. Oui, M.F., si nous sommes tentés, nous n’avons qu’à penser vite à la mort, et de suite, nous sentirons tomber la passion : c’était la pratique des saints. Saint Paul nous dit qu’il meurt tous les jours[^15]. Notre-Seigneur étant encore sur la terre, parlait souvent de sa passion[^16]. Sainte Marie Égyptienne étant tentée, pensait vite à la mort ; et de suite, la tentation la quittait[^17]. Saint Jérôme ne perdait pas plus cette pensée que la respiration. Il est rapporté dans la Vie des Pères du désert, qu’un solitaire qui avait vécu quelque temps dans le grand monde, étant touché de la grâce, alla s’ensevelir dans un désert. Le démon ne cessa de lui rappeler la jeune personne pour laquelle il avait eu un amour criminel. Un moment avant qu’elle mourût, Dieu le lui fit connaître. Il sort de sa solitude, il va la voir : elle était prête à être mise en terre ; il s’approche du cercueil, lui découvre le visage, prend dans son mouchoir un abcès qui sortait de sa bouche. Après cela, il retourne dans son désert, et toutes les fois qu’il était tenté, il prenait ce mouchoir et se disait à lui-même, en se représentant les ordures de cette pauvre créature : “ Insensé que tu es, voilà la douce faveur de l’objet que tu as tant aimé aux dépens de ton âme ; si à présent, tu ne peux supporter cette horrible puanteur qui est sortie du corps de cette créature, quelle n’a donc, pas été ta, folie de l’avoir aimée pendant sa vie, au préjudice de ton salut. ; mais quel serait ton aveuglement que d’y penser encore après sa mort ! ” Saint Augustin nous dit que quand il se sentait violemment porté au mal, la seule chose qui le retenait, c’était de penser qu’un jour il mourrait, et qu’après sa mort, il serait jugé. “ Je disais souvent à mon cher ami Alype, lorsque je m’entretenais avec lui de ce qui devait faire le différent partage des bons et des méchants, je lui avouais que, malgré tout ce que pouvaient me dire autrefois les impies, j’ai toujours cru, qu’à l’heure de notre mort, le bon Dieu nous fera rendre compte de tout le mal que nous aurons fait pendant notre vie[^18]. ”
 
 @paragrafo 20
 Il est rapporté dans l’histoire des Pères du désert, qu’un jeune solitaire disait à un ancien : “ Mon père, que faut-il faire quand je suis tenté, surtout contre la sainte vertu de pureté ? ” – “ Mon fils, lui dit le saint, pensez vite à la mort et aux tourments réservés aux impudiques dans les enfers, et vous êtes sûr que cette pensée chassera le démon. ” Saint Jean Climaque nous dit qu’un solitaire qui avait toujours la pensée de la mort gravée dans son esprit, quand le démon voulait le tenter pour le porter à se relâcher, s’écriait : “ Ah ! malheureux, voilà que tu vas mourir, et tu n’as encore rien fait pour être présenté au bon Dieu. ” Oui, M.F., une personne qui veut sauver son âme, ne doit jamais perdre le souvenir de la mort.
@@ -88,56 +88,56 @@ Que conclure de tout cela ? M.F., le voici : c’est que si nous pensons souvent
 @paragrafo 24
 Heureux, M.F., celui qui sera toujours prêt ! C’est le bonheur que je vous souhaite !...
 
-@nota 1
+@nota 1 1893
 Nous lisons dans l’évangile de la Messe la résurrection de la fille de Jaïre, le XXIIIe dimanche après la Pentecôte ; celle du fils de la veuve de Naïm, le jeudi de la IVe semaine de Carême et le XVe dimanche après la Pentecôte ; celle de Lazare, le vendredi de la IVe semaine de Carême.
 
-@nota 2
+@nota 2 1893
 MARC. V, 42.
 
-@nota 3
+@nota 3 1893
 LUC. VII, 12.
 
-@nota 4
+@nota 4 1893
 JOAN. XI.
 
-@nota 5
+@nota 5 1893
 MARC. XIII, 33.
 
-@nota 6
+@nota 6 1893
 ECCLI. XII, 5.
 
-@nota 7
+@nota 7 1893
 Voir Ribadeneira au 10 janvier
 
-@nota 8
+@nota 8 1893
 I COR, III, 16 ; VI, 19.
 
-@nota 9
+@nota 9 1893
 ECCLI. VII, 40.
 
-@nota 10
+@nota 10 1893
+Isabelle, et non Elisabeth. Mais nous ferons remarquer que Ribadénéira dans sa Vie de S. François de Borgia, au 3O septembre, appelle l’impératrice Élisabeth. Le lecteur sait, comme nous l’avons dit dans la Préface, que le Vénérable se servait de la Vie des Saints de Ribadénéira.
+
+@nota 11 1893
 GEN. III, 4.
 
-@nota 11
+@nota 12 1893
 Le Saint a déjà raconté cet épisode dans un autre sermon.
 
-@nota 12
+@nota 13 1893
 Per unum hominem peccatum in hunc mundum intravit, et per peccatum. ROM. V, 12.
 
-@nota 13
+@nota 14 1893
 ECCLI. VII, 40.
 
-@nota 14
+@nota 15 1893
 I COR,  XV, 31.
 
-@nota 15
+@nota 16 1893
 MATTH. XVI, 21 ETC.
 
-@nota 16
+@nota 17 1893
 Vie des Pères du désert, t. V. Saint Zozime et Saint Marie Egyptienne.
 
-@nota 17
+@nota 18 1893
 Conf. Lib. VI, cap. XVI.
-
-@nota-sem-chamada
-Isabelle, et non Elisabeth. Mais nous ferons remarquer que Ribadénéira dans sa Vie de S. François de Borgia, au 3O septembre, appelle l’impératrice Élisabeth. Le lecteur sait, comme nous l’avons dit dans la Préface, que le Vénérable se servait de la Vie des Saints de Ribadénéira.

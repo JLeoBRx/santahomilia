@@ -2458,9 +2458,13 @@
    "codigo": "v45",
    "tomo": 3,
    "ordem_no_tomo": 1,
-   "ocasiao": "12ème DIMANCHE APRÈS LA PENTECÔTE",
+   "ocasiao": "DOUZIÈME DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur le premier Commandement de Dieu",
    "cabecalho": [
+    "DOUZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le premier Commandement de Dieu"
+   ],
+   "cabecalho_1893": [
     "12ème DIMANCHE APRÈS LA PENTECÔTE",
     "Sur le premier Commandement de Dieu",
     "(PREMIER SERMON)"
@@ -2477,7 +2481,7 @@
    ],
    "paragrafos": 27,
    "notas": 44,
-   "palavras": 7245,
+   "palavras": 7248,
    "arquivo": "homilias/vianney/frances/v45",
    "colacao_1883": {
     "cobertura": 99.8,
@@ -2487,15 +2491,37 @@
      "trecho-divergente": 2,
      "variante": 2
     }
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 43
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json"
+    ],
+    "diferencas_conferidas": 10,
+    "trocadas": 6,
+    "mantidas_ruido_do_ocr": 4,
+    "agrupadas": 0,
+    "em_duvida": 0
    }
   },
   {
    "codigo": "v46",
    "tomo": 3,
    "ordem_no_tomo": 2,
-   "ocasiao": "12ème DIMANCHE APRÈS LA PENTECÔTE",
+   "ocasiao": "DOUZIÈME DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur le premier Commandement de Dieu",
    "cabecalho": [
+    "DOUZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le premier Commandement de Dieu",
+    "(Deuxième Sermon)"
+   ],
+   "cabecalho_1893": [
     "12ème DIMANCHE APRÈS LA PENTECÔTE",
     "Sur le premier Commandement de Dieu",
     "(DEUXIÈME SERMON)"
@@ -2512,7 +2538,7 @@
    ],
    "paragrafos": 30,
    "notas": 30,
-   "palavras": 8048,
+   "palavras": 8049,
    "arquivo": "homilias/vianney/frances/v46",
    "colacao_1883": {
     "cobertura": 100.0,
@@ -2522,15 +2548,37 @@
      "trecho-divergente": 1,
      "variante": 2
     }
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 29
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json"
+    ],
+    "diferencas_conferidas": 6,
+    "trocadas": 4,
+    "mantidas_ruido_do_ocr": 2,
+    "agrupadas": 0,
+    "em_duvida": 0
    }
   },
   {
    "codigo": "v47",
    "tomo": 3,
    "ordem_no_tomo": 3,
-   "ocasiao": "12ème DIMANCHE APRÈS LA PENTECÔTE",
-   "titulo": "Sur l’amour du prochain.",
+   "ocasiao": "DOUZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur l’amour du prochain",
    "cabecalho": [
+    "DOUZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "(Troisième Sermon)",
+    "Sur l’amour du prochain"
+   ],
+   "cabecalho_1893": [
     "12ème DIMANCHE APRÈS LA PENTECÔTE",
     "(TROISIÈME SERMON)",
     "Sur l’amour du prochain."
@@ -2546,7 +2594,7 @@
     37
    ],
    "paragrafos": 22,
-   "notas": 15,
+   "notas": 16,
    "palavras": 7179,
    "arquivo": "homilias/vianney/frances/v47",
    "colacao_1883": {
@@ -2557,15 +2605,35 @@
      "trecho-divergente": 1,
      "variante-pequena": 2
     }
+   },
+   "notas_por_origem": {
+    "1893": 16
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json"
+    ],
+    "diferencas_conferidas": 10,
+    "trocadas": 8,
+    "mantidas_ruido_do_ocr": 2,
+    "agrupadas": 0,
+    "em_duvida": 0
    }
   },
   {
    "codigo": "v48",
    "tomo": 3,
    "ordem_no_tomo": 4,
-   "ocasiao": "13ème DIMANCHE APRÈS LA PENTECÔTE",
+   "ocasiao": "TREIZIÈME DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur l’Absolution",
    "cabecalho": [
+    "TREIZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Absolution"
+   ],
+   "cabecalho_1893": [
     "13ème DIMANCHE APRÈS LA PENTECÔTE",
     "Sur l’Absolution"
    ],
@@ -2581,7 +2649,7 @@
    ],
    "paragrafos": 20,
    "notas": 16,
-   "palavras": 7153,
+   "palavras": 7145,
    "arquivo": "homilias/vianney/frances/v48",
    "colacao_1883": {
     "cobertura": 99.5,
@@ -2592,15 +2660,36 @@
      "variante": 4,
      "variante-pequena": 4
     }
+   },
+   "notas_por_origem": {
+    "1883": 2,
+    "1893": 14
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json"
+    ],
+    "diferencas_conferidas": 10,
+    "trocadas": 7,
+    "mantidas_ruido_do_ocr": 2,
+    "agrupadas": 1,
+    "em_duvida": 0
    }
   },
   {
    "codigo": "v49",
    "tomo": 3,
    "ordem_no_tomo": 5,
-   "ocasiao": "13ème DIMANCHE APRÈS LA PENTECÔTE",
-   "titulo": "Sur le service de Dieu.",
+   "ocasiao": "QUATORZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur le service de Dieu",
    "cabecalho": [
+    "QUATORZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le service de Dieu"
+   ],
+   "cabecalho_1893": [
     "13ème DIMANCHE APRÈS LA PENTECÔTE",
     "Sur le service de Dieu."
    ],
@@ -2616,7 +2705,7 @@
    ],
    "paragrafos": 20,
    "notas": 23,
-   "palavras": 7156,
+   "palavras": 7155,
    "arquivo": "homilias/vianney/frances/v49",
    "colacao_1883": {
     "cobertura": 99.9,
@@ -2627,15 +2716,36 @@
      "variante": 2,
      "variante-pequena": 1
     }
+   },
+   "notas_por_origem": {
+    "1883": 2,
+    "1893": 21
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json"
+    ],
+    "diferencas_conferidas": 8,
+    "trocadas": 7,
+    "mantidas_ruido_do_ocr": 1,
+    "agrupadas": 0,
+    "em_duvida": 0
    }
   },
   {
    "codigo": "v50",
    "tomo": 3,
    "ordem_no_tomo": 6,
-   "ocasiao": "14ème DIMANCHE APRÈS LA PENTECÔTE",
+   "ocasiao": "QUATORZIÈME DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur le Monde",
    "cabecalho": [
+    "QUATORZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le Monde"
+   ],
+   "cabecalho_1893": [
     "14ème DIMANCHE APRÈS LA PENTECÔTE",
     "Sur le Monde"
    ],
@@ -2651,7 +2761,7 @@
    ],
    "paragrafos": 16,
    "notas": 11,
-   "palavras": 7389,
+   "palavras": 7390,
    "arquivo": "homilias/vianney/frances/v50",
    "colacao_1883": {
     "cobertura": 100.1,
@@ -2662,15 +2772,36 @@
      "variante": 4,
      "variante-pequena": 1
     }
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 10
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json"
+    ],
+    "diferencas_conferidas": 11,
+    "trocadas": 5,
+    "mantidas_ruido_do_ocr": 5,
+    "agrupadas": 1,
+    "em_duvida": 0
    }
   },
   {
    "codigo": "v51",
    "tomo": 3,
    "ordem_no_tomo": 7,
-   "ocasiao": "15ème DIMANCHE APRÈS LA PENTECÔTE",
+   "ocasiao": "QUINZIÈME DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur la pensée de la mort",
    "cabecalho": [
+    "QUINZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la pensée de la mort"
+   ],
+   "cabecalho_1893": [
     "15ème DIMANCHE APRÈS LA PENTECÔTE",
     "Sur la pensée de la mort"
    ],
@@ -2684,9 +2815,9 @@
     70,
     79
    ],
-   "paragrafos": 26,
-   "notas": 17,
-   "palavras": 6871,
+   "paragrafos": 24,
+   "notas": 18,
+   "palavras": 6858,
    "arquivo": "homilias/vianney/frances/v51",
    "colacao_1883": {
     "cobertura": 99.4,
@@ -2698,15 +2829,35 @@
      "variante": 2,
      "variante-pequena": 1
     }
+   },
+   "notas_por_origem": {
+    "1893": 18
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json"
+    ],
+    "diferencas_conferidas": 16,
+    "trocadas": 10,
+    "mantidas_ruido_do_ocr": 6,
+    "agrupadas": 0,
+    "em_duvida": 0
    }
   },
   {
    "codigo": "v52",
    "tomo": 3,
    "ordem_no_tomo": 8,
-   "ocasiao": "16ème DIMANCHE APRÈS LA PENTECÔTE",
+   "ocasiao": "SEIZIÈME DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur l’Humilité",
    "cabecalho": [
+    "SEIZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Humilité"
+   ],
+   "cabecalho_1893": [
     "16ème DIMANCHE APRÈS LA PENTECÔTE",
     "Sur l’Humilité"
    ],
@@ -2721,8 +2872,8 @@
     88
    ],
    "paragrafos": 19,
-   "notas": 37,
-   "palavras": 5567,
+   "notas": 38,
+   "palavras": 5568,
    "arquivo": "homilias/vianney/frances/v52",
    "colacao_1883": {
     "cobertura": 99.4,
@@ -2733,15 +2884,36 @@
      "variante": 2,
      "variante-pequena": 1
     }
+   },
+   "notas_por_origem": {
+    "1883": 3,
+    "1893": 36
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json"
+    ],
+    "diferencas_conferidas": 7,
+    "trocadas": 7,
+    "mantidas_ruido_do_ocr": 0,
+    "agrupadas": 0,
+    "em_duvida": 0
    }
   },
   {
    "codigo": "v53",
    "tomo": 3,
    "ordem_no_tomo": 9,
-   "ocasiao": "17ème DIMANCHE APRÈS LA PENTECÔTE",
+   "ocasiao": "DIX-SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur l’amour de Dieu",
    "cabecalho": [
+    "DIX-SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’amour de Dieu"
+   ],
+   "cabecalho_1893": [
     "17ème DIMANCHE APRÈS LA PENTECÔTE",
     "Sur l’amour de Dieu"
    ],
@@ -2757,7 +2929,7 @@
    ],
    "paragrafos": 22,
    "notas": 15,
-   "palavras": 6600,
+   "palavras": 6603,
    "arquivo": "homilias/vianney/frances/v53",
    "colacao_1883": {
     "cobertura": 99.9,
@@ -2768,15 +2940,36 @@
      "variante": 6,
      "variante-pequena": 1
     }
+   },
+   "notas_por_origem": {
+    "1893": 15
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json"
+    ],
+    "diferencas_conferidas": 13,
+    "trocadas": 7,
+    "mantidas_ruido_do_ocr": 5,
+    "agrupadas": 1,
+    "em_duvida": 0
    }
   },
   {
    "codigo": "v54",
    "tomo": 3,
    "ordem_no_tomo": 10,
-   "ocasiao": "17ème DIMANCHE APRÈS LA PENTECÔTE",
+   "ocasiao": "DIX-SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur la Charité",
    "cabecalho": [
+    "DIX-SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la Charité",
+    "(Fragments)"
+   ],
+   "cabecalho_1893": [
     "17ème DIMANCHE APRÈS LA PENTECÔTE",
     "Sur la Charité",
     "(FRAGMENTS)"
@@ -2803,15 +2996,36 @@
      "trecho-divergente": 1,
      "variante": 6
     }
+   },
+   "notas_por_origem": {
+    "1883": 3,
+    "1893": 18
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json"
+    ],
+    "diferencas_conferidas": 10,
+    "trocadas": 6,
+    "mantidas_ruido_do_ocr": 4,
+    "agrupadas": 0,
+    "em_duvida": 0
    }
   },
   {
    "codigo": "v55",
    "tomo": 3,
    "ordem_no_tomo": 11,
-   "ocasiao": "17ème DIMANCHE APRÈS LA PENTECÔTE",
+   "ocasiao": "DIX-SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur la pureté",
    "cabecalho": [
+    "DIX-SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la pureté"
+   ],
+   "cabecalho_1893": [
     "17ème DIMANCHE APRÈS LA PENTECÔTE",
     "Sur la pureté"
    ],
@@ -2826,8 +3040,8 @@
     118
    ],
    "paragrafos": 29,
-   "notas": 20,
-   "palavras": 6679,
+   "notas": 21,
+   "palavras": 6680,
    "arquivo": "homilias/vianney/frances/v55",
    "colacao_1883": {
     "cobertura": 99.6,
@@ -2838,15 +3052,35 @@
      "variante": 9,
      "variante-pequena": 1
     }
+   },
+   "notas_por_origem": {
+    "1893": 21
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json"
+    ],
+    "diferencas_conferidas": 10,
+    "trocadas": 5,
+    "mantidas_ruido_do_ocr": 3,
+    "agrupadas": 2,
+    "em_duvida": 0
    }
   },
   {
    "codigo": "v56",
    "tomo": 3,
    "ordem_no_tomo": 12,
-   "ocasiao": "18ème DIMANCHE APRÈS LA PENTECÔTE",
+   "ocasiao": "DIX-HUITIÈME DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur la Tiédeur",
    "cabecalho": [
+    "DIX-HUITIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la Tiédeur"
+   ],
+   "cabecalho_1893": [
     "18ème DIMANCHE APRÈS LA PENTECÔTE",
     "Sur la Tiédeur"
    ],
@@ -2862,7 +3096,7 @@
    ],
    "paragrafos": 22,
    "notas": 3,
-   "palavras": 6782,
+   "palavras": 6784,
    "arquivo": "homilias/vianney/frances/v56",
    "colacao_1883": {
     "cobertura": 99.5,
@@ -2873,15 +3107,36 @@
      "variante": 3,
      "variante-pequena": 1
     }
+   },
+   "notas_por_origem": {
+    "1883": 2,
+    "1893": 1
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json"
+    ],
+    "diferencas_conferidas": 8,
+    "trocadas": 6,
+    "mantidas_ruido_do_ocr": 2,
+    "agrupadas": 0,
+    "em_duvida": 0
    }
   },
   {
    "codigo": "v57",
    "tomo": 3,
    "ordem_no_tomo": 13,
-   "ocasiao": "18ème DIMANCHE APRÈS LA PENTECÔTE",
+   "ocasiao": "DIX-HUITIÈME DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur l’Envie",
    "cabecalho": [
+    "DIX-HUITIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Envie"
+   ],
+   "cabecalho_1893": [
     "18ème DIMANCHE APRÈS LA PENTECÔTE",
     "Sur l’Envie"
    ],
@@ -2908,15 +3163,36 @@
      "trecho-divergente": 1,
      "variante-pequena": 1
     }
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 31
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json"
+    ],
+    "diferencas_conferidas": 8,
+    "trocadas": 4,
+    "mantidas_ruido_do_ocr": 4,
+    "agrupadas": 0,
+    "em_duvida": 0
    }
   },
   {
    "codigo": "v58",
    "tomo": 3,
    "ordem_no_tomo": 14,
-   "ocasiao": "19ème DIMANCHE APRÈS LA PENTECÔTE",
+   "ocasiao": "DIX-NEUVIÈME DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur l’Impureté",
    "cabecalho": [
+    "DIX-NEUVIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Impureté"
+   ],
+   "cabecalho_1893": [
     "19ème DIMANCHE APRÈS LA PENTECÔTE",
     "Sur l’Impureté"
    ],
@@ -2931,8 +3207,8 @@
     149
    ],
    "paragrafos": 28,
-   "notas": 19,
-   "palavras": 6495,
+   "notas": 20,
+   "palavras": 6496,
    "arquivo": "homilias/vianney/frances/v58",
    "colacao_1883": {
     "cobertura": 99.5,
@@ -2943,15 +3219,35 @@
      "variante": 1,
      "variante-pequena": 1
     }
+   },
+   "notas_por_origem": {
+    "1893": 20
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json"
+    ],
+    "diferencas_conferidas": 6,
+    "trocadas": 3,
+    "mantidas_ruido_do_ocr": 3,
+    "agrupadas": 0,
+    "em_duvida": 0
    }
   },
   {
    "codigo": "v59",
    "tomo": 3,
    "ordem_no_tomo": 15,
-   "ocasiao": "20ème DIMANCHE APRÈS LA PENTECÔTE",
-   "titulo": "Devoirs des parents envers les enfants",
+   "ocasiao": "VINGTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Devoir des parents envers les enfants",
    "cabecalho": [
+    "VINGTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Devoir des parents envers les enfants"
+   ],
+   "cabecalho_1893": [
     "20ème DIMANCHE APRÈS LA PENTECÔTE",
     "Devoirs des parents envers les enfants"
    ],
@@ -2967,7 +3263,7 @@
    ],
    "paragrafos": 27,
    "notas": 7,
-   "palavras": 7436,
+   "palavras": 7435,
    "arquivo": "homilias/vianney/frances/v59",
    "colacao_1883": {
     "cobertura": 99.9,
@@ -2978,15 +3274,35 @@
      "variante": 2,
      "variante-pequena": 1
     }
+   },
+   "notas_por_origem": {
+    "1893": 7
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json"
+    ],
+    "diferencas_conferidas": 8,
+    "trocadas": 6,
+    "mantidas_ruido_do_ocr": 2,
+    "agrupadas": 0,
+    "em_duvida": 0
    }
   },
   {
    "codigo": "v60",
    "tomo": 3,
    "ordem_no_tomo": 16,
-   "ocasiao": "20ème DIMANCHE APRÈS LA PENTECÔTE",
+   "ocasiao": "VINGTIÈME DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur l’Ivrognerie",
    "cabecalho": [
+    "VINGTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Ivrognerie"
+   ],
+   "cabecalho_1893": [
     "20ème DIMANCHE APRÈS LA PENTECÔTE",
     "Sur l’Ivrognerie"
    ],
@@ -3002,7 +3318,7 @@
    ],
    "paragrafos": 25,
    "notas": 18,
-   "palavras": 6880,
+   "palavras": 6881,
    "arquivo": "homilias/vianney/frances/v60",
    "colacao_1883": {
     "cobertura": 100.0,
@@ -3014,15 +3330,36 @@
      "variante": 2,
      "variante-pequena": 1
     }
+   },
+   "notas_por_origem": {
+    "1883": 4,
+    "1893": 14
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json"
+    ],
+    "diferencas_conferidas": 7,
+    "trocadas": 5,
+    "mantidas_ruido_do_ocr": 2,
+    "agrupadas": 0,
+    "em_duvida": 0
    }
   },
   {
    "codigo": "v61",
    "tomo": 3,
    "ordem_no_tomo": 17,
-   "ocasiao": "21ème DIMANCHE APRÈS LA PENTECÔTE",
-   "titulo": "Sur la colère",
+   "ocasiao": "XXIe DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur la Colère",
    "cabecalho": [
+    "XXIe DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la Colère"
+   ],
+   "cabecalho_1893": [
     "21ème DIMANCHE APRÈS LA PENTECÔTE",
     "Sur la colère"
    ],
@@ -3037,7 +3374,7 @@
     180
    ],
    "paragrafos": 24,
-   "notas": 30,
+   "notas": 31,
    "palavras": 6696,
    "arquivo": "homilias/vianney/frances/v61",
    "colacao_1883": {
@@ -3049,15 +3386,36 @@
      "trecho-divergente": 2,
      "variante": 2
     }
+   },
+   "notas_por_origem": {
+    "1883": 3,
+    "1893": 28
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json"
+    ],
+    "diferencas_conferidas": 11,
+    "trocadas": 8,
+    "mantidas_ruido_do_ocr": 3,
+    "agrupadas": 0,
+    "em_duvida": 0
    }
   },
   {
    "codigo": "v62",
    "tomo": 3,
    "ordem_no_tomo": 18,
-   "ocasiao": "22ème DIMANCHE APRÈS LA PENTECÔTE",
-   "titulo": "Sur la restitution",
+   "ocasiao": "XXIIe DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur la Restitution",
    "cabecalho": [
+    "XXIIe DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la Restitution"
+   ],
+   "cabecalho_1893": [
     "22ème DIMANCHE APRÈS LA PENTECÔTE",
     "Sur la restitution"
    ],
@@ -3073,7 +3431,7 @@
    ],
    "paragrafos": 19,
    "notas": 23,
-   "palavras": 6440,
+   "palavras": 6441,
    "arquivo": "homilias/vianney/frances/v62",
    "colacao_1883": {
     "cobertura": 99.6,
@@ -3084,15 +3442,36 @@
      "trecho-divergente": 2,
      "variante": 4
     }
+   },
+   "notas_por_origem": {
+    "1883": 13,
+    "1893": 10
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json"
+    ],
+    "diferencas_conferidas": 16,
+    "trocadas": 7,
+    "mantidas_ruido_do_ocr": 9,
+    "agrupadas": 0,
+    "em_duvida": 0
    }
   },
   {
    "codigo": "v63",
    "tomo": 3,
    "ordem_no_tomo": 19,
-   "ocasiao": "23ème DIMANCHE APRÈS LA PENTECÔTE",
+   "ocasiao": "XXIIIe DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur la mort du juste",
    "cabecalho": [
+    "XXIIIe DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la mort du juste"
+   ],
+   "cabecalho_1893": [
     "23ème DIMANCHE APRÈS LA PENTECÔTE",
     "Sur la mort du juste"
    ],
@@ -3108,7 +3487,7 @@
    ],
    "paragrafos": 16,
    "notas": 29,
-   "palavras": 5385,
+   "palavras": 5389,
    "arquivo": "homilias/vianney/frances/v63",
    "colacao_1883": {
     "cobertura": 100.3,
@@ -3118,6 +3497,23 @@
      "trecho-divergente": 1,
      "variante": 3
     }
+   },
+   "notas_por_origem": {
+    "1883": 3,
+    "1893": 26
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json"
+    ],
+    "diferencas_conferidas": 12,
+    "trocadas": 9,
+    "mantidas_ruido_do_ocr": 3,
+    "agrupadas": 0,
+    "em_duvida": 0
    }
   },
   {

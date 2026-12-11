@@ -3,10 +3,10 @@
 @ordem-no-tomo 9
 @edicao-de-referencia 1883
 @texto-de-trabalho transcrição digitada da edição de 1893 (uso interno)
-@conferencia com a edição de 1883: diferenças em colacao-1883.json (revisão pendente)
+@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo3-b.json, revisao-1883/registro-tomo3-c.json, revisao-1883/registro-tomo3.json)
 
 @cabecalho
-17ème DIMANCHE APRÈS LA PENTECÔTE
+DIX-SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE
 Sur l’amour de Dieu
 
 @epigrafe
@@ -80,47 +80,47 @@ Voyez encore saint Ignace, martyr, évêque d’Antioche, qui fut condamné, par
 @paragrafo 22
 Que faut-il conclure de tout cela, M.F., sinon que tout notre bonheur sur la terre est de nous attacher, à Dieu ? C’est-à-dire, il faut que, dans tout ce que nous faisons, le bon Dieu soit l’unique but ; puisque nous savons tous par notre propre expérience que rien de créé n’est capable de nous rendre heureux, que le monde entier avec tous ses biens, ses plaisirs ne saurait satisfaire notre cœur. Ne perdez jamais de vue, M.F., que tout nous quittera. Un moment viendra où tout ce que nous avons passera à d’autres mains... Au lieu que si nous avons le grand bonheur de posséder l’amour de Dieu nous l’emporterons dans le ciel, ce qui fera notre bonheur pendant l’éternité. Aimer Dieu, ne servir que lui seul et ne désirer que sa possession : voilà le bonheur que je vous souhaite.
 
-@nota 1
+@nota 1 1893
 JOAN, XXI, 17.
 
-@nota 2
+@nota 2 1893
 I JOAN, III, 18.
 
-@nota 3
+@nota 3 1893
 JOAN. IV, 6.
 
-@nota 4
+@nota 4 1893
 JOAN. VIII, 11.
 
-@nota 5
+@nota 5 1893
 HEBR. VII, 25.
 
-@nota 6
+@nota 6 1893
 JOAN. XIV, 23.
 
-@nota 7
+@nota 7 1893
 DAN. XIII.
 
-@nota 8
+@nota 8 1893
 II MACH, VI.
 
-@nota 9
+@nota 9 1893
 I JOAN, II, 4.
 
-@nota 10
+@nota 10 1893
 Ribadeneira au 20 septembre. L’histoire de Sainte Eustache est plusieurs fois citée par le Saint.
 
-@nota 11
+@nota 11 1893
 MATTH. XXV, 40.
 
-@nota 12
+@nota 12 1893
 MATTH. XXVI, 13.
 
-@nota 13
+@nota 13 1893
 JOAN. XX.
 
-@nota 14
+@nota 14 1893
 Ribadeneira, au 4 août.
 
-@nota 15
+@nota 15 1893
 Ribadeneira au 1er février.

@@ -3,10 +3,10 @@
 @ordem-no-tomo 4
 @edicao-de-referencia 1883
 @texto-de-trabalho transcrição digitada da edição de 1893 (uso interno)
-@conferencia com a edição de 1883: diferenças em colacao-1883.json (revisão pendente)
+@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo3-b.json, revisao-1883/registro-tomo3-c.json, revisao-1883/registro-tomo3.json)
 
 @cabecalho
-13ème DIMANCHE APRÈS LA PENTECÔTE
+TREIZIÈME DIMANCHE APRÈS LA PENTECÔTE
 Sur l’Absolution
 
 @epigrafe
@@ -75,50 +75,50 @@ Tout cela est bien vrai, me direz-vous ; mais, que dira-t-on de moi, après m’
 @paragrafo 20
 Que pensez-vous de cela, M.F. ? Méditons-le ensemble ; il y a de quoi faire trembler les uns et les autres. – Mais, me direz-vous, quand est-ce donc qu’on peut recevoir l’absolution ? Aussitôt que vous serez convertis, que vous aurez changé dans votre manière de vivre ; que vous prierez bien le bon Dieu qu’il fasse connaître à votre confesseur quelles sont les dispositions de votre cœur ; lorsque vous aurez accompli bien exactement tout ce que votre confesseur vous aura prescrit, et que vous ne manquerez pas de revenir dans le temps qu’il vous a dit. Il est rapporté d’un pécheur qui se convertit dans une mission, qu’après sa confession, le prêtre le vit si bien disposé, qu’il allait lui donner l’absolution. Ce pauvre homme lui dit : “ Eh quoi ! mon Père, à moi l’absolution ! ah ! laissez-moi pleurer quelque temps les péchés que j’ai eu le malheur de commettre ; éprouvez-moi, afin que vous soyez assuré que mon repentir est sincère. ” – En recevant l’absolution, il croyait mourir de douleur. Mon Dieu ! que ces dispositions sont rares ! mais que les confessions bonnes le sont aussi ! Concluons, que nous ne devons jamais presser notre confesseur de nous donner l’absolution, parce que nous devons toujours trembler de n’être pas prêts, c’est-à-dire, assez convertis. Demandons au bon Dieu qu’il nous convertisse, en nous confessant, afin que nos péchés soient véritablement pardonnés. C’est le bonheur que je vous souhaite.
 
-@nota 1
+@nota 1 1893
 I COR. IV, 1.
 
-@nota 2
+@nota 2 1893
 MATTH. XV, 14.
 
-@nota 3
+@nota 3 1893
 LUC. I, 28.
 
-@nota 4
+@nota 4 1893
 EXOD. XXX, 18.
 
-@nota 5
-Différence qu’il y a entre les Commandements de Dieu et ceux de l’Église. (Note du Saint.)
+@nota 5 1883
+Différence qu’il y a entre les Commandements de Dieu et ceux de l’Église. (Note du Vénérable.)
 
-@nota 6
+@nota 6 1893
 Voir le Père Lejeune, t. VIII Sermon CCXVI, pour le jour de Noël, Des trois naissances du Fils de Dieu.
 
-@nota 7
+@nota 7 1893
 LUC. XXII.
 
-@nota 8
+@nota 8 1893
 ACT. I, 3, 9.
 
-@nota 9
+@nota 9 1893
 Luc. XXI, 19.
 
-@nota 10
+@nota 10 1893
 I COR. XIV, 38.
 
-@nota 11
+@nota 11 1893
 II PET. II, 2
 
-@nota 12
+@nota 12 1893
 MATTH. XII, 33.
 
-@nota 13
+@nota 13 1893
 MATTH. V, 23.
 
-@nota 14
+@nota 14 1893
 JAC. II, 13.
 
-@nota 15
+@nota 15 1893
 MATTH. XVIII, 7.
 
-@nota 16
-Instruction des jeunes gens, p. 172. (Note du Saint.)
+@nota 16 1883
+Instruction des jeunes gens, p. 172. (Note du Vénérable.)

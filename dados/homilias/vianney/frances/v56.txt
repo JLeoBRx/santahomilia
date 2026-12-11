@@ -3,10 +3,10 @@
 @ordem-no-tomo 12
 @edicao-de-referencia 1883
 @texto-de-trabalho transcrição digitada da edição de 1893 (uso interno)
-@conferencia com a edição de 1883: diferenças em colacao-1883.json (revisão pendente)
+@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo3-b.json, revisao-1883/registro-tomo3-c.json, revisao-1883/registro-tomo3.json)
 
 @cabecalho
-18ème DIMANCHE APRÈS LA PENTECÔTE
+DIX-HUITIÈME DIMANCHE APRÈS LA PENTECÔTE
 Sur la Tiédeur
 
 @epigrafe
@@ -80,11 +80,11 @@ Que conclure de tout cela ? Le voici, M.F. Cette âme tiède devient un objet in
 @paragrafo 22
 Voulez-vous sortir de la tiédeur, M.F., transportez vous de temps en temps à la porte des abîmes, où l’on entend les cris et les hurlements des réprouvés, et vous vous formerez une idée des tourments qu’ils endurent pour avoir vécu avec tiédeur et négligence dans l’affaire de leur salut. Portez votre pensée dans le ciel, et voyez quelle est la gloire des saints pour avoir combattu et s’être fait violence pendant qu’ils étaient sur la terre. Transportez-vous, M.F., dans le fond des forêts et vous y trouverez ces multitudes de saints qui ont passé cinquante, soixante-dix ans, à pleurer leurs péchés dans toutes les rigueurs de la pénitence. Voyez, M.F. Ce qu’ils ont-fait pour mériter le ciel. Voyez quel respect ils avaient de la présence de Dieu ; quelle dévotion dans leurs prières, qui duraient toute leur vie. Ils avaient abandonné leurs biens, leurs parents et leurs amis pour ne plus penser qu’à Dieu seul. Voyez leur courage à combattre les tentations du démon. Voyez le zèle et l’empressement de ceux qui étaient renfermés dans les monastères à se rendre dignes de s’approcher souvent des sacrements. Voyez leur plaisir à pardonner et à faire du bien à tous ceux qui les persécutaient, qui leur voulaient et leur disaient du mal. Voyez leur humilité, leur mépris d’eux-mêmes et leur bonheur à se voir mépriser, et combien ils craignaient d’être loués et estimés du monde. Voyez avec quelle attention ils évitaient les plus petits péchés, et que de larmes ils ont versées sur leurs péchés passés. Voyez leur pureté d’intention dans toutes leurs bonnes œuvres : ils n’avaient en vue que Dieu seul, ils désiraient ne plaire qu’à Dieu seul. Que vous dirai-je encore ? Voyez ces foules de martyrs qui ne peuvent se rassasier de souffrances, qui montent sur les échafauds avec plus de joie que les rois sur leurs trônes. Concluons, M.F. Il n’y a point d’état plus à craindre que celui d’une personne qui vit dans la tiédeur, parce qu’un grand pécheur se convertira plutôt qu’une personne tiède. Demandons au bon Dieu de tout notre cœur, si nous sommes dans cet état, de nous faire la grâce d’en sortir, pour prendre la route que tous les saints ont prise, afin d’arriver au bonheur dont ils jouissent. C’est ce que je vous souhaite...
 
-@nota 1
+@nota 1 1883
 Passer, absoudre.
 
-@nota 2
+@nota 2 1883
 Il me tarde.
 
-@nota 3
+@nota 3 1893
 Desideria occidunt pigrum ; noluerunt enim quidquam manus ejus operari ; tota die concupiscit et desiderat. PROV. XXI, 25.

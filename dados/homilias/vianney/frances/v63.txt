@@ -3,10 +3,10 @@
 @ordem-no-tomo 19
 @edicao-de-referencia 1883
 @texto-de-trabalho transcrição digitada da edição de 1893 (uso interno)
-@conferencia com a edição de 1883: diferenças em colacao-1883.json (revisão pendente)
+@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo3-b.json, revisao-1883/registro-tomo3-c.json, revisao-1883/registro-tomo3.json)
 
 @cabecalho
-23ème DIMANCHE APRÈS LA PENTECÔTE
+XXIIIe DIMANCHE APRÈS LA PENTECÔTE
 Sur la mort du juste
 
 @epigrafe
@@ -62,89 +62,89 @@ Un grand nombre d’exemples nous prouve qu’après une mauvaise vie, nous ne d
 @paragrafo 16
 Vous voyez donc clairement, M.F., que si nous voulons faire une bonne mort, il faut mener une vie chrétienne et faire pénitence pour nos péchés ; il faut exciter en nous, avec la grâce de Dieu, une humilité profonde, dans un cœur plein de regret d’avoir offensé un maître si bon. Mais un troisième moyen, pour nous préparer à bien mourir, c’est de régler notre mort sur celle de Jésus-Christ. Quand on porte le bon Dieu à un malade, on porte aussi la croix ; ce n’est pas seulement pour chasser le démon, mais bien plus, pour que ce Sauveur crucifié serve de modèle au moribond, et afin que, jetant les yeux sur l’image d’un Dieu crucifié pour son salut, il se prépare à la mort comme Jésus-Christ s’y est préparé. La première chose que fit Jésus-Christ avant de mourir fut de se séparer de ses apôtres ; un malade doit faire de même, s’éloigner du monde, et se détacher autant qu’il peut des personnes qui lui sont le plus chères pour ne s’occuper plus que de Dieu seul et de son salut. Jésus-Christ sachant que sa mort était proche, se prosterna la face contre terre dans le jardin des Oliviers, en priant avec instances[^29]. Voilà bien ce que doit faire un malade aux approches de la mort ; il doit prier avec ferveur, et dans son agonie, s’unir à l’agonie de Jésus-Christ. Le malade qui veut rendre son mal méritoire doit accepter la mort avec joie, ou, du moins, avec une grande soumission à la volonté de son Père céleste ; pensant qu’il faut absolument mourir pour aller voir Dieu, et que c’est là tout notre bonheur. Saint Augustin nous dit que celui qui ne veut pas mourir, porte la marque d’un réprouvé. Oh ! M.F., qu’un chrétien qui a bien vécu est heureux à ce dernier moment ! Il quitte toutes sortes de misères pour entrer en posses-sion de toutes sortes de biens !... Heureuse séparation ! Elle nous unit à notre souverain bien qui est Dieu même !... C’est ce que je vous souhaite.
 
-@nota 1
+@nota 1 1893
 Satutum est hominibus SEMEL mori. HEBR. IX, 27.
 
-@nota 2
-Mais, bien loin de travailler à rendre heureuse notre mort, nous faisons tout le contraire ; dites-moi, est-ce cet orgueil qui va vous procurer une bonne mort ? est-ce ce... Détail de tous les autres péchés... Mort de la sainte Vierge.  (Note du Saint.)
+@nota 2 1883
+Mais, bien loin de travailler à rendre heureuse notre mort, nous faisons tout le contraire ; dites-moi, est-ce cet orgueil qui va vous procurer une bonne mort ? est-ce ce... Détail de tous les autres péchés... Mort de la sainte Vierge. (Note du Vénérable.)
 
-@nota 3
+@nota 3 1893
 Si ceciderit lignum ad austrum, aut ad aquilonem, in quocumque loco ceciderit, ibi erit. ECCLI. XI, 3.
 
-@nota 4
+@nota 4 1893
 JOB, XIV, 1-2.
 
-@nota 5
-Trois choses consoleront un chrétien à l’heure de la mort, le passé, le présent, l’avenir…  (Note du Saint)
+@nota 5 1883
+Trois choses consoleront un bon chrétien à l’heure de la mort, le passé, le présent et l’avenir... (Note du Vénérable.)
 
-@nota 6
+@nota 6 1893
 HEBR. XII, 14.
 
-@nota 7
+@nota 7 1893
 ROM. XII, 24.
 
-@nota 8
+@nota 8 1893
 PS. CXLI, 8 ; LIV. 7.
 
-@nota 9
+@nota 9 1893
 CANT, V, 8.
 
-@nota 10
+@nota 10 1893
 IS. LI, 17, 22 ; LII, 1-2.
 
-@nota 11
+@nota 11 1893
 RIBADENEIRA, au 14 avril.
 
-@nota 12
+@nota 12 1893
 Ibid. au 23 janvier, saint Clément, évêque d’Ancyre et martyr.
 
-@nota 13
-PS. XXX. 10.
+@nota 13 1883
+Ps. xxx, 10.
 
-@nota 14
+@nota 14 1893
 RIBADENEIRA au 1er février.
 
-@nota 15
+@nota 15 1893
 RIBADENEIRA au 30 novembre
 
-@nota 16
+@nota 16 1893
 Ibid. au 26 janvier
 
-@nota 17
+@nota 17 1893
 Non est oblectamentum super cordis gaudium. ECCLI. XXX. 16.
 
-@nota 18
+@nota 18 1893
 ACT. XX.
 
-@nota 19
+@nota 19 1893
 LUC, XXIII, 43.
 
-@nota 20
+@nota 20 1893
 IS. XXXVIII, 3.
 
-@nota 21
+@nota 21 1893
 Beati, qui in Domino moriuntur... Opera enim illorum sequuntur illos. APOC. XIV, 13.
 
-@nota 22
+@nota 22 1893
 Dicite jusio quoniam bene, quoniam fructum adinventionum suarum comedet. IS. III, 10.
 
-@nota 23
+@nota 23 1893
 RIBADENEIRA, au 10 septembre
 
-@nota 24
+@nota 24 1893
 Væ impio in malum : retributio enim manuum ejus fiet ei. IS. III, 11.
 
-@nota 25
+@nota 25 1893
 ECCLI. XIV, 13.
 
-@nota 26
+@nota 26 1893
 JUDIC. IX.
 
-@nota 27
+@nota 27 1893
 I REG. XXXI.
 
-@nota 28
+@nota 28 1893
 II REG. XVIII.
 
-@nota 29
+@nota 29 1893
 MATTH. XXVI, 39.

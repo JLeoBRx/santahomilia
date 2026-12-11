@@ -3,10 +3,10 @@
 @ordem-no-tomo 13
 @edicao-de-referencia 1883
 @texto-de-trabalho transcrição digitada da edição de 1893 (uso interno)
-@conferencia com a edição de 1883: diferenças em colacao-1883.json (revisão pendente)
+@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo3-b.json, revisao-1883/registro-tomo3-c.json, revisao-1883/registro-tomo3.json)
 
 @cabecalho
-18ème DIMANCHE APRÈS LA PENTECÔTE
+DIX-HUITIÈME DIMANCHE APRÈS LA PENTECÔTE
 Sur l’Envie
 
 @epigrafe
@@ -104,98 +104,98 @@ Finissons, M.F., en disant que nous devons craindre, par-dessus tout, que ce mau
 @paragrafo 30
 Je conclus, M.F., en vous disant que si nous voulons espérer d’aller au ciel, il faut absolument être contents du bien que le bon Dieu fait à notre prochain, et nous attrister des maux qu’il éprouve, puisque saint Jean nous dit : “ Comment voulez-vous faire croire que vous aimez le bon Dieu que vous ne voyez pas, tandis que vous n’aimez pas votre frère que vous voyez ?[^32] ” Jetons les yeux sur notre grand modèle, qui, pour nous guérir de ce maudit péché d’envie et de jalousie, est mort pour ses ennemis et pour nous rendre heureux ; c’est le même bonheur que je vous souhaite.
 
-@nota 1
+@nota 1 1893
 LUC. IV, 29.
 
-@nota 2
+@nota 2 1893
 JOAN. VII, 59 ; X, 31.
 
-@nota 3
+@nota 3 1893
 Ibid., VII, 1 ; XI, 53.
 
-@nota 4
+@nota 4 1893
 JOAN, XI, 47-48.
 
-@nota 5
+@nota 5 1893
 MATTH. IX, 2.
 
-@nota 6
+@nota 6 1893
 IIa IIæ, qu. XXXVI, art. 1.
 
-@nota 7
+@nota 7 1893
 GEN. III, V.
 
-@nota 8
+@nota 8 1893
 I JOAN. III, 12.
 
-@nota 9
+@nota 9 1893
 GEN. IV, 5.
 
-@nota 10
+@nota 10 1893
 GEN. XXVII, 41.
 
-@nota 11
+@nota 11 1893
 GEN. XXXVII, 8.
 
-@nota 12
+@nota 12 1893
 I REG. XVIII, 8.
 
-@nota 13
+@nota 13 1893
 Vie des Père du désert, t.III, p.16. Paphnuce, “ surnommé Bubale ou Buffle, à cause du grand amour qu’il avait pour la solitude, l’animal qui porte ce nom faisant sa demeure ordinaire dans les déserts. ”
 
-@nota 14
+@nota 14 1893
 Vere stultum interficit iracundia, et parvulum occidit invidia. Job. V, 2.
 
-@nota 15
+@nota 15 1893
 MATTH. V, 44.
 
-@nota 16
+@nota 16 1893
 EXOD. XXII, 31-32.
 
-@nota 17
+@nota 17 1893
 ROM, IX, 3.
 
-@nota 18
+@nota 18 1893
 ROM, XII, 5.
 
-@nota 19
+@nota 19 1893
 ROM. XII, 15.
 
-@nota 20
+@nota 20 1893
 ROM. XII, 15.
 
-@nota 21
+@nota 21 1893
 DAN. VI, 4.
 
-@nota 22
+@nota 22 1893
 PROV. XXIII, 6.
 
-@nota 23
+@nota 23 1893
 GEN. IV, 5.
 
-@nota 24
+@nota 24 1893
 NUM. XII.
 
-@nota 25
+@nota 25 1893
 NUM. XVI.
 
-@nota 26
+@nota 26 1893
 EXOD. I ;
 
-@nota 27
+@nota 27 1893
 I REG. XVIII, 7-8.
 
-@nota 28
-Souvenez-vous du péché des frères de Joseph. (Note du Saint.)
+@nota 28 1883
+Souvenez-vous du péché des frères de Joseph. (Note du Vénérable.)
 
-@nota 29
+@nota 29 1893
 Noverim me, ut oderim me.
 
-@nota 30
+@nota 30 1893
 MATTH. XV, 32.
 
-@nota 31
+@nota 31 1893
 ACT. IV, 32.
 
-@nota 32
+@nota 32 1893
 I JOAN. IV, 20.

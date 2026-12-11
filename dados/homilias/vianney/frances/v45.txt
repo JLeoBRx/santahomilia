@@ -3,12 +3,11 @@
 @ordem-no-tomo 1
 @edicao-de-referencia 1883
 @texto-de-trabalho transcrição digitada da edição de 1893 (uso interno)
-@conferencia com a edição de 1883: diferenças em colacao-1883.json (revisão pendente)
+@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo3-b.json, revisao-1883/registro-tomo3-c.json, revisao-1883/registro-tomo3.json)
 
 @cabecalho
-12ème DIMANCHE APRÈS LA PENTECÔTE
+DOUZIÈME DIMANCHE APRÈS LA PENTECÔTE
 Sur le premier Commandement de Dieu
-(PREMIER SERMON)
 
 @epigrafe
 Diliges Dominum Deum tuum ex toto corde tuo.
@@ -96,134 +95,134 @@ Voulons-nous, M.F., que Dieu cesse de nous châtier ? cessons nous-mêmes de l�
 @paragrafo 27
 De même, en finissant, disons que si nous voulons que nos maux spirituels et temporels finissent, finissons d’offenser le bon Dieu ; cessons de transgresser ses commandements. Cessez, M.F., de livrer votre cœur, votre esprit et peut-être même votre corps à l’impureté. Cessez, M.F., de fréquenter les jeux, les cabarets, les lieux de plaisirs. Cessez, M.F., les travaux du dimanche. Cessons de nous éloigner des sacrements. Cessons, M.F., de nous faire un jeu de violer les lois du jeûne et de l’abstinence ; quittons la route que suivent les païens, à qui les commandements ne sont pas connus. Cherchons, M.F., notre véritable bonheur qui ne peut se trouver qu’en Dieu seul, en accomplissant fidèlement les commandements. Cessons, M.F., de travailler à nous rendre malheureux pour l’éternité. Revenons à Dieu, M.F., et pensons que nous sommes chrétiens et que, par conséquent, nous devons combattre nos penchants et le démon ; fuir le monde et ses plaisirs, vivre dans les larmes, la pénitence et l’humilité. Disons comme le saint roi David : “ Oui, mon Dieu ! je me suis éloigné de vos commandements par mes péchés ; mais, mon Dieu, aidez-moi, je reviendrai à vous par les larmes et la pénitence, et je marcherai tous les jours de ma vie dans la voie de vos commandements, qui me conduiront jusqu’à vous pour ne jamais vous perdre. ” Heureux, M.F., celui qui imitera ce saint roi, qui, revenu à Dieu, ne le quitta jamais plus ! C’est là, M.F., ce que je vous souhaite.
 
-@nota 1
+@nota 1 1893
 DEUT. XXVIII.
 
-@nota 2
+@nota 2 1893
 DEUT. XXVIII.
 
-@nota 3
+@nota 3 1893
 GEN. XXII, 16-18.
 
-@nota 4
+@nota 4 1893
 DEUT. VII.
 
-@nota 5
+@nota 5 1893
 LEV. XXVI, 3-12.
 
-@nota 6
+@nota 6 1893
 Ps. CXVIII, 14.
 
-@nota 7
+@nota 7 1893
 II REG. XIII, 28.
 
-@nota 8
+@nota 8 1893
 II REG. XV.
 
-@nota 9
+@nota 9 1893
 II REG. XXIV.
 
-@nota 10
+@nota 10 1893
 III REG. X.
 
-@nota 11
+@nota 11 1893
 III REG. XI.
 
-@nota 12
+@nota 12 1893
 Fecisti nos ad te, et inquietum est cor nostrum donec requiescat in te (Vous nous avez faits pour vous, Seigneur, et notre cœur est inquiet tant qu’il ne repose pas en vous): S. Augustin Confessions, Livre I, chap. 1.
 
-@nota 13
+@nota 13 1893
 MATTH. VI, 25-33.
 
-@nota 14
+@nota 14 1893
 III REG. XIX.
 
-@nota 15
+@nota 15 1893
 III REG. XVII, 14.
 
-@nota 16
+@nota 16 1893
 Le prophète Habacuc fut envoyé, non point “ aux trois enfants qui étaient dans la fournaise de Babylone ”, mais à Daniel enfermé dans la fosse aux lions à Babylone. DAN. XIV, 33.
 
-@nota 17
+@nota 17 1893
 MATTH. XIV, 19.
 
-@nota 18
+@nota 18 1893
 Vie des Pères du désert, t. Ier, p. 21.
 
-@nota 19
+@nota 19 1893
 Voir dans Ribadeneira la vie de sainte Reine, vierge et martyre, au 7 septembre.
 
-@nota 20
+@nota 20 1893
 DAN. XIII.
 
-@nota 21
+@nota 21 1893
 GEN. XXXIX, 20.
 
-@nota 22
+@nota 22 1893
 I JOAN. V, 3.
 
-@nota 23
+@nota 23 1893
 Ps. CXVIII, 165.
 
-@nota 24
+@nota 24 1893
 Luc. XXI, 34.
 
-@nota 25
+@nota 25 1893
 JOAN. XIV, 23.
 
-@nota 26
+@nota 26 1893
 Ps. CXVIII, 1.
 
-@nota 27
+@nota 27 1893
 Luc. I, 6.
 
-@nota 28
+@nota 28 1893
 Luc. I, 39.
 
-@nota 29
+@nota 29 1893
 MATTH. XIX, 17.
 
-@nota 30
+@nota 30 1893
 MATTH. VII, 14-23.
 
-@nota 31
+@nota 31 1893
 APOC. II, 10.
 
-@nota 32
-Saint Jérôme. - Demande que lui fait une dame romaine, si elle serait sauvée.  (Note du Saint.)
+@nota 32 1883
+Saint Jérôme. – Demande que lui fait une dame romaine, si elle serait sauvée. (Note du Vénérable.)
 
-@nota 33
+@nota 33 1893
 PROV. XV, 15.
 
-@nota 34
+@nota 34 1893
 ACT. XXVI, 29.
 
-@nota 35
+@nota 35 1893
 II COR. VII, 14.
 
-@nota 36
+@nota 36 1893
 S. AUG. Conf. lib. IX, cap. IX.
 
-@nota 37
+@nota 37 1893
 IS. LVII, 20.
 
-@nota 38
+@nota 38 1893
 IS. LVII, 21.
 
-@nota 39
+@nota 39 1893
 GEN. IV, 14.
 
-@nota 40
+@nota 40 1893
 GEN. XLII, 21.
 
-@nota 41
+@nota 41 1893
 MATTH. XXVII, 5.
 
-@nota 42
+@nota 42 1893
 MATTH. XI, 29.
 
-@nota 43
+@nota 43 1893
 GEN. III, 17-19.
 
-@nota 44
+@nota 44 1893
 GEN. IV, 40-12.

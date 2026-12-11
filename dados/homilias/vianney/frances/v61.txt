@@ -3,11 +3,11 @@
 @ordem-no-tomo 17
 @edicao-de-referencia 1883
 @texto-de-trabalho transcrição digitada da edição de 1893 (uso interno)
-@conferencia com a edição de 1883: diferenças em colacao-1883.json (revisão pendente)
+@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo3-b.json, revisao-1883/registro-tomo3-c.json, revisao-1883/registro-tomo3.json)
 
 @cabecalho
-21ème DIMANCHE APRÈS LA PENTECÔTE
-Sur la colère
+XXIe DIMANCHE APRÈS LA PENTECÔTE
+Sur la Colère
 
 @epigrafe
 Tenens suffocabat eum, dicens : Redde quod debes.
@@ -52,7 +52,7 @@ Les pères et mères, maîtres et maîtresses doivent examiner s’ils n’ont p
 Nous venons de dire ce que c’est que le jurement et le serment, voyons maintenant ce que c’est que le blasphème. Il y en a plusieurs qui ne savent pas distinguer le blasphème du jurement. Si vous ne savez pas distinguer l’un de l’autre, vous ne pouvez pas espérer que vos confessions soient bonnes, parce que vous ne faites pas connaître vos péchés tels que vous les avez commis. Écoutez donc bien ; afin que vous quittiez cette ignorance, qui vous damnerait très certainement. Le blasphème est un mot grec qui veut dire détester, maudire une beauté infinie. Saint Augustin nous dit[^19] que l’on blasphème lorsqu’on attribue à Dieu quelque chose qu’il n’a pas, ou qui ne lui convient pas ; lorsqu’on lui ôte ce qui lui convient, ou, enfin, quand l’on s’attribue ce qui n’est dû qu’à Dieu. Expliquons cela. 1° nous blasphémons lorsque nous disons que Dieu n’est pas juste, si ce que nous faisons ou entreprenons ne réussit pas. 2° Dire que Dieu n’est pas bon, comme le font quelques malheureux dans l’excès de leurs misères, est un blasphème. 3° Nous blasphémons lorsque nous disons que Dieu ne sait pas tout ; qu’il ne fait pas attention à ce qui se passe sur la terre ; qu’il ne nous sait pas seulement au monde ; que toutes choses vont comme elles veulent ; que Dieu ne se mêle pas de si peu de chose ; qu’en venant au monde nous apportons notre sort d’être malheureux ou d’être heureux, et que Dieu n’y change rien. 4° Lorsque nous disons : Si Dieu faisait miséricorde à celui-là, vraiment il ne serait pas juste ; car il en a trop fait et n’a mérité que l’enfer. 5° Lorsque nous nous emportons contre Dieu à l’occasion de quelque perte, et que nous disons : Non, Dieu ne peut pas m’en faire davantage qu’il ne m’en fait. C’est aussi un blasphème que de se moquer et railler de la sainte Vierge, ou des saints, en disant : C’est un saint qui n’a pas grand pouvoir, voilà plusieurs jours que je prie... et je n’ai rien obtenu ; je ne veux plus avoir recours à lui. C’est un blasphème de dire que Dieu n’est pas puissant, et de le traiter indignement, comme en disant : Malgré Dieu ! S... D... ! S... N... !
 
 @paragrafo 13
-Les Juifs avaient une telle horreur de ce péché que quand ils entendaient blasphémer, ils déchiraient leurs vêtements, en signe de douleur[^20]. Le saint homme Job redoutait ce péché à tel point, que dans la crainte que ses enfants l’eussent commis, il offrait à Dieu des sacrifices pour l’expier[^21]. Le prophète Nathan dit à David : Puisque vous avez été la cause de ce que l’on a blasphémé Dieu, votre enfant mourra, et les châtiments ne sortiront point de votre maison pendant votre vie[^22]. Le Seigneur dit dans l’Écriture sainte[^23] : Quiconque blasphémera mon saint nom, je veux qu’il soit mis à mort. Pendant que les Hébreux étaient dans le désert, on surprit un homme qui blasphémait, le Seigneur ordonna qu’il fût assommé à coups de pierres[^24]. Sennachérib ; roi des Assyriens, qui assiégeait Jérusalem, ayant blasphémé le nom de Dieu, en disant que, malgré Dieu, il prendrait cette ville et la mettrait toute à feu et à sang ; le Seigneur envoya un ange, qui, dans une seule nuit, tua cent quatre-vingt-cinq mille hommes, et lui-même fut égorgé par ses propres enfants[^25]. Ces blasphèmes ont toujours été en horreur depuis le commencement du monde ; ils sont vraiment le langage de l’enfer, puisque le démon et les damnés ne cessent de les proférer. Lorsque l’empereur Justin apprenait que, quelques-uns de ses sujets avaient blasphémé, il leur faisait couper la langue. Pendant le règne du roi Robert, la France fut affligée d’une grande guerre. Le bon Dieu révéla à une sainte âme que tous ces maux dureraient jusqu’à ce que le blasphème eût été banni du royaume. N’est-ce donc pas un miracle extraordinaire, qu’une maison, où se trouve un blasphémateur, ne soit pas écrasée par la foudre et accablée de toute sorte de malheurs ? Saint Augustin dit encore que le blasphème est un péché plus grand que le parjure ; car, dans celui-ci, on prend Dieu à témoin d’une chose fausse, dans celui-là, au contraire, c’est une chose fausse que l’on attribue à Dieu[^26]. Vous conviendrez avec moi, M.F., de la grandeur de ce péché et du malheur qui en résulte pour l’homme qui s’y livre. Après s’y être livré, ne doit-il pas craindre que la justice de Dieu le punisse sur le champ, comme tant d’autres ?
+Les Juifs avaient une telle horreur de ce péché que quand ils entendaient blasphémer, ils déchiraient leurs vêtements, en signe de douleur[^20]. Le saint homme Job redoutait ce péché à tel point, que dans la crainte que ses enfants l’eussent commis, il offrait à Dieu des sacrifices pour l’expier[^21]. Le prophète Nathan dit à David : Puisque vous avez été la cause de ce que l’on a blasphémé Dieu, votre enfant mourra, et les châtiments ne sortiront point de votre maison pendant votre vie[^22]. Le Seigneur dit dans l’Écriture sainte[^23] : Quiconque blasphémera mon saint nom, je veux qu’il soit mis à mort[^24]. Pendant que les Hébreux étaient dans le désert, on surprit un homme qui blasphémait, le Seigneur ordonna qu’il fût assommé à coups de pierres[^25]. Sennachérib ; roi des Assyriens, qui assiégeait Jérusalem, ayant blasphémé le nom de Dieu, en disant que, malgré Dieu, il prendrait cette ville et la mettrait toute à feu et à sang ; le Seigneur envoya un ange, qui, dans une seule nuit, tua cent quatre-vingt-cinq mille hommes, et lui-même fut égorgé par ses propres enfants[^26]. Ces blasphèmes ont toujours été en horreur depuis le commencement du monde ; ils sont vraiment le langage de l’enfer, puisque le démon et les damnés ne cessent de les proférer. Lorsque l’empereur Justin apprenait que, quelques-uns de ses sujets avaient blasphémé, il leur faisait couper la langue. Pendant le règne du roi Robert, la France fut affligée d’une grande guerre. Le bon Dieu révéla à une sainte âme que tous ces maux dureraient jusqu’à ce que le blasphème eût été banni du royaume. N’est-ce donc pas un miracle extraordinaire, qu’une maison, où se trouve un blasphémateur, ne soit pas écrasée par la foudre et accablée de toute sorte de malheurs ? Saint Augustin dit encore que le blasphème est un péché plus grand que le parjure ; car, dans celui-ci, on prend Dieu à témoin d’une chose fausse, dans celui-là, au contraire, c’est une chose fausse que l’on attribue à Dieu[^27]. Vous conviendrez avec moi, M.F., de la grandeur de ce péché et du malheur qui en résulte pour l’homme qui s’y livre. Après s’y être livré, ne doit-il pas craindre que la justice de Dieu le punisse sur le champ, comme tant d’autres ?
 
 @paragrafo 14
 Voyons maintenant quelle différence il y a entre le blasphème et le reniement de Dieu. Je ne veux pas vous parler de ceux qui renient Dieu en quittant la religion catholique pour en embrasser une fausse : tels sont les protestants, les jansénistes et tant d’autres. Nous appelons ces personnes des renégats et des apostats. Il s’agit ici de ceux qui, à la suite de quelque perte ou de quelque disgrâce, ont la maudite habitude de s’emporter en paroles de colère contre Dieu. Ce péché est horrible, parce qu’à la moindre chose qui nous arrive, nous nous en prenons à Dieu même, nous nous emportons contre lui ; c’est comme si nous disions à Dieu : Vous êtes un…… ! un…… ! un malheureux ! un vindicatif ! Vous me punissez pour telle action, vous êtes injuste. Il faut que Dieu essuie notre colère, comme s’il était cause de la perte que nous avons faite et de l’accident qui nous est arrivé. N’est-ce pas lui, ce tendre Sauveur, qui nous a tirés du néant, qui nous a créés à son image, qui nous a rachetés par son sang précieux et qui nous conserve depuis si longtemps ; tandis que nous méritions d’être abîmés dans les enfers depuis bien des années !... Il nous aime d’un amour inconcevable, et nous le méprisons ; nous profanons son saint nom, nous le jurons, nous le renions ! Quelle horreur ! Y a-t-il un crime plus monstrueux que celui-là ? N’est-ce pas imiter le langage des démons ? des démons qui ne font que cela dans les enfers ? Hélas ! M.F., si vous les imitez en cette vie, vous êtes bien sûrs d’aller leur tenir compagnie dans les enfers. O mon Dieu ! un chrétien peut-il bien se livrer à de telles horreurs !
@@ -64,7 +64,7 @@ Une personne qui se livre à ce péché doit s’attendre à une vie malheureuse
 Souvenez-vous, M.F., que votre langue ne vous a été donnée que pour bénir le bon Dieu ; elle lui a été consacrée par le saint baptême et par la sainte communion. Si par malheur vous êtes sujets à ce péché, il faut vous en confesser avec grande douleur et en faire une rude pénitence ; sans quoi vous irez en subir le châtiment en enfer. Purifiez votre bouche, en prononçant avec respect le nom de Jésus. Demandez souvent à Dieu la grâce de mourir plutôt que de retomber dans ce péché. Auriez-vous jamais pensé combien le blasphème est un péché horrible aux yeux de Dieu et des hommes ? Dites-moi, vous êtes-vous confessé comme il faut, ne vous êtes-vous pas contenté de dire que vous avez juré, ou encore d’avoir dit des paroles grossières ; sondez votre conscience, et ne vous endormez pas, car il est bien possible que vos confessions ne valent rien.
 
 @paragrafo 17
-Voyons maintenant ce qu’on entend par malédiction et imprécation. Le voici. La malédiction, c’est lorsque, entraînés par la haine ou la colère, nous voulons anéantir ou rendre malheureux quiconque s’oppose à notre volonté. Ces malédictions tombent sur nous, sur nos semblables ou sur les créatures animées ou même inanimées. Lorsque nous agissons de la sorte, nous nous conduisons non selon l’esprit de Dieu, qui est un esprit de douceur, de bonté et de charité ; mais selon l’esprit du démon, dont toute l’occupation est de maudire. Les malédictions les plus mauvaises sont celles que les pères et mères appellent sur leurs enfants, à cause des grands maux qui s’ensuivent. Un enfant maudit de ses parents est, ordinairement, un enfant maudit de Dieu même ; parce que le bon Dieu a dit que si les parents bénissent leurs enfants, il les bénira ; au contraire, s’ils les maudissent, leur malédiction restera sur eux[^27]. Saint Augustin en cite un exemple digne d’être à jamais gravé dans le cœur des pères et mères. Une mère, nous dit-il, maudit dans la colère ses trois enfants ; à l’instant même, ils furent possédés du démon[^28]. Un père dit à un des siens : Tu ne crèveras donc pas…… Son enfant tomba mort à ses pieds.
+Voyons maintenant ce qu’on entend par malédiction et imprécation. Le voici. La malédiction, c’est lorsque, entraînés par la haine ou la colère, nous voulons anéantir ou rendre malheureux quiconque s’oppose à notre volonté. Ces malédictions tombent sur nous, sur nos semblables ou sur les créatures animées ou même inanimées. Lorsque nous agissons de la sorte, nous nous conduisons non selon l’esprit de Dieu, qui est un esprit de douceur, de bonté et de charité ; mais selon l’esprit du démon, dont toute l’occupation est de maudire. Les malédictions les plus mauvaises sont celles que les pères et mères appellent sur leurs enfants, à cause des grands maux qui s’ensuivent. Un enfant maudit de ses parents est, ordinairement, un enfant maudit de Dieu même ; parce que le bon Dieu a dit que si les parents bénissent leurs enfants, il les bénira ; au contraire, s’ils les maudissent, leur malédiction restera sur eux[^28]. Saint Augustin en cite un exemple digne d’être à jamais gravé dans le cœur des pères et mères. Une mère, nous dit-il, maudit dans la colère ses trois enfants ; à l’instant même, ils furent possédés du démon[^29]. Un père dit à un des siens : Tu ne crèveras donc pas…… Son enfant tomba mort à ses pieds.
 
 @paragrafo 18
 Ce qui aggrave encore ce péché, c’est que, si un père et une mère ont l’habitude de le commettre, leurs enfants contracteront cette habitude, ce vice devient héréditaire dans les familles. S’il y a tant de maisons qui sont malheureuses, et qui sont véritablement la retraite des démons et l’image de l’enfer, vous en trouverez l’explication dans les blasphèmes et les malédictions de leurs ancêtres, qui ont passé de leur grand’père à leur père et de leur père passent à leurs enfants, et ainsi de suite. Vous avez entendu un père en colère prononcer des jurements, des imprécations et des malédictions ; hé bien ! écoutez ses enfants lorsqu’ils seront en colère : mêmes jurements, mêmes imprécations et le reste. Ainsi les vices des parents passent à leurs enfants comme leurs biens, et encore mieux. Les anthropophages ne tuent que les étrangers pour les manger ; mais, parmi les chrétiens, il y a des pères et mères, qui, pour assouvir leurs passions, souhaitent la mort de ceux à qui ils ont donné la vie, et livrent au démon ceux que Jésus-Christ a rachetés par son sang précieux. Combien de fois n’entend-on pas dire à ces pères et mères sans religion : Ah ! maudit enfant, tu ne… une fois ! tu m’ennuies ; le bon Dieu ne te punira donc pas une bonne fois ! ; je voudrais que tu fusses aussi loin de moi que tu en es près ! ce mâtin d’enfant ! ce démon d’enfant ! ces ch..... d’enfants ! ces bêtes d’enfants ! et le reste. O mon Dieu ! toutes ces malédictions peuvent-elles bien sortir de la bouche d’un père et d’une mère, qui ne devraient souhaiter et désirer que les bénédictions du ciel à leurs pauvres enfants ! Si nous voyons tant d’enfants insensés, revêches, sans religion, estropiés, n’en cherchons pas la cause ailleurs que dans les malédictions des parents ; du moins pour le plus grand nombre.
@@ -85,94 +85,97 @@ Mais quel est le péché de ceux qui souhaitent du mal à leur prochain ? Ce pé
 Hélas ! que de confessions et communions sacrilèges !
 
 @paragrafo 24
-Mais, me direz-vous, que faut-il faire pour ne pas commettre ces péchés, qui sont affreux et capables de nous attirer, toutes sortes de malheurs ? – Il faut que toutes les peines qui nous arrivent nous fassent ressouvenir que, nous étant révoltés contre Dieu, il est juste que les créatures se révoltent contre nous. Il faut ne jamais donner aux autres occasion de nous maudire. Les enfants et les domestiques surtout, doivent faire tout ce qu’ils peuvent, afin de ne pas porter leurs parents ou leurs maîtres à les maudire ; car il est certain que tôt ou tard, il leur arrivera quelque châtiment. Les pères et mères doivent considérer qu’ils n’ont rien de si cher au monde que leurs enfants, et, bien loin de les maudire, ils ne doivent cesser de les bénir, afin que Dieu répande sur eux le bien qu’ils leur désirent. S’il vous arrive quelque chose de fâcheux, au lieu de charger de malédictions ce qui ne va pas comme vous voulez, il vous serait aussi facile et bien plus avantageux de dire : Que Dieu vous bénisse. Imitez le saint homme Job ; qui bénissait le nom du Seigneur dans toutes les peines qui lui arrivaient[^29], et vous recevrez les mêmes grâces que lui. Voyant sa grande soumission à la volonté de Dieu, le démon prend la fuite, les bénédictions se répandent avec abondance sur ses biens, tout lui est rendu au double[^30]. Si, par malheur, il vous arrive de prononcer quelqu’une de ces mauvaises paroles, faites-en vite un acte de contrition pour en demander pardon, et promettez que vous n’y retournerez pas. Sainte Thérèse nous dit que, quand nous prononçons le nom de Dieu avec respect, tout le ciel se réjouit ; tandis que si nous prononçons ces mauvais mots, c’est l’enfer. Un chrétien ne doit jamais perdre de vue que sa langue ne lui est donnée que pour bénir Dieu en ce monde, et le remercier des biens dont il l’a comblé pendant sa vie ; afin de le bénir pendant l’éternité avec les anges et les saints : ce sera le partage de ceux qui auront imité, non le démon, mais les anges. Je vous le souhaite...
+Mais, me direz-vous, que faut-il faire pour ne pas commettre ces péchés, qui sont affreux et capables de nous attirer, toutes sortes de malheurs ? – Il faut que toutes les peines qui nous arrivent nous fassent ressouvenir que, nous étant révoltés contre Dieu, il est juste que les créatures se révoltent contre nous. Il faut ne jamais donner aux autres occasion de nous maudire. Les enfants et les domestiques surtout, doivent faire tout ce qu’ils peuvent, afin de ne pas porter leurs parents ou leurs maîtres à les maudire ; car il est certain que tôt ou tard, il leur arrivera quelque châtiment. Les pères et mères doivent considérer qu’ils n’ont rien de si cher au monde que leurs enfants, et, bien loin de les maudire, ils ne doivent cesser de les bénir, afin que Dieu répande sur eux le bien qu’ils leur désirent. S’il vous arrive quelque chose de fâcheux, au lieu de charger de malédictions ce qui ne va pas comme vous voulez, il vous serait aussi facile et bien plus avantageux de dire : Que Dieu vous bénisse. Imitez le saint homme Job ; qui bénissait le nom du Seigneur dans toutes les peines qui lui arrivaient[^30], et vous recevrez les mêmes grâces que lui. Voyant sa grande soumission à la volonté de Dieu, le démon prend la fuite, les bénédictions se répandent avec abondance sur ses biens, tout lui est rendu au double[^31]. Si, par malheur, il vous arrive de prononcer quelqu’une de ces mauvaises paroles, faites-en vite un acte de contrition pour en demander pardon, et promettez que vous n’y retournerez pas. Sainte Thérèse nous dit que, quand nous prononçons le nom de Dieu avec respect, tout le ciel se réjouit ; tandis que si nous prononçons ces mauvais mots, c’est l’enfer. Un chrétien ne doit jamais perdre de vue que sa langue ne lui est donnée que pour bénir Dieu en ce monde, et le remercier des biens dont il l’a comblé pendant sa vie ; afin de le bénir pendant l’éternité avec les anges et les saints : ce sera le partage de ceux qui auront imité, non le démon, mais les anges. Je vous le souhaite...
 
-@nota 1
+@nota 1 1893
 PS. IV, 5.
 
-@nota 2
+@nota 2 1893
 NUM. XXV.
 
-@nota 3
+@nota 3 1893
 Phinees, pater noster, zelando zelum Dei, accepit testamentum sacerdotii æterni. I MACH. II, 54. PS. CV, 30-31.
 
-@nota 4
+@nota 4 1893
 EXOD. XXXII, 28.
 
-@nota 5
-PS. C, 8.
+@nota 5 1883
+Psaume c, v. 8.
 
-@nota 6
+@nota 6 1893
 MATTH. XXI, 13.
 
-@nota 7
+@nota 7 1893
 Zelus et iracundia minuunt dies. ECCLI. XXX, 26.
 
-@nota 8
+@nota 8 1893
 IS. LVII, 20.
 
-@nota 9
+@nota 9 1883
 Dire un seul mot.
 
-@nota 10
+@nota 10 1893
 MATTH. II, 16.
 
-@nota 11
+@nota 11 1893
 Hérode fit mourir, il est vrai, sa femme nommée Marianne, puis ses quatre enfants : mais ce ne fut point une suite du meurtre des SS. Innocents, comme semble l’insinuer le Saint. En effet, d’après les auteurs Mariamne périt par le poison, l’an. 28 avant Jésus-Christ.
 
-@nota 12
+@nota 12 1893
 Pour cette seconde partie du Sermon, nous renvoyons, une fois pour toutes, le lecteur au Père Lejeune, t.II, Sermon XLVII, Du jurement et du blasphème, auquel le Saint a emprunté la plus grande partie de la doctrine qu’il expose et des exemples qu’il rapporte.
 
-@nota 13
+@nota 13 1893
 Vir multum jurans implebitur iniquitate, et non discedet a domo illius plaga. ECCLI. XXIII, 12.
 
-@nota 14
+@nota 14 1893
 RIBADENEIRA, au 25 Août.
 
-@nota 15
+@nota 15 1893
 RIBADENEIRA, au 13 octobre.
 
-@nota 16
+@nota 16 1893
 Serm. CCCVIII, cap. IV, 4.
 
-@nota 17
+@nota 17 1893
 S. Aug. Ibid.
 
-@nota 18
+@nota 18 1893
 DEUT. XIX, 18-21.
 
-@nota 19
+@nota 19 1893
 De moribus Manichœrum, lib. II, cap. XI.
 
-@nota 20
+@nota 20 1893
 Par exemple Caïphe pendant la Passion. MATTH. XXVI, 69.
 
-@nota 21
+@nota 21 1893
 JOB, I, V.
 
-@nota 22
+@nota 22 1893
 II, REG. XII, 14.
 
-@nota 23
+@nota 23 1893
 LEV. XXIV, 16.
 
-@nota 24
+@nota 24 1883
+Père Le Jeune, t. II, page 234. (Note du Vénérable.)
+
+@nota 25 1893
 LEV. XXIV, 14.
 
-@nota 25
+@nota 26 1893
 Sennachérib fut égorgé, non point dans la même nuit, mais après son retour à Ninive, dans le temple de son dieu Nesroch. IV REG. XIX.
 
-@nota 26
+@nota 27 1893
 Ideo pejus est blasphemare quam pejerare, quoniam pejerando falsæ rei adhibetur testis Deus, blasphemando autem de ipso falsa dicuntur Deo. S. Aug. Contra mendacium, CAP.XIX, 39.
 
-@nota 27
+@nota 28 1893
 Bendiction patris firmat domos filiorum : maledictio autem matris eradicat fundamenta. ECCLI. III, 11.
 
-@nota 28
+@nota 29 1893
 Saint Augustin, qui rapporte cette histoire en détails (De Civit. Dei, lib. XXII, cap. VIII, 22), dit que cette malheureuse mère maudit ses dix enfants, qui furent tous saisis d’un horrible tremblement dans leurs membres : “ tali pœna sunt divinitus cœrciti, ut horribiliter quaterentur omnes tremore membrorum. ”
 
-@nota 29
+@nota 30 1893
 JOB, I, 21.
 
-@nota 30
+@nota 31 1893
 Ibid. XLII, 10.

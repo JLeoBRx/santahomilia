@@ -3,11 +3,11 @@
 @ordem-no-tomo 5
 @edicao-de-referencia 1883
 @texto-de-trabalho transcrição digitada da edição de 1893 (uso interno)
-@conferencia com a edição de 1883: diferenças em colacao-1883.json (revisão pendente)
+@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo3-b.json, revisao-1883/registro-tomo3-c.json, revisao-1883/registro-tomo3.json)
 
 @cabecalho
-13ème DIMANCHE APRÈS LA PENTECÔTE
-Sur le service de Dieu.
+QUATORZIÈME DIMANCHE APRÈS LA PENTECÔTE
+Sur le service de Dieu
 
 @epigrafe
 Quaerite prinaum regnum Dei et justitiam ejus.
@@ -74,71 +74,71 @@ En effet, tout ce qu’il y a de bien dans le monde ce n’est que la religion q
 @paragrafo 20
 Concluons, M.F., en disant que jamais, en suivant le monde, en voulant contenter nos penchants, nous ne serons heureux, ni nous ne pourrons trouver ce que nous cherchons ; au lieu qu’en nous attachant au service de Dieu, toutes nos misères seront bien adoucies, ou plutôt, elles se changeront en joie et en consolation, pensant que nous travaillons pour le ciel. Quelle différence entre celui qui meurt après avoir mal vécu et celui qui meurt après avoir bien vécu ; il n’a plus que le ciel pour partage ; tous ses combats vont finir ; son bonheur, qu’il voit déjà devancé, va commencer pour ne plus finir ! Oui, M.F., donnons-nous à Dieu tout de bon, et nous éprouverons ces grands bienfaits que Dieu ne refusera jamais à celui qui l’aura aimé ! C’est le bonheur que je vous souhaite.
 
-@nota 1
+@nota 1 1893
 MATTH. XI, 29-30.
 
-@nota 2
-C’est-à-dire celui qui ne regarde que les besoins du corps, en disant : Que mangerons-nous, de quoi nous vêtirons-nous ? (Note du Saint.)
+@nota 2 1883
+C’est-à-dire celui qui ne regarde que les besoins du corps, en disant : Que mangerons-nous, de quoi nous vêtirons-nous ? (Note du Vénérable.)
 
-@nota 3
+@nota 3 1893
 MATTH. V, 3 ; XIX, 23.
 
-@nota 4
+@nota 4 1893
 MATTH. V, 5,10.
 
-@nota 5
+@nota 5 1893
 LUC. VI, 25.
 
-@nota 6
+@nota 6 1893
 JOAN. XV, 20 ; LUC. VI, 23.
 
-@nota 7
+@nota 7 1893
 Voir Ribadéneira, au 30 novembre. C’est dans cet auteur que le Saint a puisé le récit du martyre du saint apôtre et beaucoup d’autres traits de la vie des Saints qu’il rapporte.
 
-@nota 8
+@nota 8 1893
 Saint Bernard, cité par Ribadéneira.
 
-@nota 9
+@nota 9 1893
 ACT. XXVI, 29.
 
-@nota 10
+@nota 10 1893
 II COR. VII, 4.
 
-@nota 11
+@nota 11 1893
 MATTH. II, 16.
 
-@nota 12
+@nota 12 1893
 I REG. XXIII.
 
-@nota 13
+@nota 13 1893
 I REG. XXXI.
 
-@nota 14
+@nota 14 1893
 EXOD. XXXII, 31.
 
-@nota 15
+@nota 15 1893
 JOS. X, 12.
 
-@nota 16
+@nota 16 1893
 Voir Les Vies des Saints, par Ribadéneira, t. III, 21 mars.
 
-@nota 17
+@nota 17 1893
 Ce miracle des poissons est bien raconté dans la vie de S. Antoine de Padoue, mais non, que nous sachions du moins, dans celle de S. François de Paule.
 
-@nota 18
+@nota 18 1893
 Ce miracle est raconté dans la vie de S. François d’Assise.
 
-@nota 19
+@nota 19 1893
 Par exemple S. Raymond de Pegnafort et S. François de Paule, cité plus haut. Pour tous ces traits, voir dans Ribadéneira, les vies de ces saints.
 
-@nota 20
-Mettez tous ces empereurs tels qu’un Néron, un Maximien, un Dioclétien... Voyez le prophète Elie ; il était seul pour faire descendre le feu du ciel sur le sacrifice, et les prêtres de Baal étaient cinq cents. (Note du Saint.)
+@nota 20 1883
+Mettez tous ces empereurs tels qu’un Néron, un Maximien, un Dioclétien... Voyez le prophète Elie ; il était seul pour faire descendre le feu du ciel sur le sacrifice, et les prêtres de Baal étaient cinq cents. (Note du Vénérable.)
 
-@nota 21
+@nota 21 1893
 LUC. XVI, 8.
 
-@nota 22
+@nota 22 1893
 II REG. XVI, 12.
 
-@nota 23
+@nota 23 1893
 PS. LXXXIII, 1l.

@@ -1,0 +1,2793 @@
+{
+ "_leia": [
+  "Notas da edição de 1883 no tomo 3: rodapés dentro dos sermões («Note du Vénérable», glossário de termos regionais e uma «Note des éditeurs») e as notas do fim do volume («Notes», notas I e J, p. 417 do PDF).",
+  "Decisão V3: as notas que vêm de 1883 têm o texto de 1883; «antes» guarda a redação de 1893 (variante). Uma nota de 1883 faltava e foi acrescentada (v61, «Père Le Jeune, t. II, page 234.»).",
+  "Nota I: em 1883 a chamada «Voir note I» foi impressa em v53 (p. 187 do PDF), mas a própria nota I diz que se refere à p. 130 do volume (v50), cujo trecho ela cita; a nota fica em v50, como no texto de trabalho (ver «observacao»).",
+  "Decisão V4: cabeçalhos de 1883; o de 1893 fica no catálogo (cabecalho_1893).",
+  "Notas de 1893 que a extração tinha emendado noutra nota (v47, v58) ou deixado sem chamada (v51, v52, v55) voltaram para a sua chamada, quando o lugar dela estava marcado no texto de trabalho («[^?]», número solto, espaço solto). A nota de 1893 «MATTH. XV, 25.» de v52 continua sem chamada: não há marca do lugar no texto de trabalho.",
+  "Origem das notas (decisão V10, 11/12/2026): cada nota de frances/ tem a origem no cabeçalho — «@nota N 1883» (nota da edição de 1883, com o texto de 1883, decisão V3), «@nota N 1893» (só existe na edição de 1893; texto da transcrição de trabalho, não conferido com a impressão de 1893), «@nota N projeto» (nota do projeto). As marcas são postas por ferramentas/homilias/vianney/notas_origem.py a partir das listas abaixo.",
+  "Nenhuma nota de 1893 do tomo 3 tem comentário alheio à obra (como o retirado em v21 pela decisão V10).",
+  "notas_1883: todas as notas de 1883 do tomo (rodapés e «Notes» do fim do volume), com o texto exato, a página do PDF de 1883 e o número atual da nota no sermão. notas_projeto: notas do projeto. notas_1893: as demais, com o texto (lista gerada). alteracoes: cada mudança feita nas notas e cabeçalhos, com o texto anterior («antes»)."
+ ],
+ "notas_1883": [
+  {
+   "sermao": "v45",
+   "nota_no_texto": "32",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 28,
+   "texto": "Saint Jérôme. – Demande que lui fait une dame romaine, si elle serait sauvée. (Note du Vénérable.)"
+  },
+  {
+   "sermao": "v46",
+   "nota_no_texto": "25",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 51,
+   "texto": "Tumulte."
+  },
+  {
+   "sermao": "v48",
+   "nota_no_texto": "5",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 86,
+   "texto": "Différence qu’il y a entre les Commandements de Dieu et ceux de l’Église. (Note du Vénérable.)"
+  },
+  {
+   "sermao": "v48",
+   "nota_no_texto": "16",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 100,
+   "texto": "Instruction des jeunes gens, p. 172. (Note du Vénérable.)"
+  },
+  {
+   "sermao": "v49",
+   "nota_no_texto": "2",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 103,
+   "texto": "C’est-à-dire celui qui ne regarde que les besoins du corps, en disant : Que mangerons-nous, de quoi nous vêtirons-nous ? (Note du Vénérable.)"
+  },
+  {
+   "sermao": "v49",
+   "nota_no_texto": "20",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 110,
+   "texto": "Mettez tous ces empereurs tels qu’un Néron, un Maximien, un Dioclétien... Voyez le prophète Elie ; il était seul pour faire descendre le feu du ciel sur le sacrifice, et les prêtres de Baal étaient cinq cents. (Note du Vénérable.)"
+  },
+  {
+   "sermao": "v50",
+   "nota_no_texto": "6",
+   "origem_1883": "Notes, note I",
+   "pagina_1883_pdf": 417,
+   "texto": "“ Un marché, un peu gros, fait le dimanche, sans nécessité, est un péché mortel. ” Cette décision du Vénérable a été inspirée par des théologiens trop sévères. “ Il est permis de vendre et d’acheter le dimanche, dit Gury (tom. I, p. 300), des maisons, des bestiaux, et autres marchandises présentes ou non, en grande ou en petite quantité, quand bien même on y emploierait un temps notable, pourvu que ces transactions se fassent d’une manière privée. ”",
+   "observacao": "em 1883 a nota I do fim do volume indica «Sermon pour le XIVe Dimanche après la Pentecôte. P. 130.» e cita o trecho deste ponto (p. 138 do PDF, sem chamada no corpo); a chamada «Voir note I à la fin du volume» foi impressa, em 1883, no sermão seguinte do XVIIe domingo (v53, «trésor dans le ciel (1)», p. 187 do PDF), onde a nota não tem relação com o texto. A nota fica aqui, onde a própria nota I diz que se aplica e onde o texto de trabalho (1893) a põe; nada foi acrescentado em v53"
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "23",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 179,
+   "texto": "Ici le Vénérable fait le récit de la Vie de sainte Marine, dont il a déjà parlé dans le sermon du onzième dimanche après la Pentecôte, tome II, p. 425."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "28",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 180,
+   "texto": "Exemple : Rodriguez, tome IV, pages 483 et 365. (Note du Vénér.)"
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "29",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 180,
+   "texto": "Exemple de l’impératrice qui fut traînée par ses domestiques. (Note du Vénérable.)"
+  },
+  {
+   "sermao": "v54",
+   "nota_no_texto": "1",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 209,
+   "texto": "Les 40 martyrs. – La mère de saint Symphorien. (Note du Vénérable.)"
+  },
+  {
+   "sermao": "v54",
+   "nota_no_texto": "6",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 214,
+   "texto": "Saint Eustache martyr. (Note du Vénérable.)"
+  },
+  {
+   "sermao": "v54",
+   "nota_no_texto": "13",
+   "origem_1883": "Notes, note J (chamada «Voir note J à la fin du volume» no rodapé da p. 217 do PDF)",
+   "pagina_1883_pdf": 417,
+   "texto": "“ Faire l’aumône ou rendre service à ses ennemis, est d’une grande charité et d’un grand mérite. ” La faire à ses amis, leur rendre service, c’est une charité moindre sans doute que la première, mais qui ne manque pas d’un certain mérite à récompenser dans l’autre vie, pourvu que ce soit avec une intention surnaturelle."
+  },
+  {
+   "sermao": "v56",
+   "nota_no_texto": "1",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 255,
+   "texto": "Passer, absoudre."
+  },
+  {
+   "sermao": "v56",
+   "nota_no_texto": "2",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 255,
+   "texto": "Il me tarde."
+  },
+  {
+   "sermao": "v57",
+   "nota_no_texto": "28",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 288,
+   "texto": "Souvenez-vous du péché des frères de Joseph. (Note du Vénérable.)"
+  },
+  {
+   "sermao": "v60",
+   "nota_no_texto": "6",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 342,
+   "texto": "Qui hante."
+  },
+  {
+   "sermao": "v60",
+   "nota_no_texto": "7",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 342,
+   "texto": "Propriétaire."
+  },
+  {
+   "sermao": "v60",
+   "nota_no_texto": "14",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 350,
+   "texto": "Se satisfaire."
+  },
+  {
+   "sermao": "v60",
+   "nota_no_texto": "16",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 354,
+   "texto": "Se troubler."
+  },
+  {
+   "sermao": "v61",
+   "nota_no_texto": "5",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 360,
+   "texto": "Psaume c, v. 8."
+  },
+  {
+   "sermao": "v61",
+   "nota_no_texto": "9",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 363,
+   "texto": "Dire un seul mot."
+  },
+  {
+   "sermao": "v61",
+   "nota_no_texto": "24",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 370,
+   "texto": "Père Le Jeune, t. II, page 234. (Note du Vénérable.)",
+   "observacao": "na digitalização o número da página está gasto («2:34»); lido «234»"
+  },
+  {
+   "sermao": "v62",
+   "nota_no_texto": "11",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 386,
+   "texto": "Une servante."
+  },
+  {
+   "sermao": "v62",
+   "nota_no_texto": "12",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 386,
+   "texto": "Un domestique."
+  },
+  {
+   "sermao": "v62",
+   "nota_no_texto": "13",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 389,
+   "texto": "Champ de raves."
+  },
+  {
+   "sermao": "v62",
+   "nota_no_texto": "14",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 391,
+   "texto": "Qui lui aura donné ce chanvre pour son gage."
+  },
+  {
+   "sermao": "v62",
+   "nota_no_texto": "15",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 391,
+   "texto": "A forfait."
+  },
+  {
+   "sermao": "v62",
+   "nota_no_texto": "16",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 391,
+   "texto": "Feront mal... (Note des éditeurs.)"
+  },
+  {
+   "sermao": "v62",
+   "nota_no_texto": "17",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 392,
+   "texto": "Mesures."
+  },
+  {
+   "sermao": "v62",
+   "nota_no_texto": "18",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 392,
+   "texto": "Jeune arbre flexible."
+  },
+  {
+   "sermao": "v62",
+   "nota_no_texto": "19",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 393,
+   "texto": "Un lien de gerbe."
+  },
+  {
+   "sermao": "v62",
+   "nota_no_texto": "20",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 393,
+   "texto": "Des filous."
+  },
+  {
+   "sermao": "v62",
+   "nota_no_texto": "21",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 395,
+   "texto": "Demeurez en repos."
+  },
+  {
+   "sermao": "v62",
+   "nota_no_texto": "22",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 395,
+   "texto": "Gages."
+  },
+  {
+   "sermao": "v62",
+   "nota_no_texto": "23",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 396,
+   "texto": "Fermier."
+  },
+  {
+   "sermao": "v63",
+   "nota_no_texto": "2",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 401,
+   "texto": "Mais, bien loin de travailler à rendre heureuse notre mort, nous faisons tout le contraire ; dites-moi, est-ce cet orgueil qui va vous procurer une bonne mort ? est-ce ce... Détail de tous les autres péchés... Mort de la sainte Vierge. (Note du Vénérable.)"
+  },
+  {
+   "sermao": "v63",
+   "nota_no_texto": "5",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 404,
+   "texto": "Trois choses consoleront un bon chrétien à l’heure de la mort, le passé, le présent et l’avenir... (Note du Vénérable.)"
+  },
+  {
+   "sermao": "v63",
+   "nota_no_texto": "13",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 406,
+   "texto": "Ps. xxx, 10."
+  }
+ ],
+ "notas_projeto": [],
+ "notas_1893": [
+  {
+   "sermao": "v45",
+   "nota_no_texto": "1",
+   "texto": "DEUT. XXVIII."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "2",
+   "texto": "DEUT. XXVIII."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "3",
+   "texto": "GEN. XXII, 16-18."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "4",
+   "texto": "DEUT. VII."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "5",
+   "texto": "LEV. XXVI, 3-12."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "6",
+   "texto": "Ps. CXVIII, 14."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "7",
+   "texto": "II REG. XIII, 28."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "8",
+   "texto": "II REG. XV."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "9",
+   "texto": "II REG. XXIV."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "10",
+   "texto": "III REG. X."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "11",
+   "texto": "III REG. XI."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "12",
+   "texto": "Fecisti nos ad te, et inquietum est cor nostrum donec requiescat in te (Vous nous avez faits pour vous, Seigneur, et notre cœur est inquiet tant qu’il ne repose pas en vous): S. Augustin Confessions, Livre I, chap. 1."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "13",
+   "texto": "MATTH. VI, 25-33."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "14",
+   "texto": "III REG. XIX."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "15",
+   "texto": "III REG. XVII, 14."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "16",
+   "texto": "Le prophète Habacuc fut envoyé, non point “ aux trois enfants qui étaient dans la fournaise de Babylone ”, mais à Daniel enfermé dans la fosse aux lions à Babylone. DAN. XIV, 33."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "17",
+   "texto": "MATTH. XIV, 19."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "18",
+   "texto": "Vie des Pères du désert, t. Ier, p. 21."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "19",
+   "texto": "Voir dans Ribadeneira la vie de sainte Reine, vierge et martyre, au 7 septembre."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "20",
+   "texto": "DAN. XIII."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "21",
+   "texto": "GEN. XXXIX, 20."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "22",
+   "texto": "I JOAN. V, 3."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "23",
+   "texto": "Ps. CXVIII, 165."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "24",
+   "texto": "Luc. XXI, 34."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "25",
+   "texto": "JOAN. XIV, 23."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "26",
+   "texto": "Ps. CXVIII, 1."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "27",
+   "texto": "Luc. I, 6."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "28",
+   "texto": "Luc. I, 39."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "29",
+   "texto": "MATTH. XIX, 17."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "30",
+   "texto": "MATTH. VII, 14-23."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "31",
+   "texto": "APOC. II, 10."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "33",
+   "texto": "PROV. XV, 15."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "34",
+   "texto": "ACT. XXVI, 29."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "35",
+   "texto": "II COR. VII, 14."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "36",
+   "texto": "S. AUG. Conf. lib. IX, cap. IX."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "37",
+   "texto": "IS. LVII, 20."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "38",
+   "texto": "IS. LVII, 21."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "39",
+   "texto": "GEN. IV, 14."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "40",
+   "texto": "GEN. XLII, 21."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "41",
+   "texto": "MATTH. XXVII, 5."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "42",
+   "texto": "MATTH. XI, 29."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "43",
+   "texto": "GEN. III, 17-19."
+  },
+  {
+   "sermao": "v45",
+   "nota_no_texto": "44",
+   "texto": "GEN. IV, 40-12."
+  },
+  {
+   "sermao": "v46",
+   "nota_no_texto": "1",
+   "texto": "...Et cœlites et inferi Tremente curvantur genu. Ex hymn. CREATOR ALME SIDERUM, Temp. Adv."
+  },
+  {
+   "sermao": "v46",
+   "nota_no_texto": "2",
+   "texto": "IS. VI, 1-3."
+  },
+  {
+   "sermao": "v46",
+   "nota_no_texto": "3",
+   "texto": "APOC. V, 11."
+  },
+  {
+   "sermao": "v46",
+   "nota_no_texto": "4",
+   "texto": "Ps. CXVIII, 164."
+  },
+  {
+   "sermao": "v46",
+   "nota_no_texto": "5",
+   "texto": "Ps. CVII, 24."
+  },
+  {
+   "sermao": "v46",
+   "nota_no_texto": "6",
+   "texto": "DAN. VI, 10."
+  },
+  {
+   "sermao": "v46",
+   "nota_no_texto": "7",
+   "texto": "LUC. VI, 12."
+  },
+  {
+   "sermao": "v46",
+   "nota_no_texto": "8",
+   "texto": "Saint Jacques le Mineur. Voir la légende de son office, au 1° mai, 5° leçon des matines."
+  },
+  {
+   "sermao": "v46",
+   "nota_no_texto": "9",
+   "texto": "RIBADENEIRA, au 26 août."
+  },
+  {
+   "sermao": "v46",
+   "nota_no_texto": "10",
+   "texto": "Sainte Lidwine, vierge, dont parle plusieurs fois le Vénérable dans ses Sermons, est honorée le 14 avril. Voir les Vies des Saints par Ribadéneira à ce jour."
+  },
+  {
+   "sermao": "v46",
+   "nota_no_texto": "11",
+   "texto": "Dans Ribadéneira, dont se servait le Vénérable, la Vie des saints Tiburce, Valérien et Maxime, est rapportée également au 16 avril."
+  },
+  {
+   "sermao": "v46",
+   "nota_no_texto": "12",
+   "texto": "EXOD. XXXIII, 20."
+  },
+  {
+   "sermao": "v46",
+   "nota_no_texto": "13",
+   "texto": "Conf. lib. X, cap. XXVII."
+  },
+  {
+   "sermao": "v46",
+   "nota_no_texto": "14",
+   "texto": "RIBADENEIRA, au 4 août."
+  },
+  {
+   "sermao": "v46",
+   "nota_no_texto": "15",
+   "texto": "EXOD. XXXIII, 18-19."
+  },
+  {
+   "sermao": "v46",
+   "nota_no_texto": "16",
+   "texto": "MATTH. XIX, 17."
+  },
+  {
+   "sermao": "v46",
+   "nota_no_texto": "17",
+   "texto": "Sa fête est marquée au 12 octobre. RIBADENEIRA."
+  },
+  {
+   "sermao": "v46",
+   "nota_no_texto": "18",
+   "texto": "RIBADENEIRA, au 26 Janvier."
+  },
+  {
+   "sermao": "v46",
+   "nota_no_texto": "19",
+   "texto": "Manus tuae fecerunt me et plasmeverunt me totum in circuitu. JOB, X, 8."
+  },
+  {
+   "sermao": "v46",
+   "nota_no_texto": "20",
+   "texto": "Non estis vestri. Empti enim estis pretio magno. I COR. VI, 19-20."
+  },
+  {
+   "sermao": "v46",
+   "nota_no_texto": "21",
+   "texto": "I JOAN. III, 1."
+  },
+  {
+   "sermao": "v46",
+   "nota_no_texto": "22",
+   "texto": "I COR. XVI, 22."
+  },
+  {
+   "sermao": "v46",
+   "nota_no_texto": "23",
+   "texto": "Cité par le Père Lejeune, t. III, Sermon XLV, De l’amour de Dieu."
+  },
+  {
+   "sermao": "v46",
+   "nota_no_texto": "24",
+   "texto": "MATTH. II, 38."
+  },
+  {
+   "sermao": "v46",
+   "nota_no_texto": "26",
+   "texto": "Vie des Pères du désert, t. 1° , p. 42."
+  },
+  {
+   "sermao": "v46",
+   "nota_no_texto": "27",
+   "texto": "Ego diligentes me diligo. PROV. VIII, 27. - Ipse Pater amat vos, quia vos me amastis. JOAN. XVI, 27."
+  },
+  {
+   "sermao": "v46",
+   "nota_no_texto": "28",
+   "texto": "Dieu lui-même, dans le Deutéronome, chap. VI, 5-7."
+  },
+  {
+   "sermao": "v46",
+   "nota_no_texto": "29",
+   "texto": "ACT. II, 15."
+  },
+  {
+   "sermao": "v46",
+   "nota_no_texto": "30",
+   "texto": "La tradition de l’Église est que la Sainte Vierge était en prière, à l’heure de minuit, lorsque l’ange Gabriel vint lui annoncer le mystère de l’Incarnation."
+  },
+  {
+   "sermao": "v47",
+   "nota_no_texto": "1",
+   "texto": "Omnis qui diligit, ex Deo natus est. I JOAN. IV, 7."
+  },
+  {
+   "sermao": "v47",
+   "nota_no_texto": "2",
+   "texto": "MATTH. XVII, 40."
+  },
+  {
+   "sermao": "v47",
+   "nota_no_texto": "3",
+   "texto": "ROM. XIII, 9-1O."
+  },
+  {
+   "sermao": "v47",
+   "nota_no_texto": "4",
+   "texto": "JOAN. XIII, 35."
+  },
+  {
+   "sermao": "v47",
+   "nota_no_texto": "5",
+   "texto": "EPH. IV, 2-6."
+  },
+  {
+   "sermao": "v47",
+   "nota_no_texto": "6",
+   "texto": "ROM. XII, 15."
+  },
+  {
+   "sermao": "v47",
+   "nota_no_texto": "7",
+   "texto": "Et violabant me ad populum meum, propter pugillum hordei, et fragmen panis, ut interficerent animas quae non moriuntur. Ez. XIII, 19."
+  },
+  {
+   "sermao": "v47",
+   "nota_no_texto": "8",
+   "texto": "MATTH. IV, 9."
+  },
+  {
+   "sermao": "v47",
+   "nota_no_texto": "9",
+   "texto": "Quid prodest homini si mundum universum lucretur, animae vero suae detrimentum patiatur ? MATTH. XVI, 26."
+  },
+  {
+   "sermao": "v47",
+   "nota_no_texto": "10",
+   "texto": "JAC. II, 2-3"
+  },
+  {
+   "sermao": "v47",
+   "nota_no_texto": "11",
+   "texto": "Vie des Pères du désert, t. IV, p. 23. Histoire d’Euloge d’Alexandrie et de son lépreux."
+  },
+  {
+   "sermao": "v47",
+   "nota_no_texto": "12",
+   "texto": "I COR. XIII, 3."
+  },
+  {
+   "sermao": "v47",
+   "nota_no_texto": "13",
+   "texto": "Vie des Pères du désert, t. VIII, p. 244, Saint Siméon “ surnommé Sal ou Salus, c’est-à-dire l’Extravagant. ”"
+  },
+  {
+   "sermao": "v47",
+   "nota_no_texto": "14",
+   "texto": "Vie des Pères du Désert, t. VIII, p. 165. Saint Abraham, prêtre et solitaire."
+  },
+  {
+   "sermao": "v47",
+   "nota_no_texto": "15",
+   "texto": "MATTH. XXV, 34."
+  },
+  {
+   "sermao": "v47",
+   "nota_no_texto": "16",
+   "texto": "Vie des Pères du désert, t. IV, p. 49. Saint Sérapion le Sindonite."
+  },
+  {
+   "sermao": "v48",
+   "nota_no_texto": "1",
+   "texto": "I COR. IV, 1."
+  },
+  {
+   "sermao": "v48",
+   "nota_no_texto": "2",
+   "texto": "MATTH. XV, 14."
+  },
+  {
+   "sermao": "v48",
+   "nota_no_texto": "3",
+   "texto": "LUC. I, 28."
+  },
+  {
+   "sermao": "v48",
+   "nota_no_texto": "4",
+   "texto": "EXOD. XXX, 18."
+  },
+  {
+   "sermao": "v48",
+   "nota_no_texto": "6",
+   "texto": "Voir le Père Lejeune, t. VIII Sermon CCXVI, pour le jour de Noël, Des trois naissances du Fils de Dieu."
+  },
+  {
+   "sermao": "v48",
+   "nota_no_texto": "7",
+   "texto": "LUC. XXII."
+  },
+  {
+   "sermao": "v48",
+   "nota_no_texto": "8",
+   "texto": "ACT. I, 3, 9."
+  },
+  {
+   "sermao": "v48",
+   "nota_no_texto": "9",
+   "texto": "Luc. XXI, 19."
+  },
+  {
+   "sermao": "v48",
+   "nota_no_texto": "10",
+   "texto": "I COR. XIV, 38."
+  },
+  {
+   "sermao": "v48",
+   "nota_no_texto": "11",
+   "texto": "II PET. II, 2"
+  },
+  {
+   "sermao": "v48",
+   "nota_no_texto": "12",
+   "texto": "MATTH. XII, 33."
+  },
+  {
+   "sermao": "v48",
+   "nota_no_texto": "13",
+   "texto": "MATTH. V, 23."
+  },
+  {
+   "sermao": "v48",
+   "nota_no_texto": "14",
+   "texto": "JAC. II, 13."
+  },
+  {
+   "sermao": "v48",
+   "nota_no_texto": "15",
+   "texto": "MATTH. XVIII, 7."
+  },
+  {
+   "sermao": "v49",
+   "nota_no_texto": "1",
+   "texto": "MATTH. XI, 29-30."
+  },
+  {
+   "sermao": "v49",
+   "nota_no_texto": "3",
+   "texto": "MATTH. V, 3 ; XIX, 23."
+  },
+  {
+   "sermao": "v49",
+   "nota_no_texto": "4",
+   "texto": "MATTH. V, 5,10."
+  },
+  {
+   "sermao": "v49",
+   "nota_no_texto": "5",
+   "texto": "LUC. VI, 25."
+  },
+  {
+   "sermao": "v49",
+   "nota_no_texto": "6",
+   "texto": "JOAN. XV, 20 ; LUC. VI, 23."
+  },
+  {
+   "sermao": "v49",
+   "nota_no_texto": "7",
+   "texto": "Voir Ribadéneira, au 30 novembre. C’est dans cet auteur que le Saint a puisé le récit du martyre du saint apôtre et beaucoup d’autres traits de la vie des Saints qu’il rapporte."
+  },
+  {
+   "sermao": "v49",
+   "nota_no_texto": "8",
+   "texto": "Saint Bernard, cité par Ribadéneira."
+  },
+  {
+   "sermao": "v49",
+   "nota_no_texto": "9",
+   "texto": "ACT. XXVI, 29."
+  },
+  {
+   "sermao": "v49",
+   "nota_no_texto": "10",
+   "texto": "II COR. VII, 4."
+  },
+  {
+   "sermao": "v49",
+   "nota_no_texto": "11",
+   "texto": "MATTH. II, 16."
+  },
+  {
+   "sermao": "v49",
+   "nota_no_texto": "12",
+   "texto": "I REG. XXIII."
+  },
+  {
+   "sermao": "v49",
+   "nota_no_texto": "13",
+   "texto": "I REG. XXXI."
+  },
+  {
+   "sermao": "v49",
+   "nota_no_texto": "14",
+   "texto": "EXOD. XXXII, 31."
+  },
+  {
+   "sermao": "v49",
+   "nota_no_texto": "15",
+   "texto": "JOS. X, 12."
+  },
+  {
+   "sermao": "v49",
+   "nota_no_texto": "16",
+   "texto": "Voir Les Vies des Saints, par Ribadéneira, t. III, 21 mars."
+  },
+  {
+   "sermao": "v49",
+   "nota_no_texto": "17",
+   "texto": "Ce miracle des poissons est bien raconté dans la vie de S. Antoine de Padoue, mais non, que nous sachions du moins, dans celle de S. François de Paule."
+  },
+  {
+   "sermao": "v49",
+   "nota_no_texto": "18",
+   "texto": "Ce miracle est raconté dans la vie de S. François d’Assise."
+  },
+  {
+   "sermao": "v49",
+   "nota_no_texto": "19",
+   "texto": "Par exemple S. Raymond de Pegnafort et S. François de Paule, cité plus haut. Pour tous ces traits, voir dans Ribadéneira, les vies de ces saints."
+  },
+  {
+   "sermao": "v49",
+   "nota_no_texto": "21",
+   "texto": "LUC. XVI, 8."
+  },
+  {
+   "sermao": "v49",
+   "nota_no_texto": "22",
+   "texto": "II REG. XVI, 12."
+  },
+  {
+   "sermao": "v49",
+   "nota_no_texto": "23",
+   "texto": "PS. LXXXIII, 1l."
+  },
+  {
+   "sermao": "v50",
+   "nota_no_texto": "1",
+   "texto": "MATTH. XI, 28-29."
+  },
+  {
+   "sermao": "v50",
+   "nota_no_texto": "2",
+   "texto": "II COR. IV, 17."
+  },
+  {
+   "sermao": "v50",
+   "nota_no_texto": "3",
+   "texto": "MATTH, XVIII, 7."
+  },
+  {
+   "sermao": "v50",
+   "nota_no_texto": "4",
+   "texto": "Voir Ribadéneira, au 19 septembre."
+  },
+  {
+   "sermao": "v50",
+   "nota_no_texto": "5",
+   "texto": "PS, XIII, 1 ; LII, 1."
+  },
+  {
+   "sermao": "v50",
+   "nota_no_texto": "7",
+   "texto": "MATTH. XVIII, 7."
+  },
+  {
+   "sermao": "v50",
+   "nota_no_texto": "8",
+   "texto": "I JOAN. II, 15."
+  },
+  {
+   "sermao": "v50",
+   "nota_no_texto": "9",
+   "texto": "Saint Arsène entendit deux fois, avant et après sa retraite au désert, une voix qui lui disait : “ Arsène, fuis la compagnie des hommes et tu te sauveras. Arsène, fuis les hommes, garde le silence et demeure dans le repos : ce sont là les premiers fondements que tu dois jeter pour élever l’édifice de ton salut. ” Vie des Pères du désert, t. III, p. 239."
+  },
+  {
+   "sermao": "v50",
+   "nota_no_texto": "10",
+   "texto": "III REG. XXII."
+  },
+  {
+   "sermao": "v50",
+   "nota_no_texto": "11",
+   "texto": "Conf. lib. VI, cap. VII et VIII."
+  },
+  {
+   "sermao": "v51",
+   "nota_no_texto": "1",
+   "texto": "Nous lisons dans l’évangile de la Messe la résurrection de la fille de Jaïre, le XXIIIe dimanche après la Pentecôte ; celle du fils de la veuve de Naïm, le jeudi de la IVe semaine de Carême et le XVe dimanche après la Pentecôte ; celle de Lazare, le vendredi de la IVe semaine de Carême."
+  },
+  {
+   "sermao": "v51",
+   "nota_no_texto": "2",
+   "texto": "MARC. V, 42."
+  },
+  {
+   "sermao": "v51",
+   "nota_no_texto": "3",
+   "texto": "LUC. VII, 12."
+  },
+  {
+   "sermao": "v51",
+   "nota_no_texto": "4",
+   "texto": "JOAN. XI."
+  },
+  {
+   "sermao": "v51",
+   "nota_no_texto": "5",
+   "texto": "MARC. XIII, 33."
+  },
+  {
+   "sermao": "v51",
+   "nota_no_texto": "6",
+   "texto": "ECCLI. XII, 5."
+  },
+  {
+   "sermao": "v51",
+   "nota_no_texto": "7",
+   "texto": "Voir Ribadeneira au 10 janvier"
+  },
+  {
+   "sermao": "v51",
+   "nota_no_texto": "8",
+   "texto": "I COR, III, 16 ; VI, 19."
+  },
+  {
+   "sermao": "v51",
+   "nota_no_texto": "9",
+   "texto": "ECCLI. VII, 40."
+  },
+  {
+   "sermao": "v51",
+   "nota_no_texto": "10",
+   "texto": "Isabelle, et non Elisabeth. Mais nous ferons remarquer que Ribadénéira dans sa Vie de S. François de Borgia, au 3O septembre, appelle l’impératrice Élisabeth. Le lecteur sait, comme nous l’avons dit dans la Préface, que le Vénérable se servait de la Vie des Saints de Ribadénéira."
+  },
+  {
+   "sermao": "v51",
+   "nota_no_texto": "11",
+   "texto": "GEN. III, 4."
+  },
+  {
+   "sermao": "v51",
+   "nota_no_texto": "12",
+   "texto": "Le Saint a déjà raconté cet épisode dans un autre sermon."
+  },
+  {
+   "sermao": "v51",
+   "nota_no_texto": "13",
+   "texto": "Per unum hominem peccatum in hunc mundum intravit, et per peccatum. ROM. V, 12."
+  },
+  {
+   "sermao": "v51",
+   "nota_no_texto": "14",
+   "texto": "ECCLI. VII, 40."
+  },
+  {
+   "sermao": "v51",
+   "nota_no_texto": "15",
+   "texto": "I COR,  XV, 31."
+  },
+  {
+   "sermao": "v51",
+   "nota_no_texto": "16",
+   "texto": "MATTH. XVI, 21 ETC."
+  },
+  {
+   "sermao": "v51",
+   "nota_no_texto": "17",
+   "texto": "Vie des Pères du désert, t. V. Saint Zozime et Saint Marie Egyptienne."
+  },
+  {
+   "sermao": "v51",
+   "nota_no_texto": "18",
+   "texto": "Conf. Lib. VI, cap. XVI."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "1",
+   "texto": "Serm. CXV, cap.2 in illud Lucæ.."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "2",
+   "texto": "Respexit in orationem humilium, et non sprevit precem eorum. PS. CI, 18."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "3",
+   "texto": "JER. XLIX, 16."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "4",
+   "texto": "Gloriam præcedit humilitas. PROV. XV, 33."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "5",
+   "texto": "MATTH. XVIII, 3."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "6",
+   "texto": "De gradibus humilitatis et superbiæ, cap. I."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "7",
+   "texto": "Epist. CXVIII, ad Dioscorum, CAP. III, 22."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "8",
+   "texto": "Initium omnis peccati est superbia. ECCLI. X, 15."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "9",
+   "texto": "Voir Rodriguez, Traité de l’humilité, chap. III."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "10",
+   "texto": "MATTH. XIX, 13."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "11",
+   "texto": "Hom. 1a super Missus est, 5."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "12",
+   "texto": "Serm. LIII, in illud Matth. Beati pauperes spiritu."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "13",
+   "texto": "IS. LXVI, 2."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "14",
+   "texto": "Vie des Pères du désert, t.V, p.191-194."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "15",
+   "texto": "Cogitas magnam fabricam construere celsitudinis ? de fundamento prius cogita humilitatis. S. AUG. Serm. in Matth. cap. XI."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "16",
+   "texto": "Vie des Pères du désert, t.Ier, p. 256."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "17",
+   "texto": "Ibid. p. 52."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "18",
+   "texto": "Vie des Père du désert. T. II, p.358."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "19",
+   "texto": "Ibid, p.417."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "20",
+   "texto": "PS. VII, 5."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "21",
+   "texto": "THREN. III, 30. (LIVRES DES LAMENTATIONS)"
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "22",
+   "texto": "ACT. V, 41."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "24",
+   "texto": "JOAN. XV, 5."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "25",
+   "texto": "I COR, XII, 3."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "26",
+   "texto": "Voir Ribadeneira, au 27 septembre."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "27",
+   "texto": "On rapporte la même chose de Saint Dominique"
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "30",
+   "texto": "LUC, VII, 38."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "31",
+   "texto": "MARC. V, 25."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "32",
+   "texto": "II COR, XII, 2."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "33",
+   "texto": "I COR. XV, 8-9."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "34",
+   "texto": "L’Echelle Sainte, cinquième degré."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "35",
+   "texto": "Vie des Pères du désert, t.Ier, p.212. Saint Paphnuce et sainte Thaïs."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "36",
+   "texto": "Cette citation n’est pas du prophète Michée."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "37",
+   "texto": "JOB, XIV, 1."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "38",
+   "texto": "MATTH. V, 3."
+  },
+  {
+   "sermao": "v52",
+   "nota_no_texto": "sem chamada",
+   "texto": "MATTH. XV, 25."
+  },
+  {
+   "sermao": "v53",
+   "nota_no_texto": "1",
+   "texto": "JOAN, XXI, 17."
+  },
+  {
+   "sermao": "v53",
+   "nota_no_texto": "2",
+   "texto": "I JOAN, III, 18."
+  },
+  {
+   "sermao": "v53",
+   "nota_no_texto": "3",
+   "texto": "JOAN. IV, 6."
+  },
+  {
+   "sermao": "v53",
+   "nota_no_texto": "4",
+   "texto": "JOAN. VIII, 11."
+  },
+  {
+   "sermao": "v53",
+   "nota_no_texto": "5",
+   "texto": "HEBR. VII, 25."
+  },
+  {
+   "sermao": "v53",
+   "nota_no_texto": "6",
+   "texto": "JOAN. XIV, 23."
+  },
+  {
+   "sermao": "v53",
+   "nota_no_texto": "7",
+   "texto": "DAN. XIII."
+  },
+  {
+   "sermao": "v53",
+   "nota_no_texto": "8",
+   "texto": "II MACH, VI."
+  },
+  {
+   "sermao": "v53",
+   "nota_no_texto": "9",
+   "texto": "I JOAN, II, 4."
+  },
+  {
+   "sermao": "v53",
+   "nota_no_texto": "10",
+   "texto": "Ribadeneira au 20 septembre. L’histoire de Sainte Eustache est plusieurs fois citée par le Saint."
+  },
+  {
+   "sermao": "v53",
+   "nota_no_texto": "11",
+   "texto": "MATTH. XXV, 40."
+  },
+  {
+   "sermao": "v53",
+   "nota_no_texto": "12",
+   "texto": "MATTH. XXVI, 13."
+  },
+  {
+   "sermao": "v53",
+   "nota_no_texto": "13",
+   "texto": "JOAN. XX."
+  },
+  {
+   "sermao": "v53",
+   "nota_no_texto": "14",
+   "texto": "Ribadeneira, au 4 août."
+  },
+  {
+   "sermao": "v53",
+   "nota_no_texto": "15",
+   "texto": "Ribadeneira au 1er février."
+  },
+  {
+   "sermao": "v54",
+   "nota_no_texto": "2",
+   "texto": "GEN. XXXVII."
+  },
+  {
+   "sermao": "v54",
+   "nota_no_texto": "3",
+   "texto": "GEN. XLII-XLVII."
+  },
+  {
+   "sermao": "v54",
+   "nota_no_texto": "4",
+   "texto": "JOB, II, 8."
+  },
+  {
+   "sermao": "v54",
+   "nota_no_texto": "5",
+   "texto": "TOB. II, 11."
+  },
+  {
+   "sermao": "v54",
+   "nota_no_texto": "7",
+   "texto": "TOB. IV."
+  },
+  {
+   "sermao": "v54",
+   "nota_no_texto": "8",
+   "texto": "Vie des Pères du désert, t. Ier, p.28."
+  },
+  {
+   "sermao": "v54",
+   "nota_no_texto": "9",
+   "texto": "Ibid. p. 14"
+  },
+  {
+   "sermao": "v54",
+   "nota_no_texto": "10",
+   "texto": "Ribadeneira au 17 juillet."
+  },
+  {
+   "sermao": "v54",
+   "nota_no_texto": "11",
+   "texto": "Vie des Pères du désert, t.IV, saint Sérapion le Sédonite."
+  },
+  {
+   "sermao": "v54",
+   "nota_no_texto": "12",
+   "texto": "MATTH. XXV."
+  },
+  {
+   "sermao": "v54",
+   "nota_no_texto": "14",
+   "texto": "I COR. XIII, 4."
+  },
+  {
+   "sermao": "v54",
+   "nota_no_texto": "15",
+   "texto": "CANT. IV, 9."
+  },
+  {
+   "sermao": "v54",
+   "nota_no_texto": "16",
+   "texto": "I COR. XII, 3."
+  },
+  {
+   "sermao": "v54",
+   "nota_no_texto": "17",
+   "texto": "II NUM, XII."
+  },
+  {
+   "sermao": "v54",
+   "nota_no_texto": "18",
+   "texto": "ACT. VII, 59."
+  },
+  {
+   "sermao": "v54",
+   "nota_no_texto": "19",
+   "texto": "MATTH. VII, 21.."
+  },
+  {
+   "sermao": "v54",
+   "nota_no_texto": "20",
+   "texto": "Desiderium habens dissolvi, et esse cum Christo, multo magis melius. PHIL. I, 23"
+  },
+  {
+   "sermao": "v54",
+   "nota_no_texto": "21",
+   "texto": "Il est rapporté dans la vie de Saint Paphnuce une histoire à peu près semblable. Vie des Pères du désert, t. Ier, p. 208."
+  },
+  {
+   "sermao": "v55",
+   "nota_no_texto": "1",
+   "texto": "I COR, VI, 15-20."
+  },
+  {
+   "sermao": "v55",
+   "nota_no_texto": "2",
+   "texto": "Frumentum electorum, et vinum germinans virgines. ZACH. IX, 17."
+  },
+  {
+   "sermao": "v55",
+   "nota_no_texto": "3",
+   "texto": "LUC. I."
+  },
+  {
+   "sermao": "v55",
+   "nota_no_texto": "4",
+   "texto": "MATTH. V, 8."
+  },
+  {
+   "sermao": "v55",
+   "nota_no_texto": "5",
+   "texto": "RIBADENEIRA, au 21 janvier."
+  },
+  {
+   "sermao": "v55",
+   "nota_no_texto": "6",
+   "texto": "SAP. IV, 1."
+  },
+  {
+   "sermao": "v55",
+   "nota_no_texto": "7",
+   "texto": "TOB. V-VIII."
+  },
+  {
+   "sermao": "v55",
+   "nota_no_texto": "8",
+   "texto": "RIBADENEIRA, au 22 novembre."
+  },
+  {
+   "sermao": "v55",
+   "nota_no_texto": "9",
+   "texto": "RIBADENEIRA au 16 novembre."
+  },
+  {
+   "sermao": "v55",
+   "nota_no_texto": "10",
+   "texto": "Ibid. au 5 février."
+  },
+  {
+   "sermao": "v55",
+   "nota_no_texto": "11",
+   "texto": "Ibid. au 28 juin."
+  },
+  {
+   "sermao": "v55",
+   "nota_no_texto": "12",
+   "texto": "Oculos habentes plenos adulteri et incessabilis delicti. II PET. II, 14."
+  },
+  {
+   "sermao": "v55",
+   "nota_no_texto": "13",
+   "texto": "Propter sepciem mulieris multi perierunt. PROV. IX, 9."
+  },
+  {
+   "sermao": "v55",
+   "nota_no_texto": "14",
+   "texto": "Salomon et non l’apôtre saint Jacques, dit : Et ut scivi quoniam aliter non possem esse continens, nisi Deus det, et hoc ipsum erat sapinltiæ, scire cujus esset hoc donum : adii Doninum, et deprecatus sum ilium, et dixi ex totis pracordiis meis. SAP. VIII, 21."
+  },
+  {
+   "sermao": "v55",
+   "nota_no_texto": "15",
+   "texto": "Vinum germinans virgines. ZACH. IX, 17."
+  },
+  {
+   "sermao": "v55",
+   "nota_no_texto": "16",
+   "texto": "GEN. XXXIX, 12."
+  },
+  {
+   "sermao": "v55",
+   "nota_no_texto": "17",
+   "texto": "RIBADENEIRA au 7 mars."
+  },
+  {
+   "sermao": "v55",
+   "nota_no_texto": "18",
+   "texto": "Vie des Pères du désert, t.V, p.264."
+  },
+  {
+   "sermao": "v55",
+   "nota_no_texto": "19",
+   "texto": "S. Hieron. Vita S.Pauli, primi Eremitæ, 3."
+  },
+  {
+   "sermao": "v55",
+   "nota_no_texto": "20",
+   "texto": "RIBADENEIRA, au 13 février."
+  },
+  {
+   "sermao": "v55",
+   "nota_no_texto": "21",
+   "texto": "RIBADENEIRA, au 26 septembre."
+  },
+  {
+   "sermao": "v56",
+   "nota_no_texto": "3",
+   "texto": "Desideria occidunt pigrum ; noluerunt enim quidquam manus ejus operari ; tota die concupiscit et desiderat. PROV. XXI, 25."
+  },
+  {
+   "sermao": "v57",
+   "nota_no_texto": "1",
+   "texto": "LUC. IV, 29."
+  },
+  {
+   "sermao": "v57",
+   "nota_no_texto": "2",
+   "texto": "JOAN. VII, 59 ; X, 31."
+  },
+  {
+   "sermao": "v57",
+   "nota_no_texto": "3",
+   "texto": "Ibid., VII, 1 ; XI, 53."
+  },
+  {
+   "sermao": "v57",
+   "nota_no_texto": "4",
+   "texto": "JOAN, XI, 47-48."
+  },
+  {
+   "sermao": "v57",
+   "nota_no_texto": "5",
+   "texto": "MATTH. IX, 2."
+  },
+  {
+   "sermao": "v57",
+   "nota_no_texto": "6",
+   "texto": "IIa IIæ, qu. XXXVI, art. 1."
+  },
+  {
+   "sermao": "v57",
+   "nota_no_texto": "7",
+   "texto": "GEN. III, V."
+  },
+  {
+   "sermao": "v57",
+   "nota_no_texto": "8",
+   "texto": "I JOAN. III, 12."
+  },
+  {
+   "sermao": "v57",
+   "nota_no_texto": "9",
+   "texto": "GEN. IV, 5."
+  },
+  {
+   "sermao": "v57",
+   "nota_no_texto": "10",
+   "texto": "GEN. XXVII, 41."
+  },
+  {
+   "sermao": "v57",
+   "nota_no_texto": "11",
+   "texto": "GEN. XXXVII, 8."
+  },
+  {
+   "sermao": "v57",
+   "nota_no_texto": "12",
+   "texto": "I REG. XVIII, 8."
+  },
+  {
+   "sermao": "v57",
+   "nota_no_texto": "13",
+   "texto": "Vie des Père du désert, t.III, p.16. Paphnuce, “ surnommé Bubale ou Buffle, à cause du grand amour qu’il avait pour la solitude, l’animal qui porte ce nom faisant sa demeure ordinaire dans les déserts. ”"
+  },
+  {
+   "sermao": "v57",
+   "nota_no_texto": "14",
+   "texto": "Vere stultum interficit iracundia, et parvulum occidit invidia. Job. V, 2."
+  },
+  {
+   "sermao": "v57",
+   "nota_no_texto": "15",
+   "texto": "MATTH. V, 44."
+  },
+  {
+   "sermao": "v57",
+   "nota_no_texto": "16",
+   "texto": "EXOD. XXII, 31-32."
+  },
+  {
+   "sermao": "v57",
+   "nota_no_texto": "17",
+   "texto": "ROM, IX, 3."
+  },
+  {
+   "sermao": "v57",
+   "nota_no_texto": "18",
+   "texto": "ROM, XII, 5."
+  },
+  {
+   "sermao": "v57",
+   "nota_no_texto": "19",
+   "texto": "ROM. XII, 15."
+  },
+  {
+   "sermao": "v57",
+   "nota_no_texto": "20",
+   "texto": "ROM. XII, 15."
+  },
+  {
+   "sermao": "v57",
+   "nota_no_texto": "21",
+   "texto": "DAN. VI, 4."
+  },
+  {
+   "sermao": "v57",
+   "nota_no_texto": "22",
+   "texto": "PROV. XXIII, 6."
+  },
+  {
+   "sermao": "v57",
+   "nota_no_texto": "23",
+   "texto": "GEN. IV, 5."
+  },
+  {
+   "sermao": "v57",
+   "nota_no_texto": "24",
+   "texto": "NUM. XII."
+  },
+  {
+   "sermao": "v57",
+   "nota_no_texto": "25",
+   "texto": "NUM. XVI."
+  },
+  {
+   "sermao": "v57",
+   "nota_no_texto": "26",
+   "texto": "EXOD. I ;"
+  },
+  {
+   "sermao": "v57",
+   "nota_no_texto": "27",
+   "texto": "I REG. XVIII, 7-8."
+  },
+  {
+   "sermao": "v57",
+   "nota_no_texto": "29",
+   "texto": "Noverim me, ut oderim me."
+  },
+  {
+   "sermao": "v57",
+   "nota_no_texto": "30",
+   "texto": "MATTH. XV, 32."
+  },
+  {
+   "sermao": "v57",
+   "nota_no_texto": "31",
+   "texto": "ACT. IV, 32."
+  },
+  {
+   "sermao": "v57",
+   "nota_no_texto": "32",
+   "texto": "I JOAN. IV, 20."
+  },
+  {
+   "sermao": "v58",
+   "nota_no_texto": "1",
+   "texto": "I COR . VI, 15, 19."
+  },
+  {
+   "sermao": "v58",
+   "nota_no_texto": "2",
+   "texto": "Omnis mulier, quæ est fornicaria, quasi stercus in via conculcabitur. PROV. IX, 10."
+  },
+  {
+   "sermao": "v58",
+   "nota_no_texto": "3",
+   "texto": "GEN. VI."
+  },
+  {
+   "sermao": "v58",
+   "nota_no_texto": "4",
+   "texto": "Ibid. XIX."
+  },
+  {
+   "sermao": "v58",
+   "nota_no_texto": "5",
+   "texto": "NUM. XXV, 9."
+  },
+  {
+   "sermao": "v58",
+   "nota_no_texto": "6",
+   "texto": "APOC. XVII, 3."
+  },
+  {
+   "sermao": "v58",
+   "nota_no_texto": "7",
+   "texto": "Le Saint a sans doute emprunté du P. Lejeune, t. II, Sermon LIV, De la luxure, cette application de la figure de l’Apocalypse au vice de l’impureté."
+  },
+  {
+   "sermao": "v58",
+   "nota_no_texto": "8",
+   "texto": "Pepigi fœdus cum oculis meis, ut ne cogitarem quidem de virgine. JOB. XXXI, 1."
+  },
+  {
+   "sermao": "v58",
+   "nota_no_texto": "9",
+   "texto": "Tenent tympanum et citharum, et gaudent ad sonitum organi. Ducunt in bonis dies suos, et in puncto ad inferna descundunt. JOB. XXI, 12, 13. Ce texte est de Job et non du prophète Isaïe. Nous ferons remarquer que ce n’est pas la seule fois que le Saint attribue à un auteur des textes qui appartiennent à un autre."
+  },
+  {
+   "sermao": "v58",
+   "nota_no_texto": "10",
+   "texto": "RIBADÉNÉRIA, au 31 juillet."
+  },
+  {
+   "sermao": "v58",
+   "nota_no_texto": "11",
+   "texto": "DAN. III, 94."
+  },
+  {
+   "sermao": "v58",
+   "nota_no_texto": "12",
+   "texto": "Quid enim bonum ejus est, et quid pulchrum ejus, nisi frumentum electorum, et vinum germinans virgines ? ZACH. IX, 17."
+  },
+  {
+   "sermao": "v58",
+   "nota_no_texto": "13",
+   "texto": "Hom. 2e super Missus est, 17."
+  },
+  {
+   "sermao": "v58",
+   "nota_no_texto": "14",
+   "texto": "GEN. XXXIX, 12."
+  },
+  {
+   "sermao": "v58",
+   "nota_no_texto": "15",
+   "texto": "DAN. XIII."
+  },
+  {
+   "sermao": "v58",
+   "nota_no_texto": "16",
+   "texto": "RIBADENERIA, au 13 février."
+  },
+  {
+   "sermao": "v58",
+   "nota_no_texto": "17",
+   "texto": "Ibid, au 7 mars."
+  },
+  {
+   "sermao": "v58",
+   "nota_no_texto": "18",
+   "texto": "Ibid, au 21 mars."
+  },
+  {
+   "sermao": "v58",
+   "nota_no_texto": "19",
+   "texto": "Lettre 22e, à Eustochie, citée dans la Vie des Pères du désert, t. V, p. 263."
+  },
+  {
+   "sermao": "v58",
+   "nota_no_texto": "20",
+   "texto": "MATTH. V, 8."
+  },
+  {
+   "sermao": "v59",
+   "nota_no_texto": "1",
+   "texto": "GEN. XXIV."
+  },
+  {
+   "sermao": "v59",
+   "nota_no_texto": "2",
+   "texto": "I REG. I et II."
+  },
+  {
+   "sermao": "v59",
+   "nota_no_texto": "3",
+   "texto": "LUC. I."
+  },
+  {
+   "sermao": "v59",
+   "nota_no_texto": "4",
+   "texto": "II MACH. VII."
+  },
+  {
+   "sermao": "v59",
+   "nota_no_texto": "5",
+   "texto": "ACT. X, 2."
+  },
+  {
+   "sermao": "v59",
+   "nota_no_texto": "6",
+   "texto": "JOAN. IV, 53."
+  },
+  {
+   "sermao": "v59",
+   "nota_no_texto": "7",
+   "texto": "TOB. VII."
+  },
+  {
+   "sermao": "v60",
+   "nota_no_texto": "1",
+   "texto": "Neque ebriosi… regnum Dei posidebunt. I COR. VI, 10."
+  },
+  {
+   "sermao": "v60",
+   "nota_no_texto": "2",
+   "texto": "Væ qui potentes estis ad libendum vinum, et viri fortes ad miscendam ebrietatem. Væ qui consurgitis mane ad ebrietatem sectandam, et potandum usque ad vesperam, ut vino æstuetis... IS. V, 22, 11."
+  },
+  {
+   "sermao": "v60",
+   "nota_no_texto": "3",
+   "texto": "PROV. VI, 6."
+  },
+  {
+   "sermao": "v60",
+   "nota_no_texto": "4",
+   "texto": "PROV. XXIII, 22."
+  },
+  {
+   "sermao": "v60",
+   "nota_no_texto": "5",
+   "texto": "Ne intuearis vinum, quando flavescit, cum splenduerit in vitro color ejus : ingreditur blande, sed in novissimo mordebit ut coluber, et sicut regulus venena difundet. PROV. XXIII, 31, 32."
+  },
+  {
+   "sermao": "v60",
+   "nota_no_texto": "8",
+   "texto": "I COR, VI, 15."
+  },
+  {
+   "sermao": "v60",
+   "nota_no_texto": "9",
+   "texto": "Opera eorum opera inutilia, et opus iniquitatis in manibus eorum. IS. LIX, 6. Le Saint fait sans doute allusion à ce passage d’Isaïe, qui peut s’entendre des ivrognes comme de tous les autres pécheurs."
+  },
+  {
+   "sermao": "v60",
+   "nota_no_texto": "10",
+   "texto": "DAN. V."
+  },
+  {
+   "sermao": "v60",
+   "nota_no_texto": "11",
+   "texto": "JUDITH, XII, 20."
+  },
+  {
+   "sermao": "v60",
+   "nota_no_texto": "12",
+   "texto": "Cui væ ? cujus patri væ ? cui rixæ ? cui foveæ ? cui sine causa vulnera ? cui suffusio oculorum ? Nonne his gui commorantur in vine, et student calicibus epotandis ? PROV, XXIII, 29-30."
+  },
+  {
+   "sermao": "v60",
+   "nota_no_texto": "13",
+   "texto": "Conf. Lib.IX, cap. VIII, 18."
+  },
+  {
+   "sermao": "v60",
+   "nota_no_texto": "15",
+   "texto": "Ibid. cap. IX."
+  },
+  {
+   "sermao": "v60",
+   "nota_no_texto": "17",
+   "texto": "IS. V, 22. Cité plus haut."
+  },
+  {
+   "sermao": "v60",
+   "nota_no_texto": "18",
+   "texto": "JŒL, I, 5."
+  },
+  {
+   "sermao": "v61",
+   "nota_no_texto": "1",
+   "texto": "PS. IV, 5."
+  },
+  {
+   "sermao": "v61",
+   "nota_no_texto": "2",
+   "texto": "NUM. XXV."
+  },
+  {
+   "sermao": "v61",
+   "nota_no_texto": "3",
+   "texto": "Phinees, pater noster, zelando zelum Dei, accepit testamentum sacerdotii æterni. I MACH. II, 54. PS. CV, 30-31."
+  },
+  {
+   "sermao": "v61",
+   "nota_no_texto": "4",
+   "texto": "EXOD. XXXII, 28."
+  },
+  {
+   "sermao": "v61",
+   "nota_no_texto": "6",
+   "texto": "MATTH. XXI, 13."
+  },
+  {
+   "sermao": "v61",
+   "nota_no_texto": "7",
+   "texto": "Zelus et iracundia minuunt dies. ECCLI. XXX, 26."
+  },
+  {
+   "sermao": "v61",
+   "nota_no_texto": "8",
+   "texto": "IS. LVII, 20."
+  },
+  {
+   "sermao": "v61",
+   "nota_no_texto": "10",
+   "texto": "MATTH. II, 16."
+  },
+  {
+   "sermao": "v61",
+   "nota_no_texto": "11",
+   "texto": "Hérode fit mourir, il est vrai, sa femme nommée Marianne, puis ses quatre enfants : mais ce ne fut point une suite du meurtre des SS. Innocents, comme semble l’insinuer le Saint. En effet, d’après les auteurs Mariamne périt par le poison, l’an. 28 avant Jésus-Christ."
+  },
+  {
+   "sermao": "v61",
+   "nota_no_texto": "12",
+   "texto": "Pour cette seconde partie du Sermon, nous renvoyons, une fois pour toutes, le lecteur au Père Lejeune, t.II, Sermon XLVII, Du jurement et du blasphème, auquel le Saint a emprunté la plus grande partie de la doctrine qu’il expose et des exemples qu’il rapporte."
+  },
+  {
+   "sermao": "v61",
+   "nota_no_texto": "13",
+   "texto": "Vir multum jurans implebitur iniquitate, et non discedet a domo illius plaga. ECCLI. XXIII, 12."
+  },
+  {
+   "sermao": "v61",
+   "nota_no_texto": "14",
+   "texto": "RIBADENEIRA, au 25 Août."
+  },
+  {
+   "sermao": "v61",
+   "nota_no_texto": "15",
+   "texto": "RIBADENEIRA, au 13 octobre."
+  },
+  {
+   "sermao": "v61",
+   "nota_no_texto": "16",
+   "texto": "Serm. CCCVIII, cap. IV, 4."
+  },
+  {
+   "sermao": "v61",
+   "nota_no_texto": "17",
+   "texto": "S. Aug. Ibid."
+  },
+  {
+   "sermao": "v61",
+   "nota_no_texto": "18",
+   "texto": "DEUT. XIX, 18-21."
+  },
+  {
+   "sermao": "v61",
+   "nota_no_texto": "19",
+   "texto": "De moribus Manichœrum, lib. II, cap. XI."
+  },
+  {
+   "sermao": "v61",
+   "nota_no_texto": "20",
+   "texto": "Par exemple Caïphe pendant la Passion. MATTH. XXVI, 69."
+  },
+  {
+   "sermao": "v61",
+   "nota_no_texto": "21",
+   "texto": "JOB, I, V."
+  },
+  {
+   "sermao": "v61",
+   "nota_no_texto": "22",
+   "texto": "II, REG. XII, 14."
+  },
+  {
+   "sermao": "v61",
+   "nota_no_texto": "23",
+   "texto": "LEV. XXIV, 16."
+  },
+  {
+   "sermao": "v61",
+   "nota_no_texto": "25",
+   "texto": "LEV. XXIV, 14."
+  },
+  {
+   "sermao": "v61",
+   "nota_no_texto": "26",
+   "texto": "Sennachérib fut égorgé, non point dans la même nuit, mais après son retour à Ninive, dans le temple de son dieu Nesroch. IV REG. XIX."
+  },
+  {
+   "sermao": "v61",
+   "nota_no_texto": "27",
+   "texto": "Ideo pejus est blasphemare quam pejerare, quoniam pejerando falsæ rei adhibetur testis Deus, blasphemando autem de ipso falsa dicuntur Deo. S. Aug. Contra mendacium, CAP.XIX, 39."
+  },
+  {
+   "sermao": "v61",
+   "nota_no_texto": "28",
+   "texto": "Bendiction patris firmat domos filiorum : maledictio autem matris eradicat fundamenta. ECCLI. III, 11."
+  },
+  {
+   "sermao": "v61",
+   "nota_no_texto": "29",
+   "texto": "Saint Augustin, qui rapporte cette histoire en détails (De Civit. Dei, lib. XXII, cap. VIII, 22), dit que cette malheureuse mère maudit ses dix enfants, qui furent tous saisis d’un horrible tremblement dans leurs membres : “ tali pœna sunt divinitus cœrciti, ut horribiliter quaterentur omnes tremore membrorum. ”"
+  },
+  {
+   "sermao": "v61",
+   "nota_no_texto": "30",
+   "texto": "JOB, I, 21."
+  },
+  {
+   "sermao": "v61",
+   "nota_no_texto": "31",
+   "texto": "Ibid. XLII, 10."
+  },
+  {
+   "sermao": "v62",
+   "nota_no_texto": "1",
+   "texto": "OS. IV, 2"
+  },
+  {
+   "sermao": "v62",
+   "nota_no_texto": "2",
+   "texto": "JOB, I, 21."
+  },
+  {
+   "sermao": "v62",
+   "nota_no_texto": "3",
+   "texto": "I, TIM. VI, 9."
+  },
+  {
+   "sermao": "v62",
+   "nota_no_texto": "4",
+   "texto": "Ep. St. Ad Macedonium, cap. VI, 22."
+  },
+  {
+   "sermao": "v62",
+   "nota_no_texto": "5",
+   "texto": "ZACH. V, 3-4."
+  },
+  {
+   "sermao": "v62",
+   "nota_no_texto": "6",
+   "texto": "III REG, XXI."
+  },
+  {
+   "sermao": "v62",
+   "nota_no_texto": "7",
+   "texto": "IV REG. IX."
+  },
+  {
+   "sermao": "v62",
+   "nota_no_texto": "8",
+   "texto": "IV, REG. X, 7."
+  },
+  {
+   "sermao": "v62",
+   "nota_no_texto": "9",
+   "texto": "Voir dans Ribadeneira, au 26 février, la vie de Saint Victor d’Arcis-sur-Aube."
+  },
+  {
+   "sermao": "v62",
+   "nota_no_texto": "10",
+   "texto": "Cette vision ne se trouve pas dans le prophète Zacharie."
+  },
+  {
+   "sermao": "v63",
+   "nota_no_texto": "1",
+   "texto": "Satutum est hominibus SEMEL mori. HEBR. IX, 27."
+  },
+  {
+   "sermao": "v63",
+   "nota_no_texto": "3",
+   "texto": "Si ceciderit lignum ad austrum, aut ad aquilonem, in quocumque loco ceciderit, ibi erit. ECCLI. XI, 3."
+  },
+  {
+   "sermao": "v63",
+   "nota_no_texto": "4",
+   "texto": "JOB, XIV, 1-2."
+  },
+  {
+   "sermao": "v63",
+   "nota_no_texto": "6",
+   "texto": "HEBR. XII, 14."
+  },
+  {
+   "sermao": "v63",
+   "nota_no_texto": "7",
+   "texto": "ROM. XII, 24."
+  },
+  {
+   "sermao": "v63",
+   "nota_no_texto": "8",
+   "texto": "PS. CXLI, 8 ; LIV. 7."
+  },
+  {
+   "sermao": "v63",
+   "nota_no_texto": "9",
+   "texto": "CANT, V, 8."
+  },
+  {
+   "sermao": "v63",
+   "nota_no_texto": "10",
+   "texto": "IS. LI, 17, 22 ; LII, 1-2."
+  },
+  {
+   "sermao": "v63",
+   "nota_no_texto": "11",
+   "texto": "RIBADENEIRA, au 14 avril."
+  },
+  {
+   "sermao": "v63",
+   "nota_no_texto": "12",
+   "texto": "Ibid. au 23 janvier, saint Clément, évêque d’Ancyre et martyr."
+  },
+  {
+   "sermao": "v63",
+   "nota_no_texto": "14",
+   "texto": "RIBADENEIRA au 1er février."
+  },
+  {
+   "sermao": "v63",
+   "nota_no_texto": "15",
+   "texto": "RIBADENEIRA au 30 novembre"
+  },
+  {
+   "sermao": "v63",
+   "nota_no_texto": "16",
+   "texto": "Ibid. au 26 janvier"
+  },
+  {
+   "sermao": "v63",
+   "nota_no_texto": "17",
+   "texto": "Non est oblectamentum super cordis gaudium. ECCLI. XXX. 16."
+  },
+  {
+   "sermao": "v63",
+   "nota_no_texto": "18",
+   "texto": "ACT. XX."
+  },
+  {
+   "sermao": "v63",
+   "nota_no_texto": "19",
+   "texto": "LUC, XXIII, 43."
+  },
+  {
+   "sermao": "v63",
+   "nota_no_texto": "20",
+   "texto": "IS. XXXVIII, 3."
+  },
+  {
+   "sermao": "v63",
+   "nota_no_texto": "21",
+   "texto": "Beati, qui in Domino moriuntur... Opera enim illorum sequuntur illos. APOC. XIV, 13."
+  },
+  {
+   "sermao": "v63",
+   "nota_no_texto": "22",
+   "texto": "Dicite jusio quoniam bene, quoniam fructum adinventionum suarum comedet. IS. III, 10."
+  },
+  {
+   "sermao": "v63",
+   "nota_no_texto": "23",
+   "texto": "RIBADENEIRA, au 10 septembre"
+  },
+  {
+   "sermao": "v63",
+   "nota_no_texto": "24",
+   "texto": "Væ impio in malum : retributio enim manuum ejus fiet ei. IS. III, 11."
+  },
+  {
+   "sermao": "v63",
+   "nota_no_texto": "25",
+   "texto": "ECCLI. XIV, 13."
+  },
+  {
+   "sermao": "v63",
+   "nota_no_texto": "26",
+   "texto": "JUDIC. IX."
+  },
+  {
+   "sermao": "v63",
+   "nota_no_texto": "27",
+   "texto": "I REG. XXXI."
+  },
+  {
+   "sermao": "v63",
+   "nota_no_texto": "28",
+   "texto": "II REG. XVIII."
+  },
+  {
+   "sermao": "v63",
+   "nota_no_texto": "29",
+   "texto": "MATTH. XXVI, 39."
+  }
+ ],
+ "alteracoes": [
+  {
+   "sermao": "v45",
+   "o_que": "nota",
+   "antes": "Saint Jérôme. - Demande que lui fait une dame romaine, si elle serait sauvée.  (Note du Saint.)",
+   "depois": "Saint Jérôme. – Demande que lui fait une dame romaine, si elle serait sauvée. (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 28,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v45",
+   "o_que": "cabeçalho",
+   "antes": [
+    "12ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le premier Commandement de Dieu",
+    "(PREMIER SERMON)"
+   ],
+   "depois": [
+    "DOUZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le premier Commandement de Dieu"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v46",
+   "o_que": "cabeçalho",
+   "antes": [
+    "12ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le premier Commandement de Dieu",
+    "(DEUXIÈME SERMON)"
+   ],
+   "depois": [
+    "DOUZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le premier Commandement de Dieu",
+    "(Deuxième Sermon)"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v47",
+   "o_que": "nota de 1893 separada",
+   "antes": "ROM. XII, 15. 2Et violabant me ad populum meum, propter pugillum hordei, et fragmen panis, ut interficerent animas quae non moriuntur. Ez. XIII, 19.",
+   "depois": [
+    "ROM. XII, 15.",
+    "Et violabant me ad populum meum, propter pugillum hordei, et fragmen panis, ut interficerent animas quae non moriuntur. Ez. XIII, 19."
+   ],
+   "chamada": "une poignée de foin[^…]",
+   "motivo": "a extração tinha emendado duas notas de 1893 numa só (o «2» antes do segundo texto era o número da nota); a segunda volta para a sua chamada, marcada [^?] no texto de trabalho"
+  },
+  {
+   "sermao": "v47",
+   "o_que": "cabeçalho",
+   "antes": [
+    "12ème DIMANCHE APRÈS LA PENTECÔTE",
+    "(TROISIÈME SERMON)",
+    "Sur l’amour du prochain."
+   ],
+   "depois": [
+    "DOUZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "(Troisième Sermon)",
+    "Sur l’amour du prochain"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v48",
+   "o_que": "nota",
+   "antes": "Différence qu’il y a entre les Commandements de Dieu et ceux de l’Église. (Note du Saint.)",
+   "depois": "Différence qu’il y a entre les Commandements de Dieu et ceux de l’Église. (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 86,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v48",
+   "o_que": "nota",
+   "antes": "Instruction des jeunes gens, p. 172. (Note du Saint.)",
+   "depois": "Instruction des jeunes gens, p. 172. (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 100,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v48",
+   "o_que": "cabeçalho",
+   "antes": [
+    "13ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Absolution"
+   ],
+   "depois": [
+    "TREIZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Absolution"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v49",
+   "o_que": "nota",
+   "antes": "C’est-à-dire celui qui ne regarde que les besoins du corps, en disant : Que mangerons-nous, de quoi nous vêtirons-nous ? (Note du Saint.)",
+   "depois": "C’est-à-dire celui qui ne regarde que les besoins du corps, en disant : Que mangerons-nous, de quoi nous vêtirons-nous ? (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 103,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v49",
+   "o_que": "nota",
+   "antes": "Mettez tous ces empereurs tels qu’un Néron, un Maximien, un Dioclétien... Voyez le prophète Elie ; il était seul pour faire descendre le feu du ciel sur le sacrifice, et les prêtres de Baal étaient cinq cents. (Note du Saint.)",
+   "depois": "Mettez tous ces empereurs tels qu’un Néron, un Maximien, un Dioclétien... Voyez le prophète Elie ; il était seul pour faire descendre le feu du ciel sur le sacrifice, et les prêtres de Baal étaient cinq cents. (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 110,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v49",
+   "o_que": "cabeçalho",
+   "antes": [
+    "13ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le service de Dieu."
+   ],
+   "depois": [
+    "QUATORZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le service de Dieu"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v50",
+   "o_que": "nota",
+   "antes": "“ Un marché, un peu gros, fait le dimanche, sans nécessité, est un péché mortel. ” Cette décision du Vénérable a été inspirée par des théologiens trop sévères. “ Il est permis de vendre et d’acheter le dimanche, dit Gury (tome l, p. 300), des maisons, des bestiaux, et autres marchandises présentes ou non, en grande ou en petite quantité, quand bien même on y emploierait un temps notable, pourvu que ces transactions se fassent d’une manière privée. ”",
+   "depois": "“ Un marché, un peu gros, fait le dimanche, sans nécessité, est un péché mortel. ” Cette décision du Vénérable a été inspirée par des théologiens trop sévères. “ Il est permis de vendre et d’acheter le dimanche, dit Gury (tom. I, p. 300), des maisons, des bestiaux, et autres marchandises présentes ou non, en grande ou en petite quantité, quand bien même on y emploierait un temps notable, pourvu que ces transactions se fassent d’une manière privée. ”",
+   "origem_1883": "Notes, note I",
+   "pagina_1883_pdf": 417,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)",
+   "observacao": "em 1883 a nota I do fim do volume indica «Sermon pour le XIVe Dimanche après la Pentecôte. P. 130.» e cita o trecho deste ponto (p. 138 do PDF, sem chamada no corpo); a chamada «Voir note I à la fin du volume» foi impressa, em 1883, no sermão seguinte do XVIIe domingo (v53, «trésor dans le ciel (1)», p. 187 do PDF), onde a nota não tem relação com o texto. A nota fica aqui, onde a própria nota I diz que se aplica e onde o texto de trabalho (1893) a põe; nada foi acrescentado em v53"
+  },
+  {
+   "sermao": "v50",
+   "o_que": "cabeçalho",
+   "antes": [
+    "14ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le Monde"
+   ],
+   "depois": [
+    "QUATORZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le Monde"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v51",
+   "o_que": "chamada de nota de 1893",
+   "antes": "l’impératrice Élisabeth , femme",
+   "depois": "l’impératrice Élisabeth[^…], femme",
+   "nota": "Isabelle, et non Elisabeth. Mais nous ferons remarquer que Ribadénéira dans sa Vie de S. François de Borgia, au 3O septembre, appelle l’impératrice Élisabeth. Le lecteur sait, comme nous l’avons dit dans la Préface, que le Vénérable se servait de la Vie des Saints de Ribadénéira.",
+   "motivo": "a nota (de 1893) trata do nome da imperatriz; o espaço solto antes da vírgula, em «Élisabeth ,», é o lugar da chamada perdida na extração"
+  },
+  {
+   "sermao": "v51",
+   "o_que": "cabeçalho",
+   "antes": [
+    "15ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la pensée de la mort"
+   ],
+   "depois": [
+    "QUINZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la pensée de la mort"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v52",
+   "o_que": "chamada de nota de 1893",
+   "antes": "sans le secours du Saint-Esprit[^?].",
+   "depois": "sans le secours du Saint-Esprit[^…].",
+   "nota": "I COR, XII, 3.",
+   "motivo": "o «2» solto do texto de trabalho («Saint-Esprit 2 ;») era a chamada desta nota de 1893 (decisão v52-004 da passada a, que o marcou [^?])"
+  },
+  {
+   "sermao": "v52",
+   "o_que": "nota",
+   "antes": "Voir la vie de Sainte Marine, dans le sermon du 11ème dimanche après la Pentecôte.",
+   "depois": "Ici le Vénérable fait le récit de la Vie de sainte Marine, dont il a déjà parlé dans le sermon du onzième dimanche après la Pentecôte, tome II, p. 425.",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 179,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v52",
+   "o_que": "nota",
+   "antes": "Exemple : Rodriguez, tome IV, p. 483 et 365. (Note du Saint)",
+   "depois": "Exemple : Rodriguez, tome IV, pages 483 et 365. (Note du Vénér.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 180,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v52",
+   "o_que": "nota",
+   "antes": "Exemple de l’impératrice qui fut traînée par ses domestiques.  (Note du Saint)",
+   "depois": "Exemple de l’impératrice qui fut traînée par ses domestiques. (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 180,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v52",
+   "o_que": "cabeçalho",
+   "antes": [
+    "16ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Humilité"
+   ],
+   "depois": [
+    "SEIZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Humilité"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v53",
+   "o_que": "cabeçalho",
+   "antes": [
+    "17ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’amour de Dieu"
+   ],
+   "depois": [
+    "DIX-SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’amour de Dieu"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v54",
+   "o_que": "nota",
+   "antes": "Les quarante martyrs – La mère de Saint Symphorien  (Note du Saint)",
+   "depois": "Les 40 martyrs. – La mère de saint Symphorien. (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 209,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v54",
+   "o_que": "nota",
+   "antes": "Saint eustache, martyr. (Note du Saint)",
+   "depois": "Saint Eustache martyr. (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 214,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v54",
+   "o_que": "nota",
+   "antes": "Faire l’aumône à ses amis, leur rendre service, c’est une charité moindre sans doute que la première, mais qui ne manque pas d’un certain mérite à récompenser dans l’autre vie, pourvu que ce soit avec une intention surnaturelle.",
+   "depois": "“ Faire l’aumône ou rendre service à ses ennemis, est d’une grande charité et d’un grand mérite. ” La faire à ses amis, leur rendre service, c’est une charité moindre sans doute que la première, mais qui ne manque pas d’un certain mérite à récompenser dans l’autre vie, pourvu que ce soit avec une intention surnaturelle.",
+   "origem_1883": "Notes, note J (chamada «Voir note J à la fin du volume» no rodapé da p. 217 do PDF)",
+   "pagina_1883_pdf": 417,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v54",
+   "o_que": "cabeçalho",
+   "antes": [
+    "17ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la Charité",
+    "(FRAGMENTS)"
+   ],
+   "depois": [
+    "DIX-SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la Charité",
+    "(Fragments)"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v55",
+   "o_que": "chamada de nota de 1893",
+   "antes": "le bonheur de mourir martyrs 1.",
+   "depois": "le bonheur de mourir martyrs[^…].",
+   "nota": "RIBADENEIRA, au 22 novembre.",
+   "motivo": "o «1» solto do texto de trabalho («martyrs 1.») era a chamada desta nota de 1893; 1883 não tem nota neste ponto (p. 238)"
+  },
+  {
+   "sermao": "v55",
+   "o_que": "cabeçalho",
+   "antes": [
+    "17ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la pureté"
+   ],
+   "depois": [
+    "DIX-SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la pureté"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v56",
+   "o_que": "cabeçalho",
+   "antes": [
+    "18ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la Tiédeur"
+   ],
+   "depois": [
+    "DIX-HUITIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la Tiédeur"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v57",
+   "o_que": "nota",
+   "antes": "Souvenez-vous du péché des frères de Joseph. (Note du Saint.)",
+   "depois": "Souvenez-vous du péché des frères de Joseph. (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 288,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v57",
+   "o_que": "cabeçalho",
+   "antes": [
+    "18ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Envie"
+   ],
+   "depois": [
+    "DIX-HUITIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Envie"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v58",
+   "o_que": "nota de 1893 separada",
+   "antes": "DAN. III, 94. 2Quid enim bonum ejus est, et quid pulchrum ejus, nisi frumentum electorum, et vinum germinans virgines ? ZACH. IX, 17.",
+   "depois": [
+    "DAN. III, 94.",
+    "Quid enim bonum ejus est, et quid pulchrum ejus, nisi frumentum electorum, et vinum germinans virgines ? ZACH. IX, 17."
+   ],
+   "chamada": "qui produit la virginité[^…]",
+   "motivo": "a extração tinha emendado duas notas de 1893 numa só (o «2» antes do segundo texto era o número da nota); a segunda volta para a sua chamada, marcada [^?] no texto de trabalho"
+  },
+  {
+   "sermao": "v58",
+   "o_que": "cabeçalho",
+   "antes": [
+    "19ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Impureté"
+   ],
+   "depois": [
+    "DIX-NEUVIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Impureté"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v59",
+   "o_que": "cabeçalho",
+   "antes": [
+    "20ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Devoirs des parents envers les enfants"
+   ],
+   "depois": [
+    "VINGTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Devoir des parents envers les enfants"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v60",
+   "o_que": "nota",
+   "antes": "Propriétaire",
+   "depois": "Propriétaire.",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 342,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v60",
+   "o_que": "nota",
+   "antes": "Se satisfaire",
+   "depois": "Se satisfaire.",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 350,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v60",
+   "o_que": "nota",
+   "antes": "Se troubler",
+   "depois": "Se troubler.",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 354,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v60",
+   "o_que": "cabeçalho",
+   "antes": [
+    "20ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Ivrognerie"
+   ],
+   "depois": [
+    "VINGTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Ivrognerie"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v61",
+   "o_que": "nota",
+   "antes": "PS. C, 8.",
+   "depois": "Psaume c, v. 8.",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 360,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v61",
+   "o_que": "nota acrescentada",
+   "antes": "",
+   "depois": "Père Le Jeune, t. II, page 234. (Note du Vénérable.)",
+   "chamada": "je veux qu’il soit mis à mort. Pendant → je veux qu’il soit mis à mort[^…]. Pendant",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 370,
+   "motivo": "nota da edição de 1883 que faltava no texto de trabalho (decisão V3)",
+   "observacao": "na digitalização o número da página está gasto («2:34»); lido «234»"
+  },
+  {
+   "sermao": "v61",
+   "o_que": "cabeçalho",
+   "antes": [
+    "21ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la colère"
+   ],
+   "depois": [
+    "XXIe DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la Colère"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v62",
+   "o_que": "chamada",
+   "antes": "Une fille[^11] ou un garçon ont[^12] dépensé",
+   "depois": "Une fille[^11] ou un garçon[^12] ont dépensé",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 386,
+   "motivo": "em 1883 a chamada da nota «Un domestique.» está em «garçon» («Une fille (1) ou un garçon (2) ont»); no texto de trabalho estava depois de «ont»"
+  },
+  {
+   "sermao": "v62",
+   "o_que": "nota",
+   "antes": "Une servante",
+   "depois": "Une servante.",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 386,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v62",
+   "o_que": "nota",
+   "antes": "Un domestique",
+   "depois": "Un domestique.",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 386,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v62",
+   "o_que": "nota",
+   "antes": "Champ de rave",
+   "depois": "Champ de raves.",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 389,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v62",
+   "o_que": "nota",
+   "antes": "A forfait",
+   "depois": "A forfait.",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 391,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v62",
+   "o_que": "nota",
+   "antes": "Feront mal",
+   "depois": "Feront mal... (Note des éditeurs.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 391,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v62",
+   "o_que": "nota",
+   "antes": "Mesures",
+   "depois": "Mesures.",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 392,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v62",
+   "o_que": "nota",
+   "antes": "Jeune arbre flexible",
+   "depois": "Jeune arbre flexible.",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 392,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v62",
+   "o_que": "nota",
+   "antes": "Un lien de gerbe",
+   "depois": "Un lien de gerbe.",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 393,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v62",
+   "o_que": "nota",
+   "antes": "Des filous",
+   "depois": "Des filous.",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 393,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v62",
+   "o_que": "nota",
+   "antes": "Demeurez en repos",
+   "depois": "Demeurez en repos.",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 395,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v62",
+   "o_que": "nota",
+   "antes": "Gages",
+   "depois": "Gages.",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 395,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v62",
+   "o_que": "nota",
+   "antes": "Fermier",
+   "depois": "Fermier.",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 396,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v62",
+   "o_que": "cabeçalho",
+   "antes": [
+    "22ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la restitution"
+   ],
+   "depois": [
+    "XXIIe DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la Restitution"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  },
+  {
+   "sermao": "v63",
+   "o_que": "nota",
+   "antes": "Mais, bien loin de travailler à rendre heureuse notre mort, nous faisons tout le contraire ; dites-moi, est-ce cet orgueil qui va vous procurer une bonne mort ? est-ce ce... Détail de tous les autres péchés... Mort de la sainte Vierge.  (Note du Saint.)",
+   "depois": "Mais, bien loin de travailler à rendre heureuse notre mort, nous faisons tout le contraire ; dites-moi, est-ce cet orgueil qui va vous procurer une bonne mort ? est-ce ce... Détail de tous les autres péchés... Mort de la sainte Vierge. (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 401,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v63",
+   "o_que": "nota",
+   "antes": "Trois choses consoleront un chrétien à l’heure de la mort, le passé, le présent, l’avenir…  (Note du Saint)",
+   "depois": "Trois choses consoleront un bon chrétien à l’heure de la mort, le passé, le présent et l’avenir... (Note du Vénérable.)",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 404,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v63",
+   "o_que": "nota",
+   "antes": "PS. XXX. 10.",
+   "depois": "Ps. xxx, 10.",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 406,
+   "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)"
+  },
+  {
+   "sermao": "v63",
+   "o_que": "cabeçalho",
+   "antes": [
+    "23ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la mort du juste"
+   ],
+   "depois": [
+    "XXIIIe DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la mort du juste"
+   ],
+   "motivo": "cabeçalho como em 1883 (decisão V4); o de 1893 fica no catálogo"
+  }
+ ]
+}

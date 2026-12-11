@@ -3,12 +3,12 @@
 @ordem-no-tomo 10
 @edicao-de-referencia 1883
 @texto-de-trabalho transcrição digitada da edição de 1893 (uso interno)
-@conferencia com a edição de 1883: diferenças em colacao-1883.json (revisão pendente)
+@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo3-b.json, revisao-1883/registro-tomo3-c.json, revisao-1883/registro-tomo3.json)
 
 @cabecalho
-17ème DIMANCHE APRÈS LA PENTECÔTE
+DIX-SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE
 Sur la Charité
-(FRAGMENTS)
+(Fragments)
 
 @epigrafe
 Diliges Deum tuum in toto corde tuo
@@ -111,65 +111,65 @@ Nous lisons dans l’histoire, que deux solitaires demandaient à Dieu depuis lo
 @paragrafo 32
 Vous voyez, M.F., que pour aimer le bon Dieu et le prochain il n’est pas nécessaire d’être bien savant, ni bien riche ; il suffit de ne chercher qu’à plaire à Dieu, dans tout ce que nous faisons ; de faire du bien à tout le monde, aux bons comme aux mauvais, à ceux qui déchirent notre réputation, comme à ceux qui nous aiment, et, qui…. Prenons Jésus-Christ pour notre modèle, nous verrons ce qu’il a fait pour tous les hommes et particulièrement pour ses bourreaux. Voyez comme il demande pardon, miséricorde pour eux ; il les aime, il offre pour eux les mérites de sa mort et passion ; il leur promet le pardon. Si nous n’avons pas cette vertu de charité, nous n’avons rien ; nous ne sommes que des fantômes de chrétiens. Ou nous aimerons tout le monde, même nos plus grands ennemis, ou nous serons réprouvés. Ah ! M.F., puisque cette belle vertu vient du ciel, adressons-nous donc au ciel pour la demander, et nous sommes sûrs de l’obtenir. Si nous possédons la charité, tout en nous plaira au bon Dieu, et par là nous nous assurerons le paradis. C’est le bonheur que je vous souhaite.
 
-@nota 1
-Les quarante martyrs – La mère de Saint Symphorien  (Note du Saint)
+@nota 1 1883
+Les 40 martyrs. – La mère de saint Symphorien. (Note du Vénérable.)
 
-@nota 2
+@nota 2 1893
 GEN. XXXVII.
 
-@nota 3
+@nota 3 1893
 GEN. XLII-XLVII.
 
-@nota 4
+@nota 4 1893
 JOB, II, 8.
 
-@nota 5
+@nota 5 1893
 TOB. II, 11.
 
-@nota 6
-Saint eustache, martyr. (Note du Saint)
+@nota 6 1883
+Saint Eustache martyr. (Note du Vénérable.)
 
-@nota 7
+@nota 7 1893
 TOB. IV.
 
-@nota 8
+@nota 8 1893
 Vie des Pères du désert, t. Ier, p.28.
 
-@nota 9
+@nota 9 1893
 Ibid. p. 14
 
-@nota 10
+@nota 10 1893
 Ribadeneira au 17 juillet.
 
-@nota 11
+@nota 11 1893
 Vie des Pères du désert, t.IV, saint Sérapion le Sédonite.
 
-@nota 12
+@nota 12 1893
 MATTH. XXV.
 
-@nota 13
-Faire l’aumône à ses amis, leur rendre service, c’est une charité moindre sans doute que la première, mais qui ne manque pas d’un certain mérite à récompenser dans l’autre vie, pourvu que ce soit avec une intention surnaturelle.
+@nota 13 1883
+“ Faire l’aumône ou rendre service à ses ennemis, est d’une grande charité et d’un grand mérite. ” La faire à ses amis, leur rendre service, c’est une charité moindre sans doute que la première, mais qui ne manque pas d’un certain mérite à récompenser dans l’autre vie, pourvu que ce soit avec une intention surnaturelle.
 
-@nota 14
+@nota 14 1893
 I COR. XIII, 4.
 
-@nota 15
+@nota 15 1893
 CANT. IV, 9.
 
-@nota 16
+@nota 16 1893
 I COR. XII, 3.
 
-@nota 17
+@nota 17 1893
 II NUM, XII.
 
-@nota 18
+@nota 18 1893
 ACT. VII, 59.
 
-@nota 19
+@nota 19 1893
 MATTH. VII, 21..
 
-@nota 20
+@nota 20 1893
 Desiderium habens dissolvi, et esse cum Christo, multo magis melius. PHIL. I, 23
 
-@nota 21
+@nota 21 1893
 Il est rapporté dans la vie de Saint Paphnuce une histoire à peu près semblable. Vie des Pères du désert, t. Ier, p. 208.

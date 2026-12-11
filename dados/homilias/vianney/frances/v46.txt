@@ -3,12 +3,12 @@
 @ordem-no-tomo 2
 @edicao-de-referencia 1883
 @texto-de-trabalho transcrição digitada da edição de 1893 (uso interno)
-@conferencia com a edição de 1883: diferenças em colacao-1883.json (revisão pendente)
+@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo3-b.json, revisao-1883/registro-tomo3-c.json, revisao-1883/registro-tomo3.json)
 
 @cabecalho
-12ème DIMANCHE APRÈS LA PENTECÔTE
+DOUZIÈME DIMANCHE APRÈS LA PENTECÔTE
 Sur le premier Commandement de Dieu
-(DEUXIÈME SERMON)
+(Deuxième Sermon)
 
 @epigrafe
 Diliges Dominum Deum tuum.
@@ -105,92 +105,92 @@ Mais quelles sont les marques par lesquelles nous reconnaîtrons que nous aimons
 @paragrafo 30
 Concluons, M.F., que puisque notre bonheur ne peut se trouver que dans l’amour que nous aurons pour Dieu, nous devons grandement craindre le péché, puisque lui seul nous le fait perdre. Allez, M.F., puiser cet amour divin dans les sacrements que vous pouvez recevoir ! Allez à la table sainte avec un grand tremblement et avec une grande confiance, puisqu’il est notre Dieu, notre Sauveur et notre Père, qui ne veut que notre bonheur ; je vous le souhaite...
 
-@nota 1
+@nota 1 1893
 ...Et cœlites et inferi Tremente curvantur genu. Ex hymn. CREATOR ALME SIDERUM, Temp. Adv.
 
-@nota 2
+@nota 2 1893
 IS. VI, 1-3.
 
-@nota 3
+@nota 3 1893
 APOC. V, 11.
 
-@nota 4
+@nota 4 1893
 Ps. CXVIII, 164.
 
-@nota 5
+@nota 5 1893
 Ps. CVII, 24.
 
-@nota 6
+@nota 6 1893
 DAN. VI, 10.
 
-@nota 7
+@nota 7 1893
 LUC. VI, 12.
 
-@nota 8
+@nota 8 1893
 Saint Jacques le Mineur. Voir la légende de son office, au 1° mai, 5° leçon des matines.
 
-@nota 9
+@nota 9 1893
 RIBADENEIRA, au 26 août.
 
-@nota 10
+@nota 10 1893
 Sainte Lidwine, vierge, dont parle plusieurs fois le Vénérable dans ses Sermons, est honorée le 14 avril. Voir les Vies des Saints par Ribadéneira à ce jour.
 
-@nota 11
+@nota 11 1893
 Dans Ribadéneira, dont se servait le Vénérable, la Vie des saints Tiburce, Valérien et Maxime, est rapportée également au 16 avril.
 
-@nota 12
+@nota 12 1893
 EXOD. XXXIII, 20.
 
-@nota 13
+@nota 13 1893
 Conf. lib. X, cap. XXVII.
 
-@nota 14
+@nota 14 1893
 RIBADENEIRA, au 4 août.
 
-@nota 15
+@nota 15 1893
 EXOD. XXXIII, 18-19.
 
-@nota 16
+@nota 16 1893
 MATTH. XIX, 17.
 
-@nota 17
+@nota 17 1893
 Sa fête est marquée au 12 octobre. RIBADENEIRA.
 
-@nota 18
+@nota 18 1893
 RIBADENEIRA, au 26 Janvier.
 
-@nota 19
+@nota 19 1893
 Manus tuae fecerunt me et plasmeverunt me totum in circuitu. JOB, X, 8.
 
-@nota 20
+@nota 20 1893
 Non estis vestri. Empti enim estis pretio magno. I COR. VI, 19-20.
 
-@nota 21
+@nota 21 1893
 I JOAN. III, 1.
 
-@nota 22
+@nota 22 1893
 I COR. XVI, 22.
 
-@nota 23
+@nota 23 1893
 Cité par le Père Lejeune, t. III, Sermon XLV, De l’amour de Dieu.
 
-@nota 24
+@nota 24 1893
 MATTH. II, 38.
 
-@nota 25
+@nota 25 1883
 Tumulte.
 
-@nota 26
+@nota 26 1893
 Vie des Pères du désert, t. 1° , p. 42.
 
-@nota 27
+@nota 27 1893
 Ego diligentes me diligo. PROV. VIII, 27. - Ipse Pater amat vos, quia vos me amastis. JOAN. XVI, 27.
 
-@nota 28
+@nota 28 1893
 Dieu lui-même, dans le Deutéronome, chap. VI, 5-7.
 
-@nota 29
+@nota 29 1893
 ACT. II, 15.
 
-@nota 30
+@nota 30 1893
 La tradition de l’Église est que la Sainte Vierge était en prière, à l’heure de minuit, lorsque l’ange Gabriel vint lui annoncer le mystère de l’Incarnation.

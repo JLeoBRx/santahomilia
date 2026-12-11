@@ -3,10 +3,10 @@
 @ordem-no-tomo 8
 @edicao-de-referencia 1883
 @texto-de-trabalho transcrição digitada da edição de 1893 (uso interno)
-@conferencia com a edição de 1883: diferenças em colacao-1883.json (revisão pendente)
+@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo3-b.json, revisao-1883/registro-tomo3-c.json, revisao-1883/registro-tomo3.json)
 
 @cabecalho
-16ème DIMANCHE APRÈS LA PENTECÔTE
+SEIZIÈME DIMANCHE APRÈS LA PENTECÔTE
 Sur l’Humilité
 
 @epigrafe
@@ -48,19 +48,19 @@ Vous voyez, par cet exemple, qu’il y a bien peu de véritable humilité. Héla
 Mais en quoi consiste l’humilité ? – Le voici : je vous dirai d’abord qu’il y a deux sortes d’humilité, l’une intérieure et l’autre extérieure. L’humilité extérieure consiste, 1° à ne pas se louer d’avoir bien réussi dans quelque ouvrage que nous avons fait, à ne pas le répéter au monde ; à ne pas raconter nos traits de folie, les voyages que nous avons faits, notre adresse et notre habileté, ni ce que l’on nous a dit peut-être à notre avantage ; 2° à cacher le bien que nous pouvons avoir fait, comme sont nos aumônes, nos prières ; nos pénitences, les services que nous avons rendus au prochain, les grâces intérieures que le bon Dieu nous a faites ; 3° à ne pas prendre plaisir quand on nous loue ; à tâcher de détourner la conversation, attribuant à Dieu le bon succès dont on nous loue ; ou à faire connaître que cela nous fait de la peine, et nous en aller, si nous le pouvons ; 4° à ne jamais dire du bien ni du mal de soi-même. Il y en a qui disent souvent du mal d’eux, afin qu’on les loue : ceci est une fausse humilité, qu’on appelle une humilité à crochet. Ne dites rien de vous, contentez-vous de penser que vous êtes un misérable, qu’il faut toute la charité d’un Dieu pour vous souffrir sur la terre ; 5° il ne faut jamais se disputer avec ses égaux ; il faut leur céder dans tout ce qui n’est pas contraire à la conscience ; ne pas toujours croire qu’on a droit ; quand on l’aurait, il faut vite penser que l’on pourrait bien se tromper, comme cela est. arrivé tant d’autres fois ; et surtout ne jamais s’opiniâtrer à avoir le dernier mot, ce qui montre un esprit très orgueilleux. 6° Il ne faut jamais témoigner de la tristesse lorsqu’on paraît nous mépriser, ni aller s’en plaindre à d’autres ; cela montrerait que nous n’avons point d’humilité, puisque si nous en avions, nous ne trouverions jamais que l’on nous méprise, parce que jamais l’on ne pourra nous traiter comme nous le méritons à cause de nos péchés ; au contraire, il faut en remercier le bon Dieu, comme le saint roi David, qui rendait le bien pour le mal[^20], en pensant combien il avait lui-même méprisé le Seigneur par ses péchés ; 7° il faut être bien content quand on vous méprise, à l’exemple de Jésus-Christ, dont il est dit “ qu’il se rassasiait d’opprobres[^21], ” et à l’exemple des apôtres, de qui il est dit[^22] “ qu’ils avaient une grande joie d’être trouvés dignes de souffrir quelque mépris, quelques ignominies pour l’amour de Jésus-Christ ; ” ce qui fera tout notre bonheur et notre espérance à la mort ; 8° nous ne devons pas nous excuser de nos fautes, quand nous avons fait quelque chose qui peut nous faire blâmer ; ne pas faire penser que ce n’est pas, soit par des mensonges ou des détours, ou par notre air qui semble dire que ce n’est pas nous. Quand même nous serions accusés à fort, pourvu que la gloire du bon Dieu n’y soit pas intéressée, nous ne devons rien dire. Voyez ce qui arriva à cette jeune fille à qui on avait donné le nom de frère Marin[^23] .....Hélas ! qui de nous aurait été mis à des épreuves pareilles à celle-là sans se justifier, le pouvant si facilement ? 9° Cette humilité consiste à faire tout ce qu’il y a de plus dégoûtant, ce que les autres ne veulent pas faire, et à aimer à être vêtu simplement.
 
 @paragrafo 12
-Voilà, M.F., en quoi consiste l’humilité extérieure. Mais en quoi consiste l’intérieure ? Le voici. Elle consiste, 1° à avoir de bas sentiments de soi-même, ne jamais s’applaudir dans son cœur, quand on a fait quelque chose qui a bien réussi, mais se croire indigne et incapable de faire aucune bonne action, fondé sur les paroles de Jésus-Christ même, qui nous dit que, sans lui, nous ne pouvons rien faire de bon[^24] ; nous ne pouvons pas même prononcer une parole, comme dire le saint nom de Jésus, sans le secours du Saint-Esprit[^?]. 2°, Être bien aise que les autres connaissent nos défauts, afin d’avoir l’occasion de nous tenir dans notre néant ; 3° être bien content que les autres nous surpassent en biens, en esprit, en vertu, ou en tout autres choses ; se soumettre à la volonté, au jugement d’autrui, toutes les fois que ce n’est pas contre la conscience. Oui, M.F., une personne véritablement humble doit être semblable à un mort qui, ni ne se fâche pour les injures qu’on lui fait, ni ne se réjouit pour les louanges qu’on lui donne.
+Voilà, M.F., en quoi consiste l’humilité extérieure. Mais en quoi consiste l’intérieure ? Le voici. Elle consiste, 1° à avoir de bas sentiments de soi-même, ne jamais s’applaudir dans son cœur, quand on a fait quelque chose qui a bien réussi, mais se croire indigne et incapable de faire aucune bonne action, fondé sur les paroles de Jésus-Christ même, qui nous dit que, sans lui, nous ne pouvons rien faire de bon[^24] ; nous ne pouvons pas même prononcer une parole, comme dire le saint nom de Jésus, sans le secours du Saint-Esprit[^25]. 2°, Être bien aise que les autres connaissent nos défauts, afin d’avoir l’occasion de nous tenir dans notre néant ; 3° être bien content que les autres nous surpassent en biens, en esprit, en vertu, ou en tout autres choses ; se soumettre à la volonté, au jugement d’autrui, toutes les fois que ce n’est pas contre la conscience. Oui, M.F., une personne véritablement humble doit être semblable à un mort qui, ni ne se fâche pour les injures qu’on lui fait, ni ne se réjouit pour les louanges qu’on lui donne.
 
 @paragrafo 13
-Voilà, M.F., ce que c’est que de posséder l’humilité chrétienne, qui nous rend si agréables à Dieu et si aimables au prochain. Voyez à présent, si vous l’avez ou non. Et, si vous ne l’avez pas, il ne vous reste pour vous sauver qu’à la demander au bon Dieu, jusqu’à ce que vous l’obteniez ; parce que, sans elle, nous n’entrerons pas dans le ciel. Nous lisons dans la vie de saint Elzéar, qu’ayant été en danger de périr sur la mer, avec tous ceux qui étaient dans le vaisseau, le danger étant passé, sainte Delphine, son épouse, lui demanda s’il n’avait pas eu peur ? Il lui répondit : “ Quand je suis en pareil danger, je me recommande à Dieu, et tous ceux qui sont avec moi ; et, je lui dis que s’il y en a qui doivent mourir, ce soit moi, comme étant le plus misérable et le plus indigne de vivre[^25]. ” Quelle humilité !... Saint Bernard était si pénétré de son néant, que quand il entrait dans une ville, il se mettait à genoux pour prier le bon Dieu de ne pas punir cette ville à cause de ses péchés ; il croyait que partout où il allait, il n’était capable que d’attirer la malédiction dans l’endroit[^26]. Quelle humilité, M.F. ! un si grand saint, dont la vie n’était qu’une chaîne de miracles[^27] !
+Voilà, M.F., ce que c’est que de posséder l’humilité chrétienne, qui nous rend si agréables à Dieu et si aimables au prochain. Voyez à présent, si vous l’avez ou non. Et, si vous ne l’avez pas, il ne vous reste pour vous sauver qu’à la demander au bon Dieu, jusqu’à ce que vous l’obteniez ; parce que, sans elle, nous n’entrerons pas dans le ciel. Nous lisons dans la vie de saint Elzéar, qu’ayant été en danger de périr sur la mer, avec tous ceux qui étaient dans le vaisseau, le danger étant passé, sainte Delphine, son épouse, lui demanda s’il n’avait pas eu peur ? Il lui répondit : “ Quand je suis en pareil danger, je me recommande à Dieu, et tous ceux qui sont avec moi ; et, je lui dis que s’il y en a qui doivent mourir, ce soit moi, comme étant le plus misérable et le plus indigne de vivre[^26]. ” Quelle humilité !... Saint Bernard était si pénétré de son néant, que quand il entrait dans une ville, il se mettait à genoux pour prier le bon Dieu de ne pas punir cette ville à cause de ses péchés ; il croyait que partout où il allait, il n’était capable que d’attirer la malédiction dans l’endroit[^27]. Quelle humilité, M.F. ! un si grand saint, dont la vie n’était qu’une chaîne de miracles[^28] !
 
 @paragrafo 14
-Il faut, M.F., que tout ce que nous faisons, soit accompagné de cette belle vertu, si nous voulons que ce soit récompensé dans le ciel[^28]. En faisant vos prières, avez-vous cette humilité qui vous fait vous regarder comme des misérables, indignés d’être en la sainte présence de Dieu ? Ah ! si cela était, vous ne vous contenteriez pas de les faire en vous habillant ou en travaillant. Non, vous ne l’avez pas. Si vous l’aviez, lorsque vous êtes à la sainte Messe, avec quel respect, avec quelle modestie, avec quel tremblement ne vous y tiendriez-vous pas ? Ah ! non, non, l’on ne vous verrait pas rire, causer, tourner la tête, promener vos regards dans l’église, y dormir, y faire vos prières sans dévotion, sans amour de Dieu. Bien loin de trouver les offices longs, vous ne pourriez plus en sortir, pensant combien il faut que la miséricorde de Dieu soit grande de vous souffrir parmi les fidèles, vous qui méritez, par vos pêchés d’être maintenant parmi les réprouvés. Si vous aviez cette vertu, lorsque vous demandez quelque grâce au bon Dieu, vous feriez comme la Chananéenne qui se jeta à genoux aux pieds du Sauveur devant tout le monde ; comme Magdeleine, qui baisa les pieds du Sauveur dans une nombreuse assemblée[^29]. Si vous l’aviez, vous feriez comme cette femme, qui, depuis douze ans, était atteinte d’une perte de sang, et alla avec tant d’humilité se jeter devant le Sauveur, pour toucher humblement son manteau[^30]. Si vous aviez l’humilité d’un saint Paul, qui avait été élevé jusqu’au troisième ciel[^31], et ne se regardait que comme un avorton, le dernier des apôtres, indigne du nom qu’il portait[^32] !... O mon Dieu ! que cette vertu est belle ; mais qu’elle est rare !... Si vous aviez cette vertu, M.F., lorsque vous vous confessez, ah ! que vous seriez éloignés de cacher vos péchés, de les raconter comme une histoire faite à plaisir, et surtout de raconter ceux des autres ! Ah ! de quel tremblement ne seriez-vous pas saisis, voyant la grandeur de vos péchés, les outrages qu’ils ont fait à Dieu ; et voyant d’un autre côté la charité qu’il a de vous pardonner ? Mon Dieu ! ne mourrait-on pas de douleur et de reconnaissance ?... Si après avoir confessé vos péchés, vous aviez cette humilité dont nous parle saint Jean Climaque[^33], qui, étant dans un monastère, nous dit y avoir vu lui-même des religieux si humbles, si humiliés et si mortifiés, qui sentaient de telle sorte le poids de leurs péchés, que le bruit de leurs cris, et les prières qu’ils adressaient à Dieu étaient capables de toucher des cœurs aussi durs que la pierre. Il y en avait qui étaient tout couverts d’ulcères, dont il sortait une puanteur insupportable ; ils avaient si peu soin de leurs corps, qu’ils n’avaient plus que la peau attachée aux os. L’on entendait retentir le monastère des cris les plus déchirants. “ Ah ! malheur à nous qui sommes misérables ! Avec justice, mon Dieu, vous pouvez nous précipiter dans les enfers ! ” D’autres s’écriaient : “ Ah ! Seigneur, pardonnez-nous, si nos âmes peuvent encore recevoir quelque pardon ! ” Ils avaient tous l’image de la mort devant les yeux ; ils se disaient les uns aux autres : “ Que deviendrons-nous, après avoir eu le malheur d’offenser un Dieu si bon ? Pourrons-nous avoir quelque espérance pour le jour des vengeances ? ” D’autres demandaient d’être jetés dans la rivière pour être mangés des bêtes. Le supérieur voyant saint Jean Climaque, lui dit : Eh bien ! mon Père, avez-vous vu nos soldats ? ” Saint Jean Climaque nous dit qu’il ne put ni parler, ni prier : car les cris de ces pénitents, si profondément humiliés, lui arrachaient malgré lui des larmes et des sanglots. Pourquoi est-ce, M.F., que nous n’avons point d’humilité, quoique nous soyons bien plus coupables ? Hélas ! c’est que nous ne nous connaissons pas !
+Il faut, M.F., que tout ce que nous faisons, soit accompagné de cette belle vertu, si nous voulons que ce soit récompensé dans le ciel[^29]. En faisant vos prières, avez-vous cette humilité qui vous fait vous regarder comme des misérables, indignés d’être en la sainte présence de Dieu ? Ah ! si cela était, vous ne vous contenteriez pas de les faire en vous habillant ou en travaillant. Non, vous ne l’avez pas. Si vous l’aviez, lorsque vous êtes à la sainte Messe, avec quel respect, avec quelle modestie, avec quel tremblement ne vous y tiendriez-vous pas ? Ah ! non, non, l’on ne vous verrait pas rire, causer, tourner la tête, promener vos regards dans l’église, y dormir, y faire vos prières sans dévotion, sans amour de Dieu. Bien loin de trouver les offices longs, vous ne pourriez plus en sortir, pensant combien il faut que la miséricorde de Dieu soit grande de vous souffrir parmi les fidèles, vous qui méritez, par vos pêchés d’être maintenant parmi les réprouvés. Si vous aviez cette vertu, lorsque vous demandez quelque grâce au bon Dieu, vous feriez comme la Chananéenne qui se jeta à genoux aux pieds du Sauveur devant tout le monde ; comme Magdeleine, qui baisa les pieds du Sauveur dans une nombreuse assemblée[^30]. Si vous l’aviez, vous feriez comme cette femme, qui, depuis douze ans, était atteinte d’une perte de sang, et alla avec tant d’humilité se jeter devant le Sauveur, pour toucher humblement son manteau[^31]. Si vous aviez l’humilité d’un saint Paul, qui avait été élevé jusqu’au troisième ciel[^32], et ne se regardait que comme un avorton, le dernier des apôtres, indigne du nom qu’il portait[^33] !... O mon Dieu ! que cette vertu est belle ; mais qu’elle est rare !... Si vous aviez cette vertu, M.F., lorsque vous vous confessez, ah ! que vous seriez éloignés de cacher vos péchés, de les raconter comme une histoire faite à plaisir, et surtout de raconter ceux des autres ! Ah ! de quel tremblement ne seriez-vous pas saisis, voyant la grandeur de vos péchés, les outrages qu’ils ont fait à Dieu ; et voyant d’un autre côté la charité qu’il a de vous pardonner ? Mon Dieu ! ne mourrait-on pas de douleur et de reconnaissance ?... Si après avoir confessé vos péchés, vous aviez cette humilité dont nous parle saint Jean Climaque[^34], qui, étant dans un monastère, nous dit y avoir vu lui-même des religieux si humbles, si humiliés et si mortifiés, qui sentaient de telle sorte le poids de leurs péchés, que le bruit de leurs cris, et les prières qu’ils adressaient à Dieu étaient capables de toucher des cœurs aussi durs que la pierre. Il y en avait qui étaient tout couverts d’ulcères, dont il sortait une puanteur insupportable ; ils avaient si peu soin de leurs corps, qu’ils n’avaient plus que la peau attachée aux os. L’on entendait retentir le monastère des cris les plus déchirants. “ Ah ! malheur à nous qui sommes misérables ! Avec justice, mon Dieu, vous pouvez nous précipiter dans les enfers ! ” D’autres s’écriaient : “ Ah ! Seigneur, pardonnez-nous, si nos âmes peuvent encore recevoir quelque pardon ! ” Ils avaient tous l’image de la mort devant les yeux ; ils se disaient les uns aux autres : “ Que deviendrons-nous, après avoir eu le malheur d’offenser un Dieu si bon ? Pourrons-nous avoir quelque espérance pour le jour des vengeances ? ” D’autres demandaient d’être jetés dans la rivière pour être mangés des bêtes. Le supérieur voyant saint Jean Climaque, lui dit : Eh bien ! mon Père, avez-vous vu nos soldats ? ” Saint Jean Climaque nous dit qu’il ne put ni parler, ni prier : car les cris de ces pénitents, si profondément humiliés, lui arrachaient malgré lui des larmes et des sanglots. Pourquoi est-ce, M.F., que nous n’avons point d’humilité, quoique nous soyons bien plus coupables ? Hélas ! c’est que nous ne nous connaissons pas !
 
 @paragrafo 15
-II. – Oui, M.F., un chrétien qui se connaît bien, tout doit le porter à s’humilier. Je veux dire trois choses : la considération des grandeurs de Dieu, les abaissements de Jésus-Christ et notre propre misère. 1° quel est celui, M.F., qui pourrait considérer la grandeur d’un Dieu, sans s’anéantir en sa présence, en pensant que, de rien, il a créé le ciel par une seule parole, et qu’un seul de ses regards pourrait tout anéantir ? Un Dieu qui est si grand, et dont la puissance n’a point de borne, un Dieu rempli de toutes sortes de perfections, un Dieu avec son éternité sans fin, sa justice si grande, sa providence qui gouverne tout avec tant de sagesse et qui pourvoit à nos besoins avec tant de soin ! tandis que nous-mêmes, nous ne sommes qu’un vil néant ! O mon Dieu ! ne devrions-nous pas, à bien plus forte raison, craindre, comme saint Martin, que la terre ne s’ouvrît sous nos pieds pour nous engloutir, tant nous sommes indignes de vivre ? A cette vue, M.F., ne feriez-vous pas comme cette grande pénitente dont il est parlé dans la vie de saint Paphnuce[^34] ? Ce bon vieillard, dit l’auteur de sa vie, étant allé trouver cette pécheresse, fut bien surpris de l’entendre parler de Dieu. Le saint abbé lui dit : “ Savez-vous bien qu’il y a un Dieu ? ” – “ Oui, lui dit-elle ; de plus, je sais qu’il y a un royaume pour ceux qui vivent selon ses commandements, et un enfer où les méchants seront jetés pour y brûler, ” – “ Si vous connaissez toutes ces choses, comment, en perdant tant d’âmes, vous exposiez-vous donc à y brûler ? ” La pécheresse connaissant à ces paroles que c’était un homme de Dieu, se jeta à ses pieds fondant en larmes : “ Mon père, lui dit-elle, donnez-moi telle pénitence que vous voudrez, et je la ferai. ” Il la renferma dans une cellule, en lui disant : “ Étant si criminelle que vous l’êtes, vous ne méritez pas de prononcer le nom du bon Dieu ; vous vous contenterez de vous tourner vers l’orient, et, pour toute prière, vous direz : O vous qui m’avez créée, ayez pitié de moi ! ” Voilà toute sa prière. Sainte Thaïs passa trois ans à faire cette prière, à verser des larmes et pousser des sanglots le jour et la nuit. O mon Dieu ! que l’humilité nous fait bien connaître ce que nous sommes ! 2° Nous disons que l’anéantissement de Jésus-Christ doit nous humilier encore bien davantage. “ Quand je considère, nous dit saint Augustin, un Dieu, qui, depuis son incarnation jusqu’à la croix, n’a mené qu’une vie d’humiliations et d’ignominies, un Dieu méconnu sur la terre, moi je craindrais de m’humilier ? Un Dieu cherche les humiliations, moi, ver de terre, je voudrais m’élever ? ” Mon Dieu ! de grâce, détruisez cet orgueil qui nous éloigne tant de vous.
+II. – Oui, M.F., un chrétien qui se connaît bien, tout doit le porter à s’humilier. Je veux dire trois choses : la considération des grandeurs de Dieu, les abaissements de Jésus-Christ et notre propre misère. 1° quel est celui, M.F., qui pourrait considérer la grandeur d’un Dieu, sans s’anéantir en sa présence, en pensant que, de rien, il a créé le ciel par une seule parole, et qu’un seul de ses regards pourrait tout anéantir ? Un Dieu qui est si grand, et dont la puissance n’a point de borne, un Dieu rempli de toutes sortes de perfections, un Dieu avec son éternité sans fin, sa justice si grande, sa providence qui gouverne tout avec tant de sagesse et qui pourvoit à nos besoins avec tant de soin ! tandis que nous-mêmes, nous ne sommes qu’un vil néant ! O mon Dieu ! ne devrions-nous pas, à bien plus forte raison, craindre, comme saint Martin, que la terre ne s’ouvrît sous nos pieds pour nous engloutir, tant nous sommes indignes de vivre ? A cette vue, M.F., ne feriez-vous pas comme cette grande pénitente dont il est parlé dans la vie de saint Paphnuce[^35] ? Ce bon vieillard, dit l’auteur de sa vie, étant allé trouver cette pécheresse, fut bien surpris de l’entendre parler de Dieu. Le saint abbé lui dit : “ Savez-vous bien qu’il y a un Dieu ? ” – “ Oui, lui dit-elle ; de plus, je sais qu’il y a un royaume pour ceux qui vivent selon ses commandements, et un enfer où les méchants seront jetés pour y brûler, ” – “ Si vous connaissez toutes ces choses, comment, en perdant tant d’âmes, vous exposiez-vous donc à y brûler ? ” La pécheresse connaissant à ces paroles que c’était un homme de Dieu, se jeta à ses pieds fondant en larmes : “ Mon père, lui dit-elle, donnez-moi telle pénitence que vous voudrez, et je la ferai. ” Il la renferma dans une cellule, en lui disant : “ Étant si criminelle que vous l’êtes, vous ne méritez pas de prononcer le nom du bon Dieu ; vous vous contenterez de vous tourner vers l’orient, et, pour toute prière, vous direz : O vous qui m’avez créée, ayez pitié de moi ! ” Voilà toute sa prière. Sainte Thaïs passa trois ans à faire cette prière, à verser des larmes et pousser des sanglots le jour et la nuit. O mon Dieu ! que l’humilité nous fait bien connaître ce que nous sommes ! 2° Nous disons que l’anéantissement de Jésus-Christ doit nous humilier encore bien davantage. “ Quand je considère, nous dit saint Augustin, un Dieu, qui, depuis son incarnation jusqu’à la croix, n’a mené qu’une vie d’humiliations et d’ignominies, un Dieu méconnu sur la terre, moi je craindrais de m’humilier ? Un Dieu cherche les humiliations, moi, ver de terre, je voudrais m’élever ? ” Mon Dieu ! de grâce, détruisez cet orgueil qui nous éloigne tant de vous.
 
 @paragrafo 16
-Le troisième motif, M.F., qui doit nous humilier, c’est notre propre misère. Nous n’avons qu’à la regarder un peu de près, nous y trouverons une infinité de sujets de nous humilier. Le prophète Michée nous, dit[^35] : “ Que nous portons au milieu de nous le principe et les motifs de notre humiliation. Ne savons-nous pas, dit-il, que le néant est notre origine, qu’une infinité de siècles se sont écoulés avant que nous fussions, et que, de nous-mêmes, nous n’aurions jamais pu sortir de cet affreux et impénétrable abîme ? Pouvons-nous ignorer que tout créés que nous sommes, nous avons un violent penchant vers le néant, et qu’il faut que la main puissante de celui qui nous en a tirés, nous empêche d’y retomber, et que, si le bon Dieu cessait de nous regarder et de nous soutenir, nous serions effacés de dessus la terre, avec la même rapidité qu’une paille emportée par une furieuse tempête ? ” Qu’est-ce donc que l’homme pour se vanter de sa naissance et de ses autres avantages ? ” Hélas ! nous dit le saint homme Job, que sommes-nous ? ordure avant de naître, misère quand nous venons au monde, infection quand nous en sortons. Nous naissons d’une femme, nous dit-il[^36], nous vivons peu de temps ; pendant notre vie, quoiqu’elle soit bien courte, nous pleurons beaucoup, la mort ne tarde guère à nous frapper. ” – “ Voilà notre partage, nous dit saint Grégoire, pape, jugez d’après cela, si nous pouvons trouver lieu de nous élever dans la moindre chose du monde ? de sorte que celui qui ose avoir la témérité de croire qu’il est quelque chose, est un insensé, qui ne s’est jamais connu, parce que, nous connaissant tels que nous sommes, nous ne pouvons qu’avoir horreur de nous-mêmes. ”
+Le troisième motif, M.F., qui doit nous humilier, c’est notre propre misère. Nous n’avons qu’à la regarder un peu de près, nous y trouverons une infinité de sujets de nous humilier. Le prophète Michée nous, dit[^36] : “ Que nous portons au milieu de nous le principe et les motifs de notre humiliation. Ne savons-nous pas, dit-il, que le néant est notre origine, qu’une infinité de siècles se sont écoulés avant que nous fussions, et que, de nous-mêmes, nous n’aurions jamais pu sortir de cet affreux et impénétrable abîme ? Pouvons-nous ignorer que tout créés que nous sommes, nous avons un violent penchant vers le néant, et qu’il faut que la main puissante de celui qui nous en a tirés, nous empêche d’y retomber, et que, si le bon Dieu cessait de nous regarder et de nous soutenir, nous serions effacés de dessus la terre, avec la même rapidité qu’une paille emportée par une furieuse tempête ? ” Qu’est-ce donc que l’homme pour se vanter de sa naissance et de ses autres avantages ? ” Hélas ! nous dit le saint homme Job, que sommes-nous ? ordure avant de naître, misère quand nous venons au monde, infection quand nous en sortons. Nous naissons d’une femme, nous dit-il[^37], nous vivons peu de temps ; pendant notre vie, quoiqu’elle soit bien courte, nous pleurons beaucoup, la mort ne tarde guère à nous frapper. ” – “ Voilà notre partage, nous dit saint Grégoire, pape, jugez d’après cela, si nous pouvons trouver lieu de nous élever dans la moindre chose du monde ? de sorte que celui qui ose avoir la témérité de croire qu’il est quelque chose, est un insensé, qui ne s’est jamais connu, parce que, nous connaissant tels que nous sommes, nous ne pouvons qu’avoir horreur de nous-mêmes. ”
 
 @paragrafo 17
 Mais nous n’avons pas moins sujet de nous humilier dans l’ordre de la grâce. Quelques dons et quelques talents que nous ayons, nous les tenons tous de la main libérale du Seigneur, qui les donne à qui il lui plaît, et, par conséquent, nous ne pouvons pas nous en glorifier. Un concile nous a déclaré que l’homme, bien loin d’être l’auteur de son salut, n’est capable que de se perdre, et qu’il n’a de soi-même que le péché et le mensonge. Saint Augustin nous dit que toute notre science consiste à savoir que nous ne sommes rien, et que tout ce que nous avons nous le tenons de Dieu.
@@ -69,121 +69,121 @@ Mais nous n’avons pas moins sujet de nous humilier dans l’ordre de la grâce
 Enfin, je dis que nous devons nous humilier par rapport à la gloire et au bonheur que nous attendons dans l’autre vie, car, de nous-mêmes, nous ne pouvons pas le mériter. Si le bon Dieu est si bon que de nous le donner, nous ne pouvons compter que sur la miséricorde de Dieu et sur les mérites infinis de Jésus-Christ son Fils. Comme enfants d’Adam, nous ne méritons que l’enfer. Oh ! que le bon Dieu est charitable de nous donner l’espérance de tant de biens, à nous qui n’avons rien fait pour les mériter !
 
 @paragrafo 19
-Que devons-nous conclure de cela ? M.F., le voici c’est de bien demander au bon Dieu, tous les jours, l’humilité, c’est-à-dire, qu’il nous fasse la grâce de connaître que nous ne sommes rien de nous-mêmes, et que les biens, soit du corps, soit de l’âme, nous viennent de lui... Pratiquons l’humilité toutes les fois que nous le pouvons ; .... soyons bien persuadés qu’il n’y a point de vertu plus agréable à Dieu que l’humilité, et qu’avec elle, nous aurons toutes les autres. Quelque pécheurs que nous soyons, nous sommes sûrs qu’avec l’humilité, le bon Dieu nous pardonnera. Oui, M.F., attachons-nous à cette belle vertu ; c’est elle qui nous unira à Dieu, qui nous fera vivre en paix avec notre prochain, qui rendra nos croix moins pesantes, qui nous donnera cette grande espérance que nous verrons Dieu un jour. Il nous dit lui-même : “ Bienheureux les pauvres d’esprit, parce qu’ils verront Dieu ![^37] ” C’est ce que je vous souhaite.
+Que devons-nous conclure de cela ? M.F., le voici c’est de bien demander au bon Dieu, tous les jours, l’humilité, c’est-à-dire, qu’il nous fasse la grâce de connaître que nous ne sommes rien de nous-mêmes, et que les biens, soit du corps, soit de l’âme, nous viennent de lui... Pratiquons l’humilité toutes les fois que nous le pouvons ; .... soyons bien persuadés qu’il n’y a point de vertu plus agréable à Dieu que l’humilité, et qu’avec elle, nous aurons toutes les autres. Quelque pécheurs que nous soyons, nous sommes sûrs qu’avec l’humilité, le bon Dieu nous pardonnera. Oui, M.F., attachons-nous à cette belle vertu ; c’est elle qui nous unira à Dieu, qui nous fera vivre en paix avec notre prochain, qui rendra nos croix moins pesantes, qui nous donnera cette grande espérance que nous verrons Dieu un jour. Il nous dit lui-même : “ Bienheureux les pauvres d’esprit, parce qu’ils verront Dieu ![^38] ” C’est ce que je vous souhaite.
 
-@nota 1
+@nota 1 1893
 Serm. CXV, cap.2 in illud Lucæ..
 
-@nota 2
+@nota 2 1893
 Respexit in orationem humilium, et non sprevit precem eorum. PS. CI, 18.
 
-@nota 3
+@nota 3 1893
 JER. XLIX, 16.
 
-@nota 4
+@nota 4 1893
 Gloriam præcedit humilitas. PROV. XV, 33.
 
-@nota 5
+@nota 5 1893
 MATTH. XVIII, 3.
 
-@nota 6
+@nota 6 1893
 De gradibus humilitatis et superbiæ, cap. I.
 
-@nota 7
+@nota 7 1893
 Epist. CXVIII, ad Dioscorum, CAP. III, 22.
 
-@nota 8
+@nota 8 1893
 Initium omnis peccati est superbia. ECCLI. X, 15.
 
-@nota 9
+@nota 9 1893
 Voir Rodriguez, Traité de l’humilité, chap. III.
 
-@nota 10
+@nota 10 1893
 MATTH. XIX, 13.
 
-@nota 11
+@nota 11 1893
 Hom. 1a super Missus est, 5.
 
-@nota 12
+@nota 12 1893
 Serm. LIII, in illud Matth. Beati pauperes spiritu.
 
-@nota 13
+@nota 13 1893
 IS. LXVI, 2.
 
-@nota 14
+@nota 14 1893
 Vie des Pères du désert, t.V, p.191-194.
 
-@nota 15
+@nota 15 1893
 Cogitas magnam fabricam construere celsitudinis ? de fundamento prius cogita humilitatis. S. AUG. Serm. in Matth. cap. XI.
 
-@nota 16
+@nota 16 1893
 Vie des Pères du désert, t.Ier, p. 256.
 
-@nota 17
+@nota 17 1893
 Ibid. p. 52.
 
-@nota 18
+@nota 18 1893
 Vie des Père du désert. T. II, p.358.
 
-@nota 19
+@nota 19 1893
 Ibid, p.417.
 
-@nota 20
+@nota 20 1893
 PS. VII, 5.
 
-@nota 21
+@nota 21 1893
 THREN. III, 30. (LIVRES DES LAMENTATIONS)
 
-@nota 22
+@nota 22 1893
 ACT. V, 41.
 
-@nota 23
-Voir la vie de Sainte Marine, dans le sermon du 11ème dimanche après la Pentecôte.
+@nota 23 1883
+Ici le Vénérable fait le récit de la Vie de sainte Marine, dont il a déjà parlé dans le sermon du onzième dimanche après la Pentecôte, tome II, p. 425.
 
-@nota 24
+@nota 24 1893
 JOAN. XV, 5.
 
-@nota 25
-Voir Ribadeneira, au 27 septembre.
-
-@nota 26
-On rapporte la même chose de Saint Dominique
-
-@nota 27
-Exemple : Rodriguez, tome IV, p. 483 et 365. (Note du Saint)
-
-@nota 28
-Exemple de l’impératrice qui fut traînée par ses domestiques.  (Note du Saint)
-
-@nota 29
-LUC, VII, 38.
-
-@nota 30
-MARC. V, 25.
-
-@nota 31
-II COR, XII, 2.
-
-@nota 32
-I COR. XV, 8-9.
-
-@nota 33
-L’Echelle Sainte, cinquième degré.
-
-@nota 34
-Vie des Pères du désert, t.Ier, p.212. Saint Paphnuce et sainte Thaïs.
-
-@nota 35
-Cette citation n’est pas du prophète Michée.
-
-@nota 36
-JOB, XIV, 1.
-
-@nota 37
-MATTH. V, 3.
-
-@nota-sem-chamada
+@nota 25 1893
 I COR, XII, 3.
 
-@nota-sem-chamada
+@nota 26 1893
+Voir Ribadeneira, au 27 septembre.
+
+@nota 27 1893
+On rapporte la même chose de Saint Dominique
+
+@nota 28 1883
+Exemple : Rodriguez, tome IV, pages 483 et 365. (Note du Vénér.)
+
+@nota 29 1883
+Exemple de l’impératrice qui fut traînée par ses domestiques. (Note du Vénérable.)
+
+@nota 30 1893
+LUC, VII, 38.
+
+@nota 31 1893
+MARC. V, 25.
+
+@nota 32 1893
+II COR, XII, 2.
+
+@nota 33 1893
+I COR. XV, 8-9.
+
+@nota 34 1893
+L’Echelle Sainte, cinquième degré.
+
+@nota 35 1893
+Vie des Pères du désert, t.Ier, p.212. Saint Paphnuce et sainte Thaïs.
+
+@nota 36 1893
+Cette citation n’est pas du prophète Michée.
+
+@nota 37 1893
+JOB, XIV, 1.
+
+@nota 38 1893
+MATTH. V, 3.
+
+@nota-sem-chamada 1893
 MATTH. XV, 25.

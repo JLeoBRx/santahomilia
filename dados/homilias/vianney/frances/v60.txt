@@ -3,10 +3,10 @@
 @ordem-no-tomo 16
 @edicao-de-referencia 1883
 @texto-de-trabalho transcrição digitada da edição de 1893 (uso interno)
-@conferencia com a edição de 1883: diferenças em colacao-1883.json (revisão pendente)
+@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo3-b.json, revisao-1883/registro-tomo3-c.json, revisao-1883/registro-tomo3.json)
 
 @cabecalho
-20ème DIMANCHE APRÈS LA PENTECÔTE
+VINGTIÈME DIMANCHE APRÈS LA PENTECÔTE
 Sur l’Ivrognerie
 
 @epigrafe
@@ -90,56 +90,56 @@ Qu’avez-vous perdu par votre ivrognerie ? Hélas ! mon ami, vous avez perdu le
 @paragrafo 25
 Mais qu’avez-vous mérité ? Hélas ! rien autre chose que l’enfer, pour y être brûlé pendant toute l’éternité. Vous avez mérité, mon ami ; d’être placé sur la table des démons où vous allez nourrir et entretenir la fureur qu’ils ont contre Jésus-Christ lui-même. Vous allez être cette victime sur laquelle la juste colère de Dieu s’appesantira pendant des siècles sans fin !... Convenez avec moi que peut-être jamais vous n’auriez pu vous former une idée de la grandeur du péché d’ivrognerie, de l’état où il réduit celui qui le commet, des maux qu’il lui attire pendant sa vie et des châtiments qu’il lui prépare pour l’éternité. Qui ne serait touché de tant de maux, M. F, ? Pleurez, malheureux ivrognes, vos dérèglements et tous les mauvais exemples que vous avez donnés, au lieu d’en rire comme vous le faites : Poussez des cris vers le ciel, pour demander miséricorde, pour essayer, si le Seigneur voudra encore avoir pitié de vous. Prions le bon Dieu qu’il nous préserve, de ce malheureux péché, qui semble nous mettre presque dans l’impossibilité de nous sauver. Pour cela, n’aimons que Dieu seul, c’est le bonheur que je vous souhaite.
 
-@nota 1
+@nota 1 1893
 Neque ebriosi… regnum Dei posidebunt. I COR. VI, 10.
 
-@nota 2
+@nota 2 1893
 Væ qui potentes estis ad libendum vinum, et viri fortes ad miscendam ebrietatem. Væ qui consurgitis mane ad ebrietatem sectandam, et potandum usque ad vesperam, ut vino æstuetis... IS. V, 22, 11.
 
-@nota 3
+@nota 3 1893
 PROV. VI, 6.
 
-@nota 4
+@nota 4 1893
 PROV. XXIII, 22.
 
-@nota 5
+@nota 5 1893
 Ne intuearis vinum, quando flavescit, cum splenduerit in vitro color ejus : ingreditur blande, sed in novissimo mordebit ut coluber, et sicut regulus venena difundet. PROV. XXIII, 31, 32.
 
-@nota 6
+@nota 6 1883
 Qui hante.
 
-@nota 7
-Propriétaire
+@nota 7 1883
+Propriétaire.
 
-@nota 8
+@nota 8 1893
 I COR, VI, 15.
 
-@nota 9
+@nota 9 1893
 Opera eorum opera inutilia, et opus iniquitatis in manibus eorum. IS. LIX, 6. Le Saint fait sans doute allusion à ce passage d’Isaïe, qui peut s’entendre des ivrognes comme de tous les autres pécheurs.
 
-@nota 10
+@nota 10 1893
 DAN. V.
 
-@nota 11
+@nota 11 1893
 JUDITH, XII, 20.
 
-@nota 12
+@nota 12 1893
 Cui væ ? cujus patri væ ? cui rixæ ? cui foveæ ? cui sine causa vulnera ? cui suffusio oculorum ? Nonne his gui commorantur in vine, et student calicibus epotandis ? PROV, XXIII, 29-30.
 
-@nota 13
+@nota 13 1893
 Conf. Lib.IX, cap. VIII, 18.
 
-@nota 14
-Se satisfaire
+@nota 14 1883
+Se satisfaire.
 
-@nota 15
+@nota 15 1893
 Ibid. cap. IX.
 
-@nota 16
-Se troubler
+@nota 16 1883
+Se troubler.
 
-@nota 17
+@nota 17 1893
 IS. V, 22. Cité plus haut.
 
-@nota 18
+@nota 18 1893
 JŒL, I, 5.

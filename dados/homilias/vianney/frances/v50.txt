@@ -3,10 +3,10 @@
 @ordem-no-tomo 6
 @edicao-de-referencia 1883
 @texto-de-trabalho transcrição digitada da edição de 1893 (uso interno)
-@conferencia com a edição de 1883: diferenças em colacao-1883.json (revisão pendente)
+@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo3-b.json, revisao-1883/registro-tomo3-c.json, revisao-1883/registro-tomo3.json)
 
 @cabecalho
-14ème DIMANCHE APRÈS LA PENTECÔTE
+QUATORZIÈME DIMANCHE APRÈS LA PENTECÔTE
 Sur le Monde
 
 @epigrafe
@@ -62,35 +62,35 @@ Voilà, M.F., ce que c’est que de fréquenter le monde ce qui nous montre que,
 @paragrafo 16
 Je conclus, M.F., en disant que si nous ne fuyons le monde avec ses plaisirs, si nous ne nous cachons pas autant que nous pourrons, nous nous perdrons et nous serons damnés. Mais la route la plus commode, c’est d’être tantôt au monde, tantôt à Dieu, c’est-à-dire, faire quelques pratiques de piété et suivre le train du monde : les jeux, les danses, les cabarets, travailler le dimanche ; nourrir ces haines, ces vengeances, ces ressentiments, relever ces petits torts. Mais pour être tout à Dieu, il faut vous attendre à être méprisés et rejetés du monde. Heureux, M.F., celui qui sera de ce nombre, et qui marchera avec courage à la suite de son Maître, portant sa croix ; puisque ce n’est que par là que nous aurons le grand bonheur d’arriver au ciel ! Ce que je vous souhaite.
 
-@nota 1
+@nota 1 1893
 MATTH. XI, 28-29.
 
-@nota 2
+@nota 2 1893
 II COR. IV, 17.
 
-@nota 3
+@nota 3 1893
 MATTH, XVIII, 7.
 
-@nota 4
+@nota 4 1893
 Voir Ribadéneira, au 19 septembre.
 
-@nota 5
+@nota 5 1893
 PS, XIII, 1 ; LII, 1.
 
-@nota 6
-“ Un marché, un peu gros, fait le dimanche, sans nécessité, est un péché mortel. ” Cette décision du Vénérable a été inspirée par des théologiens trop sévères. “ Il est permis de vendre et d’acheter le dimanche, dit Gury (tome l, p. 300), des maisons, des bestiaux, et autres marchandises présentes ou non, en grande ou en petite quantité, quand bien même on y emploierait un temps notable, pourvu que ces transactions se fassent d’une manière privée. ”
+@nota 6 1883
+“ Un marché, un peu gros, fait le dimanche, sans nécessité, est un péché mortel. ” Cette décision du Vénérable a été inspirée par des théologiens trop sévères. “ Il est permis de vendre et d’acheter le dimanche, dit Gury (tom. I, p. 300), des maisons, des bestiaux, et autres marchandises présentes ou non, en grande ou en petite quantité, quand bien même on y emploierait un temps notable, pourvu que ces transactions se fassent d’une manière privée. ”
 
-@nota 7
+@nota 7 1893
 MATTH. XVIII, 7.
 
-@nota 8
+@nota 8 1893
 I JOAN. II, 15.
 
-@nota 9
+@nota 9 1893
 Saint Arsène entendit deux fois, avant et après sa retraite au désert, une voix qui lui disait : “ Arsène, fuis la compagnie des hommes et tu te sauveras. Arsène, fuis les hommes, garde le silence et demeure dans le repos : ce sont là les premiers fondements que tu dois jeter pour élever l’édifice de ton salut. ” Vie des Pères du désert, t. III, p. 239.
 
-@nota 10
+@nota 10 1893
 III REG. XXII.
 
-@nota 11
+@nota 11 1893
 Conf. lib. VI, cap. VII et VIII.

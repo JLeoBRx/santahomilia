@@ -3,11 +3,11 @@
 @ordem-no-tomo 15
 @edicao-de-referencia 1883
 @texto-de-trabalho transcrição digitada da edição de 1893 (uso interno)
-@conferencia com a edição de 1883: diferenças em colacao-1883.json (revisão pendente)
+@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo3-b.json, revisao-1883/registro-tomo3-c.json, revisao-1883/registro-tomo3.json)
 
 @cabecalho
-20ème DIMANCHE APRÈS LA PENTECÔTE
-Devoirs des parents envers les enfants
+VINGTIÈME DIMANCHE APRÈS LA PENTECÔTE
+Devoir des parents envers les enfants
 
 @epigrafe
 Credidit ipse et domus ejus tota.
@@ -95,23 +95,23 @@ Que pensez-vous de cela, pères et mères ? Si vous n’avez pas encore perdu la
 @paragrafo 27
 Hélas ! que de parents traînent leurs pauvres enfants dans l’enfer, en y tombant eux-mêmes. Mon Dieu ! peut-on bien penser sans frémir à tant de malheurs ! Heureux ceux que le bon Dieu n’appelle pas au mariage ! Quel compte de moins à rendre ! – Mais, me direz-vous : “ Nous faisons bien ce que nous pouvons. ” – Vous faites ce que vous pouvez, oui sans doute ; mais c’est pour les perdre et non pour les sauver. En finissant, je veux vous montrer que vous ne faites pas ce que vous pouvez. Où sont les larmes que vous avez versées, les pénitences et les aumônes que vous avez faites pour demander à Dieu leur conversion ? Pauvres enfants, que vous êtes malheureux d’appartenir à des parents qui ne travaillent qu’à vous rendre malheureux dans ce monde et encore bien plus dans l’autre ! Étant votre père spirituel, voici le conseil que j’ai à vous donner : Quand vous voyez vos parents qui manquent les offices, qui travaillent le dimanche, qui font gras les jours défendus, qui ne fréquentent plus les sacrements, qui ne s’instruisent pas : faites tout le contraire ; afin que vos bons exemples les sauvent eux-mêmes, et si vous aviez ce bonheur, vous auriez tout gagné. C’est ce que je vous souhaite.
 
-@nota 1
+@nota 1 1893
 GEN. XXIV.
 
-@nota 2
+@nota 2 1893
 I REG. I et II.
 
-@nota 3
+@nota 3 1893
 LUC. I.
 
-@nota 4
+@nota 4 1893
 II MACH. VII.
 
-@nota 5
+@nota 5 1893
 ACT. X, 2.
 
-@nota 6
+@nota 6 1893
 JOAN. IV, 53.
 
-@nota 7
+@nota 7 1893
 TOB. VII.

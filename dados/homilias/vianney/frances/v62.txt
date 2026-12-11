@@ -3,11 +3,11 @@
 @ordem-no-tomo 18
 @edicao-de-referencia 1883
 @texto-de-trabalho transcrição digitada da edição de 1893 (uso interno)
-@conferencia com a edição de 1883: diferenças em colacao-1883.json (revisão pendente)
+@conferencia revisto pela edição de 1883, cada diferença conferida na imagem da página (revisao-1883/registro-tomo3-b.json, revisao-1883/registro-tomo3-c.json, revisao-1883/registro-tomo3.json)
 
 @cabecalho
-22ème DIMANCHE APRÈS LA PENTECÔTE
-Sur la restitution
+XXIIe DIMANCHE APRÈS LA PENTECÔTE
+Sur la Restitution
 
 @epigrafe
 Reddite ergo quæ sunt Cæsaris, Cæsari ; et quæ sunt Dei, Deo.
@@ -34,7 +34,7 @@ Nous lisons dans l’Écriture sainte[^6] que le roi Achab voulant agrandir son 
 La seconde raison, qui doit nous faire craindre de prendre le bien d’autrui, c’est qu’il nous conduit en enfer. Le prophète Zacharie dit que, dans une vision, Dieu lui fit voir un livre où il était écrit que jamais les ravisseurs du bien d’autrui ne verraient Dieu, et qu’ils seraient jetés dans les flammes[^10]. Et cependant, M.F., il en est qui sont tellement aveuglés, qu’ils aimeraient mieux mourir et être damnés, que de rendre le bien mal acquis, tandis que la mort est sûr le point de l’arracher de leurs mains. Un homme avait passé sa vie à voler et à piller... N’étant âgé que de trente ans, il fut atteint de la maladie dont il mourut. Un de ses amis, voyant qu’il ne demandait point de prêtre, va lui-même en chercher un. “ Mon ami, lui dit le prêtre, vous me paraissez bien malade. Vous ne pensiez donc pas à me demander ? vous voulez bien vous confesser ? – “ Ah ! Monsieur, répond le malade d’un air tout égaré, vous me croyez donc déjà mort ? ” – “ Mais, mon ami, plus vous aurez de connaissance, mieux vous recevrez les sacrements. ” – “ Ne me parlez pas de cela, je suis fatigué dans ce moment ; quand je serai mieux, j’irai vous trouver à l’église. ” – “ Non, mon ami, si vous veniez à mourir sans être administré, j’aurais trop de regret. Puisque je suis ici, je ne m’en irai pas avant de vous avoir confessé. ” Se voyant comme forcé, il y consent ; mais comment le fait-il ? comme une personne qui a du bien d’autrui, et qui ne veut pas le rendre. Il n’en dit rien... – “ Si vous allez plus mal, je reviendrai vous apporter le bon Dieu. ” En effet, le malade va du côté de la mort ; l’on court avertir le prêtre que son pénitent expire. Il se hâte d’accourir. Lorsque le malade entendit la clochette, il demanda ce que c’était, et, apprenant que monsieur le curé lui apportait le bon Dieu : “ Eh quoi ! s’écria-t-il, ne vous avais-je pas dit que je ne voulais pas le recevoir ? Dites-lui de ne pas aller plus loin. ” Le prêtre entra cependant, et, s’approchant de son lit : “ Vous ne voulez donc pas recevoir le bon Dieu qui vous consolerait, et qui vous aiderait à souffrir vos peines. ” – “ Non, non, j’ai déjà fait assez de mal. ” – Mais vous allez scandaliser toute la paroisse. – Eh ! que m’importe que tout le monde sache que je suis damné ? – Si vous ne voulez pas recevoir les sacrements, vous ne pourrez pas être enterré chrétiennement. – Un damné mérite-t-il être enterré parmi les saints ? Lorsque le démon aura pris ma maudite âme, jetez mon corps au loup, comme celui d’un animal... ”. Voyant sa femme en pleurs : “ Tu pleures ? console-toi ; si tu m’as accompagné pour aller, la nuit, voler les voisins, tu ne tarderas pas à venir me rejoindre dans les enfers. ” Il s’écriait dans son désespoir : “ Ah ! horreur des enfers, ouvre tes abîmes ! viens m’arracher de ce monde, je ne peux plus y tenir. ” Et il meurt avec des signes visibles de réprobation. – Mais, me direz-vous, il avait certainement commis de grands crimes. – Hélas ! mon ami, si j’osais, je vous dirais qu’il ne faisait que ce que vous faites presque tous ; tantôt c’était un fagot, tantôt une brassée de foin ou une gerbe de blé.
 
 @paragrafo 7
-II. – Si je voulais, M.F., examiner la conduite, de ceux qui sont ici présents, je ne trouverais peut-être que des voleurs. Cela vous étonne ? Écoutez-moi un instant et vous allez reconnaître que cela est vrai. Si je commence par examiner la conduite des domestiques, je les trouve coupables du côté de leur maître et du côté des pauvres. Du côté de leurs maîtres, les domestiques sont coupables, et, par conséquent, obligés à restituer toutes les fois qu’ils ont pris plus de temps qu’il ne fallait pour se délasser, qu’ils en ont perdu dans les cabarets ; s’ils ont laissé perdre ou prendre le bien de leurs maîtres, et que pouvant l’empêcher ils ne l’aient pas fait. De même, si, en se louant, un serviteur a assuré qu’il était capable de faire certains ouvrages, sachant très bien qu’il l’ignorait ou ne le pouvait...., il est obligé de dédommager son maître de la perte qui est la conséquence de son ignorance ou de sa faiblesse. De plus, il vole les pauvres toutes les fois qu’il dépense son argent au jeu, au cabaret ou à d’autres inutilités. – Mais, me direz-vous, cet argent est bien à moi puisque c’est mon gage. – Je vous répondrai : Vous avez travaillé pour le gagner, c’est vrai, et pourtant vous êtes coupable ; vous allez le comprendre. Peut-être vos parents sont-ils assez pauvres pour être obligés d’avoir recours à la charité publique ; si vous aviez conservé vos gages, vous pourriez les soulager : vous êtes dans l’impossibilité de le faire ; n’est-ce donc pas voler les pauvres ? Une fille[^11] ou un garçon ont[^12] dépensé tout leur argent, l’une à acheter des vanités, l’autre dans les cabarets ou les jeux ; si le bon Dieu leur envoie quelque maladie ou infirmité, ils sont obligés d’aller à l’hôpital manger le pain des pauvres ; ou bien ils attendront qu’une personne charitable leur tende la main, et leur donne ce qui fera faute à d’autres encore plus malheureux. S’ils entrent en ménage, les voilà avec leurs enfants, réduits à la misère. Pourquoi cela ? sinon parce que étant jeunes, ils n’ont rien su réserver. N’est ce pas, ma sœur ; si l’on réfléchissait un peu, la vanité ne monterait pas si haut ? Ce qu’il y a de plus malheureux, c’est que, non seulement vous prodiguez un bien qui vous fera défaut ; mais vous perdez votre pauvre âme.
+II. – Si je voulais, M.F., examiner la conduite, de ceux qui sont ici présents, je ne trouverais peut-être que des voleurs. Cela vous étonne ? Écoutez-moi un instant et vous allez reconnaître que cela est vrai. Si je commence par examiner la conduite des domestiques, je les trouve coupables du côté de leur maître et du côté des pauvres. Du côté de leurs maîtres, les domestiques sont coupables, et, par conséquent, obligés à restituer toutes les fois qu’ils ont pris plus de temps qu’il ne fallait pour se délasser, qu’ils en ont perdu dans les cabarets ; s’ils ont laissé perdre ou prendre le bien de leurs maîtres, et que pouvant l’empêcher ils ne l’aient pas fait. De même, si, en se louant, un serviteur a assuré qu’il était capable de faire certains ouvrages, sachant très bien qu’il l’ignorait ou ne le pouvait...., il est obligé de dédommager son maître de la perte qui est la conséquence de son ignorance ou de sa faiblesse. De plus, il vole les pauvres toutes les fois qu’il dépense son argent au jeu, au cabaret ou à d’autres inutilités. – Mais, me direz-vous, cet argent est bien à moi puisque c’est mon gage. – Je vous répondrai : Vous avez travaillé pour le gagner, c’est vrai, et pourtant vous êtes coupable ; vous allez le comprendre. Peut-être vos parents sont-ils assez pauvres pour être obligés d’avoir recours à la charité publique ; si vous aviez conservé vos gages, vous pourriez les soulager : vous êtes dans l’impossibilité de le faire ; n’est-ce donc pas voler les pauvres ? Une fille[^11] ou un garçon[^12] ont dépensé tout leur argent, l’une à acheter des vanités, l’autre dans les cabarets ou les jeux ; si le bon Dieu leur envoie quelque maladie ou infirmité, ils sont obligés d’aller à l’hôpital manger le pain des pauvres ; ou bien ils attendront qu’une personne charitable leur tende la main, et leur donne ce qui fera faute à d’autres encore plus malheureux. S’ils entrent en ménage, les voilà avec leurs enfants, réduits à la misère. Pourquoi cela ? sinon parce que étant jeunes, ils n’ont rien su réserver. N’est ce pas, ma sœur ; si l’on réfléchissait un peu, la vanité ne monterait pas si haut ? Ce qu’il y a de plus malheureux, c’est que, non seulement vous prodiguez un bien qui vous fera défaut ; mais vous perdez votre pauvre âme.
 
 @paragrafo 8
 Mais voici un péché d’autant plus déplorable qu’il est plus commun, c’est celui des enfants et des domestiques qui volent leurs parents ou leurs maîtres. Les enfants ne doivent jamais rien prendre à leurs parents sous prétexte qu’on ne leur donne pas assez. Quand vos parents vous ont nourris, vêtus et instruits, ils ne vous doivent rien de plus. D’ailleurs, dès lors qu’un enfant vole ses parents, on le regarde comme capable de tout. Tout le monde le fuit et le méprise. Un domestique me dira : L’on ne me paie pas de mes peines, il faut bien que je me récompense. – L’on ne vous paie pas de vos peines, mon ami, pourquoi restez-vous chez ces maîtres ? Lorsque vous vous êtes loué, vous saviez bien quel était votre gage et ce que vous pouviez mériter ; il fallait vous adresser ailleurs, où vous auriez gagné davantage. Et que ceux qui reçoivent chez eux ce que les domestiques volent à leurs maîtres ou les enfants à leurs parents fassent bien attention ! Ces objets ne seraient-ils restés chez eux que cinq minutes, et quand même ils n’en connaîtraient pas la valeur, ces receleurs sont obligés à restituer, sous peine de damnation, si les coupables ne le rendent pas eux-mêmes. Il en est qui achèteront quelque objet, d’un enfant ou d’un domestique : or ; ils le paieraient plus que cela ne vaut, ils sont obligés de rendre au maître ou l’objet ou sa valeur ; sans quoi ils seront jetés en enfer. Si vous avez conseillé à une autre personne de dérober ; quand même vous n’auriez tiré aucun profit, si le voleur ne restitue pas, c’est à vous de le faire ; sinon, vous ne pouvez plus espérer le ciel.
@@ -72,71 +72,71 @@ Vous parlerai-je de ceux qui attendent jusqu’à leur mort avant de restituer ?
 @paragrafo 19
 Eh bien, M.F., que concluons-nous de tout cela ? Que vous êtes fameusement aveugles ! Vous perdez vos âmes pour laisser quelques pouces de terre, ou quelques biens de fortune à vos enfants, qui, loin de vous en savoir gré, se moqueront de vous, tandis que vous brûlerez dans les flammes. Finissons en disant que nous sommes des insensés, de ne penser qu’à amasser des biens, qui nous rendent malheureux quand nous les recueillons, pendant que nous les possédons, quand nous les quittons, et encore pendant l’éternité. Soyons plus sages, M.F., attachons-nous à ces biens qui nous suivront dans l’autre vie, et feront notre bonheur pendant des jours sans fin : ce que je vous souhaite...
 
-@nota 1
+@nota 1 1893
 OS. IV, 2
 
-@nota 2
+@nota 2 1893
 JOB, I, 21.
 
-@nota 3
+@nota 3 1893
 I, TIM. VI, 9.
 
-@nota 4
+@nota 4 1893
 Ep. St. Ad Macedonium, cap. VI, 22.
 
-@nota 5
+@nota 5 1893
 ZACH. V, 3-4.
 
-@nota 6
+@nota 6 1893
 III REG, XXI.
 
-@nota 7
+@nota 7 1893
 IV REG. IX.
 
-@nota 8
+@nota 8 1893
 IV, REG. X, 7.
 
-@nota 9
+@nota 9 1893
 Voir dans Ribadeneira, au 26 février, la vie de Saint Victor d’Arcis-sur-Aube.
 
-@nota 10
+@nota 10 1893
 Cette vision ne se trouve pas dans le prophète Zacharie.
 
-@nota 11
-Une servante
+@nota 11 1883
+Une servante.
 
-@nota 12
-Un domestique
+@nota 12 1883
+Un domestique.
 
-@nota 13
-Champ de rave
+@nota 13 1883
+Champ de raves.
 
-@nota 14
+@nota 14 1883
 Qui lui aura donné ce chanvre pour son gage.
 
-@nota 15
-A forfait
+@nota 15 1883
+A forfait.
 
-@nota 16
-Feront mal
+@nota 16 1883
+Feront mal... (Note des éditeurs.)
 
-@nota 17
-Mesures
+@nota 17 1883
+Mesures.
 
-@nota 18
-Jeune arbre flexible
+@nota 18 1883
+Jeune arbre flexible.
 
-@nota 19
-Un lien de gerbe
+@nota 19 1883
+Un lien de gerbe.
 
-@nota 20
-Des filous
+@nota 20 1883
+Des filous.
 
-@nota 21
-Demeurez en repos
+@nota 21 1883
+Demeurez en repos.
 
-@nota 22
-Gages
+@nota 22 1883
+Gages.
 
-@nota 23
-Fermier
+@nota 23 1883
+Fermier.
