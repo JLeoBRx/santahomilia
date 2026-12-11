@@ -1,0 +1,1528 @@
+{
+ "_leia": [
+  "Decisão V11 (11/12/2026): parênteses da edição de 1883 no texto francês do tomo 4, repostos tal como a edição de 1883 os imprime. Passada própria, separada da revisão das palavras.",
+  "Segundo o prefácio de 1883, os editores indicaram entre parênteses a palavra que faltava nas frases incompletas dos manuscritos. Este registro só afirma o que a edição de 1883 imprime (afirmação documental); não afirma que cada palavra entre parênteses foi acrescentada pelos editores, nem retira parênteses que possam ser apartes do autor.",
+  "Itens: os parênteses do corpo de 1883 (epígrafe e parágrafos; sem rodapés nem chamadas de nota) achados pelo OCR da digitalização e por um segundo OCR, cada um conferido na imagem da página. A contagem depende do que os dois OCR leram: um parêntese que nenhum dos dois leu pode ter escapado.",
+  "acao: A = parênteses repostos como em 1883; T = idem, com o trecho tirado da imagem; P = já estavam no texto de trabalho; N = não há parêntese de 1883 no ponto (leitura do OCR); F = fora desta passada (motivo); X = resolvido junto com outro item; D = em dúvida, não aplicado (segue para decisão do responsável).",
+  "«antes» é o trecho do texto de trabalho (transcrição da edição de 1893) antes da passada; «depois», o trecho como ficou. A camada de 1893 (notas e variantes) não foi alterada."
+ ],
+ "resumo": {
+  "itens": 116,
+  "repostos": 99,
+  "ja_presentes": 13,
+  "nao_sao_parenteses_de_1883": 4,
+  "fora_desta_passada": 0,
+  "agrupados": 0,
+  "em_duvida": 0
+ },
+ "itens": [
+  {
+   "id": "v64-p001",
+   "sermao": "v64",
+   "bloco": null,
+   "pagina_1883_pdf": [
+    22
+   ],
+   "ocr_1883": "(les",
+   "acao": "N",
+   "antes": "",
+   "depois": "",
+   "motivo": "não há parêntese de 1883 neste ponto (leitura do OCR), conferido na imagem: linha da nota «(1) Au moment des récoltes.»: não há parêntese no corpo (o OCR leu «des» como «(les»)"
+  },
+  {
+   "id": "v64-p002",
+   "sermao": "v64",
+   "bloco": "@paragrafo 9",
+   "pagina_1883_pdf": [
+    19
+   ],
+   "ocr_1883": "(car vous ne devez jamais laisser vos maisons sans une représentation de cette bonne Mère)",
+   "acao": "A",
+   "antes": "Sainte Vierge, car vous ne devez jamais laisser vos maisons sans une représentation de cette bonne Mère, priez-la",
+   "depois": "Sainte Vierge, (car vous ne devez jamais laisser vos maisons sans une représentation de cette bonne Mère), priez-la",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v64-p003",
+   "sermao": "v64",
+   "bloco": "@paragrafo 9",
+   "pagina_1883_pdf": [
+    19
+   ],
+   "ocr_1883": "(jouissent)",
+   "acao": "A",
+   "antes": "dont ils jouissent maintenant dans",
+   "depois": "dont ils (jouissent) maintenant dans",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v66-p001",
+   "sermao": "v66",
+   "bloco": "@paragrafo 1",
+   "pagina_1883_pdf": [
+    50
+   ],
+   "ocr_1883": "(le ciel)",
+   "acao": "A",
+   "antes": "eux espérer le ciel en faisant",
+   "depois": "eux espérer (le ciel) en faisant",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v66-p002",
+   "sermao": "v66",
+   "bloco": "@paragrafo 2",
+   "pagina_1883_pdf": [
+    51
+   ],
+   "ocr_1883": "(il faut)",
+   "acao": "A",
+   "antes": "à quoi il faut nous attendre,",
+   "depois": "à quoi (il faut) nous attendre,",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v66-p003",
+   "sermao": "v66",
+   "bloco": "@paragrafo 7",
+   "pagina_1883_pdf": [
+    59
+   ],
+   "ocr_1883": "(ses regards)",
+   "acao": "A",
+   "antes": "qu’elle tourne ses regards, elle voit",
+   "depois": "qu’elle tourne (ses regards), elle voit",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v66-p004",
+   "sermao": "v66",
+   "bloco": "@paragrafo 11",
+   "pagina_1883_pdf": [
+    62
+   ],
+   "ocr_1883": "(s'exciter à)",
+   "acao": "A",
+   "antes": "et pour s’exciter à faire quelques",
+   "depois": "et pour (s’exciter à) faire quelques",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v66-p005",
+   "sermao": "v66",
+   "bloco": "@paragrafo 13",
+   "pagina_1883_pdf": [
+    65
+   ],
+   "ocr_1883": "(lui dirent-ils)",
+   "acao": "A",
+   "antes": "voyez bien, lui dirent-ils, que vos",
+   "depois": "voyez bien, (lui dirent-ils), que vos",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v66-p006",
+   "sermao": "v66",
+   "bloco": "@paragrafo 13",
+   "pagina_1883_pdf": [
+    66
+   ],
+   "ocr_1883": "(dans les tortures)",
+   "acao": "A",
+   "antes": "faire mourir dans les tortures, les fit",
+   "depois": "faire mourir (dans les tortures), les fit",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v66-p007",
+   "sermao": "v66",
+   "bloco": "@paragrafo 14",
+   "pagina_1883_pdf": [
+    66
+   ],
+   "ocr_1883": "(Vous avez vu, d'ailleurs)",
+   "acao": "A",
+   "antes": "leurs enfants ! Vous avez vu, d’ailleurs, comment les",
+   "depois": "leurs enfants ! (Vous avez vu, d’ailleurs), comment les",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v66-p008",
+   "sermao": "v66",
+   "bloco": "@paragrafo 14",
+   "pagina_1883_pdf": [
+    67
+   ],
+   "ocr_1883": "(nous pourrions aussi mériter la couronne du martyre)",
+   "acao": "A",
+   "antes": "nous éprouvons, nous pourrions aussi mériter la couronne du martyre. Combien de",
+   "depois": "nous éprouvons, (nous pourrions aussi mériter la couronne du martyre). Combien de",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v67-p001",
+   "sermao": "v67",
+   "bloco": "@paragrafo 4",
+   "pagina_1883_pdf": [
+    72
+   ],
+   "ocr_1883": "'ange : « Al)",
+   "acao": "N",
+   "antes": "à l’ange : “ Ah ! quel bonheur",
+   "depois": "à l’ange : “ Ah ! quel bonheur",
+   "motivo": "não há parêntese de 1883 neste ponto (leitura do OCR), conferido na imagem: «à l’ange : « Ah !» sem parêntese em 1883 (o OCR leu «Ah!» como «Al)»)"
+  },
+  {
+   "id": "v67-p002",
+   "sermao": "v67",
+   "bloco": "@paragrafo 6",
+   "pagina_1883_pdf": [
+    74
+   ],
+   "ocr_1883": "(fait)",
+   "acao": "A",
+   "antes": "gloire qui fait toute la",
+   "depois": "gloire qui (fait) toute la",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v67-p003",
+   "sermao": "v67",
+   "bloco": "@paragrafo 11",
+   "pagina_1883_pdf": [
+    79
+   ],
+   "ocr_1883": "(couvert)",
+   "acao": "A",
+   "antes": "trouva tout couvert de sang",
+   "depois": "trouva tout (couvert) de sang",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v67-p004",
+   "sermao": "v67",
+   "bloco": "@paragrafo 14",
+   "pagina_1883_pdf": [
+    83
+   ],
+   "ocr_1883": "(et dans ce moment, il remit à son confesseur la sainte hostie qu'il avait conservée dans un papier)",
+   "acao": "A",
+   "antes": "avaient empêché ; et dans ce moment, il remit à son confesseur la sainte hostie qu’il avait conservée dans un papier. En passant",
+   "depois": "avaient empêché ; (et dans ce moment, il remit à son confesseur la sainte hostie qu’il avait conservée dans un papier). En passant",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v67-p005",
+   "sermao": "v67",
+   "bloco": "@paragrafo 15",
+   "pagina_1883_pdf": [
+    85
+   ],
+   "ocr_1883": "(sortes)",
+   "acao": "A",
+   "antes": "que deux sortes de personnes",
+   "depois": "que deux (sortes) de personnes",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v67-p006",
+   "sermao": "v67",
+   "bloco": "@paragrafo 16",
+   "pagina_1883_pdf": [
+    85
+   ],
+   "ocr_1883": "(fait)",
+   "acao": "A",
+   "antes": "n’aurions jamais fait sans sa",
+   "depois": "n’aurions jamais (fait) sans sa",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v68-p001",
+   "sermao": "v68",
+   "bloco": "@paragrafo 1",
+   "pagina_1883_pdf": [
+    87
+   ],
+   "ocr_1883": "(seront)",
+   "acao": "A",
+   "antes": "s’ils seront justes ou",
+   "depois": "s’ils (seront) justes ou",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v68-p002",
+   "sermao": "v68",
+   "bloco": "@paragrafo 6",
+   "pagina_1883_pdf": [
+    93
+   ],
+   "ocr_1883": "(éprouver)",
+   "acao": "A",
+   "antes": "a fait éprouver en particulier",
+   "depois": "a fait (éprouver) en particulier",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v68-p003",
+   "sermao": "v68",
+   "bloco": "@paragrafo 6",
+   "pagina_1883_pdf": [
+    93
+   ],
+   "ocr_1883": "(en lui montrant saint Dominique et saint François)",
+   "acao": "A",
+   "antes": "grands serviteurs, en lui montrant saint Dominique et saint François, oui, ils",
+   "depois": "grands serviteurs, (en lui montrant saint Dominique et saint François), oui, ils",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v68-p004",
+   "sermao": "v68",
+   "bloco": "@paragrafo 7",
+   "pagina_1883_pdf": [
+    97
+   ],
+   "ocr_1883": "(le lieu)",
+   "acao": "A",
+   "antes": "j’irai dans le lieu qu’il",
+   "depois": "j’irai dans (le lieu) qu’il",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v68-p005",
+   "sermao": "v68",
+   "bloco": "@paragrafo 11",
+   "pagina_1883_pdf": [
+    102
+   ],
+   "ocr_1883": "(prononçât)",
+   "acao": "A",
+   "antes": "qu’on prononçât son saint",
+   "depois": "qu’on (prononçât) son saint",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v69-p001",
+   "sermao": "v69",
+   "bloco": "@paragrafo 4",
+   "pagina_1883_pdf": [
+    108
+   ],
+   "ocr_1883": "(le démon)",
+   "acao": "A",
+   "antes": "a enchaîné le démon. Etes-vous",
+   "depois": "a enchaîné (le démon). Etes-vous",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v69-p002",
+   "sermao": "v69",
+   "bloco": "@paragrafo 5",
+   "pagina_1883_pdf": [
+    109
+   ],
+   "ocr_1883": "(Citer sa vie)",
+   "acao": "P",
+   "antes": "saint Hilarion (Citer sa vie), un saint",
+   "depois": "saint Hilarion (Citer sa vie), un saint",
+   "motivo": "parênteses já presentes no texto de trabalho, como em 1883"
+  },
+  {
+   "id": "v69-p003",
+   "sermao": "v69",
+   "bloco": "@paragrafo 5",
+   "pagina_1883_pdf": [
+    109
+   ],
+   "ocr_1883": "(Citer )",
+   "acao": "P",
+   "antes": "saint Arsène (Citer...). Ah ! M.F.,",
+   "depois": "saint Arsène (Citer...). Ah ! M.F.,",
+   "motivo": "parênteses já presentes no texto de trabalho, como em 1883"
+  },
+  {
+   "id": "v69-p004",
+   "sermao": "v69",
+   "bloco": "@paragrafo 6",
+   "pagina_1883_pdf": [
+    110
+   ],
+   "ocr_1883": "(Citer le trait de saint Jérôme devant le tribunal de Jésus-Christ)",
+   "acao": "P",
+   "antes": "moment terrible ! (Citer le trait de saint Jérôme devant le tribunal de Jésus-Christ).",
+   "depois": "moment terrible ! (Citer le trait de saint Jérôme devant le tribunal de Jésus-Christ).",
+   "motivo": "parênteses já presentes no texto de trabalho, como em 1883"
+  },
+  {
+   "id": "v69-p005",
+   "sermao": "v69",
+   "bloco": "@paragrafo 7",
+   "pagina_1883_pdf": [
+    110
+   ],
+   "ocr_1883": "(Citer l'exemple de sainte Hildegarde)",
+   "acao": "P",
+   "antes": "de rigueur ? (Citer l’exemple de sainte Hildegarde). Mais, dites-moi,",
+   "depois": "de rigueur ? (Citer l’exemple de sainte Hildegarde). Mais, dites-moi,",
+   "motivo": "parênteses já presentes no texto de trabalho, como em 1883"
+  },
+  {
+   "id": "v69-p006",
+   "sermao": "v69",
+   "bloco": "@paragrafo 10",
+   "pagina_1883_pdf": [
+    112
+   ],
+   "ocr_1883": "(ce qui)",
+   "acao": "A",
+   "antes": "apercevoir ; et, ce qui est bien",
+   "depois": "apercevoir ; et, (ce qui) est bien",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v69-p007",
+   "sermao": "v69",
+   "bloco": "@paragrafo 10",
+   "pagina_1883_pdf": [
+    112
+   ],
+   "ocr_1883": "(Citer le trait.)",
+   "acao": "P",
+   "antes": "lui-même[^4] . (Citer le trait.) Eh bien",
+   "depois": "lui-même[^4] . (Citer le trait.) Eh bien",
+   "motivo": "parênteses já presentes no texto de trabalho, como em 1883"
+  },
+  {
+   "id": "v69-p008",
+   "sermao": "v69",
+   "bloco": "@paragrafo 12",
+   "pagina_1883_pdf": [
+    113
+   ],
+   "ocr_1883": "(grand est)",
+   "acao": "A",
+   "antes": "M.F., que grand est le bonheur",
+   "depois": "M.F., que (grand est) le bonheur",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v69-p009",
+   "sermao": "v69",
+   "bloco": "@paragrafo 13",
+   "pagina_1883_pdf": [
+    115
+   ],
+   "ocr_1883": "(explication du Credo)",
+   "acao": "P",
+   "antes": "pour nous... (explication du Credo). Peut-on",
+   "depois": "pour nous... (explication du Credo). Peut-on",
+   "motivo": "parênteses já presentes no texto de trabalho, como em 1883"
+  },
+  {
+   "id": "v69-p010",
+   "sermao": "v69",
+   "bloco": "@paragrafo 14",
+   "pagina_1883_pdf": [
+    115
+   ],
+   "ocr_1883": "(Expliquer tout cela...)",
+   "acao": "P",
+   "antes": "le temple. (Expliquer tout cela...) Pouvons-nous",
+   "depois": "le temple. (Expliquer tout cela...) Pouvons-nous",
+   "motivo": "parênteses já presentes no texto de trabalho, como em 1883"
+  },
+  {
+   "id": "v70-p001",
+   "sermao": "v70",
+   "bloco": "@paragrafo 1",
+   "pagina_1883_pdf": [
+    123
+   ],
+   "ocr_1883": "(S. Matth., xvui, 10.)",
+   "acao": "P",
+   "antes": "(S. MATTH., XVIII, 10. )",
+   "depois": "(S. MATTH., XVIII, 10. )",
+   "motivo": "parênteses já presentes no texto de trabalho, como em 1883: referência da epígrafe; já está entre parênteses no cabeçalho do texto de trabalho (o item foi alinhado no lugar errado)"
+  },
+  {
+   "id": "v70-p002",
+   "sermao": "v70",
+   "bloco": "@paragrafo 12",
+   "pagina_1883_pdf": [
+    135
+   ],
+   "ocr_1883": "{aient",
+   "acao": "N",
+   "antes": "uns la traitaient d’insensée,",
+   "depois": "uns la traitaient d’insensée,",
+   "motivo": "não há parêntese de 1883 neste ponto (leitura do OCR), conferido na imagem: «trai-taient» sem parêntese em 1883 (o OCR leu «{aient»)"
+  },
+  {
+   "id": "v70-p003",
+   "sermao": "v70",
+   "bloco": "@paragrafo 14",
+   "pagina_1883_pdf": [
+    135
+   ],
+   "ocr_1883": "(de Dieu)",
+   "acao": "A",
+   "antes": "la présence de Dieu ; à leur",
+   "depois": "la présence (de Dieu) ; à leur",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v70-p004",
+   "sermao": "v70",
+   "bloco": "@paragrafo 14",
+   "pagina_1883_pdf": [
+    135
+   ],
+   "ocr_1883": "(bien)",
+   "acao": "A",
+   "antes": "oeuvres seraient bien plus agréables",
+   "depois": "oeuvres seraient (bien) plus agréables",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v70-p005",
+   "sermao": "v70",
+   "bloco": "@paragrafo 17",
+   "pagina_1883_pdf": [
+    138
+   ],
+   "ocr_1883": "(ils le)",
+   "acao": "A",
+   "antes": "bon Dieu, ils le conjurent de",
+   "depois": "bon Dieu, (ils le) conjurent de",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v70-q001",
+   "sermao": "v70",
+   "bloco": "@paragrafo 22",
+   "pagina_1883_pdf": [
+    141
+   ],
+   "ocr_1883": "saints",
+   "acao": "N",
+   "antes": "l’honneur des saints anges, et",
+   "depois": "l’honneur des saints anges, et",
+   "motivo": "não há parêntese de 1883 neste ponto (leitura do OCR), conferido na imagem: «des saints anges» sem parêntese em 1883 (o segundo OCR leu «(saints»)"
+  },
+  {
+   "id": "v70-p006",
+   "sermao": "v70",
+   "bloco": "@paragrafo 22",
+   "pagina_1883_pdf": [
+    141
+   ],
+   "ocr_1883": "(gardiens)",
+   "acao": "A",
+   "antes": "saints anges gardiens. Il existe",
+   "depois": "saints anges (gardiens). Il existe",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v70-p007",
+   "sermao": "v70",
+   "bloco": "@paragrafo 22",
+   "pagina_1883_pdf": [
+    142
+   ],
+   "ocr_1883": "(une)",
+   "acao": "A",
+   "antes": "faire dire une messe en",
+   "depois": "faire dire (une) messe en",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v71-p001",
+   "sermao": "v71",
+   "bloco": null,
+   "pagina_1883_pdf": [
+    143
+   ],
+   "ocr_1883": "(Lévit., xix, 2.)",
+   "acao": "P",
+   "antes": "(LÉVIT., XIXX, 2.)",
+   "depois": "(LÉVIT., XIXX, 2.)",
+   "motivo": "parênteses já presentes no texto de trabalho, como em 1883: referência da epígrafe; já está entre parênteses no cabeçalho do texto de trabalho"
+  },
+  {
+   "id": "v71-p002",
+   "sermao": "v71",
+   "bloco": "@paragrafo 5",
+   "pagina_1883_pdf": [
+    148
+   ],
+   "ocr_1883": "(pure)",
+   "acao": "A",
+   "antes": "son âme pure, non seulement",
+   "depois": "son âme (pure), non seulement",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v71-p003",
+   "sermao": "v71",
+   "bloco": "@paragrafo 6",
+   "pagina_1883_pdf": [
+    150
+   ],
+   "ocr_1883": "(fasse)",
+   "acao": "A",
+   "antes": "ans nous fasse la leçon",
+   "depois": "ans nous (fasse) la leçon",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v71-p004",
+   "sermao": "v71",
+   "bloco": "@paragrafo 13",
+   "pagina_1883_pdf": [
+    155
+   ],
+   "ocr_1883": "(sont)",
+   "acao": "A",
+   "antes": "de chrétiens sont en enfer,",
+   "depois": "de chrétiens (sont) en enfer,",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v71-p005",
+   "sermao": "v71",
+   "bloco": "@paragrafo 14",
+   "pagina_1883_pdf": [
+    155
+   ],
+   "ocr_1883": "(devons)",
+   "acao": "A",
+   "antes": "et nous devons tous travailler",
+   "depois": "et nous (devons) tous travailler",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v72-p001",
+   "sermao": "v72",
+   "bloco": "@paragrafo 1",
+   "pagina_1883_pdf": [
+    157
+   ],
+   "ocr_1883": "(d'œuvre)",
+   "acao": "A",
+   "antes": "le chef-d’œuvre de sa",
+   "depois": "le chef-(d’œuvre) de sa",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v72-p002",
+   "sermao": "v72",
+   "bloco": "@paragrafo 2",
+   "pagina_1883_pdf": [
+    158
+   ],
+   "ocr_1883": "(détail...)",
+   "acao": "P",
+   "antes": "la foi (détail...), par l’espérance",
+   "depois": "la foi (détail...), par l’espérance",
+   "motivo": "parênteses já presentes no texto de trabalho, como em 1883"
+  },
+  {
+   "id": "v72-p003",
+   "sermao": "v72",
+   "bloco": "@paragrafo 2",
+   "pagina_1883_pdf": [
+    158
+   ],
+   "ocr_1883": "(détail...)",
+   "acao": "P",
+   "antes": "l’espérance (détail) et par",
+   "depois": "l’espérance (détail) et par",
+   "motivo": "parênteses já presentes no texto de trabalho, como em 1883"
+  },
+  {
+   "id": "v72-p004",
+   "sermao": "v72",
+   "bloco": "@paragrafo 2",
+   "pagina_1883_pdf": [
+    158
+   ],
+   "ocr_1883": "(histoires édifiantes, p. 170)",
+   "acao": "P",
+   "antes": "la charité (histoires édifiantes, p.170)[^3]. Nous honorons",
+   "depois": "la charité (histoires édifiantes, p.170)[^3]. Nous honorons",
+   "motivo": "parênteses já presentes no texto de trabalho, como em 1883"
+  },
+  {
+   "id": "v72-p005",
+   "sermao": "v72",
+   "bloco": "@paragrafo 7",
+   "pagina_1883_pdf": [
+    165
+   ],
+   "ocr_1883": "(trouver)",
+   "acao": "A",
+   "antes": "donc nous trouver très heureux",
+   "depois": "donc nous (trouver) très heureux",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v72-p006",
+   "sermao": "v72",
+   "bloco": "@paragrafo 11",
+   "pagina_1883_pdf": [
+    168
+   ],
+   "ocr_1883": "(de Sienne)",
+   "acao": "A",
+   "antes": "sainte Catherine de Sienne, n’est-ce",
+   "depois": "sainte Catherine (de Sienne), n’est-ce",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v72-p007",
+   "sermao": "v72",
+   "bloco": "@paragrafo 11",
+   "pagina_1883_pdf": [
+    168
+   ],
+   "ocr_1883": "(lorsqu'on)",
+   "acao": "A",
+   "antes": "le voir, lorsqu’on lui tranche",
+   "depois": "le voir, (lorsqu’on) lui tranche",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v73-p001",
+   "sermao": "v73",
+   "bloco": "@paragrafo 10",
+   "pagina_1883_pdf": [
+    182
+   ],
+   "ocr_1883": "(cette âme)",
+   "acao": "A",
+   "antes": "grâce pour cette âme ! grâce, miséricorde",
+   "depois": "grâce pour (cette âme) ! grâce, miséricorde",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v73-p002",
+   "sermao": "v73",
+   "bloco": "@paragrafo 17",
+   "pagina_1883_pdf": [
+    187
+   ],
+   "ocr_1883": "(du purgatoire)",
+   "acao": "A",
+   "antes": "les âmes du purgatoire, sans avoir",
+   "depois": "les âmes (du purgatoire), sans avoir",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v74-p001",
+   "sermao": "v74",
+   "bloco": "@paragrafo 3",
+   "pagina_1883_pdf": [
+    192
+   ],
+   "ocr_1883": "(possible)",
+   "acao": "A",
+   "antes": "me sera possible, 1° la",
+   "depois": "me sera (possible), 1° la",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v74-p002",
+   "sermao": "v74",
+   "bloco": "@paragrafo 4",
+   "pagina_1883_pdf": [
+    193
+   ],
+   "ocr_1883": "(sont)",
+   "acao": "A",
+   "antes": "abîmes ne sont point pour",
+   "depois": "abîmes ne (sont) point pour",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v74-p003",
+   "sermao": "v74",
+   "bloco": "@paragrafo 5",
+   "pagina_1883_pdf": [
+    194
+   ],
+   "ocr_1883": "(Voyez saint Pierre et sainte Madeleine)",
+   "acao": "A",
+   "antes": "mille malheurs[^8]. Voyez saint Pierre et sainte Madeleine. Personne ne",
+   "depois": "mille malheurs[^8]. (Voyez saint Pierre et sainte Madeleine). Personne ne",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v74-p004",
+   "sermao": "v74",
+   "bloco": "@paragrafo 15",
+   "pagina_1883_pdf": [
+    201
+   ],
+   "ocr_1883": "(faire)",
+   "acao": "A",
+   "antes": "pour nous faire éviter les",
+   "depois": "pour nous (faire) éviter les",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v74-p005",
+   "sermao": "v74",
+   "bloco": "@paragrafo 15",
+   "pagina_1883_pdf": [
+    202
+   ],
+   "ocr_1883": "(avons)",
+   "acao": "A",
+   "antes": "péché, nous avons passé le",
+   "depois": "péché, nous (avons) passé le",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v75-p001",
+   "sermao": "v75",
+   "bloco": "@paragrafo 3",
+   "pagina_1883_pdf": [
+    206
+   ],
+   "ocr_1883": "(sur nous)",
+   "acao": "A",
+   "antes": "de veiller sur nous, d’éloigner",
+   "depois": "de veiller (sur nous), d’éloigner",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v75-p002",
+   "sermao": "v75",
+   "bloco": "@paragrafo 4",
+   "pagina_1883_pdf": [
+    207
+   ],
+   "ocr_1883": "(faire)",
+   "acao": "A",
+   "antes": "de nous faire périr de",
+   "depois": "de nous (faire) périr de",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v75-p003",
+   "sermao": "v75",
+   "bloco": "@paragrafo 4",
+   "pagina_1883_pdf": [
+    207
+   ],
+   "ocr_1883": "(maladies)",
+   "acao": "A",
+   "antes": "misère. Plusieurs maladies que nous",
+   "depois": "misère. Plusieurs (maladies) que nous",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v75-p004",
+   "sermao": "v75",
+   "bloco": "@paragrafo 6",
+   "pagina_1883_pdf": [
+    209
+   ],
+   "ocr_1883": "(âme)",
+   "acao": "A",
+   "antes": "de notre âme. Hélas ! que",
+   "depois": "de notre (âme). Hélas ! que",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v75-p005",
+   "sermao": "v75",
+   "bloco": "@paragrafo 8",
+   "pagina_1883_pdf": [
+    210
+   ],
+   "ocr_1883": "(de Dieu)",
+   "acao": "A",
+   "antes": "l’amitié de Dieu, lorsque nous",
+   "depois": "l’amitié (de Dieu), lorsque nous",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v75-p006",
+   "sermao": "v75",
+   "bloco": "@paragrafo 13",
+   "pagina_1883_pdf": [
+    215
+   ],
+   "ocr_1883": "(danser)",
+   "acao": "A",
+   "antes": "d’aller danser ? Quel amour",
+   "depois": "d’aller (danser) ? Quel amour",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v75-p007",
+   "sermao": "v75",
+   "bloco": "@paragrafo 13",
+   "pagina_1883_pdf": [
+    215
+   ],
+   "ocr_1883": "(bien mieux)",
+   "acao": "A",
+   "antes": "hommes feraient bien mieux de labourer",
+   "depois": "hommes feraient (bien mieux) de labourer",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v75-p008",
+   "sermao": "v75",
+   "bloco": "@paragrafo 15",
+   "pagina_1883_pdf": [
+    218
+   ],
+   "ocr_1883": "(vous)",
+   "acao": "A",
+   "antes": "promettre que vous vouliez marcher",
+   "depois": "promettre que (vous) vouliez marcher",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v75-p009",
+   "sermao": "v75",
+   "bloco": "@paragrafo 15",
+   "pagina_1883_pdf": [
+    218
+   ],
+   "ocr_1883": "(être)",
+   "acao": "A",
+   "antes": "qui devrait être votre gloire",
+   "depois": "qui devrait (être) votre gloire",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v75-p010",
+   "sermao": "v75",
+   "bloco": "@paragrafo 15",
+   "pagina_1883_pdf": [
+    218
+   ],
+   "ocr_1883": "(l'Ordre)",
+   "acao": "A",
+   "antes": "sacrement de l’Ordre, par le",
+   "depois": "sacrement de (l’Ordre), par le",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v75-p011",
+   "sermao": "v75",
+   "bloco": "@paragrafo 15",
+   "pagina_1883_pdf": [
+    219
+   ],
+   "ocr_1883": "(bonnes)",
+   "acao": "A",
+   "antes": "perte des bonnes mœurs et",
+   "depois": "perte des (bonnes) mœurs et",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v75-p012",
+   "sermao": "v75",
+   "bloco": "@paragrafo 16",
+   "pagina_1883_pdf": [
+    220
+   ],
+   "ocr_1883": "(adonné)",
+   "acao": "A",
+   "antes": "s’est point adonné à la",
+   "depois": "s’est point (adonné) à la",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v75-p013",
+   "sermao": "v75",
+   "bloco": "@paragrafo 16",
+   "pagina_1883_pdf": [
+    220
+   ],
+   "ocr_1883": "(être)",
+   "acao": "A",
+   "antes": "que pour être vus des",
+   "depois": "que pour (être) vus des",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v76-p001",
+   "sermao": "v76",
+   "bloco": "@paragrafo 3",
+   "pagina_1883_pdf": [
+    225
+   ],
+   "ocr_1883": "(actions)",
+   "acao": "A",
+   "antes": "sur mes actions, ses oreilles",
+   "depois": "sur mes (actions), ses oreilles",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v76-p002",
+   "sermao": "v76",
+   "bloco": "@paragrafo 4",
+   "pagina_1883_pdf": [
+    226
+   ],
+   "ocr_1883": "(choses)",
+   "acao": "A",
+   "antes": "moins, de choses entièrement inutiles",
+   "depois": "moins, de (choses) entièrement inutiles",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v76-p003",
+   "sermao": "v76",
+   "bloco": "@paragrafo 5",
+   "pagina_1883_pdf": [
+    227
+   ],
+   "ocr_1883": "(mille choses)",
+   "acao": "A",
+   "antes": "le dimanche mille choses de votre",
+   "depois": "le dimanche (mille choses) de votre",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v76-p004",
+   "sermao": "v76",
+   "bloco": "@paragrafo 10",
+   "pagina_1883_pdf": [
+    232
+   ],
+   "ocr_1883": "(coupables)",
+   "acao": "A",
+   "antes": "nous sommes coupables de péchés,",
+   "depois": "nous sommes (coupables) de péchés,",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v76-p005",
+   "sermao": "v76",
+   "bloco": "@paragrafo 11",
+   "pagina_1883_pdf": [
+    233
+   ],
+   "ocr_1883": "(vous)",
+   "acao": "A",
+   "antes": "croit, et vous continuez à",
+   "depois": "croit, et (vous) continuez à",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v76-p006",
+   "sermao": "v76",
+   "bloco": "@paragrafo 14",
+   "pagina_1883_pdf": [
+    235
+   ],
+   "ocr_1883": "(sentir)",
+   "acao": "A",
+   "antes": "devrions-nous pas sentir nos cœurs",
+   "depois": "devrions-nous pas (sentir) nos cœurs",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v76-p007",
+   "sermao": "v76",
+   "bloco": "@paragrafo 15",
+   "pagina_1883_pdf": [
+    236
+   ],
+   "ocr_1883": "(récompensées)",
+   "acao": "A",
+   "antes": "souffrances sont récompensées, avec quelle",
+   "depois": "souffrances sont (récompensées), avec quelle",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v76-p008",
+   "sermao": "v76",
+   "bloco": "@paragrafo 15",
+   "pagina_1883_pdf": [
+    236
+   ],
+   "ocr_1883": "(unies par le ciment)",
+   "acao": "A",
+   "antes": "cette église, unies par le ciment, nous montrent",
+   "depois": "cette église, (unies par le ciment), nous montrent",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v76-p009",
+   "sermao": "v76",
+   "bloco": "@paragrafo 16",
+   "pagina_1883_pdf": [
+    237
+   ],
+   "ocr_1883": "(besoin)",
+   "acao": "A",
+   "antes": "n’aurions pas besoin que l’on",
+   "depois": "n’aurions pas (besoin) que l’on",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v76-p010",
+   "sermao": "v76",
+   "bloco": "@paragrafo 16",
+   "pagina_1883_pdf": [
+    237
+   ],
+   "ocr_1883": "(assistions)",
+   "acao": "A",
+   "antes": "si nous assistions à nos",
+   "depois": "si nous (assistions) à nos",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v76-p011",
+   "sermao": "v76",
+   "bloco": "@paragrafo 17",
+   "pagina_1883_pdf": [
+    238
+   ],
+   "ocr_1883": "(y avoir)",
+   "acao": "A",
+   "antes": "pouvait-il y avoir dans le",
+   "depois": "pouvait-il (y avoir) dans le",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v76-p012",
+   "sermao": "v76",
+   "bloco": "@paragrafo 18",
+   "pagina_1883_pdf": [
+    238
+   ],
+   "ocr_1883": "(de Dieu)",
+   "acao": "A",
+   "antes": "la parole de Dieu qu’il",
+   "depois": "la parole (de Dieu) qu’il",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v76-p013",
+   "sermao": "v76",
+   "bloco": "@paragrafo 18",
+   "pagina_1883_pdf": [
+    239
+   ],
+   "ocr_1883": "(tantôt)",
+   "acao": "A",
+   "antes": "vous louer, tantôt à vous",
+   "depois": "vous louer, (tantôt) à vous",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v76-p014",
+   "sermao": "v76",
+   "bloco": "@paragrafo 18",
+   "pagina_1883_pdf": [
+    239
+   ],
+   "ocr_1883": "(divine)",
+   "acao": "A",
+   "antes": "la parole divine, oh ! qu’elle",
+   "depois": "la parole (divine), oh ! qu’elle",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v77-p001",
+   "sermao": "v77",
+   "bloco": "@paragrafo 2",
+   "pagina_1883_pdf": [
+    244
+   ],
+   "ocr_1883": "(ce que je ne crois pas,)",
+   "acao": "A",
+   "antes": "parmi vous, ce que je ne crois pas, et dont",
+   "depois": "parmi vous, (ce que je ne crois pas,) et dont",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v77-p002",
+   "sermao": "v77",
+   "bloco": "@paragrafo 3",
+   "pagina_1883_pdf": [
+    245
+   ],
+   "ocr_1883": "(cru)",
+   "acao": "A",
+   "antes": "a toujours cru ce qu’elle",
+   "depois": "a toujours (cru) ce qu’elle",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v77-p003",
+   "sermao": "v77",
+   "bloco": "@paragrafo 5",
+   "pagina_1883_pdf": [
+    247
+   ],
+   "ocr_1883": "(fait)",
+   "acao": "A",
+   "antes": "qu’il avait fait dans ses",
+   "depois": "qu’il avait (fait) dans ses",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v77-p004",
+   "sermao": "v77",
+   "bloco": "@paragrafo 6",
+   "pagina_1883_pdf": [
+    247
+   ],
+   "ocr_1883": "(de celui)",
+   "acao": "A",
+   "antes": "le bonheur de celui qui suit",
+   "depois": "le bonheur (de celui) qui suit",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v77-p005",
+   "sermao": "v77",
+   "bloco": "@paragrafo 7",
+   "pagina_1883_pdf": [
+    248
+   ],
+   "ocr_1883": "(fait)",
+   "acao": "A",
+   "antes": "Avez-vous bien fait attention comment",
+   "depois": "Avez-vous bien (fait) attention comment",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v77-p006",
+   "sermao": "v77",
+   "bloco": "@paragrafo 7",
+   "pagina_1883_pdf": [
+    248
+   ],
+   "ocr_1883": "(ce que je ne crois pas,)",
+   "acao": "A",
+   "antes": "m’écoutent, ce que je ne crois pas, dites-moi,",
+   "depois": "m’écoutent, (ce que je ne crois pas,) dites-moi,",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v77-p007",
+   "sermao": "v77",
+   "bloco": "@paragrafo 10",
+   "pagina_1883_pdf": [
+    251
+   ],
+   "ocr_1883": "(je ne veux pas dire un chrétien lâche, qu'un malheureux respect humain fera transgresser les lois de Dieu et de l'Église autant de fois que l'occasion se présentera, qui, crainte d'être méprisé et raillé, ou dans l'espérance d'avoir quelque service d'un voisin, se prêtera à tout ce qu'il voudra, malgré ses remords de conscience ; ce n'est pas un bon chrétien, mais seulement un fantôme de chrétien, que la colère de Dieu punira par les flammes)",
+   "acao": "A",
+   "antes": "un chrétien, je ne veux pas dire un chrétien lâche, qu’un malheureux respect humain fera transgresser les lois de Dieu et de l’Église autant de fois que l’occasion se présentera, qui, crainte d’être méprisé et raillé, ou dans l’espérance d’avoir quelque service d’un voisin se prêtera à tout ce qu’il voudra, malgré ses remords de conscience ; ce n’est pas un bon chrétien, mais seulement un fantôme de chrétien, que la colère de Dieu punira par les flammes ; je veux",
+   "depois": "un chrétien, (je ne veux pas dire un chrétien lâche, qu’un malheureux respect humain fera transgresser les lois de Dieu et de l’Église autant de fois que l’occasion se présentera, qui, crainte d’être méprisé et raillé, ou dans l’espérance d’avoir quelque service d’un voisin se prêtera à tout ce qu’il voudra, malgré ses remords de conscience ; ce n’est pas un bon chrétien, mais seulement un fantôme de chrétien, que la colère de Dieu punira par les flammes) ; je veux",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v77-p008",
+   "sermao": "v77",
+   "bloco": "@paragrafo 11",
+   "pagina_1883_pdf": [
+    251
+   ],
+   "ocr_1883": "(ses ordres)",
+   "acao": "A",
+   "antes": "méprisaient publiquement ses ordres et portaient",
+   "depois": "méprisaient publiquement (ses ordres) et portaient",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v77-p009",
+   "sermao": "v77",
+   "bloco": "@paragrafo 13",
+   "pagina_1883_pdf": [
+    253
+   ],
+   "ocr_1883": "(répand)",
+   "acao": "A",
+   "antes": "bon Dieu répand sur son",
+   "depois": "bon Dieu (répand) sur son",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v77-p010",
+   "sermao": "v77",
+   "bloco": "@paragrafo 13",
+   "pagina_1883_pdf": [
+    254
+   ],
+   "ocr_1883": "(sa religion)",
+   "acao": "A",
+   "antes": "pas connaître sa religion ou de",
+   "depois": "pas connaître (sa religion) ou de",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v77-p011",
+   "sermao": "v77",
+   "bloco": "@paragrafo 14",
+   "pagina_1883_pdf": [
+    254
+   ],
+   "ocr_1883": "(prouvé)",
+   "acao": "A",
+   "antes": "vous ai prouvé qu’il",
+   "depois": "vous ai (prouvé) qu’il",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v78-p001",
+   "sermao": "v78",
+   "bloco": "@paragrafo 1",
+   "pagina_1883_pdf": [
+    257
+   ],
+   "ocr_1883": "(éprouver)",
+   "acao": "A",
+   "antes": "notre âme éprouver le ravissement",
+   "depois": "notre âme (éprouver) le ravissement",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v78-p002",
+   "sermao": "v78",
+   "bloco": "@paragrafo 3",
+   "pagina_1883_pdf": [
+    258
+   ],
+   "ocr_1883": "(de vos fautes)",
+   "acao": "A",
+   "antes": "le nombre de vos fautes, cherché des",
+   "depois": "le nombre (de vos fautes), cherché des",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v78-p003",
+   "sermao": "v78",
+   "bloco": "@paragrafo 3",
+   "pagina_1883_pdf": [
+    258
+   ],
+   "ocr_1883": "(dis-jc)",
+   "acao": "A",
+   "antes": "pour vous, dis-je, quel langage",
+   "depois": "pour vous, (dis-je), quel langage",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v78-p004",
+   "sermao": "v78",
+   "bloco": "@paragrafo 3",
+   "pagina_1883_pdf": [
+    259
+   ],
+   "ocr_1883": "(je verse)",
+   "acao": "A",
+   "antes": "et jour je verse des torrents",
+   "depois": "et jour (je verse) des torrents",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v78-p005",
+   "sermao": "v78",
+   "bloco": "@paragrafo 3",
+   "pagina_1883_pdf": [
+    259
+   ],
+   "ocr_1883": "(touchez)",
+   "acao": "A",
+   "antes": "encore ouverts, touchez le cœur",
+   "depois": "encore ouverts, (touchez) le cœur",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v78-p006",
+   "sermao": "v78",
+   "bloco": "@paragrafo 5",
+   "pagina_1883_pdf": [
+    260
+   ],
+   "ocr_1883": "(recevoir)",
+   "acao": "A",
+   "antes": "ciel, ni recevoir d’autres",
+   "depois": "ciel, ni (recevoir) d’autres",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v78-p007",
+   "sermao": "v78",
+   "bloco": "@paragrafo 5",
+   "pagina_1883_pdf": [
+    260
+   ],
+   "ocr_1883": "(manière)",
+   "acao": "A",
+   "antes": "d’une manière plus abondante",
+   "depois": "d’une (manière) plus abondante",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v78-p008",
+   "sermao": "v78",
+   "bloco": "@paragrafo 6",
+   "pagina_1883_pdf": [
+    261
+   ],
+   "ocr_1883": "(il faut avoir)",
+   "acao": "A",
+   "antes": "l’Eucharistie, il faut avoir le bonheur",
+   "depois": "l’Eucharistie, (il faut avoir) le bonheur",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v78-p009",
+   "sermao": "v78",
+   "bloco": "@paragrafo 6",
+   "pagina_1883_pdf": [
+    261
+   ],
+   "ocr_1883": "(instituée)",
+   "acao": "A",
+   "antes": "a été instituée pour nous",
+   "depois": "a été (instituée) pour nous",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v78-p010",
+   "sermao": "v78",
+   "bloco": "@paragrafo 7",
+   "pagina_1883_pdf": [
+    262
+   ],
+   "ocr_1883": "(opérer)",
+   "acao": "A",
+   "antes": "Dieu et opérer le salut",
+   "depois": "Dieu et (opérer) le salut",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v78-p011",
+   "sermao": "v78",
+   "bloco": "@paragrafo 7",
+   "pagina_1883_pdf": [
+    262
+   ],
+   "ocr_1883": "(omettre quelque péché)",
+   "acao": "A",
+   "antes": "détours, ni omettre quelque péché, sous prétexte",
+   "depois": "détours, ni (omettre quelque péché), sous prétexte",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v78-p012",
+   "sermao": "v78",
+   "bloco": "@paragrafo 10",
+   "pagina_1883_pdf": [
+    263
+   ],
+   "ocr_1883": "(on l'appelait apostat parce qu'il avait été chrétien et qu'il avait renoncé à sa foi;)",
+   "acao": "P",
+   "antes": "l’apostat (on l’appelait apostat parce qu’il avait été chrétien et qu’il avait renoncé à sa foi), pour montrer",
+   "depois": "l’apostat (on l’appelait apostat parce qu’il avait été chrétien et qu’il avait renoncé à sa foi), pour montrer",
+   "motivo": "parênteses já presentes no texto de trabalho, como em 1883"
+  },
+  {
+   "id": "v79-p001",
+   "sermao": "v79",
+   "bloco": "@paragrafo 3",
+   "pagina_1883_pdf": [
+    275
+   ],
+   "ocr_1883": "(devoir)",
+   "acao": "A",
+   "antes": "je crois devoir vous montrer,",
+   "depois": "je crois (devoir) vous montrer,",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v79-p002",
+   "sermao": "v79",
+   "bloco": "@paragrafo 6",
+   "pagina_1883_pdf": [
+    277
+   ],
+   "ocr_1883": "(à Dieu)",
+   "acao": "A",
+   "antes": "pour revenir à Dieu, rentrer en",
+   "depois": "pour revenir (à Dieu), rentrer en",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v79-p003",
+   "sermao": "v79",
+   "bloco": "@paragrafo 18",
+   "pagina_1883_pdf": [
+    284
+   ],
+   "ocr_1883": "(recevoir les)",
+   "acao": "A",
+   "antes": "parler de recevoir les sacrements ; quelle",
+   "depois": "parler de (recevoir les) sacrements ; quelle",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v79-p004",
+   "sermao": "v79",
+   "bloco": "@paragrafo 18",
+   "pagina_1883_pdf": [
+    284
+   ],
+   "ocr_1883": "(le malade)",
+   "acao": "A",
+   "antes": "vint, et le malade se confessa",
+   "depois": "vint, et (le malade) se confessa",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v79-p005",
+   "sermao": "v79",
+   "bloco": "@paragrafo 20",
+   "pagina_1883_pdf": [
+    285
+   ],
+   "ocr_1883": "(mortel)",
+   "acao": "A",
+   "antes": "un péché mortel sur la",
+   "depois": "un péché (mortel) sur la",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v79-p006",
+   "sermao": "v79",
+   "bloco": "@paragrafo 22",
+   "pagina_1883_pdf": [
+    286
+   ],
+   "ocr_1883": "(vienne)",
+   "acao": "A",
+   "antes": "le prêtre vienne vingt fois",
+   "depois": "le prêtre (vienne) vingt fois",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  },
+  {
+   "id": "v79-p007",
+   "sermao": "v79",
+   "bloco": "@paragrafo 24",
+   "pagina_1883_pdf": [
+    288
+   ],
+   "ocr_1883": "(disons-nous)",
+   "acao": "A",
+   "antes": "d’un mourant, disons-nous : Quel va",
+   "depois": "d’un mourant, (disons-nous) : Quel va",
+   "motivo": "parênteses como a edição de 1883 os imprime, conferidos na imagem da página"
+  }
+ ]
+}

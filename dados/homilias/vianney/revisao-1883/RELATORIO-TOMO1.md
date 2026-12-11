@@ -86,3 +86,7 @@ python3 ferramentas/homilias/vianney/revisao_1883.py catalogo 1
 ```
 
 As decisões valem para o texto em que foram tomadas: a primeira passada, para o texto anterior à revisão; a segunda, para o texto depois da primeira; a terceira, para o texto depois da segunda.
+
+## Depois da aprovação: parênteses de 1883 (decisão V11)
+
+Em 11/12/2026, na aprovação da Etapa 1C1, o responsável decidiu repor nos quatro tomos os parênteses que a edição de 1883 imprime e que o texto de trabalho não tem. A passada foi própria, separada da revisão das palavras, e cada ocorrência foi conferida na imagem. Neste tomo: 163 repostos e 43 que já estavam no texto. Registro em `parenteses-tomo1.json`; relatório em `RELATORIO-PARENTESES.md`. As decisões desta etapa não mudaram.

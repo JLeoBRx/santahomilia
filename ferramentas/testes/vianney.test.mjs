@@ -145,8 +145,57 @@ describe('Vianney, Etapa 1: catálogo e texto francês', () => {
       assert.ok(!/\[\^\?\]/.test(texto(cod)), `${cod}: chamada sem número`);
     }
     assert.match(texto('v51'), /comme nous l’avons dit dans la Préface, que le Vénérable se servait de la Vie des Saints de Ribadénéira\.$/m);
-    assert.match(texto('v51'), /qu’ils l’y conduiraient avec eux/);
+    assert.match(texto('v51'), /qu’ils l’y \(conduiraient\) avec eux/);
     assert.match(texto('v52'), /^@nota-sem-chamada 1893\nMATTH\. XV, 25\.$/m);
+  });
+
+  test('decisão V11: parênteses de 1883 nos quatro tomos, cada item conferido, com decisão, registro e catálogo', () => {
+    const RD = path.join(V, 'revisao-1883');
+    const acoes = new Set(['A', 'T', 'P', 'N', 'F', 'X', 'D']);
+    let repostos = 0;
+    const duvida = [];
+    for (const tomo of [1, 2, 3, 4]) {
+      const dec = new Map();
+      for (const l of fs.readFileSync(path.join(RD, `parenteses-tomo${tomo}.tsv`), 'utf8').split('\n')) {
+        if (!l.trim() || l.startsWith('#')) continue;
+        const [id, acao] = l.split('\t');
+        assert.ok(acoes.has(acao), `${id}: ação desconhecida`);
+        assert.ok(!dec.has(id), `${id}: decisão repetida`);
+        dec.set(id, acao);
+      }
+      const R = ler(`revisao-1883/parenteses-tomo${tomo}.json`);
+      assert.equal(R.itens.length, dec.size, `tomo ${tomo}: cada decisão tem um registro`);
+      assert.match(R._leia.join(' '), /não afirma que cada palavra entre parênteses foi acrescentada pelos editores/);
+      const cont = {};
+      for (const it of R.itens) {
+        assert.equal(it.acao, dec.get(it.id), `${it.id}: registro e decisão`);
+        cont[it.acao] = (cont[it.acao] || 0) + 1;
+        const s = CAT.find((x) => x.codigo === it.sermao);
+        assert.ok(s && s.tomo === tomo && !s.inedito, `${it.id}: sermão fora do tomo`);
+        assert.ok(it.pagina_1883_pdf.length > 0 && 'antes' in it && 'depois' in it && it.motivo, `${it.id}: registro incompleto`);
+        if (it.acao === 'A' || it.acao === 'T') assert.ok(texto(it.sermao).includes(it.depois), `${it.id}: trecho não aplicado`);
+        if (it.acao === 'A') assert.equal(it.depois.replace(/[()]/g, ''), it.antes.replace(/[()]/g, ''), `${it.id}: muda mais que parênteses`);
+        if (it.acao === 'D') duvida.push(it.id);
+      }
+      assert.equal(R.resumo.repostos, (cont.A || 0) + (cont.T || 0), `tomo ${tomo}: resumo`);
+      repostos += R.resumo.repostos;
+      for (const s of CAT.filter((x) => x.tomo === tomo && !x.inedito)) {
+        const n = R.itens.filter((it) => it.sermao === s.codigo && (it.acao === 'A' || it.acao === 'T')).length;
+        assert.equal(s.parenteses_1883?.repostos, n, `${s.codigo}: parênteses no catálogo`);
+      }
+    }
+    for (const s of CAT.filter((x) => x.inedito)) assert.ok(!s.parenteses_1883, `${s.codigo}: inédito não tem 1883`);
+    assert.equal(repostos, 1287);
+    assert.deepEqual(duvida.sort(), ['v23-p012', 'v26-p009', 'v45-p022', 'v48-p025']);
+    // exemplos conferidos na imagem; o aparte de v50 também fica (não se retiram parênteses por parecerem do autor)
+    assert.match(texto('v51'), /Charles-Quint, \(mourut\)\. Comme on/);
+    assert.match(texto('v51'), /Ils \(lui\) dirent/);
+    assert.match(texto('v01'), /malheur \(à moi\.\) Une pierre/);
+    assert.match(texto('v50'), /\(ou du moins ils doivent savoir\)/);
+    const v11 = REG.decisoes.find((d) => d.id === 'V11');
+    assert.match(v11.nota_metodologica_do_site, /Não se afirma que cada ocorrência, individualmente, seja um acréscimo dos editores/);
+    assert.ok(!/comprovadamente/.test(v11.nota_metodologica_do_site));
+    assert.ok(fs.existsSync(path.join(RD, 'RELATORIO-PARENTESES.md')));
   });
 
   test('cada arquivo francês: cabeçalho do código, parágrafos numerados e notas com chamada', () => {
@@ -203,8 +252,10 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.match(REG.etapas.etapa_1.subetapas['1A'].estado, /aprovada/);
     assert.match(REG.etapas.etapa_1.subetapas['1B'].estado, /aprovada/);
     for (const k of ['1C1', '1C2', '1C3']) assert.ok(REG.etapas.etapa_1.subetapas[k], k);
-    assert.match(REG.etapas.etapa_1.subetapas['1C1'].estado, /aguardando aprovação|aprovada/);
-    for (const id of ['V2', 'V3', 'V4', 'V5', 'V6', 'V7', 'V8', 'V9', 'V10']) assert.ok(REG.decisoes.some((d) => d.id === id), id);
+    assert.match(REG.etapas.etapa_1.subetapas['1C1'].estado, /^aprovada/);
+    assert.match(REG.etapas.etapa_1.subetapas['1C1'].aprovacao.limite, /não substituem a verificação filológica/);
+    assert.equal(REG.etapas.etapa_1.subetapas['1C2'].estado, 'pendente');
+    for (const id of ['V2', 'V3', 'V4', 'V5', 'V6', 'V7', 'V8', 'V9', 'V10', 'V11']) assert.ok(REG.decisoes.some((d) => d.id === id), id);
     const indice = JSON.parse(fs.readFileSync(path.join(RAIZ, 'dados', 'homilias', 'indice.json'), 'utf8'));
     assert.ok(!indice.homilias.some((h) => /vianney/i.test(h.obra || '') || /vianney/i.test(h.id)), 'nenhum sermão de Vianney no índice do site');
   });

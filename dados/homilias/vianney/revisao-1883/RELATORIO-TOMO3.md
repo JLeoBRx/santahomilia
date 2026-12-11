@@ -1,6 +1,6 @@
 # Revisão do tomo 3 pela edição de 1883 (Etapa 1C1)
 
-Concluída em 11/12/2026; **aguarda aprovação do responsável**. Tudo no ramo de trabalho; nada foi publicado.
+Concluída em 11/12/2026 e **aprovada pelo responsável em 11/12/2026**, com uma ressalva de conferência documental (abaixo, «Aprovação»). Tudo no ramo de trabalho; nada foi publicado.
 
 ## O que foi feito
 
@@ -70,9 +70,9 @@ Erros evidentes de 1883 não reproduzidos (decisão V5), cada um registrado: v48
 ## Notas e cabeçalhos de 1883 (decisões V3, V4 e V10)
 
 - **Notas de 1883**: 39 — 37 rodapés (13 «Note du Vénérable»; 21 explicações de palavras e expressões regionais ou familiares, como «Tumulte.», «Passer, absoudre.», «Qui hante.», «Champ de raves.», «Un lien de gerbe.», «Fermier.», uma delas com «Note des éditeurs»; e 3 referências ou observações dos editores) e as duas notas do fim do volume (I e J). Todas foram conferidas na imagem e têm o texto de 1883, com «le Vénérable»; 32 tinham redação diferente no texto de trabalho, que fica em «antes». Lista completa, com página, em `notas-tomo3.json` («notas_1883»).
-- **Uma nota de 1883 faltava** e foi acrescentada: v61, rodapé de «je veux qu’il soit mis à mort»: «Père Le Jeune, t. II, page 234. (Note du Vénérable.)». O número da página está gasto na digitalização (vê-se «2:34»); foi lido «234» e a limitação está registrada.
+- **Uma nota de 1883 faltava** e foi acrescentada: v61, rodapé de «je veux qu’il soit mis à mort»: «Père Le Jeune, t. II, page 234. (Note du Vénérable.)». O número da página está gasto na digitalização (vê-se «2:34»): «234» é **leitura provisória**, não leitura certa, e a ressalva está registrada em `notas-tomo3.json`.
 - **Chamada fora do lugar**: v62, a nota «Un domestique.» é chamada em «garçon» («Une fille (1) ou un garçon (2) ont»); no texto de trabalho a chamada estava depois de «ont». Ficou como em 1883.
-- **Nota I (v50) — chamada impressa no sermão errado em 1883**: a nota I do fim do volume diz que se refere ao «Sermon pour le XIVe Dimanche après la Pentecôte, P. 130» e cita o trecho dessa página (v50, «un marché, un peu gros, fait le dimanche…»). Mas a chamada «Voir note I à la fin du volume» foi impressa em v53 (XVIIe dimanche, «trésor dans le ciel (1)», p. 187 do PDF), onde a nota não tem relação com o texto. A nota ficou em v50, onde ela mesma diz que se aplica e onde o texto de trabalho (1893) já a punha; nada foi acrescentado em v53. Está registrado em `notas-tomo3.json` («observacao»).
+- **Nota I (v50) — correção de localização feita pelo projeto**: a nota I do fim do volume diz que se refere ao «Sermon pour le XIVe Dimanche après la Pentecôte, P. 130» e cita o trecho dessa página (v50, «un marché, un peu gros, fait le dimanche…»). Mas a chamada «Voir note I à la fin du volume» foi impressa em v53 (XVIIe dimanche, «trésor dans le ciel (1)», p. 187 do PDF), onde a nota não tem relação com o texto. A nota ficou em v50, onde ela mesma diz que se aplica e onde o texto de trabalho (1893) já a punha; nada foi acrescentado em v53. É uma correção de localização: o registro não diz que a edição de 1883 traz a chamada em v50 (neste ponto, 1883 não imprime chamada). Está em `notas-tomo3.json` («observacao»).
 - **Notas de 1893 refeitas a partir das marcas do texto de trabalho** (não são de 1883 e ficam marcadas `1893`):
   - v47 e v58: a extração tinha emendado duas notas numa só (o «2» antes do segundo texto era o número da nota). A segunda voltou para a sua chamada, que estava marcada «[^?]»: v47 «une poignée de foin» (Ez. XIII, 19) e v58 «qui produit la virginité» (Zach. IX, 17).
   - v51, v52 e v55: notas sem chamada cujo lugar estava marcado no texto de trabalho por um espaço ou número solto: v51 «l’impératrice Élisabeth» («Isabelle, et non Elisabeth…»), v52 «sans le secours du Saint-Esprit» (I Cor. XII, 3), v55 «mourir martyrs» (Ribadeneira, 22 de novembro).
@@ -80,26 +80,31 @@ Erros evidentes de 1883 não reproduzidos (decisão V5), cada um registrado: v48
 - **Origem das notas (V10)**: no tomo 3, 417 notas: 39 de 1883 e 378 só de 1893 (a maior parte, referências bíblicas e de Ribadeneira ou da Vie des Pères du désert). Nenhuma nota de 1893 do tomo 3 tem comentário alheio à obra, como o retirado de v21 (V10). O texto das notas de 1893 vem da transcrição de trabalho e não foi conferido com a impressão de 1893 (mesma limitação de V1).
 - **Cabeçalhos de 1883 (V4)** nos 19 sermões; o de 1893 fica no catálogo (`cabecalho_1893`). Diferenças que mudam o sentido: v49 é do **quatorzième** dimanche em 1883 (1893: «13ème»); v45 não tem «(Premier Sermon)» em 1883; v59 tem «Devoir des parents envers les enfants» (1893: «Devoirs»). Como nos tomos 1 e 2, os acentos das maiúsculas são escritos («PENTECÔTE»; 1883 imprime «PENTECOTE») e «XXIe» transcreve o «e» sobrescrito de 1883.
 
-## Para decisão do responsável: proposta V11 — palavras que os editores de 1883 puseram entre parênteses
+## Parênteses da edição de 1883 (decisão V11)
 
-O prefácio de 1883 (tomo 1, p. 15 do PDF) explica: «Un grand nombre de phrases étaient incomplètes ; on a indiqué le mot absent, que l’on a écrit entre parenthèses, ou bien l’on a mis des points suspensifs, quand le vrai sens n’a pu être trouvé.» Ou seja, nos manuscritos do Cura d’Ars faltavam palavras, e os editores de 1883 as acrescentaram **entre parênteses**, para que o leitor soubesse que não são do autor. Ex. do tomo 3: v51 «femme de Charles-Quint (mourut)», «Ils (lui) dirent», «qu’ils l’y (conduiraient)»; v52 «L’humilité extérieure (consiste)»; v58 «je (vais) vous montrer».
+O prefácio de 1883 (tomo 1, p. 15 do PDF) diz: «Un grand nombre de phrases étaient incomplètes ; on a indiqué le mot absent, que l’on a écrit entre parenthèses, ou bien l’on a mis des points suspensifs, quand le vrai sens n’a pu être trouvé.» Segundo o prefácio, portanto, em determinados casos os parênteses indicam palavras acrescentadas pelos editores. Exemplos do tomo 3: v51 «femme de Charles-Quint (mourut)», «Ils (lui) dirent», «qu’ils l’y (conduiraient)»; v52 «L’humilité extérieure (consiste)»; v58 «je (vais) vous montrer».
 
-A edição de 1893, de onde vem o texto de trabalho, tirou os parênteses e deixou as palavras, como se fossem do autor. A conferência palavra por palavra não acusa essa diferença (as palavras são as mesmas), por isso os tomos 1 e 2, já aprovados, também estão sem eles.
+O texto de trabalho é uma transcrição da edição de 1893 e não tem a maior parte desses parênteses. Sem uma digitalização de 1893 não se sabe se eles faltam na própria edição de 1893 ou só na transcrição. A conferência palavra por palavra não acusa essa diferença, porque as palavras são as mesmas; por isso as passadas 1A, 1B e 1C1 não repuseram os parênteses.
 
-Contagem automática nos quatro tomos (aproximada: parênteses do corpo de 1883 lidos pelo OCR, sem as chamadas de nota e as referências):
+**Decisão do responsável (11/12/2026, na aprovação desta etapa):** repor os parênteses exatamente como aparecem em 1883, nos quatro tomos, conferindo cada ocorrência na imagem, numa passada própria, separada da revisão das palavras.
 
-| tomo | parênteses no corpo de 1883 | já no texto de trabalho | faltam |
-|---|---:|---:|---:|
-| 1 | 185 | 25 | 160 |
-| 2 | 683 | 7 | 676 |
-| 3 | 346 | 3 | 343 |
-| 4 | 104 | 8 | 96 |
+- O registro só afirma o que a edição de 1883 imprime. Não afirma que cada palavra entre parênteses foi acrescentada pelos editores.
+- Nenhum parêntese foi deixado de fora por parecer um aparte do autor, como «(ou du moins ils doivent savoir)», em v50.
+- No tomo 3: 374 itens conferidos; 346 parênteses repostos, 21 já estavam no texto, 5 leituras do OCR que não eram parênteses e 2 em dúvida para decisão (v45, p. 25, e v48, p. 94, onde 1883 imprime um parêntese sem par).
+- Relatório da passada nos quatro tomos: `RELATORIO-PARENTESES.md`; registro: `parenteses-tomo3.json`.
 
-**Recomendação**: repor os parênteses exatamente como em 1883, nos quatro tomos, cada um conferido na imagem e registrado como as outras trocas (uma passada própria por tomo). Motivos: 1883 é a edição de referência; os parênteses distinguem o que é do Cura d’Ars do que foi acrescentado pelos editores; e tirá-los foi uma escolha da edição de 1893, não do autor. Alguns parênteses de 1883 podem ser do próprio autor (apartes como «(ou du moins ils doivent savoir)», em v50); repor todos como estão impressos evita ter de adivinhar quais são dos editores. No site, uma nota de apresentação explicaria o sentido dos parênteses, citando o prefácio de 1883.
+## Aprovação
 
-Como isso mexe também nos tomos 1 e 2, já aprovados, **nada foi aplicado**: aguarda a decisão.
+Aprovada pelo responsável em 11/12/2026, com base neste relatório e nos dados que ele apresenta. Observações da aprovação, já registradas nos arquivos:
+
+- **v50, nota I.** Ficou em v50 como **correção de localização feita pelo projeto**. O registro diz expressamente que houve essa correção; não diz que a edição de 1883 traz a chamada nesse lugar.
+- **v61, página 234.** Fica a leitura provisória «234», com a ressalva da imagem gasta; não é registrada como leitura certa.
+- **Chamadas das notas de 1893.** Foram recolocadas só onde há vestígio identificável no texto de trabalho. Nenhuma chamada ausente teve o lugar inventado; «MATTH. XV, 25.», de v52, continua sem chamada.
+
+**Limite da aprovação**, nas palavras do responsável: «Aprovo a Etapa 1C1 com base no relatório HTML e nos dados nele apresentados. Isso não equivale a uma auditoria independente de cada uma das 187 imagens ou dos arquivos do ramo Git. Os testes aprovados demonstram consistência técnica, não substituem a verificação filológica.»
 
 ## Pendências que seguem para 1C2 e 1C3
 
 - 1C2 (tomo 4): epígrafes de v68 («!6») e v76 («!2»); estrutura de v64 §16 e v74 §9/§10; os 6 inéditos do tomo 4 (v80–v85) só têm as notas marcadas como de 1893 (ressalva V1).
-- 1C3 (fechamento): notas sem chamada que restam (v19, v36, v52 e as do tomo 4); paragrafação; relatório final da Etapa 1.
+- 1C3 (fechamento): notas sem chamada que restam (v19, v36, v52 e as do tomo 4); paragrafação; diferenças vistas na passada V11 e não aplicadas (lista em `RELATORIO-PARENTESES.md`); relatório final da Etapa 1.
+- Decisão do responsável: os 4 parênteses sem par de 1883 (v23, v26, v45, v48; `RELATORIO-PARENTESES.md`).

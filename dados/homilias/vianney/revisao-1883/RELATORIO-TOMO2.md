@@ -78,3 +78,7 @@ Por sermão:
 ## Achado para a Etapa 1C2
 
 Erros de digitação «!» por «1» nas epígrafes de v68 («!6») e v76 («!2»), como os já corrigidos em v11 e v29.
+
+## Depois da aprovação: parênteses de 1883 (decisão V11)
+
+Em 11/12/2026, na aprovação da Etapa 1C1, o responsável decidiu repor nos quatro tomos os parênteses que a edição de 1883 imprime e que o texto de trabalho não tem. A passada foi própria, separada da revisão das palavras, e cada ocorrência foi conferida na imagem. Neste tomo: 679 repostos, 32 que já estavam no texto e 2 em dúvida (parênteses sem par em 1883, v23 e v26). Registro em `parenteses-tomo2.json`; relatório em `RELATORIO-PARENTESES.md`. As decisões desta etapa não mudaram.

@@ -63,8 +63,12 @@ a partir das listas de `revisao-1883/notas-tomoN.json`.
 A Etapa 1 está em andamento. Os tomos 1 e 2 já foram revistos pela edição de
 1883 (Etapas 1A e 1B, aprovadas): cada diferença foi conferida na imagem da
 página e decidida; ver `revisao-1883/RELATORIO-TOMO1.md` e `RELATORIO-TOMO2.md`.
-O tomo 3 foi revisto do mesmo modo (Etapa 1C1) e aguarda aprovação
-(`RELATORIO-TOMO3.md`, que traz também a proposta V11, sobre as palavras que os
-editores de 1883 puseram entre parênteses). O tomo 4 ainda tem o texto de
-trabalho (Etapa 1C2); o fechamento é a Etapa 1C3. `colacao-1883.json` e
+O tomo 3 foi revisto do mesmo modo (Etapa 1C1, aprovada; `RELATORIO-TOMO3.md`).
+Os parênteses do texto francês dos sermões de 1883 reproduzem os da edição de
+1883 (decisão V11), repostos nos quatro tomos numa passada própria, cada um
+conferido na imagem (`revisao-1883/RELATORIO-PARENTESES.md`). Segundo o
+prefácio de 1883, em determinados casos eles indicam palavras acrescentadas
+pelos editores; o registro não afirma que cada ocorrência o seja. O tomo 4
+ainda tem, fora os parênteses, o texto de trabalho (Etapa 1C2); o fechamento
+é a Etapa 1C3. `colacao-1883.json` e
 `COLACAO.md` descrevem o texto antes da revisão.

@@ -63,6 +63,11 @@
    },
    "notas_por_origem": {
     "1883": 3
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 16,
+    "ja_presentes": 2
    }
   },
   {
@@ -122,6 +127,11 @@
    },
    "notas_por_origem": {
     "1893": 1
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 0,
+    "ja_presentes": 1
    }
   },
   {
@@ -179,6 +189,11 @@
    },
    "notas_por_origem": {
     "1893": 1
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 6,
+    "ja_presentes": 4
    }
   },
   {
@@ -237,6 +252,11 @@
    "notas_por_origem": {
     "1883": 5,
     "1893": 2
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 4,
+    "ja_presentes": 1
    }
   },
   {
@@ -300,6 +320,11 @@
    },
    "notas_por_origem": {
     "1893": 9
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 1,
+    "ja_presentes": 1
    }
   },
   {
@@ -359,6 +384,11 @@
    "notas_por_origem": {
     "1883": 3,
     "1893": 22
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 0,
+    "ja_presentes": 1
    }
   },
   {
@@ -417,6 +447,11 @@
    "notas_por_origem": {
     "1883": 1,
     "1893": 13
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 7,
+    "ja_presentes": 1
    }
   },
   {
@@ -475,6 +510,11 @@
    "notas_por_origem": {
     "1883": 3,
     "1893": 8
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 5,
+    "ja_presentes": 3
    }
   },
   {
@@ -533,6 +573,11 @@
    "notas_por_origem": {
     "1883": 2,
     "1893": 3
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 13,
+    "ja_presentes": 2
    }
   },
   {
@@ -591,6 +636,11 @@
    "notas_por_origem": {
     "1883": 3,
     "1893": 15
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 6,
+    "ja_presentes": 4
    }
   },
   {
@@ -649,6 +699,11 @@
    },
    "notas_por_origem": {
     "1893": 5
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 9,
+    "ja_presentes": 2
    }
   },
   {
@@ -705,6 +760,11 @@
    },
    "notas_por_origem": {
     "1893": 14
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 1,
+    "ja_presentes": 3
    }
   },
   {
@@ -759,6 +819,11 @@
    "notas_por_origem": {
     "1883": 3,
     "1893": 11
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 5,
+    "ja_presentes": 1
    }
   },
   {
@@ -844,6 +909,11 @@
    "notas_por_origem": {
     "1883": 4,
     "1893": 13
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 19,
+    "ja_presentes": 5
    }
   },
   {
@@ -903,6 +973,11 @@
    "notas_por_origem": {
     "1883": 1,
     "1893": 1
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 5,
+    "ja_presentes": 1
    }
   },
   {
@@ -987,6 +1062,11 @@
    },
    "notas_por_origem": {
     "1893": 5
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 3,
+    "ja_presentes": 1
    }
   },
   {
@@ -1043,6 +1123,11 @@
    },
    "notas_por_origem": {
     "1893": 11
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 12,
+    "ja_presentes": 3
    }
   },
   {
@@ -1096,6 +1181,11 @@
    "notas_por_origem": {
     "1883": 1,
     "1893": 8
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 34,
+    "ja_presentes": 2
    }
   },
   {
@@ -1149,6 +1239,11 @@
    "notas_por_origem": {
     "1883": 3,
     "1893": 8
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 17,
+    "ja_presentes": 3
    }
   },
   {
@@ -1200,6 +1295,11 @@
    },
    "notas_por_origem": {
     "1893": 1
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 0,
+    "ja_presentes": 2
    }
   },
   {
@@ -1257,6 +1357,11 @@
    "notas_por_origem": {
     "1883": 1,
     "1893": 2
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 46,
+    "ja_presentes": 1
    }
   },
   {
@@ -1314,6 +1419,11 @@
    "notas_por_origem": {
     "1883": 3,
     "1893": 9
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 32,
+    "ja_presentes": 1
    }
   },
   {
@@ -1368,6 +1478,11 @@
     "mantidas_ruido_do_ocr": 0,
     "agrupadas": 2,
     "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 22,
+    "ja_presentes": 1
    }
   },
   {
@@ -1425,6 +1540,11 @@
    "notas_por_origem": {
     "1883": 2,
     "1893": 3
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 22,
+    "ja_presentes": 3
    }
   },
   {
@@ -1485,6 +1605,11 @@
    "notas_por_origem": {
     "1883": 5,
     "1893": 5
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 23,
+    "ja_presentes": 1
    }
   },
   {
@@ -1540,6 +1665,11 @@
    },
    "notas_por_origem": {
     "1883": 1
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 58,
+    "ja_presentes": 1
    }
   },
   {
@@ -1596,6 +1726,11 @@
    "notas_por_origem": {
     "1883": 1,
     "1893": 23
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 30,
+    "ja_presentes": 1
    }
   },
   {
@@ -1654,6 +1789,11 @@
    "notas_por_origem": {
     "1883": 6,
     "1893": 14
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 22,
+    "ja_presentes": 1
    }
   },
   {
@@ -1711,6 +1851,11 @@
    },
    "notas_por_origem": {
     "1893": 23
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 26,
+    "ja_presentes": 1
    }
   },
   {
@@ -1768,6 +1913,11 @@
    },
    "notas_por_origem": {
     "1893": 20
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 8,
+    "ja_presentes": 1
    }
   },
   {
@@ -1826,6 +1976,11 @@
    "notas_por_origem": {
     "1883": 1,
     "1893": 12
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 20,
+    "ja_presentes": 2
    }
   },
   {
@@ -1882,6 +2037,11 @@
    "notas_por_origem": {
     "1883": 3,
     "1893": 6
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 46,
+    "ja_presentes": 0
    }
   },
   {
@@ -1940,6 +2100,11 @@
    "notas_por_origem": {
     "1893": 15,
     "projeto": 1
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 25,
+    "ja_presentes": 2
    }
   },
   {
@@ -1998,6 +2163,11 @@
    "notas_por_origem": {
     "1883": 1,
     "1893": 9
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 19,
+    "ja_presentes": 3
    }
   },
   {
@@ -2056,6 +2226,11 @@
    "notas_por_origem": {
     "1883": 1,
     "1893": 16
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 21,
+    "ja_presentes": 2
    }
   },
   {
@@ -2114,6 +2289,11 @@
    },
    "notas_por_origem": {
     "1893": 20
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 25,
+    "ja_presentes": 2
    }
   },
   {
@@ -2171,6 +2351,11 @@
    "notas_por_origem": {
     "1883": 3,
     "1893": 4
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 29,
+    "ja_presentes": 2
    }
   },
   {
@@ -2228,6 +2413,11 @@
    "notas_por_origem": {
     "1883": 1,
     "1893": 10
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 44,
+    "ja_presentes": 1
    }
   },
   {
@@ -2285,6 +2475,11 @@
    "notas_por_origem": {
     "1883": 4,
     "1893": 24
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 19,
+    "ja_presentes": 1
    }
   },
   {
@@ -2341,6 +2536,11 @@
    "notas_por_origem": {
     "1883": 1,
     "1893": 16
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 35,
+    "ja_presentes": 3
    }
   },
   {
@@ -2397,6 +2597,11 @@
    "notas_por_origem": {
     "1883": 4,
     "1893": 12
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 23,
+    "ja_presentes": 1
    }
   },
   {
@@ -2452,6 +2657,11 @@
    "notas_por_origem": {
     "1883": 1,
     "1893": 2
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 84,
+    "ja_presentes": 1
    }
   },
   {
@@ -2508,6 +2718,11 @@
     "mantidas_ruido_do_ocr": 4,
     "agrupadas": 0,
     "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 25,
+    "ja_presentes": 3
    }
   },
   {
@@ -2565,6 +2780,11 @@
     "mantidas_ruido_do_ocr": 2,
     "agrupadas": 0,
     "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 33,
+    "ja_presentes": 1
    }
   },
   {
@@ -2621,6 +2841,11 @@
     "mantidas_ruido_do_ocr": 2,
     "agrupadas": 0,
     "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 17,
+    "ja_presentes": 1
    }
   },
   {
@@ -2677,6 +2902,11 @@
     "mantidas_ruido_do_ocr": 2,
     "agrupadas": 1,
     "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 28,
+    "ja_presentes": 1
    }
   },
   {
@@ -2733,6 +2963,11 @@
     "mantidas_ruido_do_ocr": 1,
     "agrupadas": 0,
     "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 22,
+    "ja_presentes": 1
    }
   },
   {
@@ -2789,6 +3024,11 @@
     "mantidas_ruido_do_ocr": 5,
     "agrupadas": 1,
     "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 36,
+    "ja_presentes": 1
    }
   },
   {
@@ -2845,6 +3085,11 @@
     "mantidas_ruido_do_ocr": 6,
     "agrupadas": 0,
     "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 34,
+    "ja_presentes": 1
    }
   },
   {
@@ -2901,6 +3146,11 @@
     "mantidas_ruido_do_ocr": 0,
     "agrupadas": 0,
     "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 25,
+    "ja_presentes": 1
    }
   },
   {
@@ -2956,6 +3206,11 @@
     "mantidas_ruido_do_ocr": 5,
     "agrupadas": 1,
     "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 28,
+    "ja_presentes": 1
    }
   },
   {
@@ -3013,6 +3268,11 @@
     "mantidas_ruido_do_ocr": 4,
     "agrupadas": 0,
     "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 26,
+    "ja_presentes": 1
    }
   },
   {
@@ -3068,6 +3328,11 @@
     "mantidas_ruido_do_ocr": 3,
     "agrupadas": 2,
     "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 31,
+    "ja_presentes": 1
    }
   },
   {
@@ -3124,6 +3389,11 @@
     "mantidas_ruido_do_ocr": 2,
     "agrupadas": 0,
     "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 14,
+    "ja_presentes": 1
    }
   },
   {
@@ -3180,6 +3450,11 @@
     "mantidas_ruido_do_ocr": 4,
     "agrupadas": 0,
     "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 8,
+    "ja_presentes": 1
    }
   },
   {
@@ -3235,6 +3510,11 @@
     "mantidas_ruido_do_ocr": 3,
     "agrupadas": 0,
     "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 3,
+    "ja_presentes": 1
    }
   },
   {
@@ -3290,6 +3570,11 @@
     "mantidas_ruido_do_ocr": 2,
     "agrupadas": 0,
     "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 1,
+    "ja_presentes": 1
    }
   },
   {
@@ -3347,6 +3632,11 @@
     "mantidas_ruido_do_ocr": 2,
     "agrupadas": 0,
     "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 3,
+    "ja_presentes": 1
    }
   },
   {
@@ -3403,6 +3693,11 @@
     "mantidas_ruido_do_ocr": 3,
     "agrupadas": 0,
     "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 8,
+    "ja_presentes": 1
    }
   },
   {
@@ -3459,6 +3754,11 @@
     "mantidas_ruido_do_ocr": 9,
     "agrupadas": 0,
     "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 0,
+    "ja_presentes": 1
    }
   },
   {
@@ -3514,6 +3814,11 @@
     "mantidas_ruido_do_ocr": 3,
     "agrupadas": 0,
     "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 4,
+    "ja_presentes": 1
    }
   },
   {
@@ -3557,6 +3862,11 @@
      "variante": 3,
      "variante-pequena": 2
     }
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo4.json",
+    "repostos": 2,
+    "ja_presentes": 0
    }
   },
   {
@@ -3595,6 +3905,11 @@
      "variante": 4,
      "variante-pequena": 1
     }
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo4.json",
+    "repostos": 0,
+    "ja_presentes": 0
    }
   },
   {
@@ -3634,6 +3949,11 @@
      "trecho-divergente": 1,
      "variante": 1
     }
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo4.json",
+    "repostos": 8,
+    "ja_presentes": 0
    }
   },
   {
@@ -3673,6 +3993,11 @@
      "trecho-divergente": 1,
      "variante": 1
     }
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo4.json",
+    "repostos": 5,
+    "ja_presentes": 0
    }
   },
   {
@@ -3711,6 +4036,11 @@
      "variante": 3,
      "variante-pequena": 2
     }
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo4.json",
+    "repostos": 5,
+    "ja_presentes": 0
    }
   },
   {
@@ -3749,6 +4079,11 @@
      "trecho-divergente": 2,
      "variante-pequena": 4
     }
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo4.json",
+    "repostos": 3,
+    "ja_presentes": 7
    }
   },
   {
@@ -3789,6 +4124,11 @@
      "variante": 4,
      "variante-pequena": 2
     }
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo4.json",
+    "repostos": 5,
+    "ja_presentes": 1
    }
   },
   {
@@ -3827,6 +4167,11 @@
      "falta-na-transcricao": 2,
      "variante-pequena": 1
     }
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo4.json",
+    "repostos": 4,
+    "ja_presentes": 1
    }
   },
   {
@@ -3866,6 +4211,11 @@
      "trecho-divergente": 3,
      "variante": 3
     }
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo4.json",
+    "repostos": 4,
+    "ja_presentes": 3
    }
   },
   {
@@ -3906,6 +4256,11 @@
      "variante": 2,
      "variante-pequena": 1
     }
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo4.json",
+    "repostos": 2,
+    "ja_presentes": 0
    }
   },
   {
@@ -3946,6 +4301,11 @@
      "variante": 1,
      "variante-pequena": 1
     }
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo4.json",
+    "repostos": 5,
+    "ja_presentes": 0
    }
   },
   {
@@ -3987,6 +4347,11 @@
      "variante": 2,
      "variante-pequena": 1
     }
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo4.json",
+    "repostos": 13,
+    "ja_presentes": 0
    }
   },
   {
@@ -4027,6 +4392,11 @@
      "trecho-divergente": 1,
      "variante-pequena": 1
     }
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo4.json",
+    "repostos": 14,
+    "ja_presentes": 0
    }
   },
   {
@@ -4064,6 +4434,11 @@
      "trecho-divergente": 2,
      "variante": 1
     }
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo4.json",
+    "repostos": 11,
+    "ja_presentes": 0
    }
   },
   {
@@ -4103,6 +4478,11 @@
      "falta-na-transcricao": 3,
      "trecho-divergente": 1
     }
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo4.json",
+    "repostos": 11,
+    "ja_presentes": 1
    }
   },
   {
@@ -4144,6 +4524,11 @@
      "variante": 5,
      "variante-pequena": 2
     }
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo4.json",
+    "repostos": 7,
+    "ja_presentes": 0
    }
   },
   {

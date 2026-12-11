@@ -1,8 +1,8 @@
 {
  "_leia": [
   "Notas da edição de 1883 no tomo 3: rodapés dentro dos sermões («Note du Vénérable», glossário de termos regionais e uma «Note des éditeurs») e as notas do fim do volume («Notes», notas I e J, p. 417 do PDF).",
-  "Decisão V3: as notas que vêm de 1883 têm o texto de 1883; «antes» guarda a redação de 1893 (variante). Uma nota de 1883 faltava e foi acrescentada (v61, «Père Le Jeune, t. II, page 234.»).",
-  "Nota I: em 1883 a chamada «Voir note I» foi impressa em v53 (p. 187 do PDF), mas a própria nota I diz que se refere à p. 130 do volume (v50), cujo trecho ela cita; a nota fica em v50, como no texto de trabalho (ver «observacao»).",
+  "Decisão V3: as notas que vêm de 1883 têm o texto de 1883; «antes» guarda a redação de 1893 (variante). Uma nota de 1883 faltava e foi acrescentada (v61, «Père Le Jeune, t. II, page 234.»; o número da página é leitura provisória, ver «observacao»).",
+  "Nota I (correção de localização feita pelo projeto): em 1883 a chamada «Voir note I» foi impressa em v53 (p. 187 do PDF), e não em v50; a nota I diz que se refere à p. 130 do volume (v50) e cita o trecho dessa página. A nota fica em v50, como no texto de trabalho; não se afirma que a edição de 1883 traz a chamada em v50 (ver «observacao»).",
   "Decisão V4: cabeçalhos de 1883; o de 1893 fica no catálogo (cabecalho_1893).",
   "Notas de 1893 que a extração tinha emendado noutra nota (v47, v58) ou deixado sem chamada (v51, v52, v55) voltaram para a sua chamada, quando o lugar dela estava marcado no texto de trabalho («[^?]», número solto, espaço solto). A nota de 1893 «MATTH. XV, 25.» de v52 continua sem chamada: não há marca do lugar no texto de trabalho.",
   "Origem das notas (decisão V10, 11/12/2026): cada nota de frances/ tem a origem no cabeçalho — «@nota N 1883» (nota da edição de 1883, com o texto de 1883, decisão V3), «@nota N 1893» (só existe na edição de 1893; texto da transcrição de trabalho, não conferido com a impressão de 1893), «@nota N projeto» (nota do projeto). As marcas são postas por ferramentas/homilias/vianney/notas_origem.py a partir das listas abaixo.",
@@ -58,7 +58,7 @@
    "origem_1883": "Notes, note I",
    "pagina_1883_pdf": 417,
    "texto": "“ Un marché, un peu gros, fait le dimanche, sans nécessité, est un péché mortel. ” Cette décision du Vénérable a été inspirée par des théologiens trop sévères. “ Il est permis de vendre et d’acheter le dimanche, dit Gury (tom. I, p. 300), des maisons, des bestiaux, et autres marchandises présentes ou non, en grande ou en petite quantité, quand bien même on y emploierait un temps notable, pourvu que ces transactions se fassent d’une manière privée. ”",
-   "observacao": "em 1883 a nota I do fim do volume indica «Sermon pour le XIVe Dimanche après la Pentecôte. P. 130.» e cita o trecho deste ponto (p. 138 do PDF, sem chamada no corpo); a chamada «Voir note I à la fin du volume» foi impressa, em 1883, no sermão seguinte do XVIIe domingo (v53, «trésor dans le ciel (1)», p. 187 do PDF), onde a nota não tem relação com o texto. A nota fica aqui, onde a própria nota I diz que se aplica e onde o texto de trabalho (1893) a põe; nada foi acrescentado em v53"
+   "observacao": "Correção de localização feita pelo projeto. Em 1883, a chamada «Voir note I à la fin du volume» está impressa no sermão do XVIIe dimanche (v53, «trésor dans le ciel (1)», p. 187 do PDF), onde a nota não tem relação com o texto; neste ponto de v50 (p. 138 do PDF) a edição de 1883 não imprime chamada. A nota foi posta aqui porque o seu próprio conteúdo identifica esta passagem: indica «Sermon pour le XIVe Dimanche après la Pentecôte. P. 130.» e cita o trecho («Un marché, un peu gros, fait le dimanche…»). O texto de trabalho (1893) já a punha aqui. Nada foi acrescentado em v53. Não se afirma que a edição de 1883 traz a chamada neste lugar (decisão do responsável, 11/12/2026, na aprovação da Etapa 1C1)."
   },
   {
    "sermao": "v52",
@@ -171,7 +171,7 @@
    "origem_1883": "rodapé",
    "pagina_1883_pdf": 370,
    "texto": "Père Le Jeune, t. II, page 234. (Note du Vénérable.)",
-   "observacao": "na digitalização o número da página está gasto («2:34»); lido «234»"
+   "observacao": "Leitura provisória: na digitalização o número da página está gasto (vê-se «2:34»); foi lido «234», sem certeza. Não é leitura certa: a conferir num exemplar mais legível da edição de 1883 ou na obra citada (decisão do responsável, 11/12/2026)."
   },
   {
    "sermao": "v62",
@@ -2314,7 +2314,7 @@
    "origem_1883": "Notes, note I",
    "pagina_1883_pdf": 417,
    "motivo": "texto da nota como em 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»)",
-   "observacao": "em 1883 a nota I do fim do volume indica «Sermon pour le XIVe Dimanche après la Pentecôte. P. 130.» e cita o trecho deste ponto (p. 138 do PDF, sem chamada no corpo); a chamada «Voir note I à la fin du volume» foi impressa, em 1883, no sermão seguinte do XVIIe domingo (v53, «trésor dans le ciel (1)», p. 187 do PDF), onde a nota não tem relação com o texto. A nota fica aqui, onde a própria nota I diz que se aplica e onde o texto de trabalho (1893) a põe; nada foi acrescentado em v53"
+   "observacao": "Correção de localização feita pelo projeto. Em 1883, a chamada «Voir note I à la fin du volume» está impressa no sermão do XVIIe dimanche (v53, «trésor dans le ciel (1)», p. 187 do PDF), onde a nota não tem relação com o texto; neste ponto de v50 (p. 138 do PDF) a edição de 1883 não imprime chamada. A nota foi posta aqui porque o seu próprio conteúdo identifica esta passagem: indica «Sermon pour le XIVe Dimanche après la Pentecôte. P. 130.» e cita o trecho («Un marché, un peu gros, fait le dimanche…»). O texto de trabalho (1893) já a punha aqui. Nada foi acrescentado em v53. Não se afirma que a edição de 1883 traz a chamada neste lugar (decisão do responsável, 11/12/2026, na aprovação da Etapa 1C1)."
   },
   {
    "sermao": "v50",
@@ -2604,7 +2604,7 @@
    "origem_1883": "rodapé",
    "pagina_1883_pdf": 370,
    "motivo": "nota da edição de 1883 que faltava no texto de trabalho (decisão V3)",
-   "observacao": "na digitalização o número da página está gasto («2:34»); lido «234»"
+   "observacao": "Leitura provisória: na digitalização o número da página está gasto (vê-se «2:34»); foi lido «234», sem certeza. Não é leitura certa: a conferir num exemplar mais legível da edição de 1883 ou na obra citada (decisão do responsável, 11/12/2026)."
   },
   {
    "sermao": "v61",
