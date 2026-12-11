@@ -1,0 +1,5 @@
+# terceira verificação do tomo 3: números de seção e estrutura, conferidos com a imagem de 1883
+# os 145 números de seção do tomo 3 (I., II., 1°, 2°…) foram conferidos um a um na imagem de 1883 e estão todos de acordo; a única correção é de estrutura (v51)
+# id	acao	de	para	motivo	páginas PDF 1883
+v51-c001	S	Ils lui dirent qu’il y avait une retraite dans la paroisse voisine ; qu’ils\n\n@paragrafo 17\nPréface, que le Vénérable se servait de la Vie des Saints de Ribadénéira.\n\n@paragrafo 18\nl’y conduiraient	Ils lui dirent qu’il y avait une retraite dans la paroisse voisine ; qu’ils l’y conduiraient	em 1883 a frase é contínua («qu’ils l’y conduiraient»); a extração tinha partido o parágrafo e posto no meio, como parágrafo, o fim da nota sem chamada (de 1893), que volta para a nota (v51-c002)	163
+v51-c002	S	comme nous l’avons dit dans la	comme nous l’avons dit dans la Préface, que le Vénérable se servait de la Vie des Saints de Ribadénéira.	fim da nota sem chamada (de 1893; em 1883 não há nota neste ponto, p. 161), que a extração tinha posto no corpo do sermão (v51-c001)	161

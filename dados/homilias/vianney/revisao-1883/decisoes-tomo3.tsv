@@ -1,0 +1,82 @@
+# Etapa 1C1, primeira passada do tomo 3: uma decisão por diferença, conferida na imagem da página de 1883
+# id	acao	arg1	arg2	(A=leitura de 1883; T=texto tirado da imagem; S=trocar arg1 por arg2; M=manter; X=junto com outro item; D=dúvida)
+v45-001	M	o texto de trabalho já tem as aspas de 1883; o OCR leu «« » como «a»
+v45-002	M	o texto de trabalho já está de acordo com 1883; erro do OCR («de»)
+v45-003	S	des commandements, nous oblige	des commandements et nous oblige
+v45-004	A
+v45-005	A
+v46-001	M	é o rodapé de 1883 «Tumulte.» (chamada em «brouard»), que o OCR leu no corpo; tratado com as notas de 1883
+v46-002	A
+v47-001	M	1883 tem «à demi mort»; o OCR não leu o «à»
+v48-001	A
+v48-002	A
+v48-003	A
+v48-004	S	le Notre Père, le Je vous salue Marie, le Je crois en Dieu,	le Notre Père, le Salue, Marie, le Crois en Dieu,	1883 cita as orações pelo começo latino traduzido («le Salue, Marie», «le Crois en Dieu»); 1893 completou «Je vous salue Marie», «Je crois en Dieu»
+v48-005	X	v48-004
+v48-006	S	que le Je vous salue Marie, a été composé,	que le Salue, Marie, a été composé,
+v48-007	M	1883 repete «ne» na quebra de linha («le prêtre ne / ne doit»): erro evidente de 1883, não reproduzido (decisão V5)
+v48-008	A
+v49-001	A
+v50-001	M	letra capitular; o texto de trabalho está de acordo com 1883
+v50-002	A
+v50-003	S	Ils iront, en ces saints jours, dans une paroisse, pour affermer	Ils iront dans une paroisse, en ces saints jours, pour affermer	1883 põe «dans une paroisse» antes de «en ces saints jours»
+v50-004	X	v50-003
+v50-005	M	o texto de trabalho já está de acordo com 1883; erro do OCR («ce»)
+v50-006	A
+v50-007	M	o texto de trabalho já está de acordo com 1883; erro do OCR
+v51-001	S	Cum appropinquaret porte civitatis, ecce defunctus efferebatur filius unicus matris suae : et\nhaec vidua erat.	Cum appropinquaret portæ civitatis, ecce defunctus efferebatur filius unicus matris suæ : et\nhæc vidua erat.	epígrafe como em 1883 («portæ», «suæ», «hæc»); o texto de trabalho tinha «porte» (erro) e «ae»; o OCR juntou ao item o título da página
+v51-002	M	letra capitular; o texto de trabalho está de acordo com 1883
+v51-003	M	letra capitular; o texto de trabalho está de acordo com 1883
+v51-004	M	o texto de trabalho já está de acordo com 1883; erro do OCR (hífen e ornamento)
+v51-005	M	defeito da extração: é a continuação da nota sem chamada sobre «Élisabeth» (nota de 1893), que a extração pôs no corpo, partindo o parágrafo; corrigido na verificação de estrutura (decisoes-tomo3-c)
+v51-006	M	o texto de trabalho já está de acordo com 1883; erro do OCR («1°»)
+v51-007	A
+v51-008	A
+v52-001	A
+v52-002	S	très orgueilleux ; 6° il ne faut	très orgueilleux. 6° Il ne faut
+v52-003	S	9° cette humilité consiste à faire tout ce qu’il y de plus	9° Cette humilité consiste à faire tout ce qu’il y a de plus
+v52-004	S	sans le secours du Saint-Esprit 2 ; 2° être bien aise que les autres connaissent, nos défauts	sans le secours du Saint-Esprit[^?]. 2°, Être bien aise que les autres connaissent nos défauts	1883: «Saint-Esprit. 2°, Être bien aise…»; o «2» solto do texto de trabalho é a chamada da nota de 1893 «I COR, XII, 3.» (sem chamada), marcada [^?] e tratada com as notas
+v53-001	M	o texto de trabalho já está de acordo com 1883; erro do OCR
+v53-002	S	cela, nous venons encore à l’offenser, nous voyons qu’il est prêt	cela, nous voyons que nous venons encore à l’offenser, qu’il est prêt
+v53-003	X	v53-002
+v53-004	A
+v53-005	A
+v53-006	M	o texto de trabalho já está de acordo com 1883; erro do OCR («dans», em itálico)
+v53-007	M	o texto de trabalho já está de acordo com 1883; erro do OCR («l’enfer»)
+v53-008	A
+v54-001	A
+v54-002	A
+v55-001	M	o texto de trabalho já está de acordo com 1883; erro do OCR («dans»)
+v55-002	S	qui vous garde, ” La sainte	qui vous garde. ” La sainte	o item é a aspa que o OCR leu como «a»; no mesmo ponto, 1883 fecha a frase com ponto
+v55-003	M	o «1» solto do texto de trabalho é a chamada da nota de 1893 «RIBADENEIRA, au 22 novembre.» (sem chamada); tratado com as notas
+v55-004	S	Extrêmement affligé cette vue, il ferme à clé la porte de sa chambre, va, retrouver	Extrêmement affligé à cette vue, il ferme la porte de sa chambre à clé, va retrouver
+v55-005	X	v55-004
+v55-006	X	v55-004
+v56-001	M	letra capitular; o texto de trabalho está de acordo com 1883
+v56-002	M	o texto de trabalho já está de acordo com 1883; erro do OCR (hífen e ornamento)
+v56-003	A
+v56-004	A
+v57-001	M	letra capitular; o texto de trabalho está de acordo com 1883 («il n’y a rien de si saint ni de si»)
+v57-002	M	o texto de trabalho já está de acordo com 1883; erro do OCR («l’âme»)
+v58-001	S	avec nous ensuite quelles	avec nous ; ensuite bien dire quelles
+v58-002	A
+v59-001	M	o texto de trabalho já está de acordo com 1883; erro do OCR («tota. Il»)
+v59-002	A
+v59-003	M	o texto de trabalho já está de acordo com 1883; erro do OCR («de»)
+v59-004	S	en être maîtres, et cela est bien vrai	en être maîtres ? cela est bien vrai
+v60-001	M	letra capitular; o texto de trabalho está de acordo com 1883
+v60-002	A
+v61-001	M	o texto de trabalho já está de acordo com 1883; erro do OCR (vírgula lida como «y»)
+v61-002	M	o texto de trabalho já está de acordo com 1883; erro do OCR
+v62-001	M	o texto de trabalho já está de acordo com 1883; erro do OCR («à»)
+v62-002	M	letra capitular; o texto de trabalho está de acordo com 1883
+v62-003	M	o texto de trabalho já está de acordo com 1883; erro do OCR («Hé»)
+v62-004	M	o texto de trabalho já está de acordo com 1883; erro do OCR: 1883 «riote (1)», com a chamada de nota que o texto de trabalho já tem
+v62-005	M	o texto de trabalho já está de acordo com 1883; erro do OCR («Hé»)
+v62-006	A
+v63-001	M	letra capitular; o texto de trabalho está de acordo com 1883
+v63-002	M	o texto de trabalho já está de acordo com 1883; erro do OCR («à»)
+v63-003	A
+v63-004	A
+v63-005	M	o texto de trabalho já está de acordo com 1883; erro do OCR
+v63-006	A
