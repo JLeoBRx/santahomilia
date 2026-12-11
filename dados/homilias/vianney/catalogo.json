@@ -1327,7 +1327,7 @@
     9
    ],
    "paragrafos": 12,
-   "notas": 3,
+   "notas": 4,
    "palavras": 5138,
    "arquivo": "homilias/vianney/frances/v23",
    "colacao_1883": {
@@ -1356,12 +1356,14 @@
    },
    "notas_por_origem": {
     "1883": 1,
-    "1893": 2
+    "1893": 2,
+    "projeto": 1
    },
    "parenteses_1883": {
     "registro": "revisao-1883/parenteses-tomo2.json",
     "repostos": 46,
-    "ja_presentes": 1
+    "ja_presentes": 1,
+    "sinais_sem_par": 1
    }
   },
   {
@@ -1510,7 +1512,7 @@
     38
    ],
    "paragrafos": 23,
-   "notas": 5,
+   "notas": 6,
    "palavras": 7478,
    "arquivo": "homilias/vianney/frances/v26",
    "colacao_1883": {
@@ -1539,12 +1541,14 @@
    },
    "notas_por_origem": {
     "1883": 2,
-    "1893": 3
+    "1893": 3,
+    "projeto": 1
    },
    "parenteses_1883": {
     "registro": "revisao-1883/parenteses-tomo2.json",
     "repostos": 22,
-    "ja_presentes": 3
+    "ja_presentes": 3,
+    "sinais_sem_par": 1
    }
   },
   {
@@ -2690,7 +2694,7 @@
     15
    ],
    "paragrafos": 27,
-   "notas": 44,
+   "notas": 45,
    "palavras": 7248,
    "arquivo": "homilias/vianney/frances/v45",
    "colacao_1883": {
@@ -2704,7 +2708,8 @@
    },
    "notas_por_origem": {
     "1883": 1,
-    "1893": 43
+    "1893": 43,
+    "projeto": 1
    },
    "revisao_1883": {
     "estado": "aplicada",
@@ -2722,7 +2727,8 @@
    "parenteses_1883": {
     "registro": "revisao-1883/parenteses-tomo3.json",
     "repostos": 25,
-    "ja_presentes": 3
+    "ja_presentes": 3,
+    "sinais_sem_par": 1
    }
   },
   {
@@ -2873,7 +2879,7 @@
     47
    ],
    "paragrafos": 20,
-   "notas": 16,
+   "notas": 17,
    "palavras": 7145,
    "arquivo": "homilias/vianney/frances/v48",
    "colacao_1883": {
@@ -2888,7 +2894,8 @@
    },
    "notas_por_origem": {
     "1883": 2,
-    "1893": 14
+    "1893": 14,
+    "projeto": 1
    },
    "revisao_1883": {
     "estado": "aplicada",
@@ -2906,7 +2913,8 @@
    "parenteses_1883": {
     "registro": "revisao-1883/parenteses-tomo3.json",
     "repostos": 28,
-    "ja_presentes": 1
+    "ja_presentes": 1,
+    "sinais_sem_par": 1
    }
   },
   {

@@ -12,7 +12,7 @@
  "notas_1883": [
   {
    "sermao": "v45",
-   "nota_no_texto": "32",
+   "nota_no_texto": "33",
    "origem_1883": "rodapé",
    "pagina_1883_pdf": 28,
    "texto": "Saint Jérôme. – Demande que lui fait une dame romaine, si elle serait sauvée. (Note du Vénérable.)"
@@ -33,7 +33,7 @@
   },
   {
    "sermao": "v48",
-   "nota_no_texto": "16",
+   "nota_no_texto": "17",
    "origem_1883": "rodapé",
    "pagina_1883_pdf": 100,
    "texto": "Instruction des jeunes gens, p. 172. (Note du Vénérable.)"
@@ -286,7 +286,22 @@
    "texto": "Ps. xxx, 10."
   }
  ],
- "notas_projeto": [],
+ "notas_projeto": [
+  {
+   "sermao": "v45",
+   "nota_no_texto": "24",
+   "decisao": "V11",
+   "item": "v45-p022",
+   "texto": "Nota do projeto: assim na edição de 1883, que fecha aqui um parêntese sem o ter aberto. O sinal é reproduzido como está impresso; não se indica onde se abriria."
+  },
+  {
+   "sermao": "v48",
+   "nota_no_texto": "15",
+   "decisao": "V11",
+   "item": "v48-p025",
+   "texto": "Nota do projeto: assim na edição de 1883, que abre aqui um parêntese e não o fecha. O sinal é reproduzido como está impresso; não se indica onde se fecharia."
+  }
+ ],
  "notas_1893": [
   {
    "sermao": "v45",
@@ -405,102 +420,102 @@
   },
   {
    "sermao": "v45",
-   "nota_no_texto": "24",
+   "nota_no_texto": "25",
    "texto": "Luc. XXI, 34."
   },
   {
    "sermao": "v45",
-   "nota_no_texto": "25",
+   "nota_no_texto": "26",
    "texto": "JOAN. XIV, 23."
   },
   {
    "sermao": "v45",
-   "nota_no_texto": "26",
+   "nota_no_texto": "27",
    "texto": "Ps. CXVIII, 1."
   },
   {
    "sermao": "v45",
-   "nota_no_texto": "27",
+   "nota_no_texto": "28",
    "texto": "Luc. I, 6."
   },
   {
    "sermao": "v45",
-   "nota_no_texto": "28",
+   "nota_no_texto": "29",
    "texto": "Luc. I, 39."
   },
   {
    "sermao": "v45",
-   "nota_no_texto": "29",
+   "nota_no_texto": "30",
    "texto": "MATTH. XIX, 17."
   },
   {
    "sermao": "v45",
-   "nota_no_texto": "30",
+   "nota_no_texto": "31",
    "texto": "MATTH. VII, 14-23."
   },
   {
    "sermao": "v45",
-   "nota_no_texto": "31",
+   "nota_no_texto": "32",
    "texto": "APOC. II, 10."
   },
   {
    "sermao": "v45",
-   "nota_no_texto": "33",
+   "nota_no_texto": "34",
    "texto": "PROV. XV, 15."
   },
   {
    "sermao": "v45",
-   "nota_no_texto": "34",
+   "nota_no_texto": "35",
    "texto": "ACT. XXVI, 29."
   },
   {
    "sermao": "v45",
-   "nota_no_texto": "35",
+   "nota_no_texto": "36",
    "texto": "II COR. VII, 14."
   },
   {
    "sermao": "v45",
-   "nota_no_texto": "36",
+   "nota_no_texto": "37",
    "texto": "S. AUG. Conf. lib. IX, cap. IX."
   },
   {
    "sermao": "v45",
-   "nota_no_texto": "37",
+   "nota_no_texto": "38",
    "texto": "IS. LVII, 20."
   },
   {
    "sermao": "v45",
-   "nota_no_texto": "38",
+   "nota_no_texto": "39",
    "texto": "IS. LVII, 21."
   },
   {
    "sermao": "v45",
-   "nota_no_texto": "39",
+   "nota_no_texto": "40",
    "texto": "GEN. IV, 14."
   },
   {
    "sermao": "v45",
-   "nota_no_texto": "40",
+   "nota_no_texto": "41",
    "texto": "GEN. XLII, 21."
   },
   {
    "sermao": "v45",
-   "nota_no_texto": "41",
+   "nota_no_texto": "42",
    "texto": "MATTH. XXVII, 5."
   },
   {
    "sermao": "v45",
-   "nota_no_texto": "42",
+   "nota_no_texto": "43",
    "texto": "MATTH. XI, 29."
   },
   {
    "sermao": "v45",
-   "nota_no_texto": "43",
+   "nota_no_texto": "44",
    "texto": "GEN. III, 17-19."
   },
   {
    "sermao": "v45",
-   "nota_no_texto": "44",
+   "nota_no_texto": "45",
    "texto": "GEN. IV, 40-12."
   },
   {
@@ -795,7 +810,7 @@
   },
   {
    "sermao": "v48",
-   "nota_no_texto": "15",
+   "nota_no_texto": "16",
    "texto": "MATTH. XVIII, 7."
   },
   {

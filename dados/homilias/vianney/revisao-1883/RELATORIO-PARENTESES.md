@@ -9,7 +9,7 @@ O prefácio de 1883 (tomo 1, p. 15 do PDF) diz: «Un grand nombre de phrases ét
 - **O que foi feito.** A passada reproduz os parênteses tal como a edição de 1883 os imprime. É uma afirmação documental: «assim está em 1883».
 - **O que não se afirma.** Não se afirma que cada palavra entre parênteses foi acrescentada pelos editores. Nenhum parêntese foi deixado de fora por parecer um aparte do próprio autor, como «(ou du moins ils doivent savoir)», em v50, ou o longo «(je ne veux pas dire un chrétien lâche, …)», em v77.
 - **Origem da diferença.** O texto de trabalho é uma transcrição da edição de 1893 e não tem a maior parte desses parênteses. Sem uma digitalização de 1893 não se sabe se eles faltam na própria edição de 1893 ou só na transcrição.
-- **O que não foi tocado.** A camada recebida de 1893 (as notas só de 1893 e as variantes registradas) não foi alterada. Também não mudou nenhuma chamada de nota.
+- **O que não foi tocado.** A camada recebida de 1893 (as notas só de 1893 e as variantes registradas) não foi alterada. Os parênteses repostos não tocaram em nenhuma chamada de nota. Só nos quatro sinais sem par (ver abaixo) entrou uma nota do projeto; por isso as notas desses quatro sermões (v23, v26, v45, v48) foram renumeradas, com o mesmo texto e na mesma ordem.
 
 ## Método
 
@@ -25,11 +25,12 @@ O prefácio de 1883 (tomo 1, p. 15 do PDF) diz: «Un grand nombre de phrases ét
    - N: não há parêntese de 1883 no ponto (o OCR leu um ornamento de capitular, um «»», um itálico…);
    - F: fora desta passada;
    - X: resolvido com outro item;
-   - D: em dúvida, não aplicado.
+   - U: sinal sem par em 1883, reproduzido como está impresso, com nota do projeto (decisão do responsável);
+   - D: em dúvida, não aplicado (nenhum ficou nesse estado).
 4. **Aplicação** (`parenteses_1883.py aplicar`). A ferramenta só aplica se:
    - o texto não mudou desde o levantamento;
    - a proposta A não muda nada além de parênteses;
-   - nenhuma chamada de nota foi tocada;
+   - nenhuma chamada de nota foi tocada (na ação U, o trecho só ganha o sinal, com o espaço que 1883 imprime junto dele, e a chamada da nota do projeto);
    - dois itens não mexem no mesmo ponto.
 5. **Registro** (`parenteses-tomoN.json`). Para cada item: tomo (no nome do arquivo), sermão, bloco, página do PDF de 1883, leitura do OCR, ação, trecho **antes** (texto de trabalho), trecho **depois** (como ficou) e motivo. O catálogo registra por sermão os parênteses repostos e os que já estavam (`parenteses_1883`).
 
@@ -47,13 +48,15 @@ O prefácio de 1883 (tomo 1, p. 15 do PDF) diz: «Un grand nombre de phrases ét
 
 ## Resultado: parênteses achados e conferidos
 
-| tomo | itens conferidos | repostos (A, T) | já no texto (P) | não são parênteses de 1883 (N) | fora (F) | com outro (X) | em dúvida (D) |
+| tomo | itens conferidos | repostos (A, T) | já no texto (P) | não são parênteses de 1883 (N) | fora (F) | com outro (X) | sem par, com nota (U) |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 1 | 216 | 163 | 43 | 9 | 1 | 0 | 0 |
 | 2 | 729 | 679 | 32 | 14 | 0 | 2 | 2 |
 | 3 | 374 | 346 | 21 | 5 | 0 | 0 | 2 |
 | 4 | 116 | 99 | 13 | 4 | 0 | 0 | 0 |
 | **total** | **1.435** | **1.287** | **109** | **32** | **1** | **2** | **4** |
+
+Nenhum item ficou em dúvida (D).
 
 **Limites destes números.**
 
@@ -73,24 +76,26 @@ Parênteses repostos por sermão (os 0 são sermões sem nenhum a repor):
 | 3 | v45 25, v46 33, v47 17, v48 28, v49 22, v50 36, v51 34, v52 25, v53 28, v54 26, v55 31, v56 14, v57 8, v58 3, v59 1, v60 3, v61 8, v62 0, v63 4 |
 | 4 | v64 2, v65 0, v66 8, v67 5, v68 5, v69 3, v70 5, v71 4, v72 4, v73 2, v74 5, v75 13, v76 14, v77 11, v78 11, v79 7 |
 
-## Para decisão do responsável: 4 parênteses sem par em 1883
+## Parênteses sem par em 1883 (decisão do responsável, opção b)
 
-Nestes quatro pontos, a edição de 1883 imprime só um dos dois sinais. Nada foi aplicado; o texto de trabalho continua sem parênteses ali.
+Em quatro pontos, a edição de 1883 imprime só um dos dois sinais. Foram apresentadas três opções: (a) deixar o texto sem o sinal; (b) reproduzir o sinal como está impresso, com uma nota do projeto; (c) completar o par num ponto escolhido pelo projeto. Em 11/12/2026 o responsável decidiu pela **(b)** nos quatro pontos.
 
-| item | página (PDF) | o que 1883 imprime |
-|---|---:|---|
-| v23-p012 | 12 | abre «(et de suivre, le chemin qui conduit au ciel…» e não fecha nas linhas seguintes |
-| v26-p009 | 73 | abre «(de ce que, quoique bien misérables…» e não fecha |
-| v45-p022 | 25 | «laisser passer plus d’) un an»: fecha sem ter aberto |
-| v48-p025 | 94 | abre «(ceux qui sont scandaleux;» e não fecha; o item anterior do mesmo sermão (2°) tem «l’absolution (à ceux)», fechado |
+O sinal foi reproduzido exatamente onde 1883 o imprime, e nada mais mudou no trecho. A chamada da nota do projeto fica logo depois do sinal. Não se indica onde o parêntese se fecharia ou se abriria.
 
-Opções:
+| item | página (PDF) | 1883 | como ficou | nota |
+|---|---:|---|---|---:|
+| v23-p012 | 12 | abre «(et de suivre, le chemin qui conduit au ciel…» e não fecha | «de Dieu, ([^1]et de suivre» | 1 |
+| v26-p009 | 73 | abre «(de ce que, quoique bien misérables…» e não fecha | «de confiance, ([^1]de ce que,» | 1 |
+| v45-p022 | 25 | «laisser passer plus d’) un an»: fecha sem ter aberto | «plus d’)[^24] un an,» | 24 |
+| v48-p025 | 94 | abre «(ceux qui sont scandaleux;» e não fecha | «à ([^15]ceux qui sont» | 15 |
 
-- **(a)** Deixar como está (sem o sinal), registrando que 1883 tem um parêntese sem par.
-- **(b)** Reproduzir o sinal único exatamente onde 1883 o imprime, com uma nota do projeto: «o parêntese não se fecha (ou não se abre) na edição de 1883».
-- **(c)** Fechar ou abrir o parêntese num ponto escolhido pelo projeto. Isso seria uma conjectura, e **não é recomendado**.
-
-**Recomendação: (b).** É a opção que segue literalmente a decisão V11 («exatamente como aparecem em 1883») sem inventar o ponto que falta, e a nota explica ao leitor o sinal sem par.
+- **Texto das notas.**
+  - Para «(»: «Nota do projeto: assim na edição de 1883, que abre aqui um parêntese e não o fecha. O sinal é reproduzido como está impresso; não se indica onde se fecharia.»
+  - Para «)»: «Nota do projeto: assim na edição de 1883, que fecha aqui um parêntese sem o ter aberto. O sinal é reproduzido como está impresso; não se indica onde se abriria.»
+  - As quatro notas estão em `notas-tomo2.json` e `notas-tomo3.json` («notas_projeto», decisão V11) e no texto com a origem «projeto».
+- **v26.** Só o parêntese de «(de ce que» não tem par. O parêntese seguinte da mesma página, «(nous le verrons)», fecha-se na linha de baixo, e foi reposto como par (item v26-p010). A imagem foi conferida de novo em 11/12/2026.
+- **v48.** O item anterior do mesmo sermão (2°) tem «l’absolution (à ceux)», fechado, e foi reposto como par.
+- **v45.** O espaço depois do sinal é o da impressão («d’) un an»).
 
 ## Diferenças vistas durante a passada (não aplicadas)
 

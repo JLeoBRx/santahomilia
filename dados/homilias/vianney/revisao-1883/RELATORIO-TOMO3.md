@@ -90,7 +90,7 @@ O texto de trabalho é uma transcrição da edição de 1893 e não tem a maior 
 
 - O registro só afirma o que a edição de 1883 imprime. Não afirma que cada palavra entre parênteses foi acrescentada pelos editores.
 - Nenhum parêntese foi deixado de fora por parecer um aparte do autor, como «(ou du moins ils doivent savoir)», em v50.
-- No tomo 3: 374 itens conferidos; 346 parênteses repostos, 21 já estavam no texto, 5 leituras do OCR que não eram parênteses e 2 em dúvida para decisão (v45, p. 25, e v48, p. 94, onde 1883 imprime um parêntese sem par).
+- No tomo 3: 374 itens conferidos; 346 parênteses repostos, 21 já estavam no texto, 5 leituras do OCR que não eram parênteses e 2 parênteses sem par em 1883 (v45, p. 25, e v48, p. 94). Os dois foram reproduzidos como impressos, cada um com nota do projeto (opção b, decidida pelo responsável em 11/12/2026).
 - Relatório da passada nos quatro tomos: `RELATORIO-PARENTESES.md`; registro: `parenteses-tomo3.json`.
 
 ## Aprovação
@@ -107,4 +107,3 @@ Aprovada pelo responsável em 11/12/2026, com base neste relatório e nos dados 
 
 - 1C2 (tomo 4): epígrafes de v68 («!6») e v76 («!2»); estrutura de v64 §16 e v74 §9/§10; os 6 inéditos do tomo 4 (v80–v85) só têm as notas marcadas como de 1893 (ressalva V1).
 - 1C3 (fechamento): notas sem chamada que restam (v19, v36, v52 e as do tomo 4); paragrafação; diferenças vistas na passada V11 e não aplicadas (lista em `RELATORIO-PARENTESES.md`); relatório final da Etapa 1.
-- Decisão do responsável: os 4 parênteses sem par de 1883 (v23, v26, v45, v48; `RELATORIO-PARENTESES.md`).

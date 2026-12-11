@@ -3,8 +3,8 @@
   "Decisão V11 (11/12/2026): parênteses da edição de 1883 no texto francês do tomo 2, repostos tal como a edição de 1883 os imprime. Passada própria, separada da revisão das palavras.",
   "Segundo o prefácio de 1883, os editores indicaram entre parênteses a palavra que faltava nas frases incompletas dos manuscritos. Este registro só afirma o que a edição de 1883 imprime (afirmação documental); não afirma que cada palavra entre parênteses foi acrescentada pelos editores, nem retira parênteses que possam ser apartes do autor.",
   "Itens: os parênteses do corpo de 1883 (epígrafe e parágrafos; sem rodapés nem chamadas de nota) achados pelo OCR da digitalização e por um segundo OCR, cada um conferido na imagem da página. A contagem depende do que os dois OCR leram: um parêntese que nenhum dos dois leu pode ter escapado.",
-  "acao: A = parênteses repostos como em 1883; T = idem, com o trecho tirado da imagem; P = já estavam no texto de trabalho; N = não há parêntese de 1883 no ponto (leitura do OCR); F = fora desta passada (motivo); X = resolvido junto com outro item; D = em dúvida, não aplicado (segue para decisão do responsável).",
-  "«antes» é o trecho do texto de trabalho (transcrição da edição de 1893) antes da passada; «depois», o trecho como ficou. A camada de 1893 (notas e variantes) não foi alterada."
+  "acao: A = parênteses repostos como em 1883; T = idem, com o trecho tirado da imagem; P = já estavam no texto de trabalho; N = não há parêntese de 1883 no ponto (leitura do OCR); F = fora desta passada (motivo); X = resolvido junto com outro item; U = sinal sem par em 1883 (parêntese que abre e não fecha, ou fecha sem ter aberto), reproduzido como está impresso, com nota do projeto logo depois do sinal (decisão do responsável, 11/12/2026); D = em dúvida, não aplicado (segue para decisão do responsável).",
+  "«antes» é o trecho do texto de trabalho (transcrição da edição de 1893) antes da passada; «depois», o trecho como ficou. As chamadas de nota dos trechos seguem a numeração atual do sermão. A camada de 1893 (notas e variantes) não foi alterada."
  ],
  "resumo": {
   "itens": 729,
@@ -13,7 +13,8 @@
   "nao_sao_parenteses_de_1883": 14,
   "fora_desta_passada": 0,
   "agrupados": 2,
-  "em_duvida": 2
+  "sinais_sem_par": 2,
+  "em_duvida": 0
  },
  "itens": [
   {
@@ -167,10 +168,10 @@
     12
    ],
    "ocr_1883": "(et",
-   "acao": "D",
+   "acao": "U",
    "antes": "de Dieu, et de suivre",
-   "depois": "de Dieu, et de suivre",
-   "motivo": "em dúvida: não aplicado; segue para decisão do responsável: 1883 abre um parêntese antes de «et de suivre, le chemin qui conduit au ciel…» (p. 12) e não o fecha nas linhas seguintes; não se sabe onde fecharia"
+   "depois": "de Dieu, ([^1]et de suivre",
+   "motivo": "sinal sem par na edição de 1883, reproduzido como está impresso, com nota do projeto (decisão do responsável, 11/12/2026): 1883 abre um parêntese antes de «et de suivre, le chemin qui conduit au ciel…» (p. 12) e não o fecha"
   },
   {
    "id": "v23-p013",
@@ -1493,10 +1494,10 @@
     73
    ],
    "ocr_1883": "(de",
-   "acao": "D",
+   "acao": "U",
    "antes": "de confiance, de ce que,",
-   "depois": "de confiance, de ce que,",
-   "motivo": "em dúvida: não aplicado; segue para decisão do responsável: 1883 abre um parêntese antes de «de ce que, quoique bien misérables…» (p. 73) e não o fecha nas linhas seguintes; não se sabe onde fecharia"
+   "depois": "de confiance, ([^1]de ce que,",
+   "motivo": "sinal sem par na edição de 1883, reproduzido como está impresso, com nota do projeto (decisão do responsável, 11/12/2026): 1883 abre um parêntese antes de «de ce que, quoique bien misérables…» (p. 73) e não o fecha; o parêntese seguinte, «(nous le verrons)», fecha-se (item v26-p010)"
   },
   {
    "id": "v26-p010",

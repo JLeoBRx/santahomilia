@@ -151,9 +151,10 @@ describe('Vianney, Etapa 1: catálogo e texto francês', () => {
 
   test('decisão V11: parênteses de 1883 nos quatro tomos, cada item conferido, com decisão, registro e catálogo', () => {
     const RD = path.join(V, 'revisao-1883');
-    const acoes = new Set(['A', 'T', 'P', 'N', 'F', 'X', 'D']);
+    const acoes = new Set(['A', 'T', 'P', 'N', 'F', 'X', 'U', 'D']);
     let repostos = 0;
     const duvida = [];
+    const semPar = [];
     for (const tomo of [1, 2, 3, 4]) {
       const dec = new Map();
       for (const l of fs.readFileSync(path.join(RD, `parenteses-tomo${tomo}.tsv`), 'utf8').split('\n')) {
@@ -173,20 +174,39 @@ describe('Vianney, Etapa 1: catálogo e texto francês', () => {
         const s = CAT.find((x) => x.codigo === it.sermao);
         assert.ok(s && s.tomo === tomo && !s.inedito, `${it.id}: sermão fora do tomo`);
         assert.ok(it.pagina_1883_pdf.length > 0 && 'antes' in it && 'depois' in it && it.motivo, `${it.id}: registro incompleto`);
-        if (it.acao === 'A' || it.acao === 'T') assert.ok(texto(it.sermao).includes(it.depois), `${it.id}: trecho não aplicado`);
+        if (it.acao === 'A' || it.acao === 'T' || it.acao === 'U') assert.ok(texto(it.sermao).includes(it.depois), `${it.id}: trecho não aplicado`);
         if (it.acao === 'A') assert.equal(it.depois.replace(/[()]/g, ''), it.antes.replace(/[()]/g, ''), `${it.id}: muda mais que parênteses`);
         if (it.acao === 'D') duvida.push(it.id);
+        if (it.acao === 'U') {
+          // sinal sem par em 1883: só o sinal (e o espaço impresso) e a chamada da nota do projeto, logo depois dele
+          semPar.push(it.id);
+          const m = it.depois.match(/^(.*[()])\[\^(\d+)\](.*)$/);
+          assert.ok(m, `${it.id}: chamada logo depois do sinal`);
+          assert.equal((m[1] + m[3]).replace(/[()]/, '').replace(/\s/g, ''), it.antes.replace(/\s/g, ''), `${it.id}: muda mais que o sinal`);
+          assert.equal((it.depois.match(/[()]/g) || []).length, (it.antes.match(/[()]/g) || []).length + 1, `${it.id}: um sinal só`);
+          const nota = texto(it.sermao).match(new RegExp(`^@nota ${m[2]} projeto\\n(.*)$`, 'm'));
+          assert.ok(nota && /^Nota do projeto: assim na edição de 1883, que (abre aqui um parêntese e não o fecha|fecha aqui um parêntese sem o ter aberto)\./.test(nota[1]), `${it.id}: nota do projeto`);
+          const N = ler(`revisao-1883/notas-tomo${tomo}.json`).notas_projeto.filter((x) => x.item === it.id);
+          assert.ok(N.length === 1 && N[0].decisao === 'V11' && N[0].nota_no_texto === m[2], `${it.id}: nota em notas_projeto`);
+        }
       }
       assert.equal(R.resumo.repostos, (cont.A || 0) + (cont.T || 0), `tomo ${tomo}: resumo`);
       repostos += R.resumo.repostos;
       for (const s of CAT.filter((x) => x.tomo === tomo && !x.inedito)) {
         const n = R.itens.filter((it) => it.sermao === s.codigo && (it.acao === 'A' || it.acao === 'T')).length;
         assert.equal(s.parenteses_1883?.repostos, n, `${s.codigo}: parênteses no catálogo`);
+        const u = R.itens.filter((it) => it.sermao === s.codigo && it.acao === 'U').length;
+        assert.equal(s.parenteses_1883.sinais_sem_par || 0, u, `${s.codigo}: sinais sem par no catálogo`);
       }
     }
     for (const s of CAT.filter((x) => x.inedito)) assert.ok(!s.parenteses_1883, `${s.codigo}: inédito não tem 1883`);
     assert.equal(repostos, 1287);
-    assert.deepEqual(duvida.sort(), ['v23-p012', 'v26-p009', 'v45-p022', 'v48-p025']);
+    assert.deepEqual(duvida, []);
+    // decisão do responsável (11/12/2026, opção b): o sinal sem par como 1883 o imprime, com nota do projeto
+    assert.deepEqual(semPar.sort(), ['v23-p012', 'v26-p009', 'v45-p022', 'v48-p025']);
+    assert.match(texto('v23'), /de Dieu, \(\[\^\d+\]et de suivre le chemin/);
+    assert.match(texto('v45'), /plus d’\)\[\^\d+\] un an, sans vous confesser/);
+    assert.match(texto('v26'), /\(nous le verrons\) au jardin/);
     // exemplos conferidos na imagem; o aparte de v50 também fica (não se retiram parênteses por parecerem do autor)
     assert.match(texto('v51'), /Charles-Quint, \(mourut\)\. Comme on/);
     assert.match(texto('v51'), /Ils \(lui\) dirent/);

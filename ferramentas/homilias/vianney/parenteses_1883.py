@@ -27,9 +27,13 @@ palavra entre parênteses foi acrescentada pelos editores.
       Ações: A = parênteses como propostos; T = texto conferido na imagem (arg 1: o trecho
       «antes» inteiro como fica; arg 2: motivo); P = já presentes no texto de trabalho; N = não
       há parêntese de 1883 neste ponto (leitura do OCR); F = fora desta passada (arg: motivo);
-      X = resolvido junto com outro item (arg: id); D = em dúvida (não aplicado; arg: motivo).
-      Nas ações P, N, F, X e D, um 2º argumento opcional dá o trecho do texto de trabalho,
-      quando o trecho do item não é o ponto certo.
+      X = resolvido junto com outro item (arg: id); D = em dúvida (não aplicado; arg: motivo);
+      U = sinal sem par em 1883, um parêntese que abre e não fecha ou fecha sem ter aberto (arg 1:
+      o trecho «antes» com o sinal como está impresso; arg 2: motivo). O sinal é reproduzido como
+      está impresso, com uma nota do projeto cuja chamada fica logo depois dele; a nota entra em
+      notas_projeto de notas-tomoN.json (decisão V11) e as notas do sermão são renumeradas por
+      notas_origem.py. Nas ações P, N, F, X e D, um 2º argumento opcional dá o trecho do texto de
+      trabalho, quando o trecho do item não é o ponto certo.
 """
 import hashlib
 import json
@@ -45,6 +49,7 @@ import pymupdf
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
 import colacionar_1883 as C  # noqa: E402
+import notas_origem as NO  # noqa: E402
 import revisao_1883 as R  # noqa: E402
 
 V = R.V
@@ -397,8 +402,28 @@ MOTIVOS = OrderedDict([
     ('N', 'não há parêntese de 1883 neste ponto (leitura do OCR), conferido na imagem'),
     ('F', 'fora desta passada'),
     ('X', 'resolvido junto com outro item'),
+    ('U', 'sinal sem par na edição de 1883, reproduzido como está impresso, com nota do projeto (decisão do responsável, 11/12/2026)'),
     ('D', 'em dúvida: não aplicado; segue para decisão do responsável'),
 ])
+# U: nota do projeto, conforme o sinal sem par
+NOTA_SEM_PAR = {
+    '(': 'Nota do projeto: assim na edição de 1883, que abre aqui um parêntese e não o fecha. O sinal é reproduzido como está impresso; não se indica onde se fecharia.',
+    ')': 'Nota do projeto: assim na edição de 1883, que fecha aqui um parêntese sem o ter aberto. O sinal é reproduzido como está impresso; não se indica onde se abriria.',
+}
+
+
+def sem_par(antigo, novo, chave):
+    """U: o trecho só ganha um parêntese (e, se for o caso, espaço); devolve (novo com a chamada logo
+    depois do sinal, sinal), ou None se a troca não for só essa"""
+    difs = [op for op in C.difflib.SequenceMatcher(None, antigo, novo, autojunk=False).get_opcodes() if op[0] != 'equal']
+    if not difs or any(tag != 'insert' for tag, *_ in difs):
+        return None
+    ins = [(j1, j2) for tag, i1, i2, j1, j2 in difs]
+    sinais = [(j1 + k, c) for j1, j2 in ins for k, c in enumerate(novo[j1:j2]) if c in '()']
+    if len(sinais) != 1 or ''.join(novo[j1:j2] for j1, j2 in ins).strip() not in '()':
+        return None
+    pos, sinal = sinais[0]
+    return novo[:pos + 1] + '[^%s]' % chave + novo[pos + 1:], sinal
 
 
 def aplicar(tomo, pasta, arq_dec):
@@ -415,7 +440,7 @@ def aplicar(tomo, pasta, arq_dec):
     por_sermao = OrderedDict()
     for k, it in itens.items():
         por_sermao.setdefault(it['codigo'], []).append(it)
-    registro, erros, prontos = [], [], {}
+    registro, erros, prontos, com_notas = [], [], {}, OrderedDict()
     for cod, lista in por_sermao.items():
         arq = os.path.join(V, 'frances', cod + '.txt')
         texto = open(arq, encoding='utf-8').read()
@@ -424,16 +449,26 @@ def aplicar(tomo, pasta, arq_dec):
             erros.append('%s: o texto mudou depois do levantamento' % cod)
             continue
         ops, janelas = [], []
+        notas_u = []
         for it in lista:
             d = dec[it['id']]
             a, args = d['acao'], d['args']
             reg = OrderedDict([('id', it['id']), ('sermao', cod), ('bloco', it.get('bloco')), ('pagina_1883_pdf', it['paginas']),
                                ('ocr_1883', it['ocr']), ('acao', a)])
-            if a in ('A', 'T'):
+            if a in ('A', 'T', 'U'):
                 if 'c0' not in it:
                     erros.append('%s: item sem trecho no texto de trabalho' % it['id'])
                     continue
                 novo = it['proposta'] if a == 'A' else args[0]
+                chave = None
+                if a == 'U':
+                    r = sem_par(texto_j[it['c0']:it['c1']], novo, 'U-' + it['id'])
+                    if not r:
+                        erros.append('%s: U deve só acrescentar um parêntese' % it['id'])
+                        continue
+                    novo, sinal = r
+                    chave = '[^U-%s]' % it['id']
+                    notas_u.append(('U-' + it['id'], NOTA_SEM_PAR[sinal], it['id']))
                 if a == 'A' and it.get('estado') != 'falta':
                     erros.append('%s: A num item que não falta' % it['id'])
                     continue
@@ -441,7 +476,7 @@ def aplicar(tomo, pasta, arq_dec):
                 if re.sub(r'[()]', '', novo) != re.sub(r'[()]', '', antigo) and a == 'A':
                     erros.append('%s: a proposta muda mais que parênteses' % it['id'])
                     continue
-                if CHAMADA.findall(antigo) != CHAMADA.findall(novo):
+                if CHAMADA.findall(antigo) != CHAMADA.findall(novo.replace(chave, '') if chave else novo):
                     erros.append('%s: a troca mexe numa chamada de nota' % it['id'])
                     continue
                 # só as mudanças mínimas (cada parêntese inserido é uma), para itens vizinhos não se sobreporem
@@ -450,7 +485,7 @@ def aplicar(tomo, pasta, arq_dec):
                         ops.append((it['c0'] + i1, it['c0'] + i2, novo[j1:j2], it['id']))
                 reg['antes'], reg['depois'] = antigo, novo
                 janelas.append((reg, it['c0'], it['c1']))
-                reg['motivo'] = MOTIVOS[a] + ((': ' + args[1]) if a == 'T' and len(args) > 1 and args[1] else '')
+                reg['motivo'] = MOTIVOS[a] + ((': ' + args[1]) if a in ('T', 'U') and len(args) > 1 and args[1] else '')
             else:
                 # 2º argumento opcional: o trecho do texto de trabalho, quando o do item não é o ponto certo
                 reg['antes'] = reg['depois'] = args[1] if len(args) > 1 and args[1] else it.get('antes', '')
@@ -474,22 +509,28 @@ def aplicar(tomo, pasta, arq_dec):
             anterior = (c0, c1, novo, iid)
             texto_j = texto_j[:c0] + novo + texto_j[c1:]
             limite = c0
+        # U: a nota do projeto entra no fim; notas_origem.py a põe na ordem das chamadas
+        if notas_u:
+            texto_j = texto_j.rstrip('\n') + ''.join('\n\n@nota %s projeto\n%s' % (k, t) for k, t, _ in notas_u)
+            com_notas[cod] = notas_u
         prontos[cod] = texto_j if texto_j.endswith('\n') else texto_j + '\n'
     if erros:
         print('\n'.join(erros))
         return
     for cod, t in prontos.items():
         open(os.path.join(V, 'frances', cod + '.txt'), 'w', encoding='utf-8').write(t)
+    if com_notas:
+        notas_do_projeto(tomo, com_notas, registro)
     cont = Counter(r['acao'] for r in registro)
     saida = OrderedDict([
         ('_leia', [
             'Decisão V11 (11/12/2026): parênteses da edição de 1883 no texto francês do tomo %d, repostos tal como a edição de 1883 os imprime. Passada própria, separada da revisão das palavras.' % tomo,
             'Segundo o prefácio de 1883, os editores indicaram entre parênteses a palavra que faltava nas frases incompletas dos manuscritos. Este registro só afirma o que a edição de 1883 imprime (afirmação documental); não afirma que cada palavra entre parênteses foi acrescentada pelos editores, nem retira parênteses que possam ser apartes do autor.',
             'Itens: os parênteses do corpo de 1883 (epígrafe e parágrafos; sem rodapés nem chamadas de nota) achados pelo OCR da digitalização e por um segundo OCR, cada um conferido na imagem da página. A contagem depende do que os dois OCR leram: um parêntese que nenhum dos dois leu pode ter escapado.',
-            'acao: A = parênteses repostos como em 1883; T = idem, com o trecho tirado da imagem; P = já estavam no texto de trabalho; N = não há parêntese de 1883 no ponto (leitura do OCR); F = fora desta passada (motivo); X = resolvido junto com outro item; D = em dúvida, não aplicado (segue para decisão do responsável).',
-            '«antes» é o trecho do texto de trabalho (transcrição da edição de 1893) antes da passada; «depois», o trecho como ficou. A camada de 1893 (notas e variantes) não foi alterada.']),
+            'acao: A = parênteses repostos como em 1883; T = idem, com o trecho tirado da imagem; P = já estavam no texto de trabalho; N = não há parêntese de 1883 no ponto (leitura do OCR); F = fora desta passada (motivo); X = resolvido junto com outro item; U = sinal sem par em 1883 (parêntese que abre e não fecha, ou fecha sem ter aberto), reproduzido como está impresso, com nota do projeto logo depois do sinal (decisão do responsável, 11/12/2026); D = em dúvida, não aplicado (segue para decisão do responsável).',
+            '«antes» é o trecho do texto de trabalho (transcrição da edição de 1893) antes da passada; «depois», o trecho como ficou. As chamadas de nota dos trechos seguem a numeração atual do sermão. A camada de 1893 (notas e variantes) não foi alterada.']),
         ('resumo', OrderedDict([('itens', len(registro)), ('repostos', cont['A'] + cont['T']), ('ja_presentes', cont['P']),
-                                ('nao_sao_parenteses_de_1883', cont['N']), ('fora_desta_passada', cont['F']), ('agrupados', cont['X']), ('em_duvida', cont['D'])])),
+                                ('nao_sao_parenteses_de_1883', cont['N']), ('fora_desta_passada', cont['F']), ('agrupados', cont['X']), ('sinais_sem_par', cont['U']), ('em_duvida', cont['D'])])),
         ('itens', registro)])
     json.dump(saida, open(os.path.join(V, 'revisao-1883', 'parenteses-tomo%d.json' % tomo), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     # catálogo: contagem por sermão
@@ -501,9 +542,45 @@ def aplicar(tomo, pasta, arq_dec):
         c = Counter(r['acao'] for r in registro if r['sermao'] == s['codigo'])
         s['parenteses_1883'] = OrderedDict([('registro', 'revisao-1883/parenteses-tomo%d.json' % tomo),
                                             ('repostos', c['A'] + c['T']), ('ja_presentes', c['P'])])
+        if c['U']:
+            s['parenteses_1883']['sinais_sem_par'] = c['U']
+        if s['codigo'] in com_notas:  # notas do projeto acrescentadas (U): contagem como em revisao_1883.py
+            t = open(os.path.join(V, 'frances', s['codigo'] + '.txt'), encoding='utf-8').read()
+            s['notas'] = len(re.findall(r'(?m)^@nota \d+(?: (?:1883|1893|projeto))?$', t))
+            origens = Counter(re.findall(r'(?m)^@nota(?: \d+|-sem-chamada) (1883|1893|projeto)$', t))
+            s['notas_por_origem'] = OrderedDict((o, origens[o]) for o in ('1883', '1893', 'projeto') if origens[o])
     json.dump(cat, open(arq_cat, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     open(arq_cat, 'a', encoding='utf-8').write('\n')
     print('aplicado:', dict(cont))
+
+
+def notas_do_projeto(tomo, com_notas, registro):
+    """U: põe as notas do projeto em notas_projeto (decisão V11), renumera as notas dos sermões
+    (notas_origem.py) e passa a numeração nova para os trechos do registro"""
+    arq = os.path.join(V, 'revisao-1883', 'notas-tomo%d.json' % tomo)
+    reg = json.load(open(arq, encoding='utf-8'), object_pairs_hook=OrderedDict)
+    proj = [n for n in reg.get('notas_projeto', []) if n.get('decisao') != 'V11']
+    for cod, lst in com_notas.items():
+        for k, t, iid in lst:
+            proj.append(OrderedDict([('sermao', cod), ('nota_no_texto', None), ('decisao', 'V11'), ('item', iid), ('texto', t)]))
+    reg['notas_projeto'] = sorted(proj, key=lambda n: n['sermao'])
+    with open(arq, 'w', encoding='utf-8') as f:
+        json.dump(reg, f, ensure_ascii=False, indent=1)
+        f.write('\n')
+    mapas = {}
+    for cod in com_notas:
+        corpo = NO.separar(open(NO.arquivo(cod), encoding='utf-8').read())[0]
+        ordem = []
+        for m in CHAMADA.finditer(corpo):
+            k = m.group(0)[2:-1]
+            if k not in ordem:
+                ordem.append(k)
+        mapas[cod] = {k: str(i) for i, k in enumerate(ordem, 1)}
+    NO.marcar(tomo)
+    for r in registro:
+        if r['sermao'] in mapas:
+            for campo in ('antes', 'depois'):
+                r[campo] = CHAMADA.sub(lambda m: '[^%s]' % mapas[r['sermao']].get(m.group(0)[2:-1], m.group(0)[2:-1]), r[campo])
 
 
 if __name__ == '__main__':

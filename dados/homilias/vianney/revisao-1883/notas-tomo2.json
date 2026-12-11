@@ -11,7 +11,7 @@
  "notas_1883": [
   {
    "sermao": "v23",
-   "nota_no_texto": "2",
+   "nota_no_texto": "3",
    "origem_1883": "Notes, note A",
    "pagina_1883_pdf": 475,
    "texto": "“ Avez-vous commis de ces péchés dans l’Église ? Est-ce un saint jour de dimanche. ” Le Vénérable semble insinuer que la circonstance du dimanche aggrave le péché. Bien que plusieurs théologiens soient de cet avis, le plus grand nombre admettent le contraire. La circonstance du dimanche, à moins qu’elle ne soit entendue et voulue positivement par le pécheur dans son péché, n’augmente pas la malice de la faute."
@@ -39,14 +39,14 @@
   },
   {
    "sermao": "v26",
-   "nota_no_texto": "3",
+   "nota_no_texto": "4",
    "origem_1883": "rodapé",
    "pagina_1883_pdf": 82,
    "texto": "Citer le reste du Pater... Exemple du Berger. (Note du Vén.)"
   },
   {
    "sermao": "v26",
-   "nota_no_texto": "4",
+   "nota_no_texto": "5",
    "origem_1883": "rodapé",
    "pagina_1883_pdf": 84,
    "texto": "Se lasser."
@@ -285,6 +285,20 @@
  ],
  "notas_projeto": [
   {
+   "sermao": "v23",
+   "nota_no_texto": "1",
+   "decisao": "V11",
+   "item": "v23-p012",
+   "texto": "Nota do projeto: assim na edição de 1883, que abre aqui um parêntese e não o fecha. O sinal é reproduzido como está impresso; não se indica onde se fecharia."
+  },
+  {
+   "sermao": "v26",
+   "nota_no_texto": "1",
+   "decisao": "V11",
+   "item": "v26-p009",
+   "texto": "Nota do projeto: assim na edição de 1883, que abre aqui um parêntese e não o fecha. O sinal é reproduzido como está impresso; não se indica onde se fecharia."
+  },
+  {
    "sermao": "v35",
    "nota_no_texto": "11",
    "decisao": "V8",
@@ -326,12 +340,12 @@
  "notas_1893": [
   {
    "sermao": "v23",
-   "nota_no_texto": "1",
+   "nota_no_texto": "2",
    "texto": "Matth. VII, 14."
   },
   {
    "sermao": "v23",
-   "nota_no_texto": "3",
+   "nota_no_texto": "4",
    "texto": "Rom. VI, 9."
   },
   {
@@ -381,17 +395,17 @@
   },
   {
    "sermao": "v26",
-   "nota_no_texto": "1",
+   "nota_no_texto": "2",
    "texto": "Ce texte n’est pas tiré des Psaumes, mais de l’Ecclésiastique : “ Quis invocavit eum, et despexit illum ? ” Eccli. II, 12."
   },
   {
    "sermao": "v26",
-   "nota_no_texto": "2",
+   "nota_no_texto": "3",
    "texto": "Jonas, prêchant dans Ninive, disait : “ Encore quarante jours, et Ninive sera détruite, ” sans indiquer par quel châtiment. (JON. III, 6.) Peut-être le Saint confond-il la destruction de Ninive avec la ruine de Sodome annoncée à Loth par un ange, et que décrit ainsi la Genèse : “ Le Seigneur fit tomber du ciel une pluie de soufre et de feu sur Sodome et Gomorrhe. ” (GEN. XIX, 24.)"
   },
   {
    "sermao": "v26",
-   "nota_no_texto": "5",
+   "nota_no_texto": "6",
    "texto": "Vie des Pères du désert, t. II. – Saint Macaire d’Egypte."
   },
   {
