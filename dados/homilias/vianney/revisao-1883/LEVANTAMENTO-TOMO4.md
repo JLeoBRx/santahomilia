@@ -108,3 +108,9 @@ O texto acima descreve o levantamento como foi apresentado. As duas decisões pe
 A aplicação é a 1C2-04; até lá o texto de trabalho não muda. Detalhes em `registro-editorial.json` (1C2.tarefas.andamento).
 
 **Fechamento da 1C2-03 (12/12/2026)**: um limite do levantamento apareceu na auditoria. As epígrafes do tomo 4 estão dentro do `@cabecalho`, em maiúsculas (forma da transcrição de 1893), e não num bloco `@epigrafe` como nos tomos 1 a 3. Como o levantamento só compara epígrafe e parágrafos, as 16 epígrafes do tomo 4 não foram comparadas com 1883 (há referências estragadas, como «(JOB., IX, 2L.)» em v74). A forma delas e a tarefa que as confere ainda dependem de decisão do responsável (`registro-editorial.json`, 1C2.revisao_do_plano).
+
+**Fechamento editorial (12/12/2026)**: decisões do responsável sobre o que o levantamento deixou em aberto, sem aplicação ainda.
+
+- **Epígrafes (V15)**: as 16 epígrafes de 1883 passam a bloco próprio na 1C2-06, com palavras e pontuação de 1883 e as maiúsculas do padrão dos tomos 1 a 3; v71 com a V12. A forma original e a transformação ficam registradas. As epígrafes dos 6 inéditos (v80–v85) têm a mesma forma e não estão na decisão: pendência aberta.
+- **Ruído (V18)**: os 221 itens que a triagem classificou como ruído (palavras 48, estrutura 2, pontuação 56, hífens 47, ortografia 68) não foram vistos na imagem. A medida final da 1C2-13 separa os itens conferidos na imagem dos descartados só pela comparação dos OCR; concordância entre OCR não é confirmação documental.
+- **Hífen no meio da palavra nos outros tomos (V16)**: os números da observação acima são estimativa, não contagem definitiva; o tratamento é da 1C3, com conferência na imagem de 1883 (nos inéditos não há 1883).
