@@ -350,6 +350,14 @@
        "Antes da 1C2-07, se a regra de v71 (referências das epígrafes) ainda não estiver decidida.",
        "Se algum item ficar em dúvida, para decisão do responsável.",
        "Na 1C2-16."
+      ],
+      "decisoes_registradas": [
+       {
+        "tarefa": "1C2-07",
+        "decisao": "V12",
+        "data": "2026-12-12",
+        "resumo": "v71: restaurar integralmente a referência de 1883, «(Lévit., xix, 2.)», depois de conferida a imagem. Com isso, a parada prevista antes da 1C2-07 por falta da regra de v71 deixa de ser necessária; a conferência na imagem continua obrigatória."
+       }
       ]
      }
     },
@@ -450,6 +458,12 @@
    "origem": "Plano da Etapa 1C2",
    "decisao": "A pedido do responsável, registrada a sequência numerada da 1C2 (16 tarefas em quatro blocos: abertura, conferência do texto, notas e cabeçalhos, fechamento), para acionamento por intervalo. A 1C2 não foi iniciada; a 1C2-01 aguarda ser acionada.",
    "alteracoes": "registro-editorial.json (etapa_1.subetapas.1C2.tarefas). Texto não alterado. Nada publicado."
+  },
+  {
+   "data": "2026-12-12",
+   "origem": "Decisão V12 (v71, referência da epígrafe)",
+   "decisao": "O responsável decidiu restaurar integralmente a referência de 1883 de v71, «(Lévit., xix, 2.)» (abreviatura, numeração romana, pontuação e parênteses), desde que a imagem confirme a leitura; registrada para a tarefa 1C2-07. Não é autorização para iniciar a revisão do tomo 4.",
+   "alteracoes": "registro-editorial.json (decisão V12; 1C2.tarefas.decisoes_registradas; V11.politica_de_pontuacao.adiadas, v71); RELATORIO-PARENTESES.md (linha de v71). Texto não alterado. Nada publicado."
   }
  ],
  "decisoes": [
@@ -586,7 +600,8 @@
       "sermao": "v71",
       "tomo": 4,
       "o_que": "epígrafe e ortografia: 1883 «(Lévit., xix, 2.)»; texto «(LÉVIT., XIXX, 2.)»",
-      "para": "1C2 (tomo 4)"
+      "para": "1C2 (tomo 4)",
+      "decisao": "V12 (12/12/2026): na tarefa 1C2-07, restaurar integralmente «(Lévit., xix, 2.)», conferida a imagem."
      },
      {
       "sermao": "v76",
@@ -609,6 +624,21 @@
      "ressalva": "Em v43-pt1, 1883 imprime «enfant; mais» e o texto final tem «enfant ; mais»: o espaçamento tipográfico do texto de trabalho foi preservado. Isso não altera o sinal de pontuação, mas impede uma reprodução tipográfica absolutamente literal. Não reabre a execução, desde que o registro deixe claro que a política preserva o espaçamento tipográfico geral do projeto (ver «espacamento»)."
     }
    }
+  },
+  {
+   "id": "V12",
+   "data": "2026-12-12",
+   "questao": "v71 (tomo 4), referência da epígrafe: a edição de 1883 imprime «(Lévit., xix, 2.)»; o texto de trabalho tem «(LÉVIT., XIXX, 2.)» (divergência vista na passada dos parênteses, V11, e adiada para a 1C2).",
+   "decisao": "Restaurar integralmente a referência de 1883, incluindo a abreviatura, a numeração romana, a pontuação e os parênteses, sem modernizá-la nem reinterpretá-la. Resultado: «(Lévit., xix, 2.)».",
+   "justificativa": [
+    "«XIXX» não preserva adequadamente a referência bíblica impressa em 1883.",
+    "Não se trata de uma simples diferença de capitalização, mas de uma referência documentalmente divergente.",
+    "A política aprovada determina que palavras e pontuação sigam 1883, reservando a revisão ortográfica para outra etapa."
+   ],
+   "condicao": "Que a imagem original de 1883 confirme a leitura indicada no relatório. A conferência é feita na tarefa 1C2-07, antes de aplicar; se a imagem não confirmar, nada é alterado e o caso volta ao responsável.",
+   "alcance": "Esta referência, por ser documentalmente divergente, é restaurada por inteiro, também nas maiúsculas. Onde a diferença for só de maiúsculas, continua valendo a regra geral da política de pontuação (não restaurar automaticamente), como em v55 «(S. Matth., V, 8.)».",
+   "aplicacao": "Tarefa 1C2-07 da sequência da 1C2. Não aplicada: a 1C2 não foi iniciada, e esta decisão não autoriza o início da revisão do tomo 4.",
+   "estado": "decidida, não aplicada"
   }
  ]
 }

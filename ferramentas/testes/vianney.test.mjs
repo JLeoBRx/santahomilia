@@ -333,7 +333,12 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.deepEqual(T2.blocos.map((b) => b.bloco), ['Abertura', 'Conferência do texto (cada diferença vista na imagem)', 'Notas e cabeçalhos', 'Fechamento']);
     assert.deepEqual(T2.blocos.flatMap((b) => b.tarefas.map((t) => t.id)), Array.from({ length: 16 }, (_, i) => `1C2-${String(i + 1).padStart(2, '0')}`));
     assert.match(T2.situacao, /a 1C2 não foi iniciada/);
-    for (const id of ['V2', 'V3', 'V4', 'V5', 'V6', 'V7', 'V8', 'V9', 'V10', 'V11']) assert.ok(REG.decisoes.some((d) => d.id === id), id);
+    // V12: decidida para a 1C2-07, ainda não aplicada (v71 continua como no texto de trabalho)
+    const v12 = REG.decisoes.find((d) => d.id === 'V12');
+    assert.match(v12.decisao, /«\(Lévit\., xix, 2\.\)»/);
+    assert.equal(v12.estado, 'decidida, não aplicada');
+    assert.deepEqual(T2.decisoes_registradas.map((d) => [d.tarefa, d.decisao]), [['1C2-07', 'V12']]);
+    for (const id of ['V2', 'V3', 'V4', 'V5', 'V6', 'V7', 'V8', 'V9', 'V10', 'V11', 'V12']) assert.ok(REG.decisoes.some((d) => d.id === id), id);
     const indice = JSON.parse(fs.readFileSync(path.join(RAIZ, 'dados', 'homilias', 'indice.json'), 'utf8'));
     assert.ok(!indice.homilias.some((h) => /vianney/i.test(h.obra || '') || /vianney/i.test(h.id)), 'nenhum sermão de Vianney no índice do site');
   });

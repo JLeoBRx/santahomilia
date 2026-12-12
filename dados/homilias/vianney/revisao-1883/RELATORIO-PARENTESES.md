@@ -121,7 +121,7 @@ Diferenças de palavras, grafia ou pontuação percebidas nas imagens durante a 
 - v43: o texto de trabalho tem «enfant, ; mais» (vírgula e ponto e vírgula); 1883 «enfant; mais». **Aplicada** (v43-pt1): ficou «enfant ; mais».
 - v43: 1883 «dire, qu’il», com vírgula, dentro do parêntese longo; texto de trabalho «dire qu’il». **Aplicada** (v43-pt2): ficou «(je ne veux pas dire, qu’il».
 - v55: epígrafe, 1883 «(S. Matth., v, 8.)»; texto de trabalho «(S Matth., V, 8.)». **Aplicada** (v55-pt1), só a pontuação: ficou «(S. Matth., V, 8.)»; a maiúscula «V» não foi trocada.
-- v71: epígrafe, 1883 «(Lévit., xix, 2.)»; texto de trabalho «XIXX» (tomo 4: entra na 1C2). **Adiada:** tomo 4.
+- v71: epígrafe, 1883 «(Lévit., xix, 2.)»; texto de trabalho «XIXX» (tomo 4: entra na 1C2). **Adiada:** tomo 4. Decisão V12 (12/12/2026): na tarefa 1C2-07, restaurar integralmente «(Lévit., xix, 2.)», conferida a imagem.
 - v76: 1883 «(divine), ô qu’elle»; texto de trabalho «(divine), oh ! qu’elle» (tomo 4). **Adiada:** tomo 4.
 - v77: 1883 «d’un voisin, se prêtera», dentro do parêntese longo; texto de trabalho sem a vírgula (tomo 4). **Adiada:** fica para a revisão do tomo 4 (Etapa 1C2).
 - v04 (item F): a referência «(Dan. IV, 24).» está no corpo de 1883; no texto de trabalho ela é a nota de 1893 [^4]. A camada de 1893 foi preservada. O parêntese solto do texto de trabalho («aumône [^4]). ”») fica para a 1C3. **Adiada:** referência bíblica e chamada de nota (1C3).
