@@ -91,3 +91,18 @@ Os 99 parênteses repostos na V11 e os 13 que já estavam continuam no texto (11
 - **Limites**: só se compara o que fica entre duas palavras que o texto e o OCR 1 têm seguidas; a primeira linha dos sermões (letras espaçadas) e as capitulares o OCR 1 lê mal. Os dois OCR confundem às vezes 1 e 4 e o circunflexo do i.
 - **Folhas de conferência**: 91 folhas (PNG), geradas pela ferramenta com os recortes das páginas; não ficam no repositório, que guarda os dados para gerá-las de novo.
 
+
+## Depois do levantamento (12/12/2026)
+
+O texto acima descreve o levantamento como foi apresentado. As duas decisões pedidas foram tomadas pelo responsável:
+
+- **Pontuação (V13)**: os 418 itens ficam fora da 1C2-03; a pontuação dos quatro tomos terá uma passada própria depois da 1C2, com critério uniforme. A pontuação do tomo 4 não muda agora.
+- **Hífen no meio da palavra (V14)**: os 51 casos entram na 1C2-03, conferidos um a um na imagem.
+
+**1C2-03 (primeira passada)**: os 88 itens (37 palavras da passada a e 51 hífens) foram conferidos na imagem e decididos em `decisoes-tomo4.tsv`.
+
+- Palavras: 23 leituras de 1883, 12 mantidos (o texto já está de acordo com 1883) e 2 remetidos à 1C2-06 (estrutura de v64 §16 e de v74 §9/§10).
+- Hífens: os 51 saem. Em 33 a palavra está inteira na linha em 1883, e em 18 está partida só no fim da linha.
+- Nenhum item ficou em dúvida.
+
+A aplicação é a 1C2-04; até lá o texto de trabalho não muda. Detalhes em `registro-editorial.json` (1C2.tarefas.andamento).

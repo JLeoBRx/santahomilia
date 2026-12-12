@@ -360,6 +360,57 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     }
   });
 
+  test('1C2-03: primeira passada do tomo 4, 88 itens conferidos na imagem e decididos (V13, V14), texto ainda não alterado', () => {
+    const LV = ler('revisao-1883/levantamento-tomo4.json');
+    const porId = new Map(LV.itens.map((i) => [i.id, i]));
+    const dec = new Map();
+    for (const l of fs.readFileSync(path.join(V, 'revisao-1883', 'decisoes-tomo4.tsv'), 'utf8').split('\n')) {
+      if (!l.trim() || l.startsWith('#')) continue;
+      const [id, acao, ...args] = l.split('\t');
+      assert.ok(!dec.has(id), `${id}: decisão repetida`);
+      assert.ok(['A', 'T', 'S', 'H', 'M', 'X', 'R', 'D'].includes(acao), `${id}: ação desconhecida`);
+      dec.set(id, { acao, args });
+    }
+    // escopo: as 37 palavras da passada a a conferir e os 51 hífens no meio da palavra; nada de pontuação, compostos ou ortografia
+    const palavras = LV.itens.filter((i) => i.passada === 'a' && i.categoria === 'palavras' && i.triagem !== 'ruido').map((i) => i.id);
+    const hifens = LV.itens.filter((i) => i.subcategoria.startsWith('hífen no meio da palavra')).map((i) => i.id);
+    assert.equal(palavras.length, 37);
+    assert.equal(hifens.length, 51);
+    assert.deepEqual([...dec.keys()].sort(), [...palavras, ...hifens].sort());
+    const conta = (a) => [...dec.values()].filter((d) => d.acao === a).length;
+    assert.deepEqual(['A', 'T', 'S', 'M', 'R', 'H', 'D'].map(conta), [21, 1, 1, 12, 2, 51, 0]);
+    for (const [id, d] of dec) {
+      const it = porId.get(id);
+      if (d.acao === 'H') {
+        // só sai um hífen de dentro da palavra; o trecho aparece uma vez no texto (ainda não aplicado)
+        const [de, para, motivo] = d.args;
+        assert.equal(de.replace('-', ''), para, id);
+        assert.ok(de.includes(it.texto_de_trabalho), id);
+        assert.equal(texto(it.sermao).split(de).length, 2, `${id}: trecho único`);
+        assert.match(motivo, /^1883 \(p\. \d+\) tem /, id);
+      }
+      if (d.acao === 'R') assert.equal(d.args[0], '1C2-06', id);
+      if (d.acao === 'M') assert.match(d.args[0], /^1883 \(p\. [\d–]+\)/, id);
+    }
+    assert.deepEqual([...dec].filter(([, d]) => d.acao === 'R').map(([id]) => id), ['v64-007', 'v74-002']);
+    // decisões do responsável e registro da tarefa
+    const ids = REG.decisoes.map((d) => d.id);
+    assert.ok(ids.includes('V13') && ids.includes('V14'));
+    assert.match(REG.etapas.etapa_1.passada_de_pontuacao.estado, /^planejada/);
+    const C2 = REG.etapas.etapa_1.subetapas['1C2'];
+    const t3 = C2.tarefas.andamento.find((a) => a.tarefa === '1C2-03');
+    assert.equal(t3.estado, 'concluída');
+    assert.equal(t3.resultado.trocas_que_a_1C2_04_vai_aplicar, conta('A') + conta('T') + conta('S') + conta('H'));
+    assert.equal(t3.resultado.hifens_no_meio_da_palavra.tirados + t3.resultado.hifens_no_meio_da_palavra.indeterminados, 51);
+    assert.ok(C2.tarefas.regra_de_execucao.regra);
+    // a aplicação é a 1C2-04: até lá o texto do tomo 4 não muda
+    if (!C2.tarefas.andamento.some((a) => a.tarefa === '1C2-04')) {
+      for (const [id, d] of dec) if (d.acao === 'H') assert.ok(texto(porId.get(id).sermao).includes(d.args[0]), id);
+      assert.ok(texto('v72').includes('monastère de Saint Séride, où'));
+      assert.ok(!fs.existsSync(path.join(V, 'revisao-1883', 'registro-tomo4.json')));
+    }
+  });
+
   test('registro: Etapa 0 concluída, Etapa 1 em andamento e nada publicado', () => {
     assert.equal(REG.etapas.etapa_0.estado, 'concluída');
     assert.match(REG.etapas.etapa_1.estado, /em andamento/);
@@ -381,13 +432,13 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.equal(T2.andamento[0].tarefa, '1C2-01');
     assert.equal(T2.andamento[0].estado, 'concluída');
     // nenhuma tarefa além das autorizadas (1C2-01 e 1C2-02) foi iniciada
-    assert.deepEqual(T2.andamento.map((a) => a.tarefa), ['1C2-01', '1C2-02']);
+    assert.deepEqual(T2.andamento.map((a) => a.tarefa), ['1C2-01', '1C2-02', '1C2-03']);
     assert.equal(T2.andamento[1].estado, 'concluída');
     // V12: decidida para a 1C2-07, ainda não aplicada (v71 continua como no texto de trabalho)
     const v12 = REG.decisoes.find((d) => d.id === 'V12');
     assert.match(v12.decisao, /«\(Lévit\., xix, 2\.\)»/);
     assert.equal(v12.estado, 'decidida, não aplicada');
-    assert.deepEqual(T2.decisoes_registradas.map((d) => [d.tarefa, d.decisao]), [['1C2-07', 'V12']]);
+    assert.deepEqual(T2.decisoes_registradas.map((d) => [d.tarefa, d.decisao]), [['1C2-07', 'V12'], ['1C2-03', 'V13'], ['1C2-03', 'V14']]);
     for (const id of ['V2', 'V3', 'V4', 'V5', 'V6', 'V7', 'V8', 'V9', 'V10', 'V11', 'V12']) assert.ok(REG.decisoes.some((d) => d.id === id), id);
     const indice = JSON.parse(fs.readFileSync(path.join(RAIZ, 'dados', 'homilias', 'indice.json'), 'utf8'));
     assert.ok(!indice.homilias.some((h) => /vianney/i.test(h.obra || '') || /vianney/i.test(h.id)), 'nenhum sermão de Vianney no índice do site');

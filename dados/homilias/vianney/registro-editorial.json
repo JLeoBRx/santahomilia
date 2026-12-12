@@ -122,7 +122,7 @@
   },
   "etapa_1": {
    "nome": "Texto francês dos 85 sermões e conferência com a edição de 1883",
-   "estado": "em andamento: tomos 1 (1A), 2 (1B) e 3 (1C1) revistos pela edição de 1883 e aprovados; parênteses de 1883 repostos nos quatro tomos (decisão V11); tomo 4 (1C2) iniciado em 2026-12-12, com a abertura (1C2-01) e o levantamento (1C2-02) concluídos; fechamento (1C3) pendente",
+   "estado": "em andamento: tomos 1 (1A), 2 (1B) e 3 (1C1) revistos pela edição de 1883 e aprovados; parênteses de 1883 repostos nos quatro tomos (decisão V11); tomo 4 (1C2) iniciado em 2026-12-12, com a abertura (1C2-01), o levantamento (1C2-02) e a primeira passada (1C2-03, decidida e ainda não aplicada) concluídos; passada própria de pontuação nos quatro tomos planejada para depois da 1C2 (V13); fechamento (1C3) pendente",
    "iniciada_em": "2026-11-30",
    "autorizacao": "O responsável autorizou a Etapa 1 em 30/11/2026: montar o texto francês de referência dos 85 sermões e corrigir o sumário (de 75 para 85).",
    "feito": [
@@ -138,7 +138,7 @@
     "14 sermões têm nota de rodapé sem chamada ou chamada sem nota na transcrição (lista em COLACAO.md); nada foi perdido: as notas sem chamada ficam no fim do sermão.",
     "A edição de 1883 imprime entre parênteses muitas palavras do corpo do texto. Segundo o seu prefácio (tomo 1, p. 15 do PDF), em determinados casos os parênteses indicam a palavra que faltava nas frases incompletas dos manuscritos («on a indiqué le mot absent, que l’on a écrit entre parenthèses»). O texto de trabalho (transcrição da edição de 1893) não tem a maior parte desses parênteses; sem uma digitalização de 1893 não se sabe se eles faltam na própria edição de 1893 ou só na transcrição. Repostos nos quatro tomos pela decisão V11: 1.287 achados e conferidos na imagem (163, 679, 346, 99), 109 já estavam no texto, 4 parênteses sem par em 1883 reproduzidos como impressos, com nota do projeto (opção b, decisão do responsável). Relatório em revisao-1883/RELATORIO-PARENTESES.md."
    ],
-   "pendente": "Divergências vistas na passada V11 e adiadas pela política de pontuação (opção 1, 12/12/2026): v01, v04, v21, v28 e v42 para a revisão lexical e ortográfica (1C3); v71, v76 e v77, do tomo 4, para a 1C2 (decisoes.V11.politica_de_pontuacao); 1C2 (tomo 4) iniciada em 2026-12-12, com as tarefas 1C2-01 e 1C2-02 concluídas; aguarda a avaliação do responsável, duas decisões (pontuação e hífen no meio da palavra, 1C2.levantamento.decisoes_pendentes) e a autorização das tarefas 1C2-03 a 1C2-08; depois 1C3 (fechamento), com aprovação do responsável. Os 8 inéditos de 1893 ficam com a ressalva V1. Publicação (main) aguarda autorização; nada é publicado antes da conclusão da Etapa 1C e do relatório consolidado; a conferência manual final do site é etapa distinta.",
+   "pendente": "Divergências vistas na passada V11 e adiadas pela política de pontuação (opção 1, 12/12/2026): v01, v04, v21, v28 e v42 para a revisão lexical e ortográfica (1C3); v71, v76 e v77, do tomo 4, para a 1C2 (decisoes.V11.politica_de_pontuacao); 1C2 (tomo 4) iniciada em 2026-12-12, com as tarefas 1C2-01 a 1C2-03 concluídas; aguarda a avaliação do responsável antes da 1C2-04 (aplicação das decisões da primeira passada); pontuação dos quatro tomos numa passada própria depois da 1C2 (V13); depois 1C3 (fechamento), com aprovação do responsável. Os 8 inéditos de 1893 ficam com a ressalva V1. Publicação (main) aguarda autorização; nada é publicado antes da conclusão da Etapa 1C e do relatório consolidado; a conferência manual final do site é etapa distinta.",
    "subetapas": {
     "1A": {
      "nome": "Tomo 1: leituras de 1883 aplicadas nos 20 sermões de 1883 (v01–v22, menos os inéditos v14 e v17)",
@@ -234,7 +234,7 @@
     },
     "1C2": {
      "nome": "Tomo 4: leituras de 1883 nos 16 sermões de 1883 (v64–v79) e marcação das notas dos 6 inéditos (v80–v85, ressalva V1)",
-     "estado": "em andamento: iniciada em 2026-12-12 por autorização formal do responsável; tarefas 1C2-01 (abertura) e 1C2-02 (levantamento) concluídas em 2026-12-12; aguarda a avaliação do responsável e a autorização das tarefas 1C2-03 a 1C2-08",
+     "estado": "em andamento: iniciada em 2026-12-12 por autorização formal do responsável; tarefas 1C2-01 (abertura), 1C2-02 (levantamento) e 1C2-03 (primeira passada: 88 itens conferidos na imagem e decididos) concluídas em 2026-12-12; aguarda a avaliação do responsável antes da 1C2-04 (aplicação)",
      "inicio": {
       "data": "2026-12-12",
       "autorizacao": "O responsável autorizou formalmente, em 12/12/2026, o início da Etapa 1C2 (tomo 4), restrito às tarefas 1C2-01 (abertura) e 1C2-02 (levantamento das diferenças). Não autoriza a 1C2-03 nem tarefas dos outros três blocos; ao fim das duas tarefas o trabalho para à espera da avaliação do responsável.",
@@ -375,6 +375,18 @@
         "decisao": "V12",
         "data": "2026-12-12",
         "resumo": "v71: restaurar integralmente a referência de 1883, «(Lévit., xix, 2.)», depois de conferida a imagem. Com isso, a parada prevista antes da 1C2-07 por falta da regra de v71 deixa de ser necessária; a conferência na imagem continua obrigatória."
+       },
+       {
+        "tarefa": "1C2-03",
+        "decisao": "V13",
+        "data": "2026-12-12",
+        "resumo": "Pontuação fora da 1C2-03; passada própria nos quatro tomos depois da 1C2."
+       },
+       {
+        "tarefa": "1C2-03",
+        "decisao": "V14",
+        "data": "2026-12-12",
+        "resumo": "Os 51 hífens no meio da palavra entram na 1C2-03, conferidos um a um na imagem."
        }
       ],
       "andamento": [
@@ -394,8 +406,54 @@
          "revisao-1883/LEVANTAMENTO-TOMO4.md",
          "ferramentas/homilias/vianney/levantamento_1883.py"
         ]
+       },
+       {
+        "tarefa": "1C2-03",
+        "estado": "concluída",
+        "data": "2026-12-12",
+        "autorizacao": "Autorização do responsável de 12/12/2026, com as decisões V13 e V14 e a regra de execução (tarefas.regra_de_execucao).",
+        "escopo": "88 itens: as 37 palavras da passada a deixadas a conferir pelo levantamento (24 confirmadas e 13 indeterminadas pelos dois OCR) e os 51 hífens no meio da palavra. Fora: pontuação (V13), hífens de palavras compostas e ortografia.",
+        "metodo": "Cada item visto num recorte ampliado da página de 1883 (zoom 3), com o trecho do texto de trabalho e as leituras dos dois OCR ao lado; um caso (v72-005) visto também num recorte de zoom 6, para contar os pontos.",
+        "resultado": {
+         "palavras_da_passada_a": {
+          "leitura_de_1883": 23,
+          "mantidas": 12,
+          "remetidas_a_1C2_06": 2,
+          "em_duvida": 0,
+          "detalhe": "21 A (leitura de 1883 proposta pelo OCR), 1 T (v71-001, «saint,» tirado da imagem), 1 S (v72-005, «de..... où»: 1883 deixa o nome do mosteiro em branco); 12 M (o texto já está de acordo com 1883: capitulares, primeiras linhas, palavras partidas entre páginas com rodapé no meio); 2 R (v64-007 e v74-002, estrutura de v64 §16 e de v74 §9/§10, que o plano reserva para a 1C2-06)"
+         },
+         "hifens_no_meio_da_palavra": {
+          "tirados": 51,
+          "indeterminados": 0,
+          "detalhe": "Nos 51 casos a imagem mostra a palavra inteira na linha (33) ou partida só no fim da linha (18); em v73-h018 («rendez-moi») e v77-h008 («reposons-nous») só sai o hífen de dentro da palavra, e o do composto fica. As 14 ocorrências que a triagem deixou indeterminadas ficaram claras na imagem."
+         },
+         "trocas_que_a_1C2_04_vai_aplicar": 74
+        },
+        "ensaio_da_aplicacao": "As 88 decisões foram aplicadas numa cópia fora do repositório (revisao_1883.aplicar com destino de rascunho): todas se aplicam; a cópia difere do texto de trabalho só nas 74 trocas decididas; chamadas de nota, parênteses (V11), notas, cabeçalhos e número de parágrafos ficam iguais. A pontuação só muda junto com palavras decididas: os cinco pontos de v72-005 no lugar de «Saint Séride,» e a vírgula de «à prier,» inserida com as palavras de 1883 em v75-007.",
+        "texto_de_trabalho": "não alterado: a aplicação é a tarefa 1C2-04",
+        "pendencias": [
+         "v64-007 (1C2-06): no texto de trabalho, «(Note du Saint.)» forma o §16 e parte a frase «Saint Jean / Chrysostome»; em 1883 (p. 26) a frase é contínua. A origem do «(Note du Saint.)» (talvez o fim de uma nota de 1893) não foi confirmada; a decisão sobre onde fica é da 1C2-06, com as notas.",
+         "v74-002 (1C2-06): o §9 do texto de trabalho («…foi enseignées par l’Église, il est aussi nécessaire de croire…») não está em 1883 neste ponto (p. 196), e o §10 começa no meio da frase."
+        ],
+        "observacoes_fora_do_escopo": [
+         "v70 §1: o texto de trabalho tem «M F.» e 1883 (p. 123) tem «M. F.» (pontuação: passada própria, V13).",
+         "v64-h018: 1883 (p. 23) tem «profanation» com minúscula; fica «Profanation» (maiúscula: regra de não restaurar, V11).",
+         "v65-006: 1883 (p. 39) tem «sa vie» com minúscula depois de «?»; fica «Sa vie» (idem).",
+         "v71: o recorte da p. 143 mostra a epígrafe «(Lévit., xix, 2.)», a leitura da V12; a aplicação e a conferência própria ficam na 1C2-07.",
+         "Os 15 itens da passada a que o levantamento deixou como ruído do OCR (o OCR 2 lê como o texto de trabalho) não entram no escopo e não foram decididos aqui."
+        ],
+        "ferramenta": "revisao_1883.py: as ações H (tirar o hífen interno; a ferramenta verifica que só sai um hífen) e R (remetido a outra tarefa, mantido o texto) entram em aplicar; nada mais muda. A contagem do catálogo (catalogo(), 1C2-13) ainda não conta H e R.",
+        "arquivos": [
+         "revisao-1883/decisoes-tomo4.tsv",
+         "ferramentas/homilias/vianney/revisao_1883.py"
+        ]
        }
-      ]
+      ],
+      "regra_de_execucao": {
+       "data": "2026-12-12",
+       "regra": "Não reabrir decisões editoriais já aprovadas nem pedir novas escolhas sobre questões cobertas pelas regras existentes: aplicar os critérios documentados. Uma divergência realmente não contemplada é registrada como pendência, e a tarefa prossegue com os demais itens, sem parar para pedir autorização, salvo bloqueio que impeça a execução segura.",
+       "relacao_com_as_paradas": "Vale junto com paradas_obrigatorias: a parada por item em dúvida passa a ser registro de pendência, salvo bloqueio; a parada na 1C2-16 e as paradas pedidas pelo responsável em cada autorização continuam."
+      }
      },
      "levantamento": {
       "data": "2026-12-12",
@@ -426,7 +484,12 @@
        "Hífen no meio da palavra (51 a conferir: «con-frérie», «com-bien»…): restos de corte de linha no texto de trabalho. Decidir se são tratados como erro de transcrição na 1C2-03 ou deixados para a revisão ortográfica (1C3). Uma contagem automática aproximada, sem conferência, acha mais uns 54 no tomo 2, 1 no tomo 1, 2 no tomo 3 e 17 nos inéditos."
       ],
       "limites": "Só se compara o que fica entre duas palavras que o texto e o OCR 1 têm seguidas; a primeira linha dos sermões (letras espaçadas) e as capitulares o OCR 1 lê mal; os dois OCR confundem às vezes 1 e 4 e o circunflexo do i. As folhas de conferência (91, PNG) não ficam no repositório: a ferramenta as gera de novo a partir dos dados.",
-      "relatorio": "revisao-1883/LEVANTAMENTO-TOMO4.md"
+      "relatorio": "revisao-1883/LEVANTAMENTO-TOMO4.md",
+      "decisoes_pendentes_resolvidas": {
+       "data": "2026-12-12",
+       "pontuacao": "V13: fora da 1C2-03; passada própria nos quatro tomos depois da 1C2",
+       "hifen_no_meio_da_palavra": "V14: na 1C2-03, conferidos um a um na imagem"
+      }
      }
     },
     "1C3": {
@@ -439,6 +502,12 @@
       "Relatório final da Etapa 1, com a retirada do comentário de v21 (V10); registro e testes."
      ]
     }
+   },
+   "passada_de_pontuacao": {
+    "estado": "planejada (decisão V13); depois da 1C2",
+    "alcance": "os quatro tomos de 1883",
+    "criterio": "uniforme nos quatro tomos: a política de pontuação da V11 (opção 1), com cada diferença conferida na imagem de 1883",
+    "ponto_de_partida": "tomo 4: as 418 diferenças de pontuação a conferir do levantamento (revisao-1883/levantamento-tomo4.json, categoria pontuacao); tomos 1 a 3: ainda sem levantamento da pontuação fora dos parênteses"
    }
   }
  },
@@ -544,6 +613,12 @@
    "origem": "Etapa 1C2, tarefa 1C2-02 (levantamento das diferenças)",
    "decisao": "Levantamento das diferenças entre o texto de trabalho e a edição de 1883 nos 16 sermões de 1883 do tomo 4, por categoria e por sermão, com triagem por dois OCR e folhas de conferência: 874 diferenças a conferir (759 confirmadas pelos dois OCR). Os parênteses da V11 ficam fora da contagem. Texto não alterado; nenhuma diferença foi decidida. Duas decisões pedidas ao responsável (pontuação; hífen no meio da palavra).",
    "alteracoes": "revisao-1883/levantamento-tomo4.json e revisao-1883/LEVANTAMENTO-TOMO4.md (novos); ferramentas/homilias/vianney/levantamento_1883.py (novo); registro-editorial.json (1C2.estado, 1C2.tarefas.andamento, 1C2.levantamento, etapa_1.estado, etapa_1.pendente). Texto não alterado. Nada publicado."
+  },
+  {
+   "data": "2026-12-12",
+   "origem": "Etapa 1C2, tarefa 1C2-03 (primeira passada), com as decisões V13 e V14 do responsável",
+   "decisao": "Pontuação do tomo 4 fora da 1C2-03 e passada própria de pontuação nos quatro tomos depois da 1C2 (V13). Os 51 hífens no meio da palavra entram na 1C2-03 (V14). Regra de execução da 1C2 registrada. Os 88 itens da 1C2-03 conferidos na imagem de 1883 e decididos: 23 leituras de 1883, 51 hífens internos tirados, 12 mantidos, 2 remetidos à 1C2-06, nenhum em dúvida. Ensaio da aplicação numa cópia: só as 74 trocas decididas. Texto de trabalho não alterado (a aplicação é a 1C2-04).",
+   "alteracoes": "revisao-1883/decisoes-tomo4.tsv (novo); ferramentas/homilias/vianney/revisao_1883.py (ações H e R); registro-editorial.json (decisoes V13 e V14, etapa_1.passada_de_pontuacao, 1C2.tarefas.regra_de_execucao, 1C2.tarefas.decisoes_registradas, 1C2.tarefas.andamento, 1C2.levantamento.decisoes_pendentes_resolvidas, 1C2.estado, etapa_1.estado, etapa_1.pendente). Texto dos sermões, notas, cabeçalhos e catálogo não alterados."
   }
  ],
  "decisoes": [
@@ -719,6 +794,24 @@
    "alcance": "Esta referência, por ser documentalmente divergente, é restaurada por inteiro, também nas maiúsculas. Onde a diferença for só de maiúsculas, continua valendo a regra geral da política de pontuação (não restaurar automaticamente), como em v55 «(S. Matth., V, 8.)».",
    "aplicacao": "Tarefa 1C2-07 da sequência da 1C2. Não aplicada: a 1C2 não foi iniciada, e esta decisão não autoriza o início da revisão do tomo 4.",
    "estado": "decidida, não aplicada"
+  },
+  {
+   "id": "V13",
+   "data": "2026-12-12",
+   "questao": "Pontuação no tomo 4: o levantamento (1C2-02) deixou 418 diferenças de pontuação a conferir; nos tomos 1 a 3 a pontuação só foi comparada dentro e junto dos parênteses (V11).",
+   "decisao": "Os 418 itens de pontuação ficam fora da 1C2-03. Registra-se uma passada própria de pontuação para os quatro tomos, a ser feita depois da 1C2, com critério uniforme. A pontuação dos sermões do tomo 4 não é alterada agora.",
+   "alcance": "Os quatro tomos de 1883. O critério é o da política de pontuação já aprovada (V11, opção 1: seguir 1883 na pontuação textual, sem harmonizações conjecturais), aplicado do mesmo modo nos quatro tomos.",
+   "aplicacao": "Passada própria, depois da 1C2 (etapa_1.passada_de_pontuacao). Não iniciada.",
+   "estado": "decidida, não aplicada"
+  },
+  {
+   "id": "V14",
+   "data": "2026-12-12",
+   "questao": "Hífens no meio da palavra só no texto de trabalho (51 no tomo 4, como «con-frérie», «com-bien»): restos de corte de linha.",
+   "decisao": "Os 51 casos entram na 1C2-03 como erros potenciais de transcrição. Cada ocorrência é conferida na imagem de 1883: quando a imagem confirma que o hífen é só resto de quebra de linha e não pertence à palavra, ele é tirado e a correção registrada; quando a imagem não permite conclusão segura, o texto não muda e a ocorrência fica registrada como indeterminada.",
+   "alcance": "Só o hífen interno da palavra. Os hífens de palavras compostas e as diferenças ortográficas ficam fora (regra de não restaurar hífens, maiúsculas nem particularidades ortográficas, V11). Os casos parecidos dos outros tomos (contagem automática aproximada no levantamento) não entram nesta decisão.",
+   "aplicacao": "Decididos na 1C2-03 (decisoes-tomo4.tsv, ação H); aplicados na 1C2-04.",
+   "estado": "decidida; conferência feita na 1C2-03, aplicação na 1C2-04"
   }
  ]
 }

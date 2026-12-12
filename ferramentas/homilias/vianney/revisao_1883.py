@@ -16,7 +16,10 @@ Revisão do texto francês de Vianney pela edição de 1883 (edição de referê
       diga "1883" (apagar). Cada troca é registrada em dados/homilias/vianney/revisao-1883/tomoN.json
       (antes, depois, página, motivo); as leituras substituídas ficam como variantes.
 
-Decisões (JSON): {"<id>": {"acao": "1883" | "manter" | "texto", "texto": "...", "motivo": "..."}}
+Decisões (TSV): id, ação e até três argumentos. A = leitura de 1883; T = texto tirado da imagem;
+S = trocar arg1 por arg2 (motivo em arg3); H = tirar o hífen interno de uma palavra (trocar arg1 por arg2),
+quando a imagem de 1883 mostra que ele é resto de quebra de linha; M = manter; X = junto com outro item;
+R = remetido a outra tarefa da etapa (arg1), mantido o texto até lá; D = em dúvida (mantido).
 """
 import json
 import os
@@ -429,7 +432,7 @@ def desenhar(doc, itens, saida, altura=2000, prefixo='folha'):
 
 
 def ler_decisoes(arq):
-    """decisões em TSV: id, ação (A, M, T, S, X, D) e até dois argumentos (\n nos argumentos = quebra de linha)"""
+    """decisões em TSV: id, ação (A, T, S, H, M, X, R, D) e os argumentos (\n nos argumentos = quebra de linha)"""
     dec = {}
     for linha in open(arq, encoding='utf-8'):
         linha = linha.rstrip('\n')
@@ -449,6 +452,8 @@ MOTIVOS = {
     'M': 'o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR)',
     'X': 'resolvido junto com outro item',
     'D': 'em dúvida: mantido o texto de trabalho até decisão do responsável',
+    'H': 'hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha)',
+    'R': 'remetido a outra tarefa da etapa; mantido o texto de trabalho até lá',
 }
 CHAMADA = re.compile(r'\[\^[\d?]+\]')
 
@@ -481,13 +486,15 @@ def aplicar(tomo, saida, arq_decisoes, destino=None):
             ini, fim = base[it['parte']] + it['ini'], base[it['parte']] + it['fim']
             reg = {'id': it['id'], 'codigo': cod, 'bloco': it['bloco'], 'tipo': it['tipo'], 'acao': a,
                    'paginas_1883_pdf': sorted({p for p, _ in it['recorte'] + it['marcar']})}
-            if a in ('M', 'X', 'D'):
+            if a in ('M', 'X', 'D', 'R'):
                 reg.update(antes=it['antes'], depois=it['antes'], ocr=it['ocr'])
-                reg['motivo'] = MOTIVOS[a] + ((': ' + args[0]) if args and args[0] else '')
+                reg['motivo'] = MOTIVOS[a] + ((': ' + args[0]) if args and args[0] else '') + ((' – ' + args[1]) if a == 'R' and len(args) > 1 else '')
                 registro.append(reg)
                 continue
-            if a == 'S':
+            if a in ('S', 'H'):
                 de, para = args[0], args[1]
+                if a == 'H':
+                    assert de.replace('-', '') == para.replace('-', '') and de.count('-') == para.count('-') + 1, it['id'] + ': H só tira um hífen'
                 achados = [m.start() for m in re.finditer(re.escape(de), texto)]
                 if not achados:
                     erros.append('%s: trecho não encontrado: %r' % (it['id'], de))
@@ -508,7 +515,7 @@ def aplicar(tomo, saida, arq_decisoes, destino=None):
                 erros.append('%s: a troca apagaria a chamada de nota %s' % (it['id'], faltam))
                 continue
             reg['ocr'] = it['ocr']
-            reg['motivo'] = MOTIVOS[a] + ((': ' + args[2]) if a == 'S' and len(args) > 2 else (': ' + args[1]) if a == 'T' and len(args) > 1 else '')
+            reg['motivo'] = MOTIVOS[a] + ((': ' + args[2]) if a in ('S', 'H') and len(args) > 2 else (': ' + args[1]) if a == 'T' and len(args) > 1 else '')
             ops.append((ini, fim, novo, it['id']))
             registro.append(reg)
         ops.sort(reverse=True)
@@ -548,7 +555,7 @@ def aplicar(tomo, saida, arq_decisoes, destino=None):
         arq = os.path.join(destino, nome)
     json.dump({'_leia': ['Revisão do texto francês pela edição de 1883 (edição de referência), tomo %d.' % tomo,
                          'Cada item é uma diferença achada na conferência do texto de trabalho (transcrição da edição de 1893) com a digitalização de 1883, conferida na imagem da página.',
-                         'acao: A = leitura de 1883 aplicada; T = leitura de 1883 tirada da imagem (o OCR errou); S = trecho trocado pela leitura de 1883 com a pontuação de 1883; M = mantido (o texto de trabalho já está de acordo com 1883; a diferença é erro do OCR); X = resolvido junto com outro item; D = em dúvida (mantido até decisão).',
+                         'acao: A = leitura de 1883 aplicada; T = leitura de 1883 tirada da imagem (o OCR errou); S = trecho trocado pela leitura de 1883 com a pontuação de 1883; M = mantido (o texto de trabalho já está de acordo com 1883; a diferença é erro do OCR); X = resolvido junto com outro item; D = em dúvida (mantido até decisão); H = hífen interno tirado (resto de quebra de linha, conferido na imagem de 1883); R = remetido a outra tarefa da etapa (mantido até lá).',
                          '"antes" é a leitura do texto de trabalho (1893): quando foi trocada, fica aqui como variante. "ocr" é o que o OCR leu em 1883. "paginas_1883_pdf" são as páginas do PDF de 1883.'],
                'itens': registro}, open(arq, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     from collections import Counter

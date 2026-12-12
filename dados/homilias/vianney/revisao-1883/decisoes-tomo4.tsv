@@ -1,0 +1,96 @@
+# Etapa 1C2, tarefa 1C2-03 (primeira passada do tomo 4): uma decisão por item, conferida na imagem da página de 1883 (autorização do responsável de 12/12/2026)
+# escopo: as 37 palavras da passada a que o levantamento (levantamento-tomo4.json) deixou a conferir e os 51 hífens no meio da palavra só no texto de trabalho; 88 itens
+# fora do escopo (decisão do responsável): a pontuação (passada própria nos quatro tomos, depois da 1C2), os hífens de palavras compostas e a ortografia
+# os outros 38 itens da passada a não entram aqui: 15 ruído do OCR (o OCR 2 lê como o texto de trabalho), 4 de estrutura (1C2-06) e 19 rodapés de 1883 lidos no corpo (1C2-09)
+# a aplicação é a tarefa 1C2-04; até lá o texto de trabalho não muda
+# id	acao	arg1	arg2	arg3	(A=leitura de 1883; T=texto tirado da imagem; S=trocar arg1 por arg2, motivo em arg3; H=tirar o hífen interno: trocar arg1 por arg2, motivo em arg3; M=manter; X=junto com outro item; R=remetido à tarefa arg1, motivo em arg2; D=dúvida)
+# palavras da passada a (37)
+v64-003	M	1883 (p. 20) tem «le bon Dieu», como o texto de trabalho; o OCR 1 leu «l3on»
+v64-007	R	1C2-06	na imagem (p. 26) 1883 tem a frase contínua «Saint Jean Chrysostome l’appelle», sem «(Note du Saint.)» e sem quebra de parágrafo; a estrutura de v64 §16 é tratada na 1C2-06
+v65-001	A
+v65-003	A
+v65-006	A
+v65-007	A
+v67-001	A
+v68-001	M	1883 (p. 87) abre com capitular ornada: «Voilà, M. F.»; o OCR 1 não leu a capitular
+v68-003	M	1883 (p. 92) tem «II. Il serait»; o travessão depois do número de seção é convenção do texto de trabalho; o OCR 1 leu «IL II»
+v69-001	M	1883 (p. 106–107) tem «dé-/mon» partido entre as páginas, com o rodapé «(1) Détail de tout cela… (Note du Vénérable.)» no meio; o texto de trabalho já tem «démon»
+v69-002	A
+v69-003	A
+v70-001	M	1883 (p. 123) tem «Quelle bonté, M. F., quelle tendresse de la part», como o texto de trabalho; o OCR 1 juntou o fim da epígrafe ao começo do sermão
+v70-002	A
+v70-005	A
+v71-001	T	saint,	1883 (p. 143), no corpo: «Soyez saint, parce que je suis saint»; o OCR 1 juntou a epígrafe ao começo do sermão
+v72-003	A
+v72-005	S	monastère de Saint Séride, où	monastère de..... où	1883 (p. 166) deixa o nome do mosteiro em branco («monastère de..... où», cinco pontos, conferidos ampliados); 1893 completou «Saint Séride»
+v73-001	M	1883 (p. 171) tem «nos parents et nos amis, qui sont sortis de ce monde», como o texto de trabalho; primeira linha depois da capitular, que o OCR 1 leu mal
+v73-005	A
+v73-006	M	1883 (p. 184–185) tem «souf-/frait» partido entre as páginas, com os rodapés no meio; o texto de trabalho já tem «souffrait»
+v74-002	R	1C2-06	na imagem (p. 196) a frase não está em 1883; a estrutura de v74 §9/§10 é tratada na 1C2-06
+v74-003	A
+v75-001	M	1883 (p. 203) tem «Dieu, M. F., peut-il nous montrer», como o texto de trabalho; primeira linha depois da capitular, que o OCR 1 leu mal
+v75-004	A
+v75-006	A
+v75-007	A
+v75-008	A
+v76-001	M	1883 (p. 223) abre com capitular ornada: «A quoi, M. F.»; o OCR 1 não leu a capitular
+v77-003	M	1883 (p. 247) tem «j’ai dit !… De grâce», como o texto de trabalho; o OCR 1 leu «Do»
+v79-001	M	1883 (p. 273) tem «la grandeur de la miséricorde», como o texto de trabalho; primeira linha depois da capitular, que o OCR 1 leu mal
+v79-002	A
+v79-004	M	1883 (p. 278) tem «sa-/crement de Pénitence.» partido no fim da linha; o texto de trabalho já tem «sacrement de Pénitence.»
+v79-005	A
+v79-006	A
+v79-007	A
+v79-008	A
+# hífens no meio da palavra só no texto de trabalho (51): todos conferidos na imagem; em nenhum a imagem deixou dúvida
+v64-h016	H	embû-ches	embûches	1883 (p. 18) tem «embû-/ches», partida no fim da linha; a palavra é «embûches»
+v64-h018	H	Profa-nation	Profanation	1883 (p. 23) tem «profanation» inteira na linha (a maiúscula do texto de trabalho fica, pela regra de não restaurar maiúsculas)
+v64-h019	H	pro-fanées	profanées	1883 (p. 23) tem «profanées» inteira na linha
+v64-h021	H	recher-ches	recherches	1883 (p. 25) tem «recherches» inteira na linha
+v65-h007	H	vesti-bule	vestibule	1883 (p. 38) tem «vesti-/bule», partida no fim da linha; a palavra é «vestibule»
+v65-h008	H	consé-quent	conséquent	1883 (p. 39) tem «con-/séquent», partida no fim da linha; a palavra é «conséquent»
+v65-h009	H	pé-nitente	pénitente	1883 (p. 42) tem «pénitente» inteira na linha
+v66-h011	H	al-ler	aller	1883 (p. 51) tem «al-/ler», partida no fim da linha; a palavra é «aller»
+v66-h012	H	spec-tacle	spectacle	1883 (p. 53) tem «spectacle» inteira na linha
+v66-h013	H	man-ger	manger	1883 (p. 54) tem «man-/ger», partida no fim da linha; a palavra é «manger»
+v66-h014	H	au-raient	auraient	1883 (p. 65) tem «auraient» inteira na linha
+v66-h015	H	com-ment	comment	1883 (p. 66) tem «comment» inteira na linha
+v67-h006	H	persé-vérer	persévérer	1883 (p. 82) tem «persévérer» inteira na linha
+v68-h004	H	pas-sion	passion	1883 (p. 93) tem «passion» inteira na linha
+v68-h008	H	triom-phante	triomphante	1883 (p. 104) tem «triomphante» inteira na linha
+v69-h005	H	pen-sées	pensées	1883 (p. 107) tem «pensées» inteira na linha
+v69-h008	H	con-frérie	confrérie	1883 (p. 111) tem «confrérie» inteira na linha
+v69-h011	H	con-sultait	consultait	1883 (p. 118) tem «con-/sultait», partida no fim da linha; a palavra é «consultait»
+v69-h013	H	mal-heureux	malheureux	1883 (p. 119) tem «mal-/heureux», partida no fim da linha; a palavra é «malheureux»
+v70-h009	H	mon-trer	montrer	1883 (p. 124) tem «montrer» inteira na linha
+v70-h010	H	gar-diens	gardiens	1883 (p. 126) tem «gardiens» inteira na linha
+v70-h011	H	em-porter	emporter	1883 (p. 127) tem «emporter» inteira na linha
+v70-h013	H	com-bien	combien	1883 (p. 129) tem «combien» inteira na linha
+v71-h006	H	chré-tienne	chrétienne	1883 (p. 148) tem «chrétienne» inteira na linha
+v71-h007	H	condam-nation	condamnation	1883 (p. 150) tem «condam-/nation», partida no fim da linha; a palavra é «condamnation»
+v71-h009	H	salu-taires	salutaires	1883 (p. 155) tem «salutaires» inteira na linha
+v72-h009	H	affai-blit	affaiblit	1883 (p. 161) tem «affaiblit» inteira na linha
+v72-h011	H	sépul-cre	sépulcre	1883 (p. 163) tem «sépul-/cre», partida no fim da linha; a palavra é «sépulcre»
+v72-h012	H	gué-rissaient	guérissaient	1883 (p. 164) tem «guérissaient» inteira na linha
+v73-h012	H	in-firme	infirme	1883 (p. 180) tem «in-/firme», partida no fim da linha; a palavra é «infirme»
+v73-h013	H	eus-sent	eussent	1883 (p. 181) tem «eus-/sent», partida no fim da linha; a palavra é «eussent»
+v73-h016	H	sacre-ments	sacrements	1883 (p. 184) tem «sacrements» inteira na linha
+v73-h018	H	ren-dez	rendez	1883 (p. 186) tem «rendez-/moi», com «rendez» inteiro; o hífen do fim da linha é o de «rendez-moi», que fica
+v74-h005	H	com-mencerais	commencerais	1883 (p. 193) tem «com-/mencerais», partida no fim da linha; a palavra é «commencerais»
+v74-h010	H	au-jourd	aujourd	1883 (p. 195) tem «au-/jourd’hui», partida no fim da linha; a palavra é «aujourd’hui»
+v74-h012	H	con-damné	condamné	1883 (p. 197) tem «con-/damné», partida no fim da linha; a palavra é «condamné»
+v75-h007	H	compas-sion	compassion	1883 (p. 209) tem «compassion» inteira na linha
+v75-h008	H	pa-rents	parents	1883 (p. 210) tem «parents» inteira na linha
+v75-h011	H	Vou-loir	Vouloir	1883 (p. 214) tem «Vouloir» inteira na linha
+v75-h012	H	Au-gustin	Augustin	1883 (p. 219) tem «Augustin» inteira na linha
+v75-h014	H	débau-ches	débauches	1883 (p. 221) tem «débauches» inteira na linha
+v76-h004	H	commen-cement	commencement	1883 (p. 227) tem «commencement» inteira na linha
+v76-h006	H	man-geaient	mangeaient	1883 (p. 237) tem «mangeaient» inteira na linha
+v77-h007	H	aban-donner	abandonner	1883 (p. 243) tem «abandonner» inteira na linha
+v77-h008	H	re-posons	reposons	1883 (p. 244) tem «reposons-nous», com «reposons» inteiro; o hífen de «-nous» fica
+v77-h009	H	défen-dra	défendra	1883 (p. 245) tem «défendra» inteira na linha
+v77-h010	H	in-fâme	infâme	1883 (p. 246) tem «infâme» inteira na linha
+v78-h007	H	in-térieurement	intérieurement	1883 (p. 265) tem «in-/térieurement», partida no fim da linha; a palavra é «intérieurement»
+v79-h009	H	encou-rager	encourager	1883 (p. 276) tem «en-/courager», partida no fim da linha; a palavra é «encourager»
+v79-h011	H	o-lives	olives	1883 (p. 278) tem «o-/lives», partida no fim da linha; a palavra é «olives»
+v79-h014	H	per-sonne	personne	1883 (p. 284) tem «per-/sonne», partida no fim da linha; a palavra é «personne»
