@@ -139,6 +139,8 @@ Aplicadas em 12/12/2026, depois da aprovação da política de pontuação. Ante
 
 - **Só pontuação.** Cada troca é um único sinal: duas vírgulas tiradas (v27, v43-pt1), uma vírgula posta (v43-pt2) e um ponto posto (v55). A ferramenta recusa a troca se mudar letras, maiúsculas, hífens, apóstrofos, algarismos ou chamadas de nota.
 - **Espaços e maiúsculas.** Seguem o texto de trabalho, como manda a regra. Em v43-pt1 fica o espaço antes de «;», como em todo o texto. Em v55 fica «V»; o «v» minúsculo de 1883 não foi aplicado.
+- **Espaçamento tipográfico.** A política preserva o espaçamento tipográfico geral do projeto (espaço antes de «;», «:», «?» e «!»). Segue 1883 no sinal de pontuação e na sua posição, não no espaçamento; por isso a reprodução não é tipograficamente literal (v43: 1883 «enfant; mais», texto «enfant ; mais»).
+- **Aprovação.** Em 12/12/2026 o responsável aprovou a execução e a considerou encerrada, com uma ressalva tipográfica em v43-pt1: o espaço antes de «;» segue o costume do projeto. Isso não altera o sinal de pontuação.
 - **O que não mudou.** As notas e chamadas de nota desses sermões ficaram iguais; a camada de 1893 não foi tocada. Os registros dos parênteses (`parenteses-tomoN.json`) ficaram como estavam: o «depois» de v27-p008, v43-p011 e v43-p021 é o trecho logo depois da passada dos parênteses, antes desta correção.
 
 ## Nota metodológica para o site (texto proposto)

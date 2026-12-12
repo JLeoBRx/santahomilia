@@ -326,6 +326,12 @@
    "origem": "Fechamento das decisões editoriais V11: política de pontuação",
    "decisao": "O responsável aprovou a opção 1 (pontuação textual e pontuação interna aos parênteses como em 1883, inclusive na posição dos sinais; sem restaurar automaticamente hífens, maiúsculas ou grafia; revisão lexical e ortográfica separada; sem harmonizações conjecturais nem correções silenciosas) e autorizou só as correções de v27, v43 (duas) e v55. As demais divergências ficaram adiadas; a 1C2 não foi iniciada; nenhuma publicação.",
    "alteracoes": "frances/v27, v43, v55 (quatro sinais de pontuação, conferidos na imagem); revisao-1883/pontuacao-1883.tsv e pontuacao-1883.json (novos); catalogo.json (pontuacao_1883 de v27, v43, v55); registro-editorial.json (V11.politica_de_pontuacao); RELATORIO-PARENTESES.md, RELATORIO-TOMO2.md, RELATORIO-TOMO3.md; ferramenta parenteses_1883.py (pontuacao); testes. Os registros dos parênteses (parenteses-tomoN.json e .tsv) não foram alterados. Nada publicado."
+  },
+  {
+   "data": "2026-12-12",
+   "origem": "Avaliação do relatório das correções de pontuação",
+   "decisao": "O responsável aprovou a execução das correções de pontuação (v27, v43 duas, v55) e a considerou encerrada, com uma ressalva tipográfica em v43-pt1: o espaço antes de «;» segue o costume do projeto, não a impressão de 1883. A 1C2 continua não iniciada; nenhuma publicação.",
+   "alteracoes": "registro-editorial.json (V11.politica_de_pontuacao: «espacamento» e «aprovacao»); RELATORIO-PARENTESES.md (aprovação e ressalva). Texto não alterado."
   }
  ],
  "decisoes": [
@@ -417,6 +423,7 @@
      "Manter a revisão lexical e ortográfica separada.",
      "Não realizar harmonizações conjecturais ou correções silenciosas."
     ],
+    "espacamento": "A política preserva o espaçamento tipográfico geral do projeto, que é o do texto de trabalho: espaço antes de «;», «:», «?» e «!». Segue-se 1883 no sinal de pontuação e na sua posição, não no espaçamento. Por isso a reprodução não é tipograficamente literal: em v43, 1883 imprime «enfant; mais» e o texto tem «enfant ; mais», com o mesmo sinal.",
     "justificativa": "A fidelidade documental à edição de 1883 continua sendo a prioridade, e a decisão V11 já mandava repor «a pontuação e os parênteses que efetivamente aparecem na edição de 1883». Hífens, maiúsculas e grafia ficam fora porque a revisão das palavras dos tomos 1–3 não aplicou nenhuma diferença só de hífen (o texto tem 69 «non seulement» sem hífen): restaurá-los só dentro dos parênteses deixaria a grafia desigual. A revisão lexical e ortográfica fica numa etapa própria. Cada correção é conferida na imagem de 1883 e registrada; nada é corrigido sem registro.",
     "aplicacao": "Só as correções de pontuação já decididas, dos tomos 1–3, cada uma conferida de novo na imagem antes de aplicada: v27 «Nous (devons, nous) exciter» → «Nous (devons nous) exciter» (p. 96 do PDF do tomo 2); v43 «cet enfant, ; mais» → «cet enfant ; mais» (p. 435); v43 «(je ne veux pas dire qu’il» → «(je ne veux pas dire, qu’il» (p. 444); v55 «(S Matth., V, 8.)» → «(S. Matth., V, 8.)» (p. 229 do PDF do tomo 3; o «v» minúsculo de 1883 não foi aplicado, pela regra das maiúsculas). Os espaços seguem o costume do texto de trabalho (espaço antes de «;»).",
     "aplicadas": [
@@ -477,7 +484,12 @@
      }
     ],
     "camada_1893": "Preservada: nenhuma nota ou variante de 1893 foi alterada; as quatro correções só mexem na pontuação do corpo, e todas as chamadas de nota ficaram iguais.",
-    "tomo_4": "A v77 (e também v71 e v76) fica para a futura revisão do tomo 4 (Etapa 1C2), que não foi iniciada e depende de autorização própria."
+    "tomo_4": "A v77 (e também v71 e v76) fica para a futura revisão do tomo 4 (Etapa 1C2), que não foi iniciada e depende de autorização própria.",
+    "aprovacao": {
+     "data": "2026-12-12",
+     "decisao": "Execução das correções de pontuação aprovada pelo responsável e considerada encerrada: v27, v43-pt2 e v55 corretas; v43-pt1 correta, com ressalva tipográfica.",
+     "ressalva": "Em v43-pt1, 1883 imprime «enfant; mais» e o texto final tem «enfant ; mais»: o espaçamento tipográfico do texto de trabalho foi preservado. Isso não altera o sinal de pontuação, mas impede uma reprodução tipográfica absolutamente literal. Não reabre a execução, desde que o registro deixe claro que a política preserva o espaçamento tipográfico geral do projeto (ver «espacamento»)."
+    }
    }
   }
  ]

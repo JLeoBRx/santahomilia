@@ -265,6 +265,8 @@ describe('Vianney, Etapa 1: catálogo e texto francês', () => {
     assert.match(texto('v77'), /d’un voisin se prêtera/);
     const pol = REG.decisoes.find((d) => d.id === 'V11').politica_de_pontuacao;
     assert.equal(pol.opcao, 1);
+    assert.match(pol.espacamento, /preserva o espaçamento tipográfico geral do projeto/);
+    assert.match(pol.aprovacao.ressalva, /enfant ; mais/);
     assert.deepEqual(pol.aplicadas, ['v27-pt1', 'v43-pt1', 'v43-pt2', 'v55-pt1']);
     assert.deepEqual(pol.adiadas.map((a) => a.sermao), ['v01', 'v04', 'v21', 'v28', 'v42', 'v71', 'v76', 'v77']);
   });
