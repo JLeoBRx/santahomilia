@@ -239,7 +239,119 @@
       "Mesmo método do tomo 3.",
       "Já conhecidos: epígrafes de v68 («!6») e v76 («!2»); estrutura de v64 §16 e v74 §9/§10.",
       "Relatório RELATORIO-TOMO4.md; parar para aprovação."
-     ]
+     ],
+     "tarefas": {
+      "registrada_em": "2026-12-12",
+      "uso": "O responsável aciona as tarefas por intervalo (por exemplo, «faça da 1C2-03 até a 1C2-08»). Cada tarefa depende das anteriores e termina com commit e push no ramo de trabalho (claude/vianney-etapa0), para que se possa parar entre duas tarefas sem nada pela metade. Nenhuma toca em main nem publica nada.",
+      "situacao": "Registrada a pedido do responsável; a 1C2 não foi iniciada. A 1C2-01 só começa quando o responsável a acionar: acioná-la já vale como autorização para começar a 1C2.",
+      "blocos": [
+       {
+        "bloco": "Abertura",
+        "tarefas": [
+         {
+          "id": "1C2-01",
+          "nome": "Abertura",
+          "descricao": "Confirmar que o ramo está limpo e que a suíte de testes passa. Registrar no registro editorial o início da 1C2, com a data da autorização do responsável. Acionar esta tarefa já vale como autorização para começar a 1C2."
+         },
+         {
+          "id": "1C2-02",
+          "nome": "Levantamento das diferenças",
+          "descricao": "Alinhar os 16 sermões de 1883 (v64–v79) com a digitalização, separar o ruído do OCR e montar as folhas de conferência com os recortes. Verificar que os 99 parênteses já repostos não aparecem como diferença. Resultado: o número real de diferenças a conferir, que hoje é só estimado."
+         }
+        ]
+       },
+       {
+        "bloco": "Conferência do texto (cada diferença vista na imagem)",
+        "tarefas": [
+         {
+          "id": "1C2-03",
+          "nome": "Primeira passada",
+          "descricao": "Conferir e decidir cada diferença: leitura de 1883 aplicada, mantido, resolvido junto com outra ou em dúvida. Arquivo: decisoes-tomo4.tsv."
+         },
+         {
+          "id": "1C2-04",
+          "nome": "Aplicação da primeira passada",
+          "descricao": "Aplicar as decisões e gravar registro-tomo4.json. Verificar que nenhum parêntese de 1883 nem nenhuma chamada de nota foi tocado."
+         },
+         {
+          "id": "1C2-05",
+          "nome": "Segunda passada",
+          "descricao": "Trocas curtas entre palavras reais: singular/plural, le/les, concordâncias. Arquivos: decisoes-tomo4-b.tsv e o registro correspondente."
+         },
+         {
+          "id": "1C2-06",
+          "nome": "Números de seção e estrutura",
+          "descricao": "Conferir um a um os números de seção (I., II., 1°…). Tratar a estrutura de v64 §16 e de v74 §9/§10 e as epígrafes de v68 («!6») e v76 («!2»)."
+         },
+         {
+          "id": "1C2-07",
+          "nome": "Divergências adiadas da V11",
+          "descricao": "v71: epígrafe «XIXX». v76: «ô» × «oh !». v77: a vírgula de «d’un voisin, se prêtera». Aplicar as regras aprovadas: palavras e pontuação de 1883, sem restaurar hífens nem maiúsculas. Antes desta tarefa, é preciso a decisão do responsável sobre as referências das epígrafes (v71)."
+         },
+         {
+          "id": "1C2-08",
+          "nome": "Revisão dos registros",
+          "descricao": "Procurar leituras do OCR aplicadas por engano, como o «(liés» do tomo 2, e corrigir o que for achado, com registro."
+         }
+        ]
+       },
+       {
+        "bloco": "Notas e cabeçalhos",
+        "tarefas": [
+         {
+          "id": "1C2-09",
+          "nome": "Notas de 1883 (V3)",
+          "descricao": "Os rodapés e as «Notes» do fim do volume passam a ter o texto de 1883; acrescentar as que faltarem. Arquivo: notas-tomo4.json."
+         },
+         {
+          "id": "1C2-10",
+          "nome": "Cabeçalhos de 1883 (V4)",
+          "descricao": "Os 16 sermões passam a ter o cabeçalho de 1883; o de 1893 vai para o catálogo."
+         },
+         {
+          "id": "1C2-11",
+          "nome": "Notas sem chamada",
+          "descricao": "Notas sem chamada (v64, v69, v75, v76, v79) e notas emendadas em outra. Recolocar a chamada só onde há vestígio no texto; o resto fica para a 1C3."
+         },
+         {
+          "id": "1C2-12",
+          "nome": "Origem das notas (V10)",
+          "descricao": "Marcar cada nota dos 22 sermões do tomo 4 como de 1883, de 1893 ou do projeto. Os 6 inéditos (v80–v85) ficam com todas as notas como de 1893, com a ressalva V1. Procurar também notas de 1893 com comentário alheio à obra, como o de v21."
+         }
+        ]
+       },
+       {
+        "bloco": "Fechamento",
+        "tarefas": [
+         {
+          "id": "1C2-13",
+          "nome": "Catálogo e medida final",
+          "descricao": "Atualizar as contagens e o estado da revisão no catálogo e a linha @conferencia dos arquivos. Medir automaticamente as diferenças com 1883 antes e depois da revisão; cada diferença restante precisa ter explicação."
+         },
+         {
+          "id": "1C2-14",
+          "nome": "Testes e diffs",
+          "descricao": "Estender os testes ao tomo 4 e rodar a suíte completa. Conferir os diffs: palavras mudadas só onde houve decisão; parênteses, chamadas e camada de 1893 preservados."
+         },
+         {
+          "id": "1C2-15",
+          "nome": "Relatório",
+          "descricao": "Escrever RELATORIO-TOMO4.md e uma página com os recortes, atualizar o registro editorial (o que foi feito e as pendências para a 1C3) e fazer commit e push."
+         },
+         {
+          "id": "1C2-16",
+          "nome": "Parada para a aprovação do responsável",
+          "descricao": "Depois da avaliação do responsável, registrar a aprovação e as ressalvas, como na 1C1."
+         }
+        ]
+       }
+      ],
+      "paradas_obrigatorias": [
+       "Antes da 1C2-07, se a regra de v71 (referências das epígrafes) ainda não estiver decidida.",
+       "Se algum item ficar em dúvida, para decisão do responsável.",
+       "Na 1C2-16."
+      ]
+     }
     },
     "1C3": {
      "nome": "Fechamento da Etapa 1",
@@ -332,6 +444,12 @@
    "origem": "Avaliação do relatório das correções de pontuação",
    "decisao": "O responsável aprovou a execução das correções de pontuação (v27, v43 duas, v55) e a considerou encerrada, com uma ressalva tipográfica em v43-pt1: o espaço antes de «;» segue o costume do projeto, não a impressão de 1883. A 1C2 continua não iniciada; nenhuma publicação.",
    "alteracoes": "registro-editorial.json (V11.politica_de_pontuacao: «espacamento» e «aprovacao»); RELATORIO-PARENTESES.md (aprovação e ressalva). Texto não alterado."
+  },
+  {
+   "data": "2026-12-12",
+   "origem": "Plano da Etapa 1C2",
+   "decisao": "A pedido do responsável, registrada a sequência numerada da 1C2 (16 tarefas em quatro blocos: abertura, conferência do texto, notas e cabeçalhos, fechamento), para acionamento por intervalo. A 1C2 não foi iniciada; a 1C2-01 aguarda ser acionada.",
+   "alteracoes": "registro-editorial.json (etapa_1.subetapas.1C2.tarefas). Texto não alterado. Nada publicado."
   }
  ],
  "decisoes": [
