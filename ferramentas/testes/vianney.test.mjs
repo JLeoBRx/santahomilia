@@ -327,12 +327,20 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     for (const k of ['1C1', '1C2', '1C3']) assert.ok(REG.etapas.etapa_1.subetapas[k], k);
     assert.match(REG.etapas.etapa_1.subetapas['1C1'].estado, /^aprovada/);
     assert.match(REG.etapas.etapa_1.subetapas['1C1'].aprovacao.limite, /não substituem a verificação filológica/);
-    assert.equal(REG.etapas.etapa_1.subetapas['1C2'].estado, 'pendente');
-    // sequência numerada da 1C2 (registrada em 12/12/2026; a 1C2 não foi iniciada)
-    const T2 = REG.etapas.etapa_1.subetapas['1C2'].tarefas;
+    // 1C2 iniciada em 12/12/2026 (1C2-01), segundo a sequência numerada registrada no mesmo dia
+    const C2 = REG.etapas.etapa_1.subetapas['1C2'];
+    assert.match(C2.estado, /^em andamento: iniciada em 2026-12-12/);
+    assert.equal(C2.inicio.data, '2026-12-12');
+    assert.match(C2.inicio.plano, /16 tarefas em quatro blocos/);
+    assert.match(C2.inicio.decisoes_ja_tomadas, /V12/);
+    const T2 = C2.tarefas;
     assert.deepEqual(T2.blocos.map((b) => b.bloco), ['Abertura', 'Conferência do texto (cada diferença vista na imagem)', 'Notas e cabeçalhos', 'Fechamento']);
     assert.deepEqual(T2.blocos.flatMap((b) => b.tarefas.map((t) => t.id)), Array.from({ length: 16 }, (_, i) => `1C2-${String(i + 1).padStart(2, '0')}`));
-    assert.match(T2.situacao, /a 1C2 não foi iniciada/);
+    assert.match(T2.situacao, /^Iniciada em 2026-12-12/);
+    assert.equal(T2.andamento[0].tarefa, '1C2-01');
+    assert.equal(T2.andamento[0].estado, 'concluída');
+    // nenhuma tarefa além das autorizadas (1C2-01 e 1C2-02) foi iniciada
+    assert.deepEqual(T2.andamento.map((a) => a.tarefa), ['1C2-01', '1C2-02']);
     // V12: decidida para a 1C2-07, ainda não aplicada (v71 continua como no texto de trabalho)
     const v12 = REG.decisoes.find((d) => d.id === 'V12');
     assert.match(v12.decisao, /«\(Lévit\., xix, 2\.\)»/);

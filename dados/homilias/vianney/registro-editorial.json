@@ -122,7 +122,7 @@
   },
   "etapa_1": {
    "nome": "Texto francês dos 85 sermões e conferência com a edição de 1883",
-   "estado": "em andamento: tomos 1 (1A), 2 (1B) e 3 (1C1) revistos pela edição de 1883 e aprovados; parênteses de 1883 repostos nos quatro tomos (decisão V11); tomo 4 (1C2) e fechamento (1C3) pendentes",
+   "estado": "em andamento: tomos 1 (1A), 2 (1B) e 3 (1C1) revistos pela edição de 1883 e aprovados; parênteses de 1883 repostos nos quatro tomos (decisão V11); tomo 4 (1C2) iniciado em 2026-12-12 (tarefas 1C2-01 e 1C2-02 autorizadas); fechamento (1C3) pendente",
    "iniciada_em": "2026-11-30",
    "autorizacao": "O responsável autorizou a Etapa 1 em 30/11/2026: montar o texto francês de referência dos 85 sermões e corrigir o sumário (de 75 para 85).",
    "feito": [
@@ -138,7 +138,7 @@
     "14 sermões têm nota de rodapé sem chamada ou chamada sem nota na transcrição (lista em COLACAO.md); nada foi perdido: as notas sem chamada ficam no fim do sermão.",
     "A edição de 1883 imprime entre parênteses muitas palavras do corpo do texto. Segundo o seu prefácio (tomo 1, p. 15 do PDF), em determinados casos os parênteses indicam a palavra que faltava nas frases incompletas dos manuscritos («on a indiqué le mot absent, que l’on a écrit entre parenthèses»). O texto de trabalho (transcrição da edição de 1893) não tem a maior parte desses parênteses; sem uma digitalização de 1893 não se sabe se eles faltam na própria edição de 1893 ou só na transcrição. Repostos nos quatro tomos pela decisão V11: 1.287 achados e conferidos na imagem (163, 679, 346, 99), 109 já estavam no texto, 4 parênteses sem par em 1883 reproduzidos como impressos, com nota do projeto (opção b, decisão do responsável). Relatório em revisao-1883/RELATORIO-PARENTESES.md."
    ],
-   "pendente": "Divergências vistas na passada V11 e adiadas pela política de pontuação (opção 1, 12/12/2026): v01, v04, v21, v28 e v42 para a revisão lexical e ortográfica (1C3); v71, v76 e v77, do tomo 4, para a 1C2 (decisoes.V11.politica_de_pontuacao); autorização da 1C2 (tomo 4) — não iniciada, aguarda confirmação do responsável; depois 1C3 (fechamento), com aprovação do responsável. Os 8 inéditos de 1893 ficam com a ressalva V1. Publicação (main) aguarda autorização; nada é publicado antes da conclusão da Etapa 1C e do relatório consolidado; a conferência manual final do site é etapa distinta.",
+   "pendente": "Divergências vistas na passada V11 e adiadas pela política de pontuação (opção 1, 12/12/2026): v01, v04, v21, v28 e v42 para a revisão lexical e ortográfica (1C3); v71, v76 e v77, do tomo 4, para a 1C2 (decisoes.V11.politica_de_pontuacao); 1C2 (tomo 4) iniciada em 2026-12-12, com as tarefas 1C2-01 e 1C2-02 autorizadas; as seguintes (a partir da 1C2-03) aguardam autorização do responsável; depois 1C3 (fechamento), com aprovação do responsável. Os 8 inéditos de 1893 ficam com a ressalva V1. Publicação (main) aguarda autorização; nada é publicado antes da conclusão da Etapa 1C e do relatório consolidado; a conferência manual final do site é etapa distinta.",
    "subetapas": {
     "1A": {
      "nome": "Tomo 1: leituras de 1883 aplicadas nos 20 sermões de 1883 (v01–v22, menos os inéditos v14 e v17)",
@@ -234,7 +234,25 @@
     },
     "1C2": {
      "nome": "Tomo 4: leituras de 1883 nos 16 sermões de 1883 (v64–v79) e marcação das notas dos 6 inéditos (v80–v85, ressalva V1)",
-     "estado": "pendente",
+     "estado": "em andamento: iniciada em 2026-12-12 por autorização formal do responsável; tarefas autorizadas nesta execução: 1C2-01 e 1C2-02 (a próxima autorização prevista é a das tarefas 1C2-03 a 1C2-08)",
+     "inicio": {
+      "data": "2026-12-12",
+      "autorizacao": "O responsável autorizou formalmente, em 12/12/2026, o início da Etapa 1C2 (tomo 4), restrito às tarefas 1C2-01 (abertura) e 1C2-02 (levantamento das diferenças). Não autoriza a 1C2-03 nem tarefas dos outros três blocos; ao fim das duas tarefas o trabalho para à espera da avaliação do responsável.",
+      "verificacoes_de_abertura": {
+       "ramo": "claude/vianney-etapa0",
+       "arvore": "limpa (nenhuma alteração pendente); HEAD 77c0be7, igual ao do servidor",
+       "testes": "suíte completa (node --test ferramentas/testes/*.test.mjs): 529 testes em 33 grupos, 529 passam, 0 falham, 0 cancelados, 0 ignorados",
+       "main": "fd25af3 no servidor, sem nenhum commit deste ramo"
+      },
+      "plano": "A 1C2 segue o plano numerado de 16 tarefas em quatro blocos registrado em tarefas.blocos (Abertura: 1C2-01 e 1C2-02; Conferência do texto: 1C2-03 a 1C2-08; Notas e cabeçalhos: 1C2-09 a 1C2-12; Fechamento: 1C2-13 a 1C2-16), com as paradas obrigatórias de tarefas.paradas_obrigatorias.",
+      "decisoes_ja_tomadas": "V12 (v71): restaurar integralmente a referência de 1883, «(Lévit., xix, 2.)», depois de conferida a imagem; aplicação reservada à tarefa 1C2-07 (tarefas.decisoes_registradas).",
+      "criterios": [
+       "A edição de 1883 é a referência documental.",
+       "A camada de 1893 é preservada.",
+       "Nas tarefas 1C2-01 e 1C2-02 não há correção textual, nem restauração de notas ou cabeçalhos; as leituras do texto de trabalho ficam como estão até a conferência individual (1C2-03).",
+       "Nada é publicado; não há deploy nem merge em main."
+      ]
+     },
      "plano": [
       "Mesmo método do tomo 3.",
       "Já conhecidos: epígrafes de v68 («!6») e v76 («!2»); estrutura de v64 §16 e v74 §9/§10.",
@@ -243,7 +261,7 @@
      "tarefas": {
       "registrada_em": "2026-12-12",
       "uso": "O responsável aciona as tarefas por intervalo (por exemplo, «faça da 1C2-03 até a 1C2-08»). Cada tarefa depende das anteriores e termina com commit e push no ramo de trabalho (claude/vianney-etapa0), para que se possa parar entre duas tarefas sem nada pela metade. Nenhuma toca em main nem publica nada.",
-      "situacao": "Registrada a pedido do responsável; a 1C2 não foi iniciada. A 1C2-01 só começa quando o responsável a acionar: acioná-la já vale como autorização para começar a 1C2.",
+      "situacao": "Iniciada em 2026-12-12 por autorização do responsável (inicio). Antes disso, esta sequência foi registrada a pedido do responsável sem que a 1C2 fosse iniciada (histórico, «Plano da Etapa 1C2»). Estado de cada tarefa em tarefas.andamento.",
       "blocos": [
        {
         "bloco": "Abertura",
@@ -358,6 +376,19 @@
         "data": "2026-12-12",
         "resumo": "v71: restaurar integralmente a referência de 1883, «(Lévit., xix, 2.)», depois de conferida a imagem. Com isso, a parada prevista antes da 1C2-07 por falta da regra de v71 deixa de ser necessária; a conferência na imagem continua obrigatória."
        }
+      ],
+      "andamento": [
+       {
+        "tarefa": "1C2-01",
+        "estado": "concluída",
+        "data": "2026-12-12",
+        "resultado": "Ramo claude/vianney-etapa0 confirmado e limpo; suíte completa com 529 testes, todos passando; início da 1C2 registrado (inicio)."
+       },
+       {
+        "tarefa": "1C2-02",
+        "estado": "autorizada, em execução",
+        "data": "2026-12-12"
+       }
       ]
      }
     },
@@ -464,6 +495,12 @@
    "origem": "Decisão V12 (v71, referência da epígrafe)",
    "decisao": "O responsável decidiu restaurar integralmente a referência de 1883 de v71, «(Lévit., xix, 2.)» (abreviatura, numeração romana, pontuação e parênteses), desde que a imagem confirme a leitura; registrada para a tarefa 1C2-07. Não é autorização para iniciar a revisão do tomo 4.",
    "alteracoes": "registro-editorial.json (decisão V12; 1C2.tarefas.decisoes_registradas; V11.politica_de_pontuacao.adiadas, v71); RELATORIO-PARENTESES.md (linha de v71). Texto não alterado. Nada publicado."
+  },
+  {
+   "data": "2026-12-12",
+   "origem": "Etapa 1C2, tarefa 1C2-01 (abertura)",
+   "decisao": "O responsável autorizou formalmente o início da Etapa 1C2 (tomo 4), restrito às tarefas 1C2-01 e 1C2-02. Abertura: ramo claude/vianney-etapa0 limpo, 529 testes passando. A 1C2 segue o plano de 16 tarefas em quatro blocos; a decisão V12 (v71) fica reservada à 1C2-07.",
+   "alteracoes": "registro-editorial.json (etapa_1.estado, etapa_1.pendente, 1C2.estado, 1C2.inicio, 1C2.tarefas.situacao, 1C2.tarefas.andamento). Texto não alterado. Nada publicado."
   }
  ],
  "decisoes": [
