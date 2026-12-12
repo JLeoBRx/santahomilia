@@ -1,0 +1,9 @@
+# Política de pontuação (opção 1), aprovada pelo responsável em 12/12/2026, no fechamento da decisão V11.
+# Só as correções de pontuação autorizadas (tomos 1–3), cada uma conferida na imagem da página de 1883.
+# Colunas: id, item da passada dos parênteses (V11), página do PDF de 1883, trecho antes, leitura de 1883,
+# trecho depois, motivo. Aplicadas por ferramentas/homilias/vianney/parenteses_1883.py pontuacao.
+# Os espaços seguem o costume do texto de trabalho (espaço antes de «;»); grafia e maiúsculas não mudam.
+v27-pt1	v27-p008	96	Nous (devons, nous) exciter	Nous (devons nous) exciter	Nous (devons nous) exciter	pontuação interna ao parêntese: 1883 imprime «(devons nous)», sem vírgula; a vírgula vinha do texto de trabalho
+v43-pt1	v43-p011	435	cet enfant, ; mais	cet enfant; mais	cet enfant ; mais	pontuação textual: 1883 imprime «enfant; mais», só com o ponto e vírgula; o texto de trabalho tinha vírgula e ponto e vírgula juntos. A vírgula sai; o espaço antes de «;» segue o costume do texto de trabalho
+v43-pt2	v43-p021	444	(je ne veux pas dire qu’il ne faut	(je ne veux pas dire, qu’il ne faut	(je ne veux pas dire, qu’il ne faut	pontuação interna ao parêntese longo: 1883 imprime «dire, qu’il», com vírgula (no fim da linha); a vírgula fica no mesmo ponto, dentro do parêntese
+v55-pt1	v55-p001	229	(S Matth., V, 8.)	(S. Matth., v, 8.)	(S. Matth., V, 8.)	pontuação da referência da epígrafe: 1883 imprime «(S. Matth., v, 8.)», com ponto depois de «S». O ponto entra; a maiúscula «V» do texto de trabalho fica, porque a regra não restaura maiúsculas (o «v» minúsculo de 1883 não é aplicado)

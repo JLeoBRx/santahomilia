@@ -1614,6 +1614,10 @@
     "registro": "revisao-1883/parenteses-tomo2.json",
     "repostos": 23,
     "ja_presentes": 1
+   },
+   "pontuacao_1883": {
+    "registro": "revisao-1883/pontuacao-1883.json",
+    "correcoes": 1
    }
   },
   {
@@ -2606,6 +2610,10 @@
     "registro": "revisao-1883/parenteses-tomo2.json",
     "repostos": 23,
     "ja_presentes": 1
+   },
+   "pontuacao_1883": {
+    "registro": "revisao-1883/pontuacao-1883.json",
+    "correcoes": 2
    }
   },
   {
@@ -3341,6 +3349,10 @@
     "registro": "revisao-1883/parenteses-tomo3.json",
     "repostos": 31,
     "ja_presentes": 1
+   },
+   "pontuacao_1883": {
+    "registro": "revisao-1883/pontuacao-1883.json",
+    "correcoes": 1
    }
   },
   {

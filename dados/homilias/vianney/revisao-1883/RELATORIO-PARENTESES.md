@@ -34,7 +34,7 @@ O prefácio de 1883 (tomo 1, p. 15 do PDF) diz: «Un grand nombre de phrases ét
    - dois itens não mexem no mesmo ponto.
 5. **Registro** (`parenteses-tomoN.json`). Para cada item: tomo (no nome do arquivo), sermão, bloco, página do PDF de 1883, leitura do OCR, ação, trecho **antes** (texto de trabalho), trecho **depois** (como ficou) e motivo. O catálogo registra por sermão os parênteses repostos e os que já estavam (`parenteses_1883`).
 
-### Critério de pontuação
+### Critério de pontuação usado na passada (11/12/2026)
 
 - **Seguem 1883:** os parênteses e a pontuação colada a eles por dentro, por exemplo «(à moi.)», «(du moins en apparence,)», «(inspirait.)», «(pendant les offices ?)».
   - Quando essa pontuação de 1883 substitui a do texto de trabalho no mesmo ponto, fica a de 1883. São dois casos, conferidos na imagem: v01 «malheur à moi ! Une pierre» passou a «malheur (à moi.) Une pierre»; v03 «priez aussi,du moins…» passou a «priez aussi, (du moins … devoirs.)». Nesse caso o texto de trabalho tinha só o parêntese de fechamento.
@@ -45,6 +45,18 @@ O prefácio de 1883 (tomo 1, p. 15 do PDF) diz: «Un grand nombre de phrases ét
   - Ficam listadas abaixo para decisão ou para a 1C3.
 - **Pontuação de fora:** a do texto de trabalho, antes e depois dos parênteses, foi mantida.
 - **Espaços:** o texto de trabalho põe espaço antes de «?», «!», «;» e «:»; esse costume foi mantido.
+
+### Política de pontuação aprovada depois da passada (opção 1, 12/12/2026)
+
+Depois da passada, o responsável aprovou a opção 1 entre as três apresentadas. A regra é:
+
+- seguir a edição de 1883 na pontuação textual;
+- seguir 1883 na pontuação interna aos parênteses, inclusive na posição dos sinais;
+- não restaurar automaticamente hífens, capitalização ou particularidades ortográficas;
+- manter a revisão lexical e ortográfica separada;
+- não fazer harmonizações conjecturais nem correções silenciosas.
+
+A fidelidade documental à edição de 1883 continua sendo a prioridade. Hífens e maiúsculas ficam fora porque a revisão das palavras dos tomos 1–3 não aplicou nenhuma diferença só de hífen (o texto tem 69 «non seulement» sem hífen): restaurá-los só dentro dos parênteses deixaria a grafia desigual. Foram aplicadas só as quatro correções autorizadas (seção «Correções de pontuação de 1883» abaixo); as demais divergências ficaram adiadas.
 
 ## Resultado: parênteses achados e conferidos
 
@@ -97,22 +109,37 @@ O sinal foi reproduzido exatamente onde 1883 o imprime, e nada mais mudou no tre
 - **v48.** O item anterior do mesmo sermão (2°) tem «l’absolution (à ceux)», fechado, e foi reposto como par.
 - **v45.** O espaço depois do sinal é o da impressão («d’) un an»).
 
-## Diferenças vistas durante a passada (não aplicadas)
+## Diferenças vistas durante a passada
 
-Diferenças de palavras, grafia ou pontuação percebidas nas imagens durante a conferência dos parênteses. Não são parênteses, por isso ficaram fora desta passada. Ficam para a 1C3 ou para decisão.
+Diferenças de palavras, grafia ou pontuação percebidas nas imagens durante a conferência dos parênteses. Não são parênteses, por isso ficaram fora desta passada e foram listadas para a 1C3 ou para decisão. Em 12/12/2026, pela política de pontuação (opção 1), quatro foram aplicadas, cada uma conferida de novo na imagem (marcadas «aplicada»); as outras continuam adiadas (marcadas «adiada»).
 
-- v01 (tomo 1, aprovado): 1883 «où vous (serez) la victime de ma colère»; texto de trabalho «les victimes».
-- v21: 1883 «(non-seulement)», com hífen; texto de trabalho «non seulement».
-- v27: 1883 «Nous (devons nous) exciter», sem vírgula; texto de trabalho «devons, nous».
-- v28: 1883 «(non-)seulement», com hífen dentro do parêntese; texto de trabalho «non seulement». Ficou «(non) seulement».
-- v42: 1883 «croyez-(vous que)», com hífen; texto de trabalho «croyez vous que».
-- v43: o texto de trabalho tem «enfant, ; mais» (vírgula e ponto e vírgula); 1883 «enfant; mais».
-- v43: 1883 «dire, qu’il», com vírgula, dentro do parêntese longo; texto de trabalho «dire qu’il».
-- v55: epígrafe, 1883 «(S. Matth., v, 8.)»; texto de trabalho «(S Matth., V, 8.)».
-- v71: epígrafe, 1883 «(Lévit., xix, 2.)»; texto de trabalho «XIXX» (tomo 4: entra na 1C2).
-- v76: 1883 «(divine), ô qu’elle»; texto de trabalho «(divine), oh ! qu’elle» (tomo 4).
-- v77: 1883 «d’un voisin, se prêtera», dentro do parêntese longo; texto de trabalho sem a vírgula (tomo 4).
-- v04 (item F): a referência «(Dan. IV, 24).» está no corpo de 1883; no texto de trabalho ela é a nota de 1893 [^4]. A camada de 1893 foi preservada. O parêntese solto do texto de trabalho («aumône [^4]). ”») fica para a 1C3.
+- v01 (tomo 1, aprovado): 1883 «où vous (serez) la victime de ma colère»; texto de trabalho «les victimes». **Adiada:** divergência textual, para a revisão lexical (1C3).
+- v21: 1883 «(non-seulement)», com hífen; texto de trabalho «non seulement». **Adiada:** hífen, não restaurado automaticamente (revisão ortográfica).
+- v27: 1883 «Nous (devons nous) exciter», sem vírgula; texto de trabalho «devons, nous». **Aplicada** (v27-pt1): ficou «Nous (devons nous) exciter».
+- v28: 1883 «(non-)seulement», com hífen dentro do parêntese; texto de trabalho «non seulement». Ficou «(non) seulement». **Adiada:** hífen, não restaurado automaticamente (revisão ortográfica).
+- v42: 1883 «croyez-(vous que)», com hífen; texto de trabalho «croyez vous que». **Adiada:** hífen, não restaurado automaticamente (revisão ortográfica).
+- v43: o texto de trabalho tem «enfant, ; mais» (vírgula e ponto e vírgula); 1883 «enfant; mais». **Aplicada** (v43-pt1): ficou «enfant ; mais».
+- v43: 1883 «dire, qu’il», com vírgula, dentro do parêntese longo; texto de trabalho «dire qu’il». **Aplicada** (v43-pt2): ficou «(je ne veux pas dire, qu’il».
+- v55: epígrafe, 1883 «(S. Matth., v, 8.)»; texto de trabalho «(S Matth., V, 8.)». **Aplicada** (v55-pt1), só a pontuação: ficou «(S. Matth., V, 8.)»; a maiúscula «V» não foi trocada.
+- v71: epígrafe, 1883 «(Lévit., xix, 2.)»; texto de trabalho «XIXX» (tomo 4: entra na 1C2). **Adiada:** tomo 4.
+- v76: 1883 «(divine), ô qu’elle»; texto de trabalho «(divine), oh ! qu’elle» (tomo 4). **Adiada:** tomo 4.
+- v77: 1883 «d’un voisin, se prêtera», dentro do parêntese longo; texto de trabalho sem a vírgula (tomo 4). **Adiada:** fica para a revisão do tomo 4 (Etapa 1C2).
+- v04 (item F): a referência «(Dan. IV, 24).» está no corpo de 1883; no texto de trabalho ela é a nota de 1893 [^4]. A camada de 1893 foi preservada. O parêntese solto do texto de trabalho («aumône [^4]). ”») fica para a 1C3. **Adiada:** referência bíblica e chamada de nota (1C3).
+
+## Correções de pontuação de 1883 (opção 1)
+
+Aplicadas em 12/12/2026, depois da aprovação da política de pontuação. Antes de cada uma, o trecho foi localizado no texto e a leitura de 1883 foi conferida de novo na imagem da página, também num recorte ampliado. Registro em `pontuacao-1883.json`; decisões em `pontuacao-1883.tsv`.
+
+| id | sermão | página (PDF) | antes | 1883 | depois |
+|---|---|---:|---|---|---|
+| v27-pt1 | v27 | 96 | Nous (devons, nous) exciter | Nous (devons nous) exciter | Nous (devons nous) exciter |
+| v43-pt1 | v43 | 435 | cet enfant, ; mais | cet enfant; mais | cet enfant ; mais |
+| v43-pt2 | v43 | 444 | (je ne veux pas dire qu’il ne faut | (je ne veux pas dire, qu’il ne faut | (je ne veux pas dire, qu’il ne faut |
+| v55-pt1 | v55 | 229 | (S Matth., V, 8.) | (S. Matth., v, 8.) | (S. Matth., V, 8.) |
+
+- **Só pontuação.** Cada troca é um único sinal: duas vírgulas tiradas (v27, v43-pt1), uma vírgula posta (v43-pt2) e um ponto posto (v55). A ferramenta recusa a troca se mudar letras, maiúsculas, hífens, apóstrofos, algarismos ou chamadas de nota.
+- **Espaços e maiúsculas.** Seguem o texto de trabalho, como manda a regra. Em v43-pt1 fica o espaço antes de «;», como em todo o texto. Em v55 fica «V»; o «v» minúsculo de 1883 não foi aplicado.
+- **O que não mudou.** As notas e chamadas de nota desses sermões ficaram iguais; a camada de 1893 não foi tocada. Os registros dos parênteses (`parenteses-tomoN.json`) ficaram como estavam: o «depois» de v27-p008, v43-p011 e v43-p021 é o trecho logo depois da passada dos parênteses, antes desta correção.
 
 ## Nota metodológica para o site (texto proposto)
 
@@ -130,5 +157,6 @@ Para usar quando houver publicação. Nada foi alterado no site.
 
 - `parenteses-tomo1.tsv` … `parenteses-tomo4.tsv`: decisões.
 - `parenteses-tomo1.json` … `parenteses-tomo4.json`: registro.
-- `../catalogo.json`: campo `parenteses_1883` de cada sermão de 1883.
-- `ferramentas/homilias/vianney/parenteses_1883.py`: levantamento, segundo OCR e aplicação.
+- `pontuacao-1883.tsv` e `pontuacao-1883.json`: decisões e registro das correções de pontuação (opção 1).
+- `../catalogo.json`: campo `parenteses_1883` de cada sermão de 1883; campo `pontuacao_1883` de v27, v43 e v55.
+- `ferramentas/homilias/vianney/parenteses_1883.py`: levantamento, segundo OCR, aplicação dos parênteses e das correções de pontuação (`pontuacao`, depois de `aplicar`).

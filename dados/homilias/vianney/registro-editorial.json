@@ -138,7 +138,7 @@
     "14 sermões têm nota de rodapé sem chamada ou chamada sem nota na transcrição (lista em COLACAO.md); nada foi perdido: as notas sem chamada ficam no fim do sermão.",
     "A edição de 1883 imprime entre parênteses muitas palavras do corpo do texto. Segundo o seu prefácio (tomo 1, p. 15 do PDF), em determinados casos os parênteses indicam a palavra que faltava nas frases incompletas dos manuscritos («on a indiqué le mot absent, que l’on a écrit entre parenthèses»). O texto de trabalho (transcrição da edição de 1893) não tem a maior parte desses parênteses; sem uma digitalização de 1893 não se sabe se eles faltam na própria edição de 1893 ou só na transcrição. Repostos nos quatro tomos pela decisão V11: 1.287 achados e conferidos na imagem (163, 679, 346, 99), 109 já estavam no texto, 4 parênteses sem par em 1883 reproduzidos como impressos, com nota do projeto (opção b, decisão do responsável). Relatório em revisao-1883/RELATORIO-PARENTESES.md."
    ],
-   "pendente": "Confirmação do responsável sobre a pontuação e os hífens dentro dos parênteses de 1883 (v21, v27, v28, v42, v43, v77; lista em revisao-1883/RELATORIO-PARENTESES.md) — critério atual mantido até a resposta; autorização da 1C2 (tomo 4) — não iniciada, aguarda confirmação do responsável; depois 1C3 (fechamento), com aprovação do responsável. Os 8 inéditos de 1893 ficam com a ressalva V1. Publicação (main) aguarda autorização; nada é publicado antes da conclusão da Etapa 1C e do relatório consolidado; a conferência manual final do site é etapa distinta.",
+   "pendente": "Divergências vistas na passada V11 e adiadas pela política de pontuação (opção 1, 12/12/2026): v01, v04, v21, v28 e v42 para a revisão lexical e ortográfica (1C3); v71, v76 e v77, do tomo 4, para a 1C2 (decisoes.V11.politica_de_pontuacao); autorização da 1C2 (tomo 4) — não iniciada, aguarda confirmação do responsável; depois 1C3 (fechamento), com aprovação do responsável. Os 8 inéditos de 1893 ficam com a ressalva V1. Publicação (main) aguarda autorização; nada é publicado antes da conclusão da Etapa 1C e do relatório consolidado; a conferência manual final do site é etapa distinta.",
    "subetapas": {
     "1A": {
      "nome": "Tomo 1: leituras de 1883 aplicadas nos 20 sermões de 1883 (v01–v22, menos os inéditos v14 e v17)",
@@ -221,7 +221,8 @@
        "Repostos 1.287 (tomos 1–4: 163, 679, 346, 99); já estavam no texto 109; leituras do OCR que não eram parênteses de 1883: 32; fora da passada 1 (v04, referência que no texto de trabalho é nota de 1893); com outro item 2; sinais sem par em 1883, reproduzidos como impressos, cada um com nota do projeto (decisão do responsável, opção b): 4; em dúvida: nenhum.",
        "Decisões em revisao-1883/parenteses-tomoN.tsv; registro (sermão, bloco, página, leitura do OCR, ação, antes, depois, motivo) em revisao-1883/parenteses-tomoN.json; catalogo.json com parenteses_1883 por sermão; relatório em revisao-1883/RELATORIO-PARENTESES.md.",
        "Diferenças de palavras, grafia e pontuação vistas durante a passada: listadas no relatório, não aplicadas.",
-       "Parênteses sem par (v23-p012, v26-p009, v45-p022, v48-p025): o responsável decidiu em 11/12/2026 reproduzir o sinal como está impresso, com nota do projeto logo depois dele (opção b). As notas do projeto estão em notas-tomo2.json e notas-tomo3.json (decisão V11) e as notas desses quatro sermões foram renumeradas. Em v26, o parêntese seguinte, «(nous le verrons)», fecha-se (item v26-p010), conferido de novo na imagem."
+       "Parênteses sem par (v23-p012, v26-p009, v45-p022, v48-p025): o responsável decidiu em 11/12/2026 reproduzir o sinal como está impresso, com nota do projeto logo depois dele (opção b). As notas do projeto estão em notas-tomo2.json e notas-tomo3.json (decisão V11) e as notas desses quatro sermões foram renumeradas. Em v26, o parêntese seguinte, «(nous le verrons)», fecha-se (item v26-p010), conferido de novo na imagem.",
+       "Política de pontuação (opção 1), aprovada pelo responsável em 12/12/2026: aplicadas 4 correções de pontuação de 1883 nos tomos 2 e 3 (v27, v43 duas, v55), cada uma conferida de novo na imagem; registro em revisao-1883/pontuacao-1883.json (decisões em pontuacao-1883.tsv; ferramenta parenteses_1883.py pontuacao). Nenhuma palavra, hífen ou chamada de nota mudou; a camada de 1893 não foi tocada. As demais divergências da lista ficaram adiadas (decisoes.V11.politica_de_pontuacao)."
       ],
       "sinais_sem_par": [
        "v23-p012",
@@ -319,6 +320,12 @@
    "origem": "Decisão do responsável sobre os parênteses sem par de 1883",
    "decisao": "Opção (b) nos quatro pontos (v23, v26, v45, v48): reproduzir o sinal único como a edição de 1883 o imprime, com nota do projeto explicando que ele não tem par em 1883. A 1C2 continua não iniciada, aguardando confirmação; nenhuma publicação.",
    "alteracoes": "frances/v23, v26, v45, v48 (sinal e nota do projeto; notas renumeradas); notas-tomo2.json e notas-tomo3.json (notas_projeto, decisão V11); parenteses-tomo1..4.{tsv,json} (ação U); catalogo.json (notas, notas_por_origem, parenteses_1883.sinais_sem_par); RELATORIO-PARENTESES.md, RELATORIO-TOMO2.md, RELATORIO-TOMO3.md; ferramenta parenteses_1883.py (ação U). Nada publicado."
+  },
+  {
+   "data": "2026-12-12",
+   "origem": "Fechamento das decisões editoriais V11: política de pontuação",
+   "decisao": "O responsável aprovou a opção 1 (pontuação textual e pontuação interna aos parênteses como em 1883, inclusive na posição dos sinais; sem restaurar automaticamente hífens, maiúsculas ou grafia; revisão lexical e ortográfica separada; sem harmonizações conjecturais nem correções silenciosas) e autorizou só as correções de v27, v43 (duas) e v55. As demais divergências ficaram adiadas; a 1C2 não foi iniciada; nenhuma publicação.",
+   "alteracoes": "frances/v27, v43, v55 (quatro sinais de pontuação, conferidos na imagem); revisao-1883/pontuacao-1883.tsv e pontuacao-1883.json (novos); catalogo.json (pontuacao_1883 de v27, v43, v55); registro-editorial.json (V11.politica_de_pontuacao); RELATORIO-PARENTESES.md, RELATORIO-TOMO2.md, RELATORIO-TOMO3.md; ferramenta parenteses_1883.py (pontuacao); testes. Os registros dos parênteses (parenteses-tomoN.json e .tsv) não foram alterados. Nada publicado."
   }
  ],
  "decisoes": [
@@ -398,7 +405,80 @@
    "questao": "Parênteses da edição de 1883 que o texto de trabalho (transcrição da edição de 1893) não tem. Segundo o prefácio de 1883 (tomo 1, p. 15 do PDF), em determinados casos os parênteses indicam a palavra que faltava nas frases incompletas dos manuscritos.",
    "decisao": "Repor a pontuação e os parênteses que efetivamente aparecem na edição de 1883, nos quatro tomos, como afirmação documental: não se afirma que toda palavra entre parênteses foi necessariamente acrescentada pelos editores. Conferir cada ocorrência na imagem, sem confiar só na contagem automática; registrar tomo, sermão, página, expressão anterior e expressão corrigida; preservar a camada recebida de 1893 sem alterações; não retirar parênteses por suspeita de serem apartes do autor; não tomar a contagem estimada como quantidade definitiva antes da conferência. Passada editorial própria, separada da conferência das demais diferenças.",
    "aplicacao": "Tomos 1 a 4, nesta ordem: 1.287 parênteses repostos, cada um conferido na imagem; 4 parênteses sem par em 1883 (v23, v26, v45, v48) reproduzidos como impressos, cada um com nota do projeto logo depois do sinal, por decisão do responsável de 11/12/2026 (opção b; as opções eram deixar sem o sinal, reproduzi-lo com nota ou completar o par num ponto escolhido pelo projeto). Critério de pontuação: seguem 1883 os parênteses e a pontuação colada a eles por dentro; diferenças de palavras, grafia e outra pontuação ficam listadas, não aplicadas. Registros em revisao-1883/parenteses-tomoN.json; relatório em revisao-1883/RELATORIO-PARENTESES.md.",
-   "nota_metodologica_do_site": "Texto proposto para quando houver publicação (o site não foi alterado): «Os parênteses do texto francês reproduzem os da edição de 1883. Segundo o prefácio dessa edição, os editores indicaram entre parênteses, em determinados casos, a palavra que faltava nas frases incompletas dos manuscritos («on a indiqué le mot absent, que l’on a écrit entre parenthèses»). Não se afirma que cada ocorrência, individualmente, seja um acréscimo dos editores.»"
+   "nota_metodologica_do_site": "Texto proposto para quando houver publicação (o site não foi alterado): «Os parênteses do texto francês reproduzem os da edição de 1883. Segundo o prefácio dessa edição, os editores indicaram entre parênteses, em determinados casos, a palavra que faltava nas frases incompletas dos manuscritos («on a indiqué le mot absent, que l’on a écrit entre parenthèses»). Não se afirma que cada ocorrência, individualmente, seja um acréscimo dos editores.»",
+   "politica_de_pontuacao": {
+    "data": "2026-12-12",
+    "opcao": 1,
+    "decisao": "Aprovada pelo responsável a opção 1 (das três apresentadas: 1, pontuação de 1883 sem hífens nem maiúsculas; 2, tudo como em 1883 dentro dos parênteses, hífens incluídos; 3, deixar tudo para as etapas seguintes).",
+    "regra": [
+     "Seguir a edição de 1883 na pontuação textual.",
+     "Seguir 1883 na pontuação interna aos parênteses, inclusive na posição dos sinais.",
+     "Não restaurar automaticamente hífens, capitalização ou particularidades ortográficas.",
+     "Manter a revisão lexical e ortográfica separada.",
+     "Não realizar harmonizações conjecturais ou correções silenciosas."
+    ],
+    "justificativa": "A fidelidade documental à edição de 1883 continua sendo a prioridade, e a decisão V11 já mandava repor «a pontuação e os parênteses que efetivamente aparecem na edição de 1883». Hífens, maiúsculas e grafia ficam fora porque a revisão das palavras dos tomos 1–3 não aplicou nenhuma diferença só de hífen (o texto tem 69 «non seulement» sem hífen): restaurá-los só dentro dos parênteses deixaria a grafia desigual. A revisão lexical e ortográfica fica numa etapa própria. Cada correção é conferida na imagem de 1883 e registrada; nada é corrigido sem registro.",
+    "aplicacao": "Só as correções de pontuação já decididas, dos tomos 1–3, cada uma conferida de novo na imagem antes de aplicada: v27 «Nous (devons, nous) exciter» → «Nous (devons nous) exciter» (p. 96 do PDF do tomo 2); v43 «cet enfant, ; mais» → «cet enfant ; mais» (p. 435); v43 «(je ne veux pas dire qu’il» → «(je ne veux pas dire, qu’il» (p. 444); v55 «(S Matth., V, 8.)» → «(S. Matth., V, 8.)» (p. 229 do PDF do tomo 3; o «v» minúsculo de 1883 não foi aplicado, pela regra das maiúsculas). Os espaços seguem o costume do texto de trabalho (espaço antes de «;»).",
+    "aplicadas": [
+     "v27-pt1",
+     "v43-pt1",
+     "v43-pt2",
+     "v55-pt1"
+    ],
+    "registro": "revisao-1883/pontuacao-1883.json (decisões em revisao-1883/pontuacao-1883.tsv; ferramenta ferramentas/homilias/vianney/parenteses_1883.py pontuacao; catálogo: campo pontuacao_1883 de v27, v43 e v55)",
+    "adiadas": [
+     {
+      "sermao": "v01",
+      "tomo": 1,
+      "o_que": "divergência textual: 1883 «où vous (serez) la victime de ma colère»; texto de trabalho «les victimes»",
+      "para": "revisão lexical (1C3)"
+     },
+     {
+      "sermao": "v04",
+      "tomo": 1,
+      "o_que": "referência bíblica e chamada de nota: «(Dan. IV, 24).» está no corpo de 1883; no texto de trabalho é a nota de 1893 [^4], com o parêntese solto «aumône [^4]).»",
+      "para": "1C3, preservando a camada de 1893"
+     },
+     {
+      "sermao": "v21",
+      "tomo": 1,
+      "o_que": "hífen: 1883 «(non-seulement)»; texto «(non seulement)»",
+      "para": "revisão ortográfica (não restaurado automaticamente)"
+     },
+     {
+      "sermao": "v28",
+      "tomo": 2,
+      "o_que": "hífen: 1883 «(non-)seulement»; texto «(non) seulement»",
+      "para": "revisão ortográfica (não restaurado automaticamente)"
+     },
+     {
+      "sermao": "v42",
+      "tomo": 2,
+      "o_que": "hífen: 1883 «croyez-(vous que)»; texto «croyez (vous que)»",
+      "para": "revisão ortográfica (não restaurado automaticamente)"
+     },
+     {
+      "sermao": "v71",
+      "tomo": 4,
+      "o_que": "epígrafe e ortografia: 1883 «(Lévit., xix, 2.)»; texto «(LÉVIT., XIXX, 2.)»",
+      "para": "1C2 (tomo 4)"
+     },
+     {
+      "sermao": "v76",
+      "tomo": 4,
+      "o_que": "1883 «(divine), ô qu’elle»; texto «(divine), oh ! qu’elle»",
+      "para": "1C2 (tomo 4)"
+     },
+     {
+      "sermao": "v77",
+      "tomo": 4,
+      "o_que": "vírgula: 1883 «d’un voisin, se prêtera», dentro do parêntese longo; texto sem a vírgula",
+      "para": "1C2 (tomo 4), na revisão do tomo"
+     }
+    ],
+    "camada_1893": "Preservada: nenhuma nota ou variante de 1893 foi alterada; as quatro correções só mexem na pontuação do corpo, e todas as chamadas de nota ficaram iguais.",
+    "tomo_4": "A v77 (e também v71 e v76) fica para a futura revisão do tomo 4 (Etapa 1C2), que não foi iniciada e depende de autorização própria."
+   }
   }
  ]
 }

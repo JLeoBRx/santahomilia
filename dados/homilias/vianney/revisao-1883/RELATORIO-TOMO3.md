@@ -92,6 +92,7 @@ O texto de trabalho é uma transcrição da edição de 1893 e não tem a maior 
 - Nenhum parêntese foi deixado de fora por parecer um aparte do autor, como «(ou du moins ils doivent savoir)», em v50.
 - No tomo 3: 374 itens conferidos; 346 parênteses repostos, 21 já estavam no texto, 5 leituras do OCR que não eram parênteses e 2 parênteses sem par em 1883 (v45, p. 25, e v48, p. 94). Os dois foram reproduzidos como impressos, cada um com nota do projeto (opção b, decidida pelo responsável em 11/12/2026).
 - Relatório da passada nos quatro tomos: `RELATORIO-PARENTESES.md`; registro: `parenteses-tomo3.json`.
+- Política de pontuação (opção 1, aprovada pelo responsável em 12/12/2026): neste tomo, só a epígrafe de v55 mudou, para «(S. Matth., V, 8.)», com o ponto de 1883 depois de «S», conferido de novo na imagem (p. 229 do PDF). A maiúscula «V» ficou, porque a regra não restaura maiúsculas. Registro em `pontuacao-1883.json`.
 
 ## Aprovação
 
@@ -105,5 +106,5 @@ Aprovada pelo responsável em 11/12/2026, com base neste relatório e nos dados 
 
 ## Pendências que seguem para 1C2 e 1C3
 
-- 1C2 (tomo 4): epígrafes de v68 («!6») e v76 («!2»); estrutura de v64 §16 e v74 §9/§10; os 6 inéditos do tomo 4 (v80–v85) só têm as notas marcadas como de 1893 (ressalva V1).
-- 1C3 (fechamento): notas sem chamada que restam (v19, v36, v52 e as do tomo 4); paragrafação; diferenças vistas na passada V11 e não aplicadas (lista em `RELATORIO-PARENTESES.md`); relatório final da Etapa 1.
+- 1C2 (tomo 4): epígrafes de v68 («!6») e v76 («!2»); divergências da passada V11 adiadas para o tomo 4 (v71, v76, v77); estrutura de v64 §16 e v74 §9/§10; os 6 inéditos do tomo 4 (v80–v85) só têm as notas marcadas como de 1893 (ressalva V1).
+- 1C3 (fechamento): notas sem chamada que restam (v19, v36, v52 e as do tomo 4); paragrafação; diferenças vistas na passada V11 e adiadas pela política de pontuação (v01, v04, v21, v28, v42; lista em `RELATORIO-PARENTESES.md`); relatório final da Etapa 1.

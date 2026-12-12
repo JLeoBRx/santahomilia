@@ -152,6 +152,8 @@ describe('Vianney, Etapa 1: catálogo e texto francês', () => {
   test('decisão V11: parênteses de 1883 nos quatro tomos, cada item conferido, com decisão, registro e catálogo', () => {
     const RD = path.join(V, 'revisao-1883');
     const acoes = new Set(['A', 'T', 'P', 'N', 'F', 'X', 'U', 'D']);
+    const PONT = ler('revisao-1883/pontuacao-1883.json').itens;
+    const semPont = (x) => x.replace(/[\s,;:.!?]/g, '');
     let repostos = 0;
     const duvida = [];
     const semPar = [];
@@ -174,7 +176,14 @@ describe('Vianney, Etapa 1: catálogo e texto francês', () => {
         const s = CAT.find((x) => x.codigo === it.sermao);
         assert.ok(s && s.tomo === tomo && !s.inedito, `${it.id}: sermão fora do tomo`);
         assert.ok(it.pagina_1883_pdf.length > 0 && 'antes' in it && 'depois' in it && it.motivo, `${it.id}: registro incompleto`);
-        if (it.acao === 'A' || it.acao === 'T' || it.acao === 'U') assert.ok(texto(it.sermao).includes(it.depois), `${it.id}: trecho não aplicado`);
+        if (it.acao === 'A' || it.acao === 'T' || it.acao === 'U') {
+          // itens cuja pontuação foi corrigida depois (opção 1, pontuacao-1883.json): só a pontuação difere
+          const pos = PONT.filter((c) => c.item_v11 === it.id);
+          if (pos.length) {
+            for (const c of pos) assert.ok(texto(it.sermao).includes(c.depois), `${it.id}: correção de pontuação ${c.id}`);
+            assert.ok(semPont(texto(it.sermao)).includes(semPont(it.depois)), `${it.id}: trecho não aplicado`);
+          } else assert.ok(texto(it.sermao).includes(it.depois), `${it.id}: trecho não aplicado`);
+        }
         if (it.acao === 'A') assert.equal(it.depois.replace(/[()]/g, ''), it.antes.replace(/[()]/g, ''), `${it.id}: muda mais que parênteses`);
         if (it.acao === 'D') duvida.push(it.id);
         if (it.acao === 'U') {
@@ -216,6 +225,48 @@ describe('Vianney, Etapa 1: catálogo e texto francês', () => {
     assert.match(v11.nota_metodologica_do_site, /Não se afirma que cada ocorrência, individualmente, seja um acréscimo dos editores/);
     assert.ok(!/comprovadamente/.test(v11.nota_metodologica_do_site));
     assert.ok(fs.existsSync(path.join(RD, 'RELATORIO-PARENTESES.md')));
+  });
+
+  test('política de pontuação (opção 1, 12/12/2026): só as correções autorizadas, conferidas na imagem e registradas', () => {
+    const R = ler('revisao-1883/pontuacao-1883.json');
+    assert.match(R._leia.join(' '), /não restaurar automaticamente hífens, maiúsculas ou particularidades ortográficas/);
+    assert.match(R._leia.join(' '), /a camada de 1893 \(notas e variantes\) não foi tocada/);
+    assert.deepEqual(R.itens.map((c) => c.id), ['v27-pt1', 'v43-pt1', 'v43-pt2', 'v55-pt1']);
+    const semPont = (x) => x.replace(/[\s,;:.!?]/g, '');
+    const v11 = new Map();
+    for (const t of [2, 3]) for (const it of ler(`revisao-1883/parenteses-tomo${t}.json`).itens) v11.set(it.id, it);
+    const porSermao = {};
+    for (const c of R.itens) {
+      const t = texto(c.sermao);
+      const s = CAT.find((x) => x.codigo === c.sermao);
+      assert.ok(s.tomo === c.tomo && c.tomo <= 3 && !s.inedito, `${c.id}: só tomos 1–3 (o tomo 4 fica para a 1C2)`);
+      assert.equal(t.split(c.depois).length, 2, `${c.id}: o trecho novo aparece uma vez`);
+      assert.ok(!t.includes(c.antes), `${c.id}: o trecho antigo continua no texto`);
+      assert.equal(semPont(c.antes), semPont(c.depois), `${c.id}: muda mais que pontuação`);
+      assert.deepEqual(c.antes.match(/\[\^[^\]]+\]/g), c.depois.match(/\[\^[^\]]+\]/g), `${c.id}: chamada de nota`);
+      // a pontuação é a de 1883; espaços e maiúsculas seguem o texto de trabalho
+      assert.equal(c.depois.replace(/\s/g, '').toLowerCase(), c.leitura_1883.replace(/\s/g, '').toLowerCase(), `${c.id}: pontuação diferente da de 1883`);
+      assert.ok(c.pagina_1883_pdf.length === 1 && c.motivo && v11.has(c.item_v11) && v11.get(c.item_v11).sermao === c.sermao, `${c.id}: registro incompleto`);
+      porSermao[c.sermao] = (porSermao[c.sermao] || 0) + 1;
+    }
+    for (const s of CAT) assert.equal(s.pontuacao_1883?.correcoes, porSermao[s.codigo], `${s.codigo}: pontuacao_1883 no catálogo`);
+    assert.match(texto('v27'), /Nous \(devons nous\) exciter/);
+    assert.match(texto('v43'), /cet enfant ; mais \(dès\) qu’il/);
+    assert.match(texto('v43'), /\(je ne veux pas dire, qu’il ne faut pas/);
+    assert.match(texto('v55'), /^\(S\. Matth\., V, 8\.\)$/m);
+    // divergências adiadas: continuam como estavam (revisão lexical e ortográfica à parte; tomo 4 na 1C2)
+    assert.match(texto('v21'), /\(non seulement\) comme/);
+    assert.match(texto('v28'), /\(non\) seulement il ne/);
+    assert.match(texto('v42'), /croyez \(vous que\) Joseph/);
+    assert.match(texto('v01'), /où vous \(serez\) les victimes de ma colère/);
+    assert.match(texto('v04'), /l’aumône \[\^4\]\)\. ”/);
+    assert.match(texto('v71'), /^\(LÉVIT\., XIXX, 2\.\)$/m);
+    assert.match(texto('v76'), /\(divine\), oh ! qu’elle/);
+    assert.match(texto('v77'), /d’un voisin se prêtera/);
+    const pol = REG.decisoes.find((d) => d.id === 'V11').politica_de_pontuacao;
+    assert.equal(pol.opcao, 1);
+    assert.deepEqual(pol.aplicadas, ['v27-pt1', 'v43-pt1', 'v43-pt2', 'v55-pt1']);
+    assert.deepEqual(pol.adiadas.map((a) => a.sermao), ['v01', 'v04', 'v21', 'v28', 'v42', 'v71', 'v76', 'v77']);
   });
 
   test('cada arquivo francês: cabeçalho do código, parágrafos numerados e notas com chamada', () => {

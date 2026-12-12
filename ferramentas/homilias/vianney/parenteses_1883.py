@@ -34,6 +34,15 @@ palavra entre parênteses foi acrescentada pelos editores.
       notas_projeto de notas-tomoN.json (decisão V11) e as notas do sermão são renumeradas por
       notas_origem.py. Nas ações P, N, F, X e D, um 2º argumento opcional dá o trecho do texto de
       trabalho, quando o trecho do item não é o ponto certo.
+
+  pontuacao
+      Política de pontuação (opção 1, decisão do responsável de 12/12/2026): aplica as correções
+      de pontuação de revisao-1883/pontuacao-1883.tsv, cada uma conferida na imagem de 1883, e grava
+      revisao-1883/pontuacao-1883.json e o campo pontuacao_1883 do catálogo. Roda depois de
+      «aplicar» (que grava os parênteses) e não mexe nos registros dos parênteses. Só aplica se o
+      trecho aparece uma vez no sermão e se a troca muda apenas pontuação e espaços (letras,
+      maiúsculas, hífens, apóstrofos, algarismos e chamadas de nota ficam iguais). Uma correção
+      já aplicada (o trecho novo está no texto e o antigo não) não é aplicada de novo.
 """
 import hashlib
 import json
@@ -583,6 +592,65 @@ def notas_do_projeto(tomo, com_notas, registro):
                 r[campo] = CHAMADA.sub(lambda m: '[^%s]' % mapas[r['sermao']].get(m.group(0)[2:-1], m.group(0)[2:-1]), r[campo])
 
 
+# ------------------------------------------------------------------ pontuação de 1883 (opção 1)
+
+PONTUACAO = re.compile(r'[\s,;:.!?]')
+
+
+def pontuacao():
+    arq_dec = os.path.join(V, 'revisao-1883', 'pontuacao-1883.tsv')
+    cat_arq = os.path.join(V, 'catalogo.json')
+    cat = json.load(open(cat_arq, encoding='utf-8'), object_pairs_hook=OrderedDict)
+    tomo_de = {s['codigo']: s['tomo'] for s in cat['sermoes']}
+    registro, erros, textos = [], [], {}
+    for linha in open(arq_dec, encoding='utf-8'):
+        linha = linha.rstrip('\n')
+        if not linha or linha.startswith('#'):
+            continue
+        iid, item_v11, pagina, de, leitura, para, motivo = linha.split('\t')
+        cod = iid.split('-')[0]
+        t = textos.get(cod) or open(os.path.join(V, 'frances', cod + '.txt'), encoding='utf-8').read()
+        if PONTUACAO.sub('', de) != PONTUACAO.sub('', para) or de == para:
+            erros.append('%s: a troca muda mais que pontuação e espaços' % iid)
+            continue
+        if CHAMADA.findall(de) != CHAMADA.findall(para):
+            erros.append('%s: a troca mexe numa chamada de nota' % iid)
+            continue
+        if t.count(de) == 1:
+            t = t.replace(de, para)
+        elif not (t.count(de) == 0 and t.count(para) == 1):
+            erros.append('%s: o trecho aparece %d vezes no sermão' % (iid, t.count(de)))
+            continue
+        textos[cod] = t
+        bloco = [b.split('\n')[0] for b in t.split('\n\n') if para in b][0]
+        registro.append(OrderedDict([('id', iid), ('tomo', tomo_de[cod]), ('sermao', cod), ('bloco', bloco),
+                                     ('pagina_1883_pdf', [int(pagina)]), ('item_v11', item_v11),
+                                     ('antes', de), ('leitura_1883', leitura), ('depois', para), ('motivo', motivo)]))
+    if erros:
+        print('\n'.join(erros))
+        sys.exit(1)
+    for cod, t in textos.items():
+        open(os.path.join(V, 'frances', cod + '.txt'), 'w', encoding='utf-8').write(t)
+    saida = OrderedDict([
+        ('_leia', [
+            'Política de pontuação (opção 1), aprovada pelo responsável em 12/12/2026, no fechamento da decisão V11: seguir a edição de 1883 na pontuação textual e na pontuação interna aos parênteses, inclusive na posição dos sinais; não restaurar automaticamente hífens, maiúsculas ou particularidades ortográficas; manter separada a revisão lexical e ortográfica; não fazer harmonizações conjecturais nem correções silenciosas.',
+            'Itens: só as correções de pontuação autorizadas (tomos 1–3), cada uma conferida na imagem da página de 1883 antes de ser aplicada. Todas tinham sido vistas na passada dos parênteses (item_v11) e listadas lá como não aplicadas.',
+            '«antes» é o trecho como estava no texto (texto de trabalho, transcrição da edição de 1893, já com os parênteses de 1883); «leitura_1883», o que a edição de 1883 imprime; «depois», o trecho como ficou. Os espaços seguem o costume do texto de trabalho (espaço antes de «;», «:», «?» e «!»); a grafia e as maiúsculas seguem o texto de trabalho, como manda a regra.',
+            'Nenhuma palavra, hífen ou chamada de nota foi alterada; a camada de 1893 (notas e variantes) não foi tocada. O registro dos parênteses (parenteses-tomoN.json) ficou como estava: o «depois» dos itens v27-p008, v43-p011 e v43-p021 é o trecho como ficou depois dos parênteses, antes desta correção.']),
+        ('itens', registro)])
+    with open(os.path.join(V, 'revisao-1883', 'pontuacao-1883.json'), 'w', encoding='utf-8') as f:
+        json.dump(saida, f, ensure_ascii=False, indent=1)
+        f.write('\n')
+    cont = Counter(r['sermao'] for r in registro)
+    for s in cat['sermoes']:
+        if s['codigo'] in cont:
+            s['pontuacao_1883'] = OrderedDict([('registro', 'revisao-1883/pontuacao-1883.json'), ('correcoes', cont[s['codigo']])])
+    with open(cat_arq, 'w', encoding='utf-8') as f:
+        json.dump(cat, f, ensure_ascii=False, indent=1)
+        f.write('\n')
+    print('pontuação de 1883:', len(registro), 'correções;', dict(cont))
+
+
 if __name__ == '__main__':
     cmd = sys.argv[1]
     if cmd == 'segundo_ocr':
@@ -592,3 +660,5 @@ if __name__ == '__main__':
         folhas(int(sys.argv[2]), sys.argv[3])
     elif cmd == 'aplicar':
         aplicar(int(sys.argv[2]), sys.argv[3], sys.argv[4])
+    elif cmd == 'pontuacao':
+        pontuacao()
