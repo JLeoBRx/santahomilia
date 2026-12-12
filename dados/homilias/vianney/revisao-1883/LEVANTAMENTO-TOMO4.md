@@ -1,0 +1,93 @@
+# Levantamento das diferenças do tomo 4 (Etapa 1C2, tarefa 1C2-02)
+
+Feito em 12/12/2026, com autorização do responsável para as tarefas 1C2-01 e 1C2-02. **O texto de trabalho não foi alterado** e nada foi publicado. Dados: `levantamento-tomo4.json`; ferramenta: `ferramentas/homilias/vianney/levantamento_1883.py`.
+
+## Método
+
+Os 16 sermões de 1883 do tomo 4 (v64–v79) foram alinhados palavra por palavra com duas leituras independentes da digitalização de 1883: o OCR 1 (a camada de texto do PDF, a mesma das passadas dos tomos 1 a 3) e o OCR 2 (tesseract, o mesmo da passada V11). Cada diferença que o OCR 1 mostra recebe uma triagem:
+
+- **confirmada**: o OCR 2 lê o mesmo que o OCR 1;
+- **indeterminada**: o OCR 2 lê outra coisa ou não leu o trecho;
+- **ruído**: o OCR 2 lê como o texto de trabalho (erro de leitura do OCR 1).
+
+A triagem não decide nada: só ordena a conferência. Cada diferença será vista na imagem da página antes de qualquer decisão (1C2-03 em diante). «A conferir» = confirmadas + indeterminadas.
+
+As palavras usam as passadas a e b de `revisao_1883.py`, com os mesmos ids (vNN-NNN, vNN-bNNN) que a 1C2-03 e a 1C2-05 vão decidir. As outras categorias são novas: pontuação (vNN-sNNN), hífens (vNN-hNNN), ortografia (vNN-oNNN), estrutura (vNN-eNNN), chamadas de nota (vNN-nNNN) e acentos que distinguem palavras ou formas (vNN-aNNN, contados em palavras). Cada diferença entra numa só categoria.
+
+## Números
+
+| categoria | achadas pelo OCR 1 | confirmadas | indeterminadas | ruído | a conferir |
+|---|---:|---:|---:|---:|---:|
+| palavras | 194 | 120 | 26 | 48 | **146** |
+| estrutura | 12 | 6 | 4 | 2 | **10** |
+| chamadas de nota | 2 | 2 | 0 | 0 | **2** |
+| pontuação | 474 | 375 | 43 | 56 | **418** |
+| hífens | 197 | 119 | 31 | 47 | **150** |
+| ortografia | 216 | 137 | 11 | 68 | **148** |
+| **total** | 1095 | 759 | 115 | 221 | **874** |
+
+Mais 19 rodapés de 1883 que o OCR 1 leu no corpo da página: não são diferenças do texto (ficam para as tarefas de notas).
+
+A conferir, por sermão:
+
+| sermão | palavras | estrutura | chamadas | pontuação | hífens | ortografia | total |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| v64 | 9 | 1 | 1 | 51 | 15 | 7 | **84** |
+| v65 | 13 | 0 | 0 | 30 | 8 | 15 | **66** |
+| v66 | 10 | 0 | 0 | 22 | 14 | 7 | **53** |
+| v67 | 6 | 2 | 0 | 19 | 5 | 5 | **37** |
+| v68 | 7 | 1 | 0 | 32 | 7 | 4 | **51** |
+| v69 | 10 | 1 | 0 | 16 | 8 | 9 | **44** |
+| v70 | 11 | 0 | 0 | 26 | 12 | 8 | **57** |
+| v71 | 4 | 1 | 0 | 16 | 7 | 10 | **38** |
+| v72 | 5 | 1 | 1 | 20 | 9 | 7 | **43** |
+| v73 | 10 | 0 | 0 | 21 | 15 | 25 | **71** |
+| v74 | 8 | 0 | 0 | 19 | 8 | 5 | **40** |
+| v75 | 7 | 1 | 0 | 35 | 11 | 7 | **61** |
+| v76 | 21 | 1 | 0 | 37 | 6 | 19 | **84** |
+| v77 | 7 | 0 | 0 | 22 | 10 | 5 | **44** |
+| v78 | 6 | 0 | 0 | 21 | 4 | 5 | **36** |
+| v79 | 12 | 1 | 0 | 31 | 11 | 10 | **65** |
+| **tomo 4** | 146 | 10 | 2 | 418 | 150 | 148 | **874** |
+
+Por tipo (confirmadas / indeterminadas / ruído):
+
+- **palavras**: acento que distingue palavras ou formas (a/à, fit/fît…) 19/2/25; falta-em-1883 1/0/0; palavra-trocada 75/11/8; primeira linha em letras espaçadas ou capitular (o OCR 1 lê mal) 0/3/2; trecho-divergente 0/4/0; variante 15/5/8; variante-pequena 10/1/5
+- **estrutura**: enumeração estragada no texto de trabalho («!°») 1/2/0; número de seção ou enumeração 5/2/2
+- **chamadas de nota**: chamada de 1883 sem chamada no texto neste ponto 2/0/0
+- **pontuação**: outro sinal a mais no texto 5/3/7; outro sinal a mais no texto (fim de parágrafo) 0/0/4; outro sinal a menos no texto 32/2/7; outro sinal a menos no texto (fim de parágrafo) 1/1/0; sinal trocado 106/16/33; sinal trocado (fim de parágrafo) 3/5/0; travessão só em 1883 1/0/1; travessão só no texto 23/0/0; vírgula a mais no texto 76/6/1; vírgula a menos no texto 128/10/3
+- **hífens**: duas palavras no texto, uma em 1883 3/8/28; hífen em 1883, não no texto 58/6/11; hífen em 1883, não no texto (no fim da linha em 1883) 8/0/1; hífen no meio da palavra só no texto 37/14/0; hífen no texto, não em 1883 11/2/0; uma palavra no texto, duas em 1883 2/1/7
+- **ortografia**: acento em maiúscula 15/3/19; acentos 10/5/45; ligadura (œ, æ) 23/0/2; maiúscula e acento 0/2/0; maiúscula/minúscula 89/1/2
+
+## Fora da contagem
+
+- aspas (convenção “ ” do texto de trabalho): 589
+- chamadas no mesmo ponto em 1883 e no texto: 23
+- chamadas só no texto de trabalho (notas de 1893 ou do projeto): 170
+- corte de palavra no fim da linha em 1883 (a mesma palavra): 36
+- hífen de palavra composta que o OCR 1 juntou (c’est-à-dire…): 2
+- números de seção e enumerações iguais: 86
+- parenteses: sinais iguais no texto e no OCR 1: 216
+- travessão depois do número de seção (convenção do texto de trabalho): 20
+
+## Parênteses da decisão V11
+
+Os 99 parênteses repostos na V11 e os 13 que já estavam continuam no texto (112 de 112). O levantamento tira os parênteses antes de comparar; nos trechos comparados, os 216 sinais de parênteses do texto coincidem com os do OCR 1. Seis diferenças de pontuação ficam junto de um parêntese (marcadas `junto_a_parentese_V11`): são vírgulas ou pontos fora ou dentro do parêntese, não o parêntese.
+
+## Para onde vai cada grupo (plano da 1C2)
+
+- **1C2-03**: palavras da primeira passada (37 a conferir).
+- **1C2-05**: trocas curtas entre palavras (88), acentos que mudam a palavra ou a forma, como fit/fît e la/là (21), palavras juntas ou separadas, como «parles» × «par les» (14).
+- **1C2-06**: números de seção e enumerações (10), incluindo três «!°» do texto de trabalho onde 1883 tem «1°»; estrutura já conhecida de v64 §16 («(Note du Saint.)» no meio da frase) e v74 §9/§10 (trecho que 1883 não tem).
+- **1C2-07**: v71 (decisão V12, epígrafe no cabeçalho do texto de trabalho), v76 «oh !» × «ô» (v76-b016) e v77 «voisin, se» (v77-s018).
+- **1C2-11**: duas chamadas de 1883 sem chamada no texto (v64-n001 e v72-n001, depois de «mort»).
+- **Decisão do responsável**: pontuação (418) e hífen no meio da palavra (51).
+- **Só registro, pela regra aprovada (não restaurar hífens, maiúsculas nem particularidades ortográficas)**: hífens de palavras compostas (85: très-bien, non-seulement, sur-le-champ; Notre-Seigneur só no texto) e ortografia (148: maiúsculas como Messe × messe, acentos, oe × œ).
+
+## Observações
+
+- **Pontuação**: nos tomos 1 a 3 a pontuação só foi comparada dentro e junto dos parênteses (V11 e opção 1). No tomo 4 o texto de trabalho difere de 1883 em vírgulas (204 confirmadas), sinais trocados (109), travessões de diálogo que só o texto tem (23) e alguns erros evidentes («Je crois en, Dieu», «recevons. c’est»).
+- **Hífen no meio da palavra**: o texto de trabalho tem palavras partidas por um hífen de corte de linha («con-frérie», «com-bien», «pé-nitente»). Uma contagem automática aproximada, sem conferência, acha mais uns 54 no tomo 2, 1 no tomo 1, 2 no tomo 3 e 17 nos inéditos.
+- **Limites**: só se compara o que fica entre duas palavras que o texto e o OCR 1 têm seguidas; a primeira linha dos sermões (letras espaçadas) e as capitulares o OCR 1 lê mal. Os dois OCR confundem às vezes 1 e 4 e o circunflexo do i.
+- **Folhas de conferência**: 91 folhas (PNG), geradas pela ferramenta com os recortes das páginas; não ficam no repositório, que guarda os dados para gerá-las de novo.
+

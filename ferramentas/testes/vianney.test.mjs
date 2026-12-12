@@ -319,6 +319,47 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     for (const s of COL) assert.ok(md.includes(`| ${s.codigo} |`), `${s.codigo} fora do relatório`);
   });
 
+  test('1C2-02: levantamento do tomo 4 por categoria, com triagem por dois OCR, sem alterar o texto', () => {
+    const LV = ler('revisao-1883/levantamento-tomo4.json');
+    const T4 = CAT.filter((s) => s.tomo === 4 && !s.inedito).map((s) => s.codigo);
+    assert.equal(LV.tomo, 4);
+    assert.deepEqual(Object.keys(LV.sermoes), T4);
+    const CATS = ['palavras', 'estrutura', 'chamadas', 'pontuacao', 'hifens', 'ortografia', 'rodape_no_corpo'];
+    const ids = LV.itens.map((i) => i.id);
+    assert.equal(new Set(ids).size, ids.length, 'ids únicos');
+    for (const i of LV.itens) {
+      assert.ok(T4.includes(i.sermao), i.id);
+      assert.ok(i.id.startsWith(i.sermao + '-'), i.id);
+      assert.ok(CATS.includes(i.categoria), i.id);
+      assert.ok(['confirmada', 'indeterminada', 'ruido', 'não se aplica'].includes(i.triagem), i.id);
+      assert.equal(i.triagem === 'não se aplica', i.categoria === 'rodape_no_corpo', i.id);
+      // ids: passadas a e b de revisao_1883.py (as que a 1C2-03 e a 1C2-05 decidem) e as categorias novas
+      const m = i.id.match(/^v\d\d-([abseohn]?)\d{3}$/);
+      assert.ok(m, i.id);
+      if (i.passada) assert.equal(m[1], i.passada === 'a' ? '' : 'b', i.id);
+      else assert.equal(m[1], { palavras: 'a', pontuacao: 's', hifens: 'h', ortografia: 'o', estrutura: 'e', chamadas: 'n' }[i.categoria], i.id);
+      assert.ok(i.folha && /^folha-[a-z_]+-\d{3}\.png$/.test(i.folha), i.id);
+    }
+    // o resumo bate com os itens
+    const aConferir = (c) => LV.itens.filter((i) => i.categoria === c && ['confirmada', 'indeterminada'].includes(i.triagem)).length;
+    for (const c of CATS.slice(0, 6)) assert.equal(LV.resumo.por_categoria[c].a_conferir, aConferir(c), c);
+    assert.equal(LV.resumo.a_conferir_total, CATS.slice(0, 6).reduce((s, c) => s + aConferir(c), 0));
+    assert.equal(LV.resumo.confirmadas_total, LV.itens.filter((i) => i.triagem === 'confirmada').length);
+    // os parênteses da V11 (99 repostos e 13 que já estavam) ficam fora da contagem e continuam no texto
+    assert.deepEqual([LV.parenteses_V11.repostos, LV.parenteses_V11.ja_presentes, LV.parenteses_V11.no_texto], [99, 13, 112]);
+    assert.ok(LV.fora_da_contagem['parenteses: sinais iguais no texto e no OCR 1'] > 0);
+    assert.ok(!('parenteses: o OCR 1 não leu como no texto (V11)' in LV.fora_da_contagem));
+    // registro editorial: o levantamento está registrado e o total é o mesmo
+    const C2 = REG.etapas.etapa_1.subetapas['1C2'];
+    assert.equal(C2.levantamento.a_conferir_total, LV.resumo.a_conferir_total);
+    assert.equal(C2.levantamento.decisoes_pendentes.length, 2);
+    // enquanto a 1C2-04 não for feita, o texto do tomo 4 é o do levantamento (nada foi corrigido)
+    if (!C2.tarefas.andamento.some((a) => a.tarefa === '1C2-04')) {
+      for (const i of LV.itens) assert.ok(texto(i.sermao).includes(i.texto_de_trabalho), i.id + ': trecho do texto de trabalho');
+      assert.ok(!CAT.some((s) => s.tomo === 4 && s.revisao_1883), 'tomo 4 sem revisão aplicada no catálogo');
+    }
+  });
+
   test('registro: Etapa 0 concluída, Etapa 1 em andamento e nada publicado', () => {
     assert.equal(REG.etapas.etapa_0.estado, 'concluída');
     assert.match(REG.etapas.etapa_1.estado, /em andamento/);
@@ -341,6 +382,7 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.equal(T2.andamento[0].estado, 'concluída');
     // nenhuma tarefa além das autorizadas (1C2-01 e 1C2-02) foi iniciada
     assert.deepEqual(T2.andamento.map((a) => a.tarefa), ['1C2-01', '1C2-02']);
+    assert.equal(T2.andamento[1].estado, 'concluída');
     // V12: decidida para a 1C2-07, ainda não aplicada (v71 continua como no texto de trabalho)
     const v12 = REG.decisoes.find((d) => d.id === 'V12');
     assert.match(v12.decisao, /«\(Lévit\., xix, 2\.\)»/);
