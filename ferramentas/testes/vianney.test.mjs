@@ -403,6 +403,12 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.equal(t3.resultado.trocas_que_a_1C2_04_vai_aplicar, conta('A') + conta('T') + conta('S') + conta('H'));
     assert.equal(t3.resultado.hifens_no_meio_da_palavra.tirados + t3.resultado.hifens_no_meio_da_palavra.indeterminados, 51);
     assert.ok(C2.tarefas.regra_de_execucao.regra);
+    // fechamento formal da 1C2-03 (auditoria) e revisão do plano antes da 1C2-04
+    assert.equal(t3.fechamento.data, '2026-12-12');
+    assert.match(t3.fechamento.texto_de_trabalho, /não alterado/);
+    for (const k of ['pendencias_da_1C2_03', 'decisoes_a_aplicar', 'questoes_sem_decisao', 'reservadas', 'riscos']) assert.ok(C2.revisao_do_plano[k], k);
+    assert.ok(REG.decisoes.find((d) => d.id === 'V12').atualizacoes.length >= 1);
+    assert.match(REG.etapas.etapa_1.passada_de_pontuacao.nao_inclui, /^v77-s018/);
     // a aplicação é a 1C2-04: até lá o texto do tomo 4 não muda
     if (!C2.tarefas.andamento.some((a) => a.tarefa === '1C2-04')) {
       for (const [id, d] of dec) if (d.acao === 'H') assert.ok(texto(porId.get(id).sermao).includes(d.args[0]), id);

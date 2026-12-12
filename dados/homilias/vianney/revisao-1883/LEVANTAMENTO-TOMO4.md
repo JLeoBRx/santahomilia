@@ -106,3 +106,5 @@ O texto acima descreve o levantamento como foi apresentado. As duas decisões pe
 - Nenhum item ficou em dúvida.
 
 A aplicação é a 1C2-04; até lá o texto de trabalho não muda. Detalhes em `registro-editorial.json` (1C2.tarefas.andamento).
+
+**Fechamento da 1C2-03 (12/12/2026)**: um limite do levantamento apareceu na auditoria. As epígrafes do tomo 4 estão dentro do `@cabecalho`, em maiúsculas (forma da transcrição de 1893), e não num bloco `@epigrafe` como nos tomos 1 a 3. Como o levantamento só compara epígrafe e parágrafos, as 16 epígrafes do tomo 4 não foram comparadas com 1883 (há referências estragadas, como «(JOB., IX, 2L.)» em v74). A forma delas e a tarefa que as confere ainda dependem de decisão do responsável (`registro-editorial.json`, 1C2.revisao_do_plano).
