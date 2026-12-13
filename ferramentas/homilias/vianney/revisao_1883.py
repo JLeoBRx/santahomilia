@@ -16,9 +16,11 @@ Revisão do texto francês de Vianney pela edição de 1883 (edição de referê
       diga "1883" (apagar). Cada troca é registrada em dados/homilias/vianney/revisao-1883/tomoN.json
       (antes, depois, página, motivo); as leituras substituídas ficam como variantes.
 
-  montar <tomo> <pasta-passada-a> <decisoes.tsv> <saida-dir>
-      Monta os itens da aplicação quando as decisões cobrem só parte da passada a e incluem os
-      hífens no meio da palavra do levantamento (tomo 4, 1C2-04); depois, aplicar <tomo> <saida-dir>.
+  montar <tomo> <pasta-da-passada> <decisoes.tsv> <saida-dir>
+      Monta os itens da aplicação quando as decisões cobrem só parte de uma passada (a ou b) e incluem
+      itens do levantamento: hífens no meio da palavra (tomo 4, 1C2-04), acentos e palavras juntas ou
+      separadas (tomo 4, 1C2-05), cada um com o seu tipo e a sua leitura de 1883; depois,
+      aplicar <tomo> <saida-dir>.
 
 Decisões (TSV): id, ação e até três argumentos. A = leitura de 1883; T = texto tirado da imagem;
 S = trocar arg1 por arg2 (motivo em arg3); H = tirar o hífen interno de uma palavra (trocar arg1 por arg2),
@@ -628,14 +630,27 @@ def manual(tomo, arq_decisoes):
     aplicar(tomo, pasta, arq_decisoes)
 
 
-def montar(tomo, pasta_a, arq_decisoes, saida):
-    """itens da aplicação quando as decisões cobrem só uma parte da passada a e incluem os hífens no meio
-    da palavra do levantamento (tomo 4, tarefa 1C2-04): os itens da passada a que têm decisão vêm de
-    <pasta_a>/itens.json (preparar <tomo> <pasta_a> a); os hífens vêm de revisao-1883/levantamento-tomoN.json,
-    com a posição achada pelo contexto do levantamento no texto de trabalho ainda não corrigido.
+# tipos dos itens do levantamento que montar sabe montar: subcategoria → (tipo do item, leitura de 1883 como proposta?)
+TIPOS_LEVANTAMENTO = {
+    'hífen no meio da palavra só no texto': ('hífen', False),  # decidido com H (de/para na decisão)
+    'acento que distingue palavras ou formas (a/à, fit/fît…)': ('acento', True),
+    'duas palavras no texto, uma em 1883': ('palavras juntas ou separadas', True),
+    'uma palavra no texto, duas em 1883': ('palavras juntas ou separadas', True),
+}
+
+
+def montar(tomo, pasta_passada, arq_decisoes, saida):
+    """itens da aplicação quando as decisões cobrem só uma parte de uma passada e incluem itens do levantamento
+    (tomo 4: tarefa 1C2-04, passada a e hífens no meio da palavra; tarefa 1C2-05, passada b, acentos e palavras
+    juntas ou separadas). Os itens da passada que têm decisão vêm de <pasta_passada>/itens.json
+    (preparar <tomo> <pasta_passada> a|b); os outros vêm de revisao-1883/levantamento-tomoN.json, com a posição
+    achada pelo contexto do levantamento no texto de trabalho ainda não corrigido, o tipo dado pela subcategoria
+    (TIPOS_LEVANTAMENTO) e, para acentos e palavras juntas ou separadas, a leitura de 1883 alinhada pelo
+    levantamento (sinal.ocr1) como proposta. Um hífen no meio da palavra não tem proposta: só se decide com H
+    (ou mantém), para que uma decisão A não apague a palavra.
     Grava <saida>/itens.json, que aplicar <tomo> <saida> <decisoes> usa."""
     lev = json.load(open(os.path.join(V, 'revisao-1883', 'levantamento-tomo%d.json' % tomo), encoding='utf-8'))
-    da_passada = {x['id']: x for x in json.load(open(os.path.join(pasta_a, 'itens.json'), encoding='utf-8'))}
+    da_passada = {x['id']: x for x in json.load(open(os.path.join(pasta_passada, 'itens.json'), encoding='utf-8'))}
     dec = ler_decisoes(arq_decisoes)
     itens = []
     for x in lev['itens']:
@@ -644,6 +659,12 @@ def montar(tomo, pasta_a, arq_decisoes, saida):
         if x['id'] in da_passada:
             itens.append(da_passada[x['id']])
             continue
+        assert x['subcategoria'] in TIPOS_LEVANTAMENTO, x['id'] + ': montar não monta itens de «%s»' % x['subcategoria']
+        tipo, com_proposta = TIPOS_LEVANTAMENTO[x['subcategoria']]
+        if not com_proposta:
+            assert dec[x['id']]['acao'] not in ('A', 'T'), x['id'] + ': hífen no meio da palavra se decide com H (ou mantém), não com A/T'
+        proposta_1883 = x['sinal']['ocr1'] if com_proposta else ''
+        assert not com_proposta or proposta_1883.strip(), x['id'] + ': sem leitura de 1883 alinhada'
         partes = ler_sermao(x['sermao'])
         k = [i for i, p in enumerate(partes) if p.split('\n')[0] == x['bloco']][0]
         busca = partes[k].replace('\n', ' ')  # o contexto do levantamento tem as quebras de linha como espaços
@@ -654,9 +675,9 @@ def montar(tomo, pasta_a, arq_decisoes, saida):
             alvo = x['contexto'][0] + x['texto_de_trabalho'] + c1
         assert busca.count(alvo) == 1, x['id'] + ': trecho não achado uma só vez (o texto já foi corrigido?)'
         ini = busca.find(alvo) + len(x['contexto'][0])
-        itens.append({'id': x['id'], 'codigo': x['sermao'], 'tipo': 'hífen', 'parte': k, 'bloco': x['bloco'], 'ini': ini,
+        itens.append({'id': x['id'], 'codigo': x['sermao'], 'tipo': tipo, 'parte': k, 'bloco': x['bloco'], 'ini': ini,
                       'fim': ini + len(x['texto_de_trabalho']), 'antes': x['texto_de_trabalho'], 'ocr': x['sinal']['ocr1'],
-                      'proposta': '', 'recorte': x['marcar'], 'marcar': [], 'ponto': None, 'padrao': '1883'})
+                      'proposta': proposta_1883, 'recorte': x['marcar'], 'marcar': [], 'ponto': None, 'padrao': '1883'})
     assert len(itens) == len(dec), 'decisões sem item: %d de %d' % (len(dec) - len(itens), len(dec))
     os.makedirs(saida, exist_ok=True)
     json.dump(itens, open(os.path.join(saida, 'itens.json'), 'w', encoding='utf-8'), ensure_ascii=False)

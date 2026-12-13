@@ -473,6 +473,56 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     for (let n = 80; n <= 85; n++) assert.ok(!texto(`v${n}`).includes('\n@epigrafe\n'), `v${n}`);
     const fe = C2.revisao_do_plano.fechamento_editorial;
     assert.equal(fe.pendencias_abertas.filter((p) => p.encerrada).map((p) => p.encerrada.por).sort().join(), ['V19', 'tarefa 1C2-04'].join());
+    assert.match(t4.aprovacao.texto, /e390afa/);
+  });
+
+  test('1C2-05: 123 itens da segunda passada conferidos e decididos; aplicação à parte', () => {
+    const C2 = REG.etapas.etapa_1.subetapas['1C2'];
+    const t5 = C2.tarefas.andamento.find((a) => a.tarefa === '1C2-05');
+    assert.ok(t5, '1C2-05 registrada');
+    const LEV = new Map(ler('revisao-1883/levantamento-tomo4.json').itens.map((x) => [x.id, x]));
+    const dec = new Map();
+    for (const l of fs.readFileSync(path.join(V, 'revisao-1883', 'decisoes-tomo4-b.tsv'), 'utf8').split('\n')) {
+      if (!l.trim() || l.startsWith('#')) continue;
+      const [id, acao, ...args] = l.split('\t');
+      assert.ok(!dec.has(id), `${id} repetido`);
+      dec.set(id, { acao, args });
+    }
+    // escopo: as trocas da passada b, os acentos e as palavras juntas ou separadas que o levantamento não deu como ruído
+    const juntas = ['duas palavras no texto, uma em 1883', 'uma palavra no texto, duas em 1883'];
+    const escopo = [...LEV.values()].filter((x) => x.triagem !== 'ruido' && (x.passada === 'b' || (x.categoria === 'palavras' && x.subcategoria.startsWith('acento')) || (x.categoria === 'hifens' && juntas.includes(x.subcategoria))));
+    assert.deepEqual([...dec.keys()].sort(), escopo.map((x) => x.id).sort());
+    assert.equal(dec.size, 123);
+    for (const [id, d] of dec) {
+      assert.ok(['A', 'T', 'M', 'D', 'R'].includes(d.acao), id);
+      if (['T', 'M', 'D', 'R'].includes(d.acao)) assert.ok(d.args.length && d.args.every((a) => a.trim()), `${id}: ${d.acao} com argumento`);
+    }
+    assert.equal(dec.get('v76-b016').acao, 'R');
+    assert.equal(dec.get('v76-b016').args[0], '1C2-07');
+    // registro por item: os campos pedidos, a mesma ação do TSV, páginas impressas = PDF − 8
+    const CF = ler('revisao-1883/conferencia-tomo4-b.json');
+    assert.equal(CF.itens.length, 123);
+    for (const c of CF.itens) {
+      assert.equal(c.decisao.acao, dec.get(c.id).acao, c.id);
+      assert.equal(c.sermao, LEV.get(c.id).sermao, c.id);
+      assert.equal(c.bloco, LEV.get(c.id).bloco, c.id);
+      assert.ok(c.pagina_1883_pdf.length && c.pagina_1883_impressa.every((p, i) => p === c.pagina_1883_pdf[i] - 8), c.id);
+      assert.ok(c.leitura_1883 && c.justificativa && c.recorte.folha_de_conferencia && c.recorte.caixas_no_pdf.length, c.id);
+      assert.equal(c.decisao.muda_o_texto, ['A', 'T'].includes(c.decisao.acao), c.id);
+      if (!c.decisao.muda_o_texto) assert.equal(c.decisao.resultado, c.leitura_atual, c.id);
+    }
+    assert.equal(CF.itens.filter((c) => c.decisao.muda_o_texto).length, 82);
+    // até a aplicação, o texto do tomo 4 é o da 1C2-04: cada trecho ainda está no texto, depois do mesmo contexto do levantamento
+    // (só o fim do contexto: a 1C2-04 tirou hífens internos de algumas palavras próximas, como «l’au-raient» em v66-b008)
+    if (!/aplica(ção|da) .*conclu/.test(t5.estado) && t5.estado.includes('nada aplicado')) {
+      for (const c of CF.itens) {
+        const x = LEV.get(c.id);
+        const corpo = texto(x.sermao).replace(/\n/g, ' ');
+        assert.ok(corpo.includes(x.contexto[0].slice(-25) + x.texto_de_trabalho), `${c.id}: trecho ainda no texto`);
+        assert.equal(c.leitura_atual, x.texto_de_trabalho, c.id);
+      }
+      assert.ok(!fs.existsSync(path.join(V, 'revisao-1883', 'registro-tomo4-b.json')));
+    }
   });
 
   test('registro: Etapa 0 concluída, Etapa 1 em andamento e nada publicado', () => {
@@ -495,8 +545,8 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.match(T2.situacao, /^Iniciada em 2026-12-12/);
     assert.equal(T2.andamento[0].tarefa, '1C2-01');
     assert.equal(T2.andamento[0].estado, 'concluída');
-    // nenhuma tarefa além das autorizadas (1C2-01 a 1C2-04) foi iniciada
-    assert.deepEqual(T2.andamento.map((a) => a.tarefa), ['1C2-01', '1C2-02', '1C2-03', '1C2-04']);
+    // nenhuma tarefa além das autorizadas (1C2-01 a 1C2-04 e a fase de conferência e decisão da 1C2-05) foi iniciada
+    assert.deepEqual(T2.andamento.map((a) => a.tarefa), ['1C2-01', '1C2-02', '1C2-03', '1C2-04', '1C2-05']);
     assert.equal(T2.andamento[1].estado, 'concluída');
     // V12: decidida para a 1C2-07, ainda não aplicada (v71 continua como no texto de trabalho)
     const v12 = REG.decisoes.find((d) => d.id === 'V12');

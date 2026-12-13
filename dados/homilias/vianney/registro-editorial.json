@@ -138,7 +138,7 @@
     "14 sermões têm nota de rodapé sem chamada ou chamada sem nota na transcrição (lista em COLACAO.md); nada foi perdido: as notas sem chamada ficam no fim do sermão.",
     "A edição de 1883 imprime entre parênteses muitas palavras do corpo do texto. Segundo o seu prefácio (tomo 1, p. 15 do PDF), em determinados casos os parênteses indicam a palavra que faltava nas frases incompletas dos manuscritos («on a indiqué le mot absent, que l’on a écrit entre parenthèses»). O texto de trabalho (transcrição da edição de 1893) não tem a maior parte desses parênteses; sem uma digitalização de 1893 não se sabe se eles faltam na própria edição de 1893 ou só na transcrição. Repostos nos quatro tomos pela decisão V11: 1.287 achados e conferidos na imagem (163, 679, 346, 99), 109 já estavam no texto, 4 parênteses sem par em 1883 reproduzidos como impressos, com nota do projeto (opção b, decisão do responsável). Relatório em revisao-1883/RELATORIO-PARENTESES.md."
    ],
-   "pendente": "Divergências vistas na passada V11 e adiadas pela política de pontuação (opção 1, 12/12/2026): v01, v04, v21, v28 e v42 para a revisão lexical e ortográfica (1C3); v71, v76 e v77, do tomo 4, para a 1C2 (decisoes.V11.politica_de_pontuacao); 1C2 (tomo 4) iniciada em 2026-12-12, com as tarefas 1C2-01 a 1C2-03 concluídas; 1C2-03 fechada formalmente; 1C2-04 (aplicação das 74 alterações da primeira passada) concluída em 2026-12-13; aguarda a avaliação do responsável e a autorização expressa para a 1C2-05; epígrafes do tomo 4 decididas (V15, para a 1C2-06); critérios da camada de 1893 em v64 e v74 (V17, 1C2-06) e da medida final (V18, 1C2-13); hífens internos dos outros tomos para a 1C3 (V16); epígrafes dos inéditos v80–v84 decididas (V19, padronização do projeto, aplicação prevista na 1C2-06; v85 não tem epígrafe); pontuação dos quatro tomos numa passada própria depois da 1C2 (V13); depois 1C3 (fechamento), com aprovação do responsável. Os 8 inéditos de 1893 ficam com a ressalva V1. Publicação (main) aguarda autorização; nada é publicado antes da conclusão da Etapa 1C e do relatório consolidado; a conferência manual final do site é etapa distinta.",
+   "pendente": "Divergências vistas na passada V11 e adiadas pela política de pontuação (opção 1, 12/12/2026): v01, v04, v21, v28 e v42 para a revisão lexical e ortográfica (1C3); v71, v76 e v77, do tomo 4, para a 1C2 (decisoes.V11.politica_de_pontuacao); 1C2 (tomo 4) iniciada em 2026-12-12, com as tarefas 1C2-01 a 1C2-03 concluídas; 1C2-03 fechada formalmente; 1C2-04 (aplicação das 74 alterações da primeira passada) concluída em 2026-12-13 e aprovada como ponto de controle (e390afa); 1C2-05: conferência e decisão dos 123 itens concluídas em 2026-12-13, aplicação aguardando autorização específica; epígrafes do tomo 4 decididas (V15, para a 1C2-06); critérios da camada de 1893 em v64 e v74 (V17, 1C2-06) e da medida final (V18, 1C2-13); hífens internos dos outros tomos para a 1C3 (V16); epígrafes dos inéditos v80–v84 decididas (V19, padronização do projeto, aplicação prevista na 1C2-06; v85 não tem epígrafe); pontuação dos quatro tomos numa passada própria depois da 1C2 (V13); depois 1C3 (fechamento), com aprovação do responsável. Os 8 inéditos de 1893 ficam com a ressalva V1. Publicação (main) aguarda autorização; nada é publicado antes da conclusão da Etapa 1C e do relatório consolidado; a conferência manual final do site é etapa distinta.",
    "subetapas": {
     "1A": {
      "nome": "Tomo 1: leituras de 1883 aplicadas nos 20 sermões de 1883 (v01–v22, menos os inéditos v14 e v17)",
@@ -234,7 +234,7 @@
     },
     "1C2": {
      "nome": "Tomo 4: leituras de 1883 nos 16 sermões de 1883 (v64–v79) e marcação das notas dos 6 inéditos (v80–v85, ressalva V1)",
-     "estado": "em andamento: iniciada em 2026-12-12 por autorização formal do responsável; tarefas 1C2-01 (abertura), 1C2-02 (levantamento), 1C2-03 (primeira passada: 88 itens conferidos na imagem e decididos) e 1C2-04 (aplicação das 74 alterações, 2026-12-13) concluídas; decisões V15 a V19 registradas e não aplicadas; aguarda a avaliação do responsável e a autorização expressa para a 1C2-05",
+     "estado": "em andamento: iniciada em 2026-12-12 por autorização formal do responsável; tarefas 1C2-01 (abertura), 1C2-02 (levantamento), 1C2-03 (primeira passada: 88 itens conferidos na imagem e decididos) e 1C2-04 (aplicação das 74 alterações, 2026-12-13, aprovada como ponto de controle e390afa) concluídas; 1C2-05: fase de conferência e decisão concluída em 2026-12-13 (123 itens decididos, nada aplicado); decisões V15 a V19 registradas e não aplicadas; aguarda a avaliação do responsável e a autorização específica para a aplicação da 1C2-05",
      "inicio": {
       "data": "2026-12-12",
       "autorizacao": "O responsável autorizou formalmente, em 12/12/2026, o início da Etapa 1C2 (tomo 4), restrito às tarefas 1C2-01 (abertura) e 1C2-02 (levantamento das diferenças). Não autoriza a 1C2-03 nem tarefas dos outros três blocos; ao fim das duas tarefas o trabalho para à espera da avaliação do responsável.",
@@ -515,7 +515,45 @@
          "frances/v64.txt a frances/v79.txt",
          "revisao-1883/registro-tomo4.json (novo)",
          "ferramentas/homilias/vianney/revisao_1883.py"
-        ]
+        ],
+        "aprovacao": {
+         "data": "2026-12-13",
+         "texto": "Aprovada pelo responsável: o commit e390afa fica como ponto de controle aprovado, e a etapa seguinte passa a ser analisada sem executar alterações.",
+         "registrada_em": "fase de conferência e decisão da 1C2-05 (primeira execução autorizada depois da aprovação)"
+        }
+       },
+       {
+        "tarefa": "1C2-05",
+        "estado": "fase de conferência e decisão concluída; aplicação não autorizada (nada aplicado)",
+        "data": "2026-12-13",
+        "autorizacao": "Autorização do responsável de 13/12/2026, exclusiva para a fase de conferência e decisão da 1C2-05: conferir na imagem de 1883 os 123 itens (87 trocas curtas, 21 acentos, 14 palavras juntas ou separadas; v76-b016 reservado à 1C2-07); registrar cada decisão com id, sermão e bloco, página de 1883, leitura atual, leitura de 1883, decisão, justificativa e recorte; criar decisoes-tomo4-b.tsv e o relatório com os recortes; corrigir o comando montar e testá-lo numa cópia temporária; comparar o resultado simulado com o texto atual. Sem aplicar alterações, sem atualizar o catálogo, sem alterar notas ou chamadas, sem commit, push, merge ou publicação.",
+        "divisao": "A 1C2-05 do plano (decisões e aplicação numa só tarefa) foi dividida, por sugestão aceita pelo responsável, em duas fases: conferência e decisão (esta) e aplicação (depende de autorização específica).",
+        "conferencia": [
+         "123 itens vistos um a um no recorte da página de 1883 (folhas de 5 recortes), ampliados quando havia dúvida de acento, circunflexo ou ponto (v65-a005, v65-a006, v66-a002, v67-a002, v69-a002, v73-a002, v76-a002, v76-a005, v78-a001, v79-a001).",
+         "Critérios aplicados, todos de regras já aprovadas: palavras seguem 1883 (V11); erro evidente de 1883 no próprio sintagma ou período → mantida a forma correta do texto (V5); outra grafia da mesma palavra → mantida (V11); pontuação colada à palavra trocada fica para a passada própria (V13); «A» maiúsculo sem acento em 1883 → o texto já concorda.",
+         "Subjuntivo: onde a conjunção exige o subjuntivo e 1883 imprime a forma sem circunflexo («jusqu’à ce qu’il eut», «quoiqu’il se rendit», «ce n’est pas qu’il eut»), o critério é um só: erro evidente, mantida a forma do texto (V5) – v66-a002, v69-a002, v79-a001.",
+         "Concordância do particípio (comporté, défendu, préparé, enduré, porté, touché, traité): segue 1883, porque não é erro evidente no próprio sintagma."
+        ],
+        "resultado": "123 decisões: 78 A (leitura de 1883), 4 T (leitura de 1883 tirada da imagem: v64-b006, v64-b007, v76-b003, v76-b007), 39 M (13 por V5), 1 D (v66-b008, pendência), 1 R (v76-b016, 1C2-07). Se aplicadas, 82 trechos mudam, só palavras: nenhum sinal de pontuação, hífen, parêntese, aspa ou chamada de nota muda.",
+        "pendencias": [
+         "v66-b008: 1883 (p. 65) imprime «ne l’avaient pas chassé.»; o texto tem «ne les avaient pas chassés.». O item cobre só «chassés»; a diferença «les» × «l’» não está no levantamento, e aplicar só o item daria «ne les avaient pas chassé», que não é nem 1883 nem o texto. Registrada como pendência, sem alteração (regra de execução); proposta para o responsável: trocar o trecho inteiro por «ne l’avaient pas chassé.», mantendo a aspa da convenção do texto.",
+         "v64-b006 e v64-b007: a vírgula de «démons,» e os dois-pontos de «moyens:» não estão em 1883; ficam para a passada de pontuação (V13), que deve contá-los.",
+         "Anotado sem mudança (fora do escopo): em v76-b009 1883 imprime «maîtres de maisons» em itálico; o itálico não é reproduzido no texto de trabalho."
+        ],
+        "simulacao": [
+         "Itens montados a partir do repositório: os 88 da passada b por «revisao_1883.py preparar 4 <pasta> b» (mesmos ids e trechos do levantamento) e os 35 acentos e palavras juntas ou separadas do levantamento por «montar», com tipo e leitura de 1883.",
+         "Aplicação simulada numa cópia fora do repositório («aplicar 4 <itens> decisoes-tomo4-b.tsv <cópia>»): 82 trocas (78 A, 4 T), 41 sem mudança (39 M, 1 D, 1 R).",
+         "Comparação com o texto atual: 84 trechos diferentes por palavras, cada um ligado a uma das 82 decisões (v68-b003 e v68-b004 cobrem duas palavras cada); nenhuma decisão sem trecho e nenhum trecho sem decisão; mesmos blocos, cabeçalhos, notas, chamadas de nota, parênteses, aspas, hífens e quebras de linha; 290 parágrafos antes e depois; v80–v85 e os outros tomos fora da simulação."
+        ],
+        "ferramenta": "revisao_1883.py, comando montar: o tipo de cada item do levantamento vem da subcategoria (hífen, acento, palavras juntas ou separadas) e, para acentos e palavras juntas ou separadas, a proposta é a leitura de 1883 alinhada pelo levantamento; um hífen no meio da palavra continua sem proposta e só aceita H ou manter (antes, uma decisão A num acento apagaria a palavra). Regressão: numa cópia temporária do ramo em b1b5139, montar com as entradas da 1C2-04 refez itens.json idêntico, byte a byte, ao usado na 1C2-04, e aplicar refez os 16 sermões e o registro-tomo4.json idênticos aos do commit e390afa.",
+        "arquivos": [
+         "revisao-1883/decisoes-tomo4-b.tsv (novo)",
+         "revisao-1883/conferencia-tomo4-b.json (novo)",
+         "revisao-1883/LEVANTAMENTO-TOMO4.md (seção acrescentada)",
+         "ferramentas/homilias/vianney/revisao_1883.py (montar)",
+         "ferramentas/testes/vianney.test.mjs"
+        ],
+        "nao_feito": "Nenhuma alteração em frances/ (sermões, notas, chamadas, cabeçalhos), no catálogo ou nas linhas @conferencia; registro-tomo4-b.json só existe na cópia da simulação; sem commit, push, merge ou publicação; 1C2-06 e seguintes não iniciadas."
        }
       ],
       "regra_de_execucao": {
@@ -875,6 +913,18 @@
    "origem": "Decisão do responsável sobre as epígrafes dos inéditos do tomo 4",
    "decisao": "V19: as epígrafes dos inéditos do tomo 4 ficam em bloco próprio, com o padrão de maiúsculas dos tomos 1 a 3, sem alterar palavras, formulação, pontuação ou conteúdo e sem correspondências com 1883 (padronização editorial do projeto). Não aplicada: aplicação prevista junto com a V15 (1C2-06). Pendência encerrada (1C2.revisao_do_plano.fechamento_editorial). Correção registrada: só v80 a v84 têm epígrafe; v85 não tem.",
    "alteracoes": "registro-editorial.json (decisoes V19; V15.atualizacoes; 1C2.tarefas.decisoes_registradas; fechamento_editorial.pendencias_abertas[].encerrada; etapa_1.pendente)."
+  },
+  {
+   "data": "2026-12-13",
+   "origem": "Avaliação do responsável sobre a 1C2-04",
+   "decisao": "1C2-04 aprovada: o commit e390afa fica como ponto de controle aprovado. Registrada na primeira execução autorizada depois da aprovação (fase de conferência e decisão da 1C2-05).",
+   "alteracoes": "registro-editorial.json (1C2.tarefas.andamento[1C2-04].aprovacao)."
+  },
+  {
+   "data": "2026-12-13",
+   "origem": "Etapa 1C2, tarefa 1C2-05 (segunda passada), fase de conferência e decisão, por autorização exclusiva do responsável",
+   "decisao": "123 itens conferidos na imagem de 1883 e decididos: 78 A, 4 T, 39 M (13 por V5), 1 D (v66-b008, pendência), 1 R (v76-b016, 1C2-07). Aplicação simulada numa cópia: 82 trechos mudariam, só palavras; estrutura, notas, chamadas, parênteses e sinais intactos. Comando montar corrigido (tipo e leitura de 1883 dos itens do levantamento), com regressão da 1C2-04 idêntica. Nada aplicado; aguarda autorização específica para a aplicação.",
+   "alteracoes": "revisao-1883/decisoes-tomo4-b.tsv e conferencia-tomo4-b.json (novos); revisao-1883/LEVANTAMENTO-TOMO4.md (seção); ferramentas/homilias/vianney/revisao_1883.py (montar); registro-editorial.json (1C2.tarefas.andamento, 1C2.estado, etapa_1.pendente, histórico); ferramentas/testes/vianney.test.mjs. Texto dos sermões, catálogo e notas sem alteração."
   }
  ],
  "decisoes": [
