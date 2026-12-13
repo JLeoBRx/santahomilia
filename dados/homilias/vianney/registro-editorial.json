@@ -122,7 +122,7 @@
   },
   "etapa_1": {
    "nome": "Texto francês dos 85 sermões e conferência com a edição de 1883",
-   "estado": "em andamento: tomos 1 (1A), 2 (1B) e 3 (1C1) revistos pela edição de 1883 e aprovados; parênteses de 1883 repostos nos quatro tomos (decisão V11); tomo 4 (1C2) iniciado em 2026-12-12, com a abertura (1C2-01), o levantamento (1C2-02) e a primeira passada (1C2-03, decidida e ainda não aplicada) concluídos; passada própria de pontuação nos quatro tomos planejada para depois da 1C2 (V13); fechamento (1C3) pendente",
+   "estado": "em andamento: tomos 1 (1A), 2 (1B) e 3 (1C1) revistos pela edição de 1883 e aprovados; parênteses de 1883 repostos nos quatro tomos (decisão V11); tomo 4 (1C2) iniciado em 2026-12-12, com a abertura (1C2-01), o levantamento (1C2-02) e a primeira passada (1C2-03, decidida) e a sua aplicação (1C2-04, 2026-12-13) concluídas; passada própria de pontuação nos quatro tomos planejada para depois da 1C2 (V13); fechamento (1C3) pendente",
    "iniciada_em": "2026-11-30",
    "autorizacao": "O responsável autorizou a Etapa 1 em 30/11/2026: montar o texto francês de referência dos 85 sermões e corrigir o sumário (de 75 para 85).",
    "feito": [
@@ -138,7 +138,7 @@
     "14 sermões têm nota de rodapé sem chamada ou chamada sem nota na transcrição (lista em COLACAO.md); nada foi perdido: as notas sem chamada ficam no fim do sermão.",
     "A edição de 1883 imprime entre parênteses muitas palavras do corpo do texto. Segundo o seu prefácio (tomo 1, p. 15 do PDF), em determinados casos os parênteses indicam a palavra que faltava nas frases incompletas dos manuscritos («on a indiqué le mot absent, que l’on a écrit entre parenthèses»). O texto de trabalho (transcrição da edição de 1893) não tem a maior parte desses parênteses; sem uma digitalização de 1893 não se sabe se eles faltam na própria edição de 1893 ou só na transcrição. Repostos nos quatro tomos pela decisão V11: 1.287 achados e conferidos na imagem (163, 679, 346, 99), 109 já estavam no texto, 4 parênteses sem par em 1883 reproduzidos como impressos, com nota do projeto (opção b, decisão do responsável). Relatório em revisao-1883/RELATORIO-PARENTESES.md."
    ],
-   "pendente": "Divergências vistas na passada V11 e adiadas pela política de pontuação (opção 1, 12/12/2026): v01, v04, v21, v28 e v42 para a revisão lexical e ortográfica (1C3); v71, v76 e v77, do tomo 4, para a 1C2 (decisoes.V11.politica_de_pontuacao); 1C2 (tomo 4) iniciada em 2026-12-12, com as tarefas 1C2-01 a 1C2-03 concluídas; 1C2-03 fechada formalmente; aguarda autorização expressa do responsável para a 1C2-04 (aplicação das decisões da primeira passada); epígrafes do tomo 4 decididas (V15, para a 1C2-06); critérios da camada de 1893 em v64 e v74 (V17, 1C2-06) e da medida final (V18, 1C2-13); hífens internos dos outros tomos para a 1C3 (V16); pendência aberta sem decisão: epígrafes dos 6 inéditos do tomo 4 (1C2.revisao_do_plano.fechamento_editorial); pontuação dos quatro tomos numa passada própria depois da 1C2 (V13); depois 1C3 (fechamento), com aprovação do responsável. Os 8 inéditos de 1893 ficam com a ressalva V1. Publicação (main) aguarda autorização; nada é publicado antes da conclusão da Etapa 1C e do relatório consolidado; a conferência manual final do site é etapa distinta.",
+   "pendente": "Divergências vistas na passada V11 e adiadas pela política de pontuação (opção 1, 12/12/2026): v01, v04, v21, v28 e v42 para a revisão lexical e ortográfica (1C3); v71, v76 e v77, do tomo 4, para a 1C2 (decisoes.V11.politica_de_pontuacao); 1C2 (tomo 4) iniciada em 2026-12-12, com as tarefas 1C2-01 a 1C2-03 concluídas; 1C2-03 fechada formalmente; 1C2-04 (aplicação das 74 alterações da primeira passada) concluída em 2026-12-13; aguarda a avaliação do responsável e a autorização expressa para a 1C2-05; epígrafes do tomo 4 decididas (V15, para a 1C2-06); critérios da camada de 1893 em v64 e v74 (V17, 1C2-06) e da medida final (V18, 1C2-13); hífens internos dos outros tomos para a 1C3 (V16); epígrafes dos inéditos v80–v84 decididas (V19, padronização do projeto, aplicação prevista na 1C2-06; v85 não tem epígrafe); pontuação dos quatro tomos numa passada própria depois da 1C2 (V13); depois 1C3 (fechamento), com aprovação do responsável. Os 8 inéditos de 1893 ficam com a ressalva V1. Publicação (main) aguarda autorização; nada é publicado antes da conclusão da Etapa 1C e do relatório consolidado; a conferência manual final do site é etapa distinta.",
    "subetapas": {
     "1A": {
      "nome": "Tomo 1: leituras de 1883 aplicadas nos 20 sermões de 1883 (v01–v22, menos os inéditos v14 e v17)",
@@ -234,7 +234,7 @@
     },
     "1C2": {
      "nome": "Tomo 4: leituras de 1883 nos 16 sermões de 1883 (v64–v79) e marcação das notas dos 6 inéditos (v80–v85, ressalva V1)",
-     "estado": "em andamento: iniciada em 2026-12-12 por autorização formal do responsável; tarefas 1C2-01 (abertura), 1C2-02 (levantamento) e 1C2-03 (primeira passada: 88 itens conferidos na imagem e decididos) concluídas; 1C2-03 fechada formalmente em 2026-12-12, com as 74 alterações decididas e não aplicadas; fechamento editorial do mesmo dia com as decisões V15 a V18; aguarda autorização expressa do responsável para a 1C2-04 (aplicação)",
+     "estado": "em andamento: iniciada em 2026-12-12 por autorização formal do responsável; tarefas 1C2-01 (abertura), 1C2-02 (levantamento), 1C2-03 (primeira passada: 88 itens conferidos na imagem e decididos) e 1C2-04 (aplicação das 74 alterações, 2026-12-13) concluídas; decisões V15 a V19 registradas e não aplicadas; aguarda a avaliação do responsável e a autorização expressa para a 1C2-05",
      "inicio": {
       "data": "2026-12-12",
       "autorizacao": "O responsável autorizou formalmente, em 12/12/2026, o início da Etapa 1C2 (tomo 4), restrito às tarefas 1C2-01 (abertura) e 1C2-02 (levantamento das diferenças). Não autoriza a 1C2-03 nem tarefas dos outros três blocos; ao fim das duas tarefas o trabalho para à espera da avaliação do responsável.",
@@ -405,6 +405,12 @@
         "decisao": "V18",
         "data": "2026-12-12",
         "resumo": "A medida final distingue itens conferidos na imagem de itens só descartados pela comparação dos OCR (221 ruído não conferidos)."
+       },
+       {
+        "tarefa": "1C2-06",
+        "decisao": "V19",
+        "data": "2026-12-13",
+        "resumo": "Epígrafes dos inéditos v80–v84 em bloco próprio, maiúsculas do padrão dos tomos 1 a 3, sem mudar palavras nem pontuação e sem conferência com 1883 (padronização do projeto); v85 não tem epígrafe. Aplicação prevista junto com a V15."
        }
       ],
       "andamento": [
@@ -484,6 +490,32 @@
          ],
          "texto_de_trabalho": "não alterado; as 74 alterações não foram aplicadas"
         }
+       },
+       {
+        "tarefa": "1C2-04",
+        "estado": "concluída",
+        "data": "2026-12-13",
+        "autorizacao": "Autorização do responsável de 13/12/2026, exclusiva para a 1C2-04: aplicar só as 74 alterações decididas e auditadas na 1C2-03, com resultado idêntico ao da cópia externa já testada; preservar parênteses, chamadas de nota, notas, cabeçalhos e camada de 1893; não corrigir outros pontos; parar depois da verificação, sem iniciar a 1C2-05.",
+        "operacao": [
+         "Itens refeitos a partir do repositório: os 75 da passada a por «revisao_1883.py preparar 4 <pasta> a» (idênticos aos do ensaio da 1C2-03); os 37 com decisão e os 51 hífens do levantamento montados por «revisao_1883.py montar» (88 itens, idênticos aos do ensaio).",
+         "Ensaio repetido numa cópia fora do repositório: resultado idêntico, byte a byte, à cópia externa de referência da 1C2-03 (16 sermões e registro).",
+         "Aplicação no repositório: «revisao_1883.py aplicar 4 <pasta> revisao-1883/decisoes-tomo4.tsv» (A 21, T 1, S 1, H 51 aplicadas; M 12 e R 2 sem mudança)."
+        ],
+        "verificacao": [
+         "Os 16 arquivos de v64 a v79 e o registro-tomo4.json são idênticos, byte a byte, aos da cópia externa de referência.",
+         "Exatamente 74 alterações: cada diferença de palavras entre o texto anterior e o novo corresponde a uma das 74 decisões, e cada decisão tem a sua diferença no texto (75 trechos, porque v69-003 inverte a ordem de duas palavras, «fait tant» → «tant fait»); nenhuma diferença sem decisão.",
+         "Sinais por sermão iguais aos previstos pelo registro: hífens: 51 tirados (H) e 1 acrescentado com a leitura de 1883 em v75-004 («prions-le»), saldo de 50 a menos; vírgula: 1 a menos em v72-005 («Séride,») e 1 a mais em v75-007 («à prier,»); pontos: 5 a mais em v72-005 («de.....»). Nenhum outro sinal mudou.",
+         "Nada mais mudou: mesma estrutura (rótulos e número das partes; 290 parágrafos nos 16 sermões, antes e depois); @cabecalho, notas, linhas @ e partes que não são parágrafo idênticas; mesmas chamadas de nota, na mesma ordem; mesmo número de parênteses, colchetes e aspas; v80 a v85 e os outros tomos sem alteração; catálogo, notas e parênteses (parenteses-tomo4.*) sem alteração.",
+         "Reprodução pela ferramenta do repositório: numa cópia temporária do ramo no estado anterior (b1b5139), «montar» e «aplicar» dão os mesmos itens e os mesmos 17 arquivos.",
+         "Linha @conferencia e catálogo do tomo 4 continuam «revisão pendente» e sem revisao_1883: a atualização é da 1C2-13."
+        ],
+        "resultado": "74 alterações aplicadas em 16 sermões (v64–v79); 14 decisões sem mudança (12 M, 2 R para a 1C2-06). Registro de cada item, com antes, depois, páginas de 1883 e motivo: revisao-1883/registro-tomo4.json.",
+        "ferramenta": "revisao_1883.py: função e comando «montar» (os itens da passada a com decisão e os hífens no meio da palavra do levantamento, com a posição achada pelo contexto). Era a preparação técnica da 1C2-04 anotada no fechamento da 1C2-03; o código é o do ensaio, e a cópia temporária mostrou que reproduz a aplicação.",
+        "arquivos": [
+         "frances/v64.txt a frances/v79.txt",
+         "revisao-1883/registro-tomo4.json (novo)",
+         "ferramentas/homilias/vianney/revisao_1883.py"
+        ]
        }
       ],
       "regra_de_execucao": {
@@ -613,12 +645,22 @@
         {
          "item": "Aplicação das 74 alterações da 1C2-03",
          "tarefa": "1C2-04",
-         "por_que": "Decidida; aguarda autorização expressa do responsável."
+         "por_que": "Decidida; aguarda autorização expressa do responsável.",
+         "encerrada": {
+          "data": "2026-12-13",
+          "por": "tarefa 1C2-04",
+          "texto": "Aplicadas e verificadas (1C2.tarefas.andamento, 1C2-04)."
+         }
         },
         {
          "item": "Epígrafes dos 6 inéditos do tomo 4 (v80–v85)",
          "tarefa": "sem tarefa atribuída (1C2-06 ou 1C3)",
-         "por_que": "Têm a mesma forma das 16 de 1883 (dentro do @cabecalho, em maiúsculas), mas a V15 cobre só as 16 de 1883 e não há imagem de 1883 para conferir as palavras (V1). Nenhuma decisão existente define a forma delas; não bloqueia a 1C2-04 nem a 1C2-05. Sem decisão, ficam como estão e a diferença de forma dentro do tomo 4 fica registrada."
+         "por_que": "Têm a mesma forma das 16 de 1883 (dentro do @cabecalho, em maiúsculas), mas a V15 cobre só as 16 de 1883 e não há imagem de 1883 para conferir as palavras (V1). Nenhuma decisão existente define a forma delas; não bloqueia a 1C2-04 nem a 1C2-05. Sem decisão, ficam como estão e a diferença de forma dentro do tomo 4 fica registrada.",
+         "encerrada": {
+          "data": "2026-12-13",
+          "por": "V19",
+          "texto": "Decidida pelo responsável (padronização editorial do projeto). Correção: só v80 a v84 têm epígrafe; v85 não tem."
+         }
         },
         {
          "item": "Origem de «(Note du Saint.)» (v64) e do §9 de v74",
@@ -821,6 +863,18 @@
    "origem": "Fechamento editorial e documental antes da 1C2-04, a pedido do responsável",
    "decisao": "Registradas a V15 (epígrafes do tomo 4, opção a, aplicação na 1C2-06), a V16 (hífens internos dos outros tomos e dos inéditos, 1C3), a V17 (camada de 1893 em v64 e v74, 1C2-06) e a V18 (221 itens de ruído não conferidos na imagem; medida final da 1C2-13); atualizações de V12, V13 e V14; auditoria do plano das 16 tarefas, com o escopo de cada tarefa futura, as pendências encerradas e as abertas (entre elas as epígrafes dos 6 inéditos do tomo 4, sem decisão). O projeto Vianney continua nesta conversa até a conclusão. Nenhuma tarefa iniciada; 1C2-04 não iniciada.",
    "alteracoes": "registro-editorial.json (decisoes V15–V18; V12, V13 e V14.atualizacoes; etapa_1.passada_de_pontuacao.antes_da_aplicacao; 1C2.tarefas.decisoes_registradas e escopo_atualizado; 1C2.revisao_do_plano.questoes_sem_decisao_resolvidas e fechamento_editorial; 1C3.acrescimos; 1C2.estado; etapa_1.pendente); revisao-1883/LEVANTAMENTO-TOMO4.md (seção acrescentada); ferramentas/testes/vianney.test.mjs. Texto dos sermões, notas, cabeçalhos, catálogo e parênteses não alterados."
+  },
+  {
+   "data": "2026-12-13",
+   "origem": "Etapa 1C2, tarefa 1C2-04 (aplicação da primeira passada), por autorização exclusiva do responsável",
+   "decisao": "Aplicadas as 74 alterações decididas e auditadas na 1C2-03 (21 A, 1 T, 1 S, 51 H) nos 16 sermões de 1883 do tomo 4; 12 M e 2 R sem mudança. Resultado idêntico, byte a byte, à cópia externa de referência; cada diferença do texto corresponde a uma decisão; parênteses, chamadas de nota, notas, cabeçalhos e camada de 1893 intactos; v80–v85 e os outros tomos sem alteração. A 1C2-05 não foi iniciada.",
+   "alteracoes": "frances/v64.txt a v79.txt (as 74 trocas); revisao-1883/registro-tomo4.json (novo); ferramentas/homilias/vianney/revisao_1883.py (comando montar); registro-editorial.json (1C2.tarefas.andamento, V14.estado e atualizacoes, estados); ferramentas/testes/vianney.test.mjs. Catálogo e linhas @conferencia sem alteração (1C2-13)."
+  },
+  {
+   "data": "2026-12-13",
+   "origem": "Decisão do responsável sobre as epígrafes dos inéditos do tomo 4",
+   "decisao": "V19: as epígrafes dos inéditos do tomo 4 ficam em bloco próprio, com o padrão de maiúsculas dos tomos 1 a 3, sem alterar palavras, formulação, pontuação ou conteúdo e sem correspondências com 1883 (padronização editorial do projeto). Não aplicada: aplicação prevista junto com a V15 (1C2-06). Pendência encerrada (1C2.revisao_do_plano.fechamento_editorial). Correção registrada: só v80 a v84 têm epígrafe; v85 não tem.",
+   "alteracoes": "registro-editorial.json (decisoes V19; V15.atualizacoes; 1C2.tarefas.decisoes_registradas; fechamento_editorial.pendencias_abertas[].encerrada; etapa_1.pendente)."
   }
  ],
  "decisoes": [
@@ -1032,12 +1086,17 @@
    "decisao": "Os 51 casos entram na 1C2-03 como erros potenciais de transcrição. Cada ocorrência é conferida na imagem de 1883: quando a imagem confirma que o hífen é só resto de quebra de linha e não pertence à palavra, ele é tirado e a correção registrada; quando a imagem não permite conclusão segura, o texto não muda e a ocorrência fica registrada como indeterminada.",
    "alcance": "Só o hífen interno da palavra. Os hífens de palavras compostas e as diferenças ortográficas ficam fora (regra de não restaurar hífens, maiúsculas nem particularidades ortográficas, V11). Os casos parecidos dos outros tomos (contagem automática aproximada no levantamento) não entram nesta decisão.",
    "aplicacao": "Decididos na 1C2-03 (decisoes-tomo4.tsv, ação H); aplicados na 1C2-04.",
-   "estado": "decidida; conferência feita na 1C2-03, aplicação na 1C2-04",
+   "estado": "aplicada na 1C2-04 (2026-12-13)",
    "atualizacoes": [
     {
      "data": "2026-12-12",
      "origem": "fechamento editorial antes da 1C2-04",
      "texto": "Os casos semelhantes dos outros tomos e dos inéditos, deixados fora pela V14, foram decididos na V16 (1C3)."
+    },
+    {
+     "data": "2026-12-13",
+     "origem": "tarefa 1C2-04",
+     "texto": "Os 51 hífens internos decididos na 1C2-03 foram tirados na 1C2-04 (revisao-1883/registro-tomo4.json, ação H)."
     }
    ]
   },
@@ -1066,7 +1125,14 @@
     "V4 (cabeçalho de 1883 na 1C2-10, o de 1893 no catálogo): a epígrafe sai do @cabecalho na 1C2-06, antes da 1C2-10; a forma original de cada epígrafe (as linhas do @cabecalho, como estão hoje) fica no registro da 1C2-06, e a 1C2-10 guarda o cabeçalho de 1893 sem perder a remissão a esse registro."
    ],
    "aplicacao": "Tarefa 1C2-06. Para cada uma das 16 epígrafes: registrar a forma atual (linhas do @cabecalho); conferir na imagem de 1883 as palavras e a pontuação; criar o bloco @epigrafe com as palavras e a pontuação de 1883 e as maiúsculas do padrão dos tomos 1 a 3; registrar a forma final e a origem de cada mudança (1883 nas palavras e na pontuação; padrão dos tomos 1 a 3 nas maiúsculas; V12 em v71). Leitura que a imagem não confirme: não muda e fica registrada como pendência (regra de execução). Amplia o escopo da 1C2-06, que antes citava só as epígrafes de v68 («!6») e v76 («!2»).",
-   "estado": "decidida, não aplicada"
+   "estado": "decidida, não aplicada",
+   "atualizacoes": [
+    {
+     "data": "2026-12-13",
+     "origem": "decisão V19",
+     "texto": "As epígrafes dos inéditos do tomo 4, fora da V15, foram decididas na V19. Correção: o alcance desta decisão diz que os 6 inéditos v80–v85 «têm a epígrafe na mesma forma»; na verdade só v80 a v84 têm epígrafe (5); v85 não tem."
+    }
+   ]
   },
   {
    "id": "V16",
@@ -1132,6 +1198,24 @@
    ],
    "alcance": "Vale também no sentido inverso: a triagem «confirmada» (os dois OCR leem a mesma diferença) também não é confirmação documental; só a imagem decide.",
    "aplicacao": "Tarefa 1C2-13 (medida final) e relatório da 1C2-15.",
+   "estado": "decidida, não aplicada"
+  },
+  {
+   "id": "V19",
+   "data": "2026-12-13",
+   "questao": "Epígrafes dos sermões inéditos do tomo 4 (v80–v85), fora da V15: no texto de trabalho ficam dentro do @cabecalho, em maiúsculas; esses sermões não estão em 1883 (V1).",
+   "decisao": [
+    "Cada epígrafe fica em bloco próprio, separado do corpo do sermão.",
+    "Aplica-se o padrão de maiúsculas utilizado nos tomos 1 a 3.",
+    "Não se alteram palavras, formulação, pontuação ou conteúdo das epígrafes.",
+    "Não se inventam correspondências com a edição de 1883, pois esses seis sermões não estão presentes nela.",
+    "Trata-se de uma decisão de padronização editorial do projeto, aplicada aos seis sermões inéditos."
+   ],
+   "natureza": "Padronização editorial do projeto: não é restauração de 1883 nem conferência com 1883.",
+   "alcance": "As epígrafes que existem no texto de trabalho dos inéditos do tomo 4: v80, v81, v82, v83 e v84 (versículo latino, tradução e referência). v85 não tem epígrafe (o @cabecalho é «SERMON / SUR LES INDULGENCES[^1]» e o §1 começa o sermão): nada é criado para ele.",
+   "padrao": "O registrado na V15 (padrao_dos_tomos_1_a_3): iniciais maiúsculas e o resto em caixa baixa, respeitando nomes próprios; na referência, inicial maiúscula na abreviatura e numeral romano em maiúscula (em v80, «xxviii» fica «XXVIII»).",
+   "formacao_do_bloco": "As linhas de um mesmo versículo, partidas no @cabecalho, ficam numa linha, como nos tomos 1 a 3. O hífen de corte de linha que houver (v80 «CONSE-/QUETUR») não é tirado: nos inéditos não há imagem de 1883 para conferir (V16, V1). A forma original e a forma final ficam registradas, como na V15.",
+   "aplicacao": "Não aplicada; não faz parte das 74 alterações da 1C2-04. Aplicação prevista junto com a V15, na tarefa das epígrafes do tomo 4 (1C2-06), salvo outra indicação do responsável.",
    "estado": "decidida, não aplicada"
   }
  ]

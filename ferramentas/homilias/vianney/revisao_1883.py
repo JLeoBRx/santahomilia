@@ -16,6 +16,10 @@ Revisão do texto francês de Vianney pela edição de 1883 (edição de referê
       diga "1883" (apagar). Cada troca é registrada em dados/homilias/vianney/revisao-1883/tomoN.json
       (antes, depois, página, motivo); as leituras substituídas ficam como variantes.
 
+  montar <tomo> <pasta-passada-a> <decisoes.tsv> <saida-dir>
+      Monta os itens da aplicação quando as decisões cobrem só parte da passada a e incluem os
+      hífens no meio da palavra do levantamento (tomo 4, 1C2-04); depois, aplicar <tomo> <saida-dir>.
+
 Decisões (TSV): id, ação e até três argumentos. A = leitura de 1883; T = texto tirado da imagem;
 S = trocar arg1 por arg2 (motivo em arg3); H = tirar o hífen interno de uma palavra (trocar arg1 por arg2),
 quando a imagem de 1883 mostra que ele é resto de quebra de linha; M = manter; X = junto com outro item;
@@ -624,6 +628,41 @@ def manual(tomo, arq_decisoes):
     aplicar(tomo, pasta, arq_decisoes)
 
 
+def montar(tomo, pasta_a, arq_decisoes, saida):
+    """itens da aplicação quando as decisões cobrem só uma parte da passada a e incluem os hífens no meio
+    da palavra do levantamento (tomo 4, tarefa 1C2-04): os itens da passada a que têm decisão vêm de
+    <pasta_a>/itens.json (preparar <tomo> <pasta_a> a); os hífens vêm de revisao-1883/levantamento-tomoN.json,
+    com a posição achada pelo contexto do levantamento no texto de trabalho ainda não corrigido.
+    Grava <saida>/itens.json, que aplicar <tomo> <saida> <decisoes> usa."""
+    lev = json.load(open(os.path.join(V, 'revisao-1883', 'levantamento-tomo%d.json' % tomo), encoding='utf-8'))
+    da_passada = {x['id']: x for x in json.load(open(os.path.join(pasta_a, 'itens.json'), encoding='utf-8'))}
+    dec = ler_decisoes(arq_decisoes)
+    itens = []
+    for x in lev['itens']:
+        if x['id'] not in dec:
+            continue
+        if x['id'] in da_passada:
+            itens.append(da_passada[x['id']])
+            continue
+        partes = ler_sermao(x['sermao'])
+        k = [i for i, p in enumerate(partes) if p.split('\n')[0] == x['bloco']][0]
+        busca = partes[k].replace('\n', ' ')  # o contexto do levantamento tem as quebras de linha como espaços
+        c1 = x['contexto'][1]
+        alvo = x['contexto'][0] + x['texto_de_trabalho'] + c1
+        while busca.count(alvo) != 1 and c1:  # o contexto pode passar do fim do bloco
+            c1 = c1[:-1]
+            alvo = x['contexto'][0] + x['texto_de_trabalho'] + c1
+        assert busca.count(alvo) == 1, x['id'] + ': trecho não achado uma só vez (o texto já foi corrigido?)'
+        ini = busca.find(alvo) + len(x['contexto'][0])
+        itens.append({'id': x['id'], 'codigo': x['sermao'], 'tipo': 'hífen', 'parte': k, 'bloco': x['bloco'], 'ini': ini,
+                      'fim': ini + len(x['texto_de_trabalho']), 'antes': x['texto_de_trabalho'], 'ocr': x['sinal']['ocr1'],
+                      'proposta': '', 'recorte': x['marcar'], 'marcar': [], 'ponto': None, 'padrao': '1883'})
+    assert len(itens) == len(dec), 'decisões sem item: %d de %d' % (len(dec) - len(itens), len(dec))
+    os.makedirs(saida, exist_ok=True)
+    json.dump(itens, open(os.path.join(saida, 'itens.json'), 'w', encoding='utf-8'), ensure_ascii=False)
+    print('itens:', len(itens))
+
+
 if __name__ == '__main__':
     if sys.argv[1] == 'preparar':
         preparar(int(sys.argv[2]), sys.argv[3], sys.argv[4] if len(sys.argv) > 4 else 'a')
@@ -631,5 +670,7 @@ if __name__ == '__main__':
         aplicar(int(sys.argv[2]), sys.argv[3], sys.argv[4], sys.argv[5] if len(sys.argv) > 5 else None)
     elif sys.argv[1] == 'manual':
         manual(int(sys.argv[2]), sys.argv[3])
+    elif sys.argv[1] == 'montar':
+        montar(int(sys.argv[2]), sys.argv[3], sys.argv[4], sys.argv[5])
     elif sys.argv[1] == 'catalogo':
         catalogo(int(sys.argv[2]))

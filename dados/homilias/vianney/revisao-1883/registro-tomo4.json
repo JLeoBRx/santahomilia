@@ -1,0 +1,1245 @@
+{
+ "_leia": [
+  "Revisão do texto francês pela edição de 1883 (edição de referência), tomo 4.",
+  "Cada item é uma diferença achada na conferência do texto de trabalho (transcrição da edição de 1893) com a digitalização de 1883, conferida na imagem da página.",
+  "acao: A = leitura de 1883 aplicada; T = leitura de 1883 tirada da imagem (o OCR errou); S = trecho trocado pela leitura de 1883 com a pontuação de 1883; M = mantido (o texto de trabalho já está de acordo com 1883; a diferença é erro do OCR); X = resolvido junto com outro item; D = em dúvida (mantido até decisão); H = hífen interno tirado (resto de quebra de linha, conferido na imagem de 1883); R = remetido a outra tarefa da etapa (mantido até lá).",
+  "\"antes\" é a leitura do texto de trabalho (1893): quando foi trocada, fica aqui como variante. \"ocr\" é o que o OCR leu em 1883. \"paginas_1883_pdf\" são as páginas do PDF de 1883."
+ ],
+ "itens": [
+  {
+   "id": "v64-003",
+   "codigo": "v64",
+   "bloco": "@paragrafo 10",
+   "tipo": "variante",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    20
+   ],
+   "antes": "bon",
+   "depois": "bon",
+   "ocr": "l3on",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): 1883 (p. 20) tem «le bon Dieu», como o texto de trabalho; o OCR 1 leu «l3on»"
+  },
+  {
+   "id": "v64-007",
+   "codigo": "v64",
+   "bloco": "@paragrafo 16",
+   "tipo": "variante",
+   "acao": "R",
+   "paginas_1883_pdf": [
+    26
+   ],
+   "antes": "(Note du Saint.)",
+   "depois": "(Note du Saint.)",
+   "ocr": "",
+   "motivo": "remetido a outra tarefa da etapa; mantido o texto de trabalho até lá: 1C2-06 – na imagem (p. 26) 1883 tem a frase contínua «Saint Jean Chrysostome l’appelle», sem «(Note du Saint.)» e sem quebra de parágrafo; a estrutura de v64 §16 é tratada na 1C2-06"
+  },
+  {
+   "id": "v64-h016",
+   "codigo": "v64",
+   "bloco": "@paragrafo 8",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    18
+   ],
+   "antes": "embû-ches",
+   "depois": "embûches",
+   "ocr": "embûches",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 18) tem «embû-/ches», partida no fim da linha; a palavra é «embûches»"
+  },
+  {
+   "id": "v64-h018",
+   "codigo": "v64",
+   "bloco": "@paragrafo 12",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    23
+   ],
+   "antes": "Profa-nation",
+   "depois": "Profanation",
+   "ocr": "profanation",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 23) tem «profanation» inteira na linha (a maiúscula do texto de trabalho fica, pela regra de não restaurar maiúsculas)"
+  },
+  {
+   "id": "v64-h019",
+   "codigo": "v64",
+   "bloco": "@paragrafo 12",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    23
+   ],
+   "antes": "pro-fanées",
+   "depois": "profanées",
+   "ocr": "profanées",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 23) tem «profanées» inteira na linha"
+  },
+  {
+   "id": "v64-h021",
+   "codigo": "v64",
+   "bloco": "@paragrafo 15",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    25
+   ],
+   "antes": "recher-ches",
+   "depois": "recherches",
+   "ocr": "recherches",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 25) tem «recherches» inteira na linha"
+  },
+  {
+   "id": "v65-001",
+   "codigo": "v65",
+   "bloco": "@paragrafo 1",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    30
+   ],
+   "antes": "",
+   "depois": "pris",
+   "ocr": "pris",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v65-003",
+   "codigo": "v65",
+   "bloco": "@paragrafo 7",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    35
+   ],
+   "antes": "est",
+   "depois": "était",
+   "ocr": "était",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v65-006",
+   "codigo": "v65",
+   "bloco": "@paragrafo 10",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    39
+   ],
+   "antes": "voix",
+   "depois": "vie",
+   "ocr": "vie",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v65-007",
+   "codigo": "v65",
+   "bloco": "@paragrafo 14",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    44
+   ],
+   "antes": "sa",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v65-h007",
+   "codigo": "v65",
+   "bloco": "@paragrafo 9",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    38
+   ],
+   "antes": "vesti-bule",
+   "depois": "vestibule",
+   "ocr": "vestibule",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 38) tem «vesti-/bule», partida no fim da linha; a palavra é «vestibule»"
+  },
+  {
+   "id": "v65-h008",
+   "codigo": "v65",
+   "bloco": "@paragrafo 10",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    39
+   ],
+   "antes": "consé-quent",
+   "depois": "conséquent",
+   "ocr": "conséquent",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 39) tem «con-/séquent», partida no fim da linha; a palavra é «conséquent»"
+  },
+  {
+   "id": "v65-h009",
+   "codigo": "v65",
+   "bloco": "@paragrafo 13",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    42
+   ],
+   "antes": "pé-nitente",
+   "depois": "pénitente",
+   "ocr": "pénitente",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 42) tem «pénitente» inteira na linha"
+  },
+  {
+   "id": "v66-h011",
+   "codigo": "v66",
+   "bloco": "@paragrafo 2",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    51
+   ],
+   "antes": "al-ler",
+   "depois": "aller",
+   "ocr": "aller",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 51) tem «al-/ler», partida no fim da linha; a palavra é «aller»"
+  },
+  {
+   "id": "v66-h012",
+   "codigo": "v66",
+   "bloco": "@paragrafo 3",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    53
+   ],
+   "antes": "spec-tacle",
+   "depois": "spectacle",
+   "ocr": "spectacle",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 53) tem «spectacle» inteira na linha"
+  },
+  {
+   "id": "v66-h013",
+   "codigo": "v66",
+   "bloco": "@paragrafo 4",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    54
+   ],
+   "antes": "man-ger",
+   "depois": "manger",
+   "ocr": "manger",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 54) tem «man-/ger», partida no fim da linha; a palavra é «manger»"
+  },
+  {
+   "id": "v66-h014",
+   "codigo": "v66",
+   "bloco": "@paragrafo 13",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    65
+   ],
+   "antes": "au-raient",
+   "depois": "auraient",
+   "ocr": "auraient",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 65) tem «auraient» inteira na linha"
+  },
+  {
+   "id": "v66-h015",
+   "codigo": "v66",
+   "bloco": "@paragrafo 14",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    66
+   ],
+   "antes": "com-ment",
+   "depois": "comment",
+   "ocr": "comment",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 66) tem «comment» inteira na linha"
+  },
+  {
+   "id": "v67-001",
+   "codigo": "v67",
+   "bloco": "@paragrafo 2",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    71
+   ],
+   "antes": "ou",
+   "depois": "et",
+   "ocr": "et",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v67-h006",
+   "codigo": "v67",
+   "bloco": "@paragrafo 13",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    82
+   ],
+   "antes": "persé-vérer",
+   "depois": "persévérer",
+   "ocr": "persévérer",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 82) tem «persévérer» inteira na linha"
+  },
+  {
+   "id": "v68-001",
+   "codigo": "v68",
+   "bloco": "@paragrafo 1",
+   "tipo": "variante",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    87
+   ],
+   "antes": "Voilà,",
+   "depois": "Voilà,",
+   "ocr": "A ,",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): 1883 (p. 87) abre com capitular ornada: «Voilà, M. F.»; o OCR 1 não leu a capitular"
+  },
+  {
+   "id": "v68-003",
+   "codigo": "v68",
+   "bloco": "@paragrafo 6",
+   "tipo": "variante",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    92
+   ],
+   "antes": "II. – Il",
+   "depois": "II. – Il",
+   "ocr": "IL II",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): 1883 (p. 92) tem «II. Il serait»; o travessão depois do número de seção é convenção do texto de trabalho; o OCR 1 leu «IL II»"
+  },
+  {
+   "id": "v68-h004",
+   "codigo": "v68",
+   "bloco": "@paragrafo 6",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    93
+   ],
+   "antes": "pas-sion",
+   "depois": "passion",
+   "ocr": "passion",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 93) tem «passion» inteira na linha"
+  },
+  {
+   "id": "v68-h008",
+   "codigo": "v68",
+   "bloco": "@paragrafo 12",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    104
+   ],
+   "antes": "triom-phante",
+   "depois": "triomphante",
+   "ocr": "triomphante",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 104) tem «triomphante» inteira na linha"
+  },
+  {
+   "id": "v69-001",
+   "codigo": "v69",
+   "bloco": "@paragrafo 2",
+   "tipo": "trecho-divergente",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    106,
+    107
+   ],
+   "antes": "démon",
+   "depois": "démon",
+   "ocr": "dé- (1) Délai] de tout cela... mon",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): 1883 (p. 106–107) tem «dé-/mon» partido entre as páginas, com o rodapé «(1) Détail de tout cela… (Note du Vénérable.)» no meio; o texto de trabalho já tem «démon»"
+  },
+  {
+   "id": "v69-002",
+   "codigo": "v69",
+   "bloco": "@paragrafo 10",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    112
+   ],
+   "antes": "faire",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v69-003",
+   "codigo": "v69",
+   "bloco": "@paragrafo 14",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    117
+   ],
+   "antes": "fait tant",
+   "depois": "tant fait",
+   "ocr": "tant fait",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v69-h005",
+   "codigo": "v69",
+   "bloco": "@paragrafo 3",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    107
+   ],
+   "antes": "pen-sées",
+   "depois": "pensées",
+   "ocr": "pensées",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 107) tem «pensées» inteira na linha"
+  },
+  {
+   "id": "v69-h008",
+   "codigo": "v69",
+   "bloco": "@paragrafo 8",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    111
+   ],
+   "antes": "con-frérie",
+   "depois": "confrérie",
+   "ocr": "confrérie",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 111) tem «confrérie» inteira na linha"
+  },
+  {
+   "id": "v69-h011",
+   "codigo": "v69",
+   "bloco": "@paragrafo 15",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    118
+   ],
+   "antes": "con-sultait",
+   "depois": "consultait",
+   "ocr": "consultait",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 118) tem «con-/sultait», partida no fim da linha; a palavra é «consultait»"
+  },
+  {
+   "id": "v69-h013",
+   "codigo": "v69",
+   "bloco": "@paragrafo 16",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    119
+   ],
+   "antes": "mal-heureux",
+   "depois": "malheureux",
+   "ocr": "malheureux",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 119) tem «mal-/heureux», partida no fim da linha; a palavra é «malheureux»"
+  },
+  {
+   "id": "v70-001",
+   "codigo": "v70",
+   "bloco": "@paragrafo 1",
+   "tipo": "trecho-divergente",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    123
+   ],
+   "antes": "Quelle bonté, M F., quelle tendresse de la",
+   "depois": "Quelle bonté, M F., quelle tendresse de la",
+   "ocr": "de mon Père céleste. (S. Matth., xvui, 10.)",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): 1883 (p. 123) tem «Quelle bonté, M. F., quelle tendresse de la part», como o texto de trabalho; o OCR 1 juntou o fim da epígrafe ao começo do sermão"
+  },
+  {
+   "id": "v70-002",
+   "codigo": "v70",
+   "bloco": "@paragrafo 6",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    129
+   ],
+   "antes": "quel",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v70-005",
+   "codigo": "v70",
+   "bloco": "@paragrafo 22",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    142
+   ],
+   "antes": "les",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v70-h009",
+   "codigo": "v70",
+   "bloco": "@paragrafo 1",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    124
+   ],
+   "antes": "mon-trer",
+   "depois": "montrer",
+   "ocr": "montrer",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 124) tem «montrer» inteira na linha"
+  },
+  {
+   "id": "v70-h010",
+   "codigo": "v70",
+   "bloco": "@paragrafo 3",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    126
+   ],
+   "antes": "gar-diens",
+   "depois": "gardiens",
+   "ocr": "gardiens",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 126) tem «gardiens» inteira na linha"
+  },
+  {
+   "id": "v70-h011",
+   "codigo": "v70",
+   "bloco": "@paragrafo 4",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    127
+   ],
+   "antes": "em-porter",
+   "depois": "emporter",
+   "ocr": "emporter",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 127) tem «emporter» inteira na linha"
+  },
+  {
+   "id": "v70-h013",
+   "codigo": "v70",
+   "bloco": "@paragrafo 6",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    129
+   ],
+   "antes": "com-bien",
+   "depois": "combien",
+   "ocr": "combien",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 129) tem «combien» inteira na linha"
+  },
+  {
+   "id": "v71-001",
+   "codigo": "v71",
+   "bloco": "@paragrafo 1",
+   "tipo": "trecho-divergente",
+   "acao": "T",
+   "paginas_1883_pdf": [
+    143
+   ],
+   "antes": "saints,",
+   "depois": "saint,",
+   "ocr": "saint, parce que je suis saint, (Lévit., xix, 2.) R> O Y E Z saint,",
+   "motivo": "leitura de 1883 conferida na imagem (o OCR errou; o texto foi tirado da imagem): 1883 (p. 143), no corpo: «Soyez saint, parce que je suis saint»; o OCR 1 juntou a epígrafe ao começo do sermão"
+  },
+  {
+   "id": "v71-h006",
+   "codigo": "v71",
+   "bloco": "@paragrafo 6",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    148
+   ],
+   "antes": "chré-tienne",
+   "depois": "chrétienne",
+   "ocr": "chrétienne",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 148) tem «chrétienne» inteira na linha"
+  },
+  {
+   "id": "v71-h007",
+   "codigo": "v71",
+   "bloco": "@paragrafo 6",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    150
+   ],
+   "antes": "condam-nation",
+   "depois": "condamnation",
+   "ocr": "condamnation",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 150) tem «condam-/nation», partida no fim da linha; a palavra é «condamnation»"
+  },
+  {
+   "id": "v71-h009",
+   "codigo": "v71",
+   "bloco": "@paragrafo 13",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    155
+   ],
+   "antes": "salu-taires",
+   "depois": "salutaires",
+   "ocr": "salutaires",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 155) tem «salutaires» inteira na linha"
+  },
+  {
+   "id": "v72-003",
+   "codigo": "v72",
+   "bloco": "@paragrafo 6",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    163
+   ],
+   "antes": "de",
+   "depois": "pour",
+   "ocr": "pour",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v72-005",
+   "codigo": "v72",
+   "bloco": "@paragrafo 8",
+   "tipo": "variante",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    166
+   ],
+   "antes": "monastère de Saint Séride, où",
+   "depois": "monastère de..... où",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: 1883 (p. 166) deixa o nome do mosteiro em branco («monastère de..... où», cinco pontos, conferidos ampliados); 1893 completou «Saint Séride»"
+  },
+  {
+   "id": "v72-h009",
+   "codigo": "v72",
+   "bloco": "@paragrafo 4",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    161
+   ],
+   "antes": "affai-blit",
+   "depois": "affaiblit",
+   "ocr": "affaiblit",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 161) tem «affaiblit» inteira na linha"
+  },
+  {
+   "id": "v72-h011",
+   "codigo": "v72",
+   "bloco": "@paragrafo 6",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    163
+   ],
+   "antes": "sépul-cre",
+   "depois": "sépulcre",
+   "ocr": "sépulcre",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 163) tem «sépul-/cre», partida no fim da linha; a palavra é «sépulcre»"
+  },
+  {
+   "id": "v72-h012",
+   "codigo": "v72",
+   "bloco": "@paragrafo 7",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    164
+   ],
+   "antes": "gué-rissaient",
+   "depois": "guérissaient",
+   "ocr": "guérissaient",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 164) tem «guérissaient» inteira na linha"
+  },
+  {
+   "id": "v73-001",
+   "codigo": "v73",
+   "bloco": "@paragrafo 1",
+   "tipo": "trecho-divergente",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    171
+   ],
+   "antes": "nos parents et nos amis, qui sont sortis de ce",
+   "depois": "nos parents et nos amis, qui sont sortis de ce",
+   "ocr": "n o s P a r e n ' s e * n o s a m * s » B O n^ s o r ^ s ^ e c e ^fiP",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): 1883 (p. 171) tem «nos parents et nos amis, qui sont sortis de ce monde», como o texto de trabalho; primeira linha depois da capitular, que o OCR 1 leu mal"
+  },
+  {
+   "id": "v73-005",
+   "codigo": "v73",
+   "bloco": "@paragrafo 12",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    183
+   ],
+   "antes": "leur",
+   "depois": "lui",
+   "ocr": "lui",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v73-006",
+   "codigo": "v73",
+   "bloco": "@paragrafo 14",
+   "tipo": "trecho-divergente",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    184,
+    185
+   ],
+   "antes": "souffrait",
+   "depois": "souffrait",
+   "ocr": "souf- (1) Voir noie J à la fin du volume. (2) lui, une noie marginale du vénérable, malheureusement effacée frait",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): 1883 (p. 184–185) tem «souf-/frait» partido entre as páginas, com os rodapés no meio; o texto de trabalho já tem «souffrait»"
+  },
+  {
+   "id": "v73-h012",
+   "codigo": "v73",
+   "bloco": "@paragrafo 9",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    180
+   ],
+   "antes": "in-firme",
+   "depois": "infirme",
+   "ocr": "infirme",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 180) tem «in-/firme», partida no fim da linha; a palavra é «infirme»"
+  },
+  {
+   "id": "v73-h013",
+   "codigo": "v73",
+   "bloco": "@paragrafo 10",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    181
+   ],
+   "antes": "eus-sent",
+   "depois": "eussent",
+   "ocr": "eussent",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 181) tem «eus-/sent», partida no fim da linha; a palavra é «eussent»"
+  },
+  {
+   "id": "v73-h016",
+   "codigo": "v73",
+   "bloco": "@paragrafo 14",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    184
+   ],
+   "antes": "sacre-ments",
+   "depois": "sacrements",
+   "ocr": "sacrements",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 184) tem «sacrements» inteira na linha"
+  },
+  {
+   "id": "v73-h018",
+   "codigo": "v73",
+   "bloco": "@paragrafo 15",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    186
+   ],
+   "antes": "ren-dez",
+   "depois": "rendez",
+   "ocr": "rendez",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 186) tem «rendez-/moi», com «rendez» inteiro; o hífen do fim da linha é o de «rendez-moi», que fica"
+  },
+  {
+   "id": "v74-002",
+   "codigo": "v74",
+   "bloco": "@paragrafo 9",
+   "tipo": "falta-em-1883",
+   "acao": "R",
+   "paginas_1883_pdf": [
+    196
+   ],
+   "antes": "foi enseignées par l’Église, il est aussi nécessaire de croire à l’existence du purgatoire que de croire an mystère de l’Incarnation. Le chrétien qui refuserait l’assentiment de sa raison dans l’un et l’autre cas commettrait un péché mortel d’infidélité, et sortirait de la voie du salut.",
+   "depois": "foi enseignées par l’Église, il est aussi nécessaire de croire à l’existence du purgatoire que de croire an mystère de l’Incarnation. Le chrétien qui refuserait l’assentiment de sa raison dans l’un et l’autre cas commettrait un péché mortel d’infidélité, et sortirait de la voie du salut.",
+   "ocr": "",
+   "motivo": "remetido a outra tarefa da etapa; mantido o texto de trabalho até lá: 1C2-06 – na imagem (p. 196) a frase não está em 1883; a estrutura de v74 §9/§10 é tratada na 1C2-06"
+  },
+  {
+   "id": "v74-003",
+   "codigo": "v74",
+   "bloco": "@paragrafo 12",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    199
+   ],
+   "antes": "la",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v74-h005",
+   "codigo": "v74",
+   "bloco": "@paragrafo 4",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    193
+   ],
+   "antes": "com-mencerais",
+   "depois": "commencerais",
+   "ocr": "commencerais",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 193) tem «com-/mencerais», partida no fim da linha; a palavra é «commencerais»"
+  },
+  {
+   "id": "v74-h010",
+   "codigo": "v74",
+   "bloco": "@paragrafo 6",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    195
+   ],
+   "antes": "au-jourd",
+   "depois": "aujourd",
+   "ocr": "aujourd",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 195) tem «au-/jourd’hui», partida no fim da linha; a palavra é «aujourd’hui»"
+  },
+  {
+   "id": "v74-h012",
+   "codigo": "v74",
+   "bloco": "@paragrafo 10",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    197
+   ],
+   "antes": "con-damné",
+   "depois": "condamné",
+   "ocr": "condamné",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 197) tem «con-/damné», partida no fim da linha; a palavra é «condamné»"
+  },
+  {
+   "id": "v75-001",
+   "codigo": "v75",
+   "bloco": "@paragrafo 1",
+   "tipo": "trecho-divergente",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    203
+   ],
+   "antes": "Dieu, M.F., peut-il nous",
+   "depois": "Dieu, M.F., peut-il nous",
+   "ocr": "u*\"iï n o u s",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): 1883 (p. 203) tem «Dieu, M. F., peut-il nous montrer», como o texto de trabalho; primeira linha depois da capitular, que o OCR 1 leu mal"
+  },
+  {
+   "id": "v75-004",
+   "codigo": "v75",
+   "bloco": "@paragrafo 8",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    211
+   ],
+   "antes": "prions",
+   "depois": "prions-le",
+   "ocr": "prions-le",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v75-006",
+   "codigo": "v75",
+   "bloco": "@paragrafo 16",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    220
+   ],
+   "antes": "",
+   "depois": "a",
+   "ocr": "a",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v75-007",
+   "codigo": "v75",
+   "bloco": "@paragrafo 16",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    220
+   ],
+   "antes": "",
+   "depois": "à prier,",
+   "ocr": "à prier,",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v75-008",
+   "codigo": "v75",
+   "bloco": "@paragrafo 16",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    220
+   ],
+   "antes": "ai",
+   "depois": "avais",
+   "ocr": "avais",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v75-h007",
+   "codigo": "v75",
+   "bloco": "@paragrafo 5",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    209
+   ],
+   "antes": "compas-sion",
+   "depois": "compassion",
+   "ocr": "compassion",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 209) tem «compassion» inteira na linha"
+  },
+  {
+   "id": "v75-h008",
+   "codigo": "v75",
+   "bloco": "@paragrafo 7",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    210
+   ],
+   "antes": "pa-rents",
+   "depois": "parents",
+   "ocr": "parents",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 210) tem «parents» inteira na linha"
+  },
+  {
+   "id": "v75-h011",
+   "codigo": "v75",
+   "bloco": "@paragrafo 11",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    214
+   ],
+   "antes": "Vou-loir",
+   "depois": "Vouloir",
+   "ocr": "Vouloir",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 214) tem «Vouloir» inteira na linha"
+  },
+  {
+   "id": "v75-h012",
+   "codigo": "v75",
+   "bloco": "@paragrafo 15",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    219
+   ],
+   "antes": "Au-gustin",
+   "depois": "Augustin",
+   "ocr": "Augustin",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 219) tem «Augustin» inteira na linha"
+  },
+  {
+   "id": "v75-h014",
+   "codigo": "v75",
+   "bloco": "@paragrafo 17",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    221
+   ],
+   "antes": "débau-ches",
+   "depois": "débauches",
+   "ocr": "débauches",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 221) tem «débauches» inteira na linha"
+  },
+  {
+   "id": "v76-001",
+   "codigo": "v76",
+   "bloco": "@paragrafo 1",
+   "tipo": "variante",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    223
+   ],
+   "antes": "A quoi,",
+   "depois": "A quoi,",
+   "ocr": "o i ,",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): 1883 (p. 223) abre com capitular ornada: «A quoi, M. F.»; o OCR 1 não leu a capitular"
+  },
+  {
+   "id": "v76-h004",
+   "codigo": "v76",
+   "bloco": "@paragrafo 5",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    227
+   ],
+   "antes": "commen-cement",
+   "depois": "commencement",
+   "ocr": "commencement",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 227) tem «commencement» inteira na linha"
+  },
+  {
+   "id": "v76-h006",
+   "codigo": "v76",
+   "bloco": "@paragrafo 16",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    237
+   ],
+   "antes": "man-geaient",
+   "depois": "mangeaient",
+   "ocr": "mangeaient",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 237) tem «mangeaient» inteira na linha"
+  },
+  {
+   "id": "v77-003",
+   "codigo": "v77",
+   "bloco": "@paragrafo 5",
+   "tipo": "variante",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    247
+   ],
+   "antes": "De",
+   "depois": "De",
+   "ocr": "l... Do",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): 1883 (p. 247) tem «j’ai dit !… De grâce», como o texto de trabalho; o OCR 1 leu «Do»"
+  },
+  {
+   "id": "v77-h007",
+   "codigo": "v77",
+   "bloco": "@paragrafo 1",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    243
+   ],
+   "antes": "aban-donner",
+   "depois": "abandonner",
+   "ocr": "abandonner",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 243) tem «abandonner» inteira na linha"
+  },
+  {
+   "id": "v77-h008",
+   "codigo": "v77",
+   "bloco": "@paragrafo 2",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    244
+   ],
+   "antes": "re-posons",
+   "depois": "reposons",
+   "ocr": "reposons",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 244) tem «reposons-nous», com «reposons» inteiro; o hífen de «-nous» fica"
+  },
+  {
+   "id": "v77-h009",
+   "codigo": "v77",
+   "bloco": "@paragrafo 3",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    245
+   ],
+   "antes": "défen-dra",
+   "depois": "défendra",
+   "ocr": "défendra",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 245) tem «défendra» inteira na linha"
+  },
+  {
+   "id": "v77-h010",
+   "codigo": "v77",
+   "bloco": "@paragrafo 4",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    246
+   ],
+   "antes": "in-fâme",
+   "depois": "infâme",
+   "ocr": "infâme",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 246) tem «infâme» inteira na linha"
+  },
+  {
+   "id": "v78-h007",
+   "codigo": "v78",
+   "bloco": "@paragrafo 12",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    265
+   ],
+   "antes": "in-térieurement",
+   "depois": "intérieurement",
+   "ocr": "intérieurement",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 265) tem «in-/térieurement», partida no fim da linha; a palavra é «intérieurement»"
+  },
+  {
+   "id": "v79-001",
+   "codigo": "v79",
+   "bloco": "@paragrafo 1",
+   "tipo": "trecho-divergente",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    273
+   ],
+   "antes": "la grandeur de la",
+   "depois": "la grandeur de la",
+   "ocr": "*W*W * a É> r a nd° u r ^ e ! a",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): 1883 (p. 273) tem «la grandeur de la miséricorde», como o texto de trabalho; primeira linha depois da capitular, que o OCR 1 leu mal"
+  },
+  {
+   "id": "v79-002",
+   "codigo": "v79",
+   "bloco": "@paragrafo 6",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    276
+   ],
+   "antes": "par",
+   "depois": "sur",
+   "ocr": "sur",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v79-004",
+   "codigo": "v79",
+   "bloco": "@paragrafo 8",
+   "tipo": "variante",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    278,
+    279
+   ],
+   "antes": "sacrement de Pénitence.",
+   "depois": "sacrement de Pénitence.",
+   "ocr": "sa-",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): 1883 (p. 278) tem «sa-/crement de Pénitence.» partido no fim da linha; o texto de trabalho já tem «sacrement de Pénitence.»"
+  },
+  {
+   "id": "v79-005",
+   "codigo": "v79",
+   "bloco": "@paragrafo 18",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    284
+   ],
+   "antes": "",
+   "depois": "bien",
+   "ocr": "bien",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v79-006",
+   "codigo": "v79",
+   "bloco": "@paragrafo 22",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    286
+   ],
+   "antes": "qu’apporte",
+   "depois": "qu’y apporte",
+   "ocr": "qu'y apporte",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v79-007",
+   "codigo": "v79",
+   "bloco": "@paragrafo 23",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    288
+   ],
+   "antes": "pas",
+   "depois": "point",
+   "ocr": "point",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v79-008",
+   "codigo": "v79",
+   "bloco": "@paragrafo 27",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    290
+   ],
+   "antes": "",
+   "depois": "ces",
+   "ocr": "ces",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v79-h009",
+   "codigo": "v79",
+   "bloco": "@paragrafo 5",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    276
+   ],
+   "antes": "encou-rager",
+   "depois": "encourager",
+   "ocr": "encourager",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 276) tem «en-/courager», partida no fim da linha; a palavra é «encourager»"
+  },
+  {
+   "id": "v79-h011",
+   "codigo": "v79",
+   "bloco": "@paragrafo 8",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    278
+   ],
+   "antes": "o-lives",
+   "depois": "olives",
+   "ocr": "olives",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 278) tem «o-/lives», partida no fim da linha; a palavra é «olives»"
+  },
+  {
+   "id": "v79-h014",
+   "codigo": "v79",
+   "bloco": "@paragrafo 18",
+   "tipo": "hífen",
+   "acao": "H",
+   "paginas_1883_pdf": [
+    284
+   ],
+   "antes": "per-sonne",
+   "depois": "personne",
+   "ocr": "personne",
+   "motivo": "hífen interno tirado: na imagem de 1883 a palavra está inteira na linha ou partida só no fim da linha (o hífen do texto de trabalho é resto de quebra de linha): 1883 (p. 284) tem «per-/sonne», partida no fim da linha; a palavra é «personne»"
+  }
+ ]
+}
