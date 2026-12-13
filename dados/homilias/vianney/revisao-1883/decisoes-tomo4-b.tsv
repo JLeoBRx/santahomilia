@@ -4,6 +4,7 @@
 # critérios: palavras seguem 1883 (V11); erro evidente de 1883 no próprio sintagma → mantida a forma correta do texto (V5); outra grafia da mesma palavra → mantida (V11: particularidades ortográficas não se restauram)
 # «p.» = página do PDF de 1883; a página impressa e o recorte de cada item estão em conferencia-tomo4-b.json
 # a aplicação é uma fase separada, que depende de autorização específica; até lá o texto de trabalho não muda
+# atualização de 13/12/2026 (autorização da aplicação): v66-b008 passou de pendência (D) a S, por decisão do responsável; as outras 122 decisões não mudaram
 # id	acao	arg1	arg2	arg3	(A=leitura de 1883; T=texto tirado da imagem; S=trocar arg1 por arg2, motivo em arg3; H=tirar o hífen interno; M=manter, motivo em arg1; X=junto com outro item; R=remetido à tarefa arg1, motivo em arg2; D=dúvida, motivo em arg1)
 # palavras da passada b (88: 87 trocas curtas e v76-b016, reservado à 1C2-07)
 v64-b001	A
@@ -24,7 +25,9 @@ v66-b004	A
 v66-b005	A
 v66-b006	A
 v66-b007	A
-v66-b008	D	1883 (p. 65) imprime «ne l’avaient pas chassé. « Vous»; o texto tem «ne les avaient pas chassés. “ Vous». O item cobre só «chassés»: aplicado sozinho daria «ne les avaient pas chassé», que não é nem 1883 nem o texto de trabalho. A diferença «les» × «l’» não está entre os itens do levantamento. Proposta para a decisão do responsável: trocar o trecho inteiro «ne les avaient pas chassés.» por «ne l’avaient pas chassé.», mantendo a aspa “ da convenção do texto
+# v66-b008: na conferência, pendência (D) – «1883 (p. 65) imprime «ne l’avaient pas chassé. « Vous»; o texto tem «ne les avaient pas chassés. “ Vous». O item cobre só «chassés»: aplicado sozinho daria «ne les avaient pas chassé», que não é nem 1883 nem o texto de trabalho. A diferença «les» × «l’» não está entre os itens do levantamento. Proposta para a decisão do responsável: trocar o trecho inteiro «ne les avaient pas chassés.» por «ne l’avaient pas chassé.», mantendo a aspa “ da convenção do texto»
+# decisão do responsável de 13/12/2026, na autorização da aplicação: trocar o trecho inteiro por «ne l’avaient pas chassé.», preservando a aspa
+v66-b008	S	ne les avaient pas chassés.	ne l’avaient pas chassé.	1883 (p. 65) imprime «ne l’avaient pas chassé.»; trecho inteiro trocado por decisão do responsável (13/12/2026), para não juntar formas de 1883 e do texto; a aspa “ do texto fica
 v66-b009	A
 v67-b002	A
 v67-b004	A

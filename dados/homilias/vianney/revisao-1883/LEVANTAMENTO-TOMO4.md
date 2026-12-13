@@ -121,3 +121,5 @@ A aplicação é a 1C2-04; até lá o texto de trabalho não muda. Detalhes em `
 - Resultado: 78 leituras de 1883, 4 leituras de 1883 tiradas da imagem (a proposta do OCR estava errada ou levava pontuação), 39 mantidos (13 por erro evidente de 1883, decisão V5), 1 pendência (v66-b008) e 1 remetido à 1C2-07 (v76-b016).
 - Se aplicadas, as decisões mudam 82 trechos, só palavras: a simulação numa cópia não mudou nenhum sinal de pontuação, hífen, parêntese, aspa, chamada de nota, nota ou cabeçalho.
 - Páginas: no tomo 4 a página impressa é a do PDF menos 8 (conferido no cabeçalho de 89 das 94 páginas usadas; as outras 5 abrem um sermão e não têm número).
+
+**1C2-05, aplicação (13/12/2026)**: v66-b008 foi decidido pelo responsável (trecho inteiro trocado por «ne l’avaient pas chassé.», com a aspa do texto). As 83 alterações (78 leituras de 1883, 4 tiradas da imagem e v66-b008) foram aplicadas; os 39 mantidos e v76-b016 (1C2-07) não mudaram. O resultado é idêntico à simulação; pontuação, hífens, parênteses, aspas, chamadas de nota e notas ficaram iguais. Registro item a item: `registro-tomo4-b.json`.

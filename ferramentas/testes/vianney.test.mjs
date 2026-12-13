@@ -22,6 +22,22 @@ const SUM = ler('sumario.json').sermoes;
 const COL = ler('colacao-1883.json').sermoes;
 const INEDITOS = ['v14', 'v17', 'v80', 'v81', 'v82', 'v83', 'v84', 'v85'];
 const texto = (c) => fs.readFileSync(path.join(V, 'frances', c + '.txt'), 'utf8');
+// trocas de palavras aplicadas depois de um registro anterior (revisão do tomo 4 pela edição de 1883, 1C2-04 e 1C2-05):
+// um trecho registrado antes continua no texto se estiver lá tal qual, ou com uma dessas trocas aplicada sobre ele
+const REVISOES_POSTERIORES = ['registro-tomo4.json', 'registro-tomo4-b.json']
+  .filter((f) => fs.existsSync(path.join(V, 'revisao-1883', f)))
+  .flatMap((f) => ler('revisao-1883/' + f).itens.filter((r) => r.antes !== r.depois));
+const noTextoComRevisoes = (cod, trecho) => {
+  const t = texto(cod).replace(/\n/g, ' ');
+  const s = trecho.replace(/\n/g, ' ');
+  if (t.includes(s)) return true;
+  for (const r of REVISOES_POSTERIORES.filter((x) => x.codigo === cod)) {
+    const de = r.antes.replace(/\n/g, ' '), para = r.depois.replace(/\n/g, ' ');
+    if (de.includes(s) && t.includes(para)) return true; // o trecho estava dentro de um trecho trocado por inteiro
+    for (let i = s.indexOf(de); i >= 0 && de; i = s.indexOf(de, i + 1)) if (t.includes(s.slice(0, i) + para + s.slice(i + de.length))) return true;
+  }
+  return false;
+};
 
 describe('Vianney, Etapa 1: catálogo e texto francês', () => {
   test('85 sermões, v01 a v85, na ordem dos tomos (22, 22, 19, 22)', () => {
@@ -182,7 +198,7 @@ describe('Vianney, Etapa 1: catálogo e texto francês', () => {
           if (pos.length) {
             for (const c of pos) assert.ok(texto(it.sermao).includes(c.depois), `${it.id}: correção de pontuação ${c.id}`);
             assert.ok(semPont(texto(it.sermao)).includes(semPont(it.depois)), `${it.id}: trecho não aplicado`);
-          } else assert.ok(texto(it.sermao).includes(it.depois), `${it.id}: trecho não aplicado`);
+          } else assert.ok(noTextoComRevisoes(it.sermao, it.depois), `${it.id}: trecho não aplicado`);
         }
         if (it.acao === 'A') assert.equal(it.depois.replace(/[()]/g, ''), it.antes.replace(/[()]/g, ''), `${it.id}: muda mais que parênteses`);
         if (it.acao === 'D') duvida.push(it.id);
@@ -358,9 +374,10 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
       for (const i of LV.itens) assert.ok(texto(i.sermao).includes(i.texto_de_trabalho), i.id + ': trecho do texto de trabalho');
       assert.ok(!CAT.some((s) => s.tomo === 4 && s.revisao_1883), 'tomo 4 sem revisão aplicada no catálogo');
     } else {
-      // depois da 1C2-04: só saem do texto os trechos das decisões aplicadas (antes ≠ depois no registro)
-      const aplicadas = new Set(ler('revisao-1883/registro-tomo4.json').itens.filter((r) => r.antes !== r.depois).map((r) => r.id));
-      for (const i of LV.itens) if (!texto(i.sermao).includes(i.texto_de_trabalho)) assert.ok(aplicadas.has(i.id), i.id + ': trecho mudado sem decisão');
+      // depois da 1C2-04 (e da 1C2-05): só saem do texto os trechos das decisões aplicadas (antes ≠ depois nos registros)
+      // ou os que uma troca aplicada alcança (o trecho tem a troca, ou está dentro do trecho trocado)
+      const aplicadas = new Set(REVISOES_POSTERIORES.map((r) => r.id));
+      for (const i of LV.itens) if (!texto(i.sermao).includes(i.texto_de_trabalho)) assert.ok(aplicadas.has(i.id) || noTextoComRevisoes(i.sermao, i.texto_de_trabalho), i.id + ': trecho mudado sem decisão');
     }
   });
 
@@ -476,7 +493,7 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.match(t4.aprovacao.texto, /e390afa/);
   });
 
-  test('1C2-05: 123 itens da segunda passada conferidos e decididos; aplicação à parte', () => {
+  test('1C2-05: 123 itens da segunda passada conferidos, decididos e aplicados (83 trocas, só palavras)', () => {
     const C2 = REG.etapas.etapa_1.subetapas['1C2'];
     const t5 = C2.tarefas.andamento.find((a) => a.tarefa === '1C2-05');
     assert.ok(t5, '1C2-05 registrada');
@@ -494,11 +511,13 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.deepEqual([...dec.keys()].sort(), escopo.map((x) => x.id).sort());
     assert.equal(dec.size, 123);
     for (const [id, d] of dec) {
-      assert.ok(['A', 'T', 'M', 'D', 'R'].includes(d.acao), id);
-      if (['T', 'M', 'D', 'R'].includes(d.acao)) assert.ok(d.args.length && d.args.every((a) => a.trim()), `${id}: ${d.acao} com argumento`);
+      assert.ok(['A', 'T', 'S', 'M', 'D', 'R'].includes(d.acao), id);
+      if (['T', 'S', 'M', 'D', 'R'].includes(d.acao)) assert.ok(d.args.length && d.args.every((a) => a.trim()), `${id}: ${d.acao} com argumento`);
     }
     assert.equal(dec.get('v76-b016').acao, 'R');
     assert.equal(dec.get('v76-b016').args[0], '1C2-07');
+    // v66-b008: pendência na conferência, depois S no trecho inteiro por decisão do responsável
+    assert.deepEqual([dec.get('v66-b008').acao, ...dec.get('v66-b008').args.slice(0, 2)], ['S', 'ne les avaient pas chassés.', 'ne l’avaient pas chassé.']);
     // registro por item: os campos pedidos, a mesma ação do TSV, páginas impressas = PDF − 8
     const CF = ler('revisao-1883/conferencia-tomo4-b.json');
     assert.equal(CF.itens.length, 123);
@@ -508,10 +527,11 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
       assert.equal(c.bloco, LEV.get(c.id).bloco, c.id);
       assert.ok(c.pagina_1883_pdf.length && c.pagina_1883_impressa.every((p, i) => p === c.pagina_1883_pdf[i] - 8), c.id);
       assert.ok(c.leitura_1883 && c.justificativa && c.recorte.folha_de_conferencia && c.recorte.caixas_no_pdf.length, c.id);
-      assert.equal(c.decisao.muda_o_texto, ['A', 'T'].includes(c.decisao.acao), c.id);
+      assert.equal(c.decisao.muda_o_texto, ['A', 'T', 'S'].includes(c.decisao.acao), c.id);
       if (!c.decisao.muda_o_texto) assert.equal(c.decisao.resultado, c.leitura_atual, c.id);
     }
-    assert.equal(CF.itens.filter((c) => c.decisao.muda_o_texto).length, 82);
+    assert.equal(CF.itens.filter((c) => c.decisao.muda_o_texto).length, 83);
+    assert.equal(CF.itens.find((c) => c.id === 'v66-b008').decisao_na_conferencia.acao, 'D');
     // até a aplicação, o texto do tomo 4 é o da 1C2-04: cada trecho ainda está no texto, depois do mesmo contexto do levantamento
     // (só o fim do contexto: a 1C2-04 tirou hífens internos de algumas palavras próximas, como «l’au-raient» em v66-b008)
     if (!/aplica(ção|da) .*conclu/.test(t5.estado) && t5.estado.includes('nada aplicado')) {
@@ -522,6 +542,30 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
         assert.equal(c.leitura_atual, x.texto_de_trabalho, c.id);
       }
       assert.ok(!fs.existsSync(path.join(V, 'revisao-1883', 'registro-tomo4-b.json')));
+    } else {
+      // aplicada: um registro por decisão, com a mesma ação e o resultado da conferência; 83 trocas, 40 sem mudança
+      const RB = ler('revisao-1883/registro-tomo4-b.json').itens;
+      assert.deepEqual(RB.map((r) => r.id).sort(), [...dec.keys()].sort());
+      const porId = new Map(CF.itens.map((c) => [c.id, c]));
+      for (const r of RB) {
+        assert.equal(r.acao, dec.get(r.id).acao, r.id);
+        assert.equal(r.depois, porId.get(r.id).decisao.resultado, r.id);
+        assert.ok(r.motivo && r.paginas_1883_pdf.length, r.id);
+      }
+      assert.equal(RB.filter((r) => r.antes !== r.depois).length, 83);
+      assert.ok(RB.filter((r) => r.antes === r.depois).every((r) => ['M', 'R'].includes(r.acao)));
+      // cada troca está no texto; os mantidos e o reservado continuam como estavam
+      for (const r of RB) {
+        const t = texto(r.codigo).replace(/\n/g, ' ');
+        if (r.antes !== r.depois) assert.ok(noTextoComRevisoes(r.codigo, r.depois), `${r.id}: troca no texto`);
+        else assert.ok(t.includes(LEV.get(r.id).contexto[0].slice(-25) + r.antes), `${r.id}: mantido intacto`);
+      }
+      assert.ok(texto('v66').includes('ne l’avaient pas chassé. “ Vous'));
+      assert.ok(texto('v76').includes('(divine), oh !'), 'v76-b016 reservado à 1C2-07');
+      // catálogo e @conferencia do tomo 4 ficam para a 1C2-13
+      for (let n = 64; n <= 79; n++) assert.match(texto(`v${n}`), /^@conferencia .*\(revisão pendente\)$/m, `v${n}`);
+      assert.ok(!CAT.some((s) => s.tomo === 4 && s.revisao_1883));
+      assert.match(t5.estado, /^concluída/);
     }
   });
 

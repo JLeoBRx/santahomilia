@@ -5,7 +5,8 @@
   "Campos: leitura_atual = texto de trabalho (transcrição de 1893) no trecho do item; leitura_1883 = o que a imagem de 1883 mostra no mesmo ponto; decisao.resultado = o trecho depois da aplicação (igual à leitura atual quando nada muda); justificativa = o que foi visto e a regra aplicada.",
   "Páginas: pagina_1883_pdf é a página do PDF de 1883 (a mesma dos outros registros); pagina_1883_impressa é o número impresso, que no tomo 4 é sempre a página do PDF menos 8. O deslocamento foi conferido no cabeçalho corrente de 89 das 94 páginas usadas (77 pela camada de texto do PDF, 12 vistas na imagem); as páginas 105, 143, 171, 223 e 243 do PDF abrem um sermão e não têm número impresso: o número dado é o da sequência, entre páginas numeradas.",
   "Recorte: folha_de_conferencia é a folha (5 recortes cada) da página de conferência entregue ao responsável; caixas_no_pdf são as caixas marcadas em vermelho no recorte, em pontos da página do PDF ([página, [x0, y0, x1, y1]]). As imagens não vão para o repositório: são refeitas da página do PDF com essas caixas.",
-  "Critérios (regras já aprovadas): palavras seguem 1883 (V11); erro evidente de 1883 no próprio sintagma ou período (pessoa, número, tempo, acento obrigatório, subjuntivo exigido pela conjunção) → mantida a forma correta do texto (V5); outra grafia da mesma palavra (paie/paye, auprès/au près) → mantida (V11: particularidades ortográficas não se restauram); pontuação fica para a passada própria (V13), mesmo quando está colada à palavra trocada; maiúscula sem acento em 1883 («A») → o texto já concorda."
+  "Critérios (regras já aprovadas): palavras seguem 1883 (V11); erro evidente de 1883 no próprio sintagma ou período (pessoa, número, tempo, acento obrigatório, subjuntivo exigido pela conjunção) → mantida a forma correta do texto (V5); outra grafia da mesma palavra (paie/paye, auprès/au près) → mantida (V11: particularidades ortográficas não se restauram); pontuação fica para a passada própria (V13), mesmo quando está colada à palavra trocada; maiúscula sem acento em 1883 («A») → o texto já concorda.",
+  "Atualização de 13/12/2026 (aplicação da 1C2-05, autorizada pelo responsável): v66-b008 passou de pendência (D) a S, trecho inteiro, por decisão do responsável; a decisão da conferência fica em decisao_na_conferencia. As 83 trocas foram aplicadas ao texto de trabalho; o registro da aplicação, item a item, é registro-tomo4-b.json."
  ],
  "resumo": {
   "itens": 123,
@@ -18,10 +19,10 @@
    "A": 78,
    "M": 39,
    "T": 4,
-   "D": 1,
+   "S": 1,
    "R": 1
   },
-  "mudariam_o_texto": 82,
+  "mudariam_o_texto": 83,
   "mantidos_por_V5": [
    "v64-b004",
    "v66-a002",
@@ -37,12 +38,14 @@
    "v77-b001",
    "v79-a001"
   ],
-  "pendencia": [
-   "v66-b008"
-  ],
   "remetido_1C2_07": [
    "v76-b016"
-  ]
+  ],
+  "pendencia_na_conferencia": [
+   "v66-b008"
+  ],
+  "pendencia_resolvida": "v66-b008: S no trecho inteiro, por decisão do responsável (13/12/2026)",
+  "aplicacao": "aplicada em 2026-12-13: 83 trocas no texto de trabalho (registro-tomo4-b.json)"
  },
  "itens": [
   {
@@ -958,12 +961,13 @@
    "leitura_atual": "chassés. “",
    "leitura_1883": "chassé. «",
    "decisao": {
-    "acao": "D",
-    "descricao": "pendência: mantido o texto de trabalho até decisão do responsável",
-    "resultado": "chassés. “",
-    "muda_o_texto": false
+    "acao": "S",
+    "descricao": "seguir 1883 no trecho inteiro, por decisão do responsável (13/12/2026)",
+    "trecho": "ne les avaient pas chassés.",
+    "resultado": "ne l’avaient pas chassé.",
+    "muda_o_texto": true
    },
-   "justificativa": "1883 (p. 65) imprime «ne l’avaient pas chassé.»: o item cobre só «chassés», e a outra diferença («les» × «l’») não está no levantamento. Mantido até decisão do responsável.",
+   "justificativa": "1883 (p. 65) imprime «ne l’avaient pas chassé.»: o item cobria só «chassés», e aplicá-lo sozinho juntaria formas de 1883 e do texto; o responsável decidiu trocar o trecho inteiro «ne les avaient pas chassés.» por «ne l’avaient pas chassé.», preservando a aspa “ do texto.",
    "recorte": {
     "folha_de_conferencia": "f05",
     "caixas_no_pdf": [
@@ -986,6 +990,12 @@
       ]
      ]
     ]
+   },
+   "decisao_na_conferencia": {
+    "acao": "D",
+    "descricao": "pendência: mantido o texto de trabalho até decisão do responsável",
+    "resultado": "chassés. “",
+    "justificativa": "1883 (p. 65) imprime «ne l’avaient pas chassé.»: o item cobre só «chassés», e a outra diferença («les» × «l’») não está no levantamento. Mantido até decisão do responsável."
    }
   },
   {
