@@ -143,3 +143,9 @@ A aplicação é a 1C2-04; até lá o texto de trabalho não muda. Detalhes em `
 - v76-b016: «(divine), oh ! qu’elle» passa a «(divine), ô qu’elle», como em 1883 (p. 231), pela V11.
 - v77-s018: «d’un voisin se prêtera» passa a «d’un voisin, se prêtera», com a vírgula de 1883 (p. 243), pela V11; este item não entra na passada de pontuação (V13).
 - O resultado é idêntico à simulação; só esses três trechos mudaram.
+
+**1C2-08, fase de revisão (14/12/2026)**: revisão das 165 alterações aplicadas da 1C2-04 à 1C2-07, à procura de leituras do OCR aplicadas por engano. Nenhum texto foi alterado.
+
+- Triagem automática (`revisao_registros_1883.py triar`, critérios A a F): 40 alterações sinalizadas, 125 sem nenhum critério acionado; as 165 leituras aplicadas estão no texto atual.
+- As 40 sinalizadas foram vistas de novo na imagem de 1883, ampliada: 40 confirmadas, nenhum erro, nenhuma inconclusiva. Registro item a item em `revisao-registros-tomo4.json`.
+- Observações fora do escopo: o «:» de «moyens: se servait-il» (v64), que 1883 não imprime (passada de pontuação, V13); «an mystère» e «de foi enseignées» no trecho devolvido à nota 9 de v74, onde 1883 imprime «au mystère» e «de foi, enseignées» (1C2-09); formas com hífen interno em v38, v39, v43, v82 e v83 (1C3, V16).

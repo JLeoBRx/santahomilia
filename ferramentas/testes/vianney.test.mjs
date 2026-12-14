@@ -740,6 +740,41 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.ok(texto('v77').includes('service d’un voisin, se prêtera à tout'));
   });
 
+  test('1C2-08 (fase de revisão): as 165 alterações aplicadas de 1C2-04 a 1C2-07 triadas, as sinalizadas revistas na imagem; nada alterado', () => {
+    const C2 = REG.etapas.etapa_1.subetapas['1C2'];
+    const t8 = C2.tarefas.andamento.find((a) => a.tarefa === '1C2-08');
+    assert.ok(t8, '1C2-08 registrada');
+    for (const k of ['autorizacao', 'abrangencia', 'triagem', 'revisao', 'resultado', 'limites', 'nao_feito']) assert.ok(t8[k], k);
+    assert.match(C2.tarefas.andamento.find((a) => a.tarefa === '1C2-07').aprovacao.texto, /44b5c6c/);
+    const RR = ler('revisao-1883/revisao-registros-tomo4.json');
+    // abrangência: exatamente as alterações aplicadas (antes ≠ depois) dos quatro registros, com o mesmo antes e depois
+    const aplicadas = ['registro-tomo4.json', 'registro-tomo4-b.json', 'registro-tomo4-c.json', 'registro-tomo4-d.json']
+      .flatMap((f) => ler('revisao-1883/' + f).itens.filter((r) => r.antes !== r.depois).map((r) => [f, r.id, r.antes, r.depois]));
+    assert.equal(aplicadas.length, 165);
+    assert.deepEqual(RR.itens.map((i) => [i.registro, i.id, i.antes, i.depois]), aplicadas);
+    assert.equal(RR.resumo.alteracoes_triadas, 165);
+    assert.deepEqual(Object.keys(RR.criterios), ['A', 'B', 'C', 'D', 'E', 'F']);
+    // sinalizado = algum critério acionado; cada sinalizado tem a revisão na imagem, com conclusão
+    for (const i of RR.itens) {
+      assert.equal(i.sinalizado, i.criterios.length > 0, i.id);
+      for (const c of i.criterios) assert.ok(Object.keys(RR.criterios).includes(c[0]), `${i.id}: ${c}`);
+      assert.equal(!!i.revisao, i.sinalizado, `${i.id}: revisão só dos sinalizados, e de todos eles`);
+      if (i.revisao) {
+        assert.ok(['Confirmado', 'Erro', 'Inconclusivo'].includes(i.revisao.conclusao), i.id);
+        assert.equal(i.revisao.leitura_atual, i.depois, i.id);
+        assert.ok(i.revisao.leitura_1883 && i.revisao.recorte.caixas_no_pdf.length, i.id);
+        assert.deepEqual(i.revisao.pagina_1883_impressa, i.revisao.pagina_1883_pdf.map((p) => p - 8), i.id);
+      }
+    }
+    const conta = (c) => RR.itens.filter((i) => i.revisao?.conclusao === c).length;
+    assert.deepEqual(RR.resumo.conclusoes, { Confirmado: conta('Confirmado'), Erro: conta('Erro'), Inconclusivo: conta('Inconclusivo') });
+    assert.equal(RR.resumo.sinalizadas, RR.itens.filter((i) => i.sinalizado).length);
+    assert.equal(RR.resumo.sinalizadas + RR.resumo.nao_sinalizadas, 165);
+    // fase de revisão: nada alterado; cada leitura aplicada continua no texto
+    for (const i of RR.itens) assert.ok(noTextoComRevisoes(i.codigo, i.depois), `${i.id}: leitura aplicada no texto`);
+    if (conta('Erro') === 0 && conta('Inconclusivo') === 0) assert.match(t8.resultado, /^Nenhuma leitura do OCR aplicada por engano/);
+  });
+
   test('registro: Etapa 0 concluída, Etapa 1 em andamento e nada publicado', () => {
     assert.equal(REG.etapas.etapa_0.estado, 'concluída');
     assert.match(REG.etapas.etapa_1.estado, /em andamento/);
@@ -760,8 +795,8 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.match(T2.situacao, /^Iniciada em 2026-12-12/);
     assert.equal(T2.andamento[0].tarefa, '1C2-01');
     assert.equal(T2.andamento[0].estado, 'concluída');
-    // nenhuma tarefa além das autorizadas (1C2-01 a 1C2-07) foi iniciada
-    assert.deepEqual(T2.andamento.map((a) => a.tarefa), ['1C2-01', '1C2-02', '1C2-03', '1C2-04', '1C2-05', '1C2-06', '1C2-07']);
+    // nenhuma tarefa além das autorizadas (1C2-01 a 1C2-07 e a fase de revisão da 1C2-08) foi iniciada
+    assert.deepEqual(T2.andamento.map((a) => a.tarefa), ['1C2-01', '1C2-02', '1C2-03', '1C2-04', '1C2-05', '1C2-06', '1C2-07', '1C2-08']);
     assert.equal(T2.andamento[1].estado, 'concluída');
     // V12: decidida para a 1C2-07 e aplicada nela (antes, v71 continuava como no texto de trabalho)
     const v12 = REG.decisoes.find((d) => d.id === 'V12');
