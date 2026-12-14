@@ -33,11 +33,17 @@ const REVISOES_POSTERIORES = ['registro-tomo4.json', 'registro-tomo4-b.json', 'r
   .concat(fs.existsSync(path.join(V, 'revisao-1883', 'registro-notas-tomo4.json'))
     ? ler('revisao-1883/registro-notas-tomo4.json').alteracoes.map((a) => (a.tipo === 'inclusão'
       ? { codigo: a.sermao, antes: a.corpo_antes, depois: a.corpo_depois } : { codigo: a.sermao, antes: a.variante_1893, depois: a.depois }))
+    : [])
+  // 1C2-11: chamadas de nota postas no vestígio ou movidas (registro-chamadas-tomo4.json)
+  .concat(fs.existsSync(path.join(V, 'revisao-1883', 'registro-chamadas-tomo4.json'))
+    ? ler('revisao-1883/registro-chamadas-tomo4.json').alteracoes.map((a) => ({ codigo: a.sermao, antes: a.antes, depois: a.depois }))
     : []);
 const RENUMERADOS = new Set(REVISOES_POSTERIORES.filter((r) => /@paragrafo \d+/.test(r.antes)).map((r) => r.codigo));
-// sermões cujas notas a 1C2-09 renumerou (inclusões): nos trechos, o número da chamada não conta
-const NOTAS_RENUMERADAS = new Set(fs.existsSync(path.join(V, 'revisao-1883', 'registro-notas-tomo4.json'))
-  ? ler('revisao-1883/registro-notas-tomo4.json').alteracoes.filter((a) => a.tipo === 'inclusão').map((a) => a.sermao) : []);
+// sermões cujas notas a 1C2-09 (inclusões) ou a 1C2-11 (chamadas novas) renumerou: nos trechos, o número da chamada não conta
+const NOTAS_RENUMERADAS = new Set((fs.existsSync(path.join(V, 'revisao-1883', 'registro-notas-tomo4.json'))
+  ? ler('revisao-1883/registro-notas-tomo4.json').alteracoes.filter((a) => a.tipo === 'inclusão').map((a) => a.sermao) : [])
+  .concat(fs.existsSync(path.join(V, 'revisao-1883', 'registro-chamadas-tomo4.json'))
+    ? Object.entries(ler('revisao-1883/registro-chamadas-tomo4.json').renumeracao).filter(([, m]) => Object.keys(m).length).map(([c]) => c) : []));
 const noTextoComRevisoes = (cod, trecho) => {
   const sem_numero = (x) => {
     if (RENUMERADOS.has(cod)) x = x.replace(/@paragrafo \d+/g, '@paragrafo #');
@@ -58,6 +64,9 @@ const noTextoComRevisoes = (cod, trecho) => {
 const APLICADA_1C2_07 = () => !!REG.etapas.etapa_1.subetapas['1C2'].tarefas.andamento.find((a) => a.tarefa === '1C2-07')?.aplicacao;
 // a 1C2-09 (notas de 1883 do tomo 4) foi aplicada? Antes dela, as notas ficam com a redação do texto de trabalho
 const APLICADA_1C2_09 = () => !!REG.etapas.etapa_1.subetapas['1C2'].tarefas.andamento.find((a) => a.tarefa === '1C2-09')?.aplicacao;
+// a 1C2-11 (chamadas de nota do tomo 4) foi aplicada? Depois dela, as notas de v64, v69, v75, v76 e v79 têm número novo
+const AP11 = fs.existsSync(path.join(V, 'revisao-1883', 'registro-chamadas-tomo4.json')) ? ler('revisao-1883/registro-chamadas-tomo4.json') : null;
+const ren11 = (c, n) => AP11?.renumeracao[c]?.[n] ?? n;
 
 describe('Vianney, Etapa 1: catálogo e texto francês', () => {
   test('85 sermões, v01 a v85, na ordem dos tomos (22, 22, 19, 22)', () => {
@@ -719,8 +728,16 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
       // os números de seção mantidos (M) e a referência de v71 (V12, 1C2-07)
       assert.ok(texto('v64').includes('\n@paragrafo 16\n(Note du Saint.)\n'));
       for (const i of ES.itens.filter((x) => ['R', 'M'].includes(acao[x.id]))) {
+        const recebida = i.leitura_recebida.replace(/[⟦⟧]/g, '').trim();
+        if (acao[i.id] === 'R' && AP11) {
+          // remetido à 1C2-11 e resolvido nela: o algarismo solto virou a chamada da nota sem chamada
+          const a11 = AP11.alteracoes.find((a) => a.sermao === i.sermao && recebida.includes(a.antes));
+          assert.ok(a11, `${i.id}: resolvido na 1C2-11`);
+          assert.equal(texto(i.sermao).split(a11.depois).length, 2, `${i.id}: ${a11.id} no texto`);
+          continue;
+        }
         // o trecho registrado na conferência, tal qual ou com as trocas de palavras da 1C2-04 e da 1C2-05 (v76: «là» → «la», v76-a001)
-        assert.ok(noTextoComRevisoes(i.sermao, i.leitura_recebida.replace(/[⟦⟧]/g, '').trim()), `${i.id}: como estava`);
+        assert.ok(noTextoComRevisoes(i.sermao, recebida), `${i.id}: como estava`);
       }
     }
   });
@@ -861,11 +878,11 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.match(v20.estado, /^aplicada na 1C2-09/);
     const RN = ler('revisao-1883/registro-notas-tomo4.json');
     assert.equal(RN.tarefa, '1C2-09');
-    const ren = (c, n) => (n === 'sem chamada' ? n : RN.sermoes[c]?.renumeracao[n] ?? n);
+    const ren = (c, n) => ren11(c, n === 'sem chamada' ? n : RN.sermoes[c]?.renumeracao[n] ?? n);
     const esperadas = [
       ...N4.notas_1883.filter((i) => i.nota_no_texto).map((i) => [i.sermao, ren(i.sermao, i.nota_no_texto), i.texto_1883]),
       ...N4.notas_do_texto_nao_1883.map((o) => [o.sermao, ren(o.sermao, o.nota_no_texto), o.texto]),
-      ...RN.alteracoes.filter((a) => a.tipo === 'inclusão').map((a) => [a.sermao, a.nota_depois, a.depois]),
+      ...RN.alteracoes.filter((a) => a.tipo === 'inclusão').map((a) => [a.sermao, ren11(a.sermao, a.nota_depois), a.depois]),
     ];
     assert.deepEqual(ord(todas), ord(esperadas), 'notas de v64–v79 = as decididas; nenhuma nota de 1893 eliminada');
     assert.equal(todas.length, N4.resumo.notas_do_texto_examinadas + N4.resumo.sem_correspondente);
@@ -888,7 +905,7 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.ok(corpoDe('v75').includes('pour voler vers vous[^3][^4]. Si nous lisons'));
     assert.deepEqual(notasDoSermao('v75').filter(([n]) => n === '3' || n === '4').map(([, t]) => t), [n3.texto, l2.texto_1883]);
     assert.ok(notasDoSermao('v72').some(([n, t]) => n === '14' && t.endsWith('p. 88.')));
-    assert.ok(notasDoSermao('v64').some(([n, t]) => n === '6' && t.endsWith('(Note du Vénérable.)')));
+    assert.ok(notasDoSermao('v64').some(([n, t]) => n === ren11('v64', '6') && t.endsWith('(Note du Vénérable.)')));
   });
 
   test('1C2-10: cabeçalhos de 1883 (V4) nos 16 sermões de 1883 do tomo 4, conferidos na imagem; só o @cabecalho muda', () => {
@@ -918,7 +935,7 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.equal(CB.resumo.duvidas, 0);
   });
 
-  test('1C2-11: chamadas de nota de v64–v79 conferidas e decididas (fase sem aplicação); 1C2-09 e 1C2-10 aprovadas', () => {
+  test('1C2-11: chamadas de nota de v64–v79 conferidas e decididas; depois da aplicação, as seis decisões no texto e só elas; 1C2-09 e 1C2-10 aprovadas', () => {
     const A = REG.etapas.etapa_1.subetapas['1C2'].tarefas.andamento;
     for (const [id, commit] of [['1C2-09', 'b9cf3ff'], ['1C2-10', '503b7f9']]) {
       const t = A.find((a) => a.tarefa === id);
@@ -976,9 +993,49 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
       assert.ok(texto('v64').includes('Dieu Tout-Puissant 3. Une personne') && texto('v64').includes('se mit à marcher[^10].'));
       for (const [c, v] of [['v69', 'personnes 1.'], ['v75', 'divin 2 ;'], ['v76', 'condamner 1 ;'], ['v79', 'terre 2.']]) assert.ok(texto(c).includes(v), `${c}: vestígio sem mudança`);
     }
+    if (aplicada) {
+      assert.equal(t11.aplicacao.ponto_de_partida, 'bbc82c5');
+      const AP = ler('revisao-1883/registro-chamadas-tomo4.json');
+      assert.equal(AP.tarefa, '1C2-11');
+      // nenhuma nota sem chamada em v64–v79; cada chamada com a sua nota
+      assert.deepEqual(semChamada, []);
+      assert.equal(chamadas.length, CH.resumo.notas_examinadas);
+      assert.equal(notas.length, CH.resumo.notas_examinadas);
+      // as seis decisões e só elas: cada troca do registro é uma troca decidida, com o número final da chamada
+      const decididas = CH.decisoes.filter((d) => d.trocas).flatMap((d) => d.trocas.map(([antes, depois]) => [d.id, antes, depois]));
+      assert.equal(AP.alteracoes.length, decididas.length);
+      AP.alteracoes.forEach((a, k) => {
+        const [id, antes, depois] = decididas[k];
+        assert.equal(a.id, id);
+        assert.equal(a.antes, antes);
+        assert.equal(a.depois.replace(/\[\^\d+\]/g, '[^#]'), depois.replace(/\[\^[^\]]+\]/g, '[^#]'), `${id}: depois`);
+        const corpo = texto(a.sermao).split(/^@nota/m)[0];
+        assert.equal(corpo.split(a.depois).length, 2, `${id}: «${a.depois}» uma vez no corpo`);
+        assert.ok(!corpo.includes(antes), `${id}: «${antes}» saiu do corpo`);
+      });
+      // cada chamada nova ou movida aponta para a nota decidida
+      const notaNoPonto = (c, ponto) => {
+        const t = texto(c), corpo = t.split(/^@nota/m)[0];
+        assert.equal(corpo.split(ponto).length, 2, `${c}: «${ponto}» uma vez no corpo`);
+        const n = corpo.slice(corpo.indexOf(ponto) + ponto.length - 2).match(/^\[\^(\d+)\]/)[1];
+        return t.match(new RegExp(`^@nota ${n}\\n(.*)$`, 'm'))[1];
+      };
+      for (const d of CH.decisoes.filter((x) => x.nota_texto_inicio)) assert.ok(notaNoPonto(d.sermao, d.depois_no_texto).startsWith(d.nota_texto_inicio), `${d.id}: a chamada aponta para a nota decidida`);
+      // v64: notas A nº 1, nº 2 e nº 3 na estrutura decidida (k01, m01, k02)
+      const N4 = ler('revisao-1883/notas-tomo4.json');
+      const t1883 = (id) => N4.notas_1883.find((i) => i.id === id).texto_1883;
+      assert.equal(notaNoPonto('v64', 'colère d’un Dieu Tout-Puissant[^'), t1883('v64-1883-1'));
+      assert.equal(notaNoPonto('v64', 'pour jamais dans les abîmes[^'), t1883('v64-1883-2'));
+      assert.equal(notaNoPonto('v64', 'on apporta un mort[^'), t1883('v64-1883-5'));
+      assert.ok(texto('v64').includes('le mort se leva et se mit à marcher. Cette croix'), 'v64: «marcher» sem chamada');
+      // v75: notas L e L nº 2 distintas, cada uma com a sua chamada (m01, m02; V20)
+      assert.equal(notaNoPonto('v75', 'bien des années à souffrir[^'), t1883('v75-1883-1'));
+      assert.equal(notaNoPonto('v75', 'pour voler vers vous[^3][^'), t1883('v75-1883-2'));
+      assert.notEqual(notaNoPonto('v75', 'pour voler vers vous[^'), t1883('v75-1883-2'));
+    }
     assert.ok(texto('v64').includes('(Note du Saint.)'), 'V17 sem mudança');
     assert.ok(texto('v75').includes('pour voler vers vous[^3][^4].'), 'V20 sem mudança');
-    assert.match(REG.etapas.etapa_1.subetapas['1C2'].estado, /aplicação da 1C2-11 e 1C2-12 em diante não iniciadas$/);
+    assert.match(REG.etapas.etapa_1.subetapas['1C2'].estado, aplicada ? /aplicação da 1C2-11 concluída .*; 1C2-12 em diante não iniciadas$/ : /aplicação da 1C2-11 e 1C2-12 em diante não iniciadas$/);
   });
 
   test('registro: Etapa 0 concluída, Etapa 1 em andamento e nada publicado', () => {

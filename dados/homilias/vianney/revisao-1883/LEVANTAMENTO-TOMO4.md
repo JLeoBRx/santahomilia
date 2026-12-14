@@ -185,3 +185,10 @@ A aplicação é a 1C2-04; até lá o texto de trabalho não muda. Detalhes em `
 - Decisões propostas: 6 que alteram o texto (v64-k01, v64-k02, v69-k01, v75-k01, v76-k01, v79-k01) e 3 de manter (v64-m01, nota A nº 2 em «abîmes»; v75-m01, nota L em «souffrir», provável; v75-m02, nota L nº 2, V20). Correspondências: 31 confirmadas na imagem, 4 pelo vestígio, 2 prováveis, 0 inconclusivas.
 - Registro item a item em `chamadas-tomo4.json`; conferência e simulação numa cópia com `chamadas_1883.py conferir` e `simular` (0 erros; só 7 trechos do corpo mudariam, além dos números das chamadas).
 - Fora do escopo, anotados sem mudança: espaços soltos junto da pontuação e de chamadas e v74 «moi 1 ”» (V13); algarismos por letras na transcrição, que este levantamento não acusou (1C2-13); v64 «(Note du Saint.)» (V17).
+
+**1C2-11, aplicação (14/12/2026)**: fase de conferência aprovada; por autorização específica do responsável, aplicadas só as seis decisões que alteram o texto (`chamadas_1883.py aplicar`; registro em `registro-chamadas-tomo4.json`).
+
+- v64: a chamada da nota A nº 1 entra em «Tout-Puissant», no lugar do vestígio «3.» (v64-k01); a da nota A nº 3 sai de «marcher» e vai para «un mort», onde 1883 a imprime (v64-k02).
+- v69, v75, v76 e v79: o algarismo solto vira a chamada da nota de 1893 que estava sem chamada (v69-k01, v75-k01, v76-k01, v79-k01).
+- As notas desses cinco sermões foram renumeradas na ordem das chamadas, com o mesmo texto; nenhuma ficou sem chamada. Os 5 arquivos saíram idênticos à simulação aprovada.
+- Sem mudança: v64-m01 (nota A nº 2 em «abîmes»), v75-m01 (nota L em «souffrir»), v75-m02 (nota L nº 2, V20), v64 «(Note du Saint.)» (V17) e o catálogo (contagens de notas na 1C2-13).
