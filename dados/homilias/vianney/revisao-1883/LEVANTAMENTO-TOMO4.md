@@ -175,3 +175,13 @@ A aplicação é a 1C2-04; até lá o texto de trabalho não muda. Detalhes em `
 - Mudados (9): v64 «Sur la Croix» em caixa baixa; v66 e v71 um só espaço depois de «1er»; v67 e v68 «SAINTE VIERGE» por extenso (v67 sem o ponto final do título); v71 e v73 sem «(PREMIER SERMON)»; v76 «POUR» / «LA FÊTE DE LA DÉDICACE» nas linhas de 1883; v77 sem «SERMON»; v78 o título numa linha, sem ponto final.
 - Já iguais a 1883 (7): v65, v69, v70, v72, v74, v75, v79.
 - Só os blocos @cabecalho mudaram. O cabeçalho de 1893 fica no registro e no catálogo; o campo `cabecalho_1893` do catálogo fica para a 1C2-13.
+
+**Aprovação (14/12/2026)**: a 1C2-09 e a 1C2-10 foram aprovadas pelo responsável (pontos de controle b9cf3ff e 503b7f9).
+
+**1C2-11, fase de conferência e decisão (14/12/2026)**: chamadas de nota de v64–v79, sem aplicação. Nada mudou em `frances/` nem no catálogo.
+
+- As 32 chamadas de 1883 vistas na imagem ampliada: 29 no mesmo ponto do texto de trabalho; 1 ausente com vestígio (v64 «Tout-Puissant 3.», nota A nº 1); 1 deslocada (v64, nota A nº 3: 1883 em «un mort (1) qui», o texto em «marcher»); 1 chamada única de 1883 para as duas partes da nota L de v75.
+- No texto de trabalho: 213 chamadas e 218 notas examinadas; 5 notas sem chamada (v64, nota A nº 1; v69, v75, v76 e v79, de 1893), todas com vestígio no ponto; nenhuma nota emendada em outra.
+- Decisões propostas: 6 que alteram o texto (v64-k01, v64-k02, v69-k01, v75-k01, v76-k01, v79-k01) e 3 de manter (v64-m01, nota A nº 2 em «abîmes»; v75-m01, nota L em «souffrir», provável; v75-m02, nota L nº 2, V20). Correspondências: 31 confirmadas na imagem, 4 pelo vestígio, 2 prováveis, 0 inconclusivas.
+- Registro item a item em `chamadas-tomo4.json`; conferência e simulação numa cópia com `chamadas_1883.py conferir` e `simular` (0 erros; só 7 trechos do corpo mudariam, além dos números das chamadas).
+- Fora do escopo, anotados sem mudança: espaços soltos junto da pontuação e de chamadas e v74 «moi 1 ”» (V13); algarismos por letras na transcrição, que este levantamento não acusou (1C2-13); v64 «(Note du Saint.)» (V17).

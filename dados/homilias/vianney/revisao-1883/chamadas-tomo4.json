@@ -1,0 +1,1732 @@
+{
+ "_leia": [
+  "1C2-11 (chamadas de nota), fase de conferência e decisão, autorizada em 14/12/2026: nada foi aplicado aos sermões. As decisões que alteram o texto («trocas») dependem de autorização própria.",
+  "chamadas_1883: as 32 chamadas impressas em 1883 nos sermões v64–v79, cada uma vista na imagem (página do PDF e caixa do sinal em «recorte»), com a nota de 1883 a que remete, o trecho atual no texto de trabalho e a situação: mesmo ponto, ausente (vestígio), deslocada, chamada única para duas partes. A correspondência entre cada chamada e a nota vem da 1C2-09 (notas-tomo4.json) e da imagem; não se estabeleceu nenhuma só pelo assunto.",
+  "notas_sem_chamada: as 5 notas sem chamada de v64–v79 (uma de 1883, quatro de 1893), com o vestígio da chamada no texto de trabalho e a evidência. vestigios_procurados: tudo o que se procurou no corpo dos 16 sermões que pudesse ser resto de chamada (algarismos soltos, espaços soltos, marcas) e a conclusão de cada tipo.",
+  "decisoes: «trocas» são pares [trecho atual, trecho decidido]; «[^NOVA]» é a chamada da nota sem chamada, numerada na aplicação pela ordem das chamadas (as notas seguintes são renumeradas). As decisões «manter» não mudam o texto.",
+  "Classificação: «confirmada» = a imagem de 1883 demonstra a chamada e a nota (ou, para as notas de 1893, há vestígio no texto de trabalho e o conteúdo da nota é o do trecho, critério da 1C1); «provável» = só lugar e assunto; «inconclusiva» = a imagem não permite concluir (nenhuma).",
+  "Ferramenta: ferramentas/homilias/vianney/chamadas_1883.py (conferir; simular PASTA). Os recortes não ficam no repositório (como nas tarefas anteriores): a página do PDF e a caixa do sinal permitem gerá-los de novo."
+ ],
+ "tomo": 4,
+ "tarefa": "1C2-11",
+ "fase": "conferência e decisão; nada aplicado",
+ "data": "2026-12-14",
+ "ponto_de_partida": "503b7f9",
+ "resumo": {
+  "sermoes": "v64–v79 (os 16 sermões de 1883 do tomo 4)",
+  "chamadas_do_texto_examinadas": 213,
+  "notas_examinadas": 218,
+  "notas_sem_chamada": 5,
+  "chamadas_1883": {
+   "total": 32,
+   "vistas_na_imagem": 32,
+   "por_situacao": {
+    "ausente (vestígio)": 1,
+    "mesmo ponto": 29,
+    "deslocada": 1,
+    "chamada única para duas partes": 1
+   }
+  },
+  "notas_1883": {
+   "total": 34,
+   "chamada_no_ponto_de_1883": 29,
+   "ausente_com_vestigio": 1,
+   "deslocada": 1,
+   "sem_chamada_propria_em_1883_mantida": 3
+  },
+  "notas_1893": {
+   "numeradas": 180,
+   "sem_chamada": 4,
+   "verificacao": "estrutural: cada chamada com uma nota e cada nota numerada com uma chamada, numeração contínua, nenhuma chamada repetida, nenhuma nota emendada; o ponto das chamadas não tem imagem para conferir (1883 não tem estas notas; 1893 sem digitalização, V1)"
+  },
+  "chamadas": {
+   "corretas": 212,
+   "corretas_detalhe": "29 de 1883 no mesmo ponto (imagem); 3 de 1883 sem chamada própria em 1883, mantidas (A nº 2, L, L nº 2); 180 de 1893 só com verificação estrutural",
+   "ausentes": 5,
+   "deslocadas": 1
+  },
+  "correspondencias": {
+   "confirmadas_na_imagem_de_1883": 31,
+   "confirmadas_pelo_vestigio": 4,
+   "provaveis": 2,
+   "inconclusivas": 0,
+   "provaveis_quais": "c24 (o sinal único de 1883 remete à nota L inteira; não se atribui a uma parte); nota 3 de v75 × nota L nº 2 (V20, sem mudança)"
+  },
+  "decisoes": {
+   "que_alteram_o_texto": 6,
+   "manter": 3,
+   "alteracoes": "v64-k01, v64-k02, v69-k01, v75-k01, v76-k01, v79-k01"
+  },
+  "notas_emendadas": 0
+ },
+ "chamadas_1883": [
+  {
+   "id": "c01",
+   "sermao": "v64",
+   "bloco": "@paragrafo 5",
+   "pagina_1883_pdf": 14,
+   "pagina_1883_impressa": 6,
+   "sinal_1883": "(1)",
+   "trecho_1883": "la colère d’un Dieu Tout-Puissant (1). Une personne aura volé",
+   "rodape_1883": "Voir note A, à la fin du volume.",
+   "notas_1883": [
+    {
+     "id": "v64-1883-1",
+     "origem_1883": "Notes, note A nº 1",
+     "nota_no_texto": "sem chamada"
+    },
+    {
+     "id": "v64-1883-2",
+     "origem_1883": "Notes, note A nº 2",
+     "nota_no_texto": "4"
+    }
+   ],
+   "trecho_no_texto": "Tout-Puissant 3.",
+   "chamadas_no_texto": [
+    {
+     "nota": "4",
+     "nota_1883": "A nº 2",
+     "trecho": "jamais dans les abîmes[^4].",
+     "bloco": "@paragrafo 5"
+    }
+   ],
+   "situacao": "ausente no texto de trabalho, com vestígio no mesmo ponto: «Tout-Puissant 3.» (o «3» é o resto da chamada); a nota A nº 1 é a nota sem chamada de v64",
+   "situacao_curta": "ausente (vestígio)",
+   "classificacao": "confirmada",
+   "decisao": "v64-k01: chamada da nota sem chamada (nota A nº 1) no lugar do «3»",
+   "evidencia": "Na imagem (p. 14 do PDF, p. 6), «Tout-Puissant (1).», com o rodapé «Voir note A, à la fin du volume.». No fim do volume, a nota A nº 1 tem o título «Page 6» e cita a frase que termina em «Dieu Tout-Puissant»; a nº 2 vem logo depois, sem página própria, e cita a frase seguinte («Une personne aura volé … dans les abîmes»). A chamada de 1883 está no fim da citação da nº 1, e é ali que o texto de trabalho tem o algarismo solto. A nota A nº 2 (nota 4) tem chamada no fim da sua própria citação («abîmes[^4]», posição de 1893): 1883 não lhe imprime chamada própria; fica onde está (v64-m01).",
+   "recorte": {
+    "pagina_pdf": 14,
+    "caixa": [
+     410,
+     187,
+     433,
+     208
+    ],
+    "arquivo": "rec/c01-p014.png (gerado de novo a partir da página e da caixa)"
+   }
+  },
+  {
+   "id": "c02",
+   "sermao": "v64",
+   "bloco": "@paragrafo 11",
+   "pagina_1883_pdf": 22,
+   "pagina_1883_impressa": 14,
+   "sinal_1883": "(1)",
+   "trecho_1883": "Mais lorsque vous les retrouvez (1), c’est bien une autre abomination",
+   "rodape_1883": "Au moment des récoltes.",
+   "notas_1883": [
+    {
+     "id": "v64-1883-3",
+     "origem_1883": "rodapé",
+     "nota_no_texto": "5"
+    }
+   ],
+   "trecho_no_texto": "lorsque vous les retrouvez[^5],",
+   "situacao": "mesmo ponto",
+   "situacao_curta": "mesmo ponto",
+   "classificacao": "confirmada",
+   "decisao": "manter",
+   "evidencia": "Na imagem (p. 22 do PDF, p. 14), «Mais lorsque vous les retrouvez (1), c’est bien une autre abomination»; no texto de trabalho a chamada [^5] da nota correspondente (v64-1883-3) está depois da mesma palavra.",
+   "recorte": {
+    "pagina_pdf": 22,
+    "caixa": [
+     103,
+     127,
+     126,
+     148
+    ],
+    "arquivo": "rec/c02-p022.png (gerado de novo a partir da página e da caixa)"
+   }
+  },
+  {
+   "id": "c03",
+   "sermao": "v64",
+   "bloco": "@paragrafo 13",
+   "pagina_1883_pdf": 24,
+   "pagina_1883_impressa": 16,
+   "sinal_1883": "(1)",
+   "trecho_1883": "fait trembler tout l’enfer (1). Une personne tentée",
+   "rodape_1883": "rodapé com o texto da nota (ver notas-tomo4.json, v64-1883-4)",
+   "notas_1883": [
+    {
+     "id": "v64-1883-4",
+     "origem_1883": "rodapé",
+     "nota_no_texto": "6"
+    }
+   ],
+   "trecho_no_texto": "fait trembler tout l’enfer[^6].",
+   "situacao": "mesmo ponto",
+   "situacao_curta": "mesmo ponto",
+   "classificacao": "confirmada",
+   "decisao": "manter",
+   "evidencia": "Na imagem (p. 24 do PDF, p. 16), «fait trembler tout l’enfer (1). Une personne tentée»; no texto de trabalho a chamada [^6] da nota correspondente (v64-1883-4) está depois da mesma palavra.",
+   "recorte": {
+    "pagina_pdf": 24,
+    "caixa": [
+     113,
+     47,
+     136,
+     68
+    ],
+    "arquivo": "rec/c03-p024.png (gerado de novo a partir da página e da caixa)"
+   }
+  },
+  {
+   "id": "c04",
+   "sermao": "v64",
+   "bloco": "@paragrafo 15",
+   "pagina_1883_pdf": 25,
+   "pagina_1883_impressa": 17,
+   "sinal_1883": "(1)",
+   "trecho_1883": "on apporta un mort (1) qui, étant mis",
+   "rodape_1883": "Voir note A, à la fin du volume.",
+   "notas_1883": [
+    {
+     "id": "v64-1883-5",
+     "origem_1883": "Notes, note A nº 3",
+     "nota_no_texto": "10"
+    }
+   ],
+   "trecho_no_texto": "on apporta un mort qui",
+   "chamadas_no_texto": [
+    {
+     "nota": "10",
+     "nota_1883": "A nº 3",
+     "trecho": "se mit à marcher[^10].",
+     "bloco": "@paragrafo 15"
+    }
+   ],
+   "situacao": "deslocada: em 1883 a chamada está em «un mort (1) qui»; no texto de trabalho a chamada da nota A nº 3 (nota 10) está no fim da frase seguinte, «se mit à marcher[^10].» (posição de 1893)",
+   "situacao_curta": "deslocada",
+   "classificacao": "confirmada",
+   "decisao": "v64-k02: mover a chamada da nota 10 (A nº 3) para «un mort», onde 1883 a imprime",
+   "evidencia": "Na imagem (p. 25 do PDF, p. 17), «on apporta un mort (1) qui, étant mis», com o rodapé «Voir note A, à la fin du volume.»; na p. 26, «se mit à marcher.» sem sinal. No fim do volume (p. 296 do PDF), a nota A nº 3 tem o título «Page 17»: é a única parte da nota A que remete a esta página, e cita a passagem em que está a chamada («Afin de distinguer … se mit à marcher»). Em v72 (c14) o mesmo texto da nota A nº 3 já está na chamada de 1883, «un mort[^10],».",
+   "recorte": {
+    "pagina_pdf": 25,
+    "caixa": [
+     309,
+     669,
+     326,
+     690
+    ],
+    "arquivo": "rec/c04-p025.png (gerado de novo a partir da página e da caixa)"
+   }
+  },
+  {
+   "id": "c05",
+   "sermao": "v65",
+   "bloco": "@paragrafo 9",
+   "pagina_1883_pdf": 37,
+   "pagina_1883_impressa": 29,
+   "sinal_1883": "(1)",
+   "trecho_1883": "de ses vertus intérieures ; c’est un cahos (1) qui n’a point de fond",
+   "rodape_1883": "Abîme. Voir note A du tome I.",
+   "notas_1883": [
+    {
+     "id": "v65-1883-1",
+     "origem_1883": "rodapé",
+     "nota_no_texto": "8"
+    }
+   ],
+   "trecho_no_texto": "; c’est un chaos[^8]",
+   "situacao": "mesmo ponto",
+   "situacao_curta": "mesmo ponto",
+   "classificacao": "confirmada",
+   "decisao": "manter",
+   "evidencia": "Na imagem (p. 37 do PDF, p. 29), «de ses vertus intérieures ; c’est un cahos (1) qui n’a point de fond»; no texto de trabalho a chamada [^8] da nota correspondente (v65-1883-1) está depois da mesma palavra. A nota foi acrescentada na 1C2-09, já no ponto da chamada de 1883.",
+   "recorte": {
+    "pagina_pdf": 37,
+    "caixa": [
+     322,
+     208,
+     339,
+     229
+    ],
+    "arquivo": "rec/c05-p037.png (gerado de novo a partir da página e da caixa)"
+   }
+  },
+  {
+   "id": "c06",
+   "sermao": "v65",
+   "bloco": "@paragrafo 9",
+   "pagina_1883_pdf": 38,
+   "pagina_1883_impressa": 30,
+   "sinal_1883": "(1)",
+   "trecho_1883": "car il était alors à prier dans le temple (1). Mais que va devenir",
+   "rodape_1883": "Voir note B à la fin du volume.",
+   "notas_1883": [
+    {
+     "id": "v65-1883-2",
+     "origem_1883": "Notes, note B",
+     "nota_no_texto": "12"
+    }
+   ],
+   "trecho_no_texto": "prier dans le temple[^12].",
+   "situacao": "mesmo ponto",
+   "situacao_curta": "mesmo ponto",
+   "classificacao": "confirmada",
+   "decisao": "manter",
+   "evidencia": "Na imagem (p. 38 do PDF, p. 30), «car il était alors à prier dans le temple (1). Mais que va devenir»; no texto de trabalho a chamada [^12] da nota correspondente (v65-1883-2) está depois da mesma palavra.",
+   "recorte": {
+    "pagina_pdf": 38,
+    "caixa": [
+     409,
+     266,
+     432,
+     287
+    ],
+    "arquivo": "rec/c06-p038.png (gerado de novo a partir da página e da caixa)"
+   }
+  },
+  {
+   "id": "c07",
+   "sermao": "v66",
+   "bloco": "@paragrafo 10",
+   "pagina_1883_pdf": 62,
+   "pagina_1883_impressa": 54,
+   "sinal_1883": "(1)",
+   "trecho_1883": "ont fait tant de pénitences (1) ? Combien y en a-t-il",
+   "rodape_1883": "Voir note C à la fin du volume.",
+   "notas_1883": [
+    {
+     "id": "v66-1883-1",
+     "origem_1883": "Notes, note C",
+     "nota_no_texto": "5"
+    }
+   ],
+   "trecho_no_texto": "fait tant de pénitences[^5]",
+   "situacao": "mesmo ponto",
+   "situacao_curta": "mesmo ponto",
+   "classificacao": "confirmada",
+   "decisao": "manter",
+   "evidencia": "Na imagem (p. 62 do PDF, p. 54), «ont fait tant de pénitences (1) ? Combien y en a-t-il»; no texto de trabalho a chamada [^5] da nota correspondente (v66-1883-1) está depois da mesma palavra.",
+   "recorte": {
+    "pagina_pdf": 62,
+    "caixa": [
+     412,
+     147,
+     437,
+     168
+    ],
+    "arquivo": "rec/c07-p062.png (gerado de novo a partir da página e da caixa)"
+   }
+  },
+  {
+   "id": "c08",
+   "sermao": "v66",
+   "bloco": "@paragrafo 12",
+   "pagina_1883_pdf": 63,
+   "pagina_1883_impressa": 55,
+   "sinal_1883": "(1)",
+   "trecho_1883": "des parents qui n’ont que de mauvaises raisons (1) à la bouche",
+   "rodape_1883": "Mauvais propos.",
+   "notas_1883": [
+    {
+     "id": "v66-1883-2",
+     "origem_1883": "rodapé",
+     "nota_no_texto": "7"
+    }
+   ],
+   "trecho_no_texto": "que de mauvaises raisons[^7]",
+   "situacao": "mesmo ponto",
+   "situacao_curta": "mesmo ponto",
+   "classificacao": "confirmada",
+   "decisao": "manter",
+   "evidencia": "Na imagem (p. 63 do PDF, p. 55), «des parents qui n’ont que de mauvaises raisons (1) à la bouche»; no texto de trabalho a chamada [^7] da nota correspondente (v66-1883-2) está depois da mesma palavra.",
+   "recorte": {
+    "pagina_pdf": 63,
+    "caixa": [
+     379,
+     548,
+     397,
+     569
+    ],
+    "arquivo": "rec/c08-p063.png (gerado de novo a partir da página e da caixa)"
+   }
+  },
+  {
+   "id": "c09",
+   "sermao": "v69",
+   "bloco": "@paragrafo 1",
+   "pagina_1883_pdf": 106,
+   "pagina_1883_impressa": 98,
+   "sinal_1883": "(1)",
+   "trecho_1883": "la fête de sa Compassion, et enfin son Assomption (1) ; mais nous pouvons dire",
+   "rodape_1883": "rodapé com o texto da nota (ver notas-tomo4.json, v69-1883-1)",
+   "notas_1883": [
+    {
+     "id": "v69-1883-1",
+     "origem_1883": "rodapé",
+     "nota_no_texto": "1"
+    }
+   ],
+   "trecho_no_texto": "et enfin son Assomption[^1]",
+   "situacao": "mesmo ponto",
+   "situacao_curta": "mesmo ponto",
+   "classificacao": "confirmada",
+   "decisao": "manter",
+   "evidencia": "Na imagem (p. 106 do PDF, p. 98), «la fête de sa Compassion, et enfin son Assomption (1) ; mais nous pouvons dire»; no texto de trabalho a chamada [^1] da nota correspondente (v69-1883-1) está depois da mesma palavra.",
+   "recorte": {
+    "pagina_pdf": 106,
+    "caixa": [
+     328,
+     287,
+     353,
+     307
+    ],
+    "arquivo": "rec/c09-p106.png (gerado de novo a partir da página e da caixa)"
+   }
+  },
+  {
+   "id": "c10",
+   "sermao": "v70",
+   "bloco": "@paragrafo 4",
+   "pagina_1883_pdf": 127,
+   "pagina_1883_impressa": 119,
+   "sinal_1883": "(1)",
+   "trecho_1883": "A l’instant le poisson creva (1). Il lui dit encore",
+   "rodape_1883": "Mourut.",
+   "notas_1883": [
+    {
+     "id": "v70-1883-1",
+     "origem_1883": "rodapé",
+     "nota_no_texto": "10"
+    }
+   ],
+   "trecho_no_texto": "l’instant le poisson, creva[^10]",
+   "situacao": "mesmo ponto",
+   "situacao_curta": "mesmo ponto",
+   "classificacao": "confirmada",
+   "decisao": "manter",
+   "evidencia": "Na imagem (p. 127 do PDF, p. 119), «A l’instant le poisson creva (1). Il lui dit encore»; no texto de trabalho a chamada [^10] da nota correspondente (v70-1883-1) está depois da mesma palavra.",
+   "recorte": {
+    "pagina_pdf": 127,
+    "caixa": [
+     372,
+     106,
+     394,
+     127
+    ],
+    "arquivo": "rec/c10-p127.png (gerado de novo a partir da página e da caixa)"
+   }
+  },
+  {
+   "id": "c11",
+   "sermao": "v70",
+   "bloco": "@paragrafo 15",
+   "pagina_1883_pdf": 136,
+   "pagina_1883_impressa": 128,
+   "sinal_1883": "(1)",
+   "trecho_1883": "si Dieu ne leur défendait pas de nous punir (1). Ils aimeraient mieux",
+   "rodape_1883": "rodapé com o texto da nota (ver notas-tomo4.json, v70-1883-2)",
+   "notas_1883": [
+    {
+     "id": "v70-1883-2",
+     "origem_1883": "rodapé",
+     "nota_no_texto": "29"
+    }
+   ],
+   "trecho_no_texto": "pas de nous punir[^29].",
+   "situacao": "mesmo ponto",
+   "situacao_curta": "mesmo ponto",
+   "classificacao": "confirmada",
+   "decisao": "manter",
+   "evidencia": "Na imagem (p. 136 do PDF, p. 128), «si Dieu ne leur défendait pas de nous punir (1). Ils aimeraient mieux»; no texto de trabalho a chamada [^29] da nota correspondente (v70-1883-2) está depois da mesma palavra.",
+   "recorte": {
+    "pagina_pdf": 136,
+    "caixa": [
+     57,
+     486,
+     79,
+     507
+    ],
+    "arquivo": "rec/c11-p136.png (gerado de novo a partir da página e da caixa)"
+   }
+  },
+  {
+   "id": "c12",
+   "sermao": "v71",
+   "bloco": "@paragrafo 3",
+   "pagina_1883_pdf": 145,
+   "pagina_1883_impressa": 137,
+   "sinal_1883": "(1)",
+   "trecho_1883": "Il y avait dans le désert deux solitaires... (1). Voilà, M. F.,",
+   "rodape_1883": "rodapé com o texto da nota (ver notas-tomo4.json, v71-1883-1)",
+   "notas_1883": [
+    {
+     "id": "v71-1883-1",
+     "origem_1883": "rodapé",
+     "nota_no_texto": "2"
+    }
+   ],
+   "trecho_no_texto": "le désert deux solitaires...[^2]",
+   "situacao": "mesmo ponto",
+   "situacao_curta": "mesmo ponto",
+   "classificacao": "confirmada",
+   "decisao": "manter",
+   "evidencia": "Na imagem (p. 145 do PDF, p. 137), «Il y avait dans le désert deux solitaires... (1). Voilà, M. F.,»; no texto de trabalho a chamada [^2] da nota correspondente (v71-1883-1) está depois da mesma palavra.",
+   "recorte": {
+    "pagina_pdf": 145,
+    "caixa": [
+     301,
+     487,
+     323,
+     508
+    ],
+    "arquivo": "rec/c12-p145.png (gerado de novo a partir da página e da caixa)"
+   }
+  },
+  {
+   "id": "c13",
+   "sermao": "v72",
+   "bloco": "@paragrafo 2",
+   "pagina_1883_pdf": 158,
+   "pagina_1883_impressa": 150,
+   "sinal_1883": "(1)",
+   "trecho_1883": "et par la charité (histoires édifiantes, p. 170) (1). Nous honorons Dieu",
+   "rodape_1883": "rodapé com o texto da nota (ver notas-tomo4.json, v72-1883-1)",
+   "notas_1883": [
+    {
+     "id": "v72-1883-1",
+     "origem_1883": "rodapé",
+     "nota_no_texto": "3"
+    }
+   ],
+   "trecho_no_texto": "charité (histoires édifiantes, p.170)[^3].",
+   "situacao": "mesmo ponto",
+   "situacao_curta": "mesmo ponto",
+   "classificacao": "confirmada",
+   "decisao": "manter",
+   "evidencia": "Na imagem (p. 158 do PDF, p. 150), «et par la charité (histoires édifiantes, p. 170) (1). Nous honorons Dieu»; no texto de trabalho a chamada [^3] da nota correspondente (v72-1883-1) está depois da mesma palavra.",
+   "recorte": {
+    "pagina_pdf": 158,
+    "caixa": [
+     232,
+     468,
+     254,
+     488
+    ],
+    "arquivo": "rec/c13-p158.png (gerado de novo a partir da página e da caixa)"
+   }
+  },
+  {
+   "id": "c14",
+   "sermao": "v72",
+   "bloco": "@paragrafo 7",
+   "pagina_1883_pdf": 164,
+   "pagina_1883_impressa": 156,
+   "sinal_1883": "(1)",
+   "trecho_1883": "lorsqu’on la fit toucher à un mort (1), celui-ci se leva",
+   "rodape_1883": "Voir note A, à la fin du volume.",
+   "notas_1883": [
+    {
+     "id": "v72-1883-2",
+     "origem_1883": "Notes, note A nº 3",
+     "nota_no_texto": "10"
+    }
+   ],
+   "trecho_no_texto": "toucher à un mort[^10],",
+   "situacao": "mesmo ponto",
+   "situacao_curta": "mesmo ponto",
+   "classificacao": "confirmada",
+   "decisao": "manter",
+   "evidencia": "Na imagem (p. 164 do PDF, p. 156), «lorsqu’on la fit toucher à un mort (1), celui-ci se leva»; no texto de trabalho a chamada [^10] da nota correspondente (v72-1883-2) está depois da mesma palavra. A nota foi acrescentada na 1C2-09, já no ponto da chamada de 1883.",
+   "recorte": {
+    "pagina_pdf": 164,
+    "caixa": [
+     410,
+     567,
+     432,
+     588
+    ],
+    "arquivo": "rec/c14-p164.png (gerado de novo a partir da página e da caixa)"
+   }
+  },
+  {
+   "id": "c15",
+   "sermao": "v72",
+   "bloco": "@paragrafo 10",
+   "pagina_1883_pdf": 167,
+   "pagina_1883_impressa": 159,
+   "sinal_1883": "(1)",
+   "trecho_1883": "Saint Jean Damascène, alors patriarche d’Alexandrie, etc... (1). Ce miracle",
+   "rodape_1883": "rodapé com o texto da nota (ver notas-tomo4.json, v72-1883-3)",
+   "notas_1883": [
+    {
+     "id": "v72-1883-3",
+     "origem_1883": "rodapé",
+     "nota_no_texto": "14"
+    }
+   ],
+   "trecho_no_texto": "patriarche d’Alexandrie, etc... [^14].",
+   "situacao": "mesmo ponto",
+   "situacao_curta": "mesmo ponto",
+   "classificacao": "confirmada",
+   "decisao": "manter",
+   "evidencia": "Na imagem (p. 167 do PDF, p. 159), «Saint Jean Damascène, alors patriarche d’Alexandrie, etc... (1). Ce miracle»; no texto de trabalho a chamada [^14] da nota correspondente (v72-1883-3) está depois da mesma palavra.",
+   "recorte": {
+    "pagina_pdf": 167,
+    "caixa": [
+     353,
+     348,
+     372,
+     369
+    ],
+    "arquivo": "rec/c15-p167.png (gerado de novo a partir da página e da caixa)"
+   }
+  },
+  {
+   "id": "c16",
+   "sermao": "v72",
+   "bloco": "@paragrafo 10",
+   "pagina_1883_pdf": 167,
+   "pagina_1883_impressa": 159,
+   "sinal_1883": "(2)",
+   "trecho_1883": "Voyez ce qui arriva à Bogoris, roi des Bulgares..... (2). Voyez encore",
+   "rodape_1883": "rodapé com o texto da nota (ver notas-tomo4.json, v72-1883-4)",
+   "notas_1883": [
+    {
+     "id": "v72-1883-4",
+     "origem_1883": "rodapé",
+     "nota_no_texto": "15"
+    }
+   ],
+   "trecho_no_texto": "Bogoris, roi des Bulgares….[^15].",
+   "situacao": "mesmo ponto",
+   "situacao_curta": "mesmo ponto",
+   "classificacao": "confirmada",
+   "decisao": "manter",
+   "evidencia": "Na imagem (p. 167 do PDF, p. 159), «Voyez ce qui arriva à Bogoris, roi des Bulgares..... (2). Voyez encore»; no texto de trabalho a chamada [^15] da nota correspondente (v72-1883-4) está depois da mesma palavra.",
+   "recorte": {
+    "pagina_pdf": 167,
+    "caixa": [
+     410,
+     551,
+     432,
+     572
+    ],
+    "arquivo": "rec/c16-p167.png (gerado de novo a partir da página e da caixa)"
+   }
+  },
+  {
+   "id": "c17",
+   "sermao": "v73",
+   "bloco": "@paragrafo 3",
+   "pagina_1883_pdf": 174,
+   "pagina_1883_impressa": 166,
+   "sinal_1883": "(1)",
+   "trecho_1883": "et d’épargner son peuple qui était innocent (1). Hélas ! M. F.,",
+   "rodape_1883": "rodapé com o texto da nota (ver notas-tomo4.json, v73-1883-1)",
+   "notas_1883": [
+    {
+     "id": "v73-1883-1",
+     "origem_1883": "rodapé",
+     "nota_no_texto": "5"
+    }
+   ],
+   "trecho_no_texto": "peuple qui était innocent[^5].",
+   "situacao": "mesmo ponto",
+   "situacao_curta": "mesmo ponto",
+   "classificacao": "confirmada",
+   "decisao": "manter",
+   "evidencia": "Na imagem (p. 174 do PDF, p. 166), «et d’épargner son peuple qui était innocent (1). Hélas ! M. F.,»; no texto de trabalho a chamada [^5] da nota correspondente (v73-1883-1) está depois da mesma palavra. A nota foi acrescentada na 1C2-09, já no ponto da chamada de 1883.",
+   "recorte": {
+    "pagina_pdf": 174,
+    "caixa": [
+     307,
+     45,
+     330,
+     66
+    ],
+    "arquivo": "rec/c17-p174.png (gerado de novo a partir da página e da caixa)"
+   }
+  },
+  {
+   "id": "c18",
+   "sermao": "v73",
+   "bloco": "@paragrafo 5",
+   "pagina_1883_pdf": 176,
+   "pagina_1883_impressa": 168,
+   "sinal_1883": "(1)",
+   "trecho_1883": "quel sera donc notre sort (1) !... »",
+   "rodape_1883": "Voir la note J à la fin du volume.",
+   "notas_1883": [
+    {
+     "id": "v73-1883-2",
+     "origem_1883": "Notes, note J nº 1",
+     "nota_no_texto": "8"
+    }
+   ],
+   "trecho_no_texto": "sera donc notre sort[^8]",
+   "situacao": "mesmo ponto",
+   "situacao_curta": "mesmo ponto",
+   "classificacao": "confirmada",
+   "decisao": "manter",
+   "evidencia": "Na imagem (p. 176 do PDF, p. 168), «quel sera donc notre sort (1) !... »»; no texto de trabalho a chamada [^8] da nota correspondente (v73-1883-2) está depois da mesma palavra.",
+   "recorte": {
+    "pagina_pdf": 176,
+    "caixa": [
+     382,
+     427,
+     432,
+     448
+    ],
+    "arquivo": "rec/c18-p176.png (gerado de novo a partir da página e da caixa)"
+   }
+  },
+  {
+   "id": "c19",
+   "sermao": "v73",
+   "bloco": "@paragrafo 13",
+   "pagina_1883_pdf": 184,
+   "pagina_1883_impressa": 176,
+   "sinal_1883": "(1)",
+   "trecho_1883": "l’on peut gagner quatorze indulgences plénières en faisant le chemin de la croix (1). On le fait",
+   "rodape_1883": "Voir note J à la fin du volume.",
+   "notas_1883": [
+    {
+     "id": "v73-1883-3",
+     "origem_1883": "Notes, note J nº 2",
+     "nota_no_texto": "13"
+    }
+   ],
+   "trecho_no_texto": "chemin de la croix[^13].",
+   "situacao": "mesmo ponto",
+   "situacao_curta": "mesmo ponto",
+   "classificacao": "confirmada",
+   "decisao": "manter",
+   "evidencia": "Na imagem (p. 184 do PDF, p. 176), «l’on peut gagner quatorze indulgences plénières en faisant le chemin de la croix (1). On le fait»; no texto de trabalho a chamada [^13] da nota correspondente (v73-1883-3) está depois da mesma palavra.",
+   "recorte": {
+    "pagina_pdf": 184,
+    "caixa": [
+     374,
+     166,
+     433,
+     187
+    ],
+    "arquivo": "rec/c19-p184.png (gerado de novo a partir da página e da caixa)"
+   }
+  },
+  {
+   "id": "c20",
+   "sermao": "v73",
+   "bloco": "@paragrafo 13",
+   "pagina_1883_pdf": 184,
+   "pagina_1883_impressa": 176,
+   "sinal_1883": "(2)",
+   "trecho_1883": "On le fait de plusieurs manières (2)... Oh ! que vous êtes",
+   "rodape_1883": "rodapé com o texto da nota (ver notas-tomo4.json, v73-1883-4)",
+   "notas_1883": [
+    {
+     "id": "v73-1883-4",
+     "origem_1883": "rodapé",
+     "nota_no_texto": "14"
+    }
+   ],
+   "trecho_no_texto": "fait de plusieurs manières[^14]..",
+   "situacao": "mesmo ponto",
+   "situacao_curta": "mesmo ponto",
+   "classificacao": "confirmada",
+   "decisao": "manter",
+   "evidencia": "Na imagem (p. 184 do PDF, p. 176), «On le fait de plusieurs manières (2)... Oh ! que vous êtes»; no texto de trabalho a chamada [^14] da nota correspondente (v73-1883-4) está depois da mesma palavra.",
+   "recorte": {
+    "pagina_pdf": 184,
+    "caixa": [
+     285,
+     186,
+     318,
+     207
+    ],
+    "arquivo": "rec/c20-p184.png (gerado de novo a partir da página e da caixa)"
+   }
+  },
+  {
+   "id": "c21",
+   "sermao": "v73",
+   "bloco": "@paragrafo 14",
+   "pagina_1883_pdf": 185,
+   "pagina_1883_impressa": 177,
+   "sinal_1883": "(1)",
+   "trecho_1883": "des délices que le langage humain ne peut exprimer (1). »",
+   "rodape_1883": "rodapé com o texto da nota (ver notas-tomo4.json, v73-1883-5)",
+   "notas_1883": [
+    {
+     "id": "v73-1883-5",
+     "origem_1883": "rodapé",
+     "nota_no_texto": "17"
+    }
+   ],
+   "trecho_no_texto": "humain ne peut exprimer[^17].",
+   "situacao": "mesmo ponto",
+   "situacao_curta": "mesmo ponto",
+   "classificacao": "confirmada",
+   "decisao": "manter",
+   "evidencia": "Na imagem (p. 185 do PDF, p. 177), «des délices que le langage humain ne peut exprimer (1). »»; no texto de trabalho a chamada [^17] da nota correspondente (v73-1883-5) está depois da mesma palavra.",
+   "recorte": {
+    "pagina_pdf": 185,
+    "caixa": [
+     62,
+     627,
+     85,
+     647
+    ],
+    "arquivo": "rec/c21-p185.png (gerado de novo a partir da página e da caixa)"
+   }
+  },
+  {
+   "id": "c22",
+   "sermao": "v74",
+   "bloco": "@paragrafo 5",
+   "pagina_1883_pdf": 194,
+   "pagina_1883_impressa": 186,
+   "sinal_1883": "(1)",
+   "trecho_1883": "que le mystère de l’Incarnation (1). Arrêtons-nous là",
+   "rodape_1883": "Voir note K à la fin du volume.",
+   "notas_1883": [
+    {
+     "id": "v74-1883-1",
+     "origem_1883": "Notes, note K",
+     "nota_no_texto": "9"
+    }
+   ],
+   "trecho_no_texto": "le mystère de l’Incarnation[^9].",
+   "situacao": "mesmo ponto",
+   "situacao_curta": "mesmo ponto",
+   "classificacao": "confirmada",
+   "decisao": "manter",
+   "evidencia": "Na imagem (p. 194 do PDF, p. 186), «que le mystère de l’Incarnation (1). Arrêtons-nous là»; no texto de trabalho a chamada [^9] da nota correspondente (v74-1883-1) está depois da mesma palavra.",
+   "recorte": {
+    "pagina_pdf": 194,
+    "caixa": [
+     180,
+     466,
+     203,
+     487
+    ],
+    "arquivo": "rec/c22-p194.png (gerado de novo a partir da página e da caixa)"
+   }
+  },
+  {
+   "id": "c23",
+   "sermao": "v74",
+   "bloco": "@paragrafo 14",
+   "pagina_1883_pdf": 202,
+   "pagina_1883_impressa": 194,
+   "sinal_1883": "(1)",
+   "trecho_1883": "puisque Dieu a mis leur délivrance entre nos mains (1).",
+   "rodape_1883": "rodapé com o texto da nota (ver notas-tomo4.json, v74-1883-2)",
+   "notas_1883": [
+    {
+     "id": "v74-1883-2",
+     "origem_1883": "rodapé",
+     "nota_no_texto": "13"
+    }
+   ],
+   "trecho_no_texto": "délivrance entre nos mains[^13].",
+   "situacao": "mesmo ponto",
+   "situacao_curta": "mesmo ponto",
+   "classificacao": "confirmada",
+   "decisao": "manter",
+   "evidencia": "Na imagem (p. 202 do PDF, p. 194), «puisque Dieu a mis leur délivrance entre nos mains (1).»; no texto de trabalho a chamada [^13] da nota correspondente (v74-1883-2) está depois da mesma palavra.",
+   "recorte": {
+    "pagina_pdf": 202,
+    "caixa": [
+     371,
+     649,
+     396,
+     669
+    ],
+    "arquivo": "rec/c23-p202.png (gerado de novo a partir da página e da caixa)"
+   }
+  },
+  {
+   "id": "c24",
+   "sermao": "v75",
+   "bloco": "@paragrafo 2",
+   "pagina_1883_pdf": 205,
+   "pagina_1883_impressa": 197,
+   "sinal_1883": "(1)",
+   "trecho_1883": "Le saint roi David disait en se couchant (1) : « Ah ! Seigneur",
+   "rodape_1883": "Voir note L, à la fin du volume.",
+   "notas_1883": [
+    {
+     "id": "v75-1883-1",
+     "origem_1883": "Notes, note L",
+     "nota_no_texto": "2"
+    },
+    {
+     "id": "v75-1883-2",
+     "origem_1883": "Notes, note L nº 2",
+     "nota_no_texto": "4"
+    }
+   ],
+   "trecho_no_texto": "David disait en se couchant :",
+   "chamadas_no_texto": [
+    {
+     "nota": "2",
+     "nota_1883": "L",
+     "trecho": "à souffrir[^2].",
+     "bloco": "@paragrafo 2"
+    },
+    {
+     "nota": "4",
+     "nota_1883": "L nº 2",
+     "trecho": "vers vous[^3][^4].",
+     "bloco": "@paragrafo 2"
+    }
+   ],
+   "situacao": "chamada única de 1883 para a nota L inteira (as duas partes), antes das palavras de Davi; no texto de trabalho cada parte tem chamada própria: nota 2 (L) no fim da fala de Elias («à souffrir[^2].», posição de 1893) e nota 4 (L nº 2) no fim das palavras de Davi, logo depois da nota 3 («vers vous[^3][^4].», V20)",
+   "situacao_curta": "chamada única para duas partes",
+   "classificacao": "provável",
+   "decisao": "manter (v75-m01, v75-m02): nenhuma chamada muda",
+   "evidencia": "Na imagem (p. 205 do PDF, p. 197), «Le saint roi David disait en se couchant (1) : « Ah ! Seigneur…», com o rodapé «Voir note L, à la fin du volume.»; não há sinal em «à souffrir.» nem em «voler vers vous.». No fim do volume, a nota L tem o título «Page 197» e cita a fala de Elias, que termina em «à souffrir»; a nº 2 não tem página e começa «Quelques lignes plus bas», sobre as palavras de Davi. O sinal de 1883 remete à nota L inteira; atribuí-lo a uma das partes seria só pela proximidade (o sinal está junto das palavras de Davi, fora das duas citações). As duas partes já têm chamada própria, cada uma no fim da passagem que cita; a da nota L nº 2 foi decidida pela V20.",
+   "recorte": {
+    "pagina_pdf": 205,
+    "caixa": [
+     140,
+     387,
+     156,
+     408
+    ],
+    "arquivo": "rec/c24-p205.png (gerado de novo a partir da página e da caixa)"
+   }
+  },
+  {
+   "id": "c25",
+   "sermao": "v75",
+   "bloco": "@paragrafo 3",
+   "pagina_1883_pdf": 206,
+   "pagina_1883_impressa": 198,
+   "sinal_1883": "(1)",
+   "trecho_1883": "d’avoir pour Patron un si grand saint (1), dont toute l’occupation",
+   "rodape_1883": "Saint Sixte, pape et martyr, comme on le verra plus loin.",
+   "notas_1883": [
+    {
+     "id": "v75-1883-3",
+     "origem_1883": "rodapé",
+     "nota_no_texto": "8"
+    }
+   ],
+   "trecho_no_texto": "un si grand saint[^8],",
+   "situacao": "mesmo ponto",
+   "situacao_curta": "mesmo ponto",
+   "classificacao": "confirmada",
+   "decisao": "manter",
+   "evidencia": "Na imagem (p. 206 do PDF, p. 198), «d’avoir pour Patron un si grand saint (1), dont toute l’occupation»; no texto de trabalho a chamada [^8] da nota correspondente (v75-1883-3) está depois da mesma palavra.",
+   "recorte": {
+    "pagina_pdf": 206,
+    "caixa": [
+     136,
+     430,
+     160,
+     450
+    ],
+    "arquivo": "rec/c25-p206.png (gerado de novo a partir da página e da caixa)"
+   }
+  },
+  {
+   "id": "c26",
+   "sermao": "v75",
+   "bloco": "@paragrafo 14",
+   "pagina_1883_pdf": 217,
+   "pagina_1883_impressa": 209,
+   "sinal_1883": "(1)",
+   "trecho_1883": "les belles actions que vous avez faites, en laissant courir (1) vos enfants",
+   "rodape_1883": "Aller dans les fêtes.",
+   "notas_1883": [
+    {
+     "id": "v75-1883-4",
+     "origem_1883": "rodapé",
+     "nota_no_texto": "14"
+    }
+   ],
+   "trecho_no_texto": "faites, en laissant courir[^14]",
+   "situacao": "mesmo ponto",
+   "situacao_curta": "mesmo ponto",
+   "classificacao": "confirmada",
+   "decisao": "manter",
+   "evidencia": "Na imagem (p. 217 do PDF, p. 209), «les belles actions que vous avez faites, en laissant courir (1) vos enfants»; no texto de trabalho a chamada [^14] da nota correspondente (v75-1883-4) está depois da mesma palavra.",
+   "recorte": {
+    "pagina_pdf": 217,
+    "caixa": [
+     278,
+     228,
+     295,
+     248
+    ],
+    "arquivo": "rec/c26-p217.png (gerado de novo a partir da página e da caixa)"
+   }
+  },
+  {
+   "id": "c27",
+   "sermao": "v77",
+   "bloco": "@paragrafo 3",
+   "pagina_1883_pdf": 245,
+   "pagina_1883_impressa": 237,
+   "sinal_1883": "(1)",
+   "trecho_1883": "jusqu’à la consommation des siècles. Elle (1) est une, sainte",
+   "rodape_1883": "Voir note N à la fin du volume.",
+   "notas_1883": [
+    {
+     "id": "v77-1883-1",
+     "origem_1883": "Notes, note N",
+     "nota_no_texto": "2"
+    }
+   ],
+   "trecho_no_texto": "consommation des siècles[^1]. Elle[^2]",
+   "situacao": "mesmo ponto",
+   "situacao_curta": "mesmo ponto",
+   "classificacao": "confirmada",
+   "decisao": "manter",
+   "evidencia": "Na imagem (p. 245 do PDF, p. 237), «jusqu’à la consommation des siècles. Elle (1) est une, sainte»; no texto de trabalho a chamada [^2] da nota correspondente (v77-1883-1) está depois da mesma palavra.",
+   "recorte": {
+    "pagina_pdf": 245,
+    "caixa": [
+     116,
+     271,
+     134,
+     292
+    ],
+    "arquivo": "rec/c27-p245.png (gerado de novo a partir da página e da caixa)"
+   }
+  },
+  {
+   "id": "c28",
+   "sermao": "v77",
+   "bloco": "@paragrafo 9",
+   "pagina_1883_pdf": 250,
+   "pagina_1883_impressa": 242,
+   "sinal_1883": "(1)",
+   "trecho_1883": "et de ce nombre fut un bon vieillard nommé Eléazar (1).",
+   "rodape_1883": "rodapé com o texto da nota (ver notas-tomo4.json, v77-1883-2)",
+   "notas_1883": [
+    {
+     "id": "v77-1883-2",
+     "origem_1883": "rodapé",
+     "nota_no_texto": "5"
+    }
+   ],
+   "trecho_no_texto": "bon vieillard nommé Éléazar[^5].",
+   "situacao": "mesmo ponto",
+   "situacao_curta": "mesmo ponto",
+   "classificacao": "confirmada",
+   "decisao": "manter",
+   "evidencia": "Na imagem (p. 250 do PDF, p. 242), «et de ce nombre fut un bon vieillard nommé Eléazar (1).»; no texto de trabalho a chamada [^5] da nota correspondente (v77-1883-2) está depois da mesma palavra.",
+   "recorte": {
+    "pagina_pdf": 250,
+    "caixa": [
+     207,
+     467,
+     230,
+     488
+    ],
+    "arquivo": "rec/c28-p250.png (gerado de novo a partir da página e da caixa)"
+   }
+  },
+  {
+   "id": "c29",
+   "sermao": "v77",
+   "bloco": "@paragrafo 11",
+   "pagina_1883_pdf": 251,
+   "pagina_1883_impressa": 243,
+   "sinal_1883": "(1)",
+   "trecho_1883": "cette mère avec tous ses enfants (1)..... Ils étaient donc bien",
+   "rodape_1883": "Trait déjà cité, p. 46.",
+   "notas_1883": [
+    {
+     "id": "v77-1883-3",
+     "origem_1883": "rodapé",
+     "nota_no_texto": "6"
+    }
+   ],
+   "trecho_no_texto": "avec tous ses enfants[^6]….",
+   "situacao": "mesmo ponto",
+   "situacao_curta": "mesmo ponto",
+   "classificacao": "confirmada",
+   "decisao": "manter",
+   "evidencia": "Na imagem (p. 251 do PDF, p. 243), «cette mère avec tous ses enfants (1)..... Ils étaient donc bien»; no texto de trabalho a chamada [^6] da nota correspondente (v77-1883-3) está depois da mesma palavra. A nota foi acrescentada na 1C2-09, já no ponto da chamada de 1883.",
+   "recorte": {
+    "pagina_pdf": 251,
+    "caixa": [
+     229,
+     595,
+     247,
+     615
+    ],
+    "arquivo": "rec/c29-p251.png (gerado de novo a partir da página e da caixa)"
+   }
+  },
+  {
+   "id": "c30",
+   "sermao": "v78",
+   "bloco": "@paragrafo 8",
+   "pagina_1883_pdf": 262,
+   "pagina_1883_impressa": 254,
+   "sinal_1883": "(1)",
+   "trecho_1883": "toutes vos confessions ne seraient que des sacrilèges (1). Que devons-nous faire",
+   "rodape_1883": "Voir note O à la fin du volume.",
+   "notas_1883": [
+    {
+     "id": "v78-1883-1",
+     "origem_1883": "Notes, note O",
+     "nota_no_texto": "2"
+    }
+   ],
+   "trecho_no_texto": "seraient que des sacrilèges[^2].",
+   "situacao": "mesmo ponto",
+   "situacao_curta": "mesmo ponto",
+   "classificacao": "confirmada",
+   "decisao": "manter",
+   "evidencia": "Na imagem (p. 262 do PDF, p. 254), «toutes vos confessions ne seraient que des sacrilèges (1). Que devons-nous faire»; no texto de trabalho a chamada [^2] da nota correspondente (v78-1883-1) está depois da mesma palavra.",
+   "recorte": {
+    "pagina_pdf": 262,
+    "caixa": [
+     91,
+     575,
+     114,
+     596
+    ],
+    "arquivo": "rec/c30-p262.png (gerado de novo a partir da página e da caixa)"
+   }
+  },
+  {
+   "id": "c31",
+   "sermao": "v79",
+   "bloco": "@paragrafo 6",
+   "pagina_1883_pdf": 277,
+   "pagina_1883_impressa": 269,
+   "sinal_1883": "(1)",
+   "trecho_1883": "les maladies leur ont gagné (1) un grand nombre d’années",
+   "rodape_1883": "rodapé com o texto da nota (ver notas-tomo4.json, v79-1883-1)",
+   "notas_1883": [
+    {
+     "id": "v79-1883-1",
+     "origem_1883": "rodapé",
+     "nota_no_texto": "3"
+    }
+   ],
+   "trecho_no_texto": "maladies leur ont gagné[^3]",
+   "situacao": "mesmo ponto",
+   "situacao_curta": "mesmo ponto",
+   "classificacao": "confirmada",
+   "decisao": "manter",
+   "evidencia": "Na imagem (p. 277 do PDF, p. 269), «les maladies leur ont gagné (1) un grand nombre d’années»; no texto de trabalho a chamada [^3] da nota correspondente (v79-1883-1) está depois da mesma palavra.",
+   "recorte": {
+    "pagina_pdf": 277,
+    "caixa": [
+     223,
+     467,
+     239,
+     488
+    ],
+    "arquivo": "rec/c31-p277.png (gerado de novo a partir da página e da caixa)"
+   }
+  },
+  {
+   "id": "c32",
+   "sermao": "v79",
+   "bloco": "@paragrafo 26",
+   "pagina_1883_pdf": 290,
+   "pagina_1883_impressa": 282,
+   "sinal_1883": "(1)",
+   "trecho_1883": "tant de fois, a cherché les bonnes odeurs et qui maintenant exhale déjà la corruption (1). Le prêtre",
+   "rodape_1883": "rodapé com o texto da nota (ver notas-tomo4.json, v79-1883-2)",
+   "notas_1883": [
+    {
+     "id": "v79-1883-2",
+     "origem_1883": "rodapé",
+     "nota_no_texto": "11"
+    }
+   ],
+   "trecho_no_texto": "exhale déjà la corruption[^11].",
+   "situacao": "mesmo ponto",
+   "situacao_curta": "mesmo ponto",
+   "classificacao": "confirmada",
+   "decisao": "manter",
+   "evidencia": "Na imagem (p. 290 do PDF, p. 282), «tant de fois, a cherché les bonnes odeurs et qui maintenant exhale déjà la corruption (1). Le prêtre»; no texto de trabalho a chamada [^11] da nota correspondente (v79-1883-2) está depois da mesma palavra.",
+   "recorte": {
+    "pagina_pdf": 290,
+    "caixa": [
+     254,
+     109,
+     277,
+     129
+    ],
+    "arquivo": "rec/c32-p290.png (gerado de novo a partir da página e da caixa)"
+   }
+  }
+ ],
+ "notas_sem_chamada": [
+  {
+   "id": "v64-s01",
+   "sermao": "v64",
+   "origem": "1883: Notes, note A nº 1",
+   "texto": "“ Le feu de l’enfer semble nous faire comprendre quelque chose de son énormité (du péché), puisque pour une seule pensée d’orgueil, qui aura duré une ou deux minutes, si nous mourons dans ce péché, nous serons condamnés à aller brûler dans les brasiers allumés par la colère d’un Dieu Tout-Puissant. ” Le Vénérable suppose évidemment une pensée d’orgueil, qui constituerait un péché mortel ; mais il faut avouer, que ce péché d’orgueil est assez rare.",
+   "vestigio": {
+    "trecho": "Tout-Puissant 3.",
+    "sem_o_algarismo": "Tout-Puissant.",
+    "bloco": "@paragrafo 5"
+   },
+   "pagina_1883_pdf": 14,
+   "pagina_1883_impressa": 6,
+   "evidencia": "É a nota A nº 1 de 1883 (texto conferido na 1C2-09). 1883 imprime a chamada da nota A exatamente neste ponto («Tout-Puissant (1).», p. 14 do PDF), e a nota A nº 1 cita a frase que termina aqui.",
+   "classificacao": "confirmada",
+   "base": "imagem de 1883 (chamada c01) e vestígio no texto de trabalho",
+   "decisao": "v64-k01"
+  },
+  {
+   "id": "v69-s01",
+   "sermao": "v69",
+   "origem": "1893",
+   "texto": "Saint Paul (I Cor. xv, 6) dit bien que Notre-Seigneur ressuscité apparut une fois à “ plus de cinq cents personnes réunies ” mais saint Luc, qui raconte en détail l’Ascension, (Luc. XXIV, ACT. l) ne nomme que les Apôtres comme témoins de ce glorieux mystère.",
+   "vestigio": {
+    "trecho": "personnes 1.",
+    "sem_o_algarismo": "personnes.",
+    "bloco": "@paragrafo 18"
+   },
+   "pagina_1883_pdf": 121,
+   "pagina_1883_impressa": 113,
+   "evidencia": "A nota comenta «plus de cinq cents personnes réunies» (I Cor. xv, 6), as palavras imediatamente antes do algarismo. Na imagem de 1883 (p. 121 do PDF, p. 113), «cinq cents personnes. Si vous méditez», sem sinal e sem rodapé na página: a nota é de 1893.",
+   "classificacao": "confirmada",
+   "base": "vestígio no texto de trabalho e conteúdo da nota (camada de 1893; sem imagem de 1893, V1)",
+   "decisao": "v69-k01"
+  },
+  {
+   "id": "v75-s01",
+   "sermao": "v75",
+   "origem": "1893",
+   "texto": "Luc, XII, 49.",
+   "vestigio": {
+    "trecho": "divin 2 ;",
+    "sem_o_algarismo": "divin ;",
+    "bloco": "@paragrafo 11"
+   },
+   "pagina_1883_pdf": 213,
+   "pagina_1883_impressa": 205,
+   "evidencia": "A nota é «Luc, XII, 49.» («Ignem veni mittere in terram»), e a frase diz que Jesus Cristo veio «allumer dans les âmes le feu de l’amour divin». Na imagem de 1883 (p. 213 do PDF, p. 205), «l’amour divin; mais nous pouvons croire», sem sinal e sem rodapé na página: a nota é de 1893.",
+   "classificacao": "confirmada",
+   "base": "vestígio no texto de trabalho e conteúdo da nota (camada de 1893; sem imagem de 1893, V1)",
+   "decisao": "v75-k01"
+  },
+  {
+   "id": "v76-s01",
+   "sermao": "v76",
+   "origem": "1893",
+   "texto": "Joan. VIII",
+   "vestigio": {
+    "trecho": "condamner 1 ;",
+    "sem_o_algarismo": "condamner ;",
+    "bloco": "@paragrafo 1"
+   },
+   "pagina_1883_pdf": 223,
+   "pagina_1883_impressa": 215,
+   "evidencia": "A nota é «Joan. VIII» (a mulher adúltera, que Jesus não condena), e a frase diz «la douce consolation de ne la pas condamner». Na imagem de 1883 (p. 223 do PDF, p. 215), «ne la pas condamner; nous le voyons», sem sinal e sem rodapé na página: a nota é de 1893.",
+   "classificacao": "confirmada",
+   "base": "vestígio no texto de trabalho e conteúdo da nota (camada de 1893; sem imagem de 1893, V1)",
+   "decisao": "v76-k01"
+  },
+  {
+   "id": "v79-s01",
+   "sermao": "v79",
+   "origem": "1893",
+   "texto": "Gen. VIII, 11.",
+   "vestigio": {
+    "trecho": "terre 2.",
+    "sem_o_algarismo": "terre.",
+    "bloco": "@paragrafo 8"
+   },
+   "pagina_1883_pdf": 278,
+   "pagina_1883_impressa": 270,
+   "evidencia": "A nota é «Gen. VIII, 11.» (a pomba com o ramo de oliveira), e a frase diz que o ramo significava «que la paix était rendue à la terre». Na imagem de 1883 (p. 278 do PDF, p. 270), «rendue à la terre. Voilà précisément», sem sinal e sem rodapé na página: a nota é de 1893.",
+   "classificacao": "confirmada",
+   "base": "vestígio no texto de trabalho e conteúdo da nota (camada de 1893; sem imagem de 1893, V1)",
+   "decisao": "v79-k01"
+  }
+ ],
+ "decisoes": [
+  {
+   "id": "v64-k01",
+   "sermao": "v64",
+   "bloco": "@paragrafo 5",
+   "tipo": "chamada no vestígio",
+   "nota": "a nota sem chamada do sermão (v64-s01)",
+   "pagina_1883_pdf": 14,
+   "pagina_1883_impressa": 6,
+   "leitura_atual": "…les brasiers allumés par la colère d’un Dieu Tout-Puissant 3. Une personne aura v…",
+   "leitura_1883": "«…allumés par la colère d’un Dieu Tout-Puissant (1). Une personne aura volé…» (p. 6)",
+   "trocas": [
+    [
+     "Tout-Puissant 3.",
+     "Tout-Puissant[^NOVA]."
+    ]
+   ],
+   "vestigio": {
+    "trecho": "Tout-Puissant 3.",
+    "sem_o_algarismo": "Tout-Puissant."
+   },
+   "depois_no_texto": " par la colère d’un Dieu Tout-Puissant[^",
+   "nota_texto_inicio": "“ Le feu de l’enfer semble nou",
+   "decisao": "o algarismo solto dá lugar à chamada da nota sem chamada do sermão, que passa a nota numerada (renumeração das seguintes)",
+   "classificacao": "confirmada",
+   "justificativa": "A nota sem chamada de v64 é a nota A nº 1 de 1883, e 1883 imprime a chamada da nota A neste ponto (c01); o «3» do texto de trabalho é o resto da chamada de 1893, no mesmo lugar. Segue 1883 (V3) e o critério do vestígio da 1C1.",
+   "recorte": {
+    "pagina_pdf": 14
+   }
+  },
+  {
+   "id": "v64-k02",
+   "sermao": "v64",
+   "bloco": "@paragrafo 15",
+   "tipo": "chamada movida",
+   "nota": "10 (nota A nº 3 de 1883)",
+   "pagina_1883_pdf": 25,
+   "pagina_1883_impressa": 17,
+   "leitura_atual": "«…on apporta un mort qui, étant mis sur les deux premières, … le mort se leva et se mit à marcher[^10]. Cette croix…»",
+   "leitura_1883": "«…on apporta un mort (1) qui, étant mis sur les deux premières, … se mit à marcher. Cette croix…» (p. 17–18)",
+   "trocas": [
+    [
+     "se mit à marcher[^10].",
+     "se mit à marcher."
+    ],
+    [
+     "un mort qui",
+     "un mort[^10] qui"
+    ]
+   ],
+   "depois_no_texto": "un mort[^",
+   "nota_texto_inicio": "“ Afin de distinguer",
+   "decisao": "a chamada da nota 10 (A nº 3) sai de «marcher» e vai para «un mort», onde 1883 a imprime; a nota não muda",
+   "classificacao": "confirmada",
+   "justificativa": "A chamada de 1883 da p. 17 é demonstravelmente a da nota A nº 3 (única parte da nota A com o título «Page 17», e o sinal está dentro da passagem que ela cita). Para as notas de 1883, o ponto da chamada segue 1883 quando a chamada é identificável (V3; precedente da 1C1 em v62, «garçon[^12] ont»). Fica igual a v72, onde o mesmo texto já está em «un mort[^10],».",
+   "recorte": {
+    "pagina_pdf": 25,
+    "caixa": [
+     309,
+     669,
+     326,
+     690
+    ]
+   }
+  },
+  {
+   "id": "v69-k01",
+   "sermao": "v69",
+   "bloco": "@paragrafo 18",
+   "tipo": "chamada no vestígio",
+   "nota": "a nota sem chamada do sermão (v69-s01)",
+   "pagina_1883_pdf": 121,
+   "pagina_1883_impressa": 113,
+   "leitura_atual": "…lein jour, en présence de plus de cinq cents personnes 1. Si vous méditez enc…",
+   "leitura_1883": "«…en présence de plus de cinq cents personnes. Si vous méditez…» (p. 113; sem sinal)",
+   "trocas": [
+    [
+     "personnes 1.",
+     "personnes[^NOVA]."
+    ]
+   ],
+   "vestigio": {
+    "trecho": "personnes 1.",
+    "sem_o_algarismo": "personnes."
+   },
+   "depois_no_texto": "ce de plus de cinq cents personnes[^",
+   "nota_texto_inicio": "Saint Paul (I Cor. xv, 6) dit ",
+   "decisao": "o algarismo solto dá lugar à chamada da nota sem chamada do sermão, que passa a nota numerada (renumeração das seguintes)",
+   "classificacao": "confirmada",
+   "justificativa": "Critério aprovado na 1C1 (v52, v55 do tomo 3; ressalva da aprovação da 1C1): a chamada de uma nota de 1893 só é recolocada onde há vestígio identificável no texto de trabalho. Aqui há os três elementos: um algarismo solto no fim de uma palavra, uma só nota sem chamada no sermão, e o conteúdo dessa nota referido exatamente ao trecho do algarismo. O valor do algarismo não segue a numeração contínua do texto de trabalho e não é usado como prova.",
+   "recorte": {
+    "pagina_pdf": 121
+   }
+  },
+  {
+   "id": "v75-k01",
+   "sermao": "v75",
+   "bloco": "@paragrafo 11",
+   "tipo": "chamada no vestígio",
+   "nota": "a nota sem chamada do sermão (v75-s01)",
+   "pagina_1883_pdf": 213,
+   "pagina_1883_impressa": 205,
+   "leitura_atual": "…pour allumer dans les âmes le feu de l’amour divin 2 ; mais nous pouvons c…",
+   "leitura_1883": "«…le feu de l’amour divin; mais nous pouvons croire…» (p. 205; sem sinal)",
+   "trocas": [
+    [
+     "divin 2 ;",
+     "divin[^NOVA] ;"
+    ]
+   ],
+   "vestigio": {
+    "trecho": "divin 2 ;",
+    "sem_o_algarismo": "divin ;"
+   },
+   "depois_no_texto": "s âmes le feu de l’amour divin[^",
+   "nota_texto_inicio": "Luc, XII, 49",
+   "decisao": "o algarismo solto dá lugar à chamada da nota sem chamada do sermão, que passa a nota numerada (renumeração das seguintes)",
+   "classificacao": "confirmada",
+   "justificativa": "Critério aprovado na 1C1 (v52, v55 do tomo 3; ressalva da aprovação da 1C1): a chamada de uma nota de 1893 só é recolocada onde há vestígio identificável no texto de trabalho. Aqui há os três elementos: um algarismo solto no fim de uma palavra, uma só nota sem chamada no sermão, e o conteúdo dessa nota referido exatamente ao trecho do algarismo. O valor do algarismo não segue a numeração contínua do texto de trabalho e não é usado como prova.",
+   "recorte": {
+    "pagina_pdf": 213
+   }
+  },
+  {
+   "id": "v76-k01",
+   "sermao": "v76",
+   "bloco": "@paragrafo 1",
+   "tipo": "chamada no vestígio",
+   "nota": "a nota sem chamada do sermão (v76-s01)",
+   "pagina_1883_pdf": 223,
+   "pagina_1883_impressa": 215,
+   "leitura_atual": "…pour avoir la douce consolation de ne la pas condamner 1 ; nous le voyons pard…",
+   "leitura_1883": "«…de ne la pas condamner; nous le voyons pardonner…» (p. 215; sem sinal)",
+   "trocas": [
+    [
+     "condamner 1 ;",
+     "condamner[^NOVA] ;"
+    ]
+   ],
+   "vestigio": {
+    "trecho": "condamner 1 ;",
+    "sem_o_algarismo": "condamner ;"
+   },
+   "depois_no_texto": "consolation de ne la pas condamner[^",
+   "nota_texto_inicio": "Joan. VIII",
+   "decisao": "o algarismo solto dá lugar à chamada da nota sem chamada do sermão, que passa a nota numerada (renumeração das seguintes)",
+   "classificacao": "confirmada",
+   "justificativa": "Critério aprovado na 1C1 (v52, v55 do tomo 3; ressalva da aprovação da 1C1): a chamada de uma nota de 1893 só é recolocada onde há vestígio identificável no texto de trabalho. Aqui há os três elementos: um algarismo solto no fim de uma palavra, uma só nota sem chamada no sermão, e o conteúdo dessa nota referido exatamente ao trecho do algarismo. O valor do algarismo não segue a numeração contínua do texto de trabalho e não é usado como prova.",
+   "recorte": {
+    "pagina_pdf": 223
+   }
+  },
+  {
+   "id": "v79-k01",
+   "sermao": "v79",
+   "bloco": "@paragrafo 8",
+   "tipo": "chamada no vestígio",
+   "nota": "a nota sem chamada do sermão (v79-s01)",
+   "pagina_1883_pdf": 278,
+   "pagina_1883_impressa": 270,
+   "leitura_atual": "…it apaisée, et que la paix était rendue à la terre 2. Voilà précisément, …",
+   "leitura_1883": "«…la paix était rendue à la terre. Voilà précisément…» (p. 270; sem sinal)",
+   "trocas": [
+    [
+     "terre 2.",
+     "terre[^NOVA]."
+    ]
+   ],
+   "vestigio": {
+    "trecho": "terre 2.",
+    "sem_o_algarismo": "terre."
+   },
+   "depois_no_texto": "a paix était rendue à la terre[^",
+   "nota_texto_inicio": "Gen. VIII, 1",
+   "decisao": "o algarismo solto dá lugar à chamada da nota sem chamada do sermão, que passa a nota numerada (renumeração das seguintes)",
+   "classificacao": "confirmada",
+   "justificativa": "Critério aprovado na 1C1 (v52, v55 do tomo 3; ressalva da aprovação da 1C1): a chamada de uma nota de 1893 só é recolocada onde há vestígio identificável no texto de trabalho. Aqui há os três elementos: um algarismo solto no fim de uma palavra, uma só nota sem chamada no sermão, e o conteúdo dessa nota referido exatamente ao trecho do algarismo. O valor do algarismo não segue a numeração contínua do texto de trabalho e não é usado como prova.",
+   "recorte": {
+    "pagina_pdf": 278
+   }
+  },
+  {
+   "id": "v64-m01",
+   "sermao": "v64",
+   "bloco": "@paragrafo 5",
+   "tipo": "manter",
+   "nota": "4 (nota A nº 2 de 1883)",
+   "pagina_1883_pdf": 14,
+   "pagina_1883_impressa": 6,
+   "leitura_atual": "«…pour jamais dans les abîmes[^4]. Et ainsi…»",
+   "leitura_1883": "«…pour jamais dans les abîmes. Et ainsi…» (sem sinal; a chamada da nota A está em «Tout-Puissant (1).», duas linhas acima)",
+   "decisao": "manter a chamada em «abîmes»",
+   "classificacao": "confirmada (texto da nota); sem chamada própria em 1883",
+   "justificativa": "1883 imprime uma só chamada para os nº 1 e 2 da nota A, no fim da citação da nº 1. A nº 2 não tem chamada própria em 1883; o texto de trabalho a tem no fim da passagem que ela mesma cita. Precedente do tomo 1 (v15, nota N nº 1, mantida no ponto de 1893 quando 1883 só imprime a chamada da outra parte). Pôr as duas notas na mesma chamada seria juntar duas unidades por proximidade (princípio da V20)."
+  },
+  {
+   "id": "v75-m01",
+   "sermao": "v75",
+   "bloco": "@paragrafo 2",
+   "tipo": "manter",
+   "nota": "2 (nota L de 1883)",
+   "pagina_1883_pdf": 205,
+   "pagina_1883_impressa": 197,
+   "leitura_atual": "«…bien des années à souffrir[^2]. ” Un jour que Jérémie…»",
+   "leitura_1883": "«…bien des années à souffrir. » Un jour que Jérémie…» (sem sinal; a chamada única da nota L está em «en se couchant (1)», quatro linhas abaixo)",
+   "decisao": "manter a chamada em «souffrir»",
+   "classificacao": "provável (a chamada de 1883 remete à nota L inteira e não se atribui a uma das partes)",
+   "justificativa": "A nota L cita a fala de Elias que termina em «à souffrir» (título «Page 197»). O sinal único de 1883 está junto das palavras de Davi, assunto da nº 2, fora das duas citações. Mover a nota 2 para lá seria atribuir-lhe o sinal só pela proximidade (V20); a posição de 1893 é a do fim da passagem citada pela própria nota."
+  },
+  {
+   "id": "v75-m02",
+   "sermao": "v75",
+   "bloco": "@paragrafo 2",
+   "tipo": "manter",
+   "nota": "4 (nota L nº 2 de 1883)",
+   "pagina_1883_pdf": 205,
+   "pagina_1883_impressa": 197,
+   "leitura_atual": "«…pour voler vers vous[^3][^4]. Si nous lisons…»",
+   "leitura_1883": "«…pour voler vers vous. » Si nous lisons…» (sem sinal)",
+   "decisao": "manter (decisão V20: chamada própria, logo depois da nota 3; as duas notas continuam distintas)",
+   "classificacao": "decidida pela V20; correspondência com a nota 3 provável",
+   "justificativa": "Posição fixada pela V20 e aplicada na 1C2-09; esta tarefa não a altera."
+  }
+ ],
+ "vestigios_procurados": [
+  {
+   "tipo": "algarismo solto no fim de palavra",
+   "achados": 5,
+   "resultado": "os 5 são restos de chamadas das notas sem chamada (v64, v69, v75, v76, v79) e têm decisão (v64-k01, v69-k01, v75-k01, v76-k01, v79-k01)"
+  },
+  {
+   "tipo": "algarismo por sinal de pontuação",
+   "achados": 1,
+   "itens": [
+    {
+     "sermao": "v74",
+     "bloco": "@paragrafo 8",
+     "texto": "malheur à moi 1 ”",
+     "pagina_1883_pdf": 197,
+     "leitura_1883": "malheur à moi ! »",
+     "conclusao": "o «1» é o «!» mal lido; não é chamada (1883 não tem sinal; v74 não tem nota sem chamada); fica para a passada de pontuação (V13)"
+    }
+   ]
+  },
+  {
+   "tipo": "algarismo por letra",
+   "achados": 8,
+   "itens": [
+    {
+     "sermao": "v64",
+     "texto": "toute 1a cour",
+     "conclusao": "«la»"
+    },
+    {
+     "sermao": "v65",
+     "texto": "tracé 1e chemin",
+     "conclusao": "«le»"
+    },
+    {
+     "sermao": "v75",
+     "texto": "comme i1 l’a fait",
+     "conclusao": "«il»"
+    },
+    {
+     "sermao": "v64",
+     "texto": "0 mon Dieu (2 vezes)",
+     "conclusao": "interjeição"
+    },
+    {
+     "sermao": "v69",
+     "texto": "0 mon Dieu",
+     "conclusao": "interjeição"
+    },
+    {
+     "sermao": "v73",
+     "texto": "0 mon Dieu; 0 Père éternel",
+     "conclusao": "interjeição"
+    }
+   ],
+   "resultado": "erros de leitura da transcrição, não chamadas; o levantamento da 1C2-02 não os acusou (tira os algarismos); ficam para a medida final da 1C2-13, sem a leitura de 1883 conferida aqui"
+  },
+  {
+   "tipo": "espaço solto antes de vírgula ou ponto",
+   "achados": 6,
+   "itens": [
+    {
+     "sermao": "v69",
+     "bloco": "@paragrafo 16",
+     "texto": "répondait rien , le",
+     "pagina_1883_pdf": 120,
+     "leitura_1883": "rien, le"
+    },
+    {
+     "sermao": "v70",
+     "bloco": "@paragrafo 11",
+     "texto": "après sa mort . Ce",
+     "pagina_1883_pdf": 133,
+     "leitura_1883": "mort. Ce"
+    },
+    {
+     "sermao": "v74",
+     "bloco": "@paragrafo 11",
+     "texto": "crie-t-elle , avez",
+     "pagina_1883_pdf": 200,
+     "leitura_1883": "crie-t-elle, avez"
+    },
+    {
+     "sermao": "v76",
+     "bloco": "@paragrafo 14",
+     "texto": "chaque ,jour",
+     "pagina_1883_pdf": 235,
+     "leitura_1883": "chaque jour",
+     "levantamento": "v76-s028"
+    },
+    {
+     "sermao": "v78",
+     "bloco": "@paragrafo 6",
+     "texto": "Saint-Esprit , Fils",
+     "pagina_1883_pdf": 261,
+     "leitura_1883": "Saint-Esprit ; Fils",
+     "levantamento": "v78-s005"
+    },
+    {
+     "sermao": "v79",
+     "bloco": "@paragrafo 23",
+     "texto": "toujours ?. . Regardez",
+     "pagina_1883_pdf": 288,
+     "leitura_1883": "toujours ?... Regardez",
+     "levantamento": "v79-s025"
+    }
+   ],
+   "resultado": "em nenhum dos 6 pontos 1883 tem sinal de chamada (imagens vistas), e não há nota sem chamada que lhes corresponda: não são vestígios de chamada; espaçamento e pontuação para a passada V13"
+  },
+  {
+   "tipo": "espaço entre a chamada e o ponto ou a vírgula",
+   "achados": 15,
+   "itens": "v69 [^2], [^4], [^6], [^7]; v70 [^2], [^4], [^5], [^10], [^11], [^12], [^15], [^17], [^24], [^28]; v71 [^10] (números de hoje)",
+   "resultado": "a chamada está no ponto certo; o espaço é tipográfico: passada V13"
+  },
+  {
+   "tipo": "espaço antes da chamada",
+   "achados": 4,
+   "itens": "v70 «Daniel [^8]», «jeune homme [^9]», «le ciel [^33]»; v72 «etc... [^14]»",
+   "resultado": "a chamada está depois da palavra certa; o espaço é tipográfico: passada V13"
+  },
+  {
+   "tipo": "falta de espaço depois da chamada",
+   "achados": 1,
+   "itens": "v64 «tout l’enfer[^6].Une personne» (@paragrafo 13)",
+   "resultado": "chamada no ponto de 1883 (c03); o espaço que falta é tipográfico: passada V13"
+  },
+  {
+   "tipo": "marca de chamada sem número («[^?]» ou semelhante)",
+   "achados": 0
+  }
+ ],
+ "notas_emendadas": {
+  "procurado": "nas 218 notas de v64–v79: algarismo colado ao texto («2Quid…»), algarismo isolado entre duas frases, duas referências seguidas que pudessem ser duas notas; nas 34 notas de 1883, a comparação frase a frase com a imagem feita na 1C2-09",
+  "achado": 0
+ },
+ "pendencias_anteriores": [
+  {
+   "item": "v64-n001 (levantamento da 1C2-02): chamada de 1883 em «un mort (1) qui» sem chamada no texto",
+   "situacao": "é a chamada da nota A nº 3 (c04): decisão v64-k02"
+  },
+  {
+   "item": "v72-n001 (levantamento da 1C2-02): chamada de 1883 em «un mort (1),» sem chamada no texto",
+   "situacao": "resolvida na 1C2-09 (nota acrescentada no ponto; c14 «mesmo ponto»)"
+  },
+  {
+   "item": "1C2-09, para a 1C2-11: v64 notas A nº 1, nº 2 e nº 3",
+   "situacao": "v64-k01, v64-m01, v64-k02"
+  },
+  {
+   "item": "1C2-09, para a 1C2-11: v75 notas L e L nº 2 (1883 tem uma só chamada)",
+   "situacao": "v75-m01, v75-m02 (c24)"
+  },
+  {
+   "item": "1C2-06, remetidos à 1C2-11 (R): v69-004, v75-005, v76-002, v79-003",
+   "situacao": "v69-k01, v75-k01, v76-k01, v79-k01"
+  },
+  {
+   "item": "V17: «(Note du Saint.)» no §16 de v64",
+   "situacao": "fora desta tarefa; sem mudança e sem decisão"
+  }
+ ],
+ "fora_do_escopo": [
+  "Passada de pontuação (V13): v74 «moi 1 ”» (1883 «moi ! »); os 6 espaços soltos antes de vírgula ou ponto; os 15 espaços entre a chamada e o ponto ou a vírgula; os 4 espaços antes da chamada; v64 «[^6].Une» (falta o espaço); v66 «pénitences[^5]» seguido de novo parágrafo, onde 1883 tem «pénitences (1)? Combien» (já no levantamento, v66-s021).",
+  "Medida final (1C2-13): algarismos lidos por letras na transcrição — v64 «1a», v65 «1e», v75 «i1», «0» por interjeição em v64 (2), v69 e v73 (2); o levantamento da 1C2-02 não os acusou.",
+  "V17: v64 §16 «(Note du Saint.)», sem mudança.",
+  "Catálogo (1C2-13): a contagem de notas de v64, v69, v75, v76 e v79 muda com a aplicação desta tarefa (cada nota sem chamada passa a numerada)."
+ ],
+ "simulacao": {
+  "feita_em": "cópia fora do repositório (chamadas_1883.py simular PASTA); os arquivos oficiais não mudaram",
+  "erros": 0,
+  "verificado": "textos das notas iguais (só a numeração muda); nenhuma nota sem chamada restante; chamadas e notas numeradas de 1 a n; o corpo sem as chamadas igual ao atual, salvo o algarismo do vestígio que sai; cada chamada nova no ponto decidido e diante da nota esperada",
+  "mudancas_no_corpo": "7 trechos, além dos números das chamadas: v64 «Tout-Puissant 3.» → «Tout-Puissant[^4].», «marcher[^10].» → «marcher.», «un mort qui» → «un mort[^11] qui»; v69 «personnes 1.» → «personnes[^9].»; v75 «divin 2 ;» → «divin[^14] ;»; v76 «condamner 1 ;» → «condamner[^1] ;»; v79 «terre 2.» → «terre[^4].»",
+  "sermoes": {
+   "v64": {
+    "notas_numeradas_antes": 12,
+    "notas_numeradas_depois": 13,
+    "renumeracao": {
+     "sem chamada": "4",
+     "4": "5",
+     "5": "6",
+     "6": "7",
+     "7": "8",
+     "8": "9",
+     "9": "10",
+     "10": "11",
+     "11": "12",
+     "12": "13"
+    },
+    "chamadas": {
+     "v64-k01": "[^4] em « par la colère d’un Dieu Tout-Puissant[^»",
+     "v64-k02": "[^11] em «un mort[^»"
+    }
+   },
+   "v69": {
+    "notas_numeradas_antes": 8,
+    "notas_numeradas_depois": 9,
+    "renumeracao": {
+     "sem chamada": "9"
+    },
+    "chamadas": {
+     "v69-k01": "[^9] em «ce de plus de cinq cents personnes[^»"
+    }
+   },
+   "v75": {
+    "notas_numeradas_antes": 15,
+    "notas_numeradas_depois": 16,
+    "renumeracao": {
+     "sem chamada": "14",
+     "14": "15",
+     "15": "16"
+    },
+    "chamadas": {
+     "v75-k01": "[^14] em «s âmes le feu de l’amour divin[^»"
+    }
+   },
+   "v76": {
+    "notas_numeradas_antes": 13,
+    "notas_numeradas_depois": 14,
+    "renumeracao": {
+     "sem chamada": "1",
+     "1": "2",
+     "2": "3",
+     "3": "4",
+     "4": "5",
+     "5": "6",
+     "6": "7",
+     "7": "8",
+     "8": "9",
+     "9": "10",
+     "10": "11",
+     "11": "12",
+     "12": "13",
+     "13": "14"
+    },
+    "chamadas": {
+     "v76-k01": "[^1] em «consolation de ne la pas condamner[^»"
+    }
+   },
+   "v79": {
+    "notas_numeradas_antes": 13,
+    "notas_numeradas_depois": 14,
+    "renumeracao": {
+     "sem chamada": "4",
+     "4": "5",
+     "5": "6",
+     "6": "7",
+     "7": "8",
+     "8": "9",
+     "9": "10",
+     "10": "11",
+     "11": "12",
+     "12": "13",
+     "13": "14"
+    },
+    "chamadas": {
+     "v79-k01": "[^4] em «a paix était rendue à la terre[^»"
+    }
+   }
+  }
+ }
+}
