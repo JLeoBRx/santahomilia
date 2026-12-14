@@ -1,0 +1,482 @@
+{
+ "_leia": [
+  "Aplicação da tarefa 1C2-09 (notas de 1883 do tomo 4), por autorização do responsável de 14/12/2026, conforme revisao-1883/notas-tomo4.json e a decisão V20. alteracoes: cada nota que recebeu o texto de 1883 (tipo «texto de 1883», com a redação de 1893 em variante_1893) e cada nota acrescentada (tipo «inclusão», com o trecho do corpo antes e depois). nota_antes e nota_depois: número antes e depois da aplicação (as notas são renumeradas pela ordem das chamadas). sermoes.renumeracao: o novo número das notas que mudaram de número (as demais mantêm o número). As notas que já eram iguais a 1883 e as que não são de 1883 não mudaram de texto."
+ ],
+ "tarefa": "1C2-09",
+ "data": "2026-12-14",
+ "alteracoes": [
+  {
+   "sermao": "v64",
+   "id": "v64-1883-1",
+   "tipo": "texto de 1883",
+   "nota_antes": "sem chamada",
+   "nota_depois": "sem chamada",
+   "origem_1883": "Notes, note A nº 1 (chamada «Voir note A, à la fin du volume» no rodapé da p. 14 do PDF)",
+   "pagina_1883_pdf": 295,
+   "variante_1893": "Le Saint suppose évidemment une pensée d’orgueil, qui constituerait un péché motel ; mais il faut avouer que ce péché d’orgueil est assez rare.",
+   "depois": "“ Le feu de l’enfer semble nous faire comprendre quelque chose de son énormité (du péché), puisque pour une seule pensée d’orgueil, qui aura duré une ou deux minutes, si nous mourons dans ce péché, nous serons condamnés à aller brûler dans les brasiers allumés par la colère d’un Dieu Tout-Puissant. ” Le Vénérable suppose évidemment une pensée d’orgueil, qui constituerait un péché mortel ; mais il faut avouer, que ce péché d’orgueil est assez rare.",
+   "decisao": "V3"
+  },
+  {
+   "sermao": "v64",
+   "id": "v64-1883-2",
+   "tipo": "texto de 1883",
+   "nota_antes": "4",
+   "nota_depois": "4",
+   "origem_1883": "Notes, note A nº 2 (chamada «Voir note A, à la fin du volume» no rodapé da p. 14 do PDF)",
+   "pagina_1883_pdf": 295,
+   "variante_1893": "A l’époque où le Saint écrivait ces lignes, l’argent était plus rare, il avait plus de valeur, et par conséquent le vol de cinquante sous à trois francs, commis surtout vis-à-vis d’un habitant de la campagne, constituait une matière grave ; aujourd’hui que l’argent est plus abondant et de moindre valeur, cette décision du Saint paraîtrait sévère. Les théologiens demandent communément une matière plus considérable, pour qu’il y ait péché mortel.",
+   "depois": "“ Une personne aura volé cinquante sous ou trois francs à son voisin ; si, le pouvant, elle ne les a pas rendus, ce péché seul la précipiterait pour jamais dans les abîmes. ” A l’époque où le Vénérable écrivait ces lignes, l’argent était plus rare, il avait plus de valeur, et par conséquent le vol de cinquante sous à trois francs, commis surtout vis-à-vis d’un habitant de la campagne, constituait une matière grave ; aujourd’hui que l’argent est plus abondant et de moindre valeur, cette décision du Vénérable paraîtrait sévère. Les théologiens demandent communément une matière plus considérable, pour qu’il y ait péché mortel.",
+   "decisao": "V3"
+  },
+  {
+   "sermao": "v64",
+   "id": "v64-1883-4",
+   "tipo": "texto de 1883",
+   "nota_antes": "6",
+   "nota_depois": "6",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 24,
+   "variante_1893": "En effet, rien n’est plus frappant que ce signe, il nous représente : 1° le mystère de la sainte Trinité 2° par le mouvement que fait la main du front à l’estomac, il nous rappelle la descente de Jésus-christ du sein de son Père dans celui de la sainte Vierge 3° le crucifiement de Jésus-christ par la croix que nous formons 4° le jugement dernier par le mouvement que fait la main de gauche à droite.",
+   "depois": "En effet, rien n’est plus frappant que ce signe, il nous représente 1° le mystère de la sainte Trinité ; 2° par le mouvement que fait la main du front à l’estomac, il nous rappelle la descente de J.-C. du sein de son Père dans celui de la sainte Vierge ; 3° le crucifiement de J.-C. par la croix que nous formons ; 4° le jugement dernier par le mouvement que fait la main de gauche à droite. (Note du Vénérable.)",
+   "decisao": "V3"
+  },
+  {
+   "sermao": "v64",
+   "id": "v64-1883-5",
+   "tipo": "texto de 1883",
+   "nota_antes": "10",
+   "nota_depois": "10",
+   "origem_1883": "Notes, note A nº 3 (chamada «Voir note A, à la fin du volume» no rodapé da p. 25 do PDF)",
+   "pagina_1883_pdf": 296,
+   "variante_1893": "La plupart des Historiens, Eusèbe, Théodoret, Rufin, Socrate, Sozomène, Théophane rapportaient que saint Macaire, évêque de Jérusalem, fit apporter les trois croix chez une dame de qualité qui était à l’agonie. Sa guérison subite indiqua quelle était la croix du Sauveur. Suivant saint Paulin et Sulpice Sévère, ce ne fut point seulement la guérison d’une mourante, mais la résurrection d’un mort qui servit DE TEMOIGNAGE la vraie croix.",
+   "depois": "“ Afin de distinguer quelle était la croix du Sauveur, on apporta un mort, qui étant mis sur les deux premières croix, ne ressuscita point ; mais lorsqu’on l’eut déposé sur la troisième, le mort se leva et se mit à marcher. ” La plupart des historiens, Eusèbe, Théodoret, Rufin, Socrate, Sozomène, Théophane rapportaient que saint Macaire, évêque de Jérusalem, fit apporter les trois croix chez une dame de qualité qui était à l’agonie. Sa guérison subite indiqua quelle était la croix du Sauveur. Suivant saint Paulin et Sulpice Sévère, ce ne fut point seulement la guérison d’une mourante, mais la résurrection d’un mort qui servit de témoignage à la vraie croix.",
+   "decisao": "V3"
+  },
+  {
+   "sermao": "v65",
+   "id": "v65-1883-1",
+   "tipo": "inclusão",
+   "nota_antes": null,
+   "nota_depois": "8",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 37,
+   "corpo_antes": "c’est un chaos qui",
+   "corpo_depois": "c’est un chaos[^8] qui",
+   "depois": "Abîme. Voir note A du tome I.",
+   "decisao": "V3"
+  },
+  {
+   "sermao": "v65",
+   "id": "v65-1883-2",
+   "tipo": "texto de 1883",
+   "nota_antes": "11",
+   "nota_depois": "12",
+   "origem_1883": "Notes, note B (chamada «Voir note B à la fin du volume» no rodapé da p. 38 do PDF)",
+   "pagina_1883_pdf": 297,
+   "variante_1893": "Les commentateurs sont loin de s’accorder sur l’identité de ce Zacharie ; fils de Barachie, qui, suivant la parole du Sauveur, “ fut massacré entre le vestibule et l’autel. ” Sur ce point, on compte trois opinions La première, veut que ce Zacharie soit le prophète Zacharie, qui était effectivement fils de Barachie. Seulement l’histoire ne parle pas de sa mort entre le temple et l’autel. La seconde, que Corneille de La Pierre cite comme plus certaine, enseigne que ce Zacharie fut fils du grand-prêtre Joïada, et qu’il fut massacré par le roi Joas entre le temple et l’autel. A l’objection formulée contre le nom de Joïada, saint Jérôme répond que ce grand-prêtre portait aussi le nom de Barachie. La troisième, donne ce Zacharie comme le père de saint Jean-Baptiste, mis à mort parle roi Hérode. C’est cette opinion, soutenue par de graves autorités, que le Saint embrasse dans son sermon sur saint Jean-Baptiste.",
+   "depois": "“ Les officiers du roi (Hérode) étant venus trouver Zacharie, lui demandèrent où était l’enfant et sa mère ? Le père leur répondit qu’il ne pouvait pas le leur dire. Écumant de rage, ils l’assommèrent entre le vestibule et l’autel. ” Les commentateurs sont loin de s’accorder sur l’identité de ce Zacharie, fils de Barachie, qui, suivant la parole du Sauveur, “ fut massacré entre le vestibule et l’autel. ” Sur ce point on compte trois opinions : La première, veut que ce Zacharie soit le prophète Zacharie, qui était effectivement fils de Barachie. Seulement l’histoire ne parle pas de sa mort entre le temple et l’autel. La seconde, que Corneille de La Pierre cite comme plus certaine, enseigne que ce Zacharie fut fils du grand-prêtre Joïada, et qu’il fut massacré par le roi Joas entre le temple et l’autel. A l’objection formulée contre le nom de Joïada, saint Jérôme répond que ce grand-prêtre portait aussi le nom de Barachie. La troisième, donne ce Zacharie comme le père de saint Jean-Baptiste, mis à mort par le roi Hérode. C’est cette opinion, soutenue par de graves autorités, que le Vénérable embrasse dans son sermon sur saint Jean-Baptiste.",
+   "decisao": "V3"
+  },
+  {
+   "sermao": "v66",
+   "id": "v66-1883-1",
+   "tipo": "texto de 1883",
+   "nota_antes": "5",
+   "nota_depois": "5",
+   "origem_1883": "Notes, note C (chamada «Voir note C à la fin du volume» no rodapé da p. 62 do PDF)",
+   "pagina_1883_pdf": 298,
+   "variante_1893": "Le Saint, dans ce passage, comme en plusieurs autres de ses sermons, ne veut pas dire que l’omission de ces différentes pratiques de piété empêche absolument le salut ; mais à coup sûr elle le rend plus difficile et plus incertain.",
+   "depois": "“ L’on ne fait point de difficulté de manquer les vêpres, les instructions, le chapelet, le chemin de la croix et la prière du soir. Il en est qui ne font presque jamais de visites au Saint-Sacrement entre les offices ; qui passent le saint jour de dimanche moins bien que les autres jours. Oh ! comment osent-ils espérer le ciel ? Comment peuvent-ils croire que le bon Dieu leur fera miséricorde dans ce moment terrible, où les plus grands saints ont tremblé, eux dont la vie n’a été que bonnes œuvres, et qui, pour quelques fautes légères, ont fait tant de pénitences ? ” Le Vénérable, dans ce passage, comme en plusieurs autres de ses sermons, ne veut pas dire que l’omission de ces différentes pratiques de piété empêche absolument le salut ; mais à coup sûr elle le rend plus difficile et plus incertain.",
+   "decisao": "V3"
+  },
+  {
+   "sermao": "v69",
+   "id": "v69-1883-1",
+   "tipo": "texto de 1883",
+   "nota_antes": "1",
+   "nota_depois": "1",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 106,
+   "variante_1893": "Détail de tout cela ….    (Note du Saint)",
+   "depois": "Détail de tout cela... (Note du Vénérable.)",
+   "decisao": "V3"
+  },
+  {
+   "sermao": "v70",
+   "id": "v70-1883-2",
+   "tipo": "texto de 1883",
+   "nota_antes": "29",
+   "nota_depois": "29",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 136,
+   "variante_1893": "Exemple d’Héliodore battu par les anges. (Note du Saint.) Cet exemple est tiré du IIe  Livre des Machabées, chap. III.",
+   "depois": "Exemple d’Héliodore battu par les anges. (Note du Vénérable.)",
+   "decisao": "V3"
+  },
+  {
+   "sermao": "v71",
+   "id": "v71-1883-1",
+   "tipo": "texto de 1883",
+   "nota_antes": "2",
+   "nota_depois": "2",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 145,
+   "variante_1893": "Ce trait est raconté dans les mêmes termes au Sermon pour le XVIIe  dimanche après la Pentecôte, tome III.",
+   "depois": "Ce trait est raconté dans les mêmes termes au Sermon pour le xviie dimanche après la Pentecôte, tome III, p. 217.",
+   "decisao": "V3"
+  },
+  {
+   "sermao": "v72",
+   "id": "v72-1883-1",
+   "tipo": "texto de 1883",
+   "nota_antes": "3",
+   "nota_depois": "3",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 158,
+   "variante_1893": "Les trois notes entre parenthèses sont du Saint.",
+   "depois": "Les trois notes entre parenthèses sont du Vénérable.",
+   "decisao": "V3"
+  },
+  {
+   "sermao": "v72",
+   "id": "v72-1883-2",
+   "tipo": "inclusão",
+   "nota_antes": null,
+   "nota_depois": "10",
+   "origem_1883": "Notes, note A nº 3 (chamada «Voir note A, à la fin du volume» no rodapé da p. 164 do PDF)",
+   "pagina_1883_pdf": 296,
+   "corpo_antes": "à un mort , celui-ci",
+   "corpo_depois": "à un mort[^10], celui-ci",
+   "depois": "“ Afin de distinguer quelle était la croix du Sauveur, on apporta un mort, qui étant mis sur les deux premières croix, ne ressuscita point ; mais lorsqu’on l’eut déposé sur la troisième, le mort se leva et se mit à marcher. ” La plupart des historiens, Eusèbe, Théodoret, Rufin, Socrate, Sozomène, Théophane rapportaient que saint Macaire, évêque de Jérusalem, fit apporter les trois croix chez une dame de qualité qui était à l’agonie. Sa guérison subite indiqua quelle était la croix du Sauveur. Suivant saint Paulin et Sulpice Sévère, ce ne fut point seulement la guérison d’une mourante, mais la résurrection d’un mort qui servit de témoignage à la vraie croix.",
+   "decisao": "V3, V20"
+  },
+  {
+   "sermao": "v72",
+   "id": "v72-1883-3",
+   "tipo": "texto de 1883",
+   "nota_antes": "13",
+   "nota_depois": "14",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 167,
+   "variante_1893": "Trait raconté dans le sermon pour la fête de la Nativité.",
+   "depois": "Trait raconté dans le sermon pour la fête de la Nativité, p. 88.",
+   "decisao": "V3"
+  },
+  {
+   "sermao": "v72",
+   "id": "v72-1883-4",
+   "tipo": "texto de 1883",
+   "nota_antes": "14",
+   "nota_depois": "15",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 167,
+   "variante_1893": "Trait rapporté dans le sermon Sur le jugement dernier, t. I.",
+   "depois": "Trait rapporté dans un des sermons précédents.",
+   "decisao": "V3"
+  },
+  {
+   "sermao": "v73",
+   "id": "v73-1883-1",
+   "tipo": "inclusão",
+   "nota_antes": null,
+   "nota_depois": "5",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 174,
+   "corpo_antes": "qui était innocent .",
+   "corpo_depois": "qui était innocent[^5].",
+   "depois": "Voyez encore la pénitence de sainte Madeleine, peut-être que cela attendrira un peu vos cœurs. (Note du Vénérable.)",
+   "decisao": "V3"
+  },
+  {
+   "sermao": "v73",
+   "id": "v73-1883-2",
+   "tipo": "texto de 1883",
+   "nota_antes": "7",
+   "nota_depois": "8",
+   "origem_1883": "Notes, note J nº 1 (chamada «Voir la note J à la fin du volume» no rodapé da p. 176 do PDF)",
+   "pagina_1883_pdf": 299,
+   "variante_1893": "Les détails que le Saint met dans le récit de cette mort semblent peu authentiques et sont très différents de ceux que cite le R. P. Bouix dans son édition des œuvres de la Sainte (tom. II p. 506 et suiv.). La mort de sainte Thérèse, loin d’être agitée par d’indicibles terreurs, fut remarquablement douce. Elle mourut, d’après les actes de sa canonisation, plutôt par suite d’une extase d’amour que par défaillance de nature. Le Saint dit lui-même, dans son sermon Sur la mort du juste, t. III : “ Sainte, Thérèse, ayant apparu toute brillante de gloire à une religieuse de son ordre, elle l’assura que Notre-seigneur était présent à sa mort, et avait conduit son âme au ciel. ”",
+   "depois": "Récit de la mort de sainte Thérèse. Les détails que le Vénérable met dans le récit de cette mort semblent peu authentiques, et sont très différents de ceux que cite le R. P. Bouix dans son édition des œuvres de la Sainte (tom. II, p. 506 et suiv.). La mort de sainte Thérèse, loin d’être agitée par d’indicibles terreurs, fut remarquablement douce. Elle mourut, d’après les actes de sa canonisation, plutôt par suite d’une extase d’amour que par défaillance de nature.",
+   "decisao": "V3"
+  },
+  {
+   "sermao": "v73",
+   "id": "v73-1883-3",
+   "tipo": "texto de 1883",
+   "nota_antes": "12",
+   "nota_depois": "13",
+   "origem_1883": "Notes, note J nº 2 (chamada «Voir note J à la fin du volume» no rodapé da p. 184 do PDF)",
+   "pagina_1883_pdf": 299,
+   "variante_1893": "La S. Congrégation des Rites, dans les Avis à observer pour l’exercice du chemin de la Croix (l742), défend aux catéchistes, aux prédicateurs de spécifier quelles sont les indulgences qui peuvent se gagner en faisant le chemin de la croix. Ce que l’on peut dire, c’est qu’elles sont très nombreuses, et qu’en visitant dévotement le chemin de la croix, on peut gagner toutes les indulgences accordées par les Souverains Pontifes aux fidèles qui visitent personnellement les Saints Lieux de Jérusalem. [Recueil de Prières et d’œuvres Pies auxquelles les Souverains Pontifes ont attaché des indulgences, par Mgr PRINZIVALLI (13e édition).]",
+   "depois": "“ L’on peut gagner quatorze indulgences plénières en faisant le chemin de la croix. ” La S. Congrégation des Rites, dans les Avis à observer pour l’exercice du chemin de la croix (1742), défend aux catéchistes, aux prédicateurs de spécifier quelles sont les indulgences qui peuvent se gagner en faisant le chemin de la croix. Ce que l’on peut dire, c’est qu’elles sont très nombreuses, et qu’en visitant dévotement le chemin de la croix, on peut gagner toutes les indulgences accordées par les Souverains Pontifes aux fidèles qui visitent personnellement les Saints Lieux de Jérusalem. [Recueil de Prières et d’Œuvres Pies auxquelles les Souverains Pontifes ont attaché des Indulgences, par Mgr Prinzivalli (13e édition).]",
+   "decisao": "V3"
+  },
+  {
+   "sermao": "v73",
+   "id": "v73-1883-4",
+   "tipo": "texto de 1883",
+   "nota_antes": "13",
+   "nota_depois": "14",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 184,
+   "variante_1893": "Ici, une note marginale du Saint, malheureusement effacée.",
+   "depois": "Ici, une note marginale du vénérable, malheureusement effacée.",
+   "decisao": "V3"
+  },
+  {
+   "sermao": "v73",
+   "id": "v73-1883-5",
+   "tipo": "texto de 1883",
+   "nota_antes": "16",
+   "nota_depois": "17",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 185,
+   "variante_1893": "Voyez Fleury, t. VII, an. 877.          (Note du Saint.)",
+   "depois": "Voyez Fleury, t. XI, an. 877. (Note du Vénérable.)",
+   "decisao": "V3"
+  },
+  {
+   "sermao": "v74",
+   "id": "v74-1883-1",
+   "tipo": "texto de 1883",
+   "nota_antes": "9",
+   "nota_depois": "9",
+   "origem_1883": "Notes, note K (chamada «Voir note K à la fin du volume» no rodapé da p. 194 do PDF)",
+   "pagina_1883_pdf": 300,
+   "variante_1893": "S’il s’agit de la nécessité de moyen, c’est-à-dire de la condition absolue pour être sauvé, la connaissance du mystère de l’Incarnation est plus nécessaire que celle du purgatoire. Un infidèle qui n’aura pas eu le temps d’apprendre d’autre mystère que celui d’un Dieu unique, d’un Dieu incarné, d’un Dieu sauveur, pourra être justifié sans connaître l’existence du purgatoire. S’il s’agit de la nécessité de précepte, c’est-à-dire de la nécessité de soumettre son esprit aux vérités de foi enseignées par l’Église, il est aussi nécessaire de croire à l’existence du purgatoire que de croire an mystère de l’Incarnation. Le chrétien qui refuserait l’assentiment de sa raison dans l’un et l’autre cas commettrait un péché mortel d’infidélité, et sortirait de la voie du salut.",
+   "depois": "“ Il nous est aussi nécessaire de croire cette vérité (du purgatoire), pour être sauvés, que le mystère de l’Incarnation. ” S’il s’agit de la nécessité de moyen, c’est-à-dire de la condition absolue pour être sauvé, la connaissance du mystère de l’Incarnation est plus nécessaire que celle du purgatoire. Un infidèle qui n’aura pas eu le temps d’apprendre d’autres mystères que celui d’un Dieu unique, d’un Dieu incarné, d’un Dieu sauveur, pourra être justifié sans connaître l’existence du purgatoire. S’il s’agit de la nécessité de précepte, c’est-à-dire de la nécessité de soumettre son esprit aux vérités de foi, enseignées par l’Église, il est aussi nécessaire de croire à l’existence du purgatoire que de croire au mystère de l’Incarnation. Le chrétien qui refuserait l’assentiment de sa raison dans l’un et l’autre cas, commettrait un péché mortel d’infidélité, et sortirait de la voie du salut.",
+   "decisao": "V3"
+  },
+  {
+   "sermao": "v75",
+   "id": "v75-1883-1",
+   "tipo": "texto de 1883",
+   "nota_antes": "2",
+   "nota_depois": "2",
+   "origem_1883": "Notes, note L (chamada «Voir note L, à la fin du volume» no rodapé da p. 205 do PDF)",
+   "pagina_1883_pdf": 301,
+   "variante_1893": "Il y a quelques inexactitudes de détails dans ce récit. Le voilà dans toute sa vérité biblique : Le prophète Élie, fuyant la colère de Jézabel, s’avança dans le désert, et marcha tout un jour. Le soir, il s’assit sous un genévrier, et demanda la mort en disant: “ C’est assez, ô mon Dieu, enlevez-moi la vie ; je ne suis pas meilleur que mes pères. ” Puis il s’étendit et dormit à l’ombre du genévrier. Et voici que l’ange du Seigneur le toucha et lui dit : “ Levez-vous et mangez. ” Le prophète ouvrit les yeux et vit auprès de sa tête un pain cuit sous la cendre et un vase d’eau. Il mangea et but, et s’endormit de nouveau. L’ange revint une seconde fois, le réveilla et lui dit: “ Levez-vous et mangez, car il vous reste un long chemin à parcourir. ”",
+   "depois": "“ Élie, fuyant la colère de la reine Jézabel, alla se cacher dans une caverne ; là, accablé d’ennuis et de misères, il s’adressa à Dieu en lui disant : “ Mon Dieu, pourquoi me laissez-vous souffrir si longtemps ? Vous avez bien retiré mes pères de ce monde, retirez-moi aussi, puisque, séparé de vous, l’on ne fait que souffrir. ” Le Seigneur lui répondit : “ Il te reste encore bien des années à souffrir. ” Il y a quelques inexactitudes de détails dans ce récit. Le voilà dans toute sa vérité biblique : Le prophète Élie, fuyant la colère de Jézabel, s’avança dans le désert, et marcha tout un jour. Le soir, il s’assit sous un genévrier, et demanda la mort en disant : “ C’est assez, ô mon Dieu, enlevez-moi la vie ; je ne suis pas meilleur que mes pères. ” Puis il s’étendit et dormit à l’ombre du genévrier. Et voici que l’ange du Seigneur le toucha et lui dit : “ Levez-vous et mangez. ” Le prophète ouvrit les yeux et vit auprès de sa tête un pain cuit sous la cendre et un vase d’eau. Il mangea et but, et s’endormit de nouveau. L’ange revint une seconde fois, le réveilla et lui dit : “ Levez-vous et mangez, car il vous reste un long chemin à parcourir. ”",
+   "decisao": "V3"
+  },
+  {
+   "sermao": "v75",
+   "id": "v75-1883-2",
+   "tipo": "inclusão",
+   "nota_antes": null,
+   "nota_depois": "4",
+   "origem_1883": "Notes, note L nº 2 (chamada «Voir note L, à la fin du volume» no rodapé da p. 205 do PDF)",
+   "pagina_1883_pdf": 302,
+   "corpo_antes": "voler vers vous[^3]",
+   "corpo_depois": "voler vers vous[^3][^4]",
+   "depois": "Quelques lignes plus bas, le Vénérable attribue à David des paroles qui ne se trouvent pas toutes au psaume 54e ; mais il fait allusion à d’autres passages disséminés dans les psaumes.",
+   "decisao": "V3, V20"
+  },
+  {
+   "sermao": "v77",
+   "id": "v77-1883-1",
+   "tipo": "texto de 1883",
+   "nota_antes": "2",
+   "nota_depois": "2",
+   "origem_1883": "Notes, note N (chamada «Voir note N à la fin du volume» no rodapé da p. 245 do PDF)",
+   "pagina_1883_pdf": 302,
+   "variante_1893": "Le Saint passe sans transition de la religion de Jésus-Christ à son Église, et attribue à la religion les marques de la véritable Eglise de Jésus-Christ.",
+   "depois": "“ Jésus nous a promis que sa religion se conserverait parmi nous sans être interrompue jusqu’à la consommation des siècles. Elle est une, sainte, catholique, apostolique et romaine. ” Le Vénérable passe sans transition de la religion de Jésus-Christ à son Église, et attribue à la religion les marques de la véritable Église de Jésus-Christ.",
+   "decisao": "V3"
+  },
+  {
+   "sermao": "v77",
+   "id": "v77-1883-2",
+   "tipo": "texto de 1883",
+   "nota_antes": "5",
+   "nota_depois": "5",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 250,
+   "variante_1893": "Trait raconté dans les mêmes termes au Sermon sur le Martyre des Machabées.",
+   "depois": "Trait raconté dans les mêmes termes au Sermon sur le Martyre des Machabées, p. 44.",
+   "decisao": "V3"
+  },
+  {
+   "sermao": "v77",
+   "id": "v77-1883-3",
+   "tipo": "inclusão",
+   "nota_antes": null,
+   "nota_depois": "6",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 251,
+   "corpo_antes": "ses enfants…(sermon sur le martyr des Machabées).",
+   "corpo_depois": "ses enfants[^6]….",
+   "variante_1893": "(sermon sur le martyr des Machabées)",
+   "depois": "Trait déjà cité, p. 46.",
+   "decisao": "V3, V17"
+  },
+  {
+   "sermao": "v78",
+   "id": "v78-1883-1",
+   "tipo": "texto de 1883",
+   "nota_antes": "2",
+   "nota_depois": "2",
+   "origem_1883": "Notes, note O (chamada «Voir note O à la fin du volume» no rodapé da p. 262 do PDF)",
+   "pagina_1883_pdf": 302,
+   "variante_1893": "Celte précision du Saint n’est pas conforme aux principes de la théologie morale. Sans doute, il serait à désirer que les pécheurs ne revinssent demander l’absolution qu’après s’être entièrement corrigés. Mais ce serait trop exiger de la faiblesse du plus grand nombre. Quand les pénitents acceptent les moyens d’amendement que le confesseur leur suggère, lorsqu’ils donnent de véritables signes de contrition, ils peuvent être légitimement absous ; leurs confessions ne seraient point sacrilèges. Le sacrement de pénitence est un remède qui apporte une grâce de guérison ; il ne faut pas s’étonner qu’on l’administre aux malades. Cette opinion lui a échappé sans doute par mégarde et dans l’entraînement du discours ; elle est, du reste. en contradiction formelle avec la pratique que le saint curé a suivie pendant toute la durée de son ministère.",
+   "depois": "“ Si vous avez contracté quelque mauvaise habitude, il ne faut pas demander l’absolution, avant de vous en être entièrement corrigé, parce que n’étant pas corrigé, retombant dans le péché, toutes vos confessions ne seraient que des sacrilèges. ” Cette décision du Vénérable n’est pas conforme aux principes de la théologie morale. Sans doute, il serait à désirer que les pécheurs ne revinssent demander l’absolution qu’après s’être entièrement corrigés. Mais ce serait trop exiger de la faiblesse du plus grand nombre. Quand les pénitents acceptent les moyens d’amendement que le confesseur leur suggère, lorsqu’ils donnent de véritables signes de contrition, ils peuvent être légitimement absous ; leurs confessions ne seraient point sacrilèges. Le sacrement de pénitence est un remède qui apporte une grâce de guérison ; il ne faut pas s’étonner qu’on l’administre aux malades. Cette opinion lui a échappé, sans doute, par mégarde, et dans l’entraînement du discours ; elle est, du reste, en contradiction formelle avec la pratique que le saint curé a suivie pendant toute la durée de son ministère.",
+   "decisao": "V3"
+  },
+  {
+   "sermao": "v79",
+   "id": "v79-1883-1",
+   "tipo": "texto de 1883",
+   "nota_antes": "3",
+   "nota_depois": "3",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 277,
+   "variante_1893": "Epargné, évité.",
+   "depois": "Épargné, évité.",
+   "decisao": "V3"
+  },
+  {
+   "sermao": "v79",
+   "id": "v79-1883-2",
+   "tipo": "texto de 1883",
+   "nota_antes": "11",
+   "nota_depois": "11",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 290,
+   "variante_1893": "Ici, et dans l’alinéa suivant nous atténuons quelques unes des expressions du Saint.",
+   "depois": "Ici, et dans l’alinéa suivant, nous atténuons quelques-unes des expressions du Vénérable.",
+   "decisao": "V3"
+  }
+ ],
+ "sermoes": {
+  "v64": {
+   "notas_antes": 13,
+   "notas_depois": 13,
+   "renumeracao": {}
+  },
+  "v65": {
+   "notas_antes": 22,
+   "notas_depois": 23,
+   "renumeracao": {
+    "8": "9",
+    "9": "10",
+    "10": "11",
+    "11": "12",
+    "12": "13",
+    "13": "14",
+    "14": "15",
+    "15": "16",
+    "16": "17",
+    "17": "18",
+    "18": "19",
+    "19": "20",
+    "20": "21",
+    "21": "22",
+    "22": "23"
+   }
+  },
+  "v66": {
+   "notas_antes": 7,
+   "notas_depois": 7,
+   "renumeracao": {}
+  },
+  "v67": {
+   "notas_antes": 4,
+   "notas_depois": 4,
+   "renumeracao": {}
+  },
+  "v68": {
+   "notas_antes": 11,
+   "notas_depois": 11,
+   "renumeracao": {}
+  },
+  "v69": {
+   "notas_antes": 9,
+   "notas_depois": 9,
+   "renumeracao": {}
+  },
+  "v70": {
+   "notas_antes": 34,
+   "notas_depois": 34,
+   "renumeracao": {}
+  },
+  "v71": {
+   "notas_antes": 14,
+   "notas_depois": 14,
+   "renumeracao": {}
+  },
+  "v72": {
+   "notas_antes": 15,
+   "notas_depois": 16,
+   "renumeracao": {
+    "10": "11",
+    "11": "12",
+    "12": "13",
+    "13": "14",
+    "14": "15",
+    "15": "16"
+   }
+  },
+  "v73": {
+   "notas_antes": 17,
+   "notas_depois": 18,
+   "renumeracao": {
+    "5": "6",
+    "6": "7",
+    "7": "8",
+    "8": "9",
+    "9": "10",
+    "10": "11",
+    "11": "12",
+    "12": "13",
+    "13": "14",
+    "14": "15",
+    "15": "16",
+    "16": "17",
+    "17": "18"
+   }
+  },
+  "v74": {
+   "notas_antes": 13,
+   "notas_depois": 13,
+   "renumeracao": {}
+  },
+  "v75": {
+   "notas_antes": 15,
+   "notas_depois": 16,
+   "renumeracao": {
+    "4": "5",
+    "5": "6",
+    "6": "7",
+    "7": "8",
+    "8": "9",
+    "9": "10",
+    "10": "11",
+    "11": "12",
+    "12": "13",
+    "13": "14",
+    "14": "15"
+   }
+  },
+  "v76": {
+   "notas_antes": 14,
+   "notas_depois": 14,
+   "renumeracao": {}
+  },
+  "v77": {
+   "notas_antes": 5,
+   "notas_depois": 6,
+   "renumeracao": {}
+  },
+  "v78": {
+   "notas_antes": 6,
+   "notas_depois": 6,
+   "renumeracao": {}
+  },
+  "v79": {
+   "notas_antes": 14,
+   "notas_depois": 14,
+   "renumeracao": {}
+  }
+ }
+}

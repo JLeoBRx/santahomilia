@@ -1,5 +1,6 @@
 {
  "_leia": [
+  "APLICADO EM 14/12/2026 (1C2-09, aplicação, por autorização do responsável): as decisões deste arquivo, com a V20, estão no texto de trabalho; o registro da aplicação (cada nota mudada ou acrescentada, a redação de 1893 como variante e a renumeração) está em revisao-1883/registro-notas-tomo4.json. Os campos nota_no_texto, texto_atual e trecho_no_texto deste arquivo descrevem o texto de trabalho ANTES da aplicação; o que segue é a conferência, como foi feita.",
   "Notas da edição de 1883 no tomo 4 (Etapa 1C2, tarefa 1C2-09, fase de conferência e decisão, 14/12/2026). NADA FOI APLICADO: os sermões, as notas, as chamadas, os cabeçalhos e o catálogo continuam como estavam; este arquivo guarda a conferência e as decisões propostas, para a aplicação, que depende de autorização posterior.",
   "Fontes de 1883 (tomo 4, PDF da BnF): os rodapés das p. 9–294 do PDF (32 rodapés, com 32 chamadas «(1)»/«(2)» no corpo) e as «Notes» do fim do volume, p. 295–303 do PDF (p. 287–295 impressas): notas A (nº 1 a 3), B, C, J (nº 1 e 2), K, L (e nº 2), N e O. O volume não traz notas D a I nem M. Onze rodapés só remetem a essas notas («Voir note … à la fin du volume», «Voir note A du tome I»); a página impressa é a do PDF menos 8.",
   "Cada rodapé, cada chamada e cada nota do fim do volume foi lida na imagem (recortes com a chamada marcada; as notas do fim do volume em meia página). A correspondência com a nota do texto de trabalho vem da posição da chamada (trecho em volta, na imagem e no texto) e, quando a chamada está noutro ponto ou falta, da identidade do texto (o comentário de 1893 repete o de 1883 frase por frase); não se usou só a semelhança de assunto, exceto onde está dito («duvidas»).",
@@ -10,6 +11,11 @@
  "tomo": 4,
  "tarefa": "1C2-09",
  "fase": "conferência e decisão, sem aplicação (14/12/2026); dúvidas decididas pelo responsável (V20, 14/12/2026)",
+ "aplicacao": {
+  "data": "2026-12-14",
+  "registro": "revisao-1883/registro-notas-tomo4.json",
+  "resumo": "28 alterações em 13 sermões: 23 notas com o texto de 1883 e 5 notas acrescentadas; notas em v64–v79: 213 → 218"
+ },
  "resumo": {
   "rodapes_1883": 32,
   "chamadas_1883": 32,

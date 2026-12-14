@@ -163,3 +163,9 @@ A aplicação é a 1C2-04; até lá o texto de trabalho não muda. Detalhes em `
 - v72: a nota a acrescentar recebe o texto da nota A nº 3, a que remete o rodapé de 1883 «Voir note A, à la fin du volume.»; a leitura «p. 88» da nota 13, confirmada na imagem, é a que vale.
 - v75: a nota 3 fica com a redação atual; a nota L nº 2 entra como nota independente, com a redação de 1883, logo depois da nota 3; a correspondência entre as duas fica registrada como provável, sem as declarar a mesma nota.
 - Contagem depois da V20: 23 notas a receber o texto de 1883, 6 já iguais, 5 inclusões (v65, v72, v73, v75, v77); 184 notas de v64–v79 não são de 1883.
+
+**1C2-09, aplicação (14/12/2026)**: por autorização específica do responsável, aplicadas as decisões da conferência e a V20 (`notas_1883.py aplicar`; registro em `registro-notas-tomo4.json`).
+
+- 23 notas passam ao texto de 1883 (a redação de 1893 fica no registro como variante); 6 ficam como estavam (já iguais a 1883); 5 notas acrescentadas: v65, v72 (nota A nº 3), v73, v75 (nota L nº 2, nota 4, logo depois da nota 3, que não muda) e v77 (o parêntese de 1893 sai do corpo e fica como variante).
+- Os 16 sermões saíram idênticos à simulação aprovada; o corpo só mudou nos pontos das inclusões; cabeçalhos, epígrafes e parágrafos iguais. As notas renumeradas (v65, v72, v73, v75) têm o número novo no registro.
+- Sem mudança: «(Note du Saint.)» de v64 (V17) e o catálogo (as contagens de notas de v65, v72, v73, v75 e v77 ficam para a 1C2-13).

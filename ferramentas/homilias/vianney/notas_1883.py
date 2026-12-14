@@ -15,7 +15,14 @@ Lê revisao-1883/notas-tomo4.json (conferência e decisões propostas) e:
         Não toca em frances/. Grava também <pasta>/simulacao-notas.json com, para
         cada sermão, cada nota antes e depois e o novo número.
 
-Nada é aplicado ao texto de trabalho por esta ferramenta.
+    python3 ferramentas/homilias/vianney/notas_1883.py aplicar
+        aplica as decisões (o mesmo resultado da simulação) a frances/ e grava
+        revisao-1883/registro-notas-tomo4.json (cada nota mudada ou acrescentada,
+        com a redação de 1893 como variante, e a renumeração). Só aplica se a
+        conferência passar; depois de aplicada, «aplicar» e «conferir» só conferem
+        o texto com o registro (idempotente).
+
+Só o comando «aplicar» muda o texto de trabalho.
 """
 import json
 import os
@@ -131,19 +138,117 @@ def simular(destino):
         for m_ in mudou:
             num = [n for (i, n) in ids if i == m_['id']][0]
             m_['nota_depois'] = mapa.get(num, 'sem chamada')
-        rel[s] = OrderedDict([('notas_antes', len(antes)), ('notas_depois', len(notas)), ('mudancas', mudou)])
+        renum = OrderedDict((k, mapa[k]) for k in ordem if not k.startswith('+') and mapa[k] != k)
+        rel[s] = OrderedDict([('notas_antes', len(antes)), ('notas_depois', len(notas)), ('mudancas', mudou), ('renumeracao', renum)])
     json.dump(rel, open(os.path.join(destino, 'simulacao-notas.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     return rel
 
 
+REG = os.path.join(V, 'revisao-1883', 'registro-notas-tomo4.json')
+
+
+def esperado_depois(N, R):
+    """notas que cada sermão deve ter depois da aplicação: {sermao: {num ou 'sem chamada': texto}}"""
+    esp = {s: {} for s in SERMOES}
+    ren = {s: r['renumeracao'] for s, r in R['sermoes'].items()}
+    num = lambda s, n: n if n == 'sem chamada' else ren.get(s, {}).get(n, n)
+    for it in N['notas_1883']:
+        if it['nota_no_texto']:
+            esp[it['sermao']][num(it['sermao'], it['nota_no_texto'])] = it['texto_1883']
+    for o in N['notas_do_texto_nao_1883']:
+        esp[o['sermao']][num(o['sermao'], o['nota_no_texto'])] = o['texto']
+    for a in R['alteracoes']:
+        if a['tipo'] == 'inclusão':
+            esp[a['sermao']][a['nota_depois']] = a['depois']
+    return esp
+
+
+def conferir_aplicada():
+    N = ler_json()
+    R = json.load(open(REG, encoding='utf-8'), object_pairs_hook=OrderedDict)
+    esp = esperado_depois(N, R)
+    erros = []
+    total = 0
+    for s in SERMOES:
+        corpo, notas = separar(texto(s))
+        total += len(notas)
+        atual = {chave(n): n['texto'] for n in notas}
+        if atual != esp[s]:
+            for k in sorted(set(atual) | set(esp[s])):
+                if atual.get(k) != esp[s].get(k):
+                    erros.append('%s nota %s: %r × esperado %r' % (s, k, (atual.get(k) or '')[:60], (esp[s].get(k) or '')[:60]))
+    for a in R['alteracoes']:
+        if a['tipo'] == 'inclusão':
+            corpo = separar(texto(a['sermao']))[0]
+            if corpo.count(a['corpo_depois']) != 1:
+                erros.append('%s: chamada da inclusão %s fora do lugar' % (a['sermao'], a['id']))
+    return erros, total
+
+
+def aplicar():
+    import shutil
+    import tempfile
+    if os.path.exists(REG):
+        erros, total = conferir_aplicada()
+        return 'já aplicada', erros, total
+    erros, _ = conferir()
+    assert not erros, 'a conferência falhou; nada aplicado: %s' % erros[:3]
+    N = ler_json()
+    tmp = tempfile.mkdtemp()
+    rel = simular(tmp)
+    por_id = {it['id']: it for it in N['notas_1883']}
+    alt = []
+    for s, r in rel.items():
+        for m in r['mudancas']:
+            it = por_id[m['id']]
+            a = OrderedDict([('sermao', s), ('id', m['id']), ('tipo', 'texto de 1883' if m['antes'] is not None else 'inclusão'),
+                             ('nota_antes', m['nota_antes']), ('nota_depois', m['nota_depois']),
+                             ('origem_1883', it['origem_1883']), ('pagina_1883_pdf', it['pagina_1883_pdf'])])
+            if m['antes'] is not None:
+                a['variante_1893'] = m['antes']
+            else:
+                a['corpo_antes'] = m['corpo_antes']
+                a['corpo_depois'] = re.sub(r'\[\^\+\]', '[^%s]' % m['nota_depois'], it['inclusao_proposta']['trecho_com_a_chamada'])
+                if it['id'] == 'v77-1883-3':
+                    a['variante_1893'] = '(sermon sur le martyr des Machabées)'
+            a['depois'] = m['depois']
+            a['decisao'] = 'V3' if m['antes'] is not None else ('V3, V20' if m['id'] in ('v72-1883-2', 'v75-1883-2') else ('V3, V17' if m['id'] == 'v77-1883-3' else 'V3'))
+            alt.append(a)
+    for s in SERMOES:
+        shutil.copyfile(os.path.join(tmp, 'frances', s + '.txt'), os.path.join(V, 'frances', s + '.txt'))
+    R = OrderedDict([
+        ('_leia', ['Aplicação da tarefa 1C2-09 (notas de 1883 do tomo 4), por autorização do responsável de 14/12/2026, conforme revisao-1883/notas-tomo4.json e a decisão V20. '
+                   'alteracoes: cada nota que recebeu o texto de 1883 (tipo «texto de 1883», com a redação de 1893 em variante_1893) e cada nota acrescentada (tipo «inclusão», com o trecho do corpo antes e depois). '
+                   'nota_antes e nota_depois: número antes e depois da aplicação (as notas são renumeradas pela ordem das chamadas). '
+                   'sermoes.renumeracao: o novo número das notas que mudaram de número (as demais mantêm o número). '
+                   'As notas que já eram iguais a 1883 e as que não são de 1883 não mudaram de texto.']),
+        ('tarefa', '1C2-09'),
+        ('data', '2026-12-14'),
+        ('alteracoes', alt),
+        ('sermoes', OrderedDict((s, OrderedDict([('notas_antes', r['notas_antes']), ('notas_depois', r['notas_depois']), ('renumeracao', r['renumeracao'])]))
+                                for s, r in rel.items())),
+    ])
+    open(REG, 'w', encoding='utf-8').write(json.dumps(R, ensure_ascii=False, indent=1) + '\n')
+    shutil.rmtree(tmp)
+    erros, total = conferir_aplicada()
+    return 'aplicada', erros, total
+
+
 if __name__ == '__main__':
     if len(sys.argv) >= 2 and sys.argv[1] == 'conferir':
-        erros, total = conferir()
+        erros, total = conferir_aplicada() if os.path.exists(REG) else conferir()
         for e in erros:
             print('ERRO', e)
         print('notas nos 16 sermões:', total, '| erros:', len(erros))
         sys.exit(1 if erros else 0)
+    elif len(sys.argv) == 2 and sys.argv[1] == 'aplicar':
+        estado, erros, total = aplicar()
+        for e in erros:
+            print('ERRO', e)
+        print(estado, '| notas nos 16 sermões:', total, '| erros:', len(erros))
+        sys.exit(1 if erros else 0)
     elif len(sys.argv) == 3 and sys.argv[1] == 'simular':
+        assert not os.path.exists(REG), 'a 1C2-09 já foi aplicada; a simulação parte do texto anterior'
         assert os.path.abspath(sys.argv[2]) != os.path.abspath(V), 'a simulação não grava em frances/'
         rel = simular(sys.argv[2])
         print('simulação gravada em', sys.argv[2], '| sermões com mudança:', sum(1 for r in rel.values() if r['mudancas']),

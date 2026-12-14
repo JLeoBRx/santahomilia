@@ -29,15 +29,25 @@ const texto = (c) => fs.readFileSync(path.join(V, 'frances', c + '.txt'), 'utf8'
 // lugar da divisão continuam a ser exigidos).
 const REVISOES_POSTERIORES = ['registro-tomo4.json', 'registro-tomo4-b.json', 'registro-tomo4-c.json', 'registro-tomo4-d.json']
   .filter((f) => fs.existsSync(path.join(V, 'revisao-1883', f)))
-  .flatMap((f) => ler('revisao-1883/' + f).itens.filter((r) => r.antes !== r.depois));
+  .flatMap((f) => ler('revisao-1883/' + f).itens.filter((r) => r.antes !== r.depois))
+  .concat(fs.existsSync(path.join(V, 'revisao-1883', 'registro-notas-tomo4.json'))
+    ? ler('revisao-1883/registro-notas-tomo4.json').alteracoes.map((a) => (a.tipo === 'inclusão'
+      ? { codigo: a.sermao, antes: a.corpo_antes, depois: a.corpo_depois } : { codigo: a.sermao, antes: a.variante_1893, depois: a.depois }))
+    : []);
 const RENUMERADOS = new Set(REVISOES_POSTERIORES.filter((r) => /@paragrafo \d+/.test(r.antes)).map((r) => r.codigo));
+// sermões cujas notas a 1C2-09 renumerou (inclusões): nos trechos, o número da chamada não conta
+const NOTAS_RENUMERADAS = new Set(fs.existsSync(path.join(V, 'revisao-1883', 'registro-notas-tomo4.json'))
+  ? ler('revisao-1883/registro-notas-tomo4.json').alteracoes.filter((a) => a.tipo === 'inclusão').map((a) => a.sermao) : []);
 const noTextoComRevisoes = (cod, trecho) => {
-  const sem_numero = (x) => (RENUMERADOS.has(cod) ? x.replace(/@paragrafo \d+/g, '@paragrafo #') : x);
+  const sem_numero = (x) => {
+    if (RENUMERADOS.has(cod)) x = x.replace(/@paragrafo \d+/g, '@paragrafo #');
+    return NOTAS_RENUMERADAS.has(cod) ? x.replace(/\[\^\d+\]/g, '[^#]') : x;
+  };
   const t = sem_numero(texto(cod).replace(/\n/g, ' '));
   const s = sem_numero(trecho.replace(/\n/g, ' '));
   if (t.includes(s)) return true;
   for (const r of REVISOES_POSTERIORES.filter((x) => x.codigo === cod)) {
-    const de = r.antes.replace(/\n/g, ' '), para = r.depois.replace(/\n/g, ' ');
+    const de = sem_numero(r.antes.replace(/\n/g, ' ')), para = sem_numero(r.depois.replace(/\n/g, ' '));
     if (de.includes(s) && t.includes(para)) return true; // o trecho estava dentro de um trecho trocado por inteiro
     for (let i = s.indexOf(de); i >= 0 && de; i = s.indexOf(de, i + 1)) if (t.includes(s.slice(0, i) + para + s.slice(i + de.length))) return true;
   }
@@ -46,6 +56,8 @@ const noTextoComRevisoes = (cod, trecho) => {
 
 // a 1C2-07 (divergências adiadas da V11: v71, v76-b016, v77-s018) foi aplicada? Antes dela, esses trechos ficam como estavam
 const APLICADA_1C2_07 = () => !!REG.etapas.etapa_1.subetapas['1C2'].tarefas.andamento.find((a) => a.tarefa === '1C2-07')?.aplicacao;
+// a 1C2-09 (notas de 1883 do tomo 4) foi aplicada? Antes dela, as notas ficam com a redação do texto de trabalho
+const APLICADA_1C2_09 = () => !!REG.etapas.etapa_1.subetapas['1C2'].tarefas.andamento.find((a) => a.tarefa === '1C2-09')?.aplicacao;
 
 describe('Vianney, Etapa 1: catálogo e texto francês', () => {
   test('85 sermões, v01 a v85, na ordem dos tomos (22, 22, 19, 22)', () => {
@@ -684,14 +696,23 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
       // as trocas de estrutura: um registro por linha do TSV, cada uma aplicada uma vez
       const RC = ler('revisao-1883/registro-tomo4-c.json').itens;
       assert.deepEqual(RC.map((r) => [r.id, r.acao, r.antes, r.depois]), tsv.map((c) => [c[0], 'S', c[2].replace(/\\n/g, '\n'), c[3].replace(/\\n/g, '\n')]));
-      for (const r of RC) assert.equal(texto(r.codigo).split(r.depois).length, 2, `${r.id}: troca aplicada uma vez`);
+      for (const r of RC) {
+        const vezes = texto(r.codigo).split(r.depois).length - 1;
+        if (vezes !== 1) assert.ok(APLICADA_1C2_09() && noTextoComRevisoes(r.codigo, r.depois), `${r.id}: troca aplicada uma vez (ou mudada depois só pela 1C2-09)`);
+      }
       for (const c of ['v67', 'v68', 'v71']) assert.ok(!texto(c).includes('!°'), c);
       // v74: 14 parágrafos, a frase de 1883 contínua e a @nota 9 completa (o trecho voltou inteiro, sem mudança)
       const t74 = texto('v74');
       assert.ok(t74.includes('\n@paragrafo 14\n') && !t74.includes('\n@paragrafo 15\n'));
       assert.ok(t74.includes('assure que leurs peines sont si grandes'));
       const n9 = t74.split('\n@nota 9\n')[1].split('\n\n')[0];
-      assert.ok(n9.endsWith('soumettre son esprit aux vérités de foi enseignées par l’Église, il est aussi nécessaire de croire à l’existence du purgatoire que de croire an mystère de l’Incarnation. Le chrétien qui refuserait l’assentiment de sa raison dans l’un et l’autre cas commettrait un péché mortel d’infidélité, et sortirait de la voie du salut.'));
+      const fim9 = 'soumettre son esprit aux vérités de foi enseignées par l’Église, il est aussi nécessaire de croire à l’existence du purgatoire que de croire an mystère de l’Incarnation. Le chrétien qui refuserait l’assentiment de sa raison dans l’un et l’autre cas commettrait un péché mortel d’infidélité, et sortirait de la voie du salut.';
+      if (!APLICADA_1C2_09()) assert.ok(n9.endsWith(fim9));
+      else {
+        // a 1C2-09 deu à nota 9 (nota K) o texto de 1883; a forma deixada pela 1C2-06 ficou como variante de 1893
+        const k = ler('revisao-1883/registro-notas-tomo4.json').alteracoes.find((a) => a.id === 'v74-1883-1');
+        assert.ok(k.variante_1893.endsWith(fim9) && n9 === k.depois);
+      }
       assert.equal(t74.split('sortirait de la voie du salut.').length, 2, 'v74: o trecho não ficou também no corpo');
       assert.equal(CAT.find((s) => s.codigo === 'v74').paragrafos, 14);
       // o que não era desta aplicação continua como estava: v64-007 (V17), os algarismos soltos (1C2-11),
@@ -775,7 +796,7 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     if (conta('Erro') === 0 && conta('Inconclusivo') === 0) assert.match(t8.resultado, /^Nenhuma leitura do OCR aplicada por engano/);
   });
 
-  test('1C2-09 (fase de conferência e decisão): notas de 1883 do tomo 4 conferidas, decisões registradas; nada aplicado', () => {
+  test('1C2-09: notas de 1883 do tomo 4 conferidas e decididas (V3, V20); depois da aplicação, o texto igual ao decidido', () => {
     const C2 = REG.etapas.etapa_1.subetapas['1C2'];
     const t9 = C2.tarefas.andamento.find((a) => a.tarefa === '1C2-09');
     assert.ok(t9, '1C2-09 registrada');
@@ -786,48 +807,31 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     const ids = N4.notas_1883.map((i) => i.id);
     assert.equal(new Set(ids).size, ids.length);
     assert.equal(ids.length, N4.resumo.notas_1883_examinadas);
-    // notas do texto: cada nota de v64–v79 aparece uma vez, como nota de 1883 ou como nota que não é de 1883
     const notasDoSermao = (c) => [...texto(c).matchAll(/^@nota(?: (\S+)|-sem-chamada.*)\n(.*)$/gm)].map((m) => [m[1] ?? 'sem chamada', m[2]]);
+    const corpoDe = (c) => texto(c).split(/^@nota/m)[0];
     const sermoes = Array.from({ length: 16 }, (_, i) => `v${64 + i}`);
     const todas = sermoes.flatMap((c) => notasDoSermao(c).map(([n, t]) => [c, n, t]));
-    assert.equal(todas.length, N4.resumo.notas_do_texto_examinadas);
-    const listadas = [
-      ...N4.notas_1883.filter((i) => i.nota_no_texto).map((i) => [i.sermao, i.nota_no_texto, i.texto_atual]),
-      ...N4.notas_do_texto_nao_1883.map((o) => [o.sermao, o.nota_no_texto, o.texto]),
-    ];
     const ord = (a) => a.map((x) => JSON.stringify(x)).sort();
-    assert.deepEqual(ord(listadas), ord(todas), 'texto atual de cada nota = o registrado; nenhuma nota a mais nem a menos');
     assert.equal(N4.notas_do_texto_nao_1883.length, N4.resumo.notas_do_texto_nao_1883);
+    assert.equal(N4.resumo.notas_1883_examinadas + N4.resumo.notas_do_texto_nao_1883 - N4.resumo.sem_correspondente, N4.resumo.notas_do_texto_examinadas);
     for (const i of N4.notas_1883) {
-      const corpo = texto(i.sermao).split(/^@nota/m)[0];
-      assert.equal(corpo.split(i.trecho_no_texto).length - 1, 1, `${i.id}: trecho uma vez no corpo`);
       assert.ok(i.decisao_proposta && i.correspondencia.evidencia, i.id);
       assert.deepEqual(i.paginas_1883_pdf.map((p) => p - 8)[0], i.pagina_1883_impressa, i.id);
-      if (!i.nota_no_texto) {
-        assert.ok(i.inclusao_proposta && i.inclusao_proposta.trecho_com_a_chamada.split('[^+]').length === 2, `${i.id}: inclusão proposta`);
-        assert.ok(!notasDoSermao(i.sermao).some(([, t]) => t === i.inclusao_proposta.texto_da_nota), `${i.id}: nada acrescentado`);
-      } else if (i.decisao_proposta.startsWith('manter')) assert.equal(i.texto_1883, i.texto_atual, i.id);
-      else assert.notEqual(i.texto_1883, i.texto_atual, `${i.id}: ainda com o texto atual (não aplicado)`);
+      if (!i.nota_no_texto) assert.ok(i.inclusao_proposta && i.inclusao_proposta.trecho_com_a_chamada.split('[^+]').length === 2, `${i.id}: inclusão proposta`);
+      else if (i.decisao_proposta.startsWith('manter')) assert.equal(i.texto_1883, i.texto_atual, i.id);
+      else assert.notEqual(i.texto_1883, i.texto_atual, i.id);
     }
     assert.equal(N4.notas_1883.filter((i) => !i.nota_no_texto).length, N4.resumo.sem_correspondente);
     for (const d of N4.duvidas) assert.ok(ids.includes(d.id) && d.opcoes.length >= 2, d.id);
-    // nada aplicado: os casos indicados continuam como estão
-    assert.ok(texto('v74').includes('croire an mystère'));
-    assert.ok(texto('v77').includes('ses enfants…(sermon sur le martyr des Machabées).'));
-    assert.ok(texto('v64').includes('(Note du Saint.)'), 'V17 de v64 sem mudança');
-    assert.equal(notasDoSermao('v65').length, 22);
-    assert.equal(notasDoSermao('v73').length, 17);
-    // V20: dúvidas decididas, não aplicadas
+    // V20: as duas dúvidas decididas
     const v20 = REG.decisoes.find((d) => d.id === 'V20');
-    assert.ok(v20 && v20.estado === 'decidida, não aplicada' && v20.principio, 'V20 registrada');
+    assert.ok(v20 && v20.principio, 'V20 registrada');
     assert.ok(t9.decisoes_do_responsavel?.decisao === 'V20');
     for (const d of N4.duvidas) assert.match(d.estado, /^resolvida \(V20/, d.id);
     assert.equal(N4.resumo.duvidas_resolvidas, N4.duvidas.length);
     const item = (id) => N4.notas_1883.find((i) => i.id === id);
-    // v72: texto da nota A nº 3 (o mesmo que v64 recebe); «p. 88» na nota 13
     assert.equal(item('v72-1883-2').inclusao_proposta.texto_da_nota, item('v64-1883-5').texto_1883);
     assert.ok(item('v72-1883-3').texto_1883.endsWith('p. 88.'));
-    // v75: a nota 3 fica como está; a L nº 2 entra como nota independente, logo depois dela
     const l2 = item('v75-1883-2');
     assert.equal(l2.nota_no_texto, null);
     assert.equal(l2.inclusao_proposta.trecho_com_a_chamada, 'voler vers vous[^3][^+]');
@@ -835,7 +839,56 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.equal(l2.correspondencia_provavel.nota_no_texto, '3');
     const n3 = N4.notas_do_texto_nao_1883.find((o) => o.sermao === 'v75' && o.nota_no_texto === '3');
     assert.ok(n3 && n3.texto === l2.correspondencia_provavel.texto && /provável/.test(n3.observacao));
-    assert.equal(notasDoSermao('v75').length, 15);
+    assert.ok(texto('v64').includes('\n@paragrafo 16\n(Note du Saint.)\n'), 'V17 de v64 sem mudança');
+    if (!APLICADA_1C2_09()) {
+      // antes da aplicação: o texto de cada nota é o registrado em texto_atual; nada acrescentado
+      assert.equal(v20.estado, 'decidida, não aplicada');
+      assert.equal(todas.length, N4.resumo.notas_do_texto_examinadas);
+      const listadas = [
+        ...N4.notas_1883.filter((i) => i.nota_no_texto).map((i) => [i.sermao, i.nota_no_texto, i.texto_atual]),
+        ...N4.notas_do_texto_nao_1883.map((o) => [o.sermao, o.nota_no_texto, o.texto]),
+      ];
+      assert.deepEqual(ord(listadas), ord(todas), 'texto atual de cada nota = o registrado; nenhuma nota a mais nem a menos');
+      for (const i of N4.notas_1883) {
+        assert.equal(corpoDe(i.sermao).split(i.trecho_no_texto).length - 1, 1, `${i.id}: trecho uma vez no corpo`);
+        if (!i.nota_no_texto) assert.ok(!notasDoSermao(i.sermao).some(([, t]) => t === i.inclusao_proposta.texto_da_nota), `${i.id}: nada acrescentado`);
+      }
+      assert.ok(texto('v74').includes('croire an mystère'));
+      assert.ok(texto('v77').includes('ses enfants…(sermon sur le martyr des Machabées).'));
+      return;
+    }
+    // depois da aplicação: cada nota de v64–v79 é exatamente a decidida, no número novo
+    assert.match(v20.estado, /^aplicada na 1C2-09/);
+    const RN = ler('revisao-1883/registro-notas-tomo4.json');
+    assert.equal(RN.tarefa, '1C2-09');
+    const ren = (c, n) => (n === 'sem chamada' ? n : RN.sermoes[c]?.renumeracao[n] ?? n);
+    const esperadas = [
+      ...N4.notas_1883.filter((i) => i.nota_no_texto).map((i) => [i.sermao, ren(i.sermao, i.nota_no_texto), i.texto_1883]),
+      ...N4.notas_do_texto_nao_1883.map((o) => [o.sermao, ren(o.sermao, o.nota_no_texto), o.texto]),
+      ...RN.alteracoes.filter((a) => a.tipo === 'inclusão').map((a) => [a.sermao, a.nota_depois, a.depois]),
+    ];
+    assert.deepEqual(ord(todas), ord(esperadas), 'notas de v64–v79 = as decididas; nenhuma nota de 1893 eliminada');
+    assert.equal(todas.length, N4.resumo.notas_do_texto_examinadas + N4.resumo.sem_correspondente);
+    // o registro: uma linha por mudança decidida, com a redação de 1893 como variante
+    const mudadas = N4.notas_1883.filter((i) => !i.nota_no_texto || i.texto_1883 !== i.texto_atual);
+    assert.deepEqual(RN.alteracoes.map((a) => a.id).sort(), mudadas.map((i) => i.id).sort());
+    for (const a of RN.alteracoes) {
+      const i = item(a.id);
+      if (a.tipo === 'texto de 1883') assert.ok(a.variante_1893 === i.texto_atual && a.depois === i.texto_1883 && a.nota_antes === i.nota_no_texto, a.id);
+      else {
+        assert.ok(a.depois === i.inclusao_proposta.texto_da_nota && a.corpo_antes === i.trecho_no_texto, a.id);
+        assert.equal(a.corpo_depois, i.inclusao_proposta.trecho_com_a_chamada.replace('[^+]', `[^${a.nota_depois}]`), a.id);
+        assert.equal(corpoDe(a.sermao).split(a.corpo_depois).length - 1, 1, `${a.id}: chamada no lugar`);
+      }
+    }
+    // os casos indicados e a V20
+    assert.ok(!texto('v74').includes('croire an mystère') && texto('v74').includes('croire au mystère'));
+    assert.ok(!texto('v77').includes('(sermon sur le martyr des Machabées)'));
+    assert.equal(RN.alteracoes.find((a) => a.id === 'v77-1883-3').variante_1893, '(sermon sur le martyr des Machabées)');
+    assert.ok(corpoDe('v75').includes('pour voler vers vous[^3][^4]. Si nous lisons'));
+    assert.deepEqual(notasDoSermao('v75').filter(([n]) => n === '3' || n === '4').map(([, t]) => t), [n3.texto, l2.texto_1883]);
+    assert.ok(notasDoSermao('v72').some(([n, t]) => n === '14' && t.endsWith('p. 88.')));
+    assert.ok(notasDoSermao('v64').some(([n, t]) => n === '6' && t.endsWith('(Note du Vénérable.)')));
   });
 
   test('registro: Etapa 0 concluída, Etapa 1 em andamento e nada publicado', () => {
