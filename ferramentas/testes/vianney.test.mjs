@@ -891,6 +891,33 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.ok(notasDoSermao('v64').some(([n, t]) => n === '6' && t.endsWith('(Note du Vénérable.)')));
   });
 
+  test('1C2-10: cabeçalhos de 1883 (V4) nos 16 sermões de 1883 do tomo 4, conferidos na imagem; só o @cabecalho muda', () => {
+    const t10 = REG.etapas.etapa_1.subetapas['1C2'].tarefas.andamento.find((a) => a.tarefa === '1C2-10');
+    assert.ok(t10, '1C2-10 registrada');
+    for (const k of ['autorizacao', 'conferencia', 'resultado', 'convencoes', 'camada_1893', 'verificacao', 'arquivos', 'nao_feito']) assert.ok(t10[k], k);
+    const CB = ler('revisao-1883/cabecalhos-tomo4.json');
+    assert.deepEqual(CB.itens.map((i) => i.codigo), Array.from({ length: 16 }, (_, i) => `v${64 + i}`));
+    const cabDe = (c) => texto(c).match(/^@cabecalho\n((?:.+\n)+?)\n/m)[1].trimEnd().split('\n');
+    const chamadas = (ls) => ls.join('\n').match(/\[\^[^\]]+\]/g) || [];
+    for (const i of CB.itens) {
+      assert.equal(i.pagina_1883_impressa, i.pagina_1883_pdf - 8, i.codigo);
+      assert.equal(i.pagina_1883_pdf, CAT.find((s) => s.codigo === i.codigo).paginas_1883_pdf[0], i.codigo);
+      assert.ok(i.linhas_1883.length >= 1 && i.decisao.startsWith('V4'), i.codigo);
+      assert.equal(JSON.stringify(i.cabecalho_antes) !== JSON.stringify(i.cabecalho_depois), i.mudancas.length > 0, `${i.codigo}: mudanças registradas`);
+      assert.deepEqual(chamadas(i.cabecalho_depois), chamadas(i.cabecalho_antes), `${i.codigo}: chamadas do cabeçalho`);
+      // a forma de 1893 continua preservada: no registro e no catálogo (campo cabecalho, até a 1C2-13)
+      const cat = CAT.find((s) => s.codigo === i.codigo).cabecalho;
+      assert.deepEqual(cat.slice(0, i.cabecalho_antes.length), i.cabecalho_antes.map((l) => l.replace(/\[\^[^\]]+\]/g, '')), `${i.codigo}: cabeçalho de 1893 no catálogo`);
+      // a forma decidida: sem ponto final e sem os acréscimos de 1893
+      for (const l of i.cabecalho_depois) assert.ok(!/\.(\[\^[^\]]+\])?$/.test(l) && !/SERMON\)/.test(l) && !/ {2}/.test(l), `${i.codigo}: «${l}»`);
+      assert.deepEqual(cabDe(i.codigo), i.cabecalho_depois, `${i.codigo}: cabeçalho aplicado`);
+    }
+    assert.deepEqual(CB.itens.filter((i) => i.mudancas.length).map((i) => i.codigo), ['v64', 'v66', 'v67', 'v68', 'v71', 'v73', 'v76', 'v77', 'v78']);
+    assert.deepEqual(cabDe('v77'), ['SUR LA RELIGION']);
+    assert.deepEqual(cabDe('v64').slice(-1), ['Sur la Croix']);
+    assert.equal(CB.resumo.duvidas, 0);
+  });
+
   test('registro: Etapa 0 concluída, Etapa 1 em andamento e nada publicado', () => {
     assert.equal(REG.etapas.etapa_0.estado, 'concluída');
     assert.match(REG.etapas.etapa_1.estado, /em andamento/);
@@ -911,8 +938,8 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.match(T2.situacao, /^Iniciada em 2026-12-12/);
     assert.equal(T2.andamento[0].tarefa, '1C2-01');
     assert.equal(T2.andamento[0].estado, 'concluída');
-    // nenhuma tarefa além das autorizadas (1C2-01 a 1C2-08 e a fase de conferência e decisão da 1C2-09) foi iniciada
-    assert.deepEqual(T2.andamento.map((a) => a.tarefa), ['1C2-01', '1C2-02', '1C2-03', '1C2-04', '1C2-05', '1C2-06', '1C2-07', '1C2-08', '1C2-09']);
+    // nenhuma tarefa além das autorizadas (1C2-01 a 1C2-10) foi iniciada
+    assert.deepEqual(T2.andamento.map((a) => a.tarefa), ['1C2-01', '1C2-02', '1C2-03', '1C2-04', '1C2-05', '1C2-06', '1C2-07', '1C2-08', '1C2-09', '1C2-10']);
     assert.equal(T2.andamento[1].estado, 'concluída');
     // V12: decidida para a 1C2-07 e aplicada nela (antes, v71 continuava como no texto de trabalho)
     const v12 = REG.decisoes.find((d) => d.id === 'V12');

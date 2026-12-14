@@ -8,8 +8,7 @@
 @cabecalho
 SERMON
 SUR LA CONFIRMATION
-Dispositions qu’il faut avoir pour recevoir ce
-sacrement.
+Dispositions qu’il faut avoir pour recevoir ce sacrement
 
 @epigrafe
 Deus dedit pignus spiritus in cordibus nostris.

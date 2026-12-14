@@ -8,7 +8,7 @@
 @cabecalho
 3 MAI
 INVENTION DE LA SAINTE CROIX
-SUR LA CROIX
+Sur la Croix
 
 @epigrafe
 Complacuit reconciliare omnia in ipsum, pacificans per sanguinem crucis ejus, sive quæ in terris, sive quæ in cælis sunt.

@@ -6,9 +6,8 @@
 @conferencia com a edição de 1883: diferenças em colacao-1883.json (revisão pendente)
 
 @cabecalho
-1er  NOVEMBRE
+1er NOVEMBRE
 FÊTE DE TOUS LES SAINTS
-(PREMIER SERMON)
 Sur la Sainteté
 
 @epigrafe

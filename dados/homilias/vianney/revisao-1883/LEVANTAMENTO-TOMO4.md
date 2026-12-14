@@ -169,3 +169,9 @@ A aplicação é a 1C2-04; até lá o texto de trabalho não muda. Detalhes em `
 - 23 notas passam ao texto de 1883 (a redação de 1893 fica no registro como variante); 6 ficam como estavam (já iguais a 1883); 5 notas acrescentadas: v65, v72 (nota A nº 3), v73, v75 (nota L nº 2, nota 4, logo depois da nota 3, que não muda) e v77 (o parêntese de 1893 sai do corpo e fica como variante).
 - Os 16 sermões saíram idênticos à simulação aprovada; o corpo só mudou nos pontos das inclusões; cabeçalhos, epígrafes e parágrafos iguais. As notas renumeradas (v65, v72, v73, v75) têm o número novo no registro.
 - Sem mudança: «(Note du Saint.)» de v64 (V17) e o catálogo (as contagens de notas de v65, v72, v73, v75 e v77 ficam para a 1C2-13).
+
+**1C2-10 (14/12/2026)**: cabeçalhos de 1883 (V4) nos 16 sermões de 1883, conferidos na imagem da primeira página de cada um (`cabecalhos-tomo4.json`; `cabecalhos_1883.py`).
+
+- Mudados (9): v64 «Sur la Croix» em caixa baixa; v66 e v71 um só espaço depois de «1er»; v67 e v68 «SAINTE VIERGE» por extenso (v67 sem o ponto final do título); v71 e v73 sem «(PREMIER SERMON)»; v76 «POUR» / «LA FÊTE DE LA DÉDICACE» nas linhas de 1883; v77 sem «SERMON»; v78 o título numa linha, sem ponto final.
+- Já iguais a 1883 (7): v65, v69, v70, v72, v74, v75, v79.
+- Só os blocos @cabecalho mudaram. O cabeçalho de 1893 fica no registro e no catálogo; o campo `cabecalho_1893` do catálogo fica para a 1C2-13.

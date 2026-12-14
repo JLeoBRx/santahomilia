@@ -7,8 +7,8 @@
 
 @cabecalho
 15 AOUT
-FÊTE DE L’ASSOMPTION DE LA STE VIERGE
-Sur les grandeurs de Marie[^1].
+FÊTE DE L’ASSOMPTION DE LA SAINTE VIERGE
+Sur les grandeurs de Marie[^1]
 
 @epigrafe
 Quia respexit humilitatem ancillæ suæ.

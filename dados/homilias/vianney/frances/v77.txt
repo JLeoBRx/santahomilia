@@ -6,7 +6,6 @@
 @conferencia com a edição de 1883: diferenças em colacao-1883.json (revisão pendente)
 
 @cabecalho
-SERMON
 SUR LA RELIGION
 
 @epigrafe

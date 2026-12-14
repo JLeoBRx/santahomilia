@@ -6,7 +6,7 @@
 @conferencia com a edição de 1883: diferenças em colacao-1883.json (revisão pendente)
 
 @cabecalho
-1er  AOUT
+1er AOUT
 SUR LE MARTYRE DES MACHABÉES[^1]
 
 @epigrafe
