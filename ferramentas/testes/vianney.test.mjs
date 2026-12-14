@@ -817,6 +817,25 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.ok(texto('v64').includes('(Note du Saint.)'), 'V17 de v64 sem mudança');
     assert.equal(notasDoSermao('v65').length, 22);
     assert.equal(notasDoSermao('v73').length, 17);
+    // V20: dúvidas decididas, não aplicadas
+    const v20 = REG.decisoes.find((d) => d.id === 'V20');
+    assert.ok(v20 && v20.estado === 'decidida, não aplicada' && v20.principio, 'V20 registrada');
+    assert.ok(t9.decisoes_do_responsavel?.decisao === 'V20');
+    for (const d of N4.duvidas) assert.match(d.estado, /^resolvida \(V20/, d.id);
+    assert.equal(N4.resumo.duvidas_resolvidas, N4.duvidas.length);
+    const item = (id) => N4.notas_1883.find((i) => i.id === id);
+    // v72: texto da nota A nº 3 (o mesmo que v64 recebe); «p. 88» na nota 13
+    assert.equal(item('v72-1883-2').inclusao_proposta.texto_da_nota, item('v64-1883-5').texto_1883);
+    assert.ok(item('v72-1883-3').texto_1883.endsWith('p. 88.'));
+    // v75: a nota 3 fica como está; a L nº 2 entra como nota independente, logo depois dela
+    const l2 = item('v75-1883-2');
+    assert.equal(l2.nota_no_texto, null);
+    assert.equal(l2.inclusao_proposta.trecho_com_a_chamada, 'voler vers vous[^3][^+]');
+    assert.equal(l2.inclusao_proposta.texto_da_nota, l2.texto_1883);
+    assert.equal(l2.correspondencia_provavel.nota_no_texto, '3');
+    const n3 = N4.notas_do_texto_nao_1883.find((o) => o.sermao === 'v75' && o.nota_no_texto === '3');
+    assert.ok(n3 && n3.texto === l2.correspondencia_provavel.texto && /provável/.test(n3.observacao));
+    assert.equal(notasDoSermao('v75').length, 15);
   });
 
   test('registro: Etapa 0 concluída, Etapa 1 em andamento e nada publicado', () => {
@@ -847,8 +866,8 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.match(v12.decisao, /«\(Lévit\., xix, 2\.\)»/);
     if (APLICADA_1C2_07()) assert.match(v12.estado, /^aplicada na 1C2-07/);
     else assert.equal(v12.estado, 'decidida, não aplicada');
-    assert.deepEqual(T2.decisoes_registradas.map((d) => [d.tarefa, d.decisao]), [['1C2-07', 'V12'], ['1C2-03', 'V13'], ['1C2-03', 'V14'], ['1C2-06', 'V15'], ['1C2-06', 'V17'], ['1C2-13', 'V18'], ['1C2-06', 'V19']]);
-    for (const id of ['V2', 'V3', 'V4', 'V5', 'V6', 'V7', 'V8', 'V9', 'V10', 'V11', 'V12', 'V13', 'V14', 'V15', 'V16', 'V17', 'V18', 'V19']) assert.ok(REG.decisoes.some((d) => d.id === id), id);
+    assert.deepEqual(T2.decisoes_registradas.map((d) => [d.tarefa, d.decisao]), [['1C2-07', 'V12'], ['1C2-03', 'V13'], ['1C2-03', 'V14'], ['1C2-06', 'V15'], ['1C2-06', 'V17'], ['1C2-13', 'V18'], ['1C2-06', 'V19'], ['1C2-09', 'V20']]);
+    for (const id of ['V2', 'V3', 'V4', 'V5', 'V6', 'V7', 'V8', 'V9', 'V10', 'V11', 'V12', 'V13', 'V14', 'V15', 'V16', 'V17', 'V18', 'V19', 'V20']) assert.ok(REG.decisoes.some((d) => d.id === id), id);
     const indice = JSON.parse(fs.readFileSync(path.join(RAIZ, 'dados', 'homilias', 'indice.json'), 'utf8'));
     assert.ok(!indice.homilias.some((h) => /vianney/i.test(h.obra || '') || /vianney/i.test(h.id)), 'nenhum sermão de Vianney no índice do site');
   });

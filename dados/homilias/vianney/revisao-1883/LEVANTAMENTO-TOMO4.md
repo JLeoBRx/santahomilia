@@ -157,3 +157,9 @@ A aplicação é a 1C2-04; até lá o texto de trabalho não muda. Detalhes em `
 - Duas dúvidas, com opção recomendada: o texto da nota a acrescentar em v72 (rodapé «Voir note A, à la fin du volume.») e a correspondência da nota 3 de v75 com a nota L nº 2.
 - Registro item a item em `notas-tomo4.json`; conferência e simulação numa cópia com `notas_1883.py conferir` e `simular`.
 - Duas diferenças do corpo que este levantamento não acusou, anotadas para a medida final (1C2-13): em v77, «(sermon sur le martyr des Machabées)», que é a forma de 1893 do rodapé «Trait déjà cité, p. 46.» (tratada na 1C2-09, item v77-1883-3); em v65, «cahos» (1883) × «chaos» (texto), fora do escopo, sem mudança.
+
+**1C2-09, dúvidas decididas (14/12/2026, V20)**: só as decisões editoriais; a aplicação não foi autorizada e nada mudou em `frances/`.
+
+- v72: a nota a acrescentar recebe o texto da nota A nº 3, a que remete o rodapé de 1883 «Voir note A, à la fin du volume.»; a leitura «p. 88» da nota 13, confirmada na imagem, é a que vale.
+- v75: a nota 3 fica com a redação atual; a nota L nº 2 entra como nota independente, com a redação de 1883, logo depois da nota 3; a correspondência entre as duas fica registrada como provável, sem as declarar a mesma nota.
+- Contagem depois da V20: 23 notas a receber o texto de 1883, 6 já iguais, 5 inclusões (v65, v72, v73, v75, v77); 184 notas de v64–v79 não são de 1883.

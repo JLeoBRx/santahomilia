@@ -4,12 +4,12 @@
   "Fontes de 1883 (tomo 4, PDF da BnF): os rodapés das p. 9–294 do PDF (32 rodapés, com 32 chamadas «(1)»/«(2)» no corpo) e as «Notes» do fim do volume, p. 295–303 do PDF (p. 287–295 impressas): notas A (nº 1 a 3), B, C, J (nº 1 e 2), K, L (e nº 2), N e O. O volume não traz notas D a I nem M. Onze rodapés só remetem a essas notas («Voir note … à la fin du volume», «Voir note A du tome I»); a página impressa é a do PDF menos 8.",
   "Cada rodapé, cada chamada e cada nota do fim do volume foi lida na imagem (recortes com a chamada marcada; as notas do fim do volume em meia página). A correspondência com a nota do texto de trabalho vem da posição da chamada (trecho em volta, na imagem e no texto) e, quando a chamada está noutro ponto ou falta, da identidade do texto (o comentário de 1893 repete o de 1883 frase por frase); não se usou só a semelhança de assunto, exceto onde está dito («duvidas»).",
   "Convenções da transcrição (as dos tomos 1 a 3): aspas “ ” do projeto no lugar de « » (sem as » de continuação no começo das linhas); apóstrofo ’; espaço antes de ; : ? ! (espaçamento do projeto, V11); itálico não marcado; versalete em minúsculas («xviie», «de témoignage», «Prinzivalli»), como «Ps. xxx» no tomo 3; «très-» sem hífen, como nos tomos 1 e 2; abreviaturas como impressas («J.-C.», «Mgr», «13e», «54e»), como «Note du Vén.»; «Page N.» e «Nº N.» das notas do fim do volume não entram no texto da nota (como nos tomos 1 a 3); o título curto que faz as vezes de citação entra («Récit de la mort de sainte Thérèse.», como «Litanies du saint Nom de Jésus.» no tomo 1).",
-  "notas_1883: as 34 notas de 1883 dos 16 sermões, com a chamada de 1883, o rodapé (quando remete ao fim do volume), o trecho do texto de trabalho, a correspondência e a sua evidência, o texto de 1883, o texto atual, as diferenças e a decisão proposta. recorte: página do PDF e caixas da chamada; para as notas do fim do volume, a faixa vertical (y, em pontos da página) de cada parte. notas_do_texto_nao_1883: as demais notas de v64–v79 (1883 não imprime nota nesses pontos: as 32 chamadas de 1883 estão todas acima). duvidas: o que precisa da decisão do responsável. para_outras_tarefas: o que é das tarefas seguintes.",
+  "notas_1883: as 34 notas de 1883 dos 16 sermões, com a chamada de 1883, o rodapé (quando remete ao fim do volume), o trecho do texto de trabalho, a correspondência e a sua evidência, o texto de 1883, o texto atual, as diferenças e a decisão proposta. recorte: página do PDF e caixas da chamada; para as notas do fim do volume, a faixa vertical (y, em pontos da página) de cada parte. notas_do_texto_nao_1883: as demais notas de v64–v79 (1883 não imprime nota nesses pontos: as 32 chamadas de 1883 estão todas acima). duvidas: as duas dúvidas da conferência, com as opções e a decisão do responsável (V20, 14/12/2026). para_outras_tarefas: o que é das tarefas seguintes.",
   "Ferramenta: ferramentas/homilias/vianney/notas_1883.py (conferir: confere este arquivo com o texto atual; simular <pasta>: grava numa pasta a simulação das decisões, sem tocar em frances/)."
  ],
  "tomo": 4,
  "tarefa": "1C2-09",
- "fase": "conferência e decisão, sem aplicação (14/12/2026)",
+ "fase": "conferência e decisão, sem aplicação (14/12/2026); dúvidas decididas pelo responsável (V20, 14/12/2026)",
  "resumo": {
   "rodapes_1883": 32,
   "chamadas_1883": 32,
@@ -28,15 +28,16 @@
    "O"
   ],
   "notas_1883_examinadas": 34,
-  "com_nota_no_texto": 30,
+  "com_nota_no_texto": 29,
   "mesmo_ponto": 25,
-  "chamada_em_outro_ponto_ou_sem_chamada": 5,
-  "sem_correspondente": 4,
-  "com_diferencas": 24,
+  "chamada_em_outro_ponto_ou_sem_chamada": 4,
+  "sem_correspondente": 5,
+  "com_diferencas": 23,
   "ja_iguais_a_1883": 6,
   "notas_do_texto_examinadas": 213,
-  "notas_do_texto_nao_1883": 183,
-  "duvidas": 2
+  "notas_do_texto_nao_1883": 184,
+  "duvidas": 2,
+  "duvidas_resolvidas": 2
  },
  "notas_1883": [
   {
@@ -729,7 +730,7 @@
    "texto_1883": null,
    "texto_atual": null,
    "diferencas": [],
-   "decisao_proposta": "dúvida: texto da nota a acrescentar (ver «duvidas»)",
+   "decisao_proposta": "decidido pelo responsável (14/12/2026, V20; era a dúvida 1): acrescentar a nota com o texto da nota A nº 3, a que remete o rodapé de 1883 «Voir note A, à la fin du volume.», como nos tomos 1 a 3; o rodapé fica registrado («rodape_1883»)",
    "recorte": {
     "chamada": {
      "pagina_pdf": 164,
@@ -752,12 +753,12 @@
      }
     ]
    },
-   "observacao": "Se a inclusão for aprovada, a chamada v72-n001 fica resolvida com ela.",
+   "observacao": "Com a inclusão, a chamada v72-n001 fica resolvida.",
    "inclusao_proposta": {
     "trecho_no_texto": "à un mort , celui-ci",
     "trecho_com_a_chamada": "à un mort[^+], celui-ci",
     "texto_da_nota": "“ Afin de distinguer quelle était la croix du Sauveur, on apporta un mort, qui étant mis sur les deux premières croix, ne ressuscita point ; mais lorsqu’on l’eut déposé sur la troisième, le mort se leva et se mit à marcher. ” La plupart des historiens, Eusèbe, Théodoret, Rufin, Socrate, Sozomène, Théophane rapportaient que saint Macaire, évêque de Jérusalem, fit apporter les trois croix chez une dame de qualité qui était à l’agonie. Sa guérison subite indiqua quelle était la croix du Sauveur. Suivant saint Paulin et Sulpice Sévère, ce ne fut point seulement la guérison d’une mourante, mais la résurrection d’un mort qui servit de témoignage à la vraie croix.",
-    "explicacao": "opção (a) da dúvida: o texto da nota A nº 3; a chamada ocupa o espaço solto antes da vírgula (v72-n001)"
+    "explicacao": "texto da nota A nº 3 (V20, opção (a) da dúvida 1); a chamada ocupa o espaço solto antes da vírgula (v72-n001)"
    }
   },
   {
@@ -806,7 +807,7 @@
     },
     "nota": "rodapé da mesma página (abaixo do fio)"
    },
-   "observacao": "A camada de texto do PDF lê «p. 83»; a imagem mostra «p. 88»."
+   "observacao": "A camada de texto do PDF lê «p. 83»; a imagem mostra «p. 88». A leitura «p. 88», confirmada na imagem, é a que vale (V20)."
   },
   {
    "id": "v72-1883-4",
@@ -1283,7 +1284,7 @@
   {
    "id": "v75-1883-2",
    "sermao": "v75",
-   "nota_no_texto": "3",
+   "nota_no_texto": null,
    "origem_1883": "Notes, note L nº 2 (chamada «Voir note L, à la fin du volume» no rodapé da p. 205 do PDF)",
    "pagina_1883_pdf": 302,
    "paginas_1883_pdf": [
@@ -1298,18 +1299,13 @@
    "rodape_1883": "Voir note L, à la fin du volume.",
    "trecho_no_texto": "voler vers vous[^3]",
    "correspondencia": {
-    "situacao": "correspondência provável (redação diferente)",
-    "evidencia": "A nota L nº 2 trata das palavras que o sermão atribui a Davi «quelques lignes plus bas» da história de Elias (mesma página 197); no texto de trabalho, a nota 3 está no fim dessas palavras de Davi («pour voler vers vous[^3]»), logo depois da nota 2 (= nota L), e também diz que as palavras não estão (todas) num só salmo. A redação de 1893 é outra (psaumes 119 e 54)."
+    "situacao": "sem nota própria no texto de trabalho; correspondência provável, não demonstrada, com a nota 3 (redação diferente)",
+    "evidencia": "A nota L nº 2 trata das palavras que o sermão atribui a Davi «quelques lignes plus bas» da história de Elias (mesma página 197); no texto de trabalho, a nota 3 está no fim dessas palavras de Davi («pour voler vers vous[^3]»), logo depois da nota 2 (= nota L), e também diz que as palavras não estão (todas) num só salmo. A redação de 1893 é outra (psaumes 119 e 54). A correspondência vem do lugar e do assunto, não do texto: por decisão do responsável (V20), as duas ficam como unidades documentais distintas."
    },
    "texto_1883": "Quelques lignes plus bas, le Vénérable attribue à David des paroles qui ne se trouvent pas toutes au psaume 54e ; mais il fait allusion à d’autres passages disséminés dans les psaumes.",
-   "texto_atual": "Ces paroles ne se trouvent pas textuellement dans les psaumes de David: une partie est tirée du psaume 119, une autre du psaume 54.",
-   "diferencas": [
-    "«Ces» → «Quelques lignes plus bas, le Vénérable attribue à David des»",
-    "só em 1883: «qui»",
-    "«textuellement» → «toutes au psaume 54e ; mais il fait allusion à d’autres passages disséminés»",
-    "«psaumes de David: une partie est … une autre du psaume 54.» (15 palavras) → «psaumes.»"
-   ],
-   "decisao_proposta": "texto de 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»); a redação atual (1893) fica registrada como variante («texto_atual»); correspondência provável (ver «duvidas»)",
+   "texto_atual": null,
+   "diferencas": [],
+   "decisao_proposta": "decidido pelo responsável (14/12/2026, V20; era a dúvida 2): a nota 3 fica como está, com a redação atual; a nota L nº 2 entra como nota independente, com a redação de 1883, no mesmo ponto, logo depois da nota 3; a correspondência entre as duas continua registrada como provável, sem as declarar a mesma nota",
    "recorte": {
     "chamada": {
      "pagina_pdf": 205,
@@ -1332,7 +1328,24 @@
      }
     ]
    },
-   "observacao": "«54e» como impresso."
+   "observacao": "«54e» como impresso.",
+   "inclusao_proposta": {
+    "trecho_no_texto": "voler vers vous[^3]",
+    "trecho_com_a_chamada": "voler vers vous[^3][^+]",
+    "texto_da_nota": "Quelques lignes plus bas, le Vénérable attribue à David des paroles qui ne se trouvent pas toutes au psaume 54e ; mais il fait allusion à d’autres passages disséminés dans les psaumes.",
+    "explicacao": "chamada própria logo depois da nota 3, no mesmo ponto (V20); a nota 3 não muda"
+   },
+   "correspondencia_provavel": {
+    "nota_no_texto": "3",
+    "texto": "Ces paroles ne se trouvent pas textuellement dans les psaumes de David: une partie est tirée du psaume 119, une autre du psaume 54.",
+    "diferencas": [
+     "«Ces» → «Quelques lignes plus bas, le Vénérable attribue à David des»",
+     "só em 1883: «qui»",
+     "«textuellement» → «toutes au psaume 54e ; mais il fait allusion à d’autres passages disséminés»",
+     "«psaumes de David: une partie est … une autre du psaume 54.» (15 palavras) → «psaumes.»"
+    ],
+    "decisao": "mantida como está, com a redação atual (V20); não é declarada a mesma nota que a L nº 2"
+   }
   },
   {
    "id": "v75-1883-3",
@@ -1713,7 +1726,9 @@
     "(b) acrescentar o rodapé tal como está («Voir note A, à la fin du volume.»), que remete a um lugar que o projeto não tem",
     "(c) não acrescentar e registrar como pendência"
    ],
-   "na_simulacao": "opção (a)"
+   "na_simulacao": "opção (a)",
+   "estado": "resolvida (V20, 14/12/2026)",
+   "decisao": "opção (a) aprovada pelo responsável: incluir o conteúdo da nota A nº 3, conforme a referência de 1883 («Voir note A, à la fin du volume.»), como nos tomos anteriores; preservar a leitura «p. 88» confirmada na imagem (v72-1883-3)."
   },
   {
    "id": "v75-1883-2",
@@ -1723,7 +1738,9 @@
     "(a) tratar a nota 3 como a nota L nº 2 e dar-lhe o texto de 1883 (V3), com a redação de 1893 como variante — recomendada",
     "(b) manter a nota 3 como nota de 1893 e acrescentar a nota L nº 2 como nota nova no mesmo ponto"
    ],
-   "na_simulacao": "opção (a)"
+   "na_simulacao": "opção (b) (a primeira simulação, de 14/12/2026, usou a opção (a))",
+   "estado": "resolvida (V20, 14/12/2026)",
+   "decisao": "opção (a) não aprovada; opção (b) decidida pelo responsável: manter a nota 3 com a redação atual; acrescentar a nota L nº 2 como nota independente, com a redação de 1883; registrar que a correspondência entre ambas é provável, sem declarar que são a mesma nota. Não se elimina uma distinção documental só pela proximidade da chamada e pela semelhança de assunto."
   }
  ],
  "leitura_dificil": [
@@ -1735,9 +1752,9 @@
  "para_outras_tarefas": [
   "1C2-11 (chamadas): v64, nota A nº 1 (nota sem chamada; 1883 imprime a chamada em «Tout-Puissant (1)», onde o texto tem o vestígio «3.»).",
   "1C2-11 (chamadas): v64, nota A nº 2 (nota 4: chamada em «abîmes»; em 1883 a nota A nº 2 não tem chamada própria) e nota A nº 3 (nota 10: chamada em «marcher»; 1883 em «un mort (1) qui», item v64-n001).",
-  "1C2-11 (chamadas): v75, nota L e L nº 2 (notas 2 e 3, chamadas em «souffrir» e «vers vous»; 1883 tem uma só chamada, em «en se couchant (1)»).",
+  "1C2-11 (chamadas): v75, nota L (nota 2, chamada em «souffrir»; 1883 tem uma só chamada, em «en se couchant (1)»). A nota L nº 2 entra na aplicação da 1C2-09 com chamada própria, logo depois da nota 3 (V20).",
   "1C2-11: as notas sem chamada de v69, v75, v76 e v79 são de 1893 (1883 não imprime nota nesses sermões além das listadas aqui).",
-  "1C2-12 (origem das notas, V10): as 34 notas de 1883 desta lista (as 30 que já existem e as 4 a acrescentar) recebem a marca 1883; as demais notas de v64–v79 são de 1893.",
+  "1C2-12 (origem das notas, V10): as 34 notas de 1883 desta lista (as 29 que já existem e as 5 a acrescentar) recebem a marca 1883; as demais notas de v64–v79 são de 1893, inclusive a nota 3 de v75, de correspondência provável com a L nº 2 (V20).",
   "V17: «(Note du Saint.)» no §16 de v64 continua pendente, sem mudança (não é nota de 1883: 1883 não imprime rodapé nem nota do fim do volume nesse ponto).",
   "1C2-13 (medida final): duas diferenças do corpo que o levantamento da 1C2-02 não acusou — v77, «(sermon sur le martyr des Machabées)» (tratada aqui, v77-1883-3) e v65, «cahos» (1883) × «chaos» (texto), fora do escopo, sem mudança."
  ],
@@ -2436,6 +2453,12 @@
    "sermao": "v75",
    "nota_no_texto": "1",
    "texto": "Les citations précédentes ne sont pas toutes de Job. La seconde est da l’Ecclésiaste, ECLLE. VII, 2."
+  },
+  {
+   "sermao": "v75",
+   "nota_no_texto": "3",
+   "texto": "Ces paroles ne se trouvent pas textuellement dans les psaumes de David: une partie est tirée du psaume 119, une autre du psaume 54.",
+   "observacao": "correspondência provável, não demonstrada, com a nota L nº 2 de 1883 (v75-1883-2), que entra como nota independente; esta nota fica como está (V20)"
   },
   {
    "sermao": "v75",
