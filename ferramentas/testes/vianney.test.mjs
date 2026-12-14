@@ -775,6 +775,50 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     if (conta('Erro') === 0 && conta('Inconclusivo') === 0) assert.match(t8.resultado, /^Nenhuma leitura do OCR aplicada por engano/);
   });
 
+  test('1C2-09 (fase de conferência e decisão): notas de 1883 do tomo 4 conferidas, decisões registradas; nada aplicado', () => {
+    const C2 = REG.etapas.etapa_1.subetapas['1C2'];
+    const t9 = C2.tarefas.andamento.find((a) => a.tarefa === '1C2-09');
+    assert.ok(t9, '1C2-09 registrada');
+    for (const k of ['autorizacao', 'abrangencia', 'resultado', 'casos_indicados', 'simulacao', 'arquivos', 'nao_feito']) assert.ok(t9[k], k);
+    const N4 = ler('revisao-1883/notas-tomo4.json');
+    assert.equal(N4.tomo, 4);
+    assert.equal(N4.tarefa, '1C2-09');
+    const ids = N4.notas_1883.map((i) => i.id);
+    assert.equal(new Set(ids).size, ids.length);
+    assert.equal(ids.length, N4.resumo.notas_1883_examinadas);
+    // notas do texto: cada nota de v64–v79 aparece uma vez, como nota de 1883 ou como nota que não é de 1883
+    const notasDoSermao = (c) => [...texto(c).matchAll(/^@nota(?: (\S+)|-sem-chamada.*)\n(.*)$/gm)].map((m) => [m[1] ?? 'sem chamada', m[2]]);
+    const sermoes = Array.from({ length: 16 }, (_, i) => `v${64 + i}`);
+    const todas = sermoes.flatMap((c) => notasDoSermao(c).map(([n, t]) => [c, n, t]));
+    assert.equal(todas.length, N4.resumo.notas_do_texto_examinadas);
+    const listadas = [
+      ...N4.notas_1883.filter((i) => i.nota_no_texto).map((i) => [i.sermao, i.nota_no_texto, i.texto_atual]),
+      ...N4.notas_do_texto_nao_1883.map((o) => [o.sermao, o.nota_no_texto, o.texto]),
+    ];
+    const ord = (a) => a.map((x) => JSON.stringify(x)).sort();
+    assert.deepEqual(ord(listadas), ord(todas), 'texto atual de cada nota = o registrado; nenhuma nota a mais nem a menos');
+    assert.equal(N4.notas_do_texto_nao_1883.length, N4.resumo.notas_do_texto_nao_1883);
+    for (const i of N4.notas_1883) {
+      const corpo = texto(i.sermao).split(/^@nota/m)[0];
+      assert.equal(corpo.split(i.trecho_no_texto).length - 1, 1, `${i.id}: trecho uma vez no corpo`);
+      assert.ok(i.decisao_proposta && i.correspondencia.evidencia, i.id);
+      assert.deepEqual(i.paginas_1883_pdf.map((p) => p - 8)[0], i.pagina_1883_impressa, i.id);
+      if (!i.nota_no_texto) {
+        assert.ok(i.inclusao_proposta && i.inclusao_proposta.trecho_com_a_chamada.split('[^+]').length === 2, `${i.id}: inclusão proposta`);
+        assert.ok(!notasDoSermao(i.sermao).some(([, t]) => t === i.inclusao_proposta.texto_da_nota), `${i.id}: nada acrescentado`);
+      } else if (i.decisao_proposta.startsWith('manter')) assert.equal(i.texto_1883, i.texto_atual, i.id);
+      else assert.notEqual(i.texto_1883, i.texto_atual, `${i.id}: ainda com o texto atual (não aplicado)`);
+    }
+    assert.equal(N4.notas_1883.filter((i) => !i.nota_no_texto).length, N4.resumo.sem_correspondente);
+    for (const d of N4.duvidas) assert.ok(ids.includes(d.id) && d.opcoes.length >= 2, d.id);
+    // nada aplicado: os casos indicados continuam como estão
+    assert.ok(texto('v74').includes('croire an mystère'));
+    assert.ok(texto('v77').includes('ses enfants…(sermon sur le martyr des Machabées).'));
+    assert.ok(texto('v64').includes('(Note du Saint.)'), 'V17 de v64 sem mudança');
+    assert.equal(notasDoSermao('v65').length, 22);
+    assert.equal(notasDoSermao('v73').length, 17);
+  });
+
   test('registro: Etapa 0 concluída, Etapa 1 em andamento e nada publicado', () => {
     assert.equal(REG.etapas.etapa_0.estado, 'concluída');
     assert.match(REG.etapas.etapa_1.estado, /em andamento/);
@@ -795,8 +839,8 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.match(T2.situacao, /^Iniciada em 2026-12-12/);
     assert.equal(T2.andamento[0].tarefa, '1C2-01');
     assert.equal(T2.andamento[0].estado, 'concluída');
-    // nenhuma tarefa além das autorizadas (1C2-01 a 1C2-07 e a fase de revisão da 1C2-08) foi iniciada
-    assert.deepEqual(T2.andamento.map((a) => a.tarefa), ['1C2-01', '1C2-02', '1C2-03', '1C2-04', '1C2-05', '1C2-06', '1C2-07', '1C2-08']);
+    // nenhuma tarefa além das autorizadas (1C2-01 a 1C2-08 e a fase de conferência e decisão da 1C2-09) foi iniciada
+    assert.deepEqual(T2.andamento.map((a) => a.tarefa), ['1C2-01', '1C2-02', '1C2-03', '1C2-04', '1C2-05', '1C2-06', '1C2-07', '1C2-08', '1C2-09']);
     assert.equal(T2.andamento[1].estado, 'concluída');
     // V12: decidida para a 1C2-07 e aplicada nela (antes, v71 continuava como no texto de trabalho)
     const v12 = REG.decisoes.find((d) => d.id === 'V12');

@@ -149,3 +149,11 @@ A aplicação é a 1C2-04; até lá o texto de trabalho não muda. Detalhes em `
 - Triagem automática (`revisao_registros_1883.py triar`, critérios A a F): 40 alterações sinalizadas, 125 sem nenhum critério acionado; as 165 leituras aplicadas estão no texto atual.
 - As 40 sinalizadas foram vistas de novo na imagem de 1883, ampliada: 40 confirmadas, nenhum erro, nenhuma inconclusiva. Registro item a item em `revisao-registros-tomo4.json`.
 - Observações fora do escopo: o «:» de «moyens: se servait-il» (v64), que 1883 não imprime (passada de pontuação, V13); «an mystère» e «de foi enseignées» no trecho devolvido à nota 9 de v74, onde 1883 imprime «au mystère» e «de foi, enseignées» (1C2-09); formas com hífen interno em v38, v39, v43, v82 e v83 (1C3, V16).
+
+**1C2-09, fase de conferência e decisão (14/12/2026)**: notas de 1883 do tomo 4, sem aplicação. Nada mudou em `frances/` nem no catálogo.
+
+- Na imagem de 1883: 32 rodapés com as suas 32 chamadas (contagem conferida com o segundo OCR) e as 12 partes das notas do fim do volume (A nº 1 a nº 3, B, C, J nº 1 e nº 2, K, L, L nº 2, N, O).
+- 34 notas de 1883: 30 têm nota no texto de trabalho (24 com diferenças, a receber o texto de 1883 pela V3; 6 já iguais) e 4 não têm (inclusão proposta em v65, v72, v73 e v77). As outras 183 notas de v64–v79 não são de 1883.
+- Duas dúvidas, com opção recomendada: o texto da nota a acrescentar em v72 (rodapé «Voir note A, à la fin du volume.») e a correspondência da nota 3 de v75 com a nota L nº 2.
+- Registro item a item em `notas-tomo4.json`; conferência e simulação numa cópia com `notas_1883.py conferir` e `simular`.
+- Duas diferenças do corpo que este levantamento não acusou, anotadas para a medida final (1C2-13): em v77, «(sermon sur le martyr des Machabées)», que é a forma de 1893 do rodapé «Trait déjà cité, p. 46.» (tratada na 1C2-09, item v77-1883-3); em v65, «cahos» (1883) × «chaos» (texto), fora do escopo, sem mudança.
