@@ -136,3 +136,10 @@ A aplicação é a 1C2-04; até lá o texto de trabalho não muda. Detalhes em `
 - O que mudou: os três «!°» → «1°» (v67, v68, v71); as 16 epígrafes de 1883 (V15) e as 5 dos inéditos v80–v84 (V19) em bloco @epigrafe, logo depois do @cabecalho; em v74, o trecho do antigo §9 voltou inteiro ao fim da @nota 9 (nota K de 1883) e a frase «assure que leurs peines» ficou contínua, como em 1883, com 14 parágrafos em vez de 16 (também no catálogo; o resto do catálogo fica para a 1C2-13).
 - Comandos: `revisao_1883.py manual 4 revisao-1883/decisoes-tomo4-c.tsv` (grava `registro-tomo4-c.json`) e `epigrafes_1883.py aplicar` (só grava se todas as conferências passarem; idempotente). Os 87 arquivos de `frances/` saíram idênticos, byte a byte, aos da simulação aprovada.
 - Sem mudança: v64 «(Note du Saint.)» (pendência V17), a referência de v71 (V12, 1C2-07), os algarismos soltos de v69, v75, v76 e v79 (1C2-11) e v85, que não tem epígrafe.
+
+**1C2-07 (14/12/2026)**: as três divergências adiadas da V11, conferidas na imagem de 1883 e aplicadas (`decisoes-tomo4-d.tsv`, registro em `registro-tomo4-d.json`).
+
+- v71-d001: a referência da epígrafe passa de «(LÉVIT., XIXX, 2.)» a «(Lévit., xix, 2.)», como em 1883 (p. 135), pela V12.
+- v76-b016: «(divine), oh ! qu’elle» passa a «(divine), ô qu’elle», como em 1883 (p. 231), pela V11.
+- v77-s018: «d’un voisin se prêtera» passa a «d’un voisin, se prêtera», com a vírgula de 1883 (p. 243), pela V11; este item não entra na passada de pontuação (V13).
+- O resultado é idêntico à simulação; só esses três trechos mudaram.

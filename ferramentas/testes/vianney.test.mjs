@@ -27,7 +27,7 @@ const texto = (c) => fs.readFileSync(path.join(V, 'frances', c + '.txt'), 'utf8'
 // aplicada sobre ele. Num sermão em que uma troca registrada juntou parágrafos (v74, 1C2-06), os números dos
 // @paragrafo seguintes mudaram: ali o trecho é comparado sem o número do parágrafo (as palavras, a pontuação e o
 // lugar da divisão continuam a ser exigidos).
-const REVISOES_POSTERIORES = ['registro-tomo4.json', 'registro-tomo4-b.json', 'registro-tomo4-c.json']
+const REVISOES_POSTERIORES = ['registro-tomo4.json', 'registro-tomo4-b.json', 'registro-tomo4-c.json', 'registro-tomo4-d.json']
   .filter((f) => fs.existsSync(path.join(V, 'revisao-1883', f)))
   .flatMap((f) => ler('revisao-1883/' + f).itens.filter((r) => r.antes !== r.depois));
 const RENUMERADOS = new Set(REVISOES_POSTERIORES.filter((r) => /@paragrafo \d+/.test(r.antes)).map((r) => r.codigo));
@@ -43,6 +43,9 @@ const noTextoComRevisoes = (cod, trecho) => {
   }
   return false;
 };
+
+// a 1C2-07 (divergências adiadas da V11: v71, v76-b016, v77-s018) foi aplicada? Antes dela, esses trechos ficam como estavam
+const APLICADA_1C2_07 = () => !!REG.etapas.etapa_1.subetapas['1C2'].tarefas.andamento.find((a) => a.tarefa === '1C2-07')?.aplicacao;
 
 describe('Vianney, Etapa 1: catálogo e texto francês', () => {
   test('85 sermões, v01 a v85, na ordem dos tomos (22, 22, 19, 22)', () => {
@@ -281,9 +284,16 @@ describe('Vianney, Etapa 1: catálogo e texto francês', () => {
     assert.match(texto('v42'), /croyez \(vous que\) Joseph/);
     assert.match(texto('v01'), /où vous \(serez\) les victimes de ma colère/);
     assert.match(texto('v04'), /l’aumône \[\^4\]\)\. ”/);
-    assert.match(texto('v71'), /^\(LÉVIT\., XIXX, 2\.\)$/m);
-    assert.match(texto('v76'), /\(divine\), oh ! qu’elle/);
-    assert.match(texto('v77'), /d’un voisin se prêtera/);
+    // as do tomo 4 (v71, v76, v77) só mudam na 1C2-07, pelas regras aprovadas (V12 e V11)
+    if (!APLICADA_1C2_07()) {
+      assert.match(texto('v71'), /^\(LÉVIT\., XIXX, 2\.\)$/m);
+      assert.match(texto('v76'), /\(divine\), oh ! qu’elle/);
+      assert.match(texto('v77'), /d’un voisin se prêtera/);
+    } else {
+      assert.match(texto('v71'), /^\(Lévit\., xix, 2\.\)$/m);
+      assert.match(texto('v76'), /\(divine\), ô qu’elle est belle/);
+      assert.match(texto('v77'), /d’un voisin, se prêtera/);
+    }
     const pol = REG.decisoes.find((d) => d.id === 'V11').politica_de_pontuacao;
     assert.equal(pol.opcao, 1);
     assert.match(pol.espacamento, /preserva o espaçamento tipográfico geral do projeto/);
@@ -464,7 +474,7 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
       assert.ok(texto('v71').includes('(LÉVIT., XIXX, 2.)'));
     } else {
       for (let n = 64; n <= 85; n++) assert.equal(texto(`v${n}`).split('\n@epigrafe\n').length, n <= 84 ? 2 : 1, `v${n}`);
-      assert.ok(texto('v71').split('\n@epigrafe\n')[1].split('\n\n')[0].endsWith('\n(LÉVIT., XIXX, 2.)'));
+      assert.ok(texto('v71').split('\n@epigrafe\n')[1].split('\n\n')[0].endsWith(APLICADA_1C2_07() ? '\n(Lévit., xix, 2.)' : '\n(LÉVIT., XIXX, 2.)'));
     }
     // a aplicação é a 1C2-04: até lá o texto do tomo 4 não muda
     if (!C2.tarefas.andamento.some((a) => a.tarefa === '1C2-04')) {
@@ -581,10 +591,11 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
       for (const r of RB) {
         const t = texto(r.codigo).replace(/\n/g, ' ');
         if (r.antes !== r.depois) assert.ok(noTextoComRevisoes(r.codigo, r.depois), `${r.id}: troca no texto`);
+        else if (r.acao === 'R' && APLICADA_1C2_07() && r.id === 'v76-b016') assert.ok(t.includes(LEV.get(r.id).contexto[0].slice(-25) + 'ô'), `${r.id}: aplicado na 1C2-07`);
         else assert.ok(t.includes(LEV.get(r.id).contexto[0].slice(-25) + r.antes), `${r.id}: mantido intacto`);
       }
       assert.ok(texto('v66').includes('ne l’avaient pas chassé. “ Vous'));
-      assert.ok(texto('v76').includes('(divine), oh !'), 'v76-b016 reservado à 1C2-07');
+      assert.ok(texto('v76').includes(APLICADA_1C2_07() ? '(divine), ô qu’elle' : '(divine), oh !'), 'v76-b016 reservado à 1C2-07 (e aplicado nela)');
       // catálogo e @conferencia do tomo 4 ficam para a 1C2-13
       for (let n = 64; n <= 79; n++) assert.match(texto(`v${n}`), /^@conferencia .*\(revisão pendente\)$/m, `v${n}`);
       assert.ok(!CAT.some((s) => s.tomo === 4 && s.revisao_1883));
@@ -660,7 +671,9 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
       for (const it of EP.itens) {
         const partes = texto(it.sermao).split('\n\n');
         const k = partes.findIndex((p) => p.startsWith('@cabecalho\n'));
-        assert.deepEqual(partes[k + 1].split('\n'), ['@epigrafe', ...it.decisao.depois], `${it.sermao}: bloco @epigrafe`);
+        // a referência de v71 muda depois, na 1C2-07 (V12): só essa linha, e só ela
+        const depois = it.sermao === 'v71' && APLICADA_1C2_07() ? [...it.decisao.depois.slice(0, 2), '(Lévit., xix, 2.)'] : it.decisao.depois;
+        assert.deepEqual(partes[k + 1].split('\n'), ['@epigrafe', ...depois], `${it.sermao}: bloco @epigrafe`);
         assert.equal(partes.filter((p) => p.startsWith('@epigrafe\n')).length, 1, it.sermao);
         const cab = partes[k].split('\n').slice(1);
         assert.ok(cab.length >= 1, `${it.sermao}: cabeçalho vazio`);
@@ -691,6 +704,42 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     }
   });
 
+  test('1C2-07: as três divergências adiadas da V11 (v71, v76-b016, v77-s018) conferidas na imagem de 1883 e aplicadas, e só elas', () => {
+    const C2 = REG.etapas.etapa_1.subetapas['1C2'];
+    const t7 = C2.tarefas.andamento.find((a) => a.tarefa === '1C2-07');
+    assert.ok(t7, '1C2-07 registrada');
+    assert.equal(t7.data, '2026-12-14');
+    for (const k of ['autorizacao', 'conferencia', 'aplicacao']) assert.ok(t7[k], k);
+    // a 1C2-06 foi aprovada antes (ponto de controle 37e72be)
+    assert.match(C2.tarefas.andamento.find((a) => a.tarefa === '1C2-06').aprovacao.texto, /37e72be/);
+    // as decisões: só os três itens do plano, só ações S, cada uma com a página de 1883 vista na imagem
+    const tsv = fs.readFileSync(path.join(V, 'revisao-1883', 'decisoes-tomo4-d.tsv'), 'utf8').split('\n').filter((l) => l && !l.startsWith('#')).map((l) => l.split('\t'));
+    assert.deepEqual(tsv.map((c) => [c[0], c[1]]), [['v71-d001', 'S'], ['v76-b016', 'S'], ['v77-s018', 'S']]);
+    assert.deepEqual(t7.conferencia.map((c) => c.id), tsv.map((c) => c[0]));
+    for (const c of t7.conferencia) {
+      assert.equal(c.imagem_confirma, true, c.id);
+      for (const k of ['sermao', 'localizacao', 'leitura_recebida', 'leitura_1883', 'pagina_1883_pdf', 'pagina_1883_impressa', 'regra']) assert.ok(c[k], `${c.id}: ${k}`);
+    }
+    // o registro bate com as decisões, cada troca está no texto uma vez e o trecho antigo saiu
+    const RD = ler('revisao-1883/registro-tomo4-d.json').itens;
+    assert.deepEqual(RD.map((r) => [r.id, r.acao, r.antes, r.depois]), tsv.map((c) => [c[0], 'S', c[2], c[3]]));
+    for (const r of RD) {
+      assert.equal(texto(r.codigo).split(r.depois).length, 2, `${r.id}: aplicado uma vez`);
+      assert.ok(!texto(r.codigo).includes(r.antes), `${r.id}: trecho antigo fora do texto`);
+    }
+    // v71: a referência da epígrafe é a de 1883 (V12), na terceira linha do bloco; o resto do bloco é o da 1C2-06
+    const ep71 = texto('v71').split('\n@epigrafe\n')[1].split('\n\n')[0].split('\n');
+    const EP71 = ler('revisao-1883/epigrafes-tomo4.json').itens.find((i) => i.sermao === 'v71');
+    assert.deepEqual(ep71, [...EP71.decisao.depois.slice(0, 2), '(Lévit., xix, 2.)']);
+    assert.equal(EP71.evidencia_1883.leitura[2], '(Lévit., xix, 2.)');
+    assert.match(REG.decisoes.find((d) => d.id === 'V12').estado, /^aplicada na 1C2-07/);
+    // v76-b016: reservado na 1C2-05 (R → 1C2-07) e aplicado aqui; v77-s018: fora da passada de pontuação (V13)
+    assert.match(fs.readFileSync(path.join(V, 'revisao-1883', 'decisoes-tomo4-b.tsv'), 'utf8'), /^v76-b016\tR\t1C2-07/m);
+    assert.match(REG.etapas.etapa_1.passada_de_pontuacao.nao_inclui, /^v77-s018/);
+    assert.ok(texto('v76').includes('la parole (divine), ô qu’elle est belle'));
+    assert.ok(texto('v77').includes('service d’un voisin, se prêtera à tout'));
+  });
+
   test('registro: Etapa 0 concluída, Etapa 1 em andamento e nada publicado', () => {
     assert.equal(REG.etapas.etapa_0.estado, 'concluída');
     assert.match(REG.etapas.etapa_1.estado, /em andamento/);
@@ -711,13 +760,14 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.match(T2.situacao, /^Iniciada em 2026-12-12/);
     assert.equal(T2.andamento[0].tarefa, '1C2-01');
     assert.equal(T2.andamento[0].estado, 'concluída');
-    // nenhuma tarefa além das autorizadas (1C2-01 a 1C2-06) foi iniciada
-    assert.deepEqual(T2.andamento.map((a) => a.tarefa), ['1C2-01', '1C2-02', '1C2-03', '1C2-04', '1C2-05', '1C2-06']);
+    // nenhuma tarefa além das autorizadas (1C2-01 a 1C2-07) foi iniciada
+    assert.deepEqual(T2.andamento.map((a) => a.tarefa), ['1C2-01', '1C2-02', '1C2-03', '1C2-04', '1C2-05', '1C2-06', '1C2-07']);
     assert.equal(T2.andamento[1].estado, 'concluída');
-    // V12: decidida para a 1C2-07, ainda não aplicada (v71 continua como no texto de trabalho)
+    // V12: decidida para a 1C2-07 e aplicada nela (antes, v71 continuava como no texto de trabalho)
     const v12 = REG.decisoes.find((d) => d.id === 'V12');
     assert.match(v12.decisao, /«\(Lévit\., xix, 2\.\)»/);
-    assert.equal(v12.estado, 'decidida, não aplicada');
+    if (APLICADA_1C2_07()) assert.match(v12.estado, /^aplicada na 1C2-07/);
+    else assert.equal(v12.estado, 'decidida, não aplicada');
     assert.deepEqual(T2.decisoes_registradas.map((d) => [d.tarefa, d.decisao]), [['1C2-07', 'V12'], ['1C2-03', 'V13'], ['1C2-03', 'V14'], ['1C2-06', 'V15'], ['1C2-06', 'V17'], ['1C2-13', 'V18'], ['1C2-06', 'V19']]);
     for (const id of ['V2', 'V3', 'V4', 'V5', 'V6', 'V7', 'V8', 'V9', 'V10', 'V11', 'V12', 'V13', 'V14', 'V15', 'V16', 'V17', 'V18', 'V19']) assert.ok(REG.decisoes.some((d) => d.id === id), id);
     const indice = JSON.parse(fs.readFileSync(path.join(RAIZ, 'dados', 'homilias', 'indice.json'), 'utf8'));

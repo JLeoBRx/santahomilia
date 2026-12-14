@@ -20,6 +20,8 @@ para as 5 dos inéditos; v85 não tem epígrafe).
   python3 epigrafes_1883.py aplicado [origem]
       confere que as epígrafes de <origem> (padrão: frances/) estão aplicadas como no registro: bloco @epigrafe
       logo depois do @cabecalho, igual a decisao.depois, e o @cabecalho sem as linhas de forma_recebida.
+      As trocas registradas depois da 1C2-06 num bloco @epigrafe (registro-tomo4-d.json, 1C2-07: a referência
+      de v71 pela V12) entram no esperado.
 """
 import difflib
 import json
@@ -145,8 +147,28 @@ def simular(origem, destino):
     print('epígrafes simuladas: %d (em %s)' % (len(reg['itens']), destino))
 
 
+# trocas registradas depois da 1C2-06 que podem tocar um bloco @epigrafe
+REVISOES_POSTERIORES = ['registro-tomo4-d.json']
+
+
+def esperado(it):
+    """decisao.depois com as trocas posteriores registradas para o bloco @epigrafe do sermão"""
+    linhas = list(it['decisao']['depois'])
+    for nome in REVISOES_POSTERIORES:
+        arq = os.path.join(V, 'revisao-1883', nome)
+        if not os.path.exists(arq):
+            continue
+        for r in json.load(open(arq, encoding='utf-8'))['itens']:
+            if r['codigo'] == it['sermao'] and r['bloco'] == '@epigrafe' and r['antes'] != r['depois']:
+                achadas = [i for i, l in enumerate(linhas) if r['antes'] in l]
+                assert len(achadas) == 1, '%s: %s fora da epígrafe registrada' % (it['sermao'], r['id'])
+                linhas[achadas[0]] = linhas[achadas[0]].replace(r['antes'], r['depois'])
+    return linhas
+
+
 def conferir_aplicado(origem):
-    """-> lista de problemas: as epígrafes de <origem> estão como o registro manda depois da aplicação"""
+    """-> lista de problemas: as epígrafes de <origem> estão como o registro manda depois da aplicação
+    (com as trocas posteriores registradas, ver esperado())"""
     reg = registro()
     erros = []
     for it in reg['itens']:
@@ -157,8 +179,8 @@ def conferir_aplicado(origem):
         if len(k) != 1 or len(e) != 1 or e[0] != k[0] + 1:
             erros.append('%s: bloco @epigrafe ausente, repetido ou fora do lugar' % cod)
             continue
-        if partes[e[0]].split('\n')[1:] != it['decisao']['depois']:
-            erros.append('%s: bloco @epigrafe diferente de decisao.depois' % cod)
+        if partes[e[0]].split('\n')[1:] != esperado(it):
+            erros.append('%s: bloco @epigrafe diferente de decisao.depois (com as trocas posteriores registradas)' % cod)
         cab = partes[k[0]].split('\n')[1:]
         if cab[-len(it['forma_recebida']):] == it['forma_recebida']:
             erros.append('%s: o @cabecalho ainda termina com forma_recebida' % cod)
