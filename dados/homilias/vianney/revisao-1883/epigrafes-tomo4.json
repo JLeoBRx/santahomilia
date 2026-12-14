@@ -1,0 +1,986 @@
+{
+ "_leia": [
+  "Tarefa 1C2-06 (fase de conferência e decisão): as epígrafes do tomo 4 passam do @cabecalho para um bloco @epigrafe próprio, como nos tomos 1 a 3.",
+  "V15 para as 16 de 1883 (v64–v79): palavras e pontuação de 1883, conferidas na imagem; maiúsculas do padrão dos tomos 1 a 3; a referência de v71 fica para a 1C2-07 (V12). V19 para as 5 dos inéditos (v80–v84): só maiúsculas e linhas; v85 não tem epígrafe.",
+  "\"forma_recebida\" são as linhas do @cabecalho como estão no texto de trabalho antes da 1C2-06 (forma original, citada pela 1C2-10, V4). \"depois\" são as linhas do bloco @epigrafe: latim, francês, referência.",
+  "\"mudancas_de_1883\": diferenças de palavras, pontuação ou espaçamento que vêm de 1883 (fora as maiúsculas e a junção das linhas). \"ortografia_mantida_V11\": formas do texto de trabalho que diferem de 1883 só na ortografia e não mudam.",
+  "Fase de conferência: nada aplicado. A simulação (ferramentas/homilias/vianney/epigrafes_1883.py simular) refaz os blocos numa cópia e confere que só mudam as maiúsculas, as linhas e o que está em mudancas_de_1883."
+ ],
+ "sem_epigrafe": [
+  {
+   "sermao": "v85",
+   "motivo": "o cabeçalho é só «SERMON / SUR LES INDULGENCES»: não tem epígrafe; nada é criado (V19)"
+  }
+ ],
+ "itens": [
+  {
+   "sermao": "v64",
+   "origem": "edição de 1883 (V15)",
+   "localizacao": "@cabecalho, últimas 7 linhas (depois de: 3 MAI / INVENTION DE LA SAINTE CROIX / SUR LA CROIX)",
+   "forma_recebida": [
+    "COMPLACUIT RECONCILIARE OMNIA IN IPSUM, PACIFICANS PER",
+    "SANGUINEM CRUCIS EJUS, SIVE QUÆ IN TERRIS , SIVE QUÆ IN CÆLIS",
+    "SUNT.",
+    "IL A PLU À DIEU DE RÉCONCILIER TOUT PAR JÉSUS-CHRIST ET EN",
+    "LUI, PACIFIANT PAR LE SANG DE SA CROIX CE QUI EST, SOIT SUR",
+    "LA TERRE, SOIT DANS LES CIEUX.",
+    "(S. PAUL AUX COLOSS., I, 20.)"
+   ],
+   "evidencia_1883": {
+    "pagina_1883_pdf": 9,
+    "pagina_1883_impressa": 1,
+    "leitura": [
+     "Complacuit reconciliare omnia in ipsum, pacificans per sanguinem crucis ejus, sive quæ in terris, sive quæ in cœlis sunt.",
+     "Il a plu à Dieu de réconcilier tout par Jésus-Christ et en lui, pacifiant par le sang de sa croix ce qui est, soit sur la terre, soit dans les cieux.",
+     "(S. Paul aux Coloss., i, 20.)"
+    ],
+    "nota": "leitura conferida na imagem da página (números romanos do capítulo em versalete, transcritos em minúscula, como na V12)"
+   },
+   "decisao": {
+    "acao": "bloco @epigrafe",
+    "depois": [
+     "Complacuit reconciliare omnia in ipsum, pacificans per sanguinem crucis ejus, sive quæ in terris, sive quæ in cælis sunt.",
+     "Il a plu à Dieu de réconcilier tout par Jésus-Christ et en lui, pacifiant par le sang de sa croix ce qui est, soit sur la terre, soit dans les cieux.",
+     "(S. Paul aux Coloss., I, 20.)"
+    ],
+    "muda_o_texto": true
+   },
+   "mudancas_de_1883": [
+    {
+     "de": "TERRIS ,",
+     "para": "terris,",
+     "tipo": "espaço",
+     "motivo": "sem espaço antes da vírgula, como em 1883"
+    }
+   ],
+   "ortografia_mantida_V11": [
+    {
+     "texto": "cælis",
+     "em_1883": "cœlis",
+     "tipo": "ligadura (æ no texto, œ em 1883)"
+    }
+   ],
+   "observacoes": [],
+   "justificativa": "V15: bloco próprio, como nos tomos 1 a 3; palavras e pontuação de 1883 conferidas na imagem; maiúsculas do padrão dos tomos 1 a 3 (iniciais de frase e de fala, nomes próprios e de Deus como em 1883, que segue esse padrão; números romanos em maiúsculas; abreviatura com inicial maiúscula); particularidades ortográficas (ligaduras, acentos que não distinguem palavras) ficam como no texto de trabalho (V11); espaçamento do projeto (espaço antes de ; : ? !).",
+   "recorte": {
+    "pagina_pdf": 9,
+    "caixa_no_pdf": [
+     0,
+     343,
+     460.22900390625,
+     578
+    ]
+   }
+  },
+  {
+   "sermao": "v65",
+   "origem": "edição de 1883 (V15)",
+   "localizacao": "@cabecalho, últimas 3 linhas (depois de: 24 JUIN / FÊTE DE SAINT JEAN-BAPTISTE)",
+   "forma_recebida": [
+    "MIRABILIS DEUS IN SANCTIS SUIS.",
+    "DIEU EST ADMIRABLE DANS SES SAINTS.",
+    "(PS. LXVII, 36.)"
+   ],
+   "evidencia_1883": {
+    "pagina_1883_pdf": 29,
+    "pagina_1883_impressa": 21,
+    "leitura": [
+     "Mirabilis Deus in sanctis suis.",
+     "Dieu est admirable dans ses saints.",
+     "(Ps. lxvii, 36.)"
+    ],
+    "nota": "leitura conferida na imagem da página (números romanos do capítulo em versalete, transcritos em minúscula, como na V12)"
+   },
+   "decisao": {
+    "acao": "bloco @epigrafe",
+    "depois": [
+     "Mirabilis Deus in sanctis suis.",
+     "Dieu est admirable dans ses saints.",
+     "(Ps. LXVII, 36.)"
+    ],
+    "muda_o_texto": true
+   },
+   "mudancas_de_1883": [],
+   "ortografia_mantida_V11": [],
+   "observacoes": [],
+   "justificativa": "V15: bloco próprio, como nos tomos 1 a 3; palavras e pontuação de 1883 conferidas na imagem; maiúsculas do padrão dos tomos 1 a 3 (iniciais de frase e de fala, nomes próprios e de Deus como em 1883, que segue esse padrão; números romanos em maiúsculas; abreviatura com inicial maiúscula); particularidades ortográficas (ligaduras, acentos que não distinguem palavras) ficam como no texto de trabalho (V11); espaçamento do projeto (espaço antes de ; : ? !).",
+   "recorte": {
+    "pagina_pdf": 29,
+    "caixa_no_pdf": [
+     0,
+     108,
+     460.22900390625,
+     343
+    ]
+   }
+  },
+  {
+   "sermao": "v66",
+   "origem": "edição de 1883 (V15)",
+   "localizacao": "@cabecalho, últimas 5 linhas (depois de: 1er  AOUT / SUR LE MARTYRE DES MACHABÉES[^1])",
+   "forma_recebida": [
+    "PARATI SUMUS MORI, MAGIS QUAM PATRIAS DEI LEGES",
+    "PRÆVARICARI.",
+    "NOUS SOMMES PRÊTS À MOURIR PLUTÔT QUE DE VIOLER LA LOI",
+    "DE DIEU ET DE NOTRE PAYS.",
+    "(II L. DES MACHABÉES, vii, 2 )"
+   ],
+   "evidencia_1883": {
+    "pagina_1883_pdf": 49,
+    "pagina_1883_impressa": 41,
+    "leitura": [
+     "Parati sumus mori, magis quam patrias Dei leges prævaricari.",
+     "Nous sommes prêts à mourir plutôt que de violer la loi de Dieu et de notre pays.",
+     "(II L. des Machabées, vii, 2.)"
+    ],
+    "nota": "leitura conferida na imagem da página (números romanos do capítulo em versalete, transcritos em minúscula, como na V12)"
+   },
+   "decisao": {
+    "acao": "bloco @epigrafe",
+    "depois": [
+     "Parati sumus mori, magis quam patrias Dei leges prævaricari.",
+     "Nous sommes prêts à mourir plutôt que de violer la loi de Dieu et de notre pays.",
+     "(II L. des Machabées, VII, 2.)"
+    ],
+    "muda_o_texto": true
+   },
+   "mudancas_de_1883": [
+    {
+     "de": "2 )",
+     "para": "2.)",
+     "tipo": "pontuação",
+     "motivo": "ponto depois do número do versículo, sem espaço antes do parêntese, como em 1883"
+    }
+   ],
+   "ortografia_mantida_V11": [],
+   "observacoes": [],
+   "justificativa": "V15: bloco próprio, como nos tomos 1 a 3; palavras e pontuação de 1883 conferidas na imagem; maiúsculas do padrão dos tomos 1 a 3 (iniciais de frase e de fala, nomes próprios e de Deus como em 1883, que segue esse padrão; números romanos em maiúsculas; abreviatura com inicial maiúscula); particularidades ortográficas (ligaduras, acentos que não distinguem palavras) ficam como no texto de trabalho (V11); espaçamento do projeto (espaço antes de ; : ? !).",
+   "recorte": {
+    "pagina_pdf": 49,
+    "caixa_no_pdf": [
+     0,
+     149,
+     460.22900390625,
+     384
+    ]
+   }
+  },
+  {
+   "sermao": "v67",
+   "origem": "edição de 1883 (V15)",
+   "localizacao": "@cabecalho, últimas 4 linhas (depois de: 15 AOUT / FÊTE DE L’ASSOMPTION DE LA STE VIERGE / Sur les grandeurs de Marie[^1].)",
+   "forma_recebida": [
+    "QUIA RESPEXIT HUMILITATEM ANCILLÆ SUÆ.",
+    "PARCE QUE LE SEIGNEUR A REGARDÉ LA BASSESSE DE SA",
+    "SERVANTE.",
+    "(S. LUC, I, 48.)"
+   ],
+   "evidencia_1883": {
+    "pagina_1883_pdf": 69,
+    "pagina_1883_impressa": 61,
+    "leitura": [
+     "Quia respexit humilitatem ancillæ suæ.",
+     "Parce que le Seigneur a regardé la bassesse de sa servante.",
+     "(S. Luc, i, 48.)"
+    ],
+    "nota": "leitura conferida na imagem da página (números romanos do capítulo em versalete, transcritos em minúscula, como na V12)"
+   },
+   "decisao": {
+    "acao": "bloco @epigrafe",
+    "depois": [
+     "Quia respexit humilitatem ancillæ suæ.",
+     "Parce que le Seigneur a regardé la bassesse de sa servante.",
+     "(S. Luc, I, 48.)"
+    ],
+    "muda_o_texto": true
+   },
+   "mudancas_de_1883": [],
+   "ortografia_mantida_V11": [],
+   "observacoes": [],
+   "justificativa": "V15: bloco próprio, como nos tomos 1 a 3; palavras e pontuação de 1883 conferidas na imagem; maiúsculas do padrão dos tomos 1 a 3 (iniciais de frase e de fala, nomes próprios e de Deus como em 1883, que segue esse padrão; números romanos em maiúsculas; abreviatura com inicial maiúscula); particularidades ortográficas (ligaduras, acentos que não distinguem palavras) ficam como no texto de trabalho (V11); espaçamento do projeto (espaço antes de ; : ? !).",
+   "recorte": {
+    "pagina_pdf": 69,
+    "caixa_no_pdf": [
+     0,
+     153,
+     460.22900390625,
+     388
+    ]
+   }
+  },
+  {
+   "sermao": "v68",
+   "origem": "edição de 1883 (V15)",
+   "localizacao": "@cabecalho, últimas 3 linhas (depois de: 8 SEPTEMBRE / FÊTE DE LA NATIVITÉ DE LA STE VIERGE)",
+   "forma_recebida": [
+    "DE QUA NATUS EST JESUS.",
+    "C’EST DE MARIE QU’IL NOUS EST NÉ UN SAUVEUR.",
+    "(S. MATTH., I, !6.)"
+   ],
+   "evidencia_1883": {
+    "pagina_1883_pdf": 87,
+    "pagina_1883_impressa": 79,
+    "leitura": [
+     "De qua natus est Jesus.",
+     "C’est de Marie qu’il nous est né un Sauveur.",
+     "(S. Matth., i, 16.)"
+    ],
+    "nota": "leitura conferida na imagem da página (números romanos do capítulo em versalete, transcritos em minúscula, como na V12)"
+   },
+   "decisao": {
+    "acao": "bloco @epigrafe",
+    "depois": [
+     "De qua natus est Jesus.",
+     "C’est de Marie qu’il nous est né un Sauveur.",
+     "(S. Matth., I, 16.)"
+    ],
+    "muda_o_texto": true
+   },
+   "mudancas_de_1883": [
+    {
+     "de": "!6",
+     "para": "16",
+     "tipo": "número estragado no texto",
+     "motivo": "«!6» do texto de trabalho; 1883 imprime 16"
+    }
+   ],
+   "ortografia_mantida_V11": [],
+   "observacoes": [],
+   "justificativa": "V15: bloco próprio, como nos tomos 1 a 3; palavras e pontuação de 1883 conferidas na imagem; maiúsculas do padrão dos tomos 1 a 3 (iniciais de frase e de fala, nomes próprios e de Deus como em 1883, que segue esse padrão; números romanos em maiúsculas; abreviatura com inicial maiúscula); particularidades ortográficas (ligaduras, acentos que não distinguem palavras) ficam como no texto de trabalho (V11); espaçamento do projeto (espaço antes de ; : ? !).",
+   "recorte": {
+    "pagina_pdf": 87,
+    "caixa_no_pdf": [
+     0,
+     91,
+     460.22900390625,
+     326
+    ]
+   }
+  },
+  {
+   "sermao": "v69",
+   "origem": "edição de 1883 (V15)",
+   "localizacao": "@cabecalho, últimas 4 linhas (depois de: PREMIER DIMANCHE D’OCTOBRE / FÊTE DU SAINT ROSAIRE)",
+   "forma_recebida": [
+    "DICIT DISCIPULO : ECCE MATER TUA.",
+    "JÉSUS DIT AU DISCIPLE QU’IL AIMAIT : MON FILS, VOILÀ VOTRE",
+    "MÈRE.",
+    "(S. JEAN, XIX, 27.)"
+   ],
+   "evidencia_1883": {
+    "pagina_1883_pdf": 105,
+    "pagina_1883_impressa": 97,
+    "leitura": [
+     "Dicit discipulo : Ecce mater tua.",
+     "Jésus dit au disciple qu’il aimait : Mon fils, voilà votre Mère.",
+     "(S. Jean, xix, 27.)"
+    ],
+    "nota": "leitura conferida na imagem da página (números romanos do capítulo em versalete, transcritos em minúscula, como na V12)"
+   },
+   "decisao": {
+    "acao": "bloco @epigrafe",
+    "depois": [
+     "Dicit discipulo : Ecce mater tua.",
+     "Jésus dit au disciple qu’il aimait : Mon fils, voilà votre Mère.",
+     "(S. Jean, XIX, 27.)"
+    ],
+    "muda_o_texto": true
+   },
+   "mudancas_de_1883": [],
+   "ortografia_mantida_V11": [],
+   "observacoes": [],
+   "justificativa": "V15: bloco próprio, como nos tomos 1 a 3; palavras e pontuação de 1883 conferidas na imagem; maiúsculas do padrão dos tomos 1 a 3 (iniciais de frase e de fala, nomes próprios e de Deus como em 1883, que segue esse padrão; números romanos em maiúsculas; abreviatura com inicial maiúscula); particularidades ortográficas (ligaduras, acentos que não distinguem palavras) ficam como no texto de trabalho (V11); espaçamento do projeto (espaço antes de ; : ? !).",
+   "recorte": {
+    "pagina_pdf": 105,
+    "caixa_no_pdf": [
+     0,
+     106,
+     460.22900390625,
+     341
+    ]
+   }
+  },
+  {
+   "sermao": "v70",
+   "origem": "edição de 1883 (V15)",
+   "localizacao": "@cabecalho, últimas 5 linhas (depois de: 2 OCTOBRE / FÊTE DES SAINTS ANGES GARDIENS)",
+   "forma_recebida": [
+    "ANGELI EORUM IN COELIS SEMPER VIDENT FACIEM PATRIS MEIS",
+    "QUI IN COELIS EST.",
+    "LES ANGES DE CES PETITS ENFANTS VOIENT SANS CESSE LA FACE",
+    "DE MON PÈRE CÉLESTE.",
+    "(S. MATTH., XVIII, 10. )"
+   ],
+   "evidencia_1883": {
+    "pagina_1883_pdf": 123,
+    "pagina_1883_impressa": 115,
+    "leitura": [
+     "Angeli eorum in cœlis semper vident faciem Patris mei, qui in cœlis est.",
+     "Les anges de ces petits enfants voient sans cesse la face de mon Père céleste.",
+     "(S. Matth., xviii, 10.)"
+    ],
+    "nota": "leitura conferida na imagem da página (números romanos do capítulo em versalete, transcritos em minúscula, como na V12)"
+   },
+   "decisao": {
+    "acao": "bloco @epigrafe",
+    "depois": [
+     "Angeli eorum in coelis semper vident faciem Patris mei, qui in coelis est.",
+     "Les anges de ces petits enfants voient sans cesse la face de mon Père céleste.",
+     "(S. Matth., XVIII, 10.)"
+    ],
+    "muda_o_texto": true
+   },
+   "mudancas_de_1883": [
+    {
+     "de": "MEIS",
+     "para": "mei,",
+     "tipo": "palavra e pontuação",
+     "motivo": "1883 imprime «mei,»: o texto de trabalho tem «MEIS» sem a vírgula"
+    },
+    {
+     "de": "10. )",
+     "para": "10.)",
+     "tipo": "espaço",
+     "motivo": "sem espaço antes do parêntese, como em 1883"
+    }
+   ],
+   "ortografia_mantida_V11": [
+    {
+     "texto": "coelis",
+     "em_1883": "cœlis",
+     "tipo": "ligadura (oe no texto, œ em 1883), duas vezes"
+    }
+   ],
+   "observacoes": [],
+   "justificativa": "V15: bloco próprio, como nos tomos 1 a 3; palavras e pontuação de 1883 conferidas na imagem; maiúsculas do padrão dos tomos 1 a 3 (iniciais de frase e de fala, nomes próprios e de Deus como em 1883, que segue esse padrão; números romanos em maiúsculas; abreviatura com inicial maiúscula); particularidades ortográficas (ligaduras, acentos que não distinguem palavras) ficam como no texto de trabalho (V11); espaçamento do projeto (espaço antes de ; : ? !).",
+   "recorte": {
+    "pagina_pdf": 123,
+    "caixa_no_pdf": [
+     0,
+     128,
+     460.22900390625,
+     363
+    ]
+   }
+  },
+  {
+   "sermao": "v71",
+   "origem": "edição de 1883 (V15)",
+   "localizacao": "@cabecalho, últimas 3 linhas (depois de: 1er  NOVEMBRE / FÊTE DE TOUS LES SAINTS / (PREMIER SERMON) / Sur la Sainteté)",
+   "forma_recebida": [
+    "SANCTI ESTOTE, QUIA EGO SANCTUS SUM.",
+    "SOYEZ SAINTS, PARCE QUE JE SUIS SAINT.",
+    "(LÉVIT., XIXX, 2.)"
+   ],
+   "evidencia_1883": {
+    "pagina_1883_pdf": 143,
+    "pagina_1883_impressa": 135,
+    "leitura": [
+     "Sancti estote, quia ego Sanctus sum.",
+     "Soyez saint, parce que je suis saint.",
+     "(Lévit., xix, 2.)"
+    ],
+    "nota": "leitura conferida na imagem da página (números romanos do capítulo em versalete, transcritos em minúscula, como na V12)"
+   },
+   "decisao": {
+    "acao": "bloco @epigrafe",
+    "depois": [
+     "Sancti estote, quia ego Sanctus sum.",
+     "Soyez saint, parce que je suis saint.",
+     "(LÉVIT., XIXX, 2.)"
+    ],
+    "muda_o_texto": true
+   },
+   "mudancas_de_1883": [
+    {
+     "de": "SAINTS",
+     "para": "saint",
+     "tipo": "palavra",
+     "motivo": "1883 imprime «Soyez saint» (singular), como no corpo do sermão (v71-001, 1C2-03)"
+    }
+   ],
+   "ortografia_mantida_V11": [],
+   "observacoes": [
+    "A linha da referência passa para o bloco sem mudança: a V12 restaura «(Lévit., xix, 2.)» na 1C2-07."
+   ],
+   "justificativa": "V15: bloco próprio, como nos tomos 1 a 3; palavras e pontuação de 1883 conferidas na imagem; maiúsculas do padrão dos tomos 1 a 3 (iniciais de frase e de fala, nomes próprios e de Deus como em 1883, que segue esse padrão; números romanos em maiúsculas; abreviatura com inicial maiúscula); particularidades ortográficas (ligaduras, acentos que não distinguem palavras) ficam como no texto de trabalho (V11); espaçamento do projeto (espaço antes de ; : ? !).",
+   "recorte": {
+    "pagina_pdf": 143,
+    "caixa_no_pdf": [
+     0,
+     149,
+     460.22900390625,
+     384
+    ]
+   }
+  },
+  {
+   "sermao": "v72",
+   "origem": "edição de 1883 (V15)",
+   "localizacao": "@cabecalho, últimas 3 linhas (depois de: DEUXIÈME SERMON / POUR LA / FÊTE DE TOUS LES SAINTS / Sur le culte des Saints et des saintes Images)",
+   "forma_recebida": [
+    "MIRABILIS DEUS IN SANCTIS SUIS.",
+    "DIEU EST ADMIRABLE DANS SES SAINTS.",
+    "(PS. LXVII, 36)"
+   ],
+   "evidencia_1883": {
+    "pagina_1883_pdf": 157,
+    "pagina_1883_impressa": 149,
+    "leitura": [
+     "Mirabilis Deus in sanctis suis.",
+     "Dieu est admirable dans ses saints.",
+     "(Ps. lxvii, 36.)"
+    ],
+    "nota": "leitura conferida na imagem da página (números romanos do capítulo em versalete, transcritos em minúscula, como na V12)"
+   },
+   "decisao": {
+    "acao": "bloco @epigrafe",
+    "depois": [
+     "Mirabilis Deus in sanctis suis.",
+     "Dieu est admirable dans ses saints.",
+     "(Ps. LXVII, 36.)"
+    ],
+    "muda_o_texto": true
+   },
+   "mudancas_de_1883": [
+    {
+     "de": "36)",
+     "para": "36.)",
+     "tipo": "pontuação",
+     "motivo": "ponto depois do número do versículo, como em 1883"
+    }
+   ],
+   "ortografia_mantida_V11": [],
+   "observacoes": [],
+   "justificativa": "V15: bloco próprio, como nos tomos 1 a 3; palavras e pontuação de 1883 conferidas na imagem; maiúsculas do padrão dos tomos 1 a 3 (iniciais de frase e de fala, nomes próprios e de Deus como em 1883, que segue esse padrão; números romanos em maiúsculas; abreviatura com inicial maiúscula); particularidades ortográficas (ligaduras, acentos que não distinguem palavras) ficam como no texto de trabalho (V11); espaçamento do projeto (espaço antes de ; : ? !).",
+   "recorte": {
+    "pagina_pdf": 157,
+    "caixa_no_pdf": [
+     0,
+     199,
+     460.22900390625,
+     434
+    ]
+   }
+  },
+  {
+   "sermao": "v73",
+   "origem": "edição de 1883 (V15)",
+   "localizacao": "@cabecalho, últimas 4 linhas (depois de: 2 NOVEMBRE / COMMÉMORATION DES MORTS / (PREMIER SERMON))",
+   "forma_recebida": [
+    "VENIL NOX, QUANDO NEMO POTEST OPERARI.",
+    "LA NUIT VIENT, PENDANT LAQUELLE PERSONNE NE PEUT PLUS",
+    "TRAVAILLER.",
+    "(S. JEAN, IX, 4.)"
+   ],
+   "evidencia_1883": {
+    "pagina_1883_pdf": 171,
+    "pagina_1883_impressa": 163,
+    "leitura": [
+     "Venit nox, quando nemo potest operari.",
+     "La nuit vient pendant laquelle personne ne peut plus travailler.",
+     "(S. Jean, ix, 4.)"
+    ],
+    "nota": "leitura conferida na imagem da página (números romanos do capítulo em versalete, transcritos em minúscula, como na V12)"
+   },
+   "decisao": {
+    "acao": "bloco @epigrafe",
+    "depois": [
+     "Venit nox, quando nemo potest operari.",
+     "La nuit vient pendant laquelle personne ne peut plus travailler.",
+     "(S. Jean, IX, 4.)"
+    ],
+    "muda_o_texto": true
+   },
+   "mudancas_de_1883": [
+    {
+     "de": "VENIL",
+     "para": "Venit",
+     "tipo": "palavra",
+     "motivo": "1883 imprime «Venit»"
+    },
+    {
+     "de": "VIENT,",
+     "para": "vient",
+     "tipo": "pontuação",
+     "motivo": "1883 não tem vírgula depois de «vient» (conferido em ampliação)"
+    }
+   ],
+   "ortografia_mantida_V11": [],
+   "observacoes": [],
+   "justificativa": "V15: bloco próprio, como nos tomos 1 a 3; palavras e pontuação de 1883 conferidas na imagem; maiúsculas do padrão dos tomos 1 a 3 (iniciais de frase e de fala, nomes próprios e de Deus como em 1883, que segue esse padrão; números romanos em maiúsculas; abreviatura com inicial maiúscula); particularidades ortográficas (ligaduras, acentos que não distinguem palavras) ficam como no texto de trabalho (V11); espaçamento do projeto (espaço antes de ; : ? !).",
+   "recorte": {
+    "pagina_pdf": 171,
+    "caixa_no_pdf": [
+     0,
+     140,
+     460.22900390625,
+     375
+    ]
+   }
+  },
+  {
+   "sermao": "v74",
+   "origem": "edição de 1883 (V15)",
+   "localizacao": "@cabecalho, últimas 5 linhas (depois de: AUTRE SERMON / POUR LE JOUR DES MORTS)",
+   "forma_recebida": [
+    "MISEREMINI MEI MISEREMINI MEI, SALTEM VOS AMICI MEI, QUIA",
+    "MANUS DOMINI TETIGIT ME.",
+    "AYEZ PITIÉ DE MOI, VOUS AU MOINS QUI ÊTES MES AMIS, CAR LA",
+    "MAIN DU SEIGNEUR S’APPESANTIT SUR MOI.",
+    "(JOB., IX, 2L.)"
+   ],
+   "evidencia_1883": {
+    "pagina_1883_pdf": 191,
+    "pagina_1883_impressa": 183,
+    "leitura": [
+     "Miseremini mei, miseremini mei, saltem vos amici mei, quia manus Domini tetigit me.",
+     "Ayez pitié de moi, vous au moins qui êtes mes amis, car la main du Seigneur s’appesantit sur moi.",
+     "(Job., ix, 21.)"
+    ],
+    "nota": "leitura conferida na imagem da página (números romanos do capítulo em versalete, transcritos em minúscula, como na V12)"
+   },
+   "decisao": {
+    "acao": "bloco @epigrafe",
+    "depois": [
+     "Miseremini mei, miseremini mei, saltem vos amici mei, quia manus Domini tetigit me.",
+     "Ayez pitié de moi, vous au moins qui êtes mes amis, car la main du Seigneur s’appesantit sur moi.",
+     "(Job., IX, 21.)"
+    ],
+    "muda_o_texto": true
+   },
+   "mudancas_de_1883": [
+    {
+     "de": "MEI MISEREMINI",
+     "para": "mei, miseremini",
+     "tipo": "pontuação",
+     "motivo": "1883 tem vírgula depois do primeiro «mei» (conferido em ampliação)"
+    },
+    {
+     "de": "2L",
+     "para": "21",
+     "tipo": "número estragado no texto",
+     "motivo": "«2L» do texto de trabalho; 1883 imprime 21"
+    }
+   ],
+   "ortografia_mantida_V11": [],
+   "observacoes": [],
+   "justificativa": "V15: bloco próprio, como nos tomos 1 a 3; palavras e pontuação de 1883 conferidas na imagem; maiúsculas do padrão dos tomos 1 a 3 (iniciais de frase e de fala, nomes próprios e de Deus como em 1883, que segue esse padrão; números romanos em maiúsculas; abreviatura com inicial maiúscula); particularidades ortográficas (ligaduras, acentos que não distinguem palavras) ficam como no texto de trabalho (V11); espaçamento do projeto (espaço antes de ; : ? !).",
+   "recorte": {
+    "pagina_pdf": 191,
+    "caixa_no_pdf": [
+     0,
+     153,
+     460.22900390625,
+     388
+    ]
+   }
+  },
+  {
+   "sermao": "v75",
+   "origem": "edição de 1883 (V15)",
+   "localizacao": "@cabecalho, últimas 6 linhas (depois de: SERMON / POUR LA FÊTE DU SAINT PATRON)",
+   "forma_recebida": [
+    "QUÆSIVI DE EIS VIRUM, QUI INTERPONERET SEPEM ET STARET",
+    "OPPOSITUM CONTRA ME PRO TERRA, NE DISSIPAREM EAM.",
+    "J’AI CHERCHÉ PARMI EUX UN HOMME QUI SE PRÉSENTÂT COMME",
+    "UN REMPART ENTRE MOI ET EUX, QUI S’OPPOSÂT À MOI POUR LA",
+    "DÉFENSE DE CETTE TERRE, AFIN QUE JE NE LA DÉTRUISE POINT.",
+    "(ÉZÉCH., xxii, 30.)"
+   ],
+   "evidencia_1883": {
+    "pagina_1883_pdf": 203,
+    "pagina_1883_impressa": 195,
+    "leitura": [
+     "Quæsivi de eis virum, qui interponeret sepem ; et staret oppositum contra me pro terra, ne dissiparem eam.",
+     "J’ai cherché parmi eux un homme qui se présentât comme un rempart entre moi et eux, qui s’opposât à moi pour la défense de cette terre, afin que je ne la détruise point.",
+     "(Ézech., xxii, 30.)"
+    ],
+    "nota": "leitura conferida na imagem da página (números romanos do capítulo em versalete, transcritos em minúscula, como na V12)"
+   },
+   "decisao": {
+    "acao": "bloco @epigrafe",
+    "depois": [
+     "Quæsivi de eis virum, qui interponeret sepem ; et staret oppositum contra me pro terra, ne dissiparem eam.",
+     "J’ai cherché parmi eux un homme qui se présentât comme un rempart entre moi et eux, qui s’opposât à moi pour la défense de cette terre, afin que je ne la détruise point.",
+     "(Ézéch., XXII, 30.)"
+    ],
+    "muda_o_texto": true
+   },
+   "mudancas_de_1883": [
+    {
+     "de": "SEPEM ET",
+     "para": "sepem ; et",
+     "tipo": "pontuação",
+     "motivo": "1883 tem ponto e vírgula depois de «sepem» (conferido em ampliação); espaço antes dele pelo espaçamento do projeto"
+    }
+   ],
+   "ortografia_mantida_V11": [
+    {
+     "texto": "Ézéch.",
+     "em_1883": "Ézech.",
+     "tipo": "acento que não distingue palavras (o texto tem «ÉZÉCH.»)"
+    }
+   ],
+   "observacoes": [],
+   "justificativa": "V15: bloco próprio, como nos tomos 1 a 3; palavras e pontuação de 1883 conferidas na imagem; maiúsculas do padrão dos tomos 1 a 3 (iniciais de frase e de fala, nomes próprios e de Deus como em 1883, que segue esse padrão; números romanos em maiúsculas; abreviatura com inicial maiúscula); particularidades ortográficas (ligaduras, acentos que não distinguem palavras) ficam como no texto de trabalho (V11); espaçamento do projeto (espaço antes de ; : ? !).",
+   "recorte": {
+    "pagina_pdf": 203,
+    "caixa_no_pdf": [
+     0,
+     207,
+     460.22900390625,
+     442
+    ]
+   }
+  },
+  {
+   "sermao": "v76",
+   "origem": "edição de 1883 (V15)",
+   "localizacao": "@cabecalho, últimas 5 linhas (depois de: SERMON / POUR LA FÊTE DE LA DÉDICACE / Du respect que l’on doit avoir dans les églises)",
+   "forma_recebida": [
+    "ET INTRAVIT JESUS IN TEMPLUM DEI, ET EJICIEBAT OMNES",
+    "VENDENTES ET EMENTES IN TEMPLO.",
+    "JÉSUS ENTRA DANS LE TEMPLE, IL EN CHASSA TOUS CEUX QUI",
+    "VENDAIENT ET ACHETAIENT.",
+    "(S. MATTH., XXI, !2.)"
+   ],
+   "evidencia_1883": {
+    "pagina_1883_pdf": 223,
+    "pagina_1883_impressa": 215,
+    "leitura": [
+     "Et intravit Jesus in templum Dei, et ejiciebat omnes vendentes et ementes in templo.",
+     "Jésus entra dans le temple, il en chassa tous ceux qui vendaient et achetaient.",
+     "(S. Matth., xxi, 12.)"
+    ],
+    "nota": "leitura conferida na imagem da página (números romanos do capítulo em versalete, transcritos em minúscula, como na V12)"
+   },
+   "decisao": {
+    "acao": "bloco @epigrafe",
+    "depois": [
+     "Et intravit Jesus in templum Dei, et ejiciebat omnes vendentes et ementes in templo.",
+     "Jésus entra dans le temple, il en chassa tous ceux qui vendaient et achetaient.",
+     "(S. Matth., XXI, 12.)"
+    ],
+    "muda_o_texto": true
+   },
+   "mudancas_de_1883": [
+    {
+     "de": "!2",
+     "para": "12",
+     "tipo": "número estragado no texto",
+     "motivo": "«!2» do texto de trabalho; 1883 imprime 12"
+    }
+   ],
+   "ortografia_mantida_V11": [],
+   "observacoes": [],
+   "justificativa": "V15: bloco próprio, como nos tomos 1 a 3; palavras e pontuação de 1883 conferidas na imagem; maiúsculas do padrão dos tomos 1 a 3 (iniciais de frase e de fala, nomes próprios e de Deus como em 1883, que segue esse padrão; números romanos em maiúsculas; abreviatura com inicial maiúscula); particularidades ortográficas (ligaduras, acentos que não distinguem palavras) ficam como no texto de trabalho (V11); espaçamento do projeto (espaço antes de ; : ? !).",
+   "recorte": {
+    "pagina_pdf": 223,
+    "caixa_no_pdf": [
+     0,
+     233,
+     460.22900390625,
+     468
+    ]
+   }
+  },
+  {
+   "sermao": "v77",
+   "origem": "edição de 1883 (V15)",
+   "localizacao": "@cabecalho, últimas 3 linhas (depois de: SERMON / SUR LA RELIGION)",
+   "forma_recebida": [
+    "DIXIT INSIPIENS IN CORDE SUO : NON EST DEUS.",
+    "L’IMPIE A DIT DANS SON CŒUR : NON, IL N’Y A POINT DE DIEU.",
+    "(PS. xiii, 1.)"
+   ],
+   "evidencia_1883": {
+    "pagina_1883_pdf": 243,
+    "pagina_1883_impressa": 235,
+    "leitura": [
+     "Dixit insipiens in corde suo : non est Deus.",
+     "L’impie a dit dans son cœur : Non, il n’y a point de Dieu.",
+     "(Ps., xiii, 1.)"
+    ],
+    "nota": "leitura conferida na imagem da página (números romanos do capítulo em versalete, transcritos em minúscula, como na V12)"
+   },
+   "decisao": {
+    "acao": "bloco @epigrafe",
+    "depois": [
+     "Dixit insipiens in corde suo : non est Deus.",
+     "L’impie a dit dans son cœur : Non, il n’y a point de Dieu.",
+     "(Ps., XIII, 1.)"
+    ],
+    "muda_o_texto": true
+   },
+   "mudancas_de_1883": [
+    {
+     "de": "PS. xiii",
+     "para": "Ps., XIII",
+     "tipo": "pontuação",
+     "motivo": "1883 tem vírgula depois de «Ps.» (conferido em ampliação)"
+    }
+   ],
+   "ortografia_mantida_V11": [],
+   "observacoes": [],
+   "justificativa": "V15: bloco próprio, como nos tomos 1 a 3; palavras e pontuação de 1883 conferidas na imagem; maiúsculas do padrão dos tomos 1 a 3 (iniciais de frase e de fala, nomes próprios e de Deus como em 1883, que segue esse padrão; números romanos em maiúsculas; abreviatura com inicial maiúscula); particularidades ortográficas (ligaduras, acentos que não distinguem palavras) ficam como no texto de trabalho (V11); espaçamento do projeto (espaço antes de ; : ? !).",
+   "recorte": {
+    "pagina_pdf": 243,
+    "caixa_no_pdf": [
+     0,
+     94,
+     460.22900390625,
+     329
+    ]
+   }
+  },
+  {
+   "sermao": "v78",
+   "origem": "edição de 1883 (V15)",
+   "localizacao": "@cabecalho, últimas 4 linhas (depois de: SERMON / SUR LA CONFIRMATION / Dispositions qu’il faut avoir pour recevoir ce / sacrement.)",
+   "forma_recebida": [
+    "DEUS DEDIT PIGNUS SPIRITUS IN CORDIBUS NOSTRIS.",
+    "DIEU NOUS A FAIT PART DE SON ESPRIT DIVIN QUI NOUS SERA LE",
+    "GAGE DE LA VIE ÉTERNELLE.",
+    "(II COR., I, 22. )"
+   ],
+   "evidencia_1883": {
+    "pagina_1883_pdf": 257,
+    "pagina_1883_impressa": 249,
+    "leitura": [
+     "Deus dedit pignus spiritus in cordibus nostris.",
+     "Dieu nous a fait part de son esprit divin qui nous sera le gage de la vie éternelle.",
+     "(II. Cor., i, 22.)"
+    ],
+    "nota": "leitura conferida na imagem da página (números romanos do capítulo em versalete, transcritos em minúscula, como na V12)"
+   },
+   "decisao": {
+    "acao": "bloco @epigrafe",
+    "depois": [
+     "Deus dedit pignus spiritus in cordibus nostris.",
+     "Dieu nous a fait part de son esprit divin qui nous sera le gage de la vie éternelle.",
+     "(II. Cor., I, 22.)"
+    ],
+    "muda_o_texto": true
+   },
+   "mudancas_de_1883": [
+    {
+     "de": "(II COR.",
+     "para": "(II. Cor.",
+     "tipo": "pontuação",
+     "motivo": "1883 tem ponto depois de «II» (conferido em ampliação)"
+    },
+    {
+     "de": "22. )",
+     "para": "22.)",
+     "tipo": "espaço",
+     "motivo": "sem espaço antes do parêntese, como em 1883"
+    }
+   ],
+   "ortografia_mantida_V11": [],
+   "observacoes": [],
+   "justificativa": "V15: bloco próprio, como nos tomos 1 a 3; palavras e pontuação de 1883 conferidas na imagem; maiúsculas do padrão dos tomos 1 a 3 (iniciais de frase e de fala, nomes próprios e de Deus como em 1883, que segue esse padrão; números romanos em maiúsculas; abreviatura com inicial maiúscula); particularidades ortográficas (ligaduras, acentos que não distinguem palavras) ficam como no texto de trabalho (V11); espaçamento do projeto (espaço antes de ; : ? !).",
+   "recorte": {
+    "pagina_pdf": 257,
+    "caixa_no_pdf": [
+     0,
+     192,
+     460.22900390625,
+     427
+    ]
+   }
+  },
+  {
+   "sermao": "v79",
+   "origem": "edição de 1883 (V15)",
+   "localizacao": "@cabecalho, últimas 6 linhas (depois de: SERMON / SUR L’EXTRÊME-ONCTION)",
+   "forma_recebida": [
+    "DOMINUS OPEM FERAT ILLI SUPER LECTUM DOLORIS EJUS :",
+    "UNVERSUM STRATUNM EJUS VERSASTI, IN INFIRMITATE EJUS.",
+    "LE SEIGNEUR PORTERA SECOURS AU MALADE SUR SON LIT DE",
+    "DOULEUR ; VOUS AVEZ, Ô DIEU, CHANGÉ SA COUCHE DANS SON",
+    "INFIRMITÉ.",
+    "(Ps. xl, 4.)"
+   ],
+   "evidencia_1883": {
+    "pagina_1883_pdf": 273,
+    "pagina_1883_impressa": 265,
+    "leitura": [
+     "Dominus opem ferat illi super lectum doloris ejus : universum stratum ejus versasti, in infirmitate ejus.",
+     "Le Seigneur portera secours au malade sur son lit de douleur ; vous avez, ô Dieu, changé sa couche dans son infirmité.",
+     "(Ps. xl, 4.)"
+    ],
+    "nota": "leitura conferida na imagem da página (números romanos do capítulo em versalete, transcritos em minúscula, como na V12)"
+   },
+   "decisao": {
+    "acao": "bloco @epigrafe",
+    "depois": [
+     "Dominus opem ferat illi super lectum doloris ejus : universum stratum ejus versasti, in infirmitate ejus.",
+     "Le Seigneur portera secours au malade sur son lit de douleur ; vous avez, ô Dieu, changé sa couche dans son infirmité.",
+     "(Ps. XL, 4.)"
+    ],
+    "muda_o_texto": true
+   },
+   "mudancas_de_1883": [
+    {
+     "de": "UNVERSUM STRATUNM",
+     "para": "universum stratum",
+     "tipo": "palavras",
+     "motivo": "1883 imprime «universum stratum»"
+    }
+   ],
+   "ortografia_mantida_V11": [],
+   "observacoes": [],
+   "justificativa": "V15: bloco próprio, como nos tomos 1 a 3; palavras e pontuação de 1883 conferidas na imagem; maiúsculas do padrão dos tomos 1 a 3 (iniciais de frase e de fala, nomes próprios e de Deus como em 1883, que segue esse padrão; números romanos em maiúsculas; abreviatura com inicial maiúscula); particularidades ortográficas (ligaduras, acentos que não distinguem palavras) ficam como no texto de trabalho (V11); espaçamento do projeto (espaço antes de ; : ? !).",
+   "recorte": {
+    "pagina_pdf": 273,
+    "caixa_no_pdf": [
+     0,
+     177,
+     460.22900390625,
+     412
+    ]
+   }
+  },
+  {
+   "sermao": "v80",
+   "origem": "sermão inédito, não existe em 1883 (V19)",
+   "localizacao": "@cabecalho, últimas 6 linhas (depois de: SERMONS INÉDITS[^1] / SERMON / SUR L’EXAMEN DE CONSCIENCE)",
+   "forma_recebida": [
+    "QUI ASCONDIT SCELERA SUA, NON DIRIGETUR : QUI AUTEM",
+    "CONFESSUS FUERIT ET RELIQUERIT EA, MISERICORDIAM CONSE-",
+    "QUETUR.",
+    "CELUI QUI CACHE SES PÉCHÉS SE PERDRA ; MAIS CELUI QUI LES",
+    "CONFESSE ET QUI S’EN RETIRE OBTIENDRA MISÉRICORDE.",
+    "(Prov. xxviii, 13.)"
+   ],
+   "evidencia_1883": null,
+   "decisao": {
+    "acao": "bloco @epigrafe",
+    "depois": [
+     "Qui ascondit scelera sua, non dirigetur : qui autem confessus fuerit et reliquerit ea, misericordiam conse-quetur.",
+     "Celui qui cache ses péchés se perdra ; mais celui qui les confesse et qui s’en retire obtiendra miséricorde.",
+     "(Prov. XXVIII, 13.)"
+    ],
+    "muda_o_texto": true
+   },
+   "mudancas_de_1883": [],
+   "ortografia_mantida_V11": [],
+   "observacoes": [
+    "O hífen de «CONSE-/QUETUR» (quebra de linha do texto de trabalho) fica, unido à linha seguinte: nos inéditos não há imagem de 1883 para conferir hífens (V16); registrado para a 1C3.",
+    "Numeral romano da referência em maiúsculas (xxviii → XXVIII), pelo padrão dos tomos 1 a 3."
+   ],
+   "justificativa": "V19: padronização editorial do projeto: bloco próprio e maiúsculas do padrão dos tomos 1 a 3, sem alterar palavras, formulação, pontuação ou conteúdo e sem correspondência com 1883 (o sermão não está em 1883). Só mudam as maiúsculas e a divisão das linhas.",
+   "recorte": null
+  },
+  {
+   "sermao": "v81",
+   "origem": "sermão inédito, não existe em 1883 (V19)",
+   "localizacao": "@cabecalho, últimas 6 linhas (depois de: SERMON / SUR LES QUALITÉS DE LA CONFESSION)",
+   "forma_recebida": [
+    "SURGAM, ET IBO AD PATREM MEUM, ET DICAM EI : PATER, PECCAVI",
+    "IN CŒLUM ET CORAM TE.",
+    "JE ME LÈVERAI, ET J’IRAI ME JETER AUX PIEDS DE MON PÈRE EN",
+    "LUI DISANT : MON PÈRE, J’AI PÉCHÉ CONTRE LE CIEL ET CONTRE",
+    "VOUS.",
+    "(S. LUC, XV, 18.)"
+   ],
+   "evidencia_1883": null,
+   "decisao": {
+    "acao": "bloco @epigrafe",
+    "depois": [
+     "Surgam, et ibo ad patrem meum, et dicam ei : Pater, peccavi in cœlum et coram te.",
+     "Je me lèverai, et j’irai me jeter aux pieds de mon père en lui disant : Mon père, j’ai péché contre le ciel et contre vous.",
+     "(S. Luc, XV, 18.)"
+    ],
+    "muda_o_texto": true
+   },
+   "mudancas_de_1883": [],
+   "ortografia_mantida_V11": [],
+   "observacoes": [
+    "«Pater» e «Mon père» com maiúscula por abrirem a fala depois dos dois-pontos; «patrem meum» e «mon père» (o pai da parábola) em minúscula."
+   ],
+   "justificativa": "V19: padronização editorial do projeto: bloco próprio e maiúsculas do padrão dos tomos 1 a 3, sem alterar palavras, formulação, pontuação ou conteúdo e sem correspondência com 1883 (o sermão não está em 1883). Só mudam as maiúsculas e a divisão das linhas.",
+   "recorte": null
+  },
+  {
+   "sermao": "v82",
+   "origem": "sermão inédito, não existe em 1883 (V19)",
+   "localizacao": "@cabecalho, últimas 3 linhas (depois de: SERMON / SUR LE PÉCHÉ MORTEL)",
+   "forma_recebida": [
+    "VŒ NOBIS, QUIA PECCAVIMUS.",
+    "MALHEUR À NOUS, PARCE QUE NOUS AVONS PÉCHÉ.",
+    "(LAMENT. V, 16.)"
+   ],
+   "evidencia_1883": null,
+   "decisao": {
+    "acao": "bloco @epigrafe",
+    "depois": [
+     "Vœ nobis, quia peccavimus.",
+     "Malheur à nous, parce que nous avons péché.",
+     "(Lament. V, 16.)"
+    ],
+    "muda_o_texto": true
+   },
+   "mudancas_de_1883": [],
+   "ortografia_mantida_V11": [],
+   "observacoes": [
+    "«Vœ» fica como está no texto de trabalho (a forma latina é «væ», como em v20): a V19 não permite alterar palavras dos inéditos; registrado."
+   ],
+   "justificativa": "V19: padronização editorial do projeto: bloco próprio e maiúsculas do padrão dos tomos 1 a 3, sem alterar palavras, formulação, pontuação ou conteúdo e sem correspondência com 1883 (o sermão não está em 1883). Só mudam as maiúsculas e a divisão das linhas.",
+   "recorte": null
+  },
+  {
+   "sermao": "v83",
+   "origem": "sermão inédito, não existe em 1883 (V19)",
+   "localizacao": "@cabecalho, últimas 3 linhas (depois de: SERMON / SUR LA COMMUNION INDIGNE)",
+   "forma_recebida": [
+    "ANIMA QUÆ PECCAVERIT, IPSA MORIETUR.",
+    "L’ÂME QUI PÉCHERA, MOURRA.",
+    "(EZ. XVIII, 6.)"
+   ],
+   "evidencia_1883": null,
+   "decisao": {
+    "acao": "bloco @epigrafe",
+    "depois": [
+     "Anima quæ peccaverit, ipsa morietur.",
+     "L’âme qui péchera, mourra.",
+     "(Ez. XVIII, 6.)"
+    ],
+    "muda_o_texto": true
+   },
+   "mudancas_de_1883": [],
+   "ortografia_mantida_V11": [],
+   "observacoes": [],
+   "justificativa": "V19: padronização editorial do projeto: bloco próprio e maiúsculas do padrão dos tomos 1 a 3, sem alterar palavras, formulação, pontuação ou conteúdo e sem correspondência com 1883 (o sermão não está em 1883). Só mudam as maiúsculas e a divisão das linhas.",
+   "recorte": null
+  },
+  {
+   "sermao": "v84",
+   "origem": "sermão inédito, não existe em 1883 (V19)",
+   "localizacao": "@cabecalho, últimas 5 linhas (depois de: SERMON / SUR LES DEVOIRS DES PARENTS)",
+   "forma_recebida": [
+    "PATRES, EDUCATE FILIOS VESTROS IN DISCIPLINA ET CORRECTIONE",
+    "DOMINI.",
+    "PÈRES ET MÈRES, ÉLEVEZ VOS ENFANTS EN LES INSTRUISANT ET",
+    "EN LES CORRIGEANT SELON LE SEIGNEUR.",
+    "(EPH., VI, 6.)"
+   ],
+   "evidencia_1883": null,
+   "decisao": {
+    "acao": "bloco @epigrafe",
+    "depois": [
+     "Patres, educate filios vestros in disciplina et correctione Domini.",
+     "Pères et mères, élevez vos enfants en les instruisant et en les corrigeant selon le Seigneur.",
+     "(Eph., VI, 6.)"
+    ],
+    "muda_o_texto": true
+   },
+   "mudancas_de_1883": [],
+   "ortografia_mantida_V11": [],
+   "observacoes": [],
+   "justificativa": "V19: padronização editorial do projeto: bloco próprio e maiúsculas do padrão dos tomos 1 a 3, sem alterar palavras, formulação, pontuação ou conteúdo e sem correspondência com 1883 (o sermão não está em 1883). Só mudam as maiúsculas e a divisão das linhas.",
+   "recorte": null
+  }
+ ]
+}

@@ -1,0 +1,427 @@
+{
+ "_leia": [
+  "Tarefa 1C2-06 (fase de conferência e decisão, 2026-12-14): números de seção, enumerações e estrutura do tomo 4, conferidos na imagem de 1883. Nada aplicado.",
+  "Os 10 itens de estrutura do levantamento (6 números de seção e enumerações e 4 algarismos soltos da passada a: v69-004, v75-005, v76-002, v79-003) e os 2 itens de estrutura remetidos pela 1C2-03 (v64-007 e v74-002, V17). Os 2 itens de ruído (v65-e001, v78-e001) ficam fora (V18).",
+  "acao: S = troca decidida (as trocas estão em decisoes-tomo4-c.tsv, aplicadas pelo comando manual de revisao_1883.py quando autorizado); M = mantido (o texto já está de acordo com 1883); R = remetido a outra tarefa; pendência (V17) = sem mudança até haver evidência.",
+  "pagina_1883_impressa = página do PDF − 8 (conferido nos cabeçalhos das páginas)."
+ ],
+ "resumo": {
+  "itens": 12,
+  "S": 4,
+  "trocas_no_tsv": 5,
+  "M": 3,
+  "R_1C2_11": 4,
+  "pendencia_V17": 1
+ },
+ "itens": [
+  {
+   "id": "v64-e001",
+   "grupo": "número de seção ou enumeração",
+   "sermao": "v64",
+   "localizacao": "@paragrafo 1",
+   "leitura_recebida": "ter en vous ce respect, je vais vous montrer ⟦1⟧° les bienfaits que nous recevons de la croix",
+   "evidencia_1883": {
+    "pagina_1883_pdf": 10,
+    "pagina_1883_impressa": 2,
+    "leitura": "vous montrer 1° les bienfaits que nous recevons de la croix"
+   },
+   "decisao": {
+    "acao": "M",
+    "descricao": "mantido: o texto já está de acordo com 1883",
+    "resultado": null,
+    "muda_o_texto": false
+   },
+   "justificativa": "O texto de trabalho tem «1°», como 1883; a diferença do levantamento é do OCR, que leu «4°».",
+   "recorte": {
+    "folha_de_conferencia": "folha-estrutura-001.png",
+    "caixas_no_pdf": [
+     [
+      10,
+      [
+       69.1,
+       366.5,
+       124.8,
+       387.3
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v67-e002",
+   "grupo": "enumeração estragada no texto de trabalho («!°»)",
+   "sermao": "v67",
+   "localizacao": "@paragrafo 1",
+   "leitura_recebida": "cette bonne et tendre Mère, en considérant !° sa grandeur ; 2° son zèle pour notre salut ; 3° ce que nous devons faire",
+   "evidencia_1883": {
+    "pagina_1883_pdf": 70,
+    "pagina_1883_impressa": 62,
+    "leitura": "en considérant 1° sa grandeur; 2° son zèle pour notre salut"
+   },
+   "decisao": {
+    "acao": "S",
+    "descricao": "trocar «!°» por «1°» (decisoes-tomo4-c.tsv)",
+    "resultado": "en considérant 1° sa",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 imprime «1°»; «!°» é erro de digitação do texto de trabalho (a mesma enumeração segue com 2° e 3°).",
+   "recorte": {
+    "folha_de_conferencia": "folha-estrutura-001.png",
+    "caixas_no_pdf": [
+     [
+      70,
+      [
+       52.0,
+       226.3,
+       132.8,
+       247.1
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v67-e001",
+   "grupo": "número de seção ou enumeração",
+   "sermao": "v67",
+   "localizacao": "@paragrafo 10 (início)",
+   "leitura_recebida": "II. – Quel amour n’a-t-elle pas pour nous ?",
+   "evidencia_1883": {
+    "pagina_1883_pdf": 78,
+    "pagina_1883_impressa": 70,
+    "leitura": "II. Quel amour n’a-t-elle pas pour nous?"
+   },
+   "decisao": {
+    "acao": "M",
+    "descricao": "mantido: o texto já está de acordo com 1883",
+    "resultado": null,
+    "muda_o_texto": false
+   },
+   "justificativa": "O número da seção é o mesmo («II.»); o OCR leu «ÏT.»/«IT.». O travessão depois do número é a convenção do texto de trabalho, mantida nos tomos 1 a 3 revistos (fica fora da contagem do levantamento e, como pontuação, da passada da V13).",
+   "recorte": {
+    "folha_de_conferencia": "folha-estrutura-001.png",
+    "caixas_no_pdf": [
+     [
+      78,
+      [
+       119.0,
+       147.4,
+       141.8,
+       168.1
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v68-e001",
+   "grupo": "enumeração estragada no texto de trabalho («!°»)",
+   "sermao": "v68",
+   "localizacao": "@paragrafo 2",
+   "leitura_recebida": "avec toute l’Église, à une sainte joie, et !° admirons dans cette Vierge sainte le modèle des vertus",
+   "evidencia_1883": {
+    "pagina_1883_pdf": 88,
+    "pagina_1883_impressa": 80,
+    "leitura": "à une sainte joie, et 1° admirons dans cette Vierge sainte"
+   },
+   "decisao": {
+    "acao": "S",
+    "descricao": "trocar «!°» por «1°» (decisoes-tomo4-c.tsv)",
+    "resultado": "et 1° admirons",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 imprime «1°»; «!°» é erro de digitação do texto de trabalho.",
+   "recorte": {
+    "folha_de_conferencia": "folha-estrutura-001.png",
+    "caixas_no_pdf": [
+     [
+      88,
+      [
+       201.4,
+       166.7,
+       213.5,
+       187.5
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v71-e001",
+   "grupo": "enumeração estragada no texto de trabalho («!°»)",
+   "sermao": "v71",
+   "localizacao": "@paragrafo 1",
+   "leitura_recebida": "et pour cela, je vais vous montrer !° en quoi consiste la sainteté ; 2° que nous pouvons",
+   "evidencia_1883": {
+    "pagina_1883_pdf": 144,
+    "pagina_1883_impressa": 136,
+    "leitura": "je vais vous montrer 1° en quoi consiste la sainteté; 2° que nous pouvons l’acquérir"
+   },
+   "decisao": {
+    "acao": "S",
+    "descricao": "trocar «!°» por «1°» (decisoes-tomo4-c.tsv)",
+    "resultado": "montrer 1° en quoi",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 imprime «1°»; «!°» é erro de digitação do texto de trabalho.",
+   "recorte": {
+    "folha_de_conferencia": "folha-estrutura-001.png",
+    "caixas_no_pdf": [
+     [
+      144,
+      [
+       330.2,
+       328.5,
+       385.8,
+       349.3
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v72-e001",
+   "grupo": "número de seção ou enumeração",
+   "sermao": "v72",
+   "localizacao": "@paragrafo 7 (início)",
+   "leitura_recebida": "II. – Nous disons que non seulement nous devons avoir",
+   "evidencia_1883": {
+    "pagina_1883_pdf": 164,
+    "pagina_1883_impressa": 156,
+    "leitura": "II. Nous disons que non-seulement nous devons avoir"
+   },
+   "decisao": {
+    "acao": "M",
+    "descricao": "mantido: o texto já está de acordo com 1883",
+    "resultado": null,
+    "muda_o_texto": false
+   },
+   "justificativa": "O número da seção é o mesmo («II.»); o OCR leu «IL»/«IT.». Travessão: convenção do texto de trabalho (como em v67-e001). O hífen de «non-seulement» é de palavra composta: fora do escopo (V11; hífens, 1C3).",
+   "recorte": {
+    "folha_de_conferencia": "folha-estrutura-001.png",
+    "caixas_no_pdf": [
+     [
+      164,
+      [
+       404.6,
+       88.4,
+       433.3,
+       109.2
+      ]
+     ],
+     [
+      164,
+      [
+       28.2,
+       109.0,
+       76.7,
+       129.8
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v69-004",
+   "grupo": "algarismo solto no texto de trabalho (item de estrutura da passada a)",
+   "sermao": "v69",
+   "localizacao": "@paragrafo 18",
+   "leitura_recebida": " en présence de plus de cinq cents personnes ⟦1.⟧ Si vous méditez encore ces mystères, vous vo",
+   "evidencia_1883": {
+    "pagina_1883_pdf": 121,
+    "pagina_1883_impressa": 113,
+    "leitura": "il y monte en plein jour, en présence de plus de cinq cents personnes. Si vous méditez encore ces mystères",
+    "observacao": "em 1883 não há número, chamada de nota nem rodapé neste ponto (página inteira vista)"
+   },
+   "investigacao": {
+    "nota_sem_chamada_do_sermao": "Saint Paul (I Cor. xv, 6) dit bien que Notre-Seigneur ressuscité apparut une fois à “ plus de cinq cents personnes réunies ” …",
+    "correspondencia": "o sermão tem uma só @nota-sem-chamada, e o assunto dela corresponde ao ponto do algarismo: a nota comenta exatamente «plus de cinq cents personnes», a palavra antes do algarismo"
+   },
+   "decisao": {
+    "acao": "R",
+    "descricao": "remetido à 1C2-11 (notas sem chamada: recolocar a chamada no vestígio)",
+    "resultado": null,
+    "muda_o_texto": false
+   },
+   "justificativa": "O algarismo não é número de seção nem enumeração: é o resto da chamada da nota sem chamada do sermão (camada de 1893), deixado pela extração; a pontuação depois dele é a da frase. Fica como está até a 1C2-11, que recoloca a chamada onde há vestígio.",
+   "recorte": {
+    "folha_de_conferencia": "folha-estrutura-001.png",
+    "caixas_no_pdf": [],
+    "referencia": "página 121 do PDF de 1883, parágrafo do trecho e pé da página"
+   }
+  },
+  {
+   "id": "v75-005",
+   "grupo": "algarismo solto no texto de trabalho (item de estrutura da passada a)",
+   "sermao": "v75",
+   "localizacao": "@paragrafo 11",
+   "leitura_recebida": "llumer dans les âmes le feu de l’amour divin ⟦2 ;⟧ mais nous pouvons croire que le démon roule ",
+   "evidencia_1883": {
+    "pagina_1883_pdf": 213,
+    "pagina_1883_impressa": 205,
+    "leitura": "Jésus-Christ est venu sur la terre pour allumer dans les âmes le feu de l’amour divin; mais nous pouvons croire",
+    "observacao": "em 1883 não há número, chamada de nota nem rodapé neste ponto (página inteira vista)"
+   },
+   "investigacao": {
+    "nota_sem_chamada_do_sermao": "Luc, XII, 49.",
+    "correspondencia": "o sermão tem uma só @nota-sem-chamada, e o assunto dela corresponde ao ponto do algarismo: Lc 12,49 é «Ignem veni mittere in terram» (vim trazer fogo à terra), o que a frase diz"
+   },
+   "decisao": {
+    "acao": "R",
+    "descricao": "remetido à 1C2-11 (notas sem chamada: recolocar a chamada no vestígio)",
+    "resultado": null,
+    "muda_o_texto": false
+   },
+   "justificativa": "O algarismo não é número de seção nem enumeração: é o resto da chamada da nota sem chamada do sermão (camada de 1893), deixado pela extração; a pontuação depois dele é a da frase. Fica como está até a 1C2-11, que recoloca a chamada onde há vestígio.",
+   "recorte": {
+    "folha_de_conferencia": "folha-estrutura-001.png",
+    "caixas_no_pdf": [],
+    "referencia": "página 213 do PDF de 1883, parágrafo do trecho e pé da página"
+   }
+  },
+  {
+   "id": "v76-002",
+   "grupo": "algarismo solto no texto de trabalho (item de estrutura da passada a)",
+   "sermao": "v76",
+   "localizacao": "@paragrafo 1",
+   "leitura_recebida": " la douce consolation de ne là pas condamner ⟦1 ;⟧ nous le voyons pardonner avec bonté tous les",
+   "evidencia_1883": {
+    "pagina_1883_pdf": 223,
+    "pagina_1883_impressa": 215,
+    "nota_da_pagina": "abre o sermão, sem número impresso; o número é o da sequência (PDF − 8)",
+    "leitura": "mais seulement pour avoir la douce consolation de ne la pas condamner; nous le voyons pardonner",
+    "observacao": "em 1883 não há número, chamada de nota nem rodapé neste ponto (página inteira vista)"
+   },
+   "investigacao": {
+    "nota_sem_chamada_do_sermao": "Joan. VIII",
+    "correspondencia": "o sermão tem uma só @nota-sem-chamada, e o assunto dela corresponde ao ponto do algarismo: Jo 8 é a mulher adúltera, que Jesus não condena"
+   },
+   "decisao": {
+    "acao": "R",
+    "descricao": "remetido à 1C2-11 (notas sem chamada: recolocar a chamada no vestígio)",
+    "resultado": null,
+    "muda_o_texto": false
+   },
+   "justificativa": "O algarismo não é número de seção nem enumeração: é o resto da chamada da nota sem chamada do sermão (camada de 1893), deixado pela extração; a pontuação depois dele é a da frase. Fica como está até a 1C2-11, que recoloca a chamada onde há vestígio.",
+   "recorte": {
+    "folha_de_conferencia": "folha-estrutura-001.png",
+    "caixas_no_pdf": [],
+    "referencia": "página 223 do PDF de 1883, parágrafo do trecho e pé da página"
+   }
+  },
+  {
+   "id": "v79-003",
+   "grupo": "algarismo solto no texto de trabalho (item de estrutura da passada a)",
+   "sermao": "v79",
+   "localizacao": "@paragrafo 8",
+   "leitura_recebida": "isée, et que la paix était rendue à la terre ⟦2.⟧ Voilà précisément, M.F., les effets que prod",
+   "evidencia_1883": {
+    "pagina_1883_pdf": 278,
+    "pagina_1883_impressa": 270,
+    "leitura": "pour lui signifier que la colère de Dieu était apaisée, et que la paix était rendue à la terre. Voilà précisément",
+    "observacao": "em 1883 não há número, chamada de nota nem rodapé neste ponto (página inteira vista)"
+   },
+   "investigacao": {
+    "nota_sem_chamada_do_sermao": "Gen. VIII, 11.",
+    "correspondencia": "o sermão tem uma só @nota-sem-chamada, e o assunto dela corresponde ao ponto do algarismo: Gn 8,11 é a pomba com o ramo de oliveira, de que a frase fala"
+   },
+   "decisao": {
+    "acao": "R",
+    "descricao": "remetido à 1C2-11 (notas sem chamada: recolocar a chamada no vestígio)",
+    "resultado": null,
+    "muda_o_texto": false
+   },
+   "justificativa": "O algarismo não é número de seção nem enumeração: é o resto da chamada da nota sem chamada do sermão (camada de 1893), deixado pela extração; a pontuação depois dele é a da frase. Fica como está até a 1C2-11, que recoloca a chamada onde há vestígio.",
+   "recorte": {
+    "folha_de_conferencia": "folha-estrutura-001.png",
+    "caixas_no_pdf": [],
+    "referencia": "página 278 do PDF de 1883, parágrafo do trecho e pé da página"
+   }
+  },
+  {
+   "id": "v74-002",
+   "grupo": "estrutura (V17)",
+   "sermao": "v74",
+   "localizacao": "@paragrafo 8 a @paragrafo 10; @nota 9",
+   "leitura_recebida": "§8 termina em «… sainte Brigitte, à qui Dieu fit connaître les douleurs qu’endurent ces pauvres âmes, assure que»; §9 inteiro: «foi enseignées par l’Église, il est aussi nécessaire de croire à l’existence du purgatoire que de croire an mystère de l’Incarnation. Le chrétien qui refuserait l’assentiment de sa raison dans l’un et l’autre cas commettrait un péché mortel d’infidélité, et sortirait de la voie du salut.»; §10 começa em «leurs peines sont si grandes»; a @nota 9 termina em «… de soumettre son esprit aux vérités de».",
+   "evidencia_1883": {
+    "pagina_1883_pdf": [
+     194,
+     196,
+     299,
+     300,
+     301
+    ],
+    "pagina_1883_impressa": [
+     186,
+     188,
+     291,
+     292,
+     293
+    ],
+    "leitura": [
+     "p. 188: «sainte Brigitte, à qui Dieu fit connaître les douleurs qu’endurent ces pauvres âmes, assure que leurs peines sont si grandes et leurs douleurs si violentes» (frase contínua, sem o trecho do §9)",
+     "p. 186: «Il nous est aussi nécessaire de croire cette vérité pour être sauvés, que le mystère de l’Incarnation (1).» — rodapé (1): «Voir note K à la fin du volume.»",
+     "pp. 291–293, NOTE K. «Sermon pour le jour des Morts. Page 186.»: «… S’il s’agit de la nécessité de précepte, c’est-à-dire de la nécessité de soumettre son esprit aux vérités de foi, enseignées par l’Église, il est aussi nécessaire de croire à l’existence du purgatoire que de croire au mystère de l’Incarnation. Le chrétien qui refuserait l’assentiment de sa raison dans l’un et l’autre cas, commettrait un péché mortel d’infidélité, et sortirait de la voie du salut.»"
+    ]
+   },
+   "investigacao": {
+    "origem": "nota K do fim do tomo 4 de 1883, chamada no mesmo ponto que a @nota 9 do texto de trabalho («mystère de l’Incarnation[^9]»)",
+    "correspondencia": "a @nota 9 reproduz a nota K e para em «aux vérités de»; o §9 começa em «foi enseignées…» e é a continuação, palavra por palavra, do texto da nota K até o fim («… de la voie du salut.»). A extração pôs o fim da nota no corpo e partiu a frase «assure que / leurs peines»."
+   },
+   "decisao": {
+    "acao": "S (dois itens: v74-c001 e v74-c002, decisoes-tomo4-c.tsv)",
+    "descricao": "v74-c001: §8, §9 e §10 voltam a ser um parágrafo («assure que leurs peines»), como em 1883; v74-c002: o trecho do §9 volta, sem mudança, para o fim da @nota 9, depois de «aux vérités de»",
+    "resultado": "v74 passa de 16 para 14 parágrafos; o texto da nota não muda (a forma de 1883 da nota, com «au mystère» e as vírgulas, é da 1C2-09, V3)",
+    "muda_o_texto": true
+   },
+   "justificativa": "V17: há evidência documental da origem (nota K de 1883) e da correspondência (continuação exata da @nota 9); nada sai sem rastreabilidade: o trecho é transferido inteiro, sem mudança, e fica registrado aqui e em registro-tomo4-c.json. Precedente: v51 (tomo 3, 1C1).",
+   "recorte": {
+    "folha_de_conferencia": "folha-palavras-009.png",
+    "referencia": "páginas 196 (p. 188, frase contínua), 194 (p. 186, chamada da nota K) e 299–301 (pp. 291–293, nota K) do PDF de 1883"
+   }
+  },
+  {
+   "id": "v64-007",
+   "grupo": "estrutura (V17)",
+   "sermao": "v64",
+   "localizacao": "@paragrafo 15 a @paragrafo 17",
+   "leitura_recebida": "§15 termina em «Cette croix a été la source d’un nombre infini de miracles. Saint Jean»; §16 inteiro: «(Note du Saint.)»; §17 começa em «Chrysostome l’appelle l’espérance des chrétiens».",
+   "evidencia_1883": {
+    "pagina_1883_pdf": [
+     26,
+     24
+    ],
+    "pagina_1883_impressa": [
+     18,
+     16
+    ],
+    "leitura": [
+     "p. 18: «Cette croix a été la source d’un nombre infini de miracles. Saint Jean Chrysostome l’appelle, l’espérance des chrétiens» (frase contínua; «(Note du Saint.)» não está em 1883)",
+     "p. 16, rodapé (1): «En effet, rien n’est plus frappant que ce signe, il nous représente 1° le mystère de la sainte Trinité ; … 4° le jugement dernier par le mouvement que fait la main de gauche à droite. (Note du Vénérable.)»"
+    ]
+   },
+   "investigacao": {
+    "procurado": [
+     "«Note du» em toda a camada de texto dos quatro tomos de 1883: só a forma «(Note du Vénérable.)» (ou «Vén.»), no fim de rodapés; «Note du Saint» não aparece em 1883. No tomo 4: pp. 16, 128, 166 e 177 (PDF 24, 136, 174, 185).",
+     "No sermão v64, o único rodapé de 1883 com essa fórmula é o (1) da p. 16, que corresponde à @nota 6 do texto de trabalho; a @nota 6 termina sem a fórmula.",
+     "No texto de trabalho do tomo 4, as notas que 1883 atribui ao Vénérable terminam em «(Note du Saint.)»: v70 (Héliodore, 1883 p. 128) e v73 (Fleury, 1883 p. 177). A de v73 da p. 166 (Madeleine) não está entre as notas do texto de trabalho.",
+     "Não há digitalização da edição de 1893 (V1)."
+    ],
+    "conclusao": "Indício forte de que «(Note du Saint.)» é a atribuição da @nota 6 (forma de 1893), deslocada pela extração para o corpo; mas não há prova documental: o trecho não está em 1883, a forma «du Saint» não é de 1883, a posição (p. 18 de 1883, duas páginas depois da chamada da nota 6, p. 16) não liga o trecho à nota 6, e falta a edição de 1893 para ver onde ele estava."
+   },
+   "decisao": {
+    "acao": "pendência (V17)",
+    "descricao": "nada muda: §15, §16 («(Note du Saint.)») e §17 ficam como estão, e a frase «Saint Jean / Chrysostome» continua partida até haver evidência",
+    "resultado": null,
+    "muda_o_texto": false
+   },
+   "justificativa": "V17: só se transfere conteúdo para uma nota com evidência documental da origem e da correspondência; sem ela, o conteúdo fica registrado como pendência, sem exclusão conjectural. Na 1C2-09 (V3) a @nota 6 recebe o texto de 1883, que termina em «(Note du Vénérable.)»; o §16 continua pendente.",
+   "recorte": {
+    "folha_de_conferencia": "folha-palavras-001.png",
+    "referencia": "páginas 26 (p. 18, frase contínua) e 24 (p. 16, rodapé (1)) do PDF de 1883"
+   }
+  }
+ ],
+ "achado_para_a_1C2_11": "v64: a @nota-sem-chamada («Le Saint suppose évidemment une pensée d’orgueil…») tem vestígio no texto («Tout-Puissant 3. Une personne», @paragrafo 5) e, em 1883, chamada no mesmo ponto («Tout-Puissant (1).», p. 6, nota A do fim do volume). Não é item da 1C2-06; anotado para a 1C2-11."
+}

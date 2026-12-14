@@ -604,10 +604,11 @@ def catalogo(tomo):
     print('catálogo atualizado (tomo %d)' % tomo)
 
 
-def manual(tomo, arq_decisoes):
+def manual(tomo, arq_decisoes, destino=None):
     """correções feitas à mão depois das passadas (números de seção, parágrafos partidos pela extração,
     notas): o arquivo de decisões só tem ações S (trocar arg1 por arg2), conferidas na imagem; os itens
-    são montados a partir delas e aplicados como os das passadas"""
+    são montados a partir delas e aplicados como os das passadas. Com <destino>, os sermões e o registro
+    vão para essa pasta e o repositório não muda (simulação, como na tarefa 1C2-06 do tomo 4)"""
     import tempfile
     dec = ler_decisoes(arq_decisoes)
     itens = []
@@ -627,7 +628,7 @@ def manual(tomo, arq_decisoes):
                       'marcar': [], 'ponto': None, 'padrao': '1883'})
     pasta = tempfile.mkdtemp()
     json.dump(itens, open(os.path.join(pasta, 'itens.json'), 'w', encoding='utf-8'), ensure_ascii=False)
-    aplicar(tomo, pasta, arq_decisoes)
+    aplicar(tomo, pasta, arq_decisoes, destino)
 
 
 # tipos dos itens do levantamento que montar sabe montar: subcategoria → (tipo do item, leitura de 1883 como proposta?)
@@ -690,7 +691,7 @@ if __name__ == '__main__':
     elif sys.argv[1] == 'aplicar':
         aplicar(int(sys.argv[2]), sys.argv[3], sys.argv[4], sys.argv[5] if len(sys.argv) > 5 else None)
     elif sys.argv[1] == 'manual':
-        manual(int(sys.argv[2]), sys.argv[3])
+        manual(int(sys.argv[2]), sys.argv[3], sys.argv[4] if len(sys.argv) > 4 else None)
     elif sys.argv[1] == 'montar':
         montar(int(sys.argv[2]), sys.argv[3], sys.argv[4], sys.argv[5])
     elif sys.argv[1] == 'catalogo':

@@ -446,7 +446,7 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.deepEqual(Object.keys(fe.escopo_por_tarefa), Array.from({ length: 13 }, (_, i) => `1C2-${String(i + 4).padStart(2, '0')}`));
     assert.ok(REG.etapas.etapa_1.subetapas['1C3'].acrescimos.some((a) => a.item.includes('V16')));
     // a V15 só é aplicada na 1C2-06: até lá as epígrafes do tomo 4 continuam no cabeçalho
-    if (!C2.tarefas.andamento.some((a) => a.tarefa === '1C2-06')) {
+    if (!C2.tarefas.andamento.find((a) => a.tarefa === '1C2-06')?.aplicacao) {
       for (let n = 64; n <= 85; n++) assert.ok(!texto(`v${n}`).includes('\n@epigrafe\n'), `v${n}`);
       assert.ok(texto('v71').includes('(LÉVIT., XIXX, 2.)'));
     }
@@ -569,6 +569,69 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     }
   });
 
+  test('1C2-06 (conferência e decisão): 12 itens de estrutura e 21 epígrafes decididos, com evidência de 1883; nada aplicado', () => {
+    const C2 = REG.etapas.etapa_1.subetapas['1C2'];
+    const t6 = C2.tarefas.andamento.find((a) => a.tarefa === '1C2-06');
+    assert.ok(t6, 'andamento da 1C2-06');
+    const LV = ler('revisao-1883/levantamento-tomo4.json');
+    const ES = ler('revisao-1883/estrutura-tomo4.json');
+    // os 10 itens de estrutura do levantamento (sem os 2 de ruído, V18) e os 2 da V17
+    const est = LV.itens.filter((i) => i.categoria === 'estrutura' && i.triagem !== 'ruido').map((i) => i.id);
+    assert.equal(est.length, 10);
+    assert.deepEqual(ES.itens.map((i) => i.id).sort(), [...est, 'v64-007', 'v74-002'].sort());
+    for (const i of ES.itens) {
+      for (const k of ['id', 'sermao', 'localizacao', 'leitura_recebida', 'evidencia_1883', 'decisao', 'justificativa', 'recorte']) assert.ok(i[k], `${i.id}: ${k}`);
+      assert.ok(i.evidencia_1883.pagina_1883_pdf && i.evidencia_1883.leitura, `${i.id}: evidência de 1883`);
+    }
+    const acao = Object.fromEntries(ES.itens.map((i) => [i.id, i.decisao.acao]));
+    for (const id of ['v67-e002', 'v68-e001', 'v71-e001']) assert.equal(acao[id], 'S', id);
+    for (const id of ['v64-e001', 'v67-e001', 'v72-e001']) assert.equal(acao[id], 'M', id);
+    for (const id of ['v69-004', 'v75-005', 'v76-002', 'v79-003']) {
+      assert.equal(acao[id], 'R', id);
+      assert.match(ES.itens.find((i) => i.id === id).decisao.descricao, /1C2-11/);
+    }
+    assert.match(acao['v74-002'], /^S/);
+    assert.equal(acao['v64-007'], 'pendência (V17)');
+    // as trocas de estrutura: só S, para o comando manual
+    const tsv = fs.readFileSync(path.join(V, 'revisao-1883', 'decisoes-tomo4-c.tsv'), 'utf8').split('\n').filter((l) => l && !l.startsWith('#')).map((l) => l.split('\t'));
+    assert.deepEqual(tsv.map((c) => c[0]), ['v67-e002', 'v68-e001', 'v71-e001', 'v74-c001', 'v74-c002']);
+    for (const c of tsv) assert.equal(c[1], 'S', c[0]);
+    // as epígrafes: 16 de 1883 (V15) e 5 dos inéditos (V19); v85 sem epígrafe
+    const EP = ler('revisao-1883/epigrafes-tomo4.json');
+    assert.deepEqual(EP.itens.map((i) => i.sermao), Array.from({ length: 21 }, (_, i) => `v${64 + i}`));
+    assert.deepEqual(EP.sem_epigrafe.map((s) => s.sermao), ['v85']);
+    const juntar = (ls) => ls.reduce((s, l) => s + (!s || s.endsWith('-') ? '' : ' ') + l, '');
+    for (const it of EP.itens) {
+      const n = Number(it.sermao.slice(1));
+      assert.equal(!!it.evidencia_1883, n <= 79, `${it.sermao}: evidência de 1883 só nas de 1883`);
+      assert.equal(it.decisao.depois.length, 3, it.sermao);
+      // só mudam maiúsculas, linhas e os trechos registrados (nos inéditos, nenhum)
+      let s = juntar(it.forma_recebida).toLowerCase();
+      for (const m of it.mudancas_de_1883) {
+        assert.equal(s.split(m.de.toLowerCase()).length, 2, `${it.sermao}: ${m.de}`);
+        s = s.replace(m.de.toLowerCase(), m.para.toLowerCase());
+      }
+      assert.equal(s, juntar(it.decisao.depois).toLowerCase(), `${it.sermao}: diferença não registrada`);
+      if (n > 79) assert.equal(it.mudancas_de_1883.length, 0, it.sermao);
+      if (it.sermao !== 'v71') assert.ok(!/\b[ivxlc]+\b/.test(it.decisao.depois[2].replace(/\b(des|aux)\b/g, '')), `${it.sermao}: número romano em minúsculas`);
+    }
+    assert.equal(EP.itens.find((i) => i.sermao === 'v71').decisao.depois[2], '(LÉVIT., XIXX, 2.)', 'V12: a referência de v71 é da 1C2-07');
+    // nada aplicado: textos, catálogo e notas como estavam
+    if (!t6.aplicacao) {
+      assert.match(t6.estado, /^fase de conferência e decisão concluída/);
+      for (const it of EP.itens) {
+        const cab = texto(it.sermao).match(/@cabecalho\n([\s\S]*?)\n\n/)[1].split('\n');
+        assert.deepEqual(cab.slice(-it.forma_recebida.length), it.forma_recebida, `${it.sermao}: forma recebida`);
+      }
+      for (let n = 64; n <= 85; n++) assert.ok(!texto(`v${n}`).includes('\n@epigrafe\n'), `v${n}`);
+      for (const c of tsv) assert.equal(texto(c[0].split('-')[0]).split(c[2].replace(/\\n/g, '\n')).length, 2, `${c[0]}: trecho ainda no texto, uma vez`);
+      assert.ok(texto('v74').includes('\n@paragrafo 16\n') && !texto('v74').includes('\n@paragrafo 17\n'));
+      assert.ok(texto('v64').includes('\n@paragrafo 16\n(Note du Saint.)\n'));
+      assert.ok(!fs.existsSync(path.join(V, 'revisao-1883', 'registro-tomo4-c.json')));
+      assert.equal(CAT.find((s) => s.codigo === 'v74').paragrafos, 16);
+    }
+  });
+
   test('registro: Etapa 0 concluída, Etapa 1 em andamento e nada publicado', () => {
     assert.equal(REG.etapas.etapa_0.estado, 'concluída');
     assert.match(REG.etapas.etapa_1.estado, /em andamento/);
@@ -589,8 +652,8 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.match(T2.situacao, /^Iniciada em 2026-12-12/);
     assert.equal(T2.andamento[0].tarefa, '1C2-01');
     assert.equal(T2.andamento[0].estado, 'concluída');
-    // nenhuma tarefa além das autorizadas (1C2-01 a 1C2-04 e a fase de conferência e decisão da 1C2-05) foi iniciada
-    assert.deepEqual(T2.andamento.map((a) => a.tarefa), ['1C2-01', '1C2-02', '1C2-03', '1C2-04', '1C2-05']);
+    // nenhuma tarefa além das autorizadas (1C2-01 a 1C2-05 e a fase de conferência e decisão da 1C2-06) foi iniciada
+    assert.deepEqual(T2.andamento.map((a) => a.tarefa), ['1C2-01', '1C2-02', '1C2-03', '1C2-04', '1C2-05', '1C2-06']);
     assert.equal(T2.andamento[1].estado, 'concluída');
     // V12: decidida para a 1C2-07, ainda não aplicada (v71 continua como no texto de trabalho)
     const v12 = REG.decisoes.find((d) => d.id === 'V12');
