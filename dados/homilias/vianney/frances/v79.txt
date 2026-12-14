@@ -8,12 +8,11 @@
 @cabecalho
 SERMON
 SUR L’EXTRÊME-ONCTION
-DOMINUS OPEM FERAT ILLI SUPER LECTUM DOLORIS EJUS :
-UNVERSUM STRATUNM EJUS VERSASTI, IN INFIRMITATE EJUS.
-LE SEIGNEUR PORTERA SECOURS AU MALADE SUR SON LIT DE
-DOULEUR ; VOUS AVEZ, Ô DIEU, CHANGÉ SA COUCHE DANS SON
-INFIRMITÉ.
-(Ps. xl, 4.)
+
+@epigrafe
+Dominus opem ferat illi super lectum doloris ejus : universum stratum ejus versasti, in infirmitate ejus.
+Le Seigneur portera secours au malade sur son lit de douleur ; vous avez, ô Dieu, changé sa couche dans son infirmité.
+(Ps. XL, 4.)
 
 @paragrafo 1
 Qui de nous, M.F., pourra jamais comprendre la grandeur de la miséricorde de Dieu, son empressement à nous fournir tous les moyens nécessaires pour adoucir nos peines et nous assurer le ciel ? Sommes-nous malades ? II veut bien, ce tendre et aimable Sauveur, s’abaisser jusqu’à venir nous visiter, nous consoler et nous aider à souffrir, de manière à rendre ces souffrances dignes d’une récompense éternelle. Voulons-nous, M.F., être pénétrés de la grandeur de son amour pour nous ? Considérons l’empressement qu’il a de nous accompagner de sa miséricorde, tous les jours et à tous les instants de notre vie.

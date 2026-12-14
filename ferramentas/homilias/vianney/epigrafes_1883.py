@@ -12,7 +12,14 @@ para as 5 dos inéditos; v85 não tem epígrafe).
         (em maiúsculas, padrão dos tomos 1 a 3) e a referência de v71 (V12, tarefa 1C2-07).
   python3 epigrafes_1883.py simular <origem> <destino>
       faz as mesmas conferências e grava em <destino> os sermões de <origem> com o bloco @epigrafe.
-      Não grava na pasta frances/ do repositório: a aplicação depende de outra autorização.
+      Não grava na pasta frances/ do repositório.
+  python3 epigrafes_1883.py aplicar
+      aplicação da 1C2-06 (autorizada em 14/12/2026): faz as mesmas conferências na pasta frances/ do repositório
+      e, só se todas passarem, grava os 21 sermões com o bloco @epigrafe. Se as 21 epígrafes já estiverem
+      aplicadas tal como no registro, não grava nada (idempotente).
+  python3 epigrafes_1883.py aplicado [origem]
+      confere que as epígrafes de <origem> (padrão: frances/) estão aplicadas como no registro: bloco @epigrafe
+      logo depois do @cabecalho, igual a decisao.depois, e o @cabecalho sem as linhas de forma_recebida.
 """
 import difflib
 import json
@@ -138,6 +145,49 @@ def simular(origem, destino):
     print('epígrafes simuladas: %d (em %s)' % (len(reg['itens']), destino))
 
 
+def conferir_aplicado(origem):
+    """-> lista de problemas: as epígrafes de <origem> estão como o registro manda depois da aplicação"""
+    reg = registro()
+    erros = []
+    for it in reg['itens']:
+        cod = it['sermao']
+        partes = partes_do(open(os.path.join(origem, cod + '.txt'), encoding='utf-8').read())
+        k = [i for i, p in enumerate(partes) if p.startswith('@cabecalho\n')]
+        e = [i for i, p in enumerate(partes) if p.startswith('@epigrafe\n')]
+        if len(k) != 1 or len(e) != 1 or e[0] != k[0] + 1:
+            erros.append('%s: bloco @epigrafe ausente, repetido ou fora do lugar' % cod)
+            continue
+        if partes[e[0]].split('\n')[1:] != it['decisao']['depois']:
+            erros.append('%s: bloco @epigrafe diferente de decisao.depois' % cod)
+        cab = partes[k[0]].split('\n')[1:]
+        if cab[-len(it['forma_recebida']):] == it['forma_recebida']:
+            erros.append('%s: o @cabecalho ainda termina com forma_recebida' % cod)
+    for s in reg['sem_epigrafe']:
+        if '\n@epigrafe\n' in open(os.path.join(origem, s['sermao'] + '.txt'), encoding='utf-8').read():
+            erros.append('%s: não devia ter bloco @epigrafe' % s['sermao'])
+    return erros
+
+
+def aplicar():
+    frances = os.path.join(V, 'frances')
+    if not conferir_aplicado(frances):
+        print('epígrafes já aplicadas: nada a gravar')
+        return
+    reg, erros = conferir(frances)
+    if erros:
+        sys.exit('nada gravado:\n' + '\n'.join(erros))
+    novos = {}
+    for it in reg['itens']:
+        texto = open(os.path.join(frances, it['sermao'] + '.txt'), encoding='utf-8').read()
+        novos[it['sermao']] = transformar(it, texto)
+    for cod, texto in novos.items():
+        open(os.path.join(frances, cod + '.txt'), 'w', encoding='utf-8').write(texto)
+    erros = conferir_aplicado(frances)
+    if erros:
+        sys.exit('\n'.join(erros))
+    print('epígrafes aplicadas: %d (em %s)' % (len(novos), frances))
+
+
 if __name__ == '__main__':
     if sys.argv[1] == 'conferir':
         reg, erros = conferir(sys.argv[2] if len(sys.argv) > 2 else os.path.join(V, 'frances'))
@@ -145,3 +195,9 @@ if __name__ == '__main__':
         sys.exit(1 if erros else 0)
     elif sys.argv[1] == 'simular':
         simular(sys.argv[2], sys.argv[3])
+    elif sys.argv[1] == 'aplicar':
+        aplicar()
+    elif sys.argv[1] == 'aplicado':
+        erros = conferir_aplicado(sys.argv[2] if len(sys.argv) > 2 else os.path.join(V, 'frances'))
+        print('\n'.join(erros) if erros else 'aplicado: confere')
+        sys.exit(1 if erros else 0)

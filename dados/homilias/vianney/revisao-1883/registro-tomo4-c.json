@@ -1,0 +1,82 @@
+{
+ "_leia": [
+  "Revisão do texto francês pela edição de 1883 (edição de referência), tomo 4.",
+  "Cada item é uma diferença achada na conferência do texto de trabalho (transcrição da edição de 1893) com a digitalização de 1883, conferida na imagem da página.",
+  "acao: A = leitura de 1883 aplicada; T = leitura de 1883 tirada da imagem (o OCR errou); S = trecho trocado pela leitura de 1883 com a pontuação de 1883; M = mantido (o texto de trabalho já está de acordo com 1883; a diferença é erro do OCR); X = resolvido junto com outro item; D = em dúvida (mantido até decisão); H = hífen interno tirado (resto de quebra de linha, conferido na imagem de 1883); R = remetido a outra tarefa da etapa (mantido até lá).",
+  "\"antes\" é a leitura do texto de trabalho (1893): quando foi trocada, fica aqui como variante. \"ocr\" é o que o OCR leu em 1883. \"paginas_1883_pdf\" são as páginas do PDF de 1883."
+ ],
+ "itens": [
+  {
+   "id": "v67-e002",
+   "codigo": "v67",
+   "bloco": "@paragrafo 1",
+   "tipo": "correção",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    70
+   ],
+   "antes": "en considérant !° sa",
+   "depois": "en considérant 1° sa",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: 1883 imprime «1°» (p. 62); «!°» é erro do texto de trabalho"
+  },
+  {
+   "id": "v68-e001",
+   "codigo": "v68",
+   "bloco": "@paragrafo 2",
+   "tipo": "correção",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    88
+   ],
+   "antes": "et !° admirons",
+   "depois": "et 1° admirons",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: 1883 imprime «1°» (p. 80); «!°» é erro do texto de trabalho"
+  },
+  {
+   "id": "v71-e001",
+   "codigo": "v71",
+   "bloco": "@paragrafo 1",
+   "tipo": "correção",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    144
+   ],
+   "antes": "montrer !° en quoi",
+   "depois": "montrer 1° en quoi",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: 1883 imprime «1°» (p. 136); «!°» é erro do texto de trabalho"
+  },
+  {
+   "id": "v74-c001",
+   "codigo": "v74",
+   "bloco": "@paragrafo 8",
+   "tipo": "correção",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    196
+   ],
+   "antes": "assure que\n\n@paragrafo 9\nfoi enseignées par l’Église, il est aussi nécessaire de croire à l’existence du purgatoire que de croire an mystère de l’Incarnation. Le chrétien qui refuserait l’assentiment de sa raison dans l’un et l’autre cas commettrait un péché mortel d’infidélité, et sortirait de la voie du salut.\n\n@paragrafo 10\nleurs peines",
+   "depois": "assure que leurs peines",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: em 1883 a frase é contínua («assure que leurs peines», p. 188); a extração tinha partido o parágrafo e posto no meio, como parágrafo, o fim da nota 9 (nota K de 1883, no fim do volume), que volta para a nota (v74-c002)"
+  },
+  {
+   "id": "v74-c002",
+   "codigo": "v74",
+   "bloco": "@nota 9",
+   "tipo": "correção",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    299,
+    300,
+    301
+   ],
+   "antes": "soumettre son esprit aux vérités de",
+   "depois": "soumettre son esprit aux vérités de foi enseignées par l’Église, il est aussi nécessaire de croire à l’existence du purgatoire que de croire an mystère de l’Incarnation. Le chrétien qui refuserait l’assentiment de sa raison dans l’un et l’autre cas commettrait un péché mortel d’infidélité, et sortirait de la voie du salut.",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: fim da nota 9, que a extração tinha posto no corpo do sermão (v74-c001): é a continuação, palavra por palavra, do texto da nota K de 1883 (pp. 291–293), que a nota 9 reproduz; o trecho volta sem mudança (o texto da nota é da 1C2-09, V3)"
+  }
+ ]
+}

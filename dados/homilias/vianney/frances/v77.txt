@@ -8,9 +8,11 @@
 @cabecalho
 SERMON
 SUR LA RELIGION
-DIXIT INSIPIENS IN CORDE SUO : NON EST DEUS.
-L’IMPIE A DIT DANS SON CŒUR : NON, IL N’Y A POINT DE DIEU.
-(PS. xiii, 1.)
+
+@epigrafe
+Dixit insipiens in corde suo : non est Deus.
+L’impie a dit dans son cœur : Non, il n’y a point de Dieu.
+(Ps., XIII, 1.)
 
 @paragrafo 1
 Le pécheur, M.F., séduit par le démon et aveuglé par : ses passions, s’écrie : “ Non, non, il n’y a point de Dieu. ” Il voudrait qu’il n’y en eût point, afin de pouvoir s’abandonner avec plus de liberté à la fureur de ses penchants corrompus ; car s’il admettait l’existence d’un Dieu, il faudrait qu’il admît aussi la justice de ce Dieu, et, par conséquent, que le péché est puni et la vertu récompensée. Cet insensé ne fait pas attention que le nom de Dieu est gravé dans son cœur avec le doigt même de son Créateur. C’est en vain qu’il nie l’existence de son Dieu ; sa conscience le démontrera toujours. D’où viennent donc ces mots, que l’on dit même sans y penser ? “ Mon Dieu ! que j’ai du malheur ! Mon Dieu ! ayez pitié de moi !... ”
