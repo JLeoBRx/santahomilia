@@ -40,9 +40,17 @@ RV = os.path.join(V, 'revisao-1883')
 REG = os.path.join(RV, 'medida-tomo4.json')
 DE_1883 = ['v%d' % i for i in range(64, 80)]
 INEDITOS = ['v%d' % i for i in range(80, 86)]
-CONFERENCIA = ('@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12): palavras, hífens internos, '
+# a linha escrita na 1C2-13 (a auditoria da 1C2-14 refaz o commit dela com esta forma)
+CONFERENCIA_1C2_13 = ('@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12): palavras, hífens internos, '
                'números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página '
                '(revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, '
+               'registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); '
+               'pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); '
+               'medida final em revisao-1883/medida-tomo4.json')
+# a linha de agora: com a correção dos algarismos no lugar de letras (1C2-15), pedida na ressalva da aprovação (1C2-16)
+CONFERENCIA = ('@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12; algarismos no lugar de letras corrigidos na 1C2-15): '
+               'palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página '
+               '(revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-tomo4-e.json, '
                'registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); '
                'pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); '
                'medida final em revisao-1883/medida-tomo4.json')

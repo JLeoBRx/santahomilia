@@ -29,7 +29,7 @@ V = os.path.join(RAIZ, 'dados', 'homilias', 'vianney')
 RV = os.path.join(V, 'revisao-1883')
 REG = os.path.join(RV, 'auditoria-tomo4.json')
 sys.path.insert(0, AQUI)
-from medida_1883 import CONFERENCIA  # noqa: E402
+from medida_1883 import CONFERENCIA_1C2_13  # noqa: E402
 
 BASE = 'b1b5139'  # texto do tomo 4 antes da revisão (o mesmo da 1C2-02)
 FINAL = '235ed4d'  # último commit que mudou o texto (1C2-13)
@@ -43,6 +43,7 @@ COMMITS = O([
 # correções autorizadas depois do commit auditado (FINAL): tarefa -> registro com as trocas «antes» -> «depois»
 CORRECOES = O([
     ('1C2-15', 'revisao-1883/registro-tomo4-e.json'),  # os 8 algarismos no lugar de letras («Corrigir os 8 casos»)
+    ('1C2-16', 'revisao-1883/linha-conferencia-tomo4.json'),  # a linha @conferencia cita a correção (ressalva da aprovação)
 ])
 REGISTROS = O([
     ('1C2-04', 'revisao-1883/registro-tomo4.json'), ('1C2-05', 'revisao-1883/registro-tomo4-b.json'),
@@ -295,7 +296,7 @@ def esperado(tarefa, cod, antes, alvo, erros, camada):
     if tarefa == '1C2-13':
         if cod not in DE_1883:
             return antes, 0
-        return re.sub(r'(?m)^@conferencia .*$', lambda m: CONFERENCIA, antes, count=1), 1
+        return re.sub(r'(?m)^@conferencia .*$', lambda m: CONFERENCIA_1C2_13, antes, count=1), 1
     raise ValueError(tarefa)
 
 
@@ -353,22 +354,29 @@ def auditar():
             erros.append('%s: contagens sem tarefa' % cod)
     final = O((cod, sha(arquivo(FINAL, cod))) for cod in TOMO4)
     # 4. correções autorizadas depois do commit auditado: arquivo de agora = arquivo de FINAL + só as trocas registradas
+    # as correções aplicam-se em sequência, cada uma sobre o resultado da anterior; o resultado final tem de ser o arquivo de agora
     correcoes, atual = [], O()
+    cur = O((cod, arquivo(FINAL, cod)) for cod in TOMO4)
+    agora = O((cod, open(os.path.join(V, 'frances', cod + '.txt'), encoding='utf-8').read()) for cod in TOMO4)
+    por_correcao = []
     for tarefa, nome in CORRECOES.items():
         r = json.load(open(os.path.join(V, nome), encoding='utf-8'), object_pairs_hook=O)
         linhas = O()
         for cod in TOMO4:
-            antes = arquivo(FINAL, cod)
-            agora = open(os.path.join(V, 'frances', cod + '.txt'), encoding='utf-8').read()
             its = [i for i in r['itens'] if i['codigo'] == cod]
-            e = trocas(antes, its, agora, erros, tarefa + ' ' + cod)
-            igual = e == agora
-            if not igual:
-                erros.append('%s %s: arquivo de agora diferente do commit %s com as trocas registradas' % (tarefa, cod, FINAL))
-            if (antes != agora) != bool(its):
+            e = trocas(cur[cod], its, agora[cod], erros, tarefa + ' ' + cod)
+            if (e != cur[cod]) != bool(its):
                 erros.append('%s %s: mudou sem troca registrada, ou troca registrada sem mudança' % (tarefa, cod))
-            linhas[cod] = O([('mudou', antes != agora), ('trocas_registradas', len(its)), ('igual_ao_registro', igual)])
-            atual[cod] = sha(agora)
+            linhas[cod] = O([('mudou', e != cur[cod]), ('trocas_registradas', len(its)), ('igual_ao_registro', None)])
+            cur[cod] = e
+        por_correcao.append((tarefa, nome, r, linhas))
+    for cod in TOMO4:
+        if cur[cod] != agora[cod]:
+            erros.append('%s: arquivo de agora diferente do commit %s com as trocas registradas das correções' % (cod, FINAL))
+        atual[cod] = sha(agora[cod])
+    for tarefa, nome, r, linhas in por_correcao:
+        for cod, x in linhas.items():
+            x['igual_ao_registro'] = cur[cod] == agora[cod]
         correcoes.append(O([('tarefa', tarefa), ('registro', nome), ('trocas', len(r['itens'])),
                             ('sermoes_mudados', [c for c, x in linhas.items() if x['mudou']]), ('sermoes', linhas),
                             ('todos_iguais_ao_registro', all(x['igual_ao_registro'] for x in linhas.values()))]))

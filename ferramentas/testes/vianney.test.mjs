@@ -76,7 +76,7 @@ const FEITA_1C2_14 = () => !!REG.etapas.etapa_1.subetapas['1C2'].tarefas.andamen
 const T2_16 = () => REG.etapas.etapa_1.subetapas['1C2'].tarefas.andamento.some((a) => a.tarefa === '1C2-16');
 const conferenciaDoTomo4 = (texto) => {
   for (let n = 64; n <= 79; n++) {
-    if (FEITA_1C2_13()) assert.match(texto(`v${n}`), /^@conferencia revisto pela edição de 1883 \(tarefas 1C2-03 a 1C2-12\): .*medida final em revisao-1883\/medida-tomo4\.json$/m, `v${n}`);
+    if (FEITA_1C2_13()) assert.match(texto(`v${n}`), /^@conferencia revisto pela edição de 1883 \(tarefas 1C2-03 a 1C2-12; algarismos no lugar de letras corrigidos na 1C2-15\): .*registro-tomo4-d\.json, registro-tomo4-e\.json, .*medida final em revisao-1883\/medida-tomo4\.json$/m, `v${n}`);
     else assert.match(texto(`v${n}`), /^@conferencia .*\(revisão pendente\)$/m, `v${n}`);
   }
   for (let n = 64; n <= 85; n++) assert.equal(!!CAT.find((s) => s.codigo === `v${n}`).revisao_1883, FEITA_1C2_13() && n <= 79, `v${n}: revisao_1883 no catálogo`);
@@ -1440,9 +1440,9 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.deepEqual(achados, []);
     // medida refeita (982 -> 980), catálogo e auditoria com a correção; a linha @conferencia não mudou
     assert.equal(ler('revisao-1883/medida-tomo4.json').refeita.diferencas_antes_da_correcao, 982);
-    assert.deepEqual(ler('revisao-1883/auditoria-tomo4.json').correcoes_posteriores.map((x) => [x.tarefa, x.registro, x.trocas]), [['1C2-15', 'revisao-1883/registro-tomo4-e.json', 8]]);
+    assert.deepEqual(ler('revisao-1883/auditoria-tomo4.json').correcoes_posteriores.map((x) => [x.tarefa, x.registro, x.trocas]), [['1C2-15', 'revisao-1883/registro-tomo4-e.json', 8], ['1C2-16', 'revisao-1883/linha-conferencia-tomo4.json', 16]]);
     for (let n = 64; n <= 79; n++) assert.ok(CAT.find((x) => x.codigo === `v${n}`).revisao_1883.registros.includes('revisao-1883/registro-tomo4-e.json'), `v${n}`);
-    for (let n = 64; n <= 79; n++) assert.match(texto(`v${n}`), /^@conferencia revisto pela edição de 1883 \(tarefas 1C2-03 a 1C2-12\)/m, `v${n}`);
+    for (let n = 64; n <= 79; n++) assert.match(texto(`v${n}`), /^@conferencia revisto pela edição de 1883 \(tarefas 1C2-03 a 1C2-12; algarismos no lugar de letras corrigidos na 1C2-15\)/m, `v${n}`);
   });
 
   test('1C2-15: relatório do tomo 4 com os números dos registros, a situação de cada tarefa e as pendências; parada para a 1C2-16', () => {
@@ -1481,6 +1481,26 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     }
     for (const k of ['V17', 'V13', 'V18', '1C3', 'V1', 'linha_conferencia']) assert.ok(t15.relatorio.pendencias[k], k);
     assert.ok(md.includes('«(Note du Saint.)»') && md.includes('continua **pendência**'));
+  });
+
+  test('1C2-16: a linha @conferencia de v64–v79 cita a correção dos 8 algarismos (ressalva da aprovação), só a linha de metadados muda', () => {
+    const L = ler('revisao-1883/linha-conferencia-tomo4.json');
+    assert.equal(L.itens.length, 16);
+    const depois = new Set(L.itens.map((i) => i.depois));
+    assert.equal(depois.size, 1);
+    const [nova] = depois;
+    assert.match(nova, /^@conferencia revisto pela edição de 1883 \(tarefas 1C2-03 a 1C2-12; algarismos no lugar de letras corrigidos na 1C2-15\): .*registro-tomo4-e\.json/);
+    for (let n = 64; n <= 79; n++) {
+      const c = `v${n}`;
+      const it = L.itens.find((i) => i.codigo === c);
+      assert.ok(it, c);
+      assert.equal(it.bloco, '@conferencia');
+      assert.match(it.antes, /^@conferencia revisto pela edição de 1883 \(tarefas 1C2-03 a 1C2-12\): /, c);
+      assert.equal(texto(c).split('\n').filter((l) => l.startsWith('@conferencia ')).join('\n'), nova, c);
+      assert.ok(!texto(c).includes(it.antes), c);
+    }
+    const cp = ler('revisao-1883/auditoria-tomo4.json').correcoes_posteriores.find((x) => x.tarefa === '1C2-16');
+    assert.ok(cp && cp.todos_iguais_ao_registro && cp.sermoes_mudados.length === 16);
   });
 
   test('registro: Etapa 0 concluída, Etapa 1 em andamento e nada publicado', () => {
