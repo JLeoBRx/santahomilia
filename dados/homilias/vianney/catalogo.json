@@ -3876,7 +3876,7 @@
    ],
    "paragrafos": 19,
    "notas": 13,
-   "palavras": 6181,
+   "palavras": 6183,
    "arquivo": "homilias/vianney/frances/v64",
    "colacao_1883": {
     "cobertura": 101.2,
@@ -3903,10 +3903,11 @@
      "revisao-1883/registro-tomo4-b.json",
      "revisao-1883/registro-tomo4-c.json",
      "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4-e.json",
      "revisao-1883/registro-tomo4.json"
     ],
-    "diferencas_conferidas": 13,
-    "trocadas": 6,
+    "diferencas_conferidas": 16,
+    "trocadas": 9,
     "hifens_tirados": 4,
     "mantidas_ruido_do_ocr": 2,
     "agrupadas": 0,
@@ -3978,10 +3979,11 @@
      "revisao-1883/registro-tomo4-b.json",
      "revisao-1883/registro-tomo4-c.json",
      "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4-e.json",
      "revisao-1883/registro-tomo4.json"
     ],
-    "diferencas_conferidas": 16,
-    "trocadas": 10,
+    "diferencas_conferidas": 17,
+    "trocadas": 11,
     "hifens_tirados": 3,
     "mantidas_ruido_do_ocr": 3,
     "agrupadas": 0,
@@ -4054,6 +4056,7 @@
      "revisao-1883/registro-tomo4-b.json",
      "revisao-1883/registro-tomo4-c.json",
      "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4-e.json",
      "revisao-1883/registro-tomo4.json"
     ],
     "diferencas_conferidas": 15,
@@ -4130,6 +4133,7 @@
      "revisao-1883/registro-tomo4-b.json",
      "revisao-1883/registro-tomo4-c.json",
      "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4-e.json",
      "revisao-1883/registro-tomo4.json"
     ],
     "diferencas_conferidas": 8,
@@ -4204,6 +4208,7 @@
      "revisao-1883/registro-tomo4-b.json",
      "revisao-1883/registro-tomo4-c.json",
      "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4-e.json",
      "revisao-1883/registro-tomo4.json"
     ],
     "diferencas_conferidas": 12,
@@ -4253,7 +4258,7 @@
    ],
    "paragrafos": 19,
    "notas": 9,
-   "palavras": 5660,
+   "palavras": 5661,
    "arquivo": "homilias/vianney/frances/v69",
    "colacao_1883": {
     "cobertura": 100.3,
@@ -4279,10 +4284,11 @@
      "revisao-1883/registro-tomo4-b.json",
      "revisao-1883/registro-tomo4-c.json",
      "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4-e.json",
      "revisao-1883/registro-tomo4.json"
     ],
-    "diferencas_conferidas": 15,
-    "trocadas": 6,
+    "diferencas_conferidas": 16,
+    "trocadas": 7,
     "hifens_tirados": 4,
     "mantidas_ruido_do_ocr": 5,
     "agrupadas": 0,
@@ -4356,6 +4362,7 @@
      "revisao-1883/registro-tomo4-b.json",
      "revisao-1883/registro-tomo4-c.json",
      "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4-e.json",
      "revisao-1883/registro-tomo4.json"
     ],
     "diferencas_conferidas": 15,
@@ -4432,6 +4439,7 @@
      "revisao-1883/registro-tomo4-b.json",
      "revisao-1883/registro-tomo4-c.json",
      "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4-e.json",
      "revisao-1883/registro-tomo4.json"
     ],
     "diferencas_conferidas": 9,
@@ -4510,6 +4518,7 @@
      "revisao-1883/registro-tomo4-b.json",
      "revisao-1883/registro-tomo4-c.json",
      "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4-e.json",
      "revisao-1883/registro-tomo4.json"
     ],
     "diferencas_conferidas": 10,
@@ -4560,7 +4569,7 @@
    ],
    "paragrafos": 18,
    "notas": 18,
-   "palavras": 5865,
+   "palavras": 5867,
    "arquivo": "homilias/vianney/frances/v73",
    "colacao_1883": {
     "cobertura": 100.1,
@@ -4587,10 +4596,11 @@
      "revisao-1883/registro-tomo4-b.json",
      "revisao-1883/registro-tomo4-c.json",
      "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4-e.json",
      "revisao-1883/registro-tomo4.json"
     ],
-    "diferencas_conferidas": 16,
-    "trocadas": 5,
+    "diferencas_conferidas": 18,
+    "trocadas": 7,
     "hifens_tirados": 4,
     "mantidas_ruido_do_ocr": 7,
     "agrupadas": 0,
@@ -4664,6 +4674,7 @@
      "revisao-1883/registro-tomo4-b.json",
      "revisao-1883/registro-tomo4-c.json",
      "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4-e.json",
      "revisao-1883/registro-tomo4.json"
     ],
     "diferencas_conferidas": 14,
@@ -4742,10 +4753,11 @@
      "revisao-1883/registro-tomo4-b.json",
      "revisao-1883/registro-tomo4-c.json",
      "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4-e.json",
      "revisao-1883/registro-tomo4.json"
     ],
-    "diferencas_conferidas": 14,
-    "trocadas": 6,
+    "diferencas_conferidas": 15,
+    "trocadas": 7,
     "hifens_tirados": 5,
     "mantidas_ruido_do_ocr": 3,
     "agrupadas": 0,
@@ -4820,6 +4832,7 @@
      "revisao-1883/registro-tomo4-b.json",
      "revisao-1883/registro-tomo4-c.json",
      "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4-e.json",
      "revisao-1883/registro-tomo4.json"
     ],
     "diferencas_conferidas": 25,
@@ -4893,6 +4906,7 @@
      "revisao-1883/registro-tomo4-b.json",
      "revisao-1883/registro-tomo4-c.json",
      "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4-e.json",
      "revisao-1883/registro-tomo4.json"
     ],
     "diferencas_conferidas": 13,
@@ -4970,6 +4984,7 @@
      "revisao-1883/registro-tomo4-b.json",
      "revisao-1883/registro-tomo4-c.json",
      "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4-e.json",
      "revisao-1883/registro-tomo4.json"
     ],
     "diferencas_conferidas": 7,
@@ -5048,6 +5063,7 @@
      "revisao-1883/registro-tomo4-b.json",
      "revisao-1883/registro-tomo4-c.json",
      "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4-e.json",
      "revisao-1883/registro-tomo4.json"
     ],
     "diferencas_conferidas": 17,

@@ -11,6 +11,9 @@ de cada sermão antes e depois.
 Uso (na raiz do repositório, com o histórico do git):
   auditar    refaz tudo e grava revisao-1883/auditoria-tomo4.json
   conferir   refaz tudo e confere com o registro gravado (e o estado final com os arquivos atuais)
+
+Correções posteriores à auditoria (CORRECOES): mudanças do texto autorizadas depois do commit auditado, cada uma com o
+seu registro. O arquivo de agora tem de ser o do commit auditado com só as trocas registradas de cada correção.
 """
 import hashlib
 import json
@@ -36,6 +39,10 @@ DE_1883 = ['v%d' % i for i in range(64, 80)]
 COMMITS = O([
     ('e390afa', '1C2-04'), ('b51436d', '1C2-05'), ('37e72be', '1C2-06'), ('44b5c6c', '1C2-07'), ('b9cf3ff', '1C2-09'),
     ('503b7f9', '1C2-10'), ('6954317', '1C2-11'), ('65b6cbd', '1C2-12'), ('235ed4d', '1C2-13'),
+])
+# correções autorizadas depois do commit auditado (FINAL): tarefa -> registro com as trocas «antes» -> «depois»
+CORRECOES = O([
+    ('1C2-15', 'revisao-1883/registro-tomo4-e.json'),  # os 8 algarismos no lugar de letras («Corrigir os 8 casos»)
 ])
 REGISTROS = O([
     ('1C2-04', 'revisao-1883/registro-tomo4.json'), ('1C2-05', 'revisao-1883/registro-tomo4-b.json'),
@@ -345,12 +352,33 @@ def auditar():
         if any(soma[k] != d[k] - a[k] for k in a):
             erros.append('%s: contagens sem tarefa' % cod)
     final = O((cod, sha(arquivo(FINAL, cod))) for cod in TOMO4)
+    # 4. correções autorizadas depois do commit auditado: arquivo de agora = arquivo de FINAL + só as trocas registradas
+    correcoes, atual = [], O()
+    for tarefa, nome in CORRECOES.items():
+        r = json.load(open(os.path.join(V, nome), encoding='utf-8'), object_pairs_hook=O)
+        linhas = O()
+        for cod in TOMO4:
+            antes = arquivo(FINAL, cod)
+            agora = open(os.path.join(V, 'frances', cod + '.txt'), encoding='utf-8').read()
+            its = [i for i in r['itens'] if i['codigo'] == cod]
+            e = trocas(antes, its, agora, erros, tarefa + ' ' + cod)
+            igual = e == agora
+            if not igual:
+                erros.append('%s %s: arquivo de agora diferente do commit %s com as trocas registradas' % (tarefa, cod, FINAL))
+            if (antes != agora) != bool(its):
+                erros.append('%s %s: mudou sem troca registrada, ou troca registrada sem mudança' % (tarefa, cod))
+            linhas[cod] = O([('mudou', antes != agora), ('trocas_registradas', len(its)), ('igual_ao_registro', igual)])
+            atual[cod] = sha(agora)
+        correcoes.append(O([('tarefa', tarefa), ('registro', nome), ('trocas', len(r['itens'])),
+                            ('sermoes_mudados', [c for c, x in linhas.items() if x['mudou']]), ('sermoes', linhas),
+                            ('todos_iguais_ao_registro', all(x['igual_ao_registro'] for x in linhas.values()))]))
     reg = O()
     reg['_leia'] = [
         'Tarefa 1C2-14 (testes e diffs). Gerado por ferramentas/homilias/vianney/auditoria_tomo4.py auditar.',
         'Para cada commit que mudou frances/v64–v85 desde %s, o arquivo do commit foi refeito a partir do arquivo do commit anterior só com o registro da tarefa daquele commit, e comparado letra por letra. «igual_ao_registro» verdadeiro: a mudança do commit é exatamente a registrada.' % BASE,
         '«camada_1893»: cada forma de 1893 que saiu do texto e o registro onde ficou guardada, conferida com o texto que estava no arquivo.',
         '«contagens»: [antes, depois] de cada sermão (antes: %s; depois: %s), com a tarefa de cada mudança («mudancas_por_tarefa»); cada mudança está num commit cuja diferença é exatamente a registrada.' % (BASE, FINAL),
+        '«correcoes_posteriores»: correções do texto autorizadas depois do commit auditado (%s); o arquivo de agora foi refeito a partir do arquivo daquele commit só com as trocas do registro de cada correção e comparado letra por letra. «sha256_atual»: o texto conferido de agora, que «conferir» exige nos arquivos.' % FINAL,
     ]
     reg['tarefa'] = '1C2-14'
     reg['data'] = '2026-12-15'
@@ -360,11 +388,16 @@ def auditar():
     reg['camada_1893'] = camada
     reg['contagens'] = cont
     reg['sha256_final'] = final
+    if CORRECOES:
+        reg['correcoes_posteriores'] = correcoes
+        reg['sha256_atual'] = atual
     reg['resumo'] = O([('commits', len(COMMITS)), ('sermoes_comparados_por_commit', len(TOMO4)),
                        ('comparacoes', len(COMMITS) * len(TOMO4)),
                        ('sermoes_mudados', sum(len(x['sermoes_mudados']) for x in por_commit.values())),
                        ('todos_iguais_ao_registro', all(x['todos_iguais_ao_registro'] for x in por_commit.values())),
                        ('camada_1893_conferida', len(camada)), ('camada_1893_igual', sum(1 for x in camada if x['igual_ao_arquivo'])),
+                       ('correcoes_posteriores', [O([('tarefa', x['tarefa']), ('trocas', x['trocas']), ('sermoes_mudados', len(x['sermoes_mudados'])),
+                                                     ('todos_iguais_ao_registro', x['todos_iguais_ao_registro'])]) for x in correcoes]),
                        ('erros', len(erros))])
     return reg, erros
 
@@ -378,12 +411,12 @@ def gravar(reg):
 def conferir():
     reg, erros = auditar()
     g = json.load(open(REG, encoding='utf-8'), object_pairs_hook=O)
-    for k in ('commits', 'camada_1893', 'contagens', 'sha256_final', 'resumo'):
+    for k in ('commits', 'camada_1893', 'contagens', 'sha256_final', 'correcoes_posteriores', 'sha256_atual', 'resumo'):
         if json.loads(json.dumps(reg[k])) != json.loads(json.dumps(g[k])):
             erros.append('registro gravado diferente do refeito: %s' % k)
     for cod in TOMO4:  # o texto de agora é o auditado
-        if sha(open(os.path.join(V, 'frances', cod + '.txt'), encoding='utf-8').read()) != g['sha256_final'][cod]:
-            erros.append('%s: o arquivo mudou depois do commit auditado (%s)' % (cod, FINAL))
+        if sha(open(os.path.join(V, 'frances', cod + '.txt'), encoding='utf-8').read()) != g.get('sha256_atual', g['sha256_final'])[cod]:
+            erros.append('%s: o arquivo mudou depois do texto auditado (%s e as correções registradas)' % (cod, FINAL))
     return reg, erros
 
 
@@ -398,6 +431,8 @@ if __name__ == '__main__':
     for e in erros:
         print('ERRO', e)
     r = reg['resumo']
-    print('commits: %d; sermões mudados: %d; todos iguais ao registro: %s; camada de 1893: %d/%d | erros: %d' % (
-        r['commits'], r['sermoes_mudados'], r['todos_iguais_ao_registro'], r['camada_1893_igual'], r['camada_1893_conferida'], len(erros)))
+    print('commits: %d; sermões mudados: %d; todos iguais ao registro: %s; camada de 1893: %d/%d; correções posteriores: %s | erros: %d' % (
+        r['commits'], r['sermoes_mudados'], r['todos_iguais_ao_registro'], r['camada_1893_igual'], r['camada_1893_conferida'],
+        ', '.join('%s %d trocas em %d sermões, iguais: %s' % (x['tarefa'], x['trocas'], x['sermoes_mudados'], x['todos_iguais_ao_registro'])
+                  for x in r['correcoes_posteriores']) or 'nenhuma', len(erros)))
     sys.exit(1 if erros else 0)

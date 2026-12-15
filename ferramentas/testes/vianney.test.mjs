@@ -24,11 +24,11 @@ const COL = ler('colacao-1883.json').sermoes;
 const INEDITOS = ['v14', 'v17', 'v80', 'v81', 'v82', 'v83', 'v84', 'v85'];
 const texto = (c) => fs.readFileSync(path.join(V, 'frances', c + '.txt'), 'utf8');
 // trocas aplicadas depois de um registro anterior (revisão do tomo 4 pela edição de 1883: 1C2-04 e 1C2-05, palavras;
-// 1C2-06, estrutura): um trecho registrado antes continua no texto se estiver lá tal qual, ou com uma dessas trocas
-// aplicada sobre ele. Num sermão em que uma troca registrada juntou parágrafos (v74, 1C2-06), os números dos
+// 1C2-06, estrutura; 1C2-07; e a correção dos 8 algarismos no lugar de letras, autorizada na 1C2-15, registro-tomo4-e.json):
+// um trecho registrado antes continua no texto se estiver lá tal qual, ou com uma dessas trocas aplicada sobre ele. Num sermão em que uma troca registrada juntou parágrafos (v74, 1C2-06), os números dos
 // @paragrafo seguintes mudaram: ali o trecho é comparado sem o número do parágrafo (as palavras, a pontuação e o
 // lugar da divisão continuam a ser exigidos).
-const REVISOES_POSTERIORES = ['registro-tomo4.json', 'registro-tomo4-b.json', 'registro-tomo4-c.json', 'registro-tomo4-d.json']
+const REVISOES_POSTERIORES = ['registro-tomo4.json', 'registro-tomo4-b.json', 'registro-tomo4-c.json', 'registro-tomo4-d.json', 'registro-tomo4-e.json']
   .filter((f) => fs.existsSync(path.join(V, 'revisao-1883', f)))
   .flatMap((f) => ler('revisao-1883/' + f).itens.filter((r) => r.antes !== r.depois))
   .concat(fs.existsSync(path.join(V, 'revisao-1883', 'registro-notas-tomo4.json'))
@@ -1190,7 +1190,15 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.equal(vistas.length, M.depois.vistas_na_imagem);
     assert.equal(M.itens.length - vistas.length, M.depois.nao_vistas);
     assert.equal(Object.values(M.depois.nao_vistas_por_base).reduce((a, b) => a + b, 0), M.depois.nao_vistas);
-    assert.deepEqual(M.depois.nao_vistas_por_base, { V11: 150, 'V11/V14': 85, V13: 422, V18: 222 });
+    // a correção dos 8 algarismos no lugar de letras (autorizada na 1C2-15) refez a medida: 982 -> 980, uma diferença V13 e uma V18
+    // deixam de ser acusadas (a pontuação junto do «0» que o OCR 1 lia), e só elas
+    if (M.refeita) {
+      assert.equal(M.refeita.diferencas_antes_da_correcao, 982);
+      assert.equal(M.depois.diferencas, 980);
+      assert.match(M.refeita.tarefa, /^1C2-15 .*«Corrigir os 8 casos»/);
+      assert.deepEqual(Object.entries(M.resolvidas.por_decisao).filter(([k]) => k.startsWith('1C2-15')).map(([, n]) => n), [2]);
+      assert.deepEqual(M.depois.nao_vistas_por_base, { V11: 150, 'V11/V14': 85, V13: 421, V18: 221 });
+    } else assert.deepEqual(M.depois.nao_vistas_por_base, { V11: 150, 'V11/V14': 85, V13: 422, V18: 222 });
     assert.equal(M.itens.filter((x) => x.vista_em === '1C2-13').length, 5);
     // uma troca decidida que a diferença ainda acusa só pode ser resto do OCR, explicado
     const aplicadas = new Set(['registro-tomo4.json', 'registro-tomo4-b.json', 'registro-tomo4-c.json', 'registro-tomo4-d.json']
@@ -1222,7 +1230,9 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
       assert.equal(ps.vistas_na_imagem + ps.nao_vistas, ps.depois, c);
     }
     // catálogo de v64–v85: igual aos arquivos
-    const regs = ['registro-tomo4.json', 'registro-tomo4-b.json', 'registro-tomo4-c.json', 'registro-tomo4-d.json'].flatMap((f) => ler(`revisao-1883/${f}`).itens);
+    // (com a correção dos 8 algarismos autorizada na 1C2-15, registro-tomo4-e.json, quando existe: as suas trocas contam no catálogo)
+    const regs = ['registro-tomo4.json', 'registro-tomo4-b.json', 'registro-tomo4-c.json', 'registro-tomo4-d.json', 'registro-tomo4-e.json']
+      .filter((f) => fs.existsSync(path.join(V, 'revisao-1883', f))).flatMap((f) => ler(`revisao-1883/${f}`).itens);
     for (let n = 64; n <= 85; n++) {
       const c = `v${n}`, t = texto(c), s = CAT.find((x) => x.codigo === c);
       assert.equal(s.paragrafos, (t.match(/^@paragrafo \d+$/gm) || []).length, `${c}: parágrafos`);
@@ -1279,7 +1289,11 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     const AU = ler('revisao-1883/auditoria-tomo4.json');
     assert.equal(AU.base, 'b1b5139');
     assert.equal(AU.final, '235ed4d');
-    assert.deepEqual(AU.resumo, { commits: 9, sermoes_comparados_por_commit: 22, comparacoes: 198, sermoes_mudados: 121, todos_iguais_ao_registro: true, camada_1893_conferida: 61, camada_1893_igual: 61, erros: 0 });
+    // correções autorizadas depois da auditoria (a dos 8 algarismos, na 1C2-15): no resumo, cada uma com as trocas e os sermões
+    const CP = AU.correcoes_posteriores ?? [];
+    const resumo = { commits: 9, sermoes_comparados_por_commit: 22, comparacoes: 198, sermoes_mudados: 121, todos_iguais_ao_registro: true, camada_1893_conferida: 61, camada_1893_igual: 61, erros: 0 };
+    if (AU.correcoes_posteriores) resumo.correcoes_posteriores = CP.map((x) => ({ tarefa: x.tarefa, trocas: x.trocas, sermoes_mudados: x.sermoes_mudados.length, todos_iguais_ao_registro: true }));
+    assert.deepEqual(AU.resumo, resumo);
     // (a ordem das chaves não vale em JS: «6954317» é chave numérica; a ordem dos commits está conferida pela ferramenta no git log)
     assert.deepEqual(Object.fromEntries(Object.entries(AU.commits).map(([c, x]) => [c, x.tarefa])), { e390afa: '1C2-04', b51436d: '1C2-05', '37e72be': '1C2-06', '44b5c6c': '1C2-07', b9cf3ff: '1C2-09', '503b7f9': '1C2-10', 6954317: '1C2-11', '65b6cbd': '1C2-12', '235ed4d': '1C2-13' });
     const T4 = Array.from({ length: 22 }, (_, i) => `v${64 + i}`);
@@ -1321,8 +1335,24 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
         assert.equal(C[k][0] + delta, C[k][1], `${s}: ${k} — mudança sem tarefa`);
       }
     }
-    // os arquivos de hoje são os auditados (nenhuma tarefa posterior à 1C2-13 mudou o texto do tomo 4)
-    for (const s of T4) assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(V, 'frances', s + '.txt'))).digest('hex'), AU.sha256_final[s], `${s}: arquivo diferente do auditado`);
+    // os arquivos de hoje são os auditados: os do commit 235ed4d, ou, depois de uma correção posterior registrada, os desse commit com
+    // só as trocas do registro da correção (sha256_atual); nenhum outro sermão muda
+    for (const x of CP) {
+      const r = ler(x.registro).itens;
+      assert.deepEqual(Object.keys(x.sermoes), T4, `${x.tarefa}: os 22 sermões comparados`);
+      assert.equal(x.trocas, r.length, x.tarefa);
+      assert.deepEqual(x.sermoes_mudados, [...new Set(r.map((i) => i.codigo))].sort(), x.tarefa);
+      for (const [c, y] of Object.entries(x.sermoes)) {
+        assert.equal(y.igual_ao_registro, true, `${x.tarefa} ${c}`);
+        assert.equal(y.trocas_registradas, r.filter((i) => i.codigo === c).length, `${x.tarefa} ${c}`);
+        assert.equal(y.mudou, y.trocas_registradas > 0, `${x.tarefa} ${c}`);
+      }
+    }
+    const atual = AU.sha256_atual ?? AU.sha256_final, mudadosDepois = new Set(CP.flatMap((x) => x.sermoes_mudados));
+    for (const s of T4) {
+      assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(V, 'frances', s + '.txt'))).digest('hex'), atual[s], `${s}: arquivo diferente do auditado`);
+      assert.equal(atual[s] !== AU.sha256_final[s], mudadosDepois.has(s), `${s}: só a correção registrada muda o arquivo depois de 235ed4d`);
+    }
     // regras dos tomos 1–3 estendidas ao tomo 4 —
     // decisões: cada uma com registro, nenhuma repetida, nenhuma em dúvida; as remetidas resolvidas na tarefa indicada (ou pendência V17)
     const RD = path.join(V, 'revisao-1883');
@@ -1366,6 +1396,49 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
       if (s.inedito) assert.ok(!cont['1883'] && !s.revisao_1883, `${s.codigo}: inédito com 1883`);
       else assert.equal(s.revisao_1883?.estado, 'aplicada', `${s.codigo}: revisão não aplicada`);
     }
+  });
+
+  test('1C2-15: os 8 algarismos no lugar de letras do tomo 4, conferidos na imagem de 1883, corrigidos só com autorização («Corrigir os 8 casos») e registrados', () => {
+    const t15 = REG.etapas.etapa_1.subetapas['1C2'].tarefas.andamento.find((a) => a.tarefa === '1C2-15');
+    const E = path.join(V, 'revisao-1883', 'registro-tomo4-e.json');
+    // algarismo 0 ou 1 dentro de uma palavra, ou «0»/«1» solto antes de uma palavra, no corpo de v64–v79 (o «1» de «moi 1 ”», v74, é da V13)
+    const L = 'A-Za-zÀ-ÖØ-öø-ÿŒœÆæ';
+    const ALG = new RegExp(`(?<![${L}0-9])(?:[${L}]+[01][${L}]*|[01][${L}]+)(?![${L}0-9])|(?<![${L}0-9.,])[01](?= [${L}])`, 'gu');
+    const achados = [];
+    for (let n = 64; n <= 79; n++) for (const m of texto(`v${n}`).matchAll(/^@paragrafo \d+\n(.*)$/gm)) for (const x of m[1].matchAll(ALG)) achados.push(`v${n}: ${m[1].slice(Math.max(0, x.index - 12), x.index + 12)}`);
+    if (!t15?.correcao) {
+      assert.ok(!fs.existsSync(E), 'correção sem autorização registrada');
+      return;
+    }
+    const C = t15.correcao;
+    assert.ok(C.autorizacao.texto.includes('«Corrigir os 8 casos»'));
+    // as 8 trocas: cada uma é uma ocorrência do achado, decisão S com página de 1883, e só troca o algarismo pela letra
+    const R = ler('revisao-1883/registro-tomo4-e.json').itens;
+    assert.equal(R.length, 8);
+    assert.deepEqual(R.map((r) => r.id), ['v64-f001', 'v64-f002', 'v64-f003', 'v65-f001', 'v69-f001', 'v73-f001', 'v73-f002', 'v75-f001']);
+    const oc = t15.achado.ocorrencias;
+    assert.equal(oc.length, 8);
+    for (const r of R) {
+      assert.equal(r.acao, 'S', r.id);
+      assert.ok(r.paginas_1883_pdf.length && /imprime/.test(r.motivo), r.id);
+      assert.equal(r.antes.length, r.depois.length, r.id);
+      const pos = [...r.antes].map((ch, i) => i).filter((i) => r.antes[i] !== r.depois[i]);
+      assert.equal(pos.length, 1, `${r.id}: uma só letra muda`);
+      assert.ok(/[01]/.test(r.antes[pos[0]]) && /[Oli]/.test(r.depois[pos[0]]), `${r.id}: algarismo trocado pela letra`);
+      const nucleo = r.antes.slice(pos[0] - (/\p{L}/u.test(r.antes[pos[0] - 1] ?? '') ? 1 : 0), pos[0] + 8); // o algarismo e o que vem depois
+      assert.ok(oc.some((o) => o.sermao === r.codigo && o.texto.includes(nucleo)), `${r.id}: ocorrência do achado`);
+      assert.ok(texto(r.codigo).includes(r.depois) && !texto(r.codigo).includes(r.antes), `${r.id}: aplicada`);
+    }
+    // as decisões (decisoes-tomo4-e.tsv) são as do registro
+    const dec = fs.readFileSync(path.join(V, 'revisao-1883', 'decisoes-tomo4-e.tsv'), 'utf8').split('\n').filter((l) => l.trim() && !l.startsWith('#')).map((l) => l.split('\t'));
+    assert.deepEqual(dec.map((d) => [d[0], d[1], d[2], d[3]]), R.map((r) => [r.id, 'S', r.antes, r.depois]));
+    // nenhum algarismo no lugar de letra continua no corpo de v64–v79
+    assert.deepEqual(achados, []);
+    // medida refeita (982 -> 980), catálogo e auditoria com a correção; a linha @conferencia não mudou
+    assert.equal(ler('revisao-1883/medida-tomo4.json').refeita.diferencas_antes_da_correcao, 982);
+    assert.deepEqual(ler('revisao-1883/auditoria-tomo4.json').correcoes_posteriores.map((x) => [x.tarefa, x.registro, x.trocas]), [['1C2-15', 'revisao-1883/registro-tomo4-e.json', 8]]);
+    for (let n = 64; n <= 79; n++) assert.ok(CAT.find((x) => x.codigo === `v${n}`).revisao_1883.registros.includes('revisao-1883/registro-tomo4-e.json'), `v${n}`);
+    for (let n = 64; n <= 79; n++) assert.match(texto(`v${n}`), /^@conferencia revisto pela edição de 1883 \(tarefas 1C2-03 a 1C2-12\)/m, `v${n}`);
   });
 
   test('registro: Etapa 0 concluída, Etapa 1 em andamento e nada publicado', () => {

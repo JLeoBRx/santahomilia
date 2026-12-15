@@ -235,3 +235,24 @@ A aplicação é a 1C2-04; até lá o texto de trabalho não muda. Detalhes em `
 - Nenhuma mudança sem decisão; nada a corrigir no texto; a condição de parada antes do relatório não se aplicou.
 - `notas_1883.py conferir` ajustada à renumeração da 1C2-11 (compõe as renumerações da 1C2-09 e da 1C2-11): 218 notas, 0 erros (antes, 44 diferenças, nenhuma de texto). Só a ferramenta mudou.
 - Testes estendidos ao tomo 4 (decisões e registros, remetidas resolvidas, V3, V4, V10, estado da revisão no catálogo) e à auditoria; 542 de 542 passam; sete provas negativas numa cópia, todas acusadas.
+
+**1C2-15, parada e correção dos 8 algarismos (15/12/2026)**: ao rever as pendências para o relatório, apareceram oito algarismos no lugar de letras no texto do tomo 4, anotados na 1C2-11 para a medida final e não tratados na 1C2-13; o levantamento não os acusa, por isso não estavam na medida. Pela condição da autorização, o relatório parou e o caso foi ao responsável, que decidiu «Corrigir os 8 casos».
+
+| Decisão | Página de 1883 (PDF) | Antes | Depois |
+|---|---|---|---|
+| v64-f001 | 16 | «Sauveur ?... 0 mon Dieu !» | «Sauveur ?... O mon Dieu !» |
+| v64-f002 | 17 | «péché ? 0 mon Dieu,» | «péché ? O mon Dieu,» |
+| v64-f003 | 24 | «toute 1a cour» | «toute la cour» |
+| v65-f001 | 45 | «a tracé 1e chemin» | «a tracé le chemin» |
+| v69-f001 | 119 | «découpée ! 0 mon Dieu,» | «découpée ! O mon Dieu,» |
+| v73-f001 | 175 | «“ 0 mon Dieu, s’écrie» | «“ O mon Dieu, s’écrie» |
+| v73-f002 | 186 | «Fils. 0 Père éternel» | «Fils. O Père éternel» |
+| v75-f001 | 211 | «comme i1 l’a fait» | «comme il l’a fait» |
+
+- Os oito conferidos na imagem de 1883 (recortes ampliados): 1883 imprime a letra. Decisões S em `decisoes-tomo4-e.tsv`, registro em `registro-tomo4-e.json`; aplicadas com `revisao_1883.py manual`, depois de simulação idêntica numa cópia. Só o algarismo mudou; a pontuação e o espaçamento do texto de trabalho ficam (V11, V13).
+- Só 8 linhas de corpo mudaram em v64, v65, v69, v73 e v75; notas, chamadas, marcas de origem, cabeçalhos, epígrafes e parágrafos iguais; nenhum outro sermão mudou. Nenhum algarismo no lugar de letra continua no corpo de v64–v79 (o «1» de «moi 1 ”», v74, é da V13).
+- Medida refeita sobre o texto corrigido: 982 → 980 diferenças restantes (103 vistas na imagem, 877 não vistas: V13 421, V18 221, V11 150, V11/V14 85), todas explicadas. Deixam de ser acusadas a pontuação junto do «0» em v64 (v64-s016) e em v73 (v73-s022); uma aspa de v73 deixa de alinhar com o OCR 1, explicado.
+- Catálogo: palavras de v64, v69 e v73; contagens da revisão de v64, v65, v69, v73 e v75; `registro-tomo4-e.json` nos registros dos 16 sermões. A linha `@conferencia` não mudou (continua a citar as tarefas 1C2-03 a 1C2-12).
+- Auditoria: o texto de agora é o do commit 235ed4d com só as trocas registradas da correção (`correcoes_posteriores`, `sha256_atual`).
+- O mesmo erro nos tomos 1 a 3 (corpo e notas de 1893) e nos inéditos fica para a 1C3.
+- Testes: 543 de 543; quatro provas negativas numa cópia, todas acusadas.

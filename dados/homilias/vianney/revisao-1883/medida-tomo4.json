@@ -8,6 +8,13 @@
  "tomo": 4,
  "tarefa": "1C2-13",
  "data": "2026-12-15",
+ "refeita": {
+  "data": "2026-12-15",
+  "tarefa": "1C2-15 (correção complementar, autorizada pelo responsável: «Corrigir os 8 casos»)",
+  "motivo": "Oito algarismos no lugar de letras corrigidos pela leitura de 1883 (revisao-1883/decisoes-tomo4-e.tsv, registro-tomo4-e.json); o levantamento foi refeito sobre o texto corrigido, com a mesma ferramenta e os mesmos OCR.",
+  "diferencas_antes_da_correcao": 982,
+  "efeito": "As oito correções não eram acusadas pelo levantamento; duas diferenças de pontuação junto do «0» deixam de ser acusadas (RESOLVIDAS_1C2_15) e uma aspa deixa de alinhar em v73 (FORA_EXPLICADA)."
+ },
  "antes": {
   "base": "revisao-1883/levantamento-tomo4.json (1C2-02; texto de b1b5139)",
   "diferencas": 1114,
@@ -42,13 +49,13 @@
  },
  "depois": {
   "base": "levantamento do texto revisto (mesma ferramenta e mesmos OCR)",
-  "diferencas": 982,
+  "diferencas": 980,
   "por_categoria": {
    "estrutura": 6,
    "hifens": 145,
    "ortografia": 236,
    "palavras": 94,
-   "pontuacao": 482,
+   "pontuacao": 480,
    "rodape_no_corpo": 19
   },
   "por_triagem": {
@@ -65,8 +72,8 @@
    "palavras/indeterminada": 22,
    "palavras/ruido": 48,
    "pontuacao/confirmada": 376,
-   "pontuacao/indeterminada": 46,
-   "pontuacao/ruido": 60,
+   "pontuacao/indeterminada": 45,
+   "pontuacao/ruido": 59,
    "rodape_no_corpo/não se aplica": 19
   },
   "vistas_na_imagem": 103,
@@ -77,19 +84,19 @@
    "1C2-09": 19,
    "1C2-13": 5
   },
-  "nao_vistas": 879,
+  "nao_vistas": 877,
   "nao_vistas_por_base": {
    "V11": 150,
    "V11/V14": 85,
-   "V13": 422,
-   "V18": 222
+   "V13": 421,
+   "V18": 221
   },
-  "pareadas_com_antes": 941,
+  "pareadas_com_antes": 939,
   "novas": 41,
   "sem_explicacao": 0
  },
  "resolvidas": {
-  "total": 173,
+  "total": 175,
   "por_decisao": {
    "1C2-03 A": 21,
    "1C2-03 H": 51,
@@ -103,6 +110,7 @@
    "1C2-06 S": 3,
    "1C2-07 S": 2,
    "1C2-11 (chamada posta no ponto de 1883)": 2,
+   "1C2-15 S (algarismo corrigido; a pontuação junto do «0» lido pelo OCR 1 deixa de ser acusada)": 2,
    "sem decisão: o levantamento do texto revisto já não a acusa (palavras, ruido)": 1
   }
  },
@@ -119,7 +127,7 @@
    "travessão depois do número de seção (convenção do texto de trabalho)": 20
   },
   "depois": {
-   "aspas (convenção “ ” do texto de trabalho)": 592,
+   "aspas (convenção “ ” do texto de trabalho)": 591,
    "chamadas no mesmo ponto em 1883 e no texto": 27,
    "chamadas só no texto de trabalho (notas de 1893 ou do projeto)": 174,
    "corte de palavra no fim da linha em 1883 (a mesma palavra)": 36,
@@ -132,8 +140,8 @@
   "mudancas": {
    "aspas (convenção “ ” do texto de trabalho)": {
     "antes": 589,
-    "depois": 592,
-    "explicacao": "v66, v76 e v77: uma aspa a mais em cada, porque uma troca decidida perto dela (v66-b008 «chassé», 1C2-05; v76 «paroles», 1C2-05; v77 «l’infâme», hífen tirado na 1C2-04) permitiu alinhar o trecho com o OCR 1; as outras só mudaram de número de chamada."
+    "depois": 591,
+    "explicacao": "v66, v76 e v77: uma aspa a mais em cada, porque uma troca decidida perto dela (v66-b008 «chassé», 1C2-05; v76 «paroles», 1C2-05; v77 «l’infâme», hífen tirado na 1C2-04) permitiu alinhar o trecho com o OCR 1; as outras só mudaram de número de chamada. v73: uma a menos depois da correção v73-f001 (1C2-15, «“ 0 mon Dieu» → «“ O mon Dieu»): o OCR 1 lê o algarismo «0» onde 1883 imprime a letra O, e a aspa ao lado deixa de alinhar (localizado refazendo o levantamento sem essa correção: 592)."
    },
    "chamadas no mesmo ponto em 1883 e no texto": {
     "antes": 23,
@@ -202,11 +210,11 @@
  "por_sermao": {
   "v64": {
    "antes": 109,
-   "depois": 105,
+   "depois": 104,
    "palavras_antes": 12,
    "palavras_depois": 8,
    "vistas_na_imagem": 10,
-   "nao_vistas": 95
+   "nao_vistas": 94
   },
   "v65": {
    "antes": 83,
@@ -274,11 +282,11 @@
   },
   "v73": {
    "antes": 91,
-   "depois": 83,
+   "depois": 82,
    "palavras_antes": 18,
    "palavras_depois": 13,
    "vistas_na_imagem": 10,
-   "nao_vistas": 73
+   "nao_vistas": 72
   },
   "v74": {
    "antes": 51,
@@ -2658,26 +2666,6 @@
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "sinal trocado",
-   "triagem": "ruido",
-   "bloco": "@paragrafo 6",
-   "texto_de_trabalho": "Sauveur ?... 0",
-   "ocr1": "Sauveur?.,. 0",
-   "ocr2": null,
-   "pagina_1883_pdf": [
-    16
-   ],
-   "item_antes": "v64-s016",
-   "como": "a mesma diferença",
-   "explicacao": "não vista na imagem: o segundo OCR lê como o texto de trabalho; a concordância dos OCR não é confirmação documental (V18)",
-   "base": "V18",
-   "vista_na_imagem": false,
-   "vista_em": null
-  },
-  {
-   "id": "v64-s018",
-   "sermao": "v64",
-   "categoria": "pontuacao",
-   "subcategoria": "sinal trocado",
    "triagem": "indeterminada",
    "bloco": "@paragrafo 6",
    "texto_de_trabalho": "souffrir !... Hélas",
@@ -2694,7 +2682,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s019",
+   "id": "v64-s018",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "travessão só no texto",
@@ -2714,7 +2702,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s020",
+   "id": "v64-s019",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "sinal trocado",
@@ -2734,7 +2722,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s021",
+   "id": "v64-s020",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "sinal trocado",
@@ -2754,7 +2742,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s022",
+   "id": "v64-s021",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "outro sinal a menos no texto",
@@ -2774,7 +2762,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s023",
+   "id": "v64-s022",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "sinal trocado",
@@ -2794,7 +2782,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s024",
+   "id": "v64-s023",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "vírgula a menos no texto",
@@ -2814,7 +2802,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s025",
+   "id": "v64-s024",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "sinal trocado",
@@ -2834,7 +2822,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s026",
+   "id": "v64-s025",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "sinal trocado",
@@ -2854,7 +2842,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s027",
+   "id": "v64-s026",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "vírgula a mais no texto",
@@ -2874,7 +2862,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s028",
+   "id": "v64-s027",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "vírgula a mais no texto",
@@ -2894,7 +2882,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s029",
+   "id": "v64-s028",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "sinal trocado",
@@ -2914,7 +2902,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s030",
+   "id": "v64-s029",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "travessão só no texto",
@@ -2934,7 +2922,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s031",
+   "id": "v64-s030",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "sinal trocado",
@@ -2954,7 +2942,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s032",
+   "id": "v64-s031",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "sinal trocado",
@@ -2974,7 +2962,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s033",
+   "id": "v64-s032",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "vírgula a mais no texto",
@@ -2994,7 +2982,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s034",
+   "id": "v64-s033",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "vírgula a mais no texto",
@@ -3014,7 +3002,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s035",
+   "id": "v64-s034",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "vírgula a mais no texto",
@@ -3034,7 +3022,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s036",
+   "id": "v64-s035",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "vírgula a mais no texto",
@@ -3054,7 +3042,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s037",
+   "id": "v64-s036",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "sinal trocado",
@@ -3074,7 +3062,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s038",
+   "id": "v64-s037",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "outro sinal a menos no texto",
@@ -3094,7 +3082,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s039",
+   "id": "v64-s038",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "vírgula a mais no texto",
@@ -3114,7 +3102,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s040",
+   "id": "v64-s039",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "vírgula a menos no texto",
@@ -3134,7 +3122,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s041",
+   "id": "v64-s040",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "sinal trocado",
@@ -3154,7 +3142,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s042",
+   "id": "v64-s041",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "vírgula a menos no texto",
@@ -3174,7 +3162,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s043",
+   "id": "v64-s042",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "vírgula a mais no texto",
@@ -3194,7 +3182,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s044",
+   "id": "v64-s043",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "outro sinal a mais no texto",
@@ -3214,7 +3202,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s045",
+   "id": "v64-s044",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "sinal trocado",
@@ -3234,7 +3222,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s046",
+   "id": "v64-s045",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "vírgula a menos no texto",
@@ -3254,7 +3242,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s047",
+   "id": "v64-s046",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "vírgula a mais no texto",
@@ -3274,7 +3262,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s048",
+   "id": "v64-s047",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "vírgula a menos no texto",
@@ -3294,7 +3282,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s049",
+   "id": "v64-s048",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "sinal trocado",
@@ -3314,7 +3302,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s050",
+   "id": "v64-s049",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "sinal trocado",
@@ -3334,7 +3322,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s051",
+   "id": "v64-s050",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "travessão só no texto",
@@ -3354,7 +3342,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s052",
+   "id": "v64-s051",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "sinal trocado",
@@ -3374,7 +3362,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s053",
+   "id": "v64-s052",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "sinal trocado",
@@ -3394,7 +3382,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s054",
+   "id": "v64-s053",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "sinal trocado",
@@ -3414,7 +3402,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s055",
+   "id": "v64-s054",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "vírgula a menos no texto",
@@ -3434,7 +3422,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s056",
+   "id": "v64-s055",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "sinal trocado",
@@ -3454,7 +3442,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s057",
+   "id": "v64-s056",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "sinal trocado",
@@ -3474,7 +3462,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s058",
+   "id": "v64-s057",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "vírgula a menos no texto",
@@ -3494,7 +3482,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s059",
+   "id": "v64-s058",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "sinal trocado",
@@ -3514,7 +3502,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s060",
+   "id": "v64-s059",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "vírgula a menos no texto",
@@ -3534,7 +3522,7 @@
    "vista_em": null
   },
   {
-   "id": "v64-s061",
+   "id": "v64-s060",
    "sermao": "v64",
    "categoria": "pontuacao",
    "subcategoria": "vírgula a mais no texto",
@@ -8219,26 +8207,6 @@
    "id": "v73-s022",
    "sermao": "v73",
    "categoria": "pontuacao",
-   "subcategoria": "sinal trocado",
-   "triagem": "indeterminada",
-   "bloco": "@paragrafo 15",
-   "texto_de_trabalho": "Fils. 0",
-   "ocr1": "Fils, 0",
-   "ocr2": null,
-   "pagina_1883_pdf": [
-    186
-   ],
-   "item_antes": "v73-s022",
-   "como": "a mesma diferença",
-   "explicacao": "não vista na imagem: pontuação: passada própria nos quatro tomos, depois da 1C2 (V13); fora do escopo da 1C2-03",
-   "base": "V13",
-   "vista_na_imagem": false,
-   "vista_em": null
-  },
-  {
-   "id": "v73-s023",
-   "sermao": "v73",
-   "categoria": "pontuacao",
    "subcategoria": "vírgula a menos no texto",
    "triagem": "confirmada",
    "bloco": "@paragrafo 17",
@@ -8256,7 +8224,7 @@
    "vista_em": null
   },
   {
-   "id": "v73-s024",
+   "id": "v73-s023",
    "sermao": "v73",
    "categoria": "pontuacao",
    "subcategoria": "vírgula a menos no texto",
@@ -8276,7 +8244,7 @@
    "vista_em": null
   },
   {
-   "id": "v73-s025",
+   "id": "v73-s024",
    "sermao": "v73",
    "categoria": "pontuacao",
    "subcategoria": "vírgula a menos no texto",

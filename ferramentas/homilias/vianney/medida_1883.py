@@ -67,9 +67,11 @@ FORA_DA_1C2 = {
 # contador entre antes e depois foi localizada (registro do levantamento por sermão) e explicada aqui; conferir()
 # exige que as mudanças sejam exatamente estas.
 FORA_EXPLICADA = O([
-    ('aspas (convenção “ ” do texto de trabalho)', (3, 'v66, v76 e v77: uma aspa a mais em cada, porque uma troca decidida '
+    ('aspas (convenção “ ” do texto de trabalho)', (2, 'v66, v76 e v77: uma aspa a mais em cada, porque uma troca decidida '
      'perto dela (v66-b008 «chassé», 1C2-05; v76 «paroles», 1C2-05; v77 «l’infâme», hífen tirado na 1C2-04) permitiu alinhar '
-     'o trecho com o OCR 1; as outras só mudaram de número de chamada.')),
+     'o trecho com o OCR 1; as outras só mudaram de número de chamada. v73: uma a menos depois da correção v73-f001 (1C2-15, '
+     '«“ 0 mon Dieu» → «“ O mon Dieu»): o OCR 1 lê o algarismo «0» onde 1883 imprime a letra O, e a aspa ao lado deixa de '
+     'alinhar (localizado refazendo o levantamento sem essa correção: 592).')),
     ('chamadas no mesmo ponto em 1883 e no texto', (4, 'v64 +2 (v64-k01 e v64-k02, 1C2-11), v72 +1 e v77 +1 (notas de 1883 '
      'incluídas na 1C2-09).')),
     ('chamadas só no texto de trabalho (notas de 1893 ou do projeto)', (4, 'v69, v76 e v79 +1 e v75 +2 (chamadas postas no '
@@ -79,6 +81,12 @@ FORA_EXPLICADA = O([
      'referência da epígrafe, comparada desde que a 1C2-06 a pôs em bloco próprio (V15); v76 +1: «(divine), ô» depois da 1C2-07.')),
     ('parenteses: o OCR 1 não leu como no texto (V11)', (1, 'v77: na referência da epígrafe, «(Ps., XIII, 1.)», o OCR 1 lê «{» '
      'em vez de «(»; a epígrafe foi conferida na imagem na 1C2-06 (p. 243 do PDF: «(Ps., xiii, 1.)», com o parêntese).')),
+])
+# diferenças de antes que deixam de ser acusadas depois da correção dos algarismos (1C2-15, decisoes-tomo4-e.tsv): eram de
+# pontuação, ligadas ao «0» que o OCR 1 também lê; na imagem de 1883 (recortes da 1C2-15) a pontuação é a do texto
+RESOLVIDAS_1C2_15 = O([
+    ('v64-s016', 'v64-f001'),  # «Sauveur ?... 0» × OCR 1 «Sauveur?.,. 0»; 1883 «Sauveur?... O» (PDF 16)
+    ('v73-s022', 'v73-f002'),  # «Fils. 0» × OCR 1 «Fils, 0»; 1883 «Fils. O» (PDF 186)
 ])
 # parênteses da V11 (revisao-1883/parenteses-tomo4.json) cujo trecho registrado já não aparece letra por letra no texto,
 # porque uma decisão posterior mudou uma palavra do trecho; o parêntese continua (trecho de agora em «agora»)
@@ -136,7 +144,8 @@ def jl(nome):
 def decisoes():
     d = {}
     for arq, tarefa in (('decisoes-tomo4.tsv', '1C2-03'), ('decisoes-tomo4-b.tsv', '1C2-05'),
-                        ('decisoes-tomo4-c.tsv', '1C2-06'), ('decisoes-tomo4-d.tsv', '1C2-07')):
+                        ('decisoes-tomo4-c.tsv', '1C2-06'), ('decisoes-tomo4-d.tsv', '1C2-07'),
+                        ('decisoes-tomo4-e.tsv', '1C2-15')):
         for linha in open(os.path.join(RV, arq), encoding='utf-8'):
             if linha.startswith('#') or not linha.strip():
                 continue
@@ -268,6 +277,8 @@ def medir(arq_depois):
         if k:
             resolvidas['%s %s%s' % (k['tarefa'], k['acao'], ' (remetida à %s e resolvida lá)' % k['destino'] if k.get('destino') else
                                     ' (mantida; o levantamento do texto revisto já não a acusa)' if k['acao'] == 'M' else '')] += 1
+        elif b['id'] in RESOLVIDAS_1C2_15:
+            resolvidas['1C2-15 S (algarismo corrigido; a pontuação junto do «0» lido pelo OCR 1 deixa de ser acusada)'] += 1
         elif b['categoria'] == 'chamadas':
             resolvidas['1C2-11 (chamada posta no ponto de 1883)'] += 1
         else:
@@ -297,6 +308,13 @@ def medir(arq_depois):
     reg['tomo'] = 4
     reg['tarefa'] = '1C2-13'
     reg['data'] = '2026-12-15'
+    if dec and any(k['tarefa'] == '1C2-15' for k in dec.values()):
+        reg['refeita'] = O([('data', '2026-12-15'), ('tarefa', '1C2-15 (correção complementar, autorizada pelo responsável: «Corrigir os 8 casos»)'),
+                            ('motivo', 'Oito algarismos no lugar de letras corrigidos pela leitura de 1883 (revisao-1883/decisoes-tomo4-e.tsv, registro-tomo4-e.json); '
+                                       'o levantamento foi refeito sobre o texto corrigido, com a mesma ferramenta e os mesmos OCR.'),
+                            ('diferencas_antes_da_correcao', 982),
+                            ('efeito', 'As oito correções não eram acusadas pelo levantamento; duas diferenças de pontuação junto do «0» deixam de ser '
+                                       'acusadas (RESOLVIDAS_1C2_15) e uma aspa deixa de alinhar em v73 (FORA_EXPLICADA).')])
     reg['antes'] = O([('base', 'revisao-1883/levantamento-tomo4.json (1C2-02; texto de b1b5139)'), ('diferencas', len(antes)), ('por_categoria', cat(antes)), ('por_triagem', tri(antes))])
     reg['depois'] = O([('base', 'levantamento do texto revisto (mesma ferramenta e mesmos OCR)'), ('diferencas', len(itens)), ('por_categoria', cat(itens)), ('por_triagem', tri(itens)),
                        ('vistas_na_imagem', sum(1 for x in itens if x['vista_na_imagem'])),

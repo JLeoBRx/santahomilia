@@ -3,7 +3,8 @@
   "Tarefa 1C2-14 (testes e diffs). Gerado por ferramentas/homilias/vianney/auditoria_tomo4.py auditar.",
   "Para cada commit que mudou frances/v64–v85 desde b1b5139, o arquivo do commit foi refeito a partir do arquivo do commit anterior só com o registro da tarefa daquele commit, e comparado letra por letra. «igual_ao_registro» verdadeiro: a mudança do commit é exatamente a registrada.",
   "«camada_1893»: cada forma de 1893 que saiu do texto e o registro onde ficou guardada, conferida com o texto que estava no arquivo.",
-  "«contagens»: [antes, depois] de cada sermão (antes: b1b5139; depois: 235ed4d), com a tarefa de cada mudança («mudancas_por_tarefa»); cada mudança está num commit cuja diferença é exatamente a registrada."
+  "«contagens»: [antes, depois] de cada sermão (antes: b1b5139; depois: 235ed4d), com a tarefa de cada mudança («mudancas_por_tarefa»); cada mudança está num commit cuja diferença é exatamente a registrada.",
+  "«correcoes_posteriores»: correções do texto autorizadas depois do commit auditado (235ed4d); o arquivo de agora foi refeito a partir do arquivo daquele commit só com as trocas do registro de cada correção e comparado letra por letra. «sha256_atual»: o texto conferido de agora, que «conferir» exige nos arquivos."
  ],
  "tarefa": "1C2-14",
  "data": "2026-12-15",
@@ -2386,6 +2387,157 @@
   "v84": "e434ac4863a81015031fa03294613b6a6d893ce84549372e828936f7acb6d1eb",
   "v85": "cff2244c856a7cff0b3244193b5d9a19beee81ff9936ad3a6acf360402a108b4"
  },
+ "correcoes_posteriores": [
+  {
+   "tarefa": "1C2-15",
+   "registro": "revisao-1883/registro-tomo4-e.json",
+   "trocas": 8,
+   "sermoes_mudados": [
+    "v64",
+    "v65",
+    "v69",
+    "v73",
+    "v75"
+   ],
+   "sermoes": {
+    "v64": {
+     "mudou": true,
+     "trocas_registradas": 3,
+     "igual_ao_registro": true
+    },
+    "v65": {
+     "mudou": true,
+     "trocas_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v66": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v67": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v68": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v69": {
+     "mudou": true,
+     "trocas_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v70": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v71": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v72": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v73": {
+     "mudou": true,
+     "trocas_registradas": 2,
+     "igual_ao_registro": true
+    },
+    "v74": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v75": {
+     "mudou": true,
+     "trocas_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v76": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v77": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v78": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v79": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v80": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v81": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v82": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v83": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v84": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v85": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    }
+   },
+   "todos_iguais_ao_registro": true
+  }
+ ],
+ "sha256_atual": {
+  "v64": "2555bb6bec53f6e86c3321125b5cacb905333b914adc25e558db5ae28ba0354f",
+  "v65": "5b07c8b770daf3b5bc67eb9433f53586fdb46b60c15b55001722ff6e40e358e2",
+  "v66": "63b7cc0c5f920463415d8ee81b1e56fdc514cbee7ffe407b1826696561e6a0a9",
+  "v67": "5baf3e5cd34d3bc6e347d314dffc21c1aa6521b8e75cbc091caa9f74c4a71756",
+  "v68": "f2738d0f7edc54bf6ee6205ff2043574204e7e3d5ee245542361b57f56eb523f",
+  "v69": "01c191993789e64db39716e7c0b53125c6e9e26905ae0c25836ad645ed59e7c1",
+  "v70": "b32629f674b01d4633d9a98638d797f76e8a8907107cefc180fa05a5cd64811e",
+  "v71": "5b652e47bbd169bc6b914df279ca02c8baff23967aad82ece16c909b6bb4e4cd",
+  "v72": "140766ee6a3c7171d44e16d36cbbca1e53e479e439224c6b979d8a73182ca1a6",
+  "v73": "d07bd3893c133959b87cc27c7d8851e7bdb80459a2dfbd456d2d0f310aeba198",
+  "v74": "56ab90ec9737702b33373987a0faf842624862efb6650424b258ee2101c0aad7",
+  "v75": "6157403217588f5441240953024d0aaa3034570026b1ab6ac162c8f3c5385fda",
+  "v76": "6548783eb3437e4e45c1745c147e44e1d9dc3c6989b7af05ccfb2c6733d3341f",
+  "v77": "21d4fdbd043805f18c2dcfeaf02b2826e095a39098e15c959cfb891f571a98f2",
+  "v78": "4f5b51c2d3993a9da36eacfdfb12589443334e64923ed7ff33abb9d687067f4b",
+  "v79": "d2b863bdd9332d77c1e9cde259fba06735bf97f82211f0ae57c667ac60c85766",
+  "v80": "4cfce653c771448187efb4dc170d906ff3776b014d71322ebc604d418ab583ec",
+  "v81": "a52539dc49eb538e1c2fa705c5bcfc137c24b0579e7bcca74232cd1b340d1ef4",
+  "v82": "452db41ca76374b8a8ef7418b273763e69c8835b47435382d4b42432517ed121",
+  "v83": "0f76384711e00e585d2478dee26b3bbd1474742ab1c158dbb911454ce3ebe06c",
+  "v84": "e434ac4863a81015031fa03294613b6a6d893ce84549372e828936f7acb6d1eb",
+  "v85": "cff2244c856a7cff0b3244193b5d9a19beee81ff9936ad3a6acf360402a108b4"
+ },
  "resumo": {
   "commits": 9,
   "sermoes_comparados_por_commit": 22,
@@ -2394,6 +2546,14 @@
   "todos_iguais_ao_registro": true,
   "camada_1893_conferida": 61,
   "camada_1893_igual": 61,
+  "correcoes_posteriores": [
+   {
+    "tarefa": "1C2-15",
+    "trocas": 8,
+    "sermoes_mudados": 5,
+    "todos_iguais_ao_registro": true
+   }
+  ],
   "erros": 0
  }
 }
