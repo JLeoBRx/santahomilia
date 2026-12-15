@@ -3846,8 +3846,13 @@
    "tomo": 4,
    "ordem_no_tomo": 1,
    "ocasiao": "3 MAI",
-   "titulo": "SUR LA CROIX",
+   "titulo": "Sur la Croix",
    "cabecalho": [
+    "3 MAI",
+    "INVENTION DE LA SAINTE CROIX",
+    "Sur la Croix"
+   ],
+   "cabecalho_1893": [
     "3 MAI",
     "INVENTION DE LA SAINTE CROIX",
     "SUR LA CROIX",
@@ -3870,8 +3875,8 @@
     12
    ],
    "paragrafos": 19,
-   "notas": 12,
-   "palavras": 6185,
+   "notas": 13,
+   "palavras": 6181,
    "arquivo": "homilias/vianney/frances/v64",
    "colacao_1883": {
     "cobertura": 101.2,
@@ -3887,6 +3892,34 @@
     "registro": "revisao-1883/parenteses-tomo4.json",
     "repostos": 2,
     "ja_presentes": 0
+   },
+   "notas_por_origem": {
+    "1883": 5,
+    "1893": 8
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo4-b.json",
+     "revisao-1883/registro-tomo4-c.json",
+     "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4.json"
+    ],
+    "diferencas_conferidas": 13,
+    "trocadas": 6,
+    "hifens_tirados": 4,
+    "mantidas_ruido_do_ocr": 2,
+    "agrupadas": 0,
+    "remetidas": 1,
+    "em_duvida": 0,
+    "outros_registros": [
+     "revisao-1883/registro-notas-tomo4.json",
+     "revisao-1883/registro-chamadas-tomo4.json",
+     "revisao-1883/cabecalhos-tomo4.json",
+     "revisao-1883/epigrafes-tomo4.json",
+     "revisao-1883/origem-notas-tomo4.json"
+    ],
+    "medida_final": "revisao-1883/medida-tomo4.json"
    }
   },
   {
@@ -3894,8 +3927,12 @@
    "tomo": 4,
    "ordem_no_tomo": 2,
    "ocasiao": "24 JUIN",
-   "titulo": "(PS. LXVII, 36.)",
+   "titulo": "FÊTE DE SAINT JEAN-BAPTISTE",
    "cabecalho": [
+    "24 JUIN",
+    "FÊTE DE SAINT JEAN-BAPTISTE"
+   ],
+   "cabecalho_1893": [
     "24 JUIN",
     "FÊTE DE SAINT JEAN-BAPTISTE",
     "MIRABILIS DEUS IN SANCTIS SUIS.",
@@ -3913,8 +3950,8 @@
     22
    ],
    "paragrafos": 18,
-   "notas": 22,
-   "palavras": 6719,
+   "notas": 23,
+   "palavras": 6716,
    "arquivo": "homilias/vianney/frances/v65",
    "colacao_1883": {
     "cobertura": 100.3,
@@ -3930,15 +3967,47 @@
     "registro": "revisao-1883/parenteses-tomo4.json",
     "repostos": 0,
     "ja_presentes": 0
+   },
+   "notas_por_origem": {
+    "1883": 2,
+    "1893": 21
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo4-b.json",
+     "revisao-1883/registro-tomo4-c.json",
+     "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4.json"
+    ],
+    "diferencas_conferidas": 16,
+    "trocadas": 10,
+    "hifens_tirados": 3,
+    "mantidas_ruido_do_ocr": 3,
+    "agrupadas": 0,
+    "remetidas": 0,
+    "em_duvida": 0,
+    "outros_registros": [
+     "revisao-1883/registro-notas-tomo4.json",
+     "revisao-1883/registro-chamadas-tomo4.json",
+     "revisao-1883/cabecalhos-tomo4.json",
+     "revisao-1883/epigrafes-tomo4.json",
+     "revisao-1883/origem-notas-tomo4.json"
+    ],
+    "medida_final": "revisao-1883/medida-tomo4.json"
    }
   },
   {
    "codigo": "v66",
    "tomo": 4,
    "ordem_no_tomo": 3,
-   "ocasiao": "1er  AOUT",
+   "ocasiao": "1er AOUT",
    "titulo": "SUR LE MARTYRE DES MACHABÉES",
    "cabecalho": [
+    "1er AOUT",
+    "SUR LE MARTYRE DES MACHABÉES"
+   ],
+   "cabecalho_1893": [
     "1er  AOUT",
     "SUR LE MARTYRE DES MACHABÉES",
     "PARATI SUMUS MORI, MAGIS QUAM PATRIAS DEI LEGES",
@@ -3959,7 +4028,7 @@
    ],
    "paragrafos": 14,
    "notas": 7,
-   "palavras": 5978,
+   "palavras": 5973,
    "arquivo": "homilias/vianney/frances/v66",
    "colacao_1883": {
     "cobertura": 100.2,
@@ -3974,6 +4043,34 @@
     "registro": "revisao-1883/parenteses-tomo4.json",
     "repostos": 8,
     "ja_presentes": 0
+   },
+   "notas_por_origem": {
+    "1883": 2,
+    "1893": 5
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo4-b.json",
+     "revisao-1883/registro-tomo4-c.json",
+     "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4.json"
+    ],
+    "diferencas_conferidas": 15,
+    "trocadas": 8,
+    "hifens_tirados": 5,
+    "mantidas_ruido_do_ocr": 2,
+    "agrupadas": 0,
+    "remetidas": 0,
+    "em_duvida": 0,
+    "outros_registros": [
+     "revisao-1883/registro-notas-tomo4.json",
+     "revisao-1883/registro-chamadas-tomo4.json",
+     "revisao-1883/cabecalhos-tomo4.json",
+     "revisao-1883/epigrafes-tomo4.json",
+     "revisao-1883/origem-notas-tomo4.json"
+    ],
+    "medida_final": "revisao-1883/medida-tomo4.json"
    }
   },
   {
@@ -3981,8 +4078,13 @@
    "tomo": 4,
    "ordem_no_tomo": 4,
    "ocasiao": "15 AOUT",
-   "titulo": "Sur les grandeurs de Marie.",
+   "titulo": "Sur les grandeurs de Marie",
    "cabecalho": [
+    "15 AOUT",
+    "FÊTE DE L’ASSOMPTION DE LA SAINTE VIERGE",
+    "Sur les grandeurs de Marie"
+   ],
+   "cabecalho_1893": [
     "15 AOUT",
     "FÊTE DE L’ASSOMPTION DE LA STE VIERGE",
     "Sur les grandeurs de Marie.",
@@ -4003,7 +4105,7 @@
    ],
    "paragrafos": 16,
    "notas": 4,
-   "palavras": 5421,
+   "palavras": 5420,
    "arquivo": "homilias/vianney/frances/v67",
    "colacao_1883": {
     "cobertura": 100.2,
@@ -4018,6 +4120,33 @@
     "registro": "revisao-1883/parenteses-tomo4.json",
     "repostos": 5,
     "ja_presentes": 0
+   },
+   "notas_por_origem": {
+    "1893": 4
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo4-b.json",
+     "revisao-1883/registro-tomo4-c.json",
+     "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4.json"
+    ],
+    "diferencas_conferidas": 8,
+    "trocadas": 6,
+    "hifens_tirados": 1,
+    "mantidas_ruido_do_ocr": 1,
+    "agrupadas": 0,
+    "remetidas": 0,
+    "em_duvida": 0,
+    "outros_registros": [
+     "revisao-1883/registro-notas-tomo4.json",
+     "revisao-1883/registro-chamadas-tomo4.json",
+     "revisao-1883/cabecalhos-tomo4.json",
+     "revisao-1883/epigrafes-tomo4.json",
+     "revisao-1883/origem-notas-tomo4.json"
+    ],
+    "medida_final": "revisao-1883/medida-tomo4.json"
    }
   },
   {
@@ -4025,8 +4154,12 @@
    "tomo": 4,
    "ordem_no_tomo": 5,
    "ocasiao": "8 SEPTEMBRE",
-   "titulo": "(S. MATTH., I, !6.)",
+   "titulo": "FÊTE DE LA NATIVITÉ DE LA SAINTE VIERGE",
    "cabecalho": [
+    "8 SEPTEMBRE",
+    "FÊTE DE LA NATIVITÉ DE LA SAINTE VIERGE"
+   ],
+   "cabecalho_1893": [
     "8 SEPTEMBRE",
     "FÊTE DE LA NATIVITÉ DE LA STE VIERGE",
     "DE QUA NATUS EST JESUS.",
@@ -4045,7 +4178,7 @@
    ],
    "paragrafos": 12,
    "notas": 11,
-   "palavras": 5757,
+   "palavras": 5756,
    "arquivo": "homilias/vianney/frances/v68",
    "colacao_1883": {
     "cobertura": 100.2,
@@ -4061,6 +4194,33 @@
     "registro": "revisao-1883/parenteses-tomo4.json",
     "repostos": 5,
     "ja_presentes": 0
+   },
+   "notas_por_origem": {
+    "1893": 11
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo4-b.json",
+     "revisao-1883/registro-tomo4-c.json",
+     "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4.json"
+    ],
+    "diferencas_conferidas": 12,
+    "trocadas": 6,
+    "hifens_tirados": 2,
+    "mantidas_ruido_do_ocr": 4,
+    "agrupadas": 0,
+    "remetidas": 0,
+    "em_duvida": 0,
+    "outros_registros": [
+     "revisao-1883/registro-notas-tomo4.json",
+     "revisao-1883/registro-chamadas-tomo4.json",
+     "revisao-1883/cabecalhos-tomo4.json",
+     "revisao-1883/epigrafes-tomo4.json",
+     "revisao-1883/origem-notas-tomo4.json"
+    ],
+    "medida_final": "revisao-1883/medida-tomo4.json"
    }
   },
   {
@@ -4068,8 +4228,12 @@
    "tomo": 4,
    "ordem_no_tomo": 6,
    "ocasiao": "PREMIER DIMANCHE D’OCTOBRE",
-   "titulo": "(S. JEAN, XIX, 27.)",
+   "titulo": "FÊTE DU SAINT ROSAIRE",
    "cabecalho": [
+    "PREMIER DIMANCHE D’OCTOBRE",
+    "FÊTE DU SAINT ROSAIRE"
+   ],
+   "cabecalho_1893": [
     "PREMIER DIMANCHE D’OCTOBRE",
     "FÊTE DU SAINT ROSAIRE",
     "DICIT DISCIPULO : ECCE MATER TUA.",
@@ -4088,8 +4252,8 @@
     57
    ],
    "paragrafos": 19,
-   "notas": 8,
-   "palavras": 5665,
+   "notas": 9,
+   "palavras": 5660,
    "arquivo": "homilias/vianney/frances/v69",
    "colacao_1883": {
     "cobertura": 100.3,
@@ -4104,6 +4268,34 @@
     "registro": "revisao-1883/parenteses-tomo4.json",
     "repostos": 3,
     "ja_presentes": 7
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 8
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo4-b.json",
+     "revisao-1883/registro-tomo4-c.json",
+     "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4.json"
+    ],
+    "diferencas_conferidas": 15,
+    "trocadas": 6,
+    "hifens_tirados": 4,
+    "mantidas_ruido_do_ocr": 5,
+    "agrupadas": 0,
+    "remetidas": 0,
+    "em_duvida": 0,
+    "outros_registros": [
+     "revisao-1883/registro-notas-tomo4.json",
+     "revisao-1883/registro-chamadas-tomo4.json",
+     "revisao-1883/cabecalhos-tomo4.json",
+     "revisao-1883/epigrafes-tomo4.json",
+     "revisao-1883/origem-notas-tomo4.json"
+    ],
+    "medida_final": "revisao-1883/medida-tomo4.json"
    }
   },
   {
@@ -4111,8 +4303,12 @@
    "tomo": 4,
    "ordem_no_tomo": 7,
    "ocasiao": "2 OCTOBRE",
-   "titulo": "(S. MATTH., XVIII, 10. )",
+   "titulo": "FÊTE DES SAINTS ANGES GARDIENS",
    "cabecalho": [
+    "2 OCTOBRE",
+    "FÊTE DES SAINTS ANGES GARDIENS"
+   ],
+   "cabecalho_1893": [
     "2 OCTOBRE",
     "FÊTE DES SAINTS ANGES GARDIENS",
     "ANGELI EORUM IN COELIS SEMPER VIDENT FACIEM PATRIS MEIS",
@@ -4133,7 +4329,7 @@
    ],
    "paragrafos": 22,
    "notas": 34,
-   "palavras": 6229,
+   "palavras": 6223,
    "arquivo": "homilias/vianney/frances/v70",
    "colacao_1883": {
     "cobertura": 100.0,
@@ -4149,15 +4345,48 @@
     "registro": "revisao-1883/parenteses-tomo4.json",
     "repostos": 5,
     "ja_presentes": 1
+   },
+   "notas_por_origem": {
+    "1883": 2,
+    "1893": 32
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo4-b.json",
+     "revisao-1883/registro-tomo4-c.json",
+     "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4.json"
+    ],
+    "diferencas_conferidas": 15,
+    "trocadas": 9,
+    "hifens_tirados": 4,
+    "mantidas_ruido_do_ocr": 2,
+    "agrupadas": 0,
+    "remetidas": 0,
+    "em_duvida": 0,
+    "outros_registros": [
+     "revisao-1883/registro-notas-tomo4.json",
+     "revisao-1883/registro-chamadas-tomo4.json",
+     "revisao-1883/cabecalhos-tomo4.json",
+     "revisao-1883/epigrafes-tomo4.json",
+     "revisao-1883/origem-notas-tomo4.json"
+    ],
+    "medida_final": "revisao-1883/medida-tomo4.json"
    }
   },
   {
    "codigo": "v71",
    "tomo": 4,
    "ordem_no_tomo": 8,
-   "ocasiao": "1er  NOVEMBRE",
+   "ocasiao": "1er NOVEMBRE",
    "titulo": "Sur la Sainteté",
    "cabecalho": [
+    "1er NOVEMBRE",
+    "FÊTE DE TOUS LES SAINTS",
+    "Sur la Sainteté"
+   ],
+   "cabecalho_1893": [
     "1er  NOVEMBRE",
     "FÊTE DE TOUS LES SAINTS",
     "(PREMIER SERMON)",
@@ -4178,7 +4407,7 @@
    ],
    "paragrafos": 14,
    "notas": 14,
-   "palavras": 4053,
+   "palavras": 4050,
    "arquivo": "homilias/vianney/frances/v71",
    "colacao_1883": {
     "cobertura": 100.8,
@@ -4192,6 +4421,34 @@
     "registro": "revisao-1883/parenteses-tomo4.json",
     "repostos": 4,
     "ja_presentes": 1
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 13
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo4-b.json",
+     "revisao-1883/registro-tomo4-c.json",
+     "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4.json"
+    ],
+    "diferencas_conferidas": 9,
+    "trocadas": 5,
+    "hifens_tirados": 3,
+    "mantidas_ruido_do_ocr": 1,
+    "agrupadas": 0,
+    "remetidas": 0,
+    "em_duvida": 0,
+    "outros_registros": [
+     "revisao-1883/registro-notas-tomo4.json",
+     "revisao-1883/registro-chamadas-tomo4.json",
+     "revisao-1883/cabecalhos-tomo4.json",
+     "revisao-1883/epigrafes-tomo4.json",
+     "revisao-1883/origem-notas-tomo4.json"
+    ],
+    "medida_final": "revisao-1883/medida-tomo4.json"
    }
   },
   {
@@ -4201,6 +4458,12 @@
    "ocasiao": "DEUXIÈME SERMON",
    "titulo": "Sur le culte des Saints et des saintes Images",
    "cabecalho": [
+    "DEUXIÈME SERMON",
+    "POUR LA",
+    "FÊTE DE TOUS LES SAINTS",
+    "Sur le culte des Saints et des saintes Images"
+   ],
+   "cabecalho_1893": [
     "DEUXIÈME SERMON",
     "POUR LA",
     "FÊTE DE TOUS LES SAINTS",
@@ -4220,8 +4483,8 @@
     80
    ],
    "paragrafos": 12,
-   "notas": 15,
-   "palavras": 3883,
+   "notas": 16,
+   "palavras": 3879,
    "arquivo": "homilias/vianney/frances/v72",
    "colacao_1883": {
     "cobertura": 99.8,
@@ -4236,6 +4499,34 @@
     "registro": "revisao-1883/parenteses-tomo4.json",
     "repostos": 4,
     "ja_presentes": 3
+   },
+   "notas_por_origem": {
+    "1883": 4,
+    "1893": 12
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo4-b.json",
+     "revisao-1883/registro-tomo4-c.json",
+     "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4.json"
+    ],
+    "diferencas_conferidas": 10,
+    "trocadas": 6,
+    "hifens_tirados": 3,
+    "mantidas_ruido_do_ocr": 1,
+    "agrupadas": 0,
+    "remetidas": 0,
+    "em_duvida": 0,
+    "outros_registros": [
+     "revisao-1883/registro-notas-tomo4.json",
+     "revisao-1883/registro-chamadas-tomo4.json",
+     "revisao-1883/cabecalhos-tomo4.json",
+     "revisao-1883/epigrafes-tomo4.json",
+     "revisao-1883/origem-notas-tomo4.json"
+    ],
+    "medida_final": "revisao-1883/medida-tomo4.json"
    }
   },
   {
@@ -4243,8 +4534,12 @@
    "tomo": 4,
    "ordem_no_tomo": 10,
    "ocasiao": "2 NOVEMBRE",
-   "titulo": "(S. JEAN, IX, 4.)",
+   "titulo": "COMMÉMORATION DES MORTS",
    "cabecalho": [
+    "2 NOVEMBRE",
+    "COMMÉMORATION DES MORTS"
+   ],
+   "cabecalho_1893": [
     "2 NOVEMBRE",
     "COMMÉMORATION DES MORTS",
     "(PREMIER SERMON)",
@@ -4264,8 +4559,8 @@
     89
    ],
    "paragrafos": 18,
-   "notas": 17,
-   "palavras": 5869,
+   "notas": 18,
+   "palavras": 5865,
    "arquivo": "homilias/vianney/frances/v73",
    "colacao_1883": {
     "cobertura": 100.1,
@@ -4281,6 +4576,34 @@
     "registro": "revisao-1883/parenteses-tomo4.json",
     "repostos": 2,
     "ja_presentes": 0
+   },
+   "notas_por_origem": {
+    "1883": 5,
+    "1893": 13
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo4-b.json",
+     "revisao-1883/registro-tomo4-c.json",
+     "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4.json"
+    ],
+    "diferencas_conferidas": 16,
+    "trocadas": 5,
+    "hifens_tirados": 4,
+    "mantidas_ruido_do_ocr": 7,
+    "agrupadas": 0,
+    "remetidas": 0,
+    "em_duvida": 0,
+    "outros_registros": [
+     "revisao-1883/registro-notas-tomo4.json",
+     "revisao-1883/registro-chamadas-tomo4.json",
+     "revisao-1883/cabecalhos-tomo4.json",
+     "revisao-1883/epigrafes-tomo4.json",
+     "revisao-1883/origem-notas-tomo4.json"
+    ],
+    "medida_final": "revisao-1883/medida-tomo4.json"
    }
   },
   {
@@ -4288,8 +4611,12 @@
    "tomo": 4,
    "ordem_no_tomo": 11,
    "ocasiao": "AUTRE SERMON",
-   "titulo": "(JOB., IX, 2L.)",
+   "titulo": "POUR LE JOUR DES MORTS",
    "cabecalho": [
+    "AUTRE SERMON",
+    "POUR LE JOUR DES MORTS"
+   ],
+   "cabecalho_1893": [
     "AUTRE SERMON",
     "POUR LE JOUR DES MORTS",
     "MISEREMINI MEI MISEREMINI MEI, SALTEM VOS AMICI MEI, QUIA",
@@ -4310,7 +4637,7 @@
    ],
    "paragrafos": 14,
    "notas": 13,
-   "palavras": 3787,
+   "palavras": 3731,
    "arquivo": "homilias/vianney/frances/v74",
    "colacao_1883": {
     "cobertura": 100.2,
@@ -4326,6 +4653,34 @@
     "registro": "revisao-1883/parenteses-tomo4.json",
     "repostos": 5,
     "ja_presentes": 0
+   },
+   "notas_por_origem": {
+    "1883": 2,
+    "1893": 11
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo4-b.json",
+     "revisao-1883/registro-tomo4-c.json",
+     "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4.json"
+    ],
+    "diferencas_conferidas": 14,
+    "trocadas": 8,
+    "hifens_tirados": 3,
+    "mantidas_ruido_do_ocr": 2,
+    "agrupadas": 0,
+    "remetidas": 1,
+    "em_duvida": 0,
+    "outros_registros": [
+     "revisao-1883/registro-notas-tomo4.json",
+     "revisao-1883/registro-chamadas-tomo4.json",
+     "revisao-1883/cabecalhos-tomo4.json",
+     "revisao-1883/epigrafes-tomo4.json",
+     "revisao-1883/origem-notas-tomo4.json"
+    ],
+    "medida_final": "revisao-1883/medida-tomo4.json"
    }
   },
   {
@@ -4333,8 +4688,12 @@
    "tomo": 4,
    "ordem_no_tomo": 12,
    "ocasiao": "SERMON",
-   "titulo": "(ÉZÉCH., xxii, 30.)",
+   "titulo": "POUR LA FÊTE DU SAINT PATRON",
    "cabecalho": [
+    "SERMON",
+    "POUR LA FÊTE DU SAINT PATRON"
+   ],
+   "cabecalho_1893": [
     "SERMON",
     "POUR LA FÊTE DU SAINT PATRON",
     "QUÆSIVI DE EIS VIRUM, QUI INTERPONERET SEPEM ET STARET",
@@ -4355,8 +4714,8 @@
     104
    ],
    "paragrafos": 17,
-   "notas": 14,
-   "palavras": 6020,
+   "notas": 16,
+   "palavras": 6018,
    "arquivo": "homilias/vianney/frances/v75",
    "colacao_1883": {
     "cobertura": 100.2,
@@ -4372,6 +4731,34 @@
     "registro": "revisao-1883/parenteses-tomo4.json",
     "repostos": 13,
     "ja_presentes": 0
+   },
+   "notas_por_origem": {
+    "1883": 4,
+    "1893": 12
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo4-b.json",
+     "revisao-1883/registro-tomo4-c.json",
+     "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4.json"
+    ],
+    "diferencas_conferidas": 14,
+    "trocadas": 6,
+    "hifens_tirados": 5,
+    "mantidas_ruido_do_ocr": 3,
+    "agrupadas": 0,
+    "remetidas": 0,
+    "em_duvida": 0,
+    "outros_registros": [
+     "revisao-1883/registro-notas-tomo4.json",
+     "revisao-1883/registro-chamadas-tomo4.json",
+     "revisao-1883/cabecalhos-tomo4.json",
+     "revisao-1883/epigrafes-tomo4.json",
+     "revisao-1883/origem-notas-tomo4.json"
+    ],
+    "medida_final": "revisao-1883/medida-tomo4.json"
    }
   },
   {
@@ -4381,6 +4768,12 @@
    "ocasiao": "SERMON",
    "titulo": "Du respect que l’on doit avoir dans les églises",
    "cabecalho": [
+    "SERMON",
+    "POUR",
+    "LA FÊTE DE LA DÉDICACE",
+    "Du respect que l’on doit avoir dans les églises"
+   ],
+   "cabecalho_1893": [
     "SERMON",
     "POUR LA FÊTE DE LA DÉDICACE",
     "Du respect que l’on doit avoir dans les églises",
@@ -4401,8 +4794,8 @@
     114
    ],
    "paragrafos": 19,
-   "notas": 13,
-   "palavras": 6308,
+   "notas": 14,
+   "palavras": 6306,
    "arquivo": "homilias/vianney/frances/v76",
    "colacao_1883": {
     "cobertura": 100.1,
@@ -4417,15 +4810,45 @@
     "registro": "revisao-1883/parenteses-tomo4.json",
     "repostos": 14,
     "ja_presentes": 0
+   },
+   "notas_por_origem": {
+    "1893": 14
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo4-b.json",
+     "revisao-1883/registro-tomo4-c.json",
+     "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4.json"
+    ],
+    "diferencas_conferidas": 25,
+    "trocadas": 15,
+    "hifens_tirados": 2,
+    "mantidas_ruido_do_ocr": 7,
+    "agrupadas": 0,
+    "remetidas": 1,
+    "em_duvida": 0,
+    "outros_registros": [
+     "revisao-1883/registro-notas-tomo4.json",
+     "revisao-1883/registro-chamadas-tomo4.json",
+     "revisao-1883/cabecalhos-tomo4.json",
+     "revisao-1883/epigrafes-tomo4.json",
+     "revisao-1883/origem-notas-tomo4.json"
+    ],
+    "medida_final": "revisao-1883/medida-tomo4.json"
    }
   },
   {
    "codigo": "v77",
    "tomo": 4,
    "ordem_no_tomo": 14,
-   "ocasiao": "SERMON",
+   "ocasiao": "SUR LA RELIGION",
    "titulo": "SUR LA RELIGION",
    "cabecalho": [
+    "SUR LA RELIGION"
+   ],
+   "cabecalho_1893": [
     "SERMON",
     "SUR LA RELIGION",
     "DIXIT INSIPIENS IN CORDE SUO : NON EST DEUS.",
@@ -4443,8 +4866,8 @@
     121
    ],
    "paragrafos": 17,
-   "notas": 5,
-   "palavras": 4444,
+   "notas": 6,
+   "palavras": 4434,
    "arquivo": "homilias/vianney/frances/v77",
    "colacao_1883": {
     "cobertura": 99.7,
@@ -4459,6 +4882,34 @@
     "registro": "revisao-1883/parenteses-tomo4.json",
     "repostos": 11,
     "ja_presentes": 0
+   },
+   "notas_por_origem": {
+    "1883": 3,
+    "1893": 3
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo4-b.json",
+     "revisao-1883/registro-tomo4-c.json",
+     "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4.json"
+    ],
+    "diferencas_conferidas": 13,
+    "trocadas": 6,
+    "hifens_tirados": 4,
+    "mantidas_ruido_do_ocr": 3,
+    "agrupadas": 0,
+    "remetidas": 0,
+    "em_duvida": 0,
+    "outros_registros": [
+     "revisao-1883/registro-notas-tomo4.json",
+     "revisao-1883/registro-chamadas-tomo4.json",
+     "revisao-1883/cabecalhos-tomo4.json",
+     "revisao-1883/epigrafes-tomo4.json",
+     "revisao-1883/origem-notas-tomo4.json"
+    ],
+    "medida_final": "revisao-1883/medida-tomo4.json"
    }
   },
   {
@@ -4468,6 +4919,11 @@
    "ocasiao": "SERMON",
    "titulo": "SUR LA CONFIRMATION",
    "cabecalho": [
+    "SERMON",
+    "SUR LA CONFIRMATION",
+    "Dispositions qu’il faut avoir pour recevoir ce sacrement"
+   ],
+   "cabecalho_1893": [
     "SERMON",
     "SUR LA CONFIRMATION",
     "Dispositions qu’il faut avoir pour recevoir ce",
@@ -4489,7 +4945,7 @@
    ],
    "paragrafos": 28,
    "notas": 6,
-   "palavras": 4939,
+   "palavras": 4938,
    "arquivo": "homilias/vianney/frances/v78",
    "colacao_1883": {
     "cobertura": 100.6,
@@ -4503,6 +4959,34 @@
     "registro": "revisao-1883/parenteses-tomo4.json",
     "repostos": 11,
     "ja_presentes": 1
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 5
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo4-b.json",
+     "revisao-1883/registro-tomo4-c.json",
+     "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4.json"
+    ],
+    "diferencas_conferidas": 7,
+    "trocadas": 3,
+    "hifens_tirados": 1,
+    "mantidas_ruido_do_ocr": 3,
+    "agrupadas": 0,
+    "remetidas": 0,
+    "em_duvida": 0,
+    "outros_registros": [
+     "revisao-1883/registro-notas-tomo4.json",
+     "revisao-1883/registro-chamadas-tomo4.json",
+     "revisao-1883/cabecalhos-tomo4.json",
+     "revisao-1883/epigrafes-tomo4.json",
+     "revisao-1883/origem-notas-tomo4.json"
+    ],
+    "medida_final": "revisao-1883/medida-tomo4.json"
    }
   },
   {
@@ -4512,6 +4996,10 @@
    "ocasiao": "SERMON",
    "titulo": "SUR L’EXTRÊME-ONCTION",
    "cabecalho": [
+    "SERMON",
+    "SUR L’EXTRÊME-ONCTION"
+   ],
+   "cabecalho_1893": [
     "SERMON",
     "SUR L’EXTRÊME-ONCTION",
     "DOMINUS OPEM FERAT ILLI SUPER LECTUM DOLORIS EJUS :",
@@ -4532,8 +5020,8 @@
     138
    ],
    "paragrafos": 29,
-   "notas": 13,
-   "palavras": 5886,
+   "notas": 14,
+   "palavras": 5885,
    "arquivo": "homilias/vianney/frances/v79",
    "colacao_1883": {
     "cobertura": 100.1,
@@ -4549,6 +5037,34 @@
     "registro": "revisao-1883/parenteses-tomo4.json",
     "repostos": 7,
     "ja_presentes": 0
+   },
+   "notas_por_origem": {
+    "1883": 2,
+    "1893": 12
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo4-b.json",
+     "revisao-1883/registro-tomo4-c.json",
+     "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4.json"
+    ],
+    "diferencas_conferidas": 17,
+    "trocadas": 9,
+    "hifens_tirados": 3,
+    "mantidas_ruido_do_ocr": 5,
+    "agrupadas": 0,
+    "remetidas": 0,
+    "em_duvida": 0,
+    "outros_registros": [
+     "revisao-1883/registro-notas-tomo4.json",
+     "revisao-1883/registro-chamadas-tomo4.json",
+     "revisao-1883/cabecalhos-tomo4.json",
+     "revisao-1883/epigrafes-tomo4.json",
+     "revisao-1883/origem-notas-tomo4.json"
+    ],
+    "medida_final": "revisao-1883/medida-tomo4.json"
    }
   },
   {
@@ -4560,13 +5076,7 @@
    "cabecalho": [
     "SERMONS INÉDITS",
     "SERMON",
-    "SUR L’EXAMEN DE CONSCIENCE",
-    "QUI ASCONDIT SCELERA SUA, NON DIRIGETUR : QUI AUTEM",
-    "CONFESSUS FUERIT ET RELIQUERIT EA, MISERICORDIAM CONSE-",
-    "QUETUR.",
-    "CELUI QUI CACHE SES PÉCHÉS SE PERDRA ; MAIS CELUI QUI LES",
-    "CONFESSE ET QUI S’EN RETIRE OBTIENDRA MISÉRICORDE.",
-    "(Prov. xxviii, 13.)"
+    "SUR L’EXAMEN DE CONSCIENCE"
    ],
    "inedito": true,
    "edicao_de_referencia": "1893",
@@ -4579,7 +5089,10 @@
    "notas": 16,
    "palavras": 7529,
    "arquivo": "homilias/vianney/frances/v80",
-   "ressalva": "Sermão inédito da edição de 1893 (não está na de 1883): conferido só com transcrição (decisão V1). Se aparecer uma digitalização da edição de 1893 (ou de 1901, 1908, 1925), conferir e retirar esta ressalva."
+   "ressalva": "Sermão inédito da edição de 1893 (não está na de 1883): conferido só com transcrição (decisão V1). Se aparecer uma digitalização da edição de 1893 (ou de 1901, 1908, 1925), conferir e retirar esta ressalva.",
+   "notas_por_origem": {
+    "1893": 16
+   }
   },
   {
    "codigo": "v81",
@@ -4589,13 +5102,7 @@
    "titulo": "SUR LES QUALITÉS DE LA CONFESSION",
    "cabecalho": [
     "SERMON",
-    "SUR LES QUALITÉS DE LA CONFESSION",
-    "SURGAM, ET IBO AD PATREM MEUM, ET DICAM EI : PATER, PECCAVI",
-    "IN CŒLUM ET CORAM TE.",
-    "JE ME LÈVERAI, ET J’IRAI ME JETER AUX PIEDS DE MON PÈRE EN",
-    "LUI DISANT : MON PÈRE, J’AI PÉCHÉ CONTRE LE CIEL ET CONTRE",
-    "VOUS.",
-    "(S. LUC, XV, 18.)"
+    "SUR LES QUALITÉS DE LA CONFESSION"
    ],
    "inedito": true,
    "edicao_de_referencia": "1893",
@@ -4608,7 +5115,10 @@
    "notas": 10,
    "palavras": 6432,
    "arquivo": "homilias/vianney/frances/v81",
-   "ressalva": "Sermão inédito da edição de 1893 (não está na de 1883): conferido só com transcrição (decisão V1). Se aparecer uma digitalização da edição de 1893 (ou de 1901, 1908, 1925), conferir e retirar esta ressalva."
+   "ressalva": "Sermão inédito da edição de 1893 (não está na de 1883): conferido só com transcrição (decisão V1). Se aparecer uma digitalização da edição de 1893 (ou de 1901, 1908, 1925), conferir e retirar esta ressalva.",
+   "notas_por_origem": {
+    "1893": 10
+   }
   },
   {
    "codigo": "v82",
@@ -4618,10 +5128,7 @@
    "titulo": "SUR LE PÉCHÉ MORTEL",
    "cabecalho": [
     "SERMON",
-    "SUR LE PÉCHÉ MORTEL",
-    "VŒ NOBIS, QUIA PECCAVIMUS.",
-    "MALHEUR À NOUS, PARCE QUE NOUS AVONS PÉCHÉ.",
-    "(LAMENT. V, 16.)"
+    "SUR LE PÉCHÉ MORTEL"
    ],
    "inedito": true,
    "edicao_de_referencia": "1893",
@@ -4634,7 +5141,10 @@
    "notas": 22,
    "palavras": 6357,
    "arquivo": "homilias/vianney/frances/v82",
-   "ressalva": "Sermão inédito da edição de 1893 (não está na de 1883): conferido só com transcrição (decisão V1). Se aparecer uma digitalização da edição de 1893 (ou de 1901, 1908, 1925), conferir e retirar esta ressalva."
+   "ressalva": "Sermão inédito da edição de 1893 (não está na de 1883): conferido só com transcrição (decisão V1). Se aparecer uma digitalização da edição de 1893 (ou de 1901, 1908, 1925), conferir e retirar esta ressalva.",
+   "notas_por_origem": {
+    "1893": 22
+   }
   },
   {
    "codigo": "v83",
@@ -4644,10 +5154,7 @@
    "titulo": "SUR LA COMMUNION INDIGNE",
    "cabecalho": [
     "SERMON",
-    "SUR LA COMMUNION INDIGNE",
-    "ANIMA QUÆ PECCAVERIT, IPSA MORIETUR.",
-    "L’ÂME QUI PÉCHERA, MOURRA.",
-    "(EZ. XVIII, 6.)"
+    "SUR LA COMMUNION INDIGNE"
    ],
    "inedito": true,
    "edicao_de_referencia": "1893",
@@ -4660,7 +5167,10 @@
    "notas": 14,
    "palavras": 6935,
    "arquivo": "homilias/vianney/frances/v83",
-   "ressalva": "Sermão inédito da edição de 1893 (não está na de 1883): conferido só com transcrição (decisão V1). Se aparecer uma digitalização da edição de 1893 (ou de 1901, 1908, 1925), conferir e retirar esta ressalva."
+   "ressalva": "Sermão inédito da edição de 1893 (não está na de 1883): conferido só com transcrição (decisão V1). Se aparecer uma digitalização da edição de 1893 (ou de 1901, 1908, 1925), conferir e retirar esta ressalva.",
+   "notas_por_origem": {
+    "1893": 14
+   }
   },
   {
    "codigo": "v84",
@@ -4670,12 +5180,7 @@
    "titulo": "SUR LES DEVOIRS DES PARENTS",
    "cabecalho": [
     "SERMON",
-    "SUR LES DEVOIRS DES PARENTS",
-    "PATRES, EDUCATE FILIOS VESTROS IN DISCIPLINA ET CORRECTIONE",
-    "DOMINI.",
-    "PÈRES ET MÈRES, ÉLEVEZ VOS ENFANTS EN LES INSTRUISANT ET",
-    "EN LES CORRIGEANT SELON LE SEIGNEUR.",
-    "(EPH., VI, 6.)"
+    "SUR LES DEVOIRS DES PARENTS"
    ],
    "inedito": true,
    "edicao_de_referencia": "1893",
@@ -4688,7 +5193,10 @@
    "notas": 14,
    "palavras": 8307,
    "arquivo": "homilias/vianney/frances/v84",
-   "ressalva": "Sermão inédito da edição de 1893 (não está na de 1883): conferido só com transcrição (decisão V1). Se aparecer uma digitalização da edição de 1893 (ou de 1901, 1908, 1925), conferir e retirar esta ressalva."
+   "ressalva": "Sermão inédito da edição de 1893 (não está na de 1883): conferido só com transcrição (decisão V1). Se aparecer uma digitalização da edição de 1893 (ou de 1901, 1908, 1925), conferir e retirar esta ressalva.",
+   "notas_por_origem": {
+    "1893": 14
+   }
   },
   {
    "codigo": "v85",
@@ -4711,7 +5219,10 @@
    "notas": 20,
    "palavras": 3218,
    "arquivo": "homilias/vianney/frances/v85",
-   "ressalva": "Sermão inédito da edição de 1893 (não está na de 1883): conferido só com transcrição (decisão V1). Se aparecer uma digitalização da edição de 1893 (ou de 1901, 1908, 1925), conferir e retirar esta ressalva."
+   "ressalva": "Sermão inédito da edição de 1893 (não está na de 1883): conferido só com transcrição (decisão V1). Se aparecer uma digitalização da edição de 1893 (ou de 1901, 1908, 1925), conferir e retirar esta ressalva.",
+   "notas_por_origem": {
+    "1893": 20
+   }
   }
  ],
  "problemas_de_notas": [
