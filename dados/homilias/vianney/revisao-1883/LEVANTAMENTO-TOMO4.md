@@ -224,3 +224,14 @@ A aplicação é a 1C2-04; até lá o texto de trabalho não muda. Detalhes em `
 - Catálogo dos 22 sermões do tomo 4, a partir dos arquivos aprovados: `cabecalho` (forma de 1883 nos 16 de 1883; nos inéditos, sem a epígrafe), `cabecalho_1893` (v64–v79, a forma recebida com a epígrafe), `titulo` e `ocasiao` recalculados como nos tomos 1 a 3 (em sete sermões o título era a referência da epígrafe), contagens de parágrafos, notas e palavras, `notas_por_origem` e `revisao_1883` (v64–v79). Os inéditos v80–v85 ficam como v14 e v17.
 - Linha `@conferencia` de v64–v79: «revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12)…», com os registros, a pontuação pendente (V13) e as diferenças não vistas (V18). Só essa linha mudou nos arquivos.
 - Fora do escopo: pontuação (V13), ortografia e hífens de palavras compostas (V11; hífens internos dos outros tomos na 1C3, V16), v64 «(Note du Saint.)» (V17) e `notas_1883.py conferir` (1C2-14).
+
+**Aprovação (15/12/2026)**: a 1C2-13 foi aprovada pelo responsável (ponto de controle 235ed4d).
+
+**1C2-14, testes e diffs (15/12/2026)**: por autorização do responsável, junto com a 1C2-15 («Sim pode fazer elas juntas»). Nenhum texto de sermão, nota, chamada, cabeçalho, epígrafe ou catálogo mudou.
+
+- Auditoria dos diffs em `auditoria-tomo4.json` (`auditoria_tomo4.py auditar` e `conferir`). Os 9 commits que mudaram v64–v85 desde b1b5139 (1C2-04, 05, 06, 07, 09, 10, 11, 12 e 13; a 1C2-08 não mudou texto) foram refeitos, cada sermão a partir do arquivo do commit anterior, só com o registro da tarefa do commit: 198 comparações (9 × 22), todas iguais letra por letra. Nenhum arquivo dos outros tomos mudou desde b1b5139.
+- Camada de 1893: as 61 formas que saíram do texto (21 epígrafes recebidas, 23 notas e o parêntese de v77 da 1C2-09, 16 cabeçalhos) estão guardadas nos registros e são iguais ao texto que estava no arquivo.
+- Contagens de cada sermão antes e depois (parênteses do corpo e das notas, chamadas, notas, parágrafos), cada mudança atribuída à sua tarefa; os 112 parênteses da V11 continuam no texto; os inéditos só mudaram na epígrafe (V19) e nas marcas de origem.
+- Nenhuma mudança sem decisão; nada a corrigir no texto; a condição de parada antes do relatório não se aplicou.
+- `notas_1883.py conferir` ajustada à renumeração da 1C2-11 (compõe as renumerações da 1C2-09 e da 1C2-11): 218 notas, 0 erros (antes, 44 diferenças, nenhuma de texto). Só a ferramenta mudou.
+- Testes estendidos ao tomo 4 (decisões e registros, remetidas resolvidas, V3, V4, V10, estado da revisão no catálogo) e à auditoria; 542 de 542 passam; sete provas negativas numa cópia, todas acusadas.

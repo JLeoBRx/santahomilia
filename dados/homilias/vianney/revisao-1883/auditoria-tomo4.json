@@ -1,0 +1,2399 @@
+{
+ "_leia": [
+  "Tarefa 1C2-14 (testes e diffs). Gerado por ferramentas/homilias/vianney/auditoria_tomo4.py auditar.",
+  "Para cada commit que mudou frances/v64–v85 desde b1b5139, o arquivo do commit foi refeito a partir do arquivo do commit anterior só com o registro da tarefa daquele commit, e comparado letra por letra. «igual_ao_registro» verdadeiro: a mudança do commit é exatamente a registrada.",
+  "«camada_1893»: cada forma de 1893 que saiu do texto e o registro onde ficou guardada, conferida com o texto que estava no arquivo.",
+  "«contagens»: [antes, depois] de cada sermão (antes: b1b5139; depois: 235ed4d), com a tarefa de cada mudança («mudancas_por_tarefa»); cada mudança está num commit cuja diferença é exatamente a registrada."
+ ],
+ "tarefa": "1C2-14",
+ "data": "2026-12-15",
+ "base": "b1b5139",
+ "final": "235ed4d",
+ "commits": {
+  "e390afa": {
+   "tarefa": "1C2-04",
+   "registro": "revisao-1883/registro-tomo4.json",
+   "sermoes_mudados": [
+    "v64",
+    "v65",
+    "v66",
+    "v67",
+    "v68",
+    "v69",
+    "v70",
+    "v71",
+    "v72",
+    "v73",
+    "v74",
+    "v75",
+    "v76",
+    "v77",
+    "v78",
+    "v79"
+   ],
+   "sermoes": {
+    "v64": {
+     "mudou": true,
+     "operacoes_registradas": 4,
+     "igual_ao_registro": true
+    },
+    "v65": {
+     "mudou": true,
+     "operacoes_registradas": 7,
+     "igual_ao_registro": true
+    },
+    "v66": {
+     "mudou": true,
+     "operacoes_registradas": 5,
+     "igual_ao_registro": true
+    },
+    "v67": {
+     "mudou": true,
+     "operacoes_registradas": 2,
+     "igual_ao_registro": true
+    },
+    "v68": {
+     "mudou": true,
+     "operacoes_registradas": 2,
+     "igual_ao_registro": true
+    },
+    "v69": {
+     "mudou": true,
+     "operacoes_registradas": 6,
+     "igual_ao_registro": true
+    },
+    "v70": {
+     "mudou": true,
+     "operacoes_registradas": 6,
+     "igual_ao_registro": true
+    },
+    "v71": {
+     "mudou": true,
+     "operacoes_registradas": 4,
+     "igual_ao_registro": true
+    },
+    "v72": {
+     "mudou": true,
+     "operacoes_registradas": 5,
+     "igual_ao_registro": true
+    },
+    "v73": {
+     "mudou": true,
+     "operacoes_registradas": 5,
+     "igual_ao_registro": true
+    },
+    "v74": {
+     "mudou": true,
+     "operacoes_registradas": 4,
+     "igual_ao_registro": true
+    },
+    "v75": {
+     "mudou": true,
+     "operacoes_registradas": 9,
+     "igual_ao_registro": true
+    },
+    "v76": {
+     "mudou": true,
+     "operacoes_registradas": 2,
+     "igual_ao_registro": true
+    },
+    "v77": {
+     "mudou": true,
+     "operacoes_registradas": 4,
+     "igual_ao_registro": true
+    },
+    "v78": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v79": {
+     "mudou": true,
+     "operacoes_registradas": 8,
+     "igual_ao_registro": true
+    },
+    "v80": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v81": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v82": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v83": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v84": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v85": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    }
+   },
+   "todos_iguais_ao_registro": true
+  },
+  "b51436d": {
+   "tarefa": "1C2-05",
+   "registro": "revisao-1883/registro-tomo4-b.json",
+   "sermoes_mudados": [
+    "v64",
+    "v65",
+    "v66",
+    "v67",
+    "v68",
+    "v69",
+    "v70",
+    "v71",
+    "v72",
+    "v73",
+    "v74",
+    "v75",
+    "v76",
+    "v77",
+    "v78",
+    "v79"
+   ],
+   "sermoes": {
+    "v64": {
+     "mudou": true,
+     "operacoes_registradas": 6,
+     "igual_ao_registro": true
+    },
+    "v65": {
+     "mudou": true,
+     "operacoes_registradas": 6,
+     "igual_ao_registro": true
+    },
+    "v66": {
+     "mudou": true,
+     "operacoes_registradas": 8,
+     "igual_ao_registro": true
+    },
+    "v67": {
+     "mudou": true,
+     "operacoes_registradas": 4,
+     "igual_ao_registro": true
+    },
+    "v68": {
+     "mudou": true,
+     "operacoes_registradas": 5,
+     "igual_ao_registro": true
+    },
+    "v69": {
+     "mudou": true,
+     "operacoes_registradas": 4,
+     "igual_ao_registro": true
+    },
+    "v70": {
+     "mudou": true,
+     "operacoes_registradas": 7,
+     "igual_ao_registro": true
+    },
+    "v71": {
+     "mudou": true,
+     "operacoes_registradas": 2,
+     "igual_ao_registro": true
+    },
+    "v72": {
+     "mudou": true,
+     "operacoes_registradas": 4,
+     "igual_ao_registro": true
+    },
+    "v73": {
+     "mudou": true,
+     "operacoes_registradas": 4,
+     "igual_ao_registro": true
+    },
+    "v74": {
+     "mudou": true,
+     "operacoes_registradas": 5,
+     "igual_ao_registro": true
+    },
+    "v75": {
+     "mudou": true,
+     "operacoes_registradas": 2,
+     "igual_ao_registro": true
+    },
+    "v76": {
+     "mudou": true,
+     "operacoes_registradas": 14,
+     "igual_ao_registro": true
+    },
+    "v77": {
+     "mudou": true,
+     "operacoes_registradas": 5,
+     "igual_ao_registro": true
+    },
+    "v78": {
+     "mudou": true,
+     "operacoes_registradas": 3,
+     "igual_ao_registro": true
+    },
+    "v79": {
+     "mudou": true,
+     "operacoes_registradas": 4,
+     "igual_ao_registro": true
+    },
+    "v80": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v81": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v82": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v83": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v84": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v85": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    }
+   },
+   "todos_iguais_ao_registro": true
+  },
+  "37e72be": {
+   "tarefa": "1C2-06",
+   "registro": "revisao-1883/registro-tomo4-c.json e revisao-1883/epigrafes-tomo4.json",
+   "sermoes_mudados": [
+    "v64",
+    "v65",
+    "v66",
+    "v67",
+    "v68",
+    "v69",
+    "v70",
+    "v71",
+    "v72",
+    "v73",
+    "v74",
+    "v75",
+    "v76",
+    "v77",
+    "v78",
+    "v79",
+    "v80",
+    "v81",
+    "v82",
+    "v83",
+    "v84"
+   ],
+   "sermoes": {
+    "v64": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v65": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v66": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v67": {
+     "mudou": true,
+     "operacoes_registradas": 2,
+     "igual_ao_registro": true
+    },
+    "v68": {
+     "mudou": true,
+     "operacoes_registradas": 2,
+     "igual_ao_registro": true
+    },
+    "v69": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v70": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v71": {
+     "mudou": true,
+     "operacoes_registradas": 2,
+     "igual_ao_registro": true
+    },
+    "v72": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v73": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v74": {
+     "mudou": true,
+     "operacoes_registradas": 3,
+     "igual_ao_registro": true
+    },
+    "v75": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v76": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v77": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v78": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v79": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v80": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v81": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v82": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v83": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v84": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v85": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    }
+   },
+   "todos_iguais_ao_registro": true
+  },
+  "44b5c6c": {
+   "tarefa": "1C2-07",
+   "registro": "revisao-1883/registro-tomo4-d.json",
+   "sermoes_mudados": [
+    "v71",
+    "v76",
+    "v77"
+   ],
+   "sermoes": {
+    "v64": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v65": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v66": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v67": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v68": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v69": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v70": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v71": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v72": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v73": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v74": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v75": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v76": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v77": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v78": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v79": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v80": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v81": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v82": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v83": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v84": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v85": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    }
+   },
+   "todos_iguais_ao_registro": true
+  },
+  "b9cf3ff": {
+   "tarefa": "1C2-09",
+   "registro": "revisao-1883/registro-notas-tomo4.json",
+   "sermoes_mudados": [
+    "v64",
+    "v65",
+    "v66",
+    "v69",
+    "v70",
+    "v71",
+    "v72",
+    "v73",
+    "v74",
+    "v75",
+    "v77",
+    "v78",
+    "v79"
+   ],
+   "sermoes": {
+    "v64": {
+     "mudou": true,
+     "operacoes_registradas": 4,
+     "igual_ao_registro": true
+    },
+    "v65": {
+     "mudou": true,
+     "operacoes_registradas": 2,
+     "igual_ao_registro": true
+    },
+    "v66": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v67": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v68": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v69": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v70": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v71": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v72": {
+     "mudou": true,
+     "operacoes_registradas": 4,
+     "igual_ao_registro": true
+    },
+    "v73": {
+     "mudou": true,
+     "operacoes_registradas": 5,
+     "igual_ao_registro": true
+    },
+    "v74": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v75": {
+     "mudou": true,
+     "operacoes_registradas": 2,
+     "igual_ao_registro": true
+    },
+    "v76": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v77": {
+     "mudou": true,
+     "operacoes_registradas": 3,
+     "igual_ao_registro": true
+    },
+    "v78": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v79": {
+     "mudou": true,
+     "operacoes_registradas": 2,
+     "igual_ao_registro": true
+    },
+    "v80": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v81": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v82": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v83": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v84": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v85": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    }
+   },
+   "todos_iguais_ao_registro": true
+  },
+  "503b7f9": {
+   "tarefa": "1C2-10",
+   "registro": "revisao-1883/cabecalhos-tomo4.json",
+   "sermoes_mudados": [
+    "v64",
+    "v66",
+    "v67",
+    "v68",
+    "v71",
+    "v73",
+    "v76",
+    "v77",
+    "v78"
+   ],
+   "sermoes": {
+    "v64": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v65": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v66": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v67": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v68": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v69": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v70": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v71": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v72": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v73": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v74": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v75": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v76": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v77": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v78": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v79": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v80": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v81": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v82": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v83": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v84": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v85": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    }
+   },
+   "todos_iguais_ao_registro": true
+  },
+  "6954317": {
+   "tarefa": "1C2-11",
+   "registro": "revisao-1883/registro-chamadas-tomo4.json",
+   "sermoes_mudados": [
+    "v64",
+    "v69",
+    "v75",
+    "v76",
+    "v79"
+   ],
+   "sermoes": {
+    "v64": {
+     "mudou": true,
+     "operacoes_registradas": 3,
+     "igual_ao_registro": true
+    },
+    "v65": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v66": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v67": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v68": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v69": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v70": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v71": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v72": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v73": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v74": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v75": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v76": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v77": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v78": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v79": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v80": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v81": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v82": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v83": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v84": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v85": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    }
+   },
+   "todos_iguais_ao_registro": true
+  },
+  "65b6cbd": {
+   "tarefa": "1C2-12",
+   "registro": "revisao-1883/origem-notas-tomo4.json",
+   "sermoes_mudados": [
+    "v64",
+    "v65",
+    "v66",
+    "v67",
+    "v68",
+    "v69",
+    "v70",
+    "v71",
+    "v72",
+    "v73",
+    "v74",
+    "v75",
+    "v76",
+    "v77",
+    "v78",
+    "v79",
+    "v80",
+    "v81",
+    "v82",
+    "v83",
+    "v84",
+    "v85"
+   ],
+   "sermoes": {
+    "v64": {
+     "mudou": true,
+     "operacoes_registradas": 13,
+     "igual_ao_registro": true
+    },
+    "v65": {
+     "mudou": true,
+     "operacoes_registradas": 23,
+     "igual_ao_registro": true
+    },
+    "v66": {
+     "mudou": true,
+     "operacoes_registradas": 7,
+     "igual_ao_registro": true
+    },
+    "v67": {
+     "mudou": true,
+     "operacoes_registradas": 4,
+     "igual_ao_registro": true
+    },
+    "v68": {
+     "mudou": true,
+     "operacoes_registradas": 11,
+     "igual_ao_registro": true
+    },
+    "v69": {
+     "mudou": true,
+     "operacoes_registradas": 9,
+     "igual_ao_registro": true
+    },
+    "v70": {
+     "mudou": true,
+     "operacoes_registradas": 34,
+     "igual_ao_registro": true
+    },
+    "v71": {
+     "mudou": true,
+     "operacoes_registradas": 14,
+     "igual_ao_registro": true
+    },
+    "v72": {
+     "mudou": true,
+     "operacoes_registradas": 16,
+     "igual_ao_registro": true
+    },
+    "v73": {
+     "mudou": true,
+     "operacoes_registradas": 18,
+     "igual_ao_registro": true
+    },
+    "v74": {
+     "mudou": true,
+     "operacoes_registradas": 13,
+     "igual_ao_registro": true
+    },
+    "v75": {
+     "mudou": true,
+     "operacoes_registradas": 16,
+     "igual_ao_registro": true
+    },
+    "v76": {
+     "mudou": true,
+     "operacoes_registradas": 14,
+     "igual_ao_registro": true
+    },
+    "v77": {
+     "mudou": true,
+     "operacoes_registradas": 6,
+     "igual_ao_registro": true
+    },
+    "v78": {
+     "mudou": true,
+     "operacoes_registradas": 6,
+     "igual_ao_registro": true
+    },
+    "v79": {
+     "mudou": true,
+     "operacoes_registradas": 14,
+     "igual_ao_registro": true
+    },
+    "v80": {
+     "mudou": true,
+     "operacoes_registradas": 16,
+     "igual_ao_registro": true
+    },
+    "v81": {
+     "mudou": true,
+     "operacoes_registradas": 10,
+     "igual_ao_registro": true
+    },
+    "v82": {
+     "mudou": true,
+     "operacoes_registradas": 22,
+     "igual_ao_registro": true
+    },
+    "v83": {
+     "mudou": true,
+     "operacoes_registradas": 14,
+     "igual_ao_registro": true
+    },
+    "v84": {
+     "mudou": true,
+     "operacoes_registradas": 14,
+     "igual_ao_registro": true
+    },
+    "v85": {
+     "mudou": true,
+     "operacoes_registradas": 20,
+     "igual_ao_registro": true
+    }
+   },
+   "todos_iguais_ao_registro": true
+  },
+  "235ed4d": {
+   "tarefa": "1C2-13",
+   "registro": "linha @conferencia de medida_1883.py (CONFERENCIA)",
+   "sermoes_mudados": [
+    "v64",
+    "v65",
+    "v66",
+    "v67",
+    "v68",
+    "v69",
+    "v70",
+    "v71",
+    "v72",
+    "v73",
+    "v74",
+    "v75",
+    "v76",
+    "v77",
+    "v78",
+    "v79"
+   ],
+   "sermoes": {
+    "v64": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v65": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v66": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v67": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v68": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v69": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v70": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v71": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v72": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v73": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v74": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v75": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v76": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v77": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v78": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v79": {
+     "mudou": true,
+     "operacoes_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v80": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v81": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v82": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v83": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v84": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v85": {
+     "mudou": false,
+     "operacoes_registradas": 0,
+     "igual_ao_registro": true
+    }
+   },
+   "todos_iguais_ao_registro": true
+  }
+ },
+ "camada_1893": [
+  {
+   "tarefa": "1C2-06",
+   "sermao": "v64",
+   "o_que": "epígrafe recebida (forma de 1893)",
+   "registrada_em": "epigrafes-tomo4.json (forma_recebida) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-06",
+   "sermao": "v65",
+   "o_que": "epígrafe recebida (forma de 1893)",
+   "registrada_em": "epigrafes-tomo4.json (forma_recebida) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-06",
+   "sermao": "v66",
+   "o_que": "epígrafe recebida (forma de 1893)",
+   "registrada_em": "epigrafes-tomo4.json (forma_recebida) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-06",
+   "sermao": "v67",
+   "o_que": "epígrafe recebida (forma de 1893)",
+   "registrada_em": "epigrafes-tomo4.json (forma_recebida) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-06",
+   "sermao": "v68",
+   "o_que": "epígrafe recebida (forma de 1893)",
+   "registrada_em": "epigrafes-tomo4.json (forma_recebida) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-06",
+   "sermao": "v69",
+   "o_que": "epígrafe recebida (forma de 1893)",
+   "registrada_em": "epigrafes-tomo4.json (forma_recebida) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-06",
+   "sermao": "v70",
+   "o_que": "epígrafe recebida (forma de 1893)",
+   "registrada_em": "epigrafes-tomo4.json (forma_recebida) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-06",
+   "sermao": "v71",
+   "o_que": "epígrafe recebida (forma de 1893)",
+   "registrada_em": "epigrafes-tomo4.json (forma_recebida) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-06",
+   "sermao": "v72",
+   "o_que": "epígrafe recebida (forma de 1893)",
+   "registrada_em": "epigrafes-tomo4.json (forma_recebida) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-06",
+   "sermao": "v73",
+   "o_que": "epígrafe recebida (forma de 1893)",
+   "registrada_em": "epigrafes-tomo4.json (forma_recebida) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-06",
+   "sermao": "v74",
+   "o_que": "epígrafe recebida (forma de 1893)",
+   "registrada_em": "epigrafes-tomo4.json (forma_recebida) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-06",
+   "sermao": "v75",
+   "o_que": "epígrafe recebida (forma de 1893)",
+   "registrada_em": "epigrafes-tomo4.json (forma_recebida) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-06",
+   "sermao": "v76",
+   "o_que": "epígrafe recebida (forma de 1893)",
+   "registrada_em": "epigrafes-tomo4.json (forma_recebida) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-06",
+   "sermao": "v77",
+   "o_que": "epígrafe recebida (forma de 1893)",
+   "registrada_em": "epigrafes-tomo4.json (forma_recebida) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-06",
+   "sermao": "v78",
+   "o_que": "epígrafe recebida (forma de 1893)",
+   "registrada_em": "epigrafes-tomo4.json (forma_recebida) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-06",
+   "sermao": "v79",
+   "o_que": "epígrafe recebida (forma de 1893)",
+   "registrada_em": "epigrafes-tomo4.json (forma_recebida) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-06",
+   "sermao": "v80",
+   "o_que": "epígrafe recebida (forma de 1893)",
+   "registrada_em": "epigrafes-tomo4.json (forma_recebida) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-06",
+   "sermao": "v81",
+   "o_que": "epígrafe recebida (forma de 1893)",
+   "registrada_em": "epigrafes-tomo4.json (forma_recebida) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-06",
+   "sermao": "v82",
+   "o_que": "epígrafe recebida (forma de 1893)",
+   "registrada_em": "epigrafes-tomo4.json (forma_recebida) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-06",
+   "sermao": "v83",
+   "o_que": "epígrafe recebida (forma de 1893)",
+   "registrada_em": "epigrafes-tomo4.json (forma_recebida) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-06",
+   "sermao": "v84",
+   "o_que": "epígrafe recebida (forma de 1893)",
+   "registrada_em": "epigrafes-tomo4.json (forma_recebida) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-09",
+   "sermao": "v64",
+   "o_que": "nota sem chamada (v64-1883-1): redação de 1893",
+   "registrada_em": "registro-notas-tomo4.json (variante_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-09",
+   "sermao": "v64",
+   "o_que": "nota 4 (v64-1883-2): redação de 1893",
+   "registrada_em": "registro-notas-tomo4.json (variante_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-09",
+   "sermao": "v64",
+   "o_que": "nota 6 (v64-1883-4): redação de 1893",
+   "registrada_em": "registro-notas-tomo4.json (variante_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-09",
+   "sermao": "v64",
+   "o_que": "nota 10 (v64-1883-5): redação de 1893",
+   "registrada_em": "registro-notas-tomo4.json (variante_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-09",
+   "sermao": "v65",
+   "o_que": "nota 11 (v65-1883-2): redação de 1893",
+   "registrada_em": "registro-notas-tomo4.json (variante_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-09",
+   "sermao": "v66",
+   "o_que": "nota 5 (v66-1883-1): redação de 1893",
+   "registrada_em": "registro-notas-tomo4.json (variante_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-09",
+   "sermao": "v69",
+   "o_que": "nota 1 (v69-1883-1): redação de 1893",
+   "registrada_em": "registro-notas-tomo4.json (variante_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-09",
+   "sermao": "v70",
+   "o_que": "nota 29 (v70-1883-2): redação de 1893",
+   "registrada_em": "registro-notas-tomo4.json (variante_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-09",
+   "sermao": "v71",
+   "o_que": "nota 2 (v71-1883-1): redação de 1893",
+   "registrada_em": "registro-notas-tomo4.json (variante_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-09",
+   "sermao": "v72",
+   "o_que": "nota 3 (v72-1883-1): redação de 1893",
+   "registrada_em": "registro-notas-tomo4.json (variante_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-09",
+   "sermao": "v72",
+   "o_que": "nota 13 (v72-1883-3): redação de 1893",
+   "registrada_em": "registro-notas-tomo4.json (variante_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-09",
+   "sermao": "v72",
+   "o_que": "nota 14 (v72-1883-4): redação de 1893",
+   "registrada_em": "registro-notas-tomo4.json (variante_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-09",
+   "sermao": "v73",
+   "o_que": "nota 7 (v73-1883-2): redação de 1893",
+   "registrada_em": "registro-notas-tomo4.json (variante_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-09",
+   "sermao": "v73",
+   "o_que": "nota 12 (v73-1883-3): redação de 1893",
+   "registrada_em": "registro-notas-tomo4.json (variante_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-09",
+   "sermao": "v73",
+   "o_que": "nota 13 (v73-1883-4): redação de 1893",
+   "registrada_em": "registro-notas-tomo4.json (variante_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-09",
+   "sermao": "v73",
+   "o_que": "nota 16 (v73-1883-5): redação de 1893",
+   "registrada_em": "registro-notas-tomo4.json (variante_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-09",
+   "sermao": "v74",
+   "o_que": "nota 9 (v74-1883-1): redação de 1893",
+   "registrada_em": "registro-notas-tomo4.json (variante_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-09",
+   "sermao": "v75",
+   "o_que": "nota 2 (v75-1883-1): redação de 1893",
+   "registrada_em": "registro-notas-tomo4.json (variante_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-09",
+   "sermao": "v77",
+   "o_que": "nota 2 (v77-1883-1): redação de 1893",
+   "registrada_em": "registro-notas-tomo4.json (variante_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-09",
+   "sermao": "v77",
+   "o_que": "nota 5 (v77-1883-2): redação de 1893",
+   "registrada_em": "registro-notas-tomo4.json (variante_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-09",
+   "sermao": "v77",
+   "o_que": "trecho do corpo (v77-1883-3)",
+   "registrada_em": "registro-notas-tomo4.json (variante_1893) e origem-notas-tomo4.json (variantes_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-09",
+   "sermao": "v78",
+   "o_que": "nota 2 (v78-1883-1): redação de 1893",
+   "registrada_em": "registro-notas-tomo4.json (variante_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-09",
+   "sermao": "v79",
+   "o_que": "nota 3 (v79-1883-1): redação de 1893",
+   "registrada_em": "registro-notas-tomo4.json (variante_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-09",
+   "sermao": "v79",
+   "o_que": "nota 11 (v79-1883-2): redação de 1893",
+   "registrada_em": "registro-notas-tomo4.json (variante_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-10",
+   "sermao": "v64",
+   "o_que": "cabeçalho (forma recebida, sem a epígrafe)",
+   "registrada_em": "cabecalhos-tomo4.json (cabecalho_antes) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-10",
+   "sermao": "v65",
+   "o_que": "cabeçalho (forma recebida, sem a epígrafe)",
+   "registrada_em": "cabecalhos-tomo4.json (cabecalho_antes) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-10",
+   "sermao": "v66",
+   "o_que": "cabeçalho (forma recebida, sem a epígrafe)",
+   "registrada_em": "cabecalhos-tomo4.json (cabecalho_antes) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-10",
+   "sermao": "v67",
+   "o_que": "cabeçalho (forma recebida, sem a epígrafe)",
+   "registrada_em": "cabecalhos-tomo4.json (cabecalho_antes) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-10",
+   "sermao": "v68",
+   "o_que": "cabeçalho (forma recebida, sem a epígrafe)",
+   "registrada_em": "cabecalhos-tomo4.json (cabecalho_antes) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-10",
+   "sermao": "v69",
+   "o_que": "cabeçalho (forma recebida, sem a epígrafe)",
+   "registrada_em": "cabecalhos-tomo4.json (cabecalho_antes) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-10",
+   "sermao": "v70",
+   "o_que": "cabeçalho (forma recebida, sem a epígrafe)",
+   "registrada_em": "cabecalhos-tomo4.json (cabecalho_antes) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-10",
+   "sermao": "v71",
+   "o_que": "cabeçalho (forma recebida, sem a epígrafe)",
+   "registrada_em": "cabecalhos-tomo4.json (cabecalho_antes) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-10",
+   "sermao": "v72",
+   "o_que": "cabeçalho (forma recebida, sem a epígrafe)",
+   "registrada_em": "cabecalhos-tomo4.json (cabecalho_antes) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-10",
+   "sermao": "v73",
+   "o_que": "cabeçalho (forma recebida, sem a epígrafe)",
+   "registrada_em": "cabecalhos-tomo4.json (cabecalho_antes) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-10",
+   "sermao": "v74",
+   "o_que": "cabeçalho (forma recebida, sem a epígrafe)",
+   "registrada_em": "cabecalhos-tomo4.json (cabecalho_antes) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-10",
+   "sermao": "v75",
+   "o_que": "cabeçalho (forma recebida, sem a epígrafe)",
+   "registrada_em": "cabecalhos-tomo4.json (cabecalho_antes) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-10",
+   "sermao": "v76",
+   "o_que": "cabeçalho (forma recebida, sem a epígrafe)",
+   "registrada_em": "cabecalhos-tomo4.json (cabecalho_antes) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-10",
+   "sermao": "v77",
+   "o_que": "cabeçalho (forma recebida, sem a epígrafe)",
+   "registrada_em": "cabecalhos-tomo4.json (cabecalho_antes) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-10",
+   "sermao": "v78",
+   "o_que": "cabeçalho (forma recebida, sem a epígrafe)",
+   "registrada_em": "cabecalhos-tomo4.json (cabecalho_antes) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  },
+  {
+   "tarefa": "1C2-10",
+   "sermao": "v79",
+   "o_que": "cabeçalho (forma recebida, sem a epígrafe)",
+   "registrada_em": "cabecalhos-tomo4.json (cabecalho_antes) e catálogo (cabecalho_1893)",
+   "igual_ao_arquivo": true
+  }
+ ],
+ "contagens": {
+  "v64": {
+   "parenteses_abertos": [
+    4,
+    4
+   ],
+   "parenteses_fechados": [
+    4,
+    4
+   ],
+   "parenteses_nas_notas": [
+    0,
+    4
+   ],
+   "chamadas": [
+    12,
+    13
+   ],
+   "notas": [
+    13,
+    13
+   ],
+   "paragrafos": [
+    19,
+    19
+   ],
+   "mudancas_por_tarefa": {
+    "1C2-09": {
+     "parenteses_nas_notas": [
+      0,
+      4
+     ]
+    },
+    "1C2-11": {
+     "chamadas": [
+      12,
+      13
+     ]
+    }
+   }
+  },
+  "v65": {
+   "parenteses_abertos": [
+    1,
+    1
+   ],
+   "parenteses_fechados": [
+    1,
+    1
+   ],
+   "parenteses_nas_notas": [
+    2,
+    4
+   ],
+   "chamadas": [
+    22,
+    23
+   ],
+   "notas": [
+    22,
+    23
+   ],
+   "paragrafos": [
+    18,
+    18
+   ],
+   "mudancas_por_tarefa": {
+    "1C2-09": {
+     "parenteses_nas_notas": [
+      2,
+      4
+     ],
+     "chamadas": [
+      22,
+      23
+     ],
+     "notas": [
+      22,
+      23
+     ]
+    }
+   }
+  },
+  "v66": {
+   "parenteses_abertos": [
+    9,
+    9
+   ],
+   "parenteses_fechados": [
+    9,
+    9
+   ],
+   "parenteses_nas_notas": [
+    0,
+    0
+   ],
+   "chamadas": [
+    7,
+    7
+   ],
+   "notas": [
+    7,
+    7
+   ],
+   "paragrafos": [
+    14,
+    14
+   ]
+  },
+  "v67": {
+   "parenteses_abertos": [
+    6,
+    6
+   ],
+   "parenteses_fechados": [
+    6,
+    6
+   ],
+   "parenteses_nas_notas": [
+    0,
+    0
+   ],
+   "chamadas": [
+    4,
+    4
+   ],
+   "notas": [
+    4,
+    4
+   ],
+   "paragrafos": [
+    16,
+    16
+   ]
+  },
+  "v68": {
+   "parenteses_abertos": [
+    6,
+    6
+   ],
+   "parenteses_fechados": [
+    6,
+    6
+   ],
+   "parenteses_nas_notas": [
+    0,
+    0
+   ],
+   "chamadas": [
+    11,
+    11
+   ],
+   "notas": [
+    11,
+    11
+   ],
+   "paragrafos": [
+    12,
+    12
+   ]
+  },
+  "v69": {
+   "parenteses_abertos": [
+    11,
+    11
+   ],
+   "parenteses_fechados": [
+    11,
+    11
+   ],
+   "parenteses_nas_notas": [
+    6,
+    6
+   ],
+   "chamadas": [
+    8,
+    9
+   ],
+   "notas": [
+    9,
+    9
+   ],
+   "paragrafos": [
+    19,
+    19
+   ],
+   "mudancas_por_tarefa": {
+    "1C2-11": {
+     "chamadas": [
+      8,
+      9
+     ]
+    }
+   }
+  },
+  "v70": {
+   "parenteses_abertos": [
+    6,
+    6
+   ],
+   "parenteses_fechados": [
+    6,
+    6
+   ],
+   "parenteses_nas_notas": [
+    6,
+    6
+   ],
+   "chamadas": [
+    34,
+    34
+   ],
+   "notas": [
+    34,
+    34
+   ],
+   "paragrafos": [
+    22,
+    22
+   ]
+  },
+  "v71": {
+   "parenteses_abertos": [
+    6,
+    5
+   ],
+   "parenteses_fechados": [
+    6,
+    5
+   ],
+   "parenteses_nas_notas": [
+    0,
+    0
+   ],
+   "chamadas": [
+    14,
+    14
+   ],
+   "notas": [
+    14,
+    14
+   ],
+   "paragrafos": [
+    14,
+    14
+   ],
+   "mudancas_por_tarefa": {
+    "1C2-10": {
+     "parenteses_abertos": [
+      6,
+      5
+     ],
+     "parenteses_fechados": [
+      6,
+      5
+     ]
+    }
+   }
+  },
+  "v72": {
+   "parenteses_abertos": [
+    8,
+    8
+   ],
+   "parenteses_fechados": [
+    8,
+    8
+   ],
+   "parenteses_nas_notas": [
+    0,
+    0
+   ],
+   "chamadas": [
+    15,
+    16
+   ],
+   "notas": [
+    15,
+    16
+   ],
+   "paragrafos": [
+    12,
+    12
+   ],
+   "mudancas_por_tarefa": {
+    "1C2-09": {
+     "chamadas": [
+      15,
+      16
+     ],
+     "notas": [
+      15,
+      16
+     ]
+    }
+   }
+  },
+  "v73": {
+   "parenteses_abertos": [
+    4,
+    3
+   ],
+   "parenteses_fechados": [
+    4,
+    3
+   ],
+   "parenteses_nas_notas": [
+    8,
+    10
+   ],
+   "chamadas": [
+    17,
+    18
+   ],
+   "notas": [
+    17,
+    18
+   ],
+   "paragrafos": [
+    18,
+    18
+   ],
+   "mudancas_por_tarefa": {
+    "1C2-09": {
+     "parenteses_nas_notas": [
+      8,
+      10
+     ],
+     "chamadas": [
+      17,
+      18
+     ],
+     "notas": [
+      17,
+      18
+     ]
+    },
+    "1C2-10": {
+     "parenteses_abertos": [
+      4,
+      3
+     ],
+     "parenteses_fechados": [
+      4,
+      3
+     ]
+    }
+   }
+  },
+  "v74": {
+   "parenteses_abertos": [
+    6,
+    6
+   ],
+   "parenteses_fechados": [
+    6,
+    6
+   ],
+   "parenteses_nas_notas": [
+    2,
+    4
+   ],
+   "chamadas": [
+    13,
+    13
+   ],
+   "notas": [
+    13,
+    13
+   ],
+   "paragrafos": [
+    16,
+    14
+   ],
+   "mudancas_por_tarefa": {
+    "1C2-06": {
+     "paragrafos": [
+      16,
+      14
+     ]
+    },
+    "1C2-09": {
+     "parenteses_nas_notas": [
+      2,
+      4
+     ]
+    }
+   }
+  },
+  "v75": {
+   "parenteses_abertos": [
+    14,
+    14
+   ],
+   "parenteses_fechados": [
+    14,
+    14
+   ],
+   "parenteses_nas_notas": [
+    0,
+    0
+   ],
+   "chamadas": [
+    14,
+    16
+   ],
+   "notas": [
+    15,
+    16
+   ],
+   "paragrafos": [
+    17,
+    17
+   ],
+   "mudancas_por_tarefa": {
+    "1C2-09": {
+     "chamadas": [
+      14,
+      15
+     ],
+     "notas": [
+      15,
+      16
+     ]
+    },
+    "1C2-11": {
+     "chamadas": [
+      15,
+      16
+     ]
+    }
+   }
+  },
+  "v76": {
+   "parenteses_abertos": [
+    15,
+    15
+   ],
+   "parenteses_fechados": [
+    15,
+    15
+   ],
+   "parenteses_nas_notas": [
+    0,
+    0
+   ],
+   "chamadas": [
+    13,
+    14
+   ],
+   "notas": [
+    14,
+    14
+   ],
+   "paragrafos": [
+    19,
+    19
+   ],
+   "mudancas_por_tarefa": {
+    "1C2-11": {
+     "chamadas": [
+      13,
+      14
+     ]
+    }
+   }
+  },
+  "v77": {
+   "parenteses_abertos": [
+    13,
+    12
+   ],
+   "parenteses_fechados": [
+    13,
+    12
+   ],
+   "parenteses_nas_notas": [
+    0,
+    0
+   ],
+   "chamadas": [
+    5,
+    6
+   ],
+   "notas": [
+    5,
+    6
+   ],
+   "paragrafos": [
+    17,
+    17
+   ],
+   "mudancas_por_tarefa": {
+    "1C2-09": {
+     "parenteses_abertos": [
+      13,
+      12
+     ],
+     "parenteses_fechados": [
+      13,
+      12
+     ],
+     "chamadas": [
+      5,
+      6
+     ],
+     "notas": [
+      5,
+      6
+     ]
+    }
+   }
+  },
+  "v78": {
+   "parenteses_abertos": [
+    13,
+    13
+   ],
+   "parenteses_fechados": [
+    13,
+    13
+   ],
+   "parenteses_nas_notas": [
+    0,
+    0
+   ],
+   "chamadas": [
+    6,
+    6
+   ],
+   "notas": [
+    6,
+    6
+   ],
+   "paragrafos": [
+    28,
+    28
+   ]
+  },
+  "v79": {
+   "parenteses_abertos": [
+    8,
+    8
+   ],
+   "parenteses_fechados": [
+    8,
+    8
+   ],
+   "parenteses_nas_notas": [
+    0,
+    0
+   ],
+   "chamadas": [
+    13,
+    14
+   ],
+   "notas": [
+    14,
+    14
+   ],
+   "paragrafos": [
+    29,
+    29
+   ],
+   "mudancas_por_tarefa": {
+    "1C2-11": {
+     "chamadas": [
+      13,
+      14
+     ]
+    }
+   }
+  },
+  "v80": {
+   "parenteses_abertos": [
+    1,
+    1
+   ],
+   "parenteses_fechados": [
+    1,
+    1
+   ],
+   "parenteses_nas_notas": [
+    6,
+    6
+   ],
+   "chamadas": [
+    16,
+    16
+   ],
+   "notas": [
+    16,
+    16
+   ],
+   "paragrafos": [
+    34,
+    34
+   ]
+  },
+  "v81": {
+   "parenteses_abertos": [
+    1,
+    1
+   ],
+   "parenteses_fechados": [
+    1,
+    1
+   ],
+   "parenteses_nas_notas": [
+    4,
+    4
+   ],
+   "chamadas": [
+    10,
+    10
+   ],
+   "notas": [
+    10,
+    10
+   ],
+   "paragrafos": [
+    22,
+    22
+   ]
+  },
+  "v82": {
+   "parenteses_abertos": [
+    1,
+    1
+   ],
+   "parenteses_fechados": [
+    1,
+    1
+   ],
+   "parenteses_nas_notas": [
+    0,
+    0
+   ],
+   "chamadas": [
+    22,
+    22
+   ],
+   "notas": [
+    22,
+    22
+   ],
+   "paragrafos": [
+    20,
+    20
+   ]
+  },
+  "v83": {
+   "parenteses_abertos": [
+    1,
+    1
+   ],
+   "parenteses_fechados": [
+    1,
+    1
+   ],
+   "parenteses_nas_notas": [
+    6,
+    6
+   ],
+   "chamadas": [
+    14,
+    14
+   ],
+   "notas": [
+    14,
+    14
+   ],
+   "paragrafos": [
+    16,
+    16
+   ]
+  },
+  "v84": {
+   "parenteses_abertos": [
+    1,
+    1
+   ],
+   "parenteses_fechados": [
+    1,
+    1
+   ],
+   "parenteses_nas_notas": [
+    4,
+    4
+   ],
+   "chamadas": [
+    14,
+    14
+   ],
+   "notas": [
+    14,
+    14
+   ],
+   "paragrafos": [
+    24,
+    24
+   ]
+  },
+  "v85": {
+   "parenteses_abertos": [
+    0,
+    0
+   ],
+   "parenteses_fechados": [
+    0,
+    0
+   ],
+   "parenteses_nas_notas": [
+    0,
+    0
+   ],
+   "chamadas": [
+    20,
+    20
+   ],
+   "notas": [
+    20,
+    20
+   ],
+   "paragrafos": [
+    15,
+    15
+   ]
+  }
+ },
+ "sha256_final": {
+  "v64": "0d4777b539c16caa0ec084870fee549f4bf79fcbfd4553162cbd583cd207da3d",
+  "v65": "38b8b1008dfff0a26f066d06d05243f38392f83f9868b73b89bff025d1eaa5f3",
+  "v66": "63b7cc0c5f920463415d8ee81b1e56fdc514cbee7ffe407b1826696561e6a0a9",
+  "v67": "5baf3e5cd34d3bc6e347d314dffc21c1aa6521b8e75cbc091caa9f74c4a71756",
+  "v68": "f2738d0f7edc54bf6ee6205ff2043574204e7e3d5ee245542361b57f56eb523f",
+  "v69": "870a3bb235e8a65f76fdf63eeb320a9be6122bf3edc991b35961404ba925a504",
+  "v70": "b32629f674b01d4633d9a98638d797f76e8a8907107cefc180fa05a5cd64811e",
+  "v71": "5b652e47bbd169bc6b914df279ca02c8baff23967aad82ece16c909b6bb4e4cd",
+  "v72": "140766ee6a3c7171d44e16d36cbbca1e53e479e439224c6b979d8a73182ca1a6",
+  "v73": "db7777a93c28ac82cc09182a0c34ae92333bdcc79b77e3054c42d2f779c3772b",
+  "v74": "56ab90ec9737702b33373987a0faf842624862efb6650424b258ee2101c0aad7",
+  "v75": "100f5dd20474fa49e62887d6027055f7ebb9739b113abe65d06be6fb1e3e7a17",
+  "v76": "6548783eb3437e4e45c1745c147e44e1d9dc3c6989b7af05ccfb2c6733d3341f",
+  "v77": "21d4fdbd043805f18c2dcfeaf02b2826e095a39098e15c959cfb891f571a98f2",
+  "v78": "4f5b51c2d3993a9da36eacfdfb12589443334e64923ed7ff33abb9d687067f4b",
+  "v79": "d2b863bdd9332d77c1e9cde259fba06735bf97f82211f0ae57c667ac60c85766",
+  "v80": "4cfce653c771448187efb4dc170d906ff3776b014d71322ebc604d418ab583ec",
+  "v81": "a52539dc49eb538e1c2fa705c5bcfc137c24b0579e7bcca74232cd1b340d1ef4",
+  "v82": "452db41ca76374b8a8ef7418b273763e69c8835b47435382d4b42432517ed121",
+  "v83": "0f76384711e00e585d2478dee26b3bbd1474742ab1c158dbb911454ce3ebe06c",
+  "v84": "e434ac4863a81015031fa03294613b6a6d893ce84549372e828936f7acb6d1eb",
+  "v85": "cff2244c856a7cff0b3244193b5d9a19beee81ff9936ad3a6acf360402a108b4"
+ },
+ "resumo": {
+  "commits": 9,
+  "sermoes_comparados_por_commit": 22,
+  "comparacoes": 198,
+  "sermoes_mudados": 121,
+  "todos_iguais_ao_registro": true,
+  "camada_1893_conferida": 61,
+  "camada_1893_igual": 61,
+  "erros": 0
+ }
+}

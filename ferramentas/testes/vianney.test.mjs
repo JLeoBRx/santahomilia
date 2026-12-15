@@ -11,6 +11,7 @@ import { test, describe } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
@@ -69,6 +70,8 @@ const APLICADA_1C2_12 = () => !!REG.etapas.etapa_1.subetapas['1C2'].tarefas.anda
 // a 1C2-13 (catálogo e medida final do tomo 4) foi feita? Depois dela, a linha @conferencia de v64–v79 diz «revisto pela edição de 1883»
 // e o catálogo do tomo 4 tem cabecalho_1893 e revisao_1883; antes, «(revisão pendente)» e nenhum revisao_1883 no tomo 4
 const FEITA_1C2_13 = () => !!REG.etapas.etapa_1.subetapas['1C2'].tarefas.andamento.find((a) => a.tarefa === '1C2-13')?.catalogo;
+// a 1C2-14 (testes e diffs) foi feita? Depois dela existe revisao-1883/auditoria-tomo4.json: cada mudança do tomo 4 desde b1b5139 refeita a partir do registro da sua tarefa
+const FEITA_1C2_14 = () => !!REG.etapas.etapa_1.subetapas['1C2'].tarefas.andamento.find((a) => a.tarefa === '1C2-14')?.auditoria_dos_diffs;
 const conferenciaDoTomo4 = (texto) => {
   for (let n = 64; n <= 79; n++) {
     if (FEITA_1C2_13()) assert.match(texto(`v${n}`), /^@conferencia revisto pela edição de 1883 \(tarefas 1C2-03 a 1C2-12\): .*medida final em revisao-1883\/medida-tomo4\.json$/m, `v${n}`);
@@ -1127,7 +1130,7 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.equal(OR.simulacao.erros, 0);
     assert.equal(OR.simulacao.linhas_marcadas, 314);
     assert.deepEqual(OR.simulacao.por_marca, { 1893: 280, 1883: 34 });
-    assert.match(REG.etapas.etapa_1.subetapas['1C2'].estado, aplicada ? (FEITA_1C2_13() ? /aplicação da 1C2-12 concluída em 2026-12-15 .*; aprovada \(ponto de controle 65b6cbd\); 1C2-13 \(catálogo e medida final\) concluída em 2026-12-15 .*; aguarda a avaliação do responsável; 1C2-14 em diante não iniciadas$/ : /aplicação da 1C2-12 concluída em 2026-12-15 .*; aguarda a avaliação do responsável; 1C2-13 em diante não iniciadas$/) : /1C2-12: fase de levantamento, conferência e decisão .* sem aplicação; aguarda a avaliação do responsável; aplicação da 1C2-12 e 1C2-13 em diante não iniciadas$/);
+    assert.match(REG.etapas.etapa_1.subetapas['1C2'].estado, aplicada ? (FEITA_1C2_14() ? /aplicação da 1C2-12 concluída em 2026-12-15 .*; aprovada \(ponto de controle 65b6cbd\); 1C2-13 \(catálogo e medida final\) concluída em 2026-12-15 .*; aprovada \(ponto de controle 235ed4d\); 1C2-14 \(testes e diffs\) concluída em 2026-12-15 .*$/ : FEITA_1C2_13() ? /aplicação da 1C2-12 concluída em 2026-12-15 .*; aprovada \(ponto de controle 65b6cbd\); 1C2-13 \(catálogo e medida final\) concluída em 2026-12-15 .*; aguarda a avaliação do responsável; 1C2-14 em diante não iniciadas$/ : /aplicação da 1C2-12 concluída em 2026-12-15 .*; aguarda a avaliação do responsável; 1C2-13 em diante não iniciadas$/) : /1C2-12: fase de levantamento, conferência e decisão .* sem aplicação; aguarda a avaliação do responsável; aplicação da 1C2-12 e 1C2-13 em diante não iniciadas$/);
     if (aplicada) {
       const t12 = A.find((a) => a.tarefa === '1C2-12');
       assert.equal(OR.aplicacao.ponto_de_partida, '58e94de');
@@ -1155,7 +1158,8 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
       return;
     }
     for (const k of ['autorizacao', 'medida_final', 'catalogo', 'conferencia_nos_arquivos', 'verificacao', 'fora_do_escopo', 'arquivos', 'nao_feito']) assert.ok(t13[k], k);
-    assert.match(t13.estado, /^concluída \(2026-12-15\): catálogo e medida final/);
+    if (t13.aprovacao) assert.equal(t13.estado, 'concluída e aprovada (2026-12-15; ponto de controle 235ed4d)');
+    else assert.match(t13.estado, /^concluída \(2026-12-15\): catálogo e medida final/);
     assert.match(t13.ponto_de_partida, /^65b6cbd /);
     assert.ok(t13.autorizacao.texto.includes('«Autorizo a 1C2-13»'));
     const M = ler('revisao-1883/medida-tomo4.json');
@@ -1256,6 +1260,114 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     conferenciaDoTomo4(texto);
   });
 
+  test('1C2-14: cada mudança do tomo 4 desde b1b5139 é exatamente a registrada (auditoria dos diffs), a camada de 1893 guardada, e as regras dos tomos 1–3 valem para o tomo 4', () => {
+    const A = REG.etapas.etapa_1.subetapas['1C2'].tarefas.andamento;
+    const t14 = A.find((a) => a.tarefa === '1C2-14');
+    if (!FEITA_1C2_14()) {
+      assert.ok(!fs.existsSync(path.join(V, 'revisao-1883', 'auditoria-tomo4.json')), 'auditoria antes da 1C2-14');
+      return;
+    }
+    for (const k of ['autorizacao', 'auditoria_dos_diffs', 'ferramenta_corrigida', 'conferencia_das_ferramentas', 'testes', 'arquivos', 'nao_feito']) assert.ok(t14[k], k);
+    assert.ok(t14.autorizacao.texto.includes('«Sim pode fazer elas juntas»'));
+    assert.match(t14.ponto_de_partida, /^235ed4d /);
+    // a aprovação da 1C2-13 foi registrada no início da 1C2-14; o estado anterior continua no histórico
+    const t13 = A.find((a) => a.tarefa === '1C2-13');
+    assert.equal(t13.estado, 'concluída e aprovada (2026-12-15; ponto de controle 235ed4d)');
+    assert.ok(t13.aprovacao.texto.includes('«Aprovo a 1C2-13»') && t13.aprovacao.registrada_em === '1C2-14');
+    assert.match(t13.historico_do_estado[0].estado, /^concluída \(2026-12-15\): catálogo e medida final; aguarda a avaliação do responsável$/);
+    // auditoria: 9 commits × 22 sermões, cada arquivo refeito a partir do anterior só com o registro da tarefa do commit
+    const AU = ler('revisao-1883/auditoria-tomo4.json');
+    assert.equal(AU.base, 'b1b5139');
+    assert.equal(AU.final, '235ed4d');
+    assert.deepEqual(AU.resumo, { commits: 9, sermoes_comparados_por_commit: 22, comparacoes: 198, sermoes_mudados: 121, todos_iguais_ao_registro: true, camada_1893_conferida: 61, camada_1893_igual: 61, erros: 0 });
+    // (a ordem das chaves não vale em JS: «6954317» é chave numérica; a ordem dos commits está conferida pela ferramenta no git log)
+    assert.deepEqual(Object.fromEntries(Object.entries(AU.commits).map(([c, x]) => [c, x.tarefa])), { e390afa: '1C2-04', b51436d: '1C2-05', '37e72be': '1C2-06', '44b5c6c': '1C2-07', b9cf3ff: '1C2-09', '503b7f9': '1C2-10', 6954317: '1C2-11', '65b6cbd': '1C2-12', '235ed4d': '1C2-13' });
+    const T4 = Array.from({ length: 22 }, (_, i) => `v${64 + i}`);
+    let mudados = 0;
+    for (const [c, x] of Object.entries(AU.commits)) {
+      assert.deepEqual(Object.keys(x.sermoes), T4, `${c}: os 22 sermões comparados`);
+      for (const [s, y] of Object.entries(x.sermoes)) {
+        assert.equal(y.igual_ao_registro, true, `${c} ${s}: mudança diferente da registrada`);
+        assert.equal(x.sermoes_mudados.includes(s), y.mudou, `${c} ${s}`);
+        if (y.mudou) assert.ok(y.operacoes_registradas > 0, `${c} ${s}: mudou sem operação registrada`);
+      }
+      mudados += x.sermoes_mudados.length;
+    }
+    assert.equal(mudados, AU.resumo.sermoes_mudados);
+    // camada de 1893: cada forma que saiu do texto está guardada e era igual ao texto que estava no arquivo
+    assert.equal(AU.camada_1893.length, 61);
+    for (const x of AU.camada_1893) assert.ok(x.igual_ao_arquivo && x.registrada_em, `${x.tarefa} ${x.sermao}: ${x.o_que}`);
+    const porTipo = {};
+    for (const x of AU.camada_1893) porTipo[x.tarefa] = (porTipo[x.tarefa] || 0) + 1;
+    assert.deepEqual(porTipo, { '1C2-06': 21, '1C2-09': 24, '1C2-10': 16 });
+    // contagens: cada mudança atribuída a uma tarefa; a soma das mudanças dá o depois; o depois é o que está nos arquivos
+    const partes = (t) => t.split('\n\n');
+    const conta = (t) => {
+      const corpo = partes(t).filter((p) => /^@(paragrafo|epigrafe|cabecalho)/.test(p)).join('\n\n');
+      const notas = partes(t).filter((p) => p.startsWith('@nota')).join('\n\n');
+      const n = (x, re) => (x.match(re) || []).length;
+      return { parenteses_abertos: n(corpo, /\(/g), parenteses_fechados: n(corpo, /\)/g), parenteses_nas_notas: n(notas, /[()]/g), chamadas: n(corpo, /\[\^\d+\]/g), notas: n(t, /^@nota/gm), paragrafos: n(t, /^@paragrafo \d+$/gm) };
+    };
+    for (const s of T4) {
+      const C = AU.contagens[s];
+      const agora = conta(texto(s));
+      for (const [k, v] of Object.entries(agora)) {
+        assert.equal(C[k][1], v, `${s}: ${k} nos arquivos`);
+        let delta = 0;
+        for (const [tarefa, m] of Object.entries(C.mudancas_por_tarefa || {})) {
+          assert.ok(Object.values(AU.commits).some((x) => x.tarefa === tarefa && x.sermoes_mudados.includes(s)), `${s}: ${tarefa} não mudou o sermão`);
+          if (m[k]) delta += m[k][1] - m[k][0];
+        }
+        assert.equal(C[k][0] + delta, C[k][1], `${s}: ${k} — mudança sem tarefa`);
+      }
+    }
+    // os arquivos de hoje são os auditados (nenhuma tarefa posterior à 1C2-13 mudou o texto do tomo 4)
+    for (const s of T4) assert.equal(crypto.createHash('sha256').update(fs.readFileSync(path.join(V, 'frances', s + '.txt'))).digest('hex'), AU.sha256_final[s], `${s}: arquivo diferente do auditado`);
+    // regras dos tomos 1–3 estendidas ao tomo 4 —
+    // decisões: cada uma com registro, nenhuma repetida, nenhuma em dúvida; as remetidas resolvidas na tarefa indicada (ou pendência V17)
+    const RD = path.join(V, 'revisao-1883');
+    const registro = [];
+    for (const f of fs.readdirSync(RD).filter((n) => /^registro-tomo4(-[a-z])?\.json$/.test(n))) registro.push(...ler(path.join('revisao-1883', f)).itens);
+    // (um item remetido, «R», volta com o mesmo identificador na decisão da tarefa para a qual foi remetido)
+    const decisoes = [];
+    for (const f of fs.readdirSync(RD).filter((n) => /^decisoes-tomo4(-[a-z])?\.tsv$/.test(n))) {
+      for (const l of fs.readFileSync(path.join(RD, f), 'utf8').split('\n')) {
+        if (!l.trim() || l.startsWith('#')) continue;
+        const [id, acao, para] = l.split('\t');
+        assert.ok(['A', 'T', 'S', 'M', 'H', 'R'].includes(acao), `${f}: ação ${acao} em ${id}`);
+        decisoes.push({ f, id, acao, para });
+      }
+    }
+    const chave = (x) => `${x.id} ${x.acao}`;
+    assert.deepEqual(registro.map(chave).sort(), decisoes.map(chave).sort(), 'cada decisão do tomo 4 tem um registro, e só ela');
+    for (const r of registro) assert.ok(r.paginas_1883_pdf.length > 0 && 'antes' in r && 'depois' in r, `${r.id}: registro incompleto`);
+    const remetidas = Object.fromEntries(decisoes.filter((d) => d.acao === 'R').map((d) => [d.id, d.para]));
+    assert.deepEqual(remetidas, { 'v64-007': '1C2-06', 'v74-002': '1C2-06', 'v76-b016': '1C2-07' });
+    for (const d of decisoes) {
+      const mesmas = decisoes.filter((x) => x.id === d.id);
+      if (mesmas.length > 1) assert.deepEqual(mesmas.map((x) => x.acao).sort(), ['R', 'S'], `${d.id}: decisão repetida`);
+    }
+    // a remetida à 1C2-07 resolvida nela (mesmo identificador); v74-002 resolvida pela estrutura da 1C2-06 (v74-c001, v74-c002)
+    assert.equal(decisoes.find((d) => d.id === 'v76-b016' && d.acao === 'S').f, 'decisoes-tomo4-d.tsv');
+    assert.ok(registro.some((r) => r.id === 'v74-c001') && registro.some((r) => r.id === 'v74-c002'), 'v74-002 resolvida na 1C2-06');
+    assert.ok(texto('v64').includes('(Note du Saint.)'), 'v64-007: pendência V17, texto sem mudança');
+    // V3 e V4 no tomo 4: notas de 1883 sem «le Saint»; cabeçalho de 1883, sem acréscimo de 1893, igual ao do catálogo
+    for (const a of ler('revisao-1883/registro-notas-tomo4.json').alteracoes) assert.ok(a.depois && !/\b(le|du) Saint\b(?![-])/.test(a.depois), `${a.id}: «Saint» em nota de 1883`);
+    // V10 no tomo 4: cada nota com a origem, e o catálogo com as mesmas contagens
+    for (const s of CAT.filter((x) => x.tomo === 4)) {
+      const t = texto(s.codigo);
+      assert.ok(!/SERMON\)/.test(t.split('\n\n@epigrafe')[0]), `${s.codigo}: cabeçalho com acréscimo de 1893`);
+      assert.deepEqual(s.cabecalho, t.match(/@cabecalho\n([\s\S]*?)\n\n/)[1].split('\n').map((l) => l.replace(/\[\^[^\]]+\]/g, '')), `${s.codigo}: catálogo e cabeçalho`);
+      const origens = [...t.matchAll(/^@nota \d+ (1883|1893|projeto)$/gm)].map((m) => m[1]);
+      assert.equal(origens.length, (t.match(/^@nota/gm) || []).length, `${s.codigo}: nota sem origem`);
+      const cont = {};
+      for (const o of origens) cont[o] = (cont[o] || 0) + 1;
+      assert.deepEqual(s.notas_por_origem, cont, `${s.codigo}: notas_por_origem`);
+      if (s.inedito) assert.ok(!cont['1883'] && !s.revisao_1883, `${s.codigo}: inédito com 1883`);
+      else assert.equal(s.revisao_1883?.estado, 'aplicada', `${s.codigo}: revisão não aplicada`);
+    }
+  });
+
   test('registro: Etapa 0 concluída, Etapa 1 em andamento e nada publicado', () => {
     assert.equal(REG.etapas.etapa_0.estado, 'concluída');
     assert.match(REG.etapas.etapa_1.estado, /em andamento/);
@@ -1276,8 +1388,8 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.match(T2.situacao, /^Iniciada em 2026-12-12/);
     assert.equal(T2.andamento[0].tarefa, '1C2-01');
     assert.equal(T2.andamento[0].estado, 'concluída');
-    // nenhuma tarefa além das autorizadas (1C2-01 a 1C2-13) foi iniciada
-    assert.deepEqual(T2.andamento.map((a) => a.tarefa), ['1C2-01', '1C2-02', '1C2-03', '1C2-04', '1C2-05', '1C2-06', '1C2-07', '1C2-08', '1C2-09', '1C2-10', '1C2-11', '1C2-12', '1C2-13']);
+    // nenhuma tarefa além das autorizadas (1C2-01 a 1C2-15; a 1C2-14 e a 1C2-15 numa só autorização) foi iniciada
+    assert.deepEqual(T2.andamento.map((a) => a.tarefa), ['1C2-01', '1C2-02', '1C2-03', '1C2-04', '1C2-05', '1C2-06', '1C2-07', '1C2-08', '1C2-09', '1C2-10', '1C2-11', '1C2-12', '1C2-13', ...(FEITA_1C2_14() ? ['1C2-14'] : []), ...(T2.andamento.some((a) => a.tarefa === '1C2-15') ? ['1C2-15'] : [])]);
     assert.equal(T2.andamento[1].estado, 'concluída');
     // V12: decidida para a 1C2-07 e aplicada nela (antes, v71 continuava como no texto de trabalho)
     const v12 = REG.decisoes.find((d) => d.id === 'V12');

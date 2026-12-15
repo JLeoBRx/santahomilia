@@ -138,7 +138,7 @@
     "14 sermões têm nota de rodapé sem chamada ou chamada sem nota na transcrição (lista em COLACAO.md); nada foi perdido: as notas sem chamada ficam no fim do sermão.",
     "A edição de 1883 imprime entre parênteses muitas palavras do corpo do texto. Segundo o seu prefácio (tomo 1, p. 15 do PDF), em determinados casos os parênteses indicam a palavra que faltava nas frases incompletas dos manuscritos («on a indiqué le mot absent, que l’on a écrit entre parenthèses»). O texto de trabalho (transcrição da edição de 1893) não tem a maior parte desses parênteses; sem uma digitalização de 1893 não se sabe se eles faltam na própria edição de 1893 ou só na transcrição. Repostos nos quatro tomos pela decisão V11: 1.287 achados e conferidos na imagem (163, 679, 346, 99), 109 já estavam no texto, 4 parênteses sem par em 1883 reproduzidos como impressos, com nota do projeto (opção b, decisão do responsável). Relatório em revisao-1883/RELATORIO-PARENTESES.md."
    ],
-   "pendente": "Divergências vistas na passada V11 e adiadas pela política de pontuação (opção 1, 12/12/2026): v01, v04, v21, v28 e v42 para a revisão lexical e ortográfica (1C3); v71, v76 e v77, do tomo 4, aplicadas na 1C2-07 em 2026-12-14 (decisoes.V11.politica_de_pontuacao); 1C2 (tomo 4) iniciada em 2026-12-12, com as tarefas 1C2-01 a 1C2-03 concluídas; 1C2-03 fechada formalmente; 1C2-04 (aplicação das 74 alterações da primeira passada) concluída em 2026-12-13 e aprovada como ponto de controle (e390afa); 1C2-05 (segunda passada): 123 itens conferidos e decididos e 83 alterações aplicadas em 2026-12-13; 1C2-06: conferência e decisão e aplicação concluídas em 2026-12-14 (epígrafes do tomo 4 em bloco próprio, V15 e V19; v74 refeito, V17) e aprovadas (37e72be); 1C2-07 concluída em 2026-12-14 (V12 aplicada) e aprovada (44b5c6c); 1C2-08: fase de revisão concluída em 2026-12-14 (nenhum erro achado); 1C2-09: fase de conferência e decisão concluída em 2026-12-14, sem aplicação (revisao-1883/notas-tomo4.json); dúvidas v72-1883-2 e v75-1883-2 decididas (V20); aplicação feita em 2026-12-14 (revisao-1883/registro-notas-tomo4.json) e aprovada (b9cf3ff); 1C2-10: cabeçalhos de 1883 aplicados em 2026-12-14 (revisao-1883/cabecalhos-tomo4.json) e aprovados (503b7f9); 1C2-11: fase de conferência e decisão das chamadas de nota concluída em 2026-12-14 (revisao-1883/chamadas-tomo4.json) e aprovada; aplicação feita em 2026-12-14 (revisao-1883/registro-chamadas-tomo4.json) e aprovada (6954317); 1C2-12: fase de levantamento, conferência e decisão da origem das notas concluída em 2026-12-15 (revisao-1883/origem-notas-tomo4.json) e aprovada; aplicação feita em 2026-12-15 (marcas de origem nos 22 sermões) e aprovada (65b6cbd); 1C2-13: catálogo do tomo 4 (contagens, notas por origem, cabecalho_1893, revisao_1883) e linha @conferencia de v64–v79 atualizados em 2026-12-15, medida final em revisao-1883/medida-tomo4.json (982 diferenças restantes, todas explicadas; 879 não vistas na imagem, V18), aguarda a avaliação do responsável; notas_1883.py conferir a ajustar à renumeração da 1C2-11 (1C2-14); v64 «(Note du Saint.)» continua pendência V17 (registrada na medida final); hífens internos dos outros tomos para a 1C3 (V16); epígrafes dos inéditos v80–v84 aplicadas na 1C2-06 (V19, padronização do projeto; v85 não tem epígrafe); pontuação dos quatro tomos numa passada própria depois da 1C2 (V13); depois 1C3 (fechamento), com aprovação do responsável. Os 8 inéditos de 1893 ficam com a ressalva V1. Publicação (main) aguarda autorização; nada é publicado antes da conclusão da Etapa 1C e do relatório consolidado; a conferência manual final do site é etapa distinta.",
+   "pendente": "Divergências vistas na passada V11 e adiadas pela política de pontuação (opção 1, 12/12/2026): v01, v04, v21, v28 e v42 para a revisão lexical e ortográfica (1C3); v71, v76 e v77, do tomo 4, aplicadas na 1C2-07 em 2026-12-14 (decisoes.V11.politica_de_pontuacao); 1C2 (tomo 4) iniciada em 2026-12-12, com as tarefas 1C2-01 a 1C2-03 concluídas; 1C2-03 fechada formalmente; 1C2-04 (aplicação das 74 alterações da primeira passada) concluída em 2026-12-13 e aprovada como ponto de controle (e390afa); 1C2-05 (segunda passada): 123 itens conferidos e decididos e 83 alterações aplicadas em 2026-12-13; 1C2-06: conferência e decisão e aplicação concluídas em 2026-12-14 (epígrafes do tomo 4 em bloco próprio, V15 e V19; v74 refeito, V17) e aprovadas (37e72be); 1C2-07 concluída em 2026-12-14 (V12 aplicada) e aprovada (44b5c6c); 1C2-08: fase de revisão concluída em 2026-12-14 (nenhum erro achado); 1C2-09: fase de conferência e decisão concluída em 2026-12-14, sem aplicação (revisao-1883/notas-tomo4.json); dúvidas v72-1883-2 e v75-1883-2 decididas (V20); aplicação feita em 2026-12-14 (revisao-1883/registro-notas-tomo4.json) e aprovada (b9cf3ff); 1C2-10: cabeçalhos de 1883 aplicados em 2026-12-14 (revisao-1883/cabecalhos-tomo4.json) e aprovados (503b7f9); 1C2-11: fase de conferência e decisão das chamadas de nota concluída em 2026-12-14 (revisao-1883/chamadas-tomo4.json) e aprovada; aplicação feita em 2026-12-14 (revisao-1883/registro-chamadas-tomo4.json) e aprovada (6954317); 1C2-12: fase de levantamento, conferência e decisão da origem das notas concluída em 2026-12-15 (revisao-1883/origem-notas-tomo4.json) e aprovada; aplicação feita em 2026-12-15 (marcas de origem nos 22 sermões) e aprovada (65b6cbd); 1C2-13: catálogo do tomo 4 (contagens, notas por origem, cabecalho_1893, revisao_1883) e linha @conferencia de v64–v79 atualizados em 2026-12-15, medida final em revisao-1883/medida-tomo4.json (982 diferenças restantes, todas explicadas; 879 não vistas na imagem, V18), aprovada (235ed4d); 1C2-14: diffs do tomo 4 conferidos com os registros (revisao-1883/auditoria-tomo4.json: 198 comparações, todas iguais; camada de 1893 61/61) e notas_1883.py conferir ajustada à renumeração da 1C2-11, concluída em 2026-12-15; 1C2-15 (relatório) em andamento; v64 «(Note du Saint.)» continua pendência V17 (registrada na medida final); hífens internos dos outros tomos para a 1C3 (V16); epígrafes dos inéditos v80–v84 aplicadas na 1C2-06 (V19, padronização do projeto; v85 não tem epígrafe); pontuação dos quatro tomos numa passada própria depois da 1C2 (V13); depois 1C3 (fechamento), com aprovação do responsável. Os 8 inéditos de 1893 ficam com a ressalva V1. Publicação (main) aguarda autorização; nada é publicado antes da conclusão da Etapa 1C e do relatório consolidado; a conferência manual final do site é etapa distinta.",
    "subetapas": {
     "1A": {
      "nome": "Tomo 1: leituras de 1883 aplicadas nos 20 sermões de 1883 (v01–v22, menos os inéditos v14 e v17)",
@@ -234,7 +234,7 @@
     },
     "1C2": {
      "nome": "Tomo 4: leituras de 1883 nos 16 sermões de 1883 (v64–v79) e marcação das notas dos 6 inéditos (v80–v85, ressalva V1)",
-     "estado": "em andamento: iniciada em 2026-12-12 por autorização formal do responsável; tarefas 1C2-01 (abertura), 1C2-02 (levantamento), 1C2-03 (primeira passada: 88 itens conferidos na imagem e decididos), 1C2-04 (aplicação das 74 alterações, 2026-12-13, aprovada como ponto de controle e390afa) e 1C2-05 (segunda passada: 123 itens conferidos e decididos, 83 alterações aplicadas em 2026-12-13) concluídas; 1C2-06 (estrutura e epígrafes): conferência e decisão e aplicação concluídas em 2026-12-14 (21 epígrafes em bloco próprio, três «1°», v74 com a @nota 9 completa e 14 parágrafos; v64-007 continua pendência V17) e aprovadas (ponto de controle 37e72be); V15 e V19 aplicadas, V17 aplicada em parte (v74); 1C2-07 (divergências adiadas da V11: v71 pela V12, v76-b016 e v77-s018 pela V11) concluída em 2026-12-14, com as três leituras confirmadas na imagem; V16 e V18 decididas, não aplicadas; 1C2-07 aprovada (ponto de controle 44b5c6c); 1C2-08 (revisão dos registros): fase de revisão concluída em 2026-12-14, sem alteração do texto (165 alterações triadas, 40 revistas na imagem, todas confirmadas; nenhum erro, nenhuma inconclusiva); 1C2-09 (notas de 1883): fase de conferência e decisão autorizada depois da revisão da 1C2-08 e concluída em 2026-12-14, sem aplicação (34 notas de 1883 conferidas: 24 a receber o texto de 1883 pela V3, 6 já iguais, 4 inclusões propostas, 2 dúvidas); dúvidas decididas pelo responsável (V20, 14/12/2026): 23 notas a receber o texto de 1883, 6 já iguais, 5 inclusões; aplicação autorizada e feita em 2026-12-14 (28 notas em 13 sermões; idêntica à simulação aprovada); 1C2-10 (cabeçalhos de 1883, V4) autorizada com b9cf3ff como ponto de controle e concluída em 2026-12-14 (16 cabeçalhos conferidos na imagem, 9 mudados, 7 já iguais); 1C2-09 e 1C2-10 aprovadas pelo responsável em 2026-12-14 (pontos de controle b9cf3ff e 503b7f9); 1C2-11 (chamadas de nota) autorizada só na fase de conferência e decisão, com 503b7f9 como ponto de partida, e concluída em 2026-12-14 sem aplicação (32 chamadas de 1883 vistas na imagem; 6 decisões que alteram o texto, 3 de manter; 0 inconclusivas); fase de conferência aprovada e aplicação autorizada pelo responsável, com bbc82c5 como ponto de partida; aplicação da 1C2-11 concluída em 2026-12-14 (6 decisões, 7 trocas em v64, v69, v75, v76 e v79; idêntica à simulação aprovada); aprovada (ponto de controle 6954317); 1C2-12: fase de levantamento, conferência e decisão da origem das notas concluída em 2026-12-15 (314 notas: 34 de 1883, 280 de 1893, 0 do projeto, 0 inconclusivas) e aprovada; aplicação da 1C2-12 concluída em 2026-12-15 (314 marcas em 22 sermões; idêntica à simulação aprovada); aprovada (ponto de controle 65b6cbd); 1C2-13 (catálogo e medida final) concluída em 2026-12-15 (982 diferenças restantes com 1883, todas explicadas: 103 vistas na imagem, 879 não vistas); aguarda a avaliação do responsável; 1C2-14 em diante não iniciadas",
+     "estado": "em andamento: iniciada em 2026-12-12 por autorização formal do responsável; tarefas 1C2-01 (abertura), 1C2-02 (levantamento), 1C2-03 (primeira passada: 88 itens conferidos na imagem e decididos), 1C2-04 (aplicação das 74 alterações, 2026-12-13, aprovada como ponto de controle e390afa) e 1C2-05 (segunda passada: 123 itens conferidos e decididos, 83 alterações aplicadas em 2026-12-13) concluídas; 1C2-06 (estrutura e epígrafes): conferência e decisão e aplicação concluídas em 2026-12-14 (21 epígrafes em bloco próprio, três «1°», v74 com a @nota 9 completa e 14 parágrafos; v64-007 continua pendência V17) e aprovadas (ponto de controle 37e72be); V15 e V19 aplicadas, V17 aplicada em parte (v74); 1C2-07 (divergências adiadas da V11: v71 pela V12, v76-b016 e v77-s018 pela V11) concluída em 2026-12-14, com as três leituras confirmadas na imagem; V16 e V18 decididas, não aplicadas; 1C2-07 aprovada (ponto de controle 44b5c6c); 1C2-08 (revisão dos registros): fase de revisão concluída em 2026-12-14, sem alteração do texto (165 alterações triadas, 40 revistas na imagem, todas confirmadas; nenhum erro, nenhuma inconclusiva); 1C2-09 (notas de 1883): fase de conferência e decisão autorizada depois da revisão da 1C2-08 e concluída em 2026-12-14, sem aplicação (34 notas de 1883 conferidas: 24 a receber o texto de 1883 pela V3, 6 já iguais, 4 inclusões propostas, 2 dúvidas); dúvidas decididas pelo responsável (V20, 14/12/2026): 23 notas a receber o texto de 1883, 6 já iguais, 5 inclusões; aplicação autorizada e feita em 2026-12-14 (28 notas em 13 sermões; idêntica à simulação aprovada); 1C2-10 (cabeçalhos de 1883, V4) autorizada com b9cf3ff como ponto de controle e concluída em 2026-12-14 (16 cabeçalhos conferidos na imagem, 9 mudados, 7 já iguais); 1C2-09 e 1C2-10 aprovadas pelo responsável em 2026-12-14 (pontos de controle b9cf3ff e 503b7f9); 1C2-11 (chamadas de nota) autorizada só na fase de conferência e decisão, com 503b7f9 como ponto de partida, e concluída em 2026-12-14 sem aplicação (32 chamadas de 1883 vistas na imagem; 6 decisões que alteram o texto, 3 de manter; 0 inconclusivas); fase de conferência aprovada e aplicação autorizada pelo responsável, com bbc82c5 como ponto de partida; aplicação da 1C2-11 concluída em 2026-12-14 (6 decisões, 7 trocas em v64, v69, v75, v76 e v79; idêntica à simulação aprovada); aprovada (ponto de controle 6954317); 1C2-12: fase de levantamento, conferência e decisão da origem das notas concluída em 2026-12-15 (314 notas: 34 de 1883, 280 de 1893, 0 do projeto, 0 inconclusivas) e aprovada; aplicação da 1C2-12 concluída em 2026-12-15 (314 marcas em 22 sermões; idêntica à simulação aprovada); aprovada (ponto de controle 65b6cbd); 1C2-13 (catálogo e medida final) concluída em 2026-12-15 (982 diferenças restantes com 1883, todas explicadas: 103 vistas na imagem, 879 não vistas); aprovada (ponto de controle 235ed4d); 1C2-14 (testes e diffs) concluída em 2026-12-15 (198 comparações, todas iguais aos registros; camada de 1893 61/61; notas_1883.py conferir ajustada); 1C2-15 (relatório) em andamento, na mesma autorização; 1C2-16 não iniciada",
      "inicio": {
       "data": "2026-12-12",
       "autorizacao": "O responsável autorizou formalmente, em 12/12/2026, o início da Etapa 1C2 (tomo 4), restrito às tarefas 1C2-01 (abertura) e 1C2-02 (levantamento das diferenças). Não autoriza a 1C2-03 nem tarefas dos outros três blocos; ao fim das duas tarefas o trabalho para à espera da avaliação do responsável.",
@@ -1277,7 +1277,18 @@
        },
        {
         "tarefa": "1C2-13",
-        "estado": "concluída (2026-12-15): catálogo e medida final; aguarda a avaliação do responsável",
+        "estado": "concluída e aprovada (2026-12-15; ponto de controle 235ed4d)",
+        "historico_do_estado": [
+         {
+          "ate": "aprovação do responsável, 2026-12-15",
+          "estado": "concluída (2026-12-15): catálogo e medida final; aguarda a avaliação do responsável"
+         }
+        ],
+        "aprovacao": {
+         "data": "2026-12-15",
+         "texto": "Aprovada pelo responsável: «Aprovo a 1C2-13». O commit 235ed4d (catálogo e medida final) fica como ponto de controle aprovado.",
+         "registrada_em": "1C2-14"
+        },
         "data": "2026-12-15",
         "ponto_de_partida": "65b6cbd (aplicação da 1C2-12, aprovada); ramo limpo e igual ao do servidor; main em fd25af3",
         "autorizacao": {
@@ -1417,6 +1428,83 @@
          "ferramentas/testes/vianney.test.mjs"
         ],
         "nao_feito": "Nenhum texto de sermão, nota, chamada, cabeçalho ou epígrafe mudou; 1C2-14 em diante, V13 e 1C3 não iniciadas; nada em main; nada publicado."
+       },
+       {
+        "tarefa": "1C2-14",
+        "estado": "concluída (2026-12-15): diffs do tomo 4 conferidos com os registros e testes estendidos ao tomo 4; segue a 1C2-15 na mesma autorização",
+        "data": "2026-12-15",
+        "ponto_de_partida": "235ed4d (1C2-13, aprovada); ramo limpo e igual ao do servidor; main em fd25af3",
+        "autorizacao": {
+         "data": "2026-12-15",
+         "texto": "«Sim pode fazer elas juntas», em resposta à proposta de fazer a 1C2-14 (testes e diffs) e a 1C2-15 (relatório) numa só autorização, com parada no fim para a avaliação do responsável (1C2-16).",
+         "escopo": [
+          "Diff completo do tomo 4, do texto antes da revisão (b1b5139) até agora, sermão a sermão: toda mudança precisa corresponder a uma decisão registrada, da 1C2-04 à 1C2-13; mudança sem decisão vira pendência, sem mexer no texto.",
+          "O que precisa ter ficado igual: os parênteses da V11, as variantes de 1893 guardadas e os inéditos (só a epígrafe e as marcas).",
+          "Acertar notas_1883.py conferir, desatualizada desde a renumeração da 1C2-11; só a ferramenta muda, não o texto.",
+          "Testes: suíte completa e provas negativas."
+         ],
+         "condicao": "Se o diff mostrar algo que exija corrigir o texto, parar antes do relatório e trazer o caso para a decisão do responsável.",
+         "nao_inclui": "1C2-16 em diante, V13, 1C3, merge em main, deploy e publicação."
+        },
+        "auditoria_dos_diffs": {
+         "registro": "revisao-1883/auditoria-tomo4.json",
+         "ferramenta": "ferramentas/homilias/vianney/auditoria_tomo4.py (auditar; conferir refaz a auditoria e compara com o registro e com os arquivos de hoje)",
+         "metodo": "Os 9 commits que mudaram frances/v64–v85 desde b1b5139 (e390afa 1C2-04, b51436d 1C2-05, 37e72be 1C2-06, 44b5c6c 1C2-07, b9cf3ff 1C2-09, 503b7f9 1C2-10, 6954317 1C2-11, 65b6cbd 1C2-12, 235ed4d 1C2-13) foram verificados pelo git log; para cada um e para cada um dos 22 sermões, o arquivo do commit foi refeito a partir do arquivo do commit anterior só com o registro da tarefa daquele commit e comparado letra por letra. A 1C2-08 só revisou registros e não mudou texto. Nenhum arquivo dos outros tomos mudou desde b1b5139.",
+         "resultado": {
+          "comparacoes": 198,
+          "sermoes_mudados": 121,
+          "todos_iguais_ao_registro": true,
+          "erros": 0
+         },
+         "camada_1893": {
+          "conferida": 61,
+          "igual": 61,
+          "detalhe": "1C2-06: 21 epígrafes recebidas (forma de 1893, em epigrafes-tomo4.json e no catálogo); 1C2-09: 23 notas de 1893 substituídas pelo texto de 1883 (variante_1893 em registro-notas-tomo4.json) e o parêntese de v77 retirado do corpo (variante); 1C2-10: 16 cabeçalhos de 1893 (cabecalhos-tomo4.json e catálogo, cabecalho_1893). Cada forma guardada é igual ao texto que estava no arquivo."
+         },
+         "contagens": "Parênteses do corpo, parênteses das notas, chamadas, notas e parágrafos de cada sermão, antes (b1b5139) e depois (235ed4d), com a tarefa de cada mudança: v64 (1C2-09 parênteses das notas 0→4; 1C2-11 chamadas 12→13), v65 (1C2-09 parênteses das notas 2→4, chamadas e notas 22→23), v69 (1C2-11 chamadas 8→9), v71 (1C2-10 parênteses do corpo 6→5, cabeçalho V4), v72 (1C2-09 chamadas e notas 15→16), v73 (1C2-09 parênteses das notas 8→10, chamadas e notas 17→18; 1C2-10 parênteses do corpo 4→3), v74 (1C2-06 parágrafos 16→14; 1C2-09 parênteses das notas 2→4), v75 (1C2-09 chamadas 14→15 e notas 15→16; 1C2-11 chamadas 15→16), v76 (1C2-11 chamadas 13→14), v77 (1C2-09 parênteses do corpo 13→12, parêntese de 1893 retirado com variante; chamadas e notas 5→6), v79 (1C2-11 chamadas 13→14). Nos outros 11 sermões nenhuma dessas contagens mudou.",
+         "parenteses_V11": "Os 112 parênteses repostos na V11 continuam no texto (medida final da 1C2-13); as duas reduções de parênteses do corpo vêm dos cabeçalhos de 1883 (1C2-10, V4) e a de v77 do parêntese de 1893 trocado pela chamada do rodapé de 1883 (1C2-09, com variante).",
+         "ineditos": "v80–v85 só mudaram na epígrafe (1C2-06, V19; v85 sem epígrafe) e nas marcas de origem (1C2-12).",
+         "conclusao": "Nenhuma mudança sem decisão registrada; nenhum texto a corrigir; a condição de parada antes do relatório não se aplicou."
+        },
+        "ferramenta_corrigida": {
+         "arquivo": "ferramentas/homilias/vianney/notas_1883.py",
+         "problema": "conferir procurava as notas da 1C2-09 pelo número que tinham depois da 1C2-09; a 1C2-11 renumerou as notas de v64, v69, v75, v76 e v79, e a ferramenta acusava 44 diferenças, nenhuma de texto (achado registrado na 1C2-12).",
+         "correcao": "conferir compõe as duas renumerações (1C2-09, registro-notas-tomo4.json; 1C2-11, registro-chamadas-tomo4.json) antes de procurar a nota e as chamadas dos trechos incluídos.",
+         "resultado": "notas nos 16 sermões: 218 | erros: 0 (antes da correção: 44). Só a ferramenta mudou."
+        },
+        "conferencia_das_ferramentas": [
+         "auditoria_tomo4.py conferir: 0 erros (198 comparações, camada de 1893 61/61, arquivos de hoje iguais aos auditados)",
+         "notas_1883.py conferir: 218 notas, 0 erros",
+         "chamadas_1883.py conferir: 0 erros",
+         "origem_notas.py conferir: 0 erros",
+         "cabecalhos_1883.py conferir: sem erro",
+         "medida_1883.py conferir: 0 erros",
+         "epigrafes_1883.py aplicado: confere (a verificação do estado aplicado; «conferir» é a de antes da aplicação)"
+        ],
+        "testes": {
+         "suite": "542 de 542 passam (antes: 541; um teste novo).",
+         "novo": "1C2-14: auditoria dos diffs (9 commits × 22 sermões, todos iguais ao registro; camada de 1893 61/61; contagens atribuídas às tarefas e iguais às dos arquivos; arquivos de hoje iguais aos auditados) e regras dos tomos 1–3 estendidas ao tomo 4 (cada decisão com registro, nenhuma em dúvida, as remetidas resolvidas na tarefa indicada ou na pendência V17; notas de 1883 sem «le Saint» (V3); cabeçalho de 1883 igual ao do catálogo e sem acréscimo de 1893 (V4); cada nota com origem e notas_por_origem no catálogo (V10); revisao_1883 aplicada nos 16 de 1883 e ausente nos inéditos).",
+         "ajustados": "1C2-12 e registro: estado da 1C2 e lista do andamento com a 1C2-14 e a 1C2-15; 1C2-13: estado aprovado aceito depois da aprovação.",
+         "provas_negativas": [
+          "Feitas numa cópia do repositório; cada estrago foi desfeito e a cópia voltou a 0 falhas e 0 erros.",
+          "Palavra acrescentada em v70: 2 testes falham; auditoria_tomo4.py conferir acusa o arquivo diferente do auditado.",
+          "Uma decisão da 1C2-05 alterada no registro (v64-b001): 2 testes falham; a auditoria acusa o commit b51436d diferente do registro.",
+          "Variante de 1893 alterada (v64-1883-1): 1 teste falha (1C2-09); a auditoria acusa camada de 1893 60/61.",
+          "Registro da auditoria com um sermão «igual_ao_registro» falso: o teste da 1C2-14 falha; a auditoria acusa o registro diferente do refeito.",
+          "Chamada retirada de v79: 3 testes falham; a auditoria acusa o arquivo diferente do auditado.",
+          "Decisão da 1C2-07 que resolve v76-b016 retirada: 2 testes falham (a auditoria não lê as decisões, só os registros).",
+          "Nota de 1883 com «(Note du Saint.)» no registro: 2 testes falham, um deles o da 1C2-14 (V3); a auditoria acusa as mudanças diferentes do registro."
+         ]
+        },
+        "arquivos": [
+         "ferramentas/homilias/vianney/auditoria_tomo4.py (novo)",
+         "dados/homilias/vianney/revisao-1883/auditoria-tomo4.json (novo)",
+         "ferramentas/homilias/vianney/notas_1883.py",
+         "dados/homilias/vianney/registro-editorial.json",
+         "dados/homilias/vianney/revisao-1883/LEVANTAMENTO-TOMO4.md",
+         "ferramentas/testes/vianney.test.mjs"
+        ],
+        "nao_feito": "Nenhum texto de sermão, nota, chamada, cabeçalho, epígrafe ou catálogo mudou; 1C2-16 em diante, V13 e 1C3 não iniciadas; nada em main; nada publicado."
        }
       ],
       "regra_de_execucao": {
@@ -1905,6 +1993,18 @@
    "origem": "Tarefa 1C2-13 (catálogo e medida final), por autorização do responsável («Autorizo a 1C2-13»)",
    "decisao": "Catálogo dos 22 sermões do tomo 4 atualizado a partir dos arquivos aprovados (cabecalho de 1883 e cabecalho_1893, titulo e ocasiao, contagens, notas_por_origem, revisao_1883); linha @conferencia de v64–v79 passa a «revisto pela edição de 1883». Medida final: 1114 diferenças antes e 982 depois, todas explicadas; 103 vistas na imagem e 879 não vistas (V13 422, V11 235, V18 222), separadas como pede a V18. Nenhum texto de sermão mudou.",
    "alteracoes": "catalogo.json (v64–v85); frances/v64–v79 (linha @conferencia); revisao-1883/medida-tomo4.json (novo); ferramentas/homilias/vianney/medida_1883.py (novo); LEVANTAMENTO-TOMO4.md; testes"
+  },
+  {
+   "data": "2026-12-15",
+   "origem": "Aprovação da 1C2-13 pelo responsável («Aprovo a 1C2-13»)",
+   "decisao": "1C2-13 aprovada; o commit 235ed4d fica como ponto de controle. Registrada no início da 1C2-14.",
+   "alteracoes": "registro-editorial.json (1C2-13: estado, aprovacao e historico_do_estado)"
+  },
+  {
+   "data": "2026-12-15",
+   "origem": "Tarefa 1C2-14 (testes e diffs), por autorização do responsável («Sim pode fazer elas juntas», 1C2-14 e 1C2-15 numa só autorização)",
+   "decisao": "Diffs do tomo 4 conferidos: cada um dos 9 commits que mudaram v64–v85 desde b1b5139 refeito, sermão a sermão, só com o registro da sua tarefa; 198 comparações, todas iguais; camada de 1893 guardada e igual ao texto que saiu (61/61); contagens atribuídas às tarefas; outros tomos sem mudança. notas_1883.py conferir ajustada à renumeração da 1C2-11 (44 → 0 erros, só a ferramenta). Testes estendidos ao tomo 4. Nenhum texto mudou; nenhuma mudança sem decisão, e a condição de parada antes do relatório não se aplicou.",
+   "alteracoes": "revisao-1883/auditoria-tomo4.json (novo); ferramentas/homilias/vianney/auditoria_tomo4.py (novo); ferramentas/homilias/vianney/notas_1883.py; registro-editorial.json; LEVANTAMENTO-TOMO4.md; testes"
   }
  ],
  "decisoes": [

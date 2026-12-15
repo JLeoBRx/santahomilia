@@ -147,11 +147,24 @@ def simular(destino):
 REG = os.path.join(V, 'revisao-1883', 'registro-notas-tomo4.json')
 
 
+def renumeracao_1c2_11():
+    arq = os.path.join(V, 'revisao-1883', 'registro-chamadas-tomo4.json')
+    if not os.path.exists(arq):
+        return {}
+    return json.load(open(arq, encoding='utf-8'))['renumeracao']
+
+
 def esperado_depois(N, R):
     """notas que cada sermão deve ter depois da aplicação: {sermao: {num ou 'sem chamada': texto}}"""
     esp = {s: {} for s in SERMOES}
     ren = {s: r['renumeracao'] for s, r in R['sermoes'].items()}
-    num = lambda s, n: n if n == 'sem chamada' else ren.get(s, {}).get(n, n)
+    # depois da 1C2-11 (registro-chamadas-tomo4.json), as notas de v64, v69, v75, v76 e v79 têm outro número
+    # (e a nota sem chamada ganhou chamada): o número esperado é o da 1C2-09 seguido do da 1C2-11 (1C2-14)
+    ren11 = renumeracao_1c2_11()
+
+    def num(s, n):
+        k = n if n == 'sem chamada' else ren.get(s, {}).get(n, n)
+        return ren11.get(s, {}).get(k, k)
     for it in N['notas_1883']:
         if it['nota_no_texto']:
             esp[it['sermao']][num(it['sermao'], it['nota_no_texto'])] = it['texto_1883']
@@ -159,7 +172,7 @@ def esperado_depois(N, R):
         esp[o['sermao']][num(o['sermao'], o['nota_no_texto'])] = o['texto']
     for a in R['alteracoes']:
         if a['tipo'] == 'inclusão':
-            esp[a['sermao']][a['nota_depois']] = a['depois']
+            esp[a['sermao']][ren11.get(a['sermao'], {}).get(a['nota_depois'], a['nota_depois'])] = a['depois']
     return esp
 
 
@@ -180,7 +193,9 @@ def conferir_aplicada():
     for a in R['alteracoes']:
         if a['tipo'] == 'inclusão':
             corpo = separar(texto(a['sermao']))[0]
-            if corpo.count(a['corpo_depois']) != 1:
+            m11 = renumeracao_1c2_11().get(a['sermao'], {})
+            trecho = re.sub(r'\[\^(\d+)\]', lambda x: '[^%s]' % m11.get(x.group(1), x.group(1)), a['corpo_depois'])
+            if corpo.count(trecho) != 1:
                 erros.append('%s: chamada da inclusão %s fora do lugar' % (a['sermao'], a['id']))
     return erros, total
 
