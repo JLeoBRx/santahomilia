@@ -1441,6 +1441,44 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     for (let n = 64; n <= 79; n++) assert.match(texto(`v${n}`), /^@conferencia revisto pela edição de 1883 \(tarefas 1C2-03 a 1C2-12\)/m, `v${n}`);
   });
 
+  test('1C2-15: relatório do tomo 4 com os números dos registros, a situação de cada tarefa e as pendências; parada para a 1C2-16', () => {
+    const t15 = REG.etapas.etapa_1.subetapas['1C2'].tarefas.andamento.find((a) => a.tarefa === '1C2-15');
+    const F = path.join(V, 'revisao-1883', 'RELATORIO-TOMO4.md');
+    if (!t15?.relatorio) {
+      assert.ok(!fs.existsSync(F), 'relatório antes da 1C2-15');
+      return;
+    }
+    assert.match(t15.estado, /aguarda a avaliação do responsável \(1C2-16\)$/);
+    const md = fs.readFileSync(F, 'utf8');
+    // os números do relatório são os dos registros
+    const regs = ['registro-tomo4.json', 'registro-tomo4-b.json', 'registro-tomo4-c.json', 'registro-tomo4-d.json', 'registro-tomo4-e.json'].flatMap((f) => ler(`revisao-1883/${f}`).itens);
+    const M = ler('revisao-1883/medida-tomo4.json');
+    assert.equal(regs.length, 227);
+    assert.equal(regs.filter((r) => ['A', 'T', 'S'].includes(r.acao)).length, 122);
+    assert.equal(regs.filter((r) => r.acao === 'H').length, 51);
+    assert.equal(regs.filter((r) => r.acao === 'M').length, 51);
+    assert.equal(regs.filter((r) => r.acao === 'R').length, 3);
+    assert.equal(regs.filter((r) => r.antes !== r.depois && r.acao !== 'R').length, 173);
+    assert.equal(M.antes.diferencas, 1114);
+    assert.equal(M.depois.diferencas, 980);
+    for (const n of ['| 227 |', '| 122 |', '| 51 |', '| 173 |', '| 1114 |', '980, todas explicadas', '| 103 |', '| 421 |', '| 221 |', '| 150 |', '| 85 |']) assert.ok(md.includes(n), n);
+    // a tabela por sermão é a do catálogo e da medida
+    for (let n = 64; n <= 79; n++) {
+      const c = `v${n}`, s = CAT.find((x) => x.codigo === c), r = s.revisao_1883, ps = M.por_sermao[c];
+      const linha = `| ${c} | ${s.titulo} | ${r.diferencas_conferidas} | ${r.trocadas} | ${r.hifens_tirados} | ${r.mantidas_ruido_do_ocr} | ${r.remetidas} | ${ps.antes} | ${ps.depois} | ${ps.vistas_na_imagem} |`;
+      assert.ok(md.includes(linha), linha);
+    }
+    // as 8 correções, a situação das aprovações (sem afirmar o que não houve) e as pendências
+    for (const r of ler('revisao-1883/registro-tomo4-e.json').itens) assert.ok(md.includes(`| ${r.id} |`), r.id);
+    assert.ok(md.includes('Para as tarefas 1C2-01, 02, 03, 05 e 08 não há aprovação expressa registrada'));
+    for (const t of ['04', '06', '07', '09', '10', '11', '12', '13']) {
+      const a = REG.etapas.etapa_1.subetapas['1C2'].tarefas.andamento.find((x) => x.tarefa === `1C2-${t}`);
+      assert.ok(a.aprovacao, `1C2-${t}: aprovação registrada`);
+    }
+    for (const k of ['V17', 'V13', 'V18', '1C3', 'V1', 'linha_conferencia']) assert.ok(t15.relatorio.pendencias[k], k);
+    assert.ok(md.includes('«(Note du Saint.)»') && md.includes('continua **pendência**'));
+  });
+
   test('registro: Etapa 0 concluída, Etapa 1 em andamento e nada publicado', () => {
     assert.equal(REG.etapas.etapa_0.estado, 'concluída');
     assert.match(REG.etapas.etapa_1.estado, /em andamento/);

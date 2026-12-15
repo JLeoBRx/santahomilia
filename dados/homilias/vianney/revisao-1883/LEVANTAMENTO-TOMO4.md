@@ -256,3 +256,5 @@ A aplicação é a 1C2-04; até lá o texto de trabalho não muda. Detalhes em `
 - Auditoria: o texto de agora é o do commit 235ed4d com só as trocas registradas da correção (`correcoes_posteriores`, `sha256_atual`).
 - O mesmo erro nos tomos 1 a 3 (corpo e notas de 1893) e nos inéditos fica para a 1C3.
 - Testes: 543 de 543; quatro provas negativas numa cópia, todas acusadas.
+
+**1C2-15, relatório (15/12/2026)**: `RELATORIO-TOMO4.md`, nos moldes do tomo 3, com os números de todos os registros, a correção dos 8 algarismos, a medida final (V18), a auditoria, a situação de cada tarefa e as pendências (V17, V13, V18, 1C3, V1). A página com os recortes de 1883 das 173 alterações do corpo e das folhas de epígrafes, cabeçalhos, rodapés e chamadas foi enviada ao responsável, fora do repositório. Teste novo; 544 de 544. Parada para a avaliação do responsável (1C2-16).
