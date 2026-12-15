@@ -64,6 +64,8 @@ const noTextoComRevisoes = (cod, trecho) => {
 const APLICADA_1C2_07 = () => !!REG.etapas.etapa_1.subetapas['1C2'].tarefas.andamento.find((a) => a.tarefa === '1C2-07')?.aplicacao;
 // a 1C2-09 (notas de 1883 do tomo 4) foi aplicada? Antes dela, as notas ficam com a redação do texto de trabalho
 const APLICADA_1C2_09 = () => !!REG.etapas.etapa_1.subetapas['1C2'].tarefas.andamento.find((a) => a.tarefa === '1C2-09')?.aplicacao;
+// 1C2-12 aplicada: cada nota de v64–v85 com a marca de origem («@nota N 1883|1893»); os testes anteriores leem o número e o texto da nota com ou sem a marca
+const APLICADA_1C2_12 = () => !!REG.etapas.etapa_1.subetapas['1C2'].tarefas.andamento.find((a) => a.tarefa === '1C2-12')?.aplicacao;
 // a 1C2-11 (chamadas de nota do tomo 4) foi aplicada? Depois dela, as notas de v64, v69, v75, v76 e v79 têm número novo
 const AP11 = fs.existsSync(path.join(V, 'revisao-1883', 'registro-chamadas-tomo4.json')) ? ler('revisao-1883/registro-chamadas-tomo4.json') : null;
 const ren11 = (c, n) => AP11?.renumeracao[c]?.[n] ?? n;
@@ -714,7 +716,7 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
       const t74 = texto('v74');
       assert.ok(t74.includes('\n@paragrafo 14\n') && !t74.includes('\n@paragrafo 15\n'));
       assert.ok(t74.includes('assure que leurs peines sont si grandes'));
-      const n9 = t74.split('\n@nota 9\n')[1].split('\n\n')[0];
+      const n9 = t74.split(APLICADA_1C2_12() ? '\n@nota 9 1883\n' : '\n@nota 9\n')[1].split('\n\n')[0];
       const fim9 = 'soumettre son esprit aux vérités de foi enseignées par l’Église, il est aussi nécessaire de croire à l’existence du purgatoire que de croire an mystère de l’Incarnation. Le chrétien qui refuserait l’assentiment de sa raison dans l’un et l’autre cas commettrait un péché mortel d’infidélité, et sortirait de la voie du salut.';
       if (!APLICADA_1C2_09()) assert.ok(n9.endsWith(fim9));
       else {
@@ -824,7 +826,8 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     const ids = N4.notas_1883.map((i) => i.id);
     assert.equal(new Set(ids).size, ids.length);
     assert.equal(ids.length, N4.resumo.notas_1883_examinadas);
-    const notasDoSermao = (c) => [...texto(c).matchAll(/^@nota(?: (\S+)|-sem-chamada.*)\n(.*)$/gm)].map((m) => [m[1] ?? 'sem chamada', m[2]]);
+    const notasDoSermao = (c) => [...texto(c).matchAll(/^@nota(?: (\S+?)|-sem-chamada)(?: (?:1883|1893|projeto))?\n(.*)$/gm)].map((m) => [m[1] ?? 'sem chamada', m[2]]);
+    for (const c of Array.from({ length: 16 }, (_, i) => `v${64 + i}`)) assert.equal(notasDoSermao(c).length, (texto(c).match(/^@nota/gm) || []).length, `${c}: cabeçalho de nota não lido`);
     const corpoDe = (c) => texto(c).split(/^@nota/m)[0];
     const sermoes = Array.from({ length: 16 }, (_, i) => `v${64 + i}`);
     const todas = sermoes.flatMap((c) => notasDoSermao(c).map(([n, t]) => [c, n, t]));
@@ -963,7 +966,8 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.deepEqual(porSit, { 'mesmo ponto': 29, 'ausente (vestígio)': 1, deslocada: 1, 'chamada única para duas partes': 1 });
     // contagens do texto de trabalho, tiradas dos arquivos (antes da aplicação da 1C2-11)
     const chamadas = sermoes.flatMap((c) => texto(c).split(/^@nota/m)[0].match(/\[\^[^\]]+\]/g) || []);
-    const notas = sermoes.flatMap((c) => texto(c).match(/^@nota(?: \S+|-sem-chamada.*)$/gm) || []);
+    const notas = sermoes.flatMap((c) => texto(c).match(/^@nota(?: \S+?|-sem-chamada)(?: (?:1883|1893|projeto))?$/gm) || []);
+    assert.equal(notas.length, sermoes.reduce((n, c) => n + (texto(c).match(/^@nota/gm) || []).length, 0), 'cabeçalho de nota não lido');
     const semChamada = sermoes.filter((c) => /^@nota-sem-chamada/m.test(texto(c)));
     const aplicada = !!t11.aplicacao;
     if (!aplicada) {
@@ -1018,7 +1022,7 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
         const t = texto(c), corpo = t.split(/^@nota/m)[0];
         assert.equal(corpo.split(ponto).length, 2, `${c}: «${ponto}» uma vez no corpo`);
         const n = corpo.slice(corpo.indexOf(ponto) + ponto.length - 2).match(/^\[\^(\d+)\]/)[1];
-        return t.match(new RegExp(`^@nota ${n}\\n(.*)$`, 'm'))[1];
+        return t.match(new RegExp(`^@nota ${n}(?: (?:1883|1893|projeto))?\\n(.*)$`, 'm'))[1];
       };
       for (const d of CH.decisoes.filter((x) => x.nota_texto_inicio)) assert.ok(notaNoPonto(d.sermao, d.depois_no_texto).startsWith(d.nota_texto_inicio), `${d.id}: a chamada aponta para a nota decidida`);
       // v64: notas A nº 1, nº 2 e nº 3 na estrutura decidida (k01, m01, k02)
@@ -1038,7 +1042,7 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.match(REG.etapas.etapa_1.subetapas['1C2'].estado, aplicada ? /aplicação da 1C2-11 concluída .*; aguarda a avaliação do responsável; 1C2-12 em diante não iniciadas$|aplicação da 1C2-11 concluída .*; aprovada \(ponto de controle 6954317\); 1C2-12: / : /aplicação da 1C2-11 e 1C2-12 em diante não iniciadas$/);
   });
 
-  test('1C2-12 (fase de conferência): origem documental das 314 notas de v64–v85, com evidência; 1C2-11 aprovada; nenhuma marca aplicada', () => {
+  test('1C2-12: origem documental das 314 notas de v64–v85, com evidência; 1C2-11 aprovada; antes da aplicação nenhuma marca, depois cada nota com a marca decidida e só isso', () => {
     const A = REG.etapas.etapa_1.subetapas['1C2'].tarefas.andamento;
     const t11 = A.find((a) => a.tarefa === '1C2-11');
     assert.equal(t11.estado, 'concluída e aprovada (2026-12-14; ponto de controle 6954317)');
@@ -1054,11 +1058,14 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     // todas as notas dos 22 sermões, na ordem dos arquivos, com o mesmo número e texto
     const notasDoArquivo = (c) => [...texto(c).matchAll(/^@nota(?: (\S+)|-sem-chamada)( (?:1883|1893|projeto))?\n(.*)$/gm)].map((m) => ({ nota: m[1] ?? 'sem chamada', marca: m[2], texto: m[3] }));
     const aplicada = Boolean(OR.aplicacao);
+    assert.equal(aplicada, APLICADA_1C2_12(), 'aplicação registrada nos dois registros');
     for (const c of sermoes) {
       const arq = notasDoArquivo(c);
       const reg = OR.notas.filter((e) => e.sermao === c);
       assert.deepEqual(arq.map((x) => [x.nota, x.texto]), reg.map((e) => [e.nota, e.texto]), `${c}: notas do registro`);
       if (!aplicada) assert.ok(arq.every((x) => !x.marca), `${c}: marca de origem antes da aplicação`);
+      else assert.deepEqual(arq.map((x) => x.marca?.trim()), reg.map((e) => e.origem_proposta), `${c}: marca de origem decidida em cada nota`);
+      assert.equal(arq.length, (texto(c).match(/^@nota/gm) || []).length, `${c}: cabeçalho de nota não lido`);
     }
     assert.equal(OR.notas.length, 314);
     const por = { 1883: 0, 1893: 0, projeto: 0, inconclusiva: 0 };
@@ -1107,7 +1114,17 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.equal(OR.simulacao.erros, 0);
     assert.equal(OR.simulacao.linhas_marcadas, 314);
     assert.deepEqual(OR.simulacao.por_marca, { 1893: 280, 1883: 34 });
-    assert.match(REG.etapas.etapa_1.subetapas['1C2'].estado, aplicada ? /aplicação da 1C2-12 concluída/ : /1C2-12: fase de levantamento, conferência e decisão .* sem aplicação; aguarda a avaliação do responsável; aplicação da 1C2-12 e 1C2-13 em diante não iniciadas$/);
+    assert.match(REG.etapas.etapa_1.subetapas['1C2'].estado, aplicada ? /aplicação da 1C2-12 concluída em 2026-12-15 .*; aguarda a avaliação do responsável; 1C2-13 em diante não iniciadas$/ : /1C2-12: fase de levantamento, conferência e decisão .* sem aplicação; aguarda a avaliação do responsável; aplicação da 1C2-12 e 1C2-13 em diante não iniciadas$/);
+    if (aplicada) {
+      const t12 = A.find((a) => a.tarefa === '1C2-12');
+      assert.equal(OR.aplicacao.ponto_de_partida, '58e94de');
+      assert.equal(t12.aplicacao.ponto_de_partida, '58e94de');
+      assert.ok(t12.aprovacao_da_conferencia.texto.includes('Autorizo a aplicação') && t12.historico_do_estado.length === 1, '1C2-12: aprovação da conferência registrada e estado anterior preservado');
+      assert.equal(OR.aplicacao.linhas_marcadas, 314);
+      assert.deepEqual(OR.aplicacao.por_marca, OR.simulacao.por_marca);
+      // nenhuma nota de v64–v85 sem marca; os outros tomos e o catálogo não entram nesta tarefa
+      for (const c of sermoes) assert.ok(!/^@nota(?: \d+|-sem-chamada)$/m.test(texto(c)), `${c}: nota sem marca`);
+    }
   });
 
   test('registro: Etapa 0 concluída, Etapa 1 em andamento e nada publicado', () => {

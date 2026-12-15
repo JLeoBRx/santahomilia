@@ -9,6 +9,7 @@ impressa em 1883 (página e imagem documentadas na 1C2-09), e não porque a sua 
     python3 ferramentas/homilias/vianney/origem_notas.py levantar PDF_DA_TRANSCRICAO_TOMO_4
     python3 ferramentas/homilias/vianney/origem_notas.py conferir
     python3 ferramentas/homilias/vianney/origem_notas.py simular PASTA
+    python3 ferramentas/homilias/vianney/origem_notas.py aplicar AUTORIZACAO DATA
 
 levantar  monta e grava o registro a partir de frances/ (estado atual), de notas-tomo4.json e
           registro-notas-tomo4.json (1C2-09: as 34 notas de 1883, com página e imagem), do
@@ -31,6 +32,10 @@ conferir  confere o registro com frances/: as notas de cada sermão são as do r
 simular   põe as marcas de origem («@nota N 1883», «@nota N 1893», «@nota N projeto») em
           cópias dos sermões em PASTA (uma nota inconclusiva ficaria sem marca) e verifica que
           só as linhas «@nota» mudam. Os arquivos de frances/ não mudam.
+aplicar   (só com autorização do responsável) põe essas marcas nos arquivos de frances/, com a
+          mesma função da simulação, depois de verificar que o resultado é o da simulação
+          registrada; grava «aplicacao» no registro e roda conferir (que passa a exigir em cada
+          nota a marca decidida).
 """
 import json
 import os
@@ -419,9 +424,54 @@ def simular(pasta=None):
     return erros, linhas, por
 
 
+def aplicar(autorizacao, data):
+    """Põe as marcas de origem decididas nos 22 sermões (só depois de autorizada a aplicação)."""
+    r = registro()
+    if r.get('aplicacao'):
+        print('ERRO já aplicada em %s' % r['aplicacao']['data'])
+        return False
+    for c in SERMOES:
+        if any(x['origem'] for x in separar(ler(c))[1]):
+            print('ERRO %s: já tem marca de origem' % c)
+            return False
+    partida = subprocess.run(['git', 'rev-parse', '--short', 'HEAD'], cwd=RAIZ, capture_output=True, text=True).stdout.strip()
+    erros, linhas, por = simular()
+    if erros or linhas != len(r['notas']) or por != r['simulacao']['por_marca']:
+        for e in erros:
+            print('ERRO', e)
+        print('ERRO o resultado não é o da simulação registrada; nada aplicado')
+        return False
+    ps = O()
+    for c in SERMOES:
+        notas = [e for e in r['notas'] if e['sermao'] == c]
+        novo = marcado(c, notas)
+        with open(os.path.join(V, 'frances', c + '.txt'), 'w', encoding='utf-8') as f:
+            f.write(novo)
+        ps[c] = O((k, sum(1 for e in notas if e['origem_proposta'] == k)) for k in ('1883', '1893') if any(e['origem_proposta'] == k for e in notas))
+    r['aplicacao'] = O([
+        ('data', data),
+        ('ponto_de_partida', partida),
+        ('autorizacao', autorizacao),
+        ('linhas_marcadas', linhas),
+        ('por_marca', por),
+        ('por_sermao', ps),
+        ('sem_marca', sum(1 for e in r['notas'] if e['origem_proposta'] == 'inconclusiva')),
+        ('feita_com', 'origem_notas.py aplicar: a mesma função da simulação (marcado), sobre os arquivos do ponto de partida'),
+        ('verificacao', 'só as linhas «@nota N» mudam, cada uma com a marca decidida; corpo, textos das notas, chamadas e numeração iguais; resultado idêntico à cópia da simulação'),
+    ])
+    with open(REG, 'w', encoding='utf-8') as f:
+        json.dump(r, f, ensure_ascii=False, indent=1)
+        f.write('\n')
+    print('aplicada: %d linhas «@nota» marcadas (%s) em %d sermões' % (linhas, ', '.join('%s %d' % kv for kv in por.items()), len(SERMOES)))
+    return conferir()
+
+
 if __name__ == '__main__':
     cmd = sys.argv[1] if len(sys.argv) > 1 else ''
     if cmd == 'levantar' and len(sys.argv) == 3:
+        if os.path.exists(REG) and registro().get('aplicacao'):
+            print('ERRO o registro já foi aplicado; levantar o refaria sem a aplicação')
+            sys.exit(1)
         notas, prova, variantes, erros = levantar(sys.argv[2])
         for e in erros:
             print('ERRO', e)
@@ -435,6 +485,8 @@ if __name__ == '__main__':
             print('ERRO', e)
         print('gravado: revisao-1883/origem-notas-tomo4.json | erros da simulação: %d' % len(erros))
         sys.exit(1 if erros else 0)
+    if cmd == 'aplicar' and len(sys.argv) == 4:
+        sys.exit(0 if aplicar(sys.argv[2], sys.argv[3]) else 1)
     if cmd == 'conferir':
         sys.exit(0 if conferir() else 1)
     if cmd == 'simular' and len(sys.argv) == 3:

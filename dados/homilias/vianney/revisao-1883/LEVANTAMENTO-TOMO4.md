@@ -205,3 +205,10 @@ A aplicação é a 1C2-04; até lá o texto de trabalho não muda. Detalhes em `
 - Comentários alheios à obra (plano da 1C2-12): 7 notas de 1893 achadas por termos ou por tamanho e lidas inteiras; todas ligadas à obra; nenhuma comparável à de v21.
 - Simulação das marcas numa cópia: 0 erros; só as 314 linhas `@nota` mudam (34 com « 1883», 280 com « 1893»).
 - Fora do escopo, anotados: a fórmula «(Note du Saint.)» da transcrição corresponde a «(Note du Vénérable.)» de 1883, fato útil à V17 sem decidi-la; a mesma ressalva de redação nas notas de 1893 dos tomos 1 a 3 (1C3); `notas_por_origem` do catálogo (1C2-13).
+
+**1C2-12, aplicação (15/12/2026)**: fase de conferência aprovada; por autorização do responsável, as marcas de origem decididas postas nos 22 sermões v64–v85 (`origem_notas.py aplicar`; registro em `origem-notas-tomo4.json`, campo `aplicacao`).
+
+- 314 cabeçalhos de nota marcados: 34 `@nota N 1883` e 280 `@nota N 1893`; nenhuma nota sem marca.
+- Os 22 arquivos saíram idênticos à simulação aprovada; só as linhas `@nota` mudaram. Corpo, textos das notas, chamadas e numeração iguais.
+- Sem mudança: o catálogo (`notas_por_origem` e contagens na 1C2-13) e v64 «(Note du Saint.)» (V17).
+- Achado fora do escopo: `notas_1883.py conferir`, da 1C2-09, acusa 44 diferenças desde a renumeração da 1C2-11 (só nos sermões renumerados; nenhuma de texto). Fica para a 1C2-14.

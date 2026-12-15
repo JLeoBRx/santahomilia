@@ -8837,5 +8837,99 @@
   },
   "sem_marca": 0,
   "verificado": "só as linhas «@nota N» mudam, ganhando « 1883», « 1893» ou « projeto»; corpo, textos das notas, chamadas e numeração iguais"
+ },
+ "aplicacao": {
+  "data": "2026-12-15",
+  "ponto_de_partida": "58e94de",
+  "autorizacao": "Autorização do responsável de 15/12/2026 («Autorizo a aplicação»), depois da apresentação da fase de conferência e decisão da 1C2-12 (commit 58e94de): pôr nos 22 sermões v64–v85 as marcas de origem decididas no registro (34 notas de 1883, 280 de 1893), sem outra mudança.",
+  "linhas_marcadas": 314,
+  "por_marca": {
+   "1893": 280,
+   "1883": 34
+  },
+  "por_sermao": {
+   "v64": {
+    "1883": 5,
+    "1893": 8
+   },
+   "v65": {
+    "1883": 2,
+    "1893": 21
+   },
+   "v66": {
+    "1883": 2,
+    "1893": 5
+   },
+   "v67": {
+    "1893": 4
+   },
+   "v68": {
+    "1893": 11
+   },
+   "v69": {
+    "1883": 1,
+    "1893": 8
+   },
+   "v70": {
+    "1883": 2,
+    "1893": 32
+   },
+   "v71": {
+    "1883": 1,
+    "1893": 13
+   },
+   "v72": {
+    "1883": 4,
+    "1893": 12
+   },
+   "v73": {
+    "1883": 5,
+    "1893": 13
+   },
+   "v74": {
+    "1883": 2,
+    "1893": 11
+   },
+   "v75": {
+    "1883": 4,
+    "1893": 12
+   },
+   "v76": {
+    "1893": 14
+   },
+   "v77": {
+    "1883": 3,
+    "1893": 3
+   },
+   "v78": {
+    "1883": 1,
+    "1893": 5
+   },
+   "v79": {
+    "1883": 2,
+    "1893": 12
+   },
+   "v80": {
+    "1893": 16
+   },
+   "v81": {
+    "1893": 10
+   },
+   "v82": {
+    "1893": 22
+   },
+   "v83": {
+    "1893": 14
+   },
+   "v84": {
+    "1893": 14
+   },
+   "v85": {
+    "1893": 20
+   }
+  },
+  "sem_marca": 0,
+  "feita_com": "origem_notas.py aplicar: a mesma função da simulação (marcado), sobre os arquivos do ponto de partida",
+  "verificacao": "só as linhas «@nota N» mudam, cada uma com a marca decidida; corpo, textos das notas, chamadas e numeração iguais; resultado idêntico à cópia da simulação"
  }
 }
