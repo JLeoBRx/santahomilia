@@ -138,7 +138,7 @@
     "14 sermões têm nota de rodapé sem chamada ou chamada sem nota na transcrição (lista em COLACAO.md); nada foi perdido: as notas sem chamada ficam no fim do sermão.",
     "A edição de 1883 imprime entre parênteses muitas palavras do corpo do texto. Segundo o seu prefácio (tomo 1, p. 15 do PDF), em determinados casos os parênteses indicam a palavra que faltava nas frases incompletas dos manuscritos («on a indiqué le mot absent, que l’on a écrit entre parenthèses»). O texto de trabalho (transcrição da edição de 1893) não tem a maior parte desses parênteses; sem uma digitalização de 1893 não se sabe se eles faltam na própria edição de 1893 ou só na transcrição. Repostos nos quatro tomos pela decisão V11: 1.287 achados e conferidos na imagem (163, 679, 346, 99), 109 já estavam no texto, 4 parênteses sem par em 1883 reproduzidos como impressos, com nota do projeto (opção b, decisão do responsável). Relatório em revisao-1883/RELATORIO-PARENTESES.md."
    ],
-   "pendente": "Divergências vistas na passada V11 e adiadas pela política de pontuação (opção 1, 12/12/2026): v01, v04, v21, v28 e v42 para a revisão lexical e ortográfica (1C3); v71, v76 e v77, do tomo 4, aplicadas na 1C2-07 em 2026-12-14 (decisoes.V11.politica_de_pontuacao); 1C2 (tomo 4) iniciada em 2026-12-12, com as tarefas 1C2-01 a 1C2-03 concluídas; 1C2-03 fechada formalmente; 1C2-04 (aplicação das 74 alterações da primeira passada) concluída em 2026-12-13 e aprovada como ponto de controle (e390afa); 1C2-05 (segunda passada): 123 itens conferidos e decididos e 83 alterações aplicadas em 2026-12-13; 1C2-06: conferência e decisão e aplicação concluídas em 2026-12-14 (epígrafes do tomo 4 em bloco próprio, V15 e V19; v74 refeito, V17) e aprovadas (37e72be); 1C2-07 concluída em 2026-12-14 (V12 aplicada) e aprovada (44b5c6c); 1C2-08: fase de revisão concluída em 2026-12-14 (nenhum erro achado); 1C2-09: fase de conferência e decisão concluída em 2026-12-14, sem aplicação (revisao-1883/notas-tomo4.json); dúvidas v72-1883-2 e v75-1883-2 decididas (V20); aplicação feita em 2026-12-14 (revisao-1883/registro-notas-tomo4.json) e aprovada (b9cf3ff); 1C2-10: cabeçalhos de 1883 aplicados em 2026-12-14 (revisao-1883/cabecalhos-tomo4.json) e aprovados (503b7f9); 1C2-11: fase de conferência e decisão das chamadas de nota concluída em 2026-12-14 (revisao-1883/chamadas-tomo4.json) e aprovada; aplicação feita em 2026-12-14 (revisao-1883/registro-chamadas-tomo4.json) e aprovada (6954317); 1C2-12: fase de levantamento, conferência e decisão da origem das notas concluída em 2026-12-15 (revisao-1883/origem-notas-tomo4.json) e aprovada; aplicação feita em 2026-12-15 (marcas de origem nos 22 sermões) e aprovada (65b6cbd); 1C2-13: catálogo do tomo 4 (contagens, notas por origem, cabecalho_1893, revisao_1883) e linha @conferencia de v64–v79 atualizados em 2026-12-15, medida final em revisao-1883/medida-tomo4.json (982 diferenças restantes, todas explicadas; 879 não vistas na imagem, V18), aprovada (235ed4d); 1C2-14: diffs do tomo 4 conferidos com os registros (revisao-1883/auditoria-tomo4.json: 198 comparações, todas iguais; camada de 1893 61/61) e notas_1883.py conferir ajustada à renumeração da 1C2-11, concluída em 2026-12-15; 1C2-15: os 8 algarismos no lugar de letras no texto do tomo 4 (v64 3, v65, v69, v73 2, v75), conferidos na imagem de 1883, corrigidos com autorização do responsável em 2026-12-15 (registro-tomo4-e.json); relatório do tomo 4 escrito (RELATORIO-TOMO4.md); tomo 4 aprovado com ressalvas (1C2-16, 2026-12-15); falta atualizar a linha @conferencia de v64–v79 com a correção (ressalva da aprovação); o mesmo erro nos tomos 1 a 3 (12 no corpo, 3 a 5 nas notas) e nos inéditos (3) vai para a 1C3; v64 «(Note du Saint.)» preservado por decisão do responsável (V17, 2026-12-15), sem intervenção; hífens internos dos outros tomos para a 1C3 (V16); epígrafes dos inéditos v80–v84 aplicadas na 1C2-06 (V19, padronização do projeto; v85 não tem epígrafe); pontuação dos quatro tomos numa passada própria (V13): início autorizado em 2026-12-15, só levantamento e conferência, sem aplicação; hífens de v21, v28 e v42 seguem 1883 (V21, na 1C3); depois 1C3 (fechamento), com aprovação do responsável. Os 8 inéditos de 1893 ficam com a ressalva V1. Publicação (main) aguarda autorização; nada é publicado antes da conclusão da Etapa 1C e do relatório consolidado; a conferência manual final do site é etapa distinta.",
+   "pendente": "Divergências vistas na passada V11 e adiadas pela política de pontuação (opção 1, 12/12/2026): v01, v04, v21, v28 e v42 para a revisão lexical e ortográfica (1C3); v71, v76 e v77, do tomo 4, aplicadas na 1C2-07 em 2026-12-14 (decisoes.V11.politica_de_pontuacao); 1C2 (tomo 4) iniciada em 2026-12-12, com as tarefas 1C2-01 a 1C2-03 concluídas; 1C2-03 fechada formalmente; 1C2-04 (aplicação das 74 alterações da primeira passada) concluída em 2026-12-13 e aprovada como ponto de controle (e390afa); 1C2-05 (segunda passada): 123 itens conferidos e decididos e 83 alterações aplicadas em 2026-12-13; 1C2-06: conferência e decisão e aplicação concluídas em 2026-12-14 (epígrafes do tomo 4 em bloco próprio, V15 e V19; v74 refeito, V17) e aprovadas (37e72be); 1C2-07 concluída em 2026-12-14 (V12 aplicada) e aprovada (44b5c6c); 1C2-08: fase de revisão concluída em 2026-12-14 (nenhum erro achado); 1C2-09: fase de conferência e decisão concluída em 2026-12-14, sem aplicação (revisao-1883/notas-tomo4.json); dúvidas v72-1883-2 e v75-1883-2 decididas (V20); aplicação feita em 2026-12-14 (revisao-1883/registro-notas-tomo4.json) e aprovada (b9cf3ff); 1C2-10: cabeçalhos de 1883 aplicados em 2026-12-14 (revisao-1883/cabecalhos-tomo4.json) e aprovados (503b7f9); 1C2-11: fase de conferência e decisão das chamadas de nota concluída em 2026-12-14 (revisao-1883/chamadas-tomo4.json) e aprovada; aplicação feita em 2026-12-14 (revisao-1883/registro-chamadas-tomo4.json) e aprovada (6954317); 1C2-12: fase de levantamento, conferência e decisão da origem das notas concluída em 2026-12-15 (revisao-1883/origem-notas-tomo4.json) e aprovada; aplicação feita em 2026-12-15 (marcas de origem nos 22 sermões) e aprovada (65b6cbd); 1C2-13: catálogo do tomo 4 (contagens, notas por origem, cabecalho_1893, revisao_1883) e linha @conferencia de v64–v79 atualizados em 2026-12-15, medida final em revisao-1883/medida-tomo4.json (982 diferenças restantes, todas explicadas; 879 não vistas na imagem, V18), aprovada (235ed4d); 1C2-14: diffs do tomo 4 conferidos com os registros (revisao-1883/auditoria-tomo4.json: 198 comparações, todas iguais; camada de 1893 61/61) e notas_1883.py conferir ajustada à renumeração da 1C2-11, concluída em 2026-12-15; 1C2-15: os 8 algarismos no lugar de letras no texto do tomo 4 (v64 3, v65, v69, v73 2, v75), conferidos na imagem de 1883, corrigidos com autorização do responsável em 2026-12-15 (registro-tomo4-e.json); relatório do tomo 4 escrito (RELATORIO-TOMO4.md); tomo 4 aprovado com ressalvas (1C2-16, 2026-12-15); falta atualizar a linha @conferencia de v64–v79 com a correção (ressalva da aprovação); o mesmo erro nos tomos 1 a 3 (12 no corpo, 3 a 5 nas notas) e nos inéditos (3) vai para a 1C3; v64 «(Note du Saint.)» preservado por decisão do responsável (V17, 2026-12-15), sem intervenção; hífens internos dos outros tomos para a 1C3 (V16); epígrafes dos inéditos v80–v84 aplicadas na 1C2-06 (V19, padronização do projeto; v85 não tem epígrafe); pontuação dos quatro tomos numa passada própria (V13): início autorizado em 2026-12-15, só levantamento e conferência, sem aplicação; hífens de v21, v28 e v42 seguem 1883 (V21, na 1C3); «I1» → «Il» nos inéditos v82, v84 e v85 (V22, na 1C3); v04 «(Dan. IV, 24).» no corpo como em 1883 e parêntese solto conferido na imagem (V23, na 1C3); depois 1C3 (fechamento), com aprovação do responsável. Os 8 inéditos de 1893 ficam com a ressalva V1. Publicação (main) aguarda autorização; nada é publicado antes da conclusão da Etapa 1C e do relatório consolidado; a conferência manual final do site é etapa distinta.",
    "subetapas": {
     "1A": {
      "nome": "Tomo 1: leituras de 1883 aplicadas nos 20 sermões de 1883 (v01–v22, menos os inéditos v14 e v17)",
@@ -2041,6 +2041,11 @@
        "data": "2026-12-15",
        "origem": "1C2-16 (decisões do responsável)",
        "item": "V21: hífens de v21, v28 e v42 seguem 1883 (só esses três casos), aplicar na 1C3 com conferência na imagem. V17: v64 «(Note du Saint.)» preservado, sem intervenção; entra no relatório consolidado como decisão fundamentada de preservação."
+      },
+      {
+       "data": "2026-12-15",
+       "origem": "decisões complementares do responsável para a 1C3",
+       "item": "V22: corrigir «I1» → «Il» em v82, v84 e v85 (exceção autorizada à conferência por imagem; só esses três; registrar leitura anterior, correção e justificativa). V23: v04, a referência «(Dan. IV, 24).» de 1883 volta ao corpo, com a nota 4 de 1893 preservada como variante; o parêntese solto de «aumône [^4]).» é conferido na imagem e só muda se 1883 demonstrar a solução."
       }
      ]
     }
@@ -2353,6 +2358,12 @@
    "origem": "Tarefa 1C2-16 (avaliação do responsável)",
    "decisao": "Revisão do tomo 4 aprovada com ressalvas (877 diferenças não vistas não são verificação documental; pontuação na V13; inéditos sob V1; correção dos 8 algarismos registrada na 1C2-15; linha @conferencia a atualizar). Início da V13 autorizado, só levantamento e conferência. V21: hífens de v21, v28 e v42 seguem 1883. V17: v64 «(Note du Saint.)» preservado, sem intervenção. A aprovação não autoriza publicação. Só registro: nenhum texto mudou.",
    "alteracoes": "registro-editorial.json (1C2-16, estados da 1C2-14, 1C2-15 e da 1C2, passada de pontuação, V13, V17, V21, 1C3, pendente da Etapa 1); testes"
+  },
+  {
+   "data": "2026-12-15",
+   "origem": "Decisões complementares do responsável para a 1C3",
+   "decisao": "V22: «I1» → «Il» em v82, v84 e v85, exceção autorizada à conferência por imagem, só esses três. V23: v04, a referência «(Dan. IV, 24).» pertence ao corpo, como em 1883, com a nota de 1893 preservada como variante; o parêntese solto de «aumône [^4]).» só muda se a imagem de 1883 demonstrar a solução. Só registro: nenhum texto mudou.",
+   "alteracoes": "registro-editorial.json (V22, V23, 1C3, pendente da Etapa 1)"
   }
  ],
  "decisoes": [
@@ -2801,6 +2812,32 @@
    "decisao": "Seguir a forma impressa em 1883 nos três casos: v21 «(non-seulement)», reproduzir o hífen; v28 «(non-)seulement», reproduzir o hífen e a sua posição dentro dos parênteses; v42 «croyez-(vous que)», reproduzir o hífen.",
    "alcance": "Só estes três casos. Não autoriza normalizar os demais hífens do projeto, que continuam sujeitos às regras e tarefas próprias (V11, V14, V16).",
    "aplicacao": "Na etapa correspondente da 1C3, com conferência na imagem; nada aplicado agora.",
+   "estado": "decidida, não aplicada"
+  },
+  {
+   "id": "V22",
+   "data": "2026-12-15",
+   "questao": "Inéditos v82, v84 e v85: «I1» por «Il» (algarismo 1 no lugar da letra l). Esses sermões não estão em 1883 (V1) e, pela V16, sem imagem de 1883 o texto não muda.",
+   "ocorrencias": [
+    "v82: «…dans la guerre. I1 leur fit servir…»",
+    "v84: «…lavée par ses larmes. I1 le ramena…»",
+    "v85: «…si avantageuses ? I1 n’y a que les pap…»"
+   ],
+   "decisao": "Corrigir «I1» para «Il» nos três inéditos. É erro mecânico inequívoco de representação de caractere, não alteração lexical nem modernização. Como esses sermões não pertencem à edição de 1883, a correção é exceção expressamente autorizada à regra de conferência por imagem.",
+   "registro": "Registrar a leitura anterior, a correção e a justificativa de cada caso.",
+   "alcance": "Só estes três casos. A autorização não se estende a outros casos sem nova decisão.",
+   "aplicacao": "Na 1C3.",
+   "estado": "decidida, não aplicada"
+  },
+  {
+   "id": "V23",
+   "data": "2026-12-15",
+   "questao": "v04: a referência «(Dan. IV, 24).», impressa no corpo em 1883, é no texto de trabalho a nota 4 de 1893 («Dan. IV, 24.»); e o parêntese solto em «par l’aumône [^4]). »",
+   "decisao": [
+    "A referência «(Dan. IV, 24).», impressa no corpo em 1883, pertence ao corpo do texto e não pode ser substituída pela nota de 1893. A nota de 1893 permanece preservada como variante da camada recebida.",
+    "O parêntese solto em «aumône [^4]).» é examinado na conferência da 1C3, considerando o contexto completo das duas camadas. Não apagá-lo nem deslocá-lo por conjectura. Se a imagem demonstrar a solução, seguir a evidência de 1883; caso contrário, preservar a forma recebida e registrar a divergência."
+   ],
+   "aplicacao": "Na 1C3, com conferência na imagem de 1883.",
    "estado": "decidida, não aplicada"
   }
  ]
