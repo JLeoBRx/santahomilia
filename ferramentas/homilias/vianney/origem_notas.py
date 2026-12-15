@@ -10,7 +10,7 @@ impressa em 1883 (página e imagem documentadas na 1C2-09), e não porque a sua 
     python3 ferramentas/homilias/vianney/origem_notas.py conferir
     python3 ferramentas/homilias/vianney/origem_notas.py simular PASTA
 
-levantar  monta o registro a partir de frances/ (estado atual), de notas-tomo4.json e
+levantar  monta e grava o registro a partir de frances/ (estado atual), de notas-tomo4.json e
           registro-notas-tomo4.json (1C2-09: as 34 notas de 1883, com página e imagem), do
           texto recebido na importação (commit 30f6881) e da transcrição de 1893 (fonte
           interna «transcricao-1893», fora deste repositório; o caminho do PDF é argumento).
@@ -213,6 +213,121 @@ def levantar(pdf):
     return notas, prova, variantes, erros
 
 
+OBSERVACOES = {
+    ('v64', '7'): 'A nota que a 1C2-09 tinha como 6 (rodapé de 1883 com «(Note du Vénérable.)», atribuição corrigida pela V3) é hoje a 7, renumerada pela 1C2-11. Não tem relação decidida com a pendência V17 («(Note du Saint.)» no §16 do corpo), que continua aberta.',
+    ('v72', '10'): 'Texto da nota A nº 3 de 1883, posto em v72 no rodapé «Voir note A, à la fin du volume.» pela V20 (1C2-09).',
+    ('v74', '9'): 'Nota K de 1883 (1C2-09); o trecho que a 1C2-06 devolveu a ela (V17) faz parte da nota K.',
+    ('v75', '3'): 'Nota de 1893 mantida pela V20, distinta da nota L nº 2 (nota 4); a correspondência entre as duas continua só provável.',
+    ('v75', '4'): 'Nota L nº 2 de 1883, acrescentada pela 1C2-09 como nota independente da nota 3 (V20).',
+    ('v77', '6'): 'Rodapé de 1883 «Trait déjà cité, p. 46.»; a forma de 1893 era o parêntese «(sermon sur le martyr des Machabées)» no corpo, guardado como variante (registro-notas-tomo4.json, v77-1883-3).',
+    ('v80', '1'): 'Nota dos editores de 1893 sobre os sermões inéditos (registrada em registro-editorial.json, edicoes, «marcacao_dos_ineditos»).',
+}
+
+
+# Plano da 1C2-12: «Procurar também notas de 1893 com comentário alheio à obra, como o de v21.»
+TERMOS = re.compile(r"\b(juif|juive|juifs|juives|judaï|isra[eé]lite|protestant|calvini|luth[eé]r|h[ée]r[ée]ti|schismati|mahom|musulman|turc|pa[iï]en|franc-ma[cç]|ma[cç]on|r[ée]volution|r[ée]publi|impie|incr[ée]dul|voltaire|libre[- ]pens|race|nègre|sauvage|athée|politique|gouvernement|empereur|napol[ée]on)\w*", re.I)
+LONGA = 300
+LEITURA = {
+    ('v77', '3'): 'Remissão a um sermão anterior («la mort de Voltaire»); ligada à obra.',
+    ('v81', '5'): 'Nota atribuída ao próprio Vianney («(Note du Saint.)» na transcrição): um exemplo para o sermão, com a fala de um médico protestante; ligada à obra.',
+    ('v79', '11'): 'Correção dos editores a um exemplo do sermão (São Malaquias), com a fonte (S. Bernardo); ligada à obra.',
+    ('v82', '4'): 'Correção dos editores a um relato bíblico do sermão (Amasias), com o texto da Escritura; ligada à obra.',
+    ('v82', '6'): 'Correção dos editores a um relato bíblico do sermão (Eliseu), com a referência; ligada à obra.',
+    ('v85', '2'): 'Explicação doutrinal dos editores (pecadores e almas do purgatório); ligada à obra.',
+    ('v85', '20'): 'Explicação doutrinal dos editores (indulgências e absolvição); ligada à obra.',
+}
+
+
+def comentarios(notas):
+    achadas = []
+    for e in notas:
+        if e['origem_proposta'] != '1893':
+            continue
+        t = [m.group(0).lower() for m in TERMOS.finditer(e['texto'])]
+        if t or len(e['texto']) > LONGA:
+            achadas.append(O([('sermao', e['sermao']), ('nota', e['nota']),
+                              ('por', ('termos: ' + ', '.join(sorted(set(t))) if t else '') + ('; ' if t and len(e['texto']) > LONGA else '') + ('mais de %d caracteres (%d)' % (LONGA, len(e['texto'])) if len(e['texto']) > LONGA else '')),
+                              ('leitura', LEITURA.get((e['sermao'], e['nota']), 'SEM LEITURA'))]))
+    return O([
+        ('plano', 'Descrição da 1C2-12 no plano: «Procurar também notas de 1893 com comentário alheio à obra, como o de v21.»'),
+        ('metodo', 'Busca automática nas %d notas de 1893 de v64–v85: termos de polêmica religiosa, política ou étnica (lista em origem_notas.py, TERMOS) e notas com mais de %d caracteres (onde ficam os comentários dos editores); cada nota achada foi lida inteira.' % (sum(1 for e in notas if e['origem_proposta'] == '1893'), LONGA)),
+        ('notas_achadas', achadas),
+        ('resultado', 'Nenhuma nota de 1893 do tomo 4 tem comentário alheio à obra comparável ao de v21; nada proposto para retirada. A busca por termos não esgota a questão: as notas curtas sem esses termos não foram lidas uma a uma para isso.'),
+    ])
+
+
+def gravar(notas, prova, variantes):
+    por, ps = contar(notas)
+    for e in notas:
+        o = OBSERVACOES.get((e['sermao'], e['nota']))
+        if o:
+            e['evidencia']['observacao'] = o
+    afetadas = [O([('sermao', e['sermao']), ('nota', e['nota']), ('trecho', SANTO.search(e['texto']).group(0))])
+                for e in notas if 'ressalva_de_redacao' in e['evidencia']]
+    reg = O()
+    reg['_leia'] = [
+        'Tarefa 1C2-12, fase de levantamento, conferência e decisão (sem aplicação): a origem documental de cada nota dos sermões v64–v85 (decisão V10). Gerado por ferramentas/homilias/vianney/origem_notas.py levantar.',
+        'A origem é a proveniência documental da nota, distinta da redação que ela tem hoje: uma nota de 1883 é de 1883 porque está impressa em 1883 (página e imagem, 1C2-09), não porque a sua redação veio de 1883 (V3); a redação de 1893 dessas notas fica como variante em registro-notas-tomo4.json.',
+        'Critérios em «criterios»; evidência de cada nota em «notas[].evidencia»; contagens em «resumo».',
+        'A transcrição de 1893 é a fonte interna «transcricao-1893» (registro-editorial.json, fontes), fora deste repositório; as páginas citadas são as do PDF do tomo 4 dessa transcrição (as mesmas de catalogo.json, paginas_transcricao). O texto das notas de 1893 vem dessa transcrição e não foi conferido com a impressão de 1893 (limitação de V1 e V10).',
+        'Nada foi aplicado: os arquivos de frances/ não têm marca de origem; a simulação das marcas está em «simulacao».',
+    ]
+    reg['tomo'] = 4
+    reg['tarefa'] = '1C2-12'
+    reg['fase'] = 'levantamento, conferência e decisão; nada aplicado'
+    reg['data'] = '2026-12-15'
+    reg['ponto_de_partida'] = '6954317'
+    reg['criterios'] = O([
+        ('1883', 'A nota está no inventário das notas de 1883 feito na imagem na 1C2-09 (notas-tomo4.json: rodapés e notas do fim do volume, com página); o texto atual é o que a 1C2-09 aplicou ou manteve.'),
+        ('1893', 'A nota não está em 1883 (inventário completo da 1C2-09 para v64–v79; para v80–v85, o sermão não está em 1883, V1) e há prova positiva na transcrição de 1893: o texto é o recebido na importação (commit 30f6881, extraído da transcrição) e aparece como rodapé numerado da transcrição dentro das páginas do sermão, um rodapé para cada nota de texto igual. A ausência em 1883, sozinha, não basta.'),
+        ('projeto', 'A nota foi criada pelo projeto, com decisão registrada (como V8 e V11 nos tomos 2 e 3).'),
+        ('inconclusiva', 'Nenhum dos casos acima se prova; a nota ficaria sem marca.'),
+    ])
+    reg['resumo'] = O([
+        ('notas_examinadas', len(notas)),
+        ('por_origem', por),
+        ('por_sermao', ps),
+        ('notas_1883', O([('total', por['1883']),
+                          ('tambem_na_transcricao_de_1893', sum(1 for e in notas if e['origem_proposta'] == '1883' and isinstance(e['evidencia']['tambem_na_transcricao_de_1893'], dict) and 'como' not in e['evidencia']['tambem_na_transcricao_de_1893'])),
+                          ('acrescentadas_pela_1C2_09_sem_nota_na_transcricao', sum(1 for e in notas if e['origem_proposta'] == '1883' and not (isinstance(e['evidencia']['tambem_na_transcricao_de_1893'], dict) and 'como' not in e['evidencia']['tambem_na_transcricao_de_1893'])))])),
+        ('notas_1893', O([('total', por['1893']), ('em_v64_v79', sum(1 for e in notas if e['origem_proposta'] == '1893' and e['sermao'] <= 'v79')),
+                          ('em_v80_v85_ineditos', sum(1 for e in notas if e['origem_proposta'] == '1893' and e['sermao'] >= 'v80')),
+                          ('com_ressalva_de_redacao', len(afetadas))])),
+        ('variantes_1893_examinadas', len(variantes)),
+    ])
+    reg['redacao_da_transcricao'] = O([
+        ('padrao', 'Onde 1883 imprime «le Vénérable» / «du Vénérable», a transcrição de 1893 traz «le Saint» / «du Saint». A transcrição é moderna (arquivos de 2011; folha de rosto do tomo 3 com 2002) e chama Vianney de «Saint» também no título; não se sabe se a troca é da transcrição ou de uma reedição posterior à canonização (1925), porque a impressão de 1893 não foi vista.'),
+        ('prova_nas_notas_de_1883', prova),
+        ('notas_1893_com_esse_termo', afetadas),
+        ('consequencia', 'Não muda a origem: a nota existe na camada de 1893 (rodapé da transcrição). Muda a confiança na redação: nessas notas, «Saint» pode não ser o termo de 1893. Registrado como ressalva de redação, sem correção (não há texto de 1893 para conferir).'),
+    ])
+    reg['comentarios_alheios_a_obra'] = comentarios(notas)
+    reg['notas'] = notas
+    reg['variantes_1893'] = variantes
+    reg['fora_do_escopo'] = [
+        'V17: v64 §16 «(Note du Saint.)» continua pendente, sem decisão. Fato anotado: a variante de 1893 da nota 7 de v64 (v64-1883-4, «(Note du Vénérable.)» em 1883) não traz atribuição.',
+        'V17, fato anotado: a transcrição usa «(Note du Saint.)» como fórmula de atribuição a Vianney onde 1883 imprime «(Note du Vénérable.)» (notas de 1883 de v69, v70 e v73, na prova acima); a mesma fórmula está em notas de 1893 dos inéditos (v80, v81, v83, v84). Não decide a V17.',
+        'Tomos 1 a 3: as notas de 1893 marcadas na V10 não foram revistas quanto ao «Saint» da transcrição; a ressalva de redação vale também para elas (para a 1C3).',
+        'Catálogo (1C2-13): «notas_por_origem» de v64–v85, depois da aplicação das marcas.',
+    ]
+    with open(REG, 'w', encoding='utf-8') as f:
+        json.dump(reg, f, ensure_ascii=False, indent=1)
+        f.write('\n')
+    erros, linhas, por_marca = simular()
+    reg['simulacao'] = O([
+        ('feita_em', 'memória e cópia fora do repositório (origem_notas.py simular PASTA); os arquivos de frances/ não mudaram'),
+        ('erros', len(erros)),
+        ('linhas_marcadas', linhas),
+        ('por_marca', por_marca),
+        ('sem_marca', por['inconclusiva']),
+        ('verificado', 'só as linhas «@nota N» mudam, ganhando « 1883», « 1893» ou « projeto»; corpo, textos das notas, chamadas e numeração iguais'),
+    ])
+    with open(REG, 'w', encoding='utf-8') as f:
+        json.dump(reg, f, ensure_ascii=False, indent=1)
+        f.write('\n')
+    return erros
+
+
 def ren11(c, n):
     """número atual de uma nota depois da renumeração da 1C2-11"""
     p = os.path.join(V, 'revisao-1883', 'registro-chamadas-tomo4.json')
@@ -255,6 +370,11 @@ def conferir():
     por, ps = contar(r['notas'])
     if por != r['resumo']['por_origem'] or ps != r['resumo']['por_sermao']:
         erros.append('resumo: contagens diferentes das do registro')
+    if json.loads(json.dumps(comentarios(r['notas']))) != r['comentarios_alheios_a_obra']:
+        erros.append('comentários alheios à obra: a busca não dá o que está no registro')
+    for a in r['comentarios_alheios_a_obra']['notas_achadas']:
+        if a['leitura'] == 'SEM LEITURA':
+            erros.append('%s nota %s: achada pela busca e sem leitura' % (a['sermao'], a['nota']))
     for e in erros:
         print('ERRO', e)
     print('%snotas: %d (%s) | erros: %d' % ('aplicada; ' if r.get('aplicacao') else '', len(r['notas']),
@@ -308,10 +428,12 @@ if __name__ == '__main__':
         por, _ = contar(notas)
         print('notas: %d (%s); prova Vénérable→Saint: %d; variantes de 1893: %d | erros: %d' % (
             len(notas), ', '.join('%s %d' % kv for kv in por.items()), len(prova), len(variantes), len(erros)))
-        if os.environ.get('SAIDA'):
-            with open(os.environ['SAIDA'], 'w', encoding='utf-8') as f:
-                json.dump(O([('notas', notas), ('prova', prova), ('variantes', variantes)]), f, ensure_ascii=False, indent=1)
-                f.write('\n')
+        if erros:
+            sys.exit(1)
+        erros = gravar(notas, prova, variantes)
+        for e in erros:
+            print('ERRO', e)
+        print('gravado: revisao-1883/origem-notas-tomo4.json | erros da simulação: %d' % len(erros))
         sys.exit(1 if erros else 0)
     if cmd == 'conferir':
         sys.exit(0 if conferir() else 1)

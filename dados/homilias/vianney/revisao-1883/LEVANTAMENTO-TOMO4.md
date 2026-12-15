@@ -192,3 +192,16 @@ A aplicação é a 1C2-04; até lá o texto de trabalho não muda. Detalhes em `
 - v69, v75, v76 e v79: o algarismo solto vira a chamada da nota de 1893 que estava sem chamada (v69-k01, v75-k01, v76-k01, v79-k01).
 - As notas desses cinco sermões foram renumeradas na ordem das chamadas, com o mesmo texto; nenhuma ficou sem chamada. Os 5 arquivos saíram idênticos à simulação aprovada.
 - Sem mudança: v64-m01 (nota A nº 2 em «abîmes»), v75-m01 (nota L em «souffrir»), v75-m02 (nota L nº 2, V20), v64 «(Note du Saint.)» (V17) e o catálogo (contagens de notas na 1C2-13).
+
+**Aprovação (15/12/2026)**: a aplicação da 1C2-11 foi aprovada pelo responsável (ponto de controle 6954317).
+
+**1C2-12, fase de levantamento, conferência e decisão (15/12/2026)**: origem documental de cada nota de v64–v85 (V10), sem aplicação. Nenhuma marca de origem foi posta nos arquivos; nada mudou em `frances/` nem no catálogo.
+
+- 314 notas examinadas: 34 de 1883, 280 de 1893, 0 do projeto, 0 inconclusivas. Registro nota a nota, com a evidência, em `origem-notas-tomo4.json` (`origem_notas.py levantar`, `conferir`, `simular`).
+- 1883: as notas do inventário feito na imagem na 1C2-09, com página e identificação; 29 também estão na transcrição de 1893; 5 foram acrescentadas pela 1C2-09 (v65, v72 nota A nº 3, v73, v75 nota L nº 2, v77).
+- 1893: não basta a ausência em 1883. Cada uma tem o texto recebido na importação e aparece como rodapé numerado da transcrição de 1893 dentro das páginas do seu sermão; 96 delas são dos inéditos v80–v85 (V1).
+- Origem e redação são coisas distintas: a nota de 1883 que recebeu o texto de 1883 (V3) é de 1883 por estar impressa em 1883; a redação de 1893 fica como variante. A transcrição troca «Vénérable» por «Saint» (provado em 13 notas de 1883); 20 notas de 1893 que trazem esse «Saint» ficam com origem 1893 e ressalva de redação.
+- Casos de atenção sem mudança de decisão: v64 nota 7 (antes 6, «(Note du Vénérable.)», 1883) não decide a V17; v74 nota 9 é a nota K; v75 notas 3 (1893) e 4 (L nº 2, 1883) distintas (V20); v77 nota 6 com a variante de 1893 no registro.
+- Comentários alheios à obra (plano da 1C2-12): 7 notas de 1893 achadas por termos ou por tamanho e lidas inteiras; todas ligadas à obra; nenhuma comparável à de v21.
+- Simulação das marcas numa cópia: 0 erros; só as 314 linhas `@nota` mudam (34 com « 1883», 280 com « 1893»).
+- Fora do escopo, anotados: a fórmula «(Note du Saint.)» da transcrição corresponde a «(Note du Vénérable.)» de 1883, fato útil à V17 sem decidi-la; a mesma ressalva de redação nas notas de 1893 dos tomos 1 a 3 (1C3); `notas_por_origem` do catálogo (1C2-13).

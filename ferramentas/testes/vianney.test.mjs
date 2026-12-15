@@ -1035,7 +1035,79 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     }
     assert.ok(texto('v64').includes('(Note du Saint.)'), 'V17 sem mudança');
     assert.ok(texto('v75').includes('pour voler vers vous[^3][^4].'), 'V20 sem mudança');
-    assert.match(REG.etapas.etapa_1.subetapas['1C2'].estado, aplicada ? /aplicação da 1C2-11 concluída .*; 1C2-12 em diante não iniciadas$/ : /aplicação da 1C2-11 e 1C2-12 em diante não iniciadas$/);
+    assert.match(REG.etapas.etapa_1.subetapas['1C2'].estado, aplicada ? /aplicação da 1C2-11 concluída .*; aguarda a avaliação do responsável; 1C2-12 em diante não iniciadas$|aplicação da 1C2-11 concluída .*; aprovada \(ponto de controle 6954317\); 1C2-12: / : /aplicação da 1C2-11 e 1C2-12 em diante não iniciadas$/);
+  });
+
+  test('1C2-12 (fase de conferência): origem documental das 314 notas de v64–v85, com evidência; 1C2-11 aprovada; nenhuma marca aplicada', () => {
+    const A = REG.etapas.etapa_1.subetapas['1C2'].tarefas.andamento;
+    const t11 = A.find((a) => a.tarefa === '1C2-11');
+    assert.equal(t11.estado, 'concluída e aprovada (2026-12-14; ponto de controle 6954317)');
+    assert.ok(t11.aprovacao.texto.includes('6954317') && t11.historico_do_estado.length === 2, '1C2-11: aprovação registrada e estados anteriores preservados');
+    const t12 = A.find((a) => a.tarefa === '1C2-12');
+    assert.ok(t12, '1C2-12 registrada');
+    for (const k of ['autorizacao', 'criterios', 'resultado', 'casos_de_atencao', 'simulacao', 'verificacao', 'fora_do_escopo', 'arquivos', 'nao_feito']) assert.ok(t12[k], k);
+    const OR = ler('revisao-1883/origem-notas-tomo4.json');
+    assert.equal(OR.tarefa, '1C2-12');
+    assert.equal(OR.ponto_de_partida, '6954317');
+    assert.ok(!fs.existsSync(path.join(V, 'revisao-1883', 'origem-notas-tomo4.rascunho.json')), 'rascunho da pausa substituído pelo registro');
+    const sermoes = Array.from({ length: 22 }, (_, i) => `v${64 + i}`);
+    // todas as notas dos 22 sermões, na ordem dos arquivos, com o mesmo número e texto
+    const notasDoArquivo = (c) => [...texto(c).matchAll(/^@nota(?: (\S+)|-sem-chamada)( (?:1883|1893|projeto))?\n(.*)$/gm)].map((m) => ({ nota: m[1] ?? 'sem chamada', marca: m[2], texto: m[3] }));
+    const aplicada = Boolean(OR.aplicacao);
+    for (const c of sermoes) {
+      const arq = notasDoArquivo(c);
+      const reg = OR.notas.filter((e) => e.sermao === c);
+      assert.deepEqual(arq.map((x) => [x.nota, x.texto]), reg.map((e) => [e.nota, e.texto]), `${c}: notas do registro`);
+      if (!aplicada) assert.ok(arq.every((x) => !x.marca), `${c}: marca de origem antes da aplicação`);
+    }
+    assert.equal(OR.notas.length, 314);
+    const por = { 1883: 0, 1893: 0, projeto: 0, inconclusiva: 0 };
+    for (const e of OR.notas) por[e.origem_proposta]++;
+    assert.deepEqual(por, { 1883: 34, 1893: 280, projeto: 0, inconclusiva: 0 });
+    assert.deepEqual(OR.resumo.por_origem, por);
+    // 1883: cada uma é uma nota do inventário da 1C2-09, com página de 1883; nenhuma nos inéditos
+    const N4 = ler('revisao-1883/notas-tomo4.json').notas_1883;
+    const ids = new Set();
+    for (const e of OR.notas.filter((x) => x.origem_proposta === '1883')) {
+      const n = N4.find((x) => x.id === e.evidencia.nota_1883);
+      assert.ok(n && n.sermao === e.sermao && e.evidencia.pagina_1883_pdf === n.pagina_1883_pdf && e.evidencia.origem_1883 === n.origem_1883, `${e.sermao} nota ${e.nota}`);
+      assert.ok(!CAT.find((s) => s.codigo === e.sermao).inedito, `${e.sermao}: inédito com nota de 1883`);
+      ids.add(n.id);
+    }
+    assert.equal(ids.size, N4.length, 'cada nota de 1883 do inventário aparece uma vez');
+    // 1893: prova positiva na transcrição (texto da importação e rodapé numerado nas páginas do sermão), não só a ausência em 1883
+    for (const e of OR.notas.filter((x) => x.origem_proposta === '1893')) {
+      const ev = e.evidencia;
+      assert.ok(ev.ausencia_em_1883 && ev.texto_igual_ao_importado === true, `${e.sermao} nota ${e.nota}: ausência e texto da importação`);
+      assert.ok(ev.rodapes_na_transcricao.length >= (ev.notas_do_sermao_com_o_mesmo_texto ?? 1), `${e.sermao} nota ${e.nota}: rodapé na transcrição`);
+      assert.ok(ev.na_transcricao_de_1893.ocorrencias_nas_paginas_do_sermao >= 1 && ev.na_transcricao_de_1893.modo === 'texto inteiro', `${e.sermao} nota ${e.nota}: texto na transcrição`);
+      for (const [pg] of ev.rodapes_na_transcricao) assert.ok(pg >= ev.paginas_do_sermao_na_transcricao[0] && pg <= ev.paginas_do_sermao_na_transcricao[1] + 1, `${e.sermao} nota ${e.nota}: rodapé fora das páginas do sermão`);
+      const santo = /\b(?:[Ll]e|du) Saint\b(?![-\u2011]| [A-ZÉ][a-zé])/.test(e.texto);
+      assert.equal(Boolean(ev.ressalva_de_redacao), santo, `${e.sermao} nota ${e.nota}: ressalva de redação`);
+    }
+    assert.equal(OR.notas.filter((x) => x.evidencia.ressalva_de_redacao).length, 20);
+    assert.equal(OR.redacao_da_transcricao.prova_nas_notas_de_1883.length, 13);
+    assert.equal(OR.notas.filter((x) => x.origem_proposta === '1893' && x.sermao >= 'v80').length, 96);
+    // casos de atenção: V17, nota K, V20, v77
+    const nota = (c, n) => OR.notas.find((e) => e.sermao === c && e.nota === n);
+    assert.equal(nota('v64', '7').origem_proposta, '1883');
+    assert.match(nota('v64', '7').texto, /\(Note du Vénérable\.\)$/);
+    assert.match(nota('v64', '7').evidencia.observacao, /V17/);
+    assert.ok(texto('v64').includes('(Note du Saint.)'), 'V17 sem mudança');
+    assert.equal(nota('v74', '9').origem_proposta, '1883');
+    assert.match(nota('v74', '9').evidencia.origem_1883, /K/);
+    assert.equal(nota('v75', '3').origem_proposta, '1893');
+    assert.equal(nota('v75', '4').origem_proposta, '1883');
+    assert.notEqual(nota('v75', '3').texto, nota('v75', '4').texto);
+    assert.equal(nota('v77', '6').origem_proposta, '1883');
+    assert.ok(OR.variantes_1893.some((v) => v.id === 'v77-1883-3' && v.onde_estava === 'no corpo do sermão' && v.variante_1893), 'v77: variante de 1893 registrada');
+    // comentários alheios à obra (plano): cada nota achada lida, nenhuma retirada
+    assert.ok(OR.comentarios_alheios_a_obra.notas_achadas.length >= 1 && OR.comentarios_alheios_a_obra.notas_achadas.every((a) => a.leitura !== 'SEM LEITURA'));
+    // simulação das marcas: só as linhas @nota, uma marca por nota
+    assert.equal(OR.simulacao.erros, 0);
+    assert.equal(OR.simulacao.linhas_marcadas, 314);
+    assert.deepEqual(OR.simulacao.por_marca, { 1893: 280, 1883: 34 });
+    assert.match(REG.etapas.etapa_1.subetapas['1C2'].estado, aplicada ? /aplicação da 1C2-12 concluída/ : /1C2-12: fase de levantamento, conferência e decisão .* sem aplicação; aguarda a avaliação do responsável; aplicação da 1C2-12 e 1C2-13 em diante não iniciadas$/);
   });
 
   test('registro: Etapa 0 concluída, Etapa 1 em andamento e nada publicado', () => {
@@ -1058,8 +1130,8 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.match(T2.situacao, /^Iniciada em 2026-12-12/);
     assert.equal(T2.andamento[0].tarefa, '1C2-01');
     assert.equal(T2.andamento[0].estado, 'concluída');
-    // nenhuma tarefa além das autorizadas (1C2-01 a 1C2-11) foi iniciada
-    assert.deepEqual(T2.andamento.map((a) => a.tarefa), ['1C2-01', '1C2-02', '1C2-03', '1C2-04', '1C2-05', '1C2-06', '1C2-07', '1C2-08', '1C2-09', '1C2-10', '1C2-11']);
+    // nenhuma tarefa além das autorizadas (1C2-01 a 1C2-12) foi iniciada
+    assert.deepEqual(T2.andamento.map((a) => a.tarefa), ['1C2-01', '1C2-02', '1C2-03', '1C2-04', '1C2-05', '1C2-06', '1C2-07', '1C2-08', '1C2-09', '1C2-10', '1C2-11', '1C2-12']);
     assert.equal(T2.andamento[1].estado, 'concluída');
     // V12: decidida para a 1C2-07 e aplicada nela (antes, v71 continuava como no texto de trabalho)
     const v12 = REG.decisoes.find((d) => d.id === 'V12');

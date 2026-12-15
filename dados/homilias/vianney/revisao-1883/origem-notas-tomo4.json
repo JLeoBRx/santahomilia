@@ -1,5 +1,347 @@
 {
- "_leia": "RASCUNHO da 1C2-12 (fase de levantamento, conferência e decisão, em andamento, pausada em 2026-12-15). Saída de «origem_notas.py levantar» sobre o estado do commit 6954317. Não é o registro final (origem-notas-tomo4.json, ainda não gravado) e não foi avaliado pelo responsável; nenhuma marca de origem foi aplicada. Será substituído pelo registro final ao retomar a tarefa.",
+ "_leia": [
+  "Tarefa 1C2-12, fase de levantamento, conferência e decisão (sem aplicação): a origem documental de cada nota dos sermões v64–v85 (decisão V10). Gerado por ferramentas/homilias/vianney/origem_notas.py levantar.",
+  "A origem é a proveniência documental da nota, distinta da redação que ela tem hoje: uma nota de 1883 é de 1883 porque está impressa em 1883 (página e imagem, 1C2-09), não porque a sua redação veio de 1883 (V3); a redação de 1893 dessas notas fica como variante em registro-notas-tomo4.json.",
+  "Critérios em «criterios»; evidência de cada nota em «notas[].evidencia»; contagens em «resumo».",
+  "A transcrição de 1893 é a fonte interna «transcricao-1893» (registro-editorial.json, fontes), fora deste repositório; as páginas citadas são as do PDF do tomo 4 dessa transcrição (as mesmas de catalogo.json, paginas_transcricao). O texto das notas de 1893 vem dessa transcrição e não foi conferido com a impressão de 1893 (limitação de V1 e V10).",
+  "Nada foi aplicado: os arquivos de frances/ não têm marca de origem; a simulação das marcas está em «simulacao»."
+ ],
+ "tomo": 4,
+ "tarefa": "1C2-12",
+ "fase": "levantamento, conferência e decisão; nada aplicado",
+ "data": "2026-12-15",
+ "ponto_de_partida": "6954317",
+ "criterios": {
+  "1883": "A nota está no inventário das notas de 1883 feito na imagem na 1C2-09 (notas-tomo4.json: rodapés e notas do fim do volume, com página); o texto atual é o que a 1C2-09 aplicou ou manteve.",
+  "1893": "A nota não está em 1883 (inventário completo da 1C2-09 para v64–v79; para v80–v85, o sermão não está em 1883, V1) e há prova positiva na transcrição de 1893: o texto é o recebido na importação (commit 30f6881, extraído da transcrição) e aparece como rodapé numerado da transcrição dentro das páginas do sermão, um rodapé para cada nota de texto igual. A ausência em 1883, sozinha, não basta.",
+  "projeto": "A nota foi criada pelo projeto, com decisão registrada (como V8 e V11 nos tomos 2 e 3).",
+  "inconclusiva": "Nenhum dos casos acima se prova; a nota ficaria sem marca."
+ },
+ "resumo": {
+  "notas_examinadas": 314,
+  "por_origem": {
+   "1883": 34,
+   "1893": 280,
+   "projeto": 0,
+   "inconclusiva": 0
+  },
+  "por_sermao": {
+   "v64": {
+    "1883": 5,
+    "1893": 8,
+    "projeto": 0,
+    "inconclusiva": 0
+   },
+   "v65": {
+    "1883": 2,
+    "1893": 21,
+    "projeto": 0,
+    "inconclusiva": 0
+   },
+   "v66": {
+    "1883": 2,
+    "1893": 5,
+    "projeto": 0,
+    "inconclusiva": 0
+   },
+   "v67": {
+    "1883": 0,
+    "1893": 4,
+    "projeto": 0,
+    "inconclusiva": 0
+   },
+   "v68": {
+    "1883": 0,
+    "1893": 11,
+    "projeto": 0,
+    "inconclusiva": 0
+   },
+   "v69": {
+    "1883": 1,
+    "1893": 8,
+    "projeto": 0,
+    "inconclusiva": 0
+   },
+   "v70": {
+    "1883": 2,
+    "1893": 32,
+    "projeto": 0,
+    "inconclusiva": 0
+   },
+   "v71": {
+    "1883": 1,
+    "1893": 13,
+    "projeto": 0,
+    "inconclusiva": 0
+   },
+   "v72": {
+    "1883": 4,
+    "1893": 12,
+    "projeto": 0,
+    "inconclusiva": 0
+   },
+   "v73": {
+    "1883": 5,
+    "1893": 13,
+    "projeto": 0,
+    "inconclusiva": 0
+   },
+   "v74": {
+    "1883": 2,
+    "1893": 11,
+    "projeto": 0,
+    "inconclusiva": 0
+   },
+   "v75": {
+    "1883": 4,
+    "1893": 12,
+    "projeto": 0,
+    "inconclusiva": 0
+   },
+   "v76": {
+    "1883": 0,
+    "1893": 14,
+    "projeto": 0,
+    "inconclusiva": 0
+   },
+   "v77": {
+    "1883": 3,
+    "1893": 3,
+    "projeto": 0,
+    "inconclusiva": 0
+   },
+   "v78": {
+    "1883": 1,
+    "1893": 5,
+    "projeto": 0,
+    "inconclusiva": 0
+   },
+   "v79": {
+    "1883": 2,
+    "1893": 12,
+    "projeto": 0,
+    "inconclusiva": 0
+   },
+   "v80": {
+    "1883": 0,
+    "1893": 16,
+    "projeto": 0,
+    "inconclusiva": 0
+   },
+   "v81": {
+    "1883": 0,
+    "1893": 10,
+    "projeto": 0,
+    "inconclusiva": 0
+   },
+   "v82": {
+    "1883": 0,
+    "1893": 22,
+    "projeto": 0,
+    "inconclusiva": 0
+   },
+   "v83": {
+    "1883": 0,
+    "1893": 14,
+    "projeto": 0,
+    "inconclusiva": 0
+   },
+   "v84": {
+    "1883": 0,
+    "1893": 14,
+    "projeto": 0,
+    "inconclusiva": 0
+   },
+   "v85": {
+    "1883": 0,
+    "1893": 20,
+    "projeto": 0,
+    "inconclusiva": 0
+   }
+  },
+  "notas_1883": {
+   "total": 34,
+   "tambem_na_transcricao_de_1893": 29,
+   "acrescentadas_pela_1C2_09_sem_nota_na_transcricao": 5
+  },
+  "notas_1893": {
+   "total": 280,
+   "em_v64_v79": 184,
+   "em_v80_v85_ineditos": 96,
+   "com_ressalva_de_redacao": 20
+  },
+  "variantes_1893_examinadas": 24
+ },
+ "redacao_da_transcricao": {
+  "padrao": "Onde 1883 imprime «le Vénérable» / «du Vénérable», a transcrição de 1893 traz «le Saint» / «du Saint». A transcrição é moderna (arquivos de 2011; folha de rosto do tomo 3 com 2002) e chama Vianney de «Saint» também no título; não se sabe se a troca é da transcrição ou de uma reedição posterior à canonização (1925), porque a impressão de 1893 não foi vista.",
+  "prova_nas_notas_de_1883": [
+   "v64-1883-1",
+   "v64-1883-2",
+   "v65-1883-2",
+   "v66-1883-1",
+   "v69-1883-1",
+   "v70-1883-2",
+   "v72-1883-1",
+   "v73-1883-2",
+   "v73-1883-4",
+   "v73-1883-5",
+   "v77-1883-1",
+   "v78-1883-1",
+   "v79-1883-2"
+  ],
+  "notas_1893_com_esse_termo": [
+   {
+    "sermao": "v65",
+    "nota": "4",
+    "trecho": "Le Saint"
+   },
+   {
+    "sermao": "v68",
+    "nota": "11",
+    "trecho": "Le Saint"
+   },
+   {
+    "sermao": "v71",
+    "nota": "3",
+    "trecho": "Le Saint"
+   },
+   {
+    "sermao": "v74",
+    "nota": "5",
+    "trecho": "le Saint"
+   },
+   {
+    "sermao": "v77",
+    "nota": "3",
+    "trecho": "Le Saint"
+   },
+   {
+    "sermao": "v78",
+    "nota": "4",
+    "trecho": "le Saint"
+   },
+   {
+    "sermao": "v79",
+    "nota": "11",
+    "trecho": "le Saint"
+   },
+   {
+    "sermao": "v80",
+    "nota": "11",
+    "trecho": "du Saint"
+   },
+   {
+    "sermao": "v80",
+    "nota": "15",
+    "trecho": "du Saint"
+   },
+   {
+    "sermao": "v80",
+    "nota": "16",
+    "trecho": "du Saint"
+   },
+   {
+    "sermao": "v81",
+    "nota": "5",
+    "trecho": "du Saint"
+   },
+   {
+    "sermao": "v81",
+    "nota": "10",
+    "trecho": "du Saint"
+   },
+   {
+    "sermao": "v82",
+    "nota": "4",
+    "trecho": "du Saint"
+   },
+   {
+    "sermao": "v83",
+    "nota": "1",
+    "trecho": "du Saint"
+   },
+   {
+    "sermao": "v83",
+    "nota": "4",
+    "trecho": "du Saint"
+   },
+   {
+    "sermao": "v83",
+    "nota": "6",
+    "trecho": "du Saint"
+   },
+   {
+    "sermao": "v83",
+    "nota": "7",
+    "trecho": "Le Saint"
+   },
+   {
+    "sermao": "v84",
+    "nota": "9",
+    "trecho": "du Saint"
+   },
+   {
+    "sermao": "v84",
+    "nota": "13",
+    "trecho": "du Saint"
+   },
+   {
+    "sermao": "v85",
+    "nota": "20",
+    "trecho": "le Saint"
+   }
+  ],
+  "consequencia": "Não muda a origem: a nota existe na camada de 1893 (rodapé da transcrição). Muda a confiança na redação: nessas notas, «Saint» pode não ser o termo de 1893. Registrado como ressalva de redação, sem correção (não há texto de 1893 para conferir)."
+ },
+ "comentarios_alheios_a_obra": {
+  "plano": "Descrição da 1C2-12 no plano: «Procurar também notas de 1893 com comentário alheio à obra, como o de v21.»",
+  "metodo": "Busca automática nas 280 notas de 1893 de v64–v85: termos de polêmica religiosa, política ou étnica (lista em origem_notas.py, TERMOS) e notas com mais de 300 caracteres (onde ficam os comentários dos editores); cada nota achada foi lida inteira.",
+  "notas_achadas": [
+   {
+    "sermao": "v77",
+    "nota": "3",
+    "por": "termos: voltaire",
+    "leitura": "Remissão a um sermão anterior («la mort de Voltaire»); ligada à obra."
+   },
+   {
+    "sermao": "v79",
+    "nota": "11",
+    "por": "mais de 300 caracteres (437)",
+    "leitura": "Correção dos editores a um exemplo do sermão (São Malaquias), com a fonte (S. Bernardo); ligada à obra."
+   },
+   {
+    "sermao": "v81",
+    "nota": "5",
+    "por": "termos: protestant; mais de 300 caracteres (417)",
+    "leitura": "Nota atribuída ao próprio Vianney («(Note du Saint.)» na transcrição): um exemplo para o sermão, com a fala de um médico protestante; ligada à obra."
+   },
+   {
+    "sermao": "v82",
+    "nota": "4",
+    "por": "mais de 300 caracteres (1545)",
+    "leitura": "Correção dos editores a um relato bíblico do sermão (Amasias), com o texto da Escritura; ligada à obra."
+   },
+   {
+    "sermao": "v82",
+    "nota": "6",
+    "por": "mais de 300 caracteres (482)",
+    "leitura": "Correção dos editores a um relato bíblico do sermão (Eliseu), com a referência; ligada à obra."
+   },
+   {
+    "sermao": "v85",
+    "nota": "2",
+    "por": "mais de 300 caracteres (453)",
+    "leitura": "Explicação doutrinal dos editores (pecadores e almas do purgatório); ligada à obra."
+   },
+   {
+    "sermao": "v85",
+    "nota": "20",
+    "por": "mais de 300 caracteres (669)",
+    "leitura": "Explicação doutrinal dos editores (indulgências e absolvição); ligada à obra."
+   }
+  ],
+  "resultado": "Nenhuma nota de 1893 do tomo 4 tem comentário alheio à obra comparável ao de v21; nada proposto para retirada. A busca por termos não esgota a questão: as notas curtas sem esses termos não foram lidas uma a uma para isso."
+ },
  "notas": [
   {
    "sermao": "v64",
@@ -175,7 +517,8 @@
       9,
       2
      ]
-    }
+    },
+    "observacao": "A nota que a 1C2-09 tinha como 6 (rodapé de 1883 com «(Note du Vénérable.)», atribuição corrigida pela V3) é hoje a 7, renumerada pela 1C2-11. Não tem relação decidida com a pendência V17 («(Note du Saint.)» no §16 do corpo), que continua aberta."
    },
    "texto": "En effet, rien n’est plus frappant que ce signe, il nous représente 1° le mystère de la sainte Trinité ; 2° par le mouvement que fait la main du front à l’estomac, il nous rappelle la descente de J.-C. du sein de son Père dans celui de la sainte Vierge ; 3° le crucifiement de J.-C. par la croix que nous formons ; 4° le jugement dernier par le mouvement que fait la main de gauche à droite. (Note du Vénérable.)"
   },
@@ -3238,7 +3581,8 @@
     "pagina_1883_impressa": 288,
     "registro": "revisao-1883/notas-tomo4.json (1C2-09: localizada e lida na imagem de 1883)",
     "redacao_atual": "a de 1883; nota acrescentada pela 1C2-09 (V3, V20)",
-    "tambem_na_transcricao_de_1893": "não: a transcrição não tem esta nota"
+    "tambem_na_transcricao_de_1893": "não: a transcrição não tem esta nota",
+    "observacao": "Texto da nota A nº 3 de 1883, posto em v72 no rodapé «Voir note A, à la fin du volume.» pela V20 (1C2-09)."
    },
    "texto": "“ Afin de distinguer quelle était la croix du Sauveur, on apporta un mort, qui étant mis sur les deux premières croix, ne ressuscita point ; mais lorsqu’on l’eut déposé sur la troisième, le mort se leva et se mit à marcher. ” La plupart des historiens, Eusèbe, Théodoret, Rufin, Socrate, Sozomène, Théophane rapportaient que saint Macaire, évêque de Jérusalem, fit apporter les trois croix chez une dame de qualité qui était à l’agonie. Sa guérison subite indiqua quelle était la croix du Sauveur. Suivant saint Paulin et Sulpice Sévère, ce ne fut point seulement la guérison d’une mourante, mais la résurrection d’un mort qui servit de témoignage à la vraie croix."
   },
@@ -4074,7 +4418,8 @@
       91,
       9
      ]
-    }
+    },
+    "observacao": "Nota K de 1883 (1C2-09); o trecho que a 1C2-06 devolveu a ela (V17) faz parte da nota K."
    },
    "texto": "“ Il nous est aussi nécessaire de croire cette vérité (du purgatoire), pour être sauvés, que le mystère de l’Incarnation. ” S’il s’agit de la nécessité de moyen, c’est-à-dire de la condition absolue pour être sauvé, la connaissance du mystère de l’Incarnation est plus nécessaire que celle du purgatoire. Un infidèle qui n’aura pas eu le temps d’apprendre d’autres mystères que celui d’un Dieu unique, d’un Dieu incarné, d’un Dieu sauveur, pourra être justifié sans connaître l’existence du purgatoire. S’il s’agit de la nécessité de précepte, c’est-à-dire de la nécessité de soumettre son esprit aux vérités de foi, enseignées par l’Église, il est aussi nécessaire de croire à l’existence du purgatoire que de croire au mystère de l’Incarnation. Le chrétien qui refuserait l’assentiment de sa raison dans l’un et l’autre cas, commettrait un péché mortel d’infidélité, et sortirait de la voie du salut."
   },
@@ -4252,7 +4597,8 @@
     "paginas_do_sermao_na_transcricao": [
      96,
      104
-    ]
+    ],
+    "observacao": "Nota de 1893 mantida pela V20, distinta da nota L nº 2 (nota 4); a correspondência entre as duas continua só provável."
    },
    "texto": "Ces paroles ne se trouvent pas textuellement dans les psaumes de David: une partie est tirée du psaume 119, une autre du psaume 54."
   },
@@ -4267,7 +4613,8 @@
     "pagina_1883_impressa": 294,
     "registro": "revisao-1883/notas-tomo4.json (1C2-09: localizada e lida na imagem de 1883)",
     "redacao_atual": "a de 1883; nota acrescentada pela 1C2-09 (V3, V20)",
-    "tambem_na_transcricao_de_1893": "não: a transcrição não tem esta nota"
+    "tambem_na_transcricao_de_1893": "não: a transcrição não tem esta nota",
+    "observacao": "Nota L nº 2 de 1883, acrescentada pela 1C2-09 como nota independente da nota 3 (V20)."
    },
    "texto": "Quelques lignes plus bas, le Vénérable attribue à David des paroles qui ne se trouvent pas toutes au psaume 54e ; mais il fait allusion à d’autres passages disséminés dans les psaumes."
   },
@@ -5097,7 +5444,8 @@
      "modo": "texto inteiro",
      "ocorrencias_no_tomo": 1,
      "ocorrencias_nas_paginas_do_sermao": 1
-    }
+    },
+    "observacao": "Rodapé de 1883 «Trait déjà cité, p. 46.»; a forma de 1893 era o parêntese «(sermon sur le martyr des Machabées)» no corpo, guardado como variante (registro-notas-tomo4.json, v77-1883-3)."
    },
    "texto": "Trait déjà cité, p. 46."
   },
@@ -5640,7 +5988,8 @@
     "paginas_do_sermao_na_transcricao": [
      139,
      150
-    ]
+    ],
+    "observacao": "Nota dos editores de 1893 sobre os sermões inéditos (registrada em registro-editorial.json, edicoes, «marcacao_dos_ineditos»)."
    },
    "texto": "Nous avons déjà donné au tome premier deux sermons inédits : Sur la pénitence et sur l’aumône. Nous réunissons ici à la fin de l’ouvrage les autres sermons qui n’ont pas de jour assignés."
   },
@@ -8136,21 +8485,6 @@
    "texto": "Il y a cette différence entre les indulgences et l’absolution, qu’elle remet la coulpe des péchés commis, au lieu que “ les indulgences ne remettent pas les péchés ni mortels ni véniels ; elles abrègent seulement la peine qui leur est due, après en avoir reçu le pardon ; ” comme le Saint l’a dit lui-même  plus haut. Nous avons fait sur ce sermon un certain nombre d’observations et même des rectifications : nous ne prétendons pas néanmoins, présenter au lecteur comme absolument exactes toutes les autres indulgences mentionnées par le Saint. Tout le monde sait, en effet que les derniers Souverains Pontifes ont supprimé ou augmenté plusieurs indulgences anciennes."
   }
  ],
- "prova_venerable_saint": [
-  "v64-1883-1",
-  "v64-1883-2",
-  "v65-1883-2",
-  "v66-1883-1",
-  "v69-1883-1",
-  "v70-1883-2",
-  "v72-1883-1",
-  "v73-1883-2",
-  "v73-1883-4",
-  "v73-1883-5",
-  "v77-1883-1",
-  "v78-1883-1",
-  "v79-1883-2"
- ],
  "variantes_1893": [
   {
    "id": "v64-1883-1",
@@ -8486,5 +8820,22 @@
    "origem_da_variante": "1893 (transcrição)",
    "variante_1893": "Ici, et dans l’alinéa suivant nous atténuons quelques unes des expressions du Saint."
   }
- ]
+ ],
+ "fora_do_escopo": [
+  "V17: v64 §16 «(Note du Saint.)» continua pendente, sem decisão. Fato anotado: a variante de 1893 da nota 7 de v64 (v64-1883-4, «(Note du Vénérable.)» em 1883) não traz atribuição.",
+  "V17, fato anotado: a transcrição usa «(Note du Saint.)» como fórmula de atribuição a Vianney onde 1883 imprime «(Note du Vénérable.)» (notas de 1883 de v69, v70 e v73, na prova acima); a mesma fórmula está em notas de 1893 dos inéditos (v80, v81, v83, v84). Não decide a V17.",
+  "Tomos 1 a 3: as notas de 1893 marcadas na V10 não foram revistas quanto ao «Saint» da transcrição; a ressalva de redação vale também para elas (para a 1C3).",
+  "Catálogo (1C2-13): «notas_por_origem» de v64–v85, depois da aplicação das marcas."
+ ],
+ "simulacao": {
+  "feita_em": "memória e cópia fora do repositório (origem_notas.py simular PASTA); os arquivos de frances/ não mudaram",
+  "erros": 0,
+  "linhas_marcadas": 314,
+  "por_marca": {
+   "1893": 280,
+   "1883": 34
+  },
+  "sem_marca": 0,
+  "verificado": "só as linhas «@nota N» mudam, ganhando « 1883», « 1893» ou « projeto»; corpo, textos das notas, chamadas e numeração iguais"
+ }
 }
