@@ -72,6 +72,8 @@ const APLICADA_1C2_12 = () => !!REG.etapas.etapa_1.subetapas['1C2'].tarefas.anda
 const FEITA_1C2_13 = () => !!REG.etapas.etapa_1.subetapas['1C2'].tarefas.andamento.find((a) => a.tarefa === '1C2-13')?.catalogo;
 // a 1C2-14 (testes e diffs) foi feita? Depois dela existe revisao-1883/auditoria-tomo4.json: cada mudança do tomo 4 desde b1b5139 refeita a partir do registro da sua tarefa
 const FEITA_1C2_14 = () => !!REG.etapas.etapa_1.subetapas['1C2'].tarefas.andamento.find((a) => a.tarefa === '1C2-14')?.auditoria_dos_diffs;
+// a 1C2-16 (avaliação do responsável) foi registrada? (aprovação do tomo 4, com ressalvas; nenhum texto muda nela)
+const T2_16 = () => REG.etapas.etapa_1.subetapas['1C2'].tarefas.andamento.some((a) => a.tarefa === '1C2-16');
 const conferenciaDoTomo4 = (texto) => {
   for (let n = 64; n <= 79; n++) {
     if (FEITA_1C2_13()) assert.match(texto(`v${n}`), /^@conferencia revisto pela edição de 1883 \(tarefas 1C2-03 a 1C2-12\): .*medida final em revisao-1883\/medida-tomo4\.json$/m, `v${n}`);
@@ -493,6 +495,8 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     else {
       assert.match(dec_('V15').estado, /^aplicada na 1C2-06/);
       assert.match(dec_('V17').estado, /^aplicada em parte na 1C2-06 \(v74\); v64 continua pendência/);
+      // v64: preservação decidida pelo responsável na 1C2-16 (sem intervenção); o texto continua com «(Note du Saint.)»
+      if (dec_('V17').decisao_v64) assert.match(dec_('V17').decisao_v64.texto, /^Manter «\(Note du Saint\.\)» exatamente como está/);
     }
     assert.equal(dec_('V15').opcao_aprovada, '(a)');
     assert.ok(dec_('V15').decisao.some((x) => x.includes('«(Lévit., xix, 2.)»')));
@@ -1448,7 +1452,7 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
       assert.ok(!fs.existsSync(F), 'relatório antes da 1C2-15');
       return;
     }
-    assert.match(t15.estado, /aguarda a avaliação do responsável \(1C2-16\)$/);
+    assert.match(t15.estado, /aguarda a avaliação do responsável \(1C2-16\)$|^concluída e aprovada \(2026-12-15, na 1C2-16, com as ressalvas dela; ponto de controle bff5e5d\)$/);
     const md = fs.readFileSync(F, 'utf8');
     // os números do relatório são os dos registros
     const regs = ['registro-tomo4.json', 'registro-tomo4-b.json', 'registro-tomo4-c.json', 'registro-tomo4-d.json', 'registro-tomo4-e.json'].flatMap((f) => ler(`revisao-1883/${f}`).itens);
@@ -1489,7 +1493,9 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.match(REG.etapas.etapa_1.subetapas['1C1'].aprovacao.limite, /não substituem a verificação filológica/);
     // 1C2 iniciada em 12/12/2026 (1C2-01), segundo a sequência numerada registrada no mesmo dia
     const C2 = REG.etapas.etapa_1.subetapas['1C2'];
-    assert.match(C2.estado, /^em andamento: iniciada em 2026-12-12/);
+    // depois da 1C2-16 (avaliação do responsável), «aprovada com ressalvas»; antes, «em andamento»
+    assert.match(C2.estado, /^(em andamento|aprovada com ressalvas \(2026-12-15, 1C2-16\)): iniciada em 2026-12-12/);
+    if (T2_16()) assert.ok(C2.aprovacao?.texto.includes('«Aprovo a revisão do tomo 4 (Etapa 1C2), com ressalvas.»') && C2.aprovacao.ressalvas.length === 5);
     assert.equal(C2.inicio.data, '2026-12-12');
     assert.match(C2.inicio.plano, /16 tarefas em quatro blocos/);
     assert.match(C2.inicio.decisoes_ja_tomadas, /V12/);
@@ -1500,7 +1506,7 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.equal(T2.andamento[0].tarefa, '1C2-01');
     assert.equal(T2.andamento[0].estado, 'concluída');
     // nenhuma tarefa além das autorizadas (1C2-01 a 1C2-15; a 1C2-14 e a 1C2-15 numa só autorização) foi iniciada
-    assert.deepEqual(T2.andamento.map((a) => a.tarefa), ['1C2-01', '1C2-02', '1C2-03', '1C2-04', '1C2-05', '1C2-06', '1C2-07', '1C2-08', '1C2-09', '1C2-10', '1C2-11', '1C2-12', '1C2-13', ...(FEITA_1C2_14() ? ['1C2-14'] : []), ...(T2.andamento.some((a) => a.tarefa === '1C2-15') ? ['1C2-15'] : [])]);
+    assert.deepEqual(T2.andamento.map((a) => a.tarefa), ['1C2-01', '1C2-02', '1C2-03', '1C2-04', '1C2-05', '1C2-06', '1C2-07', '1C2-08', '1C2-09', '1C2-10', '1C2-11', '1C2-12', '1C2-13', ...(FEITA_1C2_14() ? ['1C2-14'] : []), ...(T2.andamento.some((a) => a.tarefa === '1C2-15') ? ['1C2-15'] : []), ...(T2_16() ? ['1C2-16'] : [])]);
     assert.equal(T2.andamento[1].estado, 'concluída');
     // V12: decidida para a 1C2-07 e aplicada nela (antes, v71 continuava como no texto de trabalho)
     const v12 = REG.decisoes.find((d) => d.id === 'V12');
