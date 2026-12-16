@@ -2014,7 +2014,7 @@
     },
     "1C3": {
      "nome": "Fechamento da Etapa 1",
-     "estado": "em andamento: autorizada em 2026-12-16 («Vianney — Aprovação da V13, atualização documental e execução da 1C3» (responsável, 2026-12-16)); tarefas 1C3-01 a 1C3-07 registradas; 1C3-01 e 1C3-02 concluídas em 2026-12-16",
+     "estado": "em andamento: autorizada em 2026-12-16 («Vianney — Aprovação da V13, atualização documental e execução da 1C3» (responsável, 2026-12-16)); tarefas 1C3-01 a 1C3-07 registradas; 1C3-01, 1C3-02 e 1C3-03 concluídas em 2026-12-16",
      "plano": [
       "Revisão das notas só de 1893 de todos os tomos (procurar comentários que não pareçam da edição de 1893, como o de v21).",
       "Notas sem chamada e chamadas sem nota (14 sermões, COLACAO.md).",
@@ -2168,6 +2168,44 @@
         },
         "excecao_para_o_relatorio": "v52 «MATTH. XV, 25.»: nota de 1893 sem chamada, sem lugar impresso; preservada. O lugar provável (depois de «devant tout le monde», na passagem da Cananeia) fica registrado como hipótese, não aplicada.",
         "testes": "teste da V10 passa a ler o número da nota pela renumeração das camadas (a origem e o texto continuam exigidos); teste novo da 1C3-02."
+       },
+       {
+        "tarefa": "1C3-03",
+        "estado": "concluída: 263 pontos de parágrafo conferidos na imagem de 1883 e decididos; 58 sermões com a paragrafação corrigida (1.305 → 1.203 parágrafos) (2026-12-16)",
+        "data": "2026-12-16",
+        "ponto_de_partida": "c18f986",
+        "registro": "revisao-1883/paragrafos-1c3.json",
+        "decisoes": "revisao-1883/paragrafos-1c3.tsv",
+        "camada": "1C3-03 (revisao-1883/camadas-posteriores.json), depois da 1C3-02",
+        "ferramenta": "ferramentas/homilias/vianney/paragrafos_1c3.py (levantar, folhas, simular, aplicar, conferir)",
+        "resultado": {
+         "metodo": "Palavras do texto (estado da 1C3-02) alinhadas com a camada de texto do PDF de 1883, com a posição e o recuo de cada linha impressa: 262 candidatos (o parágrafo do texto começa no meio de uma linha de 1883, 141; no começo de linha sem recuo, 40; no alto da página sem recuo, 3; linha recuada de 1883 no meio de um parágrafo do texto, 56; linha depois de linha curta, 20; sem alinhamento, 2). Complemento: 4 linhas recuadas de 1883 que o alinhamento não achou, vistas na imagem; uma abre parágrafo (P263, v35), nas outras três o OCR partiu a linha. Os 263 vistos um a um na imagem (recortes com a palavra marcada, 44 folhas).",
+         "criterio": "Juntar quando 1883 continua o texto na mesma linha, ou começa a linha seguinte sem recuo depois de linha cheia; separar quando 1883 abre parágrafo com linha recuada. Nem toda quebra visual vira parágrafo e nada se junta por continuidade sintática: decide a imagem. Só mudam espaços e cabeçalhos de parágrafo (conteúdo e notas iguais, conferido); caixa e pontuação ficam como estão.",
+         "decisoes": {
+          "juntar": 143,
+          "separar": 40,
+          "separar_num": 1,
+          "mover_numero": 3,
+          "ok": 72,
+          "manter_v24": 4
+         },
+         "por_tomo": "tomo 1: 20 sermões, 470 → 391 parágrafos (91 junções, 12 separações, 3 enumerações deslocadas); tomo 2: 17 sermões, 378 → 363 (26 junções, 11 separações); tomo 3: 16 sermões, 376 → 365 (24 junções, 12 separações, 1 com «2°»); tomo 4: 5 sermões, 81 → 84 (2 junções, 5 separações)",
+         "v05_V24": "«I. –» saiu do fim do §2 e abre o §3 («I. – Je dis donc, M.F.…»), como em 1883 (p. 107 do PDF do tomo 1: «reconnaissance!» fecha o parágrafo; depois de um espaço, linha recuada «I. Je dis donc»). Pelo mesmo motivo «III. –» e «IV. –», grudados no fim dos §8 e §12 («sensualité.III. –», «endurcissement.IV. –»), passaram ao começo dos parágrafos seguintes. v05: 20 → 17 parágrafos (três junções onde 1883 continua a linha).",
+         "trocas": 884,
+         "trocas_de_numeracao": 694,
+         "catalogo": "«paragrafos» atualizado nos 58 sermões; registro acrescentado em revisao_1883.registros deles. Nos 77 sermões de 1883: 1.702 → 1.600 parágrafos.",
+         "sermoes_alterados": 58
+        },
+        "excecoes_para_o_relatorio": [
+         "Caixa nas junções (não coberta por decisão; texto não alterado): P007 v02 «plaisirs ; Il fait» (1883 «il»), P050 v06 «le Sauveur : “ Voulez-vous» (1883 «voulez-vous»), P252 v74 «déchirants ? Hélas !» (1883 «hélas!»).",
+         "Pontos da V24 mantidos com a quebra de parágrafo, embora 1883 continue a linha: P006 v02 «même :» / «La» (item de caixa v02-s020), P071 v10 «menteur.» / «Voyons» (v10-s085); P237 e P238 v64 «(Note du Saint.)» exatamente onde está."
+        ],
+        "observacoes_para_o_relatorio": [
+         "v28 (P140): 1883 «3° Dans ce monde», o texto «En troisième lieu, dans ce monde» — diferença de palavras fora do escopo, não alterada.",
+         "v29: 1883 «O que ce jour est consolant», o texto «Oh ! que ce jour…» (p. 134 do PDF do tomo 2) — fora do escopo, não alterada.",
+         "v64 §2: «1. – Avant» por «I. Avant» (1883, p. 10 do PDF do tomo 4) — remetido à 1C3-05."
+        ],
+        "testes": "teste novo da 1C3-03 (decisões, conteúdo e notas iguais nos 77, numeração, catálogo, cada decisão no texto, trocas só de parágrafo, V24, exceções); os testes da 1C2-06 (v74 com 14 parágrafos), 1C2-09 (V17 de v64), 1C2-14 (contagens da auditoria) e 1C3-02 (v19, v36, v52) passam a ler o texto anterior à 1C3-03 onde conferem o estado da sua tarefa, e conferem a mudança de parágrafos com o registro da 1C3-03; auditoria do tomo 4 refeita com a camada."
        }
       ]
      }

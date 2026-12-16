@@ -14,6 +14,12 @@
    "registro": "revisao-1883/chamadas-tomos1a3.json",
    "data": "2026-12-16",
    "tarefa": "1C3-02: chamadas das notas de 1893 sem chamada de v19 e v36, postas no lugar impresso na transcrição de 1893; renumeração das notas seguintes"
+  },
+  {
+   "id": "1C3-03",
+   "registro": "revisao-1883/paragrafos-1c3.json",
+   "data": "2026-12-16",
+   "tarefa": "1C3-03: paragrafação dos 77 sermões de 1883 conferida com os recuos e as divisões de 1883 (juntar, separar, enumerações no começo do parágrafo); renumeração dos parágrafos"
   }
  ]
 }

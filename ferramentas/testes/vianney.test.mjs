@@ -23,6 +23,8 @@ const SUM = ler('sumario.json').sermoes;
 const COL = ler('colacao-1883.json').sermoes;
 const INEDITOS = ['v14', 'v17', 'v80', 'v81', 'v82', 'v83', 'v84', 'v85'];
 const texto = (c) => fs.readFileSync(path.join(V, 'frances', c + '.txt'), 'utf8');
+// texto literal dentro de uma expressão regular
+const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 // trocas aplicadas depois de um registro anterior (revisão do tomo 4 pela edição de 1883: 1C2-04 e 1C2-05, palavras;
 // 1C2-06, estrutura; 1C2-07; e a correção dos 8 algarismos no lugar de letras, autorizada na 1C2-15, registro-tomo4-e.json):
 // um trecho registrado antes continua no texto se estiver lá tal qual, ou com uma dessas trocas aplicada sobre ele. Num sermão em que uma troca registrada juntou parágrafos (v74, 1C2-06), os números dos
@@ -82,6 +84,9 @@ const numAntesDasCamadas = (cod, n) => {
   }
   return n;
 };
+// o texto antes da paragrafação da 1C3-03 (logo depois da 1C3-02): os testes das tarefas anteriores conferem nele a contagem e a
+// posição dos parágrafos do seu tempo; a mudança da 1C3-03 confere-se com o registro dela
+const antesDa1C3_03 = (cod) => (CAMADAS.some((c) => c.id === '1C3-03') ? textoDepoisDe(cod, '1C3-02') : texto(cod));
 const DEPOIS_V13 = new Map();
 const textoDepoisDaV13 = (cod) => {
   if (!DEPOIS_V13.has(cod)) DEPOIS_V13.set(cod, textoDepoisDe(cod, null));
@@ -782,9 +787,11 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
         if (vezes !== 1) assert.ok(APLICADA_1C2_09() && noTextoComRevisoes(r.codigo, r.depois), `${r.id}: troca aplicada uma vez (ou mudada depois só pela 1C2-09)`);
       }
       for (const c of ['v67', 'v68', 'v71']) assert.ok(!texto(c).includes('!°'), c);
-      // v74: 14 parágrafos, a frase de 1883 contínua e a @nota 9 completa (o trecho voltou inteiro, sem mudança)
-      const t74 = texto('v74');
-      assert.ok(t74.includes('\n@paragrafo 14\n') && !t74.includes('\n@paragrafo 15\n'));
+      // v74: 14 parágrafos, a frase de 1883 contínua e a @nota 9 completa (o trecho voltou inteiro, sem mudança). A contagem é a
+      // do texto antes da paragrafação da 1C3-03, que juntou dois parágrafos de v74 (P252): 13 agora, como no registro dela
+      const t74 = texto('v74'), t74antes1C3_03 = antesDa1C3_03('v74');
+      assert.ok(t74antes1C3_03.includes('\n@paragrafo 14\n') && !t74antes1C3_03.includes('\n@paragrafo 15\n'));
+      if (t74antes1C3_03 !== t74) assert.equal((t74.match(/^@paragrafo \d+$/gm) || []).length, ler('revisao-1883/paragrafos-1c3.json').paragrafos.v74.depois);
       assert.ok(t74.includes('assure que leurs peines sont si grandes'));
       const n9 = t74.split(APLICADA_1C2_12() ? '\n@nota 9 1883\n' : '\n@nota 9\n')[1].split('\n\n')[0];
       const fim9 = 'soumettre son esprit aux vérités de foi enseignées par l’Église, il est aussi nécessaire de croire à l’existence du purgatoire que de croire an mystère de l’Incarnation. Le chrétien qui refuserait l’assentiment de sa raison dans l’un et l’autre cas commettrait un péché mortel d’infidélité, et sortirait de la voie du salut.';
@@ -795,10 +802,11 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
         assert.ok(k.variante_1893.endsWith(fim9) && n9 === k.depois);
       }
       assert.equal(t74.split('sortirait de la voie du salut.').length, 2, 'v74: o trecho não ficou também no corpo');
-      assert.equal(CAT.find((s) => s.codigo === 'v74').paragrafos, 14);
+      if (t74antes1C3_03 === t74) assert.equal(CAT.find((s) => s.codigo === 'v74').paragrafos, 14);
+      else assert.deepEqual([ler('revisao-1883/paragrafos-1c3.json').paragrafos.v74.antes, CAT.find((s) => s.codigo === 'v74').paragrafos], [14, 13]);
       // o que não era desta aplicação continua como estava: v64-007 (V17), os algarismos soltos (1C2-11),
       // os números de seção mantidos (M) e a referência de v71 (V12, 1C2-07)
-      assert.ok(texto('v64').includes('\n@paragrafo 16\n(Note du Saint.)\n'));
+      assert.ok(antesDa1C3_03('v64').includes('\n@paragrafo 16\n(Note du Saint.)\n'));
       for (const i of ES.itens.filter((x) => ['R', 'M'].includes(acao[x.id]))) {
         const recebida = i.leitura_recebida.replace(/[⟦⟧]/g, '').trim();
         if (acao[i.id] === 'R' && AP11) {
@@ -929,7 +937,11 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.equal(l2.correspondencia_provavel.nota_no_texto, '3');
     const n3 = N4.notas_do_texto_nao_1883.find((o) => o.sermao === 'v75' && o.nota_no_texto === '3');
     assert.ok(n3 && n3.texto === l2.correspondencia_provavel.texto && /provável/.test(n3.observacao));
-    assert.ok(texto('v64').includes('\n@paragrafo 16\n(Note du Saint.)\n'), 'V17 de v64 sem mudança');
+    // V17: «(Note du Saint.)» é o §16 até a 1C3-02; a 1C3-03 dividiu o §5 de v64 (P236) e manteve a nota onde estava (V24, P237 e P238):
+    // agora é o §17, ainda parágrafo próprio entre «Saint Jean» e «Chrysostome»
+    const v64antes1C3_03 = antesDa1C3_03('v64');
+    assert.ok(v64antes1C3_03.includes('\n@paragrafo 16\n(Note du Saint.)\n'), 'V17 de v64 sem mudança');
+    assert.match(texto('v64'), /miracles\. Saint Jean\n\n@paragrafo \d+\n\(Note du Saint\.\)\n\n@paragrafo \d+\nChrysostome l’appelle/, 'V17 de v64 sem mudança');
     if (!APLICADA_1C2_09()) {
       // antes da aplicação: o texto de cada nota é o registrado em texto_atual; nada acrescentado
       assert.equal(v20.estado, 'decidida, não aplicada');
@@ -975,7 +987,9 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.ok(!texto('v74').includes('croire an mystère') && texto('v74').includes('croire au mystère'));
     assert.ok(!texto('v77').includes('(sermon sur le martyr des Machabées)'));
     assert.equal(RN.alteracoes.find((a) => a.id === 'v77-1883-3').variante_1893, '(sermon sur le martyr des Machabées)');
-    assert.ok(corpoDe('v75').includes('pour voler vers vous[^3][^4]. Si nous lisons'));
+    // a 1C3-03 abriu parágrafo depois da chamada (P253, linha recuada em 1883): o trecho é conferido no texto anterior, e agora com a quebra
+    assert.ok(antesDa1C3_03('v75').split(/^@nota/m)[0].includes('pour voler vers vous[^3][^4]. Si nous lisons'));
+    assert.match(corpoDe('v75'), /pour voler vers vous\[\^3\]\[\^4\]\.(?: |\n\n@paragrafo \d+\n)Si nous lisons/);
     assert.deepEqual(notasDoSermao('v75').filter(([n]) => n === '3' || n === '4').map(([, t]) => t), [n3.texto, l2.texto_1883]);
     assert.ok(notasDoSermao('v72').some(([n, t]) => n === '14' && t.endsWith('p. 88.')));
     assert.ok(notasDoSermao('v64').some(([n, t]) => n === ren11('v64', '6') && t.endsWith('(Note du Vénérable.)')));
@@ -1381,9 +1395,17 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
       const n = (x, re) => (x.match(re) || []).length;
       return { parenteses_abertos: n(corpo, /\(/g), parenteses_fechados: n(corpo, /\)/g), parenteses_nas_notas: n(notas, /[()]/g), chamadas: n(corpo, /\[\^\d+\]/g), notas: n(t, /^@nota/gm), paragrafos: n(t, /^@paragrafo \d+$/gm) };
     };
+    // o «depois» da auditoria é o do commit auditado; das correções e camadas posteriores, só a paragrafação da 1C3-03 muda uma
+    // contagem (parágrafos), e exatamente como no registro dela
+    const R1C3_03 = antesDa1C3_03('v64') !== texto('v64') ? ler('revisao-1883/paragrafos-1c3.json') : null;
     for (const s of T4) {
       const C = AU.contagens[s];
-      const agora = conta(texto(s));
+      const agora = conta(textoDepoisDaV13(s));
+      const deAgora = conta(texto(s));
+      for (const k of Object.keys(agora)) {
+        if (k === 'paragrafos' && R1C3_03?.paragrafos[s]) assert.deepEqual([agora[k], deAgora[k]], [R1C3_03.paragrafos[s].antes, R1C3_03.paragrafos[s].depois], `${s}: parágrafos da 1C3-03`);
+        else assert.equal(deAgora[k], agora[k], `${s}: ${k} mudou depois da V13`);
+      }
       for (const [k, v] of Object.entries(agora)) {
         assert.equal(C[k][1], v, `${s}: ${k} nos arquivos`);
         let delta = 0;
@@ -1858,8 +1880,10 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
       ['v19', 'dans le moment où il est le plus endormi[^4] ; de même', 'Matth. xxiv, 43.', 'Ibid. 27.'],
       ['v36', 'vous n’en avez point[^4]. ” Hélas', 'Vie des Pères du désert, t.II, p.417.', 'III REG. XIV.'],
     ]) {
-      const agora = texto(c), antes = textoDepoisDe(c, 'V13-doc');
-      assert.ok(antes !== null, `${c}: a camada se desfaz`);
+      // o texto logo depois da 1C3-02 (a 1C3-03 mudou depois a paragrafação de v19 e v36, sem mudar chamadas e notas)
+      const agora = textoDepoisDe(c, '1C3-02'), antes = textoDepoisDe(c, 'V13-doc');
+      assert.ok(antes !== null && agora !== null, `${c}: a camada se desfaz`);
+      assert.deepEqual(notas(texto(c)), notas(agora), `${c}: notas de agora iguais às da 1C3-02`);
       // a chamada está no lugar impresso na transcrição de 1893, e a nota é a 4 (de 1893), seguida da nota que vinha depois dela
       assert.ok(agora.includes(trecho), c);
       const n = notas(agora);
@@ -1879,7 +1903,7 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.match(texto('v52'), /^@nota-sem-chamada 1893\nMATTH\. XV, 25\.$/m);
     assert.equal(R.decisoes.find((d) => d.id === 'v52-sc').decisao, 'preservar');
     assert.ok(!R.itens.some((x) => x.codigo === 'v52'));
-    assert.equal(textoDepoisDe('v52', 'V13-doc'), texto('v52'));
+    assert.equal(textoDepoisDe('v52', 'V13-doc'), textoDepoisDe('v52', '1C3-02'));
     // só v19 e v36 mudam nesta camada
     assert.deepEqual([...new Set(R.itens.map((x) => x.codigo))].sort(), ['v19', 'v36']);
     // nos 85 sermões: a única nota sem chamada é a de v52; toda chamada tem a sua nota e toda nota numerada a sua chamada
@@ -1895,5 +1919,94 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     const and = REG.etapas.etapa_1.subetapas['1C3'].tarefas.andamento.find((a) => a.tarefa === '1C3-02');
     assert.match(and.estado, /^concluída/);
     assert.equal(and.registro, 'revisao-1883/chamadas-tomos1a3.json');
+  });
+
+  test('1C3-03: paragrafação conferida com 1883 (cada candidato visto na imagem e decidido; só espaços e cabeçalhos de parágrafo mudam)', () => {
+    const R = ler('revisao-1883/paragrafos-1c3.json');
+    const ids = CAMADAS.map((c) => c.id);
+    assert.equal(ids.indexOf('1C3-03'), ids.indexOf('1C3-02') + 1, 'camada 1C3-03 logo depois da 1C3-02');
+    // as decisões do TSV são as do registro: 263 candidatos, cada um com sinal, evidência e (fora os não alinhados) a página de 1883
+    const campos = ['id', 'sermao', 'tomo', 'paragrafo', 'sinal', 'pagina_1883_pdf', 'linha_1883', 'decisao', 'fim', 'inicio', 'evidencia'];
+    const tsv = fs.readFileSync(path.join(V, 'revisao-1883', 'paragrafos-1c3.tsv'), 'utf8').split('\n')
+      .filter((l) => l && !l.startsWith('#') && !l.startsWith('id\t')).map((l) => Object.fromEntries(l.split('\t').map((v, i) => [campos[i], v])));
+    assert.deepEqual(R.decisoes.map((d) => [d.id, d.sermao, d.decisao, d.fim, d.inicio, d.evidencia]), tsv.map((d) => [d.id, d.sermao, d.decisao, d.fim, d.inicio, d.evidencia]));
+    assert.deepEqual(R.decisoes.map((d) => d.id), Array.from({ length: 263 }, (_, i) => `P${String(i + 1).padStart(3, '0')}`));
+    const k = {};
+    for (const d of R.decisoes) k[d.decisao] = (k[d.decisao] || 0) + 1;
+    assert.deepEqual(k, { separar: 40, juntar: 143, manter_v24: 4, ok: 72, mover_numero: 3, separar_num: 1 });
+    assert.deepEqual(R.resumo.por_decisao, { juntar: 143, separar: 40, separar_num: 1, mover_numero: 3, ok: 72, manter_v24: 4 });
+    for (const d of R.decisoes) {
+      assert.ok(d.evidencia.length > 10 && d.fim && d.inicio, `${d.id}: sem evidência ou âncora`);
+      assert.ok(d.pagina_1883_pdf || d.sinal === 'nao_alinhado', `${d.id}: sem página de 1883`);
+      assert.ok(!CAT.find((s) => s.codigo === d.sermao).inedito, `${d.id}: inédito`);
+    }
+    // nos 77 sermões de 1883: o conteúdo (sem espaços e sem cabeçalhos de parágrafo) e as notas são os da 1C3-02; os inéditos não mudam
+    const conteudo = (t) => t.replace(/^@paragrafo \d+$/gm, '').replace(/\s+/g, '');
+    const nPar = (t) => (t.match(/^@paragrafo \d+$/gm) || []).length;
+    const porSermao = {};
+    for (const d of R.decisoes) (porSermao[d.sermao] ||= []).push(d);
+    let antesT = 0, depoisT = 0;
+    for (const s of CAT) {
+      const agora = texto(s.codigo), antes = textoDepoisDe(s.codigo, '1C3-02');
+      assert.ok(antes !== null, `${s.codigo}: a camada se desfaz`);
+      assert.equal(conteudo(agora), conteudo(antes), `${s.codigo}: conteúdo mudou`);
+      assert.equal(agora.split('\n\n@nota').slice(1).join('\n\n@nota'), antes.split('\n\n@nota').slice(1).join('\n\n@nota'), `${s.codigo}: notas mudaram`);
+      assert.equal(agora.split('\n@paragrafo 1\n')[0], antes.split('\n@paragrafo 1\n')[0], `${s.codigo}: cabeçalho mudou`);
+      assert.deepEqual((agora.match(/^@paragrafo (\d+)$/gm) || []), Array.from({ length: nPar(agora) }, (_, i) => `@paragrafo ${i + 1}`), `${s.codigo}: numeração`);
+      assert.equal(s.paragrafos, nPar(agora), `${s.codigo}: catálogo`);
+      const ds = porSermao[s.codigo] || [];
+      const n = (x) => ds.filter((d) => d.decisao === x).length;
+      assert.equal(nPar(agora), nPar(antes) - n('juntar') + n('separar') + n('separar_num'), `${s.codigo}: parágrafos`);
+      const muda = ds.some((d) => ['juntar', 'separar', 'separar_num', 'mover_numero'].includes(d.decisao));
+      assert.equal(agora !== antes, muda, `${s.codigo}: mudou sem decisão, ou decisão sem mudança`);
+      assert.equal(R.itens.some((x) => x.codigo === s.codigo), muda, s.codigo);
+      assert.equal(s.revisao_1883?.registros?.includes('revisao-1883/paragrafos-1c3.json') ?? false, muda, `${s.codigo}: registro no catálogo`);
+      if (muda) {
+        assert.deepEqual(R.paragrafos[s.codigo], { antes: nPar(antes), depois: nPar(agora) }, s.codigo);
+        antesT += nPar(antes);
+        depoisT += nPar(agora);
+      }
+      // cada decisão no texto de agora: juntado é um parágrafo só; separado são dois; ok e V24 ficam como estavam
+      for (const d of ds) {
+        const junto = agora.includes(`${d.fim} ${d.inicio}`);
+        const quebra = new RegExp(`${esc(d.fim)}\\n\\n@paragrafo \\d+\\n${esc(d.inicio)}`).test(agora);
+        const eraQuebra = antes.includes(`${d.fim}\n\n@paragrafo ${d.paragrafo}\n${d.inicio}`);
+        if (d.decisao === 'juntar') assert.ok(junto && !quebra && eraQuebra, `${d.id}: juntar`);
+        else if (d.decisao === 'separar' || d.decisao === 'separar_num') assert.ok(quebra && !junto && !eraQuebra, `${d.id}: separar`);
+        else if (d.decisao === 'mover_numero') {
+          const num = d.fim.match(/ ?[IVX]+\. –$/)[0];
+          assert.ok(new RegExp(`${esc(d.fim.slice(0, -num.length))}\\n\\n@paragrafo \\d+\\n${esc(num.trim())} ${esc(d.inicio)}`).test(agora), `${d.id}: enumeração`);
+        } else assert.ok(quebra === eraQuebra && junto === !eraQuebra, `${d.id}: «${d.decisao}» mudou`);
+      }
+    }
+    assert.deepEqual([antesT, depoisT, Object.keys(R.paragrafos).length], [1305, 1203, 58]);
+    // as trocas da camada: só cabeçalho retirado (junção), cabeçalho posto (separação), número de parágrafo e enumeração deslocada
+    for (const x of R.itens) {
+      const ok = (/^\n\n@paragrafo \d+\n$/.test(x.antes) && x.depois === ' ') || (x.antes === ' ' && /^\n\n@paragrafo \d+\n$/.test(x.depois))
+        || (/^\d+$/.test(x.antes) && /^\d+$/.test(x.depois) && x.decisao === 'numeração')
+        || (/^ ?[IVX]+\. –$/.test(x.antes) && x.depois === '') || (x.antes === '' && /^[IVX]+\. – $/.test(x.depois));
+      assert.ok(ok, `${x.id}: troca fora do escopo ${JSON.stringify([x.antes, x.depois])}`);
+    }
+    // V24, v05: o «I. –» do fim do 2º parágrafo abre o 3º; «III. –» e «IV. –» também passam ao começo do seu parágrafo
+    const v05 = texto('v05');
+    assert.match(v05, /reconnaissance !\n\n@paragrafo 3\nI\. – Je dis donc, M\.F\./);
+    assert.match(v05, /la sensualité\.\n\n@paragrafo \d+\nIII\. – Cette passion/);
+    assert.match(v05, /leur endurcissement\.\n\n@paragrafo \d+\nIV\. – D’abord/);
+    assert.ok(!/reconnaissance ! I\. –|sensualité\.III\.|endurcissement\.IV\./.test(v05));
+    // V24: os itens de caixa v02-s020 e v10-s085 e «(Note du Saint.)» de v64 ficam como estão, com as suas quebras
+    assert.match(texto('v02'), /ce n’est plus de même :\n\n@paragrafo \d+\nLa brièveté de la vie/);
+    assert.match(texto('v10'), /ce chrétien menteur\.\n\n@paragrafo \d+\nVoyons sa foi/);
+    assert.match(texto('v64'), /Saint Jean\n\n@paragrafo \d+\n\(Note du Saint\.\)\n\n@paragrafo \d+\nChrysostome/);
+    // exceções: nas junções P007, P050 e P252 a maiúscula fica como está (1883 tem minúscula); registradas para o relatório final
+    for (const [c, trecho] of [['v02', 'plaisirs ; Il fait'], ['v06', 'le Sauveur : “ Voulez-vous'], ['v74', 'déchirants ? Hélas ! M.F., non']]) assert.ok(texto(c).includes(trecho), c);
+    assert.deepEqual(R.excecoes.map((e) => e.id), ['P007', 'P050', 'P252', 'P006', 'P071', 'P237 e P238']);
+    assert.deepEqual(R.observacoes.map((o) => o.sermao), ['v28', 'v29', 'v64']);
+    assert.ok(texto('v28').includes('En troisième lieu, dans ce monde') && texto('v29').includes('Oh ! que ce jour est consolant') && /^1\. – Avant que la croix/m.test(texto('v64')), 'observações sem mudança no texto');
+    // o complemento: 4 linhas recuadas não alinhadas vistas na imagem, uma separação (P263)
+    assert.equal(R.metodo.complemento_visto.length, 4);
+    assert.equal(R.decisoes.find((d) => d.id === 'P263').sinal, 'recuo_nao_alinhado');
+    const and = REG.etapas.etapa_1.subetapas['1C3'].tarefas.andamento.find((a) => a.tarefa === '1C3-03');
+    assert.match(and.estado, /^concluída/);
+    assert.equal(and.registro, 'revisao-1883/paragrafos-1c3.json');
   });
 });
