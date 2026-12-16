@@ -173,3 +173,6 @@ v20-s095	erro1883	.	marca da composição sem função na frase; o texto não te
 folha	058
 v21-s011	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «descendre..... Dans» (cinco pontos), o texto «descendre...»
 v21-s024	erro1883	.	marca da composição sem função na frase; o texto não tem sinal «les. fois» (ponto pequeno abaixo da linha)
+folha	059
+folha	060
+v21-s106	texto		1883 «joie ,» no fim da linha (vírgula afastada da palavra; o OCR 1 não a leu)
