@@ -63,8 +63,8 @@
    "erro1883": 61,
    "fora": 4,
    "ilegivel": 2,
-   "outra": 10,
-   "texto": 106
+   "outra": 9,
+   "texto": 107
   },
   "vistos_na_imagem": 1137,
   "sermoes": 22
@@ -16237,9 +16237,9 @@
     ]
    ],
    "folha": "p2-009",
-   "decisao": "outra",
-   "leitura_1883": "!..",
-   "nota": "1883 «incom- / préhensible !.. ô malheur» (exclamação e dois pontos); o texto «incompréhensible !... ô»",
+   "decisao": "texto",
+   "leitura_1883": "!…",
+   "nota": "reticências: mesma pontuação, forma tipográfica diferente: 1883 «incom- / préhensible !.. ô malheur» (exclamação e dois pontos), o texto «incompréhensible !... ô» (antes registrado como «outra»; harmonizado com o critério das reticências na revisão final da V13)",
    "vista_em": "imagem de 1883, folha de conferência p2-009 (V13, 2026-12-15)"
   },
   {

@@ -8,6 +8,7 @@ decisões. Não altera o texto de trabalho: a aplicação depende de autorizaç�
     python3 ferramentas/homilias/vianney/pontuacao_1883.py folhas TOMO SAIDA
     python3 ferramentas/homilias/vianney/pontuacao_1883.py decidir TOMO DECISOES.tsv
     python3 ferramentas/homilias/vianney/pontuacao_1883.py conferir
+    python3 ferramentas/homilias/vianney/pontuacao_1883.py caixa
 
 levantar  lê PASTA/lev-tN.json (levantamento_1883.py levantar N PASTA_OCR2 SAIDA PASTA/lev-tN.json, feito
           sobre o texto atual; o segundo OCR fica fora do repositório) e grava, para cada tomo,
@@ -30,10 +31,13 @@ decidir   grava as decisões da conferência na imagem. Linhas do TSV (separadas
           fora      não é pontuação (hífen, chamada, numeração, estrutura, palavra): fora da V13 (NOTA).
 conferir  confere os registros: os arquivos dos sermões são os do levantamento (nada aplicado), cada
           decisão é válida, e as contagens do resumo batem.
+caixa     grava revisao-1883/pontuacao-caixa.json: os itens a aplicar em que a palavra seguinte tem, no OCR 1,
+          caixa diferente da do texto (decisão do responsável antes da aplicação; V11 não restaura maiúsculas).
 """
 import hashlib
 import json
 import os
+import re
 import sys
 from collections import Counter, OrderedDict as O
 
@@ -270,6 +274,44 @@ def decidir(tomo, tsv):
         tomo, len(set(vistas)), r['vistos_na_imagem'], r['itens'], novos, r['por_decisao']))
 
 
+def palavra_seguinte(trecho):
+    t = (trecho or '').split()
+    return re.sub(r'^[«»“”"\'’(–—\-\s.,;:!?·…]+', '', t[-1]) if t else ''
+
+
+def caixa():
+    """Itens em que a pontuação de 1883 seria aplicada («1883» ou «outra») e a palavra seguinte tem, no OCR 1,
+    caixa diferente da do texto (ex.: «firmament ; à» no texto, «firmament. A» em 1883). A V11 não restaura
+    maiúsculas automaticamente: a lista vai ao relatório para decisão antes da aplicação. A caixa vem do OCR 1 e
+    deve ser conferida na imagem antes de qualquer mudança."""
+    itens = []
+    for tomo in TOMOS:
+        for i in ler(tomo)['itens']:
+            if i['decisao'] not in ('1883', 'outra'):
+                continue
+            a, b = palavra_seguinte(i['texto_de_trabalho']), palavra_seguinte(i['ocr1'])
+            if not a or not b or not a[0].isalpha() or not b[0].isalpha() or a[0].isupper() == b[0].isupper():
+                continue
+            itens.append(O([('tomo', tomo), ('id', i['id']), ('decisao', i['decisao']),
+                            ('sinal_no_texto', i['sinal']['texto']), ('sinal_de_1883', i['leitura_1883']),
+                            ('texto_de_trabalho', i['texto_de_trabalho']), ('ocr1', i['ocr1']),
+                            ('caixa_no_texto', 'maiúscula' if a[0].isupper() else 'minúscula'),
+                            ('caixa_no_ocr1', 'maiúscula' if b[0].isupper() else 'minúscula'),
+                            ('pagina_1883_pdf', i['pagina_1883_pdf'])]))
+    reg = O([('_leia', ['V13: itens em que a aplicação da pontuação de 1883 deixaria a palavra seguinte com caixa '
+                        'diferente da de 1883 (segundo o OCR 1; a confirmar na imagem). A V11 não restaura maiúsculas '
+                        'automaticamente; o tratamento destes itens depende de decisão do responsável antes da aplicação. '
+                        'Gerado por pontuacao_1883.py caixa; nada aplicado.']),
+             ('por_tomo', dict(Counter(str(i['tomo']) for i in itens))),
+             ('por_sentido', dict(Counter('%s no texto, %s em 1883' % (i['caixa_no_texto'], i['caixa_no_ocr1'])
+                                          for i in itens))),
+             ('itens', itens)])
+    with open(os.path.join(RV, 'pontuacao-caixa.json'), 'w', encoding='utf-8') as f:
+        json.dump(reg, f, ensure_ascii=False, indent=1)
+        f.write('\n')
+    print('itens: %d %s %s' % (len(itens), reg['por_tomo'], reg['por_sentido']))
+
+
 def conferir():
     erros, linhas = [], []
     for tomo in TOMOS:
@@ -320,5 +362,7 @@ if __name__ == '__main__':
         decidir(int(sys.argv[2]), sys.argv[3])
     elif cmd == 'conferir':
         sys.exit(0 if conferir() else 1)
+    elif cmd == 'caixa':
+        caixa()
     else:
         print(__doc__)
