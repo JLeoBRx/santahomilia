@@ -118,3 +118,50 @@ v35-s038	texto		reticências: mesma pontuação, forma tipográfica diferente: 1
 v35-s040	texto
 v35-s046	texto
 v35-s053	texto
+folha	021
+v35-s060	texto
+v35-s063	texto
+v36-s003	texto
+v36-s015	erro1883	.	ponto solto baixo entre «votre» e «fille» («votre . fille qui perd»): marca da composição sem função na frase; o texto não tem sinal
+v36-s017	texto
+v36-s027	erro1883	.,	1883 «maintenant', parce»: marca solta alta (traço e ponto) entre «maintenant» e a vírgula, sem função na frase; o texto tem «,»
+folha	022
+v36-s032	erro1883	.	ponto solto à meia altura entre «lui-même» e «en» («lui-même·en fait l’éloge»): marca da composição sem função na frase; o texto não tem sinal
+v37-s009	erro1883	.	ponto solto baixo entre «par» e «le» («par. le Baptême»): marca da composição sem função na frase; o texto não tem sinal
+v37-s010	erro1883	.	ponto solto baixo entre «aussi» e «coupables» («aussi. coupables»): marca da composição sem função na frase; o texto não tem sinal
+v37-s012	texto		1883 «cela ,» no fim da linha: vírgula impressa um pouco acima da linha de base; o texto tem «,»
+v37-s015	texto
+v37-s016	texto
+v37-s021	erro1883	.:	1883 «dit. : « C’est»: ponto pequeno solto abaixo do «t», antes dos dois-pontos, marca da composição sem função; o texto tem «:»
+v37-s022	texto
+v37-s023	texto
+folha	023
+v37-s028	1883		1883 «était ;) ce saint»: o ponto e vírgula fica dentro do parêntese; o texto «était), ce»
+v37-s029	texto
+v37-s031	texto		1883 «bien mieux / perdre, si»: não há vírgula depois de «mieux»; a vírgula do OCR 1 está depois de «perdre»; o texto não tem sinal
+v37-s034	fora		hífen de composição de «tarderas-tu» no fim da linha, que o OCR 1 leu como vírgula; não é pontuação
+v37-s043	outra	....,	1883 «tant...., / sans mentir» (reticências de quatro pontos e vírgula); o texto tem só «,»
+v37-s048	texto		1883 «disant·» no fim da linha: ponto final deslocado para o meio da linha; o texto tem «.»
+v37-s049	texto
+v38-s006	texto
+folha	024
+v38-s013	texto		1883 «maudits !» no fim da linha: ponto de exclamação impresso um pouco abaixo da linha; o texto tem «!»
+v38-s018	texto
+v38-s019	erro1883	,.	1883 «maintenant,. M. F.»: vírgula seguida de um ponto solto baixo, marca da composição sem função na frase; o texto tem «,»
+v38-s022	erro1883	.	ponto solto baixo entre «il» e «prend» («il.prend»): marca da composição sem função na frase; o texto não tem sinal
+v38-s023	texto
+v38-s033	texto
+v38-s035	texto		1883 «prochain,» no fim da linha: vírgula impressa um pouco acima da linha de base; o texto tem «,»
+v38-s042	erro1883	.	ponto solto baixo entre «prier» e «le» («de prier. le»): marca da composição sem função na frase; o texto não tem sinal
+v38-s047	texto
+folha	025
+v38-s051	texto
+v38-s052	fora		hífen de composição de «coupez-le» (1883 «coupez-le»; o texto «coupez -le», com espaço); questão de hífen e espaçamento, não de pontuação
+v39-s001	texto
+v39-s004	texto
+v39-s007	texto
+v39-s011	texto
+v39-s021	texto
+v39-s022	texto
+v39-s024	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «personne..... Hélas !» (cinco pontos), o texto «personne .... Hélas»
+v39-s031	texto
