@@ -1,0 +1,37 @@
+# V13, tomo 2: decisões da conferência na imagem de 1883 (pontuacao_1883.py decidir 2 este-arquivo)
+# linha «folha NNN»: folha vista, os itens dela sem linha própria ficam «1883» (a imagem mostra o sinal do OCR 1)
+folha	001
+v23-s008	texto
+v23-s011	erro1883	.	ponto solto baixo entre «vous» e «n’avez» («que vous. n’avez pas voulu»): marca da composição sem função na frase; o texto não tem sinal
+v23-s015	erro1883	.	ponto pequeno abaixo da linha entre «voici» e «la» («En voici . la raison»): marca da composição sem função na frase; o texto não tem sinal
+v23-s030	outra	:	1883 «mort : que signifie cela» (dois-pontos); o texto não tem sinal
+v23-s037	texto
+folha	002
+v23-s042	erro1883	,	marca baixa em forma de vírgula colada a «leur» («pas leur,faire faire un sacrilège»): marca da composição sem função na frase; o texto não tem sinal
+v23-s048	erro1883	.	ponto solto baixo antes de «démon» («le .démon»): marca da composição sem função na frase; o texto não tem sinal
+v23-s056	erro1883	.	ponto solto baixo depois de «jeune» («un jeune. homme»): marca da composição sem função na frase; o texto não tem sinal
+v24-s001	outra	.	1883 «persévérance·» no fim do parágrafo: ponto final deslocado para o meio da linha; o parágrafo seguinte começa por «Mais», sem travessão; o texto tem «. -»
+v24-s010	outra	;	1883 «faites ,· et»: ponto e vírgula com o ponto superior deslocado para a direita da vírgula; o texto tem «,»
+folha	003
+v24-s030	erro1883	.	ponto solto baixo depois de «sur» («sur. son peuple»): marca da composição sem função na frase; o texto não tem sinal
+v24-s034	fora		hífen de composição de «s’écrie-t-il», que o OCR 1 leu como travessão; não é pontuação
+v24-s035	erro1883	.	ponto solto baixo entre «a» e «peu» («en a.peu qui»): marca da composição sem função na frase; o texto não tem sinal
+v24-s037	erro1883	,.	1883 «(savez),. leur»: vírgula seguida de um ponto solto baixo, marca da composição sem função na frase; o texto tem «,»
+v24-s038	texto
+v24-s039	erro1883	,	marca baixa em forma de vírgula colada a «vous» («pour ,vous le faire»): marca da composição sem função na frase; o texto não tem sinal
+v24-s040	texto
+v24-s045	erro1883	.	ponto solto baixo antes de «en» («confiance .en Dieu»): marca da composição sem função na frase; o texto não tem sinal
+v24-s060	erro1883	.	ponto solto baixo depois de «moins» («si du moins. j’étais mort»): marca da composição sem função na frase; o texto não tem sinal
+folha	004
+v24-s061	erro1883	,.	1883 «tout,.vous»: vírgula seguida de um ponto solto baixo, marca da composição sem função na frase; o texto tem «,»
+v24-s067	texto
+v24-s070	erro1883	∅	1883 não tem sinal entre «cheval» (itálico) e «D’abord», que começa frase com maiúscula: falta o ponto final, erro evidente; o texto tem «.»
+v25-s010	erro1883	.	1883 «presque.» no fim da linha, no meio da frase («au désespoir, presque. / jusqu’à vouloir»): o sinal está impresso como ponto, talvez vírgula de cauda apagada; a frase continua; o texto não tem sinal
+v25-s011	texto
+v25-s018	texto
+folha	005
+v25-s026	texto
+v26-s001	texto		1883 «cela,» no fim da linha: vírgula impressa um pouco acima da linha de base; o texto tem «,»
+v26-s002	texto
+v26-s007	texto
+v26-s013	erro1883	.	ponto solto baixo depois de «abandonne» («vous aban- / donne. à votre aveuglement»): marca da composição sem função na frase; o texto não tem sinal
