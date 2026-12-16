@@ -63,3 +63,40 @@ v49-s029	texto
 v50-s005	texto
 v50-s008	erro1883	.	ponto solto baixo entre «si» e «nous» («si.nous»): marca da composição sem função na frase; o texto não tem sinal
 v50-s009	texto
+folha	007
+v50-s021	erro1883	.	ponto solto baixo entre «place» e «pour» («place .pour»): marca da composição sem função na frase; o texto não tem sinal
+v50-s023	texto
+v50-s028	texto
+v50-s030	erro1883	.	ponto solto baixo entre «ne» e «pas» («ne. pas»): marca da composição sem função na frase; o texto não tem sinal
+v50-s033	erro1883	.	ponto solto baixo entre «se» e «corrigeront» («se .corrigeront»): marca da composição sem função na frase; o texto não tem sinal
+v50-s034	outra	.....	1883 «larmes.....» (reticências, cinco pontos) onde o texto tem «.»
+v50-s036	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «seulement.....» (cinco pontos), o texto «seulement...»
+v50-s038	erro1883	.	marca solta a meia altura entre «alors» e «ils» («alors.ils», ponto ou traço curto): marca da composição sem função na frase; o texto não tem sinal
+v50-s049	erro1883	.	ponto solto baixo dentro de «c’est» («c’.est»): marca da composição sem função na frase; o texto não tem sinal
+folha	008
+v51-s005	texto
+v51-s016	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «ceux-là!.....» (cinco pontos), o texto «là !...»
+v51-s020	texto
+v51-s024	texto
+v51-s027	texto
+folha	009
+v52-s005	texto
+v52-s007	texto
+v52-s017	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «rien.....» (cinco pontos), o texto «rien....»
+v52-s018	texto
+v52-s033	erro1883	.	ponto solto baixo entre «de» e «Jésus-Christ» («de . Jésus-Christ»): marca da composição sem função na frase; o texto não tem sinal
+v52-s035	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «Marin (1).....», o texto «Marin[^23] .....»
+folha	010
+v52-s050	texto
+v53-s001	texto
+v53-s009	texto
+v53-s012	texto
+v53-s016	texto
+v53-s017	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «humaines!..» (dois pontos), o texto «humaines !...»
+v53-s019	texto
+folha	011
+v53-s025	erro1883	.	ponto solto a meia altura depois de «ne» no fim da linha («Il ne · / tient»): marca da composição sem função na frase; o texto não tem sinal
+v53-s026	texto
+v53-s030	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «fâché.....» (cinco pontos), o texto «fâché...»
+v54-s009	texto
+v54-s015	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «intéressant.....» (cinco pontos), o texto «intéressant...»
