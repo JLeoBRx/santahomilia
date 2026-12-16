@@ -1496,7 +1496,15 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.deepEqual(achados, []);
     // medida refeita (982 -> 980), catálogo e auditoria com a correção; a linha @conferencia não mudou
     assert.equal(ler('revisao-1883/medida-tomo4.json').refeita.diferencas_antes_da_correcao, 982);
-    assert.deepEqual(ler('revisao-1883/auditoria-tomo4.json').correcoes_posteriores.map((x) => [x.tarefa, x.registro, x.trocas]), [['1C2-15', 'revisao-1883/registro-tomo4-e.json', 8], ['1C2-16', 'revisao-1883/linha-conferencia-tomo4.json', 16], ['V13', 'revisao-1883/pontuacao-aplicacao-tomo4.json', 395], ['V13-doc', 'revisao-1883/linha-conferencia-v13.json', 16]]);
+    // as camadas posteriores à V13 entram na auditoria em ordem, cada uma com as suas trocas no tomo 4 (V13-doc: 16 linhas
+    // @conferencia; 1C3-02: nenhuma, só v19 e v36); a auditoria do tomo 4 tem de estar refeita depois de cada camada
+    const T4 = Array.from({ length: 22 }, (_, i) => `v${64 + i}`);
+    const doTomo4 = (c) => c.itens.filter((x) => T4.includes(x.codigo)).length;
+    assert.equal(doTomo4(CAMADAS.find((c) => c.id === 'V13-doc')), 16);
+    if (CAMADAS.some((c) => c.id === '1C3-02')) assert.equal(doTomo4(CAMADAS.find((c) => c.id === '1C3-02')), 0);
+    assert.deepEqual(ler('revisao-1883/auditoria-tomo4.json').correcoes_posteriores.map((x) => [x.tarefa, x.registro, x.trocas]),
+      [['1C2-15', 'revisao-1883/registro-tomo4-e.json', 8], ['1C2-16', 'revisao-1883/linha-conferencia-tomo4.json', 16], ['V13', 'revisao-1883/pontuacao-aplicacao-tomo4.json', 395],
+        ...CAMADAS.map((c) => [c.id, c.registro, doTomo4(c)])]);
     for (let n = 64; n <= 79; n++) assert.ok(CAT.find((x) => x.codigo === `v${n}`).revisao_1883.registros.includes('revisao-1883/registro-tomo4-e.json'), `v${n}`);
     for (let n = 64; n <= 79; n++) assert.match(texto(`v${n}`), /^@conferencia revisto pela edição de 1883 \(tarefas 1C2-03 a 1C2-12; algarismos no lugar de letras corrigidos na 1C2-15\)/m, `v${n}`);
   });
