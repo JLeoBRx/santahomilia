@@ -16,3 +16,13 @@ folha	004
 folha	005
 v02-s011	erro1883	.	ponto solto baixo depois de «enfin» («enfin. mourant dans»): marca da composição sem função na frase; o texto não tem sinal
 v02-s037	erro1883	!-	1883 «Ciel ! -quel malheur»: o ponto de exclamação é sinal de 1883 (o mesmo do texto); o traço curto à meia altura colado a «quel» é marca da composição sem função
+folha	006
+v02-s058	erro1883	.	marca solta baixa e miúda entre «ici» e «dans» («ici .dans votre enfance»), que o OCR 1 leu como dois-pontos: marca da composição sem função na frase; o texto não tem sinal
+v02-s079	texto
+folha	007
+folha	008
+v02-s131	texto
+folha	009
+v03-s018	texto
+folha	010
+v03-s058	texto		1883 «l’Évangile· / Nous y lisons»: ponto final um pouco acima da linha de base, que o OCR 1 não leu; é o sinal do texto
