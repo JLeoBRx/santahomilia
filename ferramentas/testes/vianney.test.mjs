@@ -45,12 +45,33 @@ const NOTAS_RENUMERADAS = new Set((fs.existsSync(path.join(V, 'revisao-1883', 'r
   ? ler('revisao-1883/registro-notas-tomo4.json').alteracoes.filter((a) => a.tipo === 'inclusão').map((a) => a.sermao) : [])
   .concat(fs.existsSync(path.join(V, 'revisao-1883', 'registro-chamadas-tomo4.json'))
     ? Object.entries(ler('revisao-1883/registro-chamadas-tomo4.json').renumeracao).filter(([, m]) => Object.keys(m).length).map(([c]) => c) : []));
-const noTextoComRevisoes = (cod, trecho) => {
+// V13 (pontuação), aplicação autorizada em 2026-12-16: as trocas de pontuacao-aplicacao-tomoN.json. Desfeitas, da última para a
+// primeira, devolvem o texto do levantamento da V13 (o teste da V13 confere isso e que cada troca muda só a pontuação registrada).
+// Um trecho registrado antes da V13 continua no texto se estiver no texto de agora ou no de antes da V13.
+const V13AP = [1, 2, 3, 4].filter((t) => fs.existsSync(path.join(V, 'revisao-1883', `pontuacao-aplicacao-tomo${t}.json`)))
+  .map((t) => ler(`revisao-1883/pontuacao-aplicacao-tomo${t}.json`));
+const desfazerV13 = (t, itens) => {
+  for (const x of [...itens].sort((a, b) => b.posicao_depois - a.posicao_depois)) {
+    const p = x.posicao_depois;
+    if (t.slice(p, p + x.depois.length) !== x.depois) return null;
+    t = t.slice(0, p) + x.antes + t.slice(p + x.depois.length);
+  }
+  return t;
+};
+const ANTES_V13 = new Map();
+const textoAntesDaV13 = (cod) => {
+  if (!ANTES_V13.has(cod)) ANTES_V13.set(cod, desfazerV13(texto(cod), V13AP.flatMap((r) => r.itens).filter((x) => x.codigo === cod)));
+  return ANTES_V13.get(cod);
+};
+const noTextoOuAntesDaV13 = (cod, trecho) => texto(cod).includes(trecho) || (textoAntesDaV13(cod) ?? '').includes(trecho);
+const noTextoComRevisoes = (cod, trecho) => noTextoComRevisoesEm(cod, trecho, texto(cod))
+  || (textoAntesDaV13(cod) !== texto(cod) && noTextoComRevisoesEm(cod, trecho, textoAntesDaV13(cod) ?? ''));
+const noTextoComRevisoesEm = (cod, trecho, txt) => {
   const sem_numero = (x) => {
     if (RENUMERADOS.has(cod)) x = x.replace(/@paragrafo \d+/g, '@paragrafo #');
     return NOTAS_RENUMERADAS.has(cod) ? x.replace(/\[\^\d+\]/g, '[^#]') : x;
   };
-  const t = sem_numero(texto(cod).replace(/\n/g, ' '));
+  const t = sem_numero(txt.replace(/\n/g, ' '));
   const s = sem_numero(trecho.replace(/\n/g, ' '));
   if (t.includes(s)) return true;
   for (const r of REVISOES_POSTERIORES.filter((x) => x.codigo === cod)) {
@@ -242,8 +263,8 @@ describe('Vianney, Etapa 1: catálogo e texto francês', () => {
           // itens cuja pontuação foi corrigida depois (opção 1, pontuacao-1883.json): só a pontuação difere
           const pos = PONT.filter((c) => c.item_v11 === it.id);
           if (pos.length) {
-            for (const c of pos) assert.ok(texto(it.sermao).includes(c.depois), `${it.id}: correção de pontuação ${c.id}`);
-            assert.ok(semPont(texto(it.sermao)).includes(semPont(it.depois)), `${it.id}: trecho não aplicado`);
+            for (const c of pos) assert.ok(noTextoOuAntesDaV13(it.sermao, c.depois), `${it.id}: correção de pontuação ${c.id}`);
+            assert.ok(semPont(texto(it.sermao)).includes(semPont(it.depois)) || semPont(textoAntesDaV13(it.sermao) ?? '').includes(semPont(it.depois)), `${it.id}: trecho não aplicado`);
           } else assert.ok(noTextoComRevisoes(it.sermao, it.depois), `${it.id}: trecho não aplicado`);
         }
         if (it.acao === 'A') assert.equal(it.depois.replace(/[()]/g, ''), it.antes.replace(/[()]/g, ''), `${it.id}: muda mais que parênteses`);
@@ -275,11 +296,13 @@ describe('Vianney, Etapa 1: catálogo e texto francês', () => {
     assert.deepEqual(duvida, []);
     // decisão do responsável (11/12/2026, opção b): o sinal sem par como 1883 o imprime, com nota do projeto
     assert.deepEqual(semPar.sort(), ['v23-p012', 'v26-p009', 'v45-p022', 'v48-p025']);
-    assert.match(texto('v23'), /de Dieu, \(\[\^\d+\]et de suivre le chemin/);
+    // o «(» sem par de 1883 continua; a vírgula depois de «suivre» é de 1883 (V13, v23-s020, p. 12)
+    assert.match(texto('v23'), /de Dieu, \(\[\^\d+\]et de suivre,? le chemin/);
     assert.match(texto('v45'), /plus d’\)\[\^\d+\] un an, sans vous confesser/);
     assert.match(texto('v26'), /\(nous le verrons\) au jardin/);
     // exemplos conferidos na imagem; o aparte de v50 também fica (não se retiram parênteses por parecerem do autor)
-    assert.match(texto('v51'), /Charles-Quint, \(mourut\)\. Comme on/);
+    // a vírgula antes do parêntese é pontuação de fora, da V13: 1883 não a tem (v51-s018, p. 161)
+    assert.match(texto('v51'), /Charles-Quint,? \(mourut\)\. Comme on/);
     assert.match(texto('v51'), /Ils \(lui\) dirent/);
     assert.match(texto('v01'), /malheur \(à moi\.\) Une pierre/);
     assert.match(texto('v50'), /\(ou du moins ils doivent savoir\)/);
@@ -629,8 +652,9 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
       assert.equal(RB.filter((r) => r.antes !== r.depois).length, 83);
       assert.ok(RB.filter((r) => r.antes === r.depois).every((r) => ['M', 'R'].includes(r.acao)));
       // cada troca está no texto; os mantidos e o reservado continuam como estavam
+      // (no texto revisto pela 1C2: a pontuação que a V13 mudou depois confere-se no teste da V13)
       for (const r of RB) {
-        const t = texto(r.codigo).replace(/\n/g, ' ');
+        const t = (textoAntesDaV13(r.codigo) ?? '').replace(/\n/g, ' ');
         if (r.antes !== r.depois) assert.ok(noTextoComRevisoes(r.codigo, r.depois), `${r.id}: troca no texto`);
         else if (r.acao === 'R' && APLICADA_1C2_07() && r.id === 'v76-b016') assert.ok(t.includes(LEV.get(r.id).contexto[0].slice(-25) + 'ô'), `${r.id}: aplicado na 1C2-07`);
         else assert.ok(t.includes(LEV.get(r.id).contexto[0].slice(-25) + r.antes), `${r.id}: mantido intacto`);
@@ -1218,13 +1242,15 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
       if (a === d) assert.ok(!M.fora_da_contagem.mudancas[k], k);
       else assert.ok(M.fora_da_contagem.mudancas[k]?.explicacao && M.fora_da_contagem.mudancas[k].antes === a && M.fora_da_contagem.mudancas[k].depois === d, `${k}: mudança sem explicação`);
     }
-    // os parênteses da V11 continuam no texto (5 trechos mudados por decisões posteriores, com o trecho de agora)
+    // os parênteses da V11 continuam no texto (5 trechos mudados por decisões posteriores, com o trecho de agora);
+    // a medida é do texto revisto pela 1C2: sem as trocas da V13 (pontuação de fora dos parênteses, que a V11 deixou para ela)
     const P = ler('revisao-1883/parenteses-tomo4.json').itens.filter((i) => ['A', 'P'].includes(i.acao) && i.depois);
     assert.equal(M.parenteses_V11.registrados, P.length);
     const mudados = new Map(M.parenteses_V11.trecho_mudado_por_decisao_posterior.map((m) => [m.id, m]));
     for (const i of P) {
-      if (texto(i.sermao).includes(i.depois)) assert.ok(!mudados.has(i.id), i.id);
-      else assert.ok(mudados.get(i.id) && texto(i.sermao).includes(mudados.get(i.id).agora) && /[()]/.test(mudados.get(i.id).agora), `${i.id}: parêntese da V11 fora do texto`);
+      const t1c2 = textoAntesDaV13(i.sermao) ?? '';
+      if (t1c2.includes(i.depois)) assert.ok(!mudados.has(i.id), i.id);
+      else assert.ok(mudados.get(i.id) && t1c2.includes(mudados.get(i.id).agora) && /[()]/.test(mudados.get(i.id).agora), `${i.id}: parêntese da V11 fora do texto`);
     }
     assert.equal(M.parenteses_V11.trecho_igual + mudados.size, P.length);
     // por sermão
@@ -1440,7 +1466,7 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.deepEqual(achados, []);
     // medida refeita (982 -> 980), catálogo e auditoria com a correção; a linha @conferencia não mudou
     assert.equal(ler('revisao-1883/medida-tomo4.json').refeita.diferencas_antes_da_correcao, 982);
-    assert.deepEqual(ler('revisao-1883/auditoria-tomo4.json').correcoes_posteriores.map((x) => [x.tarefa, x.registro, x.trocas]), [['1C2-15', 'revisao-1883/registro-tomo4-e.json', 8], ['1C2-16', 'revisao-1883/linha-conferencia-tomo4.json', 16]]);
+    assert.deepEqual(ler('revisao-1883/auditoria-tomo4.json').correcoes_posteriores.map((x) => [x.tarefa, x.registro, x.trocas]), [['1C2-15', 'revisao-1883/registro-tomo4-e.json', 8], ['1C2-16', 'revisao-1883/linha-conferencia-tomo4.json', 16], ['V13', 'revisao-1883/pontuacao-aplicacao-tomo4.json', 395]]);
     for (let n = 64; n <= 79; n++) assert.ok(CAT.find((x) => x.codigo === `v${n}`).revisao_1883.registros.includes('revisao-1883/registro-tomo4-e.json'), `v${n}`);
     for (let n = 64; n <= 79; n++) assert.match(texto(`v${n}`), /^@conferencia revisto pela edição de 1883 \(tarefas 1C2-03 a 1C2-12; algarismos no lugar de letras corrigidos na 1C2-15\)/m, `v${n}`);
   });
@@ -1539,7 +1565,7 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.ok(!indice.homilias.some((h) => /vianney/i.test(h.obra || '') || /vianney/i.test(h.id)), 'nenhum sermão de Vianney no índice do site');
   });
 
-  test('V13 (levantamento e conferência): os quatro tomos vistos na imagem, decisões válidas, nada aplicado', () => {
+  test('V13 (levantamento e conferência): os quatro tomos vistos na imagem, decisões válidas', () => {
     const DEC = ['1883', 'texto', 'outra', 'erro1883', 'ilegivel', 'fora'];
     const PP = REG.etapas.etapa_1.passada_de_pontuacao;
     let reais = 0;
@@ -1555,20 +1581,111 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
         if (['fora', 'erro1883', 'ilegivel'].includes(i.decisao)) assert.ok(i.nota, i.id);
         conta[i.decisao]++;
       }
-      // nada aplicado: os sermões são os do levantamento
-      for (const [cod, h] of Object.entries(R.sha256_texto)) assert.equal(crypto.createHash('sha256').update(texto(cod)).digest('hex'), h, `${cod}: mudou depois do levantamento`);
+      // sem aplicação neste tomo, os sermões são os do levantamento (com aplicação: o teste seguinte)
+      if (!fs.existsSync(path.join(V, 'revisao-1883', `pontuacao-aplicacao-tomo${t}.json`))) {
+        for (const [cod, h] of Object.entries(R.sha256_texto)) assert.equal(crypto.createHash('sha256').update(texto(cod)).digest('hex'), h, `${cod}: mudou depois do levantamento`);
+      }
       const esperado = PP.levantamento_e_conferencia.por_tomo[String(t)];
       assert.equal(R.itens.length, esperado.itens, `tomo ${t}`);
       for (const d of DEC) assert.equal(conta[d], esperado[d], `tomo ${t} ${d}`);
       reais += conta['1883'] + conta.outra;
     }
     assert.equal(reais, PP.levantamento_e_conferencia.diferencas_reais_a_aplicar_se_autorizado);
-    assert.match(PP.estado, /aplicação não autorizada$/);
-    assert.equal(REG.decisoes.find((d) => d.id === 'V13').estado, 'decidida, não aplicada');
     // o v77-s018 reservado da 1C2 não entra na V13 (o id da V13 com o mesmo nome é outro trecho)
     assert.ok(!ler('revisao-1883/pontuacao-tomo4.json').itens.some((i) => i.texto_de_trabalho.includes('voisin')));
     const CX = ler('revisao-1883/pontuacao-caixa.json');
     assert.equal(CX.itens.length, 229);
     for (const i of CX.itens) assert.ok(['1883', 'outra'].includes(i.decisao) && i.caixa_no_texto !== i.caixa_no_ocr1, i.id);
+  });
+
+  test('V13 (aplicação): só as trocas registradas, só pontuação; «texto», ilegíveis, «fora», V5, chamadas, palavras e estrutura intactos', () => {
+    const PP = REG.etapas.etapa_1.passada_de_pontuacao;
+    const tsv = (f) => new Map(fs.readFileSync(path.join(V, 'revisao-1883', f), 'utf8').split('\n')
+      .filter((l) => l.trim() && !l.startsWith('#')).map((l) => { const c = l.split('\t'); return [c[0], c.slice(1)]; }));
+    const CXC = tsv('pontuacao-caixa-conferencia.tsv'), RC = tsv('pontuacao-reconferencia.tsv');
+    // a conferência da caixa cobre os 229 itens; a reconferência só tem decisões «1883» do padrão da folha
+    assert.deepEqual([...CXC.keys()].sort(), ler('revisao-1883/pontuacao-caixa.json').itens.map((i) => i.id).sort());
+    for (const [id, [res, , letra, nota]] of CXC) assert.ok(['confirmada', 'nao_aplicada'].includes(res) && [...letra].length === 1 && nota, id);
+    for (const [id, [res, visto, nota]] of RC) assert.ok(['confirma', 'errado', 'duvida'].includes(res) && visto && nota, id);
+    const LETRAS = /[A-Za-zÀ-ÖØ-öø-ÿŒœÆæ]+|\d+/g;
+    const tira = (x) => x.replace(/[,;:.!?…–—\-\s]/g, '');
+    const sha = (x) => crypto.createHash('sha256').update(x).digest('hex');
+    const semAcento = (x) => x.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+    let aplicados = 0, nao = 0, aplicadosTomos = 0;
+    for (const t of [1, 2, 3, 4]) {
+      const f = path.join(V, 'revisao-1883', `pontuacao-aplicacao-tomo${t}.json`);
+      if (!fs.existsSync(f)) continue;
+      aplicadosTomos++;
+      const R = ler(`revisao-1883/pontuacao-tomo${t}.json`), A = ler(`revisao-1883/pontuacao-aplicacao-tomo${t}.json`);
+      const por = new Map(R.itens.map((i) => [i.id, i]));
+      assert.deepEqual(A.sha256_antes, R.sha256_texto, `tomo ${t}: o texto de antes é o do levantamento`);
+      // cada item «1883»/«outra» está aplicado ou na lista de não aplicados; V5 e os intactos, cada um na sua lista
+      const ids = (d) => R.itens.filter((i) => d.includes(i.decisao)).map((i) => i.id).sort();
+      assert.deepEqual([...A.itens.map((x) => x.id), ...A.nao_aplicados.map((x) => x.id)].sort(), ids(['1883', 'outra']), `tomo ${t}`);
+      assert.deepEqual(A.mantidos_v5.map((x) => x.id).sort(), ids(['erro1883']), `tomo ${t}: V5`);
+      for (const d of ['texto', 'ilegivel', 'fora']) assert.deepEqual([...A.intactos[d]].sort(), ids([d]), `tomo ${t}: ${d}`);
+      for (const x of A.mantidos_v5) {
+        const i = por.get(x.id);
+        assert.ok(x.impresso_em_1883 === i.leitura_1883 && x.sinal_mantido_no_texto === i.sinal.texto && /^V5: erro evidente de 1883/.test(x.motivo) && x.pagina_1883_pdf.length, x.id);
+      }
+      // não aplicados: caixa não aplicável na conferência, ou decisão que a reconferência não confirmou
+      for (const x of A.nao_aplicados) {
+        assert.ok(CXC.get(x.id)?.[0] === 'nao_aplicada' || ['errado', 'duvida'].includes(RC.get(x.id)?.[0]), `${x.id}: não aplicado sem motivo registrado`);
+        assert.ok(x.motivo && x.leitura_atual === por.get(x.id).texto_de_trabalho, x.id);
+      }
+      for (const x of A.itens) {
+        const i = por.get(x.id);
+        assert.ok(!['errado', 'duvida'].includes(RC.get(x.id)?.[0]) && CXC.get(x.id)?.[0] !== 'nao_aplicada', `${x.id}: aplicado contra a conferência`);
+        // o «antes» é o trecho do levantamento (com a letra nova, quando a palavra é dividida com o item anterior)
+        assert.equal(x.primeira_letra ? x.primeira_letra.letra_no_texto + x.antes.slice(1) : x.antes, i.texto_de_trabalho, x.id);
+        // só pontuação: sem sinais, travessões e espaços, «antes» e «depois» são iguais, salvo a letra conferida da caixa
+        let a = tira(x.antes), d = tira(x.depois);
+        if (x.caixa) {
+          assert.ok(CXC.get(x.id)?.[0] === 'confirmada' && CXC.get(x.id)[2] === x.caixa.letra_em_1883, `${x.id}: letra conferida`);
+          assert.equal(semAcento(x.caixa.letra_em_1883)[0], semAcento(x.caixa.letra_no_texto)[0], x.id);
+          const ws = [...x.antes.replace(/\[\^[^\]]+\]/g, (m) => ' '.repeat(m.length)).matchAll(LETRAS)];
+          const k = tira(x.antes.slice(0, ws[ws.length - 1].index)).length;
+          a = a.slice(0, k) + x.caixa.letra_em_1883 + a.slice(k + 1);
+        } else assert.ok(!CXC.has(x.id), `${x.id}: item de caixa sem a conferência`);
+        assert.equal(d, a, `${x.id}: a troca mexe em algo além da pontuação`);
+        // reticências na forma do texto: três pontos (ou «…»), nunca dois ou quatro e mais
+        assert.ok(!/(^|[^.])\.\.(?!\.)|\.{4,}/.test(x.depois.replace(/F\.\.|etc\.\./g, '')), `${x.id}: reticências fora do critério`);
+      }
+      for (const cod of Object.keys(R.sha256_texto)) {
+        const agora = texto(cod), its = A.itens.filter((x) => x.codigo === cod);
+        assert.equal(sha(agora), A.sha256_depois[cod], `${cod}: o arquivo mudou depois da aplicação`);
+        const antes = desfazerV13(agora, its);
+        assert.ok(antes !== null && sha(antes) === R.sha256_texto[cod], `${cod}: desfeitas as trocas, não volta o texto do levantamento`);
+        // limites: chamadas de nota, linhas de estrutura (@) e a sequência de palavras (sem caixa e acento) iguais
+        assert.deepEqual(agora.match(/\[\^[^\]]+\]/g), antes.match(/\[\^[^\]]+\]/g), `${cod}: chamadas`);
+        assert.deepEqual(agora.split('\n').filter((l) => l.startsWith('@')), antes.split('\n').filter((l) => l.startsWith('@')), `${cod}: estrutura`);
+        assert.equal(agora.split('\n\n').length, antes.split('\n\n').length, `${cod}: blocos`);
+        const pal = (x) => (x.match(LETRAS) || []);
+        const pa = pal(antes), pd = pal(agora);
+        assert.deepEqual(pd.map(semAcento), pa.map(semAcento), `${cod}: palavras`);
+        const mudadas = pd.filter((w, k) => w !== pa[k]).length;
+        assert.equal(mudadas, its.filter((x) => x.caixa && x.caixa.muda).length, `${cod}: só as letras da caixa mudam`);
+        // os itens não aplicados, V5, «texto», ilegíveis e «fora» continuam no texto como estavam (no lugar do levantamento)
+        const ant = antes.replace(/\n/g, ' '), ago = agora.replace(/\n/g, ' ');
+        for (const i of R.itens.filter((i) => i.sermao === cod && !A.itens.some((x) => x.id === i.id))) {
+          const alvo = i.contexto[0] + i.texto_de_trabalho.replace(/\n/g, ' ') + i.contexto[1];
+          const p = ant.indexOf(alvo) + i.contexto[0].length;
+          assert.ok(ant.indexOf(alvo) >= 0, `${i.id}: fora do levantamento`);
+          const desloc = its.filter((x) => x.posicao_antes < p).reduce((s, x) => s + x.depois.length - x.antes.length, 0);
+          assert.equal(ago.slice(p + desloc, p + desloc + i.texto_de_trabalho.length), i.texto_de_trabalho.replace(/\n/g, ' '), `${i.id}: ${i.decisao} mudou`);
+        }
+      }
+      aplicados += A.itens.length;
+      nao += A.nao_aplicados.length;
+    }
+    if (aplicadosTomos === 4) {
+      assert.equal(aplicados + nao, PP.levantamento_e_conferencia.diferencas_reais_a_aplicar_se_autorizado);
+      assert.equal(aplicados, PP.aplicacao.aplicados);
+      assert.equal(nao, PP.aplicacao.nao_aplicados);
+      assert.match(PP.estado, /aplicação concluída/);
+      assert.match(REG.decisoes.find((d) => d.id === 'V13').estado, /^decidida; aplicada/);
+    } else {
+      assert.match(PP.estado, /aplicação não autorizada$|aplicação em curso/);
+    }
   });
 });

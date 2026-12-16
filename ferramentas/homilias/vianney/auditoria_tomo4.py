@@ -14,6 +14,8 @@ Uso (na raiz do repositório, com o histórico do git):
 
 Correções posteriores à auditoria (CORRECOES): mudanças do texto autorizadas depois do commit auditado, cada uma com o
 seu registro. O arquivo de agora tem de ser o do commit auditado com só as trocas registradas de cada correção.
+Um registro cujas trocas têm «posicao_depois» (a V13) aplica-se pela posição de cada troca, em ordem crescente, e cada
+trecho «antes» tem de estar exatamente nessa posição; os outros, procurando o trecho «antes» (função trocar).
 """
 import hashlib
 import json
@@ -44,6 +46,7 @@ COMMITS = O([
 CORRECOES = O([
     ('1C2-15', 'revisao-1883/registro-tomo4-e.json'),  # os 8 algarismos no lugar de letras («Corrigir os 8 casos»)
     ('1C2-16', 'revisao-1883/linha-conferencia-tomo4.json'),  # a linha @conferencia cita a correção (ressalva da aprovação)
+    ('V13', 'revisao-1883/pontuacao-aplicacao-tomo4.json'),  # pontuação de 1883 conferida na imagem (aplicação autorizada em 16/12/2026)
 ])
 REGISTROS = O([
     ('1C2-04', 'revisao-1883/registro-tomo4.json'), ('1C2-05', 'revisao-1883/registro-tomo4-b.json'),
@@ -89,6 +92,17 @@ def trocar(texto, antes, depois, alvo):
                 break
     i = oc[0]
     return texto[:i] + depois + texto[i + len(antes):]
+
+
+def trocas_por_posicao(texto, regs, erros, onde):
+    """aplica as trocas pela posição no texto de depois («posicao_depois»), em ordem crescente; o trecho tem de estar lá"""
+    for r in sorted(regs, key=lambda r: r['posicao_depois']):
+        p = r['posicao_depois']
+        if texto[p:p + len(r['antes'])] != r['antes']:
+            erros.append('%s %s: trecho «antes» não está na posição registrada' % (onde, r['id']))
+            continue
+        texto = texto[:p] + r['depois'] + texto[p + len(r['antes']):]
+    return texto
 
 
 def trocas(texto, regs, alvo, erros, onde):
@@ -364,7 +378,10 @@ def auditar():
         linhas = O()
         for cod in TOMO4:
             its = [i for i in r['itens'] if i['codigo'] == cod]
-            e = trocas(cur[cod], its, agora[cod], erros, tarefa + ' ' + cod)
+            if its and all('posicao_depois' in i for i in its):
+                e = trocas_por_posicao(cur[cod], its, erros, tarefa + ' ' + cod)
+            else:
+                e = trocas(cur[cod], its, agora[cod], erros, tarefa + ' ' + cod)
             if (e != cur[cod]) != bool(its):
                 erros.append('%s %s: mudou sem troca registrada, ou troca registrada sem mudança' % (tarefa, cod))
             linhas[cod] = O([('mudou', e != cur[cod]), ('trocas_registradas', len(its)), ('igual_ao_registro', None)])

@@ -2061,7 +2061,7 @@
     }
    },
    "passada_de_pontuacao": {
-    "estado": "planejada (decisão V13); levantamento, conferência e registro concluídos em 2026-12-16 nos quatro tomos; aplicação não autorizada",
+    "estado": "planejada (decisão V13); levantamento, conferência e registro concluídos em 2026-12-16 nos quatro tomos; aplicação concluída em 2026-12-16 nos quatro tomos (4418 trocas; 17 itens não aplicados, para decisão do responsável); aguarda a avaliação do responsável",
     "alcance": "os quatro tomos de 1883",
     "criterio": "uniforme nos quatro tomos: a política de pontuação da V11 (opção 1), com cada diferença conferida na imagem de 1883",
     "ponto_de_partida": "tomo 4: as 418 diferenças de pontuação a conferir do levantamento (revisao-1883/levantamento-tomo4.json, categoria pontuacao); tomos 1 a 3: ainda sem levantamento da pontuação fora dos parênteses",
@@ -2140,7 +2140,261 @@
      ],
      "harmonizacao": "v28-s040: «outra» → «texto» (só o número de pontos das reticências difere)",
      "ids": "os ids da V13 são numeração própria (pontuacao-tomoN.json); o v77-s018 reservado da 1C2 («d’un voisin, se prêtera») não está entre os itens da V13",
-     "texto_oficial": "inalterado: pontuacao_1883.py conferir confere o sha256 dos 77 arquivos de sermão contra o do levantamento"
+     "texto_oficial": "inalterado durante o levantamento e a conferência (sha256 dos 77 arquivos de sermão igual ao do levantamento); a aplicação autorizada depois está em «aplicacao»"
+    },
+    "aplicacao": {
+     "data": "2026-12-16",
+     "autorizacao": "«V13 — Aplicação das decisões de pontuação nos quatro tomos» (responsável, 2026-12-16): aplicar as 4435 diferenças reais (1883 + outra); não alterar «texto», ilegíveis e «fora»; caixa da palavra seguinte aplicada com o sinal nos 229 lugares, cada um conferido na imagem; erros evidentes de 1883 mantidos pela V5; reticências na forma de três pontos do texto. Não inclui 1C3, merge, deploy ou publicação.",
+     "ferramenta": "ferramentas/homilias/vianney/pontuacao_1883.py aplicar TOMO (e conferir)",
+     "registros": "revisao-1883/pontuacao-aplicacao-tomo1.json a -tomo4.json (cada troca com «antes» = camada de 1893 recebida, «depois», posições, leitura de 1883, página, folha e motivo; mantidos_v5; nao_aplicados; intactos); revisao-1883/pontuacao-caixa-conferencia.tsv (os 229 lugares de caixa vistos na imagem); revisao-1883/pontuacao-reconferencia.tsv (206 decisões revistas na imagem antes de aplicar)",
+     "ordem": "tomo 1, 2, 3 e 4; depois de cada tomo, pontuacao_1883.py conferir e os testes",
+     "aplicados": 4418,
+     "nao_aplicados": 17,
+     "por_tomo": {
+      "1": {
+       "aplicados": 2315,
+       "por_decisao": {
+        "1883": 2308,
+        "outra": 7
+       },
+       "com_caixa": 174,
+       "com_caixa_mudada": 172,
+       "com_reticencias": 9,
+       "mantidos_v5": 38,
+       "nao_aplicados": 7,
+       "intactos": {
+        "texto": 69,
+        "ilegivel": 0,
+        "fora": 5
+       },
+       "sermoes_mudados": 20
+      },
+      "2": {
+       "aplicados": 960,
+       "por_decisao": {
+        "1883": 951,
+        "outra": 9
+       },
+       "com_caixa": 34,
+       "com_caixa_mudada": 34,
+       "com_reticencias": 13,
+       "mantidos_v5": 61,
+       "nao_aplicados": 3,
+       "intactos": {
+        "texto": 107,
+        "ilegivel": 2,
+        "fora": 4
+       },
+       "sermoes_mudados": 22
+      },
+      "3": {
+       "aplicados": 748,
+       "por_decisao": {
+        "1883": 739,
+        "outra": 9
+       },
+       "com_caixa": 10,
+       "com_caixa_mudada": 9,
+       "com_reticencias": 22,
+       "mantidos_v5": 33,
+       "nao_aplicados": 7,
+       "intactos": {
+        "texto": 122,
+        "ilegivel": 1,
+        "fora": 1
+       },
+       "sermoes_mudados": 19
+      },
+      "4": {
+       "aplicados": 395,
+       "por_decisao": {
+        "1883": 393,
+        "outra": 2
+       },
+       "com_caixa": 6,
+       "com_caixa_mudada": 6,
+       "com_reticencias": 12,
+       "mantidos_v5": 11,
+       "nao_aplicados": 0,
+       "intactos": {
+        "texto": 66,
+        "ilegivel": 5,
+        "fora": 3
+       },
+       "sermoes_mudados": 16
+      }
+     },
+     "caixa": "229 lugares conferidos um a um na imagem (sinal e primeira letra da palavra seguinte): 224 confirmados e aplicados (221 com a letra mudada; em 3 a imagem mostra a mesma caixa do texto e só o sinal muda: v03-s079, v09-s031, v52-s042); 5 não aplicados (v01-s084, v02-s020, v10-s085, v31-s001, v32-s004), com o motivo em nao_aplicados",
+     "reconferencia": "Antes de aplicar, foram revistas na imagem as 206 decisões «1883» do padrão da folha em que os dois OCR leem sinais diferentes: 194 confirmadas, 10 erradas (a imagem não mostra o sinal decidido) e 2 inconclusivas; as 12 não foram aplicadas. As decisões «1883» do padrão em que os dois OCR concordam não foram revistas de novo nesta fase (limite registrado: a concordância dos OCR não prova a leitura de 1883, V18).",
+     "v5": "143 erros evidentes de 1883 mantidos com a pontuação do texto; cada um em mantidos_v5 com o que 1883 imprime, o trecho mantido, a página, a folha e o motivo. Não é autorização geral para corrigir divergências de 1883.",
+     "reticencias": "Reticências na forma do texto de trabalho (três pontos, ou o «…» que o texto já tem): 56 trocas envolvem reticências. É o critério editorial adotado, não uma afirmação de que 1883 imprime três pontos.",
+     "intactos": "364 «texto», 8 ilegíveis e 13 «fora» sem nenhuma mudança (v13-s078 «lui : même» fica para a 1C3); o v77-s018 reservado da 1C2 («d’un voisin, se prêtera») não foi tocado.",
+     "nao_aplicados_lista": [
+      {
+       "id": "v01-s084",
+       "tomo": 1,
+       "pagina_1883_pdf": [
+        32
+       ],
+       "leitura_atual": "donnés ? Où",
+       "motivo": "caixa da palavra seguinte não aplicável (conferência na imagem): 1883 «donnés ou le[s bonnes œuvres]»: sem sinal e «ou» sem acento; o texto tem «? Où». Aplicar só sinal e caixa daria «donnés où les», forma híbrida; a diferença ou/où é lexical e fica fora da V13"
+      },
+      {
+       "id": "v02-s020",
+       "tomo": 1,
+       "pagina_1883_pdf": [
+        45
+       ],
+       "leitura_atual": "même :\n\n@paragrafo 11\nLa",
+       "motivo": "caixa da palavra seguinte não aplicável (conferência na imagem): 1883 «de même; la» na mesma linha; no texto «La» abre o parágrafo 11. Aplicar a caixa poria minúscula no início de parágrafo, e a estrutura de parágrafos não pode ser alterada nesta tarefa"
+      },
+      {
+       "id": "v06-s036",
+       "tomo": 1,
+       "pagina_1883_pdf": [
+        130
+       ],
+       "leitura_atual": "Travaillons, M",
+       "motivo": "reconferência na imagem antes da aplicação (decisão errada): 1883 «Travaillons, / M. F.»: a vírgula está no fim da linha, afastada; o OCR 1 não a leu. 1883 tem o sinal do texto: não há diferença. A decisão «1883» da conferência (padrão da folha p1-021) não confere com a imagem; o item fica como está, para decisão do responsável"
+      },
+      {
+       "id": "v10-s085",
+       "tomo": 1,
+       "pagina_1883_pdf": [
+        221
+       ],
+       "leitura_atual": "menteur.\n\n@paragrafo 15\nVoyons",
+       "motivo": "caixa da palavra seguinte não aplicável (conferência na imagem): 1883 «menteur; voyons» na mesma linha; no texto «Voyons» abre o parágrafo 15. Aplicar a caixa poria minúscula no início de parágrafo, e a estrutura de parágrafos não pode ser alterada nesta tarefa"
+      },
+      {
+       "id": "v11-s050",
+       "tomo": 1,
+       "pagina_1883_pdf": [
+        240
+       ],
+       "leitura_atual": "terre, à",
+       "motivo": "reconferência na imagem antes da aplicação (decisão errada): 1883 «la terre, / à chaque»: a vírgula está no fim da linha; o OCR 1 não a leu. Não há diferença. A decisão «1883» da conferência (padrão da folha p1-037) não confere com a imagem; o item fica como está, para decisão do responsável"
+      },
+      {
+       "id": "v15-s093",
+       "tomo": 1,
+       "pagina_1883_pdf": [
+        315
+       ],
+       "leitura_atual": "croit : ce",
+       "motivo": "reconferência na imagem antes da aplicação (decisão errada): 1883 «croit : ce»: dois-pontos, como no texto; o OCR 1 leu ponto e vírgula. Não há diferença. A decisão «1883» da conferência (padrão da folha p1-049) não confere com a imagem; o item fica como está, para decisão do responsável"
+      },
+      {
+       "id": "v21-s108",
+       "tomo": 1,
+       "pagina_1883_pdf": [
+        408
+       ],
+       "leitura_atual": "lui, pour",
+       "motivo": "reconferência na imagem antes da aplicação (decisão errada): 1883 «pour lui, / pour lui aider»: a vírgula está no fim da linha; o OCR 1 não a leu. Não há diferença. A decisão «1883» da conferência (padrão da folha p1-060) não confere com a imagem; o item fica como está, para decisão do responsável"
+      },
+      {
+       "id": "v27-s026",
+       "tomo": 2,
+       "pagina_1883_pdf": [
+        95
+       ],
+       "leitura_atual": "miséricorde : c",
+       "motivo": "reconferência na imagem antes da aplicação (decisão errada): 1883 «M. F., par miséricorde; c’est parce que»: ponto e vírgula; o OCR 1 leu vírgula. 1883 difere do texto («:»), mas com «;», não com «,» (seria «outra» «;»). A decisão «1883» da conferência (padrão da folha p2-007) não confere com a imagem; o item fica como está, para decisão do responsável"
+      },
+      {
+       "id": "v31-s001",
+       "tomo": 2,
+       "pagina_1883_pdf": [
+        171
+       ],
+       "leitura_atual": "Luc., XV",
+       "motivo": "caixa da palavra seguinte não aplicável (conferência na imagem): 1883 «(S. Luc, xv, 1.)» na epígrafe: a diferença de caixa está no algarismo romano inteiro («XV»/«xv»), não na primeira letra de uma palavra após fronteira de frase, e não decorre do sinal. As epígrafes dos tomos 1 a 3 usam algarismos romanos maiúsculos. Trocar só a primeira letra daria «xV»; trocar o algarismo inteiro ou aplicar só o sinal seria solução não prevista. Fica pendente de decisão"
+      },
+      {
+       "id": "v32-s004",
+       "tomo": 2,
+       "pagina_1883_pdf": [
+        190
+       ],
+       "leitura_atual": "Luc., XV",
+       "motivo": "caixa da palavra seguinte não aplicável (conferência na imagem): 1883 «(S. Luc, xv, 1.)» na epígrafe: mesmo caso de v31-s001 (caixa do algarismo romano inteiro, independente do sinal; epígrafes dos tomos 1 a 3 com romanos maiúsculos). Fica pendente de decisão"
+      },
+      {
+       "id": "v46-s029",
+       "tomo": 3,
+       "pagina_1883_pdf": [
+        44
+       ],
+       "leitura_atual": "nous le",
+       "motivo": "reconferência na imagem antes da aplicação (inconclusivo): 1883 «puisque nous. le»: depois de «nous» há uma marca baixa encostada no «s», sem cauda visível; não se distingue se é vírgula ou ponto solto da composição. Inconclusivo. A decisão «1883» da conferência (padrão da folha p3-002) não confere com a imagem; o item fica como está, para decisão do responsável"
+      },
+      {
+       "id": "v51-s019",
+       "tomo": 3,
+       "pagina_1883_pdf": [
+        161,
+        162
+       ],
+       "leitura_atual": "faire. C",
+       "motivo": "reconferência na imagem antes da aplicação (decisão errada): 1883 «de rien faire. / C’est ainsi, M.»: ponto, como no texto; o OCR 1 leu vírgula. Não há diferença. A decisão «1883» da conferência (padrão da folha p3-008) não confere com a imagem; o item fica como está, para decisão do responsável"
+      },
+      {
+       "id": "v54-s048",
+       "tomo": 3,
+       "pagina_1883_pdf": [
+        221
+       ],
+       "leitura_atual": "Dieu. Saint",
+       "motivo": "reconferência na imagem antes da aplicação (decisão errada): 1883 «auprès de Dieu. Saint Paul,»: ponto, como no texto; o OCR 1 leu vírgula. Não há diferença. A decisão «1883» da conferência (padrão da folha p3-012) não confere com a imagem; o item fica como está, para decisão do responsável"
+      },
+      {
+       "id": "v57-s035",
+       "tomo": 3,
+       "pagina_1883_pdf": [
+        288
+       ],
+       "leitura_atual": "prince, ne",
+       "motivo": "reconferência na imagem antes da aplicação (decisão errada): 1883 «prince, ne servirent»: vírgula, como no texto; o OCR 1 não a leu. Não há diferença. A decisão «1883» da conferência (padrão da folha p3-016) não confere com a imagem; o item fica como está, para decisão do responsável"
+      },
+      {
+       "id": "v58-s016",
+       "tomo": 3,
+       "pagina_1883_pdf": [
+        307
+       ],
+       "leitura_atual": "que de",
+       "motivo": "reconferência na imagem antes da aplicação (inconclusivo): 1883 «parlent que. de»: marca baixa depois de «que», sem cauda visível (vírgula ou ponto solto da composição); a vírgula não tem função na frase. Inconclusivo. A decisão «1883» da conferência (padrão da folha p3-016) não confere com a imagem; o item fica como está, para decisão do responsável"
+      },
+      {
+       "id": "v59-s048",
+       "tomo": 3,
+       "pagina_1883_pdf": [
+        325
+       ],
+       "leitura_atual": "où vos",
+       "motivo": "reconferência na imagem antes da aplicação (decisão errada): 1883 «appartements où vos domestiques»: nenhum sinal, como no texto; o OCR 1 leu ponto. Não há diferença. A decisão «1883» da conferência (padrão da folha p3-018) não confere com a imagem; o item fica como está, para decisão do responsável"
+      },
+      {
+       "id": "v60-s005",
+       "tomo": 3,
+       "pagina_1883_pdf": [
+        340
+       ],
+       "leitura_atual": "laissent... pour",
+       "motivo": "reconferência na imagem antes da aplicação (decisão errada): 1883 «qui se laissent..., / pour croire»: reticências e vírgula; o OCR 1 leu só ponto. Aplicar «.» daria «laissent. pour». 1883 difere do texto («...»), mas com «...,» (seria «outra» «…,»). A decisão «1883» da conferência (padrão da folha p3-019) não confere com a imagem; o item fica como está, para decisão do responsável"
+      }
+     ],
+     "observacoes_para_a_1C3": [
+      "v78-s001: «Dieu’ ! comment»: o apóstrofo solto vem da digitação de 1893 e fica; não é pontuação da V13.",
+      "v19-s037: «nuit. ” ” Allez»: retirado o travessão conforme a decisão da V13, ficam as aspas com a direção trocada (erro de aspas, fora da V13)."
+     ],
+     "ajustes_nas_ferramentas_e_testes": [
+      "auditoria_tomo4.py: a V13 do tomo 4 entra em CORRECOES (395 trocas, aplicadas pela posição registrada); auditoria refeita (revisao-1883/auditoria-tomo4.json), 0 erros.",
+      "medida_1883.py e chamadas_1883.py: a conferência da 1C2-13 e da 1C2-11 lê o texto revisto pela 1C2, sem as trocas da V13 desfeitas pela posição; o registro da medida não muda. A V13 confere-se em pontuacao_1883.py conferir.",
+      "Testes: o teste da V13 separado em levantamento/conferência e aplicação; o novo confere os limites negativos (texto, ilegíveis, fora, V5 e não aplicados no lugar, chamadas, linhas @, blocos e palavras iguais, só as letras de caixa conferidas mudam, só pontuação em cada troca). Os testes da V11, 1C2-05 e 1C2-13 conferem os seus trechos no texto de antes da V13 ou aceitam a pontuação de 1883 aplicada (v23 «suivre, le», v51 «Charles-Quint (mourut)»)."
+     ],
+     "texto_oficial": "77 arquivos de sermão mudados só nas trocas registradas: desfeitas as trocas, cada arquivo volta ao sha256 do levantamento (pontuacao_1883.py conferir, 0 erros)."
     }
    }
   }
@@ -2657,8 +2911,8 @@
    "questao": "Pontuação no tomo 4: o levantamento (1C2-02) deixou 418 diferenças de pontuação a conferir; nos tomos 1 a 3 a pontuação só foi comparada dentro e junto dos parênteses (V11).",
    "decisao": "Os 418 itens de pontuação ficam fora da 1C2-03. Registra-se uma passada própria de pontuação para os quatro tomos, a ser feita depois da 1C2, com critério uniforme. A pontuação dos sermões do tomo 4 não é alterada agora.",
    "alcance": "Os quatro tomos de 1883. O critério é o da política de pontuação já aprovada (V11, opção 1: seguir 1883 na pontuação textual, sem harmonizações conjecturais), aplicado do mesmo modo nos quatro tomos.",
-   "aplicacao": "Passada própria, depois da 1C2 (etapa_1.passada_de_pontuacao). Não iniciada.",
-   "estado": "decidida, não aplicada",
+   "aplicacao": "Passada própria, depois da 1C2 (etapa_1.passada_de_pontuacao). Aplicada em 2026-12-16 nos quatro tomos (etapa_1.passada_de_pontuacao.aplicacao).",
+   "estado": "decidida; aplicada nos quatro tomos em 2026-12-16 (4418 trocas; 17 itens não aplicados, para decisão do responsável); a conclusão da aplicação não equivale à aprovação final da V13",
    "atualizacoes": [
     {
      "data": "2026-12-12",
@@ -2674,6 +2928,10 @@
     {
      "data": "2026-12-16",
      "texto": "Levantamento, conferência na imagem de 1883 e registro das decisões concluídos nos quatro tomos (4963 itens, todos vistos): 4435 diferenças reais (1883 + outra), 364 erros de leitura do OCR (texto), 143 erros evidentes de 1883, 8 ilegíveis, 13 fora da V13. Nada aplicado. Relatório: revisao-1883/RELATORIO-V13.md; aguarda a avaliação do responsável e a autorização da aplicação."
+    },
+    {
+     "data": "2026-12-16",
+     "texto": "Aplicação autorizada e feita nos quatro tomos, na ordem 1 a 4: 4418 trocas (tomo 1: 2315; 2: 960; 3: 748; 4: 395); 17 itens não aplicados (5 de caixa e 12 da reconferência na imagem), com o motivo; 143 erros de 1883 mantidos (V5); 364 «texto», 8 ilegíveis e 13 «fora» intactos. Registros em revisao-1883/pontuacao-aplicacao-tomoN.json; relatório em revisao-1883/RELATORIO-V13.md, seção 7. Aguarda a avaliação do responsável."
     }
    ]
   },

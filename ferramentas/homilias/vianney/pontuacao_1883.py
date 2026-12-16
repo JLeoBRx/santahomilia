@@ -75,7 +75,8 @@ LEIA = [
     'confirmar (pendência, nada muda); «fora» não é pontuação (hífen, chamada, numeração, estrutura), fora da V13.',
     'Limites da V13: não mudar palavras para resolver pontuação; não mexer em chamadas de nota, numeração ou estrutura; '
     'não confundir pontuação com hífens de composição ou de quebra de linha; a camada de 1893 fica guardada como '
-    'variante (camada-1893/); fora da contagem do levantamento ficam os parênteses (V11), as aspas, o espaçamento e o '
+    'variante (na aplicação, campo «antes» de revisao-1883/pontuacao-aplicacao-tomoN.json); fora da contagem do '
+    'levantamento ficam os parênteses (V11), as aspas, o espaçamento e o '
     'travessão depois do número de seção.',
 ]
 

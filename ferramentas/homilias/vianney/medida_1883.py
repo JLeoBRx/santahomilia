@@ -123,14 +123,34 @@ def fora_da_contagem(antes, depois):
     return O([('antes', O(sorted(antes.items()))), ('depois', O(sorted(depois.items()))), ('mudancas', mud)]), erros
 
 
+def antes_da_v13(cod, t):
+    """o texto sem as trocas da V13 (revisao-1883/pontuacao-aplicacao-tomo4.json), desfeitas pela posição registrada"""
+    f = os.path.join(RV, 'pontuacao-aplicacao-tomo4.json')
+    if not os.path.exists(f):
+        return t
+    with open(f, encoding='utf-8') as g:
+        its = [x for x in json.load(g)['itens'] if x['codigo'] == cod]
+    for x in sorted(its, key=lambda x: -x['posicao_depois']):
+        p = x['posicao_depois']
+        if t[p:p + len(x['depois'])] != x['depois']:
+            return None
+        t = t[:p] + x['antes'] + t[p + len(x['depois']):]
+    return t
+
+
 def parenteses_v11():
-    """os parênteses da V11 continuam no texto; o trecho que mudou por uma decisão posterior fica registrado"""
+    """os parênteses da V11 continuam no texto; o trecho que mudou por uma decisão posterior fica registrado.
+    A medida é do texto revisto pela 1C2: a pontuação de fora dos parênteses que a V13 mudou depois (V11 a deixou
+    para a V13) confere-se no texto sem as trocas da V13; a V13 confere-se em pontuacao_1883.py conferir."""
     reg = jl('parenteses-tomo4.json')
     erros, mudados = [], []
     for i in reg['itens']:
         if i['acao'] not in ('A', 'P') or not i['depois']:
             continue
-        t = open(os.path.join(V, 'frances', i['sermao'] + '.txt'), encoding='utf-8').read()
+        t = antes_da_v13(i['sermao'], open(os.path.join(V, 'frances', i['sermao'] + '.txt'), encoding='utf-8').read())
+        if t is None:
+            erros.append('%s: as trocas da V13 não se desfazem no sermão' % i['id'])
+            continue
         if i['depois'] in t:
             continue
         m = V11_TRECHO_MUDADO.get(i['id'])

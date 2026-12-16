@@ -1,5 +1,7 @@
 # V13 — Pontuação dos quatro tomos: levantamento e conferência na imagem de 1883
 
+> As seções 1 a 6 registram a fase de levantamento e conferência, como foram apresentadas ao responsável. A aplicação, autorizada depois, está na seção 7.
+
 **Estado:** levantamento, conferência e registro das decisões concluídos em 2026-12-16, nos quatro tomos.
 **Nada foi aplicado ao texto oficial.** A aplicação depende de autorização separada do responsável
 (autorização do início: 1C2-16, 2026-12-15, `registro-editorial.json`, `etapas.etapa_1.passada_de_pontuacao`).
@@ -180,3 +182,188 @@ id («d’un voisin, se prêtera»), aplicado na 1C2-07, **não** está entre os
 
 Aguardar a avaliação do responsável e a autorização específica para a aplicação, com as decisões 3.1 (caixa),
 3.2 (erros de 1883) e 3.3 (forma das reticências).
+
+## 7. Aplicação (16/12/2026)
+
+Autorização do responsável: «V13 — Aplicação das decisões de pontuação nos quatro tomos». Comando:
+`pontuacao_1883.py aplicar TOMO`, na ordem 1, 2, 3 e 4. Depois de cada tomo, rodaram `pontuacao_1883.py conferir` e
+os testes. Ponto de partida: `ba887e9`, descendente de `e1355bc` só com a preparação (registros e ferramenta, sem
+mudança nos sermões).
+
+### 7.1 Como cada troca foi feita
+
+- O trecho de cada item é procurado no texto pelo contexto do levantamento. Ele precisa aparecer uma vez só e ser
+  igual ao registrado; se não for, o item não é aplicado, sem substituição aproximada. Nenhum item falhou nessa
+  verificação.
+- Cada troca muda só sinais, travessões e espaços. Nos itens de caixa muda também a primeira letra da palavra
+  seguinte, conferida na imagem. A ferramenta recusa qualquer troca que mude outra coisa.
+- O espaçamento do projeto foi mantido: espaço antes de `; : ! ?`, «°» colado ao número («4°, Nous»).
+- Cada troca está registrada em `pontuacao-aplicacao-tomoN.json` com:
+  - «antes»: a forma da camada de 1893 recebida, guardada como variante;
+  - «depois»;
+  - as posições antes e depois;
+  - a leitura de 1883;
+  - a página, a folha de conferência, a decisão e o motivo.
+- Quando dois itens dividem uma palavra e o primeiro muda a caixa dela, o segundo registra a letra nova em
+  «primeira_letra» (7 casos, todos no tomo 1).
+- Desfazendo as trocas da última para a primeira, cada arquivo volta ao sha256 do levantamento. O `conferir` exige
+  isso.
+
+### 7.2 Resultado por tomo
+
+| Tomo | Aplicados | 1883 | outra | Com caixa (letra mudada) | Reticências | V5 mantidos | Não aplicados | Sermões |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 2315 | 2308 | 7 | 174 (172) | 9 | 38 | 7 | 20 |
+| 2 | 960 | 951 | 9 | 34 (34) | 13 | 61 | 3 | 22 |
+| 3 | 748 | 739 | 9 | 10 (9) | 22 | 33 | 7 | 19 |
+| 4 | 395 | 393 | 2 | 6 (6) | 12 | 11 | 0 | 16 |
+| **Total** | **4418** | **4391** | **27** | **224 (221)** | **56** | **143** | **17** | **77** |
+
+4418 aplicados + 17 não aplicados = 4435, as diferenças reais da conferência.
+
+### 7.3 Caixa da palavra seguinte: os 229 lugares
+
+Cada lugar foi visto na imagem de 1883: primeiro o sinal, depois a primeira letra da palavra seguinte. A leitura
+vista está em `pontuacao-caixa-conferencia.tsv`. O OCR 1 serviu só para localizar o lugar.
+
+- **224 confirmados e aplicados**, com o sinal e a letra de 1883 juntos, sem formas híbridas (exemplo: «firmament.
+  A»).
+  - Em 3 deles (v03-s079 «M», v09-s031 «V» e v52-s042 «q»), a imagem mostra a mesma caixa do texto: o OCR 1 tinha
+    lido errado, e só o sinal mudou.
+  - 1883 imprime a maiúscula sem acento em v01-s005 e v06-s062 («A»), e é o que fica.
+  - Em v12-s037/38/39 fica a minúscula com acento «à», e em v13-s060/61 «ô», como a imagem mostra.
+- **5 não aplicados** (texto inalterado):
+  - **v01-s084**: em 1883, «donnés ou les», sem sinal e com «ou» sem acento. Aplicar o sinal e a caixa daria
+    «donnés où les», uma forma híbrida, e a diferença «ou»/«où» é de palavra, fora da V13.
+  - **v02-s020** e **v10-s085**: em 1883 a frase continua na mesma linha («de même; la», «menteur; voyons»). No texto,
+    a palavra abre um parágrafo novo (11 e 15). A caixa só mudaria junto com a estrutura de parágrafos, que não pode
+    mudar.
+  - **v31-s001** e **v32-s004**: na epígrafe, 1883 tem «(S. Luc, xv, 1.)». A diferença de caixa é o algarismo romano
+    inteiro e não depende do sinal; as epígrafes dos tomos 1 a 3 usam algarismos maiúsculos.
+
+### 7.4 Reconferência antes de aplicar (12 não aplicados)
+
+Uma busca por formas híbridas no texto simulado achou duas decisões que a imagem não confirma: v59-s048 «où. vos» e
+v60-s005 «laissent. pour». Por isso, antes de aplicar, revi na imagem as **206** decisões «1883» que vieram do padrão
+da folha e em que os dois OCR leem sinais diferentes. O resultado está em `pontuacao-reconferencia.tsv`.
+
+- **194** confirmadas.
+- **10** erradas. A imagem não mostra o sinal decidido, e nada foi aplicado:
+  - Em 8, 1883 tem o mesmo sinal do texto: v06-s036, v11-s050, v15-s093, v21-s108, v51-s019, v54-s048, v57-s035 e
+    v59-s048. A vírgula no fim da linha, afastada da palavra, é a causa mais comum da leitura errada.
+  - Em 2, 1883 tem um terceiro sinal:
+    - v27-s026: 1883 «;», o texto «:», a decisão era «,»;
+    - v60-s005: 1883 «...,», a decisão era «.».
+- **2** inconclusivas, não aplicadas: v46-s029 («nous. le») e v58-s016 («que. de»). Há uma marca baixa sem cauda
+  visível, que pode ser vírgula ou ponto solto da composição.
+
+Os arquivos de decisão aprovados (`pontuacao-decisoes-tomoN.tsv`) não foram alterados. A nova classificação
+proposta para esses 12 (8 para «texto», v27-s026 e v60-s005 para «outra», os 2 inconclusivos para «ilegivel») é
+decisão do responsável.
+
+**Limite:** as decisões «1883» do padrão em que os dois OCR leem o mesmo sinal não foram revistas uma segunda vez
+nesta fase. Foram vistas na conferência, na folha de cada página. A concordância dos OCR não prova a leitura de 1883
+(V18).
+
+### 7.5 Erros evidentes de 1883 (V5), reticências e itens intactos
+
+- **V5:** os 143 erros evidentes de 1883 ficaram com a pontuação do texto. Cada um está em «mantidos_v5», com o que
+  1883 imprime, o trecho mantido, a página, a folha e o motivo. Nenhum outro item foi tratado como erro de 1883 na
+  aplicação.
+- **Reticências:** ficou a forma do texto de trabalho, três pontos (ou o «…» que o texto já tinha no lugar), em 56
+  trocas. A contagem de pontos de 1883 (de dois a sete) não foi reproduzida. É o critério editorial adotado, não uma
+  afirmação de que 1883 imprime três pontos. v28-s040 continua «texto».
+- **Intactos** (listados em «intactos» de cada registro e conferidos no lugar pelos testes):
+  - os 364 «texto»;
+  - os 8 ilegíveis;
+  - os 13 «fora» (4 números de seção e 9 hífens de palavra composta). v13-s078, «lui : même», fica para a 1C3.
+- O v77-s018 reservado da 1C2 («d’un voisin, se prêtera») não foi tocado. O v77-s018 da V13 é outro lugar: a vírgula
+  antes de «(je», que 1883 não tem.
+
+### 7.6 Diferenças entre antes e depois
+
+- 77 arquivos de sermão mudaram, em 4418 lugares.
+- Tamanho dos arquivos dos sermões mudados, em caracteres:
+
+  | Tomo | Antes | Depois |
+  |---|---:|---:|
+  | 1 | 729 771 | 728 393 |
+  | 2 | 829 815 | 829 800 |
+  | 3 | 736 186 | 736 040 |
+  | 4 | 514 864 | 514 949 |
+
+- Trocas mais frequentes (sinal do texto → sinal de 1883; ∅ = sem sinal):
+
+  | Troca | Quantidade |
+  |---|---:|
+  | «,» → ∅ | 1454 |
+  | ∅ → «,» | 831 |
+  | «;» → «,» | 325 |
+  | «,» → «;» | 199 |
+  | «.–» → «.» | 144 |
+  | «!» → «.» | 134 |
+  | «?» → «.» | 103 |
+  | «:» → «.» | 100 |
+  | «?–» → «?» | 69 |
+  | «;» → «:» | 66 |
+  | «;» → «.» | 62 |
+  | «:» → «;» | 62 |
+  | ∅ → «:» | 60 |
+
+- O travessão de diálogo saiu em 261 lugares e entrou em 21, sempre conforme a imagem. Na conferência, o travessão
+  entre duas palavras fazia parte da pontuação da V13.
+- Iguais antes e depois, em cada sermão:
+  - as chamadas de nota;
+  - as linhas de estrutura (`@cabecalho`, `@epigrafe`, `@paragrafo`, `@nota` etc.);
+  - o número de blocos;
+  - a sequência de palavras, comparada sem caixa e sem acento. Só mudam as 221 letras de caixa conferidas.
+
+### 7.7 Observações para a 1C3 (fora da V13, nada alterado)
+
+- **v78-s001**, «Dieu’ ! comment»: o apóstrofo solto vem da digitação de 1893 e ficou.
+- **v19-s037**, «nuit. ” ” Allez»: retirado o travessão conforme a decisão, ficam as aspas com a direção trocada.
+
+### 7.8 Ferramentas e testes
+
+- `pontuacao_1883.py`:
+  - comando `aplicar` (recusa aplicar duas vezes, fora de ordem ou sobre texto diferente do levantamento);
+  - `conferir` estendido. Ele confere os sha256 antes e depois e se desfazer as trocas devolve o levantamento. Refaz
+    o cálculo e compara com o registro e os arquivos. Confere também que cada troca é só pontuação e a cobertura da
+    conferência de caixa e da reconferência.
+- `auditoria_tomo4.py`: a V13 do tomo 4 entrou nas correções posteriores, com 395 trocas aplicadas pela posição
+  registrada. A auditoria foi refeita: 0 erros.
+- `medida_1883.py` e `chamadas_1883.py`: a conferência da 1C2-13 e da 1C2-11 lê o texto revisto pela 1C2, isto é,
+  sem as trocas da V13, desfeitas pela posição. O registro da medida não muda.
+  - 5 trechos de parênteses da V11 no tomo 4 receberam pontuação de 1883 do lado de fora: v68-p003, v72-p003,
+    v77-p001, v77-p007 e v78-p012. A V11 tinha deixado essa pontuação para a V13.
+  - A chamada c10 de v70 ficou com «poisson creva[^10]» (v70-s007).
+- Testes:
+  - O teste da V13 foi separado em dois. O de levantamento e conferência continua como era. O de aplicação confere
+    os limites positivos e negativos.
+  - Os testes da V11, 1C2-05 e 1C2-13 conferem os seus trechos no texto de antes da V13, ou aceitam a pontuação de
+    1883 aplicada: v23 «suivre, le» (v23-s020, p. 12) e v51 «Charles-Quint (mourut)» (v51-s018, p. 161). Isso é
+    pontuação de fora dos parênteses, que a V11 não decidiu.
+  - A lista de correções da auditoria do tomo 4 passou a incluir a V13.
+- Uma prova negativa (um sinal mudado num item «texto» de v70) faz os testes falharem. O arquivo foi restaurado.
+- `epigrafes_1883.py conferir` dá a mesma saída antes e depois da V13, com avisos de forma recebida que são
+  anteriores a ela.
+
+### 7.9 Integridade
+
+- `pontuacao_1883.py conferir`: 0 erros.
+- `auditoria_tomo4.py conferir`, `medida_1883.py conferir`, `chamadas_1883.py conferir`, `cabecalhos_1883.py conferir`,
+  `notas_1883.py conferir` e `origem_notas.py conferir`: 0 erros em todos.
+- Testes do repositório: 547 de 547.
+
+### 7.10 Para decisão do responsável
+
+Os 17 itens não aplicados:
+
+| Grupo | Quantidade | Itens |
+|---|---:|---|
+| Caixa | 5 | v01-s084, v02-s020, v10-s085, v31-s001, v32-s004 |
+| Reconferência, decisão errada | 10 | v06-s036, v11-s050, v15-s093, v21-s108, v51-s019, v54-s048, v57-s035, v59-s048, v27-s026, v60-s005 |
+| Reconferência, inconclusiva | 2 | v46-s029, v58-s016 |
+
+O texto deles ficou como estava. A conclusão da aplicação não equivale à aprovação final da V13 nem ao encerramento
+consolidado da Etapa 1. A 1C3 não foi iniciada.

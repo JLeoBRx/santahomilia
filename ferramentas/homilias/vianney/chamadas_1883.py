@@ -8,7 +8,8 @@ texto de trabalho e as decisões propostas. Nesta fase nada é aplicado aos serm
     python3 ferramentas/homilias/vianney/chamadas_1883.py simular PASTA
     python3 ferramentas/homilias/vianney/chamadas_1883.py aplicar
 
-conferir  confere o registro com frances/: cada chamada de 1883 no ponto descrito
+conferir  confere o registro com frances/ (sem as trocas da V13, pontuação aplicada depois da 1C2-11 e
+          conferida em pontuacao_1883.py): cada chamada de 1883 no ponto descrito
           («trecho_no_texto» uma só vez no corpo do sermão), cada nota sem chamada com o
           texto registrado, cada decisão ainda aplicável (o trecho «antes» uma só vez) e as
           contagens do resumo; sai com erro se algo não bater.
@@ -44,6 +45,23 @@ def ler(cod):
         return f.read()
 
 
+def ler_sem_v13(cod):
+    """o sermão revisto pela 1C2, sem as trocas da V13 (pontuação aplicada depois, revisao-1883/pontuacao-aplicacao-tomo4.json),
+    desfeitas pela posição registrada; a V13 confere-se em pontuacao_1883.py conferir (só pontuação, chamadas iguais)"""
+    t = ler(cod)
+    f = os.path.join(V, 'revisao-1883', 'pontuacao-aplicacao-tomo4.json')
+    if not os.path.exists(f):
+        return t
+    with open(f, encoding='utf-8') as g:
+        its = [x for x in json.load(g)['itens'] if x['codigo'] == cod]
+    for x in sorted(its, key=lambda x: -x['posicao_depois']):
+        p = x['posicao_depois']
+        if t[p:p + len(x['depois'])] != x['depois']:
+            raise SystemExit('%s: as trocas da V13 não se desfazem (%s)' % (cod, x['id']))
+        t = t[:p] + x['antes'] + t[p + len(x['depois']):]
+    return t
+
+
 def registro():
     with open(REG, encoding='utf-8') as f:
         return json.load(f)
@@ -57,7 +75,7 @@ def conferir():
 
     def corpo(s):
         if s not in corpos:
-            corpos[s] = separar(ler(s))
+            corpos[s] = separar(ler_sem_v13(s))
         return corpos[s]
 
     def sem_num(s, x):
@@ -91,7 +109,7 @@ def conferir():
         if b.count(ns['vestigio']['trecho']) != 1:
             erros.append('%s: vestígio «%s» não aparece uma vez' % (ns['id'], ns['vestigio']['trecho']))
     if ap:
-        erros += conferir_aplicacao(ap)
+        erros += conferir_aplicacao(ap, ler_sem_v13)
     else:
         for d in r['decisoes']:
             b, notas = corpo(d['sermao'])
@@ -254,7 +272,7 @@ def aplicar():
     return True
 
 
-def conferir_aplicacao(ap):
+def conferir_aplicacao(ap, ler=ler):
     """Depois da aplicação: cada trecho «depois» uma vez no corpo, nenhum «antes» restante, nenhuma nota sem chamada."""
     erros = []
     for a in ap['alteracoes']:
