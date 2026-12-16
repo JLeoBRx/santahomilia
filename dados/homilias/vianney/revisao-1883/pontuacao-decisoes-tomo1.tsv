@@ -26,3 +26,19 @@ folha	009
 v03-s018	texto
 folha	010
 v03-s058	texto		1883 «l’Évangile· / Nous y lisons»: ponto final um pouco acima da linha de base, que o OCR 1 não leu; é o sinal do texto
+folha	011
+v03-s098	outra	.....,	1883 «profession....., je me trompe» (reticências de cinco pontos e vírgula); o texto «profession... ; je»
+v03-s100	texto
+folha	012
+v04-s003	erro1883	.	ponto solto baixo colado a «dans» («ou dans. les flammes»), que o OCR 1 leu como vírgula: marca da composição sem função na frase; o texto não tem sinal
+v04-s013	fora		hífen de composição de «c’est-à-dire», impresso partido (parece «:»), que o OCR 1 leu como dois-pontos; não é pontuação
+folha	013
+v04-s034	erro1883	.	ponto solto baixo depois de «vos» («vos. pénitences longues»), que o OCR 1 leu como vírgula: marca da composição sem função na frase; o texto não tem sinal
+v04-s059	1883		1883 «de saints où nous voyons»: sem vírgula; há só um ponto miúdo abaixo da linha, sob o «s», sem forma nem posição de vírgula; o texto tem «,»
+folha	014
+v04-s066	texto
+v04-s072	texto
+folha	015
+v04-s106	texto
+v04-s113	erro1883	,.	1883 «Dieu ,. c’est de bien»: a vírgula é sinal de 1883 (a mesma do texto); o ponto solto baixo que a segue é marca da composição sem função
+v04-s136	texto		1883 «croire. Mais»: ponto final (o do texto), seguido de uma mancha alta antes de «Mais» que não é sinal; o OCR 1 não leu o ponto
