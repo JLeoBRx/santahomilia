@@ -130,3 +130,15 @@ v15-s001	texto		1883 «M. F.?»: o ponto entre M e F está na imagem; a vírgula
 folha	047
 v15-s020	erro1883	.	marca da composição sem função na frase; o texto não tem sinal «ordonne.ou»
 folha	048
+folha	049
+v15-s091	erro1883	.	marca da composição sem função na frase; o texto não tem sinal «malgré.tant»
+v15-s092	erro1883	,	marca da composição sem função na frase; o texto não tem sinal «prévoit,que» (marca baixa entre as palavras)
+v15-s105	outra	:	1883 «la mort : » c'est»: dois-pontos antes do fecho das aspas; o OCR 1 leu ponto e vírgula
+v16-s003	texto		1883 «mort,» (vírgula na imagem; o OCR 1 não leu sinal)
+folha	050
+v16-s023	erro1883	,	1883 «d'au-mônes,» no fim do parágrafo, onde a frase acaba; o texto tem ponto
+v16-s046	erro1883	.	marca da composição sem função na frase; o texto não tem sinal «Chemin. de» (ponto pequeno na linha de base)
+v16-s050	erro1883	,;	1883 «crucifix ,; si»: sinal duplo; o texto tem vírgula
+v16-s052	texto		1883 «sept fois»: a marca na base, à esquerda do «f», está ligada à letra; sem sinal separado (o ponto do OCR 1 vem dela)
+folha	051
+v16-s061	erro1883	.	marca da composição sem função na frase; o texto não tem sinal «qu'il. faut» (ponto pequeno abaixo da linha)
