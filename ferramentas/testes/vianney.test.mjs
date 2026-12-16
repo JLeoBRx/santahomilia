@@ -1772,4 +1772,56 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.match(REG.etapas.etapa_1.passada_de_pontuacao.estado, /aprovada e encerrada em 2026-12-16/);
     assert.equal(REG.etapas.etapa_1.passada_de_pontuacao.documentacao.registro, 'revisao-1883/linha-conferencia-v13.json');
   });
+
+  test('1C3-01: inventário das notas exclusivas de 1893 (tipo de cada nota, ressalva «le Saint», v21 pela V10), sem mudança nos sermões', () => {
+    const INV = ler('revisao-1883/inventario-notas-1893.json');
+    const TIPOS = ['fonte', 'glosa', 'informacao', 'comentario', 'texto_atribuido'];
+    assert.deepEqual(Object.keys(INV.tipos), TIPOS);
+    // as notas do inventário são exatamente as notas «1893» dos 85 sermões (sermão e texto), nem mais nem menos
+    const chave = (c, t) => `${c}\u0000${t}`;
+    const nosSermoes = [];
+    for (const s of CAT) {
+      for (const m of texto(s.codigo).matchAll(/^@nota(?: \d+|-sem-chamada) 1893\n([^\n]*(?:\n(?!\n)[^\n]*)*)/gm)) nosSermoes.push(chave(s.codigo, m[1].replace(/\n+$/, "")));
+    }
+    assert.deepEqual(INV.notas.map((n) => chave(n.sermao, n.texto)).sort(), nosSermoes.sort());
+    assert.equal(INV.notas.length, 1103);
+    assert.equal(INV.resumo.notas, 1103);
+    assert.equal(CAT.reduce((a, s) => a + ((s.notas_por_origem || {})['1893'] || 0), 0), 1103);
+    // cada nota tem um tipo conhecido; as contagens batem; nenhuma nota de 1883 ou do projeto entra
+    const por = Object.fromEntries(TIPOS.map((t) => [t, INV.notas.filter((n) => n.tipo === t).length]));
+    assert.deepEqual(INV.resumo.por_tipo, por);
+    assert.ok(INV.notas.every((n) => TIPOS.includes(n.tipo) && n.decisoes[0].startsWith('V10')), 'tipo e V10');
+    for (const t of ['1', '2', '3', '4']) assert.equal(INV.resumo.por_tomo[t].total, INV.notas.filter((n) => String(n.tomo) === t).length, t);
+    // as notas «(Note du Saint)» são de texto atribuído ao autor; nenhuma é dada como de 1883
+    const nds = INV.notas.filter((n) => /Note du Saint/.test(n.texto));
+    assert.equal(nds.length, 11);
+    assert.ok(nds.every((n) => n.tipo === 'texto_atribuido' && n.marcas.includes('note_du_saint')));
+    assert.equal(INV.notas.filter((n) => n.tipo === 'texto_atribuido').length, 12);
+    // ressalva «le Saint»: 16 nos tomos 1 a 3; as 20 de v64–v85 são as da 1C2-12
+    const LS = INV.ressalva_le_saint;
+    assert.equal(LS.tomos_1_a_3.length, 16);
+    for (const id of LS.tomos_1_a_3) {
+      const n = INV.notas.find((x) => x.id === id);
+      assert.ok(n && n.tomo <= 3 && /\b(?:le|du|Le) Saint\b/.test(n.texto), id);
+    }
+    const O4 = ler('revisao-1883/origem-notas-tomo4.json').redacao_da_transcricao.notas_1893_com_esse_termo;
+    assert.deepEqual(LS.tomo_4_e_v80_v85.sort(), O4.map((x) => `${x.sermao}-${x.nota}`).sort());
+    // comentários alheios à obra: toda nota achada pela busca foi lida
+    assert.ok(INV.comentarios_alheios_a_obra.notas_achadas.length > 0);
+    assert.ok(INV.comentarios_alheios_a_obra.notas_achadas.every((a) => a.leitura && a.leitura !== 'SEM LEITURA'));
+    // v21 (V10): a nota fica só com a frase que identifica o milagre; o trecho retirado está guardado com o motivo
+    const v21 = INV.notas.find((n) => n.id === 'v21-9');
+    assert.equal(v21.texto, 'Ce célèbre prodige est connu sous le nom de Miracle des Billettes.');
+    assert.ok(!texto('v21').includes('repentances') && !texto('v21').includes('arrogants'));
+    const ret = ler('revisao-1883/notas-tomo1.json').alteracoes.find((a) => a.sermao === 'v21' && a.decisao === 'V10');
+    assert.ok(ret && ret.trecho_retirado.includes('repentances') && ret.antes.startsWith(v21.texto));
+    // nenhuma nota retirada por ausência em 1883: as 3 sem chamada continuam, para a 1C3-02
+    assert.deepEqual(INV.resumo.sem_chamada, ['v19-sem-chamada', 'v36-sem-chamada', 'v52-sem-chamada']);
+    // a tarefa não muda sermões: nenhuma camada posterior é da 1C3-01, e o registro diz 0 sermões alterados
+    assert.ok(!CAMADAS.some((c) => /1C3-01/.test(`${c.id} ${c.tarefa || ''}`)));
+    const and = REG.etapas.etapa_1.subetapas['1C3'].tarefas.andamento.find((a) => a.tarefa === '1C3-01');
+    assert.match(and.estado, /^concluída/);
+    assert.equal(and.resultado.sermoes_alterados, 0);
+    assert.equal(and.registro, 'revisao-1883/inventario-notas-1893.json');
+  });
 });

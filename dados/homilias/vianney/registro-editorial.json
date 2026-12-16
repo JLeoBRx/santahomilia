@@ -2014,7 +2014,7 @@
     },
     "1C3": {
      "nome": "Fechamento da Etapa 1",
-     "estado": "em andamento: autorizada em 2026-12-16 («Vianney — Aprovação da V13, atualização documental e execução da 1C3» (responsável, 2026-12-16)); tarefas 1C3-01 a 1C3-07 registradas",
+     "estado": "em andamento: autorizada em 2026-12-16 («Vianney — Aprovação da V13, atualização documental e execução da 1C3» (responsável, 2026-12-16)); tarefas 1C3-01 a 1C3-07 registradas; 1C3-01 concluída em 2026-12-16",
      "plano": [
       "Revisão das notas só de 1893 de todos os tomos (procurar comentários que não pareçam da edição de 1893, como o de v21).",
       "Notas sem chamada e chamadas sem nota (14 sermões, COLACAO.md).",
@@ -2119,7 +2119,34 @@
         "conclusao": "relatório consolidado; registro e testes; parada para a avaliação do responsável (merge, publicação e revisão do site são etapas posteriores)"
        }
       ],
-      "andamento": []
+      "andamento": [
+       {
+        "tarefa": "1C3-01",
+        "estado": "concluída: inventário registrado, sem mudança nos sermões (2026-12-16)",
+        "data": "2026-12-16",
+        "ponto_de_partida": "866ed67",
+        "registro": "revisao-1883/inventario-notas-1893.json",
+        "ferramenta": "ferramentas/homilias/vianney/inventario_notas_1893.py (levantar, conferir)",
+        "resultado": {
+         "notas_de_1893": 1103,
+         "por_tipo": {
+          "fonte": 960,
+          "glosa": 14,
+          "informacao": 53,
+          "comentario": 64,
+          "texto_atribuido": 12
+         },
+         "lidas_uma_a_uma": "246 notas que não são simples indicação de fonte, mais 6 indicações de fonte reclassificadas depois de lidas (remissão a nota, página ou sermão, ou frase dos editores depois da referência); as outras 857 são indicações de fonte curtas, classificadas pela regra e varridas por busca de frases dos editores.",
+         "texto_atribuido": "12 notas com aparência de texto do autor (11 com «(Note du Saint)»): v27-6, v80-11, v80-14, v80-15, v80-16, v81-5, v81-10, v83-1, v83-4, v83-6, v84-9, v84-13. Só v27-6 está num sermão de 1883; correspondência com 1883 não demonstrada; preservadas.",
+         "ressalva_le_saint": "16 notas de 1893 dos tomos 1 a 3 com «le/du Saint» para Vianney, registradas sob a ressalva de redação da 1C2-12 (mais as 20 de v64–v85 já registradas); 4 notas de 1893 dos tomos 2 e 3 dizem «le Vénérable» (fato anotado, sem decisão).",
+         "comentarios_alheios_a_obra": "nenhum além do de v21 (10 notas achadas pela busca nos tomos 1 a 3 e em v14 e v17, todas lidas e ligadas à obra).",
+         "v21": "V10 já aplicada em 2026-12-11, como a decisão diz: retirado o comentário polêmico; fica «Ce célèbre prodige est connu sous le nom de Miracle des Billettes.»; texto completo, trecho retirado e motivo em revisao-1883/notas-tomo1.json. Nenhuma nova mudança.",
+         "decisoes_registradas": "todas as 1103 sob a V10 (preservar como nota de 1893); v21-9 V10 exceção; v04-4 V23 (para a 1C3-06); 280 de v64–v85 com origem decidida na 1C2-12; 3 notas sem chamada (v19, v36, v52) para a 1C3-02.",
+         "sermoes_alterados": 0
+        },
+        "observacao": "A descrição da tarefa diz «retirar a nota» de v21; a decisão V10 manda retirar o comentário polêmico da nota, mantendo as notas de 1893 como rodapé. Seguiu-se a V10 («conforme a decisão já estabelecida»), que já estava aplicada."
+       }
+      ]
      }
     }
    },
