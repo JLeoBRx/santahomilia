@@ -31,6 +31,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from notas_origem import separar, juntar  # noqa: E402
+import camadas_1883  # noqa: E402
 
 RAIZ = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..'))
 V = os.path.join(RAIZ, 'dados', 'homilias', 'vianney')
@@ -52,6 +53,9 @@ def ler_sem_v13(cod):
     f = os.path.join(V, 'revisao-1883', 'pontuacao-aplicacao-tomo4.json')
     if not os.path.exists(f):
         return t
+    t = camadas_1883.depois_da_v13(cod, t)  # sem as camadas posteriores à V13
+    if t is None:
+        raise SystemExit('%s: as camadas posteriores à V13 não se desfazem' % cod)
     with open(f, encoding='utf-8') as g:
         its = [x for x in json.load(g)['itens'] if x['codigo'] == cod]
     for x in sorted(its, key=lambda x: -x['posicao_depois']):

@@ -420,3 +420,27 @@ aplicados, e o resumo.
 - `auditoria_tomo4.py`, `medida_1883.py` e `chamadas_1883.py conferir`: 0 erros. O tomo 4 não teve mudança de texto.
 - Testes do repositório: 547 de 547. O teste da aplicação confere as decisões do responsável e o efeito de cada uma.
   Confere também que aplicados + não aplicados + intactos por decisão somam 4435.
+
+### 7.12 Aprovação e documentação (16/12/2026)
+
+O responsável aprovou a V13 («Vianney — Aprovação da V13, atualização documental e execução da 1C3»). Antes de
+registrar a aprovação, conferi:
+- os commits `ce9dba2` e `f5d3475`;
+- este relatório;
+- os registros individuais: 4963 itens, que dão 4435 diferenças reais;
+- `pontuacao_1883.py conferir`: 0 erros;
+- os testes;
+- o ramo.
+
+Não houve divergência entre o relatório e o repositório. A V13 está registrada como aprovada e encerrada.
+
+Documentação (`pontuacao_1883.py documentar`, registro `linha-conferencia-v13.json`):
+- A linha `@conferencia` dos 77 sermões de 1883 passou a dizer «pontuação de 1883 conferida na imagem e aplicada
+  (V13, aprovada; revisao-1883/pontuacao-aplicacao-tomoN.json)».
+  - No tomo 4, a frase entrou no lugar de «pontuação pendente (V13)».
+  - Nos tomos 1 a 3, foi acrescentada no fim da linha.
+- O catálogo ganhou o registro da V13 em `revisao_1883.registros`.
+- O texto dos sermões e os inéditos não mudaram.
+
+Esta é a primeira camada posterior à V13 (`camadas-posteriores.json`). As conferências desfazem as camadas
+posteriores antes de comparar o texto com os registros da V13.

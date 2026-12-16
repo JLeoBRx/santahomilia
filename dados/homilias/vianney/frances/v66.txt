@@ -3,7 +3,7 @@
 @ordem-no-tomo 3
 @edicao-de-referencia 1883
 @texto-de-trabalho transcrição digitada da edição de 1893 (uso interno)
-@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12; algarismos no lugar de letras corrigidos na 1C2-15): palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página (revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-tomo4-e.json, registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); medida final em revisao-1883/medida-tomo4.json
+@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12; algarismos no lugar de letras corrigidos na 1C2-15): palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página (revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-tomo4-e.json, registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); pontuação de 1883 conferida na imagem e aplicada (V13, aprovada; revisao-1883/pontuacao-aplicacao-tomo4.json); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); medida final em revisao-1883/medida-tomo4.json
 
 @cabecalho
 1er AOUT

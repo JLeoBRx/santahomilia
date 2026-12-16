@@ -10,6 +10,7 @@ decisões e, com a autorização de 2026-12-16, aplicação no texto (comando ap
     python3 ferramentas/homilias/vianney/pontuacao_1883.py conferir
     python3 ferramentas/homilias/vianney/pontuacao_1883.py caixa
     python3 ferramentas/homilias/vianney/pontuacao_1883.py aplicar TOMO [--simular] [--refazer]
+    python3 ferramentas/homilias/vianney/pontuacao_1883.py documentar
 
 levantar  lê PASTA/lev-tN.json (levantamento_1883.py levantar N PASTA_OCR2 SAIDA PASTA/lev-tN.json, feito
           sobre o texto atual; o segundo OCR fica fora do repositório) e grava, para cada tomo,
@@ -47,6 +48,9 @@ aplicar   aplica no texto as decisões de um tomo (autorização de 2026-12-16; 
           (revisao-1883/pontuacao-decisoes-responsavel.tsv) valem no lugar da decisão da folha. Com --refazer, num
           tomo já aplicado: desfaz as trocas registradas (o arquivo tem de ser o da aplicação e voltar ao texto do
           levantamento) e aplica de novo com as decisões de agora.
+documentar  depois da aprovação da V13: troca a linha @conferencia dos 77 sermões de 1883 (registro em
+          revisao-1883/linha-conferencia-v13.json, primeira camada de revisao-1883/camadas-posteriores.json) e põe o
+          registro da V13 em revisao_1883.registros do catálogo. O texto dos sermões não muda.
 """
 import hashlib
 import json
@@ -55,6 +59,9 @@ import re
 import sys
 import unicodedata
 from collections import Counter, OrderedDict as O
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import camadas_1883  # noqa: E402
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
@@ -91,6 +98,11 @@ def sha(t):
 
 def texto(cod):
     return open(os.path.join(V, 'frances', cod + '.txt'), encoding='utf-8').read()
+
+
+def texto_v13(cod):
+    """o texto aplicado da V13: o de agora sem as camadas posteriores (camadas_1883.py); None se não se desfizerem"""
+    return camadas_1883.depois_da_v13(cod)
 
 
 def caminho(tomo):
@@ -744,6 +756,9 @@ def aplicar(tomo, simular=False, de_novo=False):
     for t in TOMOS:
         if t < tomo and not os.path.exists(aplicacao_caminho(t)):
             raise SystemExit('tomo %d: aplicar antes o tomo %d (ordem 1, 2, 3, 4)' % (tomo, t))
+    posteriores = [c for c, _, its in camadas_1883.camadas() if any(x['codigo'] in reg['sha256_texto'] for x in its)]
+    if posteriores:
+        raise SystemExit('tomo %d: há camadas posteriores à V13 nos sermões (%s); nada aplicado' % (tomo, ', '.join(posteriores)))
     atuais = O((cod, texto(cod)) for cod in reg['sha256_texto'])
     if de_novo:
         ap = json.load(open(aplicacao_caminho(tomo), encoding='utf-8'))
@@ -793,6 +808,114 @@ def desfazer(t, itens, cod):
         t = t[:p] + x['antes'] + t[p + len(x['depois']):]
     return t
 
+# --- documentação da V13 aprovada: linha @conferencia dos sermões e catálogo (primeira camada posterior à V13)
+DOC_REG = os.path.join(RV, 'linha-conferencia-v13.json')
+DOC_DATA = '2026-12-16'
+
+
+def sufixo_v13(tomo):
+    return 'pontuação de 1883 conferida na imagem e aplicada (V13, aprovada; revisao-1883/pontuacao-aplicacao-tomo%d.json)' % tomo
+
+
+def linha_v13(linha, tomo):
+    """a linha @conferencia com a V13: no tomo 4 no lugar de «pontuação pendente (V13)»; nos tomos 1 a 3, no fim"""
+    if tomo == 4:
+        if linha.count('pontuação pendente (V13)') != 1:
+            raise SystemExit('linha @conferencia do tomo 4 sem «pontuação pendente (V13)»: %s' % linha[:80])
+        return linha.replace('pontuação pendente (V13)', sufixo_v13(tomo))
+    if 'V13' in linha:
+        raise SystemExit('linha @conferencia já cita a V13: %s' % linha[:80])
+    return linha + '; ' + sufixo_v13(tomo)
+
+
+def documentar():
+    """troca a linha @conferencia dos 77 sermões de 1883 (registro em revisao-1883/linha-conferencia-v13.json, primeira
+    camada de revisao-1883/camadas-posteriores.json) e põe o registro da V13 em revisao_1883.registros do catálogo"""
+    if os.path.exists(DOC_REG) or camadas_1883.camadas():
+        raise SystemExit('documentação da V13 já feita (ou já há camadas posteriores); nada mudou')
+    if not all(os.path.exists(aplicacao_caminho(t)) for t in TOMOS):
+        raise SystemExit('V13 não aplicada nos quatro tomos')
+    itens, textos = [], O()
+    for tomo in TOMOS:
+        for cod in ler(tomo)['sha256_texto']:
+            t = texto(cod)
+            m = list(re.finditer(r'(?m)^@conferencia .*$', t))
+            if len(m) != 1:
+                raise SystemExit('%s: linha @conferencia' % cod)
+            antes = m[0].group(0)
+            depois = linha_v13(antes, tomo)
+            itens.append(O([('id', cod + '-conferencia-v13'), ('codigo', cod), ('tomo', tomo), ('bloco', '@conferencia'), ('acao', 'S'),
+                            ('posicao_antes', m[0].start()), ('posicao_depois', m[0].start()), ('antes', antes), ('depois', depois)]))
+            textos[cod] = t[:m[0].start()] + depois + t[m[0].end():]
+    rec = O([('_leia', ['Atualização documental da V13 aprovada (autorização do responsável de %s, «Vianney — Aprovação da V13, '
+                        'atualização documental e execução da 1C3», seção 3). Gerado por pontuacao_1883.py documentar.' % DOC_DATA,
+                        'Só a linha de metadados @conferencia de cada sermão de 1883 muda: no tomo 4, «pontuação pendente (V13)» dá '
+                        'lugar à V13 aplicada e aprovada; nos tomos 1 a 3, a V13 é acrescentada no fim. O texto dos sermões não '
+                        'muda. Primeira camada posterior à V13 (revisao-1883/camadas-posteriores.json): «posicao_depois» é o '
+                        'começo da linha no arquivo.']),
+               ('tarefa', 'atualização documental da V13'), ('data', DOC_DATA), ('itens', itens)])
+    ind = O([('_leia', ['Camadas de mudanças nos sermões depois da aplicação da V13, na ordem em que foram feitas. Cada registro '
+                        'tem itens com «codigo», «posicao_depois» (começo do trecho no texto depois da camada), «antes» e «depois». '
+                        'Desfeitas da última para a primeira, volta o texto aplicado da V13, que pontuacao_1883.py, '
+                        'auditoria_tomo4.py, medida_1883.py, chamadas_1883.py e os testes conferem com os seus registros '
+                        '(ferramentas/homilias/vianney/camadas_1883.py).']),
+             ('camadas', [O([('id', 'V13-doc'), ('registro', 'revisao-1883/linha-conferencia-v13.json'), ('data', DOC_DATA),
+                             ('tarefa', 'atualização documental da V13: linha @conferencia dos 77 sermões de 1883')])])])
+    arq_cat = os.path.join(V, 'catalogo.json')
+    cat = json.load(open(arq_cat, encoding='utf-8'), object_pairs_hook=O)
+    n = 0
+    tomo_de = {x['codigo']: x['tomo'] for x in itens}
+    for sm in cat['sermoes']:
+        if sm['codigo'] not in tomo_de:
+            continue
+        r = 'revisao-1883/pontuacao-aplicacao-tomo%d.json' % tomo_de[sm['codigo']]
+        if r not in sm['revisao_1883']['registros']:
+            sm['revisao_1883']['registros'].append(r)
+            n += 1
+    for cod, t in textos.items():
+        with open(os.path.join(V, 'frances', cod + '.txt'), 'w', encoding='utf-8') as f:
+            f.write(t)
+    for caminho_, obj in ((DOC_REG, rec), (camadas_1883.INDICE, ind), (arq_cat, cat)):
+        with open(caminho_, 'w', encoding='utf-8') as f:
+            json.dump(obj, f, ensure_ascii=False, indent=1)
+            f.write('\n')
+    print('linhas @conferencia trocadas: %d; catálogo: %d sermões com o registro da V13' % (len(itens), n))
+
+
+def conferir_documentacao(erros, linhas):
+    if not os.path.exists(DOC_REG):
+        return
+    doc = json.load(open(DOC_REG, encoding='utf-8'))
+    ids = [c[0] for c in camadas_1883.camadas()]
+    if not ids or ids[0] != 'V13-doc':
+        erros.append('documentação da V13: não é a primeira camada posterior')
+    cat = {x['codigo']: x for x in json.load(open(os.path.join(V, 'catalogo.json'), encoding='utf-8'))['sermoes']}
+    cods = []
+    for tomo in TOMOS:
+        for cod in ler(tomo)['sha256_texto']:
+            cods.append(cod)
+            its = [x for x in doc['itens'] if x['codigo'] == cod]
+            v13 = texto_v13(cod)
+            t = camadas_1883.depois_de(cod, 'V13-doc')
+            if len(its) != 1 or v13 is None or t is None:
+                erros.append('%s: documentação da V13 sem registro ou camadas que não se desfazem' % cod)
+                continue
+            x = its[0]
+            if x['tomo'] != tomo or x['depois'] != linha_v13(x['antes'], tomo):
+                erros.append('%s: linha @conferencia diferente da regra' % cod)
+            m = re.search(r'(?m)^@conferencia .*$', v13)
+            if not m or m.group(0) != x['antes'] or m.start() != x['posicao_antes']:
+                erros.append('%s: «antes» da linha @conferencia não é a do texto aplicado da V13' % cod)
+            if camadas_1883.refazer_itens(v13, doc['itens'], cod) != t:
+                erros.append('%s: a documentação da V13 muda algo além da linha @conferencia' % cod)
+            if 'revisao-1883/pontuacao-aplicacao-tomo%d.json' % tomo not in cat[cod]['revisao_1883']['registros']:
+                erros.append('%s: catálogo sem o registro da V13' % cod)
+            if 'pendente (V13)' in texto(cod):
+                erros.append('%s: «pendente (V13)» no arquivo' % cod)
+    if sorted(x['codigo'] for x in doc['itens']) != sorted(cods):
+        erros.append('documentação da V13: sermões diferentes dos da V13')
+    linhas.append('documentação da V13: %d linhas @conferencia, catálogo com o registro da V13' % len(doc['itens']))
+
 
 def conferir():
     erros, linhas = [], []
@@ -811,9 +934,13 @@ def conferir():
             ap = json.load(open(aplicacao_caminho(tomo), encoding='utf-8'), object_pairs_hook=O)
             if ap['sha256_antes'] != reg['sha256_texto']:
                 erros.append('tomo %d: «sha256_antes» da aplicação não é o texto do levantamento' % tomo)
-            originais = O()
+            originais, v13 = O(), O()
             for cod, h in reg['sha256_texto'].items():
-                t = texto(cod)
+                t = texto_v13(cod)  # o arquivo de agora sem as camadas posteriores registradas (camadas_1883.py)
+                if t is None:
+                    erros.append('tomo %d %s: as camadas posteriores à V13 não se desfazem' % (tomo, cod))
+                    t = ''
+                v13[cod] = t
                 if sha(t) != ap['sha256_depois'].get(cod):
                     erros.append('tomo %d %s: o arquivo mudou depois da aplicação' % (tomo, cod))
                 o = desfazer(t, ap['itens'], cod)
@@ -825,7 +952,7 @@ def conferir():
                 if json.loads(json.dumps(rec)) != json.loads(json.dumps(ap)):
                     erros.append('tomo %d: o registro da aplicação não é o que as decisões produzem' % tomo)
                 for cod, t in depois.items():
-                    if t != texto(cod):
+                    if t != v13[cod]:
                         erros.append('tomo %d %s: o arquivo não é o que as decisões produzem' % (tomo, cod))
                 for x in ap['itens']:
                     if not so_pontuacao(x['antes'], x['depois'], x['caixa']):
@@ -897,6 +1024,7 @@ def conferir():
         sem = [k for k, r in rc.items() if r[0] != 'confirma' and k not in resp]
         linhas.append('decisões do responsável: %d, %s; não confirmados sem decisão: %d' % (
             len(resp), dict(Counter(v[0] for v in resp.values())), len(sem)))
+    conferir_documentacao(erros, linhas)
     print('\n'.join(linhas))
     print('erros: %d' % len(erros))
     for e in erros[:30]:
@@ -912,6 +1040,9 @@ if __name__ == '__main__':
         folhas(int(sys.argv[2]), sys.argv[3])
     elif cmd == 'decidir':
         decidir(int(sys.argv[2]), sys.argv[3])
+    elif cmd == 'documentar':
+        documentar()
+        sys.exit(0 if conferir() else 1)
     elif cmd == 'conferir':
         sys.exit(0 if conferir() else 1)
     elif cmd == 'caixa':

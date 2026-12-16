@@ -32,6 +32,7 @@ RV = os.path.join(V, 'revisao-1883')
 REG = os.path.join(RV, 'auditoria-tomo4.json')
 sys.path.insert(0, AQUI)
 from medida_1883 import CONFERENCIA_1C2_13  # noqa: E402
+import camadas_1883  # noqa: E402
 
 BASE = 'b1b5139'  # texto do tomo 4 antes da revisão (o mesmo da 1C2-02)
 FINAL = '235ed4d'  # último commit que mudou o texto (1C2-13)
@@ -48,6 +49,9 @@ CORRECOES = O([
     ('1C2-16', 'revisao-1883/linha-conferencia-tomo4.json'),  # a linha @conferencia cita a correção (ressalva da aprovação)
     ('V13', 'revisao-1883/pontuacao-aplicacao-tomo4.json'),  # pontuação de 1883 conferida na imagem (aplicação autorizada em 16/12/2026)
 ])
+# depois da V13, as camadas de revisao-1883/camadas-posteriores.json (documentação da V13, tarefas da 1C3), na ordem
+for _cid, _reg, _ in camadas_1883.camadas():
+    CORRECOES[_cid] = _reg
 REGISTROS = O([
     ('1C2-04', 'revisao-1883/registro-tomo4.json'), ('1C2-05', 'revisao-1883/registro-tomo4-b.json'),
     ('1C2-06', 'revisao-1883/registro-tomo4-c.json e revisao-1883/epigrafes-tomo4.json'), ('1C2-07', 'revisao-1883/registro-tomo4-d.json'),
@@ -394,7 +398,7 @@ def auditar():
     for tarefa, nome, r, linhas in por_correcao:
         for cod, x in linhas.items():
             x['igual_ao_registro'] = cur[cod] == agora[cod]
-        correcoes.append(O([('tarefa', tarefa), ('registro', nome), ('trocas', len(r['itens'])),
+        correcoes.append(O([('tarefa', tarefa), ('registro', nome), ('trocas', sum(1 for i in r['itens'] if i['codigo'] in TOMO4)),
                             ('sermoes_mudados', [c for c, x in linhas.items() if x['mudou']]), ('sermoes', linhas),
                             ('todos_iguais_ao_registro', all(x['igual_ao_registro'] for x in linhas.values()))]))
     reg = O()

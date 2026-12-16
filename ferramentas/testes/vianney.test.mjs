@@ -51,6 +51,7 @@ const NOTAS_RENUMERADAS = new Set((fs.existsSync(path.join(V, 'revisao-1883', 'r
 const V13AP = [1, 2, 3, 4].filter((t) => fs.existsSync(path.join(V, 'revisao-1883', `pontuacao-aplicacao-tomo${t}.json`)))
   .map((t) => ler(`revisao-1883/pontuacao-aplicacao-tomo${t}.json`));
 const desfazerV13 = (t, itens) => {
+  if (t === null) return null;
   for (const x of [...itens].sort((a, b) => b.posicao_depois - a.posicao_depois)) {
     const p = x.posicao_depois;
     if (t.slice(p, p + x.depois.length) !== x.depois) return null;
@@ -58,9 +59,27 @@ const desfazerV13 = (t, itens) => {
   }
   return t;
 };
+// camadas posteriores à V13 (revisao-1883/camadas-posteriores.json: documentação da V13, tarefas da 1C3), na ordem; cada
+// registro tem trocas com «posicao_depois». Desfeitas da última para a primeira, volta o texto aplicado da V13
+// (ferramentas/homilias/vianney/camadas_1883.py faz o mesmo nas ferramentas).
+const CAMADAS = fs.existsSync(path.join(V, 'revisao-1883', 'camadas-posteriores.json'))
+  ? ler('revisao-1883/camadas-posteriores.json').camadas.map((c) => ({ ...c, itens: ler(c.registro).itens })) : [];
+const textoDepoisDe = (cod, camada) => {
+  // o texto logo depois da camada indicada (null: o texto aplicado da V13), desfazendo as camadas seguintes
+  const k = camada === null ? 0 : CAMADAS.findIndex((c) => c.id === camada) + 1;
+  assert.ok(k >= 0, `camada ${camada}`);
+  let t = texto(cod);
+  for (const c of CAMADAS.slice(k).reverse()) t = desfazerV13(t, c.itens.filter((x) => x.codigo === cod));
+  return t;
+};
+const DEPOIS_V13 = new Map();
+const textoDepoisDaV13 = (cod) => {
+  if (!DEPOIS_V13.has(cod)) DEPOIS_V13.set(cod, textoDepoisDe(cod, null));
+  return DEPOIS_V13.get(cod);
+};
 const ANTES_V13 = new Map();
 const textoAntesDaV13 = (cod) => {
-  if (!ANTES_V13.has(cod)) ANTES_V13.set(cod, desfazerV13(texto(cod), V13AP.flatMap((r) => r.itens).filter((x) => x.codigo === cod)));
+  if (!ANTES_V13.has(cod)) ANTES_V13.set(cod, desfazerV13(textoDepoisDaV13(cod), V13AP.flatMap((r) => r.itens).filter((x) => x.codigo === cod)));
   return ANTES_V13.get(cod);
 };
 const noTextoOuAntesDaV13 = (cod, trecho) => texto(cod).includes(trecho) || (textoAntesDaV13(cod) ?? '').includes(trecho);
@@ -1368,7 +1387,8 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     // os arquivos de hoje são os auditados: os do commit 235ed4d, ou, depois de uma correção posterior registrada, os desse commit com
     // só as trocas do registro da correção (sha256_atual); nenhum outro sermão muda
     for (const x of CP) {
-      const r = ler(x.registro).itens;
+      // as trocas do tomo 4 (a documentação da V13 tem também as linhas dos tomos 1 a 3, fora desta auditoria)
+      const r = ler(x.registro).itens.filter((i) => T4.includes(i.codigo));
       assert.deepEqual(Object.keys(x.sermoes), T4, `${x.tarefa}: os 22 sermões comparados`);
       assert.equal(x.trocas, r.length, x.tarefa);
       assert.deepEqual(x.sermoes_mudados, [...new Set(r.map((i) => i.codigo))].sort(), x.tarefa);
@@ -1466,7 +1486,7 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.deepEqual(achados, []);
     // medida refeita (982 -> 980), catálogo e auditoria com a correção; a linha @conferencia não mudou
     assert.equal(ler('revisao-1883/medida-tomo4.json').refeita.diferencas_antes_da_correcao, 982);
-    assert.deepEqual(ler('revisao-1883/auditoria-tomo4.json').correcoes_posteriores.map((x) => [x.tarefa, x.registro, x.trocas]), [['1C2-15', 'revisao-1883/registro-tomo4-e.json', 8], ['1C2-16', 'revisao-1883/linha-conferencia-tomo4.json', 16], ['V13', 'revisao-1883/pontuacao-aplicacao-tomo4.json', 395]]);
+    assert.deepEqual(ler('revisao-1883/auditoria-tomo4.json').correcoes_posteriores.map((x) => [x.tarefa, x.registro, x.trocas]), [['1C2-15', 'revisao-1883/registro-tomo4-e.json', 8], ['1C2-16', 'revisao-1883/linha-conferencia-tomo4.json', 16], ['V13', 'revisao-1883/pontuacao-aplicacao-tomo4.json', 395], ['V13-doc', 'revisao-1883/linha-conferencia-v13.json', 16]]);
     for (let n = 64; n <= 79; n++) assert.ok(CAT.find((x) => x.codigo === `v${n}`).revisao_1883.registros.includes('revisao-1883/registro-tomo4-e.json'), `v${n}`);
     for (let n = 64; n <= 79; n++) assert.match(texto(`v${n}`), /^@conferencia revisto pela edição de 1883 \(tarefas 1C2-03 a 1C2-12; algarismos no lugar de letras corrigidos na 1C2-15\)/m, `v${n}`);
   });
@@ -1522,7 +1542,8 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
       assert.ok(it, c);
       assert.equal(it.bloco, '@conferencia');
       assert.match(it.antes, /^@conferencia revisto pela edição de 1883 \(tarefas 1C2-03 a 1C2-12\): /, c);
-      assert.equal(texto(c).split('\n').filter((l) => l.startsWith('@conferencia ')).join('\n'), nova, c);
+      // a linha da 1C2-16 é a do texto aplicado da V13; a documentação da V13 trocou-a depois (camada V13-doc)
+      assert.equal(textoDepoisDaV13(c).split('\n').filter((l) => l.startsWith('@conferencia ')).join('\n'), nova, c);
       assert.ok(!texto(c).includes(it.antes), c);
     }
     const cp = ler('revisao-1883/auditoria-tomo4.json').correcoes_posteriores.find((x) => x.tarefa === '1C2-16');
@@ -1664,7 +1685,8 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
         assert.ok(!/(^|[^.])\.\.(?!\.)|\.{4,}/.test(x.depois.replace(/F\.\.|etc\.\./g, '')), `${x.id}: reticências fora do critério`);
       }
       for (const cod of Object.keys(R.sha256_texto)) {
-        const agora = texto(cod), its = A.itens.filter((x) => x.codigo === cod);
+        // o texto aplicado da V13: o de agora sem as camadas posteriores (documentação da V13, 1C3)
+        const agora = textoDepoisDaV13(cod) ?? '', its = A.itens.filter((x) => x.codigo === cod);
         assert.equal(sha(agora), A.sha256_depois[cod], `${cod}: o arquivo mudou depois da aplicação`);
         const antes = desfazerV13(agora, its);
         assert.ok(antes !== null && sha(antes) === R.sha256_texto[cod], `${cod}: desfeitas as trocas, não volta o texto do levantamento`);
@@ -1711,5 +1733,43 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     } else {
       assert.match(PP.estado, /aplicação não autorizada$|aplicação em curso/);
     }
+  });
+
+  test('V13 aprovada: documentação (linha @conferencia dos 77 sermões de 1883 e catálogo), primeira camada posterior; só a linha de metadados muda', () => {
+    const DOC = ler('revisao-1883/linha-conferencia-v13.json');
+    assert.equal(CAMADAS[0]?.id, 'V13-doc');
+    assert.equal(CAMADAS[0].registro, 'revisao-1883/linha-conferencia-v13.json');
+    const sufixo = (t) => `pontuação de 1883 conferida na imagem e aplicada (V13, aprovada; revisao-1883/pontuacao-aplicacao-tomo${t}.json)`;
+    const cods = [];
+    for (const t of [1, 2, 3, 4]) {
+      for (const c of Object.keys(ler(`revisao-1883/pontuacao-tomo${t}.json`).sha256_texto)) {
+        cods.push(c);
+        const its = DOC.itens.filter((x) => x.codigo === c);
+        assert.equal(its.length, 1, c);
+        const x = its[0], v13 = textoDepoisDaV13(c), depoisDoc = textoDepoisDe(c, 'V13-doc');
+        assert.ok(v13 !== null && depoisDoc !== null, `${c}: camadas`);
+        // a linha de antes é a do texto aplicado da V13; a nova cita a V13 aprovada e não fala de pendência
+        assert.equal(v13.split('\n').find((l) => l.startsWith('@conferencia ')), x.antes, c);
+        assert.equal(depoisDoc.split('\n').find((l) => l.startsWith('@conferencia ')), x.depois, c);
+        if (t === 4) assert.equal(x.depois, x.antes.replace('pontuação pendente (V13)', sufixo(4)), c);
+        else assert.equal(x.depois, `${x.antes}; ${sufixo(t)}`, c);
+        assert.ok(!texto(c).includes('pendente (V13)') && !texto(c).includes('pontuação pendente'), c);
+        // só a linha muda: sem ela, o texto da camada é o aplicado da V13
+        assert.equal(depoisDoc.replace(x.depois, x.antes), v13, c);
+        assert.equal(depoisDoc.split('\n').length, v13.split('\n').length, c);
+        assert.ok(CAT.find((s) => s.codigo === c).revisao_1883.registros.includes(`revisao-1883/pontuacao-aplicacao-tomo${t}.json`), `${c}: catálogo`);
+      }
+    }
+    assert.equal(cods.length, 77);
+    assert.deepEqual(DOC.itens.map((x) => x.codigo).sort(), cods.sort());
+    // os inéditos continuam só com a transcrição, sem a V13
+    for (const s of CAT.filter((x) => x.inedito)) {
+      assert.match(texto(s.codigo), /^@conferencia só com transcrição \(decisão V1\)$/m, s.codigo);
+      assert.ok(!DOC.itens.some((x) => x.codigo === s.codigo) && !s.revisao_1883, s.codigo);
+    }
+    const V13 = REG.decisoes.find((d) => d.id === 'V13');
+    assert.match(V13.estado, /^decidida; aplicada .*aprovada pelo responsável em 2026-12-16 e encerrada/);
+    assert.match(REG.etapas.etapa_1.passada_de_pontuacao.estado, /aprovada e encerrada em 2026-12-16/);
+    assert.equal(REG.etapas.etapa_1.passada_de_pontuacao.documentacao.registro, 'revisao-1883/linha-conferencia-v13.json');
   });
 });

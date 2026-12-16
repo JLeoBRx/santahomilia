@@ -33,6 +33,7 @@ from collections import Counter, OrderedDict as O
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
 from montar_etapa1 import titulo_de, ocasiao_de, sem_marcas  # noqa: E402
+import camadas_1883  # noqa: E402
 
 RAIZ = os.path.abspath(os.path.join(AQUI, '..', '..', '..'))
 V = os.path.join(RAIZ, 'dados', 'homilias', 'vianney')
@@ -124,10 +125,14 @@ def fora_da_contagem(antes, depois):
 
 
 def antes_da_v13(cod, t):
-    """o texto sem as trocas da V13 (revisao-1883/pontuacao-aplicacao-tomo4.json), desfeitas pela posição registrada"""
+    """o texto sem as trocas da V13 (revisao-1883/pontuacao-aplicacao-tomo4.json), desfeitas pela posição registrada,
+    depois de desfeitas as camadas posteriores à V13 (camadas_1883.py)"""
     f = os.path.join(RV, 'pontuacao-aplicacao-tomo4.json')
     if not os.path.exists(f):
         return t
+    t = camadas_1883.depois_da_v13(cod, t)
+    if t is None:
+        return None
     with open(f, encoding='utf-8') as g:
         its = [x for x in json.load(g)['itens'] if x['codigo'] == cod]
     for x in sorted(its, key=lambda x: -x['posicao_depois']):
@@ -378,6 +383,9 @@ def cabecalho(t):
 
 
 def catalogo():
+    if os.path.exists(os.path.join(V, 'revisao-1883', 'camadas-posteriores.json')):
+        raise SystemExit('há camadas posteriores à V13 (revisao-1883/camadas-posteriores.json): este comando reescreveria a linha '
+                         '@conferencia e o catálogo sem elas; nada mudou')
     arq = os.path.join(V, 'catalogo.json')
     cat = json.load(open(arq, encoding='utf-8'), object_pairs_hook=O)
     regs = OrderedDict_regs()
@@ -464,7 +472,9 @@ def conferir():
         orig = Counter(re.findall(r'(?m)^@nota(?: \d+|-sem-chamada) (1883|1893|projeto)$', t))
         if s.get('notas_por_origem') != {o: orig[o] for o in ('1883', '1893', 'projeto') if orig[o]}:
             erros.append('%s: notas_por_origem' % c)
-        linha = re.search(r'(?m)^@conferencia .*$', t).group(0)
+        # a linha da 1C2 confere-se no texto aplicado da V13 (sem as camadas posteriores; a documentação da V13 troca a
+        # linha e confere-se em pontuacao_1883.py conferir)
+        linha = re.search(r'(?m)^@conferencia .*$', (camadas_1883.depois_da_v13(c, t) if c in DE_1883 else t) or '').group(0)
         if c in DE_1883 and linha != CONFERENCIA:
             erros.append('%s: linha @conferencia' % c)
         if c in INEDITOS and linha != '@conferencia só com transcrição (decisão V1)':

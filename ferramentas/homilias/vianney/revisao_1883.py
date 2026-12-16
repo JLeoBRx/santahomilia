@@ -572,6 +572,9 @@ def catalogo(tomo):
     """depois de aplicar: atualiza no catálogo as contagens (parágrafos, notas, palavras) dos sermões revistos,
     registra o estado da revisão e troca a linha @conferencia do cabeçalho de cada arquivo"""
     from collections import Counter, OrderedDict
+    if os.path.exists(os.path.join(V, 'revisao-1883', 'camadas-posteriores.json')):
+        raise SystemExit('há camadas posteriores à V13 (revisao-1883/camadas-posteriores.json): este comando reescreveria a linha '
+                         '@conferencia e o catálogo sem elas; nada mudou')
     arq_cat = os.path.join(V, 'catalogo.json')
     cat = json.load(open(arq_cat, encoding='utf-8'), object_pairs_hook=OrderedDict)
     regs = []

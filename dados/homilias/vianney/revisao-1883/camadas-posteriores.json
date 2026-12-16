@@ -1,0 +1,13 @@
+{
+ "_leia": [
+  "Camadas de mudanças nos sermões depois da aplicação da V13, na ordem em que foram feitas. Cada registro tem itens com «codigo», «posicao_depois» (começo do trecho no texto depois da camada), «antes» e «depois». Desfeitas da última para a primeira, volta o texto aplicado da V13, que pontuacao_1883.py, auditoria_tomo4.py, medida_1883.py, chamadas_1883.py e os testes conferem com os seus registros (ferramentas/homilias/vianney/camadas_1883.py)."
+ ],
+ "camadas": [
+  {
+   "id": "V13-doc",
+   "registro": "revisao-1883/linha-conferencia-v13.json",
+   "data": "2026-12-16",
+   "tarefa": "atualização documental da V13: linha @conferencia dos 77 sermões de 1883"
+  }
+ ]
+}

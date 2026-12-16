@@ -2061,7 +2061,7 @@
     }
    },
    "passada_de_pontuacao": {
-    "estado": "planejada (decisão V13); levantamento, conferência e registro concluídos em 2026-12-16 nos quatro tomos; aplicação concluída em 2026-12-16 nos quatro tomos (4420 trocas; 5 itens de caixa não aplicados, registrados; 10 intactos por decisão do responsável); aguarda a avaliação do responsável",
+    "estado": "planejada (decisão V13); levantamento, conferência e registro concluídos em 2026-12-16 nos quatro tomos; aplicação concluída em 2026-12-16 nos quatro tomos (4420 trocas; 5 itens de caixa não aplicados, registrados; 10 intactos por decisão do responsável); aprovada e encerrada em 2026-12-16 (avaliação do responsável: «Vianney — Aprovação da V13, atualização documental e execução da 1C3»)",
     "alcance": "os quatro tomos de 1883",
     "criterio": "uniforme nos quatro tomos: a política de pontuação da V11 (opção 1), com cada diferença conferida na imagem de 1883",
     "ponto_de_partida": "tomo 4: as 418 diferenças de pontuação a conferir do levantamento (revisao-1883/levantamento-tomo4.json, categoria pontuacao); tomos 1 a 3: ainda sem levantamento da pontuação fora dos parênteses",
@@ -2386,6 +2386,19 @@
       "Testes: o teste da V13 separado em levantamento/conferência e aplicação; o novo confere os limites negativos (texto, ilegíveis, fora, V5 e não aplicados no lugar, chamadas, linhas @, blocos e palavras iguais, só as letras de caixa conferidas mudam, só pontuação em cada troca). Os testes da V11, 1C2-05 e 1C2-13 conferem os seus trechos no texto de antes da V13 ou aceitam a pontuação de 1883 aplicada (v23 «suivre, le», v51 «Charles-Quint (mourut)»)."
      ],
      "texto_oficial": "77 arquivos de sermão mudados só nas trocas registradas: desfeitas as trocas, cada arquivo volta ao sha256 do levantamento (pontuacao_1883.py conferir, 0 erros)."
+    },
+    "aprovacao": {
+     "data": "2026-12-16",
+     "texto": "O responsável aprovou a V13 (aplicação nos commits ce9dba2 e f5d3475): diferenças reais aplicadas segundo as decisões registradas; 364 «texto», 8 ilegíveis e 13 «fora» preservados; 143 erros de 1883 pela V5; 229 casos de pontuação e caixa tratados juntos, cada um conferido na imagem; reticências em três pontos; v28-s040 «texto».",
+     "conferencia_antes_do_registro": "Conferidos em 2026-12-16 antes de registrar a aprovação: os dois commits no ramo, o relatório (RELATORIO-V13.md), os registros individuais (4963 itens: 4408 «1883», 27 «outra», 364 «texto», 143 «erro1883», 8 ilegíveis, 13 «fora»; 4435 diferenças reais), pontuacao_1883.py conferir sem erros, ramo limpo e sincronizado e os testes (547 de 547). Nenhuma divergência entre o relatório e o repositório."
+    },
+    "documentacao": {
+     "data": "2026-12-16",
+     "autorizacao": "seção 3 do documento de aprovação da V13",
+     "registro": "revisao-1883/linha-conferencia-v13.json",
+     "o_que": "Linha @conferencia dos 77 sermões de 1883: no tomo 4, «pontuação pendente (V13)» deu lugar a «pontuação de 1883 conferida na imagem e aplicada (V13, aprovada; revisao-1883/pontuacao-aplicacao-tomo4.json)»; nos tomos 1 a 3, a mesma frase (com o registro do tomo) foi acrescentada no fim da linha. Catálogo: o registro da V13 do tomo entrou em revisao_1883.registros dos 77 sermões. O texto dos sermões e os inéditos não mudaram.",
+     "camadas": "Primeira camada posterior à V13 (revisao-1883/camadas-posteriores.json; ferramentas/homilias/vianney/camadas_1883.py): as conferências da V13, da auditoria do tomo 4 (que a inclui nas correções posteriores), da medida e das chamadas desfazem as camadas posteriores antes de conferir; as tarefas da 1C3 entram como camadas seguintes.",
+     "ferramenta": "pontuacao_1883.py documentar (e conferir)"
     }
    }
   }
@@ -2903,7 +2916,7 @@
    "decisao": "Os 418 itens de pontuação ficam fora da 1C2-03. Registra-se uma passada própria de pontuação para os quatro tomos, a ser feita depois da 1C2, com critério uniforme. A pontuação dos sermões do tomo 4 não é alterada agora.",
    "alcance": "Os quatro tomos de 1883. O critério é o da política de pontuação já aprovada (V11, opção 1: seguir 1883 na pontuação textual, sem harmonizações conjecturais), aplicado do mesmo modo nos quatro tomos.",
    "aplicacao": "Passada própria, depois da 1C2 (etapa_1.passada_de_pontuacao). Aplicada em 2026-12-16 nos quatro tomos (etapa_1.passada_de_pontuacao.aplicacao).",
-   "estado": "decidida; aplicada nos quatro tomos em 2026-12-16 (4420 trocas; 5 itens de caixa não aplicados, registrados; 10 intactos por decisão do responsável); a conclusão da aplicação não equivale à aprovação final da V13",
+   "estado": "decidida; aplicada nos quatro tomos em 2026-12-16 (4420 trocas; 5 itens de caixa não aplicados, registrados; 10 intactos por decisão do responsável); aprovada pelo responsável em 2026-12-16 e encerrada",
    "atualizacoes": [
     {
      "data": "2026-12-12",
@@ -2927,6 +2940,10 @@
     {
      "data": "2026-12-16",
      "texto": "Decisão do responsável sobre os 17 não aplicados («Aceitar as propostas»): 8 «texto», 2 «outra» aplicadas (v27-s026, v60-s005), 2 «ilegivel» (v46-s029, v58-s016); os 5 de caixa ficam como estão, registrados. Aplicação refeita nos quatro tomos com essas decisões (revisao-1883/pontuacao-decisoes-responsavel.tsv): 4420 trocas, 5 não aplicados. Relatório: RELATORIO-V13.md, seção 7.11."
+    },
+    {
+     "data": "2026-12-16",
+     "texto": "Aprovada pelo responsável e encerrada, depois de conferidos os commits, o relatório, os registros e os testes. Documentação atualizada: linha @conferencia dos 77 sermões de 1883 e catálogo (revisao-1883/linha-conferencia-v13.json)."
     }
    ]
   },
