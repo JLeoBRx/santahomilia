@@ -144,3 +144,21 @@ v57-s037	texto
 v57-s043	texto
 v58-s001	texto
 v58-s008	erro1883	.	ponto solto baixo entre «un» e «frère» («un. frère»): marca da composição sem função na frase; o texto não tem sinal
+folha	017
+v58-s019	texto
+v58-s020	erro1883	.	ponto solto a meia altura entre «que» e «sans» («que.sans»): marca da composição sem função na frase; o texto não tem sinal
+v58-s028	erro1883	∅	1883 não tem sinal entre «absent» e «Lorsqu’il», que começa frase com maiúscula («il était absent Lorsqu’il aperçut»): falta o ponto final, erro evidente; o texto tem «.»
+v58-s031	texto
+v59-s002	texto
+v59-s004	texto
+v59-s021	texto
+folha	018
+v59-s035	erro1883	∅	1883 termina o parágrafo em «ciel» sem ponto final, antes de «6° Je dis»: falta o ponto, erro evidente; o texto tem «.»
+folha	019
+v59-s073	erro1883	.	ponto solto baixo entre «en» e «être» («en . être»): marca da composição sem função na frase; o texto não tem sinal
+v59-s074	erro1883	..	1883 «temps..»: ponto final seguido de um segundo ponto menor, solto: sinal duplo, erro de composição; o texto tem «.»
+v59-s076	outra	.....	1883 «malheureuse..... »» (reticências, cinco pontos), sem os dois-pontos que o texto tem («malheureuse : ....»)
+v59-s077	erro1883	..	1883 «écoutez..»: ponto final seguido de um segundo ponto menor, solto: sinal duplo, erro de composição; o texto tem «.»
+v60-s006	texto
+v60-s010	texto
+v60-s015	texto
