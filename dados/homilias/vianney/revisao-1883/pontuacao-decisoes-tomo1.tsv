@@ -1,0 +1,18 @@
+# V13, tomo 1: decisões da conferência na imagem de 1883 (pontuacao_1883.py decidir 1 este-arquivo)
+# linha «folha NNN»: folha vista, os itens dela sem linha própria ficam «1883» (a imagem mostra o sinal do OCR 1)
+folha	001
+v01-s008	texto
+v01-s009	erro1883	.	ponto solto baixo depois de «je» («que je. me dispose»): marca da composição sem função na frase; o texto não tem sinal
+v01-s016	fora		numeração de seção («I. —» em 1883): estrutura, fora da V13 (o travessão depois do número de seção não é contado)
+v01-s019	erro1883	.	ponto solto baixo depois de «de» («par les rues de. Jérusalem»): marca da composição sem função na frase; o texto não tem sinal
+v01-s020	texto
+folha	002
+v01-s046	erro1883	,	marca baixa em forma de vírgula entre «du» e «Fils» («du ,Fils de l’Homme»): marca da composição sem função na frase; o texto não tem sinal
+v01-s061	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «fille....., où» (cinco pontos e vírgula), o texto «fille..., où»
+v01-s075	texto		1883 «lisez , / et comptez»: vírgula no fim da linha, que o OCR 1 não leu; é o sinal do texto
+folha	003
+v01-s113	erro1883	.	ponto solto baixo sob o começo de «tomber» («de .tomber dans le»): marca da composição sem função na frase; o texto não tem sinal
+folha	004
+folha	005
+v02-s011	erro1883	.	ponto solto baixo depois de «enfin» («enfin. mourant dans»): marca da composição sem função na frase; o texto não tem sinal
+v02-s037	erro1883	!-	1883 «Ciel ! -quel malheur»: o ponto de exclamação é sinal de 1883 (o mesmo do texto); o traço curto à meia altura colado a «quel» é marca da composição sem função

@@ -57,9 +57,13 @@
    "ruido": 82
   },
   "por_decisao": {
-   "sem decisão": 2434
+   "1883": 180,
+   "erro1883": 6,
+   "fora": 1,
+   "sem decisão": 2243,
+   "texto": 4
   },
-  "vistos_na_imagem": 0,
+  "vistos_na_imagem": 191,
   "sermoes": 20
  },
  "itens": [
@@ -113,10 +117,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ":",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s002",
@@ -168,10 +172,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ":",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s003",
@@ -214,10 +218,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s004",
@@ -260,10 +264,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s005",
@@ -306,10 +310,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s006",
@@ -352,10 +356,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s007",
@@ -398,10 +402,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s008",
@@ -444,10 +448,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "texto",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s009",
@@ -490,10 +494,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
-   "nota": null,
-   "vista_em": null
+   "decisao": "erro1883",
+   "leitura_1883": ".",
+   "nota": "ponto solto baixo depois de «je» («que je. me dispose»): marca da composição sem função na frase; o texto não tem sinal",
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s010",
@@ -536,10 +540,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s011",
@@ -582,10 +586,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s012",
@@ -628,10 +632,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s013",
@@ -674,10 +678,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s014",
@@ -720,10 +724,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s015",
@@ -766,10 +770,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s016",
@@ -812,10 +816,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
+   "decisao": "fora",
    "leitura_1883": null,
-   "nota": null,
-   "vista_em": null
+   "nota": "numeração de seção («I. —» em 1883): estrutura, fora da V13 (o travessão depois do número de seção não é contado)",
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s017",
@@ -858,10 +862,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s018",
@@ -904,10 +908,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s019",
@@ -950,10 +954,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
-   "nota": null,
-   "vista_em": null
+   "decisao": "erro1883",
+   "leitura_1883": ".",
+   "nota": "ponto solto baixo depois de «de» («par les rues de. Jérusalem»): marca da composição sem função na frase; o texto não tem sinal",
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s020",
@@ -996,10 +1000,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "texto",
+   "leitura_1883": "!…",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s021",
@@ -1042,10 +1046,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s022",
@@ -1088,10 +1092,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s023",
@@ -1134,10 +1138,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s024",
@@ -1180,10 +1184,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s025",
@@ -1226,10 +1230,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s026",
@@ -1272,10 +1276,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s027",
@@ -1318,10 +1322,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s028",
@@ -1364,10 +1368,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s029",
@@ -1410,10 +1414,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s030",
@@ -1456,10 +1460,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s031",
@@ -1502,10 +1506,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s032",
@@ -1548,10 +1552,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s033",
@@ -1594,10 +1598,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s034",
@@ -1640,10 +1644,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ";",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s035",
@@ -1686,10 +1690,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s036",
@@ -1732,10 +1736,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s037",
@@ -1778,10 +1782,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s038",
@@ -1824,10 +1828,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s039",
@@ -1870,10 +1874,10 @@
     ]
    ],
    "folha": "p1-001",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-001 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s040",
@@ -1916,10 +1920,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s041",
@@ -1962,10 +1966,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s042",
@@ -2008,10 +2012,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s043",
@@ -2054,10 +2058,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s044",
@@ -2100,10 +2104,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s045",
@@ -2146,10 +2150,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s046",
@@ -2183,10 +2187,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
-   "nota": null,
-   "vista_em": null
+   "decisao": "erro1883",
+   "leitura_1883": ",",
+   "nota": "marca baixa em forma de vírgula entre «du» e «Fils» («du ,Fils de l’Homme»): marca da composição sem função na frase; o texto não tem sinal",
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s047",
@@ -2229,10 +2233,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ";",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s048",
@@ -2275,10 +2279,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s049",
@@ -2321,10 +2325,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s050",
@@ -2367,10 +2371,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s051",
@@ -2413,10 +2417,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s052",
@@ -2459,10 +2463,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s053",
@@ -2505,10 +2509,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s054",
@@ -2551,10 +2555,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "!",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s055",
@@ -2597,10 +2601,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s056",
@@ -2643,10 +2647,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s057",
@@ -2689,10 +2693,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s058",
@@ -2735,10 +2739,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s059",
@@ -2781,10 +2785,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s060",
@@ -2827,10 +2831,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s061",
@@ -2882,10 +2886,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
-   "nota": null,
-   "vista_em": null
+   "decisao": "texto",
+   "leitura_1883": "…,",
+   "nota": "reticências: mesma pontuação, forma tipográfica diferente: 1883 «fille....., où» (cinco pontos e vírgula), o texto «fille..., où»",
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s062",
@@ -2928,10 +2932,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "?",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s063",
@@ -2974,10 +2978,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "!",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s064",
@@ -3020,10 +3024,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s065",
@@ -3066,10 +3070,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s066",
@@ -3112,10 +3116,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "!",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s067",
@@ -3167,10 +3171,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ":",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s068",
@@ -3213,10 +3217,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s069",
@@ -3259,10 +3263,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s070",
@@ -3305,10 +3309,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s071",
@@ -3351,10 +3355,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s072",
@@ -3397,10 +3401,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s073",
@@ -3443,10 +3447,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s074",
@@ -3498,10 +3502,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s075",
@@ -3553,10 +3557,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
-   "nota": null,
-   "vista_em": null
+   "decisao": "texto",
+   "leitura_1883": ",",
+   "nota": "1883 «lisez , / et comptez»: vírgula no fim da linha, que o OCR 1 não leu; é o sinal do texto",
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s076",
@@ -3599,10 +3603,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s077",
@@ -3645,10 +3649,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s078",
@@ -3691,10 +3695,10 @@
     ]
    ],
    "folha": "p1-002",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-002 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s079",
@@ -3737,10 +3741,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s080",
@@ -3783,10 +3787,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s081",
@@ -3829,10 +3833,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ";",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s082",
@@ -3875,10 +3879,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s083",
@@ -3921,10 +3925,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s084",
@@ -3967,10 +3971,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s085",
@@ -4013,10 +4017,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s086",
@@ -4059,10 +4063,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s087",
@@ -4105,10 +4109,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s088",
@@ -4151,10 +4155,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "!",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s089",
@@ -4197,10 +4201,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s090",
@@ -4252,10 +4256,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ";",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s091",
@@ -4298,10 +4302,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ";",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s092",
@@ -4353,10 +4357,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ";",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s093",
@@ -4399,10 +4403,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ";",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s094",
@@ -4445,10 +4449,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s095",
@@ -4491,10 +4495,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s096",
@@ -4537,10 +4541,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s097",
@@ -4583,10 +4587,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s098",
@@ -4629,10 +4633,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s099",
@@ -4675,10 +4679,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s100",
@@ -4721,10 +4725,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s101",
@@ -4767,10 +4771,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s102",
@@ -4813,10 +4817,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s103",
@@ -4859,10 +4863,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s104",
@@ -4905,10 +4909,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s105",
@@ -4951,10 +4955,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s106",
@@ -4997,10 +5001,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s107",
@@ -5043,10 +5047,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s108",
@@ -5089,10 +5093,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s109",
@@ -5135,10 +5139,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s110",
@@ -5181,10 +5185,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "?",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s111",
@@ -5227,10 +5231,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s112",
@@ -5273,10 +5277,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s113",
@@ -5319,10 +5323,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
-   "nota": null,
-   "vista_em": null
+   "decisao": "erro1883",
+   "leitura_1883": ".",
+   "nota": "ponto solto baixo sob o começo de «tomber» («de .tomber dans le»): marca da composição sem função na frase; o texto não tem sinal",
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s114",
@@ -5365,10 +5369,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s115",
@@ -5411,10 +5415,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s116",
@@ -5457,10 +5461,10 @@
     ]
    ],
    "folha": "p1-003",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-003 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s117",
@@ -5503,10 +5507,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s118",
@@ -5549,10 +5553,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s119",
@@ -5595,10 +5599,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s120",
@@ -5641,10 +5645,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s121",
@@ -5687,10 +5691,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s122",
@@ -5742,10 +5746,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ";",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s123",
@@ -5797,10 +5801,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ":",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s124",
@@ -5843,10 +5847,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s125",
@@ -5889,10 +5893,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s126",
@@ -5935,10 +5939,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s127",
@@ -5981,10 +5985,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s128",
@@ -6036,10 +6040,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ";",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s129",
@@ -6082,10 +6086,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s130",
@@ -6128,10 +6132,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s131",
@@ -6174,10 +6178,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s132",
@@ -6220,10 +6224,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s133",
@@ -6266,10 +6270,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s134",
@@ -6312,10 +6316,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s135",
@@ -6358,10 +6362,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s136",
@@ -6404,10 +6408,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s137",
@@ -6450,10 +6454,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s138",
@@ -6496,10 +6500,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s139",
@@ -6542,10 +6546,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s140",
@@ -6588,10 +6592,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s141",
@@ -6634,10 +6638,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s142",
@@ -6680,10 +6684,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s143",
@@ -6726,10 +6730,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s144",
@@ -6772,10 +6776,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s145",
@@ -6818,10 +6822,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v01-s146",
@@ -6864,10 +6868,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s001",
@@ -6910,10 +6914,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ";",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s002",
@@ -6956,10 +6960,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ";",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s003",
@@ -7002,10 +7006,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s004",
@@ -7048,10 +7052,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ",",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s005",
@@ -7094,10 +7098,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s006",
@@ -7140,10 +7144,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s007",
@@ -7186,10 +7190,10 @@
     ]
    ],
    "folha": "p1-004",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-004 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s008",
@@ -7241,10 +7245,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ":",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s009",
@@ -7287,10 +7291,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s010",
@@ -7333,10 +7337,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ";",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s011",
@@ -7370,10 +7374,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
-   "nota": null,
-   "vista_em": null
+   "decisao": "erro1883",
+   "leitura_1883": ".",
+   "nota": "ponto solto baixo depois de «enfin» («enfin. mourant dans»): marca da composição sem função na frase; o texto não tem sinal",
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s012",
@@ -7416,10 +7420,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s013",
@@ -7462,10 +7466,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s014",
@@ -7508,10 +7512,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s015",
@@ -7554,10 +7558,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s016",
@@ -7600,10 +7604,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s017",
@@ -7646,10 +7650,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s018",
@@ -7692,10 +7696,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s019",
@@ -7738,10 +7742,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s020",
@@ -7784,10 +7788,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ";",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s021",
@@ -7830,10 +7834,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ";",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s022",
@@ -7876,10 +7880,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s023",
@@ -7922,10 +7926,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s024",
@@ -7977,10 +7981,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s025",
@@ -8041,10 +8045,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s026",
@@ -8087,10 +8091,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s027",
@@ -8133,10 +8137,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s028",
@@ -8179,10 +8183,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s029",
@@ -8225,10 +8229,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s030",
@@ -8271,10 +8275,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ";",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s031",
@@ -8317,10 +8321,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s032",
@@ -8363,10 +8367,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s033",
@@ -8409,10 +8413,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s034",
@@ -8455,10 +8459,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s035",
@@ -8501,10 +8505,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s036",
@@ -8556,10 +8560,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s037",
@@ -8593,10 +8597,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
-   "nota": null,
-   "vista_em": null
+   "decisao": "erro1883",
+   "leitura_1883": "!-",
+   "nota": "1883 «Ciel ! -quel malheur»: o ponto de exclamação é sinal de 1883 (o mesmo do texto); o traço curto à meia altura colado a «quel» é marca da composição sem função",
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s038",
@@ -8639,10 +8643,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s039",
@@ -8685,10 +8689,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ".,",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s040",
@@ -8731,10 +8735,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s041",
@@ -8786,10 +8790,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ":",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s042",
@@ -8832,10 +8836,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s043",
@@ -8887,10 +8891,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ":",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s044",
@@ -8933,10 +8937,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": "",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s045",
@@ -8997,10 +9001,10 @@
     ]
    ],
    "folha": "p1-005",
-   "decisao": null,
-   "leitura_1883": null,
+   "decisao": "1883",
+   "leitura_1883": ":",
    "nota": null,
-   "vista_em": null
+   "vista_em": "imagem de 1883, folha de conferência p1-005 (V13, 2026-12-15)"
   },
   {
    "id": "v02-s046",
