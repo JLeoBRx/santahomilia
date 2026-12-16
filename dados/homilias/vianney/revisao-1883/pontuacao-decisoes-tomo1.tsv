@@ -42,3 +42,13 @@ folha	015
 v04-s106	texto
 v04-s113	erro1883	,.	1883 «Dieu ,. c’est de bien»: a vírgula é sinal de 1883 (a mesma do texto); o ponto solto baixo que a segue é marca da composição sem função
 v04-s136	texto		1883 «croire. Mais»: ponto final (o do texto), seguido de uma mancha alta antes de «Mais» que não é sinal; o OCR 1 não leu o ponto
+folha	016
+v04-s141	texto
+v05-s017	fora		numeração de seção («I.» em 1883): estrutura, fora da V13 (o travessão depois do número de seção não é contado)
+folha	017
+folha	018
+v05-s080	erro1883	.	ponto solto baixo colado a «de» («le Fils de. Dieu en»): marca da composição sem função na frase; o texto não tem sinal
+v05-s088	erro1883	,	1883 «Et nous, M, F., ne lui»: vírgula no lugar do ponto da abreviatura «M.», erro evidente; o texto tem «.»
+folha	019
+v05-s134	texto
+folha	020
