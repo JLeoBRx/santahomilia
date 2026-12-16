@@ -100,3 +100,47 @@ v53-s026	texto
 v53-s030	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «fâché.....» (cinco pontos), o texto «fâché...»
 v54-s009	texto
 v54-s015	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «intéressant.....» (cinco pontos), o texto «intéressant...»
+folha	012
+v54-s020	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «Joseph?.....» (cinco pontos), o texto «Joseph ?...»
+v54-s024	erro1883	.	ponto solto baixo entre «bon» e «cœur» («bon. cœur»): marca da composição sem função na frase; o texto não tem sinal
+v54-s030	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «êtes......» (seis pontos), o texto «êtes...»
+v54-s032	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «peine ,.....» (vírgula e cinco pontos), o texto «peine,...»
+v54-s034	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «jamais!.....» (cinco pontos), o texto «jamais !...»
+v54-s038	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «plaire.....» (cinco pontos), o texto «plaire .....»
+v54-s041	outra	......	1883 «mérité...... Ne»: reticências sem o ponto de interrogação que o texto tem («mérité .... ? Ne»)
+v54-s052	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «punir?.....» (cinco pontos), o texto «punir ?...»
+v54-s054	texto
+folha	013
+v54-s060	texto
+v54-s063	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «qui.....» (cinco pontos), o texto «qui....»
+v54-s064	erro1883	.	ponto solto baixo depois de «il» no fim da linha («il. / offre»): marca da composição sem função na frase; o texto não tem sinal
+v54-s065	texto
+v55-s002	outra	!..	1883 «anges!.. Oui»: ponto de exclamação e dois pontos, onde o texto tem só reticências («anges.... Oui»)
+v55-s003	erro1883	.	ponto solto baixo entre «capable» e «de» («capable. de»): marca da composição sem função na frase; o texto não tem sinal
+v55-s006	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «regardaient.....» (cinco pontos), o texto «regardaient...»
+v55-s007	outra	.....	1883 «homme)..... Elle» (reticências, cinco pontos) onde o texto tem «.»
+v55-s015	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «aurait.......» (sete pontos), o texto «aurait....»
+v55-s017	texto
+v55-s022	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «ces ......» (seis pontos), o texto «ces......»
+v55-s023	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «montagnes ......» (seis pontos), o texto «montagnes......»
+v55-s027	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «relevés.....» (cinco pontos), o texto «relevés[^13]....»
+folha	014
+v55-s040	texto
+v56-s001	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «moment).....» (cinco pontos), o texto «moment)......»
+v56-s012	texto
+v56-s013	texto
+v56-s018	texto		1883 «Dieu,»: a vírgula está um pouco alta, mas é o mesmo sinal do texto
+v56-s025	texto
+v56-s026	erro1883	.	ponto solto baixo entre «rendre» e «heureux» («rendre. heureux»): marca da composição sem função na frase; o texto não tem sinal
+folha	015
+v56-s039	erro1883	.	ponto solto baixo antes de «ceux» («de .ceux»): marca da composição sem função na frase; o texto não tem sinal
+v57-s005	texto
+v57-s009	texto
+folha	016
+v57-s027	texto
+v57-s029	texto
+v57-s031	texto		1883 «bien’;»: ponto e vírgula, como o texto, com uma marca alta solta antes
+v57-s037	texto
+v57-s043	texto
+v58-s001	texto
+v58-s008	erro1883	.	ponto solto baixo entre «un» e «frère» («un. frère»): marca da composição sem função na frase; o texto não tem sinal
