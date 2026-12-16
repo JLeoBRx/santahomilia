@@ -39,3 +39,64 @@ v69-s001	texto
 v69-s004	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «L’homme.......» (sete pontos), o texto «homme...»
 v69-s010	ilegivel		sinal mal impresso entre ponto e vírgula depois de «l’utilité»; a linha seguinte começa parágrafo com maiúscula
 v69-s015	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «été.....» (cinco pontos), o texto «été…»
+folha	006
+v70-s009	texto
+v70-s014	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «mains.....» (pontos em fila), o texto «mains[^13]...»
+v70-s018	texto
+v70-s030	texto
+v71-s001	texto
+v71-s002	texto
+v71-s003	texto
+v71-s008	texto
+folha	007
+v71-s009	texto
+v71-s012	texto
+v71-s013	erro1883	.	ponto solto a meia altura depois de «ma» no fim da linha («à ma. / fille»): marca da composição sem função na frase; o texto não tem sinal
+v71-s015	texto
+v71-s017	texto
+v71-s020	erro1883	.	ponto solto a meia altura entre «sa» e «lâcheté» («de sa.lâcheté»): marca da composição sem função na frase; o texto não tem sinal
+v72-s001	erro1883	.	ponto solto baixo depois de «les» no fim da linha («tous les. / saints»): marca da composição sem função na frase; o texto não tem sinal
+v72-s004	erro1883	.	ponto solto baixo antes de «se» («qui .se fit»): marca da composição sem função na frase; o texto não tem sinal
+v72-s013	ilegivel		vírgula ou ponto e vírgula depois de «dit-elle» (o ponto de cima, se existe, é fraco)
+v72-s015	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «de.....», o texto «de.....»
+v72-s018	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «Bulgares..... (2).», o texto «Bulgares....[^15].»
+v72-s019	texto
+folha	008
+v72-s022	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «tableau?.....», o texto «tableau ?...»
+v73-s008	texto
+v73-s011	texto
+v73-s018	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «comprendre.....», o texto «comprendre...»
+v73-s020	texto
+v74-s009	erro1883	,.	1883 imprime uma vírgula seguida de um ponto solto colado a «qui» («ensemble,.qui»): sinal duplo, erro de composição; o texto tem «,»
+v74-s013	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «bienfaits.....», o texto «bienfaits...»
+folha	009
+v74-s015	texto
+v75-s026	texto
+folha	010
+v75-s030	texto
+v75-s038	texto
+v76-s005	texto
+v76-s008	texto
+v76-s010	texto
+v76-s011	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «des .......!» (sete pontos), o texto «des......... !»
+v76-s020	texto
+folha	011
+v77-s001	texto
+v77-s003	texto
+v77-s009	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «Dieu!..... »» (cinco pontos), o texto «Dieu !... »»
+v77-s020	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «enfants (1)..... Ils», o texto «enfants[^6].... Ils»
+v77-s022	outra	:	1883 «cœur : voyez»: dois-pontos, nem o texto (sem sinal) nem o «;» do OCR 1
+v78-s004	texto
+folha	012
+v78-s008	erro1883	,.	1883 imprime uma vírgula e um ponto solto baixo colado a «vous» («l’Esprit-Saint, .vous»): sinal duplo, erro de composição; o texto tem «,»
+v78-s014	texto
+v78-s017	texto
+v78-s023	texto
+v78-s027	texto
+v79-s001	texto
+v79-s005	fora		hífen de palavra composta («l’Extrême - Onction» em 1883, com espaços em volta do hífen): não é pontuação, fora da V13
+v79-s017	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «Il est....... »» (sete pontos), o texto «est... »»
+v79-s019	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «etc..... Il» (cinco pontos), o texto «etc.... Il»
+folha	013
+v79-s024	texto
+v79-s034	texto
