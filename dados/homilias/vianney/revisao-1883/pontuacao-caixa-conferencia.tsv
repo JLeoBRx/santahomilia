@@ -1,0 +1,233 @@
+# V13, aplicação: conferência na imagem de 1883 dos 229 itens de pontuacao-caixa.json (sinal e primeira letra da palavra seguinte).
+# Colunas (tabulação): id, resultado (confirmada | nao_aplicada), sinal visto em 1883 (∅ = sem sinal; o ponto de abreviatura de «F.» e «etc.» conta),
+# letra vista em 1883 (a primeira letra da palavra seguinte, como impressa), nota (leitura de 1883 e, se for o caso, o motivo).
+# «confirmada»: a imagem mostra o sinal decidido na V13 e a letra registrada; a aplicação põe os dois juntos. «nao_aplicada»: o item fica como está e vai à lista de não aplicados.
+v01-s005	confirmada	.	A	1883 «firmament. A sa»: maiúscula sem acento, como no exemplo da autorização
+v01-s006	confirmada	.	M	1883 «nuit. Mais»
+v01-s007	confirmada	.	T	1883 «lumière. Tous»
+v01-s083	confirmada	.	V	1883 «enfant. Voilà»
+v01-s084	nao_aplicada	∅	o	1883 «donnés ou le[s bonnes œuvres]»: sem sinal e «ou» sem acento; o texto tem «? Où». Aplicar só sinal e caixa daria «donnés où les», forma híbrida; a diferença ou/où é lexical e fica fora da V13
+v01-s110	confirmada	?	P	1883 «instant? Pourquoi»
+v01-s125	confirmada	.	A	1883 «nous. Ayant»
+v01-s126	confirmada	,	p	1883 «monde, par»
+v02-s020	nao_aplicada	;	l	1883 «de même; la» na mesma linha; no texto «La» abre o parágrafo 11. Aplicar a caixa poria minúscula no início de parágrafo, e a estrutura de parágrafos não pode ser alterada nesta tarefa
+v02-s021	confirmada	;	m	1883 «ici-bas; mais»
+v02-s022	confirmada	.	C	1883 «trompe. Ce»
+v02-s076	confirmada	:	M	1883 «criant : Miséricorde !»
+v02-s093	confirmada	.	N	1883 «vérités. N’oublie»
+v02-s110	confirmada	.	D	1883 «fermée. Dans»
+v02-s118	confirmada	.	C	1883 «humaine. Ce»
+v02-s119	confirmada	.	T	1883 «saleté. Tout»
+v02-s123	confirmada	.	C	1883 «l’autre. Choi- / sis»
+v02-s125	confirmada	.	D	1883 «miséricorde. D’autres»
+v02-s127	confirmada	.	I	1883 «ciel. Ils»
+v02-s142	confirmada	;	i	1883 «tombeau ; il»
+v02-s164	confirmada	,	q	1883 «comprendre, quatre»
+v03-s057	confirmada	;	a	1883 «Maxime; ah !»
+v03-s077	confirmada	;	n	1883 «chef; ne»
+v03-s079	confirmada	?	M	1883 «cela? M. F.»: o sinal muda, mas a letra impressa é maiúscula («M.» de «M. F.»), igual ao texto; o OCR 1 é que leu minúscula. Aplica-se só o sinal
+v03-s080	confirmada	.,	c	1883 «M. F., / c’est»
+v03-s088	confirmada	:	J	1883 «elle-même : Je»
+v03-s093	confirmada	;	n	1883 «pas ; ne»
+v03-s099	confirmada	;	e	1883 «eux; en»
+v03-s102	confirmada	.	P	1883 «désespérais. / Pour»
+v03-s111	confirmada	∅	c	1883 «en disant combien il»
+v04-s014	confirmada	,	c	1883 «vous-mêmes, cette»
+v04-s018	confirmada	:	e	1883 «contrition : et»
+v04-s035	confirmada	.;	m	1883 «M. F.; mais»
+v04-s043	confirmada	.	O	1883 «confessé. Ou»
+v04-s062	confirmada	?	D	1883 «nécessité? Donnez»
+v04-s097	confirmada	.	S	1883 «dire. Si»
+v04-s100	confirmada	.	T	1883 «pas. Tôt»
+v04-s115	confirmada	:	v	1883 «dit : « vous n’a…»
+v04-s117	confirmada	.	N	1883 «fait. Nous»
+v04-s119	confirmada	.	S	1883 «purgatoire. / Si»
+v04-s130	confirmada	,	m	1883 «enrichir, mais»
+v05-s011	confirmada	.	E	1883 «ravie. / Et si»
+v05-s027	confirmada	.	A	1883 «Bethléem. Avec»
+v05-s030	confirmada	.	M	1883 «rebuts. Mais»
+v05-s037	confirmada	;	p	1883 «Dieu; / pouvons-nous»
+v05-s047	confirmada	.	C	1883 «Nazareth. C’était»
+v05-s055	confirmada	!	p	1883 «sauvent ! pourquoi?» (sem travessão)
+v05-s057	confirmada	;	p	1883 «vous; pourquoi,»
+v05-s073	confirmada	;	c	1883 «terre; celui»
+v05-s094	confirmada	.	M	1883 «breuvage. Mais»
+v05-s108	confirmada	.	M	1883 «très-consolantes. Mais»
+v05-s122	confirmada	.	U	1883 «faites. Une»
+v05-s135	confirmada	.	M	1883 «mériter. Mon Di[eu]»
+v05-s140	confirmada	.	M	1883 «très-beau. Mais»
+v05-s146	confirmada	.	V	1883 «modèle. Voilà»
+v05-s151	confirmada	.	M	1883 «punir. Mais,»
+v06-s004	confirmada	.	I	1883 «âme. Il y»
+v06-s012	confirmada	.	C	1883 «sauver. Cependant,»
+v06-s017	confirmada	.	C	1883 «l’or- / gueil. Cette»
+v06-s025	confirmada	.	C	1883 «non. Ce»
+v06-s027	confirmada	.	M	1883 «rebuts. Mais,»
+v06-s045	confirmada	.	I	1883 «pauvre. Il»
+v06-s048	confirmada	.	M	1883 «parents. Mais»
+v06-s049	confirmada	.	P	1883 «logement. Pour»
+v06-s061	confirmada	.	I	1883 «mortifications. Il»
+v06-s062	confirmada	.	A	1883 «l’année. A pe[ine]»: maiúscula sem acento
+v06-s066	confirmada	.	I	1883 «souffrir. Il se»
+v06-s096	confirmada	.	T	1883 «tentations. Tantôt,»
+v07-s055	confirmada	.	S	1883 «d’obéissance. Si»
+v07-s056	confirmada	.	S	1883 «pénitence. Si»
+v07-s060	confirmada	.	S	1883 «l’éter- / nité. Suis-je»
+v07-s062	confirmada	.	L	1883 «raisons. La»
+v07-s072	confirmada	.	E	1883 «doute. Eh»
+v07-s077	confirmada	,	c	1883 «direz-vous, comment»
+v07-s089	confirmada	.	V	1883 «l’autre. Vous»
+v07-s097	confirmada	.	E	1883 «rappeler. Enfin ,»
+v07-s116	confirmada	,	e	1883 «cœur, et»
+v07-s122	confirmada	,	é	1883 «malheureux, écoutez»
+v07-s130	confirmada	.	S	1883 «monde. Si,»
+v07-s153	confirmada	.	E	1883 «la vie. / Et to[ut]»
+v07-s165	confirmada	;	q	1883 «Dieu; quel»
+v08-s043	confirmada	.	A	1883 «sa mort. / Après»
+v08-s048	confirmada	∅	s	1883 «conservé s’il le»
+v08-s070	confirmada	;	n	1883 «bonheur; ne»
+v08-s073	confirmada	,	c	1883 «jamais, c’est»
+v09-s027	confirmada	,	p	1883 «Dieu, pendant»
+v09-s031	confirmada	.	V	1883 «placés. Vous»: a letra impressa é maiúscula, como no texto; muda só o sinal
+v09-s038	confirmada	,	h	1883 «étonne, hélas !»
+v09-s049	confirmada	;	c	1883 «confessent; combien»
+v09-s051	confirmada	;	c	1883 «saints; combien»
+v09-s058	confirmada	.,	e	1883 «etc., enfin»
+v09-s100	confirmada	.	M	1883 «hommes. Mon»
+v09-s113	confirmada	.	C	1883 «nul. C’est-à-dire»
+v09-s131	confirmada	,	q	1883 «chrétiens, que»
+v10-s012	confirmada	;	d	1883 «nous; disons»
+v10-s030	confirmada	:	V	1883 «voici : Voyez»
+v10-s035	confirmada	,	n	1883 «affreux, n’est-ce»
+v10-s063	confirmada	?	L	1883 «Dieu? Lorsque»
+v10-s064	confirmada	.	E	1883 «ornée. Eh bi[en]»
+v10-s065	confirmada	.	N	1883 «saluer. N’est-ce»
+v10-s067	confirmada	,	t	1883 «Messe , tandis»
+v10-s068	confirmada	?	V	1883 «péchés? Vous»
+v10-s071	confirmada	;	o	1883 «vous; ou,»
+v10-s073	confirmada	,	é	1883 «claire, écoutez-moi.»
+v10-s085	nao_aplicada	;	v	1883 «menteur; voyons» na mesma linha; no texto «Voyons» abre o parágrafo 15. Aplicar a caixa poria minúscula no início de parágrafo, e a estrutura de parágrafos não pode ser alterada nesta tarefa
+v10-s088	confirmada	?	u	1883 «pensées? une»
+v10-s111	confirmada	.	V	1883 «étonne. Voilà»
+v11-s005	confirmada	.	L	1883 «M. F. Les»
+v11-s042	confirmada	.	N	1883 «Jésus-Christ. Nos» (sem aspas em 1883; as aspas do texto ficam, pois aspas não entram na V13)
+v11-s055	confirmada	?	a	1883 «Dieu? arrêtez !»
+v11-s056	confirmada	.	V	1883 «flammes. Venez,»
+v11-s066	confirmada	;	i	1883 «Jérusalem; ils»
+v11-s085	confirmada	,	l	1883 «ciel, les»
+v12-s036	confirmada	.	I	1883 «donner. Il»
+v12-s037	confirmada	;	à	1883 «charitable; à ce»
+v12-s038	confirmada	;	à	1883 «monde; à c[e]»
+v12-s039	confirmada	;	à	1883 «désespoir; à c[e]»
+v12-s091	confirmada	:	e	1883 «chan- / sons : et»
+v12-s122	confirmada	,	a	1883 «ennemi, ayons»
+v13-s006	confirmada	?	c	1883 «Pénitence? combien»
+v13-s023	confirmada	;	d	1883 «désert; de»
+v13-s041	confirmada	.	N	1883 «moi. Non, je»
+v13-s042	confirmada	,	d	1883 «maintenant, depuis»
+v13-s043	confirmada	.	J	1883 «pénitence. Je»
+v13-s049	confirmada	;	s	1883 «délai; sachez,»
+v13-s053	confirmada	,	v	1883 «Père, / vous ne»
+v13-s057	confirmada	;	q	1883 «désespérant; / qui»
+v13-s058	confirmada	;	e	1883 «péché; est-ce,»
+v13-s060	confirmada	;	ô	1883 «perte; ô»: minúscula com circunflexo; o texto tem a maiúscula «O» sem acento
+v13-s061	confirmada	;	ô	1883 «saints; ô m[on]»: minúscula com circunflexo; o texto tem a maiúscula «O» sem acento
+v13-s072	confirmada	,	l	1883 «ordinaire, le vo[us]» (sem aspas em 1883; as aspas do texto ficam)
+v13-s075	confirmada	;	e	1883 «abuser; enfin»
+v13-s090	confirmada	;	q	1883 «Écritures; qui»
+v13-s111	confirmada	,	l	1883 «sommes, le»
+v13-s131	confirmada	.	Q	1883 «âme. Que ce»
+v13-s133	confirmada	,	n	1883 «vé- / rités, ne»
+v13-s139	confirmada	;	n	1883 «ciel; ne»
+v13-s140	confirmada	;	n	1883 «pure; ne»
+v13-s158	confirmada	;	é	1883 «profiter; étant»
+v13-s160	confirmada	;	a	1883 «âme; avant»
+v13-s171	confirmada	.,	l	1883 «M. F., le»
+v15-s013	confirmada	.	T	1883 «le Ciel. Tous» (a maiúscula de «Ciel» em 1883 fica fora da V13)
+v15-s019	confirmada	.	T	1883 «comprendrez. Toutes»
+v15-s045	confirmada	,	l	1883 «rien , le»
+v15-s064	confirmada	.	S	1883 «ans. / Sainte M[arie]»
+v15-s066	confirmada	;	c	1883 «maltraiter; cependant»
+v15-s070	confirmada	;	m	1883 «prières; mais il»
+v15-s078	confirmada	;	p	1883 «vie; puisque»
+v15-s105	confirmada	:	c	1883 «la mort : » c’est le»
+v16-s005	confirmada	;	m	1883 «purgatoire; mais»
+v16-s013	confirmada	.	I	1883 «pleurants. Il ét[ait]»
+v16-s014	confirmada	.	M	1883 «mys- / tères. Mais»
+v16-s021	confirmada	:	i	1883 «sauver : il ne»
+v16-s036	confirmada	.	U	1883 «cabossés (1). Un ch[ou]»
+v16-s066	confirmada	;	i	1883 «purgatoire; il est»
+v18-s001	confirmada	.	U	1883 «l’enfer. Un ch[rétien]»
+v18-s015	confirmada	.	L	1883 «arrachait. Les»
+v18-s016	confirmada	;	a	1883 «charogne; alors ils»
+v19-s024	confirmada	!…	q	1883 «âme!.. quel»: reticências na forma de três pontos do texto
+v19-s051	confirmada	,	n	1883 «Dieu, n’est-ce»
+v19-s079	confirmada	,	e	1883 «monde, elle»
+v20-s020	confirmada	,	l	1883 «savoir, le»
+v20-s073	confirmada	;	l	1883 «tou- / cher; le»
+v20-s080	confirmada	?	s	1883 «insuffisant? si» (sem travessão)
+v21-s002	confirmada	.	E	1883 «puissance. En»
+v21-s059	confirmada	,	j	1883 «genoux, je»
+v21-s110	confirmada	;	m	1883 «retirés ; » / mais»
+v22-s025	confirmada	.	I	1883 «l’abandonnent. Ils»
+v22-s027	confirmada	.	U	1883 «providence. Une»
+v22-s028	confirmada	.	I	1883 «rien. Ils»
+v22-s030	confirmada	;	o	1883 «âme; ou bi[en]»
+v22-s034	confirmada	.	V	1883 «jurer. Voyez»
+v22-s041	confirmada	.	L	1883 «sortes. Le»
+v22-s043	confirmada	.	P	1883 «étendu. Puis»
+v22-s092	confirmada	.	E	1883 «ignorants. Et»
+v22-s093	confirmada	.	S	1883 «l’extérieur. Si»
+v22-s099	confirmada	.	C	1883 «croix. C’était»
+v23-s010	confirmada	;	v	1883 «direz-vous; vous»
+v23-s017	confirmada	.	O	1883 «jour. Oui,»
+v23-s018	confirmada	.	J	1883 «désespoir. / Je vo[us]»
+v23-s031	confirmada	.	C	1883 «voici. C’est»
+v23-s034	confirmada	.	S	1883 «preuve. Si»
+v23-s043	confirmada	,	p	1883 «eux, pauvres»
+v23-s047	confirmada	,	l	1883 «preuve, la»
+v24-s014	confirmada	…	a	1883 «souffrances... ah !»: reticências na forma de três pontos do texto
+v24-s021	confirmada	.	V	1883 «faire. Vous»
+v24-s028	confirmada	.,	e	1883 «M. F., est-ce»
+v25-s028	confirmada	,	e	1883 «plus), encore»
+v25-s029	confirmada	?	O	1883 «fois? Ouvre»
+v25-s041	confirmada	.,	l	1883 «M. F., le»
+v26-s034	confirmada	,	v	1883 «ami, vous»
+v27-s031	confirmada	.	C	1883 «mort. Celle»
+v27-s032	confirmada	.	C	1883 «bras. Celle»
+v27-s034	confirmada	?	n	1883 «assisteriez? ne»
+v30-s010	confirmada	;	s	1883 «consolations; / sommes-nous»
+v30-s028	confirmada	,	s	1883 «l’au- / tre, si je»
+v31-s001	nao_aplicada	,	x	1883 «(S. Luc, xv, 1.)» na epígrafe: a diferença de caixa está no algarismo romano inteiro («XV»/«xv»), não na primeira letra de uma palavra após fronteira de frase, e não decorre do sinal. As epígrafes dos tomos 1 a 3 usam algarismos romanos maiúsculos. Trocar só a primeira letra daria «xV»; trocar o algarismo inteiro ou aplicar só o sinal seria solução não prevista. Fica pendente de decisão
+v31-s013	confirmada	!	i	1883 «voisines ! il»
+v32-s004	nao_aplicada	,	x	1883 «(S. Luc, xv, 1.)» na epígrafe: mesmo caso de v31-s001 (caixa do algarismo romano inteiro, independente do sinal; epígrafes dos tomos 1 a 3 com romanos maiúsculos). Fica pendente de decisão
+v32-s018	confirmada	.	J	1883 «vous. Je ne»
+v33-s029	confirmada	;	v	1883 «pharisiens; voyez»
+v34-s001	confirmada	∅	n	1883 «ne jureras ni au[cunement]»
+v34-s042	confirmada	,	e	1883 «cœur, et»
+v35-s030	confirmada	:	c	1883 «im- / purs : cela»
+v37-s007	confirmada	?	c	1883 «péché? com- / bien»
+v37-s019	confirmada	;	m	1883 «dites-vous; mais si» (sem travessão)
+v37-s024	confirmada	;	a	1883 «cela; » alors»
+v37-s038	confirmada	∅	c	1883 «dites cela est»
+v40-s016	confirmada	;	c	1883 «elle; combien»
+v40-s021	confirmada	.	A	1883 «tirées. Alors ils»
+v41-s022	confirmada	,	p	1883 «péchés, présentez-vous»
+v43-s023	confirmada	?	l	1883 «prochain? le» (sem travessão)
+v44-s004	confirmada	…	I	1883 «pou- / vez..... Il fa[ut]»: reticências na forma de três pontos do texto
+v52-s038	confirmada	,	Ê	1883 «3°, Être bi[en]»: a vírgula vem depois do sinal de grau
+v52-s042	confirmada	,	q	1883 «la Chananéenne, qui se»: a letra impressa é minúscula, igual ao texto; o OCR 1 é que leu maiúscula. Aplica-se só o sinal
+v53-s033	confirmada	.	S	1883 «soulager. Se vo[yant]»
+v53-s042	confirmada	,	c	1883 «Dieu, c’est-à-dire,»
+v55-s005	confirmada	.	E	1883 «Dieu. Elle»
+v56-s030	confirmada	.	I	1883 «elle-même. / Il es[t]»
+v56-s038	confirmada	.,	c	1883 «M. F., ce qu’»
+v58-s017	confirmada	.	I	1883 «M. F. Il es[t]»
+v59-s005	confirmada	,	i	1883 «Sara, il ne»
+v62-s031	confirmada	.	I	1883 «voici. Ils»
+v64-s015	confirmada	.	S	1883 «pécheur. Sa pa[uvre]»
+v67-s017	confirmada	.	T	1883 «désordres. Tout»
+v71-s021	confirmada	:	s	1883 «saints : / si ce»
+v72-s023	confirmada	:	c	1883 «l’éternité : / c’est ce»
+v77-s010	confirmada	?…	I	1883 «doute?... Il a»
+v79-s003	confirmada	.	I	1883 «péché. Il v[a]»

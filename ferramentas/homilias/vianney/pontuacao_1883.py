@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Passada V13 (pontuação) nos quatro tomos: levantamento, conferência na imagem de 1883 e registro das
-decisões. Não altera o texto de trabalho: a aplicação depende de autorização separada.
+Passada V13 (pontuação) nos quatro tomos: levantamento, conferência na imagem de 1883, registro das
+decisões e, com a autorização de 2026-12-16, aplicação no texto (comando aplicar).
 
     python3 ferramentas/homilias/vianney/pontuacao_1883.py levantar PASTA
     python3 ferramentas/homilias/vianney/pontuacao_1883.py folhas TOMO SAIDA
     python3 ferramentas/homilias/vianney/pontuacao_1883.py decidir TOMO DECISOES.tsv
     python3 ferramentas/homilias/vianney/pontuacao_1883.py conferir
     python3 ferramentas/homilias/vianney/pontuacao_1883.py caixa
+    python3 ferramentas/homilias/vianney/pontuacao_1883.py aplicar TOMO [--simular]
 
 levantar  lê PASTA/lev-tN.json (levantamento_1883.py levantar N PASTA_OCR2 SAIDA PASTA/lev-tN.json, feito
           sobre o texto atual; o segundo OCR fica fora do repositório) e grava, para cada tomo,
@@ -29,16 +30,26 @@ decidir   grava as decisões da conferência na imagem. Linhas do TSV (separadas
                     registrado à parte e não corrigido em silêncio;
           ilegivel  a imagem não permite confirmar: pendência, nada muda;
           fora      não é pontuação (hífen, chamada, numeração, estrutura, palavra): fora da V13 (NOTA).
-conferir  confere os registros: os arquivos dos sermões são os do levantamento (nada aplicado), cada
-          decisão é válida, e as contagens do resumo batem.
+conferir  confere os registros: cada decisão é válida e as contagens do resumo batem; num tomo sem aplicação,
+          os arquivos são os do levantamento; num tomo aplicado, o arquivo é o da aplicação, desfazer as trocas
+          devolve o texto do levantamento, e o registro da aplicação é exatamente o que as decisões produzem.
 caixa     grava revisao-1883/pontuacao-caixa.json: os itens a aplicar em que a palavra seguinte tem, no OCR 1,
           caixa diferente da do texto (decisão do responsável antes da aplicação; V11 não restaura maiúsculas).
+aplicar   aplica no texto as decisões de um tomo (autorização de 2026-12-16; ordem 1, 2, 3, 4) e grava
+          revisao-1883/pontuacao-aplicacao-tomoN.json. Itens «1883» e «outra»: o sinal de 1883 no lugar do sinal do
+          texto, com o espaçamento do projeto e as reticências na forma do texto; nos 229 itens de caixa, também a
+          primeira letra da palavra seguinte, como a conferência na imagem a registrou
+          (revisao-1883/pontuacao-caixa-conferencia.tsv); os que ela marca «nao_aplicada» ficam como estão. Itens
+          «erro1883»: fica a pontuação do texto (V5), registrada. «texto», «ilegivel», «fora»: nada muda. Cada troca é
+          conferida antes: o trecho tem de estar no texto, uma vez, igual ao do levantamento; e a troca só pode mudar
+          sinais, travessões e espaços (e a letra conferida). Com --simular, só mostra as contagens.
 """
 import hashlib
 import json
 import os
 import re
 import sys
+import unicodedata
 from collections import Counter, OrderedDict as O
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -312,6 +323,411 @@ def caixa():
     print('itens: %d %s %s' % (len(itens), reg['por_tomo'], reg['por_sentido']))
 
 
+# --- aplicação (autorizada em 2026-12-16: «V13 — Aplicação das decisões de pontuação nos quatro tomos») ---
+
+LETRAS = re.compile(r"[A-Za-zÀ-ÖØ-öø-ÿŒœÆæ]+|\d+")  # a mesma de revisao_1883.py e levantamento_1883.py
+CHAMADA = re.compile(r'\[\^[^\]]+\]')
+EST = re.compile(r'\n\n@[^\n]*\n')
+SIG = set(',;:.!?…–—')
+ASPAS = ('«', '»', '“', '”', '"')
+COLADOS = (')', '”', '»', '°')  # ficam com a palavra anterior: o sinal novo entra depois deles («3°, Être», «plus), encore»)
+CAIXA_TSV = os.path.join(RV, 'pontuacao-caixa-conferencia.tsv')
+RECONF_TSV = os.path.join(RV, 'pontuacao-reconferencia.tsv')
+APLICACAO_DATA = '2026-12-16'
+RETICENCIAS = ('reticências: vale a forma do texto de trabalho (três pontos, ou o «…» que o texto já tem no lugar); a '
+               'contagem de pontos de 1883 (de dois a sete) não é reproduzida. É o critério editorial adotado, não uma '
+               'afirmação de que 1883 imprime três pontos.')
+
+
+def aplicacao_caminho(tomo):
+    return os.path.join(RV, 'pontuacao-aplicacao-tomo%d.json' % tomo)
+
+
+def norm_sinal(s):
+    return re.sub(r'\.{2,}', '…', s or '').replace('—', '–')
+
+
+def elementos(gap):
+    """o intervalo entre as duas palavras do item, em elementos: «ws» (espaço), «sig» (sinal da V13; o hífen
+    solto conta como travessão) e «prot» (chamada de nota, estrutura, aspas, parênteses e outros: não mudam)"""
+    el, i = [], 0
+    while i < len(gap):
+        m = EST.match(gap, i) or CHAMADA.match(gap, i)
+        if m:
+            el.append(['prot', m.group(0)])
+            i = m.end()
+            continue
+        m = re.match(r'\.{2,}|…+', gap[i:])
+        if m:
+            el.append(['sig', m.group(0)])
+            i += len(m.group(0))
+            continue
+        ch = gap[i]
+        if ch in ' \n\t':
+            j = i
+            while j < len(gap) and gap[j] in ' \n\t' and not EST.match(gap, j):
+                j += 1
+            el.append(['ws', gap[i:j]])
+            i = j
+            continue
+        el.append(['sig' if ch in SIG or ch == '-' else 'prot', ch])
+        i += 1
+    return el
+
+
+def render(s, ret_old):
+    """sinal de 1883 (sem travessão) na forma do projeto: espaço antes de ; : ! ? (também depois de «.» ou de
+    reticências: «F. ?», «... !»); reticências na forma do texto (RETICENCIAS)"""
+    out = ''
+    for k, ch in enumerate(s):
+        if ch == '…':
+            out += ret_old or '...'
+        elif ch in ';:!?' and k > 0 and s[k - 1] not in ';:!?':
+            out += ' ' + ch
+        else:
+            out += ch
+    return out
+
+
+def eh_estrutura(e):
+    return e[0] == 'prot' and e[1].startswith('\n')
+
+
+def ordem_ocr(ocr1):
+    """no OCR 1, o sinal vem antes ou depois das primeiras aspas? («antes», «depois» ou None)"""
+    o = ocr1 or ''
+    ks = [k for k, ch in enumerate(o) if ch in ',;:.!?…']
+    ka = [k for k, ch in enumerate(o) if ch in ASPAS]
+    if not ks or not ka:
+        return None
+    return 'antes' if ks[0] < ka[0] else 'depois'
+
+
+def novo_intervalo(gap, s_new, ocr1=None):
+    """o intervalo com o sinal de 1883 no lugar do sinal do texto. Ficam no lugar e na ordem as chamadas, a
+    estrutura, as aspas e os parênteses; mudam só sinais, travessões e os espaços em volta deles (espaçamento do
+    projeto: espaço antes de ; : ! ? e do travessão, nenhum antes de , . …)"""
+    el = elementos(gap)
+    nucleo, tracos = s_new.replace('–', ''), s_new.count('–')
+    ret_old = next((e[1] for e in el if e[0] == 'sig' and e[1] in ('...', '…')), None)
+    core = [k for k, e in enumerate(el) if e[0] == 'sig' and e[1] not in ('–', '—', '-')]
+    dash = [k for k, e in enumerate(el) if e[0] == 'sig' and e[1] in ('–', '—', '-')]
+    # ponto do sinal novo: o do primeiro sinal do texto que não vem antes de uma chamada; sem sinal no texto, logo
+    # depois da palavra e do que vem colado a ela (chamada, fecho de parêntese ou de aspas, sinal de grau)
+    if core:
+        livres = [k for k in core if not (k + 1 < len(el) and el[k + 1][0] == 'prot' and el[k + 1][1].startswith('[^'))]
+        i0 = (livres or core)[0]
+    else:
+        i0 = 0
+        while i0 < len(el) and el[i0][0] == 'prot' and (el[i0][1] in COLADOS or el[i0][1].startswith('[^')):
+            i0 += 1
+    qa = [k for k, e in enumerate(el) if e[0] == 'prot' and e[1] in ASPAS]
+    o = ordem_ocr(ocr1) if (qa and nucleo) else None  # sinal e aspas: a ordem do OCR 1 (conferida na imagem)
+    if o == 'antes' and i0 > qa[0]:
+        i0 = qa[0]
+        while i0 > 0 and el[i0 - 1][0] == 'ws':
+            i0 -= 1
+    elif o == 'depois' and i0 < qa[0] and el[qa[0]][1] in ('”', '»'):
+        i0 = qa[0] + 1
+    marcas = []
+    for k, e in enumerate(el):
+        if k == i0 and nucleo:
+            marcas.append(['new', render(nucleo, ret_old)])
+        if e[0] == 'sig':
+            if k in dash and tracos and dash.index(k) < tracos:
+                marcas.append(['dash', '–'])
+            continue
+        marcas.append(e)
+    if i0 >= len(el) and nucleo:
+        marcas.append(['new', render(nucleo, ret_old)])
+    falta = tracos - min(tracos, len(dash))  # travessão que 1883 tem e o texto não: depois do sinal e das aspas que fecham
+    if falta:
+        j = next((j for j, e in enumerate(marcas) if e[0] == 'new'), None)
+        if j is None:
+            j = i0 - 1
+        while j + 1 < len(marcas) and (marcas[j + 1][0] == 'ws' and '\n' not in marcas[j + 1][1] or marcas[j + 1][1] in ('”', '»')) \
+                and any(x[1] in ('”', '»') for x in marcas[j + 1:j + 3]):
+            j += 1
+        for _ in range(falta):
+            marcas.insert(j + 1, ['dash', '–'])
+            j += 1
+    m = []  # espaços: junta os vizinhos e tira os que encostam na estrutura (quebra de parágrafo)
+    for e in marcas:
+        if m and e[0] == 'ws' and m[-1][0] == 'ws':
+            m[-1] = ['ws', m[-1][1] if '\n' in m[-1][1] else e[1]]
+        else:
+            m.append(e)
+    m = [e for j, e in enumerate(m) if not (e[0] == 'ws' and '\n' not in e[1] and
+         ((j > 0 and eh_estrutura(m[j - 1])) or (j + 1 < len(m) and eh_estrutura(m[j + 1]))))]
+    j = 0
+    while j < len(m):
+        e = m[j]
+        if e[0] in ('new', 'dash'):
+            prev = m[j - 1] if j > 0 else None
+            if e[0] == 'dash' or e[1][:1] in (';', ':', '!', '?'):
+                if prev is not None and prev[0] == 'ws':
+                    if '\n' not in prev[1]:
+                        prev[1] = ' '
+                elif prev is None or not eh_estrutura(prev):
+                    m.insert(j, ['ws', ' '])
+                    j += 1
+            elif prev is not None and prev[0] == 'ws' and '\n' not in prev[1]:
+                del m[j - 1]
+                j -= 1
+            nxt = m[j + 1] if j + 1 < len(m) else None
+            if nxt is None or nxt[0] in ('new', 'dash') or (nxt[0] == 'prot' and nxt[1] in ('”', '»', '“', '«', '(', '"')):
+                m.insert(j + 1, ['ws', ' '])
+        j += 1
+    s = ''.join(e[1] for e in m)
+    return s if re.search(r'\s', s) else s + ' '
+
+
+def localizar(t, it):
+    """posição do item no texto: o trecho com o contexto do levantamento, uma vez só, igual letra por letra"""
+    a, (c0, c1) = it['texto_de_trabalho'], it['contexto']
+    pos = [m.start() for m in re.finditer(re.escape(c0 + a.replace('\n', ' ') + c1), t.replace('\n', ' '))]
+    if len(pos) != 1:
+        return None, 'o trecho com o contexto do levantamento está %d vezes no texto' % len(pos)
+    p = pos[0] + len(c0)
+    if t[p:p + len(a)] != a:
+        return None, 'o trecho no texto é diferente do registrado no levantamento'
+    return p, None
+
+
+def partes(a):
+    """fim da primeira palavra e começo da última no trecho do item (as chamadas não contam como palavra)"""
+    toks = list(LETRAS.finditer(CHAMADA.sub(lambda m: ' ' * len(m.group(0)), a)))
+    return toks[0].end(), toks[-1].start()
+
+
+def base_letra(ch):
+    return unicodedata.normalize('NFD', ch)[0].lower()
+
+
+def caixa_conferida():
+    """revisao-1883/pontuacao-caixa-conferencia.tsv: id -> (resultado, sinal visto, letra vista, nota)"""
+    r = O()
+    for linha in open(CAIXA_TSV, encoding='utf-8'):
+        linha = linha.rstrip('\n')
+        if not linha.strip() or linha.startswith('#'):
+            continue
+        c = linha.split('\t')
+        r[c[0]] = (c[1], c[2], c[3], c[4])
+    return r
+
+
+def reconferencia():
+    """revisao-1883/pontuacao-reconferencia.tsv: id -> (resultado, leitura vista, nota)"""
+    r = O()
+    for linha in open(RECONF_TSV, encoding='utf-8'):
+        linha = linha.rstrip('\n')
+        if not linha.strip() or linha.startswith('#'):
+            continue
+        c = linha.split('\t')
+        r[c[0]] = (c[1], c[2], c[3])
+    return r
+
+
+def operacao(t, it, cx, rc=None):
+    """a troca de um item: (posição, antes, depois, detalhe) ou (None, motivo)"""
+    if rc and it['id'] in rc and rc[it['id']][0] != 'confirma':
+        res, visto, nota = rc[it['id']]
+        return None, ('reconferência na imagem antes da aplicação (%s): %s. A decisão «%s» da conferência (padrão da folha %s) '
+                      'não confere com a imagem; o item fica como está, para decisão do responsável'
+                      % ('decisão errada' if res == 'errado' else 'inconclusivo', nota, it['decisao'], it['folha']))
+    p, err = localizar(t, it)
+    if p is None:
+        return None, err
+    a = it['texto_de_trabalho']
+    g0, g1 = partes(a)
+    novo = a[:g0] + novo_intervalo(a[g0:g1], norm_sinal(it['leitura_1883']), it['ocr1'])
+    caixa = None
+    if it['id'] in cx:
+        res, visto, letra, nota = cx[it['id']]
+        if res != 'confirmada':
+            return None, 'caixa da palavra seguinte não aplicável (conferência na imagem): ' + nota
+        atual = a[g1]
+        if base_letra(letra) != base_letra(atual):
+            return None, 'a letra vista em 1883 (%s) não é a do texto (%s)' % (letra, atual)
+        caixa = O([('letra_no_texto', atual), ('letra_em_1883', letra), ('muda', letra != atual),
+                   ('conferencia', 'imagem de 1883 (revisao-1883/pontuacao-caixa-conferencia.tsv)'), ('nota', nota)])
+        novo += letra + a[g1 + 1:]
+    else:
+        novo += a[g1:]
+    return (p, a, novo, caixa), None
+
+
+def so_pontuacao(antes, depois, caixa):
+    """a troca muda só sinais, travessões e espaços (e, nos itens de caixa conferidos, a primeira letra da palavra
+    seguinte): palavras, chamadas, estrutura, aspas e parênteses ficam iguais e na mesma ordem"""
+    tira = lambda x: re.sub(r'[,;:.!?…–—\-\s]', '', x)  # noqa: E731
+    a, d = tira(antes), tira(depois)
+    if caixa and caixa['muda']:
+        k = len(tira(antes[:partes(antes)[1]]))
+        a = a[:k] + caixa['letra_em_1883'] + a[k + 1:]
+    return a == d
+
+
+def calcular(tomo, textos):
+    """as trocas do tomo sobre os textos do levantamento: (registro da aplicação, textos aplicados)"""
+    reg = ler(tomo)
+    cx = caixa_conferida()
+    rc = reconferencia()
+    ops, nao = O((cod, []) for cod in textos), []
+    for it in reg['itens']:
+        if it['decisao'] not in ('1883', 'outra'):
+            continue
+        r, err = operacao(textos[it['sermao']], it, cx, rc)
+        if r is None:
+            nao.append(O([('id', it['id']), ('sermao', it['sermao']), ('bloco', it['bloco']),
+                          ('pagina_1883_pdf', it['pagina_1883_pdf']), ('folha', it['folha']), ('decisao', it['decisao']),
+                          ('leitura_atual', it['texto_de_trabalho']), ('leitura_1883', it['leitura_1883']), ('motivo', err)]))
+            continue
+        p, a, d, caixa = r
+        if not so_pontuacao(a, d, caixa):
+            raise SystemExit('%s: a troca mexe em algo além da pontuação: %r -> %r' % (it['id'], a, d))
+        ops[it['sermao']].append((p, a, d, caixa, it))
+    aplicados, depois = [], O()
+    for cod, lista in ops.items():
+        # a troca de cada item é feita só no intervalo entre as palavras (e na letra conferida da palavra seguinte):
+        # dois itens vizinhos podem dividir uma palavra («a , b ; c»), nunca o trecho trocado
+        lista.sort(key=lambda x: x[0])
+        trechos = []
+        for p, a, d, caixa, it in lista:
+            g0, g1 = partes(a)
+            e = g1 + (1 if caixa and caixa['muda'] else 0)
+            trechos.append((p + g0, p + e, d[g0:len(d) - (len(a) - e)]))
+        for (x, y), u, v in zip(zip(trechos, trechos[1:]), lista, lista[1:]):
+            if x[1] > y[0]:
+                raise SystemExit('%s: %s e %s trocam o mesmo trecho' % (cod, u[4]['id'], v[4]['id']))
+        # palavra dividida cuja primeira letra muda no item anterior («criant : Miséricorde» e «Miséricorde ! Il»): o
+        # «antes» do item seguinte já leva a letra nova (a forma de 1893 dela fica no «antes» do item anterior), para
+        # que as trocas se refaçam e se desfaçam em ordem, uma a uma
+        letra_de = {}
+        for k, (u, v) in enumerate(zip(lista, lista[1:])):
+            if u[0] + len(u[1]) > v[0] and u[3] and u[3]['muda']:
+                if u[0] + partes(u[1])[1] != v[0]:
+                    raise SystemExit('%s: %s e %s dividem uma palavra fora do lugar esperado' % (cod, u[4]['id'], v[4]['id']))
+                letra_de[k + 1] = u
+        t, out, cur = textos[cod], [], 0
+        for i0, i1, novo in trechos:
+            out.append(t[cur:i0])
+            out.append(novo)
+            cur = i1
+        out.append(t[cur:])
+        depois[cod] = ''.join(out)
+        desloc = 0
+        for k, ((p, a, d, caixa, it), (i0, i1, novo)) in enumerate(zip(lista, trechos)):
+            ret = '…' in norm_sinal(it['leitura_1883'])
+            pd = p + desloc
+            primeira = None
+            if k in letra_de:
+                u = letra_de[k]
+                primeira = O([('mudada_no_item', u[4]['id']), ('letra_no_texto', a[0]), ('letra_em_1883', u[3]['letra_em_1883'])])
+                a = u[3]['letra_em_1883'] + a[1:]
+                d = u[3]['letra_em_1883'] + d[1:]
+            if depois[cod][pd:pd + len(d)] != d:
+                raise SystemExit('%s: o trecho aplicado não é o calculado' % it['id'])
+            aplicados.append(O([('id', it['id']), ('codigo', cod), ('bloco', it['bloco']), ('acao', 'S'),
+                                ('pagina_1883_pdf', it['pagina_1883_pdf']), ('folha', it['folha']), ('decisao', it['decisao']),
+                                ('posicao_antes', p), ('posicao_depois', pd), ('antes', a), ('depois', d),
+                                ('sinal_no_texto', it['sinal']['texto']), ('leitura_1883', it['leitura_1883']),
+                                ('caixa', caixa), ('primeira_letra', primeira), ('reticencias', RETICENCIAS if ret else None),
+                                ('reconferencia', 'confirmada na imagem antes da aplicação (revisao-1883/pontuacao-reconferencia.tsv)'
+                                 if it['id'] in rc else None),
+                                ('motivo', 'V13: pontuação de 1883 conferida na imagem (%s); a forma anterior («antes») é a '
+                                           'da camada de 1893 recebida e fica guardada aqui' % it['vista_em'])]))
+            desloc += len(novo) - (i1 - i0)
+    mantidos = [O([('id', i['id']), ('sermao', i['sermao']), ('bloco', i['bloco']), ('pagina_1883_pdf', i['pagina_1883_pdf']),
+                   ('folha', i['folha']), ('impresso_em_1883', i['leitura_1883']), ('sinal_mantido_no_texto', i['sinal']['texto']),
+                   ('trecho_mantido', i['texto_de_trabalho']),
+                   ('motivo', 'V5: erro evidente de 1883, não reproduzido; fica a pontuação do texto. ' + (i['nota'] or ''))])
+                for i in reg['itens'] if i['decisao'] == 'erro1883']
+    intactos = O((d, [i['id'] for i in reg['itens'] if i['decisao'] == d]) for d in ('texto', 'ilegivel', 'fora'))
+    rec = O()
+    rec['_leia'] = [
+        'Passada V13 (pontuação), aplicação no tomo %d, autorizada em %s («V13 — Aplicação das decisões de pontuação nos '
+        'quatro tomos»). Gerado por ferramentas/homilias/vianney/pontuacao_1883.py aplicar %d.' % (tomo, APLICACAO_DATA, tomo),
+        '«itens»: as trocas feitas no texto, uma por item «1883» ou «outra» de pontuacao-tomo%d.json: «antes» é a forma '
+        'da camada de 1893 recebida (o texto do levantamento), guardada aqui como variante; «depois», a forma com a '
+        'pontuação de 1883; «posicao_antes» e «posicao_depois», o começo do trecho no arquivo antes e depois da '
+        'aplicação. Cada troca muda só sinais, travessões e espaços; nos itens de caixa («caixa»), também a primeira '
+        'letra da palavra seguinte, conferida na imagem.' % tomo,
+        '«mantidos_v5»: os erros evidentes de 1883 (V5): fica a pontuação do texto; registra-se o que 1883 imprime.',
+        '«nao_aplicados»: itens «1883» ou «outra» que não puderam ser aplicados com segurança, com o motivo; o texto fica '
+        'como estava.',
+        '«intactos»: itens «texto» (não há diferença), «ilegivel» (sem confirmação na imagem) e «fora» (não é pontuação): '
+        'nada muda neles.',
+        RETICENCIAS,
+        '«sha256_antes» é o texto do levantamento; «sha256_depois», o texto aplicado. Desfazer as trocas, da última para '
+        'a primeira, devolve o texto do levantamento (pontuacao_1883.py conferir).',
+    ]
+    rec['passada'] = 'V13'
+    rec['fase'] = 'aplicação'
+    rec['tomo'] = tomo
+    rec['data'] = APLICACAO_DATA
+    rec['sha256_antes'] = O((cod, sha(t)) for cod, t in textos.items())
+    rec['sha256_depois'] = O((cod, sha(t)) for cod, t in depois.items())
+    rec['resumo'] = O([('aplicados', len(aplicados)),
+                       ('por_decisao', dict(sorted(Counter(x['decisao'] for x in aplicados).items()))),
+                       ('com_caixa', sum(1 for x in aplicados if x['caixa'])),
+                       ('com_caixa_mudada', sum(1 for x in aplicados if x['caixa'] and x['caixa']['muda'])),
+                       ('com_reticencias', sum(1 for x in aplicados if x['reticencias'])),
+                       ('mantidos_v5', len(mantidos)), ('nao_aplicados', len(nao)),
+                       ('intactos', O((k, len(v)) for k, v in intactos.items())),
+                       ('sermoes_mudados', sum(1 for c in textos if depois[c] != textos[c]))])
+    rec['itens'] = aplicados
+    rec['mantidos_v5'] = mantidos
+    rec['nao_aplicados'] = nao
+    rec['intactos'] = intactos
+    return rec, depois
+
+
+def aplicar(tomo, simular=False):
+    reg = ler(tomo)
+    if os.path.exists(aplicacao_caminho(tomo)):
+        raise SystemExit('tomo %d: já aplicado (%s)' % (tomo, os.path.relpath(aplicacao_caminho(tomo), RAIZ)))
+    for t in TOMOS:
+        if t < tomo and not os.path.exists(aplicacao_caminho(t)):
+            raise SystemExit('tomo %d: aplicar antes o tomo %d (ordem 1, 2, 3, 4)' % (tomo, t))
+    for cod, h in reg['sha256_texto'].items():
+        if sha(texto(cod)) != h:
+            raise SystemExit('tomo %d %s: o arquivo não é o do levantamento; nada aplicado' % (tomo, cod))
+    textos = O((cod, texto(cod)) for cod in reg['sha256_texto'])
+    rec, depois = calcular(tomo, textos)
+    if not simular:
+        for cod, t in depois.items():
+            if t != textos[cod]:
+                with open(os.path.join(V, 'frances', cod + '.txt'), 'w', encoding='utf-8') as f:
+                    f.write(t)
+        with open(aplicacao_caminho(tomo), 'w', encoding='utf-8') as f:
+            json.dump(rec, f, ensure_ascii=False, indent=1)
+            f.write('\n')
+    print('tomo %d%s: %s' % (tomo, ' (simulação)' if simular else '', json.dumps(rec['resumo'], ensure_ascii=False)))
+    return rec, depois
+
+
+def refazer(t, itens, cod):
+    """o texto do levantamento com as trocas refeitas, da primeira para a última («posicao_depois»: cada troca cai no
+    lugar em que as anteriores a deixam); None se uma troca não estiver no lugar"""
+    for x in sorted([x for x in itens if x['codigo'] == cod], key=lambda x: x['posicao_depois']):
+        p = x['posicao_depois']
+        if t[p:p + len(x['antes'])] != x['antes']:
+            return None
+        t = t[:p] + x['depois'] + t[p + len(x['antes']):]
+    return t
+
+
+def desfazer(t, itens, cod):
+    """o texto aplicado com as trocas desfeitas, da última para a primeira; None se uma troca não estiver no lugar"""
+    for x in sorted([x for x in itens if x['codigo'] == cod], key=lambda x: -x['posicao_depois']):
+        p = x['posicao_depois']
+        if t[p:p + len(x['depois'])] != x['depois']:
+            return None
+        t = t[:p] + x['antes'] + t[p + len(x['depois']):]
+    return t
+
+
 def conferir():
     erros, linhas = [], []
     for tomo in TOMOS:
@@ -319,9 +735,36 @@ def conferir():
             erros.append('tomo %d: sem registro' % tomo)
             continue
         reg = ler(tomo)
-        for cod, h in reg['sha256_texto'].items():
-            if sha(texto(cod)) != h:
-                erros.append('tomo %d %s: o arquivo mudou depois do levantamento (a V13 não aplica nada)' % (tomo, cod))
+        if not os.path.exists(aplicacao_caminho(tomo)):
+            for cod, h in reg['sha256_texto'].items():
+                if sha(texto(cod)) != h:
+                    erros.append('tomo %d %s: o arquivo mudou depois do levantamento (nada aplicado neste tomo)' % (tomo, cod))
+        else:
+            # aplicado: o arquivo de agora é o da aplicação; desfeitas as trocas, volta o texto do levantamento; e o
+            # registro gravado é exatamente o que as decisões e a conferência da caixa produzem sobre aquele texto
+            ap = json.load(open(aplicacao_caminho(tomo), encoding='utf-8'), object_pairs_hook=O)
+            if ap['sha256_antes'] != reg['sha256_texto']:
+                erros.append('tomo %d: «sha256_antes» da aplicação não é o texto do levantamento' % tomo)
+            originais = O()
+            for cod, h in reg['sha256_texto'].items():
+                t = texto(cod)
+                if sha(t) != ap['sha256_depois'].get(cod):
+                    erros.append('tomo %d %s: o arquivo mudou depois da aplicação' % (tomo, cod))
+                o = desfazer(t, ap['itens'], cod)
+                if o is None or sha(o) != h:
+                    erros.append('tomo %d %s: desfazer as trocas registradas não devolve o texto do levantamento' % (tomo, cod))
+                originais[cod] = o if o is not None else ''
+            if not any(e.startswith('tomo %d ' % tomo) for e in erros):
+                rec, depois = calcular(tomo, originais)
+                if json.loads(json.dumps(rec)) != json.loads(json.dumps(ap)):
+                    erros.append('tomo %d: o registro da aplicação não é o que as decisões produzem' % tomo)
+                for cod, t in depois.items():
+                    if t != texto(cod):
+                        erros.append('tomo %d %s: o arquivo não é o que as decisões produzem' % (tomo, cod))
+                for x in ap['itens']:
+                    if not so_pontuacao(x['antes'], x['depois'], x['caixa']):
+                        erros.append('%s: a troca mexe em algo além da pontuação' % x['id'])
+            linhas.append('tomo %d aplicado: %s' % (tomo, json.dumps(ap['resumo'], ensure_ascii=False)))
         ids = [i['id'] for i in reg['itens']]
         if len(ids) != len(set(ids)):
             erros.append('tomo %d: ids repetidos' % tomo)
@@ -345,6 +788,29 @@ def conferir():
             erros.append('tomo %d: resumo diferente dos itens' % tomo)
         r = reg['resumo']
         linhas.append('tomo %d: %d itens, %d vistos, %s' % (tomo, r['itens'], r['vistos_na_imagem'], r['por_decisao']))
+    if os.path.exists(CAIXA_TSV):  # a conferência da caixa cobre exatamente a lista de pontuacao-caixa.json
+        cx = caixa_conferida()
+        lista = [i['id'] for i in json.load(open(os.path.join(RV, 'pontuacao-caixa.json'), encoding='utf-8'))['itens']]
+        if sorted(cx) != sorted(lista):
+            erros.append('caixa: a conferência não cobre exatamente os itens de pontuacao-caixa.json')
+        for k, (res, visto, letra, nota) in cx.items():
+            if res not in ('confirmada', 'nao_aplicada') or len(letra) != 1 or not letra.isalpha() or not nota:
+                erros.append('caixa %s: linha inválida' % k)
+        linhas.append('caixa: %d itens conferidos na imagem, %s' % (len(cx), dict(Counter(v[0] for v in cx.values()))))
+    if os.path.exists(RECONF_TSV):  # a reconferência: decisões «1883» do padrão da folha em que o OCR 2 não confirma o OCR 1
+        rc = reconferencia()
+        alvo = []
+        for tomo in TOMOS:
+            lst = {l.split('\t')[0] for l in open(os.path.join(RV, 'pontuacao-decisoes-tomo%d.tsv' % tomo), encoding='utf-8')
+                   if not l.startswith('#')}
+            alvo += [i['id'] for i in ler(tomo)['itens'] if i['decisao'] == '1883' and i['id'] not in lst
+                     and norm_sinal(i['sinal']['ocr2']) != norm_sinal(i['sinal']['ocr1'])]
+        if sorted(rc) != sorted(alvo):
+            erros.append('reconferência: os itens não são as decisões padrão em que o OCR 2 não confirma o OCR 1')
+        for k, (res, visto, nota) in rc.items():
+            if res not in ('confirma', 'errado', 'duvida') or not visto or not nota:
+                erros.append('reconferência %s: linha inválida' % k)
+        linhas.append('reconferência: %d itens, %s' % (len(rc), dict(Counter(v[0] for v in rc.values()))))
     print('\n'.join(linhas))
     print('erros: %d' % len(erros))
     for e in erros[:30]:
@@ -364,5 +830,7 @@ if __name__ == '__main__':
         sys.exit(0 if conferir() else 1)
     elif cmd == 'caixa':
         caixa()
+    elif cmd == 'aplicar':
+        aplicar(int(sys.argv[2]), simular='--simular' in sys.argv)
     else:
         print(__doc__)
