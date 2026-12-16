@@ -1,0 +1,41 @@
+# V13, tomo 4: decisões da conferência na imagem de 1883 (pontuacao_1883.py decidir 4 este-arquivo)
+# linha «folha NNN»: folha vista, os itens dela sem linha própria ficam «1883» (a imagem mostra o sinal do OCR 1)
+folha	001
+v64-s009	texto
+v64-s013	texto
+v64-s017	texto
+v64-s024	ilegivel		sinal mal impresso entre dois-pontos e ponto e vírgula (ponto de baixo sem cauda nítida)
+v64-s028	erro1883	:.	1883 imprime «:» seguido de um ponto solto antes da aspa («dites :. « Oh!»): sinal duplo, erro de composição
+v64-s036	ilegivel		ponto com uma marca fraca acima e à direita: dois-pontos mal impresso ou mancha
+v64-s037	texto
+folha	002
+v64-s058	texto
+folha	003
+v65-s009	erro1883	,.	1883 imprime uma vírgula seguida de um ponto solto colado a «que» («si peu,.que»): sinal duplo, erro de composição; o texto não tem sinal
+v65-s019	erro1883	,,	1883 imprime uma vírgula seguida de uma segunda marca colada a «que» («sainte,,que»): sinal duplo, erro de composição; o texto tem «,»
+v65-s030	texto
+v66-s002	fora		número de seção: 1883 «I. Si», o texto «I – Si»; numeração e estrutura ficam fora da V13
+v66-s004	texto
+v66-s005	texto
+v66-s008	outra	?...	1883 «l’éternité ?... Venez»: nem o «!...» do texto nem o «?,...» do OCR 1
+v66-s011	texto
+v66-s013	texto
+v66-s018	ilegivel		marca baixa entre «vous» e «instruire» (ponto, vírgula ou mancha), sem função na frase
+v66-s024	texto
+folha	004
+v67-s002	erro1883	-	traço curto no começo da linha, colado a «salut» («notre / -salut.»): marca solta da composição, não é hífen de palavra; o texto não tem sinal
+v67-s004	texto
+v67-s005	texto
+v67-s012	texto
+v67-s024	texto
+v68-s010	texto
+folha	005
+v68-s023	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «Q.....» (cinco pontos), o texto «Q…..»
+v68-s028	fora		número de seção: 1883 «III. La», o texto «III. – La» (travessão depois do número, convenção do texto de trabalho); numeração e estrutura ficam fora da V13
+v68-s033	texto
+v68-s034	erro1883	.	ponto solto entre «amour» e «de» («le seul amour. de son divin Fils»): marca da composição sem função na frase; o texto não tem sinal
+v68-s036	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «vie.....» (cinco pontos), o texto «vie...»
+v69-s001	texto
+v69-s004	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «L’homme.......» (sete pontos), o texto «homme...»
+v69-s010	ilegivel		sinal mal impresso entre ponto e vírgula depois de «l’utilité»; a linha seguinte começa parágrafo com maiúscula
+v69-s015	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «été.....» (cinco pontos), o texto «été…»
