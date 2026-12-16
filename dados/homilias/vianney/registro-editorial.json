@@ -2014,7 +2014,7 @@
     },
     "1C3": {
      "nome": "Fechamento da Etapa 1",
-     "estado": "pendente",
+     "estado": "em andamento: autorizada em 2026-12-16 («Vianney — Aprovação da V13, atualização documental e execução da 1C3» (responsável, 2026-12-16)); tarefas 1C3-01 a 1C3-07 registradas",
      "plano": [
       "Revisão das notas só de 1893 de todos os tomos (procurar comentários que não pareçam da edição de 1893, como o de v21).",
       "Notas sem chamada e chamadas sem nota (14 sermões, COLACAO.md).",
@@ -2057,7 +2057,70 @@
        "origem": "decisões complementares do responsável para a 1C3",
        "item": "V22: corrigir «I1» → «Il» em v82, v84 e v85 (exceção autorizada à conferência por imagem; só esses três; registrar leitura anterior, correção e justificativa). V23: v04, a referência «(Dan. IV, 24).» de 1883 volta ao corpo, com a nota 4 de 1893 preservada como variante; o parêntese solto de «aumône [^4]).» é conferido na imagem e só muda se 1883 demonstrar a solução."
       }
-     ]
+     ],
+     "autorizacao": {
+      "data": "2026-12-16",
+      "documento": "«Vianney — Aprovação da V13, atualização documental e execução da 1C3» (responsável, 2026-12-16)",
+      "autoriza": "execução integral da 1C3 com as decisões encerradas (V24 e anteriores), tarefas numeradas, commits e pushes no ramo claude/vianney-etapa0 depois de cada etapa e das verificações",
+      "proibe": "merge em main, publicação ou deploy, alterações fora do escopo editorial, reescrita do histórico do git",
+      "parada": "depois de cada tarefa numerada, relatório da tarefa antes da seguinte; ao fim da 1C3-07, relatório consolidado da Etapa 1 e avaliação do responsável"
+     },
+     "tarefas": {
+      "registrada_em": "2026-12-16",
+      "regra_de_execucao": "Para cada tarefa: conferir o ramo e os arquivos; comparar cada trecho com o registro da decisão; aplicar só o autorizado; preservar a camada de 1893 e registrar as variantes; registro editorial e catálogo quando pertinente; testes específicos e suíte completa; relatório de diferenças; commit e push; hash, ramo limpo e sincronizado; parar com o relatório antes da tarefa seguinte. Divergência não coberta: não alterar o texto, registrar o item e a evidência, seguir com os independentes e apresentar no relatório. Cada mudança nos sermões é uma camada nova de revisao-1883/camadas-posteriores.json, com «antes», «depois» e posições.",
+      "tarefas": [
+       {
+        "id": "1C3-01",
+        "nome": "Inventário das notas exclusivas de 1893",
+        "descricao": "Examinar as notas dos quatro tomos sem correspondência em 1883 e distinguir comentários editoriais, informação histórica ou explicativa, notas de aparência textual sem correspondência demonstrada e notas com preservação ou retirada já decidida. Aplicar a V10 ao caso v21 (retirar a nota). Nos demais: não eliminar material por ausência em 1883, distinguir notas autorais, editoriais e de proveniência incerta, preservar variantes e justificativas, não inventar correspondências. A ressalva sobre «le Saint» nas notas de 1893 vale para os tomos 1 a 3.",
+        "depende_de": "—",
+        "conclusao": "inventário registrado nota a nota; v21 aplicado com a nota guardada como variante; testes e relatório"
+       },
+       {
+        "id": "1C3-02",
+        "nome": "Notas sem chamada e chamadas sem nota nos tomos 1 a 3",
+        "descricao": "Examinar os 14 sermões do inventário (COLACAO.md): imagem de 1883 quando houver correspondência, estrutura da nota e posição da chamada; distinguir chamadas perdidas, deslocadas, notas sem chamada e vestígios; preservar notas de 1893 sem decisão de retirada; não criar chamadas por proximidade temática. Aplicar só correções documentalmente sustentadas.",
+        "depende_de": "1C3-01",
+        "conclusao": "cada caso decidido e registrado; só o sustentado aplicado; testes e relatório"
+       },
+       {
+        "id": "1C3-03",
+        "nome": "Paragrafação",
+        "descricao": "v05 e a paragrafação geral dos quatro tomos comparadas com os recuos e as divisões de 1883: distinguir quebra de página de quebra de parágrafo, considerar o recuo das linhas, não converter toda quebra visual em parágrafo nem unir por continuidade sintática, preservar o conteúdo verbal, registrar o inconclusivo. Resolve o «I.» no fim do 2º parágrafo de v05 (V24).",
+        "depende_de": "1C3-02",
+        "conclusao": "divergências de parágrafo conferidas na imagem e decididas; catálogo (contagem de parágrafos) atualizado; testes e relatório"
+       },
+       {
+        "id": "1C3-04",
+        "nome": "Hífens no meio da palavra (V16)",
+        "descricao": "Hífens de fim de linha nos tomos 1 a 3 e nos inéditos: retirar marcas de translineação, conservar hífens lexicais, conferir na imagem os duvidosos, sem normalizar a ortografia; preservar as decisões de v21, v28 e v42 (V21, aplicadas na 1C3-06). Inclui v13-s078 «lui-même» e v38-s052 «coupez-le» (V24), sem ampliar o escopo. Inéditos: sem imagem de 1883, só o que a regra da V16 permite (V1).",
+        "depende_de": "1C3-03",
+        "conclusao": "levantamento, conferência e aplicação registrados; testes e relatório"
+       },
+       {
+        "id": "1C3-05",
+        "nome": "Algarismos confundidos com letras e V22",
+        "descricao": "Tomos 1 a 3: corpo (v10, v18, v32, v34, v35, v40, v41, v42, v43, v45, v53) e notas de 1893 (v47, v49, v51; v15 e v52 a conferir, podem ser ordinais), cada caso conferido na imagem, aplicado só quando a imagem confirma (o OCR não é prova). Inéditos: «I1» → «Il» em v82, v84 e v85 (V22), com a forma original, a correção e a justificativa.",
+        "depende_de": "1C3-04",
+        "conclusao": "casos conferidos e aplicados ou registrados; testes e relatório"
+       },
+       {
+        "id": "1C3-06",
+        "nome": "Divergências adiadas da V11 e decisões específicas",
+        "descricao": "v01 «les victimes» → «la victime» (1883); v04 (V23): «(Dan. IV, 24).» no corpo, nota de 1893 preservada como variante, parêntese solto de «aumône [^4]).» conferido na imagem e só mudado com prova; v21, v28 e v42 (V21): «(non-seulement)», «(non-)seulement», «croyez-(vous que)», sem estender. Também as decisões da V24: números de seção de v01 e v66 («I. –»), v78 (apóstrofo solto) e v19 (direção das aspas, conferida na imagem).",
+        "depende_de": "1C3-05",
+        "conclusao": "cada item aplicado ou registrado com a evidência; testes e relatório"
+       },
+       {
+        "id": "1C3-07",
+        "nome": "Relatório consolidado e fechamento da Etapa 1",
+        "descricao": "Relatório final da Etapa 1: metodologia e critérios, decisões V1 a V24 e aplicações, resultados dos quatro tomos, divergências preservadas, notas e variantes, casos sem prova documental, decisões de preservação (v64, V17), contagens e testes, observação do prefácio de 1925 (80 sermões; 77 em 1883). Medida do tomo 4 refeita depois da V13 (a da 1C2-13 é anterior). Distinguir itens conferidos na imagem, decididos por regra, corrigidos mecanicamente, preservados e sem solução documental.",
+        "depende_de": "1C3-06",
+        "conclusao": "relatório consolidado; registro e testes; parada para a avaliação do responsável (merge, publicação e revisão do site são etapas posteriores)"
+       }
+      ],
+      "andamento": []
+     }
     }
    },
    "passada_de_pontuacao": {
@@ -3187,6 +3250,25 @@
     "O parêntese solto em «aumône [^4]).» é examinado na conferência da 1C3, considerando o contexto completo das duas camadas. Não apagá-lo nem deslocá-lo por conjectura. Se a imagem demonstrar a solução, seguir a evidência de 1883; caso contrário, preservar a forma recebida e registrar a divergência."
    ],
    "aplicacao": "Na 1C3, com conferência na imagem de 1883.",
+   "estado": "decidida, não aplicada"
+  },
+  {
+   "id": "V24",
+   "data": "2026-12-16",
+   "questao": "Pontos que dependiam do responsável antes da 1C3 (resposta ao relatório da V13): hífens e espaçamento de v13-s078 e v38-s052, números de seção sem ponto (v01, v66), erros de digitação da camada de 1893 (v78, v19) e outros pontos já decididos.",
+   "decisao": [
+    "v13-s078: «lui : même» → «lui-même» (1883 confirma o hífen; correção de sinal e espaçamento, não lexical).",
+    "v38-s052: «coupez -le» → «coupez-le» (só o espaço indevido antes do hífen).",
+    "As duas correções são pontuais e não autorizam normalização geral dos hífens.",
+    "Números de seção: v01 «I – Nous» → «I. – Nous»; v66 «I – Si» → «I. – Si» (o texto usa «III. – La»; mantido o travessão do projeto). v66 é do tomo 4 e fica autorizado depois da aprovação do tomo. O «I.» no fim do 2º parágrafo de v05 é tratado na paragrafação.",
+    "Erros de digitação da camada de 1893: v78 «Dieu’ !», retirar o apóstrofo solto; v19 «nuit. ” ” Allez», direção das aspas conferida na imagem, sem mudar palavras ou outra pontuação. Correções mecânicas pontuais, não autorização geral para revisar a transcrição de 1893.",
+    "Os 5 itens de caixa da V13 ficam como estão; os 10 intactos e os ilegíveis ficam documentados.",
+    "v65: fica «chaos» (1883 «cahos»; a V11 não restaura ortografia).",
+    "v01: «la victime» de 1883, pela regra geral da Etapa 1 (na 1C3-06).",
+    "v64: «(Note du Saint.)» fica exatamente onde está; não mover, excluir, reclassificar nem atribuir a uma nota; origem não comprovada; registrar no relatório consolidado.",
+    "Prefácio de 1925 (80 sermões) e os 77 achados em 1883: observação documental no relatório final, sem conjectura."
+   ],
+   "aplicacao": "Na 1C3: v13-s078 e v38-s052 na 1C3-04; números de seção, v78 e v19 na 1C3-06; v05 na 1C3-03; v64, v65 e o prefácio no relatório da 1C3-07.",
    "estado": "decidida, não aplicada"
   }
  ]
