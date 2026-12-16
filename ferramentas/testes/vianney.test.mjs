@@ -72,6 +72,16 @@ const textoDepoisDe = (cod, camada) => {
   for (const c of CAMADAS.slice(k).reverse()) t = desfazerV13(t, c.itens.filter((x) => x.codigo === cod));
   return t;
 };
+// renumeração das notas feita por uma camada posterior (1C3-02: chamadas novas em v19 e v36): {sermão: {número antigo: novo}}.
+// O número de agora, traduzido da última camada para a primeira, é o número de antes das camadas (o das listas de notas-tomoN.json).
+const RENUM_CAMADAS = CAMADAS.map((c) => ler(c.registro).renumeracao).filter(Boolean);
+const numAntesDasCamadas = (cod, n) => {
+  for (const r of [...RENUM_CAMADAS].reverse()) {
+    const inv = Object.fromEntries(Object.entries(r[cod] || {}).map(([a, b]) => [b, a]));
+    if (n in inv) n = inv[n];
+  }
+  return n;
+};
 const DEPOIS_V13 = new Map();
 const textoDepoisDaV13 = (cod) => {
   if (!DEPOIS_V13.has(cod)) DEPOIS_V13.set(cod, textoDepoisDe(cod, null));
@@ -206,7 +216,7 @@ describe('Vianney, Etapa 1: catálogo e texto francês', () => {
         const cont = { 1883: 0, 1893: 0, projeto: 0 };
         for (const n of notasDe(s.codigo)) {
           cont[n.origem]++;
-          const naLista = listas[n.origem].filter((x) => x.sermao === s.codigo && x.texto === n.texto && String(x.nota_no_texto) === n.num);
+          const naLista = listas[n.origem].filter((x) => x.sermao === s.codigo && x.texto === n.texto && String(x.nota_no_texto) === numAntesDasCamadas(s.codigo, n.num));
           assert.equal(naLista.length, 1, `${s.codigo}, nota ${n.num}: não está (ou está repetida) na lista «${n.origem}»`);
         }
         for (const o of ['1883', '1893', 'projeto']) assert.equal(listas[o].filter((x) => x.sermao === s.codigo).length, cont[o], `${s.codigo}: lista «${o}»`);
@@ -1823,5 +1833,59 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.match(and.estado, /^concluída/);
     assert.equal(and.resultado.sermoes_alterados, 0);
     assert.equal(and.registro, 'revisao-1883/inventario-notas-1893.json');
+  });
+
+  test('1C3-02: notas sem chamada e chamadas sem nota (v19 e v36 com a chamada no lugar impresso em 1893; v52 preservada sem chamada)', () => {
+    const R = ler('revisao-1883/chamadas-tomos1a3.json');
+    const ids = CAMADAS.map((c) => c.id);
+    assert.ok(ids.indexOf('1C3-02') > ids.indexOf('V13-doc'), 'camada 1C3-02 depois da V13-doc');
+    // o inventário de partida é a lista de COLACAO.md, e cada um dos 14 sermões tem a situação e o registro
+    const colacao = [...fs.readFileSync(path.join(V, 'COLACAO.md'), 'utf8').matchAll(/^- (v\d\d): \d nota\(s\) sem chamada, \d chamada\(s\) sem nota$/gm)].map((m) => m[1]);
+    assert.deepEqual(R.historico.map((h) => h.sermao), colacao);
+    assert.equal(colacao.length, 14);
+    assert.ok(R.historico.every((h) => h.situacao && (h.registro || /nesta tarefa/.test(h.situacao))));
+    const notas = (t) => [...t.matchAll(/^@nota(?: (\d+)|-sem-chamada) (1883|1893|projeto)\n(.*)$/gm)].map((m) => ({ num: m[1] ?? null, origem: m[2], texto: m[3] }));
+    const multiset = (t) => notas(t).map((n) => `${n.origem}|${n.texto}`).sort();
+    for (const [c, trecho, nota, seguinte] of [
+      ['v19', 'dans le moment où il est le plus endormi[^4] ; de même', 'Matth. xxiv, 43.', 'Ibid. 27.'],
+      ['v36', 'vous n’en avez point[^4]. ” Hélas', 'Vie des Pères du désert, t.II, p.417.', 'III REG. XIV.'],
+    ]) {
+      const agora = texto(c), antes = textoDepoisDe(c, 'V13-doc');
+      assert.ok(antes !== null, `${c}: a camada se desfaz`);
+      // a chamada está no lugar impresso na transcrição de 1893, e a nota é a 4 (de 1893), seguida da nota que vinha depois dela
+      assert.ok(agora.includes(trecho), c);
+      const n = notas(agora);
+      assert.deepEqual(n.find((x) => x.num === '4'), { num: '4', origem: '1893', texto: nota }, c);
+      assert.equal(n.find((x) => x.num === '5').texto, seguinte, c);
+      assert.ok(!agora.includes('@nota-sem-chamada'), `${c}: sem nota sem chamada`);
+      // antes da camada, a nota estava sem chamada; nenhuma nota ganha, perde, muda de texto ou de origem
+      assert.ok(antes.includes(`@nota-sem-chamada 1893\n${nota}\n`), c);
+      assert.deepEqual(multiset(agora), multiset(antes), c);
+      // o corpo só muda na chamada (e no «3» solto de v19, que era ela)
+      const corpo = (t) => t.split('\n\n@nota')[0].replace(/\[\^\d+\]/g, '');
+      assert.equal(corpo(agora), corpo(antes).replace('le plus endormi 3 ;', 'le plus endormi ;'), c);
+      assert.equal(CAT.find((s) => s.codigo === c).notas, n.filter((x) => x.num).length, `${c}: catálogo`);
+      assert.ok(CAT.find((s) => s.codigo === c).revisao_1883.registros.includes('revisao-1883/chamadas-tomos1a3.json'), c);
+    }
+    // v52: o lugar da chamada não está impresso; a nota continua sem chamada e o sermão não muda nesta camada
+    assert.match(texto('v52'), /^@nota-sem-chamada 1893\nMATTH\. XV, 25\.$/m);
+    assert.equal(R.decisoes.find((d) => d.id === 'v52-sc').decisao, 'preservar');
+    assert.ok(!R.itens.some((x) => x.codigo === 'v52'));
+    assert.equal(textoDepoisDe('v52', 'V13-doc'), texto('v52'));
+    // só v19 e v36 mudam nesta camada
+    assert.deepEqual([...new Set(R.itens.map((x) => x.codigo))].sort(), ['v19', 'v36']);
+    // nos 85 sermões: a única nota sem chamada é a de v52; toda chamada tem a sua nota e toda nota numerada a sua chamada
+    for (const s of CAT) {
+      const t = texto(s.codigo);
+      const corpo = t.split('\n\n@nota')[0];
+      const chamadas = [...corpo.matchAll(/\[\^([^\]]+)\]/g)].map((m) => m[1]);
+      const nums = notas(t).filter((x) => x.num).map((x) => x.num);
+      assert.deepEqual([...new Set(chamadas)].sort(), [...nums].sort(), s.codigo);
+      assert.equal(new Set(chamadas).size, chamadas.length, `${s.codigo}: chamada repetida`);
+      assert.equal(/^@nota-sem-chamada/m.test(t), s.codigo === 'v52', `${s.codigo}: nota sem chamada`);
+    }
+    const and = REG.etapas.etapa_1.subetapas['1C3'].tarefas.andamento.find((a) => a.tarefa === '1C3-02');
+    assert.match(and.estado, /^concluída/);
+    assert.equal(and.registro, 'revisao-1883/chamadas-tomos1a3.json');
   });
 });

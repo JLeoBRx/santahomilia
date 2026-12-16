@@ -2014,7 +2014,7 @@
     },
     "1C3": {
      "nome": "Fechamento da Etapa 1",
-     "estado": "em andamento: autorizada em 2026-12-16 («Vianney — Aprovação da V13, atualização documental e execução da 1C3» (responsável, 2026-12-16)); tarefas 1C3-01 a 1C3-07 registradas; 1C3-01 concluída em 2026-12-16",
+     "estado": "em andamento: autorizada em 2026-12-16 («Vianney — Aprovação da V13, atualização documental e execução da 1C3» (responsável, 2026-12-16)); tarefas 1C3-01 a 1C3-07 registradas; 1C3-01 e 1C3-02 concluídas em 2026-12-16",
      "plano": [
       "Revisão das notas só de 1893 de todos os tomos (procurar comentários que não pareçam da edição de 1893, como o de v21).",
       "Notas sem chamada e chamadas sem nota (14 sermões, COLACAO.md).",
@@ -2145,6 +2145,29 @@
          "sermoes_alterados": 0
         },
         "observacao": "A descrição da tarefa diz «retirar a nota» de v21; a decisão V10 manda retirar o comentário polêmico da nota, mantendo as notas de 1893 como rodapé. Seguiu-se a V10 («conforme a decisão já estabelecida»), que já estava aplicada."
+       },
+       {
+        "tarefa": "1C3-02",
+        "estado": "concluída: 2 chamadas postas (v19, v36), 1 nota preservada sem chamada (v52) (2026-12-16)",
+        "data": "2026-12-16",
+        "ponto_de_partida": "95cd040",
+        "registro": "revisao-1883/chamadas-tomos1a3.json",
+        "camada": "1C3-02 (revisao-1883/camadas-posteriores.json)",
+        "ferramenta": "ferramentas/homilias/vianney/chamadas_1c3.py (simular, aplicar, conferir)",
+        "resultado": {
+         "inventario": "14 sermões da lista de COLACAO.md (feita na importação): 11 já resolvidos antes (v21 na 1A; v30 na 1B; v47, v51, v55, v58 e uma das duas de v52 na 1C1; v64, v69, v75, v76, v79 na 1C2-11), com o registro de cada um; 3 notas de 1893 sem chamada examinadas aqui.",
+         "criterio": "Aplicar só a chamada cujo lugar está impresso na transcrição de 1893 (o algarismo da chamada na página do rodapé com o mesmo número); sem isso, preservar a nota sem chamada.",
+         "v19": "aplicada: «le plus endormi 3 ;» → «le plus endormi[^4] ;». Transcrição p. 197: chamada «3» nesse ponto e rodapé «3 Matth. xxiv, 43.» na mesma página; o «3» continuava solto no texto. 1883 (p. 348 do PDF): «endormi ;», sem chamada nem rodapé. Confirmação: a nota seguinte, «Ibid. 27.», passa a seguir «Matth. xxiv, 43.» (Mt 24,27, o relâmpago do sermão).",
+         "v36": "aplicada: «vous n’en avez point. ” Hélas» → «vous n’en avez point[^4]. ” Hélas». Transcrição p. 130: chamada «1» nesse ponto e rodapé «1 Vie des Pères du désert, t.II, p.417.» na mesma página; o algarismo foi retirado na 1B com a indicação de tratar a chamada com as notas (registro-tomo2.json, v36-012). 1883 (p. 285 do PDF): «point. »», sem chamada nem rodapé.",
+         "v52": "preservada sem chamada: o rodapé «7 MATTH. XV, 25.» está na p. 85 da transcrição, mas o algarismo 7 não está impresso no texto da página (as chamadas 1 a 6 estão; depois de «ciel6» a página vai até «…devant tout le monde» sem chamada). Pôr a chamada na passagem da Cananeia seria escolher pelo conteúdo, o que a regra da tarefa não permite. 1883 (p. 181 do PDF): sem chamada nem rodapé.",
+         "renumeracao": "v19: notas 4–10 passam a 5–11; v36: notas 4–9 passam a 5–10 (a nota que ganhou chamada é a 4 nos dois); origem e texto de todas as notas iguais.",
+         "trocas": 30,
+         "catalogo": "v19 «notas» 10 → 11; v36 9 → 10; registro acrescentado em revisao_1883.registros dos dois.",
+         "chamadas_sem_nota": 0,
+         "sermoes_alterados": 2
+        },
+        "excecao_para_o_relatorio": "v52 «MATTH. XV, 25.»: nota de 1893 sem chamada, sem lugar impresso; preservada. O lugar provável (depois de «devant tout le monde», na passagem da Cananeia) fica registrado como hipótese, não aplicada.",
+        "testes": "teste da V10 passa a ler o número da nota pela renumeração das camadas (a origem e o texto continuam exigidos); teste novo da 1C3-02."
        }
       ]
      }

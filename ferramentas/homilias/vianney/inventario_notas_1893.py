@@ -21,12 +21,16 @@ from collections import Counter, OrderedDict as O
 
 sys.path.insert(0, os.path.dirname(__file__))
 from notas_origem import separar  # noqa: E402
+import camadas_1883  # noqa: E402
 from origem_notas import TERMOS  # noqa: E402
 
 RAIZ = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..'))
 V = os.path.join(RAIZ, 'dados', 'homilias', 'vianney')
 REG = os.path.join(V, 'revisao-1883', 'inventario-notas-1893.json')
 DATA = '2026-12-16'
+# o inventário identifica as notas pelo número que tinham quando foi feito (1C3-01): os sermões são lidos no ponto da
+# última camada posterior que existia então; as camadas seguintes (1C3-02 em diante) podem renumerar notas
+CAMADA_DO_INVENTARIO = 'V13-doc'
 
 TIPOS = O([
     ('fonte', 'Indica a fonte ou transcreve o texto citado no sermão (Escritura, Padres, vidas de santos, '
@@ -104,11 +108,19 @@ def catalogo():
     return json.load(open(os.path.join(V, 'catalogo.json'), encoding='utf-8'))['sermoes']
 
 
-def notas_1893():
+def texto_no_inventario(c):
+    t = camadas_1883.depois_de(c, CAMADA_DO_INVENTARIO)
+    assert t is not None, '%s: as camadas posteriores ao inventário não se desfazem' % c
+    return t
+
+
+def notas_1893(agora=False):
+    """as notas de 1893 no ponto do inventário (ou, com agora=True, no texto de agora)"""
     out = []
     for s in catalogo():
         c = s['codigo']
-        _, notas = separar(open(os.path.join(V, 'frances', c + '.txt'), encoding='utf-8').read())
+        t = open(os.path.join(V, 'frances', c + '.txt'), encoding='utf-8').read() if agora else texto_no_inventario(c)
+        _, notas = separar(t)
         for n in notas:
             if n['origem'] == '1893':
                 ident = '%s-%s' % (c, n['num'] if n['num'] is not None else 'sem-chamada')
@@ -298,13 +310,21 @@ def levantar():
 
 def conferir():
     reg = json.load(open(REG, encoding='utf-8'))
-    novo, erros = registro_novo()
+    try:
+        novo, erros = registro_novo()
+    except AssertionError as e:
+        novo, erros = None, [str(e)]
     if novo is not None:
         atuais = Counter((n['sermao'], n['texto']) for n in novo['notas'])
         gravadas = Counter((n['sermao'], n['texto']) for n in reg['notas'])
         if atuais != gravadas:
             erros.append('as notas de 1893 dos sermões não são as do inventário (sermão e texto): %d a mais, %d a menos'
                          % (sum((atuais - gravadas).values()), sum((gravadas - atuais).values())))
+        # e as de agora continuam as mesmas (as camadas seguintes não acrescentam, tiram nem mudam nota de 1893)
+        hoje = Counter((n['sermao'], n['texto']) for n in notas_1893(agora=True))
+        if hoje != gravadas:
+            erros.append('as notas de 1893 de agora não são as do inventário (sermão e texto): %d a mais, %d a menos'
+                         % (sum((hoje - gravadas).values()), sum((gravadas - hoje).values())))
         tipo_novo = {(n['sermao'], n['texto']): n['tipo'] for n in novo['notas']}
         for n in reg['notas']:
             k = (n['sermao'], n['texto'])

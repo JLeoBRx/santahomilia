@@ -1110,7 +1110,7 @@
     206
    ],
    "paragrafos": 27,
-   "notas": 10,
+   "notas": 11,
    "palavras": 7938,
    "arquivo": "homilias/vianney/frances/v19",
    "colacao_1883": {
@@ -1130,7 +1130,8 @@
      "revisao-1883/registro-tomo1-c.json",
      "revisao-1883/registro-tomo1-d.json",
      "revisao-1883/registro-tomo1.json",
-     "revisao-1883/pontuacao-aplicacao-tomo1.json"
+     "revisao-1883/pontuacao-aplicacao-tomo1.json",
+     "revisao-1883/chamadas-tomos1a3.json"
     ],
     "diferencas_conferidas": 28,
     "trocadas": 19,
@@ -2173,7 +2174,7 @@
     135
    ],
    "paragrafos": 27,
-   "notas": 9,
+   "notas": 10,
    "palavras": 7464,
    "arquivo": "homilias/vianney/frances/v36",
    "colacao_1883": {
@@ -2194,7 +2195,8 @@
      "revisao-1883/registro-tomo2-c.json",
      "revisao-1883/registro-tomo2-d.json",
      "revisao-1883/registro-tomo2.json",
-     "revisao-1883/pontuacao-aplicacao-tomo2.json"
+     "revisao-1883/pontuacao-aplicacao-tomo2.json",
+     "revisao-1883/chamadas-tomos1a3.json"
     ],
     "diferencas_conferidas": 22,
     "trocadas": 21,

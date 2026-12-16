@@ -8,6 +8,12 @@
    "registro": "revisao-1883/linha-conferencia-v13.json",
    "data": "2026-12-16",
    "tarefa": "atualização documental da V13: linha @conferencia dos 77 sermões de 1883"
+  },
+  {
+   "id": "1C3-02",
+   "registro": "revisao-1883/chamadas-tomos1a3.json",
+   "data": "2026-12-16",
+   "tarefa": "1C3-02: chamadas das notas de 1893 sem chamada de v19 e v36, postas no lugar impresso na transcrição de 1893; renumeração das notas seguintes"
   }
  ]
 }
