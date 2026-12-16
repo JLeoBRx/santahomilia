@@ -165,3 +165,54 @@ v39-s021	texto
 v39-s022	texto
 v39-s024	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «personne..... Hélas !» (cinco pontos), o texto «personne .... Hélas»
 v39-s031	texto
+folha	026
+v39-s032	erro1883	,	marca baixa em forma de vírgula entre «ces» e «profanations» («toutes ces, profanations»): marca da composição sem função na frase; o texto não tem sinal
+v39-s037	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «traitements..... Oui» (cinco pontos), o texto «traitements... Oui»
+v39-s039	erro1883	.	ponto solto à meia altura entre «nous» e «avons» («nous· avons fait»): marca da composição sem função na frase; o texto não tem sinal
+v39-s046	texto
+v40-s003	texto
+v40-s004	texto
+v40-s006	texto
+v40-s011	texto
+v40-s012	texto
+v40-s014	texto
+v40-s015	texto
+v40-s017	texto
+v40-s019	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «état......, lorsque» (seis pontos e vírgula), o texto «état..., lorsque»
+folha	027
+v40-s025	texto
+v40-s029	texto		1883 «M. F., où sont»: não há sinal entre «où» e «sont»; o texto não tem sinal
+v40-s031	texto
+v41-s002	texto
+v41-s005	texto
+v41-s007	texto
+v41-s008	texto
+v41-s009	texto		1883 tem uma marca alta solta (acento grave isolado) depois de «debout» («debout` en présence»), não um sinal de pontuação; o texto não tem sinal
+v41-s015	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «ménage...... Et» (seis pontos), o texto «ménage... Et»
+v41-s016	texto
+v41-s019	erro1883	.	1883 «se cacher.» no fim da linha, no meio da frase («qu’il court se cacher. / dans un coin»): o sinal está impresso como ponto, talvez vírgula de cauda apagada; a frase continua; o texto não tem sinal
+v41-s023	erro1883	.;	1883 «condition.» e, no começo do parágrafo seguinte, uma marca solta em forma de ponto e vírgula antes de «(Qu’est-ce)»: marca da composição sem função; o texto tem «.»
+folha	028
+v41-s027	erro1883	.	ponto solto baixo entre «lui» e «font» («lui.font connaître»): marca da composição sem função na frase; o texto não tem sinal
+v41-s028	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «partage.....» (cinco pontos, fim de parágrafo), o texto «partage...»
+v41-s030	texto
+v42-s008	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «traître..... Souvent» (cinco pontos), o texto «traître.... Souvent»
+v42-s014	texto
+v42-s023	outra	.....	1883 «voi- / sins..... A-t-on» (reticências de cinco pontos); o texto tem «.»
+v42-s026	texto		1883 «de l’envie»: o «l» está mal impresso (parece «]»), não há sinal; o texto não tem sinal
+v42-s027	erro1883	.	ponto solto baixo entre «ne» e «m’avait» («ne.m’avait pas accordé»): marca da composição sem função na frase; o texto não tem sinal
+v42-s028	texto
+v42-s031	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «saint.....» (cinco pontos, fim de parágrafo), o texto «saint...»
+folha	029
+v43-s002	erro1883	,.	1883 «que,. presque toujours»: a vírgula é sinal de 1883; o ponto solto baixo que a segue é marca da composição sem função; o texto não tem sinal
+v43-s006	texto
+v43-s016	texto
+v43-s021	erro1883	!.	1883 «noirceur ! .»: ponto de exclamação seguido de um ponto solto, marca da composição sem função; o texto tem «!»
+v43-s025	texto
+v43-s027	erro1883	.	ponto solto baixo no fim da linha, no meio da frase («et toujours. / guidé par»): marca da composição sem função na frase; o texto não tem sinal
+v44-s004	outra	.....	1883 «pou- / vez..... Il faut» (reticências de cinco pontos); o texto tem «,»
+folha	030
+v44-s006	texto
+v44-s014	erro1883	.	ponto solto baixo entre «dès» e «que» («dès.que le péché»): marca da composição sem função na frase; o texto não tem sinal
+v44-s019	ilegivel		«Hélas» é a última palavra da linha e a digitalização corta a margem direita da página logo depois dela: não se vê se há ponto de exclamação; o texto tem «!»
+v44-s026	1883		1883 «il y en a, qui ne savent»: vírgula pequena colada ao «a», compatível com o uso de vírgula antes de «qui» em 1883; o texto não tem sinal
