@@ -181,3 +181,8 @@ v21-s137	texto		reticências: mesma pontuação, forma tipográfica diferente: 1
 folha	062
 v22-s021	texto		1883 «Calvaire?... Jésus-Christ» (sem a vírgula que o OCR 1 leu)
 v22-s051	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «faire?..... Voilà» (interrogação e cinco pontos; o OCR 1 não leu os pontos), o texto «faire ?...»
+folha	063
+folha	064
+v22-s096	erro1883	.	marca da composição sem função na frase; o texto não tem sinal «l'avaient.connu,»
+v22-s100	erro1883	.	marca da composição sem função na frase; o texto não tem sinal «étaler. leur» (ponto pequeno abaixo da linha; o OCR 1 leu vírgula)
+v22-s107	erro1883	.	marca da composição sem função na frase; o texto não tem sinal «évité.le»
