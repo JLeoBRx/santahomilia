@@ -2061,7 +2061,7 @@
     }
    },
    "passada_de_pontuacao": {
-    "estado": "planejada (decisão V13); início autorizado pelo responsável em 2026-12-15 (1C2-16): levantamento, conferência e registro das decisões, sem aplicação; não iniciada",
+    "estado": "planejada (decisão V13); levantamento, conferência e registro concluídos em 2026-12-16 nos quatro tomos; aplicação não autorizada",
     "alcance": "os quatro tomos de 1883",
     "criterio": "uniforme nos quatro tomos: a política de pontuação da V11 (opção 1), com cada diferença conferida na imagem de 1883",
     "ponto_de_partida": "tomo 4: as 418 diferenças de pontuação a conferir do levantamento (revisao-1883/levantamento-tomo4.json, categoria pontuacao); tomos 1 a 3: ainda sem levantamento da pontuação fora dos parênteses",
@@ -2083,6 +2083,64 @@
      "antes_de_comecar": "Registrar a aprovação da 1C2-16 e as decisões (feito em 2026-12-15); atualizar a linha @conferencia de v64–v79 com a correção dos 8 algarismos; conferir que os registros correspondem ao ramo.",
      "ao_concluir": "Apresentar o relatório do levantamento e da conferência e aguardar autorização específica para a aplicação.",
      "antes_de_comecar_feito": "2026-12-15: aprovação da 1C2-16 e decisões registradas; linha @conferencia de v64–v79 atualizada (revisao-1883/linha-conferencia-tomo4.json); registros conferidos com o ramo (sete ferramentas de conferência, 0 erros)."
+    },
+    "levantamento_e_conferencia": {
+     "data": "2026-12-16",
+     "ferramenta": "ferramentas/homilias/vianney/pontuacao_1883.py (levantar, folhas, decidir, conferir, caixa)",
+     "registros": "revisao-1883/pontuacao-tomo1.json a pontuacao-tomo4.json; decisões em revisao-1883/pontuacao-decisoes-tomo1.tsv a -tomo4.tsv; revisao-1883/pontuacao-caixa.json",
+     "relatorio": "revisao-1883/RELATORIO-V13.md",
+     "folhas_de_conferencia": "131 (64, 30, 24, 13), fora do repositório; cada item visto na imagem da página de 1883",
+     "por_tomo": {
+      "1": {
+       "sermoes": 20,
+       "itens": 2434,
+       "1883": 2315,
+       "outra": 7,
+       "texto": 69,
+       "erro1883": 38,
+       "ilegivel": 0,
+       "fora": 5
+      },
+      "2": {
+       "sermoes": 22,
+       "itens": 1137,
+       "1883": 954,
+       "outra": 9,
+       "texto": 107,
+       "erro1883": 61,
+       "ilegivel": 2,
+       "fora": 4
+      },
+      "3": {
+       "sermoes": 19,
+       "itens": 912,
+       "1883": 746,
+       "outra": 9,
+       "texto": 122,
+       "erro1883": 33,
+       "ilegivel": 1,
+       "fora": 1
+      },
+      "4": {
+       "sermoes": 16,
+       "itens": 480,
+       "1883": 393,
+       "outra": 2,
+       "texto": 66,
+       "erro1883": 11,
+       "ilegivel": 5,
+       "fora": 3
+      }
+     },
+     "diferencas_reais_a_aplicar_se_autorizado": 4435,
+     "questoes_para_a_aplicacao": [
+      "Caixa da palavra seguinte: 229 itens em que 1883 tem caixa diferente da do texto no mesmo limite de frase (pontuacao-caixa.json; caixa lida no OCR 1, a conferir na imagem). Recomendação: aplicar o sinal e a caixa de 1883 nesses lugares, cada caso conferido na imagem.",
+      "Erros evidentes de 1883 (143, V5): recomendação manter o sinal do texto (correção do erro), com a leitura de 1883 registrada.",
+      "Forma das reticências: recomendação aplicar reticências de 1883 na forma do texto (três pontos), como nas 72 decisões «texto» de reticências."
+     ],
+     "harmonizacao": "v28-s040: «outra» → «texto» (só o número de pontos das reticências difere)",
+     "ids": "os ids da V13 são numeração própria (pontuacao-tomoN.json); o v77-s018 reservado da 1C2 («d’un voisin, se prêtera») não está entre os itens da V13",
+     "texto_oficial": "inalterado: pontuacao_1883.py conferir confere o sha256 dos 77 arquivos de sermão contra o do levantamento"
     }
    }
   }
@@ -2612,6 +2670,10 @@
     {
      "data": "2026-12-15",
      "texto": "Início autorizado pelo responsável na 1C2-16: levantamento, conferência e registro nos quatro tomos, sem aplicação (etapa_1.passada_de_pontuacao.autorizacao_do_inicio); não iniciado."
+    },
+    {
+     "data": "2026-12-16",
+     "texto": "Levantamento, conferência na imagem de 1883 e registro das decisões concluídos nos quatro tomos (4963 itens, todos vistos): 4435 diferenças reais (1883 + outra), 364 erros de leitura do OCR (texto), 143 erros evidentes de 1883, 8 ilegíveis, 13 fora da V13. Nada aplicado. Relatório: revisao-1883/RELATORIO-V13.md; aguarda a avaliação do responsável e a autorização da aplicação."
     }
    ]
   },

@@ -1538,4 +1538,37 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     const indice = JSON.parse(fs.readFileSync(path.join(RAIZ, 'dados', 'homilias', 'indice.json'), 'utf8'));
     assert.ok(!indice.homilias.some((h) => /vianney/i.test(h.obra || '') || /vianney/i.test(h.id)), 'nenhum sermão de Vianney no índice do site');
   });
+
+  test('V13 (levantamento e conferência): os quatro tomos vistos na imagem, decisões válidas, nada aplicado', () => {
+    const DEC = ['1883', 'texto', 'outra', 'erro1883', 'ilegivel', 'fora'];
+    const PP = REG.etapas.etapa_1.passada_de_pontuacao;
+    let reais = 0;
+    for (const t of [1, 2, 3, 4]) {
+      const R = ler(`revisao-1883/pontuacao-tomo${t}.json`);
+      const conta = Object.fromEntries(DEC.map((d) => [d, 0]));
+      for (const i of R.itens) {
+        assert.ok(DEC.includes(i.decisao), `${i.id}: sem decisão válida`);
+        assert.ok(i.folha && i.vista_em, `${i.id}: decisão sem a folha em que foi vista`);
+        if (i.decisao === '1883') assert.equal(i.leitura_1883, i.sinal.ocr1, i.id);
+        if (i.decisao === 'texto') assert.equal(i.leitura_1883, i.sinal.texto, i.id);
+        if (['outra', 'erro1883'].includes(i.decisao)) assert.ok(i.leitura_1883, i.id);
+        if (['fora', 'erro1883', 'ilegivel'].includes(i.decisao)) assert.ok(i.nota, i.id);
+        conta[i.decisao]++;
+      }
+      // nada aplicado: os sermões são os do levantamento
+      for (const [cod, h] of Object.entries(R.sha256_texto)) assert.equal(crypto.createHash('sha256').update(texto(cod)).digest('hex'), h, `${cod}: mudou depois do levantamento`);
+      const esperado = PP.levantamento_e_conferencia.por_tomo[String(t)];
+      assert.equal(R.itens.length, esperado.itens, `tomo ${t}`);
+      for (const d of DEC) assert.equal(conta[d], esperado[d], `tomo ${t} ${d}`);
+      reais += conta['1883'] + conta.outra;
+    }
+    assert.equal(reais, PP.levantamento_e_conferencia.diferencas_reais_a_aplicar_se_autorizado);
+    assert.match(PP.estado, /aplicação não autorizada$/);
+    assert.equal(REG.decisoes.find((d) => d.id === 'V13').estado, 'decidida, não aplicada');
+    // o v77-s018 reservado da 1C2 não entra na V13 (o id da V13 com o mesmo nome é outro trecho)
+    assert.ok(!ler('revisao-1883/pontuacao-tomo4.json').itens.some((i) => i.texto_de_trabalho.includes('voisin')));
+    const CX = ler('revisao-1883/pontuacao-caixa.json');
+    assert.equal(CX.itens.length, 229);
+    for (const i of CX.itens) assert.ok(['1883', 'outra'].includes(i.decisao) && i.caixa_no_texto !== i.caixa_no_ocr1, i.id);
+  });
 });
