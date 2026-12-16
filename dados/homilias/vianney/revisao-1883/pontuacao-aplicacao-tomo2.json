@@ -5,6 +5,7 @@
   "«mantidos_v5»: os erros evidentes de 1883 (V5): fica a pontuação do texto; registra-se o que 1883 imprime.",
   "«nao_aplicados»: itens «1883» ou «outra» que não puderam ser aplicados com segurança, com o motivo; o texto fica como estava.",
   "«intactos»: itens «texto» (não há diferença), «ilegivel» (sem confirmação na imagem) e «fora» (não é pontuação): nada muda neles.",
+  "«decisoes_do_responsavel»: itens cuja decisão da folha a reconferência na imagem não confirmou, com a decisão final do responsável (revisao-1883/pontuacao-decisoes-responsavel.tsv), que vale aqui no lugar da decisão da conferência (os arquivos da conferência não mudam): «outra» aplica a leitura vista; «texto» e «ilegivel» ficam em «intactos». Uma aplicação feita antes dessas decisões é refeita por «pontuacao_1883.py aplicar N --refazer», que desfaz as trocas registradas, confere o texto do levantamento e aplica de novo.",
   "reticências: vale a forma do texto de trabalho (três pontos, ou o «…» que o texto já tem no lugar); a contagem de pontos de 1883 (de dois a sete) não é reproduzida. É o critério editorial adotado, não uma afirmação de que 1883 imprime três pontos.",
   "«sha256_antes» é o texto do levantamento; «sha256_depois», o texto aplicado. Desfazer as trocas, da última para a primeira, devolve o texto do levantamento (pontuacao_1883.py conferir)."
  ],
@@ -41,7 +42,7 @@
   "v24": "df651c500097fe26f56c869b878368d23a825aec369a0cb48dd09577bdf232f4",
   "v25": "82bc2c3c77463338e2190336ff2cfcc051012b7596c4c3ffb33ae9bb25f2e57d",
   "v26": "98dad0a215083d9ba71feebb7c2d2845ed84098d0ead146996941e295930e0c0",
-  "v27": "0b1614e95cb183a3449d427202185a2fe9e6ef25749c038497be0abe98b4c8f1",
+  "v27": "1e4e865d97a54f99719176c212de3c531e890081c9463e282f011bead38e6b22",
   "v28": "f462e1a0975d87fbaee2fb1cce9788a54f8be4e6dc28fdbae23cfac06a6b5f8d",
   "v29": "bb2b649493a3913e8bc6347fab7dad604bf6e527ae26c5605528c0a1582187ea",
   "v30": "b646545552523bfb49ac1af7a775c65faf8c0ebc5bf13e258e06a62231247ad9",
@@ -61,16 +62,17 @@
   "v44": "a56cbade95e4d96a2c51a701500e4d8ef3456dab957b6f7f6ad2766d743dabac"
  },
  "resumo": {
-  "aplicados": 960,
+  "aplicados": 961,
   "por_decisao": {
    "1883": 951,
-   "outra": 9
+   "outra": 10
   },
   "com_caixa": 34,
   "com_caixa_mudada": 34,
   "com_reticencias": 13,
   "mantidos_v5": 61,
-  "nao_aplicados": 3,
+  "nao_aplicados": 2,
+  "decisoes_do_responsavel": 1,
   "intactos": {
    "texto": 107,
    "ilegivel": 2,
@@ -5047,6 +5049,28 @@
    "reticencias": null,
    "reconferencia": null,
    "motivo": "V13: pontuação de 1883 conferida na imagem (imagem de 1883, folha de conferência p2-007 (V13, 2026-12-15)); a forma anterior («antes») é a da camada de 1893 recebida e fica guardada aqui"
+  },
+  {
+   "id": "v27-s026",
+   "codigo": "v27",
+   "bloco": "@paragrafo 6",
+   "acao": "S",
+   "pagina_1883_pdf": [
+    95
+   ],
+   "folha": "p2-007",
+   "decisao": "outra",
+   "posicao_antes": 10342,
+   "posicao_depois": 10342,
+   "antes": "miséricorde : c",
+   "depois": "miséricorde ; c",
+   "sinal_no_texto": ":",
+   "leitura_1883": ";",
+   "caixa": null,
+   "primeira_letra": null,
+   "reticencias": null,
+   "reconferencia": "a reconferência na imagem não confirmou a decisão da folha; decisão do responsável de 2026-12-16: «outra» «;» (revisao-1883/pontuacao-decisoes-responsavel.tsv)",
+   "motivo": "V13: pontuação de 1883 conferida na imagem (imagem de 1883, reconferência antes da aplicação (revisao-1883/pontuacao-reconferencia.tsv); decisão do responsável de 2026-12-16 (revisao-1883/pontuacao-decisoes-responsavel.tsv)); a forma anterior («antes») é a da camada de 1893 recebida e fica guardada aqui"
   },
   {
    "id": "v27-s027",
@@ -22205,19 +22229,6 @@
  ],
  "nao_aplicados": [
   {
-   "id": "v27-s026",
-   "sermao": "v27",
-   "bloco": "@paragrafo 6",
-   "pagina_1883_pdf": [
-    95
-   ],
-   "folha": "p2-007",
-   "decisao": "1883",
-   "leitura_atual": "miséricorde : c",
-   "leitura_1883": ",",
-   "motivo": "reconferência na imagem antes da aplicação (decisão errada): 1883 «M. F., par miséricorde; c’est parce que»: ponto e vírgula; o OCR 1 leu vírgula. 1883 difere do texto («:»), mas com «;», não com «,» (seria «outra» «;»). A decisão «1883» da conferência (padrão da folha p2-007) não confere com a imagem; o item fica como está, para decisão do responsável"
-  },
-  {
    "id": "v31-s001",
    "sermao": "v31",
    "bloco": "@epigrafe",
@@ -22364,5 +22375,28 @@
    "v37-s034",
    "v38-s052"
   ]
- }
+ },
+ "decisoes_do_responsavel": [
+  {
+   "id": "v27-s026",
+   "sermao": "v27",
+   "bloco": "@paragrafo 6",
+   "pagina_1883_pdf": [
+    95
+   ],
+   "folha": "p2-007",
+   "decisao_da_conferencia": "1883",
+   "leitura_da_conferencia": ",",
+   "reconferencia": {
+    "resultado": "errado",
+    "leitura_vista": ";",
+    "nota": "1883 «M. F., par miséricorde; c’est parce que»: ponto e vírgula; o OCR 1 leu vírgula. 1883 difere do texto («:»), mas com «;», não com «,» (seria «outra» «;»)"
+   },
+   "decisao_final": "outra",
+   "leitura_1883": ";",
+   "nota": "a imagem mostra «;» (reconferência), diferente do texto («:») e da decisão da folha («,»)",
+   "efeito": "aplicado",
+   "data": "2026-12-16"
+  }
+ ]
 }

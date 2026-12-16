@@ -1,0 +1,19 @@
+# V13, aplicação: decisões do responsável sobre os itens que a reconferência na imagem não confirmou (16/12/2026, resposta
+# «Aceitar as propostas» à proposta do relatório revisao-1883/RELATORIO-V13.md, seção 7.10). Não alteram os arquivos da
+# conferência (pontuacao-tomoN.json, pontuacao-decisoes-tomoN.tsv, pontuacao-reconferencia.tsv): valem na aplicação
+# (pontuacao_1883.py aplicar), que as registra em «decisoes_do_responsavel» de pontuacao-aplicacao-tomoN.json.
+# Colunas (tabulação): id, decisão final, leitura de 1883 (vazia em «ilegivel»; em «texto», o sinal do texto), nota.
+# «texto»: 1883 tem o sinal do texto, nada muda. «outra»: aplica-se a leitura vista na reconferência. «ilegivel»: nada muda.
+# Os 5 itens de caixa não aplicáveis (pontuacao-caixa-conferencia.tsv) ficam como estão, registrados como não aplicados.
+v06-s036	texto	,	a imagem mostra o sinal do texto (reconferência): não há diferença
+v11-s050	texto	,	a imagem mostra o sinal do texto (reconferência): não há diferença
+v15-s093	texto	:	a imagem mostra o sinal do texto (reconferência): não há diferença
+v21-s108	texto	,	a imagem mostra o sinal do texto (reconferência): não há diferença
+v51-s019	texto	.	a imagem mostra o sinal do texto (reconferência): não há diferença
+v54-s048	texto	.	a imagem mostra o sinal do texto (reconferência): não há diferença
+v57-s035	texto	,	a imagem mostra o sinal do texto (reconferência): não há diferença
+v59-s048	texto		a imagem mostra o sinal do texto (reconferência): não há diferença
+v27-s026	outra	;	a imagem mostra «;» (reconferência), diferente do texto («:») e da decisão da folha («,»)
+v60-s005	outra	...,	a imagem mostra reticências e vírgula (reconferência); reticências na forma do texto (três pontos), com a vírgula de 1883
+v46-s029	ilegivel		marca baixa sem cauda visível depois de «nous»: vírgula ou ponto solto da composição; a imagem não permite confirmar
+v58-s016	ilegivel		marca baixa sem cauda visível depois de «que»: vírgula ou ponto solto da composição; a imagem não permite confirmar

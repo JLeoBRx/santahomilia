@@ -5,6 +5,7 @@
   "«mantidos_v5»: os erros evidentes de 1883 (V5): fica a pontuação do texto; registra-se o que 1883 imprime.",
   "«nao_aplicados»: itens «1883» ou «outra» que não puderam ser aplicados com segurança, com o motivo; o texto fica como estava.",
   "«intactos»: itens «texto» (não há diferença), «ilegivel» (sem confirmação na imagem) e «fora» (não é pontuação): nada muda neles.",
+  "«decisoes_do_responsavel»: itens cuja decisão da folha a reconferência na imagem não confirmou, com a decisão final do responsável (revisao-1883/pontuacao-decisoes-responsavel.tsv), que vale aqui no lugar da decisão da conferência (os arquivos da conferência não mudam): «outra» aplica a leitura vista; «texto» e «ilegivel» ficam em «intactos». Uma aplicação feita antes dessas decisões é refeita por «pontuacao_1883.py aplicar N --refazer», que desfaz as trocas registradas, confere o texto do levantamento e aplica de novo.",
   "reticências: vale a forma do texto de trabalho (três pontos, ou o «…» que o texto já tem no lugar); a contagem de pontos de 1883 (de dois a sete) não é reproduzida. É o critério editorial adotado, não uma afirmação de que 1883 imprime três pontos.",
   "«sha256_antes» é o texto do levantamento; «sha256_depois», o texto aplicado. Desfazer as trocas, da última para a primeira, devolve o texto do levantamento (pontuacao_1883.py conferir)."
  ],
@@ -59,6 +60,7 @@
   "com_reticencias": 12,
   "mantidos_v5": 11,
   "nao_aplicados": 0,
+  "decisoes_do_responsavel": 0,
   "intactos": {
    "texto": 66,
    "ilegivel": 5,
@@ -9024,5 +9026,6 @@
    "v68-s028",
    "v79-s005"
   ]
- }
+ },
+ "decisoes_do_responsavel": []
 }

@@ -1603,6 +1603,17 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     const tsv = (f) => new Map(fs.readFileSync(path.join(V, 'revisao-1883', f), 'utf8').split('\n')
       .filter((l) => l.trim() && !l.startsWith('#')).map((l) => { const c = l.split('\t'); return [c[0], c.slice(1)]; }));
     const CXC = tsv('pontuacao-caixa-conferencia.tsv'), RC = tsv('pontuacao-reconferencia.tsv');
+    // decisões do responsável (16/12/2026) sobre os itens que a reconferência não confirmou: «errado» → «texto» ou
+    // «outra» (com a leitura vista), «duvida» → «ilegivel»; valem na aplicação no lugar da decisão da folha
+    const RESP = tsv('pontuacao-decisoes-responsavel.tsv');
+    for (const [id, [dec, leit, nota]] of RESP) {
+      const r = RC.get(id)?.[0];
+      assert.ok((r === 'errado' && ['texto', 'outra'].includes(dec)) || (r === 'duvida' && dec === 'ilegivel'), `${id}: decisão do responsável fora da reconferência`);
+      assert.ok(nota && (dec === 'outra') === Boolean(leit && dec !== 'texto'), id);
+    }
+    assert.deepEqual([...RC].filter(([, [r]]) => r !== 'confirma').map(([id]) => id).sort(), [...RESP.keys()].sort());
+    const fin = (i) => (RESP.has(i.id) ? RESP.get(i.id)[0] : i.decisao);
+    let intactosResp = 0;
     // a conferência da caixa cobre os 229 itens; a reconferência só tem decisões «1883» do padrão da folha
     assert.deepEqual([...CXC.keys()].sort(), ler('revisao-1883/pontuacao-caixa.json').itens.map((i) => i.id).sort());
     for (const [id, [res, , letra, nota]] of CXC) assert.ok(['confirmada', 'nao_aplicada'].includes(res) && [...letra].length === 1 && nota, id);
@@ -1620,7 +1631,7 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
       const por = new Map(R.itens.map((i) => [i.id, i]));
       assert.deepEqual(A.sha256_antes, R.sha256_texto, `tomo ${t}: o texto de antes é o do levantamento`);
       // cada item «1883»/«outra» está aplicado ou na lista de não aplicados; V5 e os intactos, cada um na sua lista
-      const ids = (d) => R.itens.filter((i) => d.includes(i.decisao)).map((i) => i.id).sort();
+      const ids = (d) => R.itens.filter((i) => d.includes(fin(i))).map((i) => i.id).sort();
       assert.deepEqual([...A.itens.map((x) => x.id), ...A.nao_aplicados.map((x) => x.id)].sort(), ids(['1883', 'outra']), `tomo ${t}`);
       assert.deepEqual(A.mantidos_v5.map((x) => x.id).sort(), ids(['erro1883']), `tomo ${t}: V5`);
       for (const d of ['texto', 'ilegivel', 'fora']) assert.deepEqual([...A.intactos[d]].sort(), ids([d]), `tomo ${t}: ${d}`);
@@ -1630,12 +1641,13 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
       }
       // não aplicados: caixa não aplicável na conferência, ou decisão que a reconferência não confirmou
       for (const x of A.nao_aplicados) {
-        assert.ok(CXC.get(x.id)?.[0] === 'nao_aplicada' || ['errado', 'duvida'].includes(RC.get(x.id)?.[0]), `${x.id}: não aplicado sem motivo registrado`);
+        assert.ok(CXC.get(x.id)?.[0] === 'nao_aplicada' || (['errado', 'duvida'].includes(RC.get(x.id)?.[0]) && !RESP.has(x.id)), `${x.id}: não aplicado sem motivo registrado`);
         assert.ok(x.motivo && x.leitura_atual === por.get(x.id).texto_de_trabalho, x.id);
       }
       for (const x of A.itens) {
         const i = por.get(x.id);
-        assert.ok(!['errado', 'duvida'].includes(RC.get(x.id)?.[0]) && CXC.get(x.id)?.[0] !== 'nao_aplicada', `${x.id}: aplicado contra a conferência`);
+        assert.ok((!['errado', 'duvida'].includes(RC.get(x.id)?.[0]) || RESP.get(x.id)?.[0] === 'outra') && CXC.get(x.id)?.[0] !== 'nao_aplicada', `${x.id}: aplicado contra a conferência`);
+        if (RESP.has(x.id)) assert.ok(x.decisao === 'outra' && x.leitura_1883 === RESP.get(x.id)[1] && /decisão do responsável/.test(x.reconferencia), `${x.id}: decisão do responsável`);
         // o «antes» é o trecho do levantamento (com a letra nova, quando a palavra é dividida com o item anterior)
         assert.equal(x.primeira_letra ? x.primeira_letra.letra_no_texto + x.antes.slice(1) : x.antes, i.texto_de_trabalho, x.id);
         // só pontuação: sem sinais, travessões e espaços, «antes» e «depois» são iguais, salvo a letra conferida da caixa
@@ -1675,13 +1687,25 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
           assert.equal(ago.slice(p + desloc, p + desloc + i.texto_de_trabalho.length), i.texto_de_trabalho.replace(/\n/g, ' '), `${i.id}: ${i.decisao} mudou`);
         }
       }
+      // cada decisão do responsável do tomo está registrada, com o efeito: «outra» aplicada; «texto» e «ilegivel» intactos
+      assert.deepEqual(A.decisoes_do_responsavel.map((d) => d.id).sort(), R.itens.filter((i) => RESP.has(i.id)).map((i) => i.id).sort());
+      for (const d of A.decisoes_do_responsavel) {
+        const [dec] = RESP.get(d.id), i = por.get(d.id);
+        assert.ok(d.decisao_final === dec && d.decisao_da_conferencia === i.decisao && d.reconferencia?.resultado === RC.get(d.id)[0], d.id);
+        if (dec === 'outra') assert.ok(d.efeito === 'aplicado' && A.itens.some((x) => x.id === d.id), d.id);
+        else assert.ok(d.efeito === 'intacto' && A.intactos[dec].includes(d.id), d.id);
+        if (d.efeito === 'intacto') intactosResp++;
+      }
       aplicados += A.itens.length;
       nao += A.nao_aplicados.length;
     }
     if (aplicadosTomos === 4) {
-      assert.equal(aplicados + nao, PP.levantamento_e_conferencia.diferencas_reais_a_aplicar_se_autorizado);
+      // as 4435 diferenças da conferência: aplicadas, não aplicadas (registradas) ou intactas por decisão do responsável
+      assert.equal(aplicados + nao + intactosResp, PP.levantamento_e_conferencia.diferencas_reais_a_aplicar_se_autorizado);
       assert.equal(aplicados, PP.aplicacao.aplicados);
       assert.equal(nao, PP.aplicacao.nao_aplicados);
+      assert.equal(RESP.size, PP.aplicacao.decisoes_do_responsavel.total);
+      assert.equal(intactosResp, PP.aplicacao.decisoes_do_responsavel.intactas);
       assert.match(PP.estado, /aplicação concluída/);
       assert.match(REG.decisoes.find((d) => d.id === 'V13').estado, /^decidida; aplicada/);
     } else {

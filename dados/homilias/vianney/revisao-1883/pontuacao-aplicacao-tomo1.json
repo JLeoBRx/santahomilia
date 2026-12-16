@@ -5,6 +5,7 @@
   "«mantidos_v5»: os erros evidentes de 1883 (V5): fica a pontuação do texto; registra-se o que 1883 imprime.",
   "«nao_aplicados»: itens «1883» ou «outra» que não puderam ser aplicados com segurança, com o motivo; o texto fica como estava.",
   "«intactos»: itens «texto» (não há diferença), «ilegivel» (sem confirmação na imagem) e «fora» (não é pontuação): nada muda neles.",
+  "«decisoes_do_responsavel»: itens cuja decisão da folha a reconferência na imagem não confirmou, com a decisão final do responsável (revisao-1883/pontuacao-decisoes-responsavel.tsv), que vale aqui no lugar da decisão da conferência (os arquivos da conferência não mudam): «outra» aplica a leitura vista; «texto» e «ilegivel» ficam em «intactos». Uma aplicação feita antes dessas decisões é refeita por «pontuacao_1883.py aplicar N --refazer», que desfaz as trocas registradas, confere o texto do levantamento e aplica de novo.",
   "reticências: vale a forma do texto de trabalho (três pontos, ou o «…» que o texto já tem no lugar); a contagem de pontos de 1883 (de dois a sete) não é reproduzida. É o critério editorial adotado, não uma afirmação de que 1883 imprime três pontos.",
   "«sha256_antes» é o texto do levantamento; «sha256_depois», o texto aplicado. Desfazer as trocas, da última para a primeira, devolve o texto do levantamento (pontuacao_1883.py conferir)."
  ],
@@ -66,9 +67,10 @@
   "com_caixa_mudada": 172,
   "com_reticencias": 9,
   "mantidos_v5": 38,
-  "nao_aplicados": 7,
+  "nao_aplicados": 3,
+  "decisoes_do_responsavel": 4,
   "intactos": {
-   "texto": 69,
+   "texto": 73,
    "ilegivel": 0,
    "fora": 5
   },
@@ -52609,19 +52611,6 @@
    "motivo": "caixa da palavra seguinte não aplicável (conferência na imagem): 1883 «de même; la» na mesma linha; no texto «La» abre o parágrafo 11. Aplicar a caixa poria minúscula no início de parágrafo, e a estrutura de parágrafos não pode ser alterada nesta tarefa"
   },
   {
-   "id": "v06-s036",
-   "sermao": "v06",
-   "bloco": "@paragrafo 5",
-   "pagina_1883_pdf": [
-    130
-   ],
-   "folha": "p1-021",
-   "decisao": "1883",
-   "leitura_atual": "Travaillons, M",
-   "leitura_1883": "",
-   "motivo": "reconferência na imagem antes da aplicação (decisão errada): 1883 «Travaillons, / M. F.»: a vírgula está no fim da linha, afastada; o OCR 1 não a leu. 1883 tem o sinal do texto: não há diferença. A decisão «1883» da conferência (padrão da folha p1-021) não confere com a imagem; o item fica como está, para decisão do responsável"
-  },
-  {
    "id": "v10-s085",
    "sermao": "v10",
    "bloco": "@paragrafo 14",
@@ -52633,45 +52622,6 @@
    "leitura_atual": "menteur.\n\n@paragrafo 15\nVoyons",
    "leitura_1883": ";",
    "motivo": "caixa da palavra seguinte não aplicável (conferência na imagem): 1883 «menteur; voyons» na mesma linha; no texto «Voyons» abre o parágrafo 15. Aplicar a caixa poria minúscula no início de parágrafo, e a estrutura de parágrafos não pode ser alterada nesta tarefa"
-  },
-  {
-   "id": "v11-s050",
-   "sermao": "v11",
-   "bloco": "@paragrafo 14",
-   "pagina_1883_pdf": [
-    240
-   ],
-   "folha": "p1-037",
-   "decisao": "1883",
-   "leitura_atual": "terre, à",
-   "leitura_1883": "",
-   "motivo": "reconferência na imagem antes da aplicação (decisão errada): 1883 «la terre, / à chaque»: a vírgula está no fim da linha; o OCR 1 não a leu. Não há diferença. A decisão «1883» da conferência (padrão da folha p1-037) não confere com a imagem; o item fica como está, para decisão do responsável"
-  },
-  {
-   "id": "v15-s093",
-   "sermao": "v15",
-   "bloco": "@paragrafo 21",
-   "pagina_1883_pdf": [
-    315
-   ],
-   "folha": "p1-049",
-   "decisao": "1883",
-   "leitura_atual": "croit : ce",
-   "leitura_1883": ";",
-   "motivo": "reconferência na imagem antes da aplicação (decisão errada): 1883 «croit : ce»: dois-pontos, como no texto; o OCR 1 leu ponto e vírgula. Não há diferença. A decisão «1883» da conferência (padrão da folha p1-049) não confere com a imagem; o item fica como está, para decisão do responsável"
-  },
-  {
-   "id": "v21-s108",
-   "sermao": "v21",
-   "bloco": "@paragrafo 15",
-   "pagina_1883_pdf": [
-    408
-   ],
-   "folha": "p1-060",
-   "decisao": "1883",
-   "leitura_atual": "lui, pour",
-   "leitura_1883": "",
-   "motivo": "reconferência na imagem antes da aplicação (decisão errada): 1883 «pour lui, / pour lui aider»: a vírgula está no fim da linha; o OCR 1 não a leu. Não há diferença. A decisão «1883» da conferência (padrão da folha p1-060) não confere com a imagem; o item fica como está, para decisão do responsável"
   }
  ],
  "intactos": {
@@ -52691,6 +52641,7 @@
    "v04-s136",
    "v04-s141",
    "v05-s134",
+   "v06-s036",
    "v06-s091",
    "v06-s111",
    "v06-s117",
@@ -52708,6 +52659,7 @@
    "v10-s109",
    "v11-s003",
    "v11-s013",
+   "v11-s050",
    "v11-s059",
    "v12-s016",
    "v12-s034",
@@ -52724,6 +52676,7 @@
    "v13-s103",
    "v13-s130",
    "v15-s001",
+   "v15-s093",
    "v16-s003",
    "v16-s052",
    "v19-s001",
@@ -52742,6 +52695,7 @@
    "v20-s048",
    "v21-s011",
    "v21-s106",
+   "v21-s108",
    "v21-s137",
    "v22-s021",
    "v22-s051"
@@ -52754,5 +52708,91 @@
    "v08-s060",
    "v13-s078"
   ]
- }
+ },
+ "decisoes_do_responsavel": [
+  {
+   "id": "v06-s036",
+   "sermao": "v06",
+   "bloco": "@paragrafo 5",
+   "pagina_1883_pdf": [
+    130
+   ],
+   "folha": "p1-021",
+   "decisao_da_conferencia": "1883",
+   "leitura_da_conferencia": "",
+   "reconferencia": {
+    "resultado": "errado",
+    "leitura_vista": ",",
+    "nota": "1883 «Travaillons, / M. F.»: a vírgula está no fim da linha, afastada; o OCR 1 não a leu. 1883 tem o sinal do texto: não há diferença"
+   },
+   "decisao_final": "texto",
+   "leitura_1883": ",",
+   "nota": "a imagem mostra o sinal do texto (reconferência): não há diferença",
+   "efeito": "intacto",
+   "data": "2026-12-16"
+  },
+  {
+   "id": "v11-s050",
+   "sermao": "v11",
+   "bloco": "@paragrafo 14",
+   "pagina_1883_pdf": [
+    240
+   ],
+   "folha": "p1-037",
+   "decisao_da_conferencia": "1883",
+   "leitura_da_conferencia": "",
+   "reconferencia": {
+    "resultado": "errado",
+    "leitura_vista": ",",
+    "nota": "1883 «la terre, / à chaque»: a vírgula está no fim da linha; o OCR 1 não a leu. Não há diferença"
+   },
+   "decisao_final": "texto",
+   "leitura_1883": ",",
+   "nota": "a imagem mostra o sinal do texto (reconferência): não há diferença",
+   "efeito": "intacto",
+   "data": "2026-12-16"
+  },
+  {
+   "id": "v15-s093",
+   "sermao": "v15",
+   "bloco": "@paragrafo 21",
+   "pagina_1883_pdf": [
+    315
+   ],
+   "folha": "p1-049",
+   "decisao_da_conferencia": "1883",
+   "leitura_da_conferencia": ";",
+   "reconferencia": {
+    "resultado": "errado",
+    "leitura_vista": ":",
+    "nota": "1883 «croit : ce»: dois-pontos, como no texto; o OCR 1 leu ponto e vírgula. Não há diferença"
+   },
+   "decisao_final": "texto",
+   "leitura_1883": ":",
+   "nota": "a imagem mostra o sinal do texto (reconferência): não há diferença",
+   "efeito": "intacto",
+   "data": "2026-12-16"
+  },
+  {
+   "id": "v21-s108",
+   "sermao": "v21",
+   "bloco": "@paragrafo 15",
+   "pagina_1883_pdf": [
+    408
+   ],
+   "folha": "p1-060",
+   "decisao_da_conferencia": "1883",
+   "leitura_da_conferencia": "",
+   "reconferencia": {
+    "resultado": "errado",
+    "leitura_vista": ",",
+    "nota": "1883 «pour lui, / pour lui aider»: a vírgula está no fim da linha; o OCR 1 não a leu. Não há diferença"
+   },
+   "decisao_final": "texto",
+   "leitura_1883": ",",
+   "nota": "a imagem mostra o sinal do texto (reconferência): não há diferença",
+   "efeito": "intacto",
+   "data": "2026-12-16"
+  }
+ ]
 }

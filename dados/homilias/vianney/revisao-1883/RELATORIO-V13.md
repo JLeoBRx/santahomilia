@@ -1,6 +1,6 @@
 # V13 — Pontuação dos quatro tomos: levantamento e conferência na imagem de 1883
 
-> As seções 1 a 6 registram a fase de levantamento e conferência, como foram apresentadas ao responsável. A aplicação, autorizada depois, está na seção 7.
+> As seções 1 a 6 registram a fase de levantamento e conferência, como foram apresentadas ao responsável. A aplicação, autorizada depois, está na seção 7. As seções 7.1 a 7.10 descrevem a aplicação como foi apresentada; a decisão do responsável sobre os 17 não aplicados e o estado final estão na seção 7.11.
 
 **Estado:** levantamento, conferência e registro das decisões concluídos em 2026-12-16, nos quatro tomos.
 **Nada foi aplicado ao texto oficial.** A aplicação depende de autorização separada do responsável
@@ -355,7 +355,7 @@ nesta fase. Foram vistas na conferência, na folha de cada página. A concordân
   `notas_1883.py conferir` e `origem_notas.py conferir`: 0 erros em todos.
 - Testes do repositório: 547 de 547.
 
-### 7.10 Para decisão do responsável
+### 7.10 Para decisão do responsável (decidido: seção 7.11)
 
 Os 17 itens não aplicados:
 
@@ -367,3 +367,56 @@ Os 17 itens não aplicados:
 
 O texto deles ficou como estava. A conclusão da aplicação não equivale à aprovação final da V13 nem ao encerramento
 consolidado da Etapa 1. A 1C3 não foi iniciada.
+
+### 7.11 Decisão do responsável sobre os 17 e estado final (16/12/2026)
+
+Resposta do responsável à proposta da seção 7.10: «Aceitar as propostas». As decisões estão em
+`pontuacao-decisoes-responsavel.tsv`. Os arquivos da conferência (`pontuacao-tomoN.json`, `pontuacao-decisoes-tomoN.tsv`
+e `pontuacao-reconferencia.tsv`) não mudaram. A aplicação usa a decisão do responsável no lugar da decisão da folha, e
+cada registro de aplicação a guarda em «decisoes_do_responsavel», com:
+- a decisão da conferência;
+- o resultado da reconferência;
+- a decisão final;
+- o efeito.
+
+| Decisão | Itens | Efeito |
+|---|---|---|
+| «texto» (1883 tem o sinal do texto) | v06-s036, v11-s050, v15-s093, v21-s108, v51-s019, v54-s048, v57-s035, v59-s048 | intactos |
+| «outra» | v27-s026: «miséricorde : c’est» → «miséricorde ; c’est» (p. 95 do PDF do tomo 2) | aplicado |
+| «outra» | v60-s005: «laissent... pour» → «laissent..., pour» (p. 340 do PDF do tomo 3; reticências na forma do texto, com a vírgula de 1883) | aplicado |
+| «ilegivel» | v46-s029, v58-s016 | intactos |
+| caixa, ficam como estão | v01-s084, v02-s020, v10-s085, v31-s001, v32-s004 | não aplicados, registrados |
+
+Como foi aplicado: `pontuacao_1883.py aplicar N --refazer`, na ordem 1 a 4. O comando:
+- confere que o arquivo é o da aplicação;
+- desfaz as trocas registradas;
+- confere que o texto voltou exatamente ao do levantamento;
+- aplica de novo com as decisões finais.
+
+Dos sermões, só v27 e v60 mudaram, e só nos dois sinais. Os registros dos quatro tomos foram regravados. As trocas
+anteriores ficaram iguais; mudaram as posições em v27 e v60 depois das trocas novas, as listas de intactos e de não
+aplicados, e o resumo.
+
+**Estado final**
+
+| Tomo | Aplicados | 1883 | outra | Não aplicados | Decisões do responsável | «texto» intactos | Ilegíveis | «fora» | V5 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 2315 | 2308 | 7 | 3 | 4 | 73 | 0 | 5 | 38 |
+| 2 | 961 | 951 | 10 | 2 | 1 | 107 | 2 | 4 | 61 |
+| 3 | 749 | 739 | 10 | 0 | 7 | 126 | 3 | 1 | 33 |
+| 4 | 395 | 393 | 2 | 0 | 0 | 66 | 5 | 3 | 11 |
+| **Total** | **4420** | **4391** | **29** | **5** | **12** | **372** | **10** | **13** | **143** |
+
+- As 4435 diferenças da conferência ficam assim: 4420 aplicadas, 5 não aplicadas e registradas (caixa), e 10
+  intactas por decisão do responsável.
+- Reticências na forma do texto: 57 trocas.
+- Caixa: sem mudança em relação à seção 7.3 (224 aplicados; 221 com a letra mudada).
+
+**Verificações:**
+- `pontuacao_1883.py conferir`: 0 erros. Confere também as decisões do responsável:
+  - cada uma é sobre um item que a reconferência não confirmou;
+  - «errado» leva a «texto» ou «outra», com a leitura vista; «duvida» leva a «ilegivel»;
+  - não resta item não confirmado sem decisão.
+- `auditoria_tomo4.py`, `medida_1883.py` e `chamadas_1883.py conferir`: 0 erros. O tomo 4 não teve mudança de texto.
+- Testes do repositório: 547 de 547. O teste da aplicação confere as decisões do responsável e o efeito de cada uma.
+  Confere também que aplicados + não aplicados + intactos por decisão somam 4435.

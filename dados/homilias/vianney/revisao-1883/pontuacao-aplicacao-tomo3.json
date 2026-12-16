@@ -5,6 +5,7 @@
   "«mantidos_v5»: os erros evidentes de 1883 (V5): fica a pontuação do texto; registra-se o que 1883 imprime.",
   "«nao_aplicados»: itens «1883» ou «outra» que não puderam ser aplicados com segurança, com o motivo; o texto fica como estava.",
   "«intactos»: itens «texto» (não há diferença), «ilegivel» (sem confirmação na imagem) e «fora» (não é pontuação): nada muda neles.",
+  "«decisoes_do_responsavel»: itens cuja decisão da folha a reconferência na imagem não confirmou, com a decisão final do responsável (revisao-1883/pontuacao-decisoes-responsavel.tsv), que vale aqui no lugar da decisão da conferência (os arquivos da conferência não mudam): «outra» aplica a leitura vista; «texto» e «ilegivel» ficam em «intactos». Uma aplicação feita antes dessas decisões é refeita por «pontuacao_1883.py aplicar N --refazer», que desfaz as trocas registradas, confere o texto do levantamento e aplica de novo.",
   "reticências: vale a forma do texto de trabalho (três pontos, ou o «…» que o texto já tem no lugar); a contagem de pontos de 1883 (de dois a sete) não é reproduzida. É o critério editorial adotado, não uma afirmação de que 1883 imprime três pontos.",
   "«sha256_antes» é o texto do levantamento; «sha256_depois», o texto aplicado. Desfazer as trocas, da última para a primeira, devolve o texto do levantamento (pontuacao_1883.py conferir)."
  ],
@@ -49,25 +50,26 @@
   "v57": "d3351ff2cb3c7c60307ce8885ff6fa58202fde0d8e49c19e65cfad876d1365c7",
   "v58": "13f9bf78e851bd85b0fda3bb2857a7cebcc657f9285e2d7358c216e74f816220",
   "v59": "18b09c1f272fc126db82b81c02ed645873383b0d930091d587809d848cf58c4b",
-  "v60": "b3b10d8033dc6f40f25a2a1b5a6c7ab71c48e6c26751e0137d2bb7105f02ec0a",
+  "v60": "dff6b6e30aca0c1397e56b1a65645582d1fcfb7ad54254d790aed4b43fc46b4f",
   "v61": "debe01ad89e832de6a362f41cb42152dc21cbb8941d7ffa0372a49230748d7ec",
   "v62": "a38d46a8ed1ca0fdbefa7f09016ec4830b603bc1ece40c0f2a4de82ab8fcf989",
   "v63": "e00b19ec3345a64dd43abf741bc38f3a4679ce3606f68a06625c3e4c0617dc72"
  },
  "resumo": {
-  "aplicados": 748,
+  "aplicados": 749,
   "por_decisao": {
    "1883": 739,
-   "outra": 9
+   "outra": 10
   },
   "com_caixa": 10,
   "com_caixa_mudada": 9,
-  "com_reticencias": 22,
+  "com_reticencias": 23,
   "mantidos_v5": 33,
-  "nao_aplicados": 7,
+  "nao_aplicados": 0,
+  "decisoes_do_responsavel": 7,
   "intactos": {
-   "texto": 122,
-   "ilegivel": 1,
+   "texto": 126,
+   "ilegivel": 3,
    "fora": 1
   },
   "sermoes_mudados": 19
@@ -12915,6 +12917,28 @@
    "motivo": "V13: pontuação de 1883 conferida na imagem (imagem de 1883, folha de conferência p3-019 (V13, 2026-12-15)); a forma anterior («antes») é a da camada de 1893 recebida e fica guardada aqui"
   },
   {
+   "id": "v60-s005",
+   "codigo": "v60",
+   "bloco": "@paragrafo 5",
+   "acao": "S",
+   "pagina_1883_pdf": [
+    340
+   ],
+   "folha": "p3-019",
+   "decisao": "outra",
+   "posicao_antes": 5510,
+   "posicao_depois": 5506,
+   "antes": "laissent... pour",
+   "depois": "laissent..., pour",
+   "sinal_no_texto": "…",
+   "leitura_1883": "...,",
+   "caixa": null,
+   "primeira_letra": null,
+   "reticencias": "reticências: vale a forma do texto de trabalho (três pontos, ou o «…» que o texto já tem no lugar); a contagem de pontos de 1883 (de dois a sete) não é reproduzida. É o critério editorial adotado, não uma afirmação de que 1883 imprime três pontos.",
+   "reconferencia": "a reconferência na imagem não confirmou a decisão da folha; decisão do responsável de 2026-12-16: «outra» «...,» (revisao-1883/pontuacao-decisoes-responsavel.tsv)",
+   "motivo": "V13: pontuação de 1883 conferida na imagem (imagem de 1883, reconferência antes da aplicação (revisao-1883/pontuacao-reconferencia.tsv); decisão do responsável de 2026-12-16 (revisao-1883/pontuacao-decisoes-responsavel.tsv)); a forma anterior («antes») é a da camada de 1893 recebida e fica guardada aqui"
+  },
+  {
    "id": "v60-s007",
    "codigo": "v60",
    "bloco": "@paragrafo 7",
@@ -12925,7 +12949,7 @@
    "folha": "p3-019",
    "decisao": "1883",
    "posicao_antes": 7894,
-   "posicao_depois": 7890,
+   "posicao_depois": 7891,
    "antes": "rien ; sinon",
    "depois": "rien, sinon",
    "sinal_no_texto": ";",
@@ -12947,7 +12971,7 @@
    "folha": "p3-019",
    "decisao": "1883",
    "posicao_antes": 8067,
-   "posicao_depois": 8062,
+   "posicao_depois": 8063,
    "antes": "puisque le",
    "depois": "puisque, le",
    "sinal_no_texto": "",
@@ -12969,7 +12993,7 @@
    "folha": "p3-019",
    "decisao": "1883",
    "posicao_antes": 8078,
-   "posicao_depois": 8074,
+   "posicao_depois": 8075,
    "antes": "monde, si",
    "depois": "monde si",
    "sinal_no_texto": ",",
@@ -12991,7 +13015,7 @@
    "folha": "p3-019",
    "decisao": "1883",
    "posicao_antes": 9666,
-   "posicao_depois": 9661,
+   "posicao_depois": 9662,
    "antes": "mille, vous",
    "depois": "mille vous",
    "sinal_no_texto": ",",
@@ -13013,7 +13037,7 @@
    "folha": "p3-019",
    "decisao": "1883",
    "posicao_antes": 9928,
-   "posicao_depois": 9922,
+   "posicao_depois": 9923,
    "antes": "mieux, avec",
    "depois": "mieux avec",
    "sinal_no_texto": ",",
@@ -13035,7 +13059,7 @@
    "folha": "p3-019",
    "decisao": "1883",
    "posicao_antes": 10121,
-   "posicao_depois": 10114,
+   "posicao_depois": 10115,
    "antes": "patience mais",
    "depois": "patience ; mais",
    "sinal_no_texto": "",
@@ -13057,7 +13081,7 @@
    "folha": "p3-019",
    "decisao": "1883",
    "posicao_antes": 13666,
-   "posicao_depois": 13661,
+   "posicao_depois": 13662,
    "antes": "plus : loin",
    "depois": "plus loin",
    "sinal_no_texto": ":",
@@ -13079,7 +13103,7 @@
    "folha": "p3-019",
    "decisao": "1883",
    "posicao_antes": 16932,
-   "posicao_depois": 16925,
+   "posicao_depois": 16926,
    "antes": "billet ; afin",
    "depois": "billet, afin",
    "sinal_no_texto": ";",
@@ -13101,7 +13125,7 @@
    "folha": "p3-020",
    "decisao": "1883",
    "posicao_antes": 17549,
-   "posicao_depois": 17541,
+   "posicao_depois": 17542,
    "antes": "ivrogne, est",
    "depois": "ivrogne est",
    "sinal_no_texto": ",",
@@ -13123,7 +13147,7 @@
    "folha": "p3-020",
    "decisao": "1883",
    "posicao_antes": 18177,
-   "posicao_depois": 18168,
+   "posicao_depois": 18169,
    "antes": "Dieu ; pour",
    "depois": "Dieu, pour",
    "sinal_no_texto": ";",
@@ -13145,7 +13169,7 @@
    "folha": "p3-020",
    "decisao": "1883",
    "posicao_antes": 18247,
-   "posicao_depois": 18237,
+   "posicao_depois": 18238,
    "antes": "monde ? En",
    "depois": "monde. En",
    "sinal_no_texto": "?",
@@ -13167,7 +13191,7 @@
    "folha": "p3-020",
    "decisao": "1883",
    "posicao_antes": 18313,
-   "posicao_depois": 18302,
+   "posicao_depois": 18303,
    "antes": "sainte[^10], que",
    "depois": "sainte[^10] que",
    "sinal_no_texto": ",",
@@ -13189,7 +13213,7 @@
    "folha": "p3-020",
    "decisao": "1883",
    "posicao_antes": 18353,
-   "posicao_depois": 18341,
+   "posicao_depois": 18342,
    "antes": "fait, pour",
    "depois": "fait pour",
    "sinal_no_texto": ",",
@@ -13211,7 +13235,7 @@
    "folha": "p3-020",
    "decisao": "1883",
    "posicao_antes": 18390,
-   "posicao_depois": 18377,
+   "posicao_depois": 18378,
    "antes": "cour, un",
    "depois": "cour un",
    "sinal_no_texto": ",",
@@ -13233,7 +13257,7 @@
    "folha": "p3-020",
    "decisao": "1883",
    "posicao_antes": 21811,
-   "posicao_depois": 21797,
+   "posicao_depois": 21798,
    "antes": "Mais, pour",
    "depois": "Mais pour",
    "sinal_no_texto": ",",
@@ -13255,7 +13279,7 @@
    "folha": "p3-020",
    "decisao": "1883",
    "posicao_antes": 22076,
-   "posicao_depois": 22061,
+   "posicao_depois": 22062,
    "antes": "malheur et",
    "depois": "malheur, et",
    "sinal_no_texto": "",
@@ -13277,7 +13301,7 @@
    "folha": "p3-020",
    "decisao": "1883",
    "posicao_antes": 22476,
-   "posicao_depois": 22462,
+   "posicao_depois": 22463,
    "antes": "homme, entendant",
    "depois": "homme entendant",
    "sinal_no_texto": ",",
@@ -13299,7 +13323,7 @@
    "folha": "p3-020",
    "decisao": "1883",
    "posicao_antes": 22566,
-   "posicao_depois": 22551,
+   "posicao_depois": 22552,
    "antes": "et le",
    "depois": "et, le",
    "sinal_no_texto": "",
@@ -13321,7 +13345,7 @@
    "folha": "p3-020",
    "decisao": "1883",
    "posicao_antes": 22877,
-   "posicao_depois": 22863,
+   "posicao_depois": 22864,
    "antes": "péché de",
    "depois": "péché, de",
    "sinal_no_texto": "",
@@ -13343,7 +13367,7 @@
    "folha": "p3-020",
    "decisao": "1883",
    "posicao_antes": 22981,
-   "posicao_depois": 22968,
+   "posicao_depois": 22969,
    "antes": "clairement, que",
    "depois": "clairement que",
    "sinal_no_texto": ",",
@@ -13365,7 +13389,7 @@
    "folha": "p3-020",
    "decisao": "1883",
    "posicao_antes": 23614,
-   "posicao_depois": 23600,
+   "posicao_depois": 23601,
    "antes": "cabarets ; cette",
    "depois": "cabarets : cette",
    "sinal_no_texto": ";",
@@ -13387,7 +13411,7 @@
    "folha": "p3-020",
    "decisao": "1883",
    "posicao_antes": 24965,
-   "posicao_depois": 24951,
+   "posicao_depois": 24952,
    "antes": "exemplaire qu",
    "depois": "exemplaire, qu",
    "sinal_no_texto": "",
@@ -13409,7 +13433,7 @@
    "folha": "p3-020",
    "decisao": "1883",
    "posicao_antes": 25121,
-   "posicao_depois": 25108,
+   "posicao_depois": 25109,
    "antes": "brutal, qui",
    "depois": "brutal qui",
    "sinal_no_texto": ",",
@@ -13431,7 +13455,7 @@
    "folha": "p3-020",
    "decisao": "1883",
    "posicao_antes": 27157,
-   "posicao_depois": 27143,
+   "posicao_depois": 27144,
    "antes": "père une",
    "depois": "père, une",
    "sinal_no_texto": "",
@@ -13453,7 +13477,7 @@
    "folha": "p3-020",
    "decisao": "1883",
    "posicao_antes": 28635,
-   "posicao_depois": 28622,
+   "posicao_depois": 28623,
    "antes": "départ ; et",
    "depois": "départ, et",
    "sinal_no_texto": ";",
@@ -13475,7 +13499,7 @@
    "folha": "p3-020",
    "decisao": "1883",
    "posicao_antes": 30086,
-   "posicao_depois": 30072,
+   "posicao_depois": 30073,
    "antes": "Jean ? – Ah",
    "depois": "Jean ? Ah",
    "sinal_no_texto": "?–",
@@ -13497,7 +13521,7 @@
    "folha": "p3-020",
    "decisao": "1883",
    "posicao_antes": 30123,
-   "posicao_depois": 30107,
+   "posicao_depois": 30108,
    "antes": "cette, femme",
    "depois": "cette femme",
    "sinal_no_texto": ",",
@@ -13519,7 +13543,7 @@
    "folha": "p3-020",
    "decisao": "1883",
    "posicao_antes": 31008,
-   "posicao_depois": 30991,
+   "posicao_depois": 30992,
    "antes": "pécheurs ; c",
    "depois": "pécheurs, c",
    "sinal_no_texto": ";",
@@ -13541,7 +13565,7 @@
    "folha": "p3-020",
    "decisao": "1883",
    "posicao_antes": 31411,
-   "posicao_depois": 31393,
+   "posicao_depois": 31394,
    "antes": "trop, bu",
    "depois": "trop bu",
    "sinal_no_texto": ",",
@@ -13563,7 +13587,7 @@
    "folha": "p3-020",
    "decisao": "1883",
    "posicao_antes": 31479,
-   "posicao_depois": 31460,
+   "posicao_depois": 31461,
    "antes": "mais ou",
    "depois": "mais, ou",
    "sinal_no_texto": "",
@@ -13585,7 +13609,7 @@
    "folha": "p3-020",
    "decisao": "outra",
    "posicao_antes": 31722,
-   "posicao_depois": 31704,
+   "posicao_depois": 31705,
    "antes": "vêpres !,.. Eh",
    "depois": "vêpres !... Eh",
    "sinal_no_texto": "!,…",
@@ -13607,7 +13631,7 @@
    "folha": "p3-020",
    "decisao": "1883",
    "posicao_antes": 32465,
-   "posicao_depois": 32447,
+   "posicao_depois": 32448,
    "antes": "pas : Vous",
    "depois": "pas. Vous",
    "sinal_no_texto": ":",
@@ -13629,7 +13653,7 @@
    "folha": "p3-020",
    "decisao": "1883",
    "posicao_antes": 32511,
-   "posicao_depois": 32492,
+   "posicao_depois": 32493,
    "antes": "Augustin, nous",
    "depois": "Augustin nous",
    "sinal_no_texto": ",",
@@ -13651,7 +13675,7 @@
    "folha": "p3-020",
    "decisao": "1883",
    "posicao_antes": 33513,
-   "posicao_depois": 33493,
+   "posicao_depois": 33494,
    "antes": "autres ; vous",
    "depois": "autres : vous",
    "sinal_no_texto": ";",
@@ -13673,7 +13697,7 @@
    "folha": "p3-020",
    "decisao": "1883",
    "posicao_antes": 33729,
-   "posicao_depois": 33709,
+   "posicao_depois": 33710,
    "antes": "sont, dans",
    "depois": "sont dans",
    "sinal_no_texto": ",",
@@ -13695,7 +13719,7 @@
    "folha": "p3-020",
    "decisao": "1883",
    "posicao_antes": 33908,
-   "posicao_depois": 33887,
+   "posicao_depois": 33888,
    "antes": "ailleurs, comment",
    "depois": "ailleurs comment",
    "sinal_no_texto": ",",
@@ -13717,7 +13741,7 @@
    "folha": "p3-020",
    "decisao": "1883",
    "posicao_antes": 34295,
-   "posicao_depois": 34273,
+   "posicao_depois": 34274,
    "antes": "criez ; à",
    "depois": "criez, à",
    "sinal_no_texto": ";",
@@ -13739,7 +13763,7 @@
    "folha": "p3-020",
    "decisao": "1883",
    "posicao_antes": 36545,
-   "posicao_depois": 36522,
+   "posicao_depois": 36523,
    "antes": "ami ; d",
    "depois": "ami, d",
    "sinal_no_texto": ";",
@@ -13761,7 +13785,7 @@
    "folha": "p3-020",
    "decisao": "1883",
    "posicao_antes": 37084,
-   "posicao_depois": 37060,
+   "posicao_depois": 37061,
    "antes": "F, ? Pleurez",
    "depois": "F. ? Pleurez",
    "sinal_no_texto": ",?",
@@ -13783,7 +13807,7 @@
    "folha": "p3-020",
    "decisao": "1883",
    "posicao_antes": 37219,
-   "posicao_depois": 37195,
+   "posicao_depois": 37196,
    "antes": "faites : Poussez",
    "depois": "faites. Poussez",
    "sinal_no_texto": ":",
@@ -13805,7 +13829,7 @@
    "folha": "p3-020",
    "decisao": "1883",
    "posicao_antes": 37380,
-   "posicao_depois": 37355,
+   "posicao_depois": 37356,
    "antes": "préserve, de",
    "depois": "préserve de",
    "sinal_no_texto": ",",
@@ -17026,100 +17050,7 @@
    "motivo": "V5: erro evidente de 1883, não reproduzido; fica a pontuação do texto. ponto solto baixo entre «marque» e «d’un» («la marque. d’un réprouvé»), não vírgula: marca da composição sem função na frase; o texto não tem sinal"
   }
  ],
- "nao_aplicados": [
-  {
-   "id": "v46-s029",
-   "sermao": "v46",
-   "bloco": "@paragrafo 11",
-   "pagina_1883_pdf": [
-    44
-   ],
-   "folha": "p3-002",
-   "decisao": "1883",
-   "leitura_atual": "nous le",
-   "leitura_1883": ",",
-   "motivo": "reconferência na imagem antes da aplicação (inconclusivo): 1883 «puisque nous. le»: depois de «nous» há uma marca baixa encostada no «s», sem cauda visível; não se distingue se é vírgula ou ponto solto da composição. Inconclusivo. A decisão «1883» da conferência (padrão da folha p3-002) não confere com a imagem; o item fica como está, para decisão do responsável"
-  },
-  {
-   "id": "v51-s019",
-   "sermao": "v51",
-   "bloco": "@paragrafo 15",
-   "pagina_1883_pdf": [
-    161,
-    162
-   ],
-   "folha": "p3-008",
-   "decisao": "1883",
-   "leitura_atual": "faire. C",
-   "leitura_1883": ",",
-   "motivo": "reconferência na imagem antes da aplicação (decisão errada): 1883 «de rien faire. / C’est ainsi, M.»: ponto, como no texto; o OCR 1 leu vírgula. Não há diferença. A decisão «1883» da conferência (padrão da folha p3-008) não confere com a imagem; o item fica como está, para decisão do responsável"
-  },
-  {
-   "id": "v54-s048",
-   "sermao": "v54",
-   "bloco": "@paragrafo 23",
-   "pagina_1883_pdf": [
-    221
-   ],
-   "folha": "p3-012",
-   "decisao": "1883",
-   "leitura_atual": "Dieu. Saint",
-   "leitura_1883": ",",
-   "motivo": "reconferência na imagem antes da aplicação (decisão errada): 1883 «auprès de Dieu. Saint Paul,»: ponto, como no texto; o OCR 1 leu vírgula. Não há diferença. A decisão «1883» da conferência (padrão da folha p3-012) não confere com a imagem; o item fica como está, para decisão do responsável"
-  },
-  {
-   "id": "v57-s035",
-   "sermao": "v57",
-   "bloco": "@paragrafo 24",
-   "pagina_1883_pdf": [
-    288
-   ],
-   "folha": "p3-016",
-   "decisao": "1883",
-   "leitura_atual": "prince, ne",
-   "leitura_1883": "",
-   "motivo": "reconferência na imagem antes da aplicação (decisão errada): 1883 «prince, ne servirent»: vírgula, como no texto; o OCR 1 não a leu. Não há diferença. A decisão «1883» da conferência (padrão da folha p3-016) não confere com a imagem; o item fica como está, para decisão do responsável"
-  },
-  {
-   "id": "v58-s016",
-   "sermao": "v58",
-   "bloco": "@paragrafo 22",
-   "pagina_1883_pdf": [
-    307
-   ],
-   "folha": "p3-016",
-   "decisao": "1883",
-   "leitura_atual": "que de",
-   "leitura_1883": ",",
-   "motivo": "reconferência na imagem antes da aplicação (inconclusivo): 1883 «parlent que. de»: marca baixa depois de «que», sem cauda visível (vírgula ou ponto solto da composição); a vírgula não tem função na frase. Inconclusivo. A decisão «1883» da conferência (padrão da folha p3-016) não confere com a imagem; o item fica como está, para decisão do responsável"
-  },
-  {
-   "id": "v59-s048",
-   "sermao": "v59",
-   "bloco": "@paragrafo 16",
-   "pagina_1883_pdf": [
-    325
-   ],
-   "folha": "p3-018",
-   "decisao": "1883",
-   "leitura_atual": "où vos",
-   "leitura_1883": ".",
-   "motivo": "reconferência na imagem antes da aplicação (decisão errada): 1883 «appartements où vos domestiques»: nenhum sinal, como no texto; o OCR 1 leu ponto. Não há diferença. A decisão «1883» da conferência (padrão da folha p3-018) não confere com a imagem; o item fica como está, para decisão do responsável"
-  },
-  {
-   "id": "v60-s005",
-   "sermao": "v60",
-   "bloco": "@paragrafo 5",
-   "pagina_1883_pdf": [
-    340
-   ],
-   "folha": "p3-019",
-   "decisao": "1883",
-   "leitura_atual": "laissent... pour",
-   "leitura_1883": ".",
-   "motivo": "reconferência na imagem antes da aplicação (decisão errada): 1883 «qui se laissent..., / pour croire»: reticências e vírgula; o OCR 1 leu só ponto. Aplicar «.» daria «laissent. pour». 1883 difere do texto («...»), mas com «...,» (seria «outra» «…,»). A decisão «1883» da conferência (padrão da folha p3-019) não confere com a imagem; o item fica como está, para decisão do responsável"
-  }
- ],
+ "nao_aplicados": [],
  "intactos": {
   "texto": [
    "v45-s001",
@@ -17172,6 +17103,7 @@
    "v50-s036",
    "v51-s005",
    "v51-s016",
+   "v51-s019",
    "v51-s020",
    "v51-s024",
    "v51-s027",
@@ -17196,6 +17128,7 @@
    "v54-s032",
    "v54-s034",
    "v54-s038",
+   "v54-s048",
    "v54-s052",
    "v54-s054",
    "v54-s060",
@@ -17218,6 +17151,7 @@
    "v57-s027",
    "v57-s029",
    "v57-s031",
+   "v57-s035",
    "v57-s037",
    "v57-s043",
    "v58-s001",
@@ -17226,6 +17160,7 @@
    "v59-s002",
    "v59-s004",
    "v59-s021",
+   "v59-s048",
    "v60-s006",
    "v60-s010",
    "v60-s015",
@@ -17246,10 +17181,162 @@
    "v63-s047"
   ],
   "ilegivel": [
-   "v47-s019"
+   "v46-s029",
+   "v47-s019",
+   "v58-s016"
   ],
   "fora": [
    "v48-s020"
   ]
- }
+ },
+ "decisoes_do_responsavel": [
+  {
+   "id": "v46-s029",
+   "sermao": "v46",
+   "bloco": "@paragrafo 11",
+   "pagina_1883_pdf": [
+    44
+   ],
+   "folha": "p3-002",
+   "decisao_da_conferencia": "1883",
+   "leitura_da_conferencia": ",",
+   "reconferencia": {
+    "resultado": "duvida",
+    "leitura_vista": "?",
+    "nota": "1883 «puisque nous. le»: depois de «nous» há uma marca baixa encostada no «s», sem cauda visível; não se distingue se é vírgula ou ponto solto da composição. Inconclusivo"
+   },
+   "decisao_final": "ilegivel",
+   "leitura_1883": null,
+   "nota": "marca baixa sem cauda visível depois de «nous»: vírgula ou ponto solto da composição; a imagem não permite confirmar",
+   "efeito": "intacto",
+   "data": "2026-12-16"
+  },
+  {
+   "id": "v51-s019",
+   "sermao": "v51",
+   "bloco": "@paragrafo 15",
+   "pagina_1883_pdf": [
+    161,
+    162
+   ],
+   "folha": "p3-008",
+   "decisao_da_conferencia": "1883",
+   "leitura_da_conferencia": ",",
+   "reconferencia": {
+    "resultado": "errado",
+    "leitura_vista": ".",
+    "nota": "1883 «de rien faire. / C’est ainsi, M.»: ponto, como no texto; o OCR 1 leu vírgula. Não há diferença"
+   },
+   "decisao_final": "texto",
+   "leitura_1883": ".",
+   "nota": "a imagem mostra o sinal do texto (reconferência): não há diferença",
+   "efeito": "intacto",
+   "data": "2026-12-16"
+  },
+  {
+   "id": "v54-s048",
+   "sermao": "v54",
+   "bloco": "@paragrafo 23",
+   "pagina_1883_pdf": [
+    221
+   ],
+   "folha": "p3-012",
+   "decisao_da_conferencia": "1883",
+   "leitura_da_conferencia": ",",
+   "reconferencia": {
+    "resultado": "errado",
+    "leitura_vista": ".",
+    "nota": "1883 «auprès de Dieu. Saint Paul,»: ponto, como no texto; o OCR 1 leu vírgula. Não há diferença"
+   },
+   "decisao_final": "texto",
+   "leitura_1883": ".",
+   "nota": "a imagem mostra o sinal do texto (reconferência): não há diferença",
+   "efeito": "intacto",
+   "data": "2026-12-16"
+  },
+  {
+   "id": "v57-s035",
+   "sermao": "v57",
+   "bloco": "@paragrafo 24",
+   "pagina_1883_pdf": [
+    288
+   ],
+   "folha": "p3-016",
+   "decisao_da_conferencia": "1883",
+   "leitura_da_conferencia": "",
+   "reconferencia": {
+    "resultado": "errado",
+    "leitura_vista": ",",
+    "nota": "1883 «prince, ne servirent»: vírgula, como no texto; o OCR 1 não a leu. Não há diferença"
+   },
+   "decisao_final": "texto",
+   "leitura_1883": ",",
+   "nota": "a imagem mostra o sinal do texto (reconferência): não há diferença",
+   "efeito": "intacto",
+   "data": "2026-12-16"
+  },
+  {
+   "id": "v58-s016",
+   "sermao": "v58",
+   "bloco": "@paragrafo 22",
+   "pagina_1883_pdf": [
+    307
+   ],
+   "folha": "p3-016",
+   "decisao_da_conferencia": "1883",
+   "leitura_da_conferencia": ",",
+   "reconferencia": {
+    "resultado": "duvida",
+    "leitura_vista": "?",
+    "nota": "1883 «parlent que. de»: marca baixa depois de «que», sem cauda visível (vírgula ou ponto solto da composição); a vírgula não tem função na frase. Inconclusivo"
+   },
+   "decisao_final": "ilegivel",
+   "leitura_1883": null,
+   "nota": "marca baixa sem cauda visível depois de «que»: vírgula ou ponto solto da composição; a imagem não permite confirmar",
+   "efeito": "intacto",
+   "data": "2026-12-16"
+  },
+  {
+   "id": "v59-s048",
+   "sermao": "v59",
+   "bloco": "@paragrafo 16",
+   "pagina_1883_pdf": [
+    325
+   ],
+   "folha": "p3-018",
+   "decisao_da_conferencia": "1883",
+   "leitura_da_conferencia": ".",
+   "reconferencia": {
+    "resultado": "errado",
+    "leitura_vista": "∅",
+    "nota": "1883 «appartements où vos domestiques»: nenhum sinal, como no texto; o OCR 1 leu ponto. Não há diferença"
+   },
+   "decisao_final": "texto",
+   "leitura_1883": null,
+   "nota": "a imagem mostra o sinal do texto (reconferência): não há diferença",
+   "efeito": "intacto",
+   "data": "2026-12-16"
+  },
+  {
+   "id": "v60-s005",
+   "sermao": "v60",
+   "bloco": "@paragrafo 5",
+   "pagina_1883_pdf": [
+    340
+   ],
+   "folha": "p3-019",
+   "decisao_da_conferencia": "1883",
+   "leitura_da_conferencia": ".",
+   "reconferencia": {
+    "resultado": "errado",
+    "leitura_vista": "…,",
+    "nota": "1883 «qui se laissent..., / pour croire»: reticências e vírgula; o OCR 1 leu só ponto. Aplicar «.» daria «laissent. pour». 1883 difere do texto («...»), mas com «...,» (seria «outra» «…,»)"
+   },
+   "decisao_final": "outra",
+   "leitura_1883": "...,",
+   "nota": "a imagem mostra reticências e vírgula (reconferência); reticências na forma do texto (três pontos), com a vírgula de 1883",
+   "efeito": "aplicado",
+   "data": "2026-12-16"
+  }
+ ]
 }

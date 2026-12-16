@@ -9,7 +9,7 @@ decisões e, com a autorização de 2026-12-16, aplicação no texto (comando ap
     python3 ferramentas/homilias/vianney/pontuacao_1883.py decidir TOMO DECISOES.tsv
     python3 ferramentas/homilias/vianney/pontuacao_1883.py conferir
     python3 ferramentas/homilias/vianney/pontuacao_1883.py caixa
-    python3 ferramentas/homilias/vianney/pontuacao_1883.py aplicar TOMO [--simular]
+    python3 ferramentas/homilias/vianney/pontuacao_1883.py aplicar TOMO [--simular] [--refazer]
 
 levantar  lê PASTA/lev-tN.json (levantamento_1883.py levantar N PASTA_OCR2 SAIDA PASTA/lev-tN.json, feito
           sobre o texto atual; o segundo OCR fica fora do repositório) e grava, para cada tomo,
@@ -43,6 +43,10 @@ aplicar   aplica no texto as decisões de um tomo (autorização de 2026-12-16; 
           «erro1883»: fica a pontuação do texto (V5), registrada. «texto», «ilegivel», «fora»: nada muda. Cada troca é
           conferida antes: o trecho tem de estar no texto, uma vez, igual ao do levantamento; e a troca só pode mudar
           sinais, travessões e espaços (e a letra conferida). Com --simular, só mostra as contagens.
+          As decisões do responsável sobre os itens que a reconferência na imagem não confirmou
+          (revisao-1883/pontuacao-decisoes-responsavel.tsv) valem no lugar da decisão da folha. Com --refazer, num
+          tomo já aplicado: desfaz as trocas registradas (o arquivo tem de ser o da aplicação e voltar ao texto do
+          levantamento) e aplica de novo com as decisões de agora.
 """
 import hashlib
 import json
@@ -334,6 +338,8 @@ ASPAS = ('«', '»', '“', '”', '"')
 COLADOS = (')', '”', '»', '°')  # ficam com a palavra anterior: o sinal novo entra depois deles («3°, Être», «plus), encore»)
 CAIXA_TSV = os.path.join(RV, 'pontuacao-caixa-conferencia.tsv')
 RECONF_TSV = os.path.join(RV, 'pontuacao-reconferencia.tsv')
+RESP_TSV = os.path.join(RV, 'pontuacao-decisoes-responsavel.tsv')
+RESP_DATA = '2026-12-16'
 APLICACAO_DATA = '2026-12-16'
 RETICENCIAS = ('reticências: vale a forma do texto de trabalho (três pontos, ou o «…» que o texto já tem no lugar); a '
                'contagem de pontos de 1883 (de dois a sete) não é reproduzida. É o critério editorial adotado, não uma '
@@ -529,6 +535,20 @@ def reconferencia():
     return r
 
 
+def decisoes_responsavel():
+    """revisao-1883/pontuacao-decisoes-responsavel.tsv: id -> (decisão final, leitura de 1883, nota)"""
+    r = O()
+    if not os.path.exists(RESP_TSV):
+        return r
+    for linha in open(RESP_TSV, encoding='utf-8'):
+        linha = linha.rstrip('\n')
+        if not linha.strip() or linha.startswith('#'):
+            continue
+        c = linha.split('\t')
+        r[c[0]] = (c[1], c[2], c[3])
+    return r
+
+
 def operacao(t, it, cx, rc=None):
     """a troca de um item: (posição, antes, depois, detalhe) ou (None, motivo)"""
     if rc and it['id'] in rc and rc[it['id']][0] != 'confirma':
@@ -574,11 +594,30 @@ def calcular(tomo, textos):
     reg = ler(tomo)
     cx = caixa_conferida()
     rc = reconferencia()
-    ops, nao = O((cod, []) for cod in textos), []
+    resp = decisoes_responsavel()
+    # decisões do responsável sobre os itens que a reconferência não confirmou: valem no lugar da decisão da folha
+    finais, dr = [], []
     for it in reg['itens']:
+        if it['id'] not in resp:
+            finais.append(it)
+            continue
+        dec, leit, nota = resp[it['id']]
+        x = O(it)
+        x['decisao'], x['leitura_1883'], x['nota'] = dec, leit or None, nota
+        x['vista_em'] = ('imagem de 1883, reconferência antes da aplicação (revisao-1883/pontuacao-reconferencia.tsv); decisão do '
+                         'responsável de %s (revisao-1883/pontuacao-decisoes-responsavel.tsv)' % RESP_DATA)
+        finais.append(x)
+        dr.append(O([('id', it['id']), ('sermao', it['sermao']), ('bloco', it['bloco']), ('pagina_1883_pdf', it['pagina_1883_pdf']),
+                     ('folha', it['folha']), ('decisao_da_conferencia', it['decisao']), ('leitura_da_conferencia', it['leitura_1883']),
+                     ('reconferencia', O(zip(('resultado', 'leitura_vista', 'nota'), rc[it['id']])) if it['id'] in rc else None),
+                     ('decisao_final', dec), ('leitura_1883', leit or None), ('nota', nota),
+                     ('efeito', 'aplicado' if dec in ('1883', 'outra') else 'intacto'), ('data', RESP_DATA)]))
+    rc_ef = O((k, v) for k, v in rc.items() if k not in resp)
+    ops, nao = O((cod, []) for cod in textos), []
+    for it in finais:
         if it['decisao'] not in ('1883', 'outra'):
             continue
-        r, err = operacao(textos[it['sermao']], it, cx, rc)
+        r, err = operacao(textos[it['sermao']], it, cx, rc_ef)
         if r is None:
             nao.append(O([('id', it['id']), ('sermao', it['sermao']), ('bloco', it['bloco']),
                           ('pagina_1883_pdf', it['pagina_1883_pdf']), ('folha', it['folha']), ('decisao', it['decisao']),
@@ -634,7 +673,10 @@ def calcular(tomo, textos):
                                 ('posicao_antes', p), ('posicao_depois', pd), ('antes', a), ('depois', d),
                                 ('sinal_no_texto', it['sinal']['texto']), ('leitura_1883', it['leitura_1883']),
                                 ('caixa', caixa), ('primeira_letra', primeira), ('reticencias', RETICENCIAS if ret else None),
-                                ('reconferencia', 'confirmada na imagem antes da aplicação (revisao-1883/pontuacao-reconferencia.tsv)'
+                                ('reconferencia', ('a reconferência na imagem não confirmou a decisão da folha; decisão do '
+                                                   'responsável de %s: «%s» «%s» (revisao-1883/pontuacao-decisoes-responsavel.tsv)'
+                                                   % (RESP_DATA, it['decisao'], it['leitura_1883'])) if it['id'] in resp else
+                                 'confirmada na imagem antes da aplicação (revisao-1883/pontuacao-reconferencia.tsv)'
                                  if it['id'] in rc else None),
                                 ('motivo', 'V13: pontuação de 1883 conferida na imagem (%s); a forma anterior («antes») é a '
                                            'da camada de 1893 recebida e fica guardada aqui' % it['vista_em'])]))
@@ -643,8 +685,8 @@ def calcular(tomo, textos):
                    ('folha', i['folha']), ('impresso_em_1883', i['leitura_1883']), ('sinal_mantido_no_texto', i['sinal']['texto']),
                    ('trecho_mantido', i['texto_de_trabalho']),
                    ('motivo', 'V5: erro evidente de 1883, não reproduzido; fica a pontuação do texto. ' + (i['nota'] or ''))])
-                for i in reg['itens'] if i['decisao'] == 'erro1883']
-    intactos = O((d, [i['id'] for i in reg['itens'] if i['decisao'] == d]) for d in ('texto', 'ilegivel', 'fora'))
+                for i in finais if i['decisao'] == 'erro1883']
+    intactos = O((d, [i['id'] for i in finais if i['decisao'] == d]) for d in ('texto', 'ilegivel', 'fora'))
     rec = O()
     rec['_leia'] = [
         'Passada V13 (pontuação), aplicação no tomo %d, autorizada em %s («V13 — Aplicação das decisões de pontuação nos '
@@ -659,6 +701,11 @@ def calcular(tomo, textos):
         'como estava.',
         '«intactos»: itens «texto» (não há diferença), «ilegivel» (sem confirmação na imagem) e «fora» (não é pontuação): '
         'nada muda neles.',
+        '«decisoes_do_responsavel»: itens cuja decisão da folha a reconferência na imagem não confirmou, com a decisão final '
+        'do responsável (revisao-1883/pontuacao-decisoes-responsavel.tsv), que vale aqui no lugar da decisão da conferência '
+        '(os arquivos da conferência não mudam): «outra» aplica a leitura vista; «texto» e «ilegivel» ficam em «intactos». '
+        'Uma aplicação feita antes dessas decisões é refeita por «pontuacao_1883.py aplicar N --refazer», que desfaz as '
+        'trocas registradas, confere o texto do levantamento e aplica de novo.',
         RETICENCIAS,
         '«sha256_antes» é o texto do levantamento; «sha256_depois», o texto aplicado. Desfazer as trocas, da última para '
         'a primeira, devolve o texto do levantamento (pontuacao_1883.py conferir).',
@@ -674,31 +721,49 @@ def calcular(tomo, textos):
                        ('com_caixa', sum(1 for x in aplicados if x['caixa'])),
                        ('com_caixa_mudada', sum(1 for x in aplicados if x['caixa'] and x['caixa']['muda'])),
                        ('com_reticencias', sum(1 for x in aplicados if x['reticencias'])),
-                       ('mantidos_v5', len(mantidos)), ('nao_aplicados', len(nao)),
+                       ('mantidos_v5', len(mantidos)), ('nao_aplicados', len(nao)), ('decisoes_do_responsavel', len(dr)),
                        ('intactos', O((k, len(v)) for k, v in intactos.items())),
                        ('sermoes_mudados', sum(1 for c in textos if depois[c] != textos[c]))])
     rec['itens'] = aplicados
     rec['mantidos_v5'] = mantidos
     rec['nao_aplicados'] = nao
     rec['intactos'] = intactos
+    rec['decisoes_do_responsavel'] = dr
     return rec, depois
 
 
-def aplicar(tomo, simular=False):
+def aplicar(tomo, simular=False, de_novo=False):
+    """aplica as decisões ao texto do levantamento; com de_novo (--refazer), num tomo já aplicado: desfaz as trocas
+    registradas (o arquivo tem de ser o da aplicação e voltar ao texto do levantamento) e aplica com as decisões de agora"""
     reg = ler(tomo)
-    if os.path.exists(aplicacao_caminho(tomo)):
+    existe = os.path.exists(aplicacao_caminho(tomo))
+    if existe and not de_novo:
         raise SystemExit('tomo %d: já aplicado (%s)' % (tomo, os.path.relpath(aplicacao_caminho(tomo), RAIZ)))
+    if de_novo and not existe:
+        raise SystemExit('tomo %d: não aplicado; nada a refazer' % tomo)
     for t in TOMOS:
         if t < tomo and not os.path.exists(aplicacao_caminho(t)):
             raise SystemExit('tomo %d: aplicar antes o tomo %d (ordem 1, 2, 3, 4)' % (tomo, t))
-    for cod, h in reg['sha256_texto'].items():
-        if sha(texto(cod)) != h:
-            raise SystemExit('tomo %d %s: o arquivo não é o do levantamento; nada aplicado' % (tomo, cod))
-    textos = O((cod, texto(cod)) for cod in reg['sha256_texto'])
+    atuais = O((cod, texto(cod)) for cod in reg['sha256_texto'])
+    if de_novo:
+        ap = json.load(open(aplicacao_caminho(tomo), encoding='utf-8'))
+        textos = O()
+        for cod, h in reg['sha256_texto'].items():
+            if sha(atuais[cod]) != ap['sha256_depois'][cod]:
+                raise SystemExit('tomo %d %s: o arquivo mudou depois da aplicação; nada refeito' % (tomo, cod))
+            o = desfazer(atuais[cod], ap['itens'], cod)
+            if o is None or sha(o) != h:
+                raise SystemExit('tomo %d %s: desfeitas as trocas, não volta o texto do levantamento; nada refeito' % (tomo, cod))
+            textos[cod] = o
+    else:
+        for cod, h in reg['sha256_texto'].items():
+            if sha(atuais[cod]) != h:
+                raise SystemExit('tomo %d %s: o arquivo não é o do levantamento; nada aplicado' % (tomo, cod))
+        textos = atuais
     rec, depois = calcular(tomo, textos)
     if not simular:
         for cod, t in depois.items():
-            if t != textos[cod]:
+            if t != atuais[cod]:
                 with open(os.path.join(V, 'frances', cod + '.txt'), 'w', encoding='utf-8') as f:
                     f.write(t)
         with open(aplicacao_caminho(tomo), 'w', encoding='utf-8') as f:
@@ -812,6 +877,26 @@ def conferir():
             if res not in ('confirma', 'errado', 'duvida') or not visto or not nota:
                 erros.append('reconferência %s: linha inválida' % k)
         linhas.append('reconferência: %d itens, %s' % (len(rc), dict(Counter(v[0] for v in rc.values()))))
+    if os.path.exists(RESP_TSV):  # decisões do responsável: só sobre itens que a reconferência não confirmou
+        resp, rc = decisoes_responsavel(), reconferencia()
+        todos = O((i['id'], i) for t in TOMOS for i in ler(t)['itens'])
+        for k, (dec, leit, nota) in resp.items():
+            i, r = todos.get(k), rc.get(k)
+            if not i or not r or r[0] == 'confirma':
+                erros.append('decisão do responsável %s: fora dos itens não confirmados pela reconferência' % k)
+            elif (r[0] == 'errado' and dec not in ('texto', 'outra')) or (r[0] == 'duvida' and dec != 'ilegivel'):
+                erros.append('decisão do responsável %s: «%s» não cabe no resultado «%s» da reconferência' % (k, dec, r[0]))
+            elif dec == 'texto' and leit != i['sinal']['texto']:
+                erros.append('decisão do responsável %s: «texto» com leitura diferente do texto' % k)
+            elif dec == 'outra' and (not leit or norm_sinal(leit) != norm_sinal(r[1]) or norm_sinal(leit) == norm_sinal(i['sinal']['texto'])):
+                erros.append('decisão do responsável %s: «outra» sem a leitura vista na reconferência' % k)
+            elif dec == 'ilegivel' and leit:
+                erros.append('decisão do responsável %s: «ilegivel» com leitura' % k)
+            if not nota:
+                erros.append('decisão do responsável %s: sem nota' % k)
+        sem = [k for k, r in rc.items() if r[0] != 'confirma' and k not in resp]
+        linhas.append('decisões do responsável: %d, %s; não confirmados sem decisão: %d' % (
+            len(resp), dict(Counter(v[0] for v in resp.values())), len(sem)))
     print('\n'.join(linhas))
     print('erros: %d' % len(erros))
     for e in erros[:30]:
@@ -832,6 +917,6 @@ if __name__ == '__main__':
     elif cmd == 'caixa':
         caixa()
     elif cmd == 'aplicar':
-        aplicar(int(sys.argv[2]), simular='--simular' in sys.argv)
+        aplicar(int(sys.argv[2]), simular='--simular' in sys.argv, de_novo='--refazer' in sys.argv)
     else:
         print(__doc__)
