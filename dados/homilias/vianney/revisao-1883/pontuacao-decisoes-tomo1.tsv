@@ -160,3 +160,11 @@ v19-s072	texto		1883 «et,» no fim da linha (vírgula)
 v19-s074	erro1883	.,	1883 «venez., M. F.»: sinal duplo; o texto tem vírgula
 v19-s086	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «vindicatif!.. ô mon Dieu» (exclamação e dois pontos; «ô» em minúscula), o texto «vindicatif !.. O»
 v19-s090	outra	!…	reticências: mesma pontuação, forma tipográfica diferente: 1883 «moi!.. Oh!» (exclamação e dois pontos), sem o travessão que o texto tem («moi !...– Oh»)
+folha	055
+v19-s092	texto		1883 «jamais : Adieu» (dois-pontos; o OCR 1 leu ponto e vírgula)
+v20-s005	texto		1883 «M. F.,» (o ponto entre M e F está na imagem)
+v20-s008	texto		1883 «et 4° qu'il»: sem travessão
+v20-s010	texto		1883 «des déserts»: só um ponto miúdo abaixo da linha, sob o «s», sem forma nem posição de vírgula; o texto não tem sinal
+folha	056
+v20-s048	texto		1883 «remis. — Et» (ponto pequeno; o OCR 1 leu vírgula)
+v20-s052	erro1883	,	marca da composição sem função na frase; o texto não tem sinal «parut ,si» (vírgula colada ao «si»)
