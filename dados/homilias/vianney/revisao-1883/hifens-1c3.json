@@ -1,0 +1,4812 @@
+{
+ "_leia": [
+  "Tarefa 1C3-04: hífens no meio da palavra (V16) nos tomos 1 a 3 e nos inéditos, e as duas correções de hífen da V24. Gerado por ferramentas/homilias/vianney/hifens_1c3.py aplicar, a partir de revisao-1883/hifens-1c3.tsv.",
+  "Cada caso dos tomos 1 a 3 foi visto na imagem de 1883 («leitura_1883»: «|» marca o fim da linha impressa) e decidido («decisoes», com a evidência). «antes», «texto» e «depois» localizam o caso, uma vez só, no texto da 1C3-03.",
+  "Só saem hífens (e, na V24, o espaço e os dois-pontos junto ao hífen): as letras, as notas, as chamadas e os parágrafos não mudam. Inéditos e casos fora do escopo ficam registrados sem mudança.",
+  "Camada posterior à V13 (revisao-1883/camadas-posteriores.json, id «1C3-04», depois da «1C3-03»): «itens» tem cada troca com posicao_antes e posicao_depois; desfeitas da última para a primeira, volta o texto da 1C3-03."
+ ],
+ "tarefa": "1C3-04",
+ "fase": "levantamento, conferência na imagem, decisão e aplicação",
+ "data": "2026-12-17",
+ "ponto_de_partida": "cda3b32",
+ "autorizacao": "Documento do responsável de 16/12/2026 («Vianney — Aprovação da V13, atualização documental e execução da 1C3»), 1C3-04; «Iniciar 1C3-04».",
+ "metodo": {
+  "levantamento": {
+   "criterio": "tomos 1 a 3: hífen que 1883 não imprime no meio da linha (palavra inteira ou partida só no fim da linha), fora compostos e inversões; inéditos: parte a parte com o vocabulário do corpus; espaço junto ao hífen entre letras; entre_palavras: hífen que 1883 imprime como espaço entre duas palavras (informativo)",
+   "contagem": {
+    "hifen": 78,
+    "inedito": 24,
+    "espacado": 4,
+    "entre_palavras": 84
+   },
+   "por_classe_nos_tomos_1_a_3": {
+    "ausente_1883": 54,
+    "fim_de_linha": 430,
+    "igual_1883": 5330,
+    "letras_diferentes": 85,
+    "sem_alinhar": 328
+   },
+   "candidatos": {
+    "hifen": [
+     {
+      "sermao": "v11",
+      "tomo": 1,
+      "texto": "bon-heur",
+      "pos": 25521,
+      "pagina_1883_pdf": 244,
+      "ocr_1883": "bonheur",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       3
+      ],
+      "partes_1883": null,
+      "antes": "ions pas le ",
+      "depois": " de le conna"
+     },
+     {
+      "sermao": "v12",
+      "tomo": 1,
+      "texto": "mal-embouché",
+      "pos": 28328,
+      "classe": "sem_alinhar",
+      "partes_1883": null,
+      "antes": "ou ce vieux ",
+      "depois": " qui n’a que"
+     },
+     {
+      "sermao": "v16",
+      "tomo": 1,
+      "texto": "in-dulgences",
+      "pos": 21369,
+      "pagina_1883_pdf": 330,
+      "ocr_1883": "d'in-dulgences",
+      "classe": "fim_de_linha",
+      "hifens_a_mais": [
+       2
+      ],
+      "partes_1883": null,
+      "antes": "nts jours d’",
+      "depois": " pour ceux q"
+     },
+     {
+      "sermao": "v19",
+      "tomo": 1,
+      "texto": "es-pérance",
+      "pos": 41762,
+      "pagina_1883_pdf": 367,
+      "ocr_1883": "l'es-pérance",
+      "classe": "fim_de_linha",
+      "hifens_a_mais": [
+       2
+      ],
+      "partes_1883": null,
+      "antes": "vécu dans l’",
+      "depois": " qu’un jour "
+     },
+     {
+      "sermao": "v23",
+      "tomo": 2,
+      "texto": "pré-cieux",
+      "pos": 1401,
+      "pagina_1883_pdf": 10,
+      "ocr_1883": "précieux,",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       3
+      ],
+      "partes_1883": null,
+      "antes": "s ce moment ",
+      "depois": ", ou il tour"
+     },
+     {
+      "sermao": "v23",
+      "tomo": 2,
+      "texto": "Pour-quoi",
+      "pos": 4432,
+      "pagina_1883_pdf": 11,
+      "ocr_1883": "Pourquoi",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       4
+      ],
+      "partes_1883": null,
+      "antes": "es tenu là. ",
+      "depois": " cela ? C’es"
+     },
+     {
+      "sermao": "v23",
+      "tomo": 2,
+      "texto": "cher-chera-t-il",
+      "pos": 8428,
+      "pagina_1883_pdf": 14,
+      "ocr_1883": "cherchera-t-il",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       4
+      ],
+      "partes_1883": null,
+      "antes": " suite ; ne ",
+      "depois": " pas la mani"
+     },
+     {
+      "sermao": "v23",
+      "tomo": 2,
+      "texto": "ra-conter",
+      "pos": 13558,
+      "pagina_1883_pdf": 16,
+      "ocr_1883": "ra-conter",
+      "classe": "fim_de_linha",
+      "hifens_a_mais": [
+       2
+      ],
+      "partes_1883": null,
+      "antes": " qui semble ",
+      "depois": " une histoir"
+     },
+     {
+      "sermao": "v24",
+      "tomo": 2,
+      "texto": "per-sévérer",
+      "pos": 4208,
+      "pagina_1883_pdf": 27,
+      "ocr_1883": "persévérer!",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       3
+      ],
+      "partes_1883": null,
+      "antes": "enfants, de ",
+      "depois": " ! Ah ! non,"
+     },
+     {
+      "sermao": "v24",
+      "tomo": 2,
+      "texto": "ré-gner",
+      "pos": 12279,
+      "pagina_1883_pdf": 31,
+      "ocr_1883": "ré-gner",
+      "classe": "fim_de_linha",
+      "hifens_a_mais": [
+       2
+      ],
+      "partes_1883": null,
+      "antes": "u même pour ",
+      "depois": " sur son peu"
+     },
+     {
+      "sermao": "v24",
+      "tomo": 2,
+      "texto": "hon-teux",
+      "pos": 18857,
+      "pagina_1883_pdf": 35,
+      "ocr_1883": "hon-teux",
+      "classe": "fim_de_linha",
+      "hifens_a_mais": [
+       3
+      ],
+      "partes_1883": null,
+      "antes": "es les plus ",
+      "depois": " et les plus"
+     },
+     {
+      "sermao": "v24",
+      "tomo": 2,
+      "texto": "ja-mais",
+      "pos": 25963,
+      "pagina_1883_pdf": 39,
+      "ocr_1883": "jamais",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       2
+      ],
+      "partes_1883": null,
+      "antes": " M.F., non, ",
+      "depois": " vous ne per"
+     },
+     {
+      "sermao": "v25",
+      "tomo": 2,
+      "texto": "phari-siens",
+      "pos": 18082,
+      "pagina_1883_pdf": 57,
+      "ocr_1883": "pharisiens",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       5
+      ],
+      "partes_1883": null,
+      "antes": "-ce que les ",
+      "depois": " le persécut"
+     },
+     {
+      "sermao": "v25",
+      "tomo": 2,
+      "texto": "a-mour",
+      "pos": 22737,
+      "pagina_1883_pdf": 59,
+      "ocr_1883": "l'amour",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       1
+      ],
+      "partes_1883": null,
+      "antes": "fert pour l’",
+      "depois": " de toi. N’e"
+     },
+     {
+      "sermao": "v26",
+      "tomo": 2,
+      "texto": "des-cendre",
+      "pos": 32550,
+      "pagina_1883_pdf": 83,
+      "ocr_1883": "descendre",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       3
+      ],
+      "partes_1883": null,
+      "antes": "f couronnes ",
+      "depois": " du ciel, un"
+     },
+     {
+      "sermao": "v28",
+      "tomo": 2,
+      "texto": "ou-blient",
+      "pos": 7627,
+      "pagina_1883_pdf": 112,
+      "ocr_1883": "oublient",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       2
+      ],
+      "partes_1883": null,
+      "antes": "e qu’ils en ",
+      "depois": " qu’ils exis"
+     },
+     {
+      "sermao": "v28",
+      "tomo": 2,
+      "texto": "entrepren-dre",
+      "pos": 22322,
+      "pagina_1883_pdf": 120,
+      "ocr_1883": "entreprendre!",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       9
+      ],
+      "partes_1883": null,
+      "antes": "se pas même ",
+      "depois": " ! – Vous n’"
+     },
+     {
+      "sermao": "v28",
+      "tomo": 2,
+      "texto": "dé-vorent",
+      "pos": 27761,
+      "pagina_1883_pdf": 123,
+      "ocr_1883": "dévorent",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       2
+      ],
+      "partes_1883": null,
+      "antes": "près, et se ",
+      "depois": " les uns et "
+     },
+     {
+      "sermao": "v28",
+      "tomo": 2,
+      "texto": "vou-drais",
+      "pos": 29198,
+      "pagina_1883_pdf": 124,
+      "ocr_1883": "vou-drais",
+      "classe": "fim_de_linha",
+      "hifens_a_mais": [
+       3
+      ],
+      "partes_1883": null,
+      "antes": " moi, je ne ",
+      "depois": " rien souffr"
+     },
+     {
+      "sermao": "v29",
+      "tomo": 2,
+      "texto": "pro-phètes",
+      "pos": 7700,
+      "pagina_1883_pdf": 133,
+      "ocr_1883": "prophètes,",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       3
+      ],
+      "partes_1883": null,
+      "antes": "ciences des ",
+      "depois": ", toutes les"
+     },
+     {
+      "sermao": "v29",
+      "tomo": 2,
+      "texto": "fe-raient",
+      "pos": 9264,
+      "pagina_1883_pdf": 134,
+      "ocr_1883": "feraient",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       2
+      ],
+      "partes_1883": null,
+      "antes": "cœur, et le ",
+      "depois": " mourir. Mai"
+     },
+     {
+      "sermao": "v29",
+      "tomo": 2,
+      "texto": "con-fiance",
+      "pos": 17301,
+      "pagina_1883_pdf": 138,
+      "ocr_1883": "confiance,",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       3
+      ],
+      "partes_1883": null,
+      "antes": "oi, la même ",
+      "depois": ", nous obtie"
+     },
+     {
+      "sermao": "v30",
+      "tomo": 2,
+      "texto": "repré-sente",
+      "pos": 3657,
+      "classe": "sem_alinhar",
+      "partes_1883": null,
+      "antes": ", elle nous ",
+      "depois": " la corde qu"
+     },
+     {
+      "sermao": "v30",
+      "tomo": 2,
+      "texto": "bais-sant",
+      "pos": 16085,
+      "pagina_1883_pdf": 156,
+      "ocr_1883": "bais-sant",
+      "classe": "fim_de_linha",
+      "hifens_a_mais": [
+       4
+      ],
+      "partes_1883": null,
+      "antes": " du temple, ",
+      "depois": " les yeux co"
+     },
+     {
+      "sermao": "v30",
+      "tomo": 2,
+      "texto": "recom-mandé",
+      "pos": 22178,
+      "pagina_1883_pdf": 159,
+      "ocr_1883": "recommandé",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       5
+      ],
+      "partes_1883": null,
+      "antes": " avait bien ",
+      "depois": " de ne jamai"
+     },
+     {
+      "sermao": "v30",
+      "tomo": 2,
+      "texto": "ac-compagnaient",
+      "pos": 31184,
+      "pagina_1883_pdf": 164,
+      "ocr_1883": "l'accompagnaient;",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       2
+      ],
+      "partes_1883": null,
+      "antes": "de démons l’",
+      "depois": " ; mais, apr"
+     },
+     {
+      "sermao": "v30",
+      "tomo": 2,
+      "texto": "en-tendre",
+      "pos": 36429,
+      "pagina_1883_pdf": 167,
+      "ocr_1883": "d'entendre",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       2
+      ],
+      "partes_1883": null,
+      "antes": "e bonheur d’",
+      "depois": " la (sainte "
+     },
+     {
+      "sermao": "v30",
+      "tomo": 2,
+      "texto": "sou-venir",
+      "pos": 37298,
+      "pagina_1883_pdf": 168,
+      "ocr_1883": "souvenir",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       3
+      ],
+      "partes_1883": null,
+      "antes": "ouvelons le ",
+      "depois": " des souffra"
+     },
+     {
+      "sermao": "v31",
+      "tomo": 2,
+      "texto": "con-damner",
+      "pos": 18908,
+      "pagina_1883_pdf": 181,
+      "ocr_1883": "condamner?",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       3
+      ],
+      "partes_1883": null,
+      "antes": "it osé vous ",
+      "depois": " ? “ Ah ! Se"
+     },
+     {
+      "sermao": "v31",
+      "tomo": 2,
+      "texto": "sem-ble",
+      "pos": 25978,
+      "pagina_1883_pdf": 185,
+      "ocr_1883": "semble",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       3
+      ],
+      "partes_1883": null,
+      "antes": "eu ; il lui ",
+      "depois": " que rien ne"
+     },
+     {
+      "sermao": "v31",
+      "tomo": 2,
+      "texto": "som-mes",
+      "pos": 27046,
+      "pagina_1883_pdf": 186,
+      "ocr_1883": "sommes",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       3
+      ],
+      "partes_1883": null,
+      "antes": "ables, nous ",
+      "depois": " sûrs de not"
+     },
+     {
+      "sermao": "v31",
+      "tomo": 2,
+      "texto": "recon-naissance",
+      "pos": 30985,
+      "pagina_1883_pdf": 188,
+      "ocr_1883": "recon-naissance.",
+      "classe": "fim_de_linha",
+      "hifens_a_mais": [
+       5
+      ],
+      "partes_1883": null,
+      "antes": " pleurer de ",
+      "depois": ". Nous en av"
+     },
+     {
+      "sermao": "v32",
+      "tomo": 2,
+      "texto": "retour-nasse",
+      "pos": 3983,
+      "pagina_1883_pdf": 192,
+      "ocr_1883": "retournasse",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       6
+      ],
+      "partes_1883": null,
+      "antes": "e et que je ",
+      "depois": " à vous par "
+     },
+     {
+      "sermao": "v32",
+      "tomo": 2,
+      "texto": "dérègle-ments",
+      "pos": 10111,
+      "pagina_1883_pdf": 195,
+      "ocr_1883": "dérèglements",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       7
+      ],
+      "partes_1883": null,
+      "antes": "nt tous ses ",
+      "depois": " passés."
+     },
+     {
+      "sermao": "v33",
+      "tomo": 2,
+      "texto": "ac-cuserai",
+      "pos": 6947,
+      "pagina_1883_pdf": 206,
+      "ocr_1883": "J'accuserai",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       2
+      ],
+      "partes_1883": null,
+      "antes": "sespoir ? J’",
+      "depois": " devant vous"
+     },
+     {
+      "sermao": "v33",
+      "tomo": 2,
+      "texto": "quel-que",
+      "pos": 10521,
+      "pagina_1883_pdf": 208,
+      "ocr_1883": "quelque",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       4
+      ],
+      "partes_1883": null,
+      "antes": "dres. Mais, ",
+      "depois": " temps après"
+     },
+     {
+      "sermao": "v34",
+      "tomo": 2,
+      "texto": "as-sommer",
+      "pos": 7027,
+      "pagina_1883_pdf": 230,
+      "ocr_1883": "l'assommer,",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       2
+      ],
+      "partes_1883": null,
+      "antes": "ête et de l’",
+      "depois": ", afin d’ôte"
+     },
+     {
+      "sermao": "v34",
+      "tomo": 2,
+      "texto": "con-naissent",
+      "pos": 12483,
+      "pagina_1883_pdf": 233,
+      "ocr_1883": "con-naissent",
+      "classe": "fim_de_linha",
+      "hifens_a_mais": [
+       3
+      ],
+      "partes_1883": null,
+      "antes": "rsonnes qui ",
+      "depois": " l’état de l"
+     },
+     {
+      "sermao": "v34",
+      "tomo": 2,
+      "texto": "accu-sant",
+      "pos": 15384,
+      "pagina_1883_pdf": 234,
+      "ocr_1883": "l'accu-sant",
+      "classe": "fim_de_linha",
+      "hifens_a_mais": [
+       4
+      ],
+      "partes_1883": null,
+      "antes": "vêque, en l’",
+      "depois": " des crimes "
+     },
+     {
+      "sermao": "v34",
+      "tomo": 2,
+      "texto": "empor-tés",
+      "pos": 32027,
+      "pagina_1883_pdf": 244,
+      "ocr_1883": "em-portés,",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       5
+      ],
+      "partes_1883": null,
+      "antes": "x, colères, ",
+      "depois": ", fornicateu"
+     },
+     {
+      "sermao": "v34",
+      "tomo": 2,
+      "texto": "mor-tel",
+      "pos": 36733,
+      "pagina_1883_pdf": 246,
+      "ocr_1883": "mor-tel,",
+      "classe": "fim_de_linha",
+      "hifens_a_mais": [
+       3
+      ],
+      "partes_1883": null,
+      "antes": "st un péché ",
+      "depois": ", si l’on so"
+     },
+     {
+      "sermao": "v35",
+      "tomo": 2,
+      "texto": "des-cende",
+      "pos": 24749,
+      "pagina_1883_pdf": 262,
+      "ocr_1883": "des-cende",
+      "classe": "fim_de_linha",
+      "hifens_a_mais": [
+       3
+      ],
+      "partes_1883": null,
+      "antes": "ns qu’il en ",
+      "depois": " rien dans l"
+     },
+     {
+      "sermao": "v35",
+      "tomo": 2,
+      "texto": "puni-rait",
+      "pos": 26231,
+      "pagina_1883_pdf": 263,
+      "ocr_1883": "punirait.",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       4
+      ],
+      "partes_1883": null,
+      "antes": "eigneur les ",
+      "depois": ". Dans les c"
+     },
+     {
+      "sermao": "v37",
+      "tomo": 2,
+      "texto": "dupli-cité",
+      "pos": 1607,
+      "pagina_1883_pdf": 296,
+      "ocr_1883": "dupli-cité",
+      "classe": "fim_de_linha",
+      "hifens_a_mais": [
+       5
+      ],
+      "partes_1883": null,
+      "antes": "onde que la ",
+      "depois": " et le menso"
+     },
+     {
+      "sermao": "v37",
+      "tomo": 2,
+      "texto": "pro-chain",
+      "pos": 2763,
+      "pagina_1883_pdf": 297,
+      "ocr_1883": "prochain",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       3
+      ],
+      "partes_1883": null,
+      "antes": " plaisir au ",
+      "depois": " : ce qui ar"
+     },
+     {
+      "sermao": "v37",
+      "tomo": 2,
+      "texto": "con-naissez",
+      "pos": 12176,
+      "pagina_1883_pdf": 302,
+      "ocr_1883": "con-naissez",
+      "classe": "fim_de_linha",
+      "hifens_a_mais": [
+       3
+      ],
+      "partes_1883": null,
+      "antes": " vous ne la ",
+      "depois": " pas. Je sai"
+     },
+     {
+      "sermao": "v37",
+      "tomo": 2,
+      "texto": "fe-raient",
+      "pos": 25993,
+      "pagina_1883_pdf": 310,
+      "ocr_1883": "fe-raient",
+      "classe": "fim_de_linha",
+      "hifens_a_mais": [
+       2
+      ],
+      "partes_1883": null,
+      "antes": "de ceux qui ",
+      "depois": " comme ce sa"
+     },
+     {
+      "sermao": "v38",
+      "tomo": 2,
+      "texto": "dam-nés",
+      "pos": 3908,
+      "pagina_1883_pdf": 319,
+      "ocr_1883": "damnés.",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       3
+      ],
+      "partes_1883": null,
+      "antes": " pas d’être ",
+      "depois": ". Écoutez sa"
+     },
+     {
+      "sermao": "v38",
+      "tomo": 2,
+      "texto": "pen-sées",
+      "pos": 6384,
+      "pagina_1883_pdf": 320,
+      "ocr_1883": "pen-sées",
+      "classe": "fim_de_linha",
+      "hifens_a_mais": [
+       3
+      ],
+      "partes_1883": null,
+      "antes": "s les sales ",
+      "depois": " d’impureté "
+     },
+     {
+      "sermao": "v38",
+      "tomo": 2,
+      "texto": "laisse-rez",
+      "pos": 6822,
+      "pagina_1883_pdf": 320,
+      "ocr_1883": "lais-serez",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       6
+      ],
+      "partes_1883": null,
+      "antes": "me, vous ne ",
+      "depois": " pas d’être "
+     },
+     {
+      "sermao": "v38",
+      "tomo": 2,
+      "texto": "réflé-chir",
+      "pos": 17591,
+      "pagina_1883_pdf": 326,
+      "ocr_1883": "réfléchir",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       5
+      ],
+      "partes_1883": null,
+      "antes": "ù elle peut ",
+      "depois": " et verser d"
+     },
+     {
+      "sermao": "v38",
+      "tomo": 2,
+      "texto": "par-donnés",
+      "pos": 21288,
+      "pagina_1883_pdf": 328,
+      "ocr_1883": "pardonnes,",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       3
+      ],
+      "partes_1883": null,
+      "antes": "s vous sont ",
+      "depois": ", ne pleurez"
+     },
+     {
+      "sermao": "v38",
+      "tomo": 2,
+      "texto": "expres-sément",
+      "pos": 36001,
+      "pagina_1883_pdf": 337,
+      "ocr_1883": "expressément",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       6
+      ],
+      "partes_1883": null,
+      "antes": " une vérité ",
+      "depois": " marquée dan"
+     },
+     {
+      "sermao": "v39",
+      "tomo": 2,
+      "texto": "mal-heureux",
+      "pos": 11721,
+      "pagina_1883_pdf": 347,
+      "ocr_1883": "malheureux,",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       3
+      ],
+      "partes_1883": null,
+      "antes": ": “ Hélas ! ",
+      "depois": ", que vais-j"
+     },
+     {
+      "sermao": "v40",
+      "tomo": 2,
+      "texto": "appro-chant",
+      "pos": 1292,
+      "pagina_1883_pdf": 360,
+      "ocr_1883": "approchant",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       5
+      ],
+      "partes_1883": null,
+      "antes": "bondance en ",
+      "depois": " de cette vi"
+     },
+     {
+      "sermao": "v40",
+      "tomo": 2,
+      "texto": "ressem-blance",
+      "pos": 3704,
+      "pagina_1883_pdf": 362,
+      "ocr_1883": "ressem-blance.",
+      "classe": "fim_de_linha",
+      "hifens_a_mais": [
+       6
+      ],
+      "partes_1883": null,
+      "antes": "é et à leur ",
+      "depois": ". Un esprit,"
+     },
+     {
+      "sermao": "v40",
+      "tomo": 2,
+      "texto": "Sei-gneur",
+      "pos": 10788,
+      "pagina_1883_pdf": 366,
+      "ocr_1883": "Seigneur",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       3
+      ],
+      "partes_1883": null,
+      "antes": "a colère du ",
+      "depois": " est allumée"
+     },
+     {
+      "sermao": "v40",
+      "tomo": 2,
+      "texto": "lar-mes",
+      "pos": 11228,
+      "pagina_1883_pdf": 366,
+      "ocr_1883": "larmes.",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       3
+      ],
+      "partes_1883": null,
+      "antes": "és dans vos ",
+      "depois": "[^3]. ” Comp"
+     },
+     {
+      "sermao": "v40",
+      "tomo": 2,
+      "texto": "tor-rents",
+      "pos": 17507,
+      "pagina_1883_pdf": 369,
+      "ocr_1883": "tor-rents.",
+      "classe": "fim_de_linha",
+      "hifens_a_mais": [
+       3
+      ],
+      "partes_1883": null,
+      "antes": " larmes par ",
+      "depois": ". Le père vi"
+     },
+     {
+      "sermao": "v41",
+      "tomo": 2,
+      "texto": "as-saisonnement",
+      "pos": 12598,
+      "classe": "sem_alinhar",
+      "partes_1883": null,
+      "antes": "ne espèce d’",
+      "depois": " qui trouve "
+     },
+     {
+      "sermao": "v41",
+      "tomo": 2,
+      "texto": "en-trerez",
+      "pos": 26610,
+      "pagina_1883_pdf": 399,
+      "ocr_1883": "n'en-trerez",
+      "classe": "fim_de_linha",
+      "hifens_a_mais": [
+       2
+      ],
+      "partes_1883": null,
+      "antes": "ant, vous n’",
+      "depois": " jamais dans"
+     },
+     {
+      "sermao": "v41",
+      "tomo": 2,
+      "texto": "impu-retés",
+      "pos": 33474,
+      "pagina_1883_pdf": 402,
+      "ocr_1883": "d'impuretés,",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       4
+      ],
+      "partes_1883": null,
+      "antes": "es sortes d’",
+      "depois": ", il portait"
+     },
+     {
+      "sermao": "v42",
+      "tomo": 2,
+      "texto": "trom-pons",
+      "pos": 11495,
+      "pagina_1883_pdf": 411,
+      "ocr_1883": "trom-pons",
+      "classe": "fim_de_linha",
+      "hifens_a_mais": [
+       4
+      ],
+      "partes_1883": null,
+      "antes": ", nous nous ",
+      "depois": " en jugeant "
+     },
+     {
+      "sermao": "v42",
+      "tomo": 2,
+      "texto": "préci-pitation",
+      "pos": 22328,
+      "pagina_1883_pdf": 417,
+      "ocr_1883": "pré-cipitation",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       5
+      ],
+      "partes_1883": null,
+      "antes": " avec votre ",
+      "depois": " de juger ma"
+     },
+     {
+      "sermao": "v42",
+      "tomo": 2,
+      "texto": "pha-risien",
+      "pos": 29769,
+      "pagina_1883_pdf": 421,
+      "ocr_1883": "pharisien,",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       3
+      ],
+      "partes_1883": null,
+      "antes": "elui de) ce ",
+      "depois": ", qui n’étai"
+     },
+     {
+      "sermao": "v42",
+      "tomo": 2,
+      "texto": "par-ticuliers",
+      "pos": 34021,
+      "pagina_1883_pdf": 423,
+      "ocr_1883": "par-ticuliers",
+      "classe": "fim_de_linha",
+      "hifens_a_mais": [
+       3
+      ],
+      "partes_1883": null,
+      "antes": "ent simples ",
+      "depois": " : mon Dieu,"
+     },
+     {
+      "sermao": "v42",
+      "tomo": 2,
+      "texto": "pro-chain",
+      "pos": 38881,
+      "pagina_1883_pdf": 426,
+      "ocr_1883": "prochain.",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       3
+      ],
+      "partes_1883": null,
+      "antes": "putation du ",
+      "depois": "[^17]."
+     },
+     {
+      "sermao": "v43",
+      "tomo": 2,
+      "texto": "pro-chain",
+      "pos": 1130,
+      "pagina_1883_pdf": 427,
+      "ocr_1883": "prochain",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       3
+      ],
+      "partes_1883": null,
+      "antes": "t et dit le ",
+      "depois": " : voilà de "
+     },
+     {
+      "sermao": "v43",
+      "tomo": 2,
+      "texto": "tou-jours",
+      "pos": 6047,
+      "pagina_1883_pdf": 430,
+      "ocr_1883": "toujours,",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       3
+      ],
+      "partes_1883": null,
+      "antes": "ue, presque ",
+      "depois": ", nous nous "
+     },
+     {
+      "sermao": "v43",
+      "tomo": 2,
+      "texto": "empoison-neront",
+      "pos": 7886,
+      "pagina_1883_pdf": 431,
+      "ocr_1883": "empoi-sonneront",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       8
+      ],
+      "partes_1883": null,
+      "antes": "eues, elles ",
+      "depois": " toutes vos "
+     },
+     {
+      "sermao": "v43",
+      "tomo": 2,
+      "texto": "per-sonnes",
+      "pos": 21394,
+      "pagina_1883_pdf": 439,
+      "ocr_1883": "per-sonnes",
+      "classe": "fim_de_linha",
+      "hifens_a_mais": [
+       3
+      ],
+      "partes_1883": null,
+      "antes": " combien de ",
+      "depois": " : tout cela"
+     },
+     {
+      "sermao": "v43",
+      "tomo": 2,
+      "texto": "pro-chain",
+      "pos": 21559,
+      "pagina_1883_pdf": 439,
+      "ocr_1883": "pro-chain,",
+      "classe": "fim_de_linha",
+      "hifens_a_mais": [
+       3
+      ],
+      "partes_1883": null,
+      "antes": "ir médit du ",
+      "depois": ", mais on ne"
+     },
+     {
+      "sermao": "v43",
+      "tomo": 2,
+      "texto": "gé-mir",
+      "pos": 27741,
+      "pagina_1883_pdf": 442,
+      "ocr_1883": "gé-mir",
+      "classe": "fim_de_linha",
+      "hifens_a_mais": [
+       2
+      ],
+      "partes_1883": null,
+      "antes": "vous ferait ",
+      "depois": " de compassi"
+     },
+     {
+      "sermao": "v43",
+      "tomo": 2,
+      "texto": "mal-heureux",
+      "pos": 29311,
+      "pagina_1883_pdf": 443,
+      "ocr_1883": "malheureux",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       3
+      ],
+      "partes_1883": null,
+      "antes": "rmit que ce ",
+      "depois": " périt par l"
+     },
+     {
+      "sermao": "v43",
+      "tomo": 2,
+      "texto": "men-teur",
+      "pos": 32153,
+      "pagina_1883_pdf": 445,
+      "ocr_1883": "menteur;",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       3
+      ],
+      "partes_1883": null,
+      "antes": "l’on est un ",
+      "depois": " ; cependant"
+     },
+     {
+      "sermao": "v44",
+      "tomo": 2,
+      "texto": "im-possibilité",
+      "pos": 18826,
+      "pagina_1883_pdf": 457,
+      "ocr_1883": "l'impossibilité",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       2
+      ],
+      "partes_1883": null,
+      "antes": "sque dans l’",
+      "depois": " de rentrer "
+     },
+     {
+      "sermao": "v62",
+      "tomo": 3,
+      "texto": "con-vaincre",
+      "pos": 1572,
+      "pagina_1883_pdf": 379,
+      "ocr_1883": "convaincre,",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       3
+      ],
+      "partes_1883": null,
+      "antes": "our vous en ",
+      "depois": ", M.F., je v"
+     },
+     {
+      "sermao": "v63",
+      "tomo": 3,
+      "texto": "posses-sion",
+      "pos": 29893,
+      "pagina_1883_pdf": 416,
+      "ocr_1883": "possession",
+      "classe": "ausente_1883",
+      "hifens_a_mais": [
+       6
+      ],
+      "partes_1883": null,
+      "antes": "r entrer en ",
+      "depois": " de toutes s"
+     }
+    ],
+    "inedito": [
+     {
+      "sermao": "v14",
+      "tomo": 1,
+      "texto": "de-mander",
+      "pos": 37520,
+      "antes": " d’elle, de ",
+      "depois": " miséricorde"
+     },
+     {
+      "sermao": "v80",
+      "tomo": 4,
+      "texto": "conse-quetur",
+      "pos": 622,
+      "antes": "sericordiam ",
+      "depois": "."
+     },
+     {
+      "sermao": "v80",
+      "tomo": 4,
+      "texto": "res-sentent",
+      "pos": 8470,
+      "antes": "rtis et qui ",
+      "depois": " encore une "
+     },
+     {
+      "sermao": "v80",
+      "tomo": 4,
+      "texto": "ou-vriront",
+      "pos": 29952,
+      "antes": "peut-être n’",
+      "depois": " pas encore "
+     },
+     {
+      "sermao": "v80",
+      "tomo": 4,
+      "texto": "com-pris",
+      "pos": 33114,
+      "antes": " entendu ou ",
+      "depois": " un péché mo"
+     },
+     {
+      "sermao": "v80",
+      "tomo": 4,
+      "texto": "cin-quante",
+      "pos": 35722,
+      "antes": "peut-être à ",
+      "depois": " ou soixante"
+     },
+     {
+      "sermao": "v80",
+      "tomo": 4,
+      "texto": "orgueil-leux",
+      "pos": 39164,
+      "antes": "n’est qu’un ",
+      "depois": " qui a honte"
+     },
+     {
+      "sermao": "v82",
+      "tomo": 4,
+      "texto": "Sei-gneur",
+      "pos": 6585,
+      "antes": " volonté du ",
+      "depois": "[^1]."
+     },
+     {
+      "sermao": "v82",
+      "tomo": 4,
+      "texto": "morti-fications",
+      "pos": 6775,
+      "antes": "itence, les ",
+      "depois": ", le pardon "
+     },
+     {
+      "sermao": "v82",
+      "tomo": 4,
+      "texto": "mal-heureux",
+      "pos": 8899,
+      "antes": "n avarice ; ",
+      "depois": ", c’est sous"
+     },
+     {
+      "sermao": "v82",
+      "tomo": 4,
+      "texto": "tur-pitudes",
+      "pos": 9077,
+      "antes": " jus de tes ",
+      "depois": " impures et "
+     },
+     {
+      "sermao": "v82",
+      "tomo": 4,
+      "texto": "endur-cissement",
+      "pos": 13590,
+      "antes": "rci, dont l’",
+      "depois": " consiste da"
+     },
+     {
+      "sermao": "v82",
+      "tomo": 4,
+      "texto": "commence-ment",
+      "pos": 24376,
+      "antes": "éché dès le ",
+      "depois": "[^19]. Saint"
+     },
+     {
+      "sermao": "v82",
+      "tomo": 4,
+      "texto": "cra-chats",
+      "pos": 30607,
+      "antes": "rt de sales ",
+      "depois": ", la tête to"
+     },
+     {
+      "sermao": "v82",
+      "tomo": 4,
+      "texto": "atten-dons",
+      "pos": 32151,
+      "antes": "on, M.F., n’",
+      "depois": " pas la mort"
+     },
+     {
+      "sermao": "v82",
+      "tomo": 4,
+      "texto": "tou-jours",
+      "pos": 33991,
+      "antes": "dra son âme ",
+      "depois": " prête à par"
+     },
+     {
+      "sermao": "v83",
+      "tomo": 4,
+      "texto": "Com-bien",
+      "pos": 3133,
+      "antes": "onfession ! ",
+      "depois": " qui n’ont p"
+     },
+     {
+      "sermao": "v83",
+      "tomo": 4,
+      "texto": "cru-cifié",
+      "pos": 14249,
+      "antes": "t où il fut ",
+      "depois": " ; ensuite, "
+     },
+     {
+      "sermao": "v83",
+      "tomo": 4,
+      "texto": "espé-rance",
+      "pos": 38187,
+      "antes": "x qui ont l’",
+      "depois": " d’être exem"
+     },
+     {
+      "sermao": "v84",
+      "tomo": 4,
+      "texto": "res-pect",
+      "pos": 4378,
+      "antes": "er un grand ",
+      "depois": " pour la pré"
+     },
+     {
+      "sermao": "v84",
+      "tomo": 4,
+      "texto": "mal-traiter",
+      "pos": 18092,
+      "antes": ", peut-être ",
+      "depois": " un domestiq"
+     },
+     {
+      "sermao": "v84",
+      "tomo": 4,
+      "texto": "che-min",
+      "pos": 20540,
+      "antes": " suivent le ",
+      "depois": " que vous le"
+     },
+     {
+      "sermao": "v85",
+      "tomo": 4,
+      "texto": "liberti-nage",
+      "pos": 10342,
+      "antes": "ureté et du ",
+      "depois": " ; il l’appe"
+     },
+     {
+      "sermao": "v85",
+      "tomo": 4,
+      "texto": "Saint-Sacre-ment",
+      "pos": 18126,
+      "antes": "ent le Très ",
+      "depois": ". ” – Deux a"
+     }
+    ],
+    "espacado": [
+     {
+      "sermao": "v10",
+      "tomo": 1,
+      "texto": "mettez-vous- entre",
+      "pos": 17479,
+      "antes": " différence ",
+      "depois": " l’église et"
+     },
+     {
+      "sermao": "v22",
+      "tomo": 1,
+      "texto": "nous- même",
+      "pos": 22795,
+      "antes": ", et vivons ",
+      "depois": " de sa grâce"
+     },
+     {
+      "sermao": "v38",
+      "tomo": 2,
+      "texto": "coupez -le",
+      "pos": 41348,
+      "antes": "ns fruits ; ",
+      "depois": " et jetez-le"
+     },
+     {
+      "sermao": "v83",
+      "tomo": 4,
+      "texto": "Jésus- Christ",
+      "pos": 1180,
+      "antes": "son temple, ",
+      "depois": " prévoyait s"
+     }
+    ],
+    "entre_palavras": [
+     {
+      "sermao": "v01",
+      "tomo": 1,
+      "texto": "Notre-Seigneur",
+      "pos": 8117,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Seigneur",
+      "pagina_1883_pdf": 23,
+      "antes": "des abîmes. ",
+      "depois": " nous dit qu"
+     },
+     {
+      "sermao": "v01",
+      "tomo": 1,
+      "texto": "Notre-Seigneur",
+      "pos": 36450,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Seigneur",
+      "pagina_1883_pdf": 39,
+      "antes": "e souffrir. ",
+      "depois": " lui apparut"
+     },
+     {
+      "sermao": "v03",
+      "tomo": 1,
+      "texto": "pensez-vous",
+      "pos": 9201,
+      "classe": "sem_alinhar",
+      "partes_1883": "pensez vous?",
+      "pagina_1883_pdf": 70,
+      "antes": "ami, à quoi ",
+      "depois": " ? Quels ser"
+     },
+     {
+      "sermao": "v04",
+      "tomo": 1,
+      "texto": "Notre-Seigneur",
+      "pos": 2983,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Sei-gneur",
+      "pagina_1883_pdf": 85,
+      "antes": "nstitué par ",
+      "depois": " Jésus-Chris"
+     },
+     {
+      "sermao": "v04",
+      "tomo": 1,
+      "texto": "cas-là",
+      "pos": 16543,
+      "classe": "sem_alinhar",
+      "partes_1883": "cas là,",
+      "pagina_1883_pdf": 93,
+      "antes": "ns tous ces ",
+      "depois": ", vous êtes "
+     },
+     {
+      "sermao": "v04",
+      "tomo": 1,
+      "texto": "avez-vous",
+      "pos": 21006,
+      "classe": "sem_alinhar",
+      "partes_1883": "avez vous",
+      "pagina_1883_pdf": 95,
+      "antes": " dimanche ? ",
+      "depois": " vendu ou ac"
+     },
+     {
+      "sermao": "v06",
+      "tomo": 1,
+      "texto": "Notre-Seigneur",
+      "pos": 27145,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Seigneur",
+      "pagina_1883_pdf": 142,
+      "antes": "e ville ? ” ",
+      "depois": " leur répond"
+     },
+     {
+      "sermao": "v07",
+      "tomo": 1,
+      "texto": "quelques-uns",
+      "pos": 26830,
+      "classe": "sem_alinhar",
+      "partes_1883": "quelques uns",
+      "pagina_1883_pdf": 160,
+      "antes": "’ils en ont ",
+      "depois": " qui soient "
+     },
+     {
+      "sermao": "v08",
+      "tomo": 1,
+      "texto": "aviez-vous",
+      "pos": 27769,
+      "classe": "sem_alinhar",
+      "partes_1883": "aviez vous",
+      "pagina_1883_pdf": 183,
+      "antes": "ur, à peine ",
+      "depois": " vu le jour,"
+     },
+     {
+      "sermao": "v08",
+      "tomo": 1,
+      "texto": "Jésus-Christ",
+      "pos": 29122,
+      "classe": "sem_alinhar",
+      "partes_1883": "Jésus Christ,",
+      "pagina_1883_pdf": 184,
+      "antes": "s plaies de ",
+      "depois": ", que nous t"
+     },
+     {
+      "sermao": "v09",
+      "tomo": 1,
+      "texto": "Notre-Seigneur",
+      "pos": 10271,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Seigneur",
+      "pagina_1883_pdf": 192,
+      "antes": "nstitué par ",
+      "depois": " Jésus-Chris"
+     },
+     {
+      "sermao": "v09",
+      "tomo": 1,
+      "texto": "Notre-Seigneur",
+      "pos": 14735,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Seigneur",
+      "pagina_1883_pdf": 195,
+      "antes": "et l’âme de ",
+      "depois": " Jésus-Chris"
+     },
+     {
+      "sermao": "v09",
+      "tomo": 1,
+      "texto": "pour-les",
+      "pos": 24918,
+      "classe": "sem_alinhar",
+      "partes_1883": "pour les",
+      "pagina_1883_pdf": 200,
+      "antes": " qu’il peut ",
+      "depois": " rendre indi"
+     },
+     {
+      "sermao": "v11",
+      "tomo": 1,
+      "texto": "au-delà",
+      "pos": 18384,
+      "classe": "sem_alinhar",
+      "partes_1883": "au delà",
+      "pagina_1883_pdf": 240,
+      "antes": "miséricorde ",
+      "depois": " de ce que j"
+     },
+     {
+      "sermao": "v15",
+      "tomo": 1,
+      "texto": "là-dessus",
+      "pos": 3818,
+      "classe": "sem_alinhar",
+      "partes_1883": "là dessus;",
+      "pagina_1883_pdf": 298,
+      "antes": "indre doute ",
+      "depois": " ; mais ce q"
+     },
+     {
+      "sermao": "v15",
+      "tomo": 1,
+      "texto": "au-dedans",
+      "pos": 33046,
+      "classe": "sem_alinhar",
+      "partes_1883": "au dedans",
+      "pagina_1883_pdf": 314,
+      "antes": " se passait ",
+      "depois": " de lui-même"
+     },
+     {
+      "sermao": "v19",
+      "tomo": 1,
+      "texto": "Jésus-Christ",
+      "pos": 5216,
+      "classe": "sem_alinhar",
+      "partes_1883": "Jésus. Christ",
+      "pagina_1883_pdf": 347,
+      "antes": "ès bien que ",
+      "depois": " nous dit de"
+     },
+     {
+      "sermao": "v19",
+      "tomo": 1,
+      "texto": "jetez-leur",
+      "pos": 36863,
+      "classe": "sem_alinhar",
+      "partes_1883": "jetez leur",
+      "pagina_1883_pdf": 364,
+      "antes": "n secours ; ",
+      "depois": " cette maudi"
+     },
+     {
+      "sermao": "v20",
+      "tomo": 1,
+      "texto": "mon-Dieu",
+      "pos": 9430,
+      "classe": "sem_alinhar",
+      "partes_1883": "mon Dieu",
+      "pagina_1883_pdf": 373,
+      "antes": "trition ! Ô ",
+      "depois": " ! que de ch"
+     },
+     {
+      "sermao": "v20",
+      "tomo": 1,
+      "texto": "Notre-Seigneur",
+      "pos": 42756,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Seigneur",
+      "pagina_1883_pdf": 391,
+      "antes": " abondance. ",
+      "depois": " après l’avo"
+     },
+     {
+      "sermao": "v25",
+      "tomo": 2,
+      "texto": "Notre-Seigneur",
+      "pos": 21605,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Seigneur",
+      "pagina_1883_pdf": 59,
+      "antes": "el. Écoutez ",
+      "depois": " : “ Prenez "
+     },
+     {
+      "sermao": "v25",
+      "tomo": 2,
+      "texto": "ici-bas",
+      "pos": 30701,
+      "classe": "sem_alinhar",
+      "partes_1883": "ici bas,",
+      "pagina_1883_pdf": 64,
+      "antes": "avoir imité ",
+      "depois": ", nous allio"
+     },
+     {
+      "sermao": "v28",
+      "tomo": 2,
+      "texto": "pensez-y",
+      "pos": 19626,
+      "classe": "sem_alinhar",
+      "partes_1883": "pensez y",
+      "pagina_1883_pdf": 119,
+      "antes": "es perdus ; ",
+      "depois": " bien aujour"
+     },
+     {
+      "sermao": "v28",
+      "tomo": 2,
+      "texto": "Notre-Seigneur",
+      "pos": 32224,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Seigneur",
+      "pagina_1883_pdf": 125,
+      "antes": " En chemin, ",
+      "depois": " lui apparut"
+     },
+     {
+      "sermao": "v29",
+      "tomo": 2,
+      "texto": "au-devant",
+      "pos": 22213,
+      "classe": "sem_alinhar",
+      "partes_1883": "au devant",
+      "pagina_1883_pdf": 141,
+      "antes": "r lui aller ",
+      "depois": " ; tous s’em"
+     },
+     {
+      "sermao": "v31",
+      "tomo": 2,
+      "texto": "au-devant",
+      "pos": 25750,
+      "classe": "sem_alinhar",
+      "partes_1883": "au devant",
+      "pagina_1883_pdf": 185,
+      "antes": "r sa grâce, ",
+      "depois": " des pécheur"
+     },
+     {
+      "sermao": "v32",
+      "tomo": 2,
+      "texto": "au-devant",
+      "pos": 9212,
+      "classe": "sem_alinhar",
+      "partes_1883": "au devant",
+      "pagina_1883_pdf": 195,
+      "antes": " âge, court ",
+      "depois": " de lui, se "
+     },
+     {
+      "sermao": "v32",
+      "tomo": 2,
+      "texto": "au-devant",
+      "pos": 9930,
+      "classe": "sem_alinhar",
+      "partes_1883": "au devant",
+      "pagina_1883_pdf": 195,
+      "antes": " elle court ",
+      "depois": " de lui, en "
+     },
+     {
+      "sermao": "v32",
+      "tomo": 2,
+      "texto": "au-devant",
+      "pos": 16712,
+      "classe": "sem_alinhar",
+      "partes_1883": "au devant",
+      "pagina_1883_pdf": 199,
+      "antes": "evons aller ",
+      "depois": " d’elle ; el"
+     },
+     {
+      "sermao": "v32",
+      "tomo": 2,
+      "texto": "au-devant",
+      "pos": 18555,
+      "classe": "sem_alinhar",
+      "partes_1883": "au devant",
+      "pagina_1883_pdf": 200,
+      "antes": "ous allions ",
+      "depois": " d’elle. “ D"
+     },
+     {
+      "sermao": "v33",
+      "tomo": 2,
+      "texto": "Notre-Seigneur",
+      "pos": 3230,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Seigneur,",
+      "pagina_1883_pdf": 204,
+      "antes": "ésus-Christ ",
+      "depois": " ”, sa chamb"
+     },
+     {
+      "sermao": "v33",
+      "tomo": 2,
+      "texto": "Notre-Seigneur",
+      "pos": 38243,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Seigneur",
+      "pagina_1883_pdf": 224,
+      "antes": "notre vie ? ",
+      "depois": " nous dit qu"
+     },
+     {
+      "sermao": "v34",
+      "tomo": 2,
+      "texto": "Notre-Seigneur",
+      "pos": 7308,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Seigneur",
+      "pagina_1883_pdf": 230,
+      "antes": "truite[^3]. ",
+      "depois": " Jésus-Chris"
+     },
+     {
+      "sermao": "v35",
+      "tomo": 2,
+      "texto": "Jésus-Christ",
+      "pos": 3001,
+      "classe": "sem_alinhar",
+      "partes_1883": "Jésus Christ,",
+      "pagina_1883_pdf": 250,
+      "antes": "de recevoir ",
+      "depois": ", ne travail"
+     },
+     {
+      "sermao": "v35",
+      "tomo": 2,
+      "texto": "Notre-Seigneur",
+      "pos": 19547,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Sei-gneur;",
+      "pagina_1883_pdf": 260,
+      "antes": "ompagnie de ",
+      "depois": " ; cette rel"
+     },
+     {
+      "sermao": "v36",
+      "tomo": 2,
+      "texto": "au-dedans",
+      "pos": 4816,
+      "classe": "sem_alinhar",
+      "partes_1883": "au dedans",
+      "pagina_1883_pdf": 275,
+      "antes": "ui se passe ",
+      "depois": " de nous. Au"
+     },
+     {
+      "sermao": "v37",
+      "tomo": 2,
+      "texto": "Notre-Seigneur",
+      "pos": 4623,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Seigneur",
+      "pagina_1883_pdf": 298,
+      "antes": " passion de ",
+      "depois": " Jésus-Chris"
+     },
+     {
+      "sermao": "v37",
+      "tomo": 2,
+      "texto": "Notre-Seigneur",
+      "pos": 5617,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Seigneur",
+      "pagina_1883_pdf": 299,
+      "antes": "is, conduit ",
+      "depois": " Jésus-Chris"
+     },
+     {
+      "sermao": "v37",
+      "tomo": 2,
+      "texto": "Notre-Seigneur",
+      "pos": 12727,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Seigneur",
+      "pagina_1883_pdf": 303,
+      "antes": "e ; puisque ",
+      "depois": " Jésus-Chris"
+     },
+     {
+      "sermao": "v37",
+      "tomo": 2,
+      "texto": "Notre-Seigneur",
+      "pos": 17549,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Seigneur",
+      "pagina_1883_pdf": 306,
+      "antes": " âme[^8]. ” ",
+      "depois": " disait aux "
+     },
+     {
+      "sermao": "v37",
+      "tomo": 2,
+      "texto": "Notre-Seigneur",
+      "pos": 18624,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Seigneur",
+      "pagina_1883_pdf": 306,
+      "antes": "une vision, ",
+      "depois": " assis sur u"
+     },
+     {
+      "sermao": "v37",
+      "tomo": 2,
+      "texto": "Notre-Seigneur",
+      "pos": 19080,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Seigneur",
+      "pagina_1883_pdf": 306,
+      "antes": "conde mort. ",
+      "depois": " nous dit qu"
+     },
+     {
+      "sermao": "v37",
+      "tomo": 2,
+      "texto": "tarderas-tu",
+      "pos": 28094,
+      "classe": "sem_alinhar",
+      "partes_1883": "tarderas, tu",
+      "pagina_1883_pdf": 311,
+      "antes": "ues à quand ",
+      "depois": " de te tourn"
+     },
+     {
+      "sermao": "v39",
+      "tomo": 2,
+      "texto": "moment-là",
+      "pos": 23167,
+      "classe": "sem_alinhar",
+      "partes_1883": "moment là",
+      "pagina_1883_pdf": 354,
+      "antes": "que dans ce ",
+      "depois": " où nous pou"
+     },
+     {
+      "sermao": "v40",
+      "tomo": 2,
+      "texto": "Notre-Seigneur",
+      "pos": 32565,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Seigneur",
+      "pagina_1883_pdf": 378,
+      "antes": "le plus. Si ",
+      "depois": " a été tenté"
+     },
+     {
+      "sermao": "v40",
+      "tomo": 2,
+      "texto": "demi-mort",
+      "pos": 35278,
+      "classe": "sem_alinhar",
+      "partes_1883": "demi mort;",
+      "pagina_1883_pdf": 379,
+      "antes": "ar terre, à ",
+      "depois": " ; ils l’emp"
+     },
+     {
+      "sermao": "v42",
+      "tomo": 2,
+      "texto": "Notre-Seigneur",
+      "pos": 30404,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Seigneur",
+      "pagina_1883_pdf": 421,
+      "antes": "",
+      "depois": " nous dit : "
+     },
+     {
+      "sermao": "v42",
+      "tomo": 2,
+      "texto": "Notre-Seigneur",
+      "pos": 30769,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Seigneur",
+      "pagina_1883_pdf": 422,
+      "antes": "? Personne. ",
+      "depois": " ne dit-il p"
+     },
+     {
+      "sermao": "v44",
+      "tomo": 2,
+      "texto": "Notre-Seigneur",
+      "pos": 25542,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Seigneur",
+      "pagina_1883_pdf": 461,
+      "antes": "ls prièrent ",
+      "depois": " Jésus-Chris"
+     },
+     {
+      "sermao": "v45",
+      "tomo": 3,
+      "texto": "Notre-Seigneur",
+      "pos": 32480,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Seigneur",
+      "pagina_1883_pdf": 27,
+      "antes": "ité[^30]. ” ",
+      "depois": " s’entretena"
+     },
+     {
+      "sermao": "v46",
+      "tomo": 3,
+      "texto": "jamais-le",
+      "pos": 2130,
+      "classe": "sem_alinhar",
+      "partes_1883": "jamais le",
+      "pagina_1883_pdf": 34,
+      "antes": " qui pourra ",
+      "depois": " comprendre "
+     },
+     {
+      "sermao": "v46",
+      "tomo": 3,
+      "texto": "Notre-Seigneur",
+      "pos": 5266,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Seigneur",
+      "pagina_1883_pdf": 36,
+      "antes": "t qu’il vit ",
+      "depois": " assis sur u"
+     },
+     {
+      "sermao": "v46",
+      "tomo": 3,
+      "texto": "Notre-Seigneur",
+      "pos": 5796,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Seigneur",
+      "pagina_1883_pdf": 36,
+      "antes": "en oraison, ",
+      "depois": " l’appela pa"
+     },
+     {
+      "sermao": "v46",
+      "tomo": 3,
+      "texto": "Nôtre-Seigneur",
+      "pos": 7252,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Sei-gneur",
+      "pagina_1883_pdf": 37,
+      "antes": "e jour[^6]. ",
+      "depois": " lui-même, q"
+     },
+     {
+      "sermao": "v46",
+      "tomo": 3,
+      "texto": "Notre-Seigneur",
+      "pos": 13272,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Seigneur",
+      "pagina_1883_pdf": 40,
+      "antes": " le ciel. ” ",
+      "depois": " dit un jour"
+     },
+     {
+      "sermao": "v46",
+      "tomo": 3,
+      "texto": "Notre-Seigneur",
+      "pos": 23765,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Seigneur,",
+      "pagina_1883_pdf": 46,
+      "antes": "rnée devant ",
+      "depois": ", l’appela “"
+     },
+     {
+      "sermao": "v46",
+      "tomo": 3,
+      "texto": "Notre-Seigneur",
+      "pos": 23806,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Seigneur,",
+      "pagina_1883_pdf": 46,
+      "antes": "n Maître. ” ",
+      "depois": " lui dit : “"
+     },
+     {
+      "sermao": "v47",
+      "tomo": 3,
+      "texto": "demi-mort",
+      "pos": 1428,
+      "classe": "sem_alinhar",
+      "partes_1883": "demi mort",
+      "pagina_1883_pdf": 58,
+      "antes": "aissèrent à ",
+      "depois": " sur la plac"
+     },
+     {
+      "sermao": "v47",
+      "tomo": 3,
+      "texto": "François-Xavier",
+      "pos": 36037,
+      "classe": "sem_alinhar",
+      "partes_1883": "François Xavier,",
+      "pagina_1883_pdf": 78,
+      "antes": "té de saint ",
+      "depois": ", qui quitta"
+     },
+     {
+      "sermao": "v48",
+      "tomo": 3,
+      "texto": "laissez-la",
+      "pos": 24350,
+      "classe": "sem_alinhar",
+      "partes_1883": "laissez là",
+      "pagina_1883_pdf": 93,
+      "antes": "ez offensé, ",
+      "depois": " votre offra"
+     },
+     {
+      "sermao": "v48",
+      "tomo": 3,
+      "texto": "personnes-là",
+      "pos": 29088,
+      "classe": "sem_alinhar",
+      "partes_1883": "personnes là",
+      "pagina_1883_pdf": 96,
+      "antes": "ent que ces ",
+      "depois": " ne sont pas"
+     },
+     {
+      "sermao": "v51",
+      "tomo": 3,
+      "texto": "Notre-Seigneur",
+      "pos": 3421,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Sei-gneur",
+      "pagina_1883_pdf": 150,
+      "antes": "angile, que ",
+      "depois": " Jésus-Chris"
+     },
+     {
+      "sermao": "v51",
+      "tomo": 3,
+      "texto": "Notre-Seigneur",
+      "pos": 30815,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Seigneur",
+      "pagina_1883_pdf": 165,
+      "antes": "jours[^15]. ",
+      "depois": " étant encor"
+     },
+     {
+      "sermao": "v52",
+      "tomo": 3,
+      "texto": "Notre-Seigneur",
+      "pos": 5468,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Seigneur",
+      "pagina_1883_pdf": 172,
+      "antes": "nt retirer. ",
+      "depois": " le trouvant"
+     },
+     {
+      "sermao": "v52",
+      "tomo": 3,
+      "texto": "Notre-Seigneur",
+      "pos": 6323,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Seigneur,",
+      "pagina_1883_pdf": 172,
+      "antes": "t un jour à ",
+      "depois": ", pourquoi a"
+     },
+     {
+      "sermao": "v52",
+      "tomo": 3,
+      "texto": "Notre-Seigneur",
+      "pos": 6568,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Seigneur",
+      "pagina_1883_pdf": 172,
+      "antes": " à présent. ",
+      "depois": " lui répondi"
+     },
+     {
+      "sermao": "v52",
+      "tomo": 3,
+      "texto": "Notre-Seigneur",
+      "pos": 7225,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Seigneur,",
+      "pagina_1883_pdf": 173,
+      "antes": "",
+      "depois": ", pour nous "
+     },
+     {
+      "sermao": "v54",
+      "tomo": 3,
+      "texto": "Notre-Seigneur",
+      "pos": 30584,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Sei-gneur",
+      "pagina_1883_pdf": 225,
+      "antes": "eu. Écoutez ",
+      "depois": " : “ En véri"
+     },
+     {
+      "sermao": "v55",
+      "tomo": 3,
+      "texto": "au-dessus",
+      "pos": 5703,
+      "classe": "sem_alinhar",
+      "partes_1883": "au dessus",
+      "pagina_1883_pdf": 232,
+      "antes": " pureté fut ",
+      "depois": " de celle de"
+     },
+     {
+      "sermao": "v55",
+      "tomo": 3,
+      "texto": "au-dessus",
+      "pos": 6188,
+      "classe": "sem_alinhar",
+      "partes_1883": "au dessus",
+      "pagina_1883_pdf": 232,
+      "antes": " nous élève ",
+      "depois": " de la créat"
+     },
+     {
+      "sermao": "v55",
+      "tomo": 3,
+      "texto": "au-dessus",
+      "pos": 8560,
+      "classe": "sem_alinhar",
+      "partes_1883": "au dessus",
+      "pagina_1883_pdf": 233,
+      "antes": "nous élever ",
+      "depois": " d’eux ! Tou"
+     },
+     {
+      "sermao": "v55",
+      "tomo": 3,
+      "texto": "au-dessus",
+      "pos": 19618,
+      "classe": "sem_alinhar",
+      "partes_1883": "au dessus",
+      "pagina_1883_pdf": 239,
+      "antes": " nous élève ",
+      "depois": " de nous-mêm"
+     },
+     {
+      "sermao": "v55",
+      "tomo": 3,
+      "texto": "au-dessus",
+      "pos": 28627,
+      "classe": "sem_alinhar",
+      "partes_1883": "au dessus",
+      "pagina_1883_pdf": 244,
+      "antes": "être tentés ",
+      "depois": " de nos forc"
+     },
+     {
+      "sermao": "v56",
+      "tomo": 3,
+      "texto": "verrez-auquel",
+      "pos": 13177,
+      "classe": "sem_alinhar",
+      "partes_1883": "ver-rez auquel",
+      "pagina_1883_pdf": 257,
+      "antes": "re, et vous ",
+      "depois": " des deux vo"
+     },
+     {
+      "sermao": "v56",
+      "tomo": 3,
+      "texto": "ont-fait",
+      "pos": 35266,
+      "classe": "sem_alinhar",
+      "partes_1883": "ont fait",
+      "pagina_1883_pdf": 269,
+      "antes": ", ce qu’ils ",
+      "depois": " pour mérite"
+     },
+     {
+      "sermao": "v57",
+      "tomo": 3,
+      "texto": "Mon-Dieu",
+      "pos": 9900,
+      "classe": "sem_alinhar",
+      "partes_1883": "Mon Dieu!",
+      "pagina_1883_pdf": 276,
+      "antes": "a vie[^11]. ",
+      "depois": " ! que cette"
+     },
+     {
+      "sermao": "v57",
+      "tomo": 3,
+      "texto": "sont-nombreux",
+      "pos": 13099,
+      "classe": "sem_alinhar",
+      "partes_1883": "sont nombreux",
+      "pagina_1883_pdf": 278,
+      "antes": "ise, qu’ils ",
+      "depois": " dans le mon"
+     },
+     {
+      "sermao": "v57",
+      "tomo": 3,
+      "texto": "et-dès",
+      "pos": 31078,
+      "classe": "sem_alinhar",
+      "partes_1883": "et dès",
+      "pagina_1883_pdf": 288,
+      "antes": "un passage, ",
+      "depois": " que les Isr"
+     },
+     {
+      "sermao": "v58",
+      "tomo": 3,
+      "texto": "Notre-Seigneur",
+      "pos": 25640,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Sei-gneur",
+      "pagina_1883_pdf": 307,
+      "antes": "mitation de ",
+      "depois": " Jésus-Chris"
+     },
+     {
+      "sermao": "v59",
+      "tomo": 3,
+      "texto": "au-contraire",
+      "pos": 29509,
+      "classe": "sem_alinhar",
+      "partes_1883": "au contraire,",
+      "pagina_1883_pdf": 330,
+      "antes": " son père ; ",
+      "depois": ", son père c"
+     },
+     {
+      "sermao": "v60",
+      "tomo": 3,
+      "texto": "connaissance-bien",
+      "pos": 13395,
+      "classe": "sem_alinhar",
+      "partes_1883": "connaissance bien",
+      "pagina_1883_pdf": 344,
+      "antes": "vons qu’une ",
+      "depois": " bornée de l"
+     },
+     {
+      "sermao": "v60",
+      "tomo": 3,
+      "texto": "même-temps",
+      "pos": 28601,
+      "classe": "sem_alinhar",
+      "partes_1883": "même temps,",
+      "pagina_1883_pdf": 352,
+      "antes": " ; mais, en ",
+      "depois": ", il lui rep"
+     },
+     {
+      "sermao": "v62",
+      "tomo": 3,
+      "texto": "Notre-Seigneur",
+      "pos": 27526,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Seigneur,",
+      "pagina_1883_pdf": 394,
+      "antes": "s eut vendu ",
+      "depois": ", se voyant "
+     },
+     {
+      "sermao": "v63",
+      "tomo": 3,
+      "texto": "Notre-Seigneur",
+      "pos": 22197,
+      "classe": "sem_alinhar",
+      "partes_1883": "Notre Seigneur",
+      "pagina_1883_pdf": 412,
+      "antes": "’assura que ",
+      "depois": " était prése"
+     }
+    ]
+   }
+  },
+  "estimativa_da_v16": "A V16 estimava 1 caso no tomo 1, 54 no tomo 2, 2 no tomo 3 e 17 nos inéditos, sem método guardado; o levantamento próprio achou 4, 72, 2 e 24 (os do tomo 1 incluem v12 «mal-embouché», indeterminado).",
+  "observacoes_de_onde_vieram": "As 17 observações (H081 a H097): 3 da busca «espacado» (v10, v22, v83; o quarto, v38, é da V24); 11 da busca «entre_palavras» que não são compostos nem inversões; v16 «la-sainte», v60 «croyez-peut-être» e v84 «seriez-damné» da leitura da lista de palavras com hífen (o OCR não as alinhou ou são inéditos). As outras 73 da busca «entre_palavras» são compostos e inversões que 1883 escreve com espaço: diferença ortográfica, fora do escopo (V11), sem mudança.",
+  "conferencia": "Cada caso dos tomos 1 a 3 (hifen, V24 e observações) visto na imagem de 1883: recorte das linhas em volta, com a palavra marcada, e a linha seguinte quando a palavra fecha a linha ou a página («folhas»). O OCR lê mal letras e itálico: decide a imagem."
+ },
+ "criterios": {
+  "tirar_hifen": "a imagem mostra a palavra inteira numa linha, ou partida só no fim da linha (V14, V16): o hífen do texto é de translineação",
+  "indeterminada": "a imagem não permite conclusão segura (o corte de 1883 cai no lugar do hífen de uma palavra que pode ser composta): o texto não muda (V14, V16)",
+  "v24": "as duas correções pontuais da V24; não autorizam normalização geral dos hífens",
+  "registrar": "caso visto fora do escopo e sem decisão que o cubra: o texto não muda (documento de 16/12/2026, seção 6)",
+  "registrar_inedito": "inédito, sem imagem de 1883: sem mudança (V16, V1; V19 para a epígrafe de v80)",
+  "regras": "Sem normalizar a ortografia: compostos e hífens lexicais ficam (V11, opção 1); as decisões da V21 (v21, v28, v42) ficam para a 1C3-06."
+ },
+ "resumo": {
+  "casos": 121,
+  "vistos_na_imagem": 95,
+  "por_grupo": {
+   "hifen": 78,
+   "v24": 2,
+   "observacao": 17,
+   "inedito": 24
+  },
+  "por_decisao": {
+   "tirar_hifen": 77,
+   "indeterminada": 1,
+   "v24": 2,
+   "registrar": 17,
+   "registrar_inedito": 24
+  },
+  "hifens_tirados_por_tomo": {
+   "1": 3,
+   "2": 72,
+   "3": 2
+  },
+  "por_grupo_e_decisao": {
+   "hifen/indeterminada": 1,
+   "hifen/tirar_hifen": 77,
+   "inedito/registrar_inedito": 24,
+   "observacao/registrar": 17,
+   "v24/v24": 2
+  },
+  "sermoes_alterados": 26,
+  "trocas": 79
+ },
+ "observacoes": [
+  {
+   "assunto": "hífens entre duas palavras e espaços junto ao hífen",
+   "texto": "H081 a H097 (15 nos tomos 1 a 3, vistos na imagem; 2 nos inéditos)",
+   "tratamento": "fora do escopo da 1C3-04 (hífen no meio da palavra) e da V24, que só cobre v13 e v38; sem decisão que os cubra, o texto não muda; registrados para o relatório final com a leitura de 1883"
+  },
+  {
+   "assunto": "compostos e inversões que 1883 imprime com espaço",
+   "texto": "«Notre-Seigneur», «au-devant», «au-dessus», «pensez-vous» e outros (levantamento «entre_palavras»)",
+   "tratamento": "diferença ortográfica (V11, opção 1: sem normalizar a ortografia nem restaurar ou tirar hífens lexicais): fora do escopo, sem mudança"
+  },
+  {
+   "assunto": "v80 «Sain-Esprit»",
+   "texto": "«Sain-Esprit» (inédito)",
+   "tratamento": "letra a menos, não hífen: fora do escopo da 1C3-04; sem mudança; registrado para o relatório final"
+  }
+ ],
+ "decisoes": [
+  {
+   "id": "H001",
+   "sermao": "v11",
+   "tomo": 1,
+   "grupo": "hifen",
+   "antes": "ions pas le ",
+   "texto": "bon-heur",
+   "depois": " de le conna",
+   "novo": "bonheur",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "244",
+   "leitura_1883": "bonheur",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H002",
+   "sermao": "v12",
+   "tomo": 1,
+   "grupo": "hifen",
+   "antes": "ou ce vieux ",
+   "texto": "mal-embouché",
+   "depois": " qui n’a que",
+   "novo": "mal-embouché",
+   "decisao": "indeterminada",
+   "pagina_1883_pdf": "267/268",
+   "leitura_1883": "mal-|embouché",
+   "evidencia": "em 1883 «mal-» fecha a última linha da p. 267 e «embouché» abre a p. 268: o corte cai no lugar do hífen e a imagem não mostra se o hífen é da palavra ou da translineação; o texto não muda (V14, V16)"
+  },
+  {
+   "id": "H003",
+   "sermao": "v16",
+   "tomo": 1,
+   "grupo": "hifen",
+   "antes": "nts jours d’",
+   "texto": "in-dulgences",
+   "depois": " pour ceux q",
+   "novo": "indulgences",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "330",
+   "leitura_1883": "in-|dulgences",
+   "evidencia": "em 1883 a palavra está partida só no fim da linha (in-|dulgences); o hífen do texto é de translineação"
+  },
+  {
+   "id": "H004",
+   "sermao": "v19",
+   "tomo": 1,
+   "grupo": "hifen",
+   "antes": "vécu dans l’",
+   "texto": "es-pérance",
+   "depois": " qu’un jour ",
+   "novo": "espérance",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "367",
+   "leitura_1883": "es-|pérance",
+   "evidencia": "em 1883 a palavra está partida só no fim da linha (es-|pérance); o hífen do texto é de translineação"
+  },
+  {
+   "id": "H005",
+   "sermao": "v23",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "s ce moment ",
+   "texto": "pré-cieux",
+   "depois": ", ou il tour",
+   "novo": "précieux",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "10",
+   "leitura_1883": "précieux",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H006",
+   "sermao": "v23",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "es tenu là. ",
+   "texto": "Pour-quoi",
+   "depois": " cela ? C’es",
+   "novo": "Pourquoi",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "11",
+   "leitura_1883": "Pourquoi",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H007",
+   "sermao": "v23",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": " suite ; ne ",
+   "texto": "cher-chera-t-il",
+   "depois": " pas la mani",
+   "novo": "cherchera-t-il",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "14",
+   "leitura_1883": "cherchera-t-il",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H008",
+   "sermao": "v23",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": " qui semble ",
+   "texto": "ra-conter",
+   "depois": " une histoir",
+   "novo": "raconter",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "16",
+   "leitura_1883": "ra-|conter",
+   "evidencia": "em 1883 a palavra está partida só no fim da linha (ra-|conter); o hífen do texto é de translineação"
+  },
+  {
+   "id": "H009",
+   "sermao": "v24",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "enfants, de ",
+   "texto": "per-sévérer",
+   "depois": " ! Ah ! non,",
+   "novo": "persévérer",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "27",
+   "leitura_1883": "persévérer",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H010",
+   "sermao": "v24",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "u même pour ",
+   "texto": "ré-gner",
+   "depois": " sur son peu",
+   "novo": "régner",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "31",
+   "leitura_1883": "ré-|gner",
+   "evidencia": "em 1883 a palavra está partida só no fim da linha (ré-|gner); o hífen do texto é de translineação"
+  },
+  {
+   "id": "H011",
+   "sermao": "v24",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "es les plus ",
+   "texto": "hon-teux",
+   "depois": " et les plus",
+   "novo": "honteux",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "35",
+   "leitura_1883": "hon-|teux",
+   "evidencia": "em 1883 a palavra está partida só no fim da linha (hon-|teux); o hífen do texto é de translineação"
+  },
+  {
+   "id": "H012",
+   "sermao": "v24",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": " M.F., non, ",
+   "texto": "ja-mais",
+   "depois": " vous ne per",
+   "novo": "jamais",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "39",
+   "leitura_1883": "jamais",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H013",
+   "sermao": "v25",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "-ce que les ",
+   "texto": "phari-siens",
+   "depois": " le persécut",
+   "novo": "pharisiens",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "57",
+   "leitura_1883": "pharisiens",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H014",
+   "sermao": "v25",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "fert pour l’",
+   "texto": "a-mour",
+   "depois": " de toi. N’e",
+   "novo": "amour",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "59",
+   "leitura_1883": "amour",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H015",
+   "sermao": "v26",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "f couronnes ",
+   "texto": "des-cendre",
+   "depois": " du ciel, un",
+   "novo": "descendre",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "83",
+   "leitura_1883": "descendre",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H016",
+   "sermao": "v28",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "e qu’ils en ",
+   "texto": "ou-blient",
+   "depois": " qu’ils exis",
+   "novo": "oublient",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "112",
+   "leitura_1883": "oublient",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H017",
+   "sermao": "v28",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "se pas même ",
+   "texto": "entrepren-dre",
+   "depois": " ! – Vous n’",
+   "novo": "entreprendre",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "120",
+   "leitura_1883": "entreprendre",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H018",
+   "sermao": "v28",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "près, et se ",
+   "texto": "dé-vorent",
+   "depois": " les uns et ",
+   "novo": "dévorent",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "123",
+   "leitura_1883": "dévorent",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H019",
+   "sermao": "v28",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": " moi, je ne ",
+   "texto": "vou-drais",
+   "depois": " rien souffr",
+   "novo": "voudrais",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "124",
+   "leitura_1883": "vou-|drais",
+   "evidencia": "em 1883 a palavra está partida só no fim da linha (vou-|drais); o hífen do texto é de translineação"
+  },
+  {
+   "id": "H020",
+   "sermao": "v29",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "ciences des ",
+   "texto": "pro-phètes",
+   "depois": ", toutes les",
+   "novo": "prophètes",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "133",
+   "leitura_1883": "prophètes",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H021",
+   "sermao": "v29",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "cœur, et le ",
+   "texto": "fe-raient",
+   "depois": " mourir. Mai",
+   "novo": "feraient",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "134",
+   "leitura_1883": "feraient",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H022",
+   "sermao": "v29",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "oi, la même ",
+   "texto": "con-fiance",
+   "depois": ", nous obtie",
+   "novo": "confiance",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "138",
+   "leitura_1883": "confiance",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H023",
+   "sermao": "v30",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": ", elle nous ",
+   "texto": "repré-sente",
+   "depois": " la corde qu",
+   "novo": "représente",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "149",
+   "leitura_1883": "re|présente",
+   "evidencia": "em 1883 «re» fecha a linha, sem hífen visível, e «présente» abre a seguinte: a palavra «représente» partida só no fim da linha; o hífen do texto, noutro lugar, não está na imagem"
+  },
+  {
+   "id": "H024",
+   "sermao": "v30",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": " du temple, ",
+   "texto": "bais-sant",
+   "depois": " les yeux co",
+   "novo": "baissant",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "156",
+   "leitura_1883": "bais-|sant",
+   "evidencia": "em 1883 a palavra está partida só no fim da linha (bais-|sant); o hífen do texto é de translineação"
+  },
+  {
+   "id": "H025",
+   "sermao": "v30",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": " avait bien ",
+   "texto": "recom-mandé",
+   "depois": " de ne jamai",
+   "novo": "recommandé",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "159",
+   "leitura_1883": "recommandé",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H026",
+   "sermao": "v30",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "de démons l’",
+   "texto": "ac-compagnaient",
+   "depois": " ; mais, apr",
+   "novo": "accompagnaient",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "164",
+   "leitura_1883": "accompagnaient",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H027",
+   "sermao": "v30",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "e bonheur d’",
+   "texto": "en-tendre",
+   "depois": " la (sainte ",
+   "novo": "entendre",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "167",
+   "leitura_1883": "entendre",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H028",
+   "sermao": "v30",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "ouvelons le ",
+   "texto": "sou-venir",
+   "depois": " des souffra",
+   "novo": "souvenir",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "168",
+   "leitura_1883": "souvenir",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H029",
+   "sermao": "v31",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "it osé vous ",
+   "texto": "con-damner",
+   "depois": " ? “ Ah ! Se",
+   "novo": "condamner",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "181",
+   "leitura_1883": "condamner",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H030",
+   "sermao": "v31",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "eu ; il lui ",
+   "texto": "sem-ble",
+   "depois": " que rien ne",
+   "novo": "semble",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "185",
+   "leitura_1883": "semble",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H031",
+   "sermao": "v31",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "ables, nous ",
+   "texto": "som-mes",
+   "depois": " sûrs de not",
+   "novo": "sommes",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "186",
+   "leitura_1883": "sommes",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H032",
+   "sermao": "v31",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": " pleurer de ",
+   "texto": "recon-naissance",
+   "depois": ". Nous en av",
+   "novo": "reconnaissance",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "188",
+   "leitura_1883": "recon-|naissance",
+   "evidencia": "em 1883 a palavra está partida só no fim da linha (recon-|naissance); o hífen do texto é de translineação"
+  },
+  {
+   "id": "H033",
+   "sermao": "v32",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "e et que je ",
+   "texto": "retour-nasse",
+   "depois": " à vous par ",
+   "novo": "retournasse",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "192",
+   "leitura_1883": "retournasse",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H034",
+   "sermao": "v32",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "nt tous ses ",
+   "texto": "dérègle-ments",
+   "depois": " passés.",
+   "novo": "dérèglements",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "195",
+   "leitura_1883": "dérèglements",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H035",
+   "sermao": "v33",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "sespoir ? J’",
+   "texto": "ac-cuserai",
+   "depois": " devant vous",
+   "novo": "accuserai",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "206",
+   "leitura_1883": "accuserai",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H036",
+   "sermao": "v33",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "dres. Mais, ",
+   "texto": "quel-que",
+   "depois": " temps après",
+   "novo": "quelque",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "208",
+   "leitura_1883": "quelque",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H037",
+   "sermao": "v34",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "ête et de l’",
+   "texto": "as-sommer",
+   "depois": ", afin d’ôte",
+   "novo": "assommer",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "230",
+   "leitura_1883": "assommer",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H038",
+   "sermao": "v34",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "rsonnes qui ",
+   "texto": "con-naissent",
+   "depois": " l’état de l",
+   "novo": "connaissent",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "233",
+   "leitura_1883": "con-|naissent",
+   "evidencia": "em 1883 a palavra está partida só no fim da linha (con-|naissent); o hífen do texto é de translineação"
+  },
+  {
+   "id": "H039",
+   "sermao": "v34",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "vêque, en l’",
+   "texto": "accu-sant",
+   "depois": " des crimes ",
+   "novo": "accusant",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "234",
+   "leitura_1883": "accu-|sant",
+   "evidencia": "em 1883 a palavra está partida só no fim da linha (accu-|sant); o hífen do texto é de translineação"
+  },
+  {
+   "id": "H040",
+   "sermao": "v34",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "x, colères, ",
+   "texto": "empor-tés",
+   "depois": ", fornicateu",
+   "novo": "emportés",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "244",
+   "leitura_1883": "em-|portés",
+   "evidencia": "em 1883 a palavra está partida só no fim da linha (em-|portés); o hífen do texto é de translineação"
+  },
+  {
+   "id": "H041",
+   "sermao": "v34",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "st un péché ",
+   "texto": "mor-tel",
+   "depois": ", si l’on so",
+   "novo": "mortel",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "246",
+   "leitura_1883": "mor-|tel",
+   "evidencia": "em 1883 a palavra está partida só no fim da linha (mor-|tel); o hífen do texto é de translineação"
+  },
+  {
+   "id": "H042",
+   "sermao": "v35",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "ns qu’il en ",
+   "texto": "des-cende",
+   "depois": " rien dans l",
+   "novo": "descende",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "262",
+   "leitura_1883": "des-|cende",
+   "evidencia": "em 1883 a palavra está partida só no fim da linha (des-|cende); o hífen do texto é de translineação"
+  },
+  {
+   "id": "H043",
+   "sermao": "v35",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "eigneur les ",
+   "texto": "puni-rait",
+   "depois": ". Dans les c",
+   "novo": "punirait",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "263",
+   "leitura_1883": "punirait",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H044",
+   "sermao": "v37",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "onde que la ",
+   "texto": "dupli-cité",
+   "depois": " et le menso",
+   "novo": "duplicité",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "296/297",
+   "leitura_1883": "dupli-|cité",
+   "evidencia": "em 1883 a palavra está partida só no fim da linha (dupli-|cité); o hífen do texto é de translineação"
+  },
+  {
+   "id": "H045",
+   "sermao": "v37",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": " plaisir au ",
+   "texto": "pro-chain",
+   "depois": " : ce qui ar",
+   "novo": "prochain",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "297",
+   "leitura_1883": "prochain",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H046",
+   "sermao": "v37",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": " vous ne la ",
+   "texto": "con-naissez",
+   "depois": " pas. Je sai",
+   "novo": "connaissez",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "302/303",
+   "leitura_1883": "con-|naissez",
+   "evidencia": "em 1883 a palavra está partida só no fim da linha (con-|naissez); o hífen do texto é de translineação"
+  },
+  {
+   "id": "H047",
+   "sermao": "v37",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "de ceux qui ",
+   "texto": "fe-raient",
+   "depois": " comme ce sa",
+   "novo": "feraient",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "310",
+   "leitura_1883": "fe-|raient",
+   "evidencia": "em 1883 a palavra está partida só no fim da linha (fe-|raient); o hífen do texto é de translineação"
+  },
+  {
+   "id": "H048",
+   "sermao": "v38",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": " pas d’être ",
+   "texto": "dam-nés",
+   "depois": ". Écoutez sa",
+   "novo": "damnés",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "319",
+   "leitura_1883": "damnés",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H049",
+   "sermao": "v38",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "s les sales ",
+   "texto": "pen-sées",
+   "depois": " d’impureté ",
+   "novo": "pensées",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "320",
+   "leitura_1883": "pen-|sées",
+   "evidencia": "em 1883 a palavra está partida só no fim da linha (pen-|sées); o hífen do texto é de translineação"
+  },
+  {
+   "id": "H050",
+   "sermao": "v38",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "me, vous ne ",
+   "texto": "laisse-rez",
+   "depois": " pas d’être ",
+   "novo": "laisserez",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "320",
+   "leitura_1883": "lais-|serez",
+   "evidencia": "em 1883 a palavra está partida só no fim da linha (lais-|serez); o hífen do texto é de translineação"
+  },
+  {
+   "id": "H051",
+   "sermao": "v38",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "ù elle peut ",
+   "texto": "réflé-chir",
+   "depois": " et verser d",
+   "novo": "réfléchir",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "326",
+   "leitura_1883": "réfléchir",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H052",
+   "sermao": "v38",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "s vous sont ",
+   "texto": "par-donnés",
+   "depois": ", ne pleurez",
+   "novo": "pardonnés",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "328",
+   "leitura_1883": "pardonnés",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H053",
+   "sermao": "v38",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": " une vérité ",
+   "texto": "expres-sément",
+   "depois": " marquée dan",
+   "novo": "expressément",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "337",
+   "leitura_1883": "expressément",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H054",
+   "sermao": "v39",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": ": “ Hélas ! ",
+   "texto": "mal-heureux",
+   "depois": ", que vais-j",
+   "novo": "malheureux",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "347",
+   "leitura_1883": "malheureux",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H055",
+   "sermao": "v40",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "bondance en ",
+   "texto": "appro-chant",
+   "depois": " de cette vi",
+   "novo": "approchant",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "360",
+   "leitura_1883": "approchant",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H056",
+   "sermao": "v40",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "é et à leur ",
+   "texto": "ressem-blance",
+   "depois": ". Un esprit,",
+   "novo": "ressemblance",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "362",
+   "leitura_1883": "ressem-|blance",
+   "evidencia": "em 1883 a palavra está partida só no fim da linha (ressem-|blance); o hífen do texto é de translineação"
+  },
+  {
+   "id": "H057",
+   "sermao": "v40",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "a colère du ",
+   "texto": "Sei-gneur",
+   "depois": " est allumée",
+   "novo": "Seigneur",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "366",
+   "leitura_1883": "Seigneur",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H058",
+   "sermao": "v40",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "és dans vos ",
+   "texto": "lar-mes",
+   "depois": "[^3]. ” Comp",
+   "novo": "larmes",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "366",
+   "leitura_1883": "larmes",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H059",
+   "sermao": "v40",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": " larmes par ",
+   "texto": "tor-rents",
+   "depois": ". Le père vi",
+   "novo": "torrents",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "369",
+   "leitura_1883": "tor-|rents",
+   "evidencia": "em 1883 a palavra está partida só no fim da linha (tor-|rents); o hífen do texto é de translineação"
+  },
+  {
+   "id": "H060",
+   "sermao": "v41",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "ne espèce d’",
+   "texto": "as-saisonnement",
+   "depois": " qui trouve ",
+   "novo": "assaisonnement",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "391",
+   "leitura_1883": "assaisonne-|ment",
+   "evidencia": "em 1883 a palavra está partida só no fim da linha (assaisonne-|ment); o hífen do texto é de translineação"
+  },
+  {
+   "id": "H061",
+   "sermao": "v41",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "ant, vous n’",
+   "texto": "en-trerez",
+   "depois": " jamais dans",
+   "novo": "entrerez",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "399",
+   "leitura_1883": "en-|trerez",
+   "evidencia": "em 1883 a palavra está partida só no fim da linha (en-|trerez); o hífen do texto é de translineação"
+  },
+  {
+   "id": "H062",
+   "sermao": "v41",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "es sortes d’",
+   "texto": "impu-retés",
+   "depois": ", il portait",
+   "novo": "impuretés",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "402",
+   "leitura_1883": "impuretés",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H063",
+   "sermao": "v42",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": ", nous nous ",
+   "texto": "trom-pons",
+   "depois": " en jugeant ",
+   "novo": "trompons",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "411",
+   "leitura_1883": "trom-|pons",
+   "evidencia": "em 1883 a palavra está partida só no fim da linha (trom-|pons); o hífen do texto é de translineação"
+  },
+  {
+   "id": "H064",
+   "sermao": "v42",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": " avec votre ",
+   "texto": "préci-pitation",
+   "depois": " de juger ma",
+   "novo": "précipitation",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "417",
+   "leitura_1883": "pré-|cipitation",
+   "evidencia": "em 1883 a palavra está partida só no fim da linha (pré-|cipitation); o hífen do texto é de translineação"
+  },
+  {
+   "id": "H065",
+   "sermao": "v42",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "elui de) ce ",
+   "texto": "pha-risien",
+   "depois": ", qui n’étai",
+   "novo": "pharisien",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "421",
+   "leitura_1883": "pharisien",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H066",
+   "sermao": "v42",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "ent simples ",
+   "texto": "par-ticuliers",
+   "depois": " : mon Dieu,",
+   "novo": "particuliers",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "423/424",
+   "leitura_1883": "par-|ticuliers",
+   "evidencia": "em 1883 a palavra está partida só no fim da linha (par-|ticuliers); o hífen do texto é de translineação"
+  },
+  {
+   "id": "H067",
+   "sermao": "v42",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "putation du ",
+   "texto": "pro-chain",
+   "depois": "[^17].",
+   "novo": "prochain",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "426",
+   "leitura_1883": "prochain",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H068",
+   "sermao": "v43",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "t et dit le ",
+   "texto": "pro-chain",
+   "depois": " : voilà de ",
+   "novo": "prochain",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "427",
+   "leitura_1883": "prochain",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H069",
+   "sermao": "v43",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "ue, presque ",
+   "texto": "tou-jours",
+   "depois": ", nous nous ",
+   "novo": "toujours",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "430",
+   "leitura_1883": "toujours",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H070",
+   "sermao": "v43",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "eues, elles ",
+   "texto": "empoison-neront",
+   "depois": " toutes vos ",
+   "novo": "empoisonneront",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "431",
+   "leitura_1883": "empoi-|sonneront",
+   "evidencia": "em 1883 a palavra está partida só no fim da linha (empoi-|sonneront); o hífen do texto é de translineação"
+  },
+  {
+   "id": "H071",
+   "sermao": "v43",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": " combien de ",
+   "texto": "per-sonnes",
+   "depois": " : tout cela",
+   "novo": "personnes",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "439",
+   "leitura_1883": "per-|sonnes",
+   "evidencia": "em 1883 a palavra está partida só no fim da linha (per-|sonnes); o hífen do texto é de translineação"
+  },
+  {
+   "id": "H072",
+   "sermao": "v43",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "ir médit du ",
+   "texto": "pro-chain",
+   "depois": ", mais on ne",
+   "novo": "prochain",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "439",
+   "leitura_1883": "pro-|chain",
+   "evidencia": "em 1883 a palavra está partida só no fim da linha (pro-|chain); o hífen do texto é de translineação"
+  },
+  {
+   "id": "H073",
+   "sermao": "v43",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "vous ferait ",
+   "texto": "gé-mir",
+   "depois": " de compassi",
+   "novo": "gémir",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "442",
+   "leitura_1883": "gé-|mir",
+   "evidencia": "em 1883 a palavra está partida só no fim da linha (gé-|mir); o hífen do texto é de translineação"
+  },
+  {
+   "id": "H074",
+   "sermao": "v43",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "rmit que ce ",
+   "texto": "mal-heureux",
+   "depois": " périt par l",
+   "novo": "malheureux",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "443",
+   "leitura_1883": "malheureux",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H075",
+   "sermao": "v43",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "l’on est un ",
+   "texto": "men-teur",
+   "depois": " ; cependant",
+   "novo": "menteur",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "445",
+   "leitura_1883": "menteur",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H076",
+   "sermao": "v44",
+   "tomo": 2,
+   "grupo": "hifen",
+   "antes": "sque dans l’",
+   "texto": "im-possibilité",
+   "depois": " de rentrer ",
+   "novo": "impossibilité",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "457",
+   "leitura_1883": "impossibilité",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H077",
+   "sermao": "v62",
+   "tomo": 3,
+   "grupo": "hifen",
+   "antes": "our vous en ",
+   "texto": "con-vaincre",
+   "depois": ", M.F., je v",
+   "novo": "convaincre",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "379",
+   "leitura_1883": "convaincre",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H078",
+   "sermao": "v63",
+   "tomo": 3,
+   "grupo": "hifen",
+   "antes": "r entrer en ",
+   "texto": "posses-sion",
+   "depois": " de toutes s",
+   "novo": "possession",
+   "decisao": "tirar_hifen",
+   "pagina_1883_pdf": "416",
+   "leitura_1883": "possession",
+   "evidencia": "em 1883 a palavra está inteira, sem hífen, numa linha só"
+  },
+  {
+   "id": "H079",
+   "sermao": "v13",
+   "tomo": 1,
+   "grupo": "v24",
+   "antes": "le bon Dieu ",
+   "texto": "lui : même",
+   "depois": " qui a comme",
+   "novo": "lui-même",
+   "decisao": "v24",
+   "pagina_1883_pdf": "284",
+   "leitura_1883": "lui-même",
+   "evidencia": "V24: 1883 «lui-même» (confirmado na imagem); correção de sinal e espaçamento, não lexical"
+  },
+  {
+   "id": "H080",
+   "sermao": "v38",
+   "tomo": 2,
+   "grupo": "v24",
+   "antes": "ns fruits ; ",
+   "texto": "coupez -le",
+   "depois": " et jetez-le",
+   "novo": "coupez-le",
+   "decisao": "v24",
+   "pagina_1883_pdf": "340",
+   "leitura_1883": "coupez-le",
+   "evidencia": "V24: 1883 «coupez-le» (confirmado na imagem); só sai o espaço antes do hífen"
+  },
+  {
+   "id": "H081",
+   "sermao": "v09",
+   "tomo": 1,
+   "grupo": "observacao",
+   "antes": " qu’il peut ",
+   "texto": "pour-les",
+   "depois": " rendre indi",
+   "novo": "pour-les",
+   "decisao": "registrar",
+   "pagina_1883_pdf": "200",
+   "leitura_1883": "pour|les",
+   "evidencia": "hífen entre duas palavras; 1883 «pour|les». Fora do escopo da 1C3-04 (hífen no meio da palavra) e da V24, que só cobre v13 e v38: sem decisão que o cubra, o texto não muda; registrado para o relatório final"
+  },
+  {
+   "id": "H082",
+   "sermao": "v10",
+   "tomo": 1,
+   "grupo": "observacao",
+   "antes": " différence ",
+   "texto": "mettez-vous- entre",
+   "depois": " l’église et",
+   "novo": "mettez-vous- entre",
+   "decisao": "registrar",
+   "pagina_1883_pdf": "217",
+   "leitura_1883": "mettez-vous entre",
+   "evidencia": "espaço junto ao hífen; 1883 «mettez-vous entre». Fora do escopo da 1C3-04 (hífen no meio da palavra) e da V24, que só cobre v13 e v38: sem decisão que o cubra, o texto não muda; registrado para o relatório final"
+  },
+  {
+   "id": "H083",
+   "sermao": "v16",
+   "tomo": 1,
+   "grupo": "observacao",
+   "antes": "-Christ, de ",
+   "texto": "la-sainte",
+   "depois": " Vierge et d",
+   "novo": "la-sainte",
+   "decisao": "registrar",
+   "pagina_1883_pdf": "323",
+   "leitura_1883": "de la sainte Vierge",
+   "evidencia": "hífen entre duas palavras; 1883 «de la sainte Vierge». Fora do escopo da 1C3-04 (hífen no meio da palavra) e da V24, que só cobre v13 e v38: sem decisão que o cubra, o texto não muda; registrado para o relatório final"
+  },
+  {
+   "id": "H084",
+   "sermao": "v20",
+   "tomo": 1,
+   "grupo": "observacao",
+   "antes": "trition ! Ô ",
+   "texto": "mon-Dieu",
+   "depois": " ! que de ch",
+   "novo": "mon-Dieu",
+   "decisao": "registrar",
+   "pagina_1883_pdf": "373",
+   "leitura_1883": "O mon Dieu !",
+   "evidencia": "hífen entre duas palavras; 1883 «O mon Dieu !». Fora do escopo da 1C3-04 (hífen no meio da palavra) e da V24, que só cobre v13 e v38: sem decisão que o cubra, o texto não muda; registrado para o relatório final"
+  },
+  {
+   "id": "H085",
+   "sermao": "v22",
+   "tomo": 1,
+   "grupo": "observacao",
+   "antes": ", et vivons ",
+   "texto": "nous- même",
+   "depois": " de sa grâce",
+   "novo": "nous- même",
+   "decisao": "registrar",
+   "pagina_1883_pdf": "424",
+   "leitura_1883": "nous-|même",
+   "evidencia": "espaço junto ao hífen; 1883 «nous-|même». Fora do escopo da 1C3-04 (hífen no meio da palavra) e da V24, que só cobre v13 e v38: sem decisão que o cubra, o texto não muda; registrado para o relatório final"
+  },
+  {
+   "id": "H086",
+   "sermao": "v46",
+   "tomo": 3,
+   "grupo": "observacao",
+   "antes": " qui pourra ",
+   "texto": "jamais-le",
+   "depois": " comprendre ",
+   "novo": "jamais-le",
+   "decisao": "registrar",
+   "pagina_1883_pdf": "34",
+   "leitura_1883": "jamais le",
+   "evidencia": "hífen entre duas palavras; 1883 «jamais le». Fora do escopo da 1C3-04 (hífen no meio da palavra) e da V24, que só cobre v13 e v38: sem decisão que o cubra, o texto não muda; registrado para o relatório final"
+  },
+  {
+   "id": "H087",
+   "sermao": "v56",
+   "tomo": 3,
+   "grupo": "observacao",
+   "antes": "re, et vous ",
+   "texto": "verrez-auquel",
+   "depois": " des deux vo",
+   "novo": "verrez-auquel",
+   "decisao": "registrar",
+   "pagina_1883_pdf": "257",
+   "leitura_1883": "ver-|rez auquel",
+   "evidencia": "hífen entre duas palavras; 1883 «ver-|rez auquel». Fora do escopo da 1C3-04 (hífen no meio da palavra) e da V24, que só cobre v13 e v38: sem decisão que o cubra, o texto não muda; registrado para o relatório final"
+  },
+  {
+   "id": "H088",
+   "sermao": "v56",
+   "tomo": 3,
+   "grupo": "observacao",
+   "antes": ", ce qu’ils ",
+   "texto": "ont-fait",
+   "depois": " pour mérite",
+   "novo": "ont-fait",
+   "decisao": "registrar",
+   "pagina_1883_pdf": "269",
+   "leitura_1883": "ont fait",
+   "evidencia": "hífen entre duas palavras; 1883 «ont fait». Fora do escopo da 1C3-04 (hífen no meio da palavra) e da V24, que só cobre v13 e v38: sem decisão que o cubra, o texto não muda; registrado para o relatório final"
+  },
+  {
+   "id": "H089",
+   "sermao": "v57",
+   "tomo": 3,
+   "grupo": "observacao",
+   "antes": "a vie[^11]. ",
+   "texto": "Mon-Dieu",
+   "depois": " ! que cette",
+   "novo": "Mon-Dieu",
+   "decisao": "registrar",
+   "pagina_1883_pdf": "276",
+   "leitura_1883": "Mon Dieu !",
+   "evidencia": "hífen entre duas palavras; 1883 «Mon Dieu !». Fora do escopo da 1C3-04 (hífen no meio da palavra) e da V24, que só cobre v13 e v38: sem decisão que o cubra, o texto não muda; registrado para o relatório final"
+  },
+  {
+   "id": "H090",
+   "sermao": "v57",
+   "tomo": 3,
+   "grupo": "observacao",
+   "antes": "ise, qu’ils ",
+   "texto": "sont-nombreux",
+   "depois": " dans le mon",
+   "novo": "sont-nombreux",
+   "decisao": "registrar",
+   "pagina_1883_pdf": "278",
+   "leitura_1883": "sont nombreux",
+   "evidencia": "hífen entre duas palavras; 1883 «sont nombreux». Fora do escopo da 1C3-04 (hífen no meio da palavra) e da V24, que só cobre v13 e v38: sem decisão que o cubra, o texto não muda; registrado para o relatório final"
+  },
+  {
+   "id": "H091",
+   "sermao": "v57",
+   "tomo": 3,
+   "grupo": "observacao",
+   "antes": "un passage, ",
+   "texto": "et-dès",
+   "depois": " que les Isr",
+   "novo": "et-dès",
+   "decisao": "registrar",
+   "pagina_1883_pdf": "288",
+   "leitura_1883": "et dès",
+   "evidencia": "hífen entre duas palavras; 1883 «et dès». Fora do escopo da 1C3-04 (hífen no meio da palavra) e da V24, que só cobre v13 e v38: sem decisão que o cubra, o texto não muda; registrado para o relatório final"
+  },
+  {
+   "id": "H092",
+   "sermao": "v59",
+   "tomo": 3,
+   "grupo": "observacao",
+   "antes": " son père ; ",
+   "texto": "au-contraire",
+   "depois": ", son père c",
+   "novo": "au-contraire",
+   "decisao": "registrar",
+   "pagina_1883_pdf": "330",
+   "leitura_1883": "au contraire",
+   "evidencia": "hífen entre duas palavras; 1883 «au contraire». Fora do escopo da 1C3-04 (hífen no meio da palavra) e da V24, que só cobre v13 e v38: sem decisão que o cubra, o texto não muda; registrado para o relatório final"
+  },
+  {
+   "id": "H093",
+   "sermao": "v60",
+   "tomo": 3,
+   "grupo": "observacao",
+   "antes": "ie : “ Vous ",
+   "texto": "croyez-peut-être",
+   "depois": " me faire pe",
+   "novo": "croyez-peut-être",
+   "decisao": "registrar",
+   "pagina_1883_pdf": "340",
+   "leitura_1883": "croyez|peut-être",
+   "evidencia": "hífen entre duas palavras; 1883 «croyez|peut-être». Fora do escopo da 1C3-04 (hífen no meio da palavra) e da V24, que só cobre v13 e v38: sem decisão que o cubra, o texto não muda; registrado para o relatório final"
+  },
+  {
+   "id": "H094",
+   "sermao": "v60",
+   "tomo": 3,
+   "grupo": "observacao",
+   "antes": "vons qu’une ",
+   "texto": "connaissance-bien",
+   "depois": " bornée de l",
+   "novo": "connaissance-bien",
+   "decisao": "registrar",
+   "pagina_1883_pdf": "344",
+   "leitura_1883": "connaissance bien",
+   "evidencia": "hífen entre duas palavras; 1883 «connaissance bien». Fora do escopo da 1C3-04 (hífen no meio da palavra) e da V24, que só cobre v13 e v38: sem decisão que o cubra, o texto não muda; registrado para o relatório final"
+  },
+  {
+   "id": "H095",
+   "sermao": "v60",
+   "tomo": 3,
+   "grupo": "observacao",
+   "antes": " ; mais, en ",
+   "texto": "même-temps",
+   "depois": ", il lui rep",
+   "novo": "même-temps",
+   "decisao": "registrar",
+   "pagina_1883_pdf": "352",
+   "leitura_1883": "même temps",
+   "evidencia": "hífen entre duas palavras; 1883 «même temps». Fora do escopo da 1C3-04 (hífen no meio da palavra) e da V24, que só cobre v13 e v38: sem decisão que o cubra, o texto não muda; registrado para o relatório final"
+  },
+  {
+   "id": "H096",
+   "sermao": "v83",
+   "tomo": 4,
+   "grupo": "observacao",
+   "antes": "son temple, ",
+   "texto": "Jésus- Christ",
+   "depois": " prévoyait s",
+   "novo": "Jésus- Christ",
+   "decisao": "registrar",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "inédito (sem 1883, V1): espaço junto ao hífen; fora do escopo da 1C3-04 e da V24; registrado sem mudança"
+  },
+  {
+   "id": "H097",
+   "sermao": "v84",
+   "tomo": 4,
+   "grupo": "observacao",
+   "antes": " état, vous ",
+   "texto": "seriez-damné",
+   "depois": ". Eh bien ! ",
+   "novo": "seriez-damné",
+   "decisao": "registrar",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "inédito (sem 1883, V1): hífen entre duas palavras; fora do escopo da 1C3-04; registrado sem mudança"
+  },
+  {
+   "id": "H098",
+   "sermao": "v14",
+   "tomo": 1,
+   "grupo": "inedito",
+   "antes": " d’elle, de ",
+   "texto": "de-mander",
+   "depois": " miséricorde",
+   "novo": "de-mander",
+   "decisao": "registrar_inedito",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "inédito (sem 1883, V1): sem imagem para conferir; V16: registrado sem mudança, indeterminado"
+  },
+  {
+   "id": "H099",
+   "sermao": "v80",
+   "tomo": 4,
+   "grupo": "inedito",
+   "antes": "sericordiam ",
+   "texto": "conse-quetur",
+   "depois": ".",
+   "novo": "conse-quetur",
+   "decisao": "registrar_inedito",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "inédito (sem 1883, V1); hífen de corte de linha da epígrafe, que a V19 manda não tirar; V16: registrado sem mudança"
+  },
+  {
+   "id": "H100",
+   "sermao": "v80",
+   "tomo": 4,
+   "grupo": "inedito",
+   "antes": "rtis et qui ",
+   "texto": "res-sentent",
+   "depois": " encore une ",
+   "novo": "res-sentent",
+   "decisao": "registrar_inedito",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "inédito (sem 1883, V1): sem imagem para conferir; V16: registrado sem mudança, indeterminado"
+  },
+  {
+   "id": "H101",
+   "sermao": "v80",
+   "tomo": 4,
+   "grupo": "inedito",
+   "antes": "peut-être n’",
+   "texto": "ou-vriront",
+   "depois": " pas encore ",
+   "novo": "ou-vriront",
+   "decisao": "registrar_inedito",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "inédito (sem 1883, V1): sem imagem para conferir; V16: registrado sem mudança, indeterminado"
+  },
+  {
+   "id": "H102",
+   "sermao": "v80",
+   "tomo": 4,
+   "grupo": "inedito",
+   "antes": " entendu ou ",
+   "texto": "com-pris",
+   "depois": " un péché mo",
+   "novo": "com-pris",
+   "decisao": "registrar_inedito",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "inédito (sem 1883, V1): sem imagem para conferir; V16: registrado sem mudança, indeterminado"
+  },
+  {
+   "id": "H103",
+   "sermao": "v80",
+   "tomo": 4,
+   "grupo": "inedito",
+   "antes": "peut-être à ",
+   "texto": "cin-quante",
+   "depois": " ou soixante",
+   "novo": "cin-quante",
+   "decisao": "registrar_inedito",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "inédito (sem 1883, V1): sem imagem para conferir; V16: registrado sem mudança, indeterminado"
+  },
+  {
+   "id": "H104",
+   "sermao": "v80",
+   "tomo": 4,
+   "grupo": "inedito",
+   "antes": "n’est qu’un ",
+   "texto": "orgueil-leux",
+   "depois": " qui a honte",
+   "novo": "orgueil-leux",
+   "decisao": "registrar_inedito",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "inédito (sem 1883, V1): sem imagem para conferir; V16: registrado sem mudança, indeterminado"
+  },
+  {
+   "id": "H105",
+   "sermao": "v82",
+   "tomo": 4,
+   "grupo": "inedito",
+   "antes": " volonté du ",
+   "texto": "Sei-gneur",
+   "depois": "[^1].",
+   "novo": "Sei-gneur",
+   "decisao": "registrar_inedito",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "inédito (sem 1883, V1): sem imagem para conferir; V16: registrado sem mudança, indeterminado"
+  },
+  {
+   "id": "H106",
+   "sermao": "v82",
+   "tomo": 4,
+   "grupo": "inedito",
+   "antes": "itence, les ",
+   "texto": "morti-fications",
+   "depois": ", le pardon ",
+   "novo": "morti-fications",
+   "decisao": "registrar_inedito",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "inédito (sem 1883, V1): sem imagem para conferir; V16: registrado sem mudança, indeterminado"
+  },
+  {
+   "id": "H107",
+   "sermao": "v82",
+   "tomo": 4,
+   "grupo": "inedito",
+   "antes": "n avarice ; ",
+   "texto": "mal-heureux",
+   "depois": ", c’est sous",
+   "novo": "mal-heureux",
+   "decisao": "registrar_inedito",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "inédito (sem 1883, V1): sem imagem para conferir; V16: registrado sem mudança, indeterminado"
+  },
+  {
+   "id": "H108",
+   "sermao": "v82",
+   "tomo": 4,
+   "grupo": "inedito",
+   "antes": " jus de tes ",
+   "texto": "tur-pitudes",
+   "depois": " impures et ",
+   "novo": "tur-pitudes",
+   "decisao": "registrar_inedito",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "inédito (sem 1883, V1): sem imagem para conferir; V16: registrado sem mudança, indeterminado"
+  },
+  {
+   "id": "H109",
+   "sermao": "v82",
+   "tomo": 4,
+   "grupo": "inedito",
+   "antes": "rci, dont l’",
+   "texto": "endur-cissement",
+   "depois": " consiste da",
+   "novo": "endur-cissement",
+   "decisao": "registrar_inedito",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "inédito (sem 1883, V1): sem imagem para conferir; V16: registrado sem mudança, indeterminado"
+  },
+  {
+   "id": "H110",
+   "sermao": "v82",
+   "tomo": 4,
+   "grupo": "inedito",
+   "antes": "éché dès le ",
+   "texto": "commence-ment",
+   "depois": "[^19]. Saint",
+   "novo": "commence-ment",
+   "decisao": "registrar_inedito",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "inédito (sem 1883, V1): sem imagem para conferir; V16: registrado sem mudança, indeterminado"
+  },
+  {
+   "id": "H111",
+   "sermao": "v82",
+   "tomo": 4,
+   "grupo": "inedito",
+   "antes": "rt de sales ",
+   "texto": "cra-chats",
+   "depois": ", la tête to",
+   "novo": "cra-chats",
+   "decisao": "registrar_inedito",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "inédito (sem 1883, V1): sem imagem para conferir; V16: registrado sem mudança, indeterminado"
+  },
+  {
+   "id": "H112",
+   "sermao": "v82",
+   "tomo": 4,
+   "grupo": "inedito",
+   "antes": "on, M.F., n’",
+   "texto": "atten-dons",
+   "depois": " pas la mort",
+   "novo": "atten-dons",
+   "decisao": "registrar_inedito",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "inédito (sem 1883, V1): sem imagem para conferir; V16: registrado sem mudança, indeterminado"
+  },
+  {
+   "id": "H113",
+   "sermao": "v82",
+   "tomo": 4,
+   "grupo": "inedito",
+   "antes": "dra son âme ",
+   "texto": "tou-jours",
+   "depois": " prête à par",
+   "novo": "tou-jours",
+   "decisao": "registrar_inedito",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "inédito (sem 1883, V1): sem imagem para conferir; V16: registrado sem mudança, indeterminado"
+  },
+  {
+   "id": "H114",
+   "sermao": "v83",
+   "tomo": 4,
+   "grupo": "inedito",
+   "antes": "onfession ! ",
+   "texto": "Com-bien",
+   "depois": " qui n’ont p",
+   "novo": "Com-bien",
+   "decisao": "registrar_inedito",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "inédito (sem 1883, V1): sem imagem para conferir; V16: registrado sem mudança, indeterminado"
+  },
+  {
+   "id": "H115",
+   "sermao": "v83",
+   "tomo": 4,
+   "grupo": "inedito",
+   "antes": "t où il fut ",
+   "texto": "cru-cifié",
+   "depois": " ; ensuite, ",
+   "novo": "cru-cifié",
+   "decisao": "registrar_inedito",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "inédito (sem 1883, V1): sem imagem para conferir; V16: registrado sem mudança, indeterminado"
+  },
+  {
+   "id": "H116",
+   "sermao": "v83",
+   "tomo": 4,
+   "grupo": "inedito",
+   "antes": "x qui ont l’",
+   "texto": "espé-rance",
+   "depois": " d’être exem",
+   "novo": "espé-rance",
+   "decisao": "registrar_inedito",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "inédito (sem 1883, V1): sem imagem para conferir; V16: registrado sem mudança, indeterminado"
+  },
+  {
+   "id": "H117",
+   "sermao": "v84",
+   "tomo": 4,
+   "grupo": "inedito",
+   "antes": "er un grand ",
+   "texto": "res-pect",
+   "depois": " pour la pré",
+   "novo": "res-pect",
+   "decisao": "registrar_inedito",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "inédito (sem 1883, V1): sem imagem para conferir; V16: registrado sem mudança, indeterminado"
+  },
+  {
+   "id": "H118",
+   "sermao": "v84",
+   "tomo": 4,
+   "grupo": "inedito",
+   "antes": ", peut-être ",
+   "texto": "mal-traiter",
+   "depois": " un domestiq",
+   "novo": "mal-traiter",
+   "decisao": "registrar_inedito",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "inédito (sem 1883, V1): sem imagem para conferir; V16: registrado sem mudança, indeterminado"
+  },
+  {
+   "id": "H119",
+   "sermao": "v84",
+   "tomo": 4,
+   "grupo": "inedito",
+   "antes": " suivent le ",
+   "texto": "che-min",
+   "depois": " que vous le",
+   "novo": "che-min",
+   "decisao": "registrar_inedito",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "inédito (sem 1883, V1): sem imagem para conferir; V16: registrado sem mudança, indeterminado"
+  },
+  {
+   "id": "H120",
+   "sermao": "v85",
+   "tomo": 4,
+   "grupo": "inedito",
+   "antes": "ureté et du ",
+   "texto": "liberti-nage",
+   "depois": " ; il l’appe",
+   "novo": "liberti-nage",
+   "decisao": "registrar_inedito",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "inédito (sem 1883, V1): sem imagem para conferir; V16: registrado sem mudança, indeterminado"
+  },
+  {
+   "id": "H121",
+   "sermao": "v85",
+   "tomo": 4,
+   "grupo": "inedito",
+   "antes": "ent le Très ",
+   "texto": "Saint-Sacre-ment",
+   "depois": ". ” – Deux a",
+   "novo": "Saint-Sacre-ment",
+   "decisao": "registrar_inedito",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "inédito (sem 1883, V1): sem imagem para conferir; V16: registrado sem mudança, indeterminado"
+  }
+ ],
+ "itens": [
+  {
+   "id": "v11-h001",
+   "codigo": "v11",
+   "decisao": "H001",
+   "posicao_antes": 25524,
+   "posicao_depois": 25524,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v16-h001",
+   "codigo": "v16",
+   "decisao": "H003",
+   "posicao_antes": 21371,
+   "posicao_depois": 21371,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v19-h001",
+   "codigo": "v19",
+   "decisao": "H004",
+   "posicao_antes": 41764,
+   "posicao_depois": 41764,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v23-h001",
+   "codigo": "v23",
+   "decisao": "H005",
+   "posicao_antes": 1404,
+   "posicao_depois": 1404,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v23-h002",
+   "codigo": "v23",
+   "decisao": "H006",
+   "posicao_antes": 4436,
+   "posicao_depois": 4435,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v23-h003",
+   "codigo": "v23",
+   "decisao": "H007",
+   "posicao_antes": 8432,
+   "posicao_depois": 8430,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v23-h004",
+   "codigo": "v23",
+   "decisao": "H008",
+   "posicao_antes": 13560,
+   "posicao_depois": 13557,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v24-h001",
+   "codigo": "v24",
+   "decisao": "H009",
+   "posicao_antes": 4211,
+   "posicao_depois": 4211,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v24-h002",
+   "codigo": "v24",
+   "decisao": "H010",
+   "posicao_antes": 12281,
+   "posicao_depois": 12280,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v24-h003",
+   "codigo": "v24",
+   "decisao": "H011",
+   "posicao_antes": 18860,
+   "posicao_depois": 18858,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v24-h004",
+   "codigo": "v24",
+   "decisao": "H012",
+   "posicao_antes": 25965,
+   "posicao_depois": 25962,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v25-h001",
+   "codigo": "v25",
+   "decisao": "H013",
+   "posicao_antes": 18087,
+   "posicao_depois": 18087,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v25-h002",
+   "codigo": "v25",
+   "decisao": "H014",
+   "posicao_antes": 22738,
+   "posicao_depois": 22737,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v26-h001",
+   "codigo": "v26",
+   "decisao": "H015",
+   "posicao_antes": 32553,
+   "posicao_depois": 32553,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v28-h001",
+   "codigo": "v28",
+   "decisao": "H016",
+   "posicao_antes": 7629,
+   "posicao_depois": 7629,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v28-h002",
+   "codigo": "v28",
+   "decisao": "H017",
+   "posicao_antes": 22331,
+   "posicao_depois": 22330,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v28-h003",
+   "codigo": "v28",
+   "decisao": "H018",
+   "posicao_antes": 27763,
+   "posicao_depois": 27761,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v28-h004",
+   "codigo": "v28",
+   "decisao": "H019",
+   "posicao_antes": 29201,
+   "posicao_depois": 29198,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v29-h001",
+   "codigo": "v29",
+   "decisao": "H020",
+   "posicao_antes": 7703,
+   "posicao_depois": 7703,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v29-h002",
+   "codigo": "v29",
+   "decisao": "H021",
+   "posicao_antes": 9266,
+   "posicao_depois": 9265,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v29-h003",
+   "codigo": "v29",
+   "decisao": "H022",
+   "posicao_antes": 17304,
+   "posicao_depois": 17302,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v30-h001",
+   "codigo": "v30",
+   "decisao": "H023",
+   "posicao_antes": 3662,
+   "posicao_depois": 3662,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v30-h002",
+   "codigo": "v30",
+   "decisao": "H024",
+   "posicao_antes": 16089,
+   "posicao_depois": 16088,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v30-h003",
+   "codigo": "v30",
+   "decisao": "H025",
+   "posicao_antes": 22183,
+   "posicao_depois": 22181,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v30-h004",
+   "codigo": "v30",
+   "decisao": "H026",
+   "posicao_antes": 31186,
+   "posicao_depois": 31183,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v30-h005",
+   "codigo": "v30",
+   "decisao": "H027",
+   "posicao_antes": 36431,
+   "posicao_depois": 36427,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v30-h006",
+   "codigo": "v30",
+   "decisao": "H028",
+   "posicao_antes": 37301,
+   "posicao_depois": 37296,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v31-h001",
+   "codigo": "v31",
+   "decisao": "H029",
+   "posicao_antes": 18911,
+   "posicao_depois": 18911,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v31-h002",
+   "codigo": "v31",
+   "decisao": "H030",
+   "posicao_antes": 25981,
+   "posicao_depois": 25980,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v31-h003",
+   "codigo": "v31",
+   "decisao": "H031",
+   "posicao_antes": 27049,
+   "posicao_depois": 27047,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v31-h004",
+   "codigo": "v31",
+   "decisao": "H032",
+   "posicao_antes": 30990,
+   "posicao_depois": 30987,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v32-h001",
+   "codigo": "v32",
+   "decisao": "H033",
+   "posicao_antes": 3989,
+   "posicao_depois": 3989,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v32-h002",
+   "codigo": "v32",
+   "decisao": "H034",
+   "posicao_antes": 10118,
+   "posicao_depois": 10117,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v33-h001",
+   "codigo": "v33",
+   "decisao": "H035",
+   "posicao_antes": 6949,
+   "posicao_depois": 6949,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v33-h002",
+   "codigo": "v33",
+   "decisao": "H036",
+   "posicao_antes": 10525,
+   "posicao_depois": 10524,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v34-h001",
+   "codigo": "v34",
+   "decisao": "H037",
+   "posicao_antes": 7029,
+   "posicao_depois": 7029,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v34-h002",
+   "codigo": "v34",
+   "decisao": "H038",
+   "posicao_antes": 12486,
+   "posicao_depois": 12485,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v34-h003",
+   "codigo": "v34",
+   "decisao": "H039",
+   "posicao_antes": 15388,
+   "posicao_depois": 15386,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v34-h004",
+   "codigo": "v34",
+   "decisao": "H040",
+   "posicao_antes": 32032,
+   "posicao_depois": 32029,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v34-h005",
+   "codigo": "v34",
+   "decisao": "H041",
+   "posicao_antes": 36736,
+   "posicao_depois": 36732,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v35-h001",
+   "codigo": "v35",
+   "decisao": "H042",
+   "posicao_antes": 24752,
+   "posicao_depois": 24752,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v35-h002",
+   "codigo": "v35",
+   "decisao": "H043",
+   "posicao_antes": 26235,
+   "posicao_depois": 26234,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v37-h001",
+   "codigo": "v37",
+   "decisao": "H044",
+   "posicao_antes": 1612,
+   "posicao_depois": 1612,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v37-h002",
+   "codigo": "v37",
+   "decisao": "H045",
+   "posicao_antes": 2766,
+   "posicao_depois": 2765,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v37-h003",
+   "codigo": "v37",
+   "decisao": "H046",
+   "posicao_antes": 12179,
+   "posicao_depois": 12177,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v37-h004",
+   "codigo": "v37",
+   "decisao": "H047",
+   "posicao_antes": 25995,
+   "posicao_depois": 25992,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v38-h001",
+   "codigo": "v38",
+   "decisao": "H048",
+   "posicao_antes": 3911,
+   "posicao_depois": 3911,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v38-h002",
+   "codigo": "v38",
+   "decisao": "H049",
+   "posicao_antes": 6387,
+   "posicao_depois": 6386,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v38-h003",
+   "codigo": "v38",
+   "decisao": "H050",
+   "posicao_antes": 6828,
+   "posicao_depois": 6826,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v38-h004",
+   "codigo": "v38",
+   "decisao": "H051",
+   "posicao_antes": 17596,
+   "posicao_depois": 17593,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v38-h005",
+   "codigo": "v38",
+   "decisao": "H052",
+   "posicao_antes": 21291,
+   "posicao_depois": 21287,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v38-h006",
+   "codigo": "v38",
+   "decisao": "H053",
+   "posicao_antes": 36007,
+   "posicao_depois": 36002,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v38-h007",
+   "codigo": "v38",
+   "decisao": "H080",
+   "posicao_antes": 41354,
+   "posicao_depois": 41348,
+   "antes": " ",
+   "depois": ""
+  },
+  {
+   "id": "v39-h001",
+   "codigo": "v39",
+   "decisao": "H054",
+   "posicao_antes": 11724,
+   "posicao_depois": 11724,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v40-h001",
+   "codigo": "v40",
+   "decisao": "H055",
+   "posicao_antes": 1297,
+   "posicao_depois": 1297,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v40-h002",
+   "codigo": "v40",
+   "decisao": "H056",
+   "posicao_antes": 3710,
+   "posicao_depois": 3709,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v40-h003",
+   "codigo": "v40",
+   "decisao": "H057",
+   "posicao_antes": 10791,
+   "posicao_depois": 10789,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v40-h004",
+   "codigo": "v40",
+   "decisao": "H058",
+   "posicao_antes": 11231,
+   "posicao_depois": 11228,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v40-h005",
+   "codigo": "v40",
+   "decisao": "H059",
+   "posicao_antes": 17510,
+   "posicao_depois": 17506,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v41-h001",
+   "codigo": "v41",
+   "decisao": "H060",
+   "posicao_antes": 12600,
+   "posicao_depois": 12600,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v41-h002",
+   "codigo": "v41",
+   "decisao": "H061",
+   "posicao_antes": 26612,
+   "posicao_depois": 26611,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v41-h003",
+   "codigo": "v41",
+   "decisao": "H062",
+   "posicao_antes": 33478,
+   "posicao_depois": 33476,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v42-h001",
+   "codigo": "v42",
+   "decisao": "H063",
+   "posicao_antes": 11499,
+   "posicao_depois": 11499,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v42-h002",
+   "codigo": "v42",
+   "decisao": "H064",
+   "posicao_antes": 22333,
+   "posicao_depois": 22332,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v42-h003",
+   "codigo": "v42",
+   "decisao": "H065",
+   "posicao_antes": 29772,
+   "posicao_depois": 29770,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v42-h004",
+   "codigo": "v42",
+   "decisao": "H066",
+   "posicao_antes": 34024,
+   "posicao_depois": 34021,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v42-h005",
+   "codigo": "v42",
+   "decisao": "H067",
+   "posicao_antes": 38884,
+   "posicao_depois": 38880,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v43-h001",
+   "codigo": "v43",
+   "decisao": "H068",
+   "posicao_antes": 1133,
+   "posicao_depois": 1133,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v43-h002",
+   "codigo": "v43",
+   "decisao": "H069",
+   "posicao_antes": 6050,
+   "posicao_depois": 6049,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v43-h003",
+   "codigo": "v43",
+   "decisao": "H070",
+   "posicao_antes": 7894,
+   "posicao_depois": 7892,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v43-h004",
+   "codigo": "v43",
+   "decisao": "H071",
+   "posicao_antes": 21397,
+   "posicao_depois": 21394,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v43-h005",
+   "codigo": "v43",
+   "decisao": "H072",
+   "posicao_antes": 21562,
+   "posicao_depois": 21558,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v43-h006",
+   "codigo": "v43",
+   "decisao": "H073",
+   "posicao_antes": 27743,
+   "posicao_depois": 27738,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v43-h007",
+   "codigo": "v43",
+   "decisao": "H074",
+   "posicao_antes": 29314,
+   "posicao_depois": 29308,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v43-h008",
+   "codigo": "v43",
+   "decisao": "H075",
+   "posicao_antes": 32156,
+   "posicao_depois": 32149,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v44-h001",
+   "codigo": "v44",
+   "decisao": "H076",
+   "posicao_antes": 18828,
+   "posicao_depois": 18828,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v62-h001",
+   "codigo": "v62",
+   "decisao": "H077",
+   "posicao_antes": 1575,
+   "posicao_depois": 1575,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v63-h001",
+   "codigo": "v63",
+   "decisao": "H078",
+   "posicao_antes": 29899,
+   "posicao_depois": 29899,
+   "antes": "-",
+   "depois": ""
+  },
+  {
+   "id": "v13-h001",
+   "codigo": "v13",
+   "decisao": "H079",
+   "posicao_antes": 21830,
+   "posicao_depois": 21830,
+   "antes": " : ",
+   "depois": "-"
+  }
+ ]
+}

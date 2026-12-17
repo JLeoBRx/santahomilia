@@ -87,6 +87,9 @@ const numAntesDasCamadas = (cod, n) => {
 // o texto antes da paragrafação da 1C3-03 (logo depois da 1C3-02): os testes das tarefas anteriores conferem nele a contagem e a
 // posição dos parágrafos do seu tempo; a mudança da 1C3-03 confere-se com o registro dela
 const antesDa1C3_03 = (cod) => (CAMADAS.some((c) => c.id === '1C3-03') ? textoDepoisDe(cod, '1C3-02') : texto(cod));
+// o texto logo depois da 1C3-03 (antes dos hífens da 1C3-04): o teste da 1C3-03 confere nele que só mudaram espaços e
+// cabeçalhos de parágrafo; a mudança da 1C3-04 confere-se com o registro dela
+const depoisDa1C3_03 = (cod) => (CAMADAS.some((c) => c.id === '1C3-04') ? textoDepoisDe(cod, '1C3-03') : texto(cod));
 const DEPOIS_V13 = new Map();
 const textoDepoisDaV13 = (cod) => {
   if (!DEPOIS_V13.has(cod)) DEPOIS_V13.set(cod, textoDepoisDe(cod, null));
@@ -545,7 +548,9 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     // inteira e a V17 só em v74 (v64 continua pendência); V16 (1C3) e V18 (1C2-13) continuam não aplicadas
     const dec_ = (id) => REG.decisoes.find((d) => d.id === id);
     const aplicada_1C2_06 = !!REG.etapas.etapa_1.subetapas['1C2'].tarefas.andamento.find((a) => a.tarefa === '1C2-06')?.aplicacao;
-    assert.equal(dec_('V16').estado, 'decidida, não aplicada');
+    // a V16 é aplicada na 1C3-04
+    if (REG.etapas.etapa_1.subetapas['1C3']?.tarefas?.andamento?.some((a) => a.tarefa === '1C3-04')) assert.match(dec_('V16').estado, /^aplicada na 1C3-04 \(2026-12-17\): 77 hífens tirados/);
+    else assert.equal(dec_('V16').estado, 'decidida, não aplicada');
     if (FEITA_1C2_13()) assert.match(dec_('V18').estado, /^aplicada na 1C2-13 \(2026-12-15\): medida final em revisao-1883\/medida-tomo4\.json/);
     else assert.equal(dec_('V18').estado, 'decidida, não aplicada');
     if (!aplicada_1C2_06) for (const id of ['V15', 'V17']) assert.equal(dec_(id).estado, 'decidida, não aplicada', id);
@@ -1947,8 +1952,8 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     for (const d of R.decisoes) (porSermao[d.sermao] ||= []).push(d);
     let antesT = 0, depoisT = 0;
     for (const s of CAT) {
-      const agora = texto(s.codigo), antes = textoDepoisDe(s.codigo, '1C3-02');
-      assert.ok(antes !== null, `${s.codigo}: a camada se desfaz`);
+      const agora = depoisDa1C3_03(s.codigo), antes = textoDepoisDe(s.codigo, '1C3-02');
+      assert.ok(antes !== null && agora !== null, `${s.codigo}: a camada se desfaz`);
       assert.equal(conteudo(agora), conteudo(antes), `${s.codigo}: conteúdo mudou`);
       assert.equal(agora.split('\n\n@nota').slice(1).join('\n\n@nota'), antes.split('\n\n@nota').slice(1).join('\n\n@nota'), `${s.codigo}: notas mudaram`);
       assert.equal(agora.split('\n@paragrafo 1\n')[0], antes.split('\n@paragrafo 1\n')[0], `${s.codigo}: cabeçalho mudou`);
@@ -2008,5 +2013,83 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     const and = REG.etapas.etapa_1.subetapas['1C3'].tarefas.andamento.find((a) => a.tarefa === '1C3-03');
     assert.match(and.estado, /^concluída/);
     assert.equal(and.registro, 'revisao-1883/paragrafos-1c3.json');
+  });
+
+  test('1C3-04: hífens no meio da palavra (V16) e V24 (cada caso dos tomos 1 a 3 visto na imagem; só saem hífens)', () => {
+    const R = ler('revisao-1883/hifens-1c3.json');
+    const ids = CAMADAS.map((c) => c.id);
+    assert.equal(ids.indexOf('1C3-04'), ids.indexOf('1C3-03') + 1, 'camada 1C3-04 logo depois da 1C3-03');
+    const campos = ['id', 'sermao', 'tomo', 'grupo', 'antes', 'texto', 'depois', 'novo', 'decisao', 'pagina_1883_pdf', 'leitura_1883', 'evidencia'];
+    const tsv = fs.readFileSync(path.join(V, 'revisao-1883', 'hifens-1c3.tsv'), 'utf8').split('\n')
+      .filter((l) => l && !l.startsWith('#') && !l.startsWith('id\t')).map((l) => Object.fromEntries(l.split('\t').map((v, i) => [campos[i], v])));
+    assert.deepEqual(R.decisoes.map((d) => campos.map((c) => String(d[c]))), tsv.map((d) => campos.map((c) => d[c])));
+    assert.deepEqual(R.decisoes.map((d) => d.id), Array.from({ length: 121 }, (_, i) => `H${String(i + 1).padStart(3, '0')}`));
+    const k = {};
+    for (const d of R.decisoes) k[d.decisao] = (k[d.decisao] || 0) + 1;
+    assert.deepEqual(k, { tirar_hifen: 77, indeterminada: 1, v24: 2, registrar: 17, registrar_inedito: 24 });
+    assert.deepEqual(R.resumo.hifens_tirados_por_tomo, { 1: 3, 2: 72, 3: 2 });
+    assert.deepEqual(R.metodo.levantamento.contagem, { hifen: 78, inedito: 24, espacado: 4, entre_palavras: 84 });
+    // cada candidato do levantamento tem a sua decisão (hífen, inédito, espaço junto ao hífen)
+    const chave = (c, t, a) => `${c}|${t}|${a.slice(-8)}`;
+    const cand = ['hifen', 'inedito', 'espacado'].flatMap((g) => R.metodo.levantamento.candidatos[g].map((x) => chave(x.sermao, x.texto, x.antes))).sort();
+    const comDecisao = R.decisoes.filter((d) => ['hifen', 'inedito'].includes(d.grupo) || (/ -|- /.test(d.texto) && !d.texto.includes(':')))
+      .map((d) => chave(d.sermao, d.texto, d.antes)).sort();
+    assert.deepEqual(cand, comDecisao);
+    const MUDAM = ['tirar_hifen', 'v24'];
+    for (const d of R.decisoes) {
+      const s = CAT.find((x) => x.codigo === d.sermao);
+      assert.ok(d.evidencia.length > 20, `${d.id}: sem evidência`);
+      if (s.inedito) assert.ok(['registrar_inedito', 'registrar'].includes(d.decisao) && !d.pagina_1883_pdf, `${d.id}: inédito com decisão de 1883`);
+      else assert.ok(d.pagina_1883_pdf && d.leitura_1883 && [1, 2, 3].includes(s.tomo), `${d.id}: sem página ou leitura de 1883`);
+      if (d.decisao === 'tirar_hifen') assert.ok([...d.texto].some((ch, i) => ch === '-' && d.texto.slice(0, i) + d.texto.slice(i + 1) === d.novo), `${d.id}: tira mais que um hífen`);
+      else if (d.decisao === 'v24') assert.ok((d.sermao === 'v13' && d.texto === 'lui : même' && d.novo === 'lui-même') || (d.sermao === 'v38' && d.texto === 'coupez -le' && d.novo === 'coupez-le'), d.id);
+      else assert.equal(d.novo, d.texto, `${d.id}: decisão sem mudança com forma nova`);
+      if (d.decisao === 'tirar_hifen') assert.equal(d.leitura_1883.replace('-|', '').replace('|', ''), d.novo, `${d.id}: a leitura de 1883 não é a forma nova`);
+      // no texto da 1C3-03 o caso está uma vez; no de agora, a forma nova está no lugar e a antiga, nas que mudam, saiu
+      const antes = textoDepoisDe(d.sermao, '1C3-03'), agora = texto(d.sermao);
+      const conta = (t, x) => t.split(x).length - 1;
+      assert.equal(conta(antes, d.antes + d.texto + d.depois), 1, `${d.id}: caso no texto da 1C3-03`);
+      assert.equal(conta(agora, d.antes + d.novo + d.depois), 1, `${d.id}: forma no texto de agora`);
+      if (MUDAM.includes(d.decisao)) assert.equal(conta(agora, d.antes + d.texto + d.depois), 0, `${d.id}: forma antiga ficou`);
+    }
+    // nos 85 sermões: letras, notas, chamadas e parágrafos iguais aos da 1C3-03; só saem hífens; os inéditos não mudam
+    const letras = (t) => t.replace(/[\W_]/gu, '');
+    const porSermao = {};
+    for (const d of R.decisoes) (porSermao[d.sermao] ||= []).push(d);
+    let mudados = 0;
+    for (const s of CAT) {
+      const antes = textoDepoisDe(s.codigo, '1C3-03'), agora = texto(s.codigo);
+      assert.ok(antes !== null, `${s.codigo}: a camada se desfaz`);
+      assert.equal(letras(agora), letras(antes), `${s.codigo}: letras mudaram`);
+      assert.equal(agora.split('\n\n@nota').slice(1).join('\n\n@nota'), antes.split('\n\n@nota').slice(1).join('\n\n@nota'), `${s.codigo}: notas mudaram`);
+      assert.deepEqual(agora.match(/\[\^[^\]]+\]/g), antes.match(/\[\^[^\]]+\]/g), `${s.codigo}: chamadas mudaram`);
+      assert.deepEqual(agora.match(/^@.*$/gm), antes.match(/^@.*$/gm), `${s.codigo}: cabeçalhos e parágrafos mudaram`);
+      const ds = (porSermao[s.codigo] || []).filter((d) => MUDAM.includes(d.decisao));
+      const hifens = (t) => (t.match(/-/g) || []).length;
+      const n = ds.filter((d) => d.decisao === 'tirar_hifen').length - ds.filter((d) => d.texto === 'lui : même').length;
+      assert.equal(hifens(agora), hifens(antes) - n, `${s.codigo}: hífens`);
+      assert.equal(agora !== antes, ds.length > 0, `${s.codigo}: mudou sem decisão, ou decisão sem mudança`);
+      assert.equal(s.revisao_1883?.registros?.includes('revisao-1883/hifens-1c3.json') ?? false, ds.length > 0, `${s.codigo}: registro no catálogo`);
+      if (s.inedito) assert.equal(agora, antes, `${s.codigo}: inédito mudou`);
+      if (ds.length) mudados++;
+    }
+    assert.equal(mudados, 26);
+    // as trocas: um hífen tirado, ou as duas da V24
+    assert.equal(R.itens.length, 79);
+    for (const x of R.itens) {
+      const ok = (x.antes === '-' && x.depois === '') || (x.codigo === 'v13' && x.antes === ' : ' && x.depois === '-') || (x.codigo === 'v38' && x.antes === ' ' && x.depois === '');
+      assert.ok(ok, `${x.id}: troca fora do escopo ${JSON.stringify([x.antes, x.depois])}`);
+    }
+    // no texto: as formas novas; o indeterminado, as observações e os inéditos como estavam; a V21 é da 1C3-06
+    assert.ok(texto('v11').includes('pas le bonheur de le connaître') && !texto('v11').includes('bon-heur'));
+    assert.ok(texto('v23').includes('ne cherchera-t-il pas') && texto('v30').includes('elle nous représente la corde'));
+    assert.ok(texto('v13').includes('le bon Dieu lui-même qui a commencé') && texto('v38').includes('coupez-le et jetez-le dans le feu'));
+    assert.ok(texto('v12').includes('ce vieux mal-embouché qui'), 'v12: indeterminado, sem mudança');
+    for (const [c, t] of [['v10', 'mettez-vous- entre'], ['v22', 'vivons nous- même'], ['v16', 'de la-sainte Vierge'], ['v60', 'croyez-peut-être'], ['v83', 'Jésus- Christ'], ['v84', 'seriez-damné']]) assert.ok(texto(c).includes(t), `${c}: observação sem mudança`);
+    for (const [c, t] of [['v82', 'Sei-gneur'], ['v80', 'conse-quetur'], ['v85', 'Saint-Sacre-ment'], ['v14', 'de-mander']]) assert.ok(texto(c).includes(t), `${c}: inédito sem mudança`);
+    for (const [c, t] of [['v21', '(non seulement) comme Dieu'], ['v28', '(non) seulement il ne m’en'], ['v42', 'croyez (vous que) Joseph']]) assert.ok(texto(c).includes(t), `${c}: V21 fica para a 1C3-06`);
+    const and = REG.etapas.etapa_1.subetapas['1C3'].tarefas.andamento.find((a) => a.tarefa === '1C3-04');
+    assert.match(and.estado, /^concluída/);
+    assert.equal(and.registro, 'revisao-1883/hifens-1c3.json');
   });
 });

@@ -20,6 +20,12 @@
    "registro": "revisao-1883/paragrafos-1c3.json",
    "data": "2026-12-16",
    "tarefa": "1C3-03: paragrafação dos 77 sermões de 1883 conferida com os recuos e as divisões de 1883 (juntar, separar, enumerações no começo do parágrafo); renumeração dos parágrafos"
+  },
+  {
+   "id": "1C3-04",
+   "registro": "revisao-1883/hifens-1c3.json",
+   "data": "2026-12-17",
+   "tarefa": "1C3-04: hífens no meio da palavra (V16) tirados onde a imagem de 1883 mostra a palavra inteira ou partida só no fim da linha (tomos 1 a 3); V24 (v13, v38)"
   }
  ]
 }
