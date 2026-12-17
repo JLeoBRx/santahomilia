@@ -26,6 +26,12 @@
    "registro": "revisao-1883/hifens-1c3.json",
    "data": "2026-12-17",
    "tarefa": "1C3-04: hífens no meio da palavra (V16) tirados onde a imagem de 1883 mostra a palavra inteira ou partida só no fim da linha (tomos 1 a 3); V24 (v13, v38)"
+  },
+  {
+   "id": "1C3-05",
+   "registro": "revisao-1883/algarismos-1c3.json",
+   "data": "2026-12-17",
+   "tarefa": "1C3-05: algarismos no lugar de letras trocados pela letra que a imagem de 1883 mostra (tomos 1 a 3 e v64); V22 nos inéditos v82, v84 e v85"
   }
  ]
 }

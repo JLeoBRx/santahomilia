@@ -1,0 +1,1113 @@
+{
+ "_leia": [
+  "Tarefa 1C3-05: algarismos confundidos com letras nos tomos 1 a 3 (e o número de seção de v64, remetido pela 1C3-03) e a V22 nos inéditos. Gerado por ferramentas/homilias/vianney/algarismos_1c3.py aplicar, a partir de revisao-1883/algarismos-1c3.tsv.",
+  "Cada caso do texto de 1883 a mudar foi visto na imagem de 1883 («leitura_1883»: «|» marca o fim da linha impressa) e decidido («decisoes», com a evidência). «antes», «texto» e «depois» localizam o caso, uma vez só, no texto da 1C3-04; «onde» diz em que parte do sermão ele está.",
+  "Só mudam algarismos, trocados por letras: a pontuação, as chamadas, os parágrafos e as notas não mudam, fora a nota 6 de v82, um dos três casos da V22. Os casos sem prova e os fora do escopo ficam registrados sem mudança.",
+  "Camada posterior à V13 (revisao-1883/camadas-posteriores.json, id «1C3-05», depois da «1C3-04»): «itens» tem cada troca com posicao_antes e posicao_depois; desfeitas da última para a primeira, volta o texto da 1C3-04."
+ ],
+ "tarefa": "1C3-05",
+ "fase": "levantamento, conferência na imagem, decisão e aplicação",
+ "data": "2026-12-17",
+ "ponto_de_partida": "c3c489c",
+ "autorizacao": "Documento do responsável de 16/12/2026 («Vianney — Aprovação da V13, atualização documental e execução da 1C3»), 1C3-05; «Iniciar 1C3-05». V22 decidida pelo responsável (correção de «I1» para «Il» em v82, v84 e v85, com registro da forma anterior, da correção e da justificativa).",
+ "metodo": {
+  "levantamento": {
+   "como": "Busca no texto de cada sermão no estado da 1C3-04, fora das linhas de metadados e das chamadas de nota: «misto», palavra (letras, algarismos e apóstrofo) com algarismo e letra; «secao», parágrafo que começa por número arábico de seção seguido de « – »; «solto», algarismo solto antes de aspas de fecho. O contexto («antes», «depois») é o menor que acha o caso uma vez só no texto.",
+   "contagem": {
+    "misto": 34,
+    "secao": 1,
+    "solto": 1
+   },
+   "candidatos": {
+    "misto": [
+     {
+      "sermao": "v10",
+      "tomo": 1,
+      "inedito": false,
+      "onde": "paragrafo",
+      "antes": "montrer que ",
+      "texto": "1a",
+      "depois": " prière d’un"
+     },
+     {
+      "sermao": "v13",
+      "tomo": 1,
+      "inedito": false,
+      "onde": "nota 1883",
+      "antes": "n Sermon du ",
+      "texto": "2e",
+      "depois": " Dimanche de"
+     },
+     {
+      "sermao": "v15",
+      "tomo": 1,
+      "inedito": false,
+      "onde": "nota 1893",
+      "antes": "Epist. ",
+      "texto": "22a",
+      "depois": " ad Eustochi"
+     },
+     {
+      "sermao": "v17",
+      "tomo": 1,
+      "inedito": true,
+      "onde": "cabecalho",
+      "antes": "",
+      "texto": "2ème",
+      "depois": " DIMANCHE DE"
+     },
+     {
+      "sermao": "v18",
+      "tomo": 1,
+      "inedito": false,
+      "onde": "paragrafo",
+      "antes": " de péchés. ",
+      "texto": "I1",
+      "depois": " veut rentre"
+     },
+     {
+      "sermao": "v20",
+      "tomo": 1,
+      "inedito": false,
+      "onde": "nota 1893",
+      "antes": "st tirée du ",
+      "texto": "1er",
+      "depois": " Nocturne de"
+     },
+     {
+      "sermao": "v32",
+      "tomo": 2,
+      "inedito": false,
+      "onde": "paragrafo",
+      "antes": "pas[^13]. ” ",
+      "texto": "I1",
+      "depois": " nous répète"
+     },
+     {
+      "sermao": "v34",
+      "tomo": 2,
+      "inedito": false,
+      "onde": "paragrafo",
+      "antes": "leurs vœux. ",
+      "texto": "I1",
+      "depois": " faut encore"
+     },
+     {
+      "sermao": "v35",
+      "tomo": 2,
+      "inedito": false,
+      "onde": "paragrafo",
+      "antes": "ule suffit. ",
+      "texto": "I1",
+      "depois": " faut encore"
+     },
+     {
+      "sermao": "v35",
+      "tomo": 2,
+      "inedito": false,
+      "onde": "paragrafo",
+      "antes": " communion. ",
+      "texto": "I1",
+      "depois": " ne faut pas"
+     },
+     {
+      "sermao": "v40",
+      "tomo": 2,
+      "inedito": false,
+      "onde": "paragrafo",
+      "antes": "e son fils. ",
+      "texto": "I1",
+      "depois": " lui demanda"
+     },
+     {
+      "sermao": "v41",
+      "tomo": 2,
+      "inedito": false,
+      "onde": "paragrafo",
+      "antes": "ndamnation. ",
+      "texto": "I1",
+      "depois": " croira avoi"
+     },
+     {
+      "sermao": "v42",
+      "tomo": 2,
+      "inedito": false,
+      "onde": "paragrafo",
+      "antes": "réputation. ",
+      "texto": "I1",
+      "depois": " conclut, en"
+     },
+     {
+      "sermao": "v43",
+      "tomo": 2,
+      "inedito": false,
+      "onde": "paragrafo",
+      "antes": "ersonne que ",
+      "texto": "1’on",
+      "depois": " sait que vo"
+     },
+     {
+      "sermao": "v45",
+      "tomo": 3,
+      "inedito": false,
+      "onde": "paragrafo",
+      "antes": "s du corps, ",
+      "texto": "i1",
+      "depois": " leur dit : "
+     },
+     {
+      "sermao": "v47",
+      "tomo": 3,
+      "inedito": false,
+      "onde": "nota 1893",
+      "antes": "OM. XIII, 9-",
+      "texto": "1O",
+      "depois": "."
+     },
+     {
+      "sermao": "v49",
+      "tomo": 3,
+      "inedito": false,
+      "onde": "nota 1893",
+      "antes": "S. LXXXIII, ",
+      "texto": "1l",
+      "depois": "."
+     },
+     {
+      "sermao": "v51",
+      "tomo": 3,
+      "inedito": false,
+      "onde": "nota 1893",
+      "antes": " Borgia, au ",
+      "texto": "3O",
+      "depois": " septembre, "
+     },
+     {
+      "sermao": "v52",
+      "tomo": 3,
+      "inedito": false,
+      "onde": "nota 1893",
+      "antes": "Hom. ",
+      "texto": "1a",
+      "depois": " super Missu"
+     },
+     {
+      "sermao": "v53",
+      "tomo": 3,
+      "inedito": false,
+      "onde": "paragrafo",
+      "antes": "ous donne-t-",
+      "texto": "i1",
+      "depois": " pas des pen"
+     },
+     {
+      "sermao": "v53",
+      "tomo": 3,
+      "inedito": false,
+      "onde": "nota 1893",
+      "antes": "adeneira au ",
+      "texto": "1er",
+      "depois": " février."
+     },
+     {
+      "sermao": "v58",
+      "tomo": 3,
+      "inedito": false,
+      "onde": "nota 1893",
+      "antes": "Hom. ",
+      "texto": "2e",
+      "depois": " super Missu"
+     },
+     {
+      "sermao": "v58",
+      "tomo": 3,
+      "inedito": false,
+      "onde": "nota 1893",
+      "antes": "Lettre ",
+      "texto": "22e",
+      "depois": ", à Eustochi"
+     },
+     {
+      "sermao": "v63",
+      "tomo": 3,
+      "inedito": false,
+      "onde": "nota 1893",
+      "antes": "ADENEIRA au ",
+      "texto": "1er",
+      "depois": " février."
+     },
+     {
+      "sermao": "v66",
+      "tomo": 4,
+      "inedito": false,
+      "onde": "cabecalho",
+      "antes": "",
+      "texto": "1er",
+      "depois": " AOUT"
+     },
+     {
+      "sermao": "v70",
+      "tomo": 4,
+      "inedito": false,
+      "onde": "nota 1893",
+      "antes": ". Hamon, t. ",
+      "texto": "1er",
+      "depois": ", p. 468."
+     },
+     {
+      "sermao": "v71",
+      "tomo": 4,
+      "inedito": false,
+      "onde": "cabecalho",
+      "antes": "",
+      "texto": "1er",
+      "depois": " NOVEMBRE"
+     },
+     {
+      "sermao": "v73",
+      "tomo": 4,
+      "inedito": false,
+      "onde": "nota 1883",
+      "antes": "rinzivalli (",
+      "texto": "13e",
+      "depois": " édition).]"
+     },
+     {
+      "sermao": "v75",
+      "tomo": 4,
+      "inedito": false,
+      "onde": "nota 1883",
+      "antes": "s au psaume ",
+      "texto": "54e",
+      "depois": " ; mais il f"
+     },
+     {
+      "sermao": "v75",
+      "tomo": 4,
+      "inedito": false,
+      "onde": "nota 1893",
+      "antes": " desert, t. ",
+      "texto": "1er",
+      "depois": ", p.52."
+     },
+     {
+      "sermao": "v81",
+      "tomo": 4,
+      "inedito": true,
+      "onde": "nota 1893",
+      "antes": "ong dans le ",
+      "texto": "3ème",
+      "depois": " sermon pour"
+     },
+     {
+      "sermao": "v82",
+      "tomo": 4,
+      "inedito": true,
+      "onde": "nota 1893",
+      "antes": " la guerre. ",
+      "texto": "I1",
+      "depois": " leur fit se"
+     },
+     {
+      "sermao": "v84",
+      "tomo": 4,
+      "inedito": true,
+      "onde": "paragrafo",
+      "antes": "ses larmes. ",
+      "texto": "I1",
+      "depois": " le ramena à"
+     },
+     {
+      "sermao": "v85",
+      "tomo": 4,
+      "inedito": true,
+      "onde": "paragrafo",
+      "antes": "ntageuses ? ",
+      "texto": "I1",
+      "depois": " n’y a que l"
+     }
+    ],
+    "secao": [
+     {
+      "sermao": "v64",
+      "tomo": 4,
+      "inedito": false,
+      "onde": "paragrafo",
+      "antes": "",
+      "texto": "1.",
+      "depois": " – Avant que"
+     }
+    ],
+    "solto": [
+     {
+      "sermao": "v74",
+      "tomo": 4,
+      "inedito": false,
+      "onde": "paragrafo",
+      "antes": "lheur à moi ",
+      "texto": "1",
+      "depois": " ” Le pape l"
+     }
+    ]
+   }
+  },
+  "lista_de_partida": "O registro editorial (1C3, acréscimos) listava 12 casos no corpo dos tomos 1 a 3, 5 nas notas de 1893 (v15 e v52 talvez ordinais) e os 3 dos inéditos; a 1C3-03 remeteu v64 «1. – Avant». O levantamento próprio acha os mesmos 21 e mais 14 ordinais e v74 «moi 1 ”».",
+  "conferencia": "Cada caso do texto de 1883 a mudar visto na imagem de 1883: recorte das linhas em volta, com a palavra marcada, e ampliação a 7× onde o OCR de 1883 lê «11» ou a forma é ambígua (v32, v40, v42, v53). O OCR não decide nada. As notas de 1893 de v15, v47, v49, v51 e v52 foram procuradas nas páginas do sermão em 1883: 1883 não as imprime."
+ },
+ "criterios": {
+  "letra_1883": "a imagem de 1883 mostra a letra no lugar do algarismo; muda só o algarismo pela letra impressa (V11: palavras seguem 1883; a pontuação e o espaçamento do texto de trabalho ficam, V11, V13), como na correção dos oito do tomo 4 (1C2-15)",
+  "v22": "«I1» → «Il» nos três inéditos, sem imagem de 1883: erro mecânico inequívoco de representação de caractere, exceção expressa à conferência por imagem; só estes três casos",
+  "ordinal": "número ordinal legítimo: sem mudança",
+  "sem_prova": "nota de 1893 que 1883 não imprime, sem imagem: o texto não muda («aplicado só quando a imagem confirma; o OCR não é prova»); vai para o relatório final",
+  "registrar": "caso fora do escopo e sem decisão que o cubra: o texto não muda (documento de 16/12/2026, seção 6); vai para o relatório final"
+ },
+ "resumo": {
+  "casos": 36,
+  "vistos_na_imagem": 14,
+  "por_grupo": {
+   "misto": 34,
+   "secao": 1,
+   "solto": 1
+  },
+  "por_decisao": {
+   "letra_1883": 13,
+   "v22": 3,
+   "ordinal": 16,
+   "sem_prova": 3,
+   "registrar": 1
+  },
+  "trocas_por_tomo": {
+   "1": 2,
+   "2": 8,
+   "3": 2,
+   "4": 1
+  },
+  "por_grupo_e_decisao": {
+   "misto/letra_1883": 12,
+   "misto/ordinal": 16,
+   "misto/sem_prova": 3,
+   "misto/v22": 3,
+   "secao/letra_1883": 1,
+   "solto/registrar": 1
+  },
+  "sermoes_alterados": 15,
+  "trocas": 16
+ },
+ "notas_1893_trocadas": [
+  {
+   "sermao": "v82",
+   "antes": "Le dernier détail n’est pas raconté exactement. Élisée, arrivé dans la ville, pria le Seigneur d’ouvrir les yeux de ces gens ; ils reconnurent alors qu’ils étaient dans la ville de Samarie. Le roi d’Israël demanda au prophète s’il les mettrait à mort ; Elisée refusa, disant qu’il ne les avait point fait prisonniers dans la guerre. I1 leur fit servir à manger et à boire et les renvoya à leur maître, “ et les voleurs de Syrie ne vinrent plus dans la terre d’Israël. ” IV REG., VI.",
+   "depois": "Le dernier détail n’est pas raconté exactement. Élisée, arrivé dans la ville, pria le Seigneur d’ouvrir les yeux de ces gens ; ils reconnurent alors qu’ils étaient dans la ville de Samarie. Le roi d’Israël demanda au prophète s’il les mettrait à mort ; Elisée refusa, disant qu’il ne les avait point fait prisonniers dans la guerre. Il leur fit servir à manger et à boire et les renvoya à leur maître, “ et les voleurs de Syrie ne vinrent plus dans la terre d’Israël. ” IV REG., VI."
+  }
+ ],
+ "observacoes": [
+  {
+   "assunto": "notas de 1893 com letra no lugar de algarismo",
+   "texto": "v47 «9-1O», v49 «1l», v51 «3O septembre» (notas de 1893)",
+   "tratamento": "1883 não imprime essas notas e não há imagem da edição de 1893; a transcrição de 1893 recebida (fonte interna) já traz as mesmas formas. Sem imagem, o texto não muda («o OCR não é prova»); a V22 só cobre os três «I1» dos inéditos. Vão para o relatório final como casos sem solução documental."
+  },
+  {
+   "assunto": "v74 «moi 1 ”»",
+   "texto": "«malheur à moi 1 ” Le pape» (tomo 4)",
+   "tratamento": "algarismo no lugar de um sinal: 1883 imprime «moi ! »» (p. 197 do PDF do tomo 4). Anotado para a V13 (1C2-11, 1C2-15), não entrou no levantamento da V13 (que compara sinais de pontuação) nem foi aplicado. Fora do escopo da 1C3-05 (algarismo no lugar de letra); sem decisão que o cubra, o texto não muda; vai para o relatório final."
+  },
+  {
+   "assunto": "ordinais",
+   "texto": "«1er», «2e», «22e», «13e», «54e», «3ème», «2ème» e, nas notas de 1893, «Epist. 22a» (v15) e «Hom. 1a» (v52)",
+   "tratamento": "números ordinais, não algarismos no lugar de letras: sem mudança. «22a» e «1a» são as abreviaturas latinas de ordinal; o próprio corpus cita as mesmas obras com ordinal francês (v58: «Lettre 22e, à Eustochie»; «Hom. 2e super Missus est»)."
+  },
+  {
+   "assunto": "«palavras» do catálogo",
+   "texto": "26 sermões: v43 e v64 por esta tarefa; 25 dos tomos 1 a 3 pela 1C3-04",
+   "tratamento": "o campo «palavras» (sequências de letras nos parágrafos) passa a seguir o texto de agora. Nesta tarefa, v43 (+1: «l’on» conta duas, «1’on» contava uma) e v64 (+1: o «I» de «I. – Avant»); nas outras trocas a contagem não muda. A aplicação da 1C3-04 não atualizou o campo: os 77 hífens tirados juntaram duas sequências em uma em 25 sermões (−77 no total); corrigido agora, com a conferência passando a cobrir os 85 sermões."
+  }
+ ],
+ "decisoes": [
+  {
+   "id": "A001",
+   "sermao": "v10",
+   "tomo": 1,
+   "grupo": "misto",
+   "onde": "paragrafo",
+   "antes": "montrer que ",
+   "texto": "1a",
+   "depois": " prière d’un",
+   "novo": "la",
+   "decisao": "letra_1883",
+   "pagina_1883_pdf": "209",
+   "leitura_1883": "vous montrer que la prière d’un pécheur",
+   "evidencia": "recorte a 3×: «la» (l e a), artigo de «prière»; o texto tem o algarismo 1 no lugar do «l»"
+  },
+  {
+   "id": "A002",
+   "sermao": "v13",
+   "tomo": 1,
+   "grupo": "misto",
+   "onde": "nota 1883",
+   "antes": "n Sermon du ",
+   "texto": "2e",
+   "depois": " Dimanche de",
+   "novo": "2e",
+   "decisao": "ordinal",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "ordinal (nota 1883: 2e), não algarismo no lugar de letra; sem mudança"
+  },
+  {
+   "id": "A003",
+   "sermao": "v15",
+   "tomo": 1,
+   "grupo": "misto",
+   "onde": "nota 1893",
+   "antes": "Epist. ",
+   "texto": "22a",
+   "depois": " ad Eustochi",
+   "novo": "22a",
+   "decisao": "ordinal",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "nota só de 1893 (no inventário da 1C3-01, sem correspondente em 1883; a camada de texto das páginas 296–318 do tomo 1 de 1883 não tem a referência); «22a» é a abreviatura latina do ordinal (Epist. vigesima secunda); o corpus cita a mesma carta como «Lettre 22e, à Eustochie» (v58, nota 19)"
+  },
+  {
+   "id": "A004",
+   "sermao": "v17",
+   "tomo": 1,
+   "grupo": "misto",
+   "onde": "cabecalho",
+   "antes": "",
+   "texto": "2ème",
+   "depois": " DIMANCHE DE",
+   "novo": "2ème",
+   "decisao": "ordinal",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "ordinal (cabecalho: 2ème), não algarismo no lugar de letra; sem mudança"
+  },
+  {
+   "id": "A005",
+   "sermao": "v18",
+   "tomo": 1,
+   "grupo": "misto",
+   "onde": "paragrafo",
+   "antes": " de péchés. ",
+   "texto": "I1",
+   "depois": " veut rentre",
+   "novo": "Il",
+   "decisao": "letra_1883",
+   "pagina_1883_pdf": "342",
+   "leitura_1883": "chargée de péchés.| Il veut rentrer en lui-même",
+   "evidencia": "recorte a 3×: «Il» na imagem de 1883; o texto tem o algarismo no lugar da letra"
+  },
+  {
+   "id": "A006",
+   "sermao": "v20",
+   "tomo": 1,
+   "grupo": "misto",
+   "onde": "nota 1893",
+   "antes": "st tirée du ",
+   "texto": "1er",
+   "depois": " Nocturne de",
+   "novo": "1er",
+   "decisao": "ordinal",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "ordinal (nota 1893: 1er), não algarismo no lugar de letra; sem mudança"
+  },
+  {
+   "id": "A007",
+   "sermao": "v32",
+   "tomo": 2,
+   "grupo": "misto",
+   "onde": "paragrafo",
+   "antes": "pas[^13]. ” ",
+   "texto": "I1",
+   "depois": " nous répète",
+   "novo": "Il",
+   "decisao": "letra_1883",
+   "pagina_1883_pdf": "197",
+   "leitura_1883": "où l’on n’y pense pas. »| Il nous répète aussi",
+   "evidencia": "recorte a 3× e ampliação a 7×: «Il» (I maiúsculo e l) no começo da linha; não «11»"
+  },
+  {
+   "id": "A008",
+   "sermao": "v34",
+   "tomo": 2,
+   "grupo": "misto",
+   "onde": "paragrafo",
+   "antes": "leurs vœux. ",
+   "texto": "I1",
+   "depois": " faut encore",
+   "novo": "Il",
+   "decisao": "letra_1883",
+   "pagina_1883_pdf": "248",
+   "leitura_1883": "d’accomplir leurs vœux. Il faut encore voir",
+   "evidencia": "recorte a 3×: «Il» na imagem de 1883; o texto tem o algarismo no lugar da letra"
+  },
+  {
+   "id": "A009",
+   "sermao": "v35",
+   "tomo": 2,
+   "grupo": "misto",
+   "onde": "paragrafo",
+   "antes": "ule suffit. ",
+   "texto": "I1",
+   "depois": " faut encore",
+   "novo": "Il",
+   "decisao": "letra_1883",
+   "pagina_1883_pdf": "265",
+   "leitura_1883": "la confession seule suffit. Il faut encore pleurer",
+   "evidencia": "recorte a 3×: «Il» na imagem de 1883; o texto tem o algarismo no lugar da letra"
+  },
+  {
+   "id": "A010",
+   "sermao": "v35",
+   "tomo": 2,
+   "grupo": "misto",
+   "onde": "paragrafo",
+   "antes": " communion. ",
+   "texto": "I1",
+   "depois": " ne faut pas",
+   "novo": "Il",
+   "decisao": "letra_1883",
+   "pagina_1883_pdf": "272",
+   "leitura_1883": "après la sainte communion. Il ne faut pas sortir",
+   "evidencia": "recorte a 3×: «Il» na imagem de 1883; o texto tem o algarismo no lugar da letra"
+  },
+  {
+   "id": "A011",
+   "sermao": "v40",
+   "tomo": 2,
+   "grupo": "misto",
+   "onde": "paragrafo",
+   "antes": "e son fils. ",
+   "texto": "I1",
+   "depois": " lui demanda",
+   "novo": "Il",
+   "decisao": "letra_1883",
+   "pagina_1883_pdf": "369",
+   "leitura_1883": "c’était celui de son fils. Il lui de-|manda",
+   "evidencia": "recorte a 3× e ampliação a 7×: «Il» (o OCR de 1883 lê «11»); não há algarismo"
+  },
+  {
+   "id": "A012",
+   "sermao": "v41",
+   "tomo": 2,
+   "grupo": "misto",
+   "onde": "paragrafo",
+   "antes": "ndamnation. ",
+   "texto": "I1",
+   "depois": " croira avoi",
+   "novo": "Il",
+   "decisao": "letra_1883",
+   "pagina_1883_pdf": "396",
+   "leitura_1883": "condamnation. Il croira avoir fait",
+   "evidencia": "recorte a 3×: «Il» na imagem de 1883; o texto tem o algarismo no lugar da letra"
+  },
+  {
+   "id": "A013",
+   "sermao": "v42",
+   "tomo": 2,
+   "grupo": "misto",
+   "onde": "paragrafo",
+   "antes": "réputation. ",
+   "texto": "I1",
+   "depois": " conclut, en",
+   "novo": "Il",
+   "decisao": "letra_1883",
+   "pagina_1883_pdf": "416",
+   "leitura_1883": "pas trop bonne réputation. Il conclut, en disant",
+   "evidencia": "recorte a 3× e ampliação a 7×: «Il» (o OCR de 1883 lê «11»); não há algarismo"
+  },
+  {
+   "id": "A014",
+   "sermao": "v43",
+   "tomo": 2,
+   "grupo": "misto",
+   "onde": "paragrafo",
+   "antes": "ersonne que ",
+   "texto": "1’on",
+   "depois": " sait que vo",
+   "novo": "l’on",
+   "decisao": "letra_1883",
+   "pagina_1883_pdf": "432",
+   "leitura_1883": "une per-|sonne que l’on sait que vous connaissez",
+   "evidencia": "recorte a 3×: «l’on» (l minúsculo); o texto tem o algarismo 1"
+  },
+  {
+   "id": "A015",
+   "sermao": "v45",
+   "tomo": 3,
+   "grupo": "misto",
+   "onde": "paragrafo",
+   "antes": "s du corps, ",
+   "texto": "i1",
+   "depois": " leur dit : ",
+   "novo": "il",
+   "decisao": "letra_1883",
+   "pagina_1883_pdf": "13",
+   "leitura_1883": "besoins du corps, il leur|dit",
+   "evidencia": "recorte a 3×: «il» na imagem de 1883; o texto tem o algarismo no lugar da letra"
+  },
+  {
+   "id": "A016",
+   "sermao": "v47",
+   "tomo": 3,
+   "grupo": "misto",
+   "onde": "nota 1893",
+   "antes": "OM. XIII, 9-",
+   "texto": "1O",
+   "depois": ".",
+   "novo": "1O",
+   "decisao": "sem_prova",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "nota só de 1893 (no inventário da 1C3-01, sem correspondente em 1883; a camada de texto das páginas 58–80 do tomo 3 de 1883 não tem a referência); a transcrição de 1893 recebida (fonte interna) já traz «9-1O»; sem imagem da edição de 1893: sem mudança"
+  },
+  {
+   "id": "A017",
+   "sermao": "v49",
+   "tomo": 3,
+   "grupo": "misto",
+   "onde": "nota 1893",
+   "antes": "S. LXXXIII, ",
+   "texto": "1l",
+   "depois": ".",
+   "novo": "1l",
+   "decisao": "sem_prova",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "nota só de 1893 (no inventário da 1C3-01, sem correspondente em 1883; a camada de texto das páginas 102–125 do tomo 3 de 1883 não tem a referência); a transcrição de 1893 recebida (fonte interna) já traz «1l»; sem imagem da edição de 1893: sem mudança"
+  },
+  {
+   "id": "A018",
+   "sermao": "v51",
+   "tomo": 3,
+   "grupo": "misto",
+   "onde": "nota 1893",
+   "antes": " Borgia, au ",
+   "texto": "3O",
+   "depois": " septembre, ",
+   "novo": "3O",
+   "decisao": "sem_prova",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "nota só de 1893 (no inventário da 1C3-01, sem correspondente em 1883; a camada de texto das páginas 148–169 do tomo 3 de 1883 não tem a nota: «Borgia» só aparece no corpo); a transcrição de 1893 recebida (fonte interna) já traz «3O»; sem imagem da edição de 1893: sem mudança"
+  },
+  {
+   "id": "A019",
+   "sermao": "v52",
+   "tomo": 3,
+   "grupo": "misto",
+   "onde": "nota 1893",
+   "antes": "Hom. ",
+   "texto": "1a",
+   "depois": " super Missu",
+   "novo": "1a",
+   "decisao": "ordinal",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "nota só de 1893 (no inventário da 1C3-01, sem correspondente em 1883; a camada de texto das páginas 169–187 do tomo 3 de 1883 não tem a referência); «1a» é a abreviatura latina do ordinal (Hom. prima); o corpus cita a mesma obra como «Hom. 2e super Missus est» (v58, nota 13)"
+  },
+  {
+   "id": "A020",
+   "sermao": "v53",
+   "tomo": 3,
+   "grupo": "misto",
+   "onde": "paragrafo",
+   "antes": "ous donne-t-",
+   "texto": "i1",
+   "depois": " pas des pen",
+   "novo": "il",
+   "decisao": "letra_1883",
+   "pagina_1883_pdf": "198",
+   "leitura_1883": "le démon ne nous donne-t-il| pas des pensées",
+   "evidencia": "recorte a 3× e ampliação a 7×: «donne-t-il» no fim da linha (o OCR de 1883 lê «donnc-t-il»); só o «1» de «i1» muda"
+  },
+  {
+   "id": "A021",
+   "sermao": "v53",
+   "tomo": 3,
+   "grupo": "misto",
+   "onde": "nota 1893",
+   "antes": "adeneira au ",
+   "texto": "1er",
+   "depois": " février.",
+   "novo": "1er",
+   "decisao": "ordinal",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "ordinal (nota 1893: 1er), não algarismo no lugar de letra; sem mudança"
+  },
+  {
+   "id": "A022",
+   "sermao": "v58",
+   "tomo": 3,
+   "grupo": "misto",
+   "onde": "nota 1893",
+   "antes": "Hom. ",
+   "texto": "2e",
+   "depois": " super Missu",
+   "novo": "2e",
+   "decisao": "ordinal",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "ordinal (nota 1893: 2e), não algarismo no lugar de letra; sem mudança"
+  },
+  {
+   "id": "A023",
+   "sermao": "v58",
+   "tomo": 3,
+   "grupo": "misto",
+   "onde": "nota 1893",
+   "antes": "Lettre ",
+   "texto": "22e",
+   "depois": ", à Eustochi",
+   "novo": "22e",
+   "decisao": "ordinal",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "ordinal (nota 1893: 22e), não algarismo no lugar de letra; sem mudança"
+  },
+  {
+   "id": "A024",
+   "sermao": "v63",
+   "tomo": 3,
+   "grupo": "misto",
+   "onde": "nota 1893",
+   "antes": "ADENEIRA au ",
+   "texto": "1er",
+   "depois": " février.",
+   "novo": "1er",
+   "decisao": "ordinal",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "ordinal (nota 1893: 1er), não algarismo no lugar de letra; sem mudança"
+  },
+  {
+   "id": "A025",
+   "sermao": "v64",
+   "tomo": 4,
+   "grupo": "secao",
+   "onde": "paragrafo",
+   "antes": "",
+   "texto": "1.",
+   "depois": " – Avant que",
+   "novo": "I.",
+   "decisao": "letra_1883",
+   "pagina_1883_pdf": "10",
+   "leitura_1883": "l’estime que nous devons en faire.| I. Avant que la croix",
+   "evidencia": "recorte a 3×: «I.» (I romano maiúsculo) no começo da seção; 1883 não imprime o travessão, que é a forma do projeto para os números de seção (V24, «I. – »): muda só o algarismo (remetido pela 1C3-03)"
+  },
+  {
+   "id": "A026",
+   "sermao": "v66",
+   "tomo": 4,
+   "grupo": "misto",
+   "onde": "cabecalho",
+   "antes": "",
+   "texto": "1er",
+   "depois": " AOUT",
+   "novo": "1er",
+   "decisao": "ordinal",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "ordinal (cabecalho: 1er), não algarismo no lugar de letra; sem mudança"
+  },
+  {
+   "id": "A027",
+   "sermao": "v70",
+   "tomo": 4,
+   "grupo": "misto",
+   "onde": "nota 1893",
+   "antes": ". Hamon, t. ",
+   "texto": "1er",
+   "depois": ", p. 468.",
+   "novo": "1er",
+   "decisao": "ordinal",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "ordinal (nota 1893: 1er), não algarismo no lugar de letra; sem mudança"
+  },
+  {
+   "id": "A028",
+   "sermao": "v71",
+   "tomo": 4,
+   "grupo": "misto",
+   "onde": "cabecalho",
+   "antes": "",
+   "texto": "1er",
+   "depois": " NOVEMBRE",
+   "novo": "1er",
+   "decisao": "ordinal",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "ordinal (cabecalho: 1er), não algarismo no lugar de letra; sem mudança"
+  },
+  {
+   "id": "A029",
+   "sermao": "v73",
+   "tomo": 4,
+   "grupo": "misto",
+   "onde": "nota 1883",
+   "antes": "rinzivalli (",
+   "texto": "13e",
+   "depois": " édition).]",
+   "novo": "13e",
+   "decisao": "ordinal",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "ordinal (nota 1883: 13e), não algarismo no lugar de letra; sem mudança"
+  },
+  {
+   "id": "A030",
+   "sermao": "v74",
+   "tomo": 4,
+   "grupo": "solto",
+   "onde": "paragrafo",
+   "antes": "lheur à moi ",
+   "texto": "1",
+   "depois": " ” Le pape l",
+   "novo": "1",
+   "decisao": "registrar",
+   "pagina_1883_pdf": "197",
+   "leitura_1883": "souffre de tels maux, malheur| à moi ! » Le pape lui dit",
+   "evidencia": "recorte a 3×: 1883 imprime «moi ! »»; o «1» está no lugar do ponto de exclamação: sinal de pontuação, fora do escopo da 1C3-05; anotado para a V13 (1C2-11, 1C2-15), não entrou no levantamento da V13; sem decisão que o cubra: sem mudança; vai para o relatório final"
+  },
+  {
+   "id": "A031",
+   "sermao": "v75",
+   "tomo": 4,
+   "grupo": "misto",
+   "onde": "nota 1883",
+   "antes": "s au psaume ",
+   "texto": "54e",
+   "depois": " ; mais il f",
+   "novo": "54e",
+   "decisao": "ordinal",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "ordinal (nota 1883: 54e), não algarismo no lugar de letra; sem mudança"
+  },
+  {
+   "id": "A032",
+   "sermao": "v75",
+   "tomo": 4,
+   "grupo": "misto",
+   "onde": "nota 1893",
+   "antes": " desert, t. ",
+   "texto": "1er",
+   "depois": ", p.52.",
+   "novo": "1er",
+   "decisao": "ordinal",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "ordinal (nota 1893: 1er), não algarismo no lugar de letra; sem mudança"
+  },
+  {
+   "id": "A033",
+   "sermao": "v81",
+   "tomo": 4,
+   "grupo": "misto",
+   "onde": "nota 1893",
+   "antes": "ong dans le ",
+   "texto": "3ème",
+   "depois": " sermon pour",
+   "novo": "3ème",
+   "decisao": "ordinal",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "ordinal (nota 1893: 3ème), não algarismo no lugar de letra; sem mudança"
+  },
+  {
+   "id": "A034",
+   "sermao": "v82",
+   "tomo": 4,
+   "grupo": "misto",
+   "onde": "nota 1893",
+   "antes": " la guerre. ",
+   "texto": "I1",
+   "depois": " leur fit se",
+   "novo": "Il",
+   "decisao": "v22",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "inédito, sem imagem de 1883 (V1); «I1» → «Il» por decisão expressa (V22): erro mecânico de representação de caractere; forma anterior «I1»; a transcrição de 1893 recebida (fonte interna) já traz «I1»"
+  },
+  {
+   "id": "A035",
+   "sermao": "v84",
+   "tomo": 4,
+   "grupo": "misto",
+   "onde": "paragrafo",
+   "antes": "ses larmes. ",
+   "texto": "I1",
+   "depois": " le ramena à",
+   "novo": "Il",
+   "decisao": "v22",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "inédito, sem imagem de 1883 (V1); «I1» → «Il» por decisão expressa (V22): erro mecânico de representação de caractere; forma anterior «I1»; a transcrição de 1893 recebida (fonte interna) já traz «I1»"
+  },
+  {
+   "id": "A036",
+   "sermao": "v85",
+   "tomo": 4,
+   "grupo": "misto",
+   "onde": "paragrafo",
+   "antes": "ntageuses ? ",
+   "texto": "I1",
+   "depois": " n’y a que l",
+   "novo": "Il",
+   "decisao": "v22",
+   "pagina_1883_pdf": "",
+   "leitura_1883": "",
+   "evidencia": "inédito, sem imagem de 1883 (V1); «I1» → «Il» por decisão expressa (V22): erro mecânico de representação de caractere; forma anterior «I1»; a transcrição de 1893 recebida (fonte interna) já traz «I1»"
+  }
+ ],
+ "itens": [
+  {
+   "id": "v10-a001",
+   "codigo": "v10",
+   "decisao": "A001",
+   "posicao_antes": 3440,
+   "posicao_depois": 3440,
+   "antes": "1",
+   "depois": "l"
+  },
+  {
+   "id": "v18-a001",
+   "codigo": "v18",
+   "decisao": "A005",
+   "posicao_antes": 9490,
+   "posicao_depois": 9490,
+   "antes": "1",
+   "depois": "l"
+  },
+  {
+   "id": "v32-a001",
+   "codigo": "v32",
+   "decisao": "A007",
+   "posicao_antes": 13690,
+   "posicao_depois": 13690,
+   "antes": "1",
+   "depois": "l"
+  },
+  {
+   "id": "v34-a001",
+   "codigo": "v34",
+   "decisao": "A008",
+   "posicao_antes": 39550,
+   "posicao_depois": 39550,
+   "antes": "1",
+   "depois": "l"
+  },
+  {
+   "id": "v35-a001",
+   "codigo": "v35",
+   "decisao": "A009",
+   "posicao_antes": 29899,
+   "posicao_depois": 29899,
+   "antes": "1",
+   "depois": "l"
+  },
+  {
+   "id": "v35-a002",
+   "codigo": "v35",
+   "decisao": "A010",
+   "posicao_antes": 41545,
+   "posicao_depois": 41545,
+   "antes": "1",
+   "depois": "l"
+  },
+  {
+   "id": "v40-a001",
+   "codigo": "v40",
+   "decisao": "A011",
+   "posicao_antes": 17606,
+   "posicao_depois": 17606,
+   "antes": "1",
+   "depois": "l"
+  },
+  {
+   "id": "v41-a001",
+   "codigo": "v41",
+   "decisao": "A012",
+   "posicao_antes": 22151,
+   "posicao_depois": 22151,
+   "antes": "1",
+   "depois": "l"
+  },
+  {
+   "id": "v42-a001",
+   "codigo": "v42",
+   "decisao": "A013",
+   "posicao_antes": 19882,
+   "posicao_depois": 19882,
+   "antes": "1",
+   "depois": "l"
+  },
+  {
+   "id": "v43-a001",
+   "codigo": "v43",
+   "decisao": "A014",
+   "posicao_antes": 8772,
+   "posicao_depois": 8772,
+   "antes": "1",
+   "depois": "l"
+  },
+  {
+   "id": "v45-a001",
+   "codigo": "v45",
+   "decisao": "A015",
+   "posicao_antes": 8284,
+   "posicao_depois": 8284,
+   "antes": "1",
+   "depois": "l"
+  },
+  {
+   "id": "v53-a001",
+   "codigo": "v53",
+   "decisao": "A020",
+   "posicao_antes": 21246,
+   "posicao_depois": 21246,
+   "antes": "1",
+   "depois": "l"
+  },
+  {
+   "id": "v64-a001",
+   "codigo": "v64",
+   "decisao": "A025",
+   "posicao_antes": 2558,
+   "posicao_depois": 2558,
+   "antes": "1",
+   "depois": "I"
+  },
+  {
+   "id": "v82-a001",
+   "codigo": "v82",
+   "decisao": "A034",
+   "posicao_antes": 36110,
+   "posicao_depois": 36110,
+   "antes": "1",
+   "depois": "l"
+  },
+  {
+   "id": "v84-a001",
+   "codigo": "v84",
+   "decisao": "A035",
+   "posicao_antes": 26812,
+   "posicao_depois": 26812,
+   "antes": "1",
+   "depois": "l"
+  },
+  {
+   "id": "v85-a001",
+   "codigo": "v85",
+   "decisao": "A036",
+   "posicao_antes": 5056,
+   "posicao_depois": 5056,
+   "antes": "1",
+   "depois": "l"
+  }
+ ]
+}

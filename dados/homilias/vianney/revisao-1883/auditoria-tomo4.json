@@ -3283,10 +3283,134 @@
     }
    },
    "todos_iguais_ao_registro": true
+  },
+  {
+   "tarefa": "1C3-05",
+   "registro": "revisao-1883/algarismos-1c3.json",
+   "trocas": 4,
+   "sermoes_mudados": [
+    "v64",
+    "v82",
+    "v84",
+    "v85"
+   ],
+   "sermoes": {
+    "v64": {
+     "mudou": true,
+     "trocas_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v65": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v66": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v67": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v68": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v69": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v70": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v71": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v72": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v73": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v74": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v75": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v76": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v77": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v78": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v79": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v80": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v81": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v82": {
+     "mudou": true,
+     "trocas_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v83": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v84": {
+     "mudou": true,
+     "trocas_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v85": {
+     "mudou": true,
+     "trocas_registradas": 1,
+     "igual_ao_registro": true
+    }
+   },
+   "todos_iguais_ao_registro": true
   }
  ],
  "sha256_atual": {
-  "v64": "ce7b8bfe06e38f1905d90fc4980d9af21f0893a760528cf3aa328c9338b73094",
+  "v64": "811632ce4f9f983429cd6f5cfc42dddef53efe236d9b9379eabf243878a9873d",
   "v65": "565a5c3ca570717f3a5dc2de16c8b23d11a6be7eb06ed121e455ad08cfc45016",
   "v66": "5a548fd370fa7f743d8048c6c85b67c06cb498ee4437f4c2b2ca03903680aaf7",
   "v67": "08dddbb95d43bd4fc13f71803ef9ac3f89cf103c24082ac45f36a674cf81967b",
@@ -3304,10 +3428,10 @@
   "v79": "5f94f08366873ebe11e1f17d61623792bb320297d674b8437043f02b726b0a87",
   "v80": "4cfce653c771448187efb4dc170d906ff3776b014d71322ebc604d418ab583ec",
   "v81": "a52539dc49eb538e1c2fa705c5bcfc137c24b0579e7bcca74232cd1b340d1ef4",
-  "v82": "452db41ca76374b8a8ef7418b273763e69c8835b47435382d4b42432517ed121",
+  "v82": "b7e66529801de04684d3f17d1bb90471e0c13f9bcc5fad188b203d2765c32e50",
   "v83": "0f76384711e00e585d2478dee26b3bbd1474742ab1c158dbb911454ce3ebe06c",
-  "v84": "e434ac4863a81015031fa03294613b6a6d893ce84549372e828936f7acb6d1eb",
-  "v85": "cff2244c856a7cff0b3244193b5d9a19beee81ff9936ad3a6acf360402a108b4"
+  "v84": "3360b410b0f82cdd899d1e7a5d27fbbdce50bf1e049efdbcea6aa0d13c803603",
+  "v85": "7e075bb30588b49f85fcefd1dfa75765189360edfbd467115f48f62cad8f406d"
  },
  "resumo": {
   "commits": 9,
@@ -3358,6 +3482,12 @@
     "tarefa": "1C3-04",
     "trocas": 0,
     "sermoes_mudados": 0,
+    "todos_iguais_ao_registro": true
+   },
+   {
+    "tarefa": "1C3-05",
+    "trocas": 4,
+    "sermoes_mudados": 4,
     "todos_iguais_ao_registro": true
    }
   ],

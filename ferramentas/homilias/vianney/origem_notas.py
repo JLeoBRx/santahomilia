@@ -43,7 +43,7 @@ import re
 import subprocess
 import sys
 import unicodedata
-from collections import OrderedDict as O
+from collections import Counter, OrderedDict as O
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from notas_origem import separar, juntar  # noqa: E402
@@ -360,11 +360,27 @@ def registro():
 def conferir():
     r = registro()
     erros = []
+    # as notas de 1893 que a 1C3-05 muda (V22, nota 6 de v82): o texto do registro com a troca registrada
+    import algarismos_1c3
+    trocas = Counter()
+    for c, a, b in algarismos_1c3.notas_1893_trocadas_registradas():
+        trocas[(c, a, b)] += 1
+    usadas = Counter()
     for c in SERMOES:
         _, atuais = separar(ler(c))
         reg = [e for e in r['notas'] if e['sermao'] == c]
-        if [(x['num'], x['texto']) for x in atuais] != [(e['nota'], e['texto']) for e in reg]:
+        esperado = []
+        for e in reg:
+            t = e['texto']
+            for (c2, a, b) in trocas:
+                if c2 == c and a == t:
+                    t = b
+                    usadas[(c2, a, b)] += 1
+            esperado.append((e['nota'], t))
+        if [(x['num'], x['texto']) for x in atuais] != esperado:
             erros.append('%s: as notas do arquivo não são as do registro (número e texto, na ordem)' % c)
+    if usadas != trocas:
+        erros.append('trocas registradas da 1C3-05 que não caem, uma vez cada, numa nota do registro')
         if not r.get('aplicacao') and any(x['origem'] for x in atuais):
             erros.append('%s: marca de origem no arquivo antes da aplicação' % c)
         if r.get('aplicacao'):

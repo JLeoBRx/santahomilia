@@ -320,11 +320,20 @@ def conferir():
         if atuais != gravadas:
             erros.append('as notas de 1893 dos sermões não são as do inventário (sermão e texto): %d a mais, %d a menos'
                          % (sum((atuais - gravadas).values()), sum((gravadas - atuais).values())))
-        # e as de agora continuam as mesmas (as camadas seguintes não acrescentam, tiram nem mudam nota de 1893)
+        # e as de agora continuam as mesmas: as camadas seguintes não acrescentam, tiram nem mudam nota de 1893, fora as
+        # trocas registradas da V22 (1C3-05, nota 6 de v82), cada uma numa nota do inventário
         hoje = Counter((n['sermao'], n['texto']) for n in notas_1893(agora=True))
-        if hoje != gravadas:
-            erros.append('as notas de 1893 de agora não são as do inventário (sermão e texto): %d a mais, %d a menos'
-                         % (sum((hoje - gravadas).values()), sum((gravadas - hoje).values())))
+        import algarismos_1c3
+        esperadas = Counter(gravadas)
+        for c, a, b in algarismos_1c3.notas_1893_trocadas_registradas():
+            if esperadas[(c, a)] < 1 or a == b:
+                erros.append('%s: troca registrada da 1C3-05 numa nota que não está no inventário' % c)
+            esperadas[(c, a)] -= 1
+            esperadas[(c, b)] += 1
+        esperadas = +esperadas
+        if hoje != esperadas:
+            erros.append('as notas de 1893 de agora não são as do inventário com as trocas registradas da V22 (sermão e '
+                         'texto): %d a mais, %d a menos' % (sum((hoje - esperadas).values()), sum((esperadas - hoje).values())))
         tipo_novo = {(n['sermao'], n['texto']): n['tipo'] for n in novo['notas']}
         for n in reg['notas']:
             k = (n['sermao'], n['texto'])

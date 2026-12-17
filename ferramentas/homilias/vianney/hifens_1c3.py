@@ -349,6 +349,11 @@ def aplicar(lev_json):
     for s in cat['sermoes']:
         if s['codigo'] in novos and NOME_REG not in s['revisao_1883']['registros']:
             s['revisao_1883']['registros'].append(NOME_REG)
+        if s['codigo'] in novos:
+            # «palavras» do catálogo (sequências de letras nos parágrafos): o hífen tirado junta duas em uma. Faltou na
+            # aplicação de 2026-12-17; o catálogo foi corrigido na 1C3-05 (algarismos_1c3.py)
+            s['palavras'] = len(re.findall(r'[A-Za-zÀ-ÖØ-öø-ÿŒœÆæ]+', ' '.join(re.findall(r'(?m)^@paragrafo \d+\n(.*)$',
+                                                                                         novos[s['codigo']]))))
     with open(cp, 'w', encoding='utf-8') as f:
         json.dump(cat, f, ensure_ascii=False, indent=1)
         f.write('\n')
@@ -402,10 +407,12 @@ def conferir():
     if json.loads(json.dumps(resumo(decs, itens, novos))) != json.loads(json.dumps(r['resumo'])):
         erros.append('resumo do registro diferente do recalculado')
     por = por_sermao(decs)
+    ultima = ids[-1] == CAMADA
     for c in todos():
         agora = ler(c)
         depois = camadas_1883.depois_de(c, CAMADA)
-        if depois is None or depois != agora:
+        # o texto da camada: o de agora, se ela é a última; senão, o de agora com as camadas seguintes desfeitas
+        if depois is None or (ultima and depois != agora):
             erros.append('%s: o texto de agora não é o da camada %s' % (c, CAMADA))
             continue
         if c in novos:
@@ -425,7 +432,7 @@ def conferir():
             if d['decisao'] in MUDAM and (d['antes'] + d['texto'] + d['depois']) in depois:
                 erros.append('%s: a forma antiga «%s» continua no texto' % (d['id'], d['texto']))
     for c, tr in V21_TRECHOS.items():
-        if ler(c).count(tr) != 1:
+        if (camadas_1883.depois_de(c, CAMADA) or '').count(tr) != 1:
             erros.append('%s: trecho da V21 («%s») mudou: é da 1C3-06' % (c, tr))
     for e in erros:
         print('ERRO', e)

@@ -90,6 +90,15 @@ const antesDa1C3_03 = (cod) => (CAMADAS.some((c) => c.id === '1C3-03') ? textoDe
 // o texto logo depois da 1C3-03 (antes dos hífens da 1C3-04): o teste da 1C3-03 confere nele que só mudaram espaços e
 // cabeçalhos de parágrafo; a mudança da 1C3-04 confere-se com o registro dela
 const depoisDa1C3_03 = (cod) => (CAMADAS.some((c) => c.id === '1C3-04') ? textoDepoisDe(cod, '1C3-03') : texto(cod));
+// o texto logo depois da 1C3-04 (antes dos algarismos da 1C3-05): o teste da 1C3-04 confere nele que só saíram hífens;
+// a mudança da 1C3-05 confere-se com o registro dela
+const depoisDa1C3_04 = (cod) => (CAMADAS.some((c) => c.id === '1C3-05') ? textoDepoisDe(cod, '1C3-04') : texto(cod));
+// o texto logo depois da 1C3-05 (antes das tarefas seguintes): o teste da 1C3-05 confere nele que só mudaram algarismos
+const depoisDa1C3_05 = (cod) => (CAMADAS.some((c) => c.id === '1C3-06') ? textoDepoisDe(cod, '1C3-05') : texto(cod));
+// as notas de 1893 que a 1C3-05 muda (V22: «I1» → «Il» na nota 6 de v82), como no registro dela: [sermão, texto antes, texto
+// depois]. Os testes que guardam o texto das notas de 1893 (1C2-12, 1C3-01) aceitam essa troca e só ela
+const NOTAS_1893_TROCADAS = CAMADAS.some((c) => c.id === '1C3-05')
+  ? ler('revisao-1883/algarismos-1c3.json').notas_1893_trocadas.map((x) => [x.sermao, x.antes, x.depois]) : [];
 const DEPOIS_V13 = new Map();
 const textoDepoisDaV13 = (cod) => {
   if (!DEPOIS_V13.has(cod)) DEPOIS_V13.set(cod, textoDepoisDe(cod, null));
@@ -1151,14 +1160,23 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     const notasDoArquivo = (c) => [...texto(c).matchAll(/^@nota(?: (\S+)|-sem-chamada)( (?:1883|1893|projeto))?\n(.*)$/gm)].map((m) => ({ nota: m[1] ?? 'sem chamada', marca: m[2], texto: m[3] }));
     const aplicada = Boolean(OR.aplicacao);
     assert.equal(aplicada, APLICADA_1C2_12(), 'aplicação registrada nos dois registros');
+    // (a 1C3-05 muda, pela V22, uma nota de 1893 de v82: o texto do registro com essa troca, e só ela)
+    let trocadas = 0;
+    const comTroca = (c, t) => {
+      const x = NOTAS_1893_TROCADAS.find(([c2, a]) => c2 === c && a === t);
+      if (x) trocadas++;
+      return x ? x[2] : t;
+    };
     for (const c of sermoes) {
       const arq = notasDoArquivo(c);
       const reg = OR.notas.filter((e) => e.sermao === c);
-      assert.deepEqual(arq.map((x) => [x.nota, x.texto]), reg.map((e) => [e.nota, e.texto]), `${c}: notas do registro`);
+      assert.deepEqual(arq.map((x) => [x.nota, x.texto]), reg.map((e) => [e.nota, comTroca(c, e.texto)]), `${c}: notas do registro`);
       if (!aplicada) assert.ok(arq.every((x) => !x.marca), `${c}: marca de origem antes da aplicação`);
       else assert.deepEqual(arq.map((x) => x.marca?.trim()), reg.map((e) => e.origem_proposta), `${c}: marca de origem decidida em cada nota`);
       assert.equal(arq.length, (texto(c).match(/^@nota/gm) || []).length, `${c}: cabeçalho de nota não lido`);
     }
+    assert.equal(trocadas, NOTAS_1893_TROCADAS.length, 'cada troca registrada da 1C3-05 cai numa nota do registro');
+    assert.ok(NOTAS_1893_TROCADAS.every(([c]) => c === 'v82'), 'só a nota da V22 em v82');
     assert.equal(OR.notas.length, 314);
     const por = { 1883: 0, 1893: 0, projeto: 0, inconclusiva: 0 };
     for (const e of OR.notas) por[e.origem_proposta]++;
@@ -1828,7 +1846,10 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     for (const s of CAT) {
       for (const m of texto(s.codigo).matchAll(/^@nota(?: \d+|-sem-chamada) 1893\n([^\n]*(?:\n(?!\n)[^\n]*)*)/gm)) nosSermoes.push(chave(s.codigo, m[1].replace(/\n+$/, "")));
     }
-    assert.deepEqual(INV.notas.map((n) => chave(n.sermao, n.texto)).sort(), nosSermoes.sort());
+    // (a 1C3-05 muda, pela V22, uma nota de 1893 de v82: o inventário com essa troca, e só ela)
+    const comTroca = (c, t) => (NOTAS_1893_TROCADAS.find(([c2, a]) => c2 === c && a === t) || [c, t, t])[2];
+    for (const [c, a] of NOTAS_1893_TROCADAS) assert.equal(INV.notas.filter((n) => n.sermao === c && n.texto === a).length, 1, `${c}: nota trocada no inventário`);
+    assert.deepEqual(INV.notas.map((n) => chave(n.sermao, comTroca(n.sermao, n.texto))).sort(), nosSermoes.sort());
     assert.equal(INV.notas.length, 1103);
     assert.equal(INV.resumo.notas, 1103);
     assert.equal(CAT.reduce((a, s) => a + ((s.notas_por_origem || {})['1893'] || 0), 0), 1103);
@@ -2006,7 +2027,7 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     for (const [c, trecho] of [['v02', 'plaisirs ; Il fait'], ['v06', 'le Sauveur : “ Voulez-vous'], ['v74', 'déchirants ? Hélas ! M.F., non']]) assert.ok(texto(c).includes(trecho), c);
     assert.deepEqual(R.excecoes.map((e) => e.id), ['P007', 'P050', 'P252', 'P006', 'P071', 'P237 e P238']);
     assert.deepEqual(R.observacoes.map((o) => o.sermao), ['v28', 'v29', 'v64']);
-    assert.ok(texto('v28').includes('En troisième lieu, dans ce monde') && texto('v29').includes('Oh ! que ce jour est consolant') && /^1\. – Avant que la croix/m.test(texto('v64')), 'observações sem mudança no texto');
+    assert.ok(depoisDa1C3_03('v28').includes('En troisième lieu, dans ce monde') && depoisDa1C3_03('v29').includes('Oh ! que ce jour est consolant') && /^1\. – Avant que la croix/m.test(depoisDa1C3_03('v64')), 'observações sem mudança no texto da 1C3-03 (v64 «1.» foi remetido à 1C3-05)');
     // o complemento: 4 linhas recuadas não alinhadas vistas na imagem, uma separação (P263)
     assert.equal(R.metodo.complemento_visto.length, 4);
     assert.equal(R.decisoes.find((d) => d.id === 'P263').sinal, 'recuo_nao_alinhado');
@@ -2046,19 +2067,20 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
       else assert.equal(d.novo, d.texto, `${d.id}: decisão sem mudança com forma nova`);
       if (d.decisao === 'tirar_hifen') assert.equal(d.leitura_1883.replace('-|', '').replace('|', ''), d.novo, `${d.id}: a leitura de 1883 não é a forma nova`);
       // no texto da 1C3-03 o caso está uma vez; no de agora, a forma nova está no lugar e a antiga, nas que mudam, saiu
-      const antes = textoDepoisDe(d.sermao, '1C3-03'), agora = texto(d.sermao);
+      const antes = textoDepoisDe(d.sermao, '1C3-03'), agora = depoisDa1C3_04(d.sermao);
       const conta = (t, x) => t.split(x).length - 1;
       assert.equal(conta(antes, d.antes + d.texto + d.depois), 1, `${d.id}: caso no texto da 1C3-03`);
       assert.equal(conta(agora, d.antes + d.novo + d.depois), 1, `${d.id}: forma no texto de agora`);
       if (MUDAM.includes(d.decisao)) assert.equal(conta(agora, d.antes + d.texto + d.depois), 0, `${d.id}: forma antiga ficou`);
     }
-    // nos 85 sermões: letras, notas, chamadas e parágrafos iguais aos da 1C3-03; só saem hífens; os inéditos não mudam
+    // nos 85 sermões, no texto logo depois da camada: letras, notas, chamadas e parágrafos iguais aos da 1C3-03; só saem
+    // hífens; os inéditos não mudam
     const letras = (t) => t.replace(/[\W_]/gu, '');
     const porSermao = {};
     for (const d of R.decisoes) (porSermao[d.sermao] ||= []).push(d);
     let mudados = 0;
     for (const s of CAT) {
-      const antes = textoDepoisDe(s.codigo, '1C3-03'), agora = texto(s.codigo);
+      const antes = textoDepoisDe(s.codigo, '1C3-03'), agora = depoisDa1C3_04(s.codigo);
       assert.ok(antes !== null, `${s.codigo}: a camada se desfaz`);
       assert.equal(letras(agora), letras(antes), `${s.codigo}: letras mudaram`);
       assert.equal(agora.split('\n\n@nota').slice(1).join('\n\n@nota'), antes.split('\n\n@nota').slice(1).join('\n\n@nota'), `${s.codigo}: notas mudaram`);
@@ -2080,16 +2102,106 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
       const ok = (x.antes === '-' && x.depois === '') || (x.codigo === 'v13' && x.antes === ' : ' && x.depois === '-') || (x.codigo === 'v38' && x.antes === ' ' && x.depois === '');
       assert.ok(ok, `${x.id}: troca fora do escopo ${JSON.stringify([x.antes, x.depois])}`);
     }
-    // no texto: as formas novas; o indeterminado, as observações e os inéditos como estavam; a V21 é da 1C3-06
-    assert.ok(texto('v11').includes('pas le bonheur de le connaître') && !texto('v11').includes('bon-heur'));
-    assert.ok(texto('v23').includes('ne cherchera-t-il pas') && texto('v30').includes('elle nous représente la corde'));
-    assert.ok(texto('v13').includes('le bon Dieu lui-même qui a commencé') && texto('v38').includes('coupez-le et jetez-le dans le feu'));
-    assert.ok(texto('v12').includes('ce vieux mal-embouché qui'), 'v12: indeterminado, sem mudança');
-    for (const [c, t] of [['v10', 'mettez-vous- entre'], ['v22', 'vivons nous- même'], ['v16', 'de la-sainte Vierge'], ['v60', 'croyez-peut-être'], ['v83', 'Jésus- Christ'], ['v84', 'seriez-damné']]) assert.ok(texto(c).includes(t), `${c}: observação sem mudança`);
-    for (const [c, t] of [['v82', 'Sei-gneur'], ['v80', 'conse-quetur'], ['v85', 'Saint-Sacre-ment'], ['v14', 'de-mander']]) assert.ok(texto(c).includes(t), `${c}: inédito sem mudança`);
-    for (const [c, t] of [['v21', '(non seulement) comme Dieu'], ['v28', '(non) seulement il ne m’en'], ['v42', 'croyez (vous que) Joseph']]) assert.ok(texto(c).includes(t), `${c}: V21 fica para a 1C3-06`);
+    // no texto logo depois da camada: as formas novas; o indeterminado, as observações e os inéditos como estavam; a V21 é da 1C3-06
+    assert.ok(depoisDa1C3_04('v11').includes('pas le bonheur de le connaître') && !depoisDa1C3_04('v11').includes('bon-heur'));
+    assert.ok(depoisDa1C3_04('v23').includes('ne cherchera-t-il pas') && depoisDa1C3_04('v30').includes('elle nous représente la corde'));
+    assert.ok(depoisDa1C3_04('v13').includes('le bon Dieu lui-même qui a commencé') && depoisDa1C3_04('v38').includes('coupez-le et jetez-le dans le feu'));
+    assert.ok(depoisDa1C3_04('v12').includes('ce vieux mal-embouché qui'), 'v12: indeterminado, sem mudança');
+    for (const [c, t] of [['v10', 'mettez-vous- entre'], ['v22', 'vivons nous- même'], ['v16', 'de la-sainte Vierge'], ['v60', 'croyez-peut-être'], ['v83', 'Jésus- Christ'], ['v84', 'seriez-damné']]) assert.ok(depoisDa1C3_04(c).includes(t), `${c}: observação sem mudança`);
+    for (const [c, t] of [['v82', 'Sei-gneur'], ['v80', 'conse-quetur'], ['v85', 'Saint-Sacre-ment'], ['v14', 'de-mander']]) assert.ok(depoisDa1C3_04(c).includes(t), `${c}: inédito sem mudança`);
+    for (const [c, t] of [['v21', '(non seulement) comme Dieu'], ['v28', '(non) seulement il ne m’en'], ['v42', 'croyez (vous que) Joseph']]) assert.ok(depoisDa1C3_04(c).includes(t), `${c}: V21 fica para a 1C3-06`);
     const and = REG.etapas.etapa_1.subetapas['1C3'].tarefas.andamento.find((a) => a.tarefa === '1C3-04');
     assert.match(and.estado, /^concluída/);
     assert.equal(and.registro, 'revisao-1883/hifens-1c3.json');
+  });
+  test('1C3-05: algarismos no lugar de letras (cada caso de 1883 visto na imagem; só algarismos trocados por letras) e V22 nos inéditos', () => {
+    const R = ler('revisao-1883/algarismos-1c3.json');
+    const ids = CAMADAS.map((c) => c.id);
+    assert.equal(ids.indexOf('1C3-05'), ids.indexOf('1C3-04') + 1, 'camada 1C3-05 logo depois da 1C3-04');
+    const campos = ['id', 'sermao', 'tomo', 'grupo', 'onde', 'antes', 'texto', 'depois', 'novo', 'decisao', 'pagina_1883_pdf', 'leitura_1883', 'evidencia'];
+    const tsv = fs.readFileSync(path.join(V, 'revisao-1883', 'algarismos-1c3.tsv'), 'utf8').split('\n')
+      .filter((l) => l && !l.startsWith('#') && !l.startsWith('id\t')).map((l) => Object.fromEntries(l.split('\t').map((v, i) => [campos[i], v])));
+    assert.deepEqual(R.decisoes.map((d) => campos.map((c) => String(d[c]))), tsv.map((d) => campos.map((c) => d[c])));
+    assert.deepEqual(R.decisoes.map((d) => d.id), Array.from({ length: 36 }, (_, i) => `A${String(i + 1).padStart(3, '0')}`));
+    const k = {};
+    for (const d of R.decisoes) k[d.decisao] = (k[d.decisao] || 0) + 1;
+    assert.deepEqual(k, { letra_1883: 13, ordinal: 16, sem_prova: 3, registrar: 1, v22: 3 });
+    assert.deepEqual(R.metodo.levantamento.contagem, { misto: 34, secao: 1, solto: 1 });
+    assert.deepEqual(R.resumo.trocas_por_tomo, { 1: 2, 2: 8, 3: 2, 4: 1 });
+    // cada candidato do levantamento tem a sua decisão, e vice-versa
+    const chave = (g, x) => [g, x.sermao, x.onde, x.antes, x.texto, x.depois].join('|');
+    const cand = Object.entries(R.metodo.levantamento.candidatos).flatMap(([g, v]) => v.map((x) => chave(g, x))).sort();
+    assert.deepEqual(cand, R.decisoes.map((d) => chave(d.grupo, d)).sort());
+    const MUDAM = ['letra_1883', 'v22'];
+    const V22 = ['v82', 'v84', 'v85'];
+    const conta = (t, x) => t.split(x).length - 1;
+    const algarismoPorLetra = (a, b) => a.length === b.length && a !== b && [...a].every((ch, i) => ch === b[i] || (/\d/.test(ch) && /[A-Za-zÀ-ÖØ-öø-ÿŒœÆæ]/.test(b[i])));
+    for (const d of R.decisoes) {
+      const s = CAT.find((x) => x.codigo === d.sermao);
+      assert.ok(d.evidencia.length > 20, `${d.id}: sem evidência`);
+      if (d.decisao === 'letra_1883') {
+        assert.ok(!s.inedito && d.pagina_1883_pdf && d.leitura_1883 && !V22.includes(d.sermao), `${d.id}: sem página ou leitura de 1883`);
+        assert.ok(algarismoPorLetra(d.texto, d.novo) && !/\d/.test(d.novo), `${d.id}: troca que não é só algarismo por letra`);
+        assert.ok(d.leitura_1883.replace(/\|/g, ' ').includes(d.novo), `${d.id}: a leitura de 1883 não tem a forma nova`);
+      } else if (d.decisao === 'v22') {
+        assert.ok(s.inedito && V22.includes(d.sermao) && d.texto === 'I1' && d.novo === 'Il' && !d.pagina_1883_pdf, `${d.id}: fora da V22`);
+      } else assert.equal(d.novo, d.texto, `${d.id}: decisão sem mudança com forma nova`);
+      if (d.decisao === 'sem_prova') assert.ok(d.onde === 'nota 1893' && !d.pagina_1883_pdf, `${d.id}: sem prova fora das notas de 1893`);
+      if (d.decisao === 'ordinal') assert.match(d.texto, /^\d+(?:er|e|ème|a)$/, d.id);
+      if (d.decisao === 'registrar') assert.ok(d.grupo === 'solto' && d.sermao === 'v74' && d.leitura_1883.includes('moi ! »'), d.id);
+      // no texto da 1C3-04 o caso está uma vez; no da 1C3-05, a forma nova está no lugar e a antiga, nas que mudam, saiu
+      const antes = textoDepoisDe(d.sermao, '1C3-04'), agora = depoisDa1C3_05(d.sermao);
+      assert.equal(conta(antes, d.antes + d.texto + d.depois), 1, `${d.id}: caso no texto da 1C3-04`);
+      assert.equal(conta(agora, d.antes + d.novo + d.depois), 1, `${d.id}: forma no texto da 1C3-05`);
+      if (MUDAM.includes(d.decisao)) assert.equal(conta(agora, d.antes + d.texto + d.depois), 0, `${d.id}: forma antiga ficou`);
+    }
+    assert.deepEqual(R.decisoes.filter((d) => d.decisao === 'v22').map((d) => d.sermao), V22);
+    // nos 85 sermões: só algarismos trocados por letras, nas posições decididas; chamadas, metadados e parágrafos iguais;
+    // notas iguais, fora a troca registrada da V22 na nota 6 de v82
+    const porSermao = {};
+    for (const d of R.decisoes) if (MUDAM.includes(d.decisao)) (porSermao[d.sermao] ||= []).push(d);
+    const notas = (t) => t.split('\n\n@nota').slice(1).join('\n\n@nota');
+    let mudados = 0, trocas = 0;
+    for (const s of CAT) {
+      const c = s.codigo, antes = textoDepoisDe(c, '1C3-04'), agora = depoisDa1C3_05(c);
+      assert.equal(agora.length, antes.length, `${c}: tamanho`);
+      const dif = [...antes].map((ch, i) => [ch, agora[i]]).filter(([a, b]) => a !== b);
+      assert.ok(dif.every(([a, b]) => /\d/.test(a) && /[A-Za-zÀ-ÖØ-öø-ÿŒœÆæ]/.test(b)), `${c}: mudou algo que não é algarismo por letra`);
+      const ds = porSermao[c] || [];
+      assert.equal(dif.length, ds.reduce((n, d) => n + [...d.texto].filter((ch, i) => ch !== d.novo[i]).length, 0), `${c}: trocas fora das decisões`);
+      trocas += dif.length;
+      assert.deepEqual(agora.match(/\[\^[^\]]+\]/g), antes.match(/\[\^[^\]]+\]/g), `${c}: chamadas mudaram`);
+      assert.deepEqual(agora.match(/^@.*$/gm), antes.match(/^@.*$/gm), `${c}: metadados e parágrafos mudaram`);
+      if (c === 'v82') assert.equal(notas(agora), notas(antes).replace('dans la guerre. I1 leur fit', 'dans la guerre. Il leur fit'), 'v82: só a nota da V22');
+      else assert.equal(notas(agora), notas(antes), `${c}: notas mudaram`);
+      assert.equal(agora !== antes, ds.length > 0, `${c}: mudou sem decisão, ou decisão sem mudança`);
+      const noCat = s.revisao_1883?.registros?.includes('revisao-1883/algarismos-1c3.json') ?? false;
+      assert.equal(noCat, ds.length > 0 && !s.inedito, `${c}: registro no catálogo`);
+      if (s.inedito) assert.ok(!s.revisao_1883 && (agora === antes || V22.includes(c)), `${c}: inédito fora da V22`);
+      // «palavras» do catálogo igual à contagem do texto de agora (a 1C3-04 deixou 25 desatualizados; corrigidos aqui)
+      const pars = [...texto(c).matchAll(/^@paragrafo \d+\n(.*)$/gm)].map((m) => m[1]);
+      assert.equal(s.palavras, (pars.join(' ').match(/[A-Za-zÀ-ÖØ-öø-ÿŒœÆæ]+/g) || []).length, `${c}: palavras`);
+      // nenhum «I1», «i1» ou «1’on» sobra
+      assert.ok(!/(?<![\w])(?:[Ii]1|1’on)(?![\w])/.test(agora), `${c}: algarismo no lugar de letra restante`);
+      if (ds.length) mudados++;
+    }
+    assert.equal(mudados, 15);
+    assert.equal(trocas, 16);
+    assert.equal(R.itens.length, 16);
+    assert.ok(R.itens.every((x) => /^\d$/.test(x.antes) && /^[A-Za-z]$/.test(x.depois)), 'cada troca é um algarismo por uma letra');
+    assert.deepEqual(R.notas_1893_trocadas.map((x) => [x.sermao, x.depois === x.antes.replace('I1 leur fit', 'Il leur fit') && x.antes !== x.depois]), [['v82', true]]);
+    // no texto da 1C3-05: as formas novas; os casos sem prova, o v74 e os ordinais como estavam
+    assert.match(depoisDa1C3_05('v64'), /^I\. – Avant que la croix/m);
+    for (const [c, t] of [['v10', 'montrer que la prière'], ['v43', 'une personne que l’on sait'], ['v53', 'ne nous donne-t-il pas'], ['v45', 'du corps, il leur dit'], ['v82', 'Il leur fit servir'], ['v84', 'Il le ramena'], ['v85', 'Il n’y a que les papes']]) assert.ok(depoisDa1C3_05(c).includes(t), `${c}: forma nova`);
+    for (const [c, t] of [['v47', 'ROM. XIII, 9-1O.'], ['v49', 'PS. LXXXIII, 1l.'], ['v51', 'au 3O septembre'], ['v74', 'malheur à moi 1 ” Le pape'], ['v15', 'Epist. 22a ad Eustochium.'], ['v52', 'Hom. 1a super Missus est']]) assert.ok(depoisDa1C3_05(c).includes(t), `${c}: sem mudança`);
+    const D = Object.fromEntries(REG.decisoes.map((d) => [d.id, d]));
+    assert.match(D.V22.estado, /^aplicada na 1C3-05 \(2026-12-17\)/);
+    assert.deepEqual(D.V22.historico_do_estado, ['decidida, não aplicada']);
+    const A = REG.etapas.etapa_1.subetapas['1C3'].tarefas.andamento;
+    const and = A.find((a) => a.tarefa === '1C3-05');
+    assert.match(and.estado, /^concluída/);
+    assert.equal(and.registro, 'revisao-1883/algarismos-1c3.json');
+    assert.equal(and.excecoes_para_o_relatorio.length, 2);
+    assert.match(A.find((a) => a.tarefa === '1C3-04').correcao_posterior, /palavras/);
   });
 });

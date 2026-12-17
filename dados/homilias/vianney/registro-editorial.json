@@ -2014,7 +2014,7 @@
     },
     "1C3": {
      "nome": "Fechamento da Etapa 1",
-     "estado": "em andamento: autorizada em 2026-12-16 («Vianney — Aprovação da V13, atualização documental e execução da 1C3» (responsável, 2026-12-16)); tarefas 1C3-01 a 1C3-07 registradas; 1C3-01, 1C3-02 e 1C3-03 concluídas em 2026-12-16; 1C3-04 concluída em 2026-12-17",
+     "estado": "em andamento: autorizada em 2026-12-16 («Vianney — Aprovação da V13, atualização documental e execução da 1C3» (responsável, 2026-12-16)); tarefas 1C3-01 a 1C3-07 registradas; 1C3-01, 1C3-02 e 1C3-03 concluídas em 2026-12-16; 1C3-04 e 1C3-05 concluídas em 2026-12-17",
      "plano": [
       "Revisão das notas só de 1893 de todos os tomos (procurar comentários que não pareçam da edição de 1893, como o de v21).",
       "Notas sem chamada e chamadas sem nota (14 sermões, COLACAO.md).",
@@ -2242,7 +2242,43 @@
          "v80 «Sain-Esprit» (inédito): letra a menos, não hífen; fora do escopo; sem mudança.",
          "Compostos e inversões que 1883 imprime com espaço («Notre Seigneur», «au devant», «pensez vous»…): diferença ortográfica fora do escopo (V11), sem mudança."
         ],
-        "testes": "teste novo da 1C3-04 (decisões do TSV e do registro, cada candidato do levantamento com decisão, cada caso no texto antes e depois, letras, notas, chamadas e parágrafos iguais nos 85 sermões, só hífens tirados, inéditos sem mudança, indeterminado e observações sem mudança, V21 intacta); o teste da 1C3-03 passa a ler o texto logo depois da sua camada; o da 1C2-03 aceita a V16 aplicada na 1C3-04."
+        "testes": "teste novo da 1C3-04 (decisões do TSV e do registro, cada candidato do levantamento com decisão, cada caso no texto antes e depois, letras, notas, chamadas e parágrafos iguais nos 85 sermões, só hífens tirados, inéditos sem mudança, indeterminado e observações sem mudança, V21 intacta); o teste da 1C3-03 passa a ler o texto logo depois da sua camada; o da 1C2-03 aceita a V16 aplicada na 1C3-04.",
+        "correcao_posterior": "Catálogo: «nenhuma contagem muda» estava errado. Os 77 hífens tirados mudaram o campo «palavras» (sequências de letras nos parágrafos) em 25 sermões dos tomos 1 a 3 (−77 no total), e a aplicação não o atualizou. Corrigido na 1C3-05 (2026-12-17), com a conferência da 1C3-05 e um teste passando a cobrir «palavras» nos 85 sermões; hifens_1c3.py aplicar passa a atualizar o campo."
+       },
+       {
+        "tarefa": "1C3-05",
+        "estado": "concluída: 13 algarismos no lugar de letras conferidos na imagem de 1883 e trocados pela letra (12 no corpo dos tomos 1 a 3 e v64 «I.»); V22 aplicada nos inéditos v82, v84 e v85; 3 notas de 1893 sem prova, v74 «moi 1» e 16 ordinais registrados sem mudança (2026-12-17)",
+        "data": "2026-12-17",
+        "ponto_de_partida": "c3c489c",
+        "registro": "revisao-1883/algarismos-1c3.json",
+        "decisoes": "revisao-1883/algarismos-1c3.tsv",
+        "camada": "1C3-05 (revisao-1883/camadas-posteriores.json), depois da 1C3-04",
+        "ferramenta": "ferramentas/homilias/vianney/algarismos_1c3.py (levantar, folhas, simular, aplicar, conferir)",
+        "resultado": {
+         "metodo": "Levantamento no texto dos 85 sermões (estado da 1C3-04), fora das linhas de metadados e das chamadas: palavras com algarismo e letra (34), parágrafo que começa por número arábico de seção (1, v64) e algarismo solto antes de aspas de fecho (1, v74). Acha os 21 casos listados no registro editorial (12 no corpo dos tomos 1 a 3, 5 nas notas de 1893, 3 nos inéditos e v64, remetido pela 1C3-03), 14 ordinais e v74. Cada caso do texto de 1883 visto na imagem (recortes a 3×, ampliação a 7× em v32, v40, v42 e v53); as notas de 1893 procuradas nas páginas do sermão em 1883.",
+         "criterio": "Muda só o algarismo pela letra que a imagem de 1883 mostra (V11; pontuação e espaçamento do texto ficam, V13), como nos oito do tomo 4 (1C2-15). Sem imagem, o texto não muda («o OCR não é prova»), fora a V22, exceção expressa para os três «I1» dos inéditos.",
+         "decisoes": {
+          "letra_1883": 13,
+          "v22": 3,
+          "ordinal": 16,
+          "sem_prova": 3,
+          "registrar": 1
+         },
+         "trocas": "tomo 1: v10 «1a» → «la», v18 «I1» → «Il»; tomo 2: «I1» → «Il» em v32, v34, v35 (2), v40, v41 e v42, v43 «1’on» → «l’on»; tomo 3: v45 «i1» → «il», v53 «donne-t-i1» → «donne-t-il»; tomo 4: v64 «1. – Avant» → «I. – Avant» (1883 «I. Avant»; o travessão é a forma do projeto); inéditos (V22): v82 (nota 6, de 1893), v84 e v85 «I1» → «Il».",
+         "trocas_total": 16,
+         "sermoes_alterados": 15,
+         "catalogo": "registro acrescentado em revisao_1883.registros dos 12 sermões de 1883 alterados (os inéditos não têm «revisao_1883»: a V22 fica no registro da tarefa); «palavras» atualizado em 26 sermões: v43 e v64 (+1 cada) por esta tarefa e os 25 que a 1C3-04 deixou desatualizados.",
+         "notas": "Só a nota 6 de v82 (V22) muda; as conferências do inventário de 1893 (1C3-01) e da origem das notas do tomo 4 (1C2-12) passam a aceitar essa troca registrada, e só ela."
+        },
+        "excecoes_para_o_relatorio": [
+         "Notas de 1893 com letra no lugar de algarismo, sem prova documental (texto não alterado): v47 «ROM. XIII, 9-1O.» (9-10), v49 «PS. LXXXIII, 1l.» (11), v51 «au 3O septembre» (30). 1883 não imprime essas notas e não há imagem da edição de 1893; a transcrição de 1893 recebida já traz as mesmas formas. A V22 só cobre os três «I1» dos inéditos.",
+         "v74 «malheur à moi 1 ” Le pape» (tomo 4): 1883 imprime «moi ! »» (p. 197 do PDF do tomo 4). Algarismo no lugar de um sinal de pontuação: fora do escopo da 1C3-05; anotado para a V13 (1C2-11, 1C2-15), não entrou no levantamento da V13 nem foi aplicado. Texto não alterado."
+        ],
+        "observacoes_para_o_relatorio": [
+         "Ordinais registrados sem mudança: «1er» (7), «2e» (2), «22e», «13e», «54e», «3ème», «2ème» e, nas notas de 1893, «Epist. 22a» (v15) e «Hom. 1a» (v52), abreviaturas latinas de ordinal (o próprio corpus cita as mesmas obras como «Lettre 22e» e «Hom. 2e», v58).",
+         "Catálogo: o campo «palavras» estava desatualizado desde a 1C3-04 em 25 sermões; corrigido nesta tarefa."
+        ],
+        "testes": "teste novo da 1C3-05 (decisões do TSV e do registro, levantamento refeito com decisão para cada caso, cada caso antes e depois, só algarismos trocados por letras, notas fora da V22, chamadas, parágrafos e pontuação iguais nos 85 sermões, casos sem mudança intactos, nenhum algarismo no lugar de letra restante fora os registrados, «palavras» do catálogo igual ao texto nos 85 sermões); os testes da 1C3-03 e da 1C3-04 passam a ler o texto logo depois da sua camada; os da 1C2-12 e da 1C3-01 aceitam a troca registrada da V22 na nota 6 de v82, e só ela."
        }
       ]
      }
@@ -3364,7 +3400,10 @@
    "registro": "Registrar a leitura anterior, a correção e a justificativa de cada caso.",
    "alcance": "Só estes três casos. A autorização não se estende a outros casos sem nova decisão.",
    "aplicacao": "Na 1C3.",
-   "estado": "decidida, não aplicada"
+   "estado": "aplicada na 1C3-05 (2026-12-17): «I1» → «Il» em v82 (nota 6, de 1893), v84 e v85, sem imagem de 1883; forma anterior, correção e justificativa de cada caso em revisao-1883/algarismos-1c3.json (A034, A035, A036)",
+   "historico_do_estado": [
+    "decidida, não aplicada"
+   ]
   },
   {
    "id": "V23",
