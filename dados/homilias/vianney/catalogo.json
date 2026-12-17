@@ -55,7 +55,8 @@
      "revisao-1883/registro-tomo1-d.json",
      "revisao-1883/registro-tomo1.json",
      "revisao-1883/pontuacao-aplicacao-tomo1.json",
-     "revisao-1883/paragrafos-1c3.json"
+     "revisao-1883/paragrafos-1c3.json",
+     "revisao-1883/divergencias-1c3.json"
     ],
     "diferencas_conferidas": 107,
     "trocadas": 102,
@@ -228,7 +229,7 @@
    ],
    "paragrafos": 24,
    "notas": 7,
-   "palavras": 7090,
+   "palavras": 7092,
    "arquivo": "homilias/vianney/frances/v04",
    "colacao_1883": {
     "cobertura": 98.7,
@@ -249,7 +250,8 @@
      "revisao-1883/registro-tomo1-d.json",
      "revisao-1883/registro-tomo1.json",
      "revisao-1883/pontuacao-aplicacao-tomo1.json",
-     "revisao-1883/paragrafos-1c3.json"
+     "revisao-1883/paragrafos-1c3.json",
+     "revisao-1883/divergencias-1c3.json"
     ],
     "diferencas_conferidas": 110,
     "trocadas": 108,
@@ -1154,7 +1156,8 @@
      "revisao-1883/pontuacao-aplicacao-tomo1.json",
      "revisao-1883/chamadas-tomos1a3.json",
      "revisao-1883/paragrafos-1c3.json",
-     "revisao-1883/hifens-1c3.json"
+     "revisao-1883/hifens-1c3.json",
+     "revisao-1883/divergencias-1c3.json"
     ],
     "diferencas_conferidas": 28,
     "trocadas": 19,
@@ -1273,7 +1276,8 @@
      "revisao-1883/registro-tomo1-d.json",
      "revisao-1883/registro-tomo1.json",
      "revisao-1883/pontuacao-aplicacao-tomo1.json",
-     "revisao-1883/paragrafos-1c3.json"
+     "revisao-1883/paragrafos-1c3.json",
+     "revisao-1883/divergencias-1c3.json"
     ],
     "diferencas_conferidas": 45,
     "trocadas": 38,
@@ -1725,7 +1729,8 @@
      "revisao-1883/registro-tomo2.json",
      "revisao-1883/pontuacao-aplicacao-tomo2.json",
      "revisao-1883/paragrafos-1c3.json",
-     "revisao-1883/hifens-1c3.json"
+     "revisao-1883/hifens-1c3.json",
+     "revisao-1883/divergencias-1c3.json"
     ],
     "diferencas_conferidas": 20,
     "trocadas": 16,
@@ -2640,7 +2645,8 @@
      "revisao-1883/pontuacao-aplicacao-tomo2.json",
      "revisao-1883/paragrafos-1c3.json",
      "revisao-1883/hifens-1c3.json",
-     "revisao-1883/algarismos-1c3.json"
+     "revisao-1883/algarismos-1c3.json",
+     "revisao-1883/divergencias-1c3.json"
     ],
     "diferencas_conferidas": 14,
     "trocadas": 7,
@@ -4215,7 +4221,8 @@
      "revisao-1883/registro-tomo4-d.json",
      "revisao-1883/registro-tomo4-e.json",
      "revisao-1883/registro-tomo4.json",
-     "revisao-1883/pontuacao-aplicacao-tomo4.json"
+     "revisao-1883/pontuacao-aplicacao-tomo4.json",
+     "revisao-1883/divergencias-1c3.json"
     ],
     "diferencas_conferidas": 15,
     "trocadas": 8,
@@ -5159,7 +5166,8 @@
      "revisao-1883/registro-tomo4-d.json",
      "revisao-1883/registro-tomo4-e.json",
      "revisao-1883/registro-tomo4.json",
-     "revisao-1883/pontuacao-aplicacao-tomo4.json"
+     "revisao-1883/pontuacao-aplicacao-tomo4.json",
+     "revisao-1883/divergencias-1c3.json"
     ],
     "diferencas_conferidas": 7,
     "trocadas": 3,

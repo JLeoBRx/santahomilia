@@ -2014,7 +2014,7 @@
     },
     "1C3": {
      "nome": "Fechamento da Etapa 1",
-     "estado": "em andamento: autorizada em 2026-12-16 («Vianney — Aprovação da V13, atualização documental e execução da 1C3» (responsável, 2026-12-16)); tarefas 1C3-01 a 1C3-07 registradas; 1C3-01, 1C3-02 e 1C3-03 concluídas em 2026-12-16; 1C3-04 e 1C3-05 concluídas em 2026-12-17",
+     "estado": "em andamento: autorizada em 2026-12-16 («Vianney — Aprovação da V13, atualização documental e execução da 1C3» (responsável, 2026-12-16)); tarefas 1C3-01 a 1C3-07 registradas; 1C3-01, 1C3-02 e 1C3-03 concluídas em 2026-12-16; 1C3-04, 1C3-05 e 1C3-06 concluídas em 2026-12-17",
      "plano": [
       "Revisão das notas só de 1893 de todos os tomos (procurar comentários que não pareçam da edição de 1893, como o de v21).",
       "Notas sem chamada e chamadas sem nota (14 sermões, COLACAO.md).",
@@ -2279,6 +2279,36 @@
          "Catálogo: o campo «palavras» estava desatualizado desde a 1C3-04 em 25 sermões; corrigido nesta tarefa."
         ],
         "testes": "teste novo da 1C3-05 (decisões do TSV e do registro, levantamento refeito com decisão para cada caso, cada caso antes e depois, só algarismos trocados por letras, notas fora da V22, chamadas, parágrafos e pontuação iguais nos 85 sermões, casos sem mudança intactos, nenhum algarismo no lugar de letra restante fora os registrados, «palavras» do catálogo igual ao texto nos 85 sermões); os testes da 1C3-03 e da 1C3-04 passam a ler o texto logo depois da sua camada; os da 1C2-12 e da 1C3-01 aceitam a troca registrada da V22 na nota 6 de v82, e só ela."
+       },
+       {
+        "tarefa": "1C3-06",
+        "estado": "concluída: 9 casos nomeados pelas decisões V21, V23 e V24 e pela regra geral da Etapa 1, cada um visto na imagem de 1883 e aplicado (9 trocas em 8 sermões); nenhum caso ficou sem solução documental (2026-12-17)",
+        "data": "2026-12-17",
+        "ponto_de_partida": "e0834c6",
+        "registro": "revisao-1883/divergencias-1c3.json",
+        "decisoes": "revisao-1883/divergencias-1c3.tsv",
+        "camada": "1C3-06 (revisao-1883/camadas-posteriores.json), depois da 1C3-05",
+        "ferramenta": "ferramentas/homilias/vianney/divergencias_1c3.py (folhas, simular, aplicar, conferir)",
+        "resultado": {
+         "metodo": "Sem levantamento: os casos são os que as decisões nomeiam, um a um, e a ferramenta só aceita esses (D01 a D09). Cada um localizado uma vez no texto da 1C3-05 e visto na imagem de 1883 (recortes a 3× da linha e de duas linhas de cada lado).",
+         "criterio": "V21: hífen e posição impressos em 1883, só nos três casos. V23: referência de 1883 no corpo, nota de 1893 como variante, parêntese solto mudado só com prova da imagem. V24: números de seção com o ponto de 1883 e o travessão do projeto; apóstrofo solto retirado; direção das aspas conferida na imagem, sem mudar palavras nem outra pontuação; v01 «la victime» de 1883.",
+         "decisoes": {
+          "V21": 3,
+          "V23": 1,
+          "V24": 5
+         },
+         "trocas": "v01 «I – Nous» → «I. – Nous» (1883 «I. — Nous», tomo 1 p. 22) e «(serez) les victimes» → «(serez) la victime» (p. 30); v04 «aumône [^4]). ” Il y a» → «aumône [^4]. ” (Dan. IV, 24). Il y a» (p. 97); v19 «nuit. ” ” Allez» → «nuit. ” “ Allez» (p. 354); v21 «(non-seulement)» (p. 406); v28 «(non-)seulement» (tomo 2 p. 116); v42 «croyez-(vous que)» (tomo 2 p. 420); v66 «I – Si» → «I. – Si» (1883 «I. Si», tomo 4 p. 51); v78 «Dieu’ !» → «Dieu !» (tomo 4 p. 258).",
+         "trocas_total": 9,
+         "sermoes_alterados": 8,
+         "catalogo": "registro acrescentado em revisao_1883.registros dos 8 sermões alterados; «palavras» de v04 de 7090 para 7092 («Dan», «IV»); nos outros sete a contagem não muda.",
+         "notas": "Nenhuma nota nem chamada muda; a nota 4 de v04 (1893, «Dan. IV, 24.») e a sua chamada ficam como variante (V23, V10)."
+        },
+        "excecoes_para_o_relatorio": [],
+        "observacoes_para_o_relatorio": [
+         "v04: a referência segue a forma escrita na V23, «(Dan. IV, 24).»; 1883 imprime o numeral em versalete («iv»). A chamada [^4] fica com o espaço que a camada recebida tem antes dela (há outros seis casos de espaço antes de chamada no corpus, v33, v70 (3), v72 e v83, fora do escopo, como na V13). Com a referência no corpo e a nota de 1893 mantida, a informação aparece duas vezes, como a V23 determina.",
+         "v19: 1883 não imprime aspas no trecho «Oh! mon Père … cette nuit. Allez, mon ami, lui dit le Père, recommandez-vous à la sainte Vierge;» (tomo 1 p. 354); as aspas são da camada recebida e ficam; só a direção da que abre a fala do Padre foi corrigida."
+        ],
+        "testes": "teste novo da 1C3-06 (decisões do TSV e do registro iguais às autorizadas, cada caso com página e leitura de 1883, cada troca no lugar, forma antiga ausente, só os 8 sermões mudam nesta camada, notas, chamadas e linhas de metadados iguais, nota 4 de v04 intacta, V21 sem extensão, «palavras» do catálogo); o teste dos parênteses da V11 e os demais que verificavam as formas anteriores passam a ler o texto logo antes desta camada, sem perder o que verificam."
        }
       ]
      }
@@ -3385,7 +3415,10 @@
    "decisao": "Seguir a forma impressa em 1883 nos três casos: v21 «(non-seulement)», reproduzir o hífen; v28 «(non-)seulement», reproduzir o hífen e a sua posição dentro dos parênteses; v42 «croyez-(vous que)», reproduzir o hífen.",
    "alcance": "Só estes três casos. Não autoriza normalizar os demais hífens do projeto, que continuam sujeitos às regras e tarefas próprias (V11, V14, V16).",
    "aplicacao": "Na etapa correspondente da 1C3, com conferência na imagem; nada aplicado agora.",
-   "estado": "decidida, não aplicada"
+   "estado": "aplicada na 1C3-06 (2026-12-17): v21 «(non-seulement)», v28 «(non-)seulement», v42 «croyez-(vous que)», cada um visto na imagem de 1883 (tomo 1 p. 406, tomo 2 p. 116 e p. 420); só estes três casos; forma anterior, leitura de 1883 e evidência em revisao-1883/divergencias-1c3.json (D05, D06, D07)",
+   "historico_do_estado": [
+    "decidida, não aplicada"
+   ]
   },
   {
    "id": "V22",
@@ -3414,7 +3447,10 @@
     "O parêntese solto em «aumône [^4]).» é examinado na conferência da 1C3, considerando o contexto completo das duas camadas. Não apagá-lo nem deslocá-lo por conjectura. Se a imagem demonstrar a solução, seguir a evidência de 1883; caso contrário, preservar a forma recebida e registrar a divergência."
    ],
    "aplicacao": "Na 1C3, com conferência na imagem de 1883.",
-   "estado": "decidida, não aplicada"
+   "estado": "aplicada na 1C3-06 (2026-12-17): a referência «(Dan. IV, 24).» voltou ao corpo de v04, depois das aspas, como 1883 imprime («l’aumône. » (Dan. iv, 24). Il y a», tomo 1 p. 97); a imagem demonstra que o parêntese solto de «aumône [^4]).» é o fecho dessa referência, por isso ele deu lugar a ela; a chamada [^4] e a nota 4 de 1893 («Dan. IV, 24.») ficam como variante; revisao-1883/divergencias-1c3.json (D03)",
+   "historico_do_estado": [
+    "decidida, não aplicada"
+   ]
   },
   {
    "id": "V24",
@@ -3433,7 +3469,10 @@
     "Prefácio de 1925 (80 sermões) e os 77 achados em 1883: observação documental no relatório final, sem conjectura."
    ],
    "aplicacao": "Na 1C3: v13-s078 e v38-s052 na 1C3-04; números de seção, v78 e v19 na 1C3-06; v05 na 1C3-03; v64, v65 e o prefácio no relatório da 1C3-07.",
-   "estado": "aplicada em parte: v05 na 1C3-03 (2026-12-16); v13-s078 e v38-s052 na 1C3-04 (2026-12-17); números de seção, v78, v19 e v01 «la victime» na 1C3-06; v64, v65, os itens de caixa e o prefácio no relatório da 1C3-07"
+   "estado": "aplicada em parte: v05 na 1C3-03 (2026-12-16); v13-s078 e v38-s052 na 1C3-04 (2026-12-17); na 1C3-06 (2026-12-17), números de seção de v01 e v66 («I. – »), v78 (apóstrofo solto retirado), v19 (direção das aspas conferida na imagem: «nuit. ” “ Allez») e v01 «la victime» (revisao-1883/divergencias-1c3.json, D01, D02, D04, D08, D09); v64, v65, os itens de caixa e o prefácio no relatório da 1C3-07",
+   "historico_do_estado": [
+    "aplicada em parte: v05 na 1C3-03 (2026-12-16); v13-s078 e v38-s052 na 1C3-04 (2026-12-17); números de seção, v78, v19 e v01 «la victime» na 1C3-06; v64, v65, os itens de caixa e o prefácio no relatório da 1C3-07"
+   ]
   }
  ]
 }

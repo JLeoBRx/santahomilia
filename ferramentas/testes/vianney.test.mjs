@@ -385,12 +385,23 @@ describe('Vianney, Etapa 1: catálogo e texto francês', () => {
     assert.match(texto('v43'), /cet enfant ; mais \(dès\) qu’il/);
     assert.match(texto('v43'), /\(je ne veux pas dire, qu’il ne faut pas/);
     assert.match(texto('v55'), /^\(S\. Matth\., V, 8\.\)$/m);
-    // divergências adiadas: continuam como estavam (revisão lexical e ortográfica à parte; tomo 4 na 1C2)
-    assert.match(texto('v21'), /\(non seulement\) comme/);
-    assert.match(texto('v28'), /\(non\) seulement il ne/);
-    assert.match(texto('v42'), /croyez \(vous que\) Joseph/);
-    assert.match(texto('v01'), /où vous \(serez\) les victimes de ma colère/);
-    assert.match(texto('v04'), /l’aumône \[\^4\]\)\. ”/);
+    // divergências adiadas: continuaram como estavam até a 1C3-06 (revisão lexical e ortográfica à parte; tomo 4 na 1C2),
+    // que as resolveu pelas decisões V21, V23 e V24, cada uma vista na imagem de 1883 (o teste da 1C3-06 confere o registro)
+    assert.match(depoisDa1C3_05('v21'), /\(non seulement\) comme/);
+    assert.match(depoisDa1C3_05('v28'), /\(non\) seulement il ne/);
+    assert.match(depoisDa1C3_05('v42'), /croyez \(vous que\) Joseph/);
+    assert.match(depoisDa1C3_05('v01'), /où vous \(serez\) les victimes de ma colère/);
+    assert.match(depoisDa1C3_05('v04'), /l’aumône \[\^4\]\)\. ”/);
+    if (CAMADAS.some((c) => c.id === '1C3-06')) {
+      assert.match(texto('v21'), /\(non-seulement\) comme/);
+      assert.match(texto('v28'), /\(non-\)seulement il ne/);
+      assert.match(texto('v42'), /croyez-\(vous que\) Joseph/);
+      assert.match(texto('v01'), /où vous \(serez\) la victime de ma colère/);
+      assert.match(texto('v04'), /l’aumône \[\^4\]\. ” \(Dan\. IV, 24\)\. Il y a/);
+      for (const [c, rx] of [['v21', /\(non seulement\)/], ['v28', /\(non\) seulement/], ['v42', /croyez \(vous que\)/], ['v01', /les victimes de ma colère/], ['v04', /\[\^4\]\)/]]) {
+        assert.ok(!rx.test(texto(c)), `${c}: a forma adiada continua no texto depois da 1C3-06`);
+      }
+    }
     // as do tomo 4 (v71, v76, v77) só mudam na 1C2-07, pelas regras aprovadas (V12 e V11)
     if (!APLICADA_1C2_07()) {
       assert.match(texto('v71'), /^\(LÉVIT\., XIXX, 2\.\)$/m);
@@ -2203,5 +2214,95 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.equal(and.registro, 'revisao-1883/algarismos-1c3.json');
     assert.equal(and.excecoes_para_o_relatorio.length, 2);
     assert.match(A.find((a) => a.tarefa === '1C3-04').correcao_posterior, /palavras/);
+  });
+
+  test('1C3-06: divergências adiadas da V11 e decisões específicas (V21, V23, V24; cada caso visto na imagem de 1883, só os nomeados)', () => {
+    const R = ler('revisao-1883/divergencias-1c3.json');
+    const ids = CAMADAS.map((c) => c.id);
+    assert.equal(ids.indexOf('1C3-06'), ids.indexOf('1C3-05') + 1, 'camada 1C3-06 logo depois da 1C3-05');
+    const campos = ['id', 'sermao', 'tomo', 'decisao', 'antes', 'texto', 'depois', 'novo', 'pagina_1883_pdf', 'leitura_1883', 'evidencia'];
+    const tsv = fs.readFileSync(path.join(V, 'revisao-1883', 'divergencias-1c3.tsv'), 'utf8').split('\n')
+      .filter((l) => l && !l.startsWith('#') && !l.startsWith('id\t')).map((l) => Object.fromEntries(l.split('\t').map((v, i) => [campos[i], v])));
+    assert.deepEqual(R.decisoes.map((d) => campos.map((c) => String(d[c]))), tsv.map((d) => campos.map((c) => d[c])));
+    // só os casos que as decisões nomeiam, com a forma que elas autorizam
+    const AUTORIZADAS = [
+      ['D01', 'v01', 'V24', 'I – Nous lisons', 'I. – Nous lisons', /^I\. — Nous lisons/],
+      ['D02', 'v01', 'V24', '(serez) les victimes de ma colère', '(serez) la victime de ma colère', /\(serez\) la victime de ma/],
+      ['D03', 'v04', 'V23', 'par l’aumône [^4]). ” Il y a', 'par l’aumône [^4]. ” (Dan. IV, 24). Il y a', /l’aumône\. » \(Dan\.\| iv, 24\)\. Il y a/],
+      ['D04', 'v19', 'V24', 'cette nuit. ” ” Allez, mon ami', 'cette nuit. ” “ Allez, mon ami', /cette nuit\. Allez,\| mon ami, lui dit le Père/],
+      ['D05', 'v21', 'V21', '(non seulement) comme Dieu', '(non-seulement) comme Dieu', /\(non-seulement\) comme Dieu/],
+      ['D06', 'v28', 'V21', '(non) seulement il ne m’en', '(non-)seulement il ne m’en', /\(non-\)seulement il ne m’en/],
+      ['D07', 'v42', 'V21', 'croyez (vous que) Joseph', 'croyez-(vous que) Joseph', /croyez-\(vous que\) Joseph/],
+      ['D08', 'v66', 'V24', 'I – Si nous ouvrons', 'I. – Si nous ouvrons', /^I\. Si nous ouvrons/],
+      ['D09', 'v78', 'V24', 'ô mon Dieu’ ! comment', 'ô mon Dieu ! comment', /ô mon Dieu! comment/],
+    ];
+    assert.deepEqual(R.decisoes.map((d) => [d.id, d.sermao, d.decisao, d.texto, d.novo]), AUTORIZADAS.map((a) => a.slice(0, 5)));
+    const conta = (t, x) => t.split(x).length - 1;
+    for (const [id, , , , , rx] of AUTORIZADAS) {
+      const d = R.decisoes.find((x) => x.id === id);
+      const s = CAT.find((x) => x.codigo === d.sermao);
+      assert.ok(!s.inedito && s.tomo === d.tomo && /^\d+$/.test(d.pagina_1883_pdf) && d.evidencia.length > 40, `${id}: tomo, página ou evidência`);
+      assert.match(d.leitura_1883, rx, `${id}: leitura de 1883`);
+      const antes = textoDepoisDe(d.sermao, '1C3-05'), agora = textoDepoisDe(d.sermao, '1C3-06');
+      assert.equal(conta(antes, d.antes + d.texto + d.depois), 1, `${id}: caso no texto da 1C3-05`);
+      assert.equal(conta(agora, d.antes + d.novo + d.depois), 1, `${id}: forma nova no texto da 1C3-06`);
+      assert.equal(conta(agora, d.antes + d.texto + d.depois), 0, `${id}: forma antiga ficou`);
+    }
+    // v19: 1883 não imprime aspas no trecho; só a direção de uma aspa muda
+    assert.ok(!/[“”«»]/.test(R.decisoes.find((d) => d.id === 'D04').leitura_1883));
+    // nos 85 sermões: o texto da 1C3-06 é exatamente o da 1C3-05 com as trocas decididas, e nada mais; notas, chamadas,
+    // metadados e parágrafos iguais; registro no catálogo só nos alterados; «palavras» igual ao texto
+    const notas = (t) => t.split('\n\n@nota').slice(1).join('\n\n@nota');
+    const porSermao = {};
+    for (const d of R.decisoes) (porSermao[d.sermao] ||= []).push(d);
+    let mudados = 0;
+    for (const s of CAT) {
+      const c = s.codigo, antes = textoDepoisDe(c, '1C3-05'), agora = textoDepoisDe(c, '1C3-06');
+      const ds = porSermao[c] || [];
+      let esperado = antes;
+      for (const d of ds) esperado = esperado.replace(d.antes + d.texto + d.depois, d.antes + d.novo + d.depois);
+      assert.equal(agora, esperado, `${c}: mudou algo fora das decisões da 1C3-06`);
+      assert.equal(agora !== antes, ds.length > 0, `${c}: mudou sem decisão, ou decisão sem mudança`);
+      assert.deepEqual(agora.match(/\[\^[^\]]+\]/g), antes.match(/\[\^[^\]]+\]/g), `${c}: chamadas mudaram`);
+      assert.deepEqual(agora.match(/^@.*$/gm), antes.match(/^@.*$/gm), `${c}: metadados e parágrafos mudaram`);
+      assert.equal(notas(agora), notas(antes), `${c}: notas mudaram`);
+      const noCat = s.revisao_1883?.registros?.includes('revisao-1883/divergencias-1c3.json') ?? false;
+      assert.equal(noCat, ds.length > 0, `${c}: registro no catálogo`);
+      const pars = [...texto(c).matchAll(/^@paragrafo \d+\n(.*)$/gm)].map((m) => m[1]);
+      assert.equal(s.palavras, (pars.join(' ').match(/[A-Za-zÀ-ÖØ-öø-ÿŒœÆæ]+/g) || []).length, `${c}: palavras`);
+      if (ds.length) mudados++;
+    }
+    assert.equal(mudados, 8);
+    assert.deepEqual(R.resumo, { casos: 9, vistos_na_imagem: 9, por_decisao: { V24: 5, V23: 1, V21: 3 }, sermoes_alterados: 8, trocas: 9 });
+    assert.equal(R.itens.length, 9);
+    // V23: a nota 4 de 1893 de v04 e a sua chamada ficam (variante); a referência de 1883 fica no corpo, depois das aspas
+    const v04 = textoDepoisDe('v04', '1C3-06');
+    assert.match(v04, /\n@nota 4 1893\nDan\. IV, 24\.\n/);
+    assert.equal(conta(v04, '[^4]'), 1);
+    assert.equal(conta(v04, '(Dan. IV, 24).'), 1);
+    // V21 sem extensão: os outros «non seulement» do corpus ficam como estavam
+    const nonSeul = (f) => CAT.filter((s) => s.codigo !== 'v21' && s.codigo !== 'v28').reduce((n, s) => n + conta(f(s.codigo), 'non seulement'), 0);
+    assert.equal(nonSeul((c) => textoDepoisDe(c, '1C3-06')), nonSeul((c) => textoDepoisDe(c, '1C3-05')));
+    // números de seção: «I. – » como «II. – » e «III. – » dos mesmos sermões
+    for (const c of ['v01', 'v66']) {
+      const t = textoDepoisDe(c, '1C3-06');
+      assert.match(t, /^I\. – /m, `${c}: I. –`);
+      assert.ok(!/^I – /m.test(t), `${c}: I – sem ponto`);
+    }
+    // registro editorial: decisões aplicadas, com o estado anterior guardado
+    const D = Object.fromEntries(REG.decisoes.map((d) => [d.id, d]));
+    assert.match(D.V21.estado, /^aplicada na 1C3-06 \(2026-12-17\)/);
+    assert.match(D.V23.estado, /^aplicada na 1C3-06 \(2026-12-17\)/);
+    assert.deepEqual(D.V21.historico_do_estado, ['decidida, não aplicada']);
+    assert.deepEqual(D.V23.historico_do_estado, ['decidida, não aplicada']);
+    assert.match(D.V24.estado, /na 1C3-06 \(2026-12-17\), números de seção de v01 e v66/);
+    assert.match(D.V24.estado, /v64, v65, os itens de caixa e o prefácio no relatório da 1C3-07$/);
+    assert.equal(D.V24.historico_do_estado.length, 1);
+    assert.match(D.V24.historico_do_estado[0], /^aplicada em parte: v05 na 1C3-03/);
+    const and = REG.etapas.etapa_1.subetapas['1C3'].tarefas.andamento.find((a) => a.tarefa === '1C3-06');
+    assert.match(and.estado, /^concluída/);
+    assert.equal(and.registro, 'revisao-1883/divergencias-1c3.json');
+    assert.deepEqual(and.excecoes_para_o_relatorio, []);
+    assert.equal(and.ponto_de_partida, 'e0834c6');
   });
 });

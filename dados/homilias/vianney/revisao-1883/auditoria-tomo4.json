@@ -3407,12 +3407,134 @@
     }
    },
    "todos_iguais_ao_registro": true
+  },
+  {
+   "tarefa": "1C3-06",
+   "registro": "revisao-1883/divergencias-1c3.json",
+   "trocas": 2,
+   "sermoes_mudados": [
+    "v66",
+    "v78"
+   ],
+   "sermoes": {
+    "v64": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v65": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v66": {
+     "mudou": true,
+     "trocas_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v67": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v68": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v69": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v70": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v71": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v72": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v73": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v74": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v75": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v76": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v77": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v78": {
+     "mudou": true,
+     "trocas_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v79": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v80": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v81": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v82": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v83": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v84": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v85": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    }
+   },
+   "todos_iguais_ao_registro": true
   }
  ],
  "sha256_atual": {
   "v64": "811632ce4f9f983429cd6f5cfc42dddef53efe236d9b9379eabf243878a9873d",
   "v65": "565a5c3ca570717f3a5dc2de16c8b23d11a6be7eb06ed121e455ad08cfc45016",
-  "v66": "5a548fd370fa7f743d8048c6c85b67c06cb498ee4437f4c2b2ca03903680aaf7",
+  "v66": "aa06d7a78c7fdec60ad534f58305a600756156a26612cdbd701ebdcca002b3e6",
   "v67": "08dddbb95d43bd4fc13f71803ef9ac3f89cf103c24082ac45f36a674cf81967b",
   "v68": "3039f84b3302b244e395b016c865909995700f711d27debdeb8c08cfc604b3ba",
   "v69": "8c0775dacf443d7af58aaed94cd1bdde4f0bb1a6b7b94924bd5ba223514981d5",
@@ -3424,7 +3546,7 @@
   "v75": "2efa8a0a03846dd0192f40dbd7c1824f31aa970b92aa42e718793d2f1d62694e",
   "v76": "a2c7fd57b61e34527a7d8a443ce3fa2342aa4fbd0be02614ba1bb63127dadc22",
   "v77": "646cee2e69064a43c054909258a434c145e08cb7e1d483973a9c9886b8242efb",
-  "v78": "abd164e7ea746f3c2bc72ffab638bfb3f87b3153328a0a84ea7f16b24c385bf4",
+  "v78": "7445358421e1d75da1e70d20f527f11090fd53bf23817061758b759bb8cdf748",
   "v79": "5f94f08366873ebe11e1f17d61623792bb320297d674b8437043f02b726b0a87",
   "v80": "4cfce653c771448187efb4dc170d906ff3776b014d71322ebc604d418ab583ec",
   "v81": "a52539dc49eb538e1c2fa705c5bcfc137c24b0579e7bcca74232cd1b340d1ef4",
@@ -3488,6 +3610,12 @@
     "tarefa": "1C3-05",
     "trocas": 4,
     "sermoes_mudados": 4,
+    "todos_iguais_ao_registro": true
+   },
+   {
+    "tarefa": "1C3-06",
+    "trocas": 2,
+    "sermoes_mudados": 2,
     "todos_iguais_ao_registro": true
    }
   ],

@@ -32,6 +32,12 @@
    "registro": "revisao-1883/algarismos-1c3.json",
    "data": "2026-12-17",
    "tarefa": "1C3-05: algarismos no lugar de letras trocados pela letra que a imagem de 1883 mostra (tomos 1 a 3 e v64); V22 nos inéditos v82, v84 e v85"
+  },
+  {
+   "id": "1C3-06",
+   "registro": "revisao-1883/divergencias-1c3.json",
+   "data": "2026-12-17",
+   "tarefa": "1C3-06: divergências adiadas da V11 e decisões específicas (V21 em v21, v28, v42; V23 em v04; V24 em v01, v19, v66, v78; v01 «la victime»)"
   }
  ]
 }
