@@ -1,0 +1,519 @@
+{
+ "_leia": [
+  "Tarefa 1C3-07: números e listas do relatório consolidado da Etapa 1 (revisao-1883/RELATORIO-ETAPA1.md). Gerado por ferramentas/homilias/vianney/etapa1_consolidado.py gerar, a partir do catálogo, dos sermões e dos registros das passadas e das tarefas; «conferir» recalcula e compara.",
+  "Os números da revisão das palavras são os do catálogo (revisao_1883 de cada sermão), que incluem as verificações feitas depois dos relatórios de cada tomo (no tomo 1, a quarta verificação, decisoes-tomo1-d.tsv, e o item v11-c005 da V2)."
+ ],
+ "tarefa": "1C3-07",
+ "data": "2026-12-17",
+ "corpus": {
+  "sermoes": 85,
+  "de_1883": 77,
+  "de_1883_por_tomo": {
+   "1": 20,
+   "2": 22,
+   "3": 19,
+   "4": 16
+  },
+  "ineditos": [
+   "v14",
+   "v17",
+   "v80",
+   "v81",
+   "v82",
+   "v83",
+   "v84",
+   "v85"
+  ],
+  "paragrafos": 1813,
+  "palavras": 547554,
+  "notas": 1252,
+  "notas_sem_chamada": 1,
+  "notas_por_origem": {
+   "1883": 144,
+   "1893": 1103,
+   "projeto": 5
+  }
+ },
+ "revisao_das_palavras": {
+  "1": {
+   "diferencas_conferidas": 1329,
+   "trocadas": 1197,
+   "hifens_tirados": 0,
+   "mantidas_ruido_do_ocr": 44,
+   "agrupadas": 88,
+   "remetidas": 0,
+   "em_duvida": 0
+  },
+  "2": {
+   "diferencas_conferidas": 561,
+   "trocadas": 458,
+   "hifens_tirados": 0,
+   "mantidas_ruido_do_ocr": 77,
+   "agrupadas": 26,
+   "remetidas": 0,
+   "em_duvida": 0
+  },
+  "3": {
+   "diferencas_conferidas": 187,
+   "trocadas": 120,
+   "hifens_tirados": 0,
+   "mantidas_ruido_do_ocr": 62,
+   "agrupadas": 5,
+   "remetidas": 0,
+   "em_duvida": 0
+  },
+  "4": {
+   "diferencas_conferidas": 227,
+   "trocadas": 122,
+   "hifens_tirados": 51,
+   "mantidas_ruido_do_ocr": 51,
+   "agrupadas": 0,
+   "remetidas": 3,
+   "em_duvida": 0
+  },
+  "total": {
+   "diferencas_conferidas": 2304,
+   "trocadas": 1897,
+   "hifens_tirados": 51,
+   "mantidas_ruido_do_ocr": 234,
+   "agrupadas": 119,
+   "remetidas": 3,
+   "em_duvida": 0
+  }
+ },
+ "parenteses_V11": {
+  "1": {
+   "itens_conferidos": 216,
+   "repostos": 163,
+   "ja_presentes": 43,
+   "sem_par_com_nota_do_projeto": 0,
+   "nao_eram_parenteses": 9,
+   "outros": 1
+  },
+  "2": {
+   "itens_conferidos": 729,
+   "repostos": 679,
+   "ja_presentes": 32,
+   "sem_par_com_nota_do_projeto": 2,
+   "nao_eram_parenteses": 14,
+   "outros": 2
+  },
+  "3": {
+   "itens_conferidos": 374,
+   "repostos": 346,
+   "ja_presentes": 21,
+   "sem_par_com_nota_do_projeto": 2,
+   "nao_eram_parenteses": 5,
+   "outros": 0
+  },
+  "4": {
+   "itens_conferidos": 116,
+   "repostos": 99,
+   "ja_presentes": 13,
+   "sem_par_com_nota_do_projeto": 0,
+   "nao_eram_parenteses": 4,
+   "outros": 0
+  },
+  "total": {
+   "itens_conferidos": 1435,
+   "repostos": 1287,
+   "ja_presentes": 109,
+   "sem_par_com_nota_do_projeto": 4,
+   "nao_eram_parenteses": 32,
+   "outros": 3
+  },
+  "pontuacao_opcao_1": [
+   "v27-pt1",
+   "v43-pt1",
+   "v43-pt2",
+   "v55-pt1"
+  ]
+ },
+ "pontuacao_V13": {
+  "1": {
+   "itens": 2434,
+   "vistos_na_imagem": 2434,
+   "decisoes_da_conferencia": {
+    "1883": 2315,
+    "erro1883": 38,
+    "fora": 5,
+    "outra": 7,
+    "texto": 69
+   },
+   "aplicados": 2315,
+   "com_caixa_mudada": 172,
+   "nao_aplicados": [
+    "v01-s084",
+    "v02-s020",
+    "v10-s085"
+   ],
+   "intactos": {
+    "texto": 73,
+    "ilegivel": 0,
+    "fora": 5
+   },
+   "mantidos_v5": 38,
+   "decisoes_do_responsavel": 4
+  },
+  "2": {
+   "itens": 1137,
+   "vistos_na_imagem": 1137,
+   "decisoes_da_conferencia": {
+    "1883": 954,
+    "erro1883": 61,
+    "fora": 4,
+    "ilegivel": 2,
+    "outra": 9,
+    "texto": 107
+   },
+   "aplicados": 961,
+   "com_caixa_mudada": 34,
+   "nao_aplicados": [
+    "v31-s001",
+    "v32-s004"
+   ],
+   "intactos": {
+    "texto": 107,
+    "ilegivel": 2,
+    "fora": 4
+   },
+   "mantidos_v5": 61,
+   "decisoes_do_responsavel": 1
+  },
+  "3": {
+   "itens": 912,
+   "vistos_na_imagem": 912,
+   "decisoes_da_conferencia": {
+    "1883": 746,
+    "erro1883": 33,
+    "fora": 1,
+    "ilegivel": 1,
+    "outra": 9,
+    "texto": 122
+   },
+   "aplicados": 749,
+   "com_caixa_mudada": 9,
+   "nao_aplicados": [],
+   "intactos": {
+    "texto": 126,
+    "ilegivel": 3,
+    "fora": 1
+   },
+   "mantidos_v5": 33,
+   "decisoes_do_responsavel": 7
+  },
+  "4": {
+   "itens": 480,
+   "vistos_na_imagem": 480,
+   "decisoes_da_conferencia": {
+    "1883": 393,
+    "erro1883": 11,
+    "fora": 3,
+    "ilegivel": 5,
+    "outra": 2,
+    "texto": 66
+   },
+   "aplicados": 395,
+   "com_caixa_mudada": 6,
+   "nao_aplicados": [],
+   "intactos": {
+    "texto": 66,
+    "ilegivel": 5,
+    "fora": 3
+   },
+   "mantidos_v5": 11,
+   "decisoes_do_responsavel": 0
+  },
+  "total": {
+   "itens": 4963,
+   "aplicados": 4420,
+   "nao_aplicados": 5,
+   "intactos_texto": 372,
+   "intactos_ilegivel": 10,
+   "intactos_fora": 13,
+   "mantidos_v5": 143
+  }
+ },
+ "tarefas_1C3": {
+  "1C3-01": {
+   "registro": "revisao-1883/inventario-notas-1893.json",
+   "notas_de_1893": 1103,
+   "por_tipo": {
+    "fonte": 960,
+    "glosa": 14,
+    "informacao": 53,
+    "comentario": 64,
+    "texto_atribuido": 12
+   },
+   "mudancas_no_texto": 0
+  },
+  "1C3-02": {
+   "registro": "revisao-1883/chamadas-tomos1a3.json",
+   "chamadas_postas": [
+    "v19-sc",
+    "v36-sc"
+   ],
+   "preservadas_sem_chamada": [
+    "v52-sc"
+   ]
+  },
+  "1C3-03": {
+   "registro": "revisao-1883/paragrafos-1c3.json",
+   "vistos_na_imagem": 263,
+   "por_decisao": {
+    "juntar": 143,
+    "separar": 40,
+    "separar_num": 1,
+    "mover_numero": 3,
+    "ok": 72,
+    "manter_v24": 4
+   },
+   "sermoes_alterados": 58,
+   "paragrafos_antes": 1305,
+   "paragrafos_depois": 1203
+  },
+  "1C3-04": {
+   "registro": "revisao-1883/hifens-1c3.json",
+   "vistos_na_imagem": 95,
+   "por_decisao": {
+    "tirar_hifen": 77,
+    "indeterminada": 1,
+    "v24": 2,
+    "registrar": 17,
+    "registrar_inedito": 24
+   },
+   "sermoes_alterados": 26,
+   "trocas": 79
+  },
+  "1C3-05": {
+   "registro": "revisao-1883/algarismos-1c3.json",
+   "vistos_na_imagem": 14,
+   "por_decisao": {
+    "letra_1883": 13,
+    "v22": 3,
+    "ordinal": 16,
+    "sem_prova": 3,
+    "registrar": 1
+   },
+   "sermoes_alterados": 15,
+   "trocas": 16
+  },
+  "1C3-06": {
+   "registro": "revisao-1883/divergencias-1c3.json",
+   "vistos_na_imagem": 9,
+   "por_decisao": {
+    "V24": 5,
+    "V23": 1,
+    "V21": 3
+   },
+   "sermoes_alterados": 8,
+   "trocas": 9
+  }
+ },
+ "camadas_posteriores_a_V13": [
+  {
+   "id": "V13-doc",
+   "registro": "revisao-1883/linha-conferencia-v13.json",
+   "trocas": 77,
+   "sermoes": 77
+  },
+  {
+   "id": "1C3-02",
+   "registro": "revisao-1883/chamadas-tomos1a3.json",
+   "trocas": 30,
+   "sermoes": 2
+  },
+  {
+   "id": "1C3-03",
+   "registro": "revisao-1883/paragrafos-1c3.json",
+   "trocas": 884,
+   "sermoes": 58
+  },
+  {
+   "id": "1C3-04",
+   "registro": "revisao-1883/hifens-1c3.json",
+   "trocas": 79,
+   "sermoes": 26
+  },
+  {
+   "id": "1C3-05",
+   "registro": "revisao-1883/algarismos-1c3.json",
+   "trocas": 16,
+   "sermoes": 15
+  },
+  {
+   "id": "1C3-06",
+   "registro": "revisao-1883/divergencias-1c3.json",
+   "trocas": 9,
+   "sermoes": 8
+  }
+ ],
+ "medida_tomo4": {
+  "registro": "revisao-1883/medida-tomo4-final.json",
+  "levantamento_1C2_02": 1114,
+  "depois_da_1C2_1C2_13": 980,
+  "agora_1C3_07": 580,
+  "agora_por_classe": {
+   "conferida_na_imagem": 170,
+   "por_regra_sem_imagem": 393,
+   "preservada": 12,
+   "sem_solucao_documental": 5
+  },
+  "resolvidas_depois_da_1C2": 400
+ },
+ "prefacio_1925": {
+  "frase": "Cette première édition se composait de 80 sermons.",
+  "fonte": "prefácio da edição de 1925 (datado de Roma, 22 de abril de 1925), na transcrição do site livres-mystiques.com (registro editorial, «fontes», livres-mystiques; página do tomo 1, «Préface»), consultada em 17/12/2026",
+  "sermoes_nos_volumes_de_1883": {
+   "1": 20,
+   "2": 22,
+   "3": 19,
+   "4": 16
+  },
+  "entradas_nas_tabelas_de_1883": {
+   "1": 19,
+   "2": 22,
+   "3": 19,
+   "4": 16
+  },
+  "tabelas_vistas_na_imagem": "tomo 1 p. 433–434, tomo 2 p. 479–480, tomo 3 p. 419–420, tomo 4 p. 305–306 do PDF; contadas as entradas de sermão, fora «Préface» e «Notes»",
+  "tomo_1": "A tabela do tomo 1 tem uma só entrada «Pour le jour de Noël. — Sur le Mystère», com a p. 109, que é a do segundo sermão de Natal (v06, «(Deuxième Sermon)», p. 127 do PDF). O primeiro (v05, «POUR LE JOUR DE NOËL. Sur le Mystère.», p. 88 impressa, 106 do PDF) está no volume e não tem entrada na tabela.",
+  "o_que_nao_se_afirma": "Não se sabe a que contagem o prefácio de 1925 se refere; nenhuma explicação para a diferença entre 80 e 77 foi achada nos documentos do projeto."
+ },
+ "sermoes_no_fechamento": {
+  "camada": "1C3-06",
+  "sha256": {
+   "v01": "5866384e1558d595fe5cb062723c94da64430c95a2984b24c50576ac3f733f8b",
+   "v02": "8152384dfae674551eceaa9790c5998d89b928167c3699d12c67c247839ec842",
+   "v03": "6e3fbf2b7f6d96752cedb0c2d0a1ed99d492cc23e3ad5ba5a59b2aaf671f0d33",
+   "v04": "0ed95b393a569794028d18d9a278be06cce3451516728b09a36b45db53dcedab",
+   "v05": "7ddefcc879134f05a74ac210c0f01107162679d2037f2413a8b664ef4c8fef98",
+   "v06": "694e8d7761f3143f9872031524811cca68df6556de497956b6bb314435292a8a",
+   "v07": "2f5d6ab8ea273d548af8fe27a3a10e18db62233a11c993deb4e130dcf46dca6a",
+   "v08": "ad6abede0a2ec549b83668a32662db00410c0b0e7a39bf7460f09df8dd4b0237",
+   "v09": "43f0897af8d357646c7f83f32db1b5fdc8c2598d0486d3abb607a780fafab8c6",
+   "v10": "604b2a8dfd6407ea677b13bf8ee79eede918f9d2ccf5a6ac04470eb7967e67a9",
+   "v11": "7fd0e547f65f2bf7f885f076d5e32a84675008caa750b216a18bc7beda58cc65",
+   "v12": "46721ae9a4e0120ca2c8c227b75df5121b8f51febde11d54c79ab10437e7da41",
+   "v13": "61daab69781f1bb38da7d607d32c96b09ced87d52e977e27766a175f76ef3f0c",
+   "v14": "6ac331f031a89ca77e1c6c78ff2902a9f49d7c36977ced184d1acf0230712a44",
+   "v15": "cb6a66bd67623ed008e48ef770415c7dc0a2ffe3f7665e28226039107b353d59",
+   "v16": "e08eb8035e453bdf0b9474a41937391bc87f062e13a638c9a46b107fd93a9458",
+   "v17": "4f9a5f429456fb79232cbef50dc56af620b46bf2c6d53e06f42a81c6947c45f0",
+   "v18": "76db31c0e35da29ccf5f8465ec96a9e3f3d04125fee4477539ccabb9f7ccb2dc",
+   "v19": "d5e324df33f578527217318372215d5d30cc2467fa68d4f337d153b49a7cf5c0",
+   "v20": "9a231919e785d789bee1797a309ff20546d8bf40c52c275a383e6f8838d065f1",
+   "v21": "e3b6e4de9eb982b54273e8e53d8cd68a1f48ffe7232d80aeffba6445245f83fa",
+   "v22": "5c094029109bab0d1c5975174488bf7afeccd68a3a702c4543959d3a31857495",
+   "v23": "993c113502ae35f07c074fd3e1ba2a5aa873318c60f5e14e7455ea91ef3cd84d",
+   "v24": "0dcbced862fdf34d946c6918f86982c77559a9e08f83d9bdc71b4b137d314355",
+   "v25": "bc3e0bce7015536d0ed3fef49a22b802d70b06fc2329e87465df7e24acfd8f54",
+   "v26": "cd559df69446d98d99ecb57bb67d1251989a1e3b9d9823bb7c5626efe11ea2ec",
+   "v27": "ed82e4ddce2deddc012827ea7fe358d56f44978ae678bbf2beb9926ab16037ae",
+   "v28": "19906a643f6399c73175aa2ca08acdf2ffe475222b1e56aa71b5d2edf9a7ced2",
+   "v29": "a9f242b5db235b6dbe2d14f0734c3255153fa90af1c6c694afdcf8ab40facc9e",
+   "v30": "302afd149c54c8947f95833b53b9777b7b713cd5c179d0825f1e76edc63764c5",
+   "v31": "b4549b3f59c1ebc04cd2c3561d56d9b6fc9a547455f883e56d1a9a1a316a5df4",
+   "v32": "8a5f63dbb7e07f594301b1858112d65b7e9af6eb9334ffc38beae98bacbb70ca",
+   "v33": "26a3bea9990bf772a3d417d06a3befbeda9fe2fcc33a923b2a384e75c6a32573",
+   "v34": "8b8c9caae51a268aab5ecc49aa85326406a04efbefe660294645de29e56237f5",
+   "v35": "bd918af4cfbde563831b5d7b99b17f3e8d43f16f5aeb4ca996424894fd80ffdb",
+   "v36": "51323de59f44354c5e249371a8ea6f71281ab2ae0ca1bd8f7f994a6dc734aa5e",
+   "v37": "4666ae8d3b328369be7d7f401cdbfa44507f577485ad8a2d4bad1acec80e4cf0",
+   "v38": "512887e85952e06cd0fc3afc89a28ae783d7551e924bba284644e7494d9dcaf8",
+   "v39": "82645661e32ed7858268001bb1ddc27ad8dc33ee4185c5106043007a633714bb",
+   "v40": "55417aa0860e3bb114b1418a6dac191a8f74120f248f01968aca39d03db4413b",
+   "v41": "8a0457aa9df7544a55569b6fa553c6decf4c6d832497192e0997676e2ed991d3",
+   "v42": "379d8cf8e9f95051419801e791ee091cc62ffea60dfe08a3fe421db72ca595fe",
+   "v43": "db02130c6c3f7e6a272b4281ac3e540dcdbd7755af8ef208e5f325f38a4fedae",
+   "v44": "50b3fa16ecd611224794e2fe69a6fb93cc5900a2cc5e8e77abaf432ed71c4893",
+   "v45": "62f6e4d51455f7423874e31d0437d22f49572b50a778b84f2252bf59fe186a31",
+   "v46": "6b6f376cc1ddc5bcbdb95a5fecb60d4f77ee3ac8ca23c90c75d87230fe172adb",
+   "v47": "0ec3528957a9573fb70502be5607f21de1b11344e0866297381af9bacae01ed9",
+   "v48": "50bf92128217956571898e7686005a6ff8011e501efcdb067df9091557c546f9",
+   "v49": "83af51be3af3dfdcfe53ceecd5f30def9df6860629bca34673d9ff02497d6a2e",
+   "v50": "725b43b5933ee4576d8ef1b20f39cf33ec9aa01827541098ad1aa01403f21f88",
+   "v51": "d04a2b6a0a7365818eccb4773d61be666fc43309e7285ba26e6b9814931c751e",
+   "v52": "6fe23935546ee39c1599b60366d9e3879ada00e88c4646e22cccd67140e56d85",
+   "v53": "89c3bbcea0931b4378e1b27669d4f3c05e1288d6af896300829964c76e40f371",
+   "v54": "d929c6c61c8264e783c397e4427e8339fa3c7174e2a0b85998a9511b57964146",
+   "v55": "69e860aa6e0ff12bd1c2393abab8030d9b8ab4fc4f83c4d2a5c069776a7467b7",
+   "v56": "6d7b1d13db43f6da961ca74e63c8147aee8e65c9a8264988e349922872236c2d",
+   "v57": "a1674b7127e9ac47377f22e76e38d9a0dbfd4a4ad26b4e8b2f09c019ca0753b5",
+   "v58": "a4d1555b1bc22f2edaa838ec51a0f14284d941acd8a095f627dcc2a2d7e4b122",
+   "v59": "40a47a19d9ec30d4c0c4897df1ad5a82d57c43f677d1c55dca13970dce65ebc9",
+   "v60": "867d6dda664e8a70d1ba56b85763f20ed5513ea275e9f80a3acc49c1eb668c77",
+   "v61": "f0dc9be0e086ede069411ef59b8ae354155b6096c552a6d637435d6b2933875d",
+   "v62": "352c4a1b950f809d1a9e5411a43fd8ebba24cf2ab79761b1d9483f2378275411",
+   "v63": "cedbbb9f18aac2f491116f24d7d0ae7232b92d5ce50b30376e7a70163a685d01",
+   "v64": "811632ce4f9f983429cd6f5cfc42dddef53efe236d9b9379eabf243878a9873d",
+   "v65": "565a5c3ca570717f3a5dc2de16c8b23d11a6be7eb06ed121e455ad08cfc45016",
+   "v66": "aa06d7a78c7fdec60ad534f58305a600756156a26612cdbd701ebdcca002b3e6",
+   "v67": "08dddbb95d43bd4fc13f71803ef9ac3f89cf103c24082ac45f36a674cf81967b",
+   "v68": "3039f84b3302b244e395b016c865909995700f711d27debdeb8c08cfc604b3ba",
+   "v69": "8c0775dacf443d7af58aaed94cd1bdde4f0bb1a6b7b94924bd5ba223514981d5",
+   "v70": "6ef9b56ff53b35d77c010fa4a000630c48d81f69d817f4cc78e1d7e2db627f73",
+   "v71": "9bb21bd4d76c3c7999936b0c773ec671e79d2243cb5df4c6cff41655c7a0e9a0",
+   "v72": "651a25bdb417c09b8adb52c2f27266642cd4140e5fc1efc86600ccf21719e093",
+   "v73": "61ce516bace19514a2cf1673149580b834272cafd12a2a64d934924ca0697567",
+   "v74": "2a9e1e54f4cc3f723efab478089772fcaa6ab8c988b7a7fdc3804715d383500d",
+   "v75": "2efa8a0a03846dd0192f40dbd7c1824f31aa970b92aa42e718793d2f1d62694e",
+   "v76": "a2c7fd57b61e34527a7d8a443ce3fa2342aa4fbd0be02614ba1bb63127dadc22",
+   "v77": "646cee2e69064a43c054909258a434c145e08cb7e1d483973a9c9886b8242efb",
+   "v78": "7445358421e1d75da1e70d20f527f11090fd53bf23817061758b759bb8cdf748",
+   "v79": "5f94f08366873ebe11e1f17d61623792bb320297d674b8437043f02b726b0a87",
+   "v80": "4cfce653c771448187efb4dc170d906ff3776b014d71322ebc604d418ab583ec",
+   "v81": "a52539dc49eb538e1c2fa705c5bcfc137c24b0579e7bcca74232cd1b340d1ef4",
+   "v82": "b7e66529801de04684d3f17d1bb90471e0c13f9bcc5fad188b203d2765c32e50",
+   "v83": "0f76384711e00e585d2478dee26b3bbd1474742ab1c158dbb911454ce3ebe06c",
+   "v84": "3360b410b0f82cdd899d1e7a5d27fbbdce50bf1e049efdbcea6aa0d13c803603",
+   "v85": "7e075bb30588b49f85fcefd1dfa75765189360edfbd467115f48f62cad8f406d"
+  }
+ },
+ "divergencias_nao_cobertas": {
+  "casos": [
+   {
+    "sermao": "v70",
+    "texto": "Quelle bonté, M F., quelle",
+    "em_1883": "«Quelle bonté, M. F., quelle» (p. 123 do PDF do tomo 4)",
+    "origem": "pontuação anotada na 1C2-03 para a V13 e na medida da 1C2-13 (v70-001); não entrou no levantamento da V13, porque o OCR 1 não lê a linha da capitular"
+   },
+   {
+    "sermao": "v74",
+    "texto": "malheur à moi 1 ” Le pape",
+    "em_1883": "«moi ! »» (p. 197 do PDF do tomo 4)",
+    "origem": "algarismo no lugar de sinal de pontuação (1C2-11, 1C2-15, 1C3-05 A033); não entrou no levantamento da V13"
+   },
+   {
+    "sermao": "v02",
+    "texto": "plaisirs ; Il fait",
+    "em_1883": "«plaisirs; / il fait» (p. 45 do PDF do tomo 1)",
+    "origem": "caixa depois de uma junção de parágrafos (1C3-03, P007)"
+   },
+   {
+    "sermao": "v06",
+    "texto": "le Sauveur : “ Voulez-vous",
+    "em_1883": "«le Sauveur : voulez-vous» (p. 142 do PDF do tomo 1)",
+    "origem": "caixa depois de uma junção de parágrafos (1C3-03, P050)"
+   },
+   {
+    "sermao": "v74",
+    "texto": "déchirants ? Hélas !",
+    "em_1883": "«déchirants? hélas!» (tomo 4)",
+    "origem": "caixa depois de uma junção de parágrafos (1C3-03, P252)"
+   }
+  ],
+  "listas": [
+   {
+    "tarefa": "1C3-04",
+    "registro": "revisao-1883/hifens-1c3.json",
+    "descricao": "hífen entre duas palavras (13 nos tomos 1 a 3 e v84 nos inéditos) e espaço junto ao hífen (v10, v22; v83 nos inéditos): 17 casos, decisão «registrar»"
+   },
+   {
+    "tarefa": "1C3-03",
+    "registro": "revisao-1883/paragrafos-1c3.json",
+    "descricao": "diferenças de palavras vistas na paragrafação, fora do escopo: v28 «En troisième lieu, dans ce monde» (1883 «3° Dans ce monde»), v29 «Oh ! que ce jour» (1883 «O que ce jour»)"
+   }
+  ]
+ }
+}

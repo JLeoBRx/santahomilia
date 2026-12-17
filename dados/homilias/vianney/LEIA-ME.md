@@ -69,6 +69,10 @@ Os parênteses do texto francês dos sermões de 1883 reproduzem os da edição 
 conferido na imagem (`revisao-1883/RELATORIO-PARENTESES.md`). Segundo o
 prefácio de 1883, em determinados casos eles indicam palavras acrescentadas
 pelos editores; o registro não afirma que cada ocorrência o seja. O tomo 4
-ainda tem, fora os parênteses, o texto de trabalho (Etapa 1C2); o fechamento
-é a Etapa 1C3. `colacao-1883.json` e
-`COLACAO.md` descrevem o texto antes da revisão.
+foi revisto na Etapa 1C2 (aprovada com ressalvas; `RELATORIO-TOMO4.md`), e a
+pontuação de 1883 foi conferida e aplicada nos quatro tomos (decisão V13;
+`RELATORIO-V13.md`). O fechamento (Etapa 1C3, tarefas 1C3-01 a 1C3-07) foi
+concluído em 17/12/2026. O relatório consolidado da Etapa 1
+(`revisao-1883/RELATORIO-ETAPA1.md`) aguarda a avaliação do responsável. Nada
+foi publicado. `colacao-1883.json` e `COLACAO.md` descrevem o texto antes da
+revisão.

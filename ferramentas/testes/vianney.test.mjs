@@ -2295,14 +2295,148 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.match(D.V23.estado, /^aplicada na 1C3-06 \(2026-12-17\)/);
     assert.deepEqual(D.V21.historico_do_estado, ['decidida, não aplicada']);
     assert.deepEqual(D.V23.historico_do_estado, ['decidida, não aplicada']);
-    assert.match(D.V24.estado, /na 1C3-06 \(2026-12-17\), números de seção de v01 e v66/);
-    assert.match(D.V24.estado, /v64, v65, os itens de caixa e o prefácio no relatório da 1C3-07$/);
-    assert.equal(D.V24.historico_do_estado.length, 1);
+    // o estado que a 1C3-06 gravou: o atual ou, depois da 1C3-07 (que o atualiza), o último do histórico
+    const fez07 = REG.etapas.etapa_1.subetapas['1C3'].tarefas.andamento.some((a) => a.tarefa === '1C3-07');
+    const est06 = fez07 ? D.V24.historico_do_estado[1] : D.V24.estado;
+    assert.match(est06, /na 1C3-06 \(2026-12-17\), números de seção de v01 e v66/);
+    assert.match(est06, /v64, v65, os itens de caixa e o prefácio no relatório da 1C3-07$/);
+    assert.equal(D.V24.historico_do_estado.length, fez07 ? 2 : 1);
     assert.match(D.V24.historico_do_estado[0], /^aplicada em parte: v05 na 1C3-03/);
     const and = REG.etapas.etapa_1.subetapas['1C3'].tarefas.andamento.find((a) => a.tarefa === '1C3-06');
     assert.match(and.estado, /^concluída/);
     assert.equal(and.registro, 'revisao-1883/divergencias-1c3.json');
     assert.deepEqual(and.excecoes_para_o_relatorio, []);
     assert.equal(and.ponto_de_partida, 'e0834c6');
+  });
+
+  test('1C3-07: medida do tomo 4 refeita depois da V13, relatório consolidado da Etapa 1 e nenhum sermão mudado', () => {
+    const F = ler('revisao-1883/medida-tomo4-final.json');
+    const M0 = ler('revisao-1883/medida-tomo4.json');
+    const P4 = ler('revisao-1883/pontuacao-tomo4.json');
+    const conta = (xs, f) => xs.reduce((o, x) => ((o[f(x)] = (o[f(x)] || 0) + 1), o), {});
+    // medida: cada diferença de agora tem par numa das 980 da 1C2-13, sem repetição, com explicação e classe
+    const antes = new Map(M0.itens.map((i) => [i.id, i]));
+    assert.equal(antes.size, 980);
+    assert.equal(F.antes.diferencas, 980);
+    const usados = F.itens.map((i) => i.item_antes);
+    assert.equal(new Set(usados).size, usados.length, 'item de antes pareado duas vezes');
+    for (const i of F.itens) {
+      const b = antes.get(i.item_antes);
+      assert.ok(b && b.sermao === i.sermao && b.categoria === i.categoria, `${i.id}: par com a medida da 1C2-13`);
+      assert.ok(i.explicacao && i.classe in F.classes, `${i.id}: explicação e classe`);
+      if (i.texto_de_trabalho && i.categoria !== 'rodape_no_corpo') assert.ok(texto(i.sermao).includes(i.texto_de_trabalho), `${i.id}: no texto`);
+      // pontuação que restou: nenhuma que a V13 mandou trocar pela leitura de 1883
+      if (i.categoria === 'pontuacao') assert.notEqual(P4.itens.find((v) => v.id === i.item_antes)?.decisao, '1883', i.id);
+    }
+    assert.equal(F.itens.length, 580);
+    assert.equal(F.agora.diferencas, 580);
+    assert.deepEqual(conta(F.itens, (i) => i.classe), { conferida_na_imagem: 170, por_regra_sem_imagem: 393, preservada: 12, sem_solucao_documental: 5 });
+    assert.deepEqual(F.agora.por_classe, conta(F.itens, (i) => i.classe));
+    assert.deepEqual(F.agora.por_categoria, conta(F.itens, (i) => i.categoria));
+    assert.equal(F.agora.vistas_na_imagem, F.itens.filter((i) => i.vista_na_imagem).length);
+    assert.equal(F.agora.vistas_na_imagem, 187);
+    assert.equal(F.agora.novas, 0);
+    assert.equal(F.agora.sem_explicacao, 0);
+    // o que sumiu: as 393 trocas «1883» da V13 e as 7 registradas (6 de caixa da V13, v66 na 1C3-06), e nada mais
+    const sumiram = [...antes.keys()].filter((k) => !usados.includes(k)).sort();
+    const v13 = P4.itens.filter((i) => i.decisao === '1883').map((i) => i.id);
+    const fora = F.resolvidas.fora_da_v13_pontuacao.map((x) => x.id);
+    assert.equal(v13.length, 393);
+    assert.deepEqual(fora.sort(), ['v64-o009', 'v66-s002', 'v67-o005', 'v71-o008', 'v72-o011', 'v77-o004', 'v79-o004']);
+    assert.deepEqual(sumiram, [...v13, ...fora].sort());
+    assert.equal(F.resolvidas.total, 400);
+    // v64-007: a explicação é a da decisão posterior (V17, V24); a da 1C2-13 fica como histórico, só nele
+    const v64i = F.itens.find((i) => i.item_antes === 'v64-007');
+    assert.equal(v64i.classe, 'preservada');
+    assert.match(v64i.explicacao, /^preservado por decisão do responsável \(V17, decisao_v64, 2026-12-15; V24\)/);
+    assert.equal(v64i.explicacao_na_1C2_13, antes.get('v64-007').explicacao);
+    assert.deepEqual(F.itens.filter((i) => 'explicacao_na_1C2_13' in i).map((i) => i.item_antes), ['v64-007']);
+    // decisões de preservação (V17, V24): v64 «(Note du Saint.)» exatamente onde estava; v65 «chaos»
+    assert.match(textoDepoisDe('v64', '1C3-06'), /Saint Jean\n\n@paragrafo 17\n\(Note du Saint\.\)\n\n@paragrafo 18\nChrysostome/);
+    assert.ok(textoDepoisDe('v65', '1C3-06').includes('c’est un chaos[^8]'));
+    assert.ok(!texto('v65').includes('cahos'));
+    // nenhum sermão muda nesta tarefa: não há camada da 1C3-07, e o texto do fechamento (logo depois da 1C3-06) é o registrado
+    const C = ler('revisao-1883/etapa1-consolidado.json');
+    assert.ok(!CAMADAS.some((c) => c.id === '1C3-07'));
+    assert.equal(C.sermoes_no_fechamento.camada, '1C3-06');
+    assert.deepEqual(Object.keys(C.sermoes_no_fechamento.sha256).sort(), CAT.map((s) => s.codigo).sort());
+    for (const s of CAT) {
+      const h = crypto.createHash('sha256').update(textoDepoisDe(s.codigo, '1C3-06'), 'utf8').digest('hex');
+      assert.equal(h, C.sermoes_no_fechamento.sha256[s.codigo], `${s.codigo}: texto do fechamento`);
+    }
+    // consolidado: números recontados do catálogo, dos sermões e dos registros
+    assert.equal(C.corpus.sermoes, CAT.length);
+    assert.deepEqual(C.corpus.ineditos, INEDITOS);
+    assert.equal(C.corpus.de_1883, CAT.filter((s) => !s.inedito).length);
+    for (const t of [1, 2, 3, 4]) assert.equal(C.corpus.de_1883_por_tomo[t], CAT.filter((s) => s.tomo === t && !s.inedito).length);
+    assert.deepEqual(C.prefacio_1925.sermoes_nos_volumes_de_1883, C.corpus.de_1883_por_tomo);
+    assert.equal(Object.values(C.prefacio_1925.entradas_nas_tabelas_de_1883).reduce((a, b) => a + b, 0), 76);
+    assert.equal(C.corpus.de_1883, 77);
+    assert.equal(C.corpus.paragrafos, CAT.reduce((n, s) => n + s.paragrafos, 0));
+    assert.equal(C.corpus.palavras, CAT.reduce((n, s) => n + s.palavras, 0));
+    const cabs = CAT.flatMap((s) => texto(s.codigo).split('\n').filter((l) => l.startsWith('@nota')));
+    const origens = conta(cabs, (l) => l.match(/ (1883|1893|projeto)$/)?.[1] ?? 'sem origem');
+    assert.deepEqual(origens, C.corpus.notas_por_origem);
+    assert.deepEqual(C.corpus.notas_por_origem, { 1883: 144, 1893: 1103, projeto: 5 });
+    assert.equal(C.corpus.notas, cabs.length);
+    assert.equal(C.corpus.notas_sem_chamada, cabs.filter((l) => l.startsWith('@nota-sem-chamada')).length);
+    const campos = Object.keys(C.revisao_das_palavras.total);
+    for (const t of [1, 2, 3, 4]) {
+      for (const k of campos) {
+        const soma = CAT.filter((s) => s.tomo === t && !s.inedito).reduce((n, s) => n + (s.revisao_1883?.[k] ?? 0), 0);
+        assert.equal(C.revisao_das_palavras[t][k], soma, `tomo ${t}: ${k}`);
+      }
+    }
+    assert.equal(C.revisao_das_palavras.total.diferencas_conferidas, 2304);
+    assert.equal(C.revisao_das_palavras.total.em_duvida, 0);
+    let repostos = 0;
+    for (const t of [1, 2, 3, 4]) repostos += ler(`revisao-1883/parenteses-tomo${t}.json`).itens.filter((i) => i.acao === 'A' || i.acao === 'T').length;
+    assert.equal(C.parenteses_V11.total.repostos, repostos);
+    assert.equal(repostos, 1287);
+    const ap = [1, 2, 3, 4].map((t) => ler(`revisao-1883/pontuacao-aplicacao-tomo${t}.json`));
+    assert.equal(C.pontuacao_V13.total.aplicados, ap.reduce((n, a) => n + a.resumo.aplicados, 0));
+    assert.equal(C.pontuacao_V13.total.aplicados, 4420);
+    assert.deepEqual(ap.flatMap((a) => a.nao_aplicados.map((x) => x.id)), ['v01-s084', 'v02-s020', 'v10-s085', 'v31-s001', 'v32-s004']);
+    assert.equal(C.pontuacao_V13.total.intactos_ilegivel, 10);
+    assert.equal(C.medida_tomo4.agora_1C3_07, F.agora.diferencas);
+    assert.deepEqual(C.medida_tomo4.agora_por_classe, F.agora.por_classe);
+    assert.deepEqual(C.camadas_posteriores_a_V13.map((c) => [c.id, c.trocas]), CAMADAS.map((c) => [c.id, c.itens.length]));
+    // divergências que nenhuma decisão cobre: continuam no texto, não alteradas; «M F.» só em v70
+    for (const x of C.divergencias_nao_cobertas.casos) assert.ok(texto(x.sermao).includes(x.texto), `${x.sermao}: «${x.texto}»`);
+    assert.deepEqual(CAT.filter((s) => / M F\./.test(texto(s.codigo))).map((s) => s.codigo), ['v70']);
+    assert.ok(texto('v74').includes('malheur à moi 1 ” Le pape'));
+    // relatório: as partes que a tarefa pede
+    const rel = fs.readFileSync(path.join(V, 'revisao-1883', 'RELATORIO-ETAPA1.md'), 'utf8');
+    for (const s of ['## 2. Método e critérios', '## 3. Decisões V1 a V24', '## 4. Revisão das palavras', '## 5. Parênteses de 1883 (V11)',
+      '## 6. Pontuação de 1883 (V13)', '## 7. Fechamento (1C3)', '## 8. Medida do tomo 4 refeita depois da V13', '## 9. Notas e variantes',
+      '### 10.1 Conferido na imagem de 1883', '### 10.2 Decidido por regra', '### 10.3 Corrigido mecanicamente', '### 10.4 Preservado por decisão',
+      '### 10.5 Sem solução documental', '## 11. Divergências que nenhuma decisão cobre', '## 12. Prefácio de 1925', '## 13. Contagens finais']) {
+      assert.ok(rel.includes(s), s);
+    }
+    for (let i = 1; i <= 24; i++) assert.ok(rel.includes(`| V${i} |`), `V${i} no quadro das decisões`);
+    assert.ok(rel.includes('«Cette première édition se composait de 80 sermons.»'));
+    assert.ok(rel.includes('**Nada foi publicado; o `main` não foi alterado.**'));
+    assert.ok(rel.includes('O site precisa de revisão humana'));
+    assert.ok(!/recursos/.test(rel));
+    // registro editorial: tarefa concluída sem mudança no texto; estados anteriores guardados; pendências antigas mantidas
+    const and = REG.etapas.etapa_1.subetapas['1C3'].tarefas.andamento.find((a) => a.tarefa === '1C3-07');
+    assert.match(and.estado, /^concluída: .*aguarda a avaliação do responsável \(2026-12-17\)$/);
+    assert.equal(and.ponto_de_partida, '00f5415');
+    assert.equal(and.resultado.sermoes_alterados, 0);
+    assert.equal(and.relatorio, 'revisao-1883/RELATORIO-ETAPA1.md');
+    assert.equal(and.excecoes_para_o_relatorio.length, 1);
+    assert.match(and.excecoes_para_o_relatorio[0], /^v70 «Quelle bonté, M F\., quelle»/);
+    assert.match(REG.etapas.etapa_1.subetapas['1C3'].estado, /1C3-07 \(relatório consolidado, revisao-1883\/RELATORIO-ETAPA1\.md\) concluída em 2026-12-17; aguarda a avaliação do responsável$/);
+    const D = Object.fromEntries(REG.decisoes.map((d) => [d.id, d]));
+    assert.match(D.V24.estado, /^aplicada: v05 na 1C3-03 .*na 1C3-07 \(2026-12-17\), v64 «\(Note du Saint\.\)» preservado, v65 «chaos»/);
+    const E1 = REG.etapas.etapa_1;
+    assert.match(E1.estado, /^em andamento: .*fechamento \(1C3-01 a 1C3-07\) concluído em 2026-12-17.*aguarda a avaliação do responsável$/);
+    assert.equal(E1.historico_do_estado.length, 1);
+    assert.match(E1.historico_do_estado[0], /fechamento \(1C3\) pendente$/);
+    assert.match(E1.pendente, /^Avaliação do responsável sobre o relatório consolidado/);
+    assert.equal(E1.historico_do_pendente.length, 1);
+    assert.equal(REG.pendencias.length, 3);
+    assert.deepEqual(REG.pendencias_situacao.itens.map((x) => x.pendencia), REG.pendencias);
+    assert.match(REG.pendencias_situacao.itens[1].situacao, /não foi verificada e não é adotada$/);
   });
 });
