@@ -73,7 +73,18 @@ DECIDIDAS_DEPOIS = O([
                  'está, hoje o §17 (a frase «Saint Jean / Chrysostome» continua partida entre o §16 e o §18), sem mover, excluir, '
                  'reclassificar nem atribuir a uma nota; a origem do fragmento não foi demonstrada; só prova documental nova reabre o caso',
                  'V17 (decisao_v64) e V24 (registro-editorial.json)')),
+    ('v70-001', ('1883 (p. 123 do PDF) abre com capitular ornada: «Quelle bonté, M. F., quelle tendresse de la»; o OCR 1 não '
+                 'leu a linha. As palavras e a pontuação estão de acordo com 1883: o «M F.» do texto foi corrigido para «M. F.» '
+                 'na 1C3-08 (correcao-final-1c3.json, C01); a diferença que resta é só a linha que o OCR 1 não lê',
+                 '1C2-13 (conferido na imagem) e 1C3-08 (revisao-1883/correcao-final-1c3.json)')),
 ])
+# medidas refeitas depois da 1C3-07 sobre o texto de agora (mesma ferramenta, mesmos dois OCR)
+ATUALIZACOES = [
+    O([('data', '2026-12-19'), ('tarefa', '1C3-08'),
+       ('o_que', 'Medida refeita depois da correção de v70 (1C3-08, «M F.» → «M. F.»): o levantamento do texto de agora é, '
+                 'item a item, o da 1C3-07, fora o trecho de v70-001, que passa a ter «M. F.». v70-001 continua acusado, porque o '
+                 'OCR 1 não lê a linha da capitular; a explicação foi atualizada e a da 1C2-13 fica no item. As contagens não mudam.')]),
+]
 CLASSES = O([
     ('conferida_na_imagem', 'vista na imagem de 1883: o texto está de acordo com 1883 (a diferença é do OCR) ou ficou por decisão tomada diante da imagem'),
     ('por_regra_sem_imagem', 'não vista na imagem: regra aprovada que não restaura a forma de 1883 (V11, ortografia e hífens de palavras compostas) ou o segundo OCR lê como o texto (V18)'),
@@ -223,7 +234,9 @@ def medir(arq_antes, arq_agora):
         'dois OCR: é, item a item, o da medida da 1C2-13 (980 diferenças). Agora: o mesmo levantamento sobre o texto de agora.' % BASE_ANTES,
         'Cada diferença de agora tem par numa diferença de antes («item_antes», o mesmo id da medida da 1C2-13 e, na '
         'pontuação, da V13). A explicação da pontuação é a decisão da V13, que viu cada item na imagem; a das outras '
-        'categorias é a da medida da 1C2-13, que continua valendo (o texto dessas diferenças não mudou).',
+        'categorias é a da medida da 1C2-13, que continua valendo (o texto dessas diferenças não mudou), fora os itens que '
+        'uma decisão posterior tornou antigos (v64-007, V17 e V24; v70-001, 1C3-08): estes trazem a explicação de agora e '
+        'guardam a da 1C2-13 em «explicacao_na_1C2_13».',
         '«classe»: conferida_na_imagem, por_regra_sem_imagem, preservada ou sem_solucao_documental (ver «classes»). A '
         'concordância dos OCR não é confirmação documental (V18).',
         'O levantamento só compara o corpo (epígrafe e parágrafos); as notas, as chamadas e os cabeçalhos foram conferidos '
@@ -232,6 +245,7 @@ def medir(arq_antes, arq_agora):
     reg['tomo'] = 4
     reg['tarefa'] = '1C3-07'
     reg['data'] = DATA
+    reg['atualizacoes'] = ATUALIZACOES
     reg['classes'] = CLASSES
     reg['antes'] = O([('base', 'levantamento do texto de %s (antes da aplicação da V13), igual item a item ao da medida da 1C2-13 '
                                '(revisao-1883/medida-tomo4.json)' % BASE_ANTES),
@@ -278,6 +292,8 @@ def conferir():
         erros.append('item de antes pareado duas vezes')
     if not set(DECIDIDAS_DEPOIS) <= set(usados):
         erros.append('decisão posterior registrada para item que não está na medida')
+    if json.loads(json.dumps(ATUALIZACOES)) != r.get('atualizacoes'):
+        erros.append('atualizações da medida diferentes das registradas na ferramenta')
     for i in itens:
         b = med.get(i['item_antes'])
         if not b or b['sermao'] != i['sermao'] or b['categoria'] != i['categoria']:

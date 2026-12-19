@@ -60,7 +60,7 @@ a partir das listas de `revisao-1883/notas-tomoN.json`.
 
 ## Estado
 
-A Etapa 1 está em andamento. Os tomos 1 e 2 já foram revistos pela edição de
+A Etapa 1 está concluída. Os tomos 1 e 2 já foram revistos pela edição de
 1883 (Etapas 1A e 1B, aprovadas): cada diferença foi conferida na imagem da
 página e decidida; ver `revisao-1883/RELATORIO-TOMO1.md` e `RELATORIO-TOMO2.md`.
 O tomo 3 foi revisto do mesmo modo (Etapa 1C1, aprovada; `RELATORIO-TOMO3.md`).
@@ -72,7 +72,10 @@ pelos editores; o registro não afirma que cada ocorrência o seja. O tomo 4
 foi revisto na Etapa 1C2 (aprovada com ressalvas; `RELATORIO-TOMO4.md`), e a
 pontuação de 1883 foi conferida e aplicada nos quatro tomos (decisão V13;
 `RELATORIO-V13.md`). O fechamento (Etapa 1C3, tarefas 1C3-01 a 1C3-07) foi
-concluído em 17/12/2026. O relatório consolidado da Etapa 1
-(`revisao-1883/RELATORIO-ETAPA1.md`) aguarda a avaliação do responsável. Nada
-foi publicado. `colacao-1883.json` e `COLACAO.md` descrevem o texto antes da
+concluído em 17/12/2026. O responsável aprovou o relatório consolidado da
+Etapa 1 (`revisao-1883/RELATORIO-ETAPA1.md`) em 19/12/2026, com a condição de
+corrigir v70 («M F.» → «M. F.», leitura de 1883), feita na tarefa 1C3-08; a
+forma anterior fica como variante em `revisao-1883/correcao-final-1c3.json`.
+Nada foi publicado: merge, publicação e revisão humana do site dependem de
+autorização própria. `colacao-1883.json` e `COLACAO.md` descrevem o texto antes da
 revisão.

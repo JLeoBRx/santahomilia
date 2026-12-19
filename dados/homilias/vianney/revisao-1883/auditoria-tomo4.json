@@ -3529,6 +3529,127 @@
     }
    },
    "todos_iguais_ao_registro": true
+  },
+  {
+   "tarefa": "1C3-08",
+   "registro": "revisao-1883/correcao-final-1c3.json",
+   "trocas": 1,
+   "sermoes_mudados": [
+    "v70"
+   ],
+   "sermoes": {
+    "v64": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v65": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v66": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v67": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v68": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v69": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v70": {
+     "mudou": true,
+     "trocas_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v71": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v72": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v73": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v74": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v75": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v76": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v77": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v78": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v79": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v80": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v81": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v82": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v83": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v84": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v85": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    }
+   },
+   "todos_iguais_ao_registro": true
   }
  ],
  "sha256_atual": {
@@ -3538,7 +3659,7 @@
   "v67": "08dddbb95d43bd4fc13f71803ef9ac3f89cf103c24082ac45f36a674cf81967b",
   "v68": "3039f84b3302b244e395b016c865909995700f711d27debdeb8c08cfc604b3ba",
   "v69": "8c0775dacf443d7af58aaed94cd1bdde4f0bb1a6b7b94924bd5ba223514981d5",
-  "v70": "6ef9b56ff53b35d77c010fa4a000630c48d81f69d817f4cc78e1d7e2db627f73",
+  "v70": "31d96d756751cd186895001b88f1bbbb0282b50b991d4469a432cb766af1ab90",
   "v71": "9bb21bd4d76c3c7999936b0c773ec671e79d2243cb5df4c6cff41655c7a0e9a0",
   "v72": "651a25bdb417c09b8adb52c2f27266642cd4140e5fc1efc86600ccf21719e093",
   "v73": "61ce516bace19514a2cf1673149580b834272cafd12a2a64d934924ca0697567",
@@ -3616,6 +3737,12 @@
     "tarefa": "1C3-06",
     "trocas": 2,
     "sermoes_mudados": 2,
+    "todos_iguais_ao_registro": true
+   },
+   {
+    "tarefa": "1C3-08",
+    "trocas": 1,
+    "sermoes_mudados": 1,
     "todos_iguais_ao_registro": true
    }
   ],

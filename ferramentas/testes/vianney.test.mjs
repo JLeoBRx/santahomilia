@@ -1624,9 +1624,13 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.ok(cp && cp.todos_iguais_ao_registro && cp.sermoes_mudados.length === 16);
   });
 
-  test('registro: Etapa 0 concluída, Etapa 1 em andamento e nada publicado', () => {
+  test('registro: Etapa 0 concluída, Etapa 1 em andamento (ou concluída, depois da 1C3-08) e nada publicado', () => {
     assert.equal(REG.etapas.etapa_0.estado, 'concluída');
-    assert.match(REG.etapas.etapa_1.estado, /em andamento/);
+    // até a 1C3-07, «em andamento»; depois da aprovação do responsável e da 1C3-08, «concluída», sempre com «nada publicado»
+    if (CAMADAS.some((c) => c.id === '1C3-08')) {
+      assert.match(REG.etapas.etapa_1.estado, /^concluída: .*nada publicado$/);
+      assert.match(REG.etapas.etapa_1.historico_do_estado.at(-1), /^em andamento/);
+    } else assert.match(REG.etapas.etapa_1.estado, /em andamento/);
     assert.match(REG.etapas.etapa_1.subetapas['1A'].estado, /aprovada/);
     assert.match(REG.etapas.etapa_1.subetapas['1B'].estado, /aprovada/);
     for (const k of ['1C1', '1C2', '1C3']) assert.ok(REG.etapas.etapa_1.subetapas[k], k);
@@ -2350,19 +2354,23 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.equal(v64i.classe, 'preservada');
     assert.match(v64i.explicacao, /^preservado por decisão do responsável \(V17, decisao_v64, 2026-12-15; V24\)/);
     assert.equal(v64i.explicacao_na_1C2_13, antes.get('v64-007').explicacao);
-    assert.deepEqual(F.itens.filter((i) => 'explicacao_na_1C2_13' in i).map((i) => i.item_antes), ['v64-007']);
+    // depois da 1C3-08, também v70-001 (correção de v70), com a explicação antiga guardada do mesmo modo (o teste da 1C3-08 a confere)
+    const FEZ08 = CAMADAS.some((c) => c.id === '1C3-08');
+    assert.deepEqual(F.itens.filter((i) => 'explicacao_na_1C2_13' in i).map((i) => i.item_antes), FEZ08 ? ['v64-007', 'v70-001'] : ['v64-007']);
     // decisões de preservação (V17, V24): v64 «(Note du Saint.)» exatamente onde estava; v65 «chaos»
     assert.match(textoDepoisDe('v64', '1C3-06'), /Saint Jean\n\n@paragrafo 17\n\(Note du Saint\.\)\n\n@paragrafo 18\nChrysostome/);
     assert.ok(textoDepoisDe('v65', '1C3-06').includes('c’est un chaos[^8]'));
     assert.ok(!texto('v65').includes('cahos'));
     // nenhum sermão muda nesta tarefa: não há camada da 1C3-07, e o texto do fechamento (logo depois da 1C3-06) é o registrado
+    // (depois da 1C3-08, a impressão digital da 1C3-07 fica em «sermoes_na_1C3_07»)
     const C = ler('revisao-1883/etapa1-consolidado.json');
+    const F07 = C.sermoes_na_1C3_07 ?? C.sermoes_no_fechamento;
     assert.ok(!CAMADAS.some((c) => c.id === '1C3-07'));
-    assert.equal(C.sermoes_no_fechamento.camada, '1C3-06');
-    assert.deepEqual(Object.keys(C.sermoes_no_fechamento.sha256).sort(), CAT.map((s) => s.codigo).sort());
+    assert.equal(F07.camada, '1C3-06');
+    assert.deepEqual(Object.keys(F07.sha256).sort(), CAT.map((s) => s.codigo).sort());
     for (const s of CAT) {
       const h = crypto.createHash('sha256').update(textoDepoisDe(s.codigo, '1C3-06'), 'utf8').digest('hex');
-      assert.equal(h, C.sermoes_no_fechamento.sha256[s.codigo], `${s.codigo}: texto do fechamento`);
+      assert.equal(h, F07.sha256[s.codigo], `${s.codigo}: texto do fechamento`);
     }
     // consolidado: números recontados do catálogo, dos sermões e dos registros
     assert.equal(C.corpus.sermoes, CAT.length);
@@ -2403,7 +2411,8 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.deepEqual(C.camadas_posteriores_a_V13.map((c) => [c.id, c.trocas]), CAMADAS.map((c) => [c.id, c.itens.length]));
     // divergências que nenhuma decisão cobre: continuam no texto, não alteradas; «M F.» só em v70
     for (const x of C.divergencias_nao_cobertas.casos) assert.ok(texto(x.sermao).includes(x.texto), `${x.sermao}: «${x.texto}»`);
-    assert.deepEqual(CAT.filter((s) => / M F\./.test(texto(s.codigo))).map((s) => s.codigo), ['v70']);
+    // no texto da 1C3-07 (logo depois da 1C3-06), «M F.» só em v70 (corrigido depois, na 1C3-08)
+    assert.deepEqual(CAT.filter((s) => / M F\./.test(textoDepoisDe(s.codigo, '1C3-06'))).map((s) => s.codigo), ['v70']);
     assert.ok(texto('v74').includes('malheur à moi 1 ” Le pape'));
     // relatório: as partes que a tarefa pede
     const rel = fs.readFileSync(path.join(V, 'revisao-1883', 'RELATORIO-ETAPA1.md'), 'utf8');
@@ -2426,17 +2435,130 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.equal(and.relatorio, 'revisao-1883/RELATORIO-ETAPA1.md');
     assert.equal(and.excecoes_para_o_relatorio.length, 1);
     assert.match(and.excecoes_para_o_relatorio[0], /^v70 «Quelle bonté, M F\., quelle»/);
-    assert.match(REG.etapas.etapa_1.subetapas['1C3'].estado, /1C3-07 \(relatório consolidado, revisao-1883\/RELATORIO-ETAPA1\.md\) concluída em 2026-12-17; aguarda a avaliação do responsável$/);
+    // o estado que a 1C3-07 gravou: o atual ou, depois da 1C3-08, o guardado no histórico
+    const C3 = REG.etapas.etapa_1.subetapas['1C3'];
+    assert.equal(C3.historico_do_estado?.length ?? 0, FEZ08 ? 1 : 0);
+    assert.match(FEZ08 ? C3.historico_do_estado[0].estado : C3.estado, /1C3-07 \(relatório consolidado, revisao-1883\/RELATORIO-ETAPA1\.md\) concluída em 2026-12-17; aguarda a avaliação do responsável$/);
     const D = Object.fromEntries(REG.decisoes.map((d) => [d.id, d]));
     assert.match(D.V24.estado, /^aplicada: v05 na 1C3-03 .*na 1C3-07 \(2026-12-17\), v64 «\(Note du Saint\.\)» preservado, v65 «chaos»/);
     const E1 = REG.etapas.etapa_1;
-    assert.match(E1.estado, /^em andamento: .*fechamento \(1C3-01 a 1C3-07\) concluído em 2026-12-17.*aguarda a avaliação do responsável$/);
-    assert.equal(E1.historico_do_estado.length, 1);
+    // estado e pendência que a 1C3-07 gravou: os atuais ou, depois da 1C3-08, os últimos do histórico
+    assert.equal(E1.historico_do_estado.length, FEZ08 ? 2 : 1);
+    assert.match(FEZ08 ? E1.historico_do_estado[1] : E1.estado, /^em andamento: .*fechamento \(1C3-01 a 1C3-07\) concluído em 2026-12-17.*aguarda a avaliação do responsável$/);
     assert.match(E1.historico_do_estado[0], /fechamento \(1C3\) pendente$/);
-    assert.match(E1.pendente, /^Avaliação do responsável sobre o relatório consolidado/);
-    assert.equal(E1.historico_do_pendente.length, 1);
+    assert.equal(E1.historico_do_pendente.length, FEZ08 ? 2 : 1);
+    assert.match(FEZ08 ? E1.historico_do_pendente[1] : E1.pendente, /^Avaliação do responsável sobre o relatório consolidado/);
     assert.equal(REG.pendencias.length, 3);
     assert.deepEqual(REG.pendencias_situacao.itens.map((x) => x.pendencia), REG.pendencias);
     assert.match(REG.pendencias_situacao.itens[1].situacao, /não foi verificada e não é adotada$/);
+  });
+
+  test('1C3-08: correção final de v70 («M F.» → «M. F.», leitura de 1883), forma anterior preservada como variante e nenhum outro sermão mudado', () => {
+    const ids = CAMADAS.map((c) => c.id);
+    if (!ids.includes('1C3-08')) return;
+    assert.equal(ids.indexOf('1C3-08'), ids.indexOf('1C3-06') + 1, 'camada 1C3-08 logo depois da 1C3-06 (a 1C3-07 não mudou o texto)');
+    const R = ler('revisao-1883/correcao-final-1c3.json');
+    assert.equal(R.tarefa, '1C3-08');
+    assert.equal(R.ponto_de_partida, '6095ebe');
+    assert.deepEqual(R.resumo, { casos: 1, vistos_na_imagem: 1, sermoes_alterados: 1, trocas: 1 });
+    // a decisão: sermão e lugar, forma anterior e adotada, leitura de 1883 com a página, motivo de ter ficado fora da V13
+    assert.equal(R.decisoes.length, 1);
+    const d = R.decisoes[0];
+    assert.deepEqual([d.id, d.sermao, d.tomo, d.bloco, d.forma_anterior, d.forma_adotada, d.pagina_1883_pdf], ['C01', 'v70', 4, '@paragrafo 1', 'M F.', 'M. F.', '123']);
+    assert.match(d.decisao, /correção pontual identificada no fechamento da Etapa 1/);
+    assert.deepEqual([d.texto, d.novo], ['Quelle bonté, M F., quelle', 'Quelle bonté, M. F., quelle']);
+    assert.match(d.leitura_1883, /UELLE bonté, M\. F\., quelle tendresse de la/);
+    assert.match(d.motivo_fora_da_v13, /OCR 1 .*não lê a linha da capitular/);
+    // a forma anterior fica como variante de 1893 (sem afirmar que a edição de 1893 imprima assim: V1)
+    assert.deepEqual(R.variantes_1893.map((v) => [v.sermao, v.bloco, v.forma_recebida, v.forma_adotada, v.decisao]),
+      [['v70', '@paragrafo 1', 'Quelle bonté, M F., quelle', 'Quelle bonté, M. F., quelle', 'C01']]);
+    assert.match(R.variantes_1893[0].origem_da_forma_recebida, /não se afirma que ela imprima assim/);
+    // a troca: um ponto, no lugar registrado, no começo do § 1 de v70; o texto de agora é o da 1C3-06 com só esse ponto
+    assert.equal(R.itens.length, 1);
+    const it = R.itens[0];
+    assert.deepEqual([it.id, it.codigo, it.decisao, it.antes, it.depois, it.posicao_antes, it.posicao_depois], ['v70-c001', 'v70', 'C01', '', '.', 1113, 1113]);
+    const antes = textoDepoisDe('v70', '1C3-06'), agora = texto('v70');
+    assert.equal(agora, antes.slice(0, 1113) + '.' + antes.slice(1113));
+    assert.equal(agora.slice(1113 - 'Quelle bonté, M'.length, 1113 + '. F.,'.length), 'Quelle bonté, M. F.,');
+    assert.match(agora, /^@paragrafo 1\nQuelle bonté, M\. F\., quelle tendresse de la part de notre Dieu/m);
+    assert.match(antes, /^@paragrafo 1\nQuelle bonté, M F\., quelle tendresse de la part de notre Dieu/m);
+    for (const rx of [/^@paragrafo \d+$/gm, /^@.*$/gm, /\[\^\d+\]/g, /[()]/g]) assert.deepEqual(agora.match(rx), antes.match(rx), `v70: ${rx}`);
+    // nenhum outro sermão muda; «M F.» não fica em nenhum
+    for (const s of CAT) if (s.codigo !== 'v70') assert.equal(texto(s.codigo), textoDepoisDe(s.codigo, '1C3-06'), `${s.codigo}: mudou na 1C3-08`);
+    assert.deepEqual(CAT.filter((s) => / M F\./.test(texto(s.codigo))).map((s) => s.codigo), []);
+    // catálogo: v70 cita o registro da correção
+    assert.ok(CAT.find((s) => s.codigo === 'v70').revisao_1883.registros.includes('revisao-1883/correcao-final-1c3.json'));
+    // consolidado: v70 passa às corrigidas no fechamento; as outras divergências não cobertas ficam, no texto, como estavam
+    const C = ler('revisao-1883/etapa1-consolidado.json');
+    const DN = C.divergencias_nao_cobertas;
+    assert.deepEqual(DN.casos.map((x) => [x.sermao, x.texto]), [['v74', 'malheur à moi 1 ” Le pape'], ['v02', 'plaisirs ; Il fait'], ['v06', 'le Sauveur : “ Voulez-vous'], ['v74', 'déchirants ? Hélas !']]);
+    for (const x of DN.casos) assert.ok(texto(x.sermao).includes(x.texto) && textoDepoisDe(x.sermao, '1C3-06').includes(x.texto), `${x.sermao}: «${x.texto}»`);
+    assert.deepEqual(DN.corrigidas_no_fechamento.map((x) => [x.sermao, x.forma_anterior, x.texto, x.tarefa, x.registro]),
+      [['v70', 'Quelle bonté, M F., quelle', 'Quelle bonté, M. F., quelle', '1C3-08', 'revisao-1883/correcao-final-1c3.json']]);
+    assert.ok(!DN.casos.some((x) => x.sermao === 'v70'));
+    assert.deepEqual(DN.listas.map((x) => x.tarefa), ['1C3-04', '1C3-03']);
+    // impressões digitais: a do fechamento (depois da 1C3-08) é a dos arquivos; da 1C3-07 para cá, só v70 mudou
+    const sha = (x) => crypto.createHash('sha256').update(x, 'utf8').digest('hex');
+    assert.equal(C.sermoes_no_fechamento.camada, '1C3-08');
+    assert.equal(C.sermoes_na_1C3_07.camada, '1C3-06');
+    for (const s of CAT) assert.equal(sha(texto(s.codigo)), C.sermoes_no_fechamento.sha256[s.codigo], `${s.codigo}: texto do fechamento`);
+    assert.deepEqual(CAT.map((s) => s.codigo).filter((c) => C.sermoes_no_fechamento.sha256[c] !== C.sermoes_na_1C3_07.sha256[c]), ['v70']);
+    assert.deepEqual(C.tarefas_1C3['1C3-08'].registro, 'revisao-1883/correcao-final-1c3.json');
+    assert.deepEqual(C.atualizacoes.map((a) => a.tarefa), ['1C3-08']);
+    // números que a correção não muda
+    assert.equal(C.corpus.palavras, 547554);
+    assert.equal(C.corpus.paragrafos, 1813);
+    assert.equal(C.corpus.notas, 1252);
+    // medida do tomo 4: contagens iguais; v70-001 com o texto corrigido e a explicação nova, a da 1C2-13 guardada no item
+    const F = ler('revisao-1883/medida-tomo4-final.json');
+    const M0 = ler('revisao-1883/medida-tomo4.json');
+    assert.equal(F.agora.diferencas, 580);
+    const v70i = F.itens.find((i) => i.item_antes === 'v70-001');
+    assert.equal(v70i.texto_de_trabalho, 'Quelle bonté, M. F., quelle tendresse de la');
+    assert.equal(v70i.classe, 'conferida_na_imagem');
+    assert.match(v70i.explicacao, /corrigido para «M\. F\.» na 1C3-08 \(correcao-final-1c3\.json, C01\)/);
+    assert.equal(v70i.explicacao_na_1C2_13, M0.itens.find((i) => i.id === 'v70-001').explicacao);
+    assert.match(v70i.explicacao_na_1C2_13, /o texto tem «M F\.» onde 1883 imprime «M\. F\.»/);
+    assert.deepEqual(F.atualizacoes.map((a) => a.tarefa), ['1C3-08']);
+    // relatório: v70 fora da tabela das não cobertas, numa subseção própria (corrigida no fechamento), com a forma anterior
+    const rel = fs.readFileSync(path.join(V, 'revisao-1883', 'RELATORIO-ETAPA1.md'), 'utf8');
+    const s11 = rel.slice(rel.indexOf('## 11. Divergências que nenhuma decisão cobre'), rel.indexOf('## 12.'));
+    const [naoCobertas, corrigida] = s11.split('### Divergência identificada e corrigida no fechamento (v70)');
+    assert.ok(corrigida, 'subseção da correção de v70');
+    assert.ok(!/v70|M F\./.test(naoCobertas), 'v70 fora das divergências não cobertas');
+    for (const x of DN.casos) assert.ok(naoCobertas.includes(`«${x.texto}»`), `${x.sermao}: «${x.texto}» continua na seção 11`);
+    assert.ok(corrigida.includes('| «Quelle bonté, M F., quelle» | «Quelle bonté, M. F., quelle» |'));
+    assert.ok(corrigida.includes('p. 123 do PDF do tomo 4') && corrigida.includes('`revisao-1883/correcao-final-1c3.json` («variantes_1893»)'));
+    assert.ok(rel.includes('| 1C3-08 |') && rel.includes('**Nada foi publicado; o `main` não foi alterado.**'));
+    // registro editorial: tarefa e andamento da 1C3-08; Etapa 1 aprovada e concluída; estados anteriores guardados; nada publicado
+    const C3 = REG.etapas.etapa_1.subetapas['1C3'];
+    assert.deepEqual(C3.tarefas.tarefas.map((x) => x.id), Array.from({ length: 8 }, (_, i) => `1C3-0${i + 1}`));
+    const and = C3.tarefas.andamento.find((a) => a.tarefa === '1C3-08');
+    assert.equal(and.ponto_de_partida, '6095ebe');
+    assert.equal(and.registro, 'revisao-1883/correcao-final-1c3.json');
+    assert.deepEqual([and.decisao.sermao, and.decisao.forma_anterior, and.decisao.forma_adotada, and.decisao.pagina_1883_pdf], ['v70', 'Quelle bonté, M F., quelle', 'Quelle bonté, M. F., quelle', '123 (tomo 4)']);
+    assert.match(and.decisao.motivo_fora_da_v13, /não leu a linha da capitular/);
+    assert.equal(and.resultado.sermoes_alterados, 1);
+    // a exceção que a 1C3-07 registrou fica como foi escrita
+    assert.match(C3.tarefas.andamento.find((a) => a.tarefa === '1C3-07').excecoes_para_o_relatorio[0], /^v70 «Quelle bonté, M F\., quelle»/);
+    assert.match(C3.estado, /^concluída: .*1C3-08 \(correção de v70\) concluída em 2026-12-19$/);
+    const E1 = REG.etapas.etapa_1;
+    assert.equal(E1.aprovacao.data, '2026-12-19');
+    assert.match(E1.aprovacao.condicao_cumprida_em, /^1C3-08/);
+    assert.match(E1.aprovacao.publicacao, /não autoriza merge em main, publicação, deploy/);
+    assert.match(E1.estado, /^concluída: .*aprovada pelo responsável em 2026-12-19.*1C3-08.*; nada publicado$/);
+    assert.match(E1.pendente, /^Nenhuma intervenção pendente na Etapa 1\. .*merge em main, publicação e revisão humana do site/);
+    const H = REG.historico.at(-1);
+    assert.equal(H.data, '2026-12-19');
+    assert.match(H.decisao, /v70 «M F\.» → «M\. F\.»/);
+    assert.match(REG.pendencias_situacao.itens[2].situacao, /correção de v70 feita na 1C3-08$/);
+    assert.match(REG.pendencias_situacao.historico[0].situacao_do_item_3, /aguarda a avaliação do responsável$/);
+    // a V13 não foi reaberta: nenhum registro da V13 cita a 1C3-08
+    for (const n of [1, 2, 3, 4]) {
+      for (const f of [`pontuacao-tomo${n}.json`, `pontuacao-aplicacao-tomo${n}.json`]) assert.ok(!fs.readFileSync(path.join(V, 'revisao-1883', f), 'utf8').includes('1C3-08'), f);
+    }
+    // nem os critérios V1 a V24: nenhum foi mudado pela 1C3-08
+    assert.deepEqual(REG.decisoes.map((x) => x.id), Array.from({ length: 24 }, (_, i) => `V${i + 1}`));
+    for (const x of REG.decisoes) assert.ok(!JSON.stringify(x).includes('1C3-08'), `${x.id}: citada na 1C3-08`);
   });
 });

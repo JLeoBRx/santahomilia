@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Tarefa 1C3-07: números e listas do relatório consolidado da Etapa 1 (revisao-1883/RELATORIO-ETAPA1.md).
+Tarefa 1C3-07: números e listas do relatório consolidado da Etapa 1 (revisao-1883/RELATORIO-ETAPA1.md). Atualizado na
+1C3-08 (correção final de v70).
 
     python3 ferramentas/homilias/vianney/etapa1_consolidado.py gerar      # grava revisao-1883/etapa1-consolidado.json
     python3 ferramentas/homilias/vianney/etapa1_consolidado.py conferir   # recalcula e confere com o registro e o texto
@@ -28,8 +29,16 @@ REG = os.path.join(RV, 'etapa1-consolidado.json')
 DATA = '2026-12-17'
 TOMOS = (1, 2, 3, 4)
 # última camada de mudança nos sermões no fechamento da Etapa 1: o texto «logo depois dela» é o do fechamento, mesmo que
-# camadas futuras sejam acrescentadas
-ULTIMA_CAMADA = '1C3-06'
+# camadas futuras sejam acrescentadas. Na 1C3-07 era a 1C3-06 (fica em «sermoes_na_1C3_07»); a 1C3-08 corrigiu v70
+ULTIMA_CAMADA = '1C3-08'
+CAMADA_NA_1C3_07 = '1C3-06'
+ATUALIZACOES = [
+    O([('data', '2026-12-19'), ('tarefa', '1C3-08'),
+       ('o_que', 'v70 «M F.» passou das divergências não cobertas para «corrigidas_no_fechamento» (correção autorizada pelo '
+                 'responsável ao aprovar a Etapa 1); tarefa e camada 1C3-08 incluídas; impressão digital do fechamento tomada '
+                 'depois da 1C3-08 (a da 1C3-07, depois da 1C3-06, fica em «sermoes_na_1C3_07»). Os números do corpus, da revisão '
+                 'das palavras, da V11, da V13 e da medida do tomo 4 não mudam.')]),
+]
 
 # observação do prefácio de 1925 (V24): só os fatos, sem conjectura
 PREFACIO_1925 = O([
@@ -49,13 +58,20 @@ PREFACIO_1925 = O([
 
 # divergências que nenhuma decisão cobre, achadas nas tarefas (texto não alterado): (sermão, forma no texto, 1883, origem)
 NAO_COBERTAS = [
-    ('v70', 'Quelle bonté, M F., quelle', '«Quelle bonté, M. F., quelle» (p. 123 do PDF do tomo 4)',
-     'pontuação anotada na 1C2-03 para a V13 e na medida da 1C2-13 (v70-001); não entrou no levantamento da V13, porque o OCR 1 não lê a linha da capitular'),
     ('v74', 'malheur à moi 1 ” Le pape', '«moi ! »» (p. 197 do PDF do tomo 4)',
      'algarismo no lugar de sinal de pontuação (1C2-11, 1C2-15, 1C3-05 A033); não entrou no levantamento da V13'),
     ('v02', 'plaisirs ; Il fait', '«plaisirs; / il fait» (p. 45 do PDF do tomo 1)', 'caixa depois de uma junção de parágrafos (1C3-03, P007)'),
     ('v06', 'le Sauveur : “ Voulez-vous', '«le Sauveur : voulez-vous» (p. 142 do PDF do tomo 1)', 'caixa depois de uma junção de parágrafos (1C3-03, P050)'),
     ('v74', 'déchirants ? Hélas !', '«déchirants? hélas!» (tomo 4)', 'caixa depois de uma junção de parágrafos (1C3-03, P252)'),
+]
+# divergências listadas como não cobertas na 1C3-07 e corrigidas depois, por decisão do responsável: (sermão, forma anterior,
+# forma de agora, 1883, tarefa, registro, histórico)
+CORRIGIDAS_NO_FECHAMENTO = [
+    ('v70', 'Quelle bonté, M F., quelle', 'Quelle bonté, M. F., quelle', '«Quelle bonté, M. F., quelle» (p. 123 do PDF do tomo 4)',
+     '1C3-08', 'revisao-1883/correcao-final-1c3.json',
+     'anotada na 1C2-03 para a V13 e na medida da 1C2-13 (v70-001); fora do levantamento da V13, porque o OCR 1 não lê a linha '
+     'da capitular; listada como não coberta no relatório da 1C3-07; corrigida na 1C3-08 por decisão do responsável, com a forma '
+     'anterior preservada como variante de 1893 no registro da tarefa («variantes_1893»)'),
 ]
 # registros das tarefas com as divergências não cobertas que são listas (conferidas no texto pela ferramenta da tarefa)
 NAO_COBERTAS_LISTAS = [
@@ -146,6 +162,7 @@ def tarefas_1c3():
     hi = jl('hifens-1c3.json')['resumo']
     al = jl('algarismos-1c3.json')['resumo']
     di = jl('divergencias-1c3.json')['resumo']
+    cf = jl('correcao-final-1c3.json')['resumo']
     return O([
         ('1C3-01', O([('registro', 'revisao-1883/inventario-notas-1893.json'), ('notas_de_1893', inv['notas']), ('por_tipo', inv['por_tipo']),
                       ('mudancas_no_texto', 0)])),
@@ -159,6 +176,8 @@ def tarefas_1c3():
                       ('sermoes_alterados', al['sermoes_alterados']), ('trocas', al['trocas'])])),
         ('1C3-06', O([('registro', 'revisao-1883/divergencias-1c3.json'), ('vistos_na_imagem', di['vistos_na_imagem']), ('por_decisao', di['por_decisao']),
                       ('sermoes_alterados', di['sermoes_alterados']), ('trocas', di['trocas'])])),
+        ('1C3-08', O([('registro', 'revisao-1883/correcao-final-1c3.json'), ('vistos_na_imagem', cf['vistos_na_imagem']),
+                      ('sermoes_alterados', cf['sermoes_alterados']), ('trocas', cf['trocas'])])),
     ])
 
 
@@ -181,12 +200,17 @@ def nao_cobertas():
     return [O([('sermao', c), ('texto', t), ('em_1883', e), ('origem', o)]) for c, t, e, o in NAO_COBERTAS]
 
 
-def fechamento(cat):
+def corrigidas():
+    return [O([('sermao', c), ('forma_anterior', a), ('texto', t), ('em_1883', e), ('tarefa', k), ('registro', g), ('historico', h)])
+            for c, a, t, e, k, g, h in CORRIGIDAS_NO_FECHAMENTO]
+
+
+def fechamento(cat, camada=ULTIMA_CAMADA):
     out = O()
     for s in cat:
-        t = camadas_1883.depois_de(s['codigo'], ULTIMA_CAMADA)
+        t = camadas_1883.depois_de(s['codigo'], camada)
         out[s['codigo']] = hashlib.sha256(t.encode('utf-8')).hexdigest() if t is not None else None
-    return O([('camada', ULTIMA_CAMADA), ('sha256', out)])
+    return O([('camada', camada), ('sha256', out)])
 
 
 def montar():
@@ -201,6 +225,7 @@ def montar():
     ]
     r['tarefa'] = '1C3-07'
     r['data'] = DATA
+    r['atualizacoes'] = ATUALIZACOES
     r['corpus'] = corpus(cat)
     r['revisao_das_palavras'] = revisao_das_palavras(cat)
     r['parenteses_V11'] = parenteses()
@@ -209,8 +234,9 @@ def montar():
     r['camadas_posteriores_a_V13'] = camadas()
     r['medida_tomo4'] = medida()
     r['prefacio_1925'] = PREFACIO_1925
+    r['sermoes_na_1C3_07'] = fechamento(cat, CAMADA_NA_1C3_07)
     r['sermoes_no_fechamento'] = fechamento(cat)
-    r['divergencias_nao_cobertas'] = O([('casos', nao_cobertas()),
+    r['divergencias_nao_cobertas'] = O([('casos', nao_cobertas()), ('corrigidas_no_fechamento', corrigidas()),
                                         ('listas', [O([('tarefa', a), ('registro', b), ('descricao', c)]) for a, b, c in NAO_COBERTAS_LISTAS])])
     return r
 
@@ -234,15 +260,27 @@ def conferir():
     for x in r['divergencias_nao_cobertas']['casos']:
         if x['texto'] not in ler(x['sermao']):
             erros.append('%s: «%s» não está no texto (divergência não coberta)' % (x['sermao'], x['texto']))
+    for x in r['divergencias_nao_cobertas']['corrigidas_no_fechamento']:
+        t = ler(x['sermao'])
+        if x['texto'] not in t or x['forma_anterior'] in t:
+            erros.append('%s: a correção «%s» → «%s» não está no texto' % (x['sermao'], x['forma_anterior'], x['texto']))
+        if not any(v['forma_recebida'] == x['forma_anterior'] and v['forma_adotada'] == x['texto'] for v in jl(os.path.join(V, x['registro']))['variantes_1893']):
+            erros.append('%s: forma anterior ausente das variantes de 1893 do registro %s' % (x['sermao'], x['registro']))
+        if x['sermao'] in [y['sermao'] for y in r['divergencias_nao_cobertas']['casos'] if y['texto'] == x['forma_anterior']]:
+            erros.append('%s: corrigida e ainda listada como não coberta' % x['sermao'])
     h = jl('hifens-1c3.json')
     if sum(1 for d in h['decisoes'] if d['decisao'] == 'registrar') != 17:
         erros.append('1C3-04: as 17 observações registradas não conferem')
     p = jl('paragrafos-1c3.json')
     if not any('3° Dans' in json.dumps(o, ensure_ascii=False) for o in p['observacoes']):
         erros.append('1C3-03: observação de v28 ausente do registro')
-    f = r['sermoes_no_fechamento']
-    if len(f['sha256']) != r['corpus']['sermoes'] or None in f['sha256'].values():
-        erros.append('fechamento: sermão sem impressão digital (alguma camada não se desfaz)')
+    for k in ('sermoes_na_1C3_07', 'sermoes_no_fechamento'):
+        f = r[k]
+        if len(f['sha256']) != r['corpus']['sermoes'] or None in f['sha256'].values():
+            erros.append('%s: sermão sem impressão digital (alguma camada não se desfaz)' % k)
+    muda = sorted(c for c in r['sermoes_no_fechamento']['sha256'] if r['sermoes_no_fechamento']['sha256'][c] != r['sermoes_na_1C3_07']['sha256'][c])
+    if muda != sorted({x['sermao'] for x in r['divergencias_nao_cobertas']['corrigidas_no_fechamento']}):
+        erros.append('sermões mudados depois da 1C3-07 diferentes das correções registradas: %s' % muda)
     if '1C3-07' in [x[0] for x in camadas_1883.camadas()]:
         erros.append('1C3-07: a tarefa não muda os sermões, mas há uma camada com o seu nome')
     c = r['corpus']

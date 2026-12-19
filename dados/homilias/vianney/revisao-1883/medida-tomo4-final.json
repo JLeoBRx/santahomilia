@@ -2,13 +2,20 @@
  "_leia": [
   "Tarefa 1C3-07: medida das diferenças entre o texto do tomo 4 e a edição de 1883, refeita depois da aplicação da V13 e das tarefas 1C3-03 a 1C3-06 (a medida da 1C2-13, medida-tomo4.json, é anterior à V13 e fica como estava). Gerado por ferramentas/homilias/vianney/medida_final_1883.py medir.",
   "Antes: o levantamento do texto de antes da aplicação da V13 (commit ba887e9), refeito com a mesma ferramenta e os mesmos dois OCR: é, item a item, o da medida da 1C2-13 (980 diferenças). Agora: o mesmo levantamento sobre o texto de agora.",
-  "Cada diferença de agora tem par numa diferença de antes («item_antes», o mesmo id da medida da 1C2-13 e, na pontuação, da V13). A explicação da pontuação é a decisão da V13, que viu cada item na imagem; a das outras categorias é a da medida da 1C2-13, que continua valendo (o texto dessas diferenças não mudou).",
+  "Cada diferença de agora tem par numa diferença de antes («item_antes», o mesmo id da medida da 1C2-13 e, na pontuação, da V13). A explicação da pontuação é a decisão da V13, que viu cada item na imagem; a das outras categorias é a da medida da 1C2-13, que continua valendo (o texto dessas diferenças não mudou), fora os itens que uma decisão posterior tornou antigos (v64-007, V17 e V24; v70-001, 1C3-08): estes trazem a explicação de agora e guardam a da 1C2-13 em «explicacao_na_1C2_13».",
   "«classe»: conferida_na_imagem, por_regra_sem_imagem, preservada ou sem_solucao_documental (ver «classes»). A concordância dos OCR não é confirmação documental (V18).",
   "O levantamento só compara o corpo (epígrafe e parágrafos); as notas, as chamadas e os cabeçalhos foram conferidos nas suas tarefas (1C2-09 a 1C2-12, 1C3-01, 1C3-02)."
  ],
  "tomo": 4,
  "tarefa": "1C3-07",
  "data": "2026-12-17",
+ "atualizacoes": [
+  {
+   "data": "2026-12-19",
+   "tarefa": "1C3-08",
+   "o_que": "Medida refeita depois da correção de v70 (1C3-08, «M F.» → «M. F.»): o levantamento do texto de agora é, item a item, o da 1C3-07, fora o trecho de v70-001, que passa a ter «M. F.». v70-001 continua acusado, porque o OCR 1 não lê a linha da capitular; a explicação foi atualizada e a da 1C2-13 fica no item. As contagens não mudam."
+  }
+ ],
  "classes": {
   "conferida_na_imagem": "vista na imagem de 1883: o texto está de acordo com 1883 (a diferença é do OCR) ou ficou por decisão tomada diante da imagem",
   "por_regra_sem_imagem": "não vista na imagem: regra aprovada que não restaura a forma de 1883 (V11, ortografia e hífens de palavras compostas) ou o segundo OCR lê como o texto (V18)",
@@ -1244,19 +1251,20 @@
    "subcategoria": "falta-em-1883",
    "triagem": "indeterminada",
    "bloco": "@paragrafo 1",
-   "texto_de_trabalho": "Quelle bonté, M F., quelle tendresse de la",
+   "texto_de_trabalho": "Quelle bonté, M. F., quelle tendresse de la",
    "ocr1": "",
    "ocr2": ".) #5 dé UELLE bonté, M. F., quelle tendresse de la",
    "pagina_1883_pdf": [
     123
    ],
    "item_antes": "v70-001",
-   "como": "a mesma diferença",
-   "explicacao": "1883 (p. 123 do PDF) abre com capitular ornada: «Quelle bonté, M. F., quelle tendresse de la»; o OCR 1 não leu a linha. As palavras estão de acordo com 1883; o texto tem «M F.» onde 1883 imprime «M. F.» (pontuação: V13, já anotado na 1C2-03).",
-   "base": "1C2-13 (conferido na imagem)",
+   "como": "a mesma diferença, com o texto mudado ao lado (chamada renumerada, parágrafo renumerado ou troca decidida)",
+   "explicacao": "1883 (p. 123 do PDF) abre com capitular ornada: «Quelle bonté, M. F., quelle tendresse de la»; o OCR 1 não leu a linha. As palavras e a pontuação estão de acordo com 1883: o «M F.» do texto foi corrigido para «M. F.» na 1C3-08 (correcao-final-1c3.json, C01); a diferença que resta é só a linha que o OCR 1 não lê",
+   "base": "1C2-13 (conferido na imagem) e 1C3-08 (revisao-1883/correcao-final-1c3.json)",
    "vista_na_imagem": true,
    "vista_em": "1C2-13",
-   "classe": "conferida_na_imagem"
+   "classe": "conferida_na_imagem",
+   "explicacao_na_1C2_13": "1883 (p. 123 do PDF) abre com capitular ornada: «Quelle bonté, M. F., quelle tendresse de la»; o OCR 1 não leu a linha. As palavras estão de acordo com 1883; o texto tem «M F.» onde 1883 imprime «M. F.» (pontuação: V13, já anotado na 1C2-03)."
   },
   {
    "id": "v70-002",

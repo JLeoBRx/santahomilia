@@ -1,6 +1,6 @@
 # Etapa 1 — relatório consolidado (revisão pela edição de 1883)
 
-Tarefa 1C3-07, 17/12/2026. Fecha a Etapa 1: os 77 sermões que a edição de 1883 imprime foram revistos por ela, tomo a tomo, e os 8 inéditos ficaram com a ressalva da decisão V1. Tudo está no ramo de trabalho `claude/vianney-etapa0`. **Nada foi publicado; o `main` não foi alterado.** Este relatório aguarda a avaliação do responsável. Merge, publicação e revisão humana do site são etapas posteriores, cada uma com autorização própria.
+Tarefa 1C3-07, 17/12/2026; atualizado na tarefa 1C3-08, 19/12/2026. Fecha a Etapa 1: os 77 sermões que a edição de 1883 imprime foram revistos por ela, tomo a tomo, e os 8 inéditos ficaram com a ressalva da decisão V1. Tudo está no ramo de trabalho `claude/vianney-etapa0`. **Nada foi publicado; o `main` não foi alterado.** O responsável avaliou este relatório e aprovou a Etapa 1 em 19/12/2026, com a condição de corrigir v70, feita na tarefa 1C3-08 (seção 11). Merge, publicação e revisão humana do site são etapas posteriores, cada uma com autorização própria.
 
 Os números deste relatório não foram copiados à mão. Vêm de `revisao-1883/etapa1-consolidado.json`, gerado a partir do catálogo, dos sermões e dos registros das passadas por `ferramentas/homilias/vianney/etapa1_consolidado.py`. O comando `conferir` da ferramenta recalcula tudo e compara com o registro. Os relatórios de cada tomo e de cada passada continuam valendo para o detalhe:
 
@@ -27,7 +27,7 @@ Os números deste relatório não foram copiados à mão. Vêm de `revisao-1883/
 | V11 | parênteses de 1883, quatro tomos | concluída em 12/12/2026 |
 | 1C2 | tomo 4 (1C2-01 a 1C2-16) | aprovada com ressalvas em 15/12/2026 |
 | V13 | pontuação de 1883, quatro tomos | aplicada, aprovada e encerrada em 16/12/2026 |
-| 1C3 | fechamento (1C3-01 a 1C3-07) | 1C3-01 a 1C3-06 concluídas em 16 e 17/12/2026; esta é a 1C3-07 |
+| 1C3 | fechamento (1C3-01 a 1C3-08) | 1C3-01 a 1C3-07 concluídas em 16 e 17/12/2026; 1C3-08 (correção de v70) em 19/12/2026 |
 
 ## 2. Método e critérios
 
@@ -148,11 +148,12 @@ As medidas dos tomos 1 a 3 foram feitas no fim de cada subetapa, antes da V11, d
 | 1C3-05 | algarismos no lugar de letras: 13 pela letra de 1883, 3 pela V22; 16 ordinais e 3 notas sem prova registrados; v74 registrado | 16 trocas em 15 sermões |
 | 1C3-06 | casos nomeados pelas V21, V23 e V24: 9 vistos na imagem e aplicados | 9 trocas em 8 sermões |
 | 1C3-07 | medida do tomo 4 refeita (seção 8) e este relatório | nenhuma |
+| 1C3-08 | correção de v70 autorizada pelo responsável ao aprovar a Etapa 1: «M F.» → «M. F.», vista na imagem (seção 11) | 1 troca em 1 sermão |
 
 Cada tarefa tem registro próprio em `revisao-1883/` (os nomes estão em `etapa1-consolidado.json`, «tarefas_1C3») e uma ferramenta com o comando `conferir`. As camadas posteriores à V13 estão em `camadas-posteriores.json`:
 
 - V13-doc: linha `@conferencia` de 77 sermões;
-- 1C3-02, 1C3-03, 1C3-04, 1C3-05 e 1C3-06.
+- 1C3-02, 1C3-03, 1C3-04, 1C3-05, 1C3-06 e 1C3-08.
 
 ## 8. Medida do tomo 4 refeita depois da V13
 
@@ -191,6 +192,7 @@ Registro: `revisao-1883/medida-tomo4-final.json`; ferramenta: `medida_final_1883
   - pontuação: 86;
   - rodapé lido no corpo: 19.
 - **Item v64-007.** A explicação registrada na 1C2-13 («pendência V17, sem decisão») foi atualizada para a decisão tomada depois (V17, decisao_v64; V24). A explicação antiga fica no item, como histórico.
+- **Item v70-001 (1C3-08).** A medida foi refeita sobre o texto corrigido: o levantamento é o mesmo, item por item, fora o trecho de v70-001, que passou a ter «M. F.». O item continua contado, porque o OCR 1 não lê a linha da capitular; a explicação foi atualizada e a anterior fica no item, como histórico. As contagens desta seção não mudam.
 
 ## 9. Notas e variantes
 
@@ -236,7 +238,8 @@ Cada um destes itens foi visto na página impressa e decidido diante dela:
   - 263 pontos de paragrafação;
   - 95 hífens;
   - 14 algarismos;
-  - os 9 casos da 1C3-06.
+  - os 9 casos da 1C3-06;
+  - v70 «M. F.», na 1C3-08.
 
 ### 10.2 Decidido por regra, sem ver cada item na imagem
 
@@ -301,7 +304,6 @@ Seguindo a regra da 1C3, estes casos não foram alterados. Cada um está registr
 
 | sermão | no texto | em 1883 | origem do registro |
 |---|---|---|---|
-| v70 | «Quelle bonté, M F., quelle» | «Quelle bonté, M. F., quelle» (p. 123 do PDF do tomo 4) | anotado na 1C2-03 para a V13 e na medida da 1C2-13 (v70-001); ficou fora do levantamento da V13, porque o OCR 1 não lê a linha da capitular |
 | v74 | «malheur à moi 1 ” Le pape» | «moi ! »» (p. 197 do PDF do tomo 4) | algarismo no lugar de sinal (1C2-11, 1C2-15, 1C3-05); fora do levantamento da V13 |
 | v02 | «plaisirs ; Il fait» | «il» (p. 45 do PDF do tomo 1) | caixa depois de junção de parágrafos (1C3-03, P007) |
 | v06 | «le Sauveur : “ Voulez-vous» | «voulez-vous» (p. 142 do PDF do tomo 1) | caixa depois de junção de parágrafos (1C3-03, P050) |
@@ -329,6 +331,18 @@ Outros casos fora do escopo das decisões, registrados nas tarefas:
 - **Letra a menos** (1C3-04): v80 «Sain-Esprit», inédito.
 
 Corrigir qualquer um desses casos depende de decisão do responsável.
+
+### Divergência identificada e corrigida no fechamento (v70)
+
+O relatório da 1C3-07 listava v70 nesta seção, como divergência não coberta. Ao aprovar a Etapa 1 (19/12/2026), o responsável decidiu corrigi-la, e a correção foi feita na tarefa 1C3-08:
+
+| sermão e lugar | forma anterior | forma adotada | em 1883 |
+|---|---|---|---|
+| v70, §1 (primeira linha do sermão, depois da epígrafe) | «Quelle bonté, M F., quelle» | «Quelle bonté, M. F., quelle» | «QUELLE bonté, M. F., quelle tendresse de la», com capitular ornada (p. 123 do PDF do tomo 4), vista na imagem |
+
+- **Por que ficou fora da V13.** O levantamento da V13 foi feito sobre o OCR 1 (a camada de texto do PDF), que não lê a linha da capitular ornada: o trecho não teve com que ser comparado. O caso foi anotado na 1C2-03 e na medida da 1C2-13 (v70-001). A V13 não foi reaberta.
+- **Forma anterior preservada.** «M F.» é a forma da camada de 1893 recebida (o texto de trabalho). Fica como variante em `revisao-1883/correcao-final-1c3.json` («variantes_1893»), com a decisão, a leitura de 1883 e a evidência. Como não há digitalização da edição de 1893 (V1), não se afirma que ela imprima assim.
+- **Só esse ponto mudou:** o ponto depois de «M». Palavras, vírgulas, espaços, notas, chamadas, parágrafos e os outros 84 sermões ficaram como estavam. A mudança é a camada 1C3-08, depois da 1C3-06.
 
 ## 12. Prefácio de 1925: 80 sermões; 77 encontrados em 1883
 
@@ -362,6 +376,7 @@ Ferramentas `conferir`, todas com 0 erro no estado final:
 - hifens_1c3;
 - algarismos_1c3;
 - divergencias_1c3;
+- correcao_final_1c3;
 - medida_final_1883;
 - etapa1_consolidado.
 
@@ -371,6 +386,8 @@ A suíte de testes do repositório (`node --test ferramentas/testes/*.test.mjs`)
 - as divergências não cobertas, ainda no texto;
 - a preservação de v64 e de v65;
 - a ausência de mudança nos sermões nesta tarefa.
+
+O teste «1C3-08» confere a correção de v70 no lugar, a forma anterior registrada como variante, a decisão documentada, v70 fora das divergências não cobertas e nenhum outro sermão mudado.
 
 ## 14. O que vem depois
 
@@ -383,5 +400,5 @@ A suíte de testes do repositório (`node --test ferramentas/testes/*.test.mjs`)
   - os inéditos;
   - o prefácio de 1925.
 - **Divergências não cobertas** (seção 11): corrigir qualquer uma depende de decisão do responsável.
-- **Merge em `main` e publicação.** Dependem da avaliação deste relatório e de autorização expressa do responsável.
+- **Merge em `main` e publicação.** Dependem de autorização expressa do responsável; a aprovação da Etapa 1 e a tarefa 1C3-08 não os autorizam.
 - **Revisão humana do site.** O site precisa de revisão humana, como etapa separada, depois da publicação autorizada.
