@@ -33,6 +33,12 @@ ficam no `DIARIO-DA-TRADUCAO.md`, que acompanha cada commit de tradução.
   ou o fiel que objeta ao pregador), «o senhor» (v06, v07).
 - **Tipografia brasileira.** Sem o espaço francês antes de «! ? ; :»; aspas
   “assim”; ordinais «1º, 2º»; os números de seção «I. –», «II. –» conservados.
+- **Pontuação de 1883.** Fica a do francês sempre que o português a admite,
+  vírgulas incluídas: sem vírgula onde o francês não separa a oração com «qui»
+  («les Juifs qui fermaient» → «os judeus que fechavam»); com vírgula onde ele
+  a põe antes de «et». Só se acrescenta a vírgula que o português exige (a que
+  fecha um inciso aberto) e só cai a que ele não admite (entre o verbo e o
+  objeto, dentro de «c’est … que»). Cada caso fica na conferência (v08).
 
 ## Citações e referências
 
@@ -81,6 +87,10 @@ ficam no `DIARIO-DA-TRADUCAO.md`, que acompanha cada commit de tradução.
 | veilles, veillées (reuniões de inverno) | serões |
 | domestiques | criados |
 | maîtres et maîtresses (da casa) | patrões e patroas |
+| plaies de Jésus-Christ | chagas de Jesus Cristo |
+| fins dernières | novíssimos |
+| rebuter | desanimar |
+| qu’en dira-t-on | “que dirão” |
 
 O glossário cresce a cada sermão; um termo novo entra aqui antes de ser usado
 de outro modo.

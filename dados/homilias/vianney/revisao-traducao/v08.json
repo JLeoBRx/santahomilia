@@ -1,0 +1,1033 @@
+{
+ "_leia": "Conferência da tradução de um sermão (Etapa 2): a segunda leitura com o francês, as mudanças que ela fez, as dúvidas de tradução e o exame de cada aviso da verificação automática (traducao.py). Os hashes amarram o registro aos dois textos: se um mudar, a conferência tem de ser refeita.",
+ "sermao": "v08",
+ "tarefa": "2-03",
+ "data": "2026-12-21",
+ "original": "frances/v08.txt",
+ "traducao": "portugues/v08.txt",
+ "sha256_original": "ad6abede0a2ec549b83668a32662db00410c0b0e7a39bf7460f09df8dd4b0237",
+ "sha256_traducao": "096cdef294c31c1df7cfd5d71f09be06520170ad1bd25eae21f8cf916f6985b4",
+ "como": "Tradução e segunda leitura do projeto (inteligência artificial), parágrafo a parágrafo, ao lado do francês; verificação automática com traducao.py. Não substitui revisão humana independente.",
+ "paragrafos_conferidos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23
+ ],
+ "notas_conferidas": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "mudancas_na_segunda_leitura": [
+  {
+   "bloco": "paragrafo 1",
+   "antes": "como seu Deus e seu Salvador, em nosso nome",
+   "depois": "como seu Deus e seu Salvador em nosso nome",
+   "motivo": "«leur Sauveur en notre nom»: sem a vírgula, como em 1883."
+  },
+  {
+   "bloco": "paragrafo 1",
+   "antes": "como pela mão[^1] e em toda parte se mostrara",
+   "depois": "como pela mão[^1], e em toda parte, se mostrara",
+   "motivo": "«par la main[^1], et partout, s’était montré»: as duas vírgulas de 1883."
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "tão preciosa e tão pouco conhecida",
+   "depois": "tão preciosa, e tão pouco conhecida",
+   "motivo": "«si précieuse, et si peu connue»: vírgula de 1883."
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "praticar as suas obras, a exemplo dos Magos",
+   "depois": "praticar as suas obras a exemplo dos Magos",
+   "motivo": "«en pratiquer les œuvres à l’exemple des Mages»: sem a vírgula, como em 1883."
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "a esse Deus de bondade, com toda a plenitude",
+   "depois": "a esse Deus de bondade com toda a plenitude",
+   "motivo": "«ce Dieu de bonté de toute la plénitude»: sem a vírgula, como em 1883."
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "para onde a graça, figurada pela estrela, os chama",
+   "depois": "para onde a graça figurada pela estrela os chama",
+   "motivo": "«où la grâce figurée par l’étoile les appelle»: sem as vírgulas, como em 1883."
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "como os Magos, que deixaram e abandonaram",
+   "depois": "como os Magos que deixaram e abandonaram",
+   "motivo": "«comme les Mages qui quittèrent»: sem a vírgula, como em 1883."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "ou, para melhor dizer, é preciso",
+   "depois": "ou para melhor dizer, é preciso",
+   "motivo": "«ou pour mieux dire, il faut»: sem a vírgula, como em 1883 depois de «ou»."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "é preciso contar com as fadigas de longas e penosas viagens, e isso na estação",
+   "depois": "é preciso dispor-se a suportar as fadigas de longas e penosas viagens, e isso, na estação",
+   "motivo": "«il faut s’attendre à supporter les fatigues … et cela, dans la plus rigoureuse saison»: «supporter» tinha ficado sem tradução; e a vírgula de 1883 depois de «et cela»."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "da parte dos seus iguais, assim como do povo",
+   "depois": "da parte dos seus iguais e até do povo",
+   "motivo": "«de leurs égaux ainsi même que du peuple»: o «même» tinha ficado sem tradução; sem vírgula, como em 1883."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "em renunciar a tudo e sacrificar o que",
+   "depois": "em renunciar a tudo, e em sacrificar o que",
+   "motivo": "«de renoncer à tout, et de sacrifier»: a vírgula de 1883 e a repetição da preposição."
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "nada repugna",
+   "depois": "nada desanima",
+   "motivo": "«rien ne rebute»: «rebuter» é desanimar, como em §7, §9 e §10."
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "para ter algum dinheiro, a fim de beber",
+   "depois": "para ter algum dinheiro a fim de beber",
+   "motivo": "«pour avoir quelque argent afin de boire»: sem a vírgula, como em 1883."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "teriam feito, se a sua fé",
+   "depois": "teriam feito se a sua fé",
+   "motivo": "«auraient fait si leur foi»: sem a vírgula, como em 1883."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "a fé dos judeus, que fechavam",
+   "depois": "a fé dos judeus que fechavam",
+   "motivo": "«la foi des Juifs qui fermaient»: sem a vírgula, como em 1883."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "no cúmulo da maior alegria pelo nascimento",
+   "depois": "no cúmulo da maior alegria, pelo nascimento",
+   "motivo": "«au comble de la plus grande joie, de la naissance»: a vírgula de 1883."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "os doutores, que sabiam ter",
+   "depois": "os doutores que sabiam ter",
+   "motivo": "«les docteurs qu’ils savaient avoir»: sem a vírgula, como em 1883."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "palácio de Herodes e perguntam-lhe",
+   "depois": "palácio de Herodes, e perguntam-lhe",
+   "motivo": "«le palais d’Hérode, et lui demandent»: vírgula de 1883."
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "de que os judeus, que havia quatro mil anos esperavam o Messias, corressem",
+   "depois": "de que os judeus que, havia quatro mil anos, esperavam o Messias corressem",
+   "motivo": "«que les Juifs qui, depuis quatre mille ans, attendaient le Messie ne courussent»: as vírgulas no lugar em que 1883 as põe."
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "a voz de Deus, que lhe grita",
+   "depois": "a voz de Deus que lhe grita",
+   "motivo": "«la voix de Dieu qui lui crie»: sem a vírgula, como em 1883."
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "essa estrela milagrosa, reaparece",
+   "depois": "essa estrela milagrosa reaparece",
+   "motivo": "«cette étoile miraculeuse reparaît»: sem a vírgula, como em 1883."
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "um corpo humano, que deve sacrificar",
+   "depois": "um corpo humano que deve sacrificar",
+   "motivo": "«un corps humain qu’il doit sacrifier»: sem a vírgula, como em 1883."
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "o inferno, porque vê",
+   "depois": "o inferno porque vê",
+   "motivo": "«l’enfer parce qu’il voit»: sem a vírgula, como em 1883."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "tudo o que tinham e tudo o que lhe podiam dar",
+   "depois": "tudo o que tinham, e tudo o que lhe podiam dar",
+   "motivo": "«tout ce qu’ils avaient, et tout ce qu’ils pouvaient»: vírgula de 1883."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "Desde esse momento, consagram",
+   "depois": "Desde esse momento consagram",
+   "motivo": "«Dès ce moment ils consacrent»: sem a vírgula, como em 1883."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "ser senhores nem mesmo das suas pessoas",
+   "depois": "ser senhores, nem mesmo das suas pessoas",
+   "motivo": "«être maîtres, même de leurs personnes»: vírgula de 1883."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "pelo incenso, que só a Deus é devido; a sua humanidade, pela mirra, que serve para embalsamar os corpos; a sua soberania, pelo ouro, que é o tributo",
+   "depois": "pelo incenso que só a Deus é devido; a sua humanidade, pela mirra que serve para embalsamar os corpos; a sua soberania, pelo ouro que é o tributo",
+   "motivo": "«par l’encens qui … par la myrrhe qui … par l’or qui»: sem as vírgulas antes de «que», como em 1883."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "pelo ouro, de que é o símbolo",
+   "depois": "pelo ouro de que é o símbolo",
+   "motivo": "«par l’or dont il est le symbole»: sem a vírgula, como em 1883."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "no meio deles e não lhe davam atenção",
+   "depois": "no meio deles, e não lhe davam atenção",
+   "motivo": "«au milieu d’eux, et ils n’y faisaient»: vírgula de 1883."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "a fé dos demônios, “que creem",
+   "depois": "a fé dos demônios “que creem",
+   "motivo": "«la foi des démons “ qui croient»: sem a vírgula, como em 1883."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "nas nossas igrejas, quando nelas conversamos",
+   "depois": "nas nossas igrejas quando nelas conversamos",
+   "motivo": "«dans nos églises lorsque nous y causons»: sem a vírgula, como em 1883."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "esse dom precioso da fé, como aos judeus, para o transportar a outros reinos, onde se faria",
+   "depois": "esse dom precioso da fé como aos judeus para o transportar a outros reinos onde se faria",
+   "motivo": "«ce don précieux de la foi comme aux Juifs pour le transporter en d’autres royaumes ou on en ferait»: sem as três vírgulas, como em 1883."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "entre os jovens, que deveriam",
+   "depois": "entre os jovens que deveriam",
+   "motivo": "«parmi les jeunes gens qui devraient»: sem a vírgula, como em 1883."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "entre os velhos, que, dentro de alguns minutos,",
+   "depois": "entre os velhos que, dentro de alguns minutos,",
+   "motivo": "«parmi les vieillards qui, dans quelques minutes,»: sem a vírgula antes de «que», como em 1883."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "da sua vida, que talvez só tenha sido",
+   "depois": "da sua vida que, talvez, só tenha sido",
+   "motivo": "«de leur vie qui, peut-être, n’a été»: as vírgulas no lugar em que 1883 as põe."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "ou antes, é esse o raciocínio",
+   "depois": "ou antes é o raciocínio",
+   "motivo": "«ou plutôt c’est le raisonnement»: sem a vírgula e sem o «esse» acrescentado."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "e bem outros, três ou quatro anos",
+   "depois": "e muitos outros, três ou quatro anos",
+   "motivo": "«et bien d’autres»: «bem outros» não é português corrente."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "a tantas outras nações, que talvez os tivessem merecido menos do que nós",
+   "depois": "a tantas outras nações que, talvez, os tinham merecido menos do que nós",
+   "motivo": "«à tant d’autres nations qui, peut-être bien, les avaient moins mérités»: as vírgulas de 1883 e o indicativo do francês."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "do que nós, que tínhamos sido postos",
+   "depois": "do que nós que tínhamos sido postos",
+   "motivo": "«que nous qui avions été mis»: sem a vírgula, como em 1883."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "lhes diz que, se a perderem",
+   "depois": "lhes diz que se a perderem",
+   "motivo": "«leur dit que s’ils la perdent»: sem a vírgula, como em 1883 depois de «que»."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "como os Magos, que trabalharam",
+   "depois": "como os Magos que trabalharam",
+   "motivo": "«comme les Mages qui travaillèrent»: sem a vírgula, como em 1883."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "hesita, procurando pretextos",
+   "depois": "hesita para procurar pretextos",
+   "motivo": "«retarde et hésite pour chercher des prétextes»: a construção do francês, sem a vírgula."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "de tão longe e que tinham encontrado",
+   "depois": "de tão longe, e que tinham encontrado",
+   "motivo": "«de si loin, et qu’ils avaient trouvé»: vírgula de 1883."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "pecador convertido, que deixou",
+   "depois": "pecador convertido que deixou",
+   "motivo": "«un pécheur converti qui a quitté»: sem a vírgula, como em 1883."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "os encheram da mais viva dor",
+   "depois": "os tomaram da mais viva dor",
+   "motivo": "«les saisirent de la plus vive douleur»: «saisir» é tomar, não encher."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "alguma coisa depois de terem visto",
+   "depois": "alguma coisa, depois de terem visto",
+   "motivo": "«quelque chose, après avoir vu»: vírgula de 1883."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "as casas, de cidade em cidade",
+   "depois": "as casas de cidade em cidade",
+   "motivo": "«les maisons de ville en ville»: sem a vírgula, como em 1883."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "exclamado, com os mesmos transportes",
+   "depois": "exclamado com os mesmos transportes",
+   "motivo": "«écriés avec les mêmes transports»: sem a vírgula, como em 1883."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "conservado, se ele lhes tivesse dito",
+   "depois": "conservado se ele lhes tivesse dito",
+   "motivo": "«conservé s’il leur avait dit»: sem a vírgula, como em 1883."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "que, quando ia anunciar",
+   "depois": "que quando ia anunciar",
+   "motivo": "«que quand il allait annoncer»: sem a vírgula, como em 1883."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "de maneira tão cruel que já não era",
+   "depois": "de maneira tão cruel, que já não era",
+   "motivo": "«d’une manière si cruelle, qu’il n’était plus»: vírgula de 1883."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "por onde passava e, à medida que caía",
+   "depois": "por onde passava, e, à medida que caía",
+   "motivo": "«où il passait, et, à mesure qu’il tombait»: vírgula de 1883 antes de «e»."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "e, quarenta dias depois, subira",
+   "depois": "e quarenta dias depois, subira",
+   "motivo": "«et quarante jours après, il était monté»: sem a vírgula, como em 1883 depois de «e»."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "nem as suas lágrimas nem os seus soluços",
+   "depois": "nem as suas lágrimas, nem os seus soluços",
+   "motivo": "«ni leurs larmes, ni leurs sanglots»: vírgula de 1883."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "ordenou-os sacerdotes e consagrou-os bispos",
+   "depois": "ordenou-os sacerdotes, e consagrou-os bispos",
+   "motivo": "«les ordonna prêtres, et les consacra évêques»: vírgula de 1883."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "do amor de Deus que gritavam",
+   "depois": "do amor de Deus, que gritavam",
+   "motivo": "«si animés de l’amour de Dieu, qu’ils criaient»: vírgula de 1883."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Parecia que a cada instante eram",
+   "depois": "Parecia que a cada instante, eram",
+   "motivo": "«Il semblait qu’à chaque instant, ils étaient»: vírgula de 1883."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "mas, na morte do segundo",
+   "depois": "mas na morte do segundo",
+   "motivo": "«mais à la mort du second»: sem a vírgula, como em 1883 depois de «mas»."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "enfim, quando chegou a vez",
+   "depois": "enfim quando chegou a vez",
+   "motivo": "«enfin quand vint le tour»: sem a vírgula, como em 1883."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "do seu Mestre que a mostraram",
+   "depois": "do seu Mestre, que a mostraram",
+   "motivo": "«si remplis de l’humilité de leur Maître, qu’ils le firent paraître»: vírgula de 1883."
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "à sua volta e conta-lhe",
+   "depois": "à sua volta, e conta-lhe",
+   "motivo": "«autour de lui, et lui raconte»: vírgula de 1883."
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "todos os perigos e todos os acidentes",
+   "depois": "todos os perigos e os acidentes",
+   "motivo": "«tous les dangers et les accidents»: o segundo «todos» não está no francês."
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "para nos incitar, pelas suas lições e pelos seus exemplos, a desapegar-nos deste mundo e a elevar-nos",
+   "depois": "para nos incitar pelas suas lições e pelos seus exemplos a desapegar-nos deste mundo, e a elevar-nos",
+   "motivo": "«pour nous exciter par ses leçons et ses exemples à nous détacher de ce monde, et à nous élever»: as vírgulas no lugar em que 1883 as põe."
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "na terra de Canaã, para nela sugar",
+   "depois": "na terra de Canaã para nela sugar",
+   "motivo": "«dans le pays de Chanaan pour y sucer»: sem a vírgula, como em 1883."
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "flor do trigo e para beber o vinho mais delicioso",
+   "depois": "flor do trigo, e para beber o vinho mais fino",
+   "motivo": "«du froment, et pour boire le vin le plus exquis»: a vírgula de 1883; e «exquis» distinto do «délicieux» que vem logo depois («esse vinho tão delicioso»)."
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "cuja doçura e cuja força",
+   "depois": "cuja doçura e força",
+   "motivo": "«dont la douceur et la force»: o segundo «cuja» não está no francês."
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "desse vinho tão delicioso, cuja doçura",
+   "depois": "desse vinho tão delicioso cuja doçura",
+   "motivo": "«ce vin si délicieux dont la douceur»: sem a vírgula, como em 1883."
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "de Israel e, se tens isso por pouco",
+   "depois": "de Israel, e, se tens isso por pouco",
+   "motivo": "«et d’Israël, et, si vous comptez»: vírgula de 1883."
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "da palavra de Deus, que se anuncia",
+   "depois": "da palavra de Deus que se anuncia",
+   "motivo": "«la parole de Dieu qu’on annonce»: sem a vírgula, como em 1883."
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "da confissão, em que Deus",
+   "depois": "da confissão em que Deus",
+   "motivo": "«la confession où Dieu»: sem a vírgula, como em 1883."
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "tão santo, tão puro, onde Deus se imola",
+   "depois": "tão santo, tão puro onde Deus se imola",
+   "motivo": "«si saint, si pur où Dieu s’immole»: sem a vírgula, como em 1883."
+  },
+  {
+   "bloco": "paragrafo 23",
+   "antes": "vamos a Jesus Cristo e adoremo-lo",
+   "depois": "vamos a Jesus Cristo, e adoremo-lo",
+   "motivo": "«allons à Jésus-Christ, et adorons-le»: vírgula de 1883."
+  },
+  {
+   "bloco": "paragrafo 23",
+   "antes": "Mas virá um tempo em que,",
+   "depois": "Mas virá um tempo, em que,",
+   "motivo": "«un temps viendra, où Dieu voyant»: a vírgula de 1883 antes de «em que»; a de depois fica, porque abre o gerúndio «vendo Deus…»."
+  },
+  {
+   "bloco": "paragrafo 23",
+   "antes": "dizer-nos que, se não fizéssemos",
+   "depois": "dizer-nos que se não fizéssemos",
+   "motivo": "«nous dire que si nous n’en faisions»: sem a vírgula, como em 1883 depois de «que»."
+  }
+ ],
+ "duvidas_de_traducao": [
+  {
+   "bloco": "paragrafo 1",
+   "frances": "partout, s’était montré son protecteur et son libérateur",
+   "traducao": "em toda parte, se mostrara o seu protetor e o seu libertador",
+   "nota": "«son» retoma o povo judeu (singular), depois de «les avait conduits» (plural); o português aceita a mesma passagem: «o seu protetor»."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Quelle espérance pour leur foi !",
+   "traducao": "Que esperança para a sua fé!",
+   "nota": "O contexto pede algo como «que prova» ou «que decepção»; pode ser erro de impressão, mas não há leitura comprovada. Ficou a palavra da edição."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "Un qu’en dira-t-on nous empêche",
+   "traducao": "Um “que dirão” nos impede",
+   "nota": "As aspas não estão no francês; sem elas, «Um que dirão» não se lê em português. Não há parênteses envolvidos."
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "qu’ils ne trouveraient point sa place",
+   "traducao": "que não encontrariam lugar",
+   "nota": "«sa place» (o lugar dele? de cada um?) é ambíguo; o sentido é que não haveria lugar para eles, como para Maria e José."
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "plus endurci[^2]",
+   "traducao": "mais endurecido[^2]",
+   "nota": "A nota 2 («Os quatro novíssimos…», nota do próprio Vianney) está chamada aqui na edição de 1883, embora o assunto não apareça no parágrafo. A chamada ficou onde a edição a pôs."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Quel spectacle, que des rois, de reconnaître pour leur Dieu",
+   "traducao": "Que espetáculo, que reis reconheçam por seu Deus",
+   "nota": "Construção solta no francês («que des rois, de reconnaître»); traduzida pelo sentido."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "le plus criminel que la terre eût jamais porté",
+   "traducao": "o maior criminoso que a terra jamais carregara",
+   "nota": "«le plus criminel» substantivado: «o maior criminoso»."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "faire avec joie, bruit des plaisirs",
+   "traducao": "fazer com alegria alarde dos prazeres",
+   "nota": "A vírgula do francês separa o verbo do objeto («faire … bruit»); o português não a admite. Única vírgula de 1883 que a segunda leitura não pôde guardar neste parágrafo."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "Quand il faut quitter la crèche, ils pleuraient à chaudes larmes",
+   "traducao": "Quando é preciso deixar a manjedoura, choravam lágrimas ardentes",
+   "nota": "A mistura de presente e imperfeito é do francês e ficou. «À chaudes larmes»: «lágrimas ardentes», para não perder a imagem do calor."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "Dans la crainte d’avoir le malheur d’être la cause de sa mort.",
+   "traducao": "Com medo de terem a desgraça de ser a causa da sua morte.",
+   "nota": "Frase sem verbo principal no francês (continua a anterior depois de um ponto). Ficou fragmento, com o ponto da edição."
+  },
+  {
+   "bloco": "paragrafos 5, 16, 17 e 23",
+   "frances": "et, cependant rien ne rebute; A peine sont-ils arrivés dans leur pays qu’ils annoncent; qui, étant dominé par l’avarice le vendit; comme les Mages être prêts",
+   "traducao": "e, contudo, nada desanima; Mal chegaram ao seu país, anunciam; que, dominado pela avareza, o vendeu; como os Magos, estar prontos",
+   "nota": "Quatro vírgulas que o francês não tem e o português exige: a que fecha «contudo» intercalado, a que separa «Mal chegaram…» da oração principal (o francês a liga com «qu’») e as que fecham incisos que o francês abriu e não fechou."
+  },
+  {
+   "bloco": "paragrafo 20",
+   "frances": "Et, que devons-nous faire",
+   "traducao": "E que devemos fazer",
+   "nota": "A vírgula depois de «Et» isolaria a conjunção da pergunta; em português ficou sem ela, como no começo de §15 («Et que devons-nous faire»), que é a mesma frase."
+  },
+  {
+   "bloco": "paragrafo 21",
+   "frances": "le Seigneur … vous a reçu entre ses bras, en vous disant : Vous êtes mon fils bien-aimé",
+   "traducao": "o Senhor … recebeu-vos nos seus braços, dizendo-vos: Tu és o meu filho bem-amado",
+   "nota": "Os fiéis são «vós», mas a palavra de Deus é dita a cada um («mon fils», singular): «Tu és», pela regra de uma só pessoa. O eco é o do batismo de Cristo."
+  },
+  {
+   "bloco": "paragrafo 21",
+   "frances": "N’est-ce pas dans les plaies de Jésus-Christ, que nous trouvons",
+   "traducao": "Não é nas chagas de Jesus Cristo que encontramos",
+   "nota": "Vírgula de 1883 dentro de uma frase clivada («c’est … que»); o português não a admite. «Plaies de Jésus-Christ» → «chagas»; as «plaies de sa pauvre âme» de §22 → «feridas», como em v05–v07."
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "“ Écoutez, prince, voici ce que dit le Seigneur : Je vous ai sauvé … ”",
+   "traducao": "“Escuta, príncipe, eis o que diz o Senhor: Eu te salvei …”",
+   "nota": "Natã fala a um só (Davi) e, dentro da fala, Deus também: «tu», como nas Bíblias em português."
+  },
+  {
+   "bloco": "paragrafo 23",
+   "frances": "le modèle le plus achevé, d’une foi vive",
+   "traducao": "o modelo mais acabado de uma fé viva",
+   "nota": "A vírgula do francês separa o nome do seu complemento; o português não a admite."
+  },
+  {
+   "bloco": "paragrafos 14, 17, 18 e 20",
+   "frances": "(consacrer); (avant), (comme); (retenir), (vous), (avoir); (des moyens)",
+   "traducao": "(consagrar); (antes), (como); (reter), (vos), (ter); (meios)",
+   "nota": "Palavras supridas pelo editor de 1883: o parêntese fica em volta da palavra portuguesa correspondente. Em §18, «nous (vous) avions dit (avoir) vu» → «que (vos) tínhamos dito (ter) visto». Em §20, «(des moyens)» → «(meios)»: o artigo partitivo não tem correspondente."
+  },
+  {
+   "bloco": "paragrafos 6, 7, 9, 10, 13, 14, 22, 23",
+   "frances": "venaient` adorer; jugement,-le; II est lié; ils no sont; ou on en ferait; ou en ont fait; on ne cessé; nôtre ingratitude",
+   "traducao": "vinham adorar; juízo, o; Está atado; ficam; onde se faria; onde fizeram; não se cessa; a nossa ingratidão",
+   "nota": "Erros de impressão do francês, traduzidos pelo sentido («ou» lido como «où», «no» como «ne», «II» como «Il», «cessé» como «cesse», «nôtre» como «notre»; o acento grave e o hífen soltos não foram traduzidos). O texto francês não foi mexido."
+  },
+  {
+   "bloco": "nota 2",
+   "frances": "Les quatre fins dernières",
+   "traducao": "Os quatro novíssimos",
+   "nota": "«Fins dernières» é o nome tradicional dos novíssimos (morte, juízo, inferno e paraíso)."
+  },
+  {
+   "bloco": "nota 5",
+   "frances": "Rom. x, 20.",
+   "traducao": "Rm 10,20.",
+   "nota": "O que Vianney cita («se não permanecerdes firmes na fé, sereis como os judeus, rejeitados») corresponde a Rm 11,20-22, não a Rm 10,20. A referência ficou como a edição a dá."
+  },
+  {
+   "bloco": "nota 7",
+   "frances": "Le P. Giry, dans sa Vie des Saints, … P. Giry, tom. I, p. 372, édit. Palmé.",
+   "traducao": "O P. Giry, na sua Vie des Saints, … P. Giry, tom. I, p. 372, édit. Palmé.",
+   "nota": "Título do livro e indicação bibliográfica ficam em francês, pelo critério das notas; o texto da nota e a citação foram traduzidos."
+  },
+  {
+   "bloco": "nota 8",
+   "frances": "Deut. xxii, 11.",
+   "traducao": "Dt 22,11.",
+   "nota": "A imagem da águia que voa sobre os filhotes é de Dt 32,11; Dt 22,11 trata de tecidos misturados. Provável erro de impressão (xxii por xxxii); a referência ficou como a edição a dá."
+  },
+  {
+   "bloco": "nota 9",
+   "frances": "Deut. xxxii, 13, 14.",
+   "traducao": "Dt 32,13.14.",
+   "nota": "Dois versículos enumerados, não um intervalo: ponto, pelo padrão brasileiro."
+  },
+  {
+   "bloco": "nota 10",
+   "frances": "II Reg. xii, 7-8.",
+   "traducao": "2Rs 12,7-8.",
+   "nota": "Numeração da Vulgata, como em v07: é 2Sm 12,7-8 nas Bíblias de hoje (Natã diante de Davi)."
+  }
+ ],
+ "avisos_examinados": {
+  "nota 7 1883: francês": {
+   "aviso": "palavras francesas na tradução: des",
+   "exame": "«des» vem do título «Vie des Saints», que fica em francês pelo critério das notas (títulos de livros não se traduzem). Não é resto de tradução."
+  },
+  "paragrafo 14: frases": {
+   "aviso": "frases 19 no francês, 16 na tradução",
+   "exame": "Três a menos: «Hélas ! M.F., qui ne tremblerait», «Hélas ! M.F., nous serons» e «Hélas ! et combien» → «Ai, …», cada uma juntando a interjeição à frase seguinte. Conferido com a lista de cortes: nenhuma frase omitida."
+  },
+  "paragrafo 2: frases": {
+   "aviso": "frases 13 no francês, 11 na tradução",
+   "exame": "Duas a menos, ambas pelas interjeições: «Eh bien ! M.F., qu’avons-nous fait» → «Pois bem, meus irmãos, que fizemos» e «Hélas ! que dis-je ?» → «Ai, que digo eu?». Conferido com a lista de cortes: nenhuma frase omitida."
+  },
+  "paragrafo 6: frases": {
+   "aviso": "frases 13 no francês, 11 na tradução",
+   "exame": "Duas a menos: «M.F. !» conta duas vezes no francês («quelle surprise pour eux, M.F. !») e «Hélas ! M.F., voilà» → «Ai, meus irmãos, eis». Conferido com a lista de cortes: nenhuma frase omitida."
+  },
+  "paragrafo 7: frases": {
+   "aviso": "frases 19 no francês, 17 na tradução",
+   "exame": "Duas a menos, ambas da contagem dupla de «M.F.» antes de pontuação no francês («Oh ! non, M.F. :» e «Où en sommes-nous, M.F. ?»). Conferido com a lista de cortes: nenhuma frase omitida."
+  }
+ },
+ "medidas": [
+  {
+   "bloco": "paragrafo 1",
+   "palavras": [
+    244,
+    241
+   ],
+   "razao": 0.99,
+   "frases": [
+    12,
+    11
+   ],
+   "mf_irmaos": [
+    5,
+    5
+   ]
+  },
+  {
+   "bloco": "paragrafo 2",
+   "palavras": [
+    266,
+    253
+   ],
+   "razao": 0.95,
+   "frases": [
+    13,
+    11
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 3",
+   "palavras": [
+    115,
+    109
+   ],
+   "razao": 0.95,
+   "frases": [
+    8,
+    7
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 4",
+   "palavras": [
+    162,
+    158
+   ],
+   "razao": 0.98,
+   "frases": [
+    8,
+    7
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 5",
+   "palavras": [
+    229,
+    216
+   ],
+   "razao": 0.94,
+   "frases": [
+    13,
+    12
+   ],
+   "mf_irmaos": [
+    4,
+    4
+   ]
+  },
+  {
+   "bloco": "paragrafo 6",
+   "palavras": [
+    200,
+    193
+   ],
+   "razao": 0.96,
+   "frases": [
+    13,
+    11
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 7",
+   "palavras": [
+    283,
+    261
+   ],
+   "razao": 0.92,
+   "frases": [
+    19,
+    17
+   ],
+   "mf_irmaos": [
+    4,
+    4
+   ]
+  },
+  {
+   "bloco": "paragrafo 8",
+   "palavras": [
+    168,
+    155
+   ],
+   "razao": 0.92,
+   "frases": [
+    8,
+    8
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 9",
+   "palavras": [
+    179,
+    170
+   ],
+   "razao": 0.95,
+   "frases": [
+    15,
+    15
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 10",
+   "palavras": [
+    276,
+    270
+   ],
+   "razao": 0.98,
+   "frases": [
+    11,
+    11
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 11",
+   "palavras": [
+    168,
+    150
+   ],
+   "razao": 0.89,
+   "frases": [
+    7,
+    7
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 12",
+   "palavras": [
+    251,
+    248
+   ],
+   "razao": 0.99,
+   "frases": [
+    17,
+    16
+   ],
+   "mf_irmaos": [
+    6,
+    6
+   ]
+  },
+  {
+   "bloco": "paragrafo 13",
+   "palavras": [
+    103,
+    94
+   ],
+   "razao": 0.91,
+   "frases": [
+    6,
+    5
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 14",
+   "palavras": [
+    384,
+    368
+   ],
+   "razao": 0.96,
+   "frases": [
+    19,
+    16
+   ],
+   "mf_irmaos": [
+    6,
+    6
+   ]
+  },
+  {
+   "bloco": "paragrafo 15",
+   "palavras": [
+    345,
+    325
+   ],
+   "razao": 0.94,
+   "frases": [
+    16,
+    16
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 16",
+   "palavras": [
+    295,
+    283
+   ],
+   "razao": 0.96,
+   "frases": [
+    12,
+    12
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 17",
+   "palavras": [
+    419,
+    390
+   ],
+   "razao": 0.93,
+   "frases": [
+    12,
+    12
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 18",
+   "palavras": [
+    125,
+    118
+   ],
+   "razao": 0.94,
+   "frases": [
+    12,
+    12
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 19",
+   "palavras": [
+    177,
+    172
+   ],
+   "razao": 0.97,
+   "frases": [
+    8,
+    8
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 20",
+   "palavras": [
+    127,
+    118
+   ],
+   "razao": 0.93,
+   "frases": [
+    6,
+    5
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 21",
+   "palavras": [
+    345,
+    336
+   ],
+   "razao": 0.97,
+   "frases": [
+    12,
+    12
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 22",
+   "palavras": [
+    338,
+    316
+   ],
+   "razao": 0.93,
+   "frases": [
+    15,
+    14
+   ],
+   "mf_irmaos": [
+    4,
+    4
+   ]
+  },
+  {
+   "bloco": "paragrafo 23",
+   "palavras": [
+    419,
+    405
+   ],
+   "razao": 0.97,
+   "frases": [
+    15,
+    14
+   ],
+   "mf_irmaos": [
+    7,
+    7
+   ]
+  }
+ ]
+}

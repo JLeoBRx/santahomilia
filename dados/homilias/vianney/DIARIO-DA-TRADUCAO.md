@@ -63,11 +63,22 @@ descritas na entrada desse sermão e resumidas aqui.
   tradução.
 - **Glossário que cresceu**: «chapelet» → «terço»; «veilles», «veillées»
   (reuniões de inverno nas casas e nos estábulos) → «serões»; «domestiques» →
-  «criados»; «maîtres et maîtresses» (da casa) → «patrões e patroas».
+  «criados»; «maîtres et maîtresses» (da casa) → «patrões e patroas»; «plaies
+  de Jésus-Christ» → «chagas» (as do pecado continuam «feridas»); «fins
+  dernières» → «novíssimos»; «rebuter» → «desanimar»; «un qu’en dira-t-on» →
+  «um “que dirão”» (v08).
 - **Pontuação.** Segue a do francês de 1883 sempre que o português a admite
   (ponto e vírgula, dois-pontos, ponto onde o francês tem ponto e não
   exclamação). Muda só o que a tipografia brasileira pede: sem espaço antes de
   «! ? ; :», aspas “assim”, ordinais «1º».
+  Vale também para as vírgulas, que são o que mais muda de uma língua para a
+  outra: onde o francês não separa a oração com «qui» («les Juifs qui
+  fermaient»), a tradução também não separa («os judeus que fechavam»); onde
+  ele põe vírgula antes de «et», ela fica. Só se acrescenta a vírgula que o
+  português exige (a que fecha um inciso que o francês abriu e não fechou) e
+  só cai a que o português não admite (entre o verbo e o objeto, dentro de
+  «c’est … que»). Em v08, a primeira redação tinha posto as vírgulas pelo
+  hábito do português; a segunda leitura devolveu as de 1883 (v08).
 - **Notas.** Traduz-se o texto; ficam como estão os títulos de livros («Manuel
   biblique», «Pasteur apostolique»), os nomes de autores e as indicações de
   tomo e página. «(Note du Vén.)» → «(Nota do Ven.)», com o parêntese de 1883.
@@ -208,3 +219,67 @@ Tarefa 2-03, 21/12/2026. Conferência: `revisao-traducao/v07.json`.
 - **Avisos.** Cinco avisos de frases a menos (§§2, 3, 6, 21, 22), todos de «Eh
   bien !» → «Pois bem,» e «Hélas !» → «Ai,», mais a contagem dupla de «M.F. ?».
   Nenhuma frase omitida.
+
+## v08 — Epifania
+
+Tarefa 2-03, 21/12/2026. Conferência: `revisao-traducao/v08.json`.
+
+- **Epígrafe.** O latim («Vidimus stellam ejus, et venimus adorare eum.») fica
+  como está; a tradução: «Vimos a sua estrela, e viemos adorá-lo.», com a
+  vírgula do francês; «(Mt 2,2)».
+- **§21: a palavra de Deus a cada batizado.** Os fiéis são «vós» («recebeu-vos
+  nos seus braços»), mas o que Deus diz é dito a um só («mon fils»): «Tu és o
+  meu filho bem-amado».
+- **§22: Natã diante de Davi.** O profeta fala a um só, e Deus, dentro da fala,
+  também: «Escuta, príncipe… Eu te salvei das mãos de Saul», como nas Bíblias
+  em português.
+- **§7: «Un qu’en dira-t-on»** → «Um “que dirão”». As aspas não estão no
+  francês; sem elas a expressão não se lê em português.
+- **Construções do francês que ficaram.** «Quelle espérance pour leur foi !»
+  (§6) pede pelo contexto algo como «que prova»; pode ser erro de impressão,
+  mas não há leitura comprovada, e ficou «Que esperança para a sua fé!». Em
+  §15, «Dans la crainte d’avoir le malheur d’être la cause de sa mort.» é frase
+  sem verbo principal, separada da anterior por ponto; ficou fragmento, com o
+  mesmo ponto. A mistura de presente e imperfeito («Quand il faut quitter la
+  crèche, ils pleuraient») também é do francês.
+- **Traduzidas pelo sentido:** «Quel spectacle, que des rois, de reconnaître»
+  (§10: «que reis reconheçam»); «ne trouveraient point sa place» (§8: «não
+  encontrariam lugar»); «pleuraient à chaudes larmes» (§15: «choravam lágrimas
+  ardentes»).
+- **Parênteses de 1883:** «(consagrar)» (§14); «(antes)», «(como)» (§17);
+  «(reter)», «(vos)», «(ter)» (§18: «que (vos) tínhamos dito (ter) visto»);
+  «(meios)» (§20, sem correspondente para o partitivo «des»).
+- **Nota 2 em §8.** A nota do próprio Vianney sobre os quatro novíssimos está
+  chamada, na edição de 1883, no fim de §8, onde o assunto não aparece. A
+  chamada ficou onde a edição a pôs.
+- **Erros de impressão do francês**, traduzidos pelo sentido e não corrigidos
+  no francês: «venaient` adorer» (§6, acento solto); «jugement,-le» (§7, hífen
+  solto); «II est lié» (§9); «ils no sont» (§10); «ou on en ferait» e «ou en
+  ont fait», por «où» (§13, §14); «on ne cessé» (§22); «nôtre ingratitude»
+  (§23).
+- **Notas.**
+  - Nota 5: Vianney cita «se não permanecerdes firmes na fé, sereis como os
+    judeus, rejeitados», que corresponde a Rm 11,20-22; a nota diz «Rm 10,20».
+  - Nota 7 (de 1883): o título «Vie des Saints» e a indicação «tom. I, p. 372,
+    édit. Palmé.» ficam em francês; a citação do P. Giry foi traduzida.
+  - Nota 8: a águia que voa sobre os filhotes é Dt 32,11; a nota diz «Dt
+    22,11», provavelmente «xxii» por «xxxii».
+  - Nota 9: «Dt 32,13.14», dois versículos enumerados.
+  - Nota 10: «2Rs 12,7-8» pela numeração da Vulgata; é 2Sm 12,7-8 nas Bíblias
+    de hoje.
+- **Segunda leitura.** 74 mudanças. Quase todas são vírgulas: a primeira
+  redação as tinha posto pelo hábito do português, e a segunda leitura
+  devolveu as de 1883 (ver «Pontuação» nas escolhas gerais). As outras:
+  «supporter» e «même» que tinham ficado sem tradução (§4); «rien ne rebute»
+  → «nada desanima» (§5), como nos outros parágrafos; «hésite pour chercher des
+  prétextes» → «hesita para procurar pretextos» (§15); «les saisirent» → «os
+  tomaram» (§15); «bien d’autres» → «muitos outros» (§14); dois «todos» e
+  «cuja» acrescentados, retirados (§21); «le vin le plus exquis» → «o vinho mais
+  fino», para não repetir o «delicioso» da frase seguinte (§21). Quatro
+  vírgulas de 1883 o português não admite e não ficaram (§14, §20, §21, §23);
+  quatro que o francês não tem o português exige (§5, §16, §17, §23). Todas
+  estão na conferência.
+- **Avisos.** Quatro de frases a menos (§§2, 6, 7, 14), todos de «Hélas !» →
+  «Ai,» e «Eh bien !» → «Pois bem,», mais a contagem dupla de «M.F.» antes de
+  «!», «?» ou «:». Nenhuma frase omitida. Um de palavra francesa na nota 7:
+  «des», do título «Vie des Saints».
