@@ -1039,3 +1039,56 @@ Tarefa 2-06, 21/12/2026. Conferência: `revisao-traducao/v17.json`. Cerca de
   juntados à frase seguinte e da contagem dupla de «M.F. ?»; três de razão de
   palavras (§5, §13, §29), conferidos; e um de «meus irmãos» a mais (§13),
   que é o «M. P.» do francês. Nenhuma frase omitida.
+
+## v18 — Quarto domingo da Quaresma, «Sobre a morte do pecador»
+
+Tarefa 2-07, 21/12/2026. Conferência: `revisao-traducao/v18.json`. Cerca de
+2.000 palavras em 6 parágrafos e 5 notas, todas de 1893. O sermão está
+inacabado: o cabeçalho diz «(Inachevé)» → «(Inacabado)», e o texto para no
+meio da frase, na morte de Voltaire («et là, abandonné à son désespoir…»); a
+tradução para no mesmo ponto, com as reticências. Exemplos: Antíoco (§4) e
+Voltaire (§6).
+
+- **Epígrafe.** O latim fica como está; a tradução: «Vós me procurareis, e
+  morrereis no vosso pecado.»; «(S. Jean, VIII, 21.)» → «(Jo 8,21)».
+- **Tratamento.** Os fiéis, em «vós»; Cristo aos judeus e Antíoco aos
+  amigos, em «vós» (plural); Deus e Cristo, em «vós», com «se vos apraz» na
+  oração de Antíoco (§4), como em v10, v14 e v15. A frase com «mon ami» (§6)
+  vai para «tu» (v07), e a seguinte («Écoutez bien») volta a «vós». O «tu»
+  do próprio francês fica (Amós ao pecador, §1; o pregador a Voltaire, §6).
+- **Parênteses de 1883**, em volta das palavras portuguesas correspondentes:
+  «(fazer)» (§1), «(é grande)» (§5), «(de Deus)» (§6).
+- **O que ficou como a edição dá:**
+  - as perguntas sem ponto de interrogação: «não é de justiça que esse
+    pecador pereça…» (§1) e a de Ezequias (§2);
+  - as minúsculas depois de «!» («Quê! um cristão…», §1; «estou reduzido! é
+    preciso», §4);
+  - as aspas de §3, a primeira aberta no meio da frase;
+  - a citação de Amós sem nota de referência (§1); os exemplos dos santos que
+    morreram de morte súbita ou da peste (§2) e o relato da morte de Voltaire
+    (§6), sem correção.
+- **Pontuação.** Saíram a vírgula entre o sujeito e o verbo («se convertir,
+  sont», §1) e as das frases deslocadas com «c’est» (§2). Entraram as que
+  abrem incisos marcados de um lado só («Jesus Cristo, que ele tanto
+  desprezou,», §1; «ou, pelo menos,», «mas, nesse momento,», §2; «e, apesar
+  das suas instantes orações,», §4) e a do gerúndio intercalado («Os seus
+  companheiros de impiedade, receando…», §6); a da relativa explicativa
+  («abandonado por Deus, que dá a consolação», §4); a do aposto «Jesus
+  Cristo, Filho de Deus» (§6); e os dois-pontos que faltam no francês entre
+  «vous y périrez» e «vous allez le voir» (§6).
+- **Vocabulário.** «Quoi !» → «Quê!», como em v10; «Hélas !» → «Ai,»; «Eh
+  bien !» → «Pois bem,»; «Roi-Prophète» → «Rei-Profeta» (Davi); «croupir» →
+  «apodrecer»; «s’appesantir» → «abater-se»; «potence» → «forca»;
+  «charogne» → «carniça»; «fils de Dieu» → «Filho de Deus», com a
+  maiúscula portuguesa; «Sacrements», com a maiúscula da edição. Nomes:
+  Amós, Ezequias, São Simeão (o da coluna), São Francisco de Sales, São
+  Roque, São Francisco Xavier, Antíoco, Voltaire.
+- **Notas.** Todas de 1893: Is 38,10; Sl 101,25 e Sl 111,10 (numeração da
+  Vulgata; hoje Sl 102 e 112); «Sb 5,8.13», com ponto entre os versículos,
+  como «Dt 32,13.14.» em v08; 2Mc 9.
+- **Segunda leitura.** Duas mudanças: «nenhuma dessas mortes é má» (§2; com
+  «todas … não são», o português podia ler «nem todas») e «sente-a já
+  abater-se sobre ele» (§2, «s’appesantir»).
+- **Avisos.** Cinco de frases a menos (§§2–6), todos de «Hélas !» e «Eh bien
+  !» juntados à frase seguinte, mais o ponto de «M. F.» contado como fim de
+  frase (§6). Nenhuma frase omitida.
