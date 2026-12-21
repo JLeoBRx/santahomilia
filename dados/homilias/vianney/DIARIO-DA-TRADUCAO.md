@@ -1536,3 +1536,89 @@ moça convertida que despede o antigo companheiro (§11).
   frase seguinte (três a menos) e o «?- Ah !» da edição, que a contagem não
   separa e o português «? – Ah!» separa (uma a mais). Em §6, dois «hélas !»
   e um «eh bien !» juntados à frase seguinte. Nenhuma frase omitida.
+
+## v24 — Segundo domingo depois da Páscoa, «Sobre a Perseverança»
+
+Tarefa 2-09, 21/12/2026. Conferência: `revisao-traducao/v24.json`. Cerca de
+6.900 palavras em 18 parágrafos e 12 notas (nove de 1893, três de 1883, duas
+delas do próprio Vianney). Depois da longa introdução em que o pregador se
+recusa a «pregar a perseverança» a quem persevera no pecado (§2–§3), os
+meios: a fidelidade à graça (I, §4–§11), a fuga do mundo e das más
+companhias (§12), a oração (II, §13–§15), os sacramentos (III, §16) e a
+mortificação (IV, §17), embora o sermão anuncie só três. Exemplos: São
+Pedro e São Mateus, Salomão e Saul (§5), São Paulo (§6), São Gregório e a
+dama romana, Moisés (§7), o santo padre e o cristão tentado (§9), São
+Filipe Néri (§10), Santo Antônio e Santa Teresa (§16).
+
+- **Cabeçalho e epígrafe.** «DEUXIÈME DIMANCHE APRÈS PÂQUES / Sur la
+  Persévérance» → «SEGUNDO DOMINGO DEPOIS DA PÁSCOA / Sobre a
+  Perseverança». O latim fica como a edição dá; a referência confere (Mt
+  10,22).
+- **Tratamento.** Os fiéis, em «vós». O «tu» de «mon ami» e «ma sœur»: §2
+  («cessa, meu amigo»; «se perseverares»); §11, de «Meu amigo, ei-lo» ao fim
+  («sûr» e «perdu», no singular); §12, de «Pois bem, meu amigo» a «cano de
+  abominação», com «minha irmã» no meio, e volta o «vós» com «Oui, M.F.».
+  Pelo critério do «vous» dirigido a uma pessoa (v14, v15), em «tu»: São
+  Gregório à dama romana (§7); o santo padre ao cristão tentado (§9, «sûr»);
+  o homem que encontra São Filipe Néri (§10). O cristão ao padre, «meu
+  padre», como em v10 e v15. Deus, em «vós» (São Filipe, São Bernardo, a
+  oração de §3). Moisés às tribos e Santo Antônio aos demônios («je vous
+  mets tous en fuite»), em «vós», no plural. No discurso ao auditório, o
+  singular da edição vai para o plural: «écorché, scié, brûlé», «à vous
+  seul» (§5), «un réprouvé» (§6), «tout tremblant» (§14), como em v10, v22 e
+  v23.
+- **Parênteses de 1883**, todos na palavra portuguesa correspondente. Os
+  que pedem nota: «(Ils ont) méprisé» → «(Desprezaram)», sujeito e auxiliar
+  absorvidos no verbo (§3); «(dont les) mains» → «(cujas) mãos» (§3); «(de
+  persévérer)» → «(que perseverem)» (§2); «si (vous) ne persévérez pas» →
+  «se (tu) não perseverares», com o pronome expresso (§7); «n’avoir (pas
+  su)» → «não terem (sabido)» (§9); «(ne sommes)» → «(não somos)» (§11).
+- **O que ficou como a edição dá:** o quarto meio («IV.», §17) depois de
+  três anunciados; o «II.» sem travessão (§13); as duas perguntas que
+  terminam em ponto (§3); as aspas de São João Crisóstomo que não se fecham
+  (§5); as aspas soltas e as internas na fala de São Paulo (§6); o
+  masculino «empressés» depois de «ces personnes» (§2); o anacoluto de São
+  Filipe («quantas pessoas que perseveraram até o fim e que uma só
+  tentação perdeu», §10); «la bouche et le gosier crie» no singular (§12);
+  a relativa entre vírgulas «une âme, qui retombe dans le péché, livre»
+  (§6); «O combien peu qui persévèrent parce qu’ils craignent», sem vírgula
+  (§8).
+- **Erros da edição lidos pelo sentido:** «II» por «Il» (§2); «qu’elle
+  ont» por «qu’elles ont» (§3); «fit» por «fît» (§7); «fuite» e «faîte» por
+  «faite» (§13); «Si vous m’accordez» sem o «le» (§15); «le ciel est que»
+  sem o «n’» (§18); «si vous ne prenez ces précautions», sem «pas» (§11),
+  lido como negação.
+- **Pontuação.** Saíram as vírgulas entre sujeito e verbo (epígrafe; §1;
+  §4, antes de «c’est»; §5, «la renonciation…, furent»; §14, antes de
+  «c’est une prière»; §16, «Un chrétien…, est») e a de «(c’est) enfin,»
+  (§4). Entraram: a do «pois» posposto (§4); as que abrem a subordinada ou
+  o inciso intercalados depois de «que» (§4, §6, §10, §14, §17); as que fecham incisos marcados de um
+  lado só (§5, «depois de teres recebido…,»; §10, «que, a cada instante,»);
+  as das relativas explicativas depois de nome próprio (§12, «Santa Maria
+  Egipcíaca, que»; §17, «São Paulo, que»); a do vocativo «vai, pecador
+  endurecido» (§3). Ficou a vírgula antes de «de persévérer» depois da
+  relativa longa (§2), que marca o fim da relativa; e «Non sans doute»
+  ganhou vírgula («Não, sem dúvida»), sem a qual o sentido se inverteria.
+- **Vocabulário.** «Plût à Dieu» → «Prouvera a Deus», como em v23; «malheur
+  à moi» → «ai de mim»; «bureau» de São Mateus → «coletoria», como nas
+  Bíblias brasileiras (Lc 5,27); «croupir» → «apodrecer»; «enfiler» (nas
+  armadilhas) → «enredar»; «gros chien à l’attache» → «grande cão
+  acorrentado»; «dragon» (soldado a cavalo) → «dragão»; «coursier» →
+  «corcel»; «en condition chez ce maître» → «empregado em casa daquele
+  patrão»; «cabarets» → «tabernas» (tabela); «Tirons le voile» → «Corramos
+  o véu», como em v23; «saint Antoine» → «Santo Antônio», como em v13 e v14;
+  «le Grand» → «Magno». Nomes: Santa Maria Egipcíaca, São Filipe Néri, São
+  Bartolomeu, Isaías, São Lourenço, Salomão, Saul, Agar, José, Massillon,
+  Voltaire.
+- **Notas.** De 1893: «Lc 22,61-62.», «Lc 5,27-28.», «3Rs 4,31.» (1Rs 4,31
+  nas Bíblias de hoje), «1Rs 31,6.» (hoje 1Sm 31,6), «1Cor 9,27.», «2Cor
+  12,8.», «2Tm 4,8.», «Dt 31.», «Gn 21,17.». De 1883, traduzidas: a nota 5,
+  que cita o corpo com diferenças próprias (minúsculas, «confissão e
+  comunhão» sem o primeiro «tanto», ponto final na pergunta), mantidas; as
+  notas 10 e 12, com «(Nota do Venerável.)».
+- **Segunda leitura.** Duas mudanças: «ao menos um bom terço», sem o «a»
+  que decidia a elipse da edição (§2); «grande cão acorrentado», por «à
+  l’attache» (§9).
+- **Avisos.** Frases a menos em §3, §7, §10 e §17: em cada um, «Hélas !» e
+  «Eh bien !» juntados à frase seguinte; em §7, também o «M.F. !», que
+  conta duas frases no francês. Nenhuma frase omitida.
