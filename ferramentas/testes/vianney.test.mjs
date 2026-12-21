@@ -1631,6 +1631,17 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
       assert.match(REG.etapas.etapa_1.estado, /^concluída: .*nada publicado$/);
       assert.match(REG.etapas.etapa_1.historico_do_estado.at(-1), /^em andamento/);
     } else assert.match(REG.etapas.etapa_1.estado, /em andamento/);
+    // etapas seguintes decididas em 21/12/2026: tradução (2) antes da distribuição (3), esta pela ocasião e nunca só pelo assunto;
+    // nenhuma iniciada
+    const E2 = REG.etapas.etapa_2, E3 = REG.etapas.etapa_3;
+    if (E2 || E3) {
+      assert.equal(E2.nome, 'Tradução portuguesa');
+      assert.equal(E3.nome, 'Distribuição no calendário');
+      assert.match(E2.decisao, /traduzir e depois estudarmos a distribuição/);
+      assert.match(E3.criterio, /pregado em dia de Santo Estevão, então vai para Santo Estevão/);
+      assert.match(E3.criterio, /fala de Pecado, então vamos colocar aqui \.\. não faremos/);
+      if (!E2.iniciada_em) assert.match(E2.estado, /^planejada: não iniciada/);
+    }
     assert.match(REG.etapas.etapa_1.subetapas['1A'].estado, /aprovada/);
     assert.match(REG.etapas.etapa_1.subetapas['1B'].estado, /aprovada/);
     for (const k of ['1C1', '1C2', '1C3']) assert.ok(REG.etapas.etapa_1.subetapas[k], k);
@@ -2548,8 +2559,9 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.match(E1.aprovacao.publicacao, /não autoriza merge em main, publicação, deploy/);
     assert.match(E1.estado, /^concluída: .*aprovada pelo responsável em 2026-12-19.*1C3-08.*; nada publicado$/);
     assert.match(E1.pendente, /^Nenhuma intervenção pendente na Etapa 1\. .*merge em main, publicação e revisão humana do site/);
-    const H = REG.historico.at(-1);
-    assert.equal(H.data, '2026-12-19');
+    // a decisão da 1C3-08 no histórico (a última entrada de 19/12/2026; entradas posteriores podem vir depois)
+    const H = REG.historico.filter((h) => h.data === '2026-12-19').at(-1);
+    assert.ok(H, 'decisão de 19/12/2026 no histórico');
     assert.match(H.decisao, /v70 «M F\.» → «M\. F\.»/);
     assert.match(REG.pendencias_situacao.itens[2].situacao, /correção de v70 feita na 1C3-08$/);
     assert.match(REG.pendencias_situacao.historico[0].situacao_do_item_3, /aguarda a avaliação do responsável$/);

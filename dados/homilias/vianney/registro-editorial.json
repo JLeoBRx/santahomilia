@@ -2769,6 +2769,20 @@
     "autorizacao": "«1C3-08 — Correção final de v70 e encerramento documental da Etapa 1» (responsável, 2026-12-19)",
     "publicacao": "A tarefa 1C3-08 não autoriza merge em main, publicação, deploy nem alteração do site; cada um depende de autorização expressa do responsável."
    }
+  },
+  "etapa_2": {
+   "nome": "Tradução portuguesa",
+   "estado": "planejada: não iniciada; o plano de tarefas e os critérios de tradução dependem de autorização do responsável",
+   "decidida_em": "2026-12-21",
+   "decisao": "«Vejo que distribuir será um trabalho grande neste, diferente de Antônio. Então minha proposta é traduzir e depois estudarmos a distribuição.» A tradução vem antes da distribuição no calendário. No site, só o português, como os demais santos («não precisa ficar os dois idiomas no site não, apenas em português igual os demais. O uso do site é mais pessoal do que público.», 2026-12-21).",
+   "base": "texto francês revisto pela edição de 1883 (Etapa 1); os 8 inéditos com a ressalva V1"
+  },
+  "etapa_3": {
+   "nome": "Distribuição no calendário",
+   "estado": "planejada: depois da tradução (Etapa 2)",
+   "decidida_em": "2026-12-21",
+   "criterio": "Pela ocasião para a qual o sermão foi pregado, registrada na edição: «qual homilia Vianney trazia para aquele dia. E achar a correspondência.» O sermão vai para a celebração do seu título, mesmo que trate de outro assunto: «este era Dia de Santo Estevão, mas ele falava de Maria, mas aqui está registrado que foi pregado em dia de Santo Estevão, então vai para Santo Estevão.» Nenhuma correspondência só pelo assunto: «Ir só pelo contexto: fala de Pecado, então vamos colocar aqui .. não faremos.»",
+   "a_estudar": "a correspondência atual dos dias que não existem mais com as mesmas leituras (domingos depois da Epifania e de Pentecostes, Septuagésima, Sexagésima, festas suprimidas ou mudadas) e o lugar dos sermões sem ocasião (sacramentos, inéditos)"
   }
  },
  "historico": [
@@ -3071,6 +3085,12 @@
    "origem": "Aprovação da Etapa 1 pelo responsável; «1C3-08 — Correção final de v70 e encerramento documental da Etapa 1» (responsável, 2026-12-19)",
    "decisao": "Etapa 1 aprovada, condicionada a uma correção pontual: v70 «M F.» → «M. F.» (leitura de 1883, p. 123 do PDF do tomo 4), forma anterior preservada como variante, divergência registrada como identificada e corrigida no fechamento. Feita na tarefa 1C3-08; V13 não reaberta; outras divergências da seção 11 do relatório consolidado mantidas.",
    "alteracoes": "frances/v70.txt (um caractere), catalogo.json (registro de v70), revisao-1883/correcao-final-1c3.json, revisao-1883/camadas-posteriores.json, revisao-1883/medida-tomo4-final.json, revisao-1883/etapa1-consolidado.json, revisao-1883/RELATORIO-ETAPA1.md, registro-editorial.json, LEIA-ME.md, correcao_final_1c3.py, medida_final_1883.py, etapa1_consolidado.py, testes"
+  },
+  {
+   "data": "2026-12-21",
+   "origem": "Decisão do responsável, 2026-12-21, depois da proposta de distribuir antes de traduzir",
+   "decisao": "Etapas seguintes: Etapa 2, tradução portuguesa; Etapa 3, distribuição no calendário pela ocasião para a qual cada sermão foi pregado, sem correspondência só pelo assunto. Nenhuma das duas foi iniciada.",
+   "alteracoes": "registro-editorial.json (etapas.etapa_2, etapas.etapa_3), LEIA-ME.md, testes"
   }
  ],
  "decisoes": [
