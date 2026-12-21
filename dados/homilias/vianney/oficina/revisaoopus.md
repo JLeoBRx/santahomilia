@@ -21,14 +21,14 @@ seção 9).
 
 | Ciclo | Sermão | Situação |
 |---|---|---|
-| 1 | v27 | aprovado na revisão 2 e fechado (2026-12-21): `portugues/v27.txt`, `revisao-traducao/v27.json`, entrada no diário oficial; aguarda a avaliação do responsável |
-| 2 | v28 | preparado; começa só com a autorização do responsável |
+| 1 | v27 | aprovado na revisão 2 e fechado (2026-12-21): `portugues/v27.txt`, `revisao-traducao/v27.json`, entrada no diário oficial; aprovado pelo responsável em 2026-12-21 |
+| 2 | v28 | autorizado pelo responsável em 2026-12-21 («Aprovar e seguir v28»); com o tradutor |
 
 ## Próxima tarefa
 
 ### Ciclo 2 — v28, «Para o dia da Ascensão»
 
-**Só comece quando o responsável disser que o ciclo 2 está autorizado.**
+**Autorizado pelo responsável em 2026-12-21 («Aprovar e seguir v28»).**
 
 - **Sermão:** tomo 2, ordem 6. Cerca de 6.500 palavras, 19 parágrafos e 1
   nota (de 1883, do próprio Vianney).
