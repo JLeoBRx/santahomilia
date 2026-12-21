@@ -950,3 +950,92 @@ terço, das confrarias e da Via-Sacra (§§10–11) e as condições para as gan
   «eh bien !» juntados à frase seguinte; um de razão de palavras (§12, 0,80),
   dos pronomes que o português dispensa, conferido frase a frase. Nenhuma
   frase omitida.
+
+## v17 — Segundo domingo da Quaresma, «Sobre a esmola»
+
+Tarefa 2-06, 21/12/2026. Conferência: `revisao-traducao/v17.json`. Cerca de
+7.700 palavras em 37 parágrafos e 20 notas, todas de 1893.
+
+- **Inédito.** Sermão inédito da edição de 1893, que não está na de 1883: o
+  francês de partida foi conferido só com a transcrição (decisão V1). O
+  cabeçalho da tradução diz isso em `@original` e traz a mesma `@ressalva`
+  de v14: se aparecer uma digitalização da edição de 1893, conferir o francês
+  e, se ele mudar, refazer a conferência da tradução. A nota 1 («Ce sermon
+  est inédit») fica, com a chamada no título.
+- **Epígrafe.** O latim fica como está, com a grafia «eleeomosynam»; a
+  tradução segue a francesa («Dai esmola, e os vossos pecados serão
+  apagados.»), que não traduz o latim à letra; «(S. Luc, XI, 41.)» →
+  «(Lc 11,41)».
+- **Tratamento.** Os fiéis, em «vós». Em «tu», por falarem a uma só pessoa:
+  Deus a Isaías (§4); Tobias ao filho (§7); Daniel ao rei (§8), no registro
+  bíblico, em que o profeta trata o rei por «tu»; Davi ao «filho» e Elias à
+  viúva (§11); São Pedro à morta e o senhor ao servo (§15); São João
+  Crisóstomo ao «filho» (§17); São Pedro a Cornélio (§24); a Virgem à mãe
+  (§25); Cristo ao anjo (§28). Deus, Cristo e a Virgem, em «vós» (a mãe à
+  Virgem, como em v07); as apóstrofes à caridade, em «vós» (§4, §7). Nas
+  repreensões de §§32–34, as apóstrofes a um só ouvinte («mon ami», «mon
+  père», «ma mère») ficam em «tu», como «mon ami» em v07 e v15, com as
+  objeções desse ouvinte; a primeira objeção de §32, antes do «mon ami», é
+  dos fiéis e fica em «vós»; a mãe, quando fala ao pregador («ne vous fâchez
+  pas»), «o senhor». O rico a São João Esmoler: «meu pai», como em v14 e v15.
+- **O que ficou como a edição dá:**
+  - as aspas da fala de Deus dentro da de Isaías (§4) e as duas aspas de
+    fechar de §32;
+  - os pontos de interrogação de «como sois poderosa … ?» (§4) e de
+    «perguntou-lhe quem era?» (§21); a falta dele em «Queres dar alguma
+    coisa a mais, dá» (§32);
+  - o parêntese «(embora São Martinho só o tivesse dado a um passante)»
+    (§23);
+  - as maiúsculas depois de dois-pontos, como em v10 e v11;
+  - o que o francês diz e as notas corrigem ou que não confere com a fonte:
+    «na Síria» (§7; nota 3: «Na Assíria»), os quatro mil saciados com cinco
+    pães (§6; a nota 2 remete a Mt 15, onde são sete), São Pedro já em Jope
+    (§15; nota 16), as esmolas de Nabucodonosor (§8; nota 4), o pão dos
+    cães (§27; nota 20); e «São João da Cruz» (§18), embora a história do
+    hospital e do pobre de pés furados costume ser contada de São João de
+    Deus.
+- **Pontuação.** Saíram as vírgulas entre o sujeito e o verbo (§7, §28,
+  §31), as de antes de «que» (§18, §25), as das frases deslocadas com
+  «c’est» (§18, §20), os pontos e vírgulas que o português não admite (§4,
+  §11, nota 4) e as vírgulas soltas do francês («durs, envers», §7; «ne,
+  pensez», §14; «la, vie», §17; «mains, du démon», §28; «pensez,-vous»,
+  §29). Entraram as que abrem incisos marcados de um lado só e as do gerúndio
+  intercalado (§2, §8, §15, §16, §17, §18, §20, §24, §30), a que fecha «disse-
+  lhes Isaías» (§4), a do aposto «os seus irmãos, os pobres» (§16) e a que
+  falta em «faze-me um favor, leva-me à cidade» (§30).
+- **Erros tipográficos do francês** traduzidos pelo sentido: «Vous voyez ;
+  M.F.» (§2); «I. -Oui» (§3); «qui à voulu» (§6); «dansa l’éternité», «ce
+  monde, J’ai» (§7); «votre corps,,» (§8); «M. P.» por «M.F.» (§13); «M.F..»
+  (§16); «II se mit» (§23); «agréables~à» (§24); «Hélas !Seigneur», «de ne
+  l’en avoir», truncado (§28); «couvres» por «œuvres» (§34).
+- **Vocabulário.** «aumône» → «esmola»; «saint Jean l’Aumônier» → «São João
+  Esmoler»; «mauvais riche» → «mau rico»; «habit» → «veste» (São Martinho) e
+  «roupa» (o burguês), «manteau» → «manto»; «grabat» → «catre»; «économe» →
+  «ecônomo»; «mange-tout» → «esbanjador»; «être en condition» → «trabalhar
+  como criado»; «gages» → «salário»; «fête patronale» → «festa do padroeiro»;
+  «rangs de cols», «collerette» → «voltas de golas», «colarinho»; «dans le
+  vin» → «tomado pelo vinho»; «emporter le poids» → «pesar mais»; «en grâce»
+  → «por piedade», como em v11; «À peine» → «Mal», como em v10 e v13. Nomes:
+  Isaías, Tobias, Daniel, Nabucodonosor, São Justino, Elias e a viúva de
+  Sarepta, Joel, Santo Hilarião, Santo Arsênio, Tabita (Jope, Lida), Santa
+  Catarina de Sena, São João Crisóstomo, Santo Ambrósio, São Francisco
+  Xavier, São Gregório Magno, São Martinho, Cornélio, o imperador Zenão, São
+  Francisco de Sales; Villefranche e Montmerle ficam.
+- **Notas.** Todas de 1893. Referências no padrão brasileiro, com a numeração
+  da Vulgata: «Sl 40,1» e «Sl 111,1» (hoje Sl 41 e 112); «3Rs 17» (hoje 1Rs
+  17); as outras: Mt 15,32-38; At 2,44-45; Lc 6,38; Pr 29,15; Pr 17,5; Jl
+  2,2; Mt 25; Mt 5,7; Mt 7,2; Mt 18; At 10. As notas 1 e 3 ficam sem ponto
+  final, como a edição dá. Na nota 20, o latim e a referência às Acta
+  Sanctorum ficam como estão.
+- **Segunda leitura.** Dez mudanças: uma frase que faltava em §32 («se não
+  for hoje, reconhecê-la-ás ao menos na hora da morte»); «que lhes perdoo»
+  (§4); «Tenho compaixão deste povo» (§6); «Diante disso» (§13); «ele não
+  queria» (§27, o francês não diz quem); «mas bem tens dinheiro» (§33);
+  «com muita frequência» (§30); «um menino» (§18, para conservar a
+  ambiguidade do francês sobre quem está cansado); as maiúsculas depois de
+  dois-pontos; e a volta à pontuação do francês em vírgulas que a primeira
+  redação tinha posto ou tirado sem necessidade.
+- **Avisos.** Dois de frases a menos (§4, §34), de «Hélas !» e «Eh bien !»
+  juntados à frase seguinte e da contagem dupla de «M.F. ?»; três de razão de
+  palavras (§5, §13, §29), conferidos; e um de «meus irmãos» a mais (§13),
+  que é o «M. P.» do francês. Nenhuma frase omitida.
