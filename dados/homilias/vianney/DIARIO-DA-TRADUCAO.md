@@ -337,3 +337,71 @@ Tarefa 2-03, 21/12/2026. Conferência: `revisao-traducao/v08.json`.
   «Ai,» e «Eh bien !» → «Pois bem,», mais a contagem dupla de «M.F.» antes de
   «!», «?» ou «:». Nenhuma frase omitida. Um de palavra francesa na nota 7:
   «des», do título «Vie des Saints».
+
+## v09 — Segundo domingo depois da Epifania, «Sobre o Matrimônio»
+
+Tarefa 2-04, 21/12/2026. Conferência: `revisao-traducao/v09.json`. Primeiro
+sermão traduzido já com a pontuação de 1883 desde a primeira redação (ver
+«Pontuação» nas escolhas gerais e a revisão 2-03b de v05 a v07).
+
+- **Epígrafe.** O latim («Vocatus est Jesus ad nuptias.») fica como está; a
+  tradução: «Jesus foi convidado às bodas.»; a referência «(S. Jean, II, 2).»
+  → «(Jo 2,2)», sem o ponto fora do parêntese, como nas outras epígrafes.
+- **«Mariage».** «Matrimônio» para o sacramento e o estado («o sacramento do
+  matrimônio», «o estado do matrimônio»), como no título; «casamento» para a
+  união concreta e a cerimônia («maus casamentos», «celebra-se o casamento»).
+  «Noces» → «bodas», como em Caná; «fiançailles» → «noivado». Entram no
+  glossário, com «gros péché» → «pecado grave» e «ondoyer» → «batizar em caso
+  de necessidade».
+- **§9, §11, §17: «mon ami».** Em §9, as três frases que respondem ao «mon
+  ami» vão para «tu» («Escuta-o bem, feliz se o aproveitares. É preciso que o
+  teu casamento…»); com «Si vos mariages», no plural, o pregador volta a todos,
+  e a tradução volta a «vós». Em §11 e §17 a frase do «mon ami» não tem
+  pronome, e o resto fica em «vós».
+- **§14: o fiel que objeta.** «cela ne vous regarde pas, ce n’est pas votre
+  argent, nous ne vous devons rien» → «isso não lhe diz respeito, não é o seu
+  dinheiro, nada lhe devemos», com a deferência do paroquiano ao pároco.
+- **O que ficou ao pé da letra:**
+  - «épais» (§9), regionalismo que a nota 4 explica («C’est-à-dire
+    nombreux»): «espessos», para que a nota continue a explicar a palavra;
+  - «porter des fiançailles», «donner des fiançailles» (§15): «levar o
+    noivado», «dar o noivado». É um costume da região, o anúncio do noivado
+    de casa em casa, com os abraços de que o pregador fala logo depois;
+  - «il y en a plus de deux qui ne savent pas combien» (§5): «há mais de dois
+    que não sabem quantos». O sentido mais provável é «quantas pessoas há em
+    Deus», mas o francês não o diz, e a tradução não o completa;
+  - «que les.... n’ont eu leur effet» (§6): lacuna da edição, com os quatro
+    pontos.
+- **Explicitado:** «que Jésus-Christ vous fasse … d’assister à vos noces»
+  (§14) → «que Jesus Cristo vos faça … a graça de assistir às vossas bodas»; o
+  francês subentende «la grâce».
+- **Pontuação.** As vírgulas de 1883 ficaram, inclusive entre os dois
+  complementos de «montrer à ceux qui…, les fautes…» (§2). Ficaram sem
+  vírgula, como o português pede, o sujeito e o verbo («D’abord les jeunes
+  gens qui…, ne doivent pas» → «Primeiro os jovens que… não devem», §10;
+  «Le démon, non seulement espère» → «O demônio não somente espera», §3) e o
+  «ce qui …, c’est que» de §10. Entraram as vírgulas que abrem incisos que o
+  francês só fecha («Jesus Cristo, como homem,», «mudareis, como eu,», §5;
+  «quase toda a sua vida, ou ao menos uma boa parte,», §14). Em §13, duas
+  vírgulas que não são de 1883: depois de «Quando se anuncia o casamento»,
+  porque «casamento se pensais» faria ler «se» como pronome, e no lugar do
+  ponto e vírgula antes da oração principal («…lhe escondem, sois obrigados»).
+- **Parênteses de 1883:** «(se é aquele a que Deus nos destinou;)», «(se
+  prepara para ele)» (§3); «(em cólera)», «(O que)» (§7); «(procedem)»,
+  «(faz)» (§9); «(há alguns)», «(pormenor)», «(permitido)» (§10); «(juntas)»
+  (§11, em «se põem a viver (juntas)»); «(voto)» (§13); «(se permite)»,
+  «(Deus)» (§14); «(são)» (§15).
+- **Notas.**
+  - Notas 3 e 5 (de 1883): «(Note du Vénérable…)» → «(Nota do Venerável…)»,
+    como nos sermões anteriores.
+  - Nota 5: «Instruction du père Jean Gibert sur le mariage, page 335» não
+    vem marcada como título, e a obra não foi identificada; ficou traduzida
+    como descrição.
+  - Nota 4 (de 1893): «Isto é, numerosos.»
+- **Segunda leitura.** Seis mudanças: a concordância de «dépend» e de
+  «accumulé crimes sur crimes» (§3); «bien convertir» → «verdadeiramente
+  converter» (§4); a vírgula que abre «como eu» (§5); «é-se obrigado» →
+  «está-se obrigado» (§13); «n’ont rien oublié» → «não omitiram nada» (§16).
+- **Avisos.** Dez de frases a menos (§§1, 2, 3, 5, 6, 8, 10, 13, 15, 18),
+  todos de «Hélas !» → «Ai,» e «Eh bien !» → «Pois bem,», mais a contagem
+  dupla de «M.F. ?» em §2. Nenhuma frase omitida.

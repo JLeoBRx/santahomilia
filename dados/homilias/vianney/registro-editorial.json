@@ -2772,7 +2772,7 @@
   },
   "etapa_2": {
    "nome": "Tradução portuguesa",
-   "estado": "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) entregue; revisão das vírgulas (2-03b) de v05, v06 e v07 entregue em 2026-12-21, à espera da avaliação do responsável; traduzidos e conferidos: v05, v06, v07, v08",
+   "estado": "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; tarefa atual 2-04 (v09, v10, v11); traduzidos e conferidos: v05, v06, v07, v08, v09",
    "decidida_em": "2026-12-21",
    "decisao": "«Vejo que distribuir será um trabalho grande neste, diferente de Antônio. Então minha proposta é traduzir e depois estudarmos a distribuição.» A tradução vem antes da distribuição no calendário. No site, só o português, como os demais santos («não precisa ficar os dois idiomas no site não, apenas em português igual os demais. O uso do site é mais pessoal do que público.», 2026-12-21).",
    "base": "texto francês revisto pela edição de 1883 (Etapa 1); os 8 inéditos com a ressalva V1",
@@ -2780,7 +2780,8 @@
     "planejada: não iniciada; o plano de tarefas e os critérios de tradução dependem de autorização do responsável",
     "em andamento: iniciada em 2026-12-21 (tarefa 2-01, piloto: critérios e os dois sermões de Natal); traduzidos e conferidos: v05, v06",
     "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; tarefa atual 2-03 (v07, v08); traduzidos e conferidos: v05, v06, v07, v08",
-    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) entregue; tarefa atual 2-03b (revisão das vírgulas de v05, v06, v07); traduzidos e conferidos: v05, v06, v07, v08"
+    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) entregue; tarefa atual 2-03b (revisão das vírgulas de v05, v06, v07); traduzidos e conferidos: v05, v06, v07, v08",
+    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) entregue; revisão das vírgulas (2-03b) de v05, v06 e v07 entregue em 2026-12-21, à espera da avaliação do responsável; traduzidos e conferidos: v05, v06, v07, v08"
    ],
    "iniciada_em": "2026-12-21",
    "autorizacao": "«Pode merger sim, mas vamos seguir um caminho de traduziu um sermão, já faz um commit. Caso bate 100% aí a chance de perder algo fica mais reduzida. Podemos?» (responsável, 2026-12-21), em resposta à proposta da tarefa 2-01 (critérios e piloto de Natal) e do merge do PR #1.",
@@ -2830,7 +2831,19 @@
       "v05": "130 mudanças de pontuação",
       "v06": "92 mudanças de pontuação",
       "v07": "112 mudanças de pontuação (uma delas devolve «sem o que» por «sans quoi»); um aviso novo de frases em §13, examinado"
-     }
+     },
+     "seguimento": "«Sim, pode seguir» (responsável, 2026-12-21), em resposta à pergunta «Autoriza a tradução do próximo lote, v09 a v11?», feita no relatório da 2-03b."
+    },
+    {
+     "id": "2-04",
+     "nome": "Lote 2: segundo e terceiro domingos depois da Epifania",
+     "descricao": "Tradução de v09, v10 e v11, já com a pontuação de 1883 desde a primeira redação; cada um com segunda leitura, conferência registrada, entrada no diário e um commit; parada para a avaliação do responsável.",
+     "sermoes": [
+      "v09",
+      "v10",
+      "v11"
+     ],
+     "autorizacao": "«Sim, pode seguir» (responsável, 2026-12-21), em resposta à pergunta «Autoriza a tradução do próximo lote, v09 a v11?», depois do relatório da revisão das vírgulas (2-03b)."
     }
    ],
    "traduzidos": [
@@ -2861,6 +2874,13 @@
      "data": "2026-12-21",
      "arquivo": "portugues/v08.txt",
      "conferencia": "revisao-traducao/v08.json"
+    },
+    {
+     "sermao": "v09",
+     "tarefa": "2-04",
+     "data": "2026-12-21",
+     "arquivo": "portugues/v09.txt",
+     "conferencia": "revisao-traducao/v09.json"
     }
    ],
    "criterios_historico": [

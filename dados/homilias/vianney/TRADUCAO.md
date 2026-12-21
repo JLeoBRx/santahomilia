@@ -91,6 +91,13 @@ ficam no `DIARIO-DA-TRADUCAO.md`, que acompanha cada commit de tradução.
 | fins dernières | novíssimos |
 | rebuter | desanimar |
 | qu’en dira-t-on | “que dirão” |
+| mariage (sacramento, estado) | matrimônio |
+| mariage (a união, a cerimônia) | casamento |
+| noces | bodas |
+| fiançailles | noivado |
+| gros péché | pecado grave |
+| ondoyer | batizar em caso de necessidade |
+| cabaret | taberna |
 
 O glossário cresce a cada sermão; um termo novo entra aqui antes de ser usado
 de outro modo.
