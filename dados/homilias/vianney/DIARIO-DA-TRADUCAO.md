@@ -179,6 +179,20 @@ Tarefa 2-01 (piloto), 21/12/2026. Conferência: `revisao-traducao/v06.json`.
 - **Avisos.** Dois avisos de frases a menos (§§1 e 9): os «Hélas !» juntados
   à frase seguinte e a contagem dupla de «M.F. !» no francês. Nenhuma frase
   omitida.
+- **Revisão das vírgulas (tarefa 2-03b, 21/12/2026).** 92 mudanças, só de
+  pontuação, registradas em `revisao_das_virgulas` na mesma conferência (a
+  segunda leitura continua registrada como estava). Os mesmos casos de v05:
+  vírgulas antes de «que» e em volta de incisos que o francês não separa,
+  vírgulas de 1883 antes de «e» que tinham caído, e dois-pontos ou ponto e
+  vírgula no lugar de vírgulas da edição («Dizei-me, meus irmãos, podia
+  ele…», «Mas não, ninguém quer reconhecê-lo»). «Eh quoi ! M.F., une étable…»
+  ficou «Como, meus irmãos, um estábulo para morada de um Deus!» (§6), pelo
+  critério das interjeições. Em §15, «Aprendei de mim que sou humilde de
+  coração» perdeu a vírgula, porque o francês não a tem ali; em §14, onde
+  ele a tem, ficou. Ficaram as vírgulas que o português exige e caíram as
+  que ele não admite (entre o sujeito e o verbo: «les faux sages qui sont
+  aveugles et orgueilleux, en furent fâchés» → «os falsos sábios que são
+  cegos e orgulhosos ficaram aborrecidos», §10).
 
 ## v07 — Primeiro domingo do ano
 
