@@ -1092,3 +1092,92 @@ Voltaire (§6).
 - **Avisos.** Cinco de frases a menos (§§2–6), todos de «Hélas !» e «Eh bien
   !» juntados à frase seguinte, mais o ponto de «M. F.» contado como fim de
   frase (§6). Nenhuma frase omitida.
+
+## v19 — Quarto domingo da Quaresma, «Adiamento da conversão»
+
+Tarefa 2-07, 21/12/2026. Conferência: `revisao-traducao/v19.json`. Cerca de
+7.800 palavras em 18 parágrafos e 11 notas, todas de 1893. Mesmo domingo e
+mesma epígrafe de v18 (Jo 8,21), agora com o versículo inteiro. Exemplos:
+Esaú (§6), Sísara e Antíoco (§7), o homem que morreu no dia do retiro (§8),
+o livreiro lorenês de Donzenac e Brives, contado pelo Padre Lejeune (§9), o
+criado do burguês (§11), Saul, Caim e Judas (§13), o moribundo e as orações
+da recomendação da alma (§15–§17), São Jerônimo (§18).
+
+- **Epígrafe.** O latim fica; a tradução: «Eu vou-me, vós me procurareis, e
+  morrereis no vosso pecado.»; «(S. Jean, VIII, 21.)» → «(Jo 8,21)».
+- **Tratamento.** Os fiéis, em «vós». As apóstrofes a um só ouvinte («mon
+  ami», «ma sœur»), em «tu» (v17); nos diálogos com objeção, o «tu» vai até o
+  fim da troca (§8, §9, §12, §13); fora deles, a frase seguinte sem apóstrofe
+  volta a «vós» (v07), como as que começam por «Voyez-vous» em §15. A
+  criança do catecismo (§2), o criado (§11), o estrangeiro (§9), o moribundo
+  e a alma na recomendação («Alma cristã, … sai deste mundo!», §15), em
+  «tu». As objeções dos fiéis ao pregador e as falas de deferência
+  («Monsieur»), em «o senhor»: o estrangeiro ao procurador e ao Padre (§9), o
+  fidalgo ao padre (§11), o condenado ao seu pastor (§17). O padre que
+  assiste o moribundo (§15–§16), chamado «mon ami» e «mon père»: «tu» e «meu
+  padre», como os penitentes ao confessor em v10 e v15; também o moribundo a
+  São Jerônimo (§18). Deus, Cristo, a Virgem e o anjo da guarda, em «vós».
+  O «tu» do próprio francês fica (§5, §6, §18).
+- **Parênteses de 1883**, em volta das palavras portuguesas correspondentes:
+  «(faz que)» (§2), «(há)» (§7), «(que pensas:)», «(não)», «(lhe dava)»
+  (§8), «(dizer)», «(isso)», «(esse estrangeiro era lorenês e livreiro de
+  profissão)», «(tempo)» (§9), «(fazê-lo)» (§11), «(de nós)» (§13),
+  «(acaba)» (§15), «(que não fazeis)», «(instante)» (§18). «(le)» → «(isso)»
+  porque o pronome átono português não fica sozinho entre parênteses.
+- **O que ficou como a edição dá:**
+  - as perguntas sem ponto de interrogação («Quem de nós … não tremeria…»,
+    §1; «Não lhe teríeis dito…», §11; «vês esse velho pecador…», §15) e a
+    exclamação que termina em ponto («…ter piedade (de nós).», §13);
+  - as maiúsculas de «Lui» → «Ele» (§3) e de «assurée, Hélas !» → «assegurada,
+    Ai,» (§16); as minúsculas depois de «!» e de «!...»;
+  - os dois pontos de «?..» e «!..» (§16);
+  - a pontuação que falta entre «Caïn» e «elle» na nota 9;
+  - a passagem de «une personne … elle» a «il» no moribundo (§15) e de
+    «bourgeois» a «gentilhomme» e «monsieur» no exemplo do criado (§11);
+  - os anacolutos de §9 («Tendo-se apresentado … dizendo-lhe:»), menos o
+    pronome repetido de «il s’adressa», que o português não admite.
+- **Erros da edição lidos pelo sentido:** «II s’est» por «Il s’est» (§15);
+  «pêché» por «péché» (§15); «Oh !jugements», sem espaço (§8).
+- **Pontuação.** Saíram: a vírgula antes de «que» integrante («dans
+  l’histoire, qu’un», §9; «se plaint, qu’il», §15); a vírgula entre verbo e
+  predicativo («de son argent, son dieu», §4); a de depois de «Mais» (§12) e a
+  de «mais, qu’à son tour» (§3); a vírgula entre o adjunto e o verbo («depuis
+  combien d’années, remettez», §15); o ponto e vírgula antes de «il leur
+  répond» (§5). Entraram: as que abrem ou fecham incisos marcados de um lado
+  só («e, quando já não teve força», §4; «que, há algum tempo», §12; «Mas,
+  para melhor vo-lo fazer sentir», §14; «que, toda a sua vida,», §16; «e,
+  apesar de vós,», §17); as do vocativo, que o português exige («juízos de
+  Deus, como sois», §8; «adeus, bela companhia», «Eternidade,», §17); a de
+  antes de «pois» em Saul, como em Caim e Judas (§13). Não entraram vírgulas
+  que o francês não tem e o português não exige («O padre cheio de alegria»,
+  §11; «quando se está nelas uma vez não se sai delas», §9).
+- **Vocabulário.** «Délai» → «Adiamento»; «Hélas !» → «Ai,»; «Eh bien !» →
+  «Pois bem,»; «Eh quoi !» → «Como,»; «Tenez, M.F.» → «Olhai, meus irmãos»,
+  como em v12; «Allez» interjeição → «Ora» (§14), ordem → «Vai» (§9);
+  «vierges sages / folles» → «virgens prudentes / loucas»; «le loisir» →
+  «o vagar» (§7, distinto de «le temps»); «connaissance» (o estar consciente)
+  → «conhecimento», em todo o sermão; «faire ses pâques» → «fazer a Páscoa»,
+  como em v06; «la sainte Vierge» → «a Santa Virgem» (tabela);
+  «chapelet» → «terço»; «Père» → «Padre»; «Lorrain» → «lorenês»;
+  «demoiselles» → «meninas»; «gentilhomme» → «fidalgo»; «main-levée» →
+  «carta branca»; «buisson» → «moita»; «Ils ont changé» → «Trocaram» (sentido
+  antigo de trocar); «tout est désespéré» → «tudo está perdido»; «cabaret» →
+  «taberna» (tabela); «pouvons-nous bien» → «podemos bem», como nos sermões
+  anteriores; «1°» → «1º».
+- **Notas.** Todas de 1893: Sb 5,6; Jo 12,35; Mc 13,33; Mt 24,43; «Ibid.,
+  27» (Mt 24,27); Gn 25,34; Jz 4; «1Rs 15,24.30» (numeração da Vulgata; hoje
+  1Sm 15,24.30); a nota 9 sobre Caim, traduzida, com «Gn 4,13»; Mt 27,3;
+  2Cor 3,5.
+- **Segunda leitura.** Dezoito mudanças, todas registradas na conferência:
+  três uniformizações de «podemos bem» (§§1–3); concordância de «a graça
+  que seria necessária» (§5); «o vagar» (§7); em §9, o condicional de «même
+  quand vous le voudriez», «por ora», «recusou-o» (o padre recusou o
+  estrangeiro, não «recusou-se»), «delas» e a vírgula de «quand on y est une
+  fois», «se sequer se demorasse» (o francês não tem «et»), «por sua parte»
+  sem vírgulas, «Santa Virgem» e o «bien» de «il faut bien»; o passado de
+  «vous avez bien fait venir» e o sujeito indeterminado de «Vous voit-on»
+  (§10); a vírgula de «O padre cheio de alegria» (§11); «Ora» (§14); «meu
+  padre» a São Jerônimo (§18).
+- **Avisos.** Nove de frases a menos (§§9–13, §§15–18): «Hélas !», «Eh
+  bien !» e «Eh quoi !» juntados à frase seguinte, a contagem dupla de
+  «M.F. ?» (§12) e de «! ...» (§11). Nenhuma frase omitida.
