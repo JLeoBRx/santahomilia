@@ -2772,17 +2772,18 @@
   },
   "etapa_2": {
    "nome": "Tradução portuguesa",
-   "estado": "em andamento: iniciada em 2026-12-21 (tarefa 2-01, piloto: critérios e os dois sermões de Natal); traduzidos e conferidos: v05, v06",
+   "estado": "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; tarefa atual 2-03 (v07, v08); traduzidos e conferidos: v05, v06",
    "decidida_em": "2026-12-21",
    "decisao": "«Vejo que distribuir será um trabalho grande neste, diferente de Antônio. Então minha proposta é traduzir e depois estudarmos a distribuição.» A tradução vem antes da distribuição no calendário. No site, só o português, como os demais santos («não precisa ficar os dois idiomas no site não, apenas em português igual os demais. O uso do site é mais pessoal do que público.», 2026-12-21).",
    "base": "texto francês revisto pela edição de 1883 (Etapa 1); os 8 inéditos com a ressalva V1",
    "historico_do_estado": [
-    "planejada: não iniciada; o plano de tarefas e os critérios de tradução dependem de autorização do responsável"
+    "planejada: não iniciada; o plano de tarefas e os critérios de tradução dependem de autorização do responsável",
+    "em andamento: iniciada em 2026-12-21 (tarefa 2-01, piloto: critérios e os dois sermões de Natal); traduzidos e conferidos: v05, v06"
    ],
    "iniciada_em": "2026-12-21",
    "autorizacao": "«Pode merger sim, mas vamos seguir um caminho de traduziu um sermão, já faz um commit. Caso bate 100% aí a chance de perder algo fica mais reduzida. Podemos?» (responsável, 2026-12-21), em resposta à proposta da tarefa 2-01 (critérios e piloto de Natal) e do merge do PR #1.",
    "regra_de_commit": "Um commit e push a cada sermão traduzido e conferido (decisão do responsável, 2026-12-21).",
-   "criterios": "TRADUCAO.md (propostos na 2-01; valem para o piloto até a avaliação do responsável)",
+   "criterios": "TRADUCAO.md (propostos na 2-01; aprovados pelo responsável em 2026-12-21 com o piloto v05 e v06; valem para todos os sermões)",
    "ferramenta": "ferramentas/homilias/vianney/traducao.py (medir, conferir)",
    "tarefas": [
     {
@@ -2792,7 +2793,25 @@
      "sermoes": [
       "v05",
       "v06"
-     ]
+     ],
+     "aprovada_em": "2026-12-21",
+     "avaliacao": "«Aprovou sim, pode prosseguir. Lembrar que o projeto é para uso pessoal, mas sugiro vc deixar um log documentado, não precisa estar publicado no site, mas no projeto, explicando suas escolhas de tradução.» (responsável, 2026-12-21), em resposta à pergunta «Aprova os critérios e o estilo do piloto para seguir com a tradução?»"
+    },
+    {
+     "id": "2-02",
+     "nome": "Integração no site",
+     "descricao": "Os sermões traduzidos no catálogo geral do site, sem datas (a distribuição é a Etapa 3), com prévia e aprovação do responsável antes do merge em main.",
+     "estado": "não iniciada: depende de autorização própria do responsável"
+    },
+    {
+     "id": "2-03",
+     "nome": "Lote 1: 1º domingo do ano e Epifania",
+     "descricao": "Tradução de v07 e v08, cada um com segunda leitura, conferência registrada, entrada no diário e um commit; parada para a avaliação do responsável.",
+     "sermoes": [
+      "v07",
+      "v08"
+     ],
+     "autorizacao": "«Aprovou sim, pode prosseguir.» (responsável, 2026-12-21), depois do relatório do piloto, que propunha seguir em lotes de 2 ou 3 sermões, começando por v07 e v08."
     }
    ],
    "traduzidos": [
@@ -2810,7 +2829,11 @@
      "arquivo": "portugues/v06.txt",
      "conferencia": "revisao-traducao/v06.json"
     }
-   ]
+   ],
+   "criterios_historico": [
+    "TRADUCAO.md (propostos na 2-01; valem para o piloto até a avaliação do responsável)"
+   ],
+   "diario": "DIARIO-DA-TRADUCAO.md: as escolhas de tradução e o porquê, sermão a sermão; fica no projeto, não no site (pedido do responsável, 2026-12-21)"
   },
   "etapa_3": {
    "nome": "Distribuição no calendário",
@@ -3126,6 +3149,12 @@
    "origem": "Decisão do responsável, 2026-12-21, depois da proposta de distribuir antes de traduzir",
    "decisao": "Etapas seguintes: Etapa 2, tradução portuguesa; Etapa 3, distribuição no calendário pela ocasião para a qual cada sermão foi pregado, sem correspondência só pelo assunto. Nenhuma das duas foi iniciada.",
    "alteracoes": "registro-editorial.json (etapas.etapa_2, etapas.etapa_3), LEIA-ME.md, testes"
+  },
+  {
+   "data": "2026-12-21",
+   "origem": "Avaliação do piloto da Etapa 2 pelo responsável",
+   "decisao": "Critérios e estilo do piloto (v05, v06) aprovados; tradução segue em lotes, começando pela 2-03 (v07, v08); diário das escolhas de tradução no projeto, fora do site. A integração no site (2-02) depende de autorização própria.",
+   "alteracoes": "registro-editorial.json (etapas.etapa_2), TRADUCAO.md, DIARIO-DA-TRADUCAO.md, LEIA-ME.md, testes"
   }
  ],
  "decisoes": [

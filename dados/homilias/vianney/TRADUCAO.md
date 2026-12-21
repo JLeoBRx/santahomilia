@@ -1,8 +1,9 @@
 # Tradução portuguesa dos sermões (Etapa 2)
 
 Critérios propostos na tarefa 2-01 (piloto: os dois sermões de Natal, v05 e v06),
-em 21/12/2026, para a avaliação do responsável. Até essa avaliação, valem só
-para o piloto.
+em 21/12/2026, e aprovados pelo responsável no mesmo dia, depois da leitura do
+piloto. Valem para todos os sermões. As escolhas de cada sermão, e o porquê,
+ficam no `DIARIO-DA-TRADUCAO.md`, que acompanha cada commit de tradução.
 
 ## Base e autoria
 

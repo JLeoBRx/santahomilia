@@ -76,9 +76,12 @@ concluído em 17/12/2026. O responsável aprovou o relatório consolidado da
 Etapa 1 (`revisao-1883/RELATORIO-ETAPA1.md`) em 19/12/2026, com a condição de
 corrigir v70 («M F.» → «M. F.», leitura de 1883), feita na tarefa 1C3-08; a
 forma anterior fica como variante em `revisao-1883/correcao-final-1c3.json`.
-Nada foi publicado: merge, publicação e revisão humana do site dependem de
-autorização própria. Etapas seguintes, decididas pelo responsável em
-21/12/2026 e ainda não iniciadas: a tradução portuguesa (Etapa 2) e, depois,
-a distribuição no calendário pela ocasião para a qual cada sermão foi pregado
-(Etapa 3). `colacao-1883.json` e `COLACAO.md` descrevem o texto antes da
+As Etapas 0 e 1 entraram no `main` em 21/12/2026, com autorização do
+responsável, mas os sermões ainda não aparecem no site: a integração (tarefa
+2-02) e a revisão humana do site dependem de autorização própria. Etapas
+seguintes, decididas pelo responsável em 21/12/2026: a tradução portuguesa
+(Etapa 2, em andamento desde 21/12/2026: critérios em `TRADUCAO.md`, aprovados
+com o piloto de Natal; as escolhas de cada sermão, e o porquê, em
+`DIARIO-DA-TRADUCAO.md`; os textos em `portugues/`) e, depois, a distribuição
+no calendário pela ocasião para a qual cada sermão foi pregado (Etapa 3). `colacao-1883.json` e `COLACAO.md` descrevem o texto antes da
 revisão.

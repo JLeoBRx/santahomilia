@@ -58,6 +58,21 @@ describe('Vianney, Etapa 2: tradução portuguesa', () => {
     const C = ler('TRADUCAO.md');
     for (const s of ['## Base e autoria', '## Como se traduz', '## Citações e referências', '## Glossário (fixo)', '## Verificação de cada sermão', '| M. F. (mes frères) | meus irmãos |']) assert.ok(C.includes(s), s);
     assert.ok(!/recursos/.test(C));
+    // piloto aprovado (2026-12-21): critérios valem para todos; o diário das escolhas acompanha cada sermão
+    if (E2.tarefas[0].aprovada_em) {
+      assert.match(E2.criterios, /aprovados pelo responsável em 2026-12-21/);
+      assert.deepEqual(E2.criterios_historico, ['TRADUCAO.md (propostos na 2-01; valem para o piloto até a avaliação do responsável)']);
+      assert.match(E2.tarefas[0].avaliacao, /^«Aprovou sim, pode prosseguir\./);
+      assert.ok(C.includes('aprovados pelo responsável'));
+      const D = ler('DIARIO-DA-TRADUCAO.md');
+      assert.ok(D.includes('## Escolhas gerais') && !/recursos/.test(D));
+      assert.match(D, /Não substituem uma\s+revisão humana independente/);
+      for (const t of E2.traduzidos) {
+        const sec = D.split(new RegExp(`^## ${t.sermao} — `, 'm'))[1];
+        assert.ok(sec, `diário: falta a entrada de ${t.sermao}`);
+        assert.ok(sec.split(/^## /m)[0].includes(`revisao-traducao/${t.sermao}.json`), `diário: ${t.sermao} sem a conferência`);
+      }
+    }
   });
 
   for (const cod of PT) {
