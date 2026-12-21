@@ -619,3 +619,85 @@ pontuação de 1883 desde a primeira redação.
 - **Avisos.** Oito de frases a menos (§§1, 7, 8, 9, 10, 11, 14, 18), todos de
   «Hélas !» e «Eh bien !» juntados à frase seguinte, mais, em §1, o ponto de
   «montrer. 1°», que virou dois-pontos. Nenhuma frase omitida.
+
+## v13 — Sexagésima, «Sobre a palavra de Deus»
+
+Tarefa 2-05, 21/12/2026. Conferência: `revisao-traducao/v13.json`. Cerca de
+7.800 palavras em 16 parágrafos, com duas longas histórias: a conversão do
+oficial pelo Padre Bridaine (§3–§6) e a de Santa Pelágia (§10–§11).
+
+- **Epígrafe.** O latim fica como está; a tradução: «Bem-aventurado aquele que
+  ouve a palavra de Deus e que a põe em prática.»; «(S. Luc, XI, 28.)» →
+  «(Lc 11,28)».
+- **Tratamento.** O oficial fala ao Padre Bridaine com deferência («mon
+  Père»): «o senhor», pelo critério já usado em v06 e v07 («ficarei quanto o
+  senhor quiser», «é ao senhor que devo o céu»); aos missionários reunidos:
+  «Senhores, … escutem-me, e o senhor, Padre Bridaine, lembre-se disto». O
+  Padre Bridaine fala aos companheiros em «vós» («Confesso-vos», §4). Jesus
+  Cristo é tratado por «vós» (a mulher do Evangelho, §1; os apóstolos,
+  «Explicai-nos», §9; o bispo Nono, «tende piedade de mim», §10).
+- **Perguntas retóricas.** Nenhuma pede mudança: as que a edição fecha com
+  ponto («Dizei-me, não é depois de uma instrução…», «Não foi essa palavra
+  santa que mudou…», §2; «Quereis, disseram os apóstolos, agradar a Deus…»,
+  §14; «Quais são os que disseram a si mesmos…», §15) já se leem em português
+  como o pregador as quer.
+- **Traduzido pelo sentido.** Em §13, a dupla negação de «coupables de ne pas
+  entendre la parole sans avoir un vrai désir d’en profiter» diria, à letra, o
+  contrário: «culpados por ouvir a palavra sem ter um verdadeiro desejo de a
+  aproveitar». Em §10, o lamento «faut-il que» → «será possível que».
+- **O que ficou como a edição dá:**
+  - as aspas que não se fecham: a do relato do Padre Bridaine (§4) e a da
+    explicação da parábola por Jesus Cristo (§9);
+  - «quem ficou mais tocado com ele do que vós mesmos?» (§7), à letra;
+  - «um Santo Antônio, um São Francisco, um Santo Inácio..........» (§2): o
+    francês não diz qual Santo Antônio, e a tradução não identifica;
+  - o ponto e vírgula de «Ai, meus irmãos; quantos pobres filhos» (§2);
+  - «Quem nos pode levar a apegar-nos a Ele? senão, porque o conhecemos.»
+    (§10), com a minúscula e a vírgula;
+  - o fim truncado: «É a felicidade que vos...».
+- **Parênteses de 1883:** «quantas (graças tem) o bom Deus» (§3, «(a de
+  grâces)»: o «quantas» responde ao «que» exclamativo, fora do parêntese);
+  «(conhecer)» (§10); «(das pessoas que nos causaram prejuízo)» (§13); «seu
+  (próximo)» (§14); «a palavra (divina)» (§16).
+- **Vocabulário.** «Père Bridaine» → «Padre Bridaine», como «Padre Le Jeune»
+  (v06); «je suis en poste depuis vingt-sept lieues» → «corro a posta há vinte
+  e sete léguas» (os cavalos de posta); «entretiens» → «práticas»; «prier en
+  grâce» → «pedir por piedade», como «de grâce» (v11); «saint Thomas» (§14) →
+  «São Tomé», o apóstolo; «Nonus» → «Nono»; «viandes» → «iguarias»; «un tel ou
+  une telle» → «fulano ou fulana»; «c’en est fait» → «está decidido»;
+  «profiter» → «aproveitar».
+- **Pontuação.** Saíram as vírgulas entre o sujeito e o verbo (§2, §4), entre
+  o verbo e o objeto (§2, §13, §15, nota 1), a de «c’est ce que» (§7) e as das
+  frases deslocadas da parábola («celle qui tombe …, ce sont ceux», §9).
+  Entraram as que abrem ou fecham incisos marcados de um lado só (§2, §3, §9,
+  §12, §14, nota 1), as do gerúndio intercalado (§10), as de «pois» (§13) e a
+  vírgula depois de «sim» («sim, sem dúvida», §1; «sim, é ela», §2). Em §15 a
+  ordem muda para não separar «bem longe» de «de se ocuparem».
+- **Erros tipográficos do francês** traduzidos pelo sentido: «Il fuit sa
+  confession» (§3) → «Fez a sua confissão»; «Tes mauvaises pensées» (§13) →
+  «os maus pensamentos».
+- **Notas.**
+  - Nota 1 (de 1883), a longa explicação sobre a palavra de Deus e a
+    comunhão, traduzida por inteiro; as citações do sermão que ela repete
+    seguem a tradução de §1 e §2.
+  - Nota 5 (de 1883): «En marge : La destruction de Jérusalem.» → «Na margem:
+    A destruição de Jerusalém.», sem emenda, embora a chamada esteja na
+    passagem de Nínive.
+  - Nota 11 (de 1883): diz que as palavras atribuídas a São Tomé são de São
+    Paulo; o sermão fica como está.
+  - As de 1893: Ex 13,21-22; 40,34-35; Sl 118,105 (Salmo 119 nas Bíblias de
+    hoje), com o latim; Jn 3,4; «Conf. Lib. VI, c. III-IV.» e o título «Vie
+    des Pères du désert» ficam como estão (com «cap.» por «ch.»); At 3,19;
+    «Ibid., 2,41»; «Ibid., 4,4»; «Jo 2,4», como a edição dá; Lc 9,12; «Ver a
+    nota colocada no começo do sermão.»
+- **Segunda leitura.** Dezesseis mudanças, quase todas vírgulas que a primeira
+  redação punha e a edição não tem (§1, §2, §3, §12, §13, §15); e mais: «Mas
+  ele disse isso» (§5, passado simples); «ao menos para um grande número» e
+  «lançamos-lhes em rosto se lhes fizemos algum bem» (§13), mais perto do
+  francês; «Mal tinha ele dito, todos…» (§13), sem o «que»; «Ouviste-la» (§15),
+  forma correta do pronome.
+- **Avisos.** Oito de frases a menos (§§2, 3, 7, 11, 12, 13, 14, 15), todos de
+  «Hélas !» e «Eh bien !» juntados à frase seguinte e de «M.F. ;», «M.F. ?» e
+  «…… !» com espaço, que a ferramenta conta em dobro no francês; e um de
+  palavra francesa na nota 7, que é o título «Vie des Pères du désert».
+  Nenhuma frase omitida.
