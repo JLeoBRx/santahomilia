@@ -25,6 +25,9 @@ Uso (na raiz do repositório):
                         «traducao», com os cortes marcados por « … ») está mesmo nos dois textos; cada mudança está
                         aplicada; os exames cobrem exatamente os avisos. Lê o rascunho de oficina/rascunhos/ se ele
                         existir, senão portugues/
+  verificar-diario vNN  confere o diário de trabalho da oficina (oficina/diariologSonnet.md, seção «## vNN»): cada trecho
+                        citado nos campos «FR:» e «PT:» das linhas de decisão («- vNN-…») está, letra por letra, no
+                        francês e no rascunho (ou em portugues/, se não houver rascunho)
   conferir [vNN ...]    confere os sermões traduzidos (todos os de portugues/, se nenhum for dado); erros: 0 é o esperado
 """
 import hashlib
@@ -253,8 +256,41 @@ def verificar_espec(cod, espec):
     return probs
 
 
+def verificar_diario(cod):
+    """Citações das linhas de decisão do diário de trabalho que não estão nos textos (lista vazia: todas literais)."""
+    diario = ler(os.path.join(V, 'oficina', 'diariologSonnet.md'))
+    m = re.search(r'^## %s\b.*?(?=^## |\Z)' % cod, diario, re.M | re.S)
+    if not m:
+        return ['o diário não tem a seção «## %s»' % cod]
+    pasta = RASCUNHOS if os.path.exists(os.path.join(RASCUNHOS, cod + '.txt')) else PT
+    junta = lambda t: re.sub(r'\s+', ' ', t)
+    textos = {'FR': junta(ler(os.path.join(FR, cod + '.txt'))), 'PT': junta(ler(os.path.join(pasta, cod + '.txt')))}
+    probs = []
+    for linha in m.group(0).split('\n'):
+        if not linha.startswith('- %s-' % cod):
+            continue
+        ident = linha.split('|')[0].strip(' -')
+        for campo, texto in textos.items():
+            c = re.search(r'\|\s*%s:\s*(.*?)\s*\|' % campo, linha)
+            if not c:
+                continue
+            for q in re.findall(r'«([^«»]*)»', c.group(1)):
+                for trecho in re.split(r'\s*…\s*| / ', q):
+                    trecho = trecho.strip()
+                    if trecho and trecho not in texto:
+                        nota = ' (apóstrofo reto: o texto usa ’)' if "'" in trecho and trecho.replace("'", '’') in texto else ''
+                        probs.append('%s, %s: não está no texto: «%s»%s' % (ident, campo, trecho[:90], nota))
+    return probs
+
+
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else ''
+    if cmd == 'verificar-diario':
+        probs = verificar_diario(sys.argv[2])
+        for p in probs:
+            print('PROBLEMA', p)
+        print('%s: diário com %d citação(ões) que não estão nos textos' % (sys.argv[2], len(probs)))
+        sys.exit(1 if probs else 0)
     if cmd == 'verificar-espec':
         probs = verificar_espec(sys.argv[2], json.load(open(sys.argv[3], encoding='utf-8')))
         for p in probs:

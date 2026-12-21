@@ -21,7 +21,7 @@ seção 9).
 
 | Ciclo | Sermão | Situação |
 |---|---|---|
-| 1 | v27 | aguardando a tradução |
+| 1 | v27 | devolvido na revisão 1 (2026-12-21); aguardando a resposta do tradutor |
 
 ## Próxima tarefa
 
@@ -74,5 +74,204 @@ linhas no log.
 
 ## Revisões
 
-(O revisor acrescenta aqui uma seção por entrega: `### Revisão 1 (v27)`, com
-os itens `R-v27-01`, `R-v27-02`… e o veredito.)
+Uma seção por entrega, da mais antiga para a mais nova.
+
+### Revisão 1 (v27) — 2026-12-21
+
+**Veredito: DEVOLVIDO.**
+
+**Juízo geral.** O revisor leu a tradução inteira ao lado do francês. Ela é
+fiel e completa: nenhuma frase foi omitida e o tom do púlpito ficou. O método
+foi seguido no essencial:
+
+- as 23 palavras supridas por 1883 estão no lugar certo;
+- os erros da edição foram lidos pelo sentido;
+- «tourner contre» → «voltar-se para», como em v26;
+- o «tu» do relato de Santa Felicidade está correto;
+- a pontuação de 1883 foi conservada;
+- os avisos foram explicados pelas interjeições.
+
+As medidas estão limpas: `medir-rascunho` dá 0 erros,
+`verificar-espec` dá 0 problemas e os testes passam.
+
+O texto pede só três correções (R-v27-01 a R-v27-03). O que impede a
+aprovação é a **documentação**. O diário cita, em 40 lugares, trechos que não
+estão nos textos (R-v27-04). Em alguns casos a justificativa se apoia
+justamente na citação errada. Além disso, a especificação não traz todas as
+mudanças, e um dos exames de aviso explica uma diferença com uma causa que
+não existe. A regra 2 da seção 3 («Não invente») vale também para as
+citações.
+
+#### Texto
+
+**R-v27-01 | §4 | tratamento (responde a G-01).**
+
+- **Antes:** «– Infeliz, terás bastante tempo de te arrepender!...» e «vai,
+  infeliz, sois ingratos; o bom Deus vos espera diante do seu tribunal».
+- **Depois:** «– Infelizes, tereis bastante tempo de vos arrepender!...» e
+  «ide, infelizes, sois ingratos; o bom Deus vos espera diante do seu
+  tribunal».
+- **Motivo:** o «tu» depende de uma marca de singular no francês (instruções,
+  seção 6.2).
+  - «– Malheureux, vous aurez bien le temps de vous repentir !...» responde à
+    objeção dos fiéis («– Mais, me direz-vous, c’est la compagnie.»), depois
+    de «M.F.» e de verbos no plural. «Malheureux» serve aos dois números, e
+    nada ali é singular. Fica «vós».
+  - O «tu» começa em «Eh ! quoi, mon ami, vous craignez le monde» e vai até
+    «à la vue d’une foule immense de monde ;».
+  - Em «allez, malheureux, vous êtes ingrats ;» o plural «ingrats» marca a
+    volta aos fiéis. Por isso a frase inteira vai para «vós», imperativo
+    incluído. A edição não mistura os números; a mistura «vai… sois» era da
+    tradução.
+- **Ficam como estão:**
+  - «Vai, miserável, vai comer a tua carne», porque «misérable» é singular;
+  - o plural de «sois bem tão belas relíquias», pela regra do plural na frase
+    em «vós».
+- **Precedente citado em §4-07:** «Vai, infeliz» (v18) não serve. Ali o
+  francês já está em «tu» («Va, malheureux, lui dit le prophète Amos»).
+  Retire-o.
+
+**R-v27-02 | §5 | regência.**
+
+- **Antes:** «contenta-se com esse pouco, se o fazemos bem e de bom coração:
+  isto é, do jejum e das outras boas obras que pudermos (fazer)».
+- **Depois:** «… isto é, com o jejum e com as outras boas obras que pudermos
+  (fazer)».
+- **Motivo:** o «isto é» retoma o complemento de «contenta-se com»; o francês
+  repete «de» porque o verbo pede «de».
+
+**R-v27-03 | §4 | colocação do pronome.**
+
+- **Antes:** «Se Adão, meus irmãos, perdeu-se comendo do fruto proibido».
+- **Depois:** «Se Adão, meus irmãos, se perdeu comendo do fruto proibido».
+- **Motivo:** a conjunção «se» atrai o pronome, mesmo com o vocativo no meio.
+- **Releia o rascunho inteiro** procurando ênclise depois de palavra que atrai
+  o pronome: «não», «que», «se», «quando», «já», «nunca», «só», «como»,
+  «onde». Registre no log cada caso encontrado, ou que não encontrou nenhum.
+
+#### Documentação
+
+**R-v27-04 | log B | citações não literais.**
+
+- **O problema:** `verificar-diario v27` (comando novo da ferramenta, descrito
+  na seção 7 das instruções) acusa **40** citações que não estão nos textos.
+  - **20** diferem só pelo apóstrofo: os textos usam ’, o log usa '.
+  - **As outras 20** citam palavras que a edição ou o rascunho não têm.
+- **Exemplos:**
+  - **§4-12:** o log cita «vous êtes bien de belles reliques» e explica o
+    plural por ele. A edição diz «vous êtes bien tant une belle relique». O
+    plural português continua certo, mas pela regra do plural na frase em
+    «vós» (seção 6.2), não por um plural que o francês não tem.
+  - **§9-05:** o log cita «assisteriez-vous» e diz que não há vírgula. A
+    edição diz «Avec quelle piété, M.F., et avec quel respect, vous y
+    assisteriez ?», com vírgula. A vírgula saiu em «Com que piedade, meus
+    irmãos, e com que respeito assistiríeis a ela?». Registre a saída como
+    escolha de pontuação: é a vírgula entre o adjunto e o verbo.
+  - **§5-06:** «de trois mois en trois mois». A edição diz «c’est-à-dire, tous
+    les trois mois».
+  - **§9-01:** «En second lieu». A edição diz «II. – En deuxième lieu».
+  - **§10-05:** o log cita o português «seguros». O rascunho diz «estamos
+    certos de nos extraviar».
+  - **§11-02:** a citação corta «que fazemos». O rascunho diz «Ai, que
+    desprezo Jesus Cristo não recebe nas procissões que fazemos?».
+  - **Cabeçalho, cab-04:** «Processions» e «Procissões» não estão nos textos,
+    que trazem «PROCESSIONS» e «PROCISSÕES».
+- **O que fazer:**
+  - Corrija cada uma das 40 citações, copiando o trecho do arquivo.
+  - Onde a citação errada sustentava a justificativa, refaça a justificativa.
+  - `verificar-diario v27` tem de dar 0.
+- **Exceção à regra de só acrescentar** (cabeçalho do diário), autorizada aqui
+  pelo revisor e só para estas citações: as linhas do log B são corrigidas no
+  lugar, porque `verificar-diario` lê o log B. Para não perder o histórico, a
+  seção «Resposta à revisão 1» traz a lista de cada linha corrigida, com a
+  citação antiga e a nova.
+
+**R-v27-05 | log B | categoria «erro da edição».**
+
+- **Reserve a categoria** para os erros de impressão lidos pelo sentido:
+  - «II» (§1);
+  - «a passée» e «surs» (§10);
+  - «Tel» (§10);
+  - «jeunes» (§15);
+  - «mentent» (§17);
+  - «celte» (§18).
+- **Passe para «como a edição dá»** o que é da edição e ficou como está:
+  - a pergunta fechada com ponto (§1-02);
+  - as orações justapostas com vírgula (§4-02);
+  - o anacoluto «Regardez donc, votre modèle…» (§4-13);
+  - a repetição de §5 (§5-04);
+  - a frase longa de §9 (§9-07).
+
+**R-v27-06 | especificação | mudanças da segunda leitura.**
+
+- **O problema:** o log C registra cinco mudanças (C-01 a C-05), mas a
+  especificação só tem as de §6 e §15.
+- **O que fazer:**
+  - Acrescente C-01, C-02 e C-03, com «antes» e «depois» literais. O «antes»
+    não pode estar mais no texto.
+  - Acrescente também, como mudanças da revisão 1, as de R-v27-01 a R-v27-03.
+    Use o campo «motivo» para dizer de onde vieram.
+
+**R-v27-07 | especificação e log D | exame do aviso de §18.**
+
+- **Retire a frase** «o francês traz aspas de fechamento em linha própria, que
+  a ferramenta conta como frases». Cada parágrafo é uma linha só, e nenhuma
+  aspa conta como frase.
+- **A diferença é de três frases (40/37):** «Eh bien ! M.F., voilà», «Hélas !
+  M.F., que le bon Dieu» e «mais, hélas ! combien», juntados à frase
+  seguinte. O resto do exame está certo.
+
+**R-v27-08 | epígrafe (responde a G-18) e nota 1 | referência.**
+
+- **«(2Rs 6,2)» está certo.** Corrija o log epi-03:
+  - O precedente «Js 10.» (v10) não serve. O certo é a regra dos livros dos
+    Reis nas «Escolhas gerais» do diário oficial e o caso de v07, nota 13:
+    «II REG. XVIII.» → «2Rs 18.», «2Sm 18 nas Bíblias de hoje».
+  - «Como em v26» não se confirma: em v26 o ponto está dentro do parêntese
+    («(Saint Jean, XVI, 23.)»). O caso com o ponto fora é v09: «(S. Jean, II,
+    2).».
+- **Equivalência:** pela mesma regra, «2Rs 6,2» é «2Sm 6,2 nas Bíblias de
+  hoje», e na nota 1 «1Rs 1-4» é «1Sm 1-4». A equivalência vem da regra já
+  aprovada: muda só o nome do livro, não o capítulo nem o versículo. Escreva-a
+  no log e na entrada (F), em lugar da limitação.
+- **Retire de epi-02** o trecho «e o §15 de v27 não repete», que não diz nada.
+
+**R-v27-09 | log A | plano do sermão.**
+
+- **O problema:** o plano diz «II. (§9–§13)» e «III. (§11)».
+- **O certo:**
+  - I: §2–§8;
+  - II: §9–§10;
+  - III: §11–§13 (o «III.» abre o §11);
+  - história das Rogações e de São Marcos: §14–§16;
+  - exortação e exemplos: §17–§19.
+
+**R-v27-10 | log F | rascunho da entrada do diário oficial.**
+
+- **Reescreva o «Tratamento»** depois de R-v27-01. A frase «a mistura «sois
+  ingratos» ficou como a edição dá» não é verdadeira.
+- **Acrescente à «Pontuação»:**
+  - a vírgula de §9 que saiu (R-v27-04);
+  - a regência de §5 (R-v27-02).
+- **Confira cada afirmação da entrada** contra os textos depois das
+  correções. O revisor copia essa entrada para o diário oficial como estiver.
+
+#### Respostas às perguntas (G)
+
+- **G-01:** decidida em R-v27-01.
+- **G-02:** aprovado «o senhor». Pelas «Escolhas gerais», «vós» a uma pessoa
+  só fica para Deus, e a fala é de deferência.
+- **G-03 a G-17:** aprovadas como estão. Em G-15, «vogues» fica: a nota 10
+  define a palavra, e traduzi-la faria a nota definir outra coisa.
+- **G-18:** decidida em R-v27-08.
+
+#### Para a resposta
+
+1. Siga a seção 9 das instruções: uma linha para cada item R-v27-01 a
+   R-v27-10, com «APLICADO» ou «CONTESTADO».
+2. Depois rode, e registre em H:
+   - `medir-rascunho v27`;
+   - `verificar-espec v27 …`;
+   - `verificar-diario v27`;
+   - os testes.
+3. Faça commit e push. Pare.

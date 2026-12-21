@@ -349,6 +349,18 @@ python3 ferramentas/homilias/vianney/traducao.py verificar-espec vNN dados/homil
 
 Tem de dar `0 problema(s)`.
 
+E confira o diário (seção 8):
+
+```bash
+python3 ferramentas/homilias/vianney/traducao.py verificar-diario vNN
+```
+
+Ele procura, letra por letra, cada trecho citado nos campos «FR:» e «PT:» das
+linhas de decisão. Tem de dar `0 citação(ões)`. Os textos usam o apóstrofo
+tipográfico (’), não o reto ('). Copie as citações dos arquivos e não as
+escreva de memória: uma citação que não está no texto é um erro, mesmo que o
+sentido esteja certo.
+
 ## 8. O diário de trabalho (`oficina/diariologSonnet.md`)
 
 É o documento mais importante da sua entrega: o revisor trabalha a partir dele.
@@ -423,7 +435,7 @@ as opções, a que você aplicou e por quê.
 
 **H. Entrega.**
 
-- o resultado de `verificar-espec` e dos testes;
+- o resultado de `verificar-espec`, de `verificar-diario` e dos testes;
 - o hash do commit;
 - a frase «Entregue para revisão».
 
@@ -447,7 +459,8 @@ Quando `revisaoopus.md` tiver uma revisão do seu sermão com veredito
    - o rascunho;
    - a especificação (mudanças da segunda leitura, dúvidas);
    - o rascunho da entrada do diário oficial (F).
-4. Rode de novo `medir-rascunho`, `verificar-espec` e os testes.
+4. Rode de novo `medir-rascunho`, `verificar-espec`, `verificar-diario` e os
+   testes.
 5. Faça commit e push, e pare.
 
 ## 10. Commits
