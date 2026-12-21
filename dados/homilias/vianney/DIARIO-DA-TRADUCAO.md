@@ -1726,3 +1726,117 @@ e a dama (§17).
   v11 e v16.
 - **Avisos.** Frases a menos em §4, §8 e §10: em cada um, dois «Hélas !» ou
   «Eh bien !» juntados à frase seguinte. Nenhuma frase omitida.
+
+## v26 — Quinto domingo depois da Páscoa, «Sobre a Oração»
+
+Tarefa 2-09, 21/12/2026. Conferência: `revisao-traducao/v26.json`. Cerca de
+7.400 palavras em 23 parágrafos e 6 notas (uma do projeto, três de 1893, duas
+de 1883, uma delas do próprio Vianney). A introdução (§1) anuncia três
+pontos: sem a oração é impossível salvar-se (I, §2–§9, com a oração da
+manhã e a oração contínua); a oração é todo-poderosa junto de Deus (II,
+§10–§12); as qualidades da oração (III, §13–§21: o estado de graça e a
+preparação, a atenção, a confiança, a pureza de intenção, a perseverança).
+Conclusão em §22–§23. A numeração interna da terceira parte («1°», «En
+deuxième lieu», «3°», «4°», «la troisième condition») é a da edição e fica.
+Exemplos: Madalena, São Pedro e São Luís (§2); Santa Mônica e Santo
+Agostinho (§3); Santo Hilarião, São Francisco de Assis e São Boaventura
+(§4); Adão, os ninivitas, Moisés, Judite, Ezequias, o publicano, a pecadora
+e o bom ladrão (§12); os dois santos e o demônio (§15); o monge e Cassiano
+(§16); a hemorroíssa (§17); os quarenta mártires (§19); Santo Hugo de
+Grenoble (§20); Santa Maria Egipcíaca, a cananeia e São Macário (§21).
+
+- **Cabeçalho e epígrafe.** «CINQUIÈME DIMANCHE APRÈS PÂQUES / Sur la
+  Prière» → «QUINTO DOMINGO DEPOIS DA PÁSCOA / Sobre a Oração». O latim fica
+  como a edição dá. A tradução francesa ocupa duas linhas e a ferramenta
+  exige o mesmo número: a quebra fica no ponto correspondente («ele vo-lo /
+  concederá»). O francês traz um só «En vérité», seguido. A referência
+  confere (Jo 16,23).
+- **Tratamento.** Os fiéis, em «vós». O «tu» de «mon ami»: §7, de «Mas, meu
+  amigo» ao fim («un insensé», no singular); §13, de «És tentado demais,
+  meu amigo» a «inclinações» («tenté», «sûr»), e volta o «vós» com «Oui,
+  M.F.». O «Mon ami» do começo de §13 não tem verbo na segunda pessoa (a
+  frase segue em «nós»). Pelo critério do «vous» dirigido a uma pessoa
+  (v14, v15), em «tu»: Cristo à pecadora, «Os teus pecados te são
+  perdoados» (§12), e à hemorroíssa, «Vai, a tua fé te salvou» (§17); Deus
+  a Moisés já fala por «tu» no francês. «Qu’il vous soit fait selon votre
+  foi», dito a «quelqu’un» com «leur», fica em «vós». Com deferência, «o
+  senhor»: o religioso a São Boaventura, «Meu pai… o senhor pensa» (§4), como
+  o jovem monge ao superior em v14; o monge ao superior, «Meu pai» (§16). O
+  inciso «Mais, pensez-vous en vous-mêmes» → «Mas, pensais em vós mesmos»,
+  como em v17.
+- **Parênteses de 1883**, todos na palavra portuguesa correspondente. Os
+  que pedem nota: «(elle est)» → «(está)», o pronome absorvido no verbo,
+  como «(Desprezaram)» em v24 (§3); «(Le chrétien) compte (pour) tout» →
+  «(O cristão) conta só com Deus (para) tudo» (§2); «(nous le verrons)» →
+  «(vê-lo-emos)» (§9); «(en) tout» → «(em) tudo» (§11); «(nous prions)» →
+  «(rezamos)» (§13); «de (la) dévotion» → «(a) devoção», o partitivo com
+  artigo para que o parêntese tenha palavra (§13); «ne veut (pas
+  d’aumône)» → «não quer (esmola)», com o «não» fora do parêntese, onde o
+  português o põe (§14); «(de vous accorder ce)» → «(conceder-vos o)» (§18);
+  «(ce saint)», «(le bon Dieu)», «(au sépulcre)», «(mots)» → «(palavras)»,
+  «(hérétique)» (§21); «(Dieu)» e «(c’est)» → «(é)» (§22). O parêntese que
+  1883 abre e não fecha em §9 («([^1]de ce que…») fica, com a nota do
+  projeto (V11).
+- **O que ficou como a edição dá:** a concordância pelo sentido «une grande
+  partie ne savent» → «uma grande parte… sabem» (§1); a vírgula depois de
+  «Mas» no começo da frase (§11); as perguntas que terminam em ponto (§2,
+  §10, §11, §17, §19, §22) e a pergunta indireta com «?» (§15); «Jesus
+  Cristo não lhe diz: “…”», sem ponto de interrogação (§12); a resposta
+  interrompida com quatro pontos (§15); o «M.F.» na boca de Cassiano (§16);
+  as aspas de Santo Agostinho abertas e não fechadas (§18); os anacolutos de
+  §19 («Aquele que os guardava, vendo…, uma só restava»; «Sendo bispo, uma
+  boa parte da noite») e o longo anacoluto de São Macário (§21), com a fala
+  final sem verbo principal; «ils n’écoutaient que sa miséricorde», no
+  plural (§21); «tout ce monde qui seront» → «toda essa gente que serão»
+  (§21).
+- **Erros da edição lidos pelo sentido:** «sensibles» por «sensible» (§12);
+  «II» por «Il» (§13); «il ne fait presque point», sem o «la» (§13); «je leur
+  met» por «mets» (§15). Em §20 falta na transcrição o espaço depois da
+  chamada da nota 5 («contenter[^5]de»); no português entra o espaço.
+- **Uma leitura pelo uso do autor.** «tout l’avantage tourne contre nous»
+  (§10) → «toda a vantagem se volta para nós». Em v49, v80 e v84 Vianney usa
+  «tourner contre» no sentido de «voltar-se para» («se tourne contre le
+  prêtre», «les faire tourner contre quelque image», «se tourne contre lui
+  en lui disant»); a leitura literal contradiria o parágrafo, que trata da
+  vantagem que a oração nos traz.
+- **Pontuação.** Os pontos e vírgulas entre a subordinada ou reduzida e a
+  principal passaram a vírgula (§1, «tão desprovidos… da graça, é que»;
+  §18, antes de «é que não quer»; §19, «exceto o mais jovem…, a sua mãe»;
+  §21, «que não estava errado, o santo lhe disse»). Saíram: a do «c’est …
+  qui» (§2, «a oração que inflamava»); as entre sujeito e verbo (§15, «Um
+  outro a quem o demônio apareceu perguntou-lhe»); a do «que» integrante
+  (§21, «Lemos na história dos Padres do deserto que»). Entraram as que
+  abrem o inciso marcado de um lado só (§1, «1º que, sem a oração,»; §2,
+  «Mas, sem ir tão longe,» e «que, logo que»; §8, «que, para rezar»; §12,
+  «que, nesse mesmo dia,»; §17, «Jesus Cristo, vendo a sua fé,»; §19, «um
+  deles, perdendo a coragem,», «Aquele que os guardava, vendo», «a sua mãe,
+  que foi testemunha disso,»; §21, «e, dirigindo-se», «e, na presença de
+  todos,»; §23, «e, por esse meio,»).
+- **Vocabulário.** «Fumez une terre» → «Adubai uma terra» (§2); «sages»
+  (pessoas de vida reta) → «virtuosas» (§3); «comme que», regionalismo
+  concessivo, → «por mais… que» (§3); «ravissement» → «arrebatamento»
+  (§4); «D’après cela» → «Segundo isso», como em v11, v12 e v13; «fumier»
+  (estrume) → «estrume» (§7; em v25, o de Jó, «monturo»); «livrer» (as
+  tentações) → «atacar com» (§7); «le Salut, Marie» → «a Ave-Maria» (§9),
+  como «Ave» → «Ave-Marias» em v16; «fins dernières» → «novíssimos» (§9),
+  como em v08; «Benedicite» fica em latim, e «Angelus» → «Ângelus» (§9);
+  «Pater» → «Pai-Nosso» (§18, nota 4), como em v16; «dégoût» (na oração) →
+  «fastio» (§15); «de ce que» causal → «porque» (§9, §13), como em v20;
+  «trois heures du soir» → «três horas da tarde» (§21); «entendu nommer le
+  nom» → «ouvido pronunciar o nome» (§21); «sales pensées» → «pensamentos
+  sujos» (§21), como «pensées sales» em v12. Nomes: Santo Hilarião, São Boaventura, Judite,
+  Holofernes, Ezequias, Licínio, Cassiano, Santo Hugo, São Vicente Ferrer,
+  Santa Maria Egipcíaca (como em v24), São Macário.
+- **Notas.** A nota 1, do projeto, já em português. De 1893, traduzidas: a
+  nota 2, com o latim sem o espaço francês antes do «?», como a citação
+  latina da nota de v07, e a referência na numeração da edição (Eclo 2,12,
+  a da Vulgata); a nota 3, com «(Jn 3,6.)» como a nota dá, sem conferência
+  com o texto bíblico; a nota 6, «Vida dos Padres do deserto, t. II. – São
+  Macário do Egito.». De 1883: a nota 4, do próprio Vianney, com «(Nota do
+  Ven.)», como nos sermões anteriores; a nota 5, «Cansar-se.», que corrige
+  a palavra do corpo («se contenter» → «se lasser»).
+- **Segunda leitura.** Sem mudanças.
+- **Avisos.** Frases a menos em §13 e §18: em §13, dois «Eh bien !» e dois
+  «Hélas !» juntados à frase seguinte, e «M.F. ?», com o espaço da edição,
+  conta duas frases no francês; em §18, dois «Hélas !». Nenhuma frase
+  omitida.
