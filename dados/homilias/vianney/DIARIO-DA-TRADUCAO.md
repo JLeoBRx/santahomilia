@@ -481,3 +481,75 @@ com a pontuação de 1883 desde a primeira redação, como v09.
   mais que» → «digo ainda que» (§17), para não se ler como comparação.
 - **Avisos.** Dois de frases a menos (§9, §16), de «Eh bien !» → «Pois bem,»
   e «Hélas !» → «Ai,». Nenhuma frase omitida.
+
+## v11 — Terceiro domingo depois da Epifania, «Sobre o inferno dos cristãos»
+
+Tarefa 2-04, 21/12/2026. Conferência: `revisao-traducao/v11.json`. O maior
+sermão do lote (cerca de 7.000 palavras, 21 parágrafos), traduzido com a
+pontuação de 1883 desde a primeira redação.
+
+- **Epígrafe.** O latim fica como está; a tradução: «Ali haverá choro e ranger
+  de dentes.»; «(S. Matth., VIII, 12.)» → «(Mt 8,12)».
+- **«Tu» e «vós».** O sermão fala quase sempre a todos, em «vós». Vão para
+  «tu»: as ordens do centurião ao soldado e ao servo («Vai lá», «Vem cá»,
+  «Faze isto», §1); a ordem a Joab («Sai daí», §18); o céu e a cidade a que o
+  condenado diz adeus («foi para nós que foste criado», §16); e os trechos em
+  que o próprio francês usa «tu» («poupa o teu Deus», §12; Santo Agostinho,
+  §19). Em §8, a frase do «Mon ami» vai para «tu» («Meu amigo, as tuas ações o
+  dizem…»), e a seguinte, «En doutez-vous, M.F. ?», volta a «vós». O
+  centurião fala a Jesus em «vós».
+- **Perguntas retóricas com ponto.** Como em v10: «Pouvons-nous entendre sans
+  frémir … d’idolâtres.» (§9) → «Não podemos ouvir sem estremecer…»;
+  «avons-nous jamais fait ces réflexions, … affreux.» (§10) → «nunca fizemos
+  estas reflexões…». As perguntas que em português já se leem como perguntas
+  ficam com o ponto da edição («Quem é aquele dentre nós…», §1; «Quem é então
+  que me lançou no inferno.», §17).
+- **O que ficou como a edição dá:**
+  - os anacolutos do pregador (§4, §11, §20), com o ponto e vírgula de §4 que
+    marca a quebra da construção;
+  - a aspa aberta em §10, antes das palavras de São João Crisóstomo, que não
+    se fecha;
+  - em §1, «(ont vu,)» → «(viram,)», com a vírgula dentro do parêntese;
+  - «horribilité» (§11), que o francês cunha: «horribilidade».
+- **Parêntese de 1883 sem palavra igual em português.** «ce que c’était (que)
+  de penser au bon Dieu» (§7) → «o que era (isso) de pensar no bom Deus»: o
+  «isso» responde ao «que» suprido. «(dont le nom a) été écrit» (§14) →
+  «(cujo nome foi) escrito»: o «foi» entra no parêntese porque responde ao
+  «a» suprido.
+- **Vocabulário.** «faire gras» → «comer carne»; «jurer» → «praguejar»;
+  «bourbier d’iniquité» → «lamaçal de iniquidade»; «réprouvés» → «réprobos»;
+  «traits» (sinais de favor, §8) → «benefícios»; «de grâce» → «por piedade»;
+  «regorgèrent l’eau» → «vomitaram a água» (§15); «rendre par la bouche» →
+  «lançar pela boca» (§16); «plus de Dieu, plus de ciel, plus de bonheur» →
+  «Não mais Deus, não mais céu, não mais felicidade» (§21); «Celui», com
+  maiúscula, → «Daquele» (§18).
+- **Pontuação.** Saíram as vírgulas entre sujeito e verbo (§11, §12), entre o
+  verbo e o objeto («Je dis de plus, que», §3) e a de «ce qui …, c’est que»
+  (§16). Saiu a vírgula depois de «si du moins» (§14, §21), que separaria o
+  advérbio do verbo. Entraram as vírgulas do gerúndio intercalado («Jesus,
+  tendo-o ouvido falar assim, ficou…», §1), as que abrem ou fecham incisos que
+  o francês só marca de um lado («é, pois, bem justo», §1, §4, §8; «Se, como
+  os cristãos,», §14; «e esse pobre Joab, beijando o altar,», §18; «o
+  inferno, em todo o seu furor,», §11) e as dos vocativos («vinde, carrascos
+  de Jesus Cristo», §12; «adeus, belo céu!...», §21). O ponto e vírgula de
+  «tous ces biens ; qui auraient» (§15) virou vírgula, e os dois-pontos entre a
+  subordinada e a principal de §19 também. Em §19, «nous tiendrons comme Joab
+  l’autel» → «seguraremos o altar como Joab», para não pôr vírgulas que a
+  edição não tem.
+- **Erros tipográficos do francês** traduzidos pelo sentido: «quo» por «que»
+  (§16); o espaço de «bonheur ! ...» (§21) sai.
+- **Notas** (todas de 1893).
+  - Nota 1: «Rom. II, 14,15» → «Rm 2,14-15».
+  - Nota 2: a edição abre dois parênteses e fecha um; a tradução não emenda.
+    Os títulos («Lib. de Fide et Oper.», «La Vie chrétienne», «Les Erreurs
+    modernes», «Le latitudinarisme») e o nome «Dom BENOIT», em versalete,
+    ficam como estão; «Mgr» → «Mons.»; «Voir» → «Ver».
+  - Nota 5: «(III REG. II.)» → «(3Rs 2.)», 1Rs 2 nas Bíblias de hoje. A nota
+    corrige o sermão: Joab foi morto por ordem de Salomão, não de Davi, como
+    diz §18; o texto do sermão fica como está.
+- **Segunda leitura.** Duas mudanças: «ao meu lugar» → «em meu lugar» (§2) e
+  «pode-se bem deter» → «pode alguém bem deter-se» (§11).
+- **Avisos.** Onze de frases a menos (§§4, 5, 7, 10, 12, 13, 14, 15, 16, 20,
+  21), todos de «Hélas !», «Eh bien !» e «Eh quoi !» juntados à frase seguinte,
+  mais o «! ...» de §21; e um de palavra francesa na nota 2, que é o título
+  «Les Erreurs modernes». Nenhuma frase omitida.
