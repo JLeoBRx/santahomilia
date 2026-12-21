@@ -1280,3 +1280,95 @@ solitário de Ludolfo e o religioso de São Domingos (§21).
 - **Avisos.** Oito de frases a menos (§3, §8, §10–§13, §20, §21): «Hélas !»
   e «Eh bien !» juntados à frase seguinte e a contagem dupla de «M.F. ?»
   (§21). Nenhuma frase omitida.
+
+## v21 — Quinta-feira Santa
+
+Tarefa 2-08, 21/12/2026. Conferência: `revisao-traducao/v21.json`. Cerca de
+5.700 palavras em 15 parágrafos e 11 notas, oito de 1893 e três de 1883 (as
+notas 3, 5 e 10, do próprio Vianney). Sermão sobre a instituição da
+Eucaristia. Exemplos: o milagre de Bolsena (§5), o padre de Friburgo e os
+dançarinos (§7), o alfaiate e a aranha (§9), a mulher pobre, o judeu e a
+Hóstia profanada (§10, o milagre que a nota 9 chama «des Billettes»), o
+ímpio de Lusignan e o abade de Bonneval, contado pelo cardeal Barônio (§13),
+o ladrão de Saint-Denis (§14).
+
+- **Cabeçalho e epígrafe.** «JEUDI SAINT» → «QUINTA-FEIRA SANTA», numa linha
+  só, como na edição. O latim fica; «Ma chair est vraiment une nourriture»
+  → «A minha carne é verdadeiramente um alimento», a mesma palavra do corpo
+  (§8, «o alimento de todo o mundo»); «(S. Jean, VI, 56.)» → «(Jo 6,56)».
+- **Tratamento.** Os fiéis, em «vós», também na apóstrofe «Ó nação dos
+  cristãos, quão feliz sois» (§10). Cristo aos apóstolos, em «vós» («Sim,
+  meus filhos», §8; §4, §11). O alfaiate aos que o rodeiam e os filhos do
+  judeu aos cristãos, em «vós». O superior de Bonneval ao «mon cher ami»,
+  em «tu» (§13). O ímpio ao abade, «meu padre», como o leigo ao sacerdote
+  em v10 e v15, com deferência em «o senhor» («socorra-me», «deixe a sua
+  oração», «os seus conselhos»). A edição alterna «Mon Père», «mon Père» e
+  «mon père»; a tradução usa sempre «meu padre». O «Lui» com maiúscula fica
+  com maiúscula («Nele», §1; «com Ele», §3; «a Ele», §15), como em v13 e
+  v19.
+- **Parênteses de 1883**, em volta das palavras portuguesas
+  correspondentes: «(pobres)» (§3); «(graças)» (§4); «(do dia)», «(ele não
+  deixa)» (§6); «(homem)» (§8); «(aqueles)», «(lábios)» (§9); «(vestido)»,
+  «(disse-lhe)», «(cristão)», «(Entretanto)» (§10); «(não)» (§11); «(não
+  somente)» (§12); «(levar)», «(doente)», «(minha)», «(estaremos)» (§13);
+  «(por)», «(levou-os)» (§14). Em «(il ne laisse pas) quelquefois que de
+  punir», o «que» pleonástico não tem equivalente; em «il (les) emporta»,
+  o pronome se junta ao verbo e os parênteses envolvem «(levou-os)», como
+  em v20.
+- **O que ficou como a edição dá:** o «décimo terceiro salmo» do corpo,
+  embora a nota 1 (de 1893) remeta ao Sl 103 (§1); «São Paulo» em §8,
+  embora a nota 6 (de 1893) remeta ao «Adoro te devote» de Santo Tomás; a
+  referência da nota 8 («MATTH. XVI, 27, 28» → «Mt 16,27.28»), embora as
+  palavras do cálice estejam em Mt 26,27-28; os anacolutos com o sujeito
+  retomado (§4, §7); as frases interrompidas por reticências (§2, §5); o
+  «Quel amour ? pour nous» com o ponto de interrogação no meio (§4); a fala
+  dos peregrinos sem aspas (§12); as aspas de §11, que abrem a fala de
+  Cristo e não fecham, porque ela passa para a voz do pregador; a passagem
+  de «une personne» a «ce pauvre homme» (§13); a mistura de presente e
+  passado na narrativa (§13). Tudo registrado, nada corrigido.
+- **Erros da edição lidos pelo sentido:** «soyions» por «soyons» (§8);
+  «AL F.» por «M. F.» (§10), lido como «meus irmãos»; «fût» por «fut»
+  (§14).
+- **Pontuação.** Saíram: a vírgula entre o complemento anteposto e o verbo
+  («à combien de mépris, de profanations, il allait», §1); as vírgulas
+  entre sujeito e verbo (§3, §10, §11); a vírgula entre verbo e complemento
+  («nous montrer par ce grand miracle, combien», §5); as vírgulas antes do
+  «que» integrante (§7, §9); a do «c’est» deslocado (§8); o ponto e vírgula
+  entre a oração reduzida e a principal (§12), como em v20. Entraram: as
+  que abrem incisos marcados de um lado só (§1, §2, §3, §5, §8, §11, §13,
+  §14); a do gerúndio inicial («Criando o mundo, ele faz», §1); as das
+  relativas explicativas depois de nome próprio («do próprio Jesus Cristo,
+  que disse», §5; «ao Calvário, onde», §12; «mosteiro de Bonneval, que»,
+  «Jesus Cristo, que repousa», §13); a do vocativo («adeus, meu padre»,
+  §13). As relativas sem vírgula no francês ficaram sem vírgula («o pão que
+  é o alimento», §8; «àquele miserável judeu que», §10), como manda o
+  critério.
+- **Vocabulário.** «nourriture» → «alimento»; «esprit de force» → «espírito
+  de fortaleza» (o dom do Espírito Santo); «prêtres» → «padres»;
+  «clochette» e «sonnettes» → «sineta», «sinetas», a mesma palavra, para que
+  se veja a comparação da mulher ímpia; «bestiaux» → «gado»;
+  «emportées» → «arrebatadas»; «languissant» → «abatido»; «lambris» →
+  «forro»; «canif» → «canivete»; «effets» → «coisas»; «amende honorable» →
+  «desagravo»; «jalousie» (dos inimigos de Cristo) → «inveja»;
+  «reconnaissance» → «gratidão»; «ton rassis» → «tom sereno»; «bourbier» →
+  «lamaçal»; «dédommager» → «compensar»; «ciboire» → «cibório»;
+  «grand’messe» → «missa cantada»; «Fête-Dieu» → «Corpus Christi»; «prenons
+  bien garde de» → «guardemo-nos bem de» (§8, §15). Nomes: Lúcifer, Judas,
+  Bolsena, Orvieto, Friburgo, São Paulo, São João, Barônio; os lugares e as
+  igrejas da França como a edição dá (Saint-Jean en Grève, Lusignan,
+  Poitiers, Bonneval, Saint-Denis).
+- **Notas.** De 1893: Sl 103,23-24, com o latim como está; Lc 22,15; Ap 15;
+  Mt 16,27.28; a nota 4 (Rossignoli) e a nota 11 (Mons. de Ségur, como em
+  v11), com os títulos em francês; a nota 6, «Santo Tomás, Rhythmus Adoro te
+  devote»; a nota 9, com o nome «des Billettes» em francês. De 1883: as
+  notas 3, 5 e 10, traduzidas, com «(Nota do Venerável.)». Na nota 10, «la
+  B. M. de Saint-Pierre» foi lida como «a sogra de São Pedro» (a
+  abreviatura não está por extenso na edição; registrado).
+- **Segunda leitura.** Quatro mudanças: a pergunta de §1 («Pode um cristão
+  bem pensar nisso…»), que na ordem direta dizia o contrário; «indignos»
+  concordando com «nós» (§6); «Continuemos simplesmente» (§7);
+  «escarnecia», para que o complemento sirva aos dois verbos (§13).
+- **Avisos.** Um de «meus irmãos» a mais em §10 (o «AL F.»); seis frases a
+  menos em §13 (seis «Hélas !» juntados à frase seguinte); palavras
+  francesas nas notas 4 e 9, que são título e nome próprio. Nenhuma frase
+  omitida.
