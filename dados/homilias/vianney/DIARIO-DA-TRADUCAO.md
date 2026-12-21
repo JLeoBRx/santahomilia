@@ -1622,3 +1622,107 @@ Filipe Néri (§10), Santo Antônio e Santa Teresa (§16).
 - **Avisos.** Frases a menos em §3, §7, §10 e §17: em cada um, «Hélas !» e
   «Eh bien !» juntados à frase seguinte; em §7, também o «M.F. !», que
   conta duas frases no francês. Nenhuma frase omitida.
+
+## v25 — Terceiro domingo depois da Páscoa, «Sobre as Aflições»
+
+Tarefa 2-09, 21/12/2026. Conferência: `revisao-traducao/v25.json`. Cerca de
+5.400 palavras em 19 parágrafos, sem notas. A introdução (§1) anuncia a tese:
+«ou sofrer neste mundo, ou nunca esperar ver a Deus no céu». Depois: as
+cruzes como expiação dos pecados (I, §2–§3); por que nos achamos infelizes e
+o que ganhamos com as queixas (§4–§5); como receber as cruzes, com Jó (§6);
+os santos que pediam o sofrimento (§7–§8); a objeção «que fiz eu ao bom
+Deus?» (§9–§10); a objeção de quem «não fez grande mal» e as perseguições
+dos bons (§11–§14); a mansidão diante das injúrias (§15–§17); as cruzes como
+preservativo contra o pecado e o fim de quem sofre sem religião (§18–§19).
+Exemplos: Jó e a mulher (§6); Santo Agostinho, São Francisco de Sales,
+Santo Aleixo e Santa Liduína (§7); a doente, Santa Teresa, São Bernardo,
+Santa Isabel da Hungria, São João Crisóstomo e São João da Cruz (§8); Caim e
+Abel, os irmãos de José, os apóstolos (§11); Tobias e São Pedro Mártir
+(§13); Moisés e a irmã (§15); São Martinho e o clérigo (§16); Santo Atanásio
+e a dama (§17).
+
+- **Cabeçalho e epígrafe.** «TROISIÈME DIMANCHE APRÈS PÂQUES / Sur les
+  Afflictions» → «TERCEIRO DOMINGO DEPOIS DA PÁSCOA / Sobre as Aflições». O
+  latim fica como a edição dá, com os espaços antes de «:» e «;»; a
+  referência confere (Jo 16,20).
+- **Tratamento.** Os fiéis, em «vós». O «tu» de «mon ami»: §5 (já no
+  francês); §9, de «Que mal fizeste, meu amigo» ao fim («coupable»,
+  «content», no singular); §11, de «Espantas-te disso, meu amigo?» até a
+  resposta sobre os fariseus, e volta o «vós» com «Disons mieux, M.F.»; §13,
+  de «Tanto melhor, meu amigo» ao fim («sûr»); §14, de «Ah! ingrato» (já no
+  francês) ao fim. Em §12 o «tu» é do francês. A objeção de «un autre» em
+  §11 e a resposta a ela ficam em «vós», como em v20. Em §4, a pergunta
+  sobre o marido fica em «vós»: «ma sœur» só aparece na resposta («Não,
+  minha irmã, não»), que fecha a série. Pelo critério do «vous» dirigido a
+  uma pessoa (v14, v15), em «tu»: Jó à mulher, «Cala-te» (§6; a mulher já
+  fala por «tu»); Cristo a Santa Teresa, «Minha filha, não te espantes do
+  que vês» (§8). A dama a Santo Atanásio, «Senhor Bispo, o senhor não me
+  serviu bem… dê-me (uma) outra» (§17), como em v16. Deus e Cristo, em
+  «vós». No discurso ao auditório, o singular da edição vai para o plural:
+  «en êtes-vous plus
+  avancé ?» (§4), como em v10, v22, v23 e v24.
+- **Parênteses de 1883**, todos na palavra portuguesa correspondente. Os
+  que pedem nota: «(Il faut)» → «(É preciso)», a locução inteira, como em
+  v23 (§1); «prendre à (tâche)» → «tomar por (tarefa)» (§2); «(d’entre
+  vous)» → «(dentre vós)» (§9); «vous ne voulez (pas) la lui faire» →
+  «(não) lha queres fazer» (§9); «ils offensent (Dieu)» → «ofendem (a
+  Deus)» e «(de plus)» → «(a mais)» (§12); «(son) frère» → «(seu) irmão»
+  (§15); «ne pouvait (souffrir)» → «não podia (suportar)», «(celle-ci)» →
+  «(esta)» e «(malgré tant de)» → «(apesar de tantas)» (§17); «il la (lui)
+  souhaite» → «deseja-a (a ela)», sendo «lui» a pessoa acusada na frase
+  anterior (§18); «(dit-elle)» → «(diz ela)» (§19).
+- **O que ficou como a edição dá:** o masculino «un autre» seguido de
+  «elle» (§3); a frase de Jó que começa por «Lorsque» e não tem principal
+  antes da citação (§6); a exclamação «Combien… qui sont en enfer qui
+  seraient…» terminada em ponto, e as aspas de Santo Agostinho que não se
+  fecham no fim do parágrafo (§7); «leur dit-elle», no plural, depois de «on
+  lui demanda» (§8); o anacoluto de São João da Cruz («depois de ter
+  sofrido…; que responde ele», §8); a ambiguidade dos dois «il» em «N’est-ce
+  pas parce qu’il faisait mieux que lui ?» (§11); os dois anacolutos de §14
+  («a primeira pequena zombaria… vos fizer, corais»; «Não é, meu amigo,
+  porque te disseram…; abandonaste a Deus?»); o de Moisés («Vede Moisés,
+  acabrunhado de injúrias…, a todos esses desprezos opõe», §15); «pourvu que
+  vous fassiez miséricorde», sem o «me» (§10); as minúsculas depois de «?»
+  em «senão» (§17, §18); «saint Pierre, martyr» (§13).
+- **Erros da edição lidos pelo sentido:** «II» por «Il» (§12); «qu’il ne
+  fit» por «fît» (§16).
+- **Pontuação.** Os três pontos e vírgulas de §4 entre a oração reduzida ou
+  subordinada e a principal («…num patíbulo, levará»; «…o menor dos
+  pecados, lançará»; «…aqueles que vos deram a vida, os vossos males
+  cessaram») passaram a vírgula. Saíram as vírgulas entre sujeito e verbo
+  (§4, «o que vos faz achar-vos tão infelizes é que» e «Esse filho…
+  ressuscitou?»; §7, «os sofrimentos, as perseguições e
+  outras misérias são»; §16, «a paciência e a caridade de Martinho lhe
+  tinham valido»), a do «que» integrante (§2, «O primeiro é que»; §17,
+  «Lemos na vida de Santo Atanásio que»), a de «c’est… que» (§11, «que lhe
+  tirou a vida») e a que separava o verbo do primeiro
+  «nem» (§6, «não culpou nem o fogo»), como em v22. Entraram: a que abre o
+  inciso depois de «que» (§6, «que, depois de ter perdido»; §17, «que, se só
+  tivéssemos»); as das condicionais de §9 («Se, depois de tantos
+  pecados,»); a de «na outra vida» (§2) e a de «nesse fogo» (§10); as da
+  relativa explicativa depois de nome próprio (§7, «Santo Aleixo, que»); as
+  do aposto (§8, «Santa Isabel, rainha da Hungria,», sem o «elle» que
+  retomava o sujeito; §17, «a dama, toda triste,»); as do vocativo (§7,
+  «Meu Deus, vós sois justo»); a de «considerando, de um lado,» (§16). A
+  relativa sem vírgula «sa femme qui, au lieu» ficou sem ela (§6), como
+  «aux apôtres qui» (§11). Ficou a vírgula antes do segundo termo da
+  comparação (§15, «antes do que trair»; §18, «nas cruzes, como um
+  homem»).
+- **Vocabulário.** «partage» (dos bons cristãos, dos filhos de Deus) →
+  «quinhão» (§1, §11); «poteau» (de execução) → «patíbulo» (§4); «souffrir
+  les tyrans» → «tolerava os tiranos» (§12); «ne s’en prit… ni au feu» →
+  «não culpou nem o fogo» (§6); «fumier» → «monturo» (§6); «son petit
+  doigt» → «o seu dedo mínimo» (§2); «lorsque Dieu va confronter» → «quando
+  Deus vier confrontar» (§15); «de ce qu’elle avait murmuré» → «porque
+  tinha murmurado» (§15), como em v20; «s’il vous plaît», dito a Deus
+  numa oração, → «se vos apraz», como em v10, v14 e v15; «gros péchés» →
+  «pecados graves» (tabela); «Monseigneur» → «Senhor Bispo», como em v16;
+  «qui seul peut» → «que é o único que pode», para não se ler «que só pode»
+  (§19); «Mon enfant», dito por Cristo a Santa Teresa, → «Minha filha»
+  (§8). Nomes: Santo Aleixo, Santa Liduína, Santa Isabel da Hungria, São
+  João da Cruz, Tobias, São Pedro Mártir, São Martinho, Santo Atanásio.
+- **Segunda leitura.** Uma mudança: «Mas, pensais, não posso compreender»,
+  sem o «vós» que se tinha posto no inciso «Mais, pensez-vous» (§7), como em
+  v11 e v16.
+- **Avisos.** Frases a menos em §4, §8 e §10: em cada um, dois «Hélas !» ou
+  «Eh bien !» juntados à frase seguinte. Nenhuma frase omitida.
