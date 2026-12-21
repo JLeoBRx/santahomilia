@@ -2772,7 +2772,7 @@
   },
   "etapa_2": {
    "nome": "Tradução portuguesa",
-   "estado": "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11) e 2-05 (v12, v13, v14) aprovados em 2026-12-21; tarefa atual 2-06 (v15, v16, v17); traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17",
+   "estado": "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11) e 2-05 (v12, v13, v14) aprovados em 2026-12-21; lote 2-06 (v15, v16, v17) entregue, aguardando a avaliação do responsável; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17",
    "decidida_em": "2026-12-21",
    "decisao": "«Vejo que distribuir será um trabalho grande neste, diferente de Antônio. Então minha proposta é traduzir e depois estudarmos a distribuição.» A tradução vem antes da distribuição no calendário. No site, só o português, como os demais santos («não precisa ficar os dois idiomas no site não, apenas em português igual os demais. O uso do site é mais pessoal do que público.», 2026-12-21).",
    "base": "texto francês revisto pela edição de 1883 (Etapa 1); os 8 inéditos com a ressalva V1",
@@ -2883,7 +2883,14 @@
       "v16",
       "v17"
      ],
-     "autorizacao": "«Aprovar e seguir» (responsável, 2026-12-21), em resposta à pergunta «Aprova o lote 2-05 e autoriza o próximo lote?», feita no relatório da 2-05."
+     "autorizacao": "«Aprovar e seguir» (responsável, 2026-12-21), em resposta à pergunta «Aprova o lote 2-05 e autoriza o próximo lote?», feita no relatório da 2-05.",
+     "concluida_em": "2026-12-21",
+     "resultado": {
+      "v15": "traduzido e conferido (revisao-traducao/v15.json): 3 mudanças na segunda leitura, 27 dúvidas registradas, 3 avisos examinados (1 de frases, 1 de razão de palavras, 1 de palavra francesa na nota 9)",
+      "v16": "traduzido e conferido (revisao-traducao/v16.json): 5 mudanças na segunda leitura, 29 dúvidas registradas, 4 avisos examinados (3 de frases, 1 de razão de palavras)",
+      "v17": "traduzido e conferido (revisao-traducao/v17.json): 10 mudanças na segunda leitura (uma delas restitui uma frase que faltava em §32), 45 dúvidas registradas, 6 avisos examinados (2 de frases, 3 de razão de palavras, 1 de «meus irmãos»); sermão inédito de 1893, com a ressalva V1 levada para a tradução"
+     },
+     "situacao": "entregue; aguarda a avaliação do responsável"
     }
    ],
    "traduzidos": [
