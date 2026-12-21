@@ -1,0 +1,479 @@
+{
+ "_leia": "Conferência da tradução de um sermão (Etapa 2): a segunda leitura com o francês, as mudanças que ela fez, as dúvidas de tradução e o exame de cada aviso da verificação automática (traducao.py). Os hashes amarram o registro aos dois textos: se um mudar, a conferência tem de ser refeita.",
+ "sermao": "v23",
+ "tarefa": "2-08",
+ "data": "2026-12-21",
+ "original": "frances/v23.txt",
+ "traducao": "portugues/v23.txt",
+ "sha256_original": "993c113502ae35f07c074fd3e1ba2a5aa873318c60f5e14e7455ea91ef3cd84d",
+ "sha256_traducao": "dbc959ee9c99ff7f56bc4020a5a94b62953f99b0fe75834b6bbb772d38f0e75e",
+ "como": "Tradução e segunda leitura do projeto (inteligência artificial), parágrafo a parágrafo, ao lado do francês; verificação automática com traducao.py. Não substitui revisão humana independente.",
+ "paragrafos_conferidos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "notas_conferidas": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "mudancas_na_segunda_leitura": [
+  {
+   "bloco": "paragrafo 2",
+   "antes": "Um só basta, se se morre",
+   "depois": "Um só basta se se morre",
+   "motivo": "«Un seul suffit si l’on meurt» não tem vírgula; a que eu tinha posto separava uma condicional que o francês não separa."
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "se te é tão indiferente ser (condenado) como salvo",
+   "depois": "se gostas tanto de (ser) condenado como salvo",
+   "motivo": "«si vous aimez autant (être) damné que sauvé»: a primeira redação mudava o verbo e punha o parêntese de 1883 na palavra errada; o parêntese envolve «être» → «(ser)»."
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "conforme tiver feito o bem ou o mal",
+   "depois": "conforme tiver agido bem ou mal",
+   "motivo": "«selon qu’elle aura bien ou mal fait»: «bien» e «mal» são advérbios, não substantivos."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "e só vê (chegar) o santo tempo da Páscoa a custo",
+   "depois": "e até vê (chegar) o santo tempo da Páscoa só a custo",
+   "motivo": "«qu’il ne voie même (venir) le saint temps de Pâques qu’avec peine»: o «même» tinha ficado sem tradução, e o «ne… qu’avec peine» vai junto: «só a custo»."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "que ainda procurará retardar até a quinzena",
+   "depois": "que até procurará retardar até a quinzena",
+   "motivo": "«que même il tâchera de retarder»: «même» é «até», não «ainda»."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "um criminoso que se conduz à morte",
+   "depois": "um criminoso que levam à morte",
+   "motivo": "«un criminel que l’on conduit à la mort»: o «on» é sujeito indeterminado; «que se conduz» podia ler-se como se o criminoso se conduzisse."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "– Talvez, dirá ele, mas não me lembro",
+   "depois": "– Pode bem ser, dirá ele, mas não me lembro",
+   "motivo": "«Peut-être bien»: guarda o reforço do «bien», que dá o tom de evasiva."
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "cometeste esse pecado e ainda hoje apareces lá",
+   "depois": "cometeste esse pecado e que ainda hoje apareces lá",
+   "motivo": "«et que vous y paraissez encore aujourd’hui»: o «que» coordena com o «puisque» anterior, como no membro paralelo («e que te veem ainda lá»)."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "começa por propor a cada um",
+   "depois": "começa a propor a cada um",
+   "motivo": "«il commence à leur proposer»: «começar por» dava a ideia de uma primeira etapa que o francês não marca."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "É que se tivésseis sido",
+   "depois": "É que, se tivésseis sido",
+   "motivo": "A mesma vírgula da primeira frase do parágrafo («É que, se quiserdes»): abre a condicional intercalada depois de «que», pelo critério de TRADUCAO.md."
+  }
+ ],
+ "duvidas_de_traducao": [
+  {
+   "bloco": "cabecalho",
+   "frances": "DIMANCHE DE QUASIMODO / Sur la Confession pascale",
+   "traducao": "DOMINGO DE QUASÍMODO / Sobre a Confissão pascal",
+   "nota": "«Quasímodo», com o acento do português, como se escreve o nome do domingo in albis. A maiúscula de «Confession» fica."
+  },
+  {
+   "bloco": "epigrafe",
+   "frances": "Erat autem proximum Pascha, dies festus Judœorum. / La fête de Pâques, qui était la grande fête des Juifs, était proche. / (S. Jean, VI, 4.)",
+   "traducao": "Erat autem proximum Pascha, dies festus Judœorum. / A festa da Páscoa, que era a grande festa dos judeus, estava próxima. / (Jo 6,4)",
+   "nota": "O latim fica como a edição dá, com «Judœorum» (œ por æ), porque a linha latina da epígrafe não se muda. A referência confere com o texto (Jo 6,4)."
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Ah ! Plût à Dieu que nous fussions nés…",
+   "traducao": "Ah! Prouvera a Deus que tivéssemos nascido…",
+   "nota": "A maiúscula de «Plût» depois de «Ah !» fica. «Plût à Dieu» → «Prouvera a Deus»: primeira ocorrência nas traduções; não havia precedente."
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "vous allez voir si vos pâques sont bonnes … surtout vous, nos braves gens, qui vous contentez…",
+   "traducao": "ides ver se a vossa Páscoa é boa … sobretudo vós, nossa boa gente, que vos contentais…",
+   "nota": "«vos pâques» → «a vossa Páscoa», como em v19 («a tua Páscoa») e v20 («fazer a sua Páscoa»). «nos braves gens» → «nossa boa gente», sem precedente."
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "II me répondrait tout simplement…",
+   "traducao": "Ela me responderia muito simplesmente…",
+   "nota": "«II» (dois «I») lido como «Il». O sujeito é «un enfant» → «uma criança», por isso «Ela»; o mesmo em «Il me dirait» → «Ela me diria»."
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "ceux qui ne font (point) de pâques … un gros péché mortel",
+   "traducao": "aqueles que (não) fazem a Páscoa … um pecado mortal grave",
+   "nota": "O parêntese de 1883 vai em «(não)». «gros péché» → «pecado grave» pela tabela de TRADUCAO.md; com «mortel», «pecado mortal grave»."
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "– Eh non ! me direz-vous.",
+   "traducao": "– Ora, não! me dirás.",
+   "nota": "«Eh non !» → «Ora, não!» («Pois não!» diria o contrário). «me direz-vous» → «me dirás», porque a fala está dentro do diálogo em «tu» com «mon ami»."
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "– Ah ! vous avez bien raison, dites-vous en vous-mêmes … ?- Ah ! vous pensez en vous-mêmes",
+   "traducao": "– Ah! tens bem razão, dizes contigo mesmo … ? – Ah! pensas contigo mesmo",
+   "nota": "A edição põe «vous-mêmes» no plural dentro da fala a «mon ami»; a tradução fica em «tu» («contigo mesmo»), como o resto do diálogo. O «?-» sem espaço da edição sai «? –»."
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "vous êtes bien venu (vous) confesser une fois ou deux ; mais vous (vous) en êtes tenu là.",
+   "traducao": "até vieste (confessar-te) uma ou duas vezes; mas (te) limitaste a isso.",
+   "nota": "No primeiro, o pronome se juntou ao verbo e o parêntese envolve a palavra inteira («(confessar-te)»), como em v20 («(mostrá-lo)») e v21 («(levou-os)»); no segundo, o pronome fica solto, e o parêntese vai só nele. «bien venu» com o sentido de «até chegaste a vir»."
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "le Carême vous (avez vécu) dans le péché",
+   "traducao": "na Quaresma (viveste) no pecado",
+   "nota": "O parêntese de 1883 envolve «avez vécu» → «(viveste)»; o «vous» fica de fora, absorvido no verbo, e «le Carême» leva preposição («na Quaresma»)."
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "Oui, M.F., tirons le bandeau, laissons cachées toutes ces ordures…",
+   "traducao": "Sim, meus irmãos, corramos o véu, deixemos escondidas todas essas imundícies…",
+   "nota": "«tirer le bandeau» aqui é cobrir, não descobrir (o que se segue é «deixemos escondidas»): «correr o véu»."
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "sans gêne, sans contrainte, ne restant occupé que de vos affaires temporelles",
+   "traducao": "sem embaraço, sem constrangimento, ocupados só com os vossos negócios temporais",
+   "nota": "«occupé», no singular, numa frase dita ao auditório: vai para o plural, como em v10 (§1 e §19) e v22 (§4)."
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "réparer la perte de la grâce de Dieu, ([^1]et de suivre, le chemin qui conduit au ciel…",
+   "traducao": "reparar a perda da graça de Deus, ([^1]e seguir o caminho que conduz ao céu…",
+   "nota": "O parêntese que a edição abre e não fecha fica, com a nota 1 do projeto (V11). A vírgula de «suivre, le chemin», entre o verbo e o objeto, sai."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "ne profitera-t-il (pas) de l’occasion ?",
+   "traducao": "(não) aproveitará ele a ocasião?",
+   "nota": "O parêntese de 1883 vai em «(não)», que no português vem antes do verbo."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Si vous aviez un vrai désir de mener une vie plus chrétienne ne verrait-on pas…",
+   "traducao": "Se tivesses um verdadeiro desejo de levar uma vida mais cristã não se veria…",
+   "nota": "A edição não põe vírgula entre a condicional e a principal; a tradução também não. Esta fala está em «tu» («Dize-me, meu amigo», até «na tua maneira de viver»)."
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "le regret d’avoir offensé (Dieu)",
+   "traducao": "o pesar de ter ofendido (a Deus)",
+   "nota": "O parêntese envolve o objeto inteiro, com a preposição que o português pede. «regret» → «pesar», como em v14 e v20."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "II a manqué la messe … II y a certain péché qu’ils ne voudraient pas dire, ni les cacher. Que font-ils ? Ils les disent…",
+   "traducao": "Faltou à missa … Há certo pecado que não quereriam dizer, nem escondê-los. Que fazem eles? Dizem-nos…",
+   "nota": "Os dois «II» lidos como «Il». O plural «les» depois de «certain péché» é da edição e fica («escondê-los», «Dizem-nos»)."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "ils finissent pour vous dire … qui ne sera pas si scrupuleux, qui les passera bien...",
+   "traducao": "acabam por vos dizer … que não será tão escrupuloso, que os deixará passar...",
+   "nota": "«finissent pour» lido como «finissent par». «les passera bien» (os deixará passar sem dificuldade): o «bien» fica sem palavra própria no português."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "-Ah ! monsieur, comment voulez-vous que je me rappelle…",
+   "traducao": "– Ah! senhor, como quer o senhor que eu me lembre…",
+   "nota": "O hífen colado da edição sai como travessão. O padre fala ao penitente em «tu»; o penitente responde ao padre com «senhor», «o senhor», pela deferência, como no exemplo de Doroteia em v06."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "N’avez-vous ajouté péché sur péché…",
+   "traducao": "Não acrescentaste pecado sobre pecado…",
+   "nota": "Falta o «pas» na edição; lido pelo sentido, com a negação."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "Il (faut) que le prêtre, pour leur donner l’absolution, soit persuadé…",
+   "traducao": "(É preciso) que o padre, para lhes dar a absolvição, esteja persuadido…",
+   "nota": "No português o «Il» não tem palavra própria; o parêntese envolve a locução inteira («(É preciso)»)."
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "vous vous confessez seulement par manière d’acquit … vous diriez que (vous) vous confessez chaque année",
+   "traducao": "vos confessais somente por desencargo … diríeis que (vós) vos confessais cada ano",
+   "nota": "«par manière d’acquit» → «por desencargo», sem precedente nas traduções. O parêntese de 1883 vai no sujeito «(vós)»."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "méprisent ces remèdes salutaires seuls capables de les réconcilier",
+   "traducao": "desprezam esses remédios salutares únicos capazes de os reconciliar",
+   "nota": "Sem vírgula antes de «seuls», como na edição."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "d’(aussi) loin que vous pouvez juger les avoir faites sans contrition",
+   "traducao": "desde (tão) longe quanto possas julgar tê-las feito sem contrição",
+   "nota": "O parêntese de 1883 vai em «(tão)»."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "comme nous dit l’évangile de Pâques, … qu’une fois sorti du tombeau, il n’y rentre plus[^4]",
+   "traducao": "como nos diz o evangelho da Páscoa, … que, uma vez saído do túmulo, não torna a entrar nele[^4]",
+   "nota": "O texto fala do «evangelho da Páscoa», e a nota 4 (de 1893) dá Rom. VI, 9. Registrado, não corrigido."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "L’on verra cette mère, au lieu de courir de maison en maison, …, on la verra occupée à son ménage",
+   "traducao": "Ver-se-á essa mãe, em vez de correr de casa em casa, …, vê-la-ão ocupada nos afazeres da casa",
+   "nota": "O anacoluto da edição (o sujeito retomado por «on la verra») fica."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "O ! beau modèle pour un chrétien qui a eu le malheur de pécher !",
+   "traducao": "Ó! belo modelo para um cristão que teve a desgraça de pecar!",
+   "nota": "A exclamação depois de «O» fica, como a edição dá."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "Voulez-vous le savoir et le faire, mon ami ? … si vous avez fait quelques efforts pour ne plus retomber. Il faut, pour que vos confessions…",
+   "traducao": "Queres sabê-lo e fazê-lo, meu amigo? … se fizeste alguns esforços para não recair. É preciso, para que as vossas confissões…",
+   "nota": "«tu» enquanto dura a fala a «mon ami»; volta para «vós» em «Il faut, pour que vos confessions», que fala outra vez a todos («vous étant confessés», no plural)."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "par crainte ou par honte, ou, que vous les ayez confessés sans contrition",
+   "traducao": "por medo ou por vergonha, ou que os tivésseis confessado sem contrição",
+   "nota": "A vírgula depois de «ou» sai. O plural «les», depois de «quelque péché», é da edição e fica."
+  },
+  {
+   "bloco": "nota 3",
+   "frances": "“ Avez-vous commis de ces péchés dans l’Église ? Est-ce un saint jour de dimanche. ” Le Vénérable semble insinuer…",
+   "traducao": "“Cometeste desses pecados na Igreja? Foi num santo dia de domingo.” O Venerável parece insinuar…",
+   "nota": "A citação usa a mesma tradução do corpo do sermão, em «tu». Ficam as diferenças da nota em relação ao corpo: «Igreja» com maiúscula e o ponto final no lugar do ponto de interrogação."
+  }
+ ],
+ "avisos_examinados": {
+  "paragrafo 2: frases": {
+   "aviso": "frases 51 no francês, 49 na tradução",
+   "exame": "Três «Eh bien !» → «Pois bem,», juntados à frase seguinte (três a menos). A edição imprime «?- Ah !», sem espaço depois do ponto de interrogação, e a contagem não vê ali uma frase; o português «? – Ah!» conta (uma a mais). Saldo: duas a menos. Nenhuma frase omitida."
+  },
+  "paragrafo 6: frases": {
+   "aviso": "frases 52 no francês, 49 na tradução",
+   "exame": "«Hélas ! mon Dieu», «mais, hélas ! oserai-je» e «eh bien ! allez» → «Ai, meu Deus», «mas, ai, ousarei eu», «pois bem, vai-te», juntados à frase seguinte. Nenhuma frase omitida."
+  }
+ },
+ "medidas": [
+  {
+   "bloco": "paragrafo 1",
+   "palavras": [
+    232,
+    217
+   ],
+   "razao": 0.94,
+   "frases": [
+    13,
+    12
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 2",
+   "palavras": [
+    584,
+    528
+   ],
+   "razao": 0.9,
+   "frases": [
+    51,
+    49
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 3",
+   "palavras": [
+    390,
+    368
+   ],
+   "razao": 0.94,
+   "frases": [
+    15,
+    15
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 4",
+   "palavras": [
+    659,
+    634
+   ],
+   "razao": 0.96,
+   "frases": [
+    26,
+    26
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 5",
+   "palavras": [
+    273,
+    271
+   ],
+   "razao": 0.99,
+   "frases": [
+    10,
+    10
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 6",
+   "palavras": [
+    825,
+    758
+   ],
+   "razao": 0.92,
+   "frases": [
+    52,
+    49
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 7",
+   "palavras": [
+    372,
+    379
+   ],
+   "razao": 1.02,
+   "frases": [
+    20,
+    19
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 8",
+   "palavras": [
+    179,
+    168
+   ],
+   "razao": 0.94,
+   "frases": [
+    8,
+    7
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 9",
+   "palavras": [
+    218,
+    198
+   ],
+   "razao": 0.91,
+   "frases": [
+    15,
+    14
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 10",
+   "palavras": [
+    318,
+    293
+   ],
+   "razao": 0.92,
+   "frases": [
+    9,
+    9
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 11",
+   "palavras": [
+    475,
+    445
+   ],
+   "razao": 0.94,
+   "frases": [
+    20,
+    20
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 12",
+   "palavras": [
+    215,
+    195
+   ],
+   "razao": 0.91,
+   "frases": [
+    10,
+    10
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  }
+ ]
+}

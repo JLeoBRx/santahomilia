@@ -1443,3 +1443,96 @@ Exemplos: São Lourenço (§5) e Santa Margarida (§8).
   ficou com a inversão desde a primeira redação, pela lição de v21.
 - **Avisos.** Frases a menos em §4, §6, §9 e §11: em cada um, dois «Hélas
   !» ou «Eh bien !» juntados à frase seguinte. Nenhuma frase omitida.
+
+## v23 — Domingo de Quasímodo, «Sobre a Confissão pascal»
+
+Tarefa 2-08, 21/12/2026. Conferência: `revisao-traducao/v23.json`. Primeiro
+sermão do tomo 2. Cerca de 4.700 palavras em 12 parágrafos e quatro notas:
+uma do projeto, duas de 1893 (Mt 7,14; Rm 6,9) e uma de 1883 (§6). Depois
+da introdução sobre o nome da Páscoa («passagem» da morte do pecado à vida
+da graça), três pontos numerados («I.» a «III.»): por que a Igreja
+estabeleceu o tempo pascal; as confissões sem dor e sem firme propósito; a
+vontade de não pecar mais, que se prova pela mudança de vida. Exemplo: a
+moça convertida que despede o antigo companheiro (§11).
+
+- **Cabeçalho e epígrafe.** «DIMANCHE DE QUASIMODO / Sur la Confession
+  pascale» → «DOMINGO DE QUASÍMODO / Sobre a Confissão pascal», com o
+  acento do português e a maiúscula de «Confession» da edição. O latim
+  fica como a edição dá, com «Judœorum» (œ por æ); «(S. Jean, VI, 4.)» →
+  «(Jo 6,4)», que confere com o texto.
+- **Tratamento.** Os fiéis, em «vós». O sermão volta muitas vezes a «mon
+  ami» e a «ma sœur»; o «tu» acompanha a fala enquanto o pregador continua
+  dirigido ao mesmo ouvinte (diálogo com objeção, formas no singular,
+  apóstrofe repetida) e volta para «vós» com «M.F.», com o plural ou com os
+  imperativos ao auditório («Écoutez-les»), como em v10 e v20. Os trechos em
+  «tu»: §1, de «Então não o sabes, meu amigo?» a «vais sabê-lo»; §2, de
+  «Está muito bem, meu amigo» a «és bem senhora disso» (o feminino de «ma
+  sœur»: «minha irmã», «senhora disso»); §3, a última frase; §4, a frase de «Dize-me,
+  meu amigo» e o trecho de «que significa isso, meu amigo?» a «na tua
+  maneira de viver?»; §5, de «Queres sabê-lo, meu amigo» a «vais vê-lo»; §7, de «Não é verdade,
+  meu amigo» ao fim; §8 inteiro; §11, de «Queres sabê-lo e fazê-lo, meu
+  amigo?» a «para não recair». Dentro do diálogo em «tu», a edição põe às
+  vezes o plural («dites-vous en vous-mêmes», §2): a tradução segue a fala
+  («dizes contigo mesmo»). No confessionário (§6), o padre fala ao penitente
+  em «tu» e o penitente responde «senhor», «o senhor», como Doroteia ao
+  pároco em v06. O particípio no singular dito ao auditório («ne restant
+  occupé», §3) vai para o plural, como em v10 e v22.
+- **Parênteses de 1883**, cada um na palavra portuguesa correspondente:
+  «(são oferecidas)», «(e passagem)» (§1); «(e excita)», «(não)», «(ser)»,
+  «(serás)», «(confessar-te)», «(te)», «(viveste)», «(veremos)» (§2); o
+  parêntese aberto e não fechado de §3 («([^1]e seguir o caminho…»), que
+  fica, com a nota 1 do projeto (V11), e «(que)», «(sua)», «(um)» (§3);
+  «(somos)», «(não)», «(chegar)», «(não)», «(te)», «(confessar-te)»,
+  «(nós)», «(ano)» (§4); «(verás)», «(a Deus)» (§5); «(cedo)», «(mal)»,
+  «(a)», «(essas)», «(não faz)» (§6); «(para)», «(pecados)», «(É preciso)»,
+  «(não)» (§7); «(pensamentos)», «(tua)» (§8); «(coisa)» duas vezes,
+  «(vós)», «(vos)» duas vezes (§9); «(seguros)», «(como)», «(conhecer)»
+  (§10); «(tão)», «(vós)», «(vos)» (§11); «(pátria)» (§12). Quando o
+  pronome se junta ao verbo, o parêntese envolve a palavra inteira
+  («(confessar-te)»), como em v20 e v21.
+- **O que ficou como a edição dá:** a referência da nota 4 (Rm 6,9) junto
+  de «l’évangile de Pâques» no corpo (§11), registrada, não corrigida; o
+  plural «les» depois de «certain péché» (§6) e de «quelque péché» (§12);
+  o anacoluto da mãe («L’on verra cette mère, … on la verra occupée», §11);
+  a exclamação «O ! beau modèle» (§11); a falta de vírgula antes de
+  «seuls capables» (§10) e entre a condicional e a principal em «Si vous
+  aviez un vrai désir … ne verrait-on pas» (§4).
+- **Erros da edição lidos pelo sentido:** «II» por «Il» (três vezes, §2 e
+  §6); «finissent pour» por «finissent par» (§6); «N’avez-vous ajouté» sem
+  «pas» (§6); o «?-» e o «-Ah !» colados (§2, §6), que saem com travessão.
+- **Pontuação.** Saíram: a vírgula entre verbo e objeto em «suivre, le
+  chemin» (§3); a vírgula entre o sujeito e o verbo em «Ces pensées
+  contraires…, ont-elles été» (§6); a vírgula depois de «ou» em «ou, que
+  vous les ayez confessés» (§12). Entraram as vírgulas que abrem a
+  subordinada ou o inciso intercalados depois de «que» ou de conjunção
+  («que, quando», «que, se», «É que, se», «ou, se», «que, uma vez saído»,
+  «mas, tendo refletido», «ou mesmo, se, desde»; §2, §3, §4, §6, §8, §9,
+  §10, §11, §12), as do «pois» posposto (§4) e a do inciso
+  «pela maneira…» (§6); dois pontos e vírgulas entre a subordinada e a
+  principal passaram a vírgula (§3, §4).
+- **Vocabulário.** «faire ses pâques», «vos pâques» → «fazer a Páscoa», «a
+  vossa Páscoa», como em v19 e v20; «Plût à Dieu» → «Prouvera a Deus» e
+  «nos braves gens» → «nossa boa gente» (primeira vez nas traduções); «gros
+  péché mortel» → «pecado mortal grave» (tabela: «gros péché» → «pecado
+  grave»); «Eh non !» → «Ora, não!»; «tirer le bandeau» → «correr o véu»
+  (o que segue é «deixemos escondidas»); «par manière d’acquit» → «por
+  desencargo»; «regret» → «pesar», como em v14 e v20; «cabarets» →
+  «tabernas» (tabela); «prêtre» → «padre»; «ménage» → «afazeres da casa».
+- **Notas.** Nota 1, do projeto, já em português, sem mudança. Nota 2, de
+  1893: «Matth. VII, 14.» → «Mt 7,14.». Nota 3, de 1883, traduzida; a
+  citação que a abre usa a mesma tradução do corpo, em «tu», e guarda as
+  diferenças da nota («Igreja» com maiúscula, ponto final). Nota 4, de
+  1893: «Rom. VI, 9.» → «Rm 6,9.».
+- **Segunda leitura.** Dez mudanças: «Um só basta se se morre», sem a
+  vírgula que eu tinha posto (§2); «se gostas tanto de (ser) condenado como
+  salvo», com o verbo e o parêntese da edição (§2); «conforme tiver agido
+  bem ou mal», com advérbios (§2); «e até vê (chegar) … só a custo» e «que
+  até procurará retardar», pelo «même» (§4); «um criminoso que levam à
+  morte», pelo «on» (§4); «Pode bem ser», por «Peut-être bien» (§6); «e que
+  ainda hoje apareces lá», com o «que» coordenado (§8); «começa a propor»,
+  por «commence à» (§10); «É que, se tivésseis», com a vírgula da primeira
+  frase do parágrafo (§12).
+- **Avisos.** Frases a menos em §2 e §6. Em §2, três «Eh bien !» juntados à
+  frase seguinte (três a menos) e o «?- Ah !» da edição, que a contagem não
+  separa e o português «? – Ah!» separa (uma a mais). Em §6, dois «hélas !»
+  e um «eh bien !» juntados à frase seguinte. Nenhuma frase omitida.
