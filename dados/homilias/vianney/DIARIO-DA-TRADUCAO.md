@@ -1390,8 +1390,9 @@ Exemplos: São Lourenço (§5) e Santa Margarida (§8).
   registrado, não corrigido.
 - **Tratamento.** Os fiéis, em «vós», também no exame de consciência de §4,
   em que a edição põe o particípio ora no singular («pénétré», «venu»), ora
-  no plural («fâchés», «dignes»): o português segue a concordância de cada
-  frase. Deus e o Senhor, em «vós» (§3, §11, §13). O diálogo da consciência
+  no plural («fâchés», «dignes»): como a frase fala ao auditório, o
+  português põe tudo no plural, como em v10 (§1 e §19); também «vous êtes
+  enfant de l’Église» → «sois filhos da Igreja». Deus e o Senhor, em «vós» (§3, §11, §13). O diálogo da consciência
   com a paixão (§6) e São Lourenço ao imperador (§5) ficam em «tu», como na
   edição. São Bernardo aos profanadores, em «vós» (§12).
 - **Parênteses de 1883**: só o da indicação do pregador, «(citer les
@@ -1402,8 +1403,7 @@ Exemplos: São Lourenço (§5) e Santa Margarida (§8).
   la sainte, ayant fait le signe de la croix, il creva à ses pieds», §8); a
   frase elíptica «Mais, des chrétiens qui savent très bien…» (§11); o
   sujeito deslocado «Elles l’outragent, ces femmes…» (§12); as aspas de
-  fechamento repetidas no fim do diálogo (§6); «enfant» no singular em
-  «vous êtes enfant de l’Église» (§4).
+  fechamento repetidas no fim do diálogo (§6).
 - **Erros da edição lidos pelo sentido:** «Jésus-Christ. ?» (§2); «noire
   fureur» por «notre fureur» (§7); «on de l’Église» por «ou» (§9); «le
   genoux» por «le genou» (§10); «nous- même» por «nous-mêmes» (§14).
@@ -1436,7 +1436,9 @@ Exemplos: São Lourenço (§5) e Santa Margarida (§8).
   Pedro, São Tomé, São João, São Paulo, São Bernardo.
 - **Notas.** A única nota, de 1893: «I COR. II, 8.» → «1Cor 2,8.».
 - **Segunda leitura.** Uma mudança: «Ousaria eu dizê-lo» (§11), no
-  condicional de «Oserais-je le dire». A pergunta exclamativa de §11
+  condicional de «Oserais-je le dire». Depois do commit, ao preparar v23,
+  mais duas, em §4: «penetrados» e «filhos da Igreja», no plural, para
+  seguir o que v10 já tinha decidido sobre o singular dito ao auditório. A pergunta exclamativa de §11
   («cristãos, se não tivessem perdido a fé, poderiam eles aparecer…!»)
   ficou com a inversão desde a primeira redação, pela lição de v21.
 - **Avisos.** Frases a menos em §4, §6, §9 e §11: em cada um, dois «Hélas

@@ -6,7 +6,7 @@
  "original": "frances/v22.txt",
  "traducao": "portugues/v22.txt",
  "sha256_original": "5c094029109bab0d1c5975174488bf7afeccd68a3a702c4543959d3a31857495",
- "sha256_traducao": "85d2e8dbc6c720bee4af7a6489f44c736d8d348d8c06e09b738cec419ec547a3",
+ "sha256_traducao": "7573a06edbc4cac10256d5681f86178a1e98d66015aded6147d4f5e7a2c6207c",
  "como": "Tradução e segunda leitura do projeto (inteligência artificial), parágrafo a parágrafo, ao lado do francês; verificação automática com traducao.py. Não substitui revisão humana independente.",
  "paragrafos_conferidos": [
   1,
@@ -33,6 +33,18 @@
    "antes": "Ousarei dizê-lo, quantos pensamentos impuros",
    "depois": "Ousaria eu dizê-lo, quantos pensamentos impuros",
    "motivo": "«Oserais-je le dire» está no condicional; o futuro tinha mudado o tempo."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "se fostes bem penetrado da grandeza",
+   "depois": "se fostes bem penetrados da grandeza",
+   "motivo": "Alinhamento com v10 (diário, §1 e §19): quando a frase fala ao auditório em «vós», o adjetivo ou particípio que a edição põe no singular vai para o plural. Corrigido ao preparar v23, antes da entrega do lote."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "Dizeis que sois filho da Igreja?",
+   "depois": "Dizeis que sois filhos da Igreja?",
+   "motivo": "O mesmo alinhamento com v10: «vous êtes enfant de l’Église», dito ao auditório, vai para o plural com «vós»."
   }
  ],
  "duvidas_de_traducao": [
@@ -93,14 +105,14 @@
   {
    "bloco": "paragrafo 4",
    "frances": "si vous avez été bien pénétré… Y êtes-vous venu… combien vous étiez fâchés… dignes",
-   "traducao": "se fostes bem penetrado… Viestes a ela… quanto estáveis pesarosos… dignos",
-   "nota": "O exame de consciência fala aos fiéis em «vous», ora com o particípio no singular, ora no plural; o português fica em «vós» e segue a concordância de cada frase da edição. «fâchés d’avoir offensé» → «pesarosos», como «regret» → «pesar» em v20."
+   "traducao": "se fostes bem penetrados… Viestes a ela… quanto estáveis pesarosos… dignos",
+   "nota": "O exame de consciência fala aos fiéis em «vous», ora com o particípio no singular, ora no plural; o português fica em «vós» e põe tudo no plural, como em v10 (§1 e §19). «fâchés d’avoir offensé» → «pesarosos», como «regret» → «pesar» em v20."
   },
   {
    "bloco": "paragrafo 4",
    "frances": "Vous dites que vous êtes enfant de l’Église ?",
-   "traducao": "Dizeis que sois filho da Igreja?",
-   "nota": "«enfant» no singular, como na edição."
+   "traducao": "Dizeis que sois filhos da Igreja?",
+   "nota": "«enfant» no singular na edição; com «vós», dito ao auditório, vai para o plural, como em v10."
   },
   {
    "bloco": "paragrafo 4",
