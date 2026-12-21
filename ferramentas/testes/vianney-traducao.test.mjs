@@ -1,0 +1,102 @@
+// Etapa 2 do Vianney: tradução portuguesa dos sermões. Cada sermão traduzido (dados/homilias/vianney/portugues/vNN.txt)
+// tem de ter a mesma estrutura do francês revisto pela edição de 1883 (frances/vNN.txt), as chamadas de nota nos mesmos
+// lugares, os parênteses de 1883 conservados, o latim da epígrafe intacto, nada de «M.F.» nem de espaçamento francês,
+// e uma conferência registrada (revisao-traducao/vNN.json) feita sobre estes mesmos dois textos.
+// A ferramenta ferramentas/homilias/vianney/traducao.py faz as mesmas verificações e mede os avisos.
+import { test, describe } from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+
+const RAIZ = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..', '..');
+const V = path.join(RAIZ, 'dados', 'homilias', 'vianney');
+const ler = (p) => fs.readFileSync(path.join(V, p), 'utf8');
+const lerJSON = (p) => JSON.parse(ler(p));
+const sha = (t) => crypto.createHash('sha256').update(t, 'utf8').digest('hex');
+const REG = lerJSON('registro-editorial.json');
+const PT = fs.existsSync(path.join(V, 'portugues')) ? fs.readdirSync(path.join(V, 'portugues')).filter((f) => f.endsWith('.txt')).map((f) => f.slice(0, -4)).sort() : [];
+
+function analisar(texto) {
+  const linhas = texto.split('\n');
+  const meta = {};
+  let i = 0;
+  for (; i < linhas.length && linhas[i].trim(); i++) {
+    const m = linhas[i].match(/^@(\S+)\s*(.*)$/);
+    assert.ok(m, `metadado sem @: ${linhas[i]}`);
+    meta[m[1]] = m[2];
+  }
+  const blocos = [];
+  for (const l of linhas.slice(i)) {
+    const m = l.match(/^@(\S+)\s*(.*)$/);
+    if (m) blocos.push({ tipo: m[1], arg: m[2].trim(), linhas: [] });
+    else if (l.trim()) blocos.at(-1).linhas.push(l);
+  }
+  return { meta, blocos };
+}
+const chave = (b) => (b.arg ? `${b.tipo} ${b.arg}` : b.tipo);
+const chamadas = (t) => [...t.matchAll(/\[\^(\d+)\]/g)].map((m) => m[1]);
+const conta = (t, c) => t.split(c).length - 1;
+
+describe('Vianney, Etapa 2: tradução portuguesa', () => {
+  test('registro: etapa 2 iniciada, critérios, um registro por sermão traduzido, e só os traduzidos têm arquivo', () => {
+    const E2 = REG.etapas.etapa_2;
+    if (!PT.length) {
+      assert.ok(!E2.iniciada_em || !E2.traduzidos?.length);
+      return;
+    }
+    assert.equal(E2.iniciada_em, '2026-12-21');
+    assert.match(E2.regra_de_commit, /Um commit e push a cada sermão traduzido/);
+    assert.equal(E2.tarefas[0].id, '2-01');
+    assert.deepEqual(E2.traduzidos.map((t) => t.sermao).sort(), PT);
+    for (const t of E2.traduzidos) {
+      assert.equal(t.arquivo, `portugues/${t.sermao}.txt`);
+      assert.equal(t.conferencia, `revisao-traducao/${t.sermao}.json`);
+    }
+    assert.match(E2.estado, new RegExp(`traduzidos e conferidos: ${E2.traduzidos.map((t) => t.sermao).join(', ')}$`));
+    // critérios e glossário
+    const C = ler('TRADUCAO.md');
+    for (const s of ['## Base e autoria', '## Como se traduz', '## Citações e referências', '## Glossário (fixo)', '## Verificação de cada sermão', '| M. F. (mes frères) | meus irmãos |']) assert.ok(C.includes(s), s);
+    assert.ok(!/recursos/.test(C));
+  });
+
+  for (const cod of PT) {
+    test(`${cod}: mesma estrutura do francês, chamadas e parênteses no lugar, latim intacto, sem «M.F.» nem espaçamento francês`, () => {
+      const fr = analisar(ler(`frances/${cod}.txt`)), pt = analisar(ler(`portugues/${cod}.txt`));
+      assert.equal(pt.meta.sermao, cod);
+      assert.equal(pt.meta.tomo, fr.meta.tomo);
+      assert.equal(pt.meta['ordem-no-tomo'], fr.meta['ordem-no-tomo']);
+      assert.equal(pt.meta.lingua, 'pt-BR');
+      assert.ok(pt.meta.original.startsWith(`frances/${cod}.txt`));
+      assert.ok(pt.meta.traducao && pt.meta.conferencia);
+      assert.deepEqual(pt.blocos.map(chave), fr.blocos.map(chave), 'blocos');
+      fr.blocos.forEach((f, i) => {
+        const p = pt.blocos[i], k = chave(f), tf = f.linhas.join('\n'), tp = p.linhas.join('\n');
+        if (['cabecalho', 'epigrafe'].includes(f.tipo)) assert.equal(p.linhas.length, f.linhas.length, `${k}: linhas`);
+        const latim = f.tipo === 'epigrafe' && f.linhas.length >= 3;
+        if (latim) {
+          assert.equal(p.linhas[0], f.linhas[0], `${k}: o latim não muda`);
+          assert.match(p.linhas.at(-1).trim(), /^\(.+\)$/, `${k}: referência`);
+        }
+        assert.deepEqual(chamadas(tp), chamadas(tf), `${k}: chamadas`);
+        assert.deepEqual([conta(tp, '('), conta(tp, ')')], [conta(tf, '('), conta(tf, ')')], `${k}: parênteses`);
+        assert.ok(!/\bM\.\s?F\./.test(tp), `${k}: «M.F.» na tradução`);
+        const portugues = latim ? p.linhas.slice(1).join('\n') : tp;
+        assert.ok(!/\s[!?;:](?!\S)|“\s|\s”/.test(portugues), `${k}: espaçamento francês`);
+      });
+    });
+
+    test(`${cod}: conferência registrada sobre estes dois textos, todos os parágrafos, cada aviso examinado`, () => {
+      const R = lerJSON(`revisao-traducao/${cod}.json`);
+      assert.equal(R.sermao, cod);
+      assert.equal(R.sha256_original, sha(ler(`frances/${cod}.txt`)), 'o francês mudou depois da conferência');
+      assert.equal(R.sha256_traducao, sha(ler(`portugues/${cod}.txt`)), 'a tradução mudou depois da conferência');
+      const n = analisar(ler(`frances/${cod}.txt`)).blocos.filter((b) => b.tipo === 'paragrafo').length;
+      assert.deepEqual(R.paragrafos_conferidos, Array.from({ length: n }, (_, i) => i + 1));
+      for (const [k, v] of Object.entries(R.avisos_examinados)) assert.ok(v.aviso && v.exame, `${k}: aviso sem exame`);
+      for (const d of R.duvidas_de_traducao) assert.ok(d.bloco && d.frances && d.traducao && d.nota);
+      for (const m of R.mudancas_na_segunda_leitura) assert.ok(ler(`portugues/${cod}.txt`).includes(m.depois) && !ler(`portugues/${cod}.txt`).includes(m.antes), `${m.bloco}: mudança aplicada`);
+      assert.match(R.como, /Não substitui revisão humana independente/);
+    });
+  }
+});

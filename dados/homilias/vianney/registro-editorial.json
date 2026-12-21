@@ -2772,10 +2772,38 @@
   },
   "etapa_2": {
    "nome": "Tradução portuguesa",
-   "estado": "planejada: não iniciada; o plano de tarefas e os critérios de tradução dependem de autorização do responsável",
+   "estado": "em andamento: iniciada em 2026-12-21 (tarefa 2-01, piloto: critérios e os dois sermões de Natal); traduzidos e conferidos: v05",
    "decidida_em": "2026-12-21",
    "decisao": "«Vejo que distribuir será um trabalho grande neste, diferente de Antônio. Então minha proposta é traduzir e depois estudarmos a distribuição.» A tradução vem antes da distribuição no calendário. No site, só o português, como os demais santos («não precisa ficar os dois idiomas no site não, apenas em português igual os demais. O uso do site é mais pessoal do que público.», 2026-12-21).",
-   "base": "texto francês revisto pela edição de 1883 (Etapa 1); os 8 inéditos com a ressalva V1"
+   "base": "texto francês revisto pela edição de 1883 (Etapa 1); os 8 inéditos com a ressalva V1",
+   "historico_do_estado": [
+    "planejada: não iniciada; o plano de tarefas e os critérios de tradução dependem de autorização do responsável"
+   ],
+   "iniciada_em": "2026-12-21",
+   "autorizacao": "«Pode merger sim, mas vamos seguir um caminho de traduziu um sermão, já faz um commit. Caso bate 100% aí a chance de perder algo fica mais reduzida. Podemos?» (responsável, 2026-12-21), em resposta à proposta da tarefa 2-01 (critérios e piloto de Natal) e do merge do PR #1.",
+   "regra_de_commit": "Um commit e push a cada sermão traduzido e conferido (decisão do responsável, 2026-12-21).",
+   "criterios": "TRADUCAO.md (propostos na 2-01; valem para o piloto até a avaliação do responsável)",
+   "ferramenta": "ferramentas/homilias/vianney/traducao.py (medir, conferir)",
+   "tarefas": [
+    {
+     "id": "2-01",
+     "nome": "Critérios e piloto",
+     "descricao": "Critérios de tradução e glossário (TRADUCAO.md), ferramenta de verificação e tradução dos dois sermões de Natal (v05, v06), cada um com segunda leitura e conferência registrada; parada para a avaliação do responsável.",
+     "sermoes": [
+      "v05",
+      "v06"
+     ]
+    }
+   ],
+   "traduzidos": [
+    {
+     "sermao": "v05",
+     "tarefa": "2-01",
+     "data": "2026-12-21",
+     "arquivo": "portugues/v05.txt",
+     "conferencia": "revisao-traducao/v05.json"
+    }
+   ]
   },
   "etapa_3": {
    "nome": "Distribuição no calendário",

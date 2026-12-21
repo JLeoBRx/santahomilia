@@ -1,0 +1,193 @@
+#!/usr/bin/env python3
+"""Etapa 2 (tradução portuguesa): verificação de cada sermão traduzido contra o francês revisto pela edição de 1883.
+
+Compara portugues/vNN.txt com frances/vNN.txt e separa:
+  erros  — o que não pode acontecer: estrutura diferente (cabeçalho, epígrafe, parágrafos, notas e a origem de cada
+           nota), chamadas de nota fora de lugar, parênteses em número diferente (os de 1883, V11, ficam), «M.F.» ou
+           espaçamento francês que sobrou, latim da epígrafe mudado, cabeçalho de metadados errado, tradução ou
+           original mudados depois da conferência registrada (revisao-traducao/vNN.json);
+  avisos — o que pede uma segunda leitura do trecho: proporção de palavras fora do comum, número de frases
+           diferente, «M.F.» sem o «meus irmãos» correspondente, algarismos diferentes, palavra francesa que sobrou,
+           abreviatura bíblica francesa nas notas. Cada aviso tem de estar registrado na conferência, com o exame
+           feito («avisos_examinados»); um aviso não registrado é erro.
+Uso (na raiz do repositório):
+  medir vNN [vNN ...]   mostra as medidas e os avisos de cada sermão (para a conferência)
+  conferir [vNN ...]    confere os sermões traduzidos (todos os de portugues/, se nenhum for dado); erros: 0 é o esperado
+"""
+import hashlib
+import json
+import os
+import re
+import sys
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+RAIZ = os.path.abspath(os.path.join(AQUI, '..', '..', '..'))
+V = os.path.join(RAIZ, 'dados', 'homilias', 'vianney')
+FR = os.path.join(V, 'frances')
+PT = os.path.join(V, 'portugues')
+RT = os.path.join(V, 'revisao-traducao')
+
+PALAVRA = re.compile(r"[\wÀ-ÖØ-öø-ÿŒœ’'-]+")
+FRASE = re.compile(r'[.!?…]+(?:[”"»)\]]|\[\^\d+\])*(?=\s|$)')
+CHAMADA = re.compile(r'\[\^(\d+)\]')
+MF = re.compile(r'\bM\.\s?F\.')
+IRMAOS = re.compile(r'\bmeus irmãos\b', re.I)
+ESPACO_FR = re.compile(r'\s[!?;:](?!\S)|“\s|\s”|«\s|\s»')
+# palavras francesas que não existem em português (ou quase nunca aparecem num texto português)
+FRANCESAS = re.compile(r'\b(les|des|est|nous|vous|dans|avec|sont|cette|leur|leurs|être|été|aussi|très|où|qu’|c’est|n’est|toujours|celui|ceux|ainsi|donc|chez|mêmes?)\b', re.I)
+LIVRO_FR = re.compile(r'\b(Matth|MATTH|Joan|JOAN|Luc|LUC|Marc|MARC|Cor|COR|Rom|ROM|Ps|PS|Prov|PROV|Eccli|ECCLI|Apoc|APOC|Hebr|HEBR|Jac|JAC|Petr|PETR|Gal|GAL|Ephes|EPHES|Philip|PHILIP|Coloss|COLOSS|Thess|THESS|Tim|TIM|Is|IS|Jer|JER|Ezech|EZECH|Dan|DAN|Gen|GEN|Exod|EXOD|Levit|LEVIT|Num|NUM|Deut|DEUT|Reg|REG|Sap|SAP|Eccl|ECCL|Tob|TOB|Act|ACT|Osee|OSEE)\.\s*,?\s*[IVXLC]+\b')
+RAZAO = (0.85, 1.40)
+
+
+def ler(caminho):
+    with open(caminho, encoding='utf-8') as f:
+        return f.read()
+
+
+def sha(texto):
+    return hashlib.sha256(texto.encode('utf-8')).hexdigest()
+
+
+def analisar(texto):
+    """Cabeçalho de metadados (linhas @chave valor antes do primeiro bloco) e blocos (@tipo [arg] + linhas)."""
+    meta, blocos, atual = {}, [], None
+    linhas = texto.split('\n')
+    i = 0
+    while i < len(linhas) and linhas[i].strip():
+        m = re.match(r'@(\S+)\s*(.*)$', linhas[i])
+        if not m:
+            raise ValueError('linha de metadados sem @: %r' % linhas[i])
+        meta[m.group(1)] = m.group(2)
+        i += 1
+    for l in linhas[i:]:
+        m = re.match(r'@(\S+)\s*(.*)$', l)
+        if m:
+            atual = {'tipo': m.group(1), 'arg': m.group(2).strip(), 'linhas': []}
+            blocos.append(atual)
+        elif l.strip():
+            if atual is None:
+                raise ValueError('texto fora de bloco: %r' % l[:60])
+            atual['linhas'].append(l)
+    return meta, blocos
+
+
+def chave(b):
+    return '%s %s' % (b['tipo'], b['arg']) if b['arg'] else b['tipo']
+
+
+def medir(cod):
+    """Erros e avisos de um sermão; cada aviso tem uma chave estável («bloco: tipo»)."""
+    fr_txt, pt_txt = ler(os.path.join(FR, cod + '.txt')), ler(os.path.join(PT, cod + '.txt'))
+    mfr, bfr = analisar(fr_txt)
+    mpt, bpt = analisar(pt_txt)
+    erros, avisos, medidas = [], {}, []
+    # metadados
+    for k, v in (('sermao', cod), ('tomo', mfr.get('tomo')), ('ordem-no-tomo', mfr.get('ordem-no-tomo')), ('lingua', 'pt-BR')):
+        if mpt.get(k) != v:
+            erros.append('metadado @%s: %r (esperado %r)' % (k, mpt.get(k), v))
+    if not (mpt.get('original') or '').startswith('frances/%s.txt' % cod):
+        erros.append('metadado @original não aponta para frances/%s.txt' % cod)
+    for k in ('traducao', 'conferencia'):
+        if not mpt.get(k):
+            erros.append('metadado @%s ausente' % k)
+    # blocos: a mesma sequência
+    if [chave(b) for b in bfr] != [chave(b) for b in bpt]:
+        erros.append('sequência de blocos diferente: %s' % sorted(set(map(chave, bfr)) ^ set(map(chave, bpt))))
+        return erros, avisos, medidas
+    for f, p in zip(bfr, bpt):
+        k = chave(f)
+        tf, tp = '\n'.join(f['linhas']), '\n'.join(p['linhas'])
+        if f['tipo'] in ('cabecalho', 'epigrafe') and len(f['linhas']) != len(p['linhas']):
+            erros.append('%s: %d linhas no francês, %d na tradução' % (k, len(f['linhas']), len(p['linhas'])))
+        if f['tipo'] == 'epigrafe' and len(f['linhas']) >= 3:
+            if f['linhas'][0] != p['linhas'][0]:
+                erros.append('%s: o latim (primeira linha) mudou' % k)
+            if not re.fullmatch(r'\(.+\)', p['linhas'][-1].strip()):
+                erros.append('%s: a referência (última linha) não está entre parênteses' % k)
+        if CHAMADA.findall(tf) != CHAMADA.findall(tp):
+            erros.append('%s: chamadas de nota diferentes (%s / %s)' % (k, CHAMADA.findall(tf), CHAMADA.findall(tp)))
+        if (tf.count('('), tf.count(')')) != (tp.count('('), tp.count(')')):
+            erros.append('%s: parênteses diferentes (%d/%d no francês, %d/%d na tradução)' % (k, tf.count('('), tf.count(')'), tp.count('('), tp.count(')')))
+        # na epígrafe, a primeira linha é o latim, copiado como está na edição: fica fora das verificações do português
+        tp_pt = '\n'.join(p['linhas'][1:]) if f['tipo'] == 'epigrafe' and len(f['linhas']) >= 3 else tp
+        if MF.search(tp):
+            erros.append('%s: «M.F.» na tradução' % k)
+        m = ESPACO_FR.search(tp_pt)
+        if m:
+            erros.append('%s: espaçamento francês na tradução: %r' % (k, tp_pt[max(0, m.start() - 15):m.end() + 5]))
+        if f['tipo'] == 'paragrafo':
+            pf, pp = len(PALAVRA.findall(tf)), len(PALAVRA.findall(tp))
+            ff, fp = len(FRASE.findall(tf)), len(FRASE.findall(tp))
+            nmf, nir = len(MF.findall(tf)), len(IRMAOS.findall(tp))
+            medidas.append({'bloco': k, 'palavras': [pf, pp], 'razao': round(pp / pf, 2) if pf else None, 'frases': [ff, fp], 'mf_irmaos': [nmf, nir]})
+            if pf and not RAZAO[0] <= pp / pf <= RAZAO[1]:
+                avisos['%s: razao' % k] = 'palavras %d no francês, %d na tradução (razão %.2f)' % (pf, pp, pp / pf)
+            if abs(ff - fp) > 1:
+                avisos['%s: frases' % k] = 'frases %d no francês, %d na tradução' % (ff, fp)
+            if nmf != nir:
+                avisos['%s: meus irmãos' % k] = '«M.F.» %d no francês, «meus irmãos» %d na tradução' % (nmf, nir)
+            if re.findall(r'\d+', tf) != re.findall(r'\d+', tp):
+                avisos['%s: algarismos' % k] = 'algarismos %s no francês, %s na tradução' % (re.findall(r'\d+', tf), re.findall(r'\d+', tp))
+        fr_rest = sorted(set(w.lower() for w in FRANCESAS.findall(tp_pt)))
+        if fr_rest:
+            avisos['%s: francês' % k] = 'palavras francesas na tradução: %s' % ', '.join(fr_rest)
+        if f['tipo'] == 'nota' and LIVRO_FR.search(tp):
+            avisos['%s: abreviatura' % k] = 'abreviatura bíblica francesa: %r' % LIVRO_FR.search(tp).group(0)
+    return erros, avisos, medidas
+
+
+def conferir(cod):
+    erros, avisos, _ = medir(cod)
+    reg = os.path.join(RT, cod + '.json')
+    if not os.path.exists(reg):
+        return erros + ['sem registro de conferência (revisao-traducao/%s.json)' % cod]
+    R = json.load(open(reg, encoding='utf-8'))
+    if R.get('sermao') != cod:
+        erros.append('registro de conferência de outro sermão: %r' % R.get('sermao'))
+    if R.get('sha256_original') != sha(ler(os.path.join(FR, cod + '.txt'))):
+        erros.append('o francês mudou depois da conferência')
+    if R.get('sha256_traducao') != sha(ler(os.path.join(PT, cod + '.txt'))):
+        erros.append('a tradução mudou depois da conferência')
+    exam = R.get('avisos_examinados', {})
+    for k, v in avisos.items():
+        if k not in exam:
+            erros.append('aviso não examinado: %s (%s)' % (k, v))
+        elif not exam[k].get('exame'):
+            erros.append('aviso sem exame registrado: %s' % k)
+    for k in exam:
+        if k not in avisos:
+            erros.append('aviso registrado que a ferramenta não dá mais: %s' % k)
+    _, bfr = analisar(ler(os.path.join(FR, cod + '.txt')))
+    npar = sum(1 for b in bfr if b['tipo'] == 'paragrafo')
+    if R.get('paragrafos_conferidos') != list(range(1, npar + 1)):
+        erros.append('conferência não cobre os %d parágrafos' % npar)
+    return erros
+
+
+def main():
+    cmd = sys.argv[1] if len(sys.argv) > 1 else ''
+    cods = sys.argv[2:] or sorted(f[:-4] for f in os.listdir(PT) if f.endswith('.txt'))
+    if cmd == 'medir':
+        for c in cods:
+            erros, avisos, medidas = medir(c)
+            print('== %s: %d parágrafos; erros %d; avisos %d' % (c, len(medidas), len(erros), len(avisos)))
+            for e in erros:
+                print('ERRO', e)
+            for k, v in avisos.items():
+                print('AVISO', k, '—', v)
+    elif cmd == 'conferir':
+        total = 0
+        for c in cods:
+            erros = conferir(c)
+            total += len(erros)
+            for e in erros:
+                print('ERRO %s: %s' % (c, e))
+        print('tradução: %d sermões conferidos (%s) | erros: %d' % (len(cods), ', '.join(cods), total))
+        sys.exit(1 if total else 0)
+    else:
+        print(__doc__)
+        sys.exit(2)
+
+
+if __name__ == '__main__':
+    main()
