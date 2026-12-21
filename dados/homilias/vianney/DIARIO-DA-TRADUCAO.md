@@ -553,3 +553,69 @@ pontuação de 1883 desde a primeira redação.
   21), todos de «Hélas !», «Eh bien !» e «Eh quoi !» juntados à frase seguinte,
   mais o «! ...» de §21; e um de palavra francesa na nota 2, que é o título
   «Les Erreurs modernes». Nenhuma frase omitida.
+
+## v12 — Quarto domingo depois da Epifania, «Sobre os inimigos da nossa salvação»
+
+Tarefa 2-05, 21/12/2026. Conferência: `revisao-traducao/v12.json`. Primeiro
+sermão do lote 2-05 (cerca de 6.250 palavras, 21 parágrafos), traduzido com a
+pontuação de 1883 desde a primeira redação.
+
+- **Epígrafe.** O latim fica como está; a tradução conserva a vírgula com que
+  a edição termina a linha («…coberta pelas ondas,»); «(S. Matth., VIII. 24.)»
+  → «(Mt 8,24)».
+- **«Tu» e «vós».** O sermão fala sempre a todos, em «vós». Só fica em «tu» o
+  provérbio que o próprio francês dá em «tu» (§17), na forma portuguesa:
+  «Dize-me com quem andas, dir-te-ei quem és». O «Vous-même» que o precede vai
+  para «Vós mesmos», porque o pregador fala a todos («Fuyez-les, M.F.»).
+- **Perguntas retóricas com ponto.** Como em v10 e v11: «votre petit orgueil
+  ne vous fait-il pas penser … sa tête.» (§4) → «o vosso pequeno orgulho vos
+  faz pensar…», com o ponto. As perguntas que em português já se leem como
+  perguntas ficam como estão («Quem de nós … não sentirá a necessidade…», §1;
+  «Como quereis que possamos conhecer os nossos pecados…», §14).
+- **Fim de §1.** A edição dá «combien nous devons veiller et prier : je vais
+  vous montrer. 1° quels sont…». Os dois-pontos entre a subordinada e a
+  principal viram vírgula, como nos sermões anteriores; o ponto depois de
+  «montrer», que separa o verbo do seu objeto, vira dois-pontos: «vou
+  mostrar-vos: 1º quais são…; 2º o que devemos fazer…».
+- **O que ficou como a edição dá:**
+  - a frase do dinheiro e das galinhas para as bodas dos parentes (§7),
+    traduzida à letra: o pregador censura quem, por respeito humano, não
+    ousou recusar e contribuiu para os pecados da festa;
+  - «dizer más razões» (§16), as conversas inconvenientes dos serões;
+  - o anacoluto de §14 («uma pessoa que vigia sobre si mesma, … vede como
+    anda com precaução»);
+  - a interrogação usada como condicional, sem ponto de interrogação, em §21
+    («Queremos, meus irmãos, não ser vencidos pelo demônio, …, recorramos sem
+    cessar à oração.»), e a minúscula de «Poderemos fazê-lo? se o Senhor…»;
+  - as divisões «I. –», «II. –» e «III.» (§2, §12, §19).
+- **Parênteses de 1883**, em volta da palavra portuguesa correspondente:
+  «(perigosas)» (§16); «que não tenha tido (recurso) à oração» e «(de tal
+  sorte)» (§21).
+- **Vocabulário.** «un sou» → «um tostão», como em v09; «veillée» → «serão»;
+  «cabarets» → «tabernas»; «mal-embouché» → «desbocado»; «manger votre
+  argent» → «gastar o vosso dinheiro»; «branler la tête» → «acenar com a
+  cabeça»; «une bête» → «um tolo»; «roule sans cesse autour de nous» →
+  «ronda sem cessar à nossa volta»; «Tenez, M.F.» → «Olhai, meus irmãos»;
+  «N’est-ce pas que» → «Não é que», como em v10.
+- **Pontuação.** Saíram as vírgulas entre o sujeito e o verbo (§1, §9, §12,
+  §14, §18), antes do infinitivo que é o sujeito da frase (§2, «de se voir»,
+  «de sentir la mort»), e as de «ce qui …, c’est que» (§11), «Nos véritables
+  ennemis, ce sont» (§2), «Cette maison …, c’est notre âme» (§13), «voilà en
+  partie, les ennemis» e «Jugez vous-mêmes, s’ils» (§10). Entraram as vírgulas
+  que abrem ou fecham incisos que o francês só marca de um lado («que, da
+  cruz, desceu», «e, se estivéssemos sozinhos,», «e, por conseguinte,», §9;
+  «ou, se vem,», §17; «como, por exemplo,», §20; «Devemos, pois,», §13), a que
+  fecha a condicional da citação de Jesus Cristo («devem vir, não
+  adormeceria», §13), a de «ei-los, esses inimigos» (§7) e a de «ou antes, que
+  desespero» (§14), para que não se leia «antes que».
+- **Erro tipográfico do francês** traduzido pelo sentido: «à là prière»
+  (§20) → «à oração».
+- **Notas** (todas de 1893), só referências: Jó 7,1; 1Jo 2,16; Rm 7,24; Sl
+  54,7 (Salmo 55 nas Bíblias de hoje); Mt 19,25; Mt 24,43; Ef 5,15; Pr 6,16;
+  Ex 17; Sl 126,1 (Salmo 127); Mc 11,24; At 8,8; 3,7; At 9,34; 2Tm 4,7-8.
+- **Segunda leitura.** Uma mudança: «não poderia mais viver, tão assustada
+  ficaria!» → «não poderia mais viver de tão assustada que ficaria!» (§11),
+  sem a vírgula que a edição não tem.
+- **Avisos.** Oito de frases a menos (§§1, 7, 8, 9, 10, 11, 14, 18), todos de
+  «Hélas !» e «Eh bien !» juntados à frase seguinte, mais, em §1, o ponto de
+  «montrer. 1°», que virou dois-pontos. Nenhuma frase omitida.
