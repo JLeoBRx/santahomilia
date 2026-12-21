@@ -1,0 +1,49 @@
+{
+ "_leia": [
+  "Camadas de mudanças nos sermões depois da aplicação da V13, na ordem em que foram feitas. Cada registro tem itens com «codigo», «posicao_depois» (começo do trecho no texto depois da camada), «antes» e «depois». Desfeitas da última para a primeira, volta o texto aplicado da V13, que pontuacao_1883.py, auditoria_tomo4.py, medida_1883.py, chamadas_1883.py e os testes conferem com os seus registros (ferramentas/homilias/vianney/camadas_1883.py)."
+ ],
+ "camadas": [
+  {
+   "id": "V13-doc",
+   "registro": "revisao-1883/linha-conferencia-v13.json",
+   "data": "2026-12-16",
+   "tarefa": "atualização documental da V13: linha @conferencia dos 77 sermões de 1883"
+  },
+  {
+   "id": "1C3-02",
+   "registro": "revisao-1883/chamadas-tomos1a3.json",
+   "data": "2026-12-16",
+   "tarefa": "1C3-02: chamadas das notas de 1893 sem chamada de v19 e v36, postas no lugar impresso na transcrição de 1893; renumeração das notas seguintes"
+  },
+  {
+   "id": "1C3-03",
+   "registro": "revisao-1883/paragrafos-1c3.json",
+   "data": "2026-12-16",
+   "tarefa": "1C3-03: paragrafação dos 77 sermões de 1883 conferida com os recuos e as divisões de 1883 (juntar, separar, enumerações no começo do parágrafo); renumeração dos parágrafos"
+  },
+  {
+   "id": "1C3-04",
+   "registro": "revisao-1883/hifens-1c3.json",
+   "data": "2026-12-17",
+   "tarefa": "1C3-04: hífens no meio da palavra (V16) tirados onde a imagem de 1883 mostra a palavra inteira ou partida só no fim da linha (tomos 1 a 3); V24 (v13, v38)"
+  },
+  {
+   "id": "1C3-05",
+   "registro": "revisao-1883/algarismos-1c3.json",
+   "data": "2026-12-17",
+   "tarefa": "1C3-05: algarismos no lugar de letras trocados pela letra que a imagem de 1883 mostra (tomos 1 a 3 e v64); V22 nos inéditos v82, v84 e v85"
+  },
+  {
+   "id": "1C3-06",
+   "registro": "revisao-1883/divergencias-1c3.json",
+   "data": "2026-12-17",
+   "tarefa": "1C3-06: divergências adiadas da V11 e decisões específicas (V21 em v21, v28, v42; V23 em v04; V24 em v01, v19, v66, v78; v01 «la victime»)"
+  },
+  {
+   "id": "1C3-08",
+   "registro": "revisao-1883/correcao-final-1c3.json",
+   "data": "2026-12-19",
+   "tarefa": "1C3-08: correção final de v70 («M F.» → «M. F.», leitura de 1883)"
+  }
+ ]
+}

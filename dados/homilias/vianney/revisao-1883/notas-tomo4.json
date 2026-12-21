@@ -1,0 +1,2690 @@
+{
+ "_leia": [
+  "APLICADO EM 14/12/2026 (1C2-09, aplicação, por autorização do responsável): as decisões deste arquivo, com a V20, estão no texto de trabalho; o registro da aplicação (cada nota mudada ou acrescentada, a redação de 1893 como variante e a renumeração) está em revisao-1883/registro-notas-tomo4.json. Os campos nota_no_texto, texto_atual e trecho_no_texto deste arquivo descrevem o texto de trabalho ANTES da aplicação; o que segue é a conferência, como foi feita.",
+  "Notas da edição de 1883 no tomo 4 (Etapa 1C2, tarefa 1C2-09, fase de conferência e decisão, 14/12/2026). NADA FOI APLICADO: os sermões, as notas, as chamadas, os cabeçalhos e o catálogo continuam como estavam; este arquivo guarda a conferência e as decisões propostas, para a aplicação, que depende de autorização posterior.",
+  "Fontes de 1883 (tomo 4, PDF da BnF): os rodapés das p. 9–294 do PDF (32 rodapés, com 32 chamadas «(1)»/«(2)» no corpo) e as «Notes» do fim do volume, p. 295–303 do PDF (p. 287–295 impressas): notas A (nº 1 a 3), B, C, J (nº 1 e 2), K, L (e nº 2), N e O. O volume não traz notas D a I nem M. Onze rodapés só remetem a essas notas («Voir note … à la fin du volume», «Voir note A du tome I»); a página impressa é a do PDF menos 8.",
+  "Cada rodapé, cada chamada e cada nota do fim do volume foi lida na imagem (recortes com a chamada marcada; as notas do fim do volume em meia página). A correspondência com a nota do texto de trabalho vem da posição da chamada (trecho em volta, na imagem e no texto) e, quando a chamada está noutro ponto ou falta, da identidade do texto (o comentário de 1893 repete o de 1883 frase por frase); não se usou só a semelhança de assunto, exceto onde está dito («duvidas»).",
+  "Convenções da transcrição (as dos tomos 1 a 3): aspas “ ” do projeto no lugar de « » (sem as » de continuação no começo das linhas); apóstrofo ’; espaço antes de ; : ? ! (espaçamento do projeto, V11); itálico não marcado; versalete em minúsculas («xviie», «de témoignage», «Prinzivalli»), como «Ps. xxx» no tomo 3; «très-» sem hífen, como nos tomos 1 e 2; abreviaturas como impressas («J.-C.», «Mgr», «13e», «54e»), como «Note du Vén.»; «Page N.» e «Nº N.» das notas do fim do volume não entram no texto da nota (como nos tomos 1 a 3); o título curto que faz as vezes de citação entra («Récit de la mort de sainte Thérèse.», como «Litanies du saint Nom de Jésus.» no tomo 1).",
+  "notas_1883: as 34 notas de 1883 dos 16 sermões, com a chamada de 1883, o rodapé (quando remete ao fim do volume), o trecho do texto de trabalho, a correspondência e a sua evidência, o texto de 1883, o texto atual, as diferenças e a decisão proposta. recorte: página do PDF e caixas da chamada; para as notas do fim do volume, a faixa vertical (y, em pontos da página) de cada parte. notas_do_texto_nao_1883: as demais notas de v64–v79 (1883 não imprime nota nesses pontos: as 32 chamadas de 1883 estão todas acima). duvidas: as duas dúvidas da conferência, com as opções e a decisão do responsável (V20, 14/12/2026). para_outras_tarefas: o que é das tarefas seguintes.",
+  "Ferramenta: ferramentas/homilias/vianney/notas_1883.py (conferir: confere este arquivo com o texto atual; simular <pasta>: grava numa pasta a simulação das decisões, sem tocar em frances/)."
+ ],
+ "tomo": 4,
+ "tarefa": "1C2-09",
+ "fase": "conferência e decisão, sem aplicação (14/12/2026); dúvidas decididas pelo responsável (V20, 14/12/2026)",
+ "aplicacao": {
+  "data": "2026-12-14",
+  "registro": "revisao-1883/registro-notas-tomo4.json",
+  "resumo": "28 alterações em 13 sermões: 23 notas com o texto de 1883 e 5 notas acrescentadas; notas em v64–v79: 213 → 218"
+ },
+ "resumo": {
+  "rodapes_1883": 32,
+  "chamadas_1883": 32,
+  "notas_do_fim_do_volume": [
+   "A nº 1",
+   "A nº 2",
+   "A nº 3",
+   "B",
+   "C",
+   "J nº 1",
+   "J nº 2",
+   "K",
+   "L",
+   "L nº 2",
+   "N",
+   "O"
+  ],
+  "notas_1883_examinadas": 34,
+  "com_nota_no_texto": 29,
+  "mesmo_ponto": 25,
+  "chamada_em_outro_ponto_ou_sem_chamada": 4,
+  "sem_correspondente": 5,
+  "com_diferencas": 23,
+  "ja_iguais_a_1883": 6,
+  "notas_do_texto_examinadas": 213,
+  "notas_do_texto_nao_1883": 184,
+  "duvidas": 2,
+  "duvidas_resolvidas": 2
+ },
+ "notas_1883": [
+  {
+   "id": "v64-1883-1",
+   "sermao": "v64",
+   "nota_no_texto": "sem chamada",
+   "origem_1883": "Notes, note A nº 1 (chamada «Voir note A, à la fin du volume» no rodapé da p. 14 do PDF)",
+   "pagina_1883_pdf": 295,
+   "paginas_1883_pdf": [
+    295
+   ],
+   "pagina_1883_impressa": 287,
+   "chamada_1883": {
+    "pagina_pdf": 14,
+    "pagina_impressa": 6,
+    "trecho": "la colère d’un Dieu Tout-Puissant (1). Une personne aura volé"
+   },
+   "rodape_1883": "Voir note A, à la fin du volume.",
+   "trecho_no_texto": "d’un Dieu Tout-Puissant 3.",
+   "correspondencia": {
+    "situacao": "nota sem chamada no texto de trabalho",
+    "evidencia": "O texto da nota sem chamada de v64 é o comentário da nota A nº 1, frase por frase, com «le Saint» por «le Vénérable». A nota A nº 1 indica «Page 6» (p. 14 do PDF) e cita o trecho que termina em «Dieu Tout-Puissant», onde 1883 imprime a chamada; no texto de trabalho, no mesmo ponto, há o vestígio «Tout-Puissant 3.»."
+   },
+   "texto_1883": "“ Le feu de l’enfer semble nous faire comprendre quelque chose de son énormité (du péché), puisque pour une seule pensée d’orgueil, qui aura duré une ou deux minutes, si nous mourons dans ce péché, nous serons condamnés à aller brûler dans les brasiers allumés par la colère d’un Dieu Tout-Puissant. ” Le Vénérable suppose évidemment une pensée d’orgueil, qui constituerait un péché mortel ; mais il faut avouer, que ce péché d’orgueil est assez rare.",
+   "texto_atual": "Le Saint suppose évidemment une pensée d’orgueil, qui constituerait un péché motel ; mais il faut avouer que ce péché d’orgueil est assez rare.",
+   "diferencas": [
+    "só em 1883: «“»",
+    "«Saint» → «feu de l’enfer semble nous faire … Dieu Tout-Puissant. ” Le Vénérable» (52 palavras)",
+    "«motel» → «mortel»",
+    "«avouer» → «avouer,»"
+   ],
+   "decisao_proposta": "texto de 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»); a redação atual (1893) fica registrada como variante («texto_atual»)",
+   "recorte": {
+    "chamada": {
+     "pagina_pdf": 14,
+     "caixas": [
+      [
+       410,
+       187,
+       433,
+       208
+      ]
+     ]
+    },
+    "nota": [
+     {
+      "pagina_pdf": 295,
+      "y": [
+       280,
+       622
+      ]
+     }
+    ]
+   },
+   "observacao": "A chamada (vestígio «3.» no ponto da chamada de 1883) é da 1C2-11. Em 1883 há uma só chamada para os nº 1 e 2 da nota A."
+  },
+  {
+   "id": "v64-1883-2",
+   "sermao": "v64",
+   "nota_no_texto": "4",
+   "origem_1883": "Notes, note A nº 2 (chamada «Voir note A, à la fin du volume» no rodapé da p. 14 do PDF)",
+   "pagina_1883_pdf": 295,
+   "paginas_1883_pdf": [
+    295,
+    296
+   ],
+   "pagina_1883_impressa": 287,
+   "chamada_1883": {
+    "pagina_pdf": 14,
+    "pagina_impressa": 6,
+    "trecho": "la colère d’un Dieu Tout-Puissant (1). Une personne aura volé"
+   },
+   "rodape_1883": "Voir note A, à la fin du volume.",
+   "trecho_no_texto": "dans les abîmes[^4]",
+   "correspondencia": {
+    "situacao": "chamada em outro ponto",
+    "evidencia": "O texto da nota 4 é o comentário da nota A nº 2, frase por frase, com «le Saint» por «le Vénérable»; a citação da nota A nº 2 («Une personne aura volé … dans les abîmes») é a frase que, no texto de trabalho, termina em «abîmes[^4]». Em 1883 a nota A nº 2 não tem chamada própria: a única chamada da nota A nesta página está em «Tout-Puissant (1)»."
+   },
+   "texto_1883": "“ Une personne aura volé cinquante sous ou trois francs à son voisin ; si, le pouvant, elle ne les a pas rendus, ce péché seul la précipiterait pour jamais dans les abîmes. ” A l’époque où le Vénérable écrivait ces lignes, l’argent était plus rare, il avait plus de valeur, et par conséquent le vol de cinquante sous à trois francs, commis surtout vis-à-vis d’un habitant de la campagne, constituait une matière grave ; aujourd’hui que l’argent est plus abondant et de moindre valeur, cette décision du Vénérable paraîtrait sévère. Les théologiens demandent communément une matière plus considérable, pour qu’il y ait péché mortel.",
+   "texto_atual": "A l’époque où le Saint écrivait ces lignes, l’argent était plus rare, il avait plus de valeur, et par conséquent le vol de cinquante sous à trois francs, commis surtout vis-à-vis d’un habitant de la campagne, constituait une matière grave ; aujourd’hui que l’argent est plus abondant et de moindre valeur, cette décision du Saint paraîtrait sévère. Les théologiens demandent communément une matière plus considérable, pour qu’il y ait péché mortel.",
+   "diferencas": [
+    "só em 1883: «“ Une personne aura volé cinquante … jamais dans les abîmes. ”» (34 palavras)",
+    "«Saint» → «Vénérable»",
+    "«Saint» → «Vénérable»"
+   ],
+   "decisao_proposta": "texto de 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»); a redação atual (1893) fica registrada como variante («texto_atual»)",
+   "recorte": {
+    "chamada": {
+     "pagina_pdf": 14,
+     "caixas": [
+      [
+       410,
+       187,
+       433,
+       208
+      ]
+     ]
+    },
+    "nota": [
+     {
+      "pagina_pdf": 295,
+      "y": [
+       640,
+       725
+      ]
+     },
+     {
+      "pagina_pdf": 296,
+      "y": [
+       40,
+       296
+      ]
+     }
+    ]
+   },
+   "observacao": "A citação reproduz o sermão com outra redação («ne les a pas rendus … précipiterait»): é a redação impressa na nota. Posição da chamada: 1C2-11."
+  },
+  {
+   "id": "v64-1883-3",
+   "sermao": "v64",
+   "nota_no_texto": "5",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 22,
+   "paginas_1883_pdf": [
+    22
+   ],
+   "pagina_1883_impressa": 14,
+   "chamada_1883": {
+    "pagina_pdf": 22,
+    "pagina_impressa": 14,
+    "trecho": "Mais lorsque vous les retrouvez (1), c’est bien une autre abomination"
+   },
+   "rodape_1883": "Au moment des récoltes.",
+   "trecho_no_texto": "vous les retrouvez[^5]",
+   "correspondencia": {
+    "situacao": "mesmo ponto",
+    "evidencia": "A chamada de 1883 (p. 22 do PDF, «Mais lorsque vous les retrouvez (1), c’est bien une autre abomination») e a chamada [^5] do texto de trabalho estão no mesmo ponto («vous les retrouvez[^5]»)."
+   },
+   "texto_1883": "Au moment des récoltes.",
+   "texto_atual": "Au moment des récoltes.",
+   "diferencas": [],
+   "decisao_proposta": "manter: o texto atual já é o de 1883",
+   "recorte": {
+    "chamada": {
+     "pagina_pdf": 22,
+     "caixas": [
+      [
+       103,
+       127,
+       126,
+       148
+      ]
+     ]
+    },
+    "nota": "rodapé da mesma página (abaixo do fio)"
+   }
+  },
+  {
+   "id": "v64-1883-4",
+   "sermao": "v64",
+   "nota_no_texto": "6",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 24,
+   "paginas_1883_pdf": [
+    24
+   ],
+   "pagina_1883_impressa": 16,
+   "chamada_1883": {
+    "pagina_pdf": 24,
+    "pagina_impressa": 16,
+    "trecho": "fait trembler tout l’enfer (1). Une personne tentée"
+   },
+   "trecho_no_texto": "tout l’enfer[^6]",
+   "correspondencia": {
+    "situacao": "mesmo ponto",
+    "evidencia": "A chamada de 1883 (p. 24 do PDF, «fait trembler tout l’enfer (1). Une personne tentée») e a chamada [^6] do texto de trabalho estão no mesmo ponto («tout l’enfer[^6]»)."
+   },
+   "texto_1883": "En effet, rien n’est plus frappant que ce signe, il nous représente 1° le mystère de la sainte Trinité ; 2° par le mouvement que fait la main du front à l’estomac, il nous rappelle la descente de J.-C. du sein de son Père dans celui de la sainte Vierge ; 3° le crucifiement de J.-C. par la croix que nous formons ; 4° le jugement dernier par le mouvement que fait la main de gauche à droite. (Note du Vénérable.)",
+   "texto_atual": "En effet, rien n’est plus frappant que ce signe, il nous représente : 1° le mystère de la sainte Trinité 2° par le mouvement que fait la main du front à l’estomac, il nous rappelle la descente de Jésus-christ du sein de son Père dans celui de la sainte Vierge 3° le crucifiement de Jésus-christ par la croix que nous formons 4° le jugement dernier par le mouvement que fait la main de gauche à droite.",
+   "diferencas": [
+    "só no texto atual (1893): «:»",
+    "só em 1883: «;»",
+    "«Jésus-christ» → «J.-C.»",
+    "só em 1883: «;»",
+    "«Jésus-christ» → «J.-C.»",
+    "só em 1883: «;»",
+    "só em 1883: «(Note du Vénérable.)»"
+   ],
+   "decisao_proposta": "texto de 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»); a redação atual (1893) fica registrada como variante («texto_atual»)",
+   "recorte": {
+    "chamada": {
+     "pagina_pdf": 24,
+     "caixas": [
+      [
+       113,
+       47,
+       136,
+       68
+      ]
+     ]
+    },
+    "nota": "rodapé da mesma página (abaixo do fio)"
+   },
+   "observacao": "«J.-C.» como impresso em 1883 (abreviatura mantida na nota, como «Note du Vén.» nos tomos 1 a 3); o texto de trabalho tinha «Jésus-christ»."
+  },
+  {
+   "id": "v64-1883-5",
+   "sermao": "v64",
+   "nota_no_texto": "10",
+   "origem_1883": "Notes, note A nº 3 (chamada «Voir note A, à la fin du volume» no rodapé da p. 25 do PDF)",
+   "pagina_1883_pdf": 296,
+   "paginas_1883_pdf": [
+    296
+   ],
+   "pagina_1883_impressa": 288,
+   "chamada_1883": {
+    "pagina_pdf": 25,
+    "pagina_impressa": 17,
+    "trecho": "on apporta un mort (1) qui, étant mis"
+   },
+   "rodape_1883": "Voir note A, à la fin du volume.",
+   "trecho_no_texto": "se mit à marcher[^10]",
+   "correspondencia": {
+    "situacao": "chamada em outro ponto",
+    "evidencia": "O texto da nota 10 é o comentário da nota A nº 3, frase por frase. A nota A nº 3 indica «Page 17» (p. 25 do PDF) e cita a frase «Afin de distinguer … se mit à marcher», que no texto de trabalho termina em «marcher[^10]»; em 1883 a chamada está no meio dessa frase, em «un mort (1) qui» (item v64-n001 do levantamento)."
+   },
+   "texto_1883": "“ Afin de distinguer quelle était la croix du Sauveur, on apporta un mort, qui étant mis sur les deux premières croix, ne ressuscita point ; mais lorsqu’on l’eut déposé sur la troisième, le mort se leva et se mit à marcher. ” La plupart des historiens, Eusèbe, Théodoret, Rufin, Socrate, Sozomène, Théophane rapportaient que saint Macaire, évêque de Jérusalem, fit apporter les trois croix chez une dame de qualité qui était à l’agonie. Sa guérison subite indiqua quelle était la croix du Sauveur. Suivant saint Paulin et Sulpice Sévère, ce ne fut point seulement la guérison d’une mourante, mais la résurrection d’un mort qui servit de témoignage à la vraie croix.",
+   "texto_atual": "La plupart des Historiens, Eusèbe, Théodoret, Rufin, Socrate, Sozomène, Théophane rapportaient que saint Macaire, évêque de Jérusalem, fit apporter les trois croix chez une dame de qualité qui était à l’agonie. Sa guérison subite indiqua quelle était la croix du Sauveur. Suivant saint Paulin et Sulpice Sévère, ce ne fut point seulement la guérison d’une mourante, mais la résurrection d’un mort qui servit DE TEMOIGNAGE la vraie croix.",
+   "diferencas": [
+    "só em 1883: «“ Afin de distinguer quelle était … se mit à marcher. ”» (43 palavras)",
+    "«Historiens,» → «historiens,»",
+    "«DE TEMOIGNAGE» → «de témoignage à»"
+   ],
+   "decisao_proposta": "texto de 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»); a redação atual (1893) fica registrada como variante («texto_atual»)",
+   "recorte": {
+    "chamada": {
+     "pagina_pdf": 25,
+     "caixas": [
+      [
+       309,
+       669,
+       326,
+       690
+      ]
+     ]
+    },
+    "nota": [
+     {
+      "pagina_pdf": 296,
+      "y": [
+       320,
+       716
+      ]
+     }
+    ]
+   },
+   "observacao": "«de témoignage» está em versalete em 1883 (transcrito em minúsculas, como «Ps. xxx» no tomo 3). Posição da chamada: 1C2-11 (v64-n001)."
+  },
+  {
+   "id": "v65-1883-1",
+   "sermao": "v65",
+   "nota_no_texto": null,
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 37,
+   "paginas_1883_pdf": [
+    37
+   ],
+   "pagina_1883_impressa": 29,
+   "chamada_1883": {
+    "pagina_pdf": 37,
+    "pagina_impressa": 29,
+    "trecho": "de ses vertus intérieures ; c’est un cahos (1) qui n’a point de fond"
+   },
+   "rodape_1883": "Abîme. Voir note A du tome I.",
+   "trecho_no_texto": "c’est un chaos qui",
+   "correspondencia": {
+    "situacao": "sem correspondente no texto de trabalho",
+    "evidencia": "1883 imprime a chamada depois de «cahos» (p. 37 do PDF); no texto de trabalho o mesmo trecho («c’est un chaos qui n’a point de fond») não tem chamada, e nenhuma nota de v65 tem este texto."
+   },
+   "texto_1883": "Abîme. Voir note A du tome I.",
+   "texto_atual": null,
+   "diferencas": [],
+   "decisao_proposta": "proposta de inclusão (V3): acrescentar a nota de 1883, com a chamada depois de «chaos», onde 1883 a imprime",
+   "recorte": {
+    "chamada": {
+     "pagina_pdf": 37,
+     "caixas": [
+      [
+       322,
+       208,
+       339,
+       229
+      ]
+     ]
+    },
+    "nota": "rodapé da mesma página (abaixo do fio)"
+   },
+   "observacao": "«note A du tome I» é a nota A nº 1 do tomo 1 («“ Chaos de la mer, ” expression biblique…»), hoje a nota 1 de v01. Fora do escopo: 1883 imprime «cahos» e o texto tem «chaos»; o levantamento não acusou essa diferença (anotada para a medida da 1C2-13; nada muda no corpo).",
+   "inclusao_proposta": {
+    "trecho_no_texto": "c’est un chaos qui",
+    "trecho_com_a_chamada": "c’est un chaos[^+] qui",
+    "texto_da_nota": "Abîme. Voir note A du tome I.",
+    "explicacao": "chamada depois de «chaos», onde 1883 a imprime (depois de «cahos»)"
+   }
+  },
+  {
+   "id": "v65-1883-2",
+   "sermao": "v65",
+   "nota_no_texto": "11",
+   "origem_1883": "Notes, note B (chamada «Voir note B à la fin du volume» no rodapé da p. 38 do PDF)",
+   "pagina_1883_pdf": 297,
+   "paginas_1883_pdf": [
+    297,
+    298
+   ],
+   "pagina_1883_impressa": 289,
+   "chamada_1883": {
+    "pagina_pdf": 38,
+    "pagina_impressa": 30,
+    "trecho": "car il était alors à prier dans le temple (1). Mais que va devenir"
+   },
+   "rodape_1883": "Voir note B à la fin du volume.",
+   "trecho_no_texto": "prier dans le temple[^11]",
+   "correspondencia": {
+    "situacao": "mesmo ponto",
+    "evidencia": "A chamada de 1883 (p. 38 do PDF, «car il était alors à prier dans le temple (1). Mais que va devenir») e a chamada [^11] do texto de trabalho estão no mesmo ponto («prier dans le temple[^11]»)."
+   },
+   "texto_1883": "“ Les officiers du roi (Hérode) étant venus trouver Zacharie, lui demandèrent où était l’enfant et sa mère ? Le père leur répondit qu’il ne pouvait pas le leur dire. Écumant de rage, ils l’assommèrent entre le vestibule et l’autel. ” Les commentateurs sont loin de s’accorder sur l’identité de ce Zacharie, fils de Barachie, qui, suivant la parole du Sauveur, “ fut massacré entre le vestibule et l’autel. ” Sur ce point on compte trois opinions : La première, veut que ce Zacharie soit le prophète Zacharie, qui était effectivement fils de Barachie. Seulement l’histoire ne parle pas de sa mort entre le temple et l’autel. La seconde, que Corneille de La Pierre cite comme plus certaine, enseigne que ce Zacharie fut fils du grand-prêtre Joïada, et qu’il fut massacré par le roi Joas entre le temple et l’autel. A l’objection formulée contre le nom de Joïada, saint Jérôme répond que ce grand-prêtre portait aussi le nom de Barachie. La troisième, donne ce Zacharie comme le père de saint Jean-Baptiste, mis à mort par le roi Hérode. C’est cette opinion, soutenue par de graves autorités, que le Vénérable embrasse dans son sermon sur saint Jean-Baptiste.",
+   "texto_atual": "Les commentateurs sont loin de s’accorder sur l’identité de ce Zacharie ; fils de Barachie, qui, suivant la parole du Sauveur, “ fut massacré entre le vestibule et l’autel. ” Sur ce point, on compte trois opinions La première, veut que ce Zacharie soit le prophète Zacharie, qui était effectivement fils de Barachie. Seulement l’histoire ne parle pas de sa mort entre le temple et l’autel. La seconde, que Corneille de La Pierre cite comme plus certaine, enseigne que ce Zacharie fut fils du grand-prêtre Joïada, et qu’il fut massacré par le roi Joas entre le temple et l’autel. A l’objection formulée contre le nom de Joïada, saint Jérôme répond que ce grand-prêtre portait aussi le nom de Barachie. La troisième, donne ce Zacharie comme le père de saint Jean-Baptiste, mis à mort parle roi Hérode. C’est cette opinion, soutenue par de graves autorités, que le Saint embrasse dans son sermon sur saint Jean-Baptiste.",
+   "diferencas": [
+    "só em 1883: «“ Les officiers du roi (Hérode) … le vestibule et l’autel. ”» (41 palavras)",
+    "«Zacharie ;» → «Zacharie,»",
+    "«point,» → «point»",
+    "só em 1883: «:»",
+    "«parle» → «par le»",
+    "«Saint» → «Vénérable»"
+   ],
+   "decisao_proposta": "texto de 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»); a redação atual (1893) fica registrada como variante («texto_atual»)",
+   "recorte": {
+    "chamada": {
+     "pagina_pdf": 38,
+     "caixas": [
+      [
+       409,
+       266,
+       432,
+       287
+      ]
+     ]
+    },
+    "nota": [
+     {
+      "pagina_pdf": 297,
+      "y": [
+       85,
+       712
+      ]
+     },
+     {
+      "pagina_pdf": 298,
+      "y": [
+       40,
+       113
+      ]
+     }
+    ]
+   },
+   "observacao": "A última frase («C’est cette opinion…») está no alto da p. 298 do PDF, antes da nota C; a camada de texto do PDF a põe no fim da nota C, mas a imagem mostra que pertence à nota B."
+  },
+  {
+   "id": "v66-1883-1",
+   "sermao": "v66",
+   "nota_no_texto": "5",
+   "origem_1883": "Notes, note C (chamada «Voir note C à la fin du volume» no rodapé da p. 62 do PDF)",
+   "pagina_1883_pdf": 298,
+   "paginas_1883_pdf": [
+    298
+   ],
+   "pagina_1883_impressa": 290,
+   "chamada_1883": {
+    "pagina_pdf": 62,
+    "pagina_impressa": 54,
+    "trecho": "ont fait tant de pénitences (1) ? Combien y en a-t-il"
+   },
+   "rodape_1883": "Voir note C à la fin du volume.",
+   "trecho_no_texto": "tant de pénitences[^5]",
+   "correspondencia": {
+    "situacao": "mesmo ponto",
+    "evidencia": "A chamada de 1883 (p. 62 do PDF, «ont fait tant de pénitences (1) ? Combien y en a-t-il») e a chamada [^5] do texto de trabalho estão no mesmo ponto («tant de pénitences[^5]»)."
+   },
+   "texto_1883": "“ L’on ne fait point de difficulté de manquer les vêpres, les instructions, le chapelet, le chemin de la croix et la prière du soir. Il en est qui ne font presque jamais de visites au Saint-Sacrement entre les offices ; qui passent le saint jour de dimanche moins bien que les autres jours. Oh ! comment osent-ils espérer le ciel ? Comment peuvent-ils croire que le bon Dieu leur fera miséricorde dans ce moment terrible, où les plus grands saints ont tremblé, eux dont la vie n’a été que bonnes œuvres, et qui, pour quelques fautes légères, ont fait tant de pénitences ? ” Le Vénérable, dans ce passage, comme en plusieurs autres de ses sermons, ne veut pas dire que l’omission de ces différentes pratiques de piété empêche absolument le salut ; mais à coup sûr elle le rend plus difficile et plus incertain.",
+   "texto_atual": "Le Saint, dans ce passage, comme en plusieurs autres de ses sermons, ne veut pas dire que l’omission de ces différentes pratiques de piété empêche absolument le salut ; mais à coup sûr elle le rend plus difficile et plus incertain.",
+   "diferencas": [
+    "só em 1883: «“ L’on ne fait point de … tant de pénitences ? ”» (105 palavras)",
+    "«Saint,» → «Vénérable,»"
+   ],
+   "decisao_proposta": "texto de 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»); a redação atual (1893) fica registrada como variante («texto_atual»)",
+   "recorte": {
+    "chamada": {
+     "pagina_pdf": 62,
+     "caixas": [
+      [
+       412,
+       147,
+       437,
+       168
+      ]
+     ]
+    },
+    "nota": [
+     {
+      "pagina_pdf": 298,
+      "y": [
+       160,
+       646
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "v66-1883-2",
+   "sermao": "v66",
+   "nota_no_texto": "7",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 63,
+   "paginas_1883_pdf": [
+    63
+   ],
+   "pagina_1883_impressa": 55,
+   "chamada_1883": {
+    "pagina_pdf": 63,
+    "pagina_impressa": 55,
+    "trecho": "des parents qui n’ont que de mauvaises raisons (1) à la bouche"
+   },
+   "rodape_1883": "Mauvais propos.",
+   "trecho_no_texto": "mauvaises raisons[^7]",
+   "correspondencia": {
+    "situacao": "mesmo ponto",
+    "evidencia": "A chamada de 1883 (p. 63 do PDF, «des parents qui n’ont que de mauvaises raisons (1) à la bouche») e a chamada [^7] do texto de trabalho estão no mesmo ponto («mauvaises raisons[^7]»)."
+   },
+   "texto_1883": "Mauvais propos.",
+   "texto_atual": "Mauvais propos.",
+   "diferencas": [],
+   "decisao_proposta": "manter: o texto atual já é o de 1883",
+   "recorte": {
+    "chamada": {
+     "pagina_pdf": 63,
+     "caixas": [
+      [
+       379,
+       548,
+       397,
+       569
+      ]
+     ]
+    },
+    "nota": "rodapé da mesma página (abaixo do fio)"
+   }
+  },
+  {
+   "id": "v69-1883-1",
+   "sermao": "v69",
+   "nota_no_texto": "1",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 106,
+   "paginas_1883_pdf": [
+    106
+   ],
+   "pagina_1883_impressa": 98,
+   "chamada_1883": {
+    "pagina_pdf": 106,
+    "pagina_impressa": 98,
+    "trecho": "la fête de sa Compassion, et enfin son Assomption (1) ; mais nous pouvons dire"
+   },
+   "trecho_no_texto": "son Assomption[^1]",
+   "correspondencia": {
+    "situacao": "mesmo ponto",
+    "evidencia": "A chamada de 1883 (p. 106 do PDF, «la fête de sa Compassion, et enfin son Assomption (1) ; mais nous pouvons dire») e a chamada [^1] do texto de trabalho estão no mesmo ponto («son Assomption[^1]»)."
+   },
+   "texto_1883": "Détail de tout cela... (Note du Vénérable.)",
+   "texto_atual": "Détail de tout cela ….    (Note du Saint)",
+   "diferencas": [
+    "«cela ….» → «cela...»",
+    "«Saint)» → «Vénérable.)»"
+   ],
+   "decisao_proposta": "texto de 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»); a redação atual (1893) fica registrada como variante («texto_atual»)",
+   "recorte": {
+    "chamada": {
+     "pagina_pdf": 106,
+     "caixas": [
+      [
+       328,
+       287,
+       353,
+       307
+      ]
+     ]
+    },
+    "nota": "rodapé da mesma página (abaixo do fio)"
+   }
+  },
+  {
+   "id": "v70-1883-1",
+   "sermao": "v70",
+   "nota_no_texto": "10",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 127,
+   "paginas_1883_pdf": [
+    127
+   ],
+   "pagina_1883_impressa": 119,
+   "chamada_1883": {
+    "pagina_pdf": 127,
+    "pagina_impressa": 119,
+    "trecho": "A l’instant le poisson creva (1). Il lui dit encore"
+   },
+   "rodape_1883": "Mourut.",
+   "trecho_no_texto": "le poisson, creva[^10]",
+   "correspondencia": {
+    "situacao": "mesmo ponto",
+    "evidencia": "A chamada de 1883 (p. 127 do PDF, «A l’instant le poisson creva (1). Il lui dit encore») e a chamada [^10] do texto de trabalho estão no mesmo ponto («le poisson, creva[^10]»)."
+   },
+   "texto_1883": "Mourut.",
+   "texto_atual": "Mourut.",
+   "diferencas": [],
+   "decisao_proposta": "manter: o texto atual já é o de 1883",
+   "recorte": {
+    "chamada": {
+     "pagina_pdf": 127,
+     "caixas": [
+      [
+       372,
+       106,
+       394,
+       127
+      ]
+     ]
+    },
+    "nota": "rodapé da mesma página (abaixo do fio)"
+   }
+  },
+  {
+   "id": "v70-1883-2",
+   "sermao": "v70",
+   "nota_no_texto": "29",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 136,
+   "paginas_1883_pdf": [
+    136
+   ],
+   "pagina_1883_impressa": 128,
+   "chamada_1883": {
+    "pagina_pdf": 136,
+    "pagina_impressa": 128,
+    "trecho": "si Dieu ne leur défendait pas de nous punir (1). Ils aimeraient mieux"
+   },
+   "trecho_no_texto": "de nous punir[^29]",
+   "correspondencia": {
+    "situacao": "mesmo ponto",
+    "evidencia": "A chamada de 1883 (p. 136 do PDF, «si Dieu ne leur défendait pas de nous punir (1). Ils aimeraient mieux») e a chamada [^29] do texto de trabalho estão no mesmo ponto («de nous punir[^29]»)."
+   },
+   "texto_1883": "Exemple d’Héliodore battu par les anges. (Note du Vénérable.)",
+   "texto_atual": "Exemple d’Héliodore battu par les anges. (Note du Saint.) Cet exemple est tiré du IIe  Livre des Machabées, chap. III.",
+   "diferencas": [
+    "«Saint.) Cet exemple est tiré du IIe Livre des Machabées, chap. III.» → «Vénérable.)»"
+   ],
+   "decisao_proposta": "texto de 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»); a redação atual (1893) fica registrada como variante («texto_atual»)",
+   "recorte": {
+    "chamada": {
+     "pagina_pdf": 136,
+     "caixas": [
+      [
+       57,
+       486,
+       79,
+       507
+      ]
+     ]
+    },
+    "nota": "rodapé da mesma página (abaixo do fio)"
+   },
+   "observacao": "A frase final do texto atual («Cet exemple est tiré du IIe Livre des Machabées, chap. III.») é acréscimo de 1893 a uma nota do Vénérable: sai da nota e fica registrada como variante, como nos precedentes de v10 (tomo 1) e v43 (tomo 2)."
+  },
+  {
+   "id": "v71-1883-1",
+   "sermao": "v71",
+   "nota_no_texto": "2",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 145,
+   "paginas_1883_pdf": [
+    145
+   ],
+   "pagina_1883_impressa": 137,
+   "chamada_1883": {
+    "pagina_pdf": 145,
+    "pagina_impressa": 137,
+    "trecho": "Il y avait dans le désert deux solitaires... (1). Voilà, M. F.,"
+   },
+   "trecho_no_texto": "deux solitaires...[^2]",
+   "correspondencia": {
+    "situacao": "mesmo ponto",
+    "evidencia": "A chamada de 1883 (p. 145 do PDF, «Il y avait dans le désert deux solitaires... (1). Voilà, M. F.,») e a chamada [^2] do texto de trabalho estão no mesmo ponto («deux solitaires...[^2]»)."
+   },
+   "texto_1883": "Ce trait est raconté dans les mêmes termes au Sermon pour le xviie dimanche après la Pentecôte, tome III, p. 217.",
+   "texto_atual": "Ce trait est raconté dans les mêmes termes au Sermon pour le XVIIe  dimanche après la Pentecôte, tome III.",
+   "diferencas": [
+    "«XVIIe» → «xviie»",
+    "«III.» → «III, p. 217.»"
+   ],
+   "decisao_proposta": "texto de 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»); a redação atual (1893) fica registrada como variante («texto_atual»)",
+   "recorte": {
+    "chamada": {
+     "pagina_pdf": 145,
+     "caixas": [
+      [
+       301,
+       487,
+       323,
+       508
+      ]
+     ]
+    },
+    "nota": "rodapé da mesma página (abaixo do fio)"
+   },
+   "observacao": "«xviie» está em versalete em 1883 (transcrito em minúsculas, como «Ps. xxx» no tomo 3). «p. 217» é a página da edição de 1883 (precedente: v52, tomo 3)."
+  },
+  {
+   "id": "v72-1883-1",
+   "sermao": "v72",
+   "nota_no_texto": "3",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 158,
+   "paginas_1883_pdf": [
+    158
+   ],
+   "pagina_1883_impressa": 150,
+   "chamada_1883": {
+    "pagina_pdf": 158,
+    "pagina_impressa": 150,
+    "trecho": "et par la charité (histoires édifiantes, p. 170) (1). Nous honorons Dieu"
+   },
+   "trecho_no_texto": "p.170)[^3]",
+   "correspondencia": {
+    "situacao": "mesmo ponto",
+    "evidencia": "A chamada de 1883 (p. 158 do PDF, «et par la charité (histoires édifiantes, p. 170) (1). Nous honorons Dieu») e a chamada [^3] do texto de trabalho estão no mesmo ponto («p.170)[^3]»)."
+   },
+   "texto_1883": "Les trois notes entre parenthèses sont du Vénérable.",
+   "texto_atual": "Les trois notes entre parenthèses sont du Saint.",
+   "diferencas": [
+    "«Saint.» → «Vénérable.»"
+   ],
+   "decisao_proposta": "texto de 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»); a redação atual (1893) fica registrada como variante («texto_atual»)",
+   "recorte": {
+    "chamada": {
+     "pagina_pdf": 158,
+     "caixas": [
+      [
+       232,
+       468,
+       254,
+       488
+      ]
+     ]
+    },
+    "nota": "rodapé da mesma página (abaixo do fio)"
+   }
+  },
+  {
+   "id": "v72-1883-2",
+   "sermao": "v72",
+   "nota_no_texto": null,
+   "origem_1883": "Notes, note A nº 3 (chamada «Voir note A, à la fin du volume» no rodapé da p. 164 do PDF)",
+   "pagina_1883_pdf": 296,
+   "paginas_1883_pdf": [
+    296
+   ],
+   "pagina_1883_impressa": 288,
+   "chamada_1883": {
+    "pagina_pdf": 164,
+    "pagina_impressa": 156,
+    "trecho": "lorsqu’on la fit toucher à un mort (1), celui-ci se leva"
+   },
+   "rodape_1883": "Voir note A, à la fin du volume.",
+   "trecho_no_texto": "à un mort , celui-ci",
+   "correspondencia": {
+    "situacao": "sem correspondente no texto de trabalho",
+    "evidencia": "1883 imprime a chamada depois de «un mort» (p. 164 do PDF), com o rodapé «Voir note A, à la fin du volume.»; no texto de trabalho há o espaço solto «un mort , celui-ci» (item v72-n001 do levantamento) e nenhuma nota de v72 corresponde. O rodapé remete à nota A sem número; a parte da nota A que trata do mesmo fato (a cruz que ressuscita um morto) é o nº 3, cuja citação é de v64 (p. 17)."
+   },
+   "texto_1883": null,
+   "texto_atual": null,
+   "diferencas": [],
+   "decisao_proposta": "decidido pelo responsável (14/12/2026, V20; era a dúvida 1): acrescentar a nota com o texto da nota A nº 3, a que remete o rodapé de 1883 «Voir note A, à la fin du volume.», como nos tomos 1 a 3; o rodapé fica registrado («rodape_1883»)",
+   "recorte": {
+    "chamada": {
+     "pagina_pdf": 164,
+     "caixas": [
+      [
+       410,
+       567,
+       432,
+       588
+      ]
+     ]
+    },
+    "nota": [
+     {
+      "pagina_pdf": 296,
+      "y": [
+       320,
+       716
+      ]
+     }
+    ]
+   },
+   "observacao": "Com a inclusão, a chamada v72-n001 fica resolvida.",
+   "inclusao_proposta": {
+    "trecho_no_texto": "à un mort , celui-ci",
+    "trecho_com_a_chamada": "à un mort[^+], celui-ci",
+    "texto_da_nota": "“ Afin de distinguer quelle était la croix du Sauveur, on apporta un mort, qui étant mis sur les deux premières croix, ne ressuscita point ; mais lorsqu’on l’eut déposé sur la troisième, le mort se leva et se mit à marcher. ” La plupart des historiens, Eusèbe, Théodoret, Rufin, Socrate, Sozomène, Théophane rapportaient que saint Macaire, évêque de Jérusalem, fit apporter les trois croix chez une dame de qualité qui était à l’agonie. Sa guérison subite indiqua quelle était la croix du Sauveur. Suivant saint Paulin et Sulpice Sévère, ce ne fut point seulement la guérison d’une mourante, mais la résurrection d’un mort qui servit de témoignage à la vraie croix.",
+    "explicacao": "texto da nota A nº 3 (V20, opção (a) da dúvida 1); a chamada ocupa o espaço solto antes da vírgula (v72-n001)"
+   }
+  },
+  {
+   "id": "v72-1883-3",
+   "sermao": "v72",
+   "nota_no_texto": "13",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 167,
+   "paginas_1883_pdf": [
+    167
+   ],
+   "pagina_1883_impressa": 159,
+   "chamada_1883": {
+    "pagina_pdf": 167,
+    "pagina_impressa": 159,
+    "trecho": "Saint Jean Damascène, alors patriarche d’Alexandrie, etc... (1). Ce miracle"
+   },
+   "trecho_no_texto": "etc... [^13]",
+   "correspondencia": {
+    "situacao": "mesmo ponto",
+    "evidencia": "A chamada de 1883 (p. 167 do PDF, «Saint Jean Damascène, alors patriarche d’Alexandrie, etc... (1). Ce miracle») e a chamada [^13] do texto de trabalho estão no mesmo ponto («etc... [^13]»)."
+   },
+   "texto_1883": "Trait raconté dans le sermon pour la fête de la Nativité, p. 88.",
+   "texto_atual": "Trait raconté dans le sermon pour la fête de la Nativité.",
+   "diferencas": [
+    "«Nativité.» → «Nativité, p. 88.»"
+   ],
+   "decisao_proposta": "texto de 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»); a redação atual (1893) fica registrada como variante («texto_atual»)",
+   "recorte": {
+    "chamada": {
+     "pagina_pdf": 167,
+     "caixas": [
+      [
+       353,
+       348,
+       372,
+       369
+      ],
+      [
+       410,
+       551,
+       432,
+       572
+      ]
+     ]
+    },
+    "nota": "rodapé da mesma página (abaixo do fio)"
+   },
+   "observacao": "A camada de texto do PDF lê «p. 83»; a imagem mostra «p. 88». A leitura «p. 88», confirmada na imagem, é a que vale (V20)."
+  },
+  {
+   "id": "v72-1883-4",
+   "sermao": "v72",
+   "nota_no_texto": "14",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 167,
+   "paginas_1883_pdf": [
+    167
+   ],
+   "pagina_1883_impressa": 159,
+   "chamada_1883": {
+    "pagina_pdf": 167,
+    "pagina_impressa": 159,
+    "trecho": "Voyez ce qui arriva à Bogoris, roi des Bulgares..... (2). Voyez encore"
+   },
+   "trecho_no_texto": "Bulgares….[^14]",
+   "correspondencia": {
+    "situacao": "mesmo ponto",
+    "evidencia": "A chamada de 1883 (p. 167 do PDF, «Voyez ce qui arriva à Bogoris, roi des Bulgares..... (2). Voyez encore») e a chamada [^14] do texto de trabalho estão no mesmo ponto («Bulgares….[^14]»)."
+   },
+   "texto_1883": "Trait rapporté dans un des sermons précédents.",
+   "texto_atual": "Trait rapporté dans le sermon Sur le jugement dernier, t. I.",
+   "diferencas": [
+    "«le sermon Sur le jugement dernier, t. I.» → «un des sermons précédents.»"
+   ],
+   "decisao_proposta": "texto de 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»); a redação atual (1893) fica registrada como variante («texto_atual»)",
+   "recorte": {
+    "chamada": {
+     "pagina_pdf": 167,
+     "caixas": [
+      [
+       353,
+       348,
+       372,
+       369
+      ],
+      [
+       410,
+       551,
+       432,
+       572
+      ]
+     ]
+    },
+    "nota": "rodapé da mesma página (abaixo do fio)"
+   },
+   "observacao": "1893 substituiu «un des sermons précédents» por «le sermon Sur le jugement dernier, t. I»: segue 1883; a forma de 1893 fica como variante."
+  },
+  {
+   "id": "v73-1883-1",
+   "sermao": "v73",
+   "nota_no_texto": null,
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 174,
+   "paginas_1883_pdf": [
+    174
+   ],
+   "pagina_1883_impressa": 166,
+   "chamada_1883": {
+    "pagina_pdf": 174,
+    "pagina_impressa": 166,
+    "trecho": "et d’épargner son peuple qui était innocent (1). Hélas ! M. F.,"
+   },
+   "trecho_no_texto": "qui était innocent .",
+   "correspondencia": {
+    "situacao": "sem correspondente no texto de trabalho",
+    "evidencia": "1883 imprime a chamada depois de «innocent» (p. 174 do PDF); no texto de trabalho há, no mesmo ponto, o espaço solto «innocent .», e nenhuma nota de v73 tem este texto."
+   },
+   "texto_1883": "Voyez encore la pénitence de sainte Madeleine, peut-être que cela attendrira un peu vos cœurs. (Note du Vénérable.)",
+   "texto_atual": null,
+   "diferencas": [],
+   "decisao_proposta": "proposta de inclusão (V3): acrescentar a nota de 1883, com a chamada no lugar do espaço solto",
+   "recorte": {
+    "chamada": {
+     "pagina_pdf": 174,
+     "caixas": [
+      [
+       307,
+       45,
+       330,
+       66
+      ]
+     ]
+    },
+    "nota": "rodapé da mesma página (abaixo do fio)"
+   },
+   "inclusao_proposta": {
+    "trecho_no_texto": "qui était innocent .",
+    "trecho_com_a_chamada": "qui était innocent[^+].",
+    "texto_da_nota": "Voyez encore la pénitence de sainte Madeleine, peut-être que cela attendrira un peu vos cœurs. (Note du Vénérable.)",
+    "explicacao": "a chamada ocupa o espaço solto antes do ponto"
+   }
+  },
+  {
+   "id": "v73-1883-2",
+   "sermao": "v73",
+   "nota_no_texto": "7",
+   "origem_1883": "Notes, note J nº 1 (chamada «Voir la note J à la fin du volume» no rodapé da p. 176 do PDF)",
+   "pagina_1883_pdf": 299,
+   "paginas_1883_pdf": [
+    299
+   ],
+   "pagina_1883_impressa": 291,
+   "chamada_1883": {
+    "pagina_pdf": 176,
+    "pagina_impressa": 168,
+    "trecho": "quel sera donc notre sort (1) !... »"
+   },
+   "rodape_1883": "Voir la note J à la fin du volume.",
+   "trecho_no_texto": "notre sort[^7]",
+   "correspondencia": {
+    "situacao": "mesmo ponto",
+    "evidencia": "A chamada de 1883 (p. 176 do PDF, «quel sera donc notre sort (1) !... »») e a chamada [^7] do texto de trabalho estão no mesmo ponto («notre sort[^7]»)."
+   },
+   "texto_1883": "Récit de la mort de sainte Thérèse. Les détails que le Vénérable met dans le récit de cette mort semblent peu authentiques, et sont très différents de ceux que cite le R. P. Bouix dans son édition des œuvres de la Sainte (tom. II, p. 506 et suiv.). La mort de sainte Thérèse, loin d’être agitée par d’indicibles terreurs, fut remarquablement douce. Elle mourut, d’après les actes de sa canonisation, plutôt par suite d’une extase d’amour que par défaillance de nature.",
+   "texto_atual": "Les détails que le Saint met dans le récit de cette mort semblent peu authentiques et sont très différents de ceux que cite le R. P. Bouix dans son édition des œuvres de la Sainte (tom. II p. 506 et suiv.). La mort de sainte Thérèse, loin d’être agitée par d’indicibles terreurs, fut remarquablement douce. Elle mourut, d’après les actes de sa canonisation, plutôt par suite d’une extase d’amour que par défaillance de nature. Le Saint dit lui-même, dans son sermon Sur la mort du juste, t. III : “ Sainte, Thérèse, ayant apparu toute brillante de gloire à une religieuse de son ordre, elle l’assura que Notre-seigneur était présent à sa mort, et avait conduit son âme au ciel. ”",
+   "diferencas": [
+    "só em 1883: «Récit de la mort de sainte Thérèse.»",
+    "«Saint» → «Vénérable»",
+    "«authentiques» → «authentiques,»",
+    "«II» → «II,»",
+    "só no texto atual (1893): «Le Saint dit lui-même, dans son … son âme au ciel. ”» (47 palavras)"
+   ],
+   "decisao_proposta": "texto de 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»); a redação atual (1893) fica registrada como variante («texto_atual»)",
+   "recorte": {
+    "chamada": {
+     "pagina_pdf": 176,
+     "caixas": [
+      [
+       382,
+       427,
+       432,
+       448
+      ]
+     ]
+    },
+    "nota": [
+     {
+      "pagina_pdf": 299,
+      "y": [
+       95,
+       452
+      ]
+     }
+    ]
+   },
+   "observacao": "«Récit de la mort de sainte Thérèse.» ocupa em 1883 o lugar da citação (como «Litanies du saint Nom de Jésus.» na nota D nº 4 do tomo 1). «très-différents» de 1883 sem hífen, como «très-difficile» (tomo 1, v04) e «très-spéciale» (tomo 2, v30). A frase final do texto atual («Le Saint dit lui-même, dans son sermon Sur la mort du juste…») é acréscimo de 1893: sai da nota e fica registrada como variante."
+  },
+  {
+   "id": "v73-1883-3",
+   "sermao": "v73",
+   "nota_no_texto": "12",
+   "origem_1883": "Notes, note J nº 2 (chamada «Voir note J à la fin du volume» no rodapé da p. 184 do PDF)",
+   "pagina_1883_pdf": 299,
+   "paginas_1883_pdf": [
+    299,
+    300
+   ],
+   "pagina_1883_impressa": 291,
+   "chamada_1883": {
+    "pagina_pdf": 184,
+    "pagina_impressa": 176,
+    "trecho": "l’on peut gagner quatorze indulgences plénières en faisant le chemin de la croix (1). On le fait"
+   },
+   "rodape_1883": "Voir note J à la fin du volume.",
+   "trecho_no_texto": "chemin de la croix[^12]",
+   "correspondencia": {
+    "situacao": "mesmo ponto",
+    "evidencia": "A chamada de 1883 (p. 184 do PDF, «l’on peut gagner quatorze indulgences plénières en faisant le chemin de la croix (1). On le fait») e a chamada [^12] do texto de trabalho estão no mesmo ponto («chemin de la croix[^12]»)."
+   },
+   "texto_1883": "“ L’on peut gagner quatorze indulgences plénières en faisant le chemin de la croix. ” La S. Congrégation des Rites, dans les Avis à observer pour l’exercice du chemin de la croix (1742), défend aux catéchistes, aux prédicateurs de spécifier quelles sont les indulgences qui peuvent se gagner en faisant le chemin de la croix. Ce que l’on peut dire, c’est qu’elles sont très nombreuses, et qu’en visitant dévotement le chemin de la croix, on peut gagner toutes les indulgences accordées par les Souverains Pontifes aux fidèles qui visitent personnellement les Saints Lieux de Jérusalem. [Recueil de Prières et d’Œuvres Pies auxquelles les Souverains Pontifes ont attaché des Indulgences, par Mgr Prinzivalli (13e édition).]",
+   "texto_atual": "La S. Congrégation des Rites, dans les Avis à observer pour l’exercice du chemin de la Croix (l742), défend aux catéchistes, aux prédicateurs de spécifier quelles sont les indulgences qui peuvent se gagner en faisant le chemin de la croix. Ce que l’on peut dire, c’est qu’elles sont très nombreuses, et qu’en visitant dévotement le chemin de la croix, on peut gagner toutes les indulgences accordées par les Souverains Pontifes aux fidèles qui visitent personnellement les Saints Lieux de Jérusalem. [Recueil de Prières et d’œuvres Pies auxquelles les Souverains Pontifes ont attaché des indulgences, par Mgr PRINZIVALLI (13e édition).]",
+   "diferencas": [
+    "só em 1883: «“ L’on peut gagner quatorze indulgences … chemin de la croix. ”» (15 palavras)",
+    "«Croix (l742),» → «croix (1742),»",
+    "«d’œuvres» → «d’Œuvres»",
+    "«indulgences,» → «Indulgences,»",
+    "«PRINZIVALLI» → «Prinzivalli»"
+   ],
+   "decisao_proposta": "texto de 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»); a redação atual (1893) fica registrada como variante («texto_atual»)",
+   "recorte": {
+    "chamada": {
+     "pagina_pdf": 184,
+     "caixas": [
+      [
+       374,
+       166,
+       433,
+       187
+      ],
+      [
+       285,
+       186,
+       318,
+       207
+      ]
+     ]
+    },
+    "nota": [
+     {
+      "pagina_pdf": 299,
+      "y": [
+       478,
+       717
+      ]
+     },
+     {
+      "pagina_pdf": 300,
+      "y": [
+       40,
+       222
+      ]
+     }
+    ]
+   },
+   "observacao": "A nota J nº 2 indica «Page 178», mas cita o trecho da p. 176 impressa (p. 184 do PDF), onde está a chamada «Voir note J»: a correspondência vem da chamada e da citação, não do número da página. «très-nombreuses» sem hífen (precedente acima); «Prinzivalli» em versalete em 1883."
+  },
+  {
+   "id": "v73-1883-4",
+   "sermao": "v73",
+   "nota_no_texto": "13",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 184,
+   "paginas_1883_pdf": [
+    184
+   ],
+   "pagina_1883_impressa": 176,
+   "chamada_1883": {
+    "pagina_pdf": 184,
+    "pagina_impressa": 176,
+    "trecho": "On le fait de plusieurs manières (2)... Oh ! que vous êtes"
+   },
+   "trecho_no_texto": "plusieurs manières[^13]",
+   "correspondencia": {
+    "situacao": "mesmo ponto",
+    "evidencia": "A chamada de 1883 (p. 184 do PDF, «On le fait de plusieurs manières (2)... Oh ! que vous êtes») e a chamada [^13] do texto de trabalho estão no mesmo ponto («plusieurs manières[^13]»)."
+   },
+   "texto_1883": "Ici, une note marginale du vénérable, malheureusement effacée.",
+   "texto_atual": "Ici, une note marginale du Saint, malheureusement effacée.",
+   "diferencas": [
+    "«Saint,» → «vénérable,»"
+   ],
+   "decisao_proposta": "texto de 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»); a redação atual (1893) fica registrada como variante («texto_atual»)",
+   "recorte": {
+    "chamada": {
+     "pagina_pdf": 184,
+     "caixas": [
+      [
+       374,
+       166,
+       433,
+       187
+      ],
+      [
+       285,
+       186,
+       318,
+       207
+      ]
+     ]
+    },
+    "nota": "rodapé da mesma página (abaixo do fio)"
+   },
+   "observacao": "«vénérable» em minúscula, como impresso."
+  },
+  {
+   "id": "v73-1883-5",
+   "sermao": "v73",
+   "nota_no_texto": "16",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 185,
+   "paginas_1883_pdf": [
+    185
+   ],
+   "pagina_1883_impressa": 177,
+   "chamada_1883": {
+    "pagina_pdf": 185,
+    "pagina_impressa": 177,
+    "trecho": "des délices que le langage humain ne peut exprimer (1). »"
+   },
+   "trecho_no_texto": "ne peut exprimer[^16]",
+   "correspondencia": {
+    "situacao": "mesmo ponto",
+    "evidencia": "A chamada de 1883 (p. 185 do PDF, «des délices que le langage humain ne peut exprimer (1). »») e a chamada [^16] do texto de trabalho estão no mesmo ponto («ne peut exprimer[^16]»)."
+   },
+   "texto_1883": "Voyez Fleury, t. XI, an. 877. (Note du Vénérable.)",
+   "texto_atual": "Voyez Fleury, t. VII, an. 877.          (Note du Saint.)",
+   "diferencas": [
+    "«VII,» → «XI,»",
+    "«Saint.)» → «Vénérable.)»"
+   ],
+   "decisao_proposta": "texto de 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»); a redação atual (1893) fica registrada como variante («texto_atual»)",
+   "recorte": {
+    "chamada": {
+     "pagina_pdf": 185,
+     "caixas": [
+      [
+       62,
+       627,
+       85,
+       647
+      ]
+     ]
+    },
+    "nota": "rodapé da mesma página (abaixo do fio)"
+   },
+   "observacao": "1883 «t. XI», texto atual «t. VII»: segue 1883; não se decide qual tomo está certo, porque a obra de Fleury não foi consultada (mesmo critério de V9)."
+  },
+  {
+   "id": "v74-1883-1",
+   "sermao": "v74",
+   "nota_no_texto": "9",
+   "origem_1883": "Notes, note K (chamada «Voir note K à la fin du volume» no rodapé da p. 194 do PDF)",
+   "pagina_1883_pdf": 300,
+   "paginas_1883_pdf": [
+    300,
+    301
+   ],
+   "pagina_1883_impressa": 292,
+   "chamada_1883": {
+    "pagina_pdf": 194,
+    "pagina_impressa": 186,
+    "trecho": "que le mystère de l’Incarnation (1). Arrêtons-nous là"
+   },
+   "rodape_1883": "Voir note K à la fin du volume.",
+   "trecho_no_texto": "mystère de l’Incarnation[^9]",
+   "correspondencia": {
+    "situacao": "mesmo ponto",
+    "evidencia": "A chamada de 1883 (p. 194 do PDF, «que le mystère de l’Incarnation (1). Arrêtons-nous là») e a chamada [^9] do texto de trabalho estão no mesmo ponto («mystère de l’Incarnation[^9]»)."
+   },
+   "texto_1883": "“ Il nous est aussi nécessaire de croire cette vérité (du purgatoire), pour être sauvés, que le mystère de l’Incarnation. ” S’il s’agit de la nécessité de moyen, c’est-à-dire de la condition absolue pour être sauvé, la connaissance du mystère de l’Incarnation est plus nécessaire que celle du purgatoire. Un infidèle qui n’aura pas eu le temps d’apprendre d’autres mystères que celui d’un Dieu unique, d’un Dieu incarné, d’un Dieu sauveur, pourra être justifié sans connaître l’existence du purgatoire. S’il s’agit de la nécessité de précepte, c’est-à-dire de la nécessité de soumettre son esprit aux vérités de foi, enseignées par l’Église, il est aussi nécessaire de croire à l’existence du purgatoire que de croire au mystère de l’Incarnation. Le chrétien qui refuserait l’assentiment de sa raison dans l’un et l’autre cas, commettrait un péché mortel d’infidélité, et sortirait de la voie du salut.",
+   "texto_atual": "S’il s’agit de la nécessité de moyen, c’est-à-dire de la condition absolue pour être sauvé, la connaissance du mystère de l’Incarnation est plus nécessaire que celle du purgatoire. Un infidèle qui n’aura pas eu le temps d’apprendre d’autre mystère que celui d’un Dieu unique, d’un Dieu incarné, d’un Dieu sauveur, pourra être justifié sans connaître l’existence du purgatoire. S’il s’agit de la nécessité de précepte, c’est-à-dire de la nécessité de soumettre son esprit aux vérités de foi enseignées par l’Église, il est aussi nécessaire de croire à l’existence du purgatoire que de croire an mystère de l’Incarnation. Le chrétien qui refuserait l’assentiment de sa raison dans l’un et l’autre cas commettrait un péché mortel d’infidélité, et sortirait de la voie du salut.",
+   "diferencas": [
+    "só em 1883: «“ Il nous est aussi nécessaire … le mystère de l’Incarnation. ”» (21 palavras)",
+    "«d’autre mystère» → «d’autres mystères»",
+    "«foi» → «foi,»",
+    "«an» → «au»",
+    "«cas» → «cas,»"
+   ],
+   "decisao_proposta": "texto de 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»); a redação atual (1893) fica registrada como variante («texto_atual»)",
+   "recorte": {
+    "chamada": {
+     "pagina_pdf": 194,
+     "caixas": [
+      [
+       180,
+       466,
+       203,
+       487
+      ]
+     ]
+    },
+    "nota": [
+     {
+      "pagina_pdf": 300,
+      "y": [
+       260,
+       712
+      ]
+     },
+     {
+      "pagina_pdf": 301,
+      "y": [
+       40,
+       115
+      ]
+     }
+    ]
+   },
+   "observacao": "Inclui as duas diferenças achadas na 1C2-08 («an mystère» → «au mystère»; «de foi enseignées» → «de foi, enseignées»). A nota 9 foi completada na 1C2-06 (V17) com o trecho que estava no corpo."
+  },
+  {
+   "id": "v74-1883-2",
+   "sermao": "v74",
+   "nota_no_texto": "13",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 202,
+   "paginas_1883_pdf": [
+    202
+   ],
+   "pagina_1883_impressa": 194,
+   "chamada_1883": {
+    "pagina_pdf": 202,
+    "pagina_impressa": 194,
+    "trecho": "puisque Dieu a mis leur délivrance entre nos mains (1)."
+   },
+   "trecho_no_texto": "entre nos mains[^13]",
+   "correspondencia": {
+    "situacao": "mesmo ponto",
+    "evidencia": "A chamada de 1883 (p. 202 do PDF, «puisque Dieu a mis leur délivrance entre nos mains (1).») e a chamada [^13] do texto de trabalho estão no mesmo ponto («entre nos mains[^13]»)."
+   },
+   "texto_1883": "La seconde partie de ce Sermon étant à peu près identique à celle du précédent, nous croyons inutile de la reproduire.",
+   "texto_atual": "La seconde partie de ce Sermon étant à peu près identique à celle du précédent, nous croyons inutile de la reproduire.",
+   "diferencas": [],
+   "decisao_proposta": "manter: o texto atual já é o de 1883",
+   "recorte": {
+    "chamada": {
+     "pagina_pdf": 202,
+     "caixas": [
+      [
+       371,
+       649,
+       396,
+       669
+      ]
+     ]
+    },
+    "nota": "rodapé da mesma página (abaixo do fio)"
+   },
+   "observacao": "A imagem mostra «nons croyons» (aparentemente «u» virado); se for erro de composição, a regra V5 dá «nous», que é o texto atual. O resultado é o mesmo nas duas leituras."
+  },
+  {
+   "id": "v75-1883-1",
+   "sermao": "v75",
+   "nota_no_texto": "2",
+   "origem_1883": "Notes, note L (chamada «Voir note L, à la fin du volume» no rodapé da p. 205 do PDF)",
+   "pagina_1883_pdf": 301,
+   "paginas_1883_pdf": [
+    301,
+    302
+   ],
+   "pagina_1883_impressa": 293,
+   "chamada_1883": {
+    "pagina_pdf": 205,
+    "pagina_impressa": 197,
+    "trecho": "Le saint roi David disait en se couchant (1) : « Ah ! Seigneur"
+   },
+   "rodape_1883": "Voir note L, à la fin du volume.",
+   "trecho_no_texto": "à souffrir[^2]",
+   "correspondencia": {
+    "situacao": "chamada em outro ponto",
+    "evidencia": "O texto da nota 2 é o comentário da nota L, frase por frase, sem a citação. A nota L indica «Page 197» (p. 205 do PDF) e cita a fala de Elias que, no texto de trabalho, termina em «à souffrir[^2]». Em 1883 a única chamada da nota L nesta página está algumas linhas abaixo, em «en se couchant (1)»."
+   },
+   "texto_1883": "“ Élie, fuyant la colère de la reine Jézabel, alla se cacher dans une caverne ; là, accablé d’ennuis et de misères, il s’adressa à Dieu en lui disant : “ Mon Dieu, pourquoi me laissez-vous souffrir si longtemps ? Vous avez bien retiré mes pères de ce monde, retirez-moi aussi, puisque, séparé de vous, l’on ne fait que souffrir. ” Le Seigneur lui répondit : “ Il te reste encore bien des années à souffrir. ” Il y a quelques inexactitudes de détails dans ce récit. Le voilà dans toute sa vérité biblique : Le prophète Élie, fuyant la colère de Jézabel, s’avança dans le désert, et marcha tout un jour. Le soir, il s’assit sous un genévrier, et demanda la mort en disant : “ C’est assez, ô mon Dieu, enlevez-moi la vie ; je ne suis pas meilleur que mes pères. ” Puis il s’étendit et dormit à l’ombre du genévrier. Et voici que l’ange du Seigneur le toucha et lui dit : “ Levez-vous et mangez. ” Le prophète ouvrit les yeux et vit auprès de sa tête un pain cuit sous la cendre et un vase d’eau. Il mangea et but, et s’endormit de nouveau. L’ange revint une seconde fois, le réveilla et lui dit : “ Levez-vous et mangez, car il vous reste un long chemin à parcourir. ”",
+   "texto_atual": "Il y a quelques inexactitudes de détails dans ce récit. Le voilà dans toute sa vérité biblique : Le prophète Élie, fuyant la colère de Jézabel, s’avança dans le désert, et marcha tout un jour. Le soir, il s’assit sous un genévrier, et demanda la mort en disant: “ C’est assez, ô mon Dieu, enlevez-moi la vie ; je ne suis pas meilleur que mes pères. ” Puis il s’étendit et dormit à l’ombre du genévrier. Et voici que l’ange du Seigneur le toucha et lui dit : “ Levez-vous et mangez. ” Le prophète ouvrit les yeux et vit auprès de sa tête un pain cuit sous la cendre et un vase d’eau. Il mangea et but, et s’endormit de nouveau. L’ange revint une seconde fois, le réveilla et lui dit: “ Levez-vous et mangez, car il vous reste un long chemin à parcourir. ”",
+   "diferencas": [
+    "só em 1883: «“ Élie, fuyant la colère de … des années à souffrir. ”» (77 palavras)",
+    "«disant:» → «disant :»",
+    "«dit:» → «dit :»"
+   ],
+   "decisao_proposta": "texto de 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»); a redação atual (1893) fica registrada como variante («texto_atual»)",
+   "recorte": {
+    "chamada": {
+     "pagina_pdf": 205,
+     "caixas": [
+      [
+       140,
+       387,
+       156,
+       408
+      ]
+     ]
+    },
+    "nota": [
+     {
+      "pagina_pdf": 301,
+      "y": [
+       140,
+       717
+      ]
+     },
+     {
+      "pagina_pdf": 302,
+      "y": [
+       40,
+       114
+      ]
+     }
+    ]
+   },
+   "observacao": "A primeira parte da nota L não tem número em 1883 (só a segunda tem «Nº 2»). As aspas da citação são as de 1883: a fala de Deus e a resposta ficam entre aspas dentro da citação. Posição da chamada: 1C2-11."
+  },
+  {
+   "id": "v75-1883-2",
+   "sermao": "v75",
+   "nota_no_texto": null,
+   "origem_1883": "Notes, note L nº 2 (chamada «Voir note L, à la fin du volume» no rodapé da p. 205 do PDF)",
+   "pagina_1883_pdf": 302,
+   "paginas_1883_pdf": [
+    302
+   ],
+   "pagina_1883_impressa": 294,
+   "chamada_1883": {
+    "pagina_pdf": 205,
+    "pagina_impressa": 197,
+    "trecho": "Le saint roi David disait en se couchant (1) : « Ah ! Seigneur"
+   },
+   "rodape_1883": "Voir note L, à la fin du volume.",
+   "trecho_no_texto": "voler vers vous[^3]",
+   "correspondencia": {
+    "situacao": "sem nota própria no texto de trabalho; correspondência provável, não demonstrada, com a nota 3 (redação diferente)",
+    "evidencia": "A nota L nº 2 trata das palavras que o sermão atribui a Davi «quelques lignes plus bas» da história de Elias (mesma página 197); no texto de trabalho, a nota 3 está no fim dessas palavras de Davi («pour voler vers vous[^3]»), logo depois da nota 2 (= nota L), e também diz que as palavras não estão (todas) num só salmo. A redação de 1893 é outra (psaumes 119 e 54). A correspondência vem do lugar e do assunto, não do texto: por decisão do responsável (V20), as duas ficam como unidades documentais distintas."
+   },
+   "texto_1883": "Quelques lignes plus bas, le Vénérable attribue à David des paroles qui ne se trouvent pas toutes au psaume 54e ; mais il fait allusion à d’autres passages disséminés dans les psaumes.",
+   "texto_atual": null,
+   "diferencas": [],
+   "decisao_proposta": "decidido pelo responsável (14/12/2026, V20; era a dúvida 2): a nota 3 fica como está, com a redação atual; a nota L nº 2 entra como nota independente, com a redação de 1883, no mesmo ponto, logo depois da nota 3; a correspondência entre as duas continua registrada como provável, sem as declarar a mesma nota",
+   "recorte": {
+    "chamada": {
+     "pagina_pdf": 205,
+     "caixas": [
+      [
+       140,
+       387,
+       156,
+       408
+      ]
+     ]
+    },
+    "nota": [
+     {
+      "pagina_pdf": 302,
+      "y": [
+       128,
+       254
+      ]
+     }
+    ]
+   },
+   "observacao": "«54e» como impresso.",
+   "inclusao_proposta": {
+    "trecho_no_texto": "voler vers vous[^3]",
+    "trecho_com_a_chamada": "voler vers vous[^3][^+]",
+    "texto_da_nota": "Quelques lignes plus bas, le Vénérable attribue à David des paroles qui ne se trouvent pas toutes au psaume 54e ; mais il fait allusion à d’autres passages disséminés dans les psaumes.",
+    "explicacao": "chamada própria logo depois da nota 3, no mesmo ponto (V20); a nota 3 não muda"
+   },
+   "correspondencia_provavel": {
+    "nota_no_texto": "3",
+    "texto": "Ces paroles ne se trouvent pas textuellement dans les psaumes de David: une partie est tirée du psaume 119, une autre du psaume 54.",
+    "diferencas": [
+     "«Ces» → «Quelques lignes plus bas, le Vénérable attribue à David des»",
+     "só em 1883: «qui»",
+     "«textuellement» → «toutes au psaume 54e ; mais il fait allusion à d’autres passages disséminés»",
+     "«psaumes de David: une partie est … une autre du psaume 54.» (15 palavras) → «psaumes.»"
+    ],
+    "decisao": "mantida como está, com a redação atual (V20); não é declarada a mesma nota que a L nº 2"
+   }
+  },
+  {
+   "id": "v75-1883-3",
+   "sermao": "v75",
+   "nota_no_texto": "7",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 206,
+   "paginas_1883_pdf": [
+    206
+   ],
+   "pagina_1883_impressa": 198,
+   "chamada_1883": {
+    "pagina_pdf": 206,
+    "pagina_impressa": 198,
+    "trecho": "d’avoir pour Patron un si grand saint (1), dont toute l’occupation"
+   },
+   "rodape_1883": "Saint Sixte, pape et martyr, comme on le verra plus loin.",
+   "trecho_no_texto": "si grand saint[^7]",
+   "correspondencia": {
+    "situacao": "mesmo ponto",
+    "evidencia": "A chamada de 1883 (p. 206 do PDF, «d’avoir pour Patron un si grand saint (1), dont toute l’occupation») e a chamada [^7] do texto de trabalho estão no mesmo ponto («si grand saint[^7]»)."
+   },
+   "texto_1883": "Saint Sixte, pape et martyr, comme on le verra plus loin.",
+   "texto_atual": "Saint Sixte, pape et martyr, comme on le verra plus loin.",
+   "diferencas": [],
+   "decisao_proposta": "manter: o texto atual já é o de 1883",
+   "recorte": {
+    "chamada": {
+     "pagina_pdf": 206,
+     "caixas": [
+      [
+       136,
+       430,
+       160,
+       450
+      ]
+     ]
+    },
+    "nota": "rodapé da mesma página (abaixo do fio)"
+   }
+  },
+  {
+   "id": "v75-1883-4",
+   "sermao": "v75",
+   "nota_no_texto": "13",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 217,
+   "paginas_1883_pdf": [
+    217
+   ],
+   "pagina_1883_impressa": 209,
+   "chamada_1883": {
+    "pagina_pdf": 217,
+    "pagina_impressa": 209,
+    "trecho": "les belles actions que vous avez faites, en laissant courir (1) vos enfants"
+   },
+   "rodape_1883": "Aller dans les fêtes.",
+   "trecho_no_texto": "laissant courir[^13]",
+   "correspondencia": {
+    "situacao": "mesmo ponto",
+    "evidencia": "A chamada de 1883 (p. 217 do PDF, «les belles actions que vous avez faites, en laissant courir (1) vos enfants») e a chamada [^13] do texto de trabalho estão no mesmo ponto («laissant courir[^13]»)."
+   },
+   "texto_1883": "Aller dans les fêtes.",
+   "texto_atual": "Aller dans les fêtes.",
+   "diferencas": [],
+   "decisao_proposta": "manter: o texto atual já é o de 1883",
+   "recorte": {
+    "chamada": {
+     "pagina_pdf": 217,
+     "caixas": [
+      [
+       278,
+       228,
+       295,
+       248
+      ]
+     ]
+    },
+    "nota": "rodapé da mesma página (abaixo do fio)"
+   }
+  },
+  {
+   "id": "v77-1883-1",
+   "sermao": "v77",
+   "nota_no_texto": "2",
+   "origem_1883": "Notes, note N (chamada «Voir note N à la fin du volume» no rodapé da p. 245 do PDF)",
+   "pagina_1883_pdf": 302,
+   "paginas_1883_pdf": [
+    302
+   ],
+   "pagina_1883_impressa": 294,
+   "chamada_1883": {
+    "pagina_pdf": 245,
+    "pagina_impressa": 237,
+    "trecho": "jusqu’à la consommation des siècles. Elle (1) est une, sainte"
+   },
+   "rodape_1883": "Voir note N à la fin du volume.",
+   "trecho_no_texto": "Elle[^2]",
+   "correspondencia": {
+    "situacao": "mesmo ponto",
+    "evidencia": "A chamada de 1883 (p. 245 do PDF, «jusqu’à la consommation des siècles. Elle (1) est une, sainte») e a chamada [^2] do texto de trabalho estão no mesmo ponto («Elle[^2]»)."
+   },
+   "texto_1883": "“ Jésus nous a promis que sa religion se conserverait parmi nous sans être interrompue jusqu’à la consommation des siècles. Elle est une, sainte, catholique, apostolique et romaine. ” Le Vénérable passe sans transition de la religion de Jésus-Christ à son Église, et attribue à la religion les marques de la véritable Église de Jésus-Christ.",
+   "texto_atual": "Le Saint passe sans transition de la religion de Jésus-Christ à son Église, et attribue à la religion les marques de la véritable Eglise de Jésus-Christ.",
+   "diferencas": [
+    "só em 1883: «“ Jésus nous a promis que … catholique, apostolique et romaine. ”» (29 palavras)",
+    "«Saint» → «Vénérable»",
+    "«Eglise» → «Église»"
+   ],
+   "decisao_proposta": "texto de 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»); a redação atual (1893) fica registrada como variante («texto_atual»)",
+   "recorte": {
+    "chamada": {
+     "pagina_pdf": 245,
+     "caixas": [
+      [
+       116,
+       271,
+       134,
+       292
+      ]
+     ]
+    },
+    "nota": [
+     {
+      "pagina_pdf": 302,
+      "y": [
+       285,
+       546
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "v77-1883-2",
+   "sermao": "v77",
+   "nota_no_texto": "5",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 250,
+   "paginas_1883_pdf": [
+    250
+   ],
+   "pagina_1883_impressa": 242,
+   "chamada_1883": {
+    "pagina_pdf": 250,
+    "pagina_impressa": 242,
+    "trecho": "et de ce nombre fut un bon vieillard nommé Eléazar (1)."
+   },
+   "trecho_no_texto": "nommé Éléazar[^5]",
+   "correspondencia": {
+    "situacao": "mesmo ponto",
+    "evidencia": "A chamada de 1883 (p. 250 do PDF, «et de ce nombre fut un bon vieillard nommé Eléazar (1).») e a chamada [^5] do texto de trabalho estão no mesmo ponto («nommé Éléazar[^5]»)."
+   },
+   "texto_1883": "Trait raconté dans les mêmes termes au Sermon sur le Martyre des Machabées, p. 44.",
+   "texto_atual": "Trait raconté dans les mêmes termes au Sermon sur le Martyre des Machabées.",
+   "diferencas": [
+    "«Machabées.» → «Machabées, p. 44.»"
+   ],
+   "decisao_proposta": "texto de 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»); a redação atual (1893) fica registrada como variante («texto_atual»)",
+   "recorte": {
+    "chamada": {
+     "pagina_pdf": 250,
+     "caixas": [
+      [
+       207,
+       467,
+       230,
+       488
+      ]
+     ]
+    },
+    "nota": "rodapé da mesma página (abaixo do fio)"
+   }
+  },
+  {
+   "id": "v77-1883-3",
+   "sermao": "v77",
+   "nota_no_texto": null,
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 251,
+   "paginas_1883_pdf": [
+    251
+   ],
+   "pagina_1883_impressa": 243,
+   "chamada_1883": {
+    "pagina_pdf": 251,
+    "pagina_impressa": 243,
+    "trecho": "cette mère avec tous ses enfants (1)..... Ils étaient donc bien"
+   },
+   "rodape_1883": "Trait déjà cité, p. 46.",
+   "trecho_no_texto": "ses enfants…(sermon sur le martyr des Machabées).",
+   "correspondencia": {
+    "situacao": "sem nota no texto de trabalho: a forma de 1893 está no corpo",
+    "evidencia": "No mesmo ponto em que 1883 imprime a chamada (depois de «enfants», p. 251 do PDF), o texto de trabalho tem no corpo «(sermon sur le martyr des Machabées)», que 1883 não imprime no corpo (imagem conferida). A «p. 46» do rodapé de 1883 (p. 54 do PDF) fica dentro do sermão sobre o martírio dos Macabeus (v66, p. 49–68 do PDF): o parêntese de 1893 é a forma de 1893 deste rodapé."
+   },
+   "texto_1883": "Trait déjà cité, p. 46.",
+   "texto_atual": null,
+   "diferencas": [],
+   "decisao_proposta": "proposta (V3; rastreabilidade da V17): acrescentar a nota de 1883 com a chamada depois de «enfants» e tirar do corpo «(sermon sur le martyr des Machabées)», que fica registrado como a forma de 1893 desta nota; a pontuação em volta («…» e «.») não muda (passada V13)",
+   "recorte": {
+    "chamada": {
+     "pagina_pdf": 251,
+     "caixas": [
+      [
+       229,
+       595,
+       247,
+       615
+      ]
+     ]
+    },
+    "nota": "rodapé da mesma página (abaixo do fio)"
+   },
+   "observacao": "Diferença do corpo que o levantamento da 1C2-02 não acusou; anotada também para a medida da 1C2-13.",
+   "inclusao_proposta": {
+    "trecho_no_texto": "ses enfants…(sermon sur le martyr des Machabées).",
+    "trecho_com_a_chamada": "ses enfants[^+]….",
+    "texto_da_nota": "Trait déjà cité, p. 46.",
+    "explicacao": "sai do corpo «(sermon sur le martyr des Machabées)» (forma de 1893 deste rodapé, registrada como variante); a chamada fica depois de «enfants», como em 1883; «…» e «.» continuam como estão (pontuação: V13)"
+   }
+  },
+  {
+   "id": "v78-1883-1",
+   "sermao": "v78",
+   "nota_no_texto": "2",
+   "origem_1883": "Notes, note O (chamada «Voir note O à la fin du volume» no rodapé da p. 262 do PDF)",
+   "pagina_1883_pdf": 302,
+   "paginas_1883_pdf": [
+    302,
+    303
+   ],
+   "pagina_1883_impressa": 294,
+   "chamada_1883": {
+    "pagina_pdf": 262,
+    "pagina_impressa": 254,
+    "trecho": "toutes vos confessions ne seraient que des sacrilèges (1). Que devons-nous faire"
+   },
+   "rodape_1883": "Voir note O à la fin du volume.",
+   "trecho_no_texto": "des sacrilèges[^2]",
+   "correspondencia": {
+    "situacao": "mesmo ponto",
+    "evidencia": "A chamada de 1883 (p. 262 do PDF, «toutes vos confessions ne seraient que des sacrilèges (1). Que devons-nous faire») e a chamada [^2] do texto de trabalho estão no mesmo ponto («des sacrilèges[^2]»)."
+   },
+   "texto_1883": "“ Si vous avez contracté quelque mauvaise habitude, il ne faut pas demander l’absolution, avant de vous en être entièrement corrigé, parce que n’étant pas corrigé, retombant dans le péché, toutes vos confessions ne seraient que des sacrilèges. ” Cette décision du Vénérable n’est pas conforme aux principes de la théologie morale. Sans doute, il serait à désirer que les pécheurs ne revinssent demander l’absolution qu’après s’être entièrement corrigés. Mais ce serait trop exiger de la faiblesse du plus grand nombre. Quand les pénitents acceptent les moyens d’amendement que le confesseur leur suggère, lorsqu’ils donnent de véritables signes de contrition, ils peuvent être légitimement absous ; leurs confessions ne seraient point sacrilèges. Le sacrement de pénitence est un remède qui apporte une grâce de guérison ; il ne faut pas s’étonner qu’on l’administre aux malades. Cette opinion lui a échappé, sans doute, par mégarde, et dans l’entraînement du discours ; elle est, du reste, en contradiction formelle avec la pratique que le saint curé a suivie pendant toute la durée de son ministère.",
+   "texto_atual": "Celte précision du Saint n’est pas conforme aux principes de la théologie morale. Sans doute, il serait à désirer que les pécheurs ne revinssent demander l’absolution qu’après s’être entièrement corrigés. Mais ce serait trop exiger de la faiblesse du plus grand nombre. Quand les pénitents acceptent les moyens d’amendement que le confesseur leur suggère, lorsqu’ils donnent de véritables signes de contrition, ils peuvent être légitimement absous ; leurs confessions ne seraient point sacrilèges. Le sacrement de pénitence est un remède qui apporte une grâce de guérison ; il ne faut pas s’étonner qu’on l’administre aux malades. Cette opinion lui a échappé sans doute par mégarde et dans l’entraînement du discours ; elle est, du reste. en contradiction formelle avec la pratique que le saint curé a suivie pendant toute la durée de son ministère.",
+   "diferencas": [
+    "«Celte précision» → «“ Si vous avez contracté quelque … des sacrilèges. ” Cette décision» (41 palavras)",
+    "«Saint» → «Vénérable»",
+    "«échappé» → «échappé,»",
+    "«doute» → «doute,»",
+    "«mégarde» → «mégarde,»",
+    "«reste.» → «reste,»"
+   ],
+   "decisao_proposta": "texto de 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»); a redação atual (1893) fica registrada como variante («texto_atual»); V5 (erro evidente de 1883)",
+   "recorte": {
+    "chamada": {
+     "pagina_pdf": 262,
+     "caixas": [
+      [
+       91,
+       575,
+       114,
+       596
+      ]
+     ]
+    },
+    "nota": [
+     {
+      "pagina_pdf": 302,
+      "y": [
+       575,
+       721
+      ]
+     },
+     {
+      "pagina_pdf": 303,
+      "y": [
+       40,
+       471
+      ]
+     }
+    ]
+   },
+   "observacao": "V5: 1883 imprime «l’abso-/ution» (falta o «l» na divisão da linha, p. 303 do PDF, conferido ampliado); transcrito «l’absolution»."
+  },
+  {
+   "id": "v79-1883-1",
+   "sermao": "v79",
+   "nota_no_texto": "3",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 277,
+   "paginas_1883_pdf": [
+    277
+   ],
+   "pagina_1883_impressa": 269,
+   "chamada_1883": {
+    "pagina_pdf": 277,
+    "pagina_impressa": 269,
+    "trecho": "les maladies leur ont gagné (1) un grand nombre d’années"
+   },
+   "trecho_no_texto": "leur ont gagné[^3]",
+   "correspondencia": {
+    "situacao": "mesmo ponto",
+    "evidencia": "A chamada de 1883 (p. 277 do PDF, «les maladies leur ont gagné (1) un grand nombre d’années») e a chamada [^3] do texto de trabalho estão no mesmo ponto («leur ont gagné[^3]»)."
+   },
+   "texto_1883": "Épargné, évité.",
+   "texto_atual": "Epargné, évité.",
+   "diferencas": [
+    "«Epargné,» → «Épargné,»"
+   ],
+   "decisao_proposta": "texto de 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»); a redação atual (1893) fica registrada como variante («texto_atual»)",
+   "recorte": {
+    "chamada": {
+     "pagina_pdf": 277,
+     "caixas": [
+      [
+       223,
+       467,
+       239,
+       488
+      ]
+     ]
+    },
+    "nota": "rodapé da mesma página (abaixo do fio)"
+   }
+  },
+  {
+   "id": "v79-1883-2",
+   "sermao": "v79",
+   "nota_no_texto": "11",
+   "origem_1883": "rodapé",
+   "pagina_1883_pdf": 290,
+   "paginas_1883_pdf": [
+    290
+   ],
+   "pagina_1883_impressa": 282,
+   "chamada_1883": {
+    "pagina_pdf": 290,
+    "pagina_impressa": 282,
+    "trecho": "tant de fois, a cherché les bonnes odeurs et qui maintenant exhale déjà la corruption (1). Le prêtre"
+   },
+   "trecho_no_texto": "la corruption[^11]",
+   "correspondencia": {
+    "situacao": "mesmo ponto",
+    "evidencia": "A chamada de 1883 (p. 290 do PDF, «tant de fois, a cherché les bonnes odeurs et qui maintenant exhale déjà la corruption (1). Le prêtre») e a chamada [^11] do texto de trabalho estão no mesmo ponto («la corruption[^11]»)."
+   },
+   "texto_1883": "Ici, et dans l’alinéa suivant, nous atténuons quelques-unes des expressions du Vénérable.",
+   "texto_atual": "Ici, et dans l’alinéa suivant nous atténuons quelques unes des expressions du Saint.",
+   "diferencas": [
+    "«suivant» → «suivant,»",
+    "«quelques unes» → «quelques-unes»",
+    "«Saint.» → «Vénérable.»"
+   ],
+   "decisao_proposta": "texto de 1883 (decisão V3: notas de 1883 com a redação de 1883, «le Vénérable»); a redação atual (1893) fica registrada como variante («texto_atual»)",
+   "recorte": {
+    "chamada": {
+     "pagina_pdf": 290,
+     "caixas": [
+      [
+       254,
+       109,
+       277,
+       129
+      ]
+     ]
+    },
+    "nota": "rodapé da mesma página (abaixo do fio)"
+   }
+  }
+ ],
+ "duvidas": [
+  {
+   "id": "v72-1883-2",
+   "tipo": "nota de 1883 sem correspondente; texto a acrescentar",
+   "questao": "O rodapé de 1883 em v72 («Voir note A, à la fin du volume.», p. 164 do PDF) remete à nota A, que trata de v64: a parte sobre a cruz que ressuscita um morto é o nº 3, cuja citação é de v64 (p. 17). O projeto não tem «fim do volume», e o texto de trabalho não tem nota neste ponto.",
+   "opcoes": [
+    "(a) acrescentar em v72 a nota com o texto da nota A nº 3 (o mesmo que v64 recebe), com a origem registrada — recomendada: segue a prática dos tomos 1 a 3, em que a nota do fim do volume vai para o ponto da chamada «Voir note…»",
+    "(b) acrescentar o rodapé tal como está («Voir note A, à la fin du volume.»), que remete a um lugar que o projeto não tem",
+    "(c) não acrescentar e registrar como pendência"
+   ],
+   "na_simulacao": "opção (a)",
+   "estado": "resolvida (V20, 14/12/2026)",
+   "decisao": "opção (a) aprovada pelo responsável: incluir o conteúdo da nota A nº 3, conforme a referência de 1883 («Voir note A, à la fin du volume.»), como nos tomos anteriores; preservar a leitura «p. 88» confirmada na imagem (v72-1883-3)."
+  },
+  {
+   "id": "v75-1883-2",
+   "tipo": "correspondência provável",
+   "questao": "A nota 3 de v75 (1893: «Ces paroles ne se trouvent pas textuellement dans les psaumes de David…») tem redação diferente da nota L nº 2 de 1883; a correspondência vem do lugar (as mesmas palavras de Davi, logo depois da nota L) e do assunto, não do texto.",
+   "opcoes": [
+    "(a) tratar a nota 3 como a nota L nº 2 e dar-lhe o texto de 1883 (V3), com a redação de 1893 como variante — recomendada",
+    "(b) manter a nota 3 como nota de 1893 e acrescentar a nota L nº 2 como nota nova no mesmo ponto"
+   ],
+   "na_simulacao": "opção (b) (a primeira simulação, de 14/12/2026, usou a opção (a))",
+   "estado": "resolvida (V20, 14/12/2026)",
+   "decisao": "opção (a) não aprovada; opção (b) decidida pelo responsável: manter a nota 3 com a redação atual; acrescentar a nota L nº 2 como nota independente, com a redação de 1883; registrar que a correspondência entre ambas é provável, sem declarar que são a mesma nota. Não se elimina uma distinção documental só pela proximidade da chamada e pela semelhança de assunto."
+  }
+ ],
+ "leitura_dificil": [
+  {
+   "id": "v74-1883-2",
+   "leitura": "a imagem mostra «nons croyons» (aparentemente «u» virado); o resultado («nous») é o mesmo com ou sem a regra V5, e o texto atual já o tem"
+  }
+ ],
+ "para_outras_tarefas": [
+  "1C2-11 (chamadas): v64, nota A nº 1 (nota sem chamada; 1883 imprime a chamada em «Tout-Puissant (1)», onde o texto tem o vestígio «3.»).",
+  "1C2-11 (chamadas): v64, nota A nº 2 (nota 4: chamada em «abîmes»; em 1883 a nota A nº 2 não tem chamada própria) e nota A nº 3 (nota 10: chamada em «marcher»; 1883 em «un mort (1) qui», item v64-n001).",
+  "1C2-11 (chamadas): v75, nota L (nota 2, chamada em «souffrir»; 1883 tem uma só chamada, em «en se couchant (1)»). A nota L nº 2 entra na aplicação da 1C2-09 com chamada própria, logo depois da nota 3 (V20).",
+  "1C2-11: as notas sem chamada de v69, v75, v76 e v79 são de 1893 (1883 não imprime nota nesses sermões além das listadas aqui).",
+  "1C2-12 (origem das notas, V10): as 34 notas de 1883 desta lista (as 29 que já existem e as 5 a acrescentar) recebem a marca 1883; as demais notas de v64–v79 são de 1893, inclusive a nota 3 de v75, de correspondência provável com a L nº 2 (V20).",
+  "V17: «(Note du Saint.)» no §16 de v64 continua pendente, sem mudança (não é nota de 1883: 1883 não imprime rodapé nem nota do fim do volume nesse ponto).",
+  "1C2-13 (medida final): duas diferenças do corpo que o levantamento da 1C2-02 não acusou — v77, «(sermon sur le martyr des Machabées)» (tratada aqui, v77-1883-3) e v65, «cahos» (1883) × «chaos» (texto), fora do escopo, sem mudança."
+ ],
+ "notas_do_texto_nao_1883": [
+  {
+   "sermao": "v64",
+   "nota_no_texto": "1",
+   "texto": "Vie des Pères du désert, t, Ier, p.32, 39"
+  },
+  {
+   "sermao": "v64",
+   "nota_no_texto": "2",
+   "texto": "RIBADENEIRA, au 14 décembre."
+  },
+  {
+   "sermao": "v64",
+   "nota_no_texto": "3",
+   "texto": "Ibid., au 29 avril."
+  },
+  {
+   "sermao": "v64",
+   "nota_no_texto": "7",
+   "texto": "Vie des Pères du désert, t, Ier, p 32."
+  },
+  {
+   "sermao": "v64",
+   "nota_no_texto": "8",
+   "texto": "RIBADENERIA, au 26 septembre"
+  },
+  {
+   "sermao": "v64",
+   "nota_no_texto": "9",
+   "texto": "L’ère vulgaire se compte depuis la naissance, et non depuis la mort de Jésus-christ."
+  },
+  {
+   "sermao": "v64",
+   "nota_no_texto": "11",
+   "texto": "Ribadénéira, au 14 avril."
+  },
+  {
+   "sermao": "v64",
+   "nota_no_texto": "12",
+   "texto": "Si quis vult post me venire, abneget semetipsum, et tollat suam crucem QUOTIDIE, et sequatur me. Luc. IX, 23."
+  },
+  {
+   "sermao": "v65",
+   "nota_no_texto": "1",
+   "texto": "Sans prétendre discuter le mérite des saints, selon le conseil de l’Imitation (lib. iil, cap. LVIII), ne pourrait-on pas préférer sainte Anne, mère de la Mère de Dieu, à sainte Elisabeth, mère du Précurseur ?"
+  },
+  {
+   "sermao": "v65",
+   "nota_no_texto": "2",
+   "texto": "En plusieurs de ses Sermons In Natali Joannis Baptistæ."
+  },
+  {
+   "sermao": "v65",
+   "nota_no_texto": "3",
+   "texto": "LUC. I, 66."
+  },
+  {
+   "sermao": "v65",
+   "nota_no_texto": "4",
+   "texto": "Voir le Père Lejeune, Serm. CXXIV, t. V, De la naissance, vie et mort de saint Jean-Baptiste. Le Saint cite textuellement le célèbre prédicateur de l’oratoire. Nous nous contenterons de ce simple renvoi."
+  },
+  {
+   "sermao": "v65",
+   "nota_no_texto": "5",
+   "texto": "JOAN. I, 29"
+  },
+  {
+   "sermao": "v65",
+   "nota_no_texto": "6",
+   "texto": "MATTH. III, 8."
+  },
+  {
+   "sermao": "v65",
+   "nota_no_texto": "7",
+   "texto": "Sermo VI in natali Joannis Baptistæ, cap. IV, 4."
+  },
+  {
+   "sermao": "v65",
+   "nota_no_texto": "8",
+   "texto": "MATTH. III, 4."
+  },
+  {
+   "sermao": "v65",
+   "nota_no_texto": "9",
+   "texto": "Ibid. III, 18"
+  },
+  {
+   "sermao": "v65",
+   "nota_no_texto": "10",
+   "texto": "Voir les détails précédents dans RIBADENEIRA, au 24 juin."
+  },
+  {
+   "sermao": "v65",
+   "nota_no_texto": "12",
+   "texto": "III REG. XIX, 5."
+  },
+  {
+   "sermao": "v65",
+   "nota_no_texto": "13",
+   "texto": "Vie des pères du désert, t. VII"
+  },
+  {
+   "sermao": "v65",
+   "nota_no_texto": "14",
+   "texto": "MATTH. III, 7-10"
+  },
+  {
+   "sermao": "v65",
+   "nota_no_texto": "15",
+   "texto": "LUC. III, 11."
+  },
+  {
+   "sermao": "v65",
+   "nota_no_texto": "16",
+   "texto": "JOAN. I."
+  },
+  {
+   "sermao": "v65",
+   "nota_no_texto": "17",
+   "texto": "MATTH. XI."
+  },
+  {
+   "sermao": "v65",
+   "nota_no_texto": "18",
+   "texto": "Is. XL, 3."
+  },
+  {
+   "sermao": "v65",
+   "nota_no_texto": "19",
+   "texto": "JER. I, 18."
+  },
+  {
+   "sermao": "v65",
+   "nota_no_texto": "20",
+   "texto": "MAL. III, 1."
+  },
+  {
+   "sermao": "v65",
+   "nota_no_texto": "21",
+   "texto": "ACT. XII"
+  },
+  {
+   "sermao": "v65",
+   "nota_no_texto": "22",
+   "texto": "MARC. VI."
+  },
+  {
+   "sermao": "v66",
+   "nota_no_texto": "1",
+   "texto": "La fête des SS. Machabées est solennisée dans le diocèse de Belley et plusieurs autres diocèses circonvoisins ; ces saints martyrs étaient titulaires d’une ancienne église de Lyon."
+  },
+  {
+   "sermao": "v66",
+   "nota_no_texto": "2",
+   "texto": "I MACH. I."
+  },
+  {
+   "sermao": "v66",
+   "nota_no_texto": "3",
+   "texto": "DAN. XI."
+  },
+  {
+   "sermao": "v66",
+   "nota_no_texto": "4",
+   "texto": "II MACH. VI."
+  },
+  {
+   "sermao": "v66",
+   "nota_no_texto": "6",
+   "texto": "Voir Ribadénéira, au 27 septembre."
+  },
+  {
+   "sermao": "v67",
+   "nota_no_texto": "1",
+   "texto": "Voir Ribadénéria, au 15 août."
+  },
+  {
+   "sermao": "v67",
+   "nota_no_texto": "2",
+   "texto": "Ps. VI, 7."
+  },
+  {
+   "sermao": "v67",
+   "nota_no_texto": "3",
+   "texto": "Cant. VIII, 5."
+  },
+  {
+   "sermao": "v67",
+   "nota_no_texto": "4",
+   "texto": "Ribadénéira, au 15 août."
+  },
+  {
+   "sermao": "v68",
+   "nota_no_texto": "1",
+   "texto": "GEN. III, 15."
+  },
+  {
+   "sermao": "v68",
+   "nota_no_texto": "2",
+   "texto": "Is. VII, 14."
+  },
+  {
+   "sermao": "v68",
+   "nota_no_texto": "3",
+   "texto": "CANT. VI, 9."
+  },
+  {
+   "sermao": "v68",
+   "nota_no_texto": "4",
+   "texto": "APOC. XII, 1"
+  },
+  {
+   "sermao": "v68",
+   "nota_no_texto": "5",
+   "texto": "EXOD. III."
+  },
+  {
+   "sermao": "v68",
+   "nota_no_texto": "6",
+   "texto": "ECCLE. VII, 2."
+  },
+  {
+   "sermao": "v68",
+   "nota_no_texto": "7",
+   "texto": "En effet, le jour de la Purification, saint Siméon annonça à Marie qu’un glaive de douleur transpercerait son âme. Luc. II, 33."
+  },
+  {
+   "sermao": "v68",
+   "nota_no_texto": "8",
+   "texto": "Luc. XIII, 6"
+  },
+  {
+   "sermao": "v68",
+   "nota_no_texto": "9",
+   "texto": "Vie des Pères du désert, t.V, p.381"
+  },
+  {
+   "sermao": "v68",
+   "nota_no_texto": "10",
+   "texto": "RIBADENERIA, au 6 mai."
+  },
+  {
+   "sermao": "v68",
+   "nota_no_texto": "11",
+   "texto": "RIBADENERIA, au 9 octobre. – Le Saint a cité plus haut en abrégé ce trait emprunté au Père Lejeune."
+  },
+  {
+   "sermao": "v69",
+   "nota_no_texto": "2",
+   "texto": "JOB, XIV, 1."
+  },
+  {
+   "sermao": "v69",
+   "nota_no_texto": "3",
+   "texto": "Homil.2 super Missus est, 17."
+  },
+  {
+   "sermao": "v69",
+   "nota_no_texto": "4",
+   "texto": "II Reg. XII"
+  },
+  {
+   "sermao": "v69",
+   "nota_no_texto": "5",
+   "texto": "EXOD. XXXII, 31."
+  },
+  {
+   "sermao": "v69",
+   "nota_no_texto": "6",
+   "texto": "RIBADENERIA, au 4 août."
+  },
+  {
+   "sermao": "v69",
+   "nota_no_texto": "7",
+   "texto": "On peut voir dans la Patrologie latine, t. CLXXXV, 1077, une histoire semblable, peut-être la même arrivée à Cîteaux."
+  },
+  {
+   "sermao": "v69",
+   "nota_no_texto": "8",
+   "texto": "RIBADENERIA, au 15 août."
+  },
+  {
+   "sermao": "v69",
+   "nota_no_texto": "sem chamada",
+   "texto": "Saint Paul (I Cor. xv, 6) dit bien que Notre-Seigneur ressuscité apparut une fois à “ plus de cinq cents personnes réunies ” mais saint Luc, qui raconte en détail l’Ascension, (Luc. XXIV, ACT. l) ne nomme que les Apôtres comme témoins de ce glorieux mystère."
+  },
+  {
+   "sermao": "v70",
+   "nota_no_texto": "1",
+   "texto": "Ps. XC, 11"
+  },
+  {
+   "sermao": "v70",
+   "nota_no_texto": "2",
+   "texto": "La Genèse (GEN. III, 24) dit bien que Dieu plaça un chérubin à la porte du paradis terrestre, lorsque Adam en fut chassé, mais elle ne parle pas de communications précédentes du premier homme avec les bons anges."
+  },
+  {
+   "sermao": "v70",
+   "nota_no_texto": "3",
+   "texto": "Angeli eorum (parvulorum sive hominum) in coelis semper vident faciem Patris mei, qui in coelis est. MATTH. XVIII,10."
+  },
+  {
+   "sermao": "v70",
+   "nota_no_texto": "4",
+   "texto": "EXOD. XXIII, 20"
+  },
+  {
+   "sermao": "v70",
+   "nota_no_texto": "5",
+   "texto": "GEN. XXI."
+  },
+  {
+   "sermao": "v70",
+   "nota_no_texto": "6",
+   "texto": "Ibid. XIX."
+  },
+  {
+   "sermao": "v70",
+   "nota_no_texto": "7",
+   "texto": "DAN. III."
+  },
+  {
+   "sermao": "v70",
+   "nota_no_texto": "8",
+   "texto": "Ibid. VI, 22."
+  },
+  {
+   "sermao": "v70",
+   "nota_no_texto": "9",
+   "texto": "TOB. V, 5."
+  },
+  {
+   "sermao": "v70",
+   "nota_no_texto": "11",
+   "texto": "RIBADENERIA, au 21 janvier."
+  },
+  {
+   "sermao": "v70",
+   "nota_no_texto": "12",
+   "texto": "Vie de S. François de Sales, par M. Hamon, t. 1er, p. 468."
+  },
+  {
+   "sermao": "v70",
+   "nota_no_texto": "13",
+   "texto": "RIBADENERIA, au 9 mars, qui rapporte différemment le dernier détail."
+  },
+  {
+   "sermao": "v70",
+   "nota_no_texto": "14",
+   "texto": "GEN. XXVIII."
+  },
+  {
+   "sermao": "v70",
+   "nota_no_texto": "15",
+   "texto": "TOB. XII,12."
+  },
+  {
+   "sermao": "v70",
+   "nota_no_texto": "16",
+   "texto": "RIBADENERIA, au 10 septembre."
+  },
+  {
+   "sermao": "v70",
+   "nota_no_texto": "17",
+   "texto": "RIBADENERIA, au 14 avril."
+  },
+  {
+   "sermao": "v70",
+   "nota_no_texto": "18",
+   "texto": "LEVIT. XXVI, 13-17."
+  },
+  {
+   "sermao": "v70",
+   "nota_no_texto": "19",
+   "texto": "JUDIC.XIII,3."
+  },
+  {
+   "sermao": "v70",
+   "nota_no_texto": "20",
+   "texto": "LUC. I. 13"
+  },
+  {
+   "sermao": "v70",
+   "nota_no_texto": "21",
+   "texto": "Ibid, 31. II, 9."
+  },
+  {
+   "sermao": "v70",
+   "nota_no_texto": "22",
+   "texto": "MATTH. II,13."
+  },
+  {
+   "sermao": "v70",
+   "nota_no_texto": "23",
+   "texto": "LUC. XXII,43."
+  },
+  {
+   "sermao": "v70",
+   "nota_no_texto": "24",
+   "texto": "MATTH. XXV, 31."
+  },
+  {
+   "sermao": "v70",
+   "nota_no_texto": "25",
+   "texto": "APOC. IV, 8."
+  },
+  {
+   "sermao": "v70",
+   "nota_no_texto": "26",
+   "texto": "ACT. XII."
+  },
+  {
+   "sermao": "v70",
+   "nota_no_texto": "27",
+   "texto": "RIBADENERIA, au 10 mars."
+  },
+  {
+   "sermao": "v70",
+   "nota_no_texto": "28",
+   "texto": "GEN.XVII,1."
+  },
+  {
+   "sermao": "v70",
+   "nota_no_texto": "30",
+   "texto": "LUC. XV, 10."
+  },
+  {
+   "sermao": "v70",
+   "nota_no_texto": "31",
+   "texto": "Vie des Pères du désert."
+  },
+  {
+   "sermao": "v70",
+   "nota_no_texto": "32",
+   "texto": "RIBADENERIA, au 21 juillet. Saint Victor de Marseille."
+  },
+  {
+   "sermao": "v70",
+   "nota_no_texto": "33",
+   "texto": "LUC. XVI, 22."
+  },
+  {
+   "sermao": "v70",
+   "nota_no_texto": "34",
+   "texto": "Vie des Pères du désert, t. Ier  , p.23."
+  },
+  {
+   "sermao": "v71",
+   "nota_no_texto": "1",
+   "texto": "MATTH. VII"
+  },
+  {
+   "sermao": "v71",
+   "nota_no_texto": "3",
+   "texto": "ECCLI., XXXI, 9-10. Le Saint adapte à son sujet le texte de l’Ecclésiastique ainsi modifié."
+  },
+  {
+   "sermao": "v71",
+   "nota_no_texto": "4",
+   "texto": "RIBADEBERIA, au 6 mars."
+  },
+  {
+   "sermao": "v71",
+   "nota_no_texto": "5",
+   "texto": "I TIM. V ; EPH. V."
+  },
+  {
+   "sermao": "v71",
+   "nota_no_texto": "6",
+   "texto": "Ps. XXXIII.  13-15."
+  },
+  {
+   "sermao": "v71",
+   "nota_no_texto": "7",
+   "texto": "Vie des Pères du désert, t. Ier"
+  },
+  {
+   "sermao": "v71",
+   "nota_no_texto": "8",
+   "texto": "Ibid. t.V, p.379."
+  },
+  {
+   "sermao": "v71",
+   "nota_no_texto": "9",
+   "texto": "I COR. VI, 2."
+  },
+  {
+   "sermao": "v71",
+   "nota_no_texto": "10",
+   "texto": "Ps. CI, 10 ; VI, 7."
+  },
+  {
+   "sermao": "v71",
+   "nota_no_texto": "11",
+   "texto": "LUC. VII."
+  },
+  {
+   "sermao": "v71",
+   "nota_no_texto": "12",
+   "texto": "JOAN. XIX, 25."
+  },
+  {
+   "sermao": "v71",
+   "nota_no_texto": "13",
+   "texto": "ROM. VII, 15-24."
+  },
+  {
+   "sermao": "v71",
+   "nota_no_texto": "14",
+   "texto": "MATTH. XVI. 26."
+  },
+  {
+   "sermao": "v72",
+   "nota_no_texto": "1",
+   "texto": "Ps. VIII, 1."
+  },
+  {
+   "sermao": "v72",
+   "nota_no_texto": "2",
+   "texto": "Ps. LXX, 1."
+  },
+  {
+   "sermao": "v72",
+   "nota_no_texto": "4",
+   "texto": "RIBADENARIA, au 27 décembre."
+  },
+  {
+   "sermao": "v72",
+   "nota_no_texto": "5",
+   "texto": "S. AUG. Conf. Lib. VI."
+  },
+  {
+   "sermao": "v72",
+   "nota_no_texto": "6",
+   "texto": "Vie des Pères du désert, t. VIII, p.165."
+  },
+  {
+   "sermao": "v72",
+   "nota_no_texto": "7",
+   "texto": "ACTA SS. t.V, jun. P.941."
+  },
+  {
+   "sermao": "v72",
+   "nota_no_texto": "8",
+   "texto": "ACT. V, 15."
+  },
+  {
+   "sermao": "v72",
+   "nota_no_texto": "9",
+   "texto": "Ibid. XIX, 12."
+  },
+  {
+   "sermao": "v72",
+   "nota_no_texto": "10",
+   "texto": "Sess. XXV."
+  },
+  {
+   "sermao": "v72",
+   "nota_no_texto": "11",
+   "texto": "Vie des Pères du désert, t.VI, p.271."
+  },
+  {
+   "sermao": "v72",
+   "nota_no_texto": "12",
+   "texto": "RIBADENERIA, au 12 mars."
+  },
+  {
+   "sermao": "v72",
+   "nota_no_texto": "15",
+   "texto": "Saint Sixte est le patron de la paroisse d’Ars."
+  },
+  {
+   "sermao": "v73",
+   "nota_no_texto": "1",
+   "texto": "Horrendum est indicere in manus Dei viventis. HEBR. X, 31. Ce texte est de Saint Paul et non de David."
+  },
+  {
+   "sermao": "v73",
+   "nota_no_texto": "2",
+   "texto": "Par exemple : De propitiatio peccato noli esse sine metu. ECCLI. V, 5 et II MACH. XII, 46."
+  },
+  {
+   "sermao": "v73",
+   "nota_no_texto": "3",
+   "texto": "GEN. III, 17-19."
+  },
+  {
+   "sermao": "v73",
+   "nota_no_texto": "4",
+   "texto": "II REG. XXIV."
+  },
+  {
+   "sermao": "v73",
+   "nota_no_texto": "5",
+   "texto": "Ps. CXLII, 2."
+  },
+  {
+   "sermao": "v73",
+   "nota_no_texto": "6",
+   "texto": "I PET. IV, 18."
+  },
+  {
+   "sermao": "v73",
+   "nota_no_texto": "8",
+   "texto": "III REG. XIII."
+  },
+  {
+   "sermao": "v73",
+   "nota_no_texto": "9",
+   "texto": "NUM. XX, 11-12."
+  },
+  {
+   "sermao": "v73",
+   "nota_no_texto": "10",
+   "texto": "Exemple cité par le Père Lejeune, dans son sermon De le justice de Dieu dans le purgatoire, t. VI, p.447."
+  },
+  {
+   "sermao": "v73",
+   "nota_no_texto": "11",
+   "texto": "I REG. XIV."
+  },
+  {
+   "sermao": "v73",
+   "nota_no_texto": "14",
+   "texto": "JOAN. XI, 41-42."
+  },
+  {
+   "sermao": "v73",
+   "nota_no_texto": "15",
+   "texto": "Il s’agit de Charles le Chauve."
+  },
+  {
+   "sermao": "v73",
+   "nota_no_texto": "17",
+   "texto": "II REG. XIV."
+  },
+  {
+   "sermao": "v74",
+   "nota_no_texto": "1",
+   "texto": "APOC. XXI, 27."
+  },
+  {
+   "sermao": "v74",
+   "nota_no_texto": "2",
+   "texto": "MATTH. XII, 32."
+  },
+  {
+   "sermao": "v74",
+   "nota_no_texto": "3",
+   "texto": "I COR, III, 15."
+  },
+  {
+   "sermao": "v74",
+   "nota_no_texto": "4",
+   "texto": "II. REG. XII."
+  },
+  {
+   "sermao": "v74",
+   "nota_no_texto": "5",
+   "texto": "Dieu envoya la peste au peuple d’Israël parce que David avait ordonné le dénombrement des douze tribus (II REG. XXIV) , et non à cause de son premier péché, auquel le Saint semble attribuer indifféremment tontes ces diverses punitions."
+  },
+  {
+   "sermao": "v74",
+   "nota_no_texto": "6",
+   "texto": "Ibid. XV."
+  },
+  {
+   "sermao": "v74",
+   "nota_no_texto": "7",
+   "texto": "Ps CVIII, 24."
+  },
+  {
+   "sermao": "v74",
+   "nota_no_texto": "8",
+   "texto": "Is. XXXIX."
+  },
+  {
+   "sermao": "v74",
+   "nota_no_texto": "10",
+   "texto": "Voir le sermon du Père Lejeune : De la justice de Dieu sur les âmes du purgatoire."
+  },
+  {
+   "sermao": "v74",
+   "nota_no_texto": "11",
+   "texto": "JOB. XIX, 21."
+  },
+  {
+   "sermao": "v74",
+   "nota_no_texto": "12",
+   "texto": "TOB. XII, 13."
+  },
+  {
+   "sermao": "v75",
+   "nota_no_texto": "1",
+   "texto": "Les citations précédentes ne sont pas toutes de Job. La seconde est da l’Ecclésiaste, ECLLE. VII, 2."
+  },
+  {
+   "sermao": "v75",
+   "nota_no_texto": "3",
+   "texto": "Ces paroles ne se trouvent pas textuellement dans les psaumes de David: une partie est tirée du psaume 119, une autre du psaume 54.",
+   "observacao": "correspondência provável, não demonstrada, com a nota L nº 2 de 1883 (v75-1883-2), que entra como nota independente; esta nota fica como está (V20)"
+  },
+  {
+   "sermao": "v75",
+   "nota_no_texto": "4",
+   "texto": "MATTH. XX."
+  },
+  {
+   "sermao": "v75",
+   "nota_no_texto": "5",
+   "texto": "LUC. VI ; JOAN XVI"
+  },
+  {
+   "sermao": "v75",
+   "nota_no_texto": "6",
+   "texto": "Vie des pères du desert, t. 1er, p.52."
+  },
+  {
+   "sermao": "v75",
+   "nota_no_texto": "8",
+   "texto": "Job, I-II"
+  },
+  {
+   "sermao": "v75",
+   "nota_no_texto": "9",
+   "texto": "EZECH. XXII, 30."
+  },
+  {
+   "sermao": "v75",
+   "nota_no_texto": "10",
+   "texto": "EXOD. XXXII, 9-14."
+  },
+  {
+   "sermao": "v75",
+   "nota_no_texto": "11",
+   "texto": "LUC. XIII."
+  },
+  {
+   "sermao": "v75",
+   "nota_no_texto": "12",
+   "texto": "Is. I, 13."
+  },
+  {
+   "sermao": "v75",
+   "nota_no_texto": "14",
+   "texto": "Ribadénéria, au 4 août."
+  },
+  {
+   "sermao": "v75",
+   "nota_no_texto": "sem chamada",
+   "texto": "Luc, XII, 49."
+  },
+  {
+   "sermao": "v76",
+   "nota_no_texto": "1",
+   "texto": "Luc, VII."
+  },
+  {
+   "sermao": "v76",
+   "nota_no_texto": "2",
+   "texto": "Ibid., XV."
+  },
+  {
+   "sermao": "v76",
+   "nota_no_texto": "3",
+   "texto": "Luc, XIX."
+  },
+  {
+   "sermao": "v76",
+   "nota_no_texto": "4",
+   "texto": "Ps. CXXI, 1."
+  },
+  {
+   "sermao": "v76",
+   "nota_no_texto": "5",
+   "texto": "Luc. II, 37."
+  },
+  {
+   "sermao": "v76",
+   "nota_no_texto": "6",
+   "texto": "Ibid, I."
+  },
+  {
+   "sermao": "v76",
+   "nota_no_texto": "7",
+   "texto": "II Mach., III."
+  },
+  {
+   "sermao": "v76",
+   "nota_no_texto": "8",
+   "texto": "Si quis autem templum Dei violaverit, disperdet illum Deus. I Cor III, 17."
+  },
+  {
+   "sermao": "v76",
+   "nota_no_texto": "9",
+   "texto": "Conf. Lib. IX, cap. VII, 16."
+  },
+  {
+   "sermao": "v76",
+   "nota_no_texto": "10",
+   "texto": "Ps. LXXXIII, 11."
+  },
+  {
+   "sermao": "v76",
+   "nota_no_texto": "11",
+   "texto": "III Reg. X."
+  },
+  {
+   "sermao": "v76",
+   "nota_no_texto": "12",
+   "texto": "Ps. CXXI, 1."
+  },
+  {
+   "sermao": "v76",
+   "nota_no_texto": "13",
+   "texto": "Gen. XXVIII, 47."
+  },
+  {
+   "sermao": "v76",
+   "nota_no_texto": "sem chamada",
+   "texto": "Joan. VIII"
+  },
+  {
+   "sermao": "v77",
+   "nota_no_texto": "1",
+   "texto": "Matth. XXVIII, 20."
+  },
+  {
+   "sermao": "v77",
+   "nota_no_texto": "3",
+   "texto": "Le Saint a déjà raconté la mort de Voltaire dans un sermon précédent."
+  },
+  {
+   "sermao": "v77",
+   "nota_no_texto": "4",
+   "texto": "I Mach. I."
+  },
+  {
+   "sermao": "v78",
+   "nota_no_texto": "1",
+   "texto": "LUC. XXIV, 49."
+  },
+  {
+   "sermao": "v78",
+   "nota_no_texto": "3",
+   "texto": "ACT. II."
+  },
+  {
+   "sermao": "v78",
+   "nota_no_texto": "4",
+   "texto": "Cet exemple est cité plusieurs fois dans le Saint."
+  },
+  {
+   "sermao": "v78",
+   "nota_no_texto": "5",
+   "texto": "EXOD. XXXIV, 28."
+  },
+  {
+   "sermao": "v78",
+   "nota_no_texto": "6",
+   "texto": "III REG. XIX."
+  },
+  {
+   "sermao": "v79",
+   "nota_no_texto": "1",
+   "texto": "Eccle., 5."
+  },
+  {
+   "sermao": "v79",
+   "nota_no_texto": "2",
+   "texto": "Jac. V, 14-15."
+  },
+  {
+   "sermao": "v79",
+   "nota_no_texto": "4",
+   "texto": "I Pet, V, 8."
+  },
+  {
+   "sermao": "v79",
+   "nota_no_texto": "5",
+   "texto": "Vie des Pères du désert, t. VII."
+  },
+  {
+   "sermao": "v79",
+   "nota_no_texto": "6",
+   "texto": "Sainte Barbe est invoquée contre la mort subite."
+  },
+  {
+   "sermao": "v79",
+   "nota_no_texto": "7",
+   "texto": "Matth. XXVI, 38."
+  },
+  {
+   "sermao": "v79",
+   "nota_no_texto": "8",
+   "texto": "Ibid. XXVII, 46."
+  },
+  {
+   "sermao": "v79",
+   "nota_no_texto": "9",
+   "texto": "Ibid, XXVI, 39."
+  },
+  {
+   "sermao": "v79",
+   "nota_no_texto": "10",
+   "texto": "Sur ce miracle ainsi rapporté par le Saint nous ferons plusieurs observations : 1° Saint Malachie n’était pas archevêque de Cologne, mais évêque de Connor en Irlande ; 2° Ce malade était une femme ; 3° Elle ne mourut pas aussitôt après avoir reçu les sacrements, mais se guérit et vécut quelque temps en bonne santé : illa convalvit, et vivens incolumis tempore aliquanto... iterum obdormivit... S. BERN. Vita S. Malachiæ, cap. XXIV, 53."
+  },
+  {
+   "sermao": "v79",
+   "nota_no_texto": "12",
+   "texto": "L’onction prescrite par le Rituel romain “ ad lumbos sive renes, ” se fait d’après le Rituel de Belley et autres diocèses, “ à la poitrine pour les hommes, et au bas du cou pour les femmes. ”"
+  },
+  {
+   "sermao": "v79",
+   "nota_no_texto": "13",
+   "texto": "Scrutabor Jerusalem ira lucernis. Soph. I, 12."
+  },
+  {
+   "sermao": "v79",
+   "nota_no_texto": "sem chamada",
+   "texto": "Gen. VIII, 11."
+  }
+ ]
+}

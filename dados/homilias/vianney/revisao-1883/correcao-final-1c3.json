@@ -1,0 +1,61 @@
+{
+ "_leia": [
+  "Tarefa 1C3-08: correção final de v70 e encerramento documental da Etapa 1. Gerado por ferramentas/homilias/vianney/correcao_final_1c3.py aplicar.",
+  "Um só caso, autorizado pelo responsável ao aprovar a Etapa 1, visto na imagem de 1883 («leitura_1883»: «|» marca o fim da linha impressa). «antes», «texto» e «depois» localizam o caso, uma vez só, no texto da 1C3-06.",
+  "«variantes_1893»: a forma anterior, da camada de 1893 recebida, preservada como variante (como o «antes» dos registros de revisão: a leitura do texto de trabalho, quando trocada, fica como variante).",
+  "A V13 não é reaberta: o caso ficou fora dela porque o OCR 1 não lê a linha da capitular («motivo_fora_da_v13»).",
+  "Camada posterior à V13 (revisao-1883/camadas-posteriores.json, id «1C3-08», depois da «1C3-06»): «itens» tem a troca com posicao_antes e posicao_depois; desfeita, volta o texto da 1C3-06."
+ ],
+ "tarefa": "1C3-08",
+ "fase": "conferência na imagem e aplicação",
+ "data": "2026-12-19",
+ "ponto_de_partida": "6095ebe",
+ "autorizacao": "Documento do responsável de 19/12/2026 («1C3-08 — Correção final de v70 e encerramento documental da Etapa 1»): a Etapa 1 foi avaliada e aprovada, condicionada a esta única correção pontual.",
+ "resumo": {
+  "casos": 1,
+  "vistos_na_imagem": 1,
+  "sermoes_alterados": 1,
+  "trocas": 1
+ },
+ "decisoes": [
+  {
+   "id": "C01",
+   "sermao": "v70",
+   "tomo": 4,
+   "decisao": "1C3-08: correção pontual identificada no fechamento da Etapa 1",
+   "bloco": "@paragrafo 1",
+   "antes": "",
+   "texto": "Quelle bonté, M F., quelle",
+   "depois": " tendresse de la part de notre Dieu",
+   "novo": "Quelle bonté, M. F., quelle",
+   "forma_anterior": "M F.",
+   "forma_adotada": "M. F.",
+   "pagina_1883_pdf": "123",
+   "leitura_1883": "Q[capitular ornada]UELLE bonté, M. F., quelle tendresse de la|",
+   "evidencia": "A imagem da p. 123 do PDF do tomo 4 mostra a primeira linha do sermão, depois da epígrafe: capitular ornada «Q» e «UELLE bonté, M. F., quelle tendresse de la», com ponto depois de «M» e de «F». O texto tinha «M F.», sem o ponto da abreviatura «M.». Muda só esse ponto; palavras, vírgulas e espaços ficam.",
+   "motivo_fora_da_v13": "O OCR 1 (a camada de texto do PDF, sobre a qual a V13 fez o levantamento de pontuação) não lê a linha da capitular ornada: o trecho não teve com que ser comparado e o caso não entrou na V13. Foi anotado na 1C2-03 para a V13, registrado na medida da 1C2-13 (v70-001, visto na imagem) e listado no relatório consolidado da 1C3-07 como divergência não coberta por decisão."
+  }
+ ],
+ "variantes_1893": [
+  {
+   "sermao": "v70",
+   "bloco": "@paragrafo 1",
+   "forma_recebida": "Quelle bonté, M F., quelle",
+   "forma_adotada": "Quelle bonté, M. F., quelle",
+   "leitura_1883": "Quelle bonté, M. F., quelle (p. 123 do PDF do tomo 4)",
+   "origem_da_forma_recebida": "camada de 1893 recebida (o texto de trabalho, transcrição da edição de 1893); como não há digitalização da edição de 1893 (V1), não se afirma que ela imprima assim",
+   "decisao": "C01"
+  }
+ ],
+ "itens": [
+  {
+   "id": "v70-c001",
+   "codigo": "v70",
+   "decisao": "C01",
+   "posicao_antes": 1113,
+   "posicao_depois": 1113,
+   "antes": "",
+   "depois": "."
+  }
+ ]
+}

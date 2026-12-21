@@ -1,0 +1,154 @@
+{
+ "_leia": [
+  "Linha @conferencia de v64–v79 atualizada pela ressalva da aprovação do tomo 4 (1C2-16): cita a correção dos 8 algarismos no lugar de letras feita na 1C2-15 (registro-tomo4-e.json).",
+  "Gravada por ferramentas/homilias/vianney/medida_1883.py catalogo (CONFERENCIA); a forma anterior é CONFERENCIA_1C2_13. A auditoria (auditoria_tomo4.py) confere esta troca como correção posterior."
+ ],
+ "tarefa": "1C2-16 (ressalva da aprovação)",
+ "data": "2026-12-15",
+ "itens": [
+  {
+   "id": "v64-conferencia",
+   "codigo": "v64",
+   "bloco": "@conferencia",
+   "acao": "S",
+   "antes": "@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12): palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página (revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); medida final em revisao-1883/medida-tomo4.json",
+   "depois": "@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12; algarismos no lugar de letras corrigidos na 1C2-15): palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página (revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-tomo4-e.json, registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); medida final em revisao-1883/medida-tomo4.json",
+   "motivo": "Ressalva da aprovação do tomo 4 (1C2-16, 2026-12-15): a linha @conferencia passa a citar a correção dos algarismos no lugar de letras (1C2-15, registro-tomo4-e.json). Só a linha de metadados muda; o texto do sermão não muda."
+  },
+  {
+   "id": "v65-conferencia",
+   "codigo": "v65",
+   "bloco": "@conferencia",
+   "acao": "S",
+   "antes": "@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12): palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página (revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); medida final em revisao-1883/medida-tomo4.json",
+   "depois": "@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12; algarismos no lugar de letras corrigidos na 1C2-15): palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página (revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-tomo4-e.json, registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); medida final em revisao-1883/medida-tomo4.json",
+   "motivo": "Ressalva da aprovação do tomo 4 (1C2-16, 2026-12-15): a linha @conferencia passa a citar a correção dos algarismos no lugar de letras (1C2-15, registro-tomo4-e.json). Só a linha de metadados muda; o texto do sermão não muda."
+  },
+  {
+   "id": "v66-conferencia",
+   "codigo": "v66",
+   "bloco": "@conferencia",
+   "acao": "S",
+   "antes": "@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12): palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página (revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); medida final em revisao-1883/medida-tomo4.json",
+   "depois": "@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12; algarismos no lugar de letras corrigidos na 1C2-15): palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página (revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-tomo4-e.json, registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); medida final em revisao-1883/medida-tomo4.json",
+   "motivo": "Ressalva da aprovação do tomo 4 (1C2-16, 2026-12-15): a linha @conferencia passa a citar a correção dos algarismos no lugar de letras (1C2-15, registro-tomo4-e.json). Só a linha de metadados muda; o texto do sermão não muda."
+  },
+  {
+   "id": "v67-conferencia",
+   "codigo": "v67",
+   "bloco": "@conferencia",
+   "acao": "S",
+   "antes": "@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12): palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página (revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); medida final em revisao-1883/medida-tomo4.json",
+   "depois": "@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12; algarismos no lugar de letras corrigidos na 1C2-15): palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página (revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-tomo4-e.json, registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); medida final em revisao-1883/medida-tomo4.json",
+   "motivo": "Ressalva da aprovação do tomo 4 (1C2-16, 2026-12-15): a linha @conferencia passa a citar a correção dos algarismos no lugar de letras (1C2-15, registro-tomo4-e.json). Só a linha de metadados muda; o texto do sermão não muda."
+  },
+  {
+   "id": "v68-conferencia",
+   "codigo": "v68",
+   "bloco": "@conferencia",
+   "acao": "S",
+   "antes": "@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12): palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página (revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); medida final em revisao-1883/medida-tomo4.json",
+   "depois": "@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12; algarismos no lugar de letras corrigidos na 1C2-15): palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página (revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-tomo4-e.json, registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); medida final em revisao-1883/medida-tomo4.json",
+   "motivo": "Ressalva da aprovação do tomo 4 (1C2-16, 2026-12-15): a linha @conferencia passa a citar a correção dos algarismos no lugar de letras (1C2-15, registro-tomo4-e.json). Só a linha de metadados muda; o texto do sermão não muda."
+  },
+  {
+   "id": "v69-conferencia",
+   "codigo": "v69",
+   "bloco": "@conferencia",
+   "acao": "S",
+   "antes": "@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12): palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página (revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); medida final em revisao-1883/medida-tomo4.json",
+   "depois": "@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12; algarismos no lugar de letras corrigidos na 1C2-15): palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página (revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-tomo4-e.json, registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); medida final em revisao-1883/medida-tomo4.json",
+   "motivo": "Ressalva da aprovação do tomo 4 (1C2-16, 2026-12-15): a linha @conferencia passa a citar a correção dos algarismos no lugar de letras (1C2-15, registro-tomo4-e.json). Só a linha de metadados muda; o texto do sermão não muda."
+  },
+  {
+   "id": "v70-conferencia",
+   "codigo": "v70",
+   "bloco": "@conferencia",
+   "acao": "S",
+   "antes": "@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12): palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página (revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); medida final em revisao-1883/medida-tomo4.json",
+   "depois": "@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12; algarismos no lugar de letras corrigidos na 1C2-15): palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página (revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-tomo4-e.json, registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); medida final em revisao-1883/medida-tomo4.json",
+   "motivo": "Ressalva da aprovação do tomo 4 (1C2-16, 2026-12-15): a linha @conferencia passa a citar a correção dos algarismos no lugar de letras (1C2-15, registro-tomo4-e.json). Só a linha de metadados muda; o texto do sermão não muda."
+  },
+  {
+   "id": "v71-conferencia",
+   "codigo": "v71",
+   "bloco": "@conferencia",
+   "acao": "S",
+   "antes": "@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12): palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página (revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); medida final em revisao-1883/medida-tomo4.json",
+   "depois": "@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12; algarismos no lugar de letras corrigidos na 1C2-15): palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página (revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-tomo4-e.json, registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); medida final em revisao-1883/medida-tomo4.json",
+   "motivo": "Ressalva da aprovação do tomo 4 (1C2-16, 2026-12-15): a linha @conferencia passa a citar a correção dos algarismos no lugar de letras (1C2-15, registro-tomo4-e.json). Só a linha de metadados muda; o texto do sermão não muda."
+  },
+  {
+   "id": "v72-conferencia",
+   "codigo": "v72",
+   "bloco": "@conferencia",
+   "acao": "S",
+   "antes": "@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12): palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página (revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); medida final em revisao-1883/medida-tomo4.json",
+   "depois": "@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12; algarismos no lugar de letras corrigidos na 1C2-15): palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página (revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-tomo4-e.json, registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); medida final em revisao-1883/medida-tomo4.json",
+   "motivo": "Ressalva da aprovação do tomo 4 (1C2-16, 2026-12-15): a linha @conferencia passa a citar a correção dos algarismos no lugar de letras (1C2-15, registro-tomo4-e.json). Só a linha de metadados muda; o texto do sermão não muda."
+  },
+  {
+   "id": "v73-conferencia",
+   "codigo": "v73",
+   "bloco": "@conferencia",
+   "acao": "S",
+   "antes": "@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12): palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página (revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); medida final em revisao-1883/medida-tomo4.json",
+   "depois": "@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12; algarismos no lugar de letras corrigidos na 1C2-15): palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página (revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-tomo4-e.json, registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); medida final em revisao-1883/medida-tomo4.json",
+   "motivo": "Ressalva da aprovação do tomo 4 (1C2-16, 2026-12-15): a linha @conferencia passa a citar a correção dos algarismos no lugar de letras (1C2-15, registro-tomo4-e.json). Só a linha de metadados muda; o texto do sermão não muda."
+  },
+  {
+   "id": "v74-conferencia",
+   "codigo": "v74",
+   "bloco": "@conferencia",
+   "acao": "S",
+   "antes": "@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12): palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página (revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); medida final em revisao-1883/medida-tomo4.json",
+   "depois": "@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12; algarismos no lugar de letras corrigidos na 1C2-15): palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página (revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-tomo4-e.json, registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); medida final em revisao-1883/medida-tomo4.json",
+   "motivo": "Ressalva da aprovação do tomo 4 (1C2-16, 2026-12-15): a linha @conferencia passa a citar a correção dos algarismos no lugar de letras (1C2-15, registro-tomo4-e.json). Só a linha de metadados muda; o texto do sermão não muda."
+  },
+  {
+   "id": "v75-conferencia",
+   "codigo": "v75",
+   "bloco": "@conferencia",
+   "acao": "S",
+   "antes": "@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12): palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página (revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); medida final em revisao-1883/medida-tomo4.json",
+   "depois": "@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12; algarismos no lugar de letras corrigidos na 1C2-15): palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página (revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-tomo4-e.json, registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); medida final em revisao-1883/medida-tomo4.json",
+   "motivo": "Ressalva da aprovação do tomo 4 (1C2-16, 2026-12-15): a linha @conferencia passa a citar a correção dos algarismos no lugar de letras (1C2-15, registro-tomo4-e.json). Só a linha de metadados muda; o texto do sermão não muda."
+  },
+  {
+   "id": "v76-conferencia",
+   "codigo": "v76",
+   "bloco": "@conferencia",
+   "acao": "S",
+   "antes": "@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12): palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página (revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); medida final em revisao-1883/medida-tomo4.json",
+   "depois": "@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12; algarismos no lugar de letras corrigidos na 1C2-15): palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página (revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-tomo4-e.json, registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); medida final em revisao-1883/medida-tomo4.json",
+   "motivo": "Ressalva da aprovação do tomo 4 (1C2-16, 2026-12-15): a linha @conferencia passa a citar a correção dos algarismos no lugar de letras (1C2-15, registro-tomo4-e.json). Só a linha de metadados muda; o texto do sermão não muda."
+  },
+  {
+   "id": "v77-conferencia",
+   "codigo": "v77",
+   "bloco": "@conferencia",
+   "acao": "S",
+   "antes": "@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12): palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página (revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); medida final em revisao-1883/medida-tomo4.json",
+   "depois": "@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12; algarismos no lugar de letras corrigidos na 1C2-15): palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página (revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-tomo4-e.json, registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); medida final em revisao-1883/medida-tomo4.json",
+   "motivo": "Ressalva da aprovação do tomo 4 (1C2-16, 2026-12-15): a linha @conferencia passa a citar a correção dos algarismos no lugar de letras (1C2-15, registro-tomo4-e.json). Só a linha de metadados muda; o texto do sermão não muda."
+  },
+  {
+   "id": "v78-conferencia",
+   "codigo": "v78",
+   "bloco": "@conferencia",
+   "acao": "S",
+   "antes": "@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12): palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página (revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); medida final em revisao-1883/medida-tomo4.json",
+   "depois": "@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12; algarismos no lugar de letras corrigidos na 1C2-15): palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página (revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-tomo4-e.json, registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); medida final em revisao-1883/medida-tomo4.json",
+   "motivo": "Ressalva da aprovação do tomo 4 (1C2-16, 2026-12-15): a linha @conferencia passa a citar a correção dos algarismos no lugar de letras (1C2-15, registro-tomo4-e.json). Só a linha de metadados muda; o texto do sermão não muda."
+  },
+  {
+   "id": "v79-conferencia",
+   "codigo": "v79",
+   "bloco": "@conferencia",
+   "acao": "S",
+   "antes": "@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12): palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página (revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); medida final em revisao-1883/medida-tomo4.json",
+   "depois": "@conferencia revisto pela edição de 1883 (tarefas 1C2-03 a 1C2-12; algarismos no lugar de letras corrigidos na 1C2-15): palavras, hífens internos, números de seção, epígrafe, cabeçalho, notas e chamadas de 1883 conferidos na imagem da página (revisao-1883/registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json, registro-tomo4-d.json, registro-tomo4-e.json, registro-notas-tomo4.json, registro-chamadas-tomo4.json, cabecalhos-tomo4.json, origem-notas-tomo4.json); pontuação pendente (V13); diferenças que o segundo OCR lê como o texto não vistas na imagem (V18); medida final em revisao-1883/medida-tomo4.json",
+   "motivo": "Ressalva da aprovação do tomo 4 (1C2-16, 2026-12-15): a linha @conferencia passa a citar a correção dos algarismos no lugar de letras (1C2-15, registro-tomo4-e.json). Só a linha de metadados muda; o texto do sermão não muda."
+  }
+ ]
+}

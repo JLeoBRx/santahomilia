@@ -1,0 +1,126 @@
+# Decisão V11 — parênteses da edição de 1883, tomo 4 (11/12/2026)
+# Uma linha por item do levantamento (itens-tomo4), cada um conferido na imagem da página de 1883.
+# Colunas: id, ação, argumentos. A = parênteses repostos como na proposta; T = trecho tirado da imagem
+# (arg 1: o trecho como fica; arg 2: motivo); P = já estavam no texto de trabalho; N = não há parêntese
+# de 1883 no ponto (leitura do OCR); F = fora desta passada; X = resolvido com outro item; D = em dúvida,
+# não aplicado. Em P, N, F, X e D, o 2º argumento (opcional) dá o trecho certo do texto de trabalho.
+# Linhas «#P»: diferenças de palavras ou de pontuação vistas na imagem durante a passada; NÃO aplicadas.
+v64-p001	N	linha da nota «(1) Au moment des récoltes.»: não há parêntese no corpo (o OCR leu «des» como «(les»)
+v64-p002	A
+v64-p003	A
+v66-p001	A
+v66-p002	A
+v66-p003	A
+v66-p004	A
+v66-p005	A
+v66-p006	A
+v66-p007	A
+v66-p008	A
+v67-p001	N	«à l’ange : « Ah !» sem parêntese em 1883 (o OCR leu «Ah!» como «Al)»)
+v67-p002	A
+v67-p003	A
+v67-p004	A
+v67-p005	A
+v67-p006	A
+v68-p001	A
+v68-p002	A
+v68-p003	A
+v68-p004	A
+v68-p005	A
+v69-p001	A
+v69-p002	P
+v69-p003	P
+v69-p004	P
+v69-p005	P
+v69-p006	A
+v69-p007	P
+v69-p008	A
+v69-p009	P
+v69-p010	P
+v70-p001	P	referência da epígrafe; já está entre parênteses no cabeçalho do texto de trabalho (o item foi alinhado no lugar errado)	(S. MATTH., XVIII, 10. )
+v70-p002	N	«trai-taient» sem parêntese em 1883 (o OCR leu «{aient»)
+v70-p003	A
+v70-p004	A
+v70-p005	A
+v70-q001	N	«des saints anges» sem parêntese em 1883 (o segundo OCR leu «(saints»)
+v70-p006	A
+v70-p007	A
+v71-p001	P	referência da epígrafe; já está entre parênteses no cabeçalho do texto de trabalho	(LÉVIT., XIXX, 2.)
+v71-p002	A
+v71-p003	A
+v71-p004	A
+v71-p005	A
+v72-p001	A
+v72-p002	P
+v72-p003	P
+v72-p004	P
+v72-p005	A
+v72-p006	A
+v72-p007	A
+v73-p001	A
+v73-p002	A
+v74-p001	A
+v74-p002	A
+v74-p003	A
+v74-p004	A
+v74-p005	A
+v75-p001	A
+v75-p002	A
+v75-p003	A
+v75-p004	A
+v75-p005	A
+v75-p006	A
+v75-p007	A
+v75-p008	A
+v75-p009	A
+v75-p010	A
+v75-p011	A
+v75-p012	A
+v75-p013	A
+v76-p001	A
+v76-p002	A
+v76-p003	A
+v76-p004	A
+v76-p005	A
+v76-p006	A
+v76-p007	A
+v76-p008	A
+v76-p009	A
+v76-p010	A
+v76-p011	A
+v76-p012	A
+v76-p013	A
+v76-p014	A
+v77-p001	A
+v77-p002	A
+v77-p003	A
+v77-p004	A
+v77-p005	A
+v77-p006	A
+v77-p007	A
+v77-p008	A
+v77-p009	A
+v77-p010	A
+v77-p011	A
+v78-p001	A
+v78-p002	A
+v78-p003	A
+v78-p004	A
+v78-p005	A
+v78-p006	A
+v78-p007	A
+v78-p008	A
+v78-p009	A
+v78-p010	A
+v78-p011	A
+v78-p012	P
+v79-p001	A
+v79-p002	A
+v79-p003	A
+v79-p004	A
+v79-p005	A
+v79-p006	A
+v79-p007	A
+#P v71-p001	1883 «(Lévit., xix, 2.)»; o texto de trabalho tem «XIXX» — não corrigido nesta passada
+#P v76-p014	1883 «(divine), ô qu’elle»; texto de trabalho «(divine), oh ! qu’elle» — não corrigido nesta passada
+#P v77-p007	1883 «d’un voisin, se prêtera» (vírgula dentro do parêntese); texto de trabalho «d’un voisin se prêtera» — não corrigido nesta passada

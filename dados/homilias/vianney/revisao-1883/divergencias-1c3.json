@@ -1,0 +1,243 @@
+{
+ "_leia": [
+  "Tarefa 1C3-06: divergências adiadas da V11 e decisões específicas (V21, V23, V24 e a regra geral da Etapa 1). Gerado por ferramentas/homilias/vianney/divergencias_1c3.py aplicar, a partir de revisao-1883/divergencias-1c3.tsv.",
+  "Cada caso é um dos nomeados pelas decisões e foi visto na imagem de 1883 («leitura_1883»: «|» marca o fim da linha impressa). «antes», «texto» e «depois» localizam o caso, uma vez só, no texto da 1C3-05.",
+  "As notas, as chamadas e os parágrafos não mudam; a nota 4 de v04 (1893) fica como variante.",
+  "Camada posterior à V13 (revisao-1883/camadas-posteriores.json, id «1C3-06», depois da «1C3-05»): «itens» tem cada troca com posicao_antes e posicao_depois; desfeitas da última para a primeira, volta o texto da 1C3-05."
+ ],
+ "tarefa": "1C3-06",
+ "fase": "conferência na imagem, decisão e aplicação",
+ "data": "2026-12-17",
+ "ponto_de_partida": "e0834c6",
+ "autorizacao": "Documento do responsável de 16/12/2026 («Vianney — Aprovação da V13, atualização documental e execução da 1C3»), 1C3-06; «Iniciar 1C3-06». Decisões V21, V23 e V24 do responsável.",
+ "criterios": {
+  "V21": "v21, v28 e v42 seguem a forma impressa em 1883, hífen e posição; só estes três casos",
+  "V23": "a referência «(Dan. IV, 24).» de 1883 pertence ao corpo; a nota 4 de 1893 fica como variante; o parêntese solto só muda se a imagem de 1883 demonstrar a solução",
+  "V24": "números de seção de v01 e v66 com ponto («I. – »); v78, apóstrofo solto retirado; v19, direção das aspas conferida na imagem, sem mudar palavras nem outra pontuação; v01 «la victime» de 1883 (regra geral da Etapa 1)"
+ },
+ "resumo": {
+  "casos": 9,
+  "vistos_na_imagem": 9,
+  "por_decisao": {
+   "V24": 5,
+   "V23": 1,
+   "V21": 3
+  },
+  "sermoes_alterados": 8,
+  "trocas": 9
+ },
+ "observacoes": [
+  {
+   "assunto": "v04: grafia da referência e espaço antes da chamada",
+   "texto": "«par l’aumône [^4]. ” (Dan. IV, 24). Il y a»",
+   "tratamento": "A referência segue a forma escrita na V23, «(Dan. IV, 24).»; 1883 imprime o numeral em versalete («iv»). A pontuação é a de 1883 («aumône. » (Dan. iv, 24).»): ponto antes das aspas de fecho e referência depois delas. A chamada [^4] fica onde estava, com o espaço que a camada recebida tem antes dela (há outros seis casos de espaço antes da chamada no corpus, fora do escopo, como na V13); a nota 4 de 1893 («Dan. IV, 24.») fica como variante (V23, V10)."
+  },
+  {
+   "assunto": "v19: aspas",
+   "texto": "«en lui disant : “ Oh ! mon Père, … cette nuit. ” “ Allez, mon ami, lui dit le Père, recommandez-vous à la sainte Vierge ; ” il lui donna»",
+   "tratamento": "1883 não imprime aspas neste trecho (p. 354 do PDF do tomo 1). A imagem mostra o fim da fala do pecador («cette nuit.») e a fala do Padre, de «Allez» a «Vierge ;», com a incisa «lui dit le Père» e a narração depois: a aspa antes de «Allez» abre uma fala. Só ela muda de direção (V24); as aspas, que são da camada recebida, ficam."
+  }
+ ],
+ "decisoes": [
+  {
+   "id": "D01",
+   "sermao": "v01",
+   "tomo": 1,
+   "decisao": "V24",
+   "antes": "",
+   "texto": "I – Nous lisons",
+   "depois": "",
+   "novo": "I. – Nous lisons",
+   "pagina_1883_pdf": "22",
+   "leitura_1883": "I. — Nous lisons dans l’Écriture sainte, M. F., que|",
+   "evidencia": "V24, números de seção: 1883 imprime «I. — Nous» (ponto e travessão longo), no início da primeira parte. Segue-se o ponto de 1883 e mantém-se o travessão do projeto, como em «II. – » e «III. – » do mesmo sermão."
+  },
+  {
+   "id": "D02",
+   "sermao": "v01",
+   "tomo": 1,
+   "decisao": "V24",
+   "antes": "où vous ",
+   "texto": "(serez) les victimes de ma colère",
+   "depois": " éternelle",
+   "novo": "(serez) la victime de ma colère",
+   "pagina_1883_pdf": "30",
+   "leitura_1883": "dits, allez aux enfers, où vous (serez) la victime de ma|",
+   "evidencia": "V24, regra geral da Etapa 1: 1883 imprime «la victime» no singular; a camada recebida tem «les victimes». Só o artigo e o substantivo mudam; o parêntese «(serez)» fica."
+  },
+  {
+   "id": "D03",
+   "sermao": "v04",
+   "tomo": 1,
+   "decisao": "V23",
+   "antes": "“ Rachetez vos péchés ",
+   "texto": "par l’aumône [^4]). ” Il y a",
+   "depois": " plusieurs sortes",
+   "novo": "par l’aumône [^4]. ” (Dan. IV, 24). Il y a",
+   "pagina_1883_pdf": "97",
+   "leitura_1883": "donosor : « Rachetez vos péchés par l’aumône. » (Dan.| iv, 24). Il y a plusieurs sortes d’aumônes : celles qui|",
+   "evidencia": "V23: 1883 imprime a referência no corpo, depois das aspas de fecho: «l’aumône. » (Dan. iv, 24). Il y a». A camada recebida trocou a referência pela nota 4 e deixou o seu parêntese de fecho: «aumône [^4]). ”». A imagem demonstra que o parêntese solto é o fecho de «(Dan. iv, 24)»; a referência volta ao corpo com a pontuação de 1883 (ponto antes das aspas), na forma escrita pela V23 («IV»; 1883 em versalete). A chamada [^4] e a nota 4 de 1893 ficam (variante)."
+  },
+  {
+   "id": "D04",
+   "sermao": "v19",
+   "tomo": 1,
+   "decisao": "V24",
+   "antes": "et mon temps vient ",
+   "texto": "cette nuit. ” ” Allez, mon ami",
+   "depois": ", lui dit le Père",
+   "novo": "cette nuit. ” “ Allez, mon ami",
+   "pagina_1883_pdf": "354",
+   "leitura_1883": "donné au diable, et mon temps vient cette nuit. Allez,| mon ami, lui dit le Père, recommandez-vous à la sainte| Vierge; il lui donna un chapelet et le renvoya.",
+   "evidencia": "V24, direção das aspas: 1883 não imprime aspas aqui, mas mostra que a fala do pecador acaba em «cette nuit.» e que a do Padre começa em «Allez» e acaba em «Vierge;», com a incisa «lui dit le Père» e a narração depois. A segunda aspa, antes de «Allez», abre uma fala: «”» passa a «“». Nada mais muda."
+  },
+  {
+   "id": "D05",
+   "sermao": "v21",
+   "tomo": 1,
+   "decisao": "V21",
+   "antes": "nous, ",
+   "texto": "(non seulement) comme Dieu",
+   "depois": ", mais en corps",
+   "novo": "(non-seulement) comme Dieu",
+   "pagina_1883_pdf": "406",
+   "leitura_1883": "nous, (non-seulement) comme Dieu, mais en corps et en|",
+   "evidencia": "V21: 1883 imprime «(non-seulement)», com hífen; reproduz-se o hífen. Só este caso em v21."
+  },
+  {
+   "id": "D06",
+   "sermao": "v28",
+   "tomo": 2,
+   "decisao": "V21",
+   "antes": "direz-vous, ",
+   "texto": "(non) seulement il ne m’en",
+   "depois": " fâcherait pas",
+   "novo": "(non-)seulement il ne m’en",
+   "pagina_1883_pdf": "116",
+   "leitura_1883": "direz-vous, (non-)seulement il ne m’en fâcherait pas;|",
+   "evidencia": "V21: 1883 imprime «(non-)seulement», com o hífen dentro dos parênteses; reproduz-se o hífen e a sua posição. Só este caso em v28."
+  },
+  {
+   "id": "D07",
+   "sermao": "v42",
+   "tomo": 2,
+   "decisao": "V21",
+   "antes": "si méchants, ",
+   "texto": "croyez (vous que) Joseph",
+   "depois": " fût de même",
+   "novo": "croyez-(vous que) Joseph",
+   "pagina_1883_pdf": "420",
+   "leitura_1883": "misérables et si méchants, croyez-(vous que) Joseph fût|",
+   "evidencia": "V21: 1883 imprime «croyez-(vous que)», com hífen antes do parêntese; reproduz-se o hífen. Só este caso em v42."
+  },
+  {
+   "id": "D08",
+   "sermao": "v66",
+   "tomo": 4,
+   "decisao": "V24",
+   "antes": "",
+   "texto": "I – Si nous ouvrons",
+   "depois": " les Livres saints",
+   "novo": "I. – Si nous ouvrons",
+   "pagina_1883_pdf": "51",
+   "leitura_1883": "I. Si nous ouvrons les Livres saints, nous voyons que|",
+   "evidencia": "V24, números de seção: 1883 imprime «I. Si» (com ponto, sem travessão), no início da primeira parte. Segue-se o ponto de 1883 e mantém-se o travessão do projeto, como em «III. – La» do mesmo sermão."
+  },
+  {
+   "id": "D09",
+   "sermao": "v78",
+   "tomo": 4,
+   "decisao": "V24",
+   "antes": "mais, ",
+   "texto": "ô mon Dieu’ ! comment",
+   "depois": " l’ont-ils reçu",
+   "novo": "ô mon Dieu ! comment",
+   "pagina_1883_pdf": "258",
+   "leitura_1883": "ce sacrement; mais, ô mon Dieu! comment l’ont-ils|",
+   "evidencia": "V24, erro de digitação da camada de 1893: 1883 imprime «ô mon Dieu! comment», sem apóstrofo. Retira-se só o apóstrofo solto; o espaço antes de «!» é o do projeto."
+  }
+ ],
+ "itens": [
+  {
+   "id": "v01-d001",
+   "codigo": "v01",
+   "decisao": "D01",
+   "posicao_antes": 6162,
+   "posicao_depois": 6162,
+   "antes": "",
+   "depois": "."
+  },
+  {
+   "id": "v01-d002",
+   "codigo": "v01",
+   "decisao": "D02",
+   "posicao_antes": 20824,
+   "posicao_depois": 20825,
+   "antes": "es victimes",
+   "depois": "a victime"
+  },
+  {
+   "id": "v04-d001",
+   "codigo": "v04",
+   "decisao": "D03",
+   "posicao_antes": 24351,
+   "posicao_depois": 24351,
+   "antes": "). ”",
+   "depois": ". ” (Dan. IV, 24)."
+  },
+  {
+   "id": "v19-d001",
+   "codigo": "v19",
+   "decisao": "D04",
+   "posicao_antes": 18397,
+   "posicao_depois": 18397,
+   "antes": "”",
+   "depois": "“"
+  },
+  {
+   "id": "v21-d001",
+   "codigo": "v21",
+   "decisao": "D05",
+   "posicao_antes": 22972,
+   "posicao_depois": 22972,
+   "antes": " ",
+   "depois": "-"
+  },
+  {
+   "id": "v28-d001",
+   "codigo": "v28",
+   "decisao": "D06",
+   "posicao_antes": 15622,
+   "posicao_depois": 15622,
+   "antes": ") ",
+   "depois": "-)"
+  },
+  {
+   "id": "v42-d001",
+   "codigo": "v42",
+   "decisao": "D07",
+   "posicao_antes": 27069,
+   "posicao_depois": 27069,
+   "antes": " ",
+   "depois": "-"
+  },
+  {
+   "id": "v66-d001",
+   "codigo": "v66",
+   "decisao": "D08",
+   "posicao_antes": 3641,
+   "posicao_depois": 3641,
+   "antes": "",
+   "depois": "."
+  },
+  {
+   "id": "v78-d001",
+   "codigo": "v78",
+   "decisao": "D09",
+   "posicao_antes": 2061,
+   "posicao_depois": 2061,
+   "antes": "’",
+   "depois": ""
+  }
+ ]
+}

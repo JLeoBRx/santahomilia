@@ -1,0 +1,172 @@
+# segunda passada do tomo 2: trocas curtas entre palavras reais que a primeira passada tinha tomado por ruído do OCR
+# id	acao	arg1	arg2
+v23-b001	A
+v23-b002	A
+v23-b003	A
+v23-b004	A
+v23-b005	A
+v23-b006	A
+v23-b007	A
+v23-b008	A
+v23-b009	A
+v23-b010	A
+v24-b001	A
+v24-b002	A
+v24-b003	A
+v24-b004	A
+v24-b005	A
+v24-b006	A
+v25-b001	A
+v25-b002	A
+v25-b003	A
+v25-b004	A
+v25-b005	A
+v26-b001	A
+v26-b002	A
+v26-b003	A
+v26-b004	A
+v26-b005	A
+v26-b006	A
+v26-b007	A
+v27-b001	A
+v27-b002	A
+v27-b003	A
+v27-b004	A
+v27-b005	A
+v27-b006	A
+v27-b007	A
+v27-b008	A
+v27-b009	A
+v27-b010	A
+v27-b011	A
+v27-b012	A
+v28-b001	M	«cælis» (Vulgata); a ligadura da imagem de 1883 não é legível com segurança
+v28-b002	M	letra capitular; o texto de trabalho («Telles») está de acordo com 1883
+v28-b003	A
+v28-b004	A
+v28-b005	A
+v28-b006	M	o texto de trabalho está de acordo com 1883 («en»); o OCR leu mal
+v28-b007	A
+v28-b008	A
+v28-b009	A
+v28-b010	A
+v29-b001	M	o texto de trabalho está de acordo com 1883 («faire»); o OCR leu mal a linha da capitular
+v29-b002	A
+v29-b003	A
+v29-b004	A
+v29-b005	A
+v29-b006	A
+v29-b007	A
+v29-b008	A
+v30-b001	A
+v30-b002	A
+v30-b003	A
+v31-b001	M	letra capitular; o texto de trabalho está de acordo com 1883
+v31-b002	M	o texto de trabalho está de acordo com 1883 («Caïn,»); o OCR leu mal
+v31-b003	A
+v31-b004	A
+v31-b005	A
+v31-b006	A
+v31-b007	A
+v31-b008	A
+v32-b001	A
+v32-b002	M	o texto de trabalho está de acordo com 1883 («fils,»); o OCR leu mal
+v32-b003	A
+v32-b004	A
+v32-b005	A
+v32-b006	A
+v33-b001	M	o texto de trabalho está de acordo com 1883 («chaque»); o OCR leu mal
+v33-b002	A
+v33-b003	A
+v33-b004	A
+v33-b005	M	o texto de trabalho está de acordo com 1883 («en»); o OCR leu mal
+v33-b006	A
+v33-b007	A
+v34-b001	A
+v34-b002	A
+v34-b003	A
+v34-b004	A
+v34-b005	A
+v34-b006	A
+v34-b007	A
+v34-b008	A
+v34-b009	A
+v34-b010	A
+v34-b011	M	1883 imprime «trois jeune libertins» (erro tipográfico evidente); mantido «jeunes» (decisão V5)
+v34-b012	M	o texto de trabalho está de acordo com 1883 («brûlé»); o OCR leu mal
+v34-b013	A
+v34-b014	A
+v34-b015	A
+v34-b016	A
+v34-b017	A
+v34-b018	M	o texto de trabalho está de acordo com 1883 («monde,»); o OCR leu mal
+v34-b019	A
+v35-b001	A
+v35-b002	A
+v35-b003	A
+v35-b004	M	1883 imprime «aie» (erro tipográfico evidente por «ait»); mantido «ait» (decisão V5)
+v35-b005	M	o texto de trabalho está de acordo com 1883 («monde,»); o OCR leu mal
+v35-b006	A
+v36-b001	A
+v36-b002	A
+v36-b003	A
+v36-b004	A
+v37-b001	A
+v37-b002	M	o texto de trabalho está de acordo com 1883 («bien»); o OCR leu mal
+v37-b003	A
+v37-b004	M	o texto de trabalho está de acordo com 1883 («vie»); o OCR leu mal
+v37-b005	A
+v37-b006	A
+v38-b001	A
+v38-b002	A
+v38-b003	A
+v38-b004	A
+v38-b005	A
+v38-b006	A
+v38-b007	A
+v38-b008	A
+v39-b001	A
+v39-b002	A
+v39-b003	M	o texto de trabalho está de acordo com 1883 («du»); o OCR leu mal
+v39-b004	A
+v39-b005	M	o texto de trabalho está de acordo com 1883 («pour»); o OCR leu mal
+v40-b001	A
+v40-b002	A
+v40-b003	M	o texto de trabalho está de acordo com 1883 («sinon qu’il»); o OCR leu mal
+v40-b004	A
+v40-b005	M	o texto de trabalho está de acordo com 1883 («monde,»); o OCR leu mal
+v40-b006	A
+v41-b001	M	«cæteri» (Vulgata); a ligadura da imagem de 1883 não é legível com segurança
+v41-b002	A
+v41-b003	A
+v41-b004	A
+v41-b005	A
+v41-b006	M	1883 imprime «dont souvent il ne connaissent» (erro tipográfico evidente); mantido «ils» (decisão V5)
+v41-b007	A
+v41-b008	A
+v42-b001	A
+v42-b002	A
+v42-b003	A
+v42-b004	M	1883 imprime «se serait trop long» (erro tipográfico evidente); mantido «ce» (decisão V5)
+v42-b005	A
+v42-b006	M	o texto de trabalho está de acordo com 1883 («son»); o OCR leu mal
+v43-b001	A
+v43-b002	A
+v43-b003	M	o texto de trabalho está de acordo com 1883 («fait»); o OCR leu mal
+v43-b004	M	o texto de trabalho está de acordo com 1883 («le»); o OCR leu mal
+v43-b005	A
+v43-b006	A
+v43-b007	M	1883 imprime «qu’ils leur serait impossible» (erro tipográfico evidente); mantido «qu’il» (decisão V5)
+v43-b008	A
+v43-b009	M	o texto de trabalho está de acordo com 1883 («la»); o OCR leu mal
+v43-b010	A
+v43-b011	M	1883 imprime «que se soit» (erro tipográfico evidente); mantido «ce» (decisão V5)
+v44-b001	M	o texto de trabalho está de acordo com 1883 («VII,»); o OCR leu mal
+v44-b002	M	o texto de trabalho está de acordo com 1883 («en»); o OCR leu mal
+v44-b003	M	o texto de trabalho está de acordo com 1883 («bien»); o OCR leu mal
+v44-b004	A
+v44-b005	A
+v44-b006	A
+v44-b007	A
+v44-b008	A
+v44-b009	M	o texto de trabalho está de acordo com 1883 («fait»); o OCR leu mal

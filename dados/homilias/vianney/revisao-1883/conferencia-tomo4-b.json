@@ -1,0 +1,4801 @@
+{
+ "_leia": [
+  "Etapa 1C2, tarefa 1C2-05 (segunda passada do tomo 4), fase de conferência e decisão, autorizada pelo responsável em 13/12/2026: cada um dos 123 itens foi visto no recorte da página de 1883, ampliado quando havia dúvida de acento ou de ponto; a decisão de cada item está em decisoes-tomo4-b.tsv (formato da ferramenta revisao_1883.py).",
+  "A aplicação é uma fase separada, que depende de autorização específica: até lá o texto de trabalho (frances/) não muda.",
+  "Campos: leitura_atual = texto de trabalho (transcrição de 1893) no trecho do item; leitura_1883 = o que a imagem de 1883 mostra no mesmo ponto; decisao.resultado = o trecho depois da aplicação (igual à leitura atual quando nada muda); justificativa = o que foi visto e a regra aplicada.",
+  "Páginas: pagina_1883_pdf é a página do PDF de 1883 (a mesma dos outros registros); pagina_1883_impressa é o número impresso, que no tomo 4 é sempre a página do PDF menos 8. O deslocamento foi conferido no cabeçalho corrente de 89 das 94 páginas usadas (77 pela camada de texto do PDF, 12 vistas na imagem); as páginas 105, 143, 171, 223 e 243 do PDF abrem um sermão e não têm número impresso: o número dado é o da sequência, entre páginas numeradas.",
+  "Recorte: folha_de_conferencia é a folha (5 recortes cada) da página de conferência entregue ao responsável; caixas_no_pdf são as caixas marcadas em vermelho no recorte, em pontos da página do PDF ([página, [x0, y0, x1, y1]]). As imagens não vão para o repositório: são refeitas da página do PDF com essas caixas.",
+  "Critérios (regras já aprovadas): palavras seguem 1883 (V11); erro evidente de 1883 no próprio sintagma ou período (pessoa, número, tempo, acento obrigatório, subjuntivo exigido pela conjunção) → mantida a forma correta do texto (V5); outra grafia da mesma palavra (paie/paye, auprès/au près) → mantida (V11: particularidades ortográficas não se restauram); pontuação fica para a passada própria (V13), mesmo quando está colada à palavra trocada; maiúscula sem acento em 1883 («A») → o texto já concorda.",
+  "Atualização de 13/12/2026 (aplicação da 1C2-05, autorizada pelo responsável): v66-b008 passou de pendência (D) a S, trecho inteiro, por decisão do responsável; a decisão da conferência fica em decisao_na_conferencia. As 83 trocas foram aplicadas ao texto de trabalho; o registro da aplicação, item a item, é registro-tomo4-b.json."
+ ],
+ "resumo": {
+  "itens": 123,
+  "por_grupo": {
+   "palavra da passada b": 88,
+   "acento": 21,
+   "palavras juntas ou separadas": 14
+  },
+  "por_acao": {
+   "A": 78,
+   "M": 39,
+   "T": 4,
+   "S": 1,
+   "R": 1
+  },
+  "mudariam_o_texto": 83,
+  "mantidos_por_V5": [
+   "v64-b004",
+   "v66-a002",
+   "v69-a002",
+   "v70-b002",
+   "v71-b002",
+   "v73-b003",
+   "v74-a001",
+   "v76-a002",
+   "v76-a005",
+   "v76-b002",
+   "v76-b012",
+   "v77-b001",
+   "v79-a001"
+  ],
+  "remetido_1C2_07": [
+   "v76-b016"
+  ],
+  "pendencia_na_conferencia": [
+   "v66-b008"
+  ],
+  "pendencia_resolvida": "v66-b008: S no trecho inteiro, por decisão do responsável (13/12/2026)",
+  "aplicacao": "aplicada em 2026-12-13: 83 trocas no texto de trabalho (registro-tomo4-b.json)"
+ },
+ "itens": [
+  {
+   "id": "v64-b001",
+   "sermao": "v64",
+   "bloco": "@paragrafo 1",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    10
+   ],
+   "pagina_1883_impressa": [
+    2
+   ],
+   "leitura_atual": "des",
+   "leitura_1883": "les",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "les",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 10) imprime «dans les flammes».",
+   "recorte": {
+    "folha_de_conferencia": "f01",
+    "caixas_no_pdf": [
+     [
+      10,
+      [
+       329.2334289550781,
+       226.66592407226562,
+       347.8582763671875,
+       247.44093322753906
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v64-b002",
+   "sermao": "v64",
+   "bloco": "@paragrafo 2",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    11
+   ],
+   "pagina_1883_impressa": [
+    3
+   ],
+   "leitura_atual": "crois",
+   "leitura_1883": "croix",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "croix",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 11) imprime «cette croix».",
+   "recorte": {
+    "folha_de_conferencia": "f01",
+    "caixas_no_pdf": [
+     [
+      11,
+      [
+       396.4598083496094,
+       647.2470092773438,
+       430.96527099609375,
+       668.02197265625
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v64-b003",
+   "sermao": "v64",
+   "bloco": "@paragrafo 3",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    13
+   ],
+   "pagina_1883_impressa": [
+    5
+   ],
+   "leitura_atual": "leurs péchés",
+   "leitura_1883": "leur péché",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "leur péché",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 13) imprime «pour leur péché».",
+   "recorte": {
+    "folha_de_conferencia": "f01",
+    "caixas_no_pdf": [
+     [
+      13,
+      [
+       104.98827362060547,
+       187.33584594726562,
+       131.8133087158203,
+       208.11085510253906
+      ]
+     ],
+     [
+      13,
+      [
+       137.97506713867188,
+       187.33584594726562,
+       176.9058380126953,
+       208.11085510253906
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v64-b004",
+   "sermao": "v64",
+   "bloco": "@paragrafo 4",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    13
+   ],
+   "pagina_1883_impressa": [
+    5
+   ],
+   "leitura_atual": "donne,",
+   "leitura_1883": "donnes,",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho (V5)",
+    "resultado": "donne,",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 13) imprime «que je te donnes,», erro evidente de pessoa no próprio sintagma: mantida a forma correta «donne» do texto (V5).",
+   "recorte": {
+    "folha_de_conferencia": "f01",
+    "caixas_no_pdf": [
+     [
+      13,
+      [
+       124.65221405029297,
+       328.7979736328125,
+       179.36851501464844,
+       349.5729675292969
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v64-b005",
+   "sermao": "v64",
+   "bloco": "@paragrafo 9",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    19
+   ],
+   "pagina_1883_impressa": [
+    11
+   ],
+   "leitura_atual": "grande",
+   "leitura_1883": "grandes",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "grandes",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 19) imprime «trop grandes ses souffrances».",
+   "recorte": {
+    "folha_de_conferencia": "f01",
+    "caixas_no_pdf": [
+     [
+      19,
+      [
+       143.99888610839844,
+       287.8818664550781,
+       199.28543090820312,
+       308.6568603515625
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v64-b006",
+   "sermao": "v64",
+   "bloco": "@paragrafo 13",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    24
+   ],
+   "pagina_1883_impressa": [
+    16
+   ],
+   "leitura_atual": "démon,",
+   "leitura_1883": "démons",
+   "decisao": {
+    "acao": "T",
+    "descricao": "seguir 1883 (texto tirado da imagem)",
+    "resultado": "démons,",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 24) imprime «à qui les démons faisaient», sem vírgula; muda só a palavra («démon» → «démons»). A vírgula do texto de trabalho fica: é pontuação, tratada na passada própria (V13).",
+   "recorte": {
+    "folha_de_conferencia": "f02",
+    "caixas_no_pdf": [
+     [
+      24,
+      [
+       139.87684631347656,
+       106.77194213867188,
+       192.13400268554688,
+       127.54694366455078
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v64-b007",
+   "sermao": "v64",
+   "bloco": "@paragrafo 13",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    24
+   ],
+   "pagina_1883_impressa": [
+    16
+   ],
+   "leitura_atual": "moyen:",
+   "leitura_1883": "moyens",
+   "decisao": {
+    "acao": "T",
+    "descricao": "seguir 1883 (texto tirado da imagem)",
+    "resultado": "moyens:",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 24) imprime «de quels moyens se servait-il», sem dois-pontos; muda só a palavra («moyen» → «moyens»). Os dois-pontos do texto de trabalho ficam: é pontuação, tratada na passada própria (V13).",
+   "recorte": {
+    "folha_de_conferencia": "f02",
+    "caixas_no_pdf": [
+     [
+      24,
+      [
+       160.4926300048828,
+       126.75393676757812,
+       212.87353515625,
+       147.52894592285156
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v65-a002",
+   "sermao": "v65",
+   "bloco": "@paragrafo 8",
+   "grupo": "acento",
+   "subcategoria": "acento que distingue palavras ou formas (a/à, fit/fît…)",
+   "triagem": "indeterminada",
+   "pagina_1883_pdf": [
+    36
+   ],
+   "pagina_1883_impressa": [
+    28
+   ],
+   "leitura_atual": "prit",
+   "leitura_1883": "prît",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "prît",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 36) imprime «prît», com circunflexo (o OCR 2 não leu).",
+   "recorte": {
+    "folha_de_conferencia": "f02",
+    "caixas_no_pdf": [
+     [
+      36,
+      [
+       192.8,
+       527.0,
+       217.4,
+       547.8
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v65-a003",
+   "sermao": "v65",
+   "bloco": "@paragrafo 9",
+   "grupo": "acento",
+   "subcategoria": "acento que distingue palavras ou formas (a/à, fit/fît…)",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    38
+   ],
+   "pagina_1883_impressa": [
+    30
+   ],
+   "leitura_atual": "prit",
+   "leitura_1883": "prît",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "prît",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 38) imprime «qu’on ne le prît».",
+   "recorte": {
+    "folha_de_conferencia": "f02",
+    "caixas_no_pdf": [
+     [
+      38,
+      [
+       369.2,
+       106.5,
+       394.1,
+       127.2
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v65-a004",
+   "sermao": "v65",
+   "bloco": "@paragrafo 9",
+   "grupo": "acento",
+   "subcategoria": "acento que distingue palavras ou formas (a/à, fit/fît…)",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    38
+   ],
+   "pagina_1883_impressa": [
+    30
+   ],
+   "leitura_atual": "A",
+   "leitura_1883": "A",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho",
+    "resultado": "A",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 38) imprime «A» sem acento (os OCR leram «À»): o texto já está de acordo.",
+   "recorte": {
+    "folha_de_conferencia": "f02",
+    "caixas_no_pdf": [
+     [
+      38,
+      [
+       131.9,
+       446.2,
+       142.7,
+       466.9
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v65-a005",
+   "sermao": "v65",
+   "bloco": "@paragrafo 14",
+   "grupo": "acento",
+   "subcategoria": "acento que distingue palavras ou formas (a/à, fit/fît…)",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    43
+   ],
+   "pagina_1883_impressa": [
+    35
+   ],
+   "leitura_atual": "fît",
+   "leitura_1883": "fît",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho",
+    "resultado": "fît",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 43) imprime «fît» (circunflexo gasto, visto em zoom alto): o texto já está de acordo.",
+   "recorte": {
+    "folha_de_conferencia": "f03",
+    "caixas_no_pdf": [
+     [
+      43,
+      [
+       140.8,
+       368.4,
+       155.1,
+       389.2
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v65-a006",
+   "sermao": "v65",
+   "bloco": "@paragrafo 16",
+   "grupo": "acento",
+   "subcategoria": "acento que distingue palavras ou formas (a/à, fit/fît…)",
+   "triagem": "indeterminada",
+   "pagina_1883_pdf": [
+    46
+   ],
+   "pagina_1883_impressa": [
+    38
+   ],
+   "leitura_atual": "eût",
+   "leitura_1883": "eût",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho",
+    "resultado": "eût",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 46) imprime «eût» (circunflexo visto em zoom alto): o texto já está de acordo.",
+   "recorte": {
+    "folha_de_conferencia": "f03",
+    "caixas_no_pdf": [
+     [
+      46,
+      [
+       190.6,
+       306.9,
+       211.6,
+       327.7
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v65-b001",
+   "sermao": "v65",
+   "bloco": "@paragrafo 1",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    30
+   ],
+   "pagina_1883_impressa": [
+    22
+   ],
+   "leitura_atual": "tout",
+   "leitura_1883": "toute",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "toute",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 30) imprime «a été toute employée».",
+   "recorte": {
+    "folha_de_conferencia": "f03",
+    "caixas_no_pdf": [
+     [
+      30,
+      [
+       307.66650390625,
+       406.1899719238281,
+       341.7561340332031,
+       426.9649658203125
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v65-b002",
+   "sermao": "v65",
+   "bloco": "@paragrafo 9",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    38
+   ],
+   "pagina_1883_impressa": [
+    30
+   ],
+   "leitura_atual": "étaient",
+   "leitura_1883": "était",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "était",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 38) imprime «où était l’enfant et sa mère».",
+   "recorte": {
+    "folha_de_conferencia": "f03",
+    "caixas_no_pdf": [
+     [
+      38,
+      [
+       342.8725280761719,
+       206.36593627929688,
+       372.4616394042969,
+       227.1409454345703
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v65-b003",
+   "sermao": "v65",
+   "bloco": "@paragrafo 11",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    40
+   ],
+   "pagina_1883_impressa": [
+    32
+   ],
+   "leitura_atual": "menaces",
+   "leitura_1883": "menace",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "menace",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 40) imprime «et les menace de la colère de Dieu».",
+   "recorte": {
+    "folha_de_conferencia": "f03",
+    "caixas_no_pdf": [
+     [
+      40,
+      [
+       130.36036682128906,
+       228.25186157226562,
+       181.2711181640625,
+       249.02687072753906
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v65-b004",
+   "sermao": "v65",
+   "bloco": "@paragrafo 13",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    42
+   ],
+   "pagina_1883_impressa": [
+    34
+   ],
+   "leitura_atual": "envoyèrent",
+   "leitura_1883": "envoyaient",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "envoyaient",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 42) imprime «qu’ils lui envoyaient tout ce».",
+   "recorte": {
+    "folha_de_conferencia": "f04",
+    "caixas_no_pdf": [
+     [
+      42,
+      [
+       50.43232345581055,
+       207.00088500976562,
+       126.64846801757812,
+       227.77589416503906
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v66-a002",
+   "sermao": "v66",
+   "bloco": "@paragrafo 3",
+   "grupo": "acento",
+   "subcategoria": "acento que distingue palavras ou formas (a/à, fit/fît…)",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    54
+   ],
+   "pagina_1883_impressa": [
+    46
+   ],
+   "leitura_atual": "eût",
+   "leitura_1883": "eut",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho (V5)",
+    "resultado": "eût",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 54) imprime «eut» sem circunflexo (zoom alto) depois de «jusqu’à ce que», que pede o subjuntivo: mantido «eût» (V5), como em v69-a002 e v79-a001.",
+   "recorte": {
+    "folha_de_conferencia": "f04",
+    "caixas_no_pdf": [
+     [
+      54,
+      [
+       343.2,
+       226.7,
+       364.5,
+       247.4
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v66-b001",
+   "sermao": "v66",
+   "bloco": "@paragrafo 1",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "indeterminada",
+   "pagina_1883_pdf": [
+    50
+   ],
+   "pagina_1883_impressa": [
+    42
+   ],
+   "leitura_atual": "vie",
+   "leitura_1883": "vie",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho",
+    "resultado": "vie",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 50) imprime «vie» (o OCR 1 leu «vin»): o texto já está de acordo.",
+   "recorte": {
+    "folha_de_conferencia": "f04",
+    "caixas_no_pdf": [
+     [
+      50,
+      [
+       197.92156982421875,
+       426.8068542480469,
+       218.00076293945312,
+       447.58184814453125
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v66-b002",
+   "sermao": "v66",
+   "bloco": "@paragrafo 3",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    53
+   ],
+   "pagina_1883_impressa": [
+    45
+   ],
+   "leitura_atual": "aller",
+   "leitura_1883": "allez",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "allez",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 53) imprime «vous allez m’ôter».",
+   "recorte": {
+    "folha_de_conferencia": "f04",
+    "caixas_no_pdf": [
+     [
+      53,
+      [
+       347.3131408691406,
+       427.44091796875,
+       377.896240234375,
+       448.2159118652344
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v66-b003",
+   "sermao": "v66",
+   "bloco": "@paragrafo 4",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "indeterminada",
+   "pagina_1883_pdf": [
+    54
+   ],
+   "pagina_1883_impressa": [
+    46
+   ],
+   "leitura_atual": "enfant",
+   "leitura_1883": "enfants",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "enfants",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 54) imprime «auront leurs enfants et leurs domestiques».",
+   "recorte": {
+    "folha_de_conferencia": "f04",
+    "caixas_no_pdf": [
+     [
+      54,
+      [
+       156.36952209472656,
+       548.9210205078125,
+       205.32997131347656,
+       569.6959838867188
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v66-b004",
+   "sermao": "v66",
+   "bloco": "@paragrafo 5",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    56
+   ],
+   "pagina_1883_impressa": [
+    48
+   ],
+   "leitura_atual": "qu’un",
+   "leitura_1883": "qu’une",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "qu’une",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 56) imprime «aussi ardente qu’une barre de fer».",
+   "recorte": {
+    "folha_de_conferencia": "f05",
+    "caixas_no_pdf": [
+     [
+      56,
+      [
+       297.199951171875,
+       266.630859375,
+       343.7646484375,
+       287.4058532714844
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v66-b005",
+   "sermao": "v66",
+   "bloco": "@paragrafo 6",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    58
+   ],
+   "pagina_1883_impressa": [
+    50
+   ],
+   "leitura_atual": "les",
+   "leitura_1883": "le",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "le",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 58) imprime «et qu’on le coupait en morceaux».",
+   "recorte": {
+    "folha_de_conferencia": "f05",
+    "caixas_no_pdf": [
+     [
+      58,
+      [
+       248.67071533203125,
+       486.4369812011719,
+       259.8547668457031,
+       507.21197509765625
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v66-b006",
+   "sermao": "v66",
+   "bloco": "@paragrafo 7",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "indeterminada",
+   "pagina_1883_pdf": [
+    60
+   ],
+   "pagina_1883_impressa": [
+    52
+   ],
+   "leitura_atual": "Antichius",
+   "leitura_1883": "Antiochus",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "Antiochus",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 60) imprime «Antiochus» (o texto tem «Antichius»).",
+   "recorte": {
+    "folha_de_conferencia": "f05",
+    "caixas_no_pdf": [
+     [
+      60,
+      [
+       190.3073272705078,
+       87.10696411132812,
+       259.8944396972656,
+       107.88196563720703
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v66-b007",
+   "sermao": "v66",
+   "bloco": "@paragrafo 12",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    64
+   ],
+   "pagina_1883_impressa": [
+    56
+   ],
+   "leitura_atual": "il",
+   "leitura_1883": "ils",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "ils",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 64) imprime «ils le blâmeront, ils en diront du mal».",
+   "recorte": {
+    "folha_de_conferencia": "f05",
+    "caixas_no_pdf": [
+     [
+      64,
+      [
+       397.7446594238281,
+       130.24295043945312,
+       413.03717041015625,
+       151.01795959472656
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v66-b008",
+   "sermao": "v66",
+   "bloco": "@paragrafo 13",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    65
+   ],
+   "pagina_1883_impressa": [
+    57
+   ],
+   "leitura_atual": "chassés. “",
+   "leitura_1883": "chassé. «",
+   "decisao": {
+    "acao": "S",
+    "descricao": "seguir 1883 no trecho inteiro, por decisão do responsável (13/12/2026)",
+    "trecho": "ne les avaient pas chassés.",
+    "resultado": "ne l’avaient pas chassé.",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 65) imprime «ne l’avaient pas chassé.»: o item cobria só «chassés», e aplicá-lo sozinho juntaria formas de 1883 e do texto; o responsável decidiu trocar o trecho inteiro «ne les avaient pas chassés.» por «ne l’avaient pas chassé.», preservando a aspa “ do texto.",
+   "recorte": {
+    "folha_de_conferencia": "f05",
+    "caixas_no_pdf": [
+     [
+      65,
+      [
+       382.44305419921875,
+       626.6309814453125,
+       431.3708801269531,
+       647.4059448242188
+      ]
+     ],
+     [
+      65,
+      [
+       29.180212020874023,
+       646.6129760742188,
+       36.6052131652832,
+       667.387939453125
+      ]
+     ]
+    ]
+   },
+   "decisao_na_conferencia": {
+    "acao": "D",
+    "descricao": "pendência: mantido o texto de trabalho até decisão do responsável",
+    "resultado": "chassés. “",
+    "justificativa": "1883 (p. 65) imprime «ne l’avaient pas chassé.»: o item cobre só «chassés», e a outra diferença («les» × «l’») não está no levantamento. Mantido até decisão do responsável."
+   }
+  },
+  {
+   "id": "v66-b009",
+   "sermao": "v66",
+   "bloco": "@paragrafo 14",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    67
+   ],
+   "pagina_1883_impressa": [
+    59
+   ],
+   "leitura_atual": "du",
+   "leitura_1883": "de",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "de",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 67) imprime «dans l’amour de Dieu».",
+   "recorte": {
+    "folha_de_conferencia": "f06",
+    "caixas_no_pdf": [
+     [
+      67,
+      [
+       216.63479614257812,
+       67.75894165039062,
+       231.9243621826172,
+       88.53394317626953
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v67-a002",
+   "sermao": "v67",
+   "bloco": "@paragrafo 8",
+   "grupo": "acento",
+   "subcategoria": "acento que distingue palavras ou formas (a/à, fit/fît…)",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    75
+   ],
+   "pagina_1883_impressa": [
+    67
+   ],
+   "leitura_atual": "obtînt",
+   "leitura_1883": "obtînt",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho",
+    "resultado": "obtînt",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 75) imprime «obtînt» (circunflexo visto em zoom alto): o texto já está de acordo.",
+   "recorte": {
+    "folha_de_conferencia": "f06",
+    "caixas_no_pdf": [
+     [
+      75,
+      [
+       270.0,
+       686.9,
+       323.4,
+       707.7
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v67-b002",
+   "sermao": "v67",
+   "bloco": "@paragrafo 8",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    75
+   ],
+   "pagina_1883_impressa": [
+    67
+   ],
+   "leitura_atual": "leurs",
+   "leitura_1883": "leur",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "leur",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 75) imprime «élever aussi leur voix».",
+   "recorte": {
+    "folha_de_conferencia": "f06",
+    "caixas_no_pdf": [
+     [
+      75,
+      [
+       176.03700256347656,
+       527.0359497070312,
+       203.3342742919922,
+       547.8109130859375
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v67-b004",
+   "sermao": "v67",
+   "bloco": "@paragrafo 10",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    78
+   ],
+   "pagina_1883_impressa": [
+    70
+   ],
+   "leitura_atual": "prière,",
+   "leitura_1883": "prières,",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "prières,",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 78) imprime «étant en prières,».",
+   "recorte": {
+    "folha_de_conferencia": "f06",
+    "caixas_no_pdf": [
+     [
+      78,
+      [
+       381.17236328125,
+       348.4629211425781,
+       434.076904296875,
+       369.2379150390625
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v67-b005",
+   "sermao": "v67",
+   "bloco": "@paragrafo 11",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    79
+   ],
+   "pagina_1883_impressa": [
+    71
+   ],
+   "leitura_atual": "croix",
+   "leitura_1883": "voix",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "voix",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 79) imprime «allez porter ma voix à ce malheureux».",
+   "recorte": {
+    "folha_de_conferencia": "f06",
+    "caixas_no_pdf": [
+     [
+      79,
+      [
+       277.783447265625,
+       207.31796264648438,
+       306.4647216796875,
+       228.0929718017578
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v67-b006",
+   "sermao": "v67",
+   "bloco": "@paragrafo 12",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "indeterminada",
+   "pagina_1883_pdf": [
+    81
+   ],
+   "pagina_1883_impressa": [
+    73
+   ],
+   "leitura_atual": "non",
+   "leitura_1883": "mon",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "mon",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 81) imprime «témoin de mon repentir».",
+   "recorte": {
+    "folha_de_conferencia": "f07",
+    "caixas_no_pdf": [
+     [
+      81,
+      [
+       403.6405334472656,
+       526.4020385742188,
+       432.7475280761719,
+       547.177001953125
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v68-b001",
+   "sermao": "v68",
+   "bloco": "@paragrafo 6",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "indeterminada",
+   "pagina_1883_pdf": [
+    94
+   ],
+   "pagina_1883_impressa": [
+    86
+   ],
+   "leitura_atual": "Oui,",
+   "leitura_1883": "Oui,",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho",
+    "resultado": "Oui,",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 94) imprime «Oui,» (o OCR 1 leu «Qui,»): o texto já está de acordo.",
+   "recorte": {
+    "folha_de_conferencia": "f07",
+    "caixas_no_pdf": [
+     [
+      94,
+      [
+       268.0185546875,
+       146.73593139648438,
+       298.9956359863281,
+       167.5109405517578
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v68-b002",
+   "sermao": "v68",
+   "bloco": "@paragrafo 6",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    94
+   ],
+   "pagina_1883_impressa": [
+    86
+   ],
+   "leitura_atual": "traités",
+   "leitura_1883": "traité",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "traité",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 94) imprime «Si Dieu nous avait traité».",
+   "recorte": {
+    "folha_de_conferencia": "f07",
+    "caixas_no_pdf": [
+     [
+      94,
+      [
+       299.7391662597656,
+       226.66586303710938,
+       335.8890686035156,
+       247.4408721923828
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v68-b003",
+   "sermao": "v68",
+   "bloco": "@paragrafo 10",
+   "grupo": "palavra da passada b",
+   "subcategoria": "variante",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    100
+   ],
+   "pagina_1883_impressa": [
+    92
+   ],
+   "leitura_atual": "n’avait été perdu.",
+   "leitura_1883": "n’avaient été perdus.",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "n’avaient été perdus.",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 100) imprime «n’avaient été perdus.».",
+   "recorte": {
+    "folha_de_conferencia": "f07",
+    "caixas_no_pdf": [
+     [
+      100,
+      [
+       369.6679382324219,
+       528.6220092773438,
+       432.1478271484375,
+       549.39697265625
+      ]
+     ],
+     [
+      100,
+      [
+       28.8623104095459,
+       548.6039428710938,
+       48.3227424621582,
+       569.37890625
+      ]
+     ],
+     [
+      100,
+      [
+       54.87158966064453,
+       548.6039428710938,
+       106.06548309326172,
+       569.37890625
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v68-b004",
+   "sermao": "v68",
+   "bloco": "@paragrafo 11",
+   "grupo": "palavra da passada b",
+   "subcategoria": "variante",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    101
+   ],
+   "pagina_1883_impressa": [
+    93
+   ],
+   "leitura_atual": "traitées durement : c’étaient",
+   "leitura_1883": "traité durement : c’était",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "traité durement : c’était",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 101) imprime «qu’il a traité durement : c’était les Pharisiens».",
+   "recorte": {
+    "folha_de_conferencia": "f07",
+    "caixas_no_pdf": [
+     [
+      101,
+      [
+       233.7625732421875,
+       469.6259460449219,
+       269.38775634765625,
+       490.40093994140625
+      ]
+     ],
+     [
+      101,
+      [
+       278.1680603027344,
+       469.6259460449219,
+       343.4565734863281,
+       490.40093994140625
+      ]
+     ],
+     [
+      101,
+      [
+       353.3397521972656,
+       469.6259460449219,
+       358.2847900390625,
+       490.40093994140625
+      ]
+     ],
+     [
+      101,
+      [
+       364.44158935546875,
+       469.6259460449219,
+       405.06524658203125,
+       490.40093994140625
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v68-b005",
+   "sermao": "v68",
+   "bloco": "@paragrafo 11",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    101
+   ],
+   "pagina_1883_impressa": [
+    93
+   ],
+   "leitura_atual": "close",
+   "leitura_1883": "chose",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "chose",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 101) imprime «dire la même chose».",
+   "recorte": {
+    "folha_de_conferencia": "f08",
+    "caixas_no_pdf": [
+     [
+      101,
+      [
+       395.99761962890625,
+       589.52099609375,
+       432.34149169921875,
+       610.2959594726562
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v69-a002",
+   "sermao": "v69",
+   "bloco": "@paragrafo 15",
+   "grupo": "acento",
+   "subcategoria": "acento que distingue palavras ou formas (a/à, fit/fît…)",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    118
+   ],
+   "pagina_1883_impressa": [
+    110
+   ],
+   "leitura_atual": "rendît",
+   "leitura_1883": "rendit",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho (V5)",
+    "resultado": "rendît",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 118) imprime «rendit» sem circunflexo (zoom alto) depois de «quoique», que pede o subjuntivo: mantido «rendît» (V5), como em v66-a002 e v79-a001.",
+   "recorte": {
+    "folha_de_conferencia": "f08",
+    "caixas_no_pdf": [
+     [
+      118,
+      [
+       84.4,
+       205.4,
+       126.3,
+       226.2
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v69-b001",
+   "sermao": "v69",
+   "bloco": "@paragrafo 1",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    105
+   ],
+   "pagina_1883_impressa": [
+    97
+   ],
+   "leitura_atual": "dirais-je,",
+   "leitura_1883": "dirai-je,",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "dirai-je,",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 105) imprime «vous le dirai-je,».",
+   "recorte": {
+    "folha_de_conferencia": "f08",
+    "caixas_no_pdf": [
+     [
+      105,
+      [
+       171.27684020996094,
+       491.511962890625,
+       228.79190063476562,
+       512.2869873046875
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v69-b002",
+   "sermao": "v69",
+   "bloco": "@paragrafo 1",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "indeterminada",
+   "pagina_1883_pdf": [
+    106
+   ],
+   "pagina_1883_impressa": [
+    98
+   ],
+   "leitura_atual": "attirent",
+   "leitura_1883": "attirent",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho",
+    "resultado": "attirent",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 106) imprime «attirent», partida no fim da linha (os OCR leram mal): o texto já está de acordo.",
+   "recorte": {
+    "folha_de_conferencia": "f08",
+    "caixas_no_pdf": [
+     [
+      106,
+      [
+       399.0121765136719,
+       546.3839721679688,
+       426.33123779296875,
+       567.158935546875
+      ]
+     ],
+     [
+      106,
+      [
+       25.374000549316406,
+       566.3660278320312,
+       36.698001861572266,
+       587.1409912109375
+      ]
+     ],
+     [
+      106,
+      [
+       42.089542388916016,
+       566.3660278320312,
+       54.0091438293457,
+       587.1409912109375
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v69-b003",
+   "sermao": "v69",
+   "bloco": "@paragrafo 4",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    108
+   ],
+   "pagina_1883_impressa": [
+    100
+   ],
+   "leitura_atual": "tendent",
+   "leitura_1883": "tend",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "tend",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 108) imprime «les piéges que nous tend le démon».",
+   "recorte": {
+    "folha_de_conferencia": "f08",
+    "caixas_no_pdf": [
+     [
+      108,
+      [
+       171.59506225585938,
+       429.6619873046875,
+       200.05953979492188,
+       450.4369812011719
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v69-b004",
+   "sermao": "v69",
+   "bloco": "@paragrafo 8",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    110
+   ],
+   "pagina_1883_impressa": [
+    102
+   ],
+   "leitura_atual": "fait",
+   "leitura_1883": "fait",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho",
+    "resultado": "fait",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 110) imprime «fait» (os OCR leram «fuit»): o texto já está de acordo.",
+   "recorte": {
+    "folha_de_conferencia": "f09",
+    "caixas_no_pdf": [
+     [
+      110,
+      [
+       91.66407012939453,
+       587.6179809570312,
+       113.12826538085938,
+       608.3929443359375
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v69-b006",
+   "sermao": "v69",
+   "bloco": "@paragrafo 12",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    114
+   ],
+   "pagina_1883_impressa": [
+    106
+   ],
+   "leitura_atual": "pécheur",
+   "leitura_1883": "pécheurs",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "pécheurs",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 114) imprime «tant de pécheurs».",
+   "recorte": {
+    "folha_de_conferencia": "f09",
+    "caixas_no_pdf": [
+     [
+      114,
+      [
+       339.101318359375,
+       46.82498550415039,
+       400.81005859375,
+       67.59998321533203
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v69-b007",
+   "sermao": "v69",
+   "bloco": "@paragrafo 16",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    119
+   ],
+   "pagina_1883_impressa": [
+    111
+   ],
+   "leitura_atual": "l’attache",
+   "leitura_1883": "l’attacha",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "l’attacha",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 119) imprime «On l’attacha à une colonne».",
+   "recorte": {
+    "folha_de_conferencia": "f09",
+    "caixas_no_pdf": [
+     [
+      119,
+      [
+       328.2808837890625,
+       348.1459655761719,
+       386.245361328125,
+       368.92095947265625
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v70-a002",
+   "sermao": "v70",
+   "bloco": "@paragrafo 11",
+   "grupo": "acento",
+   "subcategoria": "acento que distingue palavras ou formas (a/à, fit/fît…)",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    133
+   ],
+   "pagina_1883_impressa": [
+    125
+   ],
+   "leitura_atual": "a",
+   "leitura_1883": "à",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "à",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 133) imprime «le Seigneur à son dernier jugement».",
+   "recorte": {
+    "folha_de_conferencia": "f09",
+    "caixas_no_pdf": [
+     [
+      133,
+      [
+       246.5,
+       627.3,
+       253.9,
+       648.0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v70-b001",
+   "sermao": "v70",
+   "bloco": "@paragrafo 8",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    131
+   ],
+   "pagina_1883_impressa": [
+    123
+   ],
+   "leitura_atual": "voyions",
+   "leitura_1883": "voyons",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "voyons",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 131) imprime «quoique nous ne voyons pas» (o texto tem «voyions»).",
+   "recorte": {
+    "folha_de_conferencia": "f09",
+    "caixas_no_pdf": [
+     [
+      131,
+      [
+       210.28945922851562,
+       468.9919738769531,
+       258.3242492675781,
+       489.7669677734375
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v70-b002",
+   "sermao": "v70",
+   "bloco": "@paragrafo 9",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    132
+   ],
+   "pagina_1883_impressa": [
+    124
+   ],
+   "leitura_atual": "portais",
+   "leitura_1883": "portait",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho (V5)",
+    "resultado": "portais",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 132) imprime «c’était moi-même qui portait», erro evidente de pessoa no próprio sintagma: mantida a forma correta «portais» do texto (V5).",
+   "recorte": {
+    "folha_de_conferencia": "f10",
+    "caixas_no_pdf": [
+     [
+      132,
+      [
+       353.97650146484375,
+       406.5069580078125,
+       399.37591552734375,
+       427.2819519042969
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v70-b003",
+   "sermao": "v70",
+   "bloco": "@paragrafo 10",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    133
+   ],
+   "pagina_1883_impressa": [
+    125
+   ],
+   "leitura_atual": "comportés",
+   "leitura_1883": "comporté",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "comporté",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 133) imprime «pourquoi vous êtes-vous comporté».",
+   "recorte": {
+    "folha_de_conferencia": "f10",
+    "caixas_no_pdf": [
+     [
+      133,
+      [
+       346.6806640625,
+       266.9478759765625,
+       409.1833801269531,
+       287.7228698730469
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v70-b004",
+   "sermao": "v70",
+   "bloco": "@paragrafo 10",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    133
+   ],
+   "pagina_1883_impressa": [
+    125
+   ],
+   "leitura_atual": "défendus",
+   "leitura_1883": "défendu",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "défendu",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 133) imprime «je ne vous ai pas défendu».",
+   "recorte": {
+    "folha_de_conferencia": "f10",
+    "caixas_no_pdf": [
+     [
+      133,
+      [
+       58.362945556640625,
+       326.8948669433594,
+       111.6714859008789,
+       347.66986083984375
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v70-b005",
+   "sermao": "v70",
+   "bloco": "@paragrafo 12",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    134
+   ],
+   "pagina_1883_impressa": [
+    126
+   ],
+   "leitura_atual": "la",
+   "leitura_1883": "le",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "le",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 134) imprime «On ne voulait point le croire».",
+   "recorte": {
+    "folha_de_conferencia": "f10",
+    "caixas_no_pdf": [
+     [
+      134,
+      [
+       248.03233337402344,
+       688.48095703125,
+       259.21636962890625,
+       709.2559204101562
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v70-b006",
+   "sermao": "v70",
+   "bloco": "@paragrafo 14",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    136
+   ],
+   "pagina_1883_impressa": [
+    128
+   ],
+   "leitura_atual": "oubliions",
+   "leitura_1883": "oublions",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "oublions",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 136) imprime «que nous oublions» (o texto tem «oubliions»).",
+   "recorte": {
+    "folha_de_conferencia": "f10",
+    "caixas_no_pdf": [
+     [
+      136,
+      [
+       355.8770446777344,
+       166.40200805664062,
+       413.8821716308594,
+       187.17701721191406
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v70-b007",
+   "sermao": "v70",
+   "bloco": "@paragrafo 16",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    137
+   ],
+   "pagina_1883_impressa": [
+    129
+   ],
+   "leitura_atual": "tout",
+   "leitura_1883": "toute",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "toute",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 137) imprime «qu’il la passera toute entière».",
+   "recorte": {
+    "folha_de_conferencia": "f11",
+    "caixas_no_pdf": [
+     [
+      137,
+      [
+       203.3127899169922,
+       227.19168090820312,
+       237.2855682373047,
+       247.68968200683594
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v71-a002",
+   "sermao": "v71",
+   "bloco": "@paragrafo 7",
+   "grupo": "acento",
+   "subcategoria": "acento que distingue palavras ou formas (a/à, fit/fît…)",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    151
+   ],
+   "pagina_1883_impressa": [
+    143
+   ],
+   "leitura_atual": "là",
+   "leitura_1883": "la",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "la",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 151) imprime «le Seigneur la loue, la canonise».",
+   "recorte": {
+    "folha_de_conferencia": "f11",
+    "caixas_no_pdf": [
+     [
+      151,
+      [
+       226.8,
+       266.6,
+       238.8,
+       287.4
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v71-b001",
+   "sermao": "v71",
+   "bloco": "@paragrafo 1",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    143
+   ],
+   "pagina_1883_impressa": [
+    135
+   ],
+   "leitura_atual": "l’Élise",
+   "leitura_1883": "l’Église",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "l’Église",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 143) imprime «l’Église» (o texto tem «l’Élise»).",
+   "recorte": {
+    "folha_de_conferencia": "f11",
+    "caixas_no_pdf": [
+     [
+      143,
+      [
+       170.00889587402344,
+       591.1069946289062,
+       220.55335998535156,
+       611.8819580078125
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v71-b002",
+   "sermao": "v71",
+   "bloco": "@paragrafo 8",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    151
+   ],
+   "pagina_1883_impressa": [
+    143
+   ],
+   "leitura_atual": "les",
+   "leitura_1883": "le",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho (V5)",
+    "resultado": "les",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 151) imprime «Je dis 1° que le saints», erro evidente de número no próprio sintagma: mantida a forma correta «les» do texto (V5).",
+   "recorte": {
+    "folha_de_conferencia": "f11",
+    "caixas_no_pdf": [
+     [
+      151,
+      [
+       155.7380828857422,
+       526.7188720703125,
+       166.922119140625,
+       547.4938354492188
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v72-b001",
+   "sermao": "v72",
+   "bloco": "@paragrafo 7",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    164
+   ],
+   "pagina_1883_impressa": [
+    156
+   ],
+   "leitura_atual": "faits",
+   "leitura_1883": "fait",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "fait",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 164) imprime «n’a-t-il pas fait par les reliques».",
+   "recorte": {
+    "folha_de_conferencia": "f11",
+    "caixas_no_pdf": [
+     [
+      164,
+      [
+       28.863197326660156,
+       447.4239196777344,
+       51.215415954589844,
+       468.19891357421875
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v72-b002",
+   "sermao": "v72",
+   "bloco": "@paragrafo 8",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    165
+   ],
+   "pagina_1883_impressa": [
+    157
+   ],
+   "leitura_atual": "l’ont",
+   "leitura_1883": "l’on",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "l’on",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 165) imprime «que l’on faisait tant souffrir» (o texto tem «l’ont»).",
+   "recorte": {
+    "folha_de_conferencia": "f12",
+    "caixas_no_pdf": [
+     [
+      165,
+      [
+       267.7003173828125,
+       567.0009765625,
+       293.25421142578125,
+       587.7759399414062
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v72-b003",
+   "sermao": "v72",
+   "bloco": "@paragrafo 11",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    168
+   ],
+   "pagina_1883_impressa": [
+    160
+   ],
+   "leitura_atual": "Madeleine",
+   "leitura_1883": "Magdeleine",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "Magdeleine",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 168) imprime «Magdeleine»; nos tomos 1 a 3 as passadas de palavras já aplicaram «Madeleine» → «Magdeleine» (registros dos tomos 1 a 3).",
+   "recorte": {
+    "folha_de_conferencia": "f12",
+    "caixas_no_pdf": [
+     [
+      168,
+      [
+       103.08338165283203,
+       346.8769836425781,
+       181.66957092285156,
+       367.6519775390625
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v73-a002",
+   "sermao": "v73",
+   "bloco": "@paragrafo 4",
+   "grupo": "acento",
+   "subcategoria": "acento que distingue palavras ou formas (a/à, fit/fît…)",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    174
+   ],
+   "pagina_1883_impressa": [
+    166
+   ],
+   "leitura_atual": "fît",
+   "leitura_1883": "fît",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho",
+    "resultado": "fît",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 174) imprime «fît» (circunflexo visto em zoom alto): o texto já está de acordo.",
+   "recorte": {
+    "folha_de_conferencia": "f12",
+    "caixas_no_pdf": [
+     [
+      174,
+      [
+       387.6,
+       445.8,
+       401.9,
+       466.6
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v73-a004",
+   "sermao": "v73",
+   "bloco": "@paragrafo 14",
+   "grupo": "acento",
+   "subcategoria": "acento que distingue palavras ou formas (a/à, fit/fît…)",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    184
+   ],
+   "pagina_1883_impressa": [
+    176
+   ],
+   "leitura_atual": "fut",
+   "leitura_1883": "fût",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "fût",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 184) imprime «qu’il fût en vie».",
+   "recorte": {
+    "folha_de_conferencia": "f12",
+    "caixas_no_pdf": [
+     [
+      184,
+      [
+       417.7,
+       507.4,
+       435.3,
+       528.1
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v73-a005",
+   "sermao": "v73",
+   "bloco": "@paragrafo 16",
+   "grupo": "acento",
+   "subcategoria": "acento que distingue palavras ou formas (a/à, fit/fît…)",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    187
+   ],
+   "pagina_1883_impressa": [
+    179
+   ],
+   "leitura_atual": "A",
+   "leitura_1883": "A",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho",
+    "resultado": "A",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 187) imprime «A» sem acento (os OCR leram «À»): o texto já está de acordo.",
+   "recorte": {
+    "folha_de_conferencia": "f12",
+    "caixas_no_pdf": [
+     [
+      187,
+      [
+       50.4,
+       46.8,
+       61.2,
+       67.6
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v73-b002",
+   "sermao": "v73",
+   "bloco": "@paragrafo 3",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    173
+   ],
+   "pagina_1883_impressa": [
+    165
+   ],
+   "leitura_atual": "préparés",
+   "leitura_1883": "préparé",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "préparé",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 173) imprime «que le Seigneur vous a préparé».",
+   "recorte": {
+    "folha_de_conferencia": "f13",
+    "caixas_no_pdf": [
+     [
+      173,
+      [
+       153.51788330078125,
+       506.4188537597656,
+       206.2175750732422,
+       527.19384765625
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v73-b003",
+   "sermao": "v73",
+   "bloco": "@paragrafo 6",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    178
+   ],
+   "pagina_1883_impressa": [
+    170
+   ],
+   "leitura_atual": "suffi,",
+   "leitura_1883": "suffit,",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho (V5)",
+    "resultado": "suffi,",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 178) imprime «n’avait pas suffit,», forma errada do particípio: mantida a forma correta «suffi» do texto (V5).",
+   "recorte": {
+    "folha_de_conferencia": "f13",
+    "caixas_no_pdf": [
+     [
+      178,
+      [
+       63.11886215209961,
+       66.17294311523438,
+       102.18030548095703,
+       86.94794464111328
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v73-b006",
+   "sermao": "v73",
+   "bloco": "@paragrafo 14",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    184
+   ],
+   "pagina_1883_impressa": [
+    176
+   ],
+   "leitura_atual": "grâce,",
+   "leitura_1883": "grâces,",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "grâces,",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 184) imprime «je vous rends grâces,».",
+   "recorte": {
+    "folha_de_conferencia": "f13",
+    "caixas_no_pdf": [
+     [
+      184,
+      [
+       111.3300552368164,
+       347.511962890625,
+       160.60533142089844,
+       368.2869567871094
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v73-b007",
+   "sermao": "v73",
+   "bloco": "@paragrafo 14",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    184
+   ],
+   "pagina_1883_impressa": [
+    176
+   ],
+   "leitura_atual": "passait",
+   "leitura_1883": "paraissait",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "paraissait",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 184) imprime «qui paraissait vêtu de haillons».",
+   "recorte": {
+    "folha_de_conferencia": "f13",
+    "caixas_no_pdf": [
+     [
+      184,
+      [
+       57.091896057128906,
+       627.2649536132812,
+       124.4604263305664,
+       648.0399169921875
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v74-a001",
+   "sermao": "v74",
+   "bloco": "@paragrafo 5",
+   "grupo": "acento",
+   "subcategoria": "acento que distingue palavras ou formas (a/à, fit/fît…)",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    194
+   ],
+   "pagina_1883_impressa": [
+    186
+   ],
+   "leitura_atual": "à",
+   "leitura_1883": "a",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho (V5)",
+    "resultado": "à",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 194) imprime «a qui», sem o acento que a preposição exige: mantida a forma correta «à» do texto (V5).",
+   "recorte": {
+    "folha_de_conferencia": "f13",
+    "caixas_no_pdf": [
+     [
+      194,
+      [
+       390.4,
+       186.7,
+       397.9,
+       207.5
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v74-b001",
+   "sermao": "v74",
+   "bloco": "@paragrafo 4",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    193
+   ],
+   "pagina_1883_impressa": [
+    185
+   ],
+   "leitura_atual": "brillent",
+   "leitura_1883": "brûlent",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "brûlent",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 193) imprime «pour ceux qui brûlent du feu de la charité» (o texto tem «brillent»).",
+   "recorte": {
+    "folha_de_conferencia": "f14",
+    "caixas_no_pdf": [
+     [
+      193,
+      [
+       223.93023681640625,
+       547.3359985351562,
+       274.1083679199219,
+       568.1109619140625
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v74-b002",
+   "sermao": "v74",
+   "bloco": "@paragrafo 7",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    196
+   ],
+   "pagina_1883_impressa": [
+    188
+   ],
+   "leitura_atual": "endurées",
+   "leitura_1883": "enduré",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "enduré",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 196) imprime «toutes celles qu’ont enduré».",
+   "recorte": {
+    "folha_de_conferencia": "f14",
+    "caixas_no_pdf": [
+     [
+      196,
+      [
+       78.66118621826172,
+       166.40194702148438,
+       126.92864227294922,
+       187.1769561767578
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v74-b003",
+   "sermao": "v74",
+   "bloco": "@paragrafo 14",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    201
+   ],
+   "pagina_1883_impressa": [
+    193
+   ],
+   "leitura_atual": "sort",
+   "leitura_1883": "sont",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "sont",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 201) imprime «combien nos souffrances sont longues» (o texto tem «sort»).",
+   "recorte": {
+    "folha_de_conferencia": "f14",
+    "caixas_no_pdf": [
+     [
+      201,
+      [
+       401.2328796386719,
+       107.72293090820312,
+       429.6112060546875,
+       128.49794006347656
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v74-b004",
+   "sermao": "v74",
+   "bloco": "@paragrafo 14",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    201
+   ],
+   "pagina_1883_impressa": [
+    193
+   ],
+   "leitura_atual": "plutôt",
+   "leitura_1883": "plus tôt",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "plus tôt",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 201) imprime «et qui sont plus tôt délivrées».",
+   "recorte": {
+    "folha_de_conferencia": "f14",
+    "caixas_no_pdf": [
+     [
+      201,
+      [
+       374.27423095703125,
+       307.5469665527344,
+       402.7120056152344,
+       328.32196044921875
+      ]
+     ],
+     [
+      201,
+      [
+       413.0842590332031,
+       307.5469665527344,
+       431.5160827636719,
+       328.32196044921875
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v74-b005",
+   "sermao": "v74",
+   "bloco": "@paragrafo 16",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    202
+   ],
+   "pagina_1883_impressa": [
+    194
+   ],
+   "leitura_atual": "portés",
+   "leitura_1883": "porté",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "porté",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 202) imprime «ce qui les a porté à pécher».",
+   "recorte": {
+    "folha_de_conferencia": "f14",
+    "caixas_no_pdf": [
+     [
+      202,
+      [
+       315.59735107421875,
+       508.6398620605469,
+       351.0185546875,
+       529.4148559570312
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v75-b001",
+   "sermao": "v75",
+   "bloco": "@paragrafo 12",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    214
+   ],
+   "pagina_1883_impressa": [
+    206
+   ],
+   "leitura_atual": "fait",
+   "leitura_1883": "fait",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho",
+    "resultado": "fait",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 214) imprime «fait» (os OCR leram «fuit»): o texto já está de acordo.",
+   "recorte": {
+    "folha_de_conferencia": "f15",
+    "caixas_no_pdf": [
+     [
+      214,
+      [
+       253.74530029296875,
+       609.5028686523438,
+       274.73724365234375,
+       630.27783203125
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v75-b002",
+   "sermao": "v75",
+   "bloco": "@paragrafo 15",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    219
+   ],
+   "pagina_1883_impressa": [
+    211
+   ],
+   "leitura_atual": "pitié",
+   "leitura_1883": "piété",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "piété",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 219) imprime «y ont perdu la piété et la foi» (o texto tem «pitié»).",
+   "recorte": {
+    "folha_de_conferencia": "f15",
+    "caixas_no_pdf": [
+     [
+      219,
+      [
+       402.6972961425781,
+       626.6309204101562,
+       435.1980285644531,
+       647.4058837890625
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v76-a001",
+   "sermao": "v76",
+   "bloco": "@paragrafo 1",
+   "grupo": "acento",
+   "subcategoria": "acento que distingue palavras ou formas (a/à, fit/fît…)",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    223
+   ],
+   "pagina_1883_impressa": [
+    215
+   ],
+   "leitura_atual": "là",
+   "leitura_1883": "la",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "la",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 223) imprime «de ne la pas condamner».",
+   "recorte": {
+    "folha_de_conferencia": "f15",
+    "caixas_no_pdf": [
+     [
+      223,
+      [
+       52.7,
+       596.2,
+       64.2,
+       617.0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v76-a002",
+   "sermao": "v76",
+   "bloco": "@paragrafo 7",
+   "grupo": "acento",
+   "subcategoria": "acento que distingue palavras ou formas (a/à, fit/fît…)",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    229
+   ],
+   "pagina_1883_impressa": [
+    221
+   ],
+   "leitura_atual": "où",
+   "leitura_1883": "ou",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho (V5)",
+    "resultado": "où",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 229) imprime «ou», sem o acento que o relativo exige (zoom alto): mantida a forma correta «où» do texto (V5).",
+   "recorte": {
+    "folha_de_conferencia": "f15",
+    "caixas_no_pdf": [
+     [
+      229,
+      [
+       164.0,
+       448.6,
+       180.5,
+       469.1
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v76-a005",
+   "sermao": "v76",
+   "bloco": "@paragrafo 11",
+   "grupo": "acento",
+   "subcategoria": "acento que distingue palavras ou formas (a/à, fit/fît…)",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    233
+   ],
+   "pagina_1883_impressa": [
+    225
+   ],
+   "leitura_atual": "sur",
+   "leitura_1883": "sûr",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho (V5)",
+    "resultado": "sur",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 233) imprime «sûr» com circunflexo (zoom alto) onde a preposição é «sur»: mantida a forma correta do texto (V5).",
+   "recorte": {
+    "folha_de_conferencia": "f15",
+    "caixas_no_pdf": [
+     [
+      233,
+      [
+       218.5,
+       128.7,
+       240.2,
+       149.4
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v76-b001",
+   "sermao": "v76",
+   "bloco": "@paragrafo 1",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    224
+   ],
+   "pagina_1883_impressa": [
+    216
+   ],
+   "leitura_atual": "as",
+   "leitura_1883": "a",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "a",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 224) imprime «ville criminelle qui a tué les prophètes».",
+   "recorte": {
+    "folha_de_conferencia": "f16",
+    "caixas_no_pdf": [
+     [
+      224,
+      [
+       96.74031829833984,
+       67.12399291992188,
+       104.16532135009766,
+       87.89899444580078
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v76-b002",
+   "sermao": "v76",
+   "bloco": "@paragrafo 1",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    224
+   ],
+   "pagina_1883_impressa": [
+    216
+   ],
+   "leitura_atual": "t’est",
+   "leitura_1883": "t’es",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho (V5)",
+    "resultado": "t’est",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 224) imprime «qui t’es donné», erro evidente de pessoa no próprio sintagma («ce jour qui … est»): mantida a forma correta do texto (V5).",
+   "recorte": {
+    "folha_de_conferencia": "f16",
+    "caixas_no_pdf": [
+     [
+      224,
+      [
+       29.497989654541016,
+       147.05392456054688,
+       52.640228271484375,
+       167.8289337158203
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v76-b003",
+   "sermao": "v76",
+   "bloco": "@paragrafo 3",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "indeterminada",
+   "pagina_1883_pdf": [
+    226
+   ],
+   "pagina_1883_impressa": [
+    218
+   ],
+   "leitura_atual": "tes besoin, écouter",
+   "leitura_1883": "tes besoins, écouter",
+   "decisao": {
+    "acao": "T",
+    "descricao": "seguir 1883 (texto tirado da imagem)",
+    "resultado": "tes besoins, écouter",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 226) imprime «lui exposer tes besoins, écouter ses divines paroles»; a proposta do OCR («les besoins, écouler») estava errada, e o texto foi tirado da imagem: muda só «besoin» → «besoins».",
+   "recorte": {
+    "folha_de_conferencia": "f16",
+    "caixas_no_pdf": [
+     [
+      226,
+      [
+       422.3584899902344,
+       67.44100952148438,
+       440.14581298828125,
+       88.21601104736328
+      ]
+     ],
+     [
+      226,
+      [
+       34.25575256347656,
+       87.74099731445312,
+       90.9590072631836,
+       108.51599884033203
+      ]
+     ],
+     [
+      226,
+      [
+       101.18075561523438,
+       87.74099731445312,
+       151.5816650390625,
+       108.51599884033203
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v76-b004",
+   "sermao": "v76",
+   "bloco": "@paragrafo 3",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "indeterminada",
+   "pagina_1883_pdf": [
+    226
+   ],
+   "pagina_1883_impressa": [
+    218
+   ],
+   "leitura_atual": "parlerai",
+   "leitura_1883": "parlerais",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "parlerais",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 226) imprime «je lui parlerais de toutes mes peines».",
+   "recorte": {
+    "folha_de_conferencia": "f16",
+    "caixas_no_pdf": [
+     [
+      226,
+      [
+       73.90290069580078,
+       148.63998413085938,
+       134.56912231445312,
+       169.4149932861328
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v76-b005",
+   "sermao": "v76",
+   "bloco": "@paragrafo 3",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    226
+   ],
+   "pagina_1883_impressa": [
+    218
+   ],
+   "leitura_atual": "ferai",
+   "leitura_1883": "ferais",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "ferais",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 226) imprime «je lui ferais l’aveu de mes fautes».",
+   "recorte": {
+    "folha_de_conferencia": "f16",
+    "caixas_no_pdf": [
+     [
+      226,
+      [
+       178.57354736328125,
+       168.93899536132812,
+       215.38671875,
+       189.71400451660156
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v76-b006",
+   "sermao": "v76",
+   "bloco": "@paragrafo 4",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    226
+   ],
+   "pagina_1883_impressa": [
+    218
+   ],
+   "leitura_atual": "lieu",
+   "leitura_1883": "dieu",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "dieu",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 226) imprime «combien vont visiter le dieu de l’ivrognerie».",
+   "recorte": {
+    "folha_de_conferencia": "f17",
+    "caixas_no_pdf": [
+     [
+      226,
+      [
+       202.67771911621094,
+       412.5339660644531,
+       230.80361938476562,
+       433.3089599609375
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v76-b007",
+   "sermao": "v76",
+   "bloco": "@paragrafo 4",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    227
+   ],
+   "pagina_1883_impressa": [
+    219
+   ],
+   "leitura_atual": "parles : “",
+   "leitura_1883": "paroles : «",
+   "decisao": {
+    "acao": "T",
+    "descricao": "seguir 1883 (texto tirado da imagem)",
+    "resultado": "paroles : “",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 227) imprime «ces paroles : « Où allez-vous»; muda só «parles» → «paroles». A aspa fica “, a convenção do texto de trabalho (a proposta do OCR trazia «).",
+   "recorte": {
+    "folha_de_conferencia": "f17",
+    "caixas_no_pdf": [
+     [
+      227,
+      [
+       413.43389892578125,
+       87.74099731445312,
+       434.5753479003906,
+       108.51599884033203
+      ]
+     ],
+     [
+      227,
+      [
+       29.81488037109375,
+       107.72299194335938,
+       61.21471405029297,
+       128.4980010986328
+      ]
+     ],
+     [
+      227,
+      [
+       68.19300079345703,
+       107.72299194335938,
+       73.13805389404297,
+       128.4980010986328
+      ]
+     ],
+     [
+      227,
+      [
+       77.70789337158203,
+       107.72299194335938,
+       85.13289642333984,
+       128.4980010986328
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v76-b008",
+   "sermao": "v76",
+   "bloco": "@paragrafo 5",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    227
+   ],
+   "pagina_1883_impressa": [
+    219
+   ],
+   "leitura_atual": "l’élise,",
+   "leitura_1883": "l’église,",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "l’église,",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 227) imprime «lorsque vous venez à l’église, à la messe».",
+   "recorte": {
+    "folha_de_conferencia": "f17",
+    "caixas_no_pdf": [
+     [
+      227,
+      [
+       180.47592163085938,
+       371.93499755859375,
+       236.67327880859375,
+       392.7099914550781
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v76-b009",
+   "sermao": "v76",
+   "bloco": "@paragrafo 6",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    228
+   ],
+   "pagina_1883_impressa": [
+    220
+   ],
+   "leitura_atual": "mères",
+   "leitura_1883": "maîtres",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "maîtres",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 228) imprime «les pères ou maîtres de maisons» (em itálico; o itálico não é reproduzido no texto de trabalho).",
+   "recorte": {
+    "folha_de_conferencia": "f17",
+    "caixas_no_pdf": [
+     [
+      228,
+      [
+       292.7578430175781,
+       455.47900390625,
+       337.3078308105469,
+       473.7939758300781
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v76-b010",
+   "sermao": "v76",
+   "bloco": "@paragrafo 9",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    231
+   ],
+   "pagina_1883_impressa": [
+    223
+   ],
+   "leitura_atual": "nous",
+   "leitura_1883": "vous",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "vous",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 231) imprime «les anges, vous voyant paraître».",
+   "recorte": {
+    "folha_de_conferencia": "f17",
+    "caixas_no_pdf": [
+     [
+      231,
+      [
+       402.07928466796875,
+       227.93487548828125,
+       433.487060546875,
+       248.7098846435547
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v76-b011",
+   "sermao": "v76",
+   "bloco": "@paragrafo 11",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    233
+   ],
+   "pagina_1883_impressa": [
+    225
+   ],
+   "leitura_atual": "croit,",
+   "leitura_1883": "croix,",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "croix,",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 233) imprime «attaché à cette croix, et (vous) continuez».",
+   "recorte": {
+    "folha_de_conferencia": "f18",
+    "caixas_no_pdf": [
+     [
+      233,
+      [
+       373.322998046875,
+       47.45895767211914,
+       414.24462890625,
+       68.23395538330078
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v76-b012",
+   "sermao": "v76",
+   "bloco": "@paragrafo 12",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    233
+   ],
+   "pagina_1883_impressa": [
+    225
+   ],
+   "leitura_atual": "ils",
+   "leitura_1883": "il",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho (V5)",
+    "resultado": "ils",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 233) imprime «il nous seront montrés», erro evidente de número no próprio sintagma: mantida a forma correta do texto, «ils» (V5).",
+   "recorte": {
+    "folha_de_conferencia": "f18",
+    "caixas_no_pdf": [
+     [
+      233,
+      [
+       387.9105529785156,
+       392.5509948730469,
+       396.50177001953125,
+       413.32598876953125
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v76-b013",
+   "sermao": "v76",
+   "bloco": "@paragrafo 14",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    235
+   ],
+   "pagina_1883_impressa": [
+    227
+   ],
+   "leitura_atual": "paie,",
+   "leitura_1883": "paye,",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho",
+    "resultado": "paie,",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 235) imprime «paye», outra grafia da mesma forma: diferença ortográfica, fora do escopo; mantido «paie». A proposta do OCR («payé») estava errada.",
+   "recorte": {
+    "folha_de_conferencia": "f18",
+    "caixas_no_pdf": [
+     [
+      235,
+      [
+       63.754066467285156,
+       433.7849426269531,
+       103.35604858398438,
+       454.5599365234375
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v76-b014",
+   "sermao": "v76",
+   "bloco": "@paragrafo 15",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    236
+   ],
+   "pagina_1883_impressa": [
+    228
+   ],
+   "leitura_atual": "désir",
+   "leitura_1883": "désirs",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "désirs",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 236) imprime «nos pensées et nos désirs doivent se tourner».",
+   "recorte": {
+    "folha_de_conferencia": "f18",
+    "caixas_no_pdf": [
+     [
+      236,
+      [
+       26.64203453063965,
+       453.1329650878906,
+       67.02909851074219,
+       473.907958984375
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v76-b015",
+   "sermao": "v76",
+   "bloco": "@paragrafo 17",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    238
+   ],
+   "pagina_1883_impressa": [
+    230
+   ],
+   "leitura_atual": "avant",
+   "leitura_1883": "ayant",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "ayant",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 238) imprime «la reine de Saba ayant entendu raconter».",
+   "recorte": {
+    "folha_de_conferencia": "f18",
+    "caixas_no_pdf": [
+     [
+      238,
+      [
+       71.04828643798828,
+       67.55020904541016,
+       109.14363861083984,
+       88.60220336914062
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v76-b016",
+   "sermao": "v76",
+   "bloco": "@paragrafo 18",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    239
+   ],
+   "pagina_1883_impressa": [
+    231
+   ],
+   "leitura_atual": "oh !",
+   "leitura_1883": "ô",
+   "decisao": {
+    "acao": "R",
+    "descricao": "remetido à tarefa 1C2-07; mantido até lá",
+    "resultado": "oh !",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 239) imprime «la parole (divine), ô qu’elle est belle»; o texto tem «oh !». Item reservado à 1C2-07 (divergência de v76 adiada na V11); a imagem confirma a leitura «ô».",
+   "recorte": {
+    "folha_de_conferencia": "f19",
+    "caixas_no_pdf": [
+     [
+      239,
+      [
+       376.17852783203125,
+       190.18997192382812,
+       383.603515625,
+       210.96498107910156
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v76-b017",
+   "sermao": "v76",
+   "bloco": "@paragrafo 19",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    239
+   ],
+   "pagina_1883_impressa": [
+    231
+   ],
+   "leitura_atual": "touchés",
+   "leitura_1883": "touché",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "touché",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 239) imprime «ce qui les a touché»: diferença de concordância do particípio, que segue 1883 (mesmo critério de comporté, défendu, préparé, enduré, porté).",
+   "recorte": {
+    "folha_de_conferencia": "f19",
+    "caixas_no_pdf": [
+     [
+      239,
+      [
+       208.7062225341797,
+       636.7809448242188,
+       253.9442596435547,
+       657.555908203125
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v77-a001",
+   "sermao": "v77",
+   "bloco": "@paragrafo 1",
+   "grupo": "acento",
+   "subcategoria": "acento que distingue palavras ou formas (a/à, fit/fît…)",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    243
+   ],
+   "pagina_1883_impressa": [
+    235
+   ],
+   "leitura_atual": "admit",
+   "leitura_1883": "admît",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "admît",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 243) imprime «il faudrait qu’il ad-/mît», com circunflexo nítido.",
+   "recorte": {
+    "folha_de_conferencia": "f19",
+    "caixas_no_pdf": [
+     [
+      243,
+      [
+       409.8,
+       456.7,
+       432.4,
+       477.8
+      ]
+     ],
+     [
+      243,
+      [
+       27.6,
+       476.7,
+       48.9,
+       497.8
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v77-b001",
+   "sermao": "v77",
+   "bloco": "@paragrafo 4",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    245
+   ],
+   "pagina_1883_impressa": [
+    237
+   ],
+   "leitura_atual": "citerais",
+   "leitura_1883": "citerai",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho (V5)",
+    "resultado": "citerais",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 245) imprime «citerai» depois de «Si cela était nécessaire»: erro evidente de tempo no próprio período; mantida a forma correta do texto, «citerais» (V5).",
+   "recorte": {
+    "folha_de_conferencia": "f19",
+    "caixas_no_pdf": [
+     [
+      245,
+      [
+       306.3961486816406,
+       556.5339965820312,
+       348.36517333984375,
+       577.3089599609375
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v77-b002",
+   "sermao": "v77",
+   "bloco": "@paragrafo 7",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    248
+   ],
+   "pagina_1883_impressa": [
+    240
+   ],
+   "leitura_atual": "le",
+   "leitura_1883": "la",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "la",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 248) imprime «et la certitude d’un ciel».",
+   "recorte": {
+    "folha_de_conferencia": "f19",
+    "caixas_no_pdf": [
+     [
+      248,
+      [
+       422.78656005859375,
+       190.18997192382812,
+       434.4913330078125,
+       210.96498107910156
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v77-b003",
+   "sermao": "v77",
+   "bloco": "@paragrafo 7",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    248
+   ],
+   "pagina_1883_impressa": [
+    240
+   ],
+   "leitura_atual": "Le",
+   "leitura_1883": "La",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "La",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 248) imprime «peut-être. La voici : « Va, pauvre aveugle»: a resposta (feminino).",
+   "recorte": {
+    "folha_de_conferencia": "f20",
+    "caixas_no_pdf": [
+     [
+      248,
+      [
+       416.877197265625,
+       271.3879699707031,
+       433.82501220703125,
+       292.1629638671875
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v77-b004",
+   "sermao": "v77",
+   "bloco": "@paragrafo 9",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    250
+   ],
+   "pagina_1883_impressa": [
+    242
+   ],
+   "leitura_atual": "leurs",
+   "leitura_1883": "leur",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "leur",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 250) imprime «livrant leur corps à la fureur des tyrans».",
+   "recorte": {
+    "folha_de_conferencia": "f20",
+    "caixas_no_pdf": [
+     [
+      250,
+      [
+       28.229000091552734,
+       67.12399291992188,
+       55.28866958618164,
+       87.89899444580078
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v77-b005",
+   "sermao": "v77",
+   "bloco": "@paragrafo 15",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    255
+   ],
+   "pagina_1883_impressa": [
+    247
+   ],
+   "leitura_atual": "Elles",
+   "leitura_1883": "Elle",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "Elle",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 255) imprime «plaisir malin ? Elle vous dit que tant que».",
+   "recorte": {
+    "folha_de_conferencia": "f20",
+    "caixas_no_pdf": [
+     [
+      255,
+      [
+       162.3932647705078,
+       387.15887451171875,
+       189.09356689453125,
+       407.9338684082031
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v78-a001",
+   "sermao": "v78",
+   "bloco": "@paragrafo 15",
+   "grupo": "acento",
+   "subcategoria": "acento que distingue palavras ou formas (a/à, fit/fît…)",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    266
+   ],
+   "pagina_1883_impressa": [
+    258
+   ],
+   "leitura_atual": "A",
+   "leitura_1883": "A",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho",
+    "resultado": "A",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 266) imprime «A» maiúsculo sem acento (conferido na ampliação), como o texto: nada muda.",
+   "recorte": {
+    "folha_de_conferencia": "f20",
+    "caixas_no_pdf": [
+     [
+      266,
+      [
+       276.6,
+       673.3,
+       287.3,
+       694.0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v78-b001",
+   "sermao": "v78",
+   "bloco": "@paragrafo 2",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    258
+   ],
+   "pagina_1883_impressa": [
+    250
+   ],
+   "leitura_atual": "d’autre,",
+   "leitura_1883": "d’autres,",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "d’autres,",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 258) imprime «point d’autres, M. F., que les larmes».",
+   "recorte": {
+    "folha_de_conferencia": "f20",
+    "caixas_no_pdf": [
+     [
+      258,
+      [
+       28.863332748413086,
+       308.81597900390625,
+       91.53628540039062,
+       329.5909729003906
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v78-b002",
+   "sermao": "v78",
+   "bloco": "@paragrafo 6",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    261
+   ],
+   "pagina_1883_impressa": [
+    253
+   ],
+   "leitura_atual": "du",
+   "leitura_1883": "de",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "de",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 261) imprime «le sacrement de Mariage est institué».",
+   "recorte": {
+    "folha_de_conferencia": "f21",
+    "caixas_no_pdf": [
+     [
+      261,
+      [
+       259.136474609375,
+       413.4848937988281,
+       274.7398681640625,
+       434.2598876953125
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v78-b003",
+   "sermao": "v78",
+   "bloco": "@paragrafo 6",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "indeterminada",
+   "pagina_1883_pdf": [
+    261
+   ],
+   "pagina_1883_impressa": [
+    253
+   ],
+   "leitura_atual": "fois.",
+   "leitura_1883": "fois.",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho",
+    "resultado": "fois.",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 261) imprime «fois.», como o texto: os OCR leram errado; nada muda.",
+   "recorte": {
+    "folha_de_conferencia": "f21",
+    "caixas_no_pdf": [
+     [
+      261,
+      [
+       198.7119598388672,
+       616.4810180664062,
+       227.1041717529297,
+       637.2559814453125
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v78-b004",
+   "sermao": "v78",
+   "bloco": "@paragrafo 13",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "indeterminada",
+   "pagina_1883_pdf": [
+    266
+   ],
+   "pagina_1883_impressa": [
+    258
+   ],
+   "leitura_atual": "en quel",
+   "leitura_1883": "en quel",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho",
+    "resultado": "en quel",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 266) imprime «en quel», como o texto: o OCR alinhou errado; nada muda.",
+   "recorte": {
+    "folha_de_conferencia": "f21",
+    "caixas_no_pdf": [
+     [
+      266,
+      [
+       246.44894409179688,
+       286.92999267578125,
+       262.1988525390625,
+       307.7049865722656
+      ]
+     ],
+     [
+      266,
+      [
+       270.554443359375,
+       286.92999267578125,
+       300.5068664550781,
+       307.7049865722656
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v78-b005",
+   "sermao": "v78",
+   "bloco": "@paragrafo 15",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    267
+   ],
+   "pagina_1883_impressa": [
+    259
+   ],
+   "leitura_atual": "de",
+   "leitura_1883": "des",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "des",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 267) imprime «à cause des croix qu’il plaisait à Dieu».",
+   "recorte": {
+    "folha_de_conferencia": "f21",
+    "caixas_no_pdf": [
+     [
+      267,
+      [
+       412.9767150878906,
+       67.44100952148438,
+       435.070556640625,
+       88.21601104736328
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v79-a001",
+   "sermao": "v79",
+   "bloco": "@paragrafo 21",
+   "grupo": "acento",
+   "subcategoria": "acento que distingue palavras ou formas (a/à, fit/fît…)",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    286
+   ],
+   "pagina_1883_impressa": [
+    278
+   ],
+   "leitura_atual": "eût",
+   "leitura_1883": "eut",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho (V5)",
+    "resultado": "eût",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 286) imprime «eut» sem circunflexo (conferido na ampliação), onde o subjuntivo é obrigatório: mantido «eût» (V5).",
+   "recorte": {
+    "folha_de_conferencia": "f21",
+    "caixas_no_pdf": [
+     [
+      286,
+      [
+       361.3,
+       230.5,
+       382.2,
+       251.2
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v79-a002",
+   "sermao": "v79",
+   "bloco": "@paragrafo 25",
+   "grupo": "acento",
+   "subcategoria": "acento que distingue palavras ou formas (a/à, fit/fît…)",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    290
+   ],
+   "pagina_1883_impressa": [
+    282
+   ],
+   "leitura_atual": "la",
+   "leitura_1883": "là",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "là",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 290) imprime «laissons-là, l’enfer»: segue-se o acento de 1883 («là», não «la»). A vírgula depois de «là» já está no texto; a de «l’enfer,» é pontuação, fora desta passada (V13).",
+   "recorte": {
+    "folha_de_conferencia": "f22",
+    "caixas_no_pdf": [
+     [
+      290,
+      [
+       30.1,
+       47.1,
+       85.4,
+       67.9
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v79-b001",
+   "sermao": "v79",
+   "bloco": "@paragrafo 3",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "indeterminada",
+   "pagina_1883_pdf": [
+    274,
+    275
+   ],
+   "pagina_1883_impressa": [
+    266,
+    267
+   ],
+   "leitura_atual": "maladies,",
+   "leitura_1883": "mala-dies,",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho",
+    "resultado": "maladies,",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (pp. 274-275) imprime «maladies,» partido entre duas páginas, como o texto: nada muda.",
+   "recorte": {
+    "folha_de_conferencia": "f22",
+    "caixas_no_pdf": [
+     [
+      274,
+      [
+       389.592041015625,
+       696.72802734375,
+       427.6001281738281,
+       717.5029907226562
+      ]
+     ],
+     [
+      275,
+      [
+       30.131999969482422,
+       47.77597427368164,
+       63.28131103515625,
+       68.55097198486328
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v79-b002",
+   "sermao": "v79",
+   "bloco": "@paragrafo 8",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    278
+   ],
+   "pagina_1883_impressa": [
+    270
+   ],
+   "leitura_atual": "ceux",
+   "leitura_1883": "celui",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "celui",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 278) imprime «Dans celui de l’Extrême-Onction» (o sacramento).",
+   "recorte": {
+    "folha_de_conferencia": "f22",
+    "caixas_no_pdf": [
+     [
+      278,
+      [
+       377.13018798828125,
+       474.7009582519531,
+       408.8101806640625,
+       495.4759521484375
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v79-b003",
+   "sermao": "v79",
+   "bloco": "@paragrafo 18",
+   "grupo": "palavra da passada b",
+   "subcategoria": "palavra-trocada",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    284
+   ],
+   "pagina_1883_impressa": [
+    276
+   ],
+   "leitura_atual": "sacrements.",
+   "leitura_1883": "sacrement.",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "sacrement.",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 284) imprime «mourir une personne sans sacrement.».",
+   "recorte": {
+    "folha_de_conferencia": "f22",
+    "caixas_no_pdf": [
+     [
+      284,
+      [
+       299.7362976074219,
+       149.27401733398438,
+       374.6100769042969,
+       170.0490264892578
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v68-h005",
+   "sermao": "v68",
+   "bloco": "@paragrafo 6",
+   "grupo": "palavras juntas ou separadas",
+   "subcategoria": "uma palavra no texto, duas em 1883",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    93
+   ],
+   "pagina_1883_impressa": [
+    85
+   ],
+   "leitura_atual": "partout",
+   "leitura_1883": "par tout",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "par tout",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 93) imprime «ils iront par tout le monde»: duas palavras que mudam a construção («par tout le monde», e não «partout le monde»); segue 1883.",
+   "recorte": {
+    "folha_de_conferencia": "f22",
+    "caixas_no_pdf": [
+     [
+      93,
+      [
+       29.5,
+       467.7,
+       51.5,
+       488.5
+      ]
+     ],
+     [
+      93,
+      [
+       56.5,
+       467.7,
+       83.9,
+       488.5
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v68-h006",
+   "sermao": "v68",
+   "bloco": "@paragrafo 8",
+   "grupo": "palavras juntas ou separadas",
+   "subcategoria": "duas palavras no texto, uma em 1883",
+   "triagem": "indeterminada",
+   "pagina_1883_pdf": [
+    98
+   ],
+   "pagina_1883_impressa": [
+    90
+   ],
+   "leitura_atual": "Par ce",
+   "leitura_1883": "Par ce",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho",
+    "resultado": "Par ce",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 98) imprime «Par ce», como o texto: o OCR colou as palavras; nada muda.",
+   "recorte": {
+    "folha_de_conferencia": "f23",
+    "caixas_no_pdf": [
+     [
+      98,
+      [
+       164.6,
+       605.7,
+       208.3,
+       626.5
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v69-h010",
+   "sermao": "v69",
+   "bloco": "@paragrafo 13",
+   "grupo": "palavras juntas ou separadas",
+   "subcategoria": "duas palavras no texto, uma em 1883",
+   "triagem": "indeterminada",
+   "pagina_1883_pdf": [
+    115
+   ],
+   "pagina_1883_impressa": [
+    107
+   ],
+   "leitura_atual": "tous ses",
+   "leitura_1883": "tous ses",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho",
+    "resultado": "tous ses",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 115) imprime «tous ses», como o texto: o OCR colou as palavras; nada muda.",
+   "recorte": {
+    "folha_de_conferencia": "f23",
+    "caixas_no_pdf": [
+     [
+      115,
+      [
+       39.6,
+       187.3,
+       84.2,
+       208.1
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v72-h008",
+   "sermao": "v72",
+   "bloco": "@paragrafo 4",
+   "grupo": "palavras juntas ou separadas",
+   "subcategoria": "duas palavras no texto, uma em 1883",
+   "triagem": "indeterminada",
+   "pagina_1883_pdf": [
+    160
+   ],
+   "pagina_1883_impressa": [
+    152
+   ],
+   "leitura_atual": "ramener à",
+   "leitura_1883": "ramener à",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho",
+    "resultado": "ramener à",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 160) imprime «ramener à», como o texto: o OCR colou as palavras; nada muda.",
+   "recorte": {
+    "folha_de_conferencia": "f23",
+    "caixas_no_pdf": [
+     [
+      160,
+      [
+       219.8,
+       689.1,
+       289.6,
+       709.9
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v72-h013",
+   "sermao": "v72",
+   "bloco": "@paragrafo 11",
+   "grupo": "palavras juntas ou separadas",
+   "subcategoria": "uma palavra no texto, duas em 1883",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    168
+   ],
+   "pagina_1883_impressa": [
+    160
+   ],
+   "leitura_atual": "parles",
+   "leitura_1883": "par les",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "par les",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 168) imprime «nourri et servi par les anges»: o texto tem «parles», erro de transcrição.",
+   "recorte": {
+    "folha_de_conferencia": "f23",
+    "caixas_no_pdf": [
+     [
+      168,
+      [
+       385.1,
+       586.7,
+       407.7,
+       607.4
+      ]
+     ],
+     [
+      168,
+      [
+       414.4,
+       586.7,
+       432.2,
+       607.4
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v73-h010",
+   "sermao": "v73",
+   "bloco": "@paragrafo 1",
+   "grupo": "palavras juntas ou separadas",
+   "subcategoria": "duas palavras no texto, uma em 1883",
+   "triagem": "indeterminada",
+   "pagina_1883_pdf": [
+    171
+   ],
+   "pagina_1883_impressa": [
+    163
+   ],
+   "leitura_atual": "je monté",
+   "leitura_1883": "je monté",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho",
+    "resultado": "je monté",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 171) imprime «suis-je monté», como o texto: o OCR colou as palavras; nada muda.",
+   "recorte": {
+    "folha_de_conferencia": "f23",
+    "caixas_no_pdf": [
+     [
+      171,
+      [
+       28.9,
+       618.7,
+       117.5,
+       639.5
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v73-h015",
+   "sermao": "v73",
+   "bloco": "@paragrafo 13",
+   "grupo": "palavras juntas ou separadas",
+   "subcategoria": "duas palavras no texto, uma em 1883",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    184
+   ],
+   "pagina_1883_impressa": [
+    176
+   ],
+   "leitura_atual": "de la",
+   "leitura_1883": "de la",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho",
+    "resultado": "de la",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 184) imprime «de la», como o texto: os OCR colaram as palavras; nada muda.",
+   "recorte": {
+    "folha_de_conferencia": "f24",
+    "caixas_no_pdf": [
+     [
+      184,
+      [
+       333.7,
+       166.4,
+       365.2,
+       187.2
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v74-h006",
+   "sermao": "v74",
+   "bloco": "@paragrafo 4",
+   "grupo": "palavras juntas ou separadas",
+   "subcategoria": "duas palavras no texto, uma em 1883",
+   "triagem": "indeterminada",
+   "pagina_1883_pdf": [
+    193
+   ],
+   "pagina_1883_impressa": [
+    185
+   ],
+   "leitura_atual": "seraient donc les élus",
+   "leitura_1883": "seraient donc les élus",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho",
+    "resultado": "seraient donc les élus",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 193) imprime «seraient donc les élus», como o texto: o OCR colou as palavras; nada muda.",
+   "recorte": {
+    "folha_de_conferencia": "f24",
+    "caixas_no_pdf": [
+     [
+      193,
+      [
+       210.3,
+       507.4,
+       359.5,
+       528.1
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v75-h006",
+   "sermao": "v75",
+   "bloco": "@paragrafo 5",
+   "grupo": "palavras juntas ou separadas",
+   "subcategoria": "duas palavras no texto, uma em 1883",
+   "triagem": "indeterminada",
+   "pagina_1883_pdf": [
+    208
+   ],
+   "pagina_1883_impressa": [
+    200
+   ],
+   "leitura_atual": "par le",
+   "leitura_1883": "par le",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho",
+    "resultado": "par le",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 208) imprime «par le», como o texto: o OCR colou as palavras; nada muda.",
+   "recorte": {
+    "folha_de_conferencia": "f24",
+    "caixas_no_pdf": [
+     [
+      208,
+      [
+       101.2,
+       631.1,
+       139.5,
+       651.8
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v75-h009",
+   "sermao": "v75",
+   "bloco": "@paragrafo 7",
+   "grupo": "palavras juntas ou separadas",
+   "subcategoria": "duas palavras no texto, uma em 1883",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    210
+   ],
+   "pagina_1883_impressa": [
+    202
+   ],
+   "leitura_atual": "bien heureux",
+   "leitura_1883": "bienheureux",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "bienheureux",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 210) imprime «que nous sommes bienheureux d’avoir un tel protecteur», numa palavra: segue 1883.",
+   "recorte": {
+    "folha_de_conferencia": "f24",
+    "caixas_no_pdf": [
+     [
+      210,
+      [
+       88.8,
+       386.5,
+       175.0,
+       407.3
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v76-h005",
+   "sermao": "v76",
+   "bloco": "@paragrafo 14",
+   "grupo": "palavras juntas ou separadas",
+   "subcategoria": "duas palavras no texto, uma em 1883",
+   "triagem": "indeterminada",
+   "pagina_1883_pdf": [
+    235
+   ],
+   "pagina_1883_impressa": [
+    227
+   ],
+   "leitura_atual": "Que dis",
+   "leitura_1883": "Que dis",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho",
+    "resultado": "Que dis",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 235) imprime «Que dis-je», como o texto: o OCR colou as palavras; nada muda.",
+   "recorte": {
+    "folha_de_conferencia": "f24",
+    "caixas_no_pdf": [
+     [
+      235,
+      [
+       360.4,
+       312.0,
+       434.1,
+       332.8
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v77-h011",
+   "sermao": "v77",
+   "bloco": "@paragrafo 5",
+   "grupo": "palavras juntas ou separadas",
+   "subcategoria": "uma palavra no texto, duas em 1883",
+   "triagem": "indeterminada",
+   "pagina_1883_pdf": [
+    247
+   ],
+   "pagina_1883_impressa": [
+    239
+   ],
+   "leitura_atual": "auprès",
+   "leitura_1883": "au près",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho",
+    "resultado": "auprès",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 247) imprime «jusqu’au près», outra grafia da mesma palavra: mantido «auprès» (V11).",
+   "recorte": {
+    "folha_de_conferencia": "f25",
+    "caixas_no_pdf": [
+     [
+      247,
+      [
+       92.0,
+       230.8,
+       152.3,
+       251.6
+      ]
+     ],
+     [
+      247,
+      [
+       159.5,
+       230.8,
+       188.4,
+       251.6
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v79-h010",
+   "sermao": "v79",
+   "bloco": "@paragrafo 8",
+   "grupo": "palavras juntas ou separadas",
+   "subcategoria": "duas palavras no texto, uma em 1883",
+   "triagem": "confirmada",
+   "pagina_1883_pdf": [
+    278
+   ],
+   "pagina_1883_impressa": [
+    270
+   ],
+   "leitura_atual": "pour quoi",
+   "leitura_1883": "pourquoi",
+   "decisao": {
+    "acao": "A",
+    "descricao": "seguir 1883",
+    "resultado": "pourquoi",
+    "muda_o_texto": true
+   },
+   "justificativa": "1883 (p. 278) imprime «Si vous ne savez pas pourquoi l’on donne»: «pourquoi» (por que razão) e «pour quoi» (para quê) são palavras diferentes; segue 1883.",
+   "recorte": {
+    "folha_de_conferencia": "f25",
+    "caixas_no_pdf": [
+     [
+      278,
+      [
+       126.6,
+       170.2,
+       188.4,
+       191.0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "id": "v79-h012",
+   "sermao": "v79",
+   "bloco": "@paragrafo 16",
+   "grupo": "palavras juntas ou separadas",
+   "subcategoria": "duas palavras no texto, uma em 1883",
+   "triagem": "indeterminada",
+   "pagina_1883_pdf": [
+    283
+   ],
+   "pagina_1883_impressa": [
+    275
+   ],
+   "leitura_atual": "de la",
+   "leitura_1883": "de la",
+   "decisao": {
+    "acao": "M",
+    "descricao": "manter o texto de trabalho",
+    "resultado": "de la",
+    "muda_o_texto": false
+   },
+   "justificativa": "1883 (p. 283) imprime «de la», como o texto: o OCR colou as palavras; nada muda.",
+   "recorte": {
+    "folha_de_conferencia": "f25",
+    "caixas_no_pdf": [
+     [
+      283,
+      [
+       27.0,
+       352.6,
+       58.2,
+       373.4
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

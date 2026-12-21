@@ -1,0 +1,225 @@
+# Decisão V11 — parênteses da edição de 1883, tomo 1 (11/12/2026)
+# Uma linha por item do levantamento (itens-tomo1), cada um conferido na imagem da página de 1883.
+# Colunas: id, ação, argumentos. A = parênteses repostos como na proposta; T = trecho tirado da imagem
+# (arg 1: o trecho como fica; arg 2: motivo); P = já estavam no texto de trabalho; N = não há parêntese
+# de 1883 no ponto (leitura do OCR); F = fora desta passada; X = resolvido com outro item; D = em dúvida,
+# não aplicado. Em P, N, F, X e D, o 2º argumento (opcional) dá o trecho certo do texto de trabalho.
+# Linhas «#P»: diferenças de palavras ou de pontuação vistas na imagem durante a passada; NÃO aplicadas.
+v01-p001	P
+v01-p002	A
+v01-p003	T	ah ! malheur (à moi.) Une pierre	1883 imprime o ponto dentro dos parênteses e nenhum ponto de exclamação depois
+v01-p004	A
+v01-p005	A
+v01-p006	A
+v01-p007	A
+v01-p008	A
+v01-p009	A
+v01-p010	A
+v01-p011	A
+v01-p012	A
+v01-p013	A
+v01-p014	A
+v01-p015	A
+v01-p016	A
+v01-p017	A
+v01-p018	P
+v02-p001	P
+v03-p001	P
+v03-p002	N	traço vertical depois de «prière» (sem parêntese de abertura); não é um par de parênteses
+v03-p003	A
+v03-p004	P
+v03-p005	T	priez aussi, (du moins si vous ne le faites pas, vous manquez à un de vos premiers devoirs.) Est-ce	o texto de trabalho tinha só o parêntese de fechamento (e nenhum espaço depois da vírgula)
+v03-p006	A
+v03-p007	A
+v03-p008	A
+v03-p009	A
+v03-p010	P
+v03-p011	P
+v04-p001	F	referência «(Dan. IV, 24).» impressa no corpo de 1883; no texto de trabalho é a nota de 1893 [^4] (camada de 1893 preservada); o parêntese solto do texto de trabalho («aumône [^4]). ”») fica para o fechamento (1C3)
+v04-p002	P
+v04-p003	A
+v04-p004	A
+v04-p005	A
+v04-p006	A
+v05-p001	P
+v05-p002	A
+v06-p001	P
+v07-p001	P
+v07-p002	N	«en- » semble»: o OCR leu como parêntese o «»» do começo da linha
+v07-p003	A
+v07-p004	A
+v07-p005	A
+v07-p006	A
+v07-p007	A
+v07-p008	A
+v07-p009	A
+v08-p001	P
+v08-p002	A
+v08-p003	A
+v08-p004	A
+v08-p005	A
+v08-p006	P
+v08-p007	P
+v08-p008	A
+v09-p001	P
+v09-p002	P
+v09-p003	A
+v09-p004	A
+v09-p005	A
+v09-p006	A
+v09-p007	A
+v09-p008	A
+v09-p009	A
+v09-p010	A
+v09-p011	A
+v09-p012	A
+v09-p013	A
+v09-p014	A
+v09-p015	A
+v10-p001	P
+v10-p002	N	marca de impressão antes de «la» (sem parênteses)
+v10-p003	A
+v10-p004	A
+v10-p005	A
+v10-p006	A
+v10-p007	A
+v10-p008	A
+v10-p009	P
+v10-p010	P
+v10-p011	N	marca de impressão antes de «fait» (sem parênteses)
+v10-p012	P
+v11-p001	P
+v11-p002	A
+v11-p003	A
+v11-p004	A
+v11-p005	A
+v11-p006	A
+v11-p007	P
+v11-p008	A
+v11-p009	A
+v11-p010	A
+v11-p011	A
+v12-p001	N	o «f» itálico de «fluctibus» lido como parêntese
+v12-p002	P
+v12-p003	A
+v12-p004	P
+v12-p005	P
+v13-p001	P
+v13-p002	A
+v13-p003	A
+v13-p004	A
+v13-p005	A
+v13-p006	A
+v15-p001	P
+v15-p002	A
+v15-p003	A
+v15-p004	A
+v15-p005	A
+v15-p006	P
+v15-p007	A
+v15-p008	A
+v15-p009	A
+v15-p010	A
+v15-p011	A
+v15-p012	A
+v15-p013	A
+v15-p014	T	il nous (a endormis) sous	o parêntese de fechamento, mal impresso, está depois de «endormis»
+v15-p015	A
+v15-p016	A
+v15-p017	A
+v15-p018	A
+v15-p019	A
+v15-p020	P
+v15-p021	P
+v15-p022	A
+v15-p023	P
+v15-p024	A
+v16-p001	P
+v16-p002	N	ornamento da letra capitular lido pelo OCR como parêntese
+v16-p003	A
+v16-p004	A
+v16-p005	A
+v16-p006	A
+v16-p007	A
+v18-p001	N	ornamento da letra capitular lido pelo OCR como parêntese
+v18-p002	P
+v18-p003	A
+v18-p004	A
+v18-p005	A
+v19-p001	P
+v19-p002	A
+v19-p003	A
+v19-p004	A
+v19-p005	A
+v19-p006	A
+v19-p007	A
+v19-p008	A
+v19-p009	P
+v19-p010	P
+v19-p011	A
+v19-p012	A
+v19-p013	A
+v19-p014	A
+v19-p015	A
+v20-p001	P
+v20-p002	N	não há parênteses em «saint Augustin,» (o OCR leu um sinal da letra capitular)
+v20-p003	A
+v20-p004	A
+v20-p005	P
+v20-p006	N	não há parênteses em «trente,» (o «t» lido como parêntese)
+v20-p007	A
+v20-p008	A
+v20-p009	A
+v20-p010	A
+v20-p011	A
+v20-p012	A
+v20-p013	A
+v20-p014	A
+v20-p015	A
+v20-p016	A
+v20-p017	A
+v20-p018	A
+v20-p019	A
+v20-p020	A
+v20-p021	A
+v20-p022	A
+v20-p023	A
+v20-p024	A
+v20-p025	A
+v20-p026	A
+v20-p027	A
+v20-p028	A
+v20-p029	A
+v20-p030	A
+v20-p031	A
+v20-p032	A
+v20-p033	A
+v20-p034	A
+v20-p035	A
+v20-p036	A
+v20-p037	A
+v20-p038	A
+v21-p001	P
+v21-p002	A
+v21-p003	P
+v21-p004	A
+v21-p005	A
+v21-p006	A
+v21-p007	A
+v21-p008	A
+v21-p009	A
+v21-p010	A
+v21-p011	A
+v21-p012	A
+v21-p013	A
+v21-p014	A
+v21-p015	A
+v21-p016	A
+v21-p017	A
+v21-p018	P
+v21-p019	A
+v21-p020	A
+v22-p001	P
+v22-p002	P
+#P v01-p011	1883 «où vous (serez) la victime de ma colère»; texto de trabalho «les victimes»
+#P v21-p014	1883 «(non-seulement)», com hífen; texto de trabalho «non seulement»

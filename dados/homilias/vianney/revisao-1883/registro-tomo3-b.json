@@ -1,0 +1,1482 @@
+{
+ "_leia": [
+  "Revisão do texto francês pela edição de 1883 (edição de referência), tomo 3.",
+  "Cada item é uma diferença achada na conferência do texto de trabalho (transcrição da edição de 1893) com a digitalização de 1883, conferida na imagem da página.",
+  "acao: A = leitura de 1883 aplicada; T = leitura de 1883 tirada da imagem (o OCR errou); S = trecho trocado pela leitura de 1883 com a pontuação de 1883; M = mantido (o texto de trabalho já está de acordo com 1883; a diferença é erro do OCR); X = resolvido junto com outro item; D = em dúvida (mantido até decisão).",
+  "\"antes\" é a leitura do texto de trabalho (1893): quando foi trocada, fica aqui como variante. \"ocr\" é o que o OCR leu em 1883. \"paginas_1883_pdf\" são as páginas do PDF de 1883."
+ ],
+ "itens": [
+  {
+   "id": "v45-b001",
+   "codigo": "v45",
+   "bloco": "@paragrafo 1",
+   "tipo": "palavra-trocada",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    10
+   ],
+   "antes": "monde,",
+   "depois": "monde,",
+   "ocr": "inonde,",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho já está de acordo com 1883; erro do OCR («monde»)"
+  },
+  {
+   "id": "v45-b002",
+   "codigo": "v45",
+   "bloco": "@paragrafo 4",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    12
+   ],
+   "antes": "avaient",
+   "depois": "avait",
+   "ocr": "avait",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v45-b003",
+   "codigo": "v45",
+   "bloco": "@paragrafo 12",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    21
+   ],
+   "antes": "leurs",
+   "depois": "leur",
+   "ocr": "leur",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v45-b004",
+   "codigo": "v45",
+   "bloco": "@paragrafo 19",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    25
+   ],
+   "antes": "exposés",
+   "depois": "exposé",
+   "ocr": "exposé",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v45-b005",
+   "codigo": "v45",
+   "bloco": "@paragrafo 25",
+   "tipo": "palavra-trocada",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    30
+   ],
+   "antes": "Caïn,",
+   "depois": "Caïn,",
+   "ocr": "Gain,",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho já está de acordo com 1883; erro do OCR («Caïn»)"
+  },
+  {
+   "id": "v46-b001",
+   "codigo": "v46",
+   "bloco": "@paragrafo 2",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    35
+   ],
+   "antes": "portés",
+   "depois": "porté",
+   "ocr": "porté",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v46-b002",
+   "codigo": "v46",
+   "bloco": "@paragrafo 4",
+   "tipo": "palavra-trocada",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    36
+   ],
+   "antes": "de",
+   "depois": "de",
+   "ocr": "da",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho já está de acordo com 1883; erro do OCR («de»)"
+  },
+  {
+   "id": "v46-b003",
+   "codigo": "v46",
+   "bloco": "@paragrafo 23",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    53
+   ],
+   "antes": "n’aimas",
+   "depois": "n’aimes",
+   "ocr": "n'aimes",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v46-b004",
+   "codigo": "v46",
+   "bloco": "@paragrafo 27",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    55
+   ],
+   "antes": "aimés !...",
+   "depois": "aimé !...",
+   "ocr": "aimé!...",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v47-b001",
+   "codigo": "v47",
+   "bloco": "@paragrafo 5",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    61
+   ],
+   "antes": "mous",
+   "depois": "nous",
+   "ocr": "nous",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v47-b002",
+   "codigo": "v47",
+   "bloco": "@paragrafo 7",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    62
+   ],
+   "antes": "bien",
+   "depois": "biens",
+   "ocr": "biens",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v47-b003",
+   "codigo": "v47",
+   "bloco": "@paragrafo 8",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    63
+   ],
+   "antes": "de",
+   "depois": "du",
+   "ocr": "du",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v47-b004",
+   "codigo": "v47",
+   "bloco": "@paragrafo 9",
+   "tipo": "palavra-trocada",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    64
+   ],
+   "antes": "été",
+   "depois": "été",
+   "ocr": "clé",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho já está de acordo com 1883; erro do OCR («été»)"
+  },
+  {
+   "id": "v47-b005",
+   "codigo": "v47",
+   "bloco": "@paragrafo 13",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    68
+   ],
+   "antes": "Va,",
+   "depois": "Vas,",
+   "ocr": "Vas,",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v47-b006",
+   "codigo": "v47",
+   "bloco": "@paragrafo 13",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    69
+   ],
+   "antes": "Va,",
+   "depois": "Vas,",
+   "ocr": "Vas,",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v47-b007",
+   "codigo": "v47",
+   "bloco": "@paragrafo 13",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    69
+   ],
+   "antes": "Va,",
+   "depois": "Vas,",
+   "ocr": "Vas,",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v47-b008",
+   "codigo": "v47",
+   "bloco": "@paragrafo 18",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    75
+   ],
+   "antes": "des",
+   "depois": "les",
+   "ocr": "les",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v47-b009",
+   "codigo": "v47",
+   "bloco": "@paragrafo 19",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    77
+   ],
+   "antes": "mas,",
+   "depois": "mais,",
+   "ocr": "mais,",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v48-b001",
+   "codigo": "v48",
+   "bloco": "@paragrafo 11",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    92
+   ],
+   "antes": "voit",
+   "depois": "voie",
+   "ocr": "voie",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v48-b002",
+   "codigo": "v48",
+   "bloco": "@paragrafo 11",
+   "tipo": "palavra-trocada",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    92
+   ],
+   "antes": "Ah !",
+   "depois": "Ah !",
+   "ocr": "AU!",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho já está de acordo com 1883; erro do OCR («Ah !»)"
+  },
+  {
+   "id": "v49-b001",
+   "codigo": "v49",
+   "bloco": "@paragrafo 2",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    103
+   ],
+   "antes": "les",
+   "depois": "le",
+   "ocr": "le",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v49-b002",
+   "codigo": "v49",
+   "bloco": "@paragrafo 5",
+   "tipo": "palavra-trocada",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    107
+   ],
+   "antes": "Écoutez",
+   "depois": "Écoutez",
+   "ocr": "Écoutes-",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho já está de acordo com 1883; erro do OCR («Écoutez»)"
+  },
+  {
+   "id": "v49-b003",
+   "codigo": "v49",
+   "bloco": "@paragrafo 8",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    110
+   ],
+   "antes": "soyons",
+   "depois": "soyions",
+   "ocr": "soyions",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v49-b004",
+   "codigo": "v49",
+   "bloco": "@paragrafo 8",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    110
+   ],
+   "antes": "soyons,",
+   "depois": "soyions,",
+   "ocr": "soyions,",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v49-b005",
+   "codigo": "v49",
+   "bloco": "@paragrafo 8",
+   "tipo": "palavra-trocada",
+   "acao": "T",
+   "paginas_1883_pdf": [
+    110
+   ],
+   "antes": "soyons. ”",
+   "depois": "soyions. ”",
+   "ocr": "soyions. »",
+   "motivo": "leitura de 1883 conferida na imagem (o OCR errou; o texto foi tirado da imagem)"
+  },
+  {
+   "id": "v49-b006",
+   "codigo": "v49",
+   "bloco": "@paragrafo 15",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    115
+   ],
+   "antes": "le",
+   "depois": "la",
+   "ocr": "la",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v49-b007",
+   "codigo": "v49",
+   "bloco": "@paragrafo 16",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    117
+   ],
+   "antes": "trament",
+   "depois": "traînent",
+   "ocr": "traînent",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v50-b001",
+   "codigo": "v50",
+   "bloco": "@paragrafo 1",
+   "tipo": "palavra-trocada",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    125
+   ],
+   "antes": "monde.",
+   "depois": "monde.",
+   "ocr": "inonde.",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho já está de acordo com 1883; erro do OCR («monde»)"
+  },
+  {
+   "id": "v50-b002",
+   "codigo": "v50",
+   "bloco": "@paragrafo 4",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    129
+   ],
+   "antes": "elle",
+   "depois": "elles",
+   "ocr": "elles",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v50-b003",
+   "codigo": "v50",
+   "bloco": "@paragrafo 7",
+   "tipo": "palavra-trocada",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    135
+   ],
+   "antes": "bons",
+   "depois": "bons",
+   "ocr": "bon",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): 1883 imprime «aussi bon chrétiens» (erro tipográfico evidente); mantido «bons» (decisão V5)"
+  },
+  {
+   "id": "v50-b004",
+   "codigo": "v50",
+   "bloco": "@paragrafo 8",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    137
+   ],
+   "antes": "leurs",
+   "depois": "leur",
+   "ocr": "leur",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v51-b001",
+   "codigo": "v51",
+   "bloco": "@epigrafe",
+   "tipo": "palavra-trocada",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    148
+   ],
+   "antes": "VII,",
+   "depois": "VII,",
+   "ocr": "vu,",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho já está de acordo com 1883; erro do OCR («VII»)"
+  },
+  {
+   "id": "v51-b002",
+   "codigo": "v51",
+   "bloco": "@paragrafo 1",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    149
+   ],
+   "antes": "Madeleine ;",
+   "depois": "Magdeleine ;",
+   "ocr": "Magdeleine ;",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v51-b003",
+   "codigo": "v51",
+   "bloco": "@paragrafo 8",
+   "tipo": "palavra-trocada",
+   "acao": "T",
+   "paginas_1883_pdf": [
+    156
+   ],
+   "antes": "mourions de",
+   "depois": "mourrions de",
+   "ocr": "mourrions do",
+   "motivo": "leitura de 1883 conferida na imagem (o OCR errou; o texto foi tirado da imagem)"
+  },
+  {
+   "id": "v51-b004",
+   "codigo": "v51",
+   "bloco": "@paragrafo 10",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    157
+   ],
+   "antes": "Le",
+   "depois": "Ce",
+   "ocr": "Ce",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v51-b005",
+   "codigo": "v51",
+   "bloco": "@paragrafo 18",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    163
+   ],
+   "antes": "il",
+   "depois": "ils",
+   "ocr": "ils",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v51-b006",
+   "codigo": "v51",
+   "bloco": "@paragrafo 24",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    168
+   ],
+   "antes": "seul",
+   "depois": "seule",
+   "ocr": "seule",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v52-b001",
+   "codigo": "v52",
+   "bloco": "@paragrafo 6",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    174
+   ],
+   "antes": "du",
+   "depois": "de",
+   "ocr": "de",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v52-b002",
+   "codigo": "v52",
+   "bloco": "@paragrafo 11",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    178
+   ],
+   "antes": "conversations",
+   "depois": "conversation,",
+   "ocr": "conversation,",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v52-b003",
+   "codigo": "v52",
+   "bloco": "@paragrafo 14",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    182
+   ],
+   "antes": "faits",
+   "depois": "fait",
+   "ocr": "fait",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v53-b001",
+   "codigo": "v53",
+   "bloco": "@paragrafo 3",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    190
+   ],
+   "antes": "élevés",
+   "depois": "élevé",
+   "ocr": "élevé",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v53-b002",
+   "codigo": "v53",
+   "bloco": "@paragrafo 12",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    197
+   ],
+   "antes": "défendu.",
+   "depois": "défend.",
+   "ocr": "défend.",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v53-b003",
+   "codigo": "v53",
+   "bloco": "@paragrafo 14",
+   "tipo": "palavra-trocada",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    200
+   ],
+   "antes": "sa",
+   "depois": "sa",
+   "ocr": "su",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho já está de acordo com 1883; erro do OCR («sa»)"
+  },
+  {
+   "id": "v53-b004",
+   "codigo": "v53",
+   "bloco": "@paragrafo 15",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    201
+   ],
+   "antes": "raisonnable,",
+   "depois": "raisonnables,",
+   "ocr": "raisonnables,",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v53-b005",
+   "codigo": "v53",
+   "bloco": "@paragrafo 19",
+   "tipo": "palavra-trocada",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    204
+   ],
+   "antes": "pas",
+   "depois": "pas",
+   "ocr": "pus",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho já está de acordo com 1883; erro do OCR («pas»)"
+  },
+  {
+   "id": "v54-b001",
+   "codigo": "v54",
+   "bloco": "@paragrafo 6",
+   "tipo": "palavra-trocada",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    211
+   ],
+   "antes": "la",
+   "depois": "la",
+   "ocr": "lu",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho já está de acordo com 1883; erro do OCR («la»)"
+  },
+  {
+   "id": "v54-b002",
+   "codigo": "v54",
+   "bloco": "@paragrafo 6",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    212
+   ],
+   "antes": "calomniés",
+   "depois": "calomnié",
+   "ocr": "calomnié",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v54-b003",
+   "codigo": "v54",
+   "bloco": "@paragrafo 9",
+   "tipo": "palavra-trocada",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    213
+   ],
+   "antes": "peut",
+   "depois": "peut",
+   "ocr": "petit",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho já está de acordo com 1883; erro do OCR («peut»)"
+  },
+  {
+   "id": "v54-b004",
+   "codigo": "v54",
+   "bloco": "@paragrafo 13",
+   "tipo": "palavra-trocada",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    214,
+    215
+   ],
+   "antes": "fait,",
+   "depois": "fait,",
+   "ocr": "fuit,",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho já está de acordo com 1883; erro do OCR («fait»)"
+  },
+  {
+   "id": "v54-b005",
+   "codigo": "v54",
+   "bloco": "@paragrafo 14",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    215
+   ],
+   "antes": "qu’il",
+   "depois": "qu’ils",
+   "ocr": "qu'ils",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v54-b006",
+   "codigo": "v54",
+   "bloco": "@paragrafo 22",
+   "tipo": "palavra-trocada",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    220
+   ],
+   "antes": "faite",
+   "depois": "faite",
+   "ocr": "fuite",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho já está de acordo com 1883; erro do OCR («faite»)"
+  },
+  {
+   "id": "v54-b007",
+   "codigo": "v54",
+   "bloco": "@paragrafo 22",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    220
+   ],
+   "antes": "de",
+   "depois": "du",
+   "ocr": "du",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v54-b008",
+   "codigo": "v54",
+   "bloco": "@paragrafo 26",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    223
+   ],
+   "antes": "nos",
+   "depois": "vos",
+   "ocr": "vos",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v55-b001",
+   "codigo": "v55",
+   "bloco": "@paragrafo 5",
+   "tipo": "palavra-trocada",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    233
+   ],
+   "antes": "de",
+   "depois": "de",
+   "ocr": "da",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho já está de acordo com 1883; erro do OCR («de»)"
+  },
+  {
+   "id": "v55-b002",
+   "codigo": "v55",
+   "bloco": "@paragrafo 22",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    246
+   ],
+   "antes": "quelques filles",
+   "depois": "quelque fille",
+   "ocr": "quelque fille",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v55-b003",
+   "codigo": "v55",
+   "bloco": "@paragrafo 24",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    247
+   ],
+   "antes": "pieu,",
+   "depois": "Dieu,",
+   "ocr": "Dieu,",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v55-b004",
+   "codigo": "v55",
+   "bloco": "@paragrafo 26",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    248
+   ],
+   "antes": "le",
+   "depois": "la",
+   "ocr": "la",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v56-b001",
+   "codigo": "v56",
+   "bloco": "@paragrafo 3",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    252
+   ],
+   "antes": "endurci",
+   "depois": "endurcis",
+   "ocr": "endurcis",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v56-b002",
+   "codigo": "v56",
+   "bloco": "@paragrafo 7",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    255
+   ],
+   "antes": "jusqu’à",
+   "depois": "jusques à",
+   "ocr": "jusques à",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v56-b003",
+   "codigo": "v56",
+   "bloco": "@paragrafo 19",
+   "tipo": "palavra-trocada",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    268
+   ],
+   "antes": "qui connaît notre intérieure.",
+   "depois": "qui connaît notre intérieur.",
+   "ocr": "intérieur. IL",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v56-b004",
+   "codigo": "v56",
+   "bloco": "@paragrafo 22",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    269
+   ],
+   "antes": "réprouvé,",
+   "depois": "réprouvés,",
+   "ocr": "réprouvés,",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v57-b001",
+   "codigo": "v57",
+   "bloco": "@paragrafo 5",
+   "tipo": "palavra-trocada",
+   "acao": "T",
+   "paginas_1883_pdf": [
+    275
+   ],
+   "antes": "fit",
+   "depois": "fût",
+   "ocr": "fut",
+   "motivo": "leitura de 1883 conferida na imagem (o OCR errou; o texto foi tirado da imagem)"
+  },
+  {
+   "id": "v57-b002",
+   "codigo": "v57",
+   "bloco": "@paragrafo 6",
+   "tipo": "palavra-trocada",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    276
+   ],
+   "antes": "Caïn",
+   "depois": "Caïn",
+   "ocr": "Gain",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho já está de acordo com 1883; erro do OCR («Caïn»)"
+  },
+  {
+   "id": "v57-b003",
+   "codigo": "v57",
+   "bloco": "@paragrafo 16",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    284
+   ],
+   "antes": "brillait",
+   "depois": "brûlait",
+   "ocr": "brûlait",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v57-b004",
+   "codigo": "v57",
+   "bloco": "@paragrafo 27",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    289
+   ],
+   "antes": "le",
+   "depois": "les",
+   "ocr": "les",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v57-b005",
+   "codigo": "v57",
+   "bloco": "@paragrafo 28",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    290
+   ],
+   "antes": "ce",
+   "depois": "le",
+   "ocr": "le",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v57-b006",
+   "codigo": "v57",
+   "bloco": "@paragrafo 29",
+   "tipo": "palavra-trocada",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    291
+   ],
+   "antes": "ait",
+   "depois": "ait",
+   "ocr": "aie",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): 1883 imprime «aie» (erro tipográfico evidente); mantido «ait» (decisão V5)"
+  },
+  {
+   "id": "v58-b001",
+   "codigo": "v58",
+   "bloco": "@paragrafo 4",
+   "tipo": "palavra-trocada",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    296
+   ],
+   "antes": "soufre",
+   "depois": "soufre",
+   "ocr": "souffre",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): 1883 imprime «souffre» (erro tipográfico evidente); mantido «soufre» (decisão V5)"
+  },
+  {
+   "id": "v58-b002",
+   "codigo": "v58",
+   "bloco": "@paragrafo 5",
+   "tipo": "palavra-trocada",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    296
+   ],
+   "antes": "ravit",
+   "depois": "ravit",
+   "ocr": "ravi",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): 1883 imprime «vous ravi» (erro tipográfico evidente); mantido «ravit» (decisão V5)"
+  },
+  {
+   "id": "v58-b003",
+   "codigo": "v58",
+   "bloco": "@paragrafo 19",
+   "tipo": "palavra-trocada",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    304
+   ],
+   "antes": "aux",
+   "depois": "aux",
+   "ocr": "au",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): 1883 imprime «au moins au trois quarts» (erro tipográfico evidente); mantido «aux» (decisão V5)"
+  },
+  {
+   "id": "v58-b004",
+   "codigo": "v58",
+   "bloco": "@paragrafo 28",
+   "tipo": "palavra-trocada",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    312
+   ],
+   "antes": "IL n’y a point de vertu qui nous rende si agréables",
+   "depois": "Il n’y a point de vertu qui nous rende si agréable",
+   "ocr": "agréable",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: 1883 «si agréable»; no mesmo trecho, «IL» do texto de trabalho (erro de digitação) como em 1883, «Il»"
+  },
+  {
+   "id": "v59-b001",
+   "codigo": "v59",
+   "bloco": "@paragrafo 1",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    315
+   ],
+   "antes": "ses",
+   "depois": "ces",
+   "ocr": "ces",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v59-b002",
+   "codigo": "v59",
+   "bloco": "@paragrafo 12",
+   "tipo": "palavra-trocada",
+   "acao": "T",
+   "paginas_1883_pdf": [
+    321
+   ],
+   "antes": "préservés,",
+   "depois": "préservé,",
+   "ocr": "préservé,",
+   "motivo": "leitura de 1883 conferida na imagem (o OCR errou; o texto foi tirado da imagem)"
+  },
+  {
+   "id": "v59-b003",
+   "codigo": "v59",
+   "bloco": "@paragrafo 19",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    329
+   ],
+   "antes": "biens",
+   "depois": "bien",
+   "ocr": "bien",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v59-b004",
+   "codigo": "v59",
+   "bloco": "@paragrafo 21",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    331
+   ],
+   "antes": "Va",
+   "depois": "Vas",
+   "ocr": "Vas",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v60-b001",
+   "codigo": "v60",
+   "bloco": "@paragrafo 1",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    337
+   ],
+   "antes": "quelque aspect",
+   "depois": "quelqu’aspect",
+   "ocr": "quelqu'aspect",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v60-b002",
+   "codigo": "v60",
+   "bloco": "@paragrafo 1",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    337
+   ],
+   "antes": "mêmes",
+   "depois": "même",
+   "ocr": "même",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v60-b003",
+   "codigo": "v60",
+   "bloco": "@paragrafo 5",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    340
+   ],
+   "antes": "Va,",
+   "depois": "Vas,",
+   "ocr": "Vas,",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v60-b004",
+   "codigo": "v60",
+   "bloco": "@paragrafo 9",
+   "tipo": "palavra-trocada",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    344
+   ],
+   "antes": "la",
+   "depois": "la",
+   "ocr": "(a",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho já está de acordo com 1883; erro do OCR («la»)"
+  },
+  {
+   "id": "v60-b005",
+   "codigo": "v60",
+   "bloco": "@paragrafo 23",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    356
+   ],
+   "antes": "pécheur,",
+   "depois": "pécheurs,",
+   "ocr": "pécheurs,",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v61-b001",
+   "codigo": "v61",
+   "bloco": "@paragrafo 2",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    361
+   ],
+   "antes": "punis",
+   "depois": "puni",
+   "ocr": "puni",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v61-b002",
+   "codigo": "v61",
+   "bloco": "@paragrafo 3",
+   "tipo": "palavra-trocada",
+   "acao": "T",
+   "paginas_1883_pdf": [
+    361,
+    362
+   ],
+   "antes": "as condamnés",
+   "depois": "a condamnés",
+   "ocr": "a con- damnés",
+   "motivo": "leitura de 1883 conferida na imagem (o OCR errou; o texto foi tirado da imagem): 1883 «c’est toi qui nous a condamnés», como na frase anterior («c’est toi qui nous a ravi le ciel»), que o texto de trabalho já tem assim"
+  },
+  {
+   "id": "v61-b003",
+   "codigo": "v61",
+   "bloco": "@paragrafo 3",
+   "tipo": "palavra-trocada",
+   "acao": "T",
+   "paginas_1883_pdf": [
+    362
+   ],
+   "antes": "l’as",
+   "depois": "l’a",
+   "ocr": "l'a",
+   "motivo": "leitura de 1883 conferida na imagem (o OCR errou; o texto foi tirado da imagem)"
+  },
+  {
+   "id": "v61-b004",
+   "codigo": "v61",
+   "bloco": "@paragrafo 5",
+   "tipo": "palavra-trocada",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    364
+   ],
+   "antes": "ont",
+   "depois": "ont",
+   "ocr": "on",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): 1883 imprime «qu’ils on reçus» (erro tipográfico evidente); mantido «ont» (decisão V5)"
+  },
+  {
+   "id": "v61-b005",
+   "codigo": "v61",
+   "bloco": "@paragrafo 9",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    367
+   ],
+   "antes": "obligés",
+   "depois": "obligé",
+   "ocr": "obligé",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v61-b006",
+   "codigo": "v61",
+   "bloco": "@paragrafo 13",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    371
+   ],
+   "antes": "toutes sortes",
+   "depois": "toute sorte",
+   "ocr": "toute sorte",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v61-b007",
+   "codigo": "v61",
+   "bloco": "@paragrafo 14",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    372
+   ],
+   "antes": "de",
+   "depois": "le",
+   "ocr": "le",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v61-b008",
+   "codigo": "v61",
+   "bloco": "@paragrafo 16",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    373
+   ],
+   "antes": "sujet",
+   "depois": "sujets",
+   "ocr": "sujets",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v61-b009",
+   "codigo": "v61",
+   "bloco": "@paragrafo 22",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    377
+   ],
+   "antes": "ont",
+   "depois": "auront",
+   "ocr": "auront",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v62-b001",
+   "codigo": "v62",
+   "bloco": "@epigrafe",
+   "tipo": "palavra-trocada",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    379
+   ],
+   "antes": "Reddite ergo quœ sunt Cœsaris, Cœsari ; et quæ sunt Dei, Deo.",
+   "depois": "Reddite ergo quæ sunt Cæsaris, Cæsari ; et quæ sunt Dei, Deo.",
+   "ocr": "quœ",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: epígrafe como em 1883 («quæ», «Cæsaris», «Cæsari»); o texto de trabalho tinha «œ» por «æ»"
+  },
+  {
+   "id": "v62-b002",
+   "codigo": "v62",
+   "bloco": "@paragrafo 4",
+   "tipo": "palavra-trocada",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    381
+   ],
+   "antes": "qui",
+   "depois": "qui",
+   "ocr": "qu",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): 1883 imprime «celui qu veut» (erro tipográfico evidente); mantido «qui» (decisão V5)"
+  },
+  {
+   "id": "v62-b003",
+   "codigo": "v62",
+   "bloco": "@paragrafo 7",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    385
+   ],
+   "antes": "leurs maîtres",
+   "depois": "leur maître",
+   "ocr": "leur maître",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v62-b004",
+   "codigo": "v62",
+   "bloco": "@paragrafo 9",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    389
+   ],
+   "antes": "autres",
+   "depois": "autre",
+   "ocr": "autre",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v62-b005",
+   "codigo": "v62",
+   "bloco": "@paragrafo 9",
+   "tipo": "palavra-trocada",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    390
+   ],
+   "antes": "yeux.",
+   "depois": "yeux.",
+   "ocr": "veux.",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho já está de acordo com 1883; erro do OCR («yeux»)"
+  },
+  {
+   "id": "v62-b006",
+   "codigo": "v62",
+   "bloco": "@paragrafo 11",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    391
+   ],
+   "antes": "anis",
+   "depois": "amis",
+   "ocr": "amis",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v62-b007",
+   "codigo": "v62",
+   "bloco": "@paragrafo 12",
+   "tipo": "palavra-trocada",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    392
+   ],
+   "antes": "fil,",
+   "depois": "fil,",
+   "ocr": "(il,",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho já está de acordo com 1883; erro do OCR («fil»)"
+  },
+  {
+   "id": "v62-b008",
+   "codigo": "v62",
+   "bloco": "@paragrafo 14",
+   "tipo": "palavra-trocada",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    394
+   ],
+   "antes": "fait",
+   "depois": "fait",
+   "ocr": "fuit",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho já está de acordo com 1883; erro do OCR («fait»)"
+  },
+  {
+   "id": "v62-b009",
+   "codigo": "v62",
+   "bloco": "@paragrafo 15",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    395
+   ],
+   "antes": "les",
+   "depois": "leurs",
+   "ocr": "leurs",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v62-b010",
+   "codigo": "v62",
+   "bloco": "@paragrafo 15",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    395
+   ],
+   "antes": "leurs maîtres,",
+   "depois": "leur maître,",
+   "ocr": "leur maître,",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v63-b001",
+   "codigo": "v63",
+   "bloco": "@paragrafo 2",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    403
+   ],
+   "antes": "grâce",
+   "depois": "grâces",
+   "ocr": "grâces",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v63-b002",
+   "codigo": "v63",
+   "bloco": "@paragrafo 5",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    406
+   ],
+   "antes": "ah !",
+   "depois": "oh !",
+   "ocr": "oh!",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v63-b003",
+   "codigo": "v63",
+   "bloco": "@paragrafo 7",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    408
+   ],
+   "antes": "voulait",
+   "depois": "voulaient",
+   "ocr": "voulaient",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v63-b004",
+   "codigo": "v63",
+   "bloco": "@paragrafo 8",
+   "tipo": "palavra-trocada",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    409
+   ],
+   "antes": "tu sera, avec moi",
+   "depois": "tu seras avec moi",
+   "ocr": "seras",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v63-b005",
+   "codigo": "v63",
+   "bloco": "@paragrafo 11",
+   "tipo": "palavra-trocada",
+   "acao": "T",
+   "paginas_1883_pdf": [
+    412
+   ],
+   "antes": "Tolentino",
+   "depois": "Tolentin",
+   "ocr": "Tolentin.",
+   "motivo": "leitura de 1883 conferida na imagem (o OCR errou; o texto foi tirado da imagem)"
+  },
+  {
+   "id": "v63-b006",
+   "codigo": "v63",
+   "bloco": "@paragrafo 16",
+   "tipo": "palavra-trocada",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    416
+   ],
+   "antes": "les",
+   "depois": "le",
+   "ocr": "le",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  }
+ ]
+}

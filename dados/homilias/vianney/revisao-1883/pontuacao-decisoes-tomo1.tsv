@@ -1,0 +1,188 @@
+# V13, tomo 1: decisões da conferência na imagem de 1883 (pontuacao_1883.py decidir 1 este-arquivo)
+# linha «folha NNN»: folha vista, os itens dela sem linha própria ficam «1883» (a imagem mostra o sinal do OCR 1)
+folha	001
+v01-s008	texto
+v01-s009	erro1883	.	ponto solto baixo depois de «je» («que je. me dispose»): marca da composição sem função na frase; o texto não tem sinal
+v01-s016	fora		numeração de seção («I. —» em 1883): estrutura, fora da V13 (o travessão depois do número de seção não é contado)
+v01-s019	erro1883	.	ponto solto baixo depois de «de» («par les rues de. Jérusalem»): marca da composição sem função na frase; o texto não tem sinal
+v01-s020	texto
+folha	002
+v01-s046	erro1883	,	marca baixa em forma de vírgula entre «du» e «Fils» («du ,Fils de l’Homme»): marca da composição sem função na frase; o texto não tem sinal
+v01-s061	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «fille....., où» (cinco pontos e vírgula), o texto «fille..., où»
+v01-s075	texto		1883 «lisez , / et comptez»: vírgula no fim da linha, que o OCR 1 não leu; é o sinal do texto
+folha	003
+v01-s113	erro1883	.	ponto solto baixo sob o começo de «tomber» («de .tomber dans le»): marca da composição sem função na frase; o texto não tem sinal
+folha	004
+folha	005
+v02-s011	erro1883	.	ponto solto baixo depois de «enfin» («enfin. mourant dans»): marca da composição sem função na frase; o texto não tem sinal
+v02-s037	erro1883	!-	1883 «Ciel ! -quel malheur»: o ponto de exclamação é sinal de 1883 (o mesmo do texto); o traço curto à meia altura colado a «quel» é marca da composição sem função
+folha	006
+v02-s058	erro1883	.	marca solta baixa e miúda entre «ici» e «dans» («ici .dans votre enfance»), que o OCR 1 leu como dois-pontos: marca da composição sem função na frase; o texto não tem sinal
+v02-s079	texto
+folha	007
+folha	008
+v02-s131	texto
+folha	009
+v03-s018	texto
+folha	010
+v03-s058	texto		1883 «l’Évangile· / Nous y lisons»: ponto final um pouco acima da linha de base, que o OCR 1 não leu; é o sinal do texto
+folha	011
+v03-s098	outra	.....,	1883 «profession....., je me trompe» (reticências de cinco pontos e vírgula); o texto «profession... ; je»
+v03-s100	texto
+folha	012
+v04-s003	erro1883	.	ponto solto baixo colado a «dans» («ou dans. les flammes»), que o OCR 1 leu como vírgula: marca da composição sem função na frase; o texto não tem sinal
+v04-s013	fora		hífen de composição de «c’est-à-dire», impresso partido (parece «:»), que o OCR 1 leu como dois-pontos; não é pontuação
+folha	013
+v04-s034	erro1883	.	ponto solto baixo depois de «vos» («vos. pénitences longues»), que o OCR 1 leu como vírgula: marca da composição sem função na frase; o texto não tem sinal
+v04-s059	1883		1883 «de saints où nous voyons»: sem vírgula; há só um ponto miúdo abaixo da linha, sob o «s», sem forma nem posição de vírgula; o texto tem «,»
+folha	014
+v04-s066	texto
+v04-s072	texto
+folha	015
+v04-s106	texto
+v04-s113	erro1883	,.	1883 «Dieu ,. c’est de bien»: a vírgula é sinal de 1883 (a mesma do texto); o ponto solto baixo que a segue é marca da composição sem função
+v04-s136	texto		1883 «croire. Mais»: ponto final (o do texto), seguido de uma mancha alta antes de «Mais» que não é sinal; o OCR 1 não leu o ponto
+folha	016
+v04-s141	texto
+v05-s017	fora		numeração de seção («I.» em 1883): estrutura, fora da V13 (o travessão depois do número de seção não é contado)
+folha	017
+folha	018
+v05-s080	erro1883	.	ponto solto baixo colado a «de» («le Fils de. Dieu en»): marca da composição sem função na frase; o texto não tem sinal
+v05-s088	erro1883	,	1883 «Et nous, M, F., ne lui»: vírgula no lugar do ponto da abreviatura «M.», erro evidente; o texto tem «.»
+folha	019
+v05-s134	texto
+folha	020
+folha	021
+v06-s029	erro1883	.	1883 «avec patience. et en esprit» no meio da frase: o sinal está impresso como ponto, talvez vírgula de cauda apagada; a frase continua com «et» minúsculo; o texto não tem sinal
+folha	022
+v06-s073	erro1883	.	ponto miúdo colado ao pé do «n» de «un» («parce qu’un. jour ils»), que o OCR 1 leu como vírgula: marca da composição sem função na frase; o texto não tem sinal
+v06-s091	texto
+folha	023
+v06-s111	texto
+v06-s117	texto		1883 «de la vie· Vous voyez»: ponto final um pouco acima da linha de base, que o OCR 1 não leu; é o sinal do texto
+folha	024
+v07-s017	texto
+folha	025
+folha	026
+v07-s104	texto
+folha	027
+v07-s140	texto
+v07-s156	erro1883	.	ponto solto à meia altura entre «pécheur» e «lui» («le pé- / cheur . lui plante»), que o OCR 1 leu como vírgula: marca da composição sem função na frase; o texto não tem sinal
+v07-s158	texto
+folha	028
+v08-s006	texto
+v08-s013	texto
+v08-s016	1883		1883 «quelle honte, / lorsque»: vírgula um pouco acima da linha de base, no fim da linha; o texto não tem sinal
+folha	029
+v08-s053	erro1883	.	ponto solto baixo antes de «Sauveur» («ce tendre .Sauveur, disaient-ils»): marca da composição sem função na frase; o texto não tem sinal
+v08-s055	texto
+v08-s060	fora		hífen de composição de «Jésus-Christ», impresso com espaços («Jésus - Christ»), que o OCR 1 leu como travessão; não é pontuação
+folha	030
+folha	031
+folha	032
+v09-s098	texto		1883 «l’enfer où ils tomberont»: sem sinal entre «où» e «ils»; o ponto do OCR 1 não está na imagem
+v09-s099	outra	,	1883 «au jour du jugement, ce qui jettera»: vírgula, que o OCR 1 não leu; o texto tem «;»
+v09-s112	texto
+folha	033
+folha	034
+v10-s036	outra	.,	1883 «M. F., qui doit porter»: ponto da abreviatura e vírgula; o texto «F. ; qui»
+v10-s055	texto
+folha	035
+v10-s092	erro1883	.	ponto solto baixo colado a «pas» («pas. un mouvement»): marca da composição sem função na frase; o texto não tem sinal
+v10-s104	texto
+v10-s109	texto
+folha	036
+v11-s003	texto
+v11-s009	erro1883	.	ponto solto baixo colado a «autres» («les autres. bonnes œuvres»), que o OCR 1 leu como vírgula: marca da composição sem função na frase; o texto não tem sinal
+v11-s013	texto
+folha	037
+v11-s024	1883		1883 «réellement présent, dans le sacrement»: vírgula impressa colada sob o «t» final; o texto não tem sinal
+v11-s037	erro1883	.	1883 «pour rien .» no fim da linha, no meio da frase («comptez-vous pour rien . / tous ces traits»): o sinal está impresso como ponto, talvez vírgula de cauda apagada; a frase continua; o texto não tem sinal
+folha	038
+v11-s059	texto
+folha	039
+v12-s007	erro1883	.	ponto solto baixo antes de «n’est» («ce .n’est pas en vain»): marca da composição sem função na frase; o texto não tem sinal
+v12-s016	texto
+v12-s034	texto
+v12-s041	texto
+folha	040
+v12-s047	texto
+v12-s068	texto
+v12-s080	texto
+folha	041
+v12-s101	erro1883	.	ponto solto baixo colado a «vous» («si vous.la fréquentez»): marca da composição sem função na frase; o texto não tem sinal
+v12-s104	texto
+v12-s110	texto
+folha	042
+v13-s024	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «un saint Ignace....... / Dites-moi» (sete pontos, no fim da linha), o texto «Ignace..........»
+folha	043
+v13-s046	texto
+v13-s062	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «de Dieu..... !» (cinco pontos e exclamação), o texto «Dieu…… !»
+folha	044
+v13-s078	fora		1883 «Dieu lui-même qui»: hífen de composição; o texto «lui : même» tem dois-pontos no lugar do hífen: erro de transcrição de palavra composta, não de pontuação (questão de hífen, fora da V13)
+v13-s093	texto
+v13-s103	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «en enfer..... son discours» (cinco pontos), o texto «enfer... son»
+folha	045
+v13-s130	texto
+folha	046
+v13-s167	erro1883	.	marca da composição sem função na frase; o texto não tem sinal «n'est. jamais»
+v15-s001	texto		1883 «M. F.?»: o ponto entre M e F está na imagem; a vírgula é do OCR 1
+folha	047
+v15-s020	erro1883	.	marca da composição sem função na frase; o texto não tem sinal «ordonne.ou»
+folha	048
+folha	049
+v15-s091	erro1883	.	marca da composição sem função na frase; o texto não tem sinal «malgré.tant»
+v15-s092	erro1883	,	marca da composição sem função na frase; o texto não tem sinal «prévoit,que» (marca baixa entre as palavras)
+v15-s105	outra	:	1883 «la mort : » c'est»: dois-pontos antes do fecho das aspas; o OCR 1 leu ponto e vírgula
+v16-s003	texto		1883 «mort,» (vírgula na imagem; o OCR 1 não leu sinal)
+folha	050
+v16-s023	erro1883	,	1883 «d'au-mônes,» no fim do parágrafo, onde a frase acaba; o texto tem ponto
+v16-s046	erro1883	.	marca da composição sem função na frase; o texto não tem sinal «Chemin. de» (ponto pequeno na linha de base)
+v16-s050	erro1883	,;	1883 «crucifix ,; si»: sinal duplo; o texto tem vírgula
+v16-s052	texto		1883 «sept fois»: a marca na base, à esquerda do «f», está ligada à letra; sem sinal separado (o ponto do OCR 1 vem dela)
+folha	051
+v16-s061	erro1883	.	marca da composição sem função na frase; o texto não tem sinal «qu'il. faut» (ponto pequeno abaixo da linha)
+folha	052
+v19-s001	texto		1883 «M. F.,» (o OCR 1 não leu o ponto)
+v19-s002	texto		1883 «M. F., c'est»
+v19-s009	texto		1883 «Jésus-/Christ»: hífen de composição no fim da linha, não ponto
+v19-s011	erro1883	.	marca da composição sem função na frase; o texto não tem sinal «capable. de»
+folha	053
+v19-s024	outra	!…	1883 «âme!.. quel»: exclamação em vez da interrogação; as reticências de dois pontos ficam na forma do texto (critério das reticências); «quel» em minúscula, o texto tem «?…» e «Quel»
+v19-s033	outra	,	1883 «monde,» no fim da linha: só a vírgula, sem ponto acima; o OCR 1 não leu sinal e o OCR 2 leu ponto e vírgula
+folha	054
+v19-s056	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «résolu-/tions..... D'ailleurs» (cinco pontos), o texto «résolutions...»
+v19-s058	texto		1883 «M. F.,» (o ponto entre M e F está na imagem)
+v19-s068	erro1883	.	marca da composição sem função na frase; o texto não tem sinal «de. prier» (ponto pequeno abaixo da linha)
+v19-s069	texto		1883 «con-/duira : « vie» (dois-pontos; o OCR 1 leu ponto e vírgula)
+v19-s070	texto		1883 «repentir,» (vírgula; o OCR 1 leu interrogação)
+v19-s072	texto		1883 «et,» no fim da linha (vírgula)
+v19-s074	erro1883	.,	1883 «venez., M. F.»: sinal duplo; o texto tem vírgula
+v19-s086	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «vindicatif!.. ô mon Dieu» (exclamação e dois pontos; «ô» em minúscula), o texto «vindicatif !.. O»
+v19-s090	outra	!…	reticências: mesma pontuação, forma tipográfica diferente: 1883 «moi!.. Oh!» (exclamação e dois pontos), sem o travessão que o texto tem («moi !...– Oh»)
+folha	055
+v19-s092	texto		1883 «jamais : Adieu» (dois-pontos; o OCR 1 leu ponto e vírgula)
+v20-s005	texto		1883 «M. F.,» (o ponto entre M e F está na imagem)
+v20-s008	texto		1883 «et 4° qu'il»: sem travessão
+v20-s010	texto		1883 «des déserts»: só um ponto miúdo abaixo da linha, sob o «s», sem forma nem posição de vírgula; o texto não tem sinal
+folha	056
+v20-s048	texto		1883 «remis. — Et» (ponto pequeno; o OCR 1 leu vírgula)
+v20-s052	erro1883	,	marca da composição sem função na frase; o texto não tem sinal «parut ,si» (vírgula colada ao «si»)
+folha	057
+v20-s095	erro1883	.	marca da composição sem função na frase; o texto não tem sinal «vos. larmes» (ponto pequeno abaixo da linha)
+folha	058
+v21-s011	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «descendre..... Dans» (cinco pontos), o texto «descendre...»
+v21-s024	erro1883	.	marca da composição sem função na frase; o texto não tem sinal «les. fois» (ponto pequeno abaixo da linha)
+folha	059
+folha	060
+v21-s106	texto		1883 «joie ,» no fim da linha (vírgula afastada da palavra; o OCR 1 não a leu)
+folha	061
+v21-s137	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «dis-/tractions..... Aimons» (cinco pontos), o texto «distractions...»
+folha	062
+v22-s021	texto		1883 «Calvaire?... Jésus-Christ» (sem a vírgula que o OCR 1 leu)
+v22-s051	texto		reticências: mesma pontuação, forma tipográfica diferente: 1883 «faire?..... Voilà» (interrogação e cinco pontos; o OCR 1 não leu os pontos), o texto «faire ?...»
+folha	063
+folha	064
+v22-s096	erro1883	.	marca da composição sem função na frase; o texto não tem sinal «l'avaient.connu,»
+v22-s100	erro1883	.	marca da composição sem função na frase; o texto não tem sinal «étaler. leur» (ponto pequeno abaixo da linha; o OCR 1 leu vírgula)
+v22-s107	erro1883	.	marca da composição sem função na frase; o texto não tem sinal «évité.le»

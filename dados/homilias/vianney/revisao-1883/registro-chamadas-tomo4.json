@@ -1,0 +1,157 @@
+{
+ "_leia": "Aplicação da 1C2-11 (chamadas de nota do tomo 4), por autorização própria do responsável, com as decisões de chamadas-tomo4.json que alteram o texto. Cada troca tem o trecho do corpo antes (com os números de chamada de então) e depois (com o número final). As notas não mudam de texto; só a numeração, na ordem das chamadas (renumeracao: número antigo ou «sem chamada» -> número novo).",
+ "tomo": 4,
+ "tarefa": "1C2-11",
+ "fase": "aplicação",
+ "data": "2026-12-14",
+ "ponto_de_partida": "bbc82c5",
+ "alteracoes": [
+  {
+   "id": "v64-k01",
+   "sermao": "v64",
+   "bloco": "@paragrafo 5",
+   "tipo": "chamada no vestígio",
+   "antes": "Tout-Puissant 3.",
+   "depois": "Tout-Puissant[^4]."
+  },
+  {
+   "id": "v64-k02",
+   "sermao": "v64",
+   "bloco": "@paragrafo 15",
+   "tipo": "chamada movida",
+   "antes": "se mit à marcher[^10].",
+   "depois": "se mit à marcher."
+  },
+  {
+   "id": "v64-k02",
+   "sermao": "v64",
+   "bloco": "@paragrafo 15",
+   "tipo": "chamada movida",
+   "antes": "un mort qui",
+   "depois": "un mort[^11] qui"
+  },
+  {
+   "id": "v69-k01",
+   "sermao": "v69",
+   "bloco": "@paragrafo 18",
+   "tipo": "chamada no vestígio",
+   "antes": "personnes 1.",
+   "depois": "personnes[^9]."
+  },
+  {
+   "id": "v75-k01",
+   "sermao": "v75",
+   "bloco": "@paragrafo 11",
+   "tipo": "chamada no vestígio",
+   "antes": "divin 2 ;",
+   "depois": "divin[^14] ;"
+  },
+  {
+   "id": "v76-k01",
+   "sermao": "v76",
+   "bloco": "@paragrafo 1",
+   "tipo": "chamada no vestígio",
+   "antes": "condamner 1 ;",
+   "depois": "condamner[^1] ;"
+  },
+  {
+   "id": "v79-k01",
+   "sermao": "v79",
+   "bloco": "@paragrafo 8",
+   "tipo": "chamada no vestígio",
+   "antes": "terre 2.",
+   "depois": "terre[^4]."
+  }
+ ],
+ "renumeracao": {
+  "v64": {
+   "sem chamada": "4",
+   "4": "5",
+   "5": "6",
+   "6": "7",
+   "7": "8",
+   "8": "9",
+   "9": "10",
+   "10": "11",
+   "11": "12",
+   "12": "13"
+  },
+  "v69": {
+   "sem chamada": "9"
+  },
+  "v75": {
+   "sem chamada": "14",
+   "14": "15",
+   "15": "16"
+  },
+  "v76": {
+   "sem chamada": "1",
+   "1": "2",
+   "2": "3",
+   "3": "4",
+   "4": "5",
+   "5": "6",
+   "6": "7",
+   "7": "8",
+   "8": "9",
+   "9": "10",
+   "10": "11",
+   "11": "12",
+   "12": "13",
+   "13": "14"
+  },
+  "v79": {
+   "sem chamada": "4",
+   "4": "5",
+   "5": "6",
+   "6": "7",
+   "7": "8",
+   "8": "9",
+   "9": "10",
+   "10": "11",
+   "11": "12",
+   "12": "13",
+   "13": "14"
+  }
+ },
+ "chamadas_decididas": {
+  "v64": {
+   "v64-k01": "[^4] em « par la colère d’un Dieu Tout-Puissant[^»",
+   "v64-k02": "[^11] em «un mort[^»"
+  },
+  "v69": {
+   "v69-k01": "[^9] em «ce de plus de cinq cents personnes[^»"
+  },
+  "v75": {
+   "v75-k01": "[^14] em «s âmes le feu de l’amour divin[^»"
+  },
+  "v76": {
+   "v76-k01": "[^1] em «consolation de ne la pas condamner[^»"
+  },
+  "v79": {
+   "v79-k01": "[^4] em «a paix était rendue à la terre[^»"
+  }
+ },
+ "notas_numeradas": {
+  "v64": [
+   12,
+   13
+  ],
+  "v69": [
+   8,
+   9
+  ],
+  "v75": [
+   15,
+   16
+  ],
+  "v76": [
+   13,
+   14
+  ],
+  "v79": [
+   13,
+   14
+  ]
+ }
+}

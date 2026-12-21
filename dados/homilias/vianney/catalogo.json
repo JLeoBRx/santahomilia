@@ -1,0 +1,5500 @@
+{
+ "_leia": [
+  "Catálogo dos 85 sermões de São João Maria Vianney (Etapa 1). Gerado por ferramentas/homilias/vianney/montar_etapa1.py; não editar à mão.",
+  "Ordem e numeração (v01–v85): as da edição de 1893, igual à de 1883 com os 8 inéditos de 1893 nos seus lugares (v14 e v17 no tomo 1; v80–v85 no fim do tomo 4).",
+  "paginas_1883_pdf: páginas do sermão no PDF da digitalização de 1883 (Bibliothèque Saint Libère), achadas pela conferência; paginas_transcricao: páginas na transcrição de trabalho (uso interno).",
+  "colacao_1883: resumo da conferência palavra por palavra com a edição de 1883 (lista completa em colacao-1883.json).",
+  "cabecalho, ocasiao e titulo seguem a edição de 1883 nos sermões já revistos (decisão V4); cabecalho_1893 guarda o cabeçalho da edição de 1893, e titulo_origem marca o título que só existe em 1893."
+ ],
+ "sermoes": [
+  {
+   "codigo": "v01",
+   "tomo": 1,
+   "ordem_no_tomo": 1,
+   "ocasiao": "PREMIER DIMANCHE DE L’AVENT",
+   "titulo": "Sur le Jugement dernier",
+   "cabecalho": [
+    "PREMIER DIMANCHE DE L’AVENT",
+    "Sur le Jugement dernier"
+   ],
+   "cabecalho_1893": [
+    "1er DIMANCHE DE L’AVENT",
+    "(PREMIER SERMON)",
+    "Sur le Jugement dernier"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    19,
+    41
+   ],
+   "paginas_transcricao": [
+    18,
+    27
+   ],
+   "paragrafos": 26,
+   "notas": 3,
+   "palavras": 6852,
+   "arquivo": "homilias/vianney/frances/v01",
+   "colacao_1883": {
+    "cobertura": 99.1,
+    "diferencas": 73,
+    "por_tipo": {
+     "falta-em-1883": 1,
+     "falta-na-transcricao": 2,
+     "trecho-divergente": 1,
+     "variante": 50,
+     "variante-pequena": 19
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
+     "revisao-1883/registro-tomo1-d.json",
+     "revisao-1883/registro-tomo1.json",
+     "revisao-1883/pontuacao-aplicacao-tomo1.json",
+     "revisao-1883/paragrafos-1c3.json",
+     "revisao-1883/divergencias-1c3.json"
+    ],
+    "diferencas_conferidas": 107,
+    "trocadas": 102,
+    "mantidas_ruido_do_ocr": 2,
+    "agrupadas": 3,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 3
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 16,
+    "ja_presentes": 2
+   }
+  },
+  {
+   "codigo": "v02",
+   "tomo": 1,
+   "ordem_no_tomo": 2,
+   "ocasiao": "PREMIER DIMANCHE DE L’AVENT",
+   "titulo": "Sur les vérités éternelles",
+   "cabecalho": [
+    "PREMIER DIMANCHE DE L’AVENT",
+    "(Deuxième Sermon)",
+    "Sur les vérités éternelles"
+   ],
+   "cabecalho_1893": [
+    "1er DIMANCHE DE L’AVENT",
+    "(DEUXIÈME SERMON)",
+    "Sur les vérités éternelles"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    42,
+    64
+   ],
+   "paginas_transcricao": [
+    28,
+    38
+   ],
+   "paragrafos": 28,
+   "notas": 1,
+   "palavras": 7448,
+   "arquivo": "homilias/vianney/frances/v02",
+   "colacao_1883": {
+    "cobertura": 98.5,
+    "diferencas": 85,
+    "por_tipo": {
+     "falta-em-1883": 1,
+     "falta-na-transcricao": 3,
+     "trecho-divergente": 3,
+     "variante": 59,
+     "variante-pequena": 19
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
+     "revisao-1883/registro-tomo1-d.json",
+     "revisao-1883/registro-tomo1.json",
+     "revisao-1883/pontuacao-aplicacao-tomo1.json",
+     "revisao-1883/paragrafos-1c3.json"
+    ],
+    "diferencas_conferidas": 118,
+    "trocadas": 117,
+    "mantidas_ruido_do_ocr": 1,
+    "agrupadas": 0,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1893": 1
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 0,
+    "ja_presentes": 1
+   }
+  },
+  {
+   "codigo": "v03",
+   "tomo": 1,
+   "ordem_no_tomo": 3,
+   "ocasiao": "DEUXIÈME DIMANCHE DE L’AVENT",
+   "titulo": "Sur le respect humain",
+   "cabecalho": [
+    "DEUXIÈME DIMANCHE DE L’AVENT",
+    "Sur le respect humain"
+   ],
+   "cabecalho_1893": [
+    "2ème DIMANCHE DE L’AVENT",
+    "Sur le respect humain"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    65,
+    83
+   ],
+   "paginas_transcricao": [
+    39,
+    47
+   ],
+   "paragrafos": 25,
+   "notas": 1,
+   "palavras": 6153,
+   "arquivo": "homilias/vianney/frances/v03",
+   "colacao_1883": {
+    "cobertura": 98.3,
+    "diferencas": 78,
+    "por_tipo": {
+     "falta-em-1883": 2,
+     "falta-na-transcricao": 2,
+     "trecho-divergente": 2,
+     "variante": 49,
+     "variante-pequena": 23
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
+     "revisao-1883/registro-tomo1-d.json",
+     "revisao-1883/registro-tomo1.json",
+     "revisao-1883/pontuacao-aplicacao-tomo1.json",
+     "revisao-1883/paragrafos-1c3.json"
+    ],
+    "diferencas_conferidas": 101,
+    "trocadas": 94,
+    "mantidas_ruido_do_ocr": 2,
+    "agrupadas": 5,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1893": 1
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 6,
+    "ja_presentes": 4
+   }
+  },
+  {
+   "codigo": "v04",
+   "tomo": 1,
+   "ordem_no_tomo": 4,
+   "ocasiao": "QUATRIÈME DIMANCHE DE L’AVENT",
+   "titulo": "Sur la Satisfaction",
+   "cabecalho": [
+    "QUATRIÈME DIMANCHE DE L’AVENT",
+    "Sur la Satisfaction"
+   ],
+   "cabecalho_1893": [
+    "4ème DIMANCHE DE L’AVENT",
+    "Sur la Satisfaction"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    84,
+    105
+   ],
+   "paginas_transcricao": [
+    48,
+    58
+   ],
+   "paragrafos": 24,
+   "notas": 7,
+   "palavras": 7092,
+   "arquivo": "homilias/vianney/frances/v04",
+   "colacao_1883": {
+    "cobertura": 98.7,
+    "diferencas": 69,
+    "por_tipo": {
+     "falta-em-1883": 1,
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 3,
+     "variante": 44,
+     "variante-pequena": 20
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
+     "revisao-1883/registro-tomo1-d.json",
+     "revisao-1883/registro-tomo1.json",
+     "revisao-1883/pontuacao-aplicacao-tomo1.json",
+     "revisao-1883/paragrafos-1c3.json",
+     "revisao-1883/divergencias-1c3.json"
+    ],
+    "diferencas_conferidas": 110,
+    "trocadas": 108,
+    "mantidas_ruido_do_ocr": 1,
+    "agrupadas": 1,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 5,
+    "1893": 2
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 4,
+    "ja_presentes": 1
+   }
+  },
+  {
+   "codigo": "v05",
+   "tomo": 1,
+   "ordem_no_tomo": 5,
+   "ocasiao": "POUR LE JOUR DE NOËL",
+   "titulo": "Sur le Mystère",
+   "cabecalho": [
+    "POUR LE JOUR DE NOËL",
+    "Sur le Mystère"
+   ],
+   "cabecalho_1893": [
+    "POUR LE JOUR DE NOËL",
+    "(PREMIER SERMON)",
+    "Sur le Mystère"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    106,
+    126
+   ],
+   "paginas_transcricao": [
+    59,
+    68
+   ],
+   "paragrafos": 17,
+   "notas": 9,
+   "palavras": 6658,
+   "arquivo": "homilias/vianney/frances/v05",
+   "paragrafacao_restaurada": {
+    "fonte_da_divisao": "https://livres-mystiques.com/partieTEXTES/Ars/Sermons/tome1/mystere6.html",
+    "inicios_achados": 20,
+    "inicios_pedidos": 21
+   },
+   "colacao_1883": {
+    "cobertura": 98.1,
+    "diferencas": 64,
+    "por_tipo": {
+     "falta-em-1883": 1,
+     "falta-na-transcricao": 4,
+     "trecho-divergente": 4,
+     "variante": 46,
+     "variante-pequena": 9
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
+     "revisao-1883/registro-tomo1-d.json",
+     "revisao-1883/registro-tomo1.json",
+     "revisao-1883/pontuacao-aplicacao-tomo1.json",
+     "revisao-1883/paragrafos-1c3.json"
+    ],
+    "diferencas_conferidas": 77,
+    "trocadas": 66,
+    "mantidas_ruido_do_ocr": 5,
+    "agrupadas": 6,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1893": 9
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 1,
+    "ja_presentes": 1
+   }
+  },
+  {
+   "codigo": "v06",
+   "tomo": 1,
+   "ordem_no_tomo": 6,
+   "ocasiao": "POUR LE JOUR DE NOËL",
+   "titulo": "Sur le Mystère",
+   "cabecalho": [
+    "POUR LE JOUR DE NOËL",
+    "(Deuxième Sermon)",
+    "Sur le Mystère"
+   ],
+   "cabecalho_1893": [
+    "POUR LE JOUR DE NOËL",
+    "(DEUXIÈME SERMON)",
+    "Sur le Mystère"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    127,
+    144
+   ],
+   "paginas_transcricao": [
+    69,
+    76
+   ],
+   "paragrafos": 17,
+   "notas": 25,
+   "palavras": 5405,
+   "arquivo": "homilias/vianney/frances/v06",
+   "colacao_1883": {
+    "cobertura": 98.9,
+    "diferencas": 37,
+    "por_tipo": {
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 1,
+     "variante": 21,
+     "variante-pequena": 14
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
+     "revisao-1883/registro-tomo1-d.json",
+     "revisao-1883/registro-tomo1.json",
+     "revisao-1883/pontuacao-aplicacao-tomo1.json",
+     "revisao-1883/paragrafos-1c3.json"
+    ],
+    "diferencas_conferidas": 51,
+    "trocadas": 51,
+    "mantidas_ruido_do_ocr": 0,
+    "agrupadas": 0,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 3,
+    "1893": 22
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 0,
+    "ja_presentes": 1
+   }
+  },
+  {
+   "codigo": "v07",
+   "tomo": 1,
+   "ordem_no_tomo": 7,
+   "ocasiao": "PREMIER DIMANCHE DE L’ANNÉE",
+   "titulo": "Sur la Sanctification du Chrétien",
+   "titulo_origem": "edição de 1893 (a edição de 1883 não dá título a este sermão)",
+   "cabecalho": [
+    "PREMIER DIMANCHE DE L’ANNÉE"
+   ],
+   "cabecalho_1893": [
+    "1er DIMANCHE DE L’ANNÉE",
+    "Sur la Sanctification du Chrétien"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    145,
+    167
+   ],
+   "paginas_transcricao": [
+    77,
+    87
+   ],
+   "paragrafos": 23,
+   "notas": 14,
+   "palavras": 7440,
+   "arquivo": "homilias/vianney/frances/v07",
+   "colacao_1883": {
+    "cobertura": 99.5,
+    "diferencas": 34,
+    "por_tipo": {
+     "falta-em-1883": 1,
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 2,
+     "variante": 20,
+     "variante-pequena": 10
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
+     "revisao-1883/registro-tomo1-d.json",
+     "revisao-1883/registro-tomo1.json",
+     "revisao-1883/pontuacao-aplicacao-tomo1.json",
+     "revisao-1883/paragrafos-1c3.json"
+    ],
+    "diferencas_conferidas": 59,
+    "trocadas": 59,
+    "mantidas_ruido_do_ocr": 0,
+    "agrupadas": 0,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 13
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 7,
+    "ja_presentes": 1
+   }
+  },
+  {
+   "codigo": "v08",
+   "tomo": 1,
+   "ordem_no_tomo": 8,
+   "ocasiao": "ÉPIPHANIE",
+   "titulo": "Sur les Rois Mages",
+   "titulo_origem": "edição de 1893 (a edição de 1883 não dá título a este sermão)",
+   "cabecalho": [
+    "ÉPIPHANIE"
+   ],
+   "cabecalho_1893": [
+    "ÉPIPHANIE",
+    "Sur les Rois Mages"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    168,
+    186
+   ],
+   "paginas_transcricao": [
+    88,
+    96
+   ],
+   "paragrafos": 23,
+   "notas": 11,
+   "palavras": 6038,
+   "arquivo": "homilias/vianney/frances/v08",
+   "colacao_1883": {
+    "cobertura": 98.1,
+    "diferencas": 49,
+    "por_tipo": {
+     "falta-em-1883": 1,
+     "falta-na-transcricao": 2,
+     "trecho-divergente": 7,
+     "variante": 28,
+     "variante-pequena": 11
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
+     "revisao-1883/registro-tomo1-d.json",
+     "revisao-1883/registro-tomo1.json",
+     "revisao-1883/pontuacao-aplicacao-tomo1.json",
+     "revisao-1883/paragrafos-1c3.json"
+    ],
+    "diferencas_conferidas": 60,
+    "trocadas": 53,
+    "mantidas_ruido_do_ocr": 2,
+    "agrupadas": 5,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 3,
+    "1893": 8
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 5,
+    "ja_presentes": 3
+   }
+  },
+  {
+   "codigo": "v09",
+   "tomo": 1,
+   "ordem_no_tomo": 9,
+   "ocasiao": "DEUXIÈME DIMANCHE APRÈS L’ÉPIPHANIE",
+   "titulo": "Sur le Mariage",
+   "cabecalho": [
+    "DEUXIÈME DIMANCHE APRÈS L’ÉPIPHANIE",
+    "Sur le Mariage"
+   ],
+   "cabecalho_1893": [
+    "2ème DIMANCHE APRÈS L’ÉPIPHANIE",
+    "Sur le Mariage"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    187,
+    207
+   ],
+   "paginas_transcricao": [
+    97,
+    106
+   ],
+   "paragrafos": 18,
+   "notas": 5,
+   "palavras": 6770,
+   "arquivo": "homilias/vianney/frances/v09",
+   "colacao_1883": {
+    "cobertura": 98.2,
+    "diferencas": 78,
+    "por_tipo": {
+     "falta-em-1883": 1,
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 2,
+     "variante": 46,
+     "variante-pequena": 28
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
+     "revisao-1883/registro-tomo1-d.json",
+     "revisao-1883/registro-tomo1.json",
+     "revisao-1883/pontuacao-aplicacao-tomo1.json",
+     "revisao-1883/paragrafos-1c3.json"
+    ],
+    "diferencas_conferidas": 99,
+    "trocadas": 88,
+    "mantidas_ruido_do_ocr": 2,
+    "agrupadas": 9,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 2,
+    "1893": 3
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 13,
+    "ja_presentes": 2
+   }
+  },
+  {
+   "codigo": "v10",
+   "tomo": 1,
+   "ordem_no_tomo": 10,
+   "ocasiao": "TROISIÈME DIMANCHE APRÈS L’ÉPIPHANIE",
+   "titulo": "Sur la prière d’un pécheur qui ne veut pas quitter le péché",
+   "cabecalho": [
+    "TROISIÈME DIMANCHE APRÈS L’ÉPIPHANIE",
+    "Sur la prière d’un pécheur qui ne veut pas quitter le péché"
+   ],
+   "cabecalho_1893": [
+    "3ème DIMANCHE APRÈS L’ÉPIPHANIE",
+    "(PREMIER SERMON)",
+    "Sur la prière d’un pécheur qui ne veut pas quitter le péché"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    208,
+    229
+   ],
+   "paginas_transcricao": [
+    107,
+    116
+   ],
+   "paragrafos": 19,
+   "notas": 18,
+   "palavras": 7197,
+   "arquivo": "homilias/vianney/frances/v10",
+   "colacao_1883": {
+    "cobertura": 98.7,
+    "diferencas": 55,
+    "por_tipo": {
+     "falta-na-transcricao": 2,
+     "trecho-divergente": 4,
+     "variante": 29,
+     "variante-pequena": 20
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
+     "revisao-1883/registro-tomo1-d.json",
+     "revisao-1883/registro-tomo1.json",
+     "revisao-1883/pontuacao-aplicacao-tomo1.json",
+     "revisao-1883/paragrafos-1c3.json",
+     "revisao-1883/algarismos-1c3.json"
+    ],
+    "diferencas_conferidas": 66,
+    "trocadas": 53,
+    "mantidas_ruido_do_ocr": 3,
+    "agrupadas": 10,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 3,
+    "1893": 15
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 6,
+    "ja_presentes": 4
+   }
+  },
+  {
+   "codigo": "v11",
+   "tomo": 1,
+   "ordem_no_tomo": 11,
+   "ocasiao": "TROISIÈME DIMANCHE APRÈS L’ÉPIPHANIE",
+   "titulo": "Sur l’enfer des Chrétiens",
+   "cabecalho": [
+    "TROISIÈME DIMANCHE APRÈS L’ÉPIPHANIE",
+    "Sur l’enfer des Chrétiens"
+   ],
+   "cabecalho_1893": [
+    "3ème DIMANCHE APRÈS L’ÉPIPHANIE",
+    "(DEUXIÈME SERMON)",
+    "Sur l’enfer des Chrétiens"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    230,
+    251
+   ],
+   "paginas_transcricao": [
+    117,
+    126
+   ],
+   "paragrafos": 21,
+   "notas": 5,
+   "palavras": 7096,
+   "arquivo": "homilias/vianney/frances/v11",
+   "colacao_1883": {
+    "cobertura": 98.9,
+    "diferencas": 57,
+    "por_tipo": {
+     "falta-em-1883": 1,
+     "falta-na-transcricao": 3,
+     "trecho-divergente": 3,
+     "variante": 37,
+     "variante-pequena": 13
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
+     "revisao-1883/registro-tomo1-d.json",
+     "revisao-1883/registro-tomo1.json",
+     "revisao-1883/pontuacao-aplicacao-tomo1.json",
+     "revisao-1883/paragrafos-1c3.json",
+     "revisao-1883/hifens-1c3.json"
+    ],
+    "diferencas_conferidas": 71,
+    "trocadas": 65,
+    "mantidas_ruido_do_ocr": 1,
+    "agrupadas": 5,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1893": 5
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 9,
+    "ja_presentes": 2
+   }
+  },
+  {
+   "codigo": "v12",
+   "tomo": 1,
+   "ordem_no_tomo": 12,
+   "ocasiao": "QUATRIÈME DIMANCHE APRÈS L’ÉPIPHANIE",
+   "titulo": "Sur les ennemis de notre salut",
+   "cabecalho": [
+    "QUATRIÈME DIMANCHE APRÈS L’ÉPIPHANIE",
+    "Sur les ennemis de notre salut"
+   ],
+   "cabecalho_1893": [
+    "4ème DIMANCHE APRÈS L’ÉPIPHANIE",
+    "Sur les ennemis de notre salut"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    252,
+    271
+   ],
+   "paginas_transcricao": [
+    127,
+    136
+   ],
+   "paragrafos": 21,
+   "notas": 14,
+   "palavras": 6395,
+   "arquivo": "homilias/vianney/frances/v12",
+   "colacao_1883": {
+    "cobertura": 99.0,
+    "diferencas": 38,
+    "por_tipo": {
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 3,
+     "variante": 23,
+     "variante-pequena": 11
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
+     "revisao-1883/registro-tomo1-d.json",
+     "revisao-1883/registro-tomo1.json",
+     "revisao-1883/pontuacao-aplicacao-tomo1.json",
+     "revisao-1883/paragrafos-1c3.json"
+    ],
+    "diferencas_conferidas": 68,
+    "trocadas": 62,
+    "mantidas_ruido_do_ocr": 1,
+    "agrupadas": 5,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1893": 14
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 1,
+    "ja_presentes": 3
+   }
+  },
+  {
+   "codigo": "v13",
+   "tomo": 1,
+   "ordem_no_tomo": 13,
+   "ocasiao": "LA SEXAGÉSIME",
+   "titulo": "Sur la parole de Dieu",
+   "cabecalho": [
+    "LA SEXAGÉSIME",
+    "Sur la parole de Dieu"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    272,
+    295
+   ],
+   "paginas_transcricao": [
+    137,
+    147
+   ],
+   "paragrafos": 16,
+   "notas": 14,
+   "palavras": 7730,
+   "arquivo": "homilias/vianney/frances/v13",
+   "colacao_1883": {
+    "cobertura": 98.4,
+    "diferencas": 87,
+    "por_tipo": {
+     "falta-em-1883": 3,
+     "falta-na-transcricao": 2,
+     "trecho-divergente": 5,
+     "variante": 57,
+     "variante-pequena": 20
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
+     "revisao-1883/registro-tomo1-d.json",
+     "revisao-1883/registro-tomo1.json",
+     "revisao-1883/pontuacao-aplicacao-tomo1.json",
+     "revisao-1883/paragrafos-1c3.json",
+     "revisao-1883/hifens-1c3.json"
+    ],
+    "diferencas_conferidas": 113,
+    "trocadas": 86,
+    "mantidas_ruido_do_ocr": 3,
+    "agrupadas": 24,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 3,
+    "1893": 11
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 5,
+    "ja_presentes": 1
+   }
+  },
+  {
+   "codigo": "v14",
+   "tomo": 1,
+   "ordem_no_tomo": 14,
+   "ocasiao": "MERCREDI DES CENDRES",
+   "titulo": "Sur la Pénitence",
+   "cabecalho": [
+    "MERCREDI DES CENDRES",
+    "Sur la Pénitence"
+   ],
+   "inedito": true,
+   "edicao_de_referencia": "1893",
+   "paginas_1883_pdf": null,
+   "paginas_transcricao": [
+    148,
+    160
+   ],
+   "paragrafos": 45,
+   "notas": 29,
+   "palavras": 8303,
+   "arquivo": "homilias/vianney/frances/v14",
+   "ressalva": "Sermão inédito da edição de 1893 (não está na de 1883): conferido só com transcrição (decisão V1). Se aparecer uma digitalização da edição de 1893 (ou de 1901, 1908, 1925), conferir e retirar esta ressalva.",
+   "notas_por_origem": {
+    "1893": 29
+   }
+  },
+  {
+   "codigo": "v15",
+   "tomo": 1,
+   "ordem_no_tomo": 15,
+   "ocasiao": "PREMIER DIMANCHE DE CARÊME",
+   "titulo": "Sur les Tentations",
+   "cabecalho": [
+    "PREMIER DIMANCHE DE CARÊME",
+    "Sur les Tentations"
+   ],
+   "cabecalho_1893": [
+    "1er DIMANCHE DE CARÊME",
+    "(PREMIER SERMON)",
+    "Sur les tentations"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    296,
+    317
+   ],
+   "paginas_transcricao": [
+    161,
+    171
+   ],
+   "paragrafos": 20,
+   "notas": 17,
+   "palavras": 7126,
+   "arquivo": "homilias/vianney/frances/v15",
+   "colacao_1883": {
+    "cobertura": 99.0,
+    "diferencas": 33,
+    "por_tipo": {
+     "falta-em-1883": 2,
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 3,
+     "variante": 14,
+     "variante-pequena": 13
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
+     "revisao-1883/registro-tomo1-d.json",
+     "revisao-1883/registro-tomo1.json",
+     "revisao-1883/pontuacao-aplicacao-tomo1.json",
+     "revisao-1883/paragrafos-1c3.json"
+    ],
+    "diferencas_conferidas": 42,
+    "trocadas": 37,
+    "mantidas_ruido_do_ocr": 2,
+    "agrupadas": 3,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 4,
+    "1893": 13
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 19,
+    "ja_presentes": 5
+   }
+  },
+  {
+   "codigo": "v16",
+   "tomo": 1,
+   "ordem_no_tomo": 16,
+   "ocasiao": "PREMIER DIMANCHE DE CARÊME",
+   "titulo": "Sur les Indulgences",
+   "cabecalho": [
+    "PREMIER DIMANCHE DE CARÊME",
+    "Sur les Indulgences"
+   ],
+   "cabecalho_1893": [
+    "1er  DIMANCHE DE CARÊME",
+    "(DEUXIÈME SERMON)",
+    "Sur les Indulgences."
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    318,
+    336
+   ],
+   "paginas_transcricao": [
+    172,
+    180
+   ],
+   "paragrafos": 19,
+   "notas": 2,
+   "palavras": 5780,
+   "arquivo": "homilias/vianney/frances/v16",
+   "colacao_1883": {
+    "cobertura": 98.9,
+    "diferencas": 36,
+    "por_tipo": {
+     "falta-em-1883": 5,
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 1,
+     "variante": 15,
+     "variante-pequena": 14
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
+     "revisao-1883/registro-tomo1-d.json",
+     "revisao-1883/registro-tomo1.json",
+     "revisao-1883/pontuacao-aplicacao-tomo1.json",
+     "revisao-1883/paragrafos-1c3.json",
+     "revisao-1883/hifens-1c3.json"
+    ],
+    "diferencas_conferidas": 47,
+    "trocadas": 43,
+    "mantidas_ruido_do_ocr": 4,
+    "agrupadas": 0,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 1
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 5,
+    "ja_presentes": 1
+   }
+  },
+  {
+   "codigo": "v17",
+   "tomo": 1,
+   "ordem_no_tomo": 17,
+   "ocasiao": "2ème DIMANCHE DE CARÊME",
+   "titulo": "Sur l’aumône",
+   "cabecalho": [
+    "2ème DIMANCHE DE CARÊME",
+    "Sur l’aumône"
+   ],
+   "inedito": true,
+   "edicao_de_referencia": "1893",
+   "paginas_1883_pdf": null,
+   "paginas_transcricao": [
+    181,
+    192
+   ],
+   "paragrafos": 37,
+   "notas": 20,
+   "palavras": 7724,
+   "arquivo": "homilias/vianney/frances/v17",
+   "ressalva": "Sermão inédito da edição de 1893 (não está na de 1883): conferido só com transcrição (decisão V1). Se aparecer uma digitalização da edição de 1893 (ou de 1901, 1908, 1925), conferir e retirar esta ressalva.",
+   "notas_por_origem": {
+    "1893": 20
+   }
+  },
+  {
+   "codigo": "v18",
+   "tomo": 1,
+   "ordem_no_tomo": 18,
+   "ocasiao": "QUATRIÈME DIMANCHE DE CARÊME",
+   "titulo": "Sur la mort du pécheur",
+   "cabecalho": [
+    "QUATRIÈME DIMANCHE DE CARÊME",
+    "Sur la mort du pécheur",
+    "(Inachevé)"
+   ],
+   "cabecalho_1893": [
+    "4ème DIMANCHE DE CARÊME",
+    "Sur la mort du pécheur",
+    "(INACHEVÉ)"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    337,
+    343
+   ],
+   "paginas_transcricao": [
+    193,
+    195
+   ],
+   "paragrafos": 6,
+   "notas": 5,
+   "palavras": 1987,
+   "arquivo": "homilias/vianney/frances/v18",
+   "colacao_1883": {
+    "cobertura": 97.6,
+    "diferencas": 9,
+    "por_tipo": {
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 2,
+     "variante": 3,
+     "variante-pequena": 3
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
+     "revisao-1883/registro-tomo1-d.json",
+     "revisao-1883/registro-tomo1.json",
+     "revisao-1883/pontuacao-aplicacao-tomo1.json",
+     "revisao-1883/paragrafos-1c3.json",
+     "revisao-1883/algarismos-1c3.json"
+    ],
+    "diferencas_conferidas": 13,
+    "trocadas": 10,
+    "mantidas_ruido_do_ocr": 3,
+    "agrupadas": 0,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1893": 5
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 3,
+    "ja_presentes": 1
+   }
+  },
+  {
+   "codigo": "v19",
+   "tomo": 1,
+   "ordem_no_tomo": 19,
+   "ocasiao": "QUATRIÈME DIMANCHE DE CARÊME",
+   "titulo": "Délai de la Conversion",
+   "cabecalho": [
+    "QUATRIÈME DIMANCHE DE CARÊME",
+    "Délai de la Conversion"
+   ],
+   "cabecalho_1893": [
+    "4ème DIMANCHE DE CARÊME",
+    "Délai de la Conversion"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    344,
+    367
+   ],
+   "paginas_transcricao": [
+    196,
+    206
+   ],
+   "paragrafos": 18,
+   "notas": 11,
+   "palavras": 7937,
+   "arquivo": "homilias/vianney/frances/v19",
+   "colacao_1883": {
+    "cobertura": 99.6,
+    "diferencas": 11,
+    "por_tipo": {
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 1,
+     "variante": 8,
+     "variante-pequena": 1
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
+     "revisao-1883/registro-tomo1-d.json",
+     "revisao-1883/registro-tomo1.json",
+     "revisao-1883/pontuacao-aplicacao-tomo1.json",
+     "revisao-1883/chamadas-tomos1a3.json",
+     "revisao-1883/paragrafos-1c3.json",
+     "revisao-1883/hifens-1c3.json",
+     "revisao-1883/divergencias-1c3.json"
+    ],
+    "diferencas_conferidas": 28,
+    "trocadas": 19,
+    "mantidas_ruido_do_ocr": 8,
+    "agrupadas": 1,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1893": 11
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 12,
+    "ja_presentes": 3
+   }
+  },
+  {
+   "codigo": "v20",
+   "tomo": 1,
+   "ordem_no_tomo": 20,
+   "ocasiao": "DIMANCHE DE LA PASSION",
+   "titulo": "Sur la Contrition",
+   "cabecalho": [
+    "DIMANCHE DE LA PASSION",
+    "Sur la Contrition"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    368,
+    392
+   ],
+   "paginas_transcricao": [
+    207,
+    218
+   ],
+   "paragrafos": 21,
+   "notas": 9,
+   "palavras": 7985,
+   "arquivo": "homilias/vianney/frances/v20",
+   "colacao_1883": {
+    "cobertura": 99.6,
+    "diferencas": 22,
+    "por_tipo": {
+     "falta-na-transcricao": 2,
+     "trecho-divergente": 4,
+     "variante": 11,
+     "variante-pequena": 5
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
+     "revisao-1883/registro-tomo1-d.json",
+     "revisao-1883/registro-tomo1.json",
+     "revisao-1883/pontuacao-aplicacao-tomo1.json",
+     "revisao-1883/paragrafos-1c3.json"
+    ],
+    "diferencas_conferidas": 34,
+    "trocadas": 26,
+    "mantidas_ruido_do_ocr": 4,
+    "agrupadas": 4,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 8
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 34,
+    "ja_presentes": 2
+   }
+  },
+  {
+   "codigo": "v21",
+   "tomo": 1,
+   "ordem_no_tomo": 21,
+   "ocasiao": "JEUDI SAINT",
+   "titulo": "JEUDI SAINT",
+   "cabecalho": [
+    "JEUDI SAINT"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    393,
+    411
+   ],
+   "paginas_transcricao": [
+    219,
+    227
+   ],
+   "paragrafos": 15,
+   "notas": 11,
+   "palavras": 5791,
+   "arquivo": "homilias/vianney/frances/v21",
+   "colacao_1883": {
+    "cobertura": 99.0,
+    "diferencas": 39,
+    "por_tipo": {
+     "falta-em-1883": 1,
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 3,
+     "variante": 23,
+     "variante-pequena": 11
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
+     "revisao-1883/registro-tomo1-d.json",
+     "revisao-1883/registro-tomo1.json",
+     "revisao-1883/pontuacao-aplicacao-tomo1.json",
+     "revisao-1883/paragrafos-1c3.json",
+     "revisao-1883/divergencias-1c3.json"
+    ],
+    "diferencas_conferidas": 45,
+    "trocadas": 38,
+    "mantidas_ruido_do_ocr": 0,
+    "agrupadas": 7,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 3,
+    "1893": 8
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 17,
+    "ja_presentes": 3
+   }
+  },
+  {
+   "codigo": "v22",
+   "tomo": 1,
+   "ordem_no_tomo": 22,
+   "ocasiao": "VENDREDI SAINT",
+   "titulo": "Le péché renouvelle la passion de Jésus-Christ",
+   "cabecalho": [
+    "VENDREDI SAINT",
+    "Le péché renouvelle la passion de Jésus-Christ"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    412,
+    426
+   ],
+   "paginas_transcricao": [
+    228,
+    234
+   ],
+   "paragrafos": 14,
+   "notas": 1,
+   "palavras": 4011,
+   "arquivo": "homilias/vianney/frances/v22",
+   "colacao_1883": {
+    "cobertura": 99.3,
+    "diferencas": 16,
+    "por_tipo": {
+     "trecho-divergente": 2,
+     "variante": 7,
+     "variante-pequena": 7
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo1-b.json",
+     "revisao-1883/registro-tomo1-c.json",
+     "revisao-1883/registro-tomo1-d.json",
+     "revisao-1883/registro-tomo1.json",
+     "revisao-1883/pontuacao-aplicacao-tomo1.json",
+     "revisao-1883/paragrafos-1c3.json"
+    ],
+    "diferencas_conferidas": 20,
+    "trocadas": 20,
+    "mantidas_ruido_do_ocr": 0,
+    "agrupadas": 0,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1893": 1
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo1.json",
+    "repostos": 0,
+    "ja_presentes": 2
+   }
+  },
+  {
+   "codigo": "v23",
+   "tomo": 2,
+   "ordem_no_tomo": 1,
+   "ocasiao": "DIMANCHE DE QUASIMODO",
+   "titulo": "Sur la Confession pascale",
+   "cabecalho": [
+    "DIMANCHE DE QUASIMODO",
+    "Sur la Confession pascale"
+   ],
+   "cabecalho_1893": [
+    "Dimanche de Quasimodo",
+    "Sur la Confession pascale."
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    9,
+    24
+   ],
+   "paginas_transcricao": [
+    3,
+    9
+   ],
+   "paragrafos": 12,
+   "notas": 4,
+   "palavras": 5134,
+   "arquivo": "homilias/vianney/frances/v23",
+   "colacao_1883": {
+    "cobertura": 99.3,
+    "diferencas": 18,
+    "por_tipo": {
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 2,
+     "variante": 5,
+     "variante-pequena": 10
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
+     "revisao-1883/registro-tomo2.json",
+     "revisao-1883/pontuacao-aplicacao-tomo2.json",
+     "revisao-1883/hifens-1c3.json"
+    ],
+    "diferencas_conferidas": 29,
+    "trocadas": 28,
+    "mantidas_ruido_do_ocr": 1,
+    "agrupadas": 0,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 2,
+    "projeto": 1
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 46,
+    "ja_presentes": 1,
+    "sinais_sem_par": 1
+   }
+  },
+  {
+   "codigo": "v24",
+   "tomo": 2,
+   "ordem_no_tomo": 2,
+   "ocasiao": "DEUXIÈME DIMANCHE APRÈS PÂQUES",
+   "titulo": "Sur la Persévérance",
+   "cabecalho": [
+    "DEUXIÈME DIMANCHE APRÈS PÂQUES",
+    "Sur la Persévérance"
+   ],
+   "cabecalho_1893": [
+    "2ème Dimanche après Pâques",
+    "Sur la Persévérance"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    25,
+    46
+   ],
+   "paginas_transcricao": [
+    10,
+    19
+   ],
+   "paragrafos": 18,
+   "notas": 12,
+   "palavras": 6891,
+   "arquivo": "homilias/vianney/frances/v24",
+   "colacao_1883": {
+    "cobertura": 99.3,
+    "diferencas": 43,
+    "por_tipo": {
+     "falta-na-transcricao": 2,
+     "trecho-divergente": 3,
+     "variante": 23,
+     "variante-pequena": 15
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
+     "revisao-1883/registro-tomo2.json",
+     "revisao-1883/pontuacao-aplicacao-tomo2.json",
+     "revisao-1883/paragrafos-1c3.json",
+     "revisao-1883/hifens-1c3.json"
+    ],
+    "diferencas_conferidas": 61,
+    "trocadas": 47,
+    "mantidas_ruido_do_ocr": 3,
+    "agrupadas": 11,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 3,
+    "1893": 9
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 32,
+    "ja_presentes": 1
+   }
+  },
+  {
+   "codigo": "v25",
+   "tomo": 2,
+   "ordem_no_tomo": 3,
+   "ocasiao": "TROISIÈME DIMANCHE APRÈS PÂQUES",
+   "titulo": "Sur les Afflictions",
+   "cabecalho": [
+    "TROISIÈME DIMANCHE APRÈS PÂQUES",
+    "Sur les Afflictions"
+   ],
+   "cabecalho_1893": [
+    "3ème dimanche après Pâques",
+    "Sur les Afflictions"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    47,
+    64
+   ],
+   "paginas_transcricao": [
+    20,
+    27
+   ],
+   "paragrafos": 19,
+   "notas": 0,
+   "palavras": 5550,
+   "arquivo": "homilias/vianney/frances/v25",
+   "colacao_1883": {
+    "cobertura": 98.8,
+    "diferencas": 28,
+    "por_tipo": {
+     "falta-em-1883": 1,
+     "falta-na-transcricao": 2,
+     "trecho-divergente": 1,
+     "variante": 17,
+     "variante-pequena": 7
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
+     "revisao-1883/registro-tomo2.json",
+     "revisao-1883/pontuacao-aplicacao-tomo2.json",
+     "revisao-1883/paragrafos-1c3.json",
+     "revisao-1883/hifens-1c3.json"
+    ],
+    "diferencas_conferidas": 35,
+    "trocadas": 33,
+    "mantidas_ruido_do_ocr": 0,
+    "agrupadas": 2,
+    "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 22,
+    "ja_presentes": 1
+   }
+  },
+  {
+   "codigo": "v26",
+   "tomo": 2,
+   "ordem_no_tomo": 4,
+   "ocasiao": "CINQUIÈME DIMANCHE APRÈS PÂQUES",
+   "titulo": "Sur la Prière",
+   "cabecalho": [
+    "CINQUIÈME DIMANCHE APRÈS PÂQUES",
+    "Sur la Prière"
+   ],
+   "cabecalho_1893": [
+    "5ème dimanche après Pâques",
+    "Sur la Prière"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    65,
+    88
+   ],
+   "paginas_transcricao": [
+    28,
+    38
+   ],
+   "paragrafos": 23,
+   "notas": 6,
+   "palavras": 7477,
+   "arquivo": "homilias/vianney/frances/v26",
+   "colacao_1883": {
+    "cobertura": 99.2,
+    "diferencas": 35,
+    "por_tipo": {
+     "falta-na-transcricao": 2,
+     "trecho-divergente": 1,
+     "variante": 25,
+     "variante-pequena": 7
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
+     "revisao-1883/registro-tomo2.json",
+     "revisao-1883/pontuacao-aplicacao-tomo2.json",
+     "revisao-1883/hifens-1c3.json"
+    ],
+    "diferencas_conferidas": 48,
+    "trocadas": 41,
+    "mantidas_ruido_do_ocr": 5,
+    "agrupadas": 2,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 2,
+    "1893": 3,
+    "projeto": 1
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 22,
+    "ja_presentes": 3,
+    "sinais_sem_par": 1
+   }
+  },
+  {
+   "codigo": "v27",
+   "tomo": 2,
+   "ordem_no_tomo": 5,
+   "ocasiao": "SUR LES ROGATIONS, LES PROCESSIONS,",
+   "titulo": "Sur les Rogations, les Processions, l’Abstinence et les Quatre-Temps",
+   "titulo_origem": "as linhas do cabeçalho de 1883 reunidas numa frase",
+   "cabecalho": [
+    "SUR LES ROGATIONS, LES PROCESSIONS,",
+    "L’Abstinence et les Quatre-Temps"
+   ],
+   "cabecalho_1893": [
+    "Sur les Rogations et",
+    "les Processions",
+    "L’Abstinence et les Quatre-Temps"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    89,
+    107
+   ],
+   "paginas_transcricao": [
+    39,
+    47
+   ],
+   "paragrafos": 19,
+   "notas": 10,
+   "palavras": 5815,
+   "arquivo": "homilias/vianney/frances/v27",
+   "colacao_1883": {
+    "cobertura": 99.4,
+    "diferencas": 24,
+    "por_tipo": {
+     "falta-em-1883": 2,
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 2,
+     "variante": 10,
+     "variante-pequena": 9
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
+     "revisao-1883/registro-tomo2.json",
+     "revisao-1883/pontuacao-aplicacao-tomo2.json",
+     "revisao-1883/paragrafos-1c3.json"
+    ],
+    "diferencas_conferidas": 36,
+    "trocadas": 34,
+    "mantidas_ruido_do_ocr": 1,
+    "agrupadas": 1,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 5,
+    "1893": 5
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 23,
+    "ja_presentes": 1
+   },
+   "pontuacao_1883": {
+    "registro": "revisao-1883/pontuacao-1883.json",
+    "correcoes": 1
+   }
+  },
+  {
+   "codigo": "v28",
+   "tomo": 2,
+   "ordem_no_tomo": 6,
+   "ocasiao": "POUR LE JOUR DE L’ASCENSION",
+   "titulo": "POUR LE JOUR DE L’ASCENSION",
+   "cabecalho": [
+    "POUR LE JOUR DE L’ASCENSION"
+   ],
+   "cabecalho_1893": [
+    "Pour le jour de l’Ascension"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    108,
+    128
+   ],
+   "paginas_transcricao": [
+    48,
+    56
+   ],
+   "paragrafos": 19,
+   "notas": 1,
+   "palavras": 6632,
+   "arquivo": "homilias/vianney/frances/v28",
+   "colacao_1883": {
+    "cobertura": 99.5,
+    "diferencas": 12,
+    "por_tipo": {
+     "falta-em-1883": 1,
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 2,
+     "variante": 3,
+     "variante-pequena": 5
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
+     "revisao-1883/registro-tomo2.json",
+     "revisao-1883/pontuacao-aplicacao-tomo2.json",
+     "revisao-1883/paragrafos-1c3.json",
+     "revisao-1883/hifens-1c3.json",
+     "revisao-1883/divergencias-1c3.json"
+    ],
+    "diferencas_conferidas": 20,
+    "trocadas": 16,
+    "mantidas_ruido_do_ocr": 4,
+    "agrupadas": 0,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 1
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 58,
+    "ja_presentes": 1
+   }
+  },
+  {
+   "codigo": "v29",
+   "tomo": 2,
+   "ordem_no_tomo": 7,
+   "ocasiao": "FÊTE-DIEU",
+   "titulo": "FÊTE-DIEU",
+   "cabecalho": [
+    "FÊTE-DIEU"
+   ],
+   "cabecalho_1893": [
+    "Pour le jour de",
+    "la Fête-Dieu."
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    129,
+    146
+   ],
+   "paginas_transcricao": [
+    57,
+    65
+   ],
+   "paragrafos": 22,
+   "notas": 24,
+   "palavras": 5662,
+   "arquivo": "homilias/vianney/frances/v29",
+   "colacao_1883": {
+    "cobertura": 100.5,
+    "diferencas": 9,
+    "por_tipo": {
+     "falta-em-1883": 1,
+     "falta-na-transcricao": 1,
+     "variante": 5,
+     "variante-pequena": 2
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
+     "revisao-1883/registro-tomo2.json",
+     "revisao-1883/pontuacao-aplicacao-tomo2.json",
+     "revisao-1883/paragrafos-1c3.json",
+     "revisao-1883/hifens-1c3.json"
+    ],
+    "diferencas_conferidas": 21,
+    "trocadas": 19,
+    "mantidas_ruido_do_ocr": 2,
+    "agrupadas": 0,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 23
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 30,
+    "ja_presentes": 1
+   }
+  },
+  {
+   "codigo": "v30",
+   "tomo": 2,
+   "ordem_no_tomo": 8,
+   "ocasiao": "DEUXIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur la sainte Messe",
+   "cabecalho": [
+    "DEUXIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la sainte Messe"
+   ],
+   "cabecalho_1893": [
+    "2ème dimanche après la Pentecôte",
+    "Sur la sainte Messe"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    147,
+    170
+   ],
+   "paginas_transcricao": [
+    66,
+    77
+   ],
+   "paragrafos": 25,
+   "notas": 20,
+   "palavras": 7628,
+   "arquivo": "homilias/vianney/frances/v30",
+   "colacao_1883": {
+    "cobertura": 98.0,
+    "diferencas": 13,
+    "por_tipo": {
+     "falta-em-1883": 1,
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 2,
+     "variante": 5,
+     "variante-pequena": 4
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
+     "revisao-1883/registro-tomo2.json",
+     "revisao-1883/pontuacao-aplicacao-tomo2.json",
+     "revisao-1883/paragrafos-1c3.json",
+     "revisao-1883/hifens-1c3.json"
+    ],
+    "diferencas_conferidas": 21,
+    "trocadas": 18,
+    "mantidas_ruido_do_ocr": 3,
+    "agrupadas": 0,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 6,
+    "1893": 14
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 22,
+    "ja_presentes": 1
+   }
+  },
+  {
+   "codigo": "v31",
+   "tomo": 2,
+   "ordem_no_tomo": 9,
+   "ocasiao": "TROISIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur la miséricorde de Dieu",
+   "cabecalho": [
+    "TROISIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la miséricorde de Dieu"
+   ],
+   "cabecalho_1893": [
+    "3ème dimanche après la Pentecôte",
+    "(PREMIER SERMON)",
+    "Sur la miséricorde de Dieu"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    171,
+    189
+   ],
+   "paginas_transcricao": [
+    78,
+    86
+   ],
+   "paragrafos": 22,
+   "notas": 23,
+   "palavras": 5982,
+   "arquivo": "homilias/vianney/frances/v31",
+   "colacao_1883": {
+    "cobertura": 99.4,
+    "diferencas": 28,
+    "por_tipo": {
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 2,
+     "variante": 13,
+     "variante-pequena": 12
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
+     "revisao-1883/registro-tomo2.json",
+     "revisao-1883/pontuacao-aplicacao-tomo2.json",
+     "revisao-1883/paragrafos-1c3.json",
+     "revisao-1883/hifens-1c3.json"
+    ],
+    "diferencas_conferidas": 35,
+    "trocadas": 29,
+    "mantidas_ruido_do_ocr": 4,
+    "agrupadas": 2,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1893": 23
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 26,
+    "ja_presentes": 1
+   }
+  },
+  {
+   "codigo": "v32",
+   "tomo": 2,
+   "ordem_no_tomo": 10,
+   "ocasiao": "TROISIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur la miséricorde de Dieu envers le Pécheur",
+   "cabecalho": [
+    "TROISIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la miséricorde de Dieu envers le Pécheur"
+   ],
+   "cabecalho_1893": [
+    "3ème dimanche après la Pentecôte",
+    "(DEUXIÈME SERMON)",
+    "Sur la miséricorde de Dieu envers le Pécheur."
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    190,
+    202
+   ],
+   "paginas_transcricao": [
+    87,
+    92
+   ],
+   "paragrafos": 16,
+   "notas": 20,
+   "palavras": 3819,
+   "arquivo": "homilias/vianney/frances/v32",
+   "colacao_1883": {
+    "cobertura": 99.4,
+    "diferencas": 14,
+    "por_tipo": {
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 2,
+     "variante": 6,
+     "variante-pequena": 5
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
+     "revisao-1883/registro-tomo2.json",
+     "revisao-1883/pontuacao-aplicacao-tomo2.json",
+     "revisao-1883/paragrafos-1c3.json",
+     "revisao-1883/hifens-1c3.json",
+     "revisao-1883/algarismos-1c3.json"
+    ],
+    "diferencas_conferidas": 19,
+    "trocadas": 18,
+    "mantidas_ruido_do_ocr": 1,
+    "agrupadas": 0,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1893": 20
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 8,
+    "ja_presentes": 1
+   }
+  },
+  {
+   "codigo": "v33",
+   "tomo": 2,
+   "ordem_no_tomo": 11,
+   "ocasiao": "QUATRIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur l’Espérance",
+   "cabecalho": [
+    "QUATRIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Espérance"
+   ],
+   "cabecalho_1893": [
+    "4ème dimanche après la Pentecôte",
+    "Sur l’Espérance"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    203,
+    225
+   ],
+   "paginas_transcricao": [
+    93,
+    102
+   ],
+   "paragrafos": 21,
+   "notas": 13,
+   "palavras": 7296,
+   "arquivo": "homilias/vianney/frances/v33",
+   "colacao_1883": {
+    "cobertura": 99.6,
+    "diferencas": 20,
+    "por_tipo": {
+     "falta-em-1883": 1,
+     "falta-na-transcricao": 2,
+     "trecho-divergente": 1,
+     "variante": 13,
+     "variante-pequena": 3
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
+     "revisao-1883/registro-tomo2.json",
+     "revisao-1883/pontuacao-aplicacao-tomo2.json",
+     "revisao-1883/paragrafos-1c3.json",
+     "revisao-1883/hifens-1c3.json"
+    ],
+    "diferencas_conferidas": 31,
+    "trocadas": 24,
+    "mantidas_ruido_do_ocr": 6,
+    "agrupadas": 1,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 12
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 20,
+    "ja_presentes": 2
+   }
+  },
+  {
+   "codigo": "v34",
+   "tomo": 2,
+   "ordem_no_tomo": 12,
+   "ocasiao": "CINQUIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur le deuxième Commandement de Dieu",
+   "cabecalho": [
+    "CINQUIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le deuxième Commandement de Dieu"
+   ],
+   "cabecalho_1893": [
+    "5ème dimanche après la Pentecôte.",
+    "Sur le deuxième Commandement de Dieu"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    226,
+    248
+   ],
+   "paginas_transcricao": [
+    103,
+    113
+   ],
+   "paragrafos": 28,
+   "notas": 9,
+   "palavras": 7448,
+   "arquivo": "homilias/vianney/frances/v34",
+   "colacao_1883": {
+    "cobertura": 100.0,
+    "diferencas": 25,
+    "por_tipo": {
+     "falta-na-transcricao": 1,
+     "variante": 16,
+     "variante-pequena": 8
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
+     "revisao-1883/registro-tomo2.json",
+     "revisao-1883/pontuacao-aplicacao-tomo2.json",
+     "revisao-1883/hifens-1c3.json",
+     "revisao-1883/algarismos-1c3.json"
+    ],
+    "diferencas_conferidas": 55,
+    "trocadas": 50,
+    "mantidas_ruido_do_ocr": 3,
+    "agrupadas": 2,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 3,
+    "1893": 6
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 46,
+    "ja_presentes": 0
+   }
+  },
+  {
+   "codigo": "v35",
+   "tomo": 2,
+   "ordem_no_tomo": 13,
+   "ocasiao": "SIXIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur la Communion",
+   "cabecalho": [
+    "SIXIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la Communion"
+   ],
+   "cabecalho_1893": [
+    "6ème dimanche après la Pentecôte",
+    "Sur la Communion"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    249,
+    272
+   ],
+   "paginas_transcricao": [
+    114,
+    124
+   ],
+   "paragrafos": 23,
+   "notas": 16,
+   "palavras": 7606,
+   "arquivo": "homilias/vianney/frances/v35",
+   "colacao_1883": {
+    "cobertura": 99.5,
+    "diferencas": 15,
+    "por_tipo": {
+     "falta-em-1883": 1,
+     "falta-na-transcricao": 2,
+     "trecho-divergente": 2,
+     "variante": 8,
+     "variante-pequena": 2
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
+     "revisao-1883/registro-tomo2.json",
+     "revisao-1883/pontuacao-aplicacao-tomo2.json",
+     "revisao-1883/paragrafos-1c3.json",
+     "revisao-1883/hifens-1c3.json",
+     "revisao-1883/algarismos-1c3.json"
+    ],
+    "diferencas_conferidas": 16,
+    "trocadas": 10,
+    "mantidas_ruido_do_ocr": 5,
+    "agrupadas": 1,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1893": 15,
+    "projeto": 1
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 25,
+    "ja_presentes": 2
+   }
+  },
+  {
+   "codigo": "v36",
+   "tomo": 2,
+   "ordem_no_tomo": 14,
+   "ocasiao": "SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur la fausse et vraie Vertu",
+   "cabecalho": [
+    "SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la fausse et vraie Vertu"
+   ],
+   "cabecalho_1893": [
+    "7ème dimanche après la Pentecôte",
+    "Sur la fausse et vraie Vertu"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    273,
+    295
+   ],
+   "paginas_transcricao": [
+    125,
+    135
+   ],
+   "paragrafos": 26,
+   "notas": 10,
+   "palavras": 7464,
+   "arquivo": "homilias/vianney/frances/v36",
+   "colacao_1883": {
+    "cobertura": 99.7,
+    "diferencas": 11,
+    "por_tipo": {
+     "falta-em-1883": 1,
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 1,
+     "variante": 3,
+     "variante-pequena": 5
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
+     "revisao-1883/registro-tomo2.json",
+     "revisao-1883/pontuacao-aplicacao-tomo2.json",
+     "revisao-1883/chamadas-tomos1a3.json",
+     "revisao-1883/paragrafos-1c3.json"
+    ],
+    "diferencas_conferidas": 22,
+    "trocadas": 21,
+    "mantidas_ruido_do_ocr": 0,
+    "agrupadas": 1,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 9
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 19,
+    "ja_presentes": 3
+   }
+  },
+  {
+   "codigo": "v37",
+   "tomo": 2,
+   "ordem_no_tomo": 15,
+   "ocasiao": "SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur le Mensonge",
+   "cabecalho": [
+    "SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le Mensonge"
+   ],
+   "cabecalho_1893": [
+    "7ème dimanche après la Pentecôte",
+    "Sur le Mensonge"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    296,
+    316
+   ],
+   "paginas_transcricao": [
+    136,
+    145
+   ],
+   "paragrafos": 23,
+   "notas": 17,
+   "palavras": 6673,
+   "arquivo": "homilias/vianney/frances/v37",
+   "colacao_1883": {
+    "cobertura": 99.6,
+    "diferencas": 13,
+    "por_tipo": {
+     "falta-em-1883": 1,
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 1,
+     "variante": 8,
+     "variante-pequena": 2
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
+     "revisao-1883/registro-tomo2.json",
+     "revisao-1883/pontuacao-aplicacao-tomo2.json",
+     "revisao-1883/paragrafos-1c3.json",
+     "revisao-1883/hifens-1c3.json"
+    ],
+    "diferencas_conferidas": 17,
+    "trocadas": 11,
+    "mantidas_ruido_do_ocr": 4,
+    "agrupadas": 2,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 16
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 21,
+    "ja_presentes": 2
+   }
+  },
+  {
+   "codigo": "v38",
+   "tomo": 2,
+   "ordem_no_tomo": 16,
+   "ocasiao": "SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur la nécessité de faire de bonnes œuvres",
+   "cabecalho": [
+    "SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la nécessité de faire de bonnes œuvres"
+   ],
+   "cabecalho_1893": [
+    "7ème dimanche après la Pentecôte",
+    "(TROISIÈME SERMON)",
+    "Nécessité de faire de bonnes œuvres"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    317,
+    340
+   ],
+   "paginas_transcricao": [
+    146,
+    156
+   ],
+   "paragrafos": 22,
+   "notas": 20,
+   "palavras": 7625,
+   "arquivo": "homilias/vianney/frances/v38",
+   "colacao_1883": {
+    "cobertura": 99.5,
+    "diferencas": 9,
+    "por_tipo": {
+     "falta-em-1883": 1,
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 3,
+     "variante": 2,
+     "variante-pequena": 2
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
+     "revisao-1883/registro-tomo2.json",
+     "revisao-1883/pontuacao-aplicacao-tomo2.json",
+     "revisao-1883/paragrafos-1c3.json",
+     "revisao-1883/hifens-1c3.json"
+    ],
+    "diferencas_conferidas": 17,
+    "trocadas": 14,
+    "mantidas_ruido_do_ocr": 3,
+    "agrupadas": 0,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1893": 20
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 25,
+    "ja_presentes": 2
+   }
+  },
+  {
+   "codigo": "v39",
+   "tomo": 2,
+   "ordem_no_tomo": 17,
+   "ocasiao": "HUITIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur le jugement particulier",
+   "cabecalho": [
+    "HUITIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le jugement particulier"
+   ],
+   "cabecalho_1893": [
+    "8ème dimanche après la Pentecôte",
+    "Sur le jugement particulier"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    341,
+    359
+   ],
+   "paginas_transcricao": [
+    157,
+    165
+   ],
+   "paragrafos": 16,
+   "notas": 7,
+   "palavras": 5867,
+   "arquivo": "homilias/vianney/frances/v39",
+   "colacao_1883": {
+    "cobertura": 99.7,
+    "diferencas": 12,
+    "por_tipo": {
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 1,
+     "variante": 7,
+     "variante-pequena": 3
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
+     "revisao-1883/registro-tomo2.json",
+     "revisao-1883/pontuacao-aplicacao-tomo2.json",
+     "revisao-1883/paragrafos-1c3.json",
+     "revisao-1883/hifens-1c3.json"
+    ],
+    "diferencas_conferidas": 11,
+    "trocadas": 6,
+    "mantidas_ruido_do_ocr": 5,
+    "agrupadas": 0,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 3,
+    "1893": 4
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 29,
+    "ja_presentes": 2
+   }
+  },
+  {
+   "codigo": "v40",
+   "tomo": 2,
+   "ordem_no_tomo": 18,
+   "ocasiao": "NEUVIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur les larmes de Jésus-Christ",
+   "cabecalho": [
+    "NEUVIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur les larmes de Jésus-Christ"
+   ],
+   "cabecalho_1893": [
+    "9ème dimanche après la Pentecôte",
+    "Sur les larmes de Jésus-Christ"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    360,
+    383
+   ],
+   "paginas_transcricao": [
+    166,
+    176
+   ],
+   "paragrafos": 23,
+   "notas": 11,
+   "palavras": 7842,
+   "arquivo": "homilias/vianney/frances/v40",
+   "colacao_1883": {
+    "cobertura": 99.8,
+    "diferencas": 9,
+    "por_tipo": {
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 2,
+     "variante": 4,
+     "variante-pequena": 2
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
+     "revisao-1883/registro-tomo2.json",
+     "revisao-1883/pontuacao-aplicacao-tomo2.json",
+     "revisao-1883/hifens-1c3.json",
+     "revisao-1883/algarismos-1c3.json"
+    ],
+    "diferencas_conferidas": 8,
+    "trocadas": 6,
+    "mantidas_ruido_do_ocr": 2,
+    "agrupadas": 0,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 10
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 44,
+    "ja_presentes": 1
+   }
+  },
+  {
+   "codigo": "v41",
+   "tomo": 2,
+   "ordem_no_tomo": 19,
+   "ocasiao": "DIXIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur l’Orgueil",
+   "cabecalho": [
+    "DIXIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Orgueil"
+   ],
+   "cabecalho_1893": [
+    "10ème dimanche après la Pentecôte",
+    "Sur l’orgueil"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    384,
+    404
+   ],
+   "paginas_transcricao": [
+    177,
+    186
+   ],
+   "paragrafos": 28,
+   "notas": 28,
+   "palavras": 6740,
+   "arquivo": "homilias/vianney/frances/v41",
+   "colacao_1883": {
+    "cobertura": 99.6,
+    "diferencas": 8,
+    "por_tipo": {
+     "falta-em-1883": 1,
+     "falta-na-transcricao": 2,
+     "trecho-divergente": 1,
+     "variante": 4
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
+     "revisao-1883/registro-tomo2.json",
+     "revisao-1883/pontuacao-aplicacao-tomo2.json",
+     "revisao-1883/hifens-1c3.json",
+     "revisao-1883/algarismos-1c3.json"
+    ],
+    "diferencas_conferidas": 14,
+    "trocadas": 9,
+    "mantidas_ruido_do_ocr": 4,
+    "agrupadas": 1,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 4,
+    "1893": 24
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 19,
+    "ja_presentes": 1
+   }
+  },
+  {
+   "codigo": "v42",
+   "tomo": 2,
+   "ordem_no_tomo": 20,
+   "ocasiao": "ONZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur le Jugement téméraire",
+   "cabecalho": [
+    "ONZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le Jugement téméraire"
+   ],
+   "cabecalho_1893": [
+    "11ème dimanche après la Pentecôte",
+    "Sur le jugement téméraire"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    405,
+    426
+   ],
+   "paginas_transcricao": [
+    187,
+    196
+   ],
+   "paragrafos": 24,
+   "notas": 17,
+   "palavras": 7207,
+   "arquivo": "homilias/vianney/frances/v42",
+   "colacao_1883": {
+    "cobertura": 99.4,
+    "diferencas": 9,
+    "por_tipo": {
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 1,
+     "variante": 7
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
+     "revisao-1883/registro-tomo2.json",
+     "revisao-1883/pontuacao-aplicacao-tomo2.json",
+     "revisao-1883/paragrafos-1c3.json",
+     "revisao-1883/hifens-1c3.json",
+     "revisao-1883/algarismos-1c3.json",
+     "revisao-1883/divergencias-1c3.json"
+    ],
+    "diferencas_conferidas": 14,
+    "trocadas": 7,
+    "mantidas_ruido_do_ocr": 7,
+    "agrupadas": 0,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 16
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 35,
+    "ja_presentes": 3
+   }
+  },
+  {
+   "codigo": "v43",
+   "tomo": 2,
+   "ordem_no_tomo": 21,
+   "ocasiao": "ONZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur la Médisance",
+   "cabecalho": [
+    "ONZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la Médisance"
+   ],
+   "cabecalho_1893": [
+    "11ème dimanche après la Pentecôte",
+    "Sur la Médisance"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    427,
+    446
+   ],
+   "paginas_transcricao": [
+    197,
+    205
+   ],
+   "paragrafos": 23,
+   "notas": 16,
+   "palavras": 6359,
+   "arquivo": "homilias/vianney/frances/v43",
+   "colacao_1883": {
+    "cobertura": 99.5,
+    "diferencas": 5,
+    "por_tipo": {
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 1,
+     "variante": 3
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
+     "revisao-1883/registro-tomo2.json",
+     "revisao-1883/pontuacao-aplicacao-tomo2.json",
+     "revisao-1883/paragrafos-1c3.json",
+     "revisao-1883/hifens-1c3.json",
+     "revisao-1883/algarismos-1c3.json"
+    ],
+    "diferencas_conferidas": 16,
+    "trocadas": 10,
+    "mantidas_ruido_do_ocr": 6,
+    "agrupadas": 0,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 4,
+    "1893": 12
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 23,
+    "ja_presentes": 1
+   },
+   "pontuacao_1883": {
+    "registro": "revisao-1883/pontuacao-1883.json",
+    "correcoes": 2
+   }
+  },
+  {
+   "codigo": "v44",
+   "tomo": 2,
+   "ordem_no_tomo": 22,
+   "ocasiao": "ONZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur les péchés cachés en confession",
+   "cabecalho": [
+    "ONZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur les péchés cachés en confession"
+   ],
+   "cabecalho_1893": [
+    "11ème dimanche après la Pentecôte",
+    "Sur les péchés cachés en confession"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    447,
+    472
+   ],
+   "paginas_transcricao": [
+    206,
+    218
+   ],
+   "paragrafos": 25,
+   "notas": 3,
+   "palavras": 8444,
+   "arquivo": "homilias/vianney/frances/v44",
+   "colacao_1883": {
+    "cobertura": 99.7,
+    "diferencas": 6,
+    "por_tipo": {
+     "trecho-divergente": 2,
+     "variante": 4
+    }
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo2-b.json",
+     "revisao-1883/registro-tomo2-c.json",
+     "revisao-1883/registro-tomo2-d.json",
+     "revisao-1883/registro-tomo2.json",
+     "revisao-1883/pontuacao-aplicacao-tomo2.json",
+     "revisao-1883/paragrafos-1c3.json",
+     "revisao-1883/hifens-1c3.json"
+    ],
+    "diferencas_conferidas": 15,
+    "trocadas": 7,
+    "mantidas_ruido_do_ocr": 8,
+    "agrupadas": 0,
+    "em_duvida": 0
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 2
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo2.json",
+    "repostos": 84,
+    "ja_presentes": 1
+   }
+  },
+  {
+   "codigo": "v45",
+   "tomo": 3,
+   "ordem_no_tomo": 1,
+   "ocasiao": "DOUZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur le premier Commandement de Dieu",
+   "cabecalho": [
+    "DOUZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le premier Commandement de Dieu"
+   ],
+   "cabecalho_1893": [
+    "12ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le premier Commandement de Dieu",
+    "(PREMIER SERMON)"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    9,
+    32
+   ],
+   "paginas_transcricao": [
+    4,
+    15
+   ],
+   "paragrafos": 25,
+   "notas": 45,
+   "palavras": 7248,
+   "arquivo": "homilias/vianney/frances/v45",
+   "colacao_1883": {
+    "cobertura": 99.8,
+    "diferencas": 5,
+    "por_tipo": {
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 2,
+     "variante": 2
+    }
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 43,
+    "projeto": 1
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json",
+     "revisao-1883/pontuacao-aplicacao-tomo3.json",
+     "revisao-1883/paragrafos-1c3.json",
+     "revisao-1883/algarismos-1c3.json"
+    ],
+    "diferencas_conferidas": 10,
+    "trocadas": 6,
+    "mantidas_ruido_do_ocr": 4,
+    "agrupadas": 0,
+    "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 25,
+    "ja_presentes": 3,
+    "sinais_sem_par": 1
+   }
+  },
+  {
+   "codigo": "v46",
+   "tomo": 3,
+   "ordem_no_tomo": 2,
+   "ocasiao": "DOUZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur le premier Commandement de Dieu",
+   "cabecalho": [
+    "DOUZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le premier Commandement de Dieu",
+    "(Deuxième Sermon)"
+   ],
+   "cabecalho_1893": [
+    "12ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le premier Commandement de Dieu",
+    "(DEUXIÈME SERMON)"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    33,
+    57
+   ],
+   "paginas_transcricao": [
+    16,
+    27
+   ],
+   "paragrafos": 30,
+   "notas": 30,
+   "palavras": 8049,
+   "arquivo": "homilias/vianney/frances/v46",
+   "colacao_1883": {
+    "cobertura": 100.0,
+    "diferencas": 4,
+    "por_tipo": {
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 1,
+     "variante": 2
+    }
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 29
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json",
+     "revisao-1883/pontuacao-aplicacao-tomo3.json",
+     "revisao-1883/paragrafos-1c3.json"
+    ],
+    "diferencas_conferidas": 6,
+    "trocadas": 4,
+    "mantidas_ruido_do_ocr": 2,
+    "agrupadas": 0,
+    "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 33,
+    "ja_presentes": 1
+   }
+  },
+  {
+   "codigo": "v47",
+   "tomo": 3,
+   "ordem_no_tomo": 3,
+   "ocasiao": "DOUZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur l’amour du prochain",
+   "cabecalho": [
+    "DOUZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "(Troisième Sermon)",
+    "Sur l’amour du prochain"
+   ],
+   "cabecalho_1893": [
+    "12ème DIMANCHE APRÈS LA PENTECÔTE",
+    "(TROISIÈME SERMON)",
+    "Sur l’amour du prochain."
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    58,
+    79
+   ],
+   "paginas_transcricao": [
+    28,
+    37
+   ],
+   "paragrafos": 22,
+   "notas": 16,
+   "palavras": 7179,
+   "arquivo": "homilias/vianney/frances/v47",
+   "colacao_1883": {
+    "cobertura": 99.8,
+    "diferencas": 4,
+    "por_tipo": {
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 1,
+     "variante-pequena": 2
+    }
+   },
+   "notas_por_origem": {
+    "1893": 16
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json",
+     "revisao-1883/pontuacao-aplicacao-tomo3.json",
+     "revisao-1883/paragrafos-1c3.json"
+    ],
+    "diferencas_conferidas": 10,
+    "trocadas": 8,
+    "mantidas_ruido_do_ocr": 2,
+    "agrupadas": 0,
+    "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 17,
+    "ja_presentes": 1
+   }
+  },
+  {
+   "codigo": "v48",
+   "tomo": 3,
+   "ordem_no_tomo": 4,
+   "ocasiao": "TREIZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur l’Absolution",
+   "cabecalho": [
+    "TREIZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Absolution"
+   ],
+   "cabecalho_1893": [
+    "13ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Absolution"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    80,
+    101
+   ],
+   "paginas_transcricao": [
+    38,
+    47
+   ],
+   "paragrafos": 19,
+   "notas": 17,
+   "palavras": 7145,
+   "arquivo": "homilias/vianney/frances/v48",
+   "colacao_1883": {
+    "cobertura": 99.5,
+    "diferencas": 10,
+    "por_tipo": {
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 1,
+     "variante": 4,
+     "variante-pequena": 4
+    }
+   },
+   "notas_por_origem": {
+    "1883": 2,
+    "1893": 14,
+    "projeto": 1
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json",
+     "revisao-1883/pontuacao-aplicacao-tomo3.json",
+     "revisao-1883/paragrafos-1c3.json"
+    ],
+    "diferencas_conferidas": 10,
+    "trocadas": 7,
+    "mantidas_ruido_do_ocr": 2,
+    "agrupadas": 1,
+    "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 28,
+    "ja_presentes": 1,
+    "sinais_sem_par": 1
+   }
+  },
+  {
+   "codigo": "v49",
+   "tomo": 3,
+   "ordem_no_tomo": 5,
+   "ocasiao": "QUATORZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur le service de Dieu",
+   "cabecalho": [
+    "QUATORZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le service de Dieu"
+   ],
+   "cabecalho_1893": [
+    "13ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le service de Dieu."
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    102,
+    124
+   ],
+   "paginas_transcricao": [
+    48,
+    58
+   ],
+   "paragrafos": 20,
+   "notas": 23,
+   "palavras": 7155,
+   "arquivo": "homilias/vianney/frances/v49",
+   "colacao_1883": {
+    "cobertura": 99.9,
+    "diferencas": 6,
+    "por_tipo": {
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 2,
+     "variante": 2,
+     "variante-pequena": 1
+    }
+   },
+   "notas_por_origem": {
+    "1883": 2,
+    "1893": 21
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json",
+     "revisao-1883/pontuacao-aplicacao-tomo3.json",
+     "revisao-1883/paragrafos-1c3.json"
+    ],
+    "diferencas_conferidas": 8,
+    "trocadas": 7,
+    "mantidas_ruido_do_ocr": 1,
+    "agrupadas": 0,
+    "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 22,
+    "ja_presentes": 1
+   }
+  },
+  {
+   "codigo": "v50",
+   "tomo": 3,
+   "ordem_no_tomo": 6,
+   "ocasiao": "QUATORZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur le Monde",
+   "cabecalho": [
+    "QUATORZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le Monde"
+   ],
+   "cabecalho_1893": [
+    "14ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le Monde"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    125,
+    147
+   ],
+   "paginas_transcricao": [
+    59,
+    69
+   ],
+   "paragrafos": 16,
+   "notas": 11,
+   "palavras": 7390,
+   "arquivo": "homilias/vianney/frances/v50",
+   "colacao_1883": {
+    "cobertura": 100.1,
+    "diferencas": 7,
+    "por_tipo": {
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 1,
+     "variante": 4,
+     "variante-pequena": 1
+    }
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 10
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json",
+     "revisao-1883/pontuacao-aplicacao-tomo3.json"
+    ],
+    "diferencas_conferidas": 11,
+    "trocadas": 5,
+    "mantidas_ruido_do_ocr": 5,
+    "agrupadas": 1,
+    "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 36,
+    "ja_presentes": 1
+   }
+  },
+  {
+   "codigo": "v51",
+   "tomo": 3,
+   "ordem_no_tomo": 7,
+   "ocasiao": "QUINZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur la pensée de la mort",
+   "cabecalho": [
+    "QUINZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la pensée de la mort"
+   ],
+   "cabecalho_1893": [
+    "15ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la pensée de la mort"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    148,
+    168
+   ],
+   "paginas_transcricao": [
+    70,
+    79
+   ],
+   "paragrafos": 23,
+   "notas": 18,
+   "palavras": 6858,
+   "arquivo": "homilias/vianney/frances/v51",
+   "colacao_1883": {
+    "cobertura": 99.4,
+    "diferencas": 7,
+    "por_tipo": {
+     "falta-em-1883": 1,
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 2,
+     "variante": 2,
+     "variante-pequena": 1
+    }
+   },
+   "notas_por_origem": {
+    "1893": 18
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json",
+     "revisao-1883/pontuacao-aplicacao-tomo3.json",
+     "revisao-1883/paragrafos-1c3.json"
+    ],
+    "diferencas_conferidas": 16,
+    "trocadas": 10,
+    "mantidas_ruido_do_ocr": 6,
+    "agrupadas": 0,
+    "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 34,
+    "ja_presentes": 1
+   }
+  },
+  {
+   "codigo": "v52",
+   "tomo": 3,
+   "ordem_no_tomo": 8,
+   "ocasiao": "SEIZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur l’Humilité",
+   "cabecalho": [
+    "SEIZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Humilité"
+   ],
+   "cabecalho_1893": [
+    "16ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Humilité"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    169,
+    186
+   ],
+   "paginas_transcricao": [
+    80,
+    88
+   ],
+   "paragrafos": 19,
+   "notas": 38,
+   "palavras": 5568,
+   "arquivo": "homilias/vianney/frances/v52",
+   "colacao_1883": {
+    "cobertura": 99.4,
+    "diferencas": 5,
+    "por_tipo": {
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 1,
+     "variante": 2,
+     "variante-pequena": 1
+    }
+   },
+   "notas_por_origem": {
+    "1883": 3,
+    "1893": 36
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json",
+     "revisao-1883/pontuacao-aplicacao-tomo3.json",
+     "revisao-1883/paragrafos-1c3.json"
+    ],
+    "diferencas_conferidas": 7,
+    "trocadas": 7,
+    "mantidas_ruido_do_ocr": 0,
+    "agrupadas": 0,
+    "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 25,
+    "ja_presentes": 1
+   }
+  },
+  {
+   "codigo": "v53",
+   "tomo": 3,
+   "ordem_no_tomo": 9,
+   "ocasiao": "DIX-SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur l’amour de Dieu",
+   "cabecalho": [
+    "DIX-SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’amour de Dieu"
+   ],
+   "cabecalho_1893": [
+    "17ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’amour de Dieu"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    187,
+    207
+   ],
+   "paginas_transcricao": [
+    89,
+    98
+   ],
+   "paragrafos": 23,
+   "notas": 15,
+   "palavras": 6603,
+   "arquivo": "homilias/vianney/frances/v53",
+   "colacao_1883": {
+    "cobertura": 99.9,
+    "diferencas": 9,
+    "por_tipo": {
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 1,
+     "variante": 6,
+     "variante-pequena": 1
+    }
+   },
+   "notas_por_origem": {
+    "1893": 15
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json",
+     "revisao-1883/pontuacao-aplicacao-tomo3.json",
+     "revisao-1883/paragrafos-1c3.json",
+     "revisao-1883/algarismos-1c3.json"
+    ],
+    "diferencas_conferidas": 13,
+    "trocadas": 7,
+    "mantidas_ruido_do_ocr": 5,
+    "agrupadas": 1,
+    "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 28,
+    "ja_presentes": 1
+   }
+  },
+  {
+   "codigo": "v54",
+   "tomo": 3,
+   "ordem_no_tomo": 10,
+   "ocasiao": "DIX-SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur la Charité",
+   "cabecalho": [
+    "DIX-SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la Charité",
+    "(Fragments)"
+   ],
+   "cabecalho_1893": [
+    "17ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la Charité",
+    "(FRAGMENTS)"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    208,
+    228
+   ],
+   "paginas_transcricao": [
+    99,
+    108
+   ],
+   "paragrafos": 32,
+   "notas": 21,
+   "palavras": 6665,
+   "arquivo": "homilias/vianney/frances/v54",
+   "colacao_1883": {
+    "cobertura": 99.7,
+    "diferencas": 8,
+    "por_tipo": {
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 1,
+     "variante": 6
+    }
+   },
+   "notas_por_origem": {
+    "1883": 3,
+    "1893": 18
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json",
+     "revisao-1883/pontuacao-aplicacao-tomo3.json"
+    ],
+    "diferencas_conferidas": 10,
+    "trocadas": 6,
+    "mantidas_ruido_do_ocr": 4,
+    "agrupadas": 0,
+    "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 26,
+    "ja_presentes": 1
+   }
+  },
+  {
+   "codigo": "v55",
+   "tomo": 3,
+   "ordem_no_tomo": 11,
+   "ocasiao": "DIX-SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur la pureté",
+   "cabecalho": [
+    "DIX-SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la pureté"
+   ],
+   "cabecalho_1893": [
+    "17ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la pureté"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    229,
+    249
+   ],
+   "paginas_transcricao": [
+    109,
+    118
+   ],
+   "paragrafos": 25,
+   "notas": 21,
+   "palavras": 6680,
+   "arquivo": "homilias/vianney/frances/v55",
+   "colacao_1883": {
+    "cobertura": 99.6,
+    "diferencas": 13,
+    "por_tipo": {
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 2,
+     "variante": 9,
+     "variante-pequena": 1
+    }
+   },
+   "notas_por_origem": {
+    "1893": 21
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json",
+     "revisao-1883/pontuacao-aplicacao-tomo3.json",
+     "revisao-1883/paragrafos-1c3.json"
+    ],
+    "diferencas_conferidas": 10,
+    "trocadas": 5,
+    "mantidas_ruido_do_ocr": 3,
+    "agrupadas": 2,
+    "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 31,
+    "ja_presentes": 1
+   },
+   "pontuacao_1883": {
+    "registro": "revisao-1883/pontuacao-1883.json",
+    "correcoes": 1
+   }
+  },
+  {
+   "codigo": "v56",
+   "tomo": 3,
+   "ordem_no_tomo": 12,
+   "ocasiao": "DIX-HUITIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur la Tiédeur",
+   "cabecalho": [
+    "DIX-HUITIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la Tiédeur"
+   ],
+   "cabecalho_1893": [
+    "18ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la Tiédeur"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    250,
+    270
+   ],
+   "paginas_transcricao": [
+    119,
+    128
+   ],
+   "paragrafos": 23,
+   "notas": 3,
+   "palavras": 6784,
+   "arquivo": "homilias/vianney/frances/v56",
+   "colacao_1883": {
+    "cobertura": 99.5,
+    "diferencas": 6,
+    "por_tipo": {
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 1,
+     "variante": 3,
+     "variante-pequena": 1
+    }
+   },
+   "notas_por_origem": {
+    "1883": 2,
+    "1893": 1
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json",
+     "revisao-1883/pontuacao-aplicacao-tomo3.json",
+     "revisao-1883/paragrafos-1c3.json"
+    ],
+    "diferencas_conferidas": 8,
+    "trocadas": 6,
+    "mantidas_ruido_do_ocr": 2,
+    "agrupadas": 0,
+    "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 14,
+    "ja_presentes": 1
+   }
+  },
+  {
+   "codigo": "v57",
+   "tomo": 3,
+   "ordem_no_tomo": 13,
+   "ocasiao": "DIX-HUITIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur l’Envie",
+   "cabecalho": [
+    "DIX-HUITIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Envie"
+   ],
+   "cabecalho_1893": [
+    "18ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Envie"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    271,
+    292
+   ],
+   "paginas_transcricao": [
+    129,
+    139
+   ],
+   "paragrafos": 27,
+   "notas": 32,
+   "palavras": 6996,
+   "arquivo": "homilias/vianney/frances/v57",
+   "colacao_1883": {
+    "cobertura": 99.8,
+    "diferencas": 6,
+    "por_tipo": {
+     "falta-em-1883": 2,
+     "falta-na-transcricao": 2,
+     "trecho-divergente": 1,
+     "variante-pequena": 1
+    }
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 31
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json",
+     "revisao-1883/pontuacao-aplicacao-tomo3.json",
+     "revisao-1883/paragrafos-1c3.json"
+    ],
+    "diferencas_conferidas": 8,
+    "trocadas": 4,
+    "mantidas_ruido_do_ocr": 4,
+    "agrupadas": 0,
+    "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 8,
+    "ja_presentes": 1
+   }
+  },
+  {
+   "codigo": "v58",
+   "tomo": 3,
+   "ordem_no_tomo": 14,
+   "ocasiao": "DIX-NEUVIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur l’Impureté",
+   "cabecalho": [
+    "DIX-NEUVIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Impureté"
+   ],
+   "cabecalho_1893": [
+    "19ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Impureté"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    293,
+    313
+   ],
+   "paginas_transcricao": [
+    140,
+    149
+   ],
+   "paragrafos": 28,
+   "notas": 20,
+   "palavras": 6496,
+   "arquivo": "homilias/vianney/frances/v58",
+   "colacao_1883": {
+    "cobertura": 99.5,
+    "diferencas": 5,
+    "por_tipo": {
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 2,
+     "variante": 1,
+     "variante-pequena": 1
+    }
+   },
+   "notas_por_origem": {
+    "1893": 20
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json",
+     "revisao-1883/pontuacao-aplicacao-tomo3.json"
+    ],
+    "diferencas_conferidas": 6,
+    "trocadas": 3,
+    "mantidas_ruido_do_ocr": 3,
+    "agrupadas": 0,
+    "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 3,
+    "ja_presentes": 1
+   }
+  },
+  {
+   "codigo": "v59",
+   "tomo": 3,
+   "ordem_no_tomo": 15,
+   "ocasiao": "VINGTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Devoir des parents envers les enfants",
+   "cabecalho": [
+    "VINGTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Devoir des parents envers les enfants"
+   ],
+   "cabecalho_1893": [
+    "20ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Devoirs des parents envers les enfants"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    314,
+    336
+   ],
+   "paginas_transcricao": [
+    150,
+    160
+   ],
+   "paragrafos": 26,
+   "notas": 7,
+   "palavras": 7435,
+   "arquivo": "homilias/vianney/frances/v59",
+   "colacao_1883": {
+    "cobertura": 99.9,
+    "diferencas": 5,
+    "por_tipo": {
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 1,
+     "variante": 2,
+     "variante-pequena": 1
+    }
+   },
+   "notas_por_origem": {
+    "1893": 7
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json",
+     "revisao-1883/pontuacao-aplicacao-tomo3.json",
+     "revisao-1883/paragrafos-1c3.json"
+    ],
+    "diferencas_conferidas": 8,
+    "trocadas": 6,
+    "mantidas_ruido_do_ocr": 2,
+    "agrupadas": 0,
+    "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 1,
+    "ja_presentes": 1
+   }
+  },
+  {
+   "codigo": "v60",
+   "tomo": 3,
+   "ordem_no_tomo": 16,
+   "ocasiao": "VINGTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur l’Ivrognerie",
+   "cabecalho": [
+    "VINGTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Ivrognerie"
+   ],
+   "cabecalho_1893": [
+    "20ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Ivrognerie"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    337,
+    357
+   ],
+   "paginas_transcricao": [
+    161,
+    170
+   ],
+   "paragrafos": 23,
+   "notas": 18,
+   "palavras": 6881,
+   "arquivo": "homilias/vianney/frances/v60",
+   "colacao_1883": {
+    "cobertura": 100.0,
+    "diferencas": 7,
+    "por_tipo": {
+     "falta-em-1883": 1,
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 2,
+     "variante": 2,
+     "variante-pequena": 1
+    }
+   },
+   "notas_por_origem": {
+    "1883": 4,
+    "1893": 14
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json",
+     "revisao-1883/pontuacao-aplicacao-tomo3.json",
+     "revisao-1883/paragrafos-1c3.json"
+    ],
+    "diferencas_conferidas": 7,
+    "trocadas": 5,
+    "mantidas_ruido_do_ocr": 2,
+    "agrupadas": 0,
+    "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 3,
+    "ja_presentes": 1
+   }
+  },
+  {
+   "codigo": "v61",
+   "tomo": 3,
+   "ordem_no_tomo": 17,
+   "ocasiao": "XXIe DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur la Colère",
+   "cabecalho": [
+    "XXIe DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la Colère"
+   ],
+   "cabecalho_1893": [
+    "21ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la colère"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    358,
+    378
+   ],
+   "paginas_transcricao": [
+    171,
+    180
+   ],
+   "paragrafos": 23,
+   "notas": 31,
+   "palavras": 6696,
+   "arquivo": "homilias/vianney/frances/v61",
+   "colacao_1883": {
+    "cobertura": 99.8,
+    "diferencas": 6,
+    "por_tipo": {
+     "falta-em-1883": 1,
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 2,
+     "variante": 2
+    }
+   },
+   "notas_por_origem": {
+    "1883": 3,
+    "1893": 28
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json",
+     "revisao-1883/pontuacao-aplicacao-tomo3.json",
+     "revisao-1883/paragrafos-1c3.json"
+    ],
+    "diferencas_conferidas": 11,
+    "trocadas": 8,
+    "mantidas_ruido_do_ocr": 3,
+    "agrupadas": 0,
+    "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 8,
+    "ja_presentes": 1
+   }
+  },
+  {
+   "codigo": "v62",
+   "tomo": 3,
+   "ordem_no_tomo": 18,
+   "ocasiao": "XXIIe DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur la Restitution",
+   "cabecalho": [
+    "XXIIe DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la Restitution"
+   ],
+   "cabecalho_1893": [
+    "22ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la restitution"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    379,
+    399
+   ],
+   "paginas_transcricao": [
+    181,
+    190
+   ],
+   "paragrafos": 20,
+   "notas": 23,
+   "palavras": 6440,
+   "arquivo": "homilias/vianney/frances/v62",
+   "colacao_1883": {
+    "cobertura": 99.6,
+    "diferencas": 8,
+    "por_tipo": {
+     "falta-em-1883": 1,
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 2,
+     "variante": 4
+    }
+   },
+   "notas_por_origem": {
+    "1883": 13,
+    "1893": 10
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json",
+     "revisao-1883/pontuacao-aplicacao-tomo3.json",
+     "revisao-1883/paragrafos-1c3.json",
+     "revisao-1883/hifens-1c3.json"
+    ],
+    "diferencas_conferidas": 16,
+    "trocadas": 7,
+    "mantidas_ruido_do_ocr": 9,
+    "agrupadas": 0,
+    "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 0,
+    "ja_presentes": 1
+   }
+  },
+  {
+   "codigo": "v63",
+   "tomo": 3,
+   "ordem_no_tomo": 19,
+   "ocasiao": "XXIIIe DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur la mort du juste",
+   "cabecalho": [
+    "XXIIIe DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la mort du juste"
+   ],
+   "cabecalho_1893": [
+    "23ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la mort du juste"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    400,
+    416
+   ],
+   "paginas_transcricao": [
+    191,
+    199
+   ],
+   "paragrafos": 17,
+   "notas": 29,
+   "palavras": 5388,
+   "arquivo": "homilias/vianney/frances/v63",
+   "colacao_1883": {
+    "cobertura": 100.3,
+    "diferencas": 5,
+    "por_tipo": {
+     "falta-em-1883": 1,
+     "trecho-divergente": 1,
+     "variante": 3
+    }
+   },
+   "notas_por_origem": {
+    "1883": 3,
+    "1893": 26
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo3-b.json",
+     "revisao-1883/registro-tomo3-c.json",
+     "revisao-1883/registro-tomo3.json",
+     "revisao-1883/pontuacao-aplicacao-tomo3.json",
+     "revisao-1883/paragrafos-1c3.json",
+     "revisao-1883/hifens-1c3.json"
+    ],
+    "diferencas_conferidas": 12,
+    "trocadas": 9,
+    "mantidas_ruido_do_ocr": 3,
+    "agrupadas": 0,
+    "em_duvida": 0
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo3.json",
+    "repostos": 4,
+    "ja_presentes": 1
+   }
+  },
+  {
+   "codigo": "v64",
+   "tomo": 4,
+   "ordem_no_tomo": 1,
+   "ocasiao": "3 MAI",
+   "titulo": "Sur la Croix",
+   "cabecalho": [
+    "3 MAI",
+    "INVENTION DE LA SAINTE CROIX",
+    "Sur la Croix"
+   ],
+   "cabecalho_1893": [
+    "3 MAI",
+    "INVENTION DE LA SAINTE CROIX",
+    "SUR LA CROIX",
+    "COMPLACUIT RECONCILIARE OMNIA IN IPSUM, PACIFICANS PER",
+    "SANGUINEM CRUCIS EJUS, SIVE QUÆ IN TERRIS , SIVE QUÆ IN CÆLIS",
+    "SUNT.",
+    "IL A PLU À DIEU DE RÉCONCILIER TOUT PAR JÉSUS-CHRIST ET EN",
+    "LUI, PACIFIANT PAR LE SANG DE SA CROIX CE QUI EST, SOIT SUR",
+    "LA TERRE, SOIT DANS LES CIEUX.",
+    "(S. PAUL AUX COLOSS., I, 20.)"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    9,
+    28
+   ],
+   "paginas_transcricao": [
+    3,
+    12
+   ],
+   "paragrafos": 20,
+   "notas": 13,
+   "palavras": 6184,
+   "arquivo": "homilias/vianney/frances/v64",
+   "colacao_1883": {
+    "cobertura": 101.2,
+    "diferencas": 10,
+    "por_tipo": {
+     "falta-na-transcricao": 4,
+     "trecho-divergente": 1,
+     "variante": 3,
+     "variante-pequena": 2
+    }
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo4.json",
+    "repostos": 2,
+    "ja_presentes": 0
+   },
+   "notas_por_origem": {
+    "1883": 5,
+    "1893": 8
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo4-b.json",
+     "revisao-1883/registro-tomo4-c.json",
+     "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4-e.json",
+     "revisao-1883/registro-tomo4.json",
+     "revisao-1883/pontuacao-aplicacao-tomo4.json",
+     "revisao-1883/paragrafos-1c3.json",
+     "revisao-1883/algarismos-1c3.json"
+    ],
+    "diferencas_conferidas": 16,
+    "trocadas": 9,
+    "hifens_tirados": 4,
+    "mantidas_ruido_do_ocr": 2,
+    "agrupadas": 0,
+    "remetidas": 1,
+    "em_duvida": 0,
+    "outros_registros": [
+     "revisao-1883/registro-notas-tomo4.json",
+     "revisao-1883/registro-chamadas-tomo4.json",
+     "revisao-1883/cabecalhos-tomo4.json",
+     "revisao-1883/epigrafes-tomo4.json",
+     "revisao-1883/origem-notas-tomo4.json"
+    ],
+    "medida_final": "revisao-1883/medida-tomo4.json"
+   }
+  },
+  {
+   "codigo": "v65",
+   "tomo": 4,
+   "ordem_no_tomo": 2,
+   "ocasiao": "24 JUIN",
+   "titulo": "FÊTE DE SAINT JEAN-BAPTISTE",
+   "cabecalho": [
+    "24 JUIN",
+    "FÊTE DE SAINT JEAN-BAPTISTE"
+   ],
+   "cabecalho_1893": [
+    "24 JUIN",
+    "FÊTE DE SAINT JEAN-BAPTISTE",
+    "MIRABILIS DEUS IN SANCTIS SUIS.",
+    "DIEU EST ADMIRABLE DANS SES SAINTS.",
+    "(PS. LXVII, 36.)"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    29,
+    48
+   ],
+   "paginas_transcricao": [
+    13,
+    22
+   ],
+   "paragrafos": 18,
+   "notas": 23,
+   "palavras": 6716,
+   "arquivo": "homilias/vianney/frances/v65",
+   "colacao_1883": {
+    "cobertura": 100.3,
+    "diferencas": 9,
+    "por_tipo": {
+     "falta-na-transcricao": 2,
+     "trecho-divergente": 2,
+     "variante": 4,
+     "variante-pequena": 1
+    }
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo4.json",
+    "repostos": 0,
+    "ja_presentes": 0
+   },
+   "notas_por_origem": {
+    "1883": 2,
+    "1893": 21
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo4-b.json",
+     "revisao-1883/registro-tomo4-c.json",
+     "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4-e.json",
+     "revisao-1883/registro-tomo4.json",
+     "revisao-1883/pontuacao-aplicacao-tomo4.json"
+    ],
+    "diferencas_conferidas": 17,
+    "trocadas": 11,
+    "hifens_tirados": 3,
+    "mantidas_ruido_do_ocr": 3,
+    "agrupadas": 0,
+    "remetidas": 0,
+    "em_duvida": 0,
+    "outros_registros": [
+     "revisao-1883/registro-notas-tomo4.json",
+     "revisao-1883/registro-chamadas-tomo4.json",
+     "revisao-1883/cabecalhos-tomo4.json",
+     "revisao-1883/epigrafes-tomo4.json",
+     "revisao-1883/origem-notas-tomo4.json"
+    ],
+    "medida_final": "revisao-1883/medida-tomo4.json"
+   }
+  },
+  {
+   "codigo": "v66",
+   "tomo": 4,
+   "ordem_no_tomo": 3,
+   "ocasiao": "1er AOUT",
+   "titulo": "SUR LE MARTYRE DES MACHABÉES",
+   "cabecalho": [
+    "1er AOUT",
+    "SUR LE MARTYRE DES MACHABÉES"
+   ],
+   "cabecalho_1893": [
+    "1er  AOUT",
+    "SUR LE MARTYRE DES MACHABÉES",
+    "PARATI SUMUS MORI, MAGIS QUAM PATRIAS DEI LEGES",
+    "PRÆVARICARI.",
+    "NOUS SOMMES PRÊTS À MOURIR PLUTÔT QUE DE VIOLER LA LOI",
+    "DE DIEU ET DE NOTRE PAYS.",
+    "(II L. DES MACHABÉES, vii, 2 )"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    49,
+    68
+   ],
+   "paginas_transcricao": [
+    23,
+    31
+   ],
+   "paragrafos": 14,
+   "notas": 7,
+   "palavras": 5973,
+   "arquivo": "homilias/vianney/frances/v66",
+   "colacao_1883": {
+    "cobertura": 100.2,
+    "diferencas": 4,
+    "por_tipo": {
+     "falta-na-transcricao": 2,
+     "trecho-divergente": 1,
+     "variante": 1
+    }
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo4.json",
+    "repostos": 8,
+    "ja_presentes": 0
+   },
+   "notas_por_origem": {
+    "1883": 2,
+    "1893": 5
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo4-b.json",
+     "revisao-1883/registro-tomo4-c.json",
+     "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4-e.json",
+     "revisao-1883/registro-tomo4.json",
+     "revisao-1883/pontuacao-aplicacao-tomo4.json",
+     "revisao-1883/divergencias-1c3.json"
+    ],
+    "diferencas_conferidas": 15,
+    "trocadas": 8,
+    "hifens_tirados": 5,
+    "mantidas_ruido_do_ocr": 2,
+    "agrupadas": 0,
+    "remetidas": 0,
+    "em_duvida": 0,
+    "outros_registros": [
+     "revisao-1883/registro-notas-tomo4.json",
+     "revisao-1883/registro-chamadas-tomo4.json",
+     "revisao-1883/cabecalhos-tomo4.json",
+     "revisao-1883/epigrafes-tomo4.json",
+     "revisao-1883/origem-notas-tomo4.json"
+    ],
+    "medida_final": "revisao-1883/medida-tomo4.json"
+   }
+  },
+  {
+   "codigo": "v67",
+   "tomo": 4,
+   "ordem_no_tomo": 4,
+   "ocasiao": "15 AOUT",
+   "titulo": "Sur les grandeurs de Marie",
+   "cabecalho": [
+    "15 AOUT",
+    "FÊTE DE L’ASSOMPTION DE LA SAINTE VIERGE",
+    "Sur les grandeurs de Marie"
+   ],
+   "cabecalho_1893": [
+    "15 AOUT",
+    "FÊTE DE L’ASSOMPTION DE LA STE VIERGE",
+    "Sur les grandeurs de Marie.",
+    "QUIA RESPEXIT HUMILITATEM ANCILLÆ SUÆ.",
+    "PARCE QUE LE SEIGNEUR A REGARDÉ LA BASSESSE DE SA",
+    "SERVANTE.",
+    "(S. LUC, I, 48.)"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    69,
+    86
+   ],
+   "paginas_transcricao": [
+    32,
+    39
+   ],
+   "paragrafos": 16,
+   "notas": 4,
+   "palavras": 5420,
+   "arquivo": "homilias/vianney/frances/v67",
+   "colacao_1883": {
+    "cobertura": 100.2,
+    "diferencas": 3,
+    "por_tipo": {
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 1,
+     "variante": 1
+    }
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo4.json",
+    "repostos": 5,
+    "ja_presentes": 0
+   },
+   "notas_por_origem": {
+    "1893": 4
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo4-b.json",
+     "revisao-1883/registro-tomo4-c.json",
+     "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4-e.json",
+     "revisao-1883/registro-tomo4.json",
+     "revisao-1883/pontuacao-aplicacao-tomo4.json"
+    ],
+    "diferencas_conferidas": 8,
+    "trocadas": 6,
+    "hifens_tirados": 1,
+    "mantidas_ruido_do_ocr": 1,
+    "agrupadas": 0,
+    "remetidas": 0,
+    "em_duvida": 0,
+    "outros_registros": [
+     "revisao-1883/registro-notas-tomo4.json",
+     "revisao-1883/registro-chamadas-tomo4.json",
+     "revisao-1883/cabecalhos-tomo4.json",
+     "revisao-1883/epigrafes-tomo4.json",
+     "revisao-1883/origem-notas-tomo4.json"
+    ],
+    "medida_final": "revisao-1883/medida-tomo4.json"
+   }
+  },
+  {
+   "codigo": "v68",
+   "tomo": 4,
+   "ordem_no_tomo": 5,
+   "ocasiao": "8 SEPTEMBRE",
+   "titulo": "FÊTE DE LA NATIVITÉ DE LA SAINTE VIERGE",
+   "cabecalho": [
+    "8 SEPTEMBRE",
+    "FÊTE DE LA NATIVITÉ DE LA SAINTE VIERGE"
+   ],
+   "cabecalho_1893": [
+    "8 SEPTEMBRE",
+    "FÊTE DE LA NATIVITÉ DE LA STE VIERGE",
+    "DE QUA NATUS EST JESUS.",
+    "C’EST DE MARIE QU’IL NOUS EST NÉ UN SAUVEUR.",
+    "(S. MATTH., I, !6.)"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    87,
+    104
+   ],
+   "paginas_transcricao": [
+    40,
+    48
+   ],
+   "paragrafos": 12,
+   "notas": 11,
+   "palavras": 5756,
+   "arquivo": "homilias/vianney/frances/v68",
+   "colacao_1883": {
+    "cobertura": 100.2,
+    "diferencas": 7,
+    "por_tipo": {
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 1,
+     "variante": 3,
+     "variante-pequena": 2
+    }
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo4.json",
+    "repostos": 5,
+    "ja_presentes": 0
+   },
+   "notas_por_origem": {
+    "1893": 11
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo4-b.json",
+     "revisao-1883/registro-tomo4-c.json",
+     "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4-e.json",
+     "revisao-1883/registro-tomo4.json",
+     "revisao-1883/pontuacao-aplicacao-tomo4.json",
+     "revisao-1883/paragrafos-1c3.json"
+    ],
+    "diferencas_conferidas": 12,
+    "trocadas": 6,
+    "hifens_tirados": 2,
+    "mantidas_ruido_do_ocr": 4,
+    "agrupadas": 0,
+    "remetidas": 0,
+    "em_duvida": 0,
+    "outros_registros": [
+     "revisao-1883/registro-notas-tomo4.json",
+     "revisao-1883/registro-chamadas-tomo4.json",
+     "revisao-1883/cabecalhos-tomo4.json",
+     "revisao-1883/epigrafes-tomo4.json",
+     "revisao-1883/origem-notas-tomo4.json"
+    ],
+    "medida_final": "revisao-1883/medida-tomo4.json"
+   }
+  },
+  {
+   "codigo": "v69",
+   "tomo": 4,
+   "ordem_no_tomo": 6,
+   "ocasiao": "PREMIER DIMANCHE D’OCTOBRE",
+   "titulo": "FÊTE DU SAINT ROSAIRE",
+   "cabecalho": [
+    "PREMIER DIMANCHE D’OCTOBRE",
+    "FÊTE DU SAINT ROSAIRE"
+   ],
+   "cabecalho_1893": [
+    "PREMIER DIMANCHE D’OCTOBRE",
+    "FÊTE DU SAINT ROSAIRE",
+    "DICIT DISCIPULO : ECCE MATER TUA.",
+    "JÉSUS DIT AU DISCIPLE QU’IL AIMAIT : MON FILS, VOILÀ VOTRE",
+    "MÈRE.",
+    "(S. JEAN, XIX, 27.)"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    105,
+    122
+   ],
+   "paginas_transcricao": [
+    49,
+    57
+   ],
+   "paragrafos": 19,
+   "notas": 9,
+   "palavras": 5661,
+   "arquivo": "homilias/vianney/frances/v69",
+   "colacao_1883": {
+    "cobertura": 100.3,
+    "diferencas": 7,
+    "por_tipo": {
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 2,
+     "variante-pequena": 4
+    }
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo4.json",
+    "repostos": 3,
+    "ja_presentes": 7
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 8
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo4-b.json",
+     "revisao-1883/registro-tomo4-c.json",
+     "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4-e.json",
+     "revisao-1883/registro-tomo4.json",
+     "revisao-1883/pontuacao-aplicacao-tomo4.json"
+    ],
+    "diferencas_conferidas": 16,
+    "trocadas": 7,
+    "hifens_tirados": 4,
+    "mantidas_ruido_do_ocr": 5,
+    "agrupadas": 0,
+    "remetidas": 0,
+    "em_duvida": 0,
+    "outros_registros": [
+     "revisao-1883/registro-notas-tomo4.json",
+     "revisao-1883/registro-chamadas-tomo4.json",
+     "revisao-1883/cabecalhos-tomo4.json",
+     "revisao-1883/epigrafes-tomo4.json",
+     "revisao-1883/origem-notas-tomo4.json"
+    ],
+    "medida_final": "revisao-1883/medida-tomo4.json"
+   }
+  },
+  {
+   "codigo": "v70",
+   "tomo": 4,
+   "ordem_no_tomo": 7,
+   "ocasiao": "2 OCTOBRE",
+   "titulo": "FÊTE DES SAINTS ANGES GARDIENS",
+   "cabecalho": [
+    "2 OCTOBRE",
+    "FÊTE DES SAINTS ANGES GARDIENS"
+   ],
+   "cabecalho_1893": [
+    "2 OCTOBRE",
+    "FÊTE DES SAINTS ANGES GARDIENS",
+    "ANGELI EORUM IN COELIS SEMPER VIDENT FACIEM PATRIS MEIS",
+    "QUI IN COELIS EST.",
+    "LES ANGES DE CES PETITS ENFANTS VOIENT SANS CESSE LA FACE",
+    "DE MON PÈRE CÉLESTE.",
+    "(S. MATTH., XVIII, 10. )"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    123,
+    142
+   ],
+   "paginas_transcricao": [
+    58,
+    67
+   ],
+   "paragrafos": 22,
+   "notas": 34,
+   "palavras": 6223,
+   "arquivo": "homilias/vianney/frances/v70",
+   "colacao_1883": {
+    "cobertura": 100.0,
+    "diferencas": 11,
+    "por_tipo": {
+     "falta-na-transcricao": 4,
+     "trecho-divergente": 1,
+     "variante": 4,
+     "variante-pequena": 2
+    }
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo4.json",
+    "repostos": 5,
+    "ja_presentes": 1
+   },
+   "notas_por_origem": {
+    "1883": 2,
+    "1893": 32
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo4-b.json",
+     "revisao-1883/registro-tomo4-c.json",
+     "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4-e.json",
+     "revisao-1883/registro-tomo4.json",
+     "revisao-1883/pontuacao-aplicacao-tomo4.json",
+     "revisao-1883/correcao-final-1c3.json"
+    ],
+    "diferencas_conferidas": 15,
+    "trocadas": 9,
+    "hifens_tirados": 4,
+    "mantidas_ruido_do_ocr": 2,
+    "agrupadas": 0,
+    "remetidas": 0,
+    "em_duvida": 0,
+    "outros_registros": [
+     "revisao-1883/registro-notas-tomo4.json",
+     "revisao-1883/registro-chamadas-tomo4.json",
+     "revisao-1883/cabecalhos-tomo4.json",
+     "revisao-1883/epigrafes-tomo4.json",
+     "revisao-1883/origem-notas-tomo4.json"
+    ],
+    "medida_final": "revisao-1883/medida-tomo4.json"
+   }
+  },
+  {
+   "codigo": "v71",
+   "tomo": 4,
+   "ordem_no_tomo": 8,
+   "ocasiao": "1er NOVEMBRE",
+   "titulo": "Sur la Sainteté",
+   "cabecalho": [
+    "1er NOVEMBRE",
+    "FÊTE DE TOUS LES SAINTS",
+    "Sur la Sainteté"
+   ],
+   "cabecalho_1893": [
+    "1er  NOVEMBRE",
+    "FÊTE DE TOUS LES SAINTS",
+    "(PREMIER SERMON)",
+    "Sur la Sainteté",
+    "SANCTI ESTOTE, QUIA EGO SANCTUS SUM.",
+    "SOYEZ SAINTS, PARCE QUE JE SUIS SAINT.",
+    "(LÉVIT., XIXX, 2.)"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    143,
+    156
+   ],
+   "paginas_transcricao": [
+    68,
+    74
+   ],
+   "paragrafos": 14,
+   "notas": 14,
+   "palavras": 4050,
+   "arquivo": "homilias/vianney/frances/v71",
+   "colacao_1883": {
+    "cobertura": 100.8,
+    "diferencas": 3,
+    "por_tipo": {
+     "falta-na-transcricao": 2,
+     "variante-pequena": 1
+    }
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo4.json",
+    "repostos": 4,
+    "ja_presentes": 1
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 13
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo4-b.json",
+     "revisao-1883/registro-tomo4-c.json",
+     "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4-e.json",
+     "revisao-1883/registro-tomo4.json",
+     "revisao-1883/pontuacao-aplicacao-tomo4.json"
+    ],
+    "diferencas_conferidas": 9,
+    "trocadas": 5,
+    "hifens_tirados": 3,
+    "mantidas_ruido_do_ocr": 1,
+    "agrupadas": 0,
+    "remetidas": 0,
+    "em_duvida": 0,
+    "outros_registros": [
+     "revisao-1883/registro-notas-tomo4.json",
+     "revisao-1883/registro-chamadas-tomo4.json",
+     "revisao-1883/cabecalhos-tomo4.json",
+     "revisao-1883/epigrafes-tomo4.json",
+     "revisao-1883/origem-notas-tomo4.json"
+    ],
+    "medida_final": "revisao-1883/medida-tomo4.json"
+   }
+  },
+  {
+   "codigo": "v72",
+   "tomo": 4,
+   "ordem_no_tomo": 9,
+   "ocasiao": "DEUXIÈME SERMON",
+   "titulo": "Sur le culte des Saints et des saintes Images",
+   "cabecalho": [
+    "DEUXIÈME SERMON",
+    "POUR LA",
+    "FÊTE DE TOUS LES SAINTS",
+    "Sur le culte des Saints et des saintes Images"
+   ],
+   "cabecalho_1893": [
+    "DEUXIÈME SERMON",
+    "POUR LA",
+    "FÊTE DE TOUS LES SAINTS",
+    "Sur le culte des Saints et des saintes Images",
+    "MIRABILIS DEUS IN SANCTIS SUIS.",
+    "DIEU EST ADMIRABLE DANS SES SAINTS.",
+    "(PS. LXVII, 36)"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    157,
+    170
+   ],
+   "paginas_transcricao": [
+    75,
+    80
+   ],
+   "paragrafos": 12,
+   "notas": 16,
+   "palavras": 3879,
+   "arquivo": "homilias/vianney/frances/v72",
+   "colacao_1883": {
+    "cobertura": 99.8,
+    "diferencas": 9,
+    "por_tipo": {
+     "falta-na-transcricao": 3,
+     "trecho-divergente": 3,
+     "variante": 3
+    }
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo4.json",
+    "repostos": 4,
+    "ja_presentes": 3
+   },
+   "notas_por_origem": {
+    "1883": 4,
+    "1893": 12
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo4-b.json",
+     "revisao-1883/registro-tomo4-c.json",
+     "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4-e.json",
+     "revisao-1883/registro-tomo4.json",
+     "revisao-1883/pontuacao-aplicacao-tomo4.json"
+    ],
+    "diferencas_conferidas": 10,
+    "trocadas": 6,
+    "hifens_tirados": 3,
+    "mantidas_ruido_do_ocr": 1,
+    "agrupadas": 0,
+    "remetidas": 0,
+    "em_duvida": 0,
+    "outros_registros": [
+     "revisao-1883/registro-notas-tomo4.json",
+     "revisao-1883/registro-chamadas-tomo4.json",
+     "revisao-1883/cabecalhos-tomo4.json",
+     "revisao-1883/epigrafes-tomo4.json",
+     "revisao-1883/origem-notas-tomo4.json"
+    ],
+    "medida_final": "revisao-1883/medida-tomo4.json"
+   }
+  },
+  {
+   "codigo": "v73",
+   "tomo": 4,
+   "ordem_no_tomo": 10,
+   "ocasiao": "2 NOVEMBRE",
+   "titulo": "COMMÉMORATION DES MORTS",
+   "cabecalho": [
+    "2 NOVEMBRE",
+    "COMMÉMORATION DES MORTS"
+   ],
+   "cabecalho_1893": [
+    "2 NOVEMBRE",
+    "COMMÉMORATION DES MORTS",
+    "(PREMIER SERMON)",
+    "VENIL NOX, QUANDO NEMO POTEST OPERARI.",
+    "LA NUIT VIENT, PENDANT LAQUELLE PERSONNE NE PEUT PLUS",
+    "TRAVAILLER.",
+    "(S. JEAN, IX, 4.)"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    171,
+    190
+   ],
+   "paginas_transcricao": [
+    81,
+    89
+   ],
+   "paragrafos": 18,
+   "notas": 18,
+   "palavras": 5867,
+   "arquivo": "homilias/vianney/frances/v73",
+   "colacao_1883": {
+    "cobertura": 100.1,
+    "diferencas": 10,
+    "por_tipo": {
+     "falta-na-transcricao": 4,
+     "trecho-divergente": 3,
+     "variante": 2,
+     "variante-pequena": 1
+    }
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo4.json",
+    "repostos": 2,
+    "ja_presentes": 0
+   },
+   "notas_por_origem": {
+    "1883": 5,
+    "1893": 13
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo4-b.json",
+     "revisao-1883/registro-tomo4-c.json",
+     "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4-e.json",
+     "revisao-1883/registro-tomo4.json",
+     "revisao-1883/pontuacao-aplicacao-tomo4.json"
+    ],
+    "diferencas_conferidas": 18,
+    "trocadas": 7,
+    "hifens_tirados": 4,
+    "mantidas_ruido_do_ocr": 7,
+    "agrupadas": 0,
+    "remetidas": 0,
+    "em_duvida": 0,
+    "outros_registros": [
+     "revisao-1883/registro-notas-tomo4.json",
+     "revisao-1883/registro-chamadas-tomo4.json",
+     "revisao-1883/cabecalhos-tomo4.json",
+     "revisao-1883/epigrafes-tomo4.json",
+     "revisao-1883/origem-notas-tomo4.json"
+    ],
+    "medida_final": "revisao-1883/medida-tomo4.json"
+   }
+  },
+  {
+   "codigo": "v74",
+   "tomo": 4,
+   "ordem_no_tomo": 11,
+   "ocasiao": "AUTRE SERMON",
+   "titulo": "POUR LE JOUR DES MORTS",
+   "cabecalho": [
+    "AUTRE SERMON",
+    "POUR LE JOUR DES MORTS"
+   ],
+   "cabecalho_1893": [
+    "AUTRE SERMON",
+    "POUR LE JOUR DES MORTS",
+    "MISEREMINI MEI MISEREMINI MEI, SALTEM VOS AMICI MEI, QUIA",
+    "MANUS DOMINI TETIGIT ME.",
+    "AYEZ PITIÉ DE MOI, VOUS AU MOINS QUI ÊTES MES AMIS, CAR LA",
+    "MAIN DU SEIGNEUR S’APPESANTIT SUR MOI.",
+    "(JOB., IX, 2L.)"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    191,
+    202
+   ],
+   "paginas_transcricao": [
+    90,
+    95
+   ],
+   "paragrafos": 13,
+   "notas": 13,
+   "palavras": 3731,
+   "arquivo": "homilias/vianney/frances/v74",
+   "colacao_1883": {
+    "cobertura": 100.2,
+    "diferencas": 5,
+    "por_tipo": {
+     "falta-em-1883": 1,
+     "falta-na-transcricao": 2,
+     "variante": 1,
+     "variante-pequena": 1
+    }
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo4.json",
+    "repostos": 5,
+    "ja_presentes": 0
+   },
+   "notas_por_origem": {
+    "1883": 2,
+    "1893": 11
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo4-b.json",
+     "revisao-1883/registro-tomo4-c.json",
+     "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4-e.json",
+     "revisao-1883/registro-tomo4.json",
+     "revisao-1883/pontuacao-aplicacao-tomo4.json",
+     "revisao-1883/paragrafos-1c3.json"
+    ],
+    "diferencas_conferidas": 14,
+    "trocadas": 8,
+    "hifens_tirados": 3,
+    "mantidas_ruido_do_ocr": 2,
+    "agrupadas": 0,
+    "remetidas": 1,
+    "em_duvida": 0,
+    "outros_registros": [
+     "revisao-1883/registro-notas-tomo4.json",
+     "revisao-1883/registro-chamadas-tomo4.json",
+     "revisao-1883/cabecalhos-tomo4.json",
+     "revisao-1883/epigrafes-tomo4.json",
+     "revisao-1883/origem-notas-tomo4.json"
+    ],
+    "medida_final": "revisao-1883/medida-tomo4.json"
+   }
+  },
+  {
+   "codigo": "v75",
+   "tomo": 4,
+   "ordem_no_tomo": 12,
+   "ocasiao": "SERMON",
+   "titulo": "POUR LA FÊTE DU SAINT PATRON",
+   "cabecalho": [
+    "SERMON",
+    "POUR LA FÊTE DU SAINT PATRON"
+   ],
+   "cabecalho_1893": [
+    "SERMON",
+    "POUR LA FÊTE DU SAINT PATRON",
+    "QUÆSIVI DE EIS VIRUM, QUI INTERPONERET SEPEM ET STARET",
+    "OPPOSITUM CONTRA ME PRO TERRA, NE DISSIPAREM EAM.",
+    "J’AI CHERCHÉ PARMI EUX UN HOMME QUI SE PRÉSENTÂT COMME",
+    "UN REMPART ENTRE MOI ET EUX, QUI S’OPPOSÂT À MOI POUR LA",
+    "DÉFENSE DE CETTE TERRE, AFIN QUE JE NE LA DÉTRUISE POINT.",
+    "(ÉZÉCH., xxii, 30.)"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    203,
+    222
+   ],
+   "paginas_transcricao": [
+    96,
+    104
+   ],
+   "paragrafos": 19,
+   "notas": 16,
+   "palavras": 6018,
+   "arquivo": "homilias/vianney/frances/v75",
+   "colacao_1883": {
+    "cobertura": 100.2,
+    "diferencas": 8,
+    "por_tipo": {
+     "falta-na-transcricao": 4,
+     "trecho-divergente": 1,
+     "variante": 2,
+     "variante-pequena": 1
+    }
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo4.json",
+    "repostos": 13,
+    "ja_presentes": 0
+   },
+   "notas_por_origem": {
+    "1883": 4,
+    "1893": 12
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo4-b.json",
+     "revisao-1883/registro-tomo4-c.json",
+     "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4-e.json",
+     "revisao-1883/registro-tomo4.json",
+     "revisao-1883/pontuacao-aplicacao-tomo4.json",
+     "revisao-1883/paragrafos-1c3.json"
+    ],
+    "diferencas_conferidas": 15,
+    "trocadas": 7,
+    "hifens_tirados": 5,
+    "mantidas_ruido_do_ocr": 3,
+    "agrupadas": 0,
+    "remetidas": 0,
+    "em_duvida": 0,
+    "outros_registros": [
+     "revisao-1883/registro-notas-tomo4.json",
+     "revisao-1883/registro-chamadas-tomo4.json",
+     "revisao-1883/cabecalhos-tomo4.json",
+     "revisao-1883/epigrafes-tomo4.json",
+     "revisao-1883/origem-notas-tomo4.json"
+    ],
+    "medida_final": "revisao-1883/medida-tomo4.json"
+   }
+  },
+  {
+   "codigo": "v76",
+   "tomo": 4,
+   "ordem_no_tomo": 13,
+   "ocasiao": "SERMON",
+   "titulo": "Du respect que l’on doit avoir dans les églises",
+   "cabecalho": [
+    "SERMON",
+    "POUR",
+    "LA FÊTE DE LA DÉDICACE",
+    "Du respect que l’on doit avoir dans les églises"
+   ],
+   "cabecalho_1893": [
+    "SERMON",
+    "POUR LA FÊTE DE LA DÉDICACE",
+    "Du respect que l’on doit avoir dans les églises",
+    "ET INTRAVIT JESUS IN TEMPLUM DEI, ET EJICIEBAT OMNES",
+    "VENDENTES ET EMENTES IN TEMPLO.",
+    "JÉSUS ENTRA DANS LE TEMPLE, IL EN CHASSA TOUS CEUX QUI",
+    "VENDAIENT ET ACHETAIENT.",
+    "(S. MATTH., XXI, !2.)"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    223,
+    242
+   ],
+   "paginas_transcricao": [
+    105,
+    114
+   ],
+   "paragrafos": 20,
+   "notas": 14,
+   "palavras": 6306,
+   "arquivo": "homilias/vianney/frances/v76",
+   "colacao_1883": {
+    "cobertura": 100.1,
+    "diferencas": 4,
+    "por_tipo": {
+     "falta-na-transcricao": 2,
+     "trecho-divergente": 1,
+     "variante-pequena": 1
+    }
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo4.json",
+    "repostos": 14,
+    "ja_presentes": 0
+   },
+   "notas_por_origem": {
+    "1893": 14
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo4-b.json",
+     "revisao-1883/registro-tomo4-c.json",
+     "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4-e.json",
+     "revisao-1883/registro-tomo4.json",
+     "revisao-1883/pontuacao-aplicacao-tomo4.json",
+     "revisao-1883/paragrafos-1c3.json"
+    ],
+    "diferencas_conferidas": 25,
+    "trocadas": 15,
+    "hifens_tirados": 2,
+    "mantidas_ruido_do_ocr": 7,
+    "agrupadas": 0,
+    "remetidas": 1,
+    "em_duvida": 0,
+    "outros_registros": [
+     "revisao-1883/registro-notas-tomo4.json",
+     "revisao-1883/registro-chamadas-tomo4.json",
+     "revisao-1883/cabecalhos-tomo4.json",
+     "revisao-1883/epigrafes-tomo4.json",
+     "revisao-1883/origem-notas-tomo4.json"
+    ],
+    "medida_final": "revisao-1883/medida-tomo4.json"
+   }
+  },
+  {
+   "codigo": "v77",
+   "tomo": 4,
+   "ordem_no_tomo": 14,
+   "ocasiao": "SUR LA RELIGION",
+   "titulo": "SUR LA RELIGION",
+   "cabecalho": [
+    "SUR LA RELIGION"
+   ],
+   "cabecalho_1893": [
+    "SERMON",
+    "SUR LA RELIGION",
+    "DIXIT INSIPIENS IN CORDE SUO : NON EST DEUS.",
+    "L’IMPIE A DIT DANS SON CŒUR : NON, IL N’Y A POINT DE DIEU.",
+    "(PS. xiii, 1.)"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    243,
+    256
+   ],
+   "paginas_transcricao": [
+    115,
+    121
+   ],
+   "paragrafos": 17,
+   "notas": 6,
+   "palavras": 4434,
+   "arquivo": "homilias/vianney/frances/v77",
+   "colacao_1883": {
+    "cobertura": 99.7,
+    "diferencas": 6,
+    "por_tipo": {
+     "falta-na-transcricao": 3,
+     "trecho-divergente": 2,
+     "variante": 1
+    }
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo4.json",
+    "repostos": 11,
+    "ja_presentes": 0
+   },
+   "notas_por_origem": {
+    "1883": 3,
+    "1893": 3
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo4-b.json",
+     "revisao-1883/registro-tomo4-c.json",
+     "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4-e.json",
+     "revisao-1883/registro-tomo4.json",
+     "revisao-1883/pontuacao-aplicacao-tomo4.json"
+    ],
+    "diferencas_conferidas": 13,
+    "trocadas": 6,
+    "hifens_tirados": 4,
+    "mantidas_ruido_do_ocr": 3,
+    "agrupadas": 0,
+    "remetidas": 0,
+    "em_duvida": 0,
+    "outros_registros": [
+     "revisao-1883/registro-notas-tomo4.json",
+     "revisao-1883/registro-chamadas-tomo4.json",
+     "revisao-1883/cabecalhos-tomo4.json",
+     "revisao-1883/epigrafes-tomo4.json",
+     "revisao-1883/origem-notas-tomo4.json"
+    ],
+    "medida_final": "revisao-1883/medida-tomo4.json"
+   }
+  },
+  {
+   "codigo": "v78",
+   "tomo": 4,
+   "ordem_no_tomo": 15,
+   "ocasiao": "SERMON",
+   "titulo": "SUR LA CONFIRMATION",
+   "cabecalho": [
+    "SERMON",
+    "SUR LA CONFIRMATION",
+    "Dispositions qu’il faut avoir pour recevoir ce sacrement"
+   ],
+   "cabecalho_1893": [
+    "SERMON",
+    "SUR LA CONFIRMATION",
+    "Dispositions qu’il faut avoir pour recevoir ce",
+    "sacrement.",
+    "DEUS DEDIT PIGNUS SPIRITUS IN CORDIBUS NOSTRIS.",
+    "DIEU NOUS A FAIT PART DE SON ESPRIT DIVIN QUI NOUS SERA LE",
+    "GAGE DE LA VIE ÉTERNELLE.",
+    "(II COR., I, 22. )"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    257,
+    272
+   ],
+   "paginas_transcricao": [
+    122,
+    129
+   ],
+   "paragrafos": 28,
+   "notas": 6,
+   "palavras": 4938,
+   "arquivo": "homilias/vianney/frances/v78",
+   "colacao_1883": {
+    "cobertura": 100.6,
+    "diferencas": 4,
+    "por_tipo": {
+     "falta-na-transcricao": 3,
+     "trecho-divergente": 1
+    }
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo4.json",
+    "repostos": 11,
+    "ja_presentes": 1
+   },
+   "notas_por_origem": {
+    "1883": 1,
+    "1893": 5
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo4-b.json",
+     "revisao-1883/registro-tomo4-c.json",
+     "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4-e.json",
+     "revisao-1883/registro-tomo4.json",
+     "revisao-1883/pontuacao-aplicacao-tomo4.json",
+     "revisao-1883/divergencias-1c3.json"
+    ],
+    "diferencas_conferidas": 7,
+    "trocadas": 3,
+    "hifens_tirados": 1,
+    "mantidas_ruido_do_ocr": 3,
+    "agrupadas": 0,
+    "remetidas": 0,
+    "em_duvida": 0,
+    "outros_registros": [
+     "revisao-1883/registro-notas-tomo4.json",
+     "revisao-1883/registro-chamadas-tomo4.json",
+     "revisao-1883/cabecalhos-tomo4.json",
+     "revisao-1883/epigrafes-tomo4.json",
+     "revisao-1883/origem-notas-tomo4.json"
+    ],
+    "medida_final": "revisao-1883/medida-tomo4.json"
+   }
+  },
+  {
+   "codigo": "v79",
+   "tomo": 4,
+   "ordem_no_tomo": 16,
+   "ocasiao": "SERMON",
+   "titulo": "SUR L’EXTRÊME-ONCTION",
+   "cabecalho": [
+    "SERMON",
+    "SUR L’EXTRÊME-ONCTION"
+   ],
+   "cabecalho_1893": [
+    "SERMON",
+    "SUR L’EXTRÊME-ONCTION",
+    "DOMINUS OPEM FERAT ILLI SUPER LECTUM DOLORIS EJUS :",
+    "UNVERSUM STRATUNM EJUS VERSASTI, IN INFIRMITATE EJUS.",
+    "LE SEIGNEUR PORTERA SECOURS AU MALADE SUR SON LIT DE",
+    "DOULEUR ; VOUS AVEZ, Ô DIEU, CHANGÉ SA COUCHE DANS SON",
+    "INFIRMITÉ.",
+    "(Ps. xl, 4.)"
+   ],
+   "inedito": false,
+   "edicao_de_referencia": "1883",
+   "paginas_1883_pdf": [
+    273,
+    294
+   ],
+   "paginas_transcricao": [
+    130,
+    138
+   ],
+   "paragrafos": 29,
+   "notas": 14,
+   "palavras": 5885,
+   "arquivo": "homilias/vianney/frances/v79",
+   "colacao_1883": {
+    "cobertura": 100.1,
+    "diferencas": 10,
+    "por_tipo": {
+     "falta-na-transcricao": 1,
+     "trecho-divergente": 2,
+     "variante": 5,
+     "variante-pequena": 2
+    }
+   },
+   "parenteses_1883": {
+    "registro": "revisao-1883/parenteses-tomo4.json",
+    "repostos": 7,
+    "ja_presentes": 0
+   },
+   "notas_por_origem": {
+    "1883": 2,
+    "1893": 12
+   },
+   "revisao_1883": {
+    "estado": "aplicada",
+    "registros": [
+     "revisao-1883/registro-tomo4-b.json",
+     "revisao-1883/registro-tomo4-c.json",
+     "revisao-1883/registro-tomo4-d.json",
+     "revisao-1883/registro-tomo4-e.json",
+     "revisao-1883/registro-tomo4.json",
+     "revisao-1883/pontuacao-aplicacao-tomo4.json"
+    ],
+    "diferencas_conferidas": 17,
+    "trocadas": 9,
+    "hifens_tirados": 3,
+    "mantidas_ruido_do_ocr": 5,
+    "agrupadas": 0,
+    "remetidas": 0,
+    "em_duvida": 0,
+    "outros_registros": [
+     "revisao-1883/registro-notas-tomo4.json",
+     "revisao-1883/registro-chamadas-tomo4.json",
+     "revisao-1883/cabecalhos-tomo4.json",
+     "revisao-1883/epigrafes-tomo4.json",
+     "revisao-1883/origem-notas-tomo4.json"
+    ],
+    "medida_final": "revisao-1883/medida-tomo4.json"
+   }
+  },
+  {
+   "codigo": "v80",
+   "tomo": 4,
+   "ordem_no_tomo": 17,
+   "ocasiao": "SERMON",
+   "titulo": "SUR L’EXAMEN DE CONSCIENCE",
+   "cabecalho": [
+    "SERMONS INÉDITS",
+    "SERMON",
+    "SUR L’EXAMEN DE CONSCIENCE"
+   ],
+   "inedito": true,
+   "edicao_de_referencia": "1893",
+   "paginas_1883_pdf": null,
+   "paginas_transcricao": [
+    139,
+    150
+   ],
+   "paragrafos": 34,
+   "notas": 16,
+   "palavras": 7529,
+   "arquivo": "homilias/vianney/frances/v80",
+   "ressalva": "Sermão inédito da edição de 1893 (não está na de 1883): conferido só com transcrição (decisão V1). Se aparecer uma digitalização da edição de 1893 (ou de 1901, 1908, 1925), conferir e retirar esta ressalva.",
+   "notas_por_origem": {
+    "1893": 16
+   }
+  },
+  {
+   "codigo": "v81",
+   "tomo": 4,
+   "ordem_no_tomo": 18,
+   "ocasiao": "SERMON",
+   "titulo": "SUR LES QUALITÉS DE LA CONFESSION",
+   "cabecalho": [
+    "SERMON",
+    "SUR LES QUALITÉS DE LA CONFESSION"
+   ],
+   "inedito": true,
+   "edicao_de_referencia": "1893",
+   "paginas_1883_pdf": null,
+   "paginas_transcricao": [
+    151,
+    160
+   ],
+   "paragrafos": 22,
+   "notas": 10,
+   "palavras": 6432,
+   "arquivo": "homilias/vianney/frances/v81",
+   "ressalva": "Sermão inédito da edição de 1893 (não está na de 1883): conferido só com transcrição (decisão V1). Se aparecer uma digitalização da edição de 1893 (ou de 1901, 1908, 1925), conferir e retirar esta ressalva.",
+   "notas_por_origem": {
+    "1893": 10
+   }
+  },
+  {
+   "codigo": "v82",
+   "tomo": 4,
+   "ordem_no_tomo": 19,
+   "ocasiao": "SERMON",
+   "titulo": "SUR LE PÉCHÉ MORTEL",
+   "cabecalho": [
+    "SERMON",
+    "SUR LE PÉCHÉ MORTEL"
+   ],
+   "inedito": true,
+   "edicao_de_referencia": "1893",
+   "paginas_1883_pdf": null,
+   "paginas_transcricao": [
+    161,
+    170
+   ],
+   "paragrafos": 20,
+   "notas": 22,
+   "palavras": 6357,
+   "arquivo": "homilias/vianney/frances/v82",
+   "ressalva": "Sermão inédito da edição de 1893 (não está na de 1883): conferido só com transcrição (decisão V1). Se aparecer uma digitalização da edição de 1893 (ou de 1901, 1908, 1925), conferir e retirar esta ressalva.",
+   "notas_por_origem": {
+    "1893": 22
+   }
+  },
+  {
+   "codigo": "v83",
+   "tomo": 4,
+   "ordem_no_tomo": 20,
+   "ocasiao": "SERMON",
+   "titulo": "SUR LA COMMUNION INDIGNE",
+   "cabecalho": [
+    "SERMON",
+    "SUR LA COMMUNION INDIGNE"
+   ],
+   "inedito": true,
+   "edicao_de_referencia": "1893",
+   "paginas_1883_pdf": null,
+   "paginas_transcricao": [
+    171,
+    180
+   ],
+   "paragrafos": 16,
+   "notas": 14,
+   "palavras": 6935,
+   "arquivo": "homilias/vianney/frances/v83",
+   "ressalva": "Sermão inédito da edição de 1893 (não está na de 1883): conferido só com transcrição (decisão V1). Se aparecer uma digitalização da edição de 1893 (ou de 1901, 1908, 1925), conferir e retirar esta ressalva.",
+   "notas_por_origem": {
+    "1893": 14
+   }
+  },
+  {
+   "codigo": "v84",
+   "tomo": 4,
+   "ordem_no_tomo": 21,
+   "ocasiao": "SERMON",
+   "titulo": "SUR LES DEVOIRS DES PARENTS",
+   "cabecalho": [
+    "SERMON",
+    "SUR LES DEVOIRS DES PARENTS"
+   ],
+   "inedito": true,
+   "edicao_de_referencia": "1893",
+   "paginas_1883_pdf": null,
+   "paginas_transcricao": [
+    181,
+    192
+   ],
+   "paragrafos": 24,
+   "notas": 14,
+   "palavras": 8307,
+   "arquivo": "homilias/vianney/frances/v84",
+   "ressalva": "Sermão inédito da edição de 1893 (não está na de 1883): conferido só com transcrição (decisão V1). Se aparecer uma digitalização da edição de 1893 (ou de 1901, 1908, 1925), conferir e retirar esta ressalva.",
+   "notas_por_origem": {
+    "1893": 14
+   }
+  },
+  {
+   "codigo": "v85",
+   "tomo": 4,
+   "ordem_no_tomo": 22,
+   "ocasiao": "SERMON",
+   "titulo": "SUR LES INDULGENCES",
+   "cabecalho": [
+    "SERMON",
+    "SUR LES INDULGENCES"
+   ],
+   "inedito": true,
+   "edicao_de_referencia": "1893",
+   "paginas_1883_pdf": null,
+   "paginas_transcricao": [
+    193,
+    198
+   ],
+   "paragrafos": 15,
+   "notas": 20,
+   "palavras": 3218,
+   "arquivo": "homilias/vianney/frances/v85",
+   "ressalva": "Sermão inédito da edição de 1893 (não está na de 1883): conferido só com transcrição (decisão V1). Se aparecer uma digitalização da edição de 1893 (ou de 1901, 1908, 1925), conferir e retirar esta ressalva.",
+   "notas_por_origem": {
+    "1893": 20
+   }
+  }
+ ],
+ "problemas_de_notas": [
+  {
+   "codigo": "v19",
+   "notas_sem_chamada": 1,
+   "chamadas_sem_nota": 0
+  },
+  {
+   "codigo": "v21",
+   "notas_sem_chamada": 1,
+   "chamadas_sem_nota": 0
+  },
+  {
+   "codigo": "v30",
+   "notas_sem_chamada": 0,
+   "chamadas_sem_nota": 1
+  },
+  {
+   "codigo": "v36",
+   "notas_sem_chamada": 1,
+   "chamadas_sem_nota": 0
+  },
+  {
+   "codigo": "v47",
+   "notas_sem_chamada": 0,
+   "chamadas_sem_nota": 1
+  },
+  {
+   "codigo": "v51",
+   "notas_sem_chamada": 1,
+   "chamadas_sem_nota": 0
+  },
+  {
+   "codigo": "v52",
+   "notas_sem_chamada": 2,
+   "chamadas_sem_nota": 0
+  },
+  {
+   "codigo": "v55",
+   "notas_sem_chamada": 1,
+   "chamadas_sem_nota": 0
+  },
+  {
+   "codigo": "v58",
+   "notas_sem_chamada": 0,
+   "chamadas_sem_nota": 1
+  },
+  {
+   "codigo": "v64",
+   "notas_sem_chamada": 1,
+   "chamadas_sem_nota": 0
+  },
+  {
+   "codigo": "v69",
+   "notas_sem_chamada": 1,
+   "chamadas_sem_nota": 0
+  },
+  {
+   "codigo": "v75",
+   "notas_sem_chamada": 1,
+   "chamadas_sem_nota": 0
+  },
+  {
+   "codigo": "v76",
+   "notas_sem_chamada": 1,
+   "chamadas_sem_nota": 0
+  },
+  {
+   "codigo": "v79",
+   "notas_sem_chamada": 1,
+   "chamadas_sem_nota": 0
+  }
+ ]
+}

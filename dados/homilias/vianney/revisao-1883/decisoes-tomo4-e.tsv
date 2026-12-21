@@ -1,0 +1,14 @@
+# tarefa 1C2-15 (tomo 4), correção complementar antes do relatório (autorização do responsável de 15/12/2026: «Corrigir os 8 casos»)
+# oito algarismos no lugar de letras no texto de trabalho, conferidos na imagem de 1883 (recortes ampliados 3× e 5×), que imprime a letra
+# palavras seguem 1883 (V11); muda só o algarismo: pontuação, aspas e espaçamento ficam como no texto de trabalho (V11, V13)
+# anotados na 1C2-11 para a medida final e não tratados na 1C2-13; o levantamento não acusa esse tipo de erro
+# só ações S (comando manual de revisao_1883.py)
+# id	acao	de	para	motivo	páginas PDF 1883
+v64-f001	S	Sauveur ?... 0 mon Dieu !	Sauveur ?... O mon Dieu !	1883 imprime «Sauveur?... O mon Dieu!» (p. 8): a letra O, não o algarismo zero; a pontuação e o espaçamento do texto de trabalho ficam (V11, V13)	16
+v64-f002	S	péché ? 0 mon Dieu,	péché ? O mon Dieu,	1883 imprime «péché? O mon Dieu,» (p. 9): a letra O, não o algarismo zero	17
+v64-f003	S	toute 1a cour	toute la cour	1883 imprime «réjouit toute la cour céleste» (p. 16): «la», não «1a»	24
+v65-f001	S	a tracé 1e chemin	a tracé le chemin	1883 imprime «Jésus-Christ a tracé le chemin du ciel» (p. 37): «le», não «1e»	45
+v69-f001	S	découpée ! 0 mon Dieu,	découpée ! O mon Dieu,	1883 imprime «chair découpée! O mon Dieu,» (p. 111): a letra O, não o algarismo zero	119
+v73-f001	S	“ 0 mon Dieu, s’écrie	“ O mon Dieu, s’écrie	1883 imprime «« O mon Dieu, s’écrie le Roi-prophète» (p. 167): a letra O, não o algarismo zero; a aspa “ é a convenção do texto de trabalho	175
+v73-f002	S	Fils. 0 Père éternel	Fils. O Père éternel	1883 imprime «Fils. O Père éternel!» (p. 178): a letra O, não o algarismo zero	186
+v75-f001	S	comme i1 l’a fait	comme il l’a fait	1883 imprime «comme il l’a fait lui-même» (p. 203): «il», não «i1»	211

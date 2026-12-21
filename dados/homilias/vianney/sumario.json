@@ -1,7 +1,8 @@
 {
  "_leia": [
-  "Sumário dos 4 tomos dos Sermons du saint Curé d'Ars, extraído dos sumários dos PDFs enviados (Homilia dos Santos/…/São João Maria Vianney (1786–1859)/). Os PDFs são transcrições em Word (sem folha de rosto nem identificação da edição).",
-  "Erros de reconhecimento de ligaduras do PDF ('SancLfication', 'ChréLen') foram corrigidos só neste sumário; os PDFs não foram alterados."
+  "Sumário dos 85 sermões, com a ocasião e o título como nas transcrições e a página nas transcrições em Word (Homilia dos Santos/…/São João Maria Vianney (1786–1859)/sermons du saint cure d ars tome 1–4.pdf).",
+  "Corrigido na Etapa 1 (30/11/2026): a versão anterior, tirada dos índices dessas transcrições, tinha só 75 sermões; faltavam os que não têm título “Sur …” no índice (Jeudi saint, Ascension, Fête-Dieu e outros). O catálogo completo, com a edição de referência e a conferência, está em catalogo.json.",
+  "Erros de reconhecimento de ligaduras do PDF (“SancLfication”, “ChréLen”) foram corrigidos só neste sumário; os PDFs não foram alterados."
  ],
  "fonte": "Homilia dos Santos/Homilia de Santos/São João Maria Vianney (1786–1859)/sermons du saint cure d ars tome 1–4.pdf",
  "sermoes": [
@@ -9,451 +10,596 @@
    "tomo": 1,
    "ocasiao": "PREMIER DIMANCHE DE L'AVENT",
    "titulo": "Sur le Jugement dernier",
-   "pagina": 4
+   "pagina": 4,
+   "codigo": "v01"
   },
   {
    "tomo": 1,
    "ocasiao": "PREMIER DIMANCHE DE L'AVENT",
    "titulo": "Sur les vérités éternelles",
-   "pagina": 11
+   "pagina": 11,
+   "codigo": "v02"
   },
   {
    "tomo": 1,
    "ocasiao": "DEUXIEME DIMANCHE DE L'AVENT",
    "titulo": "Sur le respect humain",
-   "pagina": 19
+   "pagina": 19,
+   "codigo": "v03"
   },
   {
    "tomo": 1,
    "ocasiao": "QUATRIEME DIMANCHE DE L'AVENT",
    "titulo": "Sur la Satisfaction",
-   "pagina": 25
+   "pagina": 25,
+   "codigo": "v04"
   },
   {
    "tomo": 1,
    "ocasiao": "POUR LE JOUR DE NOËL",
    "titulo": "Sur le Mystère",
-   "pagina": 33
+   "pagina": 33,
+   "codigo": "v05"
   },
   {
    "tomo": 1,
    "ocasiao": "POUR LE JOUR DE NOËL",
    "titulo": "Sur le Mystère",
-   "pagina": 40
+   "pagina": 40,
+   "codigo": "v06"
   },
   {
    "tomo": 1,
    "ocasiao": "PREMIER DIMANCHE DE L'ANNEE",
    "titulo": "Sur la Sanctification du Chrétien",
-   "pagina": 46
+   "pagina": 46,
+   "codigo": "v07"
   },
   {
    "tomo": 1,
    "ocasiao": "EPIPHANIE",
    "titulo": "Sur les Rois Mages",
-   "pagina": 54
+   "pagina": 54,
+   "codigo": "v08"
   },
   {
    "tomo": 1,
    "ocasiao": "DEUXIÈME DIMANCHE APRÈS L'ÉPIPHANIE",
    "titulo": "Sur le Mariage",
-   "pagina": 60
+   "pagina": 60,
+   "codigo": "v09"
   },
   {
    "tomo": 1,
    "ocasiao": "TROISIÈME DIMANCHE APRÈS L'ÉPIPHANIE",
    "titulo": "Sur la prière d'un pécheur qui ne veut pas quitter le péché",
-   "pagina": 67
+   "pagina": 67,
+   "codigo": "v10"
   },
   {
    "tomo": 1,
    "ocasiao": "TROISIÈME DIMANCHE APRES L'ÉPIPHANIE",
    "titulo": "Sur l'enfer des Chrétiens",
-   "pagina": 75
+   "pagina": 75,
+   "codigo": "v11"
   },
   {
    "tomo": 1,
    "ocasiao": "QUATRIÈME DIMANCHE APRES L'ÉPIPHANIE",
    "titulo": "Sur les ennemis de notre salut",
-   "pagina": 82
+   "pagina": 82,
+   "codigo": "v12"
   },
   {
    "tomo": 1,
    "ocasiao": "LA SEXAGÉSIME",
    "titulo": "Sur la parole de Dieu",
-   "pagina": 89
+   "pagina": 89,
+   "codigo": "v13"
   },
   {
    "tomo": 1,
    "ocasiao": "MERCREDI DES CENDRES",
    "titulo": "Sur la Pénitence",
-   "pagina": 97
+   "pagina": 97,
+   "codigo": "v14"
   },
   {
    "tomo": 1,
    "ocasiao": "PREMIER DIMANCHE DE CARÊME",
    "titulo": "Sur les tentations",
-   "pagina": 106
+   "pagina": 106,
+   "codigo": "v15"
   },
   {
    "tomo": 1,
    "ocasiao": "PREMIER DIMANCHE DE CARÊME",
    "titulo": "Sur les Indulgences",
-   "pagina": 113
+   "pagina": 113,
+   "codigo": "v16"
   },
   {
    "tomo": 1,
    "ocasiao": "DEUXIÈME DIMANCHE DE CARÊME",
    "titulo": "Sur l'aumône",
-   "pagina": 120
+   "pagina": 120,
+   "codigo": "v17"
   },
   {
    "tomo": 1,
    "ocasiao": "QUATRIÈME DIMANCHE DE CARÊME",
    "titulo": "Sur la mort du pécheur",
-   "pagina": 128
+   "pagina": 128,
+   "codigo": "v18"
+  },
+  {
+   "tomo": 1,
+   "ocasiao": "4ÈME DIMANCHE DE CARÊME",
+   "titulo": "Délai de la Conversion",
+   "pagina": 130,
+   "codigo": "v19"
   },
   {
    "tomo": 1,
    "ocasiao": "DIMANCHE DE LA PASSION",
    "titulo": "Sur la Contrition",
-   "pagina": 138
+   "pagina": 138,
+   "codigo": "v20"
+  },
+  {
+   "tomo": 1,
+   "ocasiao": "JEUDI SAINT",
+   "titulo": "JEUDI SAINT",
+   "pagina": 147,
+   "codigo": "v21"
+  },
+  {
+   "tomo": 1,
+   "ocasiao": "VENDREDI SAINT",
+   "titulo": "Le péché renouvelle la passion de Jésus-Christ",
+   "pagina": 153,
+   "codigo": "v22"
   },
   {
    "tomo": 2,
    "ocasiao": "DIMANCHE DE QUASIMODO",
    "titulo": "Sur la Confession Pascale",
-   "pagina": 3
+   "pagina": 3,
+   "codigo": "v23"
   },
   {
    "tomo": 2,
    "ocasiao": "2ème DIMANCHE APRES PÂQUES",
    "titulo": "Sur la Persévérance",
-   "pagina": 8
+   "pagina": 8,
+   "codigo": "v24"
   },
   {
    "tomo": 2,
    "ocasiao": "3ème DIMANCHE APRES PÂQUES",
    "titulo": "Sur les Afflictions",
-   "pagina": 16
+   "pagina": 16,
+   "codigo": "v25"
   },
   {
    "tomo": 2,
    "ocasiao": "5ème DIMANCHE APRES PÂQUES",
    "titulo": "Sur la Prière",
-   "pagina": 22
+   "pagina": 22,
+   "codigo": "v26"
   },
   {
    "tomo": 2,
    "ocasiao": "5ème DIMANCHE APRES PÂQUES",
    "titulo": "Sur les Rogations et les Processions",
-   "pagina": 30
+   "pagina": 30,
+   "codigo": "v27"
+  },
+  {
+   "tomo": 2,
+   "ocasiao": "POUR LE JOUR DE L'ASCENSION",
+   "titulo": "Pour le jour de l’Ascension",
+   "pagina": 37,
+   "codigo": "v28"
+  },
+  {
+   "tomo": 2,
+   "ocasiao": "POUR LE JOUR DE LA FÊTE-DIEU.",
+   "titulo": "Pour le jour de la Fête-Dieu",
+   "pagina": 45,
+   "codigo": "v29"
   },
   {
    "tomo": 2,
    "ocasiao": "2ème dimanche après la Pentecôte",
    "titulo": "Sur la sainte Messe",
-   "pagina": 52
+   "pagina": 52,
+   "codigo": "v30"
+  },
+  {
+   "tomo": 2,
+   "ocasiao": "3ÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur la miséricorde de Dieu",
+   "pagina": 61,
+   "codigo": "v31"
+  },
+  {
+   "tomo": 2,
+   "ocasiao": "3ÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur la miséricorde de Dieu envers le Pécheur.",
+   "pagina": 68,
+   "codigo": "v32"
+  },
+  {
+   "tomo": 2,
+   "ocasiao": "4ÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur l’Espérance",
+   "pagina": 72,
+   "codigo": "v33"
   },
   {
    "tomo": 2,
    "ocasiao": "5ème dimanche après la Pentecôte",
    "titulo": "Sur le deuxième Commandement de Dieu",
-   "pagina": 80
+   "pagina": 80,
+   "codigo": "v34"
   },
   {
    "tomo": 2,
    "ocasiao": "6ème dimanche après la Pentecôte",
    "titulo": "Sur la Communion",
-   "pagina": 89
+   "pagina": 89,
+   "codigo": "v35"
   },
   {
    "tomo": 2,
    "ocasiao": "7ème dimanche après la Pentecôte",
    "titulo": "Sur la fausse et vraie Vertu",
-   "pagina": 98
+   "pagina": 98,
+   "codigo": "v36"
   },
   {
    "tomo": 2,
    "ocasiao": "7ème dimanche après la Pentecôte",
    "titulo": "Sur le Mensonge",
-   "pagina": 106
+   "pagina": 106,
+   "codigo": "v37"
+  },
+  {
+   "tomo": 2,
+   "ocasiao": "7ÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Nécessité de faire de bonnes œuvres",
+   "pagina": 114,
+   "codigo": "v38"
   },
   {
    "tomo": 2,
    "ocasiao": "8ème dimanche après la Pentecôte",
    "titulo": "Sur le jugement particulier",
-   "pagina": 123
+   "pagina": 123,
+   "codigo": "v39"
   },
   {
    "tomo": 2,
    "ocasiao": "9ème dimanche après la Pentecôte",
    "titulo": "Sur les larmes de Jésus‐Christ",
-   "pagina": 129
+   "pagina": 129,
+   "codigo": "v40"
   },
   {
    "tomo": 2,
    "ocasiao": "10ème dimanche après la Pentecôte",
    "titulo": "Sur l’orgueil",
-   "pagina": 138
+   "pagina": 138,
+   "codigo": "v41"
   },
   {
    "tomo": 2,
    "ocasiao": "11ème dimanche après la Pentecôte",
    "titulo": "Sur le jugement téméraire",
-   "pagina": 146
+   "pagina": 146,
+   "codigo": "v42"
   },
   {
    "tomo": 2,
    "ocasiao": "11ème dimanche après la Pentecôte",
    "titulo": "Sur la Médisance",
-   "pagina": 154
+   "pagina": 154,
+   "codigo": "v43"
   },
   {
    "tomo": 2,
    "ocasiao": "11ème dimanche après la Pentecôte",
    "titulo": "Sur les péchés cachés en confession",
-   "pagina": 162
+   "pagina": 162,
+   "codigo": "v44"
   },
   {
    "tomo": 3,
    "ocasiao": "12ème DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur le premier Commandement de Dieu",
-   "pagina": 3
+   "pagina": 3,
+   "codigo": "v45"
   },
   {
    "tomo": 3,
    "ocasiao": "12ème DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur le premier Commandement de Dieu",
-   "pagina": 10
+   "pagina": 10,
+   "codigo": "v46"
   },
   {
    "tomo": 3,
    "ocasiao": "12ème DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur l'amour du prochain.",
-   "pagina": 18
+   "pagina": 18,
+   "codigo": "v47"
   },
   {
    "tomo": 3,
    "ocasiao": "13ème DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur l'Absolution",
-   "pagina": 25
+   "pagina": 25,
+   "codigo": "v48"
   },
   {
    "tomo": 3,
    "ocasiao": "13ème DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur le service de Dieu",
-   "pagina": 31
+   "pagina": 31,
+   "codigo": "v49"
   },
   {
    "tomo": 3,
    "ocasiao": "14ème DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur le Monde",
-   "pagina": 38
+   "pagina": 38,
+   "codigo": "v50"
   },
   {
    "tomo": 3,
    "ocasiao": "15ème DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur la pensée de la mort",
-   "pagina": 45
+   "pagina": 45,
+   "codigo": "v51"
   },
   {
    "tomo": 3,
    "ocasiao": "16ème DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur l'Humilité",
-   "pagina": 52
+   "pagina": 52,
+   "codigo": "v52"
   },
   {
    "tomo": 3,
    "ocasiao": "17ème DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur l'amour de Dieu",
-   "pagina": 57
+   "pagina": 57,
+   "codigo": "v53"
   },
   {
    "tomo": 3,
    "ocasiao": "17ème DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur la Charité",
-   "pagina": 64
+   "pagina": 64,
+   "codigo": "v54"
   },
   {
    "tomo": 3,
    "ocasiao": "17ème DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur la pureté",
-   "pagina": 70
+   "pagina": 70,
+   "codigo": "v55"
   },
   {
    "tomo": 3,
    "ocasiao": "18ème DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur la Tiédeur",
-   "pagina": 77
+   "pagina": 77,
+   "codigo": "v56"
   },
   {
    "tomo": 3,
    "ocasiao": "18ème DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur l'Envie",
-   "pagina": 83
+   "pagina": 83,
+   "codigo": "v57"
   },
   {
    "tomo": 3,
    "ocasiao": "19ème DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur l'Impureté",
-   "pagina": 90
+   "pagina": 90,
+   "codigo": "v58"
+  },
+  {
+   "tomo": 3,
+   "ocasiao": "20ÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Devoirs des parents envers les enfants",
+   "pagina": 97,
+   "codigo": "v59"
   },
   {
    "tomo": 3,
    "ocasiao": "20ème DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur l'Ivrognerie",
-   "pagina": 104
+   "pagina": 104,
+   "codigo": "v60"
   },
   {
    "tomo": 3,
    "ocasiao": "21ème DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur la colère",
-   "pagina": 110
+   "pagina": 110,
+   "codigo": "v61"
   },
   {
    "tomo": 3,
    "ocasiao": "22ème DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur la restitution",
-   "pagina": 117
+   "pagina": 117,
+   "codigo": "v62"
   },
   {
    "tomo": 3,
    "ocasiao": "23ème DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur la mort du juste",
-   "pagina": 123
+   "pagina": 123,
+   "codigo": "v63"
   },
   {
    "tomo": 4,
    "ocasiao": "3 MAI ‐ INVENTION DE LA SAINTE CROIX",
    "titulo": "Sur la Croix",
-   "pagina": 3
+   "pagina": 3,
+   "codigo": "v64"
   },
   {
    "tomo": 4,
    "ocasiao": "24 JUIN FÊTE DE SAINT JEAN-BAPTISTE",
    "titulo": "Dieu est admirable dans ses saints",
-   "pagina": 9
+   "pagina": 9,
+   "codigo": "v65"
   },
   {
    "tomo": 4,
    "ocasiao": "1er AOUT SUR LE MARTYRE DES MACHABÉES",
    "titulo": "Nous sommes prêts à mourir plutôt que de violer la loi de Dieu et de notre pays.",
-   "pagina": 16
+   "pagina": 16,
+   "codigo": "v66"
   },
   {
    "tomo": 4,
    "ocasiao": "15 AOUT FÊTE DE L'ASSOMPTION DE LA STE VIERGE",
    "titulo": "Sur les grandeurs de Marie.",
-   "pagina": 22
+   "pagina": 22,
+   "codigo": "v67"
   },
   {
    "tomo": 4,
    "ocasiao": "8 SEPTEMBRE FÊTE DE LA NATIVITÉ DE LA STE VIERGE",
    "titulo": "C'est de Marie qu'il nous est né un Sauveur.",
-   "pagina": 28
+   "pagina": 28,
+   "codigo": "v68"
   },
   {
    "tomo": 4,
    "ocasiao": "PREMIER DIMANCHE D'OCTOBRE FÊTE DU SAINT ROSAIRE",
    "titulo": "Jésus dit au disciple qu'il aimait : Mon Fils, voilà votre Mère.",
-   "pagina": 34
+   "pagina": 34,
+   "codigo": "v69"
   },
   {
    "tomo": 4,
    "ocasiao": "2 OCTOBRE FÊTE DES SAINTS ANGES GARDIENS",
    "titulo": "Les anges de ces petits enfants voient sans cesse la face de mon Père céleste",
-   "pagina": 40
+   "pagina": 40,
+   "codigo": "v70"
   },
   {
    "tomo": 4,
    "ocasiao": "1er NOVEMBRE FÊTE DE TOUS LES SAINTS",
    "titulo": "Sur la Sainteté",
-   "pagina": 46
+   "pagina": 46,
+   "codigo": "v71"
   },
   {
    "tomo": 4,
    "ocasiao": "DEUXIÈME SERMON POUR LA FÊTE DE TOUS LES SAINTS",
    "titulo": "Sur le culte des Saints et des saintes Images",
-   "pagina": 51
+   "pagina": 51,
+   "codigo": "v72"
   },
   {
    "tomo": 4,
    "ocasiao": "2 NOVEMBRE COMMÉMORATION DES MORTS",
    "titulo": "La nuit vient, pendant laquelle personne ne peut plus travailler",
-   "pagina": 55
+   "pagina": 55,
+   "codigo": "v73"
   },
   {
    "tomo": 4,
    "ocasiao": "AUTRE SERMON POUR LE JOUR DES MORTS",
    "titulo": "Ayez pitié de moi, vous au moins qui êtes mes amis, car la main du Seigneur s'appesantit sur moi.",
-   "pagina": 61
+   "pagina": 61,
+   "codigo": "v74"
   },
   {
    "tomo": 4,
    "ocasiao": "SERMON POUR LA FÊTE DU SAINT PATRON",
    "titulo": "J'ai cherché parmi eux un homme qui se présentât comme un rempart entre moi et eux…",
-   "pagina": 66
+   "pagina": 66,
+   "codigo": "v75"
   },
   {
    "tomo": 4,
    "ocasiao": "SERMON POUR LA FÊTE DE LA DÉDICACE",
    "titulo": "Du respect que l'on doit avoir dans les églises",
-   "pagina": 73
+   "pagina": 73,
+   "codigo": "v76"
   },
   {
    "tomo": 4,
    "ocasiao": "SERMON SUR LA RELIGION",
    "titulo": "L'impie a dit dans son cœur : Non, il n'y a point de Dieu",
-   "pagina": 80
+   "pagina": 80,
+   "codigo": "v77"
   },
   {
    "tomo": 4,
    "ocasiao": "SERMON SUR LA CONFIRMATION",
    "titulo": "Dispositions qu'il faut avoir pour recevoir ce sacrement",
-   "pagina": 85
+   "pagina": 85,
+   "codigo": "v78"
   },
   {
    "tomo": 4,
    "ocasiao": "SERMON SUR L'EXTRÊME-ONCTION",
    "titulo": "Le Seigneur portera secours au malade sur son lit de douleur…",
-   "pagina": 91
+   "pagina": 91,
+   "codigo": "v79"
   },
   {
    "tomo": 4,
    "ocasiao": "SERMONS INÉDITS — SERMON SUR L'EXAMEN DE CONSCIENCE",
    "titulo": "Celui qui cache ses péchés se perdra…",
-   "pagina": 98
+   "pagina": 98,
+   "codigo": "v80"
   },
   {
    "tomo": 4,
    "ocasiao": "SERMONS INÉDITS — SERMON SUR LES QUALITÉS DE LA CONFESSION",
    "titulo": "Je me lèverai, et j'irai me jeter aux pieds de mon père…",
-   "pagina": 106
+   "pagina": 106,
+   "codigo": "v81"
   },
   {
    "tomo": 4,
    "ocasiao": "SERMONS INÉDITS — SERMON SUR LE PÉCHÉ MORTEL",
    "titulo": "Malheur à nous, parce que nous avons péché.",
-   "pagina": 114
+   "pagina": 114,
+   "codigo": "v82"
   },
   {
    "tomo": 4,
    "ocasiao": "SERMONS INÉDITS — SERMON SUR LA COMMUNION INDIGNE",
    "titulo": "L'âme qui péchera, mourra",
-   "pagina": 121
+   "pagina": 121,
+   "codigo": "v83"
   },
   {
    "tomo": 4,
    "ocasiao": "SERMONS INÉDITS — SERMON SUR LES DEVOIRS DES PARENTS",
    "titulo": "Pères et mères, élevez vos enfants…",
-   "pagina": 129
+   "pagina": 129,
+   "codigo": "v84"
   },
   {
    "tomo": 4,
-   "ocasiao": "SERMONS INÉDITS — SERMON SUR LES INDULGENCES",
-   "titulo": "",
-   "pagina": 138
+   "ocasiao": "SERMON",
+   "titulo": "SUR LES INDULGENCES",
+   "pagina": 139,
+   "codigo": "v85"
   }
  ]
 }

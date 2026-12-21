@@ -1,0 +1,212 @@
+# V13, aplicação: reconferência na imagem de 1883, antes da aplicação, das decisões «1883» dadas pelo padrão da folha (itens não listados
+# no TSV de decisões) em que o OCR 2 não confirma a leitura do OCR 1 (206 itens). Motivo: na preparação da aplicação, a busca de formas
+# híbridas achou dois itens (v59-s048, v60-s005) em que a imagem não mostra o sinal decidido.
+# Colunas (tabulação): id, resultado, leitura vista em 1883 (∅ = sem sinal), nota.
+# «confirma»: a imagem mostra o sinal decidido; aplica-se. «errado»: a imagem mostra outra coisa (em geral o sinal do texto); «duvida»: a imagem
+# não permite decidir. Nos dois últimos casos o item não é aplicado e vai à lista de não aplicados, para decisão do responsável.
+v01-s099	confirma	,	1883 «pécheur, qui»
+v06-s036	errado	,	1883 «Travaillons, / M. F.»: a vírgula está no fim da linha, afastada; o OCR 1 não a leu. 1883 tem o sinal do texto: não há diferença
+v06-s083	confirma	,	1883 «d’hypocrite, et»
+v09-s007	confirma	,	1883 «penser, et»
+v11-s038	confirma	,	1883 «seuls, que»
+v11-s050	errado	,	1883 «la terre, / à chaque»: a vírgula está no fim da linha; o OCR 1 não a leu. Não há diferença
+v12-s071	confirma	,	1883 «portent, ne»
+v15-s093	errado	:	1883 «croit : ce»: dois-pontos, como no texto; o OCR 1 leu ponto e vírgula. Não há diferença
+v19-s078	confirma	!	1883 «Hélas! l’enfer»
+v20-s006	confirma	,	1883 «Mais, bénissons»
+v20-s091	confirma	,	1883 «nous, en mal.»
+v21-s093	confirma	,	1883 «Dieu, en punition»
+v21-s108	errado	,	1883 «pour lui, / pour lui aider»: a vírgula está no fim da linha; o OCR 1 não a leu. Não há diferença
+v23-s026	confirma	;	1883 «retrou- / vera; ainsi»
+v26-s004	confirma	,	1883 «tantôt, (elle est)»
+v26-s025	confirma	,	1883 «cherchez, et»
+v27-s053	confirma	,	1883 «Saint-Marc, et»
+v28-s028	confirma	,	1883 «sais-je, encore?»
+v29-s020	confirma	!	1883 «grand! et»
+v30-s014	confirma	,	1883 «l’église, et»
+v32-s007	confirma	,	1883 «drachmes, en ayant»
+v34-s003	confirma	,	1883 «fois, arrosée»
+v34-s015	confirma	,	1883 «profaner, en»
+v34-s028	confirma	,	1883 «encore, que»
+v35-s008	confirma	,	1883 «communion, et»
+v35-s045	confirma	;	1883 «possé- / der; elle»
+v35-s047	confirma	,	1883 «pâques, ou»
+v35-s055	confirma	,	1883 «demandent, de suite»
+v36-s014	confirma	,	1883 «lieux, où»
+v36-s021	confirma	,	1883 «jurer, (sup- / posons»
+v39-s047	confirma	,	1883 «pécheur, toutes»
+v44-s039	confirma	,	1883 «ferons, / comme»
+v46-s029	duvida	?	1883 «puisque nous. le»: depois de «nous» há uma marca baixa encostada no «s», sem cauda visível; não se distingue se é vírgula ou ponto solto da composição. Inconclusivo
+v48-s008	confirma	,	1883 «1°, que»
+v48-s021	confirma	,	1883 «2°, Je»
+v48-s027	confirma	,	1883 «7°, Je»
+v49-s012	confirma	,	1883 «1°, Je»
+v50-s018	confirma	,	1883 «et, s’étant»
+v50-s025	confirma	,	1883 «disons, 1°,»
+v51-s010	confirma	,	1883 «seu- / lement, pour»
+v51-s019	errado	.	1883 «de rien faire. / C’est ainsi, M.»: ponto, como no texto; o OCR 1 leu vírgula. Não há diferença
+v52-s008	confirma	:	1883 «dis : 1° que»
+v52-s014	confirma	,	1883 «attiré, dans»
+v52-s036	confirma	,	1883 «1°, à avoir»
+v54-s048	errado	.	1883 «auprès de Dieu. Saint Paul,»: ponto, como no texto; o OCR 1 leu vírgula. Não há diferença
+v55-s044	confirma	,	1883 «convertit, et»
+v57-s035	errado	,	1883 «prince, ne servirent»: vírgula, como no texto; o OCR 1 não a leu. Não há diferença
+v58-s003	confirma	,	1883 «Dieu, fût»
+v58-s016	duvida	?	1883 «parlent que. de»: marca baixa depois de «que», sem cauda visível (vírgula ou ponto solto da composição); a vírgula não tem função na frase. Inconclusivo
+v59-s048	errado	∅	1883 «appartements où vos domestiques»: nenhum sinal, como no texto; o OCR 1 leu ponto. Não há diferença
+v59-s081	confirma	,	1883 «très-certainement, le bon»
+v61-s009	confirma	,	1883 «qui, cependant,»
+v63-s051	confirma	,	1883 «et, dans son»
+v64-s016	confirma	!…	1883 «misérable!... / Que deviendr[a]»
+v67-s014	confirma	,	1883 «tabernacle, où»
+v67-s023	confirma	,	1883 «offensé, par»
+v69-s016	confirma	,	1883 «pleurer, et»
+v70-s005	confirma	,	1883 «sanctification, tout»
+v70-s011	confirma	,	1883 «Agnès, en»
+v70-s017	confirma	,	1883 «ingrats, envers»
+v71-s010	confirma	,	1883 «jeunes gens, et»
+v73-s009	confirma	!…	1883 «rien!... Comme»
+v73-s021	confirma	,	1883 «yeux, et»
+v74-s001	confirma	,	1883 «Voyez-vous, cette»
+v74-s017	confirma	;	1883 «bonté; / car, si»
+v01-s002	confirma	:	1883 confere com a decisão (revisão 2)
+v01-s014	confirma	,	1883 confere com a decisão (revisão 2)
+v01-s063	confirma	!	1883 confere com a decisão (revisão 2)
+v01-s094	confirma	,	1883 confere com a decisão (revisão 2)
+v02-s018	confirma	.	1883 confere com a decisão (revisão 2)
+v02-s022	confirma	.	1883 confere com a decisão (revisão 2)
+v02-s099	confirma	,	1883 confere com a decisão (revisão 2)
+v02-s143	confirma	:	1883 confere com a decisão (revisão 2)
+v03-s054	confirma	,	1883 confere com a decisão (revisão 2)
+v03-s106	confirma	!…	1883 confere com a decisão (revisão 2)
+v03-s110	confirma	.	1883 confere com a decisão (revisão 2)
+v04-s004	confirma	.:	1883 confere com a decisão (revisão 2)
+v04-s006	confirma	.	1883 confere com a decisão (revisão 2)
+v05-s045	confirma	,	1883 confere com a decisão (revisão 2)
+v05-s060	confirma	.	1883 confere com a decisão (revisão 2)
+v05-s071	confirma	;	1883 confere com a decisão (revisão 2)
+v06-s035	confirma	;	1883 confere com a decisão (revisão 2)
+v06-s053	confirma	.	1883 confere com a decisão (revisão 2)
+v06-s066	confirma	.	1883 confere com a decisão (revisão 2)
+v06-s067	confirma	,	1883 confere com a decisão (revisão 2)
+v06-s107	confirma	,	1883 confere com a decisão (revisão 2)
+v06-s126	confirma	:	1883 confere com a decisão (revisão 2)
+v06-s134	confirma	.	1883 confere com a decisão (revisão 2)
+v07-s069	confirma	.	1883 confere com a decisão (revisão 2)
+v07-s159	confirma	!	1883 confere com a decisão (revisão 2)
+v07-s162	confirma	!	1883 confere com a decisão (revisão 2)
+v08-s022	confirma	;	1883 confere com a decisão (revisão 2)
+v09-s017	confirma	!	1883 confere com a decisão (revisão 2)
+v09-s019	confirma	,	1883 confere com a decisão (revisão 2)
+v09-s030	confirma	,	1883 confere com a decisão (revisão 2)
+v09-s130	confirma	;	1883 confere com a decisão (revisão 2)
+v10-s020	confirma	!	1883 confere com a decisão (revisão 2)
+v10-s051	confirma	!	1883 confere com a decisão (revisão 2)
+v10-s063	confirma	?	1883 confere com a decisão (revisão 2)
+v10-s111	confirma	.	1883 confere com a decisão (revisão 2)
+v11-s051	confirma	.	1883 confere com a decisão (revisão 2)
+v11-s060	confirma	.	1883 confere com a decisão (revisão 2)
+v11-s073	confirma	.	1883 confere com a decisão (revisão 2)
+v11-s094	confirma	!…	1883 confere com a decisão (revisão 2)
+v11-s095	confirma	!…	1883 confere com a decisão (revisão 2)
+v12-s004	confirma	.	1883 confere com a decisão (revisão 2)
+v12-s031	confirma	.	1883 confere com a decisão (revisão 2)
+v12-s036	confirma	.	1883 confere com a decisão (revisão 2)
+v12-s052	confirma	!	1883 confere com a decisão (revisão 2)
+v12-s089	confirma	;	1883 confere com a decisão (revisão 2)
+v13-s011	confirma	?	1883 confere com a decisão (revisão 2)
+v13-s030	confirma	.	1883 confere com a decisão (revisão 2)
+v13-s061	confirma	;	1883 confere com a decisão (revisão 2)
+v13-s107	confirma	,	1883 confere com a decisão (revisão 2)
+v13-s146	confirma	.	1883 confere com a decisão (revisão 2)
+v15-s013	confirma	.	1883 confere com a decisão (revisão 2)
+v15-s066	confirma	;	1883 confere com a decisão (revisão 2)
+v15-s078	confirma	;	1883 confere com a decisão (revisão 2)
+v15-s097	confirma	:	1883 confere com a decisão (revisão 2)
+v16-s011	confirma	:	1883 confere com a decisão (revisão 2)
+v16-s063	confirma	;	1883 confere com a decisão (revisão 2)
+v16-s066	confirma	;	1883 confere com a decisão (revisão 2)
+v18-s009	confirma	;	1883 confere com a decisão (revisão 2)
+v18-s026	confirma	,	1883 confere com a decisão (revisão 2)
+v18-s042	confirma	,	1883 confere com a decisão (revisão 2)
+v19-s040	confirma	.	1883 confere com a decisão (revisão 2)
+v19-s062	confirma	.	1883 confere com a decisão (revisão 2)
+v20-s009	confirma	,	1883 confere com a decisão (revisão 2)
+v20-s074	confirma	,	1883 confere com a decisão (revisão 2)
+v20-s085	confirma	.	1883 confere com a decisão (revisão 2)
+v20-s092	confirma	.	1883 confere com a decisão (revisão 2)
+v20-s093	confirma	.	1883 confere com a decisão (revisão 2)
+v20-s096	confirma	.	1883 confere com a decisão (revisão 2)
+v22-s052	confirma	?…	1883 confere com a decisão (revisão 2)
+v22-s055	confirma	;	1883 confere com a decisão (revisão 2)
+v22-s105	confirma	,	1883 confere com a decisão (revisão 2)
+v23-s054	confirma	;	1883 confere com a decisão (revisão 2)
+v24-s004	confirma	.	1883 confere com a decisão (revisão 2)
+v24-s014	confirma	…	1883 confere com a decisão (revisão 2)
+v24-s050	confirma	!	1883 confere com a decisão (revisão 2)
+v25-s040	confirma	?	1883 confere com a decisão (revisão 2)
+v27-s020	confirma	.,	1883 confere com a decisão (revisão 2)
+v27-s026	errado	;	1883 «M. F., par miséricorde; c’est parce que»: ponto e vírgula; o OCR 1 leu vírgula. 1883 difere do texto («:»), mas com «;», não com «,» (seria «outra» «;»)
+v27-s029	confirma	.	1883 confere com a decisão (revisão 2)
+v29-s007	confirma	!	1883 confere com a decisão (revisão 2)
+v29-s057	confirma	!…	1883 confere com a decisão (revisão 2)
+v32-s001	confirma	,	1883 confere com a decisão (revisão 2)
+v33-s025	confirma	.	1883 confere com a decisão (revisão 2)
+v33-s026	confirma	!	1883 confere com a decisão (revisão 2)
+v33-s041	confirma	.	1883 confere com a decisão (revisão 2)
+v34-s029	confirma	;	1883 confere com a decisão (revisão 2)
+v34-s058	confirma	!…	1883 confere com a decisão (revisão 2)
+v34-s091	confirma	.	1883 confere com a decisão (revisão 2)
+v34-s092	confirma	.	1883 confere com a decisão (revisão 2)
+v34-s095	confirma	…	1883 confere com a decisão (revisão 2)
+v35-s018	confirma	!…	1883 confere com a decisão (revisão 2)
+v35-s041	confirma	.	1883 confere com a decisão (revisão 2)
+v36-s018	confirma	.	1883 confere com a decisão (revisão 2)
+v36-s029	confirma	;	1883 confere com a decisão (revisão 2)
+v36-s042	confirma	?	1883 confere com a decisão (revisão 2)
+v39-s036	confirma	;	1883 confere com a decisão (revisão 2)
+v40-s016	confirma	;	1883 confere com a decisão (revisão 2)
+v41-s010	confirma	;	1883 confere com a decisão (revisão 2)
+v41-s017	confirma	:	1883 confere com a decisão (revisão 2)
+v43-s004	confirma	.	1883 confere com a decisão (revisão 2)
+v43-s028	confirma	.	1883 confere com a decisão (revisão 2)
+v44-s029	confirma	;	1883 confere com a decisão (revisão 2)
+v44-s037	confirma	;	1883 confere com a decisão (revisão 2)
+v45-s007	confirma	,	1883 confere com a decisão (revisão 2)
+v46-s016	confirma	;	1883 confere com a decisão (revisão 2)
+v46-s022	confirma	?…	1883 confere com a decisão (revisão 2)
+v46-s025	confirma	;	1883 confere com a decisão (revisão 2)
+v46-s059	confirma	!…	1883 confere com a decisão (revisão 2)
+v49-s026	confirma	?	1883 confere com a decisão (revisão 2)
+v53-s010	confirma	?…	1883 confere com a decisão (revisão 2)
+v53-s032	confirma	.	1883 confere com a decisão (revisão 2)
+v54-s027	confirma	;	1883 confere com a decisão (revisão 2)
+v54-s036	confirma	.	1883 confere com a decisão (revisão 2)
+v54-s042	confirma	!…	1883 confere com a decisão (revisão 2)
+v54-s043	confirma	!	1883 confere com a decisão (revisão 2)
+v55-s005	confirma	.	1883 confere com a decisão (revisão 2)
+v57-s026	confirma	.	1883 confere com a decisão (revisão 2)
+v59-s013	confirma	!	1883 confere com a decisão (revisão 2)
+v60-s005	errado	…,	1883 «qui se laissent..., / pour croire»: reticências e vírgula; o OCR 1 leu só ponto. Aplicar «.» daria «laissent. pour». 1883 difere do texto («...»), mas com «...,» (seria «outra» «…,»)
+v60-s033	confirma	,	1883 confere com a decisão (revisão 2)
+v61-s008	confirma	.	1883 confere com a decisão (revisão 2)
+v61-s027	confirma	.	1883 confere com a decisão (revisão 2)
+v62-s021	confirma	;	1883 confere com a decisão (revisão 2)
+v62-s025	confirma	,	1883 confere com a decisão (revisão 2)
+v62-s034	confirma	!…	1883 confere com a decisão (revisão 2)
+v62-s043	confirma	;	1883 confere com a decisão (revisão 2)
+v62-s051	confirma	,	1883 confere com a decisão (revisão 2)
+v63-s001	confirma	;	1883 confere com a decisão (revisão 2)
+v63-s020	confirma	…	1883 confere com a decisão (revisão 2)
+v63-s041	confirma	?	1883 confere com a decisão (revisão 2)
+v64-s049	confirma	!…	1883 confere com a decisão (revisão 2)
+v66-s001	confirma	,	1883 confere com a decisão (revisão 2)
+v68-s029	confirma	!	1883 confere com a decisão (revisão 2)
+v69-s012	confirma	;	1883 confere com a decisão (revisão 2)
+v70-s024	confirma	.	1883 confere com a decisão (revisão 2)
+v73-s006	confirma	!…	1883 confere com a decisão (revisão 2)
+v75-s008	confirma	!	1883 confere com a decisão (revisão 2)
+v77-s006	confirma	!	1883 confere com a decisão (revisão 2)
+v78-s002	confirma	!	1883 confere com a decisão (revisão 2)
+v79-s026	confirma	?…	1883 confere com a decisão (revisão 2)
+v79-s027	confirma	!…	1883 confere com a decisão (revisão 2)

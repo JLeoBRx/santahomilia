@@ -1,0 +1,5 @@
+# quarta verificação do tomo 1: parágrafos partidos pela extração na virada de página (a frase continua em minúscula); em 1883 o texto é contínuo
+# id	acao	de	para	motivo	páginas PDF 1883
+v01-d001	S	vous avez trompé cet enfant ;\n\n@paragrafo 14\nvoilà ce jour	vous avez trompé cet enfant ; voilà ce jour	parágrafo partido pela extração	31
+v08-d002	S	qui croient qu’il y a un Dieu\n\n@paragrafo 12\net qui tremblent	qui croient qu’il y a un Dieu et qui tremblent	parágrafo partido pela extração	176
+v13-d003	S	annoncée par un\n\n@paragrafo 8\npécheur, que cela	annoncée par un pécheur, que cela	parágrafo partido pela extração	281

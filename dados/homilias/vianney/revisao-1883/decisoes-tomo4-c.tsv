@@ -1,0 +1,12 @@
+# tarefa 1C2-06 (tomo 4), terceira verificação: números de seção e estrutura, conferidos na imagem de 1883
+# fase de conferência e decisão (2026-12-14): nada aplicado; a aplicação depende de autorização própria (revisao_1883.py manual 4 <este arquivo>)
+# 10 números de seção e enumerações do levantamento: 3 corrigidos («!°» do texto de trabalho, 1883 imprime «1°»: v67-e002, v68-e001, v71-e001);
+#   v64-e001, v67-e001 e v72-e001 já de acordo com 1883 (mantidos); v69-004, v75-005, v76-002 e v79-003 são restos de chamadas
+#   das notas sem chamada (camada de 1893), remetidos à 1C2-11. Estrutura (V17): v74 corrigido (v74-c001, v74-c002); v64-007 fica como pendência.
+# só ações S (o comando manual só aceita S); as decisões sem mudança e as evidências de todos os itens estão em estrutura-tomo4.json
+# id	acao	de	para	motivo	páginas PDF 1883
+v67-e002	S	en considérant !° sa	en considérant 1° sa	1883 imprime «1°» (p. 62); «!°» é erro do texto de trabalho	70
+v68-e001	S	et !° admirons	et 1° admirons	1883 imprime «1°» (p. 80); «!°» é erro do texto de trabalho	88
+v71-e001	S	montrer !° en quoi	montrer 1° en quoi	1883 imprime «1°» (p. 136); «!°» é erro do texto de trabalho	144
+v74-c001	S	assure que\n\n@paragrafo 9\nfoi enseignées par l’Église, il est aussi nécessaire de croire à l’existence du purgatoire que de croire an mystère de l’Incarnation. Le chrétien qui refuserait l’assentiment de sa raison dans l’un et l’autre cas commettrait un péché mortel d’infidélité, et sortirait de la voie du salut.\n\n@paragrafo 10\nleurs peines	assure que leurs peines	em 1883 a frase é contínua («assure que leurs peines», p. 188); a extração tinha partido o parágrafo e posto no meio, como parágrafo, o fim da nota 9 (nota K de 1883, no fim do volume), que volta para a nota (v74-c002)	196
+v74-c002	S	soumettre son esprit aux vérités de	soumettre son esprit aux vérités de foi enseignées par l’Église, il est aussi nécessaire de croire à l’existence du purgatoire que de croire an mystère de l’Incarnation. Le chrétien qui refuserait l’assentiment de sa raison dans l’un et l’autre cas commettrait un péché mortel d’infidélité, et sortirait de la voie du salut.	fim da nota 9, que a extração tinha posto no corpo do sermão (v74-c001): é a continuação, palavra por palavra, do texto da nota K de 1883 (pp. 291–293), que a nota 9 reproduz; o trecho volta sem mudança (o texto da nota é da 1C2-09, V3)	299,300,301

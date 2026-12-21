@@ -1528,9 +1528,33 @@
   },
   {
    "tomo": 1,
+   "pagina": 130,
+   "ocasiao": "4ÈME DIMANCHE DE CARÊME",
+   "titulo": "Délai de la Conversion",
+   "ocasiao_atual_provavel": null,
+   "estado": "não publicado"
+  },
+  {
+   "tomo": 1,
    "pagina": 138,
    "ocasiao": "DIMANCHE DE LA PASSION",
    "titulo": "Sur la Contrition",
+   "ocasiao_atual_provavel": null,
+   "estado": "não publicado"
+  },
+  {
+   "tomo": 1,
+   "pagina": 147,
+   "ocasiao": "JEUDI SAINT",
+   "titulo": "JEUDI SAINT",
+   "ocasiao_atual_provavel": null,
+   "estado": "não publicado"
+  },
+  {
+   "tomo": 1,
+   "pagina": 153,
+   "ocasiao": "VENDREDI SAINT",
+   "titulo": "Le péché renouvelle la passion de Jésus-Christ",
    "ocasiao_atual_provavel": null,
    "estado": "não publicado"
   },
@@ -1576,9 +1600,49 @@
   },
   {
    "tomo": 2,
+   "pagina": 37,
+   "ocasiao": "POUR LE JOUR DE L'ASCENSION",
+   "titulo": "Pour le jour de l’Ascension",
+   "ocasiao_atual_provavel": null,
+   "estado": "não publicado"
+  },
+  {
+   "tomo": 2,
+   "pagina": 45,
+   "ocasiao": "POUR LE JOUR DE LA FÊTE-DIEU.",
+   "titulo": "Pour le jour de la Fête-Dieu",
+   "ocasiao_atual_provavel": null,
+   "estado": "não publicado"
+  },
+  {
+   "tomo": 2,
    "pagina": 52,
    "ocasiao": "2ème dimanche après la Pentecôte",
    "titulo": "Sur la sainte Messe",
+   "ocasiao_atual_provavel": null,
+   "estado": "não publicado"
+  },
+  {
+   "tomo": 2,
+   "pagina": 61,
+   "ocasiao": "3ÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur la miséricorde de Dieu",
+   "ocasiao_atual_provavel": null,
+   "estado": "não publicado"
+  },
+  {
+   "tomo": 2,
+   "pagina": 68,
+   "ocasiao": "3ÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur la miséricorde de Dieu envers le Pécheur.",
+   "ocasiao_atual_provavel": null,
+   "estado": "não publicado"
+  },
+  {
+   "tomo": 2,
+   "pagina": 72,
+   "ocasiao": "4ÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Sur l’Espérance",
    "ocasiao_atual_provavel": null,
    "estado": "não publicado"
   },
@@ -1611,6 +1675,14 @@
    "pagina": 106,
    "ocasiao": "7ème dimanche après la Pentecôte",
    "titulo": "Sur le Mensonge",
+   "ocasiao_atual_provavel": null,
+   "estado": "não publicado"
+  },
+  {
+   "tomo": 2,
+   "pagina": 114,
+   "ocasiao": "7ÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Nécessité de faire de bonnes œuvres",
    "ocasiao_atual_provavel": null,
    "estado": "não publicado"
   },
@@ -1771,6 +1843,14 @@
    "pagina": 90,
    "ocasiao": "19ème DIMANCHE APRÈS LA PENTECÔTE",
    "titulo": "Sur l'Impureté",
+   "ocasiao_atual_provavel": null,
+   "estado": "não publicado"
+  },
+  {
+   "tomo": 3,
+   "pagina": 97,
+   "ocasiao": "20ÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "titulo": "Devoirs des parents envers les enfants",
    "ocasiao_atual_provavel": null,
    "estado": "não publicado"
   },
@@ -1976,9 +2056,9 @@
   },
   {
    "tomo": 4,
-   "pagina": 138,
-   "ocasiao": "SERMONS INÉDITS — SERMON SUR LES INDULGENCES",
-   "titulo": "",
+   "pagina": 139,
+   "ocasiao": "SERMON",
+   "titulo": "SUR LES INDULGENCES",
    "ocasiao_atual_provavel": null,
    "estado": "não publicado"
   }

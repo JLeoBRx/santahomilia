@@ -1,0 +1,443 @@
+{
+ "_leia": [
+  "Cabeçalhos de 1883 nos 16 sermões do tomo 4 presentes em 1883 (Etapa 1C2, tarefa 1C2-10, decisão V4), conferidos na imagem da primeira página de cada sermão (14/12/2026).",
+  "linhas_1883: as linhas do cabeçalho como 1883 as imprime (caixa alta e baixa como impressas; o espaçamento entre letras não é reproduzido; «1er» transcreve o «er» sobrescrito; apóstrofo ’ do projeto). cabecalho_antes: o @cabecalho do texto de trabalho antes da 1C2-10 (a forma de 1893, sem as linhas da epígrafe, que saíram na 1C2-06: forma original em epigrafes-tomo4.json e no catálogo, campo cabecalho). cabecalho_depois: o decidido. mudancas: cada diferença, com o motivo.",
+  "Convenções seguidas (as dos tomos 1 a 3): cada linha de 1883 é uma linha do cabeçalho, sem o ponto final; uma linha partida só pela largura da página fica numa linha (v10 no tomo 1); caixa alta onde 1883 imprime caixa alta e caixa baixa onde imprime caixa baixa («Sur le Mystère»); acentos das maiúsculas como no texto de trabalho («PENTECÔTE» nos tomos 1 a 3); onde nem 1883 nem o texto de trabalho acentuam («AOUT»), fica sem acento; as chamadas de nota ficam onde estão.",
+  "Acréscimos de 1893 que 1883 não imprime saem do cabeçalho (V4): «(PREMIER SERMON)» em v71 e v73, «SERMON» em v77. O cabeçalho de 1893 de cada sermão fica preservado aqui (cabecalho_antes) e no catálogo (campo cabecalho, com a epígrafe); a passagem para o campo cabecalho_1893 do catálogo, como nos tomos 1 a 3, fica para a 1C2-13 (catálogo e medida final), porque a 1C2-10 não altera o catálogo.",
+  "Ferramenta: ferramentas/homilias/vianney/cabecalhos_1883.py (conferir, simular, aplicar)."
+ ],
+ "tarefa": "1C2-10",
+ "decisao": "V4",
+ "data": "2026-12-14",
+ "resumo": {
+  "examinados": 16,
+  "com_mudanca": 9,
+  "sem_mudanca": 7,
+  "duvidas": 0
+ },
+ "itens": [
+  {
+   "codigo": "v64",
+   "pagina_1883_pdf": 9,
+   "pagina_1883_impressa": 1,
+   "linhas_1883": [
+    "3 MAI.",
+    "INVENTION DE LA SAINTE CROIX.",
+    "Sur la Croix."
+   ],
+   "observacao_1883": "título em negrito, caixa baixa",
+   "cabecalho_antes": [
+    "3 MAI",
+    "INVENTION DE LA SAINTE CROIX",
+    "SUR LA CROIX"
+   ],
+   "cabecalho_depois": [
+    "3 MAI",
+    "INVENTION DE LA SAINTE CROIX",
+    "Sur la Croix"
+   ],
+   "mudancas": [
+    "«SUR LA CROIX» → «Sur la Croix»: 1883 imprime o título em caixa baixa (negrito), como os títulos dos tomos 1 a 3 («Sur le Mystère»)."
+   ],
+   "decisao": "V4",
+   "recorte": {
+    "pagina_pdf": 9,
+    "regiao": "topo da página, do começo do cabeçalho até a epígrafe"
+   }
+  },
+  {
+   "codigo": "v65",
+   "pagina_1883_pdf": 29,
+   "pagina_1883_impressa": 21,
+   "linhas_1883": [
+    "24 JUIN.",
+    "FÊTE DE SAINT JEAN-BAPTISTE."
+   ],
+   "cabecalho_antes": [
+    "24 JUIN",
+    "FÊTE DE SAINT JEAN-BAPTISTE"
+   ],
+   "cabecalho_depois": [
+    "24 JUIN",
+    "FÊTE DE SAINT JEAN-BAPTISTE"
+   ],
+   "mudancas": [],
+   "decisao": "V4: já igual a 1883 (nas convenções do projeto); sem mudança",
+   "recorte": {
+    "pagina_pdf": 29,
+    "regiao": "topo da página, do começo do cabeçalho até a epígrafe"
+   }
+  },
+  {
+   "codigo": "v66",
+   "pagina_1883_pdf": 49,
+   "pagina_1883_impressa": 41,
+   "linhas_1883": [
+    "1er AOUT.",
+    "SUR LE MARTYRE DES MACHABÉES."
+   ],
+   "observacao_1883": "«1er» com «er» sobrescrito; «AOUT» sem circunflexo",
+   "cabecalho_antes": [
+    "1er  AOUT",
+    "SUR LE MARTYRE DES MACHABÉES[^1]"
+   ],
+   "cabecalho_depois": [
+    "1er AOUT",
+    "SUR LE MARTYRE DES MACHABÉES[^1]"
+   ],
+   "mudancas": [
+    "«1er  AOUT» → «1er AOUT»: um só espaço, como em 1883."
+   ],
+   "decisao": "V4",
+   "recorte": {
+    "pagina_pdf": 49,
+    "regiao": "topo da página, do começo do cabeçalho até a epígrafe"
+   }
+  },
+  {
+   "codigo": "v67",
+   "pagina_1883_pdf": 69,
+   "pagina_1883_impressa": 61,
+   "linhas_1883": [
+    "15 AOUT.",
+    "FÊTE DE L’ASSOMPTION DE LA SAINTE VIERGE.",
+    "Sur les grandeurs de Marie."
+   ],
+   "observacao_1883": "«SAINTE» por extenso",
+   "cabecalho_antes": [
+    "15 AOUT",
+    "FÊTE DE L’ASSOMPTION DE LA STE VIERGE",
+    "Sur les grandeurs de Marie[^1]."
+   ],
+   "cabecalho_depois": [
+    "15 AOUT",
+    "FÊTE DE L’ASSOMPTION DE LA SAINTE VIERGE",
+    "Sur les grandeurs de Marie[^1]"
+   ],
+   "mudancas": [
+    "«STE» → «SAINTE», como em 1883.",
+    "«Sur les grandeurs de Marie[^1].» → «Sur les grandeurs de Marie[^1]»: sem o ponto final, como as linhas de cabeçalho dos tomos 1 a 3 (1883 põe ponto em todas); a chamada não muda."
+   ],
+   "decisao": "V4",
+   "recorte": {
+    "pagina_pdf": 69,
+    "regiao": "topo da página, do começo do cabeçalho até a epígrafe"
+   }
+  },
+  {
+   "codigo": "v68",
+   "pagina_1883_pdf": 87,
+   "pagina_1883_impressa": 79,
+   "linhas_1883": [
+    "8 SEPTEMBRE.",
+    "FÊTE DE LA NATIVITÉ DE LA SAINTE VIERGE."
+   ],
+   "observacao_1883": "«SAINTE» por extenso",
+   "cabecalho_antes": [
+    "8 SEPTEMBRE",
+    "FÊTE DE LA NATIVITÉ DE LA STE VIERGE"
+   ],
+   "cabecalho_depois": [
+    "8 SEPTEMBRE",
+    "FÊTE DE LA NATIVITÉ DE LA SAINTE VIERGE"
+   ],
+   "mudancas": [
+    "«STE» → «SAINTE», como em 1883."
+   ],
+   "decisao": "V4",
+   "recorte": {
+    "pagina_pdf": 87,
+    "regiao": "topo da página, do começo do cabeçalho até a epígrafe"
+   }
+  },
+  {
+   "codigo": "v69",
+   "pagina_1883_pdf": 105,
+   "pagina_1883_impressa": 97,
+   "linhas_1883": [
+    "PREMIER DIMANCHE D’OCTOBRE.",
+    "FÊTE DU SAINT ROSAIRE."
+   ],
+   "cabecalho_antes": [
+    "PREMIER DIMANCHE D’OCTOBRE",
+    "FÊTE DU SAINT ROSAIRE"
+   ],
+   "cabecalho_depois": [
+    "PREMIER DIMANCHE D’OCTOBRE",
+    "FÊTE DU SAINT ROSAIRE"
+   ],
+   "mudancas": [],
+   "decisao": "V4: já igual a 1883 (nas convenções do projeto); sem mudança",
+   "recorte": {
+    "pagina_pdf": 105,
+    "regiao": "topo da página, do começo do cabeçalho até a epígrafe"
+   }
+  },
+  {
+   "codigo": "v70",
+   "pagina_1883_pdf": 123,
+   "pagina_1883_impressa": 115,
+   "linhas_1883": [
+    "2 OCTOBRE.",
+    "FÊTE DES SAINTS ANGES GARDIENS."
+   ],
+   "cabecalho_antes": [
+    "2 OCTOBRE",
+    "FÊTE DES SAINTS ANGES GARDIENS"
+   ],
+   "cabecalho_depois": [
+    "2 OCTOBRE",
+    "FÊTE DES SAINTS ANGES GARDIENS"
+   ],
+   "mudancas": [],
+   "decisao": "V4: já igual a 1883 (nas convenções do projeto); sem mudança",
+   "recorte": {
+    "pagina_pdf": 123,
+    "regiao": "topo da página, do começo do cabeçalho até a epígrafe"
+   }
+  },
+  {
+   "codigo": "v71",
+   "pagina_1883_pdf": 143,
+   "pagina_1883_impressa": 135,
+   "linhas_1883": [
+    "1er NOVEMBRE.",
+    "FÊTE DE TOUS LES SAINTS.",
+    "Sur la Sainteté."
+   ],
+   "observacao_1883": "sem «(PREMIER SERMON)»",
+   "cabecalho_antes": [
+    "1er  NOVEMBRE",
+    "FÊTE DE TOUS LES SAINTS",
+    "(PREMIER SERMON)",
+    "Sur la Sainteté"
+   ],
+   "cabecalho_depois": [
+    "1er NOVEMBRE",
+    "FÊTE DE TOUS LES SAINTS",
+    "Sur la Sainteté"
+   ],
+   "mudancas": [
+    "«1er  NOVEMBRE» → «1er NOVEMBRE»: um só espaço, como em 1883.",
+    "sai «(PREMIER SERMON)», acréscimo de 1893 que 1883 não imprime (V4; como v10 e v45)."
+   ],
+   "decisao": "V4",
+   "recorte": {
+    "pagina_pdf": 143,
+    "regiao": "topo da página, do começo do cabeçalho até a epígrafe"
+   }
+  },
+  {
+   "codigo": "v72",
+   "pagina_1883_pdf": 157,
+   "pagina_1883_impressa": 149,
+   "linhas_1883": [
+    "DEUXIÈME SERMON",
+    "POUR LA",
+    "FÊTE DE TOUS LES SAINTS.",
+    "Sur le culte des Saints et des saintes Images."
+   ],
+   "observacao_1883": "«POUR LA» em linha própria, em corpo menor",
+   "cabecalho_antes": [
+    "DEUXIÈME SERMON",
+    "POUR LA",
+    "FÊTE DE TOUS LES SAINTS",
+    "Sur le culte des Saints et des saintes Images"
+   ],
+   "cabecalho_depois": [
+    "DEUXIÈME SERMON",
+    "POUR LA",
+    "FÊTE DE TOUS LES SAINTS",
+    "Sur le culte des Saints et des saintes Images"
+   ],
+   "mudancas": [],
+   "decisao": "V4: já igual a 1883 (nas convenções do projeto); sem mudança",
+   "recorte": {
+    "pagina_pdf": 157,
+    "regiao": "topo da página, do começo do cabeçalho até a epígrafe"
+   }
+  },
+  {
+   "codigo": "v73",
+   "pagina_1883_pdf": 171,
+   "pagina_1883_impressa": 163,
+   "linhas_1883": [
+    "2 NOVEMBRE.",
+    "COMMÉMORATION DES MORTS."
+   ],
+   "observacao_1883": "sem «(PREMIER SERMON)»",
+   "cabecalho_antes": [
+    "2 NOVEMBRE",
+    "COMMÉMORATION DES MORTS",
+    "(PREMIER SERMON)"
+   ],
+   "cabecalho_depois": [
+    "2 NOVEMBRE",
+    "COMMÉMORATION DES MORTS"
+   ],
+   "mudancas": [
+    "sai «(PREMIER SERMON)», acréscimo de 1893 que 1883 não imprime (V4)."
+   ],
+   "decisao": "V4",
+   "recorte": {
+    "pagina_pdf": 171,
+    "regiao": "topo da página, do começo do cabeçalho até a epígrafe"
+   }
+  },
+  {
+   "codigo": "v74",
+   "pagina_1883_pdf": 191,
+   "pagina_1883_impressa": 183,
+   "linhas_1883": [
+    "AUTRE SERMON",
+    "POUR LE JOUR DES MORTS."
+   ],
+   "cabecalho_antes": [
+    "AUTRE SERMON",
+    "POUR LE JOUR DES MORTS"
+   ],
+   "cabecalho_depois": [
+    "AUTRE SERMON",
+    "POUR LE JOUR DES MORTS"
+   ],
+   "mudancas": [],
+   "decisao": "V4: já igual a 1883 (nas convenções do projeto); sem mudança",
+   "recorte": {
+    "pagina_pdf": 191,
+    "regiao": "topo da página, do começo do cabeçalho até a epígrafe"
+   }
+  },
+  {
+   "codigo": "v75",
+   "pagina_1883_pdf": 203,
+   "pagina_1883_impressa": 195,
+   "linhas_1883": [
+    "SERMON",
+    "POUR LA FÊTE DU SAINT PATRON."
+   ],
+   "cabecalho_antes": [
+    "SERMON",
+    "POUR LA FÊTE DU SAINT PATRON"
+   ],
+   "cabecalho_depois": [
+    "SERMON",
+    "POUR LA FÊTE DU SAINT PATRON"
+   ],
+   "mudancas": [],
+   "decisao": "V4: já igual a 1883 (nas convenções do projeto); sem mudança",
+   "recorte": {
+    "pagina_pdf": 203,
+    "regiao": "topo da página, do começo do cabeçalho até a epígrafe"
+   }
+  },
+  {
+   "codigo": "v76",
+   "pagina_1883_pdf": 223,
+   "pagina_1883_impressa": 215,
+   "linhas_1883": [
+    "SERMON",
+    "POUR",
+    "LA FÊTE DE LA DÉDICACE.",
+    "Du respect que l’on doit avoir dans les églises."
+   ],
+   "observacao_1883": "«POUR» em linha própria, em corpo menor, como «POUR LA» em v72",
+   "cabecalho_antes": [
+    "SERMON",
+    "POUR LA FÊTE DE LA DÉDICACE",
+    "Du respect que l’on doit avoir dans les églises"
+   ],
+   "cabecalho_depois": [
+    "SERMON",
+    "POUR",
+    "LA FÊTE DE LA DÉDICACE",
+    "Du respect que l’on doit avoir dans les églises"
+   ],
+   "mudancas": [
+    "«POUR LA FÊTE DE LA DÉDICACE» → «POUR» / «LA FÊTE DE LA DÉDICACE»: as linhas de 1883, que imprime «POUR» em linha própria e corpo menor; o mesmo que o texto de trabalho já faz em v72 («POUR LA» / «FÊTE DE TOUS LES SAINTS»). Palavras e ordem não mudam."
+   ],
+   "decisao": "V4",
+   "recorte": {
+    "pagina_pdf": 223,
+    "regiao": "topo da página, do começo do cabeçalho até a epígrafe"
+   }
+  },
+  {
+   "codigo": "v77",
+   "pagina_1883_pdf": 243,
+   "pagina_1883_impressa": 235,
+   "linhas_1883": [
+    "SUR LA RELIGION."
+   ],
+   "observacao_1883": "sem «SERMON»: o cabeçalho de 1883 é só «SUR LA RELIGION.» (topo da página conferido; a página anterior é o fim de v76)",
+   "cabecalho_antes": [
+    "SERMON",
+    "SUR LA RELIGION"
+   ],
+   "cabecalho_depois": [
+    "SUR LA RELIGION"
+   ],
+   "mudancas": [
+    "sai «SERMON»: 1883 não imprime esta linha; o cabeçalho de 1883 é só «SUR LA RELIGION.» (V4)."
+   ],
+   "decisao": "V4",
+   "recorte": {
+    "pagina_pdf": 243,
+    "regiao": "topo da página, do começo do cabeçalho até a epígrafe"
+   }
+  },
+  {
+   "codigo": "v78",
+   "pagina_1883_pdf": 257,
+   "pagina_1883_impressa": 249,
+   "linhas_1883": [
+    "SERMON",
+    "SUR LA CONFIRMATION.",
+    "Dispositions qu’il faut avoir pour recevoir",
+    "ce sacrement."
+   ],
+   "observacao_1883": "o título em negrito ocupa duas linhas do mesmo corpo (quebra de linha)",
+   "cabecalho_antes": [
+    "SERMON",
+    "SUR LA CONFIRMATION",
+    "Dispositions qu’il faut avoir pour recevoir ce",
+    "sacrement."
+   ],
+   "cabecalho_depois": [
+    "SERMON",
+    "SUR LA CONFIRMATION",
+    "Dispositions qu’il faut avoir pour recevoir ce sacrement"
+   ],
+   "mudancas": [
+    "«Dispositions qu’il faut avoir pour recevoir ce» / «sacrement.» → uma linha, «Dispositions qu’il faut avoir pour recevoir ce sacrement»: o título é uma só linha de cabeçalho, partida em 1883 só pela largura da página (como v10 no tomo 1), e sem o ponto final."
+   ],
+   "decisao": "V4",
+   "recorte": {
+    "pagina_pdf": 257,
+    "regiao": "topo da página, do começo do cabeçalho até a epígrafe"
+   }
+  },
+  {
+   "codigo": "v79",
+   "pagina_1883_pdf": 273,
+   "pagina_1883_impressa": 265,
+   "linhas_1883": [
+    "SERMON",
+    "SUR L’EXTRÊME-ONCTION."
+   ],
+   "cabecalho_antes": [
+    "SERMON",
+    "SUR L’EXTRÊME-ONCTION"
+   ],
+   "cabecalho_depois": [
+    "SERMON",
+    "SUR L’EXTRÊME-ONCTION"
+   ],
+   "mudancas": [],
+   "decisao": "V4: já igual a 1883 (nas convenções do projeto); sem mudança",
+   "recorte": {
+    "pagina_pdf": 273,
+    "regiao": "topo da página, do começo do cabeçalho até a epígrafe"
+   }
+  }
+ ]
+}

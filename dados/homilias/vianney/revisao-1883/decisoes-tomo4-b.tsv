@@ -1,0 +1,136 @@
+# Etapa 1C2, tarefa 1C2-05 (segunda passada do tomo 4), fase de conferência e decisão: uma decisão por item, conferida na imagem da página de 1883 (autorização do responsável de 13/12/2026)
+# escopo: 123 itens do levantamento (levantamento-tomo4.json): 88 palavras da passada b (87 trocas curtas e v76-b016, reservado à 1C2-07), 21 acentos que distinguem palavras ou formas e 14 palavras juntas ou separadas
+# fora do escopo: a pontuação (V13), os hífens de palavras compostas, a ortografia e os itens de ruído do levantamento (V18)
+# critérios: palavras seguem 1883 (V11); erro evidente de 1883 no próprio sintagma → mantida a forma correta do texto (V5); outra grafia da mesma palavra → mantida (V11: particularidades ortográficas não se restauram)
+# «p.» = página do PDF de 1883; a página impressa e o recorte de cada item estão em conferencia-tomo4-b.json
+# a aplicação é uma fase separada, que depende de autorização específica; até lá o texto de trabalho não muda
+# atualização de 13/12/2026 (autorização da aplicação): v66-b008 passou de pendência (D) a S, por decisão do responsável; as outras 122 decisões não mudaram
+# id	acao	arg1	arg2	arg3	(A=leitura de 1883; T=texto tirado da imagem; S=trocar arg1 por arg2, motivo em arg3; H=tirar o hífen interno; M=manter, motivo em arg1; X=junto com outro item; R=remetido à tarefa arg1, motivo em arg2; D=dúvida, motivo em arg1)
+# palavras da passada b (88: 87 trocas curtas e v76-b016, reservado à 1C2-07)
+v64-b001	A
+v64-b002	A
+v64-b003	A
+v64-b004	M	1883 (p. 13) imprime «que je te donnes» (erro tipográfico evidente: «je … donnes»); mantido «donne» (decisão V5)
+v64-b005	A
+v64-b006	T	démons,	1883 (p. 24) imprime «à qui les démons faisaient», sem vírgula; muda só a palavra («démon» → «démons»). A vírgula do texto de trabalho fica: é pontuação, tratada na passada própria (V13).
+v64-b007	T	moyens:	1883 (p. 24) imprime «de quels moyens se servait-il», sem dois-pontos; muda só a palavra («moyen» → «moyens»). Os dois-pontos do texto de trabalho ficam: é pontuação, tratada na passada própria (V13).
+v65-b001	A
+v65-b002	A
+v65-b003	A
+v65-b004	A
+v66-b001	M	1883 (p. 50) imprime «par une vie toute païenne»; o OCR 1 leu «vin»
+v66-b002	A
+v66-b003	A
+v66-b004	A
+v66-b005	A
+v66-b006	A
+v66-b007	A
+# v66-b008: na conferência, pendência (D) – «1883 (p. 65) imprime «ne l’avaient pas chassé. « Vous»; o texto tem «ne les avaient pas chassés. “ Vous». O item cobre só «chassés»: aplicado sozinho daria «ne les avaient pas chassé», que não é nem 1883 nem o texto de trabalho. A diferença «les» × «l’» não está entre os itens do levantamento. Proposta para a decisão do responsável: trocar o trecho inteiro «ne les avaient pas chassés.» por «ne l’avaient pas chassé.», mantendo a aspa “ da convenção do texto»
+# decisão do responsável de 13/12/2026, na autorização da aplicação: trocar o trecho inteiro por «ne l’avaient pas chassé.», preservando a aspa
+v66-b008	S	ne les avaient pas chassés.	ne l’avaient pas chassé.	1883 (p. 65) imprime «ne l’avaient pas chassé.»; trecho inteiro trocado por decisão do responsável (13/12/2026), para não juntar formas de 1883 e do texto; a aspa “ do texto fica
+v66-b009	A
+v67-b002	A
+v67-b004	A
+v67-b005	A
+v67-b006	A
+v68-b001	M	1883 (p. 94) imprime «Oui,»; o OCR 1 leu «Qui,»
+v68-b002	A
+v68-b003	A
+v68-b004	A
+v68-b005	A
+v69-b001	A
+v69-b002	M	1883 (p. 106) imprime «atti-/rent», palavra partida no fim da linha; os OCR leram «attira ni»
+v69-b003	A
+v69-b004	M	1883 (p. 110) imprime «que l’on fait»; os OCR leram «fuit»
+v69-b006	A
+v69-b007	A
+v70-b001	A
+v70-b002	M	1883 (p. 132) imprime «moi-même qui portait» (erro tipográfico evidente: «moi … qui portait»); mantido «portais» (decisão V5)
+v70-b003	A
+v70-b004	A
+v70-b005	A
+v70-b006	A
+v70-b007	A
+v71-b001	A
+v71-b002	M	1883 (p. 151) imprime «que le saints» (erro tipográfico evidente); mantido «les» (decisão V5)
+v72-b001	A
+v72-b002	A
+v72-b003	A
+v73-b002	A
+v73-b003	M	1883 (p. 178) imprime «n’avait pas suffit» (erro tipográfico evidente: particípio «suffi»); mantido «suffi» (decisão V5)
+v73-b006	A
+v73-b007	A
+v74-b001	A
+v74-b002	A
+v74-b003	A
+v74-b004	A
+v74-b005	A
+v75-b001	M	1883 (p. 214) imprime «votre pasteur fait son devoir»; os OCR leram «fuit»
+v75-b002	A
+v76-b001	A
+v76-b002	M	1883 (p. 224) imprime «en ce jour qui t’es donné» (erro tipográfico evidente: o sujeito é «qui», «ce jour»); mantido «t’est» (decisão V5)
+v76-b003	T	tes besoins, écouter	1883 (p. 226) imprime «lui exposer tes besoins, écouter ses divines paroles»; a proposta do OCR («les besoins, écouler») estava errada, e o texto foi tirado da imagem: muda só «besoin» → «besoins».
+v76-b004	A
+v76-b005	A
+v76-b006	A
+v76-b007	T	paroles : “	1883 (p. 227) imprime «ces paroles : « Où allez-vous»; muda só «parles» → «paroles». A aspa fica “, a convenção do texto de trabalho (a proposta do OCR trazia «).
+v76-b008	A
+v76-b009	A
+v76-b010	A
+v76-b011	A
+v76-b012	M	1883 (p. 233) imprime «au tribunal de Dieu, il nous seront montrés»: erro evidente de número no próprio sintagma («il … seront montrés»); mantida a forma correta do texto, «ils» (decisão V5)
+v76-b013	M	1883 (p. 235) imprime «qu’il paye,»; «paie» e «paye» são duas grafias da mesma forma verbal: diferença ortográfica, fora desta passada (V11: a revisão ortográfica fica separada). A proposta do OCR («payé») estava errada
+v76-b014	A
+v76-b015	A
+v76-b016	R	1C2-07	1883 (p. 239) imprime «la parole (divine), ô qu’elle est belle»; o texto tem «oh !». Item reservado à 1C2-07 (divergência de v76 adiada na V11); a imagem confirma a leitura «ô».
+v76-b017	A
+v77-b001	M	1883 (p. 245) imprime «Si cela était nécessaire, je vous en citerai»: erro evidente no próprio período (si + imperfeito pede o condicional); mantida a forma correta do texto, «citerais» (decisão V5)
+v77-b002	A
+v77-b003	A
+v77-b004	A
+v77-b005	A
+v78-b001	A
+v78-b002	A
+v78-b003	M	1883 (p. 261) imprime «qu’une fois.», como o texto: leitura errada dos OCR («rois.», «lois.»)
+v78-b004	M	1883 (p. 266) imprime «donc dire, en quel bourbier», como o texto: alinhamento errado do OCR («on que !»)
+v78-b005	A
+v79-b001	M	1883 (pp. 274-275) imprime «mala-/dies,» partido entre a linha e a página seguinte: a palavra é «maladies,», como o texto; os OCR leram errado («main- dies»)
+v79-b002	A
+v79-b003	A
+# acentos que distinguem palavras ou formas (21)
+v65-a002	A
+v65-a003	A
+v65-a004	M	1883 (p. 38) imprime «A peine», sem acento na maiúscula, como o texto
+v65-a005	M	1883 (p. 43) imprime «fît», com circunflexo (visto em zoom alto); os OCR leram «fit»
+v65-a006	M	1883 (p. 46) imprime «eût», com circunflexo (visto em zoom alto); o OCR 1 leu «eut»
+v66-a002	M	1883 (p. 54) imprime «jusqu’à ce qu’il eut rendu», sem circunflexo (visto em zoom alto): «jusqu’à ce que» pede o subjuntivo «eût»; erro evidente, mantida a forma correta do texto (decisão V5; mesmo critério de v69-a002 e v79-a001)
+v67-a002	M	1883 (p. 75) imprime «l’obtînt», com circunflexo (visto em zoom alto); os OCR leram «obtint»
+v69-a002	M	1883 (p. 118) imprime «quoiqu’il se rendit», sem circunflexo (visto em zoom alto: o i tem ponto): «quoique» pede o subjuntivo «rendît»; erro evidente, mantida a forma correta do texto (decisão V5; mesmo critério de v66-a002 e v79-a001)
+v70-a002	A
+v71-a002	A
+v73-a002	M	1883 (p. 174) imprime «qu’elle fît», com circunflexo (visto em zoom alto); os OCR leram «fit»
+v73-a004	A
+v73-a005	M	1883 (p. 187) imprime «A mesure», sem acento na maiúscula, como o texto
+v74-a001	M	1883 (p. 194) imprime «celui-là même a qui» (erro tipográfico evidente: falta o acento de «à»); mantido «à» (decisão V5)
+v76-a001	A
+v76-a002	M	1883 (p. 229) imprime «ces temps heureux ou les chrétiens» (erro tipográfico evidente: falta o acento do relativo «où», visto em zoom alto); mantido «où» (decisão V5)
+v76-a005	M	1883 (p. 233) imprime «étendu sûr cette croix» (erro tipográfico evidente: a preposição é «sur»; circunflexo visto em zoom alto); mantido «sur» (decisão V5)
+v77-a001	A
+v78-a001	M	1883 (p. 266) imprime «A la moindre maladie», maiúscula sem acento (ampliação): o texto já concorda; a proposta do OCR («À») não corresponde à imagem
+v79-a001	M	1883 (p. 286) imprime «Ce n’est pas qu’il eut besoin», sem circunflexo (ampliação): erro evidente, porque «ce n’est pas que» pede o subjuntivo «eût»; mantida a forma correta do texto (decisão V5)
+v79-a002	A
+# palavras juntas ou separadas (14)
+v68-h005	A
+v68-h006	M	1883 (p. 98) imprime «obtenue. Par ce miracle», em duas palavras, como o texto: o OCR as colou («Parce»)
+v69-h010	M	1883 (p. 115) imprime «que par tous ses sermons», como o texto: o OCR colou as palavras («tousses»)
+v72-h008	M	1883 (p. 160) imprime «qui voulait la ramener à Dieu», como o texto: o OCR colou as palavras («ramènera»)
+v72-h013	A
+v73-h010	M	1883 (p. 171) imprime «suis-je monté en chaire», como o texto: o OCR colou as palavras («jemonté»)
+v73-h015	M	1883 (p. 184) imprime «le chemin de la croix», em duas palavras, como o texto: os dois OCR leram «delà» por causa do espaço estreito
+v74-h006	M	1883 (p. 193) imprime «où seraient donc les élus ?», em palavras separadas (espaço estreito), como o texto: o OCR as colou
+v75-h006	M	1883 (p. 208) imprime «dit le Seigneur par le prophète», como o texto: o OCR colou as palavras («parle»)
+v75-h009	A
+v76-h005	M	1883 (p. 235) imprime «Que dis-je ?», como o texto: o OCR colou as palavras («Quedis»)
+v77-h011	M	1883 (p. 247) imprime «jusqu’au près du malade»: «au près» é outra grafia da mesma palavra «auprès», sem mudança de sentido; mantida a grafia do texto (V11: particularidades ortográficas não são restauradas)
+v79-h010	A
+v79-h012	M	1883 (p. 283) imprime «le prêtre de la paroisse», como o texto: o OCR colou as palavras («delà»)

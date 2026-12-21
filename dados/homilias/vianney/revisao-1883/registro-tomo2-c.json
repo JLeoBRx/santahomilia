@@ -1,0 +1,136 @@
+{
+ "_leia": [
+  "Revisão do texto francês pela edição de 1883 (edição de referência), tomo 2.",
+  "Cada item é uma diferença achada na conferência do texto de trabalho (transcrição da edição de 1893) com a digitalização de 1883, conferida na imagem da página.",
+  "acao: A = leitura de 1883 aplicada; T = leitura de 1883 tirada da imagem (o OCR errou); S = trecho trocado pela leitura de 1883 com a pontuação de 1883; M = mantido (o texto de trabalho já está de acordo com 1883; a diferença é erro do OCR); X = resolvido junto com outro item; D = em dúvida (mantido até decisão).",
+  "\"antes\" é a leitura do texto de trabalho (1893): quando foi trocada, fica aqui como variante. \"ocr\" é o que o OCR leu em 1883. \"paginas_1883_pdf\" são as páginas do PDF de 1883."
+ ],
+ "itens": [
+  {
+   "id": "v30-c008",
+   "codigo": "v30",
+   "bloco": "@paragrafo 10",
+   "tipo": "correção",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    155
+   ],
+   "antes": "tous les chrétiens y allaient\n\n@paragrafo 11\nl’offre seul, sans qu’il soit besoin du concours des assistants.\n\n@paragrafo 12\n3° Les fidèles, en effet, ne sont pas vraiment, strictement, les ministres du sacrifice.\n\n@paragrafo 13\nSi quelquefois ils sont appelés ministres offrant le saint sacrifice, c’est dans un sens large, ils ne l’offrent point par eux-mêmes, mais par le ministère du prêtre. Et voici comment ils y concourent :\n\n@paragrafo 14\n1° D’une façon générale, comme membres de l’Église qui députe le prêtre pour offrir le sacrifice en son nom ; 2° d’une façon spéciale, lorsque les fidèles assistant à la messe, s’unissent d’intention au prêtre pour offrir à Dieu ce sacrifice ; 3° d’une façon très spéciale, lorsqu’ils concourent d’une manière plus prochaine au sacrifice, soit en servant le prêtre à l’autel, soit en donnant des aumônes pour faire célébrer des messes.\n\n@paragrafo 15\nà jeûn[^4]",
+   "depois": "tous les chrétiens y allaient à jeûn[^4]",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: o texto que estava entre os dois pedaços é a continuação da nota 2 (nota da edição de 1883), que a extração pôs no corpo; volta para a nota (v30-c009)"
+  },
+  {
+   "id": "v30-c009",
+   "codigo": "v30",
+   "bloco": "@nota 2",
+   "tipo": "correção",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    476
+   ],
+   "antes": "qui lui sont personnels. Il",
+   "depois": "qui lui sont personnels. Il l’offre seul, sans qu’il soit besoin du concours des assistants. 3° Les fidèles, en effet, ne sont pas vraiment, strictement, les ministres du sacrifice. Si quelquefois ils sont appelés ministres offrant le saint sacrifice, c’est dans un sens large, ils ne l’offrent point par eux-mêmes, mais par le ministère du prêtre. Et voici comment ils y concourent : 1° D’une façon générale, comme membres de l’Église qui députe le prêtre pour offrir le sacrifice en son nom ; 2° d’une façon spéciale, lorsque les fidèles assistant à la messe, s’unissent d’intention au prêtre pour offrir à Dieu ce sacrifice ; 3° d’une façon très spéciale, lorsqu’ils concourent d’une manière plus prochaine au sacrifice, soit en servant le prêtre à l’autel, soit en donnant des aumônes pour faire célébrer des messes.",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: continuação da nota 2, tirada do corpo do sermão (v30-c008)"
+  },
+  {
+   "id": "v34-c001",
+   "codigo": "v34",
+   "bloco": "@paragrafo 25",
+   "tipo": "correção",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    246
+   ],
+   "antes": "3° Si, maintenant, vous me demandez",
+   "depois": "4° Si, maintenant, vous me demandez",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: numeração de 1883"
+  },
+  {
+   "id": "v34-c002",
+   "codigo": "v34",
+   "bloco": "@paragrafo 18",
+   "tipo": "correção",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    241
+   ],
+   "antes": "3° On blasphème, lorsqu’on attribue",
+   "depois": "3° L’on blasphème lorsqu’on attribue",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: leitura de 1883"
+  },
+  {
+   "id": "v34-c003",
+   "codigo": "v34",
+   "bloco": "@paragrafo 18",
+   "tipo": "correção",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    241
+   ],
+   "antes": "4° On blasphème, en disant",
+   "depois": "4° L’on blasphème, en disant",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: leitura de 1883"
+  },
+  {
+   "id": "v36-c004",
+   "codigo": "v36",
+   "bloco": "@paragrafo 3",
+   "tipo": "correção",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    274
+   ],
+   "antes": "Si vous me demandez, M.F., pourquoi est-ce",
+   "depois": "I. Si vous me demandez, M.F., pourquoi est-ce",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: numeração de 1883"
+  },
+  {
+   "id": "v36-c005",
+   "codigo": "v36",
+   "bloco": "@paragrafo 4",
+   "tipo": "correção",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    274
+   ],
+   "antes": "Nous disons d’abord qu’un chrétien qui veut travailler\n\n@paragrafo 5\nsincèrement",
+   "depois": "Nous disons, 1° qu’un chrétien qui veut travailler sincèrement",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: leitura de 1883; o parágrafo estava partido na virada de página"
+  },
+  {
+   "id": "v36-c006",
+   "codigo": "v36",
+   "bloco": "@paragrafo 6",
+   "tipo": "correção",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    275
+   ],
+   "antes": "pour le ciel. Je dis que pour qu’une action",
+   "depois": "pour le ciel. Je dis, 1° que pour qu’une action",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: leitura de 1883"
+  },
+  {
+   "id": "v36-c007",
+   "codigo": "v36",
+   "bloco": "@paragrafo 7",
+   "tipo": "correção",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    275
+   ],
+   "antes": "I. – Nous avons dit qu’il faut qu’elle soit intérieure",
+   "depois": "Nous avons dit qu’il faut qu’elle soit intérieure",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: 1883 não numera aqui"
+  }
+ ]
+}

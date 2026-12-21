@@ -1,0 +1,122 @@
+{
+ "_leia": [
+  "Revisão do texto francês pela edição de 1883 (edição de referência), tomo 4.",
+  "Cada item é uma diferença achada na conferência do texto de trabalho (transcrição da edição de 1893) com a digitalização de 1883, conferida na imagem da página.",
+  "acao: A = leitura de 1883 aplicada; T = leitura de 1883 tirada da imagem (o OCR errou); S = trecho trocado pela leitura de 1883 com a pontuação de 1883; M = mantido (o texto de trabalho já está de acordo com 1883; a diferença é erro do OCR); X = resolvido junto com outro item; D = em dúvida (mantido até decisão); H = hífen interno tirado (resto de quebra de linha, conferido na imagem de 1883); R = remetido a outra tarefa da etapa (mantido até lá).",
+  "\"antes\" é a leitura do texto de trabalho (1893): quando foi trocada, fica aqui como variante. \"ocr\" é o que o OCR leu em 1883. \"paginas_1883_pdf\" são as páginas do PDF de 1883."
+ ],
+ "itens": [
+  {
+   "id": "v64-f001",
+   "codigo": "v64",
+   "bloco": "@paragrafo 6",
+   "tipo": "correção",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    16
+   ],
+   "antes": "Sauveur ?... 0 mon Dieu !",
+   "depois": "Sauveur ?... O mon Dieu !",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: 1883 imprime «Sauveur?... O mon Dieu!» (p. 8): a letra O, não o algarismo zero; a pontuação e o espaçamento do texto de trabalho ficam (V11, V13)"
+  },
+  {
+   "id": "v64-f002",
+   "codigo": "v64",
+   "bloco": "@paragrafo 7",
+   "tipo": "correção",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    17
+   ],
+   "antes": "péché ? 0 mon Dieu,",
+   "depois": "péché ? O mon Dieu,",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: 1883 imprime «péché? O mon Dieu,» (p. 9): a letra O, não o algarismo zero"
+  },
+  {
+   "id": "v64-f003",
+   "codigo": "v64",
+   "bloco": "@paragrafo 13",
+   "tipo": "correção",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    24
+   ],
+   "antes": "toute 1a cour",
+   "depois": "toute la cour",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: 1883 imprime «réjouit toute la cour céleste» (p. 16): «la», não «1a»"
+  },
+  {
+   "id": "v65-f001",
+   "codigo": "v65",
+   "bloco": "@paragrafo 16",
+   "tipo": "correção",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    45
+   ],
+   "antes": "a tracé 1e chemin",
+   "depois": "a tracé le chemin",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: 1883 imprime «Jésus-Christ a tracé le chemin du ciel» (p. 37): «le», não «1e»"
+  },
+  {
+   "id": "v69-f001",
+   "codigo": "v69",
+   "bloco": "@paragrafo 16",
+   "tipo": "correção",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    119
+   ],
+   "antes": "découpée ! 0 mon Dieu,",
+   "depois": "découpée ! O mon Dieu,",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: 1883 imprime «chair découpée! O mon Dieu,» (p. 111): a letra O, não o algarismo zero"
+  },
+  {
+   "id": "v73-f001",
+   "codigo": "v73",
+   "bloco": "@paragrafo 4",
+   "tipo": "correção",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    175
+   ],
+   "antes": "“ 0 mon Dieu, s’écrie",
+   "depois": "“ O mon Dieu, s’écrie",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: 1883 imprime «« O mon Dieu, s’écrie le Roi-prophète» (p. 167): a letra O, não o algarismo zero; a aspa “ é a convenção do texto de trabalho"
+  },
+  {
+   "id": "v73-f002",
+   "codigo": "v73",
+   "bloco": "@paragrafo 15",
+   "tipo": "correção",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    186
+   ],
+   "antes": "Fils. 0 Père éternel",
+   "depois": "Fils. O Père éternel",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: 1883 imprime «Fils. O Père éternel!» (p. 178): a letra O, não o algarismo zero"
+  },
+  {
+   "id": "v75-f001",
+   "codigo": "v75",
+   "bloco": "@paragrafo 8",
+   "tipo": "correção",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    211
+   ],
+   "antes": "comme i1 l’a fait",
+   "depois": "comme il l’a fait",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: 1883 imprime «comme il l’a fait lui-même» (p. 203): «il», não «i1»"
+  }
+ ]
+}

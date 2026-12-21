@@ -1,0 +1,5309 @@
+{
+ "_leia": [
+  "Revisão do texto francês pela edição de 1883 (edição de referência), tomo 2.",
+  "Cada item é uma diferença achada na conferência do texto de trabalho (transcrição da edição de 1893) com a digitalização de 1883, conferida na imagem da página.",
+  "acao: A = leitura de 1883 aplicada; T = leitura de 1883 tirada da imagem (o OCR errou); S = trecho trocado pela leitura de 1883 com a pontuação de 1883; M = mantido (o texto de trabalho já está de acordo com 1883; a diferença é erro do OCR); X = resolvido junto com outro item; D = em dúvida (mantido até decisão).",
+  "\"antes\" é a leitura do texto de trabalho (1893): quando foi trocada, fica aqui como variante. \"ocr\" é o que o OCR leu em 1883. \"paginas_1883_pdf\" são as páginas do PDF de 1883."
+ ],
+ "itens": [
+  {
+   "id": "v23-001",
+   "codigo": "v23",
+   "bloco": "@paragrafo 1",
+   "tipo": "trecho-divergente",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    9
+   ],
+   "antes": "Oui, M.F., le voilà arrivé et passé ce temps",
+   "depois": "Oui, M.F., le voilà arrivé et passé ce temps",
+   "ocr": "ÉaLD",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): letra capitular; o texto de trabalho está de acordo com 1883"
+  },
+  {
+   "id": "v23-002",
+   "codigo": "v23",
+   "bloco": "@paragrafo 1",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    10
+   ],
+   "antes": "",
+   "depois": "qui est",
+   "ocr": "qui est",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v23-003",
+   "codigo": "v23",
+   "bloco": "@paragrafo 2",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    11
+   ],
+   "antes": "serai pas le",
+   "depois": "le serai pas",
+   "ocr": "le serai pas",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v23-004",
+   "codigo": "v23",
+   "bloco": "@paragrafo 2",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    11
+   ],
+   "antes": "M.F.,",
+   "depois": "mon frère,",
+   "ocr": "mon frère,",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v23-005",
+   "codigo": "v23",
+   "bloco": "@paragrafo 2",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    12
+   ],
+   "antes": "à",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v23-006",
+   "codigo": "v23",
+   "bloco": "@paragrafo 3",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    12
+   ],
+   "antes": "qui est cependant",
+   "depois": "et qui est",
+   "ocr": "et qui est",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v23-007",
+   "codigo": "v23",
+   "bloco": "@paragrafo 4",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    13
+   ],
+   "antes": "au prêtre des choses",
+   "depois": "des choses au prêtre",
+   "ocr": "des choses au prêtre",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v23-008",
+   "codigo": "v23",
+   "bloco": "@paragrafo 4",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    13
+   ],
+   "antes": "nous",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v23-009",
+   "codigo": "v23",
+   "bloco": "@paragrafo 4",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    13
+   ],
+   "antes": "d’être",
+   "depois": "d’avoir",
+   "ocr": "d'avoir",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v23-010",
+   "codigo": "v23",
+   "bloco": "@paragrafo 4",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    13,
+    14
+   ],
+   "antes": "se",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v23-011",
+   "codigo": "v23",
+   "bloco": "@paragrafo 6",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    17
+   ],
+   "antes": "à",
+   "depois": "que, de",
+   "ocr": "que, de",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v23-012",
+   "codigo": "v23",
+   "bloco": "@paragrafo 6",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    17
+   ],
+   "antes": "qu’ils",
+   "depois": "ils",
+   "ocr": "ils",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v23-013",
+   "codigo": "v23",
+   "bloco": "@paragrafo 6",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    17
+   ],
+   "antes": "si Dieu",
+   "depois": "s’il",
+   "ocr": "s'il",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v23-014",
+   "codigo": "v23",
+   "bloco": "@paragrafo 6",
+   "tipo": "variante",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    18
+   ],
+   "antes": "de mauvais désirs ? Cet autre",
+   "depois": "de mauvais désirs de commettre ? Cet autre",
+   "ocr": "de commettre?",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v23-015",
+   "codigo": "v23",
+   "bloco": "@paragrafo 6",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    18
+   ],
+   "antes": "pas",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v23-016",
+   "codigo": "v23",
+   "bloco": "@paragrafo 10",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    21
+   ],
+   "antes": "déjà bien",
+   "depois": "bien déjà",
+   "ocr": "bien déjà",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v23-017",
+   "codigo": "v23",
+   "bloco": "@paragrafo 11",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    23
+   ],
+   "antes": "et",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v23-018",
+   "codigo": "v23",
+   "bloco": "@paragrafo 11",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    23
+   ],
+   "antes": "d’elle-même,",
+   "depois": "d’elle,",
+   "ocr": "d'elle,",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v24-001",
+   "codigo": "v24",
+   "bloco": "@paragrafo 1",
+   "tipo": "trecho-divergente",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    25
+   ],
+   "antes": "Celui, nous",
+   "depois": "Celui, nous",
+   "ocr": "QifétfS*' ELUI » n o u s",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): letra capitular; o texto de trabalho está de acordo com 1883"
+  },
+  {
+   "id": "v24-002",
+   "codigo": "v24",
+   "bloco": "@paragrafo 1",
+   "tipo": "variante",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    25
+   ],
+   "antes": "combattra",
+   "depois": "combattra",
+   "ocr": "com- \\W$L battra",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): letra capitular; o texto de trabalho está de acordo com 1883 («combattra»)"
+  },
+  {
+   "id": "v24-003",
+   "codigo": "v24",
+   "bloco": "@paragrafo 1",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    26
+   ],
+   "antes": "péché",
+   "depois": "mal",
+   "ocr": "mal",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v24-004",
+   "codigo": "v24",
+   "bloco": "@paragrafo 1",
+   "tipo": "variante",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    26
+   ],
+   "antes": "J’en trouve cinq principaux qui sont : la fidélité à suivre les mouvements de la grâce de Dieu, la fuite des mauvaises compagnies, la prière, la fréquentation des sacrements et enfin la mortification.",
+   "depois": "J’en trouve trois principaux qui sont la prière, la fuite des mauvaises compagnies, et enfin la fréquentation des sacrements.",
+   "ocr": "trois",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: 1883 enumera três meios; 1893 enumera cinco"
+  },
+  {
+   "id": "v24-005",
+   "codigo": "v24",
+   "bloco": "@paragrafo 1",
+   "tipo": "trecho-divergente",
+   "acao": "X",
+   "paginas_1883_pdf": [
+    26
+   ],
+   "antes": "fidélité à suivre les mouvements de la grâce de Dieu,",
+   "depois": "fidélité à suivre les mouvements de la grâce de Dieu,",
+   "ocr": "prière,",
+   "motivo": "resolvido junto com outro item: v24-004"
+  },
+  {
+   "id": "v24-006",
+   "codigo": "v24",
+   "bloco": "@paragrafo 1",
+   "tipo": "variante",
+   "acao": "X",
+   "paginas_1883_pdf": [
+    26
+   ],
+   "antes": "la prière,",
+   "depois": "la prière,",
+   "ocr": "et enfin",
+   "motivo": "resolvido junto com outro item: v24-004"
+  },
+  {
+   "id": "v24-007",
+   "codigo": "v24",
+   "bloco": "@paragrafo 1",
+   "tipo": "variante",
+   "acao": "X",
+   "paginas_1883_pdf": [
+    26
+   ],
+   "antes": "et enfin la mortification.",
+   "depois": "et enfin la mortification.",
+   "ocr": "",
+   "motivo": "resolvido junto com outro item: v24-004"
+  },
+  {
+   "id": "v24-008",
+   "codigo": "v24",
+   "bloco": "@paragrafo 3",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    28
+   ],
+   "antes": "",
+   "depois": "plus",
+   "ocr": "plus",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v24-009",
+   "codigo": "v24",
+   "bloco": "@paragrafo 4",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    29
+   ],
+   "antes": "l’Esprit-Saint",
+   "depois": "l’esprit",
+   "ocr": "l'esprit",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v24-010",
+   "codigo": "v24",
+   "bloco": "@paragrafo 4",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    29
+   ],
+   "antes": "le",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v24-011",
+   "codigo": "v24",
+   "bloco": "@paragrafo 4",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    29
+   ],
+   "antes": "le",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v24-012",
+   "codigo": "v24",
+   "bloco": "@paragrafo 4",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    30
+   ],
+   "antes": "votre",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v24-013",
+   "codigo": "v24",
+   "bloco": "@paragrafo 5",
+   "tipo": "variante",
+   "acao": "X",
+   "paginas_1883_pdf": [
+    31
+   ],
+   "antes": "il",
+   "depois": "il",
+   "ocr": "qui",
+   "motivo": "resolvido junto com outro item: v24-014"
+  },
+  {
+   "id": "v24-014",
+   "codigo": "v24",
+   "bloco": "@paragrafo 5",
+   "tipo": "trecho-divergente",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    31
+   ],
+   "antes": "la terre[^3] ; il semblait être parfaitement assuré de son salut, et cependant, il nous laisse sur ce point dans une grande incertitude.",
+   "depois": "la terre[^3], qui semblait être parfaitement assuré de son salut, et qui, cependant, nous laisse dans une grande incertitude de son salut.",
+   "ocr": "qui, cependant, nous laisse",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v24-015",
+   "codigo": "v24",
+   "bloco": "@paragrafo 5",
+   "tipo": "variante",
+   "acao": "X",
+   "paginas_1883_pdf": [
+    31
+   ],
+   "antes": "",
+   "depois": "",
+   "ocr": "de son salut.",
+   "motivo": "resolvido junto com outro item: v24-014"
+  },
+  {
+   "id": "v24-016",
+   "codigo": "v24",
+   "bloco": "@paragrafo 5",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    32
+   ],
+   "antes": "vous",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v24-017",
+   "codigo": "v24",
+   "bloco": "@paragrafo 5",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    32
+   ],
+   "antes": "comparer",
+   "depois": "considérer",
+   "ocr": "considérer",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v24-018",
+   "codigo": "v24",
+   "bloco": "@paragrafo 5",
+   "tipo": "variante",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    32
+   ],
+   "antes": "",
+   "depois": "",
+   "ocr": "une âme,",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho está de acordo com 1883 («Oui, M.F., une âme»); o alinhamento deslocou a palavra"
+  },
+  {
+   "id": "v24-019",
+   "codigo": "v24",
+   "bloco": "@paragrafo 5",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    32
+   ],
+   "antes": "à",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v24-020",
+   "codigo": "v24",
+   "bloco": "@paragrafo 5",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    32
+   ],
+   "antes": "",
+   "depois": "là",
+   "ocr": "là",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v24-021",
+   "codigo": "v24",
+   "bloco": "@paragrafo 5",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    32
+   ],
+   "antes": "connaissiez,",
+   "depois": "pensiez,",
+   "ocr": "pensiez,",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v24-022",
+   "codigo": "v24",
+   "bloco": "@paragrafo 5",
+   "tipo": "variante-pequena",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    33
+   ],
+   "antes": "Auriez-vous préféré la mort plutôt que de recommettre",
+   "depois": "Auriez-vous plutôt préféré la mort que de recommettre",
+   "ocr": "plutôt",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v24-023",
+   "codigo": "v24",
+   "bloco": "@paragrafo 5",
+   "tipo": "variante-pequena",
+   "acao": "X",
+   "paginas_1883_pdf": [
+    33
+   ],
+   "antes": "plutôt",
+   "depois": "plutôt",
+   "ocr": "",
+   "motivo": "resolvido junto com outro item: v24-022"
+  },
+  {
+   "id": "v24-024",
+   "codigo": "v24",
+   "bloco": "@paragrafo 5",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    33
+   ],
+   "antes": "conduit tant",
+   "depois": "tant conduit",
+   "ocr": "tant conduit",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v24-025",
+   "codigo": "v24",
+   "bloco": "@paragrafo 5",
+   "tipo": "variante",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    33
+   ],
+   "antes": "dont les yeux se troublaient à chaque instant par",
+   "depois": "dont à chaque instant les yeux se troublaient par",
+   "ocr": "à chaque instant",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v24-026",
+   "codigo": "v24",
+   "bloco": "@paragrafo 5",
+   "tipo": "variante",
+   "acao": "X",
+   "paginas_1883_pdf": [
+    33
+   ],
+   "antes": "à chaque instant",
+   "depois": "à chaque instant",
+   "ocr": "",
+   "motivo": "resolvido junto com outro item: v24-025"
+  },
+  {
+   "id": "v24-027",
+   "codigo": "v24",
+   "bloco": "@paragrafo 5",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    33
+   ],
+   "antes": "enfin",
+   "depois": "mais",
+   "ocr": "mais",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v24-028",
+   "codigo": "v24",
+   "bloco": "@paragrafo 6",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    34
+   ],
+   "antes": "disait-elle,",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v24-029",
+   "codigo": "v24",
+   "bloco": "@paragrafo 7",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    35
+   ],
+   "antes": "",
+   "depois": "ne",
+   "ocr": "ne",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v24-030",
+   "codigo": "v24",
+   "bloco": "@paragrafo 8",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    37
+   ],
+   "antes": "presque sans",
+   "depois": "sans presque",
+   "ocr": "sans presque",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v24-031",
+   "codigo": "v24",
+   "bloco": "@paragrafo 9",
+   "tipo": "variante-pequena",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    37
+   ],
+   "antes": "II. – Je dis 2° que vous devez fuir",
+   "depois": "Je dis 1° que vous devez fuir",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: 1883 numera assim (o plano do sermão em 1883 anuncia três meios e o corpo desenvolve cinco; 1893 harmonizou)"
+  },
+  {
+   "id": "v24-032",
+   "codigo": "v24",
+   "bloco": "@paragrafo 9",
+   "tipo": "variante",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    38
+   ],
+   "antes": "aller conter à un homme ce qu’on avait fait ; que tous",
+   "depois": "aller conter ce qu’on avait fait à un homme ; que tous",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v24-033",
+   "codigo": "v24",
+   "bloco": "@paragrafo 9",
+   "tipo": "variante",
+   "acao": "X",
+   "paginas_1883_pdf": [
+    38
+   ],
+   "antes": "",
+   "depois": "",
+   "ocr": "à un homme;",
+   "motivo": "resolvido junto com outro item: v24-032"
+  },
+  {
+   "id": "v24-034",
+   "codigo": "v24",
+   "bloco": "@paragrafo 10",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    39
+   ],
+   "antes": "dira-t-il,",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v24-035",
+   "codigo": "v24",
+   "bloco": "@paragrafo 10",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    39
+   ],
+   "antes": "l’enfer",
+   "depois": "le ciel ;",
+   "ocr": "le ciel;",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v24-036",
+   "codigo": "v24",
+   "bloco": "@paragrafo 11",
+   "tipo": "variante",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    39,
+    40
+   ],
+   "antes": "III. – J’ai dit 3° que la prière",
+   "depois": "II. J’ai dit 2° que la prière",
+   "ocr": "IL",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: numeração de 1883"
+  },
+  {
+   "id": "v24-037",
+   "codigo": "v24",
+   "bloco": "@paragrafo 11",
+   "tipo": "falta-na-transcricao",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    40
+   ],
+   "antes": "",
+   "depois": "de la prière et le pouvoir",
+   "ocr": "de la prière et le pouvoir",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v24-038",
+   "codigo": "v24",
+   "bloco": "@paragrafo 11",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    40
+   ],
+   "antes": "et",
+   "depois": "ou",
+   "ocr": "ou",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v24-039",
+   "codigo": "v24",
+   "bloco": "@paragrafo 11",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    40
+   ],
+   "antes": "",
+   "depois": "nous",
+   "ocr": "nous",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v24-040",
+   "codigo": "v24",
+   "bloco": "@paragrafo 11",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    40
+   ],
+   "antes": "d’affaiblir",
+   "depois": "d’y affaiblir",
+   "ocr": "d'y affaiblir",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v24-041",
+   "codigo": "v24",
+   "bloco": "@paragrafo 12",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    41
+   ],
+   "antes": "",
+   "depois": "et",
+   "ocr": "et",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v24-042",
+   "codigo": "v24",
+   "bloco": "@paragrafo 12",
+   "tipo": "variante",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    42
+   ],
+   "antes": "personne ne le fera pour lui. Il ne quitte",
+   "depois": "personne après lui ne le fera. Il ne quitte",
+   "ocr": "après lui",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v24-043",
+   "codigo": "v24",
+   "bloco": "@paragrafo 12",
+   "tipo": "variante",
+   "acao": "X",
+   "paginas_1883_pdf": [
+    42
+   ],
+   "antes": "pour lui.",
+   "depois": "pour lui.",
+   "ocr": "",
+   "motivo": "resolvido junto com outro item: v24-042"
+  },
+  {
+   "id": "v24-044",
+   "codigo": "v24",
+   "bloco": "@paragrafo 13",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    42
+   ],
+   "antes": "Je dis",
+   "depois": "J’ai dit",
+   "ocr": "J'ai dit",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v24-045",
+   "codigo": "v24",
+   "bloco": "@paragrafo 14",
+   "tipo": "variante",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    42
+   ],
+   "antes": "IV. – En quatrième lieu",
+   "depois": "III. En troisième lieu",
+   "ocr": "III.",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: numeração de 1883"
+  },
+  {
+   "id": "v24-046",
+   "codigo": "v24",
+   "bloco": "@paragrafo 14",
+   "tipo": "variante",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    43
+   ],
+   "antes": "un dragon monté sur un coursier, les yeux étincelants, armé de sa cuirasse, de son sabre et de ses pistolets, en présence",
+   "depois": "un dragon monté sur un coursier, armé de sa cuirasse, de son sabre et de ses pistolets, les yeux étincelants, en présence",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v24-047",
+   "codigo": "v24",
+   "bloco": "@paragrafo 14",
+   "tipo": "variante",
+   "acao": "X",
+   "paginas_1883_pdf": [
+    43
+   ],
+   "antes": "",
+   "depois": "",
+   "ocr": "les yeux étincelants,",
+   "motivo": "resolvido junto com outro item: v24-046"
+  },
+  {
+   "id": "v24-048",
+   "codigo": "v24",
+   "bloco": "@paragrafo 14",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    43
+   ],
+   "antes": "",
+   "depois": "tous",
+   "ocr": "tous",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v24-049",
+   "codigo": "v24",
+   "bloco": "@paragrafo 14",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    43,
+    44
+   ],
+   "antes": "",
+   "depois": "et",
+   "ocr": "et",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v24-050",
+   "codigo": "v24",
+   "bloco": "@paragrafo 14",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    45
+   ],
+   "antes": "ainsi",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v24-051",
+   "codigo": "v24",
+   "bloco": "@paragrafo 15",
+   "tipo": "variante-pequena",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    45
+   ],
+   "antes": "V. – Je dis 5° que pour avoir",
+   "depois": "IV. Je dis que pour avoir",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: numeração de 1883"
+  },
+  {
+   "id": "v24-052",
+   "codigo": "v24",
+   "bloco": "@paragrafo 15",
+   "tipo": "variante",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    45
+   ],
+   "antes": "pour qu’à la fin de chaque repas, nous puissions offrir à Dieu quelque privation. Pour notre sommeil",
+   "depois": "afin qu’à la fin de chaque repas, nous puissions offrir quelque privation à Dieu. Dans notre sommeil",
+   "ocr": "afin",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v24-053",
+   "codigo": "v24",
+   "bloco": "@paragrafo 15",
+   "tipo": "variante",
+   "acao": "X",
+   "paginas_1883_pdf": [
+    45
+   ],
+   "antes": "à Dieu quelque privation. Pour",
+   "depois": "à Dieu quelque privation. Pour",
+   "ocr": "quelque privation à Dieu. Dans",
+   "motivo": "resolvido junto com outro item: v24-052"
+  },
+  {
+   "id": "v24-054",
+   "codigo": "v24",
+   "bloco": "@paragrafo 15",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    46
+   ],
+   "antes": "de",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v24-055",
+   "codigo": "v24",
+   "bloco": "@paragrafo 16",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    46
+   ],
+   "antes": "",
+   "depois": "que",
+   "ocr": "que",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v25-001",
+   "codigo": "v25",
+   "bloco": "@paragrafo 1",
+   "tipo": "trecho-divergente",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    48
+   ],
+   "antes": "les souffrances, la pauvreté, et les mépris",
+   "depois": "la pauvreté, le mépris et les souffrances",
+   "ocr": "la pauvreté, le mépris et les souffrances",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v25-002",
+   "codigo": "v25",
+   "bloco": "@paragrafo 3",
+   "tipo": "falta-na-transcricao",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    49,
+    50
+   ],
+   "antes": "elle me répondra qu’elle est accusée de choses auxquelles elle n’a jamais pensé. Dans un endroit, ce sont de pauvres vieillards rejetés et méprisés de leurs enfants, réduits à mourir de chagrin et de misères. Enfin,",
+   "depois": "elle me répondra qu’elle est accusée de choses auxquelles elle n’a jamais pensé. Enfin,",
+   "ocr": "Dans un autre endroit, ce sont de pauvres vieillards rejetés et mé- prisés de leurs enfants, réduits à mourir de chagrin et de misères.",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: em 1883 a frase dos velhos vem antes («Dans un autre endroit…»); ver v25-003"
+  },
+  {
+   "id": "v25-003",
+   "codigo": "v25",
+   "bloco": "@paragrafo 3",
+   "tipo": "falta-em-1883",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    50
+   ],
+   "antes": "par le chagrin qu’elle éprouve de la part d’un mari brutal et sans religion. Si je me tourne",
+   "depois": "par le chagrin qu’elle éprouve de la part d’un mari brutal et sans religion. Dans un autre endroit, ce sont de pauvres vieillards rejetés et méprisés de leurs enfants, réduits à mourir de chagrin et de misères. Si je me tourne",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: frase deslocada em 1893; volta ao lugar de 1883"
+  },
+  {
+   "id": "v25-004",
+   "codigo": "v25",
+   "bloco": "@paragrafo 4",
+   "tipo": "variante",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    50
+   ],
+   "antes": "II. – Ensuite, je vous dirai que",
+   "depois": "D’abord, je commencerai à vous dire que",
+   "ocr": "D'abord,",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: 1883 não numera esta seção"
+  },
+  {
+   "id": "v25-005",
+   "codigo": "v25",
+   "bloco": "@paragrafo 4",
+   "tipo": "variante",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    50
+   ],
+   "antes": "ou à perdre sur un gibet leur vie languissante, portera",
+   "depois": "ou à perdre leur vie languissante sur un poteau ; portera",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v25-006",
+   "codigo": "v25",
+   "bloco": "@paragrafo 4",
+   "tipo": "variante",
+   "acao": "X",
+   "paginas_1883_pdf": [
+    50
+   ],
+   "antes": "",
+   "depois": "",
+   "ocr": "sur un poteau;",
+   "motivo": "resolvido junto com outro item: v25-005"
+  },
+  {
+   "id": "v25-007",
+   "codigo": "v25",
+   "bloco": "@paragrafo 4",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    50
+   ],
+   "antes": "",
+   "depois": "il",
+   "ocr": "il",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v25-008",
+   "codigo": "v25",
+   "bloco": "@paragrafo 4",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    51
+   ],
+   "antes": "Ainsi,",
+   "depois": "Eh bien !",
+   "ocr": "Eh bien!",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v25-009",
+   "codigo": "v25",
+   "bloco": "@paragrafo 6",
+   "tipo": "variante",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    52
+   ],
+   "antes": "si nous avons reçu avec actions de grâces les biens de sa main bienfaisante, pourquoi",
+   "depois": "si nous avons reçu les biens de sa main bienfaisante avec actions de grâces, pourquoi",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v25-010",
+   "codigo": "v25",
+   "bloco": "@paragrafo 6",
+   "tipo": "variante",
+   "acao": "X",
+   "paginas_1883_pdf": [
+    52
+   ],
+   "antes": "",
+   "depois": "",
+   "ocr": "avec actions de grâces,",
+   "motivo": "resolvido junto com outro item: v25-009"
+  },
+  {
+   "id": "v25-011",
+   "codigo": "v25",
+   "bloco": "@paragrafo 7",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    53
+   ],
+   "antes": "perdre.",
+   "depois": "détruire.",
+   "ocr": "détruire.",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v25-012",
+   "codigo": "v25",
+   "bloco": "@paragrafo 7",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    54
+   ],
+   "antes": "",
+   "depois": "qui",
+   "ocr": "qui",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v25-013",
+   "codigo": "v25",
+   "bloco": "@paragrafo 8",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    54
+   ],
+   "antes": "Hé !",
+   "depois": "Hélas !",
+   "ocr": "Hélas!",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v25-014",
+   "codigo": "v25",
+   "bloco": "@paragrafo 8",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    54
+   ],
+   "antes": "contre",
+   "depois": "avec",
+   "ocr": "avec",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v25-015",
+   "codigo": "v25",
+   "bloco": "@paragrafo 8",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    54
+   ],
+   "antes": "",
+   "depois": "elle",
+   "ocr": "elle",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v25-016",
+   "codigo": "v25",
+   "bloco": "@paragrafo 8",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    54
+   ],
+   "antes": "frères,",
+   "depois": "disciples,",
+   "ocr": "disciples,",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v25-017",
+   "codigo": "v25",
+   "bloco": "@paragrafo 8",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    55
+   ],
+   "antes": "et",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v25-018",
+   "codigo": "v25",
+   "bloco": "@paragrafo 8",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    55
+   ],
+   "antes": "Quoi !",
+   "depois": "Hélas !",
+   "ocr": "Hélas !",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v25-019",
+   "codigo": "v25",
+   "bloco": "@paragrafo 10",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    56
+   ],
+   "antes": "",
+   "depois": "en",
+   "ocr": "en",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v25-020",
+   "codigo": "v25",
+   "bloco": "@paragrafo 10",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    56
+   ],
+   "antes": "me",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v25-021",
+   "codigo": "v25",
+   "bloco": "@paragrafo 11",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    56,
+    57
+   ],
+   "antes": "fait beaucoup",
+   "depois": "beaucoup fait",
+   "ocr": "beaucoup fait",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v25-022",
+   "codigo": "v25",
+   "bloco": "@paragrafo 11",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    57
+   ],
+   "antes": "en ridicule votre dévotion,",
+   "depois": "votre dévotion en ridicule,",
+   "ocr": "votre dévotion en ridicule,",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v25-023",
+   "codigo": "v25",
+   "bloco": "@paragrafo 12",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    57
+   ],
+   "antes": "pour essayer de",
+   "depois": "bien essayer s’il pourra",
+   "ocr": "bien essayer s'il pourra",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v25-024",
+   "codigo": "v25",
+   "bloco": "@paragrafo 13",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    58
+   ],
+   "antes": "en",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v25-025",
+   "codigo": "v25",
+   "bloco": "@paragrafo 15",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    59
+   ],
+   "antes": "que",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v25-026",
+   "codigo": "v25",
+   "bloco": "@paragrafo 16",
+   "tipo": "variante-pequena",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    60
+   ],
+   "antes": "III. – Dites-moi, M.F.",
+   "depois": "Dites-moi, M.F.",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: 1883 não numera esta seção"
+  },
+  {
+   "id": "v25-027",
+   "codigo": "v25",
+   "bloco": "@paragrafo 17",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    61
+   ],
+   "antes": "regardé",
+   "depois": "reconnu",
+   "ocr": "reconnu",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v25-028",
+   "codigo": "v25",
+   "bloco": "@paragrafo 18",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    62
+   ],
+   "antes": "et",
+   "depois": "qui",
+   "ocr": "qui",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v25-029",
+   "codigo": "v25",
+   "bloco": "@paragrafo 19",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    63
+   ],
+   "antes": "de vue le ciel.",
+   "depois": "le ciel de vue.",
+   "ocr": "le ciel de vue.",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v25-030",
+   "codigo": "v25",
+   "bloco": "@paragrafo 20",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    64
+   ],
+   "antes": "régner",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v26-001",
+   "codigo": "v26",
+   "bloco": "@paragrafo 1",
+   "tipo": "variante",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    65
+   ],
+   "antes": "Non,",
+   "depois": "Non,",
+   "ocr": "f ';Y O N ,",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): letra capitular; o texto de trabalho está de acordo com 1883 («Non, M.F.»)"
+  },
+  {
+   "id": "v26-002",
+   "codigo": "v26",
+   "bloco": "@paragrafo 1",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    66
+   ],
+   "antes": "Parfois,",
+   "depois": "Cependant",
+   "ocr": "Cependant",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v26-003",
+   "codigo": "v26",
+   "bloco": "@paragrafo 1",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    66
+   ],
+   "antes": "nous",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v26-004",
+   "codigo": "v26",
+   "bloco": "@paragrafo 3",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    67
+   ],
+   "antes": "",
+   "depois": "ce",
+   "ocr": "ce",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v26-005",
+   "codigo": "v26",
+   "bloco": "@paragrafo 3",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    68
+   ],
+   "antes": "de",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v26-006",
+   "codigo": "v26",
+   "bloco": "@paragrafo 4",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    68
+   ],
+   "antes": "ont",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v26-007",
+   "codigo": "v26",
+   "bloco": "@paragrafo 4",
+   "tipo": "variante",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    68,
+    69
+   ],
+   "antes": "M.F.,",
+   "depois": "M.F.,",
+   "ocr": "Al. F.,",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho está de acordo com 1883 («M.F.,»); o OCR leu mal"
+  },
+  {
+   "id": "v26-008",
+   "codigo": "v26",
+   "bloco": "@paragrafo 4",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    69
+   ],
+   "antes": "sensible.",
+   "depois": "naturelle.",
+   "ocr": "naturelle.",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v26-009",
+   "codigo": "v26",
+   "bloco": "@paragrafo 4",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    69
+   ],
+   "antes": "le bon",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v26-010",
+   "codigo": "v26",
+   "bloco": "@paragrafo 5",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    70
+   ],
+   "antes": "",
+   "depois": "donc",
+   "ocr": "donc",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v26-011",
+   "codigo": "v26",
+   "bloco": "@paragrafo 7",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    71
+   ],
+   "antes": "de prier !",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v26-012",
+   "codigo": "v26",
+   "bloco": "@paragrafo 8",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    72
+   ],
+   "antes": "y",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v26-013",
+   "codigo": "v26",
+   "bloco": "@paragrafo 9",
+   "tipo": "variante",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    73
+   ],
+   "antes": "son incarnation, sa naissance, sa fuite en Égypte ; ou bien",
+   "depois": "son incarnation, sa fuite en Égypte, sa naissance ; ou bien",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v26-014",
+   "codigo": "v26",
+   "bloco": "@paragrafo 9",
+   "tipo": "variante",
+   "acao": "X",
+   "paginas_1883_pdf": [
+    73
+   ],
+   "antes": "",
+   "depois": "",
+   "ocr": "sa naissance ;",
+   "motivo": "resolvido junto com outro item: v26-013"
+  },
+  {
+   "id": "v26-015",
+   "codigo": "v26",
+   "bloco": "@paragrafo 11",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    74
+   ],
+   "antes": "M.F.,",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v26-016",
+   "codigo": "v26",
+   "bloco": "@paragrafo 11",
+   "tipo": "variante-pequena",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    75
+   ],
+   "antes": "",
+   "depois": "",
+   "ocr": "ce",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o «ce» do OCR é a aspa «, que o texto de trabalho já tem"
+  },
+  {
+   "id": "v26-017",
+   "codigo": "v26",
+   "bloco": "@paragrafo 12",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    75
+   ],
+   "antes": "il lui promet",
+   "depois": "lui envoie",
+   "ocr": "lui envoie",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v26-018",
+   "codigo": "v26",
+   "bloco": "@paragrafo 12",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    75
+   ],
+   "antes": "les Israélites",
+   "depois": "ils",
+   "ocr": "ils",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v26-019",
+   "codigo": "v26",
+   "bloco": "@paragrafo 12",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    76
+   ],
+   "antes": "son",
+   "depois": "ce",
+   "ocr": "ce",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v26-020",
+   "codigo": "v26",
+   "bloco": "@paragrafo 13",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    77
+   ],
+   "antes": "de prière",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v26-021",
+   "codigo": "v26",
+   "bloco": "@paragrafo 13",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    78
+   ],
+   "antes": "ces hommes",
+   "depois": "ils",
+   "ocr": "ils",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v26-022",
+   "codigo": "v26",
+   "bloco": "@paragrafo 13",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    78
+   ],
+   "antes": "s’il",
+   "depois": "qu’il",
+   "ocr": "qu'il",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v26-023",
+   "codigo": "v26",
+   "bloco": "@paragrafo 14",
+   "tipo": "variante-pequena",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    79
+   ],
+   "antes": "fait à Dieu ; 2° Pour qu’une prière",
+   "depois": "fait à Dieu. Pour qu’une prière",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: 1883 não numera aqui"
+  },
+  {
+   "id": "v26-024",
+   "codigo": "v26",
+   "bloco": "@paragrafo 15",
+   "tipo": "variante",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    80
+   ],
+   "antes": "plus nous le rendons furieux ”. Un autre",
+   "depois": "plus nous le faisons.... ” Un autre",
+   "ocr": "faisons..,. »",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v26-025",
+   "codigo": "v26",
+   "bloco": "@paragrafo 15",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    80
+   ],
+   "antes": "Aux",
+   "depois": "Les",
+   "ocr": "Les",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v26-026",
+   "codigo": "v26",
+   "bloco": "@paragrafo 17",
+   "tipo": "variante-pequena",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    81
+   ],
+   "antes": "",
+   "depois": "",
+   "ocr": "ce",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o «ce» do OCR é a aspa «, que o texto de trabalho já tem"
+  },
+  {
+   "id": "v26-027",
+   "codigo": "v26",
+   "bloco": "@paragrafo 17",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    81
+   ],
+   "antes": "est",
+   "depois": "fut",
+   "ocr": "fut",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v26-028",
+   "codigo": "v26",
+   "bloco": "@paragrafo 18",
+   "tipo": "falta-na-transcricao",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    82
+   ],
+   "antes": "vos demandes ne sont formées que",
+   "depois": "vos demandes ne sont que des demandes qui ne sont formées que",
+   "ocr": "que des demandes qui ne sont",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v26-029",
+   "codigo": "v26",
+   "bloco": "@paragrafo 19",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    82
+   ],
+   "antes": "nos prières",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v26-030",
+   "codigo": "v26",
+   "bloco": "@paragrafo 19",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    82
+   ],
+   "antes": "eut",
+   "depois": "a eu",
+   "ocr": "a eu",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v26-031",
+   "codigo": "v26",
+   "bloco": "@paragrafo 19",
+   "tipo": "variante-pequena",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    83
+   ],
+   "antes": "",
+   "depois": "",
+   "ocr": "a",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o «a» do OCR é a aspa «, que o texto de trabalho já tem"
+  },
+  {
+   "id": "v26-032",
+   "codigo": "v26",
+   "bloco": "@paragrafo 19",
+   "tipo": "variante",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    83
+   ],
+   "antes": "l’on mit près de là un bain chaud.",
+   "depois": "l’on mit un bain chaud près de là.",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v26-033",
+   "codigo": "v26",
+   "bloco": "@paragrafo 19",
+   "tipo": "variante",
+   "acao": "X",
+   "paginas_1883_pdf": [
+    83
+   ],
+   "antes": "",
+   "depois": "",
+   "ocr": "près delà.",
+   "motivo": "resolvido junto com outro item: v26-032"
+  },
+  {
+   "id": "v26-034",
+   "codigo": "v26",
+   "bloco": "@paragrafo 19",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    83
+   ],
+   "antes": "y",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v26-035",
+   "codigo": "v26",
+   "bloco": "@paragrafo 19",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    84
+   ],
+   "antes": "ses nuits",
+   "depois": "la nuit",
+   "ocr": "la nuit",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v26-036",
+   "codigo": "v26",
+   "bloco": "@paragrafo 21",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    86
+   ],
+   "antes": "cimetière ;",
+   "depois": "sépulcre :",
+   "ocr": "sépulcre :",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v26-037",
+   "codigo": "v26",
+   "bloco": "@paragrafo 21",
+   "tipo": "variante",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    86
+   ],
+   "antes": "se rendit en foule au cimetière.",
+   "depois": "se rendit en foule (au sépulcre).",
+   "ocr": "sépulcre).",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v26-038",
+   "codigo": "v26",
+   "bloco": "@paragrafo 21",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    86
+   ],
+   "antes": "",
+   "depois": "le",
+   "ocr": "le",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v26-039",
+   "codigo": "v26",
+   "bloco": "@paragrafo 21",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    87
+   ],
+   "antes": "bien",
+   "depois": "parfaitement",
+   "ocr": "parfaitement",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v26-040",
+   "codigo": "v26",
+   "bloco": "@paragrafo 21",
+   "tipo": "variante",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    87
+   ],
+   "antes": "ce malheureux hérétique était un trompeur, dit au mort : “ Dors",
+   "depois": "ce malheureux (hérétique) était un trompeur : “ Dors",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v26-041",
+   "codigo": "v26",
+   "bloco": "@paragrafo 23",
+   "tipo": "variante",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    87
+   ],
+   "antes": "nous ne pouvons pas fré-quenter dignement les sacrements ;",
+   "depois": "nous ne pouvons pas fréquenter les sacrements dignement ;",
+   "ocr": "fréquenter les sacrements dignement ;",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v27-001",
+   "codigo": "v27",
+   "bloco": "@epigrafe",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    89
+   ],
+   "antes": "Dei.",
+   "depois": "Domini.",
+   "ocr": "Domini.",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v27-002",
+   "codigo": "v27",
+   "bloco": "@paragrafo 1",
+   "tipo": "trecho-divergente",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    89
+   ],
+   "antes": "accompagné",
+   "depois": "accompagné",
+   "ocr": "accom- J r f r £ pagné",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): letra capitular; o texto de trabalho está de acordo com 1883"
+  },
+  {
+   "id": "v27-003",
+   "codigo": "v27",
+   "bloco": "@paragrafo 5",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    94
+   ],
+   "antes": "il n’y",
+   "depois": "qu’il y",
+   "ocr": "qu'il y",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v27-004",
+   "codigo": "v27",
+   "bloco": "@paragrafo 7",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    95
+   ],
+   "antes": "lui",
+   "depois": "le bon Dieu",
+   "ocr": "le bon Dieu",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v27-005",
+   "codigo": "v27",
+   "bloco": "@paragrafo 7",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    96
+   ],
+   "antes": "en",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v27-006",
+   "codigo": "v27",
+   "bloco": "@paragrafo 7",
+   "tipo": "falta-em-1883",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    96
+   ],
+   "antes": "pour nous unir à l’Église,",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v27-007",
+   "codigo": "v27",
+   "bloco": "@paragrafo 7",
+   "tipo": "falta-em-1883",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    96
+   ],
+   "antes": "afin de satisfaire au moins ainsi pour nos péchés à la justice de Dieu.",
+   "depois": "afin de satisfaire à la justice de Dieu pour nos péchés.",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v27-008",
+   "codigo": "v27",
+   "bloco": "@paragrafo 8",
+   "tipo": "variante",
+   "acao": "X",
+   "paginas_1883_pdf": [
+    96
+   ],
+   "antes": "",
+   "depois": "",
+   "ocr": "pour nos péchés.",
+   "motivo": "resolvido junto com outro item: v27-007"
+  },
+  {
+   "id": "v27-009",
+   "codigo": "v27",
+   "bloco": "@paragrafo 8",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    96
+   ],
+   "antes": "de",
+   "depois": "pour",
+   "ocr": "pour",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v27-010",
+   "codigo": "v27",
+   "bloco": "@paragrafo 8",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    96
+   ],
+   "antes": "c’est là",
+   "depois": "ceci est",
+   "ocr": "ceci est",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v27-011",
+   "codigo": "v27",
+   "bloco": "@paragrafo 9",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    97
+   ],
+   "antes": "de se",
+   "depois": "pour lui",
+   "ocr": "pour lui",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v27-012",
+   "codigo": "v27",
+   "bloco": "@paragrafo 9",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    97
+   ],
+   "antes": "suivaient le Sauveur",
+   "depois": "le suivaient",
+   "ocr": "le suivaient",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v27-013",
+   "codigo": "v27",
+   "bloco": "@paragrafo 9",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    97
+   ],
+   "antes": "",
+   "depois": "les dimanches",
+   "ocr": "les dimanches",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v27-014",
+   "codigo": "v27",
+   "bloco": "@paragrafo 9",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    97
+   ],
+   "antes": "les dimanches",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v27-015",
+   "codigo": "v27",
+   "bloco": "@paragrafo 11",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    100
+   ],
+   "antes": "y",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v27-016",
+   "codigo": "v27",
+   "bloco": "@paragrafo 11",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    100
+   ],
+   "antes": "et",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v27-017",
+   "codigo": "v27",
+   "bloco": "@paragrafo 12",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    101
+   ],
+   "antes": "et",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v27-018",
+   "codigo": "v27",
+   "bloco": "@paragrafo 17",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    104
+   ],
+   "antes": "",
+   "depois": "et",
+   "ocr": "et",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v27-019",
+   "codigo": "v27",
+   "bloco": "@paragrafo 17",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    104
+   ],
+   "antes": "et",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v27-020",
+   "codigo": "v27",
+   "bloco": "@paragrafo 19",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    105
+   ],
+   "antes": "voyez",
+   "depois": "hélas !",
+   "ocr": "hélas!",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v27-021",
+   "codigo": "v27",
+   "bloco": "@paragrafo 19",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    107
+   ],
+   "antes": "Le préfet fit",
+   "depois": "Il fait",
+   "ocr": "Il fait",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v27-022",
+   "codigo": "v27",
+   "bloco": "@paragrafo 19",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    107
+   ],
+   "antes": "puis",
+   "depois": "et le fit",
+   "ocr": "et le fit",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v27-023",
+   "codigo": "v27",
+   "bloco": "@paragrafo 19",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    107
+   ],
+   "antes": "Publius,",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v27-024",
+   "codigo": "v27",
+   "bloco": "@paragrafo 20",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    107
+   ],
+   "antes": "Oui,",
+   "depois": "Hélas !",
+   "ocr": "Hélas!",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v28-001",
+   "codigo": "v28",
+   "bloco": "@paragrafo 2",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    110
+   ],
+   "antes": "eus,",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v28-002",
+   "codigo": "v28",
+   "bloco": "@paragrafo 3",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    112
+   ],
+   "antes": "",
+   "depois": "leur",
+   "ocr": "leur",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v28-003",
+   "codigo": "v28",
+   "bloco": "@paragrafo 3",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    112
+   ],
+   "antes": "et",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v28-004",
+   "codigo": "v28",
+   "bloco": "@paragrafo 4",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    112
+   ],
+   "antes": "à",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v28-005",
+   "codigo": "v28",
+   "bloco": "@paragrafo 13",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    120
+   ],
+   "antes": "sexe différent.",
+   "depois": "différent sexe.",
+   "ocr": "différent sexe.",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v28-006",
+   "codigo": "v28",
+   "bloco": "@paragrafo 14",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    120
+   ],
+   "antes": "à",
+   "depois": "de quoi",
+   "ocr": "de quoi",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v28-007",
+   "codigo": "v28",
+   "bloco": "@paragrafo 15",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    122
+   ],
+   "antes": "n’y plus",
+   "depois": "ne plus y",
+   "ocr": "ne plus y",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v28-008",
+   "codigo": "v28",
+   "bloco": "@paragrafo 16",
+   "tipo": "variante-pequena",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    123
+   ],
+   "antes": "l’église,",
+   "depois": "l’église,",
+   "ocr": "église,",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): 1883 tem «l’église,» (o OCR não leu o «l’»)"
+  },
+  {
+   "id": "v28-009",
+   "codigo": "v28",
+   "bloco": "@paragrafo 16",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    123
+   ],
+   "antes": "",
+   "depois": "et",
+   "ocr": "et",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v28-010",
+   "codigo": "v28",
+   "bloco": "@paragrafo 16",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    124
+   ],
+   "antes": "M.F.,",
+   "depois": "mon F.,",
+   "ocr": "mon F.,",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v29-001",
+   "codigo": "v29",
+   "bloco": "@paragrafo 2",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    129
+   ],
+   "antes": "possédons Dieu",
+   "depois": "le possédons",
+   "ocr": "le possédons",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v29-002",
+   "codigo": "v29",
+   "bloco": "@paragrafo 4",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    130
+   ],
+   "antes": "de Dieu",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v29-003",
+   "codigo": "v29",
+   "bloco": "@paragrafo 5",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    131,
+    132
+   ],
+   "antes": "",
+   "depois": "qu’un Dieu",
+   "ocr": "qu'un Dieu",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v29-004",
+   "codigo": "v29",
+   "bloco": "@paragrafo 5",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    132
+   ],
+   "antes": "de",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v29-005",
+   "codigo": "v29",
+   "bloco": "@paragrafo 6",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    132
+   ],
+   "antes": "honte",
+   "depois": "douleur",
+   "ocr": "douleur",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v29-006",
+   "codigo": "v29",
+   "bloco": "@paragrafo 11",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    136
+   ],
+   "antes": "les",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v29-007",
+   "codigo": "v29",
+   "bloco": "@paragrafo 11",
+   "tipo": "variante-pequena",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    136
+   ],
+   "antes": "que tu es peu goûté ! Non, M.F., il ne",
+   "depois": "que tu es peu goûté ! Non, non, M.F., il ne",
+   "ocr": "Non,",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v29-008",
+   "codigo": "v29",
+   "bloco": "@paragrafo 15",
+   "tipo": "variante",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    139
+   ],
+   "antes": "êtes",
+   "depois": "êtes",
+   "ocr": "Mes",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): 1883 tem «êtes» (o OCR leu «Mes»)"
+  },
+  {
+   "id": "v29-009",
+   "codigo": "v29",
+   "bloco": "@paragrafo 16",
+   "tipo": "falta-em-1883",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    139
+   ],
+   "antes": "n’adorez pas et que vous",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v29-010",
+   "codigo": "v29",
+   "bloco": "@paragrafo 16",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    139
+   ],
+   "antes": "",
+   "depois": "notre",
+   "ocr": "notre",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v29-011",
+   "codigo": "v29",
+   "bloco": "@paragrafo 17",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    141
+   ],
+   "antes": "",
+   "depois": "mais",
+   "ocr": "mais",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v29-012",
+   "codigo": "v29",
+   "bloco": "@paragrafo 26",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    146
+   ],
+   "antes": "",
+   "depois": "venir",
+   "ocr": "venir",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v30-001",
+   "codigo": "v30",
+   "bloco": "@paragrafo 1",
+   "tipo": "trecho-divergente",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    147
+   ],
+   "antes": "être, et comme",
+   "depois": "être, et comme",
+   "ocr": "[)JHI ® T R E 9 e t c o m m e",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): letra capitular; o texto de trabalho está de acordo com 1883"
+  },
+  {
+   "id": "v30-002",
+   "codigo": "v30",
+   "bloco": "@paragrafo 7",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    153
+   ],
+   "antes": "",
+   "depois": "adorable",
+   "ocr": "adorable",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v30-003",
+   "codigo": "v30",
+   "bloco": "@paragrafo 11",
+   "tipo": "falta-em-1883",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    155
+   ],
+   "antes": "l’offre seul, sans qu’il soit besoin du concours des assistants.\n\n@paragrafo 12\n3° Les fidèles, en effet, ne sont pas vraiment, strictement, les ministres du sacrifice.\n\n@paragrafo 13\nSi quelquefois ils sont appelés ministres offrant le saint sacrifice, c’est dans un sens large, ils ne l’offrent point par eux-mêmes, mais par le ministère du prêtre. Et voici comment ils y concourent :\n\n@paragrafo 14\n1° D’une façon générale, comme membres de l’Église qui députe le prêtre pour offrir le sacrifice en son nom ; 2° d’une façon spéciale, lorsque les fidèles assistant à la messe, s’unissent d’intention au prêtre pour offrir à Dieu ce sacrifice ; 3° d’une façon très spéciale, lorsqu’ils concourent d’une manière plus prochaine au sacrifice, soit en servant le prêtre à l’autel, soit en donnant des aumônes pour faire célébrer des messes.",
+   "depois": "l’offre seul, sans qu’il soit besoin du concours des assistants.\n\n@paragrafo 12\n3° Les fidèles, en effet, ne sont pas vraiment, strictement, les ministres du sacrifice.\n\n@paragrafo 13\nSi quelquefois ils sont appelés ministres offrant le saint sacrifice, c’est dans un sens large, ils ne l’offrent point par eux-mêmes, mais par le ministère du prêtre. Et voici comment ils y concourent :\n\n@paragrafo 14\n1° D’une façon générale, comme membres de l’Église qui députe le prêtre pour offrir le sacrifice en son nom ; 2° d’une façon spéciale, lorsque les fidèles assistant à la messe, s’unissent d’intention au prêtre pour offrir à Dieu ce sacrifice ; 3° d’une façon très spéciale, lorsqu’ils concourent d’une manière plus prochaine au sacrifice, soit en servant le prêtre à l’autel, soit en donnant des aumônes pour faire célébrer des messes.",
+   "ocr": "",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): defeito da extração: é a continuação da nota 2 (nota de 1883), que a extração pôs no corpo; corrigido na verificação de estrutura (estrutura-tomo2)"
+  },
+  {
+   "id": "v30-004",
+   "codigo": "v30",
+   "bloco": "@paragrafo 15",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    155
+   ],
+   "antes": "",
+   "depois": "pardon",
+   "ocr": "pardon",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v30-005",
+   "codigo": "v30",
+   "bloco": "@paragrafo 15",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    155
+   ],
+   "antes": "pardon",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v30-006",
+   "codigo": "v30",
+   "bloco": "@paragrafo 16",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    157
+   ],
+   "antes": "plus de fleurs",
+   "depois": "des fleurs plus",
+   "ocr": "des fleurs plus",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v30-007",
+   "codigo": "v30",
+   "bloco": "@paragrafo 17",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    158
+   ],
+   "antes": "",
+   "depois": "que",
+   "ocr": "que",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v30-008",
+   "codigo": "v30",
+   "bloco": "@paragrafo 18",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    159
+   ],
+   "antes": "il",
+   "depois": "et qu’il",
+   "ocr": "et qu'il",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v30-009",
+   "codigo": "v30",
+   "bloco": "@paragrafo 18",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    159
+   ],
+   "antes": "M.F.,",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v30-010",
+   "codigo": "v30",
+   "bloco": "@paragrafo 20",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    160
+   ],
+   "antes": "2°",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v30-011",
+   "codigo": "v30",
+   "bloco": "@paragrafo 20",
+   "tipo": "variante",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    161
+   ],
+   "antes": "M.F.,",
+   "depois": "M.F.,",
+   "ocr": "AL F.,",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho está de acordo com 1883 («M.F.,»); o OCR leu mal"
+  },
+  {
+   "id": "v30-012",
+   "codigo": "v30",
+   "bloco": "@paragrafo 24",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    163
+   ],
+   "antes": "comptions rien",
+   "depois": "rien compter",
+   "ocr": "rien compter",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v30-013",
+   "codigo": "v30",
+   "bloco": "@paragrafo 24",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    164
+   ],
+   "antes": "",
+   "depois": "tous",
+   "ocr": "tous",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v30-014",
+   "codigo": "v30",
+   "bloco": "@paragrafo 28",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    166
+   ],
+   "antes": "mais",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v30-015",
+   "codigo": "v30",
+   "bloco": "@paragrafo 29",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    168
+   ],
+   "antes": "du nombre desquels",
+   "depois": "desquelles personnes",
+   "ocr": "desquelles personnes",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v31-001",
+   "codigo": "v31",
+   "bloco": "@epigrafe",
+   "tipo": "variante-pequena",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    171
+   ],
+   "antes": "",
+   "depois": "",
+   "ocr": "Dieu.",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): é o título do sermão em 1883 («Sur la miséricorde de Dieu.»), tratado com os cabeçalhos (decisão V4)"
+  },
+  {
+   "id": "v31-002",
+   "codigo": "v31",
+   "bloco": "@paragrafo 1",
+   "tipo": "variante",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    172
+   ],
+   "antes": "pour mériter le bonheur de l’obtenir.",
+   "depois": "pour mériter ce bonheur.",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v31-003",
+   "codigo": "v31",
+   "bloco": "@paragrafo 2",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    173
+   ],
+   "antes": "laissez-moi le",
+   "depois": "Seigneur, laissez-le-moi",
+   "ocr": "Seigneur, laissez-le-moi",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v31-004",
+   "codigo": "v31",
+   "bloco": "@paragrafo 2",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    173
+   ],
+   "antes": "vengeance",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v31-005",
+   "codigo": "v31",
+   "bloco": "@paragrafo 2",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    173
+   ],
+   "antes": "",
+   "depois": "vengeance.",
+   "ocr": "vengeance.",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v31-006",
+   "codigo": "v31",
+   "bloco": "@paragrafo 3",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    174
+   ],
+   "antes": "déjà il lui annonce",
+   "depois": "pour lui dire",
+   "ocr": "pour lui dire",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v31-007",
+   "codigo": "v31",
+   "bloco": "@paragrafo 4",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    175
+   ],
+   "antes": "enfin,",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v31-008",
+   "codigo": "v31",
+   "bloco": "@paragrafo 6",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    176
+   ],
+   "antes": "recourir",
+   "depois": "avoir recours",
+   "ocr": "avoir recours",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v31-009",
+   "codigo": "v31",
+   "bloco": "@paragrafo 7",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    177
+   ],
+   "antes": "de",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v31-010",
+   "codigo": "v31",
+   "bloco": "@paragrafo 7",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    177
+   ],
+   "antes": "",
+   "depois": "en",
+   "ocr": "en",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v31-011",
+   "codigo": "v31",
+   "bloco": "@paragrafo 7",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    177
+   ],
+   "antes": "justes.",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v31-012",
+   "codigo": "v31",
+   "bloco": "@paragrafo 9",
+   "tipo": "variante",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    178
+   ],
+   "antes": "M.F.,",
+   "depois": "M.F.,",
+   "ocr": "AI. F.,",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho está de acordo com 1883 («M.F.,»); o OCR leu mal"
+  },
+  {
+   "id": "v31-013",
+   "codigo": "v31",
+   "bloco": "@paragrafo 13",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    181
+   ],
+   "antes": "quel",
+   "depois": "qui",
+   "ocr": "qui",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v31-014",
+   "codigo": "v31",
+   "bloco": "@paragrafo 13",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    181
+   ],
+   "antes": "jetez-lui",
+   "depois": "jetez",
+   "ocr": "jetez",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v31-015",
+   "codigo": "v31",
+   "bloco": "@paragrafo 14",
+   "tipo": "variante-pequena",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    181
+   ],
+   "antes": "d’un air de bonté dit : “ Qui est-ce qui me touche ? Allez, mon enfant, lui dit-il, ayez confiance, vous êtes guérie",
+   "depois": "d’un air de bonté : “ Qui est-ce qui me touche ? Allez, mon enfant, ayez confiance, lui dit-il, vous êtes guérie",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v31-016",
+   "codigo": "v31",
+   "bloco": "@paragrafo 14",
+   "tipo": "variante",
+   "acao": "X",
+   "paginas_1883_pdf": [
+    181
+   ],
+   "antes": "",
+   "depois": "",
+   "ocr": "ayez confiance,",
+   "motivo": "resolvido junto com outro item: v31-015"
+  },
+  {
+   "id": "v31-017",
+   "codigo": "v31",
+   "bloco": "@paragrafo 14",
+   "tipo": "variante",
+   "acao": "X",
+   "paginas_1883_pdf": [
+    181
+   ],
+   "antes": "ayez confiance,",
+   "depois": "ayez confiance,",
+   "ocr": "",
+   "motivo": "resolvido junto com outro item: v31-015"
+  },
+  {
+   "id": "v31-018",
+   "codigo": "v31",
+   "bloco": "@paragrafo 16",
+   "tipo": "trecho-divergente",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    182
+   ],
+   "antes": "quelque multipliés que soient nos péchés,",
+   "depois": "comme que nos péchés soient multipliés,",
+   "ocr": "comme que nos péchés soient multipliés,",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v31-019",
+   "codigo": "v31",
+   "bloco": "@paragrafo 16",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    183
+   ],
+   "antes": "le prêtre",
+   "depois": "il",
+   "ocr": "il",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v31-020",
+   "codigo": "v31",
+   "bloco": "@paragrafo 16",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    183
+   ],
+   "antes": "donc",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v31-021",
+   "codigo": "v31",
+   "bloco": "@paragrafo 17",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    183
+   ],
+   "antes": "que",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v31-022",
+   "codigo": "v31",
+   "bloco": "@paragrafo 17",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    183
+   ],
+   "antes": "est infinie :",
+   "depois": "à l’infini :",
+   "ocr": "à l'infini :",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v31-023",
+   "codigo": "v31",
+   "bloco": "@paragrafo 17",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    184
+   ],
+   "antes": "mal fait",
+   "depois": "fait du mal",
+   "ocr": "fait du mal",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v31-024",
+   "codigo": "v31",
+   "bloco": "@paragrafo 18",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    185
+   ],
+   "antes": "celui des",
+   "depois": "les",
+   "ocr": "les",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v31-025",
+   "codigo": "v31",
+   "bloco": "@paragrafo 19",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    186
+   ],
+   "antes": "en inspirer,",
+   "depois": "inspirer une grande confiance,",
+   "ocr": "inspirer une grande confiance,",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v31-026",
+   "codigo": "v31",
+   "bloco": "@paragrafo 22",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    188
+   ],
+   "antes": "on",
+   "depois": "cela",
+   "ocr": "cela",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v31-027",
+   "codigo": "v31",
+   "bloco": "@paragrafo 23",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    189
+   ],
+   "antes": "lui",
+   "depois": "leur",
+   "ocr": "leur",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v32-001",
+   "codigo": "v32",
+   "bloco": "@paragrafo 2",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    191
+   ],
+   "antes": "du",
+   "depois": "de ce",
+   "ocr": "de ce",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v32-002",
+   "codigo": "v32",
+   "bloco": "@paragrafo 3",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    192
+   ],
+   "antes": "aux coupables le temps",
+   "depois": "le temps aux coupables",
+   "ocr": "le temps aux coupables",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v32-003",
+   "codigo": "v32",
+   "bloco": "@paragrafo 3",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    192
+   ],
+   "antes": "",
+   "depois": "la",
+   "ocr": "la",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v32-004",
+   "codigo": "v32",
+   "bloco": "@paragrafo 3",
+   "tipo": "variante",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    193
+   ],
+   "antes": "hélas ! vont-ils dans peu servir d’exemple",
+   "depois": "hélas ! dans peu vont-ils servir d’exemple",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v32-005",
+   "codigo": "v32",
+   "bloco": "@paragrafo 6",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    195
+   ],
+   "antes": "il",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v32-006",
+   "codigo": "v32",
+   "bloco": "@paragrafo 7",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    195
+   ],
+   "antes": "",
+   "depois": "et",
+   "ocr": "et",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v32-007",
+   "codigo": "v32",
+   "bloco": "@paragrafo 10",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    197
+   ],
+   "antes": "n’avez-vous",
+   "depois": "n’avez",
+   "ocr": "n'avez",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v32-008",
+   "codigo": "v32",
+   "bloco": "@paragrafo 12",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    197
+   ],
+   "antes": "",
+   "depois": "II.",
+   "ocr": "II.",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v32-009",
+   "codigo": "v32",
+   "bloco": "@paragrafo 12",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    198
+   ],
+   "antes": "était",
+   "depois": "fut",
+   "ocr": "fut",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v32-010",
+   "codigo": "v32",
+   "bloco": "@paragrafo 13",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    198
+   ],
+   "antes": "cause",
+   "depois": "l’auteur",
+   "ocr": "l'auteur",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v32-011",
+   "codigo": "v32",
+   "bloco": "@paragrafo 14",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    199
+   ],
+   "antes": "II. –",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v32-012",
+   "codigo": "v32",
+   "bloco": "@paragrafo 15",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    200
+   ],
+   "antes": "quand",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v32-013",
+   "codigo": "v32",
+   "bloco": "@paragrafo 15",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    201
+   ],
+   "antes": "pour",
+   "depois": "qui semble",
+   "ocr": "qui semble",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v33-001",
+   "codigo": "v33",
+   "bloco": "@paragrafo 1",
+   "tipo": "variante",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    203
+   ],
+   "antes": "que,",
+   "depois": "que,",
+   "ocr": "xe,",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): letra capitular; o texto de trabalho está de acordo com 1883"
+  },
+  {
+   "id": "v33-002",
+   "codigo": "v33",
+   "bloco": "@paragrafo 1",
+   "tipo": "variante-pequena",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    203
+   ],
+   "antes": "d’aimer",
+   "depois": "d’aimer",
+   "ocr": "aimer",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho está de acordo com 1883 («d’aimer»); o OCR leu mal a linha da capitular"
+  },
+  {
+   "id": "v33-003",
+   "codigo": "v33",
+   "bloco": "@paragrafo 3",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    205
+   ],
+   "antes": "",
+   "depois": "en",
+   "ocr": "en",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v33-004",
+   "codigo": "v33",
+   "bloco": "@paragrafo 5",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    208
+   ],
+   "antes": "le",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v33-005",
+   "codigo": "v33",
+   "bloco": "@paragrafo 5",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    208
+   ],
+   "antes": "prendre",
+   "depois": "qu’il prend",
+   "ocr": "qu'il prend",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v33-006",
+   "codigo": "v33",
+   "bloco": "@paragrafo 7",
+   "tipo": "variante",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    211
+   ],
+   "antes": "qu’à",
+   "depois": "qu’à",
+   "ocr": "qu'il",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho está de acordo com 1883 («qu’à»); o OCR leu mal"
+  },
+  {
+   "id": "v33-007",
+   "codigo": "v33",
+   "bloco": "@paragrafo 8",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    212
+   ],
+   "antes": "il",
+   "depois": "et qu’il",
+   "ocr": "et qu'il",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v33-008",
+   "codigo": "v33",
+   "bloco": "@paragrafo 8",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    212
+   ],
+   "antes": "et",
+   "depois": "il",
+   "ocr": "il",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v33-009",
+   "codigo": "v33",
+   "bloco": "@paragrafo 9",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    213
+   ],
+   "antes": "que quelqu’un",
+   "depois": "qu’on",
+   "ocr": "qu'on",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v33-010",
+   "codigo": "v33",
+   "bloco": "@paragrafo 9",
+   "tipo": "variante",
+   "acao": "T",
+   "paginas_1883_pdf": [
+    213
+   ],
+   "antes": "marques",
+   "depois": "montres",
+   "ocr": "montres (1)",
+   "motivo": "leitura de 1883 conferida na imagem (o OCR errou; o texto foi tirado da imagem): 1883 «montres» com a nota «Marques, preuves.» (acrescentada na conferência das notas de 1883); 1893 trocou por «marques»"
+  },
+  {
+   "id": "v33-011",
+   "codigo": "v33",
+   "bloco": "@paragrafo 10",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    213
+   ],
+   "antes": "à l’accuser,",
+   "depois": "pour nous accuser,",
+   "ocr": "pour nous accuser,",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v33-012",
+   "codigo": "v33",
+   "bloco": "@paragrafo 12",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    217
+   ],
+   "antes": "des",
+   "depois": "de profonds",
+   "ocr": "de profonds",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v33-013",
+   "codigo": "v33",
+   "bloco": "@paragrafo 12",
+   "tipo": "falta-na-transcricao",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    218
+   ],
+   "antes": "– Oh ! jamais je ne me corrigerai",
+   "depois": "– Oh ! mon père, lui dit-il, je suis damné, je vois bien que jamais je ne me corrigerai",
+   "ocr": "mon pore, lui dit-il, je suis damné, jo vois bien que",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v33-014",
+   "codigo": "v33",
+   "bloco": "@paragrafo 14",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    220
+   ],
+   "antes": "qu’on faisait",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v33-015",
+   "codigo": "v33",
+   "bloco": "@paragrafo 14",
+   "tipo": "variante",
+   "acao": "T",
+   "paginas_1883_pdf": [
+    220
+   ],
+   "antes": "bien",
+   "depois": "très",
+   "ocr": "très-",
+   "motivo": "leitura de 1883 conferida na imagem (o OCR errou; o texto foi tirado da imagem)"
+  },
+  {
+   "id": "v33-016",
+   "codigo": "v33",
+   "bloco": "@paragrafo 14",
+   "tipo": "variante",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    220
+   ],
+   "antes": "consoler dans ses maux une personne malade, sinon",
+   "depois": "consoler une personne malade dans ses maux, sinon",
+   "ocr": "une personne malade",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v33-017",
+   "codigo": "v33",
+   "bloco": "@paragrafo 14",
+   "tipo": "variante",
+   "acao": "X",
+   "paginas_1883_pdf": [
+    220
+   ],
+   "antes": "une personne malade,",
+   "depois": "une personne malade,",
+   "ocr": "",
+   "motivo": "resolvido junto com outro item: v33-016"
+  },
+  {
+   "id": "v33-018",
+   "codigo": "v33",
+   "bloco": "@paragrafo 16",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    222
+   ],
+   "antes": "n’eût",
+   "depois": "n’ait",
+   "ocr": "n'ait",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v33-019",
+   "codigo": "v33",
+   "bloco": "@paragrafo 18",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    223
+   ],
+   "antes": "puisqu’il",
+   "depois": "puisque c’est lui qui",
+   "ocr": "puisque c'est lui qui",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v33-020",
+   "codigo": "v33",
+   "bloco": "@paragrafo 18",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    223
+   ],
+   "antes": "les",
+   "depois": "nos",
+   "ocr": "nos",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v33-021",
+   "codigo": "v33",
+   "bloco": "@paragrafo 19",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    224
+   ],
+   "antes": "lui",
+   "depois": "le",
+   "ocr": "le",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v33-022",
+   "codigo": "v33",
+   "bloco": "@paragrafo 20",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    224
+   ],
+   "antes": "",
+   "depois": "ni",
+   "ocr": "ni",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v33-023",
+   "codigo": "v33",
+   "bloco": "@paragrafo 20",
+   "tipo": "variante-pequena",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    225
+   ],
+   "antes": "l’aurons",
+   "depois": "l’aurons",
+   "ocr": ".aurons",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho está de acordo com 1883 («nous l’aurons commis»); o OCR leu mal"
+  },
+  {
+   "id": "v33-024",
+   "codigo": "v33",
+   "bloco": "@paragrafo 20",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    225
+   ],
+   "antes": "",
+   "depois": "ne",
+   "ocr": "ne",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v34-001",
+   "codigo": "v34",
+   "bloco": "@paragrafo 1",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    226
+   ],
+   "antes": "au point de lui",
+   "depois": "pour",
+   "ocr": "pour",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v34-002",
+   "codigo": "v34",
+   "bloco": "@paragrafo 1",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    227
+   ],
+   "antes": "",
+   "depois": "de",
+   "ocr": "de",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v34-003",
+   "codigo": "v34",
+   "bloco": "@paragrafo 2",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    227
+   ],
+   "antes": "",
+   "depois": "ne pas",
+   "ocr": "ne pas",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v34-004",
+   "codigo": "v34",
+   "bloco": "@paragrafo 4",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    229
+   ],
+   "antes": "c’est",
+   "depois": "est",
+   "ocr": "est",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v34-005",
+   "codigo": "v34",
+   "bloco": "@paragrafo 4",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    229
+   ],
+   "antes": "serait de sa nature",
+   "depois": "est",
+   "ocr": "est",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v34-006",
+   "codigo": "v34",
+   "bloco": "@paragrafo 5",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    230
+   ],
+   "antes": "",
+   "depois": "me",
+   "ocr": "me",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v34-007",
+   "codigo": "v34",
+   "bloco": "@paragrafo 5",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    230
+   ],
+   "antes": "tout",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v34-008",
+   "codigo": "v34",
+   "bloco": "@paragrafo 5",
+   "tipo": "variante-pequena",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    230
+   ],
+   "antes": "qu’elle ne nous trompe. Ses",
+   "depois": "qu’elle ne nous trompe pas. Ses",
+   "ocr": "pas.",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v34-009",
+   "codigo": "v34",
+   "bloco": "@paragrafo 6",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    230
+   ],
+   "antes": "de",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v34-010",
+   "codigo": "v34",
+   "bloco": "@paragrafo 6",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    230
+   ],
+   "antes": "dans Cologne, deux marchands",
+   "depois": "deux marchands dans Cologne,",
+   "ocr": "deux marchands dans Cologne,",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v34-011",
+   "codigo": "v34",
+   "bloco": "@paragrafo 9",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    232
+   ],
+   "antes": "qu’on",
+   "depois": "auxquelles l’on",
+   "ocr": "auxquelles l'on",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v34-012",
+   "codigo": "v34",
+   "bloco": "@paragrafo 9",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    232
+   ],
+   "antes": "de confesser,",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v34-013",
+   "codigo": "v34",
+   "bloco": "@paragrafo 10",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    233
+   ],
+   "antes": "la commettre.",
+   "depois": "le faire.",
+   "ocr": "le faire.",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v34-014",
+   "codigo": "v34",
+   "bloco": "@paragrafo 10",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    233
+   ],
+   "antes": "qui dirait",
+   "depois": "disant",
+   "ocr": "disant",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v34-015",
+   "codigo": "v34",
+   "bloco": "@paragrafo 10",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    233
+   ],
+   "antes": "",
+   "depois": "nom du",
+   "ocr": "nom du",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v34-016",
+   "codigo": "v34",
+   "bloco": "@paragrafo 10",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    233
+   ],
+   "antes": "",
+   "depois": "si",
+   "ocr": "si",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v34-017",
+   "codigo": "v34",
+   "bloco": "@paragrafo 10",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    234
+   ],
+   "antes": "dans",
+   "depois": "pour",
+   "ocr": "pour",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v34-018",
+   "codigo": "v34",
+   "bloco": "@paragrafo 12",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    235
+   ],
+   "antes": "",
+   "depois": "lui",
+   "ocr": "lui",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v34-019",
+   "codigo": "v34",
+   "bloco": "@paragrafo 14",
+   "tipo": "variante",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    237
+   ],
+   "antes": "qu’il y avait dans la ville d’Hippone, un bourgeois qui était",
+   "depois": "qu’il y avait un bourgeois dans la ville d’Hippone, qui était",
+   "ocr": "un bourgeois",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v34-020",
+   "codigo": "v34",
+   "bloco": "@paragrafo 14",
+   "tipo": "variante",
+   "acao": "X",
+   "paginas_1883_pdf": [
+    237
+   ],
+   "antes": "un bourgeois",
+   "depois": "un bourgeois",
+   "ocr": "",
+   "motivo": "resolvido junto com outro item: v34-019"
+  },
+  {
+   "id": "v34-021",
+   "codigo": "v34",
+   "bloco": "@paragrafo 14",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    238
+   ],
+   "antes": "vois que je",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v34-022",
+   "codigo": "v34",
+   "bloco": "@paragrafo 15",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    238
+   ],
+   "antes": "Quand",
+   "depois": "Si",
+   "ocr": "Si",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v34-023",
+   "codigo": "v34",
+   "bloco": "@paragrafo 16",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    239
+   ],
+   "antes": "pouvez",
+   "depois": "pourrez jamais",
+   "ocr": "pourrez jamais",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v34-024",
+   "codigo": "v34",
+   "bloco": "@paragrafo 17",
+   "tipo": "variante-pequena",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    239
+   ],
+   "antes": "II – 1° Si vous me demandez",
+   "depois": "II. Si vous me demandez",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: numeração de 1883"
+  },
+  {
+   "id": "v34-025",
+   "codigo": "v34",
+   "bloco": "@paragrafo 17",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    240
+   ],
+   "antes": "qu’on lui ôte ce",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v34-026",
+   "codigo": "v34",
+   "bloco": "@paragrafo 17",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    240
+   ],
+   "antes": "en",
+   "depois": "ne",
+   "ocr": "ne",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v34-027",
+   "codigo": "v34",
+   "bloco": "@paragrafo 17",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    240
+   ],
+   "antes": "ou",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v34-028",
+   "codigo": "v34",
+   "bloco": "@paragrafo 18",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    240
+   ],
+   "antes": "1°",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v34-029",
+   "codigo": "v34",
+   "bloco": "@paragrafo 18",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    241
+   ],
+   "antes": "s’enfuit, tout épouvanté",
+   "depois": "tout épouvanté, s’enfuit",
+   "ocr": "tout épouvanté, s'enfuit",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v34-030",
+   "codigo": "v34",
+   "bloco": "@paragrafo 24",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    244
+   ],
+   "antes": "2°",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v34-031",
+   "codigo": "v34",
+   "bloco": "@paragrafo 26",
+   "tipo": "variante-pequena",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    247
+   ],
+   "antes": "ne jamais donner à leurs parents occasion de les maudire",
+   "depois": "ne jamais donner occasion à leurs parents de les maudire",
+   "ocr": "occasion",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v34-032",
+   "codigo": "v34",
+   "bloco": "@paragrafo 26",
+   "tipo": "variante-pequena",
+   "acao": "X",
+   "paginas_1883_pdf": [
+    247
+   ],
+   "antes": "occasion",
+   "depois": "occasion",
+   "ocr": "",
+   "motivo": "resolvido junto com outro item: v34-031"
+  },
+  {
+   "id": "v35-001",
+   "codigo": "v35",
+   "bloco": "@paragrafo 1",
+   "tipo": "variante",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    250
+   ],
+   "antes": "fin",
+   "depois": "fin",
+   "ocr": "Un,",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho está de acordo com 1883 («la fin,»); o OCR leu mal"
+  },
+  {
+   "id": "v35-002",
+   "codigo": "v35",
+   "bloco": "@paragrafo 6",
+   "tipo": "variante-pequena",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    255
+   ],
+   "antes": "Est-ce parce que votre âme",
+   "depois": "Est-ce que parce que votre âme",
+   "ocr": "que",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v35-003",
+   "codigo": "v35",
+   "bloco": "@paragrafo 9",
+   "tipo": "variante",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    258
+   ],
+   "antes": "M.F.,",
+   "depois": "M.F.,",
+   "ocr": "RI. F.,",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho está de acordo com 1883 («M.F.,»); o OCR leu mal"
+  },
+  {
+   "id": "v35-004",
+   "codigo": "v35",
+   "bloco": "@paragrafo 10",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    258
+   ],
+   "antes": "âme,",
+   "depois": "unie,",
+   "ocr": "unie,",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v35-005",
+   "codigo": "v35",
+   "bloco": "@paragrafo 12",
+   "tipo": "variante",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    260
+   ],
+   "antes": "écoutez saint Cyrille d’Alexandrie qui nous dit",
+   "depois": "écoutez saint ..... qui nous dit",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: 1883 deixa o nome em branco («saint .....»); 1893 completou «Cyrille d’Alexandrie»"
+  },
+  {
+   "id": "v35-006",
+   "codigo": "v35",
+   "bloco": "@paragrafo 15",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    262
+   ],
+   "antes": "1°",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v35-007",
+   "codigo": "v35",
+   "bloco": "@paragrafo 16",
+   "tipo": "falta-na-transcricao",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    263
+   ],
+   "antes": "elles peuvent aller avec tout leur étalage de vanité recevoir un Dieu humilié et méprisé.",
+   "depois": "elles peuvent aller recevoir un Dieu humilié et méprisé avec tout leur étalage de vanité.",
+   "ocr": "recevoir un Dieu humilié et méprisé",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v35-008",
+   "codigo": "v35",
+   "bloco": "@paragrafo 16",
+   "tipo": "falta-em-1883",
+   "acao": "X",
+   "paginas_1883_pdf": [
+    263
+   ],
+   "antes": "recevoir un Dieu humilié et méprisé.",
+   "depois": "recevoir un Dieu humilié et méprisé.",
+   "ocr": "",
+   "motivo": "resolvido junto com outro item: v35-007"
+  },
+  {
+   "id": "v35-009",
+   "codigo": "v35",
+   "bloco": "@paragrafo 20",
+   "tipo": "variante",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    267
+   ],
+   "antes": "ne",
+   "depois": "ne",
+   "ocr": "D O",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho está de acordo com 1883 («ne»); o OCR leu mal"
+  },
+  {
+   "id": "v35-010",
+   "codigo": "v35",
+   "bloco": "@paragrafo 24",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    272
+   ],
+   "antes": "à",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v36-001",
+   "codigo": "v36",
+   "bloco": "@paragrafo 1",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    273
+   ],
+   "antes": "que",
+   "depois": "qu’il",
+   "ocr": "qu'il",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v36-002",
+   "codigo": "v36",
+   "bloco": "@paragrafo 1",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    273
+   ],
+   "antes": "",
+   "depois": "son",
+   "ocr": "son",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v36-003",
+   "codigo": "v36",
+   "bloco": "@paragrafo 1",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    273
+   ],
+   "antes": "",
+   "depois": "si",
+   "ocr": "si",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v36-004",
+   "codigo": "v36",
+   "bloco": "@paragrafo 8",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    275
+   ],
+   "antes": "Ensuite,",
+   "depois": "En troisième lieu,",
+   "ocr": "En troisième lieu,",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v36-005",
+   "codigo": "v36",
+   "bloco": "@paragrafo 8",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    275
+   ],
+   "antes": "encore",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v36-006",
+   "codigo": "v36",
+   "bloco": "@paragrafo 8",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    276
+   ],
+   "antes": "",
+   "depois": "à",
+   "ocr": "à",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v36-007",
+   "codigo": "v36",
+   "bloco": "@paragrafo 8",
+   "tipo": "variante-pequena",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    276
+   ],
+   "antes": "elles seront inconnues, qu’elles ne trouveront pas à s’établir.",
+   "depois": "elles seront inconnues, qu’elles ne pourront pas trouver à s’établir.",
+   "ocr": "trouver",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v36-008",
+   "codigo": "v36",
+   "bloco": "@paragrafo 8",
+   "tipo": "variante-pequena",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    276
+   ],
+   "antes": "oui, M.F., elles ne pourront pas trouver à s’établir avec",
+   "depois": "oui, M.F., elles ne trouveront pas à s’établir avec",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v36-009",
+   "codigo": "v36",
+   "bloco": "@paragrafo 9",
+   "tipo": "variante",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    278
+   ],
+   "antes": "ils ont peine à voir de bonne grâce leur prochain, ils aiment",
+   "depois": "ils ont peine à voir (leur prochain) de bonne grâce, ils aiment",
+   "ocr": "(leur prochain)",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v36-010",
+   "codigo": "v36",
+   "bloco": "@paragrafo 9",
+   "tipo": "variante",
+   "acao": "X",
+   "paginas_1883_pdf": [
+    278
+   ],
+   "antes": "leur prochain,",
+   "depois": "leur prochain,",
+   "ocr": "",
+   "motivo": "resolvido junto com outro item: v36-009"
+  },
+  {
+   "id": "v36-011",
+   "codigo": "v36",
+   "bloco": "@paragrafo 12",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    279
+   ],
+   "antes": "II. –",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v36-012",
+   "codigo": "v36",
+   "bloco": "@paragrafo 16",
+   "tipo": "variante-pequena",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    285
+   ],
+   "antes": "vous n’en avez point 1. ” Hélas",
+   "depois": "vous n’en avez point. ” Hélas",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: o «1» solto era a chamada da nota (a nota fica sem chamada; tratar na conferência das notas)"
+  },
+  {
+   "id": "v36-013",
+   "codigo": "v36",
+   "bloco": "@paragrafo 25",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    293
+   ],
+   "antes": "l’ont",
+   "depois": "ont",
+   "ocr": "ont",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v36-014",
+   "codigo": "v36",
+   "bloco": "@paragrafo 27",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    295
+   ],
+   "antes": "",
+   "depois": "même",
+   "ocr": "même",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v37-001",
+   "codigo": "v37",
+   "bloco": "@paragrafo 4",
+   "tipo": "variante",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    298
+   ],
+   "antes": "Combien de péchés qui sont des mensonges mortels",
+   "depois": "Combien de mensonges qui sont des péchés mortels",
+   "ocr": "mensonges",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v37-002",
+   "codigo": "v37",
+   "bloco": "@paragrafo 4",
+   "tipo": "variante",
+   "acao": "X",
+   "paginas_1883_pdf": [
+    298
+   ],
+   "antes": "mensonges",
+   "depois": "mensonges",
+   "ocr": "péchés",
+   "motivo": "resolvido junto com outro item: v37-001"
+  },
+  {
+   "id": "v37-003",
+   "codigo": "v37",
+   "bloco": "@paragrafo 7",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    302
+   ],
+   "antes": "vous",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v37-004",
+   "codigo": "v37",
+   "bloco": "@paragrafo 8",
+   "tipo": "variante",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    302
+   ],
+   "antes": "Que vous dira-t-on ? “ Misérables",
+   "depois": "Que vous dira-t-il ? “ Misérables",
+   "ocr": "dira-t-il? «",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v37-005",
+   "codigo": "v37",
+   "bloco": "@paragrafo 12",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    306
+   ],
+   "antes": "l’Apocalypse",
+   "depois": "l’Evangile",
+   "ocr": "l'Evangile",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v37-006",
+   "codigo": "v37",
+   "bloco": "@paragrafo 13",
+   "tipo": "variante",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    307
+   ],
+   "antes": "êtes",
+   "depois": "êtes",
+   "ocr": "(•les",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho está de acordo com 1883 («êtes»); o OCR leu mal"
+  },
+  {
+   "id": "v37-007",
+   "codigo": "v37",
+   "bloco": "@paragrafo 15",
+   "tipo": "variante",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    308
+   ],
+   "antes": "et qu’ils iraient demander à cet évêque de quoi se divertir.",
+   "depois": "et qu’ils iraient demander de quoi se divertir à cet évêque.",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v37-008",
+   "codigo": "v37",
+   "bloco": "@paragrafo 15",
+   "tipo": "variante",
+   "acao": "X",
+   "paginas_1883_pdf": [
+    308
+   ],
+   "antes": "",
+   "depois": "",
+   "ocr": "à cet évêque.",
+   "motivo": "resolvido junto com outro item: v37-007"
+  },
+  {
+   "id": "v37-009",
+   "codigo": "v37",
+   "bloco": "@paragrafo 15",
+   "tipo": "variante",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    309
+   ],
+   "antes": "n’aurait pas été offensé. ” (RIBADENEIRA, 15 juillet.)",
+   "depois": "n’aurait pas été offensé. ”",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: a referência «(RIBADENEIRA, 15 juillet.)» é acréscimo de 1893; fica como variante"
+  },
+  {
+   "id": "v37-010",
+   "codigo": "v37",
+   "bloco": "@paragrafo 17",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    312
+   ],
+   "antes": "sur",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v37-011",
+   "codigo": "v37",
+   "bloco": "@paragrafo 21",
+   "tipo": "variante",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    315
+   ],
+   "antes": "nos",
+   "depois": "nos",
+   "ocr": "DÛS",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho está de acordo com 1883 («nos»); o OCR leu mal"
+  },
+  {
+   "id": "v38-001",
+   "codigo": "v38",
+   "bloco": "@epigrafe",
+   "tipo": "falta-na-transcricao",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    317
+   ],
+   "antes": "",
+   "depois": "",
+   "ocr": "SEPTIÈME DIMANCHE APRÈS LA PENTECOTE. Sur la nécessité de faire de bonnes œuvres.",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): é o cabeçalho do sermão em 1883 («SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE. Sur la nécessité de faire de bonnes œuvres.»), tratado com os cabeçalhos (decisão V4)"
+  },
+  {
+   "id": "v38-002",
+   "codigo": "v38",
+   "bloco": "@paragrafo 1",
+   "tipo": "variante",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    317
+   ],
+   "antes": "de son",
+   "depois": "de son",
+   "ocr": "^c s o n",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): letra capitular; o texto de trabalho está de acordo com 1883"
+  },
+  {
+   "id": "v38-003",
+   "codigo": "v38",
+   "bloco": "@paragrafo 2",
+   "tipo": "variante-pequena",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    319
+   ],
+   "antes": "",
+   "depois": "",
+   "ocr": "o",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o «o» do OCR é a aspa «, que o texto de trabalho já tem"
+  },
+  {
+   "id": "v38-004",
+   "codigo": "v38",
+   "bloco": "@paragrafo 5",
+   "tipo": "variante-pequena",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    322
+   ],
+   "antes": "qui sème pour recueillir, qui ne cueille que s’il sème,, et qui",
+   "depois": "qui sème pour recueillir, et qui ne cueille que s’il sème, et qui",
+   "ocr": "et",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v38-005",
+   "codigo": "v38",
+   "bloco": "@paragrafo 7",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    325
+   ],
+   "antes": "par",
+   "depois": "pour",
+   "ocr": "pour",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v38-006",
+   "codigo": "v38",
+   "bloco": "@paragrafo 8",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    326
+   ],
+   "antes": "dans le",
+   "depois": "de ce",
+   "ocr": "de ce",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v38-007",
+   "codigo": "v38",
+   "bloco": "@paragrafo 13",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    332
+   ],
+   "antes": "1°",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v38-008",
+   "codigo": "v38",
+   "bloco": "@paragrafo 18",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    336
+   ],
+   "antes": "de",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v38-009",
+   "codigo": "v38",
+   "bloco": "@paragrafo 22",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    340
+   ],
+   "antes": "je",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v39-001",
+   "codigo": "v39",
+   "bloco": "@paragrafo 1",
+   "tipo": "trecho-divergente",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    341
+   ],
+   "antes": "Pouvons-nous",
+   "depois": "Pouvons-nous",
+   "ocr": "SUf^Ç O U V O N S - N O U S",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): letra capitular; o texto de trabalho está de acordo com 1883"
+  },
+  {
+   "id": "v39-002",
+   "codigo": "v39",
+   "bloco": "@paragrafo 1",
+   "tipo": "trecho-divergente",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    341
+   ],
+   "antes": "sévérité du jugement",
+   "depois": "sévérité du jugement",
+   "ocr": "sévé- r ^ ^ u î u o e m e i a t",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): letra capitular; o texto de trabalho está de acordo com 1883 («sévérité du jugement»)"
+  },
+  {
+   "id": "v39-003",
+   "codigo": "v39",
+   "bloco": "@paragrafo 3",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    343
+   ],
+   "antes": "dans",
+   "depois": "dam",
+   "ocr": "dam",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v39-004",
+   "codigo": "v39",
+   "bloco": "@paragrafo 6",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    347
+   ],
+   "antes": "sont",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v39-005",
+   "codigo": "v39",
+   "bloco": "@paragrafo 11",
+   "tipo": "variante-pequena",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    353
+   ],
+   "antes": "d’approuver",
+   "depois": "d’approuver",
+   "ocr": "^approuver",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho está de acordo com 1883 («d’approuver», em itálico em 1883); o OCR leu mal"
+  },
+  {
+   "id": "v39-006",
+   "codigo": "v39",
+   "bloco": "@paragrafo 12",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    354
+   ],
+   "antes": "en",
+   "depois": "",
+   "ocr": "",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v40-001",
+   "codigo": "v40",
+   "bloco": "@paragrafo 12",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    372
+   ],
+   "antes": "peut en",
+   "depois": "en peut",
+   "ocr": "en peut",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v40-002",
+   "codigo": "v40",
+   "bloco": "@paragrafo 14",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    373
+   ],
+   "antes": "Sors",
+   "depois": "Son",
+   "ocr": "Son",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v41-001",
+   "codigo": "v41",
+   "bloco": "@epigrafe",
+   "tipo": "trecho-divergente",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    384
+   ],
+   "antes": "XVIII, 11.)\n\n@paragrafo 1\nTel",
+   "depois": "XVIII, 11.)\n\n@paragrafo 1\nTel",
+   "ocr": "xvin, il.) W X - E L",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho está de acordo com 1883 («XVIII, 11.»); o resto é a letra capitular"
+  },
+  {
+   "id": "v41-002",
+   "codigo": "v41",
+   "bloco": "@paragrafo 9",
+   "tipo": "falta-na-transcricao",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    391
+   ],
+   "antes": "chacun se loue et se flatte de ce qu’il n’est pas et de ce qu’il n’a pas fait.",
+   "depois": "chacun se loue et se flatte de ce qu’il est ou de ce qu’il fait, ou plutôt de ce qu’il n’est pas et de ce qu’il n’a pas fait.",
+   "ocr": "est ou 4de ce qu'il fait, ou plutôt de ce qu'il",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v41-003",
+   "codigo": "v41",
+   "bloco": "@paragrafo 12",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    393
+   ],
+   "antes": "le",
+   "depois": "In",
+   "ocr": "In",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v41-004",
+   "codigo": "v41",
+   "bloco": "@paragrafo 17",
+   "tipo": "variante",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    395
+   ],
+   "antes": "de",
+   "depois": "de",
+   "ocr": "cle",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho está de acordo com 1883 («de bien dit»); o OCR leu mal"
+  },
+  {
+   "id": "v41-005",
+   "codigo": "v41",
+   "bloco": "@paragrafo 19",
+   "tipo": "variante",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    396
+   ],
+   "antes": "ce péché jette dans les âmes des ténèbres si épaisses, que",
+   "depois": "ce péché jette des ténèbres si épaisses dans les âmes, que",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho"
+  },
+  {
+   "id": "v41-006",
+   "codigo": "v41",
+   "bloco": "@paragrafo 19",
+   "tipo": "variante",
+   "acao": "X",
+   "paginas_1883_pdf": [
+    396
+   ],
+   "antes": "",
+   "depois": "",
+   "ocr": "dans les âmes,",
+   "motivo": "resolvido junto com outro item: v41-005"
+  },
+  {
+   "id": "v42-001",
+   "codigo": "v42",
+   "bloco": "@paragrafo 3",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    408
+   ],
+   "antes": "que",
+   "depois": "mais",
+   "ocr": "mais",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v42-002",
+   "codigo": "v42",
+   "bloco": "@paragrafo 4",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    409
+   ],
+   "antes": "",
+   "depois": "possédé",
+   "ocr": "possédé",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v42-003",
+   "codigo": "v42",
+   "bloco": "@paragrafo 4",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    409
+   ],
+   "antes": "",
+   "depois": "ce",
+   "ocr": "ce",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v42-004",
+   "codigo": "v42",
+   "bloco": "@paragrafo 19",
+   "tipo": "variante",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    421
+   ],
+   "antes": "M.F.,",
+   "depois": "M.F.,",
+   "ocr": "AI. F.,",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho está de acordo com 1883 («M.F.,»); o OCR leu mal"
+  },
+  {
+   "id": "v42-005",
+   "codigo": "v42",
+   "bloco": "@paragrafo 19",
+   "tipo": "variante",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    421
+   ],
+   "antes": "M.F.,",
+   "depois": "M.F.,",
+   "ocr": "AI. F.,",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho está de acordo com 1883 («M.F.,»); o OCR leu mal"
+  },
+  {
+   "id": "v42-006",
+   "codigo": "v42",
+   "bloco": "@paragrafo 19",
+   "tipo": "variante",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    421
+   ],
+   "antes": "M.F.,",
+   "depois": "M.F.,",
+   "ocr": "AI. F.,",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho está de acordo com 1883 («M.F.,»); o OCR leu mal"
+  },
+  {
+   "id": "v42-007",
+   "codigo": "v42",
+   "bloco": "@paragrafo 19",
+   "tipo": "variante",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    421
+   ],
+   "antes": "M.F.,",
+   "depois": "M.F.,",
+   "ocr": "AI. F,,",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho está de acordo com 1883 («M.F.,»); o OCR leu mal"
+  },
+  {
+   "id": "v42-008",
+   "codigo": "v42",
+   "bloco": "@paragrafo 19",
+   "tipo": "variante",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    421
+   ],
+   "antes": "M.F.,",
+   "depois": "M.F.,",
+   "ocr": "AI. F.,",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho está de acordo com 1883 («M.F.,»); o OCR leu mal"
+  },
+  {
+   "id": "v43-001",
+   "codigo": "v43",
+   "bloco": "@epigrafe",
+   "tipo": "trecho-divergente",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    427
+   ],
+   "antes": "VII, 35.)\n\n@paragrafo 1\nQu’il",
+   "depois": "VII, 35.)\n\n@paragrafo 1\nQu’il",
+   "ocr": "vu, »3.'i.) J ^ ^ U ' I L",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho está de acordo com 1883 («VII, 35.)»); o resto é a letra capitular"
+  },
+  {
+   "id": "v43-002",
+   "codigo": "v43",
+   "bloco": "@paragrafo 3",
+   "tipo": "variante-pequena",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    428
+   ],
+   "antes": "",
+   "depois": "plus",
+   "ocr": "plus",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v43-003",
+   "codigo": "v43",
+   "bloco": "@paragrafo 12",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    437
+   ],
+   "antes": "finit",
+   "depois": "mit",
+   "ocr": "mit",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v43-004",
+   "codigo": "v43",
+   "bloco": "@paragrafo 15",
+   "tipo": "variante",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    440
+   ],
+   "antes": "II. – Voyons maintenant",
+   "depois": "II. Voyons maintenant",
+   "ocr": "(1). » IL",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: o «(1)» de 1883 é a chamada da nota que o texto de trabalho já tem ([^13])"
+  },
+  {
+   "id": "v43-005",
+   "codigo": "v43",
+   "bloco": "@paragrafo 20",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    443
+   ],
+   "antes": "son",
+   "depois": "un",
+   "ocr": "un",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v44-001",
+   "codigo": "v44",
+   "bloco": "@paragrafo 1",
+   "tipo": "trecho-divergente",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    447
+   ],
+   "antes": "Ce sourd et muet,",
+   "depois": "Ce sourd et muet,",
+   "ocr": "E s o u r ( * e^ m u c t î",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): letra capitular; o texto de trabalho está de acordo com 1883"
+  },
+  {
+   "id": "v44-002",
+   "codigo": "v44",
+   "bloco": "@paragrafo 1",
+   "tipo": "variante",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    447
+   ],
+   "antes": "peinture",
+   "depois": "peinture",
+   "ocr": "pein- K'fyxf ture",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): letra capitular; o texto de trabalho está de acordo com 1883 («peinture»)"
+  },
+  {
+   "id": "v44-003",
+   "codigo": "v44",
+   "bloco": "@paragrafo 8",
+   "tipo": "variante",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    452
+   ],
+   "antes": "à",
+   "depois": "à",
+   "ocr": "ii",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): o texto de trabalho está de acordo com 1883 («à»); o OCR leu mal"
+  },
+  {
+   "id": "v44-004",
+   "codigo": "v44",
+   "bloco": "@paragrafo 8",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    452
+   ],
+   "antes": "II",
+   "depois": "Ils",
+   "ocr": "Ils",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v44-005",
+   "codigo": "v44",
+   "bloco": "@paragrafo 8",
+   "tipo": "variante",
+   "acao": "A",
+   "paginas_1883_pdf": [
+    453
+   ],
+   "antes": "vu,",
+   "depois": "vues,",
+   "ocr": "vues,",
+   "motivo": "leitura de 1883, conferida na imagem da página"
+  },
+  {
+   "id": "v44-006",
+   "codigo": "v44",
+   "bloco": "@paragrafo 23",
+   "tipo": "variante-pequena",
+   "acao": "M",
+   "paginas_1883_pdf": [
+    470
+   ],
+   "antes": "à",
+   "depois": "à",
+   "ocr": "",
+   "motivo": "o texto de trabalho já está de acordo com 1883 (a diferença é erro do OCR): em 1883 o «à» não saiu na impressão (espaço em branco); mantido «à» (decisão V5)"
+  }
+ ]
+}

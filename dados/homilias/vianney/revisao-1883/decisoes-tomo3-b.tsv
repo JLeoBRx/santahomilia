@@ -1,0 +1,107 @@
+# Etapa 1C1, segunda passada do tomo 3: trocas curtas entre palavras reais, cada uma conferida na imagem da página de 1883
+# id	acao	arg1	arg2	(A=leitura de 1883; T=texto tirado da imagem; S=trocar arg1 por arg2; M=manter; X=junto com outro item; D=dúvida)
+v45-b001	M	o texto de trabalho já está de acordo com 1883; erro do OCR («monde»)
+v45-b002	A
+v45-b003	A
+v45-b004	A
+v45-b005	M	o texto de trabalho já está de acordo com 1883; erro do OCR («Caïn»)
+v46-b001	A
+v46-b002	M	o texto de trabalho já está de acordo com 1883; erro do OCR («de»)
+v46-b003	A
+v46-b004	A
+v47-b001	A
+v47-b002	A
+v47-b003	A
+v47-b004	M	o texto de trabalho já está de acordo com 1883; erro do OCR («été»)
+v47-b005	A
+v47-b006	A
+v47-b007	A
+v47-b008	A
+v47-b009	A
+v48-b001	A
+v48-b002	M	o texto de trabalho já está de acordo com 1883; erro do OCR («Ah !»)
+v49-b001	A
+v49-b002	M	o texto de trabalho já está de acordo com 1883; erro do OCR («Écoutez»)
+v49-b003	A
+v49-b004	A
+v49-b005	T	soyions. ”
+v49-b006	A
+v49-b007	A
+v50-b001	M	o texto de trabalho já está de acordo com 1883; erro do OCR («monde»)
+v50-b002	A
+v50-b003	M	1883 imprime «aussi bon chrétiens» (erro tipográfico evidente); mantido «bons» (decisão V5)
+v50-b004	A
+v51-b001	M	o texto de trabalho já está de acordo com 1883; erro do OCR («VII»)
+v51-b002	A
+v51-b003	T	mourrions de
+v51-b004	A
+v51-b005	A
+v51-b006	A
+v52-b001	A
+v52-b002	A
+v52-b003	A
+v53-b001	A
+v53-b002	A
+v53-b003	M	o texto de trabalho já está de acordo com 1883; erro do OCR («sa»)
+v53-b004	A
+v53-b005	M	o texto de trabalho já está de acordo com 1883; erro do OCR («pas»)
+v54-b001	M	o texto de trabalho já está de acordo com 1883; erro do OCR («la»)
+v54-b002	A
+v54-b003	M	o texto de trabalho já está de acordo com 1883; erro do OCR («peut»)
+v54-b004	M	o texto de trabalho já está de acordo com 1883; erro do OCR («fait»)
+v54-b005	A
+v54-b006	M	o texto de trabalho já está de acordo com 1883; erro do OCR («faite»)
+v54-b007	A
+v54-b008	A
+v55-b001	M	o texto de trabalho já está de acordo com 1883; erro do OCR («de»)
+v55-b002	A
+v55-b003	A
+v55-b004	A
+v56-b001	A
+v56-b002	A
+v56-b003	S	qui connaît notre intérieure.	qui connaît notre intérieur.
+v56-b004	A
+v57-b001	T	fût
+v57-b002	M	o texto de trabalho já está de acordo com 1883; erro do OCR («Caïn»)
+v57-b003	A
+v57-b004	A
+v57-b005	A
+v57-b006	M	1883 imprime «aie» (erro tipográfico evidente); mantido «ait» (decisão V5)
+v58-b001	M	1883 imprime «souffre» (erro tipográfico evidente); mantido «soufre» (decisão V5)
+v58-b002	M	1883 imprime «vous ravi» (erro tipográfico evidente); mantido «ravit» (decisão V5)
+v58-b003	M	1883 imprime «au moins au trois quarts» (erro tipográfico evidente); mantido «aux» (decisão V5)
+v58-b004	S	IL n’y a point de vertu qui nous rende si agréables	Il n’y a point de vertu qui nous rende si agréable	1883 «si agréable»; no mesmo trecho, «IL» do texto de trabalho (erro de digitação) como em 1883, «Il»
+v59-b001	A
+v59-b002	T	préservé,
+v59-b003	A
+v59-b004	A
+v60-b001	A
+v60-b002	A
+v60-b003	A
+v60-b004	M	o texto de trabalho já está de acordo com 1883; erro do OCR («la»)
+v60-b005	A
+v61-b001	A
+v61-b002	T	a condamnés	1883 «c’est toi qui nous a condamnés», como na frase anterior («c’est toi qui nous a ravi le ciel»), que o texto de trabalho já tem assim
+v61-b003	T	l’a
+v61-b004	M	1883 imprime «qu’ils on reçus» (erro tipográfico evidente); mantido «ont» (decisão V5)
+v61-b005	A
+v61-b006	A
+v61-b007	A
+v61-b008	A
+v61-b009	A
+v62-b001	S	Reddite ergo quœ sunt Cœsaris, Cœsari ; et quæ sunt Dei, Deo.	Reddite ergo quæ sunt Cæsaris, Cæsari ; et quæ sunt Dei, Deo.	epígrafe como em 1883 («quæ», «Cæsaris», «Cæsari»); o texto de trabalho tinha «œ» por «æ»
+v62-b002	M	1883 imprime «celui qu veut» (erro tipográfico evidente); mantido «qui» (decisão V5)
+v62-b003	A
+v62-b004	A
+v62-b005	M	o texto de trabalho já está de acordo com 1883; erro do OCR («yeux»)
+v62-b006	A
+v62-b007	M	o texto de trabalho já está de acordo com 1883; erro do OCR («fil»)
+v62-b008	M	o texto de trabalho já está de acordo com 1883; erro do OCR («fait»)
+v62-b009	A
+v62-b010	A
+v63-b001	A
+v63-b002	A
+v63-b003	A
+v63-b004	S	tu sera, avec moi	tu seras avec moi
+v63-b005	T	Tolentin
+v63-b006	A

@@ -1,0 +1,1012 @@
+# id	acao	arg1	arg2	# acao: A=aplica a leitura de 1883 proposta (ou apaga, se 1883 não tem nada); M=mantém (ruído do OCR); T=troca o trecho por arg1; S=troca arg1 por arg2 perto do item; D=dúvida (mantém e vai para o relatório)
+v01-003	S	soleil et de	soleil, de
+v01-004	A
+v01-005	A
+v01-006	S	Hélas !	moment malheureux, hélas !
+v01-007	A
+v01-008	A
+v01-009	A
+v01-010	A
+v01-011	A
+v01-012	A
+v01-013	A
+v01-014	A
+v01-015	A
+v01-016	A
+v01-017	A
+v01-018	A
+v01-019	A
+v01-020	A
+v01-021	A
+v01-022	A
+v01-023	A
+v01-024	A
+v01-025	S	prêtres ? Autant ils	prêtres ; autant qu’ils
+v01-026	A
+v01-027	A
+v01-028	S	homme ; de celui	Homme, à celui
+v01-029	S	qui l’a roulée et traînée	qui a roulé et traîné
+v01-030	A
+v01-031	A
+v01-032	S	croix marchant devant	croix, qui marchera devant
+v01-033	A
+v01-034	A
+v01-035	A
+v01-036	A
+v01-037	A
+v01-038	A
+v01-039	A
+v01-040	S	Le voilà, votre argent, et comptez-le ; voilà	Le voilà, lisez, et comptez-le. Voilà
+v01-041	A
+v01-042	A
+v01-043	M	1883 «fini,» (OCR «uni»)
+v01-044	A
+v01-045	A
+v01-046	A
+v01-047	A
+v01-048	A
+v01-049	A
+v01-050	S	Les uns prétextent l’ignorance	Les uns, c’est l’ignorance
+v01-051	S	celui qui, le flambeau à la main, a tout vu, tout compté, tout pesé.	celui qui a le flambeau à la main, qui a tout vu, et tout compté, et tout pesé.
+v01-052	X	v01-051
+v01-053	X	v01-051
+v01-054	S	l’on a si souvent parlé de votre bonheur éternel !	l’on parle de votre bonheur éternel ?
+v01-055	A
+v01-056	A
+v01-057	A
+v01-058	A
+v01-059	A
+v01-060	A
+v01-061	S	dangers et offrent de ces occasions.	dangers.
+v01-062	A
+v01-063	A
+v01-064	A
+v01-065	A
+v01-066	A
+v01-067	A
+v01-068	A
+v01-069	A
+v01-070	A
+v01-071	A
+v01-072	A
+v01-073	S	siècles ses biens	siècles, ils
+v01-074	A
+v01-075	S	éternité, qu’il est content en attendant le grand jour du jugement, de voir	éternité et qu’il est content, en attendant ce grand jour, de voir
+v01-076	X	v01-075
+v01-077	A
+v01-078	A
+v01-079	A
+v01-080	A
+v01-081	A
+v01-082	A
+v01-083	A
+v01-084	A
+v01-085	A
+v01-086	S	et n’avons point fait de pénitence ? Hélas	et (qui n’avons) point fait de pénitence ; hélas
+v01-087	A
+v01-088	S	Crions du fond de l’âme : Mon Dieu !. faites-moi	Mon Dieu ! faites-moi
+v02-002	A
+v02-003	A
+v02-004	A
+v02-005	A
+v02-006	A
+v02-007	A
+v02-008	A
+v02-009	A
+v02-010	S	que des choses présentes.\n\n@paragrafo 6\nJe dis donc que la brièveté	que des choses présentes, et non à venir.\n\n@paragrafo 6\nJe dis donc 1° que la brièveté
+v02-011	A
+v02-012	S	3° Je dis que le jugement, bien loin de jeter le chrétien	2° Je dis que le jugement, bien loin de le jeter
+v02-013	A
+v02-014	A
+v02-015	A
+v02-016	A
+v02-017	A
+v02-018	A
+v02-019	A
+v02-020	A
+v02-021	A
+v02-022	A
+v02-023	S	biens, disait : “ Ah !	biens : “ Ah !
+v02-024	T	Ah !
+v02-025	A
+v02-026	A
+v02-027	A
+v02-028	A
+v02-029	A
+v02-030	A
+v02-031	S	qui l’ont imité.	qui les ont imités.
+v02-032	A
+v02-033	A
+v02-034	A
+v02-035	A
+v02-036	S	lui disait : “ J’ai eu une vision	“ J’ai vu, dit saint Ambroise, dans une vision
+v02-037	A
+v02-038	A
+v02-039	T	l’a
+v02-040	A
+v02-041	A
+v02-042	A
+v02-043	A
+v02-044	A
+v02-045	S	qui voudrait s’enrichir par des moyens injustes, s’il était bien convaincu	qui, étant bien convaincu
+v02-046	A
+v02-047	A
+v02-048	A
+v02-049	A
+v02-050	A
+v02-051	A
+v02-052	A
+v02-053	S	du néant de ce monde, l’ont méprisé	du néant de ce monde et de la grandeur des vérités éternelles, l’ont méprisé
+v02-054	S	le moyen de méditer ces vérités avec	le moyen de les méditer avec
+v02-055	A
+v02-056	A
+v02-057	T	de larmes et des
+v02-058	A
+v02-059	A
+v02-060	S	tribunal de Jésus-Christ. Elle demandait	tribunal de Jésus-Christ avec son péché. Elle demandait
+v02-061	A
+v02-062	A
+v02-063	S	à nous qui sommes si pécheurs et... point de pénitence	à nous qui, étant si pécheurs, et point de pénitence
+v02-064	A
+v02-065	A
+v02-066	A
+v02-067	A
+v02-068	A
+v02-069	A
+v02-070	A
+v02-071	A
+v02-072	A
+v02-073	S	tandis que nous, nous n’y pensons pas même : n’étant	tandis que nous n’y pensons pas même. N’étant
+v02-074	A
+v02-075	A
+v02-076	A
+v02-077	A
+v02-078	A
+v02-079	A
+v02-080	S	par de bonnes pensées !	des bonnes pensées ?
+v02-081	A
+v02-082	S	mille ans n’auraient pas été trop longs	mille ans ne seraient pas trop longs
+v02-083	S	éternel : il va	éternel qui va
+v02-084	A
+v02-085	S	et, pour l’éternité, j’ai fait	et j’ai fait
+v02-086	A
+v02-087	A
+v02-088	A
+v02-089	A
+v02-090	A
+v02-091	A
+v02-092	A
+v02-093	A
+v02-094	S	C’est ce que je vous souhaite	Ce que je vous souhaite
+v03-001	A
+v03-002	A
+v03-003	A
+v03-005	A
+v03-006	A
+v03-007	A
+v03-008	S	plaisanteries, par exemple, sur	plaisanteries sur
+v03-009	A
+v03-010	A
+v03-011	S	l’aveuglement de l’âme. Je dis en premier lieu,	l’aveuglement. Je dis,
+v03-012	A
+v03-013	A
+v03-014	A
+v03-015	A
+v03-016	S	En deuxième lieu, je dis	En troisième lieu : je dis
+v03-017	A
+v03-018	A
+v03-019	A
+v03-020	S	mais cela n’empêcha	mais, la crainte n’empêcha
+v03-021	A
+v03-022	A
+v03-023	A
+v03-024	A
+v03-025	T	n’avez-vous
+v03-026	A
+v03-027	S	ou vous êtes sorti pour le dire dehors !	ou êtes-vous sorti pour le dire dehors ?
+v03-028	A
+v03-029	A
+v03-030	A
+v03-031	A
+v03-032	A
+v03-033	A
+v03-034	A
+v03-035	A
+v03-036	A
+v03-037	A
+v03-038	A
+v03-039	S	confiance en elle, comme on dit : Où	confiance en elle : où
+v03-040	S	ne seraient pas si bien, si elles ne savaient pas	ne seraient pas si bien ce qu’elles (sont) si elles ne savaient pas
+v03-041	A
+v03-042	A
+v03-043	A
+v03-044	S	par terre ou se jette dans	par terre, se jetant dans
+v03-045	A
+v03-046	S	Savez-vous pourquoi les autres vous raillent ? C’est	Savez-vous pourquoi l’on vous raille ? c’est
+v03-047	A
+v03-048	A
+v03-049	A
+v03-050	A
+v03-051	A
+v03-052	A
+v03-053	S	Ah ! M.F., c’est que la vie des personnes, de piété qui sont sérieuses, est la condamnation de notre vie lâche et indifférente : Il est	Hélas ! M.F., c’est que la vie d’une personne de piété qui est sérieuse est la condamnation de notre vie lâche et indifférente. Il est
+v03-054	A
+v03-055	S	la leur propre ? Mais	la leur. Mais
+v03-056	A
+v03-057	A
+v03-058	A
+v03-059	A
+v03-060	A
+v03-061	A
+v03-062	S	heureux, et aussi ceux qui sont autour d’eux !	heureux et ceux qui sont autour !
+v03-063	X	v03-062
+v03-064	A
+v03-065	A
+v03-066	S	écrasés par sa justice. Mais,	écrasés par la justice de Dieu. Mais,
+v03-067	S	Mais, direz-vous, pour faire	Mais pour faire
+v03-068	A
+v03-069	A
+v03-070	A
+v03-071	S	tant souffert que, vous ne pourrez jamais le comprendre, dans la crainte	souffert tout ce que vous ne pourrez jamais comprendre, crainte
+v03-072	X	v03-071
+v03-073	S	Sont-ils, M.F., maintenant fâchés d’avoir méprisé	Sont-ils fâchés, M.F., maintenant, d’avoir méprisé
+v03-074	X	v03-073
+v03-075	A
+v03-076	S	pourquoi aimer le monde, tandis que nous avons promis avec serment de le haïr et de le mépriser	pourquoi (aimer) le monde que nous avons promis avec serment de haïr et de mépriser
+v03-077	X	v03-076
+v03-078	X	v03-076
+v03-079	S	en portant notre croix tous	portant (sa croix) tous
+v04-003	S	vous soient remis. C’est-à-dire, M.F., quiconque	vous soient remis ; c’est-à-dire quiconque
+v04-004	S	déjà pardonnés. En effet, nos péchés, remis	déjà pardonnés ; de sorte que nos péchés remis
+v04-005	S	celui de la pénitence, que dans celui du baptême, Dieu	celui de la pénitence. Dans celui du baptême Dieu
+v04-006	A
+v04-007	A
+v04-008	A
+v04-009	A
+v04-010	A
+v04-011	A
+v04-012	A
+v04-013	S	les larmes ; prions donc et pleurons en pensant	les larmes, en pensant
+v04-014	A
+v04-015	A
+v04-016	A
+v04-017	A
+v04-018	S	sans cela, ce que nous faisons de fait que	sans cela tout ce que nous faisons ne fait que
+v04-019	T	avoir bien
+v04-020	A
+v04-021	A
+v04-022	S	le Seigneur lui pardonné et cependant il pleure	le Seigneur lui pardonne. Il pleure
+v04-023	A
+v04-024	A
+v04-025	A
+v04-026	S	rien de si facile, comme vous allez	rien de si facile à faire, comme vous allez
+v04-027	A
+v04-028	A
+v04-029	A
+v04-031	A
+v04-032	A
+v04-033	A
+v04-034	A
+v04-035	S	mortels et que la pénitence imposée soit en soi considérable ; il doit	mortels ; il doit
+v04-036	A
+v04-037	A
+v04-038	S	retournez vous confesser. Si, par exemple, il vous ordonne de faire	y retournez. Par exemple, il vous aura ordonné de faire
+v04-039	X	v04-038
+v04-040	S	au bon Dieu ; s’il vous commande de vous mortifier	au bon Dieu. Il vous aura commandé de vous mortifier
+v04-041	A
+v04-042	A
+v04-043	A
+v04-044	A
+v04-045	A
+v04-046	M	1883 repete «dans» na quebra de linha (erro tipográfico)
+v04-047	A
+v04-048	A
+v04-049	A
+v04-050	S	contre vous, mon Sauveur	contre vous qui étiez mon Sauveur
+v04-051	A
+v04-052	A
+v04-053	A
+v04-054	S	celles qui regardent le corps	ce qui regarde le corps
+v04-055	S	qu’au corps : on les appelle aumônes spirituelles.	qu’au corps.
+v04-056	A
+v04-057	A
+v04-058	S	damnation certaine ?	damnation ?
+v04-059	A
+v04-060	A
+v04-061	A
+v04-062	A
+v04-063	A
+v04-064	A
+v04-065	A
+v04-066	A
+v04-067	A
+v04-068	A
+v04-069	A
+v04-070	T	que l’on
+v04-071	A
+v04-072	S	perdu de valeur :	perdu :
+v04-073	A
+v04-074	S	autant que vous avez pu en donner de mauvais, en disant	autant que de mauvais que vous avez pu en donner, en disant
+v04-075	A
+v04-076	S	et les prier de ne pas les croire	que vous les priez de ne pas les croire
+v04-077	S	les ont-ils vus travailler	vous ont-ils vu travailler
+v04-078	A
+v04-079	A
+v05-002	A
+v05-003	A
+v05-004	A
+v05-006	A
+v05-007	A
+v05-008	A
+v05-009	A
+v05-010	A
+v05-011	A
+v05-012	A
+v05-013	S	la demeure même des animaux	une demeure, même des animaux
+v05-014	A
+v05-015	A
+v05-016	A
+v05-017	A
+v05-018	S	dans leur repos et leur abondance	dans le repos et l’abondance
+v05-019	A
+v05-020	A
+v05-021	S	faire de même, aimer ce qu’il a aimé	faire de même si nous voulons aimer ce qu’il a aimé
+v05-022	A
+v05-023	S	commodités, même de celles qui paraissent nécessaires	commodités qui paraissent si nécessaires
+v05-024	S	l’indigence. Il va même	l’indigence et va même
+v05-025	A
+v05-026	A
+v05-027	A
+v05-028	A
+v05-029	S	3° parce que les richesses	3° Que les richesses
+v05-030	M	1883 omite «nous» em «pourrions refuser» (erro tipográfico evidente)
+v05-031	A
+v05-032	A
+v05-033	A
+v05-034	A
+v05-035	S	avec eux, tous les ennemis	et tous les ennemis
+v05-036	A
+v05-037	S	le plus grand nombre se livrer à des crimes	le plus grand nombre qui se livrent à des crimes
+v05-038	A
+v05-039	A
+v05-040	A
+v05-041	A
+v05-042	S	peuples, même à ceux dont	peuples dont
+v05-043	S	qui veut nous combler	qui nous comble
+v05-044	A
+v05-045	A
+v05-046	A
+v05-047	A
+v05-048	A
+v05-049	S	toute charnelle et toute païenne. Voyez, malheureux, quelle ressemblance entre vous et moi ! Voici mon Évangile, et voilà votre foi. Voici mon humilité et mon anéantissement, et voilà votre orgueil, votre ambition et votre vanité. Voilà votre avarice, avec mon détachement des choses de ce monde. Voilà votre dureté pour les pauvres et le mépris que vous en avez fait ; voici ma charité et mon amour pour eux. Voilà toutes vos intempérances, avec-mes jeûnes et mes mortifications. Voilà toutes vos froideurs et toutes vos irrévérences dans le temple de mon Père ; voilà toutes vos profanations, tous vos sacrilèges, et tous les scandales que vous avez donnés à mes enfants ; voilà toutes les âmes que vous avez perdues, avec toutes les souffrances et tous les tourments que j’ai endurés pour les sauver !	toute charnelle et toute païenne. Voilà, misérable, mon Évangile, et voilà votre foi. Voilà mon humilité et mon anéantissement, et voilà votre orgueil. Voyez, malheureux, quelle ressemblance entre vous et moi ! Voilà votre ambition et votre vanité. Voilà mon Évangile, et voilà votre foi. Voilà votre avarice avec mon détachement des choses de ce monde. Voilà votre dureté pour les pauvres et le mépris que vous en avez fait. Voilà ma charité et mon amour pour eux. Voilà toutes vos intempérances avec mes jeûnes et mes mortifications. Voilà toutes vos froideurs et toutes vos irrévérences dans le lieu saint avec le respect que j’ai fait paraître dans le temple de mon Père. Voilà toutes vos profanations, tous vos sacrilèges et tous les scandales que vous avez donnés à mes enfants. Voilà toutes les œuvres que vous avez perdues avec toutes mes souffrances et mes tourments que j’ai endurés pour les sauver !	passagem reordenada em 1883; «les-œuvres» de 1883 lido como «les œuvres» (hífen tipográfico)
+v05-050	X	v05-049
+v05-051	X	v05-049
+v05-052	X	v05-049
+v05-053	X	v05-049
+v05-054	X	v05-049
+v05-055	A
+v05-056	A
+v05-057	S	leurs imprécations, de leurs malédictions, de leurs blasphèmes et de leur désespoir	ses imprécations, de ses malédictions, de ses blasphèmes et de son désespoir
+v05-058	X	v05-057
+v05-059	A
+v05-060	S	notre chair, qui a passé	notre chair et a passé
+v05-061	A
+v05-062	T	de
+v05-063	A
+v06-001	A
+v06-002	A
+v06-003	S	au lieu que nous, nous le connaissons	au lieu que nous le connaissons
+v06-004	A
+v06-005	A
+v06-006	A
+v06-007	S	enflé d’orgueil et rempli	enflé, animé, rempli
+v06-008	S	qui déjà verse des larmes	déjà versant des larmes
+v06-009	A
+v06-010	A
+v06-011	A
+v06-012	S	soit tombée dans l’indigence. Il ne s’en tient pas	tombât dans l’indigence. Il ne s’en tint pas
+v06-013	A
+v06-014	T	dû
+v06-015	S	va-t-il aller, ce divin	il va aller ce divin
+v06-016	A
+v06-017	A
+v06-018	A
+v06-019	A
+v06-020	S	misère bien volontairement. Il	misère, quoique bien volontaire. Il
+v06-021	A
+v06-022	A
+v06-023	A
+v06-024	A
+v06-025	A
+v06-026	A
+v06-027	A
+v06-028	A
+v06-029	A
+v06-030	A
+v06-031	A
+v06-032	A
+v06-033	A
+v06-034	A
+v06-035	S	En premier lieu, un bon chrétien	Un bon chrétien
+v06-036	A
+v06-037	T	ne
+v07-001	A
+v07-002	A
+v07-003	A
+v07-004	A
+v07-005	A
+v07-006	S	nous sommes créés ? – Eh !	nous sommes créés au milieu de tant de misères ? Eh !
+v07-007	S	combien, depuis hier	combien qui, depuis hier
+v07-008	A
+v07-009	A
+v07-010	A
+v07-011	A
+v07-012	A
+v07-013	A
+v07-014	A
+v07-015	A
+v07-016	S	M.F., à ce que, tant que	M.F., que tant que
+v07-017	A
+v07-018	A
+v07-019	S	quand nous ne le savons pas nous-mêmes ? – Mais	quand nous ne le savions pas ? Mais
+v07-020	A
+v07-021	A
+v07-022	A
+v07-023	A
+v07-024	S	nous dit lui-même : “ Si deux ou trois personnes s’unissent ensemble “ pour prier	nous dit lui-même que “ si deux ou trois personnes s’unissent ensemble pour prier
+v07-025	A
+v07-026	A
+v07-027	A
+v07-028	A
+v07-029	A
+v07-030	S	intention, vous disent-ils ; et encore : “ C’est pour rire	intention, vous disent-ils encore ; c’est pour rire
+v07-031	A
+v07-032	A
+v07-033	S	en vous disant : “ Si votre œil droit	en vous disant que “ si votre œil droit
+v07-034	A
+v07-035	T	Malheureux, que fais-tu ?
+v07-036	T	Osée. Il
+v07-037	A
+v07-038	A
+v07-039	A
+v07-040	A
+v07-041	A
+v07-042	A
+v08-001	A
+v08-002	S	Nous sommes encore peut-être plus indignes de ce bonheur que ce peuple infortuné des Juifs. Si nous sommes nés dans le sein de l’Église catholique, pendant que tant d’autres périssent en dehors, c’est par un effet de la bonté de Dieu pour nous. Parlons donc de la vocation à la foi. Considérant la foi dans les Mages, nous verrons qu’ils en pratiquaient les œuvres et que leur fidélité à la grâce fut prompte, généreuse et persévérante. Ensuite nous comparerons notre foi si faible à celle des Mages qui était si vive. Enfin nous parlerons de la reconnaissance que nous devons à Dieu pour le don de la foi qu’il nous a accordé. Pourrions-nous jamais assez remercier le Seigneur d’un tel bonheur ?	Nous sommes encore peut-être plus indignes de ce bonheur que ce peuple infortuné, si nous sommes nés dans le sein de l’Église catholique, pendant que tant d’autres périssent en dehors, c’est par un effet de sa bonté pour nous : pourrions-nous jamais remercier le Seigneur d’un tel bonheur ? Cependant, M.F., toute notre reconnaissance ne doit pas se terminer là ; il faut encore, si nous voulons la conserver, en pratiquer les œuvres à l’exemple des Mages. Oui, leur fidélité à la grâce fut prompte, généreuse et persévérante. Telles sont les qualités que doit avoir la nôtre.	o fim do parágrafo foi reescrito em 1893; volta o texto de 1883
+v08-003	X	v08-002
+v08-004	X	v08-002
+v08-006	S	I. – 1° Nous disons d’abord que la fidélité des Mages à la grâce fut prompte	Nous disons d’abord que leur vocation à la foi fut prompte
+v08-007	A
+v08-008	S	2° En deuxième lieu, M. .F.,	En deuxième lieu, M.F.,
+v08-009	A
+v08-010	A
+v08-011	T	espérance
+v08-012	A
+v08-013	S	et ils leur demandent dans	et leur demander dans
+v08-014	A
+v08-015	A
+v08-016	A
+v08-017	A
+v08-018	A
+v08-019	A
+v08-020	A
+v08-021	A
+v08-022	A
+v08-023	S	ôte comme aux Juifs ce don précieux de la foi, pour	ôte ce don précieux de la foi comme aux Juifs pour
+v08-024	X	v08-023
+v08-025	A
+v08-026	S	ou plutôt, c’est ce que disent tous	ou plutôt c’est le raisonnement de tous
+v08-027	S	moins mérités que nous, ou en avaient fait meilleur usage que nous qui avions été mis à la place des Juifs, et d’où cependant la foi a été transportée ailleurs.	moins mérités que nous, d’où la foi a été transportée ailleurs, ou en ont fait meilleur usage que nous qui avions été mis à la place des Juifs.
+v08-028	X	v08-027
+v08-029	A
+v08-030	A
+v08-031	A
+v08-032	A
+v08-033	S	qui en avait soin. Il leur raconta que le Sauveur avait	qui en avait soin. Mais que, pour le Sauveur, il avait
+v08-034	A
+v08-035	S	III. – Et que devons-nous	Et, que devons-nous
+v08-036	A
+v08-037	A
+v08-038	A
+v08-039	A
+v08-040	A
+v08-041	A
+v08-042	A
+v08-043	A
+v09-001	A
+v09-002	A
+v09-003	A
+v09-004	S	encore avec de plus criminelles.	encore plus criminels.
+v09-005	A
+v09-006	A
+v09-007	A
+v09-008	A
+v09-009	A
+v09-010	S	créés, chacun dans celui que Dieu nous a destiné, si nous y apportons les dispositions que Dieu demande de nous :	créés, (si c’est celui que Dieu nous a destiné ;) si nous y apportons les dispositions que Dieu demande de nous ;
+v09-011	A
+v09-012	S	il semble qu’on n’aura jamais assez fait	il semble qu’ils n’auront jamais assez fait
+v09-013	A
+v09-014	A
+v09-015	A
+v09-016	A
+v09-017	S	demande d’eux ; il leur accordera par ses sacrements les grâces qui leur sont promises	demande d’eux pour leur accorder les grâces qui leur sont promises par ses sacrements
+v09-018	X	v09-017
+v09-019	A
+v09-020	A
+v09-021	S	garçons fut archevêque, et il a été un saint ; un second ; religieux ; un autre, président dans une chambre, lequel fit	garçons fut archevêque qui a été un saint ; un, religieux ; un autre, président dans une chambre, qui fit
+v09-022	X	v09-021
+v09-023	X	v09-021
+v09-024	A
+v09-025	A
+v09-026	A
+v09-027	S	1° C’est d’être suffisamment instruit des devoirs de son état et des misères qu’on y éprouve. 2° C’est d’être en état de grâce, c’est-à-dire d’avoir fait	1° C’est d’être en état de grâce, c’est-à-dire avoir fait	1883 só tem uma disposição neste ponto
+v09-028	X	v09-027
+v09-029	S	sacrement des vivants ; il faut donc que notre âme soit exempte de péchés, ; 2° A défaut d’être en état de grâce, on commet	sacrement des vivants, c’est-à-dire qu’il faut que notre âme soit exempte de péchés ; 2° à défaut d’être en état de grâce, il commet
+v09-030	X	v09-029
+v09-031	S	ne sait pas ce qu’est le sacrement qu’elle va recevoir, qui l’a institué, quelles grâces	ne sait pas quel est le sacrement qu’elle va recevoir, qui l’a institué, et quelles grâces
+v09-032	X	v09-031
+v09-033	A
+v09-034	A
+v09-035	S	et que c’est le 25 mars ; que c’est le 25 décembre que ce Jésus est venu	et que c’est le 25 mars ; que c’est le 25 décembre qu’il est venu
+v09-036	S	institué les prêtres en leur disant ces paroles : “ Faites ceci en mémoire de moi. Toutes les fois que vous direz les mêmes paroles, vous changerez comme moi le pain en mon corps, le vin en mon sang.[^1] ” Peut-être	institué les prêtres, par ces paroles, en leur disant : Faites ceci en mémoire de moi. Toutes les fois que vous direz les mêmes paroles vous changerez comme moi, le pain en mon corps, le vin en mon sang.[^1] Peut-être
+v09-037	X	v09-036
+v09-038	A
+v09-039	A
+v09-040	A
+v09-041	A
+v09-042	S	que les sacrements n’ont eu	que les.... n’ont eu
+v09-043	A
+v09-044	S	ils sont toujours après elles, les disputent	ils sont toujours après ; les disputent
+v09-045	A
+v09-046	S	sauver, qu’il a attachées à votre vocation, vous rendraient	sauver, votre vocation vous rendraient
+v09-047	A
+v09-048	A
+v09-049	A
+v09-050	S	bénira votre mariage ; au lieu que pour ceux qui	bénit votre mariage. Au lieu que ceux qui
+v09-051	A
+v09-052	A
+v09-053	S	qu’il n’y a pas un mariage, pas un ménage tous les deux cents, qui soit véritablement	qu’il n’y en a pas un tous les deux cents qui soit véritablement
+v09-054	X	v09-053
+v09-055	S	Mon Dieu, sont-ce bien là des chrétiens	Mon Dieu, est-ce là bien des chrétiens
+v09-056	S	ou, s’ils les ont fréquentés, ne l’ont fait que pour les profaner ?	ou, s’ils les ont fréquentés, cela n’a été que pour les profaner.
+v09-057	A
+v09-058	A
+v09-059	S	se font l’une à l’autre de s’épouser	se font l’une l’autre de s’épouser
+v09-060	A
+v09-061	A
+v09-062	A
+v09-063	A
+v09-064	S	que le nombre en est grand, de ces malheureux, et qui dorment	que le nombre en est grand et qui dorment
+v09-065	A
+v09-066	A
+v09-067	A
+v09-068	A
+v09-069	A
+v09-070	S	les païens pour modèles, lesquels même ne font pas	les païens pour modèles, puisqu’ils ne font pas
+v09-071	A
+v09-072	S	ce n’est pas votre argent que nous dépensons ; nous ne vous devons rien.	ce n’est pas votre argent, nous ne vous devons rien.
+v09-073	S	sans parler de tout ce qui se passe entre les femmes. Mon Dieu, sont-ce là des chrétiens	sans parler de tout ce qui se passe entre les femmes. Hélas ! mon Dieu, est-ce là des chrétiens
+v09-074	S	tout ce que je sais, c’est que ce sont de pauvres âmes	tout ce que je sais, ce sont de pauvres âmes
+v09-075	A
+v09-076	A
+v09-077	S	mais de se réjouir dans le Seigneur	mais c’est permis dans le Seigneur
+v09-078	S	le bon Dieu nous punirait ; pourtant nous en voyons	le bon Dieu nous punirait : puisque nous en voyons
+v09-079	S	et, ce qu’il aurait pu dépenser, le donner aux pauvres pour attirer les divines bénédictions	et, ce qu’il aurait pu dépenser, donner aux pauvres pour attirer les bénédictions
+v09-080	X	v09-079
+v09-081	S	perdus ! De ceux qui	perdus ! Ceux qui
+v09-082	A
+v09-083	S	qui entrent dans ces bonnes dispositions et qui y persévèrent	qui y entrent et qui persévèrent
+v10-003	S	Avant qu’ils sortent de là	Avant de sortir de là
+v10-004	A
+v10-005	S	I. – Mon dessein, M.F., n’est pas de vous parler longuement des	Mon dessein, M.F., n’est pas de vous parler des	1883 não tem o «I. –» nem «longuement»
+v10-006	A
+v10-007	A
+v10-008	A
+v10-009	S	notre prière, pour avoir cette puissance, doit être animée	notre prière, afin qu’elle ait cette puissance, il faut qu’elle soit animée
+v10-010	A
+v10-011	A
+v10-012	A
+v10-014	A
+v10-015	S	promet au bon Dieu de changer sa vie, et de faire, avec le secours	promet au bon Dieu de changer de vie et qu’il fera, avec le secours
+v10-016	A
+v10-017	A
+v10-018	A
+v10-019	S	temps en temps. Et je vous montrerais encore, si je voulais, que	temps en temps. Cependant je vous montrerais si je voulais que
+v10-020	X	v10-019
+v10-013	S	pouvait le soutenir ? – C’est, me direz-vous, la, grâce. – Cela est vrai, mais cette grâce n’est-elle pas	pouvait le soutenir ? C’est, me direz-vous, la grâce. Cela est vrai, mais n’est-ce pas
+v10-021	M	é a nota de rodapé de 1883 («Note du Vén.»), lida pelo OCR como texto; a nota existe no texto de trabalho e é conferida na etapa das notas
+v10-022	A
+v10-023	A
+v10-024	A
+v10-025	A
+v10-026	A
+v10-027	S	Et d’abord voyons sa foi. Nous disons	Voyons sa foi et son espérance. Nous disons	em 1883 a frase continua o parágrafo anterior («menteur ; voyons sa foi»); a divisão de parágrafos do texto de trabalho foi mantida
+v10-028	X	v10-027
+v10-029	A
+v10-030	S	il y a pour les pécheurs un enfer éternel, dont	il y a un enfer éternel pour les pécheurs, dont
+v10-031	X	v10-030
+v10-032	S	ils l’empêchent, autant qu’ils peuvent, de voir les horreurs	ils lui empêchent de voir autant qu’ils peuvent, les horreurs
+v10-033	X	v10-032
+v10-034	S	qui ni ne pense à quitter le plaisir, ni ne veut	qui ne pense, ni (à quitter le) plaisir, ni ne veut
+v10-035	A
+v10-036	S	qui le porte à aimer Dieu de tout son cœur	qui le porte à l’aimer de tout son cœur
+v10-037	S	de ne plus le commettre, et de le combattre	de ne le plus commettre ; et enfin de le combattre
+v10-038	S	partout où nous le trouverons. Vous voyez	partout où nous le trouverons, et n’aimer (rien) que Dieu et par rapport à Dieu. Vous voyez
+v10-039	A
+v10-040	S	pauvre aveugle, il voit bien tes péchés, il ne les voit que trop	pauvre aveugle qu’il voit bien tes péchés, et que trop
+v10-041	X	v10-040
+v10-042	A
+v10-043	A
+v10-044	S	Tais-toi, mon ami, tu ne sais ce que tu dis. Certainement il est bon	Taisez-vous, mon ami, vous ne savez ce que vous dites. Certainement qu’il est bon
+v10-045	S	“ Mon Dieu, dit-il, pardonnez mes péchés par les mérites	“ Mon Dieu, pardonnez mes péchés, dit-il, par les mérites
+v10-046	X	v10-045
+v10-047	S	dans le péché et qui, ni ne pense à en sortir, ni ne le veut ; et je dis de plus, que à lui seul il fait	dans le péché, qui, ni ne pense à en sortir, et ni ne le veut ; et je dis de plus, que lui seul fait
+v10-048	X	v10-047
+v10-049	X	v10-047
+v10-050	S	nous tenons, comme les Juifs, Jésus-Christ cloué sur la croix ; avec eux	nous le tenons cloué sur la croix comme les Juifs ; avec eux
+v10-051	X	v10-050
+v10-052	S	Si vous en venez là, l’intention de tous les damnés qui maintenant brûlent, n’était	Si vous vous en tenez là, l’intention de tous les damnés qui maintenant brûlent, leur intention n’était
+v10-053	X	v10-052
+v10-054	S	avec le péché dans son cœur n’a pas	avec le péché dans son cœur sans intention, n’a pas
+v10-055	S	ou : Je m’en confesserai au plus tôt. Écoutez ce dernier mensonge !	ou : je m’en confesserai. Écoutez plutôt ce mensonge !
+v10-056	A
+v10-057	S	aveugle ! cependant je le dis sans crainte d’exagérer, au moins	aveugle ! Cependant (je le dis) sans crainte de mentir, au moins
+v10-058	A
+v11-004	A
+v11-005	A
+v11-006	A
+v11-007	S	donnés, sont d’autant plus coupables ; il est	donnés ; il est
+v11-008	S	qu’ils ne connaissaient pas, des lois qu’ils n’ont pas connues	qu’ils ne connaissent pas ou qu’ils n’ont pas connues
+v11-009	A
+v11-010	A
+v11-011	A
+v11-012	S	ces pauvres infortunées sans en être touché de compassion. Mais qu’elles se consolent dans leurs malheurs : les maux qu’elles vont endurer seront infiniment moins rigoureux que ceux des chrétiens. Mon Dieu ! pourra dire chacune d’elles, pourquoi	ces pauvres infortunés sans en être touché de compassion. Mais consolez-vous dans vos malheurs : les maux que vous allez endurer seront infiniment moins rigoureux que ceux des chrétiens. Mon Dieu ! pourquoi
+v11-013	X	v11-012
+v11-014	X	v11-012
+v11-015	A
+v11-016	A
+v11-017	A
+v11-018	A
+v11-019	A
+v11-020	S	malgré cela, je veux ne venir dans	malgré cela je ne veux venir dans
+v11-021	S	je veux par mes parures et par mon air séduisant vous ravir l’honneur que l’on vous rend : je prendrai	je veux vous ravir l’honneur que l’on vous rend par mes parures et par mon air séduisant : je prendrai
+v11-022	X	v11-021
+v11-023	A
+v11-024	A
+v11-025	A
+v11-026	S	C’est, me direz-vous, la profanation d’un ciboire qui est destiné à renfermer Jésus-Christ sous les espèces du pain, ou encore d’un calice, qui est sanctifié	C’est, me direz-vous, un ciboire qui est destiné à renfermer (Jésus-Christ) sous les espèces du pain. C’est encore un calice qui est sanctifié
+v11-027	X	v11-026
+v11-028	A
+v11-029	A
+v11-030	A
+v11-031	S	nous aider à nous sauver. – Hélas ! dira chacun d’eux, ces tristes	nous aider à nous sauver. Hélas ! ces tristes
+v11-032	S	ni s’en défaire, ni s’en détourner.	ni le défaire, ni s’en détourner.
+v11-033	S	et combien la vertu est d’un grand prix	et que la vertu fût d’un si grand prix
+v11-034	A
+v11-035	S	mais consolez-vous d’autant, vos tourments	mais consolez-vous, vos tourments
+v11-036	S	engloutis ; cette mer qui, tant de fois,	engloutis ; cette mer, dis-je, qui, autrefois donnait tant de fertilité à leurs campagnes et faisait toute la richesse de leur ville ; cette mer qui, tant de fois,
+v11-037	A
+v11-038	A
+v11-039	S	clouer sur la croix, demander miséricorde	clouer sur la croix et demander miséricorde
+v11-040	A
+v11-041	A
+v11-042	A
+v11-043	A
+v11-044	A
+v11-045	A
+v11-046	A
+v11-047	A
+v11-048	A
+v11-049	S	prononcera votre sentence de réprobation. Au lieu de vous servir de viatique pour le ciel, la communion ne sera pour vous autre chose qu’une masse de plomb pour vous précipiter avec plus de rapidité dans les abîmes ; vous tiendrez comme Joab l’autel, vous serez, comme lui, tout couvert du sang adorable de Jésus-Christ ; avec cela vous tomberez en enfer.	prononcera notre sentence de réprobation. Au lieu de nous servir de viatique pour le ciel : ce ne sera autre chose que comme une masse de plomb pour nous précipiter avec plus de rapidité dans les abîmes ; nous tiendrons comme Joab l’autel ; nous serons comme lui, tout couvert du sang adorable de Jésus-Christ : avec cela nous tomberons en enfer.	1883 fala na primeira pessoa do plural (nous/notre) em todo o trecho
+v11-050	X	v11-049
+v11-051	A
+v11-052	A
+v11-053	S	un Dieu qui est descendu du ciel	un Dieu qui, pour lui, est descendu du ciel
+v11-054	A
+v11-055	A
+v11-056	A
+v11-057	S	de la foi, et elles viendront	de la foi et viendront
+v11-058	S	dans l’aveuglement et y périr ! Ô mon Dieu	dans l’aveuglement ; et nous y périrons. Ô mon Dieu
+v12-002	A
+v12-003	S	Et non seulement ils sont dangereux, mais nous les trouvons partout	Cependant, M.F., quelque dangereux qu’ils soient, nous les trouverons partout
+v12-004	S	Je vous dirai encore, M.F., que nous	Cependant, M.F., je vous dirai que nous
+v12-005	S	cette jalousie, cette envie	cette jalousie et cette envie
+v12-006	A
+v12-007	S	ou pour entendre une fois la sainte messe	ou pour entendre une sainte messe
+v12-008	A
+v12-009	S	c’est que nous fermons les yeux, et que nous nous bouchons les oreilles	c’est que nous fermons les yeux, et nous bouchons nos oreilles
+v12-010	S	c’est là qu’ils sont cachés, que nous les connaîtrons	c’est là où ils sont cachés, où nous les connaîtrons
+v12-011	A
+v12-012	S	il examiné tous les mouvements de notre cœur. À celui qui est sujet à l’orgueil, il met	il examinera tous les mouvements de notre cœur. Celui qui est sujet à l’orgueil, il lui met
+v12-013	X	v12-012
+v12-014	S	À celui qui aime l’argent, il fait envisager	À celui qui aime l’argent, il lui fait envisager
+v12-015	S	il met sans cesse dans l’esprit	il lui met sans cesse dans l’esprit
+v12-016	S	il fait croire que l’on a bonne	il leur fait croire que l’on a bonne
+v12-017	S	Qui pourra les dévoiler ? – M.F., le voici : ceux-là seuls qui les sentent, qui les combattent	Qui pourra les connaître ? M.F., les voici : ceux-là seuls qui les sentent et qui les combattent
+v12-018	X	v12-017
+v12-019	A
+v12-020	A
+v12-021	A
+v12-022	A
+v12-023	A
+v12-024	S	vous n’avez que trois choses à faire ; les voici	vous n’avez que trois choses à faire et les voici
+v12-025	A
+v12-026	A
+v12-027	A
+v12-028	A
+v12-029	A
+v12-030	A
+v12-031	A
+v12-032	S	et que, sans un miracle de la grâce, vous mourrez ; le démon	et que vous mourrez, sans un miracle de la grâce ; le démon
+v12-033	X	v12-032
+v12-034	A
+v12-035	S	3° Mais voici le dernier moyen que nous devons prendre pour vaincre l’ennemi de notre salut : c’est la prière.	III. Mais voici le dernier moyen que nous devons prendre pour vaincre l’ennemi de notre salut, qui est la prière.
+v12-036	X	v12-035
+v12-037	S	que la prière est non seulement bien efficace	que non-seulement la prière est bien efficace
+v12-038	X	v12-037
+v12-039	S	sur nous-mêmes, sur tous les mouvements de notre cœur, nous aurons	sur nous-mêmes, sur tous les mouvements de nos cœurs, nous aurons
+v12-040	S	qui se soit converti sans avoir eu recours à la prière	qui se soit converti qui n’ait pas eu (recours) à la prière
+v12-041	S	il nous tente davantage que celui où nous prions ; il fait	il nous tente davantage : il fait
+v12-042	A
+v12-043	S	ouverte à tout venant ? N’est-ce pas	ouverte à tous les vents, n’est-ce pas
+v12-044	S	dès que nous laissons nos prières, nous courons à grands pas vers l’enfer : de telle sorte	dès que nous les laissons nous courons à grands pas vers l’enfer : (de telle sorte)
+v12-045	A
+v12-046	A
+v13-001	M	letra capitular; o texto de trabalho está de acordo com 1883
+v13-002	A
+v13-003	S	ne nous y trompons pas nécessairement la parole de Dieu produira en nous des fruits, ou bons	ne nous y trompons pas : nécessairement la parole de Dieu produira des fruits en nous ou bons
+v13-004	A
+v13-005	S	de la parole de Dieu ; 2° comment les chrétiens ont l’habitude de la recevoir ; et 3° les dispositions	de la parole de Dieu, et 2° les dispositions	o plano do sermão em 1883 tem só dois pontos
+v13-006	A
+v13-008	A
+v13-009	A
+v13-010	S	Dites-moi, n’est-ce pas après une instruction que l’on sent son cœur ému et plein de bonnes résolutions ? Hélas ! celui qui méprise la parole de Dieu est bien à plaindre, puisqu’il rejette	Dites-moi, n’est-ce pas après une instruction que nous convenons de tout cela, que l’on sent son cœur ému et plein de bonnes résolutions..., que celui qui méprise la parole de Dieu rejette
+v13-011	X	v13-010
+v13-012	X	v13-010
+v13-013	A
+v01-001	T	Dieu
+v01-002	M	letra capitular
+v02-001	M	letra capitular
+v03-004	M	1883 também tem «1°» (o OCR leu mal)
+v04-001	S	Tel est, M.F., le langage	Tel fut, M.F., le langage
+v04-002	S	son désert pour apprendre de	son désert, afin d’apprendre de
+v04-030	A
+v05-001	M	letra capitular
+v05-005	M	1883 também tem «1°» (o OCR leu mal)
+v10-001	M	letra capitular
+v10-002	M	letra capitular
+v11-001	S	(S. Matth., VIII, !2.)	(S. Matth., VIII, 12.)	«!2» do texto de trabalho é erro de digitação; o resto é a letra capitular
+v11-002	A
+v11-003	A
+v12-001	M	o texto de trabalho já está de acordo com 1883 («à mille passions, en butte»); o OCR leu mal a linha da letra capitular
+v08-005	X	v08-002
+v13-007	M	ruído do OCR (um ponto na imagem)
+v13-014	S	la parole de Dieu qu’ils ont ouvert les yeux de l’âme et compris le peu de durée et la caducité des choses créées, qu’ils se sont mis à chercher les biens éternels ? Un saint Antoine	la parole de Dieu qui leur a fait ouvrir les yeux de l’âme en leur faisant comprendre le peu de durée et la caducité des choses créées, en leur faisant chercher les biens éternels, un saint Antoine
+v13-015	X	v13-014
+v13-016	X	v13-014
+v13-017	S	et là, en présence	et là, étant en présence
+v13-018	A
+v13-019	S	lui dit à l’oreille l’officier avec	lui dit l’officier à l’oreille avec
+v13-020	S	et c’est. précisément là que le bon Dieu	et c’est précisément là où le bon Dieu
+v13-021	S	je vais mourir de chagrin à vos pieds. ”\n\n@paragrafo 6\n“ Mais il dit cela	je vais mourir à vos pieds de chagrin. ”\n\n@paragrafo 6\n“ Mais il dit cela
+v13-022	X	v13-021
+v13-023	S	Je fus si touché, nous dit-il encore, d’une scène	Je fus si touché, nous dit le Père Bridaine, d’une scène
+v13-024	S	c’est à vous que je dois le ciel	c’est à vous à qui je dois le ciel
+v13-025	S	Est-ce que la parole de Dieu n’a pas	est-ce que la parole n’a pas
+v13-026	S	d’être près d’être précipités dans les flammes de l’enfer, et de demeurer tranquilles	d’être prêt à être précipité dans les flammes de l’enfer et demeurer tranquille
+v13-027	S	sinon dans un grand, miracle	sinon un grand miracle
+v13-028	S	sur le bord du chemin et elle fut foulée	sur le bord du chemin, qui fut foulée
+v13-029	S	sur les pierres, et elle sécha	sur les pierres, qui sécha
+v13-030	S	selon qu’elle sera bien ou mal cultivée	selon qu’il sera bien ou mal cultivé
+v13-031	S	bons et agréables à lui. Les uns	bons et agréables à Dieu. Les uns
+v13-032	A
+v13-033	A
+v13-034	S	de quatre il n’y en. a qu’un qui rend	de quatre il n’y en a qu’un quart qui rend
+v13-035	S	en nous envoyant ses prophètes avant la venue du Messie pour nous apprendre ce qu’il fallait faire pour être sauvés ; il	en nous envoyant ses prophètes pour nous apprendre ce qu’il fallait faire pour être sauvés avant la venue du Messie ; il
+v13-036	X	v13-035
+v13-037	S	parole divine. Qu’est-ce qui peut nous porter à nous attacher à Lui, sinon	parole divine. Qui peut nous porter à nous attacher à Lui ? sinon
+v13-038	A
+v13-039	A
+v13-040	A
+v13-041	S	Qu’est-ce qui porta sainte Pélagie, cette fameuse courtisane qui, par sa beauté et encore plus par les dérèglements de sa vie, avait tant perdu d’âmes, qu’est-ce qui la porta à embrasser la plus rude pénitence pour le reste de sa vie ?... Un jour	Qui porta sainte Pélagie, qui était une fameuse courtisane qui, par sa beauté et encore plus par les dérèglements de sa vie, avait tant perdu d’âmes....? Un jour
+v13-042	X	v13-041
+v13-043	X	v13-041
+v13-044	A
+v13-045	S	que cette courtisane en a pris en un seul jour pour parer	que cette courtisane en un seul jour en a pris pour parer
+v13-046	X	v13-045
+v13-047	A
+v13-048	S	son évêque lui dit, avant son départ, de s’informer là-bas s’il	son évêque lui dit avant de partir de s’informer s’il
+v13-049	X	v13-048
+v13-050	S	quelque fille recluse depuis quatre ans, dans une grotte aux environs de la ville. Le diacre	quelque fille recluse dans une grotte aux environs de la ville depuis quatre ans. Le diacre
+v13-051	X	v13-050
+v13-052	A
+v13-053	S	tous qu’elle exerçait sur son corps des tourments, qui faisaient	tous qu’elle exerçait des tourments sur son corps, qui faisaient
+v13-054	X	v13-053
+v13-055	A
+v13-056	A
+v13-057	A
+v13-058	S	saint Augustin nous dire que nous sommes aussi coupables d’entendre la parole de Dieu sans un vrai désir	saint Augustin qui nous dit que nous sommes aussi coupables de ne pas entendre la parole sans avoir un vrai désir
+v13-059	X	v13-058
+v13-060	X	v13-058
+v13-061	S	nous nous fâchons, nous disons du mal de nos contradicteurs, et si jamais nous leur avons fait quelque bien, nous le leur reprochons. Voilà	nous nous fâchons, nous en disons du mal, nous leur reprochons si nous leur avons fait quelque bien. Voilà
+v13-062	X	v13-061
+v13-063	X	v13-061
+v13-064	S	mais aussitôt que nous avons l’occasion	mais aussitôt que le bon Dieu nous en donne l’occasion
+v13-065	S	me direz-vous que, autre fois, la parole de Dieu était plus puissante	me direz-vous, que la parole de Dieu autrefois était ou plus puissante
+v13-066	X	v13-065
+v13-067	S	A peine eût-il dit cela, que tous	A peine eut-il dit, que tous
+v13-068	S	De quel secret, M.F., les apôtres se sont-ils servis pour changer le monde de face ? – Le voici :	De quelle manière, M.F., les apôtres se sont-ils servis pour changer le monde pour ainsi dire de face, le voici.
+v13-069	X	v13-068
+v13-070	S	son sort sera tout le contraire	son sort sera tout contraire
+v13-071	S	comme il vous pardonne à tous	comme il vous pardonne tous
+v13-072	S	moins de puissance qu’autrefois, mais c’est que cette divine semence tombe dans des cœurs endurcis et impénitents, et qu’à peine	moins de puissance qu’autrefois, mais que cette divine semence tombe dans des cœurs endurcis et impénitents, qu’à peine
+v13-073	X	v13-072
+v13-074	A
+v13-075	S	très persuadés que celui qui allait nourrir leur âme, nourrirait aussi leur corps	très persuadés que celui qui allait nourrir leur âme, qui est le bien premier, nourrirait bien leur corps
+v13-076	S	pour ne penser qu’à faire ce que leur disait	pour ne penser à faire que ce que leur disait
+v13-077	S	ils écoutent avec avidité leurs paroles et font	ils écoutent avec avidité et font
+v13-078	S	non comme la parole d’un homme, mais comme la parole de Dieu même	non comme la parole d’un homme mais de Dieu même
+v13-079	S	ne soyons pas étonnés, M.F., de ce que	ne soyons pas étonnés de ce que
+v13-080	S	Hélas ! combien y en a-t-il qui ne sont ici qu’avec peine, avec ennui ! qui dorment, qui bâillent ! combien qui fouilleront un livre, qui causeront ! et l’on en voit d’autres	Hélas ! combien qui ne sont ici qu’avec peine, avec ennui, qui dorment, qui bâillent, qui fouilleront un livre, qui causeront ; et d’autres
+v13-081	X	v13-080
+v13-082	X	v13-080
+v13-083	S	ou pour critiquer celui	ou critiquer celui
+v13-084	S	Quels sont les pères et mères	qui sont les pères et mères
+v13-085	S	qu’ils ont entendue, et qui leur expliquent	qu’ils ont entendue et leur expliquent
+v13-086	S	ne s’accusent de ne l’avoir pas écoutée avec attention	ne s’accusent de n’avoir pas entendu avec attention
+v13-087	S	et, comme toucher du doigt que, si la mort	et que si la mort
+v13-088	A
+v13-089	S	impossible de ne pas l’aimer et de ne pas pratiquer	impossible de ne pas l’aimer et pratiquer
+v13-090	S	est attaché et que par elle nous découvrons combien notre destinée est heureuse, combien la récompense qu’elle nous promet est grande, puisqu’elle dure toute l’éternité.	est attaché et que nous découvrons combien notre destinée est heureuse, combien Dieu est bon, combien la récompense qu’il nous promet est grande, puisqu’elle dure pendant toute l’éternité.
+v13-091	X	v13-090
+v13-092	X	v13-090
+v13-093	X	v13-090
+v15-001	S	personne n’a le moindre doute	personne n’a pas le moindre doute
+v15-002	S	ce qui vous est le plus avantageux, c’est de	ce qui vous est le plus avantageux de savoir, c’est de
+v15-003	S	que le bon Dieu vous défend, ou de ne pas faire	que le bon Dieu vous défend ou ne pas faire
+v15-004	S	il le fait mépriser par ses créatures	il (le) méprise par ses créatures
+v15-005	S	pour un peu nous apprendre à nous connaître, ou plutôt, nous montrer que nous ne sommes rien	pour un peu nous apprendre à nous connaître, ou plutôt, que nous ne sommes rien
+v15-006	A
+v15-007	S	malgré tous les pièges et les combats que	malgré tous les pièges que
+v15-008	S	ne pense pas à sauver son âme, qu’elle vit dans le péché	ne pense pas à sauver son âme, qui vit dans le péché
+v15-009	A
+v15-010	S	bien loin de nous tourmenter dans la tentation, au contraire	bien loin de nous tourmenter, au contraire
+v15-011	S	“ C’est l’humilité ; ” et il disparut	“ C’est l’humilité, ” et disparut
+v15-012	S	vaincre son ennemi, et surtout pour	vaincre son ennemi, surtout pour
+v15-013	S	m’avez-vous si peu donné de forces ? Vous savez que je veux vous aimer, puisque j’ai tant de crainte et de douleur de vous déplaire ; et pourtant vous ne m’en donnez pas la force et vous me laissez tomber !	m’avez-vous si peu donné de forces, puisque vous savez que je veux vous aimer et que vous ne m’en donnez pas la force, que (j’ai) tant de crainte et de douleur de vous déplaire, et que vous me laissez tomber ?
+v15-014	X	v15-013
+v15-015	X	v15-013
+v15-016	S	le moyen de me sauver	le moyen pour me sauver
+v15-017	S	le voyant si troublé, et s’étant approché	le voyant si troublé, s’étant approché
+v15-018	S	dans son chemin, que, voyant que son état était à découvert à ce saint abbé, malgré qu’il le cachait autant qu’il le pouvait, ce jeune homme lui dit	dans son chemin. Voyant que ce saint abbé lui découvrait son état, malgré qu’il le cachait autant qu’il le pouvait, (ce jeune homme) lui dit
+v15-019	X	v15-018
+v15-020	S	bien versé tant des larmes, je voudrais ne pas	bien versé des larmes pour ne pas
+v15-021	S	miséricorde de Dieu, disant : “ Je croyais	miséricorde de Dieu : “ Je croyais
+v15-022	S	le jeune solitaire, et prend	le jeune solitaire, prend
+v15-023	S	lui demande où il va, et d’où vient qu’il oublie	lui demande où il va et d’où il vient, qu’il oublie
+v15-024	A
+v15-025	S	semblable à une lèpre ; à son retour, son supérieur	semblable à une lèpre ; étant de retour, son supérieur
+v15-026	A
+v15-027	A
+v16-001	M	letra capitular; o texto de trabalho está de acordo com 1883
+v16-002	A
+v16-003	S	C’est, M.F., parce que le bon Dieu	C’est pour cela, M.F., que le bon Dieu
+v16-004	S	de sa sainte présence, qu’il nous accorde	de sa sainte présence. Il nous accorde
+v16-005	A
+v16-006	S	ou des peines à subir dans l’autre vie ; car	ou, dans l’autre vie, des peines à subir ; car
+v16-007	A
+v16-008	S	qu’on les croyait être capables	que l’on croyait être capables
+v16-009	S	il venait en pénitent se présenter	le pénitent venait se présenter
+v16-010	S	de toute fonction publique ; on les forçait à garder	de toutes fonctions publiques ; à garder
+v16-011	A
+v16-012	S	Vous voyez que maintenant	Vous voyez, M.F., que maintenant
+v16-013	A
+v16-014	A
+v16-015	S	Nous voyons que, quoique les saints fussent	Nous voyons que les saints, quoiqu’ils fussent
+v16-016	S	ou trois cents, etc. D’autres fois, les martyrs priaient	ou trois cents. Quand les martyrs priaient
+v16-017	M	1883 tem «l’évêque» (o OCR leu «révoque»)
+v16-018	S	que l’on ne peut plus les gagner	que l’on ne les peut plus gagner
+v16-019	A
+v16-020	A
+v16-021	S	si le prêtre n’y pensait pas et faire donner au malade l’indulgence plénière. Il y a	si le prêtre n’y pensait pas. Il y a
+v16-022	A
+v16-023	M	1883 também tem «il y a remise» (o OCR não leu o «a»)
+v16-024	A
+v16-025	S	et ma vie ; Jésus, Marie, Joseph, assistez-moi dans ma dernière agonie ; Jésus, Marie, Joseph, faites que je meure dans votre sainte compagnie ; ” pour ceux	et ma vie ; ” pour ceux
+v16-026	A
+v16-027	S	ils auront le temps de pleurer et de nous dire : “ Que vous avez	ils auront bien le temps de pleurer et de nous dire : “ Que vous avez
+v16-028	S	d’être en état de grâce et de détester tous ses péchés ; la seconde	d’être en état de grâce, la seconde
+v16-029	S	1° Je dis premièrement	Je dis premièrement
+v16-030	S	de l’offense. Nous devons détester nos péchés et être véritablement	de l’offense.\n\n@paragrafo 0\nEn troisième lieu, nous disons qu’il faut être véritablement	1883 abre aqui um novo ponto («En troisième lieu»); verificar a numeração dos parágrafos depois da aplicação
+v16-031	S	2° La deuxième condition	La deuxième condition
+v18-001	M	letra capitular; o texto de trabalho está de acordo com 1883
+v18-002	S	persévère, croupit dans son péché et se plonge	persévère, croupit et se plonge
+v18-003	S	qui voudraient l’aider à tirer	qui voudraient aider à tirer
+v18-004	S	périsse dans son péché ; et, quand il voudra	périsse dans son péché et que, quand il voudra
+v18-005	A
+v18-006	A
+v18-007	S	dans ses écrits. Déjà, par la pensée, il se met	dans ses écrits. Il se met
+v19-001	M	1883 tem «VIII» (o OCR leu «vin»)
+v19-002	M	letra capitular; o texto de trabalho está de acordo com 1883
+v19-003	M	letra capitular; o texto de trabalho está de acordo com 1883
+v19-004	M	o texto de trabalho está de acordo com 1883 («dans le péché originel»); o OCR leu mal a linha da letra capitular
+v19-005	S	et qu’ils répareront avant d’être jugés, les péchés qu’ils ont faits.	et qu’ils répareront les péchés qu’ils ont faits avant d’être jugés.
+v19-006	S	la grandeur des biens que Jésus-Christ	la grandeur du bien que Jésus-Christ
+v19-007	A
+v19-008	S	ne quitte pas le péché si facilement qu’on	ne quitte pas si facilement le péché qu’on
+v19-009	S	Il vit en même temps passer à la rue un prêtre qu’il connaissait	Il vit en même (temps) passer un prêtre à la rue qu’il connaissait
+v19-010	X	v19-009
+v19-011	A
+v19-012	A
+v19-013	M	1883 repete «de» na quebra de linha (erro tipográfico)
+v19-014	S	que le malade n’a pas assez	qu’il n’a pas assez
+v19-015	A
+v19-016	A
+v20-001	S	c’est de vous montrer que pour obtenir le pardon de ses péchés, il faut : 1° que le pécheur haïsse et déteste sincèrement ses péchés par la contrition, qui doit renfermer quatre qualités ; 2° il faut qu’il ait conçu un ferme propos de n’y plus retomber. Nous verrons de quelles manières on peut reconnaître que l’on a vraiment un ferme propos.	c’est de vous montrer que pour obtenir le pardon de nos péchés, il faut que notre regret renferme quatre qualités : 1° il faut que le pécheur haïsse et déteste sincèrement ses péchés par la contrition ; 2° qu’il (ait) conçu un ferme propos de n’y plus retomber ; 3° qu’il en fasse une humble déclaration au ministre du Seigneur ; et 4° qu’il répare, autant qu’il le peut, l’injure faite à Dieu et le tort au prochain.	o plano do sermão em 1883 tem quatro pontos
+v20-002	X	v20-001
+v20-003	X	v20-001
+v20-004	X	v20-001
+v20-005	A
+v20-006	A
+v20-007	A
+v20-008	S	comment peut-on reconnaître	comment peut-on donc reconnaître
+v20-009	S	c’est-à-dire, que si vous vous êtes confessés	c’est-à-dire, que vous vous êtes confessés
+v20-010	S	mais que celles qui sont faites	mais aussi que celles qui sont faites
+v20-011	S	que Dieu ne put lui refuser	que Dieu ne lui put refuser
+v20-012	S	étant à Rome y faisait les miracles	étant à Rome et faisant les miracles
+v20-013	X	v20-014
+v20-014	S	comme il le lui avait commandé, bien loin	comme il lui avait commandé, que bien loin
+v20-015	A
+v20-016	A
+v20-017	S	que de les quitter ; sans quoi, point de pardon.	que de les quitter, sans quoi, point, point de pardon.
+v21-001	S	avec le cent troisième psaume[^1]	avec le treizième psaume[^1]	1883 imprime «treizième»; verificar a nota 1 (Sl 103) na etapa das notas
+v21-002	S	” Mais ce qu’il nous montre dans l’institution de ce grand Sacrement d’amour, ce n’est pas seulement sa puissance et sa sagesse, mais l’amour immense de son cœur pour nous. “ Sachant très bien que son temps était proche pour retourner à son Père, ” il ne put se résoudre à nous laisser	” Mais, dans l’institution de ce grand Sacrement d’amour, ce n’est pas seulement sa puissance et sa sagesse, mais l’amour immense de son cœur pour nous. Sachant très bien que son temps était proche pour retourner à son Père, il ne put se résoudre de nous laisser
+v21-003	X	v21-002
+v21-004	S	Ô nation heureuse ! qui a jamais, compris ton bonheur ?\n\n@paragrafo 2\nJe vous montrerai combien Jésus-Christ nous a aimés dans l’institution de ce sacrement, afin de vous inspirer un respect et un grand amour envers Jésus-Christ dans le sacrement adorable de l’Eucharistie. Ô quel bonheur, M.F. ! une créature	Ô nation heureuse ! qui l’a jamais compris ?\n\n@paragrafo 2\nPour nous inspirer un respect et un grand amour envers Jésus-Christ dans le sacrement adorable de l’Eucharistie, je vous montrerai combien Jésus-Christ nous a aimés dans l’institution de ce sacrement. Ô quel bonheur, M.F., une créature
+v21-005	X	v21-004
+v21-006	X	v21-004
+v21-007	S	il nous donne, pour nous conduire dans le chemin de la vertu, un esprit de lumière qui	il nous donne un esprit de lumière pour nous conduire dans le chemin de la vertu, qui
+v21-008	X	v21-007
+v20-018	M	1883 tem «ce» (o OCR leu «en»)
+v21-009	S	d’autres dons à nous faire, des dons que son amour	d’autres dons à nous faire, que son amour
+v21-010	S	devaient le faire mourir était arrivé, dit à ses apôtres	devaient le faire mourir était arrivé, il dit à ses apôtres
+v21-011	S	saintes et vénérables ; puis levant les yeux au ciel pour rendre grâces	saintes et vénérables, levant les yeux au ciel pour rendre (grâces)
+v21-012	S	On fit ensuite bâtir une magnifique église pour recevoir ce précieux dépôt, et tous les ans on porte	Ayant ensuite fait bâtir une magnifique église pour recevoir ce précieux dépôt... Tous les ans on porte
+v21-013	X	v21-012
+v21-014	S	tous veulent répandre, son sang adorable	tous veulent répandre ce sang adorable
+v21-015	S	qu’il leur prépare, comme à nous, le gage	qu’il leur prépare le gage
+v21-016	A
+v21-017	S	l’on ne s’arrête pas, et l’on ne se met pas à genoux	l’on ne s’arrête pas, ni l’on ne se met pas à genoux
+v21-018	S	sans qu’on ait jamais pu savoir	sans qu’on pût jamais savoir
+v21-019	A
+v21-020	S	Aussitôt il enfla et il mourut	Aussitôt il enfla, et mourut
+v21-021	S	l’on changea la maison en église ; on y établit une communauté	l’on changea la maison en église où l’on établit une communauté
+v21-022	A
+v21-023	A
+v21-024	S	dit à ses apôtres : “ Encore	leur dit : “ Encore
+v21-025	A
+v21-026	S	d’avoir péché, le Sang adorable de Jésus-Christ demandera	d’avoir péché ? Le Sang adorable demandera
+v21-027	S	de son sang pendant sa prière, son agonie	de son Sang pendant sa prière et son agonie
+v21-028	S	sans aller si loin, sans nous donner la peine de traverser les mers et de nous exposer	sans aller si loin et sans nous donner la peine de traverser les mers, de nous exposer
+v21-029	X	v21-028
+v21-030	S	ah ! ah ! mon Père, venez	ah ! mon Père, venez
+v21-031	S	comme auparavant, et dit au supérieur	comme auparavant, dit au supérieur
+v21-032	S	dans les enfers où je vais brûler toute l’éternité. ”	dans les enfers pour y brûler une éternité. ”
+v21-033	S	combien d’autres qui sont déchirés par les remords de leur conscience	combien d’autres sont déchirés par les remords de conscience
+v21-034	X	v21-033
+v21-035	S	et nous sommes sûrs d’obtenir	et nous (serons) sûrs d’obtenir
+v21-036	A
+v21-037	A
+v22-001	S	combien peu il y en aurait, que ni	combien peu, que ni
+v22-002	S	ne pourraient séparer de lui. Parmi	ne pourraient séparer. Parmi
+v22-003	A
+v22-004	A
+v22-005	S	vos devoirs envers lui et envers votre prochain	vos devoirs envers lui et votre prochain
+v22-006	S	d’aimer vos père et mère, et le reste	d’aimer vos pères et vos mères, et le reste
+v22-007	A
+v22-008	S	qui nous crie d’arrêter ; que sinon, nous allons	qui nous crie d’arrêter ; sinon, nous allons
+v22-009	S	elle vit une croix brillante comme un globe	elle vit une belle croix comme un globe
+v22-010	S	à un voisin, ne nous faisons point scrupule	à un voisin, ne faisons point scrupule
+v22-011	S	sont aussi rares que les élus, c’est-à-dire aussi rares que ceux	sont aussi rares que les élus, c’est-à-dire que ceux
+v22-012	S	sans trembler et sans pleurer	sans trembler et pleurer

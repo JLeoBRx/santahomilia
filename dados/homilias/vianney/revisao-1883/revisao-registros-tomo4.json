@@ -1,0 +1,6721 @@
+{
+ "_leia": [
+  "Tarefa 1C2-08 do tomo 4 (revisão dos registros), fase de revisão, autorizada em 14/12/2026 sem alteração do texto.",
+  "Abrangência: todas as alterações aplicadas de 1C2-04 a 1C2-07, isto é, todo item de registro-tomo4.json, registro-tomo4-b.json, registro-tomo4-c.json e registro-tomo4-d.json com antes ≠ depois (74 + 83 + 5 + 3 = 165). Cada uma está em itens, com o resultado de cada critério.",
+  "Triagem automática: ferramentas/homilias/vianney/revisao_registros_1883.py triar (critérios A a F, descritos em criterios). Item sinalizado = pelo menos um critério acionado.",
+  "Revisão: cada item sinalizado foi visto de novo na imagem de 1883, ampliada 4× na linha, com a palavra marcada e duas linhas de contexto; em revisao ficam a leitura atual, a leitura impressa em 1883, as páginas (PDF e impressa = PDF − 8), a conclusão (Confirmado, Erro ou Inconclusivo) e as caixas do recorte.",
+  "Nenhum texto foi alterado nesta fase; qualquer correção depende de autorização própria."
+ ],
+ "criterios": {
+  "A": "caractere fora do conjunto esperado (letras do francês, algarismos, pontuação e sinais do texto), ou letra colada a algarismo ou a «!»/«?» na leitura aplicada",
+  "B": "palavra nova (que não estava no trecho antes) sem outra ocorrência no corpus francês dos 85 sermões",
+  "C": "o levantamento não deu triagem «confirmada» (os dois OCR não leem o mesmo, ou o OCR 2 não leu o trecho), a leitura aplicada difere do OCR 2, a leitura foi tirada da imagem (T), ou o item é correção manual sem leitura dos dois OCR",
+  "D": "hífen tirado: a forma sem hífen não ocorre em outro lugar (corpus e OCR 1 dos quatro volumes de 1883), ou a forma com hífen ocorre em outro lugar do corpus",
+  "E": "mudança só de maiúscula/minúscula (fora v71-d001, decidida pela V12)",
+  "F": "troca de palavra (A ou T) em que nenhum par novo com as palavras vizinhas ocorre em outro lugar do corpus, e algum par antigo ocorre"
+ },
+ "resumo": {
+  "alteracoes_triadas": 165,
+  "por_registro": {
+   "registro-tomo4.json": 74,
+   "registro-tomo4-b.json": 83,
+   "registro-tomo4-c.json": 5,
+   "registro-tomo4-d.json": 3
+  },
+  "por_acao": {
+   "H": 51,
+   "A": 99,
+   "T": 5,
+   "S": 10
+  },
+  "sinalizadas": 40,
+  "por_criterio": {
+   "B": 3,
+   "C": 30,
+   "D": 5,
+   "F": 6
+  },
+  "nao_sinalizadas": 125,
+  "conclusoes": {
+   "Confirmado": 40,
+   "Erro": 0,
+   "Inconclusivo": 0
+  },
+  "leituras_aplicadas_no_texto": "todas as 165 leituras aplicadas estão no texto atual, tal qual"
+ },
+ "observacoes_fora_do_escopo": [
+  "v64-b007: «moyens: se servait-il» — o «:» não está em 1883; pontuação, passada V13.",
+  "v74-c002: «croire an mystère» (1883 «au mystère») e «de foi enseignées» (1883 «de foi, enseignées») no trecho devolvido à nota 9; 1C2-09 (V3).",
+  "Formas com hífen interno fora do tomo 4: «pen-sées» (v38), «mal-heureux» (v39, v43, v82), «per-sonne» (v43), «Com-bien» (v83); 1C3 (V16)."
+ ],
+ "itens": [
+  {
+   "id": "v64-h016",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v64",
+   "bloco": "@paragrafo 8",
+   "paginas_1883_pdf": [
+    18
+   ],
+   "antes": "embû-ches",
+   "depois": "embûches",
+   "ocr1": "embûches",
+   "ocr2": null,
+   "triagem_levantamento": "indeterminada",
+   "criterios": [
+    "C: triagem do levantamento «indeterminada» (OCR 1 «embûches», OCR 2 «»)"
+   ],
+   "sinalizado": true,
+   "revisao": {
+    "leitura_atual": "embûches",
+    "leitura_1883": "«embû-/ches», partida no fim da linha",
+    "pagina_1883_pdf": [
+     18
+    ],
+    "pagina_1883_impressa": [
+     10
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       18,
+       [
+        387.9,
+        406.8,
+        432.7,
+        427.6
+       ]
+      ],
+      [
+       18,
+       [
+        27.3,
+        426.8,
+        56.9,
+        447.6
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    }
+   }
+  },
+  {
+   "id": "v64-h018",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v64",
+   "bloco": "@paragrafo 12",
+   "paginas_1883_pdf": [
+    23
+   ],
+   "antes": "Profa-nation",
+   "depois": "Profanation",
+   "ocr1": "profanation?",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v64-h019",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v64",
+   "bloco": "@paragrafo 12",
+   "paginas_1883_pdf": [
+    23
+   ],
+   "antes": "pro-fanées",
+   "depois": "profanées",
+   "ocr1": "profanées?",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v64-h021",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v64",
+   "bloco": "@paragrafo 15",
+   "paginas_1883_pdf": [
+    25
+   ],
+   "antes": "recher-ches",
+   "depois": "recherches",
+   "ocr1": "recherches,",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v65-001",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "A",
+   "codigo": "v65",
+   "bloco": "@paragrafo 1",
+   "paginas_1883_pdf": [
+    30
+   ],
+   "antes": "",
+   "depois": "pris",
+   "ocr1": "pris",
+   "ocr2": "pris",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "avoir pris",
+     "pris pour"
+    ],
+    "corpus_novos": [
+     6,
+     9
+    ],
+    "ocr1883_novos": [
+     5,
+     9
+    ],
+    "velhos": [
+     "avoir pour"
+    ],
+    "corpus_velhos": [
+     27
+    ]
+   }
+  },
+  {
+   "id": "v65-003",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "A",
+   "codigo": "v65",
+   "bloco": "@paragrafo 7",
+   "paginas_1883_pdf": [
+    35
+   ],
+   "antes": "est",
+   "depois": "était",
+   "ocr1": "était",
+   "ocr2": "était",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "il était",
+     "était impossible"
+    ],
+    "corpus_novos": [
+     195,
+     2
+    ],
+    "ocr1883_novos": [
+     167,
+     2
+    ],
+    "velhos": [
+     "il est",
+     "est impossible"
+    ],
+    "corpus_velhos": [
+     754,
+     32
+    ]
+   }
+  },
+  {
+   "id": "v65-006",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "A",
+   "codigo": "v65",
+   "bloco": "@paragrafo 10",
+   "paginas_1883_pdf": [
+    39
+   ],
+   "antes": "voix",
+   "depois": "vie",
+   "ocr1": "vie",
+   "ocr2": "vie",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "sa vie",
+     "vie n"
+    ],
+    "corpus_novos": [
+     297,
+     31
+    ],
+    "ocr1883_novos": [
+     258,
+     29
+    ],
+    "velhos": [
+     "sa voix",
+     "voix n"
+    ],
+    "corpus_velhos": [
+     7,
+     1
+    ]
+   }
+  },
+  {
+   "id": "v65-007",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "A",
+   "codigo": "v65",
+   "bloco": "@paragrafo 14",
+   "paginas_1883_pdf": [
+    44
+   ],
+   "antes": "sa",
+   "depois": "",
+   "ocr1": "",
+   "ocr2": "",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "de pénitence"
+    ],
+    "corpus_novos": [
+     96
+    ],
+    "ocr1883_novos": [
+     78
+    ],
+    "velhos": [
+     "de sa",
+     "sa pénitence"
+    ],
+    "corpus_velhos": [
+     461,
+     17
+    ]
+   }
+  },
+  {
+   "id": "v65-h007",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v65",
+   "bloco": "@paragrafo 9",
+   "paginas_1883_pdf": [
+    38
+   ],
+   "antes": "vesti-bule",
+   "depois": "vestibule",
+   "ocr1": "vestibule",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v65-h008",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v65",
+   "bloco": "@paragrafo 10",
+   "paginas_1883_pdf": [
+    39
+   ],
+   "antes": "consé-quent",
+   "depois": "conséquent",
+   "ocr1": "conséquent,",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v65-h009",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v65",
+   "bloco": "@paragrafo 13",
+   "paginas_1883_pdf": [
+    42
+   ],
+   "antes": "pé-nitente",
+   "depois": "pénitente",
+   "ocr1": "pénitente,",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v66-h011",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v66",
+   "bloco": "@paragrafo 2",
+   "paginas_1883_pdf": [
+    51
+   ],
+   "antes": "al-ler",
+   "depois": "aller",
+   "ocr1": "d'aller",
+   "ocr2": null,
+   "triagem_levantamento": "indeterminada",
+   "criterios": [
+    "C: triagem do levantamento «indeterminada» (OCR 1 «d'aller», OCR 2 «»)"
+   ],
+   "sinalizado": true,
+   "revisao": {
+    "leitura_atual": "aller",
+    "leitura_1883": "«d’al-/ler», partida no fim da linha",
+    "pagina_1883_pdf": [
+     51
+    ],
+    "pagina_1883_impressa": [
+     43
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       51,
+       [
+        402.8,
+        247.0,
+        431.7,
+        267.7
+       ]
+      ],
+      [
+       51,
+       [
+        30.1,
+        266.9,
+        46.7,
+        287.7
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    }
+   }
+  },
+  {
+   "id": "v66-h012",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v66",
+   "bloco": "@paragrafo 3",
+   "paginas_1883_pdf": [
+    53
+   ],
+   "antes": "spec-tacle",
+   "depois": "spectacle",
+   "ocr1": "spectacle",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v66-h013",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v66",
+   "bloco": "@paragrafo 4",
+   "paginas_1883_pdf": [
+    54
+   ],
+   "antes": "man-ger",
+   "depois": "manger",
+   "ocr1": "manger",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v66-h014",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v66",
+   "bloco": "@paragrafo 13",
+   "paginas_1883_pdf": [
+    65
+   ],
+   "antes": "au-raient",
+   "depois": "auraient",
+   "ocr1": "l'auraient",
+   "ocr2": null,
+   "triagem_levantamento": "indeterminada",
+   "criterios": [
+    "C: triagem do levantamento «indeterminada» (OCR 1 «l'auraient», OCR 2 «»)"
+   ],
+   "sinalizado": true,
+   "revisao": {
+    "leitura_atual": "auraient",
+    "leitura_1883": "«l’auraient», inteira na linha",
+    "pagina_1883_pdf": [
+     65
+    ],
+    "pagina_1883_impressa": [
+     57
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       65,
+       [
+        48.5,
+        626.6,
+        113.6,
+        647.4
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    }
+   }
+  },
+  {
+   "id": "v66-h015",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v66",
+   "bloco": "@paragrafo 14",
+   "paginas_1883_pdf": [
+    66
+   ],
+   "antes": "com-ment",
+   "depois": "comment",
+   "ocr1": "comment",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v67-001",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "A",
+   "codigo": "v67",
+   "bloco": "@paragrafo 2",
+   "paginas_1883_pdf": [
+    71
+   ],
+   "antes": "ou",
+   "depois": "et",
+   "ocr1": "et",
+   "ocr2": "et",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "renverser et",
+     "et ruiner"
+    ],
+    "corpus_novos": [
+     0,
+     0
+    ],
+    "ocr1883_novos": [
+     1,
+     1
+    ],
+    "velhos": [
+     "renverser ou",
+     "ou ruiner"
+    ],
+    "corpus_velhos": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v67-h006",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v67",
+   "bloco": "@paragrafo 13",
+   "paginas_1883_pdf": [
+    82
+   ],
+   "antes": "persé-vérer",
+   "depois": "persévérer",
+   "ocr1": "persévérer",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v68-h004",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v68",
+   "bloco": "@paragrafo 6",
+   "paginas_1883_pdf": [
+    93
+   ],
+   "antes": "pas-sion",
+   "depois": "passion",
+   "ocr1": "passion",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v68-h008",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v68",
+   "bloco": "@paragrafo 12",
+   "paginas_1883_pdf": [
+    104
+   ],
+   "antes": "triom-phante",
+   "depois": "triomphante",
+   "ocr1": "triomphante",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v69-002",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "A",
+   "codigo": "v69",
+   "bloco": "@paragrafo 10",
+   "paginas_1883_pdf": [
+    112
+   ],
+   "antes": "faire",
+   "depois": "",
+   "ocr1": "",
+   "ocr2": "",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "nous sortir"
+    ],
+    "corpus_novos": [
+     1
+    ],
+    "ocr1883_novos": [
+     1
+    ],
+    "velhos": [
+     "nous faire",
+     "faire sortir"
+    ],
+    "corpus_velhos": [
+     159,
+     6
+    ]
+   }
+  },
+  {
+   "id": "v69-003",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "A",
+   "codigo": "v69",
+   "bloco": "@paragrafo 14",
+   "paginas_1883_pdf": [
+    117
+   ],
+   "antes": "fait tant",
+   "depois": "tant fait",
+   "ocr1": "tant fait",
+   "ocr2": "tant fait",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "avait tant",
+     "tant fait",
+     "fait de"
+    ],
+    "corpus_novos": [
+     23,
+     11,
+     74
+    ],
+    "ocr1883_novos": [
+     22,
+     9,
+     64
+    ],
+    "velhos": [
+     "avait fait",
+     "fait tant",
+     "tant de"
+    ],
+    "corpus_velhos": [
+     75,
+     19,
+     577
+    ]
+   }
+  },
+  {
+   "id": "v69-h005",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v69",
+   "bloco": "@paragrafo 3",
+   "paginas_1883_pdf": [
+    107
+   ],
+   "antes": "pen-sées",
+   "depois": "pensées",
+   "ocr1": "pensées,",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [
+    "D: a forma com hífen «pen-sées» ocorre 1 vez(es) no corpus"
+   ],
+   "sinalizado": true,
+   "revisao": {
+    "leitura_atual": "pensées",
+    "leitura_1883": "«pensées,», inteira na linha",
+    "pagina_1883_pdf": [
+     107
+    ],
+    "pagina_1883_impressa": [
+     99
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       107,
+       [
+        327.3,
+        468.4,
+        386.4,
+        489.1
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    },
+    "observacao": "A forma com hífen «pen-sées» que a triagem achou está em v38 (tomo 2): fora do tomo 4, para a 1C3 (V16)."
+   }
+  },
+  {
+   "id": "v69-h008",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v69",
+   "bloco": "@paragrafo 8",
+   "paginas_1883_pdf": [
+    111
+   ],
+   "antes": "con-frérie",
+   "depois": "confrérie",
+   "ocr1": "confrérie",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v69-h011",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v69",
+   "bloco": "@paragrafo 15",
+   "paginas_1883_pdf": [
+    118
+   ],
+   "antes": "con-sultait",
+   "depois": "consultait",
+   "ocr1": "consultait",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v69-h013",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v69",
+   "bloco": "@paragrafo 16",
+   "paginas_1883_pdf": [
+    119
+   ],
+   "antes": "mal-heureux",
+   "depois": "malheureux",
+   "ocr1": "malheureux",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [
+    "D: a forma com hífen «mal-heureux» ocorre 3 vez(es) no corpus"
+   ],
+   "sinalizado": true,
+   "revisao": {
+    "leitura_atual": "malheureux",
+    "leitura_1883": "«mal-/heureux», partida no fim da linha",
+    "pagina_1883_pdf": [
+     119
+    ],
+    "pagina_1883_impressa": [
+     111
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       119,
+       [
+        400.6,
+        528.0,
+        431.7,
+        548.8
+       ]
+      ],
+      [
+       119,
+       [
+        29.5,
+        548.0,
+        84.2,
+        568.7
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    },
+    "observacao": "As formas «mal-heureux» que a triagem achou estão em v39, v43 (tomos 2 e 3) e v82 (inédito): fora do tomo 4, para a 1C3 (V16)."
+   }
+  },
+  {
+   "id": "v70-002",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "A",
+   "codigo": "v70",
+   "bloco": "@paragrafo 6",
+   "paginas_1883_pdf": [
+    129
+   ],
+   "antes": "quel",
+   "depois": "",
+   "ocr1": "",
+   "ocr2": "",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "avec empressement"
+    ],
+    "corpus_novos": [
+     13
+    ],
+    "ocr1883_novos": [
+     9
+    ],
+    "velhos": [
+     "avec quel",
+     "quel empressement"
+    ],
+    "corpus_velhos": [
+     31,
+     10
+    ]
+   }
+  },
+  {
+   "id": "v70-005",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "A",
+   "codigo": "v70",
+   "bloco": "@paragrafo 22",
+   "paginas_1883_pdf": [
+    142
+   ],
+   "antes": "les",
+   "depois": "",
+   "ocr1": "",
+   "ocr2": "mèrcs",
+   "triagem_levantamento": "indeterminada",
+   "criterios": [
+    "C: triagem do levantamento «indeterminada» (OCR 1 «», OCR 2 «mèrcs»)"
+   ],
+   "sinalizado": true,
+   "contexto_pares": {
+    "novos": [
+     "et mères"
+    ],
+    "corpus_novos": [
+     94
+    ],
+    "ocr1883_novos": [
+     75
+    ],
+    "velhos": [
+     "et les",
+     "les mères"
+    ],
+    "corpus_velhos": [
+     627,
+     6
+    ]
+   },
+   "revisao": {
+    "leitura_atual": "",
+    "leitura_1883": "«que les pères et mères surtout», sem o segundo «les»",
+    "pagina_1883_pdf": [
+     142
+    ],
+    "pagina_1883_impressa": [
+     134
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       142,
+       "«pères et» (busca na camada de texto)"
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    }
+   }
+  },
+  {
+   "id": "v70-h009",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v70",
+   "bloco": "@paragrafo 1",
+   "paginas_1883_pdf": [
+    124
+   ],
+   "antes": "mon-trer",
+   "depois": "montrer",
+   "ocr1": "montrer",
+   "ocr2": null,
+   "triagem_levantamento": "indeterminada",
+   "criterios": [
+    "C: triagem do levantamento «indeterminada» (OCR 1 «montrer», OCR 2 «»)"
+   ],
+   "sinalizado": true,
+   "revisao": {
+    "leitura_atual": "montrer",
+    "leitura_1883": "«montrer», inteira na linha",
+    "pagina_1883_pdf": [
+     124
+    ],
+    "pagina_1883_impressa": [
+     116
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       124,
+       [
+        282.9,
+        367.2,
+        338.6,
+        388.0
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    }
+   }
+  },
+  {
+   "id": "v70-h010",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v70",
+   "bloco": "@paragrafo 3",
+   "paginas_1883_pdf": [
+    126
+   ],
+   "antes": "gar-diens",
+   "depois": "gardiens",
+   "ocr1": "gardiens",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v70-h011",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v70",
+   "bloco": "@paragrafo 4",
+   "paginas_1883_pdf": [
+    127
+   ],
+   "antes": "em-porter",
+   "depois": "emporter",
+   "ocr1": "l'emporter,",
+   "ocr2": null,
+   "triagem_levantamento": "indeterminada",
+   "criterios": [
+    "C: triagem do levantamento «indeterminada» (OCR 1 «l'emporter,», OCR 2 «»)"
+   ],
+   "sinalizado": true,
+   "revisao": {
+    "leitura_atual": "emporter",
+    "leitura_1883": "«l’emporter,», inteira na linha",
+    "pagina_1883_pdf": [
+     127
+    ],
+    "pagina_1883_impressa": [
+     119
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       127,
+       [
+        294.3,
+        126.4,
+        369.4,
+        147.2
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    }
+   }
+  },
+  {
+   "id": "v70-h013",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v70",
+   "bloco": "@paragrafo 6",
+   "paginas_1883_pdf": [
+    129
+   ],
+   "antes": "com-bien",
+   "depois": "combien",
+   "ocr1": "combien",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [
+    "D: a forma com hífen «com-bien» ocorre 1 vez(es) no corpus"
+   ],
+   "sinalizado": true,
+   "revisao": {
+    "leitura_atual": "combien",
+    "leitura_1883": "«combien», inteira na linha",
+    "pagina_1883_pdf": [
+     129
+    ],
+    "pagina_1883_impressa": [
+     121
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       129,
+       [
+        274.0,
+        427.4,
+        330.8,
+        448.2
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    },
+    "observacao": "A forma «Com-bien» que a triagem achou está em v83 (inédito): para a 1C3 (V16)."
+   }
+  },
+  {
+   "id": "v71-001",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "T",
+   "codigo": "v71",
+   "bloco": "@paragrafo 1",
+   "paginas_1883_pdf": [
+    143
+   ],
+   "antes": "saints,",
+   "depois": "saint,",
+   "ocr1": "saint, parce que je suis saint, (Lévit., xix, 2.) R> O Y E Z saint,",
+   "ocr2": "saint, parce que je suis saint. (Lévit., xix, 2.) NET ee SAIT OYEZ saint,",
+   "triagem_levantamento": "indeterminada",
+   "criterios": [
+    "C: triagem do levantamento «indeterminada» (OCR 1 «saint, parce que je suis saint, (Lévit., xix, 2.) R> O Y E Z saint,», OCR 2 «saint, parce que je suis saint. (Lévit., xix, 2.) NET ee SAIT OYEZ saint,»)",
+    "C: leitura tirada da imagem (OCR 1 «saint, parce que je suis saint, (Lévit., xix, 2.) R> O Y E Z saint,», OCR 2 «saint, parce que je suis saint. (Lévit., xix, 2.) NET ee SAIT OYEZ saint,»)"
+   ],
+   "sinalizado": true,
+   "contexto_pares": {
+    "novos": [
+     "soyez saint",
+     "saint parce"
+    ],
+    "corpus_novos": [
+     1,
+     1
+    ],
+    "ocr1883_novos": [
+     1,
+     2
+    ],
+    "velhos": [
+     "soyez saints",
+     "saints parce"
+    ],
+    "corpus_velhos": [
+     1,
+     3
+    ]
+   },
+   "revisao": {
+    "leitura_atual": "saint,",
+    "leitura_1883": "«Soyez saint, parce que» (capitular «S» ornamentada), no singular",
+    "pagina_1883_pdf": [
+     143
+    ],
+    "pagina_1883_impressa": [
+     135
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       143,
+       [
+        181.4,
+        347.1,
+        212.8,
+        365.1
+       ]
+      ],
+      [
+       143,
+       [
+        218.2,
+        347.1,
+        248.7,
+        365.1
+       ]
+      ],
+      [
+       143,
+       [
+        253.7,
+        347.1,
+        274.0,
+        365.1
+       ]
+      ],
+      [
+       143,
+       [
+        277.5,
+        347.1,
+        288.0,
+        365.1
+       ]
+      ],
+      [
+       143,
+       [
+        293.1,
+        347.1,
+        314.2,
+        365.1
+       ]
+      ],
+      [
+       143,
+       [
+        318.6,
+        347.1,
+        348.4,
+        365.1
+       ]
+      ],
+      [
+       143,
+       [
+        315.9,
+        364.4,
+        352.4,
+        380.3
+       ]
+      ],
+      [
+       143,
+       [
+        360.0,
+        363.2,
+        380.5,
+        381.2
+       ]
+      ],
+      [
+       143,
+       [
+        386.6,
+        363.2,
+        400.5,
+        381.2
+       ]
+      ],
+      [
+       143,
+       [
+        82.8,
+        420.2,
+        87.8,
+        429.1
+       ]
+      ],
+      [
+       143,
+       [
+        93.9,
+        420.2,
+        98.9,
+        429.1
+       ]
+      ],
+      [
+       143,
+       [
+        102.7,
+        420.2,
+        107.3,
+        429.1
+       ]
+      ],
+      [
+       143,
+       [
+        111.1,
+        420.2,
+        115.3,
+        429.1
+       ]
+      ],
+      [
+       143,
+       [
+        119.2,
+        420.2,
+        123.4,
+        429.1
+       ]
+      ],
+      [
+       143,
+       [
+        134.8,
+        411.3,
+        174.1,
+        432.0
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    }
+   }
+  },
+  {
+   "id": "v71-h006",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v71",
+   "bloco": "@paragrafo 6",
+   "paginas_1883_pdf": [
+    148
+   ],
+   "antes": "chré-tienne",
+   "depois": "chrétienne",
+   "ocr1": "chrétienne.",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v71-h007",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v71",
+   "bloco": "@paragrafo 6",
+   "paginas_1883_pdf": [
+    150
+   ],
+   "antes": "condam-nation",
+   "depois": "condamnation",
+   "ocr1": "condamnation",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v71-h009",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v71",
+   "bloco": "@paragrafo 13",
+   "paginas_1883_pdf": [
+    155
+   ],
+   "antes": "salu-taires",
+   "depois": "salutaires",
+   "ocr1": "salutaires",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v72-003",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "A",
+   "codigo": "v72",
+   "bloco": "@paragrafo 6",
+   "paginas_1883_pdf": [
+    163
+   ],
+   "antes": "de",
+   "depois": "pour",
+   "ocr1": "pour",
+   "ocr2": "pour",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "amour pour",
+     "pour dieu"
+    ],
+    "corpus_novos": [
+     64,
+     47
+    ],
+    "ocr1883_novos": [
+     63,
+     46
+    ],
+    "velhos": [
+     "amour de",
+     "de dieu"
+    ],
+    "corpus_velhos": [
+     84,
+     1151
+    ]
+   }
+  },
+  {
+   "id": "v72-005",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "S",
+   "codigo": "v72",
+   "bloco": "@paragrafo 8",
+   "paginas_1883_pdf": [
+    166
+   ],
+   "antes": "monastère de Saint Séride, où",
+   "depois": "monastère de..... où",
+   "ocr1": "",
+   "ocr2": "...",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v72-h009",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v72",
+   "bloco": "@paragrafo 4",
+   "paginas_1883_pdf": [
+    161
+   ],
+   "antes": "affai-blit",
+   "depois": "affaiblit",
+   "ocr1": "s'affaiblit,",
+   "ocr2": null,
+   "triagem_levantamento": "indeterminada",
+   "criterios": [
+    "C: triagem do levantamento «indeterminada» (OCR 1 «s'affaiblit,», OCR 2 «»)"
+   ],
+   "sinalizado": true,
+   "revisao": {
+    "leitura_atual": "affaiblit",
+    "leitura_1883": "«s’affaiblit,», inteira na linha",
+    "pagina_1883_pdf": [
+     161
+    ],
+    "pagina_1883_impressa": [
+     153
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       161,
+       [
+        281.0,
+        207.3,
+        348.7,
+        228.1
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    }
+   }
+  },
+  {
+   "id": "v72-h011",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v72",
+   "bloco": "@paragrafo 6",
+   "paginas_1883_pdf": [
+    163
+   ],
+   "antes": "sépul-cre",
+   "depois": "sépulcre",
+   "ocr1": "sépulcre,",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v72-h012",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v72",
+   "bloco": "@paragrafo 7",
+   "paginas_1883_pdf": [
+    164
+   ],
+   "antes": "gué-rissaient",
+   "depois": "guérissaient",
+   "ocr1": "guérissaient",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [
+    "B: palavra nova sem outra ocorrência no corpus: guérissaient (corpus 0, OCR 1883 1)",
+    "D: forma sem hífen sem outra ocorrência (corpus 0, OCR 1883 1)"
+   ],
+   "sinalizado": true,
+   "revisao": {
+    "leitura_atual": "guérissaient",
+    "leitura_1883": "«guérissaient», inteira na linha",
+    "pagina_1883_pdf": [
+     164
+    ],
+    "pagina_1883_impressa": [
+     156
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       164,
+       [
+        322.6,
+        507.4,
+        406.2,
+        528.1
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    },
+    "observacao": "«guérissaient» só ocorre aqui no corpus, mas a imagem mostra a palavra inteira na linha."
+   }
+  },
+  {
+   "id": "v73-005",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "A",
+   "codigo": "v73",
+   "bloco": "@paragrafo 12",
+   "paginas_1883_pdf": [
+    183
+   ],
+   "antes": "leur",
+   "depois": "lui",
+   "ocr1": "lui",
+   "ocr2": "lui",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "nous lui",
+     "lui cédons"
+    ],
+    "corpus_novos": [
+     39,
+     0
+    ],
+    "ocr1883_novos": [
+     38,
+     1
+    ],
+    "velhos": [
+     "nous leur",
+     "leur cédons"
+    ],
+    "corpus_velhos": [
+     16,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v73-h012",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v73",
+   "bloco": "@paragrafo 9",
+   "paginas_1883_pdf": [
+    180
+   ],
+   "antes": "in-firme",
+   "depois": "infirme",
+   "ocr1": "infirme,",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v73-h013",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v73",
+   "bloco": "@paragrafo 10",
+   "paginas_1883_pdf": [
+    181
+   ],
+   "antes": "eus-sent",
+   "depois": "eussent",
+   "ocr1": "eussent",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v73-h016",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v73",
+   "bloco": "@paragrafo 14",
+   "paginas_1883_pdf": [
+    184
+   ],
+   "antes": "sacre-ments",
+   "depois": "sacrements",
+   "ocr1": "sacrements,",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v73-h018",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v73",
+   "bloco": "@paragrafo 15",
+   "paginas_1883_pdf": [
+    186
+   ],
+   "antes": "ren-dez",
+   "depois": "rendez",
+   "ocr1": "rendez-",
+   "ocr2": null,
+   "triagem_levantamento": "indeterminada",
+   "criterios": [
+    "C: triagem do levantamento «indeterminada» (OCR 1 «rendez-», OCR 2 «»)"
+   ],
+   "sinalizado": true,
+   "revisao": {
+    "leitura_atual": "rendez",
+    "leitura_1883": "«rendez-/moi»: o hífen do fim da linha é o do composto «rendez-moi», que o texto conserva; «rendez» inteira",
+    "pagina_1883_pdf": [
+     186
+    ],
+    "pagina_1883_impressa": [
+     178
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       186,
+       [
+        382.8,
+        286.3,
+        433.0,
+        307.1
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    }
+   }
+  },
+  {
+   "id": "v74-003",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "A",
+   "codigo": "v74",
+   "bloco": "@paragrafo 12",
+   "paginas_1883_pdf": [
+    199
+   ],
+   "antes": "la",
+   "depois": "",
+   "ocr1": "",
+   "ocr2": "",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "sur terre"
+    ],
+    "corpus_novos": [
+     1
+    ],
+    "ocr1883_novos": [
+     2
+    ],
+    "velhos": [
+     "sur la",
+     "la terre"
+    ],
+    "corpus_velhos": [
+     365,
+     402
+    ]
+   }
+  },
+  {
+   "id": "v74-h005",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v74",
+   "bloco": "@paragrafo 4",
+   "paginas_1883_pdf": [
+    193
+   ],
+   "antes": "com-mencerais",
+   "depois": "commencerais",
+   "ocr1": "commencerais",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v74-h010",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v74",
+   "bloco": "@paragrafo 6",
+   "paginas_1883_pdf": [
+    195
+   ],
+   "antes": "au-jourd",
+   "depois": "aujourd",
+   "ocr1": "aujourd'hui",
+   "ocr2": null,
+   "triagem_levantamento": "indeterminada",
+   "criterios": [
+    "C: triagem do levantamento «indeterminada» (OCR 1 «aujourd'hui», OCR 2 «»)"
+   ],
+   "sinalizado": true,
+   "revisao": {
+    "leitura_atual": "aujourd",
+    "leitura_1883": "«au-/jourd’hui», partida no fim da linha",
+    "pagina_1883_pdf": [
+     195
+    ],
+    "pagina_1883_impressa": [
+     187
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       195,
+       [
+        410.2,
+        147.1,
+        433.9,
+        167.8
+       ]
+      ],
+      [
+       195,
+       [
+        30.4,
+        167.0,
+        92.3,
+        187.8
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    }
+   }
+  },
+  {
+   "id": "v74-h012",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v74",
+   "bloco": "@paragrafo 10",
+   "paginas_1883_pdf": [
+    197
+   ],
+   "antes": "con-damné",
+   "depois": "condamné",
+   "ocr1": "condamné",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v75-004",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "A",
+   "codigo": "v75",
+   "bloco": "@paragrafo 8",
+   "paginas_1883_pdf": [
+    211
+   ],
+   "antes": "prions",
+   "depois": "prions-le",
+   "ocr1": "prions-le",
+   "ocr2": "; prions-le",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "mort prions",
+     "prions le",
+     "le de"
+    ],
+    "corpus_novos": [
+     0,
+     3,
+     3
+    ],
+    "ocr1883_novos": [
+     1,
+     4,
+     3
+    ],
+    "velhos": [
+     "mort prions",
+     "prions de"
+    ],
+    "corpus_velhos": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v75-006",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "A",
+   "codigo": "v75",
+   "bloco": "@paragrafo 16",
+   "paginas_1883_pdf": [
+    220
+   ],
+   "antes": "",
+   "depois": "a",
+   "ocr1": "a",
+   "ocr2": "a",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "qui a",
+     "a fait"
+    ],
+    "corpus_novos": [
+     315,
+     188
+    ],
+    "ocr1883_novos": [
+     284,
+     164
+    ],
+    "velhos": [
+     "qui fait"
+    ],
+    "corpus_velhos": [
+     71
+    ]
+   }
+  },
+  {
+   "id": "v75-007",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "A",
+   "codigo": "v75",
+   "bloco": "@paragrafo 16",
+   "paginas_1883_pdf": [
+    220
+   ],
+   "antes": "",
+   "depois": "à prier,",
+   "ocr1": "à prier,",
+   "ocr2": "à prier,",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "bonheur à",
+     "à prier",
+     "prier à"
+    ],
+    "corpus_novos": [
+     10,
+     34,
+     4
+    ],
+    "ocr1883_novos": [
+     12,
+     34,
+     6
+    ],
+    "velhos": [
+     "bonheur à"
+    ],
+    "corpus_velhos": [
+     11
+    ]
+   }
+  },
+  {
+   "id": "v75-008",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "A",
+   "codigo": "v75",
+   "bloco": "@paragrafo 16",
+   "paginas_1883_pdf": [
+    220
+   ],
+   "antes": "ai",
+   "depois": "avais",
+   "ocr1": "avais",
+   "ocr2": "avais",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "vous avais",
+     "avais obtenues"
+    ],
+    "corpus_novos": [
+     5,
+     0
+    ],
+    "ocr1883_novos": [
+     6,
+     1
+    ],
+    "velhos": [
+     "vous ai",
+     "ai obtenues"
+    ],
+    "corpus_velhos": [
+     38,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v75-h007",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v75",
+   "bloco": "@paragrafo 5",
+   "paginas_1883_pdf": [
+    209
+   ],
+   "antes": "compas-sion",
+   "depois": "compassion",
+   "ocr1": "compassion",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v75-h008",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v75",
+   "bloco": "@paragrafo 7",
+   "paginas_1883_pdf": [
+    210
+   ],
+   "antes": "pa-rents",
+   "depois": "parents",
+   "ocr1": "parents,",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v75-h011",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v75",
+   "bloco": "@paragrafo 11",
+   "paginas_1883_pdf": [
+    214
+   ],
+   "antes": "Vou-loir",
+   "depois": "Vouloir",
+   "ocr1": "Vouloir",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v75-h012",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v75",
+   "bloco": "@paragrafo 15",
+   "paginas_1883_pdf": [
+    219
+   ],
+   "antes": "Au-gustin",
+   "depois": "Augustin",
+   "ocr1": "Augustin,",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v75-h014",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v75",
+   "bloco": "@paragrafo 17",
+   "paginas_1883_pdf": [
+    221
+   ],
+   "antes": "débau-ches",
+   "depois": "débauches",
+   "ocr1": "débauches,",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v76-h004",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v76",
+   "bloco": "@paragrafo 5",
+   "paginas_1883_pdf": [
+    227
+   ],
+   "antes": "commen-cement",
+   "depois": "commencement",
+   "ocr1": "commencement.",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v76-h006",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v76",
+   "bloco": "@paragrafo 16",
+   "paginas_1883_pdf": [
+    237
+   ],
+   "antes": "man-geaient",
+   "depois": "mangeaient",
+   "ocr1": "mangeaient",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v77-h007",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v77",
+   "bloco": "@paragrafo 1",
+   "paginas_1883_pdf": [
+    243
+   ],
+   "antes": "aban-donner",
+   "depois": "abandonner",
+   "ocr1": "s'abandonner",
+   "ocr2": null,
+   "triagem_levantamento": "indeterminada",
+   "criterios": [
+    "C: triagem do levantamento «indeterminada» (OCR 1 «s'abandonner», OCR 2 «»)"
+   ],
+   "sinalizado": true,
+   "revisao": {
+    "leitura_atual": "abandonner",
+    "leitura_1883": "«s’abandonner», inteira na linha",
+    "pagina_1883_pdf": [
+     243
+    ],
+    "pagina_1883_impressa": [
+     235
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       243,
+       [
+        263.3,
+        416.8,
+        354.4,
+        437.8
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    }
+   }
+  },
+  {
+   "id": "v77-h008",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v77",
+   "bloco": "@paragrafo 2",
+   "paginas_1883_pdf": [
+    244
+   ],
+   "antes": "re-posons",
+   "depois": "reposons",
+   "ocr1": "reposons-nous",
+   "ocr2": null,
+   "triagem_levantamento": "indeterminada",
+   "criterios": [
+    "C: triagem do levantamento «indeterminada» (OCR 1 «reposons-nous», OCR 2 «»)"
+   ],
+   "sinalizado": true,
+   "revisao": {
+    "leitura_atual": "reposons",
+    "leitura_1883": "«reposons-nous», inteira na linha (o hífen de «-nous» é do composto e ficou no texto)",
+    "pagina_1883_pdf": [
+     244
+    ],
+    "pagina_1883_impressa": [
+     236
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       244,
+       [
+        336.8,
+        167.0,
+        434.8,
+        187.8
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    }
+   }
+  },
+  {
+   "id": "v77-h009",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v77",
+   "bloco": "@paragrafo 3",
+   "paginas_1883_pdf": [
+    245
+   ],
+   "antes": "défen-dra",
+   "depois": "défendra",
+   "ocr1": "défendra;",
+   "ocr2": null,
+   "triagem_levantamento": "indeterminada",
+   "criterios": [
+    "C: triagem do levantamento «indeterminada» (OCR 1 «défendra;», OCR 2 «»)"
+   ],
+   "sinalizado": true,
+   "revisao": {
+    "leitura_atual": "défendra",
+    "leitura_1883": "«défendra;», inteira na linha",
+    "pagina_1883_pdf": [
+     245
+    ],
+    "pagina_1883_impressa": [
+     237
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       245,
+       [
+        212.5,
+        331.7,
+        280.7,
+        352.4
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    }
+   }
+  },
+  {
+   "id": "v77-h010",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v77",
+   "bloco": "@paragrafo 4",
+   "paginas_1883_pdf": [
+    246
+   ],
+   "antes": "in-fâme",
+   "depois": "infâme",
+   "ocr1": "l'infâme!",
+   "ocr2": null,
+   "triagem_levantamento": "indeterminada",
+   "criterios": [
+    "C: triagem do levantamento «indeterminada» (OCR 1 «l'infâme!», OCR 2 «»)"
+   ],
+   "sinalizado": true,
+   "revisao": {
+    "leitura_atual": "infâme",
+    "leitura_1883": "«l’infâme!», inteira na linha",
+    "pagina_1883_pdf": [
+     246
+    ],
+    "pagina_1883_impressa": [
+     238
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       246,
+       [
+        346.4,
+        232.1,
+        407.6,
+        252.8
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    }
+   }
+  },
+  {
+   "id": "v78-h007",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v78",
+   "bloco": "@paragrafo 12",
+   "paginas_1883_pdf": [
+    265
+   ],
+   "antes": "in-térieurement",
+   "depois": "intérieurement",
+   "ocr1": "qu'intérieurement",
+   "ocr2": null,
+   "triagem_levantamento": "indeterminada",
+   "criterios": [
+    "C: triagem do levantamento «indeterminada» (OCR 1 «qu'intérieurement», OCR 2 «»)"
+   ],
+   "sinalizado": true,
+   "revisao": {
+    "leitura_atual": "intérieurement",
+    "leitura_1883": "«qu’in-/térieurement», partida no fim da linha",
+    "pagina_1883_pdf": [
+     265
+    ],
+    "pagina_1883_impressa": [
+     257
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       265,
+       [
+        390.5,
+        328.5,
+        432.7,
+        349.3
+       ]
+      ],
+      [
+       265,
+       [
+        29.8,
+        348.5,
+        117.4,
+        369.2
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    }
+   }
+  },
+  {
+   "id": "v79-002",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "A",
+   "codigo": "v79",
+   "bloco": "@paragrafo 6",
+   "paginas_1883_pdf": [
+    276
+   ],
+   "antes": "par",
+   "depois": "sur",
+   "ocr1": "sur",
+   "ocr2": "sur",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "étendus sur",
+     "sur ce"
+    ],
+    "corpus_novos": [
+     1,
+     44
+    ],
+    "ocr1883_novos": [
+     2,
+     37
+    ],
+    "velhos": [
+     "étendus par",
+     "par ce"
+    ],
+    "corpus_velhos": [
+     0,
+     36
+    ]
+   }
+  },
+  {
+   "id": "v79-005",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "A",
+   "codigo": "v79",
+   "bloco": "@paragrafo 18",
+   "paginas_1883_pdf": [
+    284
+   ],
+   "antes": "",
+   "depois": "bien",
+   "ocr1": "bien",
+   "ocr2": "bien",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "étais bien",
+     "bien damné"
+    ],
+    "corpus_novos": [
+     1,
+     0
+    ],
+    "ocr1883_novos": [
+     2,
+     1
+    ],
+    "velhos": [
+     "étais damné"
+    ],
+    "corpus_velhos": [
+     0
+    ]
+   }
+  },
+  {
+   "id": "v79-006",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "A",
+   "codigo": "v79",
+   "bloco": "@paragrafo 22",
+   "paginas_1883_pdf": [
+    286
+   ],
+   "antes": "qu’apporte",
+   "depois": "qu’y apporte",
+   "ocr1": "qu'y apporte",
+   "ocr2": "qu'y apporte",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "particulière qu",
+     "qu y",
+     "y apporte",
+     "apporte jésus"
+    ],
+    "corpus_novos": [
+     0,
+     8,
+     1,
+     0
+    ],
+    "ocr1883_novos": [
+     1,
+     9,
+     1,
+     1
+    ],
+    "velhos": [
+     "particulière qu",
+     "qu apporte",
+     "apporte jésus"
+    ],
+    "corpus_velhos": [
+     1,
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "v79-007",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "A",
+   "codigo": "v79",
+   "bloco": "@paragrafo 23",
+   "paginas_1883_pdf": [
+    288
+   ],
+   "antes": "pas",
+   "depois": "point",
+   "ocr1": "point",
+   "ocr2": "point",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "presque point",
+     "point de"
+    ],
+    "corpus_novos": [
+     10,
+     252
+    ],
+    "ocr1883_novos": [
+     11,
+     216
+    ],
+    "velhos": [
+     "presque pas",
+     "pas de"
+    ],
+    "corpus_velhos": [
+     1,
+     209
+    ]
+   }
+  },
+  {
+   "id": "v79-008",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "A",
+   "codigo": "v79",
+   "bloco": "@paragrafo 27",
+   "paginas_1883_pdf": [
+    290
+   ],
+   "antes": "",
+   "depois": "ces",
+   "ocr1": "ces",
+   "ocr2": ", ces",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "mains ces",
+     "ces mains"
+    ],
+    "corpus_novos": [
+     0,
+     4
+    ],
+    "ocr1883_novos": [
+     1,
+     5
+    ],
+    "velhos": [
+     "mains mains"
+    ],
+    "corpus_velhos": [
+     0
+    ]
+   }
+  },
+  {
+   "id": "v79-h009",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v79",
+   "bloco": "@paragrafo 5",
+   "paginas_1883_pdf": [
+    276
+   ],
+   "antes": "encou-rager",
+   "depois": "encourager",
+   "ocr1": "encourager",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v79-h011",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v79",
+   "bloco": "@paragrafo 8",
+   "paginas_1883_pdf": [
+    278
+   ],
+   "antes": "o-lives",
+   "depois": "olives",
+   "ocr1": "d'olives",
+   "ocr2": null,
+   "triagem_levantamento": "indeterminada",
+   "criterios": [
+    "C: triagem do levantamento «indeterminada» (OCR 1 «d'olives», OCR 2 «»)"
+   ],
+   "sinalizado": true,
+   "revisao": {
+    "leitura_atual": "olives",
+    "leitura_1883": "«d’o-/lives», partida no fim da linha",
+    "pagina_1883_pdf": [
+     278
+    ],
+    "pagina_1883_impressa": [
+     270
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       278,
+       [
+        409.1,
+        535.6,
+        434.6,
+        556.4
+       ]
+      ],
+      [
+       278,
+       [
+        28.5,
+        555.9,
+        60.2,
+        576.7
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    }
+   }
+  },
+  {
+   "id": "v79-h014",
+   "tarefa": "1C2-04",
+   "registro": "registro-tomo4.json",
+   "acao": "H",
+   "codigo": "v79",
+   "bloco": "@paragrafo 18",
+   "paginas_1883_pdf": [
+    284
+   ],
+   "antes": "per-sonne",
+   "depois": "personne",
+   "ocr1": "personne",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [
+    "D: a forma com hífen «per-sonne» ocorre 1 vez(es) no corpus"
+   ],
+   "sinalizado": true,
+   "revisao": {
+    "leitura_atual": "personne",
+    "leitura_1883": "«per-/sonne», partida no fim da linha",
+    "pagina_1883_pdf": [
+     284
+    ],
+    "pagina_1883_impressa": [
+     276
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       284,
+       [
+        405.6,
+        332.0,
+        434.6,
+        352.7
+       ]
+      ],
+      [
+       284,
+       [
+        26.3,
+        352.3,
+        65.5,
+        373.0
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    },
+    "observacao": "A forma «per-sonne» que a triagem achou está em v43 (tomo 3): para a 1C3 (V16)."
+   }
+  },
+  {
+   "id": "v64-b001",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v64",
+   "bloco": "@paragrafo 1",
+   "paginas_1883_pdf": [
+    10
+   ],
+   "antes": "des",
+   "depois": "les",
+   "ocr1": "les",
+   "ocr2": "les",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "dans les",
+     "les flammes"
+    ],
+    "corpus_novos": [
+     564,
+     67
+    ],
+    "ocr1883_novos": [
+     503,
+     59
+    ],
+    "velhos": [
+     "dans des",
+     "des flammes"
+    ],
+    "corpus_velhos": [
+     20,
+     16
+    ]
+   }
+  },
+  {
+   "id": "v64-b002",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v64",
+   "bloco": "@paragrafo 2",
+   "paginas_1883_pdf": [
+    11
+   ],
+   "antes": "crois",
+   "depois": "croix",
+   "ocr1": "croix",
+   "ocr2": "croix",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "cette croix",
+     "croix fera"
+    ],
+    "corpus_novos": [
+     34,
+     1
+    ],
+    "ocr1883_novos": [
+     31,
+     2
+    ],
+    "velhos": [
+     "cette crois",
+     "crois fera"
+    ],
+    "corpus_velhos": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v64-b003",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v64",
+   "bloco": "@paragrafo 3",
+   "paginas_1883_pdf": [
+    13
+   ],
+   "antes": "leurs péchés",
+   "depois": "leur péché",
+   "ocr1": "leur péché",
+   "ocr2": "leur péché",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "pour leur",
+     "leur péché",
+     "péché que"
+    ],
+    "corpus_novos": [
+     61,
+     9,
+     38
+    ],
+    "ocr1883_novos": [
+     53,
+     7,
+     28
+    ],
+    "velhos": [
+     "pour leurs",
+     "leurs péchés",
+     "péchés que"
+    ],
+    "corpus_velhos": [
+     16,
+     74,
+     70
+    ]
+   }
+  },
+  {
+   "id": "v64-b005",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v64",
+   "bloco": "@paragrafo 9",
+   "paginas_1883_pdf": [
+    19
+   ],
+   "antes": "grande",
+   "depois": "grandes",
+   "ocr1": "grandes",
+   "ocr2": "grandes",
+   "triagem_levantamento": "confirmada",
+   "criterios": [
+    "F: nenhum par novo de palavras vizinhas ocorre em outro lugar do corpus; o antigo ocorre ([('trop', 'grande'), ('grande', 'ses')] → [('trop', 'grandes'), ('grandes', 'ses')])"
+   ],
+   "sinalizado": true,
+   "contexto_pares": {
+    "novos": [
+     "trop grandes",
+     "grandes ses"
+    ],
+    "corpus_novos": [
+     0,
+     0
+    ],
+    "ocr1883_novos": [
+     1,
+     1
+    ],
+    "velhos": [
+     "trop grande",
+     "grande ses"
+    ],
+    "corpus_velhos": [
+     1,
+     0
+    ]
+   },
+   "revisao": {
+    "leitura_atual": "grandes",
+    "leitura_1883": "«trop grandes ses souffrances»",
+    "pagina_1883_pdf": [
+     19
+    ],
+    "pagina_1883_impressa": [
+     11
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       19,
+       [
+        144.0,
+        287.9,
+        199.3,
+        308.7
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    }
+   }
+  },
+  {
+   "id": "v64-b006",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "T",
+   "codigo": "v64",
+   "bloco": "@paragrafo 13",
+   "paginas_1883_pdf": [
+    24
+   ],
+   "antes": "démon,",
+   "depois": "démons,",
+   "ocr1": "démons",
+   "ocr2": "démons",
+   "triagem_levantamento": "confirmada",
+   "criterios": [
+    "C: leitura tirada da imagem (OCR 1 «démons», OCR 2 «démons»)"
+   ],
+   "sinalizado": true,
+   "contexto_pares": {
+    "novos": [
+     "les démons",
+     "démons faisaient"
+    ],
+    "corpus_novos": [
+     40,
+     1
+    ],
+    "ocr1883_novos": [
+     35,
+     2
+    ],
+    "velhos": [
+     "les démon",
+     "démon faisaient"
+    ],
+    "corpus_velhos": [
+     0,
+     0
+    ]
+   },
+   "revisao": {
+    "leitura_atual": "démons,",
+    "leitura_1883": "«les démons faisaient»",
+    "pagina_1883_pdf": [
+     24
+    ],
+    "pagina_1883_impressa": [
+     16
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       24,
+       [
+        139.9,
+        106.8,
+        192.1,
+        127.5
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    }
+   }
+  },
+  {
+   "id": "v64-b007",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "T",
+   "codigo": "v64",
+   "bloco": "@paragrafo 13",
+   "paginas_1883_pdf": [
+    24
+   ],
+   "antes": "moyen:",
+   "depois": "moyens:",
+   "ocr1": "moyens",
+   "ocr2": "moyens",
+   "triagem_levantamento": "confirmada",
+   "criterios": [
+    "C: leitura tirada da imagem (OCR 1 «moyens», OCR 2 «moyens»)"
+   ],
+   "sinalizado": true,
+   "contexto_pares": {
+    "novos": [
+     "quels moyens",
+     "moyens se"
+    ],
+    "corpus_novos": [
+     1,
+     1
+    ],
+    "ocr1883_novos": [
+     2,
+     2
+    ],
+    "velhos": [
+     "quels moyen",
+     "moyen se"
+    ],
+    "corpus_velhos": [
+     0,
+     1
+    ]
+   },
+   "revisao": {
+    "leitura_atual": "moyens:",
+    "leitura_1883": "«de quels moyens se servait-il»",
+    "pagina_1883_pdf": [
+     24
+    ],
+    "pagina_1883_impressa": [
+     16
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       24,
+       [
+        160.5,
+        126.8,
+        212.9,
+        147.5
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    },
+    "observacao": "A palavra confere com 1883. O texto tem «moyens: se servait-il», com dois-pontos que 1883 não imprime: diferença de pontuação, para a passada de pontuação (V13); não é leitura do OCR aplicada pela 1C2-05 (o «:» já estava no texto de trabalho)."
+   }
+  },
+  {
+   "id": "v65-a002",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v65",
+   "bloco": "@paragrafo 8",
+   "paginas_1883_pdf": [
+    36
+   ],
+   "antes": "prit",
+   "depois": "prît",
+   "ocr1": "prît",
+   "ocr2": null,
+   "triagem_levantamento": "indeterminada",
+   "criterios": [
+    "C: triagem do levantamento «indeterminada» (OCR 1 «prît», OCR 2 «»)",
+    "F: nenhum par novo de palavras vizinhas ocorre em outro lugar do corpus; o antigo ocorre ([('baptiste', 'prit'), ('prit', 'les')] → [('baptiste', 'prît'), ('prît', 'les')])"
+   ],
+   "sinalizado": true,
+   "contexto_pares": {
+    "novos": [
+     "baptiste prît",
+     "prît les"
+    ],
+    "corpus_novos": [
+     0,
+     0
+    ],
+    "ocr1883_novos": [
+     1,
+     1
+    ],
+    "velhos": [
+     "baptiste prit",
+     "prit les"
+    ],
+    "corpus_velhos": [
+     0,
+     1
+    ]
+   },
+   "revisao": {
+    "leitura_atual": "prît",
+    "leitura_1883": "«prît les intérêts», com circunflexo",
+    "pagina_1883_pdf": [
+     36
+    ],
+    "pagina_1883_impressa": [
+     28
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       36,
+       [
+        192.8,
+        527.0,
+        217.4,
+        547.8
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    }
+   }
+  },
+  {
+   "id": "v65-a003",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v65",
+   "bloco": "@paragrafo 9",
+   "paginas_1883_pdf": [
+    38
+   ],
+   "antes": "prit",
+   "depois": "prît",
+   "ocr1": "prît",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [
+    "F: nenhum par novo de palavras vizinhas ocorre em outro lugar do corpus; o antigo ocorre ([('le', 'prit'), ('prit', 'pour')] → [('le', 'prît'), ('prît', 'pour')])"
+   ],
+   "sinalizado": true,
+   "contexto_pares": {
+    "novos": [
+     "le prît",
+     "prît pour"
+    ],
+    "corpus_novos": [
+     0,
+     0
+    ],
+    "ocr1883_novos": [
+     1,
+     1
+    ],
+    "velhos": [
+     "le prit",
+     "prit pour"
+    ],
+    "corpus_velhos": [
+     8,
+     2
+    ]
+   },
+   "revisao": {
+    "leitura_atual": "prît",
+    "leitura_1883": "«qu’on ne le prît pour», com circunflexo",
+    "pagina_1883_pdf": [
+     38
+    ],
+    "pagina_1883_impressa": [
+     30
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       38,
+       [
+        369.2,
+        106.5,
+        394.1,
+        127.2
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    }
+   }
+  },
+  {
+   "id": "v65-b001",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v65",
+   "bloco": "@paragrafo 1",
+   "paginas_1883_pdf": [
+    30
+   ],
+   "antes": "tout",
+   "depois": "toute",
+   "ocr1": "toute",
+   "ocr2": "toute",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "été toute",
+     "toute employée"
+    ],
+    "corpus_novos": [
+     4,
+     0
+    ],
+    "ocr1883_novos": [
+     5,
+     1
+    ],
+    "velhos": [
+     "été tout",
+     "tout employée"
+    ],
+    "corpus_velhos": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v65-b002",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v65",
+   "bloco": "@paragrafo 9",
+   "paginas_1883_pdf": [
+    38
+   ],
+   "antes": "étaient",
+   "depois": "était",
+   "ocr1": "était",
+   "ocr2": "était",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "où était",
+     "était l"
+    ],
+    "corpus_novos": [
+     11,
+     6
+    ],
+    "ocr1883_novos": [
+     14,
+     6
+    ],
+    "velhos": [
+     "où étaient",
+     "étaient l"
+    ],
+    "corpus_velhos": [
+     5,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v65-b003",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v65",
+   "bloco": "@paragrafo 11",
+   "paginas_1883_pdf": [
+    40
+   ],
+   "antes": "menaces",
+   "depois": "menace",
+   "ocr1": "menace",
+   "ocr2": "menace",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "les menace",
+     "menace de"
+    ],
+    "corpus_novos": [
+     4,
+     4
+    ],
+    "ocr1883_novos": [
+     5,
+     4
+    ],
+    "velhos": [
+     "les menaces",
+     "menaces de"
+    ],
+    "corpus_velhos": [
+     7,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v65-b004",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v65",
+   "bloco": "@paragrafo 13",
+   "paginas_1883_pdf": [
+    42
+   ],
+   "antes": "envoyèrent",
+   "depois": "envoyaient",
+   "ocr1": "envoyaient",
+   "ocr2": "envoyaient",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "lui envoyaient",
+     "envoyaient tout"
+    ],
+    "corpus_novos": [
+     0,
+     0
+    ],
+    "ocr1883_novos": [
+     1,
+     1
+    ],
+    "velhos": [
+     "lui envoyèrent",
+     "envoyèrent tout"
+    ],
+    "corpus_velhos": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v66-b002",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v66",
+   "bloco": "@paragrafo 3",
+   "paginas_1883_pdf": [
+    53
+   ],
+   "antes": "aller",
+   "depois": "allez",
+   "ocr1": "allez",
+   "ocr2": "allez",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "vous allez",
+     "allez m"
+    ],
+    "corpus_novos": [
+     135,
+     3
+    ],
+    "ocr1883_novos": [
+     121,
+     4
+    ],
+    "velhos": [
+     "vous aller",
+     "aller m"
+    ],
+    "corpus_velhos": [
+     3,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v66-b003",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v66",
+   "bloco": "@paragrafo 4",
+   "paginas_1883_pdf": [
+    54
+   ],
+   "antes": "enfant",
+   "depois": "enfants",
+   "ocr1": "enfants",
+   "ocr2": "enfants ct",
+   "triagem_levantamento": "indeterminada",
+   "criterios": [
+    "C: triagem do levantamento «indeterminada» (OCR 1 «enfants», OCR 2 «enfants ct»)"
+   ],
+   "sinalizado": true,
+   "contexto_pares": {
+    "novos": [
+     "leurs enfants",
+     "enfants et"
+    ],
+    "corpus_novos": [
+     109,
+     70
+    ],
+    "ocr1883_novos": [
+     84,
+     59
+    ],
+    "velhos": [
+     "leurs enfant",
+     "enfant et"
+    ],
+    "corpus_velhos": [
+     0,
+     10
+    ]
+   },
+   "revisao": {
+    "leitura_atual": "enfants",
+    "leitura_1883": "«leurs enfants et leurs domestiques»",
+    "pagina_1883_pdf": [
+     54
+    ],
+    "pagina_1883_impressa": [
+     46
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       54,
+       [
+        156.4,
+        548.9,
+        205.3,
+        569.7
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    }
+   }
+  },
+  {
+   "id": "v66-b004",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v66",
+   "bloco": "@paragrafo 5",
+   "paginas_1883_pdf": [
+    56
+   ],
+   "antes": "qu’un",
+   "depois": "qu’une",
+   "ocr1": "qu'une",
+   "ocr2": "qu'une",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "ardente qu",
+     "qu une",
+     "une barre"
+    ],
+    "corpus_novos": [
+     1,
+     298,
+     0
+    ],
+    "ocr1883_novos": [
+     2,
+     262,
+     1
+    ],
+    "velhos": [
+     "ardente qu",
+     "qu un",
+     "un barre"
+    ],
+    "corpus_velhos": [
+     2,
+     495,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v66-b005",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v66",
+   "bloco": "@paragrafo 6",
+   "paginas_1883_pdf": [
+    58
+   ],
+   "antes": "les",
+   "depois": "le",
+   "ocr1": "le",
+   "ocr2": "le",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "on le",
+     "le coupait"
+    ],
+    "corpus_novos": [
+     91,
+     0
+    ],
+    "ocr1883_novos": [
+     83,
+     1
+    ],
+    "velhos": [
+     "on les",
+     "les coupait"
+    ],
+    "corpus_velhos": [
+     74,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v66-b006",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v66",
+   "bloco": "@paragrafo 7",
+   "paginas_1883_pdf": [
+    60
+   ],
+   "antes": "Antichius",
+   "depois": "Antiochus",
+   "ocr1": "Àntiochus",
+   "ocr2": ". Anliochus",
+   "triagem_levantamento": "indeterminada",
+   "criterios": [
+    "C: triagem do levantamento «indeterminada» (OCR 1 «Àntiochus», OCR 2 «. Anliochus»)"
+   ],
+   "sinalizado": true,
+   "contexto_pares": {
+    "novos": [
+     "davantage antiochus",
+     "antiochus n"
+    ],
+    "corpus_novos": [
+     0,
+     0
+    ],
+    "ocr1883_novos": [
+     0,
+     0
+    ],
+    "velhos": [
+     "davantage antichius",
+     "antichius n"
+    ],
+    "corpus_velhos": [
+     0,
+     0
+    ]
+   },
+   "revisao": {
+    "leitura_atual": "Antiochus",
+    "leitura_1883": "«Antiochus»",
+    "pagina_1883_pdf": [
+     60
+    ],
+    "pagina_1883_impressa": [
+     52
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       60,
+       [
+        190.3,
+        87.1,
+        259.9,
+        107.9
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    }
+   }
+  },
+  {
+   "id": "v66-b007",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v66",
+   "bloco": "@paragrafo 12",
+   "paginas_1883_pdf": [
+    64
+   ],
+   "antes": "il",
+   "depois": "ils",
+   "ocr1": "ils",
+   "ocr2": ", ils",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "blâmeront ils",
+     "ils en"
+    ],
+    "corpus_novos": [
+     0,
+     50
+    ],
+    "ocr1883_novos": [
+     1,
+     44
+    ],
+    "velhos": [
+     "blâmeront il",
+     "il en"
+    ],
+    "corpus_velhos": [
+     0,
+     188
+    ]
+   }
+  },
+  {
+   "id": "v66-b008",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "S",
+   "codigo": "v66",
+   "bloco": "@paragrafo 13",
+   "paginas_1883_pdf": [
+    65
+   ],
+   "antes": "ne les avaient pas chassés.",
+   "depois": "ne l’avaient pas chassé.",
+   "ocr1": "chassé. «",
+   "ocr2": "chassé. «",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v66-b009",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v66",
+   "bloco": "@paragrafo 14",
+   "paginas_1883_pdf": [
+    67
+   ],
+   "antes": "du",
+   "depois": "de",
+   "ocr1": "de",
+   "ocr2": "de",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "amour de",
+     "de dieu"
+    ],
+    "corpus_novos": [
+     83,
+     1150
+    ],
+    "ocr1883_novos": [
+     75,
+     989
+    ],
+    "velhos": [
+     "amour du",
+     "du dieu"
+    ],
+    "corpus_velhos": [
+     5,
+     6
+    ]
+   }
+  },
+  {
+   "id": "v67-b002",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v67",
+   "bloco": "@paragrafo 8",
+   "paginas_1883_pdf": [
+    75
+   ],
+   "antes": "leurs",
+   "depois": "leur",
+   "ocr1": "leur",
+   "ocr2": "leur",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "aussi leur",
+     "leur voix"
+    ],
+    "corpus_novos": [
+     1,
+     0
+    ],
+    "ocr1883_novos": [
+     2,
+     1
+    ],
+    "velhos": [
+     "aussi leurs",
+     "leurs voix"
+    ],
+    "corpus_velhos": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v67-b004",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v67",
+   "bloco": "@paragrafo 10",
+   "paginas_1883_pdf": [
+    78
+   ],
+   "antes": "prière,",
+   "depois": "prières,",
+   "ocr1": "prières,",
+   "ocr2": "prières,",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "en prières",
+     "prières il"
+    ],
+    "corpus_novos": [
+     13,
+     8
+    ],
+    "ocr1883_novos": [
+     10,
+     8
+    ],
+    "velhos": [
+     "en prière",
+     "prière il"
+    ],
+    "corpus_velhos": [
+     6,
+     12
+    ]
+   }
+  },
+  {
+   "id": "v67-b005",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v67",
+   "bloco": "@paragrafo 11",
+   "paginas_1883_pdf": [
+    79
+   ],
+   "antes": "croix",
+   "depois": "voix",
+   "ocr1": "voix",
+   "ocr2": "voix",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "ma voix",
+     "voix à"
+    ],
+    "corpus_novos": [
+     1,
+     0
+    ],
+    "ocr1883_novos": [
+     2,
+     1
+    ],
+    "velhos": [
+     "ma croix",
+     "croix à"
+    ],
+    "corpus_velhos": [
+     3,
+     3
+    ]
+   }
+  },
+  {
+   "id": "v67-b006",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v67",
+   "bloco": "@paragrafo 12",
+   "paginas_1883_pdf": [
+    81
+   ],
+   "antes": "non",
+   "depois": "mon",
+   "ocr1": "mon",
+   "ocr2": "mon repeniir. »",
+   "triagem_levantamento": "indeterminada",
+   "criterios": [
+    "C: triagem do levantamento «indeterminada» (OCR 1 «mon», OCR 2 «mon repeniir. »»)"
+   ],
+   "sinalizado": true,
+   "contexto_pares": {
+    "novos": [
+     "de mon",
+     "mon repentir"
+    ],
+    "corpus_novos": [
+     90,
+     2
+    ],
+    "ocr1883_novos": [
+     77,
+     2
+    ],
+    "velhos": [
+     "de non",
+     "non repentir"
+    ],
+    "corpus_velhos": [
+     0,
+     0
+    ]
+   },
+   "revisao": {
+    "leitura_atual": "mon",
+    "leitura_1883": "«témoin de mon repentir»",
+    "pagina_1883_pdf": [
+     81
+    ],
+    "pagina_1883_impressa": [
+     73
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       81,
+       [
+        403.6,
+        526.4,
+        432.7,
+        547.2
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    }
+   }
+  },
+  {
+   "id": "v68-b002",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v68",
+   "bloco": "@paragrafo 6",
+   "paginas_1883_pdf": [
+    94
+   ],
+   "antes": "traités",
+   "depois": "traité",
+   "ocr1": "traité",
+   "ocr2": "traité",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "avait traité",
+     "traité après"
+    ],
+    "corpus_novos": [
+     0,
+     0
+    ],
+    "ocr1883_novos": [
+     1,
+     1
+    ],
+    "velhos": [
+     "avait traités",
+     "traités après"
+    ],
+    "corpus_velhos": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v68-b003",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v68",
+   "bloco": "@paragrafo 10",
+   "paginas_1883_pdf": [
+    100
+   ],
+   "antes": "n’avait été perdu.",
+   "depois": "n’avaient été perdus.",
+   "ocr1": "n'avaient été perdus.",
+   "ocr2": "n'avaient été perdus.",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "elle n",
+     "n avaient",
+     "avaient été",
+     "été perdus",
+     "perdus voilà"
+    ],
+    "corpus_novos": [
+     69,
+     40,
+     16,
+     1,
+     0
+    ],
+    "ocr1883_novos": [
+     62,
+     34,
+     14,
+     2,
+     1
+    ],
+    "velhos": [
+     "elle n",
+     "n avait",
+     "avait été",
+     "été perdu",
+     "perdu voilà"
+    ],
+    "corpus_velhos": [
+     70,
+     102,
+     66,
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v68-b004",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v68",
+   "bloco": "@paragrafo 11",
+   "paginas_1883_pdf": [
+    101
+   ],
+   "antes": "traitées durement : c’étaient",
+   "depois": "traité durement : c’était",
+   "ocr1": "traité durement : c'était",
+   "ocr2": "traité durement : c'était",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "a traité",
+     "traité durement",
+     "durement c",
+     "c était",
+     "était les"
+    ],
+    "corpus_novos": [
+     2,
+     1,
+     0,
+     90,
+     1
+    ],
+    "ocr1883_novos": [
+     2,
+     2,
+     1,
+     84,
+     2
+    ],
+    "velhos": [
+     "a traitées",
+     "traitées durement",
+     "durement c",
+     "c étaient",
+     "étaient les"
+    ],
+    "corpus_velhos": [
+     0,
+     0,
+     1,
+     5,
+     7
+    ]
+   }
+  },
+  {
+   "id": "v68-b005",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v68",
+   "bloco": "@paragrafo 11",
+   "paginas_1883_pdf": [
+    101
+   ],
+   "antes": "close",
+   "depois": "chose",
+   "ocr1": "chose",
+   "ocr2": "chose",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "même chose",
+     "chose au"
+    ],
+    "corpus_novos": [
+     30,
+     3
+    ],
+    "ocr1883_novos": [
+     22,
+     3
+    ],
+    "velhos": [
+     "même close",
+     "close au"
+    ],
+    "corpus_velhos": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v68-h005",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v68",
+   "bloco": "@paragrafo 6",
+   "paginas_1883_pdf": [
+    93
+   ],
+   "antes": "partout",
+   "depois": "par tout",
+   "ocr1": "par tout",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "iront par",
+     "par tout",
+     "tout le"
+    ],
+    "corpus_novos": [
+     0,
+     2,
+     302
+    ],
+    "ocr1883_novos": [
+     1,
+     4,
+     281
+    ],
+    "velhos": [
+     "iront partout",
+     "partout le"
+    ],
+    "corpus_velhos": [
+     0,
+     3
+    ]
+   }
+  },
+  {
+   "id": "v69-b001",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v69",
+   "bloco": "@paragrafo 1",
+   "paginas_1883_pdf": [
+    105
+   ],
+   "antes": "dirais-je,",
+   "depois": "dirai-je,",
+   "ocr1": "dirai-je,",
+   "ocr2": "dirai-je,",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "le dirai",
+     "dirai je",
+     "je son"
+    ],
+    "corpus_novos": [
+     2,
+     5,
+     0
+    ],
+    "ocr1883_novos": [
+     3,
+     4,
+     1
+    ],
+    "velhos": [
+     "le dirais",
+     "dirais je",
+     "je son"
+    ],
+    "corpus_velhos": [
+     1,
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "v69-b003",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v69",
+   "bloco": "@paragrafo 4",
+   "paginas_1883_pdf": [
+    108
+   ],
+   "antes": "tendent",
+   "depois": "tend",
+   "ocr1": "tend",
+   "ocr2": "tend",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "nous tend",
+     "tend le"
+    ],
+    "corpus_novos": [
+     5,
+     0
+    ],
+    "ocr1883_novos": [
+     5,
+     1
+    ],
+    "velhos": [
+     "nous tendent",
+     "tendent le"
+    ],
+    "corpus_velhos": [
+     1,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v69-b006",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v69",
+   "bloco": "@paragrafo 12",
+   "paginas_1883_pdf": [
+    114
+   ],
+   "antes": "pécheur",
+   "depois": "pécheurs",
+   "ocr1": "pécheurs",
+   "ocr2": "pécheurs",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "de pécheurs",
+     "pécheurs n"
+    ],
+    "corpus_novos": [
+     17,
+     3
+    ],
+    "ocr1883_novos": [
+     14,
+     4
+    ],
+    "velhos": [
+     "de pécheur",
+     "pécheur n"
+    ],
+    "corpus_velhos": [
+     2,
+     6
+    ]
+   }
+  },
+  {
+   "id": "v69-b007",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v69",
+   "bloco": "@paragrafo 16",
+   "paginas_1883_pdf": [
+    119
+   ],
+   "antes": "l’attache",
+   "depois": "l’attacha",
+   "ocr1": "l'attacha",
+   "ocr2": "l’attacha",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "on l",
+     "l attacha",
+     "attacha à"
+    ],
+    "corpus_novos": [
+     45,
+     1,
+     1
+    ],
+    "ocr1883_novos": [
+     42,
+     2,
+     1
+    ],
+    "velhos": [
+     "on l",
+     "l attache",
+     "attache à"
+    ],
+    "corpus_velhos": [
+     46,
+     4,
+     9
+    ]
+   }
+  },
+  {
+   "id": "v70-a002",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v70",
+   "bloco": "@paragrafo 11",
+   "paginas_1883_pdf": [
+    133
+   ],
+   "antes": "a",
+   "depois": "à",
+   "ocr1": "à",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "seigneur à",
+     "à son"
+    ],
+    "corpus_novos": [
+     7,
+     239
+    ],
+    "ocr1883_novos": [
+     3,
+     207
+    ],
+    "velhos": [
+     "seigneur a",
+     "a son"
+    ],
+    "corpus_velhos": [
+     10,
+     9
+    ]
+   }
+  },
+  {
+   "id": "v70-b001",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v70",
+   "bloco": "@paragrafo 8",
+   "paginas_1883_pdf": [
+    131
+   ],
+   "antes": "voyions",
+   "depois": "voyons",
+   "ocr1": "voyons",
+   "ocr2": "voyons",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "ne voyons",
+     "voyons pas"
+    ],
+    "corpus_novos": [
+     15,
+     2
+    ],
+    "ocr1883_novos": [
+     14,
+     3
+    ],
+    "velhos": [
+     "ne voyions",
+     "voyions pas"
+    ],
+    "corpus_velhos": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v70-b003",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v70",
+   "bloco": "@paragrafo 10",
+   "paginas_1883_pdf": [
+    133
+   ],
+   "antes": "comportés",
+   "depois": "comporté",
+   "ocr1": "comporté",
+   "ocr2": "comporté",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "vous comporté",
+     "comporté de"
+    ],
+    "corpus_novos": [
+     0,
+     0
+    ],
+    "ocr1883_novos": [
+     1,
+     1
+    ],
+    "velhos": [
+     "vous comportés",
+     "comportés de"
+    ],
+    "corpus_velhos": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v70-b004",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v70",
+   "bloco": "@paragrafo 10",
+   "paginas_1883_pdf": [
+    133
+   ],
+   "antes": "défendus",
+   "depois": "défendu",
+   "ocr1": "défendu",
+   "ocr2": "défendu",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "pas défendu",
+     "défendu contre"
+    ],
+    "corpus_novos": [
+     2,
+     0
+    ],
+    "ocr1883_novos": [
+     3,
+     1
+    ],
+    "velhos": [
+     "pas défendus",
+     "défendus contre"
+    ],
+    "corpus_velhos": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v70-b005",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v70",
+   "bloco": "@paragrafo 12",
+   "paginas_1883_pdf": [
+    134
+   ],
+   "antes": "la",
+   "depois": "le",
+   "ocr1": "le",
+   "ocr2": "le",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "point le",
+     "le croire"
+    ],
+    "corpus_novos": [
+     5,
+     6
+    ],
+    "ocr1883_novos": [
+     6,
+     7
+    ],
+    "velhos": [
+     "point la",
+     "la croire"
+    ],
+    "corpus_velhos": [
+     4,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v70-b006",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v70",
+   "bloco": "@paragrafo 14",
+   "paginas_1883_pdf": [
+    136
+   ],
+   "antes": "oubliions",
+   "depois": "oublions",
+   "ocr1": "oublions",
+   "ocr2": "oublions",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "nous oublions",
+     "oublions si"
+    ],
+    "corpus_novos": [
+     5,
+     0
+    ],
+    "ocr1883_novos": [
+     5,
+     1
+    ],
+    "velhos": [
+     "nous oubliions",
+     "oubliions si"
+    ],
+    "corpus_velhos": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v70-b007",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v70",
+   "bloco": "@paragrafo 16",
+   "paginas_1883_pdf": [
+    137
+   ],
+   "antes": "tout",
+   "depois": "toute",
+   "ocr1": "toute",
+   "ocr2": "toute",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "passera toute",
+     "toute entière"
+    ],
+    "corpus_novos": [
+     0,
+     1
+    ],
+    "ocr1883_novos": [
+     1,
+     2
+    ],
+    "velhos": [
+     "passera tout",
+     "tout entière"
+    ],
+    "corpus_velhos": [
+     0,
+     4
+    ]
+   }
+  },
+  {
+   "id": "v71-a002",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v71",
+   "bloco": "@paragrafo 7",
+   "paginas_1883_pdf": [
+    151
+   ],
+   "antes": "là",
+   "depois": "la",
+   "ocr1": "la",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "loue la",
+     "la canonise"
+    ],
+    "corpus_novos": [
+     0,
+     0
+    ],
+    "ocr1883_novos": [
+     1,
+     1
+    ],
+    "velhos": [
+     "loue là",
+     "là canonise"
+    ],
+    "corpus_velhos": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v71-b001",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v71",
+   "bloco": "@paragrafo 1",
+   "paginas_1883_pdf": [
+    143
+   ],
+   "antes": "l’Élise",
+   "depois": "l’Église",
+   "ocr1": "l'Église",
+   "ocr2": "l'Église",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "que l",
+     "l église",
+     "église ne"
+    ],
+    "corpus_novos": [
+     757,
+     346,
+     8
+    ],
+    "ocr1883_novos": [
+     594,
+     278,
+     8
+    ],
+    "velhos": [
+     "que l",
+     "l élise",
+     "élise ne"
+    ],
+    "corpus_velhos": [
+     758,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v72-b001",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v72",
+   "bloco": "@paragrafo 7",
+   "paginas_1883_pdf": [
+    164
+   ],
+   "antes": "faits",
+   "depois": "fait",
+   "ocr1": "fait",
+   "ocr2": "fait",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "pas fait",
+     "fait par"
+    ],
+    "corpus_novos": [
+     49,
+     9
+    ],
+    "ocr1883_novos": [
+     49,
+     7
+    ],
+    "velhos": [
+     "pas faits",
+     "faits par"
+    ],
+    "corpus_velhos": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "id": "v72-b002",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v72",
+   "bloco": "@paragrafo 8",
+   "paginas_1883_pdf": [
+    165
+   ],
+   "antes": "l’ont",
+   "depois": "l’on",
+   "ocr1": "l'on",
+   "ocr2": "l’on",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "que l",
+     "l on",
+     "on faisait"
+    ],
+    "corpus_novos": [
+     757,
+     1055,
+     11
+    ],
+    "ocr1883_novos": [
+     594,
+     780,
+     7
+    ],
+    "velhos": [
+     "que l",
+     "l ont",
+     "ont faisait"
+    ],
+    "corpus_velhos": [
+     758,
+     56,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v72-b003",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v72",
+   "bloco": "@paragrafo 11",
+   "paginas_1883_pdf": [
+    168
+   ],
+   "antes": "Madeleine",
+   "depois": "Magdeleine",
+   "ocr1": "Magdeleine",
+   "ocr2": "Magdeleine",
+   "triagem_levantamento": "confirmada",
+   "criterios": [
+    "F: nenhum par novo de palavras vizinhas ocorre em outro lugar do corpus; o antigo ocorre ([('de', 'madeleine'), ('madeleine', 'dans')] → [('de', 'magdeleine'), ('magdeleine', 'dans')])"
+   ],
+   "sinalizado": true,
+   "contexto_pares": {
+    "novos": [
+     "de magdeleine",
+     "magdeleine dans"
+    ],
+    "corpus_novos": [
+     0,
+     0
+    ],
+    "ocr1883_novos": [
+     1,
+     1
+    ],
+    "velhos": [
+     "de madeleine",
+     "madeleine dans"
+    ],
+    "corpus_velhos": [
+     5,
+     0
+    ]
+   },
+   "revisao": {
+    "leitura_atual": "Magdeleine",
+    "leitura_1883": "«Magdeleine» (a mesma forma aplicada nos tomos 1 a 3)",
+    "pagina_1883_pdf": [
+     168
+    ],
+    "pagina_1883_impressa": [
+     160
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       168,
+       [
+        103.1,
+        346.9,
+        181.7,
+        367.7
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    }
+   }
+  },
+  {
+   "id": "v72-h013",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v72",
+   "bloco": "@paragrafo 11",
+   "paginas_1883_pdf": [
+    168
+   ],
+   "antes": "parles",
+   "depois": "par les",
+   "ocr1": "par les",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "servi par",
+     "par les",
+     "les anges"
+    ],
+    "corpus_novos": [
+     0,
+     196,
+     94
+    ],
+    "ocr1883_novos": [
+     1,
+     177,
+     87
+    ],
+    "velhos": [
+     "servi parles",
+     "parles anges"
+    ],
+    "corpus_velhos": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v73-a004",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v73",
+   "bloco": "@paragrafo 14",
+   "paginas_1883_pdf": [
+    184
+   ],
+   "antes": "fut",
+   "depois": "fût",
+   "ocr1": "fût",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "il fût",
+     "fût en"
+    ],
+    "corpus_novos": [
+     22,
+     2
+    ],
+    "ocr1883_novos": [
+     18,
+     3
+    ],
+    "velhos": [
+     "il fut",
+     "fut en"
+    ],
+    "corpus_velhos": [
+     88,
+     1
+    ]
+   }
+  },
+  {
+   "id": "v73-b002",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v73",
+   "bloco": "@paragrafo 3",
+   "paginas_1883_pdf": [
+    173
+   ],
+   "antes": "préparés",
+   "depois": "préparé",
+   "ocr1": "préparé",
+   "ocr2": "préparé",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "a préparé",
+     "préparé en"
+    ],
+    "corpus_novos": [
+     1,
+     0
+    ],
+    "ocr1883_novos": [
+     2,
+     1
+    ],
+    "velhos": [
+     "a préparés",
+     "préparés en"
+    ],
+    "corpus_velhos": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v73-b006",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v73",
+   "bloco": "@paragrafo 14",
+   "paginas_1883_pdf": [
+    184
+   ],
+   "antes": "grâce,",
+   "depois": "grâces,",
+   "ocr1": "grâces,",
+   "ocr2": "grâces,",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "rends grâces",
+     "grâces parce"
+    ],
+    "corpus_novos": [
+     1,
+     1
+    ],
+    "ocr1883_novos": [
+     2,
+     2
+    ],
+    "velhos": [
+     "rends grâce",
+     "grâce parce"
+    ],
+    "corpus_velhos": [
+     2,
+     4
+    ]
+   }
+  },
+  {
+   "id": "v73-b007",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v73",
+   "bloco": "@paragrafo 14",
+   "paginas_1883_pdf": [
+    184
+   ],
+   "antes": "passait",
+   "depois": "paraissait",
+   "ocr1": "paraissait",
+   "ocr2": "paraissait",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "qui paraissait",
+     "paraissait vêtu"
+    ],
+    "corpus_novos": [
+     3,
+     0
+    ],
+    "ocr1883_novos": [
+     3,
+     1
+    ],
+    "velhos": [
+     "qui passait",
+     "passait vêtu"
+    ],
+    "corpus_velhos": [
+     3,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v74-b001",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v74",
+   "bloco": "@paragrafo 4",
+   "paginas_1883_pdf": [
+    193
+   ],
+   "antes": "brillent",
+   "depois": "brûlent",
+   "ocr1": "brûlent",
+   "ocr2": "brûlent",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "qui brûlent",
+     "brûlent du"
+    ],
+    "corpus_novos": [
+     5,
+     0
+    ],
+    "ocr1883_novos": [
+     5,
+     1
+    ],
+    "velhos": [
+     "qui brillent",
+     "brillent du"
+    ],
+    "corpus_velhos": [
+     2,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v74-b002",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v74",
+   "bloco": "@paragrafo 7",
+   "paginas_1883_pdf": [
+    196
+   ],
+   "antes": "endurées",
+   "depois": "enduré",
+   "ocr1": "enduré",
+   "ocr2": "enduré",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "ont enduré",
+     "enduré et"
+    ],
+    "corpus_novos": [
+     4,
+     0
+    ],
+    "ocr1883_novos": [
+     5,
+     1
+    ],
+    "velhos": [
+     "ont endurées",
+     "endurées et"
+    ],
+    "corpus_velhos": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v74-b003",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v74",
+   "bloco": "@paragrafo 14",
+   "paginas_1883_pdf": [
+    201
+   ],
+   "antes": "sort",
+   "depois": "sont",
+   "ocr1": "sont",
+   "ocr2": "sont",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "souffrances sont",
+     "sont longues"
+    ],
+    "corpus_novos": [
+     7,
+     0
+    ],
+    "ocr1883_novos": [
+     7,
+     1
+    ],
+    "velhos": [
+     "souffrances sort",
+     "sort longues"
+    ],
+    "corpus_velhos": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v74-b004",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v74",
+   "bloco": "@paragrafo 14",
+   "paginas_1883_pdf": [
+    201
+   ],
+   "antes": "plutôt",
+   "depois": "plus tôt",
+   "ocr1": "plus tôt",
+   "ocr2": "plus tôt",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "sont plus",
+     "plus tôt",
+     "tôt délivrées"
+    ],
+    "corpus_novos": [
+     28,
+     16,
+     0
+    ],
+    "ocr1883_novos": [
+     27,
+     16,
+     1
+    ],
+    "velhos": [
+     "sont plutôt",
+     "plutôt délivrées"
+    ],
+    "corpus_velhos": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v74-b005",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v74",
+   "bloco": "@paragrafo 16",
+   "paginas_1883_pdf": [
+    202
+   ],
+   "antes": "portés",
+   "depois": "porté",
+   "ocr1": "porté",
+   "ocr2": "porté",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "a porté",
+     "porté à"
+    ],
+    "corpus_novos": [
+     28,
+     6
+    ],
+    "ocr1883_novos": [
+     27,
+     5
+    ],
+    "velhos": [
+     "a portés",
+     "portés à"
+    ],
+    "corpus_velhos": [
+     2,
+     14
+    ]
+   }
+  },
+  {
+   "id": "v75-b002",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v75",
+   "bloco": "@paragrafo 15",
+   "paginas_1883_pdf": [
+    219
+   ],
+   "antes": "pitié",
+   "depois": "piété",
+   "ocr1": "piété",
+   "ocr2": "piété",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "la piété",
+     "piété et"
+    ],
+    "corpus_novos": [
+     16,
+     12
+    ],
+    "ocr1883_novos": [
+     14,
+     10
+    ],
+    "velhos": [
+     "la pitié",
+     "pitié et"
+    ],
+    "corpus_velhos": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "id": "v75-h009",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v75",
+   "bloco": "@paragrafo 7",
+   "paginas_1883_pdf": [
+    210
+   ],
+   "antes": "bien heureux",
+   "depois": "bienheureux",
+   "ocr1": "bienheureux",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [
+    "F: nenhum par novo de palavras vizinhas ocorre em outro lugar do corpus; o antigo ocorre ([('sommes', 'bien'), ('bien', 'heureux'), ('heureux', 'd')] → [('sommes', 'bienheureux'), ('bienheureux', 'd')])"
+   ],
+   "sinalizado": true,
+   "contexto_pares": {
+    "novos": [
+     "sommes bienheureux",
+     "bienheureux d"
+    ],
+    "corpus_novos": [
+     0,
+     0
+    ],
+    "ocr1883_novos": [
+     1,
+     1
+    ],
+    "velhos": [
+     "sommes bien",
+     "bien heureux",
+     "heureux d"
+    ],
+    "corpus_velhos": [
+     6,
+     2,
+     12
+    ]
+   },
+   "revisao": {
+    "leitura_atual": "bienheureux",
+    "leitura_1883": "«bienheureux», uma palavra",
+    "pagina_1883_pdf": [
+     210
+    ],
+    "pagina_1883_impressa": [
+     202
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       210,
+       [
+        88.8,
+        386.5,
+        175.0,
+        407.3
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    }
+   }
+  },
+  {
+   "id": "v76-a001",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v76",
+   "bloco": "@paragrafo 1",
+   "paginas_1883_pdf": [
+    223
+   ],
+   "antes": "là",
+   "depois": "la",
+   "ocr1": "la",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "ne la",
+     "la pas"
+    ],
+    "corpus_novos": [
+     39,
+     0
+    ],
+    "ocr1883_novos": [
+     36,
+     1
+    ],
+    "velhos": [
+     "ne là",
+     "là pas"
+    ],
+    "corpus_velhos": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "id": "v76-b001",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v76",
+   "bloco": "@paragrafo 1",
+   "paginas_1883_pdf": [
+    224
+   ],
+   "antes": "as",
+   "depois": "a",
+   "ocr1": "a",
+   "ocr2": "a",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "qui a",
+     "a tué"
+    ],
+    "corpus_novos": [
+     315,
+     2
+    ],
+    "ocr1883_novos": [
+     284,
+     3
+    ],
+    "velhos": [
+     "qui as",
+     "as tué"
+    ],
+    "corpus_velhos": [
+     1,
+     2
+    ]
+   }
+  },
+  {
+   "id": "v76-b003",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "T",
+   "codigo": "v76",
+   "bloco": "@paragrafo 3",
+   "paginas_1883_pdf": [
+    226
+   ],
+   "antes": "tes besoin, écouter",
+   "depois": "tes besoins, écouter",
+   "ocr1": "les besoins, écouler",
+   "ocr2": "tes besoins, écouter",
+   "triagem_levantamento": "indeterminada",
+   "criterios": [
+    "C: triagem do levantamento «indeterminada» (OCR 1 «les besoins, écouler», OCR 2 «tes besoins, écouter»)",
+    "C: leitura tirada da imagem (OCR 1 «les besoins, écouler», OCR 2 «tes besoins, écouter»)",
+    "F: nenhum par novo de palavras vizinhas ocorre em outro lugar do corpus; o antigo ocorre ([('exposer', 'tes'), ('tes', 'besoin'), ('besoin', 'écouter'), ('écouter', 'ses')] → [('exposer', 'tes'), ('tes', 'besoins'), ('besoins', 'écouter'), ('écouter', 'ses')])"
+   ],
+   "sinalizado": true,
+   "contexto_pares": {
+    "novos": [
+     "exposer tes",
+     "tes besoins",
+     "besoins écouter",
+     "écouter ses"
+    ],
+    "corpus_novos": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "ocr1883_novos": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "velhos": [
+     "exposer tes",
+     "tes besoin",
+     "besoin écouter",
+     "écouter ses"
+    ],
+    "corpus_velhos": [
+     1,
+     0,
+     0,
+     1
+    ]
+   },
+   "revisao": {
+    "leitura_atual": "tes besoins, écouter",
+    "leitura_1883": "«exposer tes besoins, écouter»",
+    "pagina_1883_pdf": [
+     226
+    ],
+    "pagina_1883_impressa": [
+     218
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       226,
+       [
+        422.4,
+        67.4,
+        440.1,
+        88.2
+       ]
+      ],
+      [
+       226,
+       [
+        34.3,
+        87.7,
+        91.0,
+        108.5
+       ]
+      ],
+      [
+       226,
+       [
+        101.2,
+        87.7,
+        151.6,
+        108.5
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    }
+   }
+  },
+  {
+   "id": "v76-b004",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v76",
+   "bloco": "@paragrafo 3",
+   "paginas_1883_pdf": [
+    226
+   ],
+   "antes": "parlerai",
+   "depois": "parlerais",
+   "ocr1": "parlerais",
+   "ocr2": "parlcrais",
+   "triagem_levantamento": "indeterminada",
+   "criterios": [
+    "C: triagem do levantamento «indeterminada» (OCR 1 «parlerais», OCR 2 «parlcrais»)"
+   ],
+   "sinalizado": true,
+   "contexto_pares": {
+    "novos": [
+     "lui parlerais",
+     "parlerais de"
+    ],
+    "corpus_novos": [
+     0,
+     0
+    ],
+    "ocr1883_novos": [
+     1,
+     1
+    ],
+    "velhos": [
+     "lui parlerai",
+     "parlerai de"
+    ],
+    "corpus_velhos": [
+     0,
+     0
+    ]
+   },
+   "revisao": {
+    "leitura_atual": "parlerais",
+    "leitura_1883": "«je lui parlerais»",
+    "pagina_1883_pdf": [
+     226
+    ],
+    "pagina_1883_impressa": [
+     218
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       226,
+       [
+        73.9,
+        148.6,
+        134.6,
+        169.4
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    }
+   }
+  },
+  {
+   "id": "v76-b005",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v76",
+   "bloco": "@paragrafo 3",
+   "paginas_1883_pdf": [
+    226
+   ],
+   "antes": "ferai",
+   "depois": "ferais",
+   "ocr1": "ferais",
+   "ocr2": "ferais",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "lui ferais",
+     "ferais l"
+    ],
+    "corpus_novos": [
+     0,
+     0
+    ],
+    "ocr1883_novos": [
+     1,
+     1
+    ],
+    "velhos": [
+     "lui ferai",
+     "ferai l"
+    ],
+    "corpus_velhos": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v76-b006",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v76",
+   "bloco": "@paragrafo 4",
+   "paginas_1883_pdf": [
+    226
+   ],
+   "antes": "lieu",
+   "depois": "dieu",
+   "ocr1": "dieu",
+   "ocr2": "dieu",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "le dieu",
+     "dieu de"
+    ],
+    "corpus_novos": [
+     18,
+     152
+    ],
+    "ocr1883_novos": [
+     18,
+     138
+    ],
+    "velhos": [
+     "le lieu",
+     "lieu de"
+    ],
+    "corpus_velhos": [
+     27,
+     99
+    ]
+   }
+  },
+  {
+   "id": "v76-b007",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "T",
+   "codigo": "v76",
+   "bloco": "@paragrafo 4",
+   "paginas_1883_pdf": [
+    227
+   ],
+   "antes": "parles : “",
+   "depois": "paroles : “",
+   "ocr1": "paroles : «",
+   "ocr2": "paroles : «",
+   "triagem_levantamento": "confirmada",
+   "criterios": [
+    "C: leitura tirada da imagem (OCR 1 «paroles : «», OCR 2 «paroles : «»)"
+   ],
+   "sinalizado": true,
+   "contexto_pares": {
+    "novos": [
+     "ces paroles",
+     "paroles où"
+    ],
+    "corpus_novos": [
+     74,
+     0
+    ],
+    "ocr1883_novos": [
+     56,
+     0
+    ],
+    "velhos": [
+     "ces parles",
+     "parles où"
+    ],
+    "corpus_velhos": [
+     0,
+     0
+    ]
+   },
+   "revisao": {
+    "leitura_atual": "paroles : “",
+    "leitura_1883": "«ces pa-/roles : « Où»",
+    "pagina_1883_pdf": [
+     227
+    ],
+    "pagina_1883_impressa": [
+     219
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       227,
+       [
+        413.4,
+        87.7,
+        434.6,
+        108.5
+       ]
+      ],
+      [
+       227,
+       [
+        29.8,
+        107.7,
+        61.2,
+        128.5
+       ]
+      ],
+      [
+       227,
+       [
+        68.2,
+        107.7,
+        73.1,
+        128.5
+       ]
+      ],
+      [
+       227,
+       [
+        77.7,
+        107.7,
+        85.1,
+        128.5
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    }
+   }
+  },
+  {
+   "id": "v76-b008",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v76",
+   "bloco": "@paragrafo 5",
+   "paginas_1883_pdf": [
+    227
+   ],
+   "antes": "l’élise,",
+   "depois": "l’église,",
+   "ocr1": "l'église,",
+   "ocr2": "l'église,",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "à l",
+     "l église",
+     "église à"
+    ],
+    "corpus_novos": [
+     486,
+     346,
+     11
+    ],
+    "ocr1883_novos": [
+     409,
+     278,
+     10
+    ],
+    "velhos": [
+     "à l",
+     "l élise",
+     "élise à"
+    ],
+    "corpus_velhos": [
+     487,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v76-b009",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v76",
+   "bloco": "@paragrafo 6",
+   "paginas_1883_pdf": [
+    228
+   ],
+   "antes": "mères",
+   "depois": "maîtres",
+   "ocr1": "maîtres",
+   "ocr2": "maîtres",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "ou maîtres",
+     "maîtres de"
+    ],
+    "corpus_novos": [
+     0,
+     2
+    ],
+    "ocr1883_novos": [
+     1,
+     3
+    ],
+    "velhos": [
+     "ou mères",
+     "mères de"
+    ],
+    "corpus_velhos": [
+     0,
+     5
+    ]
+   }
+  },
+  {
+   "id": "v76-b010",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v76",
+   "bloco": "@paragrafo 9",
+   "paginas_1883_pdf": [
+    231
+   ],
+   "antes": "nous",
+   "depois": "vous",
+   "ocr1": "vous",
+   "ocr2": ", vous",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "anges vous",
+     "vous voyant"
+    ],
+    "corpus_novos": [
+     0,
+     1
+    ],
+    "ocr1883_novos": [
+     1,
+     2
+    ],
+    "velhos": [
+     "anges nous",
+     "nous voyant"
+    ],
+    "corpus_velhos": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "id": "v76-b011",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v76",
+   "bloco": "@paragrafo 11",
+   "paginas_1883_pdf": [
+    233
+   ],
+   "antes": "croit,",
+   "depois": "croix,",
+   "ocr1": "croix,",
+   "ocr2": "croix,",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "cette croix",
+     "croix et"
+    ],
+    "corpus_novos": [
+     34,
+     40
+    ],
+    "ocr1883_novos": [
+     31,
+     39
+    ],
+    "velhos": [
+     "cette croit",
+     "croit et"
+    ],
+    "corpus_velhos": [
+     0,
+     3
+    ]
+   }
+  },
+  {
+   "id": "v76-b014",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v76",
+   "bloco": "@paragrafo 15",
+   "paginas_1883_pdf": [
+    236
+   ],
+   "antes": "désir",
+   "depois": "désirs",
+   "ocr1": "désirs",
+   "ocr2": "désirs",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "nos désirs",
+     "désirs doivent"
+    ],
+    "corpus_novos": [
+     9,
+     0
+    ],
+    "ocr1883_novos": [
+     10,
+     1
+    ],
+    "velhos": [
+     "nos désir",
+     "désir doivent"
+    ],
+    "corpus_velhos": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v76-b015",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v76",
+   "bloco": "@paragrafo 17",
+   "paginas_1883_pdf": [
+    238
+   ],
+   "antes": "avant",
+   "depois": "ayant",
+   "ocr1": "ayant",
+   "ocr2": "ayant",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "saba ayant",
+     "ayant entendu"
+    ],
+    "corpus_novos": [
+     0,
+     6
+    ],
+    "ocr1883_novos": [
+     1,
+     7
+    ],
+    "velhos": [
+     "saba avant",
+     "avant entendu"
+    ],
+    "corpus_velhos": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v76-b017",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v76",
+   "bloco": "@paragrafo 19",
+   "paginas_1883_pdf": [
+    239
+   ],
+   "antes": "touchés",
+   "depois": "touché",
+   "ocr1": "touché",
+   "ocr2": "touché",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "a touché",
+     "touché davantage"
+    ],
+    "corpus_novos": [
+     2,
+     0
+    ],
+    "ocr1883_novos": [
+     3,
+     1
+    ],
+    "velhos": [
+     "a touchés",
+     "touchés davantage"
+    ],
+    "corpus_velhos": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v77-a001",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v77",
+   "bloco": "@paragrafo 1",
+   "paginas_1883_pdf": [
+    243
+   ],
+   "antes": "admit",
+   "depois": "admît",
+   "ocr1": "admît",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [
+    "B: palavra nova sem outra ocorrência no corpus: admît (corpus 0, OCR 1883 0)"
+   ],
+   "sinalizado": true,
+   "contexto_pares": {
+    "novos": [
+     "il admît",
+     "admît aussi"
+    ],
+    "corpus_novos": [
+     0,
+     0
+    ],
+    "ocr1883_novos": [
+     0,
+     0
+    ],
+    "velhos": [
+     "il admit",
+     "admit aussi"
+    ],
+    "corpus_velhos": [
+     0,
+     0
+    ]
+   },
+   "revisao": {
+    "leitura_atual": "admît",
+    "leitura_1883": "«qu’il ad-/mît», com circunflexo",
+    "pagina_1883_pdf": [
+     243
+    ],
+    "pagina_1883_impressa": [
+     235
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       243,
+       [
+        409.8,
+        456.7,
+        432.4,
+        477.8
+       ]
+      ],
+      [
+       243,
+       [
+        27.6,
+        476.7,
+        48.9,
+        497.8
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    }
+   }
+  },
+  {
+   "id": "v77-b002",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v77",
+   "bloco": "@paragrafo 7",
+   "paginas_1883_pdf": [
+    248
+   ],
+   "antes": "le",
+   "depois": "la",
+   "ocr1": "la",
+   "ocr2": "la",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "et la",
+     "la certitude"
+    ],
+    "corpus_novos": [
+     396,
+     5
+    ],
+    "ocr1883_novos": [
+     342,
+     5
+    ],
+    "velhos": [
+     "et le",
+     "le certitude"
+    ],
+    "corpus_velhos": [
+     443,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v77-b003",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v77",
+   "bloco": "@paragrafo 7",
+   "paginas_1883_pdf": [
+    248
+   ],
+   "antes": "Le",
+   "depois": "La",
+   "ocr1": "La",
+   "ocr2": ". La",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "être la",
+     "la voici"
+    ],
+    "corpus_novos": [
+     25,
+     20
+    ],
+    "ocr1883_novos": [
+     24,
+     16
+    ],
+    "velhos": [
+     "être le",
+     "le voici"
+    ],
+    "corpus_velhos": [
+     22,
+     133
+    ]
+   }
+  },
+  {
+   "id": "v77-b004",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v77",
+   "bloco": "@paragrafo 9",
+   "paginas_1883_pdf": [
+    250
+   ],
+   "antes": "leurs",
+   "depois": "leur",
+   "ocr1": "leur",
+   "ocr2": "leur",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "livrant leur",
+     "leur corps"
+    ],
+    "corpus_novos": [
+     0,
+     13
+    ],
+    "ocr1883_novos": [
+     1,
+     13
+    ],
+    "velhos": [
+     "livrant leurs",
+     "leurs corps"
+    ],
+    "corpus_velhos": [
+     0,
+     10
+    ]
+   }
+  },
+  {
+   "id": "v77-b005",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v77",
+   "bloco": "@paragrafo 15",
+   "paginas_1883_pdf": [
+    255
+   ],
+   "antes": "Elles",
+   "depois": "Elle",
+   "ocr1": "Elle",
+   "ocr2": "? Elle",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "malin elle",
+     "elle vous"
+    ],
+    "corpus_novos": [
+     0,
+     34
+    ],
+    "ocr1883_novos": [
+     1,
+     34
+    ],
+    "velhos": [
+     "malin elles",
+     "elles vous"
+    ],
+    "corpus_velhos": [
+     0,
+     5
+    ]
+   }
+  },
+  {
+   "id": "v78-b001",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v78",
+   "bloco": "@paragrafo 2",
+   "paginas_1883_pdf": [
+    258
+   ],
+   "antes": "d’autre,",
+   "depois": "d’autres,",
+   "ocr1": "d'autres,",
+   "ocr2": "d’autres,",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "point d",
+     "d autres",
+     "autres m"
+    ],
+    "corpus_novos": [
+     65,
+     283,
+     0
+    ],
+    "ocr1883_novos": [
+     55,
+     248,
+     1
+    ],
+    "velhos": [
+     "point d",
+     "d autre",
+     "autre m"
+    ],
+    "corpus_velhos": [
+     66,
+     39,
+     2
+    ]
+   }
+  },
+  {
+   "id": "v78-b002",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v78",
+   "bloco": "@paragrafo 6",
+   "paginas_1883_pdf": [
+    261
+   ],
+   "antes": "du",
+   "depois": "de",
+   "ocr1": "de",
+   "ocr2": "de",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "sacrement de",
+     "de mariage"
+    ],
+    "corpus_novos": [
+     100,
+     14
+    ],
+    "ocr1883_novos": [
+     79,
+     14
+    ],
+    "velhos": [
+     "sacrement du",
+     "du mariage"
+    ],
+    "corpus_velhos": [
+     2,
+     21
+    ]
+   }
+  },
+  {
+   "id": "v78-b005",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v78",
+   "bloco": "@paragrafo 15",
+   "paginas_1883_pdf": [
+    267
+   ],
+   "antes": "de",
+   "depois": "des",
+   "ocr1": "des",
+   "ocr2": "des",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "cause des",
+     "des croix"
+    ],
+    "corpus_novos": [
+     20,
+     7
+    ],
+    "ocr1883_novos": [
+     20,
+     8
+    ],
+    "velhos": [
+     "cause de",
+     "de croix"
+    ],
+    "corpus_velhos": [
+     103,
+     15
+    ]
+   }
+  },
+  {
+   "id": "v79-a002",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v79",
+   "bloco": "@paragrafo 25",
+   "paginas_1883_pdf": [
+    290
+   ],
+   "antes": "la",
+   "depois": "là",
+   "ocr1": "sons-là,",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "laissons là",
+     "là l"
+    ],
+    "corpus_novos": [
+     1,
+     2
+    ],
+    "ocr1883_novos": [
+     1,
+     2
+    ],
+    "velhos": [
+     "laissons la",
+     "la l"
+    ],
+    "corpus_velhos": [
+     3,
+     0
+    ]
+   }
+  },
+  {
+   "id": "v79-b002",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v79",
+   "bloco": "@paragrafo 8",
+   "paginas_1883_pdf": [
+    278
+   ],
+   "antes": "ceux",
+   "depois": "celui",
+   "ocr1": "celui",
+   "ocr2": "celui",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "dans celui",
+     "celui de"
+    ],
+    "corpus_novos": [
+     22,
+     70
+    ],
+    "ocr1883_novos": [
+     20,
+     64
+    ],
+    "velhos": [
+     "dans ceux",
+     "ceux de"
+    ],
+    "corpus_velhos": [
+     2,
+     20
+    ]
+   }
+  },
+  {
+   "id": "v79-b003",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v79",
+   "bloco": "@paragrafo 18",
+   "paginas_1883_pdf": [
+    284
+   ],
+   "antes": "sacrements.",
+   "depois": "sacrement.",
+   "ocr1": "sacrement.",
+   "ocr2": "sacrement.",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "sans sacrement",
+     "sacrement il"
+    ],
+    "corpus_novos": [
+     0,
+     3
+    ],
+    "ocr1883_novos": [
+     1,
+     4
+    ],
+    "velhos": [
+     "sans sacrements",
+     "sacrements il"
+    ],
+    "corpus_velhos": [
+     5,
+     8
+    ]
+   }
+  },
+  {
+   "id": "v79-h010",
+   "tarefa": "1C2-05",
+   "registro": "registro-tomo4-b.json",
+   "acao": "A",
+   "codigo": "v79",
+   "bloco": "@paragrafo 8",
+   "paginas_1883_pdf": [
+    278
+   ],
+   "antes": "pour quoi",
+   "depois": "pourquoi",
+   "ocr1": "pourquoi",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false,
+   "contexto_pares": {
+    "novos": [
+     "pas pourquoi",
+     "pourquoi l"
+    ],
+    "corpus_novos": [
+     1,
+     12
+    ],
+    "ocr1883_novos": [
+     1,
+     10
+    ],
+    "velhos": [
+     "pas pour",
+     "pour quoi",
+     "quoi l"
+    ],
+    "corpus_velhos": [
+     41,
+     1,
+     5
+    ]
+   }
+  },
+  {
+   "id": "v67-e002",
+   "tarefa": "1C2-06",
+   "registro": "registro-tomo4-c.json",
+   "acao": "S",
+   "codigo": "v67",
+   "bloco": "@paragrafo 1",
+   "paginas_1883_pdf": [
+    70
+   ],
+   "antes": "en considérant !° sa",
+   "depois": "en considérant 1° sa",
+   "ocr1": "considérant",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v68-e001",
+   "tarefa": "1C2-06",
+   "registro": "registro-tomo4-c.json",
+   "acao": "S",
+   "codigo": "v68",
+   "bloco": "@paragrafo 2",
+   "paginas_1883_pdf": [
+    88
+   ],
+   "antes": "et !° admirons",
+   "depois": "et 1° admirons",
+   "ocr1": "et",
+   "ocr2": null,
+   "triagem_levantamento": "indeterminada",
+   "criterios": [
+    "C: triagem do levantamento «indeterminada» (OCR 1 «et», OCR 2 «»)"
+   ],
+   "sinalizado": true,
+   "revisao": {
+    "leitura_atual": "et 1° admirons",
+    "leitura_1883": "«et 1° admirons»",
+    "pagina_1883_pdf": [
+     88
+    ],
+    "pagina_1883_impressa": [
+     80
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       88,
+       [
+        201.4,
+        166.7,
+        213.5,
+        187.5
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    }
+   }
+  },
+  {
+   "id": "v71-e001",
+   "tarefa": "1C2-06",
+   "registro": "registro-tomo4-c.json",
+   "acao": "S",
+   "codigo": "v71",
+   "bloco": "@paragrafo 1",
+   "paginas_1883_pdf": [
+    144
+   ],
+   "antes": "montrer !° en quoi",
+   "depois": "montrer 1° en quoi",
+   "ocr1": "montrer",
+   "ocr2": null,
+   "triagem_levantamento": "indeterminada",
+   "criterios": [
+    "C: triagem do levantamento «indeterminada» (OCR 1 «montrer», OCR 2 «»)"
+   ],
+   "sinalizado": true,
+   "revisao": {
+    "leitura_atual": "montrer 1° en quoi",
+    "leitura_1883": "«montrer 1° en quoi»",
+    "pagina_1883_pdf": [
+     144
+    ],
+    "pagina_1883_impressa": [
+     136
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       144,
+       [
+        330.2,
+        328.5,
+        385.8,
+        349.3
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    }
+   }
+  },
+  {
+   "id": "v74-c001",
+   "tarefa": "1C2-06",
+   "registro": "registro-tomo4-c.json",
+   "acao": "S",
+   "codigo": "v74",
+   "bloco": "@paragrafo 8",
+   "paginas_1883_pdf": [
+    196
+   ],
+   "antes": "assure que\n\n@paragrafo 9\nfoi enseignées par l’Église, il est aussi nécessaire de croire à l’existence du purgatoire que de croire an mystère de l’Incarnation. Le chrétien qui refuserait l’assentiment de sa raison dans l’un et l’autre cas commettrait un péché mortel d’infidélité, et sortirait de la voie du salut.\n\n@paragrafo 10\nleurs peines",
+   "depois": "assure que leurs peines",
+   "ocr1": null,
+   "ocr2": null,
+   "triagem_levantamento": null,
+   "criterios": [
+    "C: item sem leitura dos dois OCR no levantamento (correção manual)"
+   ],
+   "sinalizado": true,
+   "revisao": {
+    "leitura_atual": "assure que leurs peines",
+    "leitura_1883": "«assure que leurs peines», frase contínua",
+    "pagina_1883_pdf": [
+     196
+    ],
+    "pagina_1883_impressa": [
+     188
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       196,
+       "«assure que»"
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    }
+   }
+  },
+  {
+   "id": "v74-c002",
+   "tarefa": "1C2-06",
+   "registro": "registro-tomo4-c.json",
+   "acao": "S",
+   "codigo": "v74",
+   "bloco": "@nota 9",
+   "paginas_1883_pdf": [
+    299,
+    300,
+    301
+   ],
+   "antes": "soumettre son esprit aux vérités de",
+   "depois": "soumettre son esprit aux vérités de foi enseignées par l’Église, il est aussi nécessaire de croire à l’existence du purgatoire que de croire an mystère de l’Incarnation. Le chrétien qui refuserait l’assentiment de sa raison dans l’un et l’autre cas commettrait un péché mortel d’infidélité, et sortirait de la voie du salut.",
+   "ocr1": null,
+   "ocr2": null,
+   "triagem_levantamento": null,
+   "criterios": [
+    "B: palavra nova sem outra ocorrência no corpus: assentiment (corpus 0, OCR 1883 1), enseignées (corpus 0, OCR 1883 1), sortirait (corpus 0, OCR 1883 1)",
+    "C: item sem leitura dos dois OCR no levantamento (correção manual)"
+   ],
+   "sinalizado": true,
+   "revisao": {
+    "leitura_atual": "soumettre son esprit aux vérités de foi enseignées par l’Église, il est aussi nécessaire de croire à l’existence du purgatoire que de croire an mystère de l’Incarnation. Le chrétien qui refuserait l’assentiment de sa raison dans l’un et l’autre cas commettrait un péché mortel d’infidélité, et sortirait de la voie du salut.",
+    "leitura_1883": "nota K: «… soumettre son esprit aux vérités de foi, enseignées par l’Église, …»; o trecho devolvido é a continuação da nota",
+    "pagina_1883_pdf": [
+     300
+    ],
+    "pagina_1883_impressa": [
+     292
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       300,
+       "«soumettre son esprit» … «enseignées par»"
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    },
+    "observacao": "A devolução do trecho à nota confere com 1883. Dentro do trecho devolvido (texto da camada de 1893, devolvido sem mudança pela V17), o texto tem «croire an mystère» onde 1883 imprime «croire au mystère», e «de foi enseignées» onde 1883 imprime «de foi, enseignées». Ficam para a 1C2-09 (notas de 1883 com o texto de 1883, V3)."
+   }
+  },
+  {
+   "id": "v71-d001",
+   "tarefa": "1C2-07",
+   "registro": "registro-tomo4-d.json",
+   "acao": "S",
+   "codigo": "v71",
+   "bloco": "@epigrafe",
+   "paginas_1883_pdf": [
+    143
+   ],
+   "antes": "(LÉVIT., XIXX, 2.)",
+   "depois": "(Lévit., xix, 2.)",
+   "ocr1": null,
+   "ocr2": null,
+   "triagem_levantamento": null,
+   "criterios": [
+    "C: item sem leitura dos dois OCR no levantamento (correção manual)"
+   ],
+   "sinalizado": true,
+   "revisao": {
+    "leitura_atual": "(Lévit., xix, 2.)",
+    "leitura_1883": "«(Lévit., xix, 2.)»",
+    "pagina_1883_pdf": [
+     143
+    ],
+    "pagina_1883_impressa": [
+     135
+    ],
+    "conclusao": "Confirmado",
+    "recorte": {
+     "caixas_no_pdf": [
+      [
+       143,
+       [
+        300,
+        360,
+        420,
+        384
+       ]
+      ]
+     ],
+     "ampliacao": "4× na linha, com a(s) palavra(s) marcada(s), e duas linhas de contexto"
+    }
+   }
+  },
+  {
+   "id": "v76-b016",
+   "tarefa": "1C2-07",
+   "registro": "registro-tomo4-d.json",
+   "acao": "S",
+   "codigo": "v76",
+   "bloco": "@paragrafo 18",
+   "paginas_1883_pdf": [
+    239
+   ],
+   "antes": "(divine), oh ! qu’elle",
+   "depois": "(divine), ô qu’elle",
+   "ocr1": "ô",
+   "ocr2": "), ô",
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  },
+  {
+   "id": "v77-s018",
+   "tarefa": "1C2-07",
+   "registro": "registro-tomo4-d.json",
+   "acao": "S",
+   "codigo": "v77",
+   "bloco": "@paragrafo 10",
+   "paginas_1883_pdf": [
+    251
+   ],
+   "antes": "d’un voisin se prêtera",
+   "depois": "d’un voisin, se prêtera",
+   "ocr1": "voisin, se",
+   "ocr2": null,
+   "triagem_levantamento": "confirmada",
+   "criterios": [],
+   "sinalizado": false
+  }
+ ]
+}

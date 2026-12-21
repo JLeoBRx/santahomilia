@@ -1,0 +1,435 @@
+{
+ "_leia": [
+  "Tarefa 1C3-02: notas sem chamada e chamadas sem nota nos tomos 1 a 3. Gerado por ferramentas/homilias/vianney/chamadas_1c3.py aplicar.",
+  "Partida: a lista de 14 sermões de COLACAO.md («Notas de rodapé com problema na transcrição»), feita na importação; «historico» diz onde cada caso foi resolvido. Os três restantes estão em «decisoes», com a evidência.",
+  "Aplica-se só a chamada cujo lugar está impresso na transcrição de 1893 (o algarismo na página do rodapé com o mesmo número); sem isso, a nota fica sem chamada. A transcrição de 1893 é a fonte interna «transcricao-1893», fora do repositório; as páginas citadas são as do PDF dela.",
+  "Camada posterior à V13 (revisao-1883/camadas-posteriores.json, id «1C3-02»): «itens» tem cada troca com posicao_antes e posicao_depois; desfeitas da última para a primeira, volta o texto de antes. As trocas de número de chamadas e notas são a renumeração (em «renumeracao»)."
+ ],
+ "tarefa": "1C3-02",
+ "fase": "conferência, decisão e aplicação",
+ "data": "2026-12-16",
+ "ponto_de_partida": "95cd040",
+ "autorizacao": "Documento do responsável de 16/12/2026 («Vianney — Aprovação da V13, atualização documental e execução da 1C3»), seção 5, 1C3-02; «Iniciar 1C3-02» (16/12/2026).",
+ "historico": [
+  {
+   "sermao": "v19",
+   "tomo": 1,
+   "problema_na_importacao": "1 nota sem chamada",
+   "situacao": "examinada nesta tarefa (DECISOES)",
+   "registro": null
+  },
+  {
+   "sermao": "v21",
+   "tomo": 1,
+   "problema_na_importacao": "1 nota sem chamada",
+   "situacao": "resolvida na etapa 1A: a nota de 1883 «Pour nous montrer deux choses» foi chamada no vestígio «approcher de lui 2.» (1883, p. 396 do PDF)",
+   "registro": "revisao-1883/notas-tomo1.json («alteracoes», v21, «chamada»)"
+  },
+  {
+   "sermao": "v30",
+   "tomo": 2,
+   "problema_na_importacao": "1 chamada sem nota",
+   "situacao": "resolvida na etapa 1B: a extração tinha emendado numa nota de 1893 o texto da nota G bis de 1883, que voltou para a sua chamada («le peuple»); a nota H de 1883 também foi reposta (1883, pp. 476–477 do PDF)",
+   "registro": "revisao-1883/notas-tomo2.json («alteracoes», v30)"
+  },
+  {
+   "sermao": "v36",
+   "tomo": 2,
+   "problema_na_importacao": "1 nota sem chamada",
+   "situacao": "examinada nesta tarefa (DECISOES); o vestígio «point 1.» foi retirado na etapa 1B, com a indicação de tratar a chamada com as notas",
+   "registro": "revisao-1883/registro-tomo2.json (v36-012)"
+  },
+  {
+   "sermao": "v47",
+   "tomo": 3,
+   "problema_na_importacao": "1 chamada sem nota",
+   "situacao": "resolvida na etapa 1C1: a extração tinha emendado duas notas de 1893 numa só; a segunda voltou para a sua chamada («une poignée de foin»)",
+   "registro": "revisao-1883/notas-tomo3.json («alteracoes», v47)"
+  },
+  {
+   "sermao": "v51",
+   "tomo": 3,
+   "problema_na_importacao": "1 nota sem chamada",
+   "situacao": "resolvida na etapa 1C1: chamada no espaço solto de «l’impératrice Élisabeth ,», lugar da chamada perdida",
+   "registro": "revisao-1883/notas-tomo3.json («alteracoes», v51)"
+  },
+  {
+   "sermao": "v52",
+   "tomo": 3,
+   "problema_na_importacao": "2 notas sem chamada",
+   "situacao": "uma resolvida na etapa 1C1 («I COR, XII, 3.», chamada no vestígio «Saint-Esprit 2»); a outra («MATTH. XV, 25.») examinada nesta tarefa (DECISOES)",
+   "registro": "revisao-1883/registro-tomo3.json (v52-004); revisao-1883/notas-tomo3.json"
+  },
+  {
+   "sermao": "v55",
+   "tomo": 3,
+   "problema_na_importacao": "1 nota sem chamada",
+   "situacao": "resolvida na etapa 1C1: chamada no vestígio «martyrs 1.»; 1883 não tem nota nesse ponto (p. 238 do PDF)",
+   "registro": "revisao-1883/registro-tomo3.json (v55-003); revisao-1883/notas-tomo3.json"
+  },
+  {
+   "sermao": "v58",
+   "tomo": 3,
+   "problema_na_importacao": "1 chamada sem nota",
+   "situacao": "resolvida na etapa 1C1: a extração tinha emendado duas notas de 1893 numa só; a segunda voltou para a sua chamada («qui produit la virginité»)",
+   "registro": "revisao-1883/notas-tomo3.json («alteracoes», v58)"
+  },
+  {
+   "sermao": "v64",
+   "tomo": 4,
+   "problema_na_importacao": "1 nota sem chamada",
+   "situacao": "resolvida na 1C2-11 (tomo 4)",
+   "registro": "revisao-1883/registro-chamadas-tomo4.json"
+  },
+  {
+   "sermao": "v69",
+   "tomo": 4,
+   "problema_na_importacao": "1 nota sem chamada",
+   "situacao": "resolvida na 1C2-11 (tomo 4)",
+   "registro": "revisao-1883/registro-chamadas-tomo4.json"
+  },
+  {
+   "sermao": "v75",
+   "tomo": 4,
+   "problema_na_importacao": "1 nota sem chamada",
+   "situacao": "resolvida na 1C2-11 (tomo 4)",
+   "registro": "revisao-1883/registro-chamadas-tomo4.json"
+  },
+  {
+   "sermao": "v76",
+   "tomo": 4,
+   "problema_na_importacao": "1 nota sem chamada",
+   "situacao": "resolvida na 1C2-11 (tomo 4)",
+   "registro": "revisao-1883/registro-chamadas-tomo4.json"
+  },
+  {
+   "sermao": "v79",
+   "tomo": 4,
+   "problema_na_importacao": "1 nota sem chamada",
+   "situacao": "resolvida na 1C2-11 (tomo 4)",
+   "registro": "revisao-1883/registro-chamadas-tomo4.json"
+  }
+ ],
+ "decisoes": [
+  {
+   "id": "v19-sc",
+   "sermao": "v19",
+   "tomo": 1,
+   "nota": "Matth. xxiv, 43.",
+   "decisao": "aplicar",
+   "antes": "dans le moment où il est le plus endormi 3 ; de même",
+   "depois": "dans le moment où il est le plus endormi[^+] ; de même",
+   "evidencia": {
+    "transcricao_1893": "página 197 do PDF do tomo 1: «…dans le moment où il est le plus endormi⏎3 ; de même, nous dit-il…» e, no rodapé da mesma página, «3 Matth. xxiv, 43.» (rodapés 1 e 2 da página: «Joan. xii, 35.», «Marc. xiii, 33.»)",
+    "texto_de_trabalho": "o «3» da chamada continuava no texto, solto («le plus endormi 3 ;»)",
+    "imagem_1883": "p. 348 do PDF do tomo 1: «dans le moment où il est le plus endormi ; de même»; sem algarismo, sem chamada e sem rodapé na página (a nota não é de 1883)",
+    "conteudo": "Mt 24,43 é o ladrão que vem de noite e surpreende o dono da casa, a frase do sermão; e a nota seguinte, «Ibid. 27.», só faz sentido depois de «Matth. xxiv, 43.» (Mt 24,27 é o relâmpago «de l’Orient à l’Occident» do sermão), ao passo que antes ficava depois de «Marc. xiii, 33.»; isto confirma, não decide"
+   },
+   "motivo": "O lugar da chamada está impresso na transcrição de 1893, na página do rodapé com o mesmo número, e o algarismo ainda estava no texto: o «3» solto é a chamada da nota sem chamada. Sai o algarismo, entra a chamada; 1883 não tem nada nesse ponto, e o texto de 1883 continua igual."
+  },
+  {
+   "id": "v36-sc",
+   "sermao": "v36",
+   "tomo": 2,
+   "nota": "Vie des Pères du désert, t.II, p.417.",
+   "decisao": "aplicar",
+   "antes": "vous n’en avez point. ” Hélas",
+   "depois": "vous n’en avez point[^+]. ” Hélas",
+   "evidencia": {
+    "transcricao_1893": "página 130 do PDF do tomo 2: «…vous n’avez qu’une fausse vertu ou, plutôt, vous n’en avez point⏎1. ” Hélas, M.F.…» e, no rodapé da mesma página, «1 Vie des Pères du désert, t.II, p.417.» (o outro rodapé da página: «2 III REG. XIV.»)",
+    "texto_de_trabalho": "o «1» da chamada foi retirado na etapa 1B (registro-tomo2.json, v36-012: «o «1» solto era a chamada da nota (a nota fica sem chamada; tratar na conferência das notas)»)",
+    "imagem_1883": "p. 285 do PDF do tomo 2: «vous n’en avez point. » Hélas !»; sem algarismo, sem chamada e sem rodapé na página"
+   },
+   "motivo": "O lugar da chamada está impresso na transcrição de 1893, na página do rodapé com o mesmo número, e o vestígio foi registrado na 1B. A chamada volta ao lugar do algarismo retirado; o texto de 1883 continua igual."
+  },
+  {
+   "id": "v52-sc",
+   "sermao": "v52",
+   "tomo": 3,
+   "nota": "MATTH. XV, 25.",
+   "decisao": "preservar",
+   "evidencia": {
+    "transcricao_1893": "página 85 do PDF do tomo 3: o rodapé «7 MATTH. XV, 25.» está nessa página; as chamadas 1 a 6 da página estão impressas grudadas às palavras («bon1», «vivre3», «endroit4», «miracles5», «ciel6»); depois de «ciel6» o texto da página vai até «…comme la Chananéenne qui se jeta à genoux aux pieds du Sauveur devant tout le monde» sem nenhum «7»; a página 86 começa « ; comme Magdeleine… assemblée1» (numeração nova)",
+    "imagem_1883": "p. 181 do PDF do tomo 3: «…aux pieds du Sauveur devant tout le monde ; comme Madeleine…»; sem chamada e sem rodapé na página",
+    "o_que_se_sabe": "a chamada estava na página 85 da transcrição, depois da chamada 6; o lugar exato não está impresso"
+   },
+   "motivo": "Sem algarismo impresso, o lugar só poderia ser escolhido pelo conteúdo (a Cananeia, Mt 15,25), o que a regra da 1C3-02 não permite («não criar chamadas por proximidade temática»). A nota continua sem chamada, preservada como nota de 1893 (V10). Exceção apresentada no relatório."
+  }
+ ],
+ "resumo": {
+  "sermoes_do_inventario": 14,
+  "resolvidos_antes": 11,
+  "aplicadas_aqui": [
+   "v19-sc",
+   "v36-sc"
+  ],
+  "preservadas_sem_chamada": [
+   "v52-sc"
+  ],
+  "chamadas_sem_nota_restantes": 0,
+  "trocas": 30
+ },
+ "renumeracao": {
+  "v19": {
+   "4": "5",
+   "5": "6",
+   "6": "7",
+   "7": "8",
+   "8": "9",
+   "9": "10",
+   "10": "11",
+   "sem chamada": "4"
+  },
+  "v36": {
+   "4": "5",
+   "5": "6",
+   "6": "7",
+   "7": "8",
+   "8": "9",
+   "9": "10",
+   "sem chamada": "4"
+  }
+ },
+ "itens": [
+  {
+   "id": "v19-sc-001",
+   "codigo": "v19",
+   "posicao_antes": 7617,
+   "posicao_depois": 7617,
+   "antes": " 3",
+   "depois": "[^4]"
+  },
+  {
+   "id": "v19-sc-002",
+   "codigo": "v19",
+   "posicao_antes": 7982,
+   "posicao_depois": 7984,
+   "antes": "4",
+   "depois": "5"
+  },
+  {
+   "id": "v19-sc-003",
+   "codigo": "v19",
+   "posicao_antes": 10907,
+   "posicao_depois": 10909,
+   "antes": "5",
+   "depois": "6"
+  },
+  {
+   "id": "v19-sc-004",
+   "codigo": "v19",
+   "posicao_antes": 13043,
+   "posicao_depois": 13045,
+   "antes": "6",
+   "depois": "7"
+  },
+  {
+   "id": "v19-sc-005",
+   "codigo": "v19",
+   "posicao_antes": 27466,
+   "posicao_depois": 27468,
+   "antes": "7",
+   "depois": "8"
+  },
+  {
+   "id": "v19-sc-006",
+   "codigo": "v19",
+   "posicao_antes": 27580,
+   "posicao_depois": 27582,
+   "antes": "8",
+   "depois": "9"
+  },
+  {
+   "id": "v19-sc-007",
+   "codigo": "v19",
+   "posicao_antes": 27724,
+   "posicao_depois": 27726,
+   "antes": "9",
+   "depois": "10"
+  },
+  {
+   "id": "v19-sc-008",
+   "codigo": "v19",
+   "posicao_antes": 28484,
+   "posicao_depois": 28487,
+   "antes": "10",
+   "depois": "11"
+  },
+  {
+   "id": "v19-sc-009",
+   "codigo": "v19",
+   "posicao_antes": 43104,
+   "posicao_depois": 43107,
+   "antes": "",
+   "depois": "Matth. xxiv, 43.\n\n@nota 5 1893\n"
+  },
+  {
+   "id": "v19-sc-010",
+   "codigo": "v19",
+   "posicao_antes": 43121,
+   "posicao_depois": 43155,
+   "antes": "5",
+   "depois": "6"
+  },
+  {
+   "id": "v19-sc-011",
+   "codigo": "v19",
+   "posicao_antes": 43149,
+   "posicao_depois": 43183,
+   "antes": "6",
+   "depois": "7"
+  },
+  {
+   "id": "v19-sc-012",
+   "codigo": "v19",
+   "posicao_antes": 43174,
+   "posicao_depois": 43208,
+   "antes": "7",
+   "depois": "8"
+  },
+  {
+   "id": "v19-sc-013",
+   "codigo": "v19",
+   "posicao_antes": 43206,
+   "posicao_depois": 43240,
+   "antes": "8",
+   "depois": "9"
+  },
+  {
+   "id": "v19-sc-014",
+   "codigo": "v19",
+   "posicao_antes": 43422,
+   "posicao_depois": 43456,
+   "antes": "9",
+   "depois": "10"
+  },
+  {
+   "id": "v19-sc-015",
+   "codigo": "v19",
+   "posicao_antes": 43453,
+   "posicao_depois": 43488,
+   "antes": "10",
+   "depois": "11"
+  },
+  {
+   "id": "v19-sc-016",
+   "codigo": "v19",
+   "posicao_antes": 43477,
+   "posicao_depois": 43512,
+   "antes": "\n@nota-sem-chamada 1893\nMatth. xxiv, 43.\n",
+   "depois": ""
+  },
+  {
+   "id": "v36-sc-001",
+   "codigo": "v36",
+   "posicao_antes": 22301,
+   "posicao_depois": 22301,
+   "antes": "",
+   "depois": "[^4]"
+  },
+  {
+   "id": "v36-sc-002",
+   "codigo": "v36",
+   "posicao_antes": 22716,
+   "posicao_depois": 22720,
+   "antes": "4",
+   "depois": "5"
+  },
+  {
+   "id": "v36-sc-003",
+   "codigo": "v36",
+   "posicao_antes": 24500,
+   "posicao_depois": 24504,
+   "antes": "5",
+   "depois": "6"
+  },
+  {
+   "id": "v36-sc-004",
+   "codigo": "v36",
+   "posicao_antes": 24620,
+   "posicao_depois": 24624,
+   "antes": "6",
+   "depois": "7"
+  },
+  {
+   "id": "v36-sc-005",
+   "codigo": "v36",
+   "posicao_antes": 28030,
+   "posicao_depois": 28034,
+   "antes": "7",
+   "depois": "8"
+  },
+  {
+   "id": "v36-sc-006",
+   "codigo": "v36",
+   "posicao_antes": 28879,
+   "posicao_depois": 28883,
+   "antes": "8",
+   "depois": "9"
+  },
+  {
+   "id": "v36-sc-007",
+   "codigo": "v36",
+   "posicao_antes": 39512,
+   "posicao_depois": 39516,
+   "antes": "9",
+   "depois": "10"
+  },
+  {
+   "id": "v36-sc-008",
+   "codigo": "v36",
+   "posicao_antes": 41022,
+   "posicao_depois": 41027,
+   "antes": "",
+   "depois": "Vie des Pères du désert, t.II, p.417.\n\n@nota 5 1893\n"
+  },
+  {
+   "id": "v36-sc-009",
+   "codigo": "v36",
+   "posicao_antes": 41043,
+   "posicao_depois": 41100,
+   "antes": "5",
+   "depois": "6"
+  },
+  {
+   "id": "v36-sc-010",
+   "codigo": "v36",
+   "posicao_antes": 41075,
+   "posicao_depois": 41132,
+   "antes": "6",
+   "depois": "7"
+  },
+  {
+   "id": "v36-sc-011",
+   "codigo": "v36",
+   "posicao_antes": 41193,
+   "posicao_depois": 41250,
+   "antes": "7",
+   "depois": "8"
+  },
+  {
+   "id": "v36-sc-012",
+   "codigo": "v36",
+   "posicao_antes": 41222,
+   "posicao_depois": 41279,
+   "antes": "8",
+   "depois": "9"
+  },
+  {
+   "id": "v36-sc-013",
+   "codigo": "v36",
+   "posicao_antes": 41251,
+   "posicao_depois": 41308,
+   "antes": "9",
+   "depois": "10"
+  },
+  {
+   "id": "v36-sc-014",
+   "codigo": "v36",
+   "posicao_antes": 41266,
+   "posicao_depois": 41324,
+   "antes": "\n@nota-sem-chamada 1893\nVie des Pères du désert, t.II, p.417.\n",
+   "depois": ""
+  }
+ ]
+}

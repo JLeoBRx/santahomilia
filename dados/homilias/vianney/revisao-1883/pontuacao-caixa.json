@@ -1,0 +1,3224 @@
+{
+ "_leia": [
+  "V13: itens em que a aplicação da pontuação de 1883 deixaria a palavra seguinte com caixa diferente da de 1883 (segundo o OCR 1; a confirmar na imagem). A V11 não restaura maiúsculas automaticamente; o tratamento destes itens depende de decisão do responsável antes da aplicação. Gerado por pontuacao_1883.py caixa; nada aplicado."
+ ],
+ "por_tomo": {
+  "1": 177,
+  "2": 36,
+  "3": 10,
+  "4": 6
+ },
+ "por_sentido": {
+  "minúscula no texto, maiúscula em 1883": 112,
+  "maiúscula no texto, minúscula em 1883": 117
+ },
+ "itens": [
+  {
+   "tomo": 1,
+   "id": "v01-s005",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "firmament ; à",
+   "ocr1": "firmament. A",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    20
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v01-s006",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "nuit ; mais",
+   "ocr1": "nuit. Mais",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    20
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v01-s007",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "lumière ; tous",
+   "ocr1": "lumière. Tous",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    21
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v01-s083",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "enfant ; voilà",
+   "ocr1": "enfant. Voilà",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    31
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v01-s084",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": "",
+   "texto_de_trabalho": "donnés ? Où",
+   "ocr1": "donnés ou",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    32
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v01-s110",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": "?",
+   "texto_de_trabalho": "instant : pourquoi",
+   "ocr1": "instant? Pourquoi",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    35
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v01-s125",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "nous : ayant",
+   "ocr1": "nous. Ayant",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    38
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v01-s126",
+   "decisao": "1883",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "monde. Par",
+   "ocr1": "monde, par",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    38
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v02-s020",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "même :\n\n@paragrafo 11\nLa",
+   "ocr1": "même; la",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    45
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v02-s021",
+   "decisao": "1883",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "bas. Mais",
+   "ocr1": "ici-bas; mais",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    46
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v02-s022",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "trompe : ce",
+   "ocr1": "trompe. Ce",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    46
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v02-s076",
+   "decisao": "1883",
+   "sinal_no_texto": "",
+   "sinal_de_1883": ":",
+   "texto_de_trabalho": "criant miséricorde",
+   "ocr1": "criant : Miséricorde",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    51
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v02-s093",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "vérités ; n",
+   "ocr1": "vérités. N'oublie",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    53
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v02-s110",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "fermée : dans",
+   "ocr1": "fermée. Dans",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    55
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v02-s118",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "humaine : ce",
+   "ocr1": "humaine. Ce",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    56
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v02-s119",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "saleté ; tout",
+   "ocr1": "saleté. Tout",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    56
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v02-s123",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "autre : choisis",
+   "ocr1": "l'autre. Choisis",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    57
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v02-s125",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "miséricorde ; d",
+   "ocr1": "miséricorde. D'autres,",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    57
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v02-s127",
+   "decisao": "1883",
+   "sinal_no_texto": ",",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "ciel, ils",
+   "ocr1": "ciel. Ils",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    57
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v02-s142",
+   "decisao": "1883",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "tombeau. Il",
+   "ocr1": "tombeau ; il",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    58
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v02-s164",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "comprendre ? Quatre",
+   "ocr1": "comprendre, quatre",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    63
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v03-s057",
+   "decisao": "1883",
+   "sinal_no_texto": "!",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "Maxime ! Ah",
+   "ocr1": "Maxime; ah",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    75
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v03-s077",
+   "decisao": "1883",
+   "sinal_no_texto": "!",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "chef ! Ne",
+   "ocr1": "chef; ne",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    77
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v03-s079",
+   "decisao": "1883",
+   "sinal_no_texto": ",",
+   "sinal_de_1883": "?",
+   "texto_de_trabalho": "cela, M",
+   "ocr1": "cela?M.",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    77
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v03-s080",
+   "decisao": "1883",
+   "sinal_no_texto": ".?",
+   "sinal_de_1883": ".,",
+   "texto_de_trabalho": "F. ? C",
+   "ocr1": "F., c'est",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    77
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v03-s088",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ":",
+   "texto_de_trabalho": "même ; je",
+   "ocr1": "elle-même : Je",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    78
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v03-s093",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "pas ? Ne",
+   "ocr1": "pas ; ne",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    80
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v03-s099",
+   "decisao": "1883",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "eux. En",
+   "ocr1": "eux ; en",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    81
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v03-s102",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "désespérais : pour",
+   "ocr1": "désespérais. Pour",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    81
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v03-s111",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": "",
+   "texto_de_trabalho": "disant : Combien",
+   "ocr1": "disant combien",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    83
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v04-s014",
+   "decisao": "1883",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "mêmes. Cette",
+   "ocr1": "vous-mêmes, cette",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    86
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v04-s018",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ":",
+   "texto_de_trabalho": "contrition ? Et",
+   "ocr1": "contrition : et",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    87
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v04-s035",
+   "decisao": "1883",
+   "sinal_no_texto": ".?",
+   "sinal_de_1883": ".;",
+   "texto_de_trabalho": "F. ? Mais",
+   "ocr1": "F.; mais",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    91
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v04-s043",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "confessé ; ou",
+   "ocr1": "confessé. Ou",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    93
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v04-s062",
+   "decisao": "1883",
+   "sinal_no_texto": ",",
+   "sinal_de_1883": "?",
+   "texto_de_trabalho": "nécessité, donnez",
+   "ocr1": "nécessité? Donnez",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    95
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v04-s097",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "dire : si",
+   "ocr1": "dire. Si",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    99
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v04-s100",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "pas : tôt",
+   "ocr1": "pas. Tôt",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    100
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v04-s115",
+   "decisao": "1883",
+   "sinal_no_texto": ":.",
+   "sinal_de_1883": ":",
+   "texto_de_trabalho": "dit :. “ Vous",
+   "ocr1": "dit : « vous",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    102
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v04-s117",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "fait : nous",
+   "ocr1": "fait. Nous",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    102
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v04-s119",
+   "decisao": "1883",
+   "sinal_no_texto": ",",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "purgatoire, si",
+   "ocr1": "purgatoire. Si",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    102
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v04-s130",
+   "decisao": "1883",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "enrichir. Mais",
+   "ocr1": "enrichir, mais",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    103
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v05-s011",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "ravie ; et",
+   "ocr1": "ravie. Et",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    107
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v05-s027",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "Bethléem ; avec",
+   "ocr1": "Bethléem. Avec",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    108
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v05-s030",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "rebuts : mais",
+   "ocr1": "rebuts. Mais",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    109
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v05-s037",
+   "decisao": "1883",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "Dieu. Pouvons",
+   "ocr1": "Dieu; pouvons-nous,",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    109
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v05-s047",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "Nazareth ; c",
+   "ocr1": "Nazareth. C'était",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    111
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v05-s055",
+   "decisao": "1883",
+   "sinal_no_texto": "!–",
+   "sinal_de_1883": "!",
+   "texto_de_trabalho": "sauvent ! – Pourquoi",
+   "ocr1": "sauvent! pourquoi?",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    112
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v05-s057",
+   "decisao": "1883",
+   "sinal_no_texto": "?–",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "vous ? – Pourquoi",
+   "ocr1": "vous; pourquoi,",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    112
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v05-s073",
+   "decisao": "1883",
+   "sinal_no_texto": ",",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "terre, Celui",
+   "ocr1": "terre; celui",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    113
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v05-s094",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "breuvage : mais",
+   "ocr1": "breuvage. Mais",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    117
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v05-s108",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "consolantes : mais",
+   "ocr1": "très-consolantes. Mais",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    120
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v05-s122",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "faites : une",
+   "ocr1": "faites. Une",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    121
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v05-s135",
+   "decisao": "1883",
+   "sinal_no_texto": "!",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "mériter ! mon",
+   "ocr1": "mériter. Mon",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    123
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v05-s140",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "beau ; mais",
+   "ocr1": "très-beau. Mais",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    123
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v05-s146",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "modèle : voilà",
+   "ocr1": "modèle. Voilà",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    124
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v05-s151",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "punir ; mais",
+   "ocr1": "punir. Mais,",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    125
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v06-s004",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "âme : il",
+   "ocr1": "âme. Il",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    127
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v06-s012",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "sauver : cependant",
+   "ocr1": "sauver. Cependant,",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    128
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v06-s017",
+   "decisao": "1883",
+   "sinal_no_texto": ",",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "orgueil, cette",
+   "ocr1": "l'orgueil. Cette",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    129
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v06-s025",
+   "decisao": "1883",
+   "sinal_no_texto": ",",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "non, ce",
+   "ocr1": "non. Ce",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    130
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v06-s027",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "rebuts ; mais",
+   "ocr1": "rebuts. Mais,",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    130
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v06-s045",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "pauvre ; il",
+   "ocr1": "pauvre. Il",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    131
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v06-s048",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "parents ; mais",
+   "ocr1": "parents. Mais",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    131
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v06-s049",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "logement ; pour",
+   "ocr1": "logement. Pour",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    132
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v06-s061",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "mortifications ; il",
+   "ocr1": "mortifications. Il",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    134
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v06-s062",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "année ; à",
+   "ocr1": "l'année. À",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    134
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v06-s066",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "souffrir ; il",
+   "ocr1": "souffrir. Il",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    134
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v06-s096",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "tentations ; tantôt",
+   "ocr1": "tentations. Tantôt,",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    139
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v07-s055",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "obéissance ; si",
+   "ocr1": "d'obéissance. Si",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    151
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v07-s056",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "pénitence ; si",
+   "ocr1": "pénitence. Si",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    151
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v07-s060",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "éternité ; suis",
+   "ocr1": "l'éternité. Suis-je",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    151
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v07-s062",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "raisons : la",
+   "ocr1": "raisons. La",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    151
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v07-s072",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "doute : eh",
+   "ocr1": "doute. Eh",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    152
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v07-s077",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "vous : Comment",
+   "ocr1": "direz-vous, comment",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    153
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v07-s089",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "autre : vous",
+   "ocr1": "l'autre. Vous",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    154
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v07-s097",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "rappeler : enfin",
+   "ocr1": "rappeler. Enfin,",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    154
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v07-s116",
+   "decisao": "1883",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "cœur. Et",
+   "ocr1": "cœur, et",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    158
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v07-s122",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "malheureux ? Écoutez",
+   "ocr1": "malheureux, écoutez",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    158
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v07-s130",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "monde ; si",
+   "ocr1": "monde. Si,",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    160
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v07-s153",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "vie ; et",
+   "ocr1": "vie. Et",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    164,
+    165
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v07-s165",
+   "decisao": "1883",
+   "sinal_no_texto": "!",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "Dieu ! Quel",
+   "ocr1": "Dieu; quel",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    167
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v08-s043",
+   "decisao": "1883",
+   "sinal_no_texto": ",",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "mort, après",
+   "ocr1": "mort. Après",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    179
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v08-s048",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": "",
+   "texto_de_trabalho": "conservé ? S",
+   "ocr1": "conservé s'il",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    180
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v08-s070",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "bonheur ? Ne",
+   "ocr1": "bonheur; ne",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    186
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v08-s073",
+   "decisao": "1883",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "jamais. C",
+   "ocr1": "jamais, c'est",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    186
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v09-s027",
+   "decisao": "1883",
+   "sinal_no_texto": "!",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "Dieu ! Pendant",
+   "ocr1": "Dieu, pendant",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    191
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v09-s031",
+   "decisao": "1883",
+   "sinal_no_texto": "",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "placés-Vous",
+   "ocr1": "placés. Vous",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    192
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v09-s038",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "étonne ? Hélas",
+   "ocr1": "étonne, hélas",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    194
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v09-s049",
+   "decisao": "1883",
+   "sinal_no_texto": "!",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "confessent ! Combien",
+   "ocr1": "confessent; combien",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    195
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v09-s051",
+   "decisao": "1883",
+   "sinal_no_texto": "!",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "saints ! Combien",
+   "ocr1": "saints; combien",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    195
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v09-s058",
+   "decisao": "1883",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": ".,",
+   "texto_de_trabalho": "etc. Enfin",
+   "ocr1": "etc., enfin",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    195
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v09-s100",
+   "decisao": "1883",
+   "sinal_no_texto": ",",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "hommes, mon",
+   "ocr1": "hommes. Mon",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    200
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v09-s113",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "nul : c",
+   "ocr1": "nul. C'est-à-dire",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    203
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v09-s131",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "chrétiens ? Que",
+   "ocr1": "chrétiens, que",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    205
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v10-s012",
+   "decisao": "1883",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "nous. Disons",
+   "ocr1": "nous; disons",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    210
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v10-s030",
+   "decisao": "1883",
+   "sinal_no_texto": "",
+   "sinal_de_1883": ":",
+   "texto_de_trabalho": "voici voyez",
+   "ocr1": "voici : Voyez",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    213
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v10-s035",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "affreux ? N",
+   "ocr1": "affreux, n'est-ce",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    214
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v10-s063",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": "?",
+   "texto_de_trabalho": "Dieu : lorsque",
+   "ocr1": "Dieu? Lorsque",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    218
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v10-s064",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "ornée : eh",
+   "ocr1": "ornée. Eh",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    218
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v10-s065",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "saluer : n",
+   "ocr1": "saluer. N'est-ce",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    218
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v10-s067",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "Messe ? Tandis",
+   "ocr1": "Messe, tandis",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    219
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v10-s068",
+   "decisao": "1883",
+   "sinal_no_texto": ",",
+   "sinal_de_1883": "?",
+   "texto_de_trabalho": "péchés, vous",
+   "ocr1": "péchés? Vous",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    219
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v10-s071",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "vous ? Ou",
+   "ocr1": "vous; ou,",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    219
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v10-s073",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "claire ? Écoutez",
+   "ocr1": "claire, écoutez-moi.",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    220
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v10-s085",
+   "decisao": "1883",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "menteur.\n\n@paragrafo 15\nVoyons",
+   "ocr1": "menteur; voyons",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    221
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v10-s088",
+   "decisao": "1883",
+   "sinal_no_texto": "!",
+   "sinal_de_1883": "?",
+   "texto_de_trabalho": "pensées ! Une",
+   "ocr1": "pensées? une",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    221
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v10-s111",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "étonne ? voilà",
+   "ocr1": "étonne. Voilà",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    226
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v11-s005",
+   "decisao": "1883",
+   "sinal_no_texto": ".,",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "F., les",
+   "ocr1": "F. Les",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    231
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v11-s042",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "Christ : “ nos",
+   "ocr1": "Jésus-Christ. Nos",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    239
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v11-s055",
+   "decisao": "1883",
+   "sinal_no_texto": "!",
+   "sinal_de_1883": "?",
+   "texto_de_trabalho": "Dieu ! Arrêtez",
+   "ocr1": "Dieu? arrêtez",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    241
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v11-s056",
+   "decisao": "1883",
+   "sinal_no_texto": ",",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "flammes, venez",
+   "ocr1": "flammes. Venez,",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    241
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v11-s066",
+   "decisao": "1883",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "Jérusalem. Ils",
+   "ocr1": "Jérusalem ; ils",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    246
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v11-s085",
+   "decisao": "1883",
+   "sinal_no_texto": "!",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "ciel ! Les",
+   "ocr1": "ciel, les",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    250
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v12-s036",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "donner ; il",
+   "ocr1": "donner. Il",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    260
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v12-s037",
+   "decisao": "1883",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "charitable. À",
+   "ocr1": "charitable; à",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    260
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v12-s038",
+   "decisao": "1883",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "monde. À",
+   "ocr1": "monde; à",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    260
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v12-s039",
+   "decisao": "1883",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "désespoir. À",
+   "ocr1": "désespoir; à",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    260
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v12-s091",
+   "decisao": "1883",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": ":",
+   "texto_de_trabalho": "chansons. Et",
+   "ocr1": "chansons : et",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    266
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v12-s122",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "ennemi ? Ayons",
+   "ocr1": "ennemi, ayons",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    271
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v13-s006",
+   "decisao": "1883",
+   "sinal_no_texto": "!",
+   "sinal_de_1883": "?",
+   "texto_de_trabalho": "Pénitence ! Combien",
+   "ocr1": "Pénitence? combien",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    273
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v13-s023",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "désert ? De",
+   "ocr1": "désert; de",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    275
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v13-s041",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "moi ; non",
+   "ocr1": "moi. Non,",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    277
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v13-s042",
+   "decisao": "1883",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "maintenant. Depuis",
+   "ocr1": "maintenant, depuis",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    277
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v13-s043",
+   "decisao": "1883",
+   "sinal_no_texto": ",",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "pénitence, je",
+   "ocr1": "pénitence. Je",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    277
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v13-s049",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "délai ? Sachez",
+   "ocr1": "délai ; sachez,",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    279
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v13-s053",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "Père ? Vous",
+   "ocr1": "Père, vous",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    280
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v13-s057",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "désespérant ? Qui",
+   "ocr1": "désespérant; qui",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    281
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v13-s058",
+   "decisao": "1883",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "péché. Est",
+   "ocr1": "péché; est-ce,",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    281
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v13-s060",
+   "decisao": "1883",
+   "sinal_no_texto": "!",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "perte ! O",
+   "ocr1": "perte; ô",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    282
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v13-s061",
+   "decisao": "1883",
+   "sinal_no_texto": "!",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "saints ! O",
+   "ocr1": "saints; ô",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    282
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v13-s072",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "ordinaire : “ Le",
+   "ocr1": "ordinaire , le",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    283
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v13-s075",
+   "decisao": "1883",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "abuser. Enfin",
+   "ocr1": "abuser; enfin",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    283
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v13-s090",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "Écritures ? Qui",
+   "ocr1": "Écritures ; qui",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    284
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v13-s111",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "sommes ? Le",
+   "ocr1": "sommes, le",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    287
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v13-s131",
+   "decisao": "1883",
+   "sinal_no_texto": ",",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "âme, que",
+   "ocr1": "âme. Que",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    290
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v13-s133",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "vérités ? Ne",
+   "ocr1": "vérités, ne",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    291
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v13-s139",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "ciel ? Ne",
+   "ocr1": "ciel; ne",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    291
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v13-s140",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "pure ? Ne",
+   "ocr1": "pure; ne",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    291
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v13-s158",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "profiter ? Étant",
+   "ocr1": "profiter; étant",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    293
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v13-s160",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "âme ? Avant",
+   "ocr1": "âme ; avant",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    293
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v13-s171",
+   "decisao": "1883",
+   "sinal_no_texto": ".?",
+   "sinal_de_1883": ".,",
+   "texto_de_trabalho": "F. ? Le",
+   "ocr1": "F., le",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    294
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v15-s013",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "ciel : tous",
+   "ocr1": "Ciel. Tous",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    298
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v15-s019",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "comprendrez : toutes",
+   "ocr1": "comprendrez. Toutes",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    298
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v15-s045",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "rien ? Le",
+   "ocr1": "rien, le",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    301
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v15-s064",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "ans ; sainte",
+   "ocr1": "ans. Sainte",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    310
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v15-s066",
+   "decisao": "1883",
+   "sinal_no_texto": "!",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "maltraiter ! Cependant",
+   "ocr1": "maltraiter; cependant",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    310
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v15-s070",
+   "decisao": "1883",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "prières. Mais",
+   "ocr1": "prières; mais",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    311
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v15-s078",
+   "decisao": "1883",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "vie. Puisque",
+   "ocr1": "vie; puisque",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    312
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v15-s105",
+   "decisao": "outra",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": ":",
+   "texto_de_trabalho": "mort[^17]. ” C",
+   "ocr1": "mort ; » c'est",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    317
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v16-s005",
+   "decisao": "1883",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "purgatoire. Mais",
+   "ocr1": "purgatoire; mais",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    319
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v16-s013",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "pleurants : il",
+   "ocr1": "pleurants. Il",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    321
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v16-s014",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "mystères ; mais",
+   "ocr1": "mystères. Mais",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    321
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v16-s021",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ":",
+   "texto_de_trabalho": "sauver ? Il",
+   "ocr1": "sauver : il",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    322
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v16-s036",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "cabossés ; un",
+   "ocr1": "cabossés (1). Un",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    326
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v16-s066",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "purgatoire ? Il",
+   "ocr1": "purgatoire; il",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    334
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v18-s001",
+   "decisao": "1883",
+   "sinal_no_texto": "!",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "enfer ! un",
+   "ocr1": "l'enfer. Un",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    337
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v18-s015",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "arrachait ; les",
+   "ocr1": "arrachait. Les",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    340
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v18-s016",
+   "decisao": "1883",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "charogne. Alors",
+   "ocr1": "charogne; alors",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    340
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v19-s024",
+   "decisao": "outra",
+   "sinal_no_texto": "?…",
+   "sinal_de_1883": "!…",
+   "texto_de_trabalho": "âme ?… Quel",
+   "ocr1": "âme!., quel",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    349
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v19-s051",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "Dieu ? N",
+   "ocr1": "Dieu, n'est-ce",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    357
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v19-s079",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "monde ? Elle",
+   "ocr1": "monde, elle",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    363
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v20-s020",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "savoir ? Le",
+   "ocr1": "savoir, le",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    372
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v20-s073",
+   "decisao": "1883",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "toucher. Le",
+   "ocr1": "toucher; le",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    383
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v20-s080",
+   "decisao": "1883",
+   "sinal_no_texto": "?–",
+   "sinal_de_1883": "?",
+   "texto_de_trabalho": "insuffisant ? – Si",
+   "ocr1": "insuffisant? si",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    385
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v21-s002",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "puissance ; en",
+   "ocr1": "puissance. En",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    393
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v21-s059",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "genoux ? Je",
+   "ocr1": "genoux, je",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    401
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v21-s110",
+   "decisao": "1883",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "retirés. ” Mais",
+   "ocr1": "retirés ; » mais",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    408
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v22-s025",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "abandonnent : ils",
+   "ocr1": "l'abandonnent. Ils",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    415
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v22-s027",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "providence ; une",
+   "ocr1": "providence. Une",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    415
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v22-s028",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "rien ; ils",
+   "ocr1": "rien. Ils",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    415
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v22-s030",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "âme ? Ou",
+   "ocr1": "âme ; ou",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    415
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v22-s034",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "jurer : voyez",
+   "ocr1": "jurer. Voyez",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    416
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v22-s041",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "sortes : le",
+   "ocr1": "sortes. Le",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    417
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v22-s043",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "étendu ; puis",
+   "ocr1": "étendu. Puis",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    417
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v22-s092",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "ignorants : et",
+   "ocr1": "ignorants. Et",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    422
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v22-s093",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "extérieur ; si",
+   "ocr1": "l'extérieur. Si",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    422
+   ]
+  },
+  {
+   "tomo": 1,
+   "id": "v22-s099",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "croix : c",
+   "ocr1": "croix. C'était",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    423
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v23-s010",
+   "decisao": "1883",
+   "sinal_no_texto": ".–",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "vous. – Vous",
+   "ocr1": "direz-vous; vous",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    11
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v23-s017",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "jour ; oui",
+   "ocr1": "jour. Oui,",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    12
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v23-s018",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "désespoir ; je",
+   "ocr1": "désespoir. Je",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    12
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v23-s031",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "voici : c",
+   "ocr1": "voici. C'est",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    14
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v23-s034",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "preuve : si",
+   "ocr1": "preuve. Si",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    15
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v23-s043",
+   "decisao": "1883",
+   "sinal_no_texto": "!",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "eux ! Pauvres",
+   "ocr1": "eux, pauvres",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    17
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v23-s047",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "preuve ? La",
+   "ocr1": "preuve, la",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    20
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v24-s014",
+   "decisao": "1883",
+   "sinal_no_texto": ":…",
+   "sinal_de_1883": "…",
+   "texto_de_trabalho": "souffrances :.. Ah",
+   "ocr1": "souffrances... ah!",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    28
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v24-s021",
+   "decisao": "1883",
+   "sinal_no_texto": "…;",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "faire... ; vous",
+   "ocr1": "faire. Vous",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    30
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v24-s028",
+   "decisao": "1883",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": ".,",
+   "texto_de_trabalho": "F. Est",
+   "ocr1": "F., est-ce",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    31
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v25-s028",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "plus) ? Encore",
+   "ocr1": "plus), encore",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    59
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v25-s029",
+   "decisao": "1883",
+   "sinal_no_texto": ",",
+   "sinal_de_1883": "?",
+   "texto_de_trabalho": "fois, ouvre",
+   "ocr1": "fois? Ouvre",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    59
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v25-s041",
+   "decisao": "1883",
+   "sinal_no_texto": ".?",
+   "sinal_de_1883": ".,",
+   "texto_de_trabalho": "F. ? Le",
+   "ocr1": "F., le",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    62
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v26-s034",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "ami ? Vous",
+   "ocr1": "ami, vous",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    77
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v27-s031",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "mort ; celle",
+   "ocr1": "mort. Celle",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    97
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v27-s032",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "bras ; celle",
+   "ocr1": "bras. Celle",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    97
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v27-s034",
+   "decisao": "1883",
+   "sinal_no_texto": "!",
+   "sinal_de_1883": "?",
+   "texto_de_trabalho": "assisteriez ! Ne",
+   "ocr1": "assisteriez? ne",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    98
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v30-s010",
+   "decisao": "1883",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "consolations. Sommes",
+   "ocr1": "consolations; sommes-nous",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    151
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v30-s028",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "autre ? Si",
+   "ocr1": "l'autre, si",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    162
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v31-s001",
+   "decisao": "1883",
+   "sinal_no_texto": ".,",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "Luc., XV",
+   "ocr1": "Luc, xv,",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    171
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v31-s013",
+   "decisao": "1883",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": "!",
+   "texto_de_trabalho": "voisines. Il",
+   "ocr1": "voisines ! il",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    177
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v32-s004",
+   "decisao": "1883",
+   "sinal_no_texto": ".,",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "Luc., XV",
+   "ocr1": "Luc, xv,",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    190
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v32-s018",
+   "decisao": "1883",
+   "sinal_no_texto": ",",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "vous, je",
+   "ocr1": "vous. Je",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    195
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v33-s029",
+   "decisao": "1883",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "pharisiens. Voyez",
+   "ocr1": "pharisiens; voyez",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    210
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v34-s001",
+   "decisao": "1883",
+   "sinal_no_texto": ",",
+   "sinal_de_1883": "",
+   "texto_de_trabalho": "jureras, Ni",
+   "ocr1": "jureras ni",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    226
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v34-s042",
+   "decisao": "1883",
+   "sinal_no_texto": "!",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "cœur ! Et",
+   "ocr1": "cœur, et",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    233
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v35-s030",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ":",
+   "texto_de_trabalho": "impurs ? Cela",
+   "ocr1": "impurs : cela",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    259
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v37-s007",
+   "decisao": "1883",
+   "sinal_no_texto": "!",
+   "sinal_de_1883": "?",
+   "texto_de_trabalho": "péché ! Combien",
+   "ocr1": "péché? combien",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    298
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v37-s019",
+   "decisao": "1883",
+   "sinal_no_texto": ".–",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "vous. – Mais",
+   "ocr1": "dites-vous; mais",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    303
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v37-s024",
+   "decisao": "1883",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "cela. ” Alors",
+   "ocr1": "cela; » alors",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    307
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v37-s038",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": "",
+   "texto_de_trabalho": "dites : Cela",
+   "ocr1": "dites cela",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    313
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v40-s016",
+   "decisao": "1883",
+   "sinal_no_texto": "!",
+   "sinal_de_1883": ";",
+   "texto_de_trabalho": "elle ! Combien",
+   "ocr1": "elle; combien",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    372
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v40-s021",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "tirées : alors",
+   "ocr1": "tirées. Alors",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    378
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v41-s022",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "péchés ? Présentez",
+   "ocr1": "péchés, présentez-vous",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    399
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v43-s023",
+   "decisao": "1883",
+   "sinal_no_texto": "?–",
+   "sinal_de_1883": "?",
+   "texto_de_trabalho": "prochain ? – Le",
+   "ocr1": "prochain? le",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    444
+   ]
+  },
+  {
+   "tomo": 2,
+   "id": "v44-s004",
+   "decisao": "outra",
+   "sinal_no_texto": ",",
+   "sinal_de_1883": ".....",
+   "texto_de_trabalho": "pouvez, il",
+   "ocr1": "pouvez Il",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    451
+   ]
+  },
+  {
+   "tomo": 3,
+   "id": "v52-s038",
+   "decisao": "1883",
+   "sinal_no_texto": "",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "3° être",
+   "ocr1": "3°, Être",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    179
+   ]
+  },
+  {
+   "tomo": 3,
+   "id": "v52-s042",
+   "decisao": "1883",
+   "sinal_no_texto": "",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "Chananéenne qui",
+   "ocr1": "Chananéenne,qui",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    181
+   ]
+  },
+  {
+   "tomo": 3,
+   "id": "v53-s033",
+   "decisao": "1883",
+   "sinal_no_texto": ",",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "soulager, se",
+   "ocr1": "soulager. Se",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    200
+   ]
+  },
+  {
+   "tomo": 3,
+   "id": "v53-s042",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "Dieu ? C",
+   "ocr1": "Dieu, c'est-à-dire,",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    206
+   ]
+  },
+  {
+   "tomo": 3,
+   "id": "v55-s005",
+   "decisao": "1883",
+   "sinal_no_texto": ",",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "Dieu, elle",
+   "ocr1": "Dieu. Elle",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    232
+   ]
+  },
+  {
+   "tomo": 3,
+   "id": "v56-s030",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "même ; il",
+   "ocr1": "elle-même. Il",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    265
+   ]
+  },
+  {
+   "tomo": 3,
+   "id": "v56-s038",
+   "decisao": "1883",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": ".,",
+   "texto_de_trabalho": "F. Ce",
+   "ocr1": "F., ce",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    269
+   ]
+  },
+  {
+   "tomo": 3,
+   "id": "v58-s017",
+   "decisao": "1883",
+   "sinal_no_texto": ".,",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "F., il",
+   "ocr1": "F. Il",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    307
+   ]
+  },
+  {
+   "tomo": 3,
+   "id": "v59-s005",
+   "decisao": "1883",
+   "sinal_no_texto": "?",
+   "sinal_de_1883": ",",
+   "texto_de_trabalho": "Sara ? Il",
+   "ocr1": "Sara, il",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    314
+   ]
+  },
+  {
+   "tomo": 3,
+   "id": "v62-s031",
+   "decisao": "1883",
+   "sinal_no_texto": ":",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "voici : ils",
+   "ocr1": "voici. Ils",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    389
+   ]
+  },
+  {
+   "tomo": 4,
+   "id": "v64-s015",
+   "decisao": "1883",
+   "sinal_no_texto": ",",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "pécheur, sa",
+   "ocr1": "pécheur. Sa",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    16
+   ]
+  },
+  {
+   "tomo": 4,
+   "id": "v67-s017",
+   "decisao": "1883",
+   "sinal_no_texto": ";",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "désordres ; tout",
+   "ocr1": "désordres. Tout",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    80
+   ]
+  },
+  {
+   "tomo": 4,
+   "id": "v71-s021",
+   "decisao": "1883",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": ":",
+   "texto_de_trabalho": "saints. Si",
+   "ocr1": "saints : si",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    153
+   ]
+  },
+  {
+   "tomo": 4,
+   "id": "v72-s023",
+   "decisao": "1883",
+   "sinal_no_texto": ".",
+   "sinal_de_1883": ":",
+   "texto_de_trabalho": "éternité. C",
+   "ocr1": "l'éternité : c'est",
+   "caixa_no_texto": "maiúscula",
+   "caixa_no_ocr1": "minúscula",
+   "pagina_1883_pdf": [
+    169
+   ]
+  },
+  {
+   "tomo": 4,
+   "id": "v77-s010",
+   "decisao": "1883",
+   "sinal_no_texto": "…",
+   "sinal_de_1883": "?…",
+   "texto_de_trabalho": "doute... il",
+   "ocr1": "doute?... Il",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    249
+   ]
+  },
+  {
+   "tomo": 4,
+   "id": "v79-s003",
+   "decisao": "1883",
+   "sinal_no_texto": ",",
+   "sinal_de_1883": ".",
+   "texto_de_trabalho": "péché, il",
+   "ocr1": "péché. Il",
+   "caixa_no_texto": "minúscula",
+   "caixa_no_ocr1": "maiúscula",
+   "pagina_1883_pdf": [
+    274
+   ]
+  }
+ ]
+}

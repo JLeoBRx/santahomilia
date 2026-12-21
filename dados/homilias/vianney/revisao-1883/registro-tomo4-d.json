@@ -1,0 +1,52 @@
+{
+ "_leia": [
+  "Revisão do texto francês pela edição de 1883 (edição de referência), tomo 4.",
+  "Cada item é uma diferença achada na conferência do texto de trabalho (transcrição da edição de 1893) com a digitalização de 1883, conferida na imagem da página.",
+  "acao: A = leitura de 1883 aplicada; T = leitura de 1883 tirada da imagem (o OCR errou); S = trecho trocado pela leitura de 1883 com a pontuação de 1883; M = mantido (o texto de trabalho já está de acordo com 1883; a diferença é erro do OCR); X = resolvido junto com outro item; D = em dúvida (mantido até decisão); H = hífen interno tirado (resto de quebra de linha, conferido na imagem de 1883); R = remetido a outra tarefa da etapa (mantido até lá).",
+  "\"antes\" é a leitura do texto de trabalho (1893): quando foi trocada, fica aqui como variante. \"ocr\" é o que o OCR leu em 1883. \"paginas_1883_pdf\" são as páginas do PDF de 1883."
+ ],
+ "itens": [
+  {
+   "id": "v71-d001",
+   "codigo": "v71",
+   "bloco": "@epigrafe",
+   "tipo": "correção",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    143
+   ],
+   "antes": "(LÉVIT., XIXX, 2.)",
+   "depois": "(Lévit., xix, 2.)",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: V12: 1883 imprime «(Lévit., xix, 2.)» (p. 135, epígrafe); restaurada integralmente, com abreviatura, numeração romana em minúscula, pontuação e parênteses de 1883"
+  },
+  {
+   "id": "v76-b016",
+   "codigo": "v76",
+   "bloco": "@paragrafo 18",
+   "tipo": "correção",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    239
+   ],
+   "antes": "(divine), oh ! qu’elle",
+   "depois": "(divine), ô qu’elle",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: V11: 1883 imprime «la parole (divine), ô qu’elle est belle» (p. 231), sem exclamação depois de «ô»; o texto de trabalho tem «oh !»"
+  },
+  {
+   "id": "v77-s018",
+   "codigo": "v77",
+   "bloco": "@paragrafo 10",
+   "tipo": "correção",
+   "acao": "S",
+   "paginas_1883_pdf": [
+    251
+   ],
+   "antes": "d’un voisin se prêtera",
+   "depois": "d’un voisin, se prêtera",
+   "ocr": "",
+   "motivo": "leitura de 1883 conferida na imagem, com a pontuação de 1883 no trecho: V11: 1883 imprime «d’un voisin, se prêtera» (p. 243), com vírgula; o espaço antes da vírgula em 1883 é da composição tipográfica e segue o espaçamento do projeto"
+  }
+ ]
+}

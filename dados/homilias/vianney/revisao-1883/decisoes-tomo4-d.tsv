@@ -1,0 +1,9 @@
+# tarefa 1C2-07 (tomo 4): divergências adiadas da V11, conferidas na imagem de 1883 e aplicadas (autorização de 14/12/2026)
+# três itens, e só eles: v71 (referência da epígrafe, V12), v76-b016 («oh !» × «ô», V11) e v77-s018 (vírgula, V11)
+# v71: a V12 restaura integralmente a referência de 1883 (abreviatura, numeração romana em minúscula, pontuação e parênteses);
+#   1883 imprime o capítulo em versalete, transcrito em minúscula, como na V12. v76-b016 e v77-s018 são os ids do levantamento.
+# só ações S (comando manual de revisao_1883.py)
+# id	acao	de	para	motivo	páginas PDF 1883
+v71-d001	S	(LÉVIT., XIXX, 2.)	(Lévit., xix, 2.)	V12: 1883 imprime «(Lévit., xix, 2.)» (p. 135, epígrafe); restaurada integralmente, com abreviatura, numeração romana em minúscula, pontuação e parênteses de 1883	143
+v76-b016	S	(divine), oh ! qu’elle	(divine), ô qu’elle	V11: 1883 imprime «la parole (divine), ô qu’elle est belle» (p. 231), sem exclamação depois de «ô»; o texto de trabalho tem «oh !»	239
+v77-s018	S	d’un voisin se prêtera	d’un voisin, se prêtera	V11: 1883 imprime «d’un voisin, se prêtera» (p. 243), com vírgula; o espaço antes da vírgula em 1883 é da composição tipográfica e segue o espaçamento do projeto	251
