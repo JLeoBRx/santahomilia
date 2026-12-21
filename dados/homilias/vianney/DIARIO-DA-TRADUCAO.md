@@ -1181,3 +1181,102 @@ da recomendação da alma (§15–§17), São Jerônimo (§18).
 - **Avisos.** Nove de frases a menos (§§9–13, §§15–18): «Hélas !», «Eh
   bien !» e «Eh quoi !» juntados à frase seguinte, a contagem dupla de
   «M.F. ?» (§12) e de «! ...» (§11). Nenhuma frase omitida.
+
+## v20 — Domingo da Paixão, «Sobre a contrição»
+
+Tarefa 2-07, 21/12/2026. Conferência: `revisao-traducao/v20.json`. Cerca de
+7.900 palavras em 21 parágrafos e 9 notas, oito de 1893 e uma de 1883 (a
+nota 4, sobre a contrição imperfeita, com o Concílio de Trento). O sermão
+termina no meio da frase («c’est le bonheur que...»), e a tradução também
+(«é a felicidade que...»). Exemplos: Santo Agostinho (§1), São Sebastião e o
+governador Chromos (§10), o oficial do Papa (§11), São Simeão de Selêucia e
+o eunuco (§12), Santa Margarida (§13), Jônatas e São Simeão Estilita (§14),
+o bispo das três estações (§14), o filho pródigo (§20), Santa Madalena, o
+solitário de Ludolfo e o religioso de São Domingos (§21).
+
+- **Epígrafe.** O latim fica; a tradução: «Ai de mim, porque pequei muito
+  durante a minha vida.»; «(Des Conf. de S. Augustin, liv. II, c. 10.)[^1]»
+  → «(Das Conf. de Santo Agostinho, liv. II, c. 10.)[^1]». É a primeira
+  epígrafe com chamada de nota depois da referência; a verificação exigia a
+  última linha toda entre parênteses e recusava a chamada. A regra passou a
+  aceitar chamadas depois do parêntese, em `traducao.py` e no teste, sem
+  mudar mais nada: as chamadas continuam conferidas contra o francês. A nota
+  1 (de 1893) diz que o texto não está no lugar citado das Confissões; a
+  tradução não mexe na referência.
+- **Tratamento.** Os fiéis, em «vós». As respostas a «mon ami», em «tu» (§4
+  até «Oui, M.F.»; §8; §9); em §9 o singular de «vous en serez convaincu»
+  mostra que o pregador continua a falar ao mesmo ouvinte, e o «tu» vai até
+  Caim; com «Qui de nous, M.F.» volta o «vós». As objeções sem apóstrofe e as
+  respostas a elas, em «vós». O santo e o governador (§10) e o eunuco ao
+  imperador (§12), em «tu», como Daniel ao rei em v17; o santo a Jônatas, em
+  «tu». Deferência, em «o senhor»: o oficial moribundo ao cardeal (§11), como
+  o oficial ao Padre Bridaine em v13, e Jônatas ao santo (§14). Deus, Cristo
+  e a dor a que se fala (§12), em «vós», como as apóstrofes à caridade em
+  v17. Santa Margarida aos que a interrogam, em «vós». O «tu» do próprio
+  francês fica (§2 e §3, à contrição; §12, o eunuco a si mesmo; §21, Cristo ao
+  solitário).
+- **Parênteses de 1883**, em volta das palavras portuguesas correspondentes:
+  «(a cólera)», «(despedaçado)», «(tenha)» (§1); «(derramou)»,
+  «(mostrá-lo)» (§2); «(vem)» (§3); «(aproximamo-nos)» (§4); «(da)», «(o)»
+  (§7); «(perder)», «(está)», «(mudado)», «(pede)» (§8); «(é)», «(feito)»,
+  «(confissões)» (§9); «(tormentos)», «(à porta do palácio, e ali)»,
+  «(tens)», «(renegaste)», «(eu)», «(reencontrar)», «(essa)», «(nada)»
+  (§12); «(fiel)» (§15); «(pode)» (§16); «(seus)», «(sois assim)» (§17);
+  «(de salvação)», «(escandaliza)» (§18); «(vós)» (§19); «(convencido)»,
+  «(feito)» (§20); «(o)», «(pedindo-lhes)» (§21). Quando o português junta
+  palavras que o francês separa («de (la)» → «(da)»; «(as) renoncé» →
+  «(renegaste)»; «nous nous (approchons)» → «(aproximamo-nos)»), os
+  parênteses envolvem a palavra portuguesa inteira; «(rien)» vai depois de
+  «ganhar», pela ordem portuguesa.
+- **O que ficou como a edição dá:** a numeração das qualidades («1°», «2°»,
+  «Troisième condition» por extenso, «4°»); as perguntas sem ponto de
+  interrogação e as exclamações em ponto; a minúscula depois de «?» (§16);
+  as maiúsculas depois dos dois-pontos (§4, §8); as construções elípticas
+  («il est bien rare, si…», §4; «c’est-à-dire, que vous vous êtes
+  confessés…», §8); o plural «ils» sem antecedente (§7); o nome «Chromos»
+  (§10); o «M.F.» dentro de uma objeção entre aspas (§17); as reticências
+  depois de Salviano (§21); a fala de Moisés sem nota (§6); a referência da
+  nota 5 («II REG. III, 13» → «2Rs 3,13»), embora o «Peccavi» de Davi esteja
+  em 2Rs 12,13 na Vulgata (hoje 2Sm 12,13): registrado, não corrigido.
+- **Erros da edição lidos pelo sentido:** «Tel était.,» (§1); «on l’autre»
+  por «ou l’autre» e «mon-Dieu» (§4); «que nous ne le sommes pas», com «pas»
+  pleonástico (§9); «finit pour se pendre» e «David eût dit» (§9);
+  «douteurs» por «douleurs» e «il ne fût» por «il ne fut» (§12); «quel sera
+  notre demeure» (§21).
+- **Pontuação.** Saíram: as vírgulas de «Mais,» antes do verbo (§1, §9); a
+  vírgula entre o auxiliar e o particípio («d’avoir, commis», §7); as
+  vírgulas entre sujeito e verbo (§8, §10, §12) e entre verbo e complemento
+  («L’on appelle habitude, la», §19; «il faut, ou pleurer», §21); a da
+  frase deslocada com «c’est» (§4, §17); a de «si du moins, j’avais» (§12);
+  o ponto e vírgula entre a oração reduzida e a principal (§14). Entraram:
+  as que abrem ou fecham incisos marcados de um lado só (§1, §4, §9, §10,
+  §12, §14, §19, §20, §21); as das relativas explicativas («o grande
+  Bernardo, a quem», §2; «no inferno, que é», §8; «o Santo Padre, que», §11;
+  «Essa censura, que ele não esperava,», §12); as de «pois» posposto e de «é
+  verdade» intercalado (§6); a do vocativo («Ó meu Deus, como o homem», §8);
+  a de «como, se somos sujeitos ao orgulho» (§19), para que não se leia
+  «como se».
+- **Vocabulário.** «regret» → «pesar»; «repentir» → «arrependimento»;
+  «contrition parfaite / imparfaite» → «contrição perfeita / imperfeita»;
+  «bon propos», «ferme propos» → «bom propósito», «firme propósito»; «plut à
+  Dieu» → «prouvera a Deus»; «table sainte» → «mesa santa», como em v05 e
+  v11; «faire ses pâques» → «fazer a Páscoa», como em v06 e v19; «sous» →
+  «tostões», como em v09 e v12; «emporté», «emportement» → «arrebatado»,
+  «arrebatamento»; «veillée» → «serão» e «cabaretiers» → «taberneiros»
+  (tabela e v15); «prévenance» → «atenção»; «partie de plaisir» →
+  «divertimento»; «de ce que» causal → «porque» (§5); «jusqu’à présent», na
+  narrativa no passado → «até então» (§20). Nomes: Santo Agostinho, São
+  Bernardo, Sapor, São Simeão de Selêucia, Santa Margarida, Jônatas, São
+  Simeão Estilita, São João Crisóstomo, Santa Madalena, Salviano, Ludolfo,
+  São Miguel arcanjo, São Domingos.
+- **Notas.** De 1893: a nota 1, traduzida; Jl 2,13; Mt 15,19; 2Rs 3,13;
+  Sl 118,106 (Vulgata; hoje 119,106); Is 55,7; Mt 5,30; Lc 15. De 1883: a
+  nota 4, traduzida, com a citação de §7 na mesma tradução do corpo, sem os
+  parênteses e sem a vírgula depois de «Mas», como na nota francesa;
+  «Concile de Trente, Ses. XIV, c. IV» → «Concílio de Trento, Sess. XIV,
+  c. IV».
+- **Segunda leitura.** Duas mudanças: «tornamos a pôr» («nous nous
+  remettons», §1) e «tostões» (§8).
+- **Avisos.** Oito de frases a menos (§3, §8, §10–§13, §20, §21): «Hélas !»
+  e «Eh bien !» juntados à frase seguinte e a contagem dupla de «M.F. ?»
+  (§21). Nenhuma frase omitida.

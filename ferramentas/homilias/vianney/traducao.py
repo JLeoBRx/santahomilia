@@ -116,7 +116,7 @@ def medir(cod):
         if f['tipo'] == 'epigrafe' and len(f['linhas']) >= 3:
             if f['linhas'][0] != p['linhas'][0]:
                 erros.append('%s: o latim (primeira linha) mudou' % k)
-            if not re.fullmatch(r'\(.+\)', p['linhas'][-1].strip()):
+            if not re.fullmatch(r'\(.+\)(?:\[\^\d+\])*', p['linhas'][-1].strip()):  # a chamada de nota depois da referência (v20) é permitida
                 erros.append('%s: a referência (última linha) não está entre parênteses' % k)
         if CHAMADA.findall(tf) != CHAMADA.findall(tp):
             erros.append('%s: chamadas de nota diferentes (%s / %s)' % (k, CHAMADA.findall(tf), CHAMADA.findall(tp)))

@@ -107,7 +107,7 @@ describe('Vianney, Etapa 2: tradução portuguesa', () => {
         const latim = f.tipo === 'epigrafe' && f.linhas.length >= 3;
         if (latim) {
           assert.equal(p.linhas[0], f.linhas[0], `${k}: o latim não muda`);
-          assert.match(p.linhas.at(-1).trim(), /^\(.+\)$/, `${k}: referência`);
+          assert.match(p.linhas.at(-1).trim(), /^\(.+\)(\[\^\d+\])*$/, `${k}: referência`); // com a chamada de nota depois, se o francês a tiver (v20)
         }
         assert.deepEqual(chamadas(tp), chamadas(tf), `${k}: chamadas`);
         assert.deepEqual([conta(tp, '('), conta(tp, ')')], [conta(tf, '('), conta(tf, ')')], `${k}: parênteses`);
