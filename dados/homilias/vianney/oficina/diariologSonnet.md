@@ -354,3 +354,4 @@ Nas linhas do log B marcadas «Escolhas gerais (grep específico não feito)», 
 - Escrevi só dentro de `dados/homilias/vianney/oficina/` (rascunho, especificação e este diário).
 - Limitações: precedentes não encontrados e nomes bíblicos não conferidos contra texto bíblico, listados em E; linhas do log com «grep específico não feito» seguem as Escolhas gerais.
 - Entregue para revisão.
+- Commit de entrega: 3b37095 no ramo claude/vianney-etapa2 (local e remoto iguais).
