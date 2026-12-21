@@ -405,3 +405,79 @@ sermão traduzido já com a pontuação de 1883 desde a primeira redação (ver
 - **Avisos.** Dez de frases a menos (§§1, 2, 3, 5, 6, 8, 10, 13, 15, 18),
   todos de «Hélas !» → «Ai,» e «Eh bien !» → «Pois bem,», mais a contagem
   dupla de «M.F. ?» em §2. Nenhuma frase omitida.
+
+## v10 — Terceiro domingo depois da Epifania, «Sobre a oração de um pecador que não quer deixar o pecado»
+
+Tarefa 2-04, 21/12/2026. Conferência: `revisao-traducao/v10.json`. Traduzido
+com a pontuação de 1883 desde a primeira redação, como v09.
+
+- **Epígrafe.** O latim fica como está; a tradução: «Tendo Jesus descido do
+  monte, uma grande multidão de povo o seguiu; e então um leproso, vindo a
+  ele, o adorou.»; «(S. Matth., VIII, 1-2.)» → «(Mt 8,1-2)».
+- **«Mon ami»: «tu» e «vós».** O sermão fala ora a todos, ora a um só ouvinte,
+  e muda de pessoa dentro do mesmo parágrafo:
+  - §8: do «Mon ami, arrêtez-vous un instant» ao fim do parágrafo, «tu»
+    («Meu amigo, para um instante. Dizes que começas a tua oração…»);
+  - §9: a primeira metade («Mas, quanto a vós que orais…») em «vós»; de
+    «dize-me francamente, tu, meu amigo» ao fim, «tu»;
+  - §10: inteiro em «tu» («vous-même» e «digne», no singular, confirmam);
+    «ma sœur» leva o feminino («considerando-te digna»);
+  - §11: «vós» até «Isso é um pouco forte, meu amigo?»; dali em diante, e no
+    diálogo com o confessor, «tu» («Não, meu padre, lhe dizes…»);
+  - §16: no comentário ao ato de contrição, o francês passa de «tu» a «vous» e
+    volta a «tu» com o mesmo pecador; a tradução fica em «tu» do «pobre cego»
+    ao fim do parágrafo.
+  - Em §1 («trop convaincu») e §19 («vous êtes tranquille») o adjetivo vem no
+    singular, mas a frase fala ao auditório; ficam em «vós», no plural.
+- **Falas dentro do sermão.** Madalena ao jardineiro, em «tu» («se foste tu que
+  o levaste, dize-me onde o puseste», §4); Jesus à cananeia, em «tu» («Ó
+  mulher, como é grande a tua fé!», §5); a cananeia a Jesus, em «vós»
+  («Senhor, ajudai-me!»), como a oração.
+- **Perguntas retóricas com ponto (§8).** «ne serait-il pas saisi de frayeur
+  … de saletés.» e «pourrait-il les prononcer sans mourir d’horreur de
+  lui-même.» são perguntas que a edição fecha com ponto. Em português, sem o
+  ponto de interrogação, «não ficaria tomado de pavor» diria o contrário do
+  pregador; a tradução dá o sentido («ficaria tomado de pavor até o
+  desespero», «não as poderia pronunciar») e conserva o ponto de 1883.
+- **O que ficou como a edição dá:**
+  - a aspa aberta em §16 («“Meu Deus, perdoai os meus pecados, diz ele, …
+    vosso querido Filho.») não se fecha;
+  - «personne de plaisir» (§9) → «pessoa de prazer», ao pé da letra;
+  - os erros tipográficos do francês («mettez-vous-», «me direz=vous»,
+    «j e n’ai», «vos désirez», «le genoux») foram traduzidos pelo sentido.
+- **Vocabulário.** «battre la campagne» → «divagar»; «fâché» → «pesaroso»;
+  «une telle ou un tel» → «fulana ou fulano»; «le temps vous dure» → «o tempo
+  vos parece longo»; «bête» → «animal», «bête de somme» → «animal de carga»;
+  «s’il vous plaît», na oração final, → «se vos apraz». Do glossário:
+  «rebuter» → «desanimar», «cabarets» → «tabernas», «domestiques» →
+  «criados».
+- **Pontuação.** «À peine … que» → «Mal …», sem o «que» (§2, §8). Saíram as
+  vírgulas entre sujeito e verbo (§1, §7, §14, §15, §16, §18), entre o verbo e
+  o objeto («nous dit lui-même, que», §19; «je dis de plus, que», §17), o
+  «mais,» de §1, o «car,» de §15 e a vírgula antes de «nem» (§8, §15, §17).
+  Entraram as vírgulas que abrem incisos que o francês só fecha («a nossa
+  oração, para que tenha esse poder,», «Jesus Cristo, para a provar,», §4;
+  «ou, se ouso dizer,», §5; «Contudo eu vos mostraria, se quisesse, que», §8;
+  «impedem-no de ver, tanto quanto podem,», §14), as dos vocativos («Ó
+  mulher,», «pobre cego,») e a do aposto «Jesus Cristo, vosso querido Filho»
+  (§16). Em §3, o ponto e vírgula entre a subordinada e a principal virou
+  vírgula, como em v09.
+- **Parênteses de 1883:** «(nomes das)» (§8); «(da sua existência)», «(O
+  vosso primeiro cuidado)», «(para ver)» (§9); «(exceto)», «(Deus)» (§13);
+  «(em deixar o)» (§15); «(nada)» (§16); «(digo-o)» (§19).
+- **Notas.**
+  - Notas 13, 15 e 16 (de 1883): «(Note du Vén.)» → «(Nota do Ven.)». A nota
+    13 retoma a parábola do amigo importuno (Lc 11,5-8) sem a citar; a
+    tradução não acrescenta a referência.
+  - Nota 1: «Sl 50,19.» pela numeração da Vulgata (Salmo 51 nas Bíblias de
+    hoje). Nota 6: «3Rs 17,1; 18,44.» (1Rs nas Bíblias de hoje).
+  - Nota 8: «Lc 22,21-22» é o anúncio da traição de Judas; o olhar de Jesus a
+    Pedro, de que fala §3, é Lc 22,61-62. A nota fica como a edição dá.
+  - Nota 9: sem ponto final, como na edição. Nota 14: «Conf. Lib. Viii, c.
+    viii.» fica como está.
+- **Segunda leitura.** Cinco mudanças: a vírgula de 1883 depois de «Agora» e
+  a vírgula que saiu depois de «que» (§8); as duas perguntas retóricas de §8;
+  a vírgula antes de «diante de quem» (§8), que o francês não tem; «digo
+  mais que» → «digo ainda que» (§17), para não se ler como comparação.
+- **Avisos.** Dois de frases a menos (§9, §16), de «Eh bien !» → «Pois bem,»
+  e «Hélas !» → «Ai,». Nenhuma frase omitida.
