@@ -1,6 +1,42 @@
 {
  "mudancas": [
   {
+   "bloco": "paragrafo 3",
+   "antes": "só estão dela isentos aqueles que verdadeiramente não o podem",
+   "depois": "só aqueles que verdadeiramente não o podem estão dela isentos",
+   "motivo": "Segunda leitura (C-01): «il n’y a que» → «só» com a ordem do português; precedente v05 §13."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "É o costume. – Ai, meu amigo, se é o costume de comer carne",
+   "depois": "É o hábito. – Ai, meu amigo, se é o hábito de comer carne",
+   "motivo": "Segunda leitura (C-02): «habitude» → «hábito», para reservar «costume» a «coutume» do §13."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "– Infeliz, terás bastante tempo de te arrepender!...",
+   "depois": "– Infelizes, tereis bastante tempo de vos arrepender!...",
+   "motivo": "Revisão 1, R-v27-01: a frase responde aos fiéis, em plural; nada marca o singular."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "vai, infeliz, sois ingratos;",
+   "depois": "ide, infelizes, sois ingratos;",
+   "motivo": "Revisão 1, R-v27-01: o plural «ingrats» marca a volta aos fiéis."
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "isto é, do jejum e das outras boas obras que pudermos (fazer)",
+   "depois": "isto é, com o jejum e com as outras boas obras que pudermos (fazer)",
+   "motivo": "Revisão 1, R-v27-02: o «isto é» retoma o complemento de «contenta-se com»."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "Se Adão, meus irmãos, perdeu-se comendo",
+   "depois": "Se Adão, meus irmãos, se perdeu comendo",
+   "motivo": "Revisão 1, R-v27-03: a conjunção «se» atrai o pronome."
+  },
+  {
    "bloco": "paragrafo 15",
    "antes": "coberto de cinza;",
    "depois": "coberto de cinzas;",
@@ -18,7 +54,7 @@
    "bloco": "epigrafe",
    "frances": "(II Liv. des Rois, VI, 2).",
    "traducao": "(2Rs 6,2)",
-   "nota": "Só o parêntese fica na linha de referência (a ferramenta exige); o ponto de fora cai, como em v26. Forma brasileira «2Rs» na numeração da Vulgata das Escolhas gerais; o versículo 6,2 não foi conferido contra um texto bíblico de hoje (limitação). Precedente da forma abreviada: «Jos. x.» → «Js 10.» em v10 (FR:86 / PT:87)."
+   "nota": "Só o parêntese fica na linha de referência (a ferramenta exige); o ponto de fora cai, como em v09. Pela regra dos livros dos Reis das Escolhas gerais e o caso de v07 nota 13 («II REG. XVIII.» → «2Rs 18.», «2Sm 18 nas Bíblias de hoje»), «2Rs 6,2» é «2Sm 6,2 nas Bíblias de hoje»: muda só o nome do livro."
   },
   {
    "bloco": "cabecalho",
@@ -53,26 +89,26 @@
   {
    "bloco": "paragrafo 4",
    "frances": "Malheureux, vous aurez bien le temps de vous repentir !",
-   "traducao": "Infeliz, terás bastante tempo de te arrepender!",
-   "nota": "Um só ouvinte interpelado: «tu». Precedente do vocativo: «Vai, infeliz» em v18 (linha 20)."
+   "traducao": "Infelizes, tereis bastante tempo de vos arrepender!",
+   "nota": "A frase responde à objeção dos fiéis, depois de «M.F.» e de verbos no plural; «Malheureux» serve aos dois números e nada ali marca o singular: «vós» (revisão 1, R-v27-01)."
   },
   {
    "bloco": "paragrafo 4",
    "frances": "Eh ! quoi, mon ami, vous craignez le monde",
    "traducao": "Como, meu amigo, temes o mundo",
-   "nota": "«Eh ! quoi» → «Como», precedente v06 (FR:47 / PT:48, «Eh ! quoi, ma fille» → «Como, minha filha»); «tu» enquanto dura a interpelação ao ouvinte."
+   "nota": "«Eh ! quoi» → «Como», precedente v06 (FR:47 / PT:48, «Eh ! quoi, ma fille» → «Como, minha filha»); «tu» de «vous craignez le monde» até «à la vue d’une foule immense de monde ;», porque ali há um só ouvinte («mon ami»)."
   },
   {
    "bloco": "paragrafo 4",
    "frances": "allez, malheureux, vous êtes ingrats",
-   "traducao": "vai, infeliz, sois ingratos",
-   "nota": "A edição passa do singular ao plural sem aviso; mantive o número da edição (pergunta G-01 do diário; alternativa «és ingrato»)."
+   "traducao": "ide, infelizes, sois ingratos",
+   "nota": "O plural «ingrats» marca a volta aos fiéis; a frase inteira vai para «vós», imperativo incluído; a edição não mistura os números (revisão 1, R-v27-01)."
   },
   {
    "bloco": "paragrafo 4",
    "frances": "vous êtes bien tant une belle relique",
    "traducao": "sois bem tão belas relíquias",
-   "nota": "Volta ao «vós» plural; o francês traz «une belle relique» (singular); o predicado vai ao plural com o sujeito, como «sois filhos da Igreja» em v22."
+   "nota": "Volta ao «vós» plural; o francês traz «une belle relique» (singular); o plural português vem da regra do plural na frase em «vós» (INSTRUCOES 6.2), como «sois filhos da Igreja» em v22."
   },
   {
    "bloco": "paragrafo 4",
@@ -195,6 +231,30 @@
    "nota": "«celte» por «cette» na edição."
   },
   {
+   "bloco": "paragrafo 5",
+   "frances": "se contente de ce peu, si nous le faisons bien et de bon cœur : c’est-à-dire, du jeûne et des autres bonnes œuvres",
+   "traducao": "contenta-se com esse pouco, se o fazemos bem e de bom coração: isto é, com o jejum e com as outras boas obras",
+   "nota": "O «isto é» retoma o complemento de «contenta-se com»; o francês repete «de» porque o verbo pede «de» (revisão 1, R-v27-02)."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Adam, M.F., s’est perdu en mangeant",
+   "traducao": "Se Adão, meus irmãos, se perdeu comendo",
+   "nota": "A conjunção «se» atrai o pronome, mesmo com o vocativo no meio (revisão 1, R-v27-03)."
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "Avec quelle piété, M.F., et avec quel respect, vous y assisteriez ",
+   "traducao": "Com que piedade, meus irmãos, e com que respeito assistiríeis a ela?",
+   "nota": "Pontuação mudada: sai a vírgula entre o adjunto antecipado «et avec quel respect» e o verbo."
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "les Juifs chassés de Jérusalem",
+   "traducao": "os judeus, expulsos de Jerusalém",
+   "nota": "Pontuação mudada: o francês não tem vírgula depois de «Juifs»; entra a vírgula do aposto."
+  },
+  {
    "bloco": "nota 6",
    "frances": "Va, malheureux, pour y pleurer… ”",
    "traducao": "Vai, infeliz, para ali chorar…”",
@@ -216,14 +276,14 @@
    "bloco": "nota 1",
    "frances": "(I PARAL. XIII, 5)",
    "traducao": "(1Cr 13,5)",
-   "nota": "«Paral.» → «1Cr» (pergunta G-08); «Cariathiarim» → «Cariatiarim» sem precedente."
+   "nota": "«Paral.» → «1Cr» (G-08, aprovada); pela regra dos Reis, «1Rs 1-4» desta nota é «1Sm 1-4 nas Bíblias de hoje»; «Cariathiarim» → «Cariatiarim» sem precedente."
   }
  ],
  "exames": {
   "paragrafo 4: frases": "Cada «Hélas !», «Oh !», «Ah !», «Eh !», «M.F. !» (com o espaço da edição conta duas frases) e «Mais, hélas !» é frase à parte no francês; em português «Ai,» e as interjeições se juntam à frase seguinte. Nenhuma frase omitida.",
   "paragrafo 11: frases": "Dois «Hélas !» → «Ai,», juntados a «Ai, que desprezo…?» e «Ai, se eu ousasse…». Nenhuma frase omitida.",
   "paragrafo 13: frases": "«eh bien !» → «pois bem,» e «Hélas !» → «Ai,», juntados à frase seguinte. Nenhuma frase omitida.",
-  "paragrafo 18: frases": "«Eh bien !» → «Pois bem,» e dois «Hélas !» → «Ai,», juntados à frase seguinte; além disso, o francês traz aspas de fechamento em linha própria, que a ferramenta conta como frases. Nenhuma frase omitida.",
+  "paragrafo 18: frases": "A diferença é de três frases, as juntadas à frase seguinte: «Eh bien ! M.F., voilà» → «Pois bem, meus irmãos, eis», «Hélas ! M.F., que le bon Dieu» → «Ai, meus irmãos, como o bom Deus» e «mais, hélas ! combien» → «mas, ai, quantos». Nenhuma frase omitida.",
   "paragrafo 19: frases": "«Eh bien !» → «Pois bem,» e «Hélas !» → «Ai,», juntados à frase seguinte. Nenhuma frase omitida."
  }
 }
