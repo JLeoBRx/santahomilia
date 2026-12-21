@@ -1,0 +1,652 @@
+{
+ "_leia": "Conferência da tradução de um sermão (Etapa 2): a segunda leitura com o francês, as mudanças que ela fez, as dúvidas de tradução e o exame de cada aviso da verificação automática (traducao.py). Os hashes amarram o registro aos dois textos: se um mudar, a conferência tem de ser refeita.",
+ "sermao": "v27",
+ "tarefa": "2-10",
+ "data": "2026-12-21",
+ "original": "frances/v27.txt",
+ "traducao": "portugues/v27.txt",
+ "sha256_original": "ed82e4ddce2deddc012827ea7fe358d56f44978ae678bbf2beb9926ab16037ae",
+ "sha256_traducao": "1f27fce5a945818103252a205fc6eae06e5fc4e9cba1f5735c29f41131a16570",
+ "como": "Tradução e segunda leitura do projeto (inteligência artificial), parágrafo a parágrafo, ao lado do francês; verificação automática com traducao.py. Não substitui revisão humana independente.",
+ "paragrafos_conferidos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19
+ ],
+ "notas_conferidas": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "mudancas_na_segunda_leitura": [
+  {
+   "bloco": "paragrafo 3",
+   "antes": "só estão dela isentos aqueles que verdadeiramente não o podem",
+   "depois": "só aqueles que verdadeiramente não o podem estão dela isentos",
+   "motivo": "Segunda leitura (C-01): «il n’y a que» → «só» com a ordem do português; precedente v05 §13."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "É o costume. – Ai, meu amigo, se é o costume de comer carne",
+   "depois": "É o hábito. – Ai, meu amigo, se é o hábito de comer carne",
+   "motivo": "Segunda leitura (C-02): «habitude» → «hábito», para reservar «costume» a «coutume» do §13."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "– Infeliz, terás bastante tempo de te arrepender!...",
+   "depois": "– Infelizes, tereis bastante tempo de vos arrepender!...",
+   "motivo": "Revisão 1, R-v27-01: a frase responde aos fiéis, em plural; nada marca o singular."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "vai, infeliz, sois ingratos;",
+   "depois": "ide, infelizes, sois ingratos;",
+   "motivo": "Revisão 1, R-v27-01: o plural «ingrats» marca a volta aos fiéis."
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "isto é, do jejum e das outras boas obras que pudermos (fazer)",
+   "depois": "isto é, com o jejum e com as outras boas obras que pudermos (fazer)",
+   "motivo": "Revisão 1, R-v27-02: o «isto é» retoma o complemento de «contenta-se com»."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "Se Adão, meus irmãos, perdeu-se comendo",
+   "depois": "Se Adão, meus irmãos, se perdeu comendo",
+   "motivo": "Revisão 1, R-v27-03: a conjunção «se» atrai o pronome."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "coberto de cinza;",
+   "depois": "coberto de cinzas;",
+   "motivo": "O francês traz «cendres» no plural; o rascunho trazia o singular."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "A Igreja nos avisa de pedirmos a Deus",
+   "depois": "A Igreja nos adverte de que peçamos a Deus",
+   "motivo": "Evitar o infinitivo flexionado desajeitado; o sentido é o mesmo."
+  }
+ ],
+ "duvidas_de_traducao": [
+  {
+   "bloco": "epigrafe",
+   "frances": "(II Liv. des Rois, VI, 2).",
+   "traducao": "(2Rs 6,2)",
+   "nota": "Só o parêntese fica na linha de referência (a ferramenta exige); o ponto de fora cai, como em v09. Pela regra dos livros dos Reis das Escolhas gerais e o caso de v07 nota 13 («II REG. XVIII.» → «2Rs 18.», «2Sm 18 nas Bíblias de hoje»), «2Rs 6,2» é «2Sm 6,2 nas Bíblias de hoje»: muda só o nome do livro."
+  },
+  {
+   "bloco": "cabecalho",
+   "frances": "SUR LES ROGATIONS, LES PROCESSIONS, / L’Abstinence et les Quatre-Temps",
+   "traducao": "SOBRE AS ROGAÇÕES, AS PROCISSÕES, / A Abstinência e as Quatro Têmporas",
+   "nota": "«Quatre-Temps» → «Quatro Têmporas» (v16 FR:25 / PT:26). «Rogations» → «Rogações» não tem precedente nos sermões já traduzidos (grep sem resultado): limitação. Sem linha de ocasião; duas linhas de título como o francês."
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "forment un petit corps (d’armée) redoutable",
+   "traducao": "formam um pequeno corpo (de exército) temível",
+   "nota": "Parêntese de 1883: palavra acrescentada pelo editor; o parêntese envolve o «de exército» correspondente, como «(a) devoção» em v26."
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "II est donc de votre intérêt",
+   "traducao": "É, pois, do vosso interesse",
+   "nota": "«II» por «Il» na edição: lido pelo sentido e registrado; «donc» no meio entre vírgulas vira «pois» posposto entre vírgulas."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "de manger de (la) viande le samedi",
+   "traducao": "comer (a) carne no sábado",
+   "nota": "Parêntese de 1883 com artigo: o «de» do partitivo some em português e o parêntese guarda o artigo «(a)», como «(a) devoção» em v26. Três ocorrências, tratadas igual."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Hélas ! mon ami, si c’est l’habitude",
+   "traducao": "Ai, meu amigo, se é o hábito",
+   "nota": "«mon ami» sem verbo na 2.ª pessoa: nada de «tu»; «Hélas» → «Ai,» (Escolhas gerais). «hábito» e não «costume», para reservar «costume» ao §13."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Malheureux, vous aurez bien le temps de vous repentir !",
+   "traducao": "Infelizes, tereis bastante tempo de vos arrepender!",
+   "nota": "A frase responde à objeção dos fiéis, depois de «M.F.» e de verbos no plural; «Malheureux» serve aos dois números e nada ali marca o singular: «vós» (revisão 1, R-v27-01)."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Eh ! quoi, mon ami, vous craignez le monde",
+   "traducao": "Como, meu amigo, temes o mundo",
+   "nota": "«Eh ! quoi» → «Como», precedente v06 (FR:47 / PT:48, «Eh ! quoi, ma fille» → «Como, minha filha»); «tu» de «vous craignez le monde» até «à la vue d’une foule immense de monde ;», porque ali há um só ouvinte («mon ami»)."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "allez, malheureux, vous êtes ingrats",
+   "traducao": "ide, infelizes, sois ingratos",
+   "nota": "O plural «ingrats» marca a volta aos fiéis; a frase inteira vai para «vós», imperativo incluído; a edição não mistura os números (revisão 1, R-v27-01)."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "vous êtes bien tant une belle relique",
+   "traducao": "sois bem tão belas relíquias",
+   "nota": "Volta ao «vós» plural; o francês traz «une belle relique» (singular); o plural português vem da regra do plural na frase em «vós» (INSTRUCOES 6.2), como «sois filhos da Igreja» em v22."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Regardez donc, votre modèle, M.F., a-t-il craint",
+   "traducao": "Olhai, pois, o vosso modelo, meus irmãos, temeu ele",
+   "nota": "Anacoluto da edição mantido (ordem do francês)."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "(qu’il veuille bien)",
+   "traducao": "(que se digne)",
+   "nota": "Parêntese de 1883: locução acrescentada; o parêntese envolve a locução portuguesa correspondente. Segunda leitura: «A Igreja nos adverte de que peçamos»."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "accidents fâcheux",
+   "traducao": "acidentes funestos",
+   "nota": "«fâcheux» no sentido de nocivos; sem precedente (pergunta G-11)."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "Nous (devons nous) exciter",
+   "traducao": "Nós (devemos) excitar-nos",
+   "nota": "O reflexivo «-nos» fica fora do parêntese pela sintaxe; o parêntese envolve «devemos»; «Nous» → «Nós»."
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "tout le monde qui sont",
+   "traducao": "a todo o mundo que estão",
+   "nota": "Concordância plural da edição mantida, como a edição dá."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "son image ou celle des saints a passée",
+   "traducao": "a sua imagem ou a dos santos passou",
+   "nota": "«a passée» lido pelo sentido (concordância com «image»), registrado."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Tel est, M.F., la victoire",
+   "traducao": "Tal é, meus irmãos, a vitória",
+   "nota": "«Tel» por «Telle» na edição; traduzido pelo sentido."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "(ils y vont)",
+   "traducao": "(vão lá)",
+   "nota": "Parêntese de 1883 que envolve a oração acrescentada; o português envolve «vão lá»."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "eh bien ! vous dites votre chapelet",
+   "traducao": "pois bem, rezais o vosso terço",
+   "nota": "«eh bien !» → «pois bem,» (Escolhas gerais); minúscula como no francês; a ferramenta conta duas frases no francês."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "(Il faut) bien prendre garde",
+   "traducao": "(É preciso) cuidar bem",
+   "nota": "Locução inteira entre parênteses, como «(É preciso)» em v25."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "arrête sa miséricorde sur nous",
+   "traducao": "fixe a sua misericórdia sobre nós",
+   "nota": "«arrêter sur» no sentido de fixar; «detenha» inverteria o sentido (confiança média)."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "des processions solennelles et des jeunes",
+   "traducao": "procissões solenes e jejuns",
+   "nota": "«jeunes» por «jeûnes» na edição: lido pelo sentido e registrado."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "maison de ville",
+   "traducao": "paço municipal",
+   "nota": "Sem precedente (grep sem resultado); pergunta G-05 (alternativa «prefeitura»)."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "revêtu de cilice et couvert de cendres",
+   "traducao": "revestido de cilício e coberto de cinzas",
+   "nota": "«cilício» (v13, v14); «cendres» no plural → «cinzas» (mudança da segunda leitura)."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "qu’ils mentent",
+   "traducao": "que merecem",
+   "nota": "«mentent» por «méritent» na edição: lido pelo sentido."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "nous nous ferions une peine d’y assister",
+   "traducao": "nos custaria assistir a elas",
+   "nota": "Sem precedente (grep sem resultado); pergunta G-03; confiança baixa."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "Nous croyons, Seigneur, (devoir) vous avertir",
+   "traducao": "Cremos, Senhor, (dever) avisá-lo",
+   "nota": "Sacerdotes ao imperador: deferência, «o senhor» e não «vós» (pergunta G-02); o parêntese envolve «dever»."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "N’espérez pas, Publius",
+   "traducao": "Não esperes, Públio",
+   "nota": "«vous» a uma só pessoa em narrativa → «tu»; «Públio» sem precedente."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "qui sont tes dieux",
+   "traducao": "que são os teus deuses",
+   "nota": "Singular «démon» com verbo plural: a edição mantida."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "combien celte sainte",
+   "traducao": "quanto essa santa",
+   "nota": "«celte» por «cette» na edição."
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "se contente de ce peu, si nous le faisons bien et de bon cœur : c’est-à-dire, du jeûne et des autres bonnes œuvres",
+   "traducao": "contenta-se com esse pouco, se o fazemos bem e de bom coração: isto é, com o jejum e com as outras boas obras",
+   "nota": "O «isto é» retoma o complemento de «contenta-se com»; o francês repete «de» porque o verbo pede «de» (revisão 1, R-v27-02)."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Adam, M.F., s’est perdu en mangeant",
+   "traducao": "Se Adão, meus irmãos, se perdeu comendo",
+   "nota": "A conjunção «se» atrai o pronome, mesmo com o vocativo no meio (revisão 1, R-v27-03)."
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "Avec quelle piété, M.F., et avec quel respect, vous y assisteriez ",
+   "traducao": "Com que piedade, meus irmãos, e com que respeito assistiríeis a ela?",
+   "nota": "Pontuação mudada: sai a vírgula entre o adjunto antecipado «et avec quel respect» e o verbo."
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "les Juifs chassés de Jérusalem",
+   "traducao": "os judeus, expulsos de Jerusalém",
+   "nota": "Pontuação mudada: o francês não tem vírgula depois de «Juifs»; entra a vírgula do aposto."
+  },
+  {
+   "bloco": "nota 6",
+   "frances": "Va, malheureux, pour y pleurer… ”",
+   "traducao": "Vai, infeliz, para ali chorar…”",
+   "nota": "Espaço duplo da edição antes de «(Note du Saint)» normalizado para um; «(Nota do Santo)» sem ponto, como a edição."
+  },
+  {
+   "bloco": "nota 5",
+   "frances": "Bible de Carrières et Ménochius",
+   "traducao": "Bible de Carrières et Ménochius",
+   "nota": "Título de obra mantido (pergunta G-09); «Zach.» → «Zc», «Zacarias»."
+  },
+  {
+   "bloco": "nota 4",
+   "frances": "Rodriguez, tome III, p. 521. (Note du Vénérable.)",
+   "traducao": "Rodriguez, tomo III, p. 521. (Nota do Venerável.)",
+   "nota": "«tome» → «tomo» sem precedente (G-07); «(Nota do Venerável.)» em v08, v09, v21."
+  },
+  {
+   "bloco": "nota 1",
+   "frances": "(I PARAL. XIII, 5)",
+   "traducao": "(1Cr 13,5)",
+   "nota": "«Paral.» → «1Cr» (G-08, aprovada); pela regra dos Reis, «1Rs 1-4» desta nota é «1Sm 1-4 nas Bíblias de hoje»; «Cariathiarim» → «Cariatiarim» sem precedente."
+  }
+ ],
+ "avisos_examinados": {
+  "paragrafo 11: frases": {
+   "aviso": "frases 19 no francês, 17 na tradução",
+   "exame": "Dois «Hélas !» → «Ai,», juntados a «Ai, que desprezo…?» e «Ai, se eu ousasse…». Nenhuma frase omitida."
+  },
+  "paragrafo 13: frases": {
+   "aviso": "frases 12 no francês, 10 na tradução",
+   "exame": "«eh bien !» → «pois bem,» e «Hélas !» → «Ai,», juntados à frase seguinte. Nenhuma frase omitida."
+  },
+  "paragrafo 18: frases": {
+   "aviso": "frases 40 no francês, 37 na tradução",
+   "exame": "A diferença é de três frases, as juntadas à frase seguinte: «Eh bien ! M.F., voilà» → «Pois bem, meus irmãos, eis», «Hélas ! M.F., que le bon Dieu» → «Ai, meus irmãos, como o bom Deus» e «mais, hélas ! combien» → «mas, ai, quantos». Nenhuma frase omitida."
+  },
+  "paragrafo 19: frases": {
+   "aviso": "frases 7 no francês, 5 na tradução",
+   "exame": "«Eh bien !» → «Pois bem,» e «Hélas !» → «Ai,», juntados à frase seguinte. Nenhuma frase omitida."
+  },
+  "paragrafo 4: frases": {
+   "aviso": "frases 38 no francês, 30 na tradução",
+   "exame": "Cada «Hélas !», «Oh !», «Ah !», «Eh !», «M.F. !» (com o espaço da edição conta duas frases) e «Mais, hélas !» é frase à parte no francês; em português «Ai,» e as interjeições se juntam à frase seguinte. Nenhuma frase omitida."
+  }
+ },
+ "medidas": [
+  {
+   "bloco": "paragrafo 1",
+   "palavras": [
+    236,
+    232
+   ],
+   "razao": 0.98,
+   "frases": [
+    7,
+    7
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 2",
+   "palavras": [
+    308,
+    295
+   ],
+   "razao": 0.96,
+   "frases": [
+    11,
+    11
+   ],
+   "mf_irmaos": [
+    5,
+    5
+   ]
+  },
+  {
+   "bloco": "paragrafo 3",
+   "palavras": [
+    275,
+    242
+   ],
+   "razao": 0.88,
+   "frases": [
+    9,
+    9
+   ],
+   "mf_irmaos": [
+    4,
+    4
+   ]
+  },
+  {
+   "bloco": "paragrafo 4",
+   "palavras": [
+    429,
+    398
+   ],
+   "razao": 0.93,
+   "frases": [
+    38,
+    30
+   ],
+   "mf_irmaos": [
+    5,
+    5
+   ]
+  },
+  {
+   "bloco": "paragrafo 5",
+   "palavras": [
+    289,
+    295
+   ],
+   "razao": 1.02,
+   "frases": [
+    6,
+    6
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 6",
+   "palavras": [
+    220,
+    214
+   ],
+   "razao": 0.97,
+   "frases": [
+    7,
+    7
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 7",
+   "palavras": [
+    215,
+    187
+   ],
+   "razao": 0.87,
+   "frases": [
+    6,
+    5
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 8",
+   "palavras": [
+    212,
+    210
+   ],
+   "razao": 0.99,
+   "frases": [
+    4,
+    4
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 9",
+   "palavras": [
+    408,
+    394
+   ],
+   "razao": 0.97,
+   "frases": [
+    17,
+    16
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 10",
+   "palavras": [
+    504,
+    488
+   ],
+   "razao": 0.97,
+   "frases": [
+    15,
+    15
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 11",
+   "palavras": [
+    432,
+    389
+   ],
+   "razao": 0.9,
+   "frases": [
+    19,
+    17
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 12",
+   "palavras": [
+    72,
+    65
+   ],
+   "razao": 0.9,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 13",
+   "palavras": [
+    261,
+    243
+   ],
+   "razao": 0.93,
+   "frases": [
+    12,
+    10
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 14",
+   "palavras": [
+    44,
+    39
+   ],
+   "razao": 0.89,
+   "frases": [
+    3,
+    3
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 15",
+   "palavras": [
+    237,
+    225
+   ],
+   "razao": 0.95,
+   "frases": [
+    7,
+    7
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 16",
+   "palavras": [
+    299,
+    297
+   ],
+   "razao": 0.99,
+   "frases": [
+    9,
+    9
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 17",
+   "palavras": [
+    180,
+    171
+   ],
+   "razao": 0.95,
+   "frases": [
+    6,
+    5
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 18",
+   "palavras": [
+    702,
+    673
+   ],
+   "razao": 0.96,
+   "frases": [
+    40,
+    37
+   ],
+   "mf_irmaos": [
+    6,
+    6
+   ]
+  },
+  {
+   "bloco": "paragrafo 19",
+   "palavras": [
+    143,
+    139
+   ],
+   "razao": 0.97,
+   "frases": [
+    7,
+    5
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  }
+ ]
+}

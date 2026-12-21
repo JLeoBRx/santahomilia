@@ -2772,7 +2772,7 @@
   },
   "etapa_2": {
    "nome": "Tradução portuguesa",
-   "estado": "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20), 2-08 (v21, v22, v23) e 2-09 (v24, v25, v26) aprovados em 2026-12-21; oficina de tradução montada (oficina/): ciclo 1, v27, aguardando a tradução; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26",
+   "estado": "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20), 2-08 (v21, v22, v23) e 2-09 (v24, v25, v26) aprovados em 2026-12-21; oficina de tradução, ciclo 1 (2-10, v27) entregue, aguardando a avaliação do responsável; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27",
    "decidida_em": "2026-12-21",
    "decisao": "«Vejo que distribuir será um trabalho grande neste, diferente de Antônio. Então minha proposta é traduzir e depois estudarmos a distribuição.» A tradução vem antes da distribuição no calendário. No site, só o português, como os demais santos («não precisa ficar os dois idiomas no site não, apenas em português igual os demais. O uso do site é mais pessoal do que público.», 2026-12-21).",
    "base": "texto francês revisto pela edição de 1883 (Etapa 1); os 8 inéditos com a ressalva V1",
@@ -2787,7 +2787,8 @@
     "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11) e 2-05 (v12, v13, v14) aprovados em 2026-12-21; lote 2-06 (v15, v16, v17) entregue, aguardando a avaliação do responsável; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17",
     "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14) e 2-06 (v15, v16, v17) aprovados em 2026-12-21; lote 2-07 (v18, v19, v20) entregue, aguardando a avaliação do responsável; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20",
     "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17) e 2-07 (v18, v19, v20) aprovados em 2026-12-21; lote 2-08 (v21, v22, v23) entregue, aguardando a avaliação do responsável; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23",
-    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20) e 2-08 (v21, v22, v23) aprovados em 2026-12-21; lote 2-09 (v24, v25, v26) entregue, aguardando a avaliação do responsável; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26"
+    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20) e 2-08 (v21, v22, v23) aprovados em 2026-12-21; lote 2-09 (v24, v25, v26) entregue, aguardando a avaliação do responsável; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26",
+    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20), 2-08 (v21, v22, v23) e 2-09 (v24, v25, v26) aprovados em 2026-12-21; oficina de tradução montada (oficina/): ciclo 1, v27, aguardando a tradução; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26"
    ],
    "iniciada_em": "2026-12-21",
    "autorizacao": "«Pode merger sim, mas vamos seguir um caminho de traduziu um sermão, já faz um commit. Caso bate 100% aí a chance de perder algo fica mais reduzida. Podemos?» (responsável, 2026-12-21), em resposta à proposta da tarefa 2-01 (critérios e piloto de Natal) e do merge do PR #1.",
@@ -2953,6 +2954,24 @@
      },
      "situacao": "entregue e aprovada pelo responsável em 2026-12-21",
      "aprovacao": "«Aprovar lote 2-09» (responsável, 2026-12-21), em resposta à pergunta «Aprova o lote 2-09 (v24, v25, v26)?», depois do relatório da 2-09 e da montagem da oficina de tradução."
+    },
+    {
+     "id": "2-10",
+     "nome": "Oficina, ciclo 1: Rogações, procissões, abstinência e Quatro Têmporas",
+     "descricao": "Tradução de v27 (quinto sermão do tomo 2, revisto pela edição de 1883) na oficina de tradução: primeira redação, especificação da conferência e diário de trabalho pelo modelo tradutor; revisão ao lado do francês nesta conversa, com itens numerados e veredito; fechamento (passagem para portugues/, conferência registrada, entrada no diário oficial) pelo revisor; um commit por etapa.",
+     "sermoes": [
+      "v27"
+     ],
+     "autorizacao": "decisão do responsável de 2026-12-21 que criou a oficina de tradução (etapa_2.oficina_de_traducao), com v27 como primeiro ciclo; aprovação do lote 2-09 registrada antes do início («Aprovar lote 2-09»).",
+     "revisoes": [
+      "revisão 1 (2026-12-21): DEVOLVIDO — 3 correções no texto (tratamento de §4, regência de §5, colocação do pronome em §4) e 7 de documentação (40 citações do diário que não estavam nos textos, categorias, mudanças que faltavam na especificação, exame do aviso de §18, precedentes da epígrafe, plano, entrada do diário)",
+      "revisão 2 (2026-12-21): APROVADO PARA FECHAMENTO — os 10 itens aplicados; verificações limpas (medir-rascunho, verificar-espec, verificar-diario, testes)"
+     ],
+     "concluida_em": "2026-12-21",
+     "resultado": {
+      "v27": "traduzido e conferido (revisao-traducao/v27.json): 8 mudanças registradas (4 da segunda leitura do tradutor, 4 da revisão; uma quinta mudança da segunda leitura, em §3, sem o texto anterior guardado, fica só no diário de trabalho), 38 dúvidas registradas, 5 avisos examinados (todos de frases); 10 notas (5 de 1893, 5 de 1883)"
+     },
+     "situacao": "entregue; aguarda a avaliação do responsável"
     }
    ],
    "traduzidos": [
@@ -3109,6 +3128,13 @@
      "data": "2026-12-21",
      "arquivo": "portugues/v26.txt",
      "conferencia": "revisao-traducao/v26.json"
+    },
+    {
+     "sermao": "v27",
+     "tarefa": "2-10",
+     "data": "2026-12-21",
+     "arquivo": "portugues/v27.txt",
+     "conferencia": "revisao-traducao/v27.json"
     }
    ],
    "criterios_historico": [

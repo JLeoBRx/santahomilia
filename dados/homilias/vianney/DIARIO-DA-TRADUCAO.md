@@ -1840,3 +1840,83 @@ Grenoble (§20); Santa Maria Egipcíaca, a cananeia e São Macário (§21).
   «Hélas !» juntados à frase seguinte, e «M.F. ?», com o espaço da edição,
   conta duas frases no francês; em §18, dois «Hélas !». Nenhuma frase
   omitida.
+
+## v27 — «Sobre as Rogações, as Procissões, a Abstinência e as Quatro Têmporas»
+
+Tarefa 2-10, 21/12/2026. Conferência: `revisao-traducao/v27.json`. Primeiro
+sermão feito na oficina de tradução (`oficina/`): a primeira redação, a
+especificação da conferência e o diário de cada escolha são do modelo
+tradutor (`oficina/diariologSonnet.md`, 198 decisões registradas); a revisão,
+com dez itens e uma devolução antes da aprovação, está em
+`oficina/revisaoopus.md`. Cerca de 5.900 palavras em 19 parágrafos e 10 notas
+(cinco de 1893, entre elas uma do próprio Vianney sobre Santo Ambrósio; cinco
+de 1883, quatro delas «Note du Vénérable»). A introdução (§1) toma a
+procissão da arca como figura das procissões cristãs. I (§2–§8): a
+abstinência e as quatro razões das Quatro Têmporas. II (§9–§10): as
+procissões do ano. III (§11–§13): as procissões como imagem do caminho do
+céu e as disposições de quem assiste. §14–§16: a história das Rogações
+(São Mamerto, Viena do Delfinado, 492) e da procissão de São Marcos (São
+Gregório Magno, 590). §17–§19: exortação, Santo Hilarião, Santo Arsênio, São
+Clemente e o martírio de Santa Felicidade e dos sete filhos.
+
+- **Cabeçalho e epígrafe.** O cabeçalho tem duas linhas de título e nenhuma
+  linha de ocasião, como na edição. O latim da epígrafe fica idêntico. A
+  referência «(II Liv. des Rois, VI, 2).» ficou «(2Rs 6,2)», só o parêntese,
+  sem o ponto de fora (como em v09); pela regra dos livros dos Reis, é 2Sm 6,2
+  nas Bíblias de hoje (muda só o nome do livro). «Quatre-Temps» →
+  «Quatro Têmporas» (v16); «Rogations» → «Rogações» (sem precedente).
+- **Tratamento.** «Vós» aos fiéis. Em §4, «tu» de «Eh ! quoi, mon ami, vous
+  craignez le monde» até «à la vue d’une foule immense de monde ;», onde o
+  pregador interpela um só ouvinte. «– Malheureux, vous aurez bien le temps
+  de vous repentir !...» responde à objeção dos fiéis, depois de «M.F.» e de
+  verbos no plural, e fica em «vós» («– Infelizes, tereis bastante tempo de
+  vos arrepender!...»). Em «allez, malheureux, vous êtes ingrats» o plural
+  «ingrats» marca a volta aos fiéis («ide, infelizes, sois ingratos»).
+  «Allez, misérable» fica em «tu» («Vai, miserável»), porque «misérable» é
+  singular. «Vous êtes bien tant une belle relique», numa frase em «vós», vai
+  para o plural («sois bem tão belas relíquias»). Em §18, no martírio de Santa
+  Felicidade, o «vous» a uma só pessoa vira «tu»; os sacerdotes dos ídolos ao
+  imperador, «o senhor» («avisá-lo», «os deuses do senhor»), porque «vós» a
+  uma pessoa só fica para Deus.
+- **Parênteses de 1883.** Vinte e três nos parágrafos, cada um em volta da
+  palavra portuguesa correspondente: «(de exército)», três «(a) carne»,
+  «(fazer)», «(que se digne)», «(devemos)», «(nosso)», «(a essas
+  procissões)», «(vão lá)», «(e esforçar-nos)», «(A ordem)», «(É preciso)»,
+  «(perdão)», «(fizeram o mesmo)», «(essas procissões)», «(em rezar)», «(a
+  Igreja)», «(mãe)», «(dever)», «ao (menos)», «lhe (disse)», «(para salvar)».
+- **O que ficou como a edição dá.** As perguntas terminadas em ponto (§1,
+  §7); «Oh!… carne.» (§4); as orações justapostas por vírgula (§4); o
+  anacoluto «Olhai, pois, o vosso modelo… temeu ele» (§4); a repetição de §5
+  («a fim de atrair sobre nós…, para atrair para nós, digo,»); o plural «as
+  conserve» depois de «a colheita» (§6); «a todo o mundo que estão» (§8); a
+  frase longa de §9; a minúscula depois das aspas em §18.
+- **Erros da edição lidos pelo sentido.** «II» por «Il» (§1); «a passée» e
+  «surs» (§10); «Tel» por «Telle» (§10); «des jeunes» por «jeûnes» (§15);
+  «mentent» por «méritent» (§17); «celte» por «cette» (§18).
+- **Pontuação.** Saíram as vírgulas entre sujeito e verbo e as de «c’est…
+  que»; saiu a vírgula entre o adjunto antecipado e o verbo em §9 («Com que
+  piedade, meus irmãos, e com que respeito assistiríeis a ela?»); entrou a do
+  aposto em «os judeus, expulsos de Jerusalém» (§5). Regência em §5:
+  «contenta-se com esse pouco… isto é, com o jejum e com as outras boas
+  obras». Colocação do pronome: «Se Adão, meus irmãos, se perdeu» (§4); a
+  releitura do sermão inteiro não achou outra ênclise depois de palavra que
+  atrai o pronome.
+- **Vocabulário.** «Prêtres» do Antigo Testamento e dos ídolos →
+  «sacerdotes»; os da Igreja → «padres». «Bannières» → «bandeiras»;
+  «maison de ville» → «paço municipal»; «Vienne en Dauphiné» → «Viena do
+  Delfinado»; «Litanies» → «Ladainhas». «Vogues» fica no texto (§17), porque
+  a nota 10 define a palavra (as festas mundanas da região de Lyon).
+- **Notas.** Traduzidas; autores e o título «Bible de Carrières et
+  Ménochius» ficam como estão; referências no padrão brasileiro («Zc 8,19»,
+  «Js 6», «1Cr 13,5»); «(I REG., I-IV)» → «(1Rs 1-4)», 1Sm 1-4 nas Bíblias
+  de hoje; «tome» → «tomo»; «(Note du Vénérable.)» → «(Nota do Venerável.)»;
+  «(Note du Saint)» → «(Nota do Santo)».
+- **Segunda leitura e revisão.** Cinco mudanças na segunda leitura do
+  tradutor; uma delas (o «pois» posposto de §3) não tem o texto anterior
+  guardado e por isso não está na conferência, que registra as outras
+  quatro. A revisão acrescentou quatro: as duas do tratamento de §4, a
+  regência de §5 e «se perdeu».
+- **Avisos.** Frases a menos em §4, §11, §13, §18 e §19, todas pelas
+  interjeições juntadas à frase seguinte («Ai,», «Pois bem,») e, em §4, por
+  «M.F. !», que com o espaço da edição conta duas frases no francês. Nenhuma
+  frase omitida.

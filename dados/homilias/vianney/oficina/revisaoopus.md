@@ -21,11 +21,54 @@ seção 9).
 
 | Ciclo | Sermão | Situação |
 |---|---|---|
-| 1 | v27 | devolvido na revisão 1 (2026-12-21); aguardando a resposta do tradutor |
+| 1 | v27 | aprovado na revisão 2 e fechado (2026-12-21): `portugues/v27.txt`, `revisao-traducao/v27.json`, entrada no diário oficial; aguarda a avaliação do responsável |
+| 2 | v28 | preparado; começa só com a autorização do responsável |
 
 ## Próxima tarefa
 
-### Ciclo 1 — v27, «Sobre as Rogações, as Procissões, a Abstinência e as Quatro Têmporas»
+### Ciclo 2 — v28, «Para o dia da Ascensão»
+
+**Só comece quando o responsável disser que o ciclo 2 está autorizado.**
+
+- **Sermão:** tomo 2, ordem 6. Cerca de 6.500 palavras, 19 parágrafos e 1
+  nota (de 1883, do próprio Vianney).
+- **Tarefa no registro editorial:** 2-11, registrada pelo revisor no
+  fechamento.
+- **Entregas:** as mesmas do ciclo 1 (`oficina/rascunhos/v28.txt`,
+  `oficina/especificacoes/v28.json` e a seção `## v28` no diário de
+  trabalho).
+
+**Lições do ciclo 1 (valem desde a primeira entrega):**
+
+1. **Citações copiadas do arquivo, nunca de memória.** Rode
+   `verificar-diario v28` antes de entregar; tem de dar 0.
+2. **Guarde o «antes» de cada mudança da segunda leitura** no momento em que
+   a fizer. Sem ele, a mudança não entra na conferência.
+3. **Exame de aviso só com a causa verificada.** Conte as frases dos dois
+   lados; não deduza.
+4. **«Erro da edição»** só para erro de impressão lido pelo sentido; o resto
+   é «como a edição dá».
+5. **Tratamento:** o «tu» depende de uma marca de singular no francês
+   (R-v27-01). Uma palavra que serve aos dois números («malheureux») não
+   basta; um plural («ingrats») devolve ao «vós».
+
+**Pontos que pedem atenção neste sermão:**
+
+1. **«mon ami» aparece 18 vezes.** Cada trecho em «tu» precisa de uma linha
+   no log com o começo e o fim, e a marca de singular que o justifica.
+2. **64 parênteses no francês.** Cada um tem a sua linha no log: palavra
+   suprida por 1883 ou parêntese do autor, e onde ficou no português.
+3. **Epígrafe em quatro linhas.** A tradução do francês ocupa duas linhas
+   («…vous est promise / dans le ciel.»). A quebra fica no ponto
+   correspondente, como em v26.
+4. **Nota 1, do próprio Vianney.** É uma frase do sermão, não uma
+   referência: traduz-se inteira, com «(Nota do Venerável.)».
+5. **Latim fora da epígrafe.** Há uma citação latina no corpo: fica letra por
+   letra, com a pontuação brasileira.
+
+## Ciclos concluídos
+
+### Ciclo 1 (concluído) — v27, «Sobre as Rogações, as Procissões, a Abstinência e as Quatro Têmporas»
 
 - **Sermão:** tomo 2, ordem 5. Cerca de 5.860 palavras, 19 parágrafos e 10
   notas (5 de 1883 e 5 de 1893).
@@ -275,3 +318,32 @@ citações.
    - `verificar-diario v27`;
    - os testes.
 3. Faça commit e push. Pare.
+
+### Revisão 2 (v27) — 2026-12-21
+
+**Veredito: APROVADO PARA FECHAMENTO.**
+
+- **Texto:** só mudaram as três correções pedidas (R-v27-01 a R-v27-03),
+  conferidas no diff. A releitura das ênclises não achou outro caso.
+- **Documentação:** os dez itens foram aplicados, cada um com o antes e o
+  depois. As 40 citações foram corrigidas, com o histórico na resposta.
+- **R-v27-06:** a mudança C-03 ficou fora da especificação, porque o texto
+  anterior não foi guardado. O tradutor registrou a limitação em vez de
+  reconstruir o texto, e isso está certo. A entrada do diário oficial diz
+  o mesmo.
+- **Verificações:**
+  - `medir-rascunho`: 0 erros e 5 avisos examinados;
+  - `verificar-espec`: 0 problemas;
+  - `verificar-diario`: 0 citações fora dos textos;
+  - testes: 601, 0 falhas.
+
+**Fechamento (revisor, 2026-12-21):**
+
+- `oficina/rascunhos/v27.txt` passou, sem mudança, para `portugues/v27.txt`.
+- Conferência gravada em `revisao-traducao/v27.json` com
+  `traducao.py registrar`: 8 mudanças, 38 dúvidas, 5 avisos e 10 notas.
+- Entrada «## v27» no `DIARIO-DA-TRADUCAO.md`, feita a partir da seção F do
+  diário de trabalho, adaptada ao formato do diário oficial.
+- Registro editorial: tarefa 2-10 e v27 na lista dos traduzidos.
+- `oficina/especificacoes/v27.json` e a seção «## v27» do diário de
+  trabalho ficam como histórico.
