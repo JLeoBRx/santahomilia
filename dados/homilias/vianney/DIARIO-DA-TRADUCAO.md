@@ -796,3 +796,86 @@ Teodósio (§44).
   quatro de palavra francesa nas notas 13, 26, 27 e 29, que são a abreviatura
   de Ester, o latim de São Tiago e o título «Vie des Pères du désert». Nenhuma
   frase omitida.
+
+## v15 — Primeiro domingo da Quaresma, «Sobre as tentações»
+
+Tarefa 2-06, 21/12/2026. Conferência: `revisao-traducao/v15.json`. Cerca de
+7.000 palavras em 20 parágrafos e 17 notas (6, 7, 12 e 13 de 1883; as outras
+de 1893). Histórias longas: os dezoito mil demônios diante dos religiosos de
+São Francisco (§11), a carta de São Jerônimo do deserto (§12), São Macário e o
+demônio (§15) e o jovem solitário consolado pelo abade Apolo, segundo Cassiano
+(§16).
+
+- **Epígrafe.** O latim fica como está; a tradução: «Jesus foi conduzido ao
+  deserto pelo Espírito Santo para ali ser tentado pelo demônio.»; «(S.Matth.,
+  IV, 1)» → «(Mt 4,1)».
+- **Tratamento.** Os fiéis, em «vós». A frase com «mon ami» vai para «tu»
+  (§4, §11), e a explicação que segue volta a «vós»; em §14, o «Tant pis, mon
+  ami» fala ao velho pecador e fica em «tu» até a citação de São Gregório, que
+  volta a «vós». Em «tu», por falarem a uma só pessoa: o superior ao monge
+  tentado e o santo sacerdote ao jovem (§15, com os parênteses «(faze)» e
+  «(continua)»); a carta de São Jerônimo ao amigo (§12); o abade Apolo ao
+  jovem e ao velho solitário (§16), mesmo com o «mon père» que dá ao velho no
+  meio da repreensão. O «tu» do próprio francês fica (o demônio a São Macário).
+  O monge ao superior: «meu pai», como em v14; o jovem ao sacerdote: «meu
+  padre», como em v10. Deus e Cristo, em «vós» (§8, §9, §15, §16); «s’il vous
+  plaît» numa oração → «se vos apraz», como em v10 e v14.
+- **Parênteses de 1883**, em volta das palavras portuguesas correspondentes:
+  «que (para lá seja) conduzido» (§1); «(o tornou)», «de dar (a) volta ao
+  mundo» (§3); «(pratiqueis)» (§4); «(o) despreza», «(nós)», «(vezes)», «(o)
+  desejamos» (§6); «(de não)», «(o seu próximo)» (§8); «(nos)» (§9);
+  «(compreender)» (§12); «(adormeceu-nos)» (§13); «(para os cristãos)» (§14);
+  «(vencer)», «(faze)», «(continua)» (§15); «Esse pobre (jovem)» (o
+  substantivo suprido por 1883, «jeune (homme)»), «(tenho)», «(esse jovem)»,
+  «(procurar)», a frase «(o bom Deus deu-lhe a conhecer…)» e «(é)» (§16).
+- **O que ficou como a edição dá:**
+  - as aspas que não se fecham: a do demônio que fala aos outros (§11) e a do
+    demônio a São Macário (§15);
+  - «Santo Agostinho diz-nos: que devemos…» (§8), com os dois-pontos;
+  - «conheceis as nossas fraquezas livrai, se vos apraz,» (§16), sem sinal;
+  - a pergunta de Apolo sem ponto de interrogação («Sabes, meu pai, por
+    que…», §16) e a frase «instou-o tanto a dizer-lhe…» sem consequência;
+  - o fim truncado: «é a felicidade .....».
+- **Concordâncias e construções do francês** que o português não segue:
+  «solitude … insupportables» (solidão insuportável) e «la douleur et
+  l’amertume … me fait» (fazem-me), na carta de São Jerônimo (§12); ali mesmo,
+  «mon esprit brûle encore d’un feu impur mon corps» tem «brûler» transitivo:
+  «o meu espírito queima ainda com um fogo impuro o meu corpo».
+- **Pontuação.** Saíram as vírgulas entre o sujeito e o verbo («Saint Pierre,
+  nous dit», §15), entre o verbo e a interrogativa indireta (§4, §13) e as das
+  frases deslocadas com «c’est» (§14), como em v13. Entraram as que abrem
+  incisos marcados de um lado só (§4, §6, §13 «rindo», §17, §18, §20) e as do
+  gerúndio intercalado (§3, §15). «À peine … que» → «Mal …», sem o «que»
+  (§16), como em v10 e v13.
+- **Erros tipográficos do francês** traduzidos pelo sentido: «II se disait»
+  (§16) e «Voie les Confessions» (nota 10).
+- **Vocabulário.** «respect humain» → «respeito humano», como nos sermões
+  anteriores; «faire gras» → «comer carne» (nos dias proibidos); «se plaindre
+  aussi gros qu’il est» → «queixar-se com todas as forças»; «teneur de bal» →
+  «dono de baile»; «cabaretier» → «taberneiro»; «battue» → «caçada»; «crapule»
+  → «devassidão»; «colonne de cabaret» → «pilar de taberna»; «fille de vanité»
+  → «moça vaidosa»; «nattes» → «esteiras»; «tout de même» → «mesmo assim».
+  Nomes: São Filipe Néri, São Francisco de Assis, São Jerônimo, São Gregório,
+  Orígenes, Santa Maria Egipcíaca, São Macário, Santo Antônio, Cassiano, o
+  abade Apolo, São Bernardo, São Martiniano, São Tomás de Aquino, São Bento.
+  Em §16, «un petit nègre hideux», imagem das fontes antigas, vai à letra:
+  «um pequeno negro horrendo».
+- **Notas.**
+  - Notas 6 e 7 (de 1883): repetem a frase do sermão (§4), na mesma tradução,
+    e explicam-na: a missa é de preceito e os outros ofícios de conselho; o
+    amor aos inimigos não proíbe preferências de parentesco e amizade.
+  - Nota 5: «Lc 6,26», como a edição dá; a frase do espírito impuro que volta
+    com outros está em Lc 11,26 (e Mt 12,45).
+  - Nota 9: o título «Vie des Pères des déserts» fica em francês. Nota 10:
+    «Ver as Confissões do santo doutor», com o título português corrente. Nota
+    11: «Epist. 22a ad Eustochium», em latim; é a carta a Eustóquio, embora o
+    sermão fale de «um dos seus amigos».
+  - As outras: Gn 3,1; «Ibid., 4,8»; Jó 1,7; Lc 8,2; Mt 26,33; 1Pd 5,8; Mt
+    26,41; Mt 4; 2Tm 4,8; nas notas 15 e 16, os santos que o sermão não nomeia
+    (São Bento e São Francisco de Assis; São Macário de Alexandria).
+- **Segunda leitura.** Três mudanças: «Estamos em sofrimentos?» (§6),
+  «condenada mesmo assim» (§12, «tout de même») e «chamando-o de infame, de
+  desgraçado» (§16).
+- **Avisos.** Um de frases a menos (§8), dos três «Hélas !» juntados à frase
+  seguinte; um de razão de palavras (§7), conferido; e um de palavra francesa
+  na nota 9, que é o título «Vie des Pères des déserts». Nenhuma frase omitida.
