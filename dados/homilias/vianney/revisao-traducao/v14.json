@@ -1,0 +1,1077 @@
+{
+ "_leia": "Conferência da tradução de um sermão (Etapa 2): a segunda leitura com o francês, as mudanças que ela fez, as dúvidas de tradução e o exame de cada aviso da verificação automática (traducao.py). Os hashes amarram o registro aos dois textos: se um mudar, a conferência tem de ser refeita.",
+ "sermao": "v14",
+ "tarefa": "2-05",
+ "data": "2026-12-21",
+ "original": "frances/v14.txt",
+ "traducao": "portugues/v14.txt",
+ "sha256_original": "6ac331f031a89ca77e1c6c78ff2902a9f49d7c36977ced184d1acf0230712a44",
+ "sha256_traducao": "d556673d88e5508f45c7d959fcbd09e306b0a2463318796d6f2431ab8e64ab13",
+ "como": "Tradução e segunda leitura do projeto (inteligência artificial), parágrafo a parágrafo, ao lado do francês; verificação automática com traducao.py. Não substitui revisão humana independente.",
+ "paragrafos_conferidos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45
+ ],
+ "notas_conferidas": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29
+ ],
+ "mudancas_na_segunda_leitura": [
+  {
+   "bloco": "paragrafo 11",
+   "antes": "vós sobretudo que talvez concebestes o desígnio",
+   "depois": "vós sobretudo que talvez tenhais concebido o desígnio",
+   "motivo": "«vous surtout qui peut-être avez conçu»: com «talvez» antes do verbo, o português pede o subjuntivo; a primeira redação tinha o indicativo."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "recebei, por favor, as nossas lágrimas",
+   "depois": "recebei, se vos apraz, as nossas lágrimas",
+   "motivo": "«recevez, s’il vous plaît, nos larmes»: numa oração a Deus, «se vos apraz», como em v10 («Ó meu Deus, dai-nos, se vos apraz, esse horror»)."
+  },
+  {
+   "bloco": "nota 27 1893",
+   "antes": "Vie des Pères du désert. T. V, p. 208.",
+   "depois": "Vie des Pères du désert. T. V p. 208.",
+   "motivo": "«T. V p.208.»: a vírgula depois do tomo não está no francês; só se acertou o espaço de «p. 208»."
+  },
+  {
+   "bloco": "nota 29 1893",
+   "antes": "T. I, cap. XV, São Pafnúcio.",
+   "depois": "T. I, cap. XV, Saint Paphnuce.",
+   "motivo": "«Saint Paphnuce» é o título do capítulo do livro citado; os títulos das notas não se traduzem (TRADUCAO.md). «chap.» → «cap.», como em v13."
+  }
+ ],
+ "duvidas_de_traducao": [
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Saint Pierre, pour les consoler, leur dit : “ M.F. ; ne désespérez pas ;",
+   "traducao": "São Pedro, para os consolar, disse-lhes: “Meus irmãos; não desespereis;",
+   "nota": "O ponto e vírgula depois do vocativo é do francês e fica, porque o português o admite. São Pedro fala aos judeus em «vós»."
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "I. – Nous disons, M.F. ; qu’il n’y a rien qui nous console plus",
+   "traducao": "I. – Dizemos, meus irmãos, que não há nada que nos console mais",
+   "nota": "Aqui o ponto e vírgula separa o verbo do complemento («Nous disons … qu’il»), o que o português não admite: fica a vírgula que fecha o vocativo."
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "ces incrédules et ces libertins du dernier siècle",
+   "traducao": "esses incrédulos e esses libertinos do século passado",
+   "nota": "«dernier siècle»: o século anterior ao do pregador (o XVIII, de Voltaire, D’Alembert, Diderot e Rousseau, que o parágrafo nomeia); «último século» seria ambíguo."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "ils seraient lapidés et delà tomberaient en enfer",
+   "traducao": "seriam apedrejados e dali cairiam no inferno",
+   "nota": "«delà» por «de là» no francês: traduzido pelo sentido."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "if y avait des pénitents qui se condamnaient",
+   "traducao": "havia penitentes que se condenavam",
+   "nota": "«if» por «il» no francês: traduzido pelo sentido. No mesmo parágrafo, «si vous n’êtes pas encore endurci» vai para o plural («endurecidos»), porque o «vous» é o dos fiéis; e «comme ils ont tué, nos pauvres âmes» perde a vírgula entre o verbo e o complemento."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "“ Que pensez-vous de vous-même à présent que vous allez mourir ? … “ Retirez-vous de moi, maudit ; allez au feu éternel. ”",
+   "traducao": "“Que pensas de ti mesmo agora que vais morrer? … “Retira-te de mim, maldito; vai para o fogo eterno.”",
+   "nota": "Os religiosos falam a um só moribundo, e Cristo fala a um só condenado: «tu», pelo critério do «vous» dirigido a uma pessoa. Os penitentes que se censuram já estão em «tu» no francês («si tu as si peu de courage»). Entre si, os religiosos dizem «meus irmãos» e «Credes». As aspas que se abrem neste parágrafo só se fecham no fim de §12, como no francês."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "Eh bien ! mon frère, me dit-il, vous avez vu les travaux et les combats de nos généreux soldats.",
+   "traducao": "Pois bem, meu irmão, disse-me ele, viste os trabalhos e os combates dos nossos generosos soldados.",
+   "nota": "O superior fala ao jovem São João Clímaco: «tu»."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "voilà, M, F., ce qu’ont fait ceux qui ont compris",
+   "traducao": "eis, meus irmãos, o que fizeram aqueles que compreenderam",
+   "nota": "«M, F.» com vírgula por «M.F.» no francês: «meus irmãos» como os outros. Por isso a ferramenta conta 4 «M.F.» e 5 «meus irmãos»."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "Le mari qui s’en aperçut fut très content",
+   "traducao": "O marido, que o percebeu, ficou muito contente",
+   "nota": "A relativa é explicativa (há um só marido): o português pede as duas vírgulas, que o francês não tem."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "tandis que tu les a jetés en enfer en y tombant toi-même",
+   "traducao": "ao passo que os lançaste no inferno caindo nele tu mesmo",
+   "nota": "«tu les a» por «tu les as» no francês: traduzido pelo sentido. O pregador apostrofa o pai em «tu», como no francês."
+  },
+  {
+   "bloco": "paragrafo 20",
+   "frances": "lorsque le Seigneur, commanda à Gédéon … Vous avez encore trop de soldats ; faites une petite revue",
+   "traducao": "quando o Senhor mandou Gedeão … Tens ainda soldados demais; faze uma pequena revista",
+   "nota": "A vírgula entre o sujeito e o verbo («le Seigneur, commanda») sai. Deus fala só a Gedeão: «tu»."
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "“ Le Seigneur a écouté votre prière … ” … “ Mon ami, vous ne pouviez pas cracher dans un endroit plus vil … ” … ce bon Père",
+   "traducao": "“O Senhor ouviu a tua oração …” … “Meu amigo, não podias escarrar num lugar mais vil …” … esse bom Padre",
+   "nota": "O anjo fala só a Daniel e o jesuíta fala ao companheiro com «Mon ami»: «tu» nos dois casos, como em v10 («meu amigo» → «tu»). «ce bon Père» é título de religioso: «esse bom Padre». A nota 20 dá os nomes (São Francisco de Borja e o padre Bustamance)."
+  },
+  {
+   "bloco": "paragrafo 26",
+   "frances": "Nous lisons dans là vie de saint François de Borgia",
+   "traducao": "Lemos na vida de São Francisco de Borja",
+   "nota": "«là» por «la» no francês: traduzido pelo sentido."
+  },
+  {
+   "bloco": "paragrafo 29",
+   "frances": "de dire de mauvaises raisons, de mauvaises chansons, des médisances et des calomnies contre le prochain ; de même, ne pas dire des jurements",
+   "traducao": "a dizer más razões, más canções, maledicências e calúnias contra o próximo; do mesmo modo, não dizer pragas",
+   "nota": "«mauvaises raisons» → «más razões», como em v12; «jurements» → «pragas»."
+  },
+  {
+   "bloco": "paragrafo 35",
+   "frances": "“ Ah ! mon père, quel bonheur pour moi ! … adieu, mon père, je vous remercie de m’avoir encouragé",
+   "traducao": "“Ah! meu pai, que felicidade para mim! … adeus, meu pai, agradeço-lhe ter-me animado",
+   "nota": "O jovem monge fala ao seu superior com deferência («mon père»): «o senhor» («agradeço-lhe»), pelo critério de TRADUCAO.md. O vocativo de monge para o abade fica «meu pai», como na tradição dos Padres do deserto; «meu padre» (v10, v13) ficou para o confessor e para o missionário. Taís diz também «Meu pai» a São Pafnúcio (§40)."
+  },
+  {
+   "bloco": "paragrafo 36",
+   "frances": "ceux qui avaient le bonheur de, la pratiquer, a fait encore nous ses efforts pour entraîner les autres",
+   "traducao": "aqueles que tinham a felicidade de a praticar, fez ainda todos os seus esforços para arrastar os outros",
+   "nota": "Dois erros do francês traduzidos pelo sentido: a vírgula de «de, la pratiquer» e «nous ses efforts» por «tous ses efforts»."
+  },
+  {
+   "bloco": "paragrafo 37",
+   "frances": "une des plus fameuses courtisanes que la terre ait portées cependant elle était chrétienne",
+   "traducao": "uma das mais famosas cortesãs que a terra carregou contudo era cristã",
+   "nota": "Falta pontuação antes de «cependant» no francês; fica como está, sem acrescentar sinal. «courtisane» → «cortesã»; «comédienne» → «comediante»; Thaïs → «Taís»."
+  },
+  {
+   "bloco": "paragrafo 39",
+   "frances": "“ Eh quoi ! lui dit la courtisane, soyez sûr que personne ne viendra : mais si vous craignez la présence de Dieu … ” … “ Vous n’êtes pas digne de prononcer le nom de Dieu",
+   "traducao": "“Como, disse-lhe a cortesã, fica certo de que ninguém virá: mas se temes a presença de Deus …” … “Não és digna de pronunciar o nome de Deus",
+   "nota": "Taís e São Pafnúcio falam um ao outro em «vous», sem marca de deferência: «tu» nos dois sentidos, pelo critério do «vous» dirigido a uma pessoa. A resposta do santo em §40 («vous avez gagné») segue em «tu» («ganhaste»). «Eh quoi !» → «Como,», como em v06, v07, v10 e v11. A oração que o santo ensina é dirigida a Deus: «Ó vós que me criastes, tende piedade de mim»."
+  },
+  {
+   "bloco": "paragrafo 39",
+   "frances": "le priant en grâce d’avoir pitié d’elle, de de-mander miséricorde pour elle",
+   "traducao": "pedindo-lhe por piedade que tivesse compaixão dela, que pedisse misericórdia por ela",
+   "nota": "«en grâce» → «por piedade», como em v11; «avoir pitié» → «ter compaixão», para não repetir «piedade». «de-mander», com hífen no meio da palavra, é erro do francês. As aspas do fim do parágrafo («“ O vous qui m’avez créée … ”.») ficam como no francês, sem a aspa que fecharia a fala do santo."
+  },
+  {
+   "bloco": "paragrafo 40",
+   "frances": "quand saint Paphnuce alla consulter saint Antoine … qui était saint Paul le Simple … C’est précisément, lui répondit saint Paphnuce, pour cela que vous avez gagné le cœur de Dieu",
+   "traducao": "quando São Pafnúcio foi consultar Santo Antônio … que era São Paulo, o Simples … Foi precisamente, respondeu-lhe São Pafnúcio, por isso que ganhaste o coração de Deus",
+   "nota": "O nome fica «Santo Antônio», como «um Santo Antônio» em v13; trata-se do eremita do deserto, chamado também Santo Antão. A resposta de São Pafnúcio não tem aspas no francês e fica sem elas."
+  },
+  {
+   "bloco": "paragrafo 44",
+   "frances": "Ayant péché plutôt par surprise que par malice, saint Ambroise lui écrivit",
+   "traducao": "Tendo ele pecado mais por surpresa do que por malícia, Santo Ambrósio escreveu-lhe",
+   "nota": "No francês, o particípio inicial não tem o sujeito da oração (quem pecou foi o imperador, não Santo Ambrósio): «Tendo ele pecado» evita o equívoco. «II est vrai» e «II conserva» têm «II» (dois i maiúsculos) por «Il» no francês: traduzidos pelo sentido."
+  },
+  {
+   "bloco": "paragrafo 44",
+   "frances": "“ Arrêtez, empereur, vous êtes indigne d’entrer dans la maison du Seigneur ” … “ Eh bien! lui dit saint Ambroise, puisque vous l’avez imité dans son péché, suivez-le dans sa pénitence. ”",
+   "traducao": "“Detém-te, imperador, és indigno de entrar na casa do Senhor” … “Pois bem, disse-lhe Santo Ambrósio, já que o imitaste no seu pecado, segue-o na sua penitência.”",
+   "nota": "Santo Ambrósio fala ao imperador como bispo que o repreende, sem marca de deferência: «tu», também na carta («que vinhas à igreja», «que te proibisse de entrar»). «Eh bien!» → «Pois bem,»."
+  },
+  {
+   "bloco": "paragrafo 45",
+   "frances": "espérant toujours que nous, le quitterions",
+   "traducao": "esperando sempre que o deixaríamos",
+   "nota": "A vírgula entre o sujeito e o verbo («nous, le quitterions») sai."
+  },
+  {
+   "bloco": "nota 6 1893",
+   "frances": "Genua mea infirmata sunt a jejunio. PS. CVIII, 24.",
+   "traducao": "Genua mea infirmata sunt a jejunio. Sl 108,24.",
+   "nota": "O latim fica. Numeração da Vulgata: hoje Sl 109,24. Na nota 7, Sl 101,10 é hoje Sl 102,10; Sl 6,7 não muda."
+  },
+  {
+   "bloco": "nota 12 1893",
+   "frances": "i Reg. xv, 23.",
+   "traducao": "1Rs 15,23.",
+   "nota": "Numeração da Vulgata, como «2Rs» em v08 e «3Rs» em v10: o «primeiro dos Reis» da Vulgata é hoje 1Sm 15,23."
+  },
+  {
+   "bloco": "nota 15 1893",
+   "frances": "Dan. xii, 61.",
+   "traducao": "Dn 12,61.",
+   "nota": "A referência fica como a edição a dá. O capítulo 12 de Daniel não chega ao versículo 61; a história de Susana está no capítulo 13 da Vulgata."
+  },
+  {
+   "bloco": "nota 16 1893",
+   "frances": "L’Echelle Sainte, cinquième degré.",
+   "traducao": "L’Echelle Sainte, quinto degrau.",
+   "nota": "O título fica em francês; «cinquième degré» → «quinto degrau»."
+  },
+  {
+   "bloco": "nota 21 1893",
+   "frances": "Catapotia dentibus eadem de caussa mandere solitus : “ Il avait coutume de mâcher des pilules avec les dents, par mortification. ” Vita S. Franc. Borgiæ, CAP. XV. ACT. SS. T. V OCT., P. 286.",
+   "traducao": "Catapotia dentibus eadem de caussa mandere solitus: “Tinha o costume de mastigar pílulas com os dentes, por mortificação.” Vita S. Franc. Borgiæ, CAP. XV. ACT. SS. T. V OCT., P. 286.",
+   "nota": "O latim e a referência às Acta Sanctorum ficam; só a tradução francesa do latim passa ao português."
+  }
+ ],
+ "avisos_examinados": {
+  "nota 13 1893: francês": {
+   "aviso": "palavras francesas na tradução: est",
+   "exame": "«Est» é a abreviatura do livro de Ester («Est 7,9»), não a palavra francesa."
+  },
+  "nota 26 1893: francês": {
+   "aviso": "palavras francesas na tradução: est",
+   "exame": "«est» pertence à citação latina de São Tiago («hic perfectus est vir»), que fica em latim."
+  },
+  "nota 27 1893: francês": {
+   "aviso": "palavras francesas na tradução: des",
+   "exame": "«des» pertence ao título do livro citado («Vie des Pères du désert»), que não se traduz."
+  },
+  "nota 29 1893: francês": {
+   "aviso": "palavras francesas na tradução: des",
+   "exame": "«des» pertence ao título do livro citado («Vie des Pères du désert»), que não se traduz."
+  },
+  "paragrafo 10: frases": {
+   "aviso": "frases 13 no francês, 10 na tradução",
+   "exame": "Três «Hélas ! M.F.» → «Ai, meus irmãos,» juntados à frase seguinte. Nenhuma frase omitida."
+  },
+  "paragrafo 11: frases": {
+   "aviso": "frases 19 no francês, 17 na tradução",
+   "exame": "«Eh bien ! M.F.» → «Pois bem, meus irmãos,» e «Hélas ! répondaient» → «Ai, respondiam», juntados à frase seguinte. Nenhuma frase omitida."
+  },
+  "paragrafo 14: frases": {
+   "aviso": "frases 13 no francês, 10 na tradução",
+   "exame": "«Eh bien ! M.F.» e dois «Hélas !» → «Ai,» juntados à frase seguinte. Nenhuma frase omitida."
+  },
+  "paragrafo 14: meus irmãos": {
+   "aviso": "«M.F.» 4 no francês, «meus irmãos» 5 na tradução",
+   "exame": "O francês tem «M, F.» com vírgula, que a ferramenta não conta como «M.F.»: são 5 vocativos nos dois textos."
+  },
+  "paragrafo 17: frases": {
+   "aviso": "frases 14 no francês, 12 na tradução",
+   "exame": "«et, hélas ! sans s’en apercevoir» → «e, ai, sem o perceberem» e «Hélas ! leurs pauvres cœurs» → «Ai, os seus pobres corações», juntados à frase seguinte. Nenhuma frase omitida."
+  },
+  "paragrafo 1: frases": {
+   "aviso": "frases 20 no francês, 16 na tradução",
+   "exame": "«Hélas ! que ferons-nous» → «Ai, que faremos», «Hélas ! M.F., combien» → «Ai, meus irmãos, quantos» e «Eh bien ! M.F.» → «Pois bem, meus irmãos,», juntados à frase seguinte, e o «M.F. ;» com espaço, que a ferramenta conta como quebra no francês. Nenhuma frase omitida."
+  },
+  "paragrafo 20: razao": {
+   "aviso": "palavras 121 no francês, 102 na tradução (razão 0.84)",
+   "exame": "Razão 0,84: a fala de Deus a Gedeão em «tu» e as formas contraídas do português encurtam o texto. Conferido frase a frase; nada falta."
+  },
+  "paragrafo 23: razao": {
+   "aviso": "palavras 31 no francês, 24 na tradução (razão 0.77)",
+   "exame": "Razão 0,77 num parágrafo de 31 palavras: «combien y a-t-il de sortes» → «quantas espécies … há», «le voici» → «ei-lo». Nada falta."
+  },
+  "paragrafo 35: razao": {
+   "aviso": "palavras 140 no francês, 115 na tradução (razão 0.82)",
+   "exame": "Razão 0,82: as formas do português («dizendo-lhe», «agradeço-lhe ter-me animado», «quanto me foi possível») são mais curtas. Conferido frase a frase; nada falta."
+  },
+  "paragrafo 39: frases": {
+   "aviso": "frases 18 no francês, 15 na tradução",
+   "exame": "Dois «Eh quoi ! lui dit» → «Como, disse-lhe» juntados à frase seguinte, e o «”.» do fim, que a ferramenta conta duas vezes no francês. Nenhuma frase omitida."
+  },
+  "paragrafo 44: frases": {
+   "aviso": "frases 14 no francês, 12 na tradução",
+   "exame": "«Eh bien! lui dit saint Ambroise» e «Eh bien ! M.F.» → «Pois bem,» juntados à frase seguinte. Nenhuma frase omitida."
+  },
+  "paragrafo 5: razao": {
+   "aviso": "palavras 2 no francês, 3 na tradução (razão 1.50)",
+   "exame": "Parágrafo de duas palavras («Saint-Pierre...») contra três («São Pedro...»). Nada falta."
+  },
+  "paragrafo 6: frases": {
+   "aviso": "frases 20 no francês, 14 na tradução",
+   "exame": "Seis «Hélas !» → «Ai,» juntados à frase seguinte. Nenhuma frase omitida."
+  }
+ },
+ "medidas": [
+  {
+   "bloco": "paragrafo 1",
+   "palavras": [
+    461,
+    425
+   ],
+   "razao": 0.92,
+   "frases": [
+    20,
+    16
+   ],
+   "mf_irmaos": [
+    10,
+    10
+   ]
+  },
+  {
+   "bloco": "paragrafo 2",
+   "palavras": [
+    164,
+    159
+   ],
+   "razao": 0.97,
+   "frases": [
+    7,
+    6
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 3",
+   "palavras": [
+    162,
+    139
+   ],
+   "razao": 0.86,
+   "frases": [
+    5,
+    4
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 4",
+   "palavras": [
+    156,
+    154
+   ],
+   "razao": 0.99,
+   "frases": [
+    8,
+    8
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 5",
+   "palavras": [
+    2,
+    3
+   ],
+   "razao": 1.5,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 6",
+   "palavras": [
+    420,
+    397
+   ],
+   "razao": 0.95,
+   "frases": [
+    20,
+    14
+   ],
+   "mf_irmaos": [
+    10,
+    10
+   ]
+  },
+  {
+   "bloco": "paragrafo 7",
+   "palavras": [
+    174,
+    155
+   ],
+   "razao": 0.89,
+   "frases": [
+    7,
+    6
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 8",
+   "palavras": [
+    168,
+    161
+   ],
+   "razao": 0.96,
+   "frases": [
+    7,
+    7
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 9",
+   "palavras": [
+    40,
+    40
+   ],
+   "razao": 1.0,
+   "frases": [
+    2,
+    2
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 10",
+   "palavras": [
+    224,
+    216
+   ],
+   "razao": 0.96,
+   "frases": [
+    13,
+    10
+   ],
+   "mf_irmaos": [
+    4,
+    4
+   ]
+  },
+  {
+   "bloco": "paragrafo 11",
+   "palavras": [
+    608,
+    574
+   ],
+   "razao": 0.94,
+   "frases": [
+    19,
+    17
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 12",
+   "palavras": [
+    36,
+    32
+   ],
+   "razao": 0.89,
+   "frases": [
+    3,
+    3
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 13",
+   "palavras": [
+    86,
+    84
+   ],
+   "razao": 0.98,
+   "frases": [
+    5,
+    4
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 14",
+   "palavras": [
+    153,
+    148
+   ],
+   "razao": 0.97,
+   "frases": [
+    13,
+    10
+   ],
+   "mf_irmaos": [
+    4,
+    5
+   ]
+  },
+  {
+   "bloco": "paragrafo 15",
+   "palavras": [
+    23,
+    20
+   ],
+   "razao": 0.87,
+   "frases": [
+    2,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 16",
+   "palavras": [
+    137,
+    136
+   ],
+   "razao": 0.99,
+   "frases": [
+    6,
+    5
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 17",
+   "palavras": [
+    369,
+    343
+   ],
+   "razao": 0.93,
+   "frases": [
+    14,
+    12
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 18",
+   "palavras": [
+    217,
+    200
+   ],
+   "razao": 0.92,
+   "frases": [
+    8,
+    7
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 19",
+   "palavras": [
+    125,
+    121
+   ],
+   "razao": 0.97,
+   "frases": [
+    4,
+    3
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 20",
+   "palavras": [
+    121,
+    102
+   ],
+   "razao": 0.84,
+   "frases": [
+    6,
+    6
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 21",
+   "palavras": [
+    55,
+    52
+   ],
+   "razao": 0.95,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 22",
+   "palavras": [
+    288,
+    281
+   ],
+   "razao": 0.98,
+   "frases": [
+    8,
+    8
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 23",
+   "palavras": [
+    31,
+    24
+   ],
+   "razao": 0.77,
+   "frases": [
+    3,
+    3
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 24",
+   "palavras": [
+    71,
+    65
+   ],
+   "razao": 0.92,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 25",
+   "palavras": [
+    101,
+    92
+   ],
+   "razao": 0.91,
+   "frases": [
+    2,
+    2
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 26",
+   "palavras": [
+    75,
+    69
+   ],
+   "razao": 0.92,
+   "frases": [
+    2,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 27",
+   "palavras": [
+    55,
+    50
+   ],
+   "razao": 0.91,
+   "frases": [
+    2,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 28",
+   "palavras": [
+    146,
+    138
+   ],
+   "razao": 0.95,
+   "frases": [
+    4,
+    4
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 29",
+   "palavras": [
+    72,
+    64
+   ],
+   "razao": 0.89,
+   "frases": [
+    2,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 30",
+   "palavras": [
+    27,
+    23
+   ],
+   "razao": 0.85,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 31",
+   "palavras": [
+    233,
+    230
+   ],
+   "razao": 0.99,
+   "frases": [
+    8,
+    8
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 32",
+   "palavras": [
+    45,
+    43
+   ],
+   "razao": 0.96,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 33",
+   "palavras": [
+    204,
+    200
+   ],
+   "razao": 0.98,
+   "frases": [
+    8,
+    7
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 34",
+   "palavras": [
+    135,
+    125
+   ],
+   "razao": 0.93,
+   "frases": [
+    4,
+    4
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 35",
+   "palavras": [
+    140,
+    115
+   ],
+   "razao": 0.82,
+   "frases": [
+    7,
+    7
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 36",
+   "palavras": [
+    242,
+    240
+   ],
+   "razao": 0.99,
+   "frases": [
+    8,
+    7
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 37",
+   "palavras": [
+    227,
+    213
+   ],
+   "razao": 0.94,
+   "frases": [
+    7,
+    7
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 38",
+   "palavras": [
+    116,
+    113
+   ],
+   "razao": 0.97,
+   "frases": [
+    6,
+    6
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 39",
+   "palavras": [
+    447,
+    424
+   ],
+   "razao": 0.95,
+   "frases": [
+    18,
+    15
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 40",
+   "palavras": [
+    232,
+    224
+   ],
+   "razao": 0.97,
+   "frases": [
+    7,
+    7
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 41",
+   "palavras": [
+    145,
+    126
+   ],
+   "razao": 0.87,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 42",
+   "palavras": [
+    136,
+    118
+   ],
+   "razao": 0.87,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 43",
+   "palavras": [
+    262,
+    238
+   ],
+   "razao": 0.91,
+   "frases": [
+    7,
+    7
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 44",
+   "palavras": [
+    313,
+    298
+   ],
+   "razao": 0.95,
+   "frases": [
+    14,
+    12
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 45",
+   "palavras": [
+    175,
+    173
+   ],
+   "razao": 0.99,
+   "frases": [
+    9,
+    8
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  }
+ ]
+}

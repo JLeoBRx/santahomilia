@@ -701,3 +701,98 @@ oficial pelo Padre Bridaine (§3–§6) e a de Santa Pelágia (§10–§11).
   «…… !» com espaço, que a ferramenta conta em dobro no francês; e um de
   palavra francesa na nota 7, que é o título «Vie des Pères du désert».
   Nenhuma frase omitida.
+
+## v14 — Quarta-feira de Cinzas, «Sobre a penitência»
+
+Tarefa 2-05, 21/12/2026. Conferência: `revisao-traducao/v14.json`. Cerca de
+8.100 palavras em 45 parágrafos e 29 notas, todas de 1893. Três histórias
+longas: os penitentes do mosteiro que São João Clímaco visitou (§11–§13), a
+conversão de Santa Taís por São Pafnúcio (§37–§40) e a penitência do imperador
+Teodósio (§44).
+
+- **Inédito.** É o primeiro dos 8 inéditos traduzido: não está na edição de
+  1883, e o francês de partida foi conferido só com a transcrição de 1893
+  (decisão V1). A tradução leva a mesma ressalva (`@ressalva`), e o `@original`
+  diz isso em vez de «revisto pela edição de 1883», que a primeira redação do
+  cabeçalho copiava dos outros sermões. Os erros tipográficos abaixo são do
+  francês de partida.
+- **Epígrafe.** O latim fica como está («Penitemini»); a tradução: «Convertei-vos,
+  pois, e fazei penitência a fim de que os vossos pecados sejam apagados.», com
+  as vírgulas do «pois» intercalado; «(Actes des apôtres, III, 19.)» → «(At 3,19)».
+- **Tratamento.** Os fiéis, em «vós» («endurci» vai para o plural,
+  «endurecidos», §11). Em «tu», pelo critério do «vous» dirigido a uma pessoa:
+  Deus a Gedeão (§20); o anjo a Daniel e o jesuíta ao companheiro («Meu amigo»,
+  §22, como em v10); os religiosos ao irmão moribundo e Cristo ao condenado
+  («Retira-te de mim, maldito», §11); o superior a São João Clímaco (§13); Taís
+  e São Pafnúcio um ao outro (§39–§40); Santo Ambrósio ao imperador, na carta e
+  à porta da igreja (§44). Com deferência, «o senhor»: o jovem monge ao seu
+  superior («meu pai … agradeço-lhe», §35). O vocativo de monge para o abade
+  fica «meu pai», como na tradição dos Padres do deserto; «meu padre» ficou
+  para o confessor (v10) e para o missionário (v13). Deus, em «vós» («recebei,
+  se vos apraz», §11; «Ó vós que me criastes, tende piedade de mim», §39). O
+  «tu» do próprio francês fica: os penitentes que se censuram (§11), a
+  apóstrofe ao pai assassino (§18), Santo Hilarião à sua alma (§34).
+- **O que ficou como o francês dá:**
+  - o ponto e vírgula de São Pedro, «Meus irmãos; não desespereis» (§1);
+  - as aspas que se abrem em §11 e só se fecham no fim de §12;
+  - a citação de Santo Hilarião sem ponto final (§34);
+  - «que a terra carregou contudo era cristã» (§37), sem sinal antes de
+    «contudo»;
+  - as aspas do fim de §39 («… tende piedade de mim.”.»), sem a que fecharia a
+    fala do santo;
+  - a resposta de São Pafnúcio sem aspas (§40);
+  - «Dn 12,61» (nota 15), embora o capítulo 12 de Daniel não chegue ao
+    versículo 61 (a história de Susana está no capítulo 13 da Vulgata).
+- **Pontuação.** Saíram as vírgulas entre o sujeito e o verbo (§1, §3, §10,
+  §20, §22, §33, §45: «le Seigneur, commanda», «nous, le quitterions») e entre o
+  verbo e o objeto (§11, «comme ils ont tué, nos pauvres âmes»); o ponto e
+  vírgula de «Nous disons, M.F. ; qu’il» (§2) passa a vírgula, porque separa o
+  verbo do complemento. Entraram as que abrem ou fecham incisos marcados de um
+  lado só (§1, §10, §21), as do gerúndio intercalado (§11, «todos os
+  religiosos, estando junto do moribundo»), as da relativa explicativa («O
+  marido, que o percebeu,», §17) e as do «pois» da epígrafe.
+- **Erros tipográficos do francês** traduzidos pelo sentido: «delà» (§10),
+  «if y avait» (§11), «M, F.» (§14), «tu les a jetés» (§18), «là vie» (§26),
+  «de, la pratiquer» e «nous ses efforts» por «tous ses efforts» (§36),
+  «de-mander» (§39), «II est vrai» e «II conserva» (§44).
+- **Traduzido pelo sentido.** Em §44, «Ayant péché plutôt par surprise que par
+  malice, saint Ambroise lui écrivit»: o particípio não tem o sujeito da oração
+  (quem pecou foi o imperador) e fica «Tendo ele pecado…».
+- **Vocabulário.** «du dernier siècle» → «do século passado» (§8: o de
+  Voltaire, D’Alembert, Diderot e Rousseau); «mauvaises raisons» → «más
+  razões», como em v12; «jurements» → «pragas»; «courtisane» → «cortesã»;
+  «comédienne» → «comediante»; «cavalier» → «cavaleiro»; «monastère de filles»
+  → «mosteiro de religiosas»; «à la voirie» → «ao monturo»; «en grâce» → «por
+  piedade», como em v11; «Eh quoi !» → «Como,», como em v06, v07, v10 e v11;
+  «crainte de» → «com receio de»; «ce bon Père» → «esse bom Padre»; «1°» →
+  «1º». Nomes: Antíoco, Amã, Mardoqueu, Baltasar, Susana, Gedeão, os
+  madianitas, São João Clímaco, São Francisco de Borja, Isabel, Caná, Santa
+  Taís, São Pafnúcio, São Paulo, o Simples, Teodósio, Santo Ambrósio. «saint
+  Antoine» (§40) fica «Santo Antônio», como em v13; é o eremita do deserto,
+  chamado também Santo Antão.
+- **Notas** (todas de 1893). Nota 1: «Este sermão é inédito.» Nota 8: a palavra
+  «São Pedro» que o Santo deixou na margem (§5 é só «São Pedro...»), traduzida
+  por inteiro. Nota 20: os dois missionários são São Francisco de Borja e o
+  padre Bustamance. Nota 21: o latim e a referência às Acta Sanctorum ficam;
+  só passa ao português a tradução francesa do latim. Os títulos «L’Echelle
+  Sainte» («cinquième degré» → «quinto degrau») e «Vie des Pères du désert»
+  (com «cap.» por «chap.», como em v13, e o capítulo «Saint Paphnuce») ficam
+  em francês. Referências na forma brasileira e na numeração da Vulgata: Mc
+  2,16; Jo 3,5; Lc 13,3-5; Gn 3,17; 5,5; Sl 108,24 (hoje 109,24), com o latim;
+  Sl 101,10 (hoje 102,10); 6,7; Jr 17,17; 2Mc 9,12; 1Rs 15,23 (hoje 1Sm
+  15,23, como «2Rs» em v08 e «3Rs» em v10); Est 7,9; Dn 5,23; Dn 12,61; Jz
+  7,6; Lc 9,23; Dn 9,3-22; Lc 1,34-38; «Ibid., 46»; «Ibid., 2,48»; Jo 2,3;
+  Tg 3,2, com o latim.
+- **Segunda leitura.** Quatro mudanças: «vós sobretudo que talvez tenhais
+  concebido» (§11, o subjuntivo que «talvez» pede); «recebei, se vos apraz»
+  (§11, numa oração a Deus, como em v10); e, nas notas 27 e 29, a vírgula que o
+  francês não tem («T. V p. 208») e o título do capítulo, «Saint Paphnuce», que
+  não se traduz.
+- **Avisos.** Oito de frases a menos (§§1, 6, 10, 11, 14, 17, 39, 44), todos de
+  «Hélas !», «Eh bien !» e «Eh quoi !» juntados à frase seguinte e de «M.F. ;»
+  e «”.» com espaço, que a ferramenta conta em dobro no francês; um de «meus
+  irmãos» a mais em §14, que é o «M, F.» que a ferramenta não reconhece;
+  quatro de razão de palavras (§5, §20, §23, §35), conferidos frase a frase; e
+  quatro de palavra francesa nas notas 13, 26, 27 e 29, que são a abreviatura
+  de Ester, o latim de São Tiago e o título «Vie des Pères du désert». Nenhuma
+  frase omitida.
