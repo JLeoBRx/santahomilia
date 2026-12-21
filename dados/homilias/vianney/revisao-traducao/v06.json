@@ -1,0 +1,447 @@
+{
+ "_leia": "Conferência da tradução de um sermão (Etapa 2): a segunda leitura com o francês, as mudanças que ela fez, as dúvidas de tradução e o exame de cada aviso da verificação automática (traducao.py). Os hashes amarram o registro aos dois textos: se um mudar, a conferência tem de ser refeita.",
+ "sermao": "v06",
+ "tarefa": "2-01 (piloto)",
+ "data": "2026-12-21",
+ "original": "frances/v06.txt",
+ "traducao": "portugues/v06.txt",
+ "sha256_original": "694e8d7761f3143f9872031524811cca68df6556de497956b6bb314435292a8a",
+ "sha256_traducao": "f2a2358cad39d68e11e9079cbe5f637c09f524d744f42989f79aad1dea09dc44",
+ "como": "Tradução e segunda leitura do projeto (inteligência artificial), parágrafo a parágrafo, ao lado do francês; verificação automática com traducao.py. Não substitui revisão humana independente.",
+ "paragrafos_conferidos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17
+ ],
+ "notas_conferidas": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25
+ ],
+ "mudancas_na_segunda_leitura": [
+  {
+   "bloco": "paragrafo 1",
+   "antes": "Mas, ai! como é ainda bem mais cruel",
+   "depois": "Mas, ai, como é ainda bem mais cruel",
+   "motivo": "«Mais, hélas ! que…»: «ai,» como nos outros «Hélas !» do sermão e de v05 (glossário)."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "estão desprovidas do amor de Deus; digamos melhor: as riquezas",
+   "depois": "estão desprovidas do amor de Deus: digamos melhor, as riquezas",
+   "motivo": "«sont dénuées d’amour de Dieu : disons mieux, les richesses»: a pontuação do francês fica onde estava."
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "é deitado sobre um punhado de palha, num pobre estábulo todo aberto.",
+   "depois": "é deitado sobre um punhado de palha e num pobre estábulo todo aberto.",
+   "motivo": "«sur une poignée de paille et dans une pauvre étable»: o «e» do francês restituído."
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "são para vós terríveis ameaças! Ai de vós!",
+   "depois": "são para vós terríveis ameaças. Ai de vós!",
+   "motivo": "«vous sont de terribles menaces. Malheur à vous !»: o francês fecha com ponto, não com exclamação."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "para a glória de seu Pai; ou então represento-me",
+   "depois": "para a glória de seu Pai, ou então represento-me",
+   "motivo": "«pour la gloire de son Père, ou bien je me représente»: vírgula do francês."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "Sejamos bons para com o nosso próximo; não nos deixar levar pela cólera contra ele, mas tratá-lo",
+   "depois": "Sejamos bons para com o nosso próximo, não nos deixar levar pela cólera contra ele; mas tratá-lo",
+   "motivo": "«Soyons bons envers notre prochain, ne point … contre lui ; mais le traiter»: a vírgula e o ponto e vírgula voltam aos lugares do francês."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "não devemos irritar-nos contra nós mesmos, mas humilhar-nos",
+   "depois": "não devemos irritar-nos contra nós mesmos; mas humilhar-nos",
+   "motivo": "«il ne faut pas nous emporter contre nous-même ; mais nous humilier»: ponto e vírgula do francês."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "os que têm o coração manso, porque possuirão a terra[^21]",
+   "depois": "os que têm o coração manso porque possuirão a terra[^21]",
+   "motivo": "«ceux qui ont le cœur doux parce qu’ils posséderont la terre»: o francês não tem vírgula antes de «parce que»."
+  }
+ ],
+ "duvidas_de_traducao": [
+  {
+   "bloco": "epigrafe",
+   "frances": "Evangelizo vobis / gaudium magnum ; natus est vobis hodie Salvator. Je viens vous apporter une heureuse / nouvelle ; c’est qu’il vous est né aujourd’hui un Sauveur. / (S. Luc, II, 11.)",
+   "traducao": "Evangelizo vobis / gaudium magnum ; natus est vobis hodie Salvator. / Venho trazer-vos uma feliz notícia: é que hoje vos nasceu um Salvador. / (Lc 2,11)",
+   "nota": "A edição continua o latim na segunda linha e emenda nela o começo da tradução francesa. Ficam as 4 linhas: o latim inteiro, letra por letra (com o espaço antes de «;», como em v05 o de «:»), nas duas primeiras; a tradução portuguesa inteira na terceira; a referência na quarta. A verificação (traducao.py e o teste) passou a reconhecer como latim a linha que reproduz letra por letra o começo da linha francesa logo depois da primeira."
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "Ah ! homme sensuel, gourmand, impudique, entrez dans ce réduit de misère, et vous verrez ce que fait un Dieu pour vous guérir",
+   "traducao": "Ah! homem sensual, guloso, impudico, entra neste reduto de miséria e verás o que faz um Deus para te curar",
+   "nota": "«vous» dirigido a uma só pessoa («homme sensuel»): «tu», pelo critério de tratamento (TRADUCAO.md). Logo depois, «Croyez-vous, M.F.» volta aos fiéis: «vós»."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Dorothée, je vous prie de me dire en confiance, comment vous vivez … – Monsieur, lui répondit-elle … mais je vous avoue",
+   "traducao": "Doroteia, peço-te que me digas em confiança como vives … – Senhor, respondeu-lhe ela … mas confesso ao senhor",
+   "nota": "O pároco trata Doroteia por «vous»: «tu», pelo mesmo critério (uma só pessoa). Doroteia diz «Monsieur» e «vous» ao pároco: «o senhor», para conservar a deferência que o francês marca com «Monsieur». A Deus, na oração dela («jamais je ne vous abandonnerai»), «vós»."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "crainte qu’on ne fasse plus attention à eux, et que l’on ne tourne toute l’estime de leur côté",
+   "traducao": "com medo de que já não se faça atenção a eles e de que toda a estima se volte para o lado dos outros",
+   "nota": "«leur côté» é ambíguo; pelo contexto («ils ne peuvent en souffrir d’autres»), refere-se aos outros, aqueles que os falsos sábios não suportam. Traduzido por «dos outros» para não inverter o sentido."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "ce glorieux cantique et cette heureuse soirée que Jésus-Christ passa avec ses apôtres",
+   "traducao": "aquele glorioso cântico e aquela feliz noite que Jesus Cristo passou com os seus apóstolos",
+   "nota": "«soirée» (o serão, a noite da Ceia) traduzido por «noite»."
+  },
+  {
+   "bloco": "nota 2",
+   "frances": "Voir la note de la page 89.",
+   "traducao": "Ver a nota da página 89.",
+   "nota": "Traduzida como está. Segundo o inventário das notas de 1893 (revisao-1883/inventario-notas-1893.json), a página é de uma edição impressa (não a de 1883 nem a do projeto) e a nota visada não foi identificada; a tradução não a identifica."
+  },
+  {
+   "bloco": "nota 7",
+   "frances": "Père le Jeune, t. XII, p. 210. (Note du Vén.)",
+   "traducao": "Padre Le Jeune, t. XII, p. 210. (Nota do Ven.)",
+   "nota": "«Père» traduzido por «Padre»; o nome do autor e a indicação de tomo e página ficam como estão; o parêntese de 1883 conservado."
+  },
+  {
+   "bloco": "nota 19",
+   "frances": "Jesus mei in ore, in aure melos, in corde jubilus. S. BERN. Serm. XV in Cant.",
+   "traducao": "Jesus mei in ore, in aure melos, in corde jubilus. S. BERN. Serm. XV in Cant.",
+   "nota": "Nota em latim, conservada como está, sem tradução (critério dos títulos e citações de Padres)."
+  },
+  {
+   "bloco": "nota 25",
+   "frances": "Sainte Rose de Lima. Pasteur apostolique, t. II, p. 38. (Note du Vén.)",
+   "traducao": "Santa Rosa de Lima. Pasteur apostolique, t. II, p. 38. (Nota do Ven.)",
+   "nota": "O título do livro («Pasteur apostolique») fica em francês; o parêntese de 1883 conservado."
+  }
+ ],
+ "avisos_examinados": {
+  "paragrafo 1: frases": {
+   "aviso": "frases 17 no francês, 15 na tradução",
+   "exame": "As 2 frases a menos vêm da contagem do francês: «nouvelle, M.F. !» conta duas vezes (o ponto da abreviatura e o «!»), e «Mais, hélas ! que…» → «Mas, ai, como…» junta a interjeição à frase. Nenhuma frase omitida."
+  },
+  "paragrafo 9: frases": {
+   "aviso": "frases 31 no francês, 28 na tradução",
+   "exame": "As 3 frases a menos são os três «Hélas !» que o português junta à frase seguinte: «Hélas ! que notre vie…» → «Ai, como a nossa vida…»; «Hélas ! vous le voyez» → «Ai, vós o vedes»; «Hélas ! comment vous comportez-vous» → «Ai, como vos comportais». Nenhuma frase omitida."
+  }
+ },
+ "medidas": [
+  {
+   "bloco": "paragrafo 1",
+   "palavras": [
+    387,
+    367
+   ],
+   "razao": 0.95,
+   "frases": [
+    17,
+    15
+   ],
+   "mf_irmaos": [
+    7,
+    7
+   ]
+  },
+  {
+   "bloco": "paragrafo 2",
+   "palavras": [
+    282,
+    279
+   ],
+   "razao": 0.99,
+   "frases": [
+    13,
+    12
+   ],
+   "mf_irmaos": [
+    5,
+    5
+   ]
+  },
+  {
+   "bloco": "paragrafo 3",
+   "palavras": [
+    218,
+    209
+   ],
+   "razao": 0.96,
+   "frases": [
+    15,
+    15
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 4",
+   "palavras": [
+    191,
+    187
+   ],
+   "razao": 0.98,
+   "frases": [
+    10,
+    10
+   ],
+   "mf_irmaos": [
+    5,
+    5
+   ]
+  },
+  {
+   "bloco": "paragrafo 5",
+   "palavras": [
+    346,
+    315
+   ],
+   "razao": 0.91,
+   "frases": [
+    18,
+    17
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 6",
+   "palavras": [
+    294,
+    280
+   ],
+   "razao": 0.95,
+   "frases": [
+    14,
+    14
+   ],
+   "mf_irmaos": [
+    5,
+    5
+   ]
+  },
+  {
+   "bloco": "paragrafo 7",
+   "palavras": [
+    125,
+    117
+   ],
+   "razao": 0.94,
+   "frases": [
+    6,
+    6
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 8",
+   "palavras": [
+    156,
+    145
+   ],
+   "razao": 0.93,
+   "frases": [
+    4,
+    4
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 9",
+   "palavras": [
+    370,
+    355
+   ],
+   "razao": 0.96,
+   "frases": [
+    31,
+    28
+   ],
+   "mf_irmaos": [
+    4,
+    4
+   ]
+  },
+  {
+   "bloco": "paragrafo 10",
+   "palavras": [
+    1539,
+    1392
+   ],
+   "razao": 0.9,
+   "frases": [
+    49,
+    48
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 11",
+   "palavras": [
+    87,
+    82
+   ],
+   "razao": 0.94,
+   "frases": [
+    8,
+    8
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 12",
+   "palavras": [
+    379,
+    372
+   ],
+   "razao": 0.98,
+   "frases": [
+    17,
+    17
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 13",
+   "palavras": [
+    68,
+    63
+   ],
+   "razao": 0.93,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 14",
+   "palavras": [
+    218,
+    207
+   ],
+   "razao": 0.95,
+   "frases": [
+    9,
+    9
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 15",
+   "palavras": [
+    191,
+    176
+   ],
+   "razao": 0.92,
+   "frases": [
+    7,
+    7
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 16",
+   "palavras": [
+    189,
+    176
+   ],
+   "razao": 0.93,
+   "frases": [
+    13,
+    13
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 17",
+   "palavras": [
+    32,
+    32
+   ],
+   "razao": 1.0,
+   "frases": [
+    2,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  }
+ ]
+}

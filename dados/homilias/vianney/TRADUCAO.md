@@ -39,7 +39,10 @@ para o piloto.
   «MATTH., XI, 29.» → «Mt 11,29.». Só muda a forma: capítulo e versículo ficam
   como a edição dá, mesmo quando a numeração é a da Vulgata.
 - **Epígrafe.** O latim fica como está na edição; a tradução vem do francês da
-  edição; a referência no padrão brasileiro.
+  edição; a referência no padrão brasileiro. Quando a edição continua o latim
+  numa segunda linha e emenda nela o começo da tradução francesa (v06), o número
+  de linhas fica o mesmo: o latim inteiro nas primeiras linhas, a tradução
+  portuguesa inteira na linha seguinte.
 - **Padres e outros autores** citados nas notas: o título latino ou francês
   fica como está (por exemplo, «In Nativ. Domini, Sermo V, I.»;
   «Manuel biblique»); traduz-se só o texto da nota.

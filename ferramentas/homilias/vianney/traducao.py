@@ -75,6 +75,20 @@ def chave(b):
     return '%s %s' % (b['tipo'], b['arg']) if b['arg'] else b['tipo']
 
 
+def latim_da_epigrafe(f, p):
+    """Índices das linhas latinas da epígrafe: a primeira e, logo em seguida, as que reproduzem letra por letra
+    o começo da linha francesa correspondente (a edição às vezes continua o latim numa segunda linha e emenda
+    nela o começo da tradução francesa, como em v06). A última linha (a referência) nunca é latim."""
+    if f['tipo'] != 'epigrafe' or len(f['linhas']) < 3:
+        return set()
+    lat = {0}
+    for i in range(1, len(f['linhas']) - 1):
+        a, b = p['linhas'][i].strip(), f['linhas'][i].strip()
+        if i - 1 in lat and a and (a == b or b.startswith(a + ' ')):
+            lat.add(i)
+    return lat
+
+
 def medir(cod):
     """Erros e avisos de um sermão; cada aviso tem uma chave estável («bloco: tipo»)."""
     fr_txt, pt_txt = ler(os.path.join(FR, cod + '.txt')), ler(os.path.join(PT, cod + '.txt'))
@@ -108,8 +122,13 @@ def medir(cod):
             erros.append('%s: chamadas de nota diferentes (%s / %s)' % (k, CHAMADA.findall(tf), CHAMADA.findall(tp)))
         if (tf.count('('), tf.count(')')) != (tp.count('('), tp.count(')')):
             erros.append('%s: parênteses diferentes (%d/%d no francês, %d/%d na tradução)' % (k, tf.count('('), tf.count(')'), tp.count('('), tp.count(')')))
-        # na epígrafe, a primeira linha é o latim, copiado como está na edição: fica fora das verificações do português
-        tp_pt = '\n'.join(p['linhas'][1:]) if f['tipo'] == 'epigrafe' and len(f['linhas']) >= 3 else tp
+        # na epígrafe, o latim é copiado como está na edição e fica fora das verificações do português
+        lat = latim_da_epigrafe(f, p)
+        if lat:
+            for i in range(1, len(f['linhas']) - 1):
+                if i not in lat and len(os.path.commonprefix([p['linhas'][i].strip(), f['linhas'][i].strip()])) >= 12:
+                    erros.append('%s: a linha %d começa como o latim da edição mas não o reproduz letra por letra' % (k, i + 1))
+        tp_pt = '\n'.join(l for i, l in enumerate(p['linhas']) if i not in lat)
         if MF.search(tp):
             erros.append('%s: «M.F.» na tradução' % k)
         m = ESPACO_FR.search(tp_pt)

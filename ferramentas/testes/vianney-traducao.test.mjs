@@ -81,7 +81,14 @@ describe('Vianney, Etapa 2: tradução portuguesa', () => {
         assert.deepEqual(chamadas(tp), chamadas(tf), `${k}: chamadas`);
         assert.deepEqual([conta(tp, '('), conta(tp, ')')], [conta(tf, '('), conta(tf, ')')], `${k}: parênteses`);
         assert.ok(!/\bM\.\s?F\./.test(tp), `${k}: «M.F.» na tradução`);
-        const portugues = latim ? p.linhas.slice(1).join('\n') : tp;
+        // linhas latinas: a primeira e as seguintes que reproduzem letra por letra o começo da linha francesa (v06)
+        const lat = new Set(latim ? [0] : []);
+        if (latim) for (let j = 1; j < f.linhas.length - 1; j++) {
+          const a = p.linhas[j].trim(), b = f.linhas[j].trim();
+          if (lat.has(j - 1) && a && (a === b || b.startsWith(a + ' '))) lat.add(j);
+          else { let n = 0; while (n < a.length && a[n] === b[n]) n++; assert.ok(n < 12, `${k}: a linha ${j + 1} começa como o latim mas não o reproduz`); }
+        }
+        const portugues = p.linhas.filter((_, j) => !lat.has(j)).join('\n');
         assert.ok(!/\s[!?;:](?!\S)|“\s|\s”/.test(portugues), `${k}: espaçamento francês`);
       });
     });
