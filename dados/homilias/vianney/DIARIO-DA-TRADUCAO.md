@@ -253,6 +253,26 @@ Tarefa 2-03, 21/12/2026. Conferência: `revisao-traducao/v07.json`.
 - **Avisos.** Cinco avisos de frases a menos (§§2, 3, 6, 21, 22), todos de «Eh
   bien !» → «Pois bem,» e «Hélas !» → «Ai,», mais a contagem dupla de «M.F. ?».
   Nenhuma frase omitida.
+- **Revisão das vírgulas (tarefa 2-03b, 21/12/2026).** 112 mudanças, só de
+  pontuação, registradas em `revisao_das_virgulas` na mesma conferência (a
+  segunda leitura continua registrada como estava). Os mesmos casos de v05 e
+  v06: vírgulas antes de «que» relativo que o francês não separa («Escutai o
+  Espírito Santo que nos diz», §18; «a voz do teu Deus que te persegue», §20),
+  vírgulas em volta de incisos que ele não tem («Dir-lhes-ei somente de
+  passagem que…», §9), vírgulas de 1883 antes de «e», «ou» e «nem» que tinham
+  caído, e dois-pontos no lugar de vírgulas da edição («tanto mais deplorável
+  quanto é mais comum, são as palavras livres», §13; «entre os trabalhadores,
+  são as impaciências», §15; «acaba de passar; mas em toda a nossa vida»,
+  §23, com o ponto e vírgula de 1883). Os dois «Eh quoi ! M.F.,» de §13
+  ficaram «Como, meus irmãos,», como em v06; isso fez surgir um sexto aviso,
+  de frases a menos em §13 (45 no francês, 42 na tradução), examinado e
+  registrado: nenhuma frase omitida. Em §4, a vírgula de 1883 no lugar do
+  ponto e vírgula trouxe de volta «sem o que» («sans quoi»), como em v08; é a
+  única palavra que mudou. Ficaram as vírgulas que o português exige (o
+  inciso «dir-me-eis» de §20 continua aberto e fechado, embora o francês só o
+  feche) e não entrou a que ele não admite («Il serait encore à souhaiter,
+  qu’avant…», §10, ficou «Seria ainda de desejar que antes de…»). Nas notas,
+  duas mudanças pelo mesmo critério (notas 4 e 6).
 
 ## v08 — Epifania
 

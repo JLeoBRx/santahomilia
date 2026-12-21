@@ -2772,14 +2772,15 @@
   },
   "etapa_2": {
    "nome": "Tradução portuguesa",
-   "estado": "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) entregue; tarefa atual 2-03b (revisão das vírgulas de v05, v06, v07); traduzidos e conferidos: v05, v06, v07, v08",
+   "estado": "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) entregue; revisão das vírgulas (2-03b) de v05, v06 e v07 entregue em 2026-12-21, à espera da avaliação do responsável; traduzidos e conferidos: v05, v06, v07, v08",
    "decidida_em": "2026-12-21",
    "decisao": "«Vejo que distribuir será um trabalho grande neste, diferente de Antônio. Então minha proposta é traduzir e depois estudarmos a distribuição.» A tradução vem antes da distribuição no calendário. No site, só o português, como os demais santos («não precisa ficar os dois idiomas no site não, apenas em português igual os demais. O uso do site é mais pessoal do que público.», 2026-12-21).",
    "base": "texto francês revisto pela edição de 1883 (Etapa 1); os 8 inéditos com a ressalva V1",
    "historico_do_estado": [
     "planejada: não iniciada; o plano de tarefas e os critérios de tradução dependem de autorização do responsável",
     "em andamento: iniciada em 2026-12-21 (tarefa 2-01, piloto: critérios e os dois sermões de Natal); traduzidos e conferidos: v05, v06",
-    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; tarefa atual 2-03 (v07, v08); traduzidos e conferidos: v05, v06, v07, v08"
+    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; tarefa atual 2-03 (v07, v08); traduzidos e conferidos: v05, v06, v07, v08",
+    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) entregue; tarefa atual 2-03b (revisão das vírgulas de v05, v06, v07); traduzidos e conferidos: v05, v06, v07, v08"
    ],
    "iniciada_em": "2026-12-21",
    "autorizacao": "«Pode merger sim, mas vamos seguir um caminho de traduziu um sermão, já faz um commit. Caso bate 100% aí a chance de perder algo fica mais reduzida. Podemos?» (responsável, 2026-12-21), em resposta à proposta da tarefa 2-01 (critérios e piloto de Natal) e do merge do PR #1.",
@@ -2823,7 +2824,13 @@
       "v06",
       "v07"
      ],
-     "autorizacao": "«Pode fazer sim» (responsável, 2026-12-21), em resposta à pergunta «Faço a revisão de vírgulas em v05, v06 e v07 antes de seguir para o próximo lote?», depois do relatório do lote 2-03, que mostrou vírgulas a mais em relação a 1883 nesses três sermões."
+     "autorizacao": "«Pode fazer sim» (responsável, 2026-12-21), em resposta à pergunta «Faço a revisão de vírgulas em v05, v06 e v07 antes de seguir para o próximo lote?», depois do relatório do lote 2-03, que mostrou vírgulas a mais em relação a 1883 nesses três sermões.",
+     "concluida_em": "2026-12-21",
+     "resultado": {
+      "v05": "130 mudanças de pontuação",
+      "v06": "92 mudanças de pontuação",
+      "v07": "112 mudanças de pontuação (uma delas devolve «sem o que» por «sans quoi»); um aviso novo de frases em §13, examinado"
+     }
     }
    ],
    "traduzidos": [

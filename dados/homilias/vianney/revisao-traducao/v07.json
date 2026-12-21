@@ -6,7 +6,7 @@
  "original": "frances/v07.txt",
  "traducao": "portugues/v07.txt",
  "sha256_original": "2f5d6ab8ea273d548af8fe27a3a10e18db62233a11c993deb4e130dcf46dca6a",
- "sha256_traducao": "2521db4c65b8ffe6165acc8158d1fec7c9ac53cb39460907102399b3237168cf",
+ "sha256_traducao": "f335630c3bf5d1ae01858da1820171fc1631a25c9b9bfa0ed79c5b34f8b2aad4",
  "como": "Tradução e segunda leitura do projeto (inteligência artificial), parágrafo a parágrafo, ao lado do francês; verificação automática com traducao.py. Não substitui revisão humana independente.",
  "paragrafos_conferidos": [
   1,
@@ -193,9 +193,1067 @@
   "paragrafo 6: frases": {
    "aviso": "frases 11 no francês, 9 na tradução",
    "exame": "Os dois «Eh bien !» («Eh bien ! voyez…», «Eh bien ! faites…») → «Pois bem, vede…», «Pois bem, fazei…». Nenhuma frase omitida."
+  },
+  "paragrafo 13: frases": {
+   "aviso": "frases 45 no francês, 42 na tradução",
+   "exame": "Os dois «Eh quoi ! M.F.,» → «Como, meus irmãos,» (critério das interjeições, revisão das vírgulas 2-03b, como em v06) e «hélas ! quelle sera donc» → «ai, qual será então»: interjeições juntadas à frase seguinte. Nenhuma frase omitida.",
+   "surgiu_na_revisao_das_virgulas": true
   }
  },
  "medidas": [
+  {
+   "bloco": "paragrafo 1",
+   "palavras": [
+    361,
+    333
+   ],
+   "razao": 0.92,
+   "frases": [
+    12,
+    12
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 2",
+   "palavras": [
+    335,
+    316
+   ],
+   "razao": 0.94,
+   "frases": [
+    16,
+    14
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 3",
+   "palavras": [
+    380,
+    357
+   ],
+   "razao": 0.94,
+   "frases": [
+    16,
+    14
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 4",
+   "palavras": [
+    320,
+    301
+   ],
+   "razao": 0.94,
+   "frases": [
+    8,
+    8
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 5",
+   "palavras": [
+    168,
+    154
+   ],
+   "razao": 0.92,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 6",
+   "palavras": [
+    188,
+    182
+   ],
+   "razao": 0.97,
+   "frases": [
+    11,
+    9
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 7",
+   "palavras": [
+    367,
+    346
+   ],
+   "razao": 0.94,
+   "frases": [
+    14,
+    14
+   ],
+   "mf_irmaos": [
+    5,
+    5
+   ]
+  },
+  {
+   "bloco": "paragrafo 8",
+   "palavras": [
+    258,
+    238
+   ],
+   "razao": 0.92,
+   "frases": [
+    17,
+    16
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 9",
+   "palavras": [
+    398,
+    361
+   ],
+   "razao": 0.91,
+   "frases": [
+    13,
+    13
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 10",
+   "palavras": [
+    379,
+    365
+   ],
+   "razao": 0.96,
+   "frases": [
+    13,
+    12
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 11",
+   "palavras": [
+    294,
+    266
+   ],
+   "razao": 0.9,
+   "frases": [
+    17,
+    16
+   ],
+   "mf_irmaos": [
+    5,
+    5
+   ]
+  },
+  {
+   "bloco": "paragrafo 12",
+   "palavras": [
+    321,
+    309
+   ],
+   "razao": 0.96,
+   "frases": [
+    15,
+    14
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 13",
+   "palavras": [
+    726,
+    685
+   ],
+   "razao": 0.94,
+   "frases": [
+    45,
+    42
+   ],
+   "mf_irmaos": [
+    6,
+    6
+   ]
+  },
+  {
+   "bloco": "paragrafo 14",
+   "palavras": [
+    68,
+    65
+   ],
+   "razao": 0.96,
+   "frases": [
+    3,
+    3
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 15",
+   "palavras": [
+    238,
+    222
+   ],
+   "razao": 0.93,
+   "frases": [
+    13,
+    12
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 16",
+   "palavras": [
+    395,
+    375
+   ],
+   "razao": 0.95,
+   "frases": [
+    11,
+    10
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 17",
+   "palavras": [
+    208,
+    206
+   ],
+   "razao": 0.99,
+   "frases": [
+    10,
+    9
+   ],
+   "mf_irmaos": [
+    4,
+    4
+   ]
+  },
+  {
+   "bloco": "paragrafo 18",
+   "palavras": [
+    372,
+    377
+   ],
+   "razao": 1.01,
+   "frases": [
+    17,
+    17
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 19",
+   "palavras": [
+    120,
+    122
+   ],
+   "razao": 1.02,
+   "frases": [
+    13,
+    13
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 20",
+   "palavras": [
+    313,
+    287
+   ],
+   "razao": 0.92,
+   "frases": [
+    19,
+    19
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 21",
+   "palavras": [
+    387,
+    359
+   ],
+   "razao": 0.93,
+   "frases": [
+    21,
+    18
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 22",
+   "palavras": [
+    238,
+    216
+   ],
+   "razao": 0.91,
+   "frases": [
+    16,
+    14
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 23",
+   "palavras": [
+    113,
+    109
+   ],
+   "razao": 0.96,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  }
+ ],
+ "revisao_das_virgulas": {
+  "tarefa": "2-03b",
+  "data": "2026-12-21",
+  "motivo": "A conferência de v08 mostrou que a primeira redação punha as vírgulas pelo hábito do português, contra o critério aprovado (a pontuação de 1883 fica sempre que o português a admite). Revisão só da pontuação, parágrafo a parágrafo, ao lado do francês; o texto não muda fora dela.",
+  "sha256_traducao_antes": "2521db4c65b8ffe6165acc8158d1fec7c9ac53cb39460907102399b3237168cf",
+  "mudancas": [
+   {
+    "bloco": "paragrafo 1",
+    "antes": "na sua vinha e, vindo buscar fruto nela, não o encontrou",
+    "depois": "na sua vinha, e vindo buscar fruto nela, não o encontrou",
+    "motivo": "«dans sa vigne, et venant pour y chercher du fruit, il n’en trouva point»: a vírgula de 1883 antes de «e», e sem a de depois."
+   },
+   {
+    "bloco": "paragrafo 1",
+    "antes": "Então dirigiu-se ao vinhateiro",
+    "depois": "Então, dirigiu-se ao vinhateiro",
+    "motivo": "«Alors, il s’adressa au vigneron»: a vírgula de 1883."
+   },
+   {
+    "bloco": "paragrafo 1",
+    "antes": "remorsos da consciência, que os devorarão",
+    "depois": "remorsos da consciência que os devorarão",
+    "motivo": "«les remords de la conscience qui les dévoreront»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 1",
+    "antes": "tão grande desgraça e aproveitemos essa misericórdia, que é infinita",
+    "depois": "tão grande desgraça, e aproveitemos essa misericórdia que é infinita",
+    "motivo": "«un si grand malheur, et profitons de cette miséricorde qui est infinie»: a vírgula de 1883 antes de «e», e sem a de antes de «que»."
+   },
+   {
+    "bloco": "paragrafo 2",
+    "antes": "as perseguições ou, enfim, as perdas de bens",
+    "depois": "as perseguições, ou enfim as perdas de bens",
+    "motivo": "«les persécutions, ou enfin les pertes de biens»: a pontuação de 1883."
+   },
+   {
+    "bloco": "paragrafo 2",
+    "antes": "quer forçar-nos, por tantos males, a não prender",
+    "depois": "quer forçar-nos por tantos males a não prender",
+    "motivo": "«il veut nous forcer par tant de maux à ne pas y attacher»: sem as vírgulas, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 2",
+    "antes": "tão vastos e tão extensos que nada de criado",
+    "depois": "tão vastos e tão extensos, que nada de criado",
+    "motivo": "«si vastes et si étendus, que plus rien de créé»: a vírgula de 1883."
+   },
+   {
+    "bloco": "paragrafo 3",
+    "antes": "servi-lo e, por esse meio, ganhar a vida eterna",
+    "depois": "servi-lo, e por esse meio ganhar a vida eterna",
+    "motivo": "«le servir, et par ce moyen gagner la vie éternelle»: a pontuação de 1883."
+   },
+   {
+    "bloco": "paragrafo 3",
+    "antes": "fomos criados, no meio de tantas misérias",
+    "depois": "fomos criados no meio de tantas misérias",
+    "motivo": "«nous sommes créés au milieu de tant de misères»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 3",
+    "antes": "que Jesus Cristo, pelos seus sofrimentos e pela sua morte, tornou meritórios",
+    "depois": "que Jesus Cristo pelos seus sofrimentos e pela sua morte tornou meritórios",
+    "motivo": "«que Jésus-Christ par ses souffrances et sa mort a rendu»: sem as vírgulas, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 3",
+    "antes": "de sorte que, para um bom cristão, não há",
+    "depois": "de sorte que para um bom cristão, não há",
+    "motivo": "«de sorte que pour un bon chrétien, il n’y a pas»: sem a vírgula depois de «que», como em 1883."
+   },
+   {
+    "bloco": "paragrafo 3",
+    "antes": "que não seja recompensado, se o fizermos por ele",
+    "depois": "que não seja recompensado se o fizermos por ele",
+    "motivo": "«qui ne soit récompensé si nous le faisons pour lui»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 3",
+    "antes": "Segui-me um instante e ides saber",
+    "depois": "Segui-me um instante, e ides saber",
+    "motivo": "«Suivez-moi un instant, et vous allez savoir»: a vírgula de 1883."
+   },
+   {
+    "bloco": "paragrafo 3",
+    "antes": "e acrescentarei que, em vez de tornar",
+    "depois": "e acrescentarei que em vez de tornar",
+    "motivo": "«et j’ajouterai qu’au lieu de rendre»: sem a vírgula depois de «que», como em 1883."
+   },
+   {
+    "bloco": "paragrafo 3",
+    "antes": "fazendo-as por Deus, ao contrário, elas só serão",
+    "depois": "fazendo-as por Deus, ao contrário elas só serão",
+    "motivo": "«en les faisant pour Dieu, au contraire elles n’en seront»: sem a vírgula depois de «ao contrário», como em 1883."
+   },
+   {
+    "bloco": "paragrafo 3",
+    "antes": "pensai logo em Deus e fazei depressa o sinal da cruz, dizendo-lhe",
+    "depois": "pensai logo em Deus, e fazei depressa o sinal da cruz dizendo-lhe",
+    "motivo": "«pensez aussitôt à Dieu, et faites vite le signe de la croix en lui disant»: a vírgula de 1883 antes de «e», e sem a de antes do gerúndio."
+   },
+   {
+    "bloco": "paragrafo 3",
+    "antes": "o meu coração, e, já que sois tão bom",
+    "depois": "o meu coração, e já que sois tão bom",
+    "motivo": "«mon cœur, et puisque vous êtes si bon»: sem a vírgula depois de «e», como em 1883."
+   },
+   {
+    "bloco": "paragrafo 3",
+    "antes": "caíram no inferno, que talvez fossem menos culpados",
+    "depois": "caíram no inferno, que, talvez, fossem menos culpados",
+    "motivo": "«sont tombés en enfer, qui, peut-être, étaient moins coupables»: as vírgulas de 1883 em volta de «talvez»."
+   },
+   {
+    "bloco": "paragrafo 4",
+    "antes": "as ações que eu fizer, em união com",
+    "depois": "as ações que eu fizer em união com",
+    "motivo": "«les actions que je ferai en union avec»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 4",
+    "antes": "ao bom Deus; sem isso, ficarão sem recompensa",
+    "depois": "ao bom Deus, sem o que ficarão sem recompensa",
+    "motivo": "«au bon Dieu, sans quoi elles seront sans récompense»: a vírgula de 1883 no lugar do ponto e vírgula; «sem isso,» volta a «sem o que», como em v08 («sans quoi»)."
+   },
+   {
+    "bloco": "paragrafo 4",
+    "antes": "não escutar o demônio, que vos tentará",
+    "depois": "não escutar o demônio que vos tentará",
+    "motivo": "«le démon qui vous tentera»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 4",
+    "antes": "de que vos esperam ou de que o vosso trabalho",
+    "depois": "de que vos esperam, ou de que o vosso trabalho",
+    "motivo": "«que l’on vous attend, ou que votre ouvrage presse»: a vírgula de 1883."
+   },
+   {
+    "bloco": "paragrafo 4",
+    "antes": "fixos em vós e que o vosso bom anjo",
+    "depois": "fixos em vós, e que o vosso bom anjo",
+    "motivo": "«sur vous, et que votre bon ange»: a vírgula de 1883."
+   },
+   {
+    "bloco": "paragrafo 4",
+    "antes": "escuteis ainda o demônio, que vos diz",
+    "depois": "escuteis ainda o demônio que vos diz",
+    "motivo": "«le démon qui vous dit»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 5",
+    "antes": "a fealdade do pecado, que nos separa de Deus, que nos torna escravos do demônio, lançando-nos",
+    "depois": "a fealdade do pecado que nos separa de Deus, que nos torna escravos do demônio lançando-nos",
+    "motivo": "«la laideur du péché qui nous sépare de Dieu, qui nous rend les esclaves du démon en nous jetant»: sem a vírgula antes do primeiro «que» e antes do gerúndio, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 6",
+    "antes": "de serem bons cristãos, que serão",
+    "depois": "de serem bons cristãos que serão",
+    "motivo": "«d’être de bons chrétiens qui feront»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 6",
+    "antes": "E, por aí, evitareis",
+    "depois": "E por aí, evitareis",
+    "motivo": "«Et par là, vous éviterez»: sem a vírgula depois de «E», como em 1883."
+   },
+   {
+    "bloco": "paragrafo 7",
+    "antes": "que não ousam, por estarem em companhia",
+    "depois": "que não ousam por estarem em companhia",
+    "motivo": "«qui n’osent pas à cause qu’ils sont en compagnie»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 7",
+    "antes": "ao bom Deus e renovai",
+    "depois": "ao bom Deus, e renovai",
+    "motivo": "«au bon Dieu, et renouvelez»: a vírgula de 1883."
+   },
+   {
+    "bloco": "paragrafo 7",
+    "antes": "aos seus mandamentos, que vos ordenam",
+    "depois": "aos seus mandamentos que vos ordenam",
+    "motivo": "«à ses commandements qui vous ordonnent»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 7",
+    "antes": "o céu, fazendo só o que fazemos; mas fazendo-o",
+    "depois": "o céu fazendo só o que fazemos; mas, fazendo-o",
+    "motivo": "«le ciel en ne faisant que ce que nous faisons ; mais, le faisant»: as vírgulas no lugar em que 1883 as põe."
+   },
+   {
+    "bloco": "paragrafo 7",
+    "antes": "de vos ir confessar, por duas razões",
+    "depois": "de vos ir confessar por duas razões",
+    "motivo": "«d’aller vous confesser pour deux raisons»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 7",
+    "antes": "A primeira é que, se viésseis",
+    "depois": "A primeira, é que, se viésseis",
+    "motivo": "«La première, c’est que, si vous veniez»: a vírgula de 1883 antes de «é que»."
+   },
+   {
+    "bloco": "paragrafo 7",
+    "antes": "do vosso Deus, que vos ama tanto",
+    "depois": "do vosso Deus que vos ama tanto",
+    "motivo": "«de votre Dieu qui vous aime tant»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 8",
+    "antes": "como um leão, para nos devorar",
+    "depois": "como um leão para nos devorar",
+    "motivo": "«comme un lion pour nous dévorer»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 8",
+    "antes": "meus irmãos, que, enquanto estiverdes sobre a terra, tereis",
+    "depois": "meus irmãos, que enquanto estiverdes sobre a terra, tereis",
+    "motivo": "«M.F., que tant que vous serez sur la terre, vous aurez»: sem a vírgula depois de «que», como em 1883."
+   },
+   {
+    "bloco": "paragrafo 8",
+    "antes": "Recorrer depressa a Deus, dizendo-lhe",
+    "depois": "Recorrer depressa a Deus dizendo-lhe",
+    "motivo": "«Vite avoir recours à Dieu en lui disant»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 8",
+    "antes": "Na hora da morte, quereria eu",
+    "depois": "Na hora da morte quereria eu",
+    "motivo": "«A l’heure de la mort voudrais-je»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 9",
+    "antes": "quinze e dezesseis anos e que não sabem",
+    "depois": "quinze e dezesseis anos, e que não sabem",
+    "motivo": "«quinze et seize ans, et qui ne savent pas»: a vírgula de 1883."
+   },
+   {
+    "bloco": "paragrafo 9",
+    "antes": "aos nossos filhos, quando nós não o sabíamos",
+    "depois": "aos nossos filhos quando nós não o sabíamos",
+    "motivo": "«à nos enfants quand nous ne le savions pas»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 9",
+    "antes": "que, se o bom Deus vos desse filhos",
+    "depois": "que se o bom Deus vos desse filhos",
+    "motivo": "«que si le bon Dieu vous donnait des enfants»: sem a vírgula depois de «que», como em 1883."
+   },
+   {
+    "bloco": "paragrafo 9",
+    "antes": "te perdesse, sem perder outros",
+    "depois": "te perdesse sem perder outros",
+    "motivo": "«vous perdît sans en perdre d’autres»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 9",
+    "antes": "o que deveis saber e, por conseguinte, a vossos filhos",
+    "depois": "o que deveis saber, e por conseguinte a vossos filhos",
+    "motivo": "«ce que vous devez savoir, et par conséquent à vos enfants»: a pontuação de 1883."
+   },
+   {
+    "bloco": "paragrafo 9",
+    "antes": "a fazê-lo nem para se tornarem ricos",
+    "depois": "a fazê-lo, nem para se tornarem ricos",
+    "motivo": "«à le faire, ni pour devenir riches»: a vírgula de 1883."
+   },
+   {
+    "bloco": "paragrafo 9",
+    "antes": "para agradar a Deus, que no-lo manda",
+    "depois": "para agradar a Deus que no-lo manda",
+    "motivo": "«pour plaire à Dieu qui nous le commande»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 9",
+    "antes": "Dir-lhes-ei somente, de passagem, que todos",
+    "depois": "Dir-lhes-ei somente de passagem que todos",
+    "motivo": "«Je leur dirai seulement en passant qu’ils doivent»: sem as vírgulas, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 10",
+    "antes": "durante o dia e, ao mesmo tempo, para gemer",
+    "depois": "durante o dia, e, ao mesmo tempo, para gemer",
+    "motivo": "«pendant la journée, et, en même temps, pour gémir»: a vírgula de 1883 antes de «e»."
+   },
+   {
+    "bloco": "paragrafo 10",
+    "antes": "A esta oração da noite deve-se acrescentar",
+    "depois": "A esta oração da noite, deve-se acrescentar",
+    "motivo": "«A cette prière du soir, l’on doit ajouter»: a vírgula de 1883."
+   },
+   {
+    "bloco": "paragrafo 10",
+    "antes": "cair neles e, quando vamos confessar-nos",
+    "depois": "cair neles e quando vamos confessar-nos",
+    "motivo": "«de n’y plus retomber et lorsque nous allons nous confesser»: sem a vírgula depois de «e», como em 1883."
+   },
+   {
+    "bloco": "paragrafo 10",
+    "antes": "Seria ainda de desejar que, antes de vos irdes deitar",
+    "depois": "Seria ainda de desejar que antes de vos irdes deitar",
+    "motivo": "«II serait encore à souhaiter, qu’avant d’aller vous coucher»: sem a vírgula depois de «que», como em 1883; a de antes de «que», que separaria a oração do seu sujeito, o português não admite."
+   },
+   {
+    "bloco": "paragrafo 10",
+    "antes": "alguns bons pensamentos, que vos ocupariam",
+    "depois": "alguns bons pensamentos que vos ocupariam",
+    "motivo": "«quelques bonnes pensées qui vous occuperaient»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 10",
+    "antes": "e, por aí, gravaríeis",
+    "depois": "e por aí, gravaríeis",
+    "motivo": "«et par là, vous graveriez»: sem a vírgula depois de «e», como em 1883."
+   },
+   {
+    "bloco": "paragrafo 10",
+    "antes": "que deveis seguir e a boa ordem",
+    "depois": "que deveis seguir, e a boa ordem",
+    "motivo": "«que vous devez suivre, et le bon ordre»: a vírgula de 1883."
+   },
+   {
+    "bloco": "paragrafo 11",
+    "antes": "que é preciso evitar e, em seguida, as obrigações",
+    "depois": "que é preciso evitar, e em seguida as obrigações",
+    "motivo": "«qu’il faut éviter, et ensuite les obligations»: a pontuação de 1883."
+   },
+   {
+    "bloco": "paragrafo 11",
+    "antes": "as virtudes da sua idade e aprendem toda sorte de vícios. Com",
+    "depois": "as virtudes da sua idade, e aprendem toda sorte de vícios. Com",
+    "motivo": "«toutes les vertus de leur âge, et apprennent»: a vírgula de 1883."
+   },
+   {
+    "bloco": "paragrafo 11",
+    "antes": "eu vos direi que, por mais firme que seja",
+    "depois": "eu vos direi que por mais firme que seja",
+    "motivo": "«moi je vous dirai que quelque affermi que soit»: sem a vírgula depois de «que», como em 1883."
+   },
+   {
+    "bloco": "paragrafo 11",
+    "antes": "certos serões ou certas companhias, em breve",
+    "depois": "certos serões, ou certas companhias, em breve",
+    "motivo": "«certaines veillées, ou certaines compagnies, ils les auront»: a vírgula de 1883."
+   },
+   {
+    "bloco": "paragrafo 11",
+    "antes": "e ouso dizer que, ainda que fossem infiéis",
+    "depois": "e ouso dizer que ainda que fossem infiéis",
+    "motivo": "«et j’ose dire que quand ce seraient des infidèles»: sem a vírgula depois de «que», como em 1883."
+   },
+   {
+    "bloco": "paragrafo 11",
+    "antes": "são testemunhas disso e nada dizem",
+    "depois": "são testemunhas disso, e nada dizem",
+    "motivo": "«en sont témoins, et n’en disent rien»: a vírgula de 1883."
+   },
+   {
+    "bloco": "paragrafo 12",
+    "antes": "a certos serões, e que talvez nunca voltarão",
+    "depois": "a certos serões e que, talvez, nunca voltarão",
+    "motivo": "«à certaines veillées et qui, peut-être, ne reviendront»: a pontuação de 1883."
+   },
+   {
+    "bloco": "paragrafo 12",
+    "antes": "Se sois cristãos e desejais salvar",
+    "depois": "Se sois cristãos, e desejais salvar",
+    "motivo": "«Si vous êtes chrétiens, et que vous désiriez»: a vírgula de 1883."
+   },
+   {
+    "bloco": "paragrafo 12",
+    "antes": "do vosso terço, para atrair a proteção",
+    "depois": "do vosso terço para atrair a proteção",
+    "motivo": "«de votre chapelet pour attirer la protection»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 12",
+    "antes": "Em seguida, bani todas",
+    "depois": "Em seguida bani todas",
+    "motivo": "«Ensuite bannissez toutes»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 12",
+    "antes": "a vossa boca, que são os templos",
+    "depois": "a vossa boca que são os templos",
+    "motivo": "«votre bouche qui sont les temples»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 12",
+    "antes": "senão mentiras e que, o mais ordinariamente",
+    "depois": "senão mentiras, e que, o mais ordinariamente",
+    "motivo": "«des mensonges, et qui, le plus ordinairement»: a vírgula de 1883."
+   },
+   {
+    "bloco": "paragrafo 13",
+    "antes": "quanto é mais comum: são as palavras livres",
+    "depois": "quanto é mais comum, são as palavras livres",
+    "motivo": "«d’autant plus déplorable qu’il est plus commun, ce sont les paroles libres»: a vírgula de 1883 no lugar dos dois-pontos."
+   },
+   {
+    "bloco": "paragrafo 13",
+    "antes": "mas, para falar mais claramente, perdem tudo",
+    "depois": "mas para falar mais claramente, perdem tudo",
+    "motivo": "«mais pour parler plus clairement, elles perdent tout»: sem a vírgula depois de «mas», como em 1883."
+   },
+   {
+    "bloco": "paragrafo 13",
+    "antes": "Como, meus irmãos! pode um cristão",
+    "depois": "Como, meus irmãos, pode um cristão",
+    "motivo": "«Eh quoi ! M.F., un chrétien peut-il…»: «Eh quoi !» vira «Como,» pelo critério das interjeições (o mesmo de v06), e a frase segue com vírgula até a exclamação final de 1883."
+   },
+   {
+    "bloco": "paragrafo 13",
+    "antes": "impurezas e arrastar as almas para si",
+    "depois": "impurezas, e arrastar as almas para si",
+    "motivo": "«sur la terre, et entraîner les âmes à lui»: a vírgula de 1883 antes de «e»."
+   },
+   {
+    "bloco": "paragrafo 13",
+    "antes": "ou antes, esses enviados dos abismos",
+    "depois": "ou antes esses enviados dos abismos",
+    "motivo": "«ou plutôt ces envoyés des abîmes»: sem a vírgula depois de «antes», como em 1883."
+   },
+   {
+    "bloco": "paragrafo 13",
+    "antes": "as canções mais vergonhosas, que deveriam",
+    "depois": "as canções mais vergonhosas que deveriam",
+    "motivo": "«les chansons les plus honteuses qui devraient»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 13",
+    "antes": "Como, meus irmãos! um pecado tão horrível",
+    "depois": "Como, meus irmãos, um pecado tão horrível",
+    "motivo": "«Eh quoi ! M.F., un péché aussi affreux…»: o mesmo critério de «Eh quoi !»; a frase segue com vírgula até a primeira exclamação de 1883."
+   },
+   {
+    "bloco": "paragrafo 13",
+    "antes": "Fala mais claramente, dizendo que és",
+    "depois": "Fala mais claramente dizendo que és",
+    "motivo": "«Parlez plus clairement en disant que»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 15",
+    "antes": "entre os trabalhadores: são as impaciências",
+    "depois": "entre os trabalhadores, são as impaciências",
+    "motivo": "«entre les ouvriers, ce sont les impatiences»: a vírgula de 1883 no lugar dos dois-pontos."
+   },
+   {
+    "bloco": "paragrafo 15",
+    "antes": "e agora as suas penas acabaram, a sua felicidade, que começou, não acabará jamais",
+    "depois": "e agora, as suas penas acabaram, a sua felicidade que começou não acabará jamais",
+    "motivo": "«et à présent, leurs peines sont finies, leur bonheur qui est commencé ne finira jamais»: a pontuação de 1883."
+   },
+   {
+    "bloco": "paragrafo 16",
+    "antes": "santos[^9]” e que, por conseguinte",
+    "depois": "santos[^9]”, e que, por conseguinte",
+    "motivo": "«les enfants des saints[^9] ”, et que, par conséquent»: a vírgula de 1883 antes de «e»."
+   },
+   {
+    "bloco": "paragrafo 16",
+    "antes": "como pagãos, que não têm a felicidade",
+    "depois": "como pagãos que não têm a felicidade",
+    "motivo": "«comme des païens qui n’ont pas le bonheur»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 16",
+    "antes": "diz São Paulo: que, “se não têm cuidado",
+    "depois": "diz São Paulo: que “se não têm cuidado",
+    "motivo": "«ce que dit saint Paul : que “ s’ils n’ont pas soin»: sem a vírgula depois de «que», como em 1883."
+   },
+   {
+    "bloco": "paragrafo 16",
+    "antes": "extremamente familiares, que são tão perigosos",
+    "depois": "extremamente familiares que são tão perigosos",
+    "motivo": "«ces actes extrêmement familiers qui sont si dangereux»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 16",
+    "antes": "dizendo-vos que, “se o vosso olho direito ou a vossa mão direita",
+    "depois": "dizendo-vos que “se o vosso olho direito, ou a vossa mão direita",
+    "motivo": "«en vous disant que “ si votre œil droit, ou votre main droite»: a pontuação de 1883."
+   },
+   {
+    "bloco": "paragrafo 16",
+    "antes": "uma mão de menos do que ser precipitado",
+    "depois": "uma mão de menos, do que ser precipitado",
+    "motivo": "«avec un œil ou une main de moins, que d’être précipité»: a vírgula de 1883 antes do segundo termo da comparação."
+   },
+   {
+    "bloco": "paragrafo 16",
+    "antes": "sem o que nunca vos salvareis",
+    "depois": "sem o que, nunca vos salvareis",
+    "motivo": "«sans quoi, jamais vous ne vous sauverez»: a vírgula de 1883."
+   },
+   {
+    "bloco": "paragrafo 17",
+    "antes": "agradar ao nosso Deus, que nos ama tanto",
+    "depois": "agradar ao nosso Deus que nos ama tanto",
+    "motivo": "«plaire à notre Dieu qui nous aime tant»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 17",
+    "antes": "ser obra sua, criada à sua semelhança",
+    "depois": "ser obra sua criada à sua semelhança",
+    "motivo": "«son ouvrage créé à sa ressemblance»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 17",
+    "antes": "esta bela religião, tão digna de um Deus",
+    "depois": "esta bela religião tão digna de um Deus",
+    "motivo": "«cette belle religion si digne d’un Dieu»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 18",
+    "antes": "Escutai o Espírito Santo, que nos diz",
+    "depois": "Escutai o Espírito Santo que nos diz",
+    "motivo": "«Écoutez l’Esprit-Saint qui nous dit»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 18",
+    "antes": "E, embora este crime devesse",
+    "depois": "E embora este crime devesse",
+    "motivo": "«Et malgré que ce crime dût»: sem a vírgula depois de «E», como em 1883."
+   },
+   {
+    "bloco": "paragrafo 18",
+    "antes": "parecia mesmo que, à medida que",
+    "depois": "parecia mesmo que à medida que",
+    "motivo": "«il semblait même qu’à mesure que»: sem a vírgula depois de «que», como em 1883."
+   },
+   {
+    "bloco": "paragrafo 18",
+    "antes": "desse rebelde e de se ver em segurança",
+    "depois": "desse rebelde, e de se ver em segurança",
+    "motivo": "«de ce rebelle, et de se voir en sûreté»: a vírgula de 1883."
+   },
+   {
+    "bloco": "paragrafo 19",
+    "antes": "o meu sangue, que corre ainda",
+    "depois": "o meu sangue que corre ainda",
+    "motivo": "«mon sang qui coule encore»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 19",
+    "antes": "um cristão é infeliz, se persevera",
+    "depois": "um cristão é infeliz se persevera",
+    "motivo": "«un chrétien est malheureux s’il persévère»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 20",
+    "antes": "a voz do teu Deus, que te persegue",
+    "depois": "a voz do teu Deus que te persegue",
+    "motivo": "«la voix de votre Dieu qui vous poursuit»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 20",
+    "antes": "parecia repelir-te, dizendo-te",
+    "depois": "parecia repelir-te dizendo-te",
+    "motivo": "«semblait vous repousser en vous disant»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 20",
+    "antes": "a voz de Deus nem aproveitou",
+    "depois": "a voz de Deus, nem aproveitou",
+    "motivo": "«la voix de Dieu, ni profité de ses grâces»: a vírgula de 1883 antes de «nem»."
+   },
+   {
+    "bloco": "paragrafo 20",
+    "antes": "quer salvá-la e se opõe a tudo",
+    "depois": "quer salvá-la, e se opõe a tudo",
+    "motivo": "«qui veut la sauver, et s’oppose à tout»: a vírgula de 1883."
+   },
+   {
+    "bloco": "paragrafo 20",
+    "antes": "a única no mundo e a felicidade dele",
+    "depois": "a única no mundo, e a felicidade dele",
+    "motivo": "«seule dans le monde, et que son bonheur»: a vírgula de 1883."
+   },
+   {
+    "bloco": "paragrafo 21",
+    "antes": "pelas suas criaturas, e sobretudo por um pecador",
+    "depois": "pelas suas criaturas e sobretudo por um pecador",
+    "motivo": "«pour ses créatures et surtout pour un pécheur»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 21",
+    "antes": "o pecador que o ultraja como uma mãe trata",
+    "depois": "o pecador que o ultraja, como uma mãe trata",
+    "motivo": "«le pécheur qui l’outrage, comme une mère traite»: a vírgula de 1883."
+   },
+   {
+    "bloco": "paragrafo 21",
+    "antes": "que deveria pensar, vendo tanta doçura",
+    "depois": "que deveria pensar vendo tanta doçura",
+    "motivo": "«que devrait-il penser en voyant tant de douceur»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 21",
+    "antes": "a linguagem da razão, que a natureza",
+    "depois": "a linguagem da razão que a natureza",
+    "motivo": "«le langage de la raison que la nature lui a refusé»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 21",
+    "antes": "Mas, ao mesmo tempo, temerá ele",
+    "depois": "Mas ao mesmo tempo, temerá ele",
+    "motivo": "«Mais en même temps, craindra-t-il»: sem a vírgula depois de «Mas», como em 1883."
+   },
+   {
+    "bloco": "paragrafo 21",
+    "antes": "Não verá, ao contrário, que já estão perdoados, pois ela o acaricia mais ternamente, e podia",
+    "depois": "Não verá ao contrário que já estão perdoados, pois ela o acaricia mais ternamente e podia",
+    "motivo": "«Ne verra-t-il pas au contraire qu’elles sont déjà pardonnées, puisqu’elle le caresse plus tendrement et qu’elle pouvait»: a pontuação de 1883."
+   },
+   {
+    "bloco": "paragrafo 21",
+    "antes": "quanto a mim, jamais poderia",
+    "depois": "quanto a mim jamais poderia",
+    "motivo": "«pour moi je ne pourrais jamais»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 22",
+    "antes": "Não se veem todos os dias pecadores",
+    "depois": "Não se veem, todos os dias, pecadores",
+    "motivo": "«Ne voit-on pas, tous les jours, des pécheurs»: as vírgulas de 1883."
+   },
+   {
+    "bloco": "paragrafo 22",
+    "antes": "só para o ultrajar e que fazem",
+    "depois": "só para o ultrajar, e que fazem",
+    "motivo": "«pour l’outrager, et qui font»: a vírgula de 1883."
+   },
+   {
+    "bloco": "paragrafo 22",
+    "antes": "do próprio Deus, para as lançar",
+    "depois": "do próprio Deus para as lançar",
+    "motivo": "«de Dieu même pour les jeter»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 22",
+    "antes": "desses infelizes, que só vivem",
+    "depois": "desses infelizes que só vivem",
+    "motivo": "«de ces malheureux qui ne vivent»: sem a vírgula, como em 1883."
+   },
+   {
+    "bloco": "paragrafo 22",
+    "antes": "que os vistam ou os aliviem",
+    "depois": "que os vistam, ou os aliviem",
+    "motivo": "«de les vêtir, ou de les soulager»: a vírgula de 1883."
+   },
+   {
+    "bloco": "paragrafo 22",
+    "antes": "e, por outro lado, parece que",
+    "depois": "e por outro lado, parece que",
+    "motivo": "«et d’un autre côté, il semble que»: sem a vírgula depois de «e», como em 1883."
+   },
+   {
+    "bloco": "paragrafo 23",
+    "antes": "acaba de passar, mas em toda a nossa vida",
+    "depois": "acaba de passar; mas em toda a nossa vida",
+    "motivo": "«qui vient de passer ; mais de toute notre vie»: o ponto e vírgula de 1883."
+   },
+   {
+    "bloco": "nota 4 1883",
+    "antes": "as virtudes da sua idade e aprendem toda sorte de vícios.”",
+    "depois": "as virtudes da sua idade, e aprendem toda sorte de vícios.”",
+    "motivo": "«toutes les vertus de leur âge, et apprennent»: a vírgula de 1883 (a mesma frase do §11)."
+   },
+   {
+    "bloco": "nota 6 1893",
+    "antes": "o de Acab e Jezabel, que foram punidos",
+    "depois": "o de Acab e Jezabel que foram punidos",
+    "motivo": "«celui d’Achab et de Jézabel qui furent punis»: sem a vírgula, como em 1883."
+   }
+  ],
+  "avisos_novos": [
+   "paragrafo 13: frases"
+  ]
+ },
+ "medidas_antes_da_revisao_das_virgulas": [
   {
    "bloco": "paragrafo 1",
    "palavras": [
