@@ -73,6 +73,22 @@ describe('Vianney, Etapa 2: tradução portuguesa', () => {
         assert.ok(sec.split(/^## /m)[0].includes(`revisao-traducao/${t.sermao}.json`), `diário: ${t.sermao} sem a conferência`);
       }
     }
+    // revisão das vírgulas (2-03b): registrada à parte, sem apagar a segunda leitura; cada mudança está no texto
+    const t2b = E2.tarefas.find((t) => t.id === '2-03b');
+    if (t2b) {
+      assert.match(t2b.autorizacao, /^«Pode fazer sim»/);
+      for (const cod of t2b.sermoes) {
+        const R = JSON.parse(ler(`revisao-traducao/${cod}.json`)), V = R.revisao_das_virgulas;
+        if (!V) continue;
+        assert.ok(R.mudancas_na_segunda_leitura, `${cod}: a segunda leitura continua registrada`);
+        assert.equal(V.tarefa, '2-03b');
+        assert.match(V.sha256_traducao_antes, /^[0-9a-f]{64}$/);
+        assert.notEqual(V.sha256_traducao_antes, R.sha256_traducao);
+        const texto = ler(`portugues/${cod}.txt`);
+        for (const m of V.mudancas) assert.ok(texto.includes(m.depois), `${cod} ${m.bloco}: «${m.depois}» não está na tradução`);
+        assert.ok(ler('DIARIO-DA-TRADUCAO.md').split(new RegExp(`^## ${cod} — `, 'm'))[1].split(/^## /m)[0].includes('Revisão das vírgulas'), `diário: ${cod} sem a revisão das vírgulas`);
+      }
+    }
   });
 
   for (const cod of PT) {

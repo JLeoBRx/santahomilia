@@ -78,7 +78,9 @@ descritas na entrada desse sermão e resumidas aqui.
   português exige (a que fecha um inciso que o francês abriu e não fechou) e
   só cai a que o português não admite (entre o verbo e o objeto, dentro de
   «c’est … que»). Em v08, a primeira redação tinha posto as vírgulas pelo
-  hábito do português; a segunda leitura devolveu as de 1883 (v08).
+  hábito do português; a segunda leitura devolveu as de 1883 (v08). A mesma
+  revisão foi feita depois em v05, v06 e v07 (tarefa 2-03b), registrada na
+  entrada de cada um.
 - **Notas.** Traduz-se o texto; ficam como estão os títulos de livros («Manuel
   biblique», «Pasteur apostolique»), os nomes de autores e as indicações de
   tomo e página. «(Note du Vén.)» → «(Nota do Ven.)», com o parêntese de 1883.
@@ -108,6 +110,24 @@ Tarefa 2-01 (piloto), 21/12/2026. Conferência: `revisao-traducao/v05.json`.
   traduzido: é sinal sem conteúdo.
 - **Avisos.** Três avisos de frases a menos (§§6, 11 e 14), todos de
   interjeições juntadas à frase seguinte. Nenhuma frase omitida.
+- **Revisão das vírgulas (tarefa 2-03b, 21/12/2026).** 130 mudanças, só de
+  pontuação, registradas em `revisao_das_virgulas` na mesma conferência (a
+  segunda leitura continua registrada como estava). A primeira redação tinha
+  posto vírgulas pelo hábito do português (antes de «que», em volta de
+  «talvez», «ordinariamente», «com tudo isso», depois de «Mas» e de «e») e
+  trocado vírgulas de 1883 por dois-pontos ou ponto e vírgula; voltou a
+  pontuação de 1883. Voltaram também as minúsculas depois de «!» e «?» quando
+  a frase continua no francês («Ó céus! enchei-vos de espanto! um Deus num
+  estábulo!», §6), e o ponto de 1883 em duas frases que a tradução tinha
+  fechado com «!» ou «?» (§12, §13). Algumas palavras acompanharam a troca de
+  sinais: o «é» de «c’est» (§6, §7), o «que é» que os dois-pontos tinham
+  substituído (§5), «o qual» → «que» (§3), «Dizei-me o que» na pergunta
+  indireta (§12), o «e» de «ce peuple … à qui … et à qui» (§16), «nascer e
+  viver e morrer» (§8) e «as riquezas, as comodidades» (§5), como no francês.
+  Ficaram as vírgulas que o português exige («pois», «contudo», «com efeito»
+  intercalados; o inciso que o francês abre e não fecha, como em «e Jesus
+  Cristo, embora no seio de sua mãe, obedece», §4) e caíram as que ele não
+  admite (entre o sujeito e o verbo, entre o verbo e o complemento).
 
 ## v06 — Para o dia de Natal (segundo sermão), «Sobre o Mistério»
 
