@@ -1,0 +1,568 @@
+{
+ "_leia": "Conferência da tradução de um sermão (Etapa 2): a segunda leitura com o francês, as mudanças que ela fez, as dúvidas de tradução e o exame de cada aviso da verificação automática (traducao.py). Os hashes amarram o registro aos dois textos: se um mudar, a conferência tem de ser refeita.",
+ "sermao": "v16",
+ "tarefa": "2-06",
+ "data": "2026-12-21",
+ "original": "frances/v16.txt",
+ "traducao": "portugues/v16.txt",
+ "sha256_original": "e08eb8035e453bdf0b9474a41937391bc87f062e13a638c9a46b107fd93a9458",
+ "sha256_traducao": "672fdd9c23cb8832d262b59c5d335b54666cf8a92ff969af3cdd4a4553d8eaa4",
+ "como": "Tradução e segunda leitura do projeto (inteligência artificial), parágrafo a parágrafo, ao lado do francês; verificação automática com traducao.py. Não substitui revisão humana independente.",
+ "paragrafos_conferidos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19
+ ],
+ "notas_conferidas": [
+  1,
+  2
+ ],
+ "mudancas_na_segunda_leitura": [
+  {
+   "bloco": "paragrafo 2",
+   "antes": "tão mau como os padres o dizem",
+   "depois": "tão mau como os padres bem o dizem",
+   "motivo": "«que les prêtres le disent bien»: a primeira redação deixava cair o «bien» de reforço."
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "Por ter jurado o santo Nome de Deus",
+   "depois": "Por ter jurado pelo santo Nome de Deus",
+   "motivo": "«Pour avoir juré le saint Nom de Dieu»: é jurar usando o nome de Deus; em português, «jurar pelo»."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "brigidino",
+   "depois": "Brigidino",
+   "motivo": "«Brigittains», «Brigittain»: a edição dá a maiúscula nas três vezes, e a tradução a segue."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "o que não sabeis e o que é necessário",
+   "depois": "o que não sabeis e é necessário",
+   "motivo": "«ce que vous ne savez pas et qui est nécessaire»: é uma coisa só, a que não se sabe e é necessária; a primeira redação fazia duas."
+  },
+  {
+   "bloco": "nota 2 1883",
+   "antes": "é o sentimento de Santo Ligório",
+   "depois": "é o parecer de Santo Ligório",
+   "motivo": "«c’est le sentiment de saint Liguori»: «sentiment» é aqui opinião (a frase seguinte diz «cette opinion»); «sentimento» seria galicismo."
+  }
+ ],
+ "duvidas_de_traducao": [
+  {
+   "bloco": "epigrafe",
+   "frances": "Lorsque l’esprit impur est sorti d’un homme, il dit : Je retournerai dans ma maison d’où je suis / sorti. (S. Luc, XI, 24.)",
+   "traducao": "Quando o espírito impuro saiu de um homem, diz: Voltarei para a minha casa de onde / saí. (Lc 11,24)",
+   "nota": "O latim fica como está; a tradução segue a francesa, com a mesma quebra de linha."
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "satisfaire à la justice (de Dieu)",
+   "traducao": "satisfazer à justiça (de Deus)",
+   "nota": "Parênteses de 1883 em volta das palavras portuguesas correspondentes; o mesmo em «(ganhar a indulgência da)», «(confessou)», «(fazer)» (§11) e «(às quais)» (§18)."
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "celui des pleurants, … des écoutants, … des prosternés, … des assistants",
+   "traducao": "o dos chorosos, … dos ouvintes, … dos prostrados, … dos assistentes",
+   "nota": "Os quatro graus da penitência pública antiga, com os nomes à letra."
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "les jeûnes des Quatre-Temps",
+   "traducao": "os jejuns das Quatro Têmporas",
+   "nota": "Nome português corrente."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Nous voyons que les saints, quoiqu’ils fussent sûrs de leur pardon, Dieu leur a aussi imposé",
+   "traducao": "Vemos que os santos, embora estivessem seguros do seu perdão, Deus lhes impôs também",
+   "nota": "O anacoluto fica como a edição dá."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "Comme au commencement de l’Église, celle-ci était presque toujours persécutée, les martyrs allant à la mort, faisaient dire",
+   "traducao": "Como, no começo da Igreja, esta era quase sempre perseguida, os mártires, indo para a morte, mandavam dizer",
+   "nota": "Entram as vírgulas que abrem os dois incisos marcados de um lado só."
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "Eh ! M.F., où sont nos pénitences",
+   "traducao": "Eh! meus irmãos, onde estão as nossas penitências",
+   "nota": "«Eh !» sozinho fica «Eh!», como em v07 e v13; os «Hélas !» → «Ai,»."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Monseigneur a obtenu du Saint-Père",
+   "traducao": "o senhor Bispo obteve do Santo Padre",
+   "nota": "É o bispo da diocese, que o sermão não nomeia; em português, «Monsenhor» é outro título. «Saint-Père» → «Santo Padre», como em v09."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Un chapelet, auquel il manquerait une partie des grains",
+   "traducao": "Um terço, ao qual faltasse uma parte das contas",
+   "nota": "«chapelet» → «terço», como em v07; «grains» → «contas»."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "en disant le Salve Regina",
+   "traducao": "dizendo a Salve-Rainha",
+   "nota": "Nome português corrente da oração."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "pour qui ils ont été bénits, où à qui ils ont été donnés",
+   "traducao": "para quem foram bentos, ou a quem foram dados",
+   "nota": "Erro tipográfico «où» por «ou», traduzido pelo sentido."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "un crucifix, seraient cassés",
+   "traducao": "um crucifixo estivessem quebrados",
+   "nota": "Sai a vírgula entre o sujeito e o verbo; o mesmo em «chapelets, ne peuvent» (§10), «où il y a indulgence, peuvent» (§11) e «Saint-Esclavage, nous fait» (§18)."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "des chapelets que l’on appelle Brigittains … sainte Brigitte",
+   "traducao": "terços que se chamam Brigidinos … Santa Brígida",
+   "nota": "Adjetivo português de Santa Brígida, com a maiúscula da edição."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "L’un dit : Salut, Marie, et l’autre : Sainte Marie.",
+   "traducao": "Uma diz: Ave, Maria, e a outra: Santa Maria.",
+   "nota": "São as primeiras palavras das duas partes da Ave-Maria, na forma portuguesa da oração."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "vous dites cinq Pater et cinq Ave",
+   "traducao": "dizeis cinco Pai-Nossos e cinco Ave-Marias",
+   "nota": "Nomes portugueses correntes das orações; o mesmo em §18."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "Quand on fait le Chemin de la Croix il y a indulgence plénière à chaque tableau",
+   "traducao": "Quando se faz a Via-Sacra há indulgência plenária em cada quadro",
+   "nota": "«Chemin de la Croix» → «Via-Sacra»; «tableau» fica «quadro», à letra (são as catorze estações)."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "un pour celui qui l’a bénit … Quand tout ces objets … II y a trois cents jours",
+   "traducao": "um por aquele que o benzeu … Quando todos esses objetos … Há trezentos dias",
+   "nota": "Erros tipográficos do francês («bénit», «tout», «II»), traduzidos pelo sentido."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "sept ans et sept quarantaines … sans un flambeau",
+   "traducao": "sete anos e sete quarentenas … sem uma tocha",
+   "nota": "«quarantaine» é o período de quarenta dias de penitência, que o próprio texto explica."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "la persévérance des justes, etc ....",
+   "traducao": "a perseverança dos justos, etc ....",
+   "nota": "Os pontos ficam como a edição dá."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "“ Que vous avez été heureux d’obéir à la grâce qui vous conduisait ! ”",
+   "traducao": "“Como fostes felizes em obedecer à graça que vos conduzia!”",
+   "nota": "Os que se perdem falam aos fiéis: «vós»."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "Je dis premièrement, qu’il faut être en état de grâce",
+   "traducao": "Digo, em primeiro lugar, que é preciso estar em estado de graça",
+   "nota": "A vírgula de 1883 entre o verbo e o objeto fica como fecho do inciso «em primeiro lugar», que ganha a de abertura."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "Le Saint-Père dit, dans les Indulgences qu’il accorde : S’ils sont véritablement pénitents",
+   "traducao": "O Santo Padre diz, nas Indulgências que concede: Se forem verdadeiramente penitentes",
+   "nota": "Sem aspas, como a edição; «Indulgences» com maiúscula (os documentos de concessão), também em §17."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "Mais, me direz-vous, … vous aviez été menacés d’être tué",
+   "traducao": "Mas, dir-me-eis, … tivésseis sido ameaçados de ser mortos",
+   "nota": "A objeção é dos fiéis, em «vós»; «tué» no singular é erro do francês, traduzido pelo plural do sentido."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "Dites-moi, pouvons-nous nous empêcher d’admirer … les peines du purgatoire ;",
+   "traducao": "Dizei-me, podemos deixar de admirar … as penas do purgatório;",
+   "nota": "Sem ponto de interrogação, como a edição dá."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "qui désire tant soi peu de se sauver",
+   "traducao": "que deseja por pouco que seja salvar-se",
+   "nota": "«tant soi peu» por «tant soit peu», traduzido pelo sentido."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "Saint-Scapulaire … Notre-Dame des Sept-Douleurs … Saint-Esclavage",
+   "traducao": "Santo Escapulário … Nossa Senhora das Sete Dores … Santa Escravidão",
+   "nota": "Nomes das confrarias à letra."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "en disant que, non seulement nous pouvons",
+   "traducao": "dizendo que não só podemos",
+   "nota": "Sai a vírgula entre a conjunção e a sua oração, que o português não admite sem inciso."
+  },
+  {
+   "bloco": "nota 1 1893",
+   "frances": "Matth. xvi, 49.",
+   "traducao": "Mt 16,49.",
+   "nota": "Fica como a edição dá; a passagem das chaves é Mt 16,19."
+  },
+  {
+   "bloco": "nota 2 1883",
+   "frances": "c’est le sentiment de saint Liguori. … Gury, tom. II, p. 511, 512.",
+   "traducao": "é o parecer de Santo Ligório. … Gury, tom. II, p. 511, 512.",
+   "nota": "A nota repete a frase do sermão (§11) na mesma tradução; «saint Liguori» é Santo Afonso Maria de Ligório, chamado pelo sobrenome como no francês; a referência a Gury fica como está. Sai a vírgula antes da interrogativa indireta («entre les théologiens, si»)."
+  }
+ ],
+ "avisos_examinados": {
+  "paragrafo 12: frases": {
+   "aviso": "frases 8 no francês, 6 na tradução",
+   "exame": "«eh bien !» → «pois bem,» e «Hélas !» → «Ai,» juntados à frase seguinte. Nenhuma frase omitida."
+  },
+  "paragrafo 12: razao": {
+   "aviso": "palavras 123 no francês, 98 na tradução (razão 0.80)",
+   "exame": "Razão 0,80: o francês gasta pronomes que o português dispensa («Il y en a un nombre infini d’autres», «je vous parle seulement de celles que vous pouvez le mieux gagner», «il ne faut pas que le respect humain vous retienne»). Conferido frase a frase; nada falta."
+  },
+  "paragrafo 16: frases": {
+   "aviso": "frases 14 no francês, 12 na tradução",
+   "exame": "Dois «Hélas !» → «Ai,» juntados à frase seguinte. Nenhuma frase omitida."
+  },
+  "paragrafo 9: frases": {
+   "aviso": "frases 11 no francês, 8 na tradução",
+   "exame": "Três «Hélas !» → «Ai,» juntados à frase seguinte. Nenhuma frase omitida."
+  }
+ },
+ "medidas": [
+  {
+   "bloco": "paragrafo 1",
+   "palavras": [
+    314,
+    290
+   ],
+   "razao": 0.92,
+   "frases": [
+    8,
+    8
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 2",
+   "palavras": [
+    310,
+    276
+   ],
+   "razao": 0.89,
+   "frases": [
+    10,
+    10
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 3",
+   "palavras": [
+    639,
+    605
+   ],
+   "razao": 0.95,
+   "frases": [
+    19,
+    19
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 4",
+   "palavras": [
+    78,
+    73
+   ],
+   "razao": 0.94,
+   "frases": [
+    3,
+    3
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 5",
+   "palavras": [
+    230,
+    220
+   ],
+   "razao": 0.96,
+   "frases": [
+    8,
+    8
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 6",
+   "palavras": [
+    75,
+    73
+   ],
+   "razao": 0.97,
+   "frases": [
+    4,
+    4
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 7",
+   "palavras": [
+    215,
+    200
+   ],
+   "razao": 0.93,
+   "frases": [
+    8,
+    8
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 8",
+   "palavras": [
+    139,
+    126
+   ],
+   "razao": 0.91,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 9",
+   "palavras": [
+    187,
+    180
+   ],
+   "razao": 0.96,
+   "frases": [
+    11,
+    8
+   ],
+   "mf_irmaos": [
+    5,
+    5
+   ]
+  },
+  {
+   "bloco": "paragrafo 10",
+   "palavras": [
+    338,
+    321
+   ],
+   "razao": 0.95,
+   "frases": [
+    11,
+    11
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 11",
+   "palavras": [
+    1066,
+    975
+   ],
+   "razao": 0.91,
+   "frases": [
+    33,
+    33
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 12",
+   "palavras": [
+    123,
+    98
+   ],
+   "razao": 0.8,
+   "frases": [
+    8,
+    6
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 13",
+   "palavras": [
+    173,
+    160
+   ],
+   "razao": 0.92,
+   "frases": [
+    8,
+    8
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 14",
+   "palavras": [
+    272,
+    258
+   ],
+   "razao": 0.95,
+   "frases": [
+    9,
+    9
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 15",
+   "palavras": [
+    123,
+    113
+   ],
+   "razao": 0.92,
+   "frases": [
+    4,
+    4
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 16",
+   "palavras": [
+    304,
+    287
+   ],
+   "razao": 0.94,
+   "frases": [
+    14,
+    12
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 17",
+   "palavras": [
+    279,
+    258
+   ],
+   "razao": 0.92,
+   "frases": [
+    9,
+    9
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 18",
+   "palavras": [
+    347,
+    339
+   ],
+   "razao": 0.98,
+   "frases": [
+    10,
+    10
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 19",
+   "palavras": [
+    211,
+    199
+   ],
+   "razao": 0.94,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  }
+ ]
+}

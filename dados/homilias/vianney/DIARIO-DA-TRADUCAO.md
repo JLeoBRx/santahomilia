@@ -879,3 +879,74 @@ demônio (§15) e o jovem solitário consolado pelo abade Apolo, segundo Cassian
 - **Avisos.** Um de frases a menos (§8), dos três «Hélas !» juntados à frase
   seguinte; um de razão de palavras (§7), conferido; e um de palavra francesa
   na nota 9, que é o título «Vie des Pères des déserts». Nenhuma frase omitida.
+
+## v16 — Primeiro domingo da Quaresma, «Sobre as indulgências»
+
+Tarefa 2-06, 21/12/2026. Conferência: `revisao-traducao/v16.json`. Cerca de
+5.600 palavras em 19 parágrafos e 2 notas (a 2 de 1883; a 1 de 1893). Sermão
+de instrução: as penitências públicas da Igreja antiga (§3), o que é a
+indulgência e de que se compõe (§§5–8), a longa lista das indulgências do
+terço, das confrarias e da Via-Sacra (§§10–11) e as condições para as ganhar
+(§§14–18).
+
+- **Epígrafe.** O latim fica como está; a tradução: «Quando o espírito impuro
+  saiu de um homem, diz: Voltarei para a minha casa de onde / saí.», com a
+  mesma quebra de linha; «(S. Luc, XI, 24.)» → «(Lc 11,24)».
+- **Tratamento.** Os fiéis, em «vós», também na objeção («me direz-vous»,
+  §16) e na fala dos que se perdem (§13). O homem rico que fala a vários
+  devedores (§7), em «vós».
+- **Parênteses de 1883**, em volta das palavras portuguesas correspondentes:
+  «(de Deus)» (§3); «(ganhar a indulgência da)», «(confessou)», «(fazer)»
+  (§11); «(às quais)» (§18).
+- **O que ficou como a edição dá:**
+  - o anacoluto «Vemos que os santos, embora estivessem seguros do seu
+    perdão, Deus lhes impôs…» (§6);
+  - a frase do Papa sem aspas («Se forem verdadeiramente penitentes», §16) e
+    «Indulgências» com maiúscula quando são os documentos de concessão (§16,
+    §17);
+  - «Dizei-me, podemos deixar de admirar…» sem ponto de interrogação (§18);
+  - «etc ....» (§11);
+  - a maiúscula de «Brigidinos» (§11).
+- **Pontuação.** Saíram as vírgulas entre o sujeito e o verbo («un crucifix,
+  seraient», «chapelets, ne peuvent», §10; «où il y a indulgence, peuvent»,
+  §11; «Saint-Esclavage, nous fait», §18), a de antes da interrogativa
+  indireta (nota 2) e a de entre «que» e a sua oração («que, non seulement»,
+  §19). Entraram as que abrem incisos marcados de um lado só («Como, no começo
+  da Igreja,», «os mártires, indo para a morte,», §7; «Digo, em primeiro
+  lugar, que», §14, onde a vírgula de 1883 depois do verbo passa a fechar o
+  inciso). «Eh !» sozinho fica «Eh!», como em v07 e v13.
+- **Erros tipográficos do francês** traduzidos pelo sentido: «là terre»,
+  «II est vrai» (§2); «au tant», «la-sainte Vierge» (§5); «où à qui» (§10);
+  «l’a bénit», «Quand tout ces objets», «II y a» (§11); «menacés d’être tué»
+  (§16, plural no sentido); «tant soi peu» (§18).
+- **Vocabulário.** «chapelet» → «terço», como em v07, e «grains» → «contas»;
+  «Saint-Père» → «Santo Padre», como em v09; «Monseigneur» → «o senhor
+  Bispo», o bispo da diocese, que o sermão não nomeia (em português,
+  «Monsenhor» é outro título); «Pater», «Ave» → «Pai-Nossos», «Ave-Marias»;
+  «Salve Regina» → «Salve-Rainha»; «Salut, Marie … Sainte Marie» → «Ave,
+  Maria … Santa Maria», as duas partes da oração na forma portuguesa;
+  «Chemin de la Croix» → «Via-Sacra», e «tableau» fica «quadro», à letra;
+  «Quatre-Temps» → «Quatro Têmporas»; «quarantaines» → «quarentenas»;
+  «flambeau» → «tocha»; «cierge béni» → «círio bento»; «confrérie» →
+  «confraria»; «Brigittains» → «Brigidinos», de Santa Brígida; os graus da
+  penitência antiga, à letra: «chorosos», «ouvintes», «prostrados»,
+  «assistentes» (§3). Confrarias: do Santíssimo Sacramento, do Santo Rosário,
+  do Sagrado Coração de Jesus, do Santo Escapulário, de Nossa Senhora das
+  Sete Dores, da Santa Escravidão. «église de Fourvière» → «igreja de
+  Fourvière».
+- **Notas.**
+  - Nota 1: «Mt 16,49», como a edição dá; a passagem das chaves é Mt 16,19.
+  - Nota 2 (de 1883): repete a frase do sermão (§11), na mesma tradução, e
+    corrige-a: é mais provável que o estado de graça seja necessário também
+    para ganhar as indulgências em favor das almas do purgatório. «saint
+    Liguori» → «Santo Ligório» (Santo Afonso Maria de Ligório, chamado pelo
+    sobrenome como no francês); «sentiment» → «parecer»; «Gury, tom. II,
+    p. 511, 512» fica como está.
+- **Segunda leitura.** Cinco mudanças: «como os padres bem o dizem» (§2, o
+  «bien» que faltava), «Por ter jurado pelo santo Nome de Deus» (§3),
+  «Brigidinos» com maiúscula (§11), «o que não sabeis e é necessário» (§12,
+  uma coisa só) e «é o parecer de Santo Ligório» (nota 2).
+- **Avisos.** Três de frases a menos (§9, §12, §16), todos de «Hélas !» e
+  «eh bien !» juntados à frase seguinte; um de razão de palavras (§12, 0,80),
+  dos pronomes que o português dispensa, conferido frase a frase. Nenhuma
+  frase omitida.
