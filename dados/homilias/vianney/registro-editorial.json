@@ -2792,7 +2792,7 @@
    "autorizacao": "«Pode merger sim, mas vamos seguir um caminho de traduziu um sermão, já faz um commit. Caso bate 100% aí a chance de perder algo fica mais reduzida. Podemos?» (responsável, 2026-12-21), em resposta à proposta da tarefa 2-01 (critérios e piloto de Natal) e do merge do PR #1.",
    "regra_de_commit": "Um commit e push a cada sermão traduzido e conferido (decisão do responsável, 2026-12-21).",
    "criterios": "TRADUCAO.md (propostos na 2-01; aprovados pelo responsável em 2026-12-21 com o piloto v05 e v06; valem para todos os sermões)",
-   "ferramenta": "ferramentas/homilias/vianney/traducao.py (medir, conferir)",
+   "ferramenta": "ferramentas/homilias/vianney/traducao.py (medir, conferir; desde 2026-12-21, para a oficina de tradução: medir-rascunho, verificar-espec e registrar)",
    "tarefas": [
     {
      "id": "2-01",
@@ -3112,7 +3112,17 @@
    "criterios_historico": [
     "TRADUCAO.md (propostos na 2-01; valem para o piloto até a avaliação do responsável)"
    ],
-   "diario": "DIARIO-DA-TRADUCAO.md: as escolhas de tradução e o porquê, sermão a sermão; fica no projeto, não no site (pedido do responsável, 2026-12-21)"
+   "diario": "DIARIO-DA-TRADUCAO.md: as escolhas de tradução e o porquê, sermão a sermão; fica no projeto, não no site (pedido do responsável, 2026-12-21)",
+   "oficina_de_traducao": {
+    "decidida_em": "2026-12-21",
+    "decisao": "«Vamos fazer um novo caminho aqui, vou pedir para o Sonnet 5.5 fazer a tradução e fazer um log de diario de cada escolha, situação, pq o fez, para vc apenas depois revisar, retornar para ele o que ele deve alterar, ou seja, vc será o revisor, mas o trabalho mais longo pelo Sonnet 5.5. Mas acho prudente vc fechar ao menos este sermão que estava agora para não ficar incompleto.» e «faça um documento para o sonnet, com o criterio, a exigencia do cuidado, para ele gerar todo o log de cada minima alteracao ou situação, detalhar suas escolhas, ser bastante fiel ao metodo traduzido dos sermoes que vc ja estava fazendo, abrirei outra conversa aqui para ele acessar este arquivo e o fazer, ele finalizando, volta para ti revisar e colocar outro documento para ele, sera algo como revisaoopus.md e diariologSonnet.md. e vcs irão conevrsando sobre. Vc será o que irá conduzir, manter a mesma fidelidade, ele fará o trabalho mais pesado» (responsável, 2026-12-21)",
+    "como": "A partir de v27, a primeira redação de cada sermão é feita por um modelo tradutor numa conversa à parte, na pasta oficina/: rascunho (oficina/rascunhos/vNN.txt), especificação da conferência (oficina/especificacoes/vNN.json) e diário de trabalho com cada escolha (oficina/diariologSonnet.md). O revisor (esta conversa) conduz: indica a tarefa e devolve a revisão em oficina/revisaoopus.md, com itens numerados e veredito; com «APROVADO PARA FECHAMENTO», o próprio revisor passa o rascunho para portugues/, registra a conferência (traducao.py registrar), copia a entrada para DIARIO-DA-TRADUCAO.md e atualiza este registro. Critérios, glossário, conferência, testes e a regra de um commit por sermão continuam os mesmos.",
+    "instrucoes": "oficina/INSTRUCOES-SONNET.md",
+    "revisao": "oficina/revisaoopus.md",
+    "diario_de_trabalho": "oficina/diariologSonnet.md",
+    "ferramenta": "traducao.py ganhou três comandos para a oficina: medir-rascunho (mede oficina/rascunhos/vNN.txt), verificar-espec (confere que cada trecho citado nas dúvidas está nos dois textos, que as mudanças estão aplicadas e que os exames cobrem os avisos) e registrar (grava revisao-traducao/vNN.json; provado ao reproduzir byte a byte o registro de v26).",
+    "primeiro_ciclo": "v27 (tarefa 2-10, registrada no fechamento)"
+   }
   },
   "etapa_3": {
    "nome": "Distribuição no calendário",

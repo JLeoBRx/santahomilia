@@ -116,6 +116,13 @@ de outro modo.
 3. **Testes** (`ferramentas/testes/vianney-traducao.test.mjs`).
 4. **Um commit por sermão traduzido** (decisão do responsável, 21/12/2026), para
    que nada se perca entre uma sessão e outra.
+5. **Oficina de tradução** (decisão do responsável, 21/12/2026). A partir de
+   v27, a primeira redação, a especificação da conferência e o diário de cada
+   escolha são feitos por um modelo tradutor em `oficina/`, segundo
+   `oficina/INSTRUCOES-SONNET.md`. A revisão, com itens numerados e veredito,
+   fica em `oficina/revisaoopus.md`. Só depois da aprovação o sermão passa
+   para `portugues/`, com a conferência registrada e a entrada no diário
+   oficial. Os critérios e o glossário deste documento não mudam.
 
 A conferência é do próprio projeto (inteligência artificial). Não substitui
 uma revisão humana independente, que o site continua a indicar como necessária.

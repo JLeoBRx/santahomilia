@@ -1,0 +1,467 @@
+# Instruções para o tradutor (Etapa 2, oficina de tradução)
+
+Este documento é para o modelo que traduz os sermões de São João Maria Vianney
+do francês para o português do Brasil nesta oficina. Leia-o inteiro antes de
+começar e volte a ele sempre que tiver dúvida. Ele não substitui os critérios do
+projeto (`TRADUCAO.md`) nem o diário oficial (`DIARIO-DA-TRADUCAO.md`): mostra
+como aplicá-los aqui e o que registrar.
+
+## 1. Papéis e caminho de cada sermão
+
+- **Você (tradutor)** faz o trabalho longo: traduz o sermão inteiro, relê,
+  mede, e registra **cada escolha**, por menor que seja, no seu diário de
+  trabalho (`oficina/diariologSonnet.md`).
+- **O revisor** relê o seu trabalho ao lado do francês e devolve, em
+  `oficina/revisaoopus.md`, o que deve ser alterado, justificado ou registrado.
+  É ele quem conduz: diz qual é a próxima tarefa e quando um sermão está
+  aprovado.
+- **O responsável pelo projeto** decide tudo o que é editorial e autoriza cada
+  lote. Nada do que você ou o revisor escrevem substitui a decisão dele.
+
+O caminho de cada sermão:
+
+1. O revisor indica a tarefa em `revisaoopus.md` (seção «Próxima tarefa»).
+2. Você traduz e registra (seções 4 a 8 deste documento), faz commit e push, e
+   **para**.
+3. O revisor escreve a revisão em `revisaoopus.md`: itens numerados
+   (`R-vNN-01`, `R-vNN-02`…) e um veredito, «DEVOLVIDO» ou «APROVADO PARA
+   FECHAMENTO».
+4. Se for «DEVOLVIDO», você responde a **cada item** no seu diário (seção 9),
+   corrige o rascunho, faz commit e push, e para de novo.
+5. Com «APROVADO PARA FECHAMENTO», o próprio revisor faz o fechamento:
+   - passa o rascunho para `portugues/vNN.txt`;
+   - grava a conferência em `revisao-traducao/vNN.json`;
+   - copia a entrada para o diário oficial;
+   - atualiza o registro editorial e roda os testes.
+   Você não mexe nesses arquivos.
+
+## 2. Onde você escreve e onde não escreve
+
+Você só cria e altera arquivos dentro de `dados/homilias/vianney/oficina/`:
+
+| Arquivo | O que é |
+|---|---|
+| `oficina/rascunhos/vNN.txt` | a tradução do sermão, no formato da seção 4 |
+| `oficina/especificacoes/vNN.json` | a especificação da conferência (seção 7) |
+| `oficina/diariologSonnet.md` | o seu diário de trabalho (seção 8); você só acrescenta, nunca apaga |
+
+**Não altere**, em hipótese nenhuma:
+
+- `frances/` (o texto francês revisto pela edição de 1883);
+- `portugues/`, `revisao-traducao/`, `DIARIO-DA-TRADUCAO.md`, `TRADUCAO.md`;
+- `registro-editorial.json`, `revisao-1883/`, `ferramentas/`, os testes;
+- `oficina/revisaoopus.md` (é do revisor) e este documento.
+
+Se achar um erro num desses arquivos (inclusive no francês), registre-o no seu
+diário como pergunta ao revisor. Não corrija.
+
+## 3. Regras que não se quebram
+
+1. **O repositório é público.**
+   - A transcrição de 1893 é uma fonte interna. Ela só se menciona como
+     «transcrição de 1893 (fonte interna transcricao-1893)».
+   - Não escreva endereço, nome de site, de plataforma ou de pessoa ligada a
+     ela. Isso vale mesmo que você encontre algo assim em algum lugar.
+   - Não escreva caminhos da sua máquina (pasta temporária, pasta do usuário,
+     pasta do administrador), e-mails, nem identificadores de modelo.
+   - Pode-se dizer que o site precisa de revisão humana. Não se diz, nem se
+     sugere, que o projeto não tem meios para fazê-la.
+2. **Não invente.** Fontes, datas, referências, precedentes e justificativas
+   precisam estar verificados. O que não conseguir confirmar, registre como
+   limitação («não conferido»). Um precedente citado sem conferência é um erro,
+   mesmo que por acaso esteja certo.
+3. **Não reabra decisões aprovadas.** Os critérios de `TRADUCAO.md`, as
+   «Escolhas gerais» do diário oficial e as decisões do registro editorial
+   (V1, V2…) valem como estão. Se uma delas parecer não servir a um caso,
+   descreva o caso como pergunta ao revisor e siga a regra enquanto isso.
+4. **O francês não se emenda.** Erros da edição são traduzidos pelo sentido e
+   registrados, mas o texto francês não muda. Na tradução, o que a edição faz
+   de estranho (anacoluto, pergunta terminada em ponto, aspas que não se
+   fecham, concordância pelo sentido) fica como a edição dá, e se registra.
+5. **Git.**
+   - Trabalhe no ramo `claude/vianney-etapa2`. Antes de começar, rode
+     `git fetch origin claude/vianney-etapa2` e confirme que está em dia com
+     ele.
+   - Faça commit e push nesse ramo ao fim de cada sermão e sempre que for
+     parar.
+   - Nunca: `main`, merge, rebase de trabalho alheio, force push, pull request,
+     publicação ou deploy.
+   - Se o push for recusado, faça `git fetch` e `git merge` (não rebase) e
+     tente de novo.
+6. **Testes.** Antes de cada commit rode
+   `node --test "ferramentas/testes/*.test.mjs"`. Tem de dar `fail 0`. Os
+   rascunhos ficam fora de `portugues/` justamente para não quebrar os testes.
+
+## 4. Leitura obrigatória antes do primeiro sermão
+
+Leia por inteiro, nesta ordem:
+
+1. `dados/homilias/vianney/TRADUCAO.md`: critérios e glossário fixo.
+2. `dados/homilias/vianney/DIARIO-DA-TRADUCAO.md`: a introdução, as «Escolhas
+   gerais» e as entradas de **v22 a v26** inteiras. São o modelo de
+   profundidade e de tom.
+3. `revisao-traducao/v24.json`, `v25.json` e `v26.json`: o modelo da
+   conferência. Veja as «dúvidas», as «mudanças» e os «avisos examinados».
+4. `portugues/v24.txt`, `v25.txt` e `v26.txt`, ao lado de `frances/` do mesmo
+   número: como o método fica no texto.
+5. Em `registro-editorial.json`, a parte `etapas.etapa_2`: tarefas, decisões e
+   o estado atual.
+
+## 5. O arquivo traduzido
+
+- **Cabeçalho de metadados.** Copie o de `portugues/v26.txt` e troque o número
+  do sermão, `@tomo`, `@ordem-no-tomo` (iguais aos do francês), a tarefa e a
+  data em `@traducao`, e o nome do arquivo em `@conferencia`.
+- **Blocos.** A mesma sequência de blocos do francês, com as mesmas linhas
+  `@…`: `@cabecalho`, `@epigrafe`, `@paragrafo N`, `@nota N ORIGEM`. Cada bloco
+  tem um parágrafo (uma linha), e uma linha em branco separa os blocos.
+- **Cabeçalho do sermão.** O mesmo número de linhas do francês. A ocasião vai
+  em maiúsculas, como na edição («CINQUIÈME DIMANCHE APRÈS PÂQUES» →
+  «QUINTO DOMINGO DEPOIS DA PÁSCOA»). O título fica com as maiúsculas da
+  edição («Sur la Prière» → «Sobre a Oração»).
+- **Epígrafe.**
+  - O mesmo número de linhas do francês. Se o francês quebra uma frase em duas
+    linhas, a tradução quebra no ponto correspondente (v26).
+  - A linha latina fica **idêntica**, letra por letra, com os espaços da
+    edição.
+  - A referência fica na última linha, entre parênteses, no padrão brasileiro
+    e sem ponto final: «(S. Jean, XVI, 23.)» → «(Jo 16,23)».
+- **Chamadas de nota** `[^N]`: as mesmas, na mesma ordem, em cada bloco, no
+  lugar correspondente.
+- **Parênteses**: o mesmo número de «(» e de «)» em cada bloco. Vale também
+  para o parêntese que a edição abre e não fecha (decisão V11).
+- **Notas**:
+  - As de origem `projeto` já estão em português: copie-as letra por letra.
+  - As de `1883` e de `1893` se traduzem.
+  - A linha `@nota N ORIGEM` fica igual à do francês.
+
+## 6. Como se traduz: o método, ponto por ponto
+
+O que segue resume a prática dos sermões v05–v26. Se algo aqui parecer
+divergir de `TRADUCAO.md` ou das «Escolhas gerais», valem estes dois, e você
+registra a divergência como pergunta.
+
+### 6.1 Fidelidade
+
+- Traduza o que está escrito, com a ordem das ideias e o tom do púlpito. Não
+  resuma, não explique, não modernize, não «melhore» o estilo.
+- Repetições, pleonasmos e anáforas («ela suaviza…, ela atrai…, ela
+  fortifica…») ficam.
+- Não acrescente palavras que o francês não tem. Quando o português exigir uma
+  (um artigo, uma preposição, um pronome), registre.
+- A Escritura citada por Vianney se traduz do francês dele, não de uma Bíblia
+  moderna.
+
+### 6.2 Tratamento
+
+- **Os fiéis:** «vós» («Mais, me direz-vous» → «Mas, dir-me-eis»; «Mais,
+  pensez-vous» → «Mas, pensais,», v11 e v16; «pensez-vous en vous-mêmes» →
+  «pensais em vós mesmos», v17).
+- **Apóstrofe a um só ouvinte** («mon ami», «ma sœur», «mon frère»): «tu»
+  enquanto o pregador continua falando com ele. O singular do francês
+  confirma («vous êtes sûr», «un insensé»). Volta ao «vós» com «M.F.», com o
+  plural ou com um imperativo ao auditório. Registre, para cada sermão, **onde
+  começa e onde termina** cada trecho em «tu».
+- **O «vous» dirigido a uma pessoa** dentro de um relato: «tu». Vale para Cristo
+  a alguém, um santo a alguém, um sacerdote a um penitente, Jó à mulher, e
+  assim por diante (v14, v15, v25, v26).
+- **Deferência, «o senhor»:**
+  - o leigo ao padre ou ao bispo, e o monge ao superior («Meu pai… o senhor»,
+    v14, v26);
+  - «Monseigneur» → «Senhor Bispo» ou «o senhor Bispo» (v16, v25);
+  - «mon père» do leigo ao padre → «meu padre» (v10, v15); do monge ao
+    superior → «meu pai».
+- **Deus e Cristo na oração:** «vós». Os demônios no plural também ficam em
+  «vós» (Santo Antônio aos demônios, v24). «s’il vous plaît», dito a Deus, →
+  «se vos apraz» (v10, v14, v15).
+- **Plural:** numa frase em «vós» ao auditório, o adjetivo ou particípio que o
+  francês põe no singular vai para o plural («écorché, scié, brûlé», v24;
+  «en êtes-vous plus avancé ?» → «estais mais adiantados?», v25).
+
+### 6.3 Fórmulas e vocabulário fixos
+
+- «M.F.» → «meus irmãos». No português não pode sobrar nenhum «M.F.».
+- «le bon Dieu» → «o bom Deus».
+- **Interjeições:**
+  - «Hélas !» → «Ai,»;
+  - «Eh bien !» → «Pois bem,»;
+  - «Eh non !» → «Ora, não!»;
+  - «Ô/O mon Dieu !» → «Ó meu Deus!»;
+  - «Ah !» → «Ah!» e «Oh !» → «Oh!»; a palavra seguinte fica com a maiúscula
+    ou a minúscula que a edição lhe dá;
+  - «Plût à Dieu» → «Prouvera a Deus».
+- **Expressões:**
+  - «D’après cela» → «Segundo isso» (v11, v12, v13, v26);
+  - «Il est rapporté (dans l’histoire)» → «Conta-se (na história)»;
+  - «Tirons le voile» → «Corramos o véu»;
+  - «de ce que» causal → «porque» (v20).
+- **Vocabulário:**
+  - «gros péché» → «pecado grave» (v09, v25; «gros péché mortel» → «pecado
+    mortal grave», v23);
+  - «cabaret» → «taberna»;
+  - «regret» → «pesar»;
+  - «fins dernières» → «novíssimos» (v08);
+  - «Pater» → «Pai-Nosso», «Ave» → «Ave-Maria» (v16, v26);
+  - «(Note du Vénérable.)» → «(Nota do Venerável.)»; «(Note du Vén.)» →
+    «(Nota do Ven.)».
+- **Nomes de santos:** a forma portuguesa usual. «saint Antoine» (o eremita) →
+  «Santo Antônio», como em v13 e v14. Antes de fixar um nome novo, procure-o
+  nas traduções já feitas.
+- O resto está no glossário de `TRADUCAO.md`. Uma palavra nova que se repete
+  (termo religioso, objeto, costume) vai para o log com a escolha e o motivo.
+
+### 6.4 Pontuação (o ponto em que mais se erra)
+
+Regra geral: segue-se a pontuação de 1883 sempre que o português a admite. Só
+muda o que a tipografia brasileira pede:
+
+- sem espaço antes de «! ? ; :»;
+- aspas “assim”, sem espaço dentro;
+- ordinais «1º», «2º»;
+- reticências e quatro pontos como a edição dá.
+
+**Saem:**
+
+- a vírgula entre sujeito e verbo;
+- a vírgula entre verbo e objeto;
+- a vírgula antes do «que» integrante («Nous lisons…, qu’une dame» → «Lemos…
+  que uma dama»);
+- as vírgulas dentro de «c’est … que/qui»;
+- a vírgula entre o verbo e o primeiro «nem» (v10; «não culpou nem o fogo»,
+  v22 e v25);
+- o ponto e vírgula entre uma oração subordinada ou reduzida e a principal,
+  que vira vírgula.
+
+**Entram:**
+
+- a vírgula que abre um inciso que o francês marcou de um lado só
+  («qui après avoir perdu…, ne s’en prit» → «que, depois de ter perdido…, não
+  culpou»);
+- a vírgula depois de «que» antes de uma subordinada intercalada;
+- a vírgula da relativa explicativa depois de nome próprio («Santo Aleixo,
+  que»; «Barrabás, que», v22);
+- a vírgula do vocativo («Meu Deus, vós sois justo»);
+- as vírgulas em volta do «pois» posposto.
+
+**Ficam:**
+
+- a relativa sem vírgula no francês fica sem vírgula;
+- a vírgula antes do segundo termo de uma comparação fica (v21, v22);
+- a vírgula antes de «et» fica;
+- a pergunta que a edição termina em ponto fica em ponto.
+
+**Interjeição juntada.** Ao juntar «Ai,» ou «Pois bem,» à frase seguinte, o
+português fica com uma frase a menos. É isso que gera os avisos de frases
+(seção 7).
+
+### 6.5 Parênteses de 1883 (palavras supridas pelo editor)
+
+- O parêntese envolve a palavra portuguesa correspondente: «(tâche)» →
+  «(tarefa)».
+- Quando o pronome ou o auxiliar se funde no verbo, envolve a palavra inteira:
+  «(Ils ont) méprisé» → «(Desprezaram)»; «(elle est)» → «(está)»; «(nous le
+  verrons)» → «(vê-lo-emos)».
+- Quando a palavra portuguesa fica fora do parêntese por força da sintaxe, o
+  parêntese envolve o que sobra: «ne veut (pas d’aumône)» → «não quer
+  (esmola)». Registre.
+- O número de «(» e «)» por bloco tem de ser o mesmo do francês.
+
+### 6.6 O que fica como a edição dá (e se registra)
+
+- anacolutos e frases sem verbo principal;
+- perguntas que terminam em ponto;
+- aspas abertas e não fechadas;
+- concordância pelo sentido;
+- o «M.F.» posto na boca de um santo;
+- a numeração interna dos pontos do sermão, mesmo quando é incoerente;
+- referências bíblicas que não batem: só muda a forma, e se diz que não bate
+  **apenas se tiver conferido**.
+
+### 6.7 Erros da edição lidos pelo sentido (e registrados)
+
+Exemplos: «II» por «Il», «met» por «mets», «fit» por «fît», «sensibles» por
+«sensible», um «la» ou um «pas» que falta. Um uso regional de Vianney também
+entra aqui. Exemplo: «tourner contre» = «voltar-se para», em v26, provado por
+outros sermões do corpus. A leitura e a prova ficam registradas.
+
+### 6.8 Notas e referências
+
+- **Referências** no padrão brasileiro: «Lc 22,61-62», «2Tm 4,8», «Dt 31»,
+  «Eclo 2,12».
+  - Capítulo e versículo ficam como a edição dá.
+  - Os livros dos Reis ficam na numeração da Vulgata: «III Reg.» → «3Rs»
+    (1Rs hoje); «I Reg.» → «1Rs» (1Sm hoje).
+- **Latim** dentro de nota: com a pontuação brasileira, sem o espaço francês
+  antes de «? ; :» (v07, v26).
+- **Títulos de livros e nomes de autores** citados nas notas ficam como estão.
+
+## 7. Verificação e especificação da conferência
+
+**Medir o rascunho** (na raiz do repositório):
+
+```bash
+python3 ferramentas/homilias/vianney/traducao.py medir-rascunho vNN
+```
+
+- Erros: tem de dar `erros 0`.
+- Avisos:
+  - cada aviso precisa de um exame escrito: por que o número difere e
+    «Nenhuma frase omitida», se for o caso;
+  - nos avisos de frases, separe as frases dos dois lados e mostre quais
+    interjeições foram juntadas (ou que «M.F. !» e «M.F. ?», com o espaço da
+    edição, contam duas frases no francês);
+  - um aviso que você não sabe explicar é sinal de frase perdida: procure-a.
+
+**Especificação** em `oficina/especificacoes/vNN.json`, no formato de
+`revisao-traducao/v26.json`:
+
+```json
+{
+ "mudancas": [{"bloco": "paragrafo 7", "antes": "…", "depois": "…", "motivo": "…"}],
+ "duvidas":  [{"bloco": "paragrafo 3", "frances": "…", "traducao": "…", "nota": "…"}],
+ "exames":   {"paragrafo 13: frases": "…"}
+}
+```
+
+- **«mudancas»:** o que a sua segunda leitura alterou. «antes» é o texto que
+  saiu e «depois» o que entrou, ambos literais.
+- **«duvidas»:** toda escolha que um revisor poderia questionar:
+  - tratamento;
+  - parêntese que pede nota;
+  - pontuação mudada;
+  - palavra fora do glossário;
+  - erro da edição;
+  - o que ficou como a edição dá;
+  - notas.
+
+  Os trechos «frances» e «traducao» são cópias literais dos textos. Para pular
+  um pedaço use « … »; para a quebra de linha da epígrafe, « / ». A «nota» diz o
+  que foi feito e por quê, com o precedente conferido. Para tamanho e
+  profundidade, use como medida as 21 a 35 dúvidas de v24–v26.
+- **«exames»:** uma chave para cada aviso, com o mesmo nome que a ferramenta
+  dá.
+
+Depois confira:
+
+```bash
+python3 ferramentas/homilias/vianney/traducao.py verificar-espec vNN dados/homilias/vianney/oficina/especificacoes/vNN.json
+```
+
+Tem de dar `0 problema(s)`.
+
+## 8. O diário de trabalho (`oficina/diariologSonnet.md`)
+
+É o documento mais importante da sua entrega: o revisor trabalha a partir dele.
+Registre **tudo**. O que não está no log não foi decidido, foi esquecido. Para
+cada sermão, uma seção `## vNN — título (ciclo N)` com as partes abaixo, nesta
+ordem.
+
+**A. Ficha.**
+
+- ocasião e título;
+- número de palavras, parágrafos e notas, com a origem de cada nota;
+- o plano do sermão (pontos e parágrafos);
+- os exemplos e personagens;
+- o que o sermão tem de particular: parêntese sem par, erro visível,
+  numeração estranha.
+
+**B. Log parágrafo a parágrafo.** Uma subseção `### §N` por parágrafo, mais
+`### Cabeçalho e epígrafe` e `### Notas`. Em cada uma, **uma linha por
+decisão**, numerada:
+
+```
+- vNN-§N-01 | categoria | FR: «…» | PT: «…» | decisão e motivo | precedente: v14 (conferido: grep -n "…" portugues/v14.txt → linha 12) | confiança: alta/média/baixa
+```
+
+As categorias:
+
+- `tratamento`: início e fim de cada «tu», «o senhor», plural;
+- `parêntese`;
+- `pontuação`: cada vírgula, ponto e vírgula ou dois-pontos que entrou, saiu
+  ou ficou contra o hábito do português;
+- `vocabulário`;
+- `interjeição`;
+- `erro da edição`;
+- `como a edição dá`;
+- `latim`;
+- `referência`;
+- `nota`;
+- `estrutura`: quebra de linha, chamada de nota;
+- `sintaxe`: ordem mudada, palavra acrescentada ou retirada;
+- `nome próprio`.
+
+Registre também as decisões «óbvias», mesmo que pareçam pequenas: «Hélas !» →
+«Ai,», cada vírgula, cada singular que virou plural. O revisor prefere ler
+uma linha a mais a descobrir uma escolha não registrada.
+
+**C. Segunda leitura.** Releia o rascunho inteiro ao lado do francês, frase
+por frase. Registre:
+
+- o que mudou (antes → depois, motivo);
+- as frases conferidas em que nada mudou, por parágrafo («§4: 12 frases
+  conferidas, sem mudança»);
+- a verificação de que nenhuma frase, oração ou inciso do francês ficou sem
+  tradução, parágrafo por parágrafo.
+
+**D. Medida e avisos.** A saída de `medir-rascunho` e o exame de cada aviso.
+
+**E. Precedentes conferidos.** A lista dos `grep` que você rodou e o que cada
+um mostrou, incluindo os que **não** confirmaram o que você esperava.
+
+**F. Rascunho da entrada do diário oficial.**
+
+- No mesmo formato e tom das entradas v24–v26 do `DIARIO-DA-TRADUCAO.md`:
+  parágrafo de abertura, depois «Cabeçalho e epígrafe», «Tratamento»,
+  «Parênteses de 1883», «O que ficou como a edição dá», «Erros da edição lidos
+  pelo sentido», «Pontuação», «Vocabulário», «Notas», «Segunda leitura» e
+  «Avisos».
+- Cada afirmação precisa estar conferida no texto.
+- O revisor copia essa entrada para o diário oficial no fechamento.
+
+**G. Perguntas ao revisor.** O que você não soube decidir. Para cada pergunta:
+as opções, a que você aplicou e por quê.
+
+**H. Entrega.**
+
+- o resultado de `verificar-espec` e dos testes;
+- o hash do commit;
+- a frase «Entregue para revisão».
+
+**Se o contexto ou o tempo acabar no meio do sermão:**
+
+1. registre no log até onde chegou, com «PARCIAL» no título da seção;
+2. faça commit e push do rascunho e do log;
+3. pare. Quem retomar continua do ponto marcado.
+
+## 9. Respondendo à revisão
+
+Quando `revisaoopus.md` tiver uma revisão do seu sermão com veredito
+«DEVOLVIDO»:
+
+1. No seu diário, abra `### Resposta à revisão N (vNN)`.
+2. Para **cada** item `R-vNN-xx`, escreva uma linha:
+   - `APLICADO`, com o antes → depois literal; ou
+   - `CONTESTADO`, com o argumento e a evidência (trecho do francês, precedente
+     conferido). Contestar com base é bem-vindo; ignorar um item não é.
+3. Atualize:
+   - o rascunho;
+   - a especificação (mudanças da segunda leitura, dúvidas);
+   - o rascunho da entrada do diário oficial (F).
+4. Rode de novo `medir-rascunho`, `verificar-espec` e os testes.
+5. Faça commit e push, e pare.
+
+## 10. Commits
+
+- **Mensagem:** em português, começando por «Vianney 2-NN (oficina):»,
+  seguida do que foi feito. Por exemplo: «Vianney 2-10 (oficina): tradução de
+  v27 entregue para revisão».
+- **Antes de cada commit, confira o diff:**
+  - que só mudou `oficina/` (`git diff --cached --stat`);
+  - que não há caminhos da máquina, e-mails ou identificadores de modelo
+    (seção 3): `git diff --cached | grep -nE 'tmp/|home/|root/|[a-z0-9.]+@[a-z0-9-]+\.|claude-'`
+    tem de voltar vazio, ou cada linha que aparecer tem de ser examinada e
+    explicada no log;
+  - que os testes dão `fail 0`.
+- O revisor faz, a cada entrega, a varredura completa dos termos que não podem
+  entrar no repositório.
+- **Depois do push**, confirme que o ramo local e o remoto estão iguais.

@@ -12,6 +12,19 @@ Compara portugues/vNN.txt com frances/vNN.txt e separa:
            feito («avisos_examinados»); um aviso não registrado é erro.
 Uso (na raiz do repositório):
   medir vNN [vNN ...]   mostra as medidas e os avisos de cada sermão (para a conferência)
+  medir-rascunho vNN [vNN ...]
+                        o mesmo para o rascunho em oficina/rascunhos/vNN.txt (tradução ainda em revisão, fora de
+                        portugues/; ver oficina/INSTRUCOES-SONNET.md)
+  registrar vNN ESPEC.json TAREFA AAAA-MM-DD
+                        grava revisao-traducao/vNN.json para portugues/vNN.txt a partir de uma especificação com as
+                        mudanças da segunda leitura, as dúvidas de tradução e o exame de cada aviso («mudancas»,
+                        «duvidas», «exames»); recusa se houver erro, se um aviso ficar sem exame ou se uma mudança não
+                        estiver no texto
+  verificar-espec vNN ESPEC.json
+                        confere a especificação antes do registro: cada trecho citado nas dúvidas («frances» e
+                        «traducao», com os cortes marcados por « … ») está mesmo nos dois textos; cada mudança está
+                        aplicada; os exames cobrem exatamente os avisos. Lê o rascunho de oficina/rascunhos/ se ele
+                        existir, senão portugues/
   conferir [vNN ...]    confere os sermões traduzidos (todos os de portugues/, se nenhum for dado); erros: 0 é o esperado
 """
 import hashlib
@@ -26,6 +39,7 @@ V = os.path.join(RAIZ, 'dados', 'homilias', 'vianney')
 FR = os.path.join(V, 'frances')
 PT = os.path.join(V, 'portugues')
 RT = os.path.join(V, 'revisao-traducao')
+RASCUNHOS = os.path.join(V, 'oficina', 'rascunhos')
 
 PALAVRA = re.compile(r"[\wÀ-ÖØ-öø-ÿŒœ’'-]+")
 FRASE = re.compile(r'[.!?…]+(?:[”"»)\]]|\[\^\d+\])*(?=\s|$)')
@@ -89,9 +103,9 @@ def latim_da_epigrafe(f, p):
     return lat
 
 
-def medir(cod):
+def medir(cod, pasta_pt=PT):
     """Erros e avisos de um sermão; cada aviso tem uma chave estável («bloco: tipo»)."""
-    fr_txt, pt_txt = ler(os.path.join(FR, cod + '.txt')), ler(os.path.join(PT, cod + '.txt'))
+    fr_txt, pt_txt = ler(os.path.join(FR, cod + '.txt')), ler(os.path.join(pasta_pt, cod + '.txt'))
     mfr, bfr = analisar(fr_txt)
     mpt, bpt = analisar(pt_txt)
     erros, avisos, medidas = [], {}, []
@@ -183,12 +197,84 @@ def conferir(cod):
     return erros
 
 
+def registrar(cod, espec, tarefa, data):
+    """Grava revisao-traducao/<cod>.json a partir da especificação (mudanças, dúvidas, exames dos avisos)."""
+    erros, avisos, medidas = medir(cod)
+    if erros:
+        raise SystemExit('erros: %s' % erros)
+    if set(espec['exames']) != set(avisos):
+        raise SystemExit('exames %s ≠ avisos %s' % (sorted(espec['exames']), sorted(avisos)))
+    fr, pt = ler(os.path.join(FR, cod + '.txt')), ler(os.path.join(PT, cod + '.txt'))
+    for m in espec['mudancas']:
+        if m['depois'] not in pt or m['antes'] in pt:
+            raise SystemExit('mudança não aplicada: %s' % m)
+    for d in espec['duvidas']:
+        if not all(d.get(k) for k in ('bloco', 'frances', 'traducao', 'nota')):
+            raise SystemExit('dúvida incompleta: %s' % d)
+    if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', data):
+        raise SystemExit('data AAAA-MM-DD: %r' % data)
+    _, blocos = analisar(fr)
+    modelo = json.load(open(os.path.join(RT, 'v05.json'), encoding='utf-8'))
+    R = {'_leia': modelo['_leia'], 'sermao': cod, 'tarefa': tarefa, 'data': data,
+         'original': 'frances/%s.txt' % cod, 'traducao': 'portugues/%s.txt' % cod,
+         'sha256_original': sha(fr), 'sha256_traducao': sha(pt), 'como': modelo['como'],
+         'paragrafos_conferidos': list(range(1, sum(b['tipo'] == 'paragrafo' for b in blocos) + 1)),
+         'notas_conferidas': list(range(1, sum(b['tipo'] == 'nota' for b in blocos) + 1)),
+         'mudancas_na_segunda_leitura': espec['mudancas'],
+         'duvidas_de_traducao': espec['duvidas'],
+         'avisos_examinados': {k: {'aviso': avisos[k], 'exame': espec['exames'][k]} for k in sorted(avisos)},
+         'medidas': medidas}
+    with open(os.path.join(RT, cod + '.json'), 'w', encoding='utf-8') as f:
+        f.write(json.dumps(R, ensure_ascii=False, indent=1) + '\n')
+    print('%s: mudanças %d, dúvidas %d, avisos %d' % (cod, len(espec['mudancas']), len(espec['duvidas']), len(avisos)))
+
+
+def verificar_espec(cod, espec):
+    """Problemas da especificação de conferência (lista vazia: pronta para o registro)."""
+    pasta = RASCUNHOS if os.path.exists(os.path.join(RASCUNHOS, cod + '.txt')) else PT
+    junta = lambda t: re.sub(r'\s+', ' ', t)
+    fr, pt = junta(ler(os.path.join(FR, cod + '.txt'))), junta(ler(os.path.join(pasta, cod + '.txt')))
+    probs = []
+    for i, d in enumerate(espec.get('duvidas', []), 1):
+        for k in ('bloco', 'frances', 'traducao', 'nota'):
+            if not d.get(k):
+                probs.append('dúvida %d: falta «%s»' % (i, k))
+        for campo, texto in (('frances', fr), ('traducao', pt)):
+            for trecho in re.split(r'\s*…\s*| / ', d.get(campo, '')):
+                trecho = trecho.strip()
+                if trecho and trecho not in texto:
+                    probs.append('dúvida %d (%s), %s: não está no texto: «%s»' % (i, d.get('bloco'), campo, trecho[:80]))
+    for m in espec.get('mudancas', []):
+        if junta(m['depois']) not in pt or junta(m['antes']) in pt:
+            probs.append('mudança não aplicada (%s): «%s»' % (m.get('bloco'), m['depois'][:60]))
+    _, avisos, _ = medir(cod, pasta)
+    if set(espec.get('exames', {})) != set(avisos):
+        probs.append('exames %s ≠ avisos %s' % (sorted(espec.get('exames', {})), sorted(avisos)))
+    return probs
+
+
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else ''
+    if cmd == 'verificar-espec':
+        probs = verificar_espec(sys.argv[2], json.load(open(sys.argv[3], encoding='utf-8')))
+        for p in probs:
+            print('PROBLEMA', p)
+        print('%s: especificação com %d problema(s)' % (sys.argv[2], len(probs)))
+        sys.exit(1 if probs else 0)
+    if cmd == 'registrar':
+        if len(sys.argv) != 6:
+            print(__doc__)
+            sys.exit(2)
+        registrar(sys.argv[2], json.load(open(sys.argv[3], encoding='utf-8')), sys.argv[4], sys.argv[5])
+        return
     cods = sys.argv[2:] or sorted(f[:-4] for f in os.listdir(PT) if f.endswith('.txt'))
-    if cmd == 'medir':
+    if cmd in ('medir', 'medir-rascunho'):
         for c in cods:
-            erros, avisos, medidas = medir(c)
+            pasta = RASCUNHOS if cmd == 'medir-rascunho' else PT
+            if not os.path.exists(os.path.join(pasta, c + '.txt')):
+                print('ERRO %s: não há %s' % (c, os.path.relpath(os.path.join(pasta, c + '.txt'), RAIZ)))
+                continue
+            erros, avisos, medidas = medir(c, pasta)
             print('== %s: %d parágrafos; erros %d; avisos %d' % (c, len(medidas), len(erros), len(avisos)))
             for e in erros:
                 print('ERRO', e)

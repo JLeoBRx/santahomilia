@@ -1,0 +1,1 @@
+Especificações da conferência (um arquivo vNN.json por sermão), escritas pelo tradutor da oficina. Ver ../INSTRUCOES-SONNET.md, seção 7.
