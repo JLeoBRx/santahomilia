@@ -2772,7 +2772,7 @@
   },
   "etapa_2": {
    "nome": "Tradução portuguesa",
-   "estado": "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20) e 2-08 (v21, v22, v23) aprovados em 2026-12-21; lote 2-09 (v24, v25, v26) entregue, aguardando a avaliação do responsável; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26",
+   "estado": "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20), 2-08 (v21, v22, v23) e 2-09 (v24, v25, v26) aprovados em 2026-12-21; oficina de tradução montada (oficina/): ciclo 1, v27, aguardando a tradução; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26",
    "decidida_em": "2026-12-21",
    "decisao": "«Vejo que distribuir será um trabalho grande neste, diferente de Antônio. Então minha proposta é traduzir e depois estudarmos a distribuição.» A tradução vem antes da distribuição no calendário. No site, só o português, como os demais santos («não precisa ficar os dois idiomas no site não, apenas em português igual os demais. O uso do site é mais pessoal do que público.», 2026-12-21).",
    "base": "texto francês revisto pela edição de 1883 (Etapa 1); os 8 inéditos com a ressalva V1",
@@ -2786,7 +2786,8 @@
     "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lote 2-04 (v09, v10, v11) aprovado em 2026-12-21; lote 2-05 (v12, v13, v14) entregue, aguardando a avaliação do responsável; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14",
     "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11) e 2-05 (v12, v13, v14) aprovados em 2026-12-21; lote 2-06 (v15, v16, v17) entregue, aguardando a avaliação do responsável; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17",
     "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14) e 2-06 (v15, v16, v17) aprovados em 2026-12-21; lote 2-07 (v18, v19, v20) entregue, aguardando a avaliação do responsável; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20",
-    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17) e 2-07 (v18, v19, v20) aprovados em 2026-12-21; lote 2-08 (v21, v22, v23) entregue, aguardando a avaliação do responsável; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23"
+    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17) e 2-07 (v18, v19, v20) aprovados em 2026-12-21; lote 2-08 (v21, v22, v23) entregue, aguardando a avaliação do responsável; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23",
+    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20) e 2-08 (v21, v22, v23) aprovados em 2026-12-21; lote 2-09 (v24, v25, v26) entregue, aguardando a avaliação do responsável; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26"
    ],
    "iniciada_em": "2026-12-21",
    "autorizacao": "«Pode merger sim, mas vamos seguir um caminho de traduziu um sermão, já faz um commit. Caso bate 100% aí a chance de perder algo fica mais reduzida. Podemos?» (responsável, 2026-12-21), em resposta à proposta da tarefa 2-01 (critérios e piloto de Natal) e do merge do PR #1.",
@@ -2950,7 +2951,8 @@
       "v25": "traduzido e conferido (revisao-traducao/v25.json): 1 mudança na segunda leitura, 21 dúvidas registradas, 3 avisos examinados (todos de frases); sem notas",
       "v26": "traduzido e conferido (revisao-traducao/v26.json): nenhuma mudança na segunda leitura, 24 dúvidas registradas, 2 avisos examinados (ambos de frases); 6 notas (1 do projeto, 3 de 1893, 2 de 1883); o parêntese aberto e não fechado de 1883 (V11) mantido, com a nota do projeto; durante a pausa pedida pelo responsável, o rascunho ficou guardado como revisao-traducao/v26.rascunho.txt (commit 597b239) e voltou para portugues/v26.txt com a conferência"
      },
-     "situacao": "entregue; aguarda a avaliação do responsável"
+     "situacao": "entregue e aprovada pelo responsável em 2026-12-21",
+     "aprovacao": "«Aprovar lote 2-09» (responsável, 2026-12-21), em resposta à pergunta «Aprova o lote 2-09 (v24, v25, v26)?», depois do relatório da 2-09 e da montagem da oficina de tradução."
     }
    ],
    "traduzidos": [
