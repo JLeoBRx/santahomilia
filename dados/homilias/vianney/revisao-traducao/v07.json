@@ -1,0 +1,568 @@
+{
+ "_leia": "Conferência da tradução de um sermão (Etapa 2): a segunda leitura com o francês, as mudanças que ela fez, as dúvidas de tradução e o exame de cada aviso da verificação automática (traducao.py). Os hashes amarram o registro aos dois textos: se um mudar, a conferência tem de ser refeita.",
+ "sermao": "v07",
+ "tarefa": "2-03",
+ "data": "2026-12-21",
+ "original": "frances/v07.txt",
+ "traducao": "portugues/v07.txt",
+ "sha256_original": "2f5d6ab8ea273d548af8fe27a3a10e18db62233a11c993deb4e130dcf46dca6a",
+ "sha256_traducao": "2521db4c65b8ffe6165acc8158d1fec7c9ac53cb39460907102399b3237168cf",
+ "como": "Tradução e segunda leitura do projeto (inteligência artificial), parágrafo a parágrafo, ao lado do francês; verificação automática com traducao.py. Não substitui revisão humana independente.",
+ "paragrafos_conferidos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23
+ ],
+ "notas_conferidas": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14
+ ],
+ "mudancas_na_segunda_leitura": [
+  {
+   "bloco": "paragrafo 2",
+   "antes": "Ide, interrogai desde o pequeno até o maior: todos vos falarão",
+   "depois": "Ide, interrogai desde o pequeno até o maior, todos vos falarão",
+   "motivo": "«interrogez depuis le petit jusqu’au plus grand, tous vous tiendront»: a vírgula do francês no lugar dos dois-pontos."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "pobre e miserável vítima dos abismos: os que te ouvem",
+   "depois": "pobre e miserável vítima dos abismos, os que te ouvem",
+   "motivo": "«victime des abîmes, ceux qui vous entendent»: a vírgula do francês."
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "quando nós mesmos não o sabíamos?",
+   "depois": "quando nós não o sabíamos?",
+   "motivo": "«quand nous ne le savions pas»: «mesmos» acrescentava uma ênfase que o francês não tem."
+  }
+ ],
+ "duvidas_de_traducao": [
+  {
+   "bloco": "epigrafe",
+   "frances": "Seigneur, laissez-le encore une année sur la terre.",
+   "traducao": "Senhor, deixai-a ainda um ano sobre a terra.",
+   "nota": "«le» retoma «figuier»; em português a árvore é a figueira, feminino (como «illam» no latim). O mesmo em §1."
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "coupez-le donc … Seigneur, laissez-le encore cette année … sinon vous le couperez",
+   "traducao": "corta-a, pois … Senhor, deixai-a ainda este ano … senão vós a cortareis",
+   "nota": "Na parábola, o dono fala ao vinhateiro (uma só pessoa): «tu». O vinhateiro fala ao «Seigneur», que no sermão é Deus: «vós», como a oração de Cristo ao Pai logo depois."
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "Voulez-vous être heureux, mon ami ? Regardez le ciel : c’est là où votre cœur trouvera",
+   "traducao": "Queres ser feliz, meu amigo? Olha para o céu: é lá que o teu coração encontrará",
+   "nota": "«mon ami» é apóstrofe a um só ouvinte: a frase que o traz vai para «tu». O mesmo em §9, §19 e §20. Os fiéis em geral continuam com «vós»."
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "Mais ces biens, ces plaisirs, ces honneurs, qu’en devez-vous donc faire ?",
+   "traducao": "Mas esses bens, esses prazeres, essas honras, que deves então fazer deles?",
+   "nota": "Pergunta feita à criança do exemplo (uma só pessoa): «tu»."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "afin que Dieu les conserve et les élèvent bien chrétiennement",
+   "traducao": "a fim de que Deus os conserve e eles os criem bem cristãmente",
+   "nota": "«élèvent» está no plural sem sujeito expresso; lido como «(qu’ils) les élèvent», os pais que criam os filhos."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "II serait encore à souhaiter",
+   "traducao": "Seria ainda de desejar",
+   "nota": "O francês traz «II» (dois i maiúsculos) por «Il». Traduzido pelo sentido. O texto francês não foi mexido."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "Ne vont-ils pas jusqu’à se faire gloire à celui qui en dira le plus !",
+   "traducao": "Não chegam a fazer disso glória, a ver quem dirá mais!",
+   "nota": "Construção solta no francês; traduzida pelo sentido (disputam a glória de quem dirá mais)."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "Leur bouche n’est-(elle) pas … qui devraient (faire) mourir … ne restera pas (sans) punition … par les mauvais (exemples)",
+   "traducao": "A boca deles não é (ela) … que deveriam (fazer) morrer … não ficará (sem) punição … pelos maus (exemplos)",
+   "nota": "Os parênteses de 1883 (palavras supridas pelo editor) ficam em volta da palavra portuguesa correspondente."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "Vous me dites que vous n’avez point de mauvaise intention ; mais dites-moi aussi, pauvre et misérable victime des abîmes",
+   "traducao": "Dizes-me que não tens má intenção; mas dize-me também, pobre e miserável vítima dos abismos",
+   "nota": "Apóstrofe a um só («pauvre et misérable victime»): o trecho vai para «tu» até «Fala mais claramente…»."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "si vous étiez à ma place, vous feriez peut-être encore pis",
+   "traducao": "se o senhor estivesse no meu lugar, faria talvez ainda pior",
+   "nota": "Objeção de um fiel ao pregador: «o senhor», pela deferência (como Doroteia ao pároco em v06). O acento grave solto no francês («ce qu’il y a `encore») não foi traduzido."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "et vous devez (les) traiter non comme des esclaves",
+   "traducao": "e vós (os) deveis tratar não como escravos",
+   "nota": "Parêntese de 1883 conservado em volta do pronome, com o pronome antes do verbo para que fique sozinho entre parênteses."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "auriez-vous jamais pu penser que voire perte causât tant de larmes",
+   "traducao": "teríeis jamais podido pensar que a vossa perdição causasse tantas lágrimas",
+   "nota": "«voire» lido como «votre», pelo sentido. O texto francês não foi mexido."
+  },
+  {
+   "bloco": "paragrafo 21",
+   "frances": "Le Seigneur nous parle par la bouche du prophète Osée.",
+   "traducao": "O Senhor nos fala pela boca do profeta Oseias.",
+   "nota": "Vianney atribui a imagem ao profeta Oseias; a nota 14 da edição remete a Is 49,15. Os dois conservados como estão. «enfant» traduzido por «menino» para que os pronomes não se confundam com os da mãe."
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "Les uns, aux animaux, de les nourrir, les autres, de les vêtir",
+   "traducao": "Aos animais, a uns, que os alimentem, a outros, que os vistam",
+   "nota": "Ordem embaralhada no francês; traduzido pelo sentido (aos animais, a uns que os alimentem, a outros que os vistam)."
+  },
+  {
+   "bloco": "nota 4",
+   "frances": "Les veilles, les veillées dans les Dombes",
+   "traducao": "Os serões, as veladas, nas Dombes",
+   "nota": "Os dois sinônimos franceses viram dois sinônimos portugueses. No texto, «veilles»/«veillées» são sempre «serões»."
+  },
+  {
+   "bloco": "nota 6",
+   "frances": "Hæc dicit Dominus : In loco hoc … III REG., XXI, 19, 23.",
+   "traducao": "Hæc dicit Dominus: In loco hoc … 3Rs 21,19.23.",
+   "nota": "Latim conservado, sem o espaço francês antes de «:». «III Reg.» é o 3º livro dos Reis da Vulgata (1Rs nas Bíblias de hoje); fica a numeração da edição."
+  },
+  {
+   "bloco": "nota 13",
+   "frances": "II REG. XVIII.",
+   "traducao": "2Rs 18.",
+   "nota": "2º livro dos Reis da Vulgata, que é o 2º de Samuel nas Bíblias de hoje (2Sm 18, a morte de Absalão). Fica a numeração da edição."
+  }
+ ],
+ "avisos_examinados": {
+  "paragrafo 21: frases": {
+   "aviso": "frases 21 no francês, 18 na tradução",
+   "exame": "Os três «Eh bien !» (M.F., allons plus loin; nous dit-il, quelle vengeance; nous dit ce prophète) → «Pois bem,». Nenhuma frase omitida."
+  },
+  "paragrafo 22: frases": {
+   "aviso": "frases 16 no francês, 14 na tradução",
+   "exame": "«Hélas ! M.F., rien de plus facile» → «Ai, meus irmãos, nada mais fácil» e «Eh bien ! Dieu n’a-t-il pas soin» → «Pois bem, Deus não cuida». Nenhuma frase omitida."
+  },
+  "paragrafo 2: frases": {
+   "aviso": "frases 16 no francês, 14 na tradução",
+   "exame": "O francês conta «pourquoi, M.F. ?» duas vezes (o ponto da abreviatura e o «?»), e «Eh bien ! mon ami» → «Pois bem, meu amigo». Nenhuma frase omitida."
+  },
+  "paragrafo 3: frases": {
+   "aviso": "frases 16 no francês, 14 na tradução",
+   "exame": "«Eh bien ! si cela ne suffit pas» → «Pois bem, se isso não basta» e «Hélas ! devons-nous dire» → «Ai, devemos dizer»: interjeições juntadas à frase seguinte. Nenhuma frase omitida."
+  },
+  "paragrafo 6: frases": {
+   "aviso": "frases 11 no francês, 9 na tradução",
+   "exame": "Os dois «Eh bien !» («Eh bien ! voyez…», «Eh bien ! faites…») → «Pois bem, vede…», «Pois bem, fazei…». Nenhuma frase omitida."
+  }
+ },
+ "medidas": [
+  {
+   "bloco": "paragrafo 1",
+   "palavras": [
+    361,
+    333
+   ],
+   "razao": 0.92,
+   "frases": [
+    12,
+    12
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 2",
+   "palavras": [
+    335,
+    316
+   ],
+   "razao": 0.94,
+   "frases": [
+    16,
+    14
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 3",
+   "palavras": [
+    380,
+    357
+   ],
+   "razao": 0.94,
+   "frases": [
+    16,
+    14
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 4",
+   "palavras": [
+    320,
+    300
+   ],
+   "razao": 0.94,
+   "frases": [
+    8,
+    8
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 5",
+   "palavras": [
+    168,
+    154
+   ],
+   "razao": 0.92,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 6",
+   "palavras": [
+    188,
+    182
+   ],
+   "razao": 0.97,
+   "frases": [
+    11,
+    9
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 7",
+   "palavras": [
+    367,
+    346
+   ],
+   "razao": 0.94,
+   "frases": [
+    14,
+    14
+   ],
+   "mf_irmaos": [
+    5,
+    5
+   ]
+  },
+  {
+   "bloco": "paragrafo 8",
+   "palavras": [
+    258,
+    238
+   ],
+   "razao": 0.92,
+   "frases": [
+    17,
+    16
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 9",
+   "palavras": [
+    398,
+    361
+   ],
+   "razao": 0.91,
+   "frases": [
+    13,
+    13
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 10",
+   "palavras": [
+    379,
+    365
+   ],
+   "razao": 0.96,
+   "frases": [
+    13,
+    12
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 11",
+   "palavras": [
+    294,
+    266
+   ],
+   "razao": 0.9,
+   "frases": [
+    17,
+    16
+   ],
+   "mf_irmaos": [
+    5,
+    5
+   ]
+  },
+  {
+   "bloco": "paragrafo 12",
+   "palavras": [
+    321,
+    309
+   ],
+   "razao": 0.96,
+   "frases": [
+    15,
+    14
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 13",
+   "palavras": [
+    726,
+    685
+   ],
+   "razao": 0.94,
+   "frases": [
+    45,
+    44
+   ],
+   "mf_irmaos": [
+    6,
+    6
+   ]
+  },
+  {
+   "bloco": "paragrafo 14",
+   "palavras": [
+    68,
+    65
+   ],
+   "razao": 0.96,
+   "frases": [
+    3,
+    3
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 15",
+   "palavras": [
+    238,
+    222
+   ],
+   "razao": 0.93,
+   "frases": [
+    13,
+    12
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 16",
+   "palavras": [
+    395,
+    375
+   ],
+   "razao": 0.95,
+   "frases": [
+    11,
+    10
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 17",
+   "palavras": [
+    208,
+    206
+   ],
+   "razao": 0.99,
+   "frases": [
+    10,
+    9
+   ],
+   "mf_irmaos": [
+    4,
+    4
+   ]
+  },
+  {
+   "bloco": "paragrafo 18",
+   "palavras": [
+    372,
+    377
+   ],
+   "razao": 1.01,
+   "frases": [
+    17,
+    17
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 19",
+   "palavras": [
+    120,
+    122
+   ],
+   "razao": 1.02,
+   "frases": [
+    13,
+    13
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 20",
+   "palavras": [
+    313,
+    287
+   ],
+   "razao": 0.92,
+   "frases": [
+    19,
+    19
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 21",
+   "palavras": [
+    387,
+    359
+   ],
+   "razao": 0.93,
+   "frases": [
+    21,
+    18
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 22",
+   "palavras": [
+    238,
+    216
+   ],
+   "razao": 0.91,
+   "frases": [
+    16,
+    14
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 23",
+   "palavras": [
+    113,
+    109
+   ],
+   "razao": 0.96,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  }
+ ]
+}

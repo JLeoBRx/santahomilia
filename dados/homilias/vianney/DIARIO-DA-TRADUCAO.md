@@ -25,9 +25,13 @@ descritas na entrada desse sermão e resumidas aqui.
 - **«Vous» a uma só pessoa → «tu».** O francês usa «vous» por cortesia mesmo
   com uma só pessoa. Em português, «vós» para uma pessoa só se usa com Deus;
   por isso: Cristo que interpela o pecador, o pregador que apostrofa «homme
-  sensuel», o pároco que fala com uma moça, todos com «tu».
-- **«O senhor»** quando o francês marca deferência com «Monsieur» (v06:
-  Doroteia que responde ao pároco).
+  sensuel», o pároco que fala com uma moça, todos com «tu». O mesmo quando
+  Vianney se volta para um só ouvinte com «mon ami»: a frase que traz a
+  apóstrofe vai para «tu», e o sermão volta ao «vós» quando volta aos fiéis
+  (v07).
+- **«O senhor»** quando o francês marca deferência: «Monsieur» (v06, Doroteia
+  que responde ao pároco) ou o fiel que objeta ao pregador (v07, «si vous
+  étiez à ma place»). Um paroquiano não trataria o seu pároco por «tu».
 - **A Deus e a Cristo, na oração, «vós»**, como na liturgia.
 - **Interjeições.** «Hélas !» → «Ai», «Eh bien !» → «Pois bem», «Ô mon Dieu !»
   → «Ó meu Deus!». O francês fecha a interjeição com «!» e recomeça a frase; o
@@ -43,8 +47,23 @@ descritas na entrada desse sermão e resumidas aqui.
   29.» → «Mt 11,29.»). Capítulo e versículo ficam como a edição dá, mesmo
   quando seguem a Vulgata ou não batem com o versículo citado: a tradução não
   emenda a edição. Quando não batem, a entrada do sermão diz.
+- **Livros dos Reis.** A edição usa a numeração da Vulgata («I–IV REG.»), em
+  que 1–2 Reis são os livros de Samuel de hoje. Fica a numeração da edição
+  («2Rs 18», «3Rs 21,19.23»), para não emendar a edição; a entrada do sermão diz
+  qual é o livro nas Bíblias de hoje (v07).
 - **Latim** (epígrafes, citações de Padres, notas em latim) fica como está na
-  edição, letra por letra, sem tradução.
+  edição, letra por letra, sem tradução. Na epígrafe, até o espaçamento fica
+  (é cópia da linha da edição); dentro das notas, a pontuação segue a
+  tipografia brasileira (v07, nota 6).
+- **Palavras supridas pelo editor de 1883**, entre parênteses no francês
+  («n’est-(elle) pas», «le vrai (Dieu)»): o parêntese fica em volta da palavra
+  portuguesa correspondente, mesmo quando o português não precisaria dela.
+- **Erros de impressão do francês** («II» por «Il», «voire» por «votre») são
+  traduzidos pelo sentido e registrados; o texto francês não é mexido na
+  tradução.
+- **Glossário que cresceu**: «chapelet» → «terço»; «veilles», «veillées»
+  (reuniões de inverno nas casas e nos estábulos) → «serões»; «domestiques» →
+  «criados»; «maîtres et maîtresses» (da casa) → «patrões e patroas».
 - **Pontuação.** Segue a do francês de 1883 sempre que o português a admite
   (ponto e vírgula, dois-pontos, ponto onde o francês tem ponto e não
   exclamação). Muda só o que a tipografia brasileira pede: sem espaço antes de
@@ -129,3 +148,63 @@ Tarefa 2-01 (piloto), 21/12/2026. Conferência: `revisao-traducao/v06.json`.
 - **Avisos.** Dois avisos de frases a menos (§§1 e 9): os «Hélas !» juntados
   à frase seguinte e a contagem dupla de «M.F. !» no francês. Nenhuma frase
   omitida.
+
+## v07 — Primeiro domingo do ano
+
+Tarefa 2-03, 21/12/2026. Conferência: `revisao-traducao/v07.json`.
+
+- **Epígrafe e §1: a figueira.** O francês diz «figuier» (masculino) e
+  «laissez-le»; em português a árvore é a figueira, e o latim também diz
+  «illam». Ficou «deixai-a».
+- **Tratamento na parábola (§1).** O dono manda ao vinhateiro: «corta-a» (uma
+  só pessoa, «tu»). O vinhateiro responde ao «Seigneur», que no sermão é Deus:
+  «deixai-a», «vós a cortareis», como a oração de Cristo ao Pai logo em seguida
+  («não os punais tão cedo»).
+- **«Mon ami» (§§2, 9, 19, 20).** Vianney se volta para um ouvinte: «Queres ser
+  feliz, meu amigo? Olha para o céu». Em §20, o trecho inteiro dirigido ao
+  «mon ami» («se não quisesses tapar os ouvidos…») fica em «tu», até «Mas não,
+  meus irmãos», que volta aos fiéis.
+- **§3.** A pergunta à criança do exemplo («qu’en devez-vous donc faire ?»):
+  «que deves fazer deles?».
+- **§13.** «pauvre et misérable victime des abîmes»: apóstrofe a um só; o
+  trecho vai para «tu» («Dizes-me que não tens má intenção…») até «Fala mais
+  claramente».
+- **§15.** «si vous étiez à ma place» é a objeção de um fiel ao pregador: «se
+  o senhor estivesse no meu lugar».
+- **Parênteses de 1883** (palavras supridas pelo editor): «não é (ela)
+  semelhante», «deveriam (fazer) morrer», «não ficará (sem) punição», «pelos
+  maus (exemplos)» (§13); «tão (capaz)» (§17); «o verdadeiro (Deus)» e «vós
+  (os) deveis tratar» (§16). Neste último, o pronome foi posto antes do verbo
+  para que ficasse sozinho entre parênteses, como no francês.
+- **Construções soltas traduzidas pelo sentido:** «les élèvent» sem sujeito
+  (§6: «e eles os criem», os pais); «se faire gloire à celui qui en dira le
+  plus» (§13: «a ver quem dirá mais»); «Les uns, aux animaux, de les nourrir,
+  les autres, de les vêtir» (§22: «Aos animais, a uns, que os alimentem, a
+  outros, que os vistam»).
+- **Erros de impressão do francês**, traduzidos pelo sentido e não corrigidos
+  no francês: «II serait» por «Il serait» (§10); «voire perte» por «votre
+  perte» (§19); um acento grave solto, «ce qu’il y a `encore» (§15), não
+  traduzido. O mesmo «II» por «Il» aparece em v05 («II veut être lui-même notre
+  Médiateur»). Fica como observação para o texto francês; a tradução não muda
+  o francês.
+- **§21.** Vianney atribui ao profeta Oseias a imagem da mãe e do filho; a
+  nota 14 da edição remete a Is 49,15. Os dois ficam como estão. «Enfant» ficou
+  «menino», para que os pronomes do filho não se confundam com os da mãe.
+- **§23.** O sermão termina interrompido («C’est ce que je .....»): «É o que eu
+  .....», com os mesmos pontos.
+- **Notas.**
+  - Nota 4 (de 1883): «Les veilles, les veillées» → «Os serões, as veladas»,
+    dois sinônimos como no francês.
+  - Nota 6: o latim de 3 Reis fica como está, sem o espaço francês antes de
+    «:»; «III REG., XXI, 19, 23.» → «3Rs 21,19.23.» (1Rs 21 nas Bíblias de
+    hoje).
+  - Nota 9: «Tb 2,18» («os filhos dos santos») é versículo da Vulgata, que não
+    tem correspondente exato nas Bíblias de hoje.
+  - Nota 13: «II REG. XVIII.» → «2Rs 18.» (2Sm 18 nas Bíblias de hoje, a morte
+    de Absalão).
+- **Segunda leitura.** Três mudanças: duas vírgulas do francês no lugar de
+  dois-pontos (§2, §13) e um «mesmos» acrescentado sem apoio no francês,
+  retirado (§9).
+- **Avisos.** Cinco avisos de frases a menos (§§2, 3, 6, 21, 22), todos de «Eh
+  bien !» → «Pois bem,» e «Hélas !» → «Ai,», mais a contagem dupla de «M.F. ?».
+  Nenhuma frase omitida.

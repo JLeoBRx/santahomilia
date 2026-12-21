@@ -28,7 +28,9 @@ ficam no `DIARIO-DA-TRADUCAO.md`, que acompanha cada commit de tradução.
 - **Português do Brasil**, sóbrio, de pregação, sem coloquialismos.
 - **Tratamento.** O «vous» dirigido aos fiéis é «vós», como na linguagem
   litúrgica; o «vous» dirigido a uma só pessoa (por exemplo, Cristo que interpela
-  «Misérable chrétien») é «tu».
+  «Misérable chrétien») é «tu». A frase com «mon ami» (apóstrofe a um só
+  ouvinte) vai para «tu» (v07). Quando quem fala marca deferência («Monsieur»,
+  ou o fiel que objeta ao pregador), «o senhor» (v06, v07).
 - **Tipografia brasileira.** Sem o espaço francês antes de «! ? ; :»; aspas
   “assim”; ordinais «1º, 2º»; os números de seção «I. –», «II. –» conservados.
 
@@ -38,12 +40,16 @@ ficam no `DIARIO-DA-TRADUCAO.md`, que acompanha cada commit de tradução.
   vezes parafraseia; não se substituem por uma tradução bíblica moderna.
 - **Referências** no padrão brasileiro: «(S. Luc, II, 10.)» → «(Lc 2,10)»;
   «MATTH., XI, 29.» → «Mt 11,29.». Só muda a forma: capítulo e versículo ficam
-  como a edição dá, mesmo quando a numeração é a da Vulgata.
+  como a edição dá, mesmo quando a numeração é a da Vulgata. Os livros dos
+  Reis ficam com a numeração da Vulgata: «I–IV REG.» → «1Rs»–«4Rs» (nas Bíblias
+  de hoje, 1–2 Samuel e 1–2 Reis); o diário diz o livro de hoje (v07).
 - **Epígrafe.** O latim fica como está na edição; a tradução vem do francês da
   edição; a referência no padrão brasileiro. Quando a edição continua o latim
   numa segunda linha e emenda nela o começo da tradução francesa (v06), o número
   de linhas fica o mesmo: o latim inteiro nas primeiras linhas, a tradução
   portuguesa inteira na linha seguinte.
+- **Latim dentro das notas**: as palavras ficam como estão; a pontuação segue
+  a tipografia brasileira, sem o espaço francês antes de «:» (v07).
 - **Padres e outros autores** citados nas notas: o título latino ou francês
   fica como está (por exemplo, «In Nativ. Domini, Sermo V, I.»;
   «Manuel biblique»); traduz-se só o texto da nota.
@@ -71,6 +77,10 @@ ficam no `DIARIO-DA-TRADUCAO.md`, que acompanha cada commit de tradução.
 | tribunal de la pénitence | tribunal da penitência |
 | crèche | manjedoura |
 | lieue | légua |
+| chapelet | terço |
+| veilles, veillées (reuniões de inverno) | serões |
+| domestiques | criados |
+| maîtres et maîtresses (da casa) | patrões e patroas |
 
 O glossário cresce a cada sermão; um termo novo entra aqui antes de ser usado
 de outro modo.
