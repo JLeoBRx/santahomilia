@@ -1372,3 +1372,72 @@ o ladrão de Saint-Denis (§14).
   menos em §13 (seis «Hélas !» juntados à frase seguinte); palavras
   francesas nas notas 4 e 9, que são título e nome próprio. Nenhuma frase
   omitida.
+
+## v22 — Sexta-feira Santa, «O pecado renova a paixão de Jesus Cristo»
+
+Tarefa 2-08, 21/12/2026. Conferência: `revisao-traducao/v22.json`. Cerca de
+3.900 palavras em 14 parágrafos e uma nota, de 1893 (1Cor 2,8). O sermão
+segue quatro pontos numerados («1°» a «4°» → «1º» a «4º»): a traição e o
+abandono, a preferência por Barrabás, o rei de teatro, o pé da cruz.
+Exemplos: São Lourenço (§5) e Santa Margarida (§8).
+
+- **Cabeçalho e epígrafe.** «VENDREDI SAINT / Le péché renouvelle la
+  passion de Jésus-Christ» → «SEXTA-FEIRA SANTA / O pecado renova a paixão
+  de Jesus Cristo». O latim fica como a edição dá, com o espaço antes dos
+  dois-pontos («Prolapsi sunt : rursum…»), porque a linha latina da
+  epígrafe não se muda; a tradução segue a francesa; «(Saint Paul aux
+  Hébreux, IV, 6.)» → «(Hb 4,6)», embora o texto esteja em Hb 6,6:
+  registrado, não corrigido.
+- **Tratamento.** Os fiéis, em «vós», também no exame de consciência de §4,
+  em que a edição põe o particípio ora no singular («pénétré», «venu»), ora
+  no plural («fâchés», «dignes»): o português segue a concordância de cada
+  frase. Deus e o Senhor, em «vós» (§3, §11, §13). O diálogo da consciência
+  com a paixão (§6) e São Lourenço ao imperador (§5) ficam em «tu», como na
+  edição. São Bernardo aos profanadores, em «vós» (§12).
+- **Parênteses de 1883**: só o da indicação do pregador, «(citer les
+  commandements.)» → «(citar os mandamentos.)» (§4), traduzida.
+- **O que ficou como a edição dá:** a referência da epígrafe; a vírgula e a
+  maiúscula depois de «4°» (§12); o objeto anteposto e retomado («et Jésus,
+  … ils veulent qu’on le fasse mourir», §1); o anacoluto do dragão («Mais
+  la sainte, ayant fait le signe de la croix, il creva à ses pieds», §8); a
+  frase elíptica «Mais, des chrétiens qui savent très bien…» (§11); o
+  sujeito deslocado «Elles l’outragent, ces femmes…» (§12); as aspas de
+  fechamento repetidas no fim do diálogo (§6); «enfant» no singular em
+  «vous êtes enfant de l’Église» (§4).
+- **Erros da edição lidos pelo sentido:** «Jésus-Christ. ?» (§2); «noire
+  fureur» por «notre fureur» (§7); «on de l’Église» por «ou» (§9); «le
+  genoux» por «le genou» (§10); «nous- même» por «nous-mêmes» (§14).
+- **Pontuação.** Saíram: as vírgulas entre sujeito e verbo (§2, §3, §7,
+  §10 duas vezes); a de «ce fut là peut-être même, la plaie» (§3); a que
+  separava o verbo do primeiro «ni» («nous ne craindrons, ni le monde»,
+  §5); a de «que là, était» (§5); a que cortava o «ne… que» («sur nos autels
+  et dans nos tabernacles, que pour», §11); as do «c’est … que» (§12, duas);
+  os pontos e vírgulas entre a subordinada e a principal (§3, §8, §11 duas
+  vezes) e antes do verbo dicendi intercalado («; reprennent nos passions»,
+  §6). Entraram: as que abrem incisos marcados de um lado só (§3, §5, §6,
+  §8); as das relativas explicativas depois de nome próprio («Barrabás,
+  que», §1; «Jesus Cristo, que é o meu esposo,», §8). Ficou a vírgula antes
+  do segundo termo da comparação («a Jesus Cristo, do que tudo», §2), como
+  em v21.
+- **Vocabulário.** «délivrer» (Pilatos) → «soltar»; «penchants» →
+  «inclinações»; «plaie» (a dor de Cristo abandonado) → «ferida»;
+  «libertins», «libertinage» → «libertinos», «libertinagem»; «petites
+  ignorantes», «petits ignorants» → «pequenas ignorantes», «pequenos
+  ignorantes», diminutivo de desprezo; «Vêpres» → «Vésperas»; «chapelets»
+  → «terços» (tabela); «offices» → «ofícios»; «fâchés d’avoir offensé» →
+  «pesarosos»; «jurer», «jurements» → «jurar», «juramentos»; «roi de
+  théâtre» → «rei de teatro»; «dérision» → «escárnio»; «prêtre idolâtre» →
+  «sacerdote idólatra» (o sacerdote pagão não é «padre»); «chevalet» →
+  «cavalete»; «nourrice» → «ama»; «se rebuter» → «desanimar» (tabela);
+  «sous» → «tostões»; «cabaret» → «taberna» (tabela); «entendre la messe»
+  → «ouvir missa»; «filles mondaines» → «moças mundanas»; «gourmandise» →
+  «gula»; «à loisir» → «devagar». Nomes: Pilatos, Barrabás, São Sisto,
+  São Lourenço, Valeriano, Santa Madalena, Santa Margarida, Olíbrio, São
+  Pedro, São Tomé, São João, São Paulo, São Bernardo.
+- **Notas.** A única nota, de 1893: «I COR. II, 8.» → «1Cor 2,8.».
+- **Segunda leitura.** Uma mudança: «Ousaria eu dizê-lo» (§11), no
+  condicional de «Oserais-je le dire». A pergunta exclamativa de §11
+  («cristãos, se não tivessem perdido a fé, poderiam eles aparecer…!»)
+  ficou com a inversão desde a primeira redação, pela lição de v21.
+- **Avisos.** Frases a menos em §4, §6, §9 e §11: em cada um, dois «Hélas
+  !» ou «Eh bien !» juntados à frase seguinte. Nenhuma frase omitida.
