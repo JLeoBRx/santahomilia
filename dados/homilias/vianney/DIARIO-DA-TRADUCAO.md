@@ -3678,3 +3678,71 @@ pastor Eucaristo e da sua mulher Maria, visitados por dois solitários
   juntados à frase seguinte; um de «meus irmãos» no §23, que traduz «mes
   frères»; três de palavra francesa (notas 8, 11 e 21), pelo título em
   francês. Nenhuma frase omitida.
+
+## v55 — Décimo sétimo domingo depois de Pentecostes, «Sobre a pureza»
+
+Tarefa 2-14, 22/12/2026. Conferência: `revisao-traducao/v55.json`. Do lote
+de dez (v49 a v58) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo
+tradutor (`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo
+revisor e revisão em `oficina/revisaoopus.md`. Cerca de 7.700 palavras em 25
+parágrafos e 21 notas, todas de 1893. O terceiro sermão do mesmo domingo.
+O §1 parte de «Bem-aventurados os que têm o coração puro»; a primeira
+parte mostra o preço da pureza pelos mártires (Santa Inês, §6; Santa
+Cecília e Valeriano, §8; Santa Potamiena, §10), e a segunda, o que a faz
+perder e o que a guarda (o fidalgo e a mulher, §22; a Virgem, §23).
+
+- **Cabeçalho e epígrafe.** Duas linhas: «DÉCIMO SÉTIMO DOMINGO DEPOIS DE
+  PENTECOSTES» e «Sobre a pureza». O latim fica letra por letra; a linha
+  francesa, «Bem-aventurados os que têm o coração puro, porque verão a
+  Deus.»; a referência → «(Mt 5,8)».
+- **Tratamento.** «Vós» ao auditório, aos coríntios (§1), aos pais de Inês
+  e à Virgem. Dentro dos relatos, «tu» nos dois sentidos (6.2; G-01): o
+  prefeito a Inês e Inês ao prefeito, «Bem podes fazer-me morrer, mas
+  jamais poderás fazer-me perder este tesouro:» e «não mereces essa graça»
+  (§6; R-v55-03, R-v55-04); o juiz a Potamiena e Potamiena ao juiz, «a tua
+  fúria puder inspirar-te a obedecer» e «Ao menos, ordena, disse-lhe ela»
+  (§10; R-v55-08, R-v55-09); Cecília e Valeriano (§8, G-03); a mulher ao
+  marido, «Ah! meu amigo, agradeço-te» (§22). A criada ao patrão, com
+  deferência: «Ouça a voz dela» (§22, R-v55-21).
+- **Parênteses de 1883.** Os trinta e um, cada um em volta da palavra
+  portuguesa correspondente; o «(pas)» que 1883 supre é a negação, «O
+  nosso corpo (não) parece voltar» (§16, R-v55-13).
+- **O que ficou como a edição dá.** O «I. –» do §2 e o «II. –» do §13; as
+  frases interrompidas dos §8, §12 e §22, com os pontos de suspensão; o
+  espaço antes dos quatro pontos no §20; o latim das notas com os erros
+  de impressão («sepciem», «sapinltiæ», «Doninum», «ilium», «pracordiis»);
+  a nota 13, «Pr 9,9.», como a edição imprime («PROV. IX, 9.»), embora a
+  frase citada seja do Eclesiástico, 9,9 (G-07); as notas só com
+  «RIBADENEIRA» e a data, em francês («RIBADENEIRA, au 21 janvier.»); a
+  nota 18, «Vie des Pères du désert, t.V, p.264.», em francês.
+- **Erros da edição lidos pelo sentido.** «Rappelez vous» sem hífen (§1);
+  «n’en n’ont» e «IL» maiúsculo (§7); «là» com acento (§15); «surs» (§16);
+  o ponto que falta antes de «Cette» no §22, «ficar até de manhã. Essa
+  pobre mulher» (R-v55-17); «en, s’écriant» (§22).
+- **Vocabulário.** «Potamienne» → «Potamiena», sem o circunflexo (§10;
+  R-v55-06, R-v55-10; G-04); «plutôt que de» → «em vez de» (§2, §7, §18,
+  §19); «suppôts» → «sequazes do inferno» (§12, R-v55-11); «ferme la porte de sa chambre à
+  clé» → «fecha à chave a porta do quarto» (§22, R-v55-18); «s’il vous plaît», na
+  oração → «devolvei-lhe, se vos apraz, a vida» (§22, R-v55-20); «La
+  voici» → «Ei-la:» (§23, R-v55-22); «comment se fait-il que» → «como é
+  possível que pais e mães» (§24, R-v55-24); «les personnes du sexe» → «às
+  pessoas do sexo feminino» (§24, G-02); «gentilhomme» → «fidalgo»,
+  «éploré» → «debulhado em lágrimas» (§22, G-05); «maîtres et maîtresses»
+  → «patrões e patroas»; «d’après cela» → «segundo isso».
+- **Notas.** As vinte e uma de 1893, com as referências no padrão
+  brasileiro; a nota 14 mista, com a frase traduzida e o latim letra por
+  letra, sem o espaço francês antes do sinal («donum:», G-06). As
+  referências não foram conferidas contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; vinte e quatro correções do revisor, todas na conferência (24
+  mudanças, 24 dúvidas): as acima; a pergunta negativa que 1883 não fecha
+  com interrogação, lida como afirmação, «só essas palavras deveriam bem
+  fazer-nos compreender» (§1, R-L3-03), e a positiva fechada com ponto,
+  lida como negação, «não a deixareis nas chamas, pois» (§22, R-v55-19);
+  «Olha o que te preparam» (§10, sem o «se» indeterminado); «ela logo nos
+  terá queimado e devorado» (§13); «ataram-no com laços de seda» (§18);
+  «assim que lhe reza» (§23).
+- **Avisos.** Um de frases (§12), pelo «Ai,» juntado à frase seguinte; um
+  de palavra francesa na nota 18, pelo título em francês. Nenhuma frase
+  omitida.
