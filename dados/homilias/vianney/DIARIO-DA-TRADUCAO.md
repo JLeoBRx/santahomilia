@@ -4638,3 +4638,59 @@ devemos fazer para lhes testemunhar a nossa gratidão (§14–§22).
 - **Avisos.** Dois de frases (§17, §21), pelo «Hélas !» juntado à frase
   seguinte e pelo «M.F.» seguido de vírgula; três de palavra francesa (notas
   3, 31 e 34), pelos títulos e pelo latim das notas. Nenhuma frase omitida.
+
+## v71 — 1º de novembro, Festa de Todos os Santos, «Sobre a Santidade»
+
+Tarefa 2-16, 22/12/2026. Conferência: `revisao-traducao/v71.json`. Do lote
+de dez (v69 a v78) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo revisor e
+revisão em `oficina/revisaoopus.md`. Cerca de 4.000 palavras no francês
+(parágrafos e notas), em 14 parágrafos e 14 notas (13 de 1893 e 1 de 1883).
+Da obrigação de nos tornarmos santos (§1), o sermão mostra em que consiste a
+santidade (§2–§7) e que podemos adquiri-la tão bem quanto os santos, que
+tiveram os mesmos obstáculos e os mesmos socorros que nós (§8–§14).
+
+- **Cabeçalho e epígrafe.** Três linhas, como a edição: «1º DE NOVEMBRO»,
+  «FESTA DE TODOS OS SANTOS» e «Sobre a Santidade». O latim letra por letra;
+  a linha francesa, no singular como 1883 a imprime, → «Sede santo, porque
+  eu sou santo.», e o §1 abre com a mesma frase (G-01); a referência → «(Lv
+  19,2)».
+- **Tratamento.** «Vós» ao auditório e aos pais (§4), e dos santos e de
+  Cristo, citados, aos cristãos. «Tu» nas falas de relato a uma só pessoa: o
+  confessor à mãe, o padre a uma fiel; a mãe à filha; as companheiras a
+  Angélica e Angélica à que lhe respondeu só (§6). A mãe ao confessor, a
+  leiga ao padre, em «o senhor», «tanto quanto o senhor» (R-v71-03);
+  Angélica ao grupo, em «vós» (G-09 a G-15).
+- **Parênteses de 1883.** Quatro: «(pura)» (§5), «(dê)» (§6), «(estão)»
+  (§13) e «(devemos)» (§14).
+- **O que ficou como a edição dá.** «Sede santo» no singular (epígrafe e
+  §1); «RIBADEBERIA» na nota 4; a nota 1 sem ponto final; a nota 8, «Ibid.
+  t.V, p.379.»; «tome III, p. 217» na nota 2, com a página da edição
+  francesa.
+- **Erros da edição lidos pelo sentido.** «Écoulez» lido «Écoutez» (§2); «II
+  rend» lido «Il rend» (§4); «com-blerons», com o hífen de fim de linha,
+  lido «comblerons» (§4).
+- **Vocabulário.** «une jeune fille de Franche-Comté» → «uma jovem do
+  Franco-Condado» (§6; R-v71-01, G-08); «la raillaient» → «zombavam dela»
+  (§6; R-v71-02); o «y» pleonástico sai (§6; R-v71-04, G-16); «mépriser et
+  fuir le monde» → «desprezou o mundo e dele fugiu» (§8; R-v71-05); «la
+  retraite» → «o retiro» (§8; R-v71-06); «N’est-ce pas dire» → «Não é isso,
+  pois, dizer» (§9; R-v71-07, G-17); «Que sert à l’homme» → «De que serve ao
+  homem» (§13; R-v71-08, G-20); «Ne sont-ce pas une grâce» → «Não são uma
+  graça esses remorsos» (§13; R-v71-09); «maître» → «patrão»; «domestique» →
+  «criado»; «remettre» (os pecados) → «remitir» (G-19).
+- **Notas.** As de 1893 com as referências no padrão brasileiro («Mt 7»,
+  «Eclo 31,9-10.», «1Tm 5; Ef 5.», «Sl 33,13-15.», «1Cor 6,2.», «Sl 101,10;
+  6,7.»); a nota 2 de 1883, que remete ao sermão do 17º domingo depois de
+  Pentecostes, traduzida, com a página da edição; a nota 3 com a frase do
+  editor traduzida; a nota 4, só de nome e data de Ribadeneira, em francês;
+  a nota 7 com o título «Vie des Pères du désert». As referências não foram
+  conferidas contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; nove correções do revisor, todas na conferência (9 mudanças, 23
+  dúvidas): as acima. A negativa fechada com ponto afirma, «Citarei ainda»
+  (§5; R-L3-03).
+- **Avisos.** Dois de frases (§6, §11) e um de razão de palavras (§10), com
+  exame escrito; um de palavra francesa (nota 7), pelo título da obra.
+  Nenhuma frase omitida.
