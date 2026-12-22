@@ -2772,7 +2772,7 @@
   },
   "etapa_2": {
    "nome": "Tradução portuguesa",
-   "estado": "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20), 2-08 (v21, v22, v23) e 2-09 (v24, v25, v26) aprovados em 2026-12-21; oficina de tradução: ciclo 1 (2-10, v27) aprovado em 2026-12-21, ciclo 2 (2-11, v28) aprovado em 2026-12-22, ciclo 3 (2-12, lote de dez, v29 a v38) fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 4 (2-13, v39 a v48, fluxo novo: o tradutor só traduz, o revisor aplica as correções) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 5 (2-14, v49 a v58, fluxo novo) autorizado em 2026-12-22, revisado em 2026-12-22, fechados até agora v49, v50, v51, v52, v53; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v34, v35, v36, v37, v38, v33, v39, v40, v41, v42, v43, v44, v45, v46, v47, v48, v49, v50, v51, v52, v53",
+   "estado": "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20), 2-08 (v21, v22, v23) e 2-09 (v24, v25, v26) aprovados em 2026-12-21; oficina de tradução: ciclo 1 (2-10, v27) aprovado em 2026-12-21, ciclo 2 (2-11, v28) aprovado em 2026-12-22, ciclo 3 (2-12, lote de dez, v29 a v38) fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 4 (2-13, v39 a v48, fluxo novo: o tradutor só traduz, o revisor aplica as correções) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 5 (2-14, v49 a v58, fluxo novo) autorizado em 2026-12-22, revisado em 2026-12-22, fechados até agora v49, v50, v51, v52, v53, v54; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v34, v35, v36, v37, v38, v33, v39, v40, v41, v42, v43, v44, v45, v46, v47, v48, v49, v50, v51, v52, v53, v54",
    "decidida_em": "2026-12-21",
    "decisao": "«Vejo que distribuir será um trabalho grande neste, diferente de Antônio. Então minha proposta é traduzir e depois estudarmos a distribuição.» A tradução vem antes da distribuição no calendário. No site, só o português, como os demais santos («não precisa ficar os dois idiomas no site não, apenas em português igual os demais. O uso do site é mais pessoal do que público.», 2026-12-21).",
    "base": "texto francês revisto pela edição de 1883 (Etapa 1); os 8 inéditos com a ressalva V1",
@@ -3101,9 +3101,10 @@
       "v50": "traduzido e conferido (revisao-traducao/v50.json): 21 mudanças registradas (todas do revisor), 25 dúvidas registradas, 4 avisos examinados (frases em §5, §13; razão de palavras em §10; palavra francesa em nota 9); 11 notas (10 de 1893, 1 de 1883)",
       "v51": "traduzido e conferido (revisao-traducao/v51.json): 11 mudanças registradas (todas do revisor), 26 dúvidas registradas, 8 avisos examinados (frases em §4, §9, §11, §14, §15; palavra francesa em §18, nota 10, nota 17); 18 notas (18 de 1893)",
       "v52": "traduzido e conferido (revisao-traducao/v52.json): 10 mudanças registradas (todas do revisor), 24 dúvidas registradas, 10 avisos examinados (frases em §6, §9, §13; palavra francesa em §8, nota 8, nota 11, nota 14, nota 16, nota 18, nota 35); 38 notas (35 de 1893, 3 de 1883)",
-      "v53": "traduzido e conferido (revisao-traducao/v53.json): 20 mudanças registradas (todas do revisor), 25 dúvidas registradas, 5 avisos examinados (frases em §3, §8, §13, §14, §17); 15 notas (15 de 1893)"
+      "v53": "traduzido e conferido (revisao-traducao/v53.json): 20 mudanças registradas (todas do revisor), 25 dúvidas registradas, 5 avisos examinados (frases em §3, §8, §13, §14, §17); 15 notas (15 de 1893)",
+      "v54": "traduzido e conferido (revisao-traducao/v54.json): 22 mudanças registradas (todas do revisor), 25 dúvidas registradas, 7 avisos examinados (frases em §4, §18, §24; «meus irmãos» em §23; palavra francesa em nota 8, nota 11, nota 21); 21 notas (18 de 1893, 3 de 1883)"
      },
-     "situacao": "fechamento em andamento (revisor, um sermão por commit): fechados v49, v50, v51, v52, v53"
+     "situacao": "fechamento em andamento (revisor, um sermão por commit): fechados v49, v50, v51, v52, v53, v54"
     }
    ],
    "traduzidos": [
@@ -3449,6 +3450,13 @@
      "data": "2026-12-22",
      "arquivo": "portugues/v53.txt",
      "conferencia": "revisao-traducao/v53.json"
+    },
+    {
+     "sermao": "v54",
+     "tarefa": "2-14",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v54.txt",
+     "conferencia": "revisao-traducao/v54.json"
     }
    ],
    "criterios_historico": [
@@ -3549,7 +3557,7 @@
       ],
       "tarefa": "2-14",
       "como": "lote de dez no fluxo novo (fluxo_desde_ciclo_4)",
-      "situacao": "revisado (APROVADO PARA FECHAMENTO, os dez); fechamento em andamento: v49, v50, v51, v52, v53",
+      "situacao": "revisado (APROVADO PARA FECHAMENTO, os dez); fechamento em andamento: v49, v50, v51, v52, v53, v54",
       "autorizacao": "«Claro, bom trabalho» (responsável, 2026-12-22), em resposta à pergunta «O senhor aprova o lote v39 a v48 e autoriza o ciclo 5 (v49 a v58)?», depois do relatório do fechamento do lote.",
       "preparacao": "oficina/revisaoopus.md, «Próxima tarefa» (ciclo 5): a lista dos dez com os dados contados nos arquivos, as lições do ciclo 4 e sete pontos de atenção (epígrafes, cabeçalho do v54, nota sem chamada do v52, notas de 1883 do v56, Ribadeneira, Vie des Pères du désert, Padre Lejeune)",
       "revisoes": [

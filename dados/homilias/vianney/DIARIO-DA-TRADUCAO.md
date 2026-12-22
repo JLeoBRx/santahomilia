@@ -3613,3 +3613,68 @@ Deus e o que ele pede (São Domingos, §21).
   preenchido todos os desejos» e «Um dia em que foi preso» (§21).
 - **Avisos.** Cinco de frases (§3, §8, §13, §14, §17), pelos «Ai,», «Pois
   bem,» e «Como,» juntados à frase seguinte. Nenhuma frase omitida.
+
+## v54 — Décimo sétimo domingo depois de Pentecostes, «Sobre a Caridade (Fragmentos)»
+
+Tarefa 2-14, 22/12/2026. Conferência: `revisao-traducao/v54.json`. Do lote
+de dez (v49 a v58) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo
+tradutor (`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo
+revisor e revisão em `oficina/revisaoopus.md`. Cerca de 8.000 palavras em 32
+parágrafos e 21 notas (18 de 1893, 3 de 1883). O mesmo domingo do v53. Os
+fragmentos tratam da caridade para com o próximo: a esmola (Tobias e o
+filho, §12 e §14), o perdão e a mansidão (Moisés, §24), e o exemplo do
+pastor Eucaristo e da sua mulher Maria, visitados por dois solitários
+(§31).
+
+- **Cabeçalho e epígrafe.** Três linhas: «DÉCIMO SÉTIMO DOMINGO DEPOIS DE
+  PENTECOSTES», «Sobre a Caridade» e «(Fragmentos)», a terceira traduzida
+  no lugar. O latim fica letra por letra; a linha francesa em «vós» e sem
+  ponto final, como a edição, «Amareis o Senhor de todo o vosso coração»;
+  a referência → «(Mt 22,37)».
+- **Tratamento.** «Vós» ao auditório e a Deus em oração; no plural também
+  o «vous-même» e o adjetivo que só concorda com o «vous»: «Vede vós mesmos
+  que repugnância» (§18, R-v54-11, G-03), «ficaríeis mais contentes que»
+  (§20, R-v54-12). «Tu» de «Ai, meu amigo» até «mereceste» (§21, G-04) e de
+  Tobias ao filho (G-05). Na cena do §31, os solitários tratam Maria por «a
+  senhora» («A senhora se chama, pois, Maria») e Eucaristo por «o senhor»
+  («diga-nos como vive e de que maneira o senhor e a sua mulher servem o
+  bom Deus»; «O senhor tem inimigos»; R-v54-20, -21, -22; G-02); Eucaristo
+  aos dois, «Meus padres, é bem a vós», plural.
+- **Parênteses de 1883.** Os vinte e seis, cada um em volta da palavra
+  portuguesa correspondente; «Vede a quem preferis (dar) esmola» (§18,
+  R-v54-10) e «por termos dado alguma (pequena) coisa» (§17, R-v54-07).
+- **O que ficou como a edição dá.** O «I. –» do §3 e o «II. –» do §23; as
+  perguntas que 1883 fecha com ponto no §1 e no §5 (G-01); o «qui….» do
+  §32; a nota 9, «Ibid. p. 14», e a nota 20 sem ponto final; a nota 10,
+  só nome e data, em francês («Ribadeneira au 17 juillet.»).
+- **Erros da edição lidos pelo sentido.** «aimé» por «aime» e «on» por «ou»
+  (§13); o ponto que falta antes de «Mais» no §14, «a um pobre. Mas
+  correu» (R-v54-03); «II NUM, XII.» (nota 17), lido «Nm 12.», porque o
+  episódio é o de Números 12 e o «II» não corresponde a livro (G-08);
+  «MATTH. VII, 21..», com o ponto dobrado (nota 19) → «Mt 7,21.».
+- **Vocabulário.** «plutôt que de» → «em vez de» (§3, R-v54-01); «faire
+  l’aumône» → «dar esmola» (§16, R-v54-05, R-v54-06); «s’il vous plaît»,
+  dito a Deus → «perdoai-lhe, se vos apraz» (§24, R-v54-16); Moisés, «o
+  mais manso dos homens» (§24, Nm 12,3; R-v54-17, G-07), e «doce» dito da
+  caridade no §21; «je ne suis pas fâché après», da cólera → «não fico
+  zangado depois» (§21, R-v54-13), e «fâché de» → «pesaroso» (§20); «par
+  un cheveu de son cou», de Ct 4,9 → «com um cabelo do seu pescoço» (§22,
+  R-v54-15); «dans la seule vue de» → «com a única intenção de»; «fumier»
+  → «monturo»; «me direz-vous» → «dir-me-eis».
+- **Notas.** As dezoito de 1893, com as referências no padrão brasileiro e
+  o título «Vie des Pères du désert» em francês. As três de 1883 (notas 1,
+  6 e 13), do Venerável, traduzidas. As referências não foram conferidas
+  contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; vinte e duas correções do revisor, todas na conferência (22
+  mudanças, 25 dúvidas): as acima; «censurar a conduta deles» (§8); «se
+  damos a todos os pobres, logo ficaremos pobres nós mesmos» (§14); «por
+  vos pagarem com ingratidão» e «prefiramos sempre» (§17); a pergunta
+  negativa fechada com ponto, lida como afirmação, «Devemos bem olhar-nos
+  como demasiado felizes de que queiram suportar-nos» (§21, R-L3-03);
+  «não basta dizer que o amamos» e «por quem (somos responsáveis)» (§30).
+- **Avisos.** Três de frases (§4, §18, §24), pelos «Ai,» e «Pois bem,»
+  juntados à frase seguinte; um de «meus irmãos» no §23, que traduz «mes
+  frères»; três de palavra francesa (notas 8, 11 e 21), pelo título em
+  francês. Nenhuma frase omitida.
