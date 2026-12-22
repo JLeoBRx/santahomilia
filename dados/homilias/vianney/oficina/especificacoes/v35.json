@@ -5,6 +5,120 @@
    "antes": "Ouve-se dizer de vós, com razão, que não valeis",
    "depois": "Ouvem-vos dizer, com razão, que não valeis",
    "motivo": "Segunda leitura: «L’on vous entend dire»: o sujeito indeterminado fica em «ouvem-vos dizer»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "“Zaqueu, descei, porque quero ir, hoje, hospedar-me em vossa casa.”",
+   "depois": "“Zaqueu, desce, porque quero ir, hoje, hospedar-me em tua casa.”",
+   "motivo": "Revisão 1 (R-v35-01): Jesus a Zaqueu, uma só pessoa dentro do relato: «tu» (seção 6.2); Lc 19,5 é em «tu»."
+  },
+  {
+   "bloco": "paragrafo 1",
+   "antes": "Eh quê! meus irmãos, uma alma",
+   "depois": "Como, meus irmãos, uma alma",
+   "motivo": "Revisão 1 (R-v35-02): «Eh quoi !» → «Como,» (seção 6.3; v06, v07, v10, v11)."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "expondes-vos a cometer um grande pecado",
+   "depois": "expondes-vos a cometer um pecado grave",
+   "motivo": "Revisão 1 (R-v35-02): «gros péché» → «pecado grave» (seção 6.3; v09, v25)."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "depois de ter confessado grandes pecados mortais",
+   "depois": "depois de ter confessado pecados mortais graves",
+   "motivo": "Revisão 1 (R-v35-02): «gros péchés mortels» → «pecados mortais graves» (seção 6.3)."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "Temos horror a esses grandes pecados",
+   "depois": "Temos horror a esses pecados graves",
+   "motivo": "Revisão 1 (R-v35-02): «gros péchés» → «pecados graves» (seção 6.3)."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "Não é porque este o tinha recebido",
+   "depois": "É porque este o tinha recebido",
+   "motivo": "Revisão 1 (R-v35-03): pergunta negativa que 1883 fecha com ponto: sentido afirmativo, sem «?»."
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "Ao contrário, poderá achar o bastante",
+   "depois": "Ao contrário, nunca achará o bastante",
+   "motivo": "Revisão 1 (R-v35-03): pergunta negativa fechada com ponto: sentido afirmativo («nunca achará o bastante»), sem «?»."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "vinde, por favor, ao fundo do meu coração",
+   "depois": "vinde, se vos apraz, ao fundo do meu coração",
+   "motivo": "Revisão 1 (R-v35-04): «de grâce» → «se vos apraz» na oração, em «vós» a Deus (seção 6.3); o «por piedade» não serve a este pedido de amor."
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "o seu só desejo seria recompensado",
+   "depois": "o seu simples desejo seria recompensado",
+   "motivo": "Revisão 1 (R-v35-05): «son seul désir» é «o seu simples desejo» (R-v28-04)."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "a só visita de Jesus Cristo",
+   "depois": "só a visita de Jesus Cristo",
+   "motivo": "Revisão 1 (R-v35-05): ordem: «só a visita»."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "ele só é tão rico",
+   "depois": "ele sozinho é tão rico",
+   "motivo": "Revisão 1 (R-v35-05): «seul» → «sozinho»."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "talvez me direis ainda",
+   "depois": "talvez me digais ainda",
+   "motivo": "Revisão 1 (R-v35-06): «talvez» pede o subjuntivo."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "quanto não se a compreende",
+   "depois": "quanto não a compreendem",
+   "motivo": "Revisão 1 (R-v35-06): «tanto mais que não a compreendem»: plural do «on»."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "e tenha boa opinião",
+   "depois": "e tivesse boa opinião",
+   "motivo": "Revisão 1 (R-v35-06): «gostaríeis que… vos amasse e tivesse»: tempo concordante."
+  },
+  {
+   "bloco": "paragrafo 1",
+   "antes": "ai! como",
+   "depois": "ai, como",
+   "motivo": "Revisão 1 (R-v35-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "pois bem! tornamo-nos",
+   "depois": "pois bem, tornamo-nos",
+   "motivo": "Revisão 1 (R-v35-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "pois bem! meus",
+   "depois": "pois bem, meus",
+   "motivo": "Revisão 1 (R-v35-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "Pois bem! quem",
+   "depois": "Pois bem, quem",
+   "motivo": "Revisão 1 (R-v35-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "Ai! quase",
+   "depois": "Ai, quase",
+   "motivo": "Revisão 1 (R-v35-02): Fórmula fixa da seção 6.3."
   }
  ],
  "duvidas": [
@@ -131,7 +245,7 @@
   {
    "bloco": "paragrafo 17",
    "frances": "vous voudriez que tout le monde vous aimât et ait bonne opinion de vous",
-   "traducao": "gostaríeis que todo o mundo vos amasse e tenha boa opinião de vós",
+   "traducao": "gostaríeis que todo o mundo vos amasse e tivesse boa opinião de vós",
    "nota": "o francês mistura o imperfeito e o presente do subjuntivo; mantida a mistura, como a edição dá"
   },
   {
@@ -161,7 +275,7 @@
   {
    "bloco": "paragrafo 1",
    "frances": "Eh quoi ! M.F., une âme se nourrir de son Sauveur !...",
-   "traducao": "Eh quê! meus irmãos, uma alma alimentar-se do seu Salvador!...",
+   "traducao": "Como, meus irmãos, uma alma alimentar-se do seu Salvador!...",
    "nota": "«Eh quoi !» → «Eh quê!»; infinitivo exclamativo mantido"
   },
   {
@@ -189,5 +303,7 @@
    "nota": "o espaço antes da vírgula depois da chamada de nota («[^1] ,») não passa para o português; a chamada fica na mesma posição"
   }
  ],
- "exames": {}
+ "exames": {
+  "paragrafo 1: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 21 e o português 19. A diferença de 2 vem de: «Hélas !» (1), «Eh bien !» (0) e «Eh quoi !» (1), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0), que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+ }
 }
