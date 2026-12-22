@@ -1947,6 +1947,17 @@ deste lote.
 
 **Veredito:** APROVADO PARA FECHAMENTO.
 
+**Correção do revisor no fechamento (2026-12-22):** a correção R-v44-20
+estava errada. «Il ne faut pas se contenter de s’accuser» é instrução, uma
+proibição (lição 4; R-v42-10), e «Não é preciso» dizia «não há
+necessidade». Com o verbo pronominal, a forma impessoal com «se» não serve;
+o «nós» é o da frase anterior («que o sacerdote nos dá»).
+
+- **R-v44-35** (§17): «Não é preciso contentar-se em acusar-se» → «Não nos
+  devemos contentar em acusar-nos».
+- **R-v44-36** (§17): «de ter faltado à sua penitência; mas» → «de ter
+  faltado à nossa penitência; mas». O possessivo acompanha o «nós».
+
 #### v45
 
 **Decisões G:**

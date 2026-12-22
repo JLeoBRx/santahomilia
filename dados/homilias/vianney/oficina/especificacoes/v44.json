@@ -117,8 +117,8 @@
   {
    "bloco": "paragrafo 17",
    "antes": "Não se deve contentar em acusar-se",
-   "depois": "Não é preciso contentar-se em acusar-se",
-   "motivo": "R-v44-20 (revisor): «Il ne faut pas se contenter de s’accuser»: o «se» de «contentar-se» faltava"
+   "depois": "Não nos devemos contentar em acusar-nos",
+   "motivo": "R-v44-20 (revisor): «Il ne faut pas se contenter de s’accuser»: o «se» de «contentar-se» faltava [«depois» acertado por R-v44-35]"
   },
   {
    "bloco": "paragrafo 17",
@@ -203,6 +203,18 @@
    "antes": "não é preciso escutar nada, vamos confessá-los depressa;",
    "depois": "não se deve escutar nada, depressa confessá-los;",
    "motivo": "R-v44-34 (revisor): «il ne faut rien écouter» é proibição (R-v42-10); «vite les avouer» é infinitivo, sem o «vamos» acrescentado"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "Não é preciso contentar-se em acusar-se",
+   "depois": "Não nos devemos contentar em acusar-nos",
+   "motivo": "R-v44-35 (revisor): no fechamento, corrige R-v44-20: «Il ne faut pas se contenter» é instrução, proibição (R-v42-10); «Não é preciso» dizia «não há necessidade». Com o verbo pronominal, a forma impessoal com «se» não serve; o «nós» é o da frase anterior («que o sacerdote nos dá»)"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "de ter faltado à sua penitência; mas",
+   "depois": "de ter faltado à nossa penitência; mas",
+   "motivo": "R-v44-36 (revisor): no fechamento, com R-v44-35: o possessivo acompanha o «nós»"
   }
  ],
  "duvidas": [

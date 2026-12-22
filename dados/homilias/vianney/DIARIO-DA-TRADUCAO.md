@@ -2956,3 +2956,70 @@ consequências; 3º a necessidade e a dificuldade de repará-la (§19–§23).
 - **Avisos.** Quatro de frases (§1, §9, §16, §20), pelos «Ai,» juntados à
   frase seguinte; um de palavra francesa na nota 15, que é a sigla «Est».
   Nenhuma frase omitida.
+
+## v44 — Décimo primeiro domingo depois de Pentecostes, «Sobre os pecados escondidos na confissão»
+
+Tarefa 2-13, 22/12/2026. Conferência: `revisao-traducao/v44.json`. Do lote
+de dez (v39 a v48) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo
+tradutor (`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo
+revisor e revisão em `oficina/revisaoopus.md`. Cerca de 7.900 palavras em 25
+parágrafos e 3 notas (2 de 1893, 1 de 1883). É o terceiro dos três sermões
+do mesmo domingo, depois do v42 e do v43. O §1 compara o surdo-mudo do
+Evangelho ao cristão que esconde os pecados e anuncia o plano: 1º quanto
+esse cristão é bárbaro e cruel para com Jesus Cristo (§2–§18); 2º a vida
+desgraçada dos que escondem os pecados e a misericórdia que os suporta
+(§19–§25).
+
+- **Cabeçalho e epígrafe.** Duas linhas: «DÉCIMO PRIMEIRO DOMINGO DEPOIS
+  DE PENTECOSTES» e «Sobre os pecados escondidos na confissão». O latim
+  fica idêntico; «Eis que apresentaram a Jesus Cristo um homem que era surdo
+  e mudo.»; «(S. Marc, VII, 32.)» → «(Mc 7,32)».
+- **Tratamento.** «Vós» aos fiéis. «Tu» nos «mon ami» (§11, «Ai, meu
+  amigo, quem te garante»; §14, «Ah! meu amigo, que preparas a ti
+  mesmo?»), até o fim de cada trecho, e nas falas a uma só pessoa: o pároco
+  à doente (§10, «Ora, minha boa, dize-mo em confissão, e te absolverei»),
+  o Padre à alma que aparece (§19), e o pregador ao que comunga em pecado,
+  no §24, pela revisão (R-v44-32): «Ah! infeliz, acabas de vender o teu
+  Deus! Vai, vai, pérfido, traidor Judas…», porque a apóstrofe é a um só. A
+  alma fala ao Padre com deferência, «o senhor» (§19). Os religiosos
+  invocam o defunto Pelágio em «vós» (§13: «Vós, Pelágio, que fostes tão
+  obediente»), no registro da oração, por decisão do revisor (G-03). A
+  apóstrofe à religião do §2 fica como o francês, «te» e depois «vós».
+- **Parênteses de 1883.** Os oitenta e cinco, cada um em volta da palavra
+  portuguesa correspondente, com a contração ou o pronome dentro quando é
+  o que 1883 supre: «(a obra do) teu furor» (§24), «mas (é preciso se)
+  aproximar» (§16), «(para a) confessar (foi)» (§19), «(Há) alguns» (§16).
+- **O que ficou como a edição dá.** O ponto que falta no §6 («o sacerdote
+  vos deu a permissão de comungar Se estais na dúvida»); o fim do §25, «É o
+  que...».
+- **Pontuação.** «Hélas !» → «Ai,», juntado à frase seguinte. No §19 a
+  aspa fecha antes de «perguntou-lhe o Padre», como na edição (R-v44-28).
+- **Vocabulário.** «Benedicite» e «Angelus» ficam, e «grâces», a oração
+  depois da refeição, → «graças» (§8); «mauvaises raisons» → «más razões»
+  (§8), os ditos das confissões; «Viatique» → «Viático» e «voirie» →
+  «monturo» (§13); «dans un si jeune homme» → «num homem tão jovem» (§13);
+  «cupidité» → «cupidez» (§15); «Il est rapporté par le Père Jean Romain» →
+  «Conta o Padre João Romano, da Companhia de Jesus» (§19, R-v44-24), como
+  no v30; «Le voici» → «ei-lo» (§25). «Vous vous accusez bien», «vous vous
+  trompez» são indicativo: «Acusais-vos bem de ter…» (seis vezes no §8) e
+  «Enganais-vos» (§9), pela revisão (R-v44-04 a R-v44-10). O futuro com
+  pronome vai em mesóclise, «dir-vos-ei» (§15). «Il ne faut pas» é
+  proibição: «Não nos devemos contentar em acusar-nos de ter faltado à
+  nossa penitência» (§17, R-v44-35, R-v44-36) e «não se deve escutar nada»
+  (§25, R-v44-34).
+- **Notas.** As duas de 1893, «Jo 8,21.» e «Ap 6,16.»; a de 1883, «E o bem
+  alheio... (Nota do Venerável.)». As referências não foram conferidas
+  contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; trinta e seis correções do revisor, todas na conferência (36
+  mudanças, 29 dúvidas): as acima, «me direz-vous» → «dir-me-eis» (§2,
+  §15), «quase não é possível» (§4, o «guère»), a correlação «impediria
+  que… fosse» (§5), «que eu o soube» (§10), «quantas más confissões esse
+  pecado faz fazer» (§13), «se faltastes a ela» (§17) e «quando são
+  conhecidos» (§20). Duas delas, R-v44-35 e R-v44-36, foram feitas no
+  fechamento e corrigem uma correção anterior do próprio revisor
+  (R-v44-20), que tinha posto «Não é preciso».
+- **Avisos.** Cinco de frases (§6, §10, §11, §13, §15), pelos «Ai,»
+  juntados à frase seguinte; dois de razão de palavras (§8, §12). Nenhuma
+  frase omitida.
