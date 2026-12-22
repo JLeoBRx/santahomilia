@@ -1,5 +1,156 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 6",
+   "antes": "Coré, Datã e Abiron",
+   "depois": "Coré, Datã e Abirão",
+   "motivo": "R-v41-01 (revisor): G-02: a forma portuguesa, como «Datã»; «Abiron» é a latina"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "– Como, meu amigo? Eis aqui.",
+   "depois": "– Como, meu amigo? Ei-lo.",
+   "motivo": "R-v41-02 (revisor): «Le voici.» → «Ei-lo.», como em v09 e v14 (e R-v39-11)"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "até aborrecê-los e fazer-se zombar",
+   "depois": "até aborrecê-los e fazer que zombem dele",
+   "motivo": "R-v41-03 (revisor): «à se faire moquer de lui»: «fazer-se zombar» não é construção portuguesa"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "Vede uma pessoa de estado",
+   "depois": "Vede uma pessoa de ofício",
+   "motivo": "R-v41-04 (revisor): «une personne d’état» é a pessoa de ofício, que examina a obra de outro do mesmo ofício; «de estado» sugere homem de Estado"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "ouvis dizer: “Não sei",
+   "depois": "ouvi-lo dizer: “Não sei",
+   "motivo": "R-v41-05 (revisor): «vous l’entendez dire»: faltava o pronome que retoma o rapaz"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "ouve-se dizer: “Tenho tantos",
+   "depois": "ouvem-no dizer: “Tenho tantos",
+   "motivo": "R-v41-06 (revisor): «on l’entend dire»: faltava o pronome que retoma o pai de família"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "“aí vai bem, não sei quem o fez.”",
+   "depois": "“isso cai bem, não sei quem o fez.”",
+   "motivo": "R-v41-07 (revisor): «voilà qui va bien»: a roupa assenta bem; «aí vai bem» não diz isso"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "mas eu logo, de saída, lhe vi bem o fim!",
+   "depois": "mas eu, logo, lhe vi bem o fim!",
+   "motivo": "R-v41-08 (revisor): G-05: «d’abord» é um advérbio só («logo»), entre as vírgulas da edição; «de saída» repetia o sentido"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "enquanto se as lisonjeia ou se as louva",
+   "depois": "enquanto as lisonjeiam ou as louvam",
+   "motivo": "R-v41-09 (revisor): «se» indeterminado com pronome oblíquo não se usa; terceira do plural, como em R-v37-05"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "só farão a esmola",
+   "depois": "só darão esmola",
+   "motivo": "R-v41-10 (revisor): «faire l’aumône» → «dar esmola», a forma do projeto (18 «dar esmola» no infinitivo nos sermões fechados, contra 4 «fazer esmola»)"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "Se fazem a esmola diante",
+   "depois": "Se dão esmola diante",
+   "motivo": "R-v41-11 (revisor): como R-v41-10"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "a toma por mal",
+   "depois": "a toma em má parte",
+   "motivo": "R-v41-12 (revisor): «la tourne en mal»: interpretar para o mal; «tomar por mal» é ofender-se. Faz par com «Toma em boa parte» do §24 (R-v41-16)"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "o que faz que quase ninguém o conhece e ele se conhece ainda menos",
+   "depois": "o que faz que quase ninguém o conheça e ele se conheça ainda menos",
+   "motivo": "R-v41-13 (revisor): «fazer que» pede o subjuntivo"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "olha-se como só diante do seu juiz",
+   "depois": "considera-se só diante do seu juiz",
+   "motivo": "R-v41-14 (revisor): «se regarde comme seul» é considerar-se; «olhar-se como» é decalque"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "– Meu amigo, eis aqui. Ouvi-me: deveis ter conhecido se estais atingidos pelo orgulho, vereis, agora, se tendes a felicidade de possuir essa bela e rara virtude; se a tendes por inteiro, o céu vos está assegurado.",
+   "depois": "– Meu amigo, ei-lo. Ouve-me: deves ter conhecido se estás atingido pelo orgulho, verás, agora, se tens a felicidade de possuir essa bela e rara virtude; se a tens por inteiro, o céu te está assegurado.",
+   "motivo": "R-v41-15 (revisor): G-01: «si vous êtes atteint», no singular, mostra que o pregador continua a falar ao «mon ami» (como «vous en serez convaincu» em v20 §9); o «tu» vai até «assuré», e o «vós» volta com «écoutez ce que nous dit Jésus-Christ», plural («couverts», «sûrs»). «Le voici» → «ei-lo» (R-v41-02)"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "lhe disse o Senhor, a humildade só basta:",
+   "depois": "lhe disse o Senhor, só a humildade basta:",
+   "motivo": "R-v41-16 (revisor): «l’humilité seule suffit»: só a humildade; «a humildade só basta» lê-se «apenas basta»"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "“A humildade só basta. Em vão",
+   "depois": "“Só a humildade basta. Em vão",
+   "motivo": "R-v41-17 (revisor): como R-v41-16"
+  },
+  {
+   "bloco": "paragrafo 24",
+   "antes": "Toma em bem tudo o que",
+   "depois": "Toma em boa parte tudo o que",
+   "motivo": "R-v41-18 (revisor): «tourne en bien»: interpretar favoravelmente, «tomar em boa parte» (o §28 dá «interpreta em boa parte»)"
+  },
+  {
+   "bloco": "nota 23 1883",
+   "antes": "isto é, vos expondes ao perigo",
+   "depois": "isto é, vos exporeis ao perigo",
+   "motivo": "R-v41-19 (revisor): «vous vous exposerez»: futuro"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "Mas, direis, por que é",
+   "depois": "Mas, dir-me-eis, por que é",
+   "motivo": "R-v41-20 (revisor): «me direz-vous» → «dir-me-eis» (forma da casa; R-v43-15)"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "Por que isso? direis.",
+   "depois": "Por que isso? dir-me-eis.",
+   "motivo": "R-v41-21 (revisor): «me direz-vous» → «dir-me-eis» (forma da casa; R-v43-15)"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "Esse pecado, direis, é",
+   "depois": "Esse pecado, dir-me-eis, é",
+   "motivo": "R-v41-22 (revisor): «me direz-vous» → «dir-me-eis» (forma da casa; R-v43-15)"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Por quê? direis.",
+   "depois": "Por quê? dir-me-eis.",
+   "motivo": "R-v41-23 (revisor): «me direz-vous» → «dir-me-eis» (forma da casa; R-v43-15)"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "– Mas, direis, em que con",
+   "depois": "– Mas, dir-me-eis, em que con",
+   "motivo": "R-v41-24 (revisor): «me direz-vous» → «dir-me-eis» (forma da casa; R-v43-15)"
+  },
+  {
+   "bloco": "paragrafo 24",
+   "antes": "Mas, direis, como é que",
+   "depois": "Mas, dir-me-eis, como é que",
+   "motivo": "R-v41-25 (revisor): «me direz-vous» → «dir-me-eis» (forma da casa; R-v43-15)"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "epigrafe",
@@ -34,7 +185,7 @@
   {
    "bloco": "paragrafo 6",
    "frances": "Coré, Dathan et Abiron",
-   "traducao": "Coré, Datã e Abiron",
+   "traducao": "Coré, Datã e Abirão",
    "nota": "«Abiron» (Vulgata) e «Datã»; sem precedente"
   },
   {
@@ -58,7 +209,7 @@
   {
    "bloco": "paragrafo 9",
    "frances": "– Comment, mon ami ? Le voici.",
-   "traducao": "– Como, meu amigo? Eis aqui.",
+   "traducao": "– Como, meu amigo? Ei-lo.",
    "nota": "«mon ami»: o «tu» é só o vocativo; sem pronome"
   },
   {
@@ -106,13 +257,13 @@
   {
    "bloco": "paragrafo 14",
    "frances": "mais j’en ai bien, d’abord, eu vu le bout !",
-   "traducao": "mas eu logo, de saída, lhe vi bem o fim!",
+   "traducao": "mas eu, logo, lhe vi bem o fim!",
    "nota": "a frase desajeitada da edição, vertida em sentido"
   },
   {
    "bloco": "paragrafo 16",
    "frances": "II en est plusieurs qui ne feront l’aumône",
-   "traducao": "Há vários que só farão a esmola",
+   "traducao": "Há vários que só darão esmola",
    "nota": "erro da edição: «II» por «Il»"
   },
   {
@@ -124,8 +275,8 @@
   {
    "bloco": "paragrafo 21",
    "frances": "– Mon ami, le voici. Écoutez-moi : vous avez dû connaître si vous êtes atteint de l’orgueil",
-   "traducao": "– Meu amigo, eis aqui. Ouvi-me: deveis ter conhecido se estais atingidos pelo orgulho",
-   "nota": "«Écoutez-moi» devolve ao «vós»"
+   "traducao": "– Meu amigo, ei-lo. Ouve-me: deves ter conhecido se estás atingido pelo orgulho",
+   "nota": "«Écoutez-moi» devolve ao «vós» [«traducao» acertada por R-v41-15]"
   },
   {
    "bloco": "paragrafo 21",
@@ -136,7 +287,7 @@
   {
    "bloco": "paragrafo 22",
    "frances": "“ Antoine, lui dit le Seigneur, l’humilité seule suffit : c’est-à-dire, si vous reconnaissez ne rien mériter de vous-même",
-   "traducao": "“Antônio, lhe disse o Senhor, a humildade só basta: isto é, se reconheces nada merecer por ti mesmo",
+   "traducao": "“Antônio, lhe disse o Senhor, só a humildade basta: isto é, se reconheces nada merecer por ti mesmo",
    "nota": "o Senhor a Antônio: «tu»"
   },
   {

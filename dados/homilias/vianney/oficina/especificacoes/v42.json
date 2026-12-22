@@ -1,5 +1,174 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 1",
+   "antes": "censura-o, julga-o, condena-o",
+   "depois": "censura-as, julga-as, condena-as",
+   "motivo": "R-v42-01 (revisor): «il les blâme, il les juge, il les condamne»: o «les» retoma «les paroles et les actions», não o vizinho"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "e toma em mal tudo o que faz o seu próximo",
+   "depois": "e toma em má parte tudo o que faz o seu próximo",
+   "motivo": "R-v42-02 (revisor): «tourner en mal / en bien» → «tomar em má / boa parte» (interpretar), como R-v41-12 e R-v41-18; «tomar em mal» não é locução portuguesa"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "que tomava em mal tudo o que o seu irmão fazia",
+   "depois": "que tomava em má parte tudo o que o seu irmão fazia",
+   "motivo": "R-v42-03 (revisor): como R-v42-02"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "tomando em mal tudo o que os outros fazem",
+   "depois": "tomando em má parte tudo o que os outros fazem",
+   "motivo": "R-v42-04 (revisor): como R-v42-02"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "que toma tudo em bem!",
+   "depois": "que toma tudo em boa parte!",
+   "motivo": "R-v42-05 (revisor): como R-v42-02"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "nunca procurar o que mais gostas",
+   "depois": "nunca procurar aquilo de que mais gostas",
+   "motivo": "R-v42-06 (revisor): regência: «gostar de»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "reduzido a um canto do templo",
+   "depois": "recolhido a um canto do templo",
+   "motivo": "R-v42-07 (revisor): «réduit dans un coin»: retirado, recolhido; «reduzido a» diz outra coisa em português"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "“Ah! infeliz orgulhoso, nos diz Santo Agostinho, ousais julgar o vosso irmão pelas menores aparências do mal, e sabeis se não se arrependeu já da sua falta, e se não está no número dos amigos de Deus? Tomai cuidado somente para que não tome o lugar que o vosso orgulho vos põe em grande perigo de perder.”",
+   "depois": "“Ah! infeliz orgulhoso, nos diz Santo Agostinho, ousas julgar o teu irmão pelas menores aparências do mal, e sabes se não se arrependeu já da sua falta, e se não está no número dos amigos de Deus? Toma cuidado somente para que não tome o lugar que o teu orgulho te põe em grande perigo de perder.”",
+   "motivo": "R-v42-08 (revisor): G-01: apóstrofe a um só («malheureux orgueilleux»), como «homme sensuel» em v06 (6.2)"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "– Talvez, lhe dirá o outro, que ele te disse alguma coisa que te zangou?",
+   "depois": "– Talvez, lhe dirá o outro, que ele te tenha dito alguma coisa que te aborreceu?",
+   "motivo": "R-v42-09 (revisor): subjuntivo depois de «talvez» (R-v35-06); «fâché» aqui é aborrecido, não zangado"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "se não faz mal a ninguém, não é preciso lhe agradecer,",
+   "depois": "se não faz mal a ninguém, não se lhe deve agradecer por isso,",
+   "motivo": "R-v42-10 (revisor): «il ne faut pas lui en savoir gré» é proibição («não se deve»), não falta de necessidade; e o «en» («por isso»)"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "– Talvez, lhe dirá o outro, que ele te fez mal alguma vez?",
+   "depois": "– Talvez, lhe dirá o outro, que ele te tenha feito mal alguma vez?",
+   "motivo": "R-v42-11 (revisor): subjuntivo depois de «talvez» (R-v35-06)"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "Vedes vós esse famoso fariseu,",
+   "depois": "Vedes esse famoso fariseu,",
+   "motivo": "R-v42-12 (revisor): «Voyez-vous …!» exclamativo: «vedes», sem o «vós» decalcado (como R-v40-04)"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "Vedes vós esse orgulho,",
+   "depois": "Vedes esse orgulho,",
+   "motivo": "R-v42-13 (revisor): como R-v42-12"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "Mas talvez me direis que vistes e ouvistes.",
+   "depois": "Mas talvez me digais que vistes e ouvistes.",
+   "motivo": "R-v42-14 (revisor): subjuntivo depois de «talvez» (R-v35-06; lição 8 do ciclo 3)"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "e eis que, no meio da noite, à porta de três donzelas",
+   "depois": "e ei-lo, no meio da noite, à porta de três donzelas",
+   "motivo": "R-v42-15 (revisor): «et le voilà … à la porte»: sem verbo, a frase pede «ei-lo»; «eis que» ficava sem oração"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "quantas almas arrastas ao inferno!",
+   "depois": "quantas almas conduzes ao inferno!",
+   "motivo": "R-v42-16 (revisor): «que tu conduis d’âmes en enfer»: o verbo do francês"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Respondeu-lhes esta bela resposta",
+   "depois": "Deu-lhes esta bela resposta",
+   "motivo": "R-v42-17 (revisor): «Il leur fit cette belle réponse»: «responder uma resposta» é redundante"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Talvez deveis pensar em vós mesmos, não cria ele fazer mal ao fazê-lo;",
+   "depois": "Talvez, deveis pensar convosco mesmos, ele não cresse fazer mal ao fazê-lo;",
+   "motivo": "R-v42-18 (revisor): «Peut-être, devez-vous penser en vous-même, ne croyait-il pas faire mal»: a inversão vem do «peut-être», não é pergunta; o inciso fica entre vírgulas, com «pensar consigo»; subjuntivo depois de «talvez»"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "que se sabe?",
+   "depois": "quem sabe?",
+   "motivo": "R-v42-19 (revisor): «que sait-on ?» → «quem sabe?», a locução portuguesa"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "Vedes vós, meus irmãos, a maneira como se conduzia esse imperador; vedes vós como achava por toda parte com que desculpar os defeitos do seu próximo e tomava tudo em bem e nunca em mal?",
+   "depois": "Vedes, meus irmãos, a maneira como se conduzia esse imperador; vedes como achava por toda parte com que desculpar os defeitos do seu próximo e tomava tudo em boa parte e nunca em má?",
+   "motivo": "R-v42-20 (revisor): «vedes», sem o «vós» decalcado (R-v42-12); «tourner en bien / en mal» como R-v42-02"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "que toma tudo em bem e nunca em mal.",
+   "depois": "que toma tudo em boa parte e nunca em má.",
+   "motivo": "R-v42-21 (revisor): como R-v42-02"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "São João Esmoleiro",
+   "depois": "São João Esmoler",
+   "motivo": "R-v42-22 (revisor): G-04: «Esmoler», a forma portuguesa e a do projeto (4 ocorrências nos sermões fechados)"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "Se alguém, mesmo dos outros bispos, escapava em palavras de maledicência,",
+   "depois": "Se alguém, mesmo dos outros bispos, deixava escapar palavras de maledicência,",
+   "motivo": "R-v42-23 (revisor): «s’échappait en des paroles»: «escapar em palavras» não é português"
+  },
+  {
+   "bloco": "paragrafo 23",
+   "antes": "não tinham retenção nas suas palavras",
+   "depois": "não tinham comedimento nas suas palavras",
+   "motivo": "R-v42-24 (revisor): «retenue» é comedimento; «retenção» é outra coisa"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "semelhante (àquele) desse fariseu",
+   "depois": "semelhante (ao) desse fariseu",
+   "motivo": "R-v42-25 (revisor): G-07: «(celui de)» → «(ao)», que se junta com o «desse»"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "enquanto uma pessoa se entreter em examinar",
+   "depois": "enquanto uma pessoa se entretiver em examinar",
+   "motivo": "R-v42-26 (revisor): futuro do subjuntivo de «entreter»: «entretiver»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "– Mas, direis, isso só se",
+   "depois": "– Mas, dir-me-eis, isso só se",
+   "motivo": "R-v42-27 (revisor): «me direz-vous» → «dir-me-eis» (forma da casa; R-v43-15)"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "Mas, direis talvez,",
+   "depois": "Mas, dir-me-eis talvez,",
+   "motivo": "R-v42-28 (revisor): «me direz-vous» → «dir-me-eis» (forma da casa; R-v43-15)"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "epigrafe",
@@ -10,7 +179,7 @@
   {
    "bloco": "paragrafo 1",
    "frances": "il les blâme, il les juge, il les condamne",
-   "traducao": "censura-o, julga-o, condena-o",
+   "traducao": "censura-as, julga-as, condena-as",
    "nota": "a enumeração de verbos com pronome: o «les» do francês é o singular «o» (o próximo)"
   },
   {
@@ -52,8 +221,8 @@
   {
    "bloco": "paragrafo 9",
    "frances": "“ Ah ! malheureux orgueilleux, nous dit saint Augustin, vous osez juger votre frère",
-   "traducao": "“Ah! infeliz orgulhoso, nos diz Santo Agostinho, ousais julgar o vosso irmão",
-   "nota": "Santo Agostinho a um orgulhoso genérico: «vós»"
+   "traducao": "“Ah! infeliz orgulhoso, nos diz Santo Agostinho, ousas julgar o teu irmão",
+   "nota": "Santo Agostinho a um orgulhoso genérico: «vós» [«traducao» acertada por R-v42-08]"
   },
   {
    "bloco": "paragrafo 10",
@@ -94,8 +263,8 @@
   {
    "bloco": "paragrafo 12",
    "frances": "Voyez-vous ce fameux pharisien",
-   "traducao": "Vedes vós esse famoso fariseu",
-   "nota": "o «vós» do pregador volta"
+   "traducao": "Vedes esse famoso fariseu",
+   "nota": "o «vós» do pregador volta [«traducao» acertada por R-v42-12]"
   },
   {
    "bloco": "paragrafo 13",
@@ -148,7 +317,7 @@
   {
    "bloco": "paragrafo 17",
    "frances": "semblable à (celui de) ce pharisien",
-   "traducao": "semelhante (àquele) desse fariseu",
+   "traducao": "semelhante (ao) desse fariseu",
    "nota": "parêntese de 1883"
   },
   {
@@ -160,7 +329,7 @@
   {
    "bloco": "paragrafo 22",
    "frances": "Saint Jean l’Aumônier",
-   "traducao": "São João Esmoleiro",
+   "traducao": "São João Esmoler",
    "nota": "sem precedente"
   },
   {

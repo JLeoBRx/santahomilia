@@ -1,5 +1,180 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 1",
+   "antes": "que talvez nunca rezaram a Deus",
+   "depois": "que talvez nunca tenham rezado a Deus",
+   "motivo": "R-v48-01 (revisor): subjuntivo depois de «talvez» (R-v35-06)"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "os nossos pecados são perdoados, apagados como se",
+   "depois": "os nossos pecados são tão perdoados, tão apagados como se",
+   "motivo": "R-v48-02 (revisor): «aussi remis, aussi effacés que si»: faltava o «tão» da comparação"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "“Eu vos absolvo”",
+   "depois": "“Eu te absolvo”",
+   "motivo": "R-v48-03 (revisor): 6.2: o sacerdote fala a um só penitente; é também a forma da absolvição em português («Ego te absolvo»)"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "recusar a absolvição, eis aqui:",
+   "depois": "recusar a absolvição, ei-lo:",
+   "motivo": "R-v48-04 (revisor): «le voici» → «ei-lo»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "como desejáveis, seríeis condenado.",
+   "depois": "como desejáveis, seríeis condenados.",
+   "motivo": "R-v48-05 (revisor): 6.2: em «vós» ao auditório, o particípio vai para o plural (como «absolvidos ou mandados embora»)"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "para não (o) saber",
+   "depois": "para (não) o saber",
+   "motivo": "R-v48-06 (revisor): 6.5: o parêntese guarda a palavra que 1883 supriu, «(point)»; o «le» já está no texto (como «(não) lha queres fazer», DIARIO)"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "tomou o pão, o abençoou, mudou-o",
+   "depois": "tomou o pão, abençoou-o, mudou-o",
+   "motivo": "R-v48-07 (revisor): ênclise no começo da oração, como em «mudou-o»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "esse só pecado condenará",
+   "depois": "só esse pecado condenará",
+   "motivo": "R-v48-08 (revisor): «ce seul péché» → «só esse pecado» (R-v43-19)"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "Que se segue de todas essas resoluções? Eis aqui:",
+   "depois": "Que se segue de todas essas resoluções? Ei-lo:",
+   "motivo": "R-v48-09 (revisor): «Le voici» → «Ei-lo»"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "estar pronto a sofrer tudo antes que recair",
+   "depois": "estar pronto a sofrer tudo em vez de recair",
+   "motivo": "R-v48-10 (revisor): «plutôt que de retomber»: «antes que + infinitivo» não se diz (R-v43-09)"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "mas não lhes querer mal, nem dizê-lo;",
+   "depois": "mas não lhes querer mal, nem dizer mal delas;",
+   "motivo": "R-v48-11 (revisor): «ni en dire» é «nem dizer mal delas»; «nem dizê-lo» mudava o sentido"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "uma pessoa que está no artigo da morte",
+   "depois": "uma pessoa que está em artigo de morte",
+   "motivo": "R-v48-12 (revisor): G-05: «à l’article de la mort» → «em artigo de morte», a locução portuguesa (do latim «in articulo mortis»)"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "Vós mesmos o sabeis só demais.",
+   "depois": "Vós mesmos o sabeis bem demais.",
+   "motivo": "R-v48-13 (revisor): «Vous ne le savez que trop»: «só demais» é decalque"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "da qual, talvez, nunca saireis",
+   "depois": "da qual, talvez, nunca saiais",
+   "motivo": "R-v48-14 (revisor): subjuntivo depois de «talvez»"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "do que recusá-la a vós, quando",
+   "depois": "do que recusar-vo-la, quando",
+   "motivo": "R-v48-15 (revisor): «de vous la refuser»: os dois pronomes juntos, como «vo-la recusa» no §5"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "ainda que era Deus, senhor da graça",
+   "depois": "Deus como era, senhor da graça",
+   "motivo": "R-v48-16 (revisor): «tout Dieu qu’il était»: «ainda que era» não se diz; «Deus como era» (R-v43-08)"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "Como é infeliz para um sacerdote e para um penitente,",
+   "depois": "Que desgraça é para um sacerdote e para um penitente,",
+   "motivo": "R-v48-17 (revisor): «Qu’il est malheureux pour»: é a coisa que é desgraçada, não a pessoa"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "diz ao penitente: Eu vos absolvo, Jesus Cristo diga:",
+   "depois": "diz ao penitente: Eu te absolvo, Jesus Cristo disser:",
+   "motivo": "R-v48-18 (revisor): como R-v48-03; e «se … disser», o futuro do subjuntivo que o «se» pede"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "Tudo isso é bem verdade, direis;",
+   "depois": "Tudo isso é bem verdade, dir-me-eis;",
+   "motivo": "R-v48-19 (revisor): «me direz-vous» → «dir-me-eis»"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "recebestes bem um tal,",
+   "depois": "o senhor recebeu bem um tal,",
+   "motivo": "R-v48-20 (revisor): 6.2 e R-v28-01: o fiel fala ao pregador: «o senhor», como o outro pecador no mesmo parágrafo («Se o senhor é tão difícil»)"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "se ele faz mal, não é preciso escutá-lo.",
+   "depois": "se ele faz mal, não se deve escutá-lo.",
+   "motivo": "R-v48-21 (revisor): «il ne faut pas l’écouter» é proibição: «não se deve»"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "É no artigo da morte?",
+   "depois": "É em artigo de morte?",
+   "motivo": "R-v48-22 (revisor): como R-v48-12"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "tenho outra coisa a fazer que correr os caminhos",
+   "depois": "tenho outra coisa a fazer senão correr os caminhos",
+   "motivo": "R-v48-23 (revisor): «autre chose à faire que de courir»: «outra coisa … que» é decalque (R-v46-17)"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "Que mal fiz eu tanto? – Irás",
+   "depois": "Que mal tão grande fiz eu, pois? – Irás",
+   "motivo": "R-v48-24 (revisor): «Quel mal ai-je donc tant fait ?»: «fiz eu tanto» não se diz; e faltava o «donc»"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "– Mas, direis, já são tantas vezes",
+   "depois": "– Mas, dir-me-eis, já são tantas vezes",
+   "motivo": "R-v48-25 (revisor): «me direz-vous» → «dir-me-eis»"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "– Mas, dizes, que mal fiz eu tanto?",
+   "depois": "– Mas, dizes, que mal tão grande fiz eu, pois?",
+   "motivo": "R-v48-26 (revisor): como R-v48-24"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "aonde iremos em breve um e outro",
+   "depois": "onde estaremos em breve um e outro",
+   "motivo": "R-v48-27 (revisor): «où nous serons bientôt»: o verbo é estar, não ir"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "– Mas, direis, quando é, pois,",
+   "depois": "– Mas, dir-me-eis, quando é, pois,",
+   "motivo": "R-v48-28 (revisor): «me direz-vous» → «dir-me-eis»"
+  },
+  {
+   "bloco": "nota 8 1893",
+   "antes": "At 1,3, 9.",
+   "depois": "At 1,3.9.",
+   "motivo": "R-v48-29 (revisor): versículos separados por ponto, como nos sermões fechados («Rs 21,19.23», «Dt 32,13.14»)"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "cabecalho",
@@ -88,8 +263,8 @@
   {
    "bloco": "paragrafo 13",
    "frances": "à l’article de la mort",
-   "traducao": "no artigo da morte",
-   "nota": "sem precedente"
+   "traducao": "em artigo de morte",
+   "nota": "sem precedente [«traducao» acertada por R-v48-12]"
   },
   {
    "bloco": "paragrafo 15",
@@ -106,7 +281,7 @@
   {
    "bloco": "paragrafo 17",
    "frances": "N’est-ce pas plutôt une cruauté de vous donner (l’absolution), que de vous la refuser, lorsque vous n’êtes pas en état de la recevoir.",
-   "traducao": "É antes uma crueldade dar-vos (a absolvição) do que recusá-la a vós, quando não estais em estado de recebê-la.",
+   "traducao": "É antes uma crueldade dar-vos (a absolvição) do que recusar-vo-la, quando não estais em estado de recebê-la.",
    "nota": "pergunta negativa com ponto"
   },
   {
@@ -142,7 +317,7 @@
   {
    "bloco": "nota 8 1893",
    "frances": "ACT. I, 3, 9.",
-   "traducao": "At 1,3, 9.",
+   "traducao": "At 1,3.9.",
    "nota": "como a edição dá"
   },
   {

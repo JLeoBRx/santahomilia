@@ -5,6 +5,126 @@
    "antes": "“Se quereis ter a vida eterna, guardai os meus mandamentos com fidelidade",
    "depois": "“Se queres ter a vida eterna, guarda os meus mandamentos com fidelidade",
    "motivo": "Correção posterior (ciclo 4): Jesus a uma só pessoa, o jovem, em «tu», como no v46 §20; «Sê-me fiel» do mesmo parágrafo já estava em «tu»."
+  },
+  {
+   "bloco": "paragrafo 1",
+   "antes": "da maneira como ele nos amou a si mesmo",
+   "depois": "da maneira como ele mesmo nos amou",
+   "motivo": "R-v45-01 (revisor): «dont il nous a aimés lui-même»: «nos amou a si mesmo» lê-se «amou-se a si mesmo»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "todos os que fizeram do dever observar bem",
+   "depois": "todos os que tiveram por dever observar bem",
+   "motivo": "R-v45-02 (revisor): «se faire un devoir de»: «fazer do dever» não se diz"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "aquele que faz do dever fazer tudo",
+   "depois": "aquele que tem por dever fazer tudo",
+   "motivo": "R-v45-03 (revisor): como R-v45-02"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "que só é feito para Deus, que só ele pode contentá-lo",
+   "depois": "que só é feito para Deus, o único que pode contentá-lo",
+   "motivo": "R-v45-04 (revisor): «pour Dieu qui, seul, peut le contenter»: «que só ele pode» não liga o relativo"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "Jesus Cristo nos empenha muito a desprezar",
+   "depois": "Jesus Cristo nos exorta muito a desprezar",
+   "motivo": "R-v45-05 (revisor): «nous engage fort à»: «empenhar a» é decalque"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "– Mas, direis talvez,",
+   "depois": "– Mas, dir-me-eis talvez,",
+   "motivo": "R-v45-06 (revisor): «me direz-vous peut-être» → «dir-me-eis» (R-v43-15)"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "e que contam com tudo no seu trabalho e nos seus cuidados",
+   "depois": "e que contam para tudo com o seu trabalho e os seus cuidados",
+   "motivo": "R-v45-07 (revisor): «qu’ils comptent pour tout sur leur travail»: contam com o trabalho para tudo"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "fazei do dever observar bem",
+   "depois": "tende por dever observar bem",
+   "motivo": "R-v45-08 (revisor): como R-v45-02"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "ah! meus irmãos, eis aqui.",
+   "depois": "ah! meus irmãos, ei-lo.",
+   "motivo": "R-v45-09 (revisor): «le voici» → «ei-lo» (R-v43-03)"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "sobre uma brasa de carvões acesos",
+   "depois": "sobre um braseiro de carvões acesos",
+   "motivo": "R-v45-10 (revisor): «un brasier»: braseiro; «brasa» é um carvão só"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "antes que faltar a eles",
+   "depois": "a faltar a eles",
+   "motivo": "R-v45-11 (revisor): «préféré souffrir … plutôt que d’y manquer»: «preferir X a Y», como no começo do parágrafo («a violá-los»)"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "que o bom Deus queira bem permitir-nos",
+   "depois": "que o bom Deus se digne permitir-nos",
+   "motivo": "R-v45-12 (revisor): «veuille bien nous permettre»: «vouloir bien» é dignar-se (como em v44 §13)"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "que esse mandamento só tem de doce e de consolador",
+   "depois": "que esse mandamento só tem o que é doce e consolador",
+   "motivo": "R-v45-13 (revisor): «n’a rien que de doux et de consolant»: «só tem de doce» é decalque"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "O terceiro mandamento só tem, pois, de consolador e de vantajoso para nós.",
+   "depois": "O terceiro mandamento só tem, pois, o que é consolador e vantajoso para nós.",
+   "motivo": "R-v45-14 (revisor): como R-v45-13"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "só vos preocupeis em perseverar",
+   "depois": "preocupai-vos somente em perseverar",
+   "motivo": "R-v45-15 (revisor): «ne vous mettez en peine que de persévérer» é ordem afirmativa: imperativo («preocupai-vos»), não o subjuntivo das ordens negativas"
+  },
+  {
+   "bloco": "paragrafo 24",
+   "antes": "que tudo sacrificaram antes que violar as suas santas leis",
+   "depois": "que tudo sacrificaram em vez de violar as suas santas leis",
+   "motivo": "R-v45-16 (revisor): «plutôt que de violer»: «antes que violar» não se diz (R-v43-09)"
+  },
+  {
+   "bloco": "nota 12 1893",
+   "antes": "S. Agostinho, Confissões, livro I, cap. 1.",
+   "depois": "S. Agostinho, Confessions, livro I, cap. 1.",
+   "motivo": "R-v45-17 (revisor): G-06 e 6.8: o título da obra citada na nota fica como está"
+  },
+  {
+   "bloco": "nota 18 1893",
+   "antes": "Vida dos Padres do deserto, t. I, p. 21.",
+   "depois": "Vie des Pères du désert, t. I, p. 21.",
+   "motivo": "R-v45-18 (revisor): 6.8: o título da obra fica em francês, como em v42 nota 15 e nos sermões fechados (v15 nota 9; v36 nota 4)"
+  },
+  {
+   "bloco": "nota 33 1883",
+   "antes": "Pedido que lhe faz uma dama romana",
+   "depois": "Pergunta que lhe faz uma dama romana",
+   "motivo": "R-v45-19 (revisor): «Demande … si elle serait sauvée» é pergunta, não pedido"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "ordena aos amos e amas",
+   "depois": "ordena aos patrões e patroas",
+   "motivo": "R-v45-20 (revisor): «maîtres et maîtresses» (da casa) → «patrões e patroas», forma da casa desde o v07"
   }
  ],
  "duvidas": [
@@ -173,6 +293,7 @@
  ],
  "exames": {
   "paragrafo 23: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 21 e o português 19. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
-  "nota 12 1893: francês": "A palavra «est» vem do latim de Santo Agostinho («inquietum est cor nostrum»), que fica letra por letra; a tradução do francês entre parênteses está em português."
+  "nota 12 1893: francês": "A palavra «est» vem do latim de Santo Agostinho («inquietum est cor nostrum»), que fica letra por letra; a tradução do francês entre parênteses está em português.",
+  "nota 18 1893: francês": "«des» vem do título «Vie des Pères du désert», que fica em francês porque título de obra não se traduz (seção 6.8; R-v45-18)."
  }
 }

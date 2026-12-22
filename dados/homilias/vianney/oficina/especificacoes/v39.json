@@ -1,5 +1,78 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 5",
+   "antes": "Conta-se por São João Clímaco[^3] que",
+   "depois": "Conta São João Clímaco[^3] que",
+   "motivo": "R-v39-01 (revisor): «Il est rapporté par X, que» → «Conta X que», como em v30 («Conta o Papa Pio II que»); «Conta-se por» não é português corrente"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "“Onde credes estar agora, meu pai?”",
+   "depois": "“Onde o senhor crê estar agora, meu pai?”",
+   "motivo": "R-v39-02 (revisor): G-03: os religiosos falam a um só, o abade; monge ao superior → «meu pai… o senhor» (6.2, v14, v26). Ser vários os que falam não faz o «vous» plural"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "“Não o temeis?”",
+   "depois": "“O senhor não o teme?”",
+   "motivo": "R-v39-03 (revisor): G-03, como R-v39-02"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "talvez menos, não verão, como o ímpio Baltasar[^5],",
+   "depois": "talvez menos, verão bem, como o ímpio Baltasar[^5],",
+   "motivo": "R-v39-04 (revisor): R-L3-03 (6.4): «ne verront-ils pas … maisons.» é pergunta retórica que afirma, fechada com ponto; «não verão» dizia o contrário do pregador"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "para (lhe dar) esperança do céu",
+   "depois": "para (lhe fazer) esperar o céu",
+   "motivo": "R-v39-05 (revisor): 6.5: o parêntese guarda as palavras supridas por 1883, «(lui faire)», e o verbo de fora fica o do francês, «espérer»"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "Jesus Cristo virará a página, em que verá escritos",
+   "depois": "Jesus Cristo virará a página em que verá escritos",
+   "motivo": "R-v39-06 (revisor): 6.4 (Ficam): a relativa sem vírgula no francês («le feuillet où il verra») fica sem vírgula"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "Ai, quão grande será o número, e só nesse momento",
+   "depois": "Ai, quão grande será o número e só nesse momento",
+   "motivo": "R-v39-07 (revisor): 6.4: a vírgula antes de «e» não está em 1883 («sera grand et ce ne sera»)"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "Quantas missas não fizeram faltar ao seu pastor!",
+   "depois": "Quantas missas não fizeram faltar ao seu pastor?",
+   "motivo": "R-v39-08 (revisor): 6.4: 1883 fecha com «?» («fait manquer à leur berger ?»); a troca por «!» não estava no log"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "“Ah! Senhor, não tereis piedade de mim, fazei-me",
+   "depois": "“Ah! Senhor, tende piedade de mim, fazei-me",
+   "motivo": "R-v39-09 (revisor): G-04 e R-L3-03: «n’aurez-vous pas pitié de moi» é súplica que afirma; «não tereis piedade» dizia o contrário"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "Jesus Cristo pôr-lhe-á de novo diante dos olhos, ao pecador, todas as orações",
+   "depois": "Jesus Cristo porá de novo diante dos olhos do pecador todas as orações",
+   "motivo": "R-v39-10 (revisor): 6.4 (Saem): a vírgula entre o verbo e o objeto sai; com ela, o «lhe» antecipado e o «ao pecador» solto não tinham razão de ser"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "Eis. É 1º entrar",
+   "depois": "Ei-lo. É 1º entrar",
+   "motivo": "R-v39-11 (revisor): «Le voici.» → «Ei-lo.», como em v09 e v14 («Ei-lo:»); «Eis.» sozinho não fecha a frase em português"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "desses amos e amas,",
+   "depois": "desses patrões e patroas,",
+   "motivo": "R-v39-12 (revisor): «maîtres et maîtresses» (da casa) → «patrões e patroas», forma da casa desde o v07"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "epigrafe",
@@ -76,7 +149,7 @@
   {
    "bloco": "paragrafo 5",
    "frances": "Il est rapporté par saint Jean Climaque[^3], qu’un anachorète",
-   "traducao": "Conta-se por São João Clímaco[^3] que um anacoreta",
+   "traducao": "Conta São João Clímaco[^3] que um anacoreta",
    "nota": "«Il est rapporté» → «Conta-se» (6.3)"
   },
   {
@@ -94,8 +167,8 @@
   {
    "bloco": "paragrafo 7",
    "frances": "Où croyez-vous être maintenant, mon père ?",
-   "traducao": "Onde credes estar agora, meu pai?",
-   "nota": "religiosos ao abade: «meu pai» e «vós» no plural dos religiosos; G"
+   "traducao": "Onde o senhor crê estar agora, meu pai?",
+   "nota": "religiosos ao abade: «meu pai» e «vós» no plural dos religiosos; G [«traducao» acertada por R-v39-02]"
   },
   {
    "bloco": "paragrafo 8",
@@ -148,8 +221,8 @@
   {
    "bloco": "paragrafo 13",
    "frances": "Ah ! Seigneur, n’aurez-vous pas pitié de moi, faites-moi souffrir tout ce que vous voudrez",
-   "traducao": "Ah! Senhor, não tereis piedade de mim, fazei-me sofrer tudo o que quiserdes",
-   "nota": "súplica a Deus, sem «?»; fica como a edição dá, em «vós»; G"
+   "traducao": "Ah! Senhor, tende piedade de mim, fazei-me sofrer tudo o que quiserdes",
+   "nota": "súplica a Deus, sem «?»; fica como a edição dá, em «vós»; G [«traducao» acertada por R-v39-09]"
   },
   {
    "bloco": "paragrafo 16",

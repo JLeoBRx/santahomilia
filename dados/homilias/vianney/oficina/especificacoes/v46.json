@@ -1,5 +1,222 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 2",
+   "antes": "o que é adorar a Deus. Eis aqui.",
+   "depois": "o que é adorar a Deus. Ei-lo.",
+   "motivo": "R-v46-01 (revisor): «Le voici» → «Ei-lo» (R-v43-03)"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "quero que sejais deste número",
+   "depois": "quero que sejas deste número",
+   "motivo": "R-v46-02 (revisor): G-01 e 6.2: Cristo fala a uma só pessoa dentro de um relato: «tu», como no §8, §12, §15 e §22 do mesmo sermão"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "adorar o bom Deus tão muitas vezes e de joelhos",
+   "depois": "adorar o bom Deus tantas vezes e de joelhos",
+   "motivo": "R-v46-03 (revisor): «aussi souvent»: «tão muitas vezes» não se diz"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "fazei do dever fazê-lo",
+   "depois": "tende por dever fazê-lo",
+   "motivo": "R-v46-04 (revisor): «faites-vous un devoir de»: «fazer do dever» não se diz (R-v45-02)"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "uma parte da sua casa",
+   "depois": "uma parte do serviço da casa",
+   "motivo": "R-v46-05 (revisor): «une partie de son ménage» é o serviço da casa, não a casa"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "não esquece nenhum meio de no-la fazer fazer mal, ou faltar.",
+   "depois": "não esquece nenhum meio de fazer que a façamos mal, ou que faltemos a ela.",
+   "motivo": "R-v46-06 (revisor): «de nous la faire faire mal, ou manquer»: «no-la fazer fazer mal» é decalque; «fazer que» com subjuntivo"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "um ato de fé, o mais vivo que nos for possível",
+   "depois": "um ato de fé, a mais viva que nos for possível",
+   "motivo": "R-v46-07 (revisor): «la plus vive» concorda com «foi», não com «acte»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "que quer nos suportar na sua santa presença",
+   "depois": "que se digna suportar-nos na sua santa presença",
+   "motivo": "R-v46-08 (revisor): «qui veut bien nous souffrir»: «vouloir bien» é dignar-se (R-v45-12)"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "já que quis morrer por nós",
+   "depois": "já que se dignou morrer por nós",
+   "motivo": "R-v46-09 (revisor): «puisqu’il a bien voulu mourir»: como R-v46-08"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "quão bom foi de nos fazer nascer",
+   "depois": "quão bom foi em nos fazer nascer",
+   "motivo": "R-v46-10 (revisor): «combien il a été bon de»: «bom de» é decalque"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "Esse só pensamento, meus irmãos,",
+   "depois": "Só esse pensamento, meus irmãos,",
+   "motivo": "R-v46-11 (revisor): «Cette seule pensée» → «só esse pensamento» («só a X», R-v43-19)"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "Quando amamos alguém, não temos um grande prazer em conversar",
+   "depois": "Quando amamos alguém, temos bem grande prazer em conversar",
+   "motivo": "R-v46-12 (revisor): G-02 e R-L3-03: pergunta negativa que 1883 fecha com «!»: sentido afirmativo, e o «!» fica"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "como isso se faz, eis aqui.",
+   "depois": "como isso se faz, ei-lo.",
+   "motivo": "R-v46-13 (revisor): «le voici» → «ei-lo»"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "Se fazemos alguma esmola",
+   "depois": "Se damos alguma esmola",
+   "motivo": "R-v46-14 (revisor): «faire l’aumône» → «dar esmola» (forma da casa)"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "pela só vista da minha beleza",
+   "depois": "só pela vista da minha beleza",
+   "motivo": "R-v46-15 (revisor): «par la seule vue» → «só pela vista»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "que vida feliz levaríamos preparando o céu!",
+   "depois": "que vida feliz levaríamos preparando-nos o céu!",
+   "motivo": "R-v46-16 (revisor): «en nous préparant le ciel»: faltava o pronome"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "outra coisa que Deus só",
+   "depois": "outra coisa senão Deus só",
+   "motivo": "R-v46-17 (revisor): «autre chose que»: «outra coisa que» é decalque"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "se tivesse caído entre as suas mãos?",
+   "depois": "se tivesse caído entre as mãos deles?",
+   "motivo": "R-v46-18 (revisor): «entre leurs mains»: as mãos dos hereges; «as suas» lia-se as de São Domingos"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "nós que parecemos fazer uma espécie de prazer de ofendê-lo",
+   "depois": "nós que parecemos ter uma espécie de prazer em ofendê-lo",
+   "motivo": "R-v46-19 (revisor): «nous faire une espèce de plaisir de»: decalque, como «fazer do dever»"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "que lhe somos reconhecidos de todos os seus benefícios",
+   "depois": "que lhe somos reconhecidos por todos os seus benefícios",
+   "motivo": "R-v46-20 (revisor): «reconnaissants de»: em português, «reconhecido por»"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "foram mais reconhecidos dos menores benefícios",
+   "depois": "foram mais reconhecidos pelos menores benefícios",
+   "motivo": "R-v46-21 (revisor): como R-v46-20"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "que se pôs no seu seguimento, como um cordeiro",
+   "depois": "que se pôs a segui-lo, como um cordeiro",
+   "motivo": "R-v46-22 (revisor): «se mit à sa suite»: o leão passou a segui-lo"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "Jesus Cristo lhe respondeu, eis aqui:",
+   "depois": "Jesus Cristo lhe respondeu, ei-lo:",
+   "motivo": "R-v46-23 (revisor): «le voici» → «ei-lo»"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "deixado o tumulto[^25] do século",
+   "depois": "deixado o bulício[^25] do século",
+   "motivo": "R-v46-24 (revisor): G-05 e lição 7: a nota 25 de 1883 («Tumulte.») explica a palavra rara «brouard»; com «tumulto» no texto a nota repete; «bulício» dá o sentido da nota com palavra própria, e a nota continua a explicá-la"
+  },
+  {
+   "bloco": "paragrafo 26",
+   "antes": "Mas, direis em terminando",
+   "depois": "Mas, dir-me-eis em terminando",
+   "motivo": "R-v46-25 (revisor): «me direz-vous» → «dir-me-eis»"
+  },
+  {
+   "bloco": "paragrafo 26",
+   "antes": "antes que deixar de amá-lo",
+   "depois": "em vez de deixar de amá-lo",
+   "motivo": "R-v46-26 (revisor): «plutôt que de cesser»: «antes que + infinitivo» não se diz (R-v43-09)"
+  },
+  {
+   "bloco": "paragrafo 26",
+   "antes": "antes que ofendê-lo.",
+   "depois": "a ofendê-lo.",
+   "motivo": "R-v46-27 (revisor): «ont préféré souffrir … plutôt que de l’offenser»: «preferir X a Y» (R-v45-11)"
+  },
+  {
+   "bloco": "paragrafo 27",
+   "antes": "capazes de tais torpezas",
+   "depois": "capazes de tais horrores",
+   "motivo": "R-v46-28 (revisor): «telles horreurs» → «tais horrores»"
+  },
+  {
+   "bloco": "paragrafo 29",
+   "antes": "Eis aqui, meus irmãos. É se pensamos",
+   "depois": "Ei-los, meus irmãos. É se pensamos",
+   "motivo": "R-v46-29 (revisor): «Les voici» → «Ei-los» (os sinais)"
+  },
+  {
+   "bloco": "nota 9 1893",
+   "antes": "RIBADENEIRA, em 26 de agosto.",
+   "depois": "RIBADENEIRA, au 26 août.",
+   "motivo": "R-v46-30 (revisor): G-07 e 6.8: a referência da obra fica em francês, como no v37 («au 13 octobre», G-08 do v37)"
+  },
+  {
+   "bloco": "nota 14 1893",
+   "antes": "RIBADENEIRA, em 4 de agosto.",
+   "depois": "RIBADENEIRA, au 4 août.",
+   "motivo": "R-v46-31 (revisor): como R-v46-30"
+  },
+  {
+   "bloco": "nota 18 1893",
+   "antes": "RIBADENEIRA, em 26 de janeiro.",
+   "depois": "RIBADENEIRA, au 26 Janvier.",
+   "motivo": "R-v46-32 (revisor): como R-v46-30"
+  },
+  {
+   "bloco": "nota 10 1893",
+   "antes": "Ver as Vidas dos Santos por Ribadéneira nesse dia.",
+   "depois": "Ver as Vies des Saints por Ribadéneira nesse dia.",
+   "motivo": "R-v46-33 (revisor): 6.8: o título da obra fica como está, numa nota traduzida, como a «Vie des Saints» do P. Giry no v08"
+  },
+  {
+   "bloco": "nota 13 1893",
+   "antes": "Conf. liv. X, cap. XXVII.",
+   "depois": "Conf. lib. X, cap. XXVII.",
+   "motivo": "R-v46-34 (revisor): 6.8: a abreviatura latina da referência fica como está («lib.»)"
+  },
+  {
+   "bloco": "nota 26 1893",
+   "antes": "Vida dos Padres do deserto, t. 1º, p. 42.",
+   "depois": "Vie des Pères du désert, t. 1º, p. 42.",
+   "motivo": "R-v46-35 (revisor): 6.8: o título da obra fica em francês (v15 nota 9; v36 nota 4)"
+  },
+  {
+   "bloco": "paragrafo 28",
+   "antes": "os amos e amas devem",
+   "depois": "os patrões e patroas devem",
+   "motivo": "R-v46-36 (revisor): «maîtres et maîtresses» (da casa) → «patrões e patroas», forma da casa desde o v07"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "cabecalho",
@@ -34,7 +251,7 @@
   {
    "bloco": "paragrafo 3",
    "frances": "je veux que vous soyez de ce nombre",
-   "traducao": "quero que sejais deste número",
+   "traducao": "quero que sejas deste número",
    "nota": "Jesus a uma só pessoa em «vós»"
   },
   {
@@ -76,7 +293,7 @@
   {
    "bloco": "paragrafo 10",
    "frances": "Quand nous aimons quelqu’un, n’avons-nous pas un grand plaisir à nous entretenir de lui et à parler de lui !",
-   "traducao": "Quando amamos alguém, não temos um grande prazer em conversar sobre ele e em falar dele!",
+   "traducao": "Quando amamos alguém, temos bem grande prazer em conversar sobre ele e em falar dele!",
    "nota": "pergunta negativa fechada com «!»"
   },
   {
@@ -148,7 +365,7 @@
   {
    "bloco": "paragrafo 22",
    "frances": "ont quitté le brouard[^25] du siècle",
-   "traducao": "deixado o tumulto[^25] do século",
+   "traducao": "deixado o bulício[^25] do século",
    "nota": "«brouard» e a nota 25"
   },
   {
@@ -178,7 +395,7 @@
   {
    "bloco": "nota 9 1893",
    "frances": "RIBADENEIRA, au 26 août.",
-   "traducao": "RIBADENEIRA, em 26 de agosto.",
+   "traducao": "RIBADENEIRA, au 26 août.",
    "nota": "data traduzida"
   },
   {
@@ -197,6 +414,8 @@
   "paragrafo 20: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 15 e o português 13. A diferença de 2 vem de: «Hélas !» (0), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida. Além do «M.F.» seguido de espaço, o «M. F.» com espaço no meio («Comprenez, si vous le pouvez, M. F., quelle sera») conta como fim de frase no francês e não em português.",
   "paragrafo 24: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 17 e o português 15. A diferença de 2 vem de: «Hélas !» (1), «Eh bien !» (0) e «Eh quoi !» (1), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
   "paragrafo 27: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 19 e o português 15. A diferença de 4 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (2), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
-  "paragrafo 21: razao": "A razão baixa vem da concisão do português («Ô aimable commandement !» → «Ó amável mandamento!»; «Ah ! grâce inestimable, que vous êtes peu connue !» → «Ah! graça inestimável, como sois pouco conhecida!») e dos pronomes oblíquos («vous me commandez de vous aimer» → «mandais-me amar-vos»); conferi frase por frase, as oito frases de Santo Agostinho, e nenhuma foi omitida."
+  "paragrafo 21: razao": "A razão baixa vem da concisão do português («Ô aimable commandement !» → «Ó amável mandamento!»; «Ah ! grâce inestimable, que vous êtes peu connue !» → «Ah! graça inestimável, como sois pouco conhecida!») e dos pronomes oblíquos («vous me commandez de vous aimer» → «mandais-me amar-vos»); conferi frase por frase, as oito frases de Santo Agostinho, e nenhuma foi omitida.",
+  "nota 10 1893: francês": "«des» vem do título «Vies des Saints», que fica em francês porque título de obra não se traduz (seção 6.8; R-v46-33).",
+  "nota 26 1893: francês": "«des» vem do título «Vie des Pères du désert», que fica em francês porque título de obra não se traduz (seção 6.8; R-v46-35)."
  }
 }
