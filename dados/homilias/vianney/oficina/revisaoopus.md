@@ -48,7 +48,7 @@ itens; as revisões desses ciclos, abaixo, seguem esse formato.
 | 3 | v29 a v38 (lote de 10) | autorizado pelo responsável em 2026-12-22; entregue pelo tradutor; revisão 1 do lote (2026-12-22): DEVOLVIDO, os dez; resposta entregue; revisão 2 do lote (2026-12-22): APROVADO PARA FECHAMENTO, nove; o v33 DEVOLVIDO na revisão 2 do v33 (duas respostas G não aplicadas), resposta conferida e APROVADO PARA FECHAMENTO; os dez fechados pelo revisor em 2026-12-22, um sermão por commit; aprovado pelo responsável em 2026-12-22 |
 | 4 | v39 a v48 (lote de 10, fluxo novo) | preparado e autorizado pelo responsável em 2026-12-22 («Aprovar e seguir»); entregue pelo tradutor; revisão do lote (2026-12-22): APROVADO PARA FECHAMENTO, os dez, com 252 correções aplicadas pelo revisor; mais três no fechamento (R-v41-26, R-v44-35, R-v44-36); os dez fechados pelo revisor em 2026-12-22, um sermão por commit; aprovado pelo responsável em 2026-12-22 («Claro, bom trabalho») |
 | 5 | v49 a v58 (lote de 10, fluxo novo) | preparado e autorizado pelo responsável em 2026-12-22 («Claro, bom trabalho»); entregue pelo tradutor; revisão do lote (2026-12-22): APROVADO PARA FECHAMENTO, os dez, com 186 correções aplicadas pelo revisor; os dez fechados pelo revisor em 2026-12-22, um sermão por commit; aprovado pelo responsável em 2026-12-22 («Aprovar e seguir ciclo 6») |
-| 6 | v59 a v68 (lote de 10, fluxo novo) | preparado e autorizado pelo responsável em 2026-12-22 («Aprovar e seguir ciclo 6»); com o tradutor |
+| 6 | v59 a v68 (lote de 10, fluxo novo) | preparado e autorizado pelo responsável em 2026-12-22 («Aprovar e seguir ciclo 6»); entregue pelo tradutor; revisão do lote (2026-12-22): APROVADO PARA FECHAMENTO, os dez, com 178 correções aplicadas pelo revisor; fechamento em andamento (revisor, um sermão por commit) |
 
 ## Próxima tarefa
 
@@ -57,6 +57,10 @@ itens; as revisões desses ciclos, abaixo, seguem esse formato.
 **Autorizado pelo responsável em 2026-12-22** («Aprovar e seguir ciclo 6»,
 em resposta à pergunta «O senhor aprova o lote v49 a v58 e autoriza o ciclo
 6 (v59 a v68)?»). Comece pelo v59.
+
+**Situação (2026-12-22):** entregue pelo tradutor e revisado. A revisão está
+em «Revisão (lote v59 a v68)», no fim deste arquivo, com as lições para o
+ciclo 7. O revisor fecha os dez, um sermão por commit.
 
 **Como nos ciclos 4 e 5** (instruções, seções 1, 2, 9 e 11): você traduz os
 dez, sermão por sermão, cada um com commit e push, e para no fim do lote. O
@@ -2874,5 +2878,492 @@ lote.
 - **R-v58-21** (§26): «não convinha fazê-las fazer uma viagem inútil» → «não se devia deixá-las fazer uma viagem inútil». «il ne fallait pas leur laisser faire».
 - **R-v58-22** (§26): «como a senhora o deseja» → «como tu o desejas». G-02 e 6.2: um santo à mulher que o tenta, dentro do relato (como Pafnúcio a Tais, R-v52-08).
 - **R-v58-23** (§27): «onde ficava todo em sangue» → «onde ficava todo ensanguentado». «tout en sang»: decalque.
+
+**Veredito:** APROVADO PARA FECHAMENTO.
+
+### Revisão (lote v59 a v68) — 2026-12-22
+
+**Veredito: APROVADO PARA FECHAMENTO, os dez, com as 178 correções do revisor aplicadas.**
+
+**Juízo geral.** O revisor leu os dez sermões inteiros ao lado do francês,
+com as notas. A tradução é fiel e completa:
+
+- nenhuma frase ou parágrafo omitido na leitura;
+- os parênteses de 1883 estão nos dois lados, bloco por bloco;
+- as notas estão inteiras;
+- os cabeçalhos do tomo 4 (v64 a v68) começam pela data, como o ponto 1
+  do ciclo 6 pedia;
+- as verificações da entrega passam: `medir-rascunho` com 0 erros nos dez,
+  `verificar-espec` e `verificar-diario` em 0 nos dez, 720 testes e 0
+  falhas, um commit por sermão.
+
+O lote saiu um pouco mais limpo que o do ciclo 5 (178 correções contra
+186). As formas da casa pegaram: «em vez de», «Ei-lo», «dir-me-eis» e «dar
+esmola» escaparam poucas vezes. As correções se concentram em quatro
+pontos, que viram as lições abaixo: o «se» indeterminado com pronome
+oblíquo (17 correções, em oito sermões), as notas de Ribadeneira (15), o
+tratamento entre personagens e nas apóstrofes, e os decalques do francês.
+
+**Como foram aplicadas.** Com `traducao.py aplicar-revisao`, sermão por
+sermão, de uma vez. Cada correção virou mudança da especificação, com o
+motivo «R-vNN-xx (revisor): …». Depois da aplicação, o revisor acertou o
+trecho «traducao» de 23 dúvidas que citavam o texto corrigido, anotando na
+própria dúvida «[«traducao» acertada por R-…]»: v59, v60 (2), v61 (2), v62
+(5), v63 (2), v64 (2), v65, v66, v67 (2) e v68 (5). Juntou dois exames de
+aviso novos: v61 §18, frases (o ponto e vírgula da edição, R-v61-14), e
+v62 §19, razão de palavras (o «tu» dos filhos ao pai, R-v62-21 a -25). Com
+isso, `medir-rascunho` sem erro e `verificar-espec` em 0 nos dez.
+
+**Correção antes da aplicação.** Na primeira redação das correções, o
+revisor normalizou três notas de Ribadeneira (v64 nota 12, v67 notas 1 e
+4), com a grafia sem acento e a data traduzida, e citou um precedente do
+v51 que não existe: o francês do v51 já imprime «Ribadeneira». Isso
+contrariava o ponto 5 do ciclo 5 e os sermões fechados. As correções foram
+refeitas antes de qualquer commit, e a especificação e o rascunho foram
+restaurados e corrigidos de novo, do zero. O mesmo exame mostrou que o
+tradutor tinha traduzido a data de referências só de nome e data no v61,
+no v63, no v64, no v67 e no v68, e tirado os acentos da nota 6 do v66;
+tudo voltou à forma da edição (R-v61-16, -17; R-v63-07 a -12; R-v64-26 a
+-28; R-v66-17; R-v67-16; R-v68-21, -22).
+
+**Limitação.** Nem o tradutor nem o revisor conferiram as referências
+bíblicas das notas e das epígrafes contra um texto bíblico aberto. O
+revisor as comparou de memória com a Vulgata. As referências que parecem
+erradas ficam como a edição dá (v61 nota 20, v63 nota 7, v68 nota 7), e
+cada caso está nas decisões G de seu sermão.
+
+#### Lições para o lote seguinte
+
+Valem para o ciclo 7 e não substituem as dos ciclos 4 e 5. Os exemplos são
+deste lote.
+
+1. **Tratamento entre personagens** (6.2; R-L3-01). Escapou em quatro
+   sermões (v61, v62, v66, v68). O «vous» a uma só pessoa dentro de um relato é «tu», também:
+   - do profeta ao rei: Natã a Davi (v61), como R-v50-15;
+   - dos filhos ao pai: os dois filhos do §19 do v62, como no v59;
+   - do coro a um só: os jovens a Antíoco (v66 §1), «disso não és senhor»;
+   - de Deus ou do Espírito Santo a uma criatura, fora da oração: o
+     Espírito Santo à Virgem (v68 §3), «Levanta-te… sai do seio de tua
+     mãe»; o vocativo («tendre colombe») marca o singular;
+   - nas parábolas, como nas Bíblias: a figueira (v68 §6), como o v31 §16.
+
+   «vós» fica para a oração a Deus, a Cristo, à Virgem, ao Amor divino e às
+   portas do céu (v67 G-01). «o senhor», só nas deferências da lista (o
+   leigo ao padre ou ao bispo, o papa incluído: v63 G-03).
+2. **A apóstrofe que abre o «tu»** (R-v27-01, R-v41-15): o «mon ami», o
+   «ma sœur», o «ma mère» abrem o «tu», que vai até o «M.F.», um plural ou
+   um imperativo ao auditório; sem nenhum deles, até o fim do parágrafo.
+   Escapou no v59 §19, no v62 §7 e no v64 §19. O «mon ami» sem nenhuma
+   forma de 2ª pessoa depois não abre trecho em «tu» (v59 G-01).
+3. **Notas de Ribadeneira** (ponto 5 do ciclo 5; R-v46-30 a -32, R-v49-07):
+   - a referência só de nome e data fica em francês, com a data: «RIBADENEIRA,
+     au 25 Août.», «Ribadénéira, au 15 août.», também com «Ibid.» («Ibid.
+     au 26 janvier»);
+   - a nota com verbo se traduz, com a data: «Ver Ribadénéira, em 27 de
+     setembro.»;
+   - o nome guarda a grafia de cada nota (Ribadeneira, Ribadéneira,
+     Ribadénéira, Ribadénéria, RIBADENERIA), sem tirar nem pôr acento;
+   - na nota que junta referência e frase, a referência fica e a frase se
+     traduz (v53 nota 10; v63 nota 12; v68 nota 11).
+
+   Escapou em seis sermões (v61, v63, v64, v66, v67, v68).
+4. **O «se» indeterminado** (R-v41-09): nunca com pronome oblíquo («se o
+   ama») nem dobrado («pode-se irar-se»). Use a 1ª pessoa do plural
+   («Podemos… irar-nos», «como podemos apegar-nos», «não nos devemos
+   contentar», «Quando amamos alguém, estimamo-nos», v61, v63, v67, v68) ou
+   a 3ª do plural («que lhe falem», «ordenou que cortassem», «que começavam
+   a espalhar», v62, v63, v66). Escapou em oito sermões, todos menos o v59 e
+   o v65 (17 correções).
+5. **Formas da casa** (escaparam poucas vezes, mas escaparam):
+   - «me direz-vous» → «dir-me-eis» (v68 §5);
+   - «s’il vous plaît», dito a Deus ou a Cristo → «se vos apraz» (v68 §5);
+   - «prêtez-moi votre attention» → «prestai-me a vossa atenção» (v68 §1);
+   - «faire connaître» → «dar a conhecer» (v59 §25, v67 §3, v68 §5;
+     R-v59-10);
+   - «un Pater et un Ave» → «um Pai-Nosso e uma Ave-Maria» (v64 §12);
+   - «le voici», «la voici» → «Ei-lo», «Ei-la» (v60 §21);
+   - «préférer… plutôt que» → «preferir X a Y» (v66 §3, §4).
+6. **«seul» e «só»** (R-v63-03): o «só» vai antes do artigo ou do
+   possessivo, «só a sua presença», «Só a água», «só esse pecado» (v63, v64,
+   v65, v66, v67).
+7. **Decalques:**
+   - «achever de» → «leva inteiramente a» (v65); «tout autre que» → «bem
+     diferente do que» (v67); «faire l’ornement» → «ser o ornamento» (v67);
+   - «c’est à qui» → «é ver quem» (v62); «il n’y a sorte de… que» → «não
+     há… que» (v60);
+   - «en être quitte pour la peur» → «livrar-se só com o susto» (v60);
+   - «L’autre a beau» → «Em vão o outro» (v61, v62);
+   - «n’avoir pas plus tôt… que» → «mal…» (v61);
+   - «Va seulement», «Pars toujours» → «Vai lá», «Vai assim mesmo» (v59).
+8. **O presente do relato:** «lui dit-il», «lui dit-elle», num relato no
+   presente, é «diz-lhe» (v60 §5, v68 §6), não «disse-lhe».
+9. **Notas** (6.8):
+   - o título do sermão do Padre Lejeune se traduz (v65 nota 4), como no
+     v46, no v48 e no v58;
+   - a nota de 1883 que explica uma palavra do texto acompanha o
+     tratamento do texto: «Fica em repouso.» (v62 nota 21);
+   - a referência que parece errada fica como a edição dá e vai em «O que
+     ficou como a edição dá» (v61 nota 20, v63 nota 7, v68 nota 7).
+
+#### v59
+
+**Decisões G:**
+
+- G-01 «meu amigo» sem trecho em «tu» nos §3 e §23: confirmado; nenhuma forma de 2ª pessoa o segue.
+- G-02 «Se fores bem boazinha»: confirmado.
+- G-03 «tu» entre a filha, a vizinha, a mãe e o pregador à mãe do relato: confirmado (6.2).
+- G-04 «o senhor» da testemunha ao pregador: confirmado (R-v28-01).
+- G-05 a G-08 vocabulário e nomes («nabos», como no v34; «enfaixar», «amas», «padrinhos e madrinhas», «Eliézer», «Macabeus»): confirmados.
+- G-09 Limitação registrada.
+- Sem pergunta: no §19, o «tu» à «ma mère» vai até o fim do parágrafo (R-v59-06); «Vas seulement» → «Vai lá» (R-v59-11).
+
+**Correções aplicadas pelo revisor (11):**
+
+- **R-v59-01** (§2): «Ai, não ouso dizê-lo,» → «Ai, não ouso dizer-vo-lo,». «je n'ose vous le dire»: faltava o «vos».
+- **R-v59-02** (§2): «mostrar em todo o seu dia.» → «mostrar em toda a sua luz.». «montrer dans tout son jour»: «jour» aqui é a luz, não o dia.
+- **R-v59-03** (§25): «mostrar-vos em todo o seu dia a grandeza» → «mostrar-vos em toda a sua luz a grandeza». como R-v59-02.
+- **R-v59-04** (§5): «Vê-las, essas pobres bichinhas» → «Vê-as, essas pobres bichinhas». «Voyez-les», imperativo no «tu» do trecho: «vê-as»; «vê-las» não existe.
+- **R-v59-05** (§5): «ouves-as chorar» → «ouve-las chorar». «vous les entendez» no «tu»: «ouves» + «as» dá «ouve-las».
+- **R-v59-06** (§19): «Além disso, examinai o que acontecerá quando lhe tiverdes dado a liberdade de ir a toda parte aonde a levar a sua pobre cabeça desmiolada. Quereis que faça conhecimentos para se estabelecer.» → «Além disso, examina o que acontecerá quando lhe tiveres dado a liberdade de ir a toda parte aonde a levar a sua pobre cabeça desmiolada. Queres que faça conhecimentos para se estabelecer.». o pregador continua a falar à «ma mère» de «Regardez en arrière» («lui» é a filha dela): o «tu» vai até «pour s'établir» (6.2; R-L3-01).
+- **R-v59-07** (§19): «Se duvidais disso o mínimo do mundo,» → «Se duvidais disso por pouco que seja,». «le moins du monde»: decalque.
+- **R-v59-08** (§19): «Parte sempre, meu filho,» → «Vai assim mesmo, meu filho,». «Pars toujours»: «toujours» é «assim mesmo», não «sempre».
+- **R-v59-09** (§21): «parte sempre; sê ajuizada» → «vai assim mesmo; sê ajuizada». como R-v59-08.
+- **R-v59-10** (§25): «sem poder fazer-vos tudo conhecer.» → «sem poder dar-vos a conhecer tudo.». «vous tout faire connaître»: a ordem do francês não serve ao português.
+- **R-v59-11** (§19): «Vai apenas, nunca sais» → «Vai lá, nunca sais». «Vas seulement» (por «Va seulement») é incentivo, «vai lá»; «Vai apenas» é decalque.
+
+**Veredito:** APROVADO PARA FECHAMENTO.
+
+#### v60
+
+**Decisões G:**
+
+- G-01 → «vós», «Talvez creiais» (R-v60-01): o sorriso é feito a «vous», e nada marca o singular.
+- G-02 o missionário à mulher do povo em «tu»: confirmado (6.2).
+- G-03 «vós» com «entrés deux»: confirmado (plural).
+- G-04 «tu» com «un homme de rien» e «vós» com «malheureux pécheurs»: confirmados (o predicado no singular marca o singular).
+- G-05 «Conf. Lib. IX, cap. VIII» como a edição dá: confirmado (precedente nos fechados).
+- G-06 «Mogúncia», «MANÉ, TÉCEL, FARES»: confirmados.
+- G-07 «estalagem» e «rola»: confirmados; a nota 6 de 1883 explica «roule», que fica ao pé da letra.
+- G-08 «mais ou menos»: confirmado.
+- G-09 Limitação registrada. Na nota 12, «gui» e «vine» do latim de 1893 ficam como a edição dá.
+
+**Correções aplicadas pelo revisor (13):**
+
+- **R-v60-01** (§5): «“Talvez creias fazer-me medo» → «“Talvez creiais fazer-me medo». responde G-01: o sorriso é feito a «vous» («vous feront un petit sourire», «vos farão»), o mesmo «vous» de «si vous les menacez»; a fala responde a esse «vós».
+- **R-v60-02** (§5): «disse-lhe o Espírito Santo» → «diz-lhe o Espírito Santo». «lui dit l'Esprit-Saint»: presente, como «nous dit» nos fechados.
+- **R-v60-03** (§8): «e supõem-se toda sorte de más qualidades a um bêbado!» → «e atribui-se toda sorte de más qualidades a um bêbado!». «l'on suppose … à un ivrogne»: «supor a alguém» não se diz; e o verbo concorda com «sorte».
+- **R-v60-04** (§9): «não há sorte de sujeiras e infâmias que não vomite» → «não há sujeira nem infâmia que não vomite». «il n'y a sorte de»: decalque (R-v57-15, R-v58-04).
+- **R-v60-05** (§9): «vereis cometer ações» → «vê-lo-eis cometer ações». «vous lui verrez commettre»: faltava o pronome.
+- **R-v60-06** (§14): «Mas ele não ficou livre só com o medo,» → «Mas ele não se livrou só com o susto,». «en être quitte pour la peur»: a locução portuguesa é «livrar-se só com o susto».
+- **R-v60-07** (§18): «e a quem lhe aconteceu um dia desagradar,» → «e a quem ela veio um dia a desagradar,». «à laquelle il lui arriva un jour de déplaire»: o decalque ficava ambíguo.
+- **R-v60-08** (§20): «porque isso prova que não se lhes parece.» → «porque isso prova que não nos parecemos com eles.». «se» indeterminado com pronome oblíquo (R-v41-09): 1ª pessoa do plural.
+- **R-v60-09** (§20): «Escuta o que nos diz o profeta Isaías:» → «Escutai o que nos diz o profeta Isaías:». «Écoutez ce que nous dit le prophète Isaïe»: imperativo ao auditório, que devolve o «vós» (R-v41-15).
+- **R-v60-10** (§20): «Eis alguns que te dizem ainda:» → «Eis alguns que vos dizem ainda:». como R-v60-09; o «tu» volta no «mon ami» seguinte.
+- **R-v60-11** (§20): «procura-se logo tomá-lo de volta.» → «procuram logo tomá-lo de volta.». «on leur fait … on tâche»: o mesmo sujeito de «Fazem-nos assinar».
+- **R-v60-12** (§21): «meus irmãos? Eis. É entrar» → «meus irmãos? Ei-la. É entrar». «la voici» (a conclusão): «Ei-la» (fórmula fixa).
+- **R-v60-13** (§23): «para tentar se o Senhor ainda quererá» → «para ver se o Senhor ainda quererá». «pour essayer, si»: decalque.
+
+**Veredito:** APROVADO PARA FECHAMENTO.
+
+#### v61
+
+**Decisões G:**
+
+- G-01 → a pergunta positiva que 1883 fecha com ponto nega: «não poderia viver sem derramar…» (R-v61-05; R-L3-03).
+- G-02 «viver em desunião»: confirmado.
+- G-03 «juramento» e «jura»: confirmados.
+- G-04 → «tu» de Natã a Davi (R-v61-12): o profeta ao rei, como R-v50-15.
+- G-05 a vírgula do aposto: confirmada; vai em «Erros da edição lidos pelo sentido».
+- G-06 a negativa sem «?» afirma: confirmado.
+- G-07 a nota 20 fica como a edição dá; o versículo dado não é o das vestes rasgadas, e isso vai em «O que ficou como a edição dá».
+- G-08 «rei-profeta» em minúscula, como o francês aqui: confirmado (os fechados dão «Rei-Profeta» quando o francês tem maiúscula).
+- G-09 «Finéias», «madianita», «quados»: confirmados (como «Senaquerib», precedente).
+- G-10 a G-12 «mal caduco», «cão de filho», «rabugentos», «salário»: confirmados.
+- G-13 Limitação registrada.
+- Sem pergunta: as notas 14 e 15, só de nome e data, ficam em francês (R-v61-16, -17; ponto 5 do ciclo 5).
+
+**Correções aplicadas pelo revisor (17):**
+
+- **R-v61-01** (§1): «O outro, em vão se lança a seus pés para lhe pedir graça,» → «Em vão o outro se lança a seus pés para lhe pedir graça,». «L'autre a beau se jeter»: a vírgula separava o sujeito do verbo.
+- **R-v61-02** (§2): «não se deve deixar de vos acusar deles.» → «não deveis deixar de vos acusar deles.». «il ne faut pas manquer de vous en accuser»: com «se deve», o «vos» passava a objeto («acusar-vos» outro alguém).
+- **R-v61-03** (§2): «Pode-se, às vezes, diz-nos ele, irar-se sem ofender a Deus,» → «Podemos, às vezes, diz-nos ele, irar-nos sem ofender a Deus,». «pode-se irar-se»: dois «se»; 1ª pessoa do plural (R-v41-09).
+- **R-v61-04** (§2): «e que os vossos pastores nada dissessem» → «e os vossos pastores nada dissessem». «et que» repete o «si» do francês; em português o «que» sobra.
+- **R-v61-05** (§3): «uma mulher que se tivesse tornado culpada de tal crime, poderia, porventura, viver sem derramar dia e noite torrentes de lágrimas, e sem dizer-se» → «uma mulher que se tivesse tornado culpada de tal crime não poderia viver sem derramar dia e noite torrentes de lágrimas e sem dizer-se». responde G-01: pergunta positiva que a edição fecha com ponto nega (R-L3-03).
+- **R-v61-06** (§4): «Mas a cólera, as impaciências não tardam a destruir essa calma, e a imagem da divindade desaparece.» → «Mas, mal a cólera e as impaciências destroem essa calma, a imagem da divindade desaparece.». «n'ont pas plus tôt détruit … que»: «mal … »; «não tardam a» mudava o sentido.
+- **R-v61-07** (§5): «dizer-lhes uma palavra de boa graça» → «dizer-lhes uma palavra amável». «un mot de bonne grâce»: decalque.
+- **R-v61-08** (§6): «Se se refletisse bem, ao empregar a língua,» → «Se refletíssemos bem, ao empregar a nossa língua,». «si l'on réfléchissait … sa langue»: 1ª pessoa do plural (R-v41-09), que evita o «se» dobrado.
+- **R-v61-09** (§6): «poder-se-ia servir dela para ultrajar» → «poderíamos servir-nos dela para ultrajar». como R-v61-08: «servir-se» com «se» indeterminado.
+- **R-v61-10** (§10): «degolando-os fazemos apenas dar a morte ao seu corpo» → «degolando-os apenas damos a morte ao seu corpo». «nous ne faisons que donner»: «fazemos apenas dar» é decalque.
+- **R-v61-11** (§12): «que se blasfema quando se atribui a Deus alguma coisa que ele não tem, ou que não lhe convém; quando se lhe tira o que lhe convém, ou, enfim, quando se atribui a si o que só é devido a Deus.» → «que blasfemamos quando atribuímos a Deus alguma coisa que ele não tem, ou que não lhe convém; quando lhe tiramos o que lhe convém, ou, enfim, quando atribuímos a nós mesmos o que só é devido a Deus.». «se» indeterminado com pronome oblíquo («se lhe tira»): 1ª pessoa do plural, como o «nous blasphémons» que segue (R-v41-09).
+- **R-v61-12** (§13): «Já que fostes a causa de se ter blasfemado contra Deus, o vosso filho morrerá, e os castigos não sairão da vossa casa durante a vossa vida» → «Já que foste a causa de se ter blasfemado contra Deus, o teu filho morrerá, e os castigos não sairão da tua casa durante a tua vida». responde G-04: 6.2, o profeta ao rei em «tu» (R-v50-15); o «vous» a uma só pessoa no relato não pede outra marca de singular.
+- **R-v61-13** (§13): «Essas blasfêmias foram sempre em horror» → «Essas blasfêmias foram sempre tidas em horror». «ont toujours été en horreur»: faltava o verbo.
+- **R-v61-14** (§18): «maldições. Pois bem, escutai» → «maldições; pois bem, escutai». a edição dá ponto e vírgula antes de «hé bien !».
+- **R-v61-15** (§21): «Ah! infeliz, as vossas maldições» → «Ah! infelizes, as vossas maldições». «malheureux» com «vos malédictions» e «vous»: plural, como o resto do trecho.
+- **R-v61-16** (nota 14 (1893)): «RIBADENEIRA, em 25 de agosto.» → «RIBADENEIRA, au 25 Août.». referência só de nome e data: fica em francês, como a edição dá, com a grafia da nota (ponto 5 do ciclo 5; R-v46-30; v37 G-08).
+- **R-v61-17** (nota 15 (1893)): «RIBADENEIRA, em 13 de outubro.» → «RIBADENEIRA, au 13 octobre.». como R-v61-16.
+
+**Veredito:** APROVADO PARA FECHAMENTO.
+
+#### v62
+
+**Decisões G:**
+
+- G-01 → «tu» dos filhos ao pai (R-v62-21 a -25): o filho ao pai não está na lista de deferência (6.2), como no v59.
+- G-02 o doente ao amigo em «tu»: confirmado.
+- G-03 «vós» com «presque tous»: confirmado.
+- G-04 o trecho em «tu» do §9: confirmado.
+- G-05 as palavras de dialeto: confirmadas, salvo «riote» → «vencilho» (R-v62-15), que é o atilho do feixe descrito pela nota 19.
+- G-06 → «Fica em repouso.» (R-v62-27): a nota explica «dorme tranquilo», que está no «tu».
+- G-07 → «vós» desde «Dizei-me» (R-v62-20): a resposta «Vous vous en êtes bien gardés» é plural.
+- G-08 a G-11 «Ep. St. Ad Macedonium», «prouvera a Deus», «Santo Hilário», «Como,», «muito bem!...»: confirmados.
+- G-12 Limitação registrada.
+
+**Correções aplicadas pelo revisor (27):**
+
+- **R-v62-01** (§2): «aqueles que poderíamos conservar» → «aqueles que podemos conservar». «ceux que nous pouvons conserver»: presente.
+- **R-v62-02** (§5): «eu te farei tê-la bem.» → «eu farei com que a tenhas.». «je vous la ferai bien avoir»: «farei tê-la bem» não se diz.
+- **R-v62-03** (§5): «Esse pobre homem, em vão se defendeu,» → «Em vão esse pobre homem se defendeu,». «eut beau se défendre»: a vírgula separava o sujeito do verbo (como R-v61-01).
+- **R-v62-04** (§5): «ordenou que se lhes cortasse a cabeça a todos, e que se pusessem em cestos» → «ordenou que cortassem a cabeça a todos, e que as pusessem em cestos». «se» indeterminado com pronome oblíquo («se lhes»).
+- **R-v62-05** (§6): «jamais os raptores do bem alheio veriam a Deus» → «jamais os que roubam o bem alheio veriam a Deus». «ravisseurs du bien d'autrui»: «raptor» é quem rapta pessoas.
+- **R-v62-06** (§7): «Da parte dos seus patrões, os criados são culpados» → «Para com os seus patrões, os criados são culpados». «du côté de leurs maîtres»: «para com», como na frase anterior; «da parte de» inverte o sentido.
+- **R-v62-07** (§7): «se se refletisse um pouco, a vaidade não subiria tão alto? O que há de mais infeliz é que, não só prodigalizais um bem que vos faltará; mas perdeis a vossa pobre alma.» → «se refletíssemos um pouco, a vaidade não subiria tão alto? O que há de mais infeliz é que, não só prodigalizas um bem que te faltará; mas perdes a tua pobre alma.». o «ma sœur» abre o «tu» (R-v27-01), que vai até o fim do parágrafo; «si l'on réfléchissait»: 1ª pessoa do plural (R-v41-09).
+- **R-v62-08** (§8): «Todo o mundo o foge e o despreza.» → «Todo o mundo foge dele e o despreza.». «fugir» pede «de».
+- **R-v62-09** (§8): «ora, se o pagassem mais do que vale» → «ora, ainda que o pagassem mais do que vale». «or, ils le paieraient plus que cela ne vaut, ils sont obligés»: concessiva, não condição.
+- **R-v62-10** (§9): «Não é preciso enganar-me,» → «Não me deveis enganar,». «Il ne faut pas me tromper»: o comprador fala ao vendedor; «não é preciso» diz que é desnecessário.
+- **R-v62-11** (§10): «e os receberão rindo.» → «e os repreenderão rindo.». «les reprendront en riant»: «reprendre» é repreender.
+- **R-v62-12** (§10): «pediu aos juízes que se fizessem vir os seus pais» → «pediu aos juízes que mandassem vir os seus pais». «que l'on fît venir»: «fazer vir» com «se» não se diz.
+- **R-v62-13** (§12): «Se se os faz trabalhar a preços feitos[^15]» → «Se os fazem trabalhar a preços feitos[^15]». «se se os» é impossível em português.
+- **R-v62-14** (§13): «retêm-lhe o preço do seu salário» → «reter-lhe-ão o preço no salário». «ils lui en retiendront le prix sur son gage»: futuro, e «retenir sur» é «reter no».
+- **R-v62-15** (§13): «um cabo de picareta, um vime[^19]» → «um cabo de picareta, um vencilho[^19]». responde G-05: a nota 19 diz «un lien de gerbe»; o vencilho é o atilho de vara ou palha que ata o feixe; o vime é o material.
+- **R-v62-16** (§15): «e, depois disso, se julgarão em segurança.» → «e, depois disso, se julgará em segurança.». o sujeito é «Há quem».
+- **R-v62-17** (§15): «e não do vosso próximo.» → «e não do dinheiro do vosso próximo.». «et non pas de celui de votre prochain»: faltava «do dinheiro».
+- **R-v62-18** (§16): «é a quem será o mais esperto» → «é ver quem será o mais esperto». «c'est à qui sera»: decalque.
+- **R-v62-19** (§16): «se, ao contrário, se lhes insiste que restituam,» → «se, ao contrário, os instam a restituir,». «se» indeterminado com pronome oblíquo.
+- **R-v62-20** (§17): «Dize-me, satisfizeste, pois, bem a todas as pequenas injustiças que os teus pais tinham feito?» → «Dizei-me, satisfizestes, pois, bem a todas as pequenas injustiças que os vossos pais tinham feito?». responde G-07: a resposta «Vous vous en êtes bien gardés» é plural e responde a esta pergunta; o «vós» começa em «Dites-moi».
+- **R-v62-21** (§19): «Pai, o senhor sabe, esse bem que nos deixa não é nosso» → «Pai, tu sabes, esse bem que nos deixas não é nosso». responde G-01: o filho ao pai não está na lista de deferência (6.2); «tu», como no v59 §18.
+- **R-v62-22** (§19): «a que o senhor fosse condenado.» → «a que fosses condenado.». como R-v62-21.
+- **R-v62-23** (§19): «Se o senhor não devolve, irá para o inferno.» → «Se não devolves, irás para o inferno.». como R-v62-21.
+- **R-v62-24** (§19): «quereria o senhor desonrar-se e a nós também, fazendo-se passar por um desonesto? Quereria reduzir-nos» → «quererias desonrar-te e a nós também, fazendo-te passar por um desonesto? Quererias reduzir-nos». como R-v62-21.
+- **R-v62-25** (§19): «Meu pai, o senhor teme, pois, o inferno? Vá, habitua-se a tudo: dentro de oito dias, o senhor estará acostumado a ele...» → «Meu pai, temes, pois, o inferno? Vai, habituamo-nos a tudo: dentro de oito dias, estarás acostumado a ele...». como R-v62-21; «l'on s'habitue»: 1ª pessoa do plural (R-v41-09).
+- **R-v62-26** (§20): «Que sois bem cegos!» → «Como sois terrivelmente cegos!». «fameusement aveugles»: o advérbio não ficava; «Que sois» não é exclamação portuguesa.
+- **R-v62-27** (nota 21 (1883)): «Ficai em repouso.» → «Fica em repouso.». responde G-06: a nota explica «dorme tranquilo», que está no «tu».
+
+**Veredito:** APROVADO PARA FECHAMENTO.
+
+#### v63
+
+**Decisões G:**
+
+- G-01 «tu» de São Jerônimo à morte: confirmado.
+- G-02 o bispo ao camponês em «tu»: confirmado (o padre a um fiel, 6.2).
+- G-03 «o senhor» ao papa: confirmado (o leigo ao padre ou ao bispo, 6.2).
+- G-04 «não deixam de ir», «Ora, meus irmãos,»: confirmados.
+- G-05 a nota 7 fica «Rm 12,24.», como a edição dá; o texto do §4 é Rm 7,24, e isso vai em «O que ficou como a edição dá» (o revisor não o conferiu num texto bíblico).
+- G-06 e G-07 «jusio» e a aspa de fechamento sem a de abertura, como a edição dá: confirmados.
+- G-08 a G-23 fórmulas, vocabulário e nomes: confirmados (G-09, «A multidão… queriam», é silepse da edição).
+- G-24 Limitação registrada.
+- Sem pergunta: as referências de Ribadeneira e os «Ibid.» só de nome e data ficam em francês (R-v63-07 a -12; ponto 5 do ciclo 5).
+
+**Correções aplicadas pelo revisor (12):**
+
+- **R-v63-01** (§3): «como se pode apegar tanto a ti!» → «como podemos apegar-nos tanto a ti!». «comment peut-on s'attacher»: «apegar-se» com «se» indeterminado; 1ª pessoa do plural (R-v41-09).
+- **R-v63-02** (§10): «depois de ter compadecido dos seus sofrimentos» → «depois de se ter compadecido dos seus sofrimentos». «compadecer-se» é pronominal.
+- **R-v63-03** (§12): «a sua só presença o firmará» → «só a sua presença o firmará». «sa seule présence»: «só» antes do possessivo.
+- **R-v63-04** (§12): «que se lhe fale de Deus e das suas graças» → «que lhe falem de Deus e das suas graças». «se» indeterminado com pronome oblíquo.
+- **R-v63-05** (§12): «que se lhe fale dos últimos sacramentos» → «que lhe falem dos últimos sacramentos». como R-v63-04.
+- **R-v63-06** (§15): «vivéis no pecado» → «viveis no pecado». erro de digitação.
+- **R-v63-07** (nota 11 (1893)): «RIBADENEIRA, em 14 de abril.» → «RIBADENEIRA, au 14 avril.». referência só de nome e data: fica em francês, como a edição dá, com a grafia da nota (ponto 5 do ciclo 5; R-v46-30; v37 G-08).
+- **R-v63-08** (nota 12 (1893)): «Ibid. em 23 de janeiro, São Clemente» → «Ibid. au 23 janvier, São Clemente». como R-v63-07: a referência fica; o nome do santo que a segue se traduz (R-v41-26).
+- **R-v63-09** (nota 14 (1893)): «RIBADENEIRA em 1º de fevereiro.» → «RIBADENEIRA au 1er février.». como R-v63-07.
+- **R-v63-10** (nota 15 (1893)): «RIBADENEIRA em 30 de novembro» → «RIBADENEIRA au 30 novembre». como R-v63-07.
+- **R-v63-11** (nota 16 (1893)): «Ibid. em 26 de janeiro» → «Ibid. au 26 janvier». como R-v63-07.
+- **R-v63-12** (nota 23 (1893)): «RIBADENEIRA, em 10 de setembro» → «RIBADENEIRA, au 10 septembre». como R-v63-07.
+
+**Veredito:** APROVADO PARA FECHAMENTO.
+
+#### v64
+
+**Decisões G:**
+
+- G-01 a cruz em «vós» ou «tu», como o francês: confirmado.
+- G-02 a G-04 confirmados (G-03: a pergunta positiva com ponto nega, R-L3-03; «crucifixo»).
+- G-05 o começo do «tu» no «mon ami» do §19: confirmado; o fim vai até o fim do parágrafo (R-v64-24).
+- G-06 a G-14 confirmados.
+- G-15 → «um Pai-Nosso e uma Ave-Maria» (R-v64-22), como no v16.
+- G-16 a G-20 confirmados (G-18: a divisão dos §16 a §18 é a da edição, decidida na Etapa 1; vai em «O que ficou como a edição dá»).
+- G-21 «RIBADENERIA» fica: confirmado; a data fica em francês, «au 26 septembre» (R-v64-28).
+- G-22 e G-23 confirmados.
+- G-24 Limitação registrada.
+- Sem pergunta: as notas 2 e 12, só de nome e data, ficam em francês, com a grafia de cada uma (R-v64-26, -27; ponto 5 do ciclo 5).
+
+**Correções aplicadas pelo revisor (28):**
+
+- **R-v64-01** (§2): «para os encher de toda sorte de bens» → «para as encher de toda sorte de bens». «pour les remplir»: «les» são as mãos do Pai eterno.
+- **R-v64-02** (§2): «a só presença desta cruz fará» → «só a presença desta cruz fará». «la seule présence»: «só» antes do artigo (como R-v63-03).
+- **R-v64-03** (§3): «É ainda uma cruz invisível esses escárnios» → «São ainda uma cruz invisível esses escárnios». concordância com «esses escárnios, esses desprezos».
+- **R-v64-04** (§5): «esse pecado só a precipitará» → «só esse pecado a precipitará». «ce péché seul»: «esse pecado só a precipitará» lê-se «apenas a precipitará».
+- **R-v64-05** (§7): «Que se exporá aos vossos olhos, que se porá entre as vossas mãos, que se vos aplicará nos lábios?» → «Que exporão aos vossos olhos, que porão entre as vossas mãos, que vos aplicarão nos lábios?». «se» indeterminado com pronome oblíquo («se vos»).
+- **R-v64-06** (§7): «Que nome se vos fará pronunciar nesse momento?» → «Que nome vos farão pronunciar nesse momento?». como R-v64-05.
+- **R-v64-07** (§7): «nunca fugi ou desprezei a vossa cruz» → «nunca fugi da vossa cruz nem a desprezei». «fugir» pede «de».
+- **R-v64-08** (§8): «multiplicar-lhe o número: faz dela o ornamento especial» → «multiplicar o seu número: faz delas o ornamento especial». «en multiplier le nombre… elle en fait… elle les place»: são as cruzes, no plural, como em «coloca-as».
+- **R-v64-09** (§8): «como um coração por pouco que seja sensível nele encontra consolações e lágrimas!» → «quantas consolações e lágrimas nele encontra um coração por pouco sensível que seja!». «que de consolations et de larmes»: exclamação de quantidade.
+- **R-v64-10** (§9): «que faziam disso uma honra e uma santa alegria de trazer» → «que tinham por honra e santa alegria trazer». «se faisaient un honneur… de porter»: decalque.
+- **R-v64-11** (§11): «e que, achando-vos numa casa, não ousais fazer o sinal da cruz antes de comer, ou então que, para o fazer,» → «e quando, achando-vos numa casa, não ousais fazer o sinal da cruz antes de comer, ou então quando, para o fazer,». «et que… ou bien que» retomam «lorsque»: em português repete-se «quando».
+- **R-v64-12** (§11): «toda a ocupação das suas filhas não é senão no adorno e no desejo de agradar» → «toda a ocupação das suas filhas está só no adorno e no desejo de agradar». «n'est que dans la parure»: «não é senão no» não se diz.
+- **R-v64-13** (§12): «parecem premir continuamente a justiça de Deus» → «parecem instar continuamente a justiça de Deus». «presser la justice»: instar; «premir» é apertar.
+- **R-v64-14** (§12): «o efeito que deveis esperar delas» → «o efeito que devíeis esperar delas». «que vous deviez en attendre»: imperfeito.
+- **R-v64-15** (§12): «Oh! como a religião perdeu, pois, da sua antiga beleza!» → «Oh! quanto a religião perdeu, pois, da sua antiga beleza!». «que la religion a donc perdu de»: quantidade.
+- **R-v64-16** (§12): «em que infeliz século chegamos, pois!» → «a que infeliz século chegamos, pois!». «chegar a».
+- **R-v64-17** (§13): «exprimiam assim a sua gratidão de ter ele querido» → «exprimiam assim a sua gratidão por ter ele querido». «reconnaissance de ce que»: «gratidão por».
+- **R-v64-18** (§13): «a vossa gratidão de ter ele querido» → «a vossa gratidão por ter ele querido». como R-v64-17.
+- **R-v64-19** (§13): «quando tiverdes debulhado o vosso trigo» → «quando tivésseis debulhado o vosso trigo». a recomendação é passada («não vos tinha eu recomendado»).
+- **R-v64-20** (§13): «Ah! antes, estai espantados de que» → «Ah! antes, espantai-vos de que». «soyez dans l'étonnement»: imperativo natural.
+- **R-v64-21** (§15): «para nos salvar todos do inferno» → «para nos salvar a todos do inferno». «nous sauver tous»: «a todos».
+- **R-v64-22** (§12): «um Pater e uma Ave de joelhos» → «um Pai-Nosso e uma Ave-Maria de joelhos». responde G-15: precedente do v16 («un Pater et un Ave à genoux» → «um Pai-Nosso e uma Ave-Maria»).
+- **R-v64-23** (§19): «É boa marca;» → «É bom sinal;». «c'est bonne marque»: «bom sinal».
+- **R-v64-24** (§19): «Sabeis quando seria preciso chorar? Não sei se o compreendereis; mas seria precisamente se, ao contrário, não tivésseis nada a sofrer, se todo o mundo vos estimasse e vos respeitasse; deveríeis invejar os que têm a felicidade de passar a vida no sofrimento, nos desprezos e na pobreza. Esqueceis, pois, que, no vosso batismo, aceitastes uma cruz, que só deveis deixar na morte, e que é a chave de que vos servireis para abrir a porta do céu! Esqueceis, pois, estas palavras do Salvador: “Meu filho, se queres vir após mim, toma a tua cruz e segue-me,” não um dia, não uma semana, nem um ano, mas toda a vossa vida[^13].» → «Sabes quando seria preciso chorar? Não sei se o compreenderás; mas seria precisamente se, ao contrário, não tivesses nada a sofrer, se todo o mundo te estimasse e te respeitasse; deverias invejar os que têm a felicidade de passar a vida no sofrimento, nos desprezos e na pobreza. Esqueces, pois, que, no teu batismo, aceitaste uma cruz, que só deves deixar na morte, e que é a chave de que te servirás para abrir a porta do céu! Esqueces, pois, estas palavras do Salvador: “Meu filho, se queres vir após mim, toma a tua cruz e segue-me,” não um dia, não uma semana, nem um ano, mas toda a tua vida[^13].». responde o fim de G-05: o «mon ami» abre o «tu» (R-v27-01) e nada o fecha antes do fim do parágrafo (nem «M.F.», nem plural, nem imperativo ao auditório), como R-v59-06; assim «toda a tua vida» também concorda com as palavras do Salvador.
+- **R-v64-25** (nota 5 (1883)): «esse pecado só a precipitaria» → «só esse pecado a precipitaria». como R-v64-04.
+- **R-v64-26** (nota 12 (1893)): «Ribadénéira, em 14 de abril.» → «Ribadénéira, au 14 avril.». referência só de nome e data: fica em francês, como a edição dá, com a grafia da nota (ponto 5 do ciclo 5; R-v46-30; v37 G-08).
+- **R-v64-27** (nota 2 (1893)): «RIBADENEIRA, em 14 de dezembro.» → «RIBADENEIRA, au 14 décembre.». referência só de nome e data: fica em francês, como a edição dá, com a grafia da nota (ponto 5 do ciclo 5; R-v46-30; v37 G-08).
+- **R-v64-28** (nota 9 (1893)): «RIBADENERIA, em 26 de setembro» → «RIBADENERIA, au 26 septembre». como R-v64-26; a grafia «RIBADENERIA» da edição fica (G-21).
+
+**Veredito:** APROVADO PARA FECHAMENTO.
+
+#### v65
+
+**Decisões G:**
+
+- G-01 a G-04 «tu» nas falas de relato a uma só pessoa: confirmados; nenhum dos casos está na lista de deferência (6.2), e o profeta ao rei é «tu» (R-v50-15).
+- G-05 → «quem não ficaria tocado de compaixão…!» (R-v65-14), como no v07.
+- G-06 a G-20 confirmados.
+- G-21 Limitação registrada (nota 10).
+- G-22 e G-23 confirmados.
+- G-24 Limitação registrada.
+- Sem pergunta: o título do sermão do Padre Lejeune, na nota 4, se traduz (R-v65-15), como no v46, no v48 e no v58.
+
+**Correções aplicadas pelo revisor (15):**
+
+- **R-v65-01** (§1): «para conservar neles uma tão bela virtude» → «para conservar nelas uma tão bela virtude». concorda com «pessoas».
+- **R-v65-02** (§5): «nada vemos nele senão de grande» → «nada vemos nele que não seja grande». «rien en lui que de grand»: «senão de grande» não se diz.
+- **R-v65-03** (§6): «o Filho de Deus só veio à terra por esse só» → «o Filho de Deus veio à terra só por ele». «pour celui-là seul»: o «só» repetido.
+- **R-v65-04** (§8): «essa missão acaba inteiramente de pôr o cúmulo à sua glória» → «essa missão leva inteiramente ao cúmulo a sua glória». «achève de mettre le comble»: «acaba de pôr» diz em português que acabou de acontecer.
+- **R-v65-05** (§9): «A água só lhe bastava como bebida» → «Só a água lhe bastava como bebida». «L'eau seule»: «só» antes do artigo (como R-v63-03).
+- **R-v65-06** (§9): «mandou uma vez a um anjo ir levar alimento» → «mandou uma vez um anjo ir levar alimento». «mandar» com infinitivo pede objeto direto.
+- **R-v65-07** (§10): «a sua só presença começasse» → «só a sua presença começasse». como R-v63-03.
+- **R-v65-08** (§11): «Cria-se ver nele o profeta Elias voltado à terra e subido no seu carro todo de fogo» → «Julgavam ver nele o profeta Elias de volta à terra e montado no seu carro todo de fogo». «L'on croyait voir»: «cria-se» lê-se «cria-se» de «criar»; «monté sur son char»: montado.
+- **R-v65-09** (§13): «quando não querem dá-los a nós» → «quando não no-los querem dar». colocação dos pronomes.
+- **R-v65-10** (§14): «há bem diferença entre» → «há grande diferença entre». «il y a bien de la différence»: decalque.
+- **R-v65-11** (§14): «mas isso só é dito por algumas virtudes particulares» → «mas isso só é dito de algumas virtudes particulares». «dito por» lê-se como agente.
+- **R-v65-12** (§14): «Ainda, termina por assegurar» → «E ainda termina assegurando». «Encore, il finit par»: decalque.
+- **R-v65-13** (§17): «mandou ao carrasco ir cortar a cabeça a João» → «mandou o carrasco ir cortar a cabeça a João». como R-v65-06.
+- **R-v65-14** (§17): «Ai, meus irmãos, todos ficariam tocados de compaixão à vista de tantas crueldades!» → «Ai, meus irmãos, quem não ficaria tocado de compaixão à vista de tantas crueldades!». responde G-05: a exclamação do francês lê-se bem em português com «quem não…!» (cf. v07 «quem não ficaria tocado?»); a conversão em afirmativa não era necessária.
+- **R-v65-15** (nota 4 (1893)): «De la naissance, vie et mort de saint Jean-Baptiste.» → «Do nascimento, vida e morte de São João Batista.». o título do sermão de Lejeune traduz-se (precedente das notas Lejeune).
+
+**Veredito:** APROVADO PARA FECHAMENTO.
+
+#### v66
+
+**Decisões G:**
+
+- G-01 → «tu» no coro dos jovens a Antíoco: «disso não és senhor», «podes fazer-nos sofrer» (R-v66-01); o «vous» a um só, dentro do relato, é «tu».
+- G-02 a G-24 confirmados (G-15 «sortilégios»; G-21 «Via-Sacra» e «terço», como no v16).
+- G-25 Limitação registrada.
+- Sem pergunta: no §13, a forma «ne l’avaient pas chassé», decidida na 1C2-05, traduzida «não os tivessem expulsado», os demônios; a nota 6, com verbo, guarda a grafia «Ribadénéira» (R-v66-17).
+
+**Correções aplicadas pelo revisor (17):**
+
+- **R-v66-01** (§1): «aqui estamos, podeis fazer-nos sofrer, os nossos corpos estão em vosso poder; mas a nossa fé, o nosso amor, nisso não sois o senhor, não tendes império algum sobre nós; não espereis, pois, que façamos» → «aqui estamos, podes fazer-nos sofrer, os nossos corpos estão em teu poder; mas a nossa fé, o nosso amor, disso não és senhor, não tens império algum sobre nós; não esperes, pois, que façamos». responde G-01: «vous» a um só, dentro da narrativa, é «tu» (6.2); não há «vós» entre personagens; os irmãos falam a Antíoco em «tu» também nos §5 e §6 (G-02).
+- **R-v66-02** (§1): «Ai, quantos entre nós que,» → «Ai, quantos há entre nós que,». «combien parmi nous qui»: em português pede «há».
+- **R-v66-03** (§2): «Se se achavam alguns judeus» → «Se achavam alguns judeus». «se» repetido.
+- **R-v66-04** (§2): «esses terrores que se começava a espalhar» → «esses terrores que começavam a espalhar». «se» indeterminado com objeto no plural; 3ª pessoa do plural.
+- **R-v66-05** (§2): «e de morrer antes que violá-la» → «e de morrer em vez de violá-la». «plutôt que»: «em vez de» (fórmula fixa, como na epígrafe).
+- **R-v66-06** (§3): «preferiu a morte em vez de obedecer» → «preferiu a morte a obedecer». «préférer… plutôt que»: «preferir X a Y» (precedente v11, «preferido a morte a desagradar»).
+- **R-v66-07** (§4): «preferiu a morte em vez de fingir» → «preferiu a morte a fingir». como R-v66-06.
+- **R-v66-08** (§4): «Preferiram perder a sua alma, ultrajar a Deus, em vez de suportar» → «Preferiram perder a sua alma, ultrajar a Deus, a suportar». como R-v66-06.
+- **R-v66-09** (§4): «que pisam aos pés essa lei santa» → «que calcam aos pés essa lei santa». «fouler aux pieds»: «calcar aos pés».
+- **R-v66-10** (§5): «entrego-os de boa vontade para os fazerem sofrer» → «entrego-tos de boa vontade para os fazeres sofrer». «je vous les livre»: faltava o pronome do rei, a quem o irmão fala em «tu» (G-02).
+- **R-v66-11** (§6): «Antíoco veio ao quarto» → «Antíoco passou ao quarto». «vint au quatrième»: passou ao seguinte.
+- **R-v66-12** (§8): «a mão vingadora do Todo-Poderoso o pune visivelmente» → «a mão vingadora do Todo-Poderoso o puniu visivelmente». «le punit»: pretérito, como o resto da narrativa.
+- **R-v66-13** (§8): «lhe fazia fazer tudo isso» → «o levava a fazer tudo isso». «fazer fazer».
+- **R-v66-14** (§12): «vós só o reconhecereis demais um dia!» → «bem demais o reconhecereis um dia!». «vous ne reconnaîtrez que trop»: «bem demais» (fórmula fixa); «só o reconhecereis demais» não faz sentido.
+- **R-v66-15** (§13): «os demônios fugiam à sua só presença» → «os demônios fugiam só à sua presença». como R-v63-03.
+- **R-v66-16** (§13): «fazia-os admirados de todo o mundo» → «fazia que todo o mundo os admirasse». «les faisait admirer de tout le monde»: decalque.
+- **R-v66-17** (nota 6 (1893)): «Ver Ribadeneira, em 27 de setembro.» → «Ver Ribadénéira, em 27 de setembro.». a frase com verbo se traduz; o nome fica com a grafia da nota (ponto 5 do ciclo 5; R-v49-07).
+
+**Veredito:** APROVADO PARA FECHAMENTO.
+
+#### v67
+
+**Decisões G:**
+
+- G-01 o Amor divino e as portas do céu em «vós», como oração: confirmado.
+- G-02 «que não deixa nada para achar tudo», ao pé da letra: confirmado; vai em «O que ficou como a edição dá».
+- G-03 e G-04 «tu» da voz a São Francisco de Borja e de São Francisco de Paula a Luís XI: confirmados (R-v50-15).
+- G-05 a grafia «Ribadénéria» e «Ribadénéira» fica: confirmado (ponto 2 do ciclo 6); a nota 4, só de nome e data, fica em francês, «Ribadénéira, au 15 août.» (R-v67-16).
+- G-06 a G-14 confirmados.
+- G-15 o pároco ao doente em «tu»: confirmado (o padre a um fiel, como no v63 G-02).
+- G-16 a G-24 confirmados (G-19: o fidalgo ao padre «o senhor», o padre ao fidalgo «tu»).
+- G-25 Limitação registrada.
+
+**Correções aplicadas pelo revisor (16):**
+
+- **R-v67-01** (§2): «não será sempre nada ou quase nada» → «será sempre nada ou quase nada». «ne sera toujours rien»: o «não» invertia o sentido.
+- **R-v67-02** (§2): «Maria só tem a felicidade de ser a filha do Pai Eterno» → «Só Maria tem a felicidade de ser a filha do Pai Eterno». «Marie seule»: «só» antes do nome.
+- **R-v67-03** (§2): «ela faz o mais belo ornamento da corte celeste» → «ela é o mais belo ornamento da corte celeste». «elle fait le plus bel ornement»: decalque.
+- **R-v67-04** (§3): «É Maria que revelou aos apóstolos» → «Foi Maria que revelou aos apóstolos». concordância do tempo com «revelou».
+- **R-v67-05** (§3): «É ainda Maria que levantou o estandarte da virgindade, que lhe fez conhecer todo o brilho» → «Foi ainda Maria que levantou o estandarte da virgindade, que deu a conhecer todo o seu brilho». como R-v67-04; «qui en a fait connaître»: «lhe fez conhecer» lê-se «fez Maria conhecer».
+- **R-v67-06** (§6): «mas todo outro do que no dia em que o vira» → «mas bem diferente do que no dia em que o vira». «tout autre que»: decalque.
+- **R-v67-07** (§9): «tão bela, tão perfeita, tão completa e tão rica de virtudes» → «tão bela, tão completa, tão perfeita e tão rica de virtudes». a ordem do francês («si belle, si accomplie, si parfaite»).
+- **R-v67-08** (§11): «de nunca desprezar nem ela, nem o culto que se lhe presta» → «de nunca desprezar nem a ela, nem o culto que lhe prestam». objeto pessoal com «a»; «se» indeterminado com pronome oblíquo.
+- **R-v67-09** (§11): «de ter zombado e desprezado a Santa Virgem, nas honras que se lhe prestavam» → «de ter zombado da Santa Virgem e de a ter desprezado, nas honras que lhe prestavam». «zombar» pede «de»; «se lhe» como R-v67-08.
+- **R-v67-10** (§12): «Ah! disse, sim, todos os dias uma Ave-Maria;» → «Ah! é verdade que disse todos os dias uma Ave-Maria;». «j'ai bien dit»: «disse, sim» lia-se como fala de outro.
+- **R-v67-11** (§14): «pisar aos pés a santa hóstia» → «calcar aos pés a santa hóstia». «fouler aux pieds» (como R-v66-09).
+- **R-v67-12** (§14): «que te atraiu a essa igreja que lhe é consagrada» → «que te atraiu a esta igreja que lhe é consagrada». estão dentro da igreja («cette église»).
+- **R-v67-13** (§15): «Contudo não se deve contentar com rogar-lhe» → «Contudo não nos devemos contentar com rogar-lhe». «se» indeterminado com verbo pronominal; 1ª pessoa do plural (R-v41-09).
+- **R-v67-14** (§15): «fazia muitas esmolas» → «dava muitas esmolas». «dar esmola» (fórmula fixa).
+- **R-v67-15** (§16): «como nos fez fazer o bem» → «como nos levou a fazer o bem». «fazer fazer».
+- **R-v67-16** (nota 4 (1893)): «Ribadénéira, em 15 de agosto.» → «Ribadénéira, au 15 août.». responde G-05: referência só de nome e data: fica em francês, como a edição dá, com a grafia da nota (ponto 5 do ciclo 5; R-v46-30; v37 G-08); a nota 1, com verbo, se traduz e guarda «Ribadénéria» (ponto 2 do ciclo 6).
+
+**Veredito:** APROVADO PARA FECHAMENTO.
+
+#### v68
+
+**Decisões G:**
+
+- G-01 «Medianeira», como título: confirmado.
+- G-02 → «tu» do Espírito Santo à Virgem (R-v68-03): fala a uma só pessoa, sem deferência da lista (6.2; R-L3-01); o vocativo «tendre colombe» marca o singular.
+- G-03 a parábola em «tu», como nas Bíblias: confirmado (como a parábola do v31 §16).
+- G-04 o demônio ao senhor de Q….. em «tu»: confirmado.
+- G-05 «Lc 2,33» fica como a edição dá; a espada de Simeão está em Lc 2,35, e isso vai em «O que ficou como a edição dá» (o revisor não o conferiu num texto bíblico).
+- G-06 «RIBADENERIA» fica: confirmado (como no v58); as datas ficam em francês (R-v68-21, -22).
+- G-07 «Ecl», o Eclesiastes: confirmado («Eclo» é o Eclesiástico).
+- G-08 → «E como, dir-me-eis?» (R-v68-05; 6.2).
+- G-09 a G-23 confirmados.
+- G-24 Limitação registrada.
+
+**Correções aplicadas pelo revisor (22):**
+
+- **R-v68-01** (§1): «Mas emprestai-me a vossa atenção» → «Mas prestai-me a vossa atenção». «prêtez-moi votre attention»: em português, «prestar atenção»; «emprestar» é decalque.
+- **R-v68-02** (§1): «entretendo-vos do objeto» → «falando-vos do objeto». «en vous entretenant de»: decalque.
+- **R-v68-03** (§3): «“Levantai-vos, diz o Espírito Santo, saí do seio de vossa mãe, vós que sois a minha mais querida, assim como a minha mais bela amante, vinde, terna pomba, cuja pureza e modéstia são sem iguais, mostrai-vos sobre a terra, aparecei ao mundo, como aquela que deve embelezar o céu e tornar a terra feliz. Vinde e aparecei com todo o brilho com que Deus vos adornou, pois sois a mais bela obra do vosso Criador.”» → «“Levanta-te, diz o Espírito Santo, sai do seio de tua mãe, tu que és a minha mais querida, assim como a minha mais bela amante, vem, terna pomba, cuja pureza e modéstia são sem iguais, mostra-te sobre a terra, aparece ao mundo, como aquela que deve embelezar o céu e tornar a terra feliz. Vem e aparece com todo o brilho com que Deus te adornou, pois és a mais bela obra do teu Criador.”». responde G-02: fala a uma só pessoa, sem deferência da lista (6.2; R-L3-01); o vocativo «tendre colombe» marca o singular, e o Cântico (Ct 2,10) está em «tu» nas Bíblias, como a parábola do v31 §16.
+- **R-v68-04** (§3): «à lua no seu cheio» → «à lua na sua plenitude». «dans son plein»: decalque.
+- **R-v68-05** (§5): «E como, direis?» → «E como, dir-me-eis?». responde G-08: «me direz-vous» → «dir-me-eis» (6.2).
+- **R-v68-06** (§5): «quis fazer-lhe conhecer de antemão» → «quis dar-lhe a conhecer de antemão». «lui faire connaître»: «dar a conhecer» (como R-v59-10).
+- **R-v68-07** (§5): «serão um dia furados e cravados» → «serão um dia traspassados e cravados». «percés»: «traspassar», como nos sermões já fechados.
+- **R-v68-08** (§5): «será furada por uma cruel coroa» → «será traspassada por uma cruel coroa». como R-v68-07.
+- **R-v68-09** (§5): «os suplícios que se deviam fazer o seu Filho suportar» → «os suplícios que deviam fazer o seu Filho suportar». «qu'on devait faire endurer»: sem «se» indeterminado com infinitivo e objeto; 3ª pessoa do plural (R-v41-09).
+- **R-v68-10** (§5): «poupai, por favor, esse povo» → «poupai, se vos apraz, esse povo». «s'il vous plaît» dito a Deus → «se vos apraz» (6.2).
+- **R-v68-11** (§6): «os ataques que o demônio lhes dava» → «os ataques que o demônio lhes movia». «livrer des attaques»: «dar ataques» lê-se como acessos.
+- **R-v68-12** (§6): «Meu Filho, disse-lhe ela, graça ainda» → «Meu Filho, diz-lhe ela, graça ainda». o relato está no presente («Faz o que fez esse bom jardineiro, lança-se aos pés»).
+- **R-v68-13** (§6): «Meu Filho, disse-lhe ela a cada instante» → «Meu Filho, diz-lhe ela a cada instante». «lui dit-elle à chaque instant»: presente.
+- **R-v68-14** (§7): «À medida que entra na igreja» → «No momento em que entra na igreja». «A mesure qu'elle entre»: aqui é o instante, não a proporção.
+- **R-v68-15** (§7): «abandonar-me-ia ele para sempre?» → «ter-me-ia ele abandonado para sempre?». «m'aurait-il abandonné»: condicional passado.
+- **R-v68-16** (§7): «vai apresentar-se toda trêmula à porta da igreja» → «vai apresentar-se de novo, toda trêmula, à porta da igreja». «se représenter»: ela volta à porta.
+- **R-v68-17** (§8): «Quando se ama alguém, estima-se feliz de ter dele» → «Quando amamos alguém, estimamo-nos felizes de ter dele». «se» indeterminado com verbo pronominal; 1ª pessoa do plural, como o «se amamos» que segue (R-v41-09).
+- **R-v68-18** (§8): «devemos fazer disso uma honra e um dever de ter em nossas casas» → «devemos ter por honra e por dever possuir em nossas casas». «nous faire un honneur et un devoir d'avoir»: decalque; «ter por honra», como R-v64-10.
+- **R-v68-19** (§10): «para a pôr na terra» → «para a sepultar». «mettre en terre»: decalque.
+- **R-v68-20** (§11): «Teriam de bom grado impedido» → «Tê-lo-iam de bom grado impedido». «l'auraient… empêché»: faltava o objeto.
+- **R-v68-21** (nota 10 (1893)): «RIBADENERIA, em 6 de maio.» → «RIBADENERIA, au 6 mai.». referência só de nome e data: fica em francês, como a edição dá, com a grafia da nota (ponto 5 do ciclo 5; R-v46-30; v37 G-08); a grafia «RIBADENERIA» fica (G-06).
+- **R-v68-22** (nota 11 (1893)): «RIBADENERIA, em 9 de outubro. –» → «RIBADENERIA, au 9 octobre. –». como R-v68-21: a referência fica em francês e a frase que a segue se traduz (v53 nota 10; ponto 5 do ciclo 5).
 
 **Veredito:** APROVADO PARA FECHAMENTO.

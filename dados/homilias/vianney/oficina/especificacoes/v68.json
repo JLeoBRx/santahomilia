@@ -1,5 +1,138 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 1",
+   "antes": "Mas emprestai-me a vossa atenção",
+   "depois": "Mas prestai-me a vossa atenção",
+   "motivo": "R-v68-01 (revisor): «prêtez-moi votre attention»: em português, «prestar atenção»; «emprestar» é decalque"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "antes": "entretendo-vos do objeto",
+   "depois": "falando-vos do objeto",
+   "motivo": "R-v68-02 (revisor): «en vous entretenant de»: decalque"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "“Levantai-vos, diz o Espírito Santo, saí do seio de vossa mãe, vós que sois a minha mais querida, assim como a minha mais bela amante, vinde, terna pomba, cuja pureza e modéstia são sem iguais, mostrai-vos sobre a terra, aparecei ao mundo, como aquela que deve embelezar o céu e tornar a terra feliz. Vinde e aparecei com todo o brilho com que Deus vos adornou, pois sois a mais bela obra do vosso Criador.”",
+   "depois": "“Levanta-te, diz o Espírito Santo, sai do seio de tua mãe, tu que és a minha mais querida, assim como a minha mais bela amante, vem, terna pomba, cuja pureza e modéstia são sem iguais, mostra-te sobre a terra, aparece ao mundo, como aquela que deve embelezar o céu e tornar a terra feliz. Vem e aparece com todo o brilho com que Deus te adornou, pois és a mais bela obra do teu Criador.”",
+   "motivo": "R-v68-03 (revisor): responde G-02: fala a uma só pessoa, sem deferência da lista (6.2; R-L3-01); o vocativo «tendre colombe» marca o singular, e o Cântico (Ct 2,10) está em «tu» nas Bíblias, como a parábola do v31 §16"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "à lua no seu cheio",
+   "depois": "à lua na sua plenitude",
+   "motivo": "R-v68-04 (revisor): «dans son plein»: decalque"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "E como, direis?",
+   "depois": "E como, dir-me-eis?",
+   "motivo": "R-v68-05 (revisor): responde G-08: «me direz-vous» → «dir-me-eis» (6.2)"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "quis fazer-lhe conhecer de antemão",
+   "depois": "quis dar-lhe a conhecer de antemão",
+   "motivo": "R-v68-06 (revisor): «lui faire connaître»: «dar a conhecer» (como R-v59-10)"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "serão um dia furados e cravados",
+   "depois": "serão um dia traspassados e cravados",
+   "motivo": "R-v68-07 (revisor): «percés»: «traspassar», como nos sermões já fechados"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "será furada por uma cruel coroa",
+   "depois": "será traspassada por uma cruel coroa",
+   "motivo": "R-v68-08 (revisor): como R-v68-07"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "os suplícios que se deviam fazer o seu Filho suportar",
+   "depois": "os suplícios que deviam fazer o seu Filho suportar",
+   "motivo": "R-v68-09 (revisor): «qu'on devait faire endurer»: sem «se» indeterminado com infinitivo e objeto; 3ª pessoa do plural (R-v41-09)"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "poupai, por favor, esse povo",
+   "depois": "poupai, se vos apraz, esse povo",
+   "motivo": "R-v68-10 (revisor): «s'il vous plaît» dito a Deus → «se vos apraz» (6.2)"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "os ataques que o demônio lhes dava",
+   "depois": "os ataques que o demônio lhes movia",
+   "motivo": "R-v68-11 (revisor): «livrer des attaques»: «dar ataques» lê-se como acessos"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "Meu Filho, disse-lhe ela, graça ainda",
+   "depois": "Meu Filho, diz-lhe ela, graça ainda",
+   "motivo": "R-v68-12 (revisor): o relato está no presente («Faz o que fez esse bom jardineiro, lança-se aos pés»)"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "Meu Filho, disse-lhe ela a cada instante",
+   "depois": "Meu Filho, diz-lhe ela a cada instante",
+   "motivo": "R-v68-13 (revisor): «lui dit-elle à chaque instant»: presente"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "À medida que entra na igreja",
+   "depois": "No momento em que entra na igreja",
+   "motivo": "R-v68-14 (revisor): «A mesure qu'elle entre»: aqui é o instante, não a proporção"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "abandonar-me-ia ele para sempre?",
+   "depois": "ter-me-ia ele abandonado para sempre?",
+   "motivo": "R-v68-15 (revisor): «m'aurait-il abandonné»: condicional passado"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "vai apresentar-se toda trêmula à porta da igreja",
+   "depois": "vai apresentar-se de novo, toda trêmula, à porta da igreja",
+   "motivo": "R-v68-16 (revisor): «se représenter»: ela volta à porta"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "Quando se ama alguém, estima-se feliz de ter dele",
+   "depois": "Quando amamos alguém, estimamo-nos felizes de ter dele",
+   "motivo": "R-v68-17 (revisor): «se» indeterminado com verbo pronominal; 1ª pessoa do plural, como o «se amamos» que segue (R-v41-09)"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "devemos fazer disso uma honra e um dever de ter em nossas casas",
+   "depois": "devemos ter por honra e por dever possuir em nossas casas",
+   "motivo": "R-v68-18 (revisor): «nous faire un honneur et un devoir d'avoir»: decalque; «ter por honra», como R-v64-10"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "para a pôr na terra",
+   "depois": "para a sepultar",
+   "motivo": "R-v68-19 (revisor): «mettre en terre»: decalque"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "Teriam de bom grado impedido",
+   "depois": "Tê-lo-iam de bom grado impedido",
+   "motivo": "R-v68-20 (revisor): «l'auraient… empêché»: faltava o objeto"
+  },
+  {
+   "bloco": "nota 10 1893",
+   "antes": "RIBADENERIA, em 6 de maio.",
+   "depois": "RIBADENERIA, au 6 mai.",
+   "motivo": "R-v68-21 (revisor): referência só de nome e data: fica em francês, como a edição dá, com a grafia da nota (ponto 5 do ciclo 5; R-v46-30; v37 G-08); a grafia «RIBADENERIA» fica (G-06)"
+  },
+  {
+   "bloco": "nota 11 1893",
+   "antes": "RIBADENERIA, em 9 de outubro. –",
+   "depois": "RIBADENERIA, au 9 octobre. –",
+   "motivo": "R-v68-22 (revisor): como R-v68-21: a referência fica em francês e a frase que a segue se traduz (v53 nota 10; ponto 5 do ciclo 5)"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "paragrafo 1",
@@ -10,8 +143,8 @@
   {
    "bloco": "paragrafo 1",
    "frances": "Mais prêtez-moi votre attention ; car, vous parler de Marie, n’est-ce pas intéresser vos cœurs",
-   "traducao": "Mas emprestai-me a vossa atenção; pois, falar-vos de Maria, não é interessar os vossos corações",
-   "nota": "afirmativa"
+   "traducao": "Mas prestai-me a vossa atenção; pois, falar-vos de Maria, não é interessar os vossos corações",
+   "nota": "afirmativa [«traducao» acertada por R-v68-01]"
   },
   {
    "bloco": "paragrafo 3",
@@ -28,8 +161,8 @@
   {
    "bloco": "paragrafo 3",
    "frances": "“ Levez-vous, dit l’Esprit-Saint, sortez du sein de votre mère, vous qui êtes ma plus chère",
-   "traducao": "“Levantai-vos, diz o Espírito Santo, saí do seio de vossa mãe, vós que sois a minha mais querida",
-   "nota": "«vós»"
+   "traducao": "“Levanta-te, diz o Espírito Santo, sai do seio de tua mãe, tu que és a minha mais querida",
+   "nota": "«vós» [«traducao» acertada por R-v68-03]"
   },
   {
    "bloco": "paragrafo 3",
@@ -52,8 +185,8 @@
   {
    "bloco": "paragrafo 5",
    "frances": "Et comment, me direz-vous ?",
-   "traducao": "E como, direis?",
-   "nota": "«direis»"
+   "traducao": "E como, dir-me-eis?",
+   "nota": "«direis» [«traducao» acertada por R-v68-05]"
   },
   {
    "bloco": "paragrafo 5",
@@ -142,21 +275,21 @@
   {
    "bloco": "nota 10 1893",
    "frances": "RIBADENERIA, au 6 mai.",
-   "traducao": "RIBADENERIA, em 6 de maio.",
-   "nota": "grafia"
+   "traducao": "RIBADENERIA, au 6 mai.",
+   "nota": "grafia [«traducao» acertada por R-v68-21]"
   },
   {
    "bloco": "nota 11 1893",
    "frances": "RIBADENERIA, au 9 octobre.",
-   "traducao": "RIBADENERIA, em 9 de outubro.",
-   "nota": "grafia"
+   "traducao": "RIBADENERIA, au 9 octobre.",
+   "nota": "grafia [«traducao» acertada por R-v68-22]"
   }
  ],
  "exames": {
+  "nota 9 1893: francês": "As palavras «des» pertencem ao título da obra, «Vie des Pères du désert», que fica em francês como a edição dá, e como nas notas dos sermões anteriores; a tradução da nota é só a referência «t.V, p.381».",
+  "paragrafo 12: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 27 e o português 25. A diferença de 2 vem de: «Hélas !» (0), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (2) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
   "paragrafo 5: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 26 e o português 24. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
   "paragrafo 6: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 38 e o português 34. A diferença de 4 vem de: «Hélas !» (1), «Eh bien !» (2) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
-  "paragrafo 9: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 19 e o português 17. A diferença de 2 vem de: «Hélas !» (0), «Eh bien !» (0) e «Eh quoi !» (1), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida. Uma frase a mais no francês, além do «Eh quoi !» (que o português junta à frase seguinte): os quatro pontos de «O aveuglement ! ....», que a ferramenta conta como uma frase à parte; o português traz «Ó cegueira!...» numa só.",
-  "paragrafo 12: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 27 e o português 25. A diferença de 2 vem de: «Hélas !» (0), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (2) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
-  "nota 9 1893: francês": "As palavras «des» pertencem ao título da obra, «Vie des Pères du désert», que fica em francês como a edição dá, e como nas notas dos sermões anteriores; a tradução da nota é só a referência «t.V, p.381»."
+  "paragrafo 9: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 19 e o português 17. A diferença de 2 vem de: «Hélas !» (0), «Eh bien !» (0) e «Eh quoi !» (1), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida. Uma frase a mais no francês, além do «Eh quoi !» (que o português junta à frase seguinte): os quatro pontos de «O aveuglement ! ....», que a ferramenta conta como uma frase à parte; o português traz «Ó cegueira!...» numa só."
  }
 }

@@ -1,11 +1,114 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 1",
+   "antes": "aqui estamos, podeis fazer-nos sofrer, os nossos corpos estão em vosso poder; mas a nossa fé, o nosso amor, nisso não sois o senhor, não tendes império algum sobre nós; não espereis, pois, que façamos",
+   "depois": "aqui estamos, podes fazer-nos sofrer, os nossos corpos estão em teu poder; mas a nossa fé, o nosso amor, disso não és senhor, não tens império algum sobre nós; não esperes, pois, que façamos",
+   "motivo": "R-v66-01 (revisor): responde G-01: «vous» a um só, dentro da narrativa, é «tu» (6.2); não há «vós» entre personagens; os irmãos falam a Antíoco em «tu» também nos §5 e §6 (G-02)"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "antes": "Ai, quantos entre nós que,",
+   "depois": "Ai, quantos há entre nós que,",
+   "motivo": "R-v66-02 (revisor): «combien parmi nous qui»: em português pede «há»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "Se se achavam alguns judeus",
+   "depois": "Se achavam alguns judeus",
+   "motivo": "R-v66-03 (revisor): «se» repetido"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "esses terrores que se começava a espalhar",
+   "depois": "esses terrores que começavam a espalhar",
+   "motivo": "R-v66-04 (revisor): «se» indeterminado com objeto no plural; 3ª pessoa do plural"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "e de morrer antes que violá-la",
+   "depois": "e de morrer em vez de violá-la",
+   "motivo": "R-v66-05 (revisor): «plutôt que»: «em vez de» (fórmula fixa, como na epígrafe)"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "preferiu a morte em vez de obedecer",
+   "depois": "preferiu a morte a obedecer",
+   "motivo": "R-v66-06 (revisor): «préférer… plutôt que»: «preferir X a Y» (precedente v11, «preferido a morte a desagradar»)"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "preferiu a morte em vez de fingir",
+   "depois": "preferiu a morte a fingir",
+   "motivo": "R-v66-07 (revisor): como R-v66-06"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "Preferiram perder a sua alma, ultrajar a Deus, em vez de suportar",
+   "depois": "Preferiram perder a sua alma, ultrajar a Deus, a suportar",
+   "motivo": "R-v66-08 (revisor): como R-v66-06"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "que pisam aos pés essa lei santa",
+   "depois": "que calcam aos pés essa lei santa",
+   "motivo": "R-v66-09 (revisor): «fouler aux pieds»: «calcar aos pés»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "entrego-os de boa vontade para os fazerem sofrer",
+   "depois": "entrego-tos de boa vontade para os fazeres sofrer",
+   "motivo": "R-v66-10 (revisor): «je vous les livre»: faltava o pronome do rei, a quem o irmão fala em «tu» (G-02)"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "Antíoco veio ao quarto",
+   "depois": "Antíoco passou ao quarto",
+   "motivo": "R-v66-11 (revisor): «vint au quatrième»: passou ao seguinte"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "a mão vingadora do Todo-Poderoso o pune visivelmente",
+   "depois": "a mão vingadora do Todo-Poderoso o puniu visivelmente",
+   "motivo": "R-v66-12 (revisor): «le punit»: pretérito, como o resto da narrativa"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "lhe fazia fazer tudo isso",
+   "depois": "o levava a fazer tudo isso",
+   "motivo": "R-v66-13 (revisor): «fazer fazer»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "vós só o reconhecereis demais um dia!",
+   "depois": "bem demais o reconhecereis um dia!",
+   "motivo": "R-v66-14 (revisor): «vous ne reconnaîtrez que trop»: «bem demais» (fórmula fixa); «só o reconhecereis demais» não faz sentido"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "os demônios fugiam à sua só presença",
+   "depois": "os demônios fugiam só à sua presença",
+   "motivo": "R-v66-15 (revisor): como R-v63-03"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "fazia-os admirados de todo o mundo",
+   "depois": "fazia que todo o mundo os admirasse",
+   "motivo": "R-v66-16 (revisor): «les faisait admirer de tout le monde»: decalque"
+  },
+  {
+   "bloco": "nota 6 1893",
+   "antes": "Ver Ribadeneira, em 27 de setembro.",
+   "depois": "Ver Ribadénéira, em 27 de setembro.",
+   "motivo": "R-v66-17 (revisor): a frase com verbo se traduz; o nome fica com a grafia da nota (ponto 5 do ciclo 5; R-v49-07)"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "paragrafo 1",
    "frances": "vous n’en êtes pas le maître",
-   "traducao": "nisso não sois o senhor",
-   "nota": "«vós» de coro"
+   "traducao": "disso não és senhor",
+   "nota": "«vós» de coro [«traducao» acertada por R-v66-01]"
   },
   {
    "bloco": "paragrafo 1",
@@ -161,8 +264,8 @@
  "exames": {
   "paragrafo 3: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 33 e o português 31. A diferença de 2 vem de: «Hélas !» (0), «Eh bien !» (0) e «Eh quoi !» (1), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida. Uma frase a mais no francês, além do «Eh quoi !» (que o português junta à frase seguinte): o «Non, non ! ... jamais» de Eleazar, em que a ferramenta conta os pontos depois de «!» como uma frase à parte; o português traz «Não, não!... nunca» numa só.",
   "paragrafo 4: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 18 e o português 15. A diferença de 3 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
-  "paragrafo 9: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 11 e o português 9. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
   "paragrafo 6: meus irmãos": "Dos três «meus irmãos» da tradução, dois são o «M.F.» do francês («Ah ! M.F.,» e «Laissons, M.F.») e o terceiro é «mes frères m’attendent dans le ciel» → «meus irmãos esperam-me no céu» (os irmãos do sexto filho): não é a fórmula.",
-  "paragrafo 7: meus irmãos": "O «meus irmãos» da tradução é «mes frères, que votre cruauté a placés sur des trônes de gloire» → «meus irmãos, que a tua crueldade colocou em tronos de glória» (os irmãos do menino): não é a fórmula «M.F.», que não aparece neste parágrafo."
+  "paragrafo 7: meus irmãos": "O «meus irmãos» da tradução é «mes frères, que votre cruauté a placés sur des trônes de gloire» → «meus irmãos, que a tua crueldade colocou em tronos de glória» (os irmãos do menino): não é a fórmula «M.F.», que não aparece neste parágrafo.",
+  "paragrafo 9: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 11 e o português 9. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
  }
 }

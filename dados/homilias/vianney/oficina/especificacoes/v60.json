@@ -1,5 +1,84 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 5",
+   "antes": "“Talvez creias fazer-me medo",
+   "depois": "“Talvez creiais fazer-me medo",
+   "motivo": "R-v60-01 (revisor): responde G-01: o sorriso é feito a «vous» («vous feront un petit sourire», «vos farão»), o mesmo «vous» de «si vous les menacez»; a fala responde a esse «vós»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "disse-lhe o Espírito Santo",
+   "depois": "diz-lhe o Espírito Santo",
+   "motivo": "R-v60-02 (revisor): «lui dit l'Esprit-Saint»: presente, como «nous dit» nos fechados"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "e supõem-se toda sorte de más qualidades a um bêbado!",
+   "depois": "e atribui-se toda sorte de más qualidades a um bêbado!",
+   "motivo": "R-v60-03 (revisor): «l'on suppose … à un ivrogne»: «supor a alguém» não se diz; e o verbo concorda com «sorte»"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "não há sorte de sujeiras e infâmias que não vomite",
+   "depois": "não há sujeira nem infâmia que não vomite",
+   "motivo": "R-v60-04 (revisor): «il n'y a sorte de»: decalque (R-v57-15, R-v58-04)"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "vereis cometer ações",
+   "depois": "vê-lo-eis cometer ações",
+   "motivo": "R-v60-05 (revisor): «vous lui verrez commettre»: faltava o pronome"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "Mas ele não ficou livre só com o medo,",
+   "depois": "Mas ele não se livrou só com o susto,",
+   "motivo": "R-v60-06 (revisor): «en être quitte pour la peur»: a locução portuguesa é «livrar-se só com o susto»"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "e a quem lhe aconteceu um dia desagradar,",
+   "depois": "e a quem ela veio um dia a desagradar,",
+   "motivo": "R-v60-07 (revisor): «à laquelle il lui arriva un jour de déplaire»: o decalque ficava ambíguo"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "porque isso prova que não se lhes parece.",
+   "depois": "porque isso prova que não nos parecemos com eles.",
+   "motivo": "R-v60-08 (revisor): «se» indeterminado com pronome oblíquo (R-v41-09): 1ª pessoa do plural"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "Escuta o que nos diz o profeta Isaías:",
+   "depois": "Escutai o que nos diz o profeta Isaías:",
+   "motivo": "R-v60-09 (revisor): «Écoutez ce que nous dit le prophète Isaïe»: imperativo ao auditório, que devolve o «vós» (R-v41-15)"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "Eis alguns que te dizem ainda:",
+   "depois": "Eis alguns que vos dizem ainda:",
+   "motivo": "R-v60-10 (revisor): como R-v60-09; o «tu» volta no «mon ami» seguinte"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "procura-se logo tomá-lo de volta.",
+   "depois": "procuram logo tomá-lo de volta.",
+   "motivo": "R-v60-11 (revisor): «on leur fait … on tâche»: o mesmo sujeito de «Fazem-nos assinar»"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "meus irmãos? Eis. É entrar",
+   "depois": "meus irmãos? Ei-la. É entrar",
+   "motivo": "R-v60-12 (revisor): «la voici» (a conclusão): «Ei-la» (fórmula fixa)"
+  },
+  {
+   "bloco": "paragrafo 23",
+   "antes": "para tentar se o Senhor ainda quererá",
+   "depois": "para ver se o Senhor ainda quererá",
+   "motivo": "R-v60-13 (revisor): «pour essayer, si»: decalque"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "epigrafe",
@@ -22,14 +101,14 @@
   {
    "bloco": "paragrafo 5",
    "frances": "“ Vous croyez-peut-être me faire peur comme l’on fait aux enfants",
-   "traducao": "“Talvez creias fazer-me medo como se faz às crianças",
-   "nota": "«tu»"
+   "traducao": "“Talvez creiais fazer-me medo como se faz às crianças",
+   "nota": "«tu» [«traducao» acertada por R-v60-01]"
   },
   {
    "bloco": "paragrafo 5",
    "frances": "“ Vas, malheureux, lui dit l’Esprit-Saint, ce vin que tu bois avec excès est comme une couleuvre qui te donne la mort[^4]. ”",
-   "traducao": "“Vai, infeliz, disse-lhe o Espírito Santo, esse vinho que bebes com excesso é como uma cobra que te dá a morte[^4].”",
-   "nota": "«Vas»"
+   "traducao": "“Vai, infeliz, diz-lhe o Espírito Santo, esse vinho que bebes com excesso é como uma cobra que te dá a morte[^4].”",
+   "nota": "«Vas» [«traducao» acertada por R-v60-02]"
   },
   {
    "bloco": "paragrafo 6",

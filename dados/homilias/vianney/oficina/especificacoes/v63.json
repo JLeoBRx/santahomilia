@@ -1,5 +1,78 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 3",
+   "antes": "como se pode apegar tanto a ti!",
+   "depois": "como podemos apegar-nos tanto a ti!",
+   "motivo": "R-v63-01 (revisor): «comment peut-on s'attacher»: «apegar-se» com «se» indeterminado; 1ª pessoa do plural (R-v41-09)"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "depois de ter compadecido dos seus sofrimentos",
+   "depois": "depois de se ter compadecido dos seus sofrimentos",
+   "motivo": "R-v63-02 (revisor): «compadecer-se» é pronominal"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "a sua só presença o firmará",
+   "depois": "só a sua presença o firmará",
+   "motivo": "R-v63-03 (revisor): «sa seule présence»: «só» antes do possessivo"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "que se lhe fale de Deus e das suas graças",
+   "depois": "que lhe falem de Deus e das suas graças",
+   "motivo": "R-v63-04 (revisor): «se» indeterminado com pronome oblíquo"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "que se lhe fale dos últimos sacramentos",
+   "depois": "que lhe falem dos últimos sacramentos",
+   "motivo": "R-v63-05 (revisor): como R-v63-04"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "vivéis no pecado",
+   "depois": "viveis no pecado",
+   "motivo": "R-v63-06 (revisor): erro de digitação"
+  },
+  {
+   "bloco": "nota 11 1893",
+   "antes": "RIBADENEIRA, em 14 de abril.",
+   "depois": "RIBADENEIRA, au 14 avril.",
+   "motivo": "R-v63-07 (revisor): referência só de nome e data: fica em francês, como a edição dá, com a grafia da nota (ponto 5 do ciclo 5; R-v46-30; v37 G-08)"
+  },
+  {
+   "bloco": "nota 12 1893",
+   "antes": "Ibid. em 23 de janeiro, São Clemente",
+   "depois": "Ibid. au 23 janvier, São Clemente",
+   "motivo": "R-v63-08 (revisor): como R-v63-07: a referência fica; o nome do santo que a segue se traduz (R-v41-26)"
+  },
+  {
+   "bloco": "nota 14 1893",
+   "antes": "RIBADENEIRA em 1º de fevereiro.",
+   "depois": "RIBADENEIRA au 1er février.",
+   "motivo": "R-v63-09 (revisor): como R-v63-07"
+  },
+  {
+   "bloco": "nota 15 1893",
+   "antes": "RIBADENEIRA em 30 de novembro",
+   "depois": "RIBADENEIRA au 30 novembre",
+   "motivo": "R-v63-10 (revisor): como R-v63-07"
+  },
+  {
+   "bloco": "nota 16 1893",
+   "antes": "Ibid. em 26 de janeiro",
+   "depois": "Ibid. au 26 janvier",
+   "motivo": "R-v63-11 (revisor): como R-v63-07"
+  },
+  {
+   "bloco": "nota 23 1893",
+   "antes": "RIBADENEIRA, em 10 de setembro",
+   "depois": "RIBADENEIRA, au 10 septembre",
+   "motivo": "R-v63-12 (revisor): como R-v63-07"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "paragrafo 2",
@@ -28,8 +101,8 @@
   {
    "bloco": "paragrafo 3",
    "frances": "O misérable vie, comment peut-on s’attacher si fort à toi !...",
-   "traducao": "Ó miserável vida, como se pode apegar tanto a ti!...",
-   "nota": "«a ti»"
+   "traducao": "Ó miserável vida, como podemos apegar-nos tanto a ti!...",
+   "nota": "«a ti» [«traducao» acertada por R-v63-01]"
   },
   {
    "bloco": "paragrafo 3",
@@ -136,8 +209,8 @@
   {
    "bloco": "nota 12 1893",
    "frances": "Ibid. au 23 janvier, saint Clément, évêque d’Ancyre et martyr.",
-   "traducao": "Ibid. em 23 de janeiro, São Clemente, bispo de Ancira e mártir.",
-   "nota": "«Ancira»"
+   "traducao": "Ibid. au 23 janvier, São Clemente, bispo de Ancira e mártir.",
+   "nota": "«Ancira» [«traducao» acertada por R-v63-08]"
   },
   {
    "bloco": "nota 22 1893",

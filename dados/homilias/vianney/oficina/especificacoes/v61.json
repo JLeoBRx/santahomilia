@@ -1,5 +1,108 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 1",
+   "antes": "O outro, em vão se lança a seus pés para lhe pedir graça,",
+   "depois": "Em vão o outro se lança a seus pés para lhe pedir graça,",
+   "motivo": "R-v61-01 (revisor): «L'autre a beau se jeter»: a vírgula separava o sujeito do verbo"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "não se deve deixar de vos acusar deles.",
+   "depois": "não deveis deixar de vos acusar deles.",
+   "motivo": "R-v61-02 (revisor): «il ne faut pas manquer de vous en accuser»: com «se deve», o «vos» passava a objeto («acusar-vos» outro alguém)"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "Pode-se, às vezes, diz-nos ele, irar-se sem ofender a Deus,",
+   "depois": "Podemos, às vezes, diz-nos ele, irar-nos sem ofender a Deus,",
+   "motivo": "R-v61-03 (revisor): «pode-se irar-se»: dois «se»; 1ª pessoa do plural (R-v41-09)"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "e que os vossos pastores nada dissessem",
+   "depois": "e os vossos pastores nada dissessem",
+   "motivo": "R-v61-04 (revisor): «et que» repete o «si» do francês; em português o «que» sobra"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "uma mulher que se tivesse tornado culpada de tal crime, poderia, porventura, viver sem derramar dia e noite torrentes de lágrimas, e sem dizer-se",
+   "depois": "uma mulher que se tivesse tornado culpada de tal crime não poderia viver sem derramar dia e noite torrentes de lágrimas e sem dizer-se",
+   "motivo": "R-v61-05 (revisor): responde G-01: pergunta positiva que a edição fecha com ponto nega (R-L3-03)"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "Mas a cólera, as impaciências não tardam a destruir essa calma, e a imagem da divindade desaparece.",
+   "depois": "Mas, mal a cólera e as impaciências destroem essa calma, a imagem da divindade desaparece.",
+   "motivo": "R-v61-06 (revisor): «n'ont pas plus tôt détruit … que»: «mal … »; «não tardam a» mudava o sentido"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "dizer-lhes uma palavra de boa graça",
+   "depois": "dizer-lhes uma palavra amável",
+   "motivo": "R-v61-07 (revisor): «un mot de bonne grâce»: decalque"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "Se se refletisse bem, ao empregar a língua,",
+   "depois": "Se refletíssemos bem, ao empregar a nossa língua,",
+   "motivo": "R-v61-08 (revisor): «si l'on réfléchissait … sa langue»: 1ª pessoa do plural (R-v41-09), que evita o «se» dobrado"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "poder-se-ia servir dela para ultrajar",
+   "depois": "poderíamos servir-nos dela para ultrajar",
+   "motivo": "R-v61-09 (revisor): como R-v61-08: «servir-se» com «se» indeterminado"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "degolando-os fazemos apenas dar a morte ao seu corpo",
+   "depois": "degolando-os apenas damos a morte ao seu corpo",
+   "motivo": "R-v61-10 (revisor): «nous ne faisons que donner»: «fazemos apenas dar» é decalque"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "que se blasfema quando se atribui a Deus alguma coisa que ele não tem, ou que não lhe convém; quando se lhe tira o que lhe convém, ou, enfim, quando se atribui a si o que só é devido a Deus.",
+   "depois": "que blasfemamos quando atribuímos a Deus alguma coisa que ele não tem, ou que não lhe convém; quando lhe tiramos o que lhe convém, ou, enfim, quando atribuímos a nós mesmos o que só é devido a Deus.",
+   "motivo": "R-v61-11 (revisor): «se» indeterminado com pronome oblíquo («se lhe tira»): 1ª pessoa do plural, como o «nous blasphémons» que segue (R-v41-09)"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "Já que fostes a causa de se ter blasfemado contra Deus, o vosso filho morrerá, e os castigos não sairão da vossa casa durante a vossa vida",
+   "depois": "Já que foste a causa de se ter blasfemado contra Deus, o teu filho morrerá, e os castigos não sairão da tua casa durante a tua vida",
+   "motivo": "R-v61-12 (revisor): responde G-04: 6.2, o profeta ao rei em «tu» (R-v50-15); o «vous» a uma só pessoa no relato não pede outra marca de singular"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "Essas blasfêmias foram sempre em horror",
+   "depois": "Essas blasfêmias foram sempre tidas em horror",
+   "motivo": "R-v61-13 (revisor): «ont toujours été en horreur»: faltava o verbo"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "maldições. Pois bem, escutai",
+   "depois": "maldições; pois bem, escutai",
+   "motivo": "R-v61-14 (revisor): a edição dá ponto e vírgula antes de «hé bien !»"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "Ah! infeliz, as vossas maldições",
+   "depois": "Ah! infelizes, as vossas maldições",
+   "motivo": "R-v61-15 (revisor): «malheureux» com «vos malédictions» e «vous»: plural, como o resto do trecho"
+  },
+  {
+   "bloco": "nota 14 1893",
+   "antes": "RIBADENEIRA, em 25 de agosto.",
+   "depois": "RIBADENEIRA, au 25 Août.",
+   "motivo": "R-v61-16 (revisor): referência só de nome e data: fica em francês, como a edição dá, com a grafia da nota (ponto 5 do ciclo 5; R-v46-30; v37 G-08)"
+  },
+  {
+   "bloco": "nota 15 1893",
+   "antes": "RIBADENEIRA, em 13 de outubro.",
+   "depois": "RIBADENEIRA, au 13 octobre.",
+   "motivo": "R-v61-17 (revisor): como R-v61-16"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "epigrafe",
@@ -28,8 +131,8 @@
   {
    "bloco": "paragrafo 3",
    "frances": "pourrait-elle bien vivre sans verser jour et nuit des torrents de larmes, et ne pas se dire à chaque instant",
-   "traducao": "poderia, porventura, viver sem derramar dia e noite torrentes de lágrimas, e sem dizer-se a cada instante",
-   "nota": "retórica"
+   "traducao": "não poderia viver sem derramar dia e noite torrentes de lágrimas e sem dizer-se a cada instante",
+   "nota": "retórica [«traducao» acertada por R-v61-05]"
   },
   {
    "bloco": "paragrafo 3",
@@ -100,8 +203,8 @@
   {
    "bloco": "paragrafo 13",
    "frances": "Le prophète Nathan dit à David : Puisque vous avez été la cause",
-   "traducao": "O profeta Natã disse a Davi: Já que fostes a causa",
-   "nota": "«vós»"
+   "traducao": "O profeta Natã disse a Davi: Já que foste a causa",
+   "nota": "«vós» [«traducao» acertada por R-v61-12]"
   },
   {
    "bloco": "paragrafo 13",
@@ -153,13 +256,14 @@
   }
  ],
  "exames": {
-  "paragrafo 3: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 44 e o português 41. A diferença de 3 vem de: «Hélas !» (3), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
-  "paragrafo 5: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 15 e o português 12. A diferença de 3 vem de: «Hélas !» (3), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
-  "paragrafo 9: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 23 e o português 19. A diferença de 4 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida. Uma frase a mais no francês: as reticências «....» depois do «!» do juramento, que a ferramenta conta à parte e que o português mantém dentro da citação («!....”»).",
+  "nota 27 1893: francês": "A palavra «est» pertence ao latim da nota («Ideo pejus est blasphemare quam pejerare…»), copiado letra por letra; a tradução da nota é só a referência «S. Ag. Contra mendacium, CAP.XIX, 39.».",
   "paragrafo 12: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 21 e o português 19. A diferença de 2 vem de: «Hélas !» (0), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida. Duas frases a mais no francês: «S... D... ! S... N... !» tem espaço antes do «!», e a ferramenta conta «D...» e «!» à parte; em português vai «S... D...! S... N...!».",
   "paragrafo 14: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 22 e o português 19. A diferença de 3 vem de: «Hélas !» (1), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida. Duas frases a mais no francês, além do «Hélas !»: «un…… ! un…… !» tem espaço antes do «!», e a ferramenta conta as reticências e o «!» à parte; em português vai «um……! um……!».",
   "paragrafo 15: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 6 e o português 4. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 18: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 19 e o português 17. Antes da revisão eram 18 no português, dentro da margem. A diferença de 2 vem do «hé bien !» (1), que vira «pois bem,» juntado à frase seguinte (seção 6.4, «Interjeição juntada»), e do ponto e vírgula que a edição dá antes dele, que a correção R-v61-14 guardou («maldições; pois bem, escutai») no lugar do ponto do rascunho (1). O revisor releu o parágrafo ao lado do francês: nenhuma frase foi omitida.",
   "paragrafo 22: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 14 e o português 12. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
-  "nota 27 1893: francês": "A palavra «est» pertence ao latim da nota («Ideo pejus est blasphemare quam pejerare…»), copiado letra por letra; a tradução da nota é só a referência «S. Ag. Contra mendacium, CAP.XIX, 39.»."
+  "paragrafo 3: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 44 e o português 41. A diferença de 3 vem de: «Hélas !» (3), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 5: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 15 e o português 12. A diferença de 3 vem de: «Hélas !» (3), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 9: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 23 e o português 19. A diferença de 4 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida. Uma frase a mais no francês: as reticências «....» depois do «!» do juramento, que a ferramenta conta à parte e que o português mantém dentro da citação («!....”»)."
  }
 }

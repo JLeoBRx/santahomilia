@@ -1,5 +1,72 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 2",
+   "antes": "Ai, não ouso dizê-lo,",
+   "depois": "Ai, não ouso dizer-vo-lo,",
+   "motivo": "R-v59-01 (revisor): «je n'ose vous le dire»: faltava o «vos»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "mostrar em todo o seu dia.",
+   "depois": "mostrar em toda a sua luz.",
+   "motivo": "R-v59-02 (revisor): «montrer dans tout son jour»: «jour» aqui é a luz, não o dia"
+  },
+  {
+   "bloco": "paragrafo 25",
+   "antes": "mostrar-vos em todo o seu dia a grandeza",
+   "depois": "mostrar-vos em toda a sua luz a grandeza",
+   "motivo": "R-v59-03 (revisor): como R-v59-02"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "Vê-las, essas pobres bichinhas",
+   "depois": "Vê-as, essas pobres bichinhas",
+   "motivo": "R-v59-04 (revisor): «Voyez-les», imperativo no «tu» do trecho: «vê-as»; «vê-las» não existe"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "ouves-as chorar",
+   "depois": "ouve-las chorar",
+   "motivo": "R-v59-05 (revisor): «vous les entendez» no «tu»: «ouves» + «as» dá «ouve-las»"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Além disso, examinai o que acontecerá quando lhe tiverdes dado a liberdade de ir a toda parte aonde a levar a sua pobre cabeça desmiolada. Quereis que faça conhecimentos para se estabelecer.",
+   "depois": "Além disso, examina o que acontecerá quando lhe tiveres dado a liberdade de ir a toda parte aonde a levar a sua pobre cabeça desmiolada. Queres que faça conhecimentos para se estabelecer.",
+   "motivo": "R-v59-06 (revisor): o pregador continua a falar à «ma mère» de «Regardez en arrière» («lui» é a filha dela): o «tu» vai até «pour s'établir» (6.2; R-L3-01)"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Se duvidais disso o mínimo do mundo,",
+   "depois": "Se duvidais disso por pouco que seja,",
+   "motivo": "R-v59-07 (revisor): «le moins du monde»: decalque"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Parte sempre, meu filho,",
+   "depois": "Vai assim mesmo, meu filho,",
+   "motivo": "R-v59-08 (revisor): «Pars toujours»: «toujours» é «assim mesmo», não «sempre»"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "parte sempre; sê ajuizada",
+   "depois": "vai assim mesmo; sê ajuizada",
+   "motivo": "R-v59-09 (revisor): como R-v59-08"
+  },
+  {
+   "bloco": "paragrafo 25",
+   "antes": "sem poder fazer-vos tudo conhecer.",
+   "depois": "sem poder dar-vos a conhecer tudo.",
+   "motivo": "R-v59-10 (revisor): «vous tout faire connaître»: a ordem do francês não serve ao português"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Vai apenas, nunca sais",
+   "depois": "Vai lá, nunca sais",
+   "motivo": "R-v59-11 (revisor): «Vas seulement» (por «Va seulement») é incentivo, «vai lá»; «Vai apenas» é decalque"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "cabecalho",
@@ -40,8 +107,8 @@
   {
    "bloco": "paragrafo 5",
    "frances": "Voyez-les, ces pauvres petites bêtes, combien elles se réjouissent",
-   "traducao": "Vê-las, essas pobres bichinhas, como se alegram",
-   "nota": "fim do «tu»"
+   "traducao": "Vê-as, essas pobres bichinhas, como se alegram",
+   "nota": "fim do «tu» [«traducao» acertada por R-v59-04]"
   },
   {
    "bloco": "paragrafo 9",

@@ -1,5 +1,102 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 2",
+   "antes": "não será sempre nada ou quase nada",
+   "depois": "será sempre nada ou quase nada",
+   "motivo": "R-v67-01 (revisor): «ne sera toujours rien»: o «não» invertia o sentido"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "Maria só tem a felicidade de ser a filha do Pai Eterno",
+   "depois": "Só Maria tem a felicidade de ser a filha do Pai Eterno",
+   "motivo": "R-v67-02 (revisor): «Marie seule»: «só» antes do nome"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "ela faz o mais belo ornamento da corte celeste",
+   "depois": "ela é o mais belo ornamento da corte celeste",
+   "motivo": "R-v67-03 (revisor): «elle fait le plus bel ornement»: decalque"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "É Maria que revelou aos apóstolos",
+   "depois": "Foi Maria que revelou aos apóstolos",
+   "motivo": "R-v67-04 (revisor): concordância do tempo com «revelou»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "É ainda Maria que levantou o estandarte da virgindade, que lhe fez conhecer todo o brilho",
+   "depois": "Foi ainda Maria que levantou o estandarte da virgindade, que deu a conhecer todo o seu brilho",
+   "motivo": "R-v67-05 (revisor): como R-v67-04; «qui en a fait connaître»: «lhe fez conhecer» lê-se «fez Maria conhecer»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "mas todo outro do que no dia em que o vira",
+   "depois": "mas bem diferente do que no dia em que o vira",
+   "motivo": "R-v67-06 (revisor): «tout autre que»: decalque"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "tão bela, tão perfeita, tão completa e tão rica de virtudes",
+   "depois": "tão bela, tão completa, tão perfeita e tão rica de virtudes",
+   "motivo": "R-v67-07 (revisor): a ordem do francês («si belle, si accomplie, si parfaite»)"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "de nunca desprezar nem ela, nem o culto que se lhe presta",
+   "depois": "de nunca desprezar nem a ela, nem o culto que lhe prestam",
+   "motivo": "R-v67-08 (revisor): objeto pessoal com «a»; «se» indeterminado com pronome oblíquo"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "de ter zombado e desprezado a Santa Virgem, nas honras que se lhe prestavam",
+   "depois": "de ter zombado da Santa Virgem e de a ter desprezado, nas honras que lhe prestavam",
+   "motivo": "R-v67-09 (revisor): «zombar» pede «de»; «se lhe» como R-v67-08"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "Ah! disse, sim, todos os dias uma Ave-Maria;",
+   "depois": "Ah! é verdade que disse todos os dias uma Ave-Maria;",
+   "motivo": "R-v67-10 (revisor): «j'ai bien dit»: «disse, sim» lia-se como fala de outro"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "pisar aos pés a santa hóstia",
+   "depois": "calcar aos pés a santa hóstia",
+   "motivo": "R-v67-11 (revisor): «fouler aux pieds» (como R-v66-09)"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "que te atraiu a essa igreja que lhe é consagrada",
+   "depois": "que te atraiu a esta igreja que lhe é consagrada",
+   "motivo": "R-v67-12 (revisor): estão dentro da igreja («cette église»)"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "Contudo não se deve contentar com rogar-lhe",
+   "depois": "Contudo não nos devemos contentar com rogar-lhe",
+   "motivo": "R-v67-13 (revisor): «se» indeterminado com verbo pronominal; 1ª pessoa do plural (R-v41-09)"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "fazia muitas esmolas",
+   "depois": "dava muitas esmolas",
+   "motivo": "R-v67-14 (revisor): «dar esmola» (fórmula fixa)"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "como nos fez fazer o bem",
+   "depois": "como nos levou a fazer o bem",
+   "motivo": "R-v67-15 (revisor): «fazer fazer»"
+  },
+  {
+   "bloco": "nota 4 1893",
+   "antes": "Ribadénéira, em 15 de agosto.",
+   "depois": "Ribadénéira, au 15 août.",
+   "motivo": "R-v67-16 (revisor): responde G-05: referência só de nome e data: fica em francês, como a edição dá, com a grafia da nota (ponto 5 do ciclo 5; R-v46-30; v37 G-08); a nota 1, com verbo, se traduz e guarda «Ribadénéria» (ponto 2 do ciclo 6)"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "paragrafo 1",
@@ -64,8 +161,8 @@
   {
    "bloco": "paragrafo 11",
    "frances": "il mourut en blasphémant le saint nom de Dieu: et son malheur venait de ce qu’il avait raillé et méprisé la sainte Vierge",
-   "traducao": "morreu blasfemando o santo nome de Deus: e a sua desgraça vinha de ter zombado e desprezado a Santa Virgem",
-   "nota": "dois pontos"
+   "traducao": "morreu blasfemando o santo nome de Deus: e a sua desgraça vinha de ter zombado da Santa Virgem e de a ter desprezado",
+   "nota": "dois pontos [«traducao» acertada por R-v67-09]"
   },
   {
    "bloco": "paragrafo 12",
@@ -148,8 +245,8 @@
   {
    "bloco": "nota 4 1893",
    "frances": "Ribadénéira, au 15 août.",
-   "traducao": "Ribadénéira, em 15 de agosto.",
-   "nota": "grafia"
+   "traducao": "Ribadénéira, au 15 août.",
+   "nota": "grafia [«traducao» acertada por R-v67-16]"
   }
  ],
  "exames": {

@@ -1,5 +1,96 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 1",
+   "antes": "para conservar neles uma tão bela virtude",
+   "depois": "para conservar nelas uma tão bela virtude",
+   "motivo": "R-v65-01 (revisor): concorda com «pessoas»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "nada vemos nele senão de grande",
+   "depois": "nada vemos nele que não seja grande",
+   "motivo": "R-v65-02 (revisor): «rien en lui que de grand»: «senão de grande» não se diz"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "o Filho de Deus só veio à terra por esse só",
+   "depois": "o Filho de Deus veio à terra só por ele",
+   "motivo": "R-v65-03 (revisor): «pour celui-là seul»: o «só» repetido"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "essa missão acaba inteiramente de pôr o cúmulo à sua glória",
+   "depois": "essa missão leva inteiramente ao cúmulo a sua glória",
+   "motivo": "R-v65-04 (revisor): «achève de mettre le comble»: «acaba de pôr» diz em português que acabou de acontecer"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "A água só lhe bastava como bebida",
+   "depois": "Só a água lhe bastava como bebida",
+   "motivo": "R-v65-05 (revisor): «L'eau seule»: «só» antes do artigo (como R-v63-03)"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "mandou uma vez a um anjo ir levar alimento",
+   "depois": "mandou uma vez um anjo ir levar alimento",
+   "motivo": "R-v65-06 (revisor): «mandar» com infinitivo pede objeto direto"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "a sua só presença começasse",
+   "depois": "só a sua presença começasse",
+   "motivo": "R-v65-07 (revisor): como R-v63-03"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "Cria-se ver nele o profeta Elias voltado à terra e subido no seu carro todo de fogo",
+   "depois": "Julgavam ver nele o profeta Elias de volta à terra e montado no seu carro todo de fogo",
+   "motivo": "R-v65-08 (revisor): «L'on croyait voir»: «cria-se» lê-se «cria-se» de «criar»; «monté sur son char»: montado"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "quando não querem dá-los a nós",
+   "depois": "quando não no-los querem dar",
+   "motivo": "R-v65-09 (revisor): colocação dos pronomes"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "há bem diferença entre",
+   "depois": "há grande diferença entre",
+   "motivo": "R-v65-10 (revisor): «il y a bien de la différence»: decalque"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "mas isso só é dito por algumas virtudes particulares",
+   "depois": "mas isso só é dito de algumas virtudes particulares",
+   "motivo": "R-v65-11 (revisor): «dito por» lê-se como agente"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "Ainda, termina por assegurar",
+   "depois": "E ainda termina assegurando",
+   "motivo": "R-v65-12 (revisor): «Encore, il finit par»: decalque"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "mandou ao carrasco ir cortar a cabeça a João",
+   "depois": "mandou o carrasco ir cortar a cabeça a João",
+   "motivo": "R-v65-13 (revisor): como R-v65-06"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "Ai, meus irmãos, todos ficariam tocados de compaixão à vista de tantas crueldades!",
+   "depois": "Ai, meus irmãos, quem não ficaria tocado de compaixão à vista de tantas crueldades!",
+   "motivo": "R-v65-14 (revisor): responde G-05: a exclamação do francês lê-se bem em português com «quem não…!» (cf. v07 «quem não ficaria tocado?»); a conversão em afirmativa não era necessária"
+  },
+  {
+   "bloco": "nota 4 1893",
+   "antes": "De la naissance, vie et mort de saint Jean-Baptiste.",
+   "depois": "Do nascimento, vida e morte de São João Batista.",
+   "motivo": "R-v65-15 (revisor): o título do sermão de Lejeune traduz-se (precedente das notas Lejeune)"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "paragrafo 1",
@@ -136,8 +227,8 @@
   {
    "bloco": "paragrafo 17",
    "frances": "Hélas ! M.F., qui ne serait pas touché de compassion à la vue de tant de cruautés !",
-   "traducao": "Ai, meus irmãos, todos ficariam tocados de compaixão à vista de tantas crueldades!",
-   "nota": "afirmativa"
+   "traducao": "Ai, meus irmãos, quem não ficaria tocado de compaixão à vista de tantas crueldades!",
+   "nota": "afirmativa [«traducao» acertada por R-v65-14]"
   },
   {
    "bloco": "paragrafo 18",
