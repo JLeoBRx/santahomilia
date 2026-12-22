@@ -16076,3 +16076,325 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
 - Lote v49 a v58: este sermão está entregue; os seguintes seguem sem interrupção.
 - Entregue para revisão.
+
+## v66 — Sobre o martírio dos Macabeus (1º de agosto) (ciclo 6)
+
+### A. Ficha
+
+- Sermão v66, tomo 4, ordem 3 no tomo; tarefa 2-15 (o registro é feito pelo revisor, não por mim).
+- Rascunho: `oficina/rascunhos/v66.txt`. Especificação: `oficina/especificacoes/v66.json`.
+- Tamanho (só parágrafos): 14 parágrafos; francês 5845 palavras, português 5196 (razão 0.89). 16 «M.F.» no francês, 18 «meus irmãos» no português.
+- Notas: 7 (de 1893: 1, 2, 3, 4, 6; de 1883: 5, 7).
+- «mon ami» (e variantes de apóstrofe a um só ouvinte) no francês: 1. Cada ocorrência tem linha de tratamento no log, com o começo e o fim de cada trecho em «tu» e a marca de singular.
+- Parênteses de 1883: 8 «(» no francês, o mesmo número no português (a ferramenta confere por bloco); cada um tem linha no log.
+- Cabeçalho: duas linhas, como o tomo 4 (a data da festa em maiúsculas e o título), com a chamada de nota «[^1]» no fim da segunda linha, onde a edição a põe: «1º DE AGOSTO» e «SOBRE O MARTÍRIO DOS MACABEUS[^1]». Epígrafe: o latim letra por letra em uma linha, a linha francesa traduzida em uma linha («Estamos prontos a morrer em vez de violar a lei de Deus e do nosso país.») e a referência «(II L. des Machabées, VII, 2.)» → «(2Mc 7,2)».
+- Plano do sermão: §1 a resposta dos Macabeus e o plano; I. (§2–§11) a perseguição de Antíoco, o martírio de Eleazar (§3–§4), da mãe e dos sete filhos (§5–§9), o fim de Antíoco (§8) e as faltas dos cristãos de hoje (§9–§11); II. (§12–§14) São Cosme e São Damião, os pais cristãos e o martírio de cada dia.
+- Personagens e exemplos: Abel e Caim, José e seus irmãos, Davi e Saul, Jacó e Esaú (§2); o profeta Daniel (§2); Antíoco, Eleazar e os seus amigos (§2–§4); a mãe e os sete filhos (§5–§9); os imperadores Diocleciano e Maximiano, o presidente (e prefeito) Lísias, Cosme e Damião (§13).
+- Particularidades: um só «mon ami» (§3), dito pelos amigos de Eleazar: abre o «tu» desses amigos a Eleazar (do «Mon ami» até «à votre nation»). O «tu» vale também para as falas dos mártires ao tirano Antíoco (§5–§7), da mãe ao filho mais novo (§7, «mon fils»), do rei à mãe (§7), do menino ao carrasco (§7) e de Cosme e Damião ao prefeito Lísias (§13). O «vós» fica no auditório, nas falas a vários («Venez, mes enfants», «mes amis» plural, os mártires aos sete filhos, Lísias aos dois irmãos, Eleazar aos carrascos) e a Deus.
+- Latim no corpo do sermão: nenhum; o latim está na epígrafe. Parênteses de 1883: oito, no corpo do sermão: «(le ciel)» §1, «(il faut)» §2, «(ses regards)» §7, «(s’exciter à)» §11, «(lui dirent-ils)» e «(dans les tortures)» §13, «(Vous avez vu, d’ailleurs)» e «(nous pourrions aussi mériter la couronne du martyre)» §14.
+- Lições dos ciclos anteriores aplicadas: citações copiadas do arquivo e `verificar-diario` rodado antes da entrega; «antes» literal guardado em cada mudança; «tu» em relato e em «mon ami» (R-L3-01); fórmulas fixas (6.3); pergunta negativa fechada com ponto, em sentido afirmativo (R-L3-03); plural ao auditório; notas de 1883 que explicam uma palavra francesa (a palavra fica no texto); «1Pd».
+
+### B. Log, parágrafo a parágrafo
+
+#### Cabeçalho e epígrafe
+
+- v66-cab-01 | nome próprio | FR: «MACHABÉES» | PT: «MACABEUS» | «Machabées» → «Macabeus» | precedente: grep: «2Mc» (v14, v18, v53); NÃO achei precedente para «Macabeus» no texto | confiança: média
+- v66-cab-02 | estrutura | FR: «1er AOUT / SUR LE MARTYRE DES MACHABÉES[^1]» | PT: «1º DE AGOSTO / SOBRE O MARTÍRIO DOS MACABEUS[^1]» | duas linhas na ordem do francês; «1er AOUT» → «1º DE AGOSTO»; a chamada de nota fica onde a edição a põe, no fim do título | precedente: ponto de atenção do ciclo 6 (cabeçalhos do tomo 4, chamada de nota no cabeçalho); v64 | confiança: alta
+- v66-epi-01 | latim | FR: «Parati sumus mori, magis quam patrias Dei leges prævaricari.» | PT: «Parati sumus mori, magis quam patrias Dei leges prævaricari.» | latim letra por letra, em uma linha | precedente: INSTRUCOES 6.8 | confiança: alta
+- v66-epi-02 | vocabulário | FR: «Nous sommes prêts à mourir plutôt que de violer la loi de Dieu et de notre pays.» | PT: «Estamos prontos a morrer em vez de violar a lei de Deus e do nosso país.» | «plutôt que de» → «em vez de» | precedente: INSTRUCOES 6.3; ponto de atenção do ciclo 6 | confiança: alta
+- v66-epi-03 | referência | FR: «(II L. des Machabées, VII, 2.)» | PT: «(2Mc 7,2)» | «II L. des Machabées» → «2Mc»; algarismos romanos → arábicos, versículo depois da vírgula, sem ponto final | precedente: grep: «2Mc» (v14, v18, v53); INSTRUCOES 6.8 | confiança: alta
+
+#### §1
+
+- v66-§1-01 | fórmula | FR: «Telle fut, M.F., la réponse que fit l’illustre famille des Machabées à Antiochus» | PT: «Tal foi, meus irmãos, a resposta que deu a ilustre família dos Macabeus a Antíoco» | «M.F.» → «meus irmãos»; «Antiochus» → «Antíoco» | precedente: INSTRUCOES 6.3; grep: «Antíoco» (v14, v18, v19, v20, v50) | confiança: alta
+- v66-§1-02 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (3 no francês, 3 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v66-§1-03 | tratamento | FR: «vous pouvez nous faire souffrir, nos corps sont en votre pouvoir» | PT: «podeis fazer-nos sofrer, os nossos corpos estão em vosso poder» | os jovens hebreus a Antíoco, aqui em coro («nous voici»): fala de vários ao rei, em «vós» | precedente: INSTRUCOES 6.2 | confiança: média
+- v66-§1-04 | vocabulário | FR: «vous n’en êtes pas le maître» | PT: «nisso não sois o senhor» | «vous n’en êtes pas le maître» → «nisso não sois o senhor»; o predicado fica no singular porque fala o grupo a um só rei, mas o «vós» do grupo é mantido (G-01) | precedente: INSTRUCOES 6.2 | confiança: baixa
+- v66-§1-05 | vocabulário | FR: «Ils ne balancent pas, ils sont résolus» | PT: «Não hesitam, estão resolvidos» | «balancer» → «hesitar» | precedente: nenhum | confiança: média
+- v66-§1-06 | tratamento | FR: «” Venez, mes enfants, venez, montez sur votre Calvaire, comme je suis monté sur le mien. ”» | PT: «“Vinde, meus filhos, vinde, subi ao vosso Calvário, como eu subi ao meu.”» | Jesus à multidão dos fiéis: «mes enfants» plural, «vós»; o «”» de abertura da edição é aspa de abertura | precedente: lições do ciclo 6, item 7 | confiança: alta
+- v66-§1-07 | erro da edição | FR: «Oh : si nos pères reparaissaient au milieu de nous» | PT: «Oh! se os nossos pais reaparecessem no meio de nós» | «Oh :» é erro da edição, lido «Oh !» | precedente: INSTRUCOES 6.6 | confiança: média
+- v66-§1-08 | fórmula | FR: «Hélas ! combien parmi nous qui» | PT: «Ai, quantos entre nós que» | «Hélas !» → «Ai,» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v66-§1-09 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v66-§1-10 | vocabulário | FR: «par un petit respect humain, une petite crainte d’être raillé» | PT: «por um pequeno respeito humano, um pequeno temor de ser ridicularizado» | «respect humain» → «respeito humano»; «raillé» → «ridicularizado» | precedente: grep: «respeito humano» (v05, v07, v08, v10) | confiança: alta
+- v66-§1-11 | vocabulário | FR: «par une vie toute païenne et toute mondaine» | PT: «por uma vida toda pagã e toda mundana» | «païenne» → «pagã» | precedente: grep: «pagã» (v05, v07, v09, v11) | confiança: alta
+- v66-§1-12 | paren | FR: «espérer (le ciel)» | PT: «esperar (o céu)» | parêntese de 1883 mantido | precedente: INSTRUCOES 6.6 | confiança: alta
+- v66-§1-13 | parêntese | FR: «(le ciel)» | PT: «(o céu)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v66-§1-14 | fórmula | FR: «Hélas, que de chrétiens damnés !...» | PT: «Ai, quantos cristãos condenados!...» | «Hélas,» → «Ai,» | precedente: INSTRUCOES 6.3 | confiança: alta
+
+#### §2
+
+- v66-§2-01 | paren | FR: «C’est ce à quoi (il faut) nous attendre» | PT: «É com isso que (é preciso) contarmos» | parêntese de 1883 mantido; «s’attendre à» → «contar com» | precedente: INSTRUCOES 6.6 | confiança: média
+- v66-§2-02 | parêntese | FR: «(il faut)» | PT: «(é preciso)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v66-§2-03 | nome próprio | FR: «Voyez Abel et Caïn, Joseph et ses frères, David et Saül, Jacob et Ésaü» | PT: «Vede Abel e Caim, José e seus irmãos, Davi e Saul, Jacó e Esaú» | nomes bíblicos na forma dos sermões já traduzidos | precedente: grep: «Caim» (v15, v19, v20, v25); «Davi» (v06, v07, v08, v11); «Saul» (v08, v14, v19, v20, v24); «Jacó» (v11, v31, v32, v33); «Esaú» (v19, v42, v57) | confiança: alta
+- v66-§2-04 | vocabulário | FR: «les Juifs, revenus de la captivité de Babylone» | PT: «os judeus, voltados do cativeiro de Babilônia» | «captivité» → «cativeiro» | precedente: grep: «cativeiro» (portugues/) | confiança: alta
+- v66-§2-05 | nome próprio | FR: «le prophète Daniel la leur avait annoncée[^3]» | PT: «o profeta Daniel lha tinha anunciado[^3]» | «lha» = «lhes a» | precedente: grep: «Daniel» (v14, v17, v45, v46, v53) | confiança: alta
+- v66-§2-06 | vocabulário | FR: «s’il le pouvait, le culte du vrai Dieu» | PT: «se pudesse, o culto do verdadeiro Deus» | tradução direta | precedente: nenhum | confiança: alta
+- v66-§2-07 | erro da edição | FR: «II ordonna sous peine de mort» | PT: «Ordenou, sob pena de morte» | «II» é erro da edição, lido «Il» (duas vezes neste parágrafo) | precedente: INSTRUCOES 6.6 | confiança: média
+
+#### §3
+
+- v66-§3-01 | nome próprio | FR: «un bon vieillard nommé Éléazar, âgé de quatre-vingt-dix ans» | PT: «um bom ancião chamado Eleazar, de noventa anos de idade» | «Éléazar» → «Eleazar» | precedente: grep: «Eleazar» (v53) | confiança: alta
+- v66-§3-02 | vocabulário | FR: «Éléazar fut invincible, il préféra la mort plutôt que d’obéir à l’empereur» | PT: «Eleazar foi invencível, preferiu a morte em vez de obedecer ao imperador» | «plutôt que de» → «em vez de» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v66-§3-03 | tratamento | FR: «“ Mon ami, nous venons ici pour vous sauver, comme nous nous sommes sauvés nous-mêmes.» | PT: «“Meu amigo, viemos aqui para te salvar, como nos salvamos a nós mesmos.» | os amigos a Eleazar (uma só pessoa): «Mon ami» abre o «tu» | precedente: INSTRUCOES 6.2; R-L3-01 | confiança: alta
+- v66-§3-04 | tratamento | FR: «par complaisance, vous la toucherez seulement, et nous dirons aux officiers du roi que vous avez obéi» | PT: «por complacência, tu a tocarás somente, e diremos aos oficiais do rei que obedeceste» | continua o «tu» da mesma fala; o predicado «obéi» (singular) confirma | precedente: INSTRUCOES 6.2 | confiança: alta
+- v66-§3-05 | tratamento | FR: «Voilà un moyen bien sûr pour éviter la mort et vous rendre à votre nation.» | PT: «Eis um meio bem seguro para evitar a morte e voltar à tua nação.» | fim do «tu» dos amigos, na última frase da fala; «vous rendre» → «voltar» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v66-§3-06 | fórmula | FR: «Eh quoi ! mon Dieu, l’on me croit capable, à mon âge, de dissimuler» | PT: «Como, meu Deus, crê-se que sou capaz, na minha idade, de dissimular» | «Eh quoi !» → «Como,»; «mon Dieu» a Deus, na fala de Eleazar | precedente: INSTRUCOES 6.3 | confiança: alta
+- v66-§3-07 | interjeição | FR: «Eh quoi !» | PT: «Como,» | «Eh quoi !» → «Como,» (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v66-§3-08 | sintaxe | FR: «Non, non ! ... jamais, dans le peu de jours qui me reste à vivre» | PT: «Não, não!... nunca, nos poucos dias que me restam de vida» | o espaço antes dos pontos da edição sai | precedente: INSTRUCOES 6.6 | confiança: média
+- v66-§3-09 | vocabulário | FR: «Quand bien même je pourrais, aujourd’hui, en prostituant mon âme et ma conscience» | PT: «Ainda que eu pudesse, hoje, prostituindo a minha alma e a minha consciência» | «quand bien même» → «ainda que» + subjuntivo | precedente: INSTRUCOES 6.3; NÃO achei precedente para «prostituindo» | confiança: média
+- v66-§3-10 | vocabulário | FR: «Venez, bourreaux, ajoutait-il avec un courage extraordinaire, venez, et vous verrez» | PT: «Vinde, carrascos, acrescentava com uma coragem extraordinária, vinde, e vereis» | Eleazar aos carrascos (vários): «vós»; «bourreau» → «carrasco» | precedente: INSTRUCOES 6.3; grep: «carrasco» (portugues/) | confiança: alta
+- v66-§3-11 | tratamento | FR: «non, non, mes amis, je ne crains ni les tourments ni la mort» | PT: «não, não, meus amigos, não temo nem os tormentos nem a morte» | «mes amis» plural: «meus amigos» | precedente: lições do ciclo 6, item 7 | confiança: alta
+- v66-§3-12 | tratamento | FR: «Mourons, mes enfants, et nous quitterons la guerre» | PT: «Morramos, meus filhos, e deixaremos a guerra» | «mes enfants» plural: «meus filhos»; sem «tu/vós» entre pessoas, o verbo na 1ª pessoa do plural | precedente: lições do ciclo 6, item 7 | confiança: alta
+- v66-§3-13 | fórmula | FR: «Oui, mon Dieu, je vous fais volontiers le sacrifice de ma vie !» | PT: «Sim, meu Deus, faço-vos de bom grado o sacrifício da minha vida!» | Eleazar a Deus: «vós» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v66-§3-14 | fórmula | FR: «Oh ! M.F., que ces sentiments sont beaux !» | PT: «Oh! meus irmãos, como são belos esses sentimentos!» | «M.F.» → «meus irmãos» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v66-§3-15 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v66-§3-16 | vocabulário | FR: «les bourreaux, armés de verges, le frappent jusqu’à en perdre la respiration» | PT: «os carrascos, armados de varas, ferem-no até lhe faltar a respiração» | «verges» → «varas» | precedente: grep: «varas» (v22 e outros) | confiança: média
+- v66-§3-17 | tratamento | FR: «Vous le savez, O mon Dieu, c’est pour vous que je souffre» | PT: «Vós o sabeis, ó meu Deus, é por vós que sofro» | Eleazar a Deus: «vós»; «O mon Dieu» → «ó meu Deus» | precedente: INSTRUCOES 6.2 | confiança: alta
+
+#### §4
+
+- v66-§4-01 | fórmula | FR: «Quel exemple pour nous, M.F. !» | PT: «Que exemplo para nós, meus irmãos!» | «M.F.» → «meus irmãos» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v66-§4-02 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (2 no francês, 2 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v66-§4-03 | sintaxe | FR: «auriez-vous fait comme ce bon vieillard de quatre-vingt-dix ans, qui préféra la mort plutôt que de faire semblant de manger» | PT: «teríeis feito como esse bom ancião de noventa anos, que preferiu a morte em vez de fingir comer» | pergunta afirmativa com «?»: fica «?»; «plutôt que de» → «em vez de» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v66-§4-04 | vocabulário | FR: «Allez dans une foire, dans un cabaret» | PT: «Ide a uma feira, a uma taberna» | «cabaret» → «taberna»; «foire» → «feira» | precedente: INSTRUCOES 6.3; grep: «feira» (v09, v14, v16, v21) | confiança: alta
+- v66-§4-05 | fórmula | FR: «Hélas ! ce sont des pères, des mères de famille, des maîtres et maîtresses» | PT: «Ai, são pais, mães de família, patrões e patroas» | «Hélas !» → «Ai,»; «maîtres et maîtresses» → «patrões e patroas» | precedente: INSTRUCOES 6.3; grep: «patrões e patroas» (v48) | confiança: alta
+- v66-§4-06 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v66-§4-07 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v66-§4-08 | vocabulário | FR: «qui auront rempli leur devoir pascal» | PT: «que terão cumprido o seu dever pascal» | «devoir pascal» → «dever pascal» | precedente: NÃO achei precedente para «dever pascal» | confiança: média
+- v66-§4-09 | fórmula | FR: «Hélas ! M.F., notre sainte religion n’est plus» | PT: «Ai, meus irmãos, a nossa santa religião não é mais» | «Hélas !» → «Ai,»; «M.F.» → «meus irmãos» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v66-§4-10 | vocabulário | FR: «Qu’ils sont malheureux de commettre le péché avec tant de réflexion» | PT: «Como são infelizes de cometer o pecado com tanta reflexão» | «Qu’ils sont» → «Como são» | precedente: nenhum | confiança: alta
+- v66-§4-11 | sintaxe | FR: «Diront-ils que c’est leur fragilité ou la misère qui les a portés à faire cela ?» | PT: «Dirão que foi a sua fragilidade ou a miséria que os levou a fazer isso?» | pergunta afirmativa com «?»: fica «?» | precedente: R-L3-03 | confiança: alta
+- v66-§4-12 | vocabulário | FR: «d’un impie, d’un libertin !...» | PT: «de um ímpio, de um libertino!...» | «libertin» → «libertino» | precedente: grep: «libertino» (v06, v07, v14, v19, v22) | confiança: alta
+
+#### §5
+
+- v66-§5-01 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v66-§5-02 | vocabulário | FR: «l’on vit entrer sur les rangs une mère avec ses sept enfants dans la fleur de l’âge» | PT: «viu-se entrar na liça uma mãe com os seus sete filhos na flor da idade» | «entrer sur les rangs» → «entrar na liça» | precedente: NÃO achei precedente para «entrar na liça» | confiança: baixa
+- v66-§5-03 | vocabulário | FR: «à coups de fouets et de nerfs de bœuf» | PT: «a golpes de chicote e de nervos de boi» | «fouets» → «chicote»; «nerfs de bœuf» → «nervos de boi» | precedente: grep: «chicote» (v21, v29); NÃO achei precedente para «nervos de boi» | confiança: baixa
+- v66-§5-04 | tratamento | FR: «“ Que demandez-vous de nous ? Apprenez que nous savons souffrir et mourir» | PT: «“Que pedes de nós? Fica sabendo que sabemos sofrer e morrer» | o mais velho dos sete ao tirano (uma só pessoa; o sexto diz ao rei «Que crains-tu»): «tu» (G-02) | precedente: R-L3-01 | confiança: média
+- v66-§5-05 | vocabulário | FR: «des chaudières d’airain» | PT: «caldeiras de bronze» | «airain» → «bronze»; «chaudière» → «caldeira» | precedente: grep: «caldeira» (v29, v45, v55); «bronze» (v13) | confiança: média
+- v66-§5-06 | vocabulário | FR: «Allons, mes enfants, leur crie cette mère, courage !» | PT: «Vamos, meus filhos, grita-lhes essa mãe, coragem!» | «mes enfants» plural; o ” de abertura da edição é aspa de abertura | precedente: lições do ciclo 6, item 7 | confiança: alta
+- v66-§5-07 | tratamento | FR: «Méchant prince, vous nous faites perdre la vie présente» | PT: «Mau príncipe, tu nos fazes perder a vida presente» | vocativo singular «Méchant prince» ao rei: «tu» | precedente: INSTRUCOES 6.2 | confiança: alta
+
+#### §6
+
+- v66-§6-01 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (2 no francês, 3 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v66-§6-02 | sintaxe | FR: «quel mépris ne ferions-nous pas de nos corps et de nos plaisirs sensuels ?...» | PT: «que desprezo não teríamos pelos nossos corpos e pelos nossos prazeres sensuais?...» | pergunta negativa fechada com «?...»: fica «?...» | precedente: R-L3-03 | confiança: alta
+- v66-§6-03 | sintaxe | FR: «Aurions-nous le courage de leur sacrifier si facilement notre âme et notre éternité ?...» | PT: «Teríamos a coragem de sacrificar-lhes tão facilmente a nossa alma e a nossa eternidade?...» | pergunta afirmativa com «?...» | precedente: R-L3-03 | confiança: alta
+- v66-§6-04 | tratamento | FR: «“ Je ne crains pas vos ordres, lui dit encore celui-ci» | PT: «“Não temo as tuas ordens, disse-lhe ainda este» | o quarto filho ao rei: «tu», como no resto (G-02) | precedente: R-L3-01 | confiança: média
+- v66-§6-05 | tratamento | FR: «pour vous, vous ressusciterez un jour» | PT: «quanto a ti, ressuscitarás um dia» | continua o «tu» da mesma fala | precedente: INSTRUCOES 6.2 | confiança: alta
+- v66-§6-06 | tratamento | FR: «“ Vous faites de nous maintenant ce que vous voulez, mais viendra un moment où vous éprouverez à votre tour» | PT: «“Fazes agora de nós o que queres, mas virá um momento em que experimentarás, por tua vez» | o quinto filho ao tirano: «tu» | precedente: R-L3-01 | confiança: média
+- v66-§6-07 | tratamento | FR: «Que crains-tu, impitoyable roi ?» | PT: «Que temes, impiedoso rei?» | o francês já usa «tu» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v66-§6-08 | tratamento | FR: «mes frères m’attendent dans le ciel, vous me faites mourir, j’en suis bien content.» | PT: «meus irmãos esperam-me no céu, tu me fazes morrer, estou bem contente.» | continua o «tu» do sexto filho ao rei | precedente: INSTRUCOES 6.2 | confiança: alta
+- v66-§6-09 | vocabulário | FR: «O mères qui m’écoutez, si vos enfants ne sont pas religieux» | PT: «Ó mães que me escutais, se os vossos filhos não são religiosos» | o pregador às mães (várias): «vós»; «ne vous en prenez qu’à vous-mêmes» → «não vos queixeis senão de vós mesmas» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v66-§6-10 | tratamento | FR: «“ Ah ! mes enfants, leur criait-elle, pendant qu’on déchirait leur corps» | PT: «“Ah! meus filhos, gritava-lhes ela, enquanto lhes dilaceravam o corpo» | a mãe aos filhos (vários): «vós»; «mourez» → «morrei»; «vous en aurez» → «tereis» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v66-§6-11 | fórmula | FR: «Hélas ! combien de pauvres mères, trop faibles, voient courir leurs enfants au mal» | PT: «Ai, quantas pobres mães, demasiado fracas, veem correr os seus filhos para o mal» | «Hélas !» → «Ai,» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v66-§6-12 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v66-§6-13 | vocabulário | FR: «sans dire un Pater et un Ave» | PT: «sem dizer um Pai-Nosso e uma Ave-Maria» | «Pater» → «Pai-Nosso»; «Ave» → «Ave-Maria» | precedente: grep: «Pai-Nosso» e «Ave-Maria» (portugues/) | confiança: média
+
+#### §7
+
+- v66-§7-01 | tratamento | FR: «“ Sauvez au moins, je vous prie, ce dernier enfant. Il fera votre bonheur et votre consolation» | PT: «“Salva ao menos, rogo-te, esse último filho. Ele fará a tua felicidade e a tua consolação» | o rei à mãe (uma só pessoa; sem «mon ami», sem marca de singular): «tu» pela regra do relato (G-03) | precedente: R-L3-01 | confiança: baixa
+- v66-§7-02 | tratamento | FR: «“ Mon fils, ayez pitié de celle qui vous a porté neuf mois dans son sein» | PT: «“Meu filho, tem piedade daquela que te trouxe nove meses no seu seio» | a mãe ao filho: «mon fils» abre o «tu» da fala inteira | precedente: INSTRUCOES 6.2 | confiança: alta
+- v66-§7-03 | tratamento | FR: «regardez, mon fils, ce beau ciel, vous n’êtes sur la terre que pour y aller» | PT: «olha, meu filho, esse belo céu, não estás na terra senão para ir a ele» | continua o «tu»; o imperativo «regardez» → «olha» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v66-§7-04 | tratamento | FR: «donnez volontiers votre vie pour votre Dieu» | PT: «dá de bom grado a tua vida pelo teu Deus» | fim da fala da mãe, ainda em «tu» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v66-§7-05 | tratamento | FR: «“ Qu’attendez-vous ? Croyez-vous que je vais obéir à vos ordres impies ?» | PT: «“Que esperas? Crês que vou obedecer às tuas ordens ímpias?» | o menino ao carrasco (uma só pessoa): «tu» | precedente: R-L3-01 | confiança: média
+- v66-§7-06 | tratamento | FR: «les voyez-vous qui me tendent les mains» | PT: «vês como me estendem as mãos» | continua o «tu» do menino | precedente: INSTRUCOES 6.2 | confiança: alta
+- v66-§7-07 | vocabulário | FR: «ce bourreau, dans sa joie diabolique, prenait plaisir à le voir tourmenter» | PT: «esse carrasco, na sua alegria diabólica, se comprazia em vê-lo atormentado» | tradução direta | precedente: nenhum | confiança: alta
+- v66-§7-08 | paren | FR: «de quelque côté qu’elle tourne (ses regards)» | PT: «para qualquer lado que volva (os seus olhares)» | parêntese de 1883 mantido | precedente: INSTRUCOES 6.6 | confiança: alta
+- v66-§7-09 | parêntese | FR: «(ses regards)» | PT: «(os seus olhares)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v66-§7-10 | fórmula | FR: «O heureux enfants, d’avoir eu une telle mère !» | PT: «Ó felizes meninos, por terem tido uma tal mãe!» | «O» → «Ó»; o pregador aos meninos: «vós» em «que só vos pôs no mundo» | precedente: INSTRUCOES 6.3 | confiança: alta
+
+#### §8
+
+- v66-§8-01 | vocabulário | FR: «la main vengeresse du Tout-Puissant le punit visiblement» | PT: «a mão vingadora do Todo-Poderoso o pune visivelmente» | tradução direta | precedente: nenhum | confiança: alta
+- v66-§8-02 | vocabulário | FR: «Il tomba de son chariot, se meurtrit tout le corps» | PT: «Caiu do seu carro, machucou todo o corpo» | «chariot» → «carro» | precedente: nenhum | confiança: média
+- v66-§8-03 | vocabulário | FR: «Ses entrailles fourmillaient de vers» | PT: «As suas entranhas fervilhavam de vermes» | «fourmillaient» → «fervilhavam» | precedente: nenhum | confiança: média
+- v66-§8-04 | vocabulário | FR: «le Saint-Esprit nous dit que la crainte seule des tourments» | PT: «o Espírito Santo nos diz que só o temor dos tormentos» | «Saint-Esprit» → «Espírito Santo» | precedente: grep: «Espírito Santo» (portugues/) | confiança: alta
+- v66-§8-05 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (1 no francês, 1 no português) | precedente: Escolhas gerais | confiança: alta
+
+#### §9
+
+- v66-§9-01 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v66-§9-02 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (1 no francês, 1 no português) | precedente: Escolhas gerais | confiança: alta
+- v66-§9-03 | sintaxe | FR: «Combien y en a-t-il qui ne font ni confession ni communion pascale ?» | PT: «Quantos há que não fazem nem confissão nem comunhão pascal?» | pergunta com «?»: fica «?»; «communion pascale» → «comunhão pascal» | precedente: R-L3-03 | confiança: alta
+- v66-§9-04 | fórmula | FR: «Hélas ! combien d’autres fréquentent les cabarets» | PT: «Ai, quantos outros frequentam as tabernas» | «Hélas !» → «Ai,»; «cabaret» → «taberna» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v66-§9-05 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v66-§9-06 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v66-§9-07 | vocabulário | FR: «l’office de la paroisse» | PT: «o ofício da paróquia» | «office» → «ofício» | precedente: grep: «ofício» (portugues/) | confiança: média
+- v66-§9-08 | fórmula | FR: «Hélas ! que de maîtres damnés !» | PT: «Ai, quantos patrões condenados!» | «Hélas !» → «Ai,» | precedente: INSTRUCOES 6.3 | confiança: alta
+
+#### §10
+
+- v66-§10-01 | sintaxe | FR: «seraient bien embarrassés de répondre si on leur demandait pourquoi ils viennent à la sainte Messe ?» | PT: «ficariam bem embaraçados para responder se lhes perguntassem por que vêm à santa Missa?» | pergunta indireta fechada com «?» da edição: fica «?» | precedente: R-L3-03 | confiança: alta
+- v66-§10-02 | erro da edição | FR: «L’on ne l’ait point difficulté de manquer les vêpres» | PT: «Não se tem dificuldade em faltar às vésperas» | «l’ait» é erro da edição, lido «fait» | precedente: INSTRUCOES 6.6 | confiança: média
+- v66-§10-03 | vocabulário | FR: «les instructions, le chapelet, le chemin de la croix et la prière du soir» | PT: «às instruções, ao terço, à Via-Sacra e à oração da noite» | «chapelet» → «terço»; «chemin de la croix» → «Via-Sacra»; «prière du soir» → «oração da noite» | precedente: grep: «terço» (v07, v16, v19, v22, v24); «Via-Sacra» (v16); «oração da noite» (portugues/) | confiança: média
+- v66-§10-04 | vocabulário | FR: «visites au Saint-Sacrement» | PT: «visitas ao Santíssimo Sacramento» | «Saint-Sacrement» → «Santíssimo Sacramento» | precedente: grep: «Santíssimo Sacramento» (portugues/) | confiança: alta
+- v66-§10-05 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (1 no francês, 1 no português) | precedente: Escolhas gerais | confiança: alta
+- v66-§10-06 | erro da edição | FR: «dont la vie n’a été que bonnes couvres» | PT: «cuja vida não foi senão boas obras» | «couvres» é erro da edição, lido «œuvres» | precedente: INSTRUCOES 6.6 | confiança: média
+
+#### §11
+
+- v66-§11-01 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (1 no francês, 1 no português) | precedente: Escolhas gerais | confiança: alta
+- v66-§11-02 | paren | FR: «pour (s’exciter à) faire quelques bonnes actions» | PT: «para (se excitar a) fazer algumas boas ações» | parêntese de 1883 mantido | precedente: INSTRUCOES 6.6 | confiança: alta
+- v66-§11-03 | parêntese | FR: «(s’exciter à)» | PT: «(se excitar a)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v66-§11-04 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v66-§11-05 | erro da edição | FR: «toutes les bonnes oeuvres et prières» | PT: «todas as boas obras e orações» | «oeuvres» sem ligadura: grafia da edição, lida «œuvres» | precedente: INSTRUCOES 6.6 | confiança: alta
+- v66-§11-06 | vocabulário | FR: «Je vous citerai celui de saint Côme et de saint Damien[^6].» | PT: «Citar-vos-ei o de São Cosme e de São Damião[^6].» | «Côme» → «Cosme»; «Damien» → «Damião» | precedente: NÃO achei precedente para «Cosme» (v51 traz «Pedro Damião») | confiança: média
+
+#### §12
+
+- v66-§12-01 | vocabulário | FR: «C’étaient deux frères jumeaux. Leur mère qui avait la crainte du Seigneur» | PT: «Eram dois irmãos gêmeos. A mãe deles, que tinha o temor do Senhor» | tradução direta | precedente: nenhum | confiança: alta
+- v66-§12-02 | fórmula | FR: «Mon Dieu ! est-il bien possible que le défaut de religion des parents, précipite tant d’âmes en enfer ?» | PT: «Meu Deus! é bem possível que a falta de religião dos pais precipite tantas almas no inferno?» | pergunta afirmativa com «?» | precedente: R-L3-03 | confiança: alta
+- v66-§12-03 | sintaxe | FR: «Les enfants seront-ils meilleurs que leurs parents, qui ne font ni Pâques ni confession» | PT: «Serão os filhos melhores do que os seus pais, que não fazem nem Páscoa nem confissão» | pergunta afirmativa com «?»: fica «?» | precedente: R-L3-03 | confiança: alta
+- v66-§12-04 | vocabulário | FR: «qui se lèvent et se couchent comme des bêtes de somme» | PT: «que se levantam e se deitam como bestas de carga» | «bêtes de somme» → «bestas de carga» | precedente: grep: «bestas de carga» (portugues/) | confiança: alta
+- v66-§12-05 | vocabulário | FR: «des parents qui n’ont que de mauvaises raisons[^7] à la bouche» | PT: «pais que só têm más razões[^7] na boca» | a nota de 1883 («Mauvais propos.») explica «raisons»: o texto traz «razões» ao pé da letra, e a nota é traduzida | precedente: lições do ciclo 6, item 6 | confiança: média
+- v66-§12-06 | vocabulário | FR: «Si un pasteur à la vue de si mauvais exemples veut leur faire connaître leur faute» | PT: «Se um pastor, à vista de tão maus exemplos, quer fazer-lhes conhecer a sua falta» | «pasteur» → «pastor» | precedente: grep: «pastor» (v12 e outros) | confiança: alta
+- v66-§12-07 | fórmula | FR: «Hélas ! M.F., vous ne reconnaîtrez que trop cela un jour !...» | PT: «Ai, meus irmãos, vós só o reconhecereis demais um dia!...» | «Hélas !» → «Ai,»; «M.F.» → «meus irmãos»; o auditório em «vós» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v66-§12-08 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v66-§12-09 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+
+#### §13
+
+- v66-§13-01 | vocabulário | FR: «Ayant achevé leurs études, ils se rendirent très habiles dans la connaissance de la médecine.» | PT: «Tendo concluído os seus estudos, tornaram-se muito hábeis no conhecimento da medicina.» | tradução direta | precedente: nenhum | confiança: alta
+- v66-§13-02 | nome próprio | FR: «Les empereurs Dioclétien et Maximien» | PT: «Os imperadores Diocleciano e Maximiano» | «Dioclétien» → «Diocleciano»; «Maximien» → «Maximiano» | precedente: grep: «Diocleciano» e «Maximiano» (v49) | confiança: alta
+- v66-§13-03 | nome próprio | FR: «le président Lysias dans la ville d’Égée» | PT: «o presidente Lísias à cidade de Egéia» | «Lysias» → «Lísias»; «Égée» → «Egéia»; «président» → «presidente»; o francês chama depois Lísias de «préfet» (→ «prefeito») | precedente: grep: «presidente» (v09), «prefeito» (v22, v27, v55); NÃO achei precedente para «Lísias» nem «Egéia» | confiança: baixa
+- v66-§13-04 | tratamento | FR: «“ Vous êtes donc ces séducteurs qui allez par les villes et les provinces» | PT: «“Sois, pois, esses sedutores que ides pelas cidades e províncias» | Lísias aos dois irmãos (vários): «vós» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v66-§13-05 | vocabulário | FR: «Dites-moi vos noms et votre pays.» | PT: «Dizei-me os vossos nomes e o vosso país.» | Lísias aos dois irmãos: «vós» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v66-§13-06 | nome próprio | FR: «Nous sommes de l’Arabie, nous nous appelons l’un Côme, l’autre Damien» | PT: «Somos da Arábia, chamamo-nos um Cosme, o outro Damião» | «Arabie» → «Arábia» | precedente: nenhum | confiança: média
+- v66-§13-07 | tratamento | FR: «“ Vous nous faites souffrir bien faiblement ; si vous avez d’autres supplices, employez-les, car nous ne sentons pas ceux-là.» | PT: «“Tu nos fazes sofrer bem fracamente; se tens outros suplícios, emprega-os, pois não sentimos esses.» | os santos ao prefeito (uma só pessoa): «tu» | precedente: R-L3-01 | confiança: média
+- v66-§13-08 | vocabulário | FR: «leur dit de lui apprendre leurs sortilèges» | PT: «disse-lhes que lhe ensinassem os seus sortilégios» | «sortilèges» → «sortilégios» | precedente: NÃO achei precedente para «sortilégios» | confiança: baixa
+- v66-§13-09 | nome próprio | FR: «“ Au nom du dieu Apollon, reprit Lysias» | PT: «“Em nome do deus Apolo, retomou Lísias» | «Apollon» → «Apolo» | precedente: grep: «Apolo» (v15) | confiança: média
+- v66-§13-10 | paren | FR: «“ Vous voyez bien, (lui dirent-ils), que vos dieux ne sont que des démons» | PT: «“Bem vês, (disseram-lhe), que os teus deuses não são senão demônios» | parêntese de 1883 mantido; «tu» dos santos ao prefeito | precedente: INSTRUCOES 6.6 | confiança: alta
+- v66-§13-11 | parêntese | FR: «(lui dirent-ils)» | PT: «(disseram-lhe)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v66-§13-12 | tratamento | FR: «reconnaîtrez-vous maintenant notre Dieu pour le seul véritable ? Détestez donc vos idoles.» | PT: «reconhecerás agora o nosso Deus como o único verdadeiro? Detesta, pois, os teus ídolos.» | continua o «tu» dos santos ao prefeito | precedente: INSTRUCOES 6.2 | confiança: alta
+- v66-§13-13 | vocabulário | FR: «Il les fit appliquer sur le chevalet» | PT: «Mandou aplicá-los ao cavalete» | «chevalet» → «cavalete» | precedente: grep: «cavalete» (v22, v28, v38) | confiança: alta
+- v66-§13-14 | parêntese | FR: «(dans les tortures)» | PT: «(nas torturas)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §14
+
+- v66-§14-01 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (4 no francês, 4 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v66-§14-02 | paren | FR: «(Vous avez vu, d’ailleurs)» | PT: «(Vistes, aliás)» | parêntese de 1883 mantido | precedente: INSTRUCOES 6.6 | confiança: alta
+- v66-§14-03 | parêntese | FR: «(Vous avez vu, d’ailleurs)» | PT: «(Vistes, aliás)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v66-§14-04 | paren | FR: «(nous pourrions aussi mériter la couronne du martyre)» | PT: «(poderíamos também merecer a coroa do martírio)» | parêntese de 1883 mantido | precedente: INSTRUCOES 6.6 | confiança: alta
+- v66-§14-05 | parêntese | FR: «(nous pourrions aussi mériter la couronne du martyre)» | PT: «(poderíamos também merecer a coroa do martírio)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v66-§14-06 | fórmula | FR: «Eh bien ! M.F., voilà le martyre que le bon Dieu veut» | PT: «Pois bem, meus irmãos, eis o martírio que o bom Deus quer» | «Eh bien !» → «Pois bem,»; «le bon Dieu» → «o bom Deus» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v66-§14-07 | interjeição | FR: «Eh bien !» | PT: «Pois bem,» | «Eh bien !» → «Pois bem,», juntado à frase seguinte (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v66-§14-08 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (1 no francês, 1 no português) | precedente: Escolhas gerais | confiança: alta
+- v66-§14-09 | fórmula | FR: «C’est le bonheur que je vous souhaite.» | PT: «É a felicidade que vos desejo.» | tradução direta | precedente: nenhum | confiança: alta
+
+#### Notas
+
+- v66-nota-01 | nota | FR: «La fête des SS. Machabées est solennisée dans le diocèse de Belley et plusieurs autres dio» | PT: «A festa dos SS. Macabeus é solenizada na diocese de Belley e em várias outras dioceses cir» | nota de 1893 traduzida: «La fête des SS. Machabées est solennisée dans le diocèse de Belley» → «A festa dos SS. Macabeus é solenizada na diocese de Belley»; «Lyon» fica «Lyon», nome francês de cidade, como a edição (G-10) | precedente: grep: «SS.» (v14, v20, v29, v30); NÃO achei precedente para «Belley» nem «solenizada» | confiança: média
+- v66-nota-02 | referência | FR: «I MACH. I.» | PT: «1Mc 1.» | «I MACH. I.» → «1Mc 1.» | precedente: grep: «2Mc» (v14, v18, v53); INSTRUCOES 6.8 | confiança: alta
+- v66-nota-03 | referência | FR: «DAN. XI.» | PT: «Dn 11.» | «DAN. XI.» → «Dn 11.» | precedente: grep: «Dn» (v14, v17, v39, v41) | confiança: alta
+- v66-nota-04 | referência | FR: «II MACH. VI.» | PT: «2Mc 6.» | «II MACH. VI.» → «2Mc 6.» | precedente: INSTRUCOES 6.8 | confiança: alta
+- v66-nota-05 | nota | FR: «“ L’on ne fait point de difficulté de manquer les vêpres, les instructions, le chapelet, l» | PT: «“Não se tem dificuldade em faltar às vésperas, às instruções, ao terço, à Via-Sacra e à or» | nota de 1883: repete o trecho do §10 com pequenas variantes da edição e traz o comentário do editor («Le Vénérable, dans ce passage…»), traduzido inteiro; «Le Vénérable» → «O Venerável» | precedente: INSTRUCOES 6.8 | confiança: média
+- v66-nota-06 | nota | FR: «Voir Ribadénéira, au 27 septembre.» | PT: «Ver Ribadeneira, em 27 de setembro.» | «Voir Ribadénéira, au 27 septembre.» → «Ver Ribadeneira, em 27 de setembro.» | precedente: grep: «Ribadeneira» (v37, v38, v40, v45, v46) | confiança: alta
+- v66-nota-07 | nota | FR: «Mauvais propos.» | PT: «Maus discursos.» | nota de 1883 que explica «raisons»: «Mauvais propos.» → «Maus discursos.» | precedente: grep: «maus discursos» (v06, v12); lições do ciclo 6, item 6 | confiança: média
+
+### C. Segunda leitura
+
+Reli os 14 parágrafos e as 7 notas ao lado do francês, frase por frase, depois de escrito o rascunho. Mudanças feitas na segunda leitura (cada «antes» é o texto do rascunho antes da mudança, e consta da especificação):
+
+- (nenhuma além das registradas no log)
+
+Frases conferidas e verificação de omissões, por parágrafo (contagem da ferramenta, francês / português; a diferença é explicada em D):
+
+- §1: 17 frases no francês, 17 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §2: 15 frases no francês, 15 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §3: 33 frases no francês, 31 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §4: 18 frases no francês, 15 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §5: 21 frases no francês, 21 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §6: 27 frases no francês, 26 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §7: 21 frases no francês, 22 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §8: 7 frases no francês, 7 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §9: 11 frases no francês, 9 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §10: 9 frases no francês, 9 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §11: 8 frases no francês, 8 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §12: 18 frases no francês, 17 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §13: 33 frases no francês, 33 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §14: 11 frases no francês, 10 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+
+### D. Medida e avisos
+
+Saída de `medir-rascunho v66`:
+
+```
+== v66: 14 parágrafos; erros 0; avisos 5
+AVISO paragrafo 3: frases — frases 33 no francês, 31 na tradução
+AVISO paragrafo 4: frases — frases 18 no francês, 15 na tradução
+AVISO paragrafo 6: meus irmãos — «M.F.» 2 no francês, «meus irmãos» 3 na tradução
+AVISO paragrafo 7: meus irmãos — «M.F.» 0 no francês, «meus irmãos» 1 na tradução
+AVISO paragrafo 9: frases — frases 11 no francês, 9 na tradução
+```
+
+Cada aviso está examinado em `exames` da especificação (contagem frase por frase, com as interjeições juntadas e os «M.F.» seguidos de espaço); nenhuma frase foi omitida nem acrescentada. Não há aviso de fórmula.
+
+### E. Precedentes conferidos
+
+Greps feitos em `portugues/` e em `oficina/rascunhos/`:
+
+- «Caim» (v15, v19, v20, v25), «Davi» (v06, v07, v08, v11), «Saul» (v08, v14, v19, v20, v24), «Jacó» (v11, v31, v32, v33), «Esaú» (v19, v42, v57), «Daniel» (v14, v17, v45, v46, v53), «Antíoco» (v14, v18, v19, v20, v50), «Eleazar» (v53), «Apolo» (v15), «Diocleciano» e «Maximiano» (v49), «prefeito» (v22, v27, v55), «presidente» (v09), «cavalete» (v22, v28, v38), «caldeira» (v29, v45, v55), «bronze» (v13), «chicote» (v21, v29), «taberna» (v05, v07, v09, v10, v12), «terço» (v07, v16, v19, v22, v24), «Via-Sacra» (v16), «respeito humano» (v05, v07, v08, v10), «pagã» (v05, v07, v09, v11), «libertino» (v06, v07, v14, v19, v22), «bestas de carga», «Pai-Nosso» e «Ave-Maria», «maus discursos» (v06, v12), «Ribadeneira» (v37, v38, v40, v45, v46), «patrões e patroas» (v48), «SS.» (v14, v20, v29, v30), «Dn» (v14, v17, v39, v41), «2Mc» (v14, v18, v53), «Santíssimo Sacramento».
+- NÃO achei precedente para: «Macabeus», «Cosme», «Lísias», «Egéia», «Belley», «dever pascal», «entrar na liça», «nervos de boi», «sortilégios», «prostituindo», «solenizada».
+
+### F. Rascunho da entrada do diário oficial
+
+**v66 — Sobre o martírio dos Macabeus (1º de agosto) (tomo 4, ordem 3).** Tradução do francês, com epígrafe de 2Mc 7,2, em 14 parágrafos e 7 notas (5 de 1893 e 2 de 1883).
+
+**Cabeçalho e epígrafe.** Duas linhas, como o tomo 4: «1º DE AGOSTO» e «SOBRE O MARTÍRIO DOS MACABEUS[^1]». A chamada de nota fica onde a edição a põe, no fim do título. Epígrafe: o latim letra por letra em uma linha, a linha francesa traduzida em uma linha e a referência «(2Mc 7,2)».
+
+**Tratamento.** «Vós» ao auditório, a Deus e nas falas a vários (os jovens a Antíoco em coro, Jesus à multidão, Eleazar aos carrascos, a mãe aos filhos, Lísias aos dois irmãos). O «tu» começa no único «mon ami» do sermão (§3, os amigos a Eleazar) e vai até o fim da fala, e vale nas falas de relato a uma só pessoa: os filhos mártires ao rei Antíoco (§5–§6), o rei à mãe, a mãe ao filho mais novo («mon fils») e o menino ao carrasco (§7), e Cosme e Damião ao prefeito Lísias (§13). O «mes enfants» e o «mes amis» dos §1, §3 e §5 são plurais: «meus filhos», «meus amigos».
+
+**Parênteses de 1883.** Oito, todos mantidos como a edição os dá: «(o céu)» §1, «(é preciso)» §2, «(os seus olhares)» §7, «(se excitar a)» §11, «(disseram-lhe)» e «(nas torturas)» §13, «(Vistes, aliás)» e «(poderíamos também merecer a coroa do martírio)» §14.
+
+**O que ficou como a edição dá.** O «?...» das perguntas do §6; as notas 2, 3 e 4, só com a referência; o nome «Lyon» na nota 1; os pontos de reticências sem o espaço da edição.
+
+**Erros da edição lidos pelo sentido.** «Oh :» por «Oh !» (§1); «II» por «Il» (§2, duas vezes); «l’ait» por «fait» (§10); «couvres» por «œuvres» (§10, §11); o «oeuvres» sem ligadura (§11) lido «œuvres».
+
+**Pontuação.** As perguntas fechadas com «?» ficam «?»; as com «?...» ficam «?...». Sem espaço antes de «! ? ; :»; aspas “assim”; «1º».
+
+**Vocabulário.** «Machabées» → «Macabeus»; «Hélas !» → «Ai,»; «Eh bien !» → «Pois bem,»; «Eh quoi !» → «Como,»; «M.F.» → «meus irmãos»; «cabaret» → «taberna»; «plutôt que de» → «em vez de»; «bourreau» → «carrasco»; «devoir pascal» → «dever pascal»; «chevalet» → «cavalete»; «saint Côme et saint Damien» → «São Cosme e São Damião».
+
+**Notas.** Referências no padrão brasileiro («1Mc 1.», «Dn 11.», «2Mc 6.»). A nota 5, de 1883, repete o trecho do §10 com variantes da edição e comenta que o Venerável não quer dizer que a omissão dessas práticas impeça absolutamente a salvação: traduzida inteira. A nota 7, de 1883, explica «raisons» (§12): «Maus discursos.»
+
+**Segunda leitura e avisos.** Cada parágrafo conferido ao lado do francês. Os avisos de contagem de frases (§3, §4, §9) vêm de «Hélas !», «Eh quoi !» e dos pontos de «Non, non ! ...», que o português junta à frase seguinte; os de «meus irmãos» (§6, §7) vêm de «mes frères».
+
+### G. Perguntas ao revisor
+
+- v66-G-01 | §1: «vous n’en êtes pas le maître» → «nisso não sois o senhor», no coro dos jovens a Antíoco. Alternativa: «nisso não és o senhor» (a um só rei).
+- v66-G-02 | §5–§6: os filhos mártires a Antíoco em «tu» (um só tirano; o sexto filho já usa «Que crains-tu»). Alternativa: «o senhor» ou «vós».
+- v66-G-03 | §7: o rei à mãe, «Sauvez au moins, je vous prie» → «Salva ao menos, rogo-te». Sem «mon ami» nem marca de singular. Alternativa: «a senhora» (a uma mãe, de um rei) ou «vós».
+- v66-G-04 | §7: o menino ao carrasco, «Qu’attendez-vous ?» → «Que esperas?». Alternativa: «o senhor».
+- v66-G-05 | §13: Cosme e Damião ao prefeito, «Vous nous faites souffrir bien faiblement» → «Tu nos fazes sofrer bem fracamente». Alternativa: «o senhor».
+- v66-G-06 | §1: «Oh :» lido «Oh !» (erro da edição). Alternativa: manter o «Oh:».
+- v66-G-07 | §3: «Eh quoi ! mon Dieu» → «Como, meu Deus,» e «Non, non ! ... jamais» → «Não, não!... nunca». Alternativa: «Ora, meu Deus».
+- v66-G-08 | §3: «prostituant mon âme» → «prostituindo a minha alma». Alternativa: «vendendo».
+- v66-G-09 | §4: «devoir pascal» → «dever pascal»; §12: «ne font ni Pâques ni confession» → «não fazem nem Páscoa nem confissão». Alternativa: «preceito pascal».
+- v66-G-10 | Nota 1: «Lyon» mantido em francês e «solennisée» → «solenizada». Alternativa: «Lião» e «celebrada».
+- v66-G-11 | §5: «entrer sur les rangs» → «entrar na liça». Alternativa: «entrar em cena».
+- v66-G-12 | §5: «nerfs de bœuf» → «nervos de boi». Alternativa: «açoites de nervo».
+- v66-G-13 | §11: «saint Côme et saint Damien» → «São Cosme e São Damião». Sem precedente.
+- v66-G-14 | §13: «président Lysias» e «préfet» → «presidente Lísias» e «prefeito»; «Égée» → «Egéia». Alternativa: «governador» e «Egas».
+- v66-G-15 | §13: «sortilèges» → «sortilégios». Alternativa: «feitiços».
+- v66-G-16 | Nota 5: o trecho repete o do §10 com pequenas variantes da edição («qui passent le saint jour de dimanche…»); traduzido como a nota dá, com o comentário do editor. Alternativa: remeter ao §10.
+- v66-G-17 | Nota 7: «Mauvais propos.» → «Maus discursos.», explicando «raisons» (§12). Alternativa: «Maus propósitos» (calcado no francês).
+- v66-G-18 | §6: «ressurreição gloriosa», «quanto a ti, ressuscitarás um dia, mas não será para a vida». Sem dúvida de sentido; fica como a edição.
+- v66-G-19 | §7: «ó felizes meninos» e «que só vos pôs no mundo» (a mãe ao grupo, «vós»). Alternativa: «ó felizes meninos, por terem tido uma tal mãe!».
+- v66-G-20 | §9: «Combien… communion pascale» → «comunhão pascal». Alternativa: «comunhão pascoal».
+- v66-G-21 | §10: «le chemin de la croix» → «Via-Sacra» e «chapelet» → «terço». Alternativa: «Via-Crúcis» e «rosário».
+- v66-G-22 | §13: «Apollon» → «Apolo», sem confundir com o abade Apolo do v15. Alternativa: «Apolo» mantido como o precedente.
+- v66-G-23 | §2: «lha tinha anunciado» («lhes a») para «la leur avait annoncée». Alternativa: «lhes tinha anunciado».
+- v66-G-24 | §4: «maîtres et maîtresses» → «patrões e patroas». Alternativa: «senhores e senhoras».
+- v66-G-25 | As referências bíblicas das notas e da epígrafe não foram conferidas contra um texto bíblico.
+
+### H. Entrega
+
+- Medida: v66: 14 parágrafos; erros 0; avisos 5; os avisos de frases estão examinados na especificação; sem aviso de fórmula.
+- Especificação: v66: especificação com 0 problema(s).
+- Diário: v66: diário com 0 citação(ões) que não estão nos textos.
+- Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 720 # fail 0.
+- Commit: o hash está na tabela do «Fecho do lote v49 a v58», no fim do diário.
+- Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
+- Lote v49 a v58: este sermão está entregue; os seguintes seguem sem interrupção.
+- Entregue para revisão.

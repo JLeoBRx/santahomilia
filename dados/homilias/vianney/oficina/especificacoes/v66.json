@@ -1,0 +1,168 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "paragrafo 1",
+   "frances": "vous n’en êtes pas le maître",
+   "traducao": "nisso não sois o senhor",
+   "nota": "«vós» de coro"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Oh : si nos pères reparaissaient au milieu de nous",
+   "traducao": "Oh! se os nossos pais reaparecessem no meio de nós",
+   "nota": "«Oh :»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "“ Mon ami, nous venons ici pour vous sauver, comme nous nous sommes sauvés nous-mêmes.",
+   "traducao": "“Meu amigo, viemos aqui para te salvar, como nos salvamos a nós mesmos.",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "Eh quoi ! mon Dieu, l’on me croit capable, à mon âge, de dissimuler",
+   "traducao": "Como, meu Deus, crê-se que sou capaz, na minha idade, de dissimular",
+   "nota": "«Como,»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "Quand bien même je pourrais, aujourd’hui, en prostituant mon âme et ma conscience",
+   "traducao": "Ainda que eu pudesse, hoje, prostituindo a minha alma e a minha consciência",
+   "nota": "«prostituindo»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "qui auront rempli leur devoir pascal",
+   "traducao": "que terão cumprido o seu dever pascal",
+   "nota": "«dever pascal»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "l’on vit entrer sur les rangs une mère avec ses sept enfants dans la fleur de l’âge",
+   "traducao": "viu-se entrar na liça uma mãe com os seus sete filhos na flor da idade",
+   "nota": "«na liça»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "à coups de fouets et de nerfs de bœuf",
+   "traducao": "a golpes de chicote e de nervos de boi",
+   "nota": "«nervos de boi»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "“ Que demandez-vous de nous ? Apprenez que nous savons souffrir et mourir",
+   "traducao": "“Que pedes de nós? Fica sabendo que sabemos sofrer e morrer",
+   "nota": "«tu» ao tirano"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "Méchant prince, vous nous faites perdre la vie présente",
+   "traducao": "Mau príncipe, tu nos fazes perder a vida presente",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "quel mépris ne ferions-nous pas de nos corps et de nos plaisirs sensuels ?...",
+   "traducao": "que desprezo não teríamos pelos nossos corpos e pelos nossos prazeres sensuais?...",
+   "nota": "«?...»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "mes frères m’attendent dans le ciel, vous me faites mourir, j’en suis bien content.",
+   "traducao": "meus irmãos esperam-me no céu, tu me fazes morrer, estou bem contente.",
+   "nota": "«meus irmãos»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "“ Sauvez au moins, je vous prie, ce dernier enfant. Il fera votre bonheur et votre consolation",
+   "traducao": "“Salva ao menos, rogo-te, esse último filho. Ele fará a tua felicidade e a tua consolação",
+   "nota": "«tu» ao rei"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "“ Qu’attendez-vous ? Croyez-vous que je vais obéir à vos ordres impies ?",
+   "traducao": "“Que esperas? Crês que vou obedecer às tuas ordens ímpias?",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "O heureux enfants, d’avoir eu une telle mère !",
+   "traducao": "Ó felizes meninos, por terem tido uma tal mãe!",
+   "nota": "«Ó»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "L’on ne l’ait point difficulté de manquer les vêpres",
+   "traducao": "Não se tem dificuldade em faltar às vésperas",
+   "nota": "«l’ait»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "dont la vie n’a été que bonnes couvres",
+   "traducao": "cuja vida não foi senão boas obras",
+   "nota": "«couvres»"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "Je vous citerai celui de saint Côme et de saint Damien[^6].",
+   "traducao": "Citar-vos-ei o de São Cosme e de São Damião[^6].",
+   "nota": "«Cosme»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "des parents qui n’ont que de mauvaises raisons[^7] à la bouche",
+   "traducao": "pais que só têm más razões[^7] na boca",
+   "nota": "«razões»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "le président Lysias dans la ville d’Égée",
+   "traducao": "o presidente Lísias à cidade de Egéia",
+   "nota": "«Lísias», «Egéia»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "“ Vous nous faites souffrir bien faiblement ; si vous avez d’autres supplices, employez-les, car nous ne sentons pas ceux-là.",
+   "traducao": "“Tu nos fazes sofrer bem fracamente; se tens outros suplícios, emprega-os, pois não sentimos esses.",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "leur dit de lui apprendre leurs sortilèges",
+   "traducao": "disse-lhes que lhe ensinassem os seus sortilégios",
+   "nota": "«sortilégios»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "Les empereurs Dioclétien et Maximien",
+   "traducao": "Os imperadores Diocleciano e Maximiano",
+   "nota": "nomes"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "(nous pourrions aussi mériter la couronne du martyre)",
+   "traducao": "(poderíamos também merecer a coroa do martírio)",
+   "nota": "parêntese"
+  },
+  {
+   "bloco": "nota 1 1893",
+   "frances": "La fête des SS. Machabées est solennisée dans le diocèse de Belley",
+   "traducao": "A festa dos SS. Macabeus é solenizada na diocese de Belley",
+   "nota": "«solenizada»"
+  },
+  {
+   "bloco": "nota 7 1883",
+   "frances": "Mauvais propos.",
+   "traducao": "Maus discursos.",
+   "nota": "«Maus discursos»"
+  }
+ ],
+ "exames": {
+  "paragrafo 3: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 33 e o português 31. A diferença de 2 vem de: «Hélas !» (0), «Eh bien !» (0) e «Eh quoi !» (1), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida. Uma frase a mais no francês, além do «Eh quoi !» (que o português junta à frase seguinte): o «Non, non ! ... jamais» de Eleazar, em que a ferramenta conta os pontos depois de «!» como uma frase à parte; o português traz «Não, não!... nunca» numa só.",
+  "paragrafo 4: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 18 e o português 15. A diferença de 3 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 9: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 11 e o português 9. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 6: meus irmãos": "Dos três «meus irmãos» da tradução, dois são o «M.F.» do francês («Ah ! M.F.,» e «Laissons, M.F.») e o terceiro é «mes frères m’attendent dans le ciel» → «meus irmãos esperam-me no céu» (os irmãos do sexto filho): não é a fórmula.",
+  "paragrafo 7: meus irmãos": "O «meus irmãos» da tradução é «mes frères, que votre cruauté a placés sur des trônes de gloire» → «meus irmãos, que a tua crueldade colocou em tronos de glória» (os irmãos do menino): não é a fórmula «M.F.», que não aparece neste parágrafo."
+ }
+}
