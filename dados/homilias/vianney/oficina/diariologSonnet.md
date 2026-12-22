@@ -22157,3 +22157,450 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
 - Lote v49 a v58: este sermão está entregue; os seguintes seguem sem interrupção.
 - Entregue para revisão.
+
+## v84 — Sermão sobre os Deveres dos Pais (ciclo 8)
+
+### A. Ficha
+
+- Sermão v84, tomo 4, ordem 21 no tomo; tarefa 2-17 (o registro é feito pelo revisor, não por mim).
+- Rascunho: `oficina/rascunhos/v84.txt`. Especificação: `oficina/especificacoes/v84.json`.
+- Tamanho (só parágrafos): 24 parágrafos; francês 8102 palavras, português 7122 (razão 0.88). 24 «M.F.» no francês, 24 «meus irmãos» no português.
+- Notas: 14 (de 1893: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14).
+- «mon ami» (e variantes de apóstrofe a um só ouvinte) no francês: 12. Cada ocorrência tem linha de tratamento no log, com o começo e o fim de cada trecho em «tu» e a marca de singular.
+- Parênteses de 1883: 0 «(» no francês, o mesmo número no português (a ferramenta confere por bloco); cada um tem linha no log.
+- Cabeçalho: duas linhas, «SERMÃO» e «SOBRE OS DEVERES DOS PAIS», sem chamada de nota. Epígrafe: latim letra por letra, linha francesa «Pères et mères, élevez vos enfants en les instruisant et en les corrigeant selon le Seigneur.» → «Pais e mães, educai os vossos filhos instruindo-os e corrigindo-os segundo o Senhor.», referência «(Eph., VI, 6.)» → «(Ef 6,6)» como a edição dá (o texto citado está em Ef 6,4; não conferido). Sermão inédito de 1893: as linhas «@original» e «@ressalva» do cabeçalho de metadados são as de portugues/v14.txt, com o número do sermão trocado.
+- Plano do sermão: §1 introdução (os deveres dos pais: instruir, dar bom exemplo, corrigir); I. (§2–§8) instruir os filhos (a oração, o catecismo, o horror do pecado; Santa Branca e São Luís, Tobias, Abraão; a mãe e o filho de cinco anos; os pais sem religião); II. (§9–§19) dar bom exemplo (os maus exemplos, a incoerência dos pais, o menino do Japão, São João e o jovem bandido, a menina do crucifixo); III. (§20–§24) corrigir (os animais antes dos filhos, o filho que jura, o pai que bate, Jó e Santa Mônica, o pai e o filho no inferno, o fim, que a edição deixa cortado).
+- Personagens: São Paulo (§1), Tomás de Vilanova, Santa Teresa, São Bernardo (§2, §5), São Tomás, Santa Branca e São Luís, Tobias (§3), Abraão (§4), a mãe e o menino mártires (§6), o menino do Japão e os pais (§15), São João e o bispo e o jovem (§16), a menina e o pai e o vizinho (§18), São Basílio (§21), Jó e Santa Mônica (§22), Dionísio, o Cartuxo (§23).
+- Particularidades: seis «mon ami» no singular (§3, §12, §20, §22 duas vezes, e um em §3 na fala do rei), dez «mon enfant», dois «ma fille» e oito «mon fils». Cada um abre o «tu» até o «M.F.», um plural marcado, ou o fim da fala. No §12 o «mon ami» abre o «tu» até o fim do parágrafo; no §20 até «M.F.»; no §22 até «Oui, M.F.». Os «vous» a uma só pessoa nas falas de relato (o menino ao pai no §15, o pai à filha e a menina ao homem e à vizinha no §18, o filho ao pai no inferno no §23) passam a «tu». João ao bispo (§16) vai em «tu»; o bispo a João, em «o senhor».
+- Latim no corpo do sermão: nenhum; só na epígrafe e na nota 3. Parênteses de 1883: nenhum (sermão inédito). Notas: 14, todas de 1893; as notas 7, 8, 10 e 12 explicam palavra do texto (a nota 12, «As varreduras.», explica «équevilles», que fica como a edição dá) e vão traduzidas; a nota 9 e a nota 13 são «(Note du Saint)» e vão traduzidas inteiras; a nota 11 traduz «Saint Jean l’Evangéliste» e deixa «RIBADENERIA, au 27 décembre.» em francês, com a grafia da edição.
+- Lições dos ciclos anteriores aplicadas: citações copiadas do arquivo e `verificar-diario` rodado antes da entrega; «antes» literal guardado em cada mudança; «tu» em relato e em «mon ami» (R-L3-01); fórmulas fixas (6.3); pergunta negativa fechada com ponto, em sentido afirmativo (R-L3-03); plural ao auditório; notas de 1883 que explicam uma palavra francesa (a palavra fica no texto); «1Pd».
+
+### B. Log, parágrafo a parágrafo
+
+#### Cabeçalho e epígrafe
+
+- v84-cab-01 | estrutura | FR: «SERMON / SUR LES DEVOIRS DES PARENTS» | PT: «SERMÃO / SOBRE OS DEVERES DOS PAIS» | duas linhas em maiúsculas, como a edição | precedente: ponto de atenção do ciclo 8 (cabeçalhos) | confiança: alta
+- v84-epi-01 | latim | FR: «Patres, educate filios vestros in disciplina et correctione Domini.» | PT: «Patres, educate filios vestros in disciplina et correctione Domini.» | latim letra por letra | precedente: INSTRUCOES 6.8 | confiança: alta
+- v84-epi-02 | vocabulário | FR: «Pères et mères, élevez vos enfants en les instruisant et en les corrigeant selon le Seigneur.» | PT: «Pais e mães, educai os vossos filhos instruindo-os e corrigindo-os segundo o Senhor.» | «élevez» → «educai»; vós ao auditório | precedente: nenhum | confiança: média
+- v84-epi-03 | referência | FR: «(Eph., VI, 6.)» | PT: «(Ef 6,6)» | «Eph.» → «Ef»; romano → arábico; sem ponto final; fica como a edição dá, embora o texto citado esteja em Ef 6,4 | precedente: ponto de atenção do ciclo 8 (epígrafes) | confiança: média
+
+#### §1
+
+- v84-§1-01 | sintaxe | FR: «Si, comme chrétiens, M.F., nous sommes tous obligés» | PT: «Se, como cristãos, meus irmãos, todos somos obrigados» | «M.F.» → «meus irmãos» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v84-§1-02 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (3 no francês, 3 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v84-§1-03 | vocabulário | FR: «les maîtres “ qui n’ont pas soin de leurs domestiques» | PT: «os patrões “que não têm cuidado dos seus criados» | «maîtres» → «patrões»; «domestiques» → «criados» | precedente: grep: «patrões» (v07, v15, v16, v37, v38), «criados» (v44) | confiança: média
+- v84-§1-04 | sintaxe | FR: «je vous laisse à penser, M.F., quels doivent être les soins» | PT: «deixo-vos a pensar, meus irmãos, quais devem ser os cuidados» | «je vous laisse à penser» → «deixo-vos a pensar» | precedente: NÃO achei precedente | confiança: média
+- v84-§1-05 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (1 no francês, 1 no português) | precedente: Escolhas gerais | confiança: alta
+- v84-§1-06 | sintaxe | FR: «si vous êtes si malheureux que de les laisser perdre» | PT: «se fordes tão infelizes que os deixeis perder» | «si malheureux que de» → «tão infelizes que»; futuro do subjuntivo | precedente: nenhum | confiança: média
+- v84-§1-07 | sintaxe | FR: «ne se conduisent que par un amour naturel, s’en acquittent parfaitement» | PT: «só se guiam por um amor natural, desempenham-se disso perfeitamente» | «ne… que» → «só» antes do verbo | precedente: lição 4 do ciclo 8 | confiança: alta
+- v84-§1-08 | sintaxe | FR: «j’aurais plutôt envie de vous dire de ne pas tant leur prodiguer d’affaires» | PT: «eu teria antes vontade de vos dizer que não lhes prodigalizeis tantos afazeres» | «d’affaires» → «afazeres» | precedente: nenhum | confiança: média
+
+#### §2
+
+- v84-§2-01 | sintaxe | FR: «I. – Je dis donc d’abord que les pères doivent instruire» | PT: «I. – Digo, pois, primeiro que os pais devem instruir» | «je dis donc d’abord» → «digo, pois, primeiro» | precedente: nenhum | confiança: média
+- v84-§2-02 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (6 no francês, 6 no português) | precedente: Escolhas gerais | confiança: alta
+- v84-§2-03 | vocabulário | FR: «Nous lisons dans l’Écriture sainte qu’après que le Seigneur eût donné» | PT: «Lemos na Sagrada Escritura que, depois de o Senhor ter dado» | «Écriture sainte» → «Sagrada Escritura» | precedente: grep: «Sagrada Escritura» (v08, v11, v12, v14, v17) | confiança: alta
+- v84-§2-04 | tratamento | FR: «Pères et mères, vous apprendrez tout cela à vos enfants» | PT: «Pais e mães, ensinareis tudo isso aos vossos filhos» | o Senhor ao povo (plural): «vós» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v84-§2-05 | sintaxe | FR: «le matin en vous levant, le soir en vous couchant» | PT: «de manhã ao levantar-vos, à noite ao deitar-vos» | «en vous levant» → «ao levantar-vos» | precedente: nenhum | confiança: média
+- v84-§2-06 | sintaxe | FR: «Pouvez-vous trouver quelque prétexte qui puisse vous en exempter» | PT: «Podeis achar algum pretexto que vos possa isentar disso» | tradução direta | precedente: nenhum | confiança: média
+- v84-§2-07 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v84-§2-08 | nome próprio | FR: «Nous lisons de saint Thomas de Villeneuve que» | PT: «Lemos de São Tomás de Vilanova que» | «Thomas de Villeneuve» → «Tomás de Vilanova» | precedente: NÃO achei precedente | confiança: média
+- v84-§2-09 | fórmula | FR: «leur donner de l’eau bénite, les faire prier le bon Dieu» | PT: «dar-lhes água benta, fazê-los rezar ao bom Deus» | «le bon Dieu» → «o bom Deus»; «prier» → «rezar» | precedente: grep: «água benta» (v05, v26, v30, v46, v50) | confiança: alta
+- v84-§2-10 | erro da edição | FR: «un grand res-pect pour la présence» | PT: «um grande respeito pela presença» | quebra de linha da edição desfeita | precedente: sentido | confiança: alta
+- v84-§2-11 | vocabulário | FR: «dire leur Benedicite et leur action de grâce, leur Angelus» | PT: «dizer o seu Benedicite e a sua ação de graças, o seu Ângelus» | «Benedicite» fica; «Angelus» → «Ângelus»; «action de grâce» → «ação de graças» | precedente: grep: «Benedicite», «Ângelus», «ações de graças» (v26) | confiança: alta
+
+#### §3
+
+- v84-§3-01 | vocabulário | FR: «vous contenter de leur apprendre le Notre Père, il leur faut apprendre le Salut Marie, le Crois en Dieu, le Confesse à Dieu» | PT: «contentar-vos em ensinar-lhes o Pai-Nosso; é preciso ensinar-lhes a Ave-Maria, o Creio em Deus, o Confesso a Deus» | «Notre Père» → «Pai-Nosso»; «Salut Marie» → «Ave-Maria»; «Crois en Dieu» → «Creio em Deus»; «Confesse à Dieu» → «Confesso a Deus» | precedente: grep: v26, v48 (Pai-Nosso, Ave-Maria, Creio em Deus, Confesso a Deus) | confiança: alta
+- v84-§3-02 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (3 no francês, 3 no português) | precedente: Escolhas gerais | confiança: alta
+- v84-§3-03 | fórmula | FR: «Hélas ! M.F., il y a des enfants qui ont neuf et dix ans» | PT: «Ai, meus irmãos, há crianças de nove e dez anos» | «Hélas !» → «Ai,» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v84-§3-04 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v84-§3-05 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v84-§3-06 | sintaxe | FR: «quel jugement peut-on porter de vous, sinon que vous avez moins de soin» | PT: «que juízo se pode fazer de vós, senão que tendes menos cuidado» | «peut-on» → «se pode» | precedente: lição do ciclo 7 | confiança: média
+- v84-§3-07 | vocabulário | FR: «que vous n’avez soin de vos bêtes que vous tenez dans vos écuries» | PT: «do que tendes dos vossos animais que mantendes nas vossas estrebarias» | «bêtes» → «animais»; «écuries» → «estrebarias» | precedente: grep: «estrebaria» (v05 e outros) | confiança: média
+- v84-§3-08 | nome próprio | FR: «Saint Thomas nous dit que, dès qu’un enfant a l’âge de raison» | PT: «São Tomás nos diz que, logo que uma criança tem a idade da razão» | «Saint Thomas» → «São Tomás» | precedente: grep: «São Tomás» (v46 e outros) | confiança: alta
+- v84-§3-09 | vocabulário | FR: «il est mort pour nous sur une croix le Vendredi saint» | PT: «morreu por nós numa cruz na Sexta-feira Santa» | «Vendredi saint» → «Sexta-feira Santa» | precedente: grep: «Sexta-feira Santa» (v68) | confiança: alta
+- v84-§3-10 | vocabulário | FR: «le jour de la Pentecôte» | PT: «no dia de Pentecostes» | «Pentecôte» → «Pentecostes» | precedente: grep: «Pentecostes» (v09, v23, v30, v35, v48) | confiança: alta
+- v84-§3-11 | sintaxe | FR: «autant que l’on peut, combien le bon Dieu punit en enfer» | PT: «tanto quanto podemos, quanto o bom Deus castiga no inferno» | «l’on peut» → 1ª plural | precedente: lição do ciclo 7 | confiança: média
+- v84-§3-12 | nome próprio | FR: «sainte Blanche envers son fils saint Louis» | PT: «Santa Branca para com o seu filho São Luís» | «sainte Blanche» → «Santa Branca»; «saint Louis» → «São Luís» | precedente: grep: «Santa Branca» (v54), «São Luís» (v26, v29, v34) | confiança: alta
+- v84-§3-13 | sintaxe | FR: «l’on croit qu’il n’ait jamais commis un péché mortel» | PT: «cremos que ele jamais cometeu um pecado mortal» | «l’on croit» → 1ª plural | precedente: lição do ciclo 7 | confiança: média
+- v84-§3-14 | tratamento | FR: «Le roi lui dit : “ Mon ami, vous n’avez jamais compris» | PT: «O rei lhe disse: “Meu amigo, nunca compreendeste» | «mon ami» abre o «tu» (o rei ao oficial) | precedente: lição 1 do ciclo 8 | confiança: alta
+- v84-§3-15 | tratamento | FR: «“ Mon fils, prenez bien garde de ne jamais commettre un péché. ”» | PT: «“Meu filho, toma cuidado de jamais cometer um pecado.”» | Tobias ao filho: «mon fils» abre o «tu» | precedente: lição 1 do ciclo 8 | confiança: alta
+- v84-§3-16 | erro da edição | FR: «et lui dit. : “ Mon fils, je vous laisse votre mère» | PT: «e disse-lhe: “Meu filho, deixo-te a tua mãe» | ponto antes dos dois-pontos da edição lido como dois-pontos; o «tu» continua | precedente: sentido | confiança: média
+- v84-§3-17 | sintaxe | FR: «Il vaudrait mieux, mon fils, mourir que d’offenser le bon Dieu[^5].» | PT: «Valeria mais, meu filho, morrer do que ofender o bom Deus[^5].» | chamada da nota 5 antes das aspas finais, como a edição | precedente: nenhum | confiança: alta
+
+#### §4
+
+- v84-§4-01 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v84-§4-02 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (1 no francês, 1 no português) | precedente: Escolhas gerais | confiança: alta
+- v84-§4-03 | vocabulário | FR: «quand il voulut perdre Sodome et Gomorrhe par le feu du ciel» | PT: «quando quis destruir Sodoma e Gomorra pelo fogo do céu» | «Sodome et Gomorrhe» → «Sodoma e Gomorra»; «perdre» → «destruir» | precedente: grep: «Sodoma» (v05, v26, v31, v58, v70) | confiança: alta
+
+#### §5
+
+- v84-§5-01 | fórmula | FR: «Oh ! combien le bon Dieu aime les pères et mères» | PT: «Oh! quanto o bom Deus ama os pais e as mães» | tradução direta | precedente: nenhum | confiança: alta
+- v84-§5-02 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (2 no francês, 2 no português) | precedente: Escolhas gerais | confiança: alta
+- v84-§5-03 | nome próprio | FR: «Ecoutez ce que nous dit sainte Thérèse» | PT: «Ouvi o que nos diz Santa Teresa» | «sainte Thérèse» → «Santa Teresa» | precedente: grep: «Santa Teresa» (v24, v25, v35, v39, v40) | confiança: alta
+- v84-§5-04 | erro da edição | FR: «ils avaient si bien instruit leurs enfants qu’ils firent[^7] tous des saints» | PT: «tinham instruído tão bem os seus filhos que se fizeram[^7] todos santos» | a nota 7 («Devinrent.») explica «firent»; traduzido «se fizeram» | precedente: ponto de atenção 6 do ciclo 8 | confiança: média
+
+#### §6
+
+- v84-§6-01 | sintaxe | FR: «une mère avait un petit enfant qui n’avait que cinq ans» | PT: «uma mãe tinha um menino que só tinha cinco anos» | «ne… que» → «só» antes do verbo | precedente: lição 4 do ciclo 8 | confiança: alta
+- v84-§6-02 | tratamento | FR: «“ Ah ! mon fils, si vous avez le bonheur de bien aimer le bon Dieu» | PT: «“Ah! meu filho, se tens a felicidade de amar bem o bom Deus» | a mãe ao filho: «mon fils» abre o «tu» | precedente: lição 1 do ciclo 8 | confiança: alta
+- v84-§6-03 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (2 no francês, 2 no português) | precedente: Escolhas gerais | confiança: alta
+- v84-§6-04 | erro da edição | FR: «vous irez en enfer. Elle le menait» | PT: «irás para o inferno. Levava-o» | a aspa aberta antes de «Ah ! mon fils» não se fecha na edição; mantida como a edição dá | precedente: sentido | confiança: média
+- v84-§6-05 | sintaxe | FR: «l’on dit[^8] à l’enfant ce qu’il était» | PT: «disseram[^8] ao menino o que era» | a nota 8 («L’on demanda.») explica «l’on dit»; «l’on dit» → 3ª plural | precedente: ponto de atenção 6 do ciclo 8 | confiança: média
+- v84-§6-06 | sintaxe | FR: «On le menace, on le fait jeûner, on le fouette» | PT: «Ameaçam-no, fazem-no jejuar, açoitam-no» | «on» → 3ª plural | precedente: lição do ciclo 7 | confiança: média
+- v84-§6-07 | vocabulário | FR: «on le mena sur l’échafaud avec sa mère» | PT: «levaram-no ao cadafalso com a mãe» | «échafaud» → «cadafalso» | precedente: grep: «cadafalso» (v10, v14, v15, v28, v40) | confiança: alta
+- v84-§6-08 | tratamento | FR: «“ Courage, mon cher enfant, courage : il nous faut mourir chrétiens ”» | PT: «“Coragem, meu querido filho, coragem: temos de morrer cristãos”» | «mon cher enfant» → «meu querido filho» (menino) | precedente: lição 1 do ciclo 8 | confiança: média
+- v84-§6-09 | fórmula | FR: «“ Hélas ! ma mère, que j’ai donc soif ! Courage, mon enfant, vous irez boire en paradis. ”» | PT: «“Ai, minha mãe, que sede tenho! Coragem, meu filho, irás beber no paraíso.”» | «Hélas !» → «Ai,»; «mon enfant» abre o «tu» | precedente: lição 1 do ciclo 8 | confiança: alta
+- v84-§6-10 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v84-§6-11 | vocabulário | FR: «tendit le cou au bourreau qui lui coupa la tête» | PT: «estendeu o pescoço ao carrasco, que lhe cortou a cabeça» | «bourreau» → «carrasco» | precedente: lição do ciclo 3 (R-L3-02) | confiança: alta
+- v84-§6-12 | tratamento | FR: «“ Faites-moi tout ce que vous voudrez, puisque mon enfant est en paradis ”» | PT: «“Fazei-me tudo o que quiserdes, pois o meu filho está no paraíso”» | a mãe aos carrascos (plural): «vós» | precedente: INSTRUCOES 6.2 | confiança: média
+
+#### §7
+
+- v84-§7-01 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v84-§7-02 | fórmula | FR: «Hélas ! mon Dieu, nous ne voyons plus à présent» | PT: «Ai, meu Deus, já não vemos agora» | «Hélas !» → «Ai,» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v84-§7-03 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v84-§7-04 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (2 no francês, 2 no português) | precedente: Escolhas gerais | confiança: alta
+- v84-§7-05 | sintaxe | FR: «Savez-vous la pensée que j’ai quand vous m’apportez un enfant pour le baptiser ?» | PT: «Sabeis o pensamento que tenho quando me trazeis uma criança para batizar?» | tradução direta | precedente: nenhum | confiança: média
+- v84-§7-06 | tratamento | FR: «“ Ah ! pauvre enfant, si le bon Dieu te faisait la grâce» | PT: «“Ah! pobre criança, se o bom Deus te fizesse a graça» | o francês já traz «tu» | precedente: nenhum | confiança: alta
+- v84-§7-07 | sintaxe | FR: «seront peut-être les premiers à te précipiter dans le péché» | PT: «talvez sejam os primeiros a precipitar-te no pecado» | «peut-être» → «talvez» + subjuntivo | precedente: lição 3 do ciclo 8 | confiança: alta
+- v84-§7-08 | erro da edição | FR: «par leurs conseils pernicieux et leurs mauvais exemples.» | PT: «com os seus conselhos perniciosos e os seus maus exemplos.» | a aspa aberta antes de «Ah ! pauvre enfant» não se fecha na edição; mantida como a edição dá | precedente: sentido | confiança: média
+
+#### §8
+
+- v84-§8-01 | fórmula | FR: «Hélas ! mon Dieu, que peut-on bien penser des enfants» | PT: «Ai, meu Deus, que podemos pensar dos filhos» | «Hélas !» → «Ai,»; «peut-on» → 1ª plural | precedente: lição do ciclo 7 | confiança: alta
+- v84-§8-02 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v84-§8-03 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v84-§8-04 | vocabulário | FR: «qui mangeront de la viande les jours défendus» | PT: «que comerão carne nos dias proibidos» | «manger de la viande les jours défendus» → «comer carne nos dias proibidos» | precedente: grep: «comer carne» (v11, v15, v22) | confiança: alta
+- v84-§8-05 | sintaxe | FR: «qui n’ont que de mauvaises raisons à la bouche» | PT: «que só têm más razões na boca» | «n’ont que» → «só têm» | precedente: lição 4 do ciclo 8 | confiança: alta
+- v84-§8-06 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (1 no francês, 1 no português) | precedente: Escolhas gerais | confiança: alta
+- v84-§8-07 | fórmula | FR: «Hélas ! que peuvent devenir les enfants dans une telle école ?» | PT: «Ai, que podem vir a ser os filhos numa tal escola?» | «Hélas !» → «Ai,» | precedente: INSTRUCOES 6.3 | confiança: alta
+
+#### §9
+
+- v84-§9-01 | sintaxe | FR: «II. – Nous disons, M.F., que le second devoir des parents» | PT: «II. – Dizemos, meus irmãos, que o segundo dever dos pais» | «M.F.» → «meus irmãos» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v84-§9-02 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (2 no francês, 2 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+
+#### §10
+
+- v84-§10-01 | fórmula | FR: «Hélas ! pauvres enfants ! si vous êtes obligés de suivre» | PT: «Ai, pobres filhos! se estais obrigados a seguir» | «Hélas !» → «Ai,» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v84-§10-02 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v84-§10-03 | erro da edição | FR: «II faudra nécessairement vous damner.» | PT: «Será necessário que vos condeneis.» | «II» lido «Il» | precedente: sentido | confiança: alta
+- v84-§10-04 | tratamento | FR: «– Mais, me direz-vous, nous ne leur donnons pas mauvais exemple.» | PT: «– Mas, dir-me-eis, não lhes damos mau exemplo.» | «me direz-vous» → «dir-me-eis» | precedente: precedente: lição do ciclo 7 | confiança: alta
+- v84-§10-05 | tratamento | FR: «Dites-moi, mon père, vous ne faites point de pâques» | PT: «Dizei-me, meu pai, não fazeis a Páscoa» | «mon père» (vocativo a um pai de família) não abre o «tu»; «vós» ao auditório | precedente: INSTRUCOES 6.2 | confiança: média
+- v84-§10-06 | erro da edição | FR: «vous seriez-damné.» | PT: «seríeis condenado.» | hífen da edição retirado | precedente: sentido | confiança: alta
+- v84-§10-07 | fórmula | FR: «Eh bien ! dites-moi, si vous voulez que vos enfants suivent» | PT: «Pois bem, dizei-me, se quereis que os vossos filhos sigam» | «Eh bien !» → «Pois bem,» | precedente: lição do ciclo 3 (R-L3-02) | confiança: alta
+- v84-§10-08 | interjeição | FR: «Eh bien !» | PT: «Pois bem,» | «Eh bien !» → «Pois bem,», juntado à frase seguinte (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v84-§10-09 | vocabulário | FR: «vous faites gras les jours défendus» | PT: «comeis carne nos dias proibidos» | «faire gras» → «comer carne» | precedente: grep: «comer carne» (v11, v15, v22) | confiança: alta
+- v84-§10-10 | vocabulário | FR: «comme un cheval sur son fumier» | PT: «como um cavalo sobre o seu monturo» | «fumier» → «monturo» | precedente: grep: «monturo» (v14, v25, v33, v44, v54) | confiança: alta
+
+#### §11
+
+- v84-§11-01 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (2 no francês, 2 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v84-§11-02 | sintaxe | FR: «– Mais, me direz-vous peut-être, quand je les entends dire» | PT: «– Mas, talvez me digais, quando os ouço dizer» | «peut-être» → «talvez» + subjuntivo | precedente: lição 3 do ciclo 8 | confiança: alta
+- v84-§11-03 | tratamento | FR: «Mon père, commencez à vous corriger, ensuite vous nous direz de nous corriger.» | PT: «Meu pai, começa por te corrigir, depois nos dirás que nos corrijamos.» | o filho ao pai (uma só pessoa, relato): «tu» | precedente: lição 1 do ciclo 8 | confiança: média
+- v84-§11-04 | erro da edição | FR: «Hélas ! pauvre mère aveugle !… .» | PT: «Ai, pobre mãe cega!…» | ponto solto depois das reticências da edição | precedente: sentido | confiança: média
+- v84-§11-05 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v84-§11-06 | vocabulário | FR: «que vos coups et votre bâton ne servent pas de grand’chose» | PT: «que os vossos golpes e o vosso bastão não servem de grande coisa» | «grand’chose» → «grande coisa» | precedente: nenhum | confiança: média
+- v84-§11-07 | fórmula | FR: «Il est rapporté dans l’histoire qu’il y avait une mère» | PT: «Conta-se na história que havia uma mãe» | «Il est rapporté» → «Conta-se» | precedente: lição do ciclo 3 (R-L3-02) | confiança: alta
+- v84-§11-08 | sintaxe | FR: «son père se trouvant de passer[^10], il se lève» | PT: «encontrando-se o pai de passagem[^10], levanta-se» | a nota 10 («Venant à passer.») explica; o texto traduz «se trouvant de passer» | precedente: ponto de atenção 6 do ciclo 8 | confiança: média
+- v84-§11-09 | tratamento | FR: «“ N’est-ce pas, mon père, quand je serai grand comme toi, je ne ferai point de prière ?”» | PT: «“Não é verdade, meu pai, que, quando eu for grande como tu, não farei oração?”» | o menino ao pai: o francês já traz «toi» | precedente: nenhum | confiança: alta
+
+#### §12
+
+- v84-§12-01 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (1 no francês, 1 no português) | precedente: Escolhas gerais | confiança: alta
+- v84-§12-02 | tratamento | FR: «mais vous comprenez-vous vous-même en le grondant de ce qu’il jure ? Vous jurez vous-même.» | PT: «mas compreendeis-vos vós mesmo ao repreendê-lo por jurar? Jurais vós mesmo.» | «vous-même» singular mantido em «vós mesmo»: sem apóstrofe da lista | precedente: lição 1 do ciclo 8 | confiança: média
+- v84-§12-03 | vocabulário | FR: «Certainement que vous parlez comme un bon père» | PT: «Certamente falais como um bom pai» | tradução direta | precedente: nenhum | confiança: média
+- v84-§12-04 | tratamento | FR: «N’est-ce pas, mon ami, que vous avez bonne grâce de parler ainsi à votre enfant ?» | PT: «Não é verdade, meu amigo, que tens boa graça em falar assim ao teu filho?» | «mon ami» abre o «tu» até o fim do parágrafo | precedente: lição 1 do ciclo 8 | confiança: alta
+- v84-§12-05 | tratamento | FR: «Dites-moi, mon père, aurez-vous la force de dire à votre fils» | PT: «Dize-me, meu pai, terás a força de dizer ao teu filho» | o «tu» de «mon ami» continua | precedente: lição 1 do ciclo 8 | confiança: alta
+- v84-§12-06 | vocabulário | FR: «il ne faut pas fréquenter le cabaret, ni s’enivrer : c’est un gros péché» | PT: «não se deve frequentar a taberna, nem embriagar-se: é um pecado grave» | «cabaret» → «taberna»; «gros péché» → «pecado grave» | precedente: lição do ciclo 3 (R-L3-02) | confiança: alta
+- v84-§12-07 | sintaxe | FR: «tandis qu’il n’y a peut-être pas encore huit jours» | PT: «quando talvez ainda não faça oito dias» | «peut-être» → «talvez» + subjuntivo | precedente: lição 3 do ciclo 8 | confiança: alta
+- v84-§12-08 | sintaxe | FR: «dira peut-être ce bon père» | PT: «talvez diga esse bom pai» | «peut-être» → «talvez» + subjuntivo | precedente: lição 3 do ciclo 8 | confiança: alta
+
+#### §13
+
+- v84-§13-01 | sintaxe | FR: «L’on dit aussi que les paroles peuvent persuader» | PT: «Dizem também que as palavras podem persuadir» | «l’on dit» → 3ª plural | precedente: lição do ciclo 7 | confiança: média
+- v84-§13-02 | sintaxe | FR: «vouloir reprendre dans les autres ce que l’on fait soi-même» | PT: «querer repreender nos outros o que nós mesmos fazemos» | «l’on fait soi-même» → «nós mesmos fazemos» | precedente: lição do ciclo 7 | confiança: média
+- v84-§13-03 | tratamento | FR: «Voyez une mère qui dira à sa fille : “ Ma fille, il ne faut mépriser personne, aime tout le monde. ”» | PT: «Vede uma mãe que dirá à sua filha: “Minha filha, não se deve desprezar ninguém, ama todos.”» | «ma fille» abre o «tu» (o francês já traz «aime») | precedente: lição 1 do ciclo 8 | confiança: alta
+- v84-§13-04 | tratamento | FR: «Mais vous n’y pensez pas, mère» | PT: «Mas não pensais nisso, mãe» | o pregador à mãe: «mère» não abre o «tu» | precedente: INSTRUCOES 6.2 | confiança: média
+
+#### §14
+
+- v84-§14-01 | vocabulário | FR: «qu’ils sont jureurs, opiniâtres, vindicatifs, ivrognes, libertins» | PT: «de que são juradores, obstinados, vingativos, bêbados, libertinos» | «jureurs» → «juradores»; «libertins» → «libertinos» | precedente: grep: «libertinos» (v07, v14, v22, v24, v33); «juradores» NÃO achei precedente | confiança: média
+- v84-§14-02 | erro da edição | FR: «qu’ils suivent le che-min que vous leur avez tracé» | PT: «que seguem o caminho que lhes traçastes» | quebra de linha da edição desfeita | precedente: sentido | confiança: alta
+- v84-§14-03 | sintaxe | FR: «Quoique vous pensiez peut-être que cela n’est pas» | PT: «Embora talvez penseis que isso não seja assim» | «peut-être» → «talvez» + subjuntivo | precedente: lição 3 do ciclo 8 | confiança: alta
+- v84-§14-04 | sintaxe | FR: «cela ne doit être attribué qu’aux parents» | PT: «isso só deve ser atribuído aos pais» | «ne… que» → «só» antes do verbo | precedente: lição 4 do ciclo 8 | confiança: alta
+- v84-§14-05 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (1 no francês, 1 no português) | precedente: Escolhas gerais | confiança: alta
+
+#### §15
+
+- v84-§15-01 | erro da edição | FR: «II est rapporté dans l’histoire qu’il y avait, dans le Japon» | PT: «Conta-se na história que havia, no Japão» | «II» lido «Il»; «Il est rapporté» → «Conta-se» | precedente: grep: «Japão» (v45, v46) | confiança: alta
+- v84-§15-02 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (4 no francês, 4 no português) | precedente: Escolhas gerais | confiança: alta
+- v84-§15-03 | sintaxe | FR: «Peut-être qu’il va renoncer sa religion» | PT: «Talvez renuncie à sua religião» | «peut-être» → «talvez» + subjuntivo | precedente: lição 3 do ciclo 8 | confiança: alta
+- v84-§15-04 | tratamento | FR: «“ Mon père, lui répond l’enfant, pour vous faire voir que j’espère d’avoir la force de souffrir aussi bien que vous» | PT: «“Meu pai, responde-lhe o menino, para te mostrar que espero ter a força de sofrer tão bem como tu» | o menino ao pai (relato, uma só pessoa): «tu» | precedente: lição 1 do ciclo 8 | confiança: média
+- v84-§15-05 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (2 no francês, 2 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v84-§15-06 | sintaxe | FR: «cela ne vient que de votre faute seule» | PT: «isso só vem da vossa falta» | «ne… que» → «só»; «seule» omitido (pleonasmo com «só») | precedente: lição 4 do ciclo 8 | confiança: média
+
+#### §16
+
+- v84-§16-01 | nome próprio | FR: «saint Jean[^11], étant dans une ville» | PT: «São João[^11], estando numa cidade» | «saint Jean» → «São João» (nota 11: Evangelista) | precedente: grep: «São João» (v68, v72) | confiança: alta
+- v84-§16-02 | tratamento | FR: «“ Je vous recommande bien fort ce jeune homme, je vous le donne en présence de Jésus-Christ» | PT: «“Recomendo-te muito este jovem, entrego-to em presença de Jesus Cristo» | João ao bispo (relato, uma só pessoa): «tu» | precedente: lição 1 do ciclo 8 | confiança: média
+- v84-§16-03 | erro da edição | FR: «comme un dépôt. L’évêque lui promit» | PT: «como um depósito. O bispo prometeu-lhe» | a aspa aberta antes de «Je vous recommande» não se fecha na edição; mantida como a edição dá | precedente: sentido | confiança: média
+- v84-§16-04 | sintaxe | FR: «Mais de peu à peu, il le négligea» | PT: «Mas aos poucos o negligenciou» | «de peu à peu» → «aos poucos» | precedente: nenhum | confiança: média
+- v84-§16-05 | tratamento | FR: «il lui dit : “ Ce jeune homme que je vous ai laissé lorsque je partis, qu’en avez-vous fait ?» | PT: «disse-lhe: “Esse jovem que te deixei quando parti, que fizeste dele?» | João ao bispo: «tu» | precedente: lição 1 do ciclo 8 | confiança: média
+- v84-§16-06 | tratamento | FR: «pour tout vous dire, il est un voleur» | PT: «para lhe dizer tudo, é um ladrão» | o bispo a João: «o senhor» (o bispo a quem João fala) | precedente: INSTRUCOES 6.2 | confiança: média
+- v84-§16-07 | tratamento | FR: «j’ai laissé en votre personne un fidèle gardien de l’âme de votre frère» | PT: «deixei na tua pessoa um fiel guarda da alma do teu irmão» | João ao bispo: «tu» | precedente: lição 1 do ciclo 8 | confiança: média
+- v84-§16-08 | tratamento | FR: «“ Montrez-moi, leur dit-il, à votre capitaine. ”» | PT: «“Levai-me, disse-lhes, ao vosso capitão.”» | João às sentinelas (plural): «vós» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v84-§16-09 | tratamento | FR: «“ Mon fils, pourquoi fuyez-vous votre père, un homme vieux et sans armes ?» | PT: «“Meu filho, por que foges de teu pai, um homem velho e sem armas?» | João ao jovem: «mon fils» abre o «tu» até o fim da fala | precedente: lição 1 do ciclo 8 | confiança: alta
+- v84-§16-10 | tratamento | FR: «comme je la souffrirai pour vous tous ensemble» | PT: «como a sofrerei por todos vós juntos» | «vous tous ensemble» (plural marcado): «todos vós» | precedente: lição 1 do ciclo 8 | confiança: média
+
+#### §17
+
+- v84-§17-01 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (2 no francês, 2 no português) | precedente: Escolhas gerais | confiança: alta
+- v84-§17-02 | tratamento | FR: «Allez, malheureux, le bon Dieu vous attend» | PT: «Ide, infelizes, o bom Deus vos espera» | o pregador ao auditório: «vós» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v84-§17-03 | sintaxe | FR: «que leur perte ne vient que de vous» | PT: «que a perda deles só vem de vós» | «ne… que» → «só» | precedente: lição 4 do ciclo 8 | confiança: alta
+
+#### §18
+
+- v84-§18-01 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v84-§18-02 | erro da edição | FR: «il fallait plutôt, commencer à vous faire comprendre» | PT: «era preciso antes começar por fazer-vos compreender» | vírgula entre «plutôt» e «commencer» retirada (6.4) | precedente: INSTRUCOES 6.4 | confiança: alta
+- v84-§18-03 | erro da edição | FR: «de l’âme de vos enfants Comment, en effet» | PT: «da alma dos vossos filhos. Como, com efeito» | falta o ponto na edição: acrescentado pelo sentido | precedente: sentido | confiança: alta
+- v84-§18-04 | sintaxe | FR: «pour vous mêmes» | PT: «por vós mesmos» | «vous mêmes» (sem hífen na edição) lido «vous-mêmes» | precedente: sentido | confiança: alta
+- v84-§18-05 | vocabulário | FR: «Si vos enfants vous voyaient travailler avec empressement à leur salut» | PT: «Se os vossos filhos vos vissem trabalhar com empenho pela sua salvação» | «empressement» → «empenho» | precedente: lição 3 do ciclo 8 | confiança: alta
+- v84-§18-06 | vocabulário | FR: «font comme les charlatans qui veulent faire croire» | PT: «fazem como os charlatões que querem fazer crer» | «charlatans» → «charlatões» | precedente: grep: «charlatão» (v10) | confiança: média
+- v84-§18-07 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (2 no francês, 2 no português) | precedente: Escolhas gerais | confiança: alta
+- v84-§18-08 | sintaxe | FR: «Qu’il serait beau, nous dit un Père de l’Eglise» | PT: «Que belo seria, nos diz um Padre da Igreja» | «Père de l’Eglise» → «Padre da Igreja» | precedente: grep: «Padre da Igreja» (v38, v68) | confiança: alta
+- v84-§18-09 | interjeição | FR: «hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v84-§18-10 | tratamento | FR: «“ Mon père, qu’est-ce que c’est que cela ? ” – “Mon enfant, lui dit son père, c’est un crucifix. ”» | PT: «“Meu pai, que é isto?” – “Minha filha, disse-lhe o pai, é um crucifixo.”» | «mon enfant» ao menina: «minha filha»; abre o «tu» | precedente: lição 1 do ciclo 8 | confiança: alta
+- v84-§18-11 | tratamento | FR: «Je vous l’ai bien appris : vous l’avez donc déjà oublié ?» | PT: «Eu to ensinei bem: já o esqueceste?» | o pai à filha: o «tu» continua | precedente: lição 1 do ciclo 8 | confiança: alta
+- v84-§18-12 | interjeição | FR: «Eh bien !» | PT: «Pois bem,» | «Eh bien !» → «Pois bem,», juntado à frase seguinte (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v84-§18-13 | interjeição | FR: «Eh bien !» | PT: «Pois bem,» | «Eh bien !» → «Pois bem,», juntado à frase seguinte (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v84-§18-14 | interjeição | FR: «Eh bien !» | PT: «Pois bem,» | «Eh bien !» → «Pois bem,», juntado à frase seguinte (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v84-§18-15 | erro da edição | FR: «que veut dire la représentation de Jésus--Christ crucifié» | PT: «que quer dizer a representação de Jesus Cristo crucificado» | hífen duplo da edição retirado | precedente: sentido | confiança: alta
+- v84-§18-16 | vocabulário | FR: «Les juifs l’ont traité cruellement» | PT: «Os judeus trataram-no cruelmente» | «juifs» → «judeus» | precedente: grep: «judeus» (v21) | confiança: alta
+- v84-§18-17 | tratamento | FR: «– “ Hélas ! mon enfant, ce sont nos péchés et ceux de tout le monde» | PT: «– “Ai, minha filha, são os nossos pecados e os de todo o mundo» | «Hélas !» → «Ai,» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v84-§18-18 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v84-§18-19 | sintaxe | FR: «à chaudes larmes» | PT: «a lágrimas quentes» | «à chaudes larmes» → «a lágrimas quentes» | precedente: nenhum | confiança: média
+- v84-§18-20 | tratamento | FR: «“ Ah ! mon père, en grâce, donne-moi ce crucifix. ”» | PT: «“Ah! meu pai, por piedade, dá-me este crucifixo.”» | «en grâce» → «por piedade»; o francês já traz «tu» | precedente: lição do ciclo 3 (R-L3-02) | confiança: alta
+- v84-§18-21 | tratamento | FR: «“ Ah ! mon Dieu, s’écrie cette pauvre enfant, c’est donc moi qui vous ai tant fait souffrir !» | PT: «“Ah! meu Deus, exclama essa pobre criança, sou eu, pois, que tanto vos fiz sofrer!» | a menina a Deus: «vós» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v84-§18-22 | sintaxe | FR: «Mon Dieu, pardonnez-moi, s’il vous plaît.» | PT: «Meu Deus, perdoai-me, por favor.» | «s’il vous plaît» → «por favor» | precedente: nenhum | confiança: média
+- v84-§18-23 | interjeição | FR: «eh bien !» | PT: «Pois bem,» | «Eh bien !» → «Pois bem,», juntado à frase seguinte (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v84-§18-24 | sintaxe | FR: «Pour lui montrer que je ne lui veux point de mal, je voudrais avoir l’occasion» | PT: «Para lhe mostrar que não lhe quero mal nenhum, quisera ter ocasião» | «je voudrais» → «quisera» | precedente: grep: «quisera» (v14, v19, v20) | confiança: média
+- v84-§18-25 | erro da edição | FR: «je voudrais avoir l’occasion de lui rendre quelque service : en effet, au bout de quelque temps» | PT: «quisera ter ocasião de lhe prestar algum serviço: com efeito, ao cabo de algum tempo» | a aspa aberta antes de «Mon Dieu, lorsque vous étiez» não se fecha na edição; mantida como a edição dá | precedente: sentido | confiança: média
+- v84-§18-26 | tratamento | FR: «“ Tenez, lui dit-elle, voilà ce que je vous apporte : je n’ai pas dit à mon père ce que vous m’aviez fait, crainte de... ”» | PT: «“Toma, disse-lhe ela, eis o que te trago: não disse ao meu pai o que me tinhas feito, receando...”» | a menina ao homem (uma só pessoa, relato): «tu» | precedente: lição 1 do ciclo 8 | confiança: média
+- v84-§18-27 | tratamento | FR: «“ Ma chère voisine, vous n’avez donc point de crucifix dans votre maison ? ”» | PT: «“Minha cara vizinha, não tens, pois, crucifixo na tua casa?”» | a menina à vizinha (uma só pessoa, relato): «tu» | precedente: lição 1 do ciclo 8 | confiança: média
+
+#### §19
+
+- v84-§19-01 | fórmula | FR: «Eh bien ! qui lui procura cette grâce ?» | PT: «Pois bem, quem lhe proporcionou essa graça?» | «Eh bien !» → «Pois bem,» | precedente: lição do ciclo 3 (R-L3-02) | confiança: alta
+- v84-§19-02 | interjeição | FR: «Eh bien !» | PT: «Pois bem,» | «Eh bien !» → «Pois bem,», juntado à frase seguinte (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v84-§19-03 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v84-§19-04 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v84-§19-05 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v84-§19-06 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (2 no francês, 2 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v84-§19-07 | sintaxe | FR: «Hélas ! peut-être d’autres qui n’ont point de crucifix» | PT: «Ai, talvez haja outros que não têm crucifixo» | «peut-être» → «talvez» + subjuntivo (elipse da edição completada: «haja») | precedente: lição 3 do ciclo 8 | confiança: média
+- v84-§19-08 | sintaxe | FR: «ils sont ensevelis dans la poussière ou dans les araignées» | PT: «está sepultado no pó ou nas teias de aranha» | «les araignées» → «as teias de aranha»; concordância pelo singular «crucifixo» | precedente: nenhum | confiança: média
+- v84-§19-09 | sintaxe | FR: «mais ils ne font point de cas de laisser l’image» | PT: «mas não fazem caso de deixar a imagem» | tradução direta | precedente: nenhum | confiança: média
+- v84-§19-10 | vocabulário | FR: «parmi les équevilles[^12]» | PT: «entre as equevilas[^12]» | «équevilles» (dialetal) fica transliterado; a nota 12 («Les balayures.») o explica | precedente: NÃO achei precedente | confiança: média
+- v84-§19-11 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (1 no francês, 1 no português) | precedente: Escolhas gerais | confiança: alta
+
+#### §20
+
+- v84-§20-01 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (3 no francês, 3 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v84-§20-02 | fórmula | FR: «Hélas ! si j’osais, je vous dirais qu’il y a des parents» | PT: «Ai, se eu ousasse, diria que há pais» | «Hélas !» → «Ai,» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v84-§20-03 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v84-§20-04 | vocabulário | FR: «que de les laisser à l’écurie pour faire venir vos enfants à l’église» | PT: «a deixá-los na estrebaria para mandar vir os vossos filhos à igreja» | «écurie» → «estrebaria» | precedente: grep: «estrebaria» (v05 e outros) | confiança: média
+- v84-§20-05 | tratamento | FR: «– Mais vous ne raisonnez pas bien, mon ami, il faut dire que vous aimez mieux» | PT: «– Mas não raciocinas bem, meu amigo, é preciso dizer que preferes» | «mon ami» abre o «tu» até o «M.F.» seguinte | precedente: lição 1 do ciclo 8 | confiança: alta
+- v84-§20-06 | tratamento | FR: «Ne cherchez point de détour, M.F. ; avouez franchement que cela est» | PT: «Não procureis rodeios, meus irmãos; confessai francamente que é assim» | «M.F.» devolve ao «vós» | precedente: lição 1 do ciclo 8 | confiança: alta
+- v84-§20-07 | vocabulário | FR: «Les animaux découvrent à leurs petits leurs mamelles» | PT: «Os animais descobrem aos seus filhotes as suas tetas» | «mamelles» → «tetas» | precedente: NÃO achei precedente | confiança: média
+- v84-§20-08 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (1 no francês, 1 no português) | precedente: Escolhas gerais | confiança: alta
+
+#### §21
+
+- v84-§21-01 | tratamento | FR: «les uns leur souffrent tout, sous prétexte qu’ils sont encore jeunes» | PT: «uns lhes toleram tudo, sob pretexto de que ainda são jovens» | tradução direta | precedente: nenhum | confiança: média
+- v84-§21-02 | nome próprio | FR: «Les enfants, nous dit saint Basile» | PT: «Os filhos, nos diz São Basílio» | «saint Basile» → «São Basílio» | precedente: grep: «São Basílio» (v55, v57, v60, v61, v68) | confiança: alta
+- v84-§21-03 | fórmula | FR: «Il est rapporté dans l’histoire qu’un père qui avait un petit enfant» | PT: «Conta-se na história que um pai que tinha um filhinho» | «Il est rapporté» → «Conta-se» | precedente: lição do ciclo 3 (R-L3-02) | confiança: alta
+- v84-§21-04 | tratamento | FR: «“ Ah ! mon père, le diable m’emporte ”» | PT: «“Ah! meu pai, o diabo me leve”» | a criança ao pai: sem segunda pessoa | precedente: nenhum | confiança: alta
+- v84-§21-05 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v84-§21-06 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v84-§21-07 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v84-§21-08 | sintaxe | FR: «quel jugement peut-on porter contre des pères et mères quand on entend jurer, les enfants» | PT: «que juízo podemos fazer contra os pais e as mães quando ouvimos jurar os filhos» | «peut-on» / «on entend» → 1ª plural | precedente: lição do ciclo 7 | confiança: média
+- v84-§21-09 | vocabulário | FR: «des fois de la valeur d’un sou» | PT: «às vezes do valor de um tostão» | «sou» → «tostão» | precedente: grep: «tostão» (v09, v12, v37, v62, v75) | confiança: alta
+- v84-§21-10 | erro da edição | FR: «sa faute... ; le père ou la mère, à coups de pied ou de bâton» | PT: «da sua falta...; o pai ou a mãe, a pontapés ou a pauladas» | reticências com espaço antes de «;» na edição | precedente: sentido | confiança: média
+- v84-§21-11 | vocabulário | FR: «peut-être les estropieront pour leur vie» | PT: «talvez os estropiem para a vida» | «estropier» → «estropiar»; «peut-être» → «talvez» + subjuntivo | precedente: lição 3 do ciclo 8 | confiança: média
+- v84-§21-12 | sintaxe | FR: «Il faut bien les battre ou bien l’on n’en est pas écouté. L’on est obligé de leur tomber dessus» | PT: «É preciso bater-lhes bem, senão não somos ouvidos. Somos obrigados a cair-lhes em cima» | «l’on» → 1ª plural | precedente: lição do ciclo 7 | confiança: média
+
+#### §22
+
+- v84-§22-01 | sintaxe | FR: «N’est-ce pas, mon ami, comme si, pour remplir un devoir» | PT: «Não é verdade, meu amigo, como se, para cumprir um dever» | «mon ami» abre o «tu» | precedente: lição 1 do ciclo 8 | confiança: alta
+- v84-§22-02 | tratamento | FR: «Savez-vous, mon ami, ce qu’il résulte de toutes vos brutalités ?» | PT: «Sabes, meu amigo, o que resulta de todas as tuas brutalidades?» | o «tu» continua | precedente: lição 1 do ciclo 8 | confiança: alta
+- v84-§22-03 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v84-§22-04 | sintaxe | FR: «Ce qu’il faut faire, mon ami ? ce que vous ne faites pas. Ecoutez-le» | PT: «O que é preciso fazer, meu amigo? o que não fazes. Escuta» | o «tu» continua | precedente: lição 1 do ciclo 8 | confiança: alta
+- v84-§22-05 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (5 no francês, 5 no português) | precedente: Escolhas gerais | confiança: alta
+- v84-§22-06 | tratamento | FR: «Vous-mêmes, vous devez demander à Dieu de bénir votre correction» | PT: «Tu mesmo deves pedir a Deus que abençoe a tua correção» | o «tu» vai até «Oui, M.F.» | precedente: lição 1 do ciclo 8 | confiança: média
+- v84-§22-07 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (3 no francês, 3 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v84-§22-08 | sintaxe | FR: «si vous avez quelque envie de vous sauver vous-mêmes» | PT: «se tendes alguma vontade de vos salvar vós mesmos» | «M.F.» devolve ao «vós» | precedente: lição 1 do ciclo 8 | confiança: alta
+- v84-§22-09 | sintaxe | FR: «c’est d’avoir recours à la prière, c’est de vous humilier devant le bon Dieu» | PT: «é recorrer à oração, é humilhar-vos diante do bom Deus» | anacoluto da edição mantido | precedente: nenhum | confiança: média
+- v84-§22-10 | erro da edição | FR: «qui avait sept garçons trois filles» | PT: «que tinha sete filhos e três filhas» | falta «et» na edição: acrescentado pelo sentido | precedente: sentido | confiança: média
+- v84-§22-11 | nome próprio | FR: «Voyez sainte Monique... Faites de même, M.F.» | PT: «Vede Santa Mônica... Fazei o mesmo, meus irmãos» | «sainte Monique» → «Santa Mônica» | precedente: grep: «Santa Mônica» (v09, v26, v45, v60) | confiança: alta
+- v84-§22-12 | fórmula | FR: «sous la protection de la Sainte Vierge» | PT: «sob a proteção da Santa Virgem» | «Sainte Vierge» → «Santa Virgem» | precedente: grep: «Santa Virgem» (v05 e outros) | confiança: alta
+
+#### §23
+
+- v84-§23-01 | nome próprio | FR: «Denis le Chartreux rapporte qu’un saint Père du désert lui avait dit» | PT: «Dionísio, o Cartuxo, conta que um santo Padre do deserto lhe tinha dito» | «Denis le Chartreux» → «Dionísio, o Cartuxo»; «saint Père» → «santo Padre» | precedente: grep: «Dionísio» (v38, v65, v68); «Cartuxo» NÃO achei precedente | confiança: média
+- v84-§23-02 | tratamento | FR: «Le père disait à son fils : “ Maudit enfant, que n’as-tu été étouffé» | PT: «O pai dizia ao filho: “Maldito filho, por que não foste sufocado» | o francês já traz «tu» | precedente: nenhum | confiança: alta
+- v84-§23-03 | tratamento | FR: «“ Si vous m’aviez bien instruit, donné bon exemple et corrigé, je ne serais pas ici : c’est vous qui êtes la cause de ma perte. ”» | PT: «“Se me tivesses instruído bem, dado bom exemplo e corrigido, eu não estaria aqui: tu és a causa da minha perda.”» | o filho ao pai (relato, uma só pessoa): «tu» | precedente: lição 1 do ciclo 8 | confiança: média
+- v84-§23-04 | sintaxe | FR: «– Mais peut-être pensez-vous : Nous faisons ce que nous pouvons.» | PT: «– Mas talvez penseis: Fazemos o que podemos.» | «peut-être» → «talvez» + subjuntivo | precedente: lição 3 do ciclo 8 | confiança: alta
+- v84-§23-05 | erro da edição | FR: «je vous... Si vous faisiez ce que vous pouvez, comme ce père dont il est rapporté dans l’histoire.» | PT: «eu vos... Se fizésseis o que podeis, como esse pai de quem se conta na história.» | o sermão fica cortado como a edição o deixa; «dont il est rapporté» → «de quem se conta» | precedente: sentido | confiança: média
+
+#### §24
+
+- v84-§24-01 | erro da edição | FR: «II est temps de finir, M.F.» | PT: «É tempo de terminar, meus irmãos» | «II» lido «Il» | precedente: sentido | confiança: alta
+- v84-§24-02 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v84-§24-03 | sintaxe | FR: «C’est de commencer par vous-mêmes à mieux remplir vos devoirs de religion» | PT: «É começar por vós mesmos a cumprir melhor os vossos deveres de religião» | anacoluto da edição mantido | precedente: nenhum | confiança: média
+- v84-§24-04 | tratamento | FR: «vous puissiez leur dire : “ Faites comme moi ; ”» | PT: «possais dizer-lhes: “Fazei como eu;”» | aos filhos (plural): «vós»; sem espaço antes de «;» e das aspas | precedente: INSTRUCOES 6.4 | confiança: média
+- v84-§24-05 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (1 no francês, 1 no português) | precedente: Escolhas gerais | confiança: alta
+- v84-§24-06 | erro da edição | FR: «C’est le bonheur…» | PT: «É a felicidade…» | o sermão acaba como a edição o deixa | precedente: sentido | confiança: média
+
+#### Notas
+
+- v84-nota-01 | referência | FR: «I TIM. V, 8.» | PT: «1Tm 5,8.» | «I TIM. V, 8.» → «1Tm 5,8.» | precedente: grep: «1Tm» (v06, v07, v41, v62, v71) | confiança: alta
+- v84-nota-02 | referência | FR: «DEUT. VI. 5-7.» | PT: «Dt 6,5-7.» | «DEUT. VI. 5-7.» → «Dt 6,5-7.» (o ponto depois do romano da edição passa à vírgula do padrão) | precedente: grep: «Dt 6» (v45, v46) | confiança: alta
+- v84-nota-03 | latim | FR: «Filii tibi sunt ? erudi illos, et curva illos a pueritia illorum. ECCLI. VII, 25.» | PT: «Filii tibi sunt? erudi illos, et curva illos a pueritia illorum. Eclo 7,25.» | latim letra por letra, o espaço antes de «?» retirado; «ECCLI. VII, 25.» → «Eclo 7,25.» | precedente: grep: «Eclo» (v26, v32, v34, v37, v41) | confiança: média
+- v84-nota-04 | nota | FR: «A Joinville.» | PT: «A Joinville.» | nota que explica quem era o oficial do texto: «A Joinville.» → «A Joinville.» | precedente: NÃO achei precedente | confiança: média
+- v84-nota-05 | referência | FR: «TOB. IV .» | PT: «Tb 4.» | «TOB. IV .» → «Tb 4.» (o espaço antes do ponto retirado) | precedente: grep: « Tb » (v42) | confiança: média
+- v84-nota-06 | referência | FR: «GEN. XVIII, 17.» | PT: «Gn 18,17.» | «GEN. XVIII, 17.» → «Gn 18,17.» | precedente: grep: «Gn 18» (v31) | confiança: alta
+- v84-nota-07 | nota | FR: «Devinrent.» | PT: «Tornaram-se.» | nota que explica «firent» do texto: «Devinrent.» → «Tornaram-se.» | precedente: ponto de atenção 6 do ciclo 8 | confiança: média
+- v84-nota-08 | nota | FR: «L’on demanda.» | PT: «Perguntaram.» | nota que explica «l’on dit» do texto: «L’on demanda.» → «Perguntaram.» | precedente: ponto de atenção 6 do ciclo 8 | confiança: média
+- v84-nota-09 | nota | FR: «Oui, M.F., si vous n’étiez ici que des gens mariés, je vous dirai ce qui vous ferai rougir» | PT: «Sim, meus irmãos, se aqui só estivessem pessoas casadas, eu vos diria o que vos faria cora» | nota do Santo, traduzida inteira; «(Note du Saint)» → «(Nota do Santo)» sem ponto, como a edição; os erros «dirai», «ferai», «réservé» lidos «diria», «faria», «reservados»; o espaço antes do ponto de «mariage .» retirado | precedente: ponto de atenção 6 do ciclo 8; v27, v64 | confiança: média
+- v84-nota-10 | nota | FR: «Venant à passer.» | PT: «Vindo a passar.» | nota que explica «se trouvant de passer» do texto: «Venant à passer.» → «Vindo a passar.» | precedente: ponto de atenção 6 do ciclo 8 | confiança: média
+- v84-nota-11 | nota | FR: «Saint Jean l’Evangéliste. RIBADENERIA, au 27 décembre.» | PT: «São João Evangelista. RIBADENERIA, au 27 décembre.» | «Saint Jean l’Evangéliste.» → «São João Evangelista.»; «RIBADENERIA, au 27 décembre.» fica em francês, com a grafia da edição | precedente: ponto de atenção do ciclo 7 (Ribadeneira) | confiança: média
+- v84-nota-12 | nota | FR: «Les balayures.» | PT: «As varreduras.» | nota que explica «équevilles» do texto: «Les balayures.» → «As varreduras.» | precedente: ponto de atenção 6 do ciclo 8 | confiança: média
+- v84-nota-13 | nota | FR: «Pensez-y bien… Vous y êtes obligés, sans quoi vous offensez le Bon Dieu. (Note du Saint)» | PT: «Pensai nisso… Estais obrigados a isso, senão ofendeis o bom Deus. (Nota do Santo)» | nota do Santo, traduzida inteira; «(Note du Saint)» → «(Nota do Santo)» sem ponto, como a edição; os dois espaços da edição antes do parêntese viram um; «le Bon Dieu» → «o bom Deus» | precedente: ponto de atenção 6 do ciclo 8; v27, v64 | confiança: média
+- v84-nota-14 | referência | FR: «JOB. I, 5» | PT: «Jó 1,5.» | «JOB. I, 5 » → «Jó 1,5.» (o ponto final que falta foi acrescentado) | precedente: grep: «Jó 1» (v15, v32, v34, v36, v37) | confiança: média
+
+### C. Segunda leitura
+
+Reli os 24 parágrafos e as 14 notas ao lado do francês, frase por frase, depois de escrito o rascunho. Mudanças feitas na segunda leitura (cada «antes» é o texto do rascunho antes da mudança, e consta da especificação):
+
+- (nenhuma além das registradas no log)
+
+Frases conferidas e verificação de omissões, por parágrafo (contagem da ferramenta, francês / português; a diferença é explicada em D):
+
+- §1: 6 frases no francês, 6 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §2: 14 frases no francês, 14 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §3: 19 frases no francês, 17 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §4: 1 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §5: 4 frases no francês, 4 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §6: 19 frases no francês, 18 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §7: 10 frases no francês, 9 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §8: 5 frases no francês, 3 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §9: 5 frases no francês, 5 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §10: 18 frases no francês, 16 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §11: 13 frases no francês, 11 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §12: 13 frases no francês, 13 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §13: 9 frases no francês, 9 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §14: 4 frases no francês, 4 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §15: 15 frases no francês, 15 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §16: 35 frases no francês, 35 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §17: 10 frases no francês, 10 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §18: 56 frases no francês, 51 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §19: 13 frases no francês, 9 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §20: 17 frases no francês, 15 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §21: 23 frases no francês, 20 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §22: 22 frases no francês, 21 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §23: 13 frases no francês, 13 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §24: 5 frases no francês, 5 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+
+### D. Medida e avisos
+
+Saída de `medir-rascunho v84`:
+
+```
+== v84: 24 parágrafos; erros 0; avisos 8
+AVISO paragrafo 3: frases — frases 19 no francês, 17 na tradução
+AVISO paragrafo 8: frases — frases 5 no francês, 3 na tradução
+AVISO paragrafo 10: frases — frases 18 no francês, 16 na tradução
+AVISO paragrafo 11: frases — frases 13 no francês, 11 na tradução
+AVISO paragrafo 18: frases — frases 56 no francês, 51 na tradução
+AVISO paragrafo 19: frases — frases 13 no francês, 9 na tradução
+AVISO paragrafo 20: frases — frases 17 no francês, 15 na tradução
+AVISO paragrafo 21: frases — frases 23 no francês, 20 na tradução
+```
+
+Cada aviso está examinado em `exames` da especificação (contagem frase por frase, com as interjeições juntadas e os «M.F.» seguidos de espaço); nenhuma frase foi omitida nem acrescentada. Não há aviso de fórmula.
+
+### E. Precedentes conferidos
+
+Greps feitos em `portugues/` e em `oficina/rascunhos/`:
+
+- «patrões» (v07, v15, v16, v37, v38), «criados» (v44), «Sagrada Escritura» (v08, v11, v12, v14, v17), «Pai-Nosso», «Ave-Maria», «Creio em Deus», «Confesso a Deus» (v26, v48), «Benedicite», «Ângelus» (v26, v44, v50), «água benta» (v05, v26, v30, v46, v50), «Pentecostes» (v09, v23, v30, v35, v48), «Sexta-feira Santa» (v68), «Santa Branca» (v54), «São Luís» (v26, v29, v34, v46), «Sodoma» (v05, v26, v31, v58, v70), «Santa Teresa» (v24, v25, v35, v39, v40), «cadafalso» (v10, v14, v15, v28, v40), «comer carne» (v11, v15, v22, v24, v27), «monturo» (v14, v25, v33, v44, v54), «Padre da Igreja» (v38, v68), «charlatão» (v10), «judeus» (v21), «tostão» (v09, v12, v37, v62, v75), «São Basílio» (v55, v57, v60, v61, v68), «Santa Mônica» (v09, v26, v45, v60), «Japão» (v45, v46), «Dionísio» (v38, v65, v68), «1Tm» (v06, v07, v41, v62, v71), «Dt 6» (v45, v46), «Eclo» (v26, v32, v34, v37, v41), «Gn 18» (v31), «Jó 1» (v15, v32, v34, v36, v37).
+- NÃO achei precedente para: «Tomás de Vilanova», «Cartuxo» (em «Dionísio, o Cartuxo»), «juradores», «tetas», «equevilas», «Joinville», «deixo-vos a pensar», «inocentezinho».
+
+### F. Rascunho da entrada do diário oficial
+
+**v84 — Sermão sobre os Deveres dos Pais (tomo 4, ordem 21).** Sermão inédito da edição de 1893, que não está na de 1883: o francês foi conferido só com a transcrição (decisão V1). Tradução do francês, com epígrafe de Ef 6,6, em 24 parágrafos e 14 notas (todas de 1893). O sermão acaba cortado, como a edição o deixa («C’est le bonheur…»).
+
+**Cabeçalho e epígrafe.** Duas linhas, como a edição: «SERMÃO» e «SOBRE OS DEVERES DOS PAIS», sem chamada de nota. Epígrafe: o latim letra por letra, a linha francesa traduzida e «(Ef 6,6)», como a edição dá (o texto citado está em Ef 6,4; não conferido).
+
+**Tratamento.** «Vós» ao auditório e aos pais. O «mon ami» e as apóstrofes «mon fils», «mon enfant» e «ma fille» abrem o «tu», com início, fim e marca de singular indicados no log: §3 (o rei ao oficial, Tobias ao filho), §6 (a mãe ao menino), §12 (até o fim do parágrafo), §13 (a mãe à filha), §16 (João ao jovem), §18 (o pai à filha), §20 (até «M.F.»), §22 (até «Oui, M.F.»). Os «vous» a uma só pessoa dentro de um relato passam a «tu»: o menino ao pai (§11 e §15), João ao bispo (§16), a menina ao homem e à vizinha (§18), o filho ao pai no inferno (§23). O bispo a João vai em «o senhor». O «mon père» do pregador a um pai de família não abre o «tu».
+
+**Parênteses de 1883.** Nenhum.
+
+**O que ficou como a edição dá.** «Équevilles» no §19 (a nota 12 explica); as aspas abertas que não se fecham (§6, §7, §16, §18, §22); o corte final do §23 e o do §24; o anacoluto «c’est de… c’est de…» (§22, §24); «Dionísio, o Cartuxo»; «A Joinville.» (nota 4); a nota 11 com «RIBADENERIA, au 27 décembre.» em francês.
+
+**Erros da edição lidos pelo sentido.** «II» lido «Il» (§10, §15, §24); «dit. :» (§3); o ponto que falta antes de «Comment» (§18); «Jésus--Christ» (§18); «vous mêmes» (§18); «sept garçons trois filles» (§22); «dirai», «ferai», «réservé» na nota 9; as quebras de linha com hífen («res-pect», «che-min»); os espaços antes de «.» em «mariage .» (nota 9) e «TOB. IV .» (nota 5); a nota 14, sem o ponto final.
+
+**Pontuação.** Vírgulas entre sujeito e verbo e antes de «que» retiradas (INSTRUCOES 6.4). Sem espaço antes de «! ? ; :». As perguntas negativas fechadas com «?» na edição ficam como perguntas. O «se» indeterminado só sem pronome oblíquo e sem «se» dobrado. O «talvez» pede o subjuntivo. O «só» vai antes do artigo.
+
+**Vocabulário.** «M.F.» → «meus irmãos»; «Hélas !» → «Ai,»; «Eh bien !» → «Pois bem,»; «le bon Dieu» → «o bom Deus»; «Il est rapporté» → «Conta-se»; «empressement» → «empenho»; «cabaret» → «taberna»; «gros péché» → «pecado grave»; «en grâce» → «por piedade»; «bourreau» → «carrasco».
+
+**Notas.** Referências no padrão brasileiro («1Tm 5,8.», «Dt 6,5-7.», «Eclo 7,25.», «Tb 4.», «Gn 18,17.», «Jó 1,5.»). As notas 7, 8, 10 e 12 explicam palavras do texto e vão traduzidas; as notas 9 e 13 (do Santo) vão traduzidas inteiras; a nota 11 traduz «Saint Jean l’Evangéliste» e deixa a referência «RIBADENERIA, au 27 décembre.» em francês.
+
+**Segunda leitura e avisos.** Cada parágrafo conferido ao lado do francês. Todos os avisos de contagem de frases (§3, §8, §10, §11, §18, §19, §20, §21) têm exame escrito.
+
+### G. Perguntas ao revisor
+
+- v84-G-01 | Epígrafe: «(Eph., VI, 6.)» → «(Ef 6,6)», como a edição dá; o texto citado está em Ef 6,4. Alternativa: corrigir a referência.
+- v84-G-02 | §1: «maîtres» → «patrões» e «domestiques» → «criados» (a citação é 1Tm 5,8: «domésticos»). Alternativa: «senhores» e «domésticos».
+- v84-G-03 | §1: «je vous laisse à penser» → «deixo-vos a pensar» (sem precedente). Alternativa: «deixo-vos considerar».
+- v84-G-04 | §2: «Thomas de Villeneuve» → «Tomás de Vilanova» (sem precedente). Alternativa: «Tomás de Villeneuve».
+- v84-G-05 | §3: «Mon ami, vous n’avez jamais compris» (o rei ao oficial) fica em «tu». Alternativa: «o senhor» ao oficial.
+- v84-G-06 | §3: «et lui dit. : “ Mon fils, je vous laisse votre mère» lido «e disse-lhe: “Meu filho, deixo-te a tua mãe». Alternativa: manter o ponto.
+- v84-G-07 | §5 e nota 7: «firent[^7]» → «se fizeram[^7]», com a nota «Tornaram-se.». Alternativa: pôr «se tornaram» no texto e retirar a nota.
+- v84-G-08 | §6, §7, §16, §18, §22: aspas abertas que a edição não fecha, mantidas. Alternativa: fechar as aspas pelo sentido.
+- v84-G-09 | §6 e nota 8: «l’on dit[^8]» → «disseram[^8]», com a nota «Perguntaram.». Alternativa: pôr «perguntaram» no texto.
+- v84-G-10 | §10: o «Dites-moi, mon père, vous ne faites point de pâques» (pregador a um pai de família) fica em «vós», porque «mon père» não é apóstrofe da lista. Alternativa: «tu».
+- v84-G-11 | §11: «Mon père, commencez à vous corriger» (o filho ao pai, no pensamento dos filhos) → «Meu pai, começa por te corrigir». Alternativa: «vós».
+- v84-G-12 | §11: «Médecin, guérissez-vous vous-même.» → «Médico, cura-te a ti mesmo.» (a máxima evangélica, em «tu»). Alternativa: «curai-vos».
+- v84-G-13 | §11 e nota 10: «se trouvant de passer[^10]» → «encontrando-se o pai de passagem[^10]», com a nota «Vindo a passar.». Alternativa: «vindo a passar» no texto.
+- v84-G-14 | §12: «vous comprenez-vous vous-même… Vous jurez vous-même» → «compreendeis-vos vós mesmo… Jurais vós mesmo» (singular marcado, sem apóstrofe). Alternativa: «tu».
+- v84-G-15 | §12: o «mon ami» abre o «tu» e vai até o fim do parágrafo (a fala dirigida a um pai de família, sem «M.F.» depois). Alternativa: voltar ao «vós» em «Dites-moi, mon père».
+- v84-G-16 | §14: «jureurs» → «juradores» (sem precedente). Alternativa: «blasfemadores».
+- v84-G-17 | §15: o menino ao pai («Mon père, … pour vous faire voir») → «tu» (relato, uma só pessoa). Alternativa: «vós».
+- v84-G-18 | §16: João ao bispo em «tu» («Recomendo-te muito este jovem», «que te deixei», «na tua pessoa») e o bispo a João em «o senhor» («para lhe dizer tudo»). Alternativa: «vós» nos dois sentidos.
+- v84-G-19 | §16: «por todos vós juntos» na fala de João ao jovem em «tu» (plural marcado, «vous tous ensemble»). Alternativa: «por todos eles».
+- v84-G-20 | §18: o ponto que falta antes de «Comment, en effet» foi acrescentado. Alternativa: manter o texto sem ponto.
+- v84-G-21 | §18: «mon enfant» dito à menina → «minha filha» (o menino do §6 e do §15: «meu filho»). Alternativa: «meu filho» nos dois casos.
+- v84-G-22 | §18: a menina ao homem («Tenez… voilà ce que je vous apporte») e à vizinha («Ma chère voisine, vous n’avez…») em «tu». Alternativa: «o senhor» e «a senhora».
+- v84-G-23 | §19: «équevilles» → «equevilas» (palavra dialetal, sem precedente), com a nota 12 «As varreduras.». Alternativa: «varreduras» no texto.
+- v84-G-24 | §20: «mamelles» → «tetas» (de animais; sem precedente). Alternativa: «seios».
+- v84-G-25 | §22: «sept garçons trois filles» → «sete filhos e três filhas» (falta «et»). Alternativa: «sete filhos, três filhas».
+- v84-G-26 | §23: «Denis le Chartreux» → «Dionísio, o Cartuxo». Alternativa: «Dionísio Cartusiano».
+- v84-G-27 | §23: o filho ao pai no inferno em «tu» («Se me tivesses instruído… tu és a causa da minha perda»). Alternativa: «vós».
+- v84-G-28 | Nota 9: os erros «dirai», «ferai», «réservé» lidos «diria», «faria», «reservados»; «(Nota do Santo)» sem ponto, como a edição. Alternativa: manter as formas da edição.
+- v84-G-29 | Nota 13: «le Bon Dieu» (maiúscula da edição) → «o bom Deus», como no corpo do texto. Alternativa: «o Bom Deus».
+- v84-G-30 | As referências bíblicas das notas e da epígrafe não foram conferidas contra um texto bíblico.
+
+### H. Entrega
+
+- Medida: v84: 24 parágrafos; erros 0; avisos 8; os avisos de frases estão examinados na especificação; sem aviso de fórmula.
+- Especificação: v84: especificação com 0 problema(s).
+- Diário: v84: diário com 0 citação(ões) que não estão nos textos.
+- Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 780 # fail 0.
+- Commit: o hash está na tabela do «Fecho do lote v49 a v58», no fim do diário.
+- Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
+- Lote v49 a v58: este sermão está entregue; os seguintes seguem sem interrupção.
+- Entregue para revisão.
