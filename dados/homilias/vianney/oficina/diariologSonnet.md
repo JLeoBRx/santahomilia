@@ -18040,3 +18040,269 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
 - Lote v49 a v58: este sermão está entregue; os seguintes seguem sem interrupção.
 - Entregue para revisão.
+
+## v72 — Segundo sermão para a Festa de Todos os Santos: Sobre o culto dos Santos e das santas Imagens (ciclo 6)
+
+### A. Ficha
+
+- Sermão v72, tomo 4, ordem 9 no tomo; tarefa 2-16 (o registro é feito pelo revisor, não por mim).
+- Rascunho: `oficina/rascunhos/v72.txt`. Especificação: `oficina/especificacoes/v72.json`.
+- Tamanho (só parágrafos): 12 parágrafos; francês 3738 palavras, português 3392 (razão 0.91). 14 «M.F.» no francês, 14 «meus irmãos» no português.
+- Notas: 16 (de 1893: 1, 2, 4, 5, 6, 7, 8, 9, 11, 12, 13, 16; de 1883: 3, 10, 14, 15).
+- «mon ami» (e variantes de apóstrofe a um só ouvinte) no francês: 1. Cada ocorrência tem linha de tratamento no log, com o começo e o fim de cada trecho em «tu» e a marca de singular.
+- Parênteses de 1883: 7 «(» no francês, o mesmo número no português (a ferramenta confere por bloco); cada um tem linha no log.
+- Cabeçalho: quatro linhas, uma em português para cada linha do francês, em maiúsculas como a edição: «SEGUNDO SERMÃO», «PARA A», «FESTA DE TODOS OS SANTOS» e «Sobre o culto dos Santos e das santas Imagens»; sem chamada de nota. Epígrafe: o latim letra por letra em uma linha; a linha francesa «Dieu est admirable dans ses saints.» → «Deus é admirável nos seus santos.»; a referência «(Ps. LXVII, 36.)» → «(Sl 67,36)».
+- Plano do sermão: §1 os santos são o espelho de Jesus Cristo, e o plano em dois pontos; I. (§2–§6) a confiança na proteção dos santos (culto de Deus e culto dos santos; os santos protetores e amigos; Apolina e a companheira; a invocação dos santos; Wolfgang e São Luís Gonzaga); II. (§7–§12) o respeito por tudo o que lhes pertenceu e os representa: as relíquias, as imagens (Dositeu, Santa Teresa, a peste de Roma, Leão o Isauro, Bogoris, Santa Maria Egipcíaca, os quadros da igreja).
+- Personagens: o santo rei Davi (§1); São Bernardo e São Cipriano (§3, §5); o jovem confiado por São João ao bispo, Santo Agostinho e Santo Ambrósio, Santa Maria sobrinha de Santo Abraão (§4); Apolina, a companheira e o confessor (§4); Wolfgang, o desconhecido (aparição de São Luís Gonzaga) (§6); Dositeu, a Santa Virgem e São Doroteu (§8); Santa Teresa (§9); o papa São Gregório (§9); o imperador Leão, o Isauro, e São João Damasceno (§10); Bogoris e Santa Maria Egipcíaca (§10); Madalena, Santa Catarina de Sena, São João Batista, São Lourenço e São Sisto (§11).
+- Particularidades: nenhum «mon ami» fora das falas de relato: o desconhecido a Wolfgang (§6) e São Doroteu a Dositeu (§8) abrem «tu»; a companheira a Apolina («ma chère amie») e o confessor a Apolina em «tu» (§4); a voz do céu a Wolfgang em «tu» (§6) e a Santa Virgem a Dositeu em «tu» (§8); São Lourenço ao carrasco em «tu» (§11). O pregador ao auditório em «vós».
+- Latim no corpo do sermão: «Regina coeli, laetare; alleluia.» no §9, como a edição (sem tradução; o espaço antes de «;» foi tirado, porque a ferramenta rejeita). Parênteses de 1883: sete, todos mantidos: «obra-(prima)» §1; «(detalhe...)», «(detalhe)...» e «(histórias edificantes, p.170)» §2, que a nota 3 de 1883 diz serem do Venerável; «(achar)» §7; «(de Sena)» e «(quando)» §11. Notas: 16 (4 de 1883: 3, 10, 14 e 15; 12 de 1893); as notas 4 e 13 são só de Ribadeneira, com nome e data, e ficam em francês.
+- Lições dos ciclos anteriores aplicadas: citações copiadas do arquivo e `verificar-diario` rodado antes da entrega; «antes» literal guardado em cada mudança; «tu» em relato e em «mon ami» (R-L3-01); fórmulas fixas (6.3); pergunta negativa fechada com ponto, em sentido afirmativo (R-L3-03); plural ao auditório; notas de 1883 que explicam uma palavra francesa (a palavra fica no texto); «1Pd».
+
+### B. Log, parágrafo a parágrafo
+
+#### Cabeçalho e epígrafe
+
+- v72-cab-01 | estrutura | FR: «DEUXIÈME SERMON / POUR LA / FÊTE DE TOUS LES SAINTS / Sur le culte des Saints et des saintes Images» | PT: «SEGUNDO SERMÃO / PARA A / FESTA DE TODOS OS SANTOS / Sobre o culto dos Santos e das santas Imagens» | quatro linhas, uma em português para cada linha francesa; maiúsculas e maiúsculas internas como a edição | precedente: ponto de atenção do ciclo 7 (cabeçalhos) | confiança: alta
+- v72-epi-01 | latim | FR: «Mirabilis Deus in sanctis suis.» | PT: «Mirabilis Deus in sanctis suis.» | latim letra por letra, em uma linha | precedente: INSTRUCOES 6.8 | confiança: alta
+- v72-epi-02 | referência | FR: «(Ps. LXVII, 36.)» | PT: «(Sl 67,36)» | «Ps.» → «Sl»; numeração da Vulgata como a edição; romano → arábico; sem ponto final | precedente: INSTRUCOES 6.8 | confiança: alta
+
+#### §1
+
+- v72-§1-01 | sintaxe | FR: «“ Oh ! que Dieu est admirable dans ses oeuvres ![^1] ”» | PT: «“Oh! como Deus é admirável nas suas obras![^1]”» | «que» exclamativo → «como» | precedente: nenhum | confiança: alta
+- v72-§1-02 | paren | FR: «le chef-(d’œuvre) de sa puissance, de sa sagesse et de sa miséricorde» | PT: «a obra-(prima) do seu poder, da sua sabedoria e da sua misericórdia» | parêntese de 1883 mantido ao pé da letra: «chef-(d’œuvre)» → «obra-(prima)» | precedente: INSTRUCOES 6.6 | confiança: média
+- v72-§1-03 | parêntese | FR: «(d’œuvre)» | PT: «(prima)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v72-§1-04 | fórmula | FR: «Oui, M.F., Dieu est si bon pour les hommes» | PT: «Sim, meus irmãos, Deus é tão bom para com os homens» | «M.F.» → «meus irmãos» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v72-§1-05 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (3 no francês, 3 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v72-§1-06 | sintaxe | FR: «et il a retracé dans les saints, toutes les vertus que Jésus-Christ a pratiquées» | PT: «e reproduziu nos santos todas as virtudes que Jesus Cristo praticou» | «retracer» → «reproduzir»; vírgula entre verbo e objeto retirada | precedente: INSTRUCOES 6.4 | confiança: média
+- v72-§1-07 | vocabulário | FR: «Les saints sont comme autant de petits miroirs» | PT: «Os santos são como tantos espelhinhos» | «petits miroirs» → «espelhinhos» | precedente: nenhum | confiança: média
+- v72-§1-08 | estrutura | FR: «nous devons 1° avoir une grande confiance en leur protection ; 2° respecter ce qui leur appartient» | PT: «devemos 1º ter grande confiança na sua proteção; 2º respeitar o que lhes pertence» | «1°» → «1º» | precedente: INSTRUCOES 6.5 | confiança: alta
+
+#### §2
+
+- v72-§2-01 | paren | FR: «nous honorons le bon Dieu par la foi (détail...), par l’espérance (détail)... et par la charité (histoires édifiantes, p.170)[^3]» | PT: «honramos o bom Deus pela fé (detalhe...), pela esperança (detalhe)... e pela caridade (histórias edificantes, p.170)[^3]» | três parênteses do Venerável (a nota 3 de 1883 o diz), mantidos como a edição | precedente: INSTRUCOES 6.6; NÃO achei precedente para «histórias edificantes» | confiança: média
+- v72-§2-02 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (5 no francês, 5 no português) | precedente: Escolhas gerais | confiança: alta
+- v72-§2-03 | parêntese | FR: «(détail...)» | PT: «(detalhe...)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v72-§2-04 | parêntese | FR: «(détail)» | PT: «(detalhe)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v72-§2-05 | parêntese | FR: «(histoires édifiantes, p.170)» | PT: «(histórias edificantes, p.170)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v72-§2-06 | sintaxe | FR: «mais le culte que nous rendons aux saints, est un sentiment de respect et de vénération» | PT: «mas o culto que prestamos aos santos é um sentimento de respeito e de veneração» | vírgula entre sujeito e verbo retirada; «rendre un culte» → «prestar um culto» | precedente: INSTRUCOES 6.4 | confiança: alta
+- v72-§2-07 | sintaxe | FR: «Nous nous recommandons à leurs prières» | PT: «Recomendamo-nos às suas orações» | ênclise depois de verbo inicial | precedente: nenhum | confiança: alta
+- v72-§2-08 | vocabulário | FR: «par laquelle il nous prodigue tant de grâces» | PT: «pela qual nos prodigaliza tantas graças» | «prodiguer» → «prodigalizar» | precedente: nenhum | confiança: média
+- v72-§2-09 | sintaxe | FR: «Jésus-Christ les associe à la compagnie des anges» | PT: «Jesus Cristo os associa à companhia dos anjos» | próclise depois do sujeito | precedente: nenhum | confiança: média
+- v72-§2-10 | sintaxe | FR: «Voilà bien, M.F., de quoi nous ravir d’admiration» | PT: «Eis bem, meus irmãos, de que nos arrebatar de admiração» | «voilà» → «eis» | precedente: INSTRUCOES 6.3 | confiança: média
+- v72-§2-11 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v72-§2-12 | sintaxe | FR: «Consolons-nous cependant, nous sommes destinés au même bonheur» | PT: «Consolemo-nos, contudo, estamos destinados à mesma felicidade» | tradução direta | precedente: nenhum | confiança: alta
+
+#### §3
+
+- v72-§3-01 | sintaxe | FR: «Saint Bernard nous dit que le culte que nous leur rendons, est moins glorieux pour eux qu’il n’est avantageux pour nous» | PT: «São Bernardo nos diz que o culto que lhes prestamos é menos glorioso para eles do que vantajoso para nós» | vírgula entre sujeito e verbo retirada | precedente: INSTRUCOES 6.4 | confiança: alta
+- v72-§3-02 | sintaxe | FR: «il faut bien remercier le bon Dieu des grâces qu’il leur a faites pendant leur vie, et s’efforcer de pratiquer leurs vertus» | PT: «é preciso agradecer bem ao bom Deus as graças que lhes fez durante a sua vida, e esforçar-se por praticar as suas virtudes» | «il faut» + infinitivo impessoal | precedente: nenhum | confiança: alta
+- v72-§3-03 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (1 no francês, 1 no português) | precedente: Escolhas gerais | confiança: alta
+
+#### §4
+
+- v72-§4-01 | sintaxe | FR: «voyez ce jeune homme que saint Jean confia à l’évêque... sans lui il était perdu selon toute apparence[^4]» | PT: «vede aquele jovem que São João confiou ao bispo... sem ele estava perdido, segundo toda a aparência[^4]» | tradução direta; reticências como a edição | precedente: nenhum | confiança: alta
+- v72-§4-02 | nome próprio | FR: «combien sainte Marie, nièce de saint Abraham, fut heureuse d’avoir pour ami un si saint oncle[^6]» | PT: «quanto foi feliz Santa Maria, sobrinha de Santo Abraão, por ter por amigo um tio tão santo[^6]» | «Abraham» → «Abraão» | precedente: grep: «Santo Abraão» (1) | confiança: média
+- v72-§4-03 | nome próprio | FR: «Une jeune fille, nommée Apolline, fréquentait un jeune homme» | PT: «Uma moça, chamada Apolina, frequentava um rapaz» | «Apolline» → «Apolina» | precedente: NÃO achei precedente para «Apolina» | confiança: média
+- v72-§4-04 | tratamento | FR: «“ Croyez-moi, ma chère amie, dit-elle, étant plus âgée que vous, je connais mieux votre fragilité.» | PT: «“Crê-me, minha cara amiga, disse ela, sendo mais velha do que tu, conheço melhor a tua fragilidade.» | a companheira a Apolina, uma só pessoa, com «ma chère amie»: «tu» | precedente: R-L3-01 | confiança: alta
+- v72-§4-05 | tratamento | FR: «“ Vous avez fait plus de mal que vous ne pensez, dit le confesseur.» | PT: «“Fizeste mais mal do que pensas, disse o confessor.» | o confessor à moça (sacerdote a fiel): «tu» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v72-§4-06 | tratamento | FR: «vous a été plus funeste, que si l’on vous avait plongé un poignard dans le cœur» | PT: «foi-te mais funesta do que se te tivessem cravado um punhal no coração» | «tu» na mesma fala; «on» → 3ª pessoa do plural; vírgula antes de «que si» retirada | precedente: INSTRUCOES 6.4 | confiança: alta
+- v72-§4-07 | erro da edição | FR: «Il est bien temps de vous retirer de cet abîme où vous vous êtes précipitée. Apolline, touchée» | PT: «É bem tempo de te retirares desse abismo onde te precipitaste. Apolina, tocada» | a fala do confessor não tem aspas de fecho na edição; fica como a edição dá | precedente: sentido | confiança: média
+- v72-§4-08 | vocabulário | FR: «Apolline, touchée du regret d’avoir offensé Dieu» | PT: «Apolina, tocada de pesar por ter ofendido a Deus» | «regret» → «pesar» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v72-§4-09 | vocabulário | FR: «Elle passa tout le reste de sa vie dans les regrets et la pénitence.» | PT: «Passou todo o resto da vida no pesar e na penitência.» | «regrets» → «pesar» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v72-§4-10 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v72-§4-11 | sintaxe | FR: «Mais si les saints qui sont sur la terre sont déjà si charitables, quelle charité n’ont-ils pas dans le ciel où cette vertu est parfaite ?» | PT: «Mas se os santos que estão na terra já são tão caridosos, que caridade não têm no céu, onde essa virtude é perfeita?» | pergunta com «?»: fica «?» | precedente: nenhum | confiança: alta
+
+#### §5
+
+- v72-§5-01 | vocabulário | FR: «Le saint concile de Trente nous dit que, par la prière, nous faisons un saint commerce avec le ciel.» | PT: «O santo Concílio de Trento nos diz que, pela oração, fazemos um santo comércio com o céu.» | «concile de Trente» → «Concílio de Trento»; «commerce» → «comércio» | precedente: grep: «Concílio de Trento» (portugues/) | confiança: alta
+- v72-§5-02 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (2 no francês, 2 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v72-§5-03 | nome próprio | FR: «Saint Cyprien nous dit que les saints, trouvent leur bonheur à prier pour nous» | PT: «São Cipriano nos diz que os santos acham a sua felicidade em rogar por nós» | vírgula entre sujeito e verbo retirada | precedente: grep: «São Cipriano» (2) | confiança: alta
+- v72-§5-04 | sintaxe | FR: «aussi, demandons-leur tout ce que nous voudrons» | PT: «por isso, peçamos-lhes tudo o que quisermos» | ênclise depois de verbo no imperativo | precedente: nenhum | confiança: alta
+- v72-§5-05 | nome próprio | FR: «nous en avons un bel exemple dans la vie de saint Louis de Gonzague» | PT: «temos um belo exemplo na vida de São Luís Gonzaga» | «Louis de Gonzague» → «Luís Gonzaga» | precedente: NÃO achei precedente para «São Luís Gonzaga» | confiança: média
+
+#### §6
+
+- v72-§6-01 | nome próprio | FR: «Un jeune homme, nommé Wolfgang, devenu aveugle» | PT: «Um jovem, chamado Wolfgang, que se tinha tornado cego» | o nome fica como a edição | precedente: NÃO achei precedente para «Wolfgang» | confiança: média
+- v72-§6-02 | tratamento | FR: «il entendit une voix qui lui dit : “ Soyez tranquille, ne craignez rien. ”» | PT: «ouviu uma voz que lhe disse: “Fica tranquilo, não temas nada.”» | a voz do céu a uma só pessoa (Wolfgang), fora da oração: «tu» | precedente: R-L3-01 | confiança: média
+- v72-§6-03 | tratamento | FR: «“ Mon ami, avez-vous besoin de quelque chose ?... Où allez-vous ? ”» | PT: «“Meu amigo, precisas de alguma coisa?... Aonde vais?”» | o desconhecido a Wolfgang: «mon ami» abre o «tu» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v72-§6-04 | tempo verbal | FR: «“ Je vais à Rome, répond Wolfgang, je vais vénérer» | PT: «“Vou a Roma, responde Wolfgang, vou venerar» | presente de narração como a edição | precedente: nenhum | confiança: alta
+- v72-§6-05 | sintaxe | FR: «Wolfgang ne douta plus que cet inconnu ne fût un envoyé du ciel» | PT: «Wolfgang não duvidou mais de que esse desconhecido fosse um enviado do céu» | «ne» expletivo não vai para o português | precedente: nenhum | confiança: alta
+- v72-§6-06 | nome próprio | FR: «Arrivés à Florence, Wolfgang vit entrer dans l’appartement où il reposait» | PT: «Chegados a Florença, Wolfgang viu entrar no quarto em que repousava» | «appartement» → «quarto» | precedente: grep: «Florença» (não achado em portugues/) | confiança: média
+- v72-§6-07 | sintaxe | FR: «Voyez-vous, M.F., combien les saints sont attentifs à nous secourir» | PT: «Vedes, meus irmãos, quanto os santos são atentos em nos socorrer» | pergunta fechada com «?»: fica «?» | precedente: nenhum | confiança: alta
+- v72-§6-08 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+
+#### §7
+
+- v72-§7-01 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (2 no francês, 2 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v72-§7-02 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (2 no francês, 2 no português) | precedente: Escolhas gerais | confiança: alta
+- v72-§7-03 | sintaxe | FR: «Que de morts ressuscités, que de malades guéris.» | PT: «Quantos mortos ressuscitados, quantos doentes curados.» | a edição fecha com ponto: fica ponto | precedente: nenhum | confiança: alta
+- v72-§7-04 | vocabulário | FR: «Voyez la croix de Jésus-Christ, la plus précieuse des reliques ; lorsqu’on la fit toucher à un mort[^10]» | PT: «Vede a cruz de Jesus Cristo, a mais preciosa das relíquias; quando a fizeram tocar um morto[^10]» | «on» → 3ª pessoa do plural; a nota 10 de 1883 repete a nota 11 do v64 | precedente: INSTRUCOES 6.8 | confiança: alta
+- v72-§7-05 | sintaxe | FR: «Il est rapporté dans l’histoire que le bon Dieu révéla à un saint religieux» | PT: «Conta-se na história que o bom Deus revelou a um santo religioso» | «Il est rapporté» → «Conta-se» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v72-§7-06 | sintaxe | FR: «Nous devons donc nous (trouver) très heureux de posséder des choses qui ont appartenu aux saints.» | PT: «Devemos, pois, nos (achar) muito felizes de possuir coisas que pertenceram aos santos.» | parêntese de 1883 mantido; «se trouver» → «se achar» | precedente: INSTRUCOES 6.6 | confiança: média
+- v72-§7-07 | parêntese | FR: «(trouver)» | PT: «(achar)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §8
+
+- v72-§8-01 | sintaxe | FR: «à la preuve de ceci, je vous raconterai un trait frappant» | PT: «como prova disso, contar-vos-ei um fato impressionante» | «trait» → «fato» | precedente: nenhum | confiança: média
+- v72-§8-02 | nome próprio | FR: «Un jeune homme, nommé Dosithée» | PT: «Um jovem, chamado Dositeu» | «Dosithée» → «Dositeu» | precedente: NÃO achei precedente para «Dositeu» | confiança: média
+- v72-§8-03 | nome próprio | FR: «Comme il passait à Gethsémani, il aperçut un tableau» | PT: «Ao passar por Getsêmani, avistou um quadro» | «Gethsémani» → «Getsêmani» | precedente: grep: «Getsêmani» (1) | confiança: alta
+- v72-§8-04 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (2 no francês, 2 no português) | precedente: Escolhas gerais | confiança: alta
+- v72-§8-05 | tratamento | FR: «“ Mortifiez-vous, lui dit-elle, priez et jeûnez, ” et dans l’instant même, elle disparaît.» | PT: «“Mortifica-te, disse-lhe ela, reza e jejua”, e no mesmo instante ela desaparece.» | a Santa Virgem (a «vénérable dame») a Dositeu, uma só pessoa, fora da oração: «tu» | precedente: R-L3-01 | confiança: média
+- v72-§8-06 | nome próprio | FR: «l’abbé chargea saint Dorothée de l’examiner» | PT: «o abade encarregou São Doroteu de examiná-lo» | «Dorothée» → «Doroteu» | precedente: NÃO achei precedente para «São Doroteu» | confiança: média
+- v72-§8-07 | tratamento | FR: «“ Allez, mon ami, lui dit-il en l’embrassant tendrement, le bon Dieu qui vous a donné de si bonnes pensées, vous bénira. ”» | PT: «“Vai, meu amigo, disse-lhe ao abraçá-lo ternamente, o bom Deus que te deu tão bons pensamentos te abençoará.”» | São Doroteu a Dositeu: «mon ami» abre o «tu» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v72-§8-08 | fórmula | FR: «Eh bien ! M.F., vous voyez que la seule vue de ce tableau le toucha» | PT: «Pois bem, meus irmãos, vedes que a só vista desse quadro o tocou» | «Eh bien !» → «Pois bem,»; «la seule vue» → «a só vista» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v72-§8-09 | interjeição | FR: «Eh bien !» | PT: «Pois bem,» | «Eh bien !» → «Pois bem,», juntado à frase seguinte (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v72-§8-10 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+
+#### §9
+
+- v72-§9-01 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (1 no francês, 1 no português) | precedente: Escolhas gerais | confiança: alta
+- v72-§9-02 | sintaxe | FR: «Il est rapporté que dans la ville de Rome la peste fit une année des ravages si effroyables» | PT: «Conta-se que na cidade de Roma a peste fez, num ano, estragos tão pavorosos» | «Il est rapporté» → «Conta-se» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v72-§9-03 | latim | FR: «“ Regina coeli, laetare ; alleluia. ”» | PT: «“Regina coeli, laetare; alleluia.”» | latim como a edição, sem tradução; o espaço antes de «;» tirado, porque a ferramenta rejeita | precedente: INSTRUCOES 6.8 | confiança: média
+
+#### §10
+
+- v72-§10-01 | sintaxe | FR: «Il est encore raconté que l’empereur Léon l’lsaurien avait une telle aversion pour les saintes images» | PT: «Conta-se ainda que o imperador Leão, o Isauro, tinha tal aversão às santas imagens» | «Il est raconté» → «Conta-se»; «l’lsaurien» da edição lido «l’Isaurien» | precedente: INSTRUCOES 6.3; NÃO achei precedente para «Isauro» | confiança: média
+- v72-§10-02 | nome próprio | FR: «Saint Jean Damascène, alors patriarche d’Alexandrie, etc... [^14].» | PT: «São João Damasceno, então patriarca de Alexandria, etc... [^14].» | como a edição dá (inclusive o «etc...» e o espaço antes da chamada) | precedente: NÃO achei precedente para «São João Damasceno» | confiança: média
+- v72-§10-03 | sintaxe | FR: «aussi ne devez-vous jamais laisser vos maisons sans en avoir quelques-unes» | PT: «por isso não deveis jamais deixar as vossas casas sem ter algumas» | tradução direta; auditório: «vós» | precedente: nenhum | confiança: alta
+- v72-§10-04 | nome próprio | FR: «Voyez ce qui arriva à Bogoris, roi des Bulgares….[^15].» | PT: «Vede o que aconteceu a Bogoris, rei dos búlgaros….[^15].» | as reticências com quatro pontos como a edição | precedente: NÃO achei precedente para «Bogoris» | confiança: média
+- v72-§10-05 | nome próprio | FR: «sainte Marie Égyptienne, elle reçut la grâce de sa conversion» | PT: «Santa Maria Egipcíaca, recebeu a graça da sua conversão» | «Marie Égyptienne» → «Maria Egipcíaca» | precedente: grep: «Santa Maria Egipcíaca» (v15, v24, v26, v51) | confiança: alta
+
+#### §11
+
+- v72-§11-01 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (2 no francês, 2 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v72-§11-02 | sintaxe | FR: «Tenez, M.F., jetez vos regards sur l’image de Jésus-Christ» | PT: «Vamos, meus irmãos, lançai os olhos sobre a imagem de Jesus Cristo» | «Tenez» → «Vamos» | precedente: nenhum | confiança: média
+- v72-§11-03 | nome próprio | FR: «Quelle fut la cause des larmes de Magdeleine dans son désert, sinon une croix que l’ange Gabriel plaça devant sa cellule ?» | PT: «Qual foi a causa das lágrimas de Madalena no seu deserto, senão uma cruz que o anjo Gabriel colocou diante da sua cela?» | «Magdeleine» → «Madalena» | precedente: grep: «Santa Madalena» (portugues/) | confiança: alta
+- v72-§11-04 | paren | FR: «Qu’est-ce qui fit tant pleurer sainte Catherine (de Sienne), n’est-ce pas parce qu’elle vit» | PT: «O que fez Santa Catarina (de Sena) chorar tanto, não foi por ter visto» | parêntese de 1883 mantido; «de Sienne» → «de Sena» como nos sermões já traduzidos | precedente: grep: «Santa Catarina de Sena» (4) | confiança: alta
+- v72-§11-05 | parêntese | FR: «(de Sienne)» | PT: «(de Sena)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v72-§11-06 | paren | FR: «Ne vous semble-t-il pas le voir, (lorsqu’on) lui tranche la tête ?» | PT: «Não vos parece vê-lo, (quando) lhe cortam a cabeça?» | parêntese de 1883 mantido; «on» → 3ª pessoa do plural | precedente: INSTRUCOES 6.6 | confiança: média
+- v72-§11-07 | parêntese | FR: «(lorsqu’on)» | PT: «(quando)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v72-§11-08 | vocabulário | FR: «Ne vous semble-t-il pas voir le bourreau devant Hérode, prêt à remettre cette tête à la fille impudique ?» | PT: «Não vos parece ver o carrasco diante de Herodes, prestes a entregar essa cabeça à filha impudica?» | «bourreau» → «carrasco» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v72-§11-09 | tratamento | FR: «“ Tournez-moi de l’autre côté, je suis assez brûlé de celui-ci. ”» | PT: «“Vira-me do outro lado, já estou bastante queimado deste.”» | São Lourenço ao carrasco (uma só pessoa): «tu» | precedente: R-L3-01 | confiança: média
+- v72-§11-10 | vocabulário | FR: «Voyez saint Sixte, notre bon patron[^16] : que vous dit son tableau ?...» | PT: «Vede São Sisto, nosso bom padroeiro[^16]: que vos diz o seu quadro?...» | «saint Sixte» → «São Sisto»; a nota 16 diz que é o padroeiro de Ars | precedente: grep: «São Sisto» (v22) | confiança: alta
+
+#### §12
+
+- v72-§12-01 | sintaxe | FR: «Rien, M.F., n’est plus capable de nous toucher et même de nous convertir, que la vue d’un tableau» | PT: «Nada, meus irmãos, é mais capaz de nos tocar e até de nos converter do que a vista de um quadro» | vírgula antes de «que» comparativo retirada | precedente: INSTRUCOES 6.4 | confiança: alta
+- v72-§12-02 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v72-§12-03 | fórmula | FR: «c’est ce que je vous souhaite» | PT: «é o que vos desejo» | tradução direta | precedente: nenhum | confiança: alta
+
+#### Notas
+
+- v72-nota-01 | referência | FR: «Ps. VIII, 1.» | PT: «Sl 8,1.» | «Ps. VIII, 1.» → «Sl 8,1.» | precedente: INSTRUCOES 6.8 | confiança: alta
+- v72-nota-02 | referência | FR: «Ps. LXX, 1.» | PT: «Sl 70,1.» | «Ps. LXX, 1.» → «Sl 70,1.» | precedente: INSTRUCOES 6.8 | confiança: alta
+- v72-nota-03 | nota | FR: «Les trois notes entre parenthèses sont du Vénérable.» | PT: «As três notas entre parênteses são do Venerável.» | nota de 1883: «Les trois notes entre parenthèses sont du Vénérable.» → «As três notas entre parênteses são do Venerável.» | precedente: INSTRUCOES 6.8 | confiança: alta
+- v72-nota-04 | referência | FR: «RIBADENARIA, au 27 décembre.» | PT: «RIBADENARIA, au 27 décembre.» | «RIBADENARIA, au 27 décembre.» fica em francês, com a grafia «RIBADENARIA» da edição e a data | precedente: lições do ciclo 6, item 3 | confiança: alta
+- v72-nota-05 | referência | FR: «S. AUG. Conf. Lib. VI.» | PT: «S. AUG. Conf. Lib. VI.» | «S. AUG. Conf. Lib. VI.» fica como a edição dá (abreviaturas latinas da obra) | precedente: grep: «Conf. Lib. VI, c.» (v10) | confiança: média
+- v72-nota-06 | referência | FR: «Vie des Pères du désert, t. VIII, p.165.» | PT: «Vie des Pères du désert, t. VIII, p.165.» | «Vie des Pères du désert, t. VIII, p.165.» fica: título em francês e «p.165» como a edição | precedente: grep: «Vie des Pères du désert, t. IX, p. 279» (portugues/) | confiança: alta
+- v72-nota-07 | referência | FR: «ACTA SS. t.V, jun. P.941.» | PT: «ACTA SS. t.V, jun. P.941.» | «ACTA SS. t.V, jun. P.941.» fica como a edição dá (título latino, «jun.» e «P.941») | precedente: NÃO achei precedente para «ACTA SS.» | confiança: média
+- v72-nota-08 | referência | FR: «ACT. V, 15.» | PT: «At 5,15.» | «ACT. V, 15.» → «At 5,15.» | precedente: INSTRUCOES 6.8; grep: «At 8,8» (portugues/) | confiança: alta
+- v72-nota-09 | referência | FR: «Ibid. XIX, 12.» | PT: «Ibid. 19,12.» | «Ibid. XIX, 12.» → «Ibid. 19,12.» | precedente: INSTRUCOES 6.8 | confiança: alta
+- v72-nota-10 | nota | FR: «“ Afin de distinguer quelle était la croix du Sauveur, on apporta un mort, qui étant mis s» | PT: «“Para distinguir qual era a cruz do Salvador, trouxeram um morto, que, posto sobre as duas» | nota de 1883 que repete a nota 11 do v64 (Santa Helena): traduzida igual ao v64, com «Eusébio, Teodoreto, Rufino, Sócrates, Sozomeno, Teófano», «São Macário», «São Paulino e Sulpício Severo» | precedente: precedente: v64, nota 11 (grep em portugues/) | confiança: alta
+- v72-nota-11 | referência | FR: «Sess. XXV.» | PT: «Sess. XXV.» | «Sess. XXV.» fica como a edição dá (como «Sess. XIV, c.» nos sermões já traduzidos) | precedente: grep: «Sess. XIV» (portugues/) | confiança: alta
+- v72-nota-12 | referência | FR: «Vie des Pères du désert, t.VI, p.271.» | PT: «Vie des Pères du désert, t. VI, p.271.» | «Vie des Pères du désert, t.VI, p.271.» fica; «t.VI» e «p.271» como a edição | precedente: grep: «Vie des Pères du désert, t.II, p.417» (portugues/) | confiança: alta
+- v72-nota-13 | referência | FR: «RIBADENERIA, au 12 mars.» | PT: «RIBADENERIA, au 12 mars.» | «RIBADENERIA, au 12 mars.» fica em francês, com a grafia «RIBADENERIA» da edição e a data | precedente: lições do ciclo 6, item 3 | confiança: alta
+- v72-nota-14 | nota | FR: «Trait raconté dans le sermon pour la fête de la Nativité, p. 88.» | PT: «Traço contado no sermão para a festa da Natividade, p. 88.» | nota de 1883 que remete a outro sermão: «Trait raconté dans le sermon pour la fête de la Nativité, p. 88.» → «Traço contado no sermão para a festa da Natividade, p. 88.» | precedente: ponto de atenção do ciclo 7 (notas de 1883 que remetem a outro sermão) | confiança: média
+- v72-nota-15 | nota | FR: «Trait rapporté dans un des sermons précédents.» | PT: «Traço relatado num dos sermões anteriores.» | nota de 1883: «Trait rapporté dans un des sermons précédents.» → «Traço relatado num dos sermões anteriores.» | precedente: INSTRUCOES 6.8 | confiança: média
+- v72-nota-16 | nota | FR: «Saint Sixte est le patron de la paroisse d’Ars.» | PT: «São Sisto é o padroeiro da paróquia de Ars.» | «Saint Sixte est le patron de la paroisse d’Ars.» → «São Sisto é o padroeiro da paróquia de Ars.» | precedente: grep: «Ars» (8) | confiança: alta
+
+### C. Segunda leitura
+
+Reli os 12 parágrafos e as 16 notas ao lado do francês, frase por frase, depois de escrito o rascunho. Mudanças feitas na segunda leitura (cada «antes» é o texto do rascunho antes da mudança, e consta da especificação):
+
+- (nenhuma além das registradas no log)
+
+Frases conferidas e verificação de omissões, por parágrafo (contagem da ferramenta, francês / português; a diferença é explicada em D):
+
+- §1: 9 frases no francês, 8 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §2: 14 frases no francês, 14 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §3: 4 frases no francês, 4 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §4: 19 frases no francês, 19 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §5: 11 frases no francês, 11 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §6: 18 frases no francês, 18 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §7: 15 frases no francês, 15 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §8: 21 frases no francês, 20 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §9: 9 frases no francês, 9 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §10: 7 frases no francês, 7 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §11: 13 frases no francês, 13 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §12: 5 frases no francês, 5 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+
+### D. Medida e avisos
+
+Saída de `medir-rascunho v72`:
+
+```
+== v72: 12 parágrafos; erros 0; avisos 2
+AVISO nota 6 1893: francês — palavras francesas na tradução: des
+AVISO nota 12 1893: francês — palavras francesas na tradução: des
+```
+
+Cada aviso está examinado em `exames` da especificação (contagem frase por frase, com as interjeições juntadas e os «M.F.» seguidos de espaço); nenhuma frase foi omitida nem acrescentada. Não há aviso de fórmula.
+
+### E. Precedentes conferidos
+
+Greps feitos em `portugues/` e em `oficina/rascunhos/`:
+
+- «Santa Maria Egipcíaca» (v15, v24, v26, v51), «Santo Abraão», «São Cipriano», «São Bernardo», «Santo Agostinho», «Santo Ambrósio», «Santa Teresa», «São Gregório», «São Lourenço», «São Sisto» (v22), «Santa Catarina de Sena» (4), «Madalena», «Getsêmani», «Concílio de Trento», «Ars» (8), «Regina cæli lætare» (portugues/), «Conf. Lib. VI, c.», «Sess. XIV», «Vie des Pères du désert», «At 8,8»; nota 10: v64, nota 11.
+- NÃO achei precedente para: «Apolina», «Wolfgang», «São Luís Gonzaga», «Dositeu», «São Doroteu», «Leão, o Isauro», «São João Damasceno», «Bogoris», «Florença», «histórias edificantes», «ACTA SS.».
+
+### F. Rascunho da entrada do diário oficial
+
+**v72 — Segundo sermão para a Festa de Todos os Santos: Sobre o culto dos Santos e das santas Imagens (tomo 4, ordem 9).** Tradução do francês, com epígrafe de Sl 67,36, em 12 parágrafos e 16 notas (4 de 1883 e 12 de 1893).
+
+**Cabeçalho e epígrafe.** Quatro linhas, uma em português para cada linha francesa, em maiúsculas como a edição («SEGUNDO SERMÃO / PARA A / FESTA DE TODOS OS SANTOS / Sobre o culto dos Santos e das santas Imagens»), sem chamada de nota. Epígrafe: o latim letra por letra, a linha francesa «Deus é admirável nos seus santos.» e a referência «(Sl 67,36)».
+
+**Tratamento.** «Vós» ao auditório. O «tu» só nas falas de relato a uma só pessoa: a companheira a Apolina («ma chère amie») e o confessor a Apolina (§4); a voz do céu a Wolfgang e o desconhecido, que abre com «mon ami» (§6); a Santa Virgem a Dositeu e São Doroteu a Dositeu, com «mon ami» (§8); São Lourenço ao carrasco (§11).
+
+**Parênteses de 1883.** Sete, todos mantidos: «obra-(prima)» §1; «(detalhe...)», «(detalhe)...» e «(histórias edificantes, p.170)» §2 (a nota 3 de 1883 diz que são do Venerável); «(achar)» §7; «(de Sena)» e «(quando)» §11.
+
+**O que ficou como a edição dá.** Latim «Regina coeli, laetare; alleluia.» sem tradução (o espaço antes de «;» foi tirado); «etc... [^14]» com o espaço antes da chamada (§10); «….[^15]» com quatro pontos (§10); a fala do confessor sem aspas de fecho (§4); notas 4 e 13 de Ribadeneira em francês com a grafia da edição («RIBADENARIA», «RIBADENERIA»); notas 5, 6, 7, 11 e 12 com as abreviaturas e as formas da edição; «mosteiro de.....» (§8). «Alexandria» (§10) como a edição, embora São João Damasceno não tenha sido patriarca de lá.
+
+**Erros da edição lidos pelo sentido.** «l’lsaurien» lido «l’Isaurien» (§10).
+
+**Pontuação.** Vírgulas entre sujeito e verbo e antes de «que» comparativo retiradas (INSTRUCOES 6.4); a vírgula depois de «retraçou nos santos» também. As perguntas fechadas com «?» ficam «?»; a frase «Que de morts ressuscités, que de malades guéris.» fica com ponto. Sem espaço antes de «! ? ; :».
+
+**Vocabulário.** «M.F.» → «meus irmãos»; «Eh bien !» → «Pois bem,»; «le bon Dieu» → «o bom Deus»; «Il est rapporté / raconté» → «Conta-se»; «bourreau» → «carrasco»; «regret» → «pesar»; «commerce» → «comércio».
+
+**Notas.** Referências no padrão brasileiro («Sl 8,1.», «Sl 70,1.», «At 5,15.», «Ibid. 19,12.»). A nota 3 (1883) diz que as três notas entre parênteses são do Venerável; a nota 10 (1883) repete a nota 11 do v64 e foi traduzida igual; as notas 14 e 15 (1883) remetem a outros sermões e foram traduzidas, com a página da edição.
+
+**Segunda leitura e avisos.** Cada parágrafo conferido ao lado do francês. Os dois avisos de «des» são do título da obra, nas notas 6 e 12.
+
+### G. Perguntas ao revisor
+
+- v72-G-01 | Cabeçalho: «DEUXIÈME SERMON / POUR LA / FÊTE DE TOUS LES SAINTS» em quatro linhas. Alternativa: três linhas.
+- v72-G-02 | §1: «chef-(d’œuvre)» → «obra-(prima)», o parêntese de 1883 ao pé da letra. Alternativa: «(obra-prima)».
+- v72-G-03 | §2: os três parênteses do Venerável traduzidos como a edição, sem completar. Alternativa: nenhuma.
+- v72-G-04 | §2: «culte que nous rendons» → «culto que prestamos». Alternativa: «rendemos».
+- v72-G-05 | §4: companheira e confessor a Apolina em «tu». Alternativa: «vós» à companheira e «a senhora» ao confessor.
+- v72-G-06 | §4: «Apolline» → «Apolina». Sem precedente. Alternativa: «Apolônia».
+- v72-G-07 | §4: a fala do confessor sem aspas de fecho, como a edição. Alternativa: fechar as aspas depois de «te precipitaste.».
+- v72-G-08 | §4: «sainte Marie, nièce de saint Abraham» → «Santa Maria, sobrinha de Santo Abraão». Alternativa: «Santo Abrão».
+- v72-G-09 | §5: «saint Louis de Gonzague» → «São Luís Gonzaga». Sem precedente. Alternativa: «São Luís de Gonzaga».
+- v72-G-10 | §6: a voz do céu a Wolfgang em «tu» («Fica tranquilo, não temas nada»). Alternativa: «vós».
+- v72-G-11 | §6: «Wolfgang» como a edição, sem precedente. Alternativa: «Wolfgang» em itálico.
+- v72-G-12 | §6: «Florence» → «Florença» (sem precedente em portugues/).
+- v72-G-13 | §7: «(trouver)» → «(achar)». Alternativa: «(sentir)».
+- v72-G-14 | §8: «Dosithée» → «Dositeu» e «saint Dorothée» → «São Doroteu». Sem precedente.
+- v72-G-15 | §8: a Santa Virgem a Dositeu em «tu» («Mortifica-te»). Alternativa: «vós».
+- v72-G-16 | §9: «Regina coeli, laetare; alleluia.» sem tradução, como a edição. Alternativa: acrescentar «Rainha do céu, alegrai-vos; aleluia».
+- v72-G-17 | §10: «Léon l’lsaurien» → «Leão, o Isauro». Sem precedente. Alternativa: «Leão, o Isáurico».
+- v72-G-18 | §10: «Saint Jean Damascène, alors patriarche d’Alexandrie» como a edição. Alternativa: «de Damasco».
+- v72-G-19 | §10: «Bogoris, roi des Bulgares» → «Bogoris, rei dos búlgaros». Sem precedente.
+- v72-G-20 | §11: São Lourenço ao carrasco em «tu» («Vira-me do outro lado»). Alternativa: «vós».
+- v72-G-21 | §11: «Magdeleine» → «Madalena». Alternativa: «Santa Madalena».
+- v72-G-22 | Nota 5: «S. AUG. Conf. Lib. VI.» como a edição. Alternativa: «Santo Agostinho, Confissões, livro VI».
+- v72-G-23 | Nota 7: «ACTA SS. t.V, jun. P.941.» como a edição. Alternativa: «Acta SS.»
+- v72-G-24 | Notas 14 e 15 (1883): «Traço» para «Trait». Alternativa: «Fato».
+- v72-G-25 | As referências bíblicas das notas e da epígrafe não foram conferidas contra um texto bíblico.
+
+### H. Entrega
+
+- Medida: v72: 12 parágrafos; erros 0; avisos 2; os avisos de frases estão examinados na especificação; sem aviso de fórmula.
+- Especificação: v72: especificação com 0 problema(s).
+- Diário: v72: diário com 0 citação(ões) que não estão nos textos.
+- Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 750 # fail 0.
+- Commit: o hash está na tabela do «Fecho do lote v49 a v58», no fim do diário.
+- Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
+- Lote v49 a v58: este sermão está entregue; os seguintes seguem sem interrupção.
+- Entregue para revisão.
