@@ -1,0 +1,573 @@
+{
+ "_leia": "Conferência da tradução de um sermão (Etapa 2): a segunda leitura com o francês, as mudanças que ela fez, as dúvidas de tradução e o exame de cada aviso da verificação automática (traducao.py). Os hashes amarram o registro aos dois textos: se um mudar, a conferência tem de ser refeita.",
+ "sermao": "v63",
+ "tarefa": "2-15",
+ "data": "2026-12-22",
+ "original": "frances/v63.txt",
+ "traducao": "portugues/v63.txt",
+ "sha256_original": "cedbbb9f18aac2f491116f24d7d0ae7232b92d5ce50b30376e7a70163a685d01",
+ "sha256_traducao": "1d6abcea88d5c092cfe01976856666626bb04733f970e6fd39f324c5e76e27fc",
+ "como": "Tradução e segunda leitura do projeto (inteligência artificial), parágrafo a parágrafo, ao lado do francês; verificação automática com traducao.py. Não substitui revisão humana independente.",
+ "paragrafos_conferidos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17
+ ],
+ "notas_conferidas": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29
+ ],
+ "mudancas_na_segunda_leitura": [
+  {
+   "bloco": "paragrafo 3",
+   "antes": "como se pode apegar tanto a ti!",
+   "depois": "como podemos apegar-nos tanto a ti!",
+   "motivo": "R-v63-01 (revisor): «comment peut-on s'attacher»: «apegar-se» com «se» indeterminado; 1ª pessoa do plural (R-v41-09)"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "depois de ter compadecido dos seus sofrimentos",
+   "depois": "depois de se ter compadecido dos seus sofrimentos",
+   "motivo": "R-v63-02 (revisor): «compadecer-se» é pronominal"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "a sua só presença o firmará",
+   "depois": "só a sua presença o firmará",
+   "motivo": "R-v63-03 (revisor): «sa seule présence»: «só» antes do possessivo"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "que se lhe fale de Deus e das suas graças",
+   "depois": "que lhe falem de Deus e das suas graças",
+   "motivo": "R-v63-04 (revisor): «se» indeterminado com pronome oblíquo"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "que se lhe fale dos últimos sacramentos",
+   "depois": "que lhe falem dos últimos sacramentos",
+   "motivo": "R-v63-05 (revisor): como R-v63-04"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "vivéis no pecado",
+   "depois": "viveis no pecado",
+   "motivo": "R-v63-06 (revisor): erro de digitação"
+  },
+  {
+   "bloco": "nota 11 1893",
+   "antes": "RIBADENEIRA, em 14 de abril.",
+   "depois": "RIBADENEIRA, au 14 avril.",
+   "motivo": "R-v63-07 (revisor): referência só de nome e data: fica em francês, como a edição dá, com a grafia da nota (ponto 5 do ciclo 5; R-v46-30; v37 G-08)"
+  },
+  {
+   "bloco": "nota 12 1893",
+   "antes": "Ibid. em 23 de janeiro, São Clemente",
+   "depois": "Ibid. au 23 janvier, São Clemente",
+   "motivo": "R-v63-08 (revisor): como R-v63-07: a referência fica; o nome do santo que a segue se traduz (R-v41-26)"
+  },
+  {
+   "bloco": "nota 14 1893",
+   "antes": "RIBADENEIRA em 1º de fevereiro.",
+   "depois": "RIBADENEIRA au 1er février.",
+   "motivo": "R-v63-09 (revisor): como R-v63-07"
+  },
+  {
+   "bloco": "nota 15 1893",
+   "antes": "RIBADENEIRA em 30 de novembro",
+   "depois": "RIBADENEIRA au 30 novembre",
+   "motivo": "R-v63-10 (revisor): como R-v63-07"
+  },
+  {
+   "bloco": "nota 16 1893",
+   "antes": "Ibid. em 26 de janeiro",
+   "depois": "Ibid. au 26 janvier",
+   "motivo": "R-v63-11 (revisor): como R-v63-07"
+  },
+  {
+   "bloco": "nota 23 1893",
+   "antes": "RIBADENEIRA, em 10 de setembro",
+   "depois": "RIBADENEIRA, au 10 septembre",
+   "motivo": "R-v63-12 (revisor): como R-v63-07"
+  }
+ ],
+ "duvidas_de_traducao": [
+  {
+   "bloco": "paragrafo 2",
+   "frances": "“ O heureuse et bonne nouvelle ! ô mort, venez bientôt ! ah ! qu’il y a longtemps que je vous désire !",
+   "traducao": "“Ó feliz e boa notícia! ó morte, vem depressa! ah! quanto tempo há que te desejo!",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "– “ Mon fils, à cela un médecin répondrait mieux que moi ; tout au plus, vous dirai-je que votre âme est en fort bon état",
+   "traducao": "– “Meu filho, a isso um médico responderia melhor do que eu; no máximo, dir-te-ei que a tua alma está em muito bom estado",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "“ Monseigneur, dois-je bientôt mourir ? ”",
+   "traducao": "“Senhor Bispo, devo morrer em breve?”",
+   "nota": "«Senhor Bispo»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "Est-ce la souffrance, la pauvreté, qui vous a ainsi dégoûté de la vie ?",
+   "traducao": "É o sofrimento, a pobreza, que te fez perder assim o gosto da vida?",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "O misérable vie, comment peut-on s’attacher si fort à toi !...",
+   "traducao": "Ó miserável vida, como podemos apegar-nos tanto a ti!...",
+   "nota": "«a ti» [«traducao» acertada por R-v63-01]"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "Saint Paul écrivant aux Hébreux leur dit : “ Nous sommes ici comme de pauvres bannis",
+   "traducao": "São Paulo, escrevendo aos hebreus, lhes diz: “Aqui somos como pobres desterrados",
+   "nota": "«desterrados»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "un pauvre homme nommé Préneste, depuis longtemps perclus de tous ses membres",
+   "traducao": "um pobre homem chamado Preneste, havia muito tempo paralítico de todos os membros",
+   "nota": "«Preneste»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Lorsqu’ils eurent chanté un moment, ils entendirent une agréable musique d’anges. Oh ! leur dit le moribond, n’entendez-vous pas les anges qui chantent ? laissez, laissez-les chanter ! ”",
+   "traducao": "Quando tinham cantado por um momento, ouviram uma agradável música de anjos. Oh! disse-lhes o moribundo, não ouvis os anjos que cantam? deixai, deixai-os cantar!”",
+   "nota": "aspas"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "rongée par un chancre et dévorée par les vers",
+   "traducao": "roída por um cancro e devorada pelos vermes",
+   "nota": "«cancro»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "“ Pourquoi lui disait-on, demandez-vous à Dieu un surcroît de souffrances ? vous êtes déjà couvert de plaies. ”",
+   "traducao": "“Por que, diziam-lhe, pede o senhor a Deus um acréscimo de sofrimentos? já está coberto de chagas.”",
+   "nota": "«o senhor»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "Voyez ce grand pape Innocent Ier",
+   "traducao": "Vede esse grande papa Inocêncio I",
+   "nota": "«Inocêncio»"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "mais voyez sainte Paule. Cette dame romaine",
+   "traducao": "mas vede Santa Paula. Essa dama romana",
+   "nota": "«Santa Paula»"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "La foule voyant ce bon vieillard attaché à la croix, voulaient mettre en pièces le proconsul",
+   "traducao": "A multidão, vendo esse bom velho preso à cruz, queriam despedaçar o procônsul",
+   "nota": "plural"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "sa tante sainte Tharsille",
+   "traducao": "a sua tia Santa Tarsila",
+   "nota": "«Tarsila»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "Voyez encore saint Nicolas de Tolentin[^23].",
+   "traducao": "Vede ainda São Nicolau de Tolentino[^23].",
+   "nota": "«Tolentino»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "appela son écuyer et lui dit",
+   "traducao": "chamou o seu escudeiro e lhe disse",
+   "nota": "«escudeiro»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "Quelle étrange conduite, M. F. ?",
+   "traducao": "Que conduta estranha, meus irmãos?",
+   "nota": "«M. F.»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "il lui dit : “ Viens ici, mon ami, qui es-tu ? ”",
+   "traducao": "disse-lhe: “Vem cá, meu amigo, quem és tu?”",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "Nous lisons dans l’Écriture sainte[^26], qu’Abimélech, prince fier et orgueilleux",
+   "traducao": "Lemos na Sagrada Escritura[^26], que Abimelec, príncipe soberbo e orgulhoso",
+   "nota": "«Abimelec»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "N’avais-je pas raison de vous dire que la mort est douce et consolante pour un bon chrétien ; car elle le délivre de toutes les misères de la vie et le met en possession des biens éternels.",
+   "traducao": "Eu tinha razão de vos dizer que a morte é doce e consoladora para um bom cristão; pois ela o liberta de todas as misérias da vida e o põe em posse dos bens eternos.",
+   "nota": "afirmativa"
+  },
+  {
+   "bloco": "nota 7 1893",
+   "frances": "ROM. XII, 24.",
+   "traducao": "Rm 12,24.",
+   "nota": "número"
+  },
+  {
+   "bloco": "nota 1 1893",
+   "frances": "Satutum est hominibus SEMEL mori. HEBR. IX, 27.",
+   "traducao": "Satutum est hominibus SEMEL mori. Hb 9,27.",
+   "nota": "«Satutum»"
+  },
+  {
+   "bloco": "nota 12 1893",
+   "frances": "Ibid. au 23 janvier, saint Clément, évêque d’Ancyre et martyr.",
+   "traducao": "Ibid. au 23 janvier, São Clemente, bispo de Ancira e mártir.",
+   "nota": "«Ancira» [«traducao» acertada por R-v63-08]"
+  },
+  {
+   "bloco": "nota 22 1893",
+   "frances": "Dicite jusio quoniam bene, quoniam fructum adinventionum suarum comedet. IS. III, 10.",
+   "traducao": "Dicite jusio quoniam bene, quoniam fructum adinventionum suarum comedet. Is 3,10.",
+   "nota": "«jusio»"
+  }
+ ],
+ "avisos_examinados": {
+  "nota 1 1893: francês": {
+   "aviso": "palavras francesas na tradução: est",
+   "exame": "A palavra «est» pertence ao latim da nota («Satutum est hominibus SEMEL mori»), copiado letra por letra; a tradução da nota é só a referência «Hb 9,27.»."
+  },
+  "nota 17 1893: francês": {
+   "aviso": "palavras francesas na tradução: est",
+   "exame": "A palavra «est» pertence ao latim da nota («Non est oblectamentum super cordis gaudium»), copiado letra por letra; a tradução da nota é só a referência «Eclo 30,16.»."
+  },
+  "paragrafo 15: frases": {
+   "aviso": "frases 20 no francês, 18 na tradução",
+   "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 20 e o português 18. A diferença de 2 vem de: «Hélas !» (1), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida. Uma frase a mais no francês, além do «hélas !» (que o português junta à frase seguinte em «Ai, do que fora…»): o «Eh !» de «Eh ! M.F., pouvons-nous», que o português une em «Ora, meus irmãos, podemos…»."
+  },
+  "paragrafo 16: frases": {
+   "aviso": "frases 29 no francês, 25 na tradução",
+   "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 29 e o português 25. A diferença de 4 vem de: «Hélas !» (1), «Eh bien !» (1) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida. Duas frases a mais no francês, além do «Hélas !» e do «Eh bien !» (que o português junta à frase seguinte): o «M. F. ?» de «Quelle étrange conduite, M. F. ?», em que a ferramenta conta «M. F.» e «F. ?» como duas frases, e o português traz «meus irmãos?» numa só."
+  }
+ },
+ "medidas": [
+  {
+   "bloco": "paragrafo 1",
+   "palavras": [
+    241,
+    225
+   ],
+   "razao": 0.93,
+   "frases": [
+    7,
+    7
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 2",
+   "palavras": [
+    835,
+    796
+   ],
+   "razao": 0.95,
+   "frases": [
+    40,
+    40
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 3",
+   "palavras": [
+    272,
+    257
+   ],
+   "razao": 0.94,
+   "frases": [
+    14,
+    13
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 4",
+   "palavras": [
+    345,
+    324
+   ],
+   "razao": 0.94,
+   "frases": [
+    27,
+    26
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 5",
+   "palavras": [
+    126,
+    120
+   ],
+   "razao": 0.95,
+   "frases": [
+    13,
+    12
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 6",
+   "palavras": [
+    163,
+    163
+   ],
+   "razao": 1.0,
+   "frases": [
+    10,
+    10
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 7",
+   "palavras": [
+    264,
+    238
+   ],
+   "razao": 0.9,
+   "frases": [
+    18,
+    18
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 8",
+   "palavras": [
+    260,
+    240
+   ],
+   "razao": 0.92,
+   "frases": [
+    11,
+    11
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 9",
+   "palavras": [
+    421,
+    382
+   ],
+   "razao": 0.91,
+   "frases": [
+    17,
+    17
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 10",
+   "palavras": [
+    225,
+    207
+   ],
+   "razao": 0.92,
+   "frases": [
+    11,
+    11
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 11",
+   "palavras": [
+    364,
+    359
+   ],
+   "razao": 0.99,
+   "frases": [
+    17,
+    17
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 12",
+   "palavras": [
+    236,
+    238
+   ],
+   "razao": 1.01,
+   "frases": [
+    12,
+    12
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 13",
+   "palavras": [
+    105,
+    94
+   ],
+   "razao": 0.9,
+   "frases": [
+    6,
+    6
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 14",
+   "palavras": [
+    136,
+    122
+   ],
+   "razao": 0.9,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 15",
+   "palavras": [
+    358,
+    334
+   ],
+   "razao": 0.93,
+   "frases": [
+    20,
+    18
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 16",
+   "palavras": [
+    383,
+    371
+   ],
+   "razao": 0.97,
+   "frases": [
+    29,
+    25
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 17",
+   "palavras": [
+    340,
+    336
+   ],
+   "razao": 0.99,
+   "frases": [
+    14,
+    14
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  }
+ ]
+}

@@ -4184,3 +4184,58 @@ esmolas de Judas, os herdeiros, o usurário e os dois pais de família).
   seguinte; dois de razão de palavras: o do §9, pela concisão do português,
   e o do §19, que veio do «tu» dos filhos ao pai (R-v62-21 a -25). Nenhuma
   frase omitida.
+
+## v63 — Vigésimo terceiro domingo depois de Pentecostes, «Sobre a morte do justo»
+
+Tarefa 2-15, 22/12/2026. Conferência: `revisao-traducao/v63.json`. Do lote
+de dez (v59 a v68) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo revisor e
+revisão em `oficina/revisaoopus.md`. Cerca de 5.500 palavras no francês
+(parágrafos e notas), em 17 parágrafos e 29 notas (26 de 1893 e 3 de 1883).
+Da morte do pecador e da do justo (§1), o sermão passa às vantagens de uma
+boa morte (§2–§12, o camponês de São Francisco de Sales, a alegria dos
+santos, o que o justo deixa e leva) e aos meios de bem morrer (§13–§17).
+Fecha o tomo 3.
+
+- **Cabeçalho e epígrafe.** Duas linhas: «VIGÉSIMO TERCEIRO DOMINGO DEPOIS
+  DE PENTECOSTES» e «Sobre a morte do justo». O latim letra por letra; a
+  linha francesa traduzida; a referência → «(Sl 115,15)», com a numeração da
+  Vulgata.
+- **Tratamento.** «Vós» ao auditório e nas falas a várias pessoas. «Tu» onde
+  o francês o tem (Deus a Jerusalém, Santo André à cruz, Cristo ao bom
+  ladrão, Abimelec ao escudeiro, Saul ao soldado) e no «mon ami» do relato.
+  São Francisco de Sales ao camponês, «tu» (o padre a um fiel); o camponês
+  ao bispo, «o senhor» e «Senhor Bispo»; «o senhor» também ao papa Inocêncio
+  (G-03).
+- **Parênteses de 1883.** Quatro: «(a morte)» (§2), «(Deus)» (§4),
+  «(inimigo)» (§10) e «(na morte)» (§14).
+- **O que ficou como a edição dá.** O «I. –» e o «II. –»; a aspa de
+  fechamento sem a de abertura (§4); o latim «Satutum» (nota 1) e «jusio»
+  (nota 22); as notas 15, 16 e 23 sem ponto final; a nota 7, «Rm 12,24.»,
+  como a edição dá, embora o texto do §4 seja de Rm 7,24 (G-05; o revisor
+  não o conferiu num texto bíblico).
+- **Erros da edição lidos pelo sentido.** «Lève toi», «laissez moi», «perce
+  moi» sem hífen; «vivéis», erro de digitação do rascunho, → «viveis» (§15;
+  R-v63-06).
+- **Vocabulário.** «comment peut-on s’attacher» → «como podemos apegar-nos»
+  (§3; R-v63-01); «sa seule présence» → «só a sua presença» (§12; R-v63-03);
+  «Monseigneur» → «Senhor Bispo»; «Eh !» → «Ora,»; «Le voici» → «Ei-lo».
+- **Notas.** As de 1893 com as referências bíblicas no padrão brasileiro e
+  os Salmos e os Reis na numeração da Vulgata («Sl 141,8; 54,7.», «1Rs 31.»,
+  «2Rs 18.»). As referências de Ribadeneira só de nome e data ficam em
+  francês, como a edição dá, também as que começam por «Ibid.»:
+  «RIBADENEIRA, au 14 avril.», «RIBADENEIRA au 1er février.», «RIBADENEIRA
+  au 30 novembre», «Ibid. au 26 janvier», «RIBADENEIRA, au 10 septembre»
+  (R-v63-07 a -12; ponto 5 do ciclo 5); na nota 12 a referência fica e o
+  nome do santo que a segue se traduz, «Ibid. au 23 janvier, São Clemente,
+  bispo de Ancira e mártir.» (R-v41-26). As duas notas do Venerável, de
+  1883, com a assinatura «(Nota do Venerável.)». As referências não foram
+  conferidas contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; doze correções do revisor, todas na conferência (12 mudanças, 24
+  dúvidas): as acima, mais «depois de se ter compadecido» (§10) e «que lhe
+  falem» (§12, duas vezes), sem o «se» indeterminado com pronome oblíquo.
+- **Avisos.** Dois de frases (§15, §16), pelas interjeições juntadas à frase
+  seguinte; dois de palavra francesa (notas 1 e 17), pelo latim. Nenhuma
+  frase omitida.
