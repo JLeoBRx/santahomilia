@@ -1,0 +1,188 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "paragrafo 1",
+   "frances": "dont nous parle le Psalmiste",
+   "traducao": "de que nos fala o Salmista",
+   "nota": "«Psalmiste» → «Salmista»; sem precedente conferido da forma"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "de manière à ne pas pouvoir en douter, que, malgré que nous ne fussions pas de mal",
+   "traducao": "de maneira a não poder duvidar disso, de que, embora não façamos mal",
+   "nota": "«malgré que… fussions» (erro de grafia da edição para «fassions») → «embora não façamos»; sentido pedido pela frase"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Les avez-vous faites uniquement pour Dieu, (de sorte) que le monde",
+   "traducao": "Fizestes essas obras unicamente para Deus, (de modo) que o mundo",
+   "nota": "parêntese de 1883: «(de sorte)» → «(de modo)»; «Les avez-vous faites» → «Fizestes essas obras» (evita o pronome enclítico «fizestes-as»)"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "Je vous laisse à penser ce que ces paroles",
+   "traducao": "Deixo-vos a pensar o que essas palavras",
+   "nota": "«Je vous laisse à penser» → «Deixo-vos a pensar»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "Étant d’une grande beauté, possédant de grandes richesses, jeune et bien faite ; tout le monde, ce semble, n’avait du cœur, des yeux que pour elle.",
+   "traducao": "Sendo de grande beleza, possuindo grandes riquezas, jovem e bem feita, todo o mundo, ao que parece, só tinha coração e olhos para ela.",
+   "nota": "o ponto e vírgula depois de «bien faite» parte a frase na edição; em português a frase corre com vírgula, sem mudar a ordem; registrada a escolha"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "(les Juifs,) par haine de ce que Jésus-Christ l’aimait, la prirent",
+   "traducao": "(os judeus,) por ódio de que Jesus Cristo a amava, tomaram-na",
+   "nota": "parêntese de 1883: «(les Juifs,)» → «(os judeus,)»; «de ce que» → «de que»; «judeus» em minúscula"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "frances": "saint Denis",
+   "traducao": "São Dionísio",
+   "nota": "«Denis» → «Dionísio» (a forma de uso em português para o apóstolo de Paris); sem precedente conferido; pergunta G"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "par sa mort et passion",
+   "traducao": "pela sua morte e paixão",
+   "nota": "«mort et passion» → «morte e paixão», sem artigo repetido, como o francês"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "capables de réjouir son maître[^1]. ”",
+   "traducao": "capazes de alegrar o seu dono[^1].”",
+   "nota": "«maître» da árvore → «dono»; pergunta G; a chamada fica antes do ponto"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "la nécessité de faire ce que son maître attend de lui pour recevoir son gage à la fin de l’année",
+   "traducao": "a necessidade de fazer o que o seu patrão espera dele para receber o seu salário no fim do ano",
+   "nota": "«domestique» → «criado»; «maître» → «patrão»; «gage» → «salário»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "que (nous) tous, chrétiens et nés dans le sein de l’Église catholique",
+   "traducao": "que (nós) todos, cristãos e nascidos no seio da Igreja católica",
+   "nota": "parêntese de 1883: «(nous)» → «(nós)»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "Si l’on reproche à ces chrétiens lâches leur indifférence",
+   "traducao": "Se se censura a esses cristãos covardes a sua indiferença",
+   "nota": "«l’on reproche» → «se censura»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "Vous dites que vous (ne faites) (point de mal), ce qui est très difficile à croire",
+   "traducao": "Dizeis que (não fazeis) (nenhum mal), o que é muito difícil de crer",
+   "nota": "dois parênteses de 1883: «(ne faites)» → «(não fazeis)», «(point de mal)» → «(nenhum mal)»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "si vous ne pratiquez pas les vertus qui conviennent (à votre état), vous ne laisserez pas d’être damnés",
+   "traducao": "se não praticais as virtudes que convêm (ao vosso estado), não deixareis de ser condenados",
+   "nota": "parêntese de 1883: «(à votre état)» → «(ao vosso estado)»; «ne pas laisser de» → «não deixar de»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "je ne sois moi-même réprouvé[^2]. ”",
+   "traducao": "eu mesmo seja reprovado[^2].”",
+   "nota": "o «ne» expletivo não se traduz; «réprouvé» → «reprovado»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "je tremble qu’il ne puisse pas me donner son éternité bienheureuse",
+   "traducao": "tremo de que ele não possa me dar a sua eternidade bem-aventurada",
+   "nota": "tradução direta, na ordem e com o sentido do francês; sem escolha especial"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "Que de pauvres chrétiens maintenant brûlent",
+   "traducao": "Quantos pobres cristãos queimam agora",
+   "nota": "«que de» exclamativo → «quantos»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "du nombre de ces avares qui ne perdent point d’occasion pour ramasser du bien",
+   "traducao": "do número desses avarentos que não perdem ocasião de juntar bens",
+   "nota": "«avare» → «avarento»; «du bien» → «bens»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "qui ne se font point de scrupule de travailler le saint jour du dimanche",
+   "traducao": "que não têm escrúpulo de trabalhar no santo dia de domingo",
+   "nota": "tradução direta, na ordem e com o sentido do francês; sem escolha especial"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "un ivrogne, qui, par le vin, devient moins raisonnable qu’une bête brute",
+   "traducao": "um beberrão, que, pelo vinho, se torna menos racional do que um bruto",
+   "nota": "«ivrogne» → «beberrão»; «bête brute» → «bruto»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "manquer (à l’autre,) ce n’est rien faire",
+   "traducao": "faltar (à outra,) não é fazer nada",
+   "nota": "parêntese de 1883: «(à l’autre,)» → «(à outra,)»; a vírgula dentro do parêntese fica como no francês"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "si vous médisez contre lui ; si vous le jugez témérairement",
+   "traducao": "se falais mal dele; se o julgais temerariamente",
+   "nota": "«médire contre» → «falar mal de»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "si vous laissez traîner les sentiments de votre cœur dans les sales pensées",
+   "traducao": "se deixais correr os sentimentos do vosso coração para os maus pensamentos",
+   "nota": "«sales pensées» → «maus pensamentos»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "parce qu’un seul péché détruit tout le mérite",
+   "traducao": "porque um só pecado destrói todo o mérito",
+   "nota": "«seul» antes do nome → «só»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "vous ne laisserez pas d’être damnés[^3]",
+   "traducao": "não deixareis de ser condenados[^3]",
+   "nota": "tradução direta, na ordem e com o sentido do francês; sem escolha especial"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "qui ne fait porter son jugement uniquement que sur l’omission",
+   "traducao": "que só faz recair o seu juízo sobre a omissão",
+   "nota": "«uniquement que» → «só»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Retirez-vous de moi, maudits ! allez au feu éternel",
+   "traducao": "Afastai-vos de mim, malditos! ide para o fogo eterno",
+   "nota": "imperativo com pronome: ênclise"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Non, non, malheureux pécheurs",
+   "traducao": "Não, não, infelizes pecadores",
+   "nota": "«malheureux» dirigido à assembleia (plural): «infelizes»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "si vous aviez fait de bonnes œuvres, par là vous les auriez effacés",
+   "traducao": "se tivésseis feito boas obras, por elas os teríeis apagado",
+   "nota": "tradução direta, na ordem e com o sentido do francês; sem escolha especial"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Mais, parce que vous avez négligé de faire",
+   "traducao": "Mas, porque negligenciastes fazer",
+   "nota": "tradução direta, na ordem e com o sentido do francês; sem escolha especial"
+  }
+ ],
+ "exames": {
+  "nota 18 1893: francês": "«des» vem do título «La Vie des Saints», que fica em francês porque título de obra não se traduz (seção 6.8)."
+ }
+}
