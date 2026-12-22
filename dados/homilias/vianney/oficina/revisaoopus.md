@@ -23,7 +23,7 @@ seção 9).
 |---|---|---|
 | 1 | v27 | aprovado na revisão 2 e fechado (2026-12-21): `portugues/v27.txt`, `revisao-traducao/v27.json`, entrada no diário oficial; aprovado pelo responsável em 2026-12-21 |
 | 2 | v28 | aprovado na revisão 2 e fechado (2026-12-22): `portugues/v28.txt`, `revisao-traducao/v28.json`, entrada no diário oficial; aprovado pelo responsável em 2026-12-22 («Aprovar v28 e seguir») |
-| 3 | v29 a v38 (lote de 10) | autorizado pelo responsável em 2026-12-22; entregue pelo tradutor; revisão 1 do lote (2026-12-22): DEVOLVIDO, os dez; resposta entregue; revisão 2 do lote (2026-12-22): APROVADO PARA FECHAMENTO, os dez; fechamento pelo revisor, um sermão por commit |
+| 3 | v29 a v38 (lote de 10) | autorizado pelo responsável em 2026-12-22; entregue pelo tradutor; revisão 1 do lote (2026-12-22): DEVOLVIDO, os dez; resposta entregue; revisão 2 do lote (2026-12-22): APROVADO PARA FECHAMENTO, nove; o v33 DEVOLVIDO na revisão 2 do v33 (duas respostas G não aplicadas); fechamento pelo revisor, um sermão por commit |
 
 ## Próxima tarefa
 
@@ -1363,6 +1363,13 @@ deste lote).
 
 **Veredito: APROVADO PARA FECHAMENTO, os dez.**
 
+**Correção do revisor (2026-12-22, no fechamento do v33):** o veredito vale
+para nove. O v33 fica DEVOLVIDO: duas respostas G da revisão 1 decidiam
+mudar o texto e não foram aplicadas. A resposta do tradutor registrou a
+G-04 como «aprovado o termo, sem mudança no texto», e a G-05 sem a mudança.
+A frase «todos os itens aplicados», abaixo, não vale para o v33. Os itens
+estão em «Revisão 2 do v33», no fim deste arquivo.
+
 - **Texto:** as correções de todos os itens (R-v29-01 a R-v38-05 e os
   gerais R-L3-01 a R-L3-04) foram aplicadas como pedidas. O revisor as
   conferiu palavra por palavra no diff de cada rascunho, entre a revisão 1
@@ -1417,3 +1424,32 @@ com o seu commit:
 
 `oficina/especificacoes/vNN.json` e as seções «## vNN» do diário de
 trabalho ficam como histórico.
+
+### Revisão 2 do v33 — 2026-12-22
+
+**Veredito: DEVOLVIDO (só o v33).** O resto da resposta à revisão 1 está
+certo; faltam as duas respostas G que mudam o texto.
+
+**R2-v33-01 | G-04 não aplicada.** A resposta escolheu «Saúde», não
+«Salvação»: «Salut en Jésus-Christ», no começo das cartas, é a saudação.
+§2, «“Salvação em Jesus Cristo Nosso Senhor» → «“Saúde em Jesus Cristo
+Nosso Senhor».
+
+**R2-v33-02 | G-05 não aplicada.** «fumier» → «monturo», como no v25. São
+três vezes, todas no §4, e não quatro, como a revisão 1 tinha dito (erro
+de contagem do revisor):
+
+- «o santo homem Jó, sobre o seu estrume» → «sobre o seu monturo»;
+- «para um estrume no canto das ruas» → «para um monturo no canto das ruas»;
+- «e só ele, sobre o seu estrume» → «sobre o seu monturo».
+
+Ajuste a concordância, se for preciso.
+
+**Para a resposta:** uma seção «### Resposta à revisão 2 (v33)» no diário,
+com APLICADO e o antes e o depois literais de cada item; as mudanças na
+especificação; as linhas do log que citam o texto antigo (v33-G-04, v33-G-05
+e as de vocabulário de «Salut» e «fumier») corrigidas no lugar, com o texto
+antigo guardado na resposta; a parte F atualizada; `medir-rascunho`,
+`verificar-espec`, `verificar-diario` e os testes; commit «Vianney 2-12
+(oficina): resposta à revisão 2 do v33», push, e pare.
+
