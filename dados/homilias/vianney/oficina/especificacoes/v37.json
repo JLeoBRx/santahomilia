@@ -1,0 +1,201 @@
+{
+ "mudancas": [
+  {
+   "bloco": "paragrafo 10",
+   "antes": "eles, dirigindo-se a ele mesmo sem o conhecer, ele lhes deu boa mesa",
+   "depois": "tendo-se estes dirigido a ele mesmo sem o conhecer, ele lhes deu boa mesa",
+   "motivo": "Segunda leitura: o francês é «ceux-ci s’étant adressés à lui-même sans le connaître»: o sujeito é «estes» (os arqueiros), com gerúndio composto; o rascunho anterior deixava dois sujeitos soltos"
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "paragrafo 2",
+   "frances": "I. – Si je demandais à un enfant ce que c’est que mentir, il me répondrait : “ Monsieur le curé, mentir, c’est parler contre sa pensée, c’est dire une chose et en penser une autre. ”",
+   "traducao": "I. – Se eu perguntasse a uma criança o que é mentir, ela me responderia: “Senhor cura, mentir é falar contra o seu pensamento, é dizer uma coisa e pensar outra.”",
+   "nota": "«Monsieur le curé» → «Senhor cura»; a vírgula entre o sujeito (infinitivo) e «c’est» sai; sem precedente conferido de «Senhor cura»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "vous dites vite qu’il est un fripon, un adroit, que vous n’auriez jamais dit cela de lui",
+   "traducao": "dizes logo que é um velhaco, um esperto, que nunca terias dito isso dele",
+   "nota": "«tu» (mesmo trecho); «fripon» → «velhaco», «adroit» → «esperto»; sem precedente"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "et cela, jusqu’à un sou",
+   "traducao": "e isso, até o último soldo",
+   "nota": "«sou/sol» → «soldo»; sem precedente conferido"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "iriez-vous (vous-)même ?",
+   "traducao": "iríeis (vós) mesmos?",
+   "nota": "o parêntese cobre «vous-» → «vós»; «même» → «mesmos» (plural)"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "dans la vie de saint Anthime",
+   "traducao": "na vida de Santo Antimo",
+   "nota": "«Anthime» → «Antimo»; sem precedente"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "ceux-ci s’étant adressés à lui-même sans le connaître, il leur fit faire bonne chère",
+   "traducao": "tendo-se estes dirigido a ele mesmo sem o conhecer, ele lhes deu boa mesa",
+   "nota": "«faire bonne chère» → «dar boa mesa»; ver C (segunda leitura)"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "un homme nommé Phocas, qui était jardinier",
+   "traducao": "um homem chamado Fócas, que era jardineiro",
+   "nota": "«Phocas» → «Fócas»; sem precedente"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "Ananie et à Saphire sa femme",
+   "traducao": "Ananias e a Safira, sua mulher",
+   "nota": "«Ananie» → «Ananias»; «Saphire» → «Safira»; sem precedente"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "saint Jacques, évêque de Nisibe en Mésopotamie, qui vivait dans le quatrième siècle",
+   "traducao": "São Tiago, bispo de Nísibis, na Mesopotâmia, que vivia no quarto século",
+   "nota": "«Nisibe» → «Nísibis»; sem precedente"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "dans la ville de Togaste en Afrique, un évêque nommé Firmin",
+   "traducao": "na cidade de Tagaste, na África, um bispo chamado Firmino",
+   "nota": "«Togaste» → «Tagaste» (forma de uso); «Firmin» → «Firmino»; sem precedente"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "frances": "(n’auriez)-vous à vendre que pour un sol, vous mentez",
+   "traducao": "(tivésseis) para vender apenas por um soldo, mentis",
+   "nota": "o parêntese cobre «n’auriez» → «tivésseis»; sem o «vós» expresso"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Gardez-vous bien, nous dit Jésus-Christ, de fréquenter toute personne qui use de fourberie",
+   "traducao": "Guardai-vos bem, nos diz Jesus Cristo, de frequentar toda pessoa que usa de fraude",
+   "nota": "«fourberie» → «fraude»; imperativo com pronome: ênclise"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "lequel doit être un fidèle imitateur de son Dieu qui est la droiture et la vérité même, que de penser une chose et de dire l’autre",
+   "traducao": "o qual deve ser um fiel imitador do seu Deus, que é a retidão e a própria verdade, do que pensar uma coisa e dizer outra",
+   "nota": "«la vérité même» → «a própria verdade»; «l’autre» → «outra» (sem artigo)"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "nous recommande de ne jamais mentir : “ Dites oui ou non, cela est ou cela n’est pas[^1]. ”",
+   "traducao": "nos recomenda que nunca mintamos: “Dizei sim ou não, isso é ou isso não é[^1].”",
+   "nota": "«de ne jamais mentir» (recomendação) → «que nunca mintamos»; a chamada fica antes do ponto"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "ennemis de tout mensonge et de toute dissimulation[^2] ? Oui, M.F.",
+   "traducao": "inimigas de toda mentira e de toda dissimulação[^2]? Sim, meus irmãos",
+   "nota": "a citação abre com aspas que nunca se fecham e termina em «?» na edição; mantidas as aspas abertas e o «?»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "c’est dans ce sens que l’on dit que presque tous les hommes sont menteurs",
+   "traducao": "é nesse sentido que se diz que quase todos os homens são mentirosos",
+   "nota": "«l’on dit» → «se diz»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "qui est d’autant plus dangereuse que tout la favorise et la fomente",
+   "traducao": "que é tanto mais perigoso quanto tudo o favorece e o fomenta",
+   "nota": "«habitude» é feminino em francês e «hábito» masculino em português: «perigoso», «o favorece»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Pour vous en donner autant d’horreur que vous en devez avoir",
+   "traducao": "Para vos dar tanto horror disso quanto deveis ter",
+   "nota": "tradução direta, na ordem e com o sentido do francês; sem escolha especial"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "Mais, direz-vous, en combien de manières est-ce que l’on ment ? Le voici, M.F., écoutez-le bien.",
+   "traducao": "Mas, direis, de quantas maneiras se mente? Eis aqui, meus irmãos, escutai-o bem.",
+   "nota": "«Le voici» → «Eis aqui»; «est-ce que l’on ment» → «se mente»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "L’on ment 1° par orgueil, quand l’on raconte ce que l’on a fait ou dit et qu’on l’augmente[^3], que l’on dit plus qu’il n’y en a",
+   "traducao": "Mente-se 1º por orgulho, quando se conta o que se fez ou disse e se o aumenta[^3], quando se diz mais do que houve",
+   "nota": "«l’on» → «se»; «que l’on dit plus qu’il n’y en a» → «quando se diz mais do que houve»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "l’on ment pour porter perte à son prochain",
+   "traducao": "mente-se para causar prejuízo ao próximo",
+   "nota": "«porter perte» → «causar prejuízo» em todo o sermão"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "comme font les domestiques ou les enfants qui voient des gens de la maison voler leurs maîtres",
+   "traducao": "como fazem os criados ou os filhos que veem pessoas da casa roubar os seus patrões",
+   "nota": "«maîtres» → «patrões»; «domestiques» → «criados»; «veem» (grafia do projeto) com infinitivo não flexionado"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "et étant interrogés, soutiennent que cela n’est pas, qu’ils ne les ont jamais vus",
+   "traducao": "e, interrogados, sustentam que isso não é, que nunca as viram",
+   "nota": "a vírgula depois de «e» entra (inciso marcado)"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "ou bien, c’est quand nous sommes appelés en justice, et que nous ne disons pas la vérité pour ne pas faire condamner les personnes que nous aimons",
+   "traducao": "ou ainda, é quando somos chamados à justiça, e não dizemos a verdade para não fazer condenar as pessoas que amamos",
+   "nota": "«ou bien» → «ou ainda»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "nous mentons pour attraper quelqu’un, ou pour faire rire et amuser la compagnie",
+   "traducao": "mentimos para enganar alguém, ou para fazer rir e divertir a companhia",
+   "nota": "«attraper» → «enganar»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "6° nous mentons en nous confessant",
+   "traducao": "6º mentimos ao nos confessarmos",
+   "nota": "tradução direta, na ordem e com o sentido do francês; sem escolha especial"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "de quelque côté que nous considérions le mensonge et la duplicité, ils nous doivent paraître infiniment odieux",
+   "traducao": "de qualquer lado que consideremos a mentira e a duplicidade, devem parecer-nos infinitamente odiosas",
+   "nota": "a ênclise de «parecer-nos» vem do infinitivo"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "D’abord, du côté de Dieu, qui est la vérité même, ennemi de tout mensonge.",
+   "traducao": "Primeiro, do lado de Deus, que é a própria verdade, inimigo de toda mentira.",
+   "nota": "frase sem verbo principal na edição; mantida"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Hélas ! M.F., que nous connaissons peu ce que c’est que ce péché ?",
+   "traducao": "Ai! meus irmãos, como conhecemos pouco o que é este pecado?",
+   "nota": "frase exclamativa fechada com «?» na edição; mantido o «?»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "nous ravissent le ciel pour jamais",
+   "traducao": "nos arrebatam o céu para sempre",
+   "nota": "«ravir» → «arrebatar»"
+  }
+ ],
+ "exames": {
+  "paragrafo 9: razao": "contei as frases nos dois lados: 9 no francês (sem contar o fragmento «M.F.») e 9 na tradução; cada «me direz-vous» (7 vezes) vira «direis», o que encurta o português; nenhuma frase foi omitida.",
+  "paragrafo 10: meus irmãos": "«M.F.» aparece 3 vezes no francês (pour vous donner, M.F.; Oui, M.F.; Dites-moi, M.F.) e «mes frères» 1 vez, dita pelo santo; todos viram «meus irmãos»: 4 na tradução.",
+  "nota 4 1893: francês": "«est» vem do latim «Malum est» e «est bona» da nota; é latim, não francês; nenhuma palavra francesa.",
+  "nota 5 1893: francês": "«est» vem do latim «non est bona» da nota; é latim, não francês.",
+  "nota 7 1893: francês": "«des» vem do título «La Vie des Saints», que fica em francês porque título de obra não se traduz (seção 6.8).",
+  "nota 11 1893: francês": "«Est» é a abreviatura brasileira do livro de Ester («Est 7,10»), não palavra francesa.",
+  "nota 14 1893: francês": "«des» vem do título «Vie des Pères du désert», que fica em francês porque título de obra não se traduz (seção 6.8)."
+ }
+}
