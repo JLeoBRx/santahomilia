@@ -3951,3 +3951,55 @@ remédios (a Virgem e São José, §25; Susana e São Martiniano, §26).
   seguinte; um de razão de palavras (§8); quatro de palavra francesa (notas
   2, 12, 13 e 19), pelo latim e pelo título em francês. Nenhuma frase
   omitida.
+
+## v59 — Vigésimo domingo depois de Pentecostes, «Dever dos pais para com os filhos»
+
+Tarefa 2-15, 22/12/2026. Conferência: `revisao-traducao/v59.json`. Do lote
+de dez (v59 a v68) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo revisor e
+revisão em `oficina/revisaoopus.md`. Cerca de 7.300 palavras no francês
+(parágrafos e notas), em 26 parágrafos e 7 notas, todas de 1893. O sermão
+parte do oficial de Cafarnaum, que creu com toda a sua casa, e dos exemplos
+da Escritura (§1); trata dos deveres dos pais com os filhos pequenos
+(§6–§15) e com os filhos grandes (§16–§23), e acaba no pecado dos pais e no
+conselho aos filhos (§24–§26).
+
+- **Cabeçalho e epígrafe.** Duas linhas: «VIGÉSIMO DOMINGO DEPOIS DE
+  PENTECOSTES» e «Dever dos pais para com os filhos». O latim letra por
+  letra; a linha francesa traduzida com a sua construção, «Ele creu, ele e
+  toda a sua casa.»; a referência → «(Jo 4,53)».
+- **Tratamento.** «Vós» ao auditório e aos pais. «Tu» nas apóstrofes a um só
+  ouvinte, do «mon ami» ou do «ma mère» até o «M.F.», o plural ou o fim do
+  parágrafo (R-v27-01, R-v41-15): «Vê-as», «ouve-las» (§5; R-v59-04, -05);
+  no §19, o pregador fala à «ma mère» até o fim do parágrafo, «examina o que
+  acontecerá» (R-v59-06). O «Meu amigo» do §3 fica sem trecho em «tu»,
+  porque nenhuma forma de 2ª pessoa o segue (G-01). Entre personagens, a uma
+  só pessoa, «tu»: a mãe e a filha, o pai e o filho, a vizinha, o pregador à
+  mãe do relato. A testemunha do fogo ao pregador, «o senhor» (R-v28-01);
+  «M. le curé» → «o senhor pároco».
+- **Parênteses de 1883.** Um, «(à mon sujet)» (§11), em volta de «ao meu
+  assunto».
+- **O que ficou como a edição dá.** As reticências «?...» e «....» do §25; o
+  travessão dos diálogos; as perguntas negativas que a edição fecha com «?».
+- **Erros da edição lidos pelo sentido.** «IL y a» (§13); «au-contraire» com
+  hífen (§18); «Comprendrez vous» sem hífen; «Vas seulement» (§19), lido «Va
+  seulement», «Vai lá» (R-v59-11).
+- **Vocabulário.** «montrer dans tout son jour» → «mostrar em toda a sua
+  luz» (§2, §25; R-v59-02, -03); «Pars toujours» → «Vai assim mesmo» (§19,
+  §21; R-v59-08, -09); «le moins du monde» → «por pouco que seja» (§19;
+  R-v59-07); «me direz-vous» → «dir-me-eis»; «Le voici» → «Ei-lo»; «Il est
+  rapporté» → «Conta-se»; «cabaret» → «taberna»; «maîtres et maîtresses» →
+  «patrões e patroas».
+- **Notas.** As sete de 1893, referências bíblicas no padrão brasileiro, com
+  os Reis na numeração da Vulgata: «Gn 24.», «1Rs 1 e 2.», «Lc 1.», «2Mc
+  7.», «At 10,2.», «Jo 4,53.», «Tb 7.». As referências não foram conferidas
+  contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; onze correções do revisor, todas na conferência (11 mudanças, 25
+  dúvidas): as acima, mais «não ouso dizer-vo-lo» (§2) e «sem poder dar-vos
+  a conhecer tudo» (§25; R-v59-10).
+- **Avisos.** Sete de frases (§2, §5, §11, §13, §16, §17, §19), pelas
+  interjeições juntadas à frase seguinte e pelo ponto de «M.F.»; três de
+  razão de palavras (§12, §14, §23), pela concisão do português. Nenhuma
+  frase omitida.
