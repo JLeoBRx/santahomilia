@@ -2809,3 +2809,74 @@ odioso a Deus e aos homens (§2–§8); 2º de quantas maneiras o cometemos
 - **Avisos.** Cinco: quatro de palavra francesa nas notas 9, 11, 21 e 22 (a
   sigla «Est» e o título da obra); um de frases
   (§4). Nenhuma frase omitida.
+
+## v42 — Décimo primeiro domingo depois de Pentecostes, «Sobre o Juízo temerário»
+
+Tarefa 2-13, 22/12/2026. Conferência: `revisao-traducao/v42.json`. Do lote
+de dez (v39 a v48) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo
+tradutor (`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo
+revisor e revisão em `oficina/revisaoopus.md`. Cerca de 6.900 palavras em 24
+parágrafos e 17 notas (16 de 1893, 1 de 1883). É o primeiro dos três
+sermões do mesmo domingo (v42 a v44). O §1 parte da oração do fariseu e
+anuncia o plano: 1º o mal do juízo temerário (§2–§18); 2º os meios de nos
+garantir dele (§19–§24).
+
+- **Cabeçalho e epígrafe.** Duas linhas: «DÉCIMO PRIMEIRO DOMINGO DEPOIS
+  DE PENTECOSTES» e «Sobre o Juízo temerário», com a maiúscula da edição. O
+  latim fica letra por letra, com o «coeteri» e o espaço antes dos dois
+  pontos da edição; a linha francesa, que se dirige a Deus, → «Eu vos
+  agradeço, ó meu Deus, porque não sou como os outros homens…»; «(Lc
+  18,11)».
+- **Tratamento.** «Vós» aos fiéis. «Tu» nas falas a uma só pessoa: a santa
+  Virgem ao solitário (§3), o religioso ao irmão tranquilo (§10), o diálogo
+  do §12 a partir do «meu amigo» e Santo Agostinho ao orgulhoso, no §9, pela
+  revisão (R-v42-08: «Ah! infeliz orgulhoso… ousas julgar o teu irmão»),
+  porque a apóstrofe é a um só (seção 6.2), como o «homme sensuel» do v06.
+  A apóstrofe à virtude do §10 fica em «vós», como o francês. Santo Antônio
+  fala ao ancião com deferência: «meu pai, não é verdade que o senhor fez
+  uma boa viagem?» (§23).
+- **Parênteses de 1883.** Os trinta e sete, cada um em volta da palavra
+  portuguesa correspondente: no §1, «(por um) tão mau (defeito)» e
+  «mostrar-vos (isso)»; no §17, «semelhante (ao) desse fariseu»
+  (R-v42-25), em que o parêntese guarda o que 1883 supre e se junta com o
+  «desse».
+- **O que ficou como a edição dá.** A frase obscura do §12, «nunca me disse
+  nada que não fosse de dizer»; a citação de São Pacômio sem aspa de fecho
+  (§22).
+- **Erros da edição lidos pelo sentido.** «déserts» com «s» a mais (§3,
+  «dos Padres do deserto»).
+- **Pontuação.** «Hélas !» → «Ai,», juntado à frase seguinte. «Voyez-vous
+  …!» exclamativo → «Vedes esse famoso fariseu», «Vedes esse orgulho»,
+  «Vedes, meus irmãos, a maneira…», sem o «vós» decalcado (R-v42-12,
+  R-v42-13, R-v42-20). No §19, a inversão vem do «peut-être», não de
+  pergunta: «Talvez, deveis pensar convosco mesmos, ele não cresse fazer
+  mal» (R-v42-18).
+- **Vocabulário.** «tourner en mal / en bien» → «tomar em má / boa parte»
+  (§2, §21; R-v42-02 a R-v42-05, R-v42-21); «réduit dans un coin» →
+  «recolhido a um canto do templo» (§5); «un tel», «une telle» → «fulano»,
+  «fulana» (§12); «un bon ivrogne» → «um bom beberrão» (§12); «il ne faut
+  pas lui en savoir gré» → «não se lhe deve agradecer por isso» (§12,
+  R-v42-10), que é proibição; «que sait-on ?» → «quem sabe?» (§20); «saint
+  Jean l’Aumônier» → «São João Esmoler» (§22, R-v42-22), a forma do
+  projeto; «retenue» → «comedimento» (§23).
+- **Notas.** As dezesseis de 1893: as referências bíblicas no padrão
+  brasileiro («Jo 7,20, etc.», «Mt 7; Tb 4,16»); o latim das notas 14 e 16
+  letra por letra, com a referência latina da nota 16 («Vita S. Augustini,
+  auctore Possidio. Patr. Lat., t. XXXII, 52.») como está; «Vie des Pères
+  du désert, t. I, p.327.» na nota 15; a nota 17, em prosa, traduzida. A nota
+  13, de 1883, traduzida. As referências não foram conferidas contra um
+  texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; vinte e oito correções do revisor, todas na conferência (28
+  mudanças, 30 dúvidas): as acima, «me direz-vous» → «dir-me-eis» (§6, §9),
+  o subjuntivo depois de «talvez» (§12, §13: «Mas talvez me digais que
+  vistes e ouvistes»), «e ei-lo, no meio da noite, à porta» (§13), o «les»
+  que retoma «as palavras e as ações» (§1, «censura-as, julga-as,
+  condena-as»), a regência «aquilo de que mais gostas» (§3), «quantas almas
+  conduzes ao inferno» (§14), «Deu-lhes esta bela resposta» (§19), o futuro
+  do subjuntivo «se entretiver» (§17) e «deixava escapar palavras» (§22).
+- **Avisos.** Quatro de frases (§8, §9, §13, §18), pelos «Ai,» juntados à
+  frase seguinte; um de razão de palavras (§6); um de «meus irmãos» (§10);
+  um de palavra francesa na nota 15, que é o título da obra. Nenhuma frase
+  omitida.
