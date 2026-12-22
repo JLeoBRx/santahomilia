@@ -1,0 +1,231 @@
+{
+ "mudancas": [
+  {
+   "bloco": "paragrafo 13",
+   "antes": "de algum outro libertinagem que não ouso nomear",
+   "depois": "de alguma outra libertinagem que não ouso nomear",
+   "motivo": "Segunda leitura (C-01): concordância de gênero de «libertinagem»."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "poderá arrebatar-no-las nem diminuí-las",
+   "depois": "poderá arrebatá-las de nós nem diminuí-las",
+   "motivo": "Segunda leitura (C-02): o clítico duplo depois de «jamais nada» não se sustentava; «nous les ravir» → «arrebatá-las de nós»."
+  },
+  {
+   "bloco": "paragrafo 1",
+   "antes": "que deviam acontecer-lhes",
+   "depois": "que lhes deviam acontecer",
+   "motivo": "Segunda leitura (C-03): próclise ao auxiliar depois de «que» (R-v27-03)."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "que deve examinar-me",
+   "depois": "que me deve examinar",
+   "motivo": "Segunda leitura (C-04): próclise depois de «que» (R-v27-03)."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "e que deves obedecer-lhes de bom coração",
+   "depois": "e que lhes deves obedecer de bom coração",
+   "motivo": "Segunda leitura (C-05): próclise depois de «que» (R-v27-03)."
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "correrão (pelos) abismos",
+   "depois": "correrão (nos) abismos",
+   "motivo": "Segunda leitura (C-06): o suprimento «(dans)» → «(nos)», com o artigo contraído dentro do parêntese."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "no tocante aos bem-aventurados",
+   "depois": "em relação aos bem-aventurados",
+   "motivo": "Segunda leitura (C-07): «par rapport à» → «em relação a» (v06 §12, v10 §1)."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "no tocante à felicidade dos bem-aventurados",
+   "depois": "em relação à felicidade dos bem-aventurados",
+   "motivo": "Segunda leitura (C-08): o mesmo precedente."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "diante de um espelho,",
+   "depois": "diante de um vidro de espelho,",
+   "motivo": "Segunda leitura (C-09): «glace de miroir» → «vidro de espelho» (v20 §17)."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "num potro",
+   "depois": "num cavalete",
+   "motivo": "Segunda leitura (C-10): «chevalet» → «cavalete» (v22 §8)."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "o ébrio no seu vinho",
+   "depois": "o bêbado no seu vinho",
+   "motivo": "Segunda leitura (C-11): «ivrogne» → «bêbado» (v08 §5, v09 §7)."
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "paragrafo 7",
+   "frances": "qu’il ne sera plus à lui-même",
+   "traducao": "que já não pertencerá a si mesmo",
+   "nota": "«ne plus être à soi-même» → «já não pertencer a si mesmo» (sentido de estar fora de si); alternativa «já não estará em si»"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "je languis d’amour, que je ne vis plus ; mais que je meurs à toute heure !...Oh",
+   "traducao": "eu desfaleço de amor, que já não vivo; mas que morro a toda hora!...Oh",
+   "nota": "«languir d’amour» → «desfalecer de amor» (Cântico dos Cânticos, «langueo amore»); a edição junta «!...Oh» sem espaço, e o português também"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "vous devriez être les premiers à les y porter par vos paroles et vos bons exemples",
+   "traducao": "deveríeis ser os primeiros a levá-los a isso pelas vossas palavras e pelos vossos bons exemplos",
+   "nota": "a frase «bien loin de ne pas donner le temps à vos enfants… vous devriez être les premiers» tem plural («les premiers»): pela lição 5 (R-v27-01) o plural devolve ao «vós», e a frase inteira vai para «vós»; os trechos vizinhos, com «étant pécheur» e o singular, ficam em «tu»; pergunta G"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "si vous vous comportez autrement, vous êtes perdus ;",
+   "traducao": "se vos comportais de outro modo, estais perdidos;",
+   "nota": "«vous êtes perdus» é plural masculino: pela lição 5 (R-v27-01) a oração vai para «vós», e a oração só, porque em seguida «jugez-vous vous-même» (singular) volta ao «tu»; pergunta G"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "mais ce qui me donne de l’inquiétude, c’est que je n’ai rien fait pour le mériter",
+   "traducao": "mas o que me dá inquietação é que nada fiz para merecê-la",
+   "nota": "sai a vírgula antes de «c’est que»; «le mériter» → «merecê-la»: o «le» francês é neutro e a edição não diz o antecedente; entendi «essa felicidade» do contexto; alternativa «merecê-lo» (pergunta G)"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "si vous aviez passé une partie de la nuit en prières, bien loin d’être fâché, vous sentiriez au dedans de vous-mêmes une certaine joie",
+   "traducao": "se tivésseis passado uma parte da noite em orações, bem longe de estar aborrecido, sentiríeis dentro de vós mesmos uma certa alegria",
+   "nota": "a frase tem uma marca de singular («fâché») e uma de plural («vous-mêmes»); pela lição 5 (R-v27-01) o plural manda, e a frase inteira vai para «vós»; o singular «fâché» fica como a edição dá («estar aborrecido»); pergunta G"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "sans en pouvoir venir à bout",
+   "traducao": "sem poderes conseguir isso",
+   "nota": "«venir à bout» → «conseguir»; o infinitivo flexionado na 2.ª pessoa («poderes»)"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "(Peut-on le comparer) avec les horreurs qui se passent à celle du pécheur",
+   "traducao": "(Pode-se compará-lo) com os horrores que se passam na do pecador",
+   "nota": "a frase da edição não tem verbo principal fora do parêntese e o «le» não tem antecedente claro; mantive o parêntese suprido pelo editor e traduzi «à celle du pécheur» → «na do pecador» (a morte do pecador)"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "Point d’autre réponse, mon ami : “ Ah ! c’est pour gagner le beau ciel, encore l’avons-nous pour rien",
+   "traducao": "Nenhuma outra resposta, meu amigo: “Ah! é para ganhar o belo céu, e ainda assim o temos por nada",
+   "nota": "o «tu» (sem verbo) continua; «encore l’avons-nous pour rien» → «e ainda assim o temos por nada» (acrescentei «e» e «assim»; registro)"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "Sa fureur (ne) se trouvant pas encore assez satisfaite, il inventa un autre supplice, le voici",
+   "traducao": "O seu furor (não) se achando ainda bastante satisfeito, inventou outro suplício, eis qual",
+   "nota": "o parêntese «(ne)» exige que «pas» fique sem par: em português «(não)» é uma palavra só; a vírgula entre o gerúndio e o verbo fica (inciso longo); «le voici» → «eis qual:»"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "que vous êtes aveugles de (ne) pas travailler à en mériter qui ne finiront jamais",
+   "traducao": "como sois cegos de (não) trabalhar para merecer algumas que jamais acabarão",
+   "nota": "«à en mériter qui» → «para merecer algumas que» (o «en» partitivo → «algumas», acrescentado)"
+  },
+  {
+   "bloco": "epigrafe",
+   "frances": "Réjouissez-vous, faites éclater votre joie, parce qu’une grande récompense vous est promise / dans le ciel.",
+   "traducao": "Alegrai-vos, fazei rebentar a vossa alegria, porque uma grande recompensa vos está prometida / no céu.",
+   "nota": "o francês quebra a frase em duas linhas depois de «promise»; a quebra fica em «prometida / no céu», no ponto correspondente, e a ferramenta exige as quatro linhas"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "Mais, pensez-vous en vous-même, quand nous serons dans le ciel, nous serons bien tous heureux de même. Oui, mon ami, mais il y a quelque chose à distinguer",
+   "traducao": "Mas, pensas em ti mesmo, quando estivermos no céu, todos seremos bem felizes do mesmo modo. Sim, meu amigo, mas há algo a distinguir",
+   "nota": "início do «tu»: «pensez-vous en vous-même» (singular «même»); fim: «Oui, mon ami, mais il y a quelque chose à distinguer» (sem verbo em 2.ª pessoa); depois só «nous» e frases impessoais"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Non, me direz-vous. – Et qu’allez-vous devenir, mon frère, puisque vous tenez le chemin",
+   "traducao": "Não, dir-me-ás. – E que será de ti, meu irmão, já que segues o caminho",
+   "nota": "continua o «tu» do §9 (o interlocutor é o mesmo): «mon frère» + «vous tenez» → «segues»; «qu’allez-vous devenir» → «que será de ti»; «puisque» antecipada → «já que» (a edição a põe depois do vocativo, depois da pergunta)"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Il faudrait, ma sœur, être un peu plus soumise à votre mari",
+   "traducao": "Seria preciso, minha irmã, ser um pouco mais submissa ao teu marido",
+   "nota": "a interlocutora muda para «ma sœur» (feminino singular: «soumise»); «tu» continua; início da fala à mulher"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "N’est-ce pas, ma sœur, que toutes ces ravissantes beautés dont les saints sont enivrés vous font envie ?",
+   "traducao": "Não é verdade, minha irmã, que todas essas arrebatadoras belezas de que os santos estão inebriados te dão inveja?",
+   "nota": "início do «tu»: «ma sœur» (feminino singular); «font envie» → «dão inveja»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "Et vous, mon frère, que pensez-vous de tout cela ? De quel côté portez-vous (vos) désirs ?",
+   "traducao": "E tu, meu irmão, que pensas de tudo isso? Para que lado levas os (teus) desejos?",
+   "nota": "início do «tu»: «Et vous, mon frère» (a edição muda de interlocutor); o possessivo suprido leva o artigo «os» fora do parêntese, acrescentado pelo português"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "J’ai dit, mon ami, que quand vous avez passé les nuits dans les excès du vice",
+   "traducao": "Eu disse, meu amigo, que quando passaste as noites nos excessos do vício",
+   "nota": "início do «tu» do §13: «mon ami» + «vous avez passé»; o interlocutor é o mesmo do §12"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "Dites-moi, mon ami, vous serait-il aussi pénible que vos parents vous grondent",
+   "traducao": "Dize-me, meu amigo, ser-te-ia tão penoso que os teus pais te repreendam",
+   "nota": "início do «tu» do §14 («mon ami»); «Dites-moi, mon ami» → «Dize-me, meu amigo» (v07 §20, v23 §4)"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "Voyez ce qu’ont fait les saints pour se la procurer. Allez, mon F., dans ces antres",
+   "traducao": "Vede o que fizeram os santos para a obter. Vai, meu irmão, a esses antros",
+   "nota": "«Voyez» (sem marca nova) fica em «vós», porque vem depois da réplica plural; o «tu» começa em «Allez, mon F.» (singular): «mon F.» → «meu irmão» (abreviatura desfeita); o trecho vai até «Tous vous diront que c’est pour acheter le ciel» → «Todos te dirão que é para comprar o céu»"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "Mais, pensez-vous, que faut-il donc faire pour y aller ? – Ah ! mon ami, ce qu’il faut faire, je le sais bien, moi. Avez-vous envie d’y aller",
+   "traducao": "Mas, pensas, que é preciso então fazer para ir lá? – Ah! meu amigo, o que é preciso fazer, eu bem o sei, eu. Tens vontade de ir lá",
+   "nota": "início do «tu» do §17: «pensez-vous» + «mon ami»; «moi» enfático → «eu»; «Avez-vous envie» → «Tens vontade»"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "Courage ! mon ami, ne vous découragez pas ; tout à l’heure vous allez (être) à la fin de vos peines",
+   "traducao": "Coragem! meu amigo, não desanimes; daqui a pouco vais (estar) no fim das tuas penas",
+   "nota": "início do «tu» do §18: «mon ami» + «vous»; «tout à l’heure» → «daqui a pouco» (v13 §9); «Courage !» → «Coragem!» (v10 §6)"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "Mon frère, pourquoi te plonges-tu dans ces vices honteux ? Regarde ces torrents de délices que Jésus-Christ te prépare",
+   "traducao": "Meu irmão, por que te mergulhas nesses vícios vergonhosos? Olha essas torrentes de delícias que Jesus Cristo te prepara",
+   "nota": "o «tu» do francês fica («te plonges-tu», «Regarde», «te prépare»); fim do trecho em «tu» do §18 (a fala termina ali, com as aspas fechando)"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "le dernier trait d’amour dont notre cœur sera percé",
+   "traducao": "o último dardo de amor de que o nosso coração será traspassado",
+   "nota": "«trait d’amour» → «dardo de amor» (v26 usa «dardo»; o grep «traits d’amour» não achou par em francês); «percé» → «traspassado»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "du temps de l’empereur Néron, il fit aux chrétiens des cruautés si affreuses, que la seule pensée en fait frémir",
+   "traducao": "no tempo do imperador Nero, ele fez aos cristãos crueldades tão horríveis que o só pensamento delas faz estremecer",
+   "nota": "«Néron» → «Nero»; sem precedente (grep não achou par); anacoluto «du temps de… il fit» mantido, com a vírgula depois de «que» que abre o inciso; sai a vírgula antes de «que» consecutivo"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "Le roi Assuérus, pour reconnaître les bienfaits de son général, voulut le faire monter",
+   "traducao": "O rei Assuero, para reconhecer os benefícios do seu general, quis fazê-lo subir",
+   "nota": "«Assuérus» → «Assuero» (sem precedente; grep sem par); a edição chama Mardochée de «general» de Assuérus, e o português mantém «general» (não corrijo a história)"
+  }
+ ],
+ "exames": {
+  "paragrafo 9: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 12 («II.», três «Eh bien !» que abrem frase, «Oh !» e as demais) e o português 9: o primeiro «Eh bien !» une-se a «Pois bem, meu amigo, desagradar-te-ia…?», o segundo a «Pois bem, que é preciso então fazer?», e o terceiro («eh bien ! le voici :») virou «pois bem, aqui está:», fundido em uma só frase. São três frases a menos (12 − 3 = 9); nenhuma frase foi omitida."
+ }
+}
