@@ -2301,3 +2301,57 @@ votos. §28: conclusão.
 - **Avisos.** Três avisos de razão (§9, §11, §16, 0,82), em que o português
   é mais curto com as mesmas frases; dois de frases (§8, §26), pelos «Ai,» e
   «Pois bem,» juntados à frase seguinte. Nenhuma frase omitida.
+
+## v35 — Sexto domingo depois de Pentecostes, «Sobre a Comunhão»
+
+Tarefa 2-12, 22/12/2026. Conferência: `revisao-traducao/v35.json`. Do lote
+de dez (v29 a v38) da oficina de tradução (`oficina/`): primeira redação,
+especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); revisão do lote, com uma devolução antes da
+aprovação, em `oficina/revisaoopus.md`. Cerca de 7.400 palavras em 23
+parágrafos e 16 notas (15 de 1893 e uma do projeto). O §1 anuncia o plano.
+§2–§12: a felicidade de quem recebe Jesus Cristo (Isabel, Simeão, Zaqueu;
+os efeitos da comunhão; os santos). §13–§23: as disposições do corpo e da
+alma, a intenção, a preparação e a ação de graças.
+
+- **Cabeçalho e epígrafe.** Duas linhas: «SEXTO DOMINGO DEPOIS DE
+  PENTECOSTES» e «Sobre a Comunhão». O latim fica idêntico; «(S.Jean, VI,
+  52.)» → «(Jo 6,52)», na numeração da edição.
+- **Tratamento.** «Vós» aos fiéis. «Tu» na fala de Jesus a Zaqueu (§4,
+  «hospedar-me em tua casa», pela revisão, R-v35-01) e na de Cristo à santa,
+  «Minha filha» (§20), como no francês. Na oração de Santa Catarina de Gênova
+  a Deus, «s’il vous plaît» → «se vos apraz» (§11, R-v35-04, 6.2).
+- **Parênteses de 1883.** Os vinte e seis dos parágrafos e o da nota do
+  projeto, cada um em volta da palavra portuguesa correspondente.
+- **O que ficou como a edição dá.** As aspas que a edição abre e não fecha
+  na pergunta à criança (§7) e na citação de São Paulo (§16); a frase sem
+  verbo principal e o parêntese fechado sem ponto antes de «Segundo isso,
+  meus irmãos» (§19); o fim «que vos desejo...» (§23), sem «C’est ce que».
+- **Erros da edição lidos pelo sentido.** «II» por «Il» (§4, «Ele se
+  apressa a descer»; §13, «Há quem comungue»); «unie» por «âme» (§9, «na sua
+  alma»).
+- **Pontuação.** Perguntas negativas que 1883 fecha com ponto, com o sentido
+  afirmativo (R-v35-03): «É porque este o tinha recebido muitas vezes em sua
+  casa» (§4) e «Ao contrário, nunca achará o bastante para se humilhar»
+  (§9). «Eh quoi !» → «Como, meus irmãos» (§1).
+- **Vocabulário.** «pain bénit» → «pão bento»; «plus de minuit» → «mais de
+  meia-noite» (§13); «goûter» → «saborear» no sentido espiritual e «provar»
+  na comida dos filhos (§13); «Je dis, c’est pour…» → «Digo que é para…»
+  (§7); «gros péché» → «pecado grave» e «gros péchés mortels» → «pecados
+  mortais graves» (§13, §16, §17); «son seul désir» → «o seu simples
+  desejo» (§21), como no v28; «la seule visite» → «só a visita» e «seul» →
+  «sozinho» (§4).
+- **Notas.** De 1893: as referências bíblicas no padrão brasileiro, com
+  «Ibid.» como a edição dá; a nota 10, «Futuræ gloriæ nobis pignus datur. Of
+  SS. Sacramenti.», e a nota 16, «S. Ambros. De Sacramentis, lib. IV,
+  cap.5.», em latim, letra por letra. A nota 11, do projeto, já em
+  português: em 1883 o nome do santo está em branco, e a edição de 1893
+  traz «saint Cyrille d’Alexandrie».
+- **Segunda leitura e revisão.** Uma mudança na segunda leitura do tradutor
+  («L’on vous entend dire» → «Ouvem-vos dizer», §17) e dezenove da revisão
+  1, todas na conferência (20 mudanças, 30 dúvidas): Zaqueu, as fórmulas,
+  as perguntas do §4 e do §9, «se vos apraz», «o seu simples desejo», «só a
+  visita», «talvez me digais» (§6), «quanto não a compreendem» (§7) e «e
+  tivesse boa opinião» (§17).
+- **Avisos.** Um aviso de frases (§1), pelo «Ai,» e pelo «Como,» juntados à
+  frase seguinte. Nenhuma frase omitida.
