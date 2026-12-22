@@ -17764,3 +17764,279 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
 - Lote v49 a v58: este sermão está entregue; os seguintes seguem sem interrupção.
 - Entregue para revisão.
+
+## v71 — Festa de Todos os Santos (1º de novembro): Sobre a Santidade (ciclo 6)
+
+### A. Ficha
+
+- Sermão v71, tomo 4, ordem 8 no tomo; tarefa 2-16 (o registro é feito pelo revisor, não por mim).
+- Rascunho: `oficina/rascunhos/v71.txt`. Especificação: `oficina/especificacoes/v71.json`.
+- Tamanho (só parágrafos): 14 parágrafos; francês 3944 palavras, português 3488 (razão 0.88). 20 «M.F.» no francês, 20 «meus irmãos» no português.
+- Notas: 14 (de 1893: 1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14; de 1883: 2).
+- «mon ami» (e variantes de apóstrofe a um só ouvinte) no francês: 0. Cada ocorrência tem linha de tratamento no log, com o começo e o fim de cada trecho em «tu» e a marca de singular.
+- Parênteses de 1883: 4 «(» no francês, o mesmo número no português (a ferramenta confere por bloco); cada um tem linha no log.
+- Cabeçalho: três linhas, como o tomo 4: «1º DE NOVEMBRO», «FESTA DE TODOS OS SANTOS» e «Sobre a Santidade»; sem chamada de nota. Epígrafe: o latim letra por letra em uma linha; a linha francesa, que traz «Soyez saint» no singular (1883 imprime assim, na epígrafe e no §1), traduzida «Sede santo, porque eu sou santo.»; a referência «(Lévit., xix, 2.)» → «(Lv 19,2)».
+- Plano do sermão: §1 a obrigação de ser santo e o plano em dois pontos; I. (§2–§7) em que consiste a santidade: não nos milagres, mas em guardar os mandamentos e cumprir os deveres do estado (dois solitários, o santo, a santa moça: Ptolemaida e Santa Coleta, a jovem Angélica, a santa mulher casada); II. (§8–§14) podemos adquiri-la tão bem quanto os santos: os mesmos obstáculos (o mundo, o estado, os hábitos, o custo da penitência: Davi, Santa Madalena, São Paulo, São Francisco de Sales) e as mesmas graças (os sacramentos, a palavra de Jesus Cristo, os bons exemplos).
+- Personagens e exemplos: a Santa Virgem, São João Batista e São José (§2); os dois solitários (§3, só indicados; a nota 2 de 1883 remete ao sermão do 17º domingo depois de Pentecostes); as moças de Ptolemaida e Santa Coleta (§5); Angélica, a mãe, o confessor e as companheiras (§6); Abraão, Isaac, Jacó, Tobias, Zacarias, Susana, Jó e Santa Isabel (§9); Davi, Santo Agostinho e Santa Madalena (§10–§11); São Paulo (§12); São Francisco de Sales (§12); Santo Antônio, Santo Arsênio, São Francisco de Assis e São Francisco Xavier (§13).
+- Particularidades: nenhum «mon ami» no sermão. A mãe de Angélica ao confessor em «o senhor» (leiga ao padre, §6) e o confessor à mãe em «tu» (sacerdote a fiel); a mãe à filha em «tu» («Bendiz o bom Deus»); as companheiras a Angélica em «tu» («não te vestes») e Angélica a elas em «vós» quando fala a todas («fazeis mal») e em «tu» à que lhe respondeu só («Tanto pior para ti também»). Tudo o mais fica em «vós» (auditório) ou em 1ª pessoa do plural.
+- Latim no corpo do sermão: nenhum; o latim está na epígrafe. Parênteses de 1883: quatro no corpo do sermão: «(pura)» no §5, «(dê)» no §6, «(estão)» no §13 e «(devemos)» no §14. Notas: 14 (1 de 1883, a nota 2, e 13 de 1893); a nota 4 é só de Ribadeneira, com nome e data (a grafia «RIBADEBERIA» é da edição), e fica em francês.
+- Lições dos ciclos anteriores aplicadas: citações copiadas do arquivo e `verificar-diario` rodado antes da entrega; «antes» literal guardado em cada mudança; «tu» em relato e em «mon ami» (R-L3-01); fórmulas fixas (6.3); pergunta negativa fechada com ponto, em sentido afirmativo (R-L3-03); plural ao auditório; notas de 1883 que explicam uma palavra francesa (a palavra fica no texto); «1Pd».
+
+### B. Log, parágrafo a parágrafo
+
+#### Cabeçalho e epígrafe
+
+- v71-cab-01 | estrutura | FR: «1er NOVEMBRE / FÊTE DE TOUS LES SAINTS / Sur la Sainteté» | PT: «1º DE NOVEMBRO / FESTA DE TODOS OS SANTOS / Sobre a Santidade» | três linhas na ordem do francês; «1er» → «1º» (ordinal brasileiro); sem chamada de nota | precedente: ponto de atenção do ciclo 7 (cabeçalhos) | confiança: alta
+- v71-epi-01 | latim | FR: «Sancti estote, quia ego Sanctus sum.» | PT: «Sancti estote, quia ego Sanctus sum.» | latim letra por letra, em uma linha | precedente: INSTRUCOES 6.8 | confiança: alta
+- v71-epi-02 | tratamento | FR: «Soyez saint, parce que je suis saint.» | PT: «Sede santo, porque eu sou santo.» | «Soyez saint» no singular, como 1883 imprime (conferido na imagem na Etapa 1): «Sede santo», na epígrafe e no §1 | precedente: ponto de atenção do ciclo 7 (epígrafes) | confiança: alta
+- v71-epi-03 | referência | FR: «(Lévit., xix, 2.)» | PT: «(Lv 19,2)» | «Lévit.» → «Lv»; minúsculas romanas → arábico; sem ponto final | precedente: INSTRUCOES 6.8 | confiança: alta
+
+#### §1
+
+- v71-§1-01 | tratamento | FR: «Soyez saint, parce que je suis saint, nous dit le Seigneur.» | PT: «Sede santo, porque eu sou santo, diz-nos o Senhor.» | «Soyez saint» no singular, como a epígrafe (G) | precedente: ponto de atenção do ciclo 7 (epígrafes) | confiança: média
+- v71-§1-02 | fórmula | FR: «Pourquoi, M.F., Dieu nous fait-il un commandement semblable ?» | PT: «Por que, meus irmãos, nos faz Deus um mandamento semelhante?» | «M.F.» → «meus irmãos» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v71-§1-03 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (3 no francês, 3 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v71-§1-04 | vocabulário | FR: «Il n’y a que les saints qui peuvent espérer le bonheur d’aller jouir de la présence de Dieu» | PT: «Só os santos podem esperar a felicidade de ir gozar da presença de Deus» | «Il n’y a que» → «Só» | precedente: lições do ciclo 6, item 6 | confiança: alta
+- v71-§1-05 | tratamento | FR: «“ Souvenez-vous, chrétiens, que vous êtes destinés à voir Dieu et à le posséder» | PT: «“Lembrai-vos, cristãos, de que estais destinados a ver Deus e a possuí-lo» | os santos aos cristãos, plural: «vós» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v71-§1-06 | sintaxe | FR: «Ce qu’elles ont pu faire, nous le pouvons aussi, nous n’avons aucune excuse pour nous dispenser de travailler à notre salut» | PT: «O que elas puderam fazer, nós o podemos também, não temos nenhuma desculpa para nos dispensar de trabalhar pela nossa salvação» | tradução direta | precedente: nenhum | confiança: alta
+- v71-§1-07 | estrutura | FR: «je vais vous montrer 1° en quoi consiste la sainteté ; 2° que nous pouvons l’acquérir aussi bien que les saints» | PT: «vou mostrar-vos 1º em que consiste a santidade; 2º que podemos adquiri-la tão bem quanto os santos» | «1°» → «1º» | precedente: INSTRUCOES 6.5 | confiança: alta
+
+#### §2
+
+- v71-§2-01 | fórmula | FR: «I. – Les mondains, pour se dispenser de travailler à acquérir la sainteté» | PT: «I. – Os mundanos, para se dispensar de trabalhar por adquirir a santidade» | «mondains» → «mundanos» | precedente: grep: «mundano» (portugues/) | confiança: alta
+- v71-§2-02 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (3 no francês, 3 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v71-§2-03 | tratamento | FR: «“ Levez les yeux au Ciel, et voyez si tous ceux qui en remplissent les premières places ont fait des choses merveilleuses.» | PT: «“Levantai os olhos ao Céu, e vede se todos os que nele ocupam os primeiros lugares fizeram coisas maravilhosas.» | a religião ao auditório, plural: «vós» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v71-§2-04 | erro da edição | FR: «Écoulez, M.F. : Jésus-Christ lui-même dit[^1]» | PT: «Escutai, meus irmãos: Jesus Cristo mesmo diz[^1]» | «Écoulez» da edição lido «Écoutez» | precedente: sentido | confiança: alta
+- v71-§2-05 | tratamento | FR: «“ Retirez-vous de moi, ouvriers d’iniquité, leur répondra le juste Juge ; quoi ! vous avez commandé à la mer» | PT: «“Retirai-vos de mim, obreiros de iniquidade, responder-lhes-á o justo Juiz; como! mandastes no mar» | Jesus Cristo aos réprobos, plural: «vós»; «quoi !» → «como!» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v71-§2-06 | vocabulário | FR: «Vous avez délivré les possédés du démon, et vous en avez été les esclaves ?» | PT: «Livrastes os possessos do demônio, e fostes seus escravos?» | «possédés» → «possessos» | precedente: grep: «possesso» (v26, v31, v34, v40, v42) | confiança: alta
+- v71-§2-07 | vocabulário | FR: «et à remplir ses devoirs dans l’état où le bon Dieu nous a placés» | PT: «e em cumprir os seus deveres no estado em que o bom Deus nos colocou» | «le bon Dieu» → «o bom Deus» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v71-§2-08 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (1 no francês, 1 no português) | precedente: Escolhas gerais | confiança: alta
+
+#### §3
+
+- v71-§3-01 | paren | FR: «Il y avait dans le désert deux solitaires...[^2]» | PT: «Havia no deserto dois solitários...[^2]» | o exemplo fica só indicado, com a nota 2 de 1883 ao pé | precedente: nenhum | confiança: alta
+
+#### §4
+
+- v71-§4-01 | sintaxe | FR: «Voilà, M.F., ce que c’est que la sainteté, et ce qu’est un saint, aux yeux de la religion.» | PT: «Eis, meus irmãos, o que é a santidade, e o que é um santo, aos olhos da religião.» | «M.F.» → «meus irmãos» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v71-§4-02 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (2 no francês, 2 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v71-§4-03 | sintaxe | FR: «Dites-moi, est-ce bien difficile de se sanctifier dans l’état où le bon Dieu vous a placés ?» | PT: «Dizei-me, será bem difícil santificar-se no estado em que o bom Deus vos colocou?» | pergunta com «?»: fica «?» | precedente: nenhum | confiança: alta
+- v71-§4-04 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (1 no francês, 1 no português) | precedente: Escolhas gerais | confiança: alta
+- v71-§4-05 | tratamento | FR: «Pères et mères, imitez ces deux saints ; voilà vos modèles : suivez-les et vous deviendrez aussi saints.» | PT: «Pais e mães, imitai esses dois santos; eis os vossos modelos: segui-os e vos tornareis também santos.» | o pregador aos pais, plural: «vós»; «voilà» → «eis» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v71-§4-06 | vocabulário | FR: «II rend tous les services qu’il peut à son prochain» | PT: «Presta todos os serviços que pode ao seu próximo» | «II» da edição lido «Il» | precedente: sentido | confiança: alta
+- v71-§4-07 | vocabulário | FR: «il se dégoûte des plaisirs de la vie» | PT: «enjoa-se dos prazeres da vida» | «se dégoûter» → «enjoar-se» | precedente: nenhum | confiança: média
+- v71-§4-08 | vocabulário | FR: «C’est un maître charitable, qui aime ses domestiques comme ses frères et ses sœurs.» | PT: «É um patrão caridoso, que ama os seus criados como a seus irmãos e irmãs.» | «maître» → «patrão», «domestiques» → «criados» | precedente: lições do ciclo 4 (vocabulário) | confiança: média
+- v71-§4-09 | vocabulário | FR: «“ Quel est celui-là ? nous dit le Sage, nous le com-blerons de louanges» | PT: «“Quem é esse? diz-nos o Sábio, nós o cumularemos de louvores» | «com-blerons» (hífen de fim de linha) lido «comblerons» | precedente: sentido | confiança: alta
+
+#### §5
+
+- v71-§5-01 | sintaxe | FR: «Que doit-on entendre par une sainte fille ?» | PT: «Que se deve entender por uma santa moça?» | «on» sem pronome oblíquo: «se deve entender» | precedente: nenhum | confiança: alta
+- v71-§5-02 | nome próprio | FR: «Du temps de la persécution qui sévit sur la ville de Ptolémaïde» | PT: «No tempo da perseguição que se abateu sobre a cidade de Ptolemaida» | «Ptolémaïde» → «Ptolemaida» | precedente: NÃO achei precedente para «Ptolemaida» | confiança: média
+- v71-§5-03 | sintaxe | FR: «Ne leur citerais-je pas encore l’exemple de sainte Colette[^4]» | PT: «Citarei ainda a essas moças o exemplo de Santa Coleta[^4]» | pergunta negativa que a edição fecha com ponto: sentido afirmativo, sem «?» (R-L3-03) | precedente: R-L3-03 | confiança: alta
+- v71-§5-04 | nome próprio | FR: «sainte Colette[^4], cette vierge si pure et si réservée» | PT: «Santa Coleta[^4], essa virgem tão pura e tão reservada» | «Colette» → «Coleta» | precedente: NÃO achei precedente para «Santa Coleta» | confiança: média
+- v71-§5-05 | sintaxe | FR: «“ Ah ! mon Dieu, s’écria-t-elle en pleurant, cette beauté que vous m’avez donnée, sera-t-elle cause de la perte de mon âme» | PT: «“Ah! meu Deus, exclamou chorando, essa beleza que me destes, será causa da perda da minha alma» | Santa Coleta a Deus, em prece: «vós» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v71-§5-06 | paren | FR: «elle avait conservé son âme (pure), non seulement aux yeux du monde» | PT: «tinha conservado a sua alma (pura), não só aos olhos do mundo» | parêntese de 1883 mantido | precedente: INSTRUCOES 6.6 | confiança: alta
+- v71-§5-07 | parêntese | FR: «(pure)» | PT: «(pura)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §6
+
+- v71-§6-01 | sintaxe | FR: «Il est rapporté qu’une jeune demoiselle de Franche-Comté, nommée Angélique» | PT: «Conta-se que uma jovem de Franco-Condado, chamada Angélica» | «Il est rapporté» → «Conta-se»; «Angélique» → «Angélica»; «Franche-Comté» → «Franco-Condado» | precedente: INSTRUCOES 6.3; NÃO achei precedente para «Franco-Condado» | confiança: média
+- v71-§6-02 | tratamento | FR: «“ Ma mère, lui répondit-elle, le prédicateur à qui j’ai été me confesser me l’a défendu. ”» | PT: «“Minha mãe, respondeu-lhe ela, o pregador a quem fui me confessar mo proibiu.”» | Angélica à mãe: «ma mère» sem forma de 2ª pessoa depois, não abre «tu» | precedente: lições do ciclo 6, item 2 | confiança: alta
+- v71-§6-03 | tratamento | FR: «“ Je ne sais point, lui dit le confesseur, ce que j’ai dit à votre fille ; mais, il vous suffit de savoir» | PT: «“Não sei, disse-lhe o confessor, o que disse à tua filha; mas basta-te saber» | o confessor à mãe (sacerdote a fiel): «tu» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v71-§6-04 | tratamento | FR: «“ Mon Père, qu’appelez-vous donc mode criminelle et dangereuse ? ”» | PT: «“Meu padre, o que o senhor chama, pois, de moda criminosa e perigosa?”» | a mãe ao confessor (leiga ao padre): «o senhor» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v71-§6-05 | tratamento | FR: «“ Mon Père, lui dit cette femme, si mon confesseur m’en avait dit autant que vous» | PT: «“Meu padre, disse-lhe essa mulher, se o meu confessor me tivesse dito outro tanto que o senhor» | a mãe ao confessor: «o senhor» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v71-§6-06 | tratamento | FR: «Lorsqu’elle fut de retour, elle dit à sa fille : “ Bénissez le bon Dieu d’avoir trouvé un tel confesseur, et suivez ses avis. ”» | PT: «Quando voltou, disse à filha: “Bendiz o bom Deus por teres encontrado tal confessor, e segue os seus conselhos.”» | a mãe à filha (uma só pessoa; relato): «tu» | precedente: R-L3-01 | confiança: alta
+- v71-§6-07 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (1 no francês, 1 no português) | precedente: Escolhas gerais | confiança: alta
+- v71-§6-08 | tratamento | FR: «“ Pourquoi, lui dirent-elles, ne vous habillez-vous pas comme les autres ? ”» | PT: «“Por que, disseram-lhe elas, não te vestes como as outras?”» | as companheiras a Angélica (uma só pessoa): «tu» | precedente: R-L3-01 | confiança: alta
+- v71-§6-09 | tratamento | FR: «“ Eh quoi ! faisons-nous mal de nous habiller comme vous voyez ? ”» | PT: «“Como, fazemos mal em nos vestir como vês?”» | «Eh quoi !» → «Como,»; as companheiras a Angélica: «tu» | precedente: INSTRUCOES 6.3; R-L3-01 | confiança: alta
+- v71-§6-10 | interjeição | FR: «Eh quoi !» | PT: «Como,» | «Eh quoi !» → «Como,» (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v71-§6-11 | tratamento | FR: «“ Oui, sans doute, vous faites mal, parce que vous scandalisez ceux qui vous regardent. ”» | PT: «“Sim, sem dúvida, fazeis mal, porque escandalizais os que vos olham.”» | Angélica ao grupo (plural): «vós» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v71-§6-12 | tratamento | FR: «“ Tant pis pour vous aussi, reprit Angélique, puisque vous en êtes l’occasion» | PT: «“Tanto pior para ti também, retomou Angélica, já que és a ocasião disso» | Angélica à que lhe respondeu só: «tu» | precedente: R-L3-01 | confiança: média
+- v71-§6-13 | tratamento | FR: «“Quoi qu’il en soit de vos bonnes raisons, répondit une autre, si vous ne vous habillez plus comme nous» | PT: «“Seja como for das tuas boas razões, respondeu outra, se não te vestes mais como nós» | uma companheira a Angélica: «tu» | precedente: R-L3-01 | confiança: alta
+- v71-§6-14 | tratamento | FR: «Au reste, Mesdames, si vous pensez de la sorte, vous ne pensez pas en chrétiennes» | PT: «Aliás, Senhoras, se pensais dessa maneira, não pensais como cristãs» | Angélica ao grupo (plural), com vocativo plural: «vós» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v71-§6-15 | sintaxe | FR: «il est honteux que, dans une religion aussi sainte qu’est la nôtre, l’on s’y permette de tels abus» | PT: «é vergonhoso que, numa religião tão santa como é a nossa, ali se permitam tais abusos» | «on» + «se permettre»: passiva sem pronome oblíquo dobrado | precedente: lições do ciclo 6, item 4 | confiança: média
+- v71-§6-16 | paren | FR: «il est honteux qu’une jeune fille de dix-huit ans nous (fasse) la leçon» | PT: «é vergonhoso que uma moça de dezoito anos nos (dê) a lição» | parêntese de 1883 mantido | precedente: INSTRUCOES 6.6 | confiança: alta
+- v71-§6-17 | parêntese | FR: «(fasse)» | PT: «(dê)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v71-§6-18 | fórmula | FR: «Eh bien ! M.F., qui vous empêcherait de faire ce que faisait cette jeune comtesse ?» | PT: «Pois bem, meus irmãos, quem vos impediria de fazer o que fazia essa jovem condessa?» | «Eh bien !» → «Pois bem,»; «M.F.» → «meus irmãos» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v71-§6-19 | interjeição | FR: «Eh bien !» | PT: «Pois bem,» | «Eh bien !» → «Pois bem,», juntado à frase seguinte (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v71-§6-20 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+
+#### §7
+
+- v71-§7-01 | sintaxe | FR: «On peut devenir saint, même dans l’état du mariage.» | PT: «Podemos tornar-nos santos, mesmo no estado do matrimônio.» | «on» → 1ª pessoa do plural | precedente: lições do ciclo 6, item 4 | confiança: alta
+- v71-§7-02 | vocabulário | FR: «L’Esprit-Saint, dans l’Écriture, se plait à faire le portrait de la sainte femme» | PT: «O Espírito Santo, na Escritura, compraz-se em fazer o retrato da santa mulher» | «se plaire» → «comprazer-se» | precedente: nenhum | confiança: média
+- v71-§7-03 | vocabulário | FR: «elle est réservée dans ses discours, charitable dans ses oeuvres» | PT: «é reservada nos seus discursos, caridosa nas suas obras» | «oeuvres» → «obras» | precedente: nenhum | confiança: alta
+- v71-§7-04 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (2 no francês, 2 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+
+#### §8
+
+- v71-§8-01 | vocabulário | FR: «tels qu’un saint Paul, ermite, un saint Antoine[^7], une sainte Marie Égyptienne[^8]» | PT: «como um São Paulo, eremita, um Santo Antônio[^7], uma Santa Maria Egipcíaca[^8]» | «Antoine» → «Antônio»; «Marie Égyptienne» → «Maria Egipcíaca» | precedente: grep: «Santo Antônio» (v13, v14, v15), «Santa Maria Egipcíaca» (v15, v24, v26, v51) | confiança: alta
+
+#### §9
+
+- v71-§9-01 | nome próprio | FR: «tels que Abraham, Isaac, Jacob, Tobie, Zacharie, la chaste Suzanne, le saint homme Job, sainte Élisabeth» | PT: «como Abraão, Isaac, Jacó, Tobias, Zacarias, a casta Susana, o santo homem Jó, Santa Isabel» | nomes bíblicos no uso brasileiro | precedente: grep: «Abraão», «Jacó», «Tobias», «Jó» (portugues/) | confiança: alta
+- v71-§9-02 | sintaxe | FR: «Sous la nouvelle Loi, pouvez-vous compter le nombre de ceux qui se sont sanctifiés» | PT: «Sob a nova Lei, podeis contar o número dos que se santificaram» | pergunta com «?»: fica «?» | precedente: nenhum | confiança: alta
+- v71-§9-03 | sintaxe | FR: «N’est-ce donc pas dire, qu’il n’y aura pas un homme sur la terre, qui ne trouve quelque saint dans son état» | PT: «Não é, pois, dizer que não haverá um homem sobre a terra que não ache algum santo no seu estado» | pergunta negativa com «?»: fica «?» | precedente: R-L3-03 | confiança: alta
+
+#### §10
+
+- v71-§10-01 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (2 no francês, 2 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v71-§10-02 | nome próprio | FR: «Voyez le saint roi David, voyez saint Augustin, sainte Madeleine.» | PT: «Vede o santo rei Davi, vede Santo Agostinho, Santa Madalena.» | «David» → «Davi»; «Madeleine» → «Madalena» | precedente: grep: «Davi» (v06, v07, v08, v11), «Santa Madalena» (portugues/) | confiança: alta
+
+#### §11
+
+- v71-§11-01 | sintaxe | FR: «Mais, me direz-vous, il en coûte trop ! – Il en coûte trop, M.F. ?» | PT: «Mas, dir-me-eis, custa demais! – Custa demais, meus irmãos?» | «me direz-vous» → «dir-me-eis»; «M.F. ?» → «meus irmãos?» | precedente: lições do ciclo 6, item 5 | confiança: alta
+- v71-§11-02 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (2 no francês, 2 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v71-§11-03 | sintaxe | FR: «Croyez-vous qu’il n’en ait rien coûté aux saints ?» | PT: «Credes que nada custou aos santos?» | pergunta com «?»: fica «?» | precedente: nenhum | confiança: alta
+- v71-§11-04 | sintaxe | FR: «Hélas ! si comme ces saints, nous pouvions comprendre la grandeur de nos péchés» | PT: «Ai, se, como esses santos, pudéssemos compreender a grandeza dos nossos pecados» | «Hélas !» → «Ai,» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v71-§11-05 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+
+#### §12
+
+- v71-§12-01 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v71-§12-02 | tratamento | FR: «“ Hélas, je fais le mal que je ne voudrais pas, et je ne fais pas le bien que je voudrais» | PT: «“Ai, faço o mal que não queria, e não faço o bem que queria» | «Hélas,» → «Ai,»; São Paulo (citação) | precedente: INSTRUCOES 6.3 | confiança: alta
+- v71-§12-03 | nome próprio | FR: «Croyez-vous que saint François de Sales n’a point eu de violences à se faire» | PT: «Credes que São Francisco de Sales não teve violências a fazer a si mesmo» | tradução direta | precedente: grep: «São Francisco de Sales» (portugues/) | confiança: alta
+
+#### §13
+
+- v71-§13-01 | sintaxe | FR: «Et d’abord, le Baptême n’a-t-il pas la même vertu de nous purifier» | PT: «E primeiro, o Batismo não tem a mesma virtude de nos purificar» | pergunta negativa com «?»: fica «?» | precedente: R-L3-03 | confiança: alta
+- v71-§13-02 | vocabulário | FR: «la Pénitence de remettre nos péchés» | PT: «a Penitência de remitir os nossos pecados» | «remettre» → «remitir» | precedente: nenhum | confiança: média
+- v71-§13-03 | tratamento | FR: «N’entendons-nous pas à chaque instant ce conseil : “ Quittez tout et suivez-moi. ”» | PT: «Não ouvimos a cada instante este conselho: “Deixai tudo e segui-me.”» | Cristo ao auditório (plural) | precedente: INSTRUCOES 6.2 | confiança: alta
+- v71-§13-04 | nome próprio | FR: «C’est ce qui convertit saint Antoine, saint Arsène, saint François d’Assise.» | PT: «É o que converteu Santo Antônio, Santo Arsênio, São Francisco de Assis.» | «Arsène» → «Arsênio» | precedente: grep: «Santo Arsênio» (5) | confiança: alta
+- v71-§13-05 | vocabulário | FR: «“ Que sert à l’homme de gagner l’univers s’il vient à perdre son âme[^14] ? ”» | PT: «“Que serve ao homem ganhar o universo se vem a perder a sua alma[^14]?”» | a chamada de nota antes do «?» | precedente: INSTRUCOES 6.6 | confiança: média
+- v71-§13-06 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (2 no francês, 2 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v71-§13-07 | fórmula | FR: «Hélas ! M.F., combien de saints, aujourd’hui dans le ciel, ont reçu moins de grâces que nous !» | PT: «Ai, meus irmãos, quantos santos, hoje no céu, receberam menos graças do que nós!» | «Hélas !» → «Ai,»; «M.F.» → «meus irmãos» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v71-§13-08 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v71-§13-09 | paren | FR: «Combien de païens, de chrétiens (sont) en enfer» | PT: «Quantos pagãos, cristãos (estão) no inferno» | parêntese de 1883 mantido | precedente: INSTRUCOES 6.6 | confiança: alta
+- v71-§13-10 | parêntese | FR: «(sont)» | PT: «(estão)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §14
+
+- v71-§14-01 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (2 no francês, 2 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v71-§14-02 | paren | FR: «nous pouvons être des saints, et nous (devons) tous travailler à le devenir» | PT: «podemos ser santos, e (devemos) todos trabalhar para nos tornarmos tais» | parêntese de 1883 mantido | precedente: INSTRUCOES 6.6 | confiança: alta
+- v71-§14-03 | parêntese | FR: «(devons)» | PT: «(devemos)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v71-§14-04 | vocabulário | FR: «il n’y a point de milieu» | PT: «não há meio-termo» | «milieu» → «meio-termo» | precedente: nenhum | confiança: média
+- v71-§14-05 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (1 no francês, 1 no português) | precedente: Escolhas gerais | confiança: alta
+- v71-§14-06 | vocabulário | FR: «avant-goût de celles du ciel, que je vous souhaite» | PT: «antegosto das do céu, que vos desejo» | «avant-goût» → «antegosto» | precedente: nenhum | confiança: média
+
+#### Notas
+
+- v71-nota-01 | referência | FR: «MATTH. VII» | PT: «Mt 7» | «MATTH. VII» → «Mt 7» (sem ponto final, como a edição) | precedente: INSTRUCOES 6.8 | confiança: alta
+- v71-nota-02 | nota | FR: «Ce trait est raconté dans les mêmes termes au Sermon pour le xviie dimanche après la Pente» | PT: «Esse traço é contado nos mesmos termos no Sermão para o 17º domingo depois de Pentecostes,» | nota de 1883 que remete a outro sermão da edição, traduzida: «Sermon pour le xviie dimanche après la Pentecôte» → «Sermão para o 17º domingo depois de Pentecostes»; «tome III, p. 217» como a edição dá | precedente: ponto de atenção do ciclo 7 (notas de 1883 que remetem a outro sermão) | confiança: média
+- v71-nota-03 | nota | FR: «ECCLI., XXXI, 9-10. Le Saint adapte à son sujet le texte de l’Ecclésiastique ainsi modifié» | PT: «Eclo 31,9-10. O Santo adapta ao seu assunto o texto do Eclesiástico assim modificado.» | «ECCLI., XXXI, 9-10.» → «Eclo 31,9-10.»; a frase do editor traduzida: «Le Saint adapte à son sujet le texte de l’Ecclésiastique ainsi modifié.» → «O Santo adapta ao seu assunto o texto do Eclesiástico assim modificado.» | precedente: INSTRUCOES 6.8 | confiança: média
+- v71-nota-04 | referência | FR: «RIBADEBERIA, au 6 mars.» | PT: «RIBADEBERIA, au 6 mars.» | «RIBADEBERIA, au 6 mars.» fica em francês, com a grafia «RIBADEBERIA» da edição (conferida na Etapa 1) e a data | precedente: lições do ciclo 6, item 3 | confiança: alta
+- v71-nota-05 | referência | FR: «I TIM. V ; EPH. V.» | PT: «1Tm 5; Ef 5.» | «I TIM. V ; EPH. V.» → «1Tm 5; Ef 5.» | precedente: INSTRUCOES 6.8 | confiança: alta
+- v71-nota-06 | referência | FR: «Ps. XXXIII. 13-15.» | PT: «Sl 33,13-15.» | «Ps. XXXIII.  13-15.» → «Sl 33,13-15.» (numeração da Vulgata) | precedente: INSTRUCOES 6.8 | confiança: alta
+- v71-nota-07 | referência | FR: «Vie des Pères du désert, t. Ier» | PT: «Vie des Pères du désert, t. I» | «Vie des Pères du désert, t. Ier» → título fica; «t. Ier» → «t. I» | precedente: ponto de atenção do ciclo 7 (obras citadas nas notas) | confiança: alta
+- v71-nota-08 | referência | FR: «Ibid. t.V, p.379.» | PT: «Ibid. t.V, p.379.» | «Ibid. t.V, p.379.» fica como a edição dá (o «Ibid.» remete à obra da nota 7) | precedente: nenhum | confiança: média
+- v71-nota-09 | referência | FR: «I COR. VI, 2.» | PT: «1Cor 6,2.» | «I COR. VI, 2.» → «1Cor 6,2.» | precedente: INSTRUCOES 6.8 | confiança: alta
+- v71-nota-10 | referência | FR: «Ps. CI, 10 ; VI, 7.» | PT: «Sl 101,10; 6,7.» | «Ps. CI, 10 ; VI, 7.» → «Sl 101,10; 6,7.» | precedente: INSTRUCOES 6.8 | confiança: alta
+- v71-nota-11 | referência | FR: «LUC. VII.» | PT: «Lc 7.» | «LUC. VII.» → «Lc 7.» | precedente: INSTRUCOES 6.8 | confiança: alta
+- v71-nota-12 | referência | FR: «JOAN. XIX, 25.» | PT: «Jo 19,25.» | «JOAN. XIX, 25.» → «Jo 19,25.» | precedente: INSTRUCOES 6.8 | confiança: alta
+- v71-nota-13 | referência | FR: «ROM. VII, 15-24.» | PT: «Rm 7,15-24.» | «ROM. VII, 15-24.» → «Rm 7,15-24.» | precedente: INSTRUCOES 6.8 | confiança: alta
+- v71-nota-14 | referência | FR: «MATTH. XVI. 26.» | PT: «Mt 16,26.» | «MATTH. XVI. 26.» → «Mt 16,26.» (o ponto depois de «XVI» lido vírgula) | precedente: INSTRUCOES 6.8 | confiança: média
+
+### C. Segunda leitura
+
+Reli os 14 parágrafos e as 14 notas ao lado do francês, frase por frase, depois de escrito o rascunho. Mudanças feitas na segunda leitura (cada «antes» é o texto do rascunho antes da mudança, e consta da especificação):
+
+- (nenhuma além das registradas no log)
+
+Frases conferidas e verificação de omissões, por parágrafo (contagem da ferramenta, francês / português; a diferença é explicada em D):
+
+- §1: 10 frases no francês, 10 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §2: 13 frases no francês, 12 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §3: 2 frases no francês, 2 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §4: 19 frases no francês, 19 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §5: 17 frases no francês, 17 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §6: 33 frases no francês, 31 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §7: 6 frases no francês, 6 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §8: 4 frases no francês, 4 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §9: 5 frases no francês, 5 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §10: 5 frases no francês, 5 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §11: 13 frases no francês, 11 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §12: 12 frases no francês, 11 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §13: 17 frases no francês, 16 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §14: 6 frases no francês, 6 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+
+### D. Medida e avisos
+
+Saída de `medir-rascunho v71`:
+
+```
+== v71: 14 parágrafos; erros 0; avisos 4
+AVISO paragrafo 6: frases — frases 33 no francês, 31 na tradução
+AVISO paragrafo 10: razao — palavras 115 no francês, 95 na tradução (razão 0.83)
+AVISO paragrafo 11: frases — frases 13 no francês, 11 na tradução
+AVISO nota 7 1893: francês — palavras francesas na tradução: des
+```
+
+Cada aviso está examinado em `exames` da especificação (contagem frase por frase, com as interjeições juntadas e os «M.F.» seguidos de espaço); nenhuma frase foi omitida nem acrescentada. Não há aviso de fórmula.
+
+### E. Precedentes conferidos
+
+Greps feitos em `portugues/` e em `oficina/rascunhos/`:
+
+- «Davi» (v06, v07, v08, v11), «possesso» (v26, v31, v34, v40, v42), «Santo Antônio» (v13, v14, v15), «Santa Maria Egipcíaca» (v15, v24, v26, v51), «Santo Arsênio» (5 sermões), «São Francisco de Sales», «Santa Madalena», «Santo Agostinho», «São Francisco de Assis», «São Francisco Xavier» (portugues/), «Santa Isabel» (v68), «Abraão», «Jacó», «Tobias», «Jó», «mundano», «Meu padre» (v35, v36, v39 e outros), «Sede santos» (portugues/), «Sl», «Mt», «Lc», «Jo», «Rm», «1Cor» (portugues/).
+- NÃO achei precedente para: «Ptolemaida», «Santa Coleta», «Franco-Condado», «Eclo» (como abreviatura de Eclesiástico, já usada nas Escolhas gerais, sem conferência própria).
+
+### F. Rascunho da entrada do diário oficial
+
+**v71 — Festa de Todos os Santos (1º de novembro): Sobre a Santidade (tomo 4, ordem 8).** Tradução do francês, com epígrafe de Lv 19,2, em 14 parágrafos e 14 notas (1 de 1883 e 13 de 1893).
+
+**Cabeçalho e epígrafe.** Três linhas, como o tomo 4: «1º DE NOVEMBRO», «FESTA DE TODOS OS SANTOS» e «Sobre a Santidade», sem chamada de nota. Epígrafe: o latim letra por letra em uma linha, a linha francesa («Soyez saint, parce que je suis saint.», singular como 1883 imprime) traduzida «Sede santo, porque eu sou santo.» e a referência «(Lv 19,2)». O §1 abre com a mesma frase, também no singular.
+
+**Tratamento.** «Vós» ao auditório, aos pais (§4) e dos santos e de Cristo (citados) aos cristãos (§1, §2, §13). O «tu» só vale em falas de relato a uma só pessoa: o confessor à mãe (sacerdote a fiel, §6), a mãe à filha (§6), as companheiras a Angélica (§6) e Angélica à que lhe respondeu só (§6); Angélica ao grupo em «vós» («fazeis mal», «Senhoras, … pensais»). A mãe ao confessor (leiga ao padre, §6) em «o senhor». Nenhum «mon ami» no sermão.
+
+**Parênteses de 1883.** Quatro, todos mantidos como a edição os dá: «(pura)» §5, «(dê)» §6, «(estão)» §13 e «(devemos)» §14.
+
+**O que ficou como a edição dá.** «Sede santo» no singular (epígrafe e §1); a grafia «RIBADEBERIA» da nota 4; a nota 1 sem ponto final; a nota 8 («Ibid. t.V, p.379.») com o «Ibid.» da edição; «tome III, p. 217» na nota 2 (a página é da edição francesa).
+
+**Erros da edição lidos pelo sentido.** «Écoulez» lido «Écoutez» (§2); «II rend» lido «Il rend» (§4); «com-blerons» (hífen de fim de linha) lido «comblerons» (§4).
+
+**Pontuação.** As perguntas fechadas com «?» ficam «?»; a negativa fechada com ponto (§5, «Ne leur citerais-je pas encore l’exemple de sainte Colette») fica afirmativa, sem «?». Sem espaço antes de «! ? ; :»; aspas “assim”; «1º».
+
+**Vocabulário.** «Hélas !» → «Ai,»; «Eh bien !» → «Pois bem,»; «Eh quoi !» → «Como,»; «M.F.» → «meus irmãos»; «le bon Dieu» → «o bom Deus»; «Il est rapporté» → «Conta-se»; «me direz-vous» → «dir-me-eis»; «maître» → «patrão»; «domestique» → «criado».
+
+**Notas.** Referências no padrão brasileiro («Mt 7», «Eclo 31,9-10.», «1Tm 5; Ef 5.», «Sl 33,13-15.», «1Cor 6,2.», «Sl 101,10; 6,7.»). A nota 2 (1883) remete ao sermão do 17º domingo depois de Pentecostes, traduzido, com a página da edição; a nota 3 traz a frase do editor traduzida; a nota 4 é só de nome e data de Ribadeneira e fica em francês; a nota 7 tem o título «Vie des Pères du désert».
+
+**Segunda leitura e avisos.** Cada parágrafo conferido ao lado do francês. O aviso de razão do §10 e o de frases do §11 têm exame escrito.
+
+### G. Perguntas ao revisor
+
+- v71-G-01 | Epígrafe e §1: «Soyez saint» no singular → «Sede santo», como 1883 imprime. Alternativa: «Sede santos».
+- v71-G-02 | §2: «Écoulez» (edição) lido «Écoutez». Alternativa: nenhuma.
+- v71-G-03 | §4: «maître» → «patrão» e «domestiques» → «criados». Alternativa: «senhor» e «empregados».
+- v71-G-04 | §4: «com-blerons» (hífen) lido «comblerons». Alternativa: nenhuma.
+- v71-G-05 | §5: «Ne leur citerais-je pas encore… » fechada com ponto: sentido afirmativo («Citarei ainda a essas moças»). Alternativa: manter a pergunta com «?».
+- v71-G-06 | §5: «Ptolémaïde» → «Ptolemaida». Sem precedente.
+- v71-G-07 | §5: «sainte Colette» → «Santa Coleta». Sem precedente.
+- v71-G-08 | §6: «Franche-Comté» → «Franco-Condado». Sem precedente. Alternativa: «Franche-Comté».
+- v71-G-09 | §6: «Angélique» → «Angélica». Alternativa: «Angélique».
+- v71-G-10 | §6: o confessor à mãe em «tu» («à tua filha», «basta-te saber»), sacerdote a fiel. Alternativa: «a senhora».
+- v71-G-11 | §6: a mãe ao confessor em «o senhor» («o que o senhor chama»). Alternativa: «vós».
+- v71-G-12 | §6: a mãe à filha em «tu» («Bendiz o bom Deus»). Alternativa: «vós».
+- v71-G-13 | §6: as companheiras a Angélica em «tu» («não te vestes»). Alternativa: «vós».
+- v71-G-14 | §6: Angélica ao grupo em «vós» («fazeis mal», «Senhoras, … pensais») e à que lhe respondeu só em «tu» («Tanto pior para ti também»). Alternativa: tudo em «vós».
+- v71-G-15 | §6: «o pregador a quem fui me confessar mo proibiu» (mo = me + o). Alternativa: «mo proibiu» sem a contração: «me proibiu isso».
+- v71-G-16 | §6: «ali se permitam tais abusos» (passiva sem pronome oblíquo dobrado). Alternativa: «permitamos tais abusos».
+- v71-G-17 | §9: «Não é, pois, dizer que…» (pergunta negativa fechada com «?»). Alternativa: «Não é isso dizer que…».
+- v71-G-18 | §10: razão 0,83 (115 palavras no francês e 95 no português). Examinado: nenhuma frase omitida.
+- v71-G-19 | §13: «remettre nos péchés» → «remitir os nossos pecados». Alternativa: «perdoar».
+- v71-G-20 | §13: «Que sert à l’homme de gagner l’univers…» → «Que serve ao homem ganhar o universo…». Alternativa: «Que adianta ao homem».
+- v71-G-21 | Nota 2 (1883): o sermão citado vai com o título do cabeçalho traduzido, e as páginas ficam como a edição dá.
+- v71-G-22 | Nota 3: «Eclo 31,9-10.» e «Eclesiástico». Alternativa: «Sirácida».
+- v71-G-23 | Nota 4: «RIBADEBERIA» (grafia da edição, conferida na Etapa 1) mantido. Alternativa: «RIBADENEIRA».
+- v71-G-24 | Nota 8: «Ibid. t.V, p.379.» como a edição dá. Alternativa: «Ibid. t. V, p. 379.».
+- v71-G-25 | As referências bíblicas das notas e da epígrafe não foram conferidas contra um texto bíblico.
+
+### H. Entrega
+
+- Medida: v71: 14 parágrafos; erros 0; avisos 4; os avisos de frases estão examinados na especificação; sem aviso de fórmula.
+- Especificação: v71: especificação com 0 problema(s).
+- Diário: v71: diário com 0 citação(ões) que não estão nos textos.
+- Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 750 # fail 0.
+- Commit: o hash está na tabela do «Fecho do lote v49 a v58», no fim do diário.
+- Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
+- Lote v49 a v58: este sermão está entregue; os seguintes seguem sem interrupção.
+- Entregue para revisão.
