@@ -3806,3 +3806,73 @@ perigo desse estado e os meios de sair dele.
 - **Avisos.** Três de frases (§2, §6, §16), pelos «Ai,» e «Pois bem,»
   juntados à frase seguinte e pelas falas curtas entre aspas. Nenhuma
   frase omitida.
+
+## v57 — Décimo oitavo domingo depois de Pentecostes, «Sobre a Inveja»
+
+Tarefa 2-14, 22/12/2026. Conferência: `revisao-traducao/v57.json`. Do lote
+de dez (v49 a v58) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo
+tradutor (`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo
+revisor e revisão em `oficina/revisaoopus.md`. Cerca de 8.500 palavras em 27
+parágrafos e 32 notas (31 de 1893, 1 de 1883). O mesmo domingo do v56. O
+§1 parte dos maus pensamentos dos escribas diante da cura do paralítico; a
+primeira parte mostra o que é a inveja e os seus efeitos (Caim e Abel,
+§6; os irmãos de José, §7; Coré, Datã e Abirão, e a irmã de Moisés, §20),
+e a segunda, os remédios.
+
+- **Cabeçalho e epígrafe.** Duas linhas: «DÉCIMO OITAVO DOMINGO DEPOIS DE
+  PENTECOSTES» e «Sobre a Inveja», com a maiúscula da edição. O latim fica
+  letra por letra, com o espaço antes da interrogação, como a edição; a
+  linha francesa, «Por que tendes maus pensamentos nos vossos corações?»;
+  a referência → «(Mt 9,4)».
+- **Tratamento.** «Vós» ao auditório, com os predicados que só concordam
+  com o «vous» no plural (G-01): «por que estais pesarosos de que» e
+  «Estais fatigados de ver» (§3), «ficaríeis indignados, diríeis em vós
+  mesmos» (§10), «pensais em vós mesmos,» (§25). «Tu» onde o francês marca
+  o singular: Cristo ao paralítico («Meu filho, tem confiança»), Deus a
+  Caim, a mãe do §12 («Como és ingênua, pobre mãe!», R-v57-13, G-08) e o
+  fiel do §21, do «mon ami» até «como todo o mundo» (G-05). Dentro dos
+  relatos, «tu» (6.2): Coré, Datã e Abirão a Moisés, «Não somos nós tanto
+  quanto tu?», e Deus à irmã de Moisés, «Em breve sofrerás a pena que
+  merece o teu pecado de ciúme» (§20; R-v57-21, R-v57-22; G-04). O súdito
+  ao príncipe: «o senhor» (§16).
+- **Parênteses de 1883.** Os oito, cada um em volta da palavra portuguesa
+  correspondente.
+- **O que ficou como a edição dá.** O «I. –» do §2 e o «II. –» do §18; as
+  reticências do §19; na nota 2, «Jo 7,59; 10,31.», embora o primeiro fato
+  esteja em Jo 8,59; na nota 7, «GEN. III, V.», com o «V» lido como versículo, «Gn
+  3,5.»; na nota 16, «Ex 22,31-32», embora a fala de Moisés esteja em Ex
+  32,31-32; a nota 13 com o título «Vie des Père du désert», sem o «s»; a
+  referência interrompida da nota 26, «Ex 1;» (G-09); a citação da Suma na
+  nota 6, «IIa IIæ, qu. XXXVI, art. 1.», como a edição dá, porque só as
+  referências bíblicas se normalizam (R-v57-26, G-06).
+- **Erros da edição lidos pelo sentido.** «renfermé» por «renferme» e o
+  ponto que falta depois de «pour vous» (§3: «a estima que se tem por vós.
+  Estais fatigados», G-02); «Mon-Dieu» e «songé» por «songe» (§7);
+  «sont-nombreux» (§9); «Ferrier» por «Ferrer» (§16); «IL» em maiúscula
+  (§3, §18); «mœlle» (§20); «et-dès» (§22).
+- **Vocabulário.** «ne… que trop bien» → «Ai, conseguiu-o bem demais.»
+  (§5, R-v57-07); «à sa suite» → «atraíam o povo atrás de si» (§1);
+  «viendra bien» → «Há de vir o tempo da morte do meu pai;» (§7); «il ne
+  faut pas» → «não se deve dizê-lo a outros» (§12, R-v57-12); «il n’y a
+  sorte de» → «não há injúria de que não o cumule» e «não há mal que não
+  digam» (§12); «plus à craindre» → «mais temível» (§15, §24); «me fait
+  bonne grâce» → «me recebe com bom rosto» (§10, G-03); «gros péchés» →
+  «pecados graves»; «jaloux» → «ciumento», «envieux» → «invejoso».
+- **Notas.** As trinta e uma de 1893, com as referências bíblicas no
+  padrão brasileiro e o latim das notas 14 e 29 letra por letra; a nota 13
+  com o título em francês e o resto traduzido. A de 1883 (nota 28), do
+  Venerável, traduzida. As referências não foram conferidas contra um
+  texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; vinte e seis correções do revisor, todas na conferência (26
+  mudanças, 23 dúvidas): as acima; «que o encontramos», «não há nada tão
+  perigoso para a salvação como a inveja» e «de que menos nos corrijamos»
+  (§1); «sem saber que o irmão vai ser o seu carrasco» (§6); «a mercadoria
+  dele não é tão boa como a sua», «todas as casas aonde vão» e «Se um pai
+  ou uma mãe dão alguma coisa» (§12); «uma tal fica a confessar-se» e
+  «dizem mal dele àquele que deu a esmola» (§14); «Em alguns, a
+  ignorância» (§25).
+- **Avisos.** Um de frases (§5), pelos dois «Ai,» juntados à frase
+  seguinte; um de palavra francesa na nota 13, pelo título em francês.
+  Nenhuma frase omitida.
