@@ -28,6 +28,12 @@ Uso (na raiz do repositório):
   verificar-diario vNN  confere o diário de trabalho da oficina (oficina/diariologSonnet.md, seção «## vNN»): cada trecho
                         citado nos campos «FR:» e «PT:» das linhas de decisão («- vNN-…») está, letra por letra, no
                         francês e no rascunho (ou em portugues/, se não houver rascunho)
+  aplicar-revisao vNN CORRECOES.json ESPEC.json
+                        aplica as correções do revisor (lista de {"id", "bloco", "antes", "depois", "motivo"}) ao
+                        rascunho e à especificação de uma vez: cada «antes» tem de aparecer uma só vez no bloco; cada
+                        correção vira mudança da especificação («id (revisor): motivo»); as dúvidas do bloco passam a
+                        citar o texto novo; nada é gravado se uma correção falhar ou desfizer mudança já registrada;
+                        no fim, lista os exames de aviso que faltam ou sobram (fluxo da oficina desde o ciclo 4)
   conferir [vNN ...]    confere os sermões traduzidos (todos os de portugues/, se nenhum for dado); erros: 0 é o esperado
 """
 import hashlib
@@ -319,8 +325,83 @@ def verificar_diario(cod):
     return probs
 
 
+def aplicar_revisao(cod, correcoes, caminho_espec):
+    """Aplica as correções do revisor ao rascunho (oficina/rascunhos/vNN.txt) e à especificação, de uma vez.
+
+    Cada correção é {"id", "bloco", "antes", "depois", "motivo"}; «antes» tem de aparecer uma única vez no bloco. Vira
+    mudança da especificação, com o motivo «id (revisor): …», e as dúvidas do mesmo bloco que citam «antes» passam a
+    citar «depois». Uma correção que cai inteira dentro do «depois» de uma mudança já registrada acerta esse «depois»
+    e fica anotada no motivo dela. Se uma correção não se aplica, ou se o resultado desfaz uma mudança já registrada
+    (ou a deixa ambígua, com o «antes» de volta em algum ponto do texto), nada é gravado.
+    Devolve (problemas que impediram a gravação, exames que faltam ou sobram depois da gravação)."""
+    caminho = os.path.join(RASCUNHOS, cod + '.txt')
+    if not os.path.exists(caminho):
+        return ['não há %s' % os.path.relpath(caminho, RAIZ)], []
+    texto = ler(caminho)
+    espec = json.load(open(caminho_espec, encoding='utf-8'))
+    junta = lambda t: re.sub(r'\s+', ' ', t)
+    probs, novas = [], []
+    for c in correcoes:
+        falta = [k for k in ('id', 'bloco', 'antes', 'depois', 'motivo') if not c.get(k)]
+        if falta:
+            probs.append('%s: falta %s' % (c.get('id', '?'), ', '.join(falta)))
+            continue
+        linhas = texto.split('\n')
+        ini = [i for i, l in enumerate(linhas) if l.strip() == '@' + c['bloco']]
+        if len(ini) != 1:
+            probs.append('%s: o bloco «%s» não está no rascunho' % (c['id'], c['bloco']))
+            continue
+        fim = next((j for j in range(ini[0] + 1, len(linhas)) if linhas[j].startswith('@')), len(linhas))
+        corpo = '\n'.join(linhas[ini[0] + 1:fim])
+        n = corpo.count(c['antes'])
+        if n != 1:
+            probs.append('%s (%s): «%s» aparece %d vez(es) no bloco' % (c['id'], c['bloco'], c['antes'][:60], n))
+            continue
+        linhas[ini[0] + 1:fim] = corpo.replace(c['antes'], c['depois']).split('\n')
+        texto = '\n'.join(linhas)
+        # correção dentro de uma mudança já registrada (da segunda leitura ou de correção anterior): o «depois» dela
+        # passa a ser o texto corrigido, com a correção anotada no motivo
+        for m in espec.get('mudancas', []) + novas:
+            if m['bloco'] == c['bloco'] and c['antes'] in m['depois']:
+                m['depois'] = m['depois'].replace(c['antes'], c['depois'])
+                m['motivo'] += ' [«depois» acertado por %s]' % c['id']
+        novas.append({'bloco': c['bloco'], 'antes': c['antes'], 'depois': c['depois'],
+                      'motivo': '%s (revisor): %s' % (c['id'], c['motivo'])})
+        for d in espec.get('duvidas', []):
+            if d.get('bloco') == c['bloco'] and c['antes'] in d.get('traducao', ''):
+                d['traducao'] = d['traducao'].replace(c['antes'], c['depois'])
+    pt = junta(texto)
+    for m in espec.get('mudancas', []) + novas:
+        if junta(m['depois']) not in pt or junta(m['antes']) in pt:
+            probs.append('mudança desfeita ou ambígua depois das correções (%s): «%s» → «%s»'
+                         % (m['bloco'], m['antes'][:50], m['depois'][:50]))
+    if probs:
+        return probs, []
+    espec['mudancas'] = espec.get('mudancas', []) + novas
+    with open(caminho, 'w', encoding='utf-8') as f:
+        f.write(texto)
+    with open(caminho_espec, 'w', encoding='utf-8') as f:
+        f.write(json.dumps(espec, ensure_ascii=False, indent=1) + '\n')
+    _, avisos, _ = medir(cod, RASCUNHOS)
+    exames = set(espec.get('exames', {}))
+    return [], ['falta o exame de «%s» (%s)' % (k, avisos[k]) for k in sorted(set(avisos) - exames)] + \
+               ['sobra o exame de «%s» (o aviso não aparece mais)' % k for k in sorted(exames - set(avisos))]
+
+
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else ''
+    if cmd == 'aplicar-revisao':
+        if len(sys.argv) != 5:
+            print(__doc__)
+            sys.exit(2)
+        probs, exames = aplicar_revisao(sys.argv[2], json.load(open(sys.argv[3], encoding='utf-8')), sys.argv[4])
+        for p in probs:
+            print('PROBLEMA', p)
+        for e in exames:
+            print('EXAME', e)
+        print('%s: %s' % (sys.argv[2], 'nada gravado, %d problema(s)' % len(probs) if probs else
+                         'correções aplicadas ao rascunho e à especificação; %d exame(s) a acertar' % len(exames)))
+        sys.exit(1 if probs else 0)
     if cmd == 'verificar-diario':
         probs = verificar_diario(sys.argv[2])
         for p in probs:

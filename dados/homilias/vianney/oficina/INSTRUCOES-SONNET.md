@@ -11,29 +11,38 @@ como aplicá-los aqui e o que registrar.
 - **Você (tradutor)** faz o trabalho longo: traduz o sermão inteiro, relê,
   mede, e registra **cada escolha**, por menor que seja, no seu diário de
   trabalho (`oficina/diariologSonnet.md`).
-- **O revisor** relê o seu trabalho ao lado do francês e devolve, em
-  `oficina/revisaoopus.md`, o que deve ser alterado, justificado ou registrado.
-  É ele quem conduz: diz qual é a próxima tarefa e quando um sermão está
-  aprovado.
+- **O revisor** relê o seu trabalho ao lado do francês, decide as suas
+  perguntas (parte G), **aplica ele mesmo as correções** no rascunho e na
+  especificação e registra cada uma em `oficina/revisaoopus.md`, com o antes, o
+  depois e o motivo. É ele quem conduz: diz qual é a próxima tarefa e fecha
+  cada sermão.
 - **O responsável pelo projeto** decide tudo o que é editorial e autoriza cada
   lote. Nada do que você ou o revisor escrevem substitui a decisão dele.
 
-O caminho de cada sermão:
+O caminho de cada sermão, desde o ciclo 4 (decisão do responsável em
+2026-12-22: «o que acha dele traduzir os lotes de 10, depois vc recebe, vc
+altera com as correções, vc sobe. Ele fica apenas traduzindo.»):
 
 1. O revisor indica a tarefa em `revisaoopus.md` (seção «Próxima tarefa»).
-2. Você traduz e registra (seções 4 a 8 deste documento), faz commit e push, e
-   **para**. No trabalho em lote, você só para no fim do lote (seção 11).
-3. O revisor escreve a revisão em `revisaoopus.md`: itens numerados
-   (`R-vNN-01`, `R-vNN-02`…) e um veredito, «DEVOLVIDO» ou «APROVADO PARA
-   FECHAMENTO».
-4. Se for «DEVOLVIDO», você responde a **cada item** no seu diário (seção 9),
-   corrige o rascunho, faz commit e push, e para de novo.
-5. Com «APROVADO PARA FECHAMENTO», o próprio revisor faz o fechamento:
+2. Você traduz e registra (seções 4 a 8 deste documento), sermão por sermão,
+   cada um com commit e push, e **para no fim do lote** (seção 11).
+3. O revisor revisa o lote em `revisaoopus.md`: decide as perguntas G, aplica
+   as correções (itens `R-vNN-01`, `R-vNN-02`…, cada um com o antes, o depois e
+   o motivo) e anota as **lições** que valem para o lote seguinte.
+4. **Você não responde à revisão.** Antes do lote seguinte, você lê as lições
+   e as aplica dali em diante. Só há resposta numa **devolução** (seção 9), que
+   é exceção: um sermão com problema grande demais para o revisor corrigir
+   sozinho (um parágrafo omitido, um trecho inteiro mal entendido).
+5. O próprio revisor faz o fechamento:
    - passa o rascunho para `portugues/vNN.txt`;
    - grava a conferência em `revisao-traducao/vNN.json`;
-   - copia a entrada para o diário oficial;
+   - escreve a entrada no diário oficial;
    - atualiza o registro editorial e roda os testes.
    Você não mexe nesses arquivos.
+
+Até o ciclo 3 (v27 a v38), o caminho era outro: o revisor devolvia os itens,
+e você os aplicava e respondia a cada um. O histórico está em
+`revisaoopus.md` e no seu diário.
 
 ## 2. Onde você escreve e onde não escreve
 
@@ -54,6 +63,14 @@ Você só cria e altera arquivos dentro de `dados/homilias/vianney/oficina/`:
 
 Se achar um erro num desses arquivos (inclusive no francês), registre-o no seu
 diário como pergunta ao revisor. Não corrija.
+
+**Sermão entregue passa ao revisor.** Depois que o lote é entregue, o
+rascunho e a especificação de cada sermão são do revisor: ele aplica neles as
+correções. Não os altere, a não ser numa devolução (seção 9). Também não
+altere, depois da entrega, a seção desse sermão no seu diário: ela registra o
+que você entregou. As linhas do log podem então citar um texto que o revisor
+mudou; a correção fica registrada na especificação (com o «antes» literal) e
+em `revisaoopus.md`.
 
 ## 3. Regras que não se quebram
 
@@ -485,10 +502,12 @@ as opções, a que você aplicou e por quê.
 2. faça commit e push do rascunho e do log;
 3. pare. Quem retomar continua do ponto marcado.
 
-## 9. Respondendo à revisão
+## 9. Devolução (exceção)
 
-Quando `revisaoopus.md` tiver uma revisão do seu sermão com veredito
-«DEVOLVIDO»:
+Desde o ciclo 4, o revisor aplica as correções; você não responde à revisão.
+Esta seção vale só quando `revisaoopus.md` tiver um sermão com veredito
+«DEVOLVIDO», o que fica para problema grande (um parágrafo omitido, um trecho
+inteiro mal entendido). Nesse caso:
 
 1. No seu diário, abra `### Resposta à revisão N (vNN)`.
 2. Para **cada** item `R-vNN-xx`, escreva uma linha:
@@ -525,8 +544,10 @@ Desde o ciclo 3, o responsável autorizou lotes de dez sermões. Você traduz os
 dez seguidos, e o revisor revisa os dez de uma vez. O método é o das seções 4
 a 10; muda só o ritmo.
 
-1. **Ordem.** Primeiro, a resposta à revisão pendente, se houver. Depois, os
-   sermões na ordem da lista do ciclo, em `revisaoopus.md`.
+1. **Ordem.** Primeiro, leia em `revisaoopus.md` as lições da revisão do lote
+   anterior; elas valem para todos os sermões do lote. Depois, a devolução
+   pendente, se houver (seção 9). Depois, os sermões na ordem da lista do
+   ciclo.
 2. **Um sermão por vez, completo.** Para cada sermão:
    - rascunho, especificação e seção do diário (partes A a H);
    - `medir-rascunho` sem erros, `verificar-espec` e `verificar-diario` em 0;
@@ -539,7 +560,7 @@ a 10; muda só o ritmo.
    registre o motivo e pare.
 4. **Dúvida não para o lote.** Escolha a opção mais próxima do francês e dos
    precedentes, aplique, registre em G com a alternativa e siga. O revisor
-   decide na revisão.
+   decide na revisão e, se escolher a alternativa, ele mesmo a aplica.
 5. **Coerência dentro do lote.** A mesma palavra ou expressão francesa recebe
    a mesma tradução nos dez sermões, salvo mudança de sentido. Antes de
    decidir, procure em `portugues/` e em `oficina/rascunhos/` com `grep`.
@@ -556,4 +577,6 @@ a 10; muda só o ritmo.
 
    Não refaça um sermão já entregue.
 8. **Fim do lote.** Commit «Vianney 2-NN (oficina): lote vNN a vNN entregue
-   para revisão», push, e pare.
+   para revisão», push, e pare. Daí em diante o lote é do revisor: ele revisa,
+   corrige e fecha. Você só volta a mexer num sermão do lote se ele for
+   devolvido (seção 9).

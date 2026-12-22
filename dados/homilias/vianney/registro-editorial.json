@@ -2772,7 +2772,7 @@
   },
   "etapa_2": {
    "nome": "Tradução portuguesa",
-   "estado": "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20), 2-08 (v21, v22, v23) e 2-09 (v24, v25, v26) aprovados em 2026-12-21; oficina de tradução: ciclo 1 (2-10, v27) aprovado em 2026-12-21, ciclo 2 (2-11, v28) aprovado em 2026-12-22, ciclo 3 (2-12, lote de dez, v29 a v38) fechado em 2026-12-22 (nove aprovados na revisão 2 do lote; o v33 na conferência da resposta à revisão 2 do v33); traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v34, v35, v36, v37, v38, v33",
+   "estado": "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20), 2-08 (v21, v22, v23) e 2-09 (v24, v25, v26) aprovados em 2026-12-21; oficina de tradução: ciclo 1 (2-10, v27) aprovado em 2026-12-21, ciclo 2 (2-11, v28) aprovado em 2026-12-22, ciclo 3 (2-12, lote de dez, v29 a v38) fechado em 2026-12-22 (nove aprovados na revisão 2 do lote; o v33 na conferência da resposta à revisão 2 do v33); ciclo 4 (v39 a v48, fluxo novo: o tradutor só traduz, o revisor aplica as correções) preparado, aguarda a autorização do responsável; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v34, v35, v36, v37, v38, v33",
    "decidida_em": "2026-12-21",
    "decisao": "«Vejo que distribuir será um trabalho grande neste, diferente de Antônio. Então minha proposta é traduzir e depois estudarmos a distribuição.» A tradução vem antes da distribuição no calendário. No site, só o português, como os demais santos («não precisa ficar os dois idiomas no site não, apenas em português igual os demais. O uso do site é mais pessoal do que público.», 2026-12-21).",
    "base": "texto francês revisto pela edição de 1883 (Etapa 1); os 8 inéditos com a ressalva V1",
@@ -3331,8 +3331,34 @@
        "revisão 2 do v33 (2026-12-22, no fechamento): DEVOLVIDO, só o v33 — duas respostas G da revisão 1 que mudavam o texto não foram aplicadas (G-04, «Saúde em Jesus Cristo»; G-05, «monturo», três vezes no §4); o veredito da revisão 2 do lote vale para os outros nove",
        "conferência da resposta à revisão 2 do v33 (2026-12-22): os dois itens aplicados (R2-v33-01, «Saúde em Jesus Cristo»; R2-v33-02, «monturo», três vezes), com a especificação e o log atualizados; medir-rascunho, verificar-espec, verificar-diario e testes limpos; o v33 APROVADO PARA FECHAMENTO"
       ]
+     },
+     {
+      "ciclo": 4,
+      "sermoes": [
+       "v39",
+       "v40",
+       "v41",
+       "v42",
+       "v43",
+       "v44",
+       "v45",
+       "v46",
+       "v47",
+       "v48"
+      ],
+      "como": "lote de dez no fluxo novo (fluxo_desde_ciclo_4)",
+      "situacao": "preparado em 2026-12-22 (oficina/revisaoopus.md, «Próxima tarefa»); aguarda a autorização do responsável"
      }
-    ]
+    ],
+    "fluxo_desde_ciclo_4": {
+     "decidido_em": "2026-12-22",
+     "decisao": "«Os lotes de dez demoram, então não é ruim para mim, o que acho que quebra o fluxo é o Sonnet Aplicar as correções. Então o que acha dele traduzir os lotes de 10, depois vc recebe, vc altera com as correções, vc sobe. Ele fica apenas traduzindo.» e «Ajustar o fluxo» (responsável, 2026-12-22)",
+     "contexto": "no ciclo 3 o lote foi devolvido uma vez inteiro e o v33 uma segunda vez, por duas decisões G que mudavam o texto e não foram aplicadas; o revisor recomendou que o tradutor só traduza e que o revisor aplique as correções, o que elimina a rodada de resposta e a ambiguidade entre a decisão escrita e a aplicada",
+     "como": "o tradutor traduz o lote de dez, sermão por sermão (um commit cada), e para; não responde à revisão. O revisor lê o lote ao lado do francês, decide as perguntas G, aplica as correções no rascunho e na especificação com traducao.py aplicar-revisao (cada uma com bloco, antes, depois e motivo, registrada também em oficina/revisaoopus.md), anota as lições para o lote seguinte e fecha cada sermão (portugues/, revisao-traducao/, DIARIO-DA-TRADUCAO.md, este registro), um commit por sermão. Devolução ao tradutor só para problema grande (parágrafo omitido, trecho inteiro mal entendido). As linhas do diário de trabalho continuam a citar o texto entregue; a correção fica na especificação, com o «antes» literal.",
+     "documentos": "oficina/INSTRUCOES-SONNET.md, seções 1, 2, 9 e 11; oficina/revisaoopus.md, cabeçalho e «Próxima tarefa» (ciclo 4)",
+     "ferramenta": "traducao.py aplicar-revisao vNN CORRECOES.json ESPEC.json: aplica a lista de correções de uma vez; cada «antes» tem de aparecer uma só vez no bloco; cada correção vira mudança da especificação («R-vNN-xx (revisor): motivo»); as dúvidas do bloco passam a citar o texto novo; correção dentro do «depois» de uma mudança já registrada acerta esse «depois» e fica anotada; nada é gravado se uma correção falhar ou desfizer mudança registrada; no fim lista os exames de aviso que faltam ou sobram. Provada numa cópia de v33: correção em parágrafo e em nota aplicada, verificar-espec em 0; bloco inexistente, trecho ausente, trecho repetido três vezes no bloco e correção que desfaz mudança registrada recusados sem gravar nada; exame que sobra apontado.",
+     "primeiro_ciclo": "ciclo 4 (v39 a v48)"
+    }
    }
   },
   "etapa_3": {
