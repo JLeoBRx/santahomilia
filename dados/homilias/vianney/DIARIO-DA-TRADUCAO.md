@@ -4526,3 +4526,62 @@ como baluarte contra o demônio, com as virtudes que devemos imitar
 - **Avisos.** Quatro de frases (§5, §6, §9, §12), pelas interjeições
   juntadas à frase seguinte, pelo «M.F. ?» e pelos quatro pontos do §9; um
   de palavra francesa (nota 9), pelo título da obra. Nenhuma frase omitida.
+
+## v69 — Primeiro domingo de outubro, Festa do Santo Rosário
+
+Tarefa 2-16, 22/12/2026. Conferência: `revisao-traducao/v69.json`. Do lote
+de dez (v69 a v78) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo revisor e
+revisão em `oficina/revisaoopus.md`. Cerca de 5.600 palavras no francês
+(parágrafos e notas), em 19 parágrafos e 9 notas (8 de 1893 e 1 de 1883). Do
+elogio de Maria, mãe dada por Cristo na cruz (§1), o sermão mostra que todas
+as graças nos vêm por ela, nos três estados em que precisamos de socorro
+(§2–§7), e que as confrarias, em particular a do Santo Rosário, nos atraem
+os favores mais abundantes (§8–§19).
+
+- **Cabeçalho e epígrafe.** Duas linhas, como a edição: «PRIMEIRO DOMINGO DE
+  OUTUBRO» e «FESTA DO SANTO ROSÁRIO». O latim letra por letra; a linha
+  francesa traduzida em «vós», como o francês, «Eis a vossa Mãe.» (G-01); a
+  referência → «(Jo 19,27)».
+- **Tratamento.** «Vós» ao auditório e nas orações a Cristo. «Tu» nas falas
+  de relato a uma só pessoa: a voz a São Bernardo, a gente ao pecador
+  moribundo, desde o «mon ami» (§14), e o missionário ao prisioneiro (§16),
+  o padre a um fiel, como no v63 e no v67 (G-22). Do leigo ao padre, «o
+  senhor»: o homem a São Filipe Néri (§3, G-04) e o prisioneiro ao
+  missionário, «já que o senhor quer saber» (§16; R-v69-06, G-23); o
+  vocativo «mon père» do leigo ao padre é «meu padre» (R-v69-01). O «mon
+  ami» de São Filipe Néri (§3) fica sem trecho em «tu», porque nenhuma forma
+  de 2ª pessoa o segue (G-06).
+- **Parênteses de 1883.** Dez, nos dois lados: «(o demônio)» (§4); as
+  indicações do Venerável «(Citar a sua vida)», «(Citar...)», «(Citar o
+  traço de São Jerônimo diante do tribunal de Jesus Cristo)», «(Citar o
+  exemplo de Santa Hildegarda)», «(Citar o traço.)» e «(Explicar tudo
+  isso...)», que ficam no texto, como no v05 (G-10); «(o que)» (§10),
+  «(grande é)» (§12) e «(explicação do Credo)» (§13).
+- **O que ficou como a edição dá.** A aspa de fechamento sem a de abertura
+  na resposta de São Filipe Néri (§3, G-05); a aspa que abre a narrativa do
+  religioso de Cister (§15) sem a de fecho; «RIBADENERIA» nas notas 6 e 8; a
+  nota 4 sem ponto final; a nota 3, «Homil.2 super Missus est, 17.», com a
+  abreviatura da edição (R-v69-07, G-24).
+- **Erros da edição lidos pelo sentido.** «II» por «Il» (§10, §15); «ACT. l»
+  por «Act. I», «At 1» (nota 9, G-25).
+- **Vocabulário.** «quelqu’un de puissant» → «alguém poderoso» (§4;
+  R-v69-02); «tenant le saint Enfant Jésus» → «segurando o santo Menino
+  Jesus» (§15; R-v69-05); «mystères joyeux» → «mistérios gozosos»; «Cîteaux»
+  → «Cister»; «Hélas !» → «Ai,»; «Il est rapporté» → «Conta-se»; «saint
+  Rosaire» → «Santo Rosário».
+- **Notas.** As de 1893 com as referências no padrão brasileiro («Jó 14,1.»,
+  «2Rs 12», «Ex 32,31.», «1Cor 15,6», «Lc 24, At 1»); as notas 6 e 8, só de
+  nome e data de Ribadeneira, em francês; a nota 7 com «Patrologie latine»
+  como título da obra e a frase traduzida. As referências não foram
+  conferidas contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; sete correções do revisor, todas na conferência (7 mudanças, 25
+  dúvidas): as acima, mais a pergunta positiva que 1883 fecha com «!», que
+  nega: «Como podemos recitar essas palavras sem nos sentir…!» (§13;
+  R-v69-03, G-16), e «não podia contentar-se de dizer» (§15; R-v69-04).
+- **Avisos.** Dois de frases (§4, §19), pelo «Hélas !» e pelo «Eh bien !»
+  juntados à frase seguinte e pelos fragmentos «Oh !» e «Ah !»; um de
+  palavra francesa (nota 3), pelo latim «super Missus est». Nenhuma frase
+  omitida.
