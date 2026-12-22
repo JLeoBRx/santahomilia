@@ -1,0 +1,190 @@
+@sermao v52
+@tomo 3
+@ordem-no-tomo 8
+@lingua pt-BR
+@original frances/v52.txt (texto francês revisto pela edição de 1883)
+@traducao tradução do projeto Santa Homilia, feita do francês (Etapa 2, tarefa 2-14, 2026-12-22); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o francês, parágrafo a parágrafo, e verificação automática: revisao-traducao/v52.json
+
+@cabecalho
+DÉCIMO SEXTO DOMINGO DEPOIS DE PENTECOSTES
+Sobre a Humildade
+
+@epigrafe
+Omnis, qui se exaltat, humiliabitur, et qui se humiliat, exaltabitur.
+Todo aquele que se eleva será humilhado, e todo aquele que se abaixa será elevado.
+(Lc 18,14)
+
+@paragrafo 1
+Nosso divino Salvador, meus irmãos, não podia mostrar-nos de maneira mais clara e mais evidente a necessidade de nos humilhar, isto é, de ter baixos sentimentos de nós mesmos, seja nos nossos pensamentos, seja nas nossas palavras, seja nas nossas ações, se queremos esperar ir cantar os louvores (de Deus) durante a eternidade. – Estando um dia na companhia de várias pessoas, e vendo, digo eu, que várias pareciam gloriar-se do bem que tinham feito e desprezavam os outros, Jesus Cristo lhes propôs esta parábola que, segundo toda a aparência, era uma verdadeira história. “Dois homens, disse-lhes, subiram ao templo para fazer a sua oração; um deles era fariseu, e o outro publicano. O fariseu, de pé, falava assim a Deus: “Eu vos dou graças, ó meu Deus, de que não sou como o resto dos homens, que são ladrões, injustos, adúlteros, nem mesmo como esse publicano: jejuo duas vezes por semana, dou o dízimo de tudo o que possuo.” Eis a sua oração, nos diz Santo Agostinho[^1]. Vedes bem que essa oração não é senão uma afetação cheia de vaidade e de orgulho; ele não vem para rezar a Deus, nem para lhe dar graças; mas para louvar-se e insultar aquele mesmo a quem reza. O publicano, ao contrário, mantendo-se longe do altar, não ousava sequer levantar os olhos para o céu; batia no peito, dizendo: “Meu Deus, tende piedade de mim, que sou um pecador.” – “Eu vos declaro, acrescenta Jesus Cristo, que este voltou para casa justificado, e não o outro.” Os pecados do publicano lhe são perdoados; e o fariseu, com todas as suas virtudes, volta para a sua casa mais criminoso do que dela saíra. Se quereis saber a razão, ei-la: é que a humildade do publicano, embora pecador, foi mais agradável a Deus do que todas as pretensas boas obras do fariseu com o seu orgulho[^2]. E Jesus Cristo conclui disso que “aquele que quer elevar-se será humilhado, e que aquele que se humilhar será elevado.” Eis a regra, meus irmãos, não nos enganemos, a lei é geral; é o nosso divino Mestre que vem publicá-la. “Ainda que tivésseis erguido a cabeça até o céu, diz o Senhor, eu vos arrancaria de lá[^3].” Sim, meus irmãos, o único caminho que conduz à elevação para a outra vida é a humildade[^4]. Sem a humildade, essa bela e preciosa virtude, não entrareis no céu mais do que sem o batismo[^5]. Compreendamos, pois, hoje, meus irmãos, a obrigação que temos de nos humilhar, e os motivos que devem nos levar a isso. Vou, pois, meus irmãos, mostrar-vos: 1º Que a humildade é uma (virtude) que nos é absolutamente necessária, se queremos que as nossas ações sejam agradáveis a Deus e recompensadas na outra (vida); 2º Temos todos motivos de praticá-la, seja da parte de Deus, seja da nossa parte.
+
+@paragrafo 2
+I. – Antes, meus irmãos, de vos fazer compreender a necessidade que temos dessa bela virtude, que nos é tão necessária quanto o batismo depois do pecado original; tão necessária, digo eu, quanto o sacramento da penitência depois do pecado mortal, é preciso dizer-vos em que consiste essa amável virtude, que dá tão grande mérito a todas as nossas boas ações, e orna tão ricamente todas as nossas boas obras. São Bernardo, esse grande santo que a praticou de maneira tão extraordinária, que deixou bens, prazeres, parentes e amigos, para ir passar a vida nas florestas, entre as feras, para ali chorar os seus pecados, nos diz que a humildade é uma virtude pela qual nos conhecemos a nós mesmos; o que nos leva a só ter desprezo por nós mesmos, e a não tomar nenhum prazer em nos ver louvados[^6]. Digo: 1º que essa virtude nos é absolutamente necessária se queremos que as nossas ações sejam recompensadas no céu; pois Jesus Cristo nos diz ele mesmo que não podemos nos salvar sem a humildade mais do que sem o batismo. Santo Agostinho nos diz: “Se me perguntais qual é a primeira virtude de um cristão, vos responderei que é a humildade; se me perguntais qual é a segunda, vos direi que é a humildade; se perguntais de novo qual é a terceira, vos direi ainda que é a humildade; e quantas vezes me fizerdes essa pergunta, eu vos darei a mesma resposta[^7].”
+
+@paragrafo 3
+Se o orgulho engendra todos os pecados[^8], podemos igualmente dizer que a humildade engendra todas as virtudes[^9]. Com a humildade, tereis tudo o que vos é preciso para agradar a Deus, salvar a vossa alma; e, sem a humildade, com todas as outras virtudes, nada tendes. Lemos no santo Evangelho[^10] que algumas (mães) apresentavam os seus filhos a Jesus Cristo para os (fazer) abençoar. Os apóstolos os faziam retirar-se. Nosso Senhor, achando isso mau, lhes disse: “Deixai vir a mim esses pequeninos; pois o reino do céu é deles e dos que se lhes assemelham.” Abraçava-os e dava-lhes a sua santa bênção. Por que tanto acolhimento da parte desse divino Salvador? É que as crianças são simples, humildes e sem malícia. Do mesmo modo, meus irmãos, se queremos ser bem acolhidos por Jesus Cristo, é preciso que sejamos simples e humildes, em tudo o que fazemos. “Foi, nos diz São Bernardo, foi essa bela virtude que fez que o Pai eterno olhasse a santa Virgem com complacência; e se, nos diz ele, a virgindade atraiu os olhares de Deus, a sua humildade foi a causa de que concebesse o Filho de Deus. Se a santa Virgem é a Rainha das virgens, é também a Rainha dos humildes[^11].” Santa Teresa perguntava um dia a Nosso Senhor por que outrora o Espírito Santo se comunicava com tanta facilidade às personagens do Antigo Testamento, seja aos patriarcas, seja aos profetas, e lhes declarava os seus segredos, ao passo que já não o fazia agora. Nosso Senhor lhe respondeu que era porque eram mais simples e mais humildes, e que agora os homens têm o coração duplo e estão cheios de orgulho e de vaidade. Deus não se comunica com eles, não os ama, como amava esses bons patriarcas e esses profetas, que eram simples e humildes. Santo Agostinho nos diz: “Se vos humilhais profundamente, e se reconheceis que não sois nada, que nada mereceis, o bom Deus vos dará graças com abundância; mas se quereis elevar-vos e crer-vos alguma coisa, ele se retirará de vós, e vos abandonará na vossa pobreza.”
+
+@paragrafo 4
+Nosso Senhor, para nos fazer compreender bem que a humildade é a mais bela e a mais preciosa de todas as virtudes, começa as bem-aventuranças pela humildade, dizendo: “Bem-aventurados os pobres de espírito, porque o reino dos céus lhes pertence.” Santo Agostinho nos diz que esses pobres de espírito são os que têm a Humildade por partilha[^12]. O profeta Isaías diz a Deus: “Senhor, sobre quem desce o vosso Espírito Santo? É sobre os que têm grande reputação no mundo e sobre os orgulhosos? Não, diz o Senhor, mas sobre aquele que tem o coração humilde[^13].”
+
+@paragrafo 5
+Não só essa virtude nos torna agradáveis a Deus; mas também aos homens. Todo mundo ama uma pessoa que é humilde; gosta-se da sua companhia. Donde vem que ordinariamente as crianças são amadas, senão porque são simples e porque são humildes. Uma pessoa que é humilde cede em tudo, nunca contraria ninguém, não aborrece ninguém, contenta-se com tudo, procura sempre esconder-se aos olhos do mundo. Temos um belo exemplo na pessoa de Santo Hilarião. São Jerônimo conta que esse grande santo era procurado pelos imperadores, pelos reis e pelos príncipes, pela multidão do povo atraída, no seu deserto, pelo odor da sua santidade e pelo brilho e o rumor dos seus milagres; mas que ele, ao contrário, fugia do mundo tanto quanto podia. Mudava muitas vezes de cela, a fim de viver escondido e desconhecido; chorava sem cessar à vista dessa multidão de religiosos e de gente que vinha a ele para ser curada dos seus males. Lamentando a sua antiga solidão: “Voltei, dizia ele chorando, voltei ao mundo, receberei a minha recompensa nesta vida, pois me olham como uma pessoa de alguma consideração.” “E nada, nos diz São Jerônimo, mais admirável do que vê-lo tão humilde entre tantas honras que lhe prestavam. Tendo-se espalhado o boato de que ia retirar-se para o fundo do deserto e que já não o poderiam ver, puseram vinte mil homens para guardá-lo; mas o santo lhes disse que não tomaria alimento antes que o deixassem livre. Guardaram-no durante sete dias; vendo que não comia nada…. Fugiu para o deserto mais remoto, onde se entregou a tudo o que o seu amor a Deus pôde inspirar-lhe. Foi só ali que julgou começar a servir o bom Deus[^14].” Dizei-me, meus irmãos, é isso uma humildade, um desprezo de si mesmo? Ai, como essas virtudes são raras! mas também como os santos são raros! Quanto se tem de ódio por um orgulhoso, tanto se ama uma pessoa humilde, porque toma sempre o último lugar, respeita todo mundo e estima a todos; é por isso que se ama tanto a companhia dessas pessoas que (têm) tão belas qualidades.
+
+@paragrafo 6
+2º Digo que a humildade é o fundamento de todas as outras virtudes[^15]. Aquele que deseja servir o bom Deus e salvar a sua alma deve começar a praticar essa virtude em toda a sua extensão. Sem isso, a nossa devoção será semelhante a algumas achas de palha que tiverdes plantado, e que, ao primeiro golpe de vento, serão derrubadas. Sim, meus irmãos, o demônio teme muito pouco essas devoções que não têm a humildade por fundamento, porque sabe bem que as derrubará quando quiser. Foi o que aconteceu a esse solitário que chegou a andar sobre brasas ardentes sem se queimar; mas que, faltando-lhe a humildade, caiu algum tempo depois nos excessos mais deploráveis[^16]. Se não tendes a humildade, dizei que nada tendes, que à primeira tentação sereis derrubados. Conta-se na vida de Santo Antônio[^17] que o bom Deus lhe fez ver o mundo todo cheio de laços que o demônio tinha armado para fazer os homens cair no pecado. Ficou tão surpreso que o seu corpo tremia como a folha das florestas, e, dirigindo-se a Deus: “Ai, Senhor, quem poderá evitar tantas armadilhas?” Ouviu uma voz que lhe disse: “Antônio, aquele (que for) humilde; porque Deus dá a sua graça aos humildes para resistirem às tentações; ao passo que permite que o demônio zombe dos orgulhosos, que, assim que estiverem na ocasião, cairão no pecado. Ao contrário, não ousa atacar as pessoas que são humildes.” Quando Santo Antônio tinha caído, não fazia senão humilhar-se profundamente diante do bom Deus, dizendo: “Ai, Senhor, vós sabeis que não sou senão um miserável pecador!” Logo o demônio fugia.
+
+@paragrafo 7
+Quando somos tentados, meus irmãos, mantenhamo-nos escondidos sob o véu da humildade, e veremos que o demônio terá pouca força sobre nós. Lemos na Vida de São Macário que, indo um dia para a sua cela carregado de folhas de palmeira, o demônio veio ao seu encontro com uma fúria espantosa, querendo feri-lo, e não o podendo, visto que o bom Deus não lhe tinha dado o poder; exclamou: “Ó Macário! como me fazes sofrer; não tenho força para te maltratar, embora eu cumpra mais perfeitamente (que tu) tudo o que fazes: pois jejuas algumas vezes, mas, quanto a mim, nunca como; velas algumas vezes, mas, quanto a mim, nunca durmo. Só há uma coisa em que confesso que me superas.” São Macário lhe perguntou em que era. – “É (na) tua humildade.” O santo lançou-se com o rosto contra a terra, pediu ao bom Deus que não sucumbisse à tentação e, logo, o demônio fugiu[^18]. Oh! meus irmãos, como essa virtude nos torna agradáveis a Deus, e como é poderosa para expulsar o demônio! Mas como é rara, o que é bem fácil de compreender, pois há tão poucos cristãos que resistem ao demônio quando são tentados.
+
+@paragrafo 8
+Mas, a fim de que não vos enganeis e de que conheçais que nunca a tivestes, entremos num detalhe bem simples. Não, meus irmãos, não são todas as palavras e todas as belas manifestações de desprezo de si que nos provam que a temos. Antes de começar, vou citar-vos um exemplo, que vos provará que as palavras significam pouca coisa. Encontramos na Vie des Pères[^19] que um solitário, tendo vindo ver São Serapião, não queria rezar com ele, porque, dizia, cometi tantos pecados que dela sou indigno; nem ouso respirar onde o senhor está. Sentando-se no chão, não ousava nem sequer sentar-se no mesmo assento que São Serapião. Querendo São Serapião lavar-lhe os pés segundo o costume, ele resistiu-lhe ainda mais. Eis uma humildade que, segundo nós, tem toda a aparência de ser bem sincera, e ides ver a que redunda essa humildade. São Serapião contentou-se em dizer-lhe que faria bem melhor em ficar na sua solidão, em vez de correr de cela em cela vivendo como vagabundo, e em trabalhar para viver. Então, o solitário não pôde deixar de mostrar que a sua humildade não era senão uma falsa virtude; zangou-se contra o santo e deixou-o. Ao que o santo lhe disse: “Eh! meu filho, dizias há pouco que tinhas cometido todos os crimes imagináveis, que não ousavas nem rezar nem comer comigo, e, por um simples aviso, que nada tem que possa ofender-te, deixas-te levar pela cólera! Vai, meu amigo, a tua virtude e todas as tuas boas obras estão desprovidas da mais bela qualidade, que é a humildade.”
+
+@paragrafo 9
+Vedes, por esse exemplo, que há bem pouca verdadeira humildade. Ai, quantos há que, enquanto se os lisonjeia, se os louva, ou ao menos, se parece estimá-los, são todo fogo para as práticas da piedade, dariam tudo e se despojariam de tudo; mas uma pequena repreensão, um ar de indiferença lhes lança a amargura no coração, atormenta-os, arranca-lhes lágrimas, faz que fiquem de mau humor, leva-os a fazer mil juízos temerários, pensando que se os trata indignamente, que não se faria isso a outro. Ai, como essa bela virtude é rara entre os cristãos de nossos dias! quantas virtudes que só têm a aparência e que, ao primeiro golpe, são levadas!
+
+@paragrafo 10
+Mas em que consiste a humildade? Ei-lo: direi primeiro que há duas espécies de humildade, uma interior e outra exterior. A humildade exterior (consiste), 1º em não se louvar de ter tido êxito em alguma obra que tenhamos feito, em não o repetir ao mundo; em não contar os nossos rasgos de loucura, as viagens que fizemos, a nossa destreza e a nossa habilidade, nem o que nos disseram (talvez) em nosso favor; 2º em esconder o bem que possamos ter feito, como são as nossas esmolas, as nossas orações, as nossas penitências, os serviços que prestamos ao próximo, as graças interiores que o bom Deus nos fez; 3º em não tomar prazer quando nos louvam; em procurar desviar a conversa, atribuindo a Deus o bom êxito pelo qual nos louvam; (ou) em dar a entender que isso nos causa pena, e ir-nos embora, se pudermos; 4º (em) nunca dizer bem nem mal de si mesmo. Há os que dizem muitas vezes mal de si, a fim de que os louvem: isto é uma falsa humildade, que se chama uma humildade de anzol. Não digais nada de vós, contentai-vos em pensar que sois um miserável, que é preciso toda a caridade de um Deus para vos suportar sobre a terra. 5º não se deve jamais disputar com os seus iguais; é preciso ceder-lhes em tudo o que não é contrário à consciência; não crer sempre que se tem razão: mesmo que se tivesse, é preciso logo pensar que se poderia bem estar enganado, como isso aconteceu tantas outras vezes; e sobretudo nunca teimar em ter a última palavra, o que mostra um espírito muito orgulhoso. 6º Não se deve jamais testemunhar tristeza, quando parecem desprezar-nos, nem ir queixar-se disso a outros; isso mostraria que não temos humildade, pois, se a tivéssemos, nunca acharíamos que nos desprezam, porque nunca se poderá tratar-nos como merecemos, por causa dos nossos pecados; ao contrário, é preciso agradecer por isso ao bom Deus, como o santo rei Davi, que retribuía o bem pelo mal[^20], pensando quanto ele mesmo tinha desprezado o Senhor pelos seus pecados. 7º é preciso estar bem contente quando vos desprezam, a exemplo de Jesus Cristo, de quem se diz “que se saciava de opróbrios[^21],” e a exemplo dos apóstolos, de quem se diz[^22] “que tinham grande alegria de serem achados dignos de sofrer algum desprezo, algumas ignomínias pelo amor de Jesus Cristo;” o que fará toda a nossa felicidade e a nossa esperança na morte. 8º não devemos desculpar-nos das nossas faltas, quando fizemos alguma coisa que pode fazer-nos censurar; não fazer pensar que não é assim, seja por mentiras ou rodeios, seja pelo nosso ar que parece dizer que não somos nós. Mesmo que fôssemos acusados injustamente, contanto que a glória do bom Deus não esteja interessada nisso, não devemos dizer nada. Vede o que aconteceu a essa jovem a quem se tinha dado o nome de irmão Marino[^23] .....Ai, quem de nós teria sido posto em provas semelhantes a essa sem se justificar, podendo-o tão facilmente? 9º Essa humildade consiste em fazer tudo o que há de mais repugnante, o que os outros não querem fazer, e em gostar de ser vestido com simplicidade.
+
+@paragrafo 11
+Eis, meus irmãos, em que consiste a humildade exterior. Mas em que consiste a interior? Ei-lo. Consiste, 1º, em ter baixos sentimentos de si mesmo, nunca se aplaudir no seu coração, quando se fez alguma coisa que teve êxito, mas crer-se indigno e incapaz de fazer qualquer (boa ação), fundado nas palavras do próprio Jesus Cristo, que nos diz que, sem ele, nada podemos fazer de bom[^24]; não podemos nem mesmo pronunciar uma palavra, como dizer o santo nome de Jesus, sem o auxílio do Espírito Santo[^25]. 2º, Estar bem contente de que os outros conheçam os nossos defeitos, a fim de ter ocasião de nos manter no nosso nada. 3º, Estar bem contente de que os outros nos superem em bens, em espírito, em virtude, ou em quaisquer outras coisas; submeter-se à vontade, ao juízo dos outros, todas as vezes que não for contra a consciência. Sim, meus irmãos, uma pessoa verdadeiramente humilde deve ser semelhante a um morto que nem se zanga pelas injúrias que lhe fazem, nem se alegra pelos louvores que lhe dão.
+
+@paragrafo 12
+Eis, meus irmãos, o que é possuir a humildade cristã, que nos torna tão agradáveis a Deus e tão amáveis ao próximo. Vede agora se a tendes ou não. E, se não a tendes, só vos resta, para vos salvar, pedi-la ao bom Deus, até que a obtenhais; porque, sem ela, não entraremos no céu. Lemos na vida de Santo Elzeário que, tendo estado em perigo de perecer no mar, com todos os que estavam no navio, passado o perigo, Santa Delfina, sua esposa, lhe perguntou se não tinha tido medo? Ele lhe respondeu: “Quando estou em semelhante perigo, recomendo-me a (Deus), e todos os que estão comigo; e lhe digo que, se há alguns que devem morrer, seja eu, como sendo o mais miserável e o mais indigno de viver[^26].” Que humildade!... São Bernardo estava tão penetrado do seu nada que, quando entrava numa cidade, punha-se de joelhos para rogar ao bom Deus que não punisse essa cidade por causa dos seus pecados; julgava que, onde quer que fosse, só era capaz de atrair a maldição ao lugar[^27]. Que humildade, meus irmãos! um tão grande santo, cuja vida não era senão uma cadeia de milagres[^28]!
+
+@paragrafo 13
+É preciso, meus irmãos, que tudo o que fazemos seja acompanhado dessa bela virtude, se queremos que seja recompensado no céu[^29]. Ao fazer as vossas orações, tendes essa humildade que vos faz olhar-vos como miseráveis, indignos de estar na santa presença de Deus? Ah! se isso fosse, não vos contentaríeis em fazê-las enquanto vos vestis ou trabalhais. Não, não a tendes. Se a tivésseis, quando estais na santa Missa, com que respeito, com que modéstia, com que tremor não vos manteríeis nela? Ah! não, não, não vos veriam rir, conversar, virar a cabeça, passear os olhos pela igreja, dormir nela, fazer nela as vossas orações sem devoção, sem amor de Deus. Longe de achar os ofícios longos, já não poderíeis sair deles, pensando quão grande é preciso que seja a misericórdia de Deus para vos suportar entre os fiéis, vós, que mereceis, pelos vossos pecados, estar agora entre os réprobos. Se tivésseis essa virtude, quando pedis alguma graça ao bom Deus, faríeis como a cananeia, que se lançou de joelhos aos pés do Salvador diante de todo mundo; como Madalena, que beijou os pés do Salvador numa numerosa assembleia[^30]. Se a tivésseis, (faríeis) como aquela mulher que, havia doze anos, estava acometida de um fluxo de sangue, e foi com tanta humildade lançar-se diante do Salvador, para tocar humildemente o seu manto[^31]. Se tivésseis a humildade de um São Paulo, que tinha sido elevado até o terceiro céu[^32], e só se olhava como um aborto, o último dos apóstolos, indigno do nome que levava[^33]!... Ó meu Deus! como essa virtude é bela; mas como é rara!... Se tivésseis essa virtude, meus irmãos, quando vos confessais, ah! como estaríeis longe de esconder os vossos pecados, de contá-los como uma história feita por prazer, (e sobretudo) de contar os dos outros! Ah! de que tremor não seríeis tomados, vendo a grandeza dos vossos pecados, as ofensas que fizeram a Deus; e vendo, por outro lado, a caridade (que ele tem) em vos perdoar? Meu Deus! não se morreria de dor e de reconhecimento?... Se, depois de terdes confessado os vossos pecados, tivésseis essa humildade de que nos fala São João Clímaco[^34], que, estando num mosteiro, nos diz ter visto ali ele mesmo religiosos tão humildes, tão humilhados e tão mortificados, que sentiam de tal modo o peso dos seus pecados que o ruído dos seus gritos, e as orações que dirigiam a Deus, eram capazes de tocar corações duros como a pedra. Havia os que estavam todos cobertos de úlceras, das quais saía um fedor insuportável; tinham tão pouco cuidado dos seus corpos que só lhes restava a pele presa aos ossos. Ouvia-se o mosteiro ressoar com os gritos mais lancinantes. “Ah! ai de nós, que somos miseráveis! Com justiça, meu Deus, podeis precipitar-nos nos infernos!” Outros exclamavam: “Ah! Senhor, perdoai-nos, se as nossas almas podem ainda receber algum perdão!” Tinham todos a imagem da morte diante dos olhos; diziam uns aos outros: “Que será de nós, depois de termos tido a desgraça de ofender um Deus tão bom? Poderemos ter alguma esperança para o dia das vinganças?” Outros pediam para ser lançados no rio para serem comidos pelas feras. O superior, vendo (São João Clímaco), lhe disse: Pois bem, meu Padre, o senhor viu os nossos soldados?” São João Clímaco nos diz que não pôde nem falar, nem rezar: pois os gritos desses penitentes, tão profundamente humilhados, lhe arrancavam, a despeito de si, lágrimas e soluços. Por que é, meus irmãos, que não temos humildade, embora sejamos bem mais culpados? Ai, é que não nos conhecemos!
+
+@paragrafo 14
+II. – Sim, meus irmãos, a um cristão que se conhece bem, tudo deve levá-lo a humilhar-se. Quero dizer três coisas: a consideração das grandezas de Deus, os abaixamentos de Jesus Cristo e a nossa própria miséria. 1º quem é aquele, meus irmãos, que poderia considerar a grandeza de um Deus, sem aniquilar-se na sua presença, pensando que, do nada, ele criou o céu por uma só palavra, e que um só dos seus olhares poderia tudo aniquilar? Um Deus que é tão grande, e cujo poder não tem limite, (um Deus) cheio de toda sorte de perfeições, (um Deus) com a sua eternidade sem fim, a sua justiça tão grande, a sua providência que governa tudo com tanta sabedoria e que provê às nossas necessidades com tanto cuidado! ao passo que nós mesmos não somos senão um vil nada! Ó meu Deus! não deveríamos, com muito mais razão, temer, como São Martinho, que a terra se abrisse sob os nossos pés para nos engolir, tão indignos somos de viver? A essa vista, meus irmãos, não faríeis como aquela grande penitente de quem se fala na vida de São Pafnúcio[^35]? Esse bom velho, diz o autor da sua vida, tendo ido ao encontro dessa pecadora, ficou muito surpreso de ouvi-la falar de Deus. O santo abade lhe disse: “Sabeis bem que há um Deus?” – “Sim, disse-lhe ela, além disso, sei que há um reino para os que vivem segundo os seus mandamentos, e um inferno em que os maus serão lançados para ali arder.” – “Se conheceis todas essas coisas, como, perdendo tantas almas, vos expúnheis, pois, a ali arder?” A pecadora, conhecendo por essas palavras que era um homem de Deus, lançou-se aos seus pés desfeita em lágrimas: “Meu pai, disse-lhe ela, dê-me a penitência que quiser, e eu a cumprirei.” Ele a encerrou numa cela, dizendo-lhe: “Sendo tão criminosa como (és), não mereces pronunciar o nome do bom Deus; contentar-te-ás em voltar-te para o oriente, e, por toda oração, dirás: Ó vós que me criastes, tende piedade de mim!” Eis toda a sua oração. Santa Tais passou três anos a fazer essa oração, a derramar lágrimas e a soltar soluços dia e noite. Ó meu Deus! como a humildade nos faz conhecer bem o que somos!
+
+@paragrafo 15
+2º Dizemos que o aniquilamento de Jesus Cristo deve humilhar-nos ainda bem mais. “Quando considero, nos diz Santo Agostinho, um Deus que, desde a sua encarnação até a cruz, só levou uma vida de humilhações e de ignomínias, um Deus desconhecido sobre a terra, eu temeria humilhar-me? Um Deus procura as humilhações, e eu, verme da terra, quereria elevar-me?” Meu Deus! por piedade, destruí esse orgulho que tanto nos afasta de vós.
+
+@paragrafo 16
+O terceiro motivo, meus irmãos, que deve humilhar-nos é a nossa própria miséria. Basta olhá-la um pouco de perto, e acharemos nela uma infinidade de motivos de nos humilhar. O profeta Miqueias nos diz[^36]: “Que trazemos no meio de nós o princípio e os motivos da nossa humilhação. Sabemos bem, diz ele, que o nada é a nossa origem, que uma infinidade de séculos transcorreram antes que existíssemos, e que, por nós mesmos, nunca teríamos podido sair desse horrível e impenetrável abismo. Não podemos ignorar que, embora criados, temos uma violenta inclinação para o nada, e que é preciso que a mão poderosa daquele que de lá nos tirou nos impeça de nele recair, e que, se o bom Deus deixasse de nos olhar e de nos sustentar, seríamos apagados de sobre a terra, com a mesma rapidez que uma palha levada por uma furiosa tempestade.” Que é, pois, o homem para vangloriar-se do seu nascimento e das suas outras vantagens?” Ai, nos diz o santo homem Jó, que somos? imundície antes de nascer, miséria quando vimos ao mundo, infecção quando dele saímos. Nascemos de uma mulher, nos diz ele[^37], vivemos pouco tempo; durante a nossa vida, embora seja bem curta, choramos muito, a morte não tarda em nos ferir.” – “Eis a nossa sorte, nos diz São Gregório, papa, julgai por isso se podemos achar motivo de nos elevar na menor coisa do mundo? de modo que aquele que ousa ter a temeridade de crer que é alguma coisa é um insensato, que nunca se conheceu, porque, conhecendo-nos tais como somos, só podemos ter horror de nós mesmos.”
+
+@paragrafo 17
+Mas não temos menos motivo de nos humilhar na ordem da graça. Quaisquer dons e quaisquer talentos que tenhamos, tudo os recebemos da mão liberal do Senhor, que os dá a quem lhe apraz, e, por conseguinte, não podemos nos gloriar deles. Um concílio nos declarou que o homem, bem (longe) de ser o autor da sua salvação, só é capaz de perder-se, e que só tem de si mesmo o pecado e a mentira. Santo Agostinho nos diz que toda a nossa ciência consiste em saber que nada somos, e que tudo o que temos o recebemos de Deus.
+
+@paragrafo 18
+Enfim, digo que devemos humilhar-nos em relação à glória e à felicidade que esperamos na outra vida, pois, por nós mesmos, não podemos merecê-la. Se o bom Deus é tão bom a ponto de (no-la dar), só podemos contar com a misericórdia de Deus e com os méritos infinitos de Jesus Cristo, seu Filho. Como filhos de Adão, só merecemos o inferno. Oh! como o bom Deus é caridoso em nos dar a esperança de tantos bens, a nós que nada fizemos para merecê-los!
+
+@paragrafo 19
+Que devemos concluir disso? Meus irmãos, ei-lo: é pedir bem ao bom Deus, todos os dias, a humildade, isto é, que nos faça a graça de conhecer que nada somos por nós mesmos, e que os bens, seja do corpo, seja da alma, nos vêm dele... Pratiquemos a humildade todas as vezes que pudermos; .... estejamos bem persuadidos de que não há virtude mais agradável a Deus do que a humildade, e de que com ela teremos todas as outras. Por mais pecadores que sejamos, estamos certos de que, com a humildade, o bom Deus nos perdoará. Sim, meus irmãos, apeguemo-nos a essa bela virtude; é ela que nos unirá a Deus, que nos fará viver em paz com o nosso próximo, que tornará as nossas cruzes menos pesadas, que nos dará essa grande esperança de que veremos (a Deus), um dia. Ele mesmo nos diz: “Bem-aventurados os pobres de espírito, porque verão a Deus![^38]” É o que vos desejo.
+
+@nota 1 1893
+Serm. CXV, cap.2 in illud Lucæ..
+
+@nota 2 1893
+Respexit in orationem humilium, et non sprevit precem eorum. Sl 101,18.
+
+@nota 3 1893
+Jr 49,16.
+
+@nota 4 1893
+Gloriam præcedit humilitas. Pr 15,33.
+
+@nota 5 1893
+Mt 18,3.
+
+@nota 6 1893
+De gradibus humilitatis et superbiæ, cap. I.
+
+@nota 7 1893
+Epist. CXVIII, ad Dioscorum, CAP. III, 22.
+
+@nota 8 1893
+Initium omnis peccati est superbia. Eclo 10,15.
+
+@nota 9 1893
+Ver Rodriguez, Traité de l’humilité, cap. III.
+
+@nota 10 1893
+Mt 19,13.
+
+@nota 11 1893
+Hom. 1a super Missus est, 5.
+
+@nota 12 1893
+Serm. LIII, in illud Matth. Beati pauperes spiritu.
+
+@nota 13 1893
+Is 66,2.
+
+@nota 14 1893
+Vie des Pères du désert, t.V, p.191-194.
+
+@nota 15 1893
+Cogitas magnam fabricam construere celsitudinis? de fundamento prius cogita humilitatis. S. AUG. Serm. in Matth. cap. XI.
+
+@nota 16 1893
+Vie des Pères du désert, t.I, p. 256.
+
+@nota 17 1893
+Ibid. p. 52.
+
+@nota 18 1893
+Vie des Père du désert. T. II, p.358.
+
+@nota 19 1893
+Ibid, p.417.
+
+@nota 20 1893
+Sl 7,5.
+
+@nota 21 1893
+Lm 3,30. (LIVRO DAS LAMENTAÇÕES)
+
+@nota 22 1893
+At 5,41.
+
+@nota 23 1883
+Aqui o Venerável faz o relato da Vida de santa Marina, de quem já falou no sermão do décimo primeiro domingo depois de Pentecostes, tomo II, p. 425.
+
+@nota 24 1893
+Jo 15,5.
+
+@nota 25 1893
+1Cor 12,3.
+
+@nota 26 1893
+Ver Ribadeneira, em 27 de setembro.
+
+@nota 27 1893
+Conta-se a mesma coisa de São Domingos
+
+@nota 28 1883
+Exemplo: Rodriguez, tomo IV, páginas 483 e 365. (Nota do Vener.)
+
+@nota 29 1883
+Exemplo da imperatriz que foi arrastada pelos seus criados. (Nota do Venerável.)
+
+@nota 30 1893
+Lc 7,38.
+
+@nota 31 1893
+Mc 5,25.
+
+@nota 32 1893
+2Cor 12,2.
+
+@nota 33 1893
+1Cor 15,8-9.
+
+@nota 34 1893
+L’Echelle Sainte, quinto degrau.
+
+@nota 35 1893
+Vie des Pères du désert, t.I, p.212. São Pafnúcio e santa Tais.
+
+@nota 36 1893
+Esta citação não é do profeta Miqueias.
+
+@nota 37 1893
+Jó 14,1.
+
+@nota 38 1893
+Mt 5,3.
+
+@nota-sem-chamada 1893
+Mt 15,25.
