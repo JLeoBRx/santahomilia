@@ -1775,7 +1775,7 @@ Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « �
 - v31-§2-02 | parêntese | FR: «n’est plus (dû) au péché que la punition» | PT: «é mais (devido) ao pecado do que o castigo» | «n’est plus… que» → «é mais… do que»; o parêntese envolve só o particípio | precedente: nenhum | confiança: média
 - v31-§2-03 | erro da edição | FR: «le voir converti. “ Si ce pécheur s’égare» | PT: «vê-lo convertido.” Se esse pecador se extravia» | a aspa que abre antes de «Si ce pécheur» deveria fechar a citação do profeta (a citação começa em «Rien, nous dit-il» e termina em «converti»); erro de impressão, lido pelo sentido; o português fecha com «”» depois de «convertido.»; alternativa: manter a aspa de abertura e deixar a citação sem fechar | precedente: INSTRUCOES 6.7 | confiança: média
 - v31-§2-04 | vocabulário | FR: «voulez-vous que nous allions faire périr ce pécheur» | PT: «quereis que vamos fazer perecer esse pecador» | «faire périr» → «fazer perecer» | precedente: nenhum | confiança: média
-- v31-§2-05 | interjeição | FR: «Ah ! de grâce, Seigneur, laissez-le-moi brûler.» | PT: «Ah! por graça, Senhor, deixai-mo queimar.» | «laissez-le-moi» → «deixai-mo» (me + o); «de grâce» → «por graça» | precedente: nenhum | confiança: média
+- v31-§2-05 | interjeição | FR: «Ah ! de grâce, Seigneur, laissez-le-moi brûler.» | PT: «Ah! por piedade, Senhor, deixai-mo queimar.» | «laissez-le-moi» → «deixai-mo» (me + o); «de grâce» → «por graça» | precedente: nenhum | confiança: média
 - v31-§2-06 | vocabulário | FR: «O Dieu des miséricordes, s’écrie saint Augustin» | PT: «Ó Deus das misericórdias, exclama Santo Agostinho» | «s’écrie» → «exclama»; «saint Augustin» → «Santo Agostinho» | precedente: nenhum | confiança: alta
 - v31-§2-07 | vocabulário | FR: «vous preniez patience et vous m’attendiez» | PT: «vós tínheis paciência e me esperáveis» | «prendre patience» → «ter paciência»; o pronome «vós» fica, como o francês | precedente: nenhum | confiança: média
 - v31-§2-08 | sintaxe | FR: «c’est que vous vouliez que je me convertisse, et que je retournasse à vous» | PT: «é que queríeis que eu me convertesse, e que eu voltasse a vós» | imperfeito do subjuntivo mantido nos dois verbos; «vouliez» → «queríeis» | precedente: nenhum | confiança: média
@@ -1808,7 +1808,7 @@ Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « �
 
 - v31-§5-01 | nome próprio | FR: «Ninive» | PT: «Nínive» | «Ninive» → «Nínive»; «Ninivites» → «ninivitas», minúscula | precedente: v10, v13 (conferido: «Nínive») | confiança: alta
 - v31-§5-02 | vocabulário | FR: «dans le sein d’une baleine» | PT: «no ventre de uma baleia» | «sein» (de uma baleia) → «ventre»; alternativa «seio»; sem precedente de «baleia» | precedente: nenhum | confiança: baixa
-- v31-§5-03 | tratamento | FR: «Eh quoi ! Jonas, lui dit le Seigneur, tu voudrais que je fisse périr» | PT: «Ora, Jonas, lhe diz o Senhor, tu quererias que eu fizesse perecer» | o Senhor a Jonas: o francês dá «tu» (um só ouvinte); «Eh quoi !» → «Ora,» com vírgula, juntado à frase seguinte | precedente: v29 §3 | confiança: média
+- v31-§5-03 | tratamento | FR: «Eh quoi ! Jonas, lui dit le Seigneur, tu voudrais que je fisse périr» | PT: «Como, Jonas, lhe diz o Senhor, tu quererias que eu fizesse perecer» | o Senhor a Jonas: o francês dá «tu» (um só ouvinte); «Eh quoi !» → «Ora,» com vírgula, juntado à frase seguinte | precedente: v29 §3 | confiança: média
 - v31-§5-04 | sintaxe | FR: «je n’en n’aurais pas le courage ; au contraire, je les aimerai et les conserverai» | PT: «eu não teria coragem; ao contrário, hei de amá-los e conservá-los» | «je n’en n’aurais pas» (erro de «n’en n’») → lido sem o segundo «n’»: «eu não teria coragem»; os verbos no futuro com «hei de» para o futuro do indicativo com ênclise | precedente: como a edição dá | confiança: média
 - v31-§5-05 | vocabulário | FR: «“ Va annoncer à la grande ville de Ninive» | PT: «“Vai anunciar à grande cidade de Nínive» | Deus a Jonas: imperativo de «tu»: «vai» | precedente: v29 §3 | confiança: alta
 - v31-§5-06 | parêntese | FR: «(avant)» | PT: «(antes)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
@@ -1819,7 +1819,7 @@ Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « �
 - v31-§6-02 | nome próprio | FR: «Sodome, Gomorrhe» | PT: «Sodoma, Gomorra» | «Sodome» → «Sodoma»; «Gomorrhe» → «Gomorra»; «Loth» → «Ló» | precedente: v05, v26 (conferido: «Sodoma», «Gomorra») | confiança: alta
 - v31-§6-03 | vocabulário | FR: «la puniriez-vous, Seigneur ?» | PT: «puni-la-íeis, Senhor?» | «la puniriez-vous» → mesóclise de «vós», «puni-la-íeis»; a pergunta direta fica | precedente: nenhum | confiança: baixa
 - v31-§6-04 | vocabulário | FR: «Il alla jusqu’à dix.» | PT: «Chegou até dez.» | «aller jusqu’à» → «chegar até» | precedente: nenhum | confiança: média
-- v31-§6-05 | interjeição | FR: «Hélas ! chose étrange !» | PT: «Ai! coisa estranha!» | «Hélas !» no começo da frase sem junção: a edição o separa de «chose étrange» com ponto de exclamação | precedente: v28 | confiança: alta
+- v31-§6-05 | interjeição | FR: «Hélas ! chose étrange !» | PT: «Ai, coisa estranha!» | «Hélas !» no começo da frase sem junção: a edição o separa de «chose étrange» com ponto de exclamação | precedente: v28 | confiança: alta
 - v31-§6-06 | vocabulário | FR: «lui et toute sa famille» | PT: «ele e toda a sua família» | «lui et» → «ele e» | precedente: nenhum | confiança: alta
 - v31-§6-07 | parêntese | FR: «(comme pour)» | PT: «(como para)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
 
@@ -1856,20 +1856,20 @@ Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « �
 #### §11
 
 - v31-§11-01 | vocabulário | FR: «dans son bureau» | PT: «na sua coletoria» | «bureau» (do publicano) → «coletoria»; alternativa «posto de cobrança»; pergunta G | precedente: nenhum | confiança: baixa
-- v31-§11-02 | tratamento | FR: «“ Zachée, lui crie-t-il, descendez ; car c’est chez vous» | PT: «“Zaqueu, lhe grita, descei; pois é em vossa casa» | Jesus a Zaqueu: o francês usa «vous» → «vós»; «car» → «pois»; «Zachée» → «Zaqueu» | precedente: v21 nota 10; v29 §13 | confiança: alta
+- v31-§11-02 | tratamento | FR: «“ Zachée, lui crie-t-il, descendez ; car c’est chez vous» | PT: «“Zaqueu, lhe grita, desce; pois é em tua casa» | Jesus a Zaqueu, uma só pessoa dentro do relato: «tu» (seção 6.2), em toda a fala; «car» → «pois»; «Zachée» → «Zaqueu» | precedente: v21 nota 10; v29 §13; seção 6.2 | confiança: alta
 - v31-§11-03 | vocabulário | FR: «il vous dira : qu’il y a un homme nommé Zachée» | PT: «ele vos dirá: que há um homem chamado Zaqueu» | os dois-pontos antes de «que» ficam como a edição | precedente: como a edição dá | confiança: média
 - v31-§11-04 | parêntese | FR: «(trouver)» | PT: «(encontrar)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
 
 #### §12
 
 - v31-§12-01 | vocabulário | FR: «cette populace qui n’attendait que le signal pour l’assommer» | PT: «essa populaça que só esperava o sinal para massacrá-la» | «assommer» → «massacrar»; alternativa «matar a pauladas»; pergunta G | precedente: nenhum | confiança: baixa
-- v31-§12-02 | tratamento | FR: «“ Femme, qui sont ceux qui vous ont condamnée ? ”» | PT: «“Mulher, quem são os que vos condenaram?”» | Jesus à mulher: o francês usa «vous» → «vós» | precedente: v29 §13 | confiança: alta
-- v31-§12-03 | interjeição | FR: «– Eh bien ! allez, et ne péchez plus[^13]. ”» | PT: «– Pois bem! ide, e não pequeis mais[^13].”» | «Eh bien !» → «Pois bem!»; imperativos de «vous» → «ide», «pequeis» | precedente: v07 §2 | confiança: alta
+- v31-§12-02 | tratamento | FR: «“ Femme, qui sont ceux qui vous ont condamnée ? ”» | PT: «“Mulher, quem são os que te condenaram?”» | Jesus à mulher, uma só pessoa dentro do relato: «tu» (seção 6.2), e o mesmo na explicação e no «vai, e não peques mais» | precedente: seção 6.2; v29 §13 | confiança: alta
+- v31-§12-03 | interjeição | FR: «– Eh bien ! allez, et ne péchez plus[^13]. ”» | PT: «– Pois bem, vai, e não peques mais[^13].”» | «Eh bien !» → «Pois bem!»; imperativos de «vous» → «ide», «pequeis» | precedente: v07 §2 | confiança: alta
 - v31-§12-04 | vocabulário | FR: «Ah ! vous dira-t-il, c’est que j’attends cette femme adultère» | PT: «Ah! vos dirá, é que espero essa mulher adúltera» | «vous dira-t-il» → «vos dirá» (sem o sujeito) | precedente: nenhum | confiança: média
 
 #### §13
 
-- v31-§13-01 | tratamento | FR: «Allez, mon enfant, ayez confiance, lui dit-il, vous êtes guérie» | PT: «Ide, minha filha, tende confiança, lhe diz, estais curada» | «mon enfant» à mulher → «minha filha»; «vous» → «vós» | precedente: nenhum | confiança: média
+- v31-§13-01 | tratamento | FR: «Allez, mon enfant, ayez confiance, lui dit-il, vous êtes guérie» | PT: «Vai, minha filha, tem confiança, lhe diz, estás curada» | «mon enfant» à mulher → «minha filha»; Jesus a uma só pessoa dentro do relato: «tu» (seção 6.2) | precedente: seção 6.2 | confiança: alta
 - v31-§13-02 | parêntese | FR: «si (je) peux seulement toucher le bord de son manteau» | PT: «se (eu) puder somente tocar a orla do seu manto» | «(je)» → «(eu)»; futuro do subjuntivo; «manteau» → «manto» | precedente: v30 §5 | confiança: média
 - v31-§13-03 | parêntese | FR: «(je)» | PT: «(eu)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
 
@@ -1894,7 +1894,7 @@ Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « �
 
 - v31-§16-01 | vocabulário | FR: «les restes des pourceaux» | PT: «as sobras dos porcos» | «pourceaux» → «porcos»; sem precedente | precedente: nenhum | confiança: média
 - v31-§16-02 | vocabulário | FR: «en vivant comme un libertin et un débauché» | PT: «vivendo como um libertino e um devasso» | «débauché» → «devasso» | precedente: nenhum | confiança: média
-- v31-§16-03 | tratamento | FR: «Ah ! mon père, s’écrie-t-il, j’ai péché contre vous et contre le ciel !» | PT: «Ah! meu pai, exclama, pequei contra vós e contra o céu!» | o filho ao pai: «vous» → «vós»; o pai ao filho (§16) fala em «nous» e sem «tu» | precedente: Escolhas gerais | confiança: alta
+- v31-§16-03 | tratamento | FR: «Ah ! mon père, s’écrie-t-il, j’ai péché contre vous et contre le ciel !» | PT: «Ah! meu pai, exclama, pequei contra ti e contra o céu!» | o filho ao pai, uma só pessoa dentro do relato: «tu» (seção 6.2), como nas Bíblias (Lc 15,18-19); o mesmo no «Dá-me» ao amo; o pai ao filho (§16) fala em «nós» e sem «tu» | precedente: seção 6.2 | confiança: média
 - v31-§16-04 | vocabulário | FR: «Qu’on lui apporte sa première robe» | PT: «Que lhe tragam a sua primeira veste» | «première robe» → «primeira veste»; «souliers» → «sandálias»; «veau gras» → «novilho gordo»; «ressuscité» → «ressuscitou» | precedente: nenhum | confiança: média
 - v31-§16-05 | parêntese | FR: «(de ce fils)» | PT: «(desse filho)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
 
@@ -1907,7 +1907,7 @@ Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « �
 #### §18
 
 - v31-§18-01 | estrutura | FR: «II. – Non, M.F., ce n’est pas la grandeur de nos péchés» | PT: «II. – Não, meus irmãos, não é a grandeza dos nossos pecados» | numeração «II.» da edição | precedente: v28 §3 | confiança: alta
-- v31-§18-02 | tratamento | FR: «“ Prince, lui dit-il, écoutez le prophète pénitent ; vous êtes pécheur comme lui, dites sincèrement avec lui» | PT: «“Príncipe, lhe diz, escutai o profeta penitente; sois pecador como ele, dizei sinceramente com ele» | o padre ao príncipe: «vous» → «vós»; o príncipe é um só ouvinte, mas o francês usa «vous» de cortesia (sem «mon ami» nem outra marca de intimidade); alternativa «o senhor»; pergunta G | precedente: R-v28-01 | confiança: média
+- v31-§18-02 | tratamento | FR: «“ Prince, lui dit-il, écoutez le prophète pénitent ; vous êtes pécheur comme lui, dites sincèrement avec lui» | PT: «“Príncipe, lhe diz, escuta o profeta penitente; és pecador como ele, dize sinceramente com ele» | o padre ao príncipe, uma só pessoa: «tu» (seção 6.2: um sacerdote a um penitente); a oração ao Senhor que o padre põe na boca do príncipe fica em «vós» | precedente: seção 6.2 | confiança: alta
 - v31-§18-03 | vocabulário | FR: «C’est un grain de navette devant une montagne.» | PT: «É um grão de colza diante de uma montanha.» | «navette» (a planta de óleo, o nabo-silvestre) → «colza»; alternativa «grão de mostarda» (não é o francês); sem precedente | precedente: nenhum | confiança: baixa
 - v31-§18-04 | vocabulário | FR: «le saint Roi-Prophète» | PT: «o santo Rei-Profeta» | «Roi-Prophète» → «Rei-Profeta» | precedente: v18, v20 (conferido) | confiança: alta
 
@@ -2002,7 +2002,7 @@ Varri o rascunho atrás de pronome átono enclítico a verbo finito, olhando as 
 - v31-var-25 | sintaxe | PT: «dirijamo-nos» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 - v31-var-26 | sintaxe | PT: «lembra-se» | ênclise depois de «e» (conjunção coordenativa, que não atrai o pronome): sem atrator | precedente: R-v27-03 (revisão 1 de v27) | confiança: média
 - v31-var-27 | sintaxe | PT: «lançou-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
-- v31-var-28 | sintaxe | PT: «ponde-me» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v31-var-28 | sintaxe | PT: «põe-me» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 - v31-var-29 | sintaxe | PT: «afastamo-nos» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 - v31-var-30 | sintaxe | PT: «reduzimo-nos» | ênclise depois de «e» (conjunção coordenativa, que não atrai o pronome): sem atrator | precedente: R-v27-03 (revisão 1 de v27) | confiança: média
 - v31-var-31 | sintaxe | PT: «abraça-os» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
@@ -2011,6 +2011,21 @@ Varri o rascunho atrás de pronome átono enclítico a verbo finito, olhando as 
 - v31-var-34 | sintaxe | PT: «convidou-o» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 - v31-var-35 | sintaxe | PT: «lança-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 
+
+#### Revisão 1: linhas novas (R-v31-01, R-v31-02, R-v31-03)
+
+- v31-rev-01 | tratamento | FR: «Zachée, lui crie-t-il, descendez» | PT: «“Zaqueu, lhe grita, desce; pois é em tua casa que quero ir hospedar-me hoje, venho dar-te o teu perdão.” É como se lhe dissesse: Zaqueu, deixa esse orgulho e esse apego aos bens deste mundo; desce, isto é, escolhe a humildade e a pobreza.» | §11 (R-v31-01): Jesus a Zaqueu, uma só pessoa dentro do relato: «tu» (seção 6.2); «venho conceder-vos a vossa graça» → «venho dar-te o teu perdão», como no v29 §13. | precedente: seção 6.2; v29 §13 | confiança: alta
+- v31-rev-02 | tratamento | FR: «Femme, qui sont ceux qui vous ont condamnée» | PT: «“Mulher, quem são os que te condenaram?” como se lhe tivesse dito: Depois que eu te perdoei, quem seria aquele que teria ousado condenar-te?» | §12 (R-v31-01): Jesus à adúltera, uma só pessoa: «tu» (seção 6.2). | precedente: seção 6.2 | confiança: alta
+- v31-rev-03 | tratamento | PT: «vai, e não peques mais[^13].”» | §12 (R-v31-01): Jesus à adúltera: «tu». | precedente: seção 6.2 | confiança: alta
+- v31-rev-04 | tratamento | FR: «Allez, mon enfant, ayez confiance, lui dit-il, vous êtes guérie» | PT: «Vai, minha filha, tem confiança, lhe diz, estás curada na alma e no corpo[^14]» | §13 (R-v31-01): Jesus à hemorroíssa: «mon enfant» + um só ouvinte → «tu». | precedente: seção 6.2 | confiança: alta
+- v31-rev-05 | tratamento | PT: «“Dá-me ao menos do que comem» | §16 (R-v31-01): o filho pródigo ao amo, uma só pessoa: «tu». | precedente: seção 6.2 | confiança: alta
+- v31-rev-06 | tratamento | FR: «j’ai péché contre vous et contre le ciel» | PT: «pequei contra ti e contra o céu! já não mereço ser chamado teu filho, põe-me somente no número dos teus servos.» | §16 (R-v31-01): o filho ao pai: «tu», como nas Bíblias (Lc 15,18-19). | precedente: seção 6.2; Lc 15,18-19 (indicado pelo revisor) | confiança: média
+- v31-rev-07 | tratamento | FR: «Prince, lui dit-il, écoutez le prophète pénitent» | PT: «“Príncipe, lhe diz, escuta o profeta penitente; és pecador como ele, dize sinceramente com ele:» | §18 (R-v31-01): o padre ao príncipe: «tu» (um sacerdote a um penitente, seção 6.2); a oração a Deus que vem em seguida fica em «vós». | precedente: seção 6.2 | confiança: alta
+- v31-rev-08 | interjeição | FR: «Eh quoi» | PT: «Como, Jonas, lhe diz o Senhor» | §5 (R-v31-02): «Eh quoi !» → «Como,» (seção 6.3; v06, v07, v10, v11). | precedente: v06, v07, v10, v11 | confiança: alta
+- v31-rev-09 | vocabulário | FR: «de grâce» | PT: «Ah! por piedade, Senhor» | §2 (R-v31-02): «de grâce» → «por piedade» (seção 6.3; v11). | precedente: v11 | confiança: alta
+- v31-rev-10 | sintaxe | FR: «tout misérables que nous sommes» | PT: «Mas, por mais miseráveis que sejamos,» | §17 (R-v31-03): «tout… que» é concessivo. | precedente: v38 §5 | confiança: alta
+- v31-rev-11 | interjeição | FR: «Hélas !» | PT: «Ai, Senhor,» | «Ai!» → «Ai,» juntado à frase seguinte, como nos sermões aprovados (seção 6.3); 8 ocorrências no sermão, a palavra seguinte em minúscula salvo nome próprio | precedente: seção 6.3 (259 «Ai,» nos aprovados, segundo a revisão) | confiança: alta
+- v31-rev-12 | interjeição | FR: «Eh bien !» | PT: «Pois bem, lhe» | «Pois bem!» → «Pois bem,» juntado à frase seguinte, como nos sermões aprovados (seção 6.3); 2 ocorrências no sermão, a palavra seguinte em minúscula salvo nome próprio | precedente: seção 6.3 (259 «Ai,» nos aprovados, segundo a revisão) | confiança: alta
 
 ### C. Segunda leitura
 
@@ -2042,6 +2057,8 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 
 **v31 — 3º domingo depois de Pentecostes, sobre a misericórdia de Deus (tomo 2, ordem 9).** Tradução do francês, com epígrafe de Lucas 15,1, em 22 parágrafos e 23 notas (todas de 1893, referências bíblicas). Escolhas: «miséricorde» → «misericórdia» de modo coerente com o v32; o «tu» de Deus ao pecador (Adão, Caim, Jonas, Jerusalém) segue o francês; «comme que nous soyons coupables» → «por mais culpados que sejamos».
 
+**Revisão 1.** Tratamento: «tu» nas falas de Jesus a Zaqueu, à adúltera e à hemorroíssa, do filho pródigo ao amo e ao pai e do padre ao príncipe (a oração a Deus fica em «vós»). Fórmulas: «Ai,» e «Pois bem,»; «Como, Jonas»; «por piedade».
+
 ### G. Perguntas ao revisor
 
 - v31-G-01 | «navette» (§18): «grão de colza»; alternativa «grão de nabo». Qual prefere?
@@ -2058,6 +2075,38 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 605 # fail 0 
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
 - Lote v29 a v38: este sermão está entregue; os seguintes seguem sem interrupção.
+
+### Resposta à revisão 1 (v31)
+
+Li a revisão 1 do lote (veredito DEVOLVIDO) e as seções 6.2, 6.3 e 6.4 atualizadas. Respondo item a item; os antes → depois são literais do rascunho anterior e constam da especificação como mudanças.
+
+- R-v31-01 | APLICADO. §11: «“Zaqueu, lhe grita, descei; pois é em vossa casa que quero ir hospedar-me hoje, venho conceder-vos a vossa graça.” É como se lhe dissesse: Zaqueu, deixai esse orgulho e esse apego aos bens deste mundo; descei, isto é, escolhei a humildade e a pobreza.» → «“Zaqueu, lhe grita, desce; pois é em tua casa que quero ir hospedar-me hoje, venho dar-te o teu perdão.” É como se lhe dissesse: Zaqueu, deixa esse orgulho e esse apego aos bens deste mundo; desce, isto é, escolhe a humildade e a pobreza.»; §12: «“Mulher, quem são os que vos condenaram?” como se lhe tivesse dito: Depois que eu vos perdoei, quem seria aquele que teria ousado condenar-vos?» → «“Mulher, quem são os que te condenaram?” como se lhe tivesse dito: Depois que eu te perdoei, quem seria aquele que teria ousado condenar-te?»; §12: «ide, e não pequeis mais[^13].”» → «vai, e não peques mais[^13].”»; §13: «Ide, minha filha, tende confiança, lhe diz, estais curada na alma e no corpo[^14]» → «Vai, minha filha, tem confiança, lhe diz, estás curada na alma e no corpo[^14]»; §16: «“Dai-me ao menos do que comem» → «“Dá-me ao menos do que comem»; §16: «pequei contra vós e contra o céu! já não mereço ser chamado vosso filho, ponde-me somente no número dos vossos servos.» → «pequei contra ti e contra o céu! já não mereço ser chamado teu filho, põe-me somente no número dos teus servos.»; §18: «“Príncipe, lhe diz, escutai o profeta penitente; sois pecador como ele, dizei sinceramente com ele:» → «“Príncipe, lhe diz, escuta o profeta penitente; és pecador como ele, dize sinceramente com ele:».
+- R-v31-02 | APLICADO. «Ai!» → «Ai,» e «Pois bem!» → «Pois bem,»: §5: «Ora, Jonas, lhe diz o Senhor» → «Como, Jonas, lhe diz o Senhor»; §2: «Ah! por graça, Senhor» → «Ah! por piedade, Senhor»; §2 (1): «Ai! Senhor,» → «Ai, Senhor,»; §6 (2): «Pois bem! lhe» → «Pois bem, lhe»; «Ai! coisa» → «Ai, coisa»; §7 (1): «Ai! é» → «Ai, é»; §8 (1): «Ai! meus» → «Ai, meus»; §12 (1): «Pois bem! vai,» → «Pois bem, vai,»; §17 (1): «ai! não» → «ai, não»; §19 (1): «Ai! meus» → «Ai, meus»; §20 (1): «Ai! meus» → «Ai, meus»; §22 (1): «Ai! meus» → «Ai, meus».
+- R-v31-03 | APLICADO. §17: «Mas, miseráveis que somos,» → «Mas, por mais miseráveis que sejamos,».
+
+- R-L3-01 | APLICADO. As falas de Jesus a Zaqueu (§11), à adúltera (§12) e à hemorroíssa (§13), do filho pródigo ao amo e ao pai (§16) e do padre ao príncipe (§18) passaram a «tu»; as cinco linhas do log que citavam a regra errada (v31-§11-02, §12-02, §13-01, §16-03, §18-02) foram corrigidas no lugar (texto antigo abaixo). Reli as outras falas dos relatos: «Um momento, deixai-me agir» e «Se estais sem pecado, lançai a primeira pedra» são ditas a vários; as de Jonas ao Senhor e a de Santo Agostinho a Deus são orações («vós»); a do Senhor a Jonas já estava em «tu».
+- R-L3-02 | APLICADO. «Ai!» → «Ai,» e «Pois bem!» → «Pois bem,» (conferidas com a lista do revisor), «Eh quoi !» → «Como,» (§5) e «de grâce» → «por piedade» (§2). O sermão não tem «gros péché», «cabaret», «dans la vue de», «un sou» nem «curé» a corrigir.
+- R-L3-03 | APLICADO (nada a corrigir neste sermão). Varredura do francês: os «N’est-ce pas» e «ne… pas» interrogativos fechados com «!» ou ponto são exclamativos de quantidade («Quel violent désir ne devons-nous pas sentir…», «que de larmes ne verserions-nous pas !», «combien de fois… n’ai-je pas voulu», «que de grâces n’avons-nous pas à rendre»), cuja tradução afirma («quantas lágrimas não verteríamos!») e já está certa; nenhuma pergunta negativa fechada com ponto.
+- R-L3-04 | APLICADO. Especificação, log (linhas v31-rev-NN novas, cinco linhas antigas corrigidas no lugar e as citações do português acompanhando as correções) e F atualizados.
+
+Respostas às perguntas G: aprovadas G-01, G-02, G-03, G-05 e G-06; G-04 decidida em R-v31-01: «tu» do padre ao príncipe.
+
+Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « », para o verificador não tomá-las por citação):
+
+- (antigo) v31-§11-02 | tratamento | FR: ‹“ Zachée, lui crie-t-il, descendez ; car c’est chez vous› | PT: ‹“Zaqueu, lhe grita, desce; pois é em tua casa› | Jesus a Zaqueu: o francês usa ‹vous› → ‹vós›; ‹car› → ‹pois›; ‹Zachée› → ‹Zaqueu› | precedente: v21 nota 10; v29 §13 | confiança: alta
+- (antigo) v31-§12-02 | tratamento | FR: ‹“ Femme, qui sont ceux qui vous ont condamnée ? ”› | PT: ‹“Mulher, quem são os que te condenaram?”› | Jesus à mulher: o francês usa ‹vous› → ‹vós› | precedente: v29 §13 | confiança: alta
+- (antigo) v31-§13-01 | tratamento | FR: ‹Allez, mon enfant, ayez confiance, lui dit-il, vous êtes guérie› | PT: ‹Ide, minha filha, tende confiança, lhe diz, estais curada› | ‹mon enfant› à mulher → ‹minha filha›; ‹vous› → ‹vós› | precedente: nenhum | confiança: média
+- (antigo) v31-§16-03 | tratamento | FR: ‹Ah ! mon père, s’écrie-t-il, j’ai péché contre vous et contre le ciel !› | PT: ‹Ah! meu pai, exclama, pequei contra ti e contra o céu!› | o filho ao pai: ‹vous› → ‹vós›; o pai ao filho (§16) fala em ‹nous› e sem ‹tu› | precedente: Escolhas gerais | confiança: alta
+- (antigo) v31-§18-02 | tratamento | FR: ‹“ Prince, lui dit-il, écoutez le prophète pénitent ; vous êtes pécheur comme lui, dites sincèrement avec lui› | PT: ‹“Príncipe, lhe diz, escuta o profeta penitente; és pecador como ele, dize sinceramente com ele:› | o padre ao príncipe: ‹vous› → ‹vós›; o príncipe é um só ouvinte, mas o francês usa ‹vous› de cortesia (sem ‹mon ami› nem outra marca de intimidade); alternativa ‹o senhor›; pergunta G | precedente: R-v28-01 | confiança: média
+
+#### H (revisão 1)
+
+- `verificar-espec v31`: «especificação com 0 problema(s)» (30 dúvidas, 20 mudanças, 1 exames).
+- `medir-rascunho v31`: 22 parágrafos; erros 0; avisos 1; os avisos novos de contagem de frases estão examinados na especificação.
+- `verificar-diario v31`: diário com 0 citação(ões) que não estão nos textos.
+- Testes: `node --test "ferramentas/testes/*.test.mjs"` → pass 605 fail 0.
+- Escrevi só dentro de `dados/homilias/vianney/oficina/` (rascunho, especificação e este diário).
+- Entregue para revisão.
 
 ## v32 — Sobre a misericórdia de Deus para com o Pecador (3º domingo depois de Pentecostes) (ciclo 3)
 

@@ -1,5 +1,126 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 11",
+   "antes": "“Zaqueu, lhe grita, descei; pois é em vossa casa que quero ir hospedar-me hoje, venho conceder-vos a vossa graça.” É como se lhe dissesse: Zaqueu, deixai esse orgulho e esse apego aos bens deste mundo; descei, isto é, escolhei a humildade e a pobreza.",
+   "depois": "“Zaqueu, lhe grita, desce; pois é em tua casa que quero ir hospedar-me hoje, venho dar-te o teu perdão.” É como se lhe dissesse: Zaqueu, deixa esse orgulho e esse apego aos bens deste mundo; desce, isto é, escolhe a humildade e a pobreza.",
+   "motivo": "Revisão 1 (R-v31-01): Jesus a Zaqueu, uma só pessoa dentro do relato: «tu» (seção 6.2); «venho conceder-vos a vossa graça» → «venho dar-te o teu perdão», como no v29 §13."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "“Mulher, quem são os que vos condenaram?” como se lhe tivesse dito: Depois que eu vos perdoei, quem seria aquele que teria ousado condenar-vos?",
+   "depois": "“Mulher, quem são os que te condenaram?” como se lhe tivesse dito: Depois que eu te perdoei, quem seria aquele que teria ousado condenar-te?",
+   "motivo": "Revisão 1 (R-v31-01): Jesus à adúltera, uma só pessoa: «tu» (seção 6.2)."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "ide, e não pequeis mais[^13].”",
+   "depois": "vai, e não peques mais[^13].”",
+   "motivo": "Revisão 1 (R-v31-01): Jesus à adúltera: «tu»."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "Ide, minha filha, tende confiança, lhe diz, estais curada na alma e no corpo[^14]",
+   "depois": "Vai, minha filha, tem confiança, lhe diz, estás curada na alma e no corpo[^14]",
+   "motivo": "Revisão 1 (R-v31-01): Jesus à hemorroíssa: «mon enfant» + um só ouvinte → «tu»."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "“Dai-me ao menos do que comem",
+   "depois": "“Dá-me ao menos do que comem",
+   "motivo": "Revisão 1 (R-v31-01): o filho pródigo ao amo, uma só pessoa: «tu»."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "pequei contra vós e contra o céu! já não mereço ser chamado vosso filho, ponde-me somente no número dos vossos servos.",
+   "depois": "pequei contra ti e contra o céu! já não mereço ser chamado teu filho, põe-me somente no número dos teus servos.",
+   "motivo": "Revisão 1 (R-v31-01): o filho ao pai: «tu», como nas Bíblias (Lc 15,18-19)."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "“Príncipe, lhe diz, escutai o profeta penitente; sois pecador como ele, dizei sinceramente com ele:",
+   "depois": "“Príncipe, lhe diz, escuta o profeta penitente; és pecador como ele, dize sinceramente com ele:",
+   "motivo": "Revisão 1 (R-v31-01): o padre ao príncipe: «tu» (um sacerdote a um penitente, seção 6.2); a oração a Deus que vem em seguida fica em «vós»."
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "Ora, Jonas, lhe diz o Senhor",
+   "depois": "Como, Jonas, lhe diz o Senhor",
+   "motivo": "Revisão 1 (R-v31-02): «Eh quoi !» → «Como,» (seção 6.3; v06, v07, v10, v11)."
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "Ah! por graça, Senhor",
+   "depois": "Ah! por piedade, Senhor",
+   "motivo": "Revisão 1 (R-v31-02): «de grâce» → «por piedade» (seção 6.3; v11)."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "Mas, miseráveis que somos,",
+   "depois": "Mas, por mais miseráveis que sejamos,",
+   "motivo": "Revisão 1 (R-v31-03): «tout… que» é concessivo."
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "Ai! Senhor,",
+   "depois": "Ai, Senhor,",
+   "motivo": "Revisão 1 (R-v31-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "Pois bem! lhe",
+   "depois": "Pois bem, lhe",
+   "motivo": "Revisão 1 (R-v31-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "Ai! coisa",
+   "depois": "Ai, coisa",
+   "motivo": "Revisão 1 (R-v31-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "Ai! é",
+   "depois": "Ai, é",
+   "motivo": "Revisão 1 (R-v31-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "Ai! meus",
+   "depois": "Ai, meus",
+   "motivo": "Revisão 1 (R-v31-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "Pois bem! vai,",
+   "depois": "Pois bem, vai,",
+   "motivo": "Revisão 1 (R-v31-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "ai! não",
+   "depois": "ai, não",
+   "motivo": "Revisão 1 (R-v31-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Ai! meus",
+   "depois": "Ai, meus",
+   "motivo": "Revisão 1 (R-v31-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "Ai! meus",
+   "depois": "Ai, meus",
+   "motivo": "Revisão 1 (R-v31-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "Ai! meus",
+   "depois": "Ai, meus",
+   "motivo": "Revisão 1 (R-v31-02): Fórmula fixa da seção 6.3."
+  }
+ ],
  "duvidas": [
   {
    "bloco": "paragrafo 5",
@@ -142,7 +263,7 @@
   {
    "bloco": "paragrafo 5",
    "frances": "Eh quoi ! Jonas, lui dit le Seigneur, tu voudrais que je fisse périr",
-   "traducao": "Ora, Jonas, lhe diz o Senhor, tu quererias que eu fizesse perecer",
+   "traducao": "Como, Jonas, lhe diz o Senhor, tu quererias que eu fizesse perecer",
    "nota": "o Senhor a Jonas: o francês dá «tu» (um só ouvinte); «Eh quoi !» → «Ora,» com vírgula, juntado à frase seguinte"
   },
   {
@@ -182,5 +303,7 @@
    "nota": "«Samaritaine» → «Samaritana»; «Jacob» → «Jacó»; sem precedente"
   }
  ],
- "exames": {}
+ "exames": {
+  "paragrafo 6: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 19 e o português 17. A diferença de 2 vem de: «Hélas !» (1), «Eh bien !» (1) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0), que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+ }
 }
