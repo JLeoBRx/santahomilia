@@ -1,0 +1,257 @@
+{
+ "mudancas": [
+  {
+   "bloco": "paragrafo 1",
+   "antes": "Pode-se bem conceber que cristãos possam entregar-se",
+   "depois": "Pode-se bem conceber, meus irmãos, que cristãos possam entregar-se",
+   "motivo": "Segunda leitura: o «M.F.» do francês tinha sido omitido (aviso da ferramenta)"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "a grandeza da ultraje",
+   "depois": "a grandeza do ultraje",
+   "motivo": "Segunda leitura: «ultraje» é masculino"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "Portai-vos para com o bom Deus",
+   "depois": "Comportais-vos para com o bom Deus",
+   "motivo": "Segunda leitura: o francês está no indicativo («Vous vous comportez»), não no imperativo"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "condená-los-íeis e a vós também",
+   "depois": "condenaríeis a eles e a vós também",
+   "motivo": "Segunda leitura: forma verbal errada"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "Aliás, uma pessoa que tem o hábito de jurar, é uma pessoa arrebatada",
+   "depois": "Aliás, uma pessoa que tem o hábito de jurar é uma pessoa arrebatada",
+   "motivo": "Segunda leitura: vírgula entre sujeito e verbo (seção 6.4, Saem)"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "Há muitos, com frequência, que não sabem vender a menor coisa sem jurar",
+   "depois": "Há muitas vezes os que não sabem vender a menor coisa sem jurar",
+   "motivo": "Segunda leitura: fidelidade à ordem do francês e vírgula antes de relativo restritivo (Saem)"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "não arriscais senão demais nunca vê-la!...",
+   "depois": "correis demasiado o risco de jamais vê-la!...",
+   "motivo": "Segunda leitura: «ne risquez que trop de ne jamais la voir»: construção portuguesa natural"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "por uma faísca de uma fogueira de festa",
+   "depois": "por um foguete de uma fogueira de festa",
+   "motivo": "Segunda leitura: «fusée» → «foguete»"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "II. Se me perguntais o que se entende",
+   "depois": "II. Se me perguntardes o que se entende",
+   "motivo": "Segunda leitura: futuro do subjuntivo depois de «se»"
+  },
+  {
+   "bloco": "paragrafo 25",
+   "antes": "4º Se, agora, me perguntais o que se entende",
+   "depois": "4º Se, agora, me perguntardes o que se entende",
+   "motivo": "Segunda leitura: futuro do subjuntivo depois de «se»"
+  },
+  {
+   "bloco": "paragrafo 26",
+   "antes": "porque em tudo isso amaldiçoais porque o bom Deus faz a sua santa vontade",
+   "depois": "pois em tudo isso amaldiçoais porque o bom Deus faz a sua santa vontade",
+   "motivo": "Segunda leitura: dois «porque» seguidos: o primeiro vira «pois»"
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "epigrafe",
+   "frances": "Dieu en vain tu ne jureras ni autre chose pareillement.",
+   "traducao": "Por Deus em vão não jurarás, nem por outra coisa igualmente.",
+   "nota": "verso rimado dos mandamentos, traduzido ao pé da letra: «tu ne jureras» → «não jurarás» (o «tu» do mandamento aparece na forma verbal); «Dieu… jureras» → «Por Deus… jurarás» (jurar por Deus; acrescentei só a preposição); «pareillement» → «igualmente»; as aspas ficam como no francês; a rima se perde; alternativa na pergunta G"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "sera toute de (votre) faute",
+   "traducao": "será toda de (vossa) culpa",
+   "nota": "a ironia termina assim: «toute de votre faute» → «toda de vossa culpa»; o parêntese cobre só «vossa»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "d’avoir juré après son voisin",
+   "traducao": "de ter jurado contra o seu vizinho",
+   "nota": "«jurer après quelqu’un» (jurar contra, praguejar) → «jurar contra»; o penitente se acusa de ter jurado contra o vizinho"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "comme un ou trois sous",
+   "traducao": "como um ou três tostões",
+   "nota": "«sous» → «tostões»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "celui (qui) jurera son nom",
+   "traducao": "aquele (que) jurar o seu nome",
+   "nota": "«jurer son nom» (jurar usando o nome) fica literal: «jurar o seu nome»; futuro do subjuntivo"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "de lui mettre la main sur la tête et de l’assommer",
+   "traducao": "que lhe pusessem a mão sobre a cabeça e o abatessem",
+   "nota": "«assommer» → «abater»; o infinitivo depois do parêntese «(d’ordonner à)» vira subjuntivo"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "je l’ai fait, ou je ne l’ai pas fait",
+   "traducao": "fi-lo, ou não o fiz",
+   "nota": "pretérito perfeito simples como na linguagem clássica das fórmulas; alternativa «fiz isso, ou não fiz isso»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "Il y en a souvent, qui ne savent pas vendre la moindre chose sans jurer",
+   "traducao": "Há muitas vezes os que não sabem vender a menor coisa sem jurar",
+   "nota": "«il y en a souvent, qui» → «há muitas vezes os que»; a vírgula antes do relativo restritivo sai"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "à force qu’on lui représenta combien",
+   "traducao": "à força de lhe representarem quanto",
+   "nota": "«à force que» + pretérito → «à força de lhe representarem»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "Nous le connaîtrons ; mais trop tard.",
+   "traducao": "Havemos de conhecê-lo; mas tarde demais.",
+   "nota": "futuro «connaîtrons» → «Havemos de conhecê-lo» (evita a mesóclise)"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "Que tu crèves donc une fois, tant tu m’ennuies",
+   "traducao": "Que arrebentes então de uma vez, tanto me aborreces",
+   "nota": "«tu» do francês (o agressor ao filho); «crever» → «arrebentar»"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "ah ! mâtin d’enfant",
+   "traducao": "ah! cachorro de criança",
+   "nota": "«mâtin» → «cachorro»"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "Pardi !... mardi !...",
+   "traducao": "Pardi!... mardi!...",
+   "nota": "«Pardi», «mardi» (eufemismos de «pardieu», «mordieu») ficam como no francês; pergunta G"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "mon ami, c’est un gros péché, il faut bien vous en accuser, sans quoi vous serez perdu",
+   "traducao": "meu amigo, é um grande pecado, é preciso acusar-te bem dele, senão serás perdido",
+   "nota": "«mon ami» e «perdu» marcam o singular; trecho em «tu» de «mon ami» (§9) até «perdu» (§9); o francês traz «vous»; alternativa «vós»; pergunta G"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Sire, il faut que vous me serviez de faux témoin",
+   "traducao": "Majestade, é preciso que me sirvais de falsa testemunha",
+   "nota": "«Sire» → «Majestade»; sem precedente de «Sire» em portugues/; pergunta G"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Depuis déjà combien d’années vous brûleriez dans les enfers",
+   "traducao": "Desde há quantos anos já arderíeis nos infernos",
+   "nota": "«depuis déjà combien d’années» → «desde há quantos anos já»"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "vous avez été disposé",
+   "traducao": "estivestes disposto",
+   "nota": "o francês traz «disposé» no singular com «vous»; mantido, como a edição dá"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "par une fusée d’un feu de joie",
+   "traducao": "por um foguete de uma fogueira de festa",
+   "nota": "«fusée» → «foguete»; «feu de joie» → «fogueira de festa»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "saint Édouard",
+   "traducao": "Santo Eduardo",
+   "nota": "«Édouard» → «Eduardo»; «comte Gondevin» → «conde Gondevino» (adaptação do nome; sem precedente)"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "Ah ! charogne d’enfant !",
+   "traducao": "Ah! carniça de criança!",
+   "nota": "«charogne» → «carniça»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "que tu crèves donc une fois, tant vous me tourmentez",
+   "traducao": "que arrebentes então de uma vez, tanto me atormentais",
+   "nota": "o francês mistura «tu» e «vous» na mesma fala; mantida a mistura, como a edição dá"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "dans la province de Vallerie",
+   "traducao": "na província de Vallerie",
+   "nota": "nome não identificado: mantido como a edição dá; registrado como limitação"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "Mon ami, quoique vous ne l’ayez pas dit, votre péché est commis ; puisque vous êtes dans la disposition de le faire.",
+   "traducao": "Meu amigo, embora não o tenhas dito, o teu pecado está cometido; já que estás na disposição de fazê-lo.",
+   "nota": "«Mon ami» marca o singular; trecho em «tu» de «Mon ami» até «de le faire» (§14); o francês traz «vous»; depois volta o «vós» em «Voyez encore»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "des demi-conseils",
+   "traducao": "meios-conselhos",
+   "nota": "«demi-conseils» → «meios-conselhos»; sem precedente"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "votre robe de dessus, donnez celle de dessous",
+   "traducao": "a vossa veste de cima, dai a de baixo",
+   "nota": "«robe» → «veste»; a nota 6 cita Mt 5,40 (túnica e manto)"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "jureront combien de fois que ce n’est pas vrai",
+   "traducao": "jurarão quantas vezes que não é verdade",
+   "nota": "«combien de fois que» → «quantas vezes que»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "Il faut bien examiner avant de promettre une chose, si on pourra la faire",
+   "traducao": "É preciso examinar bem, antes de prometer uma coisa, se será possível fazê-la",
+   "nota": "«si on pourra la faire» → «se será possível fazê-la» (evita «se se poderá»); alternativa literal na pergunta G"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "je crois qu’il ne me sait pas au monde, ou s’il me sait",
+   "traducao": "creio que não sabe que estou no mundo, ou se o sabe",
+   "nota": "«ne pas savoir quelqu’un au monde» → «não saber que está no mundo»"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "l’assommer à coups de pierres",
+   "traducao": "abatê-lo a pedradas",
+   "nota": "«assommer à coups de pierres» → «abater a pedradas»"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "frances": "L’empereur Justin",
+   "traducao": "O imperador Justino",
+   "nota": "«Justin» → «Justino»"
+  }
+ ],
+ "exames": {
+  "paragrafo 9: razao": "O §9 tem 175 palavras no francês e 144 na tradução (0,82). Contei as frases dos dois lados: 7 e 7. A diferença vem de construções compactas do português («que se fazem no coração», «acusar-te bem dele»). Reli frase por frase ao lado do francês; nada foi omitido.",
+  "paragrafo 11: razao": "O §11 tem 102 palavras no francês e 84 na tradução (0,82). Contei as frases dos dois lados: 5 e 5. Reli frase por frase: nada foi omitido.",
+  "paragrafo 16: razao": "O §16 tem 131 palavras no francês e 108 na tradução (0,82). Contei as frases dos dois lados: 7 e 7. Reli frase por frase: nada foi omitido."
+ }
+}
