@@ -1,0 +1,189 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "epigrafe",
+   "frances": "Adducunt et surdum et mutum.",
+   "traducao": "Adducunt et surdum et mutum.",
+   "nota": "latim idêntico"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Ah ! plaise à Dieu que tout ce que je vais dire n’attaque personne",
+   "traducao": "Ah! queira Deus que tudo o que vou dizer não atinja ninguém",
+   "nota": "«plaise à Dieu» → «queira Deus»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "O belle religion ! si l’on te méprise",
+   "traducao": "Ó bela religião! se te desprezam",
+   "nota": "apóstrofe com «te» e depois «vous» no francês"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "– Mon ami, bien des choses sont cause de ce malheur.",
+   "traducao": "– Meu amigo, muitas coisas são causa dessa desgraça.",
+   "nota": "«mon ami» sem pronome: só o vocativo"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "le prêtre vous a donné la permission de communier Si vous êtes dans le doute",
+   "traducao": "o sacerdote vos deu a permissão de comungar Se estais na dúvida",
+   "nota": "falta o ponto na edição"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "Combien de fois n’avons-nous pas dit nos péchés avec précipitation",
+   "traducao": "Quantas vezes dissemos os nossos pecados com precipitação",
+   "nota": "pergunta negativa fechada com ponto"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "combien elles avaient de mauvaises raisons",
+   "traducao": "quantas más razões elas continham",
+   "nota": "«raisons» → «razões»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Le Père Lejeune rapporte un trait",
+   "traducao": "O Padre Lejeune conta um fato",
+   "nota": "precedente v19"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "“ Ma sœur, vous rêvez : réveillez-vous et recommandez-vous au bon Dieu. ”",
+   "traducao": "“Minha irmã, sonhas: acorda e recomenda-te ao bom Deus.”",
+   "nota": "a irmã à doente: «tu»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "“ Eh bien ! ma bonne, qu’avez-vous donc (vu) qui vous a paru si effrayant ? ”",
+   "traducao": "“Pois bem, minha boa, que (viste) então que te pareceu tão assustador?”",
+   "nota": "o pároco à doente: «tu»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "“ Eh ! ma bonne, dites-le-moi en confession",
+   "traducao": "“Ora, minha boa, dize-mo em confissão",
+   "nota": "«Eh !» → «Ora,»"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "Hélas ! mon ami, qui vous garantit que Jésus-Christ ne vous aura pas (fait) la menace",
+   "traducao": "Ai, meu amigo, quem te garante que Jesus Cristo não te terá (feito) a ameaça",
+   "nota": "«tu» até a citação aos judeus"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "Pélage",
+   "traducao": "Pelágio",
+   "nota": "sem precedente"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "“ Vous, Pélage, qui avez été si obéissant pendant votre vie, dites-nous",
+   "traducao": "“Vós, Pelágio, que fostes tão obediente durante a vossa vida, dizei-nos",
+   "nota": "os religiosos ao defunto: «vós»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "qu’il fût jeté à la voirie comme une bête",
+   "traducao": "que fosse jogado no monturo como um animal",
+   "nota": "«voirie» → «monturo»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "Ah ! mon ami, lâchez la bride à vos remords",
+   "traducao": "Ah! meu amigo, solta a brida aos teus remorsos",
+   "nota": "«tu» até o fim do parágrafo"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "Ah ! mon ami, qu’est-ce que vous vous préparez à vous-même ?",
+   "traducao": "Ah! meu amigo, que preparas a ti mesmo?",
+   "nota": "«tu» por «vous-même»"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "esprit d’avarice, de cupidité",
+   "traducao": "espírito de avareza, de cupidez",
+   "nota": "sem precedente"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "Il (y) en a qui se contentent de dire",
+   "traducao": "(Há) alguns que se contentam em dizer",
+   "nota": "o «(y)» do parêntese"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "Mon ami, vous êtes un aveugle, vous ne le ferez pas",
+   "traducao": "Meu amigo, és um cego, não o farás",
+   "nota": "«tu» até «até agora»"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "Il est rapporté par le Père Jean Romain, de la Compagnie de Jésus, que le fameux Jean d’Avila",
+   "traducao": "Conta-se, pelo Padre João Romano, da Companhia de Jesus, que o famoso João de Ávila",
+   "nota": "nomes sem precedente"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "“ Je suis l’âme de cette malheureuse fille que vous êtes venu confesser ce matin",
+   "traducao": "“Sou a alma dessa infeliz moça que o senhor veio confessar esta manhã",
+   "nota": "«o senhor» a um padre"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "“ Mais, quelle est la plus grande de vos peines ? ” lui demanda le Père.",
+   "traducao": "“Mas, qual é a maior das tuas penas? perguntou-lhe o Padre.”",
+   "nota": "«tu» do Padre à alma"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "frances": "“ Eh quoi ! lui dit le saint, depuis quel temps est-ce que tu observes",
+   "traducao": "“Como, disse-lhe o santo, desde quando é que observas",
+   "nota": "«Eh quoi !» → «Como,»"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "Vous êtes tombé, mon ami, vous avez sans doute fait bien du mal",
+   "traducao": "Caíste, meu amigo, certamente fizeste muito mal",
+   "nota": "«tu» até o fim do parágrafo"
+  },
+  {
+   "bloco": "paragrafo 23",
+   "frances": "“ Madame, vous voilà prête à rendre compte à Dieu de votre conduite",
+   "traducao": "“Senhora, aí está a senhora pronta a prestar contas a Deus da sua conduta",
+   "nota": "«a senhora» por deferência"
+  },
+  {
+   "bloco": "paragrafo 24",
+   "frances": "Ah ! malheureux, vous venez de vendre votre Dieu !",
+   "traducao": "Ah! infeliz, acabais de vender o vosso Deus!",
+   "nota": "o pregador ao pecador: «vós»"
+  },
+  {
+   "bloco": "paragrafo 25",
+   "frances": "C’est ce que...",
+   "traducao": "É o que...",
+   "nota": "os três pontos finais"
+  },
+  {
+   "bloco": "nota 2",
+   "frances": "Et le bien d’autrui... (Note du Vénérable.)",
+   "traducao": "E o bem alheio... (Nota do Venerável.)",
+   "nota": "nota de 1883"
+  }
+ ],
+ "exames": {
+  "paragrafo 6: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 7 e o português 5. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 10: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 31 e o português 27. A diferença de 4 vem de: «Hélas !» (2), «Eh bien !» (1) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida. O «Eh !» de «Eh ! ma bonne, dites-le-moi» também foi juntado à frase seguinte («Ora, minha boa, dize-mo»).",
+  "paragrafo 11: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 9 e o português 7. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 13: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 59 e o português 50. A diferença de 9 vem de: «Hélas !» (8), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 15: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 15 e o português 13. A diferença de 2 vem de: «Hélas !» (1), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 8: razao": "A razão baixa vem da concisão do português e das repetições de «vous dites» e «vous ne dites pas» que o português abrevia em «mas não dizeis»; conferi frase por frase, as sete acusações e as sete omissões, e nenhuma foi omitida.",
+  "paragrafo 12: razao": "A razão baixa vem da concisão do português («nous le représente» → «representa-no-lo»; «il n’y a que le premier pas qui coûte» → «só o primeiro passo custa»); conferi frase por frase e nenhuma foi omitida.",
+  "paragrafo 17: razao": "A razão baixa vem da concisão do português («ne… que» → «só»; «il y en a qui» → «há quem»); conferi frase por frase e nenhuma foi omitida."
+ }
+}
