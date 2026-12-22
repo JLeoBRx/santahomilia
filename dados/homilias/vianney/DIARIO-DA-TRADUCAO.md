@@ -5052,3 +5052,57 @@ sofrimentos dos que Deus usou para estabelecê-la (§8–§17).
   R-v77-14).
 - **Avisos.** Dois de frases (§7, §15) e um de razão de palavras (§14), com
   exame escrito. Nenhuma frase omitida.
+
+## v78 — Sermão sobre a Confirmação, «Disposições que é preciso ter para receber este sacramento»
+
+Tarefa 2-16, 22/12/2026. Conferência: `revisao-traducao/v78.json`. Do lote
+de dez (v69 a v78) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo revisor e
+revisão em `oficina/revisaoopus.md`. Cerca de 4.900 palavras no francês
+(parágrafos e notas), em 28 parágrafos e 6 notas (5 de 1893 e 1 de 1883). Da
+promessa do Espírito Santo e do modo como muitos receberam o sacramento
+(§1–§3), o sermão trata das disposições para recebê-lo (§4–§11) e da sua
+instituição no dia de Pentecostes, dos seus efeitos e dos sete dons do
+Espírito Santo (§12–§27); fecha com uma oração (§28).
+
+- **Cabeçalho e epígrafe.** Três linhas, como a edição: «SERMÃO», «SOBRE A
+  CONFIRMAÇÃO» e «Disposições que é preciso ter para receber este
+  sacramento». O latim letra por letra; a linha francesa traduzida como a
+  edição a dá; a referência → «(2Cor 1,22)» (G-01).
+- **Tratamento.** «Vós» ao auditório e em todas as orações; o povo entre si
+  (§12) e São Pedro ao povo (§19), em «vós». As apóstrofes a um só ouvinte
+  abrem o «tu» (6.2; R-v27-01, R-L3-01), até o fim da fala a ele: «Pobre
+  alma, desde que esse Espírito de luz te deixou» (§2; R-v78-01, G-03); os
+  dois «mon ami» do §3, com o «tu» do francês, «Que vai ser de ti?»
+  (R-v78-03); «Meu filho, tem confiança» (§4; R-v78-05, G-07); «Verão em ti,
+  minha irmã» (§13; R-v78-08, G-15, G-16); «Vais fazer-te confirmar, meu
+  irmão… da tua indiferença» (§14; R-v78-09, -10; G-17). O jovem a Juliano
+  (§10), «Ó imperador, como és cego!… os teus ídolos»: fala a uma só pessoa
+  num relato e repreende o imperador, como a mártir ao juiz (R-v49-01) e o
+  profeta ao rei (R-v50-15) (R-v78-06, -07; G-12).
+- **Parênteses de 1883.** Doze, nos dois lados, bloco por bloco, com o do
+  §10, «(chamavam-lhe apóstata… fé)», na posição da edição.
+- **O que ficou como a edição dá.** A citação de São Gregório de Tours do
+  §10 sem aspa de fecho (G-13); as reticências de dois pontos do §8 («E são
+  cristãos?..») e do §16 («!..»); «no Santo» na nota 4; «sacramento da
+  penitência» em minúscula na nota 2; «o santo pároco» em minúscula.
+- **Erros da edição lidos pelo sentido.** «mal-heur» lido «malheur» (§2);
+  «on-peut» lido «on peut» (§18); «jeune» lido «jeûne» (§27).
+- **Vocabulário.** «en vous-mêmes» → «em vós mesmos» (§2, §20; R-v78-02,
+  -13), como no v17; «quel langage vous tiendrai-je» → «que linguagem vos
+  dirigirei» (§3; R-v78-04); «zombar de alguém»: «zombaram de vós» (§15;
+  R-v78-11); «à la seule voix» → «só à voz de uma criada» (§19; R-v78-12);
+  «à ne considérer ce monde que comme» → «a considerar este mundo só como»
+  (§20; R-v78-14); «un saint empressement» → «um santo empenho» (§25;
+  R-v78-15); «gros péché» → «pecado grave»; «Esprit-Saint» → «Espírito
+  Santo»; «Les voici» → «Ei-los»; «cénacle» → «cenáculo», como no v21.
+- **Notas.** As cinco de 1893 com as referências no padrão brasileiro («Lc
+  24,49.», «At 2.», «Ex 34,28.», «3Rs 19.»); a nota 2 de 1883, longa, sobre
+  a doutrina do §8, traduzida inteira, com a citação do §8 entre aspas; a
+  nota 4 ao pé da letra. As referências não foram conferidas contra um texto
+  bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; quinze correções do revisor, todas na conferência (15 mudanças,
+  24 dúvidas): as acima. Fecha o lote.
+- **Avisos.** Um de frases (§2), com exame escrito. Nenhuma frase omitida.

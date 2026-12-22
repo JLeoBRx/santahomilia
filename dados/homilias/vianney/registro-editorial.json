@@ -2772,7 +2772,7 @@
   },
   "etapa_2": {
    "nome": "Tradução portuguesa",
-   "estado": "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20), 2-08 (v21, v22, v23) e 2-09 (v24, v25, v26) aprovados em 2026-12-21; oficina de tradução: ciclo 1 (2-10, v27) aprovado em 2026-12-21, ciclo 2 (2-11, v28) aprovado em 2026-12-22, ciclo 3 (2-12, lote de dez, v29 a v38) fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 4 (2-13, v39 a v48, fluxo novo: o tradutor só traduz, o revisor aplica as correções) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 5 (2-14, v49 a v58, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 6 (2-15, v59 a v68, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 7 (2-16, v69 a v78, fluxo novo) autorizado em 2026-12-22, revisado em 2026-12-22, fechados até agora v69, v70, v71, v72, v73, v74, v75, v76, v77; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v34, v35, v36, v37, v38, v33, v39, v40, v41, v42, v43, v44, v45, v46, v47, v48, v49, v50, v51, v52, v53, v54, v55, v56, v57, v58, v59, v60, v61, v62, v63, v64, v65, v66, v67, v68, v69, v70, v71, v72, v73, v74, v75, v76, v77",
+   "estado": "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20), 2-08 (v21, v22, v23) e 2-09 (v24, v25, v26) aprovados em 2026-12-21; oficina de tradução: ciclo 1 (2-10, v27) aprovado em 2026-12-21, ciclo 2 (2-11, v28) aprovado em 2026-12-22, ciclo 3 (2-12, lote de dez, v29 a v38) fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 4 (2-13, v39 a v48, fluxo novo: o tradutor só traduz, o revisor aplica as correções) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 5 (2-14, v49 a v58, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 6 (2-15, v59 a v68, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 7 (2-16, v69 a v78, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v34, v35, v36, v37, v38, v33, v39, v40, v41, v42, v43, v44, v45, v46, v47, v48, v49, v50, v51, v52, v53, v54, v55, v56, v57, v58, v59, v60, v61, v62, v63, v64, v65, v66, v67, v68, v69, v70, v71, v72, v73, v74, v75, v76, v77, v78",
    "decidida_em": "2026-12-21",
    "decisao": "«Vejo que distribuir será um trabalho grande neste, diferente de Antônio. Então minha proposta é traduzir e depois estudarmos a distribuição.» A tradução vem antes da distribuição no calendário. No site, só o português, como os demais santos («não precisa ficar os dois idiomas no site não, apenas em português igual os demais. O uso do site é mais pessoal do que público.», 2026-12-21).",
    "base": "texto francês revisto pela edição de 1883 (Etapa 1); os 8 inéditos com a ressalva V1",
@@ -3181,9 +3181,11 @@
       "v74": "traduzido e conferido (revisao-traducao/v74.json): 7 mudanças registradas (todas do revisor), 23 dúvidas registradas, 2 avisos examinados (algarismos em §7; razão de palavras em §8); 13 notas (11 de 1893, 2 de 1883)",
       "v75": "traduzido e conferido (revisao-traducao/v75.json): 14 mudanças registradas (todas do revisor), 24 dúvidas registradas, 5 avisos examinados (frases em §7, §14, §16; razão de palavras em §13; palavra francesa em nota 7); 16 notas (12 de 1893, 4 de 1883)",
       "v76": "traduzido e conferido (revisao-traducao/v76.json): 30 mudanças registradas (todas do revisor), 25 dúvidas registradas, 3 avisos examinados (frases em §4, §6, §19); 14 notas (14 de 1893)",
-      "v77": "traduzido e conferido (revisao-traducao/v77.json): 17 mudanças registradas (todas do revisor), 24 dúvidas registradas, 3 avisos examinados (frases em §7, §15; razão de palavras em §14); 6 notas (3 de 1893, 3 de 1883)"
+      "v77": "traduzido e conferido (revisao-traducao/v77.json): 17 mudanças registradas (todas do revisor), 24 dúvidas registradas, 3 avisos examinados (frases em §7, §15; razão de palavras em §14); 6 notas (3 de 1893, 3 de 1883)",
+      "v78": "traduzido e conferido (revisao-traducao/v78.json): 15 mudanças registradas (todas do revisor), 24 dúvidas registradas, 1 avisos examinados (frases em §2); 6 notas (5 de 1893, 1 de 1883)"
      },
-     "situacao": "fechamento em andamento (revisor, um sermão por commit): fechados v69, v70, v71, v72, v73, v74, v75, v76, v77"
+     "situacao": "entregue em 2026-12-22; aguarda a avaliação do responsável",
+     "concluida_em": "2026-12-22"
     }
    ],
    "traduzidos": [
@@ -3697,6 +3699,13 @@
      "data": "2026-12-22",
      "arquivo": "portugues/v77.txt",
      "conferencia": "revisao-traducao/v77.json"
+    },
+    {
+     "sermao": "v78",
+     "tarefa": "2-16",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v78.txt",
+     "conferencia": "revisao-traducao/v78.json"
     }
    ],
    "criterios_historico": [
@@ -3843,7 +3852,7 @@
       ],
       "tarefa": "2-16",
       "como": "lote de dez no fluxo novo (fluxo_desde_ciclo_4)",
-      "situacao": "revisado (APROVADO PARA FECHAMENTO, os dez); fechamento em andamento: v69, v70, v71, v72, v73, v74, v75, v76, v77",
+      "situacao": "fechado em 2026-12-22 (portugues/, revisao-traducao/, entradas no diário oficial); aguarda a avaliação do responsável",
       "autorizacao": "«Aprovar ciclo 7» (responsável, 2026-12-22), em resposta à pergunta «O senhor aprova o lote v59 a v68 e autoriza o ciclo 7 (v69 a v78)?», depois do relatório do fechamento do lote.",
       "preparacao": "oficina/revisaoopus.md, «Próxima tarefa» (ciclo 7): a lista dos dez com os dados contados nos arquivos, as lições do ciclo 6 e oito pontos de atenção (cabeçalhos do tomo 4, epígrafes do v69, do v71 e do v74, notas de Ribadeneira com as grafias RIBADEBERIA e RIBADENARIA preservadas na Etapa 1, obras citadas nas notas, notas de 1883 que remetem a outro sermão, a nota 10 do v72 que repete a nota 11 do v64, notas que explicam o texto, notas com «Ibid.»)",
       "revisoes": [
