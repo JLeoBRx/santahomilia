@@ -8,7 +8,7 @@ Compara portugues/vNN.txt com frances/vNN.txt e separa:
            original mudados depois da conferência registrada (revisao-traducao/vNN.json);
   avisos — o que pede uma segunda leitura do trecho: proporção de palavras fora do comum, número de frases
            diferente, «M.F.» sem o «meus irmãos» correspondente, algarismos diferentes, palavra francesa que sobrou,
-           abreviatura bíblica francesa nas notas. Cada aviso tem de estar registrado na conferência, com o exame
+           abreviatura bíblica francesa nas notas, fórmula fixa que falta ou forma excluída (FORMULAS). Cada aviso tem de estar registrado na conferência, com o exame
            feito («avisos_examinados»); um aviso não registrado é erro.
 Uso (na raiz do repositório):
   medir vNN [vNN ...]   mostra as medidas e os avisos de cada sermão (para a conferência)
@@ -54,6 +54,39 @@ ESPACO_FR = re.compile(r'\s[!?;:](?!\S)|“\s|\s”|«\s|\s»')
 FRANCESAS = re.compile(r'\b(les|des|est|nous|vous|dans|avec|sont|cette|leur|leurs|être|été|aussi|très|où|qu’|c’est|n’est|toujours|celui|ceux|ainsi|donc|chez|mêmes?)\b', re.I)
 LIVRO_FR = re.compile(r'\b(Matth|MATTH|Joan|JOAN|Luc|LUC|Marc|MARC|Cor|COR|Rom|ROM|Ps|PS|Prov|PROV|Eccli|ECCLI|Apoc|APOC|Hebr|HEBR|Jac|JAC|Petr|PETR|Gal|GAL|Ephes|EPHES|Philip|PHILIP|Coloss|COLOSS|Thess|THESS|Tim|TIM|Is|IS|Jer|JER|Ezech|EZECH|Dan|DAN|Gen|GEN|Exod|EXOD|Levit|LEVIT|Num|NUM|Deut|DEUT|Reg|REG|Sap|SAP|Eccl|ECCL|Tob|TOB|Act|ACT|Osee|OSEE)\.\s*,?\s*[IVXLC]+\b')
 RAZAO = (0.85, 1.40)
+# Fórmulas fixas (INSTRUCOES-SONNET.md, 6.3; TRADUCAO.md; DIARIO-DA-TRADUCAO.md): em cada bloco, o francês dá a fórmula
+# tantas vezes, e a tradução tem de trazer a forma fixada pelo menos outras tantas. As variantes aceitas são as que os
+# sermões aprovados já usam (v09 «grave pecado mortal», v23 «pecado mortal grave», v17 e v28 «se conta», v27 «Como!»)
+# e a que nomeia quem conta (v30 «Conta o Papa Pio II»).
+FORMULAS = (
+    ('«Hélas» → «Ai,»', re.compile(r'\bhélas\b', re.I), re.compile(r'\bai,', re.I)),
+    ('«Eh bien» → «Pois bem,»', re.compile(r'\beh bien\b', re.I), re.compile(r'\bpois bem,', re.I)),
+    ('«Eh quoi» → «Como,»', re.compile(r'\beh quoi\b', re.I), re.compile(r'\bcomo[,!]', re.I)),
+    ('«gros péché» → «pecado grave»', re.compile(r'\bgros(?:ses)? péchés?', re.I), re.compile(r'\bpecados? (?:mortal |mortais )?graves?\b|\bgraves? pecados?', re.I)),
+    ('«cabaret» → «taberna»', re.compile(r'\bcabarets?\b', re.I), re.compile(r'\btabernas?\b', re.I)),
+    ('«curé» → «pároco»', re.compile(r'\bcurés?\b(?! d’Ars)', re.I), re.compile(r'\bpárocos?\b', re.I)),
+    ('«Il est rapporté» → «Conta-se»', re.compile(r'\bil est rapporté\b', re.I), re.compile(r'\bconta(?:-se)?\b|\bse conta\b', re.I)),
+    ('«dans la vue de» → «com a intenção de» ou «em vista de»', re.compile(r'\bdans la (?:seule )?vue de\b', re.I), re.compile(r'\bintenção de\b|\bem vista de\b', re.I)),
+)
+# formas que a tradução não usa (6.3): a exclamação depois de «Ai» e de «Pois bem», «com a vista de», «por graça»,
+# «taverna», «soldo», «Refere-se», «Eh quê», «grande pecado mortal»
+FORMAS_EXCLUIDAS = re.compile(r'\b[Aa]i!|\b[Pp]ois bem!|\bcom a (?:só |única )?vista d|\bpor graça\b|\btavernas?\b|\bsoldos?\b|\bRefere-se\b|\bEh!? quê\b|\bgrandes? pecados? mortais\b', re.I)
+# o v07 (tarefa 2-03) foi aprovado antes de a regra de «en grâce» ser fixada no v11; o seu «por graça» (§1, §20) fica,
+# porque decisão aprovada não se reabre
+FORMULAS_ANTERIORES = {('v07', 'paragrafo 1'), ('v07', 'paragrafo 20')}
+
+
+def formulas(cod, f, tf, tp):
+    """Fórmulas fixas que faltam no bloco e formas excluídas que aparecem; lista vazia se o bloco está em ordem."""
+    if f['tipo'] not in ('paragrafo', 'nota') or (cod, chave(f)) in FORMULAS_ANTERIORES:
+        return []
+    faltam = []
+    for nome, a, b in FORMULAS:
+        nf, np_ = len(a.findall(tf)), len(b.findall(tp))
+        if nf > np_:
+            faltam.append('%s (%d no francês, %d na tradução)' % (nome, nf, np_))
+    faltam += ['forma excluída %r' % m.group(0) for m in FORMAS_EXCLUIDAS.finditer(tp)]
+    return faltam
 
 
 def ler(caminho):
@@ -167,6 +200,9 @@ def medir(cod, pasta_pt=PT):
         fr_rest = sorted(set(w.lower() for w in FRANCESAS.findall(tp_pt)))
         if fr_rest:
             avisos['%s: francês' % k] = 'palavras francesas na tradução: %s' % ', '.join(fr_rest)
+        fx = formulas(cod, f, tf, tp_pt)
+        if fx:
+            avisos['%s: fórmula' % k] = 'fórmulas fixas (6.3): %s' % '; '.join(fx)
         if f['tipo'] == 'nota' and LIVRO_FR.search(tp):
             avisos['%s: abreviatura' % k] = 'abreviatura bíblica francesa: %r' % LIVRO_FR.search(tp).group(0)
     return erros, avisos, medidas

@@ -38,6 +38,29 @@ const chave = (b) => (b.arg ? `${b.tipo} ${b.arg}` : b.tipo);
 const chamadas = (t) => [...t.matchAll(/\[\^(\d+)\]/g)].map((m) => m[1]);
 const conta = (t, c) => t.split(c).length - 1;
 
+// Fórmulas fixas (oficina/INSTRUCOES-SONNET.md 6.3; FORMULAS em traducao.py): em cada parágrafo ou nota, a forma fixada
+// aparece pelo menos tantas vezes quanto a fórmula francesa, e as formas excluídas não aparecem. O \b do JavaScript só
+// conhece letras ASCII; aqui a fronteira de palavra conhece as letras acentuadas, como no Python.
+const B = '(?<![\\p{L}\\p{N}_])', E = '(?![\\p{L}\\p{N}_])';
+const re = (s) => new RegExp(s.replaceAll('<', B).replaceAll('>', E), 'giu');
+const FORMULAS = [
+  ['«Hélas» → «Ai,»', re('<hélas>'), re('<ai,')],
+  ['«Eh bien» → «Pois bem,»', re('<eh bien>'), re('<pois bem,')],
+  ['«Eh quoi» → «Como,»', re('<eh quoi>'), re('<como[,!]')],
+  ['«gros péché» → «pecado grave»', re('<gros(?:ses)? péchés?'), re('<pecados? (?:mortal |mortais )?graves?>|<graves? pecados?')],
+  ['«cabaret» → «taberna»', re('<cabarets?>'), re('<tabernas?>')],
+  ['«curé» → «pároco»', re('<curés?>(?! d’Ars)'), re('<párocos?>')],
+  ['«Il est rapporté» → «Conta-se»', re('<il est rapporté>'), re('<conta(?:-se)?>|<se conta>')],
+  ['«dans la vue de» → «com a intenção de» ou «em vista de»', re('<dans la (?:seule )?vue de>'), re('<intenção de>|<em vista de>')],
+];
+const EXCLUIDAS = re('<ai!|<pois bem!|<com a (?:só |única )?vista d|<por graça>|<tavernas?>|<soldos?>|<refere-se>|<eh!? quê>|<grandes? pecados? mortais>');
+const ANTERIORES = new Set(['v07 paragrafo 1', 'v07 paragrafo 20']); // v07 aprovado antes da regra de «en grâce» (v11)
+const formulas = (tipo, tf, tp) => {
+  if (!['paragrafo', 'nota'].includes(tipo)) return [];
+  const faltam = FORMULAS.filter(([, a, b]) => (tf.match(a) || []).length > (tp.match(b) || []).length).map(([n]) => n);
+  return faltam.concat((tp.match(EXCLUIDAS) || []).map((x) => `forma excluída «${x}»`));
+};
+
 describe('Vianney, Etapa 2: tradução portuguesa', () => {
   test('registro: etapa 2 iniciada, critérios, um registro por sermão traduzido, e só os traduzidos têm arquivo', () => {
     const E2 = REG.etapas.etapa_2;
@@ -91,7 +114,25 @@ describe('Vianney, Etapa 2: tradução portuguesa', () => {
     }
   });
 
+  test('fórmulas fixas: a verificação acusa o que a revisão 1 do lote v29 a v38 acusou e aceita as variantes aprovadas', () => {
+    assert.deepEqual(formulas('paragrafo', 'Hélas ! M.F., eh bien ! dans la vue de lui plaire.', 'Ai! meus irmãos, pois bem! com a vista de lhe agradar.'),
+      ['«Hélas» → «Ai,»', '«Eh bien» → «Pois bem,»', '«dans la vue de» → «com a intenção de» ou «em vista de»', 'forma excluída «Ai!»', 'forma excluída «pois bem!»', 'forma excluída «com a vista d»']);
+    assert.deepEqual(formulas('nota', 'un gros péché ; au cabaret ; le curé', 'um grande pecado; na taverna; o cura'),
+      ['«gros péché» → «pecado grave»', '«cabaret» → «taberna»', '«curé» → «pároco»', 'forma excluída «taverna»']);
+    assert.deepEqual(formulas('paragrafo', 'Hélas ! Eh bien ! Eh quoi ! un gros péché mortel ; il est rapporté par le Pape ; le Vénérable curé d’Ars',
+      'Ai, pois bem, Como! um pecado mortal grave; conta o Papa; o Venerável cura d’Ars'), []);
+    assert.deepEqual(formulas('epigrafe', 'Hélas !', 'Ai!'), []);
+  });
+
   for (const cod of PT) {
+    test(`${cod}: fórmulas fixas (6.3) em cada parágrafo e nota`, () => {
+      const fr = analisar(ler(`frances/${cod}.txt`)), pt = analisar(ler(`portugues/${cod}.txt`));
+      fr.blocos.forEach((f, i) => {
+        if (ANTERIORES.has(`${cod} ${chave(f)}`)) return;
+        assert.deepEqual(formulas(f.tipo, f.linhas.join('\n'), pt.blocos[i].linhas.join('\n')), [], `${cod} ${chave(f)}`);
+      });
+    });
+
     test(`${cod}: mesma estrutura do francês, chamadas e parênteses no lugar, latim intacto, sem «M.F.» nem espaçamento francês`, () => {
       const fr = analisar(ler(`frances/${cod}.txt`)), pt = analisar(ler(`portugues/${cod}.txt`));
       assert.equal(pt.meta.sermao, cod);

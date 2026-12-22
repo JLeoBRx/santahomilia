@@ -187,6 +187,10 @@ registra a divergência como pergunta.
 
 ### 6.3 Fórmulas e vocabulário fixos
 
+(A ferramenta verifica «Hélas», «Eh bien», «Eh quoi», «Il est rapporté»,
+«dans la vue de», «gros péché», «cabaret», «curé» e as formas excluídas: veja
+o aviso de fórmula na seção 7. As outras continuam a seu cargo.)
+
 - «M.F.» → «meus irmãos». No português não pode sobrar nenhum «M.F.».
 - «le bon Dieu» → «o bom Deus».
 - **Interjeições:**
@@ -338,6 +342,15 @@ python3 ferramentas/homilias/vianney/traducao.py medir-rascunho vNN
     interjeições foram juntadas (ou que «M.F. !» e «M.F. ?», com o espaço da
     edição, contam duas frases no francês);
   - um aviso que você não sabe explicar é sinal de frase perdida: procure-a.
+  - **aviso de fórmula** («bloco: fórmula», desde 2026-12-22): o bloco tem
+    uma fórmula da seção 6.3 sem a forma fixada (por exemplo, mais «Hélas»
+    no francês do que «Ai,» na tradução) ou uma forma excluída («Ai!»,
+    «Pois bem!», «com a vista de», «por graça», «taverna», «soldo»,
+    «Refere-se», «Eh quê», «grande pecado mortal»). **Corrija o texto**; não
+    se entrega rascunho com aviso de fórmula. Se achar que o caso é mesmo
+    uma exceção, deixe o texto, escreva o exame e faça uma pergunta na
+    parte G; o revisor decide. O mesmo exame vale nos testes: um sermão
+    aprovado com aviso de fórmula não passa.
 
 **Especificação** em `oficina/especificacoes/vNN.json`, no formato de
 `revisao-traducao/v26.json`:
