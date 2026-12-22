@@ -1063,7 +1063,7 @@ Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « �
 
 - v29-§7-01 | tratamento | FR: «Quoi ! mon ami, nous n’aimerions pas un Dieu» | PT: «Como! meu amigo, não amaríamos um Deus» | «mon ami» sem verbo em segunda pessoa (o verbo é «nous»): nenhum «tu» neste parágrafo | precedente: nenhum | confiança: alta
 - v29-§7-02 | vocabulário | FR: «faites éclater votre joie» | PT: «fazei brilhar a vossa alegria» | «faire éclater» → «fazer brilhar», como a epígrafe de v28 (R-v28-09; precedente v21: «il fait éclater la grandeur de sa puissance» → «ele faz brilhar a grandeza do seu poder») | precedente: v28 (R-v28-09), v21 | confiança: média
-- v29-§7-03 | sintaxe | FR: «hélas ! d’autres peut-être, avec le crime dans leur cœur» | PT: «ai! outros talvez, com o crime no coração» | «hélas !» no meio da frase → «ai!», sem maiúscula nem junção à frase seguinte (a edição o põe depois de ponto e vírgula) | precedente: v28 (Hélas → «Ai,»); v27 | confiança: média
+- v29-§7-03 | sintaxe | FR: «hélas ! d’autres peut-être, avec le crime dans leur cœur» | PT: «ai, outros talvez, com o crime no coração» | «hélas !» no meio da frase → «ai!», sem maiúscula nem junção à frase seguinte (a edição o põe depois de ponto e vírgula) | precedente: v28 (Hélas → «Ai,»); v27 | confiança: média
 
 #### §9
 
@@ -1090,7 +1090,7 @@ Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « �
 
 - v29-§13-01 | erro da edição | FR: «par un autre rue» | PT: «por uma outra rua» | «un autre rue» por «une autre rue» (concordância; erro de impressão), lido pelo sentido | precedente: INSTRUCOES 6.7 | confiança: alta
 - v29-§13-02 | vocabulário | FR: «“ Eh ! bien, voyez, ”» | PT: «“Pois bem, vede,”» | «Eh ! bien» (separado por «!» na edição) → «Pois bem,»; juntado à frase seguinte | precedente: INSTRUCOES 6.3 | confiança: alta
-- v29-§13-03 | vocabulário | FR: «Zachée, descendez, car c’est chez vous que je veux aller loger» | PT: «Zaqueu, descei, pois é em vossa casa que quero ir hospedar-me» | «Zachée» → «Zaqueu» (v21 nota 10); «car» → «pois»; Cristo a Zaqueu: «vós» (imperativo plural de cortesia: «descendez») | precedente: v21 nota 10 (conferido) | confiança: alta
+- v29-§13-03 | tratamento | FR: «Zachée, descendez, car c’est chez vous que je veux aller loger» | PT: «Zaqueu, desce, pois é em tua casa que quero ir hospedar-me» | «Zachée» → «Zaqueu» (v21 nota 10); «car» → «pois»; Cristo a Zaqueu, uma só pessoa dentro do relato: «tu» (seção 6.2; v14, v15, v25, v26), o que vale para toda a fala | precedente: v21 nota 10 (conferido); seção 6.2 | confiança: alta
 - v29-§13-04 | interjeição | FR: «Hélas ! M.F., que de malades à guérir» | PT: «Ai, meus irmãos, quantos doentes a curar» | «Hélas ! M.F.,» → «Ai, meus irmãos,» juntado à frase seguinte; «que de» → «quantos» | precedente: v27, v28 (Hélas → Ai) | confiança: alta
 - v29-§13-05 | parêntese | FR: «(est fermée)» | PT: «(está fechada)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
 - v29-§13-06 | parêntese | FR: «(le suivait)» | PT: «(o seguia)» | verbo suprido; «(le suivait)» → «(o seguia)» | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
@@ -1156,7 +1156,7 @@ Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « �
 
 #### Notas
 
-- v29-not-01 | nota | FR: «“ Hélas ! que de chrétiens le traitent encore plus cruellement ! Mais, me direz-vous» | PT: «“Ai! quantos cristãos o tratam ainda mais cruelmente! Mas, dir-me-eis» | nota de 1883, que repete frases do §17 e do §18; traduzida como o texto, com as mesmas escolhas; «Hélas !» no começo fica «Ai!» (a frase não se junta, porque a nota a abre com ele e o ponto de exclamação) | precedente: v28 (Hélas → Ai) | confiança: média
+- v29-not-01 | nota | FR: «“ Hélas ! que de chrétiens le traitent encore plus cruellement ! Mais, me direz-vous» | PT: «“Ai, quantos cristãos o tratam ainda mais cruelmente! Mas, dir-me-eis» | nota de 1883, que repete frases do §17 e do §18; traduzida como o texto, com as mesmas escolhas; «Hélas !» no começo fica «Ai!» (a frase não se junta, porque a nota a abre com ele e o ponto de exclamação) | precedente: v28 (Hélas → Ai) | confiança: média
 - v29-not-02 | nota | FR: «Mgr de Ségur» | PT: «Mons. de Ségur» | «Mgr» → «Mons.» (v10, conferido: «Ver Mons. de Ségur, La France au pied du Saint-Sacrement») | precedente: portugues/ (grep: «Mons. de Ségur») | confiança: alta
 - v29-not-03 | nota | FR: «Les merveilles divines dans la Sainte Eucharistie, par le P. Rossignoli, S.J., CXIIIe merveille.» | PT: «Les merveilles divines dans la Sainte Eucharistie, pelo P. Rossignoli, S.J., maravilha CXIII.» | título do livro fica em francês; «par le P.» → «pelo P.»; «CXIIIe merveille» → «maravilha CXIII» (como o precedente em portugues/: «Ver Les merveilles divines…, pelo P. Rossignoli, S. J., maravilha CXIII.»); o «S.J.» fica sem espaço, como esta nota o dá | precedente: precedente em portugues/ (grep «Rossignoli») | confiança: alta
 - v29-not-04 | nota | FR: «Sess. XIII, cap.II.» | PT: «Sess. XIII, cap. II.» | «cap.II» → «cap. II» (espaço normalizado); sem «Concílio de Trento» (a edição não o traz) | precedente: v20 nota 4 | confiança: média
@@ -1183,7 +1183,7 @@ Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « �
 - v29-not-25 | nota | FR: «Les merveilles divines dans la Sainte Eucharistie, par le P. Rossignoli, S.J., CXIIIe merveille.» | PT: «Les merveilles divines dans la Sainte Eucharistie, pelo P. Rossignoli, S.J., maravilha CXIII.» | nota traduzida inteira; títulos de livros e nomes de autores ficam como estão (seção 6.8) | precedente: seção 6.8 das instruções | confiança: média
 - v29-not-26 | nota | FR: «C’est le miracle des saintes Hosties de Faverney, dans le diocèse de Besançon, arrive le 26 mai 1608. Mgr de Ségur, La F» | PT: «É o milagre das santas Hóstias de Faverney, na diocese de Besançon, ocorrido em 26 de maio de 1608. Mons. de Ségur, La F» | nota traduzida inteira; títulos de livros e nomes de autores ficam como estão (seção 6.8) | precedente: seção 6.8 das instruções | confiança: média
 - v29-not-27 | nota | FR: «Ce miracle célèbre arriva à Paris en l’année 1290. Voir Rohrbacher, Histoire universelle…, livre LXXXVI.» | PT: «Este célebre milagre ocorreu em Paris no ano de 1290. Ver Rohrbacher, Histoire universelle…, livro LXXXVI.» | nota traduzida inteira; títulos de livros e nomes de autores ficam como estão (seção 6.8) | precedente: seção 6.8 das instruções | confiança: média
-- v29-not-28 | nota | FR: «“ Hélas ! que de chrétiens le traitent encore plus cruellement ! Mais, me direz-vous, comment est-ce que l’on pourrait s» | PT: «“Ai! quantos cristãos o tratam ainda mais cruelmente! Mas, dir-me-eis, como é que se poderia comportar dessa maneira?...» | nota traduzida inteira; títulos de livros e nomes de autores ficam como estão (seção 6.8) | precedente: seção 6.8 das instruções | confiança: média
+- v29-not-28 | nota | FR: «“ Hélas ! que de chrétiens le traitent encore plus cruellement ! Mais, me direz-vous, comment est-ce que l’on pourrait s» | PT: «“Ai, quantos cristãos o tratam ainda mais cruelmente! Mas, dir-me-eis, como é que se poderia comportar dessa maneira?...» | nota traduzida inteira; títulos de livros e nomes de autores ficam como estão (seção 6.8) | precedente: seção 6.8 das instruções | confiança: média
 
 #### Varredura de colocação pronominal (R-v27-03)
 
@@ -1217,6 +1217,25 @@ Varri o rascunho atrás de pronome átono enclítico a verbo finito, olhando as 
 - v29-var-26 | sintaxe | PT: «digamos-lhe» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 - v29-var-27 | sintaxe | PT: «Trata-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 
+
+#### Revisão 1: linhas novas (R-L3-03, R-v29-01, R-v29-02, R-v29-03, R-v29-04, R-v29-05, R-v29-06, R-v29-07, R-v29-08, R-v29-09)
+
+- v29-rev-01 | tratamento | FR: «Zachée, descendez, car c’est chez vous que je veux aller loger» | PT: «“Zaqueu, desce, pois é em tua casa que quero ir hospedar-me hoje.” Em tua casa! é como se lhe tivesse dito: Zaqueu, há muito tempo a porta do teu coração (está fechada) pelo teu orgulho e pelas tuas injustiças; abre-me hoje, venho dar-te o teu perdão.» | §13 (R-v29-01): Cristo a Zaqueu, uma só pessoa dentro do relato: «tu» (seção 6.2). | precedente: seção 6.2 (v14, v15, v25, v26) | confiança: alta
+- v29-rev-02 | interjeição | FR: «eh bien !» | PT: «pois bem, vou» | «pois bem!» → «pois bem,» juntado à frase seguinte, como nos sermões aprovados (seção 6.3); 1 ocorrências no sermão, a palavra seguinte em minúscula salvo nome próprio | precedente: seção 6.3 (259 «Ai,» nos aprovados, segundo a revisão) | confiança: alta
+- v29-rev-03 | interjeição | FR: «Hélas !» | PT: «ai, outros» | «ai!» → «ai,» juntado à frase seguinte, como nos sermões aprovados (seção 6.3); 5 ocorrências no sermão, a palavra seguinte em minúscula salvo nome próprio | precedente: seção 6.3 (259 «Ai,» nos aprovados, segundo a revisão) | confiança: alta
+- v29-rev-04 | pontuação | FR: «Ne pouvons-nous pas dire, comme le Concile de Trente» | PT: «Podemos dizer, como o Concílio de Trento, que é aí que a sua liberalidade e a sua generosidade esgotaram todas as suas riquezas[^13].» | §10 (R-v29-03): pergunta negativa que 1883 fecha com ponto: dá-se o sentido afirmativo e conserva-se o ponto, sem «?». | precedente: seção 6.4 (Ficam); R-L3-03; v10 §8 | confiança: alta
+- v29-rev-05 | vocabulário | FR: «représentons-nous à la suite de Jésus-Christ» | PT: «representemo-nos atrás de Jesus Cristo» | §15 (R-v29-04): «à la suite de» é «atrás de»; o §22 diz «Marchemos atrás dele». | precedente: v29 §22 | confiança: alta
+- v29-rev-06 | vocabulário | FR: «pas assez pour le Fils de Dieu» | PT: «não basta ao Filho de Deus» | §10 (R-v29-05): o francês está no presente («ce n’est pas assez»). | precedente: nenhum | confiança: alta
+- v29-rev-07 | vocabulário | FR: «il le hait, il le fuit» | PT: «ele o odeia, foge dele» | §3 (R-v29-06): «fugir» pede «de». | precedente: nenhum | confiança: alta
+- v29-rev-08 | gramática | PT: «vos sentireis todos consolados» | §19 (R-v29-07): plural do auditório (seção 6.2). | precedente: nenhum | confiança: alta
+- v29-rev-09 | gramática | PT: «Sois desprezados do mundo» | §19 (R-v29-07): plural do auditório (seção 6.2). | precedente: nenhum | confiança: alta
+- v29-rev-10 | gramática | PT: «Estais tentados?» | §19 (R-v29-07): plural do auditório (seção 6.2). | precedente: nenhum | confiança: alta
+- v29-rev-11 | gramática | PT: «Estais oprimidos pela pobreza» | §19 (R-v29-07): plural do auditório (seção 6.2). | precedente: nenhum | confiança: alta
+- v29-rev-12 | sintaxe | PT: «faríamos uma alegria e uma felicidade de vir, todos os domingos,» | §19 (R-v29-08): «faire une joie de» como no v27 («parecem fazer uma alegria de violar»). | precedente: v27 | confiança: alta
+- v29-rev-13 | vocabulário | FR: «pour nous, nous savons» | PT: «quanto a nós, sabemos» | §16 (R-v29-09): «pour nous, nous savons». | precedente: nenhum | confiança: alta
+- v29-rev-14 | vocabulário | FR: «lui donna plusieurs coups de canif» | PT: «deu-lhe vários golpes de canivete» | §17 (R-v29-09): «canif» é canivete. | precedente: nenhum | confiança: alta
+- v29-rev-15 | vocabulário | FR: «un pécheur est dans une frayeur» | PT: «um pecador está num pavor» | §3 (R-v29-09): «est dans une frayeur». | precedente: nenhum | confiança: alta
+- v29-rev-16 | pontuação | FR: «n’avais-je pas raison de vous dire» | PT: «Ah! tinha eu bem razão de vos dizer» | §4 (R-L3-03): varredura: pergunta negativa que 1883 fecha com ponto; sem o «?», «não tinha eu razão» nega; dá-se o sentido afirmativo e fica o ponto. | precedente: seção 6.4 (Ficam); R-L3-03 | confiança: alta
 
 ### C. Segunda leitura
 
@@ -1265,6 +1284,8 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/` (par FR/PT conferido com 
 
 **v29 — Corpus Christi (tomo 2, ordem 7).** Tradução do francês, sermão com epígrafe do Salmo 118,19 («Incola ego sum in terra»), em 22 parágrafos e 24 notas; o sermão tem duas partes («I.» no §3 e «II.» no §12). Escolhas: «Fête-Dieu» → «Corpus Christi» (v21); «tu» só nos trechos em que o próprio francês fala ao indivíduo (§3, §15, §16, §17, §18, §19 na fala de Deus); parênteses de 1883 mapeados à palavra portuguesa correspondente; o sermão termina no «O que...» interrompido da edição.
 
+**Revisão 1.** Tratamento: a fala de Cristo a Zaqueu (§13) em «tu». Fórmulas: «Ai,» e «pois bem,» com vírgula. Pontuação: a pergunta negativa fechada com ponto (§4, §10) dá o sentido afirmativo e conserva o ponto de 1883, sem «?».
+
 ### G. Perguntas ao revisor
 
 - v29-G-01 | «l’épée aux reins» (§3): traduzi «de espada nas costas» (a imagem é a de perseguir de perto, com a espada apontada às costas); alternativa «de espada em punho». Qual prefere?
@@ -1282,6 +1303,40 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/` (par FR/PT conferido com 
 - Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 605 # fail 0 
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
 - Lote v29 a v38: este sermão está entregue; os seguintes seguem sem interrupção.
+
+### Resposta à revisão 1 (v29)
+
+Li a revisão 1 do lote (veredito DEVOLVIDO) e as seções 6.2, 6.3 e 6.4 atualizadas. Respondo item a item; os antes → depois são literais do rascunho anterior e constam da especificação como mudanças.
+
+- R-v29-01 | APLICADO. §13: «Zaqueu, descei, pois é em vossa casa que quero ir hospedar-me hoje.” Em vossa casa! é como se lhe tivesse dito: Zaqueu, há muito tempo a porta do vosso coração (está fechada) pelo vosso orgulho e pelas vossas injustiças; abri-me hoje, venho dar-vos o vosso perdão.» → «Zaqueu, desce, pois é em tua casa que quero ir hospedar-me hoje.” Em tua casa! é como se lhe tivesse dito: Zaqueu, há muito tempo a porta do teu coração (está fechada) pelo teu orgulho e pelas tuas injustiças; abre-me hoje, venho dar-te o teu perdão.»
+- R-v29-02 | APLICADO. «Ai!» → «Ai,» e «pois bem!» → «pois bem,»: §5 (1): «pois bem! vou» → «pois bem, vou»; §7 (1): «ai! outros» → «ai, outros»; §15 (1): «Ai! um» → «Ai, um»; §17 (1): «Ai! quantos» → «Ai, quantos»; §18 (1): «Ai! representemo-nos» → «Ai, representemo-nos»; nota 24 (1): «Ai! quantos» → «Ai, quantos».
+- R-v29-03 | APLICADO. §10: «Não podemos dizer, … todas as suas riquezas[^13]?» → «Podemos dizer, … todas as suas riquezas[^13].», com o ponto de 1883 e sem «?».
+- R-v29-04 | APLICADO. §15: «representemo-nos à frente de Jesus Cristo» → «representemo-nos atrás de Jesus Cristo».
+- R-v29-05 | APLICADO. §10: «não bastava ao Filho de Deus» → «não basta ao Filho de Deus».
+- R-v29-06 | APLICADO. §3: «ele o odeia, ele o foge» → «ele o odeia, foge dele».
+- R-v29-07 | APLICADO. §19: «vos sentireis todo consolado» → «vos sentireis todos consolados»; §19: «Sois desprezado do mundo» → «Sois desprezados do mundo»; §19: «Estais tentado?» → «Estais tentados?»; §19: «Estais oprimido pela pobreza» → «Estais oprimidos pela pobreza».
+- R-v29-08 | APLICADO. §19: «faríamos disso uma alegria e uma felicidade, vir, todos os domingos,» → «faríamos uma alegria e uma felicidade de vir, todos os domingos,».
+- R-v29-09 | APLICADO. §16: «nós, nós sabemos» → «quanto a nós, sabemos»; §17: «deu-lhe várias facadas» → «deu-lhe vários golpes de canivete»; §3: «um pecador vive num pavor» → «um pecador está num pavor».
+
+- R-L3-01 | APLICADO. A fala de Cristo a Zaqueu (§13) passou a «tu», e a linha v29-§13-03 do log foi corrigida no lugar (texto antigo abaixo). Reli as outras falas dos relatos do sermão: as que restam em «vós» são orações a Deus (Davi, Moisés, o Rei-Profeta), citações do Profeta ao Senhor, a fala do Senhor a Sião (plural) e a fala dos discípulos de Emaús a Cristo, e ficam. «Pecador, que fizeste?» e «Ah! nação dos cristãos, como és feliz» já estavam em «tu», como o francês.
+- R-L3-02 | APLICADO. Interjeições: «Ai!» → «Ai,» (§7, §15, §17, §18 e a nota 24, que cita «Hélas !») e «pois bem!» → «pois bem,» (§5), conferidas contra a lista do revisor (4 + 1; a nota 24 é a mais). O sermão não tem «Eh quoi», «gros péché», «cabaret», «de grâce», «dans la vue de», «un sou» nem «curé» fora do que já estava certo.
+- R-L3-03 | APLICADO. §10 (R-v29-03) e, pela varredura do francês, mais um caso que o revisor não listou: §4, «Ah! não tinha eu razão de vos dizer» → «Ah! tinha eu bem razão de vos dizer» («n’avais-je pas raison de vous dire», fechada com ponto em 1883). Os outros «N’est-ce pas» do sermão terminam em «?» e ficam.
+- R-L3-04 | APLICADO. Especificação: as correções entram como mudanças, cada uma com o «antes» do rascunho anterior; log: linhas v29-rev-NN novas, a v29-§13-03 corrigida no lugar e as citações do português das linhas antigas acompanhando as correções; F: acrescentei o parágrafo de revisão.
+
+Respostas às perguntas G: aprovadas G-01 a G-06 (em G-06, «padre» vale também para os santos sacerdotes da história); G-07 decidida em R-L3-01 e R-v29-01: Cristo ao pecador em «tu».
+
+Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « », para o verificador não tomá-las por citação):
+
+- (antigo) v29-§13-03 | vocabulário | FR: ‹Zachée, descendez, car c’est chez vous que je veux aller loger› | PT: ‹Zaqueu, descei, pois é em vossa casa que quero ir hospedar-me› | ‹Zachée› → ‹Zaqueu› (v21 nota 10); ‹car› → ‹pois›; Cristo a Zaqueu: ‹vós› (imperativo plural de cortesia: ‹descendez›) | precedente: v21 nota 10 (conferido) | confiança: alta
+
+#### H (revisão 1)
+
+- `verificar-espec v29`: «especificação com 0 problema(s)» (27 dúvidas, 21 mudanças, 6 exames).
+- `medir-rascunho v29`: 22 parágrafos; erros 0; avisos 6; os avisos novos de contagem de frases estão examinados em D e na especificação.
+- `verificar-diario v29`: diário com 0 citação(ões) que não estão nos textos.
+- Testes: `node --test "ferramentas/testes/*.test.mjs"` → pass 605 fail 0.
+- Escrevi só dentro de `dados/homilias/vianney/oficina/` (rascunho, especificação e este diário).
+- Entregue para revisão.
 
 ## v30 — Sobre a santa Missa (2º domingo depois de Pentecostes) (ciclo 3)
 
