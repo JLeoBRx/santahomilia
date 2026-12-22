@@ -1997,3 +1997,68 @@ Jerônimo, Santo Arsênio), a perseguição de Nero e o martírio de São Pedro
   vírgulas, «pesaroso», os parênteses de §13 e miúdos.
 - **Avisos.** Um aviso de frases (§9), pelos três «Eh bien !» juntados à
   frase seguinte («Pois bem,»). Nenhuma frase omitida.
+
+## v29 — «Corpus Christi»
+
+Tarefa 2-12, 22/12/2026. Conferência: `revisao-traducao/v29.json`. Primeiro
+sermão do lote de dez (v29 a v38) feito na oficina de tradução (`oficina/`):
+a primeira redação, a especificação da conferência e o diário de cada
+escolha são do modelo tradutor (`oficina/diariologSonnet.md`); a revisão do
+lote, com uma devolução antes da aprovação, está em `oficina/revisaoopus.md`.
+Cerca de 5.700 palavras em 22 parágrafos e 24 notas (23 de 1893, uma de
+1883). A introdução (§1–§2) parte do exílio do cristão na terra e da
+presença de Deus. I (§3–§11): o que faz a felicidade do bom cristão faz o
+suplício do pecador, e o amor de Jesus Cristo na Eucaristia. II (§12–§22):
+o respeito e a gratidão na procissão, com os cegos e Zaqueu, os confrades
+do Santíssimo Sacramento, os betsamitas, os discípulos de Emaús e os
+milagres eucarísticos. A numeração da edição tem só «I.» (§3) e «II.»
+(§12).
+
+- **Cabeçalho e epígrafe.** «FÊTE-DIEU» → «CORPUS CHRISTI», como o v21
+  traduz a festa. O latim da epígrafe fica idêntico; «(PS. CXVIII, 19.)» →
+  «(Sl 118,19)», na numeração da edição.
+- **Tratamento.** «Vós» aos fiéis. «Tu» onde o francês fala a um só: ao
+  pecador, no §3 («meu amigo»), no §15, no §17 e no §18 («Ai, meu amigo»);
+  Deus a Adão e a Caim (§3); Cristo ao pecador, «Meu filho» (§16); a fala de
+  Deus no §19 («É lá que te preparo»). A fala de Cristo a Zaqueu (§13) passou
+  a «tu» na revisão (R-v29-01). O «Ah! vem! tu nos proporcionarás» do §22 é o
+  «tu» do francês.
+- **Parênteses de 1883.** Os trinta dos parágrafos, cada um em volta da
+  palavra portuguesa correspondente; «(quis lhe) mostrar» (§17), em que 1883
+  supriu o verbo e o pronome juntos.
+- **O que ficou como a edição dá.** A citação «É assim que Deus ama o
+  mundo,» (§6), no presente; a frase interrompida do §10 («pois temos...,
+  mas ele nos dá»); a pergunta seguida de minúscula no §14 («Acontece alguma
+  novidade? deixa-se tudo»); o fim interrompido do sermão («O que...», §22).
+- **Erros da edição lidos pelo sentido.** «Quant» por «Quand» (§6); «un
+  autre rue» por «une autre rue» (§13); a aspa de abertura impressa como de
+  fechamento (§16).
+- **Pontuação.** As perguntas negativas que 1883 fecha com ponto ganharam o
+  sentido afirmativo, com o ponto de 1883 (R-v29-03 e R-L3-03): «Podemos
+  dizer» (§10) e «Ah! tinha eu bem razão de vos dizer» (§4), este achado
+  pelo tradutor na varredura.
+- **Vocabulário.** «Fête-Dieu» → «Corpus Christi»; «l’épée aux reins» →
+  «de espada nas costas» (§3); «reposoirs» → «altares de repouso» (§15);
+  «Bethsamites» → «betsamitas» (§15); «le chaos de la mer» → «no caos do mar»
+  (§4); «le temps nous dure» → «o tempo se nos faz longo» (§14); «canif» →
+  «canivete» (§17); «confrérie» → «confraria» e «confrères» → «confrades»;
+  «prêtre» → «padre», também para os santos sacerdotes da história.
+- **Notas.** De 1893, as referências bíblicas no padrão brasileiro, com a
+  numeração da edição (os Salmos na da Vulgata; «I REG. VI» → «1Rs 6», 1Sm 6
+  nas Bíblias de hoje, como no v27); «Sess. XIII, cap. II.» do Concílio de
+  Trento como a nota dá; o título «Les merveilles divines dans la Sainte
+  Eucharistie» fica em francês, e «CXIIIe merveille» → «maravilha CXIII»;
+  as notas 22 e 23, sobre os milagres de Faverney (1608) e de Paris (1290),
+  traduzidas, com «Rohrbacher, Histoire universelle» como está. De 1883, a
+  nota 24, um trecho do próprio sermão, traduzida inteira.
+- **Segunda leitura e revisão.** Uma mudança na segunda leitura do tradutor
+  (o parêntese de «(Deus)» no §15) e vinte da revisão 1, todas na
+  conferência (21 mudanças, 27 dúvidas). Além do tratamento, das fórmulas
+  («Ai,», «pois bem,») e da pergunta do §10, a revisão corrigiu «à la suite
+  de» → «atrás de» (§15, «representemo-nos atrás de Jesus Cristo», como o
+  «Marchemos atrás dele» do §22), o presente «não basta» (§10), «foge dele»
+  (§3) e o plural da frase ao auditório no §19.
+- **Avisos.** Quatro avisos de frases (§13, §14, §15, §18), pelos «Ai,» e
+  «Pois bem,» juntados à frase seguinte; um de razão (§20, 0,83), em que o
+  português é mais curto sem perder frase; e um de palavras francesas na
+  nota 21, que vêm do título do livro. Nenhuma frase omitida.
