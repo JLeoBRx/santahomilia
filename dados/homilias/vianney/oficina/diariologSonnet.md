@@ -3343,3 +3343,464 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 605 # fail 0 
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
 - Lote v29 a v38: este sermão está entregue; os seguintes seguem sem interrupção.
+
+## v36 — Sobre a falsa e a verdadeira Virtude (7º domingo depois de Pentecostes) (ciclo 3)
+
+### A. Ficha
+
+- Sermão v36, tomo 2, ordem 14 no tomo; tarefa 2-12 (o registro é feito pelo revisor, não por mim).
+- Rascunho: `oficina/rascunhos/v36.txt`. Especificação: `oficina/especificacoes/v36.json`.
+- Tamanho (ferramenta, só parágrafos): 26 parágrafos; francês 6926 palavras, português 6432 (razão 0.93; por parágrafo entre 0.87 e 1.00). 43 «M.F.» no francês, 42 «meus irmãos» no português.
+- Notas: 10 (de 1883: 3; de 1893: 1, 2, 4, 5, 6, 7, 8, 9, 10).
+- Cabeçalho: duas linhas: «SÉTIMO DOMINGO DEPOIS DE PENTECOSTES» e «Sobre a falsa e a verdadeira Virtude».
+- Plano do sermão: §1–§3 introdução; §4–§17 primeira parte: as condições de uma verdadeira virtude (interior e perfeita; humilde), com os exemplos de Palêmon e Pacômio, de Serapião e de Jeroboão; §18–§25 terceira condição, a perseverança (a ideia de constância), com os exemplos do jovem da tabaqueira e de Jó; §26 conclusão.
+- «mon ami» no francês: 7 (cada ocorrência tem linha de tratamento no log; o início e o fim de cada trecho em «tu» e a marca de singular estão nessas linhas).
+- Parênteses de 1883: 22 no total (a ferramenta confere a igualdade por bloco); cada um tem linha no log, na ordem do texto.
+- Latim no corpo do sermão: nenhum (busca por palavras latinas comuns; só a epígrafe tem latim)
+- Há muitos trechos em «tu» (pregador a UM interlocutor): §7 (a mãe), §8 (4 trechos de «mon ami»), §9, §10, §12 («mon frère»), §13 (a mulher), §14, §19 («mon ami» e «mon frère»). Cada um tem começo, fim e marca de singular no log.
+- Há 22 parênteses de 1883, cada um com linha própria no log.
+- Lições dos ciclos 1 e 2 aplicadas: citações copiadas do arquivo e `verificar-diario v36` rodado antes da entrega; «antes» literal guardado em cada mudança; «tu» só com marca de singular; «o senhor» do fiel ao pregador; vírgula depois do adjunto anteposto mantida; «il ne faut pas» de proibição; parêntese só na palavra suprida; releitura contra o francês atrás de omissões.
+
+### B. Log, parágrafo a parágrafo
+
+#### Cabeçalho e epígrafe
+
+- v36-cab-01 | estrutura | FR: «SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE / Sur la fausse et vraie Vertu» | PT: «SÉTIMO DOMINGO DEPOIS DE PENTECOSTES / Sobre a falsa e a verdadeira Virtude» | duas linhas como o francês; «fausse et vraie Vertu» → «falsa e a verdadeira Virtude» (o artigo repete-se em português) | precedente: v33, v34, v35 (cabeçalhos do mesmo tipo) | confiança: alta
+
+- v36-epi-01 | latim | FR: «A fructibus eorum cognoscetis eos.» | PT: «A fructibus eorum cognoscetis eos.» | a linha latina fica idêntica, letra por letra | precedente: todos os sermões anteriores | confiança: alta
+- v36-epi-02 | vocabulário | FR: «Vous les connaîtrez à leurs fruits.» | PT: «Conhecê-los-eis pelos seus frutos.» | «vous les connaîtrez» futuro com pronome: mesóclise obrigatória («Conhecê-los-eis») | precedente: Escolhas gerais | confiança: média
+- v36-epi-03 | referência | FR: «(S.Matth., VII,16.)» | PT: «(Mt 7,16)» | «S.Matth.» → «Mt»; só o parêntese, sem ponto final | precedente: v22, v26, v35 | confiança: alta
+- v36-epi-04 | parêntese | FR: «(S.Matth., VII,16.)» | PT: «(Mt 7,16)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §1
+
+- v36-§1-01 | como a edição dá | FR: «Jésus-Christ pouvait-il, M.F., nous donner des preuves plus claires» | PT: «Jesus Cristo podia, meus irmãos, dar-nos provas mais claras» | o francês é pergunta («pouvait-il») fechada com ponto; mantido o ponto e a ordem direta, como a edição dá | precedente: como a edição dá (INSTRUCOES 6.6) | confiança: média
+- v36-§1-02 | vocabulário | FR: «qu’en nous disant que nous les connaîtrons» | PT: «do que nos dizendo que os conheceremos» | «qu’en nous disant» → «do que nos dizendo» | precedente: nenhum | confiança: média
+- v36-§1-03 | vocabulário | FR: «“ Un bon arbre, nous dit-il, ne peut porter de mauvais fruits, comme un mauvais arbre n’en peut porter de bons. ”» | PT: «“Uma boa árvore, nos diz ele, não pode dar maus frutos, como uma má árvore não pode dá-los bons.”» | «n’en peut porter» → «não pode dá-los»; a ênclise vem do infinitivo, sem atrator proclítico | precedente: nenhum | confiança: média
+- v36-§1-04 | vocabulário | FR: «ne tardera pas de laisser paraître de temps (en temps)» | PT: «não tardará a deixar aparecer de tempos (em tempos)» | o parêntese cobre «en» → «em»; «tarder de» → «tardar a» | precedente: nenhum | confiança: média
+- v36-§1-05 | vocabulário | FR: «rien de si commun que ces vertus en apparence ; c’est-à-dire, cette hypocrisie» | PT: «nada tão comum como essas virtudes na aparência; isto é, essa hipocrisia» | «c’est-à-dire» → «isto é» | precedente: nenhum | confiança: média
+- v36-§1-06 | pontuação | FR: «Ce qui est d’autant plus déplorable, c’est que presque personne ne veut le reconnaître» | PT: «O que é tanto mais deplorável é que quase ninguém quer reconhecê-lo» | a vírgula dentro de «ce qui… c’est que» sai | precedente: INSTRUCOES 6.4 (Saem) | confiança: média
+- v36-§1-07 | vocabulário | FR: «Faudra-t-il, M.F., les laisser dans un état si malheureux» | PT: «Será preciso, meus irmãos, deixá-los num estado tão infeliz» | «faudra-t-il» aqui não é proibição (é pergunta): «será preciso» | precedente: lição 8 do ciclo | confiança: média
+- v36-§1-08 | interjeição | FR: «Mais, mon Dieu ! qui sont ceux qui vont se reconnaître coupables ?» | PT: «Mas, meu Deus! quem são os que vão reconhecer-se culpados?» | «mon Dieu !» → «meu Deus!»; a ênclise de «reconhecer-se» vem do infinitivo depois de «vão» | precedente: R-v27-03 | confiança: média
+- v36-§1-09 | interjeição | FR: «Hélas ! presque personne !» | PT: «Ai! quase ninguém!» | «Hélas !» → «Ai!» | precedente: Escolhas gerais | confiança: alta
+- v36-§1-10 | vocabulário | FR: «comme si vous deviez tous en profiter» | PT: «como se todos vós devêsseis tirar proveito disso» | «en profiter» → «tirar proveito disso»; ver C (segunda leitura) | precedente: nenhum | confiança: média
+- v36-§1-11 | parêntese | FR: «(en temps)» | PT: «(em tempos)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §2
+
+- v36-§2-01 | vocabulário | FR: «1° quelles sont les conditions pour avoir une véritable vertu ; 2° quels sont les défauts de celle qui n’a que l’apparence» | PT: «1º quais são as condições para ter uma verdadeira virtude; 2º quais são os defeitos da que só tem a aparência» | ordinais «1º», «2º»; «n’a que» → «só tem» | precedente: Escolhas gerais | confiança: alta
+- v36-§2-02 | vocabulário | FR: «qui, peut-être, se damnent en faisant le bien» | PT: «que, talvez, se condenam fazendo o bem» | «se damner» → «condenar-se» (proclítico depois da vírgula e de «que») | precedente: nenhum | confiança: média
+- v36-§2-03 | vocabulário | FR: «par rapport à Dieu» | PT: «em relação a Deus» | «par rapport à» → «em relação a» | precedente: nenhum | confiança: média
+
+#### §3
+
+- v36-§3-01 | vocabulário | FR: «I. Si vous me demandez, M.F., pourquoi est-ce qu’il y a si peu de chrétiens qui agissent uniquement dans la vue de plaire à Dieu ?» | PT: «I. Se me perguntardes, meus irmãos, por que há tão poucos cristãos que agem unicamente com a vista de agradar a Deus?» | a numeração romana «I.» fica; «si vous me demandez» → «se me perguntardes» (futuro do subjuntivo) | precedente: nenhum | confiança: média
+- v36-§3-02 | vocabulário | FR: «En voici la raison toute pure.» | PT: «Eis a razão pura e simples.» | «toute pure» → «pura e simples» | precedente: nenhum | confiança: média
+- v36-§3-03 | como a edição dá | FR: «sont ensevelis dans l’ignorance la plus épouvantable, qu’ils font humainement» | PT: «estão sepultados na ignorância mais espantosa, que fazem humanamente» | o segundo «que» (consecutivo/anacoluto) fica como o francês | precedente: como a edição dá (INSTRUCOES 6.6) | confiança: média
+- v36-§3-04 | vocabulário | FR: «si vous compariez leurs intentions avec celles des païens» | PT: «se comparásseis as suas intenções com as dos pagãos» | imperfeito do subjuntivo «comparásseis» | precedente: nenhum | confiança: média
+- v36-§3-05 | interjeição | FR: «Eh ! mon Dieu, que de bonnes œuvres perdues pour le ciel !» | PT: «Eh! meu Deus, quantas boas obras perdidas para o céu!» | «Eh !» → «Eh!» | precedente: v28 | confiança: média
+- v36-§3-06 | vocabulário | FR: «tandis que “ leur intérieur est rempli d’ordures et de duplicité[^1]. ”» | PT: «ao passo que “o seu interior está cheio de imundície e de duplicidade[^1].”» | «ordures» → «imundície»; a chamada da nota fica na mesma posição | precedente: nenhum | confiança: média
+- v36-§3-07 | vocabulário | FR: «une religion de caprice ou d’humeur : c’est-à-dire, de penchants» | PT: «uma religião de capricho ou de humor: isto é, de inclinações» | «penchant» → «inclinação» em todo o sermão | precedente: nenhum | confiança: média
+
+#### §4
+
+- v36-§4-01 | pontuação | FR: «Nous disons, 1° qu’un chrétien qui veut travailler sincèrement à son salut, ne doit pas se contenter de faire de bonnes œuvres» | PT: «Dizemos 1º que um cristão que quer trabalhar sinceramente pela sua salvação não deve contentar-se em fazer boas obras» | a vírgula entre o sujeito (com a relativa) e o verbo sai | precedente: INSTRUCOES 6.4 (Saem) | confiança: média
+- v36-§4-02 | vocabulário | FR: «il lui faut encore savoir pour qui il les fait» | PT: «lhe é preciso ainda saber para quem as faz» | «il lui faut» → «lhe é preciso» | precedente: nenhum | confiança: média
+
+#### §5
+
+- v36-§5-01 | vocabulário | FR: «il n’est pas assez de paraître vertueux» | PT: «não basta parecer virtuoso» | «il n’est pas assez de» → «não basta» | precedente: nenhum | confiança: média
+- v36-§5-02 | vocabulário | FR: «M.F., le voici : écoutez-le bien» | PT: «meus irmãos, eis aqui: escutai-o bem» | «le voici» → «eis aqui» | precedente: nenhum | confiança: média
+- v36-§5-03 | pontuação | FR: «afin que chaque action que vous ferez, vous puissiez connaître» | PT: «a fim de que, em cada ação que fizerdes, possais conhecer» | o adjunto «em cada ação que fizerdes» fica entre vírgulas (inciso) | precedente: INSTRUCOES 6.4 | confiança: média
+- v36-§5-04 | pontuação | FR: «Je dis, 1° que pour qu’une action plaise à Dieu» | PT: «Digo 1º que, para que uma ação agrade a Deus» | a vírgula antes de «que» integrante sai; entra depois dele, pelo adjunto «para que…» | precedente: INSTRUCOES 6.4 | confiança: média
+- v36-§5-05 | vocabulário | FR: «sans retour sur soi-même» | PT: «sem retorno sobre si mesma» | «soi-même» refere-se a «action» (feminino): «si mesma» | precedente: nenhum | confiança: média
+- v36-§5-06 | vocabulário | FR: «vous êtes sûrs de travailler pour le ciel» | PT: «estais certos de trabalhar para o céu» | «sûr» → «certo» | precedente: nenhum | confiança: média
+
+#### §6
+
+- v36-§6-01 | vocabulário | FR: «il ne suffit donc pas qu’elle paraisse au dehors» | PT: «não basta, pois, que apareça por fora» | «donc» → «pois» entre vírgulas (posposto) | precedente: INSTRUCOES 6.4 (Entram) | confiança: média
+- v36-§6-02 | vocabulário | FR: «que la charité seule en soit l’âme et le principe» | PT: «que só a caridade seja a sua alma e o seu princípio» | «seule» → «só» (advérbio, na frente) | precedente: lição 9 do ciclo | confiança: média
+- v36-§6-03 | vocabulário | FR: «puisque saint Grégoire nous dit» | PT: «já que São Gregório nos diz» | «puisque» → «já que» | precedente: nenhum | confiança: média
+- v36-§6-04 | pontuação | FR: «notre extérieur ne doit donc être que comme un instrument pour manifester, ce qui se passe au-dedans de nous» | PT: «o nosso exterior não deve, pois, ser senão como um instrumento para manifestar o que se passa dentro de nós» | a vírgula entre o verbo e o objeto sai | precedente: INSTRUCOES 6.4 (Saem) | confiança: média
+
+#### §7
+
+- v36-§7-01 | vocabulário | FR: «En troisième lieu» | PT: «Em terceiro lugar» | «en troisième lieu» → «em terceiro lugar» | precedente: nenhum | confiança: média
+- v36-§7-02 | vocabulário | FR: «parce que notre penchant nous y porte» | PT: «porque a nossa inclinação a isso nos leva» | «y» → «a isso» | precedente: nenhum | confiança: média
+- v36-§7-03 | vocabulário | FR: «toutes celles qui sont compatibles avec notre état» | PT: «todas as que são compatíveis com o nosso estado» |  | precedente: nenhum | confiança: média
+- v36-§7-04 | vocabulário | FR: «Saint Paul nous dit que nous devons faire d’abondantes provisions» | PT: «São Paulo nos diz que devemos fazer abundantes provisões» |  | precedente: nenhum | confiança: média
+- v36-§7-05 | vocabulário | FR: «une mère se refiera sur ce qu’elle fait quelques aumônes» | PT: «uma mãe se fiará no fato de fazer algumas esmolas» | «se refiera» (forma da edição) → «se fiará»; «sur ce que» → «no fato de» | precedente: nenhum | confiança: média
+- v36-§7-06 | vocabulário | FR: «Ses enfants ne font point de pâques» | PT: «Os seus filhos não fazem a Páscoa» | «faire ses pâques» → «fazer a Páscoa» | precedente: portugues/ (grep: «fazer a vossa Páscoa» ocorre) | confiança: alta
+- v36-§7-07 | vocabulário | FR: «les danses, les mariages et quelquefois les veillées» | PT: «às danças, aos casamentos e algumas vezes aos serões» | «veillées» → «serões»; sem precedente conferido | precedente: nenhum | confiança: baixa
+- v36-§7-08 | vocabulário | FR: «ces lieux de débauches» | PT: «esses lugares de devassidão» |  | precedente: nenhum | confiança: média
+- v36-§7-09 | vocabulário | FR: «Oui, sans doute, qu’elles seront inconnues ; mais aux libertins» | PT: «Sim, sem dúvida, serão desconhecidas; mas dos libertinos» | a conjunção «que» depois de «sans doute» não passa para o português; «aux libertins» → «dos libertinos» (conhecidas pelos libertinos: ver G) | precedente: nenhum | confiança: média
+- v36-§7-10 | vocabulário | FR: «qui les maltraiteront comme de viles esclaves» | PT: «que as maltratarão como vis escravas» |  | precedente: nenhum | confiança: média
+- v36-§7-11 | tratamento | FR: «Allez, ma mère, vous n’êtes qu’une aveugle et une hypocrite, vous n’avez qu’une apparence de vertu.» | PT: «Vai, minha mãe, não passas de uma cega e de uma hipócrita, não tens senão uma aparência de virtude.» | «tu»: o pregador interpela UMA mulher («ma mère», «une aveugle», «une hypocrite»: marcas de singular); o trecho em «tu» vai de «Allez, ma mère» até «voltarás a pedir a Deus a tua conversão»; pergunta G | precedente: lição 5 do ciclo; v33 §12 («mon ami») | confiança: média
+- v36-§7-12 | tratamento | FR: «Vous vous rassurez de ce que vous faites quelques visites au Saint-Sacrement» | PT: «Tranquilizas-te porque fazes algumas visitas ao Santíssimo Sacramento» | continua em «tu» (mesma interpelação) | precedente: R-v28-01 | confiança: média
+- v36-§7-13 | vocabulário | FR: «il n’y a sorte de saletés qu’ils ne vomissent» | PT: «não há sorte de sujeiras que eles não vomitem» | «il n’y a sorte de… qu’ils ne» → «não há sorte de… que não vomitem» | precedente: nenhum | confiança: média
+- v36-§7-14 | tratamento | FR: «Allez, mère aveugle et réprouvée, sortez et quittez votre prière» | PT: «Vai, mãe cega e reprovada, sai e deixa a tua oração» | «tu» (marca de singular: «mère aveugle») | precedente: nenhum | confiança: média
+- v36-§7-15 | vocabulário | FR: «les Juifs, qui ployaient les genoux devant Jésus-Christ pour faire semblant de l’adorer» | PT: «os Judeus, que dobravam os joelhos diante de Jesus Cristo para fingir adorá-lo» | «faire semblant de» → «fingir»; «Juifs» com maiúscula, como no precedente | precedente: v27 | confiança: média
+- v36-§7-16 | tratamento | FR: «Eh ! quoi, vous venez adorer le bon Dieu, tandis que vos enfants sont après le crucifier !» | PT: «Eh! quê, vens adorar o bom Deus, enquanto os teus filhos estão a crucificá-lo!» | «être après le crucifier» → «estar a crucificá-lo»; «tu» (mesmo trecho) | precedente: nenhum | confiança: média
+- v36-§7-17 | tratamento | FR: «Commencez à aller chercher votre fille qui perd son âme» | PT: «Começa a ir buscar a tua filha que perde a sua alma» | fim do trecho em «tu» (a frase seguinte, «voltarás a pedir a Deus a tua conversão», ainda é da mesma mulher); depois volta «vós» | precedente: nenhum | confiança: média
+
+#### §8
+
+- v36-§8-01 | vocabulário | FR: «il ne veut pas que l’on jure ni que (l’on) prononce des paroles sales» | PT: «não quer que se jure nem que (se) pronuncie palavras sujas» | o parêntese cobre «l’on» → «se»; «paroles sales» → «palavras sujas» | precedente: Escolhas gerais (seção 6.5) | confiança: média
+- v36-§8-02 | vocabulário | FR: «les jeux, les foires et les plaisirs» | PT: «nos jogos, nas feiras e nos prazeres» |  | precedente: nenhum | confiança: média
+- v36-§8-03 | vocabulário | FR: «ses moissonneurs ou ses batteurs» | PT: «os seus ceifeiros ou os seus debulhadores» | «batteurs» (os que debulham o grão) → «debulhadores»; sem precedente | precedente: nenhum | confiança: baixa
+- v36-§8-04 | vocabulário | FR: «même bien prosterné» | PT: «até bem prostrado» |  | precedente: nenhum | confiança: média
+- v36-§8-05 | tratamento | FR: «Dites-moi, mon ami, de quel œil pensez-vous que le bon Dieu puisse regarder ces personnes ?» | PT: «Dize-me, meu amigo, com que olhos pensas que o bom Deus possa olhar essas pessoas?» | «mon ami» + «Allez, mon ami, vous êtes un aveugle» (marca de singular «un aveugle»): «tu»; o trecho em «tu» vai de «Dites-moi, mon ami» até «Ne voyez-vous pas que vous faites les fonctions de Pilate…»; volta «vós» em «Vous verrez ce voisin» | precedente: lição 5 do ciclo; v33 §12 | confiança: média
+- v36-§8-06 | tratamento | FR: «Allez, mon ami, vous êtes un aveugle ; allez vous instruire de vos devoirs» | PT: «Vai, meu amigo, és um cego; vai instruir-te dos teus deveres» | «tu» (marca: «un aveugle»); «vai instruir-te» ênclise do infinitivo | precedente: nenhum | confiança: média
+- v36-§8-07 | tratamento | FR: «Ne voyez-vous pas que vous faites les fonctions de Pilate, qui reconnaît Jésus-Christ et qui le condamne.» | PT: «Não vês que fazes as funções de Pilatos, que reconhece Jesus Cristo e o condena.» | a frase não traz marca própria, mas continua o mesmo interlocutor: fica em «tu»; o ponto final depois da pergunta é da edição | precedente: como a edição dá (INSTRUCOES 6.6) | confiança: média
+- v36-§8-08 | tratamento | FR: «Vous verrez ce voisin qui est charitable» | PT: «Vereis esse vizinho que é caridoso» | o pregador volta à assembleia: «vós» (fim do trecho em «tu») | precedente: nenhum | confiança: média
+- v36-§8-09 | tratamento | FR: «vos aumônes et votre sensibilité vous conduisent à grands pas en enfer» | PT: «as tuas esmolas e a tua sensibilidade te conduzem a passos largos ao inferno» | «tu» (segundo trecho; marca: «un aveugle» na frase anterior) | precedente: nenhum | confiança: média
+- v36-§8-10 | tratamento | FR: «Allez, mon ami, votre religion ne vaut rien.» | PT: «Vai, meu amigo, a tua religião não vale nada.» | «tu» (terceiro trecho, mesma figura) | precedente: nenhum | confiança: média
+- v36-§8-11 | tratamento | FR: «Mon ami, votre religion ne peut que vous perdre.» | PT: «Meu amigo, a tua religião só pode perder-te.» | «tu» (quarto trecho); a ênclise de «perder-te» vem do infinitivo | precedente: nenhum | confiança: média
+- v36-§8-12 | vocabulário | FR: «ils ont peine à voir (leur prochain) de bonne grâce» | PT: «têm dificuldade em ver (o seu próximo) de boa vontade» | o parêntese cobre «leur prochain» → «o seu próximo» | precedente: Escolhas gerais (seção 6.5) | confiança: média
+- v36-§8-13 | tratamento | FR: «Allez, pauvres hypocrites, allez vous convertir» | PT: «Ide, pobres hipócritas, ide converter-vos» | marca de plural («pauvres hypocrites»): volta «vós» | precedente: lição 5 do ciclo | confiança: média
+- v36-§8-14 | vocabulário | FR: «ils se croiront perdus de ne pas communier» | PT: «crer-se-ão perdidos por não comungar» | «croiront» + pronome: mesóclise («crer-se-ão») | precedente: nenhum | confiança: média
+- v36-§8-15 | vocabulário | FR: «une parole qui n’aura pas été dite comme ils voudraient leur fait naître une froideur» | PT: «uma palavra que não tiver sido dita como queriam lhes faz nascer uma frieza» | «leur fait naître» → «lhes faz nascer» | precedente: nenhum | confiança: média
+- v36-§8-16 | vocabulário | FR: «sans le savoir, vous ne faites que profaner» | PT: «sem o saber, não fazeis senão profanar» | «sans le savoir» → «sem o saber» | precedente: nenhum | confiança: média
+- v36-§8-17 | parêntese | FR: «(l’on)» | PT: «(se)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v36-§8-18 | parêntese | FR: «(leur prochain)» | PT: «(o seu próximo)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §9
+
+- v36-§9-01 | vocabulário | FR: «peut-on le louer de ce qu’il ne se corrige pas lui-même» | PT: «pode-se louvá-lo porque ele não se corrige a si mesmo» | «de ce que» causal → «porque» | precedente: Escolhas gerais | confiança: média
+- v36-§9-02 | vocabulário | FR: «L’on ne peut que louer un maître» | PT: «Só se pode louvar um patrão» | «maître» (de criados) → «patrão»; sem precedente conferido | precedente: nenhum | confiança: baixa
+- v36-§9-03 | tratamento | FR: «Allez, mon ami, vous n’êtes qu’un pharisien» | PT: «Vai, meu amigo, não és senão um fariseu» | «tu» (marca: «un pharisien»); o trecho vai até «ne sert qu’à vous tromper»; volta «vós/nós» em «Nous verrons» | precedente: nenhum | confiança: média
+- v36-§9-04 | vocabulário | FR: «si ce n’est de ce qu’il n’est qu’un hypocrite» | PT: «senão de que ele não é senão um hipócrita» |  | precedente: nenhum | confiança: média
+- v36-§9-05 | vocabulário | FR: «à la sainte Table» | PT: «na santa mesa» | «sainte Table» → «santa mesa» | precedente: portugues/ (grep: «à mesa santa» ocorre) | confiança: alta
+- v36-§9-06 | tratamento | FR: «Allez, pauvre hypocrite, allez, fantôme de chrétienne» | PT: «Vai, pobre hipócrita, vai, fantasma de cristã» | «tu» (marca de singular: «fantôme de chrétienne») | precedente: nenhum | confiança: média
+- v36-§9-07 | vocabulário | FR: «ensuite, il remplit toutes les obligations de son état» | PT: «em seguida cumpre todas as obrigações do seu estado» | a vírgula depois de «ensuite» (adjunto anteposto) não passa: «e em seguida cumpre» (sujeito oculto) | precedente: nenhum | confiança: média
+
+#### §10
+
+- v36-§10-01 | vocabulário | FR: «ne jamais faire nos actions avec l’intention d’être loué des hommes[^2] : ”» | PT: «que jamais façamos as nossas ações com a intenção de ser louvados pelos homens[^2]:”» | «de ne jamais faire» (citação indireta) → «que jamais façamos»; o espaço antes dos dois-pontos não passa; a chamada fica antes do sinal | precedente: nenhum | confiança: média
+- v36-§10-02 | vocabulário | FR: «le démon d’orgueil» | PT: «o demônio do orgulho» |  | precedente: nenhum | confiança: média
+- v36-§10-03 | tratamento | FR: «Mon ami, je ne le sais pas» | PT: «Meu amigo, não o sei» | «tu» começa aqui (marca de singular na frase seguinte: «vous n’avez qu’une religion extérieure» dirigido a um só) e vai até «E por que isso?»; a pergunta anterior («pensez-vous») é «vós»; ver G | precedente: lição 5 do ciclo | confiança: média
+- v36-§10-04 | tratamento | FR: «je crois qu’il serait facile de vous montrer que vous n’avez qu’une religion extérieure» | PT: «creio que seria fácil mostrar-te que não tens senão uma religião exterior» | «tu» | precedente: nenhum | confiança: média
+- v36-§10-05 | tratamento | FR: «Dites-moi, n’est-ce pas que vous éprouveriez moins de peine» | PT: «Dize-me, não é verdade que sentirias menos pena» | «tu» | precedente: nenhum | confiança: média
+- v36-§10-06 | como a edição dá | FR: «N’est-ce pas que vous éprouveriez moins de chagrin si l’on vous voyait faire l’aumône que si l’on vous voyait prendre quelque chose à votre voisin.» | PT: «Não é verdade que sentirias menos desgosto se te vissem fazer a esmola do que se te vissem tomar alguma coisa ao teu vizinho.» | a edição fecha com ponto uma pergunta; mantido o ponto | precedente: como a edição dá (INSTRUCOES 6.6) | confiança: média
+- v36-§10-07 | vocabulário | FR: «(N’est-ce pas) que vous aimeriez mieux que l’on (vous) vit prier que de vous entendre jurer, (supposons que vous ayez fait l’un et l’autre) ?» | PT: «(Não é verdade) que preferirias que se (te) visse rezar do que ouvir-te jurar, (suponhamos que tenhas feito uma e outra coisa)?» | três parênteses: «(N’est-ce pas)» → «(Não é verdade)», «(vous)» → «(te)», e a oração final inteira; «vit» da edição lido como «vît» (ver a linha seguinte) | precedente: Escolhas gerais (seção 6.5) | confiança: média
+- v36-§10-08 | erro da edição | FR: «que l’on (vous) vit prier» | PT: «que se (te) visse rezar» | «vit» por «vît» (imperfeito do subjuntivo; falta o acento circunflexo): lido pelo sentido; a frase seguinte da mesma edição traz «vît» | precedente: INSTRUCOES 6.7 | confiança: média
+- v36-§10-09 | tratamento | FR: «– Oui, sans doute, me direz-vous, cela ne ferait pas autant de peine.» | PT: «– Sim, sem dúvida, me dirás, isso não causaria tanta pena.» | «tu» (ainda o mesmo interlocutor) | precedente: nenhum | confiança: média
+- v36-§10-10 | vocabulário | FR: «Et pourquoi cela ? sinon parce que nous n’avons qu’une fausse religion» | PT: «E por que isso? senão porque não temos senão uma falsa religião» | «nous»: o trecho em «tu» termina | precedente: nenhum | confiança: média
+- v36-§10-11 | parêntese | FR: «(faut)» | PT: «(é preciso)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v36-§10-12 | parêntese | FR: «(N’est-ce pas)» | PT: «(Não é verdade)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v36-§10-13 | parêntese | FR: «(vous)» | PT: «(te)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v36-§10-14 | parêntese | FR: «(supposons que vous ayez fait l’un et l’autre)» | PT: «(suponhamos que tenhas feito uma e outra coisa)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §11
+
+- v36-§11-01 | vocabulário | FR: «Cependant nous voyons que les saints faisaient tout le contraire ; pourquoi encore ?» | PT: «Contudo vemos que os santos faziam todo o contrário; por que ainda?» |  | precedente: nenhum | confiança: média
+- v36-§11-02 | vocabulário | FR: «afin d’attirer sur eux les miséricordes du Seigneur» | PT: «a fim de atrair sobre si as misericórdias do Senhor» | «sur eux» → «sobre si» (reflexivo) | precedente: nenhum | confiança: média
+- v36-§11-03 | interjeição | FR: «Hélas ! que de pauvres chrétiens qui n’ont qu’une religion de penchants, de caprices et d’habitude» | PT: «Ai! quantos pobres cristãos que só têm uma religião de inclinações, de caprichos e de hábito» | «Hélas !» → «Ai!» | precedente: Escolhas gerais | confiança: alta
+- v36-§11-04 | vocabulário | FR: «Mais, me direz-vous, cela est bien un peu fort.» | PT: «Mas, direis, isso é bem um pouco forte.» | «me direz-vous» → «direis» (o «me» não passa) | precedente: nenhum | confiança: média
+- v36-§11-05 | vocabulário | FR: «ce maudit péché d’hypocrisie» | PT: «esse maldito pecado de hipocrisia» |  | precedente: nenhum | confiança: média
+
+#### §12
+
+- v36-§12-01 | nome próprio | FR: «saint Palémon et saint Pacôme» | PT: «São Palêmon e São Pacômio» | «Palémon» → «Palêmon», «Pacôme» → «Pacômio»; sem precedente conferido | precedente: nenhum | confiança: baixa
+- v36-§12-02 | vocabulário | FR: «il survint un solitaire» | PT: «sobreveio um solitário» |  | precedente: nenhum | confiança: média
+- v36-§12-03 | tratamento | FR: «“ Si vous avez la foi, avancez-vous hardiment et tenez-vous debout sur ces charbons ardents, et prononcez lentement l’Oraison dominicale. ”» | PT: «“Se tendes a fé, avançai ousadamente e ficai de pé sobre estas brasas ardentes, e pronunciai lentamente a Oração dominical.”» | o solitário fala a dois («vós», plural dos dois santos) | precedente: nenhum | confiança: média
+- v36-§12-04 | tratamento | FR: «“ Mon frère, lui dit saint Palémon, priez Dieu ; vous êtes tenté, gardez-vous bien de faire cette folie ni de nous jamais rien proposer de semblable.» | PT: «“Meu irmão, lhe disse São Palêmon, reza a Deus; estás tentado, guarda-te bem de fazer essa loucura e de jamais nos propor algo semelhante.» | «mon frère» + «vous êtes tenté» (marca de singular): «tu» até o fim da fala do santo | precedente: lição 5 do ciclo; v33 §12 | confiança: média
+- v36-§12-05 | vocabulário | FR: «Notre Sauveur ne nous a-t-il pas dit qu’il ne faut jamais tenter Dieu» | PT: «Nosso Salvador não nos disse que nunca se deve tentar a Deus» | «il ne faut jamais» é proibição → «nunca se deve»; a pergunta fechada com ponto é da edição | precedente: lição 8 do ciclo; R-v28-03 | confiança: alta
+- v36-§12-06 | vocabulário | FR: «sans que personne le lui commande» | PT: «sem que ninguém lho mande» | «le lui» → «lho» | precedente: nenhum | confiança: média
+- v36-§12-07 | vocabulário | FR: «par un jugement secret et effroyable» | PT: «por um juízo secreto e pavoroso» |  | precedente: nenhum | confiança: média
+- v36-§12-08 | vocabulário | FR: «Il prit la figure d’une femme richement parée» | PT: «Tomou a figura de uma mulher ricamente enfeitada» |  | precedente: nenhum | confiança: média
+- v36-§12-09 | tratamento | FR: «“ Je vous supplie, lui dit-elle, de me recevoir dans votre cellule» | PT: «“Suplico-vos, disse-lhe ela, que me recebais na vossa cela» | o demônio disfarçado fala a UM solitário, mas sem «mon ami/mon frère» nem marca de singular: o francês usa «vous» → «vós»; pergunta G | precedente: nenhum | confiança: média
+- v36-§12-10 | vocabulário | FR: «le démon lui ayant tiré les yeux de l’âme» | PT: «tendo-lhe o demônio arrancado os olhos da alma» |  | precedente: nenhum | confiança: média
+- v36-§12-11 | vocabulário | FR: «sainte vertu de pureté» | PT: «santa virtude da pureza» |  | precedente: nenhum | confiança: média
+- v36-§12-12 | nome próprio | FR: «à la ville de Panople, où il y avait un fourneau» | PT: «até a cidade de Panople, onde havia uma fornalha» | nome da cidade como no francês; sem precedente | precedente: nenhum | confiança: baixa
+- v36-§12-13 | vocabulário | FR: «fut brûlé à l’heure même[^3]» | PT: «foi queimado na mesma hora[^3]» |  | precedente: nenhum | confiança: média
+- v36-§12-14 | interjeição | FR: «Eh bien ! M.F., d’où lui vint ce châtiment si affreux ?» | PT: «Pois bem! meus irmãos, de onde lhe veio esse castigo tão horrível?» | «Eh bien !» → «Pois bem!» | precedente: Escolhas gerais | confiança: alta
+- v36-§12-15 | vocabulário | FR: «“ Ah ! mes Pères, je confesse bien que tout ne m’est arrivé que par ma faute» | PT: «“Ah! meus Padres, confesso bem que tudo só me aconteceu por minha culpa» | «mes Pères» → «meus Padres» (os dois monges) | precedente: v20, v26 (Padres do deserto) | confiança: média
+- v36-§12-16 | vocabulário | FR: «tout à coup, voilà le démon qui se saisit de lui» | PT: «de repente, eis o demônio que se apodera dele» | «voilà» → «eis» | precedente: nenhum | confiança: média
+- v36-§12-17 | interjeição | FR: «Hélas ! c’est que son cœur manquait d’humilité, il est vrai ; mais il était un hypocrite» | PT: «Ai! é que o seu coração carecia de humildade, é verdade; mas era um hipócrita» |  | precedente: Escolhas gerais | confiança: alta
+
+#### §13
+
+- v36-§13-01 | vocabulário | FR: «Hélas ! que de personnes qui font beaucoup de bonnes œuvres, et qui ne laissent pas d’être perdues» | PT: «Ai! quantas pessoas que fazem muitas boas obras, e que não deixam de estar perdidas» | «ne laissent pas d’être» → «não deixam de estar» | precedente: nenhum | confiança: média
+- v36-§13-02 | vocabulário | FR: «Un certain nombre feront bien des prières, fréquentent même souvent les sacrements» | PT: «Um certo número fará muitas orações, frequenta até muitas vezes os sacramentos» | o sujeito coletivo fica no singular em português; os verbos seguem o tempo do francês (futuro e presente) | precedente: nenhum | confiança: média
+- v36-§13-03 | vocabulário | FR: «finissent par se familiariser avec le bon Dieu et avec le péché» | PT: «acaba por familiarizar-se com o bom Deus e com o pecado» |  | precedente: nenhum | confiança: média
+- v36-§13-04 | vocabulário | FR: «faites-lui apercevoir qu’il a fait tort à quelqu’un» | PT: «fazei-lhe perceber que fez mal a alguém» | «faire tort à» → «fazer mal a» | precedente: nenhum | confiança: média
+- v36-§13-05 | vocabulário | FR: «de suite il se monte et ne peut plus vous voir» | PT: «logo se exalta e já não pode ver-vos» | «de suite» → «logo»; «se monter» → «exaltar-se»; «ver-vos» ênclise do infinitivo | precedente: nenhum | confiança: média
+- v36-§13-06 | vocabulário | FR: «La haine et la rancune s’ensuivent...» | PT: «O ódio e o rancor se seguem...» | «s’ensuivre» → «seguir-se» | precedente: nenhum | confiança: média
+- v36-§13-07 | vocabulário | FR: «comme si l’on était cause qu’il ait fait mal» | PT: «como se fôssemos a causa de ele ter feito mal» | «l’on» → «nós» (generalizante) | precedente: nenhum | confiança: média
+- v36-§13-08 | vocabulário | FR: «Si un habitant a quelque difficulté avec son pasteur» | PT: «Se um habitante tem alguma dificuldade com o seu pastor» | «habitant» → «habitante» | precedente: portugues/ (grep: «habitante» ocorre) | confiança: média
+- v36-§13-09 | vocabulário | FR: «D’où peut venir tout cela, M.F. ?» | PT: «De onde pode vir tudo isso, meus irmãos?» |  | precedente: nenhum | confiança: média
+- v36-§13-10 | vocabulário | FR: «elle vous parlera de Dieu comme un ange revêtu d’un corps humain» | PT: «falar-vos-á de Deus como um anjo revestido de um corpo humano» | «parlera» + pronome: mesóclise | precedente: nenhum | confiança: média
+- v36-§13-11 | vocabulário | FR: «qui ne se connaît pas, qui peut-être ne se connaîtra jamais et qui ne veut pas même qu’on la regarde comme telle» | PT: «que não se conhece, que talvez jamais se conhecerá e que nem quer que a olhem como tal» | pronomes depois de «não», «talvez» e «que»: proclíticos (atratores) | precedente: R-v27-03 | confiança: média
+- v36-§13-12 | como a edição dá | FR: «L’on en voit d’autres qui, sous prétexte qu’elles ont quelque apparence de vertu, si on se recommande à leurs prières pour obtenir quelques grâces ; dès qu’elles auront fait quelques prières» | PT: «Veem-se outras que, a pretexto de que têm alguma aparência de virtude, se alguém se recomenda às suas orações para obter algumas graças; logo que tiverem feito algumas orações» | anacoluto da edição («qui… si on se recommande… ; dès qu’elles auront fait»): mantido; «veem-se» com a grafia do projeto | precedente: como a edição dá (INSTRUCOES 6.6); portugues/ (grep: «veem») | confiança: média
+- v36-§13-13 | tratamento | FR: «Allez, pauvre aveugle, vous ne vous êtes jamais connue, vous n’êtes qu’une hypocrite.» | PT: «Vai, pobre cega, nunca te conheceste, não passas de uma hipócrita.» | «tu»: interpelação a UMA mulher, com marcas de singular («pauvre aveugle», «connue», «une hypocrite»); o trecho vai até o fim do §13 («une hypocrite») | precedente: lição 5 do ciclo | confiança: média
+- v36-§13-14 | vocabulário | FR: «(elle a peur de se montrer telle qu’elle est)» | PT: «(tem medo de mostrar-se tal como é)» | parêntese de 1883 sobre a oração inteira; mantido sobre ela | precedente: Escolhas gerais (seção 6.5) | confiança: média
+- v36-§13-15 | vocabulário | FR: «combien de temps» | PT: «por quanto tempo» | a frase fica sem verbo, como no francês | precedente: como a edição dá | confiança: média
+- v36-§13-16 | tratamento | FR: «Vous trompez le monde, et vous vous trompez vous-même» | PT: «Enganas o mundo, e te enganas a ti mesma» | «tu» (marca de singular: «vous-même», «une hypocrite»): fim do trecho | precedente: nenhum | confiança: média
+- v36-§13-17 | parêntese | FR: «(elle a peur de se montrer telle qu’elle est)» | PT: «(tem medo de mostrar-se tal como é)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §14
+
+- v36-§14-01 | nome próprio | FR: «saint Sérapion» | PT: «São Serapião» | «Sérapion» → «Serapião»; sem precedente | precedente: nenhum | confiança: baixa
+- v36-§14-02 | vocabulário | FR: «Voulez-vous savoir ce que c’est qu’une fausse vertu ? en voici un bel exemple.» | PT: «Quereis saber o que é uma falsa virtude? eis aqui um belo exemplo.» | a minúscula depois da interrogação é da edição | precedente: nenhum | confiança: média
+- v36-§14-03 | tratamento | FR: «“ Mon ami, je crois que vous feriez beaucoup mieux de rester dans votre solitude que de courir le désert. ”» | PT: «“Meu amigo, creio que farias muito melhor ficando na tua solidão do que correndo o deserto.”» | «mon ami» + marca de singular na fala seguinte («vous êtes un si grand pécheur»): «tu»; o trecho vai de «Mon ami, je crois» até «vous n’en avez point» | precedente: lição 5 do ciclo; v33 §12 | confiança: média
+- v36-§14-04 | tratamento | FR: «et maintenant, parce que je vous dis une parole pleine de charité, vous vous mettez en colère» | PT: «e agora, porque te digo uma palavra cheia de caridade, te pões em cólera» | «tu» | precedente: nenhum | confiança: média
+- v36-§14-05 | tratamento | FR: «Allez, mon ami, vous n’avez qu’une fausse vertu ou, plutôt, vous n’en avez point[^4]. ”» | PT: «Vai, meu amigo, não tens senão uma falsa virtude ou, antes, não tens nenhuma[^4].”» | «tu»; «plutôt» → «antes» entre vírgulas | precedente: nenhum | confiança: média
+- v36-§14-06 | interjeição | FR: «Hélas ! M.F., qu’il y en a qui sont de ce nombre !» | PT: «Ai! meus irmãos, quantos há que são desse número!» |  | precedente: Escolhas gerais | confiança: alta
+
+#### §15
+
+- v36-§15-01 | nome próprio | FR: «le roi Jéroboam envoya sa femme vers le prophète Ahias» | PT: «o rei Jeroboão enviou a sua mulher ao profeta Aías» | «Jéroboam» → «Jeroboão»; «Ahias» → «Aías»; sem precedente conferido | precedente: nenhum | confiança: baixa
+- v36-§15-02 | vocabulário | FR: «Écriture sainte[^5]» | PT: «Sagrada Escritura[^5]» | «Écriture sainte» → «Sagrada Escritura» | precedente: portugues/ (grep: «Sagrada Escritura» ocorre) | confiança: alta
+- v36-§15-03 | vocabulário | FR: «crainte que le peuple ne s’aperçût qu’il consultait» | PT: «com receio de que o povo percebesse que consultava» | «crainte que» → «com receio de que» | precedente: nenhum | confiança: média
+- v36-§15-04 | erro da edição | FR: «sans même qu’il la vit, il lui cria» | PT: «sem que ele sequer a visse, ele lhe gritou» | «vit» por «vît» (falta o circunflexo): lido pelo sentido | precedente: INSTRUCOES 6.7 | confiança: média
+- v36-§15-05 | tratamento | FR: «“ Femme de Jéroboam, pourquoi feignez-vous d’être une autre que vous n’êtes ?» | PT: «“Mulher de Jeroboão, por que fingis ser outra que não sois?» | o profeta fala a UMA mulher, mas o francês usa «vous» e não há «mon ami/mon frère»: fica «vós»; alternativa «tu» em G | precedente: nenhum | confiança: média
+- v36-§15-06 | erro da edição | FR: «écoutez-là» | PT: «escutai-a» | «là» por «la» (acento indevido): lido pelo sentido | precedente: INSTRUCOES 6.7 | confiança: média
+- v36-§15-07 | vocabulário | FR: «pas un n’échappa à la vengeance du Seigneur» | PT: «nenhum escapou à vingança do Senhor» | «pas un» → «nenhum» | precedente: nenhum | confiança: média
+
+#### §16
+
+- v36-§16-01 | vocabulário | FR: «mais encore leurs actions deviennent (pour elles) un sujet de condamnation» | PT: «mas ainda as suas ações se tornam (para elas) um motivo de condenação» | o parêntese cobre «pour elles» → «para elas»; a frase tem anacoluto na edição, mantido | precedente: como a edição dá (INSTRUCOES 6.6) | confiança: média
+- v36-§16-02 | vocabulário | FR: «Saint Marc rapporte[^6] que Jésus-Christ étant entré dans le temple, s’assit vis-à-vis du tronc où l’on jetait les aumônes pour les pauvres[^7]» | PT: «São Marcos relata[^6] que Jesus Cristo, tendo entrado no templo, sentou-se em frente ao cofre onde se lançavam as esmolas para os pobres[^7]» | «tronc» → «cofre» (o «cofre das ofertas» do Evangelho); «rapporte» → «relata» | precedente: portugues/ (grep: «cofre» ocorre em v16) | confiança: média
+- v36-§16-03 | vocabulário | FR: «n’y a mis que deux oboles» | PT: «não pôs nele senão dois óbolos» | «oboles» → «óbolos» (moeda); alternativa «moedinhas»; sem precedente | precedente: nenhum | confiança: baixa
+- v36-§16-04 | vocabulário | FR: «A en juger selon les apparences» | PT: «Julgando pelas aparências» |  | precedente: nenhum | confiança: média
+- v36-§16-05 | vocabulário | FR: «n’a donné qu’en vue de plaire à Dieu seul» | PT: «só deu com a vista de agradar só a Deus» | «qu’en vue de» → «com a vista de»; «Dieu seul» → «só a Deus» | precedente: nenhum | confiança: média
+- v36-§16-06 | vocabulário | FR: «que Dieu seul en soit le motif» | PT: «que só Deus seja o motivo delas» | «Dieu seul» → «só Deus»; «en» → «delas» | precedente: nenhum | confiança: média
+- v36-§16-07 | parêntese | FR: «(pour elles)» | PT: «(para elas)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §17
+
+- v36-§17-01 | vocabulário | FR: «nous sommes jaloux de cette forme d’orgueil» | PT: «somos ciosos dessa forma de orgulho» | «jaloux de» → «cioso de» (zeloso, apegado a): sentido de «apegados»; alternativa «ciumentos»; pergunta G | precedente: nenhum | confiança: baixa
+- v36-§17-02 | interjeição | FR: «O mon Dieu, quel aveuglement !» | PT: «Ó meu Deus, que cegueira!» | «O» → «Ó» | precedente: Escolhas gerais | confiança: alta
+- v36-§17-03 | tratamento | FR: «Ah ! maudit péché d’hypocrisie, que tu traînes d’âmes en enfer» | PT: «Ah! maldito pecado de hipocrisia, quantas almas arrastas ao inferno» | «tu»: o francês apostrofa o pecado com «tu» | precedente: Escolhas gerais | confiança: média
+- v36-§17-04 | vocabulário | FR: «l’on suit ses routines, ses habitudes, et l’on ne veut pas entendre raison ; on est aveugle, et l’on marche en aveugle» | PT: «segue-se a sua rotina, os seus hábitos, e não se quer ouvir a razão; é-se cego, e anda-se como cego» | «l’on/on» → «-se» (passiva pronominal) | precedente: nenhum | confiança: média
+- v36-§17-05 | vocabulário | FR: «Si un prêtre veut leur faire connaître leur état, ils ne vous écoutent pas» | PT: «Se um padre quer fazer-lhes conhecer o seu estado, não vos escutam» | «prêtre» → «padre» | precedente: v27 | confiança: alta
+- v36-§17-06 | vocabulário | FR: «Voilà, M.F., l’état le plus malheureux que l’on puisse imaginer» | PT: «Eis, meus irmãos, o estado mais infeliz que se possa imaginar» | «Voilà, M.F.,» → «Eis, meus irmãos,» | precedente: Escolhas gerais | confiança: alta
+
+#### §18
+
+- v36-§18-01 | vocabulário | FR: «II. Nous avons dit que la troisième condition» | PT: «II. Dissemos que a terceira condição» | a numeração romana «II.» fica | precedente: nenhum | confiança: média
+- v36-§18-02 | vocabulário | FR: «Il ne faut donc pas se contenter de faire le bien pendant quelque temps» | PT: «Não devemos, pois, contentar-nos em fazer o bem durante algum tempo» | «il ne faut pas» é proibição → «não devemos» (e não «não é preciso»); a forma «não se deve contentar-se» seria impossível; pergunta G | precedente: lição 8 do ciclo; R-v28-03 | confiança: média
+- v36-§18-03 | vocabulário | FR: «non, M.F., non, il faut continuer jusqu’à la mort» | PT: «não, meus irmãos, não, é preciso continuar até a morte» | «il faut» afirmativo → «é preciso» | precedente: nenhum | confiança: média
+- v36-§18-04 | vocabulário | FR: «“ Il faut, nous dit-il, que ni les richesses» | PT: «“É preciso, nos diz ele, que nem as riquezas» |  | precedente: nenhum | confiança: média
+- v36-§18-05 | vocabulário | FR: «persévérantes jusqu’à la mort[^8]. ”» | PT: «perseverantes até a morte[^8].”» |  | precedente: nenhum | confiança: média
+
+#### §19
+
+- v36-§19-01 | vocabulário | FR: «dans l’Apocalypse et dans la personne d’un évêque» | PT: «no Apocalipse e na pessoa de um bispo» |  | precedente: nenhum | confiança: média
+- v36-§19-02 | tratamento | FR: «vous vous êtes relâché, vous avez quitté votre première ferveur» | PT: «relaxastes-vos, deixastes o vosso primeiro fervor» | Deus ao bispo: o francês usa «vous», sem «mon ami»: «vós»; a ênclise de «relaxastes-vos» vem depois de um adjunto anteposto longo | precedente: INSTRUCOES 6.4 (Ficam); R-v28-04 | confiança: média
+- v36-§19-03 | vocabulário | FR: «sinon je vais vous rejeter et vous punir[^9]. ”» | PT: «senão vou rejeitar-vos e punir-vos[^9].”» |  | precedente: nenhum | confiança: média
+- v36-§19-04 | vocabulário | FR: «parce qu’il s’était un petit peu relâché» | PT: «porque se tinha relaxado um pouquinho» | «un petit peu» → «um pouquinho» | precedente: nenhum | confiança: média
+- v36-§19-05 | vocabulário | FR: «quelle lâcheté et quelle indifférence» | PT: «que frouxidão e que indiferença» | «lâcheté» → «frouxidão» | precedente: nenhum | confiança: média
+- v36-§19-06 | como a edição dá | FR: «N’est-ce pas que vous avez promis de ne plus retourner avec ces personnes qui vous ont porté au mal, et qu’à la première occasion, vous les avez reçues.» | PT: «Não é verdade que prometestes não voltar mais com essas pessoas que vos levaram ao mal, e que, na primeira ocasião, as recebestes.» | a edição fecha com ponto uma pergunta; mantido | precedente: como a edição dá (INSTRUCOES 6.6) | confiança: média
+- v36-§19-07 | como a edição dá | FR: «Pourquoi cela, M.F., sinon parce que vous n’avez qu’une fausse religion» | PT: «Por que isso, meus irmãos, senão porque não tendes senão uma falsa religião» | pergunta fechada com ponto na edição; mantido | precedente: como a edição dá (INSTRUCOES 6.6) | confiança: média
+- v36-§19-08 | tratamento | FR: «Allez, mon ami, vous n’êtes qu’un inconstant. Allez, mon frère, vous n’avez qu’une fausse dévotion» | PT: «Vai, meu amigo, não passas de um inconstante. Vai, meu irmão, não tens senão uma falsa devoção» | «tu» (marca: «un inconstant»); o trecho vai até «dans votre cœur ; mais bien le monde et le démon»; volta «vós» em «Hélas ! M.F.» | precedente: lição 5 do ciclo; v33 §12 | confiança: média
+- v36-§19-09 | tratamento | FR: «le bon Dieu n’a pas la première place dans votre cœur ; mais bien le monde et le démon» | PT: «o bom Deus não tem o primeiro lugar no teu coração; mas sim o mundo e o demônio» | «tu» (fim do trecho) | precedente: nenhum | confiança: média
+- v36-§19-10 | interjeição | FR: «Hélas ! M.F., combien (de personnes) qui» | PT: «Ai! meus irmãos, quantas (pessoas) que» | o parêntese cobre «de personnes» → «pessoas» | precedente: Escolhas gerais (seção 6.5) | confiança: média
+- v36-§19-11 | vocabulário | FR: «le démon était bien fâché de vous avoir perdu» | PT: «o demônio estava muito contrariado por vos ter perdido» | «fâché» (zangado, despeitado), falso amigo de «fachado»: → «contrariado» | precedente: lição 9 do ciclo | confiança: média
+- v36-§19-12 | vocabulário | FR: «la raison de ce malheur est que» | PT: «a razão dessa desgraça é que» | «malheur» → «desgraça» | precedente: nenhum | confiança: média
+- v36-§19-13 | interjeição | FR: «Hélas ! que d’apostats» | PT: «Ai! quantos apóstatas» |  | precedente: Escolhas gerais | confiança: alta
+- v36-§19-14 | parêntese | FR: «(de personnes)» | PT: «(pessoas)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §20
+
+- v36-§20-01 | como a edição dá | FR: «Une personne qui a une véritable vertu, rien n’est capable de la faire changer» | PT: «Uma pessoa que tem uma verdadeira virtude, nada é capaz de fazê-la mudar» | anacoluto da edição (sujeito deslocado): mantido com a vírgula do francês | precedente: como a edição dá (INSTRUCOES 6.6) | confiança: média
+- v36-§20-02 | vocabulário | FR: «comme un rocher au milieu de la mer et battu par la tempête» | PT: «como um rochedo no meio do mar e batido pela tempestade» |  | precedente: nenhum | confiança: média
+- v36-§20-03 | vocabulário | FR: «Qu’on vous méprise, que l’on vous calomnie» | PT: «Que vos desprezem, que vos caluniem» |  | precedente: nenhum | confiança: média
+- v36-§20-04 | vocabulário | FR: «vous ne laissez pas de leur faire du bien» | PT: «não deixais de lhes fazer bem» | «ne pas laisser de» → «não deixar de» | precedente: nenhum | confiança: média
+- v36-§20-05 | vocabulário | FR: «jaloux de l’estime que l’on avait de ce (jeune homme)» | PT: «com ciúme da estima que se tinha desse (jovem)» | «jaloux» → família de «ciúme» (como «jalousie» → «ciúme» no §8 e no fim do §20); o parêntese cobre «jeune homme» → «jovem» | precedente: Escolhas gerais (seção 6.5) | confiança: média
+- v36-§20-06 | vocabulário | FR: «une belle tabatière en or» | PT: «uma bela tabaqueira de ouro» | «tabatière» → «tabaqueira»; sem precedente | precedente: nenhum | confiança: baixa
+- v36-§20-07 | vocabulário | FR: «le (jaloux) la prit de la poche de son voisin» | PT: «o (ciumento) a tirou do bolso do seu vizinho» | o parêntese cobre «jaloux» → «ciumento»; «poche» → «bolso» | precedente: nenhum | confiança: média
+- v36-§20-08 | vocabulário | FR: «dans la (poche) du jeune homme qui était un (modèle) de sagesse» | PT: «no (bolso) do jovem que era um (modelo) de sabedoria» | dois parênteses; «sagesse» → «sabedoria» (alternativa «sensatez») | precedente: nenhum | confiança: média
+- v36-§20-09 | vocabulário | FR: «crier au voleur» | PT: «gritar ao ladrão» |  | precedente: nenhum | confiança: média
+- v36-§20-10 | vocabulário | FR: «Ce jeune (homme) ne pouvait pas se défendre, vu qu’on l’avait trouvée dans sa poche» | PT: «Esse jovem (homem) não podia defender-se, visto que a tinham achado no seu bolso» | o parêntese cobre só «homme» → «homem» (o «jeune» é a palavra impressa sem parêntese); pergunta G | precedente: Escolhas gerais (seção 6.5) | confiança: baixa
+- v36-§20-11 | vocabulário | FR: «comme venant de la main (de Dieu)» | PT: «como vindo da mão (de Deus)» | o parêntese cobre «de Dieu» → «de Deus» | precedente: nenhum | confiança: média
+- v36-§20-12 | pontuação | FR: «celui qui avait été cause de tout cela, étant tombé malade, confessa devant tous ceux qui étaient présents, que c’était lui-même» | PT: «aquele que fora a causa de tudo isso, tendo adoecido, confessou diante de todos os que estavam presentes que fora ele mesmo» | a vírgula antes de «que» integrante sai | precedente: INSTRUCOES 6.4 (Saem) | confiança: média
+- v36-§20-13 | vocabulário | FR: «par jalousie» | PT: «por ciúme» |  | precedente: nenhum | confiança: média
+- v36-§20-14 | parêntese | FR: «(jeune homme)» | PT: «(jovem)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v36-§20-15 | parêntese | FR: «(avec)» | PT: «(com)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v36-§20-16 | parêntese | FR: «(jaloux)» | PT: «(ciumento)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v36-§20-17 | parêntese | FR: «(poche)» | PT: «(bolso)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v36-§20-18 | parêntese | FR: «(modèle)» | PT: «(modelo)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v36-§20-19 | parêntese | FR: «(homme)» | PT: «(homem)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v36-§20-20 | parêntese | FR: «(de Dieu)» | PT: «(de Deus)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §21
+
+- v36-§21-01 | interjeição | FR: «Eh bien ! M.F., voilà une religion qui est une véritable religion» | PT: «Pois bem! meus irmãos, eis uma religião que é uma verdadeira religião» |  | precedente: Escolhas gerais | confiança: alta
+- v36-§21-02 | vocabulário | FR: «et peut-être même aller en justice...» | PT: «e talvez até ir à justiça...» |  | precedente: nenhum | confiança: média
+- v36-§21-03 | vocabulário | FR: «On se déchaîne contre la religion» | PT: «Desencadeia-se contra a religião» | «se déchaîner contre» → «desencadear-se contra» | precedente: R-v28-04 | confiança: média
+- v36-§21-04 | vocabulário | FR: «Pourquoi cette conduite, M.F. ? sinon que nous n’avons qu’une religion de caprice» | PT: «Por que essa conduta, meus irmãos? senão que não temos senão uma religião de capricho» |  | precedente: nenhum | confiança: média
+- v36-§21-05 | vocabulário | FR: «et, si nous disions mieux, parce que» | PT: «e, se disséssemos melhor, porque» | «si nous disions mieux» → «se disséssemos melhor»; mesma escolha do v35 | precedente: nenhum | confiança: média
+- v36-§21-06 | vocabulário | FR: «qui ne servons le bon Dieu que lorsque tout va selon nos caprices» | PT: «que só servimos ao bom Deus quando tudo vai segundo os nossos caprichos» |  | precedente: nenhum | confiança: média
+- v36-§21-07 | vocabulário | FR: «qu’un seul coup de vent chaud brûle» | PT: «que um só golpe de vento quente queima» | «seul» antes do nome → «só» | precedente: lição 9 do ciclo | confiança: média
+
+#### §22
+
+- v36-§22-01 | vocabulário | FR: «aussi fervents dans les croix et le mépris» | PT: «tão fervorosos nas cruzes e no desprezo» |  | precedente: nenhum | confiança: média
+- v36-§22-02 | vocabulário | FR: «la rage des tyrans» | PT: «a raiva dos tiranos» |  | precedente: nenhum | confiança: média
+
+#### §23
+
+- v36-§23-01 | nome próprio | FR: «le saint homme Job» | PT: «o santo homem Jó» | «Job» → «Jó» | precedente: v28, v14 | confiança: média
+- v36-§23-02 | tratamento | FR: «“ D’où viens-tu ? ”» | PT: «“De onde vens?”» | o Senhor a Satanás: o francês usa «tu» | precedente: Escolhas gerais | confiança: média
+- v36-§23-03 | vocabulário | FR: «mon bon homme Job» | PT: «o meu bom homem Jó» | «mon bon homme» (bom servo) mantido literal; alternativa «o meu bom servo»; pergunta G | precedente: nenhum | confiança: baixa
+- v36-§23-04 | vocabulário | FR: «Je te donne tout pouvoir sur lui, sinon de lui ôter la vie.» | PT: «Dou-te todo o poder sobre ele, exceto o de lhe tirar a vida.» | «sinon de» → «exceto o de» | precedente: nenhum | confiança: média
+- v36-§23-05 | vocabulário | FR: «le démon (s’y prit) pour l’éprouver» | PT: «o demônio (procedeu) para prová-lo» | o parêntese cobre «s’y prit» → «procedeu» | precedente: nenhum | confiança: média
+- v36-§23-06 | vocabulário | FR: «d’ennuis, de disgrâces et de malheurs» | PT: «de aflições, de reveses e de infortúnios» | «malheur» → «desgraça» nos outros pontos; aqui, com a enumeração, «infortúnios» para não repetir | precedente: nenhum | confiança: média
+- v36-§23-07 | vocabulário | FR: «j’ai pu seul m’échapper» | PT: «só eu pude escapar» | «seul» depois de «pu» (advérbio solto) → «só eu» | precedente: nenhum | confiança: média
+- v36-§23-08 | vocabulário | FR: «la fuite m’a dérobé seul au carnage» | PT: «a fuga me livrou sozinho do massacre» | «seul» → «sozinho» (predicativo do «me») | precedente: nenhum | confiança: média
+- v36-§23-09 | vocabulário | FR: «il n’est pas douteux que son âme fut émue» | PT: «não há dúvida de que a sua alma se comoveu» | o subjuntivo do francês passa a indicativo depois de «não há dúvida de que» | precedente: nenhum | confiança: média
+- v36-§23-10 | vocabulário | FR: «le démon qui (était) dans l’espérance» | PT: «o demônio que (estava) na esperança» | o parêntese cobre o verbo «était» → «estava» | precedente: nenhum | confiança: média
+- v36-§23-11 | vocabulário | FR: «dans un seul instant» | PT: «num só instante» | «seul» antes do nome → «só» | precedente: lição 9 do ciclo | confiança: média
+- v36-§23-12 | vocabulário | FR: «Dans un seul jour» | PT: «Num só dia» |  | precedente: lição 9 do ciclo | confiança: média
+- v36-§23-13 | vocabulário | FR: «L’Écriture sainte nous (dit)» | PT: «A Sagrada Escritura nos (diz)» | o parêntese cobre «dit» → «diz» | precedente: nenhum | confiança: média
+- v36-§23-14 | vocabulário | FR: «que son saint nom soit béni en toutes choses[^10] ! ”» | PT: «que o seu santo nome seja bendito em todas as coisas[^10]!”» | o espaço antes de «!» não passa; a chamada fica antes do sinal | precedente: nenhum | confiança: média
+- v36-§23-15 | parêntese | FR: «(s’y prit)» | PT: «(procedeu)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v36-§23-16 | parêntese | FR: «(était)» | PT: «(estava)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v36-§23-17 | parêntese | FR: «(dit)» | PT: «(diz)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §24
+
+- v36-§24-01 | vocabulário | FR: «Que pensez-vous, M.F., de cet exemple ?» | PT: «Que pensais, meus irmãos, deste exemplo?» |  | precedente: nenhum | confiança: média
+- v36-§24-02 | nome próprio | FR: «saint Eustache» | PT: «Santo Eustáquio» | «Eustache» → «Eustáquio»; sem precedente | precedente: nenhum | confiança: baixa
+
+#### §25
+
+- v36-§25-01 | interjeição | FR: «Hélas ! M.F., qu’il y aurait peu de chrétiens» | PT: «Ai! meus irmãos, como haveria poucos cristãos» |  | precedente: Escolhas gerais | confiança: alta
+
+#### §26
+
+- v36-§26-01 | vocabulário | FR: «Il faut (bien) prendre garde de ne pas nous relâcher» | PT: «É preciso (bem) tomar cuidado de não nos relaxarmos» | o parêntese cobre «bien» → «bem» | precedente: nenhum | confiança: média
+- v36-§26-02 | vocabulário | FR: «C’est ce que je vous souhaite...» | PT: «É o que vos desejo...» | conclusão como em v33–v35 | precedente: v33 §21; v34 | confiança: alta
+- v36-§26-03 | parêntese | FR: «(bien)» | PT: «(bem)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### Notas
+
+- v36-not-01 | nota | FR: «MATTH. XXIII, 27-28.» | PT: «Mt 23,27-28.» | abreviatura brasileira | precedente: seção 6.8 | confiança: alta
+- v36-not-02 | nota | FR: «MATTH. IV, 1.» | PT: «Mt 4,1.» | a referência fica como a edição dá (não conferida contra o texto bíblico; pergunta G) | precedente: seção 6.8 | confiança: média
+- v36-not-03 | nota | FR: «Tiré des Pères du désert.» | PT: «Tirado dos Padres do deserto.» | nota de 1883 | precedente: v20, v26 (Padres do deserto) | confiança: média
+- v36-not-04 | nota | FR: «Vie des Pères du désert, t.II, p.417.» | PT: «Vie des Pères du désert, t.II, p.417.» | título de obra fica no original, como nos precedentes | precedente: portugues/ (grep: «Vie des Pères du désert. T. V p. 208.») | confiança: alta
+- v36-not-05 | nota | FR: «III REG. XIV.» | PT: «3Rs 14.» | «III REG.» → «3Rs», como nos precedentes (v14 e v24: «3Rs 17,1») | precedente: portugues/ (grep: «3Rs» ocorre) | confiança: média
+- v36-not-06 | nota | FR: «MARC. XII, 41-44.» | PT: «Mc 12,41-44.» | abreviatura brasileira | precedente: seção 6.8 | confiança: alta
+- v36-not-07 | nota | FR: «L’argent mis dans le tronc était destiné à l’entretien du Temple, plutôt qu’au soulagement des pauvres.» | PT: «O dinheiro posto no cofre era destinado mais à manutenção do Templo do que ao socorro dos pobres.» | «plutôt que» → «mais… do que» | precedente: nenhum | confiança: média
+- v36-not-08 | nota | FR: «ROM. VIII, 38.» | PT: «Rm 8,38.» | abreviatura brasileira | precedente: seção 6.8 | confiança: alta
+- v36-not-09 | nota | FR: «APOC. II, 1-5.» | PT: «Ap 2,1-5.» | abreviatura brasileira | precedente: seção 6.8 | confiança: alta
+- v36-not-10 | nota | FR: «JOB, I.» | PT: «Jó 1.» | «JOB, I.» → «Jó 1.» | precedente: seção 6.8 | confiança: alta
+- v36-not-11 | referência | FR: «MATTH. XXIII, 27-28.» | PT: «Mt 23,27-28.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v36-not-12 | referência | FR: «MATTH. IV, 1.» | PT: «Mt 4,1.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v36-not-13 | nota | FR: «Tiré des Pères du désert.» | PT: «Tirado dos Padres do deserto.» | nota traduzida inteira; títulos de livros e nomes de autores ficam como estão (seção 6.8) | precedente: seção 6.8 das instruções | confiança: média
+- v36-not-14 | referência | FR: «Vie des Pères du désert, t.II, p.417.» | PT: «Vie des Pères du désert, t.II, p.417.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v36-not-15 | referência | FR: «III REG. XIV.» | PT: «3Rs 14.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v36-not-16 | referência | FR: «MARC. XII, 41-44.» | PT: «Mc 12,41-44.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v36-not-17 | nota | FR: «L’argent mis dans le tronc était destiné à l’entretien du Temple, plutôt qu’au soulagement des pauvres.» | PT: «O dinheiro posto no cofre era destinado mais à manutenção do Templo do que ao socorro dos pobres.» | nota traduzida inteira; títulos de livros e nomes de autores ficam como estão (seção 6.8) | precedente: seção 6.8 das instruções | confiança: média
+- v36-not-18 | referência | FR: «ROM. VIII, 38.» | PT: «Rm 8,38.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v36-not-19 | referência | FR: «APOC. II, 1-5.» | PT: «Ap 2,1-5.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v36-not-20 | referência | FR: «JOB, I.» | PT: «Jó 1.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+
+#### Varredura de colocação pronominal (R-v27-03)
+
+Varri o rascunho atrás de pronome átono enclítico a verbo finito, olhando as três palavras antes (depois da última pausa) para achar atrator («não», «que», «se», «quando», «já», «nunca», «só», «como», «onde» e afins). Cada caso:
+
+- v36-var-01 | sintaxe | PT: «afastarem-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-02 | sintaxe | PT: «adorá-lo» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-03 | sintaxe | PT: «pode-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-04 | sintaxe | PT: «pode-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-05 | sintaxe | PT: «fazêmo-lo» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-06 | sintaxe | PT: «guarda-te» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-07 | sintaxe | PT: «dizia-lhes» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-08 | sintaxe | PT: «Suplico-vos» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-09 | sintaxe | PT: «disse-lhe» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-10 | sintaxe | PT: «recebeu-a» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-11 | sintaxe | PT: «sentiu-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-12 | sintaxe | PT: «deteve-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-13 | sintaxe | PT: «Aproximou-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-14 | sintaxe | PT: «agarra-o» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-15 | sintaxe | PT: «arrasta-o» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-16 | sintaxe | PT: «Deixou-o» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-17 | sintaxe | PT: «disse-lhes» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-18 | sintaxe | PT: «Peço-vos» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-19 | sintaxe | PT: «leva-o» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-20 | sintaxe | PT: «Lançou-o» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-21 | sintaxe | PT: «fazei-lhe» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-22 | sintaxe | PT: «fazei-lhe» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-23 | sintaxe | PT: «Veem-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-24 | sintaxe | PT: «sentou-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-25 | sintaxe | PT: «segue-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-26 | sintaxe | PT: «anda-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-27 | sintaxe | PT: «disse-lhe» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-28 | sintaxe | PT: «relaxastes-vos» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-29 | sintaxe | PT: «Dizei-me» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-30 | sintaxe | PT: «Dizei-me» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-31 | sintaxe | PT: «Conta-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-32 | sintaxe | PT: «pede-lhe» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-33 | sintaxe | PT: «Dizei-me» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-34 | sintaxe | PT: «Desencadeia-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-35 | sintaxe | PT: «zomba-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-36 | sintaxe | PT: «despreza-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-37 | sintaxe | PT: «fala-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-38 | sintaxe | PT: «procura-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-39 | sintaxe | PT: «ajunta-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-40 | sintaxe | PT: «repete-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-41 | sintaxe | PT: «Dou-te» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-42 | sintaxe | PT: «suscitou-lhe» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-43 | sintaxe | PT: «disse-lhe» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-44 | sintaxe | PT: «disse-lhe» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-45 | sintaxe | PT: «torna-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-46 | sintaxe | PT: «prostra-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-47 | sintaxe | PT: «queixa-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v36-var-48 | sintaxe | PT: «atacou-o» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+
+
+### C. Segunda leitura
+
+Reli os 26 parágrafos e as notas ao lado do francês, frase por frase, depois de escrito o rascunho. Foi feita 1 correção na segunda leitura; o «antes» está copiado abaixo. Mudanças feitas na segunda leitura (cada «antes» é o texto do rascunho antes da mudança, e consta da especificação):
+
+- v36-C-01 | paragrafo 1: «como se todos devêsseis aproveitá-la» passou a «como se todos vós devêsseis tirar proveito disso» («todos» sozinho com «devêsseis» e «aproveitá-la» (a instrução) deixava o sujeito ambíguo; o francês «tous en profiter» é «todos vós tirardes proveito disso»).
+
+### D. Medida e avisos
+
+Saída de `medir-rascunho v36`:
+
+```
+== v36: 26 parágrafos; erros 0; avisos 1
+AVISO nota 4 1893: francês — palavras francesas na tradução: des
+```
+
+O único aviso é o da nota 4, examinado em `exames`. Conferi a contagem de frases de cada parágrafo ao lado do francês; nenhuma frase foi omitida nem acrescentada. Nos parágrafos §1 e §12 duas perguntas da edição terminam em ponto; mantive os pontos, como a edição dá.
+
+### E. Precedentes conferidos
+
+Greps feitos em `portugues/` e em `oficina/rascunhos/`:
+
+- «habitante» (v05, v11, v27, v28), «Sagrada Escritura» (v11, v12, v14, v17), «3Rs» (v10, v11, v14, v24), «Mc» e «Ap» (v12, v14, v18, v19, v21), «Padres do deserto» (v20, v26), «cofre» (v16), «veem» (grafia sem circunflexo) e «Vie des Pères du désert. T. V p. 208.» (título mantido): ocorrem.
+- NÃO achei precedente para: «Serapião», «Eustáquio», «Palêmon», «Pacômio», «Jeroboão», «Aías», «tabaqueira», «óbolo», «Panople», «ceifeiros», «debulhadores», «serões» (no sentido de «veillées»). Ficam registrados como sem precedente.
+- Escolhas gerais usadas sem grep específico: «Hélas» → «Ai», «M.F.» → «meus irmãos», «Voilà» → «Eis», «Eh bien» → «Pois bem»; grep específico não feito.
+
+### F. Rascunho da entrada do diário oficial
+
+**v36 — 7º domingo depois de Pentecostes, sobre a falsa e a verdadeira Virtude (tomo 2, ordem 14).** Tradução do francês, com epígrafe de Mateus 7,16 (latim idêntico), em 26 parágrafos e 10 notas (9 de 1893, 1 de 1883). Escolhas: «penchant» → «inclinação»; «seul» antes do nome → «só»; «fâché» → «contrariado» (falso amigo); o «tu» só nos trechos em que o pregador interpela UM interlocutor com marca de singular («mon ami», «mon frère», «ma mère») e nas palavras do Senhor a Satanás e ao pecado, onde o francês já usa «tu»; os demais discursos de personagens ficam em «vós», como o francês.
+
+### G. Perguntas ao revisor
+
+- v36-G-01 | §7 etc.: os trechos em «tu» (a mãe do §7; «mon ami» do §8, §9, §10, §14, §19; «mon frère» do §12 e do §19; a mulher do §13) seguem a regra da marca de singular. Confirma os limites de cada trecho (os começos e fins estão no log)?
+- v36-G-02 | §15 (o profeta à mulher de Jeroboão) e §12 (o demônio disfarçado ao solitário): o francês usa «vous» a UMA pessoa, sem «mon ami/mon frère»; deixei «vós». Alternativa: «tu». Qual é a regra para a fala de personagens a uma só pessoa?
+- v36-G-03 | §7: «mais aux libertins» → «mas dos libertinos» (elas serão desconhecidas «dos libertinos», isto é, só os libertinos não as conhecem?). O francês é obscuro; mantive o sentido literal.
+- v36-G-04 | §17: «jaloux de cette forme d’orgueil» → «ciosos dessa forma de orgulho» (alternativa «ciumentos»).
+- v36-G-05 | §18: «Il ne faut donc pas se contenter» → «Não devemos, pois, contentar-nos» (proibição, lição 8; a forma «não se deve contentar-se» seria impossível). Alternativa: «Não basta, pois, contentar-se».
+- v36-G-06 | §20: «Ce jeune (homme)» → «Esse jovem (homem)»: o parêntese do francês cobre só «homme»; mantive o parêntese só no «homem».
+- v36-G-07 | §20: «jaloux/jalousie» → família de «ciúme» («o (ciumento)», «por ciúme»), deixando «inveja» para «envie» do §8.
+- v36-G-08 | §16: «oboles» → «óbolos» (alternativa «moedinhas»).
+- v36-G-09 | §23: «mon bon homme Job» → «o meu bom homem Jó» (alternativa «o meu bom servo Jó»).
+- v36-G-10 | nota 2: «MATTH. IV, 1.» fica como a edição dá; a citação («ne jamais faire nos actions… pour être loué des hommes») parece ser de Mateus 6,1, mas não conferi contra um texto bíblico e não alterei a nota.
+- v36-G-11 | nota 5: «III REG. XIV.» → «3Rs 14.» pelo precedente («3Rs 17,1»); a numeração de hoje seria «1Rs 14», não conferida.
+- v36-G-12 | §13: o sujeito coletivo («Um certo número») ficou no singular em português («fará… frequenta… conserva… acaba»), enquanto o francês passa do futuro ao presente no plural; alternativa: plural.
+- v36-G-13 | §1 e §12: duas perguntas da edição terminam em ponto e sem «?»; mantidas como a edição dá.
+
+### H. Entrega
+- Medida: v36: 26 parágrafos; erros 0; avisos 1.
+- Especificação: v36: especificação com 0 problema(s).
+- Diário: v36: diário com 0 citação(ões) que não estão nos textos.
+- Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 605 # fail 0 
+- Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
+- Lote v29 a v38: este sermão está entregue; os seguintes seguem sem interrupção.
