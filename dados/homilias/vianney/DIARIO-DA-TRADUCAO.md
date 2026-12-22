@@ -3023,3 +3023,69 @@ desgraçada dos que escondem os pecados e a misericórdia que os suporta
 - **Avisos.** Cinco de frases (§6, §10, §11, §13, §15), pelos «Ai,»
   juntados à frase seguinte; dois de razão de palavras (§8, §12). Nenhuma
   frase omitida.
+
+## v45 — Décimo segundo domingo depois de Pentecostes, «Sobre o primeiro Mandamento de Deus»
+
+Tarefa 2-13, 22/12/2026. Conferência: `revisao-traducao/v45.json`. Do lote
+de dez (v39 a v48) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo
+tradutor (`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo
+revisor e revisão em `oficina/revisaoopus.md`. Cerca de 7.100 palavras em 25
+parágrafos e 45 notas (43 de 1893, 1 de 1883, 1 do projeto). O §1 anuncia a
+tese: a nossa felicidade está ligada à fidelidade aos mandamentos. Quatro
+partes: I. os que os guardaram foram felizes (§2–§11); II. Deus os dá para
+a nossa felicidade (§12–§20); III. a paz da alma (§21–§22); IV. a desgraça
+dos que não os guardam (§23–§25).
+
+- **Cabeçalho e epígrafe.** Duas linhas: «DÉCIMO SEGUNDO DOMINGO DEPOIS
+  DE PENTECOSTES» e «Sobre o primeiro Mandamento de Deus», com a maiúscula
+  da edição. O latim fica idêntico; «Amareis o Senhor vosso Deus de todo o
+  vosso coração e com todas as vossas forças.»; «(Deut., VI, 5.)» → «(Dt
+  6,5)».
+- **Tratamento.** «Vós» aos fiéis. «Tu» nas falas a uma só pessoa: o Senhor
+  ao profeta (§7, «tu multiplicarás a sua farinha»), o oficial ao menino de
+  dez anos (§10, «Meu filho, és muito jovem»), Jesus Cristo ao discípulo
+  amado (§20, «Sê-me fiel até o fim, e eu te darei a coroa»), o Senhor a
+  Adão (§23, «Porque violaste as minhas leis, a terra, por tua causa, será
+  maldita») e o «mon ami» do §22 («És infeliz, meu amigo, por que queres
+  ficar nesse estado?»). Jesus ao jovem rico, no §20, também em «tu» («Se
+  queres ter a vida eterna, guarda os meus mandamentos»), por correção do
+  próprio tradutor na segunda leitura. Jesus aos ouvintes, no §5, «vós»
+  («Considerai, disse-lhes ele, os lírios dos campos»).
+- **Parênteses de 1883.** Os vinte e nove, cada um em volta da palavra
+  portuguesa correspondente: «(Será) porque há alguns» (§6), «Ó meu Deus,
+  (como os) que vos servem são felizes» (§19), «o (nome de) João» (§19).
+  No §17 a edição fecha um parêntese sem o abrir («mais de)[^24] um ano»):
+  o sinal fica como está impresso, e a nota 24, do projeto, diz isso.
+- **O que ficou como a edição dá.** O parêntese do §17; os três pontos do
+  §23 («Vede ainda Saul...»); na nota 45, «Gn 4,40-12.», como 1893 imprime,
+  embora o sentido peça «10-12» (Gn 4 não tem quarenta versículos).
+- **Erros da edição lidos pelo sentido.** «Moise» sem acento (§3) →
+  «Moisés».
+- **Vocabulário.** «se faire un devoir de» → «ter por dever» (§2, §7;
+  R-v45-02, R-v45-03, R-v45-08); «nous engage fort à» → «nos exorta muito
+  a» (§5); «le voici» → «ei-lo» (§9); «brasier» → «braseiro» (§9);
+  «veuille bien nous permettre» → «se digne permitir-nos» (§12); «n’a rien
+  que de doux et de consolant» → «só tem o que é doce e consolador» (§12,
+  §14); «maîtres et maîtresses» da casa → «patrões e patroas» (§15,
+  R-v45-20), como no v07; «plutôt que de violer» → «em vez de violar» (§24);
+  «sainte Reine» → «Santa Regina» (nota 19); «avoir beau» → «por mais que»
+  (§20); «crapule» → «crápula» (§18).
+- **Notas.** As quarenta e três de 1893: as referências bíblicas no padrão
+  brasileiro, com a numeração da Vulgata («Sl 118,14», «2Rs 13,28», «3Rs
+  10»); o latim de Santo Agostinho na nota 12, letra por letra, com a
+  tradução que 1893 dá entre parênteses e o título da obra como está
+  («Confessions», G-06, seção 6.8); «Vie des Pères du désert, t. I, p.
+  21.» na nota 18, em que «t. Ier» vira «t. I»; a nota 16, em prosa,
+  traduzida («Dn 14,33»). A de 1883, a nota 33 do Venerável: «São Jerônimo.
+  – Pergunta que lhe faz uma dama romana, se seria salva.» (R-v45-19). As
+  referências não foram conferidas contra um texto bíblico.
+- **Segunda leitura e revisão.** Uma mudança do tradutor na segunda
+  leitura (§20, «Se queres ter a vida eterna»); vinte correções do revisor,
+  todas na conferência (21 mudanças, 27 dúvidas): as acima, «me direz-vous»
+  → «dir-me-eis» (§6), «da maneira como ele mesmo nos amou» (§1), «o único
+  que pode contentá-lo» (§5), «contam para tudo com o seu trabalho» (§6),
+  «preferir… a faltar a eles» (§9) e o imperativo afirmativo «preocupai-vos
+  somente em perseverar» (§20).
+- **Avisos.** Um de frases (§23); dois de palavra francesa, nas notas 12 e
+  18, que são títulos de obra. Nenhuma frase omitida.
