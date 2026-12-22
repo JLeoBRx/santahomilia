@@ -22,54 +22,10 @@ seção 9).
 | Ciclo | Sermão | Situação |
 |---|---|---|
 | 1 | v27 | aprovado na revisão 2 e fechado (2026-12-21): `portugues/v27.txt`, `revisao-traducao/v27.json`, entrada no diário oficial; aprovado pelo responsável em 2026-12-21 |
-| 2 | v28 | autorizado pelo responsável em 2026-12-21 («Aprovar e seguir v28»); entregue em 2026-12-22; revisão 1: DEVOLVIDO, com o tradutor; a resposta vem antes do lote do ciclo 3 |
-| 3 | v29 a v38 (lote de 10) | autorizado pelo responsável em 2026-12-22; com o tradutor, depois da resposta à revisão 1 do v28 |
+| 2 | v28 | aprovado na revisão 2 e fechado (2026-12-22): `portugues/v28.txt`, `revisao-traducao/v28.json`, entrada no diário oficial; aguarda a avaliação do responsável |
+| 3 | v29 a v38 (lote de 10) | autorizado pelo responsável em 2026-12-22; com o tradutor, a começar pelo v29 |
 
 ## Próxima tarefa
-
-### Ciclo 2 — v28, «Para o dia da Ascensão»
-
-**Autorizado pelo responsável em 2026-12-21 («Aprovar e seguir v28»).**
-
-- **Sermão:** tomo 2, ordem 6. Cerca de 6.500 palavras, 19 parágrafos e 1
-  nota (de 1883, do próprio Vianney).
-- **Tarefa no registro editorial:** 2-11, registrada pelo revisor no
-  fechamento.
-- **Entregas:** as mesmas do ciclo 1 (`oficina/rascunhos/v28.txt`,
-  `oficina/especificacoes/v28.json` e a seção `## v28` no diário de
-  trabalho).
-
-**Lições do ciclo 1 (valem desde a primeira entrega):**
-
-1. **Citações copiadas do arquivo, nunca de memória.** Rode
-   `verificar-diario v28` antes de entregar; tem de dar 0.
-2. **Guarde o «antes» de cada mudança da segunda leitura** no momento em que
-   a fizer. Sem ele, a mudança não entra na conferência.
-3. **Exame de aviso só com a causa verificada.** Conte as frases dos dois
-   lados; não deduza.
-4. **«Erro da edição»** só para erro de impressão lido pelo sentido; o resto
-   é «como a edição dá».
-5. **Tratamento:** o «tu» depende de uma marca de singular no francês
-   (R-v27-01). Uma palavra que serve aos dois números («malheureux») não
-   basta; um plural («ingrats») devolve ao «vós».
-
-**Pontos que pedem atenção neste sermão:**
-
-1. **«mon ami» aparece 18 vezes.** Cada trecho em «tu» precisa de uma linha
-   no log com o começo e o fim, e a marca de singular que o justifica.
-2. **64 parênteses no francês.** Cada um tem a sua linha no log: palavra
-   suprida por 1883 ou parêntese do autor, e onde ficou no português.
-   **Correção do revisor (revisão 1):** são 61 parênteses no texto. Os 64
-   contavam também os 3 do cabeçalho de metadados.
-3. **Epígrafe em quatro linhas.** A tradução do francês ocupa duas linhas
-   («…vous est promise / dans le ciel.»). A quebra fica no ponto
-   correspondente, como em v26.
-4. **Nota 1, do próprio Vianney.** É uma frase do sermão, não uma
-   referência: traduz-se inteira, com «(Nota do Venerável.)».
-5. **Latim fora da epígrafe.** Há uma citação latina no corpo: fica letra por
-   letra, com a pontuação brasileira.
-   **Correção do revisor (revisão 1, G-13):** este ponto estava errado. O
-   corpo do sermão não tem latim; o único latim é o da epígrafe.
 
 ### Ciclo 3 — lote de dez sermões, v29 a v38
 
@@ -80,6 +36,9 @@ revisa os dez de uma vez. O modo de trabalho está na seção 11 das instruçõe
 - **Antes do lote:** responda à revisão 1 do v28 (seção 9 das instruções),
   com commit e push. Não pare depois dela: siga para o v29. A revisão 2 do
   v28 sai junto com a revisão do lote.
+  - **Atualização do revisor (2026-12-22):** a resposta chegou antes do lote.
+    O v28 foi aprovado na revisão 2 e fechado, então o lote começa direto
+    pelo v29.
 - **Tarefa no registro editorial:** 2-12, registrada pelo revisor no
   fechamento.
 - **Entregas:** para cada sermão, as mesmas do ciclo 1, com um commit por
@@ -193,6 +152,50 @@ linhas no log.
    - As de 1893 e as de 1883 se traduzem.
    - Nas notas, os títulos de livros e os nomes de autores ficam como estão.
    - As referências bíblicas vão para o padrão brasileiro.
+
+### Ciclo 2 (concluído) — v28, «Para o dia da Ascensão»
+
+**Autorizado pelo responsável em 2026-12-21 («Aprovar e seguir v28»).**
+
+- **Sermão:** tomo 2, ordem 6. Cerca de 6.500 palavras, 19 parágrafos e 1
+  nota (de 1883, do próprio Vianney).
+- **Tarefa no registro editorial:** 2-11, registrada pelo revisor no
+  fechamento.
+- **Entregas:** as mesmas do ciclo 1 (`oficina/rascunhos/v28.txt`,
+  `oficina/especificacoes/v28.json` e a seção `## v28` no diário de
+  trabalho).
+
+**Lições do ciclo 1 (valem desde a primeira entrega):**
+
+1. **Citações copiadas do arquivo, nunca de memória.** Rode
+   `verificar-diario v28` antes de entregar; tem de dar 0.
+2. **Guarde o «antes» de cada mudança da segunda leitura** no momento em que
+   a fizer. Sem ele, a mudança não entra na conferência.
+3. **Exame de aviso só com a causa verificada.** Conte as frases dos dois
+   lados; não deduza.
+4. **«Erro da edição»** só para erro de impressão lido pelo sentido; o resto
+   é «como a edição dá».
+5. **Tratamento:** o «tu» depende de uma marca de singular no francês
+   (R-v27-01). Uma palavra que serve aos dois números («malheureux») não
+   basta; um plural («ingrats») devolve ao «vós».
+
+**Pontos que pedem atenção neste sermão:**
+
+1. **«mon ami» aparece 18 vezes.** Cada trecho em «tu» precisa de uma linha
+   no log com o começo e o fim, e a marca de singular que o justifica.
+2. **64 parênteses no francês.** Cada um tem a sua linha no log: palavra
+   suprida por 1883 ou parêntese do autor, e onde ficou no português.
+   **Correção do revisor (revisão 1):** são 61 parênteses no texto. Os 64
+   contavam também os 3 do cabeçalho de metadados.
+3. **Epígrafe em quatro linhas.** A tradução do francês ocupa duas linhas
+   («…vous est promise / dans le ciel.»). A quebra fica no ponto
+   correspondente, como em v26.
+4. **Nota 1, do próprio Vianney.** É uma frase do sermão, não uma
+   referência: traduz-se inteira, com «(Nota do Venerável.)».
+5. **Latim fora da epígrafe.** Há uma citação latina no corpo: fica letra por
+   letra, com a pontuação brasileira.
+   **Correção do revisor (revisão 1, G-13):** este ponto estava errado. O
+   corpo do sermão não tem latim; o único latim é o da epígrafe.
 
 ## Revisões
 
@@ -665,3 +668,40 @@ A documentação está boa. Só precisa acompanhar as correções.
    - `verificar-diario v28`;
    - os testes.
 3. Faça commit e push. Pare.
+
+### Revisão 2 (v28) — 2026-12-22
+
+**Veredito: APROVADO PARA FECHAMENTO.**
+
+- **Texto:** as correções de R-v28-01 a R-v28-10 foram aplicadas como
+  pedidas, conferidas palavra por palavra no diff.
+- **Varredura das vírgulas (R-v28-02):** trouxe quatro casos a mais, cada um
+  com a vírgula de 1883:
+  - §8, «se, ao menos, tivésseis», que agora abre o inciso dos dois lados;
+  - §10, «e depois, julga-te»;
+  - §12, «eu que, a cada instante, me ponho»;
+  - §19, «por alguns momentos, que combatemos».
+- **Documentação:**
+  - os onze itens estão respondidos com APLICADO e o antes e o depois;
+  - há linhas novas no log para cada trecho que mudou;
+  - as 24 linhas corrigidas no lugar têm o texto antigo guardado na
+    resposta;
+  - a parte F foi atualizada.
+- **A entrada do diário oficial** foi escrita pelo revisor a partir da parte
+  F. Ela corrige dois pontos que tinham ficado para trás: «(vê-las)», que
+  virou «não (as) podemos ver», e a conta das mudanças.
+- **Verificações:**
+  - `medir-rascunho`: 0 erros e 1 aviso examinado (§9);
+  - `verificar-espec`: 0 problemas;
+  - `verificar-diario`: 0 citações fora dos textos;
+  - testes: 605, 0 falhas, depois do fechamento.
+
+**Fechamento (revisor, 2026-12-22):**
+
+- `oficina/rascunhos/v28.txt` passou, sem mudança, para `portugues/v28.txt`.
+- Conferência gravada em `revisao-traducao/v28.json` com
+  `traducao.py registrar`: 39 mudanças, 26 dúvidas, 1 aviso e 1 nota.
+- Entrada «## v28» no `DIARIO-DA-TRADUCAO.md`.
+- Registro editorial: tarefa 2-11 e v28 na lista dos traduzidos.
+- `oficina/especificacoes/v28.json` e a seção «## v28» do diário de
+  trabalho ficam como histórico.

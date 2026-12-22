@@ -1920,3 +1920,80 @@ Clemente e o martírio de Santa Felicidade e dos sete filhos.
   interjeições juntadas à frase seguinte («Ai,», «Pois bem,») e, em §4, por
   «M.F. !», que com o espaço da edição conta duas frases no francês. Nenhuma
   frase omitida.
+
+## v28 — «Para o dia da Ascensão»
+
+Tarefa 2-11, 22/12/2026. Conferência: `revisao-traducao/v28.json`. Segundo
+sermão feito na oficina de tradução (`oficina/`): a primeira redação, a
+especificação da conferência e o diário de cada escolha são do modelo
+tradutor (`oficina/diariologSonnet.md`, 368 decisões registradas); a revisão,
+com onze itens e uma devolução antes da aprovação, está em
+`oficina/revisaoopus.md`. Cerca de 6.700 palavras em 19 parágrafos e 1 nota
+(de 1883, do próprio Vianney). A introdução (§1–§2) parte das palavras de
+Cristo aos Apóstolos sobre a recompensa no céu. I (§3–§8): as quatro causas
+dos tormentos dos condenados postas ao lado das quatro fontes da felicidade
+dos eleitos, e a glória de cada um na medida das suas penitências. II
+(§9–§19): o que é preciso fazer para ir ao céu, em diálogos com um ouvinte
+só («mon ami», «ma sœur», «ma mère», «mon frère»); os santos que muito
+sofreram para ganhá-lo (São Bartolomeu, São Vicente, Santo Hilarião, São
+Jerônimo, Santo Arsênio), a perseguição de Nero e o martírio de São Pedro
+(§16), Mardoqueu (§18) e a exortação final (§19).
+
+- **Cabeçalho e epígrafe.** O cabeçalho tem uma só linha. O latim da
+  epígrafe fica idêntico; a tradução francesa ocupa duas linhas, e a quebra
+  ficou no mesmo ponto («…vos está prometida / no céu.»). «faites éclater
+  votre joie» → «fazei brilhar a vossa alegria», como «fait éclater» → «faz
+  brilhar» em v21. A referência «(S. Matth., V, 12.)» ficou «(Mt 5,12)», só
+  o parêntese, sem o ponto.
+- **Tratamento.** «Vós» aos fiéis. «Tu» nos trechos em que o pregador fala a
+  um ouvinte só, com marca de singular: §8 (de «Mas, pensas em ti mesmo»),
+  §9, §10 (de «Não, dir-me-ás»), §11, §12 (de «E tu, meu irmão»), §13 (de
+  «Eu disse, meu amigo»), §14, §15 (de «Vai, meu irmão» e de «Dizes que
+  custa ir ao céu»), §17 e §18 (de «Coragem! meu amigo»). As 18 ocorrências
+  de «mon ami» estão nesses trechos. Onde o francês tem marca de plural, a
+  frase volta ao «vós»: §9 «deveríeis ser os primeiros»; §10 «se vos
+  comportais de outro modo, estais perdidos»; §12 «sentiríeis dentro de vós
+  mesmos». O fiel que fala ao pregador usa «o senhor», como em v06 e v07: §11
+  «diga o que é preciso fazer»; §15 «o senhor nos diz».
+- **Parênteses de 1883.** Sessenta e um, cada um em volta da palavra
+  portuguesa correspondente. Casos particulares: a negação em «(não)
+  somente» (§9) e «O seu furor (não) se achando» (§16); «(não amais)» (§18),
+  em que 1883 supriu o verbo inteiro; «(do que)» nos comparativos (§12,
+  §19); «(Pode-se compará-lo)» (§14); «não (as) podemos ver (sem)» (§13),
+  com o parêntese só no pronome, como em v07; «tão felizes (nós) nos
+  achamos» (§13) e os «(tu)» dos trechos em «tu», em que 1883 supriu o
+  sujeito.
+- **O que ficou como a edição dá.** A aspa aberta e não fechada no §1
+  («“passariam a uma vida melhor»); a frase interrompida do §4 («em... à
+  aproximação»); «o que será outros tantos carrascos» na segunda ocorrência
+  do §3, sem «comme»; «elle transporte dans ses flots» sem objeto (§4, «ela
+  transporta nas suas ondas»); o presente histórico do §16; o plural «que
+  colastes» com o vocativo «Ó homem ambicioso» (§18); «(Pode-se
+  compará-lo)» sem antecedente claro (§14).
+- **Erros da edição lidos pelo sentido.** «là vie» por «la vie» (§11).
+- **Pontuação.** Saíram as vírgulas entre sujeito e verbo, as de «c’est…
+  que» e a vírgula antes do «que» consecutivo. A vírgula depois do adjunto
+  anteposto ficou, mesmo quando o sujeito francês some («Do fundo das
+  chamas, verão», §3; «No céu, não é assim», §6): a revisão 1 devolveu as
+  que a primeira redação tinha tirado (R-v28-02). Entraram a vírgula que
+  abre o inciso marcado de um lado só («ou, para dizer melhor,», §3; «se, ao
+  menos, tivésseis», §8) e a do aposto em «nós lhe agradeceremos, a esse
+  caridoso Redentor» (§1), como nos dois membros anteriores.
+- **Vocabulário.** «Réprouvés» → «réprobos»; «damnés» → «condenados»;
+  «élus» → «eleitos»; «bienheureux» → «bem-aventurados»; «bourreaux» →
+  «carrascos»; «trait d’amour» → «dardo de amor»; «chevalet» → «cavalete»
+  (v22); «glace de miroir» → «vidro de espelho»; «cabaret» → «taberna».
+  «Fâché», quando é arrependimento, → «pesaroso» (v16, v22); «déranger», no
+  sentido de levar à vida desregrada, → «desencaminhar»; «goûter» →
+  «saborear». «Il ne faudrait pas» de proibição → «seria preciso não te
+  desencadeares» (§10).
+- **Notas.** A única nota, de 1883 e do próprio Vianney, traduzida inteira,
+  com «(Nota do Venerável.)».
+- **Segunda leitura e revisão.** Onze mudanças na segunda leitura do
+  tradutor e vinte e oito da revisão 1, todas na conferência (39 mudanças,
+  26 dúvidas). As correções de sentido da revisão foram «il ne faudrait pas»
+  (§10), «par son seul amour» → «só pelo seu amor» (§6), o «comme» que tinha
+  caído em §3 e «déranger» (§12). As outras: o «o senhor» de §11 e §15, as
+  vírgulas, «pesaroso», os parênteses de §13 e miúdos.
+- **Avisos.** Um aviso de frases (§9), pelos três «Eh bien !» juntados à
+  frase seguinte («Pois bem,»). Nenhuma frase omitida.
