@@ -1,5 +1,12 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 18",
+   "antes": "Que concluir de tudo isso, meus irmãos? Eis.",
+   "depois": "Que concluir de tudo isso, meus irmãos? Ei-lo.",
+   "motivo": "correção posterior: «Le voici» → «Ei-lo» (forma da casa, revisaoopus.md: «Le/La/Les voici» → «Ei-lo/Ei-la/Ei-los»; «Eis.» sozinho não fecha a pergunta); a entrega tinha posto «Eis.»"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "paragrafo 1",

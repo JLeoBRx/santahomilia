@@ -18503,7 +18503,7 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 
 #### §18
 
-- v73-§18-01 | sintaxe | FR: «Que conclure de tout cela, M.F. ? Le voici.» | PT: «Que concluir de tudo isso, meus irmãos? Eis.» | «Le voici» → «Eis» | precedente: INSTRUCOES 6.3 | confiança: média
+- v73-§18-01 | sintaxe | FR: «Que conclure de tout cela, M.F. ? Le voici.» | PT: «Que concluir de tudo isso, meus irmãos? Ei-lo.» | «Le voici» → «Ei-lo» (corrigido em «Correção posterior») | precedente: revisaoopus.md («Le/La/Les voici» → «Ei-lo/Ei-la/Ei-los»); grep: «Ei-lo» (portugues/) | confiança: alta
 - v73-§18-02 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (2 no francês, 2 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
 - v73-§18-03 | sintaxe | FR: «les peines qu’on y endure sont au-delà de ce que nous pourrons jamais comprendre» | PT: «as penas que ali se suportam estão além do que jamais poderemos compreender» | «qu’on y endure» → «que ali se suportam», passiva sem pronome oblíquo dobrado | precedente: lições do ciclo 7 («se» indeterminado) | confiança: média
 - v73-§18-04 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (1 no francês, 1 no português) | precedente: Escolhas gerais | confiança: alta
@@ -18639,6 +18639,14 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
 - Lote v49 a v58: este sermão está entregue; os seguintes seguem sem interrupção.
 - Entregue para revisão.
+
+### Correção posterior (ciclo 7)
+
+Erro achado ao traduzir o v74, do mesmo lote: no v73 §18, «Le voici» saiu «Eis.», quando a forma da casa é «Ei-lo» («Le/La/Les voici» → «Ei-lo/Ei-la/Ei-los»; «Eis.» sozinho não fecha a pergunta).
+
+- antes: «Que concluir de tudo isso, meus irmãos? Eis.»
+- depois: «Que concluir de tudo isso, meus irmãos? Ei-lo.»
+- Onde: rascunho, §18; mudança registrada na especificação; a linha v73-§18-01 foi corrigida no lugar (texto antigo: «PT: «Que concluir de tudo isso, meus irmãos? Eis.» | «Le voici» → «Eis» | precedente: INSTRUCOES 6.3 | confiança: média»).
 
 ## v74 — Outro sermão para o Dia dos Mortos (ciclo 7)
 
