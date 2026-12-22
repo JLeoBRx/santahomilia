@@ -1,0 +1,192 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "epigrafe",
+   "frances": "Non sum sicut cæteri hominum. / Je ne suis pas comme les autres. / (S. Luc, XVIII, 11.)",
+   "traducao": "Non sum sicut cæteri hominum. / Não sou como os outros. / (Lc 18,11)",
+   "nota": "latim idêntico; «S. Luc, XVIII, 11.» → «(Lc 18,11)»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Les uns tirent leur orgueil de ce qu’ils croient avoir plus d’esprit",
+   "traducao": "Uns tiram o seu orgulho de crerem ter mais espírito",
+   "nota": "«de ce qu’ils croient» não é causal: infinitivo pessoal"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "Hélas ! M.F., pour un péché qui peut être d’un moment, une punition qui durera une éternité !",
+   "traducao": "Ai, meus irmãos, por um pecado que pode ser de um momento, um castigo que durará uma eternidade!",
+   "nota": "«Hélas» → «Ai,»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "se met plus Las que les pourceaux",
+   "traducao": "põe-se mais baixo do que os porcos",
+   "nota": "erro da edição: «Las» por «bas»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "“ des membres de Jésus-Christ en fait les membres d’une infâme prostituée[^2], ”",
+   "traducao": "“dos membros de Jesus Cristo faz os membros de uma infame prostituta[^2],”",
+   "nota": "a vírgula fica dentro das aspas, como a edição"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Coré, Dathan et Abiron",
+   "traducao": "Coré, Datã e Abiron",
+   "nota": "«Abiron» (Vulgata) e «Datã»; sem precedente"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "II voulut se faire passer pour Dieu",
+   "traducao": "Quis passar por Deus",
+   "nota": "erro da edição: «II» por «Il»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "Étant allé trouvé saint Palémon",
+   "traducao": "Tendo ido ao encontro de São Palêmon",
+   "nota": "erro da edição: «trouvé» por «trouver»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "qui le pressa tant, s’étant assise à côté de lui et voulut l’embrasser",
+   "traducao": "que o pressionou tanto, tendo-se sentado ao seu lado, e quis abraçá-lo",
+   "nota": "o período fica como a edição dá"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "– Comment, mon ami ? Le voici.",
+   "traducao": "– Como, meu amigo? Eis aqui.",
+   "nota": "«mon ami»: o «tu» é só o vocativo; sem pronome"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "Je vous rends grâce, Seigneur, de ce que je ne suis pas comme les autres hommes",
+   "traducao": "Eu vos agradeço, Senhor, porque não sou como os outros homens",
+   "nota": "«de ce que» causal → «porque»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "A-t-il dit quelque chose dont il aura été applaudi, il ne cesse d’en casser les oreilles",
+   "traducao": "Disse ele algo de que foi aplaudido, não cessa de quebrar os ouvidos",
+   "nota": "a hipótese com inversão sem «?»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "On lire orgueil de ses bêtes et de son ménage",
+   "traducao": "Tira-se orgulho dos seus animais e da sua casa",
+   "nota": "erro da edição: «lire» por «tire»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "de bien prier In bon Dieu",
+   "traducao": "de rezar bem ao bom Deus",
+   "nota": "erro da edição: «In» por «le»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "avec cinq sols dans sa poche",
+   "traducao": "com cinco tostões no bolso",
+   "nota": "«sol» → «tostão»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "“ Eh bien ! c’est moi, diront-ils. ”",
+   "traducao": "“Pois bem, fui eu, dirão eles.”",
+   "nota": "«Eh bien !» → «Pois bem,»; «c’est moi» → «fui eu»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "Les femmes dans leur ménage…",
+   "traducao": "As mulheres na sua casa…",
+   "nota": "a frase interrompida da edição, mantida"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "mais j’en ai bien, d’abord, eu vu le bout !",
+   "traducao": "mas eu logo, de saída, lhe vi bem o fim!",
+   "nota": "a frase desajeitada da edição, vertida em sentido"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "II en est plusieurs qui ne feront l’aumône",
+   "traducao": "Há vários que só farão a esmola",
+   "nota": "erro da edição: «II» por «Il»"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "– Mon ami, en voici la raison.",
+   "traducao": "– Meu amigo, eis a razão.",
+   "nota": "«mon ami»: o «tu» é só o vocativo"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "frances": "– Mon ami, le voici. Écoutez-moi : vous avez dû connaître si vous êtes atteint de l’orgueil",
+   "traducao": "– Meu amigo, eis aqui. Ouvi-me: deveis ter conhecido se estais atingidos pelo orgulho",
+   "nota": "«Écoutez-moi» devolve ao «vós»"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "frances": "O belle vertu, que tu rends une âme agréable à Dieu",
+   "traducao": "Ó bela virtude, como tornas uma alma agradável a Deus",
+   "nota": "apóstrofe, com o «tu» do francês"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "“ Antoine, lui dit le Seigneur, l’humilité seule suffit : c’est-à-dire, si vous reconnaissez ne rien mériter de vous-même",
+   "traducao": "“Antônio, lhe disse o Senhor, a humildade só basta: isto é, se reconheces nada merecer por ti mesmo",
+   "nota": "o Senhor a Antônio: «tu»"
+  },
+  {
+   "bloco": "paragrafo 23",
+   "frances": "vous ne laisserez pas d’être damnés si vous n’avez pas l’humilité[^23]",
+   "traducao": "não deixareis de ser condenados se não tendes a humildade[^23]",
+   "nota": "a nota 23 de 1883 explica a frase"
+  },
+  {
+   "bloco": "paragrafo 25",
+   "frances": "aurions-nous fait toutes les bonnes œuvres possibles, nous ne serons jamais sauvés",
+   "traducao": "tivéssemos nós feito todas as boas obras possíveis, nunca seremos salvos",
+   "nota": "a hipótese com inversão sem «?»"
+  },
+  {
+   "bloco": "paragrafo 26",
+   "frances": "C’était un roi adonné à toutes sortes d’impuretés",
+   "traducao": "Era um rei entregue a toda sorte de impurezas",
+   "nota": "as aspas da edição mantidas (a abertura sem o fecho antes da aspa interna)"
+  },
+  {
+   "bloco": "paragrafo 27",
+   "frances": "Vas lui dire que son humilité m’a touché",
+   "traducao": "Vai dizer-lhe que a sua humildade me tocou",
+   "nota": "erro da edição: «Vas» por «Va»"
+  },
+  {
+   "bloco": "paragrafo 28",
+   "frances": "nous (pouvons assurer) que votre cœur (goûtera) le bonheur",
+   "traducao": "nós (podemos assegurar) que o vosso coração (saboreará) a felicidade",
+   "nota": "dois parênteses de 1883 no mesmo período"
+  },
+  {
+   "bloco": "nota 11",
+   "frances": "après sa faille",
+   "traducao": "depois da sua falha",
+   "nota": "«faille» como a edição dá"
+  },
+  {
+   "bloco": "nota 18",
+   "frances": "MATTH. XVII, 3.",
+   "traducao": "Mt 17,3.",
+   "nota": "a referência como a edição dá (o texto está em Mt 18,3)"
+  }
+ ],
+ "exames": {
+  "paragrafo 4: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 19 e o português 16. A diferença de 3 vem de: «Hélas !» (0), «Eh bien !» (2) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "nota 9 1893: francês": "A palavra «Est» é a sigla do livro de Ester na referência «Est 7,10.», no padrão brasileiro da seção 6.8; não é palavra francesa.",
+  "nota 11 1893: francês": "A palavra «des» é do título de obra («Vie des Pères du Désert»), que fica como está (seção 6.8).",
+  "nota 21 1893: francês": "A palavra «des» é do título de obra («Vie des Pères du désert»), que fica como está (seção 6.8).",
+  "nota 22 1893: francês": "A palavra «des» é do título de obra («Vie des Pères du désert»), que fica como está (seção 6.8)."
+ }
+}

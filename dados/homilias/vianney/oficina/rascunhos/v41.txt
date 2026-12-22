@@ -1,0 +1,184 @@
+@sermao v41
+@tomo 2
+@ordem-no-tomo 19
+@lingua pt-BR
+@original frances/v41.txt (texto francês revisto pela edição de 1883)
+@traducao tradução do projeto Santa Homilia, feita do francês (Etapa 2, tarefa 2-13, 2026-12-22); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o francês, parágrafo a parágrafo, e verificação automática: revisao-traducao/v41.json
+
+@cabecalho
+DÉCIMO DOMINGO DEPOIS DE PENTECOSTES
+Sobre o Orgulho
+
+@epigrafe
+Non sum sicut cæteri hominum.
+Não sou como os outros.
+(Lc 18,11)
+
+@paragrafo 1
+Tal é, meus irmãos, a linguagem ordinária da falsa virtude e a do orgulhoso, que, sempre contente consigo mesmo, está sempre pronto a censurar e a criticar a conduta dos outros. Tal é ainda a linguagem dos ricos, que olham os pobres como se fossem de uma natureza diferente da sua, e os tratam em conformidade. Digamos melhor, meus irmãos, é a linguagem de quase todo o mundo. Há bem poucos, mesmo nas condições mais baixas, que não sejam atingidos desse maldito pecado, que não tenham boa opinião de si mesmos, pondo-se inteiramente acima dos seus iguais, e que não levem o seu detestável orgulho até crer que valem mais do que muitos outros. Donde concluo que o orgulho é a fonte de todos os vícios, e a causa de todos os males que aconteceram e que acontecerão no decorrer dos séculos. Levamos mesmo tão longe a nossa cegueira que, muitas vezes, nos gloriamos do que devia nos cobrir de confusão. Uns tiram o seu orgulho de crerem ter mais espírito; outros, por causa de alguns palmos de terra ou de algum dinheiro; enquanto deviam tremer pela temível conta que Deus lhes pedirá um dia. Oh! meus irmãos, como há alguns que têm necessidade de fazer esta oração que Santo Agostinho fazia a Deus: “Meu Deus, fazei-me conhecer o que sou, e não preciso de outra coisa para me cobrir de confusão e de desprezo de mim mesmo[^1].” Vou, pois, mostrar-vos 1º quanto o orgulho cega o homem e o torna odioso aos olhos de Deus e dos homens; 2º de quantas maneiras o cometemos; e 3º enfim, o que devemos fazer para nos corrigir dele.
+
+@paragrafo 2
+I. – Sim, meus irmãos, para vos dar uma ideia da grandeza desse maldito pecado, seria preciso que Deus me permitisse ir arrancar Lúcifer do fundo dos abismos, e arrastá-lo aqui no meu lugar, e que ele mesmo vos descrevesse os horrores desse crime, mostrando-vos os bens que esse pecado lhe roubou, isto é, o céu, e os males que lhe atraiu, que são as penas do inferno. Ai, meus irmãos, por um pecado que pode ser de um momento, um castigo que durará uma eternidade! O que há de mais infeliz nesse pecado é que quanto mais se é atingido por ele, menos se crê culpado. Com efeito, um orgulhoso jamais quererá crer que é orgulhoso, nem reconhecer que está errado: o que faz e diz é bem feito e bem dito. Quereis conceber, meus irmãos, a grandeza desse pecado? Vede o que Deus fez para expiá-lo. Por que é que quis nascer de pais pobres, viver no esquecimento, passar (pelo mundo), não como os de condição medíocre, mas como uma pessoa de nada? É que via que esse pecado tinha tanto ultrajado o seu Pai que não podia ser expiado (por ele) senão entregando-se ao estado mais humilhante e mais desprezível, que é o da pobreza; pois basta não ter nada para ser desprezado por uns e rejeitado por outros.
+
+@paragrafo 3
+Vede, meus irmãos, quão grandes são os males que o pecado fez. Sem esse pecado, não haveria inferno. Sem esse pecado, Adão estaria ainda no paraíso terrestre, e nós todos felizes, sem doença, sem todas essas outras misérias que nos acabrunham a cada dia; nenhuma morte, nenhum juízo a sofrer, o que fez tremer os grandes santos; nenhuma eternidade infeliz a temer; o céu nos era assegurado. Felizes neste mundo e mais felizes ainda no outro: a nossa vida teria passado a bendizer as grandezas, as bondades do nosso Deus, e teríamos ido, em corpo e alma, continuar esse feliz trabalho. Ah! que digo, meus irmãos? sem esse maldito pecado, Jesus Cristo não teria morrido! Ó quantos tormentos poupados a esse divino Salvador!...
+
+@paragrafo 4
+Mas, direis, por que é que esse pecado causou mais males do que os outros? – Por quê? eis a razão. Se Lúcifer e os outros maus anjos não tivessem tido orgulho, não haveria demônios e, por conseguinte, ninguém teria tentado os nossos primeiros pais e eles teriam tido a felicidade de perseverar. Sei bem que todos os pecados ultrajam a Deus, que todos os pecados mortais merecem um castigo eterno: um avarento que só procura juntar e que sacrificará a sua saúde, a sua reputação, e mesmo a sua vida para acumular algum dinheiro, na esperança de prover ao futuro, faz sem dúvida grande injúria à providência de Deus, que nos prometeu que, se tivéssemos o cuidado de servi-lo e amá-lo, ele terá cuidado de nós. Um beberrão que se entrega aos excessos da bebida perdendo a razão, pondo-se abaixo do animal bruto, do mesmo modo, faz grande ultraje a Deus, que só lhe dá bens para que faça deles bom uso consagrando as suas forças, a sua vida a servi-lo. Um vingativo que se vinga das injúrias que lhe fizeram, faz um desprezo sangrento a Jesus Cristo, que, há tantos meses e talvez até anos, o suporta sobre a terra, e bem mais, lhe fornece tudo o que lhe é necessário, enquanto só mereceria ser abismado nas chamas. Um impudico, mergulhando-se no lodo das suas paixões, põe-se mais baixo do que os porcos, perde a sua alma e dá a morte ao seu Deus; de um templo do Espírito Santo, faz um templo dos demônios, “dos membros de Jesus Cristo faz os membros de uma infame prostituta[^2],” de irmão do Filho de Deus, torna-se, não somente o irmão dos demônios, mas o escravo de Satanás. São crimes de que nenhum termo poderia exprimir os horrores nem a grandeza dos tormentos que merecem. Pois bem, meus irmãos, dizemos que esses pecados estão tão distantes (do orgulho) pelos ultrajes que fazem a Deus quanto o céu o está da terra: vede, nada mais fácil de conceber, ides vê-lo. Quando cometemos os outros pecados, ora violamos os mandamentos de Deus, ora desprezamos neles os seus benefícios; ou então, se quiserdes, tornamos inúteis todos os trabalhos, os sofrimentos e a morte de Jesus Cristo. Mas este aqui, isto é, o orgulhoso, faz como um súdito que, não contente de ter desprezado e calcado aos pés as leis e as ordenações do seu soberano, leva a sua fúria a tentar cravar-lhe um punhal no peito, arranca-o do seu trono, calca-o sob os seus pés e toma o seu lugar. Pode-se conceber atrocidade maior, meus irmãos? Pois bem, meus irmãos, eis o que faz uma pessoa que tira vaidade quando é bem-sucedida no que faz ou diz. Ó meu Deus! como é grande o número deles!
+
+@paragrafo 5
+Ouvi, meus irmãos, o que nos diz o Espírito Santo, falando do orgulhoso: “Ele será abominação a Deus e aos homens. Pois o Senhor detesta o orgulhoso e o soberbo.” Jesus Cristo nos diz ele mesmo “que agradecia ao seu Pai por ter ocultado os seus segredos aos orgulhosos[^3].” Com efeito, se percorremos a Escritura santa, os males de que Deus acabrunha o orgulhoso são tão terríveis e tão multiplicados que parece que esgota a sua fúria e o seu poder para puni-lo, e vemos que Deus se compraz em humilhar os soberbos à proporção que querem se elevar. Vemos que muitas vezes um orgulhoso cai em algum vício vergonhoso que o desonra aos olhos do mundo[^4].
+
+@paragrafo 6
+O grande Nabucodonosor nos fornece um belo exemplo. Esse príncipe era tão orgulhoso, tinha tão boa opinião de si mesmo que queria que o olhassem como um deus[^5]. No momento em que estava cheio da grandeza do poder, de repente ouve uma voz do céu dizendo que o Senhor já não podia suportar o seu orgulho, e que, para lhe fazer conhecer que havia um Deus, senhor dos reinos, o seu reino lhe seria tirado e dado a outro; que o expulsariam da companhia dos homens, que iria morar entre os animais selvagens, que comeria a erva e a madeira como um animal de carga. Na mesma hora, Deus lhe transtornou de tal modo o cérebro que ele julgou ser um animal, fugiu para as florestas até que reconheceu que não era nada[^6]. Vede os castigos que o Senhor fez sofrer a Coré, Datã e Abiron, com duzentos dos mais consideráveis dos judeus. Cheios de orgulho, dizem a Moisés e a Arão: “E por que é que não teríamos também a honra de oferecer incenso ao Senhor tanto quanto vós?” O Senhor disse a Moisés e a Arão que os separassem, com tudo o que lhes pertencia; que queria puni-los... Mal foram separados, a terra se abriu sob os seus pés, e os engoliu vivos no inferno[^7]. Vede Herodes, que fez morrer São Tiago e prender São Pedro. Era tão orgulhoso que, estando um dia vestido com o seu manto real e sentado no seu trono, falou ao povo com tanta eloquência que se chegou a dizer: “Não, não, não é um homem que fala, mas é um deus.” No mesmo momento um anjo o feriu com uma doença tão horrível que os vermes o roíam vivo, e ele pereceu miseravelmente. Quis passar por Deus e foi comido pelo mais vil dos insetos[^8]. Vede ainda Amã, esse famoso orgulhoso, que tinha mandado que todo súdito dobrasse o joelho diante dele. Irritado até a raiva porque Mardoqueu o desprezava, mandou erguer uma forca para enforcá-lo; mas Deus, que tem em horror os orgulhosos, permitiu que fosse ele mesmo que nela fosse pendurado[^9].
+
+@paragrafo 7
+Lemos na história que um solitário cheio de orgulho quis mostrar a grandeza da sua fé. Tendo ido ao encontro de São Palêmon, este, vendo-o fazer todo o seu alarde de orgulho, disse-lhe caridosamente que era bem difícil ter, com tanto orgulho, a fé que dizia; que, não tendo nada de bom por nós mesmos, só podíamos nos humilhar, gemer diante de Deus e lhe pedir a graça de não nos abandonar. Mas esse pobre cego, longe de aproveitar esse caridoso conselho, corre a se jogar num braseiro de fogo[^10], e Deus permitiu mesmo, para pôr o cúmulo ao seu orgulho, que não sentisse sequer o ardor do fogo. Mas pouco tempo depois, caiu num pecado grave, um pecado vergonhoso contra a santa virtude da pureza. O demônio se apresentou a ele sob a figura de uma mulher, que o pressionou tanto, tendo-se sentado ao seu lado, e quis abraçá-lo; então o demônio se lançou sobre ele, moeu-o de tantos golpes que o deixou estendido no chão. Enfim, reconhecendo a sua falta, isto é, o seu orgulho, voltou a São Palêmon e lhe confessou a sua falta chorando. Coisa estranha, meus irmãos, enquanto ele ainda lhe falava, o demônio se apoderou dele, diante de São Palêmon, arrastou-o com tanta fúria e o precipitou numa fornalha inflamada, onde perdeu a vida[^11].
+
+@paragrafo 8
+Sim, meus irmãos, vemos por toda parte que Deus se compraz em confundir os orgulhosos. Não somente um orgulhoso é abominação aos olhos de Deus; mas é ainda insuportável aos olhos dos homens. – Por que isso? direis. – É que não pode se entender com ninguém: ora quer se elevar acima dos seus iguais, ora igualar os que estão acima dele, de modo que não pode se entender com ninguém. Assim os orgulhosos estão sempre em disputa com alguém, e daí se segue que todo o mundo os odeia, os evita, os despreza. Não, meus irmãos, não há pecado que faça tão grande mudança naquele que o comete, pois um anjo, a mais bela criatura, tornou-se por esse pecado o demônio mais horrível; e no homem, de um filho de Deus, faz um escravo do demônio.
+
+@paragrafo 9
+II. – Esse pecado, direis, é verdadeiramente horrível; é preciso que aquele que o comete não conheça nem o bem que perde, nem os males que atrai, nem enfim os ultrajes que faz a Deus e à sua alma? Mas como se pode então saber quando nos tornamos culpados dele? – Como, meu amigo? Eis aqui. Podemos mesmo dizer que esse pecado se encontra por toda parte, acompanha o homem no que faz e diz; é uma espécie de tempero que encontra por toda parte o seu lugar. Ouvi-me um instante e ides vê-lo. Jesus Cristo nos dá um exemplo disso no Evangelho, dizendo que um fariseu, tendo ido ao templo para fazer a sua oração, ficava de pé em presença de todo o mundo, dizendo em voz alta: “Eu vos agradeço, Senhor, porque não sou como os outros homens, coberto de pecados; passo a minha vida a fazer o bem e a agradar-vos.” Eis o verdadeiro caráter de um orgulhoso: em vez de agradecer a Deus por ter sido tão bom que se serviu dele para o bem, de lhe render graças, olha tudo isso como vindo de si mesmo e não de Deus. Entremos em alguns detalhes, e vereis que quase ninguém está excetuado. Os velhos como os jovens, os pobres como os ricos; cada um se louva e se lisonjeia do que é ou do que faz, ou antes do que não é e do que não fez. Cada um se aplaude e gosta de ser aplaudido; cada um corre a mendigar os louvores dos homens, e cada um trabalha para atraí-los. Assim passa a vida da maior parte das pessoas.
+
+@paragrafo 10
+A porta por onde o orgulho entra com mais abundância é a porta das riquezas. Assim que uma pessoa aumenta os seus bens, vedes que muda de maneira de viver; faz, como nos diz Jesus Cristo dos fariseus: “(Essa gente) gosta que a chamem mestres, que a saúdem, querem os primeiros lugares; começam a aparecer vestidos mais ricamente[^12];” deixam esse ar de simplicidade; se os saúdam, mal vos acenarão com a cabeça, sem levantar o chapéu; andando de cabeça erguida, esforçar-se-ão por procurar todas as palavras mais bonitas, de que muitas vezes nem conhecem o significado; gostam de repeti-las. Esse homem vos quebrará a cabeça com as heranças que terá recebido, para mostrar que a sua fortuna aumentou. Todos os seus cuidados são trabalhar para se fazer estimar e louvar. Terá tido êxito em alguma obra? apressa-se a publicá-lo para ostentar o seu pretenso saber. Disse ele algo de que foi aplaudido, não cessa de quebrar os ouvidos aos que estão ao seu redor, até aborrecê-los e fazer-se zombar. Fez-se alguma viagem? ouvis esses orgulhosos dizer cem vezes mais do que disseram ou fizeram: o que causa compaixão aos que os ouvem. Creem fazer-se passar por espirituosos, enquanto os desprezam interiormente. Não se pode deixar de dizer consigo mesmo: Eis um famoso orgulhoso, persuade-se de que se crê tudo o que diz!...
+
+@paragrafo 11
+Vede uma pessoa de estado examinando a obra de outro; achará nela mil defeitos, dizendo: “Ah! que quereis? ele não sabe mais!” Mas como o orgulhoso nunca rebaixa os outros sem se elevar a si mesmo; então se apressará a falar de alguma obra que fez, que fulano achou tão bem feita que falou dela a vários. Um orgulhoso, vendo várias pessoas que falam juntas, crê que dizem dele mal ou bem.
+
+@paragrafo 12
+Uma moça terá boa postura? ao menos, crê tê-la? Vedes que anda a passos contados, com afetação, com um orgulho que parece subir até as nuvens. Tem camisas, vestidos? Deixará o seu armário aberto para fazê-los ver. Tira-se orgulho dos seus animais e da sua casa. Tira-se orgulho de saber bem se confessar, de rezar bem ao bom Deus, de ser mais modesta na igreja. Uma mãe tira orgulho dos seus filhos; um morador, de que as suas terras estão em melhor estado que as dos outros, que condena; e se aplaude do seu saber. Tem um rapaz um relógio no bolso do colete, e talvez até, muitas vezes, (tenha ele) só a corrente, com cinco tostões no bolso? ouvis dizer: “Não sei se é bem tarde;” a fim de que lhe digam para olhar o relógio, para que se saiba que o tem. Se se joga, para (tentar) ganhar, mesmo que só tivesse dois tostões para dar, pegará na mão tudo o que tem, e (mesmo o) que muitas vezes não é seu; ou então dirá mais do que tem (na realidade). Quantos (há) que tomam emprestado, para ir a essas partidas de prazer, roupas ou dinheiro!
+
+@paragrafo 13
+Uma pessoa entra numa companhia em que crê ser desconhecida? logo a vedes fazer o relato da sua família, dos seus bens, dos seus talentos e de tudo o que pode elevá-la, e dar a conhecer o que ela é ou antes o que não é. Não, meus irmãos, não há nada tão ridículo e tão tolo como estar sempre a falar do que se tem, e do que se fez. Ouvi um pai de família, quando os filhos estão em idade de se casar. Em todas as companhias onde se encontra, ouve-se dizer: “Tenho tantos mil francos emprestados, o meu bem me rende tanto,” e depois pedi-lhe cinco tostões para os pobres, não tem nada. Terão uma costureira ou um alfaiate tido êxito em fazer um vestido ou um traje, se acontece de verem passar (as pessoas que os vestem): “aí vai bem, não sei quem o fez.” – “Pois bem, fui eu, dirão eles.” E por que disseram isso? é a fim de mostrar que são muito hábeis. Mas se não tiveram êxito, guardar-se-ão bem de falar disso, por receio de serem humilhados. As mulheres na sua casa… E eu vos direi que esse pecado é ainda mais de temer nas pessoas que parecem fazer profissão de piedade. Eis um belo exemplo[^13].
+
+@paragrafo 14
+Esse maldito pecado de orgulho se insinua mesmo nas funções mais baixas[^14]. Um lavrador, ou uma pessoa que cortará lenha, se é num lugar de passagem, porão nisso todo o seu cuidado; “a fim, dizem eles, de que, quando passar alguém, não se ache que não sei trabalhar.” Esse pecado se insinua mesmo no crime, e na virtude: veem-se alguns que se gloriam de ter feito o mal. Ouvi a conversa de vários beberrões. “Ah! dizem eles, encontrei-me um dia com um fulano; quis medir-se comigo a quem beberia mais sem se embriagar; mas eu logo, de saída, lhe vi bem o fim!” É ainda um orgulho o desejo de ser mais rico e de ter inveja dos que o são, porque se vê que os ricos são respeitados e honrados.
+
+@paragrafo 15
+Encontram-se outros que, na sua linguagem, serão extremamente humildes e que mesmo se desprezarão e parecem fazer publicamente a confissão da sua fraqueza. Mas, dizei-lhes algo que penetre até o coração. Desde a primeira palavra, vedes que se exaltam, vos enfrentam, até o ponto de vos difamar e dilacerar a vossa reputação, por um pretenso afronto que terão recebido. Terão uma grande humildade na aparência, enquanto se as lisonjeia ou se as louva. Às vezes, se se diz bem de outra pessoa diante de nós, isso nos aborrece, parece que isso nos humilha; mostramos um ar triste, ou então dizemos: “Ah! ela é bem como os outros, fez bem isso, disse bem aquilo, não tem tantas boas qualidades como dizeis, vós não a conheceis!...”
+
+@paragrafo 16
+Digo que o orgulho se insinua mesmo nas nossas boas obras. Há vários que só farão a esmola e só prestarão serviço ao próximo para se fazerem passar por boa gente, por pessoas caridosas. Se fazem a esmola diante de alguém, darão mais do que se não houvesse ninguém. Se quiserem fazer saber que fizeram algum bem, ou prestaram algum serviço ao vizinho, começarão a dizer: “Fulano tem muita desgraça, tem grande dificuldade em poder viver; veio um dia, mostrou-me a sua miséria, dei-lhe tal coisa.”
+
+@paragrafo 17
+Um orgulhoso nunca quer ser repreendido, tem sempre razão; tudo o que diz é bem dito, e tudo o que faz é bem feito. E vedes que examina sem cessar a conduta dos outros; por toda parte acha defeitos: não há nada bem feito nem bem dito. Fará uma pessoa uma ação com as melhores intenções do mundo, eis que ele, com a sua língua venenosa, a toma por mal.
+
+@paragrafo 18
+Quantos não há que inventam por orgulho? Se contam o que fizeram ou disseram, dirão muito mais do que houve. Mas outros mentem, por receio de serem humilhados. Digamos melhor: os velhos se gloriam do que não fizeram; a ouvi-los, parecem ser os maiores conquistadores do mundo, (dir-se-ia) que percorreram o universo inteiro; e os jovens se louvam do que jamais farão: todos mendigam e todos correm atrás de uma fumaça de honra. Tal é o mundo hoje, meus irmãos; ponde a mão sobre a vossa consciência, sondai o vosso coração, e reconhecereis a verdade do que vos digo.
+
+@paragrafo 19
+Mas o que há de mais triste é que esse pecado lança trevas tão espessas nas almas que não nos cremos nem mesmo culpados. Conhece-se bem quando os outros se louvam falsamente, que se atribuem louvores que não mereceram; mas, quanto a nós, cremos sempre merecê-los. Digo, meus irmãos, que toda pessoa que busca a estima dos homens é um cego. – Por quê? direis. – Meu amigo, eis a razão. Primeiro, não direi que perde todo o mérito do que faz, que todas as suas caridades, todas as suas orações e penitências só lhe serão um motivo de condenação. Crerá ter feito algum bem, tudo se achará estragado pelo orgulho. Mas digo que é cego. Se merece a estima de Deus e dos homens, só tem de fugir deles em vez de procurá-los, só tem de se persuadir bem de que não é nada, de que não merece nada; está seguro de ter tudo. Vemos por toda parte que quanto mais uma pessoa quer se elevar, mais Deus permite que seja humilhada; e quanto mais quer se esconder, mais Deus faz brilhar a sua reputação. Vede: ponde a mão e os olhos sobre a verdade, e ides reconhecê-la. Uma pessoa, isto é, um orgulhoso, corre a mendigar os louvores dos homens; e mal é conhecido numa paróquia! Mas aquele que se esconde quanto pode, que se despreza a si mesmo; ide a vinte ou cinquenta léguas, publicam-se as suas boas qualidades. Digamos melhor: a sua reputação voa aos quatro cantos do mundo; quanto mais se esconde, mais é conhecido; e quanto mais o outro quer se mostrar, mais se afunda nas trevas, o que faz que quase ninguém o conhece e ele se conhece ainda menos.
+
+@paragrafo 20
+Se o fariseu, como vistes, é o verdadeiro retrato do orgulhoso, o publicano é uma imagem sensível de um coração sinceramente penetrado do seu nada, do seu pouco mérito e da sua grande confiança em Deus. Jesus Cristo no-lo apresenta como um modelo acabado, pelo qual podemos nos guiar. O publicano, diz-nos São Lucas, esquece todo o bem que poderia ter feito durante a sua vida, para só se ocupar da sua miséria espiritual, da sua indignidade; não ousa aparecer diante de um Deus tão santo. Longe de imitar o fariseu, que se põe num lugar onde pode ser visto por todo o mundo e receber os louvores, esse pobre publicano, mal entrou no templo, corre a se esconder num canto, olha-se como só diante do seu juiz, o rosto contra a terra, o coração partido de dor, os olhos banhados de lágrimas; não ousa olhar o altar, tão coberto de confusão está à vista dos seus pecados, e da santidade de Deus, diante de quem se acha indigno de aparecer. Exclama na maior amargura do seu coração: “Meu Deus, tende, se vos apraz, piedade de mim, pois sou um grande pecador!” Essa humildade tocou tanto o coração de Deus que, não somente lhe perdoou todos os pecados; mas, além disso, o louvou publicamente dizendo a todo o mundo que esse publicano, embora pecador, lhe tinha sido mais agradável pela sua humildade do que o fariseu com todo o seu vão aparato de pretensas boas obras: “pois, eu vos declaro, diz Jesus Cristo, que esse publicano voltou para casa sem pecados, enquanto o fariseu está mais culpado do que antes de entrar no templo. Daí concluo que aquele que se eleva será humilhado, e que aquele que se humilha será elevado.” Vimos, meus irmãos, o que é o orgulho, quão horrível é esse vício, quanto ultraja a Deus, e enfim quanto o Senhor se compraz em puni-lo. Vejamos agora o que é a humildade, que é a virtude oposta.
+
+@paragrafo 21
+III. – Se “o orgulho é a fonte de toda sorte de vícios[^15],” podemos dizer que a humildade é a fonte e o fundamento de todas as virtudes[^16]; ela é a porta, por onde Deus nos faz passar todas as suas graças; é ela que tempera todas as nossas ações, que lhes comunica tanto valor, que as torna tão agradáveis a Deus; enfim, é ela que nos torna senhores do coração de Deus, que o faz nosso servidor, se ouso dizê-lo; pois jamais Deus pôde resistir a um coração humilde[^17]. – Mas, direis, em que consiste essa humildade, que nos merece tantas graças? – Meu amigo, eis aqui. Ouvi-me: deveis ter conhecido se estais atingidos pelo orgulho, vereis, agora, se tendes a felicidade de possuir essa bela e rara virtude; se a tendes por inteiro, o céu vos está assegurado. A humildade, nos diz São Bernardo, consiste em nos fazer conhecer a nós mesmos, em só ter desprezo de nós. A humildade é um facho que nos mostra em plena luz as nossas imperfeições; ela não consiste, pois, nas palavras, nem nas ações; mas no conhecimento de si mesmo, que nos faz descobrir uma infinidade de faltas que o nosso orgulho nos tinha escondido até agora. Digo que essa virtude nos é absolutamente necessária para ir ao céu; ouvi o que nos diz Jesus Cristo no Evangelho: “Se não fordes semelhantes a uma criança pequena, não entrareis jamais no reino dos céus. Em verdade, eu vos declaro que se não vos converterdes, se não deixardes esses sentimentos de orgulho e de ambição tão naturais ao homem, não ireis jamais ao céu[^18].” “Sim, nos diz o Sábio, a humildade obtém tudo[^19]. Quereis receber o perdão dos vossos pecados, apresentai-vos a Deus na pessoa dos seus ministros, cobertos de confusão, indignos de obter a graça que pedis, estais seguros da vossa graça. Sois tentados? Ide humilhar-vos da vossa miséria e reconhecer que nada podeis por vós mesmos, senão vos perder: estais seguros de ser libertados. Ó bela virtude, como tornas uma alma agradável a Deus! Jesus Cristo mesmo não podia nos dar uma ideia mais bela da grandeza do seu mérito do que dizendo-nos que quis tomar “a forma de um escravo[^20],” que é a mais vil condição. Que é que tornou a santa Virgem tão agradável a Deus? senão a sua humildade e o desprezo que fazia de si mesma.
+
+@paragrafo 22
+Lemos na história[^21] que Santo Antônio teve uma visão, em que Deus lhe fez ver o mundo todo coberto por uma rede e os demônios que a seguravam pelas quatro pontas. “Ah! exclama o santo, quem poderá não cair nessa rede?” “Antônio, lhe disse o Senhor, a humildade só basta: isto é, se reconheces nada merecer por ti mesmo, não seres capaz de nada, serás vitorioso.” Um amigo de Santo Agostinho lhe perguntava qual era a virtude que era preciso praticar para ser mais agradável a Deus? Ele lhe respondeu: “A humildade só basta. Em vão trabalhei para buscar a verdade, para conhecer o caminho mais seguro para ir a Deus, jamais pude achar outro.” Ouvi o que nos diz (a história)[^22]. São Macário, voltando com um feixe de lenha, achou o demônio armado de um forcado todo em fogo, que lhe disse: “Ó Macário, como me fazes sofrer por não poder maltratar-te; por que me fazes sofrer tanto? pois tudo o que fazes, eu o faço melhor do que tu: se jejuas, eu nunca como; se velas, eu não durmo; só há uma coisa que tens a mais do que eu e pela qual me venceste.” Sabeis, meus irmãos, a coisa que estava em São Macário e que o demônio não tinha? Ah! meus amigos, é a humildade. Ó bela virtude, como é feliz e capaz de grandes coisas aquele que te possui!
+
+@paragrafo 23
+Com efeito, meus irmãos, ainda que tivésseis todas as outras virtudes, se não tendes esta, não tendes nada. Dai os vossos bens aos pobres, chorai os vossos pecados toda a vossa vida, fazei penitência tanto quanto o vosso corpo puder suportar, vivei no retiro toda a vossa vida; não deixareis de ser condenados se não tendes a humildade[^23]. Por isso vemos que todos os santos trabalharam toda a sua vida ou para adquiri-la ou para conservá-la. Quanto mais Deus os cumulava de benefícios, mais se humilhavam. Vede São Paulo, elevado até o terceiro céu, só se olha como um grande pecador, um perseguidor da Igreja de Jesus Cristo, um miserável, um aborto, indigno do lugar que ocupa[^24]. Vede Santo Agostinho, São Martinho: não ousavam entrar na igreja sem tremer, tanto a sua miséria espiritual os assustava. Tais devem ser as nossas disposições, se queremos ser agradáveis a Deus. Vemos, meus irmãos, que quanto mais uma árvore está carregada de fruto, mais os seus ramos se abaixam: do mesmo modo, quanto mais fazemos boas obras, mais devemos nos humilhar reconhecendo-nos indignos de que Deus se sirva de um instrumento tão vil para fazer o bem. Não, meus irmãos, não podemos reconhecer um bom cristão senão pela humildade.
+
+@paragrafo 24
+Mas, direis, como é que se pode conhecer que um cristão é humilde? – Nada mais fácil, ides vê-lo. Primeiramente, digo que uma pessoa verdadeiramente humilde nunca fala (de si), nem em bem nem em mal; contenta-se em se humilhar diante de Deus que a conhece tal (qual é). Só tem os olhos na sua conduta, e geme de se ver tão culpada; trabalha para tornar-se mais digna de Deus. Não a vedes pôr o seu juízo na conduta dos outros, tem boa opinião de todo o mundo. Sabe ela desprezar alguém? é só a si mesma. Toma em bem tudo o que os seus irmãos fazem; está muito persuadida de que só ela é capaz de fazer mal. Daí vem que, se fala do seu próximo, é só em bem; se não há nada de bom a dizer, guarda silêncio, se a desprezam, pensa que só fazem o que devem, e que depois de ter desprezado a Deus ela mesma, acha que merece bem mais; se lhe dão louvores, vedes que cora, e foge, gemendo de ver quanto vai desenganar, no dia do juízo, os que a creem uma pessoa de bem; enquanto está toda coberta de pecados. Tem tanto horror dos louvores quanto os orgulhosos o têm das humilhações. Os seus amigos serão sempre os que lhe fazem conhecer os seus defeitos. Se tem algum bem a fazer, escolherá sempre (fazê-lo a) aquele que a caluniou ou (que lhe) fez algum mal. Os orgulhosos buscam a companhia dos que os lisonjeiam, os estimam; ela, ao contrário, fugirá desses, para ir com os que parecem ter má opinião dela. Os seus prazeres são estar só com Deus, representar-lhe a sua miséria, rogando-lhe que tenha piedade dela. Só ou em companhia, não vereis nenhuma mudança nas suas orações, nem na sua maneira de agir. Não fazendo todas as suas ações senão para Deus e com a intenção de lhe agradar, de modo nenhum pensa no que pensam ou dizem (os outros). Trabalha para agradar a Deus, e, quanto ao mundo, pode dizer que o põe sob os seus pés. Assim pensam e agem os que têm a humildade por quinhão...
+
+@paragrafo 25
+Jesus Cristo não parece pôr nenhuma distinção entre o sacramento do Batismo, o da Penitência e a humildade. Diz-nos que, sem o Batismo, não entraremos jamais no reino dos céus[^25]; sem o da Penitência, depois de ter pecado, não há perdão, e, em seguida, diz-nos que, sem a humildade, não entraremos jamais no céu[^26]. Sim, meus irmãos, se temos a humildade, ainda que estivéssemos todos cobertos de pecados, estamos seguros de ser perdoados; e, sem a humildade, tivéssemos nós feito todas as boas obras possíveis, nunca seremos salvos. Eis um exemplo que vai vo-lo mostrar, como não se pode melhor.
+
+@paragrafo 26
+Lemos no livro dos Reis[^27] que o rei Acab era o mais abominável dos reis que reinaram até aquele dia; não creio que se possa dizer mais do que o que o Espírito Santo nos diz dele: Ouvi: “Era um rei entregue a toda sorte de impurezas, punha a mão impunemente e sem discrição sobre todos os bens dos seus súditos; fez revoltar os israelitas contra Deus, parecia um homem vendido e empenhado em fazer toda sorte de males: em uma palavra, superou pelos seus crimes todos os que o tinham precedido. Por isso, Deus, não podendo mais suportar os seus crimes e bem resolvido a puni-lo, chama o seu profeta Elias, ordena-lhe que vá ao encontro desse rei e lhe diga os seus desígnios: “Dize-lhe que os cães beberão o seu sangue e comerão a sua carne; farei cair sobre a sua cabeça todos os furores das minhas vinganças; não pouparei nada, farei sentir, até pelos cães, o excesso da minha fúria.” Notai aqui, meus irmãos, quatro coisas: 1º Viu-se jamais um homem mais mau do que ele? 2º Viu-se jamais uma determinação mais clara de fazer morrer um homem que tão bem merece ser punido? 3º Jamais se deu uma ordem mais precisa? “É neste lugar, diz o Senhor, que isso se fará.” 4º Viu-se jamais, na história, um homem condenado a um suplício mais infame do que aquele a que Acab é condenado, que é fazer comer o seu corpo e fazer beber o seu sangue aos cães? Ah! meus irmãos, quem poderá retirá-lo das mãos de um inimigo tão poderoso que já começou?
+
+@paragrafo 27
+Acab, tendo ouvido falar o profeta, pôs-se a rasgar as suas vestes. Ouvi o que o Senhor lhe diz: “Vai, já não é tempo, esperaste demais, zombo de ti.” Cobre-se de um cilício: “Crês, lhe diz o Senhor, que isso me dará sentimentos de piedade, e me fará revogar a minha sentença; jejuas agora: era preciso jejuar do sangue de tantas pessoas que fizeste morrer.” Então, tendo-se jogado por terra, cobriu-se de cinza, e quando era preciso aparecer, andava de cabeça descoberta, os olhos presos à terra. “Profeta, diz o Senhor, viste como Acab se humilhou e se prostrou com a face contra a terra? Pois bem, vai dizer-lhe que, já que se humilhou, quanto a mim, não o punirei, e que não farei cair sobre a sua cabeça o raio e a vingança que lhe tinha preparado. Vai dizer-lhe que a sua humildade me tocou, me fez revogar as minhas ordens e desarmou a minha ira[^28].”
+
+@paragrafo 28
+Pois bem, meus irmãos, não tinha eu razão em vos dizer que a humildade é a mais bela e a mais preciosa de todas as virtudes, que é todo-poderosa junto de Deus, e que Deus não sabe recusar-lhe nada? Possuindo-a, temos todas as outras; sem ela, todas as outras não são nada. Concluamos, meus irmãos, dizendo que conheceremos se um cristão é um bom cristão pelo desprezo que tem de si mesmo e de tudo o que faz, e porque interpreta em boa parte tudo o que o seu próximo faz ou diz. Daí, meus irmãos, nós (podemos assegurar) que o vosso coração (saboreará) a felicidade sobre a terra e que o céu será para nós .....
+
+@nota 1 1893
+Noverim me, ut oderim me.
+
+@nota 2 1893
+Tollens ergo membra Christi, faciam membra meretricis? Absit. 1Cor 6,15.
+
+@nota 3 1893
+Mt 11,25.
+
+@nota 4 1883
+Rodriguez relata (p. 313, t. IV) que Paládio... o demônio sob a forma de uma mulher que o arrastou. (Nota do Venerável.)
+
+@nota 5 1893
+Jt 3,13.
+
+@nota 6 1893
+Dn 4,27-34.
+
+@nota 7 1893
+Nm 16.
+
+@nota 8 1893
+At 12,21-23.
+
+@nota 9 1893
+Est 7,10.
+
+@nota 10 1893
+Ele não “correu a se jogar num braseiro de fogo,” mas apenas caminhou sobre brasas ardentes, segundo a proposta presunçosa que fizera a São Palêmon.
+
+@nota 11 1893
+Esse solitário orgulhoso não voltou a São Palêmon depois da sua falha, mas foi “à cidade de Pane, onde se precipitou numa fornalha cujas chamas o consumiram,” como diz o Santo. Vie des Pères du Désert, t. I, p. 256.
+
+@nota 12 1893
+Mt 23,5-6.
+
+@nota 13 1883
+Orígenes... Pasteur apostolique, t. I, p. 261. (Nota do Venerável.)
+
+@nota 14 1883
+Os pequenos montanheses e os porqueiros não estão isentos dele. (Nota do Venerável.)
+
+@nota 15 1893
+Eclo 10,15.
+
+@nota 16 1893
+Gloriam proecedit humilitas. Pr 15,33.
+
+@nota 17 1893
+Humilibus autem (Deus) dat gratiam. 1Pd 5,5.
+
+@nota 18 1893
+Mt 17,3.
+
+@nota 19 1893
+Sl 101,18.
+
+@nota 20 1893
+Fl 2,7.
+
+@nota 21 1893
+Vie des Pères du désert, t. Ier, p.52.
+
+@nota 22 1893
+Vie des Pères du désert, saint Macaire d’Egypte, t.II, p.358.
+
+@nota 23 1883
+“Não deixareis de ser condenados, se não tendes a humildade,” isto é, vos expondes ao perigo de serdes condenados, se não tendes a humildade que Deus exige de vós.
+
+@nota 24 1893
+1Tm 1,13; 1Cor 15,8-9.
+
+@nota 25 1893
+Jo 3,5.
+
+@nota 26 1893
+Mt 18,
+
+@nota 27 1893
+3Rs 21.
+
+@nota 28 1893
+Ibid.
