@@ -20687,9 +20687,9 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Especificação: v79: especificação com 0 problema(s).
 - Diário: v79: diário com 0 citação(ões) que não estão nos textos.
 - Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 780 # fail 0.
-- Commit: o hash está na tabela do «Fecho do lote v49 a v58», no fim do diário.
+- Commit: o hash está na tabela do «Fecho do lote v79 a v85 (tarefa 2-17)», no fim do diário.
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
-- Lote v49 a v58: este sermão está entregue; os seguintes seguem sem interrupção.
+- Lote v79 a v85: este sermão está entregue; os seguintes seguem sem interrupção.
 - Entregue para revisão.
 
 ## v80 — Sermões inéditos — Sermão sobre o Exame de Consciência (ciclo 8)
@@ -21107,9 +21107,9 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Especificação: v80: especificação com 0 problema(s).
 - Diário: v80: diário com 0 citação(ões) que não estão nos textos.
 - Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 780 # fail 0.
-- Commit: o hash está na tabela do «Fecho do lote v49 a v58», no fim do diário.
+- Commit: o hash está na tabela do «Fecho do lote v79 a v85 (tarefa 2-17)», no fim do diário.
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
-- Lote v49 a v58: este sermão está entregue; os seguintes seguem sem interrupção.
+- Lote v79 a v85: este sermão está entregue; os seguintes seguem sem interrupção.
 - Entregue para revisão.
 
 ## v81 — Sermão sobre as Qualidades da Confissão (ciclo 8)
@@ -21427,9 +21427,9 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Especificação: v81: especificação com 0 problema(s).
 - Diário: v81: diário com 0 citação(ões) que não estão nos textos.
 - Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 780 # fail 0.
-- Commit: o hash está na tabela do «Fecho do lote v49 a v58», no fim do diário.
+- Commit: o hash está na tabela do «Fecho do lote v79 a v85 (tarefa 2-17)», no fim do diário.
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
-- Lote v49 a v58: este sermão está entregue; os seguintes seguem sem interrupção.
+- Lote v79 a v85: este sermão está entregue; os seguintes seguem sem interrupção.
 - Entregue para revisão.
 
 ## v82 — Sermão sobre o Pecado Mortal (ciclo 8)
@@ -21806,9 +21806,9 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Especificação: v82: especificação com 0 problema(s).
 - Diário: v82: diário com 0 citação(ões) que não estão nos textos.
 - Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 780 # fail 0.
-- Commit: o hash está na tabela do «Fecho do lote v49 a v58», no fim do diário.
+- Commit: o hash está na tabela do «Fecho do lote v79 a v85 (tarefa 2-17)», no fim do diário.
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
-- Lote v49 a v58: este sermão está entregue; os seguintes seguem sem interrupção.
+- Lote v79 a v85: este sermão está entregue; os seguintes seguem sem interrupção.
 - Entregue para revisão.
 
 ## v83 — Sermão sobre a Comunhão Indigna (ciclo 8)
@@ -22153,9 +22153,9 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Especificação: v83: especificação com 0 problema(s).
 - Diário: v83: diário com 0 citação(ões) que não estão nos textos.
 - Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 780 # fail 0.
-- Commit: o hash está na tabela do «Fecho do lote v49 a v58», no fim do diário.
+- Commit: o hash está na tabela do «Fecho do lote v79 a v85 (tarefa 2-17)», no fim do diário.
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
-- Lote v49 a v58: este sermão está entregue; os seguintes seguem sem interrupção.
+- Lote v79 a v85: este sermão está entregue; os seguintes seguem sem interrupção.
 - Entregue para revisão.
 
 ## v84 — Sermão sobre os Deveres dos Pais (ciclo 8)
@@ -22600,9 +22600,9 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Especificação: v84: especificação com 0 problema(s).
 - Diário: v84: diário com 0 citação(ões) que não estão nos textos.
 - Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 780 # fail 0.
-- Commit: o hash está na tabela do «Fecho do lote v49 a v58», no fim do diário.
+- Commit: o hash está na tabela do «Fecho do lote v79 a v85 (tarefa 2-17)», no fim do diário.
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
-- Lote v49 a v58: este sermão está entregue; os seguintes seguem sem interrupção.
+- Lote v79 a v85: este sermão está entregue; os seguintes seguem sem interrupção.
 - Entregue para revisão.
 
 ## v85 — Sermão sobre as Indulgências (ciclo 8)
@@ -22910,7 +22910,42 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Especificação: v85: especificação com 0 problema(s).
 - Diário: v85: diário com 0 citação(ões) que não estão nos textos.
 - Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 780 # fail 0.
-- Commit: o hash está na tabela do «Fecho do lote v49 a v58», no fim do diário.
+- Commit: o hash está na tabela do «Fecho do lote v79 a v85 (tarefa 2-17)», no fim do diário.
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
-- Lote v49 a v58: este sermão está entregue; os seguintes seguem sem interrupção.
+- Lote v79 a v85: este sermão está entregue; os seguintes seguem sem interrupção.
 - Entregue para revisão.
+
+## Fecho do lote v79 a v85 (tarefa 2-17)
+
+Os sete sermões foram traduzidos em ordem, um por vez, cada um com rascunho, especificação, seção no diário (partes A a H) e as verificações em 0, e cada um com commit e envio próprios. Commits de entrega de cada sermão:
+
+| Sermão | Commit |
+|---|---|
+| v79 | 0b4a687 |
+| v80 | 5494e2a |
+| v81 | eaa34fd |
+| v82 | 20767d0 |
+| v83 | 9e67d94 |
+| v84 | 787e156 |
+| v85 | 75bd035 |
+
+Verificação final de todo o lote, rodada de uma vez antes do commit de fecho:
+
+- `medir-rascunho`: 0 erros nos sete sermões, sem aviso de fórmula. Os avisos que restam são de contagem de frases, de razão de palavras, de algarismos e de palavras francesas em títulos de obra nas notas; todos têm exame escrito em cada especificação (v79: 3, v80: 4, v81: 4, v82: 3, v83: 7, v84: 8, v85: 2).
+- `verificar-espec` (com `dados/homilias/vianney/oficina/especificacoes/vNN.json`): 0 problemas nos sete.
+- `verificar-diario`: 0 citações fora dos textos nos sete.
+- Testes (`node --test "ferramentas/testes/*.test.mjs"`): 780 aprovados, 0 falhas.
+
+Dúvidas para o revisor: estão na parte G de cada sermão, sem interromper o lote. As que mais pedem decisão:
+
+- v79: a epígrafe «vous avez, ô Dieu» em «vós»; a nota 1 «Eccle., 5» → «Ecl 5.» como a edição dá (a citação é de Ecl 12,5); a pergunta negativa do §6 fechada com ponto, em sentido afirmativo; «maîtres et maîtresses» → «patrões e patroas»; o «mon ami» do moribundo (§23) e o do sacerdote (§24) abrem o «tu».
+- v80: o cabeçalho «SERMÕES INÉDITOS[^1]»; a epígrafe com «ascondit» e «conse-quetur» como a edição; Jesus ao cego em «tu» (§9); «Urie» → «Urias» e «croupit» → «se atola» sem precedente.
+- v81: o filho ao pai em «vós» na epígrafe e no §1, como a linha francesa (alternativa «tu», como v31 e v38); «pauvre âme» e «mon ami» abrem o «tu» (§2, §3); o penitente ao confessor em «meu padre… o senhor» (§5, §6); «plus gros péché» → «mais grave pecado».
+- v82: «Vœ» letra por letra na epígrafe; «lascif» → «lascivo» e «emporté» → «arrebatado» sem precedente; o «tu» do pregador ao «malheureux» no §5; o «mon ami» do §14 e do §16.
+- v83: «Santo Sepulcro», «Godofredo», «comungante» e «Hé !» → «Ora!» sem precedente; o diálogo do pecador com o demônio em «tu» (§15); o «malheureux» singular com «vous» em «vós» (§11); o §15, cujo final foi traduzido inteiro; a epígrafe «(Ez 18,6)» como a edição dá.
+- v84: o «mon ami» abre o «tu» até o fim do §12; o bispo a São João em «o senhor» e São João ao bispo em «tu» (§16); o menino ao pai, a menina ao homem e à vizinha em «tu» (§15, §18); «Vilanova», «Cartuxo», «juradores», «tetas» e «equevilas» sem precedente; a epígrafe «(Ef 6,6)» como a edição dá; o sermão acaba cortado em «C’est le bonheur…».
+- v85: o cabeçalho com a chamada da nota 1 na mesma linha; os ordinais «1°» → «1.º» sem precedente; «Tabor», «Simão Stock», «Brigitinos» e «Glória» sem precedente; «M. Collomb» → «o padre Collomb» e a assinatura «Padre Collomb.»; o título «Traité des Indulgences» em francês na nota 4; o sermão é incompleto, como diz a nota 1.
+
+Limitações comuns: as referências bíblicas das notas e das epígrafes não foram conferidas contra um texto bíblico; os nomes próprios e os termos sem precedente em `portugues/` estão marcados «NÃO achei precedente» na parte E de cada sermão; o latim vai sem espaço antes de «? ; :» no corpo e nas notas, porque a ferramenta de medida só aceita esse espaço no latim da epígrafe. Os precedentes citados são de sermões já fechados em `portugues/`, conferidos por grep.
+
+Correção posterior dentro do lote: nenhuma.
