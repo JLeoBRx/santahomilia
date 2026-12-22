@@ -45,15 +45,15 @@ itens; as revisões desses ciclos, abaixo, seguem esse formato.
 |---|---|---|
 | 1 | v27 | aprovado na revisão 2 e fechado (2026-12-21): `portugues/v27.txt`, `revisao-traducao/v27.json`, entrada no diário oficial; aprovado pelo responsável em 2026-12-21 |
 | 2 | v28 | aprovado na revisão 2 e fechado (2026-12-22): `portugues/v28.txt`, `revisao-traducao/v28.json`, entrada no diário oficial; aprovado pelo responsável em 2026-12-22 («Aprovar v28 e seguir») |
-| 3 | v29 a v38 (lote de 10) | autorizado pelo responsável em 2026-12-22; entregue pelo tradutor; revisão 1 do lote (2026-12-22): DEVOLVIDO, os dez; resposta entregue; revisão 2 do lote (2026-12-22): APROVADO PARA FECHAMENTO, nove; o v33 DEVOLVIDO na revisão 2 do v33 (duas respostas G não aplicadas), resposta conferida e APROVADO PARA FECHAMENTO; os dez fechados pelo revisor em 2026-12-22, um sermão por commit; aguarda a avaliação do responsável |
-| 4 | v39 a v48 (lote de 10, fluxo novo) | preparado em 2026-12-22; aguarda a autorização do responsável |
+| 3 | v29 a v38 (lote de 10) | autorizado pelo responsável em 2026-12-22; entregue pelo tradutor; revisão 1 do lote (2026-12-22): DEVOLVIDO, os dez; resposta entregue; revisão 2 do lote (2026-12-22): APROVADO PARA FECHAMENTO, nove; o v33 DEVOLVIDO na revisão 2 do v33 (duas respostas G não aplicadas), resposta conferida e APROVADO PARA FECHAMENTO; os dez fechados pelo revisor em 2026-12-22, um sermão por commit; aprovado pelo responsável em 2026-12-22 |
+| 4 | v39 a v48 (lote de 10, fluxo novo) | preparado e autorizado pelo responsável em 2026-12-22 («Aprovar e seguir»); com o tradutor |
 
 ## Próxima tarefa
 
 ### Ciclo 4 — lote de dez sermões, v39 a v48 (fluxo novo)
 
-**Aguarda a autorização do responsável.** Não comece antes de o responsável
-mandar começar.
+**Autorizado pelo responsável em 2026-12-22** («Aprovar e seguir»). Comece
+pelo v39.
 
 **O que muda (instruções, seções 1, 2, 9 e 11):** você traduz os dez,
 sermão por sermão, cada um com commit e push, e para no fim do lote. O
