@@ -65,6 +65,204 @@
    "antes": "porque em tudo isso amaldiçoais porque o bom Deus faz a sua santa vontade",
    "depois": "pois em tudo isso amaldiçoais porque o bom Deus faz a sua santa vontade",
    "motivo": "Segunda leitura: dois «porque» seguidos: o primeiro vira «pois»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "“Como sois feliz por terdes sido escolhida para ser a mãe de Deus!”",
+   "depois": "“Como és feliz por teres sido escolhida para ser a mãe de Deus!”",
+   "motivo": "Revisão 1 (R-v34-01): Isabel a Maria, uma só pessoa dentro do relato: «tu» (seção 6.2); Lc 1,42-45 é em «tu»."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "“Amo-vos com toda a ternura do meu coração... Estou-vos tão ligado que vos adoro!”",
+   "depois": "“Amo-te com toda a ternura do meu coração... Sou-te tão apegado que te adoro!”",
+   "motivo": "Revisão 1 (R-v34-01): o amante à criatura, uma só pessoa dentro do relato: «tu» (seção 6.2)."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "“Porque fostes causa de que se blasfemou o nome do bom Deus, o vosso filho morrerá, e o castigo não sairá da vossa casa durante toda a vossa vida.”",
+   "depois": "“Porque foste causa de que se blasfemasse o nome do bom Deus, o teu filho morrerá, e o castigo não sairá da tua casa durante toda a tua vida.”",
+   "motivo": "Revisão 1 (R-v34-01): Natã a Davi, uma só pessoa: «tu» (seção 6.2); «blasfemou» → «blasfemasse» (subjuntivo depois de «causa de que»)."
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "Eh! quê, meus irmãos, não pensais nisso?...",
+   "depois": "Como, meus irmãos, não pensais nisso?...",
+   "motivo": "Revisão 1 (R-v34-02): «Eh quoi !» → «Como,» (seção 6.3; v06, v07, v10, v11)."
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "é um grande pecado, é preciso acusar-te",
+   "depois": "é um pecado grave, é preciso acusar-te",
+   "motivo": "Revisão 1 (R-v34-02): «gros péché» → «pecado grave» (seção 6.3; v09, v25)."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "embora seja um grande pecado. – Mas",
+   "depois": "embora seja um pecado grave. – Mas",
+   "motivo": "Revisão 1 (R-v34-02): «gros péché» → «pecado grave» (seção 6.3; v09, v25)."
+  },
+  {
+   "bloco": "paragrafo 24",
+   "antes": "Refere-se na história que havia um homem doente",
+   "depois": "Conta-se na história que havia um homem doente",
+   "motivo": "Revisão 1 (R-v34-02): «Il est rapporté (dans l’histoire)» → «Conta-se (na história)» (seção 6.3)."
+  },
+  {
+   "bloco": "paragrafo 1",
+   "antes": "Não temos a dor de ver sair até da boca das crianças",
+   "depois": "Temos até a dor de ver sair da boca das crianças",
+   "motivo": "Revisão 1 (R-v34-03): pergunta negativa que 1883 fecha com ponto: sentido afirmativo, sem «?»; «même» → «até», no lugar do «até» que já estava na frase."
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "Não blasfemastes, meus irmãos, dizendo que só há Providência",
+   "depois": "Vede se não blasfemastes, meus irmãos, dizendo que só há Providência",
+   "motivo": "Revisão 1 (R-v34-03): pergunta negativa fechada com ponto: a fórmula do próprio sermão, «Vede se não…» (§14, §23), com o ponto de 1883 e sem «?»."
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "Não blasfemastes, quando vos acontece",
+   "depois": "Vede se não blasfemastes, quando vos acontece",
+   "motivo": "Revisão 1 (R-v34-03): mesma fórmula, segunda pergunta."
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "sois tentado demais",
+   "depois": "sois tentados demais",
+   "motivo": "Revisão 1 (R-v34-04): plural do auditório (seção 6.2)."
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "Não blasfemastes ainda dizendo que sois tentados demais",
+   "depois": "Vede ainda se não blasfemastes dizendo que sois tentados demais",
+   "motivo": "Revisão 1 (R-v34-03): mesma fórmula, terceira pergunta."
+  },
+  {
+   "bloco": "paragrafo 26",
+   "antes": "Não amaldiçoastes ainda os instrumentos",
+   "depois": "Vede ainda se não amaldiçoastes os instrumentos",
+   "motivo": "Revisão 1 (R-v34-03): pergunta negativa fechada com ponto: «Vede ainda se não…», com o ponto de 1883."
+  },
+  {
+   "bloco": "paragrafo 26",
+   "antes": "Não vos amaldiçoastes vós mesmo:",
+   "depois": "Vede se não vos amaldiçoastes a vós mesmos:",
+   "motivo": "Revisão 1 (R-v34-03): pergunta negativa fechada com ponto: «Vede se não…»; «vós mesmos» no plural (R-v34-04)."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "estivestes disposto a fazê-lo",
+   "depois": "estivestes dispostos a fazê-lo",
+   "motivo": "Revisão 1 (R-v34-04): plural do auditório (seção 6.2)."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "a fazê-lo vós mesmo. Quereis",
+   "depois": "a fazê-lo vós mesmos. Quereis",
+   "motivo": "Revisão 1 (R-v34-04): plural do auditório (seção 6.2)."
+  },
+  {
+   "bloco": "paragrafo 23",
+   "antes": "Ah, infelizes, quais são os castigos",
+   "depois": "Ah! infelizes, quais são os castigos",
+   "motivo": "Revisão 1 (R-v34-05): é o «Ah !» de 1883: «Ah!»."
+  },
+  {
+   "bloco": "paragrafo 24",
+   "antes": "Ah, infelizes! aquele que vos tirou",
+   "depois": "Ah! infelizes, aquele que vos tirou",
+   "motivo": "Revisão 1 (R-v34-05): é o «Ah !» de 1883: «Ah!», e a vírgula do vocativo."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "Direis-lhe: “Ah! o mal",
+   "depois": "Dir-lhe-eis: “Ah! o mal",
+   "motivo": "Revisão 1 (R-v34-06): mesóclise com o futuro."
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "que, da segunda vez, se os faria morrer",
+   "depois": "que, da segunda vez, os fariam morrer",
+   "motivo": "Revisão 1 (R-v34-06): «on les ferait mourir» → «os fariam morrer»."
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "a diaba de animal ou de trabalho",
+   "depois": "o diabo do bicho ou do trabalho",
+   "motivo": "Revisão 1 (R-v34-07): «diable de» é locução invariável."
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "senão serás perdido",
+   "depois": "senão estarás perdido",
+   "motivo": "Revisão 1 (R-v34-07): «serás perdido» → «estarás perdido»."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "Ai! como",
+   "depois": "Ai, como",
+   "motivo": "Revisão 1 (R-v34-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "Ai! uma",
+   "depois": "Ai, uma",
+   "motivo": "Revisão 1 (R-v34-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "Ai! como",
+   "depois": "Ai, como",
+   "motivo": "Revisão 1 (R-v34-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "Ai! pobre",
+   "depois": "Ai, pobre",
+   "motivo": "Revisão 1 (R-v34-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "Ai! a",
+   "depois": "Ai, a",
+   "motivo": "Revisão 1 (R-v34-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "Ai! quantas",
+   "depois": "Ai, quantas",
+   "motivo": "Revisão 1 (R-v34-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "Ai! quantos",
+   "depois": "Ai, quantos",
+   "motivo": "Revisão 1 (R-v34-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 23",
+   "antes": "Ai! neste",
+   "depois": "Ai, neste",
+   "motivo": "Revisão 1 (R-v34-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 26",
+   "antes": "ai! quantos",
+   "depois": "ai, quantos",
+   "motivo": "Revisão 1 (R-v34-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 26",
+   "antes": "pois bem! em",
+   "depois": "pois bem, em",
+   "motivo": "Revisão 1 (R-v34-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 27",
+   "antes": "Ai! quantos",
+   "depois": "Ai, quantos",
+   "motivo": "Revisão 1 (R-v34-02): Fórmula fixa da seção 6.3."
   }
  ],
  "duvidas": [
@@ -149,7 +347,7 @@
   {
    "bloco": "paragrafo 9",
    "frances": "mon ami, c’est un gros péché, il faut bien vous en accuser, sans quoi vous serez perdu",
-   "traducao": "meu amigo, é um grande pecado, é preciso acusar-te bem dele, senão serás perdido",
+   "traducao": "meu amigo, é um pecado grave, é preciso acusar-te bem dele, senão estarás perdido",
    "nota": "«mon ami» e «perdu» marcam o singular; trecho em «tu» de «mon ami» (§9) até «perdu» (§9); o francês traz «vous»; alternativa «vós»; pergunta G"
   },
   {
@@ -252,6 +450,8 @@
  "exames": {
   "paragrafo 9: razao": "O §9 tem 175 palavras no francês e 144 na tradução (0,82). Contei as frases dos dois lados: 7 e 7. A diferença vem de construções compactas do português («que se fazem no coração», «acusar-te bem dele»). Reli frase por frase ao lado do francês; nada foi omitido.",
   "paragrafo 11: razao": "O §11 tem 102 palavras no francês e 84 na tradução (0,82). Contei as frases dos dois lados: 5 e 5. Reli frase por frase: nada foi omitido.",
-  "paragrafo 16: razao": "O §16 tem 131 palavras no francês e 108 na tradução (0,82). Contei as frases dos dois lados: 7 e 7. Reli frase por frase: nada foi omitido."
+  "paragrafo 16: razao": "O §16 tem 131 palavras no francês e 108 na tradução (0,82). Contei as frases dos dois lados: 7 e 7. Reli frase por frase: nada foi omitido.",
+  "paragrafo 8: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 27 e o português 25. A diferença de 2 vem de: «Hélas !» (1), que vira «Ai,» juntado à frase seguinte (seção 6.4, «Interjeição juntada»); e de «ma foi, non... ; ah !», em que o francês tem espaço depois das reticências e a ferramenta conta uma frase a mais, enquanto o português («minha fé, não...; ah!») não tem esse espaço. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 26: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 21 e o português 18. A diferença de 3 vem de: «Hélas !» (2), «Eh bien !» (1) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0), que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
  }
 }

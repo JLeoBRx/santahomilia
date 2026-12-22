@@ -2847,7 +2847,7 @@ Respostas às perguntas G: aprovadas G-01, G-02, G-03 e G-06; G-04: «Saúde em 
 
 - v34-§4-01 | pontuação | FR: «nous dit saint Jean, disent sans cesse» | PT: «nos diz São João, dizem sem cessar» | inciso com vírgula dos dois lados, como o francês | precedente: INSTRUCOES 6.4 | confiança: média
 - v34-§4-02 | nome próprio | FR: «sa cousine Elisabeth» | PT: «a sua prima Isabel» | «Elisabeth» → «Isabel»; «cousine» → «prima» | precedente: v?? (grep: «Isabel» em portugues/ ocorre) | confiança: média
-- v34-§4-03 | tratamento | FR: «Que vous êtes heureuse d’avoir été choisie» | PT: «Como sois feliz por terdes sido escolhida» | Isabel a Maria: «vous» → «vós»; «Que… ! » exclamativo → «Como…!»; a concordância feminina («choisie») vai para «escolhida» | precedente: Escolhas gerais (vós) | confiança: média
+- v34-§4-03 | tratamento | FR: «Que vous êtes heureuse d’avoir été choisie» | PT: «Como és feliz por teres sido escolhida» | Isabel a Maria, uma só pessoa dentro do relato: «tu» (seção 6.2); «Que… !» exclamativo → «Como…!»; a concordância feminina («choisie») vai para «escolhida» | precedente: seção 6.2; Lc 1,42-45 | confiança: alta
 - v34-§4-04 | vocabulário | FR: «Nous devrons donc, M.F., avoir un grand respect» | PT: «Deveremos, pois, meus irmãos, ter grande respeito» | futuro «devrons» → «Deveremos» | precedente: nenhum | confiança: média
 - v34-§4-05 | pontuação | FR: «Saint Thomas nous dit que de prononcer le nom du bon Dieu en vain, est un grand péché» | PT: «São Tomás nos diz que pronunciar o nome do bom Deus em vão é um grande pecado» | a vírgula entre o sujeito (a oração infinitiva) e o verbo sai | precedente: INSTRUCOES 6.4 (Saem) | confiança: média
 - v34-§4-06 | nome próprio | FR: «Saint Thomas» | PT: «São Tomás» | «Thomas» → «Tomás» | precedente: v15 (conferido) | confiança: alta
@@ -2892,7 +2892,7 @@ Respostas às perguntas G: aprovadas G-01, G-02, G-03 e G-06; G-04: «Saúde em 
 - v34-§7-01 | vocabulário | FR: «Voulez-vous, M.F., être heureux pendant votre vie» | PT: «Quereis, meus irmãos, ser felizes durante a vossa vida» | «heureux» → «felizes» | precedente: Escolhas gerais | confiança: média
 - v34-§7-02 | vocabulário | FR: «la malédiction du Seigneur y tombera, et elle sera détruite» | PT: «a maldição do Senhor cairá sobre ela, e será destruída» | «y» → «sobre ela» (a casa) | precedente: nenhum | confiança: média
 - v34-§7-03 | vocabulário | FR: «réprouvés dans l’autre» | PT: «reprovados no outro» | «réprouvés» → «reprovados» | precedente: v33 (reprovação) | confiança: média
-- v34-§7-04 | interjeição | FR: «Hélas ! que nous connaissons peu ce que nous faisons !» | PT: «Ai! como conhecemos pouco o que fazemos!» | «Hélas !» → «Ai!» | precedente: Escolhas gerais | confiança: alta
+- v34-§7-04 | interjeição | FR: «Hélas ! que nous connaissons peu ce que nous faisons !» | PT: «Ai, como conhecemos pouco o que fazemos!» | «Hélas !» → «Ai!» | precedente: Escolhas gerais | confiança: alta
 - v34-§7-05 | vocabulário | FR: «Nous le connaîtrons ; mais trop tard.» | PT: «Havemos de conhecê-lo; mas tarde demais.» | futuro «connaîtrons» → «Havemos de conhecê-lo» (evita a mesóclise) | precedente: nenhum | confiança: baixa
 
 #### §8
@@ -2911,8 +2911,8 @@ Respostas às perguntas G: aprovadas G-01, G-02, G-03 e G-06; G-04: «Saúde em 
 - v34-§9-01 | tratamento | FR: «vous vous trompez grandement, mes amis» | PT: «enganai-vos grandemente, meus amigos» | «mes amis» é plural: «vós» (lição 5) | precedente: lição 5 do ciclo | confiança: média
 - v34-§9-02 | como a edição dá | FR: «quelqu’un vous a fait quelque dégât dans vos terres, ou ailleurs ; vous leur jurez après dans votre cœur» | PT: «alguém vos fez algum dano nas vossas terras, ou noutra parte; jurais contra eles no vosso coração» | «quelqu’un» (singular) retomado por «leur» e «les» (plural): mantido como a edição dá | precedente: como a edição dá (INSTRUCOES 6.6) | confiança: média
 - v34-§9-03 | vocabulário | FR: «ces raves ou ces truffes[^5]» | PT: «esses nabos ou essas trufas[^5]» | «raves» → «nabos»; a nota 5 diz que «truffes» são batatas | precedente: nota 5 | confiança: média
-- v34-§9-04 | tratamento | FR: «mon ami, c’est un gros péché, il faut bien vous en accuser, sans quoi vous serez perdu» | PT: «meu amigo, é um grande pecado, é preciso acusar-te bem dele, senão serás perdido» | «mon ami» e «perdu» marcam o singular; trecho em «tu» de «mon ami» (§9) até «perdu» (§9); o francês traz «vous»; alternativa «vós»; pergunta G | precedente: R-v27-01; lição 5 do ciclo 3 | confiança: baixa
-- v34-§9-05 | interjeição | FR: «Hélas ! qu’il y a peu de personnes» | PT: «Ai! como há poucas pessoas» | «Hélas !» → «Ai!» | precedente: Escolhas gerais | confiança: alta
+- v34-§9-04 | tratamento | FR: «mon ami, c’est un gros péché, il faut bien vous en accuser, sans quoi vous serez perdu» | PT: «meu amigo, é um pecado grave, é preciso acusar-te bem dele, senão estarás perdido» | «mon ami» e «perdu» marcam o singular; trecho em «tu» de «mon ami» (§9) até «perdu» (§9); o francês traz «vous»; alternativa «vós»; pergunta G | precedente: R-v27-01; lição 5 do ciclo 3 | confiança: baixa
+- v34-§9-05 | interjeição | FR: «Hélas ! qu’il y a peu de personnes» | PT: «Ai, como há poucas pessoas» | «Hélas !» → «Ai!» | precedente: Escolhas gerais | confiança: alta
 
 #### §10
 
@@ -2940,7 +2940,7 @@ Respostas às perguntas G: aprovadas G-01, G-02, G-03 e G-06; G-04: «Saúde em 
 
 - v34-§12-01 | nome próprio | FR: «saint Narcisse, évêque de Jérusalem» | PT: «São Narciso, bispo de Jerusalém» | «Narcisse» → «Narciso»; sem precedente | precedente: nenhum | confiança: média
 - v34-§12-02 | vocabulário | FR: «ils assurèrent leurs jurements par des serments affreux» | PT: «confirmaram os seus juramentos com juramentos horríveis» | «assurer» → «confirmar» | precedente: nenhum | confiança: média
-- v34-§12-03 | interjeição | FR: «Hélas ! la justice du bon Dieu ne tarda pas de les punir» | PT: «Ai! a justiça do bom Deus não tardou a castigá-los» | «Hélas !» → «Ai!»; «punir» → «castigar» | precedente: Escolhas gerais | confiança: alta
+- v34-§12-03 | interjeição | FR: «Hélas ! la justice du bon Dieu ne tarda pas de les punir» | PT: «Ai, a justiça do bom Deus não tardou a castigá-los» | «Hélas !» → «Ai!»; «punir» → «castigar» | precedente: Escolhas gerais | confiança: alta
 - v34-§12-04 | vocabulário | FR: «par une fusée d’un feu de joie» | PT: «por um foguete de uma fogueira de festa» | «fusée» → «foguete»; «feu de joie» → «fogueira de festa» | precedente: nenhum | confiança: baixa
 - v34-§12-05 | nome próprio | FR: «saint Édouard» | PT: «Santo Eduardo» | «Édouard» → «Eduardo»; «comte Gondevin» → «conde Gondevino» (adaptação do nome; sem precedente) | precedente: nenhum | confiança: baixa
 - v34-§12-06 | vocabulário | FR: «il lui resta au gosier, l’étrangla» | PT: «ficou-lhe na garganta, estrangulou-o» | «gosier» → «garganta» | precedente: nenhum | confiança: média
@@ -2976,7 +2976,7 @@ Respostas às perguntas G: aprovadas G-01, G-02, G-03 e G-06; G-04: «Saúde em 
 - v34-§14-07 | vocabulário | FR: «des demi-conseils» | PT: «meios-conselhos» | «demi-conseils» → «meios-conselhos»; sem precedente | precedente: nenhum | confiança: baixa
 - v34-§14-08 | tratamento | FR: «qu’en penses-tu ?» | PT: «que pensas disso?» | a pessoa que consulta (um só): «tu» do francês; as réplicas em «tu» vão até «lui porter perte...» | precedente: v29 §3 | confiança: média
 - v34-§14-09 | vocabulário | FR: «votre robe de dessus, donnez celle de dessous» | PT: «a vossa veste de cima, dai a de baixo» | «robe» → «veste»; a nota 6 cita Mt 5,40 (túnica e manto) | precedente: nota 6 | confiança: baixa
-- v34-§14-10 | vocabulário | FR: «Hélas ! qu’un procès fait commettre de péchés !» | PT: «Ai! quantos pecados faz cometer um processo!» | «Hélas !» → «Ai!» | precedente: Escolhas gerais | confiança: alta
+- v34-§14-10 | vocabulário | FR: «Hélas ! qu’un procès fait commettre de péchés !» | PT: «Ai, quantos pecados faz cometer um processo!» | «Hélas !» → «Ai!» | precedente: Escolhas gerais | confiança: alta
 - v34-§14-11 | parêntese | FR: «(je vais vous montrer)» | PT: «(vou mostrar-vos)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
 - v34-§14-12 | parêntese | FR: «(quelqu’un)» | PT: «(alguém)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
 - v34-§14-13 | parêntese | FR: «(faut)» | PT: «(cumpre)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
@@ -3014,7 +3014,7 @@ Respostas às perguntas G: aprovadas G-01, G-02, G-03 e G-06; G-04: «Saúde em 
 - v34-§18-02 | vocabulário | FR: «mettre tout à feu et à sang» | PT: «pôr tudo a fogo e sangue» | «à feu et à sang» → «a fogo e sangue» | precedente: nenhum | confiança: média
 - v34-§18-03 | vocabulário | FR: «cent quatre-vingt-cinq mille hommes» | PT: «cento e oitenta e cinco mil homens» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: alta
 - v34-§18-04 | nome próprio | FR: «s’enfuit à Ninive» | PT: «fugiu para Nínive» | «Ninive» → «Nínive» | precedente: v26 (conferido: Nínive) | confiança: alta
-- v34-§18-05 | tratamento | FR: «Je vous aime de toute la tendresse de mon cœur» | PT: «Amo-vos com toda a ternura do meu coração» | o namorado à criatura: «vous» → «vós» (sem marca de singular) | precedente: Escolhas gerais | confiança: média
+- v34-§18-05 | tratamento | FR: «Je vous aime de toute la tendresse de mon cœur» | PT: «Amo-te com toda a ternura do meu coração» | o namorado à criatura, uma só pessoa dentro do relato: «tu» (seção 6.2) | precedente: seção 6.2 | confiança: média
 
 #### §19
 
@@ -3049,7 +3049,7 @@ Respostas às perguntas G: aprovadas G-01, G-02, G-03 e G-06; G-04: «Saúde em 
 
 - v34-§22-01 | pontuação | FR: «qu’il n’y a de Providence que pour les riches et les méchants.» | PT: «que só há Providência para os ricos e os maus.» | a edição fecha com ponto uma pergunta; mantido o ponto, como a edição dá | precedente: como a edição dá (INSTRUCOES 6.6) | confiança: média
 - v34-§22-02 | tratamento | FR: «Ce que vous avez fait, mon ami ! levez les yeux et vous verrez que vous l’avez crucifié.» | PT: «O que fizeste, meu amigo! levanta os olhos e verás que o crucificaste.» | «mon ami» marca o singular; trecho em «tu» de «Ce que vous avez fait, mon ami !» até «l’avez crucifié»; depois volta o «vós» em «N’avez-vous pas encore blasphémé» (plural: «M.F.» na frase seguinte) | precedente: R-v27-01; lição 5 do ciclo 3 | confiança: baixa
-- v34-§22-03 | interjeição | FR: «Eh ! quoi, M.F., vous n’y pensez pas ?...» | PT: «Eh! quê, meus irmãos, não pensais nisso?...» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: v27 (Eh! quoi) | confiança: média
+- v34-§22-03 | interjeição | FR: «Eh ! quoi, M.F., vous n’y pensez pas ?...» | PT: «Como, meus irmãos, não pensais nisso?...» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: v27 (Eh! quoi) | confiança: média
 - v34-§22-04 | vocabulário | FR: «vicieux, colères, emportés, fornicateurs, adultères, blasphémateurs» | PT: «viciosos, coléricos, arrebatados, fornicadores, adúlteros, blasfemadores» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
 - v34-§22-05 | vocabulário | FR: «Vous n’avez pas la foi du péché originel» | PT: «Não tendes a fé no pecado original» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
 - v34-§22-06 | tratamento | FR: «Mais, mon ami, la religion ne vient donc pas à votre aide pour vous faire connaître toute la corruption originelle ? Et vous osez, misérable, blasphémer encore contre celui qui vous l’a donnée comme le plus grand don qu’il pouvait vous faire !» | PT: «Mas, meu amigo, a religião não vem então em teu auxílio para te fazer conhecer toda a corrupção original? E ousas, miserável, blasfemar ainda contra aquele que ta deu como o maior dom que podia fazer-te!» | «mon ami» e «misérable» marcam o singular; segundo trecho em «tu» de «Mais, mon ami» até o fim do §22 | precedente: R-v27-01; lição 5 do ciclo 3 | confiança: baixa
@@ -3058,13 +3058,13 @@ Respostas às perguntas G: aprovadas G-01, G-02, G-03 e G-06; G-04: «Saúde em 
 #### §23
 
 - v34-§23-01 | vocabulário | FR: «combien ne trouvons-nous pas d’impies» | PT: «quantos ímpios não encontramos» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
-- v34-§23-02 | tratamento | FR: «Ah ! malheureux, quels sont les châtiments qui vous attendent» | PT: «Ah, infelizes, quais são os castigos que vos esperam» | vocativo plural «infelizes» (há «vous attendent») | precedente: R-v27-01 | confiança: média
+- v34-§23-02 | tratamento | FR: «Ah ! malheureux, quels sont les châtiments qui vous attendent» | PT: «Ah! infelizes, quais são os castigos que vos esperam» | vocativo plural «infelizes» (há «vous attendent») | precedente: R-v27-01 | confiança: média
 
 #### §24
 
 - v34-§24-01 | vocabulário | FR: «des renégats, ou des apostats» | PT: «renegados, ou apóstatas» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: portugues/ (grep: «renegado» ocorre 2 vezes) | confiança: média
 - v34-§24-02 | vocabulário | FR: «il faut que le bon Dieu essuie toutes les fureurs de votre colère» | PT: «é preciso que o bom Deus suporte todos os furores da vossa cólera» | «essuyer» → «suportar» | precedente: nenhum | confiança: média
-- v34-§24-03 | tratamento | FR: «Ah ! malheureux, celui qui vous a tiré du néant» | PT: «Ah, infelizes! aquele que vos tirou do nada» | vocativo plural «infelizes» (há «seriez abîmés») | precedente: R-v27-01 | confiança: média
+- v34-§24-03 | tratamento | FR: «Ah ! malheureux, celui qui vous a tiré du néant» | PT: «Ah! infelizes, aquele que vos tirou do nada» | vocativo plural «infelizes» (há «seriez abîmés») | precedente: R-v27-01 | confiança: média
 - v34-§24-04 | vocabulário | FR: «sur ce pauvre grabat» | PT: «neste pobre catre» | «grabat» → «catre»; sem precedente | precedente: nenhum | confiança: baixa
 - v34-§24-05 | vocabulário | FR: «il me faille encore souffrir» | PT: «me seja preciso ainda sofrer» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
 - v34-§24-06 | vocabulário | FR: «ces jureurs et ces renieurs du saint nom de Dieu» | PT: «esses que juram e esses que renegam o santo nome de Deus» | «jureurs» e «renieurs» não têm equivalente exato: paráfrase | precedente: nenhum | confiança: baixa
@@ -3087,7 +3087,7 @@ Respostas às perguntas G: aprovadas G-01, G-02, G-03 e G-06; G-04: «Saúde em 
 - v34-§26-01 | erro da edição | FR: «II y en a qui, s’ils sont malheureux dans leur ménage» | PT: «Há quem, se é infeliz no seu lar» | «II» por «Il» (erro de impressão), lido pelo sentido | precedente: INSTRUCOES 6.7 | confiança: alta
 - v34-§26-02 | tratamento | FR: «Hélas ! mon ami, tout votre malheur vient de ce que vous y êtes entré avec une conscience toute couverte de péchés. Pensez à cela devant le bon Dieu, et vous verrez que c’est la vérité.» | PT: «Ai, meu amigo, toda a tua desgraça vem de teres entrado nele com uma consciência toda coberta de pecados. Pensa nisso diante do bom Deus, e verás que é a verdade.» | «mon ami» e «entré» (masculino singular) marcam o singular; trecho em «tu» de «Hélas ! mon ami» até «la vérité»; depois volta o «vós» em «Les ouvriers»; «de ce que» causal → «de teres entrado» (a construção com infinitivo pessoal) | precedente: R-v27-01; lição 5 do ciclo 3 | confiança: baixa
 - v34-§26-03 | vocabulário | FR: «Maudite bêche, maudite serpe, maudite charrue !» | PT: «Maldita enxada, maldita foice, maldito arado!» | «bêche» → «enxada»; «serpe» → «foice»; «charrue» é masculino em português: «maldito arado» | precedente: nenhum | confiança: baixa
-- v34-§26-04 | como a edição dá | FR: «Ne vous êtes-vous pas maudit vous même : “ Ah !» | PT: «Não vos amaldiçoastes vós mesmo: “Ah!» | a edição omite «en disant»; mantido, com os dois-pontos, como a edição dá | precedente: como a edição dá (INSTRUCOES 6.6) | confiança: média
+- v34-§26-04 | como a edição dá | FR: «Ne vous êtes-vous pas maudit vous même : “ Ah !» | PT: «Vede se não vos amaldiçoastes a vós mesmos: “Ah!» | a edição omite «en disant»; mantido, com os dois-pontos, como a edição dá | precedente: como a edição dá (INSTRUCOES 6.6) | confiança: média
 - v34-§26-05 | como a edição dá | FR: «dont une bonne partie ne s’accusent nullement, et n’y pensent pas même» | PT: «dos quais uma boa parte não se acusam de modo algum, e nem sequer pensam neles» | «une bonne partie… s’accusent… pensent»: plural depois de coletivo, mantido como a edição dá | precedente: como a edição dá | confiança: baixa
 - v34-§26-06 | vocabulário | FR: «vous maudissez de ce que le bon Dieu fait sa sainte volonté» | PT: «amaldiçoais porque o bom Deus faz a sua santa vontade» | «de ce que» causal → «porque» (o «parce que» do início virou «pois») | precedente: R-v28 (de ce que) | confiança: média
 - v34-§26-07 | vocabulário | FR: «ne feriez-vous pas mieux de lui dire» | PT: «não faríeis melhor em lhe dizer» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
@@ -3151,19 +3151,46 @@ Varri o rascunho atrás de pronome átono enclítico a verbo finito, olhando as 
 - v34-var-12 | sintaxe | PT: «estrangulou-o» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 - v34-var-13 | sintaxe | PT: «digo-vo-lo» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 - v34-var-14 | sintaxe | PT: «Retira-te» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
-- v34-var-15 | sintaxe | PT: «Direis-lhe» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v34-var-15 | sintaxe | PT: «Dir-lhe-eis» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 - v34-var-16 | sintaxe | PT: «pressionam-nos» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 - v34-var-17 | sintaxe | PT: «Blasfema-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 - v34-var-18 | sintaxe | PT: «enviou-lhe» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 - v34-var-19 | sintaxe | PT: «Blasfema-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
-- v34-var-20 | sintaxe | PT: «Amo-vos» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
-- v34-var-21 | sintaxe | PT: «Estou-vos» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v34-var-20 | sintaxe | PT: «Amo-te» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v34-var-21 | sintaxe | PT: «Sou-te» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 - v34-var-22 | sintaxe | PT: «Blasfema-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 - v34-var-23 | sintaxe | PT: «chamavam-lhe» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 - v34-var-24 | sintaxe | PT: «Blasfema-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
-- v34-var-25 | sintaxe | PT: «Refere-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v34-var-25 | sintaxe | PT: «Conta-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 - v34-var-26 | sintaxe | PT: «secou-lhe» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 
+
+#### Revisão 1: linhas novas (R-v34-01, R-v34-02, R-v34-03, R-v34-04, R-v34-05, R-v34-06, R-v34-07)
+
+- v34-rev-01 | tratamento | FR: «Que vous êtes heureuse d’avoir été choisie» | PT: «“Como és feliz por teres sido escolhida para ser a mãe de Deus!”» | §4 (R-v34-01): Isabel a Maria, uma só pessoa dentro do relato: «tu» (seção 6.2); Lc 1,42-45 é em «tu». | precedente: seção 6.2; Lc 1,42-45 (indicado pelo revisor) | confiança: alta
+- v34-rev-02 | tratamento | FR: «Je vous aime de toute la tendresse de mon cœur» | PT: «“Amo-te com toda a ternura do meu coração... Sou-te tão apegado que te adoro!”» | §18 (R-v34-01): o amante à criatura, uma só pessoa dentro do relato: «tu» (seção 6.2). | precedente: seção 6.2 | confiança: alta
+- v34-rev-03 | tratamento | PT: «“Porque foste causa de que se blasfemasse o nome do bom Deus, o teu filho morrerá, e o castigo não sairá da tua casa durante toda a tua vida.”» | §19 (R-v34-01): Natã a Davi, uma só pessoa: «tu» (seção 6.2); «blasfemou» → «blasfemasse» (subjuntivo depois de «causa de que»). | precedente: seção 6.2 | confiança: alta
+- v34-rev-04 | interjeição | PT: «Como, meus irmãos, não pensais nisso?...» | §22 (R-v34-02): «Eh quoi !» → «Como,» (seção 6.3; v06, v07, v10, v11). | precedente: v06, v07, v10, v11 | confiança: alta
+- v34-rev-05 | vocabulário | FR: «c’est un gros péché» | PT: «é um pecado grave, é preciso acusar-te» | §9 (R-v34-02): «gros péché» → «pecado grave» (seção 6.3; v09, v25). | precedente: v09, v25 | confiança: alta
+- v34-rev-06 | vocabulário | FR: «quoique ce soit un gros péché» | PT: «embora seja um pecado grave. – Mas» | §11 (R-v34-02): «gros péché» → «pecado grave» (seção 6.3; v09, v25). | precedente: v09, v25 | confiança: alta
+- v34-rev-07 | vocabulário | FR: «Il est rapporté» | PT: «Conta-se na história que havia um homem doente» | §24 (R-v34-02): «Il est rapporté (dans l’histoire)» → «Conta-se (na história)» (seção 6.3). | precedente: seção 6.3 | confiança: alta
+- v34-rev-08 | pontuação | FR: «N’a-t-on pas la douleur de voir sortir même de la bouche des enfants» | PT: «Temos até a dor de ver sair da boca das crianças» | §1 (R-v34-03): pergunta negativa que 1883 fecha com ponto: sentido afirmativo, sem «?»; «même» → «até», no lugar do «até» que já estava na frase. | precedente: seção 6.4 (Ficam); R-L3-03 | confiança: alta
+- v34-rev-09 | pontuação | FR: «N’avez-vous pas blasphémé» | PT: «Vede se não blasfemastes, meus irmãos, dizendo que só há Providência» | §22 (R-v34-03): pergunta negativa fechada com ponto: a fórmula do próprio sermão, «Vede se não…» (§14, §23), com o ponto de 1883 e sem «?». | precedente: seção 6.4 (Ficam); R-L3-03; v34 §14 | confiança: alta
+- v34-rev-10 | pontuação | PT: «Vede se não blasfemastes, quando vos acontece» | §22 (R-v34-03): mesma fórmula, segunda pergunta. | precedente: seção 6.4 (Ficam); R-L3-03 | confiança: alta
+- v34-rev-11 | gramática | PT: «sois tentados demais» | §22 (R-v34-04): plural do auditório (seção 6.2). | precedente: nenhum | confiança: alta
+- v34-rev-12 | pontuação | FR: «N’avez-vous pas encore blasphémé» | PT: «Vede ainda se não blasfemastes dizendo que sois tentados demais» | §22 (R-v34-03): mesma fórmula, terceira pergunta. | precedente: seção 6.4 (Ficam); R-L3-03 | confiança: alta
+- v34-rev-13 | pontuação | FR: «N’avez-vous pas encore maudit les instruments» | PT: «Vede ainda se não amaldiçoastes os instrumentos» | §26 (R-v34-03): pergunta negativa fechada com ponto: «Vede ainda se não…», com o ponto de 1883. | precedente: seção 6.4 (Ficam); R-L3-03 | confiança: alta
+- v34-rev-14 | pontuação | FR: «Ne vous êtes-vous pas maudit vous même» | PT: «Vede se não vos amaldiçoastes a vós mesmos:» | §26 (R-v34-03): pergunta negativa fechada com ponto: «Vede se não…»; «vós mesmos» no plural (R-v34-04). | precedente: seção 6.4 (Ficam); R-L3-03 | confiança: alta
+- v34-rev-15 | gramática | PT: «estivestes dispostos a fazê-lo» | §11 (R-v34-04): plural do auditório (seção 6.2). | precedente: nenhum | confiança: alta
+- v34-rev-16 | gramática | PT: «a fazê-lo vós mesmos. Quereis» | §14 (R-v34-04): plural do auditório (seção 6.2). | precedente: nenhum | confiança: alta
+- v34-rev-17 | pontuação | FR: «Ah ! malheureux» | PT: «Ah! infelizes, quais são os castigos» | §23 (R-v34-05): é o «Ah !» de 1883: «Ah!». | precedente: seção 6.3 | confiança: alta
+- v34-rev-18 | pontuação | PT: «Ah! infelizes, aquele que vos tirou» | §24 (R-v34-05): é o «Ah !» de 1883: «Ah!», e a vírgula do vocativo. | precedente: seção 6.3; seção 6.4 (Entram) | confiança: alta
+- v34-rev-19 | gramática | PT: «Dir-lhe-eis: “Ah! o mal» | §14 (R-v34-06): mesóclise com o futuro. | precedente: nenhum | confiança: alta
+- v34-rev-20 | gramática | PT: «que, da segunda vez, os fariam morrer» | §20 (R-v34-06): «on les ferait mourir» → «os fariam morrer». | precedente: nenhum | confiança: alta
+- v34-rev-21 | vocabulário | FR: «diable» | PT: «o diabo do bicho ou do trabalho» | §8 (R-v34-07): «diable de» é locução invariável. | precedente: nenhum | confiança: alta
+- v34-rev-22 | gramática | PT: «senão estarás perdido» | §9 (R-v34-07): «serás perdido» → «estarás perdido». | precedente: nenhum | confiança: alta
+- v34-rev-23 | interjeição | FR: «Hélas !» | PT: «Ai, como» | «Ai!» → «Ai,» juntado à frase seguinte, como nos sermões aprovados (seção 6.3); 10 ocorrências no sermão, a palavra seguinte em minúscula salvo nome próprio | precedente: seção 6.3 (259 «Ai,» nos aprovados, segundo a revisão) | confiança: alta
+- v34-rev-24 | interjeição | FR: «eh bien !» | PT: «pois bem, em» | «pois bem!» → «pois bem,» juntado à frase seguinte, como nos sermões aprovados (seção 6.3); 1 ocorrências no sermão, a palavra seguinte em minúscula salvo nome próprio | precedente: seção 6.3 (259 «Ai,» nos aprovados, segundo a revisão) | confiança: alta
 
 ### C. Segunda leitura
 
@@ -3207,6 +3234,8 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 
 **v34 — 5º domingo depois de Pentecostes, sobre o segundo Mandamento de Deus (tomo 2, ordem 12).** Tradução do francês, com epígrafe em verso (traduzida ao pé da letra), em 28 parágrafos e 9 notas (6 de 1893, 3 de 1883). Escolhas: «jurement» e «serment» → «juramento»; «mon ami» em «tu» nos cinco trechos com marca de singular (§9, §14, §22 duas vezes, §26); o «tu» do francês mantido nas falas de maldição; «M.F.» → «meus irmãos»; fórmulas mutiladas («S... N... de D...») como no francês; nota 8 com «SEV.» por «LEV.».
 
+**Revisão 1.** Tratamento: «tu» nas falas de Isabel a Maria (§4), do amante à criatura (§18) e de Natã a Davi (§19). Fórmulas: «Ai,» e «pois bem,», «Como,», «pecado grave», «Conta-se». Pontuação: as perguntas negativas fechadas com ponto dão o sentido afirmativo (§1) ou usam «Vede se não…» (§22, §26).
+
 ### G. Perguntas ao revisor
 
 - v34-G-01 | Epígrafe: verso rimado, traduzido ao pé da letra («Por Deus em vão não jurarás, nem por outra coisa igualmente.»), com o «tu» na forma verbal e a preposição «por» acrescentada. Alternativa sem «por»: «Deus em vão não jurarás…». Qual vale para v45, v46 e v48?
@@ -3227,6 +3256,39 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 605 # fail 0 
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
 - Lote v29 a v38: este sermão está entregue; os seguintes seguem sem interrupção.
+
+### Resposta à revisão 1 (v34)
+
+Li a revisão 1 do lote (veredito DEVOLVIDO) e as seções 6.2, 6.3 e 6.4 atualizadas. Respondo item a item; os antes → depois são literais do rascunho anterior e constam da especificação como mudanças.
+
+- R-v34-01 | APLICADO. §4: «“Como sois feliz por terdes sido escolhida para ser a mãe de Deus!”» → «“Como és feliz por teres sido escolhida para ser a mãe de Deus!”»; §18: «“Amo-vos com toda a ternura do meu coração... Estou-vos tão ligado que vos adoro!”» → «“Amo-te com toda a ternura do meu coração... Sou-te tão apegado que te adoro!”»; §19: «“Porque fostes causa de que se blasfemou o nome do bom Deus, o vosso filho morrerá, e o castigo não sairá da vossa casa durante toda a vossa vida.”» → «“Porque foste causa de que se blasfemasse o nome do bom Deus, o teu filho morrerá, e o castigo não sairá da tua casa durante toda a tua vida.”».
+- R-v34-02 | APLICADO. «Ai!» → «Ai,» e «pois bem!» → «pois bem,», «Eh quoi», «gros péché», «Il est rapporté»: §22: «Eh! quê, meus irmãos, não pensais nisso?...» → «Como, meus irmãos, não pensais nisso?...»; §9: «é um grande pecado, é preciso acusar-te» → «é um pecado grave, é preciso acusar-te»; §11: «embora seja um grande pecado. – Mas» → «embora seja um pecado grave. – Mas»; §24: «Refere-se na história que havia um homem doente» → «Conta-se na história que havia um homem doente»; §7 (1): «Ai! como» → «Ai, como»; §8 (1): «Ai! uma» → «Ai, uma»; §9 (1): «Ai! como» → «Ai, como»; §11 (1): «Ai! pobre» → «Ai, pobre»; §12 (1): «Ai! a» → «Ai, a»; §13 (1): «Ai! quantas» → «Ai, quantas»; §14 (1): «Ai! quantos» → «Ai, quantos»; §23 (1): «Ai! neste» → «Ai, neste»; §26 (2): «ai! quantos» → «ai, quantos»; «pois bem! em» → «pois bem, em»; §27 (1): «Ai! quantos» → «Ai, quantos».
+- R-v34-03 | APLICADO. §1: «Não temos a dor de ver sair até da boca das crianças» → «Temos até a dor de ver sair da boca das crianças»; §22: «Não blasfemastes, meus irmãos, dizendo que só há Providência» → «Vede se não blasfemastes, meus irmãos, dizendo que só há Providência»; §22: «Não blasfemastes, quando vos acontece» → «Vede se não blasfemastes, quando vos acontece»; §22: «Não blasfemastes ainda dizendo que sois tentados demais» → «Vede ainda se não blasfemastes dizendo que sois tentados demais»; §26: «Não amaldiçoastes ainda os instrumentos» → «Vede ainda se não amaldiçoastes os instrumentos»; §26: «Não vos amaldiçoastes vós mesmo:» → «Vede se não vos amaldiçoastes a vós mesmos:», com o ponto de 1883 no fim e sem «?».
+- R-v34-04 | APLICADO. §22: «sois tentado demais» → «sois tentados demais»; §11: «estivestes disposto a fazê-lo» → «estivestes dispostos a fazê-lo»; §14: «a fazê-lo vós mesmo. Quereis» → «a fazê-lo vós mesmos. Quereis».
+- R-v34-05 | APLICADO. §23: «Ah, infelizes, quais são os castigos» → «Ah! infelizes, quais são os castigos»; §24: «Ah, infelizes! aquele que vos tirou» → «Ah! infelizes, aquele que vos tirou».
+- R-v34-06 | APLICADO. §14: «Direis-lhe: “Ah! o mal» → «Dir-lhe-eis: “Ah! o mal»; §20: «que, da segunda vez, se os faria morrer» → «que, da segunda vez, os fariam morrer».
+- R-v34-07 | APLICADO. §8: «a diaba de animal ou de trabalho» → «o diabo do bicho ou do trabalho»; §9: «senão serás perdido» → «senão estarás perdido».
+
+- R-L3-01 | APLICADO. As falas de Isabel a Maria (§4), do amante à criatura (§18) e de Natã a Davi (§19) passaram a «tu»; as linhas v34-§4-03 e v34-§18-05 foram corrigidas no lugar (texto antigo abaixo). Reli as outras falas dos relatos: «Tende paciência, meus filhos» e «Em vez de litigar… dai a de baixo» são ditas a vários; a imprecação do §13 repete o próprio francês («que tu crèves… tant vous me tourmentez»: «tu» e «vous» na mesma fala, como a edição), e fica como está; as demais são citações do Senhor ao povo ou orações.
+- R-L3-02 | APLICADO. «Ai!» → «Ai,», «pois bem!» → «pois bem,», «Eh quoi» → «Como,» (§22), «grande pecado» → «pecado grave» (§9, §11) e «Refere-se» → «Conta-se» (§24). O §4 («un grand péché», «pronunciar o nome do bom Deus em vão é um grande pecado») fica, porque o francês é «grand péché» e não «gros péché». «Que pesar» (§15) já estava certo.
+- R-L3-03 | APLICADO. §1, §22 (três) e §26 (duas), conforme o revisor; a varredura do francês não achou outro caso fechado com ponto neste sermão («combien ne trouvons-nous pas d’impies», §23, é exclamativo de quantidade e já afirma).
+- R-L3-04 | APLICADO. Especificação, log (linhas v34-rev-NN novas, duas linhas antigas corrigidas no lugar e as citações do português acompanhando as correções) e F atualizados.
+
+Respostas às perguntas G: aprovada G-01 (a epígrafe, só para o v34), G-02 (o «tu» de «mon ami», R-L3-01), G-03 a G-10; em G-04, «Pardi!… mardi!…» ficam em francês.
+
+Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « », para o verificador não tomá-las por citação):
+
+- (antigo) v34-§4-03 | tratamento | FR: ‹Que vous êtes heureuse d’avoir été choisie› | PT: ‹Como sois feliz por terdes sido escolhida› | Isabel a Maria: ‹vous› → ‹vós›; ‹Que… ! › exclamativo → ‹Como…!›; a concordância feminina (‹choisie›) vai para ‹escolhida› | precedente: Escolhas gerais (vós) | confiança: média
+- (antigo) v34-§18-05 | tratamento | FR: ‹Je vous aime de toute la tendresse de mon cœur› | PT: ‹Amo-vos com toda a ternura do meu coração› | o namorado à criatura: ‹vous› → ‹vós› (sem marca de singular) | precedente: Escolhas gerais | confiança: média
+
+#### H (revisão 1)
+
+- `verificar-espec v34`: «especificação com 0 problema(s)» (30 dúvidas, 44 mudanças, 5 exames).
+- `medir-rascunho v34`: 28 parágrafos; erros 0; avisos 5; os avisos novos de contagem de frases estão examinados na especificação.
+- `verificar-diario v34`: diário com 0 citação(ões) que não estão nos textos.
+- Testes: `node --test "ferramentas/testes/*.test.mjs"` → pass 605 fail 0.
+- Escrevi só dentro de `dados/homilias/vianney/oficina/` (rascunho, especificação e este diário).
+- Entregue para revisão.
 
 ## v35 — Sobre a Comunhão (6º domingo depois de Pentecostes) (ciclo 3)
 
