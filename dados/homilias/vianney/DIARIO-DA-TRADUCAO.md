@@ -2544,3 +2544,66 @@ conclusão.
 - **Avisos.** Quatro de frases (§2, §7, §11, §15), pelos «Ai,» e «Pois
   bem,» juntados à frase seguinte; um de palavra francesa na nota 18, que é
   o título da obra. Nenhuma frase omitida.
+
+## v33 — Quarto domingo depois de Pentecostes, «Sobre a Esperança»
+
+Tarefa 2-12, 22/12/2026. Conferência: `revisao-traducao/v33.json`. Do lote
+de dez (v29 a v38) da oficina de tradução (`oficina/`): primeira redação,
+especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); revisão em `oficina/revisaoopus.md`, com
+duas devoluções antes da aprovação: a do lote e a revisão 2 do v33, por
+duas decisões que não tinham entrado no texto. Cerca de 7.100 palavras em
+21 parágrafos e 13 notas (12 de 1893, 1 de 1883). §1–§3: o que é a
+esperança (a felicidade do céu, Santo Agostinho e São Jerônimo, Santa
+Catarina de Sena). §4–§21: a esperança consola nas provações (Jó), dá
+confiança na misericórdia (o filho pródigo, Madalena, a Samaritana), nas
+necessidades temporais, nas penas (São Sinforiano, São Francisco de Sales),
+na Santíssima Virgem, nas doenças; é universal, sem presunção e sem
+desespero; conclusão sobre o orgulho.
+
+- **Cabeçalho e epígrafe.** Duas linhas: «QUARTO DOMINGO DEPOIS DE
+  PENTECOSTES» e «Sobre a Esperança», com a maiúscula do título francês. A
+  linha latina fica idêntica, inclusive «Dominant», que a edição imprime no
+  lugar de «Dominum» da Vulgata; «(S.Matthieu, XXII, 37.)» → «(Mt 22,37)».
+- **Tratamento.** «Vós» aos fiéis. «Tu» onde o francês fala a um só: a voz
+  que fala a Santo Agostinho (§2, «Ah! meu caro amigo Agostinho, tu me crês
+  ainda sobre a terra»); a mulher de Jó (§4, «Tu o vês, o teu Deus, que
+  serves»); Deus ao pecador que morreu no pecado (§7, «eu que desejava
+  tanto perdoar-te!»); a mãe de São Sinforiano (§9) e Santa Felicidade ao
+  filho (§17); o padre ao jovem, com «mon ami» (§12). Passaram a «tu» na
+  revisão (R-v33-01) o filho pródigo ao pai (§5, «Meu terno pai, pequei
+  contra ti») e Jesus a Madalena (§8, «Vai procurar os meus irmãos»). O
+  jovem chama o padre «meu padre» (§12).
+- **Parênteses de 1883.** Os vinte e um, cada um em volta da palavra
+  portuguesa correspondente; no §1, «não deixaria (de) amar o bom Deus»,
+  para o «(pas que)» do francês.
+- **O que ficou como a edição dá.** O «2º» do §4 sem «1º» antes; as aspas
+  de três níveis da parábola (§5) e a citação de São João Crisóstomo (§19),
+  que abrem e não fecham; o anacoluto do §16 («Perguntava-se um dia a uma
+  pobre mulher que…»); «pelo seu profeta Miqueias» com a nota em Isaías
+  (§7, nota 9); o fim em reticências, «Eu vo-la desejo...» (§21).
+- **Erros da edição lidos pelo sentido.** «là» por «la» (§4, «a virtude da
+  esperança»); «II» por «Il» (§19, «É preciso ainda tomar cuidado»).
+- **Pontuação.** A pergunta negativa que 1883 fecha com ponto, com o
+  sentido afirmativo e o ponto (R-v33-03): «Poderá bem dizer-nos» (§7).
+  «Hélas !» → «Ai,» e «Eh bien !» → «Pois bem,».
+- **Vocabulário.** «Salut en Jésus-Christ», a saudação das cartas →
+  «Saúde em Jesus Cristo Nosso Senhor» (§2, G-04); «fumier» → «monturo»,
+  nas três vezes do §4, como no v25 (G-05); «dans la vue de» → «com a
+  intenção de» (§1, §2, §3, §13); «de ce que», causal → «porque» (§5);
+  «remettre un péché» → «perdoar» (§20, «lhe teria perdoado o pecado»); «il
+  ne faut pas», como proibição → «que não o incomodasse» (§18).
+- **Notas.** De 1883: a nota 12, «Marcas, provas.», que explica «montres»;
+  por isso o texto diz «as mostras[^12]» (§9), e não «as marcas», que a
+  nota repetiria. De 1893: as referências bíblicas no padrão brasileiro
+  («Jr 17,5.7.», como «Mt 16,27.28.») e a nota 13, «Com pouca devoção.».
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; trinta da revisão 1 e quatro da revisão 2 do v33, todas na
+  conferência (34 mudanças, 30 dúvidas): o tratamento, as fórmulas, a
+  pergunta do §7, os sentidos acima, «Tu o vês» (§4), «será bem porque o
+  teremos querido» (§7), «de antes morrer do que jamais declarar» (§10),
+  «não buscaríamos senão a Deus só» (§13), «logo mudam a sua dor em
+  doçura» (§16), «Saúde» e «monturo».
+- **Avisos.** Três de frases (§4, §7, §17), pelos «Ai,» juntados à frase
+  seguinte; um de «meus irmãos» no §8, em que o segundo é o «mes frères» de
+  Jesus a Madalena, e não o vocativo do pregador. Nenhuma frase omitida.

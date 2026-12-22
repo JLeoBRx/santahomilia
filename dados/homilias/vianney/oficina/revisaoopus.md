@@ -23,7 +23,7 @@ seção 9).
 |---|---|---|
 | 1 | v27 | aprovado na revisão 2 e fechado (2026-12-21): `portugues/v27.txt`, `revisao-traducao/v27.json`, entrada no diário oficial; aprovado pelo responsável em 2026-12-21 |
 | 2 | v28 | aprovado na revisão 2 e fechado (2026-12-22): `portugues/v28.txt`, `revisao-traducao/v28.json`, entrada no diário oficial; aprovado pelo responsável em 2026-12-22 («Aprovar v28 e seguir») |
-| 3 | v29 a v38 (lote de 10) | autorizado pelo responsável em 2026-12-22; entregue pelo tradutor; revisão 1 do lote (2026-12-22): DEVOLVIDO, os dez; resposta entregue; revisão 2 do lote (2026-12-22): APROVADO PARA FECHAMENTO, nove; o v33 DEVOLVIDO na revisão 2 do v33 (duas respostas G não aplicadas); fechamento pelo revisor, um sermão por commit |
+| 3 | v29 a v38 (lote de 10) | autorizado pelo responsável em 2026-12-22; entregue pelo tradutor; revisão 1 do lote (2026-12-22): DEVOLVIDO, os dez; resposta entregue; revisão 2 do lote (2026-12-22): APROVADO PARA FECHAMENTO, nove; o v33 DEVOLVIDO na revisão 2 do v33 (duas respostas G não aplicadas), resposta conferida e APROVADO PARA FECHAMENTO; os dez fechados pelo revisor em 2026-12-22, um sermão por commit; aguarda a avaliação do responsável |
 
 ## Próxima tarefa
 
@@ -1452,4 +1452,18 @@ e as de vocabulário de «Salut» e «fumier») corrigidas no lugar, com o texto
 antigo guardado na resposta; a parte F atualizada; `medir-rascunho`,
 `verificar-espec`, `verificar-diario` e os testes; commit «Vianney 2-12
 (oficina): resposta à revisão 2 do v33», push, e pare.
+
+### Conferência da resposta à revisão 2 do v33 — 2026-12-22
+
+**Veredito: APROVADO PARA FECHAMENTO.**
+
+- R2-v33-01 e R2-v33-02 aplicados: no rascunho, as quatro trocas e nada
+  mais («Saúde em Jesus Cristo» no §2; «monturo» três vezes no §4).
+- Especificação: quatro mudanças novas e as dúvidas dos dois itens
+  atualizadas; nada mais mudou (comparado item por item).
+- Log: as linhas v33-§2-02, v33-§4-02, v33-G-04, v33-G-05 e a de termos sem
+  precedente corrigidas no lugar, com o texto antigo guardado na resposta;
+  linhas novas v33-rev2-01 e v33-rev2-02.
+- `medir-rascunho` sem erro (os mesmos quatro avisos, examinados);
+  `verificar-espec` e `verificar-diario` limpos.
 
