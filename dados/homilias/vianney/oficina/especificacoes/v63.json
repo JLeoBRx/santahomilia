@@ -1,0 +1,155 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "paragrafo 2",
+   "frances": "“ O heureuse et bonne nouvelle ! ô mort, venez bientôt ! ah ! qu’il y a longtemps que je vous désire !",
+   "traducao": "“Ó feliz e boa notícia! ó morte, vem depressa! ah! quanto tempo há que te desejo!",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "– “ Mon fils, à cela un médecin répondrait mieux que moi ; tout au plus, vous dirai-je que votre âme est en fort bon état",
+   "traducao": "– “Meu filho, a isso um médico responderia melhor do que eu; no máximo, dir-te-ei que a tua alma está em muito bom estado",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "“ Monseigneur, dois-je bientôt mourir ? ”",
+   "traducao": "“Senhor Bispo, devo morrer em breve?”",
+   "nota": "«Senhor Bispo»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "Est-ce la souffrance, la pauvreté, qui vous a ainsi dégoûté de la vie ?",
+   "traducao": "É o sofrimento, a pobreza, que te fez perder assim o gosto da vida?",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "O misérable vie, comment peut-on s’attacher si fort à toi !...",
+   "traducao": "Ó miserável vida, como se pode apegar tanto a ti!...",
+   "nota": "«a ti»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "Saint Paul écrivant aux Hébreux leur dit : “ Nous sommes ici comme de pauvres bannis",
+   "traducao": "São Paulo, escrevendo aos hebreus, lhes diz: “Aqui somos como pobres desterrados",
+   "nota": "«desterrados»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "un pauvre homme nommé Préneste, depuis longtemps perclus de tous ses membres",
+   "traducao": "um pobre homem chamado Preneste, havia muito tempo paralítico de todos os membros",
+   "nota": "«Preneste»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Lorsqu’ils eurent chanté un moment, ils entendirent une agréable musique d’anges. Oh ! leur dit le moribond, n’entendez-vous pas les anges qui chantent ? laissez, laissez-les chanter ! ”",
+   "traducao": "Quando tinham cantado por um momento, ouviram uma agradável música de anjos. Oh! disse-lhes o moribundo, não ouvis os anjos que cantam? deixai, deixai-os cantar!”",
+   "nota": "aspas"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "rongée par un chancre et dévorée par les vers",
+   "traducao": "roída por um cancro e devorada pelos vermes",
+   "nota": "«cancro»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "“ Pourquoi lui disait-on, demandez-vous à Dieu un surcroît de souffrances ? vous êtes déjà couvert de plaies. ”",
+   "traducao": "“Por que, diziam-lhe, pede o senhor a Deus um acréscimo de sofrimentos? já está coberto de chagas.”",
+   "nota": "«o senhor»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "Voyez ce grand pape Innocent Ier",
+   "traducao": "Vede esse grande papa Inocêncio I",
+   "nota": "«Inocêncio»"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "mais voyez sainte Paule. Cette dame romaine",
+   "traducao": "mas vede Santa Paula. Essa dama romana",
+   "nota": "«Santa Paula»"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "La foule voyant ce bon vieillard attaché à la croix, voulaient mettre en pièces le proconsul",
+   "traducao": "A multidão, vendo esse bom velho preso à cruz, queriam despedaçar o procônsul",
+   "nota": "plural"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "sa tante sainte Tharsille",
+   "traducao": "a sua tia Santa Tarsila",
+   "nota": "«Tarsila»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "Voyez encore saint Nicolas de Tolentin[^23].",
+   "traducao": "Vede ainda São Nicolau de Tolentino[^23].",
+   "nota": "«Tolentino»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "appela son écuyer et lui dit",
+   "traducao": "chamou o seu escudeiro e lhe disse",
+   "nota": "«escudeiro»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "Quelle étrange conduite, M. F. ?",
+   "traducao": "Que conduta estranha, meus irmãos?",
+   "nota": "«M. F.»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "il lui dit : “ Viens ici, mon ami, qui es-tu ? ”",
+   "traducao": "disse-lhe: “Vem cá, meu amigo, quem és tu?”",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "Nous lisons dans l’Écriture sainte[^26], qu’Abimélech, prince fier et orgueilleux",
+   "traducao": "Lemos na Sagrada Escritura[^26], que Abimelec, príncipe soberbo e orgulhoso",
+   "nota": "«Abimelec»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "N’avais-je pas raison de vous dire que la mort est douce et consolante pour un bon chrétien ; car elle le délivre de toutes les misères de la vie et le met en possession des biens éternels.",
+   "traducao": "Eu tinha razão de vos dizer que a morte é doce e consoladora para um bom cristão; pois ela o liberta de todas as misérias da vida e o põe em posse dos bens eternos.",
+   "nota": "afirmativa"
+  },
+  {
+   "bloco": "nota 7 1893",
+   "frances": "ROM. XII, 24.",
+   "traducao": "Rm 12,24.",
+   "nota": "número"
+  },
+  {
+   "bloco": "nota 1 1893",
+   "frances": "Satutum est hominibus SEMEL mori. HEBR. IX, 27.",
+   "traducao": "Satutum est hominibus SEMEL mori. Hb 9,27.",
+   "nota": "«Satutum»"
+  },
+  {
+   "bloco": "nota 12 1893",
+   "frances": "Ibid. au 23 janvier, saint Clément, évêque d’Ancyre et martyr.",
+   "traducao": "Ibid. em 23 de janeiro, São Clemente, bispo de Ancira e mártir.",
+   "nota": "«Ancira»"
+  },
+  {
+   "bloco": "nota 22 1893",
+   "frances": "Dicite jusio quoniam bene, quoniam fructum adinventionum suarum comedet. IS. III, 10.",
+   "traducao": "Dicite jusio quoniam bene, quoniam fructum adinventionum suarum comedet. Is 3,10.",
+   "nota": "«jusio»"
+  }
+ ],
+ "exames": {
+  "paragrafo 15: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 20 e o português 18. A diferença de 2 vem de: «Hélas !» (1), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida. Uma frase a mais no francês, além do «hélas !» (que o português junta à frase seguinte em «Ai, do que fora…»): o «Eh !» de «Eh ! M.F., pouvons-nous», que o português une em «Ora, meus irmãos, podemos…».",
+  "paragrafo 16: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 29 e o português 25. A diferença de 4 vem de: «Hélas !» (1), «Eh bien !» (1) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida. Duas frases a mais no francês, além do «Hélas !» e do «Eh bien !» (que o português junta à frase seguinte): o «M. F. ?» de «Quelle étrange conduite, M. F. ?», em que a ferramenta conta «M. F.» e «F. ?» como duas frases, e o português traz «meus irmãos?» numa só.",
+  "nota 1 1893: francês": "A palavra «est» pertence ao latim da nota («Satutum est hominibus SEMEL mori»), copiado letra por letra; a tradução da nota é só a referência «Hb 9,27.».",
+  "nota 17 1893: francês": "A palavra «est» pertence ao latim da nota («Non est oblectamentum super cordis gaudium»), copiado letra por letra; a tradução da nota é só a referência «Eclo 30,16.»."
+ }
+}

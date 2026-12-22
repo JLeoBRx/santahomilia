@@ -14993,3 +14993,366 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
 - Lote v49 a v58: este sermão está entregue; os seguintes seguem sem interrupção.
 - Entregue para revisão.
+
+## v63 — Sobre a morte do justo (23º domingo depois de Pentecostes) (ciclo 6)
+
+### A. Ficha
+
+- Sermão v63, tomo 3, ordem 19 no tomo; tarefa 2-15 (o registro é feito pelo revisor, não por mim).
+- Rascunho: `oficina/rascunhos/v63.txt`. Especificação: `oficina/especificacoes/v63.json`.
+- Tamanho (só parágrafos): 17 parágrafos; francês 5307 palavras, português 4795 (razão 0.90). 24 «M.F.» no francês, 26 «meus irmãos» no português.
+- Notas: 29 (de 1893: 1, 3, 4, 6, 7, 8, 9, 10, 11, 12, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29; de 1883: 2, 5, 13).
+- «mon ami» (e variantes de apóstrofe a um só ouvinte) no francês: 1. Cada ocorrência tem linha de tratamento no log, com o começo e o fim de cada trecho em «tu» e a marca de singular.
+- Parênteses de 1883: 4 «(» no francês, o mesmo número no português (a ferramenta confere por bloco); cada um tem linha no log.
+- Cabeçalho: duas linhas: «VIGÉSIMO TERCEIRO DOMINGO DEPOIS DE PENTECOSTES» e «Sobre a morte do justo». Epígrafe do Salmo 114,15 (numeração da Vulgata: 115,15): o latim em uma linha, letra por letra, a linha francesa («La mort des justes est précieuse aux yeux du Seigneur.») em uma linha, e a referência «(Sl 115,15)», como a edição dá o número («PS. CXV, 15.»).
+- Plano do sermão: §1 a morte do pecador e a do justo, e o plano em dois pontos; I (§2–§12) as vantagens de uma boa morte: o camponês de São Francisco de Sales (§2), a vida como misérias (§3), a morte que liberta (§4), a alegria dos santos (§5–§9), o que o justo deixa e leva consigo (§10–§12); II (§13–§17) os meios de bem morrer: uma santa vida, a penitência (Abimelec, Saul, Absalão) e a conformidade com a morte de Cristo.
+- Personagens e exemplos: São Jerônimo (§2); São Francisco de Sales e o camponês doente (§2); Preneste (§4); Santa Liduína e São Clemente (§5); Inocêncio I e Santo Inácio (§7); Santo André, São Lourenço e Santa Paula (§8); São Paulo (§9); o rei Ezequias (§11); Santa Tarsila, São Nicolau de Tolentino e Santa Teresa (§12); o religioso de Pedro Damião (§15); Abimelec, Saul e Absalão (§16).
+- Particularidades: um único «mon ami» (§16, o soldado amalecita de Saul), e o «tu» começa nessa frase («Viens ici, mon ami, qui es-tu ?») e fica nas falas seguintes de Saul. O bispo ao camponês (§2) em «tu» (sacerdote a um fiel), o camponês ao bispo em «o senhor» e «Senhor Bispo»; o fiel «Mes amis» de São Jerônimo ao auditório (§2) em «vós». Abimelec ao escudeiro (§16) e o moribundo Saul: o francês já usa «tu». «M. F.» com espaço no §3 e no §16 (grafia da edição). Quatro parênteses de 1883.
+- Latim no corpo do sermão: nenhum; o latim está na epígrafe e nas notas 1, 3, 17, 21, 22 e 24. Nas notas o latim vai sem espaço antes de «: ? ;» (a ferramenta de medida só aceita esse espaço no latim da epígrafe).
+- Lições dos ciclos anteriores aplicadas: citações copiadas do arquivo e `verificar-diario` rodado antes da entrega; «antes» literal guardado em cada mudança; «tu» em relato e em «mon ami» (R-L3-01); fórmulas fixas (6.3); pergunta negativa fechada com ponto, em sentido afirmativo (R-L3-03); plural ao auditório; notas de 1883 que explicam uma palavra francesa (a palavra fica no texto); «1Pd».
+
+### B. Log, parágrafo a parágrafo
+
+#### Cabeçalho e epígrafe
+
+- v63-cab-01 | estrutura | FR: «XXIIIe DIMANCHE APRÈS LA PENTECÔTE / Sur la mort du juste» | PT: «VIGÉSIMO TERCEIRO DOMINGO DEPOIS DE PENTECOSTES / Sobre a morte do justo» | duas linhas na ordem do francês; «XXIIIe» → «VIGÉSIMO TERCEIRO»; «juste» (substantivo) → «justo» | precedente: v60, v61, v62 | confiança: alta
+- v63-epi-01 | latim | FR: «Pretiosa in conspectu Domini, mors sanctorum ejus.» | PT: «Pretiosa in conspectu Domini, mors sanctorum ejus.» | latim letra por letra, em uma linha | precedente: INSTRUCOES 6.8 | confiança: alta
+- v63-epi-02 | vocabulário | FR: «La mort des justes est précieuse aux yeux du Seigneur.» | PT: «A morte dos justos é preciosa aos olhos do Senhor.» | tradução direta, uma linha como a edição | precedente: nenhum | confiança: alta
+- v63-epi-03 | referência | FR: «(PS. CXV, 15.)» | PT: «(Sl 115,15)» | «PS. CXV, 15.» → «Sl 115,15» (a edição cita o Salmo pela Vulgata) | precedente: seção 6.8; ponto de atenção do ciclo 6 | confiança: alta
+
+#### §1
+
+- v63-§1-01 | fórmula | FR: «La mort, M.F., est un juste sujet de trouble et de frayeur pour le pécheur impénitent» | PT: «A morte, meus irmãos, é justo motivo de perturbação e de pavor para o pecador impenitente» | «M.F.» → «meus irmãos»; «frayeur» → «pavor» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v63-§1-02 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (2 no francês, 2 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v63-§1-03 | vocabulário | FR: «Accablé de douleur, assiégé de la pensée du jugement qu’il va subir» | PT: «Acabrunhado de dor, assediado pelo pensamento do julgamento que vai sofrer» | «accablé» → «acabrunhado»; «assiégé» → «assediado» | precedente: nenhum | confiança: média
+- v63-§1-04 | vocabulário | FR: «il se voit comme abandonné des créatures et de Dieu même» | PT: «vê-se como abandonado das criaturas e do próprio Deus» | «Dieu même» → «o próprio Deus» | precedente: nenhum | confiança: alta
+- v63-§1-05 | vocabulário | FR: «l’homme de bien qui aura vécu selon l’Évangile, marché sur les traces de Jésus-Christ même» | PT: «o homem de bem que tiver vivido segundo o Evangelho, andado nas pegadas do próprio Jesus Cristo» | «marcher sur les traces» → «andar nas pegadas»; futuro anterior do subjuntivo | precedente: nenhum | confiança: média
+- v63-§1-06 | vocabulário | FR: «de leurs chagrins, de leurs tentations» | PT: «dos seus desgostos, das suas tentações» | «chagrin» (substantivo) → «desgosto» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v63-§1-07 | vocabulário | FR: «il n’est point d’hommes, et même jusqu’aux plus scandaleux qui ne désirent et ne souhaitent cette précieuse mort» | PT: «não há homens, mesmo os mais escandalosos, que não desejem e não almejem essa preciosa morte» | «souhaiter» → «almejar» | precedente: nenhum | confiança: média
+- v63-§1-08 | vocabulário | FR: «comme je désire ardemment que vous fassiez tous une bonne mort» | PT: «como desejo ardentemente que todos façais uma boa morte» | tradução direta | precedente: grep: «ardentemente» (v15, v20, v26, v33, v40) | confiança: alta
+- v63-§1-09 | estrutura | FR: «en vous montrant 1° les avantages d’une bonne mort, et 2° les moyens de la rendre bonne» | PT: «mostrando-vos 1º as vantagens de uma boa morte, e 2º os meios de torná-la boa» | «1°» → «1º» | precedente: INSTRUCOES 6.5 | confiança: alta
+
+#### §2
+
+- v63-§2-01 | estrutura | FR: «I. – Si nous devions mourir deux fois, nous pourrions en exposer une» | PT: «I. – Se devêssemos morrer duas vezes, poderíamos arriscar uma» | «I. –» fica como a edição dá; «exposer» → «arriscar» | precedente: INSTRUCOES 6.6 | confiança: alta
+- v63-§2-02 | vocabulário | FR: «Là où l’arbre tombe, il reste.» | PT: «Onde a árvore cai, aí fica.» | tradução direta da sentença (Eclo 11,3, nota 3) | precedente: nenhum | confiança: alta
+- v63-§2-03 | sintaxe | FR: «Devrions-nous passer par les flammes du purgatoire, nous sommes sûrs d’y arriver.» | PT: «Ainda que devêssemos passar pelas chamas do purgatório, estamos certos de chegar lá.» | inversão concessiva: «ainda que» + imperfeito do subjuntivo | precedente: INSTRUCOES 6.4 | confiança: média
+- v63-§2-04 | vocabulário | FR: «nous mourrons infailliblement dans le péché[^2]» | PT: «morreremos infalivelmente no pecado[^2]» | «infailliblement» → «infalivelmente» | precedente: nenhum | confiança: alta
+- v63-§2-05 | vocabulário | FR: «Mais, M.F., la mort, par elle-même, n’est pas si effrayante qu’on veut bien le croire, puisqu’il ne tient qu’à nous» | PT: «Mas, meus irmãos, a morte, por si mesma, não é tão assustadora como se quer crer, porquanto só depende de nós» | «effrayante» → «assustadora»; «puisque» → «porquanto» | precedente: nenhum | confiança: média
+- v63-§2-06 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v63-§2-07 | nome próprio | FR: «Saint Jérôme était près de mourir» | PT: «São Jerônimo estava para morrer» | «Jérôme» → «Jerônimo» | precedente: grep: «São Jerônimo» (v15, v19, v28, v33, v38) | confiança: alta
+- v63-§2-08 | tratamento | FR: «“ O heureuse et bonne nouvelle ! ô mort, venez bientôt ! ah ! qu’il y a longtemps que je vous désire !» | PT: «“Ó feliz e boa notícia! ó morte, vem depressa! ah! quanto tempo há que te desejo!» | São Jerônimo à morte (uma só): o francês usa «vous» a uma só; «tu» no português (G-01) | precedente: R-L3-01; grep: «quanto tempo há» (v24) | confiança: baixa
+- v63-§2-09 | tratamento | FR: «“ Mes amis, pour ne pas craindre (la mort) et la trouver douce» | PT: «“Meus amigos, para não temer (a morte) e achá-la doce» | «Mes amis» ao auditório em torno: plural, «vós»; o parêntese de 1883 «(la mort)» → «(a morte)» | precedente: INSTRUCOES 6.8 | confiança: alta
+- v63-§2-10 | parêntese | FR: «(la mort)» | PT: «(a morte)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v63-§2-11 | vocabulário | FR: «Saint François de Sales visitant son diocèse, fut prié de venir auprès d’un bon paysan malade» | PT: «São Francisco de Sales, visitando a sua diocese, foi rogado a vir junto de um bom camponês doente» | «fut prié» → «foi rogado» | precedente: grep: «São Francisco de Sales» (v09, v17, v18, v25, v28) | confiança: média
+- v63-§2-12 | vocabulário | FR: «trouva dans ce mourant un jugement encore fort sain» | PT: «achou nesse moribundo um juízo ainda muito sadio» | «mourant» → «moribundo» | precedente: grep: «moribundo» (v05, v06, v14, v19, v20) | confiança: alta
+- v63-§2-13 | tratamento | FR: «“ Monseigneur, dois-je bientôt mourir ? ”» | PT: «“Senhor Bispo, devo morrer em breve?”» | o camponês ao bispo: deferência; «Monseigneur» → «Senhor Bispo» | precedente: grep: «Senhor Bispo» (v25) | confiança: alta
+- v63-§2-14 | tratamento | FR: «– “ Mais encore, Monseigneur, croyez-vous que je meure ? ”» | PT: «– “Mas ainda, Senhor Bispo, o senhor crê que eu morra?”» | o camponês ao bispo: «o senhor» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v63-§2-15 | tratamento | FR: «– “ Mon fils, à cela un médecin répondrait mieux que moi ; tout au plus, vous dirai-je que votre âme est en fort bon état, et peut-être dans un autre temps, n’auriez-vous pas d’aussi bonnes dispositions.» | PT: «– “Meu filho, a isso um médico responderia melhor do que eu; no máximo, dir-te-ei que a tua alma está em muito bom estado, e talvez em outro tempo não terias tão boas disposições.» | o bispo ao camponês: sacerdote a um fiel, «Mon fils», «tu» (R-L3-01); mesóclise de «dirai-je» → «dir-te-ei» (G-02) | precedente: R-L3-01; INSTRUCOES 6.2 | confiança: média
+- v63-§2-16 | tratamento | FR: «Ce que vous avez donc de mieux à faire, c’est de vous abandonner entièrement à la providence et à la miséricorde de Dieu ; afin qu’il dispose de vous selon son bon plaisir.» | PT: «O que tens, pois, de melhor a fazer é abandonar-te inteiramente à providência e à misericórdia de Deus; a fim de que ele disponha de ti segundo o seu bom prazer.» | continua o «tu» do bispo ao camponês | precedente: R-L3-01 | confiança: média
+- v63-§2-17 | tratamento | FR: «– “ Monseigneur, reprit le paysan, ce n’est pas la crainte de mourir qui me fait vous demander si je mourrai de cette maladie» | PT: «– “Senhor Bispo, retomou o camponês, não é o temor de morrer que me faz perguntar-lhe se morrerei desta doença» | o camponês ao bispo: «o senhor» (aqui só o oblíquo «lhe») | precedente: INSTRUCOES 6.2 | confiança: alta
+- v63-§2-18 | vocabulário | FR: «Le saint surpris d’un langage aussi extraordinaire, et, sachant qu’une grande vertu ou une excessive tristesse étaient seules capables de faire naître le désir de la mort» | PT: «O santo, surpreso com uma linguagem tão extraordinária, e sabendo que só uma grande virtude ou uma excessiva tristeza eram capazes de fazer nascer o desejo da morte» | «étaient» no plural, como a edição | precedente: nenhum | confiança: alta
+- v63-§2-19 | fórmula | FR: «“ Oh ! Monseigneur, s’écrie le malade, ce monde est si peu de chose !» | PT: «“Oh! Senhor Bispo, exclama o doente, este mundo é tão pouca coisa!» | «Oh !» → «Oh!» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v63-§2-20 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (1 no francês, 1 no português) | precedente: Escolhas gerais | confiança: alta
+- v63-§2-21 | tratamento | FR: «Est-ce la souffrance, la pauvreté, qui vous a ainsi dégoûté de la vie ?» | PT: «É o sofrimento, a pobreza, que te fez perder assim o gosto da vida?» | o bispo ao camponês: «tu»; «dégoûté» → «perder o gosto» | precedente: R-L3-01 | confiança: média
+- v63-§2-22 | tratamento | FR: «Non, Monseigneur, j’ai mené une vie fort sereine jusqu’à l’âge de soixante-dix ans où vous me voyez» | PT: «Não, Senhor Bispo, levei uma vida muito serena até a idade de setenta anos em que o senhor me vê» | o camponês ao bispo: «o senhor» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v63-§2-23 | tratamento | FR: «Peut-être avez-vous eu quelque mécontentement de la part de votre femme, ou de vos enfants ?» | PT: «Talvez tenhas tido algum descontentamento da parte da tua mulher, ou dos teus filhos?» | o bispo ao camponês: «tu» | precedente: R-L3-01 | confiança: média
+- v63-§2-24 | vocabulário | FR: «ce monde est pour moi comme un cachot et une prison» | PT: «este mundo é para mim como um calabouço e uma prisão» | «cachot» → «calabouço» | precedente: grep: «calabouço» (v19, v38) | confiança: alta
+- v63-§2-25 | vocabulário | FR: «Alors, parlant de l’abondance du cœur, ce paysan ajouta des choses si belles» | PT: «Então, falando da abundância do coração, esse camponês acrescentou coisas tão belas» | tradução direta | precedente: nenhum | confiança: alta
+
+#### §3
+
+- v63-§3-01 | sintaxe | FR: «N’avais-je pas raison de vous dire que la mort est douce et consolante pour un bon chrétien ; car elle le délivre de toutes les misères de la vie et le met en possession des biens éternels.» | PT: «Eu tinha razão de vos dizer que a morte é doce e consoladora para um bom cristão; pois ela o liberta de todas as misérias da vida e o põe em posse dos bens eternos.» | pergunta negativa fechada com ponto: sentido afirmativo, mantendo o ponto e sem «?» (R-L3-03) | precedente: R-L3-03 | confiança: alta
+- v63-§3-02 | vocabulário | FR: «O misérable vie, comment peut-on s’attacher si fort à toi !...» | PT: «Ó miserável vida, como se pode apegar tanto a ti!...» | «O» → «Ó»; «à toi» → «a ti» | precedente: nenhum | confiança: alta
+- v63-§3-03 | vocabulário | FR: «Job nous dit en peu de mots ce que c’est que la vie» | PT: «Jó nos diz em poucas palavras o que é a vida» | «Job» → «Jó» | precedente: grep: «Jó» (v05, v14, v38) | confiança: alta
+- v63-§3-04 | vocabulário | FR: «Il n’y a point, en effet, d’animal au monde qui soit autant que l’homme, rempli de misères.» | PT: «Não há, com efeito, animal no mundo que esteja tanto quanto o homem cheio de misérias.» | tradução direta | precedente: nenhum | confiança: média
+- v63-§3-05 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 2 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v63-§3-06 | vocabulário | FR: «Saint Paul écrivant aux Hébreux leur dit : “ Nous sommes ici comme de pauvres bannis» | PT: «São Paulo, escrevendo aos hebreus, lhes diz: “Aqui somos como pobres desterrados» | «bannis» → «desterrados»; «Hébreux» → «hebreus» | precedente: NÃO achei precedente para «desterrados» | confiança: média
+- v63-§3-07 | sintaxe | FR: «Quelle joie, M. F., pour une personne qui a été bannie de son pays» | PT: «Que alegria, meus irmãos, para uma pessoa que foi desterrada da sua pátria» | «M. F.» com espaço (grafia da edição) → «meus irmãos» | precedente: INSTRUCOES 6.3 | confiança: alta
+
+#### §4
+
+- v63-§4-01 | vocabulário | FR: «La mort, M.F., est à l’homme de bien ce que le sommeil est au laboureur» | PT: «A morte, meus irmãos, é para o homem de bem o que o sono é para o lavrador» | «laboureur» → «lavrador» | precedente: nenhum | confiança: média
+- v63-§4-02 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (2 no francês, 2 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v63-§4-03 | vocabulário | FR: «Ah ! malheureux homme que je suis ! qui me délivrera de ce corps de mort[^7] ?» | PT: «Ah! infeliz homem que sou! quem me libertará deste corpo de morte[^7]?» | pergunta com «?» da edição fica «?» | precedente: R-L3-03 | confiança: alta
+- v63-§4-04 | tratamento | FR: «“ Tirez-moi, mon Dieu, disait le saint roi David, tirez mon âme de la prison de ce corps» | PT: «“Tirai-me, meu Deus, dizia o santo rei Davi, tirai a minha alma da prisão deste corpo» | Davi a Deus: «vós» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v63-§4-05 | vocabulário | FR: «Ah ! qui me donnera des ailes comme à la colombe[^8] ?» | PT: «Ah! quem me dará asas como à pomba[^8]?» | «colombe» → «pomba» | precedente: grep: «pomba» (v12, v22, v28) | confiança: alta
+- v63-§4-06 | vocabulário | FR: «Et l’Épouse du cantique : “ Si vous avez vu mon bien-aimé, dites-lui que je languis d’amour[^9] ! ”» | PT: «E a Esposa dos Cânticos: “Se vistes o meu bem-amado, dizei-lhe que desfaleço de amor[^9]!”» | «l’Épouse du cantique» → «a Esposa dos Cânticos» (v29); a Esposa às filhas de Jerusalém: «vós» | precedente: grep: «Esposa dos Cânticos» (v29) | confiança: média
+- v63-§4-07 | fórmula | FR: «Hélas ! notre pauvre âme est dans notre corps comme un diamant dans la boue.» | PT: «Ai, a nossa pobre alma está no nosso corpo como um diamante na lama.» | «Hélas !» → «Ai,» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v63-§4-08 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v63-§4-09 | nome próprio | FR: «un pauvre homme nommé Préneste, depuis longtemps perclus de tous ses membres» | PT: «um pobre homem chamado Preneste, havia muito tempo paralítico de todos os membros» | «Préneste» → «Preneste»; «perclus» → «paralítico» | precedente: grep: «paralítico» (v12, v57); NÃO achei precedente para «Preneste» | confiança: média
+- v63-§4-10 | tratamento | FR: «Lorsqu’ils eurent chanté un moment, ils entendirent une agréable musique d’anges. Oh ! leur dit le moribond, n’entendez-vous pas les anges qui chantent ? laissez, laissez-les chanter ! ”» | PT: «Quando tinham cantado por um momento, ouviram uma agradável música de anjos. Oh! disse-lhes o moribundo, não ouvis os anjos que cantam? deixai, deixai-os cantar!”» | o moribundo aos presentes (plural): «vós»; a aspa de fechamento sem aspa de abertura é da edição | precedente: INSTRUCOES 6.2 | confiança: alta
+- v63-§4-11 | vocabulário | FR: «ce que (Dieu) dit par la bouche du prophète Isaïe» | PT: «o que (Deus) diz pela boca do profeta Isaías» | o parêntese de 1883 «(Dieu)» → «(Deus)» | precedente: INSTRUCOES 6.8 | confiança: alta
+- v63-§4-12 | parêntese | FR: «(Dieu)» | PT: «(Deus)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v63-§4-13 | tratamento | FR: «“ Lève toi, Jérusalem, ma bien-aimée, réveille-toi, car tu as bu de ma main, jusqu’à la lie, le calice de ma colère...» | PT: «“Levanta-te, Jerusalém, minha bem-amada, desperta, pois bebeste da minha mão, até a borra, o cálice da minha cólera...» | Deus a Jerusalém (uma cidade): o francês já usa «tu»; «Lève toi» sem hífen é erro da edição | precedente: R-L3-01 | confiança: alta
+
+#### §5
+
+- v63-§5-01 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v63-§5-02 | nome próprio | FR: «la grandeur des joies de sainte Liduwine» | PT: «a grandeza das alegrias de Santa Liduína» | «Liduwine» → «Liduína» | precedente: grep: «Santa Liduína» (v25) | confiança: média
+- v63-§5-03 | vocabulário | FR: «rongée par un chancre et dévorée par les vers» | PT: «roída por um cancro e devorada pelos vermes» | «chancre» → «cancro» | precedente: NÃO achei precedente para «cancro» | confiança: média
+- v63-§5-04 | tratamento | FR: «“ O bonheur ! tous mes maux sont finis !... Heureuse nouvelle ! Précieuse mort, hâte-toi ! Je te désire depuis si longtemps[^11] ! ”» | PT: «“Ó felicidade! todos os meus males acabaram!... Feliz notícia! Preciosa morte, apressa-te! Desejo-te há tanto tempo[^11]!”» | a santa à morte: o francês já usa «tu» | precedente: R-L3-01 | confiança: alta
+- v63-§5-05 | nome próprio | FR: «Quelle satisfaction pour saint Clément, martyr» | PT: «Que satisfação para São Clemente, mártir» | «Clément» → «Clemente» | precedente: grep: «São Clemente» (v27) | confiança: alta
+- v63-§5-06 | vocabulário | FR: «adieu prison, tortures et bourreaux !» | PT: «adeus prisão, torturas e carrascos!» | «bourreau» → «carrasco» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v63-§5-07 | estrutura | FR: «O mort, que tu es précieuse, oh ! ne tarde pas !... ; ô mort tant désirée» | PT: «Ó morte, como és preciosa, oh! não tardes!...; ó morte tão desejada» | «!... ;» do francês vira «!...;» sem espaço; «ô» → «ó» | precedente: INSTRUCOES 6.6 | confiança: média
+
+#### §6
+
+- v63-§6-01 | vocabulário | FR: «Qu’un chrétien est donc heureux, s’il a le courage de marcher sur les traces de son divin Maître !...» | PT: «Como é feliz, pois, um cristão, se tem a coragem de andar nas pegadas do seu divino Mestre!...» | tradução direta | precedente: nenhum | confiança: alta
+- v63-§6-02 | fórmula | FR: «Le voici, M.F.» | PT: «Ei-lo, meus irmãos.» | «Le voici» → «Ei-lo» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v63-§6-03 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (2 no francês, 2 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v63-§6-04 | vocabulário | FR: «Or, il faudrait, M.F., que la pensée de Dieu nous fût aussi naturelle que la respiration.» | PT: «Ora, seria preciso, meus irmãos, que o pensamento de Deus nos fosse tão natural como a respiração.» | «Or» → «Ora» | precedente: nenhum | confiança: alta
+- v63-§6-05 | vocabulário | FR: «Ma vie, nous dit-il par son prophète, a défailli dans la douleur» | PT: «A minha vida, diz-nos ele pelo seu profeta, desfaleceu na dor» | «défailli» → «desfaleceu» | precedente: nenhum | confiança: média
+- v63-§6-06 | sintaxe | FR: «La vie d’un bon chrétien peut-elle être autre chose que celle d’un homme attaché à la croix avec Jésus-Christ ? Un juste est un crucifié.» | PT: «Pode a vida de um bom cristão ser outra coisa que a de um homem pregado na cruz com Jesus Cristo? Um justo é um crucificado.» | pergunta com «?» fica «?» | precedente: R-L3-03 | confiança: alta
+
+#### §7
+
+- v63-§7-01 | nome próprio | FR: «Voyez ce grand pape Innocent Ier» | PT: «Vede esse grande papa Inocêncio I» | «Innocent Ier» → «Inocêncio I» | precedente: NÃO achei precedente para «Inocêncio» | confiança: média
+- v63-§7-02 | tratamento | FR: «“ Pourquoi lui disait-on, demandez-vous à Dieu un surcroît de souffrances ? vous êtes déjà couvert de plaies. ”» | PT: «“Por que, diziam-lhe, pede o senhor a Deus um acréscimo de sofrimentos? já está coberto de chagas.”» | «on» ao papa: uma só pessoa, deferência: «o senhor» (G-03) | precedente: INSTRUCOES 6.2 | confiança: baixa
+- v63-§7-03 | tratamento | FR: «– “ Vous ne savez pas combien est grand le mérite des souffrances. Ah ! si vous pouviez comprendre ce que vaut la douleur, comme vous l’aimeriez ! ”» | PT: «– “Não sabeis quão grande é o mérito dos sofrimentos. Ah! se pudésseis compreender o que vale a dor, como a amaríeis!”» | o papa aos que lhe falam («on», vários): «vós» | precedente: INSTRUCOES 6.2 | confiança: média
+- v63-§7-04 | nome próprio | FR: «Saint Ignace le martyr, craignant que les lions et les tigres ne vinssent à lui lécher les pieds» | PT: «Santo Inácio, mártir, receando que os leões e os tigres viessem a lamber-lhe os pés» | «Ignace» → «Inácio» | precedente: grep: «Santo Inácio» (v13, v53, v54, v58) | confiança: alta
+- v63-§7-05 | tratamento | FR: «“ Quand est-ce que je vous baiserai, bêtes farouches, vous qui êtes préparées pour mon supplice !» | PT: «“Quando é que vos beijarei, feras bravias, vós que estais preparadas para o meu suplício!» | Inácio às feras (plural): «vós»; «bêtes farouches» → «feras bravias» | precedente: INSTRUCOES 6.2 | confiança: média
+- v63-§7-06 | vocabulário | FR: «Je suis le froment de Dieu. Il faut que je sois moulu entre les dents des lions» | PT: «Sou o trigo de Deus. É preciso que eu seja moído entre os dentes dos leões» | «froment» → «trigo» | precedente: nenhum | confiança: média
+
+#### §8
+
+- v63-§8-01 | nome próprio | FR: «Entendez encore saint André qui s’écrie à la vue de la croix» | PT: «Ouvi ainda Santo André que exclama à vista da cruz» | «saint André» → «Santo André» | precedente: grep: «Santo André» (v45, v49) | confiança: alta
+- v63-§8-02 | tratamento | FR: «“ O heureuse croix, par toi je vais être réuni à mon Maître ! ah ! bénite croix, reçois-moi entre tes bras» | PT: «“Ó feliz cruz, por ti vou ser reunido ao meu Mestre! ah! bendita cruz, recebe-me entre os teus braços» | o santo à cruz: o francês já usa «tu» | precedente: R-L3-01 | confiança: alta
+- v63-§8-03 | concordância | FR: «La foule voyant ce bon vieillard attaché à la croix, voulaient mettre en pièces le proconsul» | PT: «A multidão, vendo esse bom velho preso à cruz, queriam despedaçar o procônsul» | verbo no plural com sujeito coletivo, como a edição | precedente: grep: «procônsul» (v49) | confiança: média
+- v63-§8-04 | tratamento | FR: «“ Non, mes enfants, leur cria saint André du haut de sa croix, laissez-moi, laissez moi terminer une vie si misérable» | PT: «“Não, meus filhos, gritou-lhes Santo André do alto da sua cruz, deixai-me, deixai-me terminar uma vida tão miserável» | à multidão (plural): «vós»; «mes enfants» → «meus filhos»; «laissez moi» sem hífen é erro da edição | precedente: lições do ciclo 6, item 7 | confiança: alta
+- v63-§8-05 | nome próprio | FR: «Saint Laurent est étendu sur un gril de fer» | PT: «São Lourenço está estendido sobre uma grelha de ferro» | «gril» → «grelha» | precedente: grep: «grelha» (v10, v38); «São Lourenço» (v10, v22, v24, v45) | confiança: alta
+- v63-§8-06 | nome próprio | FR: «les trois enfants dans la fournaise de Babylone» | PT: «os três meninos na fornalha da Babilônia» | «fournaise» → «fornalha»; «Babylone» → «Babilônia» | precedente: grep: «fornalha» (v33, v36, v38); «Babilônia» (v27, v33, v40) | confiança: alta
+- v63-§8-07 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v63-§8-08 | nome próprio | FR: «mais voyez sainte Paule. Cette dame romaine» | PT: «mas vede Santa Paula. Essa dama romana» | «Paule» → «Paula» | precedente: NÃO achei precedente para «Santa Paula» | confiança: média
+- v63-§8-09 | vocabulário | FR: «elle aima mieux mourir que de boire une goutte de vin qu’on voulait lui faire prendre[^16]» | PT: «preferiu morrer a beber uma gota de vinho que queriam fazer-lhe tomar[^16]» | «aimer mieux … que de» → «preferir … a» | precedente: nenhum | confiança: média
+
+#### §9
+
+- v63-§9-01 | nome próprio | FR: «Ah ! dit saint Augustin, qu’il est consolant de mourir avec la conscience en paix !» | PT: «Ah! diz Santo Agostinho, como é consolador morrer com a consciência em paz!» | «saint Augustin» → «Santo Agostinho» | precedente: grep: «Santo Agostinho» (v02, v09, v14) | confiança: alta
+- v63-§9-02 | nome próprio | FR: «Voyez, nous dit saint Jean Chrysostome, l’intrépidité et la joie» | PT: «Vede, diz-nos São João Crisóstomo, a intrepidez e a alegria» | «saint Jean Chrysostome» → «São João Crisóstomo» | precedente: grep: «São João Crisóstomo» (v07, v11, v13, v17, v20) | confiança: alta
+- v63-§9-03 | vocabulário | FR: «Jésus-Christ lui-même est ma caution et mon garant.» | PT: «O próprio Jesus Cristo é o meu fiador e a minha garantia.» | «caution» → «fiador»; «garant» → «garantia» | precedente: nenhum | confiança: média
+- v63-§9-04 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (2 no francês, 2 no português) | precedente: Escolhas gerais | confiança: alta
+- v63-§9-05 | vocabulário | FR: «si nous avons confessé nos péchés avec un sincère regret» | PT: «se confessamos os nossos pecados com sincero pesar» | «regret» → «pesar» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v63-§9-06 | nome próprio | FR: «comme l’armée de Pharaon dans la mer Rouge» | PT: «como o exército de Faraó no Mar Vermelho» | «Pharaon» → «Faraó»; «mer Rouge» → «Mar Vermelho» | precedente: grep: «Faraó» (v54, v57); «Mar Vermelho» (v11) | confiança: alta
+- v63-§9-07 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (2 no francês, 2 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v63-§9-08 | vocabulário | FR: «Puis, celle du bon larron, la croix de pénitence» | PT: «Depois, a do bom ladrão, a cruz da penitência» | «bon larron» → «bom ladrão» | precedente: grep: «bom ladrão» (v10, v20, v26, v30, v48) | confiança: alta
+- v63-§9-09 | tratamento | FR: «“ Aujourd’hui même tu seras avec moi dans le paradis[^19]... ”» | PT: «“Hoje mesmo estarás comigo no paraíso[^19]...”» | Cristo ao bom ladrão: o francês já usa «tu» | precedente: R-L3-01 | confiança: alta
+
+#### §10
+
+- v63-§10-01 | vocabulário | FR: «Dites-moi quel chagrin, en effet, pourrait éprouver un bon chrétien à sa dernière heure ?» | PT: «Dizei-me que desgosto, com efeito, poderia sentir um bom cristão na sua última hora?» | «chagrin» (substantivo) → «desgosto» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v63-§10-02 | vocabulário | FR: «il le regarde comme un cruel (ennemi), qui l’a mis plus d’une fois en danger de perdre son âme» | PT: «olha-o como um cruel (inimigo), que o pôs mais de uma vez em perigo de perder a sua alma» | o parêntese de 1883 «(ennemi)» → «(inimigo)» | precedente: INSTRUCOES 6.8 | confiança: alta
+- v63-§10-03 | parêntese | FR: «(ennemi)» | PT: «(inimigo)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v63-§10-04 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v63-§10-05 | vocabulário | FR: «il quitte un ennemi cruel, le démon, pour aller se reposer dans le sein du meilleur de tous les pères» | PT: «deixa um inimigo cruel, o demônio, para ir repousar no seio do melhor de todos os pais» | tradução direta | precedente: nenhum | confiança: alta
+- v63-§10-06 | vocabulário | FR: «qui après avoir compati à ses souffrances, ne désire rien autre chose que de le récompenser» | PT: «que, depois de ter compadecido dos seus sofrimentos, não deseja outra coisa senão recompensá-lo» | «compatir à» → «compadecer-se de» | precedente: nenhum | confiança: média
+
+#### §11
+
+- v63-§11-01 | nome próprio | FR: «Voici un bel exemple du pieux roi Ezéchias.» | PT: «Eis um belo exemplo do piedoso rei Ezequias.» | «Ezéchias» → «Ezequias» | precedente: grep: «Ezequias» (v18, v26) | confiança: alta
+- v63-§11-02 | fórmula | FR: «Mais qu’arriva-t-il ? Le voici. Tout lui réussit pendant sa vie.» | PT: «Mas que aconteceu? Ei-lo. Tudo lhe correu bem durante a vida.» | «Le voici» → «Ei-lo» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v63-§11-03 | tratamento | FR: «“ Je vous en conjure, Seigneur, souvenez-vous que j’ai toujours marché devant vous avec un cœur pur et droit» | PT: «“Eu vos conjuro, Senhor, lembrai-vos de que sempre andei diante de vós com um coração puro e reto» | Ezequias a Deus: «vós» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v63-§11-04 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (3 no francês, 3 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v63-§11-05 | vocabulário | FR: «Heureux, dit saint Jean, ceux qui meurent dans le Seigneur, car leurs œuvres les suivent[^21] !» | PT: «Felizes, diz São João, os que morrem no Senhor, pois as suas obras os seguem[^21]!» | «saint Jean» → «São João» | precedente: nenhum | confiança: alta
+- v63-§11-06 | vocabulário | FR: «Le solitaire sera accompagné de son silence, de sa retraite et de toutes ses oraisons» | PT: «O solitário será acompanhado do seu silêncio, do seu retiro e de todas as suas orações» | «retraite» → «retiro»; «oraisons» → «orações» | precedente: nenhum | confiança: média
+
+#### §12
+
+- v63-§12-01 | vocabulário | FR: «Vous conviendrez donc que la mort du juste est bien précieuse aux yeux de tous les hommes» | PT: «Convireis, pois, que a morte do justo é bem preciosa aos olhos de todos os homens» | «vous conviendrez» → «convireis» | precedente: nenhum | confiança: média
+- v63-§12-02 | nome próprio | FR: «sa tante sainte Tharsille» | PT: «a sua tia Santa Tarsila» | «Tharsille» → «Tarsila» | precedente: NÃO achei precedente para «Tarsila» | confiança: média
+- v63-§12-03 | nome próprio | FR: «Voyez encore saint Nicolas de Tolentin[^23].» | PT: «Vede ainda São Nicolau de Tolentino[^23].» | «Nicolas de Tolentin» → «Nicolau de Tolentino» | precedente: grep: «São Nicolau» (v42); NÃO achei precedente para «Tolentino» | confiança: média
+- v63-§12-04 | nome próprio | FR: «Sainte Thérèse ayant apparu toute brillante de gloire à une religieuse de son ordre» | PT: «Santa Teresa, tendo aparecido toda brilhante de glória a uma religiosa da sua ordem» | «Thérèse» → «Teresa» | precedente: grep: «Santa Teresa» (v24, v25, v35, v39, v40, v46) | confiança: alta
+- v63-§12-05 | sintaxe | FR: «N’est-ce pas une première récompense du bien que l’on a pu faire pendant sa vie ?» | PT: «Não é isso uma primeira recompensa do bem que se pôde fazer durante a vida?» | pergunta negativa fechada com «?»: fica «?» | precedente: R-L3-03 | confiança: alta
+
+#### §13
+
+- v63-§13-01 | estrutura | FR: «II. – Je sais, M.F., que nous désirons tous faire une bonne mort» | PT: «II. – Sei, meus irmãos, que todos desejamos fazer uma boa morte» | «II. –» fica como a edição dá | precedente: INSTRUCOES 6.6 | confiança: alta
+- v63-§13-02 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v63-§13-03 | estrutura | FR: «Il faut nous y préparer 1° par une sainte vie ; 2° par une véritable pénitence si nous avons péché, et 3° par une parfaite conformité» | PT: «É preciso preparar-nos para ela 1º por uma santa vida; 2º por uma verdadeira penitência se pecamos, e 3º por uma perfeita conformidade» | «1°» → «1º» | precedente: INSTRUCOES 6.5 | confiança: alta
+
+#### §14
+
+- v63-§14-01 | vocabulário | FR: «l’Écriture et les saints Pères nous affirment en maint endroit» | PT: «a Escritura e os santos Padres nos afirmam em muitos lugares» | «saints Pères» → «santos Padres»; «en maint endroit» → «em muitos lugares» | precedente: grep: «santos Padres» (v26, v33) | confiança: alta
+- v63-§14-02 | vocabulário | FR: «(à la mort) il recevra le salaire des œuvres de ses mains[^24]» | PT: «(na morte) receberá o salário das obras das suas mãos[^24]» | o parêntese de 1883 «(à la mort)» → «(na morte)» | precedente: INSTRUCOES 6.8 | confiança: alta
+- v63-§14-03 | parêntese | FR: «(à la mort)» | PT: «(na morte)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v63-§14-04 | vocabulário | FR: «d’après saint Jérôme, la mort est ordinairement l’écho de la vie» | PT: «segundo São Jerônimo, a morte é ordinariamente o eco da vida» | «d’après» → «segundo» | precedente: nenhum | confiança: alta
+- v63-§14-05 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (1 no francês, 1 no português) | precedente: Escolhas gerais | confiança: alta
+
+#### §15
+
+- v63-§15-01 | vocabulário | FR: «Quoique moins riches, ils ne laissent pas que d’aller au ciel» | PT: «Embora menos ricos, não deixam de ir ao céu» | «ne pas laisser que de» → «não deixar de» | precedente: nenhum | confiança: média
+- v63-§15-02 | fórmula | FR: «Eh ! M.F., pouvons-nous avoir un meilleur ami que notre âme ?» | PT: «Ora, meus irmãos, podemos ter um amigo melhor do que a nossa alma?» | «Eh !» → «Ora,» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v63-§15-03 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (3 no francês, 3 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v63-§15-04 | vocabulário | FR: «Le cardinal Pierre Damien nous rapporte qu’un religieux avait passé la meilleure partie de sa vie en chicanes et en disputes» | PT: «O cardeal Pedro Damião nos relata que um religioso passara a melhor parte da sua vida em chicanas e disputas» | «Pierre Damien» → «Pedro Damião» | precedente: grep: «Pedro Damião» (v51) | confiança: alta
+- v63-§15-05 | vocabulário | FR: «Ils n’en tirèrent pas un seul mot.» | PT: «Não lhe tiraram uma só palavra.» | tradução direta | precedente: nenhum | confiança: alta
+- v63-§15-06 | fórmula | FR: «il leur parla, et de quoi ? hélas ! de ce qui avait fait le sujet de ses conversations pendant sa vie» | PT: «falou-lhes, e de quê? Ai, do que fora o assunto das suas conversas durante a vida» | «hélas !» → «Ai,» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v63-§15-07 | interjeição | FR: «hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v63-§15-08 | vocabulário | FR: «vous mourrez dans le péché» | PT: «morrereis no pecado» | «vivez» → «vivéis»: o presente de «vivre» a «vós» fica «vivéis» (verbo sem acento) | precedente: nenhum | confiança: média
+
+#### §16
+
+- v63-§16-01 | nome próprio | FR: «Nous lisons dans l’Écriture sainte[^26], qu’Abimélech, prince fier et orgueilleux» | PT: «Lemos na Sagrada Escritura[^26], que Abimelec, príncipe soberbo e orgulhoso» | «Écriture sainte» → «Sagrada Escritura»; «Abimélech» → «Abimelec» | precedente: INSTRUCOES 6.3; NÃO achei precedente para «Abimelec» | confiança: média
+- v63-§16-02 | vocabulário | FR: «appela son écuyer et lui dit» | PT: «chamou o seu escudeiro e lhe disse» | «écuyer» → «escudeiro» | precedente: NÃO achei precedente para «escudeiro» | confiança: média
+- v63-§16-03 | tratamento | FR: «“ Tire ton épée et perce moi le corps... Fais-moi promptement mourir» | PT: «“Tira a tua espada e traspassa-me o corpo... Faze-me morrer depressa» | Abimelec ao escudeiro: o francês já usa «tu»; «perce moi» sem hífen é erro da edição | precedente: R-L3-01 | confiança: alta
+- v63-§16-04 | sintaxe | FR: «Quelle étrange conduite, M. F. ?» | PT: «Que conduta estranha, meus irmãos?» | «M. F. ?» com espaço antes de «?» na edição | precedente: INSTRUCOES 6.3 | confiança: alta
+- v63-§16-05 | fórmula | FR: «Hélas ! c’est qu’il n’a été toute sa vie qu’un ambitieux !...» | PT: «Ai, é que não foi toda a sua vida senão um ambicioso!...» | «Hélas !» → «Ai,» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v63-§16-06 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v63-§16-07 | nome próprio | FR: «Saül venait de livrer bataille aux Amalécites» | PT: «Saul acabava de travar batalha contra os amalecitas» | «Saül» → «Saul»; «Amalécites» → «amalecitas» | precedente: grep: «Saul» (v08, v14, v19, v20, v24); «amalecit» (v12) | confiança: alta
+- v63-§16-08 | tratamento | FR: «il lui dit : “ Viens ici, mon ami, qui es-tu ? ”» | PT: «disse-lhe: “Vem cá, meu amigo, quem és tu?”» | Saul ao soldado: «mon ami» e «tu» do francês; o «tu» fica nas falas de Saul que seguem | precedente: R-L3-01 | confiança: alta
+- v63-§16-09 | fórmula | FR: «– “ Eh bien ! fais-moi une grâce : jette-toi sur moi et me tue» | PT: «– “Pois bem, faze-me um favor: lança-te sobre mim e mata-me» | «Eh bien !» → «Pois bem,»; «grâce» → «favor» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v63-§16-10 | interjeição | FR: «Eh bien !» | PT: «Pois bem,» | «Eh bien !» → «Pois bem,», juntado à frase seguinte (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v63-§16-11 | vocabulário | FR: «je ne saurais mourir, achève-moi[^27]» | PT: «não posso morrer, acaba comigo[^27]» | «achève-moi» → «acaba comigo» | precedente: nenhum | confiança: média
+- v63-§16-12 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (2 no francês, 3 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v63-§16-13 | vocabulário | FR: «Ne vous étonnez pas de cela, nous répondent les saints Pères» | PT: «Não vos espanteis com isso, respondem-nos os santos Padres» | «vós» ao auditório | precedente: INSTRUCOES 6.2 | confiança: alta
+- v63-§16-14 | nome próprio | FR: «Tout le monde sait qu’Absalon avait été toute sa vie désobéissant et rebelle à son bon père.» | PT: «Todo o mundo sabe que Absalão fora toda a sua vida desobediente e rebelde ao seu bom pai.» | «Absalon» → «Absalão» | precedente: grep: «Absalão» (v07, v45) | confiança: alta
+- v63-§16-15 | nome próprio | FR: «Joab le voyant, lui tira trois coups de flèches[^28].» | PT: «Joab, vendo-o, atirou-lhe três flechadas[^28].» | «trois coups de flèches» → «três flechadas» | precedente: grep: «Joab» (v11) | confiança: média
+
+#### §17
+
+- v63-§17-01 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (2 no francês, 2 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v63-§17-02 | vocabulário | FR: «une humilité profonde dans un cœur plein de regret d’avoir offensé un maître si bon» | PT: «uma humildade profunda num coração cheio de pesar por ter ofendido um mestre tão bom» | «regret» → «pesar» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v63-§17-03 | fórmula | FR: «Quand on porte le bon Dieu à un malade, on porte aussi la croix» | PT: «Quando se leva o bom Deus a um doente, leva-se também a cruz» | «le bon Dieu» → «o bom Deus» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v63-§17-04 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (1 no francês, 1 no português) | precedente: Escolhas gerais | confiança: alta
+- v63-§17-05 | vocabulário | FR: «se prosterna la face contre terre dans le jardin des Oliviers, en priant avec instances[^29]» | PT: «prostrou-se com a face contra a terra no jardim das Oliveiras, rezando com instância[^29]» | «avec instances» → «com instância» | precedente: nenhum | confiança: média
+- v63-§17-06 | vocabulário | FR: «celui qui ne veut pas mourir, porte la marque d’un réprouvé» | PT: «aquele que não quer morrer traz a marca de um réprobo» | «réprouvé» → «réprobo» | precedente: grep: «réprobo» (v07, v09, v11, v13) | confiança: alta
+- v63-§17-07 | fórmula | FR: «Oh ! M.F., qu’un chrétien qui a bien vécu est heureux à ce dernier moment !» | PT: «Oh! meus irmãos, como é feliz, neste último momento, um cristão que viveu bem!» | «Oh !» → «Oh!» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v63-§17-08 | fórmula | FR: «C’est ce que je vous souhaite.» | PT: «É o que vos desejo.» | tradução direta | precedente: nenhum | confiança: alta
+
+#### Notas
+
+- v63-nota-01 | referência | FR: «Satutum est hominibus SEMEL mori. HEBR. IX, 27.» | PT: «Satutum est hominibus SEMEL mori. Hb 9,27.» | «HEBR. IX, 27.» → «Hb 9,27.»; o latim «Satutum» (por «Statutum») fica letra por letra, como a edição | precedente: grep: «Hb» (v08, v10, v22, v53) | confiança: média
+- v63-nota-02 | nota | FR: «Mais, bien loin de travailler à rendre heureuse notre mort, nous faisons tout le contraire» | PT: «Mas, em vez de trabalhar para tornar feliz a nossa morte, fazemos tudo o contrário; dizei-» | nota de 1883 do Venerável traduzida; assinatura «(Note du Vénérable.)» → «(Nota do Venerável.)» | precedente: lições do ciclo 6, item 6 | confiança: alta
+- v63-nota-03 | referência | FR: «Si ceciderit lignum ad austrum, aut ad aquilonem, in quocumque loco ceciderit, ibi erit. E» | PT: «Si ceciderit lignum ad austrum, aut ad aquilonem, in quocumque loco ceciderit, ibi erit. E» | «ECCLI. XI, 3.» → «Eclo 11,3.»; latim letra por letra | precedente: grep: «Eclo» (v26, v32, v34, v37, v41, v51) | confiança: alta
+- v63-nota-04 | referência | FR: «JOB, XIV, 1-2.» | PT: «Jó 14,1-2.» | «JOB, XIV, 1-2.» → «Jó 14,1-2.» | precedente: grep: «Jó» | confiança: alta
+- v63-nota-05 | nota | FR: «Trois choses consoleront un bon chrétien à l’heure de la mort, le passé, le présent et l’a» | PT: «Três coisas consolarão um bom cristão na hora da morte, o passado, o presente e o futuro..» | nota de 1883 do Venerável traduzida; assinatura «(Note du Vénérable.)» → «(Nota do Venerável.)» | precedente: lições do ciclo 6, item 6 | confiança: alta
+- v63-nota-06 | referência | FR: «HEBR. XII, 14.» | PT: «Hb 12,14.» | «HEBR. XII, 14.» → «Hb 12,14.» | precedente: grep: «Hb» | confiança: alta
+- v63-nota-07 | referência | FR: «ROM. XII, 24.» | PT: «Rm 12,24.» | «ROM. XII, 24.» → «Rm 12,24.» (a edição traz «XII, 24»; mantive o número) | precedente: grep: «Rm» | confiança: baixa
+- v63-nota-08 | referência | FR: «PS. CXLI, 8 ; LIV. 7.» | PT: «Sl 141,8; 54,7.» | «PS. CXLI, 8 ; LIV. 7.» → «Sl 141,8; 54,7.» | precedente: grep: «Sl 14,…;» (v14, v50) | confiança: média
+- v63-nota-09 | referência | FR: «CANT, V, 8.» | PT: «Ct 5,8.» | «CANT, V, 8.» → «Ct 5,8.» | precedente: grep: «Ct» (v29, v40, v54) | confiança: alta
+- v63-nota-10 | referência | FR: «IS. LI, 17, 22 ; LII, 1-2.» | PT: «Is 51,17.22; 52,1-2.» | «IS. LI, 17, 22 ; LII, 1-2.» → «Is 51,17.22; 52,1-2.» | precedente: INSTRUCOES 6.8 | confiança: alta
+- v63-nota-11 | referência | FR: «RIBADENEIRA, au 14 avril.» | PT: «RIBADENEIRA, em 14 de abril.» | «RIBADENEIRA, au 14 avril.» → «RIBADENEIRA, em 14 de abril.» (autor em maiúsculas como a edição) | precedente: «Ribadeneira» (v10, v35) | confiança: média
+- v63-nota-12 | nota | FR: «Ibid. au 23 janvier, saint Clément, évêque d’Ancyre et martyr.» | PT: «Ibid. em 23 de janeiro, São Clemente, bispo de Ancira e mártir.» | «Ibid. au 23 janvier, saint Clément, évêque d’Ancyre et martyr.» → «Ibid. em 23 de janeiro, São Clemente, bispo de Ancira e mártir.»; «Ibid.» fica | precedente: NÃO achei precedente para «Ancira» | confiança: média
+- v63-nota-13 | referência | FR: «Ps. xxx, 10.» | PT: «Sl 30,10.» | nota de 1883: «Ps. xxx, 10.» → «Sl 30,10.» | precedente: ponto de atenção do ciclo 6 | confiança: alta
+- v63-nota-14 | referência | FR: «RIBADENEIRA au 1er février.» | PT: «RIBADENEIRA em 1º de fevereiro.» | «RIBADENEIRA au 1er février.» → «RIBADENEIRA em 1º de fevereiro.» | precedente: «Ribadeneira» (v10, v35) | confiança: média
+- v63-nota-15 | referência | FR: «RIBADENEIRA au 30 novembre» | PT: «RIBADENEIRA em 30 de novembro» | «RIBADENEIRA au 30 novembre» → «RIBADENEIRA em 30 de novembro» (sem ponto final, como a edição) | precedente: «Ribadeneira» (v10, v35) | confiança: média
+- v63-nota-16 | referência | FR: «Ibid. au 26 janvier» | PT: «Ibid. em 26 de janeiro» | «Ibid. au 26 janvier» → «Ibid. em 26 de janeiro» (sem ponto final, como a edição) | precedente: «Ribadeneira» (v10, v35) | confiança: média
+- v63-nota-17 | referência | FR: «Non est oblectamentum super cordis gaudium. ECCLI. XXX. 16.» | PT: «Non est oblectamentum super cordis gaudium. Eclo 30,16.» | «ECCLI. XXX. 16.» → «Eclo 30,16.»; latim letra por letra | precedente: grep: «Eclo» | confiança: alta
+- v63-nota-18 | referência | FR: «ACT. XX.» | PT: «At 20.» | «ACT. XX.» → «At 20.» | precedente: grep: «At» (v12, v13, v14, v17, v29, v31) | confiança: alta
+- v63-nota-19 | referência | FR: «LUC, XXIII, 43.» | PT: «Lc 23,43.» | «LUC, XXIII, 43.» → «Lc 23,43.» | precedente: INSTRUCOES 6.8 | confiança: alta
+- v63-nota-20 | referência | FR: «IS. XXXVIII, 3.» | PT: «Is 38,3.» | «IS. XXXVIII, 3.» → «Is 38,3.» | precedente: INSTRUCOES 6.8 | confiança: alta
+- v63-nota-21 | referência | FR: «Beati, qui in Domino moriuntur... Opera enim illorum sequuntur illos. APOC. XIV, 13.» | PT: «Beati, qui in Domino moriuntur... Opera enim illorum sequuntur illos. Ap 14,13.» | «APOC. XIV, 13.» → «Ap 14,13.»; latim letra por letra | precedente: grep: «Ap» (v21, v36, v37, v40) | confiança: alta
+- v63-nota-22 | referência | FR: «Dicite jusio quoniam bene, quoniam fructum adinventionum suarum comedet. IS. III, 10.» | PT: «Dicite jusio quoniam bene, quoniam fructum adinventionum suarum comedet. Is 3,10.» | «IS. III, 10.» → «Is 3,10.»; latim letra por letra (inclusive «jusio», como a edição) | precedente: INSTRUCOES 6.8 | confiança: média
+- v63-nota-23 | referência | FR: «RIBADENEIRA, au 10 septembre» | PT: «RIBADENEIRA, em 10 de setembro» | «RIBADENEIRA, au 10 septembre» → «RIBADENEIRA, em 10 de setembro» (sem ponto final, como a edição) | precedente: «Ribadeneira» (v10, v35) | confiança: média
+- v63-nota-24 | referência | FR: «Væ impio in malum : retributio enim manuum ejus fiet ei. IS. III, 11.» | PT: «Væ impio in malum: retributio enim manuum ejus fiet ei. Is 3,11.» | «IS. III, 11.» → «Is 3,11.»; latim sem espaço antes de «:» | precedente: INSTRUCOES 6.8 | confiança: média
+- v63-nota-25 | referência | FR: «ECCLI. XIV, 13.» | PT: «Eclo 14,13.» | «ECCLI. XIV, 13.» → «Eclo 14,13.» | precedente: grep: «Eclo» | confiança: alta
+- v63-nota-26 | referência | FR: «JUDIC. IX.» | PT: «Jz 9.» | «JUDIC. IX.» → «Jz 9.» | precedente: grep: «Jz» (v14, v19) | confiança: alta
+- v63-nota-27 | referência | FR: «I REG. XXXI.» | PT: «1Rs 31.» | «I REG. XXXI.» → «1Rs 31.» | precedente: INSTRUCOES 6.8 | confiança: alta
+- v63-nota-28 | referência | FR: «II REG. XVIII.» | PT: «2Rs 18.» | «II REG. XVIII.» → «2Rs 18.» | precedente: INSTRUCOES 6.8 | confiança: alta
+- v63-nota-29 | referência | FR: «MATTH. XXVI, 39.» | PT: «Mt 26,39.» | «MATTH. XXVI, 39.» → «Mt 26,39.» | precedente: INSTRUCOES 6.8 | confiança: alta
+
+### C. Segunda leitura
+
+Reli os 17 parágrafos e as 29 notas ao lado do francês, frase por frase, depois de escrito o rascunho. Mudanças feitas na segunda leitura (cada «antes» é o texto do rascunho antes da mudança, e consta da especificação):
+
+- (nenhuma além das registradas no log)
+
+Frases conferidas e verificação de omissões, por parágrafo (contagem da ferramenta, francês / português; a diferença é explicada em D):
+
+- §1: 7 frases no francês, 7 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §2: 40 frases no francês, 40 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §3: 14 frases no francês, 13 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §4: 27 frases no francês, 26 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §5: 13 frases no francês, 12 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §6: 10 frases no francês, 10 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §7: 18 frases no francês, 18 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §8: 11 frases no francês, 11 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §9: 17 frases no francês, 17 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §10: 11 frases no francês, 11 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §11: 17 frases no francês, 17 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §12: 12 frases no francês, 12 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §13: 6 frases no francês, 6 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §14: 5 frases no francês, 5 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §15: 20 frases no francês, 18 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §16: 29 frases no francês, 25 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §17: 14 frases no francês, 14 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+
+### D. Medida e avisos
+
+Saída de `medir-rascunho v63`:
+
+```
+== v63: 17 parágrafos; erros 0; avisos 4
+AVISO paragrafo 15: frases — frases 20 no francês, 18 na tradução
+AVISO paragrafo 16: frases — frases 29 no francês, 25 na tradução
+AVISO nota 1 1893: francês — palavras francesas na tradução: est
+AVISO nota 17 1893: francês — palavras francesas na tradução: est
+```
+
+Cada aviso está examinado em `exames` da especificação (contagem frase por frase, com as interjeições juntadas e os «M.F.» seguidos de espaço); nenhuma frase foi omitida nem acrescentada. Não há aviso de fórmula.
+
+### E. Precedentes conferidos
+
+Greps feitos em `portugues/` e em `oficina/rascunhos/`:
+
+- «Senhor Bispo» (v25), «São Jerônimo» (v15, v19, v28, v33, v38), «São Francisco de Sales» (v09, v17, v18, v25, v28), «Santa Liduína» (v25), «São Clemente» (v27), «Santo Inácio» (v13, v53, v54, v58), «Santo André» (v45, v49), «São Lourenço» (v10, v22, v24, v45), «grelha» (v10, v38), «fornalha» (v33, v36, v38), «Babilônia» (v27, v33, v40), «Faraó» (v54, v57), «Mar Vermelho» (v11), «bom ladrão» (v10, v20, v26, v30, v48), «Ezequias» (v18, v26), «Santa Teresa» (v24, v25, v35, v39, v40, v46), «São Nicolau» (v42), «Pedro Damião» (v51), «Saul» (v08, v14, v19, v20, v24), «amalecit-» (v12), «Absalão» (v07, v45), «Joab» (v11), «São João Crisóstomo» (v07, v11, v13, v17, v20), «Esposa dos Cânticos» (v29), «calabouço» (v19, v38), «paralítico» (v12, v57), «pomba» (v12, v22, v28), «procônsul» (v49), «santos Padres» (v26, v33), «Ribadeneira» (v10, v35), «Hb», «Ct», «Eclo», «Jz», «At», «Ap», «Is», «Rm», «Sl», «Mt», «1Rs», «2Rs».
+- NÃO achei precedente para: «desterrados», «Preneste», «cancro», «Inocêncio I», «Santa Paula», «Santa Tarsila», «Tolentino», «Ancira», «Abimelec», «escudeiro».
+
+### F. Rascunho da entrada do diário oficial
+
+**v63 — 23º domingo depois de Pentecostes, Sobre a morte do justo (tomo 3, ordem 19).** Tradução do francês, com epígrafe do Salmo 115,15 (Vulgata), em 17 parágrafos e 29 notas (26 de 1893 e 3 de 1883).
+
+**Cabeçalho e epígrafe.** Duas linhas no cabeçalho, com as maiúsculas da edição. A epígrafe tem três linhas, como a edição: o latim letra por letra, a linha francesa traduzida e a referência «(Sl 115,15)».
+
+**Tratamento.** «Vós» ao auditório e nas falas a várias pessoas (São Jerônimo aos amigos, o moribundo aos presentes, Santo André à multidão, Inácio às feras). «Tu» onde o francês já usa «tu» (Deus a Jerusalém, a santa e São Clemente à morte, Santo André à cruz, Cristo ao bom ladrão, Abimelec ao escudeiro, Saul ao soldado) e onde há «mon ami» («Viens ici, mon ami, qui es-tu ?»). O bispo (São Francisco de Sales) ao camponês em «tu» (sacerdote a um fiel), o camponês ao bispo em «o senhor» e «Senhor Bispo». «O senhor» também ao papa Inocêncio, em «Por que pede o senhor a Deus…» (G-03).
+
+**Parênteses de 1883.** Quatro: «(la mort)» → «(a morte)» (§2), «(Dieu)» → «(Deus)» (§4), «(ennemi)» → «(inimigo)» (§10) e «(à la mort)» → «(na morte)» (§14). Cada um está no log, no lugar em que a edição o põe.
+
+**O que ficou como a edição dá.** O «I. –» e o «II. –»; as reticências; «M. F.» com espaço, que vira «meus irmãos»; a aspa de fechamento sem aspa de abertura (§4, «deixai-os cantar!”»); o latim «Satutum» (nota 1) e «jusio» (nota 22), letra por letra; as notas 15, 16 e 23, sem ponto final.
+
+**Erros da edição lidos pelo sentido.** «Lève toi», «laissez moi», «perce moi» sem hífen; «ROM. XII, 24.» (nota 7), mantido como a edição dá, porque não posso conferi-lo contra um texto bíblico.
+
+**Pontuação.** A pergunta negativa fechada com ponto (§3, «N’avais-je pas raison de vous dire…») passa a afirmativa, sem «?», com o ponto da edição: «Eu tinha razão de vos dizer…». As perguntas fechadas com «?» ficam com «?». Sem espaço antes de «! ? ; :»; aspas “assim”; «1º». As reticências antes de «;» do §5 («!... ;») ficam «!...;».
+
+**Vocabulário.** «Chagrin» (substantivo) → «desgosto»; «regret» → «pesar»; «bourreau» → «carrasco»; «Monseigneur» → «Senhor Bispo»; «Hélas !» → «Ai,»; «Eh !» → «Ora,»; «Eh bien !» → «Pois bem,»; «Le voici» → «Ei-lo»; «M.F.» → «meus irmãos»; «Écriture sainte» → «Sagrada Escritura».
+
+**Notas.** Referências bíblicas no padrão brasileiro, com os Salmos e os Reis na numeração da Vulgata («Sl 141,8; 54,7.», «1Rs 31.», «2Rs 18.»); «RIBADENEIRA» fica em maiúsculas, como a edição, com «au 14 avril» → «em 14 de abril». As duas notas de 1883 do Venerável (notas 2 e 5) são traduzidas com a assinatura «(Nota do Venerável.)»; a nota 13 de 1883 («Ps. xxx, 10.») → «Sl 30,10.». Nas notas o latim vai sem espaço antes de «: ? ;», porque a ferramenta de medida só aceita esse espaço no latim da epígrafe.
+
+**Segunda leitura e avisos.** Cada parágrafo conferido ao lado do francês. Os avisos de contagem de frases vêm das interjeições («Hélas !», «Eh !», «Eh bien !») que o português junta à frase seguinte. Os avisos «est» das notas 1 e 17 são do latim.
+
+### G. Perguntas ao revisor
+
+- v63-G-01 | S. Jerônimo à morte (§2): «vous» a uma só (a morte) vertido por «tu» («vem depressa… te desejo»). Alternativa: «vós», pelo «vous» do francês.
+- v63-G-02 | O bispo ao camponês (§2): «Mon fils… vous dirai-je» → «dir-te-ei… a tua alma». Alternativa: «o senhor», pela deferência do fiel ao bispo, mas o bispo ao fiel é sacerdote a fiel (6.2).
+- v63-G-03 | §7: «on» ao papa Inocêncio, «demandez-vous à Dieu» → «pede o senhor a Deus». Alternativa: «pedes» (tu), pois é uma só pessoa em relato.
+- v63-G-04 | §15: «ne laissent pas que d’aller» → «não deixam de ir»; «Eh ! M.F.,» → «Ora, meus irmãos,». Alternativa: «Ah, meus irmãos,».
+- v63-G-05 | Nota 7: «ROM. XII, 24.» mantido como a edição dá («Rm 12,24.»). Não conferi contra um texto bíblico se o número é «7,24».
+- v63-G-06 | Nota 22: «jusio» (por «justo») fica como a edição dá, no latim. Alternativa: «justo».
+- v63-G-07 | §4: a aspa de fechamento do moribundo, sem aspa de abertura («deixai-os cantar!”»), fica como a edição dá. Alternativa: abrir a aspa em «Oh!».
+- v63-G-08 | §16: «M. F.» com espaço → «meus irmãos». Alternativa: nenhuma, já é a fórmula fixa.
+- v63-G-09 | §8: «La foule… voulaient» com verbo no plural, «A multidão… queriam»; mantido como a edição. Alternativa: «queria».
+- v63-G-10 | §1 e §10: «chagrin» → «desgosto» (substantivo) e «regret» → «pesar». Alternativa: «pesar» e «arrependimento».
+- v63-G-11 | §3: «bannis» → «desterrados». Alternativa: «banidos».
+- v63-G-12 | §5: «chancre» → «cancro». Alternativa: «câncer», mais corrente no Brasil.
+- v63-G-13 | §16: «écuyer» → «escudeiro». Alternativa: «pajem de armas».
+- v63-G-14 | §2: «Mes amis» de São Jerônimo aos presentes em «vós». Alternativa: «tu» se se entender um só ouvinte.
+- v63-G-15 | §12: «Heureuse mort que celle du juste !..» com dois pontos finais, como a edição («!..»), e traduzido igual.
+- v63-G-16 | §9: «Ah ! dit saint Augustin, qu’il est consolant» → «como é consolador», sem «que». Alternativa: «quão consolador é».
+- v63-G-17 | §11: «ses sujets les plus fidèles furent forcés de l’abandonner» → «os seus súditos mais fiéis foram forçados a abandoná-lo». Alternativa: «vassalos».
+- v63-G-18 | §17: «avec instances» → «com instância». Alternativa: «com insistência».
+- v63-G-19 | §6: «Or, il faudrait» → «Ora, seria preciso». Alternativa: «Ora, convinha».
+- v63-G-20 | §2: «Senhor Bispo» para «Monseigneur», seguindo o v25. Alternativa: «Monsenhor».
+- v63-G-21 | §7: «Innocent Ier» → «Inocêncio I», sem precedente. Alternativa: «Inocente I».
+- v63-G-22 | §12 e nota 12: «Tolentin» → «Tolentino», «Ancyre» → «Ancira», sem precedente. Alternativa: «Tolentim», «Ancara».
+- v63-G-23 | §8: «Paule» → «Paula», «Tharsille» → «Tarsila», sem precedente. Alternativa: «Tarsília».
+- v63-G-24 | As referências bíblicas das notas e da epígrafe não foram conferidas contra um texto bíblico.
+
+### H. Entrega
+
+- Medida: v63: 17 parágrafos; erros 0; avisos 4; os avisos de frases estão examinados na especificação; sem aviso de fórmula.
+- Especificação: v63: especificação com 0 problema(s).
+- Diário: v63: diário com 0 citação(ões) que não estão nos textos.
+- Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 720 # fail 0.
+- Commit: o hash está na tabela do «Fecho do lote v49 a v58», no fim do diário.
+- Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
+- Lote v49 a v58: este sermão está entregue; os seguintes seguem sem interrupção.
+- Entregue para revisão.
