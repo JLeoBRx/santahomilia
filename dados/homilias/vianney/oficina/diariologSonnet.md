@@ -9478,7 +9478,7 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - v48-G-01 | §18: «Voulez-vous savoir ce que c’est qu’une personne qui parle de la sorte» fica em «vós» (sem marca de singular, e fala de uma pessoa em terceira). Alternativa: «Queres saber», como o trecho em «tu» em volta.
 - v48-G-02 | §6 e §10: «maîtres et maîtresses» → «patrões e patroas»; no v47 §8, «maître» (de hospedaria) → «dono». Alternativa: «senhores e senhoras».
 - v48-G-03 | §6: títulos das orações «le Crois en Dieu», «le Confesse à Dieu», «le Un seul Dieu» → «o Creio em Deus», «o Confesso a Deus», «o Um só Deus». Alternativa: «o Credo», «o Confiteor».
-- v48-G-04 | §12: «que vous évitiez sa compagnie» ficou em «que eviteis a sua companhia» no rascunho, por engano, e foi lido como «vós» («que eviteis»). O rascunho traz «que evites»: o revisor decide.
+- v48-G-04 | §12: «Si vous vous contentez de dire… que vous ne le saluiez pas, que vous évitiez…» (subjuntivos, sem «mon ami»): ficou em «vós» («que não o saudeis, que eviteis»). Alternativa: nenhuma, não há marca de singular.
 - v48-G-05 | §13: «à l’article de la mort» → «no artigo da morte», sem precedente. Alternativa: «à hora da morte».
 - v48-G-06 | §15: o parêntese que abre e não fecha fica como a edição dá, com a chamada da nota 15 logo depois do «(».
 - v48-G-07 | Nota 11: «II PET. II, 2» fica como a edição dá, embora a citação (§11) seja de Pr 26,11.
@@ -9495,3 +9495,31 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
 - Lote v39 a v48: este sermão está entregue; os seguintes seguem sem interrupção.
 - Entregue para revisão.
+
+## Fecho do lote v39 a v48 (tarefa 2-13)
+
+Os dez sermões foram traduzidos em ordem, um por vez, cada um com rascunho, especificação, seção no diário (partes A a H) e as verificações em 0, e cada um com commit e envio próprios. Commits de entrega de cada sermão:
+
+| Sermão | Commit |
+|---|---|
+| v39 | 820f3b7 |
+| v40 | ebcdc34 |
+| v41 | c0238e3 |
+| v42 | eede98b |
+| v43 | 487d84a |
+| v44 | 4adfee7 |
+| v45 | 4e81b75 (correção posterior em 55370fd) |
+| v46 | be6f274 |
+| v47 | 38fcfe8 |
+| v48 | 253ddaa |
+
+Verificação final de todo o lote, rodada de uma vez antes deste commit:
+
+- `medir-rascunho`: 0 erros nos dez sermões, sem aviso de fórmula. Os avisos que restam são de contagem de frases (e, em v45 e v47, da palavra latina «est» numa nota) e têm exame escrito em cada especificação (v39: 11, v40: 8, v41: 5, v42: 7, v43: 6, v44: 8, v45: 2, v46: 9, v47: 6, v48: 5).
+- `verificar-espec`: 0 problemas nos dez.
+- `verificar-diario`: 0 citações fora dos textos nos dez.
+- Testes (`node --test "ferramentas/testes/*.test.mjs"`): 660 aprovados, 0 falhas.
+
+Dúvidas para o revisor: estão na parte G de cada sermão, sem interromper o lote. Limitações comuns: as referências bíblicas das notas e das epígrafes não foram conferidas contra um texto bíblico; os nomes próprios e os termos sem precedente em `portugues/` estão marcados «NÃO achei precedente» na parte E de cada sermão (entre eles, no v48: «Borromeu», «São Carlos», «Cipriano», «Nápoles» e «artigo da morte»).
+
+Uma correção posterior dentro do lote, já commitada: v45 §20, em que Jesus fala ao jovem (uma só pessoa) e a entrega o tinha posto em «vós»; passou a «tu», como no v46 §20 (antes: «Se quereis ter a vida eterna, guardai os meus mandamentos com fidelidade»; depois: «Se queres ter a vida eterna, guarda os meus mandamentos com fidelidade»). Está em «Correção posterior» na seção do v45 e como mudança na especificação.
