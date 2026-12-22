@@ -4585,3 +4585,56 @@ os favores mais abundantes (§8–§19).
   juntados à frase seguinte e pelos fragmentos «Oh !» e «Ah !»; um de
   palavra francesa (nota 3), pelo latim «super Missus est». Nenhuma frase
   omitida.
+
+## v70 — 2 de outubro, Festa dos Santos Anjos da Guarda
+
+Tarefa 2-16, 22/12/2026. Conferência: `revisao-traducao/v70.json`. Do lote
+de dez (v69 a v78) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo revisor e
+revisão em `oficina/revisaoopus.md`. Cerca de 6.300 palavras no francês
+(parágrafos e notas), em 22 parágrafos e 34 notas (32 de 1893 e 2 de 1883).
+Dos bens que recebemos pelo ministério dos anjos (§1), o sermão mostra quão
+grandes são os cuidados que os anjos da guarda têm de nós (§2–§13) e o que
+devemos fazer para lhes testemunhar a nossa gratidão (§14–§22).
+
+- **Cabeçalho e epígrafe.** Duas linhas, como a edição: «2 DE OUTUBRO» e
+  «FESTA DOS SANTOS ANJOS DA GUARDA». O latim letra por letra; a linha
+  francesa traduzida; a referência → «(Mt 18,10)».
+- **Tratamento.** «Vós» ao auditório e ao povo (§3, §10, §14) e de Vítor aos
+  mártires (§18). «Tu» nas falas de relato a uma só pessoa, como nas
+  Bíblias: o anjo a Agar (§3), a Tobias (§4) e ao pai de Tobias (§9), o anjo
+  a São Pedro (§12), Deus a Abraão (§14), Jesus Cristo e o anjo a São Vítor
+  (§18), o anjo ao moribundo (§21); os filhos ao pai (§4); Inês ao prefeito
+  (§5), como a mártir ao juiz (R-v49-01). «Eu vos saúdo e à companhia» fica:
+  é fórmula de cortesia citada (G-18).
+- **Parênteses de 1883.** Cinco: «(de Deus)» e «(bem)» (§14), «(eles o)»
+  (§17), «(da guarda)» e «(uma)» (§22).
+- **O que ficou como a edição dá.** A nota 21, «Ibid, 31. II, 9.» (G-25), e
+  a nota 20 sem ponto final; as notas 1 e 4 sem ponto final; «RIBADENERIA»
+  nas notas 11, 13, 16, 17, 27 e 32; os títulos «Vie des Pères du désert» e
+  «Vie de S. François de Sales, par M. Hamon»; «t. I» (G-26).
+- **Erros da edição lidos pelo sentido.** «â souffrir» lido «à souffrir»
+  (§18); «comporté», no singular dito ao povo, lido no plural (§10).
+- **Vocabulário.** «avoir à cœur» → «ter a peito» (§5; R-v70-01), como no §9
+  e no §15; «faire connaître» → «dar a conhecer» (§7; R-v70-02); «abreuver
+  d’amertumes» → «dar a beber amarguras» (§8; R-v70-03, G-12); «trop peu
+  connu» → «demasiado pouco conhecida» (§14; R-v70-04); «creva» →
+  «estourou», com a nota 10 de 1883, «Morreu.», que explica a palavra
+  (G-06); «ange gardien» → «anjo da guarda»; «un Pater et un Ave» → «um
+  Pai-Nosso e uma Ave-Maria»; «me direz-vous» → «dir-me-eis».
+- **Notas.** As de 1893 com as referências no padrão brasileiro e «Ibid.»
+  normalizado nas notas 6 e 8 («Ibid. 19.», «Ibid. 6,22.»); as notas 11, 16,
+  17 e 27, só de nome e data de Ribadeneira, em francês; nas notas 13 e 32 a
+  referência fica e a frase se traduz; na nota 2, «diz, de fato, que Deus
+  colocou» (R-v70-05), porque «dit bien… mais» é concessivo; a nota 29 de
+  1883, observação do Venerável, traduzida, com «Heliodoro açoitado pelos
+  anjos» (R-v70-06). As referências não foram conferidas contra um texto
+  bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; seis correções do revisor, todas na conferência (6 mudanças, 26
+  dúvidas): as acima. O latim do §19 vai sem o espaço antes de «:» (G-20); a
+  positiva fechada com ponto nega (G-22; R-v55-19).
+- **Avisos.** Dois de frases (§17, §21), pelo «Hélas !» juntado à frase
+  seguinte e pelo «M.F.» seguido de vírgula; três de palavra francesa (notas
+  3, 31 e 34), pelos títulos e pelo latim das notas. Nenhuma frase omitida.
