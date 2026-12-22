@@ -2179,3 +2179,59 @@ os dez leprosos).
   o tratamento dos §11 a §18, as fórmulas e o concessivo do §17.
 - **Avisos.** Um aviso de frases (§6), pelos «Ai,» e «Pois bem,» juntados à
   frase seguinte. Nenhuma frase omitida.
+
+## v32 — Terceiro domingo depois de Pentecostes, «Sobre a misericórdia de Deus para com o Pecador»
+
+Tarefa 2-12, 22/12/2026. Conferência: `revisao-traducao/v32.json`. Do lote
+de dez (v29 a v38) da oficina de tradução (`oficina/`): primeira redação,
+especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); revisão do lote, com uma devolução antes da
+aprovação, em `oficina/revisaoopus.md`. Cerca de 3.800 palavras em 16
+parágrafos e 20 notas, todas de 1893. Segundo sermão para o mesmo domingo
+e com a mesma epígrafe do v31. O §1 parte das parábolas da ovelha e da
+dracma. I (§2–§12): a misericórdia de Deus espera o pecador (o dilúvio,
+Noé), convida-o (Jerusalém, o filho pródigo) e recebe-o; por isso não se
+deve adiar a conversão. II (§13–§16): o que o pecador deve fazer: não
+abusar da paciência de Deus, ir ao seu encontro como São Paulo, perseverar.
+
+- **Cabeçalho e epígrafe.** Duas linhas: «TERCEIRO DOMINGO DEPOIS DE
+  PENTECOSTES» e «Sobre a misericórdia de Deus para com o Pecador», com a
+  maiúscula de «Pécheur» do título francês. A epígrafe tem a mesma tradução
+  do v31; «(S.Luc., XV, 1.)» → «(Lc 15,1)».
+- **Tratamento.** «Vós» aos fiéis. «Tu» nas falas a um só: o santo Padre ao
+  pecador (§4), Deus a Jerusalém (§5), Jesus a Saulo (§14), como no francês;
+  e, pela revisão (R-v32-01), o filho pródigo ao pai (§6, «Pequei contra o
+  céu e diante de ti») e a apóstrofe «Ah! miserável pecador, desprezarás»
+  (§13), que segue Rm 2,4-5.
+- **Parênteses de 1883.** Os oito dos parágrafos, cada um em volta da
+  palavra portuguesa correspondente; «(são) semelhantes» (§3), em que 1883
+  supriu o verbo.
+- **Numeração.** «I. –» (§2), o «3º» do §6 sem «1º» e «2º» antes, e o «II.»
+  do §11 sem travessão, tudo como a edição dá.
+- **O que ficou como a edição dá.** «la justice de Dieu» → «a justiça de
+  Deus» (§7), embora o contexto seja de misericórdia; a oração sem principal
+  do §11 («por mais que rogassem ao esposo»); a aspa da citação de Santo
+  Ambrósio, que a edição não fecha (§14); o fim «O que vos desejo.» (§16),
+  sem o «C’est» que o v30 e o v31 têm.
+- **Erros da edição lidos pelo sentido.** «soutire» por «souffre» (§2, «ele
+  o suporta»); «II» por «Il» (§3, «Envia-lhes Noé»); «voix» por «voie» (§5,
+  «na estrada da iniquidade»); «l’auteur qu’ils souffriront», sem a
+  preposição (§12, «o autor do que sofrerão»).
+- **Pontuação.** Perguntas negativas que 1883 fecha com ponto ou «!», com o
+  sentido afirmativo (R-v32-03): «Devemos bem temer» (§12) e «Ao contrário,
+  diz o santo Apóstolo, é essa bondade divina» (§13).
+- **Vocabulário.** «miséricorde» → «misericórdia» e «engageant» →
+  «atraente», como no v31; «envers» → «para com»; «à regret» → «com pesar»
+  (§3); «n’est pas plus tôt arrivé, qu’il invite» → «mal chega, convida»
+  (§1); «délais» → «adiamentos» (§13), como no v31.
+- **Notas.** As vinte, de 1893, são referências bíblicas, no padrão
+  brasileiro, com «Ibid.» como a edição dá; «ECLLE., III, 27.» e «ECCLI. V,
+  9.» → «Eclo». «ROM. II, 45.» fica «Rm 2,45.», como a edição dá: o trecho
+  citado no §13 é Rm 2,4-5, mas a nota não se corrige por conjectura.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; as quinze mudanças da conferência são da revisão 1 (30
+  dúvidas): o tratamento do §6 e do §13, as fórmulas, as perguntas do §12 e
+  do §13, «mal chega» e «adiamentos», e «por maiores pecadores que sejais»
+  (§10).
+- **Avisos.** Um aviso de frases (§3), pelos dois «Ai,» juntados à frase
+  seguinte. Nenhuma frase omitida.
