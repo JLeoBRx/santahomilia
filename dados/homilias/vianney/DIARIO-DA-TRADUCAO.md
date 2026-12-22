@@ -3429,3 +3429,62 @@ exemplo de Josafá e Acab (§14) e o de Alípio levado ao circo (§15).
 - **Avisos.** Dois de frases (§5, §13), pelos «Ai,» e «Pois bem,» juntados
   à frase seguinte; um de razão de palavras (§10); um de palavra francesa
   na nota 9, pelo título em francês. Nenhuma frase omitida.
+
+## v51 — Décimo quinto domingo depois de Pentecostes, «Sobre o pensamento da morte»
+
+Tarefa 2-14, 22/12/2026. Conferência: `revisao-traducao/v51.json`. Do lote
+de dez (v49 a v58) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo
+tradutor (`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo
+revisor e revisão em `oficina/revisaoopus.md`. Cerca de 7.200 palavras em 23
+parágrafos e 18 notas, todas de 1893. O §1 parte do filho da viúva de Naim
+levado à sepultura; a primeira parte mostra o que a morte faz do corpo e o
+que o pecador deixa ao morrer (o doente que despede o cardeal, §9), e a
+segunda, que o pensamento da morte leva a viver bem (São Jerônimo e os
+discípulos, §17; o solitário do §19).
+
+- **Cabeçalho e epígrafe.** Duas linhas: «DÉCIMO QUINTO DOMINGO DEPOIS DE
+  PENTECOSTES» e «Sobre o pensamento da morte». O latim em duas linhas,
+  letra por letra («portæ», «suæ», «hæc», o espaço antes dos dois pontos);
+  a tradução em duas linhas, com o parêntese de 1883 «(de Naim,)» e a
+  vírgula dentro, como a edição; a referência → «(Lc 7,12)».
+- **Tratamento.** «Vós» ao auditório. «Tu» nos «mon ami» e dentro dos
+  relatos (6.2): o santo ao jovem do §19, «pensa depressa na morte». O
+  doente ao cardeal, com deferência, «o senhor» («o senhor me perturba,
+  deixe-me tranquilo», §9; G-01), e o moribundo ao príncipe também (G-03).
+  São Jerônimo aos discípulos, a dama moribunda às amigas e o demônio aos
+  primeiros pais: «vós», plural.
+- **Parênteses de 1883.** Os trinta e três, cada um em volta da palavra
+  portuguesa correspondente; «(ei-lo) conduzido» (§2, R-v51-02) e «(o
+  vagar) de se preparar bem» (§10, R-v51-05), com o parêntese onde a
+  edição o põe.
+- **O que ficou como a edição dá.** O «I. –» do §2 e o «II. –» do §16; a
+  fala de São Jerônimo do §21 sem aspas de fechamento; a falta de espaço
+  depois da aspa no §11 («?”Quereis», G-02); a nota 7 sem ponto final; a
+  nota 6, «Eclo 12,5.», como a edição imprime («ECCLI.»), embora o texto
+  citado no §3 seja do Eclesiastes, 12,5 (R-v51-11, G-04); os títulos «Vie
+  des Pères du désert» e «Vie des Saints» em francês.
+- **Erros da edição lidos pelo sentido.** A aspa de fechamento impressa
+  como abertura depois de «un linceul.» (§6), lida «”» (G-05); «I COR, III,
+  16» e «I COR, XV, 31.», com vírgula por ponto, nas notas 8 e 15; «3O
+  septembre», com a letra «O», lido «30» na nota 10 («30 de setembro»);
+  «Saint Marie» por «Sainte Marie» na nota 17 («Santa Maria Egipcíaca»).
+- **Vocabulário.** «linceul» → «mortalha» e «pique» → «lança» (§6, G-07);
+  «la voilà réduite» → «ei-la reduzida a um pouco de pó» (§2, R-v51-01);
+  «il le conduit» → «condu-lo ao túmulo» (§4, R-v51-03); «Il est rapporté»
+  → «Conta-se»; «regret» → «pesar»; «en grâce» → «por piedade»; «eut beau»
+  → «em vão».
+- **Notas.** As dezoito de 1893, com as referências no padrão brasileiro;
+  as notas 9 e 14, «Eclo 7,40», confirmadas (G-04); a nota 10 traduzida
+  inteira, com «Vie des Saints» em francês; a nota 17, «Vie des Pères du
+  désert, t. V. São Zózimo e Santa Maria Egipcíaca.». As referências não
+  foram conferidas contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; onze correções do revisor, todas na conferência (11 mudanças,
+  26 dúvidas): as acima, «que não devia perder o seu tempo» (§8), «estava
+  perfeitamente consciente» (§11), «o bom Deus, de quem fugiram, fugirá
+  deles» (§12), «viu-se que estava todo negro» (§13), «induz-nos a levar
+  uma vida mais santa» e «nunca mais reaparecer» (§17).
+- **Avisos.** Cinco de frases (§4, §9, §11, §14, §15), pelos «Ai,»
+  juntados à frase seguinte; três de palavra francesa (§18, notas 10 e
+  17), pelos títulos em francês. Nenhuma frase omitida.
