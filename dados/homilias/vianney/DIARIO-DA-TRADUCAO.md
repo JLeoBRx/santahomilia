@@ -3556,3 +3556,60 @@ Tais, §14).
   juntados à frase seguinte; sete de palavra francesa (§8 e notas 8, 11,
   14, 16, 18 e 35), pelos títulos em francês e pelo latim. Nenhuma frase
   omitida.
+
+## v53 — Décimo sétimo domingo depois de Pentecostes, «Sobre o amor de Deus»
+
+Tarefa 2-14, 22/12/2026. Conferência: `revisao-traducao/v53.json`. Do lote
+de dez (v49 a v58) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo
+tradutor (`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo
+revisor e revisão em `oficina/revisaoopus.md`. Cerca de 7.000 palavras em 23
+parágrafos e 15 notas, todas de 1893. O §1 parte do grande mandamento; a
+primeira parte mostra o que o amor de Deus fez pelos santos (Susana,
+Eleazar, §10; Santo Eustáquio, §15), e a segunda, os sinais do amor de
+Deus e o que ele pede (São Domingos, §21).
+
+- **Cabeçalho e epígrafe.** Duas linhas: «DÉCIMO SÉTIMO DOMINGO DEPOIS DE
+  PENTECOSTES» e «Sobre o amor de Deus». O latim fica letra por letra; a
+  linha francesa ao auditório, como no v46, «Amareis o Senhor vosso Deus.»,
+  e a lei citada em «tu» no §1 (G-01); a referência → «(Lc 10,27)».
+- **Tratamento.** «Vós» ao auditório, a Deus, aos anciãos (Susana) e ao
+  povo (Daniel). «Tu» no interlocutor do §14, pelo predicado singular
+  («és um mentiroso», G-03). Dentro dos relatos, «tu» (6.2): o amigo a
+  Eleazar (§10, G-02) e o amigo a São Domingos, «Que terias feito, disse-lhe
+  um dos seus amigos» (§21; R-v53-18, G-04).
+- **Parênteses de 1883.** Os vinte e oito, cada um em volta da palavra
+  portuguesa correspondente; «pois (escolheu) a morte» (§9, R-v53-05).
+- **O que ficou como a edição dá.** O «I. –» do §2 e o «II. –» do §9; o
+  «!...Hélas !» colado do §5; as duas interrogações que 1883 põe onde o
+  francês exclama, «que tormentos não suportou?» (§3) e «tanto lhe
+  custou?» (§20), porque o português as admite (R-v53-03, R-v53-13, G-05);
+  as notas 14 e 15, só nome e data, em francês («Ribadeneira, au 4 août.»,
+  «Ribadeneira au 1er février.»); na nota 10, a referência «Ribadeneira au
+  20 septembre.» fica e a frase se traduz.
+- **Erros da edição lidos pelo sentido.** «fous» por «vous» (§14); «L’on
+  raconté» por «L’on raconte» (§16); «n’à voulu» por «n’a voulu» (§20);
+  «IL» por «Il» (§22); «Sainte Eustache» por «Saint Eustache» (nota 10:
+  «A história de Santo Eustáquio»).
+- **Vocabulário.** «se couper», no interrogatório → «Contradisseram-se nas
+  suas palavras» (§9, R-v53-04); «plutôt que de» → «em vez de» (§14,
+  R-v53-06); «faisons-en part aux pauvres» → «repartamo-los com os pobres»
+  (§19, R-v53-11); «elle s’en prend au ciel» → «queixa-se ao céu, à terra»
+  (§20, R-v53-15); «ne saurait» → «não poderia satisfazer» (§23,
+  R-v53-20); «langage» → «Que bela linguagem» (§21, R-v53-19); «Eh quoi !»
+  → «Como,»; «Il est rapporté» → «Conta-se».
+- **Notas.** As quinze de 1893, com as referências no padrão brasileiro e
+  as de Ribadeneira como acima. As referências não foram conferidas contra
+  um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; vinte correções do revisor, todas na conferência (20 mudanças,
+  25 dúvidas): as acima; sem o «se» indeterminado com pronome oblíquo,
+  «bastasse dizer que o amamos» (§1), «quando os instruíam sobre Deus»
+  (§16), «pensar naqueles que amamos» e «como é que não vos amam!» (§18);
+  a pergunta negativa que 1883 não fecha com interrogação, lida como
+  afirmação, «diríamos bem ao divino Salvador:» (§19, R-L3-03); «ao único
+  objeto que é capaz de preencher» (§2), «um cervo de um tamanho enorme»
+  (§15), «Depois que foi dele» (§20), «de quem o amor de Deus tinha
+  preenchido todos os desejos» e «Um dia em que foi preso» (§21).
+- **Avisos.** Cinco de frases (§3, §8, §13, §14, §17), pelos «Ai,», «Pois
+  bem,» e «Como,» juntados à frase seguinte. Nenhuma frase omitida.
