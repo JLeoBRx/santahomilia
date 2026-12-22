@@ -47,7 +47,7 @@ itens; as revisões desses ciclos, abaixo, seguem esse formato.
 | 2 | v28 | aprovado na revisão 2 e fechado (2026-12-22): `portugues/v28.txt`, `revisao-traducao/v28.json`, entrada no diário oficial; aprovado pelo responsável em 2026-12-22 («Aprovar v28 e seguir») |
 | 3 | v29 a v38 (lote de 10) | autorizado pelo responsável em 2026-12-22; entregue pelo tradutor; revisão 1 do lote (2026-12-22): DEVOLVIDO, os dez; resposta entregue; revisão 2 do lote (2026-12-22): APROVADO PARA FECHAMENTO, nove; o v33 DEVOLVIDO na revisão 2 do v33 (duas respostas G não aplicadas), resposta conferida e APROVADO PARA FECHAMENTO; os dez fechados pelo revisor em 2026-12-22, um sermão por commit; aprovado pelo responsável em 2026-12-22 |
 | 4 | v39 a v48 (lote de 10, fluxo novo) | preparado e autorizado pelo responsável em 2026-12-22 («Aprovar e seguir»); entregue pelo tradutor; revisão do lote (2026-12-22): APROVADO PARA FECHAMENTO, os dez, com 252 correções aplicadas pelo revisor; mais três no fechamento (R-v41-26, R-v44-35, R-v44-36); os dez fechados pelo revisor em 2026-12-22, um sermão por commit; aprovado pelo responsável em 2026-12-22 («Claro, bom trabalho») |
-| 5 | v49 a v58 (lote de 10, fluxo novo) | preparado e autorizado pelo responsável em 2026-12-22 («Claro, bom trabalho»); entregue pelo tradutor; revisão do lote (2026-12-22): APROVADO PARA FECHAMENTO, os dez, com 187 correções aplicadas pelo revisor; fechamento em andamento (revisor, um sermão por commit) |
+| 5 | v49 a v58 (lote de 10, fluxo novo) | preparado e autorizado pelo responsável em 2026-12-22 («Claro, bom trabalho»); entregue pelo tradutor; revisão do lote (2026-12-22): APROVADO PARA FECHAMENTO, os dez, com 186 correções aplicadas pelo revisor; fechamento em andamento (revisor, um sermão por commit) |
 
 ## Próxima tarefa
 
@@ -2261,7 +2261,7 @@ o «nós» é o da frase anterior («que o sacerdote nos dá»).
 
 ### Revisão (lote v49 a v58) — 2026-12-22
 
-**Veredito: APROVADO PARA FECHAMENTO, os dez, com as 187 correções do revisor aplicadas.**
+**Veredito: APROVADO PARA FECHAMENTO, os dez, com as 186 correções do revisor aplicadas.**
 
 **Juízo geral.** O revisor leu os dez sermões inteiros ao lado do francês,
 com as notas. A tradução é fiel e completa:
@@ -2273,7 +2273,7 @@ com as notas. A tradução é fiel e completa:
   `verificar-espec` e `verificar-diario` em 0 nos dez, 690 testes e 0
   falhas, um commit por sermão.
 
-O lote saiu mais limpo que o do ciclo 4 (187 correções contra 252), e as
+O lote saiu mais limpo que o do ciclo 4 (186 correções contra 252), e as
 lições do ciclo 4 pegaram: os 15 «me direz-vous» saíram «dir-me-eis», os
 dois «Eh quoi !» saíram «Como,», e só duas negativas que afirmam
 escaparam. As correções
@@ -2298,6 +2298,14 @@ objeto é «sacrilégios», «confissões sacrílegas» e «abraços», que não
 locução com «fazer»; os motivos foram reescritos na especificação. Pela
 mesma razão ficam «fazer fazer o seu purgatório» (v49) e «fazer fazer o
 bem» (v51).
+
+**Correção do revisor, depois da aplicação.** A correção R-v58-24 voltava
+ao francês o título do sermão do Padre Lejeune na nota 7 do v58 («Sermon
+LIV, De la luxure»). Estava errada: o ponto de atenção 7 do ciclo 5 manda
+traduzi-lo, como no v46 nota 23 («Sermão XLV, Do amor de Deus») e no v48
+nota 6. O tradutor tinha acertado. A correção foi retirada do rascunho e da
+especificação antes do fechamento, e a dúvida da nota voltou ao texto
+entregue.
 
 **Limitação.** Nem o tradutor nem o revisor conferiram as referências
 bíblicas das notas e das epígrafes contra um texto bíblico aberto. O
@@ -2368,9 +2376,10 @@ lote.
    alguns»; «tout en sang» → «ensanguentado»; «faire faire» com objeto que
    não forma locução → «fazer cometer», «levar a» (v58).
 9. **Notas** (6.8):
-   - o título da obra citada como fonte fica como a edição dá: «Sermon LIV,
-     De la luxure» (v58); a citação da Suma também, «IIa IIæ, qu. XXXVI,
-     art. 1.» (v57): só as referências bíblicas se normalizam;
+   - o título da obra citada como fonte fica como a edição dá; a citação da
+     Suma também, «IIa IIæ, qu. XXXVI, art. 1.» (v57): só as referências
+     bíblicas se normalizam. O título do sermão do Padre Lejeune se traduz,
+     como no v46 e no v48 (ponto de atenção 7; v58 nota 7);
    - o livro que o sermão recomenda para leitura se traduz: «a Imitação de
      Nosso Senhor Jesus Cristo», «a Vida dos santos» (v58 G-05);
    - a marca francesa do ordinal se adapta, como «t. Ier» → «t. I»: «Hom.
@@ -2723,7 +2732,7 @@ lote.
 - G-08 nomes: confirmados.
 - G-09 Limitação registrada. Fica como a edição dá a nota 2 («Pr 9,10»; o versículo é do Eclesiástico, 9,10).
 
-**Correções aplicadas pelo revisor (24):**
+**Correções aplicadas pelo revisor (23):**
 
 - **R-v58-01** (§6): «que faça fazer tantos sacrilégios» → «que faça cometer tantos sacrilégios». «fasse faire tant de sacrilèges»: o sacrilégio se comete; o «fazer fazer» fica onde o segundo verbo é o da locução («fazer a Páscoa», «fazer o bem»: 13 vezes nos sermões fechados).
 - **R-v58-02** (§8): «o que pode fazer fazer confissões sacrílegas» → «o que pode levar a confissões sacrílegas». como R-v58-01: a confissão sacrílega não é locução com «fazer».
@@ -2748,6 +2757,5 @@ lote.
 - **R-v58-21** (§26): «não convinha fazê-las fazer uma viagem inútil» → «não se devia deixá-las fazer uma viagem inútil». «il ne fallait pas leur laisser faire».
 - **R-v58-22** (§26): «como a senhora o deseja» → «como tu o desejas». G-02 e 6.2: um santo à mulher que o tenta, dentro do relato (como Pafnúcio a Tais, R-v52-08).
 - **R-v58-23** (§27): «onde ficava todo em sangue» → «onde ficava todo ensanguentado». «tout en sang»: decalque.
-- **R-v58-24** (nota 7 (1893)): «Sermão LIV, Da luxúria» → «Sermon LIV, De la luxure». 6.8: o título da obra citada fica como a edição dá.
 
 **Veredito:** APROVADO PARA FECHAMENTO.

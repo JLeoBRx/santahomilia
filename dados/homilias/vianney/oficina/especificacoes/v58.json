@@ -137,12 +137,6 @@
    "antes": "onde ficava todo em sangue",
    "depois": "onde ficava todo ensanguentado",
    "motivo": "R-v58-23 (revisor): «tout en sang»: decalque"
-  },
-  {
-   "bloco": "nota 7 1893",
-   "antes": "Sermão LIV, Da luxúria",
-   "depois": "Sermon LIV, De la luxure",
-   "motivo": "R-v58-24 (revisor): 6.8: o título da obra citada fica como a edição dá"
   }
  ],
  "duvidas": [
@@ -257,8 +251,8 @@
   {
    "bloco": "nota 7 1893",
    "frances": "Le Saint a sans doute emprunté du P. Lejeune, t. II, Sermon LIV, De la luxure",
-   "traducao": "O Santo sem dúvida tomou emprestado do Padre Lejeune, t. II, Sermon LIV, De la luxure",
-   "nota": "nota traduzida [«traducao» acertada por R-v58-24]"
+   "traducao": "O Santo sem dúvida tomou emprestado do Padre Lejeune, t. II, Sermão LIV, Da luxúria",
+   "nota": "nota traduzida"
   },
   {
    "bloco": "nota 9 1893",
