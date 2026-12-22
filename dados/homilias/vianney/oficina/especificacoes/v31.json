@@ -1,0 +1,186 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "paragrafo 5",
+   "frances": "dans le sein d’une baleine",
+   "traducao": "no ventre de uma baleia",
+   "nota": "«sein» (de uma baleia) → «ventre»; alternativa «seio»; sem precedente de «baleia»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "la puniriez-vous, Seigneur ?",
+   "traducao": "puni-la-íeis, Senhor?",
+   "nota": "«la puniriez-vous» → mesóclise de «vós», «puni-la-íeis»; a pergunta direta fica"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "que (lorsque) ses Apôtres le prièrent",
+   "traducao": "que (quando) os seus Apóstolos lhe pediram",
+   "nota": "«(lorsque)» → «(quando)»; a frase fica como a edição, com «que» e «lorsque» juntos; «prièrent de prendre» → «pediram que tomasse»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "la paie bien de retour",
+   "traducao": "paga-lhe bem de volta",
+   "nota": "«la paie bien de retour» (retribui bem) → «paga-lhe bem de volta»"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "dans son bureau",
+   "traducao": "na sua coletoria",
+   "nota": "«bureau» (do publicano) → «coletoria»; alternativa «posto de cobrança»; pergunta G"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "cette populace qui n’attendait que le signal pour l’assommer",
+   "traducao": "essa populaça que só esperava o sinal para massacrá-la",
+   "nota": "«assommer» → «massacrar»; alternativa «matar a pauladas»; pergunta G"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "C’est un grain de navette devant une montagne.",
+   "traducao": "É um grão de colza diante de uma montanha.",
+   "nota": "«navette» (a planta de óleo, o nabo-silvestre) → «colza»; alternativa «grão de mostarda» (não é o francês); sem precedente"
+  },
+  {
+   "bloco": "epigrafe",
+   "frances": "Les publicains et les pécheurs se tenaient auprès de Jésus-Christ pour l’écouter.",
+   "traducao": "Os publicanos e os pecadores estavam junto de Jesus Cristo para o escutar.",
+   "nota": "«se tenaient auprès de» → «estavam junto de»; «pour l’écouter» → «para o escutar» (o pronome antes do infinitivo regido por «para», como a edição o põe antes); alternativa «para escutá-lo»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "par ses manières amoureuses",
+   "traducao": "pelas suas maneiras amorosas",
+   "nota": "«manières amoureuses» → «maneiras amorosas»; sem precedente exato"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "qui leur dépeint, comme l’on ne peut pas mieux, la grandeur de son amour",
+   "traducao": "que lhes pinta, como não se pode melhor, a grandeza do seu amor",
+   "nota": "«comme l’on ne peut pas mieux» → «como não se pode melhor»; as vírgulas ficam como a edição"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "à son bercail",
+   "traducao": "ao seu redil",
+   "nota": "«bercail» → «redil»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "dix drachmes",
+   "traducao": "dez dracmas",
+   "nota": "«drachmes» → «dracmas»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "pour nous pardonner comme que nous soyons coupables",
+   "traducao": "para nos perdoar por mais culpados que sejamos",
+   "nota": "«comme que nous soyons» (com os subjuntivos) → «por mais… que sejamos» (concessiva); mesma escolha em §15 e §18"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "si nous nous damnons",
+   "traducao": "se nos condenarmos",
+   "nota": "«se damner» → «condenar-se»; futuro do subjuntivo"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "voulez-vous que nous allions faire périr ce pécheur",
+   "traducao": "quereis que vamos fazer perecer esse pecador",
+   "nota": "«faire périr» → «fazer perecer»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "vous preniez patience et vous m’attendiez",
+   "traducao": "vós tínheis paciência e me esperáveis",
+   "nota": "«prendre patience» → «ter paciência»; o pronome «vós» fica, como o francês"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "c’est que vous vouliez que je me convertisse, et que je retournasse à vous",
+   "traducao": "é que queríeis que eu me convertesse, e que eu voltasse a vós",
+   "nota": "imperfeito do subjuntivo mantido nos dois verbos; «vouliez» → «queríeis»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "comme un père désolé qui a perdu son enfant, court le chercher et l’appelle comme en pleurant",
+   "traducao": "como um pai desolado que perdeu o seu filho, corre a procurá-lo e o chama como que chorando",
+   "nota": "«comme en pleurant» → «como que chorando»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Puisque le Seigneur témoigne tant le désir de nous pardonner ; si nous restons dans le péché, c’est donc bien notre faute.",
+   "traducao": "Já que o Senhor testemunha tanto o desejo de nos perdoar; se ficamos no pecado, é, pois, bem culpa nossa.",
+   "nota": "«puisque» antecipada → «já que»; entra a vírgula do «pois» posposto (seção 6.4: vírgulas em volta do «pois»); o ponto e vírgula fica como a edição"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "imbibée du jus des infâmes passions",
+   "traducao": "embebido do suco das infames paixões",
+   "nota": "«imbibée du jus» → «embebida do suco»; «infâmes» → «infames»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "que c’était le Seigneur qui allait faire (périr) le monde entier",
+   "traducao": "que era o Senhor que ia fazer (perecer) o mundo inteiro",
+   "nota": "«c’était… qui» sem vírgula (dentro do «c’est… que/qui», seção 6.4); o parêntese envolve o verbo"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "J’aimerais mieux ne pas vous avoir créés que de me voir forcé de vous punir",
+   "traducao": "Eu preferiria não vos ter criado a me ver forçado a punir-vos",
+   "nota": "«aimer mieux… que de» → «preferir… a»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Dites-moi, M.F., tout Dieu qu’il est",
+   "traducao": "Dizei-me, meus irmãos, por mais Deus que seja",
+   "nota": "«tout Dieu qu’il est» → «por mais Deus que seja»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "Eh quoi ! Jonas, lui dit le Seigneur, tu voudrais que je fisse périr",
+   "traducao": "Ora, Jonas, lhe diz o Senhor, tu quererias que eu fizesse perecer",
+   "nota": "o Senhor a Jonas: o francês dá «tu» (um só ouvinte); «Eh quoi !» → «Ora,» com vírgula, juntado à frase seguinte"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "je n’en n’aurais pas le courage ; au contraire, je les aimerai et les conserverai",
+   "traducao": "eu não teria coragem; ao contrário, hei de amá-los e conservá-los",
+   "nota": "«je n’en n’aurais pas» (erro de «n’en n’») → lido sem o segundo «n’»: «eu não teria coragem»; os verbos no futuro com «hei de» para o futuro do indicativo com ênclise"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Il alla jusqu’à dix.",
+   "traducao": "Chegou até dez.",
+   "nota": "«aller jusqu’à» → «chegar até»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "l’arche d’alliance",
+   "traducao": "a arca da aliança",
+   "nota": "«arche d’alliance» → «arca da aliança»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "l’année du jubilé",
+   "traducao": "o ano do jubileu",
+   "nota": "«jubilé» → «jubileu»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "si nous avons le bonheur de nous convertir, il en éprouve une si grande joie",
+   "traducao": "se temos a felicidade de nos converter, ele sente tão grande alegria",
+   "nota": "«il en éprouve» → «sente»"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "la Samaritaine auprès du puits de Jacob",
+   "traducao": "a Samaritana junto do poço de Jacó",
+   "nota": "«Samaritaine» → «Samaritana»; «Jacob» → «Jacó»; sem precedente"
+  }
+ ],
+ "exames": {}
+}
