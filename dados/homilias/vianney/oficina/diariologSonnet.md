@@ -1411,15 +1411,15 @@ Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « �
 - v30-§5-01 | vocabulário | FR: «un gentilhomme de la province d’Ostie» | PT: «um fidalgo da província de Óstia» | «gentilhomme» → «fidalgo»; «Ostie» → «Óstia» | precedente: portugues/ («fidalgo», 2 ocorrências; grep conferido) | confiança: média
 - v30-§5-02 | vocabulário | FR: «le Pape Pie II» | PT: «o Papa Pio II» | «Pape Pie II» → «Papa Pio II» | precedente: nenhum | confiança: média
 - v30-§5-03 | vocabulário | FR: «Il est rapporté par» | PT: «Conta o» | «il est rapporté» → «conta»; o sujeito passa ao Papa | precedente: v28 §14 | confiança: média
-- v30-§5-04 | tratamento | FR: «“ Si vous voulez je vous vendrai la Messe» | PT: «“Se quiserdes, vender-vos-ei a Missa» | o camponês fala ao fidalgo: «vous» → «vós» (no Brasil a narrativa dos sermões usa «vós» entre personagens; o «senhor» fica para o leigo que fala ao pregador, R-v28-01); alternativa «o senhor»; pergunta G | precedente: R-v28-01 | confiança: média
-- v30-§5-05 | interjeição | FR: «“ Hélas ! puisque j’ai perdu la sainte Messe, je suis perdu. ”» | PT: «“Ai! já que perdi a santa Missa, estou perdido.”» | «Hélas !» → «Ai!», sem junção (a edição o põe dentro da fala, com ponto de exclamação) | precedente: v27, v28 | confiança: alta
-- v30-§5-06 | interjeição | FR: «“ Eh bien ! voilà mon manteau. ”» | PT: «“Pois bem! eis o meu manto.”» | «Eh bien !» → «Pois bem!»; «voilà» → «eis»; «manteau» → «manto» | precedente: v07 §2 | confiança: alta
+- v30-§5-04 | tratamento | FR: «“ Si vous voulez je vous vendrai la Messe» | PT: «“Se o senhor quiser, vendo-lhe a Missa» | o camponês fala ao fidalgo: «vous» → «o senhor», pela deferência (seção 6.2, «Deferência»); o «vós» entre personagens não existe como regra: a fala a uma só pessoa vai em «tu», salvo a deferência | precedente: R-v28-01; seção 6.2 | confiança: alta
+- v30-§5-05 | interjeição | FR: «“ Hélas ! puisque j’ai perdu la sainte Messe, je suis perdu. ”» | PT: «“Ai, já que perdi a santa Missa, estou perdido.”» | «Hélas !» → «Ai!», sem junção (a edição o põe dentro da fala, com ponto de exclamação) | precedente: v27, v28 | confiança: alta
+- v30-§5-06 | interjeição | FR: «“ Eh bien ! voilà mon manteau. ”» | PT: «“Pois bem, eis o meu manto.”» | «Eh bien !» → «Pois bem!»; «voilà» → «eis»; «manteau» → «manto» | precedente: v07 §2 | confiança: alta
 - v30-§5-07 | vocabulário | FR: «pour remercier le bon Dieu. A l’heure de la mort» | PT: «para agradecer ao bom Deus. Na hora da morte» | «le bon Dieu» → «o bom Deus» | precedente: v05 (conferido) | confiança: alta
 - v30-§5-08 | parêntese | FR: «(Dieu)» | PT: «(a Deus)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
 
 #### §6
 
-- v30-§6-01 | interjeição | FR: «Eh bien ! M.F., saint Jean Chrysostome n’a-t-il pas bien raison» | PT: «Pois bem! meus irmãos, São João Crisóstomo não tem muita razão» | «Eh bien !» → «Pois bem!»; «n’a-t-il pas bien raison» → «não tem muita razão» (pergunta retórica) | precedente: v07 §2 | confiança: média
+- v30-§6-01 | interjeição | FR: «Eh bien ! M.F., saint Jean Chrysostome n’a-t-il pas bien raison» | PT: «Pois bem, meus irmãos, São João Crisóstomo tem toda a razão» | «Eh bien !» → «Pois bem!»; «n’a-t-il pas bien raison» → «não tem muita razão» (pergunta retórica) | precedente: v07 §2 | confiança: média
 
 #### §7
 
@@ -1489,8 +1489,8 @@ Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « �
 #### §16
 
 - v30-§16-01 | vocabulário | FR: «deux artisans, qui étaient du même métier» | PT: «dois artesãos, que eram do mesmo ofício» | «artisans» → «artesãos»; «bourg» → «burgo» | precedente: nenhum | confiança: média
-- v30-§16-02 | tratamento | FR: «“ Mon ami, lui dit celui qui était bien à son aise, retournez à votre travail. ”» | PT: «“Meu amigo, lhe disse o que estava muito à vontade, voltai ao vosso trabalho.”» | os dois artesãos se tratam por «vous» no francês: «vós»; «mon ami» sem verbo de segunda do singular; o «vós» fica (um só ouvinte, mas a cortesia do francês é de «vous») | precedente: R-v28-01 (regra do «o senhor» só ao pregador) | confiança: média
-- v30-§16-03 | como a edição dá | FR: «le lieu où vous trouvez tout ce bien qui vous fait vivre si bien à votre aise (je voulais) voir si» | PT: «o lugar onde achais todo esse bem que vos faz viver tão à vontade (queria) ver se» | a frase fica sem verbo principal antes de «(je voulais)», como a edição; o parêntese traz «(queria)» | precedente: como a edição dá (INSTRUCOES 6.6) | confiança: média
+- v30-§16-02 | tratamento | FR: «“ Mon ami, lui dit celui qui était bien à son aise, retournez à votre travail. ”» | PT: «“Meu amigo, lhe disse o que estava muito à vontade, volta ao teu trabalho.”» | os dois artesãos se tratam por «Meu amigo»: o «mon ami» é a marca de singular e a fala é a um só ouvinte → «tu», do início ao fim da conversa; o «vós» só voltaria numa fala a várias pessoas | precedente: seção 6.2; R-v27-01 | confiança: alta
+- v30-§16-03 | como a edição dá | FR: «le lieu où vous trouvez tout ce bien qui vous fait vivre si bien à votre aise (je voulais) voir si» | PT: «o lugar onde achas todo esse bem que te faz viver tão à vontade (queria) ver se,» | a frase fica sem verbo principal antes de «(je voulais)», como a edição; o parêntese traz «(queria)» | precedente: como a edição dá (INSTRUCOES 6.6) | confiança: média
 - v30-§16-04 | como a edição dá | FR: «vous apprendra à être bien sans travailler (davantage) ; (mais en entendant) la Messe tous les jours.» | PT: «vos ensinará a viver bem sem trabalhar (mais); (mas ouvindo) a Missa todos os dias.» | dois parênteses de 1883 seguidos, com ponto e vírgula entre eles, como a edição | precedente: Escolhas gerais (seção 6.5) | confiança: média
 - v30-§16-05 | parêntese | FR: «(je voulais)» | PT: «(queria)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
 - v30-§16-06 | parêntese | FR: «(je vois)» | PT: «(vejo)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
@@ -1501,7 +1501,7 @@ Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « �
 
 - v30-§17-01 | como a edição dá | FR: «si nous avions mis toute notre confiance en Dieu et ne rien compter sur notre travail» | PT: «se tivéssemos posto toda a nossa confiança em Deus e não contássemos em nada com o nosso trabalho» | o infinitivo «ne rien compter» (erro da edição ou uso do santo) → «não contássemos em nada»: o verbo concorda com o «si», como o sentido pede; registrado como a edição dá, porque o infinitivo está na edição | precedente: como a edição dá | confiança: média
 - v30-§17-02 | vocabulário | FR: «votre pasteur» | PT: «o vosso pastor» | «pasteur» (o pároco, o próprio pregador) → «pastor» | precedente: nenhum | confiança: média
-- v30-§17-03 | tratamento | FR: «Oh ! me direz-vous, c’est parce que l’on vous donne.» | PT: «Oh! dir-me-eis, é porque vos dão.» | o fiel que replica ao pregador fala de «vous»; no francês, «l’on vous donne» é o fiel a falar ao pregador: «vos dão» (vós); o «o senhor» do R-v28-01 vale quando o leigo responde direto: aqui, por ser fala do auditório, fica «vós»; pergunta G | precedente: R-v28-01 | confiança: baixa
+- v30-§17-03 | tratamento | FR: «Oh ! me direz-vous, c’est parce que l’on vous donne.» | PT: «Oh! dir-me-eis, é porque dão ao senhor.» | o fiel que replica ao pregador fala de «vous»; no francês, «l’on vous donne» é o fiel a falar ao pregador: «vos dão» (vós); o «o senhor» do R-v28-01 vale quando o leigo responde direto: aqui, por ser fala do auditório, fica «vós»; pergunta G | precedente: R-v28-01 | confiança: baixa
 - v30-§17-04 | parêntese | FR: «(vous vous contentez)» | PT: «(vos contentais)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
 - v30-§17-05 | parêntese | FR: «(elle est)» | PT: «(está)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
 
@@ -1525,7 +1525,7 @@ Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « �
 #### §21
 
 - v30-§21-01 | vocabulário | FR: «Saint Antonin» | PT: «Santo Antonino» | «saint Antonin» → «Santo Antonino» | precedente: nenhum | confiança: baixa
-- v30-§21-02 | vocabulário | FR: «qui moulut[^19] celui qui n’avait pas entendu» | PT: «que reduziu a pó[^19] aquele que não tinha ouvido» | «moulut» → «reduziu a pó» (a nota 19 explica «qui le réduisit en poussière») | precedente: nenhum | confiança: média
+- v30-§21-02 | vocabulário | FR: «qui moulut[^19] celui qui n’avait pas entendu» | PT: «que moeu[^19] aquele que não tinha ouvido» | «moulut» → «reduziu a pó» (a nota 19 explica «qui le réduisit en poussière») | precedente: nenhum | confiança: média
 - v30-§21-03 | vocabulário | FR: «“ Frappez ces malheureux, frappez-les ! ”» | PT: «“Feri esses infelizes, feri-os!”» | imperativo de «vous» → «feri», e «malheureux» → «infelizes» | precedente: nenhum | confiança: média
 - v30-§21-04 | como a edição dá | FR: «Combien de personnes que, pour une sainte Messe qu’elles auront entendues» | PT: «Quantas pessoas que, por uma santa Missa que tiverem ouvido» | frase sem verbo principal, como a edição; «auront entendues» → «tiverem ouvido» | precedente: como a edição dá | confiança: média
 - v30-§21-05 | parêntese | FR: «(sainte Messe)» | PT: «(santa Missa)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
@@ -1613,7 +1613,7 @@ Varri o rascunho atrás de pronome átono enclítico a verbo finito, olhando as 
 - v30-var-14 | sintaxe | PT: «Conta-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 - v30-var-15 | sintaxe | PT: «irem-lhe» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 - v30-var-16 | sintaxe | PT: «perguntou-lhe» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
-- v30-var-17 | sintaxe | PT: «asseguro-vos» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v30-var-17 | sintaxe | PT: «asseguro-te» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 - v30-var-18 | sintaxe | PT: «procurá-lo» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 - v30-var-19 | sintaxe | PT: «Conta-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 - v30-var-20 | sintaxe | PT: «sentiu-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
@@ -1626,6 +1626,24 @@ Varri o rascunho atrás de pronome átono enclítico a verbo finito, olhando as 
 - v30-var-27 | sintaxe | PT: «serve-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 - v30-var-28 | sintaxe | PT: «Oferece-o» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 
+
+#### Revisão 1: linhas novas (R-L3-03, R-v30-01, R-v30-02, R-v30-03, R-v30-04, R-v30-05)
+
+- v30-rev-01 | tratamento | FR: «Si vous voulez je vous vendrai la Messe que j» | PT: «“Se o senhor quiser, vendo-lhe a Missa que ouvi e todo o bem que tirei dela.”» | §5 (R-v30-01): o camponês ao fidalgo: «o senhor», pela deferência (seção 6.2). | precedente: seção 6.2; R-v28-01 | confiança: alta
+- v30-rev-02 | tratamento | FR: «retournez à votre travail» | PT: «volta ao teu trabalho.”» | §16 (R-v30-01): o artesão ao outro, que ele trata por «Meu amigo»: «tu», do início ao fim da conversa (seção 6.2). | precedente: seção 6.2; R-v27-01 | confiança: alta
+- v30-rev-03 | tratamento | PT: «sem que te dês ao trabalho de vir buscar-me; não é isso que eu queria saber; mas o lugar onde achas todo esse bem que te faz viver tão à vontade (queria) ver se, fazendo como tu, eu poderia» | §16 (R-v30-01): continuação da fala ao «Meu amigo»: «tu». | precedente: seção 6.2 | confiança: alta
+- v30-rev-04 | tratamento | PT: «asseguro-te que não empreguei outros meios para ter todo o bem que te espanta.» | §16 (R-v30-01): o outro artesão responde ao primeiro, ainda em «tu». | precedente: seção 6.2 | confiança: alta
+- v30-rev-05 | pontuação | FR: «n’avez-vous pas vu ce que Jésus-Christ nous dit» | PT: «Mas, certamente viste o que Jesus Cristo nos diz» | §16 (R-L3-03): varredura: pergunta negativa que 1883 fecha com ponto; em «tu» (R-v30-01) e sem o «?», «não viste» diria o contrário; dá-se o sentido afirmativo e fica o ponto. | precedente: seção 6.4 (Ficam); R-L3-03 | confiança: alta
+- v30-rev-06 | tratamento | FR: «vous avez raison : celui qui ne compte que sur son travail» | PT: «tens razão: aquele que só conta» | §16 (R-v30-01): fala ao «Meu amigo»: «tu». | precedente: seção 6.2 | confiança: alta
+- v30-rev-07 | tratamento | FR: «faire comme vous» | PT: «És uma prova bem grande disso. Quero fazer como tu, e espero» | §16 (R-v30-01): fala ao «Meu amigo»: «tu». | precedente: seção 6.2 | confiança: alta
+- v30-rev-08 | tratamento | PT: «é porque dão ao senhor» | §17 (R-v30-01): o fiel que fala ao pregador: «o senhor» (lição 6; R-v28-01). | precedente: R-v28-01; seção 6.2 | confiança: alta
+- v30-rev-09 | tratamento | FR: «Mon père, lui dit-elle» | PT: «“Meu padre, lhe disse ela» | §20 (R-v30-01): «mon père» do leigo ao padre → «meu padre» (seção 6.2; v10, v15). | precedente: v10, v15 | confiança: alta
+- v30-rev-10 | vocabulário | FR: «sans commettre un gros péché» | PT: «cometer um pecado grave» | §5 (R-v30-02): «gros péché» → «pecado grave» (seção 6.3; v09, v25). | precedente: v09, v25 | confiança: alta
+- v30-rev-11 | pontuação | FR: «n’a-t-il pas bien raison de nous dire» | PT: «São João Crisóstomo tem toda a razão de nos dizer» | §6 (R-v30-03): pergunta negativa que 1883 fecha com ponto: dá-se o sentido afirmativo e conserva-se o ponto, sem «?». | precedente: seção 6.4 (Ficam); R-L3-03 | confiança: alta
+- v30-rev-12 | nota | FR: «qui moulut» | PT: «moeu[^19]» | §21 (R-v30-04): a nota 19 explica a palavra «moulut»; «moeu» no texto dá função à nota. | precedente: R-v33-05 | confiança: alta
+- v30-rev-13 | sintaxe | FR: «nous y venons plutôt achever» | PT: «que vimos ali antes consumar» | §15 (R-v30-05): «nous y venons» → «vimos ali». | precedente: nenhum | confiança: alta
+- v30-rev-14 | interjeição | FR: «Hélas !» | PT: «Ai, já» | «Ai!» → «Ai,» juntado à frase seguinte, como nos sermões aprovados (seção 6.3); 12 ocorrências no sermão, a palavra seguinte em minúscula salvo nome próprio | precedente: seção 6.3 (259 «Ai,» nos aprovados, segundo a revisão) | confiança: alta
+- v30-rev-15 | interjeição | FR: «Eh bien !» | PT: «Pois bem, eis» | «Pois bem!» → «Pois bem,» juntado à frase seguinte, como nos sermões aprovados (seção 6.3); 4 ocorrências no sermão, a palavra seguinte em minúscula salvo nome próprio | precedente: seção 6.3 (259 «Ai,» nos aprovados, segundo a revisão) | confiança: alta
 
 ### C. Segunda leitura
 
@@ -1663,6 +1681,8 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 
 **v30 — 2º domingo depois de Pentecostes, sobre a santa Missa (tomo 2, ordem 8).** Tradução do francês, com epígrafe de Malaquias 1,11, em 25 parágrafos e 20 notas (14 de 1893 e 6 de 1883). Escolhas: vocabulário litúrgico dos paramentos e das partes da Missa sem precedente (amito, alva, cíngulo, manípulo, estola, casula; Intróito, Gradual, Ofertório); notas de 1883 «(Nota do Ven.)» e «(Nota do Venerável.)» como nos sermões anteriores; os diálogos dos exemplos em «vós», e o «tu» só na Escritura e no diálogo de Santo Ambrósio.
 
+**Revisão 1.** Tratamento: «o senhor» (o camponês ao fidalgo, §5; o fiel ao pregador, §17) e «tu» entre os dois artesãos (§16); «meu padre» na fala da moça (§20). Fórmulas: «Ai,» e «Pois bem,»; «pecado grave». Pontuação: duas perguntas negativas fechadas com ponto dão o sentido afirmativo (§6, §16).
+
 ### G. Perguntas ao revisor
 
 - v30-G-01 | Vocabulário dos paramentos (§2: amito, alva, cíngulo, manípulo, estola, casula) e das partes da Missa (Intróito, Gradual, Ofertório): sem precedente em portugues/; usei os termos litúrgicos brasileiros. Confirma?
@@ -1679,6 +1699,37 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 605 # fail 0 
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
 - Lote v29 a v38: este sermão está entregue; os seguintes seguem sem interrupção.
+
+### Resposta à revisão 1 (v30)
+
+Li a revisão 1 do lote (veredito DEVOLVIDO) e as seções 6.2, 6.3 e 6.4 atualizadas. Respondo item a item; os antes → depois são literais do rascunho anterior e constam da especificação como mudanças.
+
+- R-v30-01 | APLICADO. §5: «“Se quiserdes, vender-vos-ei a Missa que ouvi e todo o bem que tirei dela.”» → «“Se o senhor quiser, vendo-lhe a Missa que ouvi e todo o bem que tirei dela.”»; §16: «voltai ao vosso trabalho.”» → «volta ao teu trabalho.”»; §16: «sem que vos deis ao trabalho de vir buscar-me; não é isso que eu queria saber; mas o lugar onde achais todo esse bem que vos faz viver tão à vontade (queria) ver se, fazendo como vós, eu poderia» → «sem que te dês ao trabalho de vir buscar-me; não é isso que eu queria saber; mas o lugar onde achas todo esse bem que te faz viver tão à vontade (queria) ver se, fazendo como tu, eu poderia»; §16: «asseguro-vos que não empreguei outros meios para ter todo o bem que vos espanta.» → «asseguro-te que não empreguei outros meios para ter todo o bem que te espanta.»; §16: «tendes razão: aquele que só conta» → «tens razão: aquele que só conta»; §16: «Sois uma prova bem grande disso. Quero fazer como vós, e espero» → «És uma prova bem grande disso. Quero fazer como tu, e espero»; §17: «é porque vos dão» → «é porque dão ao senhor»; §20: «“Meu pai, lhe disse ela» → «“Meu padre, lhe disse ela».
+- R-v30-02 | APLICADO. «Ai!» → «Ai,» e «Pois bem!» → «Pois bem,»: §5: «cometer um grande pecado» → «cometer um pecado grave»; §5 (2): «Ai! já» → «Ai, já»; «Pois bem! eis» → «Pois bem, eis»; §6 (1): «Pois bem! meus» → «Pois bem, meus»; §12 (1): «Ai! se» → «Ai, se»; §15 (1): «Ai! quantas» → «Ai, quantas»; §16 (1): «Pois bem! lhe» → «Pois bem, lhe»; §17 (3): «Ai! se» → «Ai, se»; «Ai! não» → «Ai, não»; «Ai! como» → «Ai, como»; §19 (1): «Ai! se» → «Ai, se»; §21 (2): «Ai! é» → «Ai, é»; «Ai! que» → «Ai, que»; §23 (4): «Ai! não;» → «Ai, não;»; «Pois bem! dizei-me,» → «Pois bem, dizei-me,»; «Ai! quantos» → «Ai, quantos»; «Ai! quantos» → «Ai, quantos».
+- R-v30-03 | APLICADO. §6: «São João Crisóstomo não tem muita razão em nos dizer» → «São João Crisóstomo tem toda a razão de nos dizer», com o ponto de 1883 no fim da frase.
+- R-v30-04 | APLICADO. §21: «reduziu a pó[^19]» → «moeu[^19]».
+- R-v30-05 | APLICADO. §15: «que vamos ali antes consumar» → «que vimos ali antes consumar».
+
+- R-L3-01 | APLICADO. As falas do §5 (camponês ao fidalgo), do §16 (os dois artesãos) e do §17 (o fiel ao pregador) e a do §20 (a moça ao padre) foram corrigidas (R-v30-01); as linhas v30-§5-04 e v30-§16-02 do log foram corrigidas no lugar (texto antigo abaixo). Reli as outras falas dos relatos: a do §21 («Segui o conselho do meu vizinho; ide procurá-lo, e ele vos ensinará…») responde a várias pessoas que lhe perguntavam, e fica em «vós»; as demais são do pregador ou orações.
+- R-L3-02 | APLICADO. «Ai!» → «Ai,» e «Pois bem!» → «Pois bem,» em todo o sermão (lista acima, conferida com a do revisor); «grande pecado» → «pecado grave» (§5). O sermão não tem «Eh quoi», «cabaret», «de grâce», «dans la vue de», «un sou» nem «curé» a corrigir.
+- R-L3-03 | APLICADO. §6 (R-v30-03) e, pela varredura do francês, mais um caso que o revisor não listou: §16, «Mas, não vistes o que Jesus Cristo nos diz» → «Mas, certamente viste o que Jesus Cristo nos diz» («n’avez-vous pas vu…», fechada com ponto em 1883; já em «tu» por R-v30-01). Os outros «N’est-ce pas» do sermão terminam em «?» e ficam.
+- R-L3-04 | APLICADO. Especificação, log (linhas v30-rev-NN novas, as duas linhas antigas corrigidas no lugar e as citações do português acompanhando as correções) e F atualizados.
+
+Respostas às perguntas G: aprovadas G-01, G-02, G-04, G-05 e G-06; G-03 decidida em R-v30-01: «o senhor» no §5 e no §17, «tu» no §16.
+
+Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « », para o verificador não tomá-las por citação):
+
+- (antigo) v30-§5-04 | tratamento | FR: ‹“ Si vous voulez je vous vendrai la Messe› | PT: ‹“Se quiserdes, vender-vos-ei a Missa› | o camponês fala ao fidalgo: ‹vous› → ‹vós› (no Brasil a narrativa dos sermões usa ‹vós› entre personagens; o ‹senhor› fica para o leigo que fala ao pregador, R-v28-01); alternativa ‹o senhor›; pergunta G | precedente: R-v28-01 | confiança: média
+- (antigo) v30-§16-02 | tratamento | FR: ‹“ Mon ami, lui dit celui qui était bien à son aise, retournez à votre travail. ”› | PT: ‹“Meu amigo, lhe disse o que estava muito à vontade, volta ao teu trabalho.”› | os dois artesãos se tratam por ‹vous› no francês: ‹vós›; ‹mon ami› sem verbo de segunda do singular; o ‹vós› fica (um só ouvinte, mas a cortesia do francês é de ‹vous›) | precedente: R-v28-01 (regra do ‹o senhor› só ao pregador) | confiança: média
+
+#### H (revisão 1)
+
+- `verificar-espec v30`: «especificação com 0 problema(s)» (30 dúvidas, 29 mudanças, 6 exames).
+- `medir-rascunho v30`: 25 parágrafos; erros 0; avisos 6; os avisos novos de contagem de frases estão examinados na especificação.
+- `verificar-diario v30`: diário com 0 citação(ões) que não estão nos textos.
+- Testes: `node --test "ferramentas/testes/*.test.mjs"` → pass 605 fail 0.
+- Escrevi só dentro de `dados/homilias/vianney/oficina/` (rascunho, especificação e este diário).
+- Entregue para revisão.
 
 ## v31 — Sobre a misericórdia de Deus (3º domingo depois de Pentecostes) (ciclo 3)
 

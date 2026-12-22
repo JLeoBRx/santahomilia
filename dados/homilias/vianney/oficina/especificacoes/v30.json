@@ -1,5 +1,180 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 5",
+   "antes": "“Se quiserdes, vender-vos-ei a Missa que ouvi e todo o bem que tirei dela.”",
+   "depois": "“Se o senhor quiser, vendo-lhe a Missa que ouvi e todo o bem que tirei dela.”",
+   "motivo": "Revisão 1 (R-v30-01): o camponês ao fidalgo: «o senhor», pela deferência (seção 6.2)."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "voltai ao vosso trabalho.”",
+   "depois": "volta ao teu trabalho.”",
+   "motivo": "Revisão 1 (R-v30-01): o artesão ao outro, que ele trata por «Meu amigo»: «tu», do início ao fim da conversa (seção 6.2)."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "sem que vos deis ao trabalho de vir buscar-me; não é isso que eu queria saber; mas o lugar onde achais todo esse bem que vos faz viver tão à vontade (queria) ver se, fazendo como vós, eu poderia",
+   "depois": "sem que te dês ao trabalho de vir buscar-me; não é isso que eu queria saber; mas o lugar onde achas todo esse bem que te faz viver tão à vontade (queria) ver se, fazendo como tu, eu poderia",
+   "motivo": "Revisão 1 (R-v30-01): continuação da fala ao «Meu amigo»: «tu»."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "asseguro-vos que não empreguei outros meios para ter todo o bem que vos espanta.",
+   "depois": "asseguro-te que não empreguei outros meios para ter todo o bem que te espanta.",
+   "motivo": "Revisão 1 (R-v30-01): o outro artesão responde ao primeiro, ainda em «tu»."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "Mas, não vistes o que Jesus Cristo nos diz",
+   "depois": "Mas, certamente viste o que Jesus Cristo nos diz",
+   "motivo": "Revisão 1 (R-L3-03): varredura: pergunta negativa que 1883 fecha com ponto; em «tu» (R-v30-01) e sem o «?», «não viste» diria o contrário; dá-se o sentido afirmativo e fica o ponto."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "tendes razão: aquele que só conta",
+   "depois": "tens razão: aquele que só conta",
+   "motivo": "Revisão 1 (R-v30-01): fala ao «Meu amigo»: «tu»."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "Sois uma prova bem grande disso. Quero fazer como vós, e espero",
+   "depois": "És uma prova bem grande disso. Quero fazer como tu, e espero",
+   "motivo": "Revisão 1 (R-v30-01): fala ao «Meu amigo»: «tu»."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "é porque vos dão",
+   "depois": "é porque dão ao senhor",
+   "motivo": "Revisão 1 (R-v30-01): o fiel que fala ao pregador: «o senhor» (lição 6; R-v28-01)."
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "“Meu pai, lhe disse ela",
+   "depois": "“Meu padre, lhe disse ela",
+   "motivo": "Revisão 1 (R-v30-01): «mon père» do leigo ao padre → «meu padre» (seção 6.2; v10, v15)."
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "cometer um grande pecado",
+   "depois": "cometer um pecado grave",
+   "motivo": "Revisão 1 (R-v30-02): «gros péché» → «pecado grave» (seção 6.3; v09, v25)."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "São João Crisóstomo não tem muita razão em nos dizer",
+   "depois": "São João Crisóstomo tem toda a razão de nos dizer",
+   "motivo": "Revisão 1 (R-v30-03): pergunta negativa que 1883 fecha com ponto: dá-se o sentido afirmativo e conserva-se o ponto, sem «?»."
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "reduziu a pó[^19]",
+   "depois": "moeu[^19]",
+   "motivo": "Revisão 1 (R-v30-04): a nota 19 explica a palavra «moulut»; «moeu» no texto dá função à nota."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "que vamos ali antes consumar",
+   "depois": "que vimos ali antes consumar",
+   "motivo": "Revisão 1 (R-v30-05): «nous y venons» → «vimos ali»."
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "Ai! já",
+   "depois": "Ai, já",
+   "motivo": "Revisão 1 (R-v30-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "Pois bem! eis",
+   "depois": "Pois bem, eis",
+   "motivo": "Revisão 1 (R-v30-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "Pois bem! meus",
+   "depois": "Pois bem, meus",
+   "motivo": "Revisão 1 (R-v30-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "Ai! se",
+   "depois": "Ai, se",
+   "motivo": "Revisão 1 (R-v30-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "Ai! quantas",
+   "depois": "Ai, quantas",
+   "motivo": "Revisão 1 (R-v30-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "Pois bem! lhe",
+   "depois": "Pois bem, lhe",
+   "motivo": "Revisão 1 (R-v30-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "Ai! se",
+   "depois": "Ai, se",
+   "motivo": "Revisão 1 (R-v30-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "Ai! não",
+   "depois": "Ai, não",
+   "motivo": "Revisão 1 (R-v30-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "Ai! como",
+   "depois": "Ai, como",
+   "motivo": "Revisão 1 (R-v30-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Ai! se",
+   "depois": "Ai, se",
+   "motivo": "Revisão 1 (R-v30-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "Ai! é",
+   "depois": "Ai, é",
+   "motivo": "Revisão 1 (R-v30-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "Ai! que",
+   "depois": "Ai, que",
+   "motivo": "Revisão 1 (R-v30-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 23",
+   "antes": "Ai! não;",
+   "depois": "Ai, não;",
+   "motivo": "Revisão 1 (R-v30-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 23",
+   "antes": "Pois bem! dizei-me,",
+   "depois": "Pois bem, dizei-me,",
+   "motivo": "Revisão 1 (R-v30-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 23",
+   "antes": "Ai! quantos",
+   "depois": "Ai, quantos",
+   "motivo": "Revisão 1 (R-v30-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 23",
+   "antes": "Ai! quantos",
+   "depois": "Ai, quantos",
+   "motivo": "Revisão 1 (R-v30-02): Fórmula fixa da seção 6.3."
+  }
+ ],
  "duvidas": [
   {
    "bloco": "paragrafo 2",
@@ -46,7 +221,7 @@
   {
    "bloco": "paragrafo 17",
    "frances": "Oh ! me direz-vous, c’est parce que l’on vous donne.",
-   "traducao": "Oh! dir-me-eis, é porque vos dão.",
+   "traducao": "Oh! dir-me-eis, é porque dão ao senhor.",
    "nota": "o fiel que replica ao pregador fala de «vous»; no francês, «l’on vous donne» é o fiel a falar ao pregador: «vos dão» (vós); o «o senhor» do R-v28-01 vale quando o leigo responde direto: aqui, por ser fala do auditório, fica «vós»; pergunta G"
   },
   {
@@ -183,6 +358,11 @@
   }
  ],
  "exames": {
-  "nota 2 1893: francês": "O aviso aponta «dans», do título do livro «Merveilles divines dans la Sainte Eucharistie», que fica em francês, como nas notas já traduzidas (títulos de livros e nomes de autores ficam como estão, seção 6.8)."
+  "nota 2 1893: francês": "O aviso aponta «dans», do título do livro «Merveilles divines dans la Sainte Eucharistie», que fica em francês, como nas notas já traduzidas (títulos de livros e nomes de autores ficam como estão, seção 6.8).",
+  "paragrafo 23: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 22 e o português 17. A diferença de 5 vem de: «Hélas !» (3) e «Eh bien !» (1), que viram «Ai,» e «Pois bem,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e de «Y priez-vous, M.F.... ?», em que a ferramenta conta as reticências e o «?» como duas frases no francês, enquanto o português («meus irmãos...?») tem uma só. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 5: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 25 e o português 23. A diferença de 2 vem de: «Hélas !» (1), «Eh bien !» (1) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0), que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 15: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 7 e o português 5. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0), que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 17: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 20 e o português 16. A diferença de 4 vem de: «Hélas !» (3), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1), que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 21: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 26 e o português 24. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0), que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
  }
 }
