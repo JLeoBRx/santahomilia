@@ -13437,5 +13437,40 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 690 # fail 0.
 - Commit: o hash está na tabela do «Fecho do lote v49 a v58», no fim do diário.
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
-- Lote v49 a v58: este sermão está entregue; os seguintes seguem sem interrupção.
+- Lote v49 a v58: este é o último sermão do lote; o fecho está na seção «Fecho do lote v49 a v58», no fim do diário.
 - Entregue para revisão.
+
+## Fecho do lote v49 a v58 (tarefa 2-14)
+
+Os dez sermões foram traduzidos em ordem, um por vez, cada um com rascunho, especificação, seção no diário (partes A a H) e as verificações em 0, e cada um com commit e envio próprios. Commits de entrega de cada sermão:
+
+| Sermão | Commit |
+|---|---|
+| v49 | b700499 |
+| v50 | 38d9c48 |
+| v51 | 89f241b |
+| v52 | 600c5b6 |
+| v53 | 71f8375 |
+| v54 | afb0a53 |
+| v55 | b1e1111 |
+| v56 | bc9edaf |
+| v57 | e121d29 |
+| v58 | f8bc91d |
+
+Verificação final de todo o lote, rodada de uma vez antes deste commit:
+
+- `medir-rascunho`: 0 erros nos dez sermões, sem aviso de fórmula. Os avisos que restam são de contagem de frases, de razão de palavras e, nas notas, de palavras francesas do título «Vie des Pères du désert» ou do latim («est»); todos têm exame escrito em cada especificação (v49: 6, v50: 4, v51: 8, v52: 10, v53: 5, v54: 7, v55: 2, v56: 3, v57: 2, v58: 7).
+- `verificar-espec`: 0 problemas nos dez.
+- `verificar-diario`: 0 citações fora dos textos nos dez.
+- Testes (`node --test "ferramentas/testes/*.test.mjs"`): 690 aprovados, 0 falhas.
+
+Dúvidas para o revisor: estão na parte G de cada sermão, sem interromper o lote. As que mais pedem decisão:
+
+- v55: a mártir ao juiz e ao prefeito em «o senhor» (alternativa «vós»); Santa Inês, Santa Potâmiena, Santa Luzia, Santa Ágata e Santo Edmundo sem precedente; «gargalheira» e «pai nutrício»; nota 13 com «Pr 9,9» como a edição dá.
+- v56: a epígrafe em «tu», como o francês; «morno» para «tiède»; o confessor à moça em «tu» no §6; as notas 1 e 2 de 1883 que explicam «passou» e «Não vejo as horas».
+- v57: o pregador ao auditório com predicado no singular (§3, §10), mantido em «vós»; Labão, Faraó, Aarão e São Basílio sem precedente; a nota 6 («IIa IIæ, q. 36, a. 1.»); a grafia «Ferrier» da edição.
+- v58: «mon ami» do §17 sem outra marca de singular; «a senhora» do santo à mulher estranha (§26); a nota 9, cuja observação do editor diz que o texto é de Jó e não de Isaías (o corpo fica «Isaías», como a edição); «Eustóquia» na nota 19.
+
+Limitações comuns: as referências bíblicas das notas e das epígrafes não foram conferidas contra um texto bíblico; os nomes próprios e os termos sem precedente em `portugues/` estão marcados «NÃO achei precedente» na parte E de cada sermão; o latim das notas vai sem espaço antes de «? ; :», porque a ferramenta de medida só aceita esse espaço no latim da epígrafe.
+
+Não houve correção posterior dentro do lote.
