@@ -17378,9 +17378,9 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Especificação: v69: especificação com 0 problema(s).
 - Diário: v69: diário com 0 citação(ões) que não estão nos textos.
 - Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 750 # fail 0.
-- Commit: o hash está na tabela do «Fecho do lote v49 a v58», no fim do diário.
+- Commit: o hash está na tabela do «Fecho do lote v69 a v78 (tarefa 2-16)», no fim do diário.
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
-- Lote v49 a v58: este sermão está entregue; os seguintes seguem sem interrupção.
+- Lote v69 a v78: este sermão está entregue; os seguintes seguem sem interrupção.
 - Entregue para revisão.
 
 ## v70 — Festa dos Santos Anjos da Guarda (2 de outubro) (ciclo 7)
@@ -17760,9 +17760,9 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Especificação: v70: especificação com 0 problema(s).
 - Diário: v70: diário com 0 citação(ões) que não estão nos textos.
 - Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 750 # fail 0.
-- Commit: o hash está na tabela do «Fecho do lote v49 a v58», no fim do diário.
+- Commit: o hash está na tabela do «Fecho do lote v69 a v78 (tarefa 2-16)», no fim do diário.
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
-- Lote v49 a v58: este sermão está entregue; os seguintes seguem sem interrupção.
+- Lote v69 a v78: este sermão está entregue; os seguintes seguem sem interrupção.
 - Entregue para revisão.
 
 ## v71 — Festa de Todos os Santos (1º de novembro): Sobre a Santidade (ciclo 7)
@@ -18036,9 +18036,9 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Especificação: v71: especificação com 0 problema(s).
 - Diário: v71: diário com 0 citação(ões) que não estão nos textos.
 - Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 750 # fail 0.
-- Commit: o hash está na tabela do «Fecho do lote v49 a v58», no fim do diário.
+- Commit: o hash está na tabela do «Fecho do lote v69 a v78 (tarefa 2-16)», no fim do diário.
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
-- Lote v49 a v58: este sermão está entregue; os seguintes seguem sem interrupção.
+- Lote v69 a v78: este sermão está entregue; os seguintes seguem sem interrupção.
 - Entregue para revisão.
 
 ## v72 — Segundo sermão para a Festa de Todos os Santos: Sobre o culto dos Santos e das santas Imagens (ciclo 7)
@@ -18302,9 +18302,9 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Especificação: v72: especificação com 0 problema(s).
 - Diário: v72: diário com 0 citação(ões) que não estão nos textos.
 - Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 750 # fail 0.
-- Commit: o hash está na tabela do «Fecho do lote v49 a v58», no fim do diário.
+- Commit: o hash está na tabela do «Fecho do lote v69 a v78 (tarefa 2-16)», no fim do diário.
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
-- Lote v49 a v58: este sermão está entregue; os seguintes seguem sem interrupção.
+- Lote v69 a v78: este sermão está entregue; os seguintes seguem sem interrupção.
 - Entregue para revisão.
 
 ## v73 — Comemoração dos Mortos (2 de novembro) (ciclo 7)
@@ -18635,9 +18635,9 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Especificação: v73: especificação com 0 problema(s).
 - Diário: v73: diário com 0 citação(ões) que não estão nos textos.
 - Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 750 # fail 0.
-- Commit: o hash está na tabela do «Fecho do lote v49 a v58», no fim do diário.
+- Commit: o hash está na tabela do «Fecho do lote v69 a v78 (tarefa 2-16)», no fim do diário.
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
-- Lote v49 a v58: este sermão está entregue; os seguintes seguem sem interrupção.
+- Lote v69 a v78: este sermão está entregue; os seguintes seguem sem interrupção.
 - Entregue para revisão.
 
 ### Correção posterior (ciclo 7)
@@ -18910,9 +18910,9 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Especificação: v74: especificação com 0 problema(s).
 - Diário: v74: diário com 0 citação(ões) que não estão nos textos.
 - Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 750 # fail 0.
-- Commit: o hash está na tabela do «Fecho do lote v49 a v58», no fim do diário.
+- Commit: o hash está na tabela do «Fecho do lote v69 a v78 (tarefa 2-16)», no fim do diário.
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
-- Lote v49 a v58: este sermão está entregue; os seguintes seguem sem interrupção.
+- Lote v69 a v78: este sermão está entregue; os seguintes seguem sem interrupção.
 - Entregue para revisão.
 
 ## v75 — Sermão para a Festa do Santo Padroeiro (ciclo 7)
@@ -19244,9 +19244,9 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Especificação: v75: especificação com 0 problema(s).
 - Diário: v75: diário com 0 citação(ões) que não estão nos textos.
 - Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 750 # fail 0.
-- Commit: o hash está na tabela do «Fecho do lote v49 a v58», no fim do diário.
+- Commit: o hash está na tabela do «Fecho do lote v69 a v78 (tarefa 2-16)», no fim do diário.
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
-- Lote v49 a v58: este sermão está entregue; os seguintes seguem sem interrupção.
+- Lote v69 a v78: este sermão está entregue; os seguintes seguem sem interrupção.
 - Entregue para revisão.
 
 ## v76 — Sermão para a Festa da Dedicação (ciclo 7)
@@ -19605,9 +19605,9 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Especificação: v76: especificação com 0 problema(s).
 - Diário: v76: diário com 0 citação(ões) que não estão nos textos.
 - Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 750 # fail 0.
-- Commit: o hash está na tabela do «Fecho do lote v49 a v58», no fim do diário.
+- Commit: o hash está na tabela do «Fecho do lote v69 a v78 (tarefa 2-16)», no fim do diário.
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
-- Lote v49 a v58: este sermão está entregue; os seguintes seguem sem interrupção.
+- Lote v69 a v78: este sermão está entregue; os seguintes seguem sem interrupção.
 - Entregue para revisão.
 
 ## v77 — Sobre a Religião (ciclo 7)
@@ -19894,9 +19894,9 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Especificação: v77: especificação com 0 problema(s).
 - Diário: v77: diário com 0 citação(ões) que não estão nos textos.
 - Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 750 # fail 0.
-- Commit: o hash está na tabela do «Fecho do lote v49 a v58», no fim do diário.
+- Commit: o hash está na tabela do «Fecho do lote v69 a v78 (tarefa 2-16)», no fim do diário.
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
-- Lote v49 a v58: este sermão está entregue; os seguintes seguem sem interrupção.
+- Lote v69 a v78: este sermão está entregue; os seguintes seguem sem interrupção.
 - Entregue para revisão.
 
 ## v78 — Sobre a Confirmação (ciclo 7)
@@ -20256,7 +20256,48 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Especificação: v78: especificação com 0 problema(s).
 - Diário: v78: diário com 0 citação(ões) que não estão nos textos.
 - Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 750 # fail 0.
-- Commit: o hash está na tabela do «Fecho do lote v49 a v58», no fim do diário.
+- Commit: o hash está na tabela do «Fecho do lote v69 a v78 (tarefa 2-16)», no fim do diário.
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
-- Lote v49 a v58: este sermão está entregue; os seguintes seguem sem interrupção.
+- Lote v69 a v78: este sermão está entregue; os seguintes seguem sem interrupção.
 - Entregue para revisão.
+
+## Fecho do lote v69 a v78 (tarefa 2-16)
+
+Os dez sermões foram traduzidos em ordem, um por vez, cada um com rascunho, especificação, seção no diário (partes A a H) e as verificações em 0, e cada um com commit e envio próprios. Commits de entrega de cada sermão:
+
+| Sermão | Commit |
+|---|---|
+| v69 | a8860a3 |
+| v70 | 4fa367f |
+| v71 | 327134a |
+| v72 | cf6dcba |
+| v73 | f7a6580 (correção posterior em bbce643) |
+| v74 | 04410f9 |
+| v75 | 8be198c |
+| v76 | 6b44db8 |
+| v77 | 8c7e7a5 |
+| v78 | 6510b61 |
+
+Verificação final de todo o lote, rodada de uma vez antes do commit de fecho:
+
+- `medir-rascunho`: 0 erros nos dez sermões, sem aviso de fórmula. Os avisos que restam são de contagem de frases, de razão de palavras, de algarismos e de palavras francesas em títulos de obra nas notas; todos têm exame escrito em cada especificação (v69: 3, v70: 5, v71: 4, v72: 2, v73: 4, v74: 2, v75: 5, v76: 3, v77: 3, v78: 1).
+- `verificar-espec` (com `dados/homilias/vianney/oficina/especificacoes/vNN.json`): 0 problemas nos dez.
+- `verificar-diario`: 0 citações fora dos textos nos dez.
+- Testes (`node --test "ferramentas/testes/*.test.mjs"`): 750 aprovados, 0 falhas.
+
+Dúvidas para o revisor: estão na parte G de cada sermão, sem interromper o lote. As que mais pedem decisão:
+
+- v69: o «mon ami» de São Filipe Néri (§3), sem outra marca de singular, mantido sem «tu»; o homem ao padre em «o senhor»; a gente ao moribundo e o missionário ao prisioneiro em «tu» (§14, §16); «saint Esclavage» → «santa Escravidão», «Cîteaux» → «Cister», «Marguerite de Cortone» sem precedente.
+- v70: o anjo a Agar, a Tobias e ao pai de Tobias em «tu» (§3, §4, §9); Inês ao prefeito em «tu» (§5); os filhos ao pai em «tu» (§4); «Procope», «Symphrone», «Samson», «Sébaste», «Souverain Pontife» sem precedente; «Ibid, 31. II, 9.» (nota 21) como a edição dá.
+- v71: «Soyez saint» no singular como a edição (epígrafe e §1); o confessor à mãe em «tu» e a mãe ao confessor em «o senhor» (§6); a fala de Angélica, parte em «vós» e parte em «tu»; «Ptolemaida», «Santa Coleta», «Franco-Condado» sem precedente; nota 4 «RIBADEBERIA» como a edição.
+- v72: o cabeçalho em quatro linhas; os três parênteses do Venerável no §2; companheira e confessor a Apolina em «tu» (§4); a voz do céu a Wolfgang e a Santa Virgem a Dositeu em «tu» (§6, §8); «Regina coeli, laetare; alleluia.» sem tradução; nomes sem precedente (Apolina, Wolfgang, Dositeu, Doroteu, Leão o Isauro, Bogoris).
+- v73: o profeta Gad a Davi e o profeta a Jeroboão em «tu»; Saul a Jônatas em «tu» e o povo a Saul em «o senhor»; o bispo Pardulo a Bernold em «tu» e o rei Carlos a Bernold em «tu» (§14); «Gad», «Alberto Magno», «Hincmar» e «Santa Perpétua» sem precedente; as notas com «2Rs/3Rs/1Rs» na numeração da Vulgata.
+- v74: a epígrafe «(Jó 9,21)» como a edição, embora a nota 11 traga «XIX»; o papa Inocêncio III a Santa Lutgarda e o pai de São Luís ao filho em «tu» (§7); esposa, mãe e filha em «tu» (§10); as almas ao pastor em «o senhor» (§11); «Quoi !» → «Quê!» (§13); «pena de dano» e «Cister» sem precedente.
+- v75: o único «mon ami» (§13) abre o «tu» ao interlocutor; Jesus à mãe de dois filhos e o senhor e o jardineiro entre si em «tu» (§3, §7); «courir» ao pé da letra com a nota 15 de 1883 traduzida; «Canadá», «Santo Efrém», «Aix-la-Chapelle» sem precedente; a nota 16, só de Ribadeneira, em francês.
+- v76: Jesus a Jerusalém e Davi à sua alma em «tu» (§1, §3, como o francês); Santo Ambrósio à jovem em «tu» (§4); «ma sœur» e «jeune fille» em «vós»; «São Brício», «Heliodoro» e «toalhas» sem precedente; a aspa lida «“» no §15; a nota 14 com «Gn 28,47.» como a edição dá (o verso citado é Gn 28,17).
+- v77: o único «mon ami» (§16) abre o «tu» ao interlocutor; «consumação dos séculos», «Esmaguemos o infame», «o senhor abade», «cadafalso» e «piche» sem precedente; a nota 5, com o título «Sermão sobre o Martírio dos Macabeus» traduzido e «p. 44» como a edição; «Traço» para «Trait».
+- v78: os dois «mon ami» e o «mon frère» do §3 abrem trecho em «tu» que o francês já tem; «Mon enfant», «ma sœur» e «mon frère» ao auditório, com «vous», em «vós»; o jovem ao imperador (§10) em «vós»; «Gregório de Tours» e «Horeb» sem precedente; a nota 2 (1883), longa, traduzida inteira.
+
+Limitações comuns: as referências bíblicas das notas e das epígrafes não foram conferidas contra um texto bíblico; os nomes próprios e os termos sem precedente em `portugues/` estão marcados «NÃO achei precedente» na parte E de cada sermão; o latim vai sem espaço antes de «? ; :» no corpo e nas notas, porque a ferramenta de medida só aceita esse espaço no latim da epígrafe. Os precedentes de v39 a v68 citados são do lote anterior, já fechado, e foram conferidos por grep em `portugues/` ou nos rascunhos do lote.
+
+Correção posterior dentro do lote: no v73 §18, «Le voici» saiu «Eis.» e passou a «Ei-lo.» (seção «Correção posterior (ciclo 7)» do v73 e commit bbce643). As seções v69 a v73 tinham o rótulo «(ciclo 6)» e foram corrigidas para «(ciclo 7)».
