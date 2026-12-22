@@ -2772,7 +2772,7 @@
   },
   "etapa_2": {
    "nome": "Tradução portuguesa",
-   "estado": "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20), 2-08 (v21, v22, v23) e 2-09 (v24, v25, v26) aprovados em 2026-12-21; oficina de tradução: ciclo 1 (2-10, v27) aprovado em 2026-12-21, ciclo 2 (2-11, v28) aprovado em 2026-12-22, ciclo 3 (2-12, lote de dez, v29 a v38) fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 4 (2-13, v39 a v48, fluxo novo: o tradutor só traduz, o revisor aplica as correções) autorizado em 2026-12-22, revisado em 2026-12-22, fechados até agora v39; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v34, v35, v36, v37, v38, v33, v39",
+   "estado": "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20), 2-08 (v21, v22, v23) e 2-09 (v24, v25, v26) aprovados em 2026-12-21; oficina de tradução: ciclo 1 (2-10, v27) aprovado em 2026-12-21, ciclo 2 (2-11, v28) aprovado em 2026-12-22, ciclo 3 (2-12, lote de dez, v29 a v38) fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 4 (2-13, v39 a v48, fluxo novo: o tradutor só traduz, o revisor aplica as correções) autorizado em 2026-12-22, revisado em 2026-12-22, fechados até agora v39, v40; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v34, v35, v36, v37, v38, v33, v39, v40",
    "decidida_em": "2026-12-21",
    "decisao": "«Vejo que distribuir será um trabalho grande neste, diferente de Antônio. Então minha proposta é traduzir e depois estudarmos a distribuição.» A tradução vem antes da distribuição no calendário. No site, só o português, como os demais santos («não precisa ficar os dois idiomas no site não, apenas em português igual os demais. O uso do site é mais pessoal do que público.», 2026-12-21).",
    "base": "texto francês revisto pela edição de 1883 (Etapa 1); os 8 inéditos com a ressalva V1",
@@ -3057,9 +3057,10 @@
       "revisão do lote (2026-12-22): APROVADO PARA FECHAMENTO, os dez — 252 correções aplicadas pelo revisor com aplicar-revisao (tratamento, perguntas negativas que afirmam, formas da casa, decalques, gramática e notas), as decisões G de cada sermão e oito lições para o ciclo 5, em oficina/revisaoopus.md; cinco correções do próprio revisor, que trocavam «Como,» por «Como!», retiradas antes da aplicação (a forma da casa é «Como,», seção 6.3)"
      ],
      "resultado": {
-      "v39": "traduzido e conferido (revisao-traducao/v39.json): 12 mudanças registradas (todas do revisor), 29 dúvidas registradas, 11 avisos examinados (frases em §3, §5, §7, §8, §9, §11, §12, §13, §16; palavra francesa em nota 1, nota 4); 7 notas (4 de 1893, 3 de 1883)"
+      "v39": "traduzido e conferido (revisao-traducao/v39.json): 12 mudanças registradas (todas do revisor), 29 dúvidas registradas, 11 avisos examinados (frases em §3, §5, §7, §8, §9, §11, §12, §13, §16; palavra francesa em nota 1, nota 4); 7 notas (4 de 1893, 3 de 1883)",
+      "v40": "traduzido e conferido (revisao-traducao/v40.json): 13 mudanças registradas (todas do revisor), 31 dúvidas registradas, 8 avisos examinados (frases em §1, §4, §7, §15, §21; palavra francesa em nota 5, nota 9, nota 11); 11 notas (10 de 1893, 1 de 1883)"
      },
-     "situacao": "fechamento em andamento (revisor, um sermão por commit): fechados v39"
+     "situacao": "fechamento em andamento (revisor, um sermão por commit): fechados v39, v40"
     }
    ],
    "traduzidos": [
@@ -3307,6 +3308,13 @@
      "data": "2026-12-22",
      "arquivo": "portugues/v39.txt",
      "conferencia": "revisao-traducao/v39.json"
+    },
+    {
+     "sermao": "v40",
+     "tarefa": "2-13",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v40.txt",
+     "conferencia": "revisao-traducao/v40.json"
     }
    ],
    "criterios_historico": [
@@ -3382,7 +3390,7 @@
        "v48"
       ],
       "como": "lote de dez no fluxo novo (fluxo_desde_ciclo_4)",
-      "situacao": "revisado (APROVADO PARA FECHAMENTO, os dez); fechamento em andamento: v39",
+      "situacao": "revisado (APROVADO PARA FECHAMENTO, os dez); fechamento em andamento: v39, v40",
       "autorizacao": "«Aprovar e seguir» (responsável, 2026-12-22), em resposta à pergunta «O senhor aprova o lote v29 a v38 e autoriza o Sonnet a começar o v39 a v48?», depois do relatório do fechamento do lote e do fluxo novo.",
       "tarefa": "2-13",
       "revisoes": [

@@ -2673,3 +2673,67 @@ exemplo de Zaqueu, e a conclusão.
 - **Avisos.** Nove de frases (§3, §5, §7, §8, §9, §11, §12, §13, §16),
   pelos «Ai,» juntados à frase seguinte; dois de palavra francesa, na nota 1
   (o latim «est») e na nota 4 (o título da obra). Nenhuma frase omitida.
+
+## v40 — Nono domingo depois de Pentecostes, «Sobre as lágrimas de Jesus Cristo»
+
+Tarefa 2-13, 22/12/2026. Conferência: `revisao-traducao/v40.json`. Do lote
+de dez (v39 a v48) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo
+tradutor (`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo
+revisor e revisão em `oficina/revisaoopus.md`. Cerca de 7.500 palavras em 23
+parágrafos e 11 notas (10 de 1893, 1 de 1883). O §1 parte das lágrimas de
+Jesus sobre Jerusalém e anuncia o plano: 1º o que é uma alma; 2º o que ela
+custou a Jesus Cristo; 3º o que o demônio faz para perdê-la (§2–§9,
+§10–§15 e §16–§23).
+
+- **Cabeçalho e epígrafe.** Duas linhas: «NONO DOMINGO DEPOIS DE
+  PENTECOSTES» e «Sobre as lágrimas de Jesus Cristo». O latim fica letra
+  por letra, com o «fevit» da edição; «Jesus, vendo a cidade, chorou sobre
+  ela.»; «(Saint Luc, XIX, 41.)» → «(Lc 19,41)».
+- **Tratamento.** «Vós» aos fiéis; o sermão não tem «mon ami». «Tu» nas
+  falas a uma só pessoa: Jesus a Jerusalém (§1), Deus a Santa Catarina
+  («eu criaria um só para ti», §3), o Senhor a Jeremias (§4, §5), o
+  catequista à criança («Que entendes», §2), o superior ao monge tentado
+  (§19), Santo Agostinho à alma (§21) e a voz ao santo, no §22, «que vês»,
+  pela revisão (R-v40-10). No §2, em «C’est, vous dit l’enfant», o «vous» é
+  o auditório: «diz-vos a criança» (R-v40-01). As apóstrofes a uma coisa
+  seguem o pronome do francês: «Ó meu corpo, exclama São Bernardo, como sois
+  feliz» (§3) e «Ó lágrimas preciosas!… como sois raras!» (§6).
+- **Parênteses de 1883.** Os quarenta e quatro, cada um em volta da palavra
+  portuguesa correspondente: «(da dos) anjos» (§2), «(alma, nós)» (§10).
+- **O que ficou como a edição dá.** A frase interrompida do §4 («Se à
+  força...»); a aspa de fecho sem abertura no §4 e as duas aberturas do §5;
+  a mudança de «tes larmes» para «vos péchés… vos larmes» na fala a
+  Jeremias (§5), «os vossos pecados… nas vossas lágrimas»; a oração
+  incompleta do §14 («dizendo-lhe se queria comer dela»); a frase sem
+  oração principal do §17; o fim do §23, «É a felicidade...».
+- **Erros da edição lidos pelo sentido.** «II» por «Il» (§14, «Mandou ao
+  carrasco»). No latim da nota 11, «nivissima» fica letra por letra.
+- **Pontuação.** «Hélas !» → «Ai,», juntado à frase seguinte. No §10, as
+  duas exclamações que começam por «Est-ce bien là» afirmam: «É bem esse,
+  meus irmãos, um amor digno de um Deus que é o amor! É bem isso, meus
+  irmãos, mostrar-nos a estima…» (R-v40-03). No §13, «voyez-vous toutes ces
+  foules de saints…», fechada com ponto, → «vedes todas essas multidões de
+  santos…», indicativo com o ponto de 1883 (R-v40-04).
+- **Vocabulário.** «sensible» → «sensível» em todas as ocorrências, também
+  no fim da fala do Senhor no §4, «me é sensível» (R-v40-02), porque é a
+  palavra do sermão; «son enfant», da alma → «a sua filha» (§10), como no
+  Cântico; «garrotté» → «amarrado» (§10); «ne donna aucune atteinte à son
+  corps» → «não causou nenhum dano ao seu corpo» (§14, R-v40-05); «tenir
+  pour» → «ter por» (§21, «Temo-la por menos estimável», R-v40-09); «un agréable lointain» → «uma agradável
+  vista ao longe» (§22, R-v40-12); «gouffre» e «abîme» → «abismo».
+- **Notas.** As dez de 1893: as referências bíblicas no padrão brasileiro
+  («Sl 144,19», «Ct 2,10; 4,9; 5,2, etc.», «Ap 18,2; Jr 51,8»); o latim das
+  notas 1 e 11 letra por letra; «Vie des Pères du désert, t. IX, p. 279.»
+  (nota 5) e «Serm. CCX, in Quadrag. VI, cap. IV.» (nota 10) como estão; a
+  nota 9, em prosa, traduzida, com o título «Les Vies des Saints». A nota 6,
+  de 1883, traduzida. As referências não foram conferidas contra um texto
+  bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; treze correções do revisor, todas na conferência (13 mudanças,
+  31 dúvidas): as acima, a omissão de «lui-même» no §15 («enquanto ele
+  mesmo morre pelos seus inimigos», R-v40-07), a concordância «não queria
+  que… fossem» (§15), o «só» acrescentado no §22 e a regência do §23.
+- **Avisos.** Cinco de frases (§1, §4, §7, §15, §21), pelos «Ai,» juntados à
+  frase seguinte; três de palavra francesa nas notas 5, 9 e 11 (os títulos
+  e o latim). Nenhuma frase omitida.
