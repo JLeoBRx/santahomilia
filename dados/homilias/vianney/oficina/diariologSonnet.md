@@ -2445,7 +2445,7 @@ Respostas às perguntas G: aprovadas G-01 a G-05; G-06 decidida em R-v32-02: «c
 #### §2
 
 - v33-§2-01 | vocabulário | FR: «notre souverain Bien» | PT: «o nosso soberano Bem» | «souverain Bien» → «soberano Bem», maiúscula como o francês | precedente: nenhum | confiança: média
-- v33-§2-02 | vocabulário | FR: «Salut en Jésus-Christ Notre-Seigneur» | PT: «Salvação em Jesus Cristo Nosso Senhor» | «Salut» (saudação das cartas) → «Salvação»; alternativa «Saúde»; pergunta G | precedente: nenhum | confiança: baixa
+- v33-§2-02 | vocabulário | FR: «Salut en Jésus-Christ Notre-Seigneur» | PT: «Saúde em Jesus Cristo Nosso Senhor» | «Salut» (saudação das cartas) → «Saúde»; G-04 decidida pelo revisor (R2-v33-01) | precedente: nenhum (grep «Saúde em Jesus» em portugues/: sem ocorrência) | confiança: média
 - v33-§2-03 | vocabulário | FR: «très odoriférante» | PT: «muito odorífera» | «odoriférante» → «odorífera» | precedente: nenhum | confiança: média
 - v33-§2-04 | vocabulário | FR: «il manqua mourir de plaisir» | PT: «por pouco não morreu de prazer» | «manquer mourir» → «por pouco não morrer» | precedente: nenhum | confiança: média
 - v33-§2-05 | tratamento | FR: «“ Ah ! mon cher ami Augustin, tu me crois encore sur la terre» | PT: «“Ah! meu caro amigo Agostinho, tu me crês ainda sobre a terra» | a voz de São Jerônimo a Santo Agostinho: o francês usa «tu» (singular); marca: «mon cher ami Augustin»; o trecho em «tu» vai de «Ah ! mon cher ami Augustin» até «le moindre des bienheureux dans le ciel» (tu veux, sache, ta main, te serait); depois «Il m’est arrivé…» é só «eu» | precedente: v29 §3 | confiança: alta
@@ -2460,7 +2460,7 @@ Respostas às perguntas G: aprovadas G-01 a G-05; G-06 decidida em R-v32-02: «c
 #### §4
 
 - v33-§4-01 | estrutura | FR: «2° Nous avons dit» | PT: «2º Dissemos» | a edição numera «2°» sem «1°» anterior no sermão; mantido «2º» | precedente: como a edição dá | confiança: média
-- v33-§4-02 | vocabulário | FR: «sur son fumier» | PT: «sobre o seu estrume» | «fumier» → «estrume»; alternativa «monturo»; pergunta G | precedente: nenhum | confiança: baixa
+- v33-§4-02 | vocabulário | FR: «sur son fumier» | PT: «sobre o seu monturo» | «fumier» → «monturo», nas três ocorrências do §4; G-05 decidida pelo revisor (R2-v33-02) | precedente: v25 (grep: «monturo» em portugues/v25.txt e v14.txt, conferido) | confiança: alta
 - v33-§4-03 | tratamento | FR: «“ Le vois-tu, ton Dieu, que tu sers avec tant de fidélité ?» | PT: «“Tu o vês, o teu Deus, que serves com tanta fidelidade?» | a mulher de Jó fala a Jó (um só ouvinte): o francês dá «tu»; o trecho vai de «Le vois-tu» a «tu seras délivré de tes maux» | precedente: v29 §3 | confiança: alta
 - v33-§4-04 | vocabulário | FR: «quand vous m’ôteriez même la vie» | PT: «ainda que me tirásseis até a vida» | Jó a Deus: «vous» → «vós»; «quand» concessivo + condicional → «ainda que… tirásseis» | precedente: nenhum | confiança: média
 - v33-§4-05 | parêntese | FR: «qui sont la cause (de mes maux)» | PT: «que são a causa (dos meus males)» | «(de mes maux)» → «(dos meus males)» | precedente: Escolhas gerais (seção 6.5) | confiança: média
@@ -2724,7 +2724,7 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 
 - «Sinforiano» (v10), «Delfina» e «Felicidade» (v27), «Ligório» (v16), «Francisco Xavier» (v17, v18), «Catarina de Sena» (v17), «Salomão» (v11, v24), «Babilônia» (v27), «terço» (v07, v16, v19, v22, v24, v27), «eleitos» (v08, v22), «Davi» (v14): confirmados.
 - Passagens paralelas do v31 e do v32 (o filho pródigo, Madalena, a Samaritana): mesma tradução.
-- NÃO achei precedente para: «Elzeário», «Sabá», «maná», «estrume», «Miqueias», «Helena», «fornalha». Ficam registrados como sem precedente, com a escolha em G.
+- NÃO achei precedente para: «Elzeário», «Sabá», «maná», «Miqueias», «Helena», «fornalha». Ficam registrados como sem precedente, com a escolha em G.
 - Escolhas gerais usadas sem grep específico: «Hélas» → «Ai», «Eh bien» → «Pois bem», «M.F.» → «meus irmãos»; grep específico não feito.
 
 ### F. Rascunho da entrada do diário oficial
@@ -2738,8 +2738,8 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - v33-G-01 | Epígrafe latina: «Diliges Dominant Deum tuum.» (a Vulgata traz «Dominum»): mantida idêntica ao francês. Confirma?
 - v33-G-02 | §12: o padre ao jovem fala «vous» no francês, mas com «mon ami» / «mon cher ami» (marca de singular); usei «tu». Alternativa «vós» ou «o senhor». Confirma?
 - v33-G-03 | §7: «par son prophète Michée» com a nota 9 em Isaías (Is 1,18): mantida a atribuição do francês; confirma?
-- v33-G-04 | §2: «Salut en Jésus-Christ» → «Salvação em Jesus Cristo»; alternativa «Saúde».
-- v33-G-05 | §4: «fumier» → «estrume»; alternativa «monturo».
+- v33-G-04 | §2: «Salut en Jésus-Christ» → «Saúde em Jesus Cristo» (decidida em R2-v33-01).
+- v33-G-05 | §4: «fumier» → «monturo» (decidida em R2-v33-02).
 - v33-G-06 | §1: «il ne laisserait (pas que) d’aimer»: parêntese posto sobre «de»; alternativa «não deixaria de (amar)».
 
 ### H. Entrega
@@ -2776,6 +2776,34 @@ Respostas às perguntas G: aprovadas G-01, G-02, G-03 e G-06; G-04: «Saúde em 
 - Testes: `node --test "ferramentas/testes/*.test.mjs"` → pass 605 fail 0.
 - Escrevi só dentro de `dados/homilias/vianney/oficina/` (rascunho, especificação e este diário).
 - Entregue para revisão.
+
+### Resposta à revisão 2 (v33)
+
+Veredito da revisão 2: DEVOLVIDO só por dois itens (G-04 e G-05, respostas G que mudam o texto). A resposta à revisão 1 tinha dito «aprovado o termo, sem mudança no texto» para G-04 e «monturo» para G-05 sem aplicá-los; agora estão aplicados.
+
+- R2-v33-01 | APLICADO. §2: «“Salvação em Jesus Cristo Nosso Senhor”» → «“Saúde em Jesus Cristo Nosso Senhor”».
+- R2-v33-02 | APLICADO. §4, três ocorrências (e não quatro, como dizia a revisão 1): «sobre o seu estrume, coberto de úlceras» → «sobre o seu monturo, coberto de úlceras»; «arrastado do seu leito para um estrume no canto» → «arrastado do seu leito para um monturo no canto»; «só ele, sobre o seu estrume, abandonado» → «só ele, sobre o seu monturo, abandonado». Sem concordância a ajustar («o seu», masculino, como em «estrume»).
+- Especificação: quatro mudanças novas (uma de §2 e três de §4, com o «antes» copiado do rascunho anterior) e as dúvidas 1 e 2 atualizadas.
+- Parte F: a entrada do diário oficial não citava os dois termos; nada a mudar.
+- Parte E: «estrume» saiu da lista dos termos sem precedente, porque «monturo» tem precedente (v25 e v14, conferidos por grep em portugues/).
+- Linhas do log corrigidas no lugar (texto antigo guardado aqui, com ‹ › no lugar de « »):
+  - antes: - v33-§2-02 | vocabulário | FR: ‹Salut en Jésus-Christ Notre-Seigneur› | PT: ‹Salvação em Jesus Cristo Nosso Senhor› | ‹Salut› (saudação das cartas) → ‹Salvação›; alternativa ‹Saúde›; pergunta G | precedente: nenhum | confiança: baixa
+  - antes: - v33-§4-02 | vocabulário | FR: ‹sur son fumier› | PT: ‹sobre o seu estrume› | ‹fumier› → ‹estrume›; alternativa ‹monturo›; pergunta G | precedente: nenhum | confiança: baixa
+  - antes: - v33-G-04 | §2: ‹Salut en Jésus-Christ› → ‹Salvação em Jesus Cristo›; alternativa ‹Saúde›.
+  - antes: - v33-G-05 | §4: ‹fumier› → ‹estrume›; alternativa ‹monturo›.
+  - antes: - NÃO achei precedente para: ‹Elzeário›, ‹Sabá›, ‹maná›, ‹estrume›, ‹Miqueias›, ‹Helena›, ‹fornalha›. Ficam registrados como sem precedente, com a escolha em G.
+- Linhas novas: v33-rev2-01 e v33-rev2-02, abaixo.
+
+- v33-rev2-01 | vocabulário | FR: «sur son fumier» | PT: «sobre o seu monturo» | R2-v33-02: segunda e terceira ocorrências do §4 («arrastado do seu leito para um monturo no canto das ruas»; «só ele, sobre o seu monturo»); «fumier» → «monturo» | precedente: v25 (conferido) | confiança: alta
+- v33-rev2-02 | vocabulário | FR: «Salut en Jésus-Christ Notre-Seigneur» | PT: «Saúde em Jesus Cristo Nosso Senhor» | R2-v33-01: a saudação das cartas, no §2 | precedente: nenhum | confiança: média
+
+#### H (revisão 2)
+
+- Medida: v33: 21 parágrafos; erros 0; avisos 4 (os mesmos de antes, examinados na especificação).
+- Especificação: v33: especificação com 0 problema(s).
+- Diário: v33: diário com 0 citação(ões) que não estão nos textos.
+- Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 657 # fail 0.
+- Limitações: «Saúde em Jesus Cristo» não tem ocorrência em portugues/ para conferir; a decisão é a do revisor.
 
 ## v34 — Sobre o segundo Mandamento de Deus (5º domingo depois de Pentecostes) (ciclo 3)
 
