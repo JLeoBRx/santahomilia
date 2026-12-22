@@ -3089,3 +3089,80 @@ dos que não os guardam (§23–§25).
   somente em perseverar» (§20).
 - **Avisos.** Um de frases (§23); dois de palavra francesa, nas notas 12 e
   18, que são títulos de obra. Nenhuma frase omitida.
+
+## v46 — Décimo segundo domingo depois de Pentecostes, «Sobre o primeiro Mandamento de Deus» (segundo sermão)
+
+Tarefa 2-13, 22/12/2026. Conferência: `revisao-traducao/v46.json`. Do lote
+de dez (v39 a v48) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo
+tradutor (`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo
+revisor e revisão em `oficina/revisaoopus.md`. Cerca de 7.800 palavras em 30
+parágrafos e 30 notas (29 de 1893, 1 de 1883). É o segundo sermão do mesmo
+domingo, depois do v45. O §1 anuncia o plano: 1º em que consiste a adoração
+que devemos a Deus (§2–§3); 2º como devemos prestá-la (§4–§25); no §26
+começa a terceira parte, como devemos amar o bom Deus (§26–§30).
+
+- **Cabeçalho e epígrafe.** Três linhas: «DÉCIMO SEGUNDO DOMINGO DEPOIS
+  DE PENTECOSTES», «Sobre o primeiro Mandamento de Deus» e «(Segundo
+  Sermão)». O latim fica idêntico; «Amareis o Senhor vosso Deus.»; «(S.
+  Luc, X, 27.)» → «(Lc 10,27)».
+- **Tratamento.** «Vós» aos fiéis. «Tu» nas falas a uma só pessoa, como no
+  sermão inteiro: Nosso Senhor à santa (§3, «quero que sejas deste número»,
+  R-v46-02, G-01) e à alma (§8, «Quero que faças um retiro no teu
+  coração»); o anjo a São João (§12, «Não faças isso, não sou senão um servo
+  de Deus como tu»); Deus a Moisés (§15, «Moisés, se te faço ver a minha
+  face»); Jesus Cristo ao doutor da lei (§22, «Amarás o Senhor de todo o teu
+  coração»). Os carrascos falam a São Policarpo com deferência, «o senhor»
+  («Por que o senhor não adora os ídolos?», §16; G-04). A apóstrofe de
+  Santo Agostinho à religião segue o «tu» do francês (§18, «Ah! bela
+  religião, se te desprezam»). Deus, na oração, «vós»: «Quando o meu
+  coração, ó meu Deus, for grande demais para vos amar» (§26), literal,
+  como a edição dá (G-06).
+- **Parênteses de 1883.** Os trinta e três, cada um em volta da palavra
+  portuguesa correspondente: «só se encontra (no) amor que tivermos (por
+  ele)» (§1), «se o senhor não faz (o que queremos)» (§16), «Esse cavaleiro
+  (achou) meio» (§20); no §5, o parêntese que envolve a frase inteira; no
+  §14, «(durante os ofícios?)», com a interrogação dentro, como a edição.
+- **O que ficou como a edição dá.** Os quatro pontos do §27 («até agora não
+  amamos o bom Deus!....»); o ponto e vírgula antes de «meus irmãos» no
+  §18; a pergunta fechada com ponto do §18. Nas notas, três referências
+  como 1893 as imprime, embora não se ajustem ao texto citado: «Sl
+  107,24.» (nota 5), «Mt 2,38.» (nota 24) e «Pr 8,27.» (nota 27) (G-09).
+- **Erros da edição lidos pelo sentido.** «jamais-le» com hífen (§1);
+  «Nôtre» (§4); «IL» (§6); «nous à parlé» (§10); «parles» por «par les»
+  (§19); «M. F.» com espaço (§20).
+- **Vocabulário.** «croire à Dieu» e «croire en Dieu» → «crer a Deus» e
+  «crer em Deus» (§2), para guardar a diferença de que o sermão fala; «Le
+  voici» → «Ei-lo» (§2, §11, §22) e «Ei-los» (§29); «se faire un devoir»
+  → «tende por dever» (§4, R-v46-04); «si souvent» → «tantas vezes» (§4);
+  «vouloir bien» → «dignar-se» (§7, §8; R-v46-08, R-v46-09); «faire
+  quelque aumône» → «dar alguma esmola» (§11, R-v46-14); «plutôt que de» → «em vez de»
+  (§26); «brouard», que a nota 25 de 1883 explica («Tumulto.»), →
+  «bulício[^25]» (§22, R-v46-24, G-05), para que a nota não repita o
+  texto; «horreurs» → «horrores» (§27, R-v46-28); «maîtres et maîtresses» → «os
+  patrões e patroas» (§28, R-v46-36), como no v07; «Polycarpe» →
+  «Policarpo».
+- **Notas.** As vinte e nove de 1893: as referências bíblicas no padrão
+  brasileiro; o latim das notas 1, 19, 20 e 27 letra por letra; as
+  referências de Ribadeneira ficam em francês, como no v37 («RIBADENEIRA,
+  au 26 août.», notas 9, 14 e 18; R-v46-30 a R-v46-32; G-07); as notas em
+  prosa traduzidas, com o título da obra como está («Ver as Vies des Saints
+  por Ribadéneira nesse dia.», nota 10, R-v46-33; «Vie des Pères du désert,
+  t. 1º, p. 42.», nota 26, R-v46-35); «Conf. lib. X, cap. XXVII.» (nota 13,
+  R-v46-34). A de 1883, a nota 25, «Tumulto.». As referências não foram
+  conferidas contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; trinta e seis correções do revisor, todas na conferência (36
+  mudanças, 31 dúvidas): as acima, «me direz-vous» → «dir-me-eis» (§26),
+  «uma parte do serviço da casa» (§5), «fazer que a façamos mal, ou que
+  faltemos a ela» (§5), «um ato de fé, a mais viva que nos for possível»
+  (§7), «Só esse pensamento» (§8) e «só pela vista da minha beleza» (§12),
+  o sentido afirmativo da pergunta negativa do §10 com o «!» de 1883
+  («temos bem grande prazer em conversar», R-v46-12, G-02), «outra coisa
+  senão Deus só» (§13), «entre as mãos deles» (§13), «ter uma espécie de
+  prazer em ofendê-lo» (§14), «reconhecidos por» (§20) e «se pôs a
+  segui-lo» (§20).
+- **Avisos.** Oito de frases (§8, §10, §12, §14, §16, §20, §24, §27), pelos
+  «Ai,» juntados à frase seguinte e pelas falas curtas; um de razão de
+  palavras (§21); dois de palavra francesa, nas notas 10 e 26, que são
+  títulos de obra. Nenhuma frase omitida.
