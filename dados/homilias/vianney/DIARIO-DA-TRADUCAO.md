@@ -4121,3 +4121,66 @@ efeitos da cólera (§2–§5) e aos pecados que ela arrasta: juramentos
   interjeições juntadas à frase seguinte e pelo ponto de «M.F.»; o do §18
   vem também do ponto e vírgula da edição (R-v61-14); um de palavra francesa
   (nota 27), pelo latim. Nenhuma frase omitida.
+
+## v62 — Vigésimo segundo domingo depois de Pentecostes, «Sobre a Restituição»
+
+Tarefa 2-15, 22/12/2026. Conferência: `revisao-traducao/v62.json`. Do lote
+de dez (v59 a v68) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo revisor e
+revisão em `oficina/revisaoopus.md`. Cerca de 6.400 palavras no francês
+(parágrafos e notas), em 20 parágrafos e 23 notas (10 de 1893 e 13 de 1883).
+Depois do dever de restituir e do plano (§1), o sermão mostra que o bem mal
+adquirido não aproveita (§2–§6, Acab e Nabot), de quantas maneiras se
+prejudica o próximo (§7–§14) e como e a quem se deve restituir (§15–§19, as
+esmolas de Judas, os herdeiros, o usurário e os dois pais de família).
+
+- **Cabeçalho e epígrafe.** Duas linhas: «VIGÉSIMO SEGUNDO DOMINGO DEPOIS DE
+  PENTECOSTES» e «Sobre a Restituição». O latim letra por letra, com o
+  espaço antes de «;» da edição; a linha francesa em duas linhas; a
+  referência → «(Mt 22,21)».
+- **Tratamento.** «Vós» ao auditório e nas falas a várias pessoas. «Tu» onde
+  há «mon ami» ou o francês o tem, e entre personagens: a rainha ao rei
+  (§5), o padre ao doente (§6), o homem de negócios ao comerciante (§12). O
+  «ma sœur» do §7 abre o «tu» até o fim do parágrafo (R-v62-07). No §17,
+  «Dizei-me, satisfizestes», em «vós», porque a resposta «Vous vous en êtes
+  bien gardés» é plural (R-v62-20, G-07). No §19 os filhos falam ao pai em
+  «tu», «Pai, tu sabes» (R-v62-21 a -25, G-01), como o filho ao pai do v59;
+  o doente ao padre e os vendedores ao pregador, «o senhor».
+- **Parênteses de 1883.** Nenhum.
+- **O que ficou como a edição dá.** O «I. –», o «II. –» e o «III. –»; os
+  oito pontos de «celui ........» (§11); a referência «Ep. St. Ad
+  Macedonium, cap. VI, 22.» (nota 4); a nota 1 sem ponto final («Os 4,2»); o
+  ponto depois das aspas em «animal...”.» (§6).
+- **Erros da edição lidos pelo sentido.** «N’est ce pas» sem hífen (§7); «là
+  foulèrent» por «la foulèrent» e «l’eut emmené» por «l’eût emmené» (§5);
+  «est sûr le point» por «est sur le point» (§6); «il eu est peu» por «il en
+  est peu» (§14); «Hé quoi !» lido «Eh quoi !».
+- **Vocabulário.** «sou» → «tostão»; «gage» → «salário»; «ravisseurs du bien
+  d’autrui» → «os que roubam o bem alheio» (§6; R-v62-05); «du côté de leurs
+  maîtres» → «Para com os seus patrões» (§7); «reprendre» → «repreender»
+  (§10; R-v62-11); «c’est à qui sera» → «é ver quem será» (§16; R-v62-18);
+  «riote» → «vencilho», que é o atilho do feixe que a nota 19 descreve (§13;
+  R-v62-15, G-05); «fameusement aveugles» → «terrivelmente cegos» (§20;
+  R-v62-26).
+- **Notas.** As de 1893 com as referências bíblicas no padrão brasileiro e
+  os Reis na numeração da Vulgata («Jó 1,21.», «1Tm 6,9.», «Zc 5,3-4.», «3Rs
+  21.», «4Rs 9.», «4Rs 10,7.»); as treze de 1883 explicam palavras do texto,
+  que fica com a palavra ao pé da letra («rola», «nabal», «rebento»,
+  «alqueires», «vencilho», «rendeiro»), e se traduzem; a nota 21, que
+  explica «dorme tranquilo», fica no «tu» do texto, «Fica em repouso.»
+  (R-v62-27, G-06). As referências não foram conferidas contra um texto
+  bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; vinte e sete correções do revisor, todas na conferência (27
+  mudanças, 24 dúvidas): as acima; «eu farei com que a tenhas» e «Em vão
+  esse pobre homem se defendeu» (§5); sem o «se» indeterminado com pronome
+  oblíquo, «ordenou que cortassem a cabeça a todos» (§5), «Se os fazem
+  trabalhar» (§12), «os instam a restituir» (§16); «Todo o mundo foge dele»
+  e «ainda que o pagassem» (§8); «Não me deveis enganar» (§9); «que
+  mandassem vir os seus pais» (§10); «reter-lhe-ão o preço no salário»
+  (§13).
+- **Avisos.** Um de frases (§6), pelas interjeições juntadas à frase
+  seguinte; dois de razão de palavras: o do §9, pela concisão do português,
+  e o do §19, que veio do «tu» dos filhos ao pai (R-v62-21 a -25). Nenhuma
+  frase omitida.
