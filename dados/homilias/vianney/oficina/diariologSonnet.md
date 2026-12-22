@@ -22604,3 +22604,313 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
 - Lote v49 a v58: este sermão está entregue; os seguintes seguem sem interrupção.
 - Entregue para revisão.
+
+## v85 — Sermão sobre as Indulgências (ciclo 8)
+
+### A. Ficha
+
+- Sermão v85, tomo 4, ordem 22 no tomo; tarefa 2-17 (o registro é feito pelo revisor, não por mim).
+- Rascunho: `oficina/rascunhos/v85.txt`. Especificação: `oficina/especificacoes/v85.json`.
+- Tamanho (só parágrafos): 15 parágrafos; francês 3150 palavras, português 2827 (razão 0.90). 7 «M.F.» no francês, 7 «meus irmãos» no português.
+- Notas: 20 (de 1893: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20).
+- «mon ami» (e variantes de apóstrofe a um só ouvinte) no francês: 0. Cada ocorrência tem linha de tratamento no log, com o começo e o fim de cada trecho em «tu» e a marca de singular.
+- Parênteses de 1883: 0 «(» no francês, o mesmo número no português (a ferramenta confere por bloco); cada um tem linha no log.
+- Cabeçalho: duas linhas, «SERMÃO» e «SOBRE AS INDULGÊNCIAS[^1]», com a chamada da nota 1 na mesma linha, como a edição; a nota 1 diz que o sermão é incompleto e fecha o tomo. Não há epígrafe. Sermão inédito de 1893: as linhas «@original» e «@ressalva» do cabeçalho de metadados são as de portugues/v14.txt, com o número do sermão trocado.
+- Plano do sermão: §1 e §2 o que é a indulgência e como nasceu; §3 o tesouro das indulgências (os méritos de Jesus Cristo e dos santos); §4–§6 quem concede as indulgências, o que é preciso fazer e quem as pode ganhar; §7–§9 as indulgências plenárias (a Via-Sacra, os Santos Lugares, as do domingo); §10 outras indulgências plenárias; §11–§14 as indulgências parciais; §15 a diferença entre a indulgência e a absolvição, onde a edição deixa o sermão incompleto.
+- Personagens: Jesus Cristo, a Santa Virgem, São João Batista (§3), um santo cardeal (§8); lugares: Belém, Nazaré, o monte Tabor (§7). Não há personagens falando, nem «mon ami», «mon enfant» ou apóstrofe a um só ouvinte: todo o sermão é do pregador ao auditório, em «vós».
+- Particularidades: sermão didático, sem relato; os números (30 dias, 100 dias, 7 anos e 7 quarentenas, as doze indulgências do §7) ficam em algarismos como a edição. As notas 3, 4, 6, 7, 14, 17 e 19 trazem o nome do padre Collomb; «M. l’Abbé Collomb» → «padre Collomb», e o título «Traité des Indulgences» fica em francês.
+- Latim no corpo do sermão: nenhum; só os nomes de orações («Veni Creator», «Pange lingua», «Salve Regina», «Confiteor»), que ficam como a edição. Parênteses de 1883: nenhum (sermão inédito). Notas: 20, todas de 1893; as notas 1, 13, 15, 16 e 20 são do editor e vão traduzidas inteiras; as notas 3, 5, 9, 10, 11, 12 e 18 explicam palavras ou indicações do texto; a nota 4 e a nota 7 remetem ao padre Collomb.
+- Lições dos ciclos anteriores aplicadas: citações copiadas do arquivo e `verificar-diario` rodado antes da entrega; «antes» literal guardado em cada mudança; «tu» em relato e em «mon ami» (R-L3-01); fórmulas fixas (6.3); pergunta negativa fechada com ponto, em sentido afirmativo (R-L3-03); plural ao auditório; notas de 1883 que explicam uma palavra francesa (a palavra fica no texto); «1Pd».
+
+### B. Log, parágrafo a parágrafo
+
+#### Cabeçalho e epígrafe
+
+- v85-cab-01 | estrutura | FR: «SERMON / SUR LES INDULGENCES[^1]» | PT: «SERMÃO / SOBRE AS INDULGÊNCIAS[^1]» | duas linhas em maiúsculas, com a chamada da nota 1 na mesma linha, como a edição | precedente: ponto de atenção do ciclo 8 (cabeçalhos) | confiança: alta
+
+#### §1
+
+- v85-§1-01 | sintaxe | FR: «I. – Pour bien comprendre ce que c’est qu’une indulgence, il faut savoir» | PT: «I. – Para compreender bem o que é uma indulgência, é preciso saber» | tradução direta | precedente: nenhum | confiança: alta
+- v85-§1-02 | sintaxe | FR: «dans le commencement de l’Église, l’on imposait des pénitences capables, à peu près, de satisfaire» | PT: «no começo da Igreja impunham penitências capazes, mais ou menos, de satisfazer» | «l’on imposait» → 3ª plural; «à peu près» → «mais ou menos» | precedente: grep: «mais ou menos» (v30 e outros) | confiança: média
+- v85-§1-03 | sintaxe | FR: «Comme maintenant l’on ne nous donne plus des pénitences si longues» | PT: «Como agora já não nos dão penitências tão longas» | «l’on ne nous donne» → 3ª plural | precedente: lição do ciclo 7 | confiança: média
+- v85-§1-04 | sintaxe | FR: «il nous reste beaucoup d’années à souffrir en purgatoire» | PT: «restam-nos muitos anos a sofrer no purgatório» | tradução direta | precedente: grep: «purgatório» (v16, v30) | confiança: alta
+- v85-§1-05 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (1 no francês, 1 no português) | precedente: Escolhas gerais | confiança: alta
+- v85-§1-06 | vocabulário | FR: «dans le saint tribunal de la pénitence» | PT: «no santo tribunal da penitência» | «saint tribunal de la pénitence» → «santo tribunal da penitência» | precedente: grep: «tribunal da penitência» (v16 e outros) | confiança: alta
+- v85-§1-07 | sintaxe | FR: «nous trouvons dans le trésor des indulgences de quoi y suppléer» | PT: «achamos no tesouro das indulgências com que suprir isso» | «de quoi» → «com que» | precedente: nenhum | confiança: média
+- v85-§1-08 | sintaxe | FR: «nous avons donc grandement besoin d’avoir recours à la grâce des indulgences» | PT: «temos, pois, grande necessidade de recorrer à graça das indulgências» | «avoir recours» → «recorrer» | precedente: nenhum | confiança: alta
+
+#### §2
+
+- v85-§2-01 | sintaxe | FR: «Mais quand est-ce que les indulgences ont commencé ?» | PT: «Mas quando é que as indulgências começaram?» | tradução direta | precedente: nenhum | confiança: alta
+- v85-§2-02 | sintaxe | FR: «quelquefois vingt et trente ans ou même pour toute la vie» | PT: «às vezes vinte e trinta anos ou mesmo por toda a vida» | tradução direta (a edição diz «vingt et trente») | precedente: nenhum | confiança: média
+- v85-§2-03 | sintaxe | FR: «Quand ils savaient que quelques chrétiens allaient souffrir le martyre, ils les priaient de demander à l’évêque d’abréger» | PT: «Quando sabiam que alguns cristãos iam sofrer o martírio, rogavam-lhes que pedissem ao bispo que abreviasse» | «priaient de demander» → «rogavam-lhes que pedissem» | precedente: nenhum | confiança: média
+- v85-§2-04 | sintaxe | FR: «Alors l’évêque en avertissait le pénitent qu’un tel Martyr avait demandé» | PT: «Então o bispo avisava disso o penitente de que um tal Mártir tinha pedido» | «Martyr» (maiúscula da edição) → «Mártir» | precedente: nenhum | confiança: média
+- v85-§2-05 | vocabulário | FR: «Voilà ce qui a donné lieu au nom indulgences que nous appelons plénières ou partielles.» | PT: «Eis o que deu lugar ao nome indulgências que chamamos plenárias ou parciais.» | «plénières» → «plenárias»; «partielles» → «parciais» | precedente: grep: «plenária» (v16, v20, v73) | confiança: alta
+- v85-§2-06 | sintaxe | FR: «On les appelait plénières quand la pénitence était entièrement retranchée» | PT: «Chamavam-nas plenárias quando a penitência era inteiramente cortada» | «on les appelait» → 3ª plural | precedente: lição do ciclo 7 | confiança: média
+
+#### §3
+
+- v85-§3-01 | fórmula | FR: «Le voici : elles sont composées des mérites surabondants» | PT: «Aqui está: são compostas dos méritos superabundantes» | «Le voici» (predicativo) → «Aqui está» | precedente: nenhum | confiança: média
+- v85-§3-02 | sintaxe | FR: «mille mondes plus coupables que celui qui existe» | PT: «mil mundos mais culpados que o que existe» | tradução direta | precedente: nenhum | confiança: alta
+- v85-§3-03 | sintaxe | FR: «Vous voyez donc cela, que tout ce que Jésus-Christ a fait pendant sa vie mortelle» | PT: «Vedes, pois, isto: que tudo o que Jesus Cristo fez durante a sua vida mortal» | construção da edição («cela, que») mantida com dois-pontos | precedente: nenhum | confiança: média
+- v85-§3-04 | sintaxe | FR: «de sorte que, malgré tout ce que nous pourrions y prendre pour satisfaire à la justice pour nos péchés, ne sera jamais dans le pouvoir de l’épuiser» | PT: «de sorte que, apesar de tudo o que poderíamos tomar dele para satisfazer à justiça pelos nossos pecados, jamais estará em nosso poder esgotá-lo» | anacoluto da edição mantido (sem sujeito expresso) | precedente: nenhum | confiança: média
+- v85-§3-05 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (3 no francês, 3 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v85-§3-06 | nome próprio | FR: «comme fut la Sainte Vierge, dont les actions sont d’un si grand prix» | PT: «como foi a Santa Virgem, cujas ações são de tão grande preço» | «Sainte Vierge» → «Santa Virgem» | precedente: grep: «Santa Virgem» (v05 e outros) | confiança: alta
+- v85-§3-07 | nome próprio | FR: «encore comme un saint Jean-Baptiste et tant d’autres» | PT: «ainda como um São João Batista e tantos outros» | «saint Jean-Baptiste» → «São João Batista» | precedente: grep: «São João Batista» (v05, v12, v26) | confiança: alta
+- v85-§3-08 | sintaxe | FR: «Vous conviendrez avec moi, M.F., tout cela forme un trésor» | PT: «Convireis comigo, meus irmãos, de que tudo isso forma um tesouro» | «M.F.» → «meus irmãos»; «de que» acrescentado para reger «convir» | precedente: INSTRUCOES 6.3 | confiança: média
+- v85-§3-09 | sintaxe | FR: «si nous avions le bonheur de gagner une indulgence plénière, nous serions aussi purs et aussi quittes» | PT: «se tivéssemos a felicidade de ganhar uma indulgência plenária, seríamos tão puros e tão quites» | tradução direta | precedente: nenhum | confiança: alta
+- v85-§3-10 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (1 no francês, 1 no português) | precedente: Escolhas gerais | confiança: alta
+- v85-§3-11 | sintaxe | FR: «comme un riche se comporterait envers plusieurs personnes qui lui devraient toutes» | PT: «como um rico se comportaria para com várias pessoas que lhe devessem todas» | tradução direta | precedente: nenhum | confiança: média
+- v85-§3-12 | erro da edição | FR: «Ah ! que l’homme est heureux s’il avait le bonheur de savoir en profiter !» | PT: «Ah! como o homem seria feliz se tivesse a felicidade de saber aproveitar-se disso!» | o presente «est» + imperfeito «avait» da edição lido como condicional: «seria… se tivesse» | precedente: sentido | confiança: média
+
+#### §4
+
+- v85-§4-01 | erro da edição | FR: «II.- Maintenant, M.F., qui sont ceux qui ont le pouvoir d’accorder les indulgences» | PT: «II. – Agora, meus irmãos, quem são os que têm o poder de conceder as indulgências» | «II.-» sem espaço na edição: normalizado «II. –» | precedente: sentido | confiança: alta
+- v85-§4-02 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v85-§4-03 | sintaxe | FR: «Il n’y a que les papes qui peuvent accorder les indulgences plénières.» | PT: «Só os papas podem conceder as indulgências plenárias.» | «il n’y a que» → «só» | precedente: lição 4 do ciclo 8 | confiança: alta
+- v85-§4-04 | nome próprio | FR: «prier selon l’intention du Saint-Père» | PT: «rezar segundo a intenção do Santo Padre» | «Saint-Père» → «Santo Padre» | precedente: grep: «Santo Padre» (v16 e outros) | confiança: alta
+- v85-§4-05 | vocabulário | FR: «mais cinq Pater et cinq Ave dits pour la conversion des pécheurs» | PT: «mas cinco Pai-Nossos e cinco Ave-Marias ditos pela conversão dos pecadores» | «Pater» → «Pai-Nosso»; «Ave» → «Ave-Maria» | precedente: grep: «Pai-Nossos e cinco Ave-Marias» (v16, v73) | confiança: alta
+- v85-§4-06 | vocabulário | FR: «comme pour le Chemin de la Croix, comme en allant dans certaines églises» | PT: «como para a Via-Sacra, como indo a certas igrejas» | «Chemin de la Croix» → «Via-Sacra» | precedente: grep: «Via-Sacra» (v16, v66, v73) | confiança: alta
+- v85-§4-07 | sintaxe | FR: «chaque fois qu’on entre, l’on gagne les indulgences» | PT: «cada vez que entramos, ganhamos as indulgências» | «on» / «l’on» → 1ª plural | precedente: lição do ciclo 7 | confiança: média
+
+#### §5
+
+- v85-§5-01 | sintaxe | FR: «si on ne les disait que du fond du cœur, l’on ne suivrait pas les intentions du Saint-Père, l’on ne gagnerait pas les indulgences» | PT: «se só as disséssemos do fundo do coração, não seguiríamos as intenções do Santo Padre, não ganharíamos as indulgências» | «ne… que» → «só» antes do pronome; «on» → 1ª plural | precedente: lição 4 do ciclo 8 | confiança: média
+- v85-§5-02 | sintaxe | FR: «il suffit pour les gagner qu’il n’y ait pas plus de huit jours qu’on ne se soit pas confessé» | PT: «basta para ganhá-las que não haja mais de oito dias que não nos tenhamos confessado» | dupla negação da edição mantida | precedente: nenhum | confiança: média
+- v85-§5-03 | erro da edição | FR: «II faut encore remarquer que quand une fête est renvoyée» | PT: «É preciso ainda notar que, quando uma festa é transferida» | «II» lido «Il»; «renvoyée» → «transferida» | precedente: sentido | confiança: alta
+- v85-§5-04 | sintaxe | FR: «les indulgences se gagnent, non pas le jour qu’elle tombe, mais le jour qu’elle se célèbre» | PT: «as indulgências se ganham, não no dia em que ela cai, mas no dia em que se celebra» | «se gagnent» (passivo) mantido | precedente: nenhum | confiança: média
+- v85-§5-05 | sintaxe | FR: «Dans les fêtes qui ne sont pas fêtées, c’est-à-dire que l’on travaille» | PT: «Nas festas que não são festejadas, isto é, em que trabalhamos» | «l’on travaille» → 1ª plural | precedente: lição do ciclo 7 | confiança: média
+
+#### §6
+
+- v85-§6-01 | vocabulário | FR: «M.F., tous les chrétiens, mêmement ceux qui sont en état de péché mortel» | PT: «Meus irmãos, todos os cristãos, mesmo os que estão em estado de pecado mortal» | «mêmement» → «mesmo» | precedente: nenhum | confiança: média
+- v85-§6-02 | vocabulário | FR: «M.F.» | PT: «Meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v85-§6-03 | vocabulário | FR: «il faut qu’ils soient fâchés d’avoir offensé le bon Dieu» | PT: «é preciso que estejam pesarosos de ter ofendido o bom Deus» | «fâchés» → «pesarosos» | precedente: grep: «pesaroso» (v10, v12, v16, v22, v28) | confiança: alta
+- v85-§6-04 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (1 no francês, 1 no português) | precedente: Escolhas gerais | confiança: alta
+- v85-§6-05 | sintaxe | FR: «Ils sont comme les âmes du purgatoire qui peuvent pour les autres et rien pour elles-mêmes[^2].» | PT: «Eles são como as almas do purgatório, que podem pelos outros e nada por si mesmas[^2].» | tradução direta | precedente: nenhum | confiança: média
+
+#### §7
+
+- v85-§7-01 | sintaxe | FR: «Mais combien peut-on gagner d’indulgences dans un même exercice ?» | PT: «Mas quantas indulgências podemos ganhar num mesmo exercício?» | «peut-on» → 1ª plural | precedente: lição do ciclo 7 | confiança: média
+- v85-§7-02 | sintaxe | FR: «vous pouvez autant gagner d’indulgences que vous êtes de confréries[^3]» | PT: «podeis ganhar tantas indulgências quantas as confrarias de que sois[^3]» | a nota 3 explica a conta; traduzido «quantas as confrarias de que sois» | precedente: ponto de atenção 6 do ciclo 8 | confiança: média
+- v85-§7-03 | sintaxe | FR: «Pour celles du Chemin de la Croix, vous pouvez les gagner autant de fois que vous voulez» | PT: «Para as da Via-Sacra, podeis ganhá-las tantas vezes quantas quiserdes» | tradução direta | precedente: nenhum | confiança: alta
+- v85-§7-04 | sintaxe | FR: «il n’y a point d’exercice où l’on peut plus gagner d’indulgences qu’en faisant le Chemin de la Croix» | PT: «não há exercício em que possamos ganhar mais indulgências do que fazendo a Via-Sacra» | «l’on peut» → 1ª plural | precedente: lição do ciclo 7 | confiança: média
+- v85-§7-05 | vocabulário | FR: «si nous allions visiter les Saints Lieux» | PT: «se fôssemos visitar os Santos Lugares» | «Saints Lieux» → «Santos Lugares» | precedente: grep: «Santos Lugares» (v73) | confiança: alta
+- v85-§7-06 | sintaxe | FR: «nous gagnons 1° les indulgences plénières que l’on gagne en visitant l’église de sainte Anne» | PT: «ganhamos 1.º as indulgências plenárias que se ganham visitando a igreja de Santa Ana» | «1°» → «1.º» (ordinal brasileiro); «sainte Anne» → «Santa Ana» | precedente: grep: «Santa Ana» (v65, v76); «1.º» NÃO achei precedente | confiança: média
+- v85-§7-07 | nome próprio | FR: «4° celle qui se gagne dans l’étable de Bethléem» | PT: «4.º a que se ganha no estábulo de Belém» | «Bethléem» → «Belém» | precedente: grep: «Belém» (v05, v06, v08, v61, v69) | confiança: alta
+- v85-§7-08 | nome próprio | FR: «5° dans la maison de Nazareth, où demeura Jésus-Christ» | PT: «5.º na casa de Nazaré, onde morou Jesus Cristo» | «Nazareth» → «Nazaré» | precedente: grep: «Nazaré» (v05, v06, v65, v78) | confiança: alta
+- v85-§7-09 | vocabulário | FR: «7° dans celui où il fut revêtu d’une robe blanche par dérision» | PT: «7.º naquele em que foi revestido de uma veste branca por escárnio» | «robe blanche» → «veste branca»; «dérision» → «escárnio» | precedente: nenhum | confiança: média
+- v85-§7-10 | nome próprio | FR: «12° dans l’endroit du mont Thabor, ainsi que dans tous les lieux» | PT: «12.º no lugar do monte Tabor, bem como em todos os lugares» | «Thabor» → «Tabor» | precedente: NÃO achei precedente | confiança: média
+
+#### §8
+
+- v85-§8-01 | sintaxe | FR: «Pour ces indulgences, elles sont sans nombre.» | PT: «Quanto a essas indulgências, são sem número.» | tradução direta | precedente: nenhum | confiança: média
+- v85-§8-02 | sintaxe | FR: «Pour cela, tenant cette croix à la main en la remuant quatorze fois pour représenter les quatorze stations ;» | PT: «Para isso, tendo essa cruz na mão e movendo-a catorze vezes para representar as catorze estações;» | fragmento da edição mantido | precedente: nenhum | confiança: média
+- v85-§8-03 | vocabulário | FR: «comme une nourrice qui ne peut quitter ses enfants» | PT: «como uma ama que não pode deixar os seus filhos» | «nourrice» → «ama» | precedente: grep: «ama» (v38) | confiança: média
+- v85-§8-04 | sintaxe | FR: «il faut toujours remuer les pieds[^5], sans quoi nous ne gagnerions pas nos indulgences» | PT: «é preciso sempre mexer os pés[^5], sem o que não ganharíamos as nossas indulgências» | a nota 5 («C’est-à-dire changer de place.») explica | precedente: ponto de atenção 6 do ciclo 8 | confiança: média
+- v85-§8-05 | sintaxe | FR: «nous les gagnerions tout de même sans nous bouger» | PT: «ganhá-las-íamos do mesmo modo sem nos mexermos» | «sans nous bouger» → «sem nos mexermos» | precedente: nenhum | confiança: média
+- v85-§8-06 | sintaxe | FR: «pourvu que nous le fassions tout entier le courant du jour[^6]» | PT: «contanto que a façamos toda no decurso do dia[^6]» | «le courant du jour» → «no decurso do dia» | precedente: nenhum | confiança: média
+- v85-§8-07 | erro da edição | FR: «du péché de l’impureté et du liberti-nage» | PT: «do pecado da impureza e da libertinagem» | quebra de linha da edição desfeita; «libertinage» feminino em português | precedente: sentido | confiança: alta
+- v85-§8-08 | sintaxe | FR: «sans se sentir touché de repentir de ses péchés» | PT: «sem sentir-se tocado de arrependimento dos seus pecados» | «sans se sentir» → «sem sentir-se» (reflexivo, não indeterminado) | precedente: nenhum | confiança: média
+- v85-§8-09 | vocabulário | FR: «en récitant vingt Pater, Ave, et Gloria[^7]» | PT: «recitando vinte Pai-Nossos, Ave-Marias e Glórias[^7]» | «Gloria» → «Glória» (a oração «Glória ao Pai»); vírgula antes de «et» retirada (6.4) | precedente: NÃO achei precedente | confiança: média
+
+#### §9
+
+- v85-§9-01 | sintaxe | FR: «Si maintenant vous me demandez si les indulgences que nous gagnons pour les âmes du purgatoire leur procurent le même degré de grâce qu’à nous» | PT: «Se agora me perguntais se as indulgências que ganhamos para as almas do purgatório lhes proporcionam o mesmo grau de graça que a nós» | tradução direta | precedente: nenhum | confiança: média
+- v85-§9-02 | sintaxe | FR: «voici la croyance de l’Église : que ces indulgences les soulagent grandement» | PT: «eis a crença da Igreja: que essas indulgências as aliviam grandemente» | tradução direta | precedente: nenhum | confiança: alta
+- v85-§9-03 | sintaxe | FR: «mais pour savoir jusqu’à quel point elles hâtent leur délivrance, Dieu seul le sait» | PT: «mas para saber até que ponto apressam a sua libertação, só Deus o sabe» | «seul» → «só» antes do substantivo | precedente: lição 4 do ciclo 8 | confiança: alta
+- v85-§9-04 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v85-§9-05 | vocabulário | FR: «pour le Saint Rosaire, le troisième pour le Saint-Sacrement[^9]» | PT: «para o Santo Rosário, o terceiro para o Santíssimo Sacramento[^9]» | «Saint-Sacrement» → «Santíssimo Sacramento» | precedente: grep: «Santíssimo Sacramento» (v16, v27, v29, v35, v36) | confiança: alta
+- v85-§9-06 | vocabulário | FR: «en disant l’Angelus au son de la cloche» | PT: «dizendo o Ângelus ao som do sino» | «Angelus» → «Ângelus» | precedente: grep: «Ângelus» (v26, v44, v50, v64, v68) | confiança: alta
+- v85-§9-07 | vocabulário | FR: «de la confrérie du saint Scapulaire» | PT: «da confraria do santo Escapulário» | «Scapulaire» → «Escapulário» | precedente: grep: «Escapulário» (v16, v67, v69) | confiança: alta
+- v85-§9-08 | sintaxe | FR: «si l’on fait ses dévotions» | PT: «se fazemos as nossas devoções» | «l’on» → 1ª plural | precedente: lição do ciclo 7 | confiança: média
+- v85-§9-09 | erro da edição | FR: «il y aussi une indulgence plénière[^10].» | PT: «há também uma indulgência plenária[^10].» | «il y aussi» lido «il y a aussi» | precedente: sentido | confiança: alta
+- v85-§9-10 | vocabulário | FR: «le jour de Noël, des Rois, de Pâques, de la Pentecôte, de Saint-Pierre et de saint Paul» | PT: «no dia de Natal, de Reis, de Páscoa, de Pentecostes, de São Pedro e de São Paulo» | «des Rois» → «de Reis»; «Pentecôte» → «Pentecostes» | precedente: grep: «Reis» (v05, v08, v41), «Pentecostes» (v09, v23, v30) | confiança: alta
+- v85-§9-11 | nome próprio | FR: «de saint Joseph, des saints Anges Gardiens, de saint Simon Stock et de sainte Thérèse» | PT: «de São José, dos santos Anjos da Guarda, de São Simão Stock e de Santa Teresa» | «Anges Gardiens» → «Anjos da Guarda»; «Simon Stock» → «Simão Stock» | precedente: NÃO achei precedente para «Simão Stock» | confiança: média
+
+#### §10
+
+- v85-§10-01 | sintaxe | FR: «ainsi que tous les deuxièmes vendredis du mois, en méditant depuis midi jusqu’à trois heures, et cela à son choix, le jour que l’on voudra se confesser et communier» | PT: «assim como todas as segundas sextas-feiras do mês, meditando desde o meio-dia até as três horas, e isso à sua escolha, no dia em que quisermos confessar-nos e comungar» | «l’on voudra» → 1ª plural | precedente: lição do ciclo 7 | confiança: média
+- v85-§10-02 | sintaxe | FR: «le jour de la fête patronale[^13]» | PT: «no dia da festa do padroeiro[^13]» | «fête patronale» → «festa do padroeiro» | precedente: grep: «padroeiro» (v16, v17, v27, v72, v75) | confiança: alta
+- v85-§10-03 | vocabulário | FR: «en disant leur chapelet chez eux, le gagnent pareillement» | PT: «dizendo o seu terço em casa, ganham-na igualmente» | «chapelet» → «terço» | precedente: grep: «terço» (v07, v16, v19, v22, v24) | confiança: alta
+- v85-§10-04 | sintaxe | FR: «si l’on ne peut pas de bouche» | PT: «se não podemos de boca» | «l’on ne peut» → 1ª plural | precedente: lição do ciclo 7 | confiança: média
+- v85-§10-05 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+
+#### §11
+
+- v85-§11-01 | vocabulário | FR: «de 7 ans et de 7 quarantaines» | PT: «de 7 anos e de 7 quarentenas» | «quarantaines» → «quarentenas» | precedente: grep: «quarentenas» (v16) | confiança: alta
+- v85-§11-02 | sintaxe | FR: «Voilà ce que l’on peut vous dire» | PT: «Eis o que podemos dizer-vos» | «l’on peut» → 1ª plural | precedente: lição do ciclo 7 | confiança: média
+- v85-§11-03 | sintaxe | FR: «Quand on nous dit qu’il y a la remise de la troisième partie de nos péchés» | PT: «Quando nos dizem que há a remissão da terça parte dos nossos pecados» | «on nous dit» → 3ª plural; «remise» → «remissão» | precedente: lição do ciclo 7 | confiança: média
+- v85-§11-04 | vocabulário | FR: «les indulgences ne remettent pas les péchés ni mortels ni véniels, elles abrègent seulement la peine qui leur est due, après en avoir reçu le pardon» | PT: «as indulgências não remitem os pecados nem mortais nem veniais, abreviam somente a pena que lhes é devida, depois de recebido o perdão deles» | «remettent» → «remitem»; «après en avoir reçu» → «depois de recebido» (sem «se» indeterminado) | precedente: grep: «remitem» (v71) | confiança: média
+- v85-§11-05 | sintaxe | FR: «un grand nombre ne font pas attention, par défaut de réflexion» | PT: «um grande número não presta atenção, por falta de reflexão» | concordância no singular («um grande número… presta») | precedente: nenhum | confiança: média
+
+#### §12
+
+- v85-§12-01 | tratamento | FR: «Mais que faut-il faire, me direz-vous, pour en recevoir le pardon» | PT: «Mas que é preciso fazer, dir-me-eis, para receber o perdão deles» | «me direz-vous» → «dir-me-eis» | precedente: lição do ciclo 7 | confiança: alta
+- v85-§12-02 | vocabulário | FR: «comme en disant son Confesse à Dieu» | PT: «como dizendo o seu Confesso a Deus» | «Confesse à Dieu» → «Confesso a Deus» | precedente: grep: «Confesso a Deus» (v35, v48) | confiança: alta
+- v85-§12-03 | erro da edição | FR: «un acte contrition, un acte d’amour de Dieu» | PT: «um ato de contrição, um ato de amor de Deus» | falta «de» na edição: acrescentado pelo sentido | precedente: sentido | confiança: média
+- v85-§12-04 | vocabulário | FR: «prendre de l’eau bénite avec dévotion ; faire un jeûne, faire une aumône, dire le Notre Père ; en mangeant du pain bénit» | PT: «tomar água benta com devoção; fazer um jejum, fazer uma esmola, dizer o Pai-Nosso; comendo pão bento» | «Notre Père» → «Pai-Nosso»; «pain bénit» → «pão bento» | precedente: grep: «pão bento» (v35, v73) | confiança: alta
+
+#### §13
+
+- v85-§13-01 | sintaxe | FR: «Voici les indulgences partielles que vous êtes plus à portée de gagner» | PT: «Eis as indulgências parciais que estais mais ao alcance de ganhar» | tradução direta | precedente: nenhum | confiança: média
+- v85-§13-02 | sintaxe | FR: «“ Bénie soit la très sainte et très immaculée Conception de la Bienheureuse Vierge Marie[^14]. ”» | PT: «“Bendita seja a santíssima e imaculadíssima Conceição da Bem-aventurada Virgem Maria[^14].”» | «très sainte et très immaculée» → «santíssima e imaculadíssima» | precedente: nenhum | confiança: média
+- v85-§13-03 | sintaxe | FR: «On gagne sept ans et sept quarantaines d’indulgences toutes les fois que les dimanches et les fêtes on entend avec respect les instructions» | PT: «Ganhamos sete anos e sete quarentenas de indulgências todas as vezes que, nos domingos e nas festas, ouvimos com respeito as instruções» | «on gagne», «on entend» → 1ª plural | precedente: lição do ciclo 7 | confiança: média
+- v85-§13-04 | erro da edição | FR: «-Il y a deux ans d’indulgences toutes les fois que l’on baise» | PT: «– Há dois anos de indulgências todas as vezes que beijamos» | hífen sem espaço da edição normalizado em travessão; «l’on baise» → 1ª plural | precedente: sentido | confiança: média
+- v85-§13-05 | erro da edição | FR: «– II y a aussi des indulgences toutes les fois» | PT: «– Há também indulgências todas as vezes» | «II» lido «Il» | precedente: sentido | confiança: alta
+- v85-§13-06 | vocabulário | FR: «II y a 300 jours d’indulgences en disant les litanies du Saint Nom de Jésus» | PT: «Há 300 dias de indulgências dizendo as ladainhas do santo Nome de Jesus» | «litanies» → «ladainhas»; «Saint Nom» → «santo Nome» | precedente: grep: «ladainhas» (v16, v27) | confiança: alta
+- v85-§13-07 | vocabulário | FR: «Pour les chapelets Brigittains, il y a 100 jours à chaque grain» | PT: «Para os terços Brigitinos, há 100 dias em cada conta» | «chapelets Brigittains» → «terços Brigitinos»; «grain» → «conta» | precedente: NÃO achei precedente para «Brigitinos» | confiança: média
+- v85-§13-08 | sintaxe | FR: «On peut se le donner comme un héritage à la mort.» | PT: «Podemos dá-lo como uma herança na morte.» | «on peut se le donner» → «podemos dá-lo» (sem «se» + oblíquo) | precedente: lição do ciclo 7 | confiança: média
+- v85-§13-09 | sintaxe | FR: «Il gagne les mêmes indulgences que s’il avait été bénit pour lui[^15].» | PT: «Ganha as mesmas indulgências que se tivesse sido benzido para ele[^15].» | tradução direta | precedente: nenhum | confiança: média
+- v85-§13-10 | vocabulário | FR: «Il y a 100 jours en disant le Salve Regina. – Il y a 60 jours d’indulgences toutes les fois que nous disons le Salut Marie.» | PT: «Há 100 dias dizendo a Salve Regina. – Há 60 dias de indulgências todas as vezes que dizemos a Ave-Maria.» | «Salve Regina», «Veni Creator», «Pange lingua» e «Confiteor» ficam em latim; «Salut Marie» → «Ave-Maria» | precedente: nenhum | confiança: alta
+- v85-§13-11 | sintaxe | FR: «en accompagnant le Saint-Sacrement que l’on porte aux malades» | PT: «acompanhando o Santíssimo Sacramento que levam aos doentes» | «que l’on porte» → 3ª plural | precedente: lição do ciclo 7 | confiança: média
+- v85-§13-12 | tratamento | FR: «“ Ange de Dieu qui êtes mon gardien... ”» | PT: «“Anjo de Deus que sois o meu guarda...”» | a oração ao anjo: «vós» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v85-§13-13 | sintaxe | FR: «Si on la dit tous les jours, il y a une indulgence plénière chaque mois.» | PT: «Se a dizemos todos os dias, há uma indulgência plenária cada mês.» | «on» → 1ª plural | precedente: lição do ciclo 7 | confiança: média
+- v85-§13-14 | sintaxe | FR: «“ O bon et très doux Jésus... ” “ Les cendres effacent aussi nos péchés» | PT: «“Ó bom e dulcíssimo Jesus...” “As cinzas apagam também os nossos pecados» | a segunda aspa aberta não se fecha na edição; mantida como a edição dá | precedente: sentido | confiança: média
+- v85-§13-15 | sintaxe | FR: «C’est pour cela que l’on dit le Confiteor avant la sainte Communion» | PT: «É por isso que dizemos o Confiteor antes da santa Comunhão» | «l’on dit» → 1ª plural | precedente: lição do ciclo 7 | confiança: média
+
+#### §14
+
+- v85-§14-01 | sintaxe | FR: «Les pères et mères, maîtres et maîtresses qui mènent les enfants entendre le catéchisme à l’église.» | PT: «Os pais e as mães, patrões e patroas que levam os filhos a ouvir o catecismo na igreja.» | «maîtres et maîtresses» → «patrões e patroas» | precedente: grep: «patrões e patroas» (v16) | confiança: alta
+- v85-§14-02 | erro da edição | FR: «Très Saint-Sacre-ment.» | PT: «Santíssimo Sacramento.» | quebra de linha da edição desfeita | precedente: sentido | confiança: alta
+- v85-§14-03 | sintaxe | FR: «quand on se met à genoux lorsqu’on entend sonner l’élévation de la Messe» | PT: «quando nos pomos de joelhos ao ouvirmos tocar a elevação da Missa» | «on» → 1ª plural | precedente: lição do ciclo 7 | confiança: média
+- v85-§14-04 | erro da edição | FR: «-20 jours toutes les fois que l’on incline la tête» | PT: «– 20 dias todas as vezes que inclinamos a cabeça» | hífen sem espaço da edição normalizado em travessão | precedente: sentido | confiança: média
+
+#### §15
+
+- v85-§15-01 | sintaxe | FR: «Si vous me demandez quelle différence il y a entre les indulgences et l’absolution, je vous dirai qu’il n’y en a point.» | PT: «Se me perguntais que diferença há entre as indulgências e a absolvição, dir-vos-ei que não há nenhuma.» | tradução direta | precedente: nenhum | confiança: alta
+- v85-§15-02 | sintaxe | FR: «de même les indulgences nous exemptent du purgatoire si nous les gagnons dans leur entier[^20].» | PT: «assim as indulgências nos isentam do purgatório se as ganhamos por inteiro[^20].» | o sermão acaba como a edição o deixa (incompleto, como diz a nota 1) | precedente: sentido | confiança: alta
+
+#### Notas
+
+- v85-nota-01 | nota | FR: «Nous terminons l’ouvrage par ce sermon incomplet. Le lecteur pourra comparer ce sermon ave» | PT: «Terminamos a obra com este sermão incompleto. O leitor poderá comparar este sermão com os » | nota do editor, traduzida inteira: «Nous terminons l’ouvrage par ce sermon incomplet…» → «Terminamos a obra com este sermão incompleto…»; os títulos «Sur la Satisfaction, t. Ier» e «Sur les Indulgences, ibid.» → «Sobre a Satisfação, t. I» e «Sobre as Indulgências, ibid.» | precedente: ponto de atenção 5 do ciclo 8; v04, v16 | confiança: média
+- v85-nota-02 | nota | FR: «Il y a cette différence entre les pécheurs et les âmes du purgatoire que les premiers sont» | PT: «Há esta diferença entre os pecadores e as almas do purgatório: os primeiros são inimigos d» | nota do editor, traduzida inteira: a diferença entre os pecadores e as almas do purgatório | precedente: ponto de atenção 6 do ciclo 8 | confiança: média
+- v85-nota-03 | nota | FR: «Suivant le nombre de confréries dont vous êtes membre.» | PT: «Conforme o número de confrarias de que sois membro.» | nota que explica a conta do texto: «Suivant le nombre de confréries dont vous êtes membre.» → «Conforme o número de confrarias de que sois membro.» | precedente: ponto de atenção 6 do ciclo 8 | confiança: média
+- v85-nota-04 | nota | FR: «Voir le Traité des Indulgences de M. l’Abbé Collomb.» | PT: «Ver o Traité des Indulgences do padre Collomb.» | «Voir le Traité des Indulgences de M. l’Abbé Collomb.» → «Ver o Traité des Indulgences do padre Collomb.»; o título da obra fica em francês, como a edição; «M. l’Abbé Collomb» → «padre Collomb» | precedente: lição do ciclo 7 (Ribadeneira/títulos); ponto de atenção 5 do ciclo 8 | confiança: média
+- v85-nota-05 | nota | FR: «C’est-à-dire changer de place.» | PT: «Isto é, mudar de lugar.» | nota que explica «remuer les pieds» do texto: «C’est-à-dire changer de place.» → «Isto é, mudar de lugar.» | precedente: ponto de atenção 6 do ciclo 8 | confiança: média
+- v85-nota-06 | nota | FR: «M. Collomb dit que l’interruption ne doit pas être notable.» | PT: «O padre Collomb diz que a interrupção não deve ser notável.» | «M. Collomb» → «o padre Collomb» | precedente: ponto de atenção 5 do ciclo 8 | confiança: média
+- v85-nota-07 | nota | FR: «Pour plus de détails, voir M. Collomb.» | PT: «Para mais pormenores, ver o padre Collomb.» | «voir M. Collomb» → «ver o padre Collomb» | precedente: ponto de atenção 5 do ciclo 8 | confiança: média
+- v85-nota-08 | nota | FR: «Nous ne pouvons être assurés que par une révélation particulière, d’avoir pleinement gagné» | PT: «Só por uma revelação particular podemos ter certeza de ter ganho plenamente uma indulgênci» | nota do editor, traduzida inteira; «ne… que» → «só» | precedente: lição 4 do ciclo 8 | confiança: média
+- v85-nota-09 | nota | FR: «Pour les confrères du Saint-Sacrement.» | PT: «Para os confrades do Santíssimo Sacramento.» | nota que explica «Saint-Sacrement» do texto: «Pour les confrères du Saint-Sacrement.» → «Para os confrades do Santíssimo Sacramento.» | precedente: ponto de atenção 6 do ciclo 8 | confiança: média
+- v85-nota-10 | nota | FR: «Une fois le mois.» | PT: «Uma vez por mês.» | nota que explica a indicação do texto: «Une fois le mois.» → «Uma vez por mês.» | precedente: ponto de atenção 6 do ciclo 8 | confiança: média
+- v85-nota-11 | nota | FR: «Il s’agit ici du Scapulaire du Mont-Carmel.» | PT: «Trata-se aqui do Escapulário do Monte Carmelo.» | nota que explica «Scapulaire» do texto: «Il s’agit ici du Scapulaire du Mont-Carmel.» → «Trata-se aqui do Escapulário do Monte Carmelo.» | precedente: ponto de atenção 6 do ciclo 8 | confiança: média
+- v85-nota-12 | nota | FR: «Il y a 200 jours chaque fois, et indulgence plénière une fois le mois.» | PT: «Há 200 dias cada vez, e indulgência plenária uma vez por mês.» | nota que completa a indicação do texto: «Il y a 200 jours chaque fois, et indulgence plénière une fois le mois.» → «Há 200 dias cada vez, e indulgência plenária uma vez por mês.» | precedente: ponto de atenção 6 do ciclo 8 | confiança: média
+- v85-nota-13 | nota | FR: «Nous ne savons pas qu’une telle indulgence ait jamais été concédée.» | PT: «Não sabemos que tal indulgência tenha jamais sido concedida.» | nota do editor: «Nous ne savons pas qu’une telle indulgence ait jamais été concédée.» → «Não sabemos que tal indulgência tenha jamais sido concedida.» | precedente: ponto de atenção 6 do ciclo 8 | confiança: média
+- v85-nota-14 | nota | FR: «“ Léon XIII a quelque peu changé la formule de cette invocation, et y a attaché une indulg» | PT: «“Leão XIII mudou um pouco a fórmula desta invocação, e a ela anexou uma indulgência de 300» | nota do editor: citação de M. Collomb traduzida; a assinatura «M. Collomb.» → «Padre Collomb.»; o espaço antes de «M. Collomb.» da edição normalizado | precedente: ponto de atenção 5 do ciclo 8 | confiança: média
+- v85-nota-15 | nota | FR: «Cela est contraire à la doctrine généralement reçue sur la transmission des objets indulge» | PT: «Isto é contrário à doutrina geralmente recebida sobre a transmissão dos objetos indulgenci» | nota do editor, traduzida inteira: «objets indulgenciés» → «objetos indulgenciados» | precedente: ponto de atenção 6 do ciclo 8 | confiança: média
+- v85-nota-16 | nota | FR: «Nous ne savons point si cette indulgence est authentique.» | PT: «Não sabemos se essa indulgência é autêntica.» | nota do editor: «Nous ne savons point si cette indulgence est authentique.» → «Não sabemos se essa indulgência é autêntica.» | precedente: ponto de atenção 6 do ciclo 8 | confiança: média
+- v85-nota-17 | nota | FR: «On gagne 300 jours, si l’on y ajoute le verset et l’oraison du Saint-Sacrement. M. Collomb» | PT: «Ganhamos 300 dias se lhe juntarmos o versículo e a oração do Santíssimo Sacramento. Padre » | nota do editor; a assinatura «M. Collomb.» → «Padre Collomb.»; «On gagne» → «Ganhamos» | precedente: lição do ciclo 7 | confiança: média
+- v85-nota-18 | nota | FR: «Après la communion.» | PT: «Depois da comunhão.» | nota que explica a indicação do texto: «Après la communion.» → «Depois da comunhão.» | precedente: ponto de atenção 6 do ciclo 8 | confiança: média
+- v85-nota-19 | nota | FR: «Un an chaque fois, et deux ans si l’on entre dans l’église. M. Collomb.» | PT: «Um ano cada vez, e dois anos se entramos na igreja. Padre Collomb.» | nota do editor; a assinatura «M. Collomb.» → «Padre Collomb.»; «si l’on entre» → «se entramos» | precedente: lição do ciclo 7 | confiança: média
+- v85-nota-20 | nota | FR: «Il y a cette différence entre les indulgences et l’absolution, qu’elle remet la coulpe des» | PT: «Há esta diferença entre as indulgências e a absolvição, que ela remete a culpa dos pecados» | nota do editor, traduzida inteira; a citação do Santo em aspas, com o «;» da edição, sem o espaço antes (6.4); «coulpe» → «culpa»; «Souverains Pontifes» → «Sumos Pontífices»; os dois espaços da edição antes de «plus haut» viram um | precedente: grep: «Sumos Pontífices» (v70, v73) | confiança: média
+
+### C. Segunda leitura
+
+Reli os 15 parágrafos e as 20 notas ao lado do francês, frase por frase, depois de escrito o rascunho. Mudanças feitas na segunda leitura (cada «antes» é o texto do rascunho antes da mudança, e consta da especificação):
+
+- (nenhuma além das registradas no log)
+
+Frases conferidas e verificação de omissões, por parágrafo (contagem da ferramenta, francês / português; a diferença é explicada em D):
+
+- §1: 6 frases no francês, 6 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §2: 7 frases no francês, 7 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §3: 11 frases no francês, 11 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §4: 7 frases no francês, 8 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §5: 5 frases no francês, 5 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §6: 5 frases no francês, 5 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §7: 8 frases no francês, 8 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §8: 11 frases no francês, 11 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §9: 11 frases no francês, 10 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §10: 5 frases no francês, 5 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §11: 6 frases no francês, 6 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §12: 3 frases no francês, 3 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §13: 22 frases no francês, 22 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §14: 6 frases no francês, 6 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §15: 2 frases no francês, 2 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+
+### D. Medida e avisos
+
+Saída de `medir-rascunho v85`:
+
+```
+== v85: 15 parágrafos; erros 0; avisos 2
+AVISO paragrafo 15: razao — palavras 47 no francês, 39 na tradução (razão 0.83)
+AVISO nota 4 1893: francês — palavras francesas na tradução: des
+```
+
+Cada aviso está examinado em `exames` da especificação (contagem frase por frase, com as interjeições juntadas e os «M.F.» seguidos de espaço); nenhuma frase foi omitida nem acrescentada. Não há aviso de fórmula.
+
+### E. Precedentes conferidos
+
+Greps feitos em `portugues/` e em `oficina/rascunhos/`:
+
+- «Santíssimo Sacramento» (v16, v27, v29, v35, v36, v39), «Pai-Nossos e Ave-Marias» (v16, v73), «Via-Sacra» (v16, v66, v73), «Escapulário» (v16, v67, v69), «ladainhas» (v16, v27), «quarentenas» (v16), «Santos Lugares» (v73), «plenária» (v16, v20, v73), «remitem» (v71), «Sumos Pontífices» (v70, v73), «padroeiro» (v16, v17, v27, v72, v75), «terço» (v07, v16, v19, v22, v24), «pão bento» (v35, v73), «Santa Ana» (v65, v76), «Belém» (v05, v06, v08, v61, v69), «Nazaré» (v05, v06, v65, v78), «pesaroso» (v10, v12, v16, v22, v28), «patrões e patroas» (v16), «Confesso a Deus» (v35, v48), «Pentecostes» (v09, v23, v30), «Ângelus» (v26, v44, v50, v64, v68), «São João Batista» (v05, v12, v26), «Santa Virgem», «Santo Padre».
+- NÃO achei precedente para: «Tabor», «Leão XIII», «Simão Stock», «Brigitinos», «Glória» (oração), «1.º» (ordinal), «Salve Regina».
+
+### F. Rascunho da entrada do diário oficial
+
+**v85 — Sermão sobre as Indulgências (tomo 4, ordem 22).** Sermão inédito da edição de 1893, que não está na de 1883: o francês foi conferido só com a transcrição (decisão V1). Tradução do francês, sem epígrafe, em 15 parágrafos e 20 notas (todas de 1893). O sermão é incompleto, como diz a nota 1, e acaba como a edição o deixa.
+
+**Cabeçalho e epígrafe.** Duas linhas, como a edição: «SERMÃO» e «SOBRE AS INDULGÊNCIAS[^1]», com a chamada da nota 1 na mesma linha. Não há epígrafe.
+
+**Tratamento.** Todo o sermão é do pregador ao auditório, em «vós» (o auditório) e em 1ª pessoa do plural; não há «mon ami», «mon enfant» nem outra apóstrofe a um só ouvinte, e não há relato nem personagens falando. A oração «Ange de Dieu qui êtes mon gardien» fica em «vós», como a oração ao anjo.
+
+**Parênteses de 1883.** Nenhum.
+
+**O que ficou como a edição dá.** O fragmento do §8 («Pour cela, tenant cette croix à la main…»); a dupla negação do §5; o anacoluto do §3; as aspas que se abrem e não se fecham no §13 («Les cendres effacent…»); as indicações em algarismos; as orações em latim («Salve Regina», «Veni Creator», «Pange lingua», «Confiteor»); «Traité des Indulgences» (título da obra) na nota 4.
+
+**Erros da edição lidos pelo sentido.** «II» lido «Il» (§5, §13); «il y aussi» lido «il y a aussi» (§9); «un acte contrition» (§12), com «de» acrescentado; «II.-» sem espaço (§4); o hífen sem espaço antes de «Il y a» e de «20 jours» (§13, §14); as quebras de linha com hífen («liberti-nage», «Sacre-ment»); «Ah ! que l’homme est heureux s’il avait» (§3), lido «seria feliz se tivesse».
+
+**Pontuação.** Vírgulas entre sujeito e verbo e antes de «que» retiradas (INSTRUCOES 6.4). Sem espaço antes de «! ? ; :». O «se» indeterminado só sem pronome oblíquo e sem «se» dobrado (1ª plural ou 3ª plural). O «só» vai antes do artigo.
+
+**Vocabulário.** «M.F.» → «meus irmãos»; «Saint-Père» → «Santo Padre»; «Chemin de la Croix» → «Via-Sacra»; «Pater» e «Ave» → «Pai-Nosso» e «Ave-Maria»; «Notre Père» → «Pai-Nosso»; «Salut Marie» → «Ave-Maria»; «Saint-Sacrement» → «Santíssimo Sacramento»; «quarantaines» → «quarentenas»; «fâché» → «pesaroso»; «chapelet» → «terço»; «maîtres et maîtresses» → «patrões e patroas».
+
+**Notas.** Todas as 20 notas são do editor e de 1893. As notas 1, 2, 8, 13, 15, 16 e 20 vão traduzidas inteiras; as notas 3, 5, 9, 10, 11, 12 e 18 explicam palavras ou indicações do texto e vão traduzidas; as notas 4, 6, 7, 14, 17 e 19 trazem o padre Collomb (a referência «M. Collomb» → «o padre Collomb»; a assinatura «M. Collomb.» → «Padre Collomb.»; o título «Traité des Indulgences» fica em francês).
+
+**Segunda leitura e avisos.** Cada parágrafo conferido ao lado do francês. Os dois avisos (razão de palavras do §15 e a palavra francesa «des» da nota 4) têm exame escrito.
+
+### G. Perguntas ao revisor
+
+- v85-G-01 | Cabeçalho: a chamada da nota 1 fica na mesma linha de «SOBRE AS INDULGÊNCIAS[^1]», como a edição. Alternativa: pôr a chamada no começo do primeiro parágrafo.
+- v85-G-02 | §1: «l’on imposait» → «impunham» (3ª plural, sem «se» indeterminado). Alternativa: «impunham-se».
+- v85-G-03 | §2: «vingt et trente ans» → «vinte e trinta anos», como a edição. Alternativa: «vinte ou trinta anos».
+- v85-G-04 | §3: «Le voici : elles sont composées…» → «Aqui está: são compostas…». Alternativa: «Ei-lo».
+- v85-G-05 | §3: «Vous voyez donc cela, que tout ce que…» → «Vedes, pois, isto: que tudo o que…». Alternativa: «Vedes, pois, que tudo o que…».
+- v85-G-06 | §3: o anacoluto «de sorte que, malgré tout ce que nous pourrions y prendre…, ne sera jamais dans le pouvoir de l’épuiser» mantido. Alternativa: dar sujeito à oração.
+- v85-G-07 | §3: «Ah ! que l’homme est heureux s’il avait le bonheur» (presente + imperfeito na edição) → «Ah! como o homem seria feliz se tivesse a felicidade». Alternativa: «é feliz se tem».
+- v85-G-08 | §4: «II.-» sem espaço na edição → «II. –». Alternativa: manter «II.-».
+- v85-G-09 | §5: a dupla negação «qu’il n’y ait pas plus de huit jours qu’on ne se soit pas confessé» mantida («que não haja mais de oito dias que não nos tenhamos confessado»). Alternativa: lida como «que não haja mais de oito dias que nos tenhamos confessado».
+- v85-G-10 | §5: «II» lido «Il». Alternativa: manter «II».
+- v85-G-11 | §6: «fâchés» → «pesarosos» (v10, v12, v16). Alternativa: «aborrecidos».
+- v85-G-12 | §7: «vous pouvez autant gagner d’indulgences que vous êtes de confréries[^3]» → «tantas indulgências quantas as confrarias de que sois[^3]», com a nota 3. Alternativa: «quantas sois de confrarias».
+- v85-G-13 | §7: «1°» → «1.º» (ordinal brasileiro), sem precedente em `portugues/`. Alternativa: manter «1°».
+- v85-G-14 | §7: «robe blanche» → «veste branca». Alternativa: «túnica branca».
+- v85-G-15 | §7: «Thabor» → «Tabor» (sem precedente). Alternativa: «Thabor».
+- v85-G-16 | §8: o fragmento «Pour cela, tenant cette croix…» mantido sem verbo principal, como a edição. Alternativa: completar a frase.
+- v85-G-17 | §8: «liberti-nage» → «libertinagem», feminino («da libertinagem»). Alternativa: «do libertinagem» (masculino, como o francês «du libertinage»).
+- v85-G-18 | §8: «Pater, Ave, et Gloria» → «Pai-Nossos, Ave-Marias e Glórias». Alternativa: «Pater, Ave e Gloria» em latim.
+- v85-G-19 | §9: «il y aussi» lido «il y a aussi» → «há também». Alternativa: manter o erro.
+- v85-G-20 | §9: «saint Simon Stock» → «São Simão Stock» (sem precedente). Alternativa: «São Simon Stock».
+- v85-G-21 | §11: «remettent» → «remitem» (v71). Alternativa: «perdoam».
+- v85-G-22 | §11: «après en avoir reçu le pardon» → «depois de recebido o perdão deles». Alternativa: «depois de terem recebido o perdão deles».
+- v85-G-23 | §12: «un acte contrition» lido «un acte de contrition». Alternativa: manter sem «de».
+- v85-G-24 | §13: «chapelets Brigittains» → «terços Brigitinos» (sem precedente). Alternativa: «terços de Santa Brígida».
+- v85-G-25 | §13: «On peut se le donner comme un héritage à la mort» → «Podemos dá-lo como uma herança na morte». Alternativa: «Pode-se dá-lo».
+- v85-G-26 | §13: a segunda aspa aberta em «“ Les cendres effacent…» não se fecha na edição; mantida. Alternativa: fechar a aspa no fim do parágrafo.
+- v85-G-27 | §14: «maîtres et maîtresses» → «patrões e patroas» (v16). Alternativa: «senhores e senhoras».
+- v85-G-28 | §15: o sermão acaba em «dans leur entier[^20].», como a edição o deixa (a nota 1 diz que é incompleto). Alternativa: nenhuma.
+- v85-G-29 | Nota 4: «Voir le Traité des Indulgences de M. l’Abbé Collomb.» → «Ver o Traité des Indulgences do padre Collomb.» (título da obra em francês; «M. l’Abbé» → «padre»). Alternativa: «Ver o Tratado das Indulgências».
+- v85-G-30 | Notas 14, 17 e 19: a assinatura «M. Collomb.» → «Padre Collomb.». Alternativa: «M. Collomb.».
+- v85-G-31 | Nota 20: a citação do Santo em aspas, «; ”» da edição, fica sem o espaço antes do «;». Alternativa: manter o espaço.
+- v85-G-32 | As referências bíblicas das notas e da epígrafe não foram conferidas contra um texto bíblico.
+
+### H. Entrega
+
+- Medida: v85: 15 parágrafos; erros 0; avisos 2; os avisos de frases estão examinados na especificação; sem aviso de fórmula.
+- Especificação: v85: especificação com 0 problema(s).
+- Diário: v85: diário com 0 citação(ões) que não estão nos textos.
+- Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 780 # fail 0.
+- Commit: o hash está na tabela do «Fecho do lote v49 a v58», no fim do diário.
+- Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
+- Lote v49 a v58: este sermão está entregue; os seguintes seguem sem interrupção.
+- Entregue para revisão.
