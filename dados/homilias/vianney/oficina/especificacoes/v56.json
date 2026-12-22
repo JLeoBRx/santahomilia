@@ -1,0 +1,148 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "epigrafe",
+   "frances": "Mais parce que tu es tiède, et que tu n’es ni froid, ni chaud, je vais te vomir de ma bouche.",
+   "traducao": "Mas porque és morno, e não és nem frio, nem quente, vou vomitar-te da minha boca.",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "cabecalho",
+   "frances": "Sur la Tiédeur",
+   "traducao": "Sobre a Tibieza",
+   "nota": "«tibieza»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "il s’y opposait au contraire fortement",
+   "traducao": "opunha-se-lhe ao contrário fortemente",
+   "nota": "ênclise"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "si vous êtes assez malheureux que d’être du nombre (des tièdes)",
+   "traducao": "se sois tão infelizes a ponto de estar no número (dos mornos)",
+   "nota": "«a ponto de»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "Assurément, mon ami, ils ne le seront pas tous",
+   "traducao": "Certamente, meu amigo, não o serão todos",
+   "nota": "«meu amigo»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "ils savent bien de qui je parle (en ce moment)……",
+   "traducao": "bem sabem de quem falo (neste momento)……",
+   "nota": "pontos"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "Je vais vous la montrer d’une manière si claire",
+   "traducao": "Vou mostrar-vo-la de maneira tão clara",
+   "nota": "«vo-la»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Dites-moi, oseriez vous penser que cette fille",
+   "traducao": "Dizei-me, ousaríeis pensar que essa moça",
+   "nota": "sem hífen"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Est-ce bien là ce maître ou ce père de famille",
+   "traducao": "É bem esse o patrão ou o pai de família",
+   "nota": "«patrão»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "des personnes qui sont sages",
+   "traducao": "pelas pessoas que são ajuizadas",
+   "nota": "«ajuizadas»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Il a passé[^1] telles et telles qui en ont bien autant commis que nous",
+   "traducao": "Ele passou[^1] tais e tais que cometeram bem outro tanto do que nós",
+   "nota": "nota 1"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Je ne vois les heures[^2] d’être établie pour ne plus courir",
+   "traducao": "Não vejo as horas[^2] de estar estabelecida para não correr mais",
+   "nota": "nota 2"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Mon père, disent-elles au prêtre, je viens me confesser à vous",
+   "traducao": "Meu padre, dizem elas ao sacerdote, venho confessar-me ao senhor",
+   "nota": "«o senhor»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "il voudrait que nous fussions des saints",
+   "traducao": "quereria que fôssemos santas",
+   "nota": "feminino"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Va, infâme Judas, va à là Table sainte ; va donner la mort à ton Dieu",
+   "traducao": "Vai, infame Judas, vai à santa Mesa; vai dar a morte ao teu Deus",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "vous verrez-auquel des deux vous ressemblez",
+   "traducao": "vereis a qual dos dois vos assemelhais",
+   "nota": "hífen"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "Il fera bien tous les malins sa prière",
+   "traducao": "Fará bem todas as manhãs a sua oração",
+   "nota": "«malins»"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "dire son benedicite et ses grâces",
+   "traducao": "dizer o seu Benedicite e as suas graças",
+   "nota": "«Benedicite»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "il apportera des seillons",
+   "traducao": "trará baldes",
+   "nota": "«seillons»"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "on collationne abondamment",
+   "traducao": "se faz uma colação abundante",
+   "nota": "«colação»"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "Vous ne voulez pas être une sainte, (dites-vous)",
+   "traducao": "Não queres ser santa, (dizes)",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 23",
+   "frances": "transportez vous de temps en temps",
+   "traducao": "transportai-vos de tempos em tempos",
+   "nota": "hífen"
+  },
+  {
+   "bloco": "nota 3 1893",
+   "frances": "Desideria occidunt pigrum ; noluerunt enim",
+   "traducao": "Desideria occidunt pigrum; noluerunt enim",
+   "nota": "espaço antes de «;»"
+  }
+ ],
+ "exames": {
+  "paragrafo 2: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 22 e o português 20. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 6: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 43 e o português 41. A diferença de 2 vem de: «Hélas !» (1), «Eh bien !» (1) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 16: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 6 e o português 4. A diferença de 2 vem de: «Hélas !» (1), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+ }
+}
