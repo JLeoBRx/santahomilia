@@ -1,0 +1,628 @@
+{
+ "_leia": "Conferência da tradução de um sermão (Etapa 2): a segunda leitura com o francês, as mudanças que ela fez, as dúvidas de tradução e o exame de cada aviso da verificação automática (traducao.py). Os hashes amarram o registro aos dois textos: se um mudar, a conferência tem de ser refeita.",
+ "sermao": "v52",
+ "tarefa": "2-14",
+ "data": "2026-12-22",
+ "original": "frances/v52.txt",
+ "traducao": "portugues/v52.txt",
+ "sha256_original": "6fe23935546ee39c1599b60366d9e3879ada00e88c4646e22cccd67140e56d85",
+ "sha256_traducao": "17af99183eed17ae940008850d256b5c52fe696797df428c748799cda62df046",
+ "como": "Tradução e segunda leitura do projeto (inteligência artificial), parágrafo a parágrafo, ao lado do francês; verificação automática com traducao.py. Não substitui revisão humana independente.",
+ "paragrafos_conferidos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19
+ ],
+ "notas_conferidas": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38
+ ],
+ "mudancas_na_segunda_leitura": [
+  {
+   "bloco": "paragrafo 1",
+   "antes": "Eu vos dou graças, ó meu Deus, de que não sou",
+   "depois": "Eu vos dou graças, ó meu Deus, porque não sou",
+   "motivo": "R-v52-01 (revisor): «de ce que je ne suis point»: a causa do agradecimento, como na leitura de Lc 18,11"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "antes": "não entrareis no céu mais do que sem o batismo",
+   "depois": "não entrareis no céu, como não entraríeis sem o batismo",
+   "motivo": "R-v52-02 (revisor): «vous n’entrerez pas plus dans le ciel, que sans le baptême»: a comparação, decalcada, deixava a frase ambígua"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "não podemos nos salvar sem a humildade mais do que sem o batismo",
+   "depois": "não podemos salvar-nos sem a humildade, como não o podemos sem o batismo",
+   "motivo": "R-v52-03 (revisor): como R-v52-02"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "e ides ver a que redunda essa humildade",
+   "depois": "e ides ver em que redunda essa humildade",
+   "motivo": "R-v52-04 (revisor): «à quoi aboutit»: «redundar em»"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "enquanto se os lisonjeia, se os louva, ou ao menos, se parece estimá-los",
+   "depois": "enquanto os lisonjeiam, os louvam, ou ao menos parecem estimá-los",
+   "motivo": "R-v52-05 (revisor): o «se» indeterminado com pronome oblíquo não se usa: terceira do plural (R-v41-09)"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "pensando que se os trata indignamente",
+   "depois": "pensando que os tratam indignamente",
+   "motivo": "R-v52-06 (revisor): como R-v52-05"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "Não digais nada de vós, contentai-vos em pensar que sois um miserável, que é preciso toda a caridade de um Deus para vos suportar sobre a terra.",
+   "depois": "Não digas nada de ti, contenta-te em pensar que és um miserável, que é preciso toda a caridade de um Deus para te suportar sobre a terra.",
+   "motivo": "R-v52-07 (revisor): lição 5 do ciclo 4: o predicado no singular («un misérable») é marca de singular; a frase vai em «tu» (R-L3-01)"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "“Sabeis bem que há um Deus?”",
+   "depois": "“Sabes bem que há um Deus?”",
+   "motivo": "R-v52-08 (revisor): G-04 e 6.2: o santo a uma só pessoa dentro de um relato fala em «tu» desde o começo; não há «vós» entre personagens (R-L3-01)"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "“Se conheceis todas essas coisas, como, perdendo tantas almas, vos expúnheis, pois, a ali arder?”",
+   "depois": "“Se conheces todas essas coisas, como, perdendo tantas almas, te expunhas, pois, a ali arder?”",
+   "motivo": "R-v52-09 (revisor): como R-v52-08"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "tudo os recebemos da mão liberal",
+   "depois": "todos os recebemos da mão liberal",
+   "motivo": "R-v52-10 (revisor): «nous les tenons tous»: concorda com «dons» e «talentos»"
+  }
+ ],
+ "duvidas_de_traducao": [
+  {
+   "bloco": "paragrafo 1",
+   "frances": "pouvait-il nous montrer d’une manière plus claire et plus évidente, la nécessité de nous humilier",
+   "traducao": "não podia mostrar-nos de maneira mais clara e mais evidente a necessidade de nos humilhar",
+   "nota": "pergunta retórica com ponto"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Le pharisien se tenant debout parlait ainsi à Dieu : “ Je vous rends grâce",
+   "traducao": "O fariseu, de pé, falava assim a Deus: “Eu vos dou graças",
+   "nota": "aspas aninhadas"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "son humilité fut causé qu’elle conçut",
+   "traducao": "a sua humildade foi a causa de que concebesse",
+   "nota": "«causé»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "D’où vient qu’ordinairement les enfants sont aimés, sinon parce qu’ils sont simples et qu’ils sont humbles.",
+   "traducao": "Donde vem que ordinariamente as crianças são amadas, senão porque são simples e porque são humildes.",
+   "nota": "pergunta com ponto"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "à quelques bûches de paille que vous aurez plantées",
+   "traducao": "a algumas achas de palha que tiverdes plantado",
+   "nota": "«bûches de paille»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Si vous n’avez pas l’humilité, dites que vous n’avez rien, qu’à la première tentation vous serez renversé.",
+   "traducao": "Se não tendes a humildade, dizei que nada tendes, que à primeira tentação sereis derrubados.",
+   "nota": "plural"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "je n’ose même respirer là où vous êtes",
+   "traducao": "nem ouso respirar onde o senhor está",
+   "nota": "«o senhor»"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "Eh ! mon fils, vous me disiez tout à l’heure que vous aviez fait tous les crimes imaginables",
+   "traducao": "Eh! meu filho, dizias há pouco que tinhas cometido todos os crimes imagináveis",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "ceci est une fausse humilité, qu’on appelle une humilité à crochet",
+   "traducao": "isto é uma falsa humildade, que se chama uma humildade de anzol",
+   "nota": "«à crochet»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Quand même nous serions accusés à fort",
+   "traducao": "Mesmo que fôssemos acusados injustamente",
+   "nota": "«à fort»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "frère Marin[^23] .....Hélas ! qui de nous",
+   "traducao": "irmão Marino[^23] .....Ai, quem de nós",
+   "nota": "pontos"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "par vos pêchés, d’être maintenant parmi les réprouvés",
+   "traducao": "pelos vossos pecados, estar agora entre os réprobos",
+   "nota": "«pêchés»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "Le supérieur voyant (saint Jean Climaque), lui dit : Eh bien ! mon Père, avez-vous vu nos soldats ? ”",
+   "traducao": "O superior, vendo (São João Clímaco), lhe disse: Pois bem, meu Padre, o senhor viu os nossos soldados?”",
+   "nota": "aspas"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "Savez-vous bien qu’il y a un Dieu ?",
+   "traducao": "Sabes bem que há um Deus?",
+   "nota": "«vós» até «criminelle» [«traducao» acertada por R-v52-08]"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "Mon père, lui dit-elle, donnez-moi telle pénitence que vous voudrez",
+   "traducao": "Meu pai, disse-lhe ela, dê-me a penitência que quiser",
+   "nota": "«o senhor»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "Étant si criminelle que vous (l’êtes), vous ne méritez pas de prononcer le nom du bon Dieu",
+   "traducao": "Sendo tão criminosa como (és), não mereces pronunciar o nome do bom Deus",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "Pouvons-nous ignorer que tout créés que nous sommes",
+   "traducao": "Não podemos ignorar que, embora criados",
+   "nota": "pergunta positiva"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "Qu’est-ce donc que l’homme pour se vanter de sa naissance et de ses autres avantages ? ” Hélas ! nous dit le saint homme Job",
+   "traducao": "Que é, pois, o homem para vangloriar-se do seu nascimento e das suas outras vantagens?” Ai, nos diz o santo homem Jó",
+   "nota": "aspas"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "Si le bon Dieu est si bon que (de nous le donner)",
+   "traducao": "Se o bom Deus é tão bom a ponto de (no-la dar)",
+   "nota": "parêntese"
+  },
+  {
+   "bloco": "nota 15 1893",
+   "frances": "Cogitas magnam fabricam construere celsitudinis ?",
+   "traducao": "Cogitas magnam fabricam construere celsitudinis?",
+   "nota": "espaço antes de «?»"
+  },
+  {
+   "bloco": "nota 21 1893",
+   "frances": "THREN. III, 30. (LIVRES DES LAMENTATIONS)",
+   "traducao": "Lm 3,30. (LIVRO DAS LAMENTAÇÕES)",
+   "nota": "abreviatura"
+  },
+  {
+   "bloco": "nota 18 1893",
+   "frances": "Vie des Père du désert. T. II, p.358.",
+   "traducao": "Vie des Père du désert. T. II, p.358.",
+   "nota": "título sem «s»"
+  },
+  {
+   "bloco": "nota 28 1883",
+   "frances": "(Note du Vénér.)",
+   "traducao": "(Nota do Vener.)",
+   "nota": "abreviatura"
+  },
+  {
+   "bloco": "nota 1 1893",
+   "frances": "Serm. CXV, cap.2 in illud Lucæ..",
+   "traducao": "Serm. CXV, cap.2 in illud Lucæ..",
+   "nota": "latim"
+  }
+ ],
+ "avisos_examinados": {
+  "nota 11 1893: francês": {
+   "aviso": "palavras francesas na tradução: est",
+   "exame": "A palavra «est» é do título latino «Hom. 1a super Missus est, 5.», que fica letra por letra."
+  },
+  "nota 14 1893: francês": {
+   "aviso": "palavras francesas na tradução: des",
+   "exame": "A palavra «des» é do título «Vie des Pères du désert», que fica em francês (lições do ciclo 4, item 6)."
+  },
+  "nota 16 1893: francês": {
+   "aviso": "palavras francesas na tradução: des",
+   "exame": "A palavra «des» é do título «Vie des Pères du désert», que fica em francês (lições do ciclo 4, item 6)."
+  },
+  "nota 18 1893: francês": {
+   "aviso": "palavras francesas na tradução: des",
+   "exame": "A palavra «des» é do título «Vie des Père du désert», que fica em francês, com o «s» de «Pères» que falta à edição (lições do ciclo 4, item 6)."
+  },
+  "nota 35 1893: francês": {
+   "aviso": "palavras francesas na tradução: des",
+   "exame": "A palavra «des» é do título «Vie des Pères du désert», que fica em francês (lições do ciclo 4, item 6)."
+  },
+  "nota 8 1893: francês": {
+   "aviso": "palavras francesas na tradução: est",
+   "exame": "A palavra «est» é do latim «Initium omnis peccati est superbia.», que fica letra por letra."
+  },
+  "paragrafo 13: frases": {
+   "aviso": "frases 37 no francês, 35 na tradução",
+   "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 37 e o português 35. A diferença de 2 vem de: «Hélas !» (1), «Eh bien !» (1) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  },
+  "paragrafo 6: frases": {
+   "aviso": "frases 14 no francês, 12 na tradução",
+   "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 14 e o português 12. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  },
+  "paragrafo 8: francês": {
+   "aviso": "palavras francesas na tradução: des",
+   "exame": "A palavra «des» é do título «Vie des Pères», que fica em francês como a edição o imprime (lições do ciclo 4, item 6)."
+  },
+  "paragrafo 9: frases": {
+   "aviso": "frases 6 no francês, 4 na tradução",
+   "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 6 e o português 4. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  }
+ },
+ "medidas": [
+  {
+   "bloco": "paragrafo 1",
+   "palavras": [
+    475,
+    474
+   ],
+   "razao": 1.0,
+   "frases": [
+    17,
+    17
+   ],
+   "mf_irmaos": [
+    5,
+    5
+   ]
+  },
+  {
+   "bloco": "paragrafo 2",
+   "palavras": [
+    248,
+    244
+   ],
+   "razao": 0.98,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 3",
+   "palavras": [
+    365,
+    352
+   ],
+   "razao": 0.96,
+   "frases": [
+    15,
+    15
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 4",
+   "palavras": [
+    94,
+    98
+   ],
+   "razao": 1.04,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 5",
+   "palavras": [
+    387,
+    352
+   ],
+   "razao": 0.91,
+   "frases": [
+    18,
+    17
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 6",
+   "palavras": [
+    287,
+    270
+   ],
+   "razao": 0.94,
+   "frases": [
+    14,
+    12
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 7",
+   "palavras": [
+    218,
+    198
+   ],
+   "razao": 0.91,
+   "frases": [
+    10,
+    10
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 8",
+   "palavras": [
+    289,
+    262
+   ],
+   "razao": 0.91,
+   "frases": [
+    12,
+    12
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 9",
+   "palavras": [
+    120,
+    107
+   ],
+   "razao": 0.89,
+   "frases": [
+    6,
+    4
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 10",
+   "palavras": [
+    583,
+    539
+   ],
+   "razao": 0.92,
+   "frases": [
+    13,
+    12
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 11",
+   "palavras": [
+    185,
+    179
+   ],
+   "razao": 0.97,
+   "frases": [
+    7,
+    7
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 12",
+   "palavras": [
+    225,
+    199
+   ],
+   "razao": 0.88,
+   "frases": [
+    10,
+    9
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 13",
+   "palavras": [
+    633,
+    601
+   ],
+   "razao": 0.95,
+   "frases": [
+    37,
+    35
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 14",
+   "palavras": [
+    394,
+    377
+   ],
+   "razao": 0.96,
+   "frases": [
+    19,
+    19
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 15",
+   "palavras": [
+    72,
+    72
+   ],
+   "razao": 1.0,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 16",
+   "palavras": [
+    287,
+    270
+   ],
+   "razao": 0.94,
+   "frases": [
+    12,
+    11
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 17",
+   "palavras": [
+    109,
+    100
+   ],
+   "razao": 0.92,
+   "frases": [
+    4,
+    4
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 18",
+   "palavras": [
+    94,
+    84
+   ],
+   "razao": 0.89,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 19",
+   "palavras": [
+    157,
+    160
+   ],
+   "razao": 1.02,
+   "frases": [
+    8,
+    8
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  }
+ ]
+}

@@ -3488,3 +3488,71 @@ discípulos, §17; o solitário do §19).
 - **Avisos.** Cinco de frases (§4, §9, §11, §14, §15), pelos «Ai,»
   juntados à frase seguinte; três de palavra francesa (§18, notas 10 e
   17), pelos títulos em francês. Nenhuma frase omitida.
+
+## v52 — Décimo sexto domingo depois de Pentecostes, «Sobre a Humildade»
+
+Tarefa 2-14, 22/12/2026. Conferência: `revisao-traducao/v52.json`. Do lote
+de dez (v49 a v58) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo
+tradutor (`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo
+revisor e revisão em `oficina/revisaoopus.md`. Cerca de 7.400 palavras em 19
+parágrafos e 38 notas (35 de 1893, 3 de 1883), mais uma nota sem chamada.
+O §1 parte do fariseu e do publicano; a primeira parte mostra que sem a
+humildade não há salvação (São Macário e o demônio, §7; São Serapião e o
+solitário, §8), e a segunda, os sinais da humildade (São Pafnúcio e Santa
+Tais, §14).
+
+- **Cabeçalho e epígrafe.** Duas linhas: «DÉCIMO SEXTO DOMINGO DEPOIS DE
+  PENTECOSTES» e «Sobre a Humildade», com a maiúscula da edição. O latim
+  fica letra por letra; a linha francesa, «Todo aquele que se eleva será
+  humilhado, e todo aquele que se abaixa será elevado»; a referência →
+  «(Lc 18,14)».
+- **Tratamento.** «Vós» ao auditório; «tu» no §10, pelo predicado
+  singular («Não digas nada de ti, contenta-te em pensar que és um
+  miserável», R-v52-07), e «vós» plural onde o predicado só concorda com
+  o «vous» («como miseráveis, indignos de estar na santa presença de
+  Deus», §17). Dentro dos relatos, «tu» (6.2): o demônio a São Macário
+  (§7); São Serapião ao solitário (§8); São Pafnúcio a Santa Tais desde o
+  começo do diálogo, «Sabes bem que há um Deus?» (§14; R-v52-08,
+  R-v52-09; G-04). Com deferência, «o senhor»: o solitário a São Serapião
+  (G-02), Santa Tais ao abade («Meu pai… dê-me», G-04) e o superior a São
+  João Clímaco.
+- **Parênteses de 1883.** Os vinte e cinco, cada um em volta da palavra
+  portuguesa correspondente.
+- **O que ficou como a edição dá.** O «I. –» do §2 e o «II. –» do §14; a
+  pergunta positiva que 1883 fecha com ponto, no §1, lida como negação e
+  fechada com ponto: «Nosso divino Salvador, meus irmãos, não podia
+  mostrar-nos de maneira mais clara…» (R-L3-03 em espelho; G-01); as
+  aspas aninhadas do §1 e as que fecham sem abertura (§13, §16); os cinco
+  pontos do §10; o título «Vie des Pères du désert» nas notas 14 a 19 e
+  35, e «Vie des Père du désert», sem o «s», na nota 18; a nota 27 sem
+  ponto final; a nota sem chamada depois da nota 38, «Mt 15,25.», só com a
+  referência traduzida, sem chamada criada.
+- **Erros da edição lidos pelo sentido.** «causé» por «cause» (§3);
+  «cessé» por «cesse» (§5); «parait» por «paraît» (§9); «à fort» por «à
+  tort» (§10): «Mesmo que fôssemos acusados injustamente»; «pêchés» por
+  «péchés» (§13); a vírgula por ponto em «LUC, VII, 38.» (nota 30), «I COR,
+  XII, 3.» (nota 25) e «II COR, XII, 2.» (nota 32).
+- **Vocabulário.** «humilité de crochet» → «humildade de anzol» (G-03);
+  «bûches de paille» → «achas de palha» (G-08); «de ce que je ne suis
+  point» → «porque não sou» (§1, R-v52-01); as comparações «pas plus… que
+  sans le baptême» desfeitas: «não entrareis no céu, como não entraríeis
+  sem o batismo» (§1, R-v52-02, R-v52-03); «Il est rapporté» →
+  «Conta-se»; «de grâce» → «por piedade».
+- **Notas.** As trinta e cinco de 1893, com as referências no padrão
+  brasileiro («Lm 3,30», G-07) e os títulos latinos em abreviatura como a
+  edição (G-06); o latim letra por letra, sem o espaço francês antes do
+  sinal («celsitudinis?», nota 15; G-05); «Ver Ribadeneira, em 27 de
+  setembro.». As três de 1883 traduzidas, com «(Nota do Vener.)» e «(Nota
+  do Venerável.)» como cada uma imprime. As referências não foram
+  conferidas contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; dez correções do revisor, todas na conferência (10 mudanças, 24
+  dúvidas): as acima, «em que redunda essa humildade» (§8), «enquanto os
+  lisonjeiam, os louvam» e «pensando que os tratam indignamente» (§9, sem
+  o «se» indeterminado com pronome oblíquo) e «todos os recebemos da mão
+  liberal» (§17).
+- **Avisos.** Três de frases (§6, §9, §13), pelos «Ai,» e «Pois bem,»
+  juntados à frase seguinte; sete de palavra francesa (§8 e notas 8, 11,
+  14, 16, 18 e 35), pelos títulos em francês e pelo latim. Nenhuma frase
+  omitida.
