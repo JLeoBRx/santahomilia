@@ -2481,3 +2481,66 @@ na conversa e na oração. §20–§22: os juramentos. §23: conclusão.
   pelos sete «me direz-vous» que viram «direis»; a contagem de «meus irmãos»
   do §10; cinco de palavra francesa nas notas, que são latim, título de obra
   ou a sigla de Ester. Nenhuma frase omitida.
+
+## v38 — Sétimo domingo depois de Pentecostes, «Sobre a necessidade de fazer boas obras»
+
+Tarefa 2-12, 22/12/2026. Conferência: `revisao-traducao/v38.json`. Do lote
+de dez (v29 a v38) da oficina de tradução (`oficina/`): primeira redação,
+especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); revisão do lote, com uma devolução antes da
+aprovação, em `oficina/revisaoopus.md`. Cerca de 7.500 palavras em 22
+parágrafos e 20 notas, todas de 1893. O §1 anuncia o plano. §2–§11: a
+necessidade de fazer boas obras e o exemplo de Santa Madalena. §12–§22:
+as boas obras que Deus quer (o jejum, a esmola, a oração, os deveres do
+estado, o estado de graça e a intenção), o exemplo de São Dionísio e a
+conclusão.
+
+- **Cabeçalho e epígrafe.** Duas linhas: «SÉTIMO DOMINGO DEPOIS DE
+  PENTECOSTES» e «Sobre a necessidade de fazer boas obras». É o terceiro
+  sermão do mesmo domingo, depois do v36 e do v37. O latim fica idêntico,
+  com o «quœ» da edição; «(S.Matth., VII, 19.)» → «(Mt 7,19)».
+- **Tratamento.** «Vós» aos fiéis: o sermão não tem «mon ami» nem fala a um
+  só ouvinte. «Tu» pela revisão (R-v38-01) em duas falas a Madalena: a do
+  Padre da Igreja (§8, «que fazes, e em que te tornaste?») e a de Jesus (§9,
+  «Vai, lhe diz ternamente o Salvador, os teus pecados te são perdoados, não
+  chores mais.»), como no v33.
+- **Parênteses de 1883.** Os vinte e seis, cada um em volta da palavra
+  portuguesa correspondente.
+- **O que ficou como a edição dá.** A pergunta que fecha com ponto do §4
+  («Quereis ainda outra prova que nos mostre, como não se pode melhor…»); a
+  minúscula depois do «?» do §6 («porque, se tudo isso»); a frase partida
+  do §12 («Não há dúvida de que, embora não possamos estar o dia inteiro na
+  igreja…»); a frase que termina em «mas ainda, a cada instante do dia.»
+  (§13); a exclamação sem verbo principal do §20 («Quantos entre nós, meus
+  irmãos, que fizeram muitas boas obras»); o fim sem «je» do §22, «É o que
+  vos desejo...». O ponto e vírgula do §7 depois de «bien faite» virou
+  vírgula, porque parte a frase.
+- **Erros da edição lidos pelo sentido.** «fussions» por «fassions» (§4,
+  «embora não façamos mal»); «donne» por «donné» (§4, «me destes de
+  beber»); «parait» e «ressentit» sem o circunflexo (§7, «que aparece na sua
+  fronte»; §8, «para que ela não sentisse o golpe»); «finit pour» por «finit
+  par» (§7, «Acaba por ser evitada»).
+- **Pontuação.** «Hélas !» → «Ai,» e «Eh bien !» → «Pois bem,», também no
+  meio da frase (§6, §15).
+- **Vocabulário.** «réjouir son maître», da árvore do Salmo → «alegrar o
+  seu dono» (§1); «fâchés de les avoir faites» → «pesarosos por as ter
+  feito» (§6), como nos sermões anteriores; «finement» → «com astúcia»
+  (§21); «s’y prendre» → «proceder» (§13, «se quiséssemos proceder bem»), e
+  «arranjar-se», no mesmo parágrafo, é enfeitar-se; «dans la seule vue de»
+  → «com a única intenção de» (§18, §20), como no v22; «saint Denis» → «São
+  Dionísio» (§21), primeira vez no projeto.
+- **Notas.** Todas de 1893: as referências bíblicas no padrão brasileiro,
+  com «Ibid.» como a edição dá e a vírgula das notas 12 e 20 («Ibid.,
+  20,17.»; «Ibid., 25,34.»); a nota 3 com o latim do Evangelho, letra por
+  letra; a nota 18, «RIBADENEIRA, La Vie des Saints, t. X, 9 octobre.», com
+  o título e a data da obra em francês. As referências não foram conferidas
+  contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; trinta da revisão 1, todas na conferência (30 mudanças, 30
+  dúvidas): o tratamento, as fórmulas, os sentidos acima, «como o teríeis
+  podido» (§4), «Por que não faríeis como Madalena» e «não faríeis como
+  Madalena» (§11), «se deixais arrastar os sentimentos do vosso coração nos
+  pensamentos sujos» (§3), «beberrões» (§3) e «vou ensinar-vos» (§6).
+- **Avisos.** Quatro de frases (§2, §7, §11, §15), pelos «Ai,» e «Pois
+  bem,» juntados à frase seguinte; um de palavra francesa na nota 18, que é
+  o título da obra. Nenhuma frase omitida.
