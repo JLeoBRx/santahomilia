@@ -4700,3 +4700,31 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 605 # fail 0 
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
 - Lote v29 a v38: este sermão está entregue; os seguintes seguem sem interrupção.
+
+## Fecho do lote v29 a v38 (tarefa 2-12)
+
+Os dez sermões foram traduzidos em ordem, um por vez, cada um com rascunho, especificação, seção no diário (partes A a H) e as verificações em 0. Commits de entrega de cada sermão:
+
+| Sermão | Commit |
+|---|---|
+| v29 | 2601aba |
+| v30 | 6e34c62 |
+| v31 | c56db91 |
+| v32 | ac5ea37 |
+| v33 | 40864d4 |
+| v34 | 23690fe |
+| v35 | a949015 (corrigido em 080903f) |
+| v36 | 704316b (corrigido em 4421952) |
+| v37 | 7745270 |
+| v38 | da81866 |
+
+Verificação final de todo o lote, rodada de uma vez antes deste commit:
+
+- `medir-rascunho`: 0 erros nos dez sermões. Os avisos que restam têm exame escrito em cada especificação (v29: 4, v30: 1, v33: 1, v34: 3, v36: 1, v37: 7, v38: 1; v31, v32 e v35: 0).
+- `verificar-espec`: 0 problemas nos dez.
+- `verificar-diario`: 0 citações fora dos textos nos dez.
+- Testes (`node --test "ferramentas/testes/*.test.mjs"`): 605 aprovados, 0 falhas.
+
+Dúvidas para o revisor: estão na parte G de cada sermão, sem interromper o lote. Limitações comuns: as referências bíblicas das notas não foram conferidas contra um texto bíblico; os nomes próprios sem precedente em `portugues/` estão marcados «nenhum» no log de cada sermão.
+
+Duas correções posteriores dentro do lote, ambas já commitadas: v35 (seção duplicada e notas de dúvida vazias, em 080903f) e v36 (linhas do log com a coluna «decisão» vazia, em 4421952).
