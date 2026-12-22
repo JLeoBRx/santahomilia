@@ -22,7 +22,8 @@ seção 9).
 | Ciclo | Sermão | Situação |
 |---|---|---|
 | 1 | v27 | aprovado na revisão 2 e fechado (2026-12-21): `portugues/v27.txt`, `revisao-traducao/v27.json`, entrada no diário oficial; aprovado pelo responsável em 2026-12-21 |
-| 2 | v28 | autorizado pelo responsável em 2026-12-21 («Aprovar e seguir v28»); entregue em 2026-12-22; revisão 1: DEVOLVIDO, com o tradutor |
+| 2 | v28 | autorizado pelo responsável em 2026-12-21 («Aprovar e seguir v28»); entregue em 2026-12-22; revisão 1: DEVOLVIDO, com o tradutor; a resposta vem antes do lote do ciclo 3 |
+| 3 | v29 a v38 (lote de 10) | autorizado pelo responsável em 2026-12-22; com o tradutor, depois da resposta à revisão 1 do v28 |
 
 ## Próxima tarefa
 
@@ -69,6 +70,80 @@ seção 9).
    letra, com a pontuação brasileira.
    **Correção do revisor (revisão 1, G-13):** este ponto estava errado. O
    corpo do sermão não tem latim; o único latim é o da epígrafe.
+
+### Ciclo 3 — lote de dez sermões, v29 a v38
+
+**Autorizado pelo responsável em 2026-12-22.** O processo continua o mesmo;
+muda o tamanho do ciclo. O tradutor faz dez sermões seguidos, e o revisor
+revisa os dez de uma vez. O modo de trabalho está na seção 11 das instruções.
+
+- **Antes do lote:** responda à revisão 1 do v28 (seção 9 das instruções),
+  com commit e push. Não pare depois dela: siga para o v29. A revisão 2 do
+  v28 sai junto com a revisão do lote.
+- **Tarefa no registro editorial:** 2-12, registrada pelo revisor no
+  fechamento.
+- **Entregas:** para cada sermão, as mesmas do ciclo 1, com um commit por
+  sermão.
+
+**Os dez sermões** (tomo 2; dados contados nos arquivos, palavras do texto e
+das notas):
+
+| Sermão | Título | Palavras | § | Notas | «mon ami» | Parênteses |
+|---|---|---|---|---|---|---|
+| v29 | Fête-Dieu | 5.841 | 22 | 24 (23 de 1893, 1 de 1883) | 3 | 31 |
+| v30 | 2º domingo depois de Pentecostes — Sur la sainte Messe | 8.149 | 25 | 20 (14 de 1893, 6 de 1883) | 0 | 29 |
+| v31 | 3º domingo depois de Pentecostes — Sur la miséricorde de Dieu | 6.056 | 22 | 23 (1893) | 0 | 27 |
+| v32 | 3º domingo depois de Pentecostes — Sur la miséricorde de Dieu envers le Pécheur | 3.891 | 16 | 20 (1893) | 0 | 9 |
+| v33 | 4º domingo depois de Pentecostes — Sur l’Espérance | 7.336 | 21 | 13 (12 de 1893, 1 de 1883) | 1 | 22 |
+| v34 | 5º domingo depois de Pentecostes — Sur le deuxième Commandement de Dieu | 7.549 | 28 | 9 (6 de 1893, 3 de 1883) | 4 | 47 |
+| v35 | 6º domingo depois de Pentecostes — Sur la Communion | 7.697 | 23 | 16 (15 de 1893, 1 do projeto) | 0 | 28 |
+| v36 | 7º domingo depois de Pentecostes — Sur la fausse et vraie Vertu | 7.525 | 26 | 10 (9 de 1893, 1 de 1883) | 7 | 22 |
+| v37 | 7º domingo depois de Pentecostes — Sur le Mensonge | 6.847 | 23 | 17 (16 de 1893, 1 de 1883) | 1 | 25 |
+| v38 | 7º domingo depois de Pentecostes — Sur la nécessité de faire de bonnes œuvres | 7.706 | 22 | 20 (1893) | 0 | 27 |
+
+**Lições dos ciclos 1 e 2 (valem para os dez):**
+
+1. Citações copiadas do arquivo, nunca de memória; `verificar-diario` em 0.
+2. O «antes» de cada mudança é guardado quando a mudança é feita.
+3. Exame de aviso só com a causa verificada.
+4. «Erro da edição» só para erro de impressão.
+5. «tu» só com marca de singular; o plural devolve o «vós» (R-v27-01).
+6. O fiel que fala ao pregador usa «o senhor» (R-v28-01).
+7. A vírgula depois do adjunto anteposto fica (R-v28-02; seção 6.4).
+8. «il ne faut pas» e «il ne faudrait pas» de proibição não são «não é
+   preciso»: «não se deve», «não deverias» ou «seria preciso não…»
+   (R-v28-03).
+9. Falsos amigos já vistos:
+   - «seul» antes do nome é «só» (R-v28-04);
+   - «fâché» de arrependimento é «pesaroso» (R-v28-07);
+   - «déranger» de conduta é «desencaminhar» (R-v28-06).
+10. O parêntese marca só a palavra que 1883 supriu (R-v28-08).
+11. Releia cada frase contra o francês, atrás de palavra omitida (R-v28-05).
+
+**Pontos que pedem atenção (conferidos nos arquivos):**
+
+1. **Notas de 1893.** São 158 nos dez sermões, quase todas referências
+   bíblicas («CANT. V, 8.»). Siga a seção 6.8, que agora traz os Salmos na
+   numeração da Vulgata.
+2. **v34, epígrafe.** É um verso dos mandamentos rimados franceses:
+   «“ Dieu en vain tu ne jureras ni autre chose pareillement. ”».
+   - Não há precedente nos sermões traduzidos, e o mesmo tipo volta em v45,
+     v46 e v48.
+   - Traduza ao pé da letra, com o «tu» do mandamento e as aspas.
+   - Ponha a escolha em G: o revisor decide, e a decisão vale para os
+     outros três.
+3. **v35, nota 11.** É uma «Nota do projeto», já em português: copia-se como
+   está (seção 6.8; v23, v26).
+4. **v31 e v32** tratam do mesmo tema, a misericórdia de Deus. O vocabulário
+   dos dois tem de bater.
+5. **Tratamento.** «mon ami» aparece no v29 (3), v33 (1), v34 (4), v36 (7,
+   e mais 1 «mon frère») e v37 (1). Cada trecho em «tu» tem começo, fim e
+   marca de singular no log.
+6. **Latim no corpo.** Uma busca por palavras latinas comuns não achou citação
+   latina no corpo dos dez. Se achar, fica letra por letra e se registra.
+
+**No fim:** commit «Vianney 2-12 (oficina): lote v29 a v38 entregue para
+revisão», push, e pare. O responsável avisa o revisor.
 
 ## Ciclos concluídos
 

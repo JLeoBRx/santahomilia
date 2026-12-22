@@ -22,7 +22,7 @@ O caminho de cada sermão:
 
 1. O revisor indica a tarefa em `revisaoopus.md` (seção «Próxima tarefa»).
 2. Você traduz e registra (seções 4 a 8 deste documento), faz commit e push, e
-   **para**.
+   **para**. No trabalho em lote, você só para no fim do lote (seção 11).
 3. O revisor escreve a revisão em `revisaoopus.md`: itens numerados
    (`R-vNN-01`, `R-vNN-02`…) e um veredito, «DEVOLVIDO» ou «APROVADO PARA
    FECHAMENTO».
@@ -299,6 +299,11 @@ outros sermões do corpus. A leitura e a prova ficam registradas.
 - **Latim** dentro de nota: com a pontuação brasileira, sem o espaço francês
   antes de «? ; :» (v07, v26).
 - **Títulos de livros e nomes de autores** citados nas notas ficam como estão.
+- **Salmos** na numeração da Vulgata, com algarismos arábicos: «Ps. CXXVI, 1.»
+  → «Sl 126,1.» (v12); «Ps. l, 19.» → «Sl 50,19.» (v10). O ponto final da
+  nota fica.
+- **«Nota do projeto»** (já escrita em português) copia-se como está (v23,
+  v26).
 
 ## 7. Verificação e especificação da conferência
 
@@ -483,3 +488,42 @@ Quando `revisaoopus.md` tiver uma revisão do seu sermão com veredito
 - O revisor faz, a cada entrega, a varredura completa dos termos que não podem
   entrar no repositório.
 - **Depois do push**, confirme que o ramo local e o remoto estão iguais.
+
+## 11. Trabalho em lote
+
+Desde o ciclo 3, o responsável autorizou lotes de dez sermões. Você traduz os
+dez seguidos, e o revisor revisa os dez de uma vez. O método é o das seções 4
+a 10; muda só o ritmo.
+
+1. **Ordem.** Primeiro, a resposta à revisão pendente, se houver. Depois, os
+   sermões na ordem da lista do ciclo, em `revisaoopus.md`.
+2. **Um sermão por vez, completo.** Para cada sermão:
+   - rascunho, especificação e seção do diário (partes A a H);
+   - `medir-rascunho` sem erros, `verificar-espec` e `verificar-diario` em 0;
+   - os testes;
+   - commit e push.
+
+   Só então passe ao próximo.
+3. **Não pare entre os sermões** e não espere revisão. Pare só quando os dez
+   estiverem entregues. A exceção é uma verificação que não chega a 0:
+   registre o motivo e pare.
+4. **Dúvida não para o lote.** Escolha a opção mais próxima do francês e dos
+   precedentes, aplique, registre em G com a alternativa e siga. O revisor
+   decide na revisão.
+5. **Coerência dentro do lote.** A mesma palavra ou expressão francesa recebe
+   a mesma tradução nos dez sermões, salvo mudança de sentido. Antes de
+   decidir, procure em `portugues/` e em `oficina/rascunhos/` com `grep`.
+6. **Erro achado depois.** Se, num sermão posterior, você perceber um erro num
+   sermão já entregue do mesmo lote, corrija também lá:
+   - linha nova na seção desse sermão, «Correção posterior», com o antes e o
+     depois copiados;
+   - mudança na especificação dele;
+   - commit próprio.
+7. **Onde parou.** Se a conversa for interrompida ou resumida:
+   - releia este documento e a tarefa do ciclo;
+   - veja o que já foi entregue com `git log --oneline -15` e
+     `ls oficina/rascunhos/`.
+
+   Não refaça um sermão já entregue.
+8. **Fim do lote.** Commit «Vianney 2-NN (oficina): lote vNN a vNN entregue
+   para revisão», push, e pare.
