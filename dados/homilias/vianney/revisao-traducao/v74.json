@@ -1,0 +1,445 @@
+{
+ "_leia": "Conferência da tradução de um sermão (Etapa 2): a segunda leitura com o francês, as mudanças que ela fez, as dúvidas de tradução e o exame de cada aviso da verificação automática (traducao.py). Os hashes amarram o registro aos dois textos: se um mudar, a conferência tem de ser refeita.",
+ "sermao": "v74",
+ "tarefa": "2-16",
+ "data": "2026-12-22",
+ "original": "frances/v74.txt",
+ "traducao": "portugues/v74.txt",
+ "sha256_original": "2a9e1e54f4cc3f723efab478089772fcaa6ab8c988b7a7fdc3804715d383500d",
+ "sha256_traducao": "93cdd3578e0fb50c171610c495d90a8220e44a78e7a2814a03a710796c56af10",
+ "como": "Tradução e segunda leitura do projeto (inteligência artificial), parágrafo a parágrafo, ao lado do francês; verificação automática com traducao.py. Não substitui revisão humana independente.",
+ "paragrafos_conferidos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13
+ ],
+ "notas_conferidas": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13
+ ],
+ "mudancas_na_segunda_leitura": [
+  {
+   "bloco": "paragrafo 1",
+   "antes": "Serão das profundezas de um sepulcro?",
+   "depois": "Será das profundezas de um sepulcro?",
+   "motivo": "R-v74-01 (revisor): «Serait-ce»: a pergunta é a da frase clivada («é… que»), invariável, como nas duas seguintes"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "antes": "Serão do alto desse belo céu",
+   "depois": "Será do alto desse belo céu",
+   "motivo": "R-v74-02 (revisor): «Serait-ce… que se font entendre»: na clivada o verbo «ser» fica no singular"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "antes": "Serão do fundo dos infernos",
+   "depois": "Será do fundo dos infernos",
+   "motivo": "R-v74-03 (revisor): idem"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "a pessoas chafurdadas numa ignorância grosseira",
+   "depois": "a pessoas atoladas numa ignorância grosseira",
+   "motivo": "R-v74-04 (revisor): «croupissant»: «chafurdar» não tem particípio adjetivo"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "revoltam-se contra o céu e contra a terra",
+   "depois": "queixam-se ao céu e à terra",
+   "motivo": "R-v74-05 (revisor): «s’en prennent au ciel et à la terre»: imputam, queixam-se; as almas do purgatório não se revoltam contra o céu, e a frase seguinte («invocam os anjos e os homens») é de súplica"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "nós (temos) passado o tempo da sua misericórdia",
+   "depois": "nós (passamos) o tempo da sua misericórdia",
+   "motivo": "R-v74-06 (revisor): G-17: «(avons) passé»; quando o auxiliar se funde no verbo, o parêntese envolve a palavra inteira (6.5); «temos passado» seria ação que continua"
+  },
+  {
+   "bloco": "nota 13 1883",
+   "antes": "A segunda parte deste Sermão, sendo quase idêntica à do precedente, julgamos inútil reproduzi-la.",
+   "depois": "Sendo a segunda parte deste Sermão quase idêntica à do precedente, julgamos inútil reproduzi-la.",
+   "motivo": "R-v74-07 (revisor): o sujeito da oração principal é «nós»; com o particípio absoluto do francês, a parte vai dentro da oração reduzida"
+  }
+ ],
+ "duvidas_de_traducao": [
+  {
+   "bloco": "epigrafe",
+   "frances": "(Job., IX, 21.)",
+   "traducao": "(Jó 9,21)",
+   "nota": "«IX»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "autant qu’il me sera (possible), 1° la grandeur",
+   "traducao": "tanto quanto me for (possível), 1º a grandeza",
+   "nota": "parêntese"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "(Voyez saint Pierre et sainte Madeleine).",
+   "traducao": "(Vede São Pedro e Santa Madalena).",
+   "nota": "parêntese"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "1° la peine du dam, c’est-à-dire la privation de la vue de Dieu, et la peine du sens",
+   "traducao": "1º a pena de dano, isto é, a privação da vista de Deus, e a pena de sentido",
+   "nota": "«dano»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "Il est rapporté dans l’histoire de Cîteaux, qu’un religieux",
+   "traducao": "Conta-se na história de Cister que um religioso",
+   "nota": "«Cister»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "d’autres que l’on foule aux pieds",
+   "traducao": "outros que são pisados aos pés",
+   "nota": "passiva"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "Le pape Innocent III apparut après sa mort à sainte Lutgarde sous une forme sensible.",
+   "traducao": "O papa Inocêncio III apareceu depois da sua morte a Santa Lutgarda sob uma forma sensível.",
+   "nota": "«Lutgarda»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "si un pape qui a été un modèle de vertu souffre de tels maux, malheur à moi 1 ”",
+   "traducao": "se um papa que foi um modelo de virtude sofre tais males, ai de mim!”",
+   "nota": "«1»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "je viens réclamer le secours de vos prières, ” et il disparut en s’écriant : “ Ah ! que je souffre, arrachez-moi des flammes qui me dévorent. ”",
+   "traducao": "venho reclamar o socorro das tuas orações”, e desapareceu exclamando: “Ah! como sofro, tira-me das chamas que me devoram.”",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "“ Ah ! que je souffre ! mon fils, ayez pitié de moi ! ”",
+   "traducao": "“Ah! como sofro! meu filho, tem piedade de mim!”",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "Oh ! mon ami, si vous connaissiez bien ce que c’est que le péché, je n’oserais vous le dire, de peur de vous jeter dans le désespoir.",
+   "traducao": "Oh! meu amigo, se soubesses bem o que é o pecado, não ousaria dizê-lo a ti, por medo de te lançar no desespero.",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "“ O vous, nos amis, nous crient-elles, soyez sensibles aux maux que nous souffrons ! “ Voyez-vous, entendez-vous",
+   "traducao": "“Ó vós, nossos amigos, gritam-nos elas, sede sensíveis aos males que sofremos!” Vedes, ouvis",
+   "nota": "aspa"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "“ Ah ! si vous pouviez, dit-elle, comprendre mes souffrances, pourriez-vous oublier une épouse qui vous aimait si tendrement !",
+   "traducao": "“Ah! se pudesses, diz ela, compreender os meus sofrimentos, poderias esquecer uma esposa que te amava tão ternamente!",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "“ Mon enfant, pourquoi me laissez-vous endurer des tourments si affreux ?",
+   "traducao": "“Meu filho, por que me deixas suportar tormentos tão horríveis?",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "“ Ah ! ma mère, vous crie-t-elle , avez-vous oublié nos derniers adieux",
+   "traducao": "“Ah! minha mãe, grita-vos ela, esqueceste os nossos últimos adeuses",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "Il me semble que je les entends crier : “ Pasteur charitable, dites à tous les chrétiens, combien nos souffrances sont longues et cruelles",
+   "traducao": "Parece-me ouvi-las gritar: “Pastor caridoso, diga a todos os cristãos quão longos e cruéis são os nossos sofrimentos",
+   "nota": "«o senhor»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "– Et pourquoi cela ? – Mon ami, le voici. Quand Dieu punit quelqu’un en ce monde",
+   "traducao": "– E por quê? – Meu amigo, ei-lo. Quando Deus pune alguém neste mundo",
+   "nota": "«ei-lo»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "nous avons péché, nous (avons) passé le temps de sa miséricorde",
+   "traducao": "pecamos, nós (passamos) o tempo da sua misericórdia",
+   "nota": "«temos» [«traducao» acertada por R-v74-06]"
+  },
+  {
+   "bloco": "nota 5 1893",
+   "frances": "(II REG. XXIV) , et non à cause de son premier péché",
+   "traducao": "(2Rs 24), e não por causa do seu primeiro pecado",
+   "nota": "«tontes»"
+  },
+  {
+   "bloco": "nota 6 1893",
+   "frances": "Ibid. XV.",
+   "traducao": "Ibid. XV.",
+   "nota": "«Ibid.»"
+  },
+  {
+   "bloco": "nota 9 1883",
+   "frances": "S’il s’agit de la nécessité de moyen, c’est-à-dire de la condition absolue pour être sauvé",
+   "traducao": "Tratando-se da necessidade de meio, isto é, da condição absoluta para ser salvo",
+   "nota": "«Tratando-se»"
+  },
+  {
+   "bloco": "nota 10 1893",
+   "frances": "Voir le sermon du Père Lejeune : De la justice de Dieu sur les âmes du purgatoire.",
+   "traducao": "Ver o sermão do Padre Lejeune: Da justiça de Deus sobre as almas do purgatório.",
+   "nota": "título"
+  },
+  {
+   "bloco": "nota 13 1883",
+   "frances": "La seconde partie de ce Sermon étant à peu près identique à celle du précédent, nous croyons inutile de la reproduire.",
+   "traducao": "Sendo a segunda parte deste Sermão quase idêntica à do precedente, julgamos inútil reproduzi-la.",
+   "nota": "segunda parte [«traducao» acertada por R-v74-07]"
+  }
+ ],
+ "avisos_examinados": {
+  "paragrafo 7: algarismos": {
+   "aviso": "algarismos ['1'] no francês, [] na tradução",
+   "exame": "O «1» do francês está em «malheur à moi 1 ”», um «!» impresso como algarismo na edição (erro da edição); a tradução traz «ai de mim!». O «1°» do plano dos pontos já foi vertido «1º»."
+  },
+  "paragrafo 8: razao": {
+   "aviso": "palavras 227 no francês, 190 na tradução (razão 0.84)",
+   "exame": "O parágrafo 8 é uma sequência de exclamações em «Que de…» (227 palavras no francês e 190 na tradução, razão 0,84). A diferença vem de «Que de» → «Quantos/Quantas» e de «le bon Dieu ne nous a-t-il pas donné la pensée de lui élever notre cœur» → «o bom Deus não nos deu o pensamento de elevar-lhe o coração» (o português dispensa o pronome «nous» repetido). Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  }
+ },
+ "medidas": [
+  {
+   "bloco": "paragrafo 1",
+   "palavras": [
+    208,
+    200
+   ],
+   "razao": 0.96,
+   "frases": [
+    10,
+    9
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 2",
+   "palavras": [
+    209,
+    201
+   ],
+   "razao": 0.96,
+   "frases": [
+    13,
+    13
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 3",
+   "palavras": [
+    301,
+    274
+   ],
+   "razao": 0.91,
+   "frases": [
+    13,
+    13
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 4",
+   "palavras": [
+    288,
+    274
+   ],
+   "razao": 0.95,
+   "frases": [
+    13,
+    13
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 5",
+   "palavras": [
+    243,
+    229
+   ],
+   "razao": 0.94,
+   "frases": [
+    11,
+    11
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 6",
+   "palavras": [
+    340,
+    321
+   ],
+   "razao": 0.94,
+   "frases": [
+    17,
+    17
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 7",
+   "palavras": [
+    466,
+    442
+   ],
+   "razao": 0.95,
+   "frases": [
+    23,
+    24
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 8",
+   "palavras": [
+    227,
+    190
+   ],
+   "razao": 0.84,
+   "frases": [
+    14,
+    14
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 9",
+   "palavras": [
+    166,
+    166
+   ],
+   "razao": 1.0,
+   "frases": [
+    4,
+    4
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 10",
+   "palavras": [
+    442,
+    417
+   ],
+   "razao": 0.94,
+   "frases": [
+    30,
+    29
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 11",
+   "palavras": [
+    151,
+    132
+   ],
+   "razao": 0.87,
+   "frases": [
+    7,
+    6
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 12",
+   "palavras": [
+    244,
+    230
+   ],
+   "razao": 0.94,
+   "frases": [
+    13,
+    12
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 13",
+   "palavras": [
+    202,
+    176
+   ],
+   "razao": 0.87,
+   "frases": [
+    13,
+    13
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  }
+ ]
+}

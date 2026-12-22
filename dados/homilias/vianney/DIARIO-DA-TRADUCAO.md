@@ -4810,3 +4810,59 @@ as orações, as boas obras e sobretudo o santo sacrifício da Missa (§11–§1
 - **Avisos.** Um de frases (§7) e um de razão de palavras (§11), com exame
   escrito; dois de palavra francesa (notas 1 e 13), pelo latim e pelo título
   de obra. Nenhuma frase omitida.
+
+## v74 — Outro sermão para o Dia dos Mortos
+
+Tarefa 2-16, 22/12/2026. Conferência: `revisao-traducao/v74.json`. Do lote
+de dez (v69 a v78) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo revisor e
+revisão em `oficina/revisaoopus.md`. Cerca de 3.900 palavras no francês
+(parágrafos e notas), em 13 parágrafos e 13 notas (11 de 1893 e 2 de 1883).
+Das súplicas que se fazem ouvir do purgatório e das lágrimas da Igreja pelos
+seus filhos (§1–§2), o sermão mostra a existência do purgatório e a grandeza
+das penas que as almas ali sofrem, e o nosso dever de as socorrer (§3–§13).
+A segunda parte, quase idêntica à do sermão anterior, a edição não a
+reproduz (nota 13).
+
+- **Cabeçalho e epígrafe.** Duas linhas, como a edição: «OUTRO SERMÃO» e
+  «PARA O DIA DOS MORTOS». O latim letra por letra; a linha francesa
+  traduzida com a sua construção, «Tende piedade de mim, vós ao menos que
+  sois os meus amigos, pois a mão do Senhor pesa sobre mim.»; a referência →
+  «(Jó 9,21)», como a edição dá, embora a nota 11 cite o mesmo texto como
+  «Jó 19,21» (G-01, G-02).
+- **Tratamento.** «Vós» ao auditório e das almas ao auditório. «Tu» nas
+  falas de relato a uma só pessoa: o papa Inocêncio III a Santa Lutgarda e o
+  pai de São Luís ao filho (§7); a esposa ao esposo, a mãe ao filho e a
+  filha à mãe (§10). O «mon ami» do §7 abre o «tu» até o fim da frase; o do
+  §12 não traz forma de 2ª pessoa. As almas ao pastor, o fiel ao pregador,
+  em «o senhor» (§11; R-v28-01).
+- **Parênteses de 1883.** Cinco: «(possível)» (§2), «(Vede São Pedro e Santa
+  Madalena)» (§4), «(são)» (§5), «(fazer)» e «(passamos)» (§12). Neste o
+  português funde o auxiliar no tempo simples, e o parêntese envolve o verbo
+  inteiro (R-v74-06, G-17; 6.5).
+- **O que ficou como a edição dá.** A epígrafe com «IX» e a nota 11 com
+  «XIX»; a nota 6, «Ibid. XV.», sem referência anterior a que se ligue (G-18
+  a G-23); «a mão do Senhor pesa sobre mim» na epígrafe, embora o latim
+  traga «tetigit»; «Sermão» com maiúscula na nota 13, como a edição.
+- **Erros da edição lidos pelo sentido.** «malheur à moi 1» lido «malheur à
+  moi !» (§7); as duas aspas de fecho «“» do §10, lidas «”»; «Ferrier» lido
+  «Ferrer» (§7); na nota 5, «tontes» lido «toutes».
+- **Vocabulário.** «Serait-ce… que» → «Será… que», com o «ser» da clivada no
+  singular (§1; R-v74-01 a -03); «croupissant dans une ignorance grossière»
+  → «atoladas numa ignorância grosseira» (§3; R-v74-04); «s’en prennent au
+  ciel et à la terre» → «queixam-se ao céu e à terra» (§5; R-v74-05); «peine
+  du dam» → «pena de dano»; «remis» → «remitidos», como no v71; «Cîteaux» →
+  «Cister»; «le voici» → «ei-lo».
+- **Notas.** As de 1893 com as referências no padrão brasileiro e a
+  numeração da Vulgata («Ap 21,27», «Mt 12,32», «1Cor 3,15», «2Rs 12», «Sl
+  108,24», «Is 39», «Jó 19,21», «Tb 12,13»); a nota 9 de 1883, longa, do
+  editor, traduzida inteira; a nota 10 com o título do sermão de Lejeune
+  traduzido; a nota 13 de 1883 traduzida com o particípio absoluto do
+  francês, «Sendo a segunda parte deste Sermão quase idêntica…» (R-v74-07).
+  As referências não foram conferidas contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; sete correções do revisor, todas na conferência (7 mudanças, 23
+  dúvidas): as acima.
+- **Avisos.** Um de razão de palavras (§8) e um de algarismos (§7), com
+  exame escrito. Nenhuma frase omitida.
