@@ -3312,3 +3312,60 @@ responde às queixas dos penitentes a quem a absolvição é adiada (§17–§19
 - **Avisos.** Cinco de frases (§1, §10, §11, §17, §19), pelas falas curtas
   do diálogo e pelos «Ai,» juntados à frase seguinte. Nenhuma frase
   omitida.
+
+## v49 — Décimo quarto domingo depois de Pentecostes, «Sobre o serviço de Deus»
+
+Tarefa 2-14, 22/12/2026. Conferência: `revisao-traducao/v49.json`. Do lote
+de dez (v49 a v58) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo
+tradutor (`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo
+revisor e revisão em `oficina/revisaoopus.md`. Cerca de 7.000 palavras em 20
+parágrafos e 23 notas (21 de 1893, 2 de 1883). Abre o lote. O §1 parte de
+«Buscai primeiro o reino de Deus» e pergunta se o serviço de Deus faz
+feliz e se é penoso; o sermão mostra a felicidade dos santos no meio das
+cruzes (o martírio de Santo André), a doçura da oração e da confissão, e o
+que custa servir ao mundo (o libertino do §16, o sacerdote e o comerciante
+de Toulouse).
+
+- **Cabeçalho e epígrafe.** Duas linhas: «DÉCIMO QUARTO DOMINGO DEPOIS DE
+  PENTECOSTES» e «Sobre o serviço de Deus». O latim fica letra por letra,
+  inclusive «prinaum», como a edição o imprime; a linha francesa em «vós»,
+  «Buscai primeiro o reino de Deus e a sua justiça.»; a referência →
+  «(Mt 6,33)».
+- **Tratamento.** «Vós» ao auditório. «Tu» nos «mon ami» até o fim de cada
+  trecho; o discurso ao libertino do §16 vai todo em «tu», de «Meu amigo,
+  tens dois partidos a tomar» até o fim (G-04). O «mon ami» do §11 não tem
+  forma de 2ª pessoa depois dele e fica «meu amigo» (G-03). Egeu a Santo
+  André e Santo André a Egeu em «tu» («Ó Egeu, que vens fazer aqui?»;
+  R-v49-01, R-v49-02, G-01): o mártir fala ao juiz sem a deferência «o
+  senhor», como Policarpo no v46. Santo André à cruz em «vós», como o
+  francês. O sacerdote e o comerciante de Toulouse, entre si, «o senhor»
+  («monsieur»).
+- **Parênteses de 1883.** Os vinte e dois, cada um em volta da palavra
+  portuguesa correspondente.
+- **O que ficou como a edição dá.** A frase interrompida do §1 («a alegria
+  do nosso coração[^1]...»); as aspas que fecham sem a abertura
+  correspondente (§5, §18); o «– –» duplo do §18; a frase sem verbo do §20.
+- **Erros da edição lidos pelo sentido.** «soyions» (§8), lido «soyons»;
+  «ou» por «où» (§5); «1l» por «11» (nota 23).
+- **Vocabulário.** «regret» → «pesar»; «cabaret» → «taberna»; «bourreau» →
+  «carrasco»; «Il est rapporté» → «Conta-se»; «faire l’aumône» → «dar
+  esmola»; «maître» da casa → «patrão», e o «maître» de Lc 16,8 (§12) →
+  «senhor» (G-02); «pour mieux dire» → «para dizer melhor», com precedente
+  no v05 e no v28 (G-05).
+- **Notas.** As vinte e uma de 1893, com as referências no padrão
+  brasileiro e os versículos separados por ponto («Mt 5,5.10»); a nota de
+  Ribadéneira que tem verbo se traduz, com a data («em 30 de novembro»), e
+  o nome fica com a grafia de cada nota («Ribadéneira» na nota 19,
+  R-v49-07); o título «Les Vies des Saints» fica em francês. As duas de
+  1883, do Venerável, traduzidas. As referências não foram conferidas
+  contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; sete correções do revisor, todas na conferência (7 mudanças, 24
+  dúvidas): as duas de Santo André acima, «o que talvez nunca aconteça»
+  (§7), «como o crestes» (§9), «se uma vez se tivessem provado as doçuras»
+  (§14), «e ides vê-lo» (§16) e «Ribadéneira» (nota 19).
+- **Avisos.** Cinco de frases (§5, §7, §8, §12, §16), pelos «Ai,» e «Pois
+  bem,» juntados à frase seguinte e pelos «meus irmãos» no meio da frase;
+  um de palavra francesa na nota 16, pelo título em francês. Nenhuma frase
+  omitida.
