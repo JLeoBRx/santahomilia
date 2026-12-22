@@ -1,0 +1,192 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "epigrafe",
+   "frances": "Redde rationem villicationis tuæ / Rendez-moi compte de votre administration. / (S.Luc, XVI, 2.)",
+   "traducao": "Redde rationem villicationis tuæ / Prestai-me contas da vossa administração. / (Lc 16,2)",
+   "nota": "latim idêntico; a linha francesa traduz-se em «vós» como ela dá; «(S.Luc, XVI, 2.)» → «(Lc 16,2)» sem ponto; sem precedente do mesmo versículo"
+  },
+  {
+   "bloco": "cabecalho",
+   "frances": "Sur le jugement particulier",
+   "traducao": "Sobre o juízo particular",
+   "nota": "«jugement» → «juízo»; sem precedente de «juízo particular» em portugues/ (só «juízo geral»)"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "cet économe",
+   "traducao": "esse ecônomo",
+   "nota": "«économe» → «ecônomo», por v17; alternativa «administrador» (v33); G"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "il y aurait de quoi jeter dans le désespoir",
+   "traducao": "haveria com que lançar no desespero",
+   "nota": "«de quoi» → «com que»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "Non, non, mon ami, vous ne le croyez pas",
+   "traducao": "Não, não, meu amigo, tu não o crês",
+   "nota": "«tu» a partir de «mon ami» (R-L3-01); termina em «tão grande desgraça»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "dam le cas de tomber en enfer continuellement",
+   "traducao": "continuamente em risco de cair no inferno",
+   "nota": "erro da edição: «dam» por «dans»; lido pelo sentido"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "le sceau de son immortalité et le cachet de son éternité",
+   "traducao": "o selo da sua imortalidade e o sinete da sua eternidade",
+   "nota": "«cachet» → «sinete»; alternativa «carimbo»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "sur (votre) dette, (au point) où",
+   "traducao": "sobre (a vossa) dívida, (no ponto) em que",
+   "nota": "parênteses de 1883: «(a vossa)» envolve o artigo que o português exige"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "mais qu’ayant été instruit par une mère sage",
+   "traducao": "mas que, tendo sido instruído por uma mãe sábia",
+   "nota": "anacoluto da edição, mantido; vírgula depois de «que» entra"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "comme Notre-Dame de Fourvière, saint François Régis, et ailleurs...",
+   "traducao": "como Nossa Senhora de Fourvière, São Francisco Régis, e outros lugares...",
+   "nota": "nome do santo como o francês dá; a forma de uso é «São João Francisco Régis»; G"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "dans les jeux, dans les cabarets",
+   "traducao": "aos jogos, às tabernas",
+   "nota": "«cabaret» → «taberna»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "Savez-vous, M.F., ce que vous... ?",
+   "traducao": "Sabeis, meus irmãos, o que vós...?",
+   "nota": "frase interrompida da edição, mantida"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "Il est rapporté par saint Jean Climaque[^3], qu’un anachorète",
+   "traducao": "Conta-se por São João Clímaco[^3] que um anacoreta",
+   "nota": "«Il est rapporté» → «Conta-se» (6.3)"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "“ Ah ! mon ami, regarde cette croix",
+   "traducao": "“Ah! meu amigo, olha esta cruz",
+   "nota": "«tu» do próprio francês, dentro da fala de São Gregório"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "Ah ! pécheur ingrat, nous dira-t-il, vigne infructueuse, arbre stérile",
+   "traducao": "Ah! pecador ingrato, nos dirá ele, vinha infrutífera, árvore estéril",
+   "nota": "Jesus Cristo ao pecador: «tu» (R-L3-01)"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "Où croyez-vous être maintenant, mon père ?",
+   "traducao": "Onde credes estar agora, meu pai?",
+   "nota": "religiosos ao abade: «meu pai» e «vós» no plural dos religiosos; G"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "pour séduire cette personne ....",
+   "traducao": "para seduzir essa pessoa ....",
+   "nota": "quatro pontos como a edição dá"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "Veux-tu me demander pardon et je te pardonnerai.",
+   "traducao": "Queres pedir-me perdão e eu te perdoarei.",
+   "nota": "«tu» do próprio francês, Jesus Cristo ao moribundo"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "“ Eh bien ! lui dit Jésus-Christ, en lui jetant",
+   "traducao": "“Pois bem, lhe disse Jesus Cristo, lançando-lhe",
+   "nota": "«Eh bien !» → «Pois bem,»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "et, sans pouvoir trouver une seule excuse.",
+   "traducao": "e, sem poder achar uma só desculpa.",
+   "nota": "frase sem verbo principal, como a edição dá"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "demander vengeance à ce moment Hélas ! si le saint roi David",
+   "traducao": "pedir vingança nesse momento Ai, se o santo rei Davi",
+   "nota": "a edição não fecha a frase antes de «Hélas !»; mantido sem ponto"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "Hélas ! (qu’il y aura) de quoi rendre compte !",
+   "traducao": "Ai, (quanto haverá) de que prestar contas!",
+   "nota": "parêntese de 1883 que cobre «quanto haverá»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "Pour bien vous faire sentir combien le bon Dieu nous jugera rigoureusement ; ce qui n’est pas difficile à croire...",
+   "traducao": "Para vos fazer sentir bem quão rigorosamente o bom Deus nos julgará; o que não é difícil de crer...",
+   "nota": "anacoluto da edição, mantido"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "Ne sachant plus comment s’y prendre",
+   "traducao": "Não sabendo mais como proceder",
+   "nota": "«s’y prendre» → «proceder» (R-v38-03)"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "Ah ! Seigneur, n’aurez-vous pas pitié de moi, faites-moi souffrir tout ce que vous voudrez",
+   "traducao": "Ah! Senhor, não tereis piedade de mim, fazei-me sofrer tudo o que quiserdes",
+   "nota": "súplica a Deus, sem «?»; fica como a edição dá, em «vós»; G"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "fameusement[^7] aveugles",
+   "traducao": "famosamente[^7] cegos",
+   "nota": "«fameusement» guardado no texto; a nota 7 de 1883 o explica; G"
+  },
+  {
+   "bloco": "nota 1",
+   "frances": "Breves dies hominis sunt ;numerus mensium ejus apud te est. Job, XIV, 5.",
+   "traducao": "Breves dies hominis sunt; numerus mensium ejus apud te est. Jó 14,5.",
+   "nota": "latim com a pontuação brasileira; o «;» sem espaço depois, na edição, é erro de impressão"
+  },
+  {
+   "bloco": "nota 3",
+   "frances": "L’Echelle Sainte, septième degré.",
+   "traducao": "L’Echelle Sainte, sétimo degrau.",
+   "nota": "título de obra fica; «degré» → «degrau» por v14"
+  },
+  {
+   "bloco": "nota 5",
+   "frances": "DAN. V.",
+   "traducao": "Dn 5.",
+   "nota": "«DAN.» → «Dn», capítulo 5, sem versículo, como a edição"
+  }
+ ],
+ "exames": {
+  "paragrafo 3: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 59 e o português 55. A diferença de 4 vem de: «Hélas !» (4), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 5: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 67 e o português 59. A diferença de 8 vem de: «Hélas !» (7), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida. Mais uma frase no francês: em «ce que vous... ?» a edição põe espaço antes do «?», e a ferramenta conta o «?» sozinho como frase; em português («vós...?») não há esse espaço.",
+  "paragrafo 7: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 10 e o português 7. A diferença de 3 vem de: «Hélas !» (3), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 8: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 15 e o português 10. A diferença de 5 vem de: «Hélas !» (4), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida. Mais uma frase no francês: em «M.F... !» o «!» vem depois de um espaço e a ferramenta o conta sozinho; em português («meus irmãos...!») não.",
+  "paragrafo 9: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 35 e o português 30. A diferença de 5 vem de: «Hélas !» (4), «Eh bien !» (1) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 11: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 32 e o português 24. A diferença de 8 vem de: «Hélas !» (8), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 12: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 11 e o português 8. A diferença de 3 vem de: «Hélas !» (3), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 13: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 23 e o português 20. A diferença de 3 vem de: «Hélas !» (2), «Eh bien !» (1) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 16: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 10 e o português 8. A diferença de 2 vem de: «Hélas !» (1), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "nota 1 1893: francês": "A palavra «est» é do latim da Vulgata («apud te est») e não é francesa; o latim fica letra por letra (seção 6.8).",
+  "nota 4 1893: francês": "A palavra «des» é do título de obra («Vie des Pères du désert»), que fica como está (seção 6.8)."
+ }
+}
