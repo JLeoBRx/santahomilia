@@ -5,6 +5,78 @@
    "antes": "Que concluir de tudo isso, meus irmãos? Eis.",
    "depois": "Que concluir de tudo isso, meus irmãos? Ei-lo.",
    "motivo": "correção posterior: «Le voici» → «Ei-lo» (forma da casa, revisaoopus.md: «Le/La/Les voici» → «Ei-lo/Ei-la/Ei-los»; «Eis.» sozinho não fecha a pergunta); a entrega tinha posto «Eis.»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "talvez enfim isso enterneceria os vossos corações",
+   "depois": "talvez enfim isso enternecesse os vossos corações",
+   "motivo": "R-v73-01 (revisor): «talvez» antes do verbo pede o subjuntivo (R-v49-03)"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "julga-se bem diferentemente nas chamas todas essas faltas leves",
+   "depois": "julgam-se bem diferentemente nas chamas todas essas faltas leves",
+   "motivo": "R-v73-02 (revisor): G-06: na passiva com «se», o verbo concorda com «todas essas faltas leves»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "sem misericórdia[^6]. Se achastes",
+   "depois": "sem misericórdia[^6].” Se achastes",
+   "motivo": "R-v73-03 (revisor): G-01: a «“» depois da nota 6 lê-se como aspa de fecho, como no §1; a frase seguinte é de 1Pd 4,18 (nota 7), não do Rei-profeta, e não entra na citação dele"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "do homem pecador[^7]?”",
+   "depois": "do homem pecador[^7]?",
+   "motivo": "R-v73-04 (revisor): G-01: a aspa de fecho passa para depois da nota 6 (R-v73-03); a edição não tem aspa aqui"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "cujo só pensamento me faz morrer de pavor",
+   "depois": "cujo simples pensamento me faz morrer de pavor",
+   "motivo": "R-v73-05 (revisor): «dont la seule pensée»: «cujo só pensamento» não se diz; «só» não fica depois do possessivo (R-v63-03)"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "não satisfizemos ainda por um só pecado",
+   "depois": "ainda não tenhamos satisfeito por um só pecado",
+   "motivo": "R-v73-06 (revisor): «talvez» antes do verbo pede o subjuntivo (R-v49-03)"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "um leão de enorme grossura",
+   "depois": "um leão de enorme tamanho",
+   "motivo": "R-v73-07 (revisor): «d’une grosseur énorme»: «grossura» é decalque"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "com algum pouco de prazer",
+   "depois": "com um pouco de prazer",
+   "motivo": "R-v73-08 (revisor): «quelque peu de»: «algum pouco» é decalque"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "seríamos tão ingratos que recusássemos",
+   "depois": "seríamos tão ingratos a ponto de recusar",
+   "motivo": "R-v73-09 (revisor): «assez ingrats pour refuser»: a consecutiva com «tão… que» não leva subjuntivo"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "é ainda mais comovente",
+   "depois": "é ainda mais impressionante",
+   "motivo": "R-v73-10 (revisor): «frappant», como no v72 §8 («um fato impressionante»)"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "elas lhe sentem todo o preço",
+   "depois": "elas sentem todo o valor dele",
+   "motivo": "R-v73-11 (revisor): «elles en sentent tout le prix»: «lhe sentem o preço» não se constrói"
+  },
+  {
+   "bloco": "nota 5 1883",
+   "antes": "talvez isso enternecerá um pouco",
+   "depois": "talvez isso enterneça um pouco",
+   "motivo": "R-v73-12 (revisor): «talvez» antes do verbo pede o subjuntivo (R-v49-03)"
   }
  ],
  "duvidas": [
@@ -29,8 +101,8 @@
   {
    "bloco": "paragrafo 4",
    "frances": "malheur à l’homme, même le plus juste, si vous le jugez sans miséricorde[^6]. “ Si vous avez trouvé des taches dans le soleil",
-   "traducao": "ai do homem, mesmo o mais justo, se o julgardes sem misericórdia[^6]. Se achastes manchas no sol",
-   "nota": "aspa"
+   "traducao": "ai do homem, mesmo o mais justo, se o julgardes sem misericórdia[^6].” Se achastes manchas no sol",
+   "nota": "aspa [«traducao» acertada por R-v73-03]"
   },
   {
    "bloco": "paragrafo 5",

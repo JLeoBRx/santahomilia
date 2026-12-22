@@ -1,5 +1,42 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 5",
+   "antes": "que tanto se esforçava por conservar",
+   "depois": "que tinha tanto a peito conservar",
+   "motivo": "R-v70-01 (revisor): «avoir à cœur» é desejo, não esforço; como no §9 e no §15 do mesmo sermão («têm muito a peito», «Têm tanto a peito»)"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "lhe fazia conhecer a sua falta",
+   "depois": "lhe dava a conhecer a sua falta",
+   "motivo": "R-v70-02 (revisor): «faire connaître» → «dar a conhecer» (R-v59-10)"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "de que torturas e de que amarguras não devemos fazê-lo beber",
+   "depois": "que torturas e que amarguras não lhe devemos dar a beber",
+   "motivo": "R-v70-03 (revisor): G-12: «abreuver de» é dar de beber; «dar a beber amarguras» é a forma da língua, e «fazê-lo beber de» não se constrói"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "mas pouco conhecida dos homens!",
+   "depois": "mas demasiado pouco conhecida dos homens!",
+   "motivo": "R-v70-04 (revisor): «trop grand, mais trop peu connu»: o segundo «trop» tinha caído"
+  },
+  {
+   "bloco": "nota 2 1893",
+   "antes": "diz bem que Deus colocou",
+   "depois": "diz, de fato, que Deus colocou",
+   "motivo": "R-v70-05 (revisor): «dit bien… mais» é concessivo; «diz bem» lia-se «diz com acerto»"
+  },
+  {
+   "bloco": "nota 29 1883",
+   "antes": "Exemplo de Heliodoro batido pelos anjos.",
+   "depois": "Exemplo de Heliodoro açoitado pelos anjos.",
+   "motivo": "R-v70-06 (revisor): «battu»: o episódio de 2Mc 3, em que Heliodoro é açoitado; «batido» não se diz de pessoa"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "epigrafe",

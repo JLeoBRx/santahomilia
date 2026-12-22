@@ -1,5 +1,90 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "epigrafe",
+   "antes": "a fim de que eu não a destrua.",
+   "depois": "a fim de que eu não a destruísse.",
+   "motivo": "R-v75-01 (revisor): G-02: depois de «Procurei» e de «se apresentasse», «se opusesse», a correlação pede o imperfeito; o francês usa o presente porque não emprega mais o imperfeito do subjuntivo"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "Não teremos deixado uma cruz sem que encontremos outra.",
+   "depois": "Mal teremos deixado uma cruz, encontraremos outra.",
+   "motivo": "R-v75-02 (revisor): «Nous n’aurons pas quitté une croix que nous en trouverons une autre»: a construção francesa diz «mal… e já»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "para que lado que me volte",
+   "depois": "para onde quer que me volte",
+   "motivo": "R-v75-03 (revisor): «de quel côté que je me tourne»: «para que lado que» não se constrói"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "Eis. Devemos passar",
+   "depois": "Ei-las. Devemos passar",
+   "motivo": "R-v75-04 (revisor): «Les voici»: «Eis» sozinho não fecha a frase; como «Ei-lo» no v73 §18 e no v74 §12"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "Depois disso, meus irmãos, quem poderia duvidar",
+   "depois": "Diante disso, meus irmãos, quem poderia duvidar",
+   "motivo": "R-v75-05 (revisor): «D’après cela» não é temporal; como no v70 §11 («Diante disso»)"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "Pensamos bem que Deus pedirá contas",
+   "depois": "Quem pensa que Deus pedirá contas",
+   "motivo": "R-v75-06 (revisor): a pergunta positiva que 1883 fecha com «!» nega («ninguém pensa»); «Pensamos bem que…!» lia-se como afirmação (R-v55-19; como no v69 §13)"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "vários recusavam fazer-se cristãos a ter de se privar de tais prazeres.",
+   "depois": "vários preferiam não se fazer cristãos a privar-se de tais prazeres.",
+   "motivo": "R-v75-07 (revisor): «refusaient… plutôt que de se priver»: «recusar… a» não se constrói; a comparação pede «preferir… a»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "Deus não me pedirá, na hora da morte, se cumpriste",
+   "depois": "Deus não me perguntará, na hora da morte, se cumpriste",
+   "motivo": "R-v75-08 (revisor): «demander si»: a interrogativa indireta pede «perguntar»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "Não é preciso que isso te irrite",
+   "depois": "Isso não te deve irritar",
+   "motivo": "R-v75-09 (revisor): «Il ne faut pas que cela vous irrite»: proibição, não ausência de necessidade"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "dir-me-eis, dizeis mais do que há!",
+   "depois": "dir-me-eis, o senhor diz mais do que há!",
+   "motivo": "R-v75-10 (revisor): o auditório fala ao pregador: «o senhor» (R-v28-01; 6.2)"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "até esse ponto, de querer crer",
+   "depois": "a ponto de querer crer",
+   "motivo": "R-v75-11 (revisor): «jusqu’à ce point, que de vouloir croire»: decalque"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "a que condições vo-lo deram?",
+   "depois": "sob que condições vo-lo deram?",
+   "motivo": "R-v75-12 (revisor): «à quelles conditions»: em português, «sob que condições»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "não se meditam nessas assembleias!",
+   "depois": "não se meditam nessas assembleias?",
+   "motivo": "R-v75-13 (revisor): a edição fecha com «?»; o ponto de 1883 não se troca"
+  },
+  {
+   "bloco": "nota 2 1883",
+   "antes": "já que, separado de vós, só se sofre.",
+   "depois": "já que, separado de vós, não se faz senão sofrer.",
+   "motivo": "R-v75-14 (revisor): a nota cita o §2 com as mesmas palavras; a tradução da citação é a do §2"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "epigrafe",
@@ -64,8 +149,8 @@
   {
    "bloco": "paragrafo 11",
    "frances": "Pense-t-on bien que Dieu demandera compte même d’un centime dépensé mal à propos !",
-   "traducao": "Pensamos bem que Deus pedirá contas até de um tostão gasto a despropósito!",
-   "nota": "«tostão»"
+   "traducao": "Quem pensa que Deus pedirá contas até de um tostão gasto a despropósito!",
+   "nota": "«tostão» [«traducao» acertada por R-v75-06]"
   },
   {
    "bloco": "paragrafo 13",
@@ -76,14 +161,14 @@
   {
    "bloco": "paragrafo 13",
    "frances": "Dieu ne me demandera pas à l’heure de la mort, si vous avez rempli vos devoirs ; mais si je vous ai enseigné ce que vous deviez faire pour les bien remplir.",
-   "traducao": "Deus não me pedirá, na hora da morte, se cumpriste os teus deveres; mas se te ensinei o que devias fazer para cumpri-los bem.",
-   "nota": "«tu»"
+   "traducao": "Deus não me perguntará, na hora da morte, se cumpriste os teus deveres; mas se te ensinei o que devias fazer para cumpri-los bem.",
+   "nota": "«tu» [«traducao» acertada por R-v75-08]"
   },
   {
    "bloco": "paragrafo 13",
    "frances": "Il ne faut pas que cela vous irrite : votre pasteur fait son devoir. Mais, me direz-vous, les commandements de Dieu ne défendent pas la danse",
-   "traducao": "Não é preciso que isso te irrite: o teu pastor cumpre o seu dever. Mas, dir-me-eis, os mandamentos de Deus não proíbem a dança",
-   "nota": "«vós»"
+   "traducao": "Isso não te deve irritar: o teu pastor cumpre o seu dever. Mas, dir-me-eis, os mandamentos de Deus não proíbem a dança",
+   "nota": "«vós» [«traducao» acertada por R-v75-09]"
   },
   {
    "bloco": "paragrafo 15",

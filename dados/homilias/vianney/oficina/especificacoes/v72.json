@@ -1,5 +1,60 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 1",
+   "antes": "Os santos são como tantos espelhinhos",
+   "depois": "Os santos são como outros tantos pequenos espelhos",
+   "motivo": "R-v72-01 (revisor): «autant de petits miroirs»: «outros tantos», como no v40 e no v47 («como outros tantos carrascos», «tiranos», «soldados»)"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "no máximo te teriam feito perder a vida do corpo",
+   "depois": "ao menos só te teriam feito perder a vida do corpo",
+   "motivo": "R-v72-02 (revisor): «au moins on ne vous aurait fait perdre que»: «ao menos», como o francês"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "e logo que essa virtude se enfraqueceu numa moça, ela perde logo o temor de Deus",
+   "depois": "e, desde que essa virtude se enfraqueceu numa moça, ela logo perde o temor de Deus",
+   "motivo": "R-v72-03 (revisor): «dès que… bientôt»: «logo que… logo» repetia a palavra"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "Logo em seguida, ouviu uma voz",
+   "depois": "Imediatamente, ouviu uma voz",
+   "motivo": "R-v72-04 (revisor): «Tout aussitôt»: «em seguida» já estava na frase anterior («Vendo em seguida»)"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "a sua sombra só curava os doentes",
+   "depois": "só a sua sombra curava os doentes",
+   "motivo": "R-v72-05 (revisor): «leur ombre seule»: «só» antes do possessivo (R-v63-03)"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "a só vista desse quadro",
+   "depois": "só a vista desse quadro",
+   "motivo": "R-v72-06 (revisor): «la seule vue»: «só» antes do artigo (R-v63-03)"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "o respeito que levamos às imagens dos santos",
+   "depois": "o respeito que temos pelas imagens dos santos",
+   "motivo": "R-v72-07 (revisor): «porter du respect»: «levar respeito» é decalque"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "se refere a Deus só.",
+   "depois": "se refere só a Deus.",
+   "motivo": "R-v72-08 (revisor): «à Dieu seul»: «só» antes do nome (R-v63-03)"
+  },
+  {
+   "bloco": "nota 12 1893",
+   "antes": "t. VI, p.271.",
+   "depois": "t.VI, p.271.",
+   "motivo": "R-v72-09 (revisor): a referência fica como a edição dá, sem o espaço («t.V» na nota 7 e no v71 nota 8; os sermões fechados conservam «t.V», «t.II»)"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "cabecalho",

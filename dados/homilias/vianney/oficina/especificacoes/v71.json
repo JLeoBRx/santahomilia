@@ -1,5 +1,60 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 6",
+   "antes": "uma jovem de Franco-Condado",
+   "depois": "uma jovem do Franco-Condado",
+   "motivo": "R-v71-01 (revisor): G-08: o nome da região leva artigo em português"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "que a ridicularizavam e a punham em ridículo",
+   "depois": "que zombavam dela e a punham em ridículo",
+   "motivo": "R-v71-02 (revisor): «la raillaient et la tournaient en ridicule»: «ridicularizavam… em ridículo» repetia a mesma ideia; «railler» é zombar"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "se o meu confessor me tivesse dito outro tanto que o senhor",
+   "depois": "se o meu confessor me tivesse dito tanto quanto o senhor",
+   "motivo": "R-v71-03 (revisor): «autant que vous»: «outro tanto que» não se constrói"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "numa religião tão santa como é a nossa, ali se permitam tais abusos",
+   "depois": "numa religião tão santa como é a nossa, se permitam tais abusos",
+   "motivo": "R-v71-04 (revisor): G-16: o «y» do francês é pleonástico; «ali» repetia «numa religião»"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "desprezou e fugiu do mundo com cuidado",
+   "depois": "desprezou o mundo e dele fugiu com cuidado",
+   "motivo": "R-v71-05 (revisor): os dois verbos regem de modo diferente («desprezar o», «fugir de»)"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "preferiram a retirada às assembleias mundanas",
+   "depois": "preferiram o retiro às assembleias mundanas",
+   "motivo": "R-v71-06 (revisor): «la retraite»: o retiro; «retirada» é a do exército"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "Não é, pois, dizer que",
+   "depois": "Não é isso, pois, dizer que",
+   "motivo": "R-v71-07 (revisor): G-17: o sujeito («ce») faltava"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "“Que serve ao homem ganhar o universo",
+   "depois": "“De que serve ao homem ganhar o universo",
+   "motivo": "R-v71-08 (revisor): G-20: «servir» nesse sentido pede «de»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "Não é uma graça esses remorsos de consciência",
+   "depois": "Não são uma graça esses remorsos de consciência",
+   "motivo": "R-v71-09 (revisor): o verbo concorda com o sujeito plural («esses remorsos… essas perturbações, essas inquietações»)"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "epigrafe",
@@ -58,8 +113,8 @@
   {
    "bloco": "paragrafo 6",
    "frances": "Il est rapporté qu’une jeune demoiselle de Franche-Comté, nommée Angélique",
-   "traducao": "Conta-se que uma jovem de Franco-Condado, chamada Angélica",
-   "nota": "«Franco-Condado»"
+   "traducao": "Conta-se que uma jovem do Franco-Condado, chamada Angélica",
+   "nota": "«Franco-Condado» [«traducao» acertada por R-v71-01]"
   },
   {
    "bloco": "paragrafo 6",
@@ -106,14 +161,14 @@
   {
    "bloco": "paragrafo 6",
    "frances": "il est honteux que, dans une religion aussi sainte qu’est la nôtre, l’on s’y permette de tels abus",
-   "traducao": "é vergonhoso que, numa religião tão santa como é a nossa, ali se permitam tais abusos",
-   "nota": "passiva"
+   "traducao": "é vergonhoso que, numa religião tão santa como é a nossa, se permitam tais abusos",
+   "nota": "passiva [«traducao» acertada por R-v71-04]"
   },
   {
    "bloco": "paragrafo 9",
    "frances": "N’est-ce donc pas dire, qu’il n’y aura pas un homme sur la terre, qui ne trouve quelque saint dans son état",
-   "traducao": "Não é, pois, dizer que não haverá um homem sobre a terra que não ache algum santo no seu estado",
-   "nota": "«?»"
+   "traducao": "Não é isso, pois, dizer que não haverá um homem sobre a terra que não ache algum santo no seu estado",
+   "nota": "«?» [«traducao» acertada por R-v71-07]"
   },
   {
    "bloco": "paragrafo 13",
@@ -124,8 +179,8 @@
   {
    "bloco": "paragrafo 13",
    "frances": "“ Que sert à l’homme de gagner l’univers s’il vient à perdre son âme[^14] ? ”",
-   "traducao": "“Que serve ao homem ganhar o universo se vem a perder a sua alma[^14]?”",
-   "nota": "«Que serve»"
+   "traducao": "“De que serve ao homem ganhar o universo se vem a perder a sua alma[^14]?”",
+   "nota": "«Que serve» [«traducao» acertada por R-v71-08]"
   },
   {
    "bloco": "nota 4 1893",

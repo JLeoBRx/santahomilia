@@ -1,5 +1,48 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 1",
+   "antes": "Serão das profundezas de um sepulcro?",
+   "depois": "Será das profundezas de um sepulcro?",
+   "motivo": "R-v74-01 (revisor): «Serait-ce»: a pergunta é a da frase clivada («é… que»), invariável, como nas duas seguintes"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "antes": "Serão do alto desse belo céu",
+   "depois": "Será do alto desse belo céu",
+   "motivo": "R-v74-02 (revisor): «Serait-ce… que se font entendre»: na clivada o verbo «ser» fica no singular"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "antes": "Serão do fundo dos infernos",
+   "depois": "Será do fundo dos infernos",
+   "motivo": "R-v74-03 (revisor): idem"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "a pessoas chafurdadas numa ignorância grosseira",
+   "depois": "a pessoas atoladas numa ignorância grosseira",
+   "motivo": "R-v74-04 (revisor): «croupissant»: «chafurdar» não tem particípio adjetivo"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "revoltam-se contra o céu e contra a terra",
+   "depois": "queixam-se ao céu e à terra",
+   "motivo": "R-v74-05 (revisor): «s’en prennent au ciel et à la terre»: imputam, queixam-se; as almas do purgatório não se revoltam contra o céu, e a frase seguinte («invocam os anjos e os homens») é de súplica"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "nós (temos) passado o tempo da sua misericórdia",
+   "depois": "nós (passamos) o tempo da sua misericórdia",
+   "motivo": "R-v74-06 (revisor): G-17: «(avons) passé»; quando o auxiliar se funde no verbo, o parêntese envolve a palavra inteira (6.5); «temos passado» seria ação que continua"
+  },
+  {
+   "bloco": "nota 13 1883",
+   "antes": "A segunda parte deste Sermão, sendo quase idêntica à do precedente, julgamos inútil reproduzi-la.",
+   "depois": "Sendo a segunda parte deste Sermão quase idêntica à do precedente, julgamos inútil reproduzi-la.",
+   "motivo": "R-v74-07 (revisor): o sujeito da oração principal é «nós»; com o particípio absoluto do francês, a parte vai dentro da oração reduzida"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "epigrafe",
@@ -106,8 +149,8 @@
   {
    "bloco": "paragrafo 12",
    "frances": "nous avons péché, nous (avons) passé le temps de sa miséricorde",
-   "traducao": "pecamos, nós (temos) passado o tempo da sua misericórdia",
-   "nota": "«temos»"
+   "traducao": "pecamos, nós (passamos) o tempo da sua misericórdia",
+   "nota": "«temos» [«traducao» acertada por R-v74-06]"
   },
   {
    "bloco": "nota 5 1893",
@@ -136,8 +179,8 @@
   {
    "bloco": "nota 13 1883",
    "frances": "La seconde partie de ce Sermon étant à peu près identique à celle du précédent, nous croyons inutile de la reproduire.",
-   "traducao": "A segunda parte deste Sermão, sendo quase idêntica à do precedente, julgamos inútil reproduzi-la.",
-   "nota": "segunda parte"
+   "traducao": "Sendo a segunda parte deste Sermão quase idêntica à do precedente, julgamos inútil reproduzi-la.",
+   "nota": "segunda parte [«traducao» acertada por R-v74-07]"
   }
  ],
  "exames": {
