@@ -3240,3 +3240,75 @@ eterna».
   juntados à frase seguinte e pelas falas curtas do §12; cinco de palavra
   francesa, nas notas 1, 11, 13, 14 e 16, que são o latim e o título da
   obra. Nenhuma frase omitida.
+
+## v48 — Décimo terceiro domingo depois de Pentecostes, «Sobre a Absolvição»
+
+Tarefa 2-13, 22/12/2026. Conferência: `revisao-traducao/v48.json`. Do lote
+de dez (v39 a v48) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo
+tradutor (`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo
+revisor e revisão em `oficina/revisaoopus.md`. Cerca de 6.700 palavras em 19
+parágrafos e 17 notas (14 de 1893, 2 de 1883, 1 do projeto). Fecha o lote.
+O §1 parte das palavras de Jesus aos apóstolos e da lição de São Gregório
+Magno: o sacerdote deve examinar as disposições do pecador antes de lhe dar
+a absolvição. O sermão percorre depois os que não podem ser absolvidos e
+responde às queixas dos penitentes a quem a absolvição é adiada (§17–§19).
+
+- **Cabeçalho e epígrafe.** Duas linhas: «DÉCIMO TERCEIRO DOMINGO DEPOIS
+  DE PENTECOSTES» e «Sobre a Absolvição», com a maiúscula da edição. O
+  latim fica letra por letra, com o espaço antes dos dois pontos da edição;
+  «Os pecados serão perdoados àqueles a quem os perdoardes, e serão retidos
+  àqueles a quem os retiverdes.»; a referência → «(Jo 20,23)».
+- **Tratamento.** «Vós» aos fiéis, também onde a frase não tem marca de
+  singular: no §12 («que não o saudeis de boa vontade, que eviteis a sua companhia», G-04) e no §18
+  («Quereis saber o que é uma pessoa que fala desse modo», G-01). «Tu» nos
+  sete «mon ami», até o fim de cada trecho, e na fórmula da absolvição,
+  «Eu te absolvo» (§4, §17; R-v48-03, R-v48-18). No diálogo do §18 e do
+  §19, o penitente fala ao confessor com deferência, «o senhor» («o senhor
+  recebeu bem um tal», R-v48-20), e o confessor responde em «tu» («Dizes
+  que conheces outros mais culpados que tu, que passaram.»), como a
+  seção 6.2 pede.
+- **Parênteses de 1883.** Os vinte e nove, cada um em volta da palavra
+  portuguesa correspondente; no §6, «para (não) o saber» (R-v48-06), com o
+  parêntese na negação, como 1883. Vinte e oito fecham; no §15 a edição
+  abre um parêntese e não o fecha («recusar a absolvição a ([^15]aqueles
+  que são escandalosos»): o sinal fica como está impresso, e a nota 15, do
+  projeto, diz isso (G-06).
+- **O que ficou como a edição dá.** A aspa de abertura que falta no §6
+  («Quando dizeis: Creio na comunhão dos santos,” é como se»); a frase
+  interrompida do §6 («arder lá durante a eternidade se...») e os cinco
+  pontos do §18 («tanto quanto eu, a.....»); nas notas, «2Pd 2,2» sem o
+  ponto final (nota 11), embora a citação do §11, «voltam ao seu
+  vômito[^11]», seja o provérbio que 2Pd 2,22 retoma de Pr 26,11; «Ex
+  30,18.» (nota 4) e «Lc 21,19.» (nota 9) (G-07).
+- **Erros da edição lidos pelo sentido.** «de d’État» (§9), lido «de
+  l’État»: «segundo as leis da Igreja e do Estado».
+- **Vocabulário.** «maîtres et maîtresses» → «aos patrões e patroas» (§6,
+  G-02), a forma da casa desde o v07; os títulos das orações, «o
+  Pai-Nosso, a Ave-Maria, o Creio em Deus, o Confesso a Deus» (§6, G-03);
+  «Malheur à celui» → «Ai daquele por quem vem o escândalo[^16].» (§15);
+  os juramentos do §16 em português onde o são («Meu Deus, sim; meu Deus,
+  não; minha fé») e em francês onde são interjeições sem equivalente
+  («pardi, parbleu, mâtin»), com as iniciais como a edição; «à l’article
+  de la mort» → «em artigo de morte» (§13, §18; G-05); «plutôt que de
+  retomber» → «em vez de recair» (§11); «le voici» → «ei-lo» (§5, §11);
+  «trop» → «bem demais» (§17, R-v48-13).
+- **Notas.** As catorze de 1893: as referências bíblicas no padrão
+  brasileiro («At 1,3.9.», R-v48-29); a nota 6, em prosa, traduzida, com o
+  título do sermão do Padre Lejeune («Ver o Padre Lejeune, t. VIII Sermão
+  CCXVI, para o dia de Natal, Dos três nascimentos do Filho de Deus.»). As
+  duas de 1883, do Venerável, traduzidas (notas 5 e 17). As referências não
+  foram conferidas contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; vinte e nove correções do revisor, todas na conferência (29
+  mudanças, 26 dúvidas): as acima, «me direz-vous» → «dir-me-eis» (§18 duas
+  vezes, §19), «que talvez nunca tenham rezado a Deus» (§1), «tão
+  perdoados, tão apagados como se» (§4), «seríeis condenados» (§5),
+  «abençoou-o» (§9), «só esse pecado» (§10), «nem dizer mal delas» (§12),
+  «nunca saiais» (§17), «recusar-vo-la» (§17), «Deus como era» (§17), «Que
+  desgraça é para um sacerdote» (§17), «não se deve escutá-lo» (§18), «que
+  mal tão grande fiz eu, pois?» (§18, duas vezes) e «onde estaremos em
+  breve um e outro» (§19).
+- **Avisos.** Cinco de frases (§1, §10, §11, §17, §19), pelas falas curtas
+  do diálogo e pelos «Ai,» juntados à frase seguinte. Nenhuma frase
+  omitida.
