@@ -23,7 +23,7 @@ seção 9).
 |---|---|---|
 | 1 | v27 | aprovado na revisão 2 e fechado (2026-12-21): `portugues/v27.txt`, `revisao-traducao/v27.json`, entrada no diário oficial; aprovado pelo responsável em 2026-12-21 |
 | 2 | v28 | aprovado na revisão 2 e fechado (2026-12-22): `portugues/v28.txt`, `revisao-traducao/v28.json`, entrada no diário oficial; aprovado pelo responsável em 2026-12-22 («Aprovar v28 e seguir») |
-| 3 | v29 a v38 (lote de 10) | autorizado pelo responsável em 2026-12-22; entregue pelo tradutor; revisão 1 do lote (2026-12-22): DEVOLVIDO, os dez; com o tradutor, para a resposta |
+| 3 | v29 a v38 (lote de 10) | autorizado pelo responsável em 2026-12-22; entregue pelo tradutor; revisão 1 do lote (2026-12-22): DEVOLVIDO, os dez; resposta entregue; revisão 2 do lote (2026-12-22): APROVADO PARA FECHAMENTO, os dez; fechamento pelo revisor, um sermão por commit |
 
 ## Próxima tarefa
 
@@ -1358,3 +1358,62 @@ deste lote).
    revisão 1 do vNN» e push. Siga para o próximo sem parar.
 3. **No fim:** commit «Vianney 2-12 (oficina): resposta à revisão 1 do lote
    v29 a v38», push, e pare. O responsável avisa o revisor.
+
+### Revisão 2 (lote v29 a v38) — 2026-12-22
+
+**Veredito: APROVADO PARA FECHAMENTO, os dez.**
+
+- **Texto:** as correções de todos os itens (R-v29-01 a R-v38-05 e os
+  gerais R-L3-01 a R-L3-04) foram aplicadas como pedidas. O revisor as
+  conferiu palavra por palavra no diff de cada rascunho, entre a revisão 1
+  (8284822) e a resposta (e163b38). Nenhum item foi contestado, e nenhuma
+  mudança ficou fora dos itens ou das varreduras pedidas.
+- **Casos que o tradutor achou sozinho**, todos certos:
+  - R-L3-03, perguntas negativas fechadas com ponto: v29 §4 («n’avais-je pas
+    raison» → «tinha eu bem razão»), v30 §16 («n’avez-vous pas vu» →
+    «certamente viste»), v36 §8 («Ne voyez-vous pas que» → «Vês bem que»);
+  - R-L3-01, tratamento: v36 §8, a fala ao «meu amigo» que faz as funções
+    de Pilatos, em «tu».
+- **Fórmulas (R-L3-02):** em cada sermão, o número de «Ai,» é igual ao de
+  «Hélas» do francês (112 nos dez), e o de «Pois bem,» ao de «Eh bien» (26;
+  um deles é o «Eh ! bien» de v29 §13). Não sobrou nenhuma forma excluída.
+  Os «grande pecado» que ficaram são «grande pecador» e, em v34, o «grand
+  péché» do francês; o «cura» de v35 é a cura do corpo, e o de v30, o
+  título «cura d’Ars».
+- **Correção do revisor:** a revisão 1 contou 96 «Ai!» e 16 «Hélas» certos.
+  A contagem refeita dá 97 e 15 (os 112 do francês). A lista de casos
+  mandada ao tradutor estava completa; só a soma estava errada.
+- **Documentação:**
+  - os dez têm a seção «Resposta à revisão 1», com APLICADO e o antes e o
+    depois literais de cada item;
+  - as 26 linhas do log corrigidas no lugar têm o texto antigo guardado na
+    resposta (v29: 1, v30: 2, v31: 5, v34: 2, v35: 1, v36: 3, v37: 10,
+    v38: 2);
+  - cada correção entrou na especificação como mudança, e as partes F foram
+    atualizadas.
+- **Verificações:**
+  - `medir-rascunho`: 0 erros nos dez; os avisos que restam (v29: 6, v30: 6,
+    v31: 1, v32: 1, v33: 4, v34: 5, v35: 1, v36: 7, v37: 12, v38: 5) têm
+    exame escrito;
+  - `verificar-espec` e `verificar-diario`: 0 nos dez;
+  - testes: 605, 0 falhas, antes do aviso de fórmula; 630, 0 falhas,
+    depois dele.
+- **Aviso automático das fórmulas fixas** (be7e233, autorizado pelo
+  responsável em 2026-12-22): `medir-rascunho` agora acusa, em cada bloco,
+  a fórmula da seção 6.3 sem a forma fixada e as formas excluídas. Rodado
+  nos rascunhos como foram entregues, acusa 96 blocos; nos rascunhos
+  corrigidos, nenhum. A seção 7 das instruções diz o que fazer com ele.
+
+**Fechamento (revisor, 2026-12-22):** um sermão por vez, na ordem, cada um
+com o seu commit:
+
+- o rascunho passa, sem mudança, para `portugues/vNN.txt`;
+- a conferência é gravada em `revisao-traducao/vNN.json` com
+  `traducao.py registrar`;
+- a entrada «## vNN» vai para o `DIARIO-DA-TRADUCAO.md`, escrita pelo
+  revisor a partir da parte F;
+- o registro editorial ganha a tarefa 2-12 e o sermão na lista dos
+  traduzidos.
+
+`oficina/especificacoes/vNN.json` e as seções «## vNN» do diário de
+trabalho ficam como histórico.
