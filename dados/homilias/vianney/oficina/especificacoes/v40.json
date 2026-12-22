@@ -1,0 +1,201 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "epigrafe",
+   "frances": "Videns Jesus civitatem, fevit super illam. / Jésus voyant la ville, pleura sur elle. / (Saint Luc, XIX, 41.)",
+   "traducao": "Videns Jesus civitatem, fevit super illam. / Jesus, vendo a cidade, chorou sobre ela. / (Lc 19,41)",
+   "nota": "o latim fica com «fevit», como a edição dá; a tradução em terceira pessoa; o parêntese de referência sem ponto"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Si, du moins, tu connaissais les grâces que je viens t’apporter",
+   "traducao": "Se, ao menos, conhecesses as graças que venho trazer-te",
+   "nota": "Jesus a Jerusalém em «tu», como o francês"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "N’est-ce pas pour nous que Jésus-Christ a dit en pleurant",
+   "traducao": "Foi bem por nós que Jesus Cristo disse chorando",
+   "nota": "pergunta negativa fechada com ponto: sentido afirmativo, sem «?»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Est-il bien possible que nous soyons insensibles à tant de malheurs ?...",
+   "traducao": "Será bem possível que sejamos insensíveis a tantas desgraças?...",
+   "nota": "«bien» fica como «bem»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "Qu’entendez-vous, quand vous dites que l’âme de l’homme est un esprit créé à l’image de Dieu ?",
+   "traducao": "Que entendes, quando dizes que a alma do homem é um espírito criado à imagem de Deus?",
+   "nota": "a pergunta do catecismo a uma criança: «tu»; G-01"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "C’est, vous dit l’enfant, que cette âme a",
+   "traducao": "É, diz-lhe a criança, que essa alma tem",
+   "nota": "a resposta da criança: «diz-lhe»; G-01"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "Il n’y a pas (jusqu’à) la moindre chose que nous fassions",
+   "traducao": "Não há (até) a menor coisa que façamos",
+   "nota": "o parêntese envolve «até»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "n’a rien de différent de (celle des) anges",
+   "traducao": "em nada difere (da dos) anjos",
+   "nota": "o parêntese envolve «da dos»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "“ Vous m’êtes si agréable, lui dit Jésus-Christ",
+   "traducao": "“Tu me és tão agradável, disse-lhe Jesus Cristo",
+   "nota": "Jesus Cristo a Santa Teresa em «tu»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "“ O mon corps, s’écrie saint Bernard, que vous êtes heureux",
+   "traducao": "“Ó meu corpo, exclama São Bernardo, como sois feliz",
+   "nota": "apóstrofe ao corpo: «vós»; G-02"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Prophète, si vous voulez obtenir le pardon de ce peuple ingrat, allez, courez",
+   "traducao": "Profeta, se queres obter o perdão desse povo ingrato, vai, corre",
+   "nota": "o Senhor a Amós em «tu» (marca: «Prophète»)"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "afin qu’ils comprennent par là combien la perte de leurs âmes m’est sensible. ”",
+   "traducao": "a fim de que compreendam por aí quanto a perda das suas almas me é dolorosa.”",
+   "nota": "«sensible» → «dolorosa» no fim da fala; G-03"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Si à force... accablé de fatigue",
+   "traducao": "Se à força... acabrunhado de fadiga",
+   "nota": "a frase interrompida da edição, mantida"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "que vos péchés soient noyés dans vos larmes[^3].",
+   "traducao": "que os vossos pecados sejam afogados nas vossas lágrimas[^3].",
+   "nota": "a edição passa do «tu» ao «vós»; mantido; G-04"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "Mais, Seigneur, lui dit le prophète, que vais-je faire pour vous engager à détourner vos regards de colère de dessus votre peuple. “ Prends un sac",
+   "traducao": "Mas, Senhor, disse-lhe o profeta, que farei para vos levar a desviar os vossos olhares de ira de cima do vosso povo. “Toma um saco",
+   "nota": "as aspas da edição mantidas (uma aspa abre sem a anterior fechar)"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "saint Jean Calybite[^5]",
+   "traducao": "São João Calibita[^5]",
+   "nota": "«Calibita», sem precedente"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "saint Alexis",
+   "traducao": "Santo Aleixo",
+   "nota": "precedente v25"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "Après qu’elle le lui eût promis",
+   "traducao": "Depois que ela lho prometeu",
+   "nota": "o subjuntivo do francês vira indicativo"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Il l’appelle son enfant, sa sœur",
+   "traducao": "Chama-a a sua filha, a sua irmã",
+   "nota": "«son enfant» → «a sua filha»; G-05"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "voyez-le pris, lié, garrotté, jeté par terre",
+   "traducao": "vede-o preso, atado, amarrado, jogado por terra",
+   "nota": "«garrotté» → «amarrado»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Est-ce bien là, M.F., un amour digne d’un Dieu qui est l’amour !",
+   "traducao": "Será bem esse, meus irmãos, um amor digno de um Deus que é o amor!",
+   "nota": "pergunta positiva fechada com «!»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "Le Seigneur fit un jour voir à un prophète une âme en état de péché, il nous dit",
+   "traducao": "O Senhor fez ver um dia a um profeta uma alma em estado de pecado, diz-nos",
+   "nota": "a vírgula entre as orações fica como a edição dá"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "voyez-vous toutes ces foules de saints qu’il nourrit d’une manière miraculeuse.",
+   "traducao": "vedes vós todas essas multidões de santos que alimenta de maneira milagrosa.",
+   "nota": "pergunta com inversão fechada com ponto; G-06"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "sainte Christine, vierge et martyre[^9]",
+   "traducao": "Santa Cristina, virgem e mártir[^9]",
+   "nota": "«Cristina», sem precedente"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "II commanda au bourreau d’attacher",
+   "traducao": "Mandou ao carrasco atar",
+   "nota": "«II» por «Il»: erro da edição"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "Dion, qui fut son successeur",
+   "traducao": "Dion, que foi seu sucessor",
+   "nota": "«Dion», sem precedente"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "D’autres fois, le démon ne vient-il pas nous représenter les images les plus sales et les plus impures.",
+   "traducao": "Outras vezes, certamente, o demônio vem nos representar as imagens mais sujas e mais impuras.",
+   "nota": "pergunta negativa fechada com ponto: sentido afirmativo"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "Mon ami, c’est le démon qui est fâché que vous puissiez sauver votre âme, combattez-le.",
+   "traducao": "Meu amigo, é o demônio que está zangado de que possas salvar a tua alma, combate-o.",
+   "nota": "o superior ao religioso: «tu»"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "frances": "nous la laissons périr de misère",
+   "traducao": "deixamo-la perecer de miséria",
+   "nota": "a ênclise de «-la» depois de «mos»: «deixamo-la»"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "Ces deux hommes, que vous voyez, sont l’image",
+   "traducao": "Esses dois homens, que vedes, são a imagem",
+   "nota": "a voz ao sonhador: «vós», como o francês; G-07"
+  },
+  {
+   "bloco": "nota 11",
+   "frances": "Est via quae videtur homini justa : nivissima autem ejus deducunt ad mortem.",
+   "traducao": "Est via quae videtur homini justa: nivissima autem ejus deducunt ad mortem.",
+   "nota": "«nivissima» fica como a edição dá; sem espaço antes dos dois pontos"
+  }
+ ],
+ "exames": {
+  "paragrafo 1: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 19 e o português 15. A diferença de 4 vem de: «Hélas !» (4), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 4: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 17 e o português 15. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 7: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 5 e o português 3. A diferença de 2 vem de: «Hélas !» (1), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 15: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 6 e o português 4. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 21: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 13 e o português 10. A diferença de 3 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "nota 5 1893: francês": "A palavra «des» é do título de obra («Vie des Pères du désert»), que fica como está (seção 6.8).",
+  "nota 9 1893: francês": "As palavras «des» e «les» são do título de obra («Les Vies des Saints, de Ribadeneira»), que fica como está (seção 6.8).",
+  "nota 11 1893: francês": "A palavra «est» é do latim da Vulgata («Est via quae videtur…»); o latim fica letra por letra (seção 6.8)."
+ }
+}
