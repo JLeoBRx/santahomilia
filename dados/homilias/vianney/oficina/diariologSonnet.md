@@ -18914,3 +18914,337 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
 - Lote v49 a v58: este sermão está entregue; os seguintes seguem sem interrupção.
 - Entregue para revisão.
+
+## v75 — Sermão para a Festa do Santo Padroeiro (ciclo 7)
+
+### A. Ficha
+
+- Sermão v75, tomo 4, ordem 12 no tomo; tarefa 2-16 (o registro é feito pelo revisor, não por mim).
+- Rascunho: `oficina/rascunhos/v75.txt`. Especificação: `oficina/especificacoes/v75.json`.
+- Tamanho (só parágrafos): 19 parágrafos; francês 5859 palavras, português 5233 (razão 0.89). 13 «M.F.» no francês, 13 «meus irmãos» no português.
+- Notas: 16 (de 1893: 1, 3, 5, 6, 7, 9, 10, 11, 12, 13, 14, 16; de 1883: 2, 4, 8, 15).
+- «mon ami» (e variantes de apóstrofe a um só ouvinte) no francês: 0. Cada ocorrência tem linha de tratamento no log, com o começo e o fim de cada trecho em «tu» e a marca de singular.
+- Parênteses de 1883: 13 «(» no francês, o mesmo número no português (a ferramenta confere por bloco); cada um tem linha no log.
+- Cabeçalho: duas linhas, como a edição: «SERMÃO» e «PARA A FESTA DO SANTO PADROEIRO», sem chamada de nota. Epígrafe: o latim letra por letra em uma linha, com o espaço antes do «;» como a edição (a ferramenta só o aceita no latim da epígrafe); a linha francesa «J’ai cherché parmi eux un homme qui se présentât comme un rempart…» → «Procurei entre eles um homem que se apresentasse como um baluarte…»; a referência «(Ézéch., XXII, 30.)» → «(Ez 22,30)».
+- Plano do sermão: §1 o amor de Deus que dá a cada paróquia um santo Padroeiro, e o plano em dois pontos; I. (§2–§8) os benefícios da proteção do Padroeiro (os perigos da vida, o Padroeiro que vela sobre os nossos bens e a nossa saúde, que intercede junto a Deus como Moisés, como o jardineiro, na hora da morte); II. (§9–§19) as nossas obrigações: passar santamente o dia da festa (§9–§10) e a condenação das festas profanas e da dança (§11–§19, com o diálogo do §13 e os mandamentos e sacramentos que a dança faz profanar). O Padroeiro é São Sisto (nota 8 de 1883).
+- Personagens: Jó, Elias, Jeremias e Davi (§2); uma mãe e Jesus Cristo (§3); Santo Antônio (§3); São Bernardo e Moisés (§6); o senhor da árvore e o jardineiro (§7); uma boa religiosa do Canadá (§8); o interlocutor do §13 («mon ami»), Tertuliano (§12); São João Crisóstomo (§15); Santo Efrém e Santo Agostinho (§16); Aix-la-Chapelle, São Carlos Borromeu, Santo Ambrósio (§17); São Sisto (§18); Santa Madalena de Pazzi e São Domingos (§19).
+- Particularidades: um só «mon ami», em «– Mon ami, vous vous trompez : ou vous serez religieux, ou vous serez damné.» (§13), que abre o «tu» dirigido ao interlocutor («enganas-te», «serás», «dizes», «teu pastor», «dir-to») até «Mais, me direz-vous», que o devolve ao «vós». O «tu» entra também nas falas de relato a uma só pessoa: Deus a Elias («Ainda te restam»), Jesus à mãe de dois filhos (§3), Deus a Moisés («não rogues»), o senhor ao jardineiro e o jardineiro ao senhor (§7, como no v68), o anjo a Elias (nota 2). O auditório e as almas ao auditório em «vós».
+- Latim no corpo do sermão: nenhum; só na epígrafe. Parênteses de 1883: treze — «(sobre nós)» §4; «(fazer)» e «(doenças)» §5; «(alma)» §7; «(de Deus)» §9; «(dançar)» e «(bem melhor)» §14; «(vós)», «(ser)» e «(Ordem)» §16; «(bons)» §17; «(entregou)» e «(ser)» §18. Notas: 16 (5 de 1883: 2, 4, 8, 15; de 1893: 1, 3, 5, 6, 7, 9, 10, 11, 12, 13, 14, 16); a nota 15 (1883) explica «courir» em «laissant courir[^15] vos enfants» («Aller dans les fêtes»): o texto fica ao pé da letra, «deixando correr», e a nota é traduzida; a nota 16 é só de Ribadeneira, com nome e data, e fica em francês.
+- Lições dos ciclos anteriores aplicadas: citações copiadas do arquivo e `verificar-diario` rodado antes da entrega; «antes» literal guardado em cada mudança; «tu» em relato e em «mon ami» (R-L3-01); fórmulas fixas (6.3); pergunta negativa fechada com ponto, em sentido afirmativo (R-L3-03); plural ao auditório; notas de 1883 que explicam uma palavra francesa (a palavra fica no texto); «1Pd».
+
+### B. Log, parágrafo a parágrafo
+
+#### Cabeçalho e epígrafe
+
+- v75-cab-01 | estrutura | FR: «SERMON / POUR LA FÊTE DU SAINT PATRON» | PT: «SERMÃO / PARA A FESTA DO SANTO PADROEIRO» | duas linhas na ordem do francês, em maiúsculas como a edição | precedente: ponto de atenção do ciclo 7 (cabeçalhos) | confiança: alta
+- v75-epi-01 | latim | FR: «Quæsivi de eis virum, qui interponeret sepem ; et staret oppositum contra me pro terra, ne dissiparem eam.» | PT: «Quæsivi de eis virum, qui interponeret sepem ; et staret oppositum contra me pro terra, ne dissiparem eam.» | latim letra por letra, em uma linha, com o espaço antes do «;» da edição (permitido no latim da epígrafe) | precedente: INSTRUCOES 6.8 | confiança: alta
+- v75-epi-02 | referência | FR: «(Ézéch., XXII, 30.)» | PT: «(Ez 22,30)» | «Ézéch.» → «Ez»; romano → arábico; sem ponto final | precedente: grep: «Ez 22» (v47) | confiança: alta
+
+#### §1
+
+- v75-§1-01 | fórmula | FR: «Dieu, M.F., peut-il nous montrer son amour et sa tendresse pour les hommes» | PT: «Pode Deus, meus irmãos, mostrar-nos o seu amor e a sua ternura pelos homens» | «M.F.» → «meus irmãos» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v75-§1-02 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (2 no francês, 2 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v75-§1-03 | tratamento | FR: «“ Lorsque ma justice me forcera à vous punir, cherchez parmi vous un de mes amis» | PT: «“Quando a minha justiça me forçar a punir-vos, procurai entre vós um dos meus amigos» | Deus ao povo (plural): «vós» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v75-§1-04 | vocabulário | FR: «il a voulu encore nous donner à chacun un saint Patron pour veiller continuellement sur nous» | PT: «quis ainda dar-nos a cada um um santo Padroeiro para velar continuamente sobre nós» | «saint Patron» → «santo Padroeiro» | precedente: grep: «santo padroeiro» (v16) | confiança: média
+- v75-§1-05 | sintaxe | FR: «Quel est mon dessein, M.F. ? le voici.» | PT: «Qual é o meu desígnio, meus irmãos? ei-lo.» | «le voici» → «ei-lo» | precedente: revisaoopus.md («Le/La/Les voici» → «Ei-lo/Ei-la/Ei-los») | confiança: alta
+
+#### §2
+
+- v75-§2-01 | sintaxe | FR: «il faudrait pouvoir vous faire comprendre aussi, les dangers auxquels nous sommes exposés» | PT: «seria preciso poder fazer-vos compreender também os perigos a que estamos expostos» | vírgula depois de «aussi» retirada | precedente: INSTRUCOES 6.4 | confiança: alta
+- v75-§2-02 | sintaxe | FR: «C’est, le monde, par ses mauvais exemples ; le démon, par ses tentations ; notre chair, par sa pente au mal.» | PT: «São o mundo, pelos seus maus exemplos; o demônio, pelas suas tentações; a nossa carne, pela sua inclinação ao mal.» | vírgula depois de «C’est» retirada; «C’est» → «São» (concordância) | precedente: INSTRUCOES 6.4 | confiança: alta
+- v75-§2-03 | nome próprio | FR: «Job, ce grand saint de l’Ancien Testament, nous fait le plus beau portrait de la vie de l’homme» | PT: «Jó, esse grande santo do Antigo Testamento, faz-nos o mais belo retrato da vida do homem» | «Job» → «Jó» | precedente: grep: «Jó» (portugues/) | confiança: alta
+- v75-§2-04 | nome próprio | FR: «Élie fuyant la colère de la reine Jézabel, alla se cacher dans une caverne» | PT: «Elias, fugindo da cólera da rainha Jezabel, foi esconder-se numa caverna» | «Élie» → «Elias»; «Jézabel» → «Jezabel» | precedente: grep: «Elias» (v10, v17, v41), «Jezabel» (v07, v45, v58) | confiança: alta
+- v75-§2-05 | sintaxe | FR: «puisque séparé de vous l’on ne fait que souffrir» | PT: «já que, separado de vós, não se faz senão sofrer» | «l’on ne fait que» → «não se faz senão», sem pronome oblíquo | precedente: lições do ciclo 7 («se» indeterminado) | confiança: alta
+- v75-§2-06 | tratamento | FR: «Le Seigneur lui répondit: “ Il te reste encore bien des années à souffrir[^2]. ”» | PT: «O Senhor lhe respondeu: “Ainda te restam muitos anos a sofrer[^2].”» | Deus a Elias: «tu» (o francês já usa «te») | precedente: nenhum | confiança: alta
+- v75-§2-07 | nome próprio | FR: «Un jour que Jérémie considérait combien l’homme est misérable en ce monde» | PT: «Um dia em que Jeremias considerava quanto o homem é miserável neste mundo» | «Jérémie» → «Jeremias» | precedente: grep: «Jeremias» (v32, v33, v40) | confiança: alta
+- v75-§2-08 | tratamento | FR: «“ Oh ! Seigneur, m’allez-vous laisser encore bien longtemps sur la terre ; de grâce, faites que mes maux finissent bientôt ! ”» | PT: «“Oh! Senhor, ides deixar-me ainda muito tempo na terra; por favor, fazei que os meus males cessem logo!”» | oração: «vós» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v75-§2-09 | sintaxe | FR: «pour voler vers vous[^3][^4].» | PT: «para voar até vós[^3][^4].» | a citação de Davi fica sem aspa de fecho, como a edição | precedente: nenhum | confiança: média
+
+#### §3
+
+- v75-§3-01 | tratamento | FR: «Un jour une mère se présenta à lui, en disant: “ Seigneur, j’ai une grâce à vous demander» | PT: «Um dia uma mãe se apresentou a ele, dizendo: “Senhor, tenho uma graça a pedir-vos» | a mãe a Jesus: «vós» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v75-§3-02 | tratamento | FR: «“ Vous ne savez pas ce que vous demandez ; cette grâce appartient à mon Père, pour moi, voilà tout ce que je puis vous donner» | PT: «“Não sabes o que pedes; essa graça pertence a meu Pai; quanto a mim, eis tudo o que posso dar-te» | Jesus à mãe (uma só pessoa, fora da oração): «tu» | precedente: R-L3-01 | confiança: média
+- v75-§3-03 | vocabulário | FR: «“ Bienheureux ceux qui pleurent, parce qu’un jour ils seront consolés» | PT: «“Bem-aventurados os que choram, porque um dia serão consolados» | «bienheureux» → «bem-aventurados» | precedente: nenhum | confiança: alta
+- v75-§3-04 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v75-§3-05 | vocabulário | FR: «“ Hélas ! s’écrie saint Antoine, quel est celui qui ne tombera pas dans les pièges que Satan et le monde tendent continuellement[^7] ? ”» | PT: «“Ai, exclama Santo Antônio, quem é aquele que não cairá nas armadilhas que Satanás e o mundo armam continuamente[^7]?”» | «Hélas !» → «Ai,»; «Satan» → «Satanás» | precedente: grep: «Satanás» (v12, v15, v34) | confiança: alta
+- v75-§3-06 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+
+#### §4
+
+- v75-§4-01 | vocabulário | FR: «Mais quel bonheur pour nous, d’avoir pour Patron un si grand saint[^8]» | PT: «Mas que felicidade para nós ter por Padroeiro um tão grande santo[^8]» | vírgula depois de «nous» retirada | precedente: INSTRUCOES 6.4 | confiança: alta
+- v75-§4-02 | paren | FR: «dont toute l’occupation est de veiller (sur nous)» | PT: «cuja única ocupação é velar (sobre nós)» | parêntese de 1883 mantido | precedente: INSTRUCOES 6.6 | confiança: alta
+- v75-§4-03 | parêntese | FR: «(sur nous)» | PT: «(sobre nós)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v75-§4-04 | tratamento | FR: «Il nous dit, à tous, pour nous encourager : “ Faites ce que j’ai fait, vivez comme j’ai vécu» | PT: «Diz-nos a todos, para nos animar: “Fazei o que eu fiz, vivei como vivi» | o santo ao auditório (plural): «vós» | precedente: INSTRUCOES 6.2 | confiança: alta
+
+#### §5
+
+- v75-§5-01 | paren | FR: «tout cela, afin de nous (faire) périr de misère. Plusieurs (maladies) que nous éprouvons» | PT: «tudo isso, a fim de nos (fazer) perecer de miséria. Muitas (doenças) que experimentamos» | parênteses de 1883 mantidos | precedente: INSTRUCOES 6.6 | confiança: alta
+- v75-§5-02 | parêntese | FR: «(faire)» | PT: «(fazer)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v75-§5-03 | parêntese | FR: «(maladies)» | PT: «(doenças)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v75-§5-04 | vocabulário | FR: «il fut contraint d’aller se mettre sur un fumier» | PT: «foi obrigado a ir pôr-se sobre um monturo» | «fumier» → «monturo» | precedente: grep: «monturo» (v25, v14) | confiança: alta
+- v75-§5-05 | sintaxe | FR: «Hélas ! que de fois, sans notre saint Patron, Dieu nous aurait punis» | PT: «Ai, quantas vezes, sem o nosso santo Padroeiro, Deus nos teria punido» | «Hélas !» → «Ai,» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v75-§5-06 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+
+#### §6
+
+- v75-§6-01 | vocabulário | FR: «Saint Bernard a bien raison de dire, que le saint Patron est le médiateur entre Jésus-Christ et les fidèles» | PT: «São Bernardo tem bem razão em dizer que o santo Padroeiro é o mediador entre Jesus Cristo e os fiéis» | «médiateur» → «mediador»; vírgula retirada | precedente: grep: «mediador» (v07, v30, v53) | confiança: alta
+- v75-§6-02 | tratamento | FR: «“ Moïse, dit le Seigneur, ne prie pas, parce que je ne veux pas le pardonner. ”» | PT: «“Moisés, diz o Senhor, não rogues, porque não quero perdoar-lhe.”» | Deus a Moisés: «tu» (o francês já usa «prie») | precedente: nenhum | confiança: alta
+- v75-§6-03 | tratamento | FR: «“Seigneur, lui dit Moise, de grâce, pardonnez ce peuple ! ”» | PT: «“Senhor, disse-lhe Moisés, por favor, perdoai este povo!”» | oração: «vós»; «Moise» da edição lido «Moïse» | precedente: sentido | confiança: alta
+- v75-§6-04 | fórmula | FR: «“ Eh bien ! je le pardonne, lui dit le Seigneur[^11]. ”» | PT: «“Pois bem, eu lhe perdoo, disse-lhe o Senhor[^11].”» | «Eh bien !» → «Pois bem,» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v75-§6-05 | interjeição | FR: «Eh bien !» | PT: «Pois bem,» | «Eh bien !» → «Pois bem,», juntado à frase seguinte (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+
+#### §7
+
+- v75-§7-01 | paren | FR: «ont grand soin du salut de notre (âme)» | PT: «têm grande cuidado da salvação da nossa (alma)» | parêntese de 1883 mantido | precedente: INSTRUCOES 6.6 | confiança: alta
+- v75-§7-02 | parêntese | FR: «(âme)» | PT: «(alma)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v75-§7-03 | vocabulário | FR: «Hélas ! que de personnes, dans une paroisse, sont adonnées les unes à la colère» | PT: «Ai, quantas pessoas, numa paróquia, estão entregues, umas à cólera» | «Hélas !» → «Ai,» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v75-§7-04 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v75-§7-05 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v75-§7-06 | erro da edição | FR: «II fait comme ce jardinier dont il est parlé dans l’Évangile[^12].» | PT: «Faz como aquele jardineiro de quem se fala no Evangelho[^12].» | «II» da edição lido «Il» | precedente: sentido | confiança: alta
+- v75-§7-07 | tratamento | FR: «dit au jardinier : “ Coupez cet arbre et mettez-le au feu, puisqu’il ne porte pas de fruit» | PT: «diz ao jardineiro: “Corta essa árvore e lança-a ao fogo, já que não dá fruto» | o senhor ao jardineiro, numa parábola: «tu», como no v68 (fechado) | precedente: R-L3-01; precedente: v68 (parábola do jardineiro) | confiança: média
+- v75-§7-08 | tratamento | FR: «“ Seigneur, laissez-le encore un an ! Je le fumerai, je travaillerai la terre» | PT: «“Senhor, deixa-a ainda um ano! Eu a adubarei, trabalharei a terra» | o jardineiro ao senhor, na parábola: «tu», como no v68 (fechado) | precedente: precedente: v68 (parábola do jardineiro) | confiança: média
+- v75-§7-09 | sintaxe | FR: «Hélas ! depuis combien d’années Dieu attend-il que vous portiez du bon fruit» | PT: «Ai, há quantos anos Deus espera que deis bom fruto» | «Hélas !» → «Ai,» | precedente: INSTRUCOES 6.3 | confiança: alta
+
+#### §8
+
+- v75-§8-01 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (2 no francês, 2 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v75-§8-02 | nome próprio | FR: «Nous lisons dans l’histoire du Canada, qu’une bonne religieuse vit le saint Patron» | PT: «Lemos na história do Canadá que uma boa religiosa viu o santo Padroeiro» | «Canada» → «Canadá»; vírgula retirada | precedente: NÃO achei precedente para «Canadá» | confiança: média
+- v75-§8-03 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (1 no francês, 1 no português) | precedente: Escolhas gerais | confiança: alta
+- v75-§8-04 | sintaxe | FR: «Disons mieux : notre saint Patron regarde tous les habitants de la paroisse comme un père regarde ses enfants» | PT: «Digamos melhor: o nosso santo Padroeiro olha todos os habitantes da paróquia como um pai olha os seus filhos» | tradução direta | precedente: nenhum | confiança: alta
+
+#### §9
+
+- v75-§9-01 | paren | FR: «pour nous faire recouvrer l’amitié (de Dieu), lorsque nous avons eu le malheur de la perdre» | PT: «para nos fazer recuperar a amizade (de Deus), quando tivemos a infelicidade de perdê-la» | parêntese de 1883 mantido | precedente: INSTRUCOES 6.6 | confiança: alta
+- v75-§9-02 | parêntese | FR: «(de Dieu)» | PT: «(de Deus)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v75-§9-03 | sintaxe | FR: «Mais quelles sont, M.F., nos obligations envers notre bienfaiteur ? Les voici.» | PT: «Mas quais são, meus irmãos, as nossas obrigações para com o nosso benfeitor? Eis.» | «Les voici» → «Eis» | precedente: INSTRUCOES 6.3 | confiança: média
+- v75-§9-04 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v75-§9-05 | vocabulário | FR: «et la célébrer comme celle de Pâques ou de Noël» | PT: «e celebrá-lo como o da Páscoa ou do Natal» | «la» (fête) → «o» (dia) | precedente: nenhum | confiança: média
+- v75-§9-06 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (1 no francês, 1 no português) | precedente: Escolhas gerais | confiança: alta
+- v75-§9-07 | vocabulário | FR: «il semblait porter envie à saint Laurent, car Dieu lui avait fait connaître que le martyre de ce saint serait plus rigoureux» | PT: «parecia ter inveja de São Lourenço, pois Deus lhe tinha dado a conhecer que o martírio desse santo seria mais rigoroso» | «faire connaître» → «dar a conhecer» | precedente: lições do ciclo 6 (fórmulas) | confiança: alta
+
+#### §10
+
+- v75-§10-01 | sintaxe | FR: «L’on commençait l’office la veille ; le soir et la nuit, on priait sur le tombeau du saint» | PT: «Começava-se o ofício na véspera; à tarde e à noite, rezava-se junto ao túmulo do santo» | «on» → «se» sem pronome oblíquo | precedente: lições do ciclo 7 («se» indeterminado) | confiança: alta
+- v75-§10-02 | sintaxe | FR: «ensuite chacun se retirait en louant Dieu des victoires qu’il avait fait remporter au saint, et le remerciaient des grâces» | PT: «em seguida cada um se retirava louvando a Deus pelas vitórias que fizera o santo alcançar, e agradecendo-lhe as graças» | «et le remerciaient» (plural da edição) → «agradecendo-lhe» (concordando com «chacun») | precedente: sentido | confiança: média
+- v75-§10-03 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+
+#### §11
+
+- v75-§11-01 | sintaxe | FR: «Hélas ! si les premiers chrétiens reparaissaient sur la terre, pourraient-ils nous reconnaître pour leurs imitateurs ?» | PT: «Ai, se os primeiros cristãos reaparecessem na terra, poderiam reconhecer-nos como seus imitadores?» | «Hélas !» → «Ai,» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v75-§11-02 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v75-§11-03 | sintaxe | FR: «Ne dirait-on pas que ce jour est un jour de débauche ?» | PT: «Não diríamos que esse dia é um dia de devassidão?» | «on» → 1ª pessoa do plural | precedente: lições do ciclo 7 («se» indeterminado) | confiança: média
+- v75-§11-04 | sintaxe | FR: «aujourd’hui, ne semble-t-il pas qu’on s’invite pour multiplier les péchés par les orgies» | PT: «hoje, não parece que nos convidamos para multiplicar os pecados pelas orgias» | «qu’on s’invite» → «nos convidamos», sem «se» dobrado | precedente: lições do ciclo 7 («se» indeterminado) | confiança: alta
+- v75-§11-05 | vocabulário | FR: «Pense-t-on bien que Dieu demandera compte même d’un centime dépensé mal à propos !» | PT: «Pensamos bem que Deus pedirá contas até de um tostão gasto a despropósito!» | «centime» → «tostão»; «on» → 1ª pessoa do plural | precedente: lições do ciclo 3 (fórmulas) | confiança: alta
+
+#### §12
+
+- v75-§12-01 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v75-§12-02 | sintaxe | FR: «or, je suis sûr qu’il y a des paroisses où il se commet plus de péchés ces jours-là» | PT: «ora, estou certo de que há paróquias onde se cometem mais pecados nesses dias» | «il se commet» → «se cometem», sem pronome oblíquo | precedente: nenhum | confiança: alta
+- v75-§12-03 | sintaxe | FR: «Vouloir nous parler de la danse et du mal que l’on y fait, c’est perdre son temps» | PT: «Querer falar-nos da dança e do mal que se faz nela é perder o seu tempo» | «que l’on y fait» → «que se faz nela» | precedente: nenhum | confiança: média
+- v75-§12-04 | nome próprio | FR: «puisque Tertullien assure que plusieurs refusaient de se faire chrétiens» | PT: «pois Tertuliano assegura que vários recusavam fazer-se cristãos» | «Tertullien» → «Tertuliano» | precedente: grep: «Tertuliano» (v13, v65) | confiança: alta
+
+#### §13
+
+- v75-§13-01 | tratamento | FR: «– Mon ami, vous vous trompez : ou vous serez religieux, ou vous serez damné.» | PT: «– Meu amigo, enganas-te: ou serás religioso, ou serás condenado.» | «mon ami» abre o «tu» até «me direz-vous» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v75-§13-02 | tratamento | FR: «Vous dites que je ne gagnerai rien en vous parlant de la danse, et que vous n’en ferez ni plus ni moins. Vous vous trompez encore.» | PT: «Dizes que nada ganharei falando-te da dança, e que não farás nem mais nem menos. Enganas-te ainda.» | continua o «tu» ao interlocutor | precedente: INSTRUCOES 6.2 | confiança: alta
+- v75-§13-03 | tratamento | FR: «Dieu ne me demandera pas à l’heure de la mort, si vous avez rempli vos devoirs ; mais si je vous ai enseigné ce que vous deviez faire pour les bien remplir.» | PT: «Deus não me pedirá, na hora da morte, se cumpriste os teus deveres; mas se te ensinei o que devias fazer para cumpri-los bem.» | continua o «tu» ao interlocutor | precedente: INSTRUCOES 6.2 | confiança: alta
+- v75-§13-04 | tratamento | FR: «pour moi, il me suffit de vous le dire de manière à vous le faire comprendre, si toutefois, vous le voulez» | PT: «quanto a mim, basta-me dizer-to de maneira a fazer-te compreender, se é que o queres» | continua o «tu» ao interlocutor; «vous le dire» → «dizer-to» | precedente: INSTRUCOES 6.2 | confiança: média
+- v75-§13-05 | tratamento | FR: «Il ne faut pas que cela vous irrite : votre pasteur fait son devoir. Mais, me direz-vous, les commandements de Dieu ne défendent pas la danse» | PT: «Não é preciso que isso te irrite: o teu pastor cumpre o seu dever. Mas, dir-me-eis, os mandamentos de Deus não proíbem a dança» | último trecho em «tu»; «me direz-vous» (plural) devolve ao «vós» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v75-§13-06 | tratamento | FR: «– Peut-être ne l’avez-vous pas bien examiné. Suivez-moi un instant, et vous allez voir» | PT: «– Talvez não o tenhais examinado bem. Segui-me um instante, e vereis» | auditório: «vós» | precedente: INSTRUCOES 6.2 | confiança: alta
+
+#### §14
+
+- v75-§14-01 | paren | FR: «ont résolu d’aller (danser) ?» | PT: «resolveram ir (dançar)?» | parêntese de 1883 mantido | precedente: INSTRUCOES 6.6 | confiança: alta
+- v75-§14-02 | parêntese | FR: «(danser)» | PT: «(dançar)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v75-§14-03 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v75-§14-04 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v75-§14-05 | sintaxe | FR: «Peut-on croire qu’un garçon qui aura passé plusieurs heures avec une fille dont le cœur est semblable à une fournaise, satisfera ainsi au précepte ?» | PT: «Pode-se crer que um rapaz que tiver passado várias horas com uma moça cujo coração é semelhante a uma fornalha satisfará assim ao preceito?» | «peut-on croire» → «pode-se crer», sem pronome oblíquo; vírgula entre sujeito e verbo retirada | precedente: lições do ciclo 7 («se» indeterminado) | confiança: média
+- v75-§14-06 | paren | FR: «les hommes feraient (bien mieux) de labourer leur terre» | PT: «os homens fariam (bem melhor) em lavrar a sua terra» | parêntese de 1883 mantido | precedente: INSTRUCOES 6.6 | confiança: alta
+- v75-§14-07 | parêntese | FR: «(bien mieux)» | PT: «(bem melhor)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v75-§14-08 | vocabulário | FR: «ils les font mourir de chagrin» | PT: «fazem-nos morrer de desgosto» | «chagrin» → «desgosto» | precedente: lições do ciclo 4 (vocabulário) | confiança: alta
+- v75-§14-09 | sintaxe | FR: «à ces libertinages ? Ces enfants ne sont plus pour le ciel» | PT: «a essas libertinagens? Esses filhos já não são para o céu» | «libertinages» feminino plural | precedente: nenhum | confiança: alta
+- v75-§14-10 | interjeição | FR: «hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+
+#### §15
+
+- v75-§15-01 | sintaxe | FR: «N’est-ce pas dans ces assemblées que l’on est le plus violemment porté au péché» | PT: «Não é nessas assembleias que somos mais violentamente levados ao pecado» | «l’on est porté» → 1ª pessoa do plural | precedente: lições do ciclo 7 («se» indeterminado) | confiança: média
+- v75-§15-02 | sintaxe | FR: «Pourrait-on examiner cela un peu de près, et ne pas mourir d’horreur» | PT: «Poderíamos examinar isso um pouco de perto, e não morrer de horror» | «on» → 1ª pessoa do plural | precedente: lições do ciclo 7 («se» indeterminado) | confiança: média
+- v75-§15-03 | nome próprio | FR: «“ Voyez, nous dit saint Jean Chrysostome, voyez cette fille mondaine et volage» | PT: «“Vede, diz-nos São João Crisóstomo, vede essa moça mundana e volúvel» | «Jean Chrysostome» → «João Crisóstomo» | precedente: grep: «São João Crisóstomo» (v07, v11, v13 e outros) | confiança: alta
+- v75-§15-04 | tratamento | FR: «Comptez, malheureux, si vous le pouvez, le nombre de vos mauvaises pensées» | PT: «Contai, infelizes, se puderdes, o número dos vossos maus pensamentos» | o santo ao auditório (plural): «vós» | precedente: INSTRUCOES 6.2 | confiança: média
+- v75-§15-05 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v75-§15-06 | nota | FR: «en laissant courir[^15] vos enfants» | PT: «deixando correr[^15] os vossos filhos» | «courir» fica ao pé da letra, e a nota 15 de 1883 («Aller dans les fêtes.») é traduzida: «Ir às festas.» | precedente: ponto de atenção do ciclo 7 (notas de 1883 que explicam palavras) | confiança: alta
+
+#### §16
+
+- v75-§16-01 | fórmula | FR: «Ah ! me direz-vous, vous en dites plus qu’il y en a ! – J’en dis trop ? Eh bien ! écoutez» | PT: «Ah! dir-me-eis, dizeis mais do que há! – Digo demais? Pois bem, escutai» | «me direz-vous» → «dir-me-eis»; «Eh bien !» → «Pois bem,» | precedente: INSTRUCOES 6.3 | confiança: alta
+- v75-§16-02 | interjeição | FR: «Eh bien !» | PT: «Pois bem,» | «Eh bien !» → «Pois bem,», juntado à frase seguinte (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v75-§16-03 | nome próprio | FR: «Saint Ephrem nous dit que la danse est la perdition des filles et des femmes» | PT: «Santo Efrém nos diz que a dança é a perdição das moças e das mulheres» | «Ephrem» → «Efrém» | precedente: NÃO achei precedente para «Santo Efrém» | confiança: média
+- v75-§16-04 | tratamento | FR: «Allez, pauvres parents, aveugles et réprouvés, allez mépriser ce que vous dira votre pasteur !» | PT: «Ide, pobres pais, cegos e réprobos, ide desprezar o que vos disser o vosso pastor!» | plural: «vós» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v75-§16-05 | paren | FR: «N’est-ce pas en vous faisant promettre que (vous) vouliez marcher à la suite d’un Dieu crucifié ?» | PT: «Não foi fazendo-vos prometer que (vós) queríeis caminhar na esteira de um Deus crucificado?» | parêntese de 1883 mantido | precedente: INSTRUCOES 6.6 | confiança: alta
+- v75-§16-06 | parêntese | FR: «(vous)» | PT: «(vós)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v75-§16-07 | paren | FR: «en rougissant de cette croix qui devrait (être) votre gloire et votre bonheur» | PT: «envergonhando-vos dessa cruz que deveria (ser) a vossa glória e a vossa felicidade» | parêntese de 1883 mantido | precedente: INSTRUCOES 6.6 | confiança: alta
+- v75-§16-08 | parêntese | FR: «(être)» | PT: «(ser)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v75-§16-09 | erro da edição | FR: «Quelle horreur ! chasser Jésus-Christ après l’avoir reçu clans votre cœur !» | PT: «Que horror! expulsar Jesus Cristo depois de o ter recebido no vosso coração!» | «clans» da edição lido «dans» | precedente: sentido | confiança: alta
+- v75-§16-10 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v75-§16-11 | vocabulário | FR: «Plusieurs ne profanent-ils pas le sacrement de l’Extrême-Onction» | PT: «Vários não profanam o sacramento da Extrema-Unção» | «Extrême-Onction» → «Extrema-Unção» | precedente: grep: «Extrema-Unção» (v09, v13, v21) | confiança: alta
+- v75-§16-12 | paren | FR: «N’outrage-t-on pas le sacrement de (l’Ordre), par le mépris que l’on fait des instructions de son pasteur ?» | PT: «Não se ultraja o sacramento da (Ordem) pelo desprezo que se faz das instruções do seu pastor?» | parêntese de 1883 mantido; «on» → «se», sem pronome oblíquo | precedente: INSTRUCOES 6.6 | confiança: média
+- v75-§16-13 | parêntese | FR: «(l’Ordre)» | PT: «(Ordem)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v75-§16-14 | interjeição | FR: «hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+
+#### §17
+
+- v75-§17-01 | nome próprio | FR: «Le concile d’Aix-la-Chapelle défend la danse, même aux noces ; et saint Charles Borromée, archevêque de Milan» | PT: «O concílio de Aix-la-Chapelle proíbe a dança, mesmo nas bodas; e São Carlos Borromeu, arcebispo de Milão» | «Borromée» → «Borromeu»; «Aix-la-Chapelle» fica como a edição | precedente: grep: «Borromeu» (v48, v58, v68); NÃO achei precedente para «Aix-la-Chapelle» | confiança: média
+- v75-§17-02 | sintaxe | FR: «dit que l’on donnait trois ans de pénitence à une personne qui avait dansé, et si elle y retournait, on la menaçait d’excommunication» | PT: «diz que davam três anos de penitência a uma pessoa que tinha dançado, e se voltava, ameaçavam-na com a excomunhão» | «on» → 3ª pessoa do plural | precedente: lições do ciclo 7 («se» indeterminado) | confiança: alta
+- v75-§17-03 | vocabulário | FR: «Il y a, dites-vous, des prêtres qui n’en parlent pas en confession, ou qui, sans le permettre, ne refusent pas l’absolution.» | PT: «Há, dizeis, sacerdotes que não falam disso na confissão, ou que, sem o permitir, não recusam a absolvição.» | tradução direta | precedente: nenhum | confiança: alta
+- v75-§17-04 | paren | FR: «Saint Ephrem l’appelle “ la perte des (bonnes) mœurs et l’aliment du vice. ”» | PT: «Santo Efrém a chama “a perda dos (bons) costumes e o alimento do vício.”» | parêntese de 1883 mantido | precedente: INSTRUCOES 6.6 | confiança: alta
+- v75-§17-05 | parêntese | FR: «(bonnes)» | PT: «(bons)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v75-§17-06 | nome próprio | FR: «dit saint Ambroise, mais c’est la fille d’une adultère» | PT: «diz Santo Ambrósio, mas é a filha de uma adúltera» | «Ambroise» → «Ambrósio» | precedente: grep: «Santo Ambrósio» (20) | confiança: alta
+- v75-§17-07 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+
+#### §18
+
+- v75-§18-01 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (3 no francês, 3 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v75-§18-02 | paren | FR: «notre saint Patron ne s’est point (adonné) à la gourmandise, ni au vin» | PT: «o nosso santo Padroeiro não se (entregou) à gula, nem ao vinho» | parêntese de 1883 mantido | precedente: INSTRUCOES 6.6 | confiança: alta
+- v75-§18-03 | parêntese | FR: «(adonné)» | PT: «(entregou)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v75-§18-04 | tratamento | FR: «“ Allez, nous dira-t-il, lorsque nous lui demanderons sa protection, allez au tribunal de Dieu» | PT: «“Ide, dir-nos-á, quando lhe pedirmos a sua proteção, ide ao tribunal de Deus» | o santo ao auditório (plural): «vós» | precedente: INSTRUCOES 6.2 | confiança: alta
+- v75-§18-05 | paren | FR: «vous n’avez vécu que pour (être) vus des hommes, dans vos fêtes toutes païennes» | PT: «só vivestes para (ser) vistos pelos homens, nas vossas festas todas pagãs» | parêntese de 1883 mantido | precedente: INSTRUCOES 6.6 | confiança: alta
+- v75-§18-06 | parêntese | FR: «(être)» | PT: «(ser)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v75-§18-07 | sintaxe | FR: «Oh ! M.F., peut-on bien penser à cela, et ne pas changer de vie ?» | PT: «Oh! meus irmãos, pode-se pensar nisso e não mudar de vida?» | «peut-on» → «pode-se», sem pronome oblíquo | precedente: nenhum | confiança: média
+
+#### §19
+
+- v75-§19-01 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
+- v75-§19-02 | sintaxe | FR: «Il est rapporté dans la vie de sainte Madeleine de Pazzi que Dieu lui fit voir» | PT: «Conta-se na vida de Santa Madalena de Pazzi que Deus lhe mostrou» | «Il est rapporté» → «Conta-se» | precedente: INSTRUCOES 6.3; grep: «Madalena de Pazzi» (v35, v46) | confiança: alta
+- v75-§19-03 | vocabulário | FR: «bon Dieu» | PT: «bom Deus» | «le bon Dieu» → «o bom Deus» (1 no francês, 1 no português) | precedente: Escolhas gerais | confiança: alta
+- v75-§19-04 | nome próprio | FR: «Le démon disait à saint Dominique qu’il gagnait beaucoup dans le lieu où ses religieux prenaient la récréation» | PT: «O demônio dizia a São Domingos que ganhava muito no lugar onde os seus religiosos tomavam a recreação» | «Dominique» → «Domingos» | precedente: grep: «São Domingos» (v20, v46, v52, v53) | confiança: alta
+- v75-§19-05 | interjeição | FR: «Hélas !» | PT: «Ai,» | «Hélas !» → «Ai,», juntado à frase seguinte; a palavra seguinte fica em minúscula (formula da seção 6.3) | precedente: INSTRUCOES 6.3 (e v38, v37, v36) | confiança: alta
+- v75-§19-06 | tratamento | FR: «O notre saint Patron, aidez-nous à mépriser le monde et ses plaisirs, à faire comme vous pénitence» | PT: «Ó nosso santo Padroeiro, ajudai-nos a desprezar o mundo e os seus prazeres, a fazer como vós penitência» | oração ao santo: «vós» | precedente: INSTRUCOES 6.2 | confiança: alta
+
+#### Notas
+
+- v75-nota-01 | nota | FR: «Les citations précédentes ne sont pas toutes de Job. La seconde est da l’Ecclésiaste, ECLL» | PT: «As citações precedentes não são todas de Jó. A segunda é do Eclesiastes, Ecl 7,2.» | nota do editor traduzida: «Les citations précédentes ne sont pas toutes de Job. La seconde est da l’Ecclésiaste, ECLLE. VII, 2.» → «As citações precedentes não são todas de Jó. A segunda é do Eclesiastes, Ecl 7,2.»; «da» (erro da edição) lido «de» → «do»; «ECLLE.» → «Ecl» | precedente: grep: «Ecl 7,2» (v68) | confiança: média
+- v75-nota-02 | nota | FR: «“ Élie, fuyant la colère de la reine Jézabel, alla se cacher dans une caverne ; là, accabl» | PT: «“Elias, fugindo da cólera da rainha Jezabel, foi esconder-se numa caverna; ali, acabrunhad» | nota de 1883 do editor, traduzida inteira: a citação do §2 («puisque, séparé de vous, l’on ne fait que souffrir» → «já que, separado de vós, só se sofre») e o relato bíblico («Le voilà dans toute sa vérité biblique»), com o anjo a Elias em «tu» | precedente: ponto de atenção do ciclo 7 (notas de 1883) | confiança: média
+- v75-nota-03 | nota | FR: «Ces paroles ne se trouvent pas textuellement dans les psaumes de David: une partie est tir» | PT: «Estas palavras não se encontram textualmente nos salmos de Davi: uma parte é tirada do sal» | nota do editor traduzida: «Ces paroles ne se trouvent pas textuellement dans les psaumes de David: une partie est tirée du psaume 119, une autre du psaume 54.» → «Estas palavras não se encontram textualmente nos salmos de Davi: uma parte é tirada do salmo 119, outra do salmo 54.» | precedente: INSTRUCOES 6.8 | confiança: alta
+- v75-nota-04 | nota | FR: «Quelques lignes plus bas, le Vénérable attribue à David des paroles qui ne se trouvent pas» | PT: «Algumas linhas abaixo, o Venerável atribui a Davi palavras que nem todas se encontram no 5» | nota de 1883 do editor traduzida: «psaume 54e» → «54º salmo»; «disséminés» → «espalhadas» | precedente: nenhum | confiança: média
+- v75-nota-05 | referência | FR: «MATTH. XX.» | PT: «Mt 20.» | «MATTH. XX.» → «Mt 20.» | precedente: grep: «Mt 20» (v29, v38) | confiança: alta
+- v75-nota-06 | referência | FR: «LUC. VI ; JOAN XVI» | PT: «Lc 6; Jo 16» | «LUC. VI ; JOAN XVI» → «Lc 6; Jo 16» (sem ponto final, como a edição) | precedente: grep: «Lc 6», «Jo 16» (portugues/) | confiança: alta
+- v75-nota-07 | referência | FR: «Vie des pères du desert, t. 1er, p.52.» | PT: «Vie des pères du desert, t. I, p.52.» | «Vie des pères du desert, t. 1er, p.52.» → título fica como a edição dá (sem maiúscula nem acento); «t. 1er» → «t. I» | precedente: grep: «Vie des Pères du désert, t. Ier, p.52» (portugues/) | confiança: alta
+- v75-nota-08 | nota | FR: «Saint Sixte, pape et martyr, comme on le verra plus loin.» | PT: «São Sisto, papa e mártir, como se verá mais adiante.» | nota de 1883: «Saint Sixte, pape et martyr, comme on le verra plus loin.» → «São Sisto, papa e mártir, como se verá mais adiante.» | precedente: grep: «São Sisto» (v22) | confiança: alta
+- v75-nota-09 | referência | FR: «Job, I-II» | PT: «Jó 1-2» | «Job, I-II» → «Jó 1-2» (sem ponto final, como a edição) | precedente: INSTRUCOES 6.8 | confiança: alta
+- v75-nota-10 | referência | FR: «EZECH. XXII, 30.» | PT: «Ez 22,30.» | «EZECH. XXII, 30.» → «Ez 22,30.» | precedente: grep: «Ez 22» (v47) | confiança: alta
+- v75-nota-11 | referência | FR: «EXOD. XXXII, 9-14.» | PT: «Ex 32,9-14.» | «EXOD. XXXII, 9-14.» → «Ex 32,9-14.» | precedente: grep: «Ex 32» (portugues/) | confiança: alta
+- v75-nota-12 | referência | FR: «LUC. XIII.» | PT: «Lc 13.» | «LUC. XIII.» → «Lc 13.» | precedente: grep: «Lc 13» (v07, v14) | confiança: alta
+- v75-nota-13 | referência | FR: «Is. I, 13.» | PT: «Is 1,13.» | «Is. I, 13.» → «Is 1,13.» | precedente: grep: «Is 1,» (v33) | confiança: alta
+- v75-nota-14 | referência | FR: «Luc, XII, 49.» | PT: «Lc 12,49.» | «Luc, XII, 49.» → «Lc 12,49.» (a vírgula depois de «Luc» é da edição) | precedente: INSTRUCOES 6.8 | confiança: alta
+- v75-nota-15 | nota | FR: «Aller dans les fêtes.» | PT: «Ir às festas.» | nota de 1883 que explica uma palavra do texto: «Aller dans les fêtes.» → «Ir às festas.»; o texto fica «deixando correr[^15]» | precedente: ponto de atenção do ciclo 7 (notas de 1883 que explicam palavras) | confiança: alta
+- v75-nota-16 | referência | FR: «Ribadénéria, au 4 août.» | PT: «Ribadénéria, au 4 août.» | «Ribadénéria, au 4 août.» fica em francês, com a grafia «Ribadénéria» e a data da edição | precedente: lições do ciclo 6, item 3 | confiança: alta
+
+### C. Segunda leitura
+
+Reli os 19 parágrafos e as 16 notas ao lado do francês, frase por frase, depois de escrito o rascunho. Mudanças feitas na segunda leitura (cada «antes» é o texto do rascunho antes da mudança, e consta da especificação):
+
+- (nenhuma além das registradas no log)
+
+Frases conferidas e verificação de omissões, por parágrafo (contagem da ferramenta, francês / português; a diferença é explicada em D):
+
+- §1: 11 frases no francês, 10 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §2: 18 frases no francês, 18 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §3: 7 frases no francês, 6 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §4: 12 frases no francês, 12 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §5: 8 frases no francês, 7 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §6: 16 frases no francês, 15 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §7: 11 frases no francês, 9 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §8: 6 frases no francês, 6 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §9: 13 frases no francês, 13 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §10: 5 frases no francês, 5 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §11: 18 frases no francês, 17 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §12: 9 frases no francês, 9 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §13: 18 frases no francês, 18 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §14: 27 frases no francês, 24 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §15: 15 frases no francês, 15 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §16: 32 frases no francês, 29 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §17: 18 frases no francês, 17 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §18: 12 frases no francês, 12 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §19: 13 frases no francês, 12 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+
+### D. Medida e avisos
+
+Saída de `medir-rascunho v75`:
+
+```
+== v75: 19 parágrafos; erros 0; avisos 5
+AVISO paragrafo 7: frases — frases 11 no francês, 9 na tradução
+AVISO paragrafo 13: razao — palavras 289 no francês, 229 na tradução (razão 0.79)
+AVISO paragrafo 14: frases — frases 27 no francês, 24 na tradução
+AVISO paragrafo 16: frases — frases 32 no francês, 29 na tradução
+AVISO nota 7 1893: francês — palavras francesas na tradução: des
+```
+
+Cada aviso está examinado em `exames` da especificação (contagem frase por frase, com as interjeições juntadas e os «M.F.» seguidos de espaço); nenhuma frase foi omitida nem acrescentada. Não há aviso de fórmula.
+
+### E. Precedentes conferidos
+
+Greps feitos em `portugues/` e em `oficina/rascunhos/`:
+
+- «Elias» (v10, v17, v41), «Jezabel» (v07, v45, v58), «Jeremias» (v32, v33, v40), «Jó», «Satanás» (v12, v15, v34), «monturo» (v25, v14), «mediador» (v07, v30, v53), «Tertuliano» (v13, v65), «São João Crisóstomo» (v07, v11, v13 e outros), «Santo Ambrósio» (20), «São Domingos» (v20, v46, v52, v53), «Madalena de Pazzi» (v35, v46), «Borromeu» (v48, v58, v68), «Extrema-Unção» (v09, v13, v21), «São Sisto» (v22), «santo padroeiro» (v16), «Ecl 7,2» (v68), «Ez 22» (v47), «Mt 20» (v29, v38), «Lc 13» (v07, v14), «Is 1,» (v33); parábola do jardineiro: v68 (fechado).
+- NÃO achei precedente para: «Canadá», «Santo Efrém», «Aix-la-Chapelle», «Lc 12,49», «Ex 32,9-14» (como referência com intervalo), «salmo 119 / salmo 54» (como a edição).
+
+### F. Rascunho da entrada do diário oficial
+
+**v75 — Sermão para a Festa do Santo Padroeiro (tomo 4, ordem 12).** Tradução do francês, com epígrafe de Ez 22,30, em 19 parágrafos e 16 notas (4 de 1883 e 12 de 1893).
+
+**Cabeçalho e epígrafe.** Duas linhas, «SERMÃO» e «PARA A FESTA DO SANTO PADROEIRO», sem chamada de nota. Epígrafe: o latim letra por letra em uma linha, com o espaço antes do «;» da edição (a ferramenta só o aceita no latim da epígrafe); a linha francesa traduzida, e a referência «(Ez 22,30)».
+
+**Tratamento.** «Vós» ao auditório e do santo e das almas ao auditório. O «tu» nas falas de relato a uma só pessoa: Deus a Elias e a Moisés, Jesus à mãe de dois filhos (§3), o senhor ao jardineiro e o jardineiro ao senhor (§7, como no v68), o anjo a Elias (nota 2). O único «mon ami» do sermão (§13) abre o «tu» ao interlocutor até «Mais, me direz-vous», que o devolve ao «vós».
+
+**Parênteses de 1883.** Treze, todos mantidos como a edição os dá (um por bloco, conferidos pela ferramenta).
+
+**O que ficou como a edição dá.** O latim da epígrafe com espaço antes do «;»; a citação de Davi do §2 sem aspa de fecho («para voar até vós[^3][^4].»); «salmo 119 / salmo 54» da nota 3; a nota 7 com o título «Vie des pères du desert» sem maiúscula nem acento; a nota 16 («Ribadénéria, au 4 août.») em francês; «Aix-la-Chapelle» (§17).
+
+**Erros da edição lidos pelo sentido.** «II» lido «Il» (§7); «Moise» lido «Moïse» (§6); «clans» lido «dans» (§16); na nota 1, «da» lido «de» e «ECLLE.» lido «Ecl».
+
+**Pontuação.** Vírgulas entre sujeito e verbo e antes de «que» comparativo retiradas (INSTRUCOES 6.4). Sem espaço antes de «! ? ; :». O «se» indeterminado só sem pronome oblíquo («pode-se pensar», «se faz nela», «ameaçavam-na»); nos demais casos, 1ª ou 3ª pessoa do plural.
+
+**Vocabulário.** «M.F.» → «meus irmãos»; «Hélas !» → «Ai,»; «Eh bien !» → «Pois bem,»; «saint Patron» → «santo Padroeiro»; «le voici» → «ei-lo»; «Il est rapporté» → «Conta-se»; «centime» → «tostão»; «chagrin» → «desgosto»; «fumier» → «monturo».
+
+**Notas.** Referências no padrão brasileiro («Mt 20.», «Lc 6; Jo 16», «Jó 1-2», «Ez 22,30.», «Ex 32,9-14.», «Lc 13.», «Is 1,13.», «Lc 12,49.»). A nota 2 (1883) traz o relato bíblico de Elias, com o anjo em «tu»; a nota 4 (1883) corrige uma atribuição a Davi; a nota 8 (1883) diz que São Sisto é papa e mártir; a nota 15 (1883) explica «courir» (§15): o texto fica «deixando correr» e a nota é traduzida «Ir às festas.».
+
+**Segunda leitura e avisos.** Cada parágrafo conferido ao lado do francês. O aviso de razão do §13 tem exame escrito, os de frases (§7, §14, §16) são juntadas de «Hélas !» e «Eh bien !» à frase seguinte, e o de «des» é do título de obra da nota 7.
+
+### G. Perguntas ao revisor
+
+- v75-G-01 | Epígrafe: o latim com espaço antes do «;», como a edição. Alternativa: tirar o espaço.
+- v75-G-02 | Epígrafe: «afin que je ne la détruise point» → «a fim de que eu não a destrua» (presente do subjuntivo, como o francês). Alternativa: «destruísse».
+- v75-G-03 | §1: «saint Patron» → «santo Padroeiro», com maiúscula, como a edição. Alternativa: «santo padroeiro».
+- v75-G-04 | §2: a citação de Davi sem aspa de fecho, como a edição. Alternativa: fechar depois de «vós».
+- v75-G-05 | §3: Jesus à mãe de dois filhos em «tu». Alternativa: «vós».
+- v75-G-06 | §5: «fumier» → «monturo». Alternativa: «esterco».
+- v75-G-07 | §6: «Moise» lido «Moïse»; Deus a Moisés em «tu» (o francês já usa «prie»).
+- v75-G-08 | §7: o senhor ao jardineiro e o jardineiro ao senhor em «tu», como no v68 (fechado). Alternativa: jardineiro ao senhor em «o senhor».
+- v75-G-09 | §8: «Canada» → «Canadá». Sem precedente.
+- v75-G-10 | §10: «et le remerciaient» (plural da edição) → «agradecendo-lhe», concordando com «chacun». Alternativa: «e lhe agradeciam».
+- v75-G-11 | §11: «centime» → «tostão». Alternativa: «centavo».
+- v75-G-12 | §13: «mon ami» abre o «tu» ao interlocutor até «me direz-vous»; a fala «Mais, me direz-vous» devolve ao «vós». Alternativa: tudo em «vós».
+- v75-G-13 | §13: «si vous avez rempli vos devoirs» → «se cumpriste os teus deveres» (no trecho em «tu»). Alternativa: «se cumpristes os vossos deveres».
+- v75-G-14 | §15: «courir» ao pé da letra, com a nota 15 de 1883 («Aller dans les fêtes.») traduzida. Alternativa: «deixando ir às festas».
+- v75-G-15 | §16: «Saint Ephrem» → «Santo Efrém». Sem precedente. Alternativa: «Santo Efrém, o Sírio».
+- v75-G-16 | §16: «clans» da edição lido «dans».
+- v75-G-17 | §17: «Aix-la-Chapelle» como a edição. Alternativa: «Aquisgrana».
+- v75-G-18 | §17: «dit que l’on donnait trois ans… on la menaçait» → «davam… ameaçavam-na» (3ª pessoa do plural). Alternativa: «dava-se… ameaçava-se».
+- v75-G-19 | Nota 1: «da l’Ecclésiaste» lido «de l’Ecclésiaste» → «é do Eclesiastes»; «ECLLE.» → «Ecl». Alternativa: «Ecle 7,2».
+- v75-G-20 | Nota 2 (1883): o anjo a Elias em «tu» («Levanta-te e come»). Alternativa: «vós».
+- v75-G-21 | Nota 4 (1883): «54e» → «54º salmo». Alternativa: «salmo 54».
+- v75-G-22 | Nota 7: «Vie des pères du desert» sem maiúscula nem acento, como a edição. Alternativa: «Vie des Pères du désert».
+- v75-G-23 | Nota 16: «Ribadénéria, au 4 août.» em francês, com a grafia da edição. Alternativa: «Ribadeneira, a 4 de agosto».
+- v75-G-24 | As referências bíblicas das notas e da epígrafe não foram conferidas contra um texto bíblico.
+
+### H. Entrega
+
+- Medida: v75: 19 parágrafos; erros 0; avisos 5; os avisos de frases estão examinados na especificação; sem aviso de fórmula.
+- Especificação: v75: especificação com 0 problema(s).
+- Diário: v75: diário com 0 citação(ões) que não estão nos textos.
+- Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 750 # fail 0.
+- Commit: o hash está na tabela do «Fecho do lote v49 a v58», no fim do diário.
+- Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
+- Lote v49 a v58: este sermão está entregue; os seguintes seguem sem interrupção.
+- Entregue para revisão.
