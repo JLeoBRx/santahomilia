@@ -1,5 +1,126 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 1",
+   "antes": "bastasse dizer que se o ama",
+   "depois": "bastasse dizer que o amamos",
+   "motivo": "R-v53-01 (revisor): o «se» indeterminado com pronome oblíquo não se usa (R-v41-09); «on» genérico na primeira do plural, como o resto da frase"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "ao objeto que só é capaz de preencher",
+   "depois": "ao único objeto que é capaz de preencher",
+   "motivo": "R-v53-02 (revisor): «l’objet qui seul est capable»: «que só é capaz» lia-se «que apenas é capaz»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "ai, que injúrias, que tormentos não suportou!",
+   "depois": "ai, que injúrias, que tormentos não suportou?",
+   "motivo": "R-v53-03 (revisor): G-05: 1883 fecha com interrogação e o português a admite; segue-se a pontuação de 1883 (regra geral da pontuação)"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "Cortaram-se nas suas palavras",
+   "depois": "Contradisseram-se nas suas palavras",
+   "motivo": "R-v53-04 (revisor): «se couper» = contradizer-se; «cortar-se» não tem esse sentido em português"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "pois (escolhe) a morte",
+   "depois": "pois (escolheu) a morte",
+   "motivo": "R-v53-05 (revisor): «(choisit)» é passado simples, ao lado de «n’en pouvait pas donner»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "de tudo sacrificar antes que ofender o bom Deus",
+   "depois": "de tudo sacrificar em vez de ofender o bom Deus",
+   "motivo": "R-v53-06 (revisor): «plutôt que de» + infinitivo → «em vez de» (fórmula fixa)"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "um cervo de uma grossura enorme",
+   "depois": "um cervo de um tamanho enorme",
+   "motivo": "R-v53-07 (revisor): «d’une grosseur énorme»: o tamanho do animal, não a espessura"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "quando se os instruía sobre Deus",
+   "depois": "quando os instruíam sobre Deus",
+   "motivo": "R-v53-08 (revisor): como R-v53-01 (R-v41-09)"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "pensar naqueles que se ama",
+   "depois": "pensar naqueles que amamos",
+   "motivo": "R-v53-09 (revisor): «ceux qu’on aime»: com antecedente no plural, «que se ama» não concorda; primeira do plural"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "Ó meu Deus, como não se vos ama!",
+   "depois": "Ó meu Deus, como é que não vos amam!",
+   "motivo": "R-v53-10 (revisor): como R-v53-01: «se» indeterminado com pronome oblíquo"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "façamos deles parte aos pobres",
+   "depois": "repartamo-los com os pobres",
+   "motivo": "R-v53-11 (revisor): «faisons-en part aux pauvres»: decalque; em português, «repartir com»"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "não diríamos ao divino Salvador:",
+   "depois": "diríamos bem ao divino Salvador:",
+   "motivo": "R-v53-12 (revisor): R-L3-03: a pergunta negativa que 1883 não fecha com interrogação afirma; «bem» + afirmativa"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "cujo estabelecimento tanto lhe custou!",
+   "depois": "cujo estabelecimento tanto lhe custou?",
+   "motivo": "R-v53-13 (revisor): como R-v53-03: 1883 fecha com interrogação"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "Uma vez que foi dele",
+   "depois": "Depois que foi dele",
+   "motivo": "R-v53-14 (revisor): «Une fois qu’elle fut à lui» é temporal; «uma vez que» lia-se causal"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "prende-se ao céu, à terra",
+   "depois": "queixa-se ao céu, à terra",
+   "motivo": "R-v53-15 (revisor): «elle s’en prend au ciel, à la terre»: «s’en prendre à» = voltar-se contra, queixar-se a; «prender-se» é decalque"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "Esse santo patriarca, cujos desejos o amor de Deus tinha preenchido todos,",
+   "depois": "Esse santo patriarca, de quem o amor de Deus tinha preenchido todos os desejos,",
+   "motivo": "R-v53-16 (revisor): ordem das palavras: «todos» solto no fim da relativa"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "Um dia que foi preso",
+   "depois": "Um dia em que foi preso",
+   "motivo": "R-v53-17 (revisor): regência da relativa de tempo"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "“Que teríeis feito, disse-lhe um dos seus amigos, se tivessem querido fazer-vos morrer?”",
+   "depois": "“Que terias feito, disse-lhe um dos seus amigos, se tivessem querido fazer-te morrer?”",
+   "motivo": "R-v53-18 (revisor): G-04 e 6.2: um amigo a uma só pessoa dentro de um relato fala em «tu», como o amigo de Eleazar no §10 (R-L3-01)"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "Que belo linguajar",
+   "depois": "Que bela linguagem",
+   "motivo": "R-v53-19 (revisor): «langage»: «linguajar» é familiar"
+  },
+  {
+   "bloco": "paragrafo 23",
+   "antes": "não saberia satisfazer",
+   "depois": "não poderia satisfazer",
+   "motivo": "R-v53-20 (revisor): «ne saurait» = não poderia; «não saberia» é decalque e não tem precedente nas traduções fechadas"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "epigrafe",
@@ -34,8 +155,8 @@
   {
    "bloco": "paragrafo 3",
    "frances": "hélas ! que d’injures, que de tourments n’a-t-il pas endurés ?",
-   "traducao": "ai, que injúrias, que tormentos não suportou!",
-   "nota": "pergunta em exclamação"
+   "traducao": "ai, que injúrias, que tormentos não suportou?",
+   "nota": "pergunta em exclamação [«traducao» acertada por R-v53-03]"
   },
   {
    "bloco": "paragrafo 10",
@@ -112,8 +233,8 @@
   {
    "bloco": "paragrafo 21",
    "frances": "Qu’auriez-vous fait, lui dit un de ses amis, s’ils avaient voulu vous faire mourir ?",
-   "traducao": "Que teríeis feito, disse-lhe um dos seus amigos, se tivessem querido fazer-vos morrer?",
-   "nota": "«vós»"
+   "traducao": "Que terias feito, disse-lhe um dos seus amigos, se tivessem querido fazer-te morrer?",
+   "nota": "«vós» [«traducao» acertada por R-v53-18]"
   },
   {
    "bloco": "paragrafo 22",

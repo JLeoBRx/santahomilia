@@ -1,5 +1,48 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 5",
+   "antes": "vós vos cansareis mais cedo de me fazer sofrer do que eu de sofrer.",
+   "depois": "tu te cansarás mais cedo de me fazer sofrer do que eu de sofrer.",
+   "motivo": "R-v49-01 (revisor): G-01 e 6.2: o «vous» de um santo a uma só pessoa dentro de um relato é «tu»; não há «vós» entre personagens (R-L3-01), e a deferência «o senhor» não vale do mártir ao juiz (São Policarpo ao juiz, v46 G-04)"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "“Ó Egeu, que vindes fazer aqui? Se vindes para aprender a conhecer Jesus Cristo, bem, vinde; mas se vindes para me fazer desatar, não vades mais longe, sabei que não o conseguireis",
+   "depois": "“Ó Egeu, que vens fazer aqui? Se vens para aprender a conhecer Jesus Cristo, bem, vem; mas se vens para me fazer desatar, não vás mais longe, sabe que não o conseguirás",
+   "motivo": "R-v49-02 (revisor): como R-v49-01"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "o que talvez nunca acontecerá",
+   "depois": "o que talvez nunca aconteça",
+   "motivo": "R-v49-03 (revisor): «talvez» antes do verbo pede o subjuntivo (como «talvez me digais», ciclo 4)"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "como o tendes crido",
+   "depois": "como o crestes",
+   "motivo": "R-v49-04 (revisor): «comme vous l’avez cru»: o passé composé é um fato acabado; «tendes crido» diz repetição até agora"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "se uma vez se tivesse provado as doçuras e as consolações",
+   "depois": "se uma vez se tivessem provado as doçuras e as consolações",
+   "motivo": "R-v49-05 (revisor): concordância da passiva com «se»: o sujeito é «as doçuras e as consolações»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "e vós o vereis",
+   "depois": "e ides vê-lo",
+   "motivo": "R-v49-06 (revisor): «et vous allez le voir»: o futuro próximo, como «como ides ver» do §2; o «vós» enfático não está no francês"
+  },
+  {
+   "bloco": "nota 19 1893",
+   "antes": "ver em Ribadeneira as vidas",
+   "depois": "ver em Ribadéneira as vidas",
+   "motivo": "R-v49-07 (revisor): o nome fica com a grafia de cada nota (ponto 5 do ciclo 5): a nota 19 imprime «Ribadéneira», como a nota 7"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "epigrafe",
@@ -28,14 +71,14 @@
   {
    "bloco": "paragrafo 5",
    "frances": "vous serez plus tôt las de me faire souffrir, que moi, de souffrir. ”",
-   "traducao": "vós vos cansareis mais cedo de me fazer sofrer do que eu de sofrer.”",
-   "nota": "André a Egeu em «vós»"
+   "traducao": "tu te cansarás mais cedo de me fazer sofrer do que eu de sofrer.”",
+   "nota": "André a Egeu em «vós» [«traducao» acertada por R-v49-01]"
   },
   {
    "bloco": "paragrafo 5",
    "frances": "“ Ô Egée, que venez-vous faire ici ? Si vous venez pour apprendre",
-   "traducao": "“Ó Egeu, que vindes fazer aqui? Se vindes para aprender",
-   "nota": "André a Egeu em «vós»"
+   "traducao": "“Ó Egeu, que vens fazer aqui? Se vens para aprender",
+   "nota": "André a Egeu em «vós» [«traducao» acertada por R-v49-02]"
   },
   {
    "bloco": "paragrafo 5",

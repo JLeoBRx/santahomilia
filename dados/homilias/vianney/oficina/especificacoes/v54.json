@@ -1,5 +1,138 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 3",
+   "antes": "antes que cometer o menor pecado mortal",
+   "depois": "em vez de cometer o menor pecado mortal",
+   "motivo": "R-v54-01 (revisor): «plutôt que de» + infinitivo → «em vez de» (fórmula fixa)"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "nunca a ouvireis censurar a sua conduta",
+   "depois": "nunca a ouvireis censurar a conduta deles",
+   "motivo": "R-v54-02 (revisor): «leur conduite»: «a sua» lia-se a da própria pessoa"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "recusou a esmola a um pobre Mas correu",
+   "depois": "recusou a esmola a um pobre. Mas correu",
+   "motivo": "R-v54-03 (revisor): falta o ponto em 1883 antes de «Mais»; o português não admite a frase sem ele (regra geral da pontuação); registrar em «Erros da edição lidos pelo sentido»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "se se dá a todos os pobres, será logo pobre também",
+   "depois": "se damos a todos os pobres, logo ficaremos pobres nós mesmos",
+   "motivo": "R-v54-04 (revisor): «on sera bientôt pauvre soi-même»: a frase ficava sem sujeito; o «on» genérico na primeira do plural"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "quando não fazemos esmola",
+   "depois": "quando não damos esmola",
+   "motivo": "R-v54-05 (revisor): «faire l’aumône» → «dar esmola» (fórmula fixa)"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "façamos esmola quanto pudermos",
+   "depois": "demos esmola quanto pudermos",
+   "motivo": "R-v54-06 (revisor): como R-v54-05"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "porque tivermos dado alguma (pequena) coisa",
+   "depois": "por termos dado alguma (pequena) coisa",
+   "motivo": "R-v54-07 (revisor): «parce que nous aurons donné»: «porque» não rege o futuro do subjuntivo"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "Deveis antes agradecer ao bom Deus de que vos paguem com ingratidão",
+   "depois": "Deveis antes agradecer ao bom Deus por vos pagarem com ingratidão",
+   "motivo": "R-v54-08 (revisor): «remercier de ce que»: «agradecer por»"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "preferamos sempre",
+   "depois": "prefiramos sempre",
+   "motivo": "R-v54-09 (revisor): subjuntivo de «preferir»"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "Vede a quem preferis (fazer) esmola",
+   "depois": "Vede a quem preferis (dar) esmola",
+   "motivo": "R-v54-10 (revisor): como R-v54-05; o acréscimo de 1883 fica entre parênteses"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "Vede vós mesmo que repugnância",
+   "depois": "Vede vós mesmos que repugnância",
+   "motivo": "R-v54-11 (revisor): G-03: dito ao auditório, sem relato nem «mon ami»; o «vous-même» vai para o plural, como em R-v34-04"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "em que ficaríeis mais contente que",
+   "depois": "em que ficaríeis mais contentes que",
+   "motivo": "R-v54-12 (revisor): a objeção vem com «dir-me-eis», ao auditório: numa frase em «vós», o adjetivo vai para o plural (R-v47-21, R-v48-05)"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "não fico pesaroso depois",
+   "depois": "não fico zangado depois",
+   "motivo": "R-v54-13 (revisor): «je ne suis pas fâché après»: no contexto da cólera, «fâché» é zangado; no §20, «fâché de» é pesaroso e fica"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "Não devemos olhar-nos como demasiado felizes de que se digne suportar-nos entre as criaturas",
+   "depois": "Devemos bem olhar-nos como demasiado felizes de que queiram suportar-nos entre as criaturas",
+   "motivo": "R-v54-14 (revisor): a pergunta negativa que 1883 fecha com exclamação afirma (como R-L3-03); «que l’on veuille bien» tem sujeito indeterminado, e «se digne» sem sujeito lia-se Deus"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "por um cabelo do seu pescoço",
+   "depois": "com um cabelo do seu pescoço",
+   "motivo": "R-v54-15 (revisor): Ct 4,9: o instrumento, «com»"
+  },
+  {
+   "bloco": "paragrafo 24",
+   "antes": "perdoai-lhe, por favor",
+   "depois": "perdoai-lhe, se vos apraz",
+   "motivo": "R-v54-16 (revisor): «s’il vous plaît» dito a Deus → «se vos apraz» (R-v50-05)"
+  },
+  {
+   "bloco": "paragrafo 24",
+   "antes": "o mais doce dos homens",
+   "depois": "o mais manso dos homens",
+   "motivo": "R-v54-17 (revisor): G-07: é a palavra da Escritura sobre Moisés (Nm 12,3); no §21, «douce» dito da caridade fica «doce»"
+  },
+  {
+   "bloco": "paragrafo 30",
+   "antes": "não basta dizer que se o ama",
+   "depois": "não basta dizer que o amamos",
+   "motivo": "R-v54-18 (revisor): o «se» indeterminado com pronome oblíquo não se usa (R-v41-09)"
+  },
+  {
+   "bloco": "paragrafo 30",
+   "antes": "àqueles de quem (somos responsáveis)",
+   "depois": "àqueles por quem (somos responsáveis)",
+   "motivo": "R-v54-19 (revisor): regência de «responsável por»"
+  },
+  {
+   "bloco": "paragrafo 31",
+   "antes": "– Não é isso que vos perguntamos, disseram-lhe os solitários; dizei-nos como viveis e de que maneira, vós e a vossa mulher, servis o bom Deus.",
+   "depois": "– Não é isso que lhe perguntamos, disseram-lhe os solitários; diga-nos como vive e de que maneira o senhor e a sua mulher servem o bom Deus.",
+   "motivo": "R-v54-20 (revisor): G-02: os solitários tratam Maria por «a senhora»; ao marido, na mesma cena, «o senhor», em vez de «vós» a uma só pessoa (6.2, R-L3-01). O plural de «vous et votre femme» fica no verbo"
+  },
+  {
+   "bloco": "paragrafo 31",
+   "antes": "viemos da parte de Deus perguntar-vos como o servis.",
+   "depois": "viemos da parte de Deus perguntar-lhe como o serve.",
+   "motivo": "R-v54-21 (revisor): como R-v54-20"
+  },
+  {
+   "bloco": "paragrafo 31",
+   "antes": "– Tendes inimigos, disseram-lhe os solitários?",
+   "depois": "– O senhor tem inimigos, disseram-lhe os solitários?",
+   "motivo": "R-v54-22 (revisor): como R-v54-20"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "epigrafe",
@@ -10,8 +143,8 @@
   {
    "bloco": "paragrafo 3",
    "frances": "plutôt que de commettre le moindre péché mortel[^1]",
-   "traducao": "antes que cometer o menor pecado mortal[^1]",
-   "nota": "«antes que»"
+   "traducao": "em vez de cometer o menor pecado mortal[^1]",
+   "nota": "«antes que» [«traducao» acertada por R-v54-01]"
   },
   {
    "bloco": "paragrafo 5",
@@ -52,8 +185,8 @@
   {
    "bloco": "paragrafo 18",
    "frances": "Voyez vous-même quelle répugnance vous avez à faire, de suite, du bien",
-   "traducao": "Vede vós mesmo que repugnância tendes em fazer, logo, bem",
-   "nota": "«vous-même»"
+   "traducao": "Vede vós mesmos que repugnância tendes em fazer, logo, bem",
+   "nota": "«vous-même» [«traducao» acertada por R-v54-11]"
   },
   {
    "bloco": "paragrafo 18",
@@ -70,14 +203,14 @@
   {
    "bloco": "paragrafo 21",
    "frances": "Ne devons-nous pas nous regarder comme trop heureux que l’on veuille bien nous souffrir",
-   "traducao": "Não devemos olhar-nos como demasiado felizes de que se digne suportar-nos",
-   "nota": "pergunta com ponto"
+   "traducao": "Devemos bem olhar-nos como demasiado felizes de que queiram suportar-nos",
+   "nota": "pergunta com ponto [«traducao» acertada por R-v54-14]"
   },
   {
    "bloco": "paragrafo 22",
    "frances": "son épouse lui avait blessé le cœur par un cheveu de son cou",
-   "traducao": "a sua esposa lhe tinha ferido o coração por um cabelo do seu pescoço",
-   "nota": "Ct 4,9"
+   "traducao": "a sua esposa lhe tinha ferido o coração com um cabelo do seu pescoço",
+   "nota": "Ct 4,9 [«traducao» acertada por R-v54-15]"
   },
   {
    "bloco": "paragrafo 23",
@@ -100,8 +233,8 @@
   {
    "bloco": "paragrafo 24",
    "frances": "qu’il était le plus doux des hommes qui fussent alors sur la terre",
-   "traducao": "que ele era o mais doce dos homens que havia então sobre a terra",
-   "nota": "«doce»"
+   "traducao": "que ele era o mais manso dos homens que havia então sobre a terra",
+   "nota": "«doce» [«traducao» acertada por R-v54-17]"
   },
   {
    "bloco": "paragrafo 28",
@@ -124,8 +257,8 @@
   {
    "bloco": "paragrafo 31",
    "frances": "Avez-vous des ennemis, lui dirent les solitaires ?",
-   "traducao": "Tendes inimigos, disseram-lhe os solitários?",
-   "nota": "«vós»"
+   "traducao": "O senhor tem inimigos, disseram-lhe os solitários?",
+   "nota": "«vós» [«traducao» acertada por R-v54-20, R-v54-22]"
   },
   {
    "bloco": "paragrafo 32",

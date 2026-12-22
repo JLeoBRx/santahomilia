@@ -1,5 +1,72 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 2",
+   "antes": "eis que está reduzida a um pouco de pó",
+   "depois": "ei-la reduzida a um pouco de pó",
+   "motivo": "R-v51-01 (revisor): «la voilà réduite»: «ei-la», a forma da casa para «la voici / la voilà» (R-v43-03)"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "(eis-o) conduzido",
+   "depois": "(ei-lo) conduzido",
+   "motivo": "R-v51-02 (revisor): «eis» com o pronome dá «ei-lo»; «eis-o» não se escreve. O parêntese de 1883 fica"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "conduze-o ao túmulo",
+   "depois": "condu-lo ao túmulo",
+   "motivo": "R-v51-03 (revisor): «il le conduit»: «conduz» com o pronome dá «condu-lo»; «conduze-o» não é forma do presente"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "que não era preciso perder tempo",
+   "depois": "que não devia perder o seu tempo",
+   "motivo": "R-v51-04 (revisor): «qu’il ne fallait pas perder son temps»: «il ne faut pas» é proibição (lição 4 do ciclo 4; R-v42-10); o «son temps» é o do cardeal"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "para ter (o ócio) de se preparar bem",
+   "depois": "para ter (o vagar) de se preparar bem",
+   "motivo": "R-v51-05 (revisor): «(le loisir)»: «vagar» é o tempo livre; «ócio» diz preguiça. O parêntese de 1883 fica"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "tinha perfeitamente o seu conhecimento",
+   "depois": "estava perfeitamente consciente",
+   "motivo": "R-v51-06 (revisor): «il avait parfaitement sa connaissance»: estar em si, consciente; a forma literal não diz isso em português"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "e que o bom Deus que fugiram, fugirá deles",
+   "depois": "e que o bom Deus, de quem fugiram, fugirá deles",
+   "motivo": "R-v51-07 (revisor): «que le bon Dieu qu’ils ont fui»: em português se foge «de» alguém"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "achou-se todo negro e meio podre",
+   "depois": "viu-se que estava todo negro e meio podre",
+   "motivo": "R-v51-08 (revisor): «il se trouva tout noir»: o sujeito é o rosto; «achou-se» parecia dizer que alguém se achou"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "3º leva-nos a levar uma vida mais santa",
+   "depois": "3º induz-nos a levar uma vida mais santa",
+   "motivo": "R-v51-09 (revisor): «elle nous engage à mener»: evita «leva-nos a levar»"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "para nela nunca mais aparecer",
+   "depois": "para nela nunca mais reaparecer",
+   "motivo": "R-v51-10 (revisor): «pour n’y reparaître jamais»: o «re-» é do francês"
+  },
+  {
+   "bloco": "nota 6 1893",
+   "antes": "Ecl 12,5.",
+   "depois": "Eclo 12,5.",
+   "motivo": "R-v51-11 (revisor): G-04: a nota imprime «ECCLI.», que é o Eclesiástico; o texto citado no §3 é do Eclesiastes (12,5), mas o erro da referência fica como a edição dá (Mt 17,40, v41; Mt 2,38, v46) e se registra"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "epigrafe",
@@ -70,8 +137,8 @@
   {
    "bloco": "paragrafo 10",
    "frances": "pour avoir (le loisir) de se bien préparer à la mort",
-   "traducao": "para ter (o ócio) de se preparar bem para a morte",
-   "nota": "«loisir»"
+   "traducao": "para ter (o vagar) de se preparar bem para a morte",
+   "nota": "«loisir» [«traducao» acertada por R-v51-05]"
   },
   {
    "bloco": "paragrafo 11",
@@ -142,8 +209,8 @@
   {
    "bloco": "nota 6 1893",
    "frances": "ECCLI. XII, 5.",
-   "traducao": "Ecl 12,5.",
-   "nota": "livro"
+   "traducao": "Eclo 12,5.",
+   "nota": "livro [«traducao» acertada por R-v51-11]"
   },
   {
    "bloco": "nota 9 1893",

@@ -1,5 +1,150 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 6",
+   "antes": "que faça fazer tantos sacrilégios",
+   "depois": "que faça cometer tantos sacrilégios",
+   "motivo": "R-v58-01 (revisor): «fasse faire tant de sacrilèges»: o sacrilégio se comete; o «fazer fazer» fica onde o segundo verbo é o da locução («fazer a Páscoa», «fazer o bem»: 13 vezes nos sermões fechados)"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "o que pode fazer fazer confissões sacrílegas",
+   "depois": "o que pode levar a confissões sacrílegas",
+   "motivo": "R-v58-02 (revisor): como R-v58-01: a confissão sacrílega não é locução com «fazer»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "esse maldito pecado de impureza faz fazer!",
+   "depois": "esse maldito pecado de impureza faz cometer!",
+   "motivo": "R-v58-03 (revisor): como R-v58-01 (o objeto é «quantos sacrilégios»)"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "não haverá sorte de impureza que",
+   "depois": "não haverá impureza que",
+   "motivo": "R-v58-04 (revisor): «il n'y aura sorte de»: decalque (como R-v57-15)"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "Muitas vezes, faz-se ilusão, crê-se não fazer mal, ao passo que se peca horrivelmente.",
+   "depois": "Muitas vezes, iludimo-nos, cremos não fazer mal, ao passo que pecamos horrivelmente.",
+   "motivo": "R-v58-05 (revisor): «on se fait illusion»: decalque; a 1ª pessoa do plural no lugar do «se» (R-v41-09)"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "é só uma amizade carnal que os faz fazer",
+   "depois": "é só uma amizade carnal que os provoca",
+   "motivo": "R-v58-06 (revisor): como R-v58-01 (o objeto é «esses abraços»)"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "quando se levanta de noite sem estar vestido",
+   "depois": "quando alguém se levanta de noite sem estar vestido",
+   "motivo": "R-v58-07 (revisor): «quand on se lève»: sem sujeito, lia-se «ele se levanta»"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "Torna-se ainda culpado lendo e emprestando maus livros ou canções licenciosas; escrevendo-se cartas",
+   "depois": "Tornamo-nos ainda culpados lendo e emprestando maus livros ou canções licenciosas; trocando cartas",
+   "motivo": "R-v58-08 (revisor): como R-v58-07; «s'écrivant des lettres» é troca de cartas"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "vós vos fazeis voluntariamente escravo de Satanás",
+   "depois": "vós vos fazeis voluntariamente escravos de Satanás",
+   "motivo": "R-v58-09 (revisor): em «vós» ao auditório, o predicado vai para o plural (R-v48-05)"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "Se me perguntais por quê, eis, meus irmãos:",
+   "depois": "Se me perguntais por quê, ei-lo, meus irmãos:",
+   "motivo": "R-v58-10 (revisor): «le voici» → «ei-lo» (fórmula fixa)"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "se não estivesse no vinho",
+   "depois": "se não estivesse embriagado",
+   "motivo": "R-v58-11 (revisor): «dans le vin» = embriagado; decalque"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "sabeis demasiado, infelizmente,",
+   "depois": "vós o sabeis bem demais, infelizmente,",
+   "motivo": "R-v58-12 (revisor): «vous ne le savez que trop» = bem demais (precedente em portugues/); faltava o objeto"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "sem as provar",
+   "depois": "sem as pôr à prova",
+   "motivo": "R-v58-13 (revisor): «éprouver»: «provar» lia-se degustar"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "ameaçava-se com a excomunhão",
+   "depois": "ameaçavam-na com a excomunhão",
+   "motivo": "R-v58-14 (revisor): «on la menaçait»: faltava o objeto"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "de quantas maneiras se pode tornar-se culpado dele",
+   "depois": "de quantas maneiras podemos tornar-nos culpados dele",
+   "motivo": "R-v58-15 (revisor): dois «se» na mesma locução"
+  },
+  {
+   "bloco": "paragrafo 24",
+   "antes": "nos são de grande socorro nos esforços",
+   "depois": "nos são de grande socorro, nos esforços",
+   "motivo": "R-v58-16 (revisor): a vírgula de 1883; sem ela, lia-se socorro nos esforços do demônio"
+  },
+  {
+   "bloco": "paragrafo 24",
+   "antes": "é preciso redobrar de cuidados",
+   "depois": "é preciso redobrar os cuidados",
+   "motivo": "R-v58-17 (revisor): «redoubler de soins»: decalque"
+  },
+  {
+   "bloco": "paragrafo 24",
+   "antes": "que essa santa lhe tinha ficado tão temível",
+   "depois": "que essa santa se lhe tinha tornado tão temível",
+   "motivo": "R-v58-18 (revisor): «lui était devenue»"
+  },
+  {
+   "bloco": "paragrafo 25",
+   "antes": "nascer de uma mãe pobre; desconhecida no mundo",
+   "depois": "nascer de uma mãe pobre, desconhecida no mundo",
+   "motivo": "R-v58-19 (revisor): G-04: o ponto e vírgula de 1883 separa «desconhecida» da mãe; o português não o admite (Erros)"
+  },
+  {
+   "bloco": "paragrafo 26",
+   "antes": "Vede a casta Susana; que preferiu",
+   "depois": "Vede a casta Susana, que preferiu",
+   "motivo": "R-v58-20 (revisor): como R-v58-19"
+  },
+  {
+   "bloco": "paragrafo 26",
+   "antes": "não convinha fazê-las fazer uma viagem inútil",
+   "depois": "não se devia deixá-las fazer uma viagem inútil",
+   "motivo": "R-v58-21 (revisor): «il ne fallait pas leur laisser faire»"
+  },
+  {
+   "bloco": "paragrafo 26",
+   "antes": "como a senhora o deseja",
+   "depois": "como tu o desejas",
+   "motivo": "R-v58-22 (revisor): G-02 e 6.2: um santo à mulher que o tenta, dentro do relato (como Pafnúcio a Tais, R-v52-08)"
+  },
+  {
+   "bloco": "paragrafo 27",
+   "antes": "onde ficava todo em sangue",
+   "depois": "onde ficava todo ensanguentado",
+   "motivo": "R-v58-23 (revisor): «tout en sang»: decalque"
+  },
+  {
+   "bloco": "nota 7 1893",
+   "antes": "Sermão LIV, Da luxúria",
+   "depois": "Sermon LIV, De la luxure",
+   "motivo": "R-v58-24 (revisor): 6.8: o título da obra citada fica como a edição dá"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "epigrafe",
@@ -88,20 +233,20 @@
   {
    "bloco": "paragrafo 25",
    "frances": "il n’a pas dédaigné de naître d’une mère pauvre ; inconnue dans le monde, d’avoir pour père nourricier un père pauvre",
-   "traducao": "não desdenhou nascer de uma mãe pobre; desconhecida no mundo, de ter por pai nutrício um pai pobre",
-   "nota": "pontuação"
+   "traducao": "não desdenhou nascer de uma mãe pobre, desconhecida no mundo, de ter por pai nutrício um pai pobre",
+   "nota": "pontuação [«traducao» acertada por R-v58-19]"
   },
   {
    "bloco": "paragrafo 26",
    "frances": "Voyez la chaste Suzanne ; qui aima mieux perdre sa réputation",
-   "traducao": "Vede a casta Susana; que preferiu perder a sua reputação",
-   "nota": "ponto-e-vírgula"
+   "traducao": "Vede a casta Susana, que preferiu perder a sua reputação",
+   "nota": "ponto-e-vírgula [«traducao» acertada por R-v58-20]"
   },
   {
    "bloco": "paragrafo 26",
    "frances": "je ne puis pas supporter le feu de ce monde, comment pourrais-je endurer celui de l’enfer, si j’ai le malheur de pécher comme vous le désirez ?",
-   "traducao": "não posso suportar o fogo deste mundo, como poderia suportar o do inferno, se tenho a desgraça de pecar como a senhora o deseja?",
-   "nota": "«a senhora»"
+   "traducao": "não posso suportar o fogo deste mundo, como poderia suportar o do inferno, se tenho a desgraça de pecar como tu o desejas?",
+   "nota": "«a senhora» [«traducao» acertada por R-v58-22]"
   },
   {
    "bloco": "paragrafo 28",
@@ -112,8 +257,8 @@
   {
    "bloco": "nota 7 1893",
    "frances": "Le Saint a sans doute emprunté du P. Lejeune, t. II, Sermon LIV, De la luxure",
-   "traducao": "O Santo sem dúvida tomou emprestado do Padre Lejeune, t. II, Sermão LIV, Da luxúria",
-   "nota": "nota traduzida"
+   "traducao": "O Santo sem dúvida tomou emprestado do Padre Lejeune, t. II, Sermon LIV, De la luxure",
+   "nota": "nota traduzida [«traducao» acertada por R-v58-24]"
   },
   {
    "bloco": "nota 9 1893",

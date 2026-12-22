@@ -1,5 +1,66 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 1",
+   "antes": "Eu vos dou graças, ó meu Deus, de que não sou",
+   "depois": "Eu vos dou graças, ó meu Deus, porque não sou",
+   "motivo": "R-v52-01 (revisor): «de ce que je ne suis point»: a causa do agradecimento, como na leitura de Lc 18,11"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "antes": "não entrareis no céu mais do que sem o batismo",
+   "depois": "não entrareis no céu, como não entraríeis sem o batismo",
+   "motivo": "R-v52-02 (revisor): «vous n’entrerez pas plus dans le ciel, que sans le baptême»: a comparação, decalcada, deixava a frase ambígua"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "não podemos nos salvar sem a humildade mais do que sem o batismo",
+   "depois": "não podemos salvar-nos sem a humildade, como não o podemos sem o batismo",
+   "motivo": "R-v52-03 (revisor): como R-v52-02"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "e ides ver a que redunda essa humildade",
+   "depois": "e ides ver em que redunda essa humildade",
+   "motivo": "R-v52-04 (revisor): «à quoi aboutit»: «redundar em»"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "enquanto se os lisonjeia, se os louva, ou ao menos, se parece estimá-los",
+   "depois": "enquanto os lisonjeiam, os louvam, ou ao menos parecem estimá-los",
+   "motivo": "R-v52-05 (revisor): o «se» indeterminado com pronome oblíquo não se usa: terceira do plural (R-v41-09)"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "pensando que se os trata indignamente",
+   "depois": "pensando que os tratam indignamente",
+   "motivo": "R-v52-06 (revisor): como R-v52-05"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "Não digais nada de vós, contentai-vos em pensar que sois um miserável, que é preciso toda a caridade de um Deus para vos suportar sobre a terra.",
+   "depois": "Não digas nada de ti, contenta-te em pensar que és um miserável, que é preciso toda a caridade de um Deus para te suportar sobre a terra.",
+   "motivo": "R-v52-07 (revisor): lição 5 do ciclo 4: o predicado no singular («un misérable») é marca de singular; a frase vai em «tu» (R-L3-01)"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "“Sabeis bem que há um Deus?”",
+   "depois": "“Sabes bem que há um Deus?”",
+   "motivo": "R-v52-08 (revisor): G-04 e 6.2: o santo a uma só pessoa dentro de um relato fala em «tu» desde o começo; não há «vós» entre personagens (R-L3-01)"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "“Se conheceis todas essas coisas, como, perdendo tantas almas, vos expúnheis, pois, a ali arder?”",
+   "depois": "“Se conheces todas essas coisas, como, perdendo tantas almas, te expunhas, pois, a ali arder?”",
+   "motivo": "R-v52-09 (revisor): como R-v52-08"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "tudo os recebemos da mão liberal",
+   "depois": "todos os recebemos da mão liberal",
+   "motivo": "R-v52-10 (revisor): «nous les tenons tous»: concorda com «dons» e «talentos»"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "paragrafo 1",
@@ -82,8 +143,8 @@
   {
    "bloco": "paragrafo 14",
    "frances": "Savez-vous bien qu’il y a un Dieu ?",
-   "traducao": "Sabeis bem que há um Deus?",
-   "nota": "«vós» até «criminelle»"
+   "traducao": "Sabes bem que há um Deus?",
+   "nota": "«vós» até «criminelle» [«traducao» acertada por R-v52-08]"
   },
   {
    "bloco": "paragrafo 14",

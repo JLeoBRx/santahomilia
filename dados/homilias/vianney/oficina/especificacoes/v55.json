@@ -1,5 +1,150 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 1",
+   "antes": "essas só palavras não deveriam fazer-nos compreender",
+   "depois": "só essas palavras deveriam bem fazer-nos compreender",
+   "motivo": "R-v55-01 (revisor): R-L3-03: a pergunta negativa que 1883 não fecha com interrogação afirma; e «ces seules paroles» é «só essas palavras»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "prontos a tudo sacrificar antes que perder",
+   "depois": "prontos a tudo sacrificar em vez de perder",
+   "motivo": "R-v55-02 (revisor): «plutôt que de» + infinitivo → «em vez de» (fórmula fixa)"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "“O senhor bem pode fazer-me morrer, mas jamais poderá fazer-me perder este tesouro:",
+   "depois": "“Bem podes fazer-me morrer, mas jamais poderás fazer-me perder este tesouro:",
+   "motivo": "R-v55-03 (revisor): G-01 e 6.2: a santa ao juiz que a persegue fala em «tu», como São Policarpo ao procônsul (v46 G-04) e São Januário ao governador (R-v50-01); não há «o senhor» nem «vós» entre personagens"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "o senhor não merece essa graça; mas para que saiba que os cristãos nunca se vingam, que, ao contrário, retribuem o bem pelo mal, saia daqui",
+   "depois": "não mereces essa graça; mas para que saibas que os cristãos nunca se vingam, que, ao contrário, retribuem o bem pelo mal, sai daqui",
+   "motivo": "R-v55-04 (revisor): como R-v55-03: a santa ao prefeito"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "o que essa virgem sofreu antes que perder",
+   "depois": "o que essa virgem sofreu em vez de perder",
+   "motivo": "R-v55-05 (revisor): como R-v55-02"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "a Santa Potâmiena, que vivia",
+   "depois": "a Santa Potamiena, que vivia",
+   "motivo": "R-v55-06 (revisor): G-04: o circunflexo punha o acento numa sílaba que não é tônica nem no grego nem no latim (Potamiaena)"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "Olha o que se te prepara",
+   "depois": "Olha o que te preparam",
+   "motivo": "R-v55-07 (revisor): «ce que l’on te prépare»: «se» indeterminado com pronome oblíquo (R-v41-09)"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "“Prefiro sofrer tudo o que a fúria do senhor puder inspirar-lhe a obedecer",
+   "depois": "“Prefiro sofrer tudo o que a tua fúria puder inspirar-te a obedecer",
+   "motivo": "R-v55-08 (revisor): como R-v55-03: a santa ao juiz"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "“Ao menos, ordene, disse-lhe ela, que eu seja lançada nela toda vestida. O senhor verá",
+   "depois": "“Ao menos, ordena, disse-lhe ela, que eu seja lançada nela toda vestida. Verás",
+   "motivo": "R-v55-09 (revisor): como R-v55-03"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "Potâmiena rendeu",
+   "depois": "Potamiena rendeu",
+   "motivo": "R-v55-10 (revisor): como R-v55-06"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "tais suportes do inferno",
+   "depois": "tais sequazes do inferno",
+   "motivo": "R-v55-11 (revisor): «suppôts» = sequazes, agentes; «suportes» é falso amigo"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "ela logo nos queimou e devorou",
+   "depois": "ela logo nos terá queimado e devorado",
+   "motivo": "R-v55-12 (revisor): «elle nous a bientôt brûlés»: o passado composto com «bientôt» depois de «si» vale futuro anterior"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "O nosso corpo não parece (também) voltar",
+   "depois": "O nosso corpo (não) parece voltar",
+   "motivo": "R-v55-13 (revisor): o «(pas)» suprido por 1883 é a negação; o parêntese envolve a palavra portuguesa que lhe corresponde, «não» (6.5), e «também» não traduz nada"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "atou-o com laços de seda",
+   "depois": "ataram-no com laços de seda",
+   "motivo": "R-v55-14 (revisor): «on l’attacha»: sujeito indeterminado, como «o puseram» antes; «atou-o» lia-se o tirano"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "antes que manchar a pureza",
+   "depois": "em vez de manchar a pureza",
+   "motivo": "R-v55-15 (revisor): como R-v55-02"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "antes que perder a (pureza)",
+   "depois": "em vez de perder a (pureza)",
+   "motivo": "R-v55-16 (revisor): como R-v55-02"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "ficar até de manhã Essa pobre mulher",
+   "depois": "ficar até de manhã. Essa pobre mulher",
+   "motivo": "R-v55-17 (revisor): falta o ponto em 1883 antes de «Cette»; o português não admite a frase sem ele (como R-v54-03); registrar em «Erros da edição lidos pelo sentido»"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "fecha a porta do quarto com chave",
+   "depois": "fecha à chave a porta do quarto",
+   "motivo": "R-v55-18 (revisor): «fermer à clé»: a locução é «fechar à chave»"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "deixá-la-eis nas chamas, pois",
+   "depois": "não a deixareis nas chamas, pois",
+   "motivo": "R-v55-19 (revisor): «la laisserez-vous dans les flammes» fecha com ponto em 1883: a pergunta positiva sem interrogação nega (R-L3-03, no sentido inverso); sem isso lia-se que a Virgem a deixaria"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "devolvei-lhe, por favor, a vida",
+   "depois": "devolvei-lhe, se vos apraz, a vida",
+   "motivo": "R-v55-20 (revisor): «s’il vous plaît» na oração → «se vos apraz» (R-v50-05)"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "Ouça a sua voz",
+   "depois": "Ouça a voz dela",
+   "motivo": "R-v55-21 (revisor): «Entendez sa voix»: com a criada tratando o patrão por «o senhor», «a sua voz» lia-se a dele"
+  },
+  {
+   "bloco": "paragrafo 23",
+   "antes": "Quereis a prova disso? Eis:",
+   "depois": "Quereis a prova disso? Ei-la:",
+   "motivo": "R-v55-22 (revisor): «La voici» → «Ei-la» (fórmula fixa)"
+  },
+  {
+   "bloco": "paragrafo 23",
+   "antes": "assim que a ela reza",
+   "depois": "assim que lhe reza",
+   "motivo": "R-v55-23 (revisor): «dès qu’elle la prie»: ordem e regência"
+  },
+  {
+   "bloco": "paragrafo 24",
+   "antes": "como se faz que pais e mães",
+   "depois": "como é possível que pais e mães",
+   "motivo": "R-v55-24 (revisor): «comment se fait-il que»: «como se faz que» é decalque"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "paragrafo 1",
@@ -34,8 +179,8 @@
   {
    "bloco": "paragrafo 6",
    "frances": "Vous pouvez bien me faire mourir, mais vous ne pourrez jamais me faire perdre ce trésor",
-   "traducao": "O senhor bem pode fazer-me morrer, mas jamais poderá fazer-me perder este tesouro",
-   "nota": "«o senhor»"
+   "traducao": "Bem podes fazer-me morrer, mas jamais poderás fazer-me perder este tesouro",
+   "nota": "«o senhor» [«traducao» acertada por R-v55-03]"
   },
   {
    "bloco": "paragrafo 6",
@@ -70,14 +215,14 @@
   {
    "bloco": "paragrafo 10",
    "frances": "Écoutez le récit de ce qui arriva à sainte Potamienne",
-   "traducao": "Ouvi o relato do que aconteceu a Santa Potâmiena",
-   "nota": "«Potâmiena»"
+   "traducao": "Ouvi o relato do que aconteceu a Santa Potamiena",
+   "nota": "«Potâmiena» [«traducao» acertada por R-v55-06]"
   },
   {
    "bloco": "paragrafo 10",
    "frances": "J’aime mieux souffrir tout ce que votre fureur pourra vous inspirer qu’obéir aux infâmes volontés de mon maître",
-   "traducao": "Prefiro sofrer tudo o que a fúria do senhor puder inspirar-lhe a obedecer às infames vontades do meu senhor",
-   "nota": "«o senhor»"
+   "traducao": "Prefiro sofrer tudo o que a tua fúria puder inspirar-te a obedecer às infames vontades do meu senhor",
+   "nota": "«o senhor» [«traducao» acertada por R-v55-08]"
   },
   {
    "bloco": "paragrafo 12",
@@ -88,8 +233,8 @@
   {
    "bloco": "paragrafo 12",
    "frances": "suppôts de l’enfer",
-   "traducao": "suportes do inferno",
-   "nota": "«suppôts»"
+   "traducao": "sequazes do inferno",
+   "nota": "«suppôts» [«traducao» acertada por R-v55-11]"
   },
   {
    "bloco": "paragrafo 18",
@@ -112,8 +257,8 @@
   {
    "bloco": "paragrafo 22",
    "frances": "Entendez sa voix, reprit la servante.",
-   "traducao": "Ouça a sua voz, replicou a criada.",
-   "nota": "«o senhor»"
+   "traducao": "Ouça a voz dela, replicou a criada.",
+   "nota": "«o senhor» [«traducao» acertada por R-v55-21]"
   },
   {
    "bloco": "paragrafo 23",

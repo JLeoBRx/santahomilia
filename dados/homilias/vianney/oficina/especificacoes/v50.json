@@ -1,5 +1,132 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 5",
+   "antes": "“Vós, disse ao governador, sois deste mundo que Jesus Cristo amaldiçoou.”",
+   "depois": "“Tu, disse ao governador, és deste mundo que Jesus Cristo amaldiçoou.”",
+   "motivo": "R-v50-01 (revisor): G-01 e 6.2: o santo a uma só pessoa dentro de um relato fala em «tu» (como Santo André a Egeu, R-v49-01, e São Policarpo ao juiz, v46 G-04)"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "“Vós que adorais o Deus todo-poderoso, rogai-lhe, pois, por mim,",
+   "depois": "“O senhor, que adora o Deus todo-poderoso, rogue-lhe, pois, por mim,",
+   "motivo": "R-v50-02 (revisor): G-01 e 6.2: o leigo ao bispo, em tom suplicante, é deferência, «o senhor» (como os carrascos a São Policarpo, v46 G-04)"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "só o inferno o podia ter-lhe inspirado",
+   "depois": "só o inferno podia ter-lhe inspirado",
+   "motivo": "R-v50-03 (revisor): o «o» repete o objeto e embaraça a frase; «que l’enfer seul avait pu le lui inspirer»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "fosse desgraçado pelo imperador",
+   "depois": "caísse em desgraça junto do imperador",
+   "motivo": "R-v50-04 (revisor): «disgracié»: perder o favor do imperador; «desgraçado» diz «infeliz»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "abri-nos, por favor, os olhos da alma",
+   "depois": "abri-nos, se vos apraz, os olhos da alma",
+   "motivo": "R-v50-05 (revisor): 6.2: «s’il vous plaît», dito a Deus, → «se vos apraz» (v10, v14, v15)"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "fazem-se mesmo glória de ser",
+   "depois": "fazem mesmo glória de ser",
+   "motivo": "R-v50-06 (revisor): «se font gloire de»: «fazer glória de», sem o pronome, como nos sermões fechados («fazeis glória de»)"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "como para examinar se o livreiro lhe fez alguns erros",
+   "depois": "como para examinar se o livreiro nele deixou alguns erros",
+   "motivo": "R-v50-07 (revisor): «si le libraire y a fait quelques fautes»: o «y» é o livro"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "(dá) mal ao coração",
+   "depois": "(dá) náusea",
+   "motivo": "R-v50-08 (revisor): G-02: «donner mal au cœur» é dar náusea; «dar mal ao coração» não se diz. O parêntese de 1883 fica no verbo"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "vós os vedes tristes, penados durante os santos ofícios; mas quando o ofício acaba, e mesmo muitas vezes, o sacerdote ainda não desceu do altar, apressam-se à porta a quem sairá primeiro",
+   "depois": "vós os vedes tristes, aflitos durante os santos ofícios; mas quando o ofício acaba, e mesmo muitas vezes, o sacerdote ainda não desceu do altar, e já se apertam à porta para ver quem sairá primeiro",
+   "motivo": "R-v50-09 (revisor): «peinés»: «penado» diz alma penada; «le prêtre n’est pas encore descendu… qu’ils se pressent à la porte à qui sortira»: faltava o «e já», e «apressar-se a quem» não se diz"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "isso vos dá mal ao coração",
+   "depois": "isso vos causa náusea",
+   "motivo": "R-v50-10 (revisor): G-02: «cela vous fait mal au cœur», no mesmo sentido (como R-v50-08)"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "é preciso bem ir quando se podem achar",
+   "depois": "bem é preciso ir quando se podem achar",
+   "motivo": "R-v50-11 (revisor): «il faut bien y aller»: o «bem» vai antes"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "não fazemos atenção a tudo isso. – Não fazes atenção a tudo isso",
+   "depois": "não prestamos atenção a tudo isso. – Não prestas atenção a tudo isso",
+   "motivo": "R-v50-12 (revisor): «faire attention» → «prestar atenção», a forma dos sermões fechados (7 vezes)"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "Aliás, tens bela graça de vir hoje",
+   "depois": "Aliás, fica-te bem vir hoje",
+   "motivo": "R-v50-13 (revisor): G-04: «vous avez bien bonne grâce de» é ironia; «fica-te bem» guarda a ironia; «ter bela graça» não se diz"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "“Pois bem, disse-lhe Josafá, mandai-o vir, e o consultaremos.”",
+   "depois": "“Pois bem, disse-lhe Josafá, manda-o vir, e o consultaremos.”",
+   "motivo": "R-v50-14 (revisor): 6.2: um rei a outro, uma só pessoa dentro de um relato: «tu»; não há «vós» entre personagens"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "me mandou dizer-vos: Travareis batalha; mas sereis vencido.",
+   "depois": "me mandou dizer-te: Travarás batalha; mas serás vencido.",
+   "motivo": "R-v50-15 (revisor): 6.2: o profeta ao rei fala em «tu», no registro bíblico (Daniel ao rei, v17; Natã a Davi); o singular «vaincu» marca a uma só pessoa"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "“Eu bem vos tinha dito que esse profeta só anuncia desgraças.”",
+   "depois": "“Eu bem te tinha dito que esse profeta só anuncia desgraças.”",
+   "motivo": "R-v50-16 (revisor): como R-v50-14"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "Então tomaram o rei Josafá por Acab, a quem só se queria.",
+   "depois": "Então tomaram o rei Josafá por Acab, o único a quem buscavam.",
+   "motivo": "R-v50-17 (revisor): «à qui seul on en voulait»: «a quem só se queria» não diz o sentido"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "“Merecíeis perecer com ele, mas porque o Senhor viu em vós boas obras, conservou-vos a vida, e tereis a felicidade de voltar à vossa cidade.”",
+   "depois": "“Merecias perecer com ele, mas porque o Senhor viu em ti boas obras, conservou-te a vida, e terás a felicidade de voltar à tua cidade.”",
+   "motivo": "R-v50-18 (revisor): como R-v50-15"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "Era um dia em que ali se faziam homens degolar-se por outros homens.",
+   "depois": "Era um dia em que ali se fazia degolar homens por outros homens.",
+   "motivo": "R-v50-19 (revisor): «l’on y faisait égorger des hommes par d’autres hommes»: o verbo não é reflexivo"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "Mas Alípio, por mais que dissesse, levaram-no",
+   "depois": "Mas, por mais que Alípio dissesse, levaram-no",
+   "motivo": "R-v50-20 (revisor): «Mais Alype eut beau dire, ils l’emmenèrent»: o sujeito solto quebrava a frase"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "Felizes, meus irmãos, os que forem desse número, e que marcharem com coragem no seguimento do seu Mestre",
+   "depois": "Feliz, meus irmãos, aquele que for desse número, e que marchar com coragem no seguimento do seu Mestre",
+   "motivo": "R-v50-21 (revisor): «Heureux, M.F., celui qui sera de ce nombre, et qui marchera»: o francês está no singular"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "epigrafe",
@@ -34,14 +161,14 @@
   {
    "bloco": "paragrafo 5",
    "frances": "“ Vous, dit-il au gouverneur, vous êtes de ce monde",
-   "traducao": "“Vós, disse ao governador, sois deste mundo",
-   "nota": "«vós»"
+   "traducao": "“Tu, disse ao governador, és deste mundo",
+   "nota": "«vós» [«traducao» acertada por R-v50-01]"
   },
   {
    "bloco": "paragrafo 5",
    "frances": "“ Vous qui adorez le Dieu tout-puissant, priez-le donc pour moi",
-   "traducao": "“Vós que adorais o Deus todo-poderoso, rogai-lhe, pois, por mim",
-   "nota": "«vós»"
+   "traducao": "“O senhor, que adora o Deus todo-poderoso, rogue-lhe, pois, por mim",
+   "nota": "«vós» [«traducao» acertada por R-v50-02]"
   },
   {
    "bloco": "paragrafo 5",
@@ -58,8 +185,8 @@
   {
    "bloco": "paragrafo 8",
    "frances": "(donne) mal au cœur",
-   "traducao": "(dá) mal ao coração",
-   "nota": "sem precedente"
+   "traducao": "(dá) náusea",
+   "nota": "sem precedente [«traducao» acertada por R-v50-08, R-v50-10]"
   },
   {
    "bloco": "paragrafo 8",
@@ -76,8 +203,8 @@
   {
    "bloco": "paragrafo 9",
    "frances": "Vous ne faites pas attention à tout cela, mon ami, je n’en suis pas étonné, c’est que vous êtes du monde",
-   "traducao": "Não fazes atenção a tudo isso, meu amigo, não me admiro, é que és do mundo",
-   "nota": "«tu»"
+   "traducao": "Não prestas atenção a tudo isso, meu amigo, não me admiro, é que és do mundo",
+   "nota": "«tu» [«traducao» acertada por R-v50-12]"
   },
   {
    "bloco": "paragrafo 10",
@@ -94,8 +221,8 @@
   {
    "bloco": "paragrafo 11",
    "frances": "vous avez bien bonne grâce de venir",
-   "traducao": "tens bela graça de vir",
-   "nota": "ironia"
+   "traducao": "fica-te bem vir",
+   "nota": "ironia [«traducao» acertada por R-v50-13]"
   },
   {
    "bloco": "paragrafo 12",
@@ -136,8 +263,8 @@
   {
    "bloco": "paragrafo 15",
    "frances": "Mais Alype eut beau dire",
-   "traducao": "Mas Alípio, por mais que dissesse",
-   "nota": "«Alípio»"
+   "traducao": "Mas, por mais que Alípio dissesse",
+   "nota": "«Alípio» [«traducao» acertada por R-v50-20]"
   },
   {
    "bloco": "paragrafo 16",
