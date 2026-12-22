@@ -1,0 +1,147 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "paragrafo 3",
+   "frances": "pourquoi êtes-vous fâché de ce que votre voisin réussit mieux que vous",
+   "traducao": "por que estais pesaroso de que o vosso vizinho tenha mais êxito do que vós",
+   "nota": "«vós»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "l’estime que l’on a pour vous Vous êtes fatigué de voir une personne plus sage",
+   "traducao": "a estima que se tem por vós. Estais fatigado de ver uma pessoa mais ajuizada",
+   "nota": "ponto"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "de fuir chez son oncle Laban",
+   "traducao": "a fugir para a casa do seu tio Labão",
+   "nota": "«Labão»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "me fait bonne grâce, et semble me souhaiter toutes sortes de biens",
+   "traducao": "me recebe com bom rosto e parece desejar-me toda sorte de bens",
+   "nota": "«bom rosto»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Mais, dites-vous, c’est que l’on m’a fait du mal",
+   "traducao": "Mas, dizeis, é que me fizeram mal",
+   "nota": "«vós»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "Que vous êtes bonne ; pauvre mère !",
+   "traducao": "Como és boa, pobre mãe!",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "il voudrait avoir toutes les pratiques, et les autres point",
+   "traducao": "quereria ter todos os fregueses, e os outros nenhum",
+   "nota": "«fregueses»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "elle voudrait être la seule aimée, la seule bien parée, la seule recherchée",
+   "traducao": "quereria ser a única amada, a única bem enfeitada, a única requestada",
+   "nota": "«requestada»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "ne sont que grimaces",
+   "traducao": "não são senão momices",
+   "nota": "«momices»"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "c’est un lion que l’on fait semblant de museler",
+   "traducao": "é um leão que se finge amordaçar",
+   "nota": "«amordaçar»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "Puisque vous nous avez promis d’accorder tout ce que nous demanderions, je veux qu’on m’arrache un œil.",
+   "traducao": "Já que o senhor nos prometeu conceder tudo o que pedíssemos, quero que me arranquem um olho.",
+   "nota": "«o senhor»"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "Mais, nous dit saint Basile, se reconnaît-il ?",
+   "traducao": "Mas, diz-nos São Basílio, reconhece-se ele?",
+   "nota": "«Basílio»"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "n’est autre chose qu’un monstre de... qui rend le mal pour le bien",
+   "traducao": "não é outra coisa senão um monstro de... que paga o mal pelo bem",
+   "nota": "reticências"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "frances": "Vous allez bientôt subir la peine que mérite votre péché de jalousie",
+   "traducao": "Em breve sofrereis a pena que merece o vosso pecado de ciúme",
+   "nota": "«vós»"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "frances": "jusque dans la mœlle des os",
+   "traducao": "até a medula dos ossos",
+   "nota": "«medula»"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "frances": "Vous vous trompez, mon ami, c’est votre passion d’envie qui vous ronge et vous dessèche",
+   "traducao": "Enganas-te, meu amigo, é a tua paixão de inveja que te rói e te resseca",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "Voyez Pharaon.",
+   "traducao": "Vede Faraó.",
+   "nota": "«Faraó»"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "Dieu fit mourir tous les premiers-nés d’Égypte.",
+   "traducao": "Deus fez morrer todos os primogênitos do Egito.",
+   "nota": "«primogênitos»"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "et-dès que les Israélites eurent passé",
+   "traducao": "e, logo que os israelitas passaram",
+   "nota": "hífen"
+  },
+  {
+   "bloco": "nota 6 1893",
+   "frances": "IIa IIæ, qu. XXXVI, art. 1.",
+   "traducao": "IIa IIæ, q. 36, a. 1.",
+   "nota": "«q.», «a.»"
+  },
+  {
+   "bloco": "nota 7 1893",
+   "frances": "GEN. III, V.",
+   "traducao": "Gn 3,5.",
+   "nota": "«V» romano"
+  },
+  {
+   "bloco": "nota 13 1893",
+   "frances": "Vie des Père du désert, t.III, p.16.",
+   "traducao": "Vie des Père du désert, t.III, p.16.",
+   "nota": "título em francês"
+  },
+  {
+   "bloco": "nota 26 1893",
+   "frances": "EXOD. I ;",
+   "traducao": "Ex 1;",
+   "nota": "referência interrompida"
+  }
+ ],
+ "exames": {
+  "paragrafo 5: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 11 e o português 9. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "nota 13 1893: francês": "A palavra «des» é do título «Vie des Père du désert», que fica em francês, inclusive com o «s» que falta em «Père», como a edição dá (pontos de atenção do ciclo 5)."
+ }
+}
