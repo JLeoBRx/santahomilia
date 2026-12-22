@@ -4465,3 +4465,64 @@ sua morte e entrada no céu (§2–§9), ao seu amor por nós, com os exemplos
   nos devemos contentar» (§15); «como nos levou a fazer o bem» (§16).
 - **Avisos.** Um de frases (§12), pelo «Eh bien !», pelo «Hélas !» e pelo
   «M.» de «M. le curé». Nenhuma frase omitida.
+
+## v68 — 8 de setembro, Festa da Natividade da Santa Virgem
+
+Tarefa 2-15, 22/12/2026. Conferência: `revisao-traducao/v68.json`. Do lote
+de dez (v59 a v68) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo revisor e
+revisão em `oficina/revisaoopus.md`. Cerca de 5.600 palavras no francês
+(parágrafos e notas), em 12 parágrafos e 11 notas, todas de 1893. Do elogio
+de Maria (§1), o sermão passa ao nascimento de Maria anunciado pela
+Escritura e pelos profetas (§2–§4), à sua ternura por nós (§5–§9) e a Maria
+como baluarte contra o demônio, com as virtudes que devemos imitar
+(§10–§12). Fecha o lote.
+
+- **Cabeçalho e epígrafe.** Duas linhas, como o tomo 4: «8 DE SETEMBRO» e
+  «FESTA DA NATIVIDADE DA SANTA VIRGEM». O latim letra por letra; a linha
+  francesa, que não é a letra do latim, traduzida: «É de Maria que nos
+  nasceu um Salvador.»; a referência → «(Mt 1,16)».
+- **Tratamento.** «Vós» ao auditório, à Virgem em oração e de Maria ao
+  Filho. O Espírito Santo à Virgem, no §3, em «tu», «Levanta-te… sai do seio
+  de tua mãe» (R-v68-03, G-02): é fala a uma só pessoa, sem deferência da
+  lista (6.2; R-L3-01), e o vocativo «tendre colombe» marca o singular. A
+  parábola da figueira (§6) em «tu», como nas Bíblias (G-03), como a
+  parábola do v31 §16; o demônio ao senhor de Q….., «tu» (G-04).
+- **Parênteses de 1883.** Cinco: «(serão)» (§1), «(experimentar)» e
+  «(mostrando-lhe São Domingos e São Francisco)» (§5), «(ao lugar)» (§7) e
+  «(pronunciasse)» (§11).
+- **O que ficou como a edição dá.** O «Q…..» do §6; a aspa que fecha o §4
+  sem a de abertura (G-10); as aspas aninhadas da parábola (§6); a nota 7
+  com «Lc 2,33», embora a profecia de Simeão sobre a espada esteja em Lc
+  2,35 (G-05; o revisor não o conferiu num texto bíblico); a grafia
+  «RIBADENERIA» das notas 10 e 11 (G-06).
+- **Erros da edição lidos pelo sentido.** Os quatro pontos de «O aveuglement
+  ! ....» (§9), lidos como reticências (G-15).
+- **Vocabulário.** «Médiatrice» → «Medianeira», como título (G-01);
+  «prêtez-moi votre attention» → «prestai-me a vossa atenção» (§1;
+  R-v68-01); «me direz-vous» → «dir-me-eis» (§5; R-v68-05, G-08); «lui faire
+  connaître» → «dar-lhe a conhecer» (§5); «percés» → «traspassados» (§5;
+  R-v68-07, -08); «s’il vous plaît», dito a Cristo, → «se vos apraz» (§5;
+  R-v68-10); «mettre en terre» → «sepultar» (§10); «vipereaux» → «filhotes
+  de víbora»; «Charles Borromée» → «Carlos Borromeu»; «chapelet» → «terço».
+- **Notas.** As referências no padrão brasileiro («Gn 3,15.», «Is 7,14.»,
+  «Ct 6,9.», «Ap 12,1», «Ex 3.», «Ecl 7,2.», «Lc 13,6»), com «Ecl» para o
+  Eclesiastes (G-07); a nota 9 com o título da obra em francês; a nota 7 e a
+  observação do editor da nota 11 traduzidas. As referências de Ribadeneira
+  ficam em francês, «RIBADENERIA, au 6 mai.» e «RIBADENERIA, au 9 octobre.»,
+  e a frase que segue esta última se traduz (R-v68-21, -22; v53 nota 10;
+  ponto 5 do ciclo 5). As referências não foram conferidas contra um texto
+  bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; vinte e duas correções do revisor, todas na conferência (22
+  mudanças, 25 dúvidas): as acima; «falando-vos do objeto» (§1); «à lua na
+  sua plenitude» (§3); «os suplícios que deviam fazer o seu Filho suportar»
+  (§5); «os ataques que o demônio lhes movia» e «diz-lhe ela», no presente
+  do relato (§6); «No momento em que entra na igreja», «ter-me-ia ele
+  abandonado» e «vai apresentar-se de novo» (§7); «Quando amamos alguém,
+  estimamo-nos felizes» e «devemos ter por honra e por dever possuir» (§8);
+  «Tê-lo-iam de bom grado impedido» (§11).
+- **Avisos.** Quatro de frases (§5, §6, §9, §12), pelas interjeições
+  juntadas à frase seguinte, pelo «M.F. ?» e pelos quatro pontos do §9; um
+  de palavra francesa (nota 9), pelo título da obra. Nenhuma frase omitida.
