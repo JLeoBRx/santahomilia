@@ -4749,3 +4749,64 @@ pertenceu, as relíquias e as imagens (§7–§12).
   (§7, §8, §9; R-v72-05, -06, -08; R-v63-03).
 - **Avisos.** Dois de palavra francesa, pelos títulos das obras nas notas 6
   e 12. Nenhuma frase omitida.
+
+## v73 — 2 de novembro, Comemoração dos Mortos
+
+Tarefa 2-16, 22/12/2026. Conferência: `revisao-traducao/v73.json`. Do lote
+de dez (v69 a v78) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo revisor e
+revisão em `oficina/revisaoopus.md`. Cerca de 6.100 palavras no francês
+(parágrafos e notas), em 18 parágrafos e 18 notas (13 de 1893 e 5 de 1883).
+Do clamor das almas do purgatório aos seus parentes (§1), o sermão mostra a
+grandeza dos tormentos que elas suportam (§2–§10) e os meios de as aliviar:
+as orações, as boas obras e sobretudo o santo sacrifício da Missa (§11–§18).
+
+- **Cabeçalho e epígrafe.** Duas linhas, como a edição: «2 DE NOVEMBRO» e
+  «COMEMORAÇÃO DOS MORTOS». O latim letra por letra; a linha francesa → «A
+  noite vem, durante a qual ninguém mais pode trabalhar.»; a referência →
+  «(Jo 9,4)».
+- **Tratamento.** «Vós» ao auditório e das almas ao auditório. «Tu» nas
+  falas de relato a uma só pessoa, como nas Bíblias: Deus ao profeta e a
+  Moisés, o profeta ao rei Jeroboão (§6), Gad a Davi (§3), Saul a Jônatas
+  (§10); o bispo Pardulo e o rei Carlos a Bernold (§14). «O senhor» nas
+  deferências da lista: o desconhecido e a alma ao sacerdote (§9, G-12), o
+  povo a Saul (§10), como o camponês ao fidalgo (G-15), Bernold ao bispo
+  (§14); «a senhora» das religiosas a Santa Teresa, a monja à superiora (§5,
+  G-07).
+- **Parênteses de 1883.** Dois: «(esta alma)» (§10) e «(do purgatório)»
+  (§17).
+- **O que ficou como a edição dá.** As reticências com espaço antes
+  («purgatório! ...», §4; «....», §7); «do seu Deus» (§4), embora a fala
+  seja das almas (G-05); o título «Recueil de Prières et d’Œuvres Pies…» na
+  nota 13, em francês entre colchetes; o latim das notas 1 e 2 com
+  «indicere» e «propitiatio»; a assinatura «(Nota do Venerável.)» nas notas
+  5 e 17; «1Rs», «2Rs», «3Rs» na numeração da Vulgata (G-22).
+- **Erros da edição lidos pelo sentido.** As duas aspas de fecho impressas
+  «“» no §1, lidas «”»; no §4, a «“» depois de «misericórdia[^6].» lida como
+  aspa de fecho, e a frase de 1Pd 4,18 (nota 7) fora da citação do
+  Rei-profeta (R-v73-03, -04; G-01); «De le justice» da nota 11 lido «De la
+  justice».
+- **Vocabulário.** «talvez» antes do verbo com o subjuntivo: «talvez enfim
+  isso enternecesse» (§4), «talvez ainda não tenhamos satisfeito» (§5),
+  «talvez isso enterneça» (nota 5) (R-v73-01, -06, -12; R-v49-03); na
+  passiva com «se», «julgam-se… todas essas faltas» (§4; R-v73-02, G-06);
+  «dont la seule pensée» → «cujo simples pensamento» (§5; R-v73-05); «d’une
+  grosseur énorme» → «de enorme tamanho» (§6; R-v73-07); «quelque peu de» →
+  «um pouco de» (§7; R-v73-08); «assez ingrats pour refuser» → «tão ingratos
+  a ponto de recusar» (§9; R-v73-09); «frappant» → «impressionante» (§15;
+  R-v73-10); «elles en sentent tout le prix» → «sentem todo o valor dele»
+  (§17; R-v73-11); «chemin de la croix» → «Via-Sacra».
+- **Notas.** As de 1893 com as referências no padrão brasileiro («Hb 10,31»,
+  «Eclo 5,5», «2Mc 12,46», «Gn 3,17-19», «Sl 142,2», «1Pd 4,18», «Nm
+  20,11-12», «Jo 11,41-42»); a nota 8 de 1883, do editor, traduzida inteira;
+  a nota 11 com o título do sermão de Lejeune traduzido, «Da justiça de Deus
+  no purgatório»; a nota 14 de 1883, nota marginal apagada, traduzida
+  inteira; a nota 17, «t. XI, ano 877». As referências não foram conferidas
+  contra um texto bíblico.
+- **Segunda leitura e revisão.** Uma mudança na segunda leitura do tradutor,
+  «Ei-lo» por «Eis.» (§18); doze correções do revisor, todas na conferência
+  (13 mudanças, 26 dúvidas): as acima.
+- **Avisos.** Um de frases (§7) e um de razão de palavras (§11), com exame
+  escrito; dois de palavra francesa (notas 1 e 13), pelo latim e pelo título
+  de obra. Nenhuma frase omitida.
