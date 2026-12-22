@@ -4927,3 +4927,70 @@ examina como lhes correspondemos (§9–§19).
   !» juntados à frase seguinte; um de razão de palavras (§13), com exame
   escrito; um de palavra francesa, pelo título de obra da nota 7. Nenhuma
   frase omitida.
+
+## v76 — Sermão para a Festa da Dedicação, «Do respeito que se deve ter nas igrejas»
+
+Tarefa 2-16, 22/12/2026. Conferência: `revisao-traducao/v76.json`. Do lote
+de dez (v69 a v78) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo revisor e
+revisão em `oficina/revisaoopus.md`. Cerca de 6.200 palavras no francês
+(parágrafos e notas), em 20 parágrafos e 14 notas, todas de 1893. Do templo
+de Salomão, figura das nossas igrejas (§1), o sermão mostra os pensamentos
+que devem ocupar-nos ao vir à igreja (§2–§9), enquanto estamos nela
+(§10–§16) e quando saímos dela (§17–§20).
+
+- **Cabeçalho e epígrafe.** Quatro linhas, como a edição: «SERMÃO», «PARA»,
+  «A FESTA DA DEDICAÇÃO» e «Do respeito que se deve ter nas igrejas». O
+  latim letra por letra; a linha francesa traduzida; a referência → «(Mt
+  21,12)».
+- **Tratamento.** «Vós» ao auditório e em todas as orações; o plural «mes
+  amis» (§6) e «mes enfants» (§11) também. «Tu» onde o francês já o usa
+  (Jesus a Jerusalém, §1; Davi à sua alma, §3; a Religião, §14) e nas falas
+  a uma só pessoa: Santo Ambrósio à mulher (§4). No §4 a apóstrofe «ma
+  sœur», seguida de «jeune fille», abre o «tu» (6.2; R-v27-01, R-L3-01): «E
+  tu, minha irmã, são melhores os teus sentimentos», «Escuta, moça, o que te
+  ensina Santo Ambrósio» (R-v76-08, -09; G-06). São Brício, discípulo, a São
+  Martinho, «Meu pai» (G-12).
+- **Parênteses de 1883.** Quinze, nos dois lados, bloco por bloco.
+- **O que ficou como a edição dá.** O ponto final depois da pergunta do §5;
+  a frase inacabada do §4, «que este século nos fornece………!»; a frase de
+  Davi do §16, sem conserto; «Ibid., 15.» e «Ibid, 1.» nas notas 3 e 7; «Gn
+  28,47.» na nota 14 (G-23); a nota 10, título de obra em latim e francês; o
+  «?» do §12, que não se troca (R-v76-18).
+- **Erros da edição lidos pelo sentido.** «II» lido «Il» (§1); «auriez eu
+  fait» lido «auriez fait» (§5); a aspa «”» depois de «affreux ?» (§15),
+  lida como abertura da fala dos santos, «“» (G-17).
+- **Vocabulário.** «empressement» → «empenho», nunca «pressa»: «o nosso
+  pouco empenho em corresponder» (§2), «esse pouco empenho» (§6), «com santo
+  empenho» (§9) (R-v76-04, -15, -17); «tout» advérbio → «inteiramente»:
+  «inteiramente preocupados» (§3), «inteiramente ardentes» (§15),
+  «inteiramente para Deus» (§20) (R-v76-05, -22, -29); «laisser éclater» →
+  «deixar irromper» (§1; R-v76-01); «c’est en vain que je te presse» → «é em
+  vão que insisto contigo» (§1; R-v76-02, G-04); «faut-il qu’elles soient
+  affreuses» → «quão horríveis devem ser» (§1; R-v76-03); «tu vas aller» →
+  «vais» (§3; R-v76-06); «s’entretiennent d’affaires» → «conversam sobre
+  negócios» (§4; R-v76-07); «je ne le crois guère» → «mal o creio» (§5;
+  R-v76-14); «Il y a de quoi gémir» → «Há motivo para gemer» (§6; R-v76-16);
+  «Cette seule pensée» → «Só este pensamento» (§12; R-v76-19); «trop peu
+  connue» → «demasiado pouco conhecida» (§13; R-v76-20); «y porter nos
+  regards» → «voltar para ele os nossos olhares» (§14; R-v76-21); «faire
+  connaître» → «dar a conhecer» (§16; R-v76-23); «frapper nos yeux» →
+  «impressionar os nossos olhos» (§18; R-v76-24); «maîtres et maîtresses» →
+  «patrões e patroas» (§19; R-v76-26, G-19); «vous avez bien le temps» →
+  «tendes tempo de sobra» e «Dès que» → «Assim que» (§20; R-v76-27, -28);
+  «eau bénite» → «água benta»; «chaire» → «púlpito»; «Table sainte» → «Mesa
+  santa».
+- **Notas.** As catorze de 1893, com as referências no padrão brasileiro
+  («Lc 7.», «Lc 19.», «Sl 121,1.», «Lc 2,37.», «2Mc 3.», «1Cor 3,17.», «Sl
+  83,11.», «3Rs 10.»); a nota 1, «Jo 8», sem o ponto que a edição não tem
+  (R-v76-30); a nota 9 com o latim de 1Cor 3,17; a nota 10, «Conf. Lib. IX,
+  cap. VII, 16.», como a edição. As referências não foram conferidas contra
+  um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; trinta correções do revisor, todas na conferência (30 mudanças,
+  25 dúvidas): as acima, mais «nós vimos, sim» (§5; R-v76-10), os tempos
+  «devíeis» e «teríeis chegado» (§5; R-v76-11, -12), «se não lhes désseis
+  ordens» (§5; R-v76-13) e «Não me lembrareis delas» (§18; R-v76-25).
+- **Avisos.** Três de frases (§4, §6, §19), com exame escrito. Nenhuma frase
+  omitida.
