@@ -2235,3 +2235,69 @@ abusar da paciência de Deus, ir ao seu encontro como São Paulo, perseverar.
   (§10).
 - **Avisos.** Um aviso de frases (§3), pelos dois «Ai,» juntados à frase
   seguinte. Nenhuma frase omitida.
+
+## v34 — Quinto domingo depois de Pentecostes, «Sobre o segundo Mandamento de Deus»
+
+Tarefa 2-12, 22/12/2026. Conferência: `revisao-traducao/v34.json`. Do lote
+de dez (v29 a v38) da oficina de tradução (`oficina/`): primeira redação,
+especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); revisão do lote, com uma devolução antes da
+aprovação, em `oficina/revisaoopus.md`. Cerca de 7.200 palavras em 28
+parágrafos e 9 notas (6 de 1893, 3 de 1883). §1–§2: a diferença entre os
+juramentos, as blasfêmias, as renegações e as maldições. §3–§16: o
+juramento (jurar, perjurar, juramentos de execração, no coração, em juízo,
+nas coisas de todo dia). §17–§23: a blasfêmia, os exemplos e os castigos.
+§24: a renegação de Deus. §25–§26: a maldição e a imprecação. §27: os
+votos. §28: conclusão.
+
+- **Cabeçalho e epígrafe.** Duas linhas: «QUINTO DOMINGO DEPOIS DE
+  PENTECOSTES» e «Sobre o segundo Mandamento de Deus», com a maiúscula de
+  «Commandement» do título francês. A epígrafe não é bíblica: é o verso
+  rimado do catecismo, numa só linha, entre aspas e sem referência, como o
+  francês. «“Dieu en vain tu ne jureras ni autre chose pareillement.”» →
+  «“Por Deus em vão não jurarás, nem por outra coisa igualmente.”», com o
+  «por» que «jurar» pede (G-01). A decisão vale só para o v34: o verso não
+  volta em outro sermão.
+- **Tratamento.** «Vós» aos fiéis. «Tu» onde o francês fala a um só: o
+  pregador ao ouvinte, com «meu amigo» (§9, §14, §22, §26); ao «velho
+  empedernido» (§8); à «pobre religião» (§11); as mães aos filhos (§13 e
+  §25, «Quisera que o braço te secasse!»); o exorcismo «Retira-te, Satanás»
+  (§13). Passaram a «tu» na revisão (R-v34-01): Isabel a Maria (§4, «Como és
+  feliz por teres sido escolhida»), o amante à criatura (§18, «Amo-te») e
+  Natã a Davi (§19, «Porque foste causa»).
+- **Parênteses de 1883.** Os quarenta e seis dos parágrafos e o da nota,
+  cada um em volta da palavra portuguesa correspondente.
+- **O que ficou como a edição dá.** Os anacolutos do §5 («aquele que está
+  acostumado a jurar, a sua casa será cheia de iniquidades»; «uma pessoa que
+  não jurar, daremos fé ao que nos diz»); «quelqu’un» com «leur» no §9; o
+  coletivo com o verbo no plural no §26; a frase em suspenso do §27 («se os
+  tendes…. os domingos, as festas de guarda»).
+- **Erros da edição lidos pelo sentido.** «II» por «Il» (§26, «Há quem, se
+  é infeliz»); «commande ment», cortado ao meio, por «commandement» (§27);
+  «SEV.» por «LEV.» na nota 8 («Lv 24,14.», o mesmo trecho da nota 2).
+- **Pontuação.** As perguntas negativas que 1883 fecha com ponto ganharam o
+  sentido afirmativo, com o ponto de 1883 (R-v34-03): «Temos até a dor de
+  ver sair» (§1); no exame de consciência dos §22 e §26, «Vede se não
+  blasfemastes», «Vede ainda se não amaldiçoastes», fórmula que o próprio
+  sermão usa no §14 e no §23. «Ah !» de 1883 → «Ah!» (§23, §24).
+- **Vocabulário.** «jurement» e «serment» → «juramento»; «Pardi!...
+  mardi!...» ficam em francês, porque é a forma do juramento disfarçado que
+  está em causa (§8), e «S....di» também (nota 9); «diable de» → «o diabo
+  do bicho ou do trabalho» (§8); «Sire» → «Majestade»; «fusée» → «foguete»
+  (§12); «fêtes d’obligation» → «festas de guarda» (§27); «Gondevin» →
+  «Gondevino»; «Vallerie», não identificada, fica como está; «gros péché» →
+  «pecado grave»; «Il est rapporté» → «Conta-se» (§24).
+- **Notas.** De 1883: a nota 1, sobre a matéria de pecado mortal na
+  blasfêmia; a nota 5, «Trufas; batatas.»; a nota 9, do próprio Vianney,
+  com «(Nota do Venerável.)». De 1893: as referências bíblicas no padrão
+  brasileiro («ECCLI. XXIII.» → «Eclo 23.»; «MATTH. 5, 40.» → «Mt 5,40.»).
+- **Segunda leitura e revisão.** Onze mudanças na segunda leitura do
+  tradutor (o «meus irmãos» que faltava no §1, o futuro do subjuntivo depois
+  de «se» no §17 e no §25, «comportais-vos» no indicativo no §10, «correis
+  demasiado o risco» no §8, entre outras) e trinta e três da revisão 1,
+  todas na conferência (44 mudanças, 30 dúvidas): o tratamento, as
+  fórmulas, as perguntas, os plurais da fala ao auditório (§11, §14, §22),
+  «Dir-lhe-eis» (§14) e «os fariam morrer» (§20).
+- **Avisos.** Três avisos de razão (§9, §11, §16, 0,82), em que o português
+  é mais curto com as mesmas frases; dois de frases (§8, §26), pelos «Ai,» e
+  «Pois bem,» juntados à frase seguinte. Nenhuma frase omitida.
