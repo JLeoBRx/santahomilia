@@ -4994,3 +4994,61 @@ que devem ocupar-nos ao vir à igreja (§2–§9), enquanto estamos nela
   ordens» (§5; R-v76-13) e «Não me lembrareis delas» (§18; R-v76-25).
 - **Avisos.** Três de frases (§4, §6, §19), com exame escrito. Nenhuma frase
   omitida.
+
+## v77 — «Sobre a Religião»
+
+Tarefa 2-16, 22/12/2026. Conferência: `revisao-traducao/v77.json`. Do lote
+de dez (v69 a v78) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo revisor e
+revisão em `oficina/revisaoopus.md`. Cerca de 4.400 palavras no francês
+(parágrafos e notas), em 17 parágrafos e 6 notas (3 de 1893 e 3 de 1883). Do
+insensato que diz no seu coração que não há Deus (§1–§2), o sermão prova a
+divindade da religião pela sua antiguidade (§3–§7) e pelos trabalhos e
+sofrimentos dos que Deus usou para estabelecê-la (§8–§17).
+
+- **Cabeçalho e epígrafe.** Uma linha, «SOBRE A RELIGIÃO». O latim letra por
+  letra, com o espaço antes do «:» da edição; a linha francesa traduzida; a
+  referência → «(Sl 13,1)».
+- **Tratamento.** «Vós» ao auditório e em todas as orações, e de Voltaire
+  aos amigos. «Tu» onde o francês já o usa, nas falas a uma só pessoa ou à
+  religião: Voltaire à religião e ao céu (§6), a resposta aos ateus (§7), o
+  pregador e Santo Agostinho à religião (§11, §12). O «mon ami» do §16 abre
+  o «tu» ao interlocutor (G-18). «l’abbé Gauthier» → «o padre Gauthier» (§5,
+  §6; R-v77-05, -06; G-07): «l’abbé» é em francês o título do padre secular,
+  e «abade» em português é o superior de uma abadia; não há precedente nos
+  sermões fechados, e a decisão vale daqui em diante.
+- **Parênteses de 1883.** Onze, nos dois lados, bloco por bloco. No §5 e no
+  §14 a palavra entre parênteses acompanha o verbo da tradução, «Já
+  (prestastes) bem atenção», «eu vos (provei) que» (6.5).
+- **O que ficou como a edição dá.** O ponto final depois da pergunta do §15;
+  as reticências «…. » depois da chamada da nota 6 (§11); o grande parêntese
+  do §10; as aspas da nota 2.
+- **Erros da edição lidos pelo sentido.** «antres» lido «autres» (§4); o «?»
+  depois do vocativo «O mon Dieu», seguido de imperativo, lido «!» (§2,
+  G-02); «II» lido «Il» (§7, §12).
+- **Vocabulário.** «perdoar a alguém»: «Deus lhe perdoou» (§3; R-v77-01);
+  «dans la seule religion catholique» → «unicamente na religião católica»
+  (§3; R-v77-02); «que peut-être vous n’avez que trop connu» → «que talvez
+  tenhais conhecido demais» (§4; R-v77-03); «en vous-mêmes» → «em vós
+  mesmos» (§4; R-v77-04), como no v17; «tu feras bien comme les autres» →
+  «hás de fazer como os outros» e «hás de mudar de linguagem» (§7; R-v77-07,
+  -08); «débiter» → «espalhar», como no v12 (§7, §10; R-v77-09, -11); «la
+  cervelle renversée» → «a cabeça transtornada» (§7; R-v77-10); «son
+  empressement» → «o seu empenho» (§13; R-v77-12); «antes de o ter dado à
+  luz» (§13; R-v77-13); «se faire scrupule» → «ter escrúpulo» e «ne pas
+  faire difficulté de» → «não hesitar em» (§15; R-v77-15, -16); «la religion
+  seule» → «só a religião» (§17; R-v77-17, G-19); «échafaud» → «cadafalso»;
+  «poix» → «piche»; «La voici» → «Ei-la».
+- **Notas.** As três de 1893 com as referências no padrão brasileiro («Mt
+  28,20.», «1Mc 1.»); as três de 1883, comentários do editor, traduzidas,
+  com o título do sermão remetido traduzido e a página da edição, como no
+  v66: «Traço contado nos mesmos termos no Sermão sobre o Martírio dos
+  Macabeus, p. 44.», «Traço já citado, p. 46.» (G-21, G-22). As referências
+  não foram conferidas contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; dezessete correções do revisor, todas na conferência (17
+  mudanças, 24 dúvidas): as acima, mais a ortografia «crêsseis» (§15;
+  R-v77-14).
+- **Avisos.** Dois de frases (§7, §15) e um de razão de palavras (§14), com
+  exame escrito. Nenhuma frase omitida.
