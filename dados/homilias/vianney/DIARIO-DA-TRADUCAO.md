@@ -2128,3 +2128,54 @@ Missa, e a conclusão («É o que vos desejo»).
 - **Avisos.** Cinco avisos de frases (§5, §15, §17, §21, §23), pelos «Ai,» e
   «Pois bem,» juntados à frase seguinte; um de palavras francesas na nota 2,
   que vêm do título do livro. Nenhuma frase omitida.
+
+## v31 — Terceiro domingo depois de Pentecostes, «Sobre a misericórdia de Deus»
+
+Tarefa 2-12, 22/12/2026. Conferência: `revisao-traducao/v31.json`. Do lote
+de dez (v29 a v38) da oficina de tradução (`oficina/`): primeira redação,
+especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); revisão do lote, com uma devolução antes da
+aprovação, em `oficina/revisaoopus.md`. Cerca de 5.800 palavras em 22
+parágrafos e 23 notas, todas de 1893. O §1 parte da conduta de Jesus Cristo
+com os pecadores (as parábolas da ovelha e da dracma) e anuncia dois
+pontos. I (§2–§17): a grandeza da misericórdia de Deus para com o pecador,
+de Adão a Nínive, Sodoma e Jericó, à Samaritana, a Madalena, a Zaqueu, à
+adúltera, a Teófilo e ao filho pródigo. II (§18–§22): o que devemos fazer:
+confiança, disposições e gratidão (o príncipe moribundo, São Paulo, Tobias,
+os dez leprosos).
+
+- **Cabeçalho e epígrafe.** Duas linhas: «TERCEIRO DOMINGO DEPOIS DE
+  PENTECOSTES» e «Sobre a misericórdia de Deus». O latim fica idêntico;
+  «(S. Luc., XV, 1.)» → «(Lc 15,1)».
+- **Tratamento.** «Vós» aos fiéis. «Tu» nas falas a uma só pessoa: Deus a
+  Adão e a Caim (§3, §4) e a Jonas («Como, Jonas, lhe diz o Senhor, tu
+  quererias», §5); Jesus a Jerusalém (§14); a voz interior ao pecador, «Ah!
+  meu filho» (§20), e Jesus a Saulo, «por que me persegues?» (§20), como no
+  francês.
+  Passaram a «tu» na revisão (R-v31-01): Jesus a Zaqueu (§11, «desce», «em
+  tua casa», «venho dar-te o teu perdão», como no v29), à adúltera (§12), à
+  hemorroíssa (§13, «Vai, minha filha, tem confiança»); o filho pródigo ao
+  amo e ao pai (§16, «pequei contra ti»); o padre ao príncipe moribundo
+  (§18, «Príncipe, lhe diz, escuta»).
+- **Parênteses de 1883.** Os vinte e seis dos parágrafos, cada um em volta
+  da palavra portuguesa correspondente.
+- **O que ficou como a edição dá.** O §8 termina interrompido («e o
+  resto...»); a aspa da fala de São Paulo, que a edição nunca fecha (§20);
+  «si bon que de» → «tão bom que nos perdoa» (§21).
+- **Erros da edição lidos pelo sentido.** A aspa do §2 antes de «Si ce
+  pécheur», que fecha a citação do profeta; «(II fut)» por «(Il fut)» (§15,
+  «(Ficou) muito consolado»).
+- **Pontuação e fórmulas.** «Ai,» e «Pois bem,» com vírgula; «Eh quoi !» →
+  «Como,» (§5); «de grâce» → «por piedade» (§2, «Ah! por piedade, Senhor»).
+- **Vocabulário.** «miséricorde» → «misericórdia» em todo o sermão; «navette»
+  → «grão de colza» (§18); o «bureau» do publicano → «coletoria» (§11);
+  «l’assommer» → «massacrá-la» (§12); «tout misérables que nous sommes» →
+  «por mais miseráveis que sejamos» (§17, concessivo, R-v31-03).
+- **Notas.** As vinte e três, de 1893, são referências bíblicas, no padrão
+  brasileiro («GEN, IV, 10.» → «Gn 4,10.»; «JON. I-IV.» → «Jn 1-4.»; «TOB.
+  XII.» → «Tb 12.»), com «Ibid.» como a edição dá.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; as vinte mudanças da conferência são da revisão 1 (30 dúvidas):
+  o tratamento dos §11 a §18, as fórmulas e o concessivo do §17.
+- **Avisos.** Um aviso de frases (§6), pelos «Ai,» e «Pois bem,» juntados à
+  frase seguinte. Nenhuma frase omitida.
