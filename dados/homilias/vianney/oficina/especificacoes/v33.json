@@ -1,5 +1,186 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 5",
+   "antes": "pequei contra vós e contra o céu, já não ouso olhar-vos nem o céu; já não mereço ser posto no número dos vossos filhos; mas serei muito feliz se quiserdes pôr-me entre os vossos escravos.",
+   "depois": "pequei contra ti e contra o céu, já não ouso olhar-te nem o céu; já não mereço ser posto no número dos teus filhos; mas serei muito feliz se quiseres pôr-me entre os teus escravos.",
+   "motivo": "Revisão 1 (R-v33-01): o filho ao pai, uma só pessoa dentro do relato: «tu» (seção 6.2), como nas Bíblias (Lc 15,18-19)."
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "“Ide procurar os meus irmãos, e dizei-lhes que vou subir a meu Pai, que é também o vosso Pai[^11].”",
+   "depois": "“Vai procurar os meus irmãos, e dize-lhes que vou subir a meu Pai, que é também o vosso Pai[^11].”",
+   "motivo": "Revisão 1 (R-v33-01): Jesus a Madalena, uma só pessoa: «tu»; «o vosso Pai» fica, porque é o Pai dos irmãos (plural)."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "Oh! meu pai, lhe diz ele",
+   "depois": "Oh! meu padre, lhe diz ele",
+   "motivo": "Revisão 1 (R-v33-01): «mon père» do leigo ao padre → «meu padre» (seção 6.2; v10, v15). O «tu» do padre ao jovem fica (G-02)."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "Não poderá dizer-nos: Ah! infeliz",
+   "depois": "Poderá bem dizer-nos: Ah! infeliz",
+   "motivo": "Revisão 1 (R-v33-03): pergunta negativa que 1883 fecha com ponto/«!»: sentido afirmativo, sem «?»."
+  },
+  {
+   "bloco": "paragrafo 1",
+   "antes": "só com a vista de agradar ao bom Deus",
+   "depois": "só com a intenção de agradar ao bom Deus",
+   "motivo": "Revisão 1 (R-v33-02): «dans la (seule) vue de» → «com a intenção de» (seção 6.3; v22); «com a vista de» é galicismo."
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "só com a vista de lhe agradar",
+   "depois": "só com a intenção de lhe agradar",
+   "motivo": "Revisão 1 (R-v33-02): «com a vista de» → «com a intenção de» (seção 6.3; v22)."
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "com a vista de agradar a Deus; eis os bens",
+   "depois": "com a intenção de agradar a Deus; eis os bens",
+   "motivo": "Revisão 1 (R-v33-02): «com a vista de» → «com a intenção de» (seção 6.3; v22)."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "só com a vista de agradar",
+   "depois": "só com a intenção de agradar",
+   "motivo": "Revisão 1 (R-v33-02): «com a vista de» → «com a intenção de» (seção 6.3; v22); duas ocorrências no §13."
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "por seu filho que estava morto, ter ressuscitado, por o ter perdido e reencontrado",
+   "depois": "porque o seu filho, que estava morto, ressuscitou, porque o tinha perdido e o reencontrou",
+   "motivo": "Revisão 1 (R-v33-04): «de ce que» causal → «porque» (seção 6.3; v20)."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "que não era preciso incomodá-lo",
+   "depois": "que não o incomodasse",
+   "motivo": "Revisão 1 (R-v33-04): proibição (lição 8): «il ne faut pas» → «que não o incomodasse»."
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "lhe teria remido o pecado",
+   "depois": "lhe teria perdoado o pecado",
+   "motivo": "Revisão 1 (R-v33-04): «remir» é resgatar; «remettre un péché» é perdoar."
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "essas são as marcas[^12]",
+   "depois": "essas são as mostras[^12]",
+   "motivo": "Revisão 1 (R-v33-05): a nota 12 de 1883 («Marques, preuves.») explica a palavra «montres»; com «marcas» no texto a nota repetia."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "“Vês tu, o teu Deus, que serves",
+   "depois": "“Tu o vês, o teu Deus, que serves",
+   "motivo": "Revisão 1 (R-v33-06): o «le» do francês tinha caído."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "será bem porque o tivermos querido",
+   "depois": "será bem porque o teremos querido",
+   "motivo": "Revisão 1 (R-v33-06): «será… porque o teremos querido»: futuro do indicativo depois de «será»."
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "ou que nos desprezam",
+   "depois": "ou quando nos desprezam",
+   "motivo": "Revisão 1 (R-v33-06): o «que» francês repete o «quand»."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "morrer antes que jamais declarar",
+   "depois": "antes morrer do que jamais declarar",
+   "motivo": "Revisão 1 (R-v33-06): «mourir plutôt que de» → «antes morrer do que»."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "só buscaríamos a Deus só",
+   "depois": "não buscaríamos senão a Deus só",
+   "motivo": "Revisão 1 (R-v33-06): «seul» repetido: «não buscaríamos senão a Deus só»."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "e que só pudesse prestar serviço",
+   "depois": "e se só pudesse prestar serviço",
+   "motivo": "Revisão 1 (R-v33-06): «si… et que» → «se… e se»."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "têm logo mudada a sua dor em doçura",
+   "depois": "logo mudam a sua dor em doçura",
+   "motivo": "Revisão 1 (R-v33-06): «ont aussitôt changé» → «logo mudam»."
+  },
+  {
+   "bloco": "nota 3",
+   "antes": "Jr 17,5, 7.",
+   "depois": "Jr 17,5.7.",
+   "motivo": "Revisão 1 (R-v33-06): versículos não contíguos: «Jr 17,5.7.», como «Mt 16,27.28.» (seção 6.8)."
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "Pois bem! meus",
+   "depois": "Pois bem, meus",
+   "motivo": "Revisão 1 (R-v33-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "Ai! como",
+   "depois": "Ai, como",
+   "motivo": "Revisão 1 (R-v33-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "Pois bem! meus",
+   "depois": "Pois bem, meus",
+   "motivo": "Revisão 1 (R-v33-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "Ai! meus",
+   "depois": "Ai, meus",
+   "motivo": "Revisão 1 (R-v33-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "Ai! meus",
+   "depois": "Ai, meus",
+   "motivo": "Revisão 1 (R-v33-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "Ai! meus",
+   "depois": "Ai, meus",
+   "motivo": "Revisão 1 (R-v33-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "Ai! lhe",
+   "depois": "Ai, lhe",
+   "motivo": "Revisão 1 (R-v33-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "Ai! como",
+   "depois": "Ai, como",
+   "motivo": "Revisão 1 (R-v33-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "Ai! meus",
+   "depois": "Ai, meus",
+   "motivo": "Revisão 1 (R-v33-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "ai! todas",
+   "depois": "ai, todas",
+   "motivo": "Revisão 1 (R-v33-02): Fórmula fixa da seção 6.3."
+  }
+ ],
  "duvidas": [
   {
    "bloco": "paragrafo 1",
@@ -46,7 +227,7 @@
   {
    "bloco": "paragrafo 1",
    "frances": "si la foi nous découvre partout Dieu présent, l’espérance nous fait faire tout ce que nous faisons dans la seule vue de plaire",
-   "traducao": "se a fé nos descobre por toda parte Deus presente, a esperança nos faz fazer tudo o que fazemos só com a vista de agradar",
+   "traducao": "se a fé nos descobre por toda parte Deus presente, a esperança nos faz fazer tudo o que fazemos só com a intenção de agradar",
    "nota": "«dans la seule vue de» → «só com a vista de»; «seule» antes do nome → «só»; mesma frase nos §2, §3 e §13"
   },
   {
@@ -112,7 +293,7 @@
   {
    "bloco": "paragrafo 5",
    "frances": "je serai trop heureux si vous voulez bien me mettre parmi vos esclaves",
-   "traducao": "serei muito feliz se quiserdes pôr-me entre os vossos escravos",
+   "traducao": "serei muito feliz se quiseres pôr-me entre os teus escravos",
    "nota": "o filho ao pai: «vous» → «vós»; «esclaves» → «escravos»"
   },
   {
@@ -183,6 +364,9 @@
   }
  ],
  "exames": {
-  "paragrafo 8: meus irmãos": "O francês do §8 tem um «M.F.» («Dites-moi, M.F.,»), que virou «Dizei-me, meus irmãos,». O segundo «meus irmãos» do português traduz «mes frères» na fala de Jesus a Santa Madalena («Allez trouver mes frères»), que é o Evangelho e não o vocativo «M.F.». Nenhuma omissão nem acréscimo."
+  "paragrafo 8: meus irmãos": "O francês do §8 tem um «M.F.» («Dites-moi, M.F.,»), que virou «Dizei-me, meus irmãos,». O segundo «meus irmãos» do português traduz «mes frères» na fala de Jesus a Santa Madalena («Allez trouver mes frères»), que é o Evangelho e não o vocativo «M.F.». Nenhuma omissão nem acréscimo.",
+  "paragrafo 4: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 22 e o português 20. A diferença de 2 vem de: «Hélas !» (1), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1), que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 7: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 17 e o português 15. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0), que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 17: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 6 e o português 4. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0), que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
  }
 }

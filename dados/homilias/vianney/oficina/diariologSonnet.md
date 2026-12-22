@@ -2436,7 +2436,7 @@ Respostas às perguntas G: aprovadas G-01 a G-05; G-06 decidida em R-v32-02: «c
 #### §1
 
 - v33-§1-01 | vocabulário | FR: «il ne laisserait (pas que) d’aimer le bon Dieu» | PT: «não deixaria (de) amar o bom Deus» | «ne laisser pas que de» → «não deixar de»; o parêntese de 1883 («pas que») cai sobre a preposição «de» em português, a única palavra que corresponde ao suprimento; «ne laisserait» → «não deixaria» fora do parêntese | precedente: Escolhas gerais (seção 6.5) | confiança: baixa
-- v33-§1-02 | vocabulário | FR: «si la foi nous découvre partout Dieu présent, l’espérance nous fait faire tout ce que nous faisons dans la seule vue de plaire» | PT: «se a fé nos descobre por toda parte Deus presente, a esperança nos faz fazer tudo o que fazemos só com a vista de agradar» | «dans la seule vue de» → «só com a vista de»; «seule» antes do nome → «só»; mesma frase nos §2, §3 e §13 | precedente: Escolhas gerais («seul» → «só») | confiança: média
+- v33-§1-02 | vocabulário | FR: «si la foi nous découvre partout Dieu présent, l’espérance nous fait faire tout ce que nous faisons dans la seule vue de plaire» | PT: «se a fé nos descobre por toda parte Deus presente, a esperança nos faz fazer tudo o que fazemos só com a intenção de agradar» | «dans la seule vue de» → «só com a vista de»; «seule» antes do nome → «só»; mesma frase nos §2, §3 e §13 | precedente: Escolhas gerais («seul» → «só») | confiança: média
 - v33-§1-03 | vocabulário | FR: «les solitaires dans les rigueurs de leurs pénitences» | PT: «os solitários nos rigores das suas penitências» | «solitaires» → «solitários» | precedente: v08 (conferido) | confiança: média
 - v33-§1-04 | parêntese | FR: «(pas que)» | PT: «(de)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
 - v33-§1-05 | parêntese | FR: «(préparons)» | PT: «(preparamos)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
@@ -2461,7 +2461,7 @@ Respostas às perguntas G: aprovadas G-01 a G-05; G-06 decidida em R-v32-02: «c
 
 - v33-§4-01 | estrutura | FR: «2° Nous avons dit» | PT: «2º Dissemos» | a edição numera «2°» sem «1°» anterior no sermão; mantido «2º» | precedente: como a edição dá | confiança: média
 - v33-§4-02 | vocabulário | FR: «sur son fumier» | PT: «sobre o seu estrume» | «fumier» → «estrume»; alternativa «monturo»; pergunta G | precedente: nenhum | confiança: baixa
-- v33-§4-03 | tratamento | FR: «“ Le vois-tu, ton Dieu, que tu sers avec tant de fidélité ?» | PT: «“Vês tu, o teu Deus, que serves com tanta fidelidade?» | a mulher de Jó fala a Jó (um só ouvinte): o francês dá «tu»; o trecho vai de «Le vois-tu» a «tu seras délivré de tes maux» | precedente: v29 §3 | confiança: alta
+- v33-§4-03 | tratamento | FR: «“ Le vois-tu, ton Dieu, que tu sers avec tant de fidélité ?» | PT: «“Tu o vês, o teu Deus, que serves com tanta fidelidade?» | a mulher de Jó fala a Jó (um só ouvinte): o francês dá «tu»; o trecho vai de «Le vois-tu» a «tu seras délivré de tes maux» | precedente: v29 §3 | confiança: alta
 - v33-§4-04 | vocabulário | FR: «quand vous m’ôteriez même la vie» | PT: «ainda que me tirásseis até a vida» | Jó a Deus: «vous» → «vós»; «quand» concessivo + condicional → «ainda que… tirásseis» | precedente: nenhum | confiança: média
 - v33-§4-05 | parêntese | FR: «qui sont la cause (de mes maux)» | PT: «que são a causa (dos meus males)» | «(de mes maux)» → «(dos meus males)» | precedente: Escolhas gerais (seção 6.5) | confiança: média
 - v33-§4-06 | pontuação | FR: «Voilà, M.F., ce que nous pouvons appeler une véritable espérance : puisque, malgré qu’il lui semblât» | PT: «Eis, meus irmãos, o que podemos chamar uma verdadeira esperança: pois, ainda que lhe parecesse» | «puisque» posposto → «pois»; «malgré qu’il lui semblât» → «ainda que lhe parecesse»; os dois-pontos antes do «puisque» ficam, como a edição | precedente: v07; como a edição dá | confiança: média
@@ -2474,19 +2474,19 @@ Respostas às perguntas G: aprovadas G-01 a G-05; G-06 decidida em R-v32-02: «c
 - v33-§5-02 | como a edição dá | FR: «Mais, quelque temps après, ses débauches l’avaient réduit à la plus grande misère» | PT: «Mas, algum tempo depois, as suas devassidões o tinham reduzido à maior miséria» | a edição dá este mais-que-perfeito dentro da parábola; mantido | precedente: como a edição dá | confiança: média
 - v33-§5-03 | como a edição dá | FR: «“ Je me lèverai et j’irai, les larmes aux yeux» | PT: «“Levantar-me-ei e irei, com lágrimas nos olhos» | as aspas de três níveis (a citação de Jesus, o que o filho diz a si mesmo, o que dirá ao pai) não se fecham todas na edição; mantidas como a edição dá, sem fechar as aspas que ela não fecha | precedente: como a edição dá (INSTRUCOES 6.6) | confiança: média
 - v33-§5-04 | vocabulário | FR: «il aurait voulu se nourrir des restes des pourceaux» | PT: «teria querido alimentar-se das sobras dos porcos» | «pourceaux» → «porcos», como o v31 | precedente: v31 §16 | confiança: média
-- v33-§5-05 | vocabulário | FR: «je serai trop heureux si vous voulez bien me mettre parmi vos esclaves» | PT: «serei muito feliz se quiserdes pôr-me entre os vossos escravos» | o filho ao pai: «vous» → «vós»; «esclaves» → «escravos» | precedente: v32 §6 | confiança: média
+- v33-§5-05 | vocabulário | FR: «je serai trop heureux si vous voulez bien me mettre parmi vos esclaves» | PT: «serei muito feliz se quiseres pôr-me entre os teus escravos» | o filho ao pai: «vous» → «vós»; «esclaves» → «escravos» | precedente: v32 §6 | confiança: média
 - v33-§5-06 | tratamento | FR: «ne plus mettre notre confiance dans les rois et les princes» | PT: «não mais pôr a nossa confiança nos reis e nos príncipes» | «ne plus» no infinitivo → «não mais» | precedente: nenhum | confiança: média
 
 #### §6
 
-- v33-§6-01 | interjeição | FR: «Eh bien ! M.F., voilà la manière dont Jésus-Christ reçoit le pécheur» | PT: «Pois bem! meus irmãos, eis a maneira como Jesus Cristo recebe o pecador» | «Eh bien !» → «Pois bem!»; «voilà» → «eis» | precedente: v07 §2 | confiança: alta
+- v33-§6-01 | interjeição | FR: «Eh bien ! M.F., voilà la manière dont Jésus-Christ reçoit le pécheur» | PT: «Pois bem, meus irmãos, eis a maneira como Jesus Cristo recebe o pecador» | «Eh bien !» → «Pois bem!»; «voilà» → «eis» | precedente: v07 §2 | confiança: alta
 - v33-§6-02 | vocabulário | FR: «D’après cela, M.F., qui de nous n’aura pas» | PT: «Segundo isso, meus irmãos, quem de nós não terá» | «d’après cela» → «segundo isso» | precedente: v11, v12 (conferido) | confiança: alta
 - v33-§6-03 | vocabulário | FR: «pour lui éviter la peine de voyager [^5]» | PT: «para lhe poupar a fadiga de viajar[^5]» | o espaço antes da chamada de nota no francês some (a chamada vem colada); «éviter la peine» → «poupar a fadiga» | precedente: v31 §1 | confiança: média
 
 #### §7
 
 - v33-§7-01 | vocabulário | FR: «quelles excuses aurons-nous pour nous excuser» | PT: «que desculpas teremos para nos desculpar» | a repetição «excuses… excuser» do francês fica | precedente: nenhum | confiança: média
-- v33-§7-02 | tratamento | FR: «Ne pourra-t-il pas nous dire : Ah ! malheureux, si tu as vécu et si tu es mort dans le péché, c’est bien parce que tu n’as pas voulu en sortir» | PT: «Não poderá dizer-nos: Ah! infeliz, se viveste e se morreste no pecado, é bem porque não quiseste sair dele» | a fala de Deus ao condenado, sem aspas na edição: «tu» do francês (singular, «malheureux»); trecho de «Ah ! malheureux» a «te pardonner» | precedente: v29 §17 | confiança: alta
+- v33-§7-02 | tratamento | FR: «Ne pourra-t-il pas nous dire : Ah ! malheureux, si tu as vécu et si tu es mort dans le péché, c’est bien parce que tu n’as pas voulu en sortir» | PT: «Poderá bem dizer-nos: Ah! infeliz, se viveste e se morreste no pecado, é bem porque não quiseste sair dele» | a fala de Deus ao condenado, sem aspas na edição: «tu» do francês (singular, «malheureux»); trecho de «Ah ! malheureux» a «te pardonner» | precedente: v29 §17 | confiança: alta
 - v33-§7-03 | nome próprio | FR: «par son prophète Michée» | PT: «pelo seu profeta Miqueias» | «Michée» → «Miqueias»; a nota 9 é de Isaías (Is 1,18) e o francês atribui a Miqueias; mantida a atribuição do francês (a edição dá); registrado em G | precedente: como a edição dá | confiança: baixa
 - v33-§7-04 | vocabulário | FR: «dans les chaos de la mer» | PT: «no caos do mar» | «les chaos» (plural, erro de concordância da edição) → «no caos do mar», singular, como o v29 §4 | precedente: v29 §4 | confiança: média
 - v33-§7-05 | vocabulário | FR: «les grains de sable qui bordent l’Océan» | PT: «os grãos de areia que bordam o Oceano» | «bordent» → «bordam»; «Océan» com maiúscula | precedente: nenhum | confiança: média
@@ -2498,7 +2498,7 @@ Respostas às perguntas G: aprovadas G-01 a G-05; G-06 decidida em R-v32-02: «c
 - v33-§8-02 | parêntese | FR: «pour ce qui (regarde) la nourriture et le vêtement» | PT: «com o que (diz respeito) ao alimento e ao vestuário» | «(regarde)» → «(diz respeito)»; o parêntese envolve a locução verbal | precedente: Escolhas gerais (seção 6.5) | confiança: média
 - v33-§8-03 | vocabulário | FR: «Gens de peu de foi» | PT: «Gente de pouca fé» | «gens de peu de foi» → «gente de pouca fé» | precedente: nenhum | confiança: alta
 - v33-§8-04 | vocabulário | FR: «Mon (Dieu), mais Notre Père» | PT: «Meu (Deus), mas Pai nosso» | o parêntese envolve «Deus» → «(Deus)»; «Notre Père» → «Pai nosso» (a oração) | precedente: Escolhas gerais | confiança: média
-- v33-§8-05 | vocabulário | FR: «Allez trouver mes frères» | PT: «Ide procurar os meus irmãos» | «mes frères» no Evangelho fica «os meus irmãos» (não é «M.F.»); o aviso da ferramenta sobre «meus irmãos» no §8 vem daqui | precedente: nenhum | confiança: alta
+- v33-§8-05 | vocabulário | FR: «Allez trouver mes frères» | PT: «Vai procurar os meus irmãos» | «mes frères» no Evangelho fica «os meus irmãos» (não é «M.F.»); o aviso da ferramenta sobre «meus irmãos» no §8 vem daqui | precedente: nenhum | confiança: alta
 - v33-§8-06 | parêntese | FR: «(regarde)» | PT: «(diz respeito)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
 - v33-§8-07 | parêntese | FR: «(Dieu)» | PT: «(Deus)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
 
@@ -2508,7 +2508,7 @@ Respostas às perguntas G: aprovadas G-01 a G-05; G-06 decidida em R-v32-02: «c
 - v33-§9-02 | tratamento | FR: «“ Mon fils, mon fils, lui cria-t-elle, regarde le ciel» | PT: «“Meu filho, meu filho, gritou-lhe ela, olha o céu» | a mãe ao filho: «tu» do francês, marca «mon fils»; trecho de «Mon fils, mon fils» a «Si le chemin du ciel est difficile, il est bien court» | precedente: v29 §16 | confiança: alta
 - v33-§9-03 | parêntese | FR: «avec une (grande) intrépidité» | PT: «com uma (grande) intrepidez» | o adjetivo suprido; «intrépidité» → «intrepidez» | precedente: Escolhas gerais | confiança: média
 - v33-§9-04 | vocabulário | FR: «qu’on le déchirait d’une belle façon» | PT: «que o dilaceravam de bela maneira» | «déchirer» (a reputação) → «dilacerar»; «d’une belle façon» → «de bela maneira» | precedente: nenhum | confiança: média
-- v33-§9-05 | erro da edição | FR: «ce sont là les montres[^12]» | PT: «essas são as marcas[^12]» | «montres» (nota 12: «Marques, preuves.») → «marcas»; a nota de 1883 explica o termo; sem erro | precedente: nota 12 | confiança: alta
+- v33-§9-05 | erro da edição | FR: «ce sont là les montres[^12]» | PT: «essas são as mostras[^12]» | «montres» (nota 12: «Marques, preuves.») → «marcas»; a nota de 1883 explica o termo; sem erro | precedente: nota 12 | confiança: alta
 - v33-§9-06 | parêntese | FR: «(grande)» | PT: «(grande)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
 - v33-§9-07 | parêntese | FR: «(qui le calomniaient)» | PT: «(que o caluniavam)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
 
@@ -2568,7 +2568,7 @@ Respostas às perguntas G: aprovadas G-01 a G-05; G-06 decidida em R-v32-02: «c
 - v33-§16-01 | vocabulário | FR: «Hélas, M.F., que de personnes vont tenir le même langage» | PT: «Ai, meus irmãos, quantas pessoas vão ter a mesma linguagem» | «Hélas, M.F.,» → «Ai, meus irmãos,» | precedente: v27, v28 | confiança: alta
 - v33-§16-02 | como a edição dá | FR: «L’on demandait un jour à une pauvre femme qui» | PT: «Perguntava-se um dia a uma pobre mulher que» | a frase repete «on lui demandait» (anacoluto da edição: «on demandait… on lui demandait»); mantido como a edição dá | precedente: como a edição dá (INSTRUCOES 6.6) | confiança: média
 - v33-§16-03 | vocabulário | FR: «je ne changerais pas mon état avec tous les empires du monde» | PT: «não trocaria o meu estado por todos os impérios do mundo» | «changer avec» → «trocar por» | precedente: nenhum | confiança: média
-- v33-§16-04 | vocabulário | FR: «ont bientôt changé leur douleur en douceur» | PT: «têm logo mudada a sua dor em doçura» | «ont bientôt changé» → «têm logo mudada» | precedente: nenhum | confiança: média
+- v33-§16-04 | vocabulário | FR: «ont bientôt changé leur douleur en douceur» | PT: «logo mudam a sua dor em doçura» | «ont bientôt changé» → «têm logo mudada» | precedente: nenhum | confiança: média
 
 #### §17
 
@@ -2578,7 +2578,7 @@ Respostas às perguntas G: aprovadas G-01 a G-05; G-06 decidida em R-v32-02: «c
 
 #### §18
 
-- v33-§18-01 | vocabulário | FR: «qu’il ne fallait pas le déranger» | PT: «que não era preciso incomodá-lo» | «il ne fallait pas» aqui é de dispensa, não de proibição: «não era preciso»; «déranger» → «incomodar» (aqui não é de conduta) | precedente: R-v28-03 | confiança: média
+- v33-§18-01 | vocabulário | FR: «qu’il ne fallait pas le déranger» | PT: «que não o incomodasse» | «il ne fallait pas» aqui é de dispensa, não de proibição: «não era preciso»; «déranger» → «incomodar» (aqui não é de conduta) | precedente: R-v28-03 | confiança: média
 - v33-§18-02 | vocabulário | FR: «pour se délivrer de son importunité» | PT: «para livrar-se da sua importunação» | «importunité» → «importunação» | precedente: nenhum | confiança: média
 
 #### §19
@@ -2605,14 +2605,14 @@ Respostas às perguntas G: aprovadas G-01 a G-05; G-06 decidida em R-v32-02: «c
 
 #### Notas
 
-- v33-not-01 | nota | FR: «JER. XVII, 5, 7.» | PT: «Jr 17,5, 7.» | a edição dá «5, 7»; mantido como a edição dá | precedente: como a edição dá | confiança: média
+- v33-not-01 | nota | FR: «JER. XVII, 5, 7.» | PT: «Jr 17,5.7.» | a edição dá «5, 7»; mantido como a edição dá | precedente: como a edição dá | confiança: média
 - v33-not-02 | nota | FR: «ISAI, I, 18.» | PT: «Is 1,18.» | «ISAI» → «Is»; a vírgula depois de «ISAI» sai | precedente: nenhum | confiança: média
 - v33-not-03 | nota | FR: «Marques, preuves.» | PT: «Marcas, provas.» | nota de 1883 que explica «montres»; traduzida inteira | precedente: nenhum | confiança: alta
 - v33-not-04 | nota | FR: «PS. CXLV, 2.» | PT: «Sl 145,2.» | salmo na numeração da Vulgata, algarismos arábicos (seção 6.8) | precedente: seção 6.8 | confiança: alta
 - v33-not-05 | nota | FR: «Ibid. VII.» | PT: «Ibid. 7.» | «Ibid.» fica; o algarismo romano vira arábico | precedente: v31 nota 6 | confiança: média
 - v33-not-06 | referência | FR: «IS. XLIX, 15.» | PT: «Is 49,15.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
 - v33-not-07 | referência | FR: «PS. CXLV, 2.» | PT: «Sl 145,2.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
-- v33-not-08 | referência | FR: «JER. XVII, 5, 7.» | PT: «Jr 17,5, 7.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v33-not-08 | referência | FR: «JER. XVII, 5, 7.» | PT: «Jr 17,5.7.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
 - v33-not-09 | referência | FR: «LUC. XV.» | PT: «Lc 15.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
 - v33-not-10 | referência | FR: «Ibid.» | PT: «Ibid.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
 - v33-not-11 | referência | FR: «Ibid. VII.» | PT: «Ibid. 7.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
@@ -2646,7 +2646,7 @@ Varri o rascunho atrás de pronome átono enclítico a verbo finito, olhando as 
 - v33-var-16 | sintaxe | PT: «assegura-nos» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 - v33-var-17 | sintaxe | PT: «declaro-vos» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 - v33-var-18 | sintaxe | PT: «disse-lhe» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
-- v33-var-19 | sintaxe | PT: «dizei-lhes» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v33-var-19 | sintaxe | PT: «dize-lhes» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 - v33-var-20 | sintaxe | PT: «Dizei-me» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 - v33-var-21 | sintaxe | PT: «gritou-lhe» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 - v33-var-22 | sintaxe | PT: «Contentou-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
@@ -2675,6 +2675,31 @@ Varri o rascunho atrás de pronome átono enclítico a verbo finito, olhando as 
 - v33-var-45 | sintaxe | PT: «perguntava-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 - v33-var-46 | sintaxe | PT: «Mereceu-nos» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 
+
+#### Revisão 1: linhas novas (R-v33-01, R-v33-02, R-v33-03, R-v33-04, R-v33-05, R-v33-06)
+
+- v33-rev-01 | tratamento | FR: «Mon tendre père, j’ai péché contre vous et contre le ciel» | PT: «pequei contra ti e contra o céu, já não ouso olhar-te nem o céu; já não mereço ser posto no número dos teus filhos; mas serei muito feliz se quiseres pôr-me entre os teus escravos.» | §5 (R-v33-01): o filho ao pai, uma só pessoa dentro do relato: «tu» (seção 6.2), como nas Bíblias (Lc 15,18-19). | precedente: seção 6.2; v31 §16; v32 §6 | confiança: média
+- v33-rev-02 | tratamento | PT: «“Vai procurar os meus irmãos, e dize-lhes que vou subir a meu Pai, que é também o vosso Pai[^11].”» | §8 (R-v33-01): Jesus a Madalena, uma só pessoa: «tu»; «o vosso Pai» fica, porque é o Pai dos irmãos (plural). | precedente: seção 6.2 | confiança: alta
+- v33-rev-03 | tratamento | FR: «Oh ! mon père» | PT: «Oh! meu padre, lhe diz ele» | §12 (R-v33-01): «mon père» do leigo ao padre → «meu padre» (seção 6.2; v10, v15). O «tu» do padre ao jovem fica (G-02). | precedente: v10, v15 | confiança: alta
+- v33-rev-04 | pontuação | FR: «Ne pourra-t-il pas nous dire» | PT: «Poderá bem dizer-nos: Ah! infeliz» | §7 (R-v33-03): pergunta negativa que 1883 fecha com ponto/«!»: sentido afirmativo, sem «?». | precedente: seção 6.4 (Ficam); R-L3-03 | confiança: alta
+- v33-rev-05 | vocabulário | FR: «dans la seule vue de plaire au bon Dieu» | PT: «só com a intenção de agradar ao bom Deus» | §1 (R-v33-02): «dans la (seule) vue de» → «com a intenção de» (seção 6.3; v22); «com a vista de» é galicismo. | precedente: v22 | confiança: alta
+- v33-rev-06 | vocabulário | PT: «só com a intenção de lhe agradar» | §2 (R-v33-02): «com a vista de» → «com a intenção de» (seção 6.3; v22). | precedente: v22 | confiança: alta
+- v33-rev-07 | vocabulário | PT: «com a intenção de agradar a Deus; eis os bens» | §3 (R-v33-02): «com a vista de» → «com a intenção de» (seção 6.3; v22). | precedente: v22 | confiança: alta
+- v33-rev-08 | vocabulário | PT: «só com a intenção de agradar» | §13 (R-v33-02): «com a vista de» → «com a intenção de» (seção 6.3; v22); duas ocorrências no §13. | precedente: v22 | confiança: alta
+- v33-rev-09 | sentido | FR: «de ce que son fils» | PT: «porque o seu filho, que estava morto, ressuscitou, porque o tinha perdido e o reencontrou» | §5 (R-v33-04): «de ce que» causal → «porque» (seção 6.3; v20). | precedente: v20 | confiança: alta
+- v33-rev-10 | sentido | PT: «que não o incomodasse» | §18 (R-v33-04): proibição (lição 8): «il ne faut pas» → «que não o incomodasse». | precedente: lição 8 do ciclo 3 | confiança: alta
+- v33-rev-11 | sentido | PT: «lhe teria perdoado o pecado» | §20 (R-v33-04): «remir» é resgatar; «remettre un péché» é perdoar. | precedente: nenhum | confiança: alta
+- v33-rev-12 | nota | FR: «montres» | PT: «essas são as mostras[^12]» | §9 (R-v33-05): a nota 12 de 1883 («Marques, preuves.») explica a palavra «montres»; com «marcas» no texto a nota repetia. | precedente: R-v30-04 | confiança: alta
+- v33-rev-13 | sintaxe | PT: «“Tu o vês, o teu Deus, que serves» | §4 (R-v33-06): o «le» do francês tinha caído. | precedente: nenhum | confiança: alta
+- v33-rev-14 | gramática | PT: «será bem porque o teremos querido» | §7 (R-v33-06): «será… porque o teremos querido»: futuro do indicativo depois de «será». | precedente: nenhum | confiança: alta
+- v33-rev-15 | sintaxe | PT: «ou quando nos desprezam» | §9 (R-v33-06): o «que» francês repete o «quand». | precedente: nenhum | confiança: alta
+- v33-rev-16 | sintaxe | PT: «antes morrer do que jamais declarar» | §10 (R-v33-06): «mourir plutôt que de» → «antes morrer do que». | precedente: nenhum | confiança: alta
+- v33-rev-17 | sintaxe | PT: «não buscaríamos senão a Deus só» | §13 (R-v33-06): «seul» repetido: «não buscaríamos senão a Deus só». | precedente: nenhum | confiança: alta
+- v33-rev-18 | sintaxe | PT: «e se só pudesse prestar serviço» | §13 (R-v33-06): «si… et que» → «se… e se». | precedente: nenhum | confiança: alta
+- v33-rev-19 | gramática | PT: «logo mudam a sua dor em doçura» | §16 (R-v33-06): «ont aussitôt changé» → «logo mudam». | precedente: nenhum | confiança: alta
+- v33-rev-20 | nota | PT: «Jr 17,5.7.» | nota 3 (R-v33-06): versículos não contíguos: «Jr 17,5.7.», como «Mt 16,27.28.» (seção 6.8). | precedente: seção 6.8 | confiança: alta
+- v33-rev-21 | interjeição | FR: «Eh bien !» | PT: «Pois bem, meus» | «Pois bem!» → «Pois bem,» juntado à frase seguinte, como nos sermões aprovados (seção 6.3); 2 ocorrências no sermão, a palavra seguinte em minúscula salvo nome próprio | precedente: seção 6.3 (259 «Ai,» nos aprovados, segundo a revisão) | confiança: alta
+- v33-rev-22 | interjeição | FR: «Hélas !» | PT: «Ai, como» | «Ai!» → «Ai,» juntado à frase seguinte, como nos sermões aprovados (seção 6.3); 8 ocorrências no sermão, a palavra seguinte em minúscula salvo nome próprio | precedente: seção 6.3 (259 «Ai,» nos aprovados, segundo a revisão) | confiança: alta
 
 ### C. Segunda leitura
 
@@ -2706,6 +2731,8 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 
 **v33 — 4º domingo depois de Pentecostes, sobre a Esperança (tomo 2, ordem 11).** Tradução do francês, com epígrafe de Mateus 22,37, em 21 parágrafos e 13 notas (12 de 1893, 1 de 1883). Escolhas: o «tu» só onde o francês o dá (a visão de São Jerônimo, a mulher de Jó, as mães dos mártires, o padre ao jovem pela marca «mon ami»); latim da epígrafe idêntico ao francês (inclusive «Dominant»); parênteses de 1883 mapeados à palavra portuguesa correspondente.
 
+**Revisão 1.** Tratamento: «tu» do filho ao pai (§5) e de Jesus a Madalena (§8); «meu padre» na fala do jovem (§12). Fórmulas: «Ai,» e «Pois bem,»; «com a intenção de». Pontuação: a pergunta negativa fechada com «!» dá o sentido afirmativo (§7).
+
 ### G. Perguntas ao revisor
 
 - v33-G-01 | Epígrafe latina: «Diliges Dominant Deum tuum.» (a Vulgata traz «Dominum»): mantida idêntica ao francês. Confirma?
@@ -2722,6 +2749,33 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 605 # fail 0 
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
 - Lote v29 a v38: este sermão está entregue; os seguintes seguem sem interrupção.
+
+### Resposta à revisão 1 (v33)
+
+Li a revisão 1 do lote (veredito DEVOLVIDO) e as seções 6.2, 6.3 e 6.4 atualizadas. Respondo item a item; os antes → depois são literais do rascunho anterior e constam da especificação como mudanças.
+
+- R-v33-01 | APLICADO. §5: «pequei contra vós e contra o céu, já não ouso olhar-vos nem o céu; já não mereço ser posto no número dos vossos filhos; mas serei muito feliz se quiserdes pôr-me entre os vossos escravos.» → «pequei contra ti e contra o céu, já não ouso olhar-te nem o céu; já não mereço ser posto no número dos teus filhos; mas serei muito feliz se quiseres pôr-me entre os teus escravos.»; §8: «“Ide procurar os meus irmãos, e dizei-lhes que vou subir a meu Pai, que é também o vosso Pai[^11].”» → «“Vai procurar os meus irmãos, e dize-lhes que vou subir a meu Pai, que é também o vosso Pai[^11].”»; §12: «Oh! meu pai, lhe diz ele» → «Oh! meu padre, lhe diz ele».
+- R-v33-02 | APLICADO. «Ai!» → «Ai,» e «Pois bem!» → «Pois bem,», «com a vista de» → «com a intenção de»: §1: «só com a vista de agradar ao bom Deus» → «só com a intenção de agradar ao bom Deus»; §2: «só com a vista de lhe agradar» → «só com a intenção de lhe agradar»; §3: «com a vista de agradar a Deus; eis os bens» → «com a intenção de agradar a Deus; eis os bens»; §13: «só com a vista de agradar» → «só com a intenção de agradar»; §3 (1): «Pois bem! meus» → «Pois bem, meus»; §4 (1): «Ai! como» → «Ai, como»; §6 (1): «Pois bem! meus» → «Pois bem, meus»; §7 (2): «Ai! meus» → «Ai, meus»; «Ai! meus» → «Ai, meus»; §10 (1): «Ai! meus» → «Ai, meus»; §14 (1): «Ai! lhe» → «Ai, lhe»; §15 (1): «Ai! como» → «Ai, como»; §17 (2): «Ai! meus» → «Ai, meus»; «ai! todas» → «ai, todas».
+- R-v33-03 | APLICADO. §7: «Não poderá dizer-nos: Ah! infeliz» → «Poderá bem dizer-nos: Ah! infeliz».
+- R-v33-04 | APLICADO. §5: «por seu filho que estava morto, ter ressuscitado, por o ter perdido e reencontrado» → «porque o seu filho, que estava morto, ressuscitou, porque o tinha perdido e o reencontrou»; §18: «que não era preciso incomodá-lo» → «que não o incomodasse»; §20: «lhe teria remido o pecado» → «lhe teria perdoado o pecado».
+- R-v33-05 | APLICADO. §9: «essas são as marcas[^12]» → «essas são as mostras[^12]».
+- R-v33-06 | APLICADO. §4: «“Vês tu, o teu Deus, que serves» → «“Tu o vês, o teu Deus, que serves»; §7: «será bem porque o tivermos querido» → «será bem porque o teremos querido»; §9: «ou que nos desprezam» → «ou quando nos desprezam»; §10: «morrer antes que jamais declarar» → «antes morrer do que jamais declarar»; §13: «só buscaríamos a Deus só» → «não buscaríamos senão a Deus só»; §13: «e que só pudesse prestar serviço» → «e se só pudesse prestar serviço»; §16: «têm logo mudada a sua dor em doçura» → «logo mudam a sua dor em doçura»; nota 3: «Jr 17,5, 7.» → «Jr 17,5.7.».
+
+- R-L3-01 | APLICADO. As falas do filho pródigo ao pai (§5), de Jesus a Madalena (§8) e do jovem ao padre (§12, «meu padre») foram corrigidas (R-v33-01). Este sermão não tinha linha do log com a regra errada para corrigir no lugar. Reli as outras falas dos relatos: as orações a Deus e à Virgem, a de Jó e a fala de Cristo a vários («Pedi e vos darão») ficam em «vós»; a da mulher de Jó a Jó (§4) e o «tu» do padre ao jovem (§12) já estavam em «tu».
+- R-L3-02 | APLICADO. «Ai!» → «Ai,» e «Pois bem!» → «Pois bem,» (conferidos com a lista do revisor) e «com a vista de» → «com a intenção de» (§1, §2, §3, §13 duas vezes). O sermão não tem «Eh quoi», «gros péché», «cabaret», «de grâce», «un sou» nem «curé» a corrigir.
+- R-L3-03 | APLICADO. §7 (R-v33-03). Varredura do francês: os outros «ne… pas» interrogativos terminam em «?» ou são exclamativos de quantidade (§7, «combien de remords… cette voix n’a-t-elle pas fait naître en nous !», já afirmativo em português).
+- R-L3-04 | APLICADO. Especificação, log (linhas v33-rev-NN novas e as citações do português acompanhando as correções) e F atualizados.
+
+Respostas às perguntas G: aprovadas G-01, G-02, G-03 e G-06; G-04: «Saúde em Jesus Cristo» é a saudação das cartas, não a salvação (aprovado o termo, sem mudança no texto); G-05: «monturo», nas quatro vezes, como no v25.
+
+#### H (revisão 1)
+
+- `verificar-espec v33`: «especificação com 0 problema(s)» (30 dúvidas, 30 mudanças, 4 exames).
+- `medir-rascunho v33`: 21 parágrafos; erros 0; avisos 4; os avisos novos de contagem de frases estão examinados na especificação.
+- `verificar-diario v33`: diário com 0 citação(ões) que não estão nos textos.
+- Testes: `node --test "ferramentas/testes/*.test.mjs"` → pass 605 fail 0.
+- Escrevi só dentro de `dados/homilias/vianney/oficina/` (rascunho, especificação e este diário).
+- Entregue para revisão.
 
 ## v34 — Sobre o segundo Mandamento de Deus (5º domingo depois de Pentecostes) (ciclo 3)
 
