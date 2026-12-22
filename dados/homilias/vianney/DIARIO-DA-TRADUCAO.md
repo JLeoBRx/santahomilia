@@ -3166,3 +3166,77 @@ começa a terceira parte, como devemos amar o bom Deus (§26–§30).
   «Ai,» juntados à frase seguinte e pelas falas curtas; um de razão de
   palavras (§21); dois de palavra francesa, nas notas 10 e 26, que são
   títulos de obra. Nenhuma frase omitida.
+
+## v47 — Décimo segundo domingo depois de Pentecostes, «Sobre o amor do próximo» (terceiro sermão)
+
+Tarefa 2-13, 22/12/2026. Conferência: `revisao-traducao/v47.json`. Do lote
+de dez (v39 a v48) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo
+tradutor (`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo
+revisor e revisão em `oficina/revisaoopus.md`. Cerca de 6.800 palavras em 22
+parágrafos e 16 notas, todas de 1893. É o terceiro sermão do mesmo domingo,
+depois do v45 e do v46. O §1 conta a parábola do bom samaritano e propõe:
+«Vejamos, pois, meus irmãos, se temos essa caridade que nos assegura a vida
+eterna».
+
+- **Cabeçalho e epígrafe.** Três linhas, na ordem da edição: «DÉCIMO
+  SEGUNDO DOMINGO DEPOIS DE PENTECOSTES», «(Terceiro Sermão)» e «Sobre o
+  amor do próximo». O latim fica idêntico; a linha francesa, «Allez, et
+  faites de même.», → «Ide, e fazei o mesmo.», em «vós», como o francês,
+  enquanto no §1 Jesus diz ao doutor da lei «vai, disse-lhe Jesus Cristo,
+  faze o mesmo» (G-01); «(S. Luc, X, 37.)» → «(Lc 10,37)».
+- **Tratamento.** «Vós» aos fiéis. «Tu» nos seis «mon ami», até o fim de
+  cada trecho, e nas falas a uma só pessoa: Jesus e o doutor da lei (§1,
+  «Que diz a tua lei, que lês nela?»; G-02), o demônio a Jesus Cristo (§9,
+  «Se queres prostrar-te diante de mim»), Santo Antônio a Eulógio (§12,
+  «Ah! meu filho, sei o que te traz aqui»). No relato do solitário e do
+  pobre (§12) os dois ficam em «tu» («Queres, meu caro irmão, ficar
+  comigo», «Vai, disse-lhe o pobre, não preciso das tuas advertências»),
+  porque não há «vós» entre personagens (seção 6.2; G-03); perde-se o
+  contraste do francês, em que o solitário diz «vous» e o pobre «tu». As
+  apóstrofes a um só, no §13 e no §14, vão para «tu» pela revisão
+  (R-v47-10, R-v47-11; G-04): «Vai ver, vai, infeliz, não és senão um
+  hipócrita», «Ah! infeliz, dize antes que não tens caridade», porque o
+  predicado no singular marca o singular. A apóstrofe à alma do §9 segue o
+  «tu» do francês («Ah! pobre alma, como te estimam pouco!»); a da virtude
+  no §21, o «vous» («Oh! bela virtude! se tivéssemos a felicidade de vos
+  possuir»).
+- **Parênteses de 1883.** Os dezessete, cada um em volta da palavra
+  portuguesa correspondente: «(o doutor)» (§1), «(dai) todo o vosso bem»
+  (§12), «(fi-lo) todas as vezes» (§18), «Não é (o amor) pelos seus
+  inimigos?» (§20), «Não percamos nunca (de vista)» (§21).
+- **O que ficou como a edição dá.** A frase interrompida do §19 («sois
+  um... que, se viésseis a morrer, seríeis condenados»); os quatro pontos
+  do §21; na nota 2, «Mt 17,40.», embora Mt 17 não chegue ao versículo 40;
+  na nota 10, «Tg 2,2-3», sem o ponto final, como 1893 imprime (G-05).
+- **Erros da edição lidos pelo sentido.** «Puisqu’ils» com maiúscula no
+  meio da frase (§8); «tons» por «tous» (§12); «eu» por «en» (§12, «quanto
+  mais mau é, mais deves ter piedade dele»); na nota 3, «1O», com a letra O
+  no lugar do zero, lido «10»: «Rm 13,9-10.». A camada francesa não muda.
+- **Vocabulário.** «Le voici» → «ei-lo» (§11, três vezes); «plutôt… que de
+  la laisser périr» → «antes… do que deixá-la perecer» (§10); «tourner en
+  mal» → «tomar em má parte» (§15); «On le voyait courir» → «Viam-no
+  correr» (§16); «C’est l’ordinaire» → «É comum» (§17); «Tenez» →
+  «Olhai» (§12); «bourgeois» → «burguês» (§12); «maîtres et maîtresses» →
+  «patrões e patroas» (§8, R-v47-26), como no v07.
+- **Notas.** As dezesseis de 1893: as referências bíblicas no padrão
+  brasileiro; o latim das notas 1, 7 e 9 letra por letra, sem o espaço
+  francês antes do «?» («…detrimentum patiatur? Mt 16,26.»); o título «Vie
+  des Pères du désert» fica em francês (notas 11, 13, 14 e 16; R-v47-22 a
+  R-v47-25), e o resto da nota é traduzido («São Simeão “apelidado Sal ou
+  Salus, isto é, o Extravagante.”», «São Abraão, sacerdote e solitário.»,
+  «São Serapião o Sindonita.»), como o subtítulo «– São Macário do Egito»
+  no v26. As referências não foram conferidas contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; vinte e seis correções do revisor, todas na conferência (26
+  mudanças, 28 dúvidas): as acima, «me direz-vous» → «dir-me-eis» (§11,
+  §15, §17), «ninguém faz mal a outro» (§11), «já não se podem ver» (§11),
+  «tanto… quanto estais afastados de Deus» (§11), «nada mais do que nos
+  pagãos» (§11), «ofendes-me» (§12), «Ainda que, nos diz ele, desse…»
+  (§15), o plural em «vós» de «não sereis senão hipócritas e não bons
+  cristãos» (§17) e «seríeis condenados» (§19), «só essa virtude» (§17) e
+  «quase nada que o tranquilizasse» (§18).
+- **Avisos.** Cinco de frases (§8, §11, §12, §13, §19), pelos «Ai,»
+  juntados à frase seguinte e pelas falas curtas do §12; cinco de palavra
+  francesa, nas notas 1, 11, 13, 14 e 16, que são o latim e o título da
+  obra. Nenhuma frase omitida.
