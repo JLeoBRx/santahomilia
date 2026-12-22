@@ -1,0 +1,184 @@
+@sermao v70
+@tomo 4
+@ordem-no-tomo 7
+@lingua pt-BR
+@original frances/v70.txt (texto francês revisto pela edição de 1883)
+@traducao tradução do projeto Santa Homilia, feita do francês (Etapa 2, tarefa 2-16, 2026-12-22); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o francês, parágrafo a parágrafo, e verificação automática: revisao-traducao/v70.json
+
+@cabecalho
+2 DE OUTUBRO
+FESTA DOS SANTOS ANJOS DA GUARDA
+
+@epigrafe
+Angeli eorum in coelis semper vident faciem Patris mei, qui in coelis est.
+Os anjos desses pequeninos veem sem cessar a face do meu Pai celeste.
+(Mt 18,10)
+
+@paragrafo 1
+Que bondade, meus irmãos, que ternura da parte do nosso Deus! Não contente de nos ter dado o seu Filho único, o mais terno objeto das suas complacências, para o sacrificar à morte mais cruel; não contente de nos ter arrancado à tirania do demônio, de nos ter chamado à gloriosa qualidade de filhos de Deus e de nos ter escolhido para coerdeiros do seu reino, quer ainda enviar a cada um de nós um anjo do céu para nos guardar todos os dias da nossa vida. Esse anjo não nos deve deixar antes de ter comparecido conosco ao tribunal de Jesus Cristo, para lhe prestar contas de tudo o que tivermos feito durante a nossa vida. Sim, meus irmãos, os nossos anjos da guarda são os nossos mais fiéis amigos, porque estão conosco de dia, de noite, em todo o tempo e em todos os lugares. A fé nos ensina que os temos sempre ao nosso lado. É o que faz dizer a Davi: “Que nada poderá nos prejudicar, porque o Senhor ordenou aos seus anjos que cuidem de nós[^1];” e, para mostrar quão grandes são os cuidados que têm de nós, o profeta diz que nos levam entre as suas mãos, como uma mãe leva o seu filho. Ah! é que Deus previa os perigos sem número a que estaríamos expostos sobre a terra, em meio a tantos inimigos, que todos só buscam a nossa perda. Sim, meus irmãos, são os nossos bons anjos que nos consolam nas nossas penas, que nos advertem quando o demônio vem nos tentar, que apresentam a Deus as nossas orações e todas as nossas boas ações, que nos assistem na morte e apresentam as nossas almas ao seu soberano Juiz. Oh! meus irmãos, quantos bens recebemos pelo ministério dos nossos bons anjos da guarda! A fim de vos levar a ter neles uma grande confiança, vou mostrar-vos: 1º quão grandes são os cuidados que têm de nós; 2º o que devemos fazer para lhes testemunhar a nossa gratidão.
+
+@paragrafo 2
+I. – Querer provar, meus irmãos, que há anjos, seria perder tempo. Desde o começo do mundo, o comércio dos anjos com os homens é tão frequente, que a Escritura santa dele faz menção a todo instante. Seria preciso não ter sombra de bom senso para duvidar disso. Quando Adão estava no paraíso terrestre, o Pai celeste lhe enviou os seus anjos para lhe dar parte das suas vontades. Quando Adão teve a desgraça de pecar, foi um anjo que o expulsou do paraíso[^2]. Quase todos os patriarcas e os profetas foram instruídos pelos anjos sobre as vontades do Senhor. Muitas vezes mesmo, vemos que Deus se fez representar por anjos. Mas, dir-me-eis, se os víssemos, teríamos bem mais confiança? – Se isso tivesse sido necessário à salvação da nossa alma, o bom Deus os teria tornado visíveis. Mas isso importa pouco; pois na nossa religião só conhecemos pela fé, e isso a fim de que todas as nossas ações sejam mais meritórias. Aliás, estamos tão certos da presença deles como se os víssemos com os nossos próprios olhos. Se desejais saber o número dos anjos, a sua função, dir-vos-ei que são sem número; uns foram criados para honrar Jesus Cristo na sua vida oculta, sofredora e gloriosa, ou para serem os guardiões dos homens, sem cessar, por isso, de gozar da presença divina[^3]. Os outros se ocupam em contemplar as perfeições de Deus, ou então velam pela nossa conservação, fornecendo-nos todos os meios necessários à nossa santificação. Embora o bom Deus baste a si mesmo, emprega contudo, para governar o mundo, o ministério dos seus anjos. Uns são estabelecidos protetores dos reinos, outros, dos impérios, etc.
+
+@paragrafo 3
+Se vemos Deus ter tanto cuidado com a nossa vida, devemos concluir que a nossa alma é algo de muito grande e de muito precioso, para que ele empregue na sua conservação e na sua santificação tudo o que tem de maior na sua corte. Deu-nos o seu Filho para nos salvar. Esse Filho mesmo dá o seu corpo e o seu sangue para fazer deles o alimento das nossas almas, consente em ficar noite e dia no meio de nós, dá a cada um de nós um e até vários anjos, que se ocupam unicamente em lhe pedir por nós as graças e os socorros necessários à nossa salvação. Não é verdade, meus irmãos, que jamais pensamos bem no que somos, no que vale a nossa alma? Oh! como o homem conhece pouco o que é, e o fim para o qual foi criado!... Lemos na Escritura santa que o Senhor dizia ao seu povo: “Vou enviar-vos o meu anjo, para que vos conduza em todos os vossos passos[^4].” Oh! meus irmãos, quem poderia contar as graças que recebemos pela proteção dos nossos anjos da guarda! Sim, são eles que nos consolam nos nossos desgostos. Quando Agar, diz a Escritura, foi expulsa da casa do seu senhor, retirou-se para um deserto, e ali, como se abandonava à tristeza, o Senhor lhe enviou um anjo para a consolar e lhe dizer: “Não te deixes levar ao desespero, mas volta à casa do teu senhor, e sê mais submissa[^5].” Foi um anjo que o Senhor enviou a Ló para lhe dizer que saísse prontamente da cidade de Sodoma, antes que o Senhor fizesse cair sobre ela o fogo do céu[^6]. Foram os anjos que preservaram das chamas os três meninos na fornalha de Babilônia[^7], e que fecharam a goela dos leões para os impedir de devorar o profeta Daniel[^8].
+
+@paragrafo 4
+Os anjos, meus irmãos, têm grande prazer em nos assistir nos nossos empreendimentos, quando são segundo Deus; temos disso um belo exemplo na pessoa do jovem Tobias. O pai o enviou a Rages para buscar o seu dinheiro; não sabendo o caminho, o bom Deus lhe enviou o anjo Rafael, que se apresentou a ele sob a forma de um jovem[^9]. Tobias lhe perguntou se conhecia o caminho para ir a Rages. O anjo lhe disse que o conhecia, e mesmo o tio em cuja casa ia. O jovem, todo alegre, vai dizer ao pai que tinha encontrado um homem que sabia o caminho de Rages e que conhecia o seu tio. O anjo partiu, pois, com Tobias, e lhe deu todas as informações necessárias à sua viagem. Durante a viagem, tendo Tobias ido à margem do Tigre, um peixe enorme pareceu vir a ele para o devorar, ele recorreu logo ao seu protetor, sem saber que era um anjo. Este lhe disse: “Não temas, puxa-o para ti.” No mesmo instante o peixe estourou[^10]. Disse-lhe ainda: “Toma o fel para o levar, esfregarás com ele os olhos de teu pai e lhe devolverás assim a vista.” Levou-o à casa do tio, onde tudo correu da melhor maneira. Salvou-lhe ainda a vida acorrentando o demônio. Quando voltaram, o jovem Tobias, não sabendo como pagar tantos benefícios, disse ao pai: “Meu pai, ainda que déssemos a metade de tudo o que trouxemos, isso não bastaria para o recompensar de todos os serviços que me prestou na minha viagem: conduziu-me e reconduziu-me são e salvo, livrou-me de um monstro que ia me devorar, obteve ele mesmo o dinheiro que o meu tio nos devia, fez-me também desposar uma mulher segundo o coração de Deus, impediu enfim o demônio de me destruir, como fez com os sete maridos que a desposaram antes de mim.” Querendo o pai fazer-lhe aceitar a metade de tudo o que tinham trazido, o anjo se deu a conhecer e desapareceu. Mas, para testemunhar a Deus a sua gratidão, prostraram-se longamente com o rosto por terra. Vedes, meus irmãos, quanto os anjos cuidam de nós, quando temos confiança neles?...
+
+@paragrafo 5
+Vemos ainda um belo exemplo dessa proteção do nosso bom anjo da guarda na pessoa de Santa Inês, virgem e mártir[^11]. Pertencia a uma grande família de Roma, por isso foi pedida em casamento por Procópio, filho de Sinfrônio, então prefeito dessa cidade. Inês, que já se tinha dado a Jesus Cristo, recusou esse partido, embora vantajoso para ela. Não receou dizer a Procópio, que viera encontrá-la ele mesmo: “Retira-te, tirano, aguilhão de pecado, pedra de escândalo e carne de morte, não creias que eu seja infiel ao meu esposo Jesus Cristo. Ele possui todo o meu coração, é bom, é belo, tem todas as qualidades que se possam desejar.” O prefeito mandou chamá-la e conjurou-a a não rejeitar a aliança do seu filho; ou então, diante da sua recusa, a faria arrastar a um lugar infame, onde perderia essa pureza que tanto se esforçava por conservar. Inês respondeu ao prefeito: “Não te preocupes, não temo nada; tenho para me guardar um anjo que cuidará bem de mim, e que tomará a minha defesa de maneira maravilhosa.” Vendo que não podia chegar aos seus fins, o magistrado deu ordem de despojá-la das suas vestes e de arrastá-la assim por toda Roma, para ser entregue a libertinos. Por um milagre do poder de Deus, os seus cabelos cresceram tão maravilhosamente, que bastaram para cobrir todos os seus membros. Chegada a esse lugar infame, o seu anjo da guarda mostrou-se visivelmente a ela para defendê-la e vesti-la com uma túnica branca como a neve; ao mesmo tempo, esse antro de impureza foi iluminado por uma luz mais brilhante que o sol. Os libertinos entraram nesse cárcere; mas, surpresos com todas essas maravilhas, e tomados de espanto pela vista desse anjo de uma beleza incomparável, converteram-se todos. Procópio julgou vir por sua vez desafiar todos esses prodígios, mas o anjo que guardava Inês o feriu, e ele caiu morto aos pés da santa. O prefeito da cidade, sabendo que o filho acabava de morrer nesse cárcere, veio encontrar Inês, tratando-a de “fúria saída dos infernos, monstro nascido para a destruição dos mortais.” Inês disse que não tinha feito morrer Procópio, mas que ele mesmo era o autor da sua morte pela sua desfaçatez. Assim o seu anjo da guarda o ferira no momento em que esse infeliz ia roubar-lhe a pureza. Contudo, a santa, querendo mostrar ao magistrado o poder do seu esposo, e que os cristãos sabiam retribuir o bem pelo mal, ressuscitou Procópio, que correu toda a cidade de Roma, repetindo sem cessar que o Deus dos cristãos era o único Deus verdadeiro... Esse exemplo vos prova quão grandes são os socorros e as graças que recebemos dos nossos bons anjos da guarda, se temos a felicidade de ter neles uma grande confiança, sobretudo nas nossas tentações e nos perigos.
+
+@paragrafo 6
+Mas, dir-me-eis, quando nos envia o bom Deus do céu os nossos anjos da guarda? É, meus irmãos, quando as nossas almas são criadas, isto é, quando os nossos corpos estão em condição de recebê-las, de modo que uma mãe grávida tem o seu anjo da guarda, e tem também o do filho que leva no seu seio, para velar a fim de que nada lhe possa tirar a vida antes de ter recebido o santo Batismo. Seria preciso, meus irmãos, poder compreender quanto é grande a alegria dos nossos bons anjos da guarda, quando nos levam à igreja para receber esse sacramento. Com empenho escrevem o nosso nome no livro da vida! É certíssimo que temos uma quantidade de demônios ao redor de nós para nos fazer cair no pecado; e, se o nosso anjo da guarda não estivesse ali junto de nós para nos defender, sucumbiríamos a todos os ataques que o demônio nos desfecha. É o nosso bom anjo que nos faz perceber a tentação; é ele que nos inspira a recorrer a Deus, que nos faz lembrar da sua presença para nos fazer temer o pecado. Se temos a desgraça de pecar, são os nossos bons anjos da guarda que vão lançar-se aos pés do bom Deus para lhe pedir a nossa graça. Com efeito, depois de cada pecado, sentimos ordinariamente um remorso de ter feito o mal, e prometemos ao bom Deus não o cometer mais. É certamente o nosso anjo da guarda que, pelas suas orações, nos merece essa graça. Se vê que somos insensíveis às ofensas que fizemos a Deus, ameaça-nos com os castigos da justiça divina; faz-nos pensar na morte, no pesar que teremos, nesse momento, de ter feito o mal. Faz-nos pensar em alguma morte súbita ou apavorante. O pensamento do julgamento nos perseguirá, e o do inferno se alojará no nosso coração para nos dilacerar a alma, e assim nos forçará de algum modo a não permanecer por mais tempo no pecado.
+
+@paragrafo 7
+Os nossos anjos da guarda, meus irmãos, nos acompanham por toda parte. Conta-se na história que um jovem via, de maneira sensível, o seu anjo da guarda. Quando entrava na igreja, o seu anjo entrava sempre diante dele; quando foi sacerdote, o seu anjo não quis mais passar primeiro; viam-no às vezes falar e ficar muito tempo à porta. Perguntavam-lhe por quê. “Antes de eu ser sacerdote, disse ele, o meu anjo me precedia sempre, agora não quer mais entrar sem que eu tenha entrado primeiro[^12].” Ah! meus irmãos, se tivéssemos o pensamento, quando vimos à igreja, de que os nossos anjos caminham diante de nós, com que respeito não viríamos a ela!... com que modéstia assistiríamos à santa Missa, pensando que estamos ao lado de um anjo da guarda prostrado diante do Deus de toda a grandeza? Com que empenho não o encarregaríamos de apresentar as nossas orações a Jesus Cristo? Conta-se ainda que um jovem príncipe inglês tinha abandonado o seu palácio para se retirar a um deserto. Deus, para lhe testemunhar a sua alegria, deu-lhe a felicidade de ver o seu anjo da guarda todas as manhãs e todas as tardes. Conta-se de Santa Francisca que via continuamente o seu anjo da guarda, sob a figura de um menino de uma beleza incomparável, e cujo rosto era tão resplandecente, que muitas vezes ela lia o seu ofício durante a noite à claridade da luz que ele espalhava. O seu anjo tinha tanto cuidado de conduzi-la à perfeição, que se, por momentos, ela se deixava levar a pensamentos inúteis na sua solidão, ou se lhe escapava alguma palavra ociosa na conversa, esse bom anjo lhe fazia conhecer a sua falta desaparecendo. Então, toda cheia de confusão e de dor por ter afastado ela mesma o seu fiel guarda, chorava amargamente, rogando ao bom Deus que tivesse piedade dela, e prometendo-lhe que se corrigiria. Depois de alguns momentos de lágrimas, via reaparecer o seu anjo da guarda, a quem testemunhava a sua dor de o ter forçado a afastar-se. Se, às vezes, os que estavam com a santa lhe diziam alguma palavra que pudesse ferir um pouco a caridade, ela testemunhava a pena que sentia cobrindo o rosto com as mãos[^13]...
+
+@paragrafo 8
+Meus irmãos, embora não vejamos, como essa santa, o nosso anjo da guarda, não estamos menos certos de o ter junto de nós para velar pela conservação da nossa alma. Ai, de que torturas e de que amarguras não devemos fazê-lo beber, levando uma vida tão miserável? Que deve pensar o anjo da guarda de uma pessoa que não faz nem Páscoa nem confissão? de uma pessoa idosa que se revolve continuamente no pecado da impureza? Ah! meu Deus, se fossem capazes de sofrer, não seriam eles tão miseráveis como os réprobos que ardem nos infernos? Como podem os anjos, que são tão puros, permanecer junto desses infames? Podem bem anjos caridosos ficar com vingativos e rancorosos? Podem bem anjos tão humildes acompanhar um orgulhoso? Como pode bem um anjo, que tanto ama o bom Deus, ser feliz com um ímpio, um incrédulo que nega tudo, que não crê em nada? É bem possível que sejamos tão maus, tão ingratos, para com amigos tão benfazejos, tão fiéis em não nos deixar um só instante?...
+
+@paragrafo 9
+Sabemos que os nossos anjos da guarda têm grande cuidado de nos consolar nas nossas penas e sofrimentos. Lemos na Escritura santa[^14] que Jacó, fugindo do furor do seu irmão, adormeceu no caminho. O bom Deus, para o consolar, mostrou-lhe numa visão uma escada, que da terra subia até o céu; via os anjos subirem e descerem para oferecer as nossas orações a Deus e trazer de volta as graças que pedimos. O anjo que tinha conduzido e reconduzido o jovem Tobias, tendo-se dado a conhecer, disse ao pai dele: “Quando orabas e sepultavas os mortos, era eu mesmo quem levava as tuas boas ações ao Senhor[^15].” Diz-se na vida de São Nicolau de Tolentino[^16] que, durante os dois meses da sua doença, quatro anjos ficavam toda a noite no seu quarto. Cantavam uma melodia tão agradável, que ele esquecia os seus sofrimentos. Nos seis últimos dias antes da sua morte, ficaram dia e noite; todos os que tiveram a felicidade de entrar no quarto tiveram também a felicidade de ouvir os seus cantos. Os anjos levaram a sua alma com eles para o céu. Estando Santa Liduína a sofrer dores muito violentas, um anjo mostrou-se a ela numa tão grande beleza, que esqueceu os seus sofrimentos[^17]. Podemos dizer que os anjos têm prazer em nos prestar todos os serviços de que são capazes, e que têm muito a peito nos fazer participar da sua felicidade. Por eles, o céu faz um santo comércio com a terra.
+
+@paragrafo 10
+Deus empregou muitas vezes o ministério dos santos anjos nos acontecimentos mais importantes. Era por eles que instruía os patriarcas e os profetas, por eles que falava ao seu povo. Lemos na Escritura santa que o Senhor enviou o seu anjo para falar aos israelitas em seu nome: “Eu vos tirei do Egito e vos fiz entrar na Terra prometida, prometendo-vos que jamais vos abandonaria, mas com a condição de que me fôsseis fiéis. Não quisestes ouvir a minha voz, por que vos comportastes dessa maneira? É por causa da vossa infidelidade e do desprezo que fizestes das minhas graças que não vos defendi contra os vossos inimigos[^18].” Os israelitas, ouvindo essas palavras do anjo, puseram-se a soltar gritos lamentáveis, e derramaram lágrimas em abundância, rogando-lhe que tivesse piedade deles e não os abandonasse.
+
+@paragrafo 11
+Vemos que todos os homens que foram grandes sobre a terra foram anunciados pelos anjos. Foi um anjo que anunciou o nascimento de Sansão, o vingador do povo de Deus[^19]. Foi um anjo que anunciou a concepção de São João[^20]. Foi um anjo que anunciou a concepção do Salvador, foi um anjo que anunciou aos pastores o seu nascimento[^21], foi um anjo que disse a José que fugisse para o Egito[^22]. Foi ainda um anjo que consolou Jesus na sua agonia no jardim das Oliveiras[^23], foram os anjos que sepultaram e acompanharam o corpo da Santa Virgem depois da sua morte. Serão anjos que acompanharão o Senhor no seu último julgamento[^24]. “Diante disso, meus irmãos, se cada um deles deve ser honrado segundo a sua dignidade, diz-nos São Bernardo, que honra e que louvor não devemos render aos nossos anjos da guarda, eles cuja natureza é tão perfeita, a santidade tão eminente, a glória tão brilhante?” Mas o que deve nos levar sobretudo a uma grande veneração por eles é a sua inviolável fidelidade ao bom Deus. A sua inocência jamais foi manchada pela menor mancha, o seu amor e o seu zelo jamais sofreram a menor alteração. Se amássemos verdadeiramente o bom Deus, meus irmãos, que alegria não teríamos de que ele receba desses espíritos bem-aventurados louvores tão perfeitos? Ai, como são imperfeitos os louvores dos que, mesmo entre nós, mais o amam! Quantas distrações nas nossas conversas com Deus! Quanto aos anjos, ao contrário, nada é capaz de os distrair da presença de Deus, tão absorvidos estão na contemplação da sua grandeza. Fazem sem cessar ressoar a abóbada dos céus deste cântico de alegria: “Santo, Santo, Santo, o Senhor, o Deus dos exércitos; que honra, glória e adoração lhe sejam rendidas, por todos os séculos dos séculos[^25]!”
+
+@paragrafo 12
+Digo que os nossos anjos da guarda são muito exatos em nos socorrer nas nossas penas. Lemos nos Atos dos santos Apóstolos[^26] o traço seguinte. Tendo São Pedro sido posto na prisão por ordem de Herodes, adormeceu entre os dois soldados que o guardavam de noite, era a véspera do dia em que o deviam fazer morrer; um anjo se apresenta a ele de repente, desperta-o, rompe as suas cadeias e abre as portas da prisão, dizendo-lhe: “Levanta-te depressa... e segue-me.” Sendo guiado pelo anjo, saiu da prisão e veio bater à porta da casa onde estavam reunidos os discípulos. Uma serva, tendo ouvido a voz de Pedro, não podendo conter a sua alegria, correu, sem abrir a porta, para anunciar que Pedro estava ali. Não queriam acreditar; uns a tratavam de insensata, outros diziam que era um anjo. E Pedro, tendo entrado, contou a todos os seus irmãos o que o seu anjo da guarda fizera para o libertar. Vemos que muitas vezes Deus enviava os seus anjos para socorrer os mártires. Assim, foram os anjos que levaram as coroas aos quarenta mártires de Sebaste, o que fez que aquele mesmo que os guardava se convertesse à vista desse prodígio[^27].
+
+@paragrafo 13
+O santo rei Davi, que sabia quanto os seus louvores são agradáveis ao Senhor, convidava os anjos a louvá-lo e a bendizê-lo, dizendo-lhes: “Bendizei o Senhor, vós todos que sois os ministros das suas vontades.” Sigamos, meus irmãos, o exemplo desse santo rei, peçamos muitas vezes aos anjos que louvem e adorem a Deus por nós; peçamos-lhes que tomem o nosso lugar junto dele, para lhe agradecer todas as graças que nos fez durante a nossa vida. Peçamos-lhes que rezem ao bom Deus para que mude os nossos corações, e faça deles corações inteiramente celestes.
+
+@paragrafo 14
+II. – Para merecer essa felicidade que é a proteção dos nossos anjos da guarda, devemos muitas vezes invocá-los, respeitá-los bem e, sobretudo, procurar imitá-los em todas as nossas ações. A primeira coisa que devemos imitar neles é o pensamento da presença (de Deus); a exemplo deles, não a percamos jamais. Ah! meus irmãos, se tivéssemos essa felicidade, quantos pecados a menos!... Com efeito, se estivéssemos bem penetrados da presença de Deus, como poderíamos fazer o mal? Oh! como as nossas virtudes e todas as nossas boas obras seriam (bem) mais agradáveis a Deus! Não teríamos mais respeito humano, mais vistas humanas. Se nos lembrássemos sempre da presença de Deus, como teríamos a coragem de permanecer no pecado, vendo quanto fazemos sofrer Jesus Cristo? Como poderíamos querer mal ao nosso próximo, pensando que o bom Deus, ele, cuja bondade é infinita, considera, lê e escuta todos os movimentos do nosso coração? Assim, querendo elevar o patriarca Abraão a uma alta perfeição, Deus lhe disse: “Abraão, queres ser perfeito? Anda na minha presença[^28].” Como pode ser que esqueçamos tão facilmente o bom Deus, enquanto o temos sempre diante de nós? Por que não somos tomados de respeito e de gratidão para com os nossos anjos, que nos acompanham dia e noite? Príncipes da corte celeste!... Ó meu Deus, como somos felizes!... mas também, como estamos longe de o compreender! “Sou miserável demais, direis talvez, para merecer isso!” Não somente, meus irmãos, Deus não vos perde de vista um instante, mas vos dá um anjo que não cessa de guiar os vossos passos. Oh! felicidade grande demais, mas pouco conhecida dos homens!
+
+@paragrafo 15
+Devemos imitar também o seu amor por Deus. Têm tanto a peito a sua glória, que, quando temos a desgraça de pecar, nos precipitariam no fundo dos infernos, se Deus não lhes proibisse de nos punir[^29]. Prefeririam ser lançados com os condenados a desagradar a Deus em qualquer coisa que fosse. Por isso, Nosso Senhor Jesus Cristo nos diz que sentem uma alegria imensa quando um pecador se converte[^30]. Se, pois, a conversão de um pecador alegra toda a corte celeste, que alegria, meus irmãos, para esses ministros da paz, quando veem reinar entre nós essa caridade que os une tão estreitamente a Deus no céu.
+
+@paragrafo 16
+É verdade que devemos ter uma grande devoção a todos os anjos, porque todos se ocupam da nossa salvação; mas devemos ter uma devoção particular aos nossos santos anjos da guarda, por causa dos grandes cuidados que têm de nós e do grande desejo que têm de nos conduzir ao céu. Não podem nos deixar um instante sós, por medo de que o demônio nos engane. Oh! que felicidade e que consolação, quando vamos deitar-nos, saber, pela fé, que o nosso bom anjo da guarda vela pela nossa conservação durante a noite, e que a passará toda inteira a rezar por nós! Que alegria saber que, quando saímos de casa, jamais estamos sós no caminho. Os antigos estavam tão penetrados da presença do anjo da guarda, que jamais saudavam uma pessoa sem saudar também o seu bom anjo; e é daí que vem ainda esse velho costume de dizer a uma pessoa, mesmo estando só: “Eu vos saúdo e à companhia.” Qual é essa companhia, senão a do bom anjo da guarda? Mas diz-se isso sem pensar...
+
+@paragrafo 17
+Os nossos anjos da guarda jamais nos abandonam, devemos ser dóceis aos avisos que nos dão. Um solitário tinha levado as suas penitências a um grau de rigor tão alto, que já não podia manter-se de pé. Como a água que ia buscar era bem distante, dizia consigo: “Já que tenho tanta pena para ir buscar a minha água, vou aproximar a minha cela da fonte.” Enquanto o seu espírito estava ocupado nisso, ouviu uma voz que dizia: “Um, dois e três,” como uma pessoa que conta alguma coisa. Espantado com essa linguagem, volta-se, e vê o seu anjo da guarda que contava os seus passos, dizendo-lhe que o Senhor lho tinha ordenado, e que nenhum se perdia. O santo, vendo que isso era agradável a Deus, longe de aproximar a sua cela, afastou-a ainda mais, a fim de merecer mais[^31]. Ai, como somos miseráveis por não fazer tudo o que fazemos pelo bom Deus! Quanto ganharíamos para o céu e quanto agradaríamos ao nosso anjo da guarda! Como nos acharíamos ricos na hora da morte! Ai, meus irmãos, quantas vezes os nossos pecados forçaram os nossos bons anjos a afastar-se de nós, isto é, a nos abandonar aos nossos inimigos, que são os demônios e as nossas paixões! Outra graça que recebemos da parte deles é que, quando nos achamos no pecado, não cessam de nos dar remorsos, e, como estão continuamente junto do bom Deus, (eles o) conjuram a não nos deixar morrer nesse estado. Afastam de nós as ocasiões, e tomam toda sorte de meios para nos fazer voltar à graça.
+
+@paragrafo 18
+Consolam-nos nas nossas penas, nas nossas perseguições. Temos disso um belo exemplo na história de São Vítor[^32]. O seu bom anjo da guarda mostrava-se a ele visivelmente para o encorajar a sofrer o martírio, fazendo-lhe ver a grandeza da glória que lhe estava preparada no céu, e quanto se tornava agradável a Deus. Por isso vemos poucos mártires que tenham sofrido com tanta coragem e alegria. Esse grande santo era soldado e vivia no tempo de Diocleciano e de Maximiano. Esses dois imperadores publicaram o edito de que todos os que não adorassem os ídolos morreriam nos suplícios mais cruéis. Vendo que vários cristãos começavam a vacilar, Vítor ia de prisão em prisão, onde vários já estavam encerrados, a fim de os inflamar com o desejo do martírio; acompanhava-os mesmo até o lugar dos seus suplícios. As suas palavras tinham tanta força e graça, que os mártires pareciam nada sofrer, contanto que o soldado Vítor estivesse ao seu lado. Dizia-lhes: “Coragem, meus amigos, o céu vos espera. Vede Jesus Cristo que vos estende a mão; desprezai a vida que dura tão pouco; elevai os vossos corações ao céu, e Jesus Cristo vos dará a força de combater e de vencer.” O imperador Maximiano, guiado pelo ódio ao nome cristão, manda chamar Vítor e ordena que o atem a um cavalo indomado, que o arrasta por toda a cidade; depois manda açoitá-lo com varas, de modo que o corpo do santo não era mais que um farrapo de carne. No meio desses suplícios, rogava a Deus que o sustentasse pela sua graça. Jesus Cristo, tocado pelos seus sofrimentos, apareceu-lhe com a sua cruz: “Coragem, Vítor, disse-lhe, eu sou Jesus Cristo, sou o teu refúgio, nada temas; estarei contigo até o fim, toma coragem.” Algum tempo depois, o seu anjo da guarda lhe apareceu na prisão, tirou-lhe as cadeias, e o consolou fazendo-lhe saborear de antemão as doçuras que o Senhor lhe preparava no céu. Disse-lhe em seguida: “Sai da prisão e mostra-te ao imperador, a fim de que veja como o Senhor cuida dos que o servem.” Saiu, com efeito. O tirano, surpreso de o rever, perguntou-lhe quem o libertara: “É Jesus Cristo, disse ele, que quebrou as minhas cadeias, pelo ministério dos seus anjos.” Mais furioso do que nunca, Maximiano manda reconduzir Vítor à sua prisão. Mas o mesmo anjo apareceu ainda, e encheu a prisão de uma luz tão viva, que todos os prisioneiros que ali se achavam pediram com instância o santo Batismo. O imperador, informado de todos esses prodígios, mandou esmagar Vítor por uma enorme pedra de moinho. Então o seu anjo conduziu a sua alma em triunfo ao céu, onde Deus o esperava para a recompensar. Por que, pois, meus irmãos, temos tão pouca coragem nas nossas tentações, nas perseguições? Ah! é que só contamos conosco mesmos, e não recorremos aos nossos anjos da guarda, que pediriam ao bom Deus a graça de nos tornar vitoriosos nos nossos combates.
+
+@paragrafo 19
+Digo que devemos nos unir bem aos nossos anjos da guarda quando rezamos, porque são tão agradáveis a Deus que Jesus Cristo nada lhes pode recusar. Estamos certos de que estão ao nosso lado quando rezamos, e sobretudo quando ouvimos a santa Missa. Um discípulo de São João Crisóstomo nos conta que, muitas vezes, enquanto lhe servia a missa, via a casa de Deus cheia de uma multidão de anjos; uns estavam prostrados diante do Corpo adorável já presente no altar, e outros iam pela igreja para inspirar aos fiéis o respeito e o amor que deviam ter por Jesus Cristo. O diácono Pedro relata de São Gregório o traço seguinte: “Um dia, durante a santa Missa, quando chegou a estas palavras que diz o celebrante: Pax Domini sit semper vobiscum: Que a paz do Senhor esteja sempre convosco, ouviram-se os anjos dizerem com voz retumbante, de maneira a serem ouvidos por todos os presentes: Et cum spiritu tuo: E com o vosso espírito.” Por isso, desde essa época, quando o Sumo Pontífice celebra em público, ninguém responde: Et cum spiritu tuo, a fim de conservar a lembrança desse milagre.
+
+@paragrafo 20
+Os nossos anjos da guarda não deixarão de marcar no livro da vida todas as nossas boas ações, para apresentá-las a Deus no momento em que formos julgados. São eles os depositários de todo o bem que fizemos durante o curso da nossa vida, são eles que nos inspirarão, no terrível momento da morte, uma grande confiança, e que nos proporcionarão a felicidade de receber os últimos sacramentos. São os nossos anjos que pedem ao bom Deus um grande pesar dos nossos pecados. Digamos tudo, meus irmãos, em duas palavras: são os nossos bons anjos da guarda que, depois de nos terem feito companhia durante toda a nossa vida, depois de terem empregado todos os meios possíveis, ou para nos fazer sair do pecado, ou para nos fazer perseverar na graça, levam as nossas almas em triunfo para o céu. Se duvidais disso, escutai Jesus Cristo dizer-vos que os anjos levaram a alma de Lázaro para o seio de Abraão, que é o céu[^33]. Santo Antônio nos diz que viu a alma de São Paulo, eremita, conduzida ao céu pelos anjos[^34].
+
+@paragrafo 21
+Ai, meus irmãos, nenhum de nós poderá deplorar bastante a desgraça desses cristãos que não sabem se têm um anjo da guarda; ou que, talvez, passarão um tempo considerável sem agradecer ao bom Deus as graças que lhes concede pela proteção do seu anjo da guarda, sem dizer um Pai-Nosso e uma Ave-Maria em sua honra. Ah! não nos admiremos de ter tão pouco zelo pela glória de Deus e pela salvação das nossas almas; é que o nosso anjo da guarda, em castigo da nossa ingratidão, nos abandona a nós mesmos. Assim fazemos muito mal, e pouco bem. Ai, quantos cristãos estão condenados por terem desprezado os seus anjos da guarda! Que censuras na hora da morte, quando, implorando o seu socorro, ele nos dirá, como a esse moribundo de quem se fala na história: “Vai, infeliz, não tiveste senão desprezo por mim, por isso o bom Deus me mandou abandonar-te ao poder dos demônios, de quem foste o fiel servidor.” Ai, meu Deus, quão grande é o número dessas pessoas!...
+
+@paragrafo 22
+Vede, meus irmãos, quanto a Igreja se empenha em que tenhamos uma grande devoção aos anjos. No mês de outubro, todos os anos, faz uma festa em honra dos santos anjos, e em particular dos santos anjos (da guarda). Existe ainda uma piedosa prática, que é consagrar as terças-feiras em honra dos santos anjos da guarda. Como, meus irmãos, podemos esquecer esses anjos protetores, que estão sempre ao nosso lado, e que não nos deixam um só instante? Procuremos agradecer muitas vezes ao bom Deus essa graça, e recorrer muitas vezes a eles nas nossas penas, nas nossas doenças, nos nossos desgostos e aflições. São os nossos melhores amigos, amam-nos, e jamais nos deixam sem que nos tenham conduzido ao céu. Procuremos fazer de vez em quando algumas orações, uma esmola, mandar dizer (uma) missa em sua honra; que os pais e as mães sobretudo façam isso, para atrair a proteção dos anjos sobre os seus filhos, os seus criados. Oh! se forem fiéis nisso, verão logo reinar na sua família a paz, a união entre todos os membros, mas sobretudo a religião, que os tornará felizes neste mundo, até que o sejam no outro. É a felicidade que vos desejo.
+
+@nota 1 1893
+Sl 90,11
+
+@nota 2 1893
+O Gênesis (Gn 3,24) diz bem que Deus colocou um querubim à porta do paraíso terrestre, quando Adão dele foi expulso, mas não fala de comunicações anteriores do primeiro homem com os bons anjos.
+
+@nota 3 1893
+Angeli eorum (parvulorum sive hominum) in coelis semper vident faciem Patris mei, qui in coelis est. Mt 18,10.
+
+@nota 4 1893
+Ex 23,20
+
+@nota 5 1893
+Gn 21.
+
+@nota 6 1893
+Ibid. 19.
+
+@nota 7 1893
+Dn 3.
+
+@nota 8 1893
+Ibid. 6,22.
+
+@nota 9 1893
+Tb 5,5.
+
+@nota 10 1883
+Morreu.
+
+@nota 11 1893
+RIBADENERIA, au 21 janvier.
+
+@nota 12 1893
+Vie de S. François de Sales, par M. Hamon, t. I, p. 468.
+
+@nota 13 1893
+RIBADENERIA, au 9 mars, o qual relata de modo diferente o último detalhe.
+
+@nota 14 1893
+Gn 28.
+
+@nota 15 1893
+Tb 12,12.
+
+@nota 16 1893
+RIBADENERIA, au 10 septembre.
+
+@nota 17 1893
+RIBADENERIA, au 14 avril.
+
+@nota 18 1893
+Lv 26,13-17.
+
+@nota 19 1893
+Jz 13,3.
+
+@nota 20 1893
+Lc 1,13
+
+@nota 21 1893
+Ibid, 31. II, 9.
+
+@nota 22 1893
+Mt 2,13.
+
+@nota 23 1893
+Lc 22,43.
+
+@nota 24 1893
+Mt 25,31.
+
+@nota 25 1893
+Ap 4,8.
+
+@nota 26 1893
+At 12.
+
+@nota 27 1893
+RIBADENERIA, au 10 mars.
+
+@nota 28 1893
+Gn 17,1.
+
+@nota 29 1883
+Exemplo de Heliodoro batido pelos anjos. (Nota do Venerável.)
+
+@nota 30 1893
+Lc 15,10.
+
+@nota 31 1893
+Vie des Pères du désert.
+
+@nota 32 1893
+RIBADENERIA, au 21 juillet. São Vítor de Marselha.
+
+@nota 33 1893
+Lc 16,22.
+
+@nota 34 1893
+Vie des Pères du désert, t. I, p.23.
