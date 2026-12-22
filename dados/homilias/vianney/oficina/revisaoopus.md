@@ -46,7 +46,7 @@ itens; as revisões desses ciclos, abaixo, seguem esse formato.
 | 1 | v27 | aprovado na revisão 2 e fechado (2026-12-21): `portugues/v27.txt`, `revisao-traducao/v27.json`, entrada no diário oficial; aprovado pelo responsável em 2026-12-21 |
 | 2 | v28 | aprovado na revisão 2 e fechado (2026-12-22): `portugues/v28.txt`, `revisao-traducao/v28.json`, entrada no diário oficial; aprovado pelo responsável em 2026-12-22 («Aprovar v28 e seguir») |
 | 3 | v29 a v38 (lote de 10) | autorizado pelo responsável em 2026-12-22; entregue pelo tradutor; revisão 1 do lote (2026-12-22): DEVOLVIDO, os dez; resposta entregue; revisão 2 do lote (2026-12-22): APROVADO PARA FECHAMENTO, nove; o v33 DEVOLVIDO na revisão 2 do v33 (duas respostas G não aplicadas), resposta conferida e APROVADO PARA FECHAMENTO; os dez fechados pelo revisor em 2026-12-22, um sermão por commit; aprovado pelo responsável em 2026-12-22 |
-| 4 | v39 a v48 (lote de 10, fluxo novo) | preparado e autorizado pelo responsável em 2026-12-22 («Aprovar e seguir»); entregue pelo tradutor; revisão do lote (2026-12-22): APROVADO PARA FECHAMENTO, os dez, com 252 correções aplicadas pelo revisor; fechamento pelo revisor, um sermão por commit |
+| 4 | v39 a v48 (lote de 10, fluxo novo) | preparado e autorizado pelo responsável em 2026-12-22 («Aprovar e seguir»); entregue pelo tradutor; revisão do lote (2026-12-22): APROVADO PARA FECHAMENTO, os dez, com 252 correções aplicadas pelo revisor; mais três no fechamento (R-v41-26, R-v44-35, R-v44-36); os dez fechados pelo revisor em 2026-12-22, um sermão por commit; aguarda a avaliação do responsável |
 
 ## Próxima tarefa
 
@@ -55,9 +55,11 @@ itens; as revisões desses ciclos, abaixo, seguem esse formato.
 **Autorizado pelo responsável em 2026-12-22** («Aprovar e seguir»). Comece
 pelo v39.
 
-**Situação (2026-12-22):** entregue pelo tradutor e revisado; a revisão
-está em «Revisão (lote v39 a v48)», no fim deste arquivo. O ciclo 5 depende
-da autorização do responsável.
+**Situação (2026-12-22):** entregue pelo tradutor, revisado e fechado: os
+dez estão em `portugues/`, com a conferência em `revisao-traducao/` e a
+entrada no diário oficial. A revisão está em «Revisão (lote v39 a v48)», no
+fim deste arquivo, com as lições para o ciclo 5. O ciclo 5 depende da
+autorização do responsável.
 
 **O que muda (instruções, seções 1, 2, 9 e 11):** você traduz os dez,
 sermão por sermão, cada um com commit e push, e para no fim do lote. O
@@ -1666,7 +1668,9 @@ deste lote.
    - começo de oração: ênclise, «abençoou-o» (R-v48-07);
    - «fazer que» pede o subjuntivo (R-v41-13);
    - o subjuntivo depois de «talvez» (R-v35-06; v42, v48);
-   - «il ne faut pas» é proibição: «não se deve» (R-v42-10);
+   - «il ne faut pas» é proibição: «não se deve» (R-v42-10); com verbo
+     pronominal, «não nos devemos contentar em acusar-nos» (R-v44-35, que
+     corrige uma correção do próprio revisor);
    - «vous vous accusez», «vous vous trompez» são indicativo, não
      imperativo (R-v43-17, R-v44-04);
    - o «se» indeterminado não leva pronome oblíquo («se os conhece»,
@@ -1684,6 +1688,8 @@ deste lote.
    Pères du désert», «Vies des Saints», «Confessions»); a data das
    referências de Ribadeneira também («au 26 août», v37 G-08); a abreviatura
    latina fica («lib.»); os versículos se separam por ponto («At 1,3.9»).
+   O resto da nota se traduz, também o nome do santo que segue o título:
+   «São Macário do Egito» (R-v41-26), «São Serapião o Sindonita» (v47).
 7. **Pronome omitido:** o francês retoma o objeto com «le», «la», «lui»; o
    português precisa do pronome (v41 §12 e §13; v46 §12; v47 §16).
 8. **Diário:**
