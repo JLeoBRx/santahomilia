@@ -4239,3 +4239,68 @@ Fecha o tomo 3.
 - **Avisos.** Dois de frases (§15, §16), pelas interjeições juntadas à frase
   seguinte; dois de palavra francesa (notas 1 e 17), pelo latim. Nenhuma
   frase omitida.
+
+## v64 — 3 de maio, Invenção da Santa Cruz, «Sobre a Cruz»
+
+Tarefa 2-15, 22/12/2026. Conferência: `revisao-traducao/v64.json`. Do lote
+de dez (v59 a v68) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo revisor e
+revisão em `oficina/revisaoopus.md`. Cerca de 6.400 palavras no francês
+(parágrafos e notas), em 20 parágrafos e 13 notas (8 de 1893 e 5 de 1883).
+Abre o tomo 4. Da gratidão devida à cruz (§1), o sermão passa aos benefícios
+da cruz (§2–§7) e à estima devida às cruzes visíveis, nas cidades, nas casas
+e nos campos, no sinal da cruz e nas festas da Invenção e da Exaltação
+(§8–§20).
+
+- **Cabeçalho e epígrafe.** Três linhas, como o tomo 4: «3 DE MAIO»,
+  «INVENÇÃO DA SANTA CRUZ» e «Sobre a Cruz». O latim letra por letra; a
+  linha francesa traduzida; a referência → «(Cl 1,20)».
+- **Tratamento.** «Vós» ao auditório; à cruz, «vós» ou «tu» como o francês
+  (G-01). «Tu» onde o francês o tem (Cristo a São João da Cruz, a voz a
+  Constantino, Cristo ao fiel) e nos «mon ami» do §8 e do §19; no §19 o «tu»
+  vai até o fim do parágrafo, «Sabes quando seria preciso chorar?»
+  (R-v64-24, G-05). «Vós» de São João da Cruz a Cristo e de Santo Antônio
+  aos demônios.
+- **Parênteses de 1883.** «(gozam)» (§10) e «(do pecado)» (nota 4), mais o
+  aparte do pregador «(car vous ne devez jamais laisser vos maisons…)»
+  (§10), que fica no lugar.
+- **O que ficou como a edição dá.** O «I. –» e o «II. –»; as reticências e
+  os quatro pontos do §5; o §16 que termina em «São João», o §17 que é só
+  «(Nota do Santo.)» e o §18 que começa em «Crisóstomo» (G-18; a divisão é a
+  da edição, decidida na Etapa 1); a maiúscula de «Profanação» (§13) e de
+  «Cruz» (§20); a vírgula de «t, Ier» (notas 1 e 8) e os títulos das obras
+  em francês; a grafia «RIBADENERIA» e «Ribadénéira» (notas 9 e 12; G-21).
+- **Erros da edição lidos pelo sentido.** «II y a» por «Il y a» (§3); «n’est
+  ce pas» sem hífen (§13); «sur laquelle» por «sur lequel» (§18); o espaço
+  que falta depois de «l’enfer[^7].» (§14); o traço «-Vous avez raison»
+  (§11).
+- **Vocabulário.** «la seule présence» → «só a presença desta cruz» (§2;
+  R-v64-02); «ce péché seul» → «só esse pecado» (§5 e nota 5; R-v64-04,
+  -25); «se faisaient un honneur de» → «tinham por honra» (§9; R-v64-10);
+  «presser la justice» → «instar» (§12; R-v64-13); «reconnaissance de ce
+  que» → «gratidão por» (§13; R-v64-17, -18); «un Pater et un Ave» → «um
+  Pai-Nosso e uma Ave-Maria» (§12; R-v64-22, G-15), como no v16; «c’est
+  bonne marque» → «É bom sinal» (§19); «sou» → «tostão»; «christ» →
+  «crucifixo».
+- **Notas.** As de 1883 (4, 5 e 11) citam o texto do sermão e comentam:
+  traduzidas inteiras; a nota 7, de 1883, com a assinatura «(Nota do
+  Venerável.)»; a nota 13 com o latim letra por letra e «Lc 9,23.». As
+  referências de Ribadeneira só de nome e data ficam em francês, com a
+  grafia de cada nota: «RIBADENEIRA, au 14 décembre.», «RIBADENERIA, au 26
+  septembre», «Ribadénéira, au 14 avril.» (notas 2, 9 e 12; R-v64-26 a -28;
+  ponto 5 do ciclo 5). As referências não foram conferidas contra um texto
+  bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; vinte e oito correções do revisor, todas na conferência (28
+  mudanças, 26 dúvidas): as acima; «para as encher», as mãos do Pai (§2);
+  «São ainda uma cruz invisível esses escárnios» (§3); sem o «se»
+  indeterminado, «Que exporão aos vossos olhos» e «Que nome vos farão
+  pronunciar» (§7); «nunca fugi da vossa cruz nem a desprezei» (§7);
+  «multiplicar o seu número: faz delas» e «quantas consolações e lágrimas
+  nele encontra um coração» (§8); «a que infeliz século chegamos» (§12);
+  «quando tivésseis debulhado» e «espantai-vos» (§13); «salvar a todos»
+  (§15).
+- **Avisos.** Dois de frases (§11, §13), pelas interjeições juntadas à frase
+  seguinte; dois de palavra francesa (notas 1 e 8), pelo título da obra.
+  Nenhuma frase omitida.
