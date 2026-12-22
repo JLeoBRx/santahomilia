@@ -4414,3 +4414,54 @@ martírio de cada dia (§12–§14).
 - **Avisos.** Três de frases (§3, §4, §9), pelas interjeições juntadas à
   frase seguinte e pelos pontos de «Non, non ! ...»; dois de «meus irmãos»
   (§6, §7), pelo «mes frères». Nenhuma frase omitida.
+
+## v67 — 15 de agosto, Festa da Assunção da Santa Virgem, «Sobre as grandezas de Maria»
+
+Tarefa 2-15, 22/12/2026. Conferência: `revisao-traducao/v67.json`. Do lote
+de dez (v59 a v68) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo revisor e
+revisão em `oficina/revisaoopus.md`. Cerca de 5.300 palavras no francês
+(parágrafos e notas), em 16 parágrafos e 4 notas, todas de 1893. Da
+humildade e da grandeza de Maria (§1), o sermão passa às suas grandezas, à
+sua morte e entrada no céu (§2–§9), ao seu amor por nós, com os exemplos
+(§10–§14), e ao que devemos fazer para lhe agradar (§15–§16).
+
+- **Cabeçalho e epígrafe.** Três linhas, como o tomo 4: «15 DE AGOSTO»,
+  «FESTA DA ASSUNÇÃO DA SANTA VIRGEM» e «Sobre as grandezas de Maria[^1]»,
+  com a chamada de nota no lugar da edição. O latim letra por letra; a linha
+  francesa traduzida; a referência → «(Lc 1,48)».
+- **Tratamento.** «Vós» ao auditório, a Deus, ao Amor divino e às portas do
+  céu, como oração (G-01). «Tu» nas falas de relato: o doente e o camarada
+  (§12), o pároco e o sacerdote aos fiéis (§12, §14; G-15), a voz a São
+  Francisco de Borja (§11) e São Francisco de Paula a Luís XI (§15; G-04,
+  R-v50-15). O doente e o jovem fidalgo ao padre, «o senhor» e «meu padre».
+- **Parênteses de 1883.** Cinco: «(faz)» (§6), «(coberto)» (§11), «(e nesse
+  momento… num papel)» (§14), «(espécies)» (§15) e «(feito)» (§16).
+- **O que ficou como a edição dá.** As reticências; os pontos «…» do §10; os
+  dois pontos sem espaço antes no §11 («Deus: e»); «que não deixa nada para
+  achar tudo», ao pé da letra (§7; G-02); a grafia «Ribadénéria» e
+  «Ribadénéira» das notas 1 e 4 (G-05).
+- **Erros da edição lidos pelo sentido.** «Jésus-christ» com «c» minúsculo
+  (§3); «lâché» por «fâché» (§12); «couvres» por «œuvres» (§15).
+- **Vocabulário.** «ne sera toujours rien» → «será sempre nada», sem o «não»
+  que invertia o sentido (§2; R-v67-01); «Marie seule» → «Só Maria» (§2);
+  «elle fait le plus bel ornement» → «ela é o mais belo ornamento» (§2);
+  «tout autre que» → «bem diferente do que» (§6); «fouler aux pieds» →
+  «calcar aos pés» (§14); «faire l’aumône» → «dar esmola» (§15; fórmula
+  fixa); «chapelet» → «terço»; «scapulaire» → «escapulário».
+- **Notas.** As referências bíblicas no padrão brasileiro («Sl 6,7.», «Ct
+  8,5.»). A nota 1, com verbo, se traduz e guarda a grafia da edição, «Ver
+  Ribadénéria, em 15 de agosto.» (ponto 2 do ciclo 6); a nota 4, só de nome
+  e data, fica em francês, «Ribadénéira, au 15 août.» (R-v67-16; ponto 5 do
+  ciclo 5). As referências não foram conferidas contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; dezesseis correções do revisor, todas na conferência (16
+  mudanças, 25 dúvidas): as acima; «Foi Maria que revelou» e «que deu a
+  conhecer todo o seu brilho» (§3); a ordem do francês, «tão bela, tão
+  completa, tão perfeita» (§9); «nem a ela, nem o culto que lhe prestam» e
+  «de ter zombado da Santa Virgem e de a ter desprezado» (§11); «é verdade
+  que disse todos os dias uma Ave-Maria» (§12); «esta igreja» (§14); «não
+  nos devemos contentar» (§15); «como nos levou a fazer o bem» (§16).
+- **Avisos.** Um de frases (§12), pelo «Eh bien !», pelo «Hélas !» e pelo
+  «M.» de «M. le curé». Nenhuma frase omitida.
