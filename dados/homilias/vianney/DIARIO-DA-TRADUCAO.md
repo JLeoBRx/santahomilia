@@ -4360,3 +4360,57 @@ de Deus e dos homens, e a morte (§6–§18).
 - **Avisos.** Um de frases (§14), pelo «M.F. ?» e pelos pontos de «saint !
   ...»; um de palavra francesa (nota 14), pelo título da obra. Nenhuma frase
   omitida.
+
+## v66 — 1º de agosto, «Sobre o martírio dos Macabeus»
+
+Tarefa 2-15, 22/12/2026. Conferência: `revisao-traducao/v66.json`. Do lote
+de dez (v59 a v68) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo revisor e
+revisão em `oficina/revisaoopus.md`. Cerca de 6.000 palavras no francês
+(parágrafos e notas), em 14 parágrafos e 7 notas (5 de 1893 e 2 de 1883). Da
+resposta dos Macabeus (§1), o sermão narra a perseguição de Antíoco, o
+martírio de Eleazar, da mãe e dos sete filhos e o fim de Antíoco, com as
+faltas dos cristãos de hoje (§2–§11), e depois São Cosme e São Damião e o
+martírio de cada dia (§12–§14).
+
+- **Cabeçalho e epígrafe.** Duas linhas, como o tomo 4: «1º DE AGOSTO» e
+  «SOBRE O MARTÍRIO DOS MACABEUS[^1]», com a chamada de nota no lugar da
+  edição. O latim letra por letra; a linha francesa traduzida, «em vez de
+  violar» (forma da casa); a referência → «(2Mc 7,2)».
+- **Tratamento.** «Vós» ao auditório, a Deus e nas falas a vários. Os jovens
+  a Antíoco, em coro, falam a um só e ficam em «tu», «podes fazer-nos
+  sofrer» (§1; R-v66-01, G-01). «Tu» no «mon ami» dos amigos a Eleazar (§3)
+  e nas falas de relato a uma só pessoa: os filhos ao rei, «entrego-tos…
+  para os fazeres sofrer» (§5; R-v66-10), o rei à mãe, a mãe ao filho mais
+  novo, o menino ao carrasco, Cosme e Damião ao prefeito (§13). «Mes
+  enfants» e «mes amis» são plurais.
+- **Parênteses de 1883.** Oito, nos §1, §2, §7, §11, §13 (dois) e §14, cada
+  um em volta da palavra portuguesa correspondente.
+- **O que ficou como a edição dá.** O «?...» das perguntas do §6; as notas
+  2, 3 e 4 só com a referência; «Lyon» na nota 1; o §13 com a forma «ne
+  l’avaient pas chassé», decidida na Etapa 1 (1C2-05), traduzida «não os
+  tivessem expulsado», os demônios.
+- **Erros da edição lidos pelo sentido.** «Oh :» por «Oh !» (§1); «II» por
+  «Il» (§2, duas vezes); «l’ait» por «fait» (§10); «couvres» por «œuvres»
+  (§10, §11).
+- **Vocabulário.** «préférer… plutôt que» → «preferir X a Y»: «preferiu a
+  morte a obedecer», «a fingir» (§3, §4; R-v66-06 a -08), como no v11;
+  «plutôt que de» → «em vez de» (§2; R-v66-05); «fouler aux pieds» → «calcar
+  aos pés» (§4); «vint au quatrième» → «passou ao quarto» (§6); «ne… que
+  trop» → «bem demais» (§12; R-v66-14); «à sa seule présence» → «só à sua
+  presença» (§13); «sortilèges» → «sortilégios» (G-15); «chemin de la croix»
+  → «Via-Sacra» e «chapelet» → «terço», como no v16 (G-21).
+- **Notas.** As de 1893 com as referências no padrão brasileiro («1Mc 1.»,
+  «Dn 11.», «2Mc 6.»); a nota 6 com verbo se traduz e guarda a grafia da
+  edição, «Ver Ribadénéira, em 27 de setembro.» (R-v66-17; ponto 5 do ciclo
+  5); a nota 5, de 1883, traduzida inteira; a nota 7, de 1883, explica
+  «raisons», «Maus discursos.».
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; dezessete correções do revisor, todas na conferência (17
+  mudanças, 26 dúvidas): as acima; «quantos há entre nós» (§1); «Se achavam
+  alguns judeus» e «que começavam a espalhar» (§2); «o puniu», no pretérito,
+  e «o levava a fazer» (§8); «fazia que todo o mundo os admirasse» (§13).
+- **Avisos.** Três de frases (§3, §4, §9), pelas interjeições juntadas à
+  frase seguinte e pelos pontos de «Non, non ! ...»; dois de «meus irmãos»
+  (§6, §7), pelo «mes frères». Nenhuma frase omitida.
