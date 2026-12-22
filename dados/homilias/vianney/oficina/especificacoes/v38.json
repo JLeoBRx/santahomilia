@@ -1,5 +1,186 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 8",
+   "antes": "Madalena, exclama um Padre da Igreja, que fazeis, e que vos tornastes?",
+   "depois": "Madalena, exclama um Padre da Igreja, que fazes, e em que te tornaste?",
+   "motivo": "Revisão 1 (R-v38-01): o Padre da Igreja fala a UMA só pessoa, Madalena: «tu» (seção 6.2, R-L3-01); «devenir» → «tornar-se em»."
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "“Ide, lhe diz ternamente o Salvador, os vossos pecados vos são perdoados, não choreis mais.”",
+   "depois": "“Vai, lhe diz ternamente o Salvador, os teus pecados te são perdoados, não chores mais.”",
+   "motivo": "Revisão 1 (R-v38-01): Jesus a Madalena, uma só pessoa dentro do relato: «tu» (seção 6.2, R-L3-01); como em v33 §8."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "com a só intenção de agradar a Deus e salvar",
+   "depois": "com a única intenção de agradar a Deus e salvar",
+   "motivo": "Revisão 1 (R-v38-02): «dans la seule vue de» → «com a única intenção de» (v22)."
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "com a só intenção de agradar ao bom Deus",
+   "depois": "com a única intenção de agradar ao bom Deus",
+   "motivo": "Revisão 1 (R-v38-02): «dans la seule vue de» → «com a única intenção de» (v22)."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "nunca tenhais ficado contrariados por as ter feito",
+   "depois": "nunca tenhais ficado pesarosos por as ter feito",
+   "motivo": "Revisão 1 (R-v38-03): «fâché de» é arrependimento: «pesaroso» (lição 9 do ciclo 3; v16, v21, v22)."
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "disse-lhe finamente que os seus pensamentos",
+   "depois": "disse-lhe com astúcia que os seus pensamentos",
+   "motivo": "Revisão 1 (R-v38-03): «finement» é com astúcia."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "se quiséssemos bem nos arranjar,",
+   "depois": "se quiséssemos proceder bem,",
+   "motivo": "Revisão 1 (R-v38-03): «s’y prendre» é proceder; «arranjar-se» é enfeitar-se, no mesmo parágrafo."
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "se deixais correr os sentimentos do vosso coração para os maus pensamentos de impureza",
+   "depois": "se deixais arrastar os sentimentos do vosso coração nos pensamentos sujos de impureza",
+   "motivo": "Revisão 1 (R-v38-03): «laisser traîner… dans les sales pensées» → «deixar arrastar… nos pensamentos sujos» («sujas volúpias» no mesmo parágrafo)."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "como o poderíeis, eu nunca vos teria",
+   "depois": "como o teríeis podido, eu nunca vos teria",
+   "motivo": "Revisão 1 (R-v38-04): «comme vous auriez pu» → «como o teríeis podido»."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "Por que não fazeis como Madalena, já que sentis a vossa consciência",
+   "depois": "Por que não faríeis como Madalena, já que sentis a vossa consciência",
+   "motivo": "Revisão 1 (R-v38-04): «ne feriez-vous pas» → condicional, «faríeis»."
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "ainda que não fôsseis um beberrão, que, pelo vinho, se torna menos racional do que um bruto;",
+   "depois": "ainda que não fôsseis beberrões, que, pelo vinho, se tornam menos racionais do que um bruto;",
+   "motivo": "Revisão 1 (R-v38-05): plural do auditório (seção 6.2); concordância dos verbos seguintes."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "e vou ensiná-lo.",
+   "depois": "e vou ensinar-vos.",
+   "motivo": "Revisão 1 (R-v38-05): «je vais vous l’apprendre» → «vou ensinar-vos»."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "não fazeis como Madalena, que, não contente",
+   "depois": "não faríeis como Madalena, que, não contente",
+   "motivo": "Revisão 1 (R-v38-04): «ne feriez-vous pas» → condicional, «faríeis» (segunda ocorrência no §11)."
+  },
+  {
+   "bloco": "paragrafo 1",
+   "antes": "Ai! e",
+   "depois": "Ai, e",
+   "motivo": "Revisão 1 (R-v38-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "Ai! temo",
+   "depois": "Ai, temo",
+   "motivo": "Revisão 1 (R-v38-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "Ai! exclama",
+   "depois": "Ai, exclama",
+   "motivo": "Revisão 1 (R-v38-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "pois bem! agora,",
+   "depois": "pois bem, agora,",
+   "motivo": "Revisão 1 (R-v38-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "Ai! meus",
+   "depois": "Ai, meus",
+   "motivo": "Revisão 1 (R-v38-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "ai! quantos",
+   "depois": "ai, quantos",
+   "motivo": "Revisão 1 (R-v38-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "Pois bem! meus",
+   "depois": "Pois bem, meus",
+   "motivo": "Revisão 1 (R-v38-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "Pois bem! meus",
+   "depois": "Pois bem, meus",
+   "motivo": "Revisão 1 (R-v38-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "ai! meus",
+   "depois": "ai, meus",
+   "motivo": "Revisão 1 (R-v38-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "Ai! meu",
+   "depois": "Ai, meu",
+   "motivo": "Revisão 1 (R-v38-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "Pois bem! meus",
+   "depois": "Pois bem, meus",
+   "motivo": "Revisão 1 (R-v38-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "pois bem! damos",
+   "depois": "pois bem, damos",
+   "motivo": "Revisão 1 (R-v38-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "pois bem! pode",
+   "depois": "pois bem, pode",
+   "motivo": "Revisão 1 (R-v38-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "Ai! quantos",
+   "depois": "Ai, quantos",
+   "motivo": "Revisão 1 (R-v38-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Ai! de",
+   "depois": "Ai, de",
+   "motivo": "Revisão 1 (R-v38-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "Ai! meus",
+   "depois": "Ai, meus",
+   "motivo": "Revisão 1 (R-v38-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "Ai! quantos",
+   "depois": "Ai, quantos",
+   "motivo": "Revisão 1 (R-v38-02): Fórmula fixa da seção 6.3."
+  }
+ ],
  "duvidas": [
   {
    "bloco": "paragrafo 1",
@@ -118,7 +299,7 @@
   {
    "bloco": "paragrafo 3",
    "frances": "un ivrogne, qui, par le vin, devient moins raisonnable qu’une bête brute",
-   "traducao": "um beberrão, que, pelo vinho, se torna menos racional do que um bruto",
+   "traducao": "beberrões, que, pelo vinho, se tornam menos racionais do que um bruto",
    "nota": "«ivrogne» → «beberrão»; «bête brute» → «bruto»"
   },
   {
@@ -136,7 +317,7 @@
   {
    "bloco": "paragrafo 3",
    "frances": "si vous laissez traîner les sentiments de votre cœur dans les sales pensées",
-   "traducao": "se deixais correr os sentimentos do vosso coração para os maus pensamentos",
+   "traducao": "se deixais arrastar os sentimentos do vosso coração nos pensamentos sujos",
    "nota": "«sales pensées» → «maus pensamentos»"
   },
   {
@@ -183,6 +364,10 @@
   }
  ],
  "exames": {
-  "nota 18 1893: francês": "«des» vem do título «La Vie des Saints», que fica em francês porque título de obra não se traduz (seção 6.8)."
+  "nota 18 1893: francês": "«des» vem do título «La Vie des Saints», que fica em francês porque título de obra não se traduz (seção 6.8).",
+  "paragrafo 2: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 13 e o português 11. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0), que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 7: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 28 e o português 25. A diferença de 3 vem de: «Hélas !» (2), «Eh bien !» (1) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0), que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 11: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 15 e o português 12. A diferença de 3 vem de: «Hélas !» (2), «Eh bien !» (1) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0), que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 15: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 8 e o português 6. A diferença de 2 vem de: «Hélas !» (0), «Eh bien !» (2) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0), que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
  }
 }

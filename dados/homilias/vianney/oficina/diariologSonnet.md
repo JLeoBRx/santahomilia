@@ -4783,7 +4783,7 @@ Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « �
 - v38-§1-05 | vocabulário | FR: «le bon Dieu a droit d’attendre de nous» | PT: «o bom Deus tem o direito de esperar de nós» | «bon Dieu» → «bom Deus» | precedente: Escolhas gerais | confiança: alta
 - v38-§1-06 | vocabulário | FR: «dont nous parle le Psalmiste» | PT: «de que nos fala o Salmista» | «Psalmiste» → «Salmista»; sem precedente conferido da forma | precedente: nenhum | confiança: baixa
 - v38-§1-07 | vocabulário | FR: «capables de réjouir son maître[^1]. ”» | PT: «capazes de alegrar o seu dono[^1].”» | «maître» da árvore → «dono»; pergunta G; a chamada fica antes do ponto | precedente: nenhum | confiança: média
-- v38-§1-08 | interjeição | FR: «Hélas ! et combien de chrétiens qui se perdent pour ne pas bien réfléchir sur cette vérité.» | PT: «Ai! e quantos cristãos se perdem por não refletirem bem sobre esta verdade.» | «Hélas» → «Ai!»; «pour ne pas» → «por não» + infinitivo pessoal | precedente: Escolhas gerais | confiança: alta
+- v38-§1-08 | interjeição | FR: «Hélas ! et combien de chrétiens qui se perdent pour ne pas bien réfléchir sur cette vérité.» | PT: «Ai, e quantos cristãos se perdem por não refletirem bem sobre esta verdade.» | «Hélas» → «Ai!»; «pour ne pas» → «por não» + infinitivo pessoal | precedente: Escolhas gerais | confiança: alta
 - v38-§1-09 | pontuação | FR: «les autres, se contentent de n’en point faire de mauvaises» | PT: «outros se contentam em não fazer nenhuma má» | a vírgula entre sujeito e verbo sai | precedente: INSTRUCOES 6.4 (Saem) | confiança: média
 - v38-§1-10 | pontuação | FR: «d’autres (enfin), en font de bonnes, mais qu’ils ne devraient pas faire, ou, qui ne leur convenaient pas» | PT: «outros (enfim) fazem obras boas, mas que não deveriam fazer, ou que não lhes convinham» | parêntese de 1883: «(enfin)» → «(enfim)»; a vírgula depois de «ou» (inciso aberto) sai | precedente: INSTRUCOES 6.4 (Saem) | confiança: média
 - v38-§1-11 | vocabulário | FR: «1° la nécessité où nous sommes de faire des bonnes œuvres si nous voulons nous sauver ; 2° quelles sont» | PT: «1º a necessidade em que estamos de fazer boas obras, se queremos nos salvar; 2º quais são» | ordinais «1º», «2º» | precedente: Escolhas gerais | confiança: alta
@@ -4796,7 +4796,7 @@ Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « �
 - v38-§2-03 | vocabulário | FR: «Si l’on reproche à ces chrétiens lâches leur indifférence» | PT: «Se se censura a esses cristãos covardes a sua indiferença» | «l’on reproche» → «se censura» | precedente: nenhum | confiança: média
 - v38-§2-04 | vocabulário | FR: «Vous dites que vous (ne faites) (point de mal), ce qui est très difficile à croire» | PT: «Dizeis que (não fazeis) (nenhum mal), o que é muito difícil de crer» | dois parênteses de 1883: «(ne faites)» → «(não fazeis)», «(point de mal)» → «(nenhum mal)» | precedente: nenhum | confiança: média
 - v38-§2-05 | vocabulário | FR: «si vous ne pratiquez pas les vertus qui conviennent (à votre état), vous ne laisserez pas d’être damnés» | PT: «se não praticais as virtudes que convêm (ao vosso estado), não deixareis de ser condenados» | parêntese de 1883: «(à votre état)» → «(ao vosso estado)»; «ne pas laisser de» → «não deixar de» | precedente: nenhum | confiança: média
-- v38-§2-06 | interjeição | FR: «“ Hélas ! je crains bien qu’après avoir appris aux autres» | PT: «“Ai! temo muito que, depois de ter ensinado aos outros» | «Hélas» → «Ai!» | precedente: Escolhas gerais | confiança: alta
+- v38-§2-06 | interjeição | FR: «“ Hélas ! je crains bien qu’après avoir appris aux autres» | PT: «“Ai, temo muito que, depois de ter ensinado aos outros» | «Hélas» → «Ai!» | precedente: Escolhas gerais | confiança: alta
 - v38-§2-07 | vocabulário | FR: «je ne sois moi-même réprouvé[^2]. ”» | PT: «eu mesmo seja reprovado[^2].”» | o «ne» expletivo não se traduz; «réprouvé» → «reprovado» | precedente: nenhum | confiança: média
 - v38-§2-08 | nome próprio | FR: «saint François de Sales, cet homme dont les vertus feront l’admiration» | PT: «São Francisco de Sales, esse homem cujas virtudes farão a admiração» | «saint François de Sales» → «São Francisco de Sales» | precedente: portugues/ (grep: «São Francisco de Sales» 8 ocorrências) | confiança: alta
 - v38-§2-09 | vocabulário | FR: «je tremble qu’il ne puisse pas me donner son éternité bienheureuse» | PT: «tremo de que ele não possa me dar a sua eternidade bem-aventurada» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
@@ -4812,12 +4812,12 @@ Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « �
 - v38-§3-01 | vocabulário | FR: «quand même cela serait vrai, que vous n’auriez pas ces vices grossiers» | PT: «ainda que isso fosse verdade, que não tivésseis esses vícios grosseiros» | «quand même» → «ainda que»; subjuntivo imperfeito | precedente: Escolhas gerais | confiança: alta
 - v38-§3-02 | vocabulário | FR: «du nombre de ces avares qui ne perdent point d’occasion pour ramasser du bien» | PT: «do número desses avarentos que não perdem ocasião de juntar bens» | «avare» → «avarento»; «du bien» → «bens» | precedente: nenhum | confiança: média
 - v38-§3-03 | vocabulário | FR: «qui ne se font point de scrupule de travailler le saint jour du dimanche» | PT: «que não têm escrúpulo de trabalhar no santo dia de domingo» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
-- v38-§3-04 | vocabulário | FR: «un ivrogne, qui, par le vin, devient moins raisonnable qu’une bête brute» | PT: «um beberrão, que, pelo vinho, se torna menos racional do que um bruto» | «ivrogne» → «beberrão»; «bête brute» → «bruto» | precedente: nenhum | confiança: média
+- v38-§3-04 | vocabulário | FR: «un ivrogne, qui, par le vin, devient moins raisonnable qu’une bête brute» | PT: «beberrões, que, pelo vinho, se tornam menos racionais do que um bruto» | «ivrogne» → «beberrão»; «bête brute» → «bruto» | precedente: nenhum | confiança: média
 - v38-§3-05 | vocabulário | FR: «de ces vieux sales, infâmes impudiques, qui se traînent et se roulent dans la fange et les joies de ces sales voluptés» | PT: «desses velhos sujos, infames impudicos, que se arrastam e se rolam na lama e nas alegrias dessas sujas volúpias» | «impudique» → «impudico»; «fange» → «lama» | precedente: v37 (impudico, v36) | confiança: alta
 - v38-§3-06 | pontuação | FR: «vous savez aussi (bien) que moi, que pour aller au ciel, il faut nécessairement bien faire deux choses» | PT: «sabeis tão (bem) quanto eu que, para ir ao céu, é necessário fazer bem duas coisas» | parêntese de 1883: «(bien)» → «(bem)»; a vírgula antes de «que» integrante sai | precedente: INSTRUCOES 6.4 (Saem) | confiança: média
 - v38-§3-07 | vocabulário | FR: «manquer (à l’autre,) ce n’est rien faire» | PT: «faltar (à outra,) não é fazer nada» | parêntese de 1883: «(à l’autre,)» → «(à outra,)»; a vírgula dentro do parêntese fica como no francês | precedente: nenhum | confiança: média
 - v38-§3-08 | vocabulário | FR: «si vous médisez contre lui ; si vous le jugez témérairement» | PT: «se falais mal dele; se o julgais temerariamente» | «médire contre» → «falar mal de» | precedente: nenhum | confiança: média
-- v38-§3-09 | vocabulário | FR: «si vous laissez traîner les sentiments de votre cœur dans les sales pensées» | PT: «se deixais correr os sentimentos do vosso coração para os maus pensamentos» | «sales pensées» → «maus pensamentos» | precedente: nenhum | confiança: média
+- v38-§3-09 | vocabulário | FR: «si vous laissez traîner les sentiments de votre cœur dans les sales pensées» | PT: «se deixais arrastar os sentimentos do vosso coração nos pensamentos sujos» | «sales pensées» → «maus pensamentos» | precedente: nenhum | confiança: média
 - v38-§3-10 | vocabulário | FR: «parce qu’un seul péché détruit tout le mérite» | PT: «porque um só pecado destrói todo o mérito» | «seul» antes do nome → «só» | precedente: lição do ciclo (seul → só) | confiança: média
 - v38-§3-11 | vocabulário | FR: «vous ne laisserez pas d’être damnés[^3]» | PT: «não deixareis de ser condenados[^3]» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
 - v38-§3-12 | parêntese | FR: «(bien)» | PT: «(bem)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
@@ -4851,7 +4851,7 @@ Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « �
 #### §6
 
 - v38-§6-01 | vocabulário | FR: «Les avez-vous faites uniquement pour Dieu, (de sorte) que le monde» | PT: «Fizestes essas obras unicamente para Deus, (de modo) que o mundo» | parêntese de 1883: «(de sorte)» → «(de modo)»; «Les avez-vous faites» → «Fizestes essas obras» (evita o pronome enclítico «fizestes-as») | precedente: nenhum | confiança: baixa
-- v38-§6-02 | vocabulário | FR: «que jamais vous n’ayez été fâchés de les avoir faites» | PT: «que nunca tenhais ficado contrariados por as ter feito» | «fâché» → «contrariado» | precedente: lição do ciclo (fâché → contrariado) | confiança: média
+- v38-§6-02 | vocabulário | FR: «que jamais vous n’ayez été fâchés de les avoir faites» | PT: «que nunca tenhais ficado pesarosos por as ter feito» | «fâché» → «contrariado» | precedente: lição do ciclo (fâché → contrariado) | confiança: média
 - v38-§6-03 | como a edição dá | FR: «Vous êtes-vous jamais applaudis en vous-mêmes du bien que vous avez fait, rendu au prochain ? parce que, si tout cela» | PT: «Aplaudistes-vos alguma vez no íntimo pelo bem que fizestes, prestado ao próximo? porque, se tudo isso» | a minúscula depois da interrogação é da edição; mantida | precedente: como a edição dá (INSTRUCOES 6.6) | confiança: média
 - v38-§6-04 | vocabulário | FR: «Savez-vous, M.F., le parti que vous avez à prendre ?» | PT: «Sabeis, meus irmãos, o partido que tendes a tomar?» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
 - v38-§6-05 | vocabulário | FR: «– Mais, me direz-vous, peut-être, je n’ai fait que du mal» | PT: «– Mas, direis, talvez, não fiz senão mal» | «me direz-vous» → «direis» (o «me» não passa) | precedente: v37 | confiança: alta
@@ -4877,7 +4877,7 @@ Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « �
 - v38-§7-11 | vocabulário | FR: «les corruptions auxquelles elle se livre finissent par ne plus la faire regarder que comme une fille de mauvaise vie» | PT: «as corrupções a que se entrega acabam por só a fazer olhar como uma mulher de má vida» | «fille de mauvaise vie» → «mulher de má vida» | precedente: nenhum | confiança: média
 - v38-§7-12 | erro da edição | FR: «Elle finit pour être fuie et méprisée par tous les gens de bien» | PT: «Acaba por ser evitada e desprezada por todas as pessoas de bem» | «finit pour» por «finit par»; lido «finit par» | precedente: INSTRUCOES 6.7 | confiança: média
 - v38-§7-13 | vocabulário | FR: «si vous avez été aussi loin, il n’en est guère qui l’ait passée» | PT: «se fostes tão longe, quase não há quem a tenha ultrapassado» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
-- v38-§7-14 | interjeição | FR: «Hélas ! M.F., quel fruit d’orgueil n’a pas porté cette tête embellie» | PT: «Ai! meus irmãos, que fruto de orgulho não deu essa cabeça enfeitada» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: Escolhas gerais | confiança: alta
+- v38-§7-14 | interjeição | FR: «Hélas ! M.F., quel fruit d’orgueil n’a pas porté cette tête embellie» | PT: «Ai, meus irmãos, que fruto de orgulho não deu essa cabeça enfeitada» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: Escolhas gerais | confiança: alta
 - v38-§7-15 | vocabulário | FR: «quelque misérables que nous soyons, nous (pouvons) changer notre arbre» | PT: «por mais miseráveis que sejamos, (podemos) mudar a nossa árvore» | parêntese de 1883: «(pouvons)» → «(podemos)» | precedente: nenhum | confiança: média
 - v38-§7-16 | vocabulário | FR: «De mauvais chrétien, nous pouvons devenir bon» | PT: «De mau cristão, podemos tornar-nos bom» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
 - v38-§7-17 | parêntese | FR: «(pouvons)» | PT: «(podemos)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
@@ -4896,7 +4896,7 @@ Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « �
 - v38-§8-10 | vocabulário | FR: «et que moi, je ne sois cette brebis perdue» | PT: «e de que eu seja essa ovelha perdida» | «ne» expletivo não se traduz | precedente: nenhum | confiança: média
 - v38-§8-11 | vocabulário | FR: «oui, je me lèverai et j’irai le trouver ! ”» | PT: «sim, levantar-me-ei e irei encontrá-lo!”» | futuro com ênclise («levantar-me-ei» é mesóclise, como no uso do projeto) | precedente: nenhum | confiança: média
 - v38-§8-12 | vocabulário | FR: «elle se lève, foule aux pieds toutes ses plumes et toutes ses vanités» | PT: «levanta-se, calca aos pés todas as suas plumas e todas as suas vaidades» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
-- v38-§8-13 | vocabulário | FR: «s’écrie un Père de l’Église, que faites-vous, et qu’êtes-vous devenue ?» | PT: «exclama um Padre da Igreja, que fazeis, e que vos tornastes?» | «Père de l’Église» → «Padre da Igreja» | precedente: portugues/ (grep: «Padre da Igreja» 1) | confiança: média
+- v38-§8-13 | tratamento | FR: «s’écrie un Père de l’Église, que faites-vous, et qu’êtes-vous devenue ?» | PT: «exclama um Padre da Igreja, que fazes, e em que te tornaste?» | o Padre da Igreja fala a UMA só pessoa, Madalena: «tu» (seção 6.2; R-L3-01); «Père de l’Église» → «Padre da Igreja» | precedente: seção 6.2; portugues/ (grep: «Padre da Igreja» 1) | confiança: média
 - v38-§8-14 | vocabulário | FR: «mais (Madeleine) pénitente, et une amante fidèle du Sauveur» | PT: «mas (Madalena) penitente, e uma amante fiel do Salvador» | parêntese de 1883: «(Madeleine)» → «(Madalena)» | precedente: nenhum | confiança: média
 - v38-§8-15 | parêntese | FR: «(dans)» | PT: «(nesse)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
 - v38-§8-16 | parêntese | FR: «(reconnut)» | PT: «(reconheceu)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
@@ -4913,7 +4913,7 @@ Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « �
 - v38-§9-04 | vocabulário | FR: «Chacun de ceux qui furent témoins de ce coup de générosité la tourne en ridicule» | PT: «Cada um dos que foram testemunhas desse golpe de generosidade a põe em ridículo» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
 - v38-§9-05 | vocabulário | FR: «sinon Jésus-Christ lui-même, qui connaît bien que c’est sa grâce qui a tout fait en elle» | PT: «exceto o próprio Jesus Cristo, que bem sabe que é a sua graça que fez tudo nela» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
 - v38-§9-06 | vocabulário | FR: «Il en est si touché qu’il ne lui parle nullement de ses péchés» | PT: «Ele fica tão tocado que não lhe fala absolutamente dos seus pecados» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
-- v38-§9-07 | vocabulário | FR: «Allez, lui dit tendrement le Sauveur, vos péchés vous sont pardonnés, ne pleurez plus.» | PT: «Ide, lhe diz ternamente o Salvador, os vossos pecados vos são perdoados, não choreis mais.» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
+- v38-§9-07 | tratamento | FR: «Allez, lui dit tendrement le Sauveur, vos péchés vous sont pardonnés, ne pleurez plus.» | PT: «Vai, lhe diz ternamente o Salvador, os teus pecados te são perdoados, não chores mais.» | Jesus a Madalena, uma só pessoa dentro do relato: «tu» (seção 6.2; R-L3-01); como em v33 §8 | precedente: seção 6.2; v33 §8 | confiança: alta
 
 #### §10
 
@@ -4928,11 +4928,11 @@ Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « �
 
 #### §11
 
-- v38-§11-01 | interjeição | FR: «Eh bien ! M.F., ne conviendrez-vous pas avec moi» | PT: «Pois bem! meus irmãos, não convireis comigo» | «Eh bien» → «Pois bem!» | precedente: Escolhas gerais | confiança: alta
+- v38-§11-01 | interjeição | FR: «Eh bien ! M.F., ne conviendrez-vous pas avec moi» | PT: «Pois bem, meus irmãos, não convireis comigo» | «Eh bien» → «Pois bem!» | precedente: Escolhas gerais | confiança: alta
 - v38-§11-02 | vocabulário | FR: «avec la grâce de Dieu peut en porter de très bons» | PT: «com a graça de Deus pode dar frutos muito bons» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
 - v38-§11-03 | vocabulário | FR: «qui vous êtes roulés et livrés à bien des péchés» | PT: «que vos rolastes e entregastes a muitos pecados» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
-- v38-§11-04 | interjeição | FR: «hélas ! M.F., donc pleurez !» | PT: «ai! meus irmãos, então chorai!» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: Escolhas gerais | confiança: alta
-- v38-§11-05 | interjeição | FR: «Hélas ! mon Dieu ! que nous en verrons» | PT: «Ai! meu Deus! quantos veremos» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
+- v38-§11-04 | interjeição | FR: «hélas ! M.F., donc pleurez !» | PT: «ai, meus irmãos, então chorai!» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: Escolhas gerais | confiança: alta
+- v38-§11-05 | interjeição | FR: «Hélas ! mon Dieu ! que nous en verrons» | PT: «Ai, meu Deus! quantos veremos» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
 - v38-§11-06 | interjeição | FR: «Eh ! M.F., si vous avez, comme Madeleine, porté du mauvais fruit» | PT: «Eh! meus irmãos, se déstes, como Madalena, mau fruto» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
 - v38-§11-07 | vocabulário | FR: «le récit de la parabole de l’Enfant prodigue[^13]» | PT: «o relato da parábola do Filho pródigo[^13]» | a inicial maiúscula «Enfant/Filho» como no francês | precedente: nenhum | confiança: média
 - v38-§11-08 | vocabulário | FR: «vous ne manquerez pas de vous dire en vous-même : C’est moi-même que Jésus-Christ cherche» | PT: «não deixareis de vos dizer no íntimo: É a mim mesmo que Jesus Cristo procura» | «en vous-même» (singular na edição) → «no íntimo»; sem artefato de número | precedente: nenhum | confiança: média
@@ -4982,15 +4982,15 @@ Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « �
 #### §15
 
 - v38-§15-01 | vocabulário | FR: «2° Nous disons qu’il y a une sorte d’aumône que tout le monde peut faire.» | PT: «2º Dizemos que há uma espécie de esmola que todo o mundo pode fazer.» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
-- v38-§15-02 | interjeição | FR: «eh bien ! nous donnons peu» | PT: «pois bem! damos pouco» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
-- v38-§15-03 | interjeição | FR: «Celui qui ne peut pas fournir au besoin des malades, eh bien ! il peut les visiter» | PT: «Aquele que não pode prover à necessidade dos doentes, pois bem! pode visitá-los» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
+- v38-§15-02 | interjeição | FR: «eh bien ! nous donnons peu» | PT: «pois bem, damos pouco» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
+- v38-§15-03 | interjeição | FR: «Celui qui ne peut pas fournir au besoin des malades, eh bien ! il peut les visiter» | PT: «Aquele que não pode prover à necessidade dos doentes, pois bem, pode visitá-los» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
 - v38-§15-04 | vocabulário | FR: «un verre d’eau ne serait pas sans récompense[^16]. ”» | PT: «um copo de água não ficaria sem recompensa[^16].”» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
 
 #### §16
 
 - v38-§16-01 | vocabulário | FR: «3° Je dis que, quelque grandes que soient nos occupations» | PT: «3º Digo que, por maiores que sejam as nossas ocupações» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
 - v38-§16-02 | vocabulário | FR: «sans même nous déranger de nos occupations» | PT: «sem sequer nos desviarmos das nossas ocupações» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
-- v38-§16-03 | interjeição | FR: «Hélas ! que de biens sans récompense, qui nous aideraient tant» | PT: «Ai! quantos bens sem recompensa, que tanto nos ajudariam» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
+- v38-§16-03 | interjeição | FR: «Hélas ! que de biens sans récompense, qui nous aideraient tant» | PT: «Ai, quantos bens sem recompensa, que tanto nos ajudariam» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
 
 #### §17
 
@@ -5008,7 +5008,7 @@ Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « �
 #### §18
 
 - v38-§18-01 | vocabulário | FR: «Un laboureur ou un ouvrier qui supportent la mauvaise humeur de ceux qui les occupent» | PT: «Um lavrador ou um operário que suportam o mau humor dos que os empregam» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
-- v38-§18-02 | vocabulário | FR: «dans la seule vue de plaire à Dieu et sauver leurs âmes» | PT: «com a só intenção de agradar a Deus e salvar as suas almas» | «seule» antes do nome → «só» | precedente: nenhum | confiança: média
+- v38-§18-02 | vocabulário | FR: «dans la seule vue de plaire à Dieu et sauver leurs âmes» | PT: «com a única intenção de agradar a Deus e salvar as suas almas» | «seule» antes do nome → «só» | precedente: nenhum | confiança: média
 - v38-§18-03 | vocabulário | FR: «Ah ! M.F., que d’occasions de mérite nous laissons échapper» | PT: «Ah! meus irmãos, quantas ocasiões de mérito deixamos escapar» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
 - v38-§18-04 | vocabulário | FR: «Ayez pitié de moi ! venez à mon secours ; mon Dieu, je ne veux rien faire que ce qui peut vous plaire.» | PT: «Tende piedade de mim! vinde em meu socorro; meu Deus, não quero fazer nada senão o que pode vos agradar.» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
 - v38-§18-05 | vocabulário | FR: «Vous conviendrez avec moi que toutes ces prières ne vous dérangeront en rien dans vos travaux» | PT: «Convireis comigo que todas essas orações não vos atrapalharão em nada nos vossos trabalhos» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
@@ -5045,7 +5045,7 @@ Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « �
 - v38-§21-06 | vocabulário | FR: «que presque tous (les habitants) se faisaient chrétiens» | PT: «que quase todos (os habitantes) se faziam cristãos» | parêntese de 1883: «(les habitants)» → «(os habitantes)» | precedente: v27, v28 (habitante) | confiança: alta
 - v38-§21-07 | vocabulário | FR: «où on lui fit (subir) tout ce que la rage des tyrans put inventer» | PT: «onde lhe fizeram (sofrer) tudo o que a raiva dos tiranos pôde inventar» | parêntese de 1883: «(subir)» → «(sofrer)» | precedente: nenhum | confiança: média
 - v38-§21-08 | vocabulário | FR: «en faisant rouler sur lui de gros quartiers de pierre» | PT: «fazendo rolar sobre ele grandes blocos de pedra» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
-- v38-§21-09 | vocabulário | FR: «lui dit finement que ses pensées avaient bien changé» | PT: «disse-lhe finamente que os seus pensamentos tinham mudado bastante» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
+- v38-§21-09 | vocabulário | FR: «lui dit finement que ses pensées avaient bien changé» | PT: «disse-lhe com astúcia que os seus pensamentos tinham mudado bastante» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
 - v38-§21-10 | vocabulário | FR: «une grêle de coups de fouets, armés de pointes de fer» | PT: «uma saraivada de chicotadas, armadas de pontas de ferro» | «coups de fouets… armés» → «chicotadas… armadas» (concordância com o feminino) | precedente: nenhum | confiança: média
 - v38-§21-11 | vocabulário | FR: «qui avait plus de cent et six ans» | PT: «que tinha mais de cento e seis anos» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
 - v38-§21-12 | vocabulário | FR: «le fit étendre sur un chevalet» | PT: «mandou estendê-lo num cavalete» | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
@@ -5144,6 +5144,24 @@ Varri o rascunho atrás de pronome átono enclítico a verbo finito, olhando as 
 - v38-var-32 | sintaxe | PT: «Dizei-me» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 
 
+#### Revisão 1: linhas novas (R-v38-01, R-v38-02, R-v38-03, R-v38-04, R-v38-05)
+
+- v38-rev-01 | tratamento | FR: «que faites-vous, et qu’êtes-vous devenue» | PT: «Madalena, exclama um Padre da Igreja, que fazes, e em que te tornaste?» | §8 (R-v38-01): o Padre da Igreja fala a UMA só pessoa, Madalena: «tu» (seção 6.2, R-L3-01); «devenir» → «tornar-se em». | precedente: seção 6.2; v33 §8 | confiança: média
+- v38-rev-02 | tratamento | FR: «Allez, lui dit tendrement le Sauveur, vos péchés vous sont pardonnés» | PT: «“Vai, lhe diz ternamente o Salvador, os teus pecados te são perdoados, não chores mais.”» | §9 (R-v38-01): Jesus a Madalena, uma só pessoa dentro do relato: «tu» (seção 6.2, R-L3-01); como em v33 §8. | precedente: seção 6.2; v33 §8 | confiança: alta
+- v38-rev-03 | vocabulário | FR: «dans la seule vue» | PT: «com a única intenção de agradar a Deus e salvar» | §18 (R-v38-02): «dans la seule vue de» → «com a única intenção de» (v22). | precedente: v22 | confiança: alta
+- v38-rev-04 | vocabulário | PT: «com a única intenção de agradar ao bom Deus» | §20 (R-v38-02): «dans la seule vue de» → «com a única intenção de» (v22). | precedente: v22 | confiança: alta
+- v38-rev-05 | sentido | FR: «fâchés de les avoir faites» | PT: «nunca tenhais ficado pesarosos por as ter feito» | §6 (R-v38-03): «fâché de» é arrependimento: «pesaroso» (lição 9 do ciclo 3; v16, v21, v22). | precedente: v16, v21, v22 | confiança: alta
+- v38-rev-06 | sentido | FR: «finement» | PT: «disse-lhe com astúcia que os seus pensamentos» | §21 (R-v38-03): «finement» é com astúcia. | precedente: nenhum | confiança: alta
+- v38-rev-07 | sentido | FR: «nous y prendre» | PT: «se quiséssemos proceder bem,» | §13 (R-v38-03): «s’y prendre» é proceder; «arranjar-se» é enfeitar-se, no mesmo parágrafo. | precedente: nenhum | confiança: alta
+- v38-rev-08 | sentido | FR: «laissez traîner les sentiments de votre cœur dans les sales pensées» | PT: «se deixais arrastar os sentimentos do vosso coração nos pensamentos sujos de impureza» | §3 (R-v38-03): «laisser traîner… dans les sales pensées» → «deixar arrastar… nos pensamentos sujos» («sujas volúpias» no mesmo parágrafo). | precedente: nenhum | confiança: alta
+- v38-rev-09 | gramática | FR: «auriez pu» | PT: «como o teríeis podido, eu nunca vos teria» | §4 (R-v38-04): «comme vous auriez pu» → «como o teríeis podido». | precedente: nenhum | confiança: alta
+- v38-rev-10 | gramática | FR: «ne feriez-vous pas» | PT: «Por que não faríeis como Madalena, já que sentis a vossa consciência» | §11 (R-v38-04): «ne feriez-vous pas» → condicional, «faríeis». | precedente: nenhum | confiança: alta
+- v38-rev-11 | gramática | PT: «ainda que não fôsseis beberrões, que, pelo vinho, se tornam menos racionais do que um bruto;» | §3 (R-v38-05): plural do auditório (seção 6.2); concordância dos verbos seguintes. | precedente: nenhum | confiança: alta
+- v38-rev-12 | gramática | FR: «je vais vous l’apprendre» | PT: «e vou ensinar-vos.» | §6 (R-v38-05): «je vais vous l’apprendre» → «vou ensinar-vos». | precedente: nenhum | confiança: alta
+- v38-rev-13 | gramática | FR: «ne feriez-vous pas comme Madeleine» | PT: «não faríeis como Madalena, que, não contente» | §11 (R-v38-04): «ne feriez-vous pas» → condicional, «faríeis» (segunda ocorrência no §11). | precedente: nenhum | confiança: alta
+- v38-rev-14 | interjeição | FR: «Hélas !» | PT: «Ai, e» | «Ai!» → «Ai,» juntado à frase seguinte, como nos sermões aprovados (seção 6.3); 11 ocorrências no sermão, a palavra seguinte em minúscula salvo nome próprio | precedente: seção 6.3 (259 «Ai,» nos aprovados, segundo a revisão) | confiança: alta
+- v38-rev-15 | interjeição | FR: «Eh bien !» | PT: «pois bem, agora,» | «pois bem!» → «pois bem,» juntado à frase seguinte, como nos sermões aprovados (seção 6.3); 6 ocorrências no sermão, a palavra seguinte em minúscula salvo nome próprio | precedente: seção 6.3 (259 «Ai,» nos aprovados, segundo a revisão) | confiança: alta
+
 ### C. Segunda leitura
 
 Reli os 22 parágrafos e as notas ao lado do francês, frase por frase, depois de escrito o rascunho. Não houve correção na segunda leitura além das feitas durante a redação (listadas no log). Mudanças feitas na segunda leitura (cada «antes» é o texto do rascunho antes da mudança, e consta da especificação):
@@ -5173,6 +5191,8 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 
 **v38 — 7º domingo depois de Pentecostes, sobre a necessidade de fazer boas obras (tomo 2, ordem 16).** Tradução do francês, com epígrafe de Mateus 7,19 (latim idêntico), em 22 parágrafos e 20 notas de 1893. Escolhas: tratamento sempre em «vós»; «malheureux» (vocativo plural) → «infelizes»; «bon Dieu» → «bom Deus»; «bonheur» → «felicidade»; os nomes de santos com maiúscula (São Dionísio, Santa Madalena); as notas bíblicas com as abreviaturas brasileiras e o título de obra no original.
 
+**Revisão 1.** Tratamento: «tu» nas falas do Padre da Igreja a Madalena (§8) e de Jesus a Madalena (§9). Fórmulas: «Ai,» e «Pois bem,», «com a única intenção». Sentido: «pesarosos», «com astúcia», «proceder bem», «pensamentos sujos». Tempo verbal: «teríeis podido», «faríeis».
+
 ### G. Perguntas ao revisor
 
 - v38-G-01 | §1: «réjouir son maître» (a árvore do Salmo) → «alegrar o seu dono». Alternativas: «o seu senhor». Confirma?
@@ -5191,6 +5211,37 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 605 # fail 0 
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
 - Lote v29 a v38: este sermão está entregue; os seguintes seguem sem interrupção.
+
+### Resposta à revisão 1 (v38)
+
+Li a revisão 1 do lote (veredito DEVOLVIDO) e as seções 6.2, 6.3 e 6.4 atualizadas. Respondo item a item; os antes → depois são literais do rascunho anterior e constam da especificação como mudanças.
+
+- R-v38-01 | APLICADO. §8: «Madalena, exclama um Padre da Igreja, que fazeis, e que vos tornastes?» → «Madalena, exclama um Padre da Igreja, que fazes, e em que te tornaste?»; §9: «“Ide, lhe diz ternamente o Salvador, os vossos pecados vos são perdoados, não choreis mais.”» → «“Vai, lhe diz ternamente o Salvador, os teus pecados te são perdoados, não chores mais.”».
+- R-v38-02 | APLICADO. «Ai!» → «Ai,» e «Pois bem!» → «Pois bem,», «com a só intenção» → «com a única intenção»: §18: «com a só intenção de agradar a Deus e salvar» → «com a única intenção de agradar a Deus e salvar»; §20: «com a só intenção de agradar ao bom Deus» → «com a única intenção de agradar ao bom Deus»; §1 (1): «Ai! e» → «Ai, e»; §2 (2): «Ai! temo» → «Ai, temo»; «Ai! exclama» → «Ai, exclama»; §6 (1): «pois bem! agora,» → «pois bem, agora,»; §7 (3): «Ai! meus» → «Ai, meus»; «ai! quantos» → «ai, quantos»; «Pois bem! meus» → «Pois bem, meus»; §11 (3): «Pois bem! meus» → «Pois bem, meus»; «ai! meus» → «ai, meus»; «Ai! meu» → «Ai, meu»; §14 (1): «Pois bem! meus» → «Pois bem, meus»; §15 (2): «pois bem! damos» → «pois bem, damos»; «pois bem! pode» → «pois bem, pode»; §16 (1): «Ai! quantos» → «Ai, quantos»; §19 (1): «Ai! de» → «Ai, de»; §20 (1): «Ai! meus» → «Ai, meus»; §21 (1): «Ai! quantos» → «Ai, quantos».
+- R-v38-03 | APLICADO. §6: «nunca tenhais ficado contrariados por as ter feito» → «nunca tenhais ficado pesarosos por as ter feito»; §21: «disse-lhe finamente que os seus pensamentos» → «disse-lhe com astúcia que os seus pensamentos»; §13: «se quiséssemos bem nos arranjar,» → «se quiséssemos proceder bem,»; §3: «se deixais correr os sentimentos do vosso coração para os maus pensamentos de impureza» → «se deixais arrastar os sentimentos do vosso coração nos pensamentos sujos de impureza».
+- R-v38-04 | APLICADO. §4: «como o poderíeis, eu nunca vos teria» → «como o teríeis podido, eu nunca vos teria»; §11: «Por que não fazeis como Madalena, já que sentis a vossa consciência» → «Por que não faríeis como Madalena, já que sentis a vossa consciência»; §11: «não fazeis como Madalena, que, não contente» → «não faríeis como Madalena, que, não contente».
+- R-v38-05 | APLICADO. §3: «ainda que não fôsseis um beberrão, que, pelo vinho, se torna menos racional do que um bruto;» → «ainda que não fôsseis beberrões, que, pelo vinho, se tornam menos racionais do que um bruto;»; §6: «e vou ensiná-lo.» → «e vou ensinar-vos.».
+
+- R-L3-01 | APLICADO. A fala do Padre da Igreja a Madalena (§8) e a de Jesus a Madalena (§9) passaram a «tu»; as linhas v38-§8-13 e v38-§9-07, que as registravam como «tradução direta», foram corrigidas no lugar (texto antigo abaixo). Reli as outras falas: o juiz aos réprobos e aos eleitos (§4), a fala do Senhor a vários (§11) e as orações a Deus (§19) ficam em «vós».
+- R-L3-02 | APLICADO. «Ai!» → «Ai,» e «Pois bem!» → «Pois bem,» (conferidos com as listas do revisor), «com a só intenção» → «com a única intenção» (§18, §20).
+- R-L3-03 | APLICADO. Varredura do francês: as perguntas negativas deste sermão terminam em «?» ou são exclamativas de quantidade; nenhum caso fechado com ponto a corrigir.
+- R-L3-04 | APLICADO. Especificação, log (linhas v38-rev-NN novas, duas linhas antigas corrigidas no lugar e as citações do português acompanhando as correções) e F atualizados.
+
+Respostas às perguntas G: G-01 a G-08 aprovadas, e em G-02 «São Dionísio».
+
+Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « », para o verificador não tomá-las por citação):
+
+- (antigo) v38-§8-13 | vocabulário | FR: ‹s’écrie un Père de l’Église, que faites-vous, et qu’êtes-vous devenue ?› | PT: ‹exclama um Padre da Igreja, que fazes, e em que te tornaste?› | ‹Père de l’Église› → ‹Padre da Igreja› | precedente: portugues/ (grep: ‹Padre da Igreja› 1) | confiança: média
+- (antigo) v38-§9-07 | vocabulário | FR: ‹Allez, lui dit tendrement le Sauveur, vos péchés vous sont pardonnés, ne pleurez plus.› | PT: ‹Ide, lhe diz ternamente o Salvador, os vossos pecados vos são perdoados, não choreis mais.› | tradução direta, na ordem e com o sentido do francês; sem escolha especial | precedente: nenhum | confiança: média
+
+#### H (revisão 1)
+
+- `verificar-espec v38`: «especificação com 0 problema(s)» (30 dúvidas, 30 mudanças, 5 exames).
+- `medir-rascunho v38`: 22 parágrafos; erros 0; avisos 5; os avisos novos de contagem de frases estão examinados na especificação.
+- `verificar-diario v38`: diário com 0 citação(ões) que não estão nos textos.
+- Testes: `node --test "ferramentas/testes/*.test.mjs"` → pass 605 fail 0.
+- Escrevi só dentro de `dados/homilias/vianney/oficina/` (rascunho, especificação e este diário).
+- Entregue para revisão.
 
 ## Fecho do lote v29 a v38 (tarefa 2-12)
 
