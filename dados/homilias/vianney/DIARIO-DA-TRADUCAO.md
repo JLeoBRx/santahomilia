@@ -3876,3 +3876,78 @@ e a segunda, os remédios.
 - **Avisos.** Um de frases (§5), pelos dois «Ai,» juntados à frase
   seguinte; um de palavra francesa na nota 13, pelo título em francês.
   Nenhuma frase omitida.
+
+## v58 — Décimo nono domingo depois de Pentecostes, «Sobre a Impureza»
+
+Tarefa 2-14, 22/12/2026. Conferência: `revisao-traducao/v58.json`. Do lote
+de dez (v49 a v58) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo
+tradutor (`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo
+revisor e revisão em `oficina/revisaoopus.md`. Cerca de 8.300 palavras em 28
+parágrafos e 20 notas, todas de 1893. Fecha o lote. O §1 parte da sentença
+contra o convidado sem a veste nupcial; o sermão mostra o horror do pecado
+de impureza e os sacrilégios a que leva, as maneiras de cometê-lo e os
+remédios (a Virgem e São José, §25; Susana e São Martiniano, §26).
+
+- **Cabeçalho e epígrafe.** Duas linhas: «DÉCIMO NONO DOMINGO DEPOIS DE
+  PENTECOSTES» e «Sobre a Impureza», com a maiúscula da edição. O latim em
+  duas linhas, letra por letra, com o espaço antes dos dois pontos da
+  edição; a tradução também em duas linhas, «Atai-lhe os pés e as mãos, e
+  lançai-o nas trevas exteriores, e ali haverá choro e ranger de dentes.»;
+  a referência → «(Mt 22,13)».
+- **Tratamento.** «Vós» ao auditório e nas orações a Deus e à Virgem; o
+  predicado singular que só concorda com o «vous» vai para o plural, «vós
+  vos fazeis voluntariamente escravos de Satanás» (§16, R-v58-09). O
+  «Meu amigo» do §17 fica sem trecho em «tu», porque nenhuma forma de 2ª
+  pessoa o segue no parágrafo (G-01). «Tu» onde o francês o tem (a voz do
+  céu a São Martiniano, Deus ao profeta, Jezabel) e, dentro do relato, do
+  santo à mulher que o tenta, «como tu o desejas» (§26; R-v58-22, G-02),
+  como Pafnúcio a Tais no v52.
+- **Parênteses de 1883.** Os três, cada um em volta da palavra portuguesa
+  correspondente.
+- **O que ficou como a edição dá.** O «I. –», «II. –» e «IV. –», e o «III.
+  -» com hífen (§17); «Isaías» no corpo do texto, embora a nota 9 diga que
+  a passagem é de Jó, e a nota se traduz (G-03); os títulos dos livros que
+  o sermão recomenda para leitura, traduzidos no corpo (G-05); a nota 2,
+  «Pr 9,10.», embora o versículo seja do Eclesiástico, 9,10; o latim da
+  nota 9 com «citharum» e «descundunt»; as notas só de nome e data em
+  francês, com a grafia de cada uma («RIBADÉNÉRIA, au 31 juillet.»); o
+  título «Vie des Pères du désert» na nota 19.
+- **Erros da edição lidos pelo sentido.** O espaço antes da vírgula em «1°
+  ,» (§8); a vírgula antes de «Je» lida como ponto (§20: «no fogo. Não
+  sei»); «IL nous faut» (§23); «sans tâche» e «Marié» (§25): «uma mãe pura
+  e sem mácula»; o ponto e vírgula que separa «desconhecida» da mãe, «uma
+  mãe pobre, desconhecida no mundo» (§25, R-v58-19, G-04), e o de «Vede a
+  casta Susana, que preferiu» (§26, R-v58-20); a aspa de fechamento solta
+  depois de «Deus[^20]!» (§28), que não entra.
+- **Vocabulário.** «faire faire» com «sacrilèges» e «confessions» → «que
+  faça cometer tantos sacrilégios» (§6), «o que pode levar a confissões
+  sacrílegas» (§8), «faz cometer!» (§12), «uma amizade carnal que os
+  provoca» (§14) (R-v58-01, -02, -03, -06); «il n’y aura sorte de» → «não
+  haverá impureza que» (§12); «le voici» → «ei-lo, meus irmãos:» (§18);
+  «dans le vin» → «se não estivesse embriagado» (§18); «ne… que trop» →
+  «vós o sabeis bem demais, infelizmente,» (§19); «Eustochie» →
+  «Eustóquia» (G-06); «2e» → «Hom. 2ª» (G-07); «personne du sexe» →
+  «pessoa do sexo feminino»; «père nourricier» → «pai nutrício».
+- **Notas.** As vinte de 1893, com as referências bíblicas no padrão
+  brasileiro e o latim das notas 2, 8, 9 e 12 letra por letra, sem o
+  espaço francês antes do sinal; a nota 7 traduzida, com o título do
+  sermão do Padre Lejeune também traduzido, como no v46 e no v48 («t. II,
+  Sermão LIV, Da luxúria»); a observação do editor da nota 9 traduzida. As
+  referências não foram conferidas contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; vinte e três correções do revisor, todas na conferência (23
+  mudanças, 23 dúvidas): as acima; sem o «se» indeterminado e com o «on»
+  na primeira do plural, «iludimo-nos, cremos não fazer mal, ao passo que
+  pecamos» (§14), «Tornamo-nos ainda culpados» e «quando alguém se levanta
+  de noite» (§15), «ameaçavam-na com a excomunhão» (§19), «podemos
+  tornar-nos culpados dele» (§20); «sem as pôr à prova» (§19); «nos são de
+  grande socorro, nos esforços», «redobrar os cuidados» e «se lhe tinha
+  tornado tão temível» (§24); «não se devia deixá-las fazer uma viagem
+  inútil» (§26); «todo ensanguentado» (§27). Uma correção do revisor, que
+  voltava ao francês o título do sermão do Padre Lejeune (R-v58-24), foi
+  retirada antes do fechamento.
+- **Avisos.** Dois de frases (§14, §19), pelos «Ai,» juntados à frase
+  seguinte; um de razão de palavras (§8); quatro de palavra francesa (notas
+  2, 12, 13 e 19), pelo latim e pelo título em francês. Nenhuma frase
+  omitida.
