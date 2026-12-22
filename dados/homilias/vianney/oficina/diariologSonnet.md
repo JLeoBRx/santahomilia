@@ -1282,3 +1282,345 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/` (par FR/PT conferido com 
 - Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 605 # fail 0 
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
 - Lote v29 a v38: este sermão está entregue; os seguintes seguem sem interrupção.
+
+## v30 — Sobre a santa Missa (2º domingo depois de Pentecostes) (ciclo 3)
+
+### A. Ficha
+
+- Sermão v30, tomo 2, ordem 8 no tomo; tarefa 2-12 (o registro é feito pelo revisor, não por mim).
+- Rascunho: `oficina/rascunhos/v30.txt`. Especificação: `oficina/especificacoes/v30.json`.
+- Tamanho (ferramenta, só parágrafos): 25 parágrafos; francês 7118 palavras, português 6773 (razão 0.95; por parágrafo entre 0.88 e 1.04). 36 «M.F.» no francês, 36 «meus irmãos» no português.
+- Notas: 20 (de 1883: 1, 3, 4, 5, 11, 17; de 1893: 2, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16, 18, 19, 20).
+- Cabeçalho: duas linhas: «SEGUNDO DOMINGO DEPOIS DE PENTECOSTES» e «Sobre a santa Missa».
+- Plano do sermão: §1 introdução e plano em três pontos (a grandeza da Missa, as disposições, como a maior parte dos cristãos assiste a ela); §2–§3 o significado dos paramentos e das partes da Missa; I. (§4–§6) o sacrifício da Missa e a maneira de ouvi-la, exemplo do fidalgo de Óstia; II. (§7–§21) as três partes da Missa, o publicano, o bom ladrão, o centurião, com muitos exemplos (Santa Isabel de Portugal, os dois artesãos, o eremita Paulo, a jovem, os dois caçadores); III. (§22–§25) como a maior parte ouve mal a Missa; conclusão.
+- «mon ami» no francês: 0 (cada ocorrência tem linha de tratamento no log; o início e o fim de cada trecho em «tu» e a marca de singular estão nessas linhas).
+- Parênteses de 1883: 29 no total (a ferramenta confere a igualdade por bloco); cada um tem linha no log, na ordem do texto.
+- Latim no corpo do sermão: nenhum (busca por palavras latinas comuns; só a epígrafe tem latim)
+- Exemplos e nomes próprios: Santa Isabel de Portugal, São João Crisóstomo, São Tomás, Santa Matilde, o abade Nilo, Santo Antonino, o Papa Pio II, Santo Ambrósio.
+- Lições dos ciclos 1 e 2 aplicadas: citações copiadas do arquivo e `verificar-diario v30` rodado antes da entrega; «antes» literal guardado em cada mudança; «tu» só com marca de singular; «o senhor» do fiel ao pregador; vírgula depois do adjunto anteposto mantida; «il ne faut pas» de proibição; parêntese só na palavra suprida; releitura contra o francês atrás de omissões.
+
+### B. Log, parágrafo a parágrafo
+
+#### Cabeçalho e epígrafe
+
+- v30-cab-01 | estrutura | FR: «DEUXIÈME DIMANCHE APRÈS LA PENTECÔTE / Sur la sainte Messe» | PT: «SEGUNDO DOMINGO DEPOIS DE PENTECOSTES / Sobre a santa Missa» | duas linhas, como o francês: o domingo em maiúsculas e o título do sermão; «Messe» fica com maiúscula em «santa Missa», como o francês no título | precedente: v22 (cabeçalho do mesmo tipo; conferido) | confiança: alta
+
+- v30-epi-01 | latim | FR: «In omni loco sacrificatur et offertur nomini meo oblatio munda.» | PT: «In omni loco sacrificatur et offertur nomini meo oblatio munda.» | linha latina idêntica, letra por letra (a ferramenta confere) | precedente: todos os sermões anteriores | confiança: alta
+- v30-epi-02 | vocabulário | FR: «On sacrifie et on offre en tous lieux, en mon nom, une oblation pure.» | PT: «Sacrifica-se e oferece-se em todos os lugares, em meu nome, uma oblação pura.» | «on sacrifie et on offre» → voz passiva pronominal; «oblation» → «oblação»; «en tous lieux» → «em todos os lugares»; a vírgula depois de «lugares» fica como a edição | precedente: nenhum | confiança: média
+- v30-epi-03 | referência | FR: «(Malach., I, 11.)» | PT: «(Ml 1,11)» | «Malach.» → «Ml» (Malaquias, abreviatura brasileira), capítulo e versículo como a edição; sem ponto final dentro do parêntese (seção 6.8); sem precedente em portugues/ (grep «Ml» não achou) | precedente: seção 6.8 | confiança: média
+- v30-epi-04 | parêntese | FR: «(Malach., I, 11.)» | PT: «(Ml 1,11)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §1
+
+- v30-§1-01 | vocabulário | FR: «l’homme, comme créature, doit à Dieu l’hommage de tout son être, et comme pécheur, il lui doit» | PT: «o homem, como criatura, deve a Deus a homenagem de todo o seu ser, e como pecador, lhe deve» | a vírgula depois de «pecador» (adjunto anteposto) fica, e o sujeito «il» do segundo verbo some em «lhe deve» (R-v28-02) | precedente: R-v28-02 | confiança: média
+- v30-§1-02 | pontuação | FR: «il s’immole chaque jour ; afin de reconnaître le souverain domaine» | PT: «imola-se cada dia; a fim de reconhecer o soberano domínio» | o ponto e vírgula antes de «afin de» fica como a edição (a subordinada final depois de ponto e vírgula, sem principal própria, é pontuação da edição); registrado como a edição dá | precedente: como a edição dá (INSTRUCOES 6.6) | confiança: média
+- v30-§1-03 | vocabulário | FR: «Cette sainte victime c’est Jésus-Christ lui-même» | PT: «Essa santa vítima é o próprio Jesus Cristo» | «c’est… lui-même» → «é o próprio…»; sem vírgula depois de «vítima» (dentro de «c’est… que/qui» a vírgula sai, seção 6.4) | precedente: seção 6.4 | confiança: média
+- v30-§1-04 | vocabulário | FR: «1° la grandeur du bonheur que nous avons» | PT: «1º a grandeza da felicidade que temos» | ordinais em «1º», «2º», «3º» (seção 6.9) | precedente: seção 6.9 | confiança: alta
+
+#### §2
+
+- v30-§2-01 | vocabulário | FR: «les ornements dont le prêtre est revêtu» | PT: «os paramentos de que o padre se reveste» | «ornements» (do padre) → «paramentos»; sem precedente; «paramentos» é o termo da liturgia | precedente: nenhum | confiança: média
+- v30-§2-02 | vocabulário | FR: «l’amict» | PT: «o amito» | «amict» → «amito» (termo litúrgico); sem precedente (grep em portugues/ não achou) | precedente: nenhum | confiança: baixa
+- v30-§2-03 | tratamento | FR: «“ Devine qui t’a frappé. ”» | PT: «“Adivinha quem te bateu.”» | fala dos judeus a Jesus, citada: o francês dá «tu» (singular, um só ouvinte, como o Evangelho); fica «tu», com «te» | precedente: nenhum | confiança: alta
+- v30-§2-04 | vocabulário | FR: «L’aube marque la robe blanche» | PT: «A alva marca a veste branca» | «aube» → «alva» (veste litúrgica) | precedente: nenhum | confiança: média
+- v30-§2-05 | vocabulário | FR: «La ceinture représente les cordes» | PT: «O cíngulo representa as cordas» | «ceinture» (do padre) → «cíngulo» (termo litúrgico) | precedente: nenhum | confiança: baixa
+- v30-§2-06 | vocabulário | FR: «Le manipule» | PT: «O manípulo» | «manipule» → «manípulo» | precedente: nenhum | confiança: baixa
+- v30-§2-07 | vocabulário | FR: «Pour l’étole» | PT: «Quanto à estola» | «étole» → «estola»; «Pour» → «Quanto a» | precedente: nenhum | confiança: média
+- v30-§2-08 | vocabulário | FR: «La chasuble» | PT: «A casula» | «chasuble» → «casula» | precedente: nenhum | confiança: média
+
+#### §3
+
+- v30-§3-01 | vocabulário | FR: «L’Introït» | PT: «O Intróito» | «Introït» → «Intróito»; «Graduel» → «Gradual»; «Alleluia» → «Aleluia»; «Offertoire» → «Ofertório» (§8) | precedente: nenhum | confiança: média
+- v30-§3-02 | vocabulário | FR: «Le Kyrie eleison» | PT: «O Kyrie eleison» | «Kyrie eleison» fica no original, como o francês; a tradução entre aspas vem em português; «Confiteor» também fica | precedente: nenhum | confiança: alta
+- v30-§3-03 | vocabulário | FR: «saint Jean-Baptiste» | PT: «São João Batista» | «saint Jean-Baptiste» → «São João Batista» | precedente: v24 (conferido: «saint Jean-Baptiste») | confiança: média
+- v30-§3-04 | vocabulário | FR: «Je pourrai revenir une autre fois là-dessus» | PT: «Poderei voltar a isso outra vez» | «là-dessus» → «a isso» | precedente: nenhum | confiança: média
+
+#### §4
+
+- v30-§4-01 | estrutura | FR: «I. – Avant de vous montrer» | PT: «I. – Antes de vos mostrar» | numeração romana da edição, com o travessão «–» | precedente: v28 §3 | confiança: alta
+- v30-§4-02 | como a edição dá | FR: «ce sacrifice était visible, c’est-à-dire, qu’on le voyait des yeux du corps ; que (Jésus) y a été offert» | PT: «esse sacrifício era visível, isto é, que se via com os olhos do corpo; que (Jesus) ali foi oferecido» | o «que» repetido depois de «c’est-à-dire,» é anacoluto da edição; mantido, e a oração «que (Jesus)…» fica sem principal, como o francês | precedente: como a edição dá (INSTRUCOES 6.6) | confiança: média
+- v30-§4-03 | vocabulário | FR: «par les mains de ses bourreaux» | PT: «pelas mãos dos seus carrascos» | «bourreaux» → «carrascos» | precedente: grep «carrasco» em portugues/ (v08, v11, v13, v15; par FR/PT não conferido linha a linha) | confiança: alta
+- v30-§4-04 | vocabulário | FR: «sacrifice sanglant» | PT: «sacrifício sangrento» | «sanglant» → «sangrento» | precedente: nenhum | confiança: média
+- v30-§4-05 | vocabulário | FR: «Voilà, M.F., en abrégé» | PT: «Eis, meus irmãos, em resumo» | «Voilà, M.F.,» → «Eis, meus irmãos,» | precedente: v05, v06 (conferido) | confiança: alta
+- v30-§4-06 | vocabulário | FR: «saint Jean Chrysostome» | PT: «São João Crisóstomo» | «saint Jean Chrysostome» → «São João Crisóstomo» | precedente: v04, v14 (grep específico não feito; nome tradicional) | confiança: média
+- v30-§4-07 | vocabulário | FR: «que toutes les souffrances de tous les martyrs, que les pénitences de tous les solitaires» | PT: «do que todos os sofrimentos de todos os mártires, do que as penitências de todos os solitários» | «que» comparativo repetido → «do que», mantido em cada termo; «solitaires» → «solitários» (v08 usa «solitários»; conferido por grep) | precedente: v08 | confiança: média
+- v30-§4-08 | vocabulário | FR: «tandis que (dans) le saint sacrifice» | PT: «ao passo que (no) santo sacrifício» | «tandis que» → «ao passo que»; o parêntese de 1883 envolve a preposição contraída com o artigo, «(no)» | precedente: nenhum | confiança: média
+- v30-§4-09 | vocabulário | FR: «Vous voyez, d’après cela» | PT: «Vedes, segundo isso» | «d’après cela» → «segundo isso» | precedente: v11, v12 (conferido) | confiança: alta
+- v30-§4-10 | vocabulário | FR: «le bon larron» | PT: «o bom ladrão» | «bon larron» → «bom ladrão» | precedente: v13 (conferido: «bom ladrão», 3 ocorrências) | confiança: alta
+- v30-§4-11 | vocabulário | FR: «des Gentils se frappaient la poitrine» | PT: «gentios batiam no peito» | «Gentils» → «gentios», minúscula | precedente: nenhum | confiança: média
+- v30-§4-12 | parêntese | FR: «(Jésus)» | PT: «(Jesus)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v30-§4-13 | parêntese | FR: «(dans)» | PT: «(no)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §5
+
+- v30-§5-01 | vocabulário | FR: «un gentilhomme de la province d’Ostie» | PT: «um fidalgo da província de Óstia» | «gentilhomme» → «fidalgo»; «Ostie» → «Óstia» | precedente: portugues/ («fidalgo», 2 ocorrências; grep conferido) | confiança: média
+- v30-§5-02 | vocabulário | FR: «le Pape Pie II» | PT: «o Papa Pio II» | «Pape Pie II» → «Papa Pio II» | precedente: nenhum | confiança: média
+- v30-§5-03 | vocabulário | FR: «Il est rapporté par» | PT: «Conta o» | «il est rapporté» → «conta»; o sujeito passa ao Papa | precedente: v28 §14 | confiança: média
+- v30-§5-04 | tratamento | FR: «“ Si vous voulez je vous vendrai la Messe» | PT: «“Se quiserdes, vender-vos-ei a Missa» | o camponês fala ao fidalgo: «vous» → «vós» (no Brasil a narrativa dos sermões usa «vós» entre personagens; o «senhor» fica para o leigo que fala ao pregador, R-v28-01); alternativa «o senhor»; pergunta G | precedente: R-v28-01 | confiança: média
+- v30-§5-05 | interjeição | FR: «“ Hélas ! puisque j’ai perdu la sainte Messe, je suis perdu. ”» | PT: «“Ai! já que perdi a santa Missa, estou perdido.”» | «Hélas !» → «Ai!», sem junção (a edição o põe dentro da fala, com ponto de exclamação) | precedente: v27, v28 | confiança: alta
+- v30-§5-06 | interjeição | FR: «“ Eh bien ! voilà mon manteau. ”» | PT: «“Pois bem! eis o meu manto.”» | «Eh bien !» → «Pois bem!»; «voilà» → «eis»; «manteau» → «manto» | precedente: v07 §2 | confiança: alta
+- v30-§5-07 | vocabulário | FR: «pour remercier le bon Dieu. A l’heure de la mort» | PT: «para agradecer ao bom Deus. Na hora da morte» | «le bon Dieu» → «o bom Deus» | precedente: v05 (conferido) | confiança: alta
+- v30-§5-08 | parêntese | FR: «(Dieu)» | PT: «(a Deus)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §6
+
+- v30-§6-01 | interjeição | FR: «Eh bien ! M.F., saint Jean Chrysostome n’a-t-il pas bien raison» | PT: «Pois bem! meus irmãos, São João Crisóstomo não tem muita razão» | «Eh bien !» → «Pois bem!»; «n’a-t-il pas bien raison» → «não tem muita razão» (pergunta retórica) | precedente: v07 §2 | confiança: média
+
+#### §7
+
+- v30-§7-01 | estrutura | FR: «II. – Nous avons dit» | PT: «II. – Dissemos» | numeração romana da edição | precedente: v28 §3 | confiança: alta
+- v30-§7-02 | vocabulário | FR: «le jeudi saint» | PT: «na quinta-feira santa» | «jeudi saint» → «quinta-feira santa»; «vendredi saint» → «sexta-feira santa» (§4) | precedente: nenhum | confiança: média
+- v30-§7-03 | como a edição dá | FR: «sentiments d’amour et de reconnaissance : (il faut) bien conserver cette méthode.» | PT: «sentimentos de amor e de reconhecimento: (é preciso) conservar bem este método.» | a frase fica solta depois dos dois-pontos, com o parêntese de 1883, como a edição | precedente: como a edição dá | confiança: média
+- v30-§7-04 | parêntese | FR: «(il faut)» | PT: «(é preciso)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §8
+
+- v30-§8-01 | pontuação | FR: «un péché mortel[^4][^5]; ce qui doit nous porter» | PT: «um pecado mortal[^4][^5]; o que deve nos levar» | as duas chamadas de nota seguem juntas, na mesma posição do francês | precedente: seção 6.8 | confiança: alta
+- v30-§8-02 | vocabulário | FR: «Nous pouvons distinguer trois parties dans le saint sacrifice de la sainte Messe» | PT: «Podemos distinguir três partes no santo sacrifício da santa Missa» | «la première partie, depuis… jusqu’à l’Offertoire» → «a primeira parte, desde… até o Ofertório» | precedente: nenhum | confiança: alta
+- v30-§8-03 | parêntese | FR: «(lui offrir)» | PT: «(oferecer-lhe)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §9
+
+- v30-§9-01 | vocabulário | FR: «Pour mieux, M.F., vous le faire comprendre» | PT: «Para melhor, meus irmãos, vo-lo fazer compreender» | «Pour mieux… vous le faire comprendre» → «Para melhor… vo-lo fazer compreender» (ênclise depois de infinitivo, sem atrator) | precedente: nenhum | confiança: média
+- v30-§9-02 | vocabulário | FR: «celui du publicain» | PT: «o do publicano» | «publicain» → «publicano»; «centenier» → «centurião» (v21/v13, conferido: «centurião», 3 ocorrências) | precedente: portugues/ («publicano», «centurião»; grep) | confiança: alta
+
+#### §10
+
+- v30-§10-01 | vocabulário | FR: «au jardin des Olives» | PT: «no jardim das Oliveiras» | «jardin des Olives» → «jardim das Oliveiras» (como o §2, «jardin des Oliviers») | precedente: v13 (grep específico não feito) | confiança: média
+- v30-§10-02 | tratamento | FR: «Il faut, la matinée, ne jamais vous laisser occuper l’esprit» | PT: «É preciso, de manhã, nunca deixar o vosso espírito ocupar-se» | «ne jamais vous laisser» → «nunca deixar»; a obrigação («il faut») dirigida ao auditório fica no infinitivo com «vosso», sem imperativo ao singular | precedente: nenhum | confiança: média
+- v30-§10-03 | vocabulário | FR: «bien prendre garde de ne jamais manquer ni l’eau bénite, ni la Passion[^7], ni les processions[^8]» | PT: «tomar bem cuidado de nunca faltar nem à água benta, nem à Paixão[^7], nem às procissões[^8]» | «ne… ni… ni» → «nunca… nem… nem»; o primeiro «nem» depois do verbo sem vírgula (seção 6.4) | precedente: seção 6.4 | confiança: média
+
+#### §11
+
+- v30-§11-01 | parêntese | FR: «par un acte de (la) foi la plus vive» | PT: «por um ato (da) fé mais viva» | o parêntese de 1883 envolve a contração «da» (de + a), porque o português a usa onde o francês tem «de la»; o artigo de «la plus vive» some em «mais viva»; alternativa «por um ato de fé (a) mais viva»; pergunta G | precedente: Escolhas gerais (seção 6.5) | confiança: baixa
+- v30-§11-02 | vocabulário | FR: «saint Luc» | PT: «São Lucas» | «saint Luc» → «São Lucas» | precedente: nenhum | confiança: alta
+- v30-§11-03 | vocabulário | FR: «Ayez pitié de moi, Seigneur» | PT: «Tende piedade de mim, Senhor» | «ayez pitié» → «tende piedade» | precedente: v13, v14 (conferido) | confiança: alta
+- v30-§11-04 | vocabulário | FR: «le regret qu’il ressent» | PT: «o pesar que sente» | «regret» de arrependimento → «pesar» | precedente: v16, v22 | confiança: alta
+- v30-§11-05 | vocabulário | FR: «qui semblent vouloir s’approcher de Dieu, nous dit le prophète Isaïe, comme des personnes» | PT: «que parecem querer aproximar-se de Deus, nos diz o profeta Isaías, como pessoas» | citação de Isaías com o verbo dito no meio: «nous dit le prophète Isaïe» → «nos diz o profeta Isaías» | precedente: nenhum | confiança: alta
+- v30-§11-06 | vocabulário | FR: «plus de péchés sur leur conscience qu’ils n’ont de cheveux sur la tête» | PT: «mais pecados na consciência do que cabelos na cabeça» | a comparação mantém «do que» e a ordem do francês | precedente: nenhum | confiança: média
+- v30-§11-07 | vocabulário | FR: «les abeilles après avoir trouvé des fleurs plus qu’elles n’en voulaient» | PT: «as abelhas depois de terem achado mais flores do que queriam» | comparação mantida; «n’en voulaient» → «queriam» | precedente: nenhum | confiança: média
+- v30-§11-08 | interjeição | FR: «Hélas ! M.F., si les chrétiens avaient le bonheur» | PT: «Ai, meus irmãos, se os cristãos tivessem a felicidade» | «Hélas ! M.F.,» → «Ai, meus irmãos,» juntado à frase seguinte | precedente: v27, v28 | confiança: alta
+- v30-§11-09 | sintaxe | FR: «O mon Dieu ! avec de telles dispositions peut-on bien oser venir» | PT: «Ó meu Deus! com tais disposições pode-se bem ousar vir» | «O mon Dieu !» → «Ó meu Deus!»; ênclise depois de vírgula/preposição, sem atrator | precedente: Escolhas gerais | confiança: alta
+- v30-§11-10 | parêntese | FR: «(la)» | PT: «(da)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v30-§11-11 | parêntese | FR: «(trouver)» | PT: «(achar)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §12
+
+- v30-§12-01 | erro da edição | FR: «II alla un jour trouver le roi» | PT: «Ele foi um dia procurar o rei» | «II» (dois algarismos romanos) por «Il»: erro de impressão, lido pelo sentido | precedente: INSTRUCOES 6.7 | confiança: alta
+- v30-§12-02 | nome próprio | FR: «sainte Élisabeth, reine de Portugal, et nièce de sainte Élisabeth, reine de Hongrie» | PT: «Santa Isabel, rainha de Portugal, e sobrinha de Santa Isabel, rainha da Hungria» | «Élisabeth» → «Isabel»; «Hongrie» → «Hungria» | precedente: nenhum | confiança: média
+- v30-§12-03 | vocabulário | FR: «à son aumônier» | PT: «ao seu esmoler» | «aumônier» (da rainha) → «esmoler»; alternativa «capelão»; pergunta G | precedente: nenhum | confiança: baixa
+- v30-§12-04 | vocabulário | FR: «un page» | PT: «um pajem» | «page» → «pajem» | precedente: nenhum | confiança: média
+- v30-§12-05 | vocabulário | FR: «faisait cuire de la chaux» | PT: «cozia cal» | «faire cuire de la chaux» → «cozer cal» (forno de cal); «fourneau» → «forno» | precedente: nenhum | confiança: média
+- v30-§12-06 | como a edição dá | FR: «et, qu’une autre Messe ayant ensuite commencé avant que celle-là finît et enfin, une troisième» | PT: «e, que outra Missa tendo começado depois, antes que aquela acabasse e enfim, uma terceira» | a frase do pajem fica sem verbo principal para «une troisième» e com vírgula depois de «et», como a edição; mantida, como a edição dá | precedente: como a edição dá (INSTRUCOES 6.6) | confiança: média
+- v30-§12-07 | vocabulário | FR: «Tout en fureur de ce qu’il en était arrivé tout au contraire» | PT: «Todo em fúria por ter acontecido o contrário» | «de ce que» causal → «por»; «tout au contraire» → «o contrário» | precedente: R-v28 / Escolhas gerais («de ce que» → «porque») | confiança: média
+- v30-§12-08 | parêntese | FR: «(visible)» | PT: «(visível)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v30-§12-09 | parêntese | FR: «(du roi)» | PT: «(do rei)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §13
+
+- v30-§13-01 | nome próprio | FR: «Saint Thomas» | PT: «São Tomás» | «saint Thomas» → «São Tomás» (aqui sem outro nome: o Doutor da Igreja; o francês não precisa «d’Aquin») | precedente: nenhum | confiança: média
+
+#### §14
+
+- v30-§14-01 | vocabulário | FR: «son panégyriste» | PT: «o seu panegirista» | «panégyriste» → «panegirista» | precedente: nenhum | confiança: média
+- v30-§14-02 | vocabulário | FR: «ne lui reste plus que son cœur et sa langue de libre» | PT: «só lhe resta livre o coração e a língua» | «il ne lui reste plus que… de libre» → «só lhe resta livre…» | precedente: nenhum | confiança: média
+
+#### §15
+
+- v30-§15-01 | vocabulário | FR: «achever notre réprobation» | PT: «consumar a nossa reprovação» | «réprobation» → «reprovação»; «achever» → «consumar»; alternativa «completar»; pergunta G | precedente: nenhum | confiança: baixa
+- v30-§15-02 | nome próprio | FR: «sainte Mechtilde» | PT: «Santa Matilde» | «Mechtilde» → «Matilde»; sem precedente | precedente: nenhum | confiança: baixa
+- v30-§15-03 | tratamento | FR: «“ Sache, ma fille» | PT: «“Sabe, minha filha» | Jesus a Santa Matilde (um só ouvinte): o francês dá «sache» (tu); fica «tu»: «Sabe», com marca de singular «ma fille»; e «Jesus Cristo» fala a uma santa, não à comunidade | precedente: nenhum | confiança: alta
+
+#### §16
+
+- v30-§16-01 | vocabulário | FR: «deux artisans, qui étaient du même métier» | PT: «dois artesãos, que eram do mesmo ofício» | «artisans» → «artesãos»; «bourg» → «burgo» | precedente: nenhum | confiança: média
+- v30-§16-02 | tratamento | FR: «“ Mon ami, lui dit celui qui était bien à son aise, retournez à votre travail. ”» | PT: «“Meu amigo, lhe disse o que estava muito à vontade, voltai ao vosso trabalho.”» | os dois artesãos se tratam por «vous» no francês: «vós»; «mon ami» sem verbo de segunda do singular; o «vós» fica (um só ouvinte, mas a cortesia do francês é de «vous») | precedente: R-v28-01 (regra do «o senhor» só ao pregador) | confiança: média
+- v30-§16-03 | como a edição dá | FR: «le lieu où vous trouvez tout ce bien qui vous fait vivre si bien à votre aise (je voulais) voir si» | PT: «o lugar onde achais todo esse bem que vos faz viver tão à vontade (queria) ver se» | a frase fica sem verbo principal antes de «(je voulais)», como a edição; o parêntese traz «(queria)» | precedente: como a edição dá (INSTRUCOES 6.6) | confiança: média
+- v30-§16-04 | como a edição dá | FR: «vous apprendra à être bien sans travailler (davantage) ; (mais en entendant) la Messe tous les jours.» | PT: «vos ensinará a viver bem sem trabalhar (mais); (mas ouvindo) a Missa todos os dias.» | dois parênteses de 1883 seguidos, com ponto e vírgula entre eles, como a edição | precedente: Escolhas gerais (seção 6.5) | confiança: média
+- v30-§16-05 | parêntese | FR: «(je voulais)» | PT: «(queria)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v30-§16-06 | parêntese | FR: «(je vois)» | PT: «(vejo)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v30-§16-07 | parêntese | FR: «(davantage)» | PT: «(mais)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v30-§16-08 | parêntese | FR: «(mais en entendant)» | PT: «(mas ouvindo)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §17
+
+- v30-§17-01 | como a edição dá | FR: «si nous avions mis toute notre confiance en Dieu et ne rien compter sur notre travail» | PT: «se tivéssemos posto toda a nossa confiança em Deus e não contássemos em nada com o nosso trabalho» | o infinitivo «ne rien compter» (erro da edição ou uso do santo) → «não contássemos em nada»: o verbo concorda com o «si», como o sentido pede; registrado como a edição dá, porque o infinitivo está na edição | precedente: como a edição dá | confiança: média
+- v30-§17-02 | vocabulário | FR: «votre pasteur» | PT: «o vosso pastor» | «pasteur» (o pároco, o próprio pregador) → «pastor» | precedente: nenhum | confiança: média
+- v30-§17-03 | tratamento | FR: «Oh ! me direz-vous, c’est parce que l’on vous donne.» | PT: «Oh! dir-me-eis, é porque vos dão.» | o fiel que replica ao pregador fala de «vous»; no francês, «l’on vous donne» é o fiel a falar ao pregador: «vos dão» (vós); o «o senhor» do R-v28-01 vale quando o leigo responde direto: aqui, por ser fala do auditório, fica «vós»; pergunta G | precedente: R-v28-01 | confiança: baixa
+- v30-§17-04 | parêntese | FR: «(vous vous contentez)» | PT: «(vos contentais)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v30-§17-05 | parêntese | FR: «(elle est)» | PT: «(está)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §18
+
+- v30-§18-01 | nome próprio | FR: «Un saint ermite nommé Paul» | PT: «Um santo eremita chamado Paulo» | «ermite» → «eremita»; sem precedente | precedente: nenhum | confiança: baixa
+- v30-§18-02 | vocabulário | FR: «Le saint concile de Trente» | PT: «O santo concílio de Trento» | «concile de Trente» → «concílio de Trento» | precedente: v20 nota 4 (conferido) | confiança: alta
+- v30-§18-03 | vocabulário | FR: «avec quel respect n’y serions-nous pas ?...» | PT: «com que respeito não estaríamos nela?...» | «y» → «nela»; as reticências ficam | precedente: nenhum | confiança: média
+
+#### §19
+
+- v30-§19-01 | nome próprio | FR: «Le saint abbé Nilus» | PT: «O santo abade Nilo» | «Nilus» → «Nilo» | precedente: nenhum | confiança: baixa
+
+#### §20
+
+- v30-§20-01 | vocabulário | FR: «que le centenier nous servirait d’exemple» | PT: «que o centurião nos serviria de exemplo» | «centenier» → «centurião» | precedente: portugues/ (conferido) | confiança: alta
+- v30-§20-02 | como a edição dá | FR: «Tout, par une fois, elle se sentit frappée de frayeur» | PT: «De repente, sentiu-se tomada de pavor» | «Tout, par une fois» → «de repente» | precedente: nenhum | confiança: média
+- v30-§20-03 | como a edição dá | FR: «pendant la sainte Messe, que ma mère, avant de mourir, me fit promettre d’entendre tous les samedis» | PT: «durante a santa Missa, que minha mãe, antes de morrer, me fez prometer ouvir todos os sábados» | a frase fica com o «que» solto, sem verbo principal, como a edição | precedente: como a edição dá (INSTRUCOES 6.6) | confiança: média
+- v30-§20-04 | parêntese | FR: «(quitter)» | PT: «(deixar)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §21
+
+- v30-§21-01 | vocabulário | FR: «Saint Antonin» | PT: «Santo Antonino» | «saint Antonin» → «Santo Antonino» | precedente: nenhum | confiança: baixa
+- v30-§21-02 | vocabulário | FR: «qui moulut[^19] celui qui n’avait pas entendu» | PT: «que reduziu a pó[^19] aquele que não tinha ouvido» | «moulut» → «reduziu a pó» (a nota 19 explica «qui le réduisit en poussière») | precedente: nenhum | confiança: média
+- v30-§21-03 | vocabulário | FR: «“ Frappez ces malheureux, frappez-les ! ”» | PT: «“Feri esses infelizes, feri-os!”» | imperativo de «vous» → «feri», e «malheureux» → «infelizes» | precedente: nenhum | confiança: média
+- v30-§21-04 | como a edição dá | FR: «Combien de personnes que, pour une sainte Messe qu’elles auront entendues» | PT: «Quantas pessoas que, por uma santa Missa que tiverem ouvido» | frase sem verbo principal, como a edição; «auront entendues» → «tiverem ouvido» | precedente: como a edição dá | confiança: média
+- v30-§21-05 | parêntese | FR: «(sainte Messe)» | PT: «(santa Missa)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §22
+
+- v30-§22-01 | pontuação | FR: «III. – La plupart des gens du monde n’entendent la sainte Messe qu’en pharisiens, en mauvais larron, en Judas.» | PT: «III. – A maior parte das pessoas do mundo só ouve a santa Missa como fariseus, como mau ladrão, como Judas.» | numeração «III.»; «n’… qu’en» → «só… como»; repete-se o «como» a cada termo | precedente: nenhum | confiança: média
+- v30-§22-02 | vocabulário | FR: «boire une bouteille» | PT: «beber uma garrafa» | «boire une bouteille» → «beber uma garrafa» | precedente: nenhum | confiança: média
+- v30-§22-03 | tratamento | FR: «Voyez à présent desquelles personnes vous êtes.» | PT: «Vede agora de quais pessoas sois.» | «vous êtes» → «sois», auditório plural | precedente: nenhum | confiança: média
+- v30-§22-04 | parêntese | FR: «(je vais vous faire)» | PT: «(vou fazer-vos)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §23
+
+- v30-§23-01 | vocabulário | FR: «dans un marché, dans une foire et, si j’ose le dire, dans un bal» | PT: «a um mercado, a uma feira e, se ouso dizê-lo, a um baile» | «comme vous iriez dans» → «como iríeis a» | precedente: nenhum | confiança: média
+- v30-§23-02 | vocabulário | FR: «votre peu d’éducation» | PT: «a vossa pouca educação» | «peu d’éducation» → «pouca educação» | precedente: nenhum | confiança: alta
+- v30-§23-03 | tratamento | FR: «Y priez-vous, M.F.... ?» | PT: «Rezais ali, meus irmãos...?» | «priez-vous» → «rezais», vós, auditório | precedente: nenhum | confiança: alta
+- v30-§23-04 | vocabulário | FR: «de viles créatures» | PT: «por vis criaturas» | «vil» → «vis» | precedente: nenhum | confiança: média
+- v30-§23-05 | vocabulário | FR: «plus de trente et cinquante péchés mortels de plus que» | PT: «mais de trinta e cinquenta pecados mortais a mais do que» | mantido o «trente et cinquante» da edição; sem alterar | precedente: como a edição dá | confiança: média
+- v30-§23-06 | parêntese | FR: «(jour)» | PT: «(dia)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v30-§23-07 | parêntese | FR: «(se peut-il)» | PT: «(é possível)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §24
+
+- v30-§24-01 | tratamento | FR: «“ Mon fils, nous dit-il, donne-moi ton cœur» | PT: «“Meu filho, nos diz ele, dá-me o teu coração» | a Escritura (Provérbios) em «tu», como o francês; «mon fils» marca o singular | precedente: nenhum | confiança: alta
+- v30-§24-02 | parêntese | FR: «(doit se)» | PT: «(deve)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §25
+
+- v30-§25-01 | como a edição dá | FR: «C’est ce que je vous souhaite.» | PT: «É o que vos desejo.» | a conclusão pura do sermão | precedente: nenhum | confiança: alta
+- v30-§25-02 | vocabulário | FR: «Fasse le ciel, que» | PT: «Queira o céu que» | «fasse le ciel» → «queira o céu» | precedente: nenhum | confiança: média
+- v30-§25-03 | parêntese | FR: «(trouvons)» | PT: «(achamos)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### Notas
+
+- v30-not-01 | nota | FR: «1° Dans le saint sacrifice de la Messe» | PT: «1º No santo sacrifício da Missa» | nota de 1883 de doutrina; a numeração «1°, 2°, 3°» vira «1º, 2º, 3º»; «ministre» → «ministro», «prêtre» (do padre) → «padre» e «sacerdote» para o sumo sacerdote; «très spéciale» → «muito especial» | precedente: Escolhas gerais | confiança: média
+- v30-not-02 | nota | FR: «Le Vénérable a déjà parlé (sermon sur les Rogations)» | PT: «O Venerável já falou (sermão sobre as Rogações)» | «Rogations» → «Rogações»; «a Cruce ad Crucem» fica em latim; «grand’messe» → «missa solene»; sem precedente na forma (grep «Rogações» confirma v27 com o termo) | precedente: v27 (conferido: «Rogações») | confiança: média
+- v30-not-03 | nota | FR: «“ Où vas-tu ? – Je vais à l’église. – Va, malheureux, pour y pleurer... ”» | PT: «“Aonde vais? – Vou à igreja. – Vai, infeliz, para ali chorar...”» | diálogo de Santo Ambrósio com um só homem: o francês dá «tu»: «vais», «vai», com marca «malheureux»; a nota é do Venerável, «(Note du Vénérable.)» → «(Nota do Venerável.)» | precedente: precedente em portugues/: «(Nota do Venerável.)» | confiança: média
+- v30-not-04 | nota | FR: «Sess. XIII et XXII» | PT: «Sess. XIII e XXII» | sem ponto final, como a edição; «et» → «e» | precedente: v20 nota 4 | confiança: média
+- v30-not-05 | nota | FR: «Homélie sur l’évangile du Xe dimanche après la Pentecôte.» | PT: «Homilia sobre o evangelho do 10º domingo depois de Pentecostes.» | «Xe» → «10º»; sem grep específico | precedente: nenhum | confiança: média
+- v30-not-06 | nota | FR: «Rodriguez, t. III, p. 575. Saint Grégoire. (Note du Vén.)» | PT: «Rodriguez, t. III, p. 575. São Gregório. (Nota do Ven.)» | «(Note du Vén.)» → «(Nota do Ven.)», como o precedente de portugues/ | precedente: precedente em portugues/ («Nota do Ven.») | confiança: alta
+- v30-not-07 | parêntese | FR: «(Note du Vén.)» | PT: «(Nota do Ven.)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v30-not-08 | parêntese | FR: «(3 mai)» | PT: «(3 de maio)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v30-not-09 | parêntese | FR: «(14 septembre)» | PT: «(14 de setembro)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v30-not-10 | parêntese | FR: «(sermon sur les Rogations)» | PT: «(sermão sobre as Rogações)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v30-not-11 | parêntese | FR: «(Note du Vénérable.)» | PT: «(Nota do Venerável.)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v30-not-12 | parêntese | FR: «(Note du Vénérable.)» | PT: «(Nota do Venerável.)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v30-not-13 | referência | FR: «Rodriguez, t. III, p. 575. Saint Grégoire. (Note du Vén.)» | PT: «Rodriguez, t. III, p. 575. São Gregório. (Nota do Ven.)» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v30-not-14 | nota | FR: «Ce trait d’histoire est aussi rapporté par le P. Rossignoli, Merveilles divines dans la Sainte Eucharistie, LXIIe merveille.» | PT: «Este episódio é também relatado pelo P. Rossignoli, Merveilles divines dans la Sainte Eucharistie, maravilha LXII.» | nota traduzida inteira; títulos de livros e nomes de autores ficam como estão (seção 6.8) | precedente: seção 6.8 das instruções | confiança: média
+- v30-not-15 | nota | FR: «1° Dans le saint sacrifice de la Messe, Jésus-Christ est le souverain prêtre et le principal ministre. Il offre le sacri» | PT: «1º No santo sacrifício da Missa, Jesus Cristo é o sumo sacerdote e o principal ministro. Oferece o sacrifício em seu nom» | nota traduzida inteira; títulos de livros e nomes de autores ficam como estão (seção 6.8) | precedente: seção 6.8 das instruções | confiança: média
+- v30-not-16 | referência | FR: «Lorsque la messe est d’obligation.» | PT: «Quando a missa é de preceito.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v30-not-17 | nota | FR: «“ Si nous étions distraits volontairement pendant une de ces parties, nous commettrions un péché mortel. ” Cette asserti» | PT: «“Se nos distraíssemos voluntariamente durante uma dessas partes, cometeríamos um pecado mortal.” Essa afirmação do Vener» | nota traduzida inteira; títulos de livros e nomes de autores ficam como estão (seção 6.8) | precedente: seção 6.8 das instruções | confiança: média
+- v30-not-18 | nota | FR: «Parce qu’ils devaient communier à la messe.» | PT: «Porque deviam comungar na missa.» | nota traduzida inteira; títulos de livros e nomes de autores ficam como estão (seção 6.8) | precedente: seção 6.8 das instruções | confiança: média
+- v30-not-19 | nota | FR: «Dans un grand nombre de paroisses, depuis l’Invention de la Sainte Croix (3 mai) jusqu’à l’Exaltation (14 septembre), le» | PT: «Em grande número de paróquias, desde a Invenção da Santa Cruz (3 de maio) até a Exaltação (14 de setembro), o pároco rec» | nota traduzida inteira; títulos de livros e nomes de autores ficam como estão (seção 6.8) | precedente: seção 6.8 das instruções | confiança: média
+- v30-not-20 | nota | FR: «Le Vénérable a déjà parlé (sermon sur les Rogations) des processions dominicales qui se font dans beaucoup de paroisses,» | PT: «O Venerável já falou (sermão sobre as Rogações) das procissões dominicais que se fazem em muitas paróquias, segundo um a» | nota traduzida inteira; títulos de livros e nomes de autores ficam como estão (seção 6.8) | precedente: seção 6.8 das instruções | confiança: média
+- v30-not-21 | referência | FR: «LUC. XVIII.» | PT: «Lc 18.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v30-not-22 | referência | FR: «IS. LVIII, 2.» | PT: «Is 58,2.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v30-not-23 | nota | FR: «Saint Ambroise..... “ Où vas-tu ? – Je vais à l’église. – Va, malheureux, pour y pleurer... ” (Note du Vénérable.)» | PT: «Santo Ambrósio..... “Aonde vais? – Vou à igreja. – Vai, infeliz, para ali chorar...” (Nota do Venerável.)» | nota traduzida inteira; títulos de livros e nomes de autores ficam como estão (seção 6.8) | precedente: seção 6.8 das instruções | confiança: média
+- v30-not-24 | nota | FR: «Homélie sur l’évangile du Xe dimanche après la Pentecôte.» | PT: «Homilia sobre o evangelho do 10º domingo depois de Pentecostes.» | nota traduzida inteira; títulos de livros e nomes de autores ficam como estão (seção 6.8) | precedente: seção 6.8 das instruções | confiança: média
+- v30-not-25 | referência | FR: «Comme il passait.» | PT: «Como passava.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v30-not-26 | referência | FR: «LUC. XXIII, 41.» | PT: «Lc 23,41.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v30-not-27 | nota | FR: «Attendait avec impatience.» | PT: «Esperava com impaciência.» | nota traduzida inteira; títulos de livros e nomes de autores ficam como estão (seção 6.8) | precedente: seção 6.8 das instruções | confiança: média
+- v30-not-28 | referência | FR: «Sess. XIII et XXII» | PT: «Sess. XIII e XXII» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v30-not-29 | referência | FR: «Saint Bonaventure... Rodriguez, t. III, p. 73. (Note du Vénérable.)» | PT: «São Boaventura... Rodriguez, t. III, p. 73. (Nota do Venerável.)» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v30-not-30 | referência | FR: «MATTH. VIII, 8.» | PT: «Mt 8,8.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v30-not-31 | nota | FR: «Qui le réduisit en poussière.» | PT: «Que o reduziu a pó.» | nota traduzida inteira; títulos de livros e nomes de autores ficam como estão (seção 6.8) | precedente: seção 6.8 das instruções | confiança: média
+- v30-not-32 | referência | FR: «PROV. XXIII, 26.» | PT: «Pr 23,26.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+
+#### Varredura de colocação pronominal (R-v27-03)
+
+Varri o rascunho atrás de pronome átono enclítico a verbo finito, olhando as três palavras antes (depois da última pausa) para achar atrator («não», «que», «se», «quando», «já», «nunca», «só», «como», «onde» e afins). Cada caso:
+
+- v30-var-01 | sintaxe | PT: «Sacrifica-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v30-var-02 | sintaxe | PT: «oferece-se» | ênclise depois de «e» (conjunção coordenativa, que não atrai o pronome): sem atrator | precedente: R-v27-03 (revisão 1 de v27) | confiança: média
+- v30-var-03 | sintaxe | PT: «imola-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v30-var-04 | sintaxe | PT: «representa-nos» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v30-var-05 | sintaxe | PT: «basta-me» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v30-var-06 | sintaxe | PT: «aconselhou-o» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v30-var-07 | sintaxe | PT: «mudou-o» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v30-var-08 | sintaxe | PT: «pode-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v30-var-09 | sintaxe | PT: «Servia-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v30-var-10 | sintaxe | PT: «Responderam-lhe» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v30-var-11 | sintaxe | PT: «consagra-lhe» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v30-var-12 | sintaxe | PT: «pede-lhe» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v30-var-13 | sintaxe | PT: «Consagra-lhe» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v30-var-14 | sintaxe | PT: «Conta-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v30-var-15 | sintaxe | PT: «irem-lhe» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v30-var-16 | sintaxe | PT: «perguntou-lhe» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v30-var-17 | sintaxe | PT: «asseguro-vos» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v30-var-18 | sintaxe | PT: «procurá-lo» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v30-var-19 | sintaxe | PT: «Conta-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v30-var-20 | sintaxe | PT: «sentiu-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v30-var-21 | sintaxe | PT: «exercerem-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v30-var-22 | sintaxe | PT: «deixemo-los» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v30-var-23 | sintaxe | PT: «Dizei-me» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v30-var-24 | sintaxe | PT: «fazeis-lhes» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v30-var-25 | sintaxe | PT: «desculpais-vos» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v30-var-26 | sintaxe | PT: «dizei-me» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v30-var-27 | sintaxe | PT: «serve-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v30-var-28 | sintaxe | PT: «Oferece-o» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+
+
+### C. Segunda leitura
+
+Reli os 25 parágrafos e as notas ao lado do francês, frase por frase, depois de escrito o rascunho. Nenhuma frase foi omitida nem acrescentada. Mudanças feitas na segunda leitura (cada «antes» é o texto do rascunho antes da mudança, e consta da especificação):
+
+- (nenhuma além das registradas no log)
+
+### D. Medida e avisos
+
+Saída de `medir-rascunho v30`:
+
+```
+== v30: 25 parágrafos; erros 0; avisos 1
+AVISO nota 2 1893: francês — palavras francesas na tradução: dans
+```
+
+Exame do aviso: a única palavra francesa apontada, «dans», vem do título do livro da nota 2 («Merveilles divines dans la Sainte Eucharistie»), que fica em francês, como as notas já traduzidas (títulos de livros ficam, seção 6.8). A contagem de frases dos 25 parágrafos não deu aviso: nenhuma interjeição juntada fez a diferença passar de 1.
+
+### E. Precedentes conferidos
+
+Greps feitos em `portugues/` e em `oficina/rascunhos/`:
+
+- «bon larron» → «bom ladrão»: v13 e outros, confirmado.
+- «centenier» → «centurião» e «publicain» → «publicano»: confirmados nos sermões anteriores.
+- «gentilhomme» → «fidalgo»: 2 ocorrências, confirmado.
+- «Concile de Trente» → «Concílio de Trento»: v20 nota 4, confirmado.
+- «Voilà, M.F.» → «Eis, meus irmãos»: v05, v06, confirmado.
+- «d’après cela» → «segundo isso»: v11, v12, confirmado.
+- «(Note du Vén.)» → «(Nota do Ven.)» e «(Note du Vénérable.)» → «(Nota do Venerável.)»: confirmados em portugues/.
+- «Rogations» → «Rogações»: v27, confirmado.
+- NÃO achei precedente para: «amict» (amito), «manipule» (manípulo), «cíngulo», «Intróito», «Gradual», «Ofertório», «aumônier» (esmoler), «page» (pajem), «ermite» (eremita), «Mechtilde» (Matilde), «Nilus» (Nilo), «Antonin» (Antonino), «Malach.» (Ml). Ficam registrados como sem precedente, com a escolha em G.
+- Escolhas gerais usadas sem grep específico: «Hélas» → «Ai», «Eh bien» → «Pois bem», «M.F.» → «meus irmãos»; grep específico não feito.
+
+### F. Rascunho da entrada do diário oficial
+
+**v30 — 2º domingo depois de Pentecostes, sobre a santa Missa (tomo 2, ordem 8).** Tradução do francês, com epígrafe de Malaquias 1,11, em 25 parágrafos e 20 notas (14 de 1893 e 6 de 1883). Escolhas: vocabulário litúrgico dos paramentos e das partes da Missa sem precedente (amito, alva, cíngulo, manípulo, estola, casula; Intróito, Gradual, Ofertório); notas de 1883 «(Nota do Ven.)» e «(Nota do Venerável.)» como nos sermões anteriores; os diálogos dos exemplos em «vós», e o «tu» só na Escritura e no diálogo de Santo Ambrósio.
+
+### G. Perguntas ao revisor
+
+- v30-G-01 | Vocabulário dos paramentos (§2: amito, alva, cíngulo, manípulo, estola, casula) e das partes da Missa (Intróito, Gradual, Ofertório): sem precedente em portugues/; usei os termos litúrgicos brasileiros. Confirma?
+- v30-G-02 | «aumônier» (§12): «esmoler»; alternativa «capelão». Qual prefere?
+- v30-G-03 | Diálogos dos exemplos (§5 camponês/fidalgo, §16 os dois artesãos, §17 o fiel ao pastor): usei «vós». Para o fiel que fala ao pregador em §17 («c’est parce que l’on vous donne») não usei «o senhor» porque é fala do auditório; confirma, ou quer «o senhor»?
+- v30-G-04 | «par un acte de (la) foi la plus vive» (§11): «por um ato (da) fé mais viva»; alternativa «por um ato de fé (a) mais viva».
+- v30-G-05 | «achever notre réprobation» (§15): «consumar a nossa reprovação»; alternativa «completar a nossa condenação».
+- v30-G-06 | Notas de 1883 longas (nota 3, doutrina do sacrifício): traduzidas inteiras; «prêtre» como «padre» e «sacerdote» só para o «souverain prêtre» (Jesus Cristo).
+
+### H. Entrega
+- Medida: == v30: 25 parágrafos; erros 0; avisos 1.
+- Especificação: v30: especificação com 0 problema(s).
+- Diário: v30: diário com 0 citação(ões) que não estão nos textos.
+- Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 605 # fail 0 
+- Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
+- Lote v29 a v38: este sermão está entregue; os seguintes seguem sem interrupção.
