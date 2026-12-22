@@ -1,0 +1,193 @@
+{
+ "mudancas": [
+  {
+   "bloco": "paragrafo 17",
+   "antes": "Ouve-se dizer de vós, com razão, que não valeis",
+   "depois": "Ouvem-vos dizer, com razão, que não valeis",
+   "motivo": "Segunda leitura: «L’on vous entend dire»: o sujeito indeterminado fica em «ouvem-vos dizer»"
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "paragrafo 4",
+   "frances": "maître de le garder, non, six mois, comme Élisabeth, mais toute notre vie",
+   "traducao": "senhor de guardá-lo, não seis meses, como Isabel, mas toda a nossa vida",
+   "nota": "a vírgula depois de «non» sai; o inciso «comme Élisabeth» fica entre vírgulas"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "atteinte d’une perte de sang",
+   "traducao": "atingida por uma perda de sangue",
+   "nota": "«perte de sang» → «perda de sangue»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "le bas de sa robe",
+   "traducao": "a barra da sua veste",
+   "nota": "«robe» → «veste»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Je vous laisse à penser s’il veut bien accorder tout ce qu’on lui demande.",
+   "traducao": "Deixo-vos a pensar se quer bem conceder tudo o que se lhe pede.",
+   "nota": "«Je vous laisse à penser» → «Deixo-vos a pensar»; sem precedente conferido"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "se rassasier de son Dieu, en faire son pain quotidien",
+   "traducao": "saciar-se do seu Deus, fazer dele o seu pão quotidiano",
+   "nota": "«quotidien» com «qu», como a grafia das orações já traduzidas"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Est-ce que parce que votre âme n’attend que le moment",
+   "traducao": "É porque a vossa alma só espera o momento",
+   "nota": "«est-ce que parce que» → «é porque»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "l’usage du pain bénit",
+   "traducao": "o uso do pão bento",
+   "nota": "«pain bénit» → «pão bento»; sem precedente"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "Je dis, c’est pour consoler les pécheurs",
+   "traducao": "Digo que é para consolar os pecadores",
+   "nota": "a vírgula do francês é uma pausa depois de «Je dis»; em português entra o «que»; alternativa «Digo: é para…»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "tous les saints Pères nous disent",
+   "traducao": "todos os santos Padres nos dizem",
+   "nota": "«saints Pères» → «santos Padres»; sem precedente conferido"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "ce sont des arrhes que le ciel nous envoie",
+   "traducao": "são arras que o céu nos envia",
+   "nota": "«arrhes» → «arras»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "nos (corps d’autant plus) glorieux, à proportion que nous l’aurons",
+   "traducao": "os nossos (corpos tanto mais) gloriosos, na proporção em que o tivermos",
+   "nota": "o parêntese cobre «corps d’autant plus» → «corpos tanto mais»"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "Sainte Magdeleine de Pazzi",
+   "traducao": "Santa Madalena de Pazzi",
+   "nota": "sem precedente de «Pazzi»"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "La bienheureuse Victoire",
+   "traducao": "A bem-aventurada Vitória",
+   "nota": "«Victoire» → «Vitória»; sem precedente"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "Ah ! Seigneur, venez en moi ! mon Dieu, venez à moi, je ne peux plus y tenir !",
+   "traducao": "Ah! Senhor, vinde em mim! meu Deus, vinde a mim, não aguento mais!",
+   "nota": "«venez en moi» → «vinde em mim»; «je ne peux plus y tenir» → «não aguento mais»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "Si vous doutiez que ce fût plus de minuit",
+   "traducao": "Se duvidásseis que fosse mais de meia-noite",
+   "nota": "«plus de minuit» literal («mais de meia-noite»); alternativa «depois da meia-noite»; pergunta G"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "quand même ce serait le dernier jour des pâques",
+   "traducao": "ainda que fosse o último dia das páscoas",
+   "nota": "«pâques» (plural, a quinzena pascal) → «páscoas»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "Saint Paul nous dit à tous “ de bien purifier notre âme de ses péchés avant de manger le pain des anges",
+   "traducao": "São Paulo nos diz a todos “que purifiquemos bem a nossa alma dos seus pecados antes de comer o pão dos anjos",
+   "nota": "a aspa abre dentro do estilo indireto («de bien purifier»): o infinitivo vira subjuntivo depois de «nos diz»; as aspas ficam como a edição dá"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "ce serviteur qui osa se mettre à table sans avoir la robe nuptiale",
+   "traducao": "aquele servo que ousou sentar-se à mesa sem ter a veste nupcial",
+   "nota": "«robe nuptiale» → «veste nupcial»; «serviteur» → «servo»"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "Le maître commanda à ses officiers",
+   "traducao": "O senhor mandou aos seus oficiais",
+   "nota": "«maître» → «senhor»; «officiers» → «oficiais»"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "ces petits détours dans ce que nous disons",
+   "traducao": "esses pequenos rodeios no que dizemos",
+   "nota": ""
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "vous voudriez que tout le monde vous aimât et ait bonne opinion de vous",
+   "traducao": "gostaríeis que todo o mundo vos amasse e tenha boa opinião de vós",
+   "nota": "o francês mistura o imperfeito e o presente do subjuntivo; mantida a mistura, como a edição dá"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "afin qu’il nous change en d’autres lui-même",
+   "traducao": "a fim de que nos mude em outros ele mesmo",
+   "nota": "«d’autres lui-même» literal"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "frances": "prise par les anges à la Table sainte, ils la portaient sur une haute tribune",
+   "traducao": "tomada pelos anjos à mesa santa, levavam-na sobre uma alta tribuna",
+   "nota": ""
+  },
+  {
+   "bloco": "paragrafo 23",
+   "frances": "Que (faut-il) conclure de cela, M.F. ?...",
+   "traducao": "Que (é preciso) concluir disso, meus irmãos?...",
+   "nota": "o parêntese cobre «faut-il» → «é preciso»"
+  },
+  {
+   "bloco": "epigrafe",
+   "frances": "Le pain que je vous donnerai, c’est ma propre chair pour la vie du monde.",
+   "traducao": "O pão que eu vos darei é a minha própria carne para a vida do mundo.",
+   "nota": "a vírgula de «c’est» sai; «vous» → «vós» (Cristo à assembleia)"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Eh quoi ! M.F., une âme se nourrir de son Sauveur !...",
+   "traducao": "Eh quê! meus irmãos, uma alma alimentar-se do seu Salvador!...",
+   "nota": "«Eh quoi !» → «Eh quê!»; infinitivo exclamativo mantido"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "O abîme de bonté et d’amour d’un Dieu pour ses créatures ! ...",
+   "traducao": "Ó abismo de bondade e de amor de um Deus por suas criaturas! ...",
+   "nota": "«O» → «Ó»; o espaço antes das reticências fica, como o francês"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "il n’a laissé paraître que les entrailles de sa miséricorde",
+   "traducao": "só deixou aparecer as entranhas da sua misericórdia",
+   "nota": "«ne… que» → «só»; «entrailles» → «entranhas»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "de tous les sacrements, il n’y en a point qui puisse être comparé à celui de l’Eucharistie",
+   "traducao": "de todos os sacramentos, não há nenhum que possa ser comparado ao da Eucaristia",
+   "nota": ""
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "ayant aimé les hommes jusqu’à la fin[^1] , ”",
+   "traducao": "tendo amado os homens até o fim[^1],”",
+   "nota": "o espaço antes da vírgula depois da chamada de nota («[^1] ,») não passa para o português; a chamada fica na mesma posição"
+  }
+ ],
+ "exames": {}
+}
