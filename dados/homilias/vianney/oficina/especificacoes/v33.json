@@ -1,0 +1,188 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "paragrafo 1",
+   "frances": "il ne laisserait (pas que) d’aimer le bon Dieu",
+   "traducao": "não deixaria (de) amar o bom Deus",
+   "nota": "«ne laisser pas que de» → «não deixar de»; o parêntese de 1883 («pas que») cai sobre a preposição «de» em português, a única palavra que corresponde ao suprimento; «ne laisserait» → «não deixaria» fora do parêntese"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "Salut en Jésus-Christ Notre-Seigneur",
+   "traducao": "Salvação em Jesus Cristo Nosso Senhor",
+   "nota": "«Salut» (saudação das cartas) → «Salvação»; alternativa «Saúde»; pergunta G"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "sur son fumier",
+   "traducao": "sobre o seu estrume",
+   "nota": "«fumier» → «estrume»; alternativa «monturo»; pergunta G"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "par son prophète Michée",
+   "traducao": "pelo seu profeta Miqueias",
+   "nota": "«Michée» → «Miqueias»; a nota 9 é de Isaías (Is 1,18) e o francês atribui a Miqueias; mantida a atribuição do francês (a edição dá); registrado em G"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "“ Qu’avez-vous, mon ami, lui dit le prêtre ?",
+   "traducao": "“Que tens, meu amigo, lhe disse o padre?",
+   "nota": "«mon ami» é marca de singular; o padre fala ao jovem: «tu»; início do trecho em «tu»: «Qu’avez-vous, mon ami»; fim: «venez ensuite me trouver» (Que dites-vous, mon cher ami… vous voulez… vous corrigerez… Allez… venez); o francês usa «vous», mas a marca «mon ami» / «mon cher ami» pede «tu» (lição 5 do ciclo); alternativa «vós» ou «o senhor»; pergunta G"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "saint Elzéar",
+   "traducao": "Santo Elzeário",
+   "nota": "«Elzéar» → «Elzeário»; sem precedente; «Delphine» → «Delfina» (v27, conferido)"
+  },
+  {
+   "bloco": "epigrafe",
+   "frances": "Vous aimerez le Seigneur votre Dieu.",
+   "traducao": "Amareis o Senhor vosso Deus.",
+   "nota": "«Vous aimerez» → «Amareis» (futuro do mandamento); sem vírgula antes de «vosso Deus», como o francês"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "si la foi nous découvre partout Dieu présent, l’espérance nous fait faire tout ce que nous faisons dans la seule vue de plaire",
+   "traducao": "se a fé nos descobre por toda parte Deus presente, a esperança nos faz fazer tudo o que fazemos só com a vista de agradar",
+   "nota": "«dans la seule vue de» → «só com a vista de»; «seule» antes do nome → «só»; mesma frase nos §2, §3 e §13"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "les solitaires dans les rigueurs de leurs pénitences",
+   "traducao": "os solitários nos rigores das suas penitências",
+   "nota": "«solitaires» → «solitários»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "notre souverain Bien",
+   "traducao": "o nosso soberano Bem",
+   "nota": "«souverain Bien» → «soberano Bem», maiúscula como o francês"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "très odoriférante",
+   "traducao": "muito odorífera",
+   "nota": "«odoriférante» → «odorífera»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "il manqua mourir de plaisir",
+   "traducao": "por pouco não morreu de prazer",
+   "nota": "«manquer mourir» → «por pouco não morrer»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "reine de Saba",
+   "traducao": "rainha de Sabá",
+   "nota": "«Saba» → «Sabá»; sem precedente em portugues/"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "quand vous m’ôteriez même la vie",
+   "traducao": "ainda que me tirásseis até a vida",
+   "nota": "Jó a Deus: «vous» → «vós»; «quand» concessivo + condicional → «ainda que… tirásseis»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "quand même elle serait assez barbare que de le faire",
+   "traducao": "ainda que fosse bárbara a ponto de fazê-lo",
+   "nota": "«assez… que de» → «a ponto de»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "Mais, quelque temps après, ses débauches l’avaient réduit à la plus grande misère",
+   "traducao": "Mas, algum tempo depois, as suas devassidões o tinham reduzido à maior miséria",
+   "nota": "a edição dá este mais-que-perfeito dentro da parábola; mantido"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "“ Je me lèverai et j’irai, les larmes aux yeux",
+   "traducao": "“Levantar-me-ei e irei, com lágrimas nos olhos",
+   "nota": "as aspas de três níveis (a citação de Jesus, o que o filho diz a si mesmo, o que dirá ao pai) não se fecham todas na edição; mantidas como a edição dá, sem fechar as aspas que ela não fecha"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "il aurait voulu se nourrir des restes des pourceaux",
+   "traducao": "teria querido alimentar-se das sobras dos porcos",
+   "nota": "«pourceaux» → «porcos», como o v31"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "je serai trop heureux si vous voulez bien me mettre parmi vos esclaves",
+   "traducao": "serei muito feliz se quiserdes pôr-me entre os vossos escravos",
+   "nota": "o filho ao pai: «vous» → «vós»; «esclaves» → «escravos»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "ne plus mettre notre confiance dans les rois et les princes",
+   "traducao": "não mais pôr a nossa confiança nos reis e nos príncipes",
+   "nota": "«ne plus» no infinitivo → «não mais»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "pour lui éviter la peine de voyager [^5]",
+   "traducao": "para lhe poupar a fadiga de viajar[^5]",
+   "nota": "o espaço antes da chamada de nota no francês some (a chamada vem colada); «éviter la peine» → «poupar a fadiga»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "quelles excuses aurons-nous pour nous excuser",
+   "traducao": "que desculpas teremos para nos desculpar",
+   "nota": "a repetição «excuses… excuser» do francês fica"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "dans les chaos de la mer",
+   "traducao": "no caos do mar",
+   "nota": "«les chaos» (plural, erro de concordância da edição) → «no caos do mar», singular, como o v29 §4"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "les grains de sable qui bordent l’Océan",
+   "traducao": "os grãos de areia que bordam o Oceano",
+   "nota": "«bordent» → «bordam»; «Océan» com maiúscula"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "avec de la manne qui tombait tous les jours avant le soleil levé",
+   "traducao": "com o maná que caía todos os dias antes de o sol nascer",
+   "nota": "«manne» → «maná»; sem precedente de «maná» em portugues/"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "Mon (Dieu), mais Notre Père",
+   "traducao": "Meu (Deus), mas Pai nosso",
+   "nota": "o parêntese envolve «Deus» → «(Deus)»; «Notre Père» → «Pai nosso» (a oração)"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "qu’on le déchirait d’une belle façon",
+   "traducao": "que o dilaceravam de bela maneira",
+   "nota": "«déchirer» (a reputação) → «dilacerar»; «d’une belle façon» → «de bela maneira»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "si nous devons avoir une confiance aveugle envers Jésus-Christ",
+   "traducao": "se devemos ter uma confiança cega em Jesus Cristo",
+   "nota": "«aveugle» → «cega»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Bourrelé par les remords de sa conscience",
+   "traducao": "Atormentado pelos remorsos da sua consciência",
+   "nota": "«bourrelé» → «atormentado»; alternativa «dilacerado»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "priant le Seigneur de lui pardonner sans qu’il fût obligé de se confesser",
+   "traducao": "rogando ao Senhor que lhe perdoasse sem que fosse obrigado a confessar-se",
+   "nota": "subjuntivo imperfeito mantido"
+  }
+ ],
+ "exames": {
+  "paragrafo 8: meus irmãos": "O francês do §8 tem um «M.F.» («Dites-moi, M.F.,»), que virou «Dizei-me, meus irmãos,». O segundo «meus irmãos» do português traduz «mes frères» na fala de Jesus a Santa Madalena («Allez trouver mes frères»), que é o Evangelho e não o vocativo «M.F.». Nenhuma omissão nem acréscimo."
+ }
+}
