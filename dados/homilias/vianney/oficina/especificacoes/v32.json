@@ -1,0 +1,186 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "paragrafo 2",
+   "frances": "il le soutire",
+   "traducao": "ele o suporta",
+   "nota": "«soutire» por «souffre» (erro de impressão, lido pelo sentido; «souffrir» → «suportar», como nas outras ocorrências do francês da mesma família: «ne peuvent les souffrir» → «não os podem suportar»); alternativa: manter literalmente «o tira»; pergunta G"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "il ne le fait qu’à regret, dit l’Écriture",
+   "traducao": "só o faz a contragosto, diz a Escritura",
+   "nota": "«à regret» → «a contragosto»; alternativa «com pesar» (regret → pesar); a ideia é de relutância"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "qui sans cesse en (voit) mourir devant ses yeux un nombre infini des morts les plus effrayantes",
+   "traducao": "que sem cessar (vê) morrer diante dos seus olhos um número infinito, das mortes mais assustadoras",
+   "nota": "o parêntese envolve só o verbo suprido, «(vê)»; «des morts» → «das mortes»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "quelque grands pécheurs que vous soyez, (vous ne) voudriez pas mourir dans le péché",
+   "traducao": "por mais grandes pecadores que sejais, (não) quereríeis morrer no pecado",
+   "nota": "«(vous ne)» → «(não)»: o parêntese de 1883 envolve o sujeito e a primeira partícula da negação; em português só a negação aparece; «grands pécheurs» (concessiva com o plural «vous») → «grandes pecadores»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "ce seul péché sera l’auteur qu’ils souffriront",
+   "traducao": "esse só pecado será o autor do que sofrerão",
+   "nota": "«l’auteur qu’ils souffriront» (frase sem preposição, erro de impressão ou de transcrição por «l’auteur de ce qu’ils souffriront»), lido pelo sentido; alternativa: «será a causa do que sofrerão»; pergunta G"
+  },
+  {
+   "bloco": "nota 16",
+   "frances": "ROM. II, 45.",
+   "traducao": "Rm 2,45.",
+   "nota": "a edição dá «45» (talvez «4-5»); mantido como a edição dá, sem corrigir; a hipótese «Rm 2,4-5» fica em G"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "les Scribes et les Pharisiens",
+   "traducao": "os escribas e os fariseus",
+   "nota": "as maiúsculas do francês não passam ao português (nome comum de grupo); mesma escolha do v31"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "en ayant égarée une",
+   "traducao": "tendo perdido uma",
+   "nota": "«en ayant égarée une» (com o particípio «égarée» concordando) → «tendo perdido uma», como o v31 («en ayant perdu une»)"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "où il n’est pas plus tôt arrivé, qu’il invite ses amis",
+   "traducao": "aonde não chegou mais cedo do que convida os seus amigos",
+   "nota": "«ne… pas plus tôt… que» → «não… mais cedo do que»; a vírgula antes de «que» sai (seção 6.4)"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Quelque coupable que nous soyons, quelque déréglée que soit notre vie",
+   "traducao": "Por mais culpados que sejamos, por mais desregrada que seja a nossa vida",
+   "nota": "«quelque… que» concessivo → «por mais… que»; mesma forma do v31"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "je vous montrerai combien est grande la miséricorde de Dieu envers les pécheurs, et ensuite ce que le pécheur doit faire",
+   "traducao": "mostrar-vos-ei quão grande é a misericórdia de Deus para com os pecadores, e depois o que o pecador deve fazer",
+   "nota": "mesóclise do futuro com «vos»: «mostrar-vos-ei»; «combien est grande» → «quão grande é»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "elle les attend, elle les invite et les reçoit à la pénitence",
+   "traducao": "espera-os, convida-os e recebe-os à penitência",
+   "nota": "os sujeitos «elle» (a misericórdia) somem em português; ênclise depois de dois-pontos e vírgula, sem atrator"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "La terre : que je m’entr’ouvre pour le faire descendre tout vivant dans les enfers ? L’air : que je le suffoque ? Le feu : que je le brûle. L’eau : que je le noie.",
+   "traducao": "A terra: que eu me abra para fazê-lo descer vivo aos infernos? O ar: que eu o sufoque? O fogo: que eu o queime. A água: que eu o afogue.",
+   "nota": "as falas das criaturas ficam elípticas, como a edição (sem «lhe diz»); os subjuntivos de pedido mantidos; «m’entr’ouvre» → «me abra»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "cependant vous y aviez patience",
+   "traducao": "contudo vós tínheis paciência com isso",
+   "nota": "«cependant» → «contudo»; «y» → «com isso»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "Ce repentir que Dieu témoigne",
+   "traducao": "Esse arrependimento que Deus testemunha",
+   "nota": "«repentir» → «arrependimento»; «témoigner» → «testemunhar», como v31 («témoigne tant le désir»)"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "pour la leur prêcher, cette pénitence",
+   "traducao": "para lha pregar, essa penitência",
+   "nota": "«la leur» → «lha» (lhes + a); a vírgula antes da retomada «cette pénitence» fica como a edição"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "ces misérables pécheurs (sont) semblables à ces hommes dont parle l’Écriture",
+   "traducao": "esses miseráveis pecadores (são) semelhantes àqueles homens de que fala a Escritura",
+   "nota": "frase com o verbo suprido por 1883, «(sont)» → «(são)»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "s’écrie un saint Père",
+   "traducao": "exclama um santo Padre",
+   "nota": "«saint Père» (Padre da Igreja) → «santo Padre», com «P» maiúsculo; precedente em portugues/ «santos Padres» (1 ocorrência)"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "“ Pécheurs, vous vous êtes lassés dans la voix de l’iniquité, cependant, venez à moi et je vous soulagerai.",
+   "traducao": "“Pecadores, vos cansastes na estrada da iniquidade, contudo, vinde a mim e eu vos aliviarei.",
+   "nota": "vocativo plural e imperativo plural: «vós»; «lassés dans la voix» → «cansastes na estrada» (por «voie»: «voix» é erro de impressão por «voie»; lido pelo sentido, caminho)"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "O le bon Pasteur de nos âmes !",
+   "traducao": "Ó bom Pastor das nossas almas!",
+   "nota": "«O le bon Pasteur» → «Ó bom Pastor»; o artigo definido do francês some"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "accablé de lassitude auprès du puits de Jacob",
+   "traducao": "acabrunhado de cansaço junto do poço de Jacó",
+   "nota": "«lassitude» → «cansaço»; «Jacob» → «Jacó»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "crimes d’iniquités",
+   "traducao": "crimes de iniquidades",
+   "nota": "«crimes d’iniquités» → «crimes de iniquidades» (plural como o francês)"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "le dernier des esclaves",
+   "traducao": "o último dos escravos",
+   "nota": "«esclaves» → «escravos»; o v31 usa «criados» para «valets»; aqui o francês diz «esclaves» e fica «escravos»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Qu’on apporte sa première robe pour l’en revêtir",
+   "traducao": "Que se traga a sua primeira veste para revesti-lo com ela",
+   "nota": "«première robe» → «primeira veste», como o v31; «qu’on» → «que se»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "elle le baise, en le favorisant",
+   "traducao": "beija-o, favorecendo-o",
+   "nota": "«baiser» (antigo, beijar) → «beijar»; ênclise depois de vírgula, sem atrator"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "Voilà, M.F., la manière dont la justice de Dieu traite le pécheur.",
+   "traducao": "Eis, meus irmãos, a maneira como a justiça de Deus trata o pecador.",
+   "nota": "«justice» no francês (a edição); mantida «justiça», embora o contexto seja de misericórdia; alternativa «misericórdia»; registrado como a edição dá e posto em G"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "Non, M.F., ne différons plus de retourner à Dieu",
+   "traducao": "Não, meus irmãos, não adiemos mais o voltar a Deus",
+   "nota": "«différer de» → «adiar o»; a negação de «ne… plus» → «não… mais»"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "Dire que rien ne presse, que vous avez le temps, n’est-ce pas, M.F., raisonner comme des insensés ?",
+   "traducao": "Dizer que nada urge, que tendes tempo, não é, meus irmãos, raciocinar como insensatos?",
+   "nota": "«n’est-ce pas» (pergunta retórica de «c’est») → «não é»; a vírgula depois de «pas» e o vocativo ficam; «insensés» → «insensatos»"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "Voyez, de quoi êtes-vous capables quand vous êtes malades ?",
+   "traducao": "Vede, de que sois capazes quando estais doentes?",
+   "nota": "«vous êtes» → «sois», auditório plural"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "un monceau de pourriture",
+   "traducao": "um montão de podridão",
+   "nota": "«monceau» → «montão»; «pourriture» → «podridão»"
+  }
+ ],
+ "exames": {}
+}

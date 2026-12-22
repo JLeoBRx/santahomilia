@@ -1952,3 +1952,259 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 605 # fail 0 
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
 - Lote v29 a v38: este sermão está entregue; os seguintes seguem sem interrupção.
+
+## v32 — Sobre a misericórdia de Deus para com o Pecador (3º domingo depois de Pentecostes) (ciclo 3)
+
+### A. Ficha
+
+- Sermão v32, tomo 2, ordem 10 no tomo; tarefa 2-12 (o registro é feito pelo revisor, não por mim).
+- Rascunho: `oficina/rascunhos/v32.txt`. Especificação: `oficina/especificacoes/v32.json`.
+- Tamanho (ferramenta, só parágrafos): 16 parágrafos; francês 3583 palavras, português 3446 (razão 0.96; por parágrafo entre 0.92 e 1.01). 20 «M.F.» no francês, 20 «meus irmãos» no português.
+- Notas: 20 (de 1893: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20).
+- Cabeçalho: duas linhas: «TERCEIRO DOMINGO DEPOIS DE PENTECOSTES» e «Sobre a misericórdia de Deus para com o Pecador».
+- Plano do sermão: §1 introdução (as parábolas da ovelha e da dracma) e plano em dois pontos; I. (§2–§12) a grandeza da misericórdia de Deus: espera o pecador (o dilúvio, Noé), convida-o (Jerusalém, o filho pródigo), recebe-o, e por isso não se deve adiar a conversão; II. (§13–§16) o que o pecador deve fazer: aproveitar a paciência de Deus, ir ao seu encontro como São Paulo, permanecer fiel; conclusão sobre a esperança e a penitência.
+- «mon ami» no francês: 0 (cada ocorrência tem linha de tratamento no log; o início e o fim de cada trecho em «tu» e a marca de singular estão nessas linhas).
+- Parênteses de 1883: 9 no total (a ferramenta confere a igualdade por bloco); cada um tem linha no log, na ordem do texto.
+- Latim no corpo do sermão: nenhum (busca por palavras latinas comuns; só a epígrafe tem latim)
+- Este sermão é a segunda versão do mesmo tema do v31 (mesma epígrafe, mesmas parábolas); as passagens paralelas receberam a mesma tradução, conferida no v31.
+- Lições dos ciclos 1 e 2 aplicadas: citações copiadas do arquivo e `verificar-diario v32` rodado antes da entrega; «antes» literal guardado em cada mudança; «tu» só com marca de singular; «o senhor» do fiel ao pregador; vírgula depois do adjunto anteposto mantida; «il ne faut pas» de proibição; parêntese só na palavra suprida; releitura contra o francês atrás de omissões.
+
+### B. Log, parágrafo a parágrafo
+
+#### Cabeçalho e epígrafe
+
+- v32-cab-01 | estrutura | FR: «Sur la miséricorde de Dieu envers le Pécheur» | PT: «Sobre a misericórdia de Deus para com o Pecador» | duas linhas como o francês; «envers» → «para com»; a maiúscula de «Pécheur» fica como no título do francês; mesmo vocabulário da misericórdia do v31 | precedente: v31 (mesmo lote) | confiança: média
+
+- v32-epi-01 | latim | FR: «Erant autem appropinquantes ei publicani et peccatores, ut audirent illum.» | PT: «Erant autem appropinquantes ei publicani et peccatores, ut audirent illum.» | linha latina idêntica, letra por letra; a mesma epígrafe do v31, com a mesma tradução | precedente: v31 (conferido) | confiança: alta
+- v32-epi-02 | referência | FR: «(S.Luc., XV, 1.)» | PT: «(Lc 15,1)» | «S.Luc.» (sem espaço) → «Lc»; só o parêntese, sem ponto final | precedente: v31 | confiança: alta
+- v32-epi-03 | parêntese | FR: «(S.Luc., XV, 1.)» | PT: «(Lc 15,1)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §1
+
+- v32-§1-01 | vocabulário | FR: «les Scribes et les Pharisiens» | PT: «os escribas e os fariseus» | as maiúsculas do francês não passam ao português (nome comum de grupo); mesma escolha do v31 | precedente: v31 §1 | confiança: média
+- v32-§1-02 | vocabulário | FR: «en ayant égarée une» | PT: «tendo perdido uma» | «en ayant égarée une» (com o particípio «égarée» concordando) → «tendo perdido uma», como o v31 («en ayant perdu une») | precedente: v31 §1 | confiança: média
+- v32-§1-03 | vocabulário | FR: «où il n’est pas plus tôt arrivé, qu’il invite ses amis» | PT: «aonde não chegou mais cedo do que convida os seus amigos» | «ne… pas plus tôt… que» → «não… mais cedo do que»; a vírgula antes de «que» sai (seção 6.4) | precedente: seção 6.4 | confiança: média
+- v32-§1-04 | vocabulário | FR: «Quelque coupable que nous soyons, quelque déréglée que soit notre vie» | PT: «Por mais culpados que sejamos, por mais desregrada que seja a nossa vida» | «quelque… que» concessivo → «por mais… que»; mesma forma do v31 | precedente: v31 §1 | confiança: média
+- v32-§1-05 | sintaxe | FR: «je vous montrerai combien est grande la miséricorde de Dieu envers les pécheurs, et ensuite ce que le pécheur doit faire» | PT: «mostrar-vos-ei quão grande é a misericórdia de Deus para com os pecadores, e depois o que o pecador deve fazer» | mesóclise do futuro com «vos»: «mostrar-vos-ei»; «combien est grande» → «quão grande é» | precedente: nenhum | confiança: média
+
+#### §2
+
+- v32-§2-01 | estrutura | FR: «I. – Tout est engageant et consolant» | PT: «I. – Tudo é atraente e consolador» | numeração «I.» da edição; «engageant» → «atraente», como o v31 («engageant» → «atraente») | precedente: v31 §2 | confiança: alta
+- v32-§2-02 | vocabulário | FR: «elle les attend, elle les invite et les reçoit à la pénitence» | PT: «espera-os, convida-os e recebe-os à penitência» | os sujeitos «elle» (a misericórdia) somem em português; ênclise depois de dois-pontos e vírgula, sem atrator | precedente: nenhum | confiança: média
+- v32-§2-03 | parêntese | FR: «comme les serviteurs de ce père de famille, (permettez) que nous allions arracher du champ de votre Église cette ivraie» | PT: «como os servos desse pai de família, (permiti) que vamos arrancar do campo da vossa Igreja esse joio» | «(permettez)» → «(permiti)» (imperativo de «vós»); «ivraie» → «joio»; sem precedente em portugues/ | precedente: nenhum | confiança: média
+- v32-§2-04 | vocabulário | FR: «La terre : que je m’entr’ouvre pour le faire descendre tout vivant dans les enfers ? L’air : que je le suffoque ? Le feu : que je le brûle. L’eau : que je le noie.» | PT: «A terra: que eu me abra para fazê-lo descer vivo aos infernos? O ar: que eu o sufoque? O fogo: que eu o queime. A água: que eu o afogue.» | as falas das criaturas ficam elípticas, como a edição (sem «lhe diz»); os subjuntivos de pedido mantidos; «m’entr’ouvre» → «me abra» | precedente: nenhum | confiança: média
+- v32-§2-05 | erro da edição | FR: «il le soutire» | PT: «ele o suporta» | «soutire» por «souffre» (erro de impressão, lido pelo sentido; «souffrir» → «suportar», como nas outras ocorrências do francês da mesma família: «ne peuvent les souffrir» → «não os podem suportar»); alternativa: manter literalmente «o tira»; pergunta G | precedente: INSTRUCOES 6.7 | confiança: baixa
+- v32-§2-06 | vocabulário | FR: «encore pécheur je m’éloignais tous les jours de plus en plus, dit saint Augustin» | PT: «ainda pecador eu me afastava todos os dias mais e mais, diz Santo Agostinho» | citação de Santo Agostinho, paralela à do v31 §2; mesma tradução de «de plus en plus» → «mais e mais» | precedente: v31 §2 | confiança: alta
+- v32-§2-07 | vocabulário | FR: «cependant vous y aviez patience» | PT: «contudo vós tínheis paciência com isso» | «cependant» → «contudo»; «y» → «com isso» | precedente: v05 | confiança: média
+- v32-§2-08 | parêntese | FR: «(permettez)» | PT: «(permiti)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §3
+
+- v32-§3-01 | sintaxe | FR: «il ne le fait qu’à regret, dit l’Écriture» | PT: «só o faz a contragosto, diz a Escritura» | «à regret» → «a contragosto»; alternativa «com pesar» (regret → pesar); a ideia é de relutância | precedente: Escolhas gerais (regret → pesar) | confiança: baixa
+- v32-§3-02 | vocabulário | FR: «Ce repentir que Dieu témoigne» | PT: «Esse arrependimento que Deus testemunha» | «repentir» → «arrependimento»; «témoigner» → «testemunhar», como v31 («témoigne tant le désir») | precedente: v31 §4 | confiança: média
+- v32-§3-03 | erro da edição | FR: «II leur envoie Noé» | PT: «Envia-lhes Noé» | «II» por «Il» (erro de impressão), lido pelo sentido; o sujeito some em português | precedente: INSTRUCOES 6.7 | confiança: alta
+- v32-§3-04 | vocabulário | FR: «pour la leur prêcher, cette pénitence» | PT: «para lha pregar, essa penitência» | «la leur» → «lha» (lhes + a); a vírgula antes da retomada «cette pénitence» fica como a edição | precedente: nenhum | confiança: média
+- v32-§3-05 | parêntese | FR: «qui sans cesse en (voit) mourir devant ses yeux un nombre infini des morts les plus effrayantes» | PT: «que sem cessar (vê) morrer diante dos seus olhos um número infinito, das mortes mais assustadoras» | o parêntese envolve só o verbo suprido, «(vê)»; «des morts» → «das mortes» | precedente: Escolhas gerais (seção 6.5) | confiança: baixa
+- v32-§3-06 | como a edição dá | FR: «ces misérables pécheurs (sont) semblables à ces hommes dont parle l’Écriture» | PT: «esses miseráveis pecadores (são) semelhantes àqueles homens de que fala a Escritura» | frase com o verbo suprido por 1883, «(sont)» → «(são)» | precedente: Escolhas gerais | confiança: média
+- v32-§3-07 | parêntese | FR: «(voit)» | PT: «(vê)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v32-§3-08 | parêntese | FR: «(sont)» | PT: «(são)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §4
+
+- v32-§4-01 | vocabulário | FR: «s’écrie un saint Père» | PT: «exclama um santo Padre» | «saint Père» (Padre da Igreja) → «santo Padre», com «P» maiúsculo; precedente em portugues/ «santos Padres» (1 ocorrência) | precedente: portugues/ («santos Padres»; grep) | confiança: média
+- v32-§4-02 | tratamento | FR: «“ Ah ! pécheur, s’écrie un saint Père, pourquoi ne te rends-tu pas à la voix de ton Dieu qui t’appelle ? Il te tend la main» | PT: «“Ah! pecador, exclama um santo Padre, por que não te rendes à voz do teu Deus que te chama? Estende-te a mão» | o santo Padre fala a um só pecador (vocativo «pécheur», singular, e «te rends-tu», «ton Dieu», «t’appelle»): «tu»; início «Ah ! pécheur», fim «reviens, il te promet ton pardon»; depois volta ao «nous» («O qu’il est triste, M.F.») | precedente: v29 §3 | confiança: alta
+- v32-§4-03 | vocabulário | FR: «pour t’arracher de cet abîme où tes péchés t’ont précipité» | PT: «para te arrancar desse abismo em que os teus pecados te precipitaram» | «abîme» → «abismo» | precedente: nenhum | confiança: alta
+
+#### §5
+
+- v32-§5-01 | tratamento | FR: «“ O Jérusalem, tu as été une infidèle, tu t’es prostituée à l’amour impur des créatures ; néanmoins, reviens à moi et je te recevrai[^3]. ”» | PT: «“Ó Jerusalém, foste infiel, prostituíste-te ao amor impuro das criaturas; contudo, volta a mim e eu te receberei[^3].”» | Deus a Jerusalém (a cidade, vocativo singular): o francês usa «tu»; início «O Jérusalem», fim «je te recevrai»; depois «Pécheurs, vous…» volta ao «vós» | precedente: v31 §14 | confiança: alta
+- v32-§5-02 | tratamento | FR: «“ Pécheurs, vous vous êtes lassés dans la voix de l’iniquité, cependant, venez à moi et je vous soulagerai.» | PT: «“Pecadores, vos cansastes na estrada da iniquidade, contudo, vinde a mim e eu vos aliviarei.» | vocativo plural e imperativo plural: «vós»; «lassés dans la voix» → «cansastes na estrada» (por «voie»: «voix» é erro de impressão por «voie»; lido pelo sentido, caminho) | precedente: INSTRUCOES 6.7 | confiança: média
+- v32-§5-03 | erro da edição | FR: «dans la voix de l’iniquité» | PT: «na estrada da iniquidade» | «voix» (voz) por «voie» (via, caminho) em «la voie de l’iniquité»: erro de impressão lido pelo sentido (a imagem de «lassés» pede caminho); alternativa: «na voz da iniquidade» | precedente: INSTRUCOES 6.7 | confiança: média
+- v32-§5-04 | parêntese | FR: «combien le Seigneur (est doux)» | PT: «quanto o Senhor (é suave)» | o parêntese envolve o verbo e o predicado supridos, «(é suave)»; «goûter» → «saborear» | precedente: v28 (goûter → saborear) | confiança: média
+- v32-§5-05 | vocabulário | FR: «O le bon Pasteur de nos âmes !» | PT: «Ó bom Pastor das nossas almas!» | «O le bon Pasteur» → «Ó bom Pastor»; o artigo definido do francês some | precedente: nenhum | confiança: média
+- v32-§5-06 | vocabulário | FR: «accablé de lassitude auprès du puits de Jacob» | PT: «acabrunhado de cansaço junto do poço de Jacó» | «lassitude» → «cansaço»; «Jacob» → «Jacó» | precedente: v31 §9 | confiança: média
+- v32-§5-07 | parêntese | FR: «(la poursuivant) dans la personne de Madeleine» | PT: «(perseguindo-a) na pessoa de Madalena» | parêntese envolve o gerúndio com o pronome enclítico; «Madeleine» → «Madalena» | precedente: v31 §10 | confiança: média
+- v32-§5-08 | nome próprio | FR: «Voyez-le dans Jéricho, faisant d’un Zachée» | PT: «Vede-o em Jericó, fazendo de um Zaqueu» | «Jéricho» → «Jericó»; «Zachée» → «Zaqueu» | precedente: v31 §11; v27 | confiança: alta
+- v32-§5-09 | tratamento | FR: «“ O combien de fois, s’écrie-t-il, ô ingrate Jérusalem, n’ai-je pas voulu rassembler tes petits sous les ailes de ma miséricorde» | PT: «“Oh! quantas vezes, exclama, ó ingrata Jerusalém, não quis reunir os teus pequenos sob as asas da minha misericórdia» | Jesus a Jerusalém: «tu» (vocativo singular): «tes petits», «tu n’as pas voulu»; mesma passagem do v31 §14, com a mesma escolha | precedente: v31 §14 | confiança: alta
+- v32-§5-10 | parêntese | FR: «(est doux)» | PT: «(é suave)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+- v32-§5-11 | parêntese | FR: «(la poursuivant)» | PT: «(perseguindo-a)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §6
+
+- v32-§6-01 | estrutura | FR: «3° Je dis que si le pécheur» | PT: «3º Digo que, se o pecador» | a edição numera «3°» aqui (os pontos «1°» e «2°» estão em §3–§5 sem número); mantido; entra a vírgula depois de «que» antes da subordinada (seção 6.4) | precedente: seção 6.4 | confiança: média
+- v32-§6-02 | vocabulário | FR: «crimes d’iniquités» | PT: «crimes de iniquidades» | «crimes d’iniquités» → «crimes de iniquidades» (plural como o francês) | precedente: nenhum | confiança: média
+- v32-§6-03 | parêntese | FR: «(Dieu) est tout prêt à lui pardonner» | PT: «(Deus) está pronto a perdoar-lhe» | «tout prêt» → «pronto» (o «tout» de reforço some); o sujeito suprido, «(Deus)» | precedente: Escolhas gerais | confiança: média
+- v32-§6-04 | vocabulário | FR: «le dernier des esclaves» | PT: «o último dos escravos» | «esclaves» → «escravos»; o v31 usa «criados» para «valets»; aqui o francês diz «esclaves» e fica «escravos» | precedente: nenhum | confiança: média
+- v32-§6-05 | vocabulário | FR: «Qu’on apporte sa première robe pour l’en revêtir» | PT: «Que se traga a sua primeira veste para revesti-lo com ela» | «première robe» → «primeira veste», como o v31; «qu’on» → «que se» | precedente: v31 §16 | confiança: média
+- v32-§6-06 | vocabulário | FR: «elle le baise, en le favorisant» | PT: «beija-o, favorecendo-o» | «baiser» (antigo, beijar) → «beijar»; ênclise depois de vírgula, sem atrator | precedente: nenhum | confiança: média
+- v32-§6-07 | parêntese | FR: «(Dieu)» | PT: «(Deus)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §7
+
+- v32-§7-01 | como a edição dá | FR: «Voilà, M.F., la manière dont la justice de Dieu traite le pécheur.» | PT: «Eis, meus irmãos, a maneira como a justiça de Deus trata o pecador.» | «justice» no francês (a edição); mantida «justiça», embora o contexto seja de misericórdia; alternativa «misericórdia»; registrado como a edição dá e posto em G | precedente: como a edição dá (INSTRUCOES 6.6) | confiança: média
+- v32-§7-02 | vocabulário | FR: «N’importe, dira ce bon Père» | PT: «Não importa, dirá esse bom Pai» | «n’importe» → «não importa» | precedente: nenhum | confiança: alta
+
+#### §8
+
+- v32-§8-01 | vocabulário | FR: «Non, M.F., ne différons plus de retourner à Dieu» | PT: «Não, meus irmãos, não adiemos mais o voltar a Deus» | «différer de» → «adiar o»; a negação de «ne… plus» → «não… mais» | precedente: nenhum | confiança: média
+- v32-§8-02 | vocabulário | FR: «Dire que rien ne presse, que vous avez le temps, n’est-ce pas, M.F., raisonner comme des insensés ?» | PT: «Dizer que nada urge, que tendes tempo, não é, meus irmãos, raciocinar como insensatos?» | «n’est-ce pas» (pergunta retórica de «c’est») → «não é»; a vírgula depois de «pas» e o vocativo ficam; «insensés» → «insensatos» | precedente: nenhum | confiança: média
+- v32-§8-03 | vocabulário | FR: «Voyez, de quoi êtes-vous capables quand vous êtes malades ?» | PT: «Vede, de que sois capazes quando estais doentes?» | «vous êtes» → «sois», auditório plural | precedente: nenhum | confiança: média
+
+#### §9
+
+- v32-§9-01 | interjeição | FR: «Eh bien, M.F., ne sommes-nous pas trop malheureux» | PT: «Pois bem, meus irmãos, não somos infelizes demais» | «Eh bien,» → «Pois bem,»; «trop malheureux» → «infelizes demais» | precedente: v07 §2 | confiança: alta
+- v32-§9-02 | vocabulário | FR: «un monceau de pourriture» | PT: «um montão de podridão» | «monceau» → «montão»; «pourriture» → «podridão» | precedente: nenhum | confiança: média
+- v32-§9-03 | vocabulário | FR: «la pâture des plus vils animaux» | PT: «pasto dos mais vis animais» | «pâture» → «pasto»; «vils» → «vis» | precedente: nenhum | confiança: média
+- v32-§9-04 | vocabulário | FR: «n’avez pas recours à la pénitence» | PT: «não recorreis à penitência» | a negação de duas orações: «n’employez-vous pas… et n’avez pas recours» → «não empregais… e não recorreis» | precedente: nenhum | confiança: média
+
+#### §10
+
+- v32-§10-01 | parêntese | FR: «quelque grands pécheurs que vous soyez, (vous ne) voudriez pas mourir dans le péché» | PT: «por mais grandes pecadores que sejais, (não) quereríeis morrer no pecado» | «(vous ne)» → «(não)»: o parêntese de 1883 envolve o sujeito e a primeira partícula da negação; em português só a negação aparece; «grands pécheurs» (concessiva com o plural «vous») → «grandes pecadores» | precedente: Escolhas gerais (seção 6.5) | confiança: baixa
+- v32-§10-02 | vocabulário | FR: «Croyez-vous que, dans la suite, Dieu sera plus disposé à vous pardonner» | PT: «Credes que, mais tarde, Deus estará mais disposto a perdoar-vos» | «dans la suite» → «mais tarde» | precedente: nenhum | confiança: média
+- v32-§10-03 | parêntese | FR: «(vous ne)» | PT: «(não)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §11
+
+- v32-§11-01 | estrutura | FR: «II. Peut-être que vous vous rassurez» | PT: «II. Talvez vos tranquilizeis» | a edição põe «II.» sem travessão aqui; mantido sem travessão; «peut-être que» → «talvez» com subjuntivo | precedente: nenhum | confiança: média
+- v32-§11-02 | vocabulário | FR: «les jugements de Dieu» | PT: «os juízos de Deus» | «jugements» → «juízos» | precedente: v07 §10; v19 §8 (conferido) | confiança: alta
+- v32-§11-03 | vocabulário | FR: «par la bouche du Sage» | PT: «pela boca do Sábio» | «le Sage» (o autor da Sabedoria/Eclesiástico) → «o Sábio»; sem precedente exato | precedente: nenhum | confiança: média
+- v32-§11-04 | vocabulário | FR: «les vierges sages» | PT: «as virgens prudentes» | «vierges sages» → «virgens prudentes», e «vierges folles» → «virgens loucas», como os precedentes do português | precedente: portugues/ («virgens prudentes», «virgens loucas»; grep conferido) | confiança: alta
+- v32-§11-05 | como a edição dá | FR: «elles eurent beau prier l’époux de leur ouvrir ; il leur répondit» | PT: «por mais que rogassem ao esposo que lhes abrisse; ele lhes respondeu» | «eurent beau» → «por mais que rogassem»: a oração fica sem principal ligada, como a edição; o ponto e vírgula fica | precedente: como a edição dá | confiança: média
+- v32-§11-06 | parêntese | FR: «mais (il est) trop tard» | PT: «mas (é) tarde demais» | «(il est)» → «(é)»; o sujeito impessoal some em português | precedente: Escolhas gerais (seção 6.5) | confiança: média
+- v32-§11-07 | parêntese | FR: «(il est)» | PT: «(é)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §12
+
+- v32-§12-01 | vocabulário | FR: «Ne devons-nous pas craindre que le premier péché que nous commettrons ne mette le sceau à notre réprobation !» | PT: «Não devemos temer que o primeiro pecado que cometermos ponha o selo à nossa reprovação!» | «réprobation» → «reprovação», como o v30 §15; a pergunta termina em ponto de exclamação, como a edição | precedente: v30 §15 (mesmo lote) | confiança: média
+- v32-§12-02 | erro da edição | FR: «ce seul péché sera l’auteur qu’ils souffriront» | PT: «esse só pecado será o autor do que sofrerão» | «l’auteur qu’ils souffriront» (frase sem preposição, erro de impressão ou de transcrição por «l’auteur de ce qu’ils souffriront»), lido pelo sentido; alternativa: «será a causa do que sofrerão»; pergunta G | precedente: INSTRUCOES 6.7 | confiança: baixa
+- v32-§12-03 | vocabulário | FR: «les voleurs ne sont pas punis également ; les uns vieillissent dans le brigandage» | PT: «os ladrões não são punidos igualmente; uns envelhecem no banditismo» | «brigandage» → «banditismo» | precedente: nenhum | confiança: média
+- v32-§12-04 | vocabulário | FR: «D’ailleurs, M.F., savons-nous le nombre de péchés que Dieu veut souffrir de nous» | PT: «Aliás, meus irmãos, sabemos o número de pecados que Deus quer suportar de nós» | «d’ailleurs» → «aliás»; «souffrir» → «suportar» | precedente: nenhum | confiança: média
+
+#### §13
+
+- v32-§13-01 | vocabulário | FR: «il n’y a plus qu’un petit filet par lequel la miséricorde suspend» | PT: «já só há um pequeno fio pelo qual a misericórdia suspende» | «petit filet» → «pequeno fio»; «ne… plus que» → «já só» | precedente: nenhum | confiança: média
+- v32-§13-02 | tratamento | FR: «Ah ! misérable pécheur, mépriserez-vous toujours les richesses de sa patience» | PT: «Ah! miserável pecador, desprezareis sempre as riquezas da sua paciência» | vocativo singular com verbo no plural («mépriserez-vous»): o francês usa «vous» de cortesia; fica «vós» (sem marca de singular que exija o «tu»: o verbo é plural); R-v27-01 | precedente: R-v27-01 | confiança: média
+- v32-§13-03 | vocabulário | FR: «dit le saint Apôtre» | PT: «diz o santo Apóstolo» | «saint Apôtre» → «santo Apóstolo» | precedente: nenhum | confiança: alta
+
+#### §14
+
+- v32-§14-01 | como a edição dá | FR: «“ Dieu, dit saint Ambroise, s’engage à nous pardonner» | PT: «“Deus, diz Santo Ambrósio, empenha-se em perdoar-nos» | a aspa de abertura da citação de Santo Ambrósio nunca é fechada na edição (a aspa seguinte, «“ Vous avez ouï parler», é de São Paulo, e fecha antes de «Oui, M.F.»); mantida a aspa como a edição, sem fechar | precedente: como a edição dá (INSTRUCOES 6.6) | confiança: média
+- v32-§14-02 | tratamento | FR: «Saul, Saul, pourquoi me persécutes-tu ? Je suis ton Sauveur et ton Dieu, contre qui tu tournes ta rage» | PT: «Saulo, Saulo, por que me persegues? Eu sou o teu Salvador e o teu Deus, contra quem voltas a tua raiva» | a voz de Cristo a Saulo: «tu» (vocativo «Saul, Saul», singular) | precedente: v31 §20 | confiança: alta
+- v32-§14-03 | vocabulário | FR: «Vous avez ouï parler de ma conduite» | PT: «Ouvistes falar da minha conduta» | «ouï parler» → «ouvistes falar» | precedente: nenhum | confiança: média
+- v32-§14-04 | vocabulário | FR: «le saint homme Job» | PT: «o santo homem Jó» | «Job» → «Jó» (como a nota 19, «Jó 14,16») | precedente: portugues/ («Jó 7,1.», conferido) | confiança: alta
+
+#### §15
+
+- v32-§15-01 | vocabulário | FR: «n’être plus à charge à la miséricorde divine» | PT: «não ser mais um peso para a misericórdia divina» | «être à charge» → «ser um peso» | precedente: nenhum | confiança: média
+- v32-§15-02 | vocabulário | FR: «d’avoir fait éclater en lui son infinie miséricorde» | PT: «por ter feito brilhar nele a sua infinita misericórdia» | «faire éclater» → «fazer brilhar» (R-v28-09) | precedente: v28 (R-v28-09) | confiança: média
+
+#### §16
+
+- v32-§16-01 | pontuação | FR: «Heureux, M.F., si nous correspondons aux soins» | PT: «Felizes, meus irmãos, se correspondemos aos cuidados» | frase sem verbo principal, como a edição | precedente: como a edição dá | confiança: média
+- v32-§16-02 | como a edição dá | FR: «Ce que je vous souhaite.» | PT: «O que vos desejo.» | a edição omite o «C’est» (os v30 e v31 têm «C’est ce que je vous souhaite»); mantida a frase sem «é», como a edição dá | precedente: como a edição dá (INSTRUCOES 6.6) | confiança: média
+- v32-§16-03 | vocabulário | FR: «faire pénitence sans espérer, c’est le partage des démons» | PT: «fazer penitência sem esperar é o quinhão dos demônios» | «partage» → «quinhão»; sem vírgula antes de «é» (dentro do «c’est», seção 6.4) | precedente: v29 §13 («partage» → «quinhão») | confiança: média
+
+#### Notas
+
+- v32-not-01 | nota | FR: «ECLLE., III, 27.» | PT: «Eclo 3,27.» | «ECLLE.» (erro de impressão por «ECCLE.») → «Eclo» (Eclesiástico, abreviatura brasileira); a vírgula depois da abreviatura sai | precedente: INSTRUCOES 6.7 | confiança: média
+- v32-not-02 | nota | FR: «ROM. II, 45.» | PT: «Rm 2,45.» | a edição dá «45» (talvez «4-5»); mantido como a edição dá, sem corrigir; a hipótese «Rm 2,4-5» fica em G | precedente: como a edição dá | confiança: baixa
+- v32-not-03 | nota | FR: «LUC. XVII, 27. ; I PET. III, 20.» | PT: «Lc 17,27; 1Pd 3,20.» | «I PET.» → «1Pd»; o ponto antes do ponto e vírgula sai (a pontuação da referência é normalizada) | precedente: v29 nota 5 | confiança: média
+- v32-not-04 | nota | FR: «SAP. V, 7 ; MATTH. XI, 28-30.» | PT: «Sb 5,7; Mt 11,28-30.» | «SAP.» → «Sb» (Sabedoria) | precedente: nenhum | confiança: média
+- v32-not-05 | nota | FR: «PS. CII, 17.» | PT: «Sl 102,17.» | salmo na numeração da Vulgata, com algarismos arábicos (seção 6.8) | precedente: seção 6.8 | confiança: alta
+- v32-not-06 | referência | FR: «GEN. VI, 7.» | PT: «Gn 6,7.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v32-not-07 | referência | FR: «LUC. XVII, 27. ; I PET. III, 20.» | PT: «Lc 17,27; 1Pd 3,20.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v32-not-08 | referência | FR: «JER. III, 1.» | PT: «Jr 3,1.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v32-not-09 | referência | FR: «SAP. V, 7 ; MATTH. XI, 28-30.» | PT: «Sb 5,7; Mt 11,28-30.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v32-not-10 | referência | FR: «JOAN. IV.» | PT: «Jo 4.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v32-not-11 | referência | FR: «LUC. VII.» | PT: «Lc 7.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v32-not-12 | referência | FR: «Ibid. XIX.» | PT: «Ibid. 19.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v32-not-13 | referência | FR: «MATTH. IX, 13.» | PT: «Mt 9,13.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v32-not-14 | referência | FR: «Ibid. XXIII, 37.» | PT: «Ibid. 23,37.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v32-not-15 | referência | FR: «LUC. XV.» | PT: «Lc 15.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v32-not-16 | referência | FR: «ECLLE., III, 27.» | PT: «Eclo 3,27.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v32-not-17 | referência | FR: «ECCLI. V, 9.» | PT: «Eclo 5,9.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v32-not-18 | referência | FR: «MATTH. XXIV, 50.» | PT: «Mt 24,50.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v32-not-19 | referência | FR: «MARC. XIII, 36.» | PT: «Mc 13,36.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v32-not-20 | referência | FR: «MATTH. XXV.» | PT: «Mt 25.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v32-not-21 | referência | FR: «ROM. II, 45.» | PT: «Rm 2,45.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v32-not-22 | referência | FR: «GAL. I, 13.» | PT: «Gl 1,13.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v32-not-23 | referência | FR: «ACT. XXII, 6-7.» | PT: «At 22,6-7.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v32-not-24 | referência | FR: «JOB. XIV, 16.» | PT: «Jó 14,16.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+- v32-not-25 | referência | FR: «PS. CII, 17.» | PT: «Sl 102,17.» | referência bíblica em forma brasileira, capítulo e versículo como a edição dá (seção 6.8) | precedente: seção 6.8 das instruções | confiança: alta
+
+#### Varredura de colocação pronominal (R-v27-03)
+
+Varri o rascunho atrás de pronome átono enclítico a verbo finito, olhando as três palavras antes (depois da última pausa) para achar atrator («não», «que», «se», «quando», «já», «nunca», «só», «como», «onde» e afins). Cada caso:
+
+- v32-var-01 | sintaxe | PT: «procurá-la» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v32-var-02 | sintaxe | PT: «apressemo-nos» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v32-var-03 | sintaxe | PT: «espera-os» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v32-var-04 | sintaxe | PT: «convida-os» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v32-var-05 | sintaxe | PT: «recebe-os» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v32-var-06 | sintaxe | PT: «contenta-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v32-var-07 | sintaxe | PT: «Avisa-os» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v32-var-08 | sintaxe | PT: «Envia-lhes» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v32-var-09 | sintaxe | PT: «Estende-te» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v32-var-10 | sintaxe | PT: «Rendamo-nos» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v32-var-11 | sintaxe | PT: «prostituíste-te» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v32-var-12 | sintaxe | PT: «Vejamo-lo» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v32-var-13 | sintaxe | PT: «lança-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v32-var-14 | sintaxe | PT: «ponde-me» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v32-var-15 | sintaxe | PT: «beija-o» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v32-var-16 | sintaxe | PT: «restabelece-o» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v32-var-17 | sintaxe | PT: «Repete-nos» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v32-var-18 | sintaxe | PT: «apressemo-nos» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v32-var-19 | sintaxe | PT: «concedeu-lhe» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v32-var-20 | sintaxe | PT: «ensinou-lhe» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v32-var-21 | sintaxe | PT: «manifestou-lhe» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v32-var-22 | sintaxe | PT: «ameaçou-o» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v32-var-23 | sintaxe | PT: «empenha-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+
+
+### C. Segunda leitura
+
+Reli os 16 parágrafos e as notas ao lado do francês, frase por frase, depois de escrito o rascunho. Nenhuma frase foi omitida nem acrescentada. Mudanças feitas na segunda leitura (cada «antes» é o texto do rascunho antes da mudança, e consta da especificação):
+
+- (nenhuma além das registradas no log)
+
+### D. Medida e avisos
+
+Saída de `medir-rascunho v32`:
+
+```
+== v32: 16 parágrafos; erros 0; avisos 0
+```
+
+Nenhum aviso. A contagem de frases ficou dentro do limite em todos os parágrafos; nenhuma frase foi omitida.
+
+### E. Precedentes conferidos
+
+Greps feitos em `portugues/` e em `oficina/rascunhos/`:
+
+- Passagens paralelas do v31 (parábolas da ovelha e da dracma, Adão, Noé, o filho pródigo, a conversão de São Paulo) comparadas linha a linha com o rascunho do v31; mesma tradução.
+- «virgens prudentes» e «virgens loucas»: confirmadas em portugues/.
+- «santos Padres»: 1 ocorrência em portugues/, confirmada.
+- «Jó 7,1.» confirma «Jó» nas notas; «Jn», «Sl», «Mt», «Lc» e «At» confirmados nas notas anteriores.
+- NÃO achei precedente para: «joio», «Sábio» (o Sábio), «banditismo», «Eclo», «Sb», «a contragosto» (com «regret» → «pesar» como alternativa). Ficam registrados como sem precedente, com a escolha em G.
+- Escolhas gerais usadas sem grep específico: «Hélas» → «Ai», «Eh bien» → «Pois bem», «M.F.» → «meus irmãos»; grep específico não feito.
+
+### F. Rascunho da entrada do diário oficial
+
+**v32 — 3º domingo depois de Pentecostes, sobre a misericórdia de Deus para com o Pecador (tomo 2, ordem 10).** Tradução do francês, com a mesma epígrafe do v31 (Lc 15,1), em 16 parágrafos e 20 notas (todas de 1893, referências bíblicas). Escolhas: vocabulário da misericórdia igual ao do v31; o «tu» de Deus e do santo Padre ao pecador onde o francês o dá; dois lugares lidos pelo sentido como erro da edição («il le soutire», «voix de l’iniquité»), com a alternativa em G.
+
+### G. Perguntas ao revisor
+
+- v32-G-01 | «il le soutire» (§2): lido como «il le souffre» → «ele o suporta»; alternativa literal «ele o tira». Confirma a leitura?
+- v32-G-02 | «dans la voix de l’iniquité» (§5): lido como «voie» → «na estrada da iniquidade»; alternativa «na voz da iniquidade». Confirma?
+- v32-G-03 | «sera l’auteur qu’ils souffriront» (§12): lido «autor do que sofrerão»; alternativa «causa do que sofrerão».
+- v32-G-04 | «la justice de Dieu traite le pécheur» (§7), em contexto de misericórdia: mantida «justiça», como a edição dá; alternativa «misericórdia».
+- v32-G-05 | Nota 16, «ROM. II, 45.»: mantido «Rm 2,45.» como a edição dá; a leitura «Rm 2,4-5» é só hipótese.
+- v32-G-06 | «a contragosto» (§3) para «à regret»: alternativa «com pesar» (regret → pesar).
+
+### H. Entrega
+- Medida: v32: 16 parágrafos; erros 0; avisos 0.
+- Especificação: v32: especificação com 0 problema(s).
+- Diário: v32: diário com 0 citação(ões) que não estão nos textos.
+- Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 605 # fail 0 
+- Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
+- Lote v29 a v38: este sermão está entregue; os seguintes seguem sem interrupção.
