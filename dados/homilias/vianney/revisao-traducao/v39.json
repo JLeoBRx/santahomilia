@@ -1,0 +1,592 @@
+{
+ "_leia": "Conferência da tradução de um sermão (Etapa 2): a segunda leitura com o francês, as mudanças que ela fez, as dúvidas de tradução e o exame de cada aviso da verificação automática (traducao.py). Os hashes amarram o registro aos dois textos: se um mudar, a conferência tem de ser refeita.",
+ "sermao": "v39",
+ "tarefa": "2-13",
+ "data": "2026-12-22",
+ "original": "frances/v39.txt",
+ "traducao": "portugues/v39.txt",
+ "sha256_original": "82645661e32ed7858268001bb1ddc27ad8dc33ee4185c5106043007a633714bb",
+ "sha256_traducao": "8a58563c6580c36c761201c53e262449e2dfec3c747984f8556fe74e5c581a23",
+ "como": "Tradução e segunda leitura do projeto (inteligência artificial), parágrafo a parágrafo, ao lado do francês; verificação automática com traducao.py. Não substitui revisão humana independente.",
+ "paragrafos_conferidos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16
+ ],
+ "notas_conferidas": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "mudancas_na_segunda_leitura": [
+  {
+   "bloco": "paragrafo 5",
+   "antes": "Conta-se por São João Clímaco[^3] que",
+   "depois": "Conta São João Clímaco[^3] que",
+   "motivo": "R-v39-01 (revisor): «Il est rapporté par X, que» → «Conta X que», como em v30 («Conta o Papa Pio II que»); «Conta-se por» não é português corrente"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "“Onde credes estar agora, meu pai?”",
+   "depois": "“Onde o senhor crê estar agora, meu pai?”",
+   "motivo": "R-v39-02 (revisor): G-03: os religiosos falam a um só, o abade; monge ao superior → «meu pai… o senhor» (6.2, v14, v26). Ser vários os que falam não faz o «vous» plural"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "“Não o temeis?”",
+   "depois": "“O senhor não o teme?”",
+   "motivo": "R-v39-03 (revisor): G-03, como R-v39-02"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "talvez menos, não verão, como o ímpio Baltasar[^5],",
+   "depois": "talvez menos, verão bem, como o ímpio Baltasar[^5],",
+   "motivo": "R-v39-04 (revisor): R-L3-03 (6.4): «ne verront-ils pas … maisons.» é pergunta retórica que afirma, fechada com ponto; «não verão» dizia o contrário do pregador"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "para (lhe dar) esperança do céu",
+   "depois": "para (lhe fazer) esperar o céu",
+   "motivo": "R-v39-05 (revisor): 6.5: o parêntese guarda as palavras supridas por 1883, «(lui faire)», e o verbo de fora fica o do francês, «espérer»"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "Jesus Cristo virará a página, em que verá escritos",
+   "depois": "Jesus Cristo virará a página em que verá escritos",
+   "motivo": "R-v39-06 (revisor): 6.4 (Ficam): a relativa sem vírgula no francês («le feuillet où il verra») fica sem vírgula"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "Ai, quão grande será o número, e só nesse momento",
+   "depois": "Ai, quão grande será o número e só nesse momento",
+   "motivo": "R-v39-07 (revisor): 6.4: a vírgula antes de «e» não está em 1883 («sera grand et ce ne sera»)"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "Quantas missas não fizeram faltar ao seu pastor!",
+   "depois": "Quantas missas não fizeram faltar ao seu pastor?",
+   "motivo": "R-v39-08 (revisor): 6.4: 1883 fecha com «?» («fait manquer à leur berger ?»); a troca por «!» não estava no log"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "“Ah! Senhor, não tereis piedade de mim, fazei-me",
+   "depois": "“Ah! Senhor, tende piedade de mim, fazei-me",
+   "motivo": "R-v39-09 (revisor): G-04 e R-L3-03: «n’aurez-vous pas pitié de moi» é súplica que afirma; «não tereis piedade» dizia o contrário"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "Jesus Cristo pôr-lhe-á de novo diante dos olhos, ao pecador, todas as orações",
+   "depois": "Jesus Cristo porá de novo diante dos olhos do pecador todas as orações",
+   "motivo": "R-v39-10 (revisor): 6.4 (Saem): a vírgula entre o verbo e o objeto sai; com ela, o «lhe» antecipado e o «ao pecador» solto não tinham razão de ser"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "Eis. É 1º entrar",
+   "depois": "Ei-lo. É 1º entrar",
+   "motivo": "R-v39-11 (revisor): «Le voici.» → «Ei-lo.», como em v09 e v14 («Ei-lo:»); «Eis.» sozinho não fecha a frase em português"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "desses amos e amas,",
+   "depois": "desses patrões e patroas,",
+   "motivo": "R-v39-12 (revisor): «maîtres et maîtresses» (da casa) → «patrões e patroas», forma da casa desde o v07"
+  }
+ ],
+ "duvidas_de_traducao": [
+  {
+   "bloco": "epigrafe",
+   "frances": "Redde rationem villicationis tuæ / Rendez-moi compte de votre administration. / (S.Luc, XVI, 2.)",
+   "traducao": "Redde rationem villicationis tuæ / Prestai-me contas da vossa administração. / (Lc 16,2)",
+   "nota": "latim idêntico; a linha francesa traduz-se em «vós» como ela dá; «(S.Luc, XVI, 2.)» → «(Lc 16,2)» sem ponto; sem precedente do mesmo versículo"
+  },
+  {
+   "bloco": "cabecalho",
+   "frances": "Sur le jugement particulier",
+   "traducao": "Sobre o juízo particular",
+   "nota": "«jugement» → «juízo»; sem precedente de «juízo particular» em portugues/ (só «juízo geral»)"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "cet économe",
+   "traducao": "esse ecônomo",
+   "nota": "«économe» → «ecônomo», por v17; alternativa «administrador» (v33); G"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "il y aurait de quoi jeter dans le désespoir",
+   "traducao": "haveria com que lançar no desespero",
+   "nota": "«de quoi» → «com que»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "Non, non, mon ami, vous ne le croyez pas",
+   "traducao": "Não, não, meu amigo, tu não o crês",
+   "nota": "«tu» a partir de «mon ami» (R-L3-01); termina em «tão grande desgraça»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "dam le cas de tomber en enfer continuellement",
+   "traducao": "continuamente em risco de cair no inferno",
+   "nota": "erro da edição: «dam» por «dans»; lido pelo sentido"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "le sceau de son immortalité et le cachet de son éternité",
+   "traducao": "o selo da sua imortalidade e o sinete da sua eternidade",
+   "nota": "«cachet» → «sinete»; alternativa «carimbo»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "sur (votre) dette, (au point) où",
+   "traducao": "sobre (a vossa) dívida, (no ponto) em que",
+   "nota": "parênteses de 1883: «(a vossa)» envolve o artigo que o português exige"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "mais qu’ayant été instruit par une mère sage",
+   "traducao": "mas que, tendo sido instruído por uma mãe sábia",
+   "nota": "anacoluto da edição, mantido; vírgula depois de «que» entra"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "comme Notre-Dame de Fourvière, saint François Régis, et ailleurs...",
+   "traducao": "como Nossa Senhora de Fourvière, São Francisco Régis, e outros lugares...",
+   "nota": "nome do santo como o francês dá; a forma de uso é «São João Francisco Régis»; G"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "dans les jeux, dans les cabarets",
+   "traducao": "aos jogos, às tabernas",
+   "nota": "«cabaret» → «taberna»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "Savez-vous, M.F., ce que vous... ?",
+   "traducao": "Sabeis, meus irmãos, o que vós...?",
+   "nota": "frase interrompida da edição, mantida"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "Il est rapporté par saint Jean Climaque[^3], qu’un anachorète",
+   "traducao": "Conta São João Clímaco[^3] que um anacoreta",
+   "nota": "«Il est rapporté» → «Conta-se» (6.3)"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "“ Ah ! mon ami, regarde cette croix",
+   "traducao": "“Ah! meu amigo, olha esta cruz",
+   "nota": "«tu» do próprio francês, dentro da fala de São Gregório"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "Ah ! pécheur ingrat, nous dira-t-il, vigne infructueuse, arbre stérile",
+   "traducao": "Ah! pecador ingrato, nos dirá ele, vinha infrutífera, árvore estéril",
+   "nota": "Jesus Cristo ao pecador: «tu» (R-L3-01)"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "Où croyez-vous être maintenant, mon père ?",
+   "traducao": "Onde o senhor crê estar agora, meu pai?",
+   "nota": "religiosos ao abade: «meu pai» e «vós» no plural dos religiosos; G [«traducao» acertada por R-v39-02]"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "pour séduire cette personne ....",
+   "traducao": "para seduzir essa pessoa ....",
+   "nota": "quatro pontos como a edição dá"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "Veux-tu me demander pardon et je te pardonnerai.",
+   "traducao": "Queres pedir-me perdão e eu te perdoarei.",
+   "nota": "«tu» do próprio francês, Jesus Cristo ao moribundo"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "“ Eh bien ! lui dit Jésus-Christ, en lui jetant",
+   "traducao": "“Pois bem, lhe disse Jesus Cristo, lançando-lhe",
+   "nota": "«Eh bien !» → «Pois bem,»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "et, sans pouvoir trouver une seule excuse.",
+   "traducao": "e, sem poder achar uma só desculpa.",
+   "nota": "frase sem verbo principal, como a edição dá"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "demander vengeance à ce moment Hélas ! si le saint roi David",
+   "traducao": "pedir vingança nesse momento Ai, se o santo rei Davi",
+   "nota": "a edição não fecha a frase antes de «Hélas !»; mantido sem ponto"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "Hélas ! (qu’il y aura) de quoi rendre compte !",
+   "traducao": "Ai, (quanto haverá) de que prestar contas!",
+   "nota": "parêntese de 1883 que cobre «quanto haverá»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "Pour bien vous faire sentir combien le bon Dieu nous jugera rigoureusement ; ce qui n’est pas difficile à croire...",
+   "traducao": "Para vos fazer sentir bem quão rigorosamente o bom Deus nos julgará; o que não é difícil de crer...",
+   "nota": "anacoluto da edição, mantido"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "Ne sachant plus comment s’y prendre",
+   "traducao": "Não sabendo mais como proceder",
+   "nota": "«s’y prendre» → «proceder» (R-v38-03)"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "Ah ! Seigneur, n’aurez-vous pas pitié de moi, faites-moi souffrir tout ce que vous voudrez",
+   "traducao": "Ah! Senhor, tende piedade de mim, fazei-me sofrer tudo o que quiserdes",
+   "nota": "súplica a Deus, sem «?»; fica como a edição dá, em «vós»; G [«traducao» acertada por R-v39-09]"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "fameusement[^7] aveugles",
+   "traducao": "famosamente[^7] cegos",
+   "nota": "«fameusement» guardado no texto; a nota 7 de 1883 o explica; G"
+  },
+  {
+   "bloco": "nota 1",
+   "frances": "Breves dies hominis sunt ;numerus mensium ejus apud te est. Job, XIV, 5.",
+   "traducao": "Breves dies hominis sunt; numerus mensium ejus apud te est. Jó 14,5.",
+   "nota": "latim com a pontuação brasileira; o «;» sem espaço depois, na edição, é erro de impressão"
+  },
+  {
+   "bloco": "nota 3",
+   "frances": "L’Echelle Sainte, septième degré.",
+   "traducao": "L’Echelle Sainte, sétimo degrau.",
+   "nota": "título de obra fica; «degré» → «degrau» por v14"
+  },
+  {
+   "bloco": "nota 5",
+   "frances": "DAN. V.",
+   "traducao": "Dn 5.",
+   "nota": "«DAN.» → «Dn», capítulo 5, sem versículo, como a edição"
+  }
+ ],
+ "avisos_examinados": {
+  "nota 1 1893: francês": {
+   "aviso": "palavras francesas na tradução: est",
+   "exame": "A palavra «est» é do latim da Vulgata («apud te est») e não é francesa; o latim fica letra por letra (seção 6.8)."
+  },
+  "nota 4 1893: francês": {
+   "aviso": "palavras francesas na tradução: des",
+   "exame": "A palavra «des» é do título de obra («Vie des Pères du désert»), que fica como está (seção 6.8)."
+  },
+  "paragrafo 11: frases": {
+   "aviso": "frases 32 no francês, 24 na tradução",
+   "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 32 e o português 24. A diferença de 8 vem de: «Hélas !» (8), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  },
+  "paragrafo 12: frases": {
+   "aviso": "frases 11 no francês, 8 na tradução",
+   "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 11 e o português 8. A diferença de 3 vem de: «Hélas !» (3), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  },
+  "paragrafo 13: frases": {
+   "aviso": "frases 23 no francês, 20 na tradução",
+   "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 23 e o português 20. A diferença de 3 vem de: «Hélas !» (2), «Eh bien !» (1) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  },
+  "paragrafo 16: frases": {
+   "aviso": "frases 10 no francês, 8 na tradução",
+   "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 10 e o português 8. A diferença de 2 vem de: «Hélas !» (1), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  },
+  "paragrafo 3: frases": {
+   "aviso": "frases 59 no francês, 55 na tradução",
+   "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 59 e o português 55. A diferença de 4 vem de: «Hélas !» (4), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  },
+  "paragrafo 5: frases": {
+   "aviso": "frases 67 no francês, 59 na tradução",
+   "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 67 e o português 59. A diferença de 8 vem de: «Hélas !» (7), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida. Mais uma frase no francês: em «ce que vous... ?» a edição põe espaço antes do «?», e a ferramenta conta o «?» sozinho como frase; em português («vós...?») não há esse espaço."
+  },
+  "paragrafo 7: frases": {
+   "aviso": "frases 10 no francês, 7 na tradução",
+   "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 10 e o português 7. A diferença de 3 vem de: «Hélas !» (3), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  },
+  "paragrafo 8: frases": {
+   "aviso": "frases 15 no francês, 10 na tradução",
+   "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 15 e o português 10. A diferença de 5 vem de: «Hélas !» (4), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida. Mais uma frase no francês: em «M.F... !» o «!» vem depois de um espaço e a ferramenta o conta sozinho; em português («meus irmãos...!») não."
+  },
+  "paragrafo 9: frases": {
+   "aviso": "frases 35 no francês, 30 na tradução",
+   "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 35 e o português 30. A diferença de 5 vem de: «Hélas !» (4), «Eh bien !» (1) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  }
+ },
+ "medidas": [
+  {
+   "bloco": "paragrafo 1",
+   "palavras": [
+    201,
+    189
+   ],
+   "razao": 0.94,
+   "frases": [
+    6,
+    6
+   ],
+   "mf_irmaos": [
+    5,
+    5
+   ]
+  },
+  {
+   "bloco": "paragrafo 2",
+   "palavras": [
+    258,
+    239
+   ],
+   "razao": 0.93,
+   "frases": [
+    11,
+    10
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 3",
+   "palavras": [
+    630,
+    589
+   ],
+   "razao": 0.93,
+   "frases": [
+    59,
+    55
+   ],
+   "mf_irmaos": [
+    5,
+    5
+   ]
+  },
+  {
+   "bloco": "paragrafo 4",
+   "palavras": [
+    556,
+    510
+   ],
+   "razao": 0.92,
+   "frases": [
+    18,
+    17
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 5",
+   "palavras": [
+    987,
+    908
+   ],
+   "razao": 0.92,
+   "frases": [
+    67,
+    59
+   ],
+   "mf_irmaos": [
+    5,
+    5
+   ]
+  },
+  {
+   "bloco": "paragrafo 6",
+   "palavras": [
+    90,
+    94
+   ],
+   "razao": 1.04,
+   "frases": [
+    4,
+    3
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 7",
+   "palavras": [
+    142,
+    136
+   ],
+   "razao": 0.96,
+   "frases": [
+    10,
+    7
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 8",
+   "palavras": [
+    218,
+    207
+   ],
+   "razao": 0.95,
+   "frases": [
+    15,
+    10
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 9",
+   "palavras": [
+    603,
+    559
+   ],
+   "razao": 0.93,
+   "frases": [
+    35,
+    30
+   ],
+   "mf_irmaos": [
+    4,
+    4
+   ]
+  },
+  {
+   "bloco": "paragrafo 10",
+   "palavras": [
+    162,
+    152
+   ],
+   "razao": 0.94,
+   "frases": [
+    11,
+    10
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 11",
+   "palavras": [
+    499,
+    433
+   ],
+   "razao": 0.87,
+   "frases": [
+    32,
+    24
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 12",
+   "palavras": [
+    158,
+    150
+   ],
+   "razao": 0.95,
+   "frases": [
+    11,
+    8
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 13",
+   "palavras": [
+    432,
+    406
+   ],
+   "razao": 0.94,
+   "frases": [
+    23,
+    20
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 14",
+   "palavras": [
+    213,
+    201
+   ],
+   "razao": 0.94,
+   "frases": [
+    16,
+    15
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 15",
+   "palavras": [
+    238,
+    221
+   ],
+   "razao": 0.93,
+   "frases": [
+    8,
+    8
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 16",
+   "palavras": [
+    116,
+    112
+   ],
+   "razao": 0.97,
+   "frases": [
+    10,
+    8
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  }
+ ]
+}

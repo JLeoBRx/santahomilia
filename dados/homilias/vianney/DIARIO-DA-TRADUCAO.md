@@ -2607,3 +2607,69 @@ desespero; conclusão sobre o orgulho.
 - **Avisos.** Três de frases (§4, §7, §17), pelos «Ai,» juntados à frase
   seguinte; um de «meus irmãos» no §8, em que o segundo é o «mes frères» de
   Jesus a Madalena, e não o vocativo do pregador. Nenhuma frase omitida.
+
+## v39 — Oitavo domingo depois de Pentecostes, «Sobre o juízo particular»
+
+Tarefa 2-13, 22/12/2026. Conferência: `revisao-traducao/v39.json`. Do lote
+de dez (v39 a v48) da oficina de tradução (`oficina/`), no fluxo novo: o
+modelo tradutor fez a primeira redação, a especificação e o diário de cada
+escolha (`oficina/diariologSonnet.md`); o revisor decidiu as perguntas,
+aplicou ele mesmo as correções e registrou a revisão em
+`oficina/revisaoopus.md`. Cerca de 5.560 palavras em 16 parágrafos e 7
+notas (4 de 1893, 3 de 1883). O §1 anuncia o plano: 1º o juízo particular,
+em que se presta conta exata do bem e do mal; 2º os meios de prevenir o
+rigor dessa conta. §2–§14: as contas da vida, da graça e dos pecados, o
+livro do demônio e o exemplo do abade Agatão; §15–§16: os meios, a
+exemplo de Zaqueu, e a conclusão.
+
+- **Cabeçalho e epígrafe.** Duas linhas: «OITAVO DOMINGO DEPOIS DE
+  PENTECOSTES» e «Sobre o juízo particular». O latim fica idêntico, com o
+  «æ» de «tuæ»; a linha francesa, em «vous», → «Prestai-me contas da vossa
+  administração.»; «(S.Luc, XVI, 2.)» → «(Lc 16,2)».
+- **Tratamento.** «Vós» aos fiéis. «Tu» ao «mon ami» do §3 («Não, não,
+  meu amigo, tu não o crês») e nas falas a uma só pessoa: Deus à alma, no
+  §5 («que devi fazer pela tua salvação»), e Jesus Cristo ao réprobo, no
+  §9 («reprovo-te e maldigo-te»). Os religiosos falam ao abade Agatão com
+  deferência, «meu pai… o senhor» (§7), pela revisão (R-v39-02, R-v39-03):
+  monge ao superior (seção 6.2 das instruções).
+- **Parênteses de 1883.** Os trinta e dois, cada um em volta da palavra
+  portuguesa correspondente. No §9, o parêntese guarda as palavras
+  supridas, «(lhe fazer) esperar o céu», e o verbo de fora fica o do
+  francês (R-v39-05).
+- **O que ficou como a edição dá.** As frases sem verbo principal do §3
+  («mas que, tendo sido instruído por uma mãe sábia»), do §4, do §10 («e,
+  sem poder achar uma só desculpa.») e do §13 («Para vos fazer sentir bem
+  quão rigorosamente o bom Deus nos julgará; o que não é difícil de
+  crer...»); a pergunta interrompida do §5 («Sabeis, meus irmãos, o que
+  vós...?»); os quatro pontos do §8; a frase que a edição não fecha antes
+  de «Hélas !» no §11; o fim do §16, «O que vos desejo...».
+- **Erros da edição lidos pelo sentido.** «dam» por «dans» (§3,
+  «continuamente em risco de cair no inferno»); no latim da nota 1, o
+  espaço trocado de lugar em «sunt ;numerus», que volta ao lugar.
+- **Pontuação.** «Hélas !» → «Ai,», juntado à frase seguinte. Duas
+  perguntas negativas que 1883 não fecha com «?» tomam o sentido
+  afirmativo (R-v39-04, R-v39-09): «verão bem, como o ímpio Baltasar» (§9) e «Ah!
+  Senhor, tende piedade de mim» (§13). O «?» de 1883 fica no §11
+  (R-v39-08). Saem as vírgulas que 1883 não tem (§9, §11) e a que separava
+  o verbo do objeto (§14).
+- **Vocabulário.** «économe» → «ecônomo» (§1, §4), como no v17; «saint
+  François Régis» → «São Francisco Régis» (§4), o nome como o francês dá;
+  «Il est rapporté par saint Jean Climaque, que» → «Conta São João
+  Clímaco que» (§5, R-v39-01), como no v30; «sceau… cachet» → «selo…
+  sinete» (§3); «maîtres et maîtresses» → «patrões e patroas» (§11,
+  R-v39-12), como no v07; «s’y prendre» → «proceder» (§13), como no v38;
+  «Le voici.» → «Ei-lo.» (§15, R-v39-11); «fameusement[^7]» →
+  «famosamente[^7]» (§16): o texto guarda a palavra que a nota 7 de 1883
+  explica («Completamente.»).
+- **Notas.** As quatro de 1893: o latim de Jó na nota 1, letra por letra;
+  na nota 3 o título «L’Echelle Sainte» fica, e «septième degré» →
+  «sétimo degrau»; na nota 4, «Vie des Pères du désert. T. II, p. 452.»,
+  como está; «Dn 5.» na nota 5. As três de 1883: «São Jerônimo. (Nota do
+  Venerável.)», a nota do Venerável sobre o juízo geral e «Completamente.».
+  As referências não foram conferidas contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; doze correções do revisor, todas na conferência (12 mudanças,
+  29 dúvidas): as que estão acima.
+- **Avisos.** Nove de frases (§3, §5, §7, §8, §9, §11, §12, §13, §16),
+  pelos «Ai,» juntados à frase seguinte; dois de palavra francesa, na nota 1
+  (o latim «est») e na nota 4 (o título da obra). Nenhuma frase omitida.
