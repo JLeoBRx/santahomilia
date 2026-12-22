@@ -1,0 +1,171 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "epigrafe",
+   "frances": "Vous aimerez le Seigneur votre Dieu de tout votre cœur et de toutes vos forces.",
+   "traducao": "Amareis o Senhor vosso Deus de todo o vosso coração e com todas as vossas forças.",
+   "nota": "futuro em «Amareis»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "cela vient de ce que nous violons les commandements de Dieu",
+   "traducao": "isso vem de que violamos os mandamentos de Deus",
+   "nota": "«vem de que» e não «porque»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "Plus loin, il dit à Moise",
+   "traducao": "Mais adiante, diz a Moisés",
+   "nota": "erro da edição «Moise»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "Parce que vous êtes fidèles à garder mes commandements, je vous bénirai en tout",
+   "traducao": "Porque sois fiéis em guardar os meus mandamentos, abençoar-vos-ei em tudo",
+   "nota": "Deus a Abraão em plural"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "ne viennent que (de ce que) nous n’observons pas",
+   "traducao": "só vêm (de que) não observamos",
+   "nota": "«(de que)» entre parênteses"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "(Serait-ce) parce qu’il y en a quelques-uns qui osent",
+   "traducao": "(Será) porque há alguns que ousam",
+   "nota": "parêntese em «Será»"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "un saint Paul ermite, pendant quarante ans, par le ministère d’un corbeau",
+   "traducao": "um São Paulo, o ermitão, durante quarenta anos, pelo ministério de um corvo",
+   "nota": "«São Paulo, o ermitão»"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "à l’enfant de Geneviève de Brabant dans son désert",
+   "traducao": "ao filho de Genoveva de Brabante no seu deserto",
+   "nota": "nome sem precedente"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "demandez à sainte Reine, cette jeune vierge",
+   "traducao": "perguntai a Santa Regina, essa jovem virgem",
+   "nota": "«Reine» → «Regina»"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "la chaste Suzanne",
+   "traducao": "a casta Susana",
+   "nota": "nome sem precedente"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "“ Mon enfant, vous êtes bien jeune, c’est bien dommage de mourir dans un âge si peu avancé ; si vous voulez, je me charge d’obtenir votre grâce auprès de l’empereur",
+   "traducao": "“Meu filho, és muito jovem, é uma pena morrer numa idade tão pouco avançada; se quiseres, encarrego-me de obter a tua graça junto do imperador",
+   "nota": "«tu» do oficial pagão ao menino"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "“ Seigneur, gardez votre compassion pour vous ; pensez seulement à vous faire baptiser et à faire pénitence, sans quoi, vous irez brûler avec les démons. ”",
+   "traducao": "“Senhor, guarde a sua compaixão para si; pense somente em fazer-se batizar e em fazer penitência, sem o que irá arder com os demônios.”",
+   "nota": "«o senhor» do menino ao senhor pagão"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "chantaient le Laudate, pueri, Dominum, avec leur musique céleste",
+   "traducao": "cantavam o Laudate, pueri, Dominum, com a sua música celeste",
+   "nota": "latim no corpo"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "(n’est-ce pas) ce qui nous les fait trouver moins dures ?",
+   "traducao": "(não é) o que no-las faz achar menos duras?",
+   "nota": "parêntese em pergunta"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "plus d’)[^24] un an",
+   "traducao": "mais de)[^24] um ano",
+   "nota": "parêntese que fecha sem abrir"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "Ô mon Dieu, (que ceux) qui vous servent sont heureux",
+   "traducao": "Ó meu Deus, (como os) que vos servem são felizes",
+   "nota": "parêntese em «como os»"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "frances": "“ Si vous voulez avoir la vie éternelle, gardez mes commandements avec fidélité",
+   "traducao": "“Se quereis ter a vida eterna, guardai os meus mandamentos com fidelidade",
+   "nota": "Jesus ao jovem: «vós»"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "frances": "“ Soyez-moi fidèle jusqu’à la fin, et je vous donnerai la couronne éternelle",
+   "traducao": "“Sê-me fiel até o fim, e eu te darei a coroa eterna",
+   "nota": "Cristo ao discípulo amado: «tu»"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "frances": "“ Ah ! mon fils, pourquoi m’as-tu égorgé. ”",
+   "traducao": "“Ah! meu filho, por que me degolaste.”",
+   "nota": "pergunta fechada com ponto"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "Vous êtes malheureux, mon ami, pourquoi voulez-vous rester dans cet état ?",
+   "traducao": "És infeliz, meu amigo, por que queres ficar nesse estado?",
+   "nota": "«mon ami»: «tu» até o fim do parágrafo"
+  },
+  {
+   "bloco": "paragrafo 23",
+   "frances": "Voyez encore Saül...",
+   "traducao": "Vede ainda Saul...",
+   "nota": "os três pontos"
+  },
+  {
+   "bloco": "paragrafo 25",
+   "frances": "Revenons (à Dieu), M.F.",
+   "traducao": "Voltemos (a Deus), meus irmãos",
+   "nota": "parêntese em «a Deus»"
+  },
+  {
+   "bloco": "nota 12 1893",
+   "frances": "Fecisti nos ad te, et inquietum est cor nostrum donec requiescat in te",
+   "traducao": "Fecisti nos ad te, et inquietum est cor nostrum donec requiescat in te",
+   "nota": "latim em nota"
+  },
+  {
+   "bloco": "nota 19 1893",
+   "frances": "Voir dans Ribadeneira la vie de sainte Reine, vierge et martyre, au 7 septembre.",
+   "traducao": "Ver em Ribadeneira a vida de Santa Regina, virgem e mártir, em 7 de setembro.",
+   "nota": "nome do autor fica"
+  },
+  {
+   "bloco": "nota 24 projeto",
+   "frances": "Nota do projeto: assim na edição de 1883, que fecha aqui um parêntese sem o ter aberto.",
+   "traducao": "Nota do projeto: assim na edição de 1883, que fecha aqui um parêntese sem o ter aberto.",
+   "nota": "copiada como está"
+  },
+  {
+   "bloco": "nota 33 1883",
+   "frances": "(Note du Vénérable.)",
+   "traducao": "(Nota do Venerável.)",
+   "nota": "nota de 1883"
+  },
+  {
+   "bloco": "nota 45 1893",
+   "frances": "GEN. IV, 40-12.",
+   "traducao": "Gn 4,40-12.",
+   "nota": "erro da edição"
+  }
+ ],
+ "exames": {
+  "paragrafo 23: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 21 e o português 19. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "nota 12 1893: francês": "A palavra «est» vem do latim de Santo Agostinho («inquietum est cor nostrum»), que fica letra por letra; a tradução do francês entre parênteses está em português."
+ }
+}
