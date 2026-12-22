@@ -4057,3 +4057,67 @@ Mônica, o camponês e o missionário) e desfaz os pretextos (§20–§23).
 - **Avisos.** Seis de frases (§11, §14, §19, §20, §21, §23), pelas
   interjeições juntadas à frase seguinte e pelo ponto de «M.F.». Nenhuma
   frase omitida.
+
+## v61 — Vigésimo primeiro domingo depois de Pentecostes, «Sobre a Cólera»
+
+Tarefa 2-15, 22/12/2026. Conferência: `revisao-traducao/v61.json`. Do lote
+de dez (v59 a v68) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo revisor e
+revisão em `oficina/revisaoopus.md`. Cerca de 6.900 palavras no francês
+(parágrafos e notas), em 23 parágrafos e 31 notas (28 de 1893 e 3 de 1883).
+Da parábola do servo sem piedade (§1), o sermão passa à santa cólera e aos
+efeitos da cólera (§2–§5) e aos pecados que ela arrasta: juramentos
+(§6–§11), blasfêmias (§12–§16), maldições e imprecações (§17–§23).
+
+- **Cabeçalho e epígrafe.** Duas linhas: «VIGÉSIMO PRIMEIRO DOMINGO DEPOIS
+  DE PENTECOSTES» e «Sobre a Cólera». O latim letra por letra, com o espaço
+  antes de «:» da edição; a linha francesa em duas linhas e em «tu», como o
+  francês («Devolve-me o que deves»); a referência → «(Mt 18,28)».
+- **Tratamento.** «Vós» ao auditório e a Deus; «malheureux» com «vos
+  malédictions» vai para o plural, «infelizes» (§21; R-v61-15). «Tu» onde o
+  francês o tem (o filho à mãe, Cristo ao burguês de Hipona, Santo Agostinho
+  ao infeliz, os esposos entre si) e nos «mon ami» do §4 e do §9. Natã a
+  Davi, no §13, em «tu», «Já que foste a causa» (R-v61-12, G-04), como o
+  profeta a Acab (R-v50-15). O penitente ao sacerdote, «meu padre» (§15).
+- **Parênteses de 1883.** Oito, nos §3, §6, §9 (dois), §10, §12, §18 e §23,
+  cada um em volta da palavra portuguesa correspondente: «(quer)», «(que)»,
+  «(em fazer uma jura)», «(o conde Gondevino, sogro do rei)», «(não o
+  devemos fazer;)», «(rezo)», «(quisera)», «(de Deus)».
+- **O que ficou como a edição dá.** O «I. –» e o «II. –»; as siglas «S...
+  D...! S... N...!», «ch.....» e «b…… e f……»; o latim das notas com
+  «Bendiction» e «cœrciti»; as referências «Serm. CCCVIII, cap. IV, 4.» e
+  «De Civit. Dei, lib. XXII, cap. VIII, 22», com as abreviaturas da edição;
+  a nota das vestes rasgadas, com o versículo que a edição dá, que não é o
+  das vestes (G-07); «rei-profeta» em minúscula, como o francês (G-08).
+- **Erros da edição lidos pelo sentido.** «IL y a donc» (§2); «Sennachérib ;
+  roi» (§13), com o ponto e vírgula lido como vírgula do aposto (G-05);
+  «l’an. 28» (nota 11), lido «no ano 28»; o ponto do rascunho antes de «pois
+  bem, escutai» volta ao ponto e vírgula da edição (§18; R-v61-14).
+- **Vocabulário.** «jurement» → «juramento» e «serment» → «jura»; «L’autre a
+  beau» → «Em vão o outro» (§1; R-v61-01); «n’ont pas plus tôt détruit… que»
+  → «mal… destroem» (§4; R-v61-06); «un mot de bonne grâce» → «uma palavra
+  amável» (§5); «nous ne faisons que donner» → «apenas damos» (§10); «ont
+  été en horreur» → «foram tidas em horror» (§13); «Le voici» → «Ei-lo»;
+  «plutôt que de» → «em vez de»; «me direz-vous» → «dir-me-eis».
+- **Notas.** As de 1893 com as referências bíblicas no padrão brasileiro e
+  os Salmos e os Reis na numeração da Vulgata («Sl 4,5.», «Nm 25.», «1Mc
+  2,54.», «Eclo 30,26.», «2Rs 12,14.», «4Rs 19.»), o latim letra por letra e
+  as observações dos editores (11, 12, 26 e 29) traduzidas; as de 1883 (5, 9
+  e 24) se traduzem, e a 9 explica «lever la langue». As referências de
+  Ribadeneira só de nome e data ficam em francês, como a edição dá:
+  «RIBADENEIRA, au 25 Août.» e «RIBADENEIRA, au 13 octobre.» (notas 14 e 15;
+  R-v61-16, -17; ponto 5 do ciclo 5). As referências não foram conferidas
+  contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; dezessete correções do revisor, todas na conferência (17
+  mudanças, 25 dúvidas): as acima; a pergunta positiva que 1883 fecha com
+  ponto e que nega, «não poderia viver sem derramar dia e noite torrentes de
+  lágrimas» (§3; R-v61-05, G-01; R-L3-03); sem o «se» indeterminado,
+  «Podemos… irar-nos» (§2), «Se refletíssemos bem», «poderíamos servir-nos
+  dela» (§6), «blasfemamos quando atribuímos» (§12); «não deveis deixar de
+  vos acusar deles» (§2).
+- **Avisos.** Nove de frases (§3, §5, §9, §12, §14, §15, §18, §22), pelas
+  interjeições juntadas à frase seguinte e pelo ponto de «M.F.»; o do §18
+  vem também do ponto e vírgula da edição (R-v61-14); um de palavra francesa
+  (nota 27), pelo latim. Nenhuma frase omitida.
