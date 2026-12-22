@@ -3746,3 +3746,63 @@ perder e o que a guarda (o fidalgo e a mulher, §22; a Virgem, §23).
 - **Avisos.** Um de frases (§12), pelo «Ai,» juntado à frase seguinte; um
   de palavra francesa na nota 18, pelo título em francês. Nenhuma frase
   omitida.
+
+## v56 — Décimo oitavo domingo depois de Pentecostes, «Sobre a Tibieza»
+
+Tarefa 2-14, 22/12/2026. Conferência: `revisao-traducao/v56.json`. Do lote
+de dez (v49 a v58) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo
+tradutor (`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo
+revisor e revisão em `oficina/revisaoopus.md`. Cerca de 7.100 palavras em 23
+parágrafos e 3 notas (2 de 1883, 1 de 1893). O §1 parte da palavra do
+Apocalipse ao anjo de Laodiceia; a primeira parte descreve a alma morna,
+na confissão (as moças do §6), na oração e no trabalho, e a segunda, o
+perigo desse estado e os meios de sair dele.
+
+- **Cabeçalho e epígrafe.** Duas linhas: «DÉCIMO OITAVO DOMINGO DEPOIS DE
+  PENTECOSTES» e «Sobre a Tibieza», com a maiúscula da edição. O latim fica
+  letra por letra; a linha francesa com o tratamento dela, em «tu» (G-01):
+  «Mas porque és morno, e não és nem frio, nem quente, vou vomitar-te da
+  minha boca.»; a referência → «(Ap 3,16)».
+- **Tratamento.** «Vós» ao auditório; «tu» no «meu amigo» do §2, só ali.
+  No §6, as moças entre si em «tu» («como és ingênua! isso não importa,»,
+  R-v56-08), ao sacerdote em «o senhor», e o confessor à moça em «tu»
+  (6.2; G-03, G-05); «Não queres ser santa, (dizes)» (G-06); a apóstrofe a
+  Judas, em «tu».
+- **Parênteses de 1883.** Os catorze, cada um em volta da palavra
+  portuguesa correspondente.
+- **O que ficou como a edição dá.** O «I. –» do §2 e o «II. –» do §21; os
+  pontos de suspensão do §2; as duas expressões que as notas de 1883
+  explicam ficam no texto, «Ele passou[^1]» e «Não vejo as horas[^2]», e as
+  notas se traduzem («Passar, absolver.», «Tarda-me.», G-10).
+- **Erros da edição lidos pelo sentido.** «oseriez vous» sem hífen (§4);
+  «à là Table» (§6); «verrez-auquel» e «tiède, Hé bien !» (§7); «malins»
+  por «matins» (§15): «Fará bem todas as manhãs a sua oração» (G-07);
+  «transportez vous» e «ont-fait» (§23).
+- **Vocabulário.** «tiède» → «morno», «tiédeur» → «tibieza» (G-02);
+  «être au monde… être à Dieu» → «ser do mundo sem deixar de ser de Deus»
+  (§3, §4; R-v56-02, R-v56-03); «plutôt que de» → «em vez de» (§4); «le
+  voici» → «Pois bem, ei-lo:» (§7) e «Ei-lo, meus irmãos.» (§22); «avec
+  peine» → «escuta com custo» (§8); «reconnaissants de» → «não foram
+  gratos pelos seus benefícios» (§11); «entre deux sommeils» → «entre o
+  sono e a vigília» (§14); «bienheureux encore si», familiar → «felizes
+  ainda se» (§17); «prévenir» → «em vez de antecipar-se a ela» (§19);
+  «plus à craindre» → «Não há estado mais temível» (§23); «seillons» →
+  «baldes» (§16, G-08); «on collationne abondamment» → «se faz uma colação
+  abundante» (§19, G-09);
+  «gros péché» → «pecado grave»; «curé» → «pároco».
+- **Notas.** As duas de 1883, do Venerável, traduzidas; a de 1893 com o
+  latim letra por letra, sem o espaço francês antes do sinal («pigrum;»,
+  G-11), e a referência «PROV. XXI, 25.» → «Pr 21,25.». As referências não
+  foram conferidas contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; vinte e duas correções do revisor, todas na conferência (22
+  mudanças, 23 dúvidas): as acima; «estarão perdidos» (§2); «por aqueles
+  com quem dançou» e «Se conseguiu enganar o seu confessor» (§5); «bem
+  tanto quanto nós» (§6); «com bastante frequência» (§12); sem o «se»
+  indeterminado com pronome oblíquo, «Se temos algum mau hábito» (§6),
+  «mal a vemos mudar de lugar» (§14), «deixa-as ir e vir a seu gosto» e
+  «preferiria não as ter» (§15), «porque a ofendem a ela mesma» (§17).
+- **Avisos.** Três de frases (§2, §6, §16), pelos «Ai,» e «Pois bem,»
+  juntados à frase seguinte e pelas falas curtas entre aspas. Nenhuma
+  frase omitida.
