@@ -4866,3 +4866,64 @@ reproduz (nota 13).
   dúvidas): as acima.
 - **Avisos.** Um de razão de palavras (§8) e um de algarismos (§7), com
   exame escrito. Nenhuma frase omitida.
+
+## v75 — Sermão para a Festa do Santo Padroeiro
+
+Tarefa 2-16, 22/12/2026. Conferência: `revisao-traducao/v75.json`. Do lote
+de dez (v69 a v78) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo revisor e
+revisão em `oficina/revisaoopus.md`. Cerca de 6.200 palavras no francês
+(parágrafos e notas), em 19 parágrafos e 16 notas (12 de 1893 e 4 de 1883).
+Da proteção do santo Padroeiro, que afasta de nós os flagelos da justiça de
+Deus (§1), o sermão mostra os benefícios que recebemos por ela (§2–§8) e
+examina como lhes correspondemos (§9–§19).
+
+- **Cabeçalho e epígrafe.** Duas linhas, como a edição: «SERMÃO» e «PARA A
+  FESTA DO SANTO PADROEIRO». O latim letra por letra, com o espaço antes do
+  «;» da edição (G-01); a linha francesa traduzida, com o tempo concordado
+  com «Procurei» e «se opusesse»: «a fim de que eu não a destruísse.»
+  (R-v75-01, G-02); a referência → «(Ez 22,30)».
+- **Tratamento.** «Vós» ao auditório e do santo e das almas ao auditório.
+  «Tu» nas falas de relato a uma só pessoa: Deus a Elias e a Moisés, Jesus à
+  mãe de dois filhos (§3), o senhor e o jardineiro da parábola (§7, como no
+  v68), o anjo a Elias (nota 2). O «mon ami» do §13 abre o «tu» até «Mais,
+  me direz-vous», que devolve o «vós»: «Isso não te deve irritar»
+  (R-v75-09). A objeção do auditório ao pregador, no §16, em «o senhor»: «o
+  senhor diz mais do que há!» (R-v75-10; R-v28-01; G-12, G-13).
+- **Parênteses de 1883.** Treze, nos dois lados, bloco por bloco.
+- **O que ficou como a edição dá.** O espaço antes do «;» no latim da
+  epígrafe; a citação de Davi do §2 sem aspa de fecho; «salmo 119» e «54º
+  salmo» da nota 3; a nota 7 com «Vie des pères du desert», sem maiúscula
+  nem acento; a nota 16, «Ribadénéria, au 4 août.», em francês;
+  «Aix-la-Chapelle» (§17); o «?» do §16, que não se troca (R-v75-13).
+- **Erros da edição lidos pelo sentido.** «II» lido «Il» (§7); «Moise» lido
+  «Moïse» (§6); «clans» lido «dans» (§16); na nota 1, «da» lido «de» e
+  «ECLLE.» lido «Ecl».
+- **Vocabulário.** «Nous n’aurons pas quitté une croix que nous en
+  trouverons une autre» → «Mal teremos deixado uma cruz, encontraremos
+  outra» (§2; R-v75-02); «de quel côté que je me tourne» → «para onde quer
+  que me volte» (§2; R-v75-03); «Les voici» → «Ei-las» (§9; R-v75-04);
+  «D’après cela» → «Diante disso» (§10; R-v75-05), como no v70; «refusaient…
+  plutôt que de se priver» → «preferiam não se fazer cristãos a privar-se»
+  (§12; R-v75-07); «demander si» → «perguntar se» (§13; R-v75-08); «jusqu’à
+  ce point, que de vouloir croire» → «a ponto de querer crer» (§16;
+  R-v75-11); «à quelles conditions» → «sob que condições» (§16; R-v75-12);
+  «saint Patron» → «santo Padroeiro»; «centime» → «tostão»; «fumier» →
+  «monturo».
+- **Notas.** As de 1893 com as referências no padrão brasileiro («Mt 20.»,
+  «Lc 6; Jo 16», «Jó 1-2», «Ez 22,30.», «Ex 32,9-14.», «Lc 13.», «Is 1,13.»,
+  «Lc 12,49.»); a nota 2 de 1883, com o relato de Elias e a citação do §2
+  nas mesmas palavras do texto, «não se faz senão sofrer» (R-v75-14); a nota
+  4 de 1883, que corrige uma atribuição a Davi; a nota 8 de 1883, sobre São
+  Sisto, papa e mártir; a nota 15 de 1883, que explica «courir», traduzida
+  «Ir às festas.», com o texto ao pé da letra, «deixando correr» (G-14). As
+  referências não foram conferidas contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; catorze correções do revisor, todas na conferência (14 mudanças,
+  24 dúvidas): as acima, mais a pergunta positiva que 1883 fecha com «!»,
+  que nega: «Quem pensa que Deus pedirá contas» (§11; R-v75-06; R-v55-19).
+- **Avisos.** Três de frases (§7, §14, §16), pelo «Hélas !» e pelo «Eh bien
+  !» juntados à frase seguinte; um de razão de palavras (§13), com exame
+  escrito; um de palavra francesa, pelo título de obra da nota 7. Nenhuma
+  frase omitida.
