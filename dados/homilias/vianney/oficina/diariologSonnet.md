@@ -892,3 +892,4 @@ Conferidos e que NÃO deram precedente (limitação): «Néron»/Nero; «Assuér
 - Escrevi só dentro de `dados/homilias/vianney/oficina/` (rascunho, especificação e este diário).
 - Limitações: precedentes não encontrados, listados em E; linhas do log com «grep específico não feito» seguem as Escolhas gerais; a citação latina no corpo, citada na tarefa, não foi encontrada (G-13); referências bíblicas não conferidas contra texto bíblico.
 - Entregue para revisão.
+- Commit de entrega: 50dc402 no ramo claude/vianney-etapa2 (local e remoto iguais).
