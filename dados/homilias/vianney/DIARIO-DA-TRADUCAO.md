@@ -4694,3 +4694,58 @@ tiveram os mesmos obstáculos e os mesmos socorros que nós (§8–§14).
 - **Avisos.** Dois de frases (§6, §11) e um de razão de palavras (§10), com
   exame escrito; um de palavra francesa (nota 7), pelo título da obra.
   Nenhuma frase omitida.
+
+## v72 — Segundo sermão para a Festa de Todos os Santos, «Sobre o culto dos Santos e das santas Imagens»
+
+Tarefa 2-16, 22/12/2026. Conferência: `revisao-traducao/v72.json`. Do lote
+de dez (v69 a v78) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo revisor e
+revisão em `oficina/revisaoopus.md`. Cerca de 3.900 palavras no francês
+(parágrafos e notas), em 12 parágrafos e 16 notas (12 de 1893 e 4 de 1883).
+Dos santos como modelos e protetores (§1), o sermão trata da confiança na
+sua proteção, com a diferença entre o culto de adoração devido a Deus e o
+que prestamos aos santos (§2–§6), e do respeito por tudo o que lhes
+pertenceu, as relíquias e as imagens (§7–§12).
+
+- **Cabeçalho e epígrafe.** Quatro linhas, uma para cada linha da edição:
+  «SEGUNDO SERMÃO», «PARA A», «FESTA DE TODOS OS SANTOS» e «Sobre o culto
+  dos Santos e das santas Imagens» (G-01). O latim letra por letra; a linha
+  francesa → «Deus é admirável nos seus santos.»; a referência → «(Sl
+  67,36)».
+- **Tratamento.** «Vós» ao auditório. «Tu» nas falas de relato a uma só
+  pessoa: a companheira a Apolina, leiga a leiga, e o confessor a Apolina, o
+  padre a uma fiel (§4, G-05); a voz do céu a Wolfgang e o desconhecido, que
+  abre com «mon ami» (§6); a Santa Virgem e São Doroteu a Dositeu (§8,
+  G-15); São Lourenço ao carrasco (§11).
+- **Parênteses de 1883.** Sete: «obra-(prima)» (§1, G-02); «(detalhe...)»,
+  «(detalhe)...» e «(histórias edificantes, p.170)» (§2), do Venerável, como
+  a nota 3 diz (G-03); «(achar)» (§7); «(de Sena)» e «(quando)» (§11).
+- **O que ficou como a edição dá.** O latim «Regina coeli, laetare;
+  alleluia.» sem tradução, porque a edição não a dá (G-16); «etc... [^14]» e
+  «….[^15]» (§10); a fala do confessor sem aspas de fecho (§4);
+  «RIBADENARIA» e «RIBADENERIA» nas notas 4 e 13; «mosteiro de.....» (§8);
+  «patriarca de Alexandria» para São João Damasceno (§10, G-18); «t.VI,
+  p.271» na nota 12, sem o espaço (R-v72-09).
+- **Erros da edição lidos pelo sentido.** «l’lsaurien» lido «l’Isaurien»,
+  «Leão, o Isauro» (§10, G-17).
+- **Vocabulário.** «autant de petits miroirs» → «outros tantos pequenos
+  espelhos» (§1; R-v72-01), como no v40 e no v47; «au moins on ne vous
+  aurait fait perdre que» → «ao menos só te teriam feito perder» (§4;
+  R-v72-02); «dès que… bientôt» → «desde que… logo» (§4; R-v72-03); «Tout
+  aussitôt» → «Imediatamente» (§6; R-v72-04); «porter du respect» → «ter
+  respeito por» (§9; R-v72-07); «trait» → «traço» (G-24); «bourreau» →
+  «carrasco».
+- **Notas.** As de 1893 com as referências no padrão brasileiro («Sl 8,1.»,
+  «Sl 70,1.», «At 5,15.», «Ibid. 19,12.»); a nota 3 de 1883, que diz que as
+  três notas entre parênteses são do Venerável; a nota 10 de 1883, que
+  repete a nota 11 do v64, traduzida igual; as notas 14 e 15 de 1883, que
+  remetem a outros sermões, traduzidas, com a página da edição. As
+  referências não foram conferidas contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; nove correções do revisor, todas na conferência (9 mudanças, 24
+  dúvidas): as acima, mais o «só» antes do possessivo, do artigo e do nome:
+  «só a sua sombra curava», «só a vista desse quadro», «se refere só a Deus»
+  (§7, §8, §9; R-v72-05, -06, -08; R-v63-03).
+- **Avisos.** Dois de palavra francesa, pelos títulos das obras nas notas 6
+  e 12. Nenhuma frase omitida.
