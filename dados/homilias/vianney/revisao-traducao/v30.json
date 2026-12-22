@@ -1,0 +1,846 @@
+{
+ "_leia": "Conferência da tradução de um sermão (Etapa 2): a segunda leitura com o francês, as mudanças que ela fez, as dúvidas de tradução e o exame de cada aviso da verificação automática (traducao.py). Os hashes amarram o registro aos dois textos: se um mudar, a conferência tem de ser refeita.",
+ "sermao": "v30",
+ "tarefa": "2-12",
+ "data": "2026-12-22",
+ "original": "frances/v30.txt",
+ "traducao": "portugues/v30.txt",
+ "sha256_original": "302afd149c54c8947f95833b53b9777b7b713cd5c179d0825f1e76edc63764c5",
+ "sha256_traducao": "47c1b393f0328a370b51088d20f3131ddfd919061fffe5a8ba16f55f21f6e2af",
+ "como": "Tradução e segunda leitura do projeto (inteligência artificial), parágrafo a parágrafo, ao lado do francês; verificação automática com traducao.py. Não substitui revisão humana independente.",
+ "paragrafos_conferidos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25
+ ],
+ "notas_conferidas": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "mudancas_na_segunda_leitura": [
+  {
+   "bloco": "paragrafo 5",
+   "antes": "“Se quiserdes, vender-vos-ei a Missa que ouvi e todo o bem que tirei dela.”",
+   "depois": "“Se o senhor quiser, vendo-lhe a Missa que ouvi e todo o bem que tirei dela.”",
+   "motivo": "Revisão 1 (R-v30-01): o camponês ao fidalgo: «o senhor», pela deferência (seção 6.2)."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "voltai ao vosso trabalho.”",
+   "depois": "volta ao teu trabalho.”",
+   "motivo": "Revisão 1 (R-v30-01): o artesão ao outro, que ele trata por «Meu amigo»: «tu», do início ao fim da conversa (seção 6.2)."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "sem que vos deis ao trabalho de vir buscar-me; não é isso que eu queria saber; mas o lugar onde achais todo esse bem que vos faz viver tão à vontade (queria) ver se, fazendo como vós, eu poderia",
+   "depois": "sem que te dês ao trabalho de vir buscar-me; não é isso que eu queria saber; mas o lugar onde achas todo esse bem que te faz viver tão à vontade (queria) ver se, fazendo como tu, eu poderia",
+   "motivo": "Revisão 1 (R-v30-01): continuação da fala ao «Meu amigo»: «tu»."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "asseguro-vos que não empreguei outros meios para ter todo o bem que vos espanta.",
+   "depois": "asseguro-te que não empreguei outros meios para ter todo o bem que te espanta.",
+   "motivo": "Revisão 1 (R-v30-01): o outro artesão responde ao primeiro, ainda em «tu»."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "Mas, não vistes o que Jesus Cristo nos diz",
+   "depois": "Mas, certamente viste o que Jesus Cristo nos diz",
+   "motivo": "Revisão 1 (R-L3-03): varredura: pergunta negativa que 1883 fecha com ponto; em «tu» (R-v30-01) e sem o «?», «não viste» diria o contrário; dá-se o sentido afirmativo e fica o ponto."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "tendes razão: aquele que só conta",
+   "depois": "tens razão: aquele que só conta",
+   "motivo": "Revisão 1 (R-v30-01): fala ao «Meu amigo»: «tu»."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "Sois uma prova bem grande disso. Quero fazer como vós, e espero",
+   "depois": "És uma prova bem grande disso. Quero fazer como tu, e espero",
+   "motivo": "Revisão 1 (R-v30-01): fala ao «Meu amigo»: «tu»."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "é porque vos dão",
+   "depois": "é porque dão ao senhor",
+   "motivo": "Revisão 1 (R-v30-01): o fiel que fala ao pregador: «o senhor» (lição 6; R-v28-01)."
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "“Meu pai, lhe disse ela",
+   "depois": "“Meu padre, lhe disse ela",
+   "motivo": "Revisão 1 (R-v30-01): «mon père» do leigo ao padre → «meu padre» (seção 6.2; v10, v15)."
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "cometer um grande pecado",
+   "depois": "cometer um pecado grave",
+   "motivo": "Revisão 1 (R-v30-02): «gros péché» → «pecado grave» (seção 6.3; v09, v25)."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "São João Crisóstomo não tem muita razão em nos dizer",
+   "depois": "São João Crisóstomo tem toda a razão de nos dizer",
+   "motivo": "Revisão 1 (R-v30-03): pergunta negativa que 1883 fecha com ponto: dá-se o sentido afirmativo e conserva-se o ponto, sem «?»."
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "reduziu a pó[^19]",
+   "depois": "moeu[^19]",
+   "motivo": "Revisão 1 (R-v30-04): a nota 19 explica a palavra «moulut»; «moeu» no texto dá função à nota."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "que vamos ali antes consumar",
+   "depois": "que vimos ali antes consumar",
+   "motivo": "Revisão 1 (R-v30-05): «nous y venons» → «vimos ali»."
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "Ai! já",
+   "depois": "Ai, já",
+   "motivo": "Revisão 1 (R-v30-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "Pois bem! eis",
+   "depois": "Pois bem, eis",
+   "motivo": "Revisão 1 (R-v30-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "Pois bem! meus",
+   "depois": "Pois bem, meus",
+   "motivo": "Revisão 1 (R-v30-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "Ai! se",
+   "depois": "Ai, se",
+   "motivo": "Revisão 1 (R-v30-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "Ai! quantas",
+   "depois": "Ai, quantas",
+   "motivo": "Revisão 1 (R-v30-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "Pois bem! lhe",
+   "depois": "Pois bem, lhe",
+   "motivo": "Revisão 1 (R-v30-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "Ai! se",
+   "depois": "Ai, se",
+   "motivo": "Revisão 1 (R-v30-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "Ai! não",
+   "depois": "Ai, não",
+   "motivo": "Revisão 1 (R-v30-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "Ai! como",
+   "depois": "Ai, como",
+   "motivo": "Revisão 1 (R-v30-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Ai! se",
+   "depois": "Ai, se",
+   "motivo": "Revisão 1 (R-v30-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "Ai! é",
+   "depois": "Ai, é",
+   "motivo": "Revisão 1 (R-v30-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "Ai! que",
+   "depois": "Ai, que",
+   "motivo": "Revisão 1 (R-v30-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 23",
+   "antes": "Ai! não;",
+   "depois": "Ai, não;",
+   "motivo": "Revisão 1 (R-v30-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 23",
+   "antes": "Pois bem! dizei-me,",
+   "depois": "Pois bem, dizei-me,",
+   "motivo": "Revisão 1 (R-v30-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 23",
+   "antes": "Ai! quantos",
+   "depois": "Ai, quantos",
+   "motivo": "Revisão 1 (R-v30-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 23",
+   "antes": "Ai! quantos",
+   "depois": "Ai, quantos",
+   "motivo": "Revisão 1 (R-v30-02): Fórmula fixa da seção 6.3."
+  }
+ ],
+ "duvidas_de_traducao": [
+  {
+   "bloco": "paragrafo 2",
+   "frances": "l’amict",
+   "traducao": "o amito",
+   "nota": "«amict» → «amito» (termo litúrgico); sem precedente (grep em portugues/ não achou)"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "La ceinture représente les cordes",
+   "traducao": "O cíngulo representa as cordas",
+   "nota": "«ceinture» (do padre) → «cíngulo» (termo litúrgico)"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "Le manipule",
+   "traducao": "O manípulo",
+   "nota": "«manipule» → «manípulo»"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "par un acte de (la) foi la plus vive",
+   "traducao": "por um ato (da) fé mais viva",
+   "nota": "o parêntese de 1883 envolve a contração «da» (de + a), porque o português a usa onde o francês tem «de la»; o artigo de «la plus vive» some em «mais viva»; alternativa «por um ato de fé (a) mais viva»; pergunta G"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "à son aumônier",
+   "traducao": "ao seu esmoler",
+   "nota": "«aumônier» (da rainha) → «esmoler»; alternativa «capelão»; pergunta G"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "achever notre réprobation",
+   "traducao": "consumar a nossa reprovação",
+   "nota": "«réprobation» → «reprovação»; «achever» → «consumar»; alternativa «completar»; pergunta G"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "sainte Mechtilde",
+   "traducao": "Santa Matilde",
+   "nota": "«Mechtilde» → «Matilde»; sem precedente"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "Oh ! me direz-vous, c’est parce que l’on vous donne.",
+   "traducao": "Oh! dir-me-eis, é porque dão ao senhor.",
+   "nota": "o fiel que replica ao pregador fala de «vous»; no francês, «l’on vous donne» é o fiel a falar ao pregador: «vos dão» (vós); o «o senhor» do R-v28-01 vale quando o leigo responde direto: aqui, por ser fala do auditório, fica «vós»; pergunta G"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "Un saint ermite nommé Paul",
+   "traducao": "Um santo eremita chamado Paulo",
+   "nota": "«ermite» → «eremita»; sem precedente"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "Le saint abbé Nilus",
+   "traducao": "O santo abade Nilo",
+   "nota": "«Nilus» → «Nilo»"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "frances": "Saint Antonin",
+   "traducao": "Santo Antonino",
+   "nota": "«saint Antonin» → «Santo Antonino»"
+  },
+  {
+   "bloco": "epigrafe",
+   "frances": "On sacrifie et on offre en tous lieux, en mon nom, une oblation pure.",
+   "traducao": "Sacrifica-se e oferece-se em todos os lugares, em meu nome, uma oblação pura.",
+   "nota": "«on sacrifie et on offre» → voz passiva pronominal; «oblation» → «oblação»; «en tous lieux» → «em todos os lugares»; a vírgula depois de «lugares» fica como a edição"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "l’homme, comme créature, doit à Dieu l’hommage de tout son être, et comme pécheur, il lui doit",
+   "traducao": "o homem, como criatura, deve a Deus a homenagem de todo o seu ser, e como pecador, lhe deve",
+   "nota": "a vírgula depois de «pecador» (adjunto anteposto) fica, e o sujeito «il» do segundo verbo some em «lhe deve» (R-v28-02)"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Cette sainte victime c’est Jésus-Christ lui-même",
+   "traducao": "Essa santa vítima é o próprio Jesus Cristo",
+   "nota": "«c’est… lui-même» → «é o próprio…»; sem vírgula depois de «vítima» (dentro de «c’est… que/qui» a vírgula sai, seção 6.4)"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "les ornements dont le prêtre est revêtu",
+   "traducao": "os paramentos de que o padre se reveste",
+   "nota": "«ornements» (do padre) → «paramentos»; sem precedente; «paramentos» é o termo da liturgia"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "L’aube marque la robe blanche",
+   "traducao": "A alva marca a veste branca",
+   "nota": "«aube» → «alva» (veste litúrgica)"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "Pour l’étole",
+   "traducao": "Quanto à estola",
+   "nota": "«étole» → «estola»; «Pour» → «Quanto a»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "La chasuble",
+   "traducao": "A casula",
+   "nota": "«chasuble» → «casula»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "L’Introït",
+   "traducao": "O Intróito",
+   "nota": "«Introït» → «Intróito»; «Graduel» → «Gradual»; «Alleluia» → «Aleluia»; «Offertoire» → «Ofertório» (§8)"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "saint Jean-Baptiste",
+   "traducao": "São João Batista",
+   "nota": "«saint Jean-Baptiste» → «São João Batista»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "Je pourrai revenir une autre fois là-dessus",
+   "traducao": "Poderei voltar a isso outra vez",
+   "nota": "«là-dessus» → «a isso»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "ce sacrifice était visible, c’est-à-dire, qu’on le voyait des yeux du corps ; que (Jésus) y a été offert",
+   "traducao": "esse sacrifício era visível, isto é, que se via com os olhos do corpo; que (Jesus) ali foi oferecido",
+   "nota": "o «que» repetido depois de «c’est-à-dire,» é anacoluto da edição; mantido, e a oração «que (Jesus)…» fica sem principal, como o francês"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "sacrifice sanglant",
+   "traducao": "sacrifício sangrento",
+   "nota": "«sanglant» → «sangrento»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "saint Jean Chrysostome",
+   "traducao": "São João Crisóstomo",
+   "nota": "«saint Jean Chrysostome» → «São João Crisóstomo»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "que toutes les souffrances de tous les martyrs, que les pénitences de tous les solitaires",
+   "traducao": "do que todos os sofrimentos de todos os mártires, do que as penitências de todos os solitários",
+   "nota": "«que» comparativo repetido → «do que», mantido em cada termo; «solitaires» → «solitários» (v08 usa «solitários»; conferido por grep)"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "tandis que (dans) le saint sacrifice",
+   "traducao": "ao passo que (no) santo sacrifício",
+   "nota": "«tandis que» → «ao passo que»; o parêntese de 1883 envolve a preposição contraída com o artigo, «(no)»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "des Gentils se frappaient la poitrine",
+   "traducao": "gentios batiam no peito",
+   "nota": "«Gentils» → «gentios», minúscula"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "un gentilhomme de la province d’Ostie",
+   "traducao": "um fidalgo da província de Óstia",
+   "nota": "«gentilhomme» → «fidalgo»; «Ostie» → «Óstia»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "le Pape Pie II",
+   "traducao": "o Papa Pio II",
+   "nota": "«Pape Pie II» → «Papa Pio II»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "Il est rapporté par",
+   "traducao": "Conta o",
+   "nota": "«il est rapporté» → «conta»; o sujeito passa ao Papa"
+  }
+ ],
+ "avisos_examinados": {
+  "nota 2 1893: francês": {
+   "aviso": "palavras francesas na tradução: dans",
+   "exame": "O aviso aponta «dans», do título do livro «Merveilles divines dans la Sainte Eucharistie», que fica em francês, como nas notas já traduzidas (títulos de livros e nomes de autores ficam como estão, seção 6.8)."
+  },
+  "paragrafo 15: frases": {
+   "aviso": "frases 7 no francês, 5 na tradução",
+   "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 7 e o português 5. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0), que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  },
+  "paragrafo 17: frases": {
+   "aviso": "frases 20 no francês, 16 na tradução",
+   "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 20 e o português 16. A diferença de 4 vem de: «Hélas !» (3), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1), que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  },
+  "paragrafo 21: frases": {
+   "aviso": "frases 26 no francês, 24 na tradução",
+   "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 26 e o português 24. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0), que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  },
+  "paragrafo 23: frases": {
+   "aviso": "frases 22 no francês, 17 na tradução",
+   "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 22 e o português 17. A diferença de 5 vem de: «Hélas !» (3) e «Eh bien !» (1), que viram «Ai,» e «Pois bem,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e de «Y priez-vous, M.F.... ?», em que a ferramenta conta as reticências e o «?» como duas frases no francês, enquanto o português («meus irmãos...?») tem uma só. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  },
+  "paragrafo 5: frases": {
+   "aviso": "frases 25 no francês, 23 na tradução",
+   "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 25 e o português 23. A diferença de 2 vem de: «Hélas !» (1), «Eh bien !» (1) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0), que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  }
+ },
+ "medidas": [
+  {
+   "bloco": "paragrafo 1",
+   "palavras": [
+    290,
+    287
+   ],
+   "razao": 0.99,
+   "frases": [
+    7,
+    7
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 2",
+   "palavras": [
+    253,
+    244
+   ],
+   "razao": 0.96,
+   "frases": [
+    8,
+    8
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 3",
+   "palavras": [
+    155,
+    160
+   ],
+   "razao": 1.03,
+   "frases": [
+    7,
+    7
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 4",
+   "palavras": [
+    393,
+    377
+   ],
+   "razao": 0.96,
+   "frases": [
+    11,
+    11
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 5",
+   "palavras": [
+    598,
+    583
+   ],
+   "razao": 0.97,
+   "frases": [
+    25,
+    23
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 6",
+   "palavras": [
+    74,
+    73
+   ],
+   "razao": 0.99,
+   "frases": [
+    3,
+    2
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 7",
+   "palavras": [
+    184,
+    175
+   ],
+   "razao": 0.95,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 8",
+   "palavras": [
+    203,
+    197
+   ],
+   "razao": 0.97,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 9",
+   "palavras": [
+    102,
+    90
+   ],
+   "razao": 0.88,
+   "frases": [
+    4,
+    4
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 10",
+   "palavras": [
+    309,
+    302
+   ],
+   "razao": 0.98,
+   "frases": [
+    9,
+    9
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 11",
+   "palavras": [
+    541,
+    506
+   ],
+   "razao": 0.94,
+   "frases": [
+    17,
+    16
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 12",
+   "palavras": [
+    704,
+    659
+   ],
+   "razao": 0.94,
+   "frases": [
+    24,
+    23
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 13",
+   "palavras": [
+    56,
+    55
+   ],
+   "razao": 0.98,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 14",
+   "palavras": [
+    352,
+    327
+   ],
+   "razao": 0.93,
+   "frases": [
+    10,
+    9
+   ],
+   "mf_irmaos": [
+    4,
+    4
+   ]
+  },
+  {
+   "bloco": "paragrafo 15",
+   "palavras": [
+    143,
+    141
+   ],
+   "razao": 0.99,
+   "frases": [
+    7,
+    5
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 16",
+   "palavras": [
+    584,
+    563
+   ],
+   "razao": 0.96,
+   "frases": [
+    20,
+    19
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 17",
+   "palavras": [
+    269,
+    249
+   ],
+   "razao": 0.93,
+   "frases": [
+    20,
+    16
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 18",
+   "palavras": [
+    148,
+    141
+   ],
+   "razao": 0.95,
+   "frases": [
+    6,
+    6
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 19",
+   "palavras": [
+    114,
+    118
+   ],
+   "razao": 1.04,
+   "frases": [
+    5,
+    4
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 20",
+   "palavras": [
+    318,
+    304
+   ],
+   "razao": 0.96,
+   "frases": [
+    16,
+    16
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 21",
+   "palavras": [
+    416,
+    392
+   ],
+   "razao": 0.94,
+   "frases": [
+    26,
+    24
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 22",
+   "palavras": [
+    328,
+    291
+   ],
+   "razao": 0.89,
+   "frases": [
+    10,
+    10
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 23",
+   "palavras": [
+    379,
+    342
+   ],
+   "razao": 0.9,
+   "frases": [
+    22,
+    17
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 24",
+   "palavras": [
+    118,
+    121
+   ],
+   "razao": 1.03,
+   "frases": [
+    6,
+    6
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 25",
+   "palavras": [
+    87,
+    77
+   ],
+   "razao": 0.89,
+   "frases": [
+    4,
+    4
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  }
+ ]
+}

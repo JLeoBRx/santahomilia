@@ -2062,3 +2062,69 @@ milagres eucarísticos. A numeração da edição tem só «I.» (§3) e «II.»
   «Pois bem,» juntados à frase seguinte; um de razão (§20, 0,83), em que o
   português é mais curto sem perder frase; e um de palavras francesas na
   nota 21, que vêm do título do livro. Nenhuma frase omitida.
+
+## v30 — Segundo domingo depois de Pentecostes, «Sobre a santa Missa»
+
+Tarefa 2-12, 22/12/2026. Conferência: `revisao-traducao/v30.json`. Do lote
+de dez (v29 a v38) da oficina de tradução (`oficina/`): primeira redação,
+especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); revisão do lote, com uma devolução antes da
+aprovação, em `oficina/revisaoopus.md`. Cerca de 7.800 palavras em 25
+parágrafos e 20 notas (14 de 1893, 6 de 1883). O §1 anuncia os três pontos
+(a grandeza da Missa, as disposições para ouvi-la, como a maior parte a
+ouve); §2–§3 explicam os paramentos e as partes da Missa. I (§4–§6): o
+sacrifício da Missa, com o fidalgo da província de Óstia. II (§7–§21): as
+três partes da Missa, o publicano, o bom ladrão, o centurião e os exemplos
+de Santa Isabel, rainha de Portugal, dos dois artesãos e da jovem que
+ouvia a Missa aos sábados. III (§22–§25): como a maior parte ouve mal a
+Missa, e a conclusão («É o que vos desejo»).
+
+- **Cabeçalho e epígrafe.** Duas linhas, como o francês: «SEGUNDO DOMINGO
+  DEPOIS DE PENTECOSTES» e «Sobre a santa Missa». O latim fica idêntico;
+  «(Malach., I, 11.)» → «(Ml 1,11)».
+- **Tratamento.** «Vós» aos fiéis. Na revisão (R-v30-01): o camponês fala ao
+  fidalgo com «o senhor» («Se o senhor quiser, vendo-lhe a Missa que
+  ouvi», §5); os dois artesãos, que se chamam «Meu amigo», tratam-se por
+  «tu» (§16); o fiel que fala ao pregador usa «o senhor» («é porque dão ao
+  senhor», §17); a moça diz «Meu padre» ao sacerdote (§20). «Tu» também no
+  «Adivinha quem te bateu» dos soldados a Cristo (§2) e no «Meu filho, dá-me
+  o teu coração» da Escritura (§24).
+- **Parênteses de 1883.** Os vinte e dois dos parágrafos e os seis das
+  notas, cada um em volta da palavra portuguesa correspondente; «por um ato
+  (da) fé mais viva» (§11).
+- **O que ficou como a edição dá.** O «que» repetido depois de «isto é» (§4);
+  as frases sem verbo principal do §12 (a do pajem), do §20 («que minha mãe,
+  antes de morrer, me fez prometer») e do §21 («Quantas pessoas que, por uma
+  santa Missa que tiverem ouvido»); o infinitivo «ne rien compter» do §17,
+  dado pelo sentido («e não contássemos em nada com o nosso trabalho»).
+- **Erros da edição lidos pelo sentido.** «II» por «Il» (§12, «Ele foi um
+  dia procurar o rei»).
+- **Pontuação.** Perguntas negativas que 1883 fecha com ponto, com o sentido
+  afirmativo e o ponto de 1883 (R-v30-03 e R-L3-03): «São João Crisóstomo tem
+  toda a razão de nos dizer» (§6) e, achado pelo tradutor, «Mas, certamente
+  viste o que Jesus Cristo nos diz no Evangelho» (§16).
+- **Vocabulário.** Os paramentos (amito, alva, cíngulo, manípulo, estola,
+  casula) e as partes da Missa (Intróito, Gradual, Ofertório) nos termos
+  litúrgicos usuais; «aumônier» → «esmoler» (§12); «achever notre
+  réprobation» → «consumar a nossa reprovação» (§15); «Tout, par une fois»
+  → «De repente» (§20); «gros péché» → «pecado grave» (§5); «curé» →
+  «pároco» (nota 7), e o título «Vénérable curé d’Ars» → «Venerável cura
+  d’Ars» (nota 5); «souverain prêtre» → «sumo sacerdote», e «prêtre» → «padre» no
+  resto; «moulut» → «moeu» (§21), que a nota 19 explica («Que o reduziu a
+  pó.»).
+- **Notas.** De 1883, traduzidas inteiras: as do próprio Vianney, com
+  «(Nota do Ven.)» e «(Nota do Venerável.)» como a edição as dá (notas 1 e
+  17, Rodriguez; nota 11, Santo Ambrósio); a nota 3, sobre a doutrina do
+  sacrifício; a nota 4, «Quando a missa é de preceito.»; a nota 5, em que o
+  editor comenta uma afirmação do Venerável. De 1893: as referências bíblicas no padrão brasileiro; o
+  título «Merveilles divines dans la Sainte Eucharistie» fica em francês
+  (nota 2); as notas de explicação de palavras (6, 13, 15, 19) traduzidas.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; as vinte e nove mudanças da conferência são da revisão 1 (30
+  dúvidas). Além do tratamento, das fórmulas e da pergunta do §6, a revisão
+  corrigiu «grande pecado» → «pecado grave» (§5), «reduziu a pó» → «moeu»
+  (§21, para a nota 19 continuar com função) e «nous y venons» → «vimos ali»
+  (§15).
+- **Avisos.** Cinco avisos de frases (§5, §15, §17, §21, §23), pelos «Ai,» e
+  «Pois bem,» juntados à frase seguinte; um de palavras francesas na nota 2,
+  que vêm do título do livro. Nenhuma frase omitida.
