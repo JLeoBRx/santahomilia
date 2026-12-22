@@ -3369,3 +3369,63 @@ de Toulouse).
   bem,» juntados à frase seguinte e pelos «meus irmãos» no meio da frase;
   um de palavra francesa na nota 16, pelo título em francês. Nenhuma frase
   omitida.
+
+## v50 — Décimo quarto domingo depois de Pentecostes, «Sobre o Mundo»
+
+Tarefa 2-14, 22/12/2026. Conferência: `revisao-traducao/v50.json`. Do lote
+de dez (v49 a v58) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo
+tradutor (`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo
+revisor e revisão em `oficina/revisaoopus.md`. Cerca de 7.100 palavras em 16
+parágrafos e 11 notas (10 de 1893, 1 de 1883). O mesmo domingo do v49. O §1
+parte de «Ninguém pode servir a dois senhores»; o sermão mostra que o
+mundo é inimigo de Deus (São Januário diante do governador), descreve os
+que vivem segundo o mundo, no ofício, na casa e na velhice, e conta o
+exemplo de Josafá e Acab (§14) e o de Alípio levado ao circo (§15).
+
+- **Cabeçalho e epígrafe.** Duas linhas: «DÉCIMO QUARTO DOMINGO DEPOIS DE
+  PENTECOSTES» e «Sobre o Mundo», com a maiúscula da edição. O latim fica
+  letra por letra; a linha francesa, «Ninguém pode servir a dois senhores»;
+  a referência → «(Mt 6,24)».
+- **Tratamento.** «Vós» ao auditório. «Tu» nos «mon ami» e onde há marca
+  de singular: o fiel hipotético dos §3, §9 e §11, e o do §12 a partir de
+  «Eis-te, pois, chegado à velhice» (G-05); a mãe do §10 («Vai, minha pobre
+  mãe, (és) do mundo»). O mundo personificado em «vós», salvo onde o
+  francês o trata por «tu» («até quando nos enganarás», §6). Dentro dos
+  relatos, «tu» (6.2): São Januário ao governador, «Tu, disse ao
+  governador, és deste mundo» (R-v50-01, G-01); Josafá a Acab, «manda-o
+  vir», e o profeta a Acab e a Josafá, «Travarás batalha» (R-v50-14, -15,
+  -16, -18). O governador ao bispo, com deferência: «O senhor, que adora o
+  Deus todo-poderoso» (R-v50-02).
+- **Parênteses de 1883.** Os trinta e seis, cada um em volta da palavra
+  portuguesa correspondente.
+- **O que ficou como a edição dá.** A frase do §2 que começa com «se» e
+  continua noutra construção; as aspas que fecham sem abertura (§8); o
+  ponto dentro do parêntese, «(inspirava.)» (§14); a fala do profeta sem
+  verbo de dizer (§14).
+- **Erros da edição lidos pelo sentido.** «MATTH, XVIII, 7.», com vírgula
+  por ponto, na nota 3 → «Mt 18,7.».
+- **Vocabulário.** «donner mal au cœur» → «(dá) náusea» e «causa náusea»
+  (§8; R-v50-08, R-v50-10; G-02); «vous avez bien bonne grâce de venir»,
+  irônico → «fica-te bem vir» (R-v50-13, G-04); «allez votre train
+  ordinaire» → «caminho de sempre», e «le train du monde» → «o ritmo do
+  mundo» (G-03); «s’il vous plaît», dito a Deus → «se vos apraz»
+  (R-v50-05); «faire attention» → «prestar atenção» (R-v50-12); «se faire
+  gloire de» → «fazer glória de» (R-v50-06); «maîtres» → «senhores»
+  (Mt 6,24; G-06); «Malheur au monde» → «Ai do mundo» (§2).
+- **Notas.** As dez de 1893, com as referências no padrão brasileiro («1Jo
+  2,15», «3Rs 22»); a nota de Ribadéneira que tem verbo se traduz, com a
+  data; a nota 9 traduz a fala de Santo Arsênio e deixa o título «Vie des
+  Pères du désert» em francês. A de 1883, do Venerável, traduzida. As
+  referências não foram conferidas contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; vinte e uma correções do revisor, todas na conferência (21
+  mudanças, 25 dúvidas): as acima, «caísse em desgraça junto do imperador»
+  (§5), «só o inferno podia ter-lhe inspirado» (§5), «se o livreiro nele
+  deixou alguns erros» (§8), «bem é preciso ir» (§8), «o único a quem
+  buscavam» (§14), «se fazia degolar homens por outros homens» e «por mais
+  que Alípio dissesse» (§15), «Feliz, meus irmãos, aquele que for desse
+  número» (§16).
+- **Avisos.** Dois de frases (§5, §13), pelos «Ai,» e «Pois bem,» juntados
+  à frase seguinte; um de razão de palavras (§10); um de palavra francesa
+  na nota 9, pelo título em francês. Nenhuma frase omitida.
