@@ -162,12 +162,19 @@ registra a divergência como pergunta.
   confirma («vous êtes sûr», «un insensé»). Volta ao «vós» com «M.F.», com o
   plural ou com um imperativo ao auditório. Registre, para cada sermão, **onde
   começa e onde termina** cada trecho em «tu».
+  - O próprio «mon ami» (ou «ma sœur», «mon frère», «mon enfant») é a marca
+    de singular: o «tu» começa nele (R-v27-01). Não é preciso outra marca
+    (R-L3-01).
 - **O «vous» dirigido a uma pessoa** dentro de um relato: «tu». Vale para Cristo
   a alguém, um santo a alguém, um sacerdote a um penitente, Jó à mulher, e
   assim por diante (v14, v15, v25, v26).
+  - Não existe regra de «vós» entre personagens. A fala a várias pessoas fica
+    em «vós»; a fala a uma só, em «tu», salvo a deferência abaixo (R-L3-01).
 - **Deferência, «o senhor»:**
   - o leigo ao padre ou ao bispo, e o monge ao superior («Meu pai… o senhor»,
     v14, v26);
+  - o fiel que fala ao pregador (R-v28-01), e o camponês ao fidalgo (v30,
+    R-L3-01);
   - «Monseigneur» → «Senhor Bispo» ou «o senhor Bispo» (v16, v25);
   - «mon père» do leigo ao padre → «meu padre» (v10, v15); do monge ao
     superior → «meu pai».
@@ -184,7 +191,8 @@ registra a divergência como pergunta.
 - «le bon Dieu» → «o bom Deus».
 - **Interjeições:**
   - «Hélas !» → «Ai,»;
-  - «Eh bien !» → «Pois bem,»;
+  - «Eh bien !» → «Pois bem,» (no meio da frase, «pois bem,»);
+  - «Eh quoi !» → «Como,» (v06, v07, v10, v11);
   - «Eh non !» → «Ora, não!»;
   - «Ô/O mon Dieu !» → «Ó meu Deus!»;
   - «Ah !» → «Ah!» e «Oh !» → «Oh!»; a palavra seguinte fica com a maiúscula
@@ -194,12 +202,18 @@ registra a divergência como pergunta.
   - «D’après cela» → «Segundo isso» (v11, v12, v13, v26);
   - «Il est rapporté (dans l’histoire)» → «Conta-se (na história)»;
   - «Tirons le voile» → «Corramos o véu»;
-  - «de ce que» causal → «porque» (v20).
+  - «de ce que» causal → «porque» (v20);
+  - «en grâce», «de grâce» → «por piedade» (v11);
+  - «dans la (seule) vue de» → «com a (única) intenção de» (v22) ou «em vista
+    de» (v07, v09); nunca «com a vista de».
 - **Vocabulário:**
   - «gros péché» → «pecado grave» (v09, v25; «gros péché mortel» → «pecado
     mortal grave», v23);
   - «cabaret» → «taberna»;
   - «regret» → «pesar»;
+  - «un sou», «un sol» → «um tostão» (v09);
+  - «curé» → «pároco» (v06, v15, v19); o título «curé d’Ars» fica «cura
+    d’Ars» (v30);
   - «fins dernières» → «novíssimos» (v08);
   - «Pater» → «Pai-Nosso», «Ave» → «Ave-Maria» (v16, v26);
   - «(Note du Vénérable.)» → «(Nota do Venerável.)»; «(Note du Vén.)» →
@@ -248,7 +262,10 @@ muda o que a tipografia brasileira pede:
 - a relativa sem vírgula no francês fica sem vírgula;
 - a vírgula antes do segundo termo de uma comparação fica (v21, v22);
 - a vírgula antes de «et» fica;
-- a pergunta que a edição termina em ponto fica em ponto.
+- a pergunta que a edição termina em ponto fica em ponto. Quando ela é
+  negativa («N’est-ce pas…», «Ne devons-nous pas…», «N’avez-vous pas…») e,
+  sem o «?», o português diria o contrário do pregador, a tradução dá o
+  sentido afirmativo e conserva o ponto ou o «!» de 1883 (v10 §8; R-L3-03).
 - a vírgula depois de um adjunto anteposto fica, mesmo quando o sujeito
   francês some («Dans ce monde, vous pouvez» → «Neste mundo, podeis», v20;
   «Après cela, elle» → «Depois disso, deixou», v14). A saída em v27 §9

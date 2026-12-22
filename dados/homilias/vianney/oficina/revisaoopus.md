@@ -23,7 +23,7 @@ seção 9).
 |---|---|---|
 | 1 | v27 | aprovado na revisão 2 e fechado (2026-12-21): `portugues/v27.txt`, `revisao-traducao/v27.json`, entrada no diário oficial; aprovado pelo responsável em 2026-12-21 |
 | 2 | v28 | aprovado na revisão 2 e fechado (2026-12-22): `portugues/v28.txt`, `revisao-traducao/v28.json`, entrada no diário oficial; aprovado pelo responsável em 2026-12-22 («Aprovar v28 e seguir») |
-| 3 | v29 a v38 (lote de 10) | autorizado pelo responsável em 2026-12-22; com o tradutor, a começar pelo v29 |
+| 3 | v29 a v38 (lote de 10) | autorizado pelo responsável em 2026-12-22; entregue pelo tradutor; revisão 1 do lote (2026-12-22): DEVOLVIDO, os dez; com o tradutor, para a resposta |
 
 ## Próxima tarefa
 
@@ -91,6 +91,10 @@ das notas):
    - Traduza ao pé da letra, com o «tu» do mandamento e as aspas.
    - Ponha a escolha em G: o revisor decide, e a decisão vale para os
      outros três.
+
+   **Correção do revisor (revisão 1 do lote):** este ponto estava errado. O
+   verso não volta em v45, v46 e v48, que têm epígrafes bíblicas; a decisão
+   de G-01 vale só para o v34.
 3. **v35, nota 11.** É uma «Nota do projeto», já em português: copia-se como
    está (seção 6.8; v23, v26).
 4. **v31 e v32** tratam do mesmo tema, a misericórdia de Deus. O vocabulário
@@ -103,6 +107,11 @@ das notas):
 
 **No fim:** commit «Vianney 2-12 (oficina): lote v29 a v38 entregue para
 revisão», push, e pare. O responsável avisa o revisor.
+
+**Atualização do revisor (2026-12-22):** o lote foi entregue e revisado. A
+revisão 1 do lote, no fim deste arquivo, devolve os dez. A próxima tarefa do
+tradutor é a resposta, sermão por sermão, como diz «Para a resposta» dessa
+revisão.
 
 ## Ciclos concluídos
 
@@ -705,3 +714,647 @@ A documentação está boa. Só precisa acompanhar as correções.
 - Registro editorial: tarefa 2-11 e v28 na lista dos traduzidos.
 - `oficina/especificacoes/v28.json` e a seção «## v28» do diário de
   trabalho ficam como histórico.
+
+### Revisão 1 (lote v29 a v38) — 2026-12-22
+
+**Veredito: DEVOLVIDO, os dez sermões.**
+
+**Juízo geral.** O revisor leu os dez sermões inteiros ao lado do francês,
+com as notas. A tradução é fiel e completa:
+
+- nenhuma frase omitida: os parágrafos de proporção de palavras baixa (v29
+  §20 §21; v30 §22; v33 §7; v34 §5 §9 §11 §16 §17 §22 §27; v35 §14; v36 §10
+  §14 §19 §25; v37 §3 §8 §9 §13 §23; v38 §3 §4 §5) foram relidos um a um;
+- os parênteses de 1883 estão nos dois lados, bloco por bloco;
+- as notas estão inteiras e no formato da seção 6.8;
+- as verificações passam: `medir-rascunho` com 0 erros nos dez,
+  `verificar-espec` e `verificar-diario` em 0 nos dez, 605 testes e 0
+  falhas, um commit por sermão.
+
+A devolução tem três causas que valem para o lote inteiro (R-L3-01 a
+R-L3-03) e itens de cada sermão:
+
+1. **Tratamento nas falas dos relatos.** Uma regra que não existe entrou no
+   log e contradiz a seção 6.2.
+2. **Fórmulas fixas da seção 6.3.** Ficaram de fora 96 «Hélas !», que
+   saíram «Ai!», e 24 «Eh bien !», que saíram «Pois bem!», além de outros
+   casos com precedente.
+3. **Perguntas negativas que 1883 fecha com ponto.** Sem o «?», o português
+   diz o contrário do pregador.
+
+Os itens de cada sermão são de sentido, gramática e miúdos.
+
+**Correção do revisor.** O ponto de atenção 2 do ciclo 3 dizia que o verso
+rimado da epígrafe do v34 «volta em v45, v46 e v48». Está errado. Conferido
+nas epígrafes de todos os arquivos de `frances/`:
+
+- v45 e v46 têm «Diliges Dominum…» (Dt 6,5; Lc 10,27);
+- v48 tem «Quorum remiseritis…»;
+- o v34 é o único sermão com epígrafe sem referência bíblica.
+
+A decisão de G-01 do v34 vale só para o v34. A correção ficou anotada também
+no ponto 2, na seção do ciclo 3.
+
+#### Itens gerais (valem para os dez)
+
+**R-L3-01 | tratamento | o «vous» a uma só pessoa, dentro de um relato, é
+«tu».**
+
+- **O problema:** a linha v30-§5-04 do log diz que «no Brasil a narrativa
+  dos sermões usa «vós» entre personagens». Essa regra não existe. A seção
+  6.2 diz o contrário: «O «vous» dirigido a uma pessoa dentro de um relato:
+  «tu». Vale para Cristo a alguém, um santo a alguém, um sacerdote a um
+  penitente, Jó à mulher, e assim por diante (v14, v15, v25, v26).»
+- **A lição 5 foi lida ao contrário** (v37 G-01; linhas v37-§5-08 e
+  v37-§15-07). O próprio «mon ami» é a marca de singular. Em R-v27-01, o «tu»
+  começa em «Eh ! quoi, mon ami, vous craignez». O que devolve o «vós» é
+  «M.F.», um adjetivo no plural ou um imperativo ao auditório, não a falta
+  de outra marca além do «mon ami».
+- **Ficam como estão:**
+  - Deus, Cristo, a Virgem e os santos na oração: «vós»;
+  - os demônios no plural: «vós»;
+  - a fala a várias pessoas: «vós»;
+  - o leigo ao padre, o monge ao superior e o fiel ao pregador: «o senhor»
+    (R-v28-01);
+  - o camponês ao fidalgo (v30 §5): «o senhor», pela deferência.
+- **Os casos** estão nos itens de cada sermão, marcados «(R-L3-01)». Releia
+  também as outras falas dos relatos de cada sermão e registre as que achar.
+- **Linhas do log que citam a regra errada:** v29-§13-03, v30-§5-04,
+  v30-§16-02, v31-§11-02, v31-§12-02, v31-§13-01, v31-§16-03, v31-§18-02,
+  v34-§4-03, v34-§18-05, v36-§12-09, v36-§15-05, v36-§19-02, v37-§5-08,
+  v37-§10-10, v37-§12-03 (a parte de Safira) e v37-§15-07.
+  - Corrija-as no lugar e guarde o texto antigo de cada uma na resposta,
+    como em R-v28-11.
+  - Linhas que estão certas e ficam: v36-§12-03 (o solitário fala a dois
+    santos) e v37-§7-02 (o «tu» de «mon ami»).
+- A seção 6.2 das instruções agora diz isso com todas as letras.
+
+**R-L3-02 | fórmulas e vocabulário fixos (seção 6.3).**
+
+- **«Hélas !» → «Ai,»** (no meio da frase, «ai,»). Os sermões aprovados
+  têm 259 «Ai,», 43 «ai,» e nenhum «Ai!» ou «ai!». O lote tem 112
+  «Hélas»: 16 saíram certos e 96 saíram «Ai!» ou «ai!»; a lista vai em cada
+  sermão. A palavra seguinte fica em
+  minúscula, salvo nome próprio ou «Senhor» («Ai, é», «Ai, Senhor», como nos
+  aprovados).
+- **«Eh bien !» → «Pois bem,»** (no meio da frase, «pois bem,»). Os
+  aprovados têm 79 «Pois bem,» e 12 «pois bem,», e nenhum com «!». O lote tem
+  24; a lista vai em cada sermão.
+- **«Eh quoi !» → «Como,».** Está no diário oficial («“Eh quoi !” →
+  “Como,”, como em v06, v07, v10 e v11»). Casos: v31 §5, v34 §22, v35 §1,
+  v36 §7.
+- **«gros péché» → «pecado grave»;** «gros péchés mortels» → «pecados
+  mortais graves» (v23). Casos: v30 §5, v34 §9 e §11, v35 §13, §16 e §17.
+- **«cabaret» → «taberna».** Casos: v36 §7 e §19, v37 §18.
+- **«en grâce», «de grâce» → «por piedade»** (v11 e seguintes). Casos: v31
+  §2, v36 §12, v37 §14.
+- **«dans la (seule) vue de» → «com a (única) intenção de»** (v22) ou «em
+  vista de» (v07, v09). «com a vista de» é galicismo. Casos: v33 §1, §2, §3
+  e §13 (2); v36 §3 e §16. No v38 §18 e §20, «com a só intenção de» →
+  «com a única intenção de», como no v22.
+- **«un sou», «un sol» → «um tostão»** (v09; diário oficial). Casos: v37 §7
+  e §21.
+- **«curé» → «pároco»** (v06, v15, v19). Caso: v37 §2. O título «curé
+  d’Ars» fica «cura d’Ars», forma corrente em português, como na nota do
+  v30.
+- **«Il est rapporté» → «Conta-se»;** «regret» → «pesar». Casos: v34 §24;
+  v32 §3.
+- A seção 6.3 das instruções agora traz «Eh quoi !», «en grâce», «dans la
+  vue de», «sou» e «curé».
+
+**R-L3-03 | sentido e pontuação | a pergunta negativa que 1883 fecha com
+ponto.**
+
+- **O problema:** «N’est-ce pas…», «Ne devons-nous pas…», «N’avez-vous
+  pas…» fechados com ponto ou «!» são perguntas retóricas que afirmam. Em
+  português, «Não podemos dizer…» sem «?» nega. A tradução ficou dizendo o
+  contrário do pregador.
+- **A regra já existe:** v10 §8, no diário oficial: «a tradução dá o sentido
+  (…) e conserva o ponto de 1883». O «?» não entra; entra a frase
+  afirmativa, com o ponto ou o «!» de 1883.
+- **Duas formas, conforme o caso:**
+  - a afirmação do sentido: «Podemos dizer…», «Devemos bem temer…»;
+  - «Vede se não…», quando o próprio sermão usa essa fórmula para o exame
+    de consciência (v34 §14 «Vede ainda se não destes»).
+- **Os casos** estão nos itens de cada sermão, marcados «(R-L3-03)». Faça
+  uma varredura no francês dos dez («N’est-ce pas», «Ne … pas» interrogativo)
+  atrás de outros fechados com ponto ou «!», e registre cada um.
+- Responde v36 G-13. A seção 6.4 das instruções agora diz isso em «Ficam».
+
+**R-L3-04 | documentação.**
+
+- **Especificação:** cada correção entra como mudança, com o «antes»
+  copiado do rascunho atual (lição 2).
+- **Log:** uma linha nova para cada trecho que muda. As linhas que citam a
+  regra errada de R-L3-01 são corrigidas no lugar, com o texto antigo na
+  resposta.
+- **Seção F de cada sermão:** «Tratamento», «Fórmulas» e «Pontuação»
+  acompanham as correções.
+- **Contagens:** depois das correções, `medir-rascunho` vai dar outros
+  avisos de frases (seção 6.4, «Interjeição juntada»). Examine cada um.
+
+#### v29
+
+**R-v29-01 | tratamento | Zaqueu (R-L3-01).** §13, do «“Zaqueu, descei,
+pois é em vossa casa que quero ir hospedar-me hoje.”» ao «venho dar-vos o
+vosso perdão.» → «“Zaqueu, desce, pois é em tua casa que quero ir
+hospedar-me hoje.” Em tua casa! é como se lhe tivesse dito: Zaqueu, há muito
+tempo a porta do teu coração (está fechada) pelo teu orgulho e pelas tuas
+injustiças; abre-me hoje, venho dar-te o teu perdão.»
+
+**R-v29-02 | fórmulas (R-L3-02).** «Ai!» → «Ai,»: §7, §15, §17, §18. §5, «pois
+bem! vou mudá-lo» → «pois bem, vou mudá-lo».
+
+**R-v29-03 | pergunta com ponto (R-L3-03).** §10, «Não podemos dizer» →
+«Podemos dizer», com o ponto de 1883 no fim, sem «?».
+
+**R-v29-04 | sentido.** §15, «representemo-nos à frente de Jesus Cristo»:
+«à la suite de» é «atrás de». O próprio sermão diz «Marchemos atrás dele»
+(§22). → «representemo-nos atrás de Jesus Cristo».
+
+**R-v29-05 | sentido.** §10, «não bastava ao Filho de Deus»: o francês está
+no presente («ce n’est pas assez»). → «não basta ao Filho de Deus».
+
+**R-v29-06 | gramática.** §3, «ele o odeia, ele o foge»: «fugir» pede «de».
+→ «ele o odeia, foge dele».
+
+**R-v29-07 | plural (6.2).** §19, numa frase ao auditório: «todo consolado»
+→ «todos consolados»; «Sois desprezado» → «Sois desprezados»; «Estais
+tentado» → «Estais tentados»; «Estais oprimido» → «Estais oprimidos».
+
+**R-v29-08 | construção.** §19, «faríamos disso uma alegria e uma
+felicidade, vir» → «faríamos uma alegria e uma felicidade de vir», como no
+v27 («parecem fazer uma alegria de violar»).
+
+**R-v29-09 | miúdos.**
+
+- §16, «nós, nós sabemos» → «quanto a nós, sabemos» («pour nous, nous
+  savons»).
+- §17, «deu-lhe várias facadas» → «deu-lhe vários golpes de canivete»
+  («canif»).
+- §3, «um pecador vive num pavor» → «um pecador está num pavor» («est dans
+  une frayeur»).
+
+**G do v29:**
+
+- **G-01:** aprovada, «de espada nas costas».
+- **G-02:** aprovada, «altares de repouso».
+- **G-03, G-04 e G-05:** aprovadas.
+- **G-06:** aprovada. «padre» vale também para os santos sacerdotes da
+  história.
+- **G-07:** aprovada. Cristo ao pecador, em «tu» (R-L3-01).
+
+#### v30
+
+**R-v30-01 | tratamento (R-L3-01).**
+
+- **§5:** o camponês ao fidalgo, por deferência. «Se quiserdes,
+  vender-vos-ei a Missa que ouvi» → «Se o senhor quiser, vendo-lhe a Missa
+  que ouvi».
+- **§16:** os dois artesãos se tratam por «Meu amigo»: «tu» nas falas de um
+  ao outro, do «Meu amigo, lhe disse o que estava muito à vontade, voltai ao
+  vosso trabalho» até o fim da conversa. O «vós» só volta numa fala que se
+  dirija a várias pessoas.
+- **§17:** o fiel fala ao pregador: «é porque vos dão» → «é porque dão ao
+  senhor» (lição 6).
+- **§20:** a moça ao padre: «Meu pai, lhe disse ela» → «Meu padre, lhe disse
+  ela» (6.2).
+
+**R-v30-02 | fórmulas (R-L3-02).** «Ai!» → «Ai,»: §5, §12, §15, §17 (3),
+§19, §21 (2), §23 (3). «Pois bem!» → «Pois bem,»: §5, §6, §16, §23. §5, «um
+grande pecado» → «um pecado grave».
+
+**R-v30-03 | pergunta com ponto (R-L3-03).** §6, «São João Crisóstomo não
+tem muita razão em nos dizer» → «São João Crisóstomo tem toda a razão de nos
+dizer» («n’a-t-il pas bien raison»), com o ponto de 1883 no fim da frase.
+
+**R-v30-04 | nota.** §21, «reduziu a pó[^19]»: a nota 19 explica a palavra
+«moulut». Com «reduziu a pó» no texto, a nota fica sem função. → «moeu[^19]»,
+como o francês.
+
+**R-v30-05 | miúdo.** §15, «vamos ali antes consumar»: «nous y venons» →
+«vimos ali antes consumar».
+
+**G do v30:**
+
+- **G-01, G-02, G-04, G-05 e G-06:** aprovadas.
+- **G-03:** decidida em R-v30-01: «o senhor» no §5 e no §17, «tu» no §16.
+
+#### v31
+
+**R-v31-01 | tratamento (R-L3-01).**
+
+- **§11:** Jesus a Zaqueu, do «“Zaqueu, lhe grita, descei» ao «descei, isto
+  é, escolhei a humildade e a pobreza.» → «tu» («desce», «em tua casa»,
+  «deixa», «escolhe»). E «venho conceder-vos a vossa graça» → «venho dar-te o
+  teu perdão», como no v29 §13 («grâce» de perdão).
+- **§12:** Jesus à adúltera, do «“Mulher, quem são os que vos condenaram?”»
+  ao «ide, e não pequeis mais[^13].”» → «tu».
+- **§13:** Jesus à hemorroíssa: «Ide, minha filha, tende confiança, lhe diz,
+  estais curada» → «Vai, minha filha, tem confiança, lhe diz, estás curada».
+- **§16:** o filho ao amo («Dai-me») e ao pai («pequei contra vós (…) vosso
+  filho, ponde-me (…) dos vossos servos») → «tu», como nas Bíblias.
+- **§18:** o padre ao príncipe, do «“Príncipe, lhe diz, escutai» ao fim da
+  fala → «tu» (6.2: um sacerdote a um penitente). A oração a Deus que o padre
+  põe na boca do príncipe fica em «vós». Responde G-04.
+
+**R-v31-02 | fórmulas (R-L3-02).** «Ai!» → «Ai,»: §2, §6, §7, §8, §17, §19,
+§20, §22. «Pois bem!» → «Pois bem,»: §6, §12. §5, «– Ora, Jonas, lhe diz o
+Senhor» → «– Como, Jonas, lhe diz o Senhor» («Eh quoi !»). §2, «Ah! por
+graça, Senhor» → «Ah! por piedade, Senhor» («de grâce»).
+
+**R-v31-03 | sentido.** §17, «Mas, miseráveis que somos»: «tout misérables
+que nous sommes» é concessivo. → «Mas, por mais miseráveis que sejamos».
+
+**G do v31:**
+
+- **G-01, G-02, G-03, G-05 e G-06:** aprovadas.
+- **G-04:** decidida em R-v31-01: «tu».
+
+#### v32
+
+**R-v32-01 | tratamento (R-L3-01).**
+
+- **§6:** o filho ao pai, do «“Ah! meu pai, que fazeis?» ao «dos vossos
+  escravos.» → «tu».
+- **§13:** «Ah! miserável pecador, desprezareis sempre» é apóstrofe a um só
+  pecador, e a citação é de Rm 2,4-5, em «tu». → «tu» do «Ah! miserável
+  pecador» ao «manifestação do Senhor[^16].”».
+
+**R-v32-02 | fórmulas (R-L3-02).** «Ai!» → «Ai,»: §3 (2), §8, §11, §13.
+«Pois bem!» → «Pois bem,»: §10. §3, «a contragosto» → «com pesar» («à
+regret»), o que liga com a frase seguinte. Responde G-06.
+
+**R-v32-03 | pergunta com ponto (R-L3-03).**
+
+- **§12:** «Não devemos temer que o primeiro pecado» → «Devemos bem temer que
+  o primeiro pecado», com o «!» de 1883.
+- **§13:** «Não é, ao contrário, diz o santo Apóstolo, essa bondade divina
+  que deve vos levar a não mais adiar.» → «Ao contrário, diz o santo
+  Apóstolo, é essa bondade divina que deve te levar a não mais adiar.» Já em
+  «tu», por R-v32-01.
+
+**R-v32-04 | sentido.**
+
+- §1, «aonde não chegou mais cedo do que convida»: «n’est pas plus tôt
+  arrivé, qu’il invite» quer dizer «mal chega, convida». O v31 §2 fez certo
+  («Mal pecamos»). → «aonde, mal chega, convida».
+- §13, «com prazos contínuos de conversão»: «délais» aqui são adiamentos,
+  como no v31 §4. → «com contínuos adiamentos da conversão».
+
+**R-v32-05 | gramática.** §10, «por mais grandes pecadores que sejais» →
+«por maiores pecadores que sejais».
+
+**G do v32:**
+
+- **G-01 a G-05:** aprovadas.
+- **G-06:** decidida em R-v32-02: «com pesar».
+
+#### v33
+
+**R-v33-01 | tratamento (R-L3-01).**
+
+- **§5:** o filho pródigo ao pai, do «“Meu terno pai, pequei contra vós» ao
+  «entre os vossos escravos.”» → «tu».
+- **§8:** Jesus a Madalena: «Ide procurar os meus irmãos, e dizei-lhes» →
+  «Vai procurar os meus irmãos, e dize-lhes». «o vosso Pai» fica: é o Pai dos
+  irmãos.
+- **§12:** o jovem ao padre: «Oh! meu pai, lhe diz ele» → «Oh! meu padre, lhe
+  diz ele» (6.2). O «tu» do padre ao jovem fica (G-02).
+
+**R-v33-02 | fórmulas (R-L3-02).** «Ai!» → «Ai,»: §4, §7 (2), §10, §14,
+§15, §17 (2). «Pois bem!» → «Pois bem,»: §3, §6. «com a vista de» → «com a
+intenção de»: §1, §2, §3, §13 (2).
+
+**R-v33-03 | pergunta com ponto (R-L3-03).** §7, «Não poderá dizer-nos» →
+«Poderá bem dizer-nos».
+
+**R-v33-04 | sentido.**
+
+- §5, «por seu filho que estava morto, ter ressuscitado, por o ter perdido e
+  reencontrado»: «de ce que» causal → «porque» (6.3). → «porque o seu filho,
+  que estava morto, ressuscitou, porque o tinha perdido e o reencontrou».
+- §18, «que não era preciso incomodá-lo»: proibição (lição 8). → «que não o
+  incomodasse».
+- §20, «lhe teria remido o pecado»: «remir» é resgatar. «remettre un péché»
+  → «lhe teria perdoado o pecado».
+
+**R-v33-05 | nota.** §9, «as marcas[^12]»: a nota 12 de 1883 («Marques,
+preuves.») explica a palavra «montres». Com «marcas» no texto, a nota repete.
+→ «as mostras[^12]», como R-v30-04.
+
+**R-v33-06 | miúdos.**
+
+- §4, «Vês tu, o teu Deus, que serves» → «Tu o vês, o teu Deus, que serves»
+  (o «le» caiu).
+- §7, «será bem porque o tivermos querido» → «será bem porque o teremos
+  querido».
+- §9, «ou que nos desprezam» → «ou quando nos desprezam» (o «que» francês
+  que repete o «quand»).
+- §10, «de morrer antes que jamais declarar» → «de antes morrer do que jamais
+  declarar».
+- §13, «só buscaríamos a Deus só» → «não buscaríamos senão a Deus só»; «e que
+  só pudesse prestar serviço» → «e se só pudesse prestar serviço».
+- §16, «têm logo mudada a sua dor em doçura» → «logo mudam a sua dor em
+  doçura».
+- Nota 3, «Jr 17,5, 7.» → «Jr 17,5.7.», como «Mt 16,27.28.» (6.8).
+
+**G do v33:**
+
+- **G-01, G-02, G-03 e G-06:** aprovadas.
+- **G-04:** «Saúde em Jesus Cristo». É a saudação das cartas, não a
+  salvação.
+- **G-05:** «monturo», nas quatro vezes, como no v25 (Jó «deitado durante
+  um ano num monturo»).
+
+#### v34
+
+**R-v34-01 | tratamento (R-L3-01).**
+
+- **§4:** Isabel a Maria: «Como sois feliz por terdes sido escolhida» →
+  «Como és feliz por teres sido escolhida» (Lc 1,42-45 é em «tu»).
+- **§18:** o amante à criatura: «Amo-vos com toda a ternura do meu
+  coração... Estou-vos tão ligado que vos adoro!» → «Amo-te com toda a
+  ternura do meu coração... Sou-te tão apegado que te adoro!»
+- **§19:** Natã a Davi: «Porque fostes causa de que se blasfemou o nome do bom
+  Deus, o vosso filho morrerá, e o castigo não sairá da vossa casa durante
+  toda a vossa vida.» → «Porque foste causa de que se blasfemasse o nome do
+  bom Deus, o teu filho morrerá, e o castigo não sairá da tua casa durante
+  toda a tua vida.»
+
+**R-v34-02 | fórmulas (R-L3-02).**
+
+- «Ai!» → «Ai,»: §7, §8, §9, §11, §12, §13, §14, §23, §26, §27.
+- §26, «pois bem!» → «pois bem,».
+- §22, «Eh! quê, meus irmãos» → «Como, meus irmãos».
+- §9 e §11, «um grande pecado» → «um pecado grave».
+- §24, «Refere-se na história» → «Conta-se na história».
+
+**R-v34-03 | pergunta com ponto (R-L3-03).**
+
+- **§1:** «Não temos a dor de ver sair» → «Temos até a dor de ver sair».
+- **§22:** «Não blasfemastes, meus irmãos, dizendo» e as duas perguntas
+  seguintes do mesmo tipo → «Vede se não blasfemastes, meus irmãos,
+  dizendo…», «Vede se não blasfemastes, quando…», «Vede ainda se não
+  blasfemastes…», com o ponto de 1883. Não há precedente aprovado de
+  «N’avez-vous pas» fechado com ponto; a fórmula é a do próprio sermão (§14,
+  §23).
+- **§26:** «Não amaldiçoastes ainda os instrumentos» → «Vede ainda se não
+  amaldiçoastes os instrumentos»; «Não vos amaldiçoastes vós mesmo:» → «Vede
+  se não vos amaldiçoastes a vós mesmos:».
+
+**R-v34-04 | plural (6.2).** §11, «estivestes disposto» → «estivestes
+dispostos»; §14, «vós mesmo» → «vós mesmos»; §22, «sois tentado» → «sois
+tentados».
+
+**R-v34-05 | pontuação (6.4).** §23, «Ah, infelizes,» → «Ah! infelizes,»;
+§24, «Ah, infelizes!» → «Ah! infelizes,». É o «Ah !» de 1883.
+
+**R-v34-06 | gramática.**
+
+- §14, «Direis-lhe:» → «Dir-lhe-eis:» (mesóclise com o futuro).
+- §20, «se os faria morrer» → «os fariam morrer».
+
+**R-v34-07 | miúdos.** §8, «a diaba de animal ou de trabalho» → «o diabo do
+bicho ou do trabalho» («diable de» é locução invariável); §9, «serás
+perdido» → «estarás perdido».
+
+**G do v34:**
+
+- **G-01:** aprovada a epígrafe, «Por Deus em vão não jurarás, nem por outra
+  coisa igualmente.», com as aspas e sem referência. «jurar» pede «por»
+  (§5, «nem pelo céu, nem pela terra»). Vale só para o v34 (ver a correção do
+  revisor, acima).
+- **G-02:** aprovada. É o «tu» de «mon ami» (R-L3-01).
+- **G-03 a G-10:** aprovadas. Em G-04, «Pardi!… mardi!…» ficam em francês,
+  porque é a forma do juramento disfarçado que está em causa.
+
+#### v35
+
+**R-v35-01 | tratamento (R-L3-01).** §4, «“Zaqueu, descei, porque quero ir,
+hoje, hospedar-me em vossa casa.”» → «“Zaqueu, desce, porque quero ir, hoje,
+hospedar-me em tua casa.”»
+
+**R-v35-02 | fórmulas (R-L3-02).**
+
+- «Ai!» → «Ai,»: §1, §22.
+- «Pois bem!» → «Pois bem,»: §17, §19, §21.
+- §1, «Eh quê! meus irmãos» → «Como, meus irmãos». Responde G-04, que diz
+  §5, mas o trecho está no §1.
+- §13, «um grande pecado» → «um pecado grave»; §16, «grandes pecados
+  mortais» → «pecados mortais graves»; §17, «esses grandes pecados» →
+  «esses pecados graves».
+
+**R-v35-03 | pergunta com ponto (R-L3-03).**
+
+- **§4:** «Não é porque este o tinha recebido» → «É porque este o tinha
+  recebido», com o ponto de 1883.
+- **§9:** «Ao contrário, poderá achar o bastante para se humilhar e se
+  desprezar.» → «Ao contrário, nunca achará o bastante para se humilhar e se
+  desprezar.»
+
+**R-v35-04 | tratamento de oração (6.2).** §11, Santa Catarina de Gênova a
+Deus: «vinde, por favor, ao fundo do meu coração» → «vinde, se vos apraz, ao
+fundo do meu coração».
+
+**R-v35-05 | sentido.**
+
+- §21, «o seu só desejo»: «son seul désir» é «o simples desejo»
+  (R-v28-04). → «o seu simples desejo».
+- §4, «a só visita de Jesus Cristo» → «só a visita de Jesus Cristo»; «ele só é
+  tão rico» → «ele sozinho é tão rico».
+
+**R-v35-06 | gramática.**
+
+- §6, «talvez me direis ainda» → «talvez me digais ainda» (o subjuntivo que
+  «talvez» pede).
+- §7, «quanto não se a compreende» → «quanto não a compreendem».
+- §17, «e tenha boa opinião» → «e tivesse boa opinião».
+
+**G do v35:**
+
+- **G-01, G-02, G-03, G-05, G-06, G-07 e G-08:** aprovadas.
+- **G-04:** decidida em R-v35-02: «Como,».
+
+#### v36
+
+**R-v36-01 | tratamento (R-L3-01).** Responde G-02.
+
+- **§12:** o demônio, em figura de mulher, ao solitário: «“Suplico-vos,
+  disse-lhe ela, que me recebais na vossa cela» → «“Suplico-te, disse-lhe ela,
+  que me recebas na tua cela», e o resto da fala.
+- **§15:** Aías à mulher de Jeroboão, do «“Mulher de Jeroboão, por que fingis
+  ser outra que não sois?» ao «o vosso filho morrerá.”» → «tu».
+- **§19:** Deus ao bispo do Apocalipse (Ap 2,2-5), do «“Sei, disse-lhe ele,
+  todas as boas obras que fizestes» ao «vou rejeitar-vos e punir-vos[^9].”» →
+  «tu».
+
+**R-v36-02 | fórmulas (R-L3-02).**
+
+- «Ai!» → «Ai,»: §1, §11, §12 (2), §13 (4), §14, §16, §17 (2), §19 (5), §21
+  (2), §23, §25 (2).
+- «Pois bem!» → «Pois bem,»: §12, §21.
+- §7, «Eh! quê, vens adorar» → «Como, vens adorar».
+- §7, «na taverna» → «na taberna»; §19, «às tavernas» → «às tabernas».
+- §12, «Peço-vos bem, por graça,» → «Peço-vos bem, por piedade,».
+- §3, «unicamente com a vista de agradar a Deus» → «unicamente com a intenção
+  de agradar a Deus»; §16, «só deu com a vista de agradar só a Deus» → «só deu
+  com a intenção de agradar só a Deus».
+
+**R-v36-03 | pergunta com ponto (R-L3-03).** Responde G-13.
+
+- **§1:** «Jesus Cristo podia, meus irmãos, dar-nos provas mais claras» →
+  «Jesus Cristo não podia, meus irmãos, dar-nos provas mais claras» («pouvait-il
+  … œuvres.»: não podia dar provas mais claras do que essa).
+- **§10:** «Não é verdade que sentirias menos desgosto» → «Certamente
+  sentirias menos desgosto». O «?» das outras perguntas do parágrafo fica.
+- **§12:** «Nosso Salvador não nos disse que nunca se deve tentar a Deus» →
+  «Nosso Salvador bem nos disse que nunca se deve tentar a Deus».
+- **§19:** «Não é verdade que prometestes não voltar mais» → «Prometestes não
+  voltar mais», e o «e que, na primeira ocasião» seguinte perde o «que».
+
+**R-v36-04 | gramática.**
+
+- §9, «quando se ouve ele mesmo jurar» → «quando o ouvimos jurar (…) ele
+  mesmo».
+- §9, «do que aquele que repreende» → «do que àquele que repreende» («qu’à
+  celui»; sem a crase, o sentido muda).
+
+**R-v36-05 | miúdos.** §12, «onde o bate com tanta força» → «onde o espanca
+com tanta força»; §16, «do seu supérfluo e da sua abundância» → «da sua
+abundância e do seu supérfluo» (a ordem do francês).
+
+**G do v36:**
+
+- **G-01:** aprovados os limites dos trechos em «tu», com as correções de
+  R-v36-01.
+- **G-02:** decidida em R-L3-01 e R-v36-01: «tu».
+- **G-03 a G-12:** aprovadas.
+- **G-13:** decidida em R-L3-03 e R-v36-03.
+
+#### v37
+
+**R-v37-01 | tratamento (R-L3-01).** Responde G-01: o «mon ami» é a marca.
+
+- **§5:** do «Meu amigo, não contais por nada afastar de vós o Espírito
+  Santo» até antes do «Meu Deus!» → «Meu amigo, não contas por nada afastar de
+  ti o Espírito Santo, diminuir em ti a fonte das graças para a tua salvação?
+  Não contas por nada atrair a maldição do céu sobre os teus pobres filhos?
+  Não contas por nada tomar o próprio Jesus Cristo e conduzi-lo até o
+  Calvário?»
+- **§10:** os arqueiros a Santo Antimo e os soldados a Fócas falam a um só
+  homem → «tu» nas falas deles («não temos a coragem de te fazer morrer, tu
+  nos recebeste bem demais; fica aí, diremos ao imperador que não te
+  achamos»; «como poderíamos fazer-te morrer, depois de nos teres tratado»;
+  «não pudemos achar-te»). As respostas dos santos aos soldados ficam em
+  «vós».
+- **§12:** São Pedro a Safira, só a ela, do «É mesmo verdade que não vendestes»
+  ao «vão levar-vos a ela também.» → «tu». A fala aos dois («vos encheu o
+  coração») fica em «vós».
+- **§15:** do «Meu amigo, guardai-vos bem» ao «cair (na) mentira» → «Meu
+  amigo, guarda-te bem de negar a graça que o bom Deus te fez, para que não
+  caias numa desgraça, e para que a tua humildade não te faça cair (na)
+  mentira».
+
+**R-v37-02 | fórmulas (R-L3-02).**
+
+- «Ai!» → «Ai,»: §4 (3), §5 (3), §6, §16 (2), §17 (3), §18, §22.
+- «Pois bem!» → «Pois bem,»: §4; §23, «pois bem! que deixem estar!» →
+  «pois bem, que deixem estar!».
+- §2, «Senhor cura» → «Senhor pároco». Responde G-05.
+- §7, «até o último soldo» → «até o último tostão»; §21, «um soldo» → «um
+  tostão» e «dois soldos» → «dois tostões».
+- §14, «por graça,» → «por piedade,».
+- §18, «às tavernas» → «às tabernas».
+
+**R-v37-03 | pergunta com ponto (R-L3-03).** §20, «Aliás, meus irmãos, não
+devemos preferir perder alguma coisa» → «Aliás, meus irmãos, devemos bem
+preferir perder alguma coisa», com o ponto de 1883.
+
+**R-v37-04 | sentido.** §12, «impor-vos ao Espírito do Senhor»: «en imposer
+à» é enganar, iludir; «impor-se a» é dominar. → «iludir o Espírito do
+Senhor» (já em «tu», por R-v37-01).
+
+**R-v37-05 | gramática.**
+
+- §3, «e se o aumenta[^3]» → «e se aumenta[^3]».
+- §18, «já não se os reconhece» → «já não os reconhecem».
+- §23, «já não se pode corrigir-se» → «já não é possível corrigir-se».
+
+**R-v37-06 | plural (6.2).** §15, «se estais obrigado a falar» → «se estais
+obrigados a falar».
+
+**R-v37-07 | nota.** Nota 2, «1Pe 2,2.» → «1Pd 2,2.» (v07, v15, e o v32
+deste lote).
+
+**G do v37:**
+
+- **G-01:** decidida em R-v37-01: «tu» no §5 e no §15.
+- **G-02, G-03, G-04, G-06, G-07, G-08, G-09 e G-10:** aprovadas. Em G-08,
+  «5 mars» e «au 13 octobre» ficam: são a referência da obra em francês, como
+  a nota do P. Giry no v08.
+- **G-05:** decidida em R-v37-02: «Senhor pároco».
+
+#### v38
+
+**R-v38-01 | tratamento (R-L3-01).**
+
+- **§8:** o Padre da Igreja a Madalena: «que fazeis, e que vos tornastes?» →
+  «que fazes, e em que te tornaste?».
+- **§9:** Jesus a Madalena: «“Ide, lhe diz ternamente o Salvador, os vossos
+  pecados vos são perdoados, não choreis mais.”» → «“Vai, lhe diz ternamente
+  o Salvador, os teus pecados te são perdoados, não chores mais.”» (como no
+  v33 §8).
+
+**R-v38-02 | fórmulas (R-L3-02).**
+
+- «Ai!» → «Ai,»: §1, §2 (2), §7 (2), §11 (2), §16, §19, §20, §21.
+- «Pois bem!» → «Pois bem,»: §7, §11, §14; §6, «pois bem! agora» → «pois
+  bem, agora»; §15, «pois bem! damos pouco» e «pois bem! pode visitá-los» →
+  «pois bem,».
+- §18 e §20, «com a só intenção de» → «com a única intenção de» (v22).
+
+**R-v38-03 | sentido.**
+
+- §6, «nunca tenhais ficado contrariados por as ter feito»: «fâché de» é
+  arrependimento (lição 9). → «nunca tenhais ficado pesarosos por as ter
+  feito».
+- §21, «disse-lhe finamente»: «finement» é com astúcia. → «disse-lhe com
+  astúcia».
+- §13, «se quiséssemos bem nos arranjar»: «s’y prendre» é proceder; no mesmo
+  parágrafo, «arranjar-se» é enfeitar-se. → «se quiséssemos proceder bem».
+- §3, «se deixais correr os sentimentos do vosso coração para os maus
+  pensamentos de impureza»: o francês é «laissez traîner les sentiments de
+  votre cœur dans les sales pensées». → «se deixais arrastar os sentimentos
+  do vosso coração nos pensamentos sujos de impureza» («sujas volúpias», no
+  mesmo parágrafo).
+
+**R-v38-04 | tempo verbal.**
+
+- §4, «como o poderíeis» → «como o teríeis podido» («auriez pu»).
+- §11, «Por que não fazeis como Madalena», nas duas vezes → «Por que não
+  faríeis como Madalena» («ne feriez-vous pas»).
+
+**R-v38-05 | plural e miúdo.** §3, «ainda que não fôsseis um beberrão» →
+«ainda que não fôsseis beberrões» (como «regrados», no mesmo parágrafo); §6,
+«e vou ensiná-lo» → «e vou ensinar-vos» («je vais vous l’apprendre»).
+
+**G do v38:**
+
+- **G-01 a G-08:** aprovadas. Em G-02, «São Dionísio».
+
+#### Para a resposta
+
+1. **Uma resposta por sermão,** na ordem v29 → v38. Em cada um, abra
+   `### Resposta à revisão 1 (vNN)` (seção 9 das instruções) e escreva:
+   - uma linha para cada item R-vNN-xx, com «APLICADO» ou «CONTESTADO»;
+   - uma linha para cada item geral R-L3-01 a R-L3-04, dizendo o que mudou
+     naquele sermão, com o antes e o depois de cada caso;
+   - o resultado da releitura das outras falas (R-L3-01) e da varredura das
+     perguntas (R-L3-03).
+2. **Por sermão:** rascunho, especificação, log e F atualizados;
+   `medir-rascunho`, `verificar-espec` e `verificar-diario`, com os avisos
+   novos examinados; os testes; commit «Vianney 2-12 (oficina): resposta à
+   revisão 1 do vNN» e push. Siga para o próximo sem parar.
+3. **No fim:** commit «Vianney 2-12 (oficina): resposta à revisão 1 do lote
+   v29 a v38», push, e pare. O responsável avisa o revisor.
