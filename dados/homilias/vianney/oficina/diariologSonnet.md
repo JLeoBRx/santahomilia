@@ -2138,7 +2138,7 @@ Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « �
 
 - v32-§1-01 | vocabulário | FR: «les Scribes et les Pharisiens» | PT: «os escribas e os fariseus» | as maiúsculas do francês não passam ao português (nome comum de grupo); mesma escolha do v31 | precedente: v31 §1 | confiança: média
 - v32-§1-02 | vocabulário | FR: «en ayant égarée une» | PT: «tendo perdido uma» | «en ayant égarée une» (com o particípio «égarée» concordando) → «tendo perdido uma», como o v31 («en ayant perdu une») | precedente: v31 §1 | confiança: média
-- v32-§1-03 | vocabulário | FR: «où il n’est pas plus tôt arrivé, qu’il invite ses amis» | PT: «aonde não chegou mais cedo do que convida os seus amigos» | «ne… pas plus tôt… que» → «não… mais cedo do que»; a vírgula antes de «que» sai (seção 6.4) | precedente: seção 6.4 | confiança: média
+- v32-§1-03 | vocabulário | FR: «où il n’est pas plus tôt arrivé, qu’il invite ses amis» | PT: «aonde, mal chega, convida os seus amigos» | «ne… pas plus tôt… que» → «não… mais cedo do que»; a vírgula antes de «que» sai (seção 6.4) | precedente: seção 6.4 | confiança: média
 - v32-§1-04 | vocabulário | FR: «Quelque coupable que nous soyons, quelque déréglée que soit notre vie» | PT: «Por mais culpados que sejamos, por mais desregrada que seja a nossa vida» | «quelque… que» concessivo → «por mais… que»; mesma forma do v31 | precedente: v31 §1 | confiança: média
 - v32-§1-05 | sintaxe | FR: «je vous montrerai combien est grande la miséricorde de Dieu envers les pécheurs, et ensuite ce que le pécheur doit faire» | PT: «mostrar-vos-ei quão grande é a misericórdia de Deus para com os pecadores, e depois o que o pecador deve fazer» | mesóclise do futuro com «vos»: «mostrar-vos-ei»; «combien est grande» → «quão grande é» | precedente: nenhum | confiança: média
 
@@ -2155,7 +2155,7 @@ Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « �
 
 #### §3
 
-- v32-§3-01 | sintaxe | FR: «il ne le fait qu’à regret, dit l’Écriture» | PT: «só o faz a contragosto, diz a Escritura» | «à regret» → «a contragosto»; alternativa «com pesar» (regret → pesar); a ideia é de relutância | precedente: Escolhas gerais (regret → pesar) | confiança: baixa
+- v32-§3-01 | sintaxe | FR: «il ne le fait qu’à regret, dit l’Écriture» | PT: «só o faz com pesar, diz a Escritura» | «à regret» → «a contragosto»; alternativa «com pesar» (regret → pesar); a ideia é de relutância | precedente: Escolhas gerais (regret → pesar) | confiança: baixa
 - v32-§3-02 | vocabulário | FR: «Ce repentir que Dieu témoigne» | PT: «Esse arrependimento que Deus testemunha» | «repentir» → «arrependimento»; «témoigner» → «testemunhar», como v31 («témoigne tant le désir») | precedente: v31 §4 | confiança: média
 - v32-§3-03 | erro da edição | FR: «II leur envoie Noé» | PT: «Envia-lhes Noé» | «II» por «Il» (erro de impressão), lido pelo sentido; o sujeito some em português | precedente: INSTRUCOES 6.7 | confiança: alta
 - v32-§3-04 | vocabulário | FR: «pour la leur prêcher, cette pénitence» | PT: «para lha pregar, essa penitência» | «la leur» → «lha» (lhes + a); a vírgula antes da retomada «cette pénitence» fica como a edição | precedente: nenhum | confiança: média
@@ -2214,7 +2214,7 @@ Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « �
 
 #### §10
 
-- v32-§10-01 | parêntese | FR: «quelque grands pécheurs que vous soyez, (vous ne) voudriez pas mourir dans le péché» | PT: «por mais grandes pecadores que sejais, (não) quereríeis morrer no pecado» | «(vous ne)» → «(não)»: o parêntese de 1883 envolve o sujeito e a primeira partícula da negação; em português só a negação aparece; «grands pécheurs» (concessiva com o plural «vous») → «grandes pecadores» | precedente: Escolhas gerais (seção 6.5) | confiança: baixa
+- v32-§10-01 | parêntese | FR: «quelque grands pécheurs que vous soyez, (vous ne) voudriez pas mourir dans le péché» | PT: «por maiores pecadores que sejais, (não) quereríeis morrer no pecado» | «(vous ne)» → «(não)»: o parêntese de 1883 envolve o sujeito e a primeira partícula da negação; em português só a negação aparece; «grands pécheurs» (concessiva com o plural «vous») → «grandes pecadores» | precedente: Escolhas gerais (seção 6.5) | confiança: baixa
 - v32-§10-02 | vocabulário | FR: «Croyez-vous que, dans la suite, Dieu sera plus disposé à vous pardonner» | PT: «Credes que, mais tarde, Deus estará mais disposto a perdoar-vos» | «dans la suite» → «mais tarde» | precedente: nenhum | confiança: média
 - v32-§10-03 | parêntese | FR: «(vous ne)» | PT: «(não)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
 
@@ -2230,7 +2230,7 @@ Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « �
 
 #### §12
 
-- v32-§12-01 | vocabulário | FR: «Ne devons-nous pas craindre que le premier péché que nous commettrons ne mette le sceau à notre réprobation !» | PT: «Não devemos temer que o primeiro pecado que cometermos ponha o selo à nossa reprovação!» | «réprobation» → «reprovação», como o v30 §15; a pergunta termina em ponto de exclamação, como a edição | precedente: v30 §15 (mesmo lote) | confiança: média
+- v32-§12-01 | vocabulário | FR: «Ne devons-nous pas craindre que le premier péché que nous commettrons ne mette le sceau à notre réprobation !» | PT: «Devemos bem temer que o primeiro pecado que cometermos ponha o selo à nossa reprovação!» | «réprobation» → «reprovação», como o v30 §15; a pergunta termina em ponto de exclamação, como a edição | precedente: v30 §15 (mesmo lote) | confiança: média
 - v32-§12-02 | erro da edição | FR: «ce seul péché sera l’auteur qu’ils souffriront» | PT: «esse só pecado será o autor do que sofrerão» | «l’auteur qu’ils souffriront» (frase sem preposição, erro de impressão ou de transcrição por «l’auteur de ce qu’ils souffriront»), lido pelo sentido; alternativa: «será a causa do que sofrerão»; pergunta G | precedente: INSTRUCOES 6.7 | confiança: baixa
 - v32-§12-03 | vocabulário | FR: «les voleurs ne sont pas punis également ; les uns vieillissent dans le brigandage» | PT: «os ladrões não são punidos igualmente; uns envelhecem no banditismo» | «brigandage» → «banditismo» | precedente: nenhum | confiança: média
 - v32-§12-04 | vocabulário | FR: «D’ailleurs, M.F., savons-nous le nombre de péchés que Dieu veut souffrir de nous» | PT: «Aliás, meus irmãos, sabemos o número de pecados que Deus quer suportar de nós» | «d’ailleurs» → «aliás»; «souffrir» → «suportar» | precedente: nenhum | confiança: média
@@ -2238,7 +2238,7 @@ Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « �
 #### §13
 
 - v32-§13-01 | vocabulário | FR: «il n’y a plus qu’un petit filet par lequel la miséricorde suspend» | PT: «já só há um pequeno fio pelo qual a misericórdia suspende» | «petit filet» → «pequeno fio»; «ne… plus que» → «já só» | precedente: nenhum | confiança: média
-- v32-§13-02 | tratamento | FR: «Ah ! misérable pécheur, mépriserez-vous toujours les richesses de sa patience» | PT: «Ah! miserável pecador, desprezareis sempre as riquezas da sua paciência» | vocativo singular com verbo no plural («mépriserez-vous»): o francês usa «vous» de cortesia; fica «vós» (sem marca de singular que exija o «tu»: o verbo é plural); R-v27-01 | precedente: R-v27-01 | confiança: média
+- v32-§13-02 | tratamento | FR: «Ah ! misérable pécheur, mépriserez-vous toujours les richesses de sa patience» | PT: «Ah! miserável pecador, desprezarás sempre as riquezas da sua paciência,» | vocativo singular com verbo no plural («mépriserez-vous»): o francês usa «vous» de cortesia; fica «vós» (sem marca de singular que exija o «tu»: o verbo é plural); R-v27-01 | precedente: R-v27-01 | confiança: média
 - v32-§13-03 | vocabulário | FR: «dit le saint Apôtre» | PT: «diz o santo Apóstolo» | «saint Apôtre» → «santo Apóstolo» | precedente: nenhum | confiança: alta
 
 #### §14
@@ -2304,7 +2304,7 @@ Varri o rascunho atrás de pronome átono enclítico a verbo finito, olhando as 
 - v32-var-11 | sintaxe | PT: «prostituíste-te» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 - v32-var-12 | sintaxe | PT: «Vejamo-lo» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 - v32-var-13 | sintaxe | PT: «lança-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
-- v32-var-14 | sintaxe | PT: «ponde-me» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
+- v32-var-14 | sintaxe | PT: «põe-me» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 - v32-var-15 | sintaxe | PT: «beija-o» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 - v32-var-16 | sintaxe | PT: «restabelece-o» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 - v32-var-17 | sintaxe | PT: «Repete-nos» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
@@ -2315,6 +2315,20 @@ Varri o rascunho atrás de pronome átono enclítico a verbo finito, olhando as 
 - v32-var-22 | sintaxe | PT: «ameaçou-o» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 - v32-var-23 | sintaxe | PT: «empenha-se» | ênclise: sem atrator na oração (as três palavras antes, depois da última pausa, não atraem) | precedente: R-v27-03 (revisão 1 de v27) | confiança: alta
 
+
+#### Revisão 1: linhas novas (R-v32-01, R-v32-02, R-v32-03, R-v32-04, R-v32-05)
+
+- v32-rev-01 | tratamento | FR: «Ah ! mon père, que faites-vous» | PT: «“Ah! meu pai, que fazes? Pequei contra o céu e diante de ti. Já não mereço ser chamado teu filho, põe-me somente no número dos teus escravos.» | §6 (R-v32-01): o filho ao pai, uma só pessoa dentro do relato: «tu» (seção 6.2), como nas Bíblias (Lc 15,18-19). | precedente: seção 6.2; v31 §16 | confiança: média
+- v32-rev-02 | tratamento | FR: «Ah ! misérable pécheur» | PT: «desprezarás sempre as riquezas da sua paciência, da sua bondade e da sua longa tolerância? É porque Deus te espera para a penitência, que jamais a farás?» | §13 (R-v32-01): apóstrofe a um só pecador («Ah! miserável pecador») e citação de Rm 2,4-5, que é em «tu»: «tu» do «Ah! miserável pecador» ao «manifestação do Senhor» (seção 6.2). | precedente: seção 6.2; Rm 2,4-5 (indicado pelo revisor) | confiança: média
+- v32-rev-03 | pontuação | FR: «N’est-ce pas, au contraire, dit le saint Apôtre» | PT: «Ao contrário, diz o santo Apóstolo, é essa bondade divina que deve te levar a não mais adiar.» | §13 (R-v32-03): pergunta negativa que 1883 fecha com ponto: dá-se o sentido afirmativo e conserva-se o ponto, sem «?»; já em «tu» (R-v32-01). | precedente: seção 6.4 (Ficam); R-L3-03 | confiança: alta
+- v32-rev-04 | tratamento | PT: «pela dureza e pela impenitência do teu coração, amontoas tesouros» | §13 (R-v32-01): citação de Rm 2,5, em «tu» como na Bíblia; fim do trecho em «tu». | precedente: seção 6.2 | confiança: média
+- v32-rev-05 | pontuação | FR: «Ne devons-nous pas craindre que le premier péché» | PT: «Devemos bem temer que o primeiro pecado que cometermos ponha o selo à nossa reprovação!» | §12 (R-v32-03): pergunta negativa que 1883 fecha com «!»: sentido afirmativo, com o «!» de 1883. | precedente: seção 6.4 (Ficam); R-L3-03 | confiança: alta
+- v32-rev-06 | vocabulário | FR: «à regret, dit l’Écriture» | PT: «só o faz com pesar, diz a Escritura» | §3 (R-v32-02): «à regret» → «com pesar» («regret» → «pesar», seção 6.3); liga com o «arrependimento» da frase seguinte. | precedente: seção 6.3 (pesar); v36, v37, v38 | confiança: alta
+- v32-rev-07 | sentido | FR: «n’est pas plus tôt arrivé» | PT: «aonde, mal chega, convida os seus amigos» | §1 (R-v32-04): «n’est pas plus tôt arrivé, qu’il invite» quer dizer «mal chega, convida». | precedente: v31 §2 («Mal pecamos») | confiança: alta
+- v32-rev-08 | sentido | FR: «délais continuels de conversion» | PT: «com contínuos adiamentos da conversão» | §13 (R-v32-04): «délais» aqui são adiamentos. | precedente: v31 §4 | confiança: alta
+- v32-rev-09 | gramática | FR: «quelque grands pécheurs que vous soyez» | PT: «por maiores pecadores que sejais» | §10 (R-v32-05): «por mais grandes» não é português; «por maiores… que». | precedente: nenhum | confiança: alta
+- v32-rev-10 | interjeição | FR: «Hélas !» | PT: «ai, talvez,» | «ai!» → «ai,» juntado à frase seguinte, como nos sermões aprovados (seção 6.3); 5 ocorrências no sermão, a palavra seguinte em minúscula salvo nome próprio | precedente: seção 6.3 (259 «Ai,» nos aprovados, segundo a revisão) | confiança: alta
+- v32-rev-11 | interjeição | FR: «Eh bien !» | PT: «Pois bem, já» | «Pois bem!» → «Pois bem,» juntado à frase seguinte, como nos sermões aprovados (seção 6.3); 1 ocorrências no sermão, a palavra seguinte em minúscula salvo nome próprio | precedente: seção 6.3 (259 «Ai,» nos aprovados, segundo a revisão) | confiança: alta
 
 ### C. Segunda leitura
 
@@ -2347,6 +2361,8 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 
 **v32 — 3º domingo depois de Pentecostes, sobre a misericórdia de Deus para com o Pecador (tomo 2, ordem 10).** Tradução do francês, com a mesma epígrafe do v31 (Lc 15,1), em 16 parágrafos e 20 notas (todas de 1893, referências bíblicas). Escolhas: vocabulário da misericórdia igual ao do v31; o «tu» de Deus e do santo Padre ao pecador onde o francês o dá; dois lugares lidos pelo sentido como erro da edição («il le soutire», «voix de l’iniquité»), com a alternativa em G.
 
+**Revisão 1.** Tratamento: «tu» na fala do filho ao pai (§6) e na apóstrofe «Ah! miserável pecador» com a citação de Rm 2,4-5 (§13). Fórmulas: «Ai,» e «Pois bem,»; «com pesar». Pontuação: as duas perguntas negativas fechadas com «!» ou ponto dão o sentido afirmativo (§12, §13).
+
 ### G. Perguntas ao revisor
 
 - v32-G-01 | «il le soutire» (§2): lido como «il le souffre» → «ele o suporta»; alternativa literal «ele o tira». Confirma a leitura?
@@ -2363,6 +2379,32 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 605 # fail 0 
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
 - Lote v29 a v38: este sermão está entregue; os seguintes seguem sem interrupção.
+
+### Resposta à revisão 1 (v32)
+
+Li a revisão 1 do lote (veredito DEVOLVIDO) e as seções 6.2, 6.3 e 6.4 atualizadas. Respondo item a item; os antes → depois são literais do rascunho anterior e constam da especificação como mudanças.
+
+- R-v32-01 | APLICADO. §6: «“Ah! meu pai, que fazeis? Pequei contra o céu e diante de vós. Já não mereço ser chamado vosso filho, ponde-me somente no número dos vossos escravos.» → «“Ah! meu pai, que fazes? Pequei contra o céu e diante de ti. Já não mereço ser chamado teu filho, põe-me somente no número dos teus escravos.»; §13: «desprezareis sempre as riquezas da sua paciência, da sua bondade e da sua longa tolerância? É porque Deus vos espera para a penitência, que jamais a fareis?» → «desprezarás sempre as riquezas da sua paciência, da sua bondade e da sua longa tolerância? É porque Deus te espera para a penitência, que jamais a farás?»; §13: «pela dureza e pela impenitência do vosso coração, amontoais tesouros» → «pela dureza e pela impenitência do teu coração, amontoas tesouros».
+- R-v32-02 | APLICADO. «Ai!» → «Ai,» e «Pois bem!» → «Pois bem,»; §3, «a contragosto» → «com pesar»: §3: «só o faz a contragosto, diz a Escritura» → «só o faz com pesar, diz a Escritura»; §3 (2): «ai! talvez,» → «ai, talvez,»; «ai! em» → «ai, em»; §8 (1): «Ai! de» → «Ai, de»; §10 (1): «Pois bem! já» → «Pois bem, já»; §11 (1): «Ai! meus» → «Ai, meus»; §13 (1): «ai! quantos» → «ai, quantos».
+- R-v32-03 | APLICADO. §13: «Não é, ao contrário, diz o santo Apóstolo, essa bondade divina que deve vos levar a não mais adiar.» → «Ao contrário, diz o santo Apóstolo, é essa bondade divina que deve te levar a não mais adiar.»; §12: «Não devemos temer que o primeiro pecado que cometermos ponha o selo à nossa reprovação!» → «Devemos bem temer que o primeiro pecado que cometermos ponha o selo à nossa reprovação!», com o «!» e o ponto de 1883 e sem «?».
+- R-v32-04 | APLICADO. §1: «aonde não chegou mais cedo do que convida os seus amigos» → «aonde, mal chega, convida os seus amigos»; §13: «com prazos contínuos de conversão» → «com contínuos adiamentos da conversão».
+- R-v32-05 | APLICADO. §10: «por mais grandes pecadores que sejais» → «por maiores pecadores que sejais».
+
+- R-L3-01 | APLICADO. As falas do filho ao pai (§6) e do «Ah! miserável pecador» com a citação de Rm 2,4-5 (§13) passaram a «tu» (R-v32-01). Este sermão não tinha linha do log com a regra errada para corrigir no lugar. Reli as outras falas dos relatos: a oração de Santo Agostinho, a do pecador convertido a Deus, a do Senhor aos pecadores («vinde a mim»), a de Cristo aos Apóstolos («Vigiai e rezai») e a oração do §19 são a Deus ou a vários, e ficam em «vós».
+- R-L3-02 | APLICADO. «Ai!» → «Ai,» e «Pois bem!» → «Pois bem,» (lista acima, conferida com a do revisor); «a contragosto» → «com pesar» (§3). O sermão não tem «Eh quoi», «gros péché», «cabaret», «de grâce», «dans la vue de», «un sou» nem «curé» a corrigir.
+- R-L3-03 | APLICADO. §12 e §13 (R-v32-03). Varredura do francês: os outros «ne… pas» interrogativos do sermão terminam em «?» ou são exclamativos de quantidade («Avec quelle confiance… ne devons-nous pas retourner», «n’ai-je pas voulu», já afirmativos em português).
+- R-L3-04 | APLICADO. Especificação, log (linhas v32-rev-NN novas e as citações do português acompanhando as correções) e F atualizados.
+
+Respostas às perguntas G: aprovadas G-01 a G-05; G-06 decidida em R-v32-02: «com pesar».
+
+#### H (revisão 1)
+
+- `verificar-espec v32`: «especificação com 0 problema(s)» (30 dúvidas, 15 mudanças, 1 exames).
+- `medir-rascunho v32`: 16 parágrafos; erros 0; avisos 1; os avisos novos de contagem de frases estão examinados na especificação.
+- `verificar-diario v32`: diário com 0 citação(ões) que não estão nos textos.
+- Testes: `node --test "ferramentas/testes/*.test.mjs"` → pass 605 fail 0.
+- Escrevi só dentro de `dados/homilias/vianney/oficina/` (rascunho, especificação e este diário).
+- Entregue para revisão.
 
 ## v33 — Sobre a Esperança (4º domingo depois de Pentecostes) (ciclo 3)
 

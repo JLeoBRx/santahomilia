@@ -1,5 +1,96 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 6",
+   "antes": "“Ah! meu pai, que fazeis? Pequei contra o céu e diante de vós. Já não mereço ser chamado vosso filho, ponde-me somente no número dos vossos escravos.",
+   "depois": "“Ah! meu pai, que fazes? Pequei contra o céu e diante de ti. Já não mereço ser chamado teu filho, põe-me somente no número dos teus escravos.",
+   "motivo": "Revisão 1 (R-v32-01): o filho ao pai, uma só pessoa dentro do relato: «tu» (seção 6.2), como nas Bíblias (Lc 15,18-19)."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "desprezareis sempre as riquezas da sua paciência, da sua bondade e da sua longa tolerância? É porque Deus vos espera para a penitência, que jamais a fareis?",
+   "depois": "desprezarás sempre as riquezas da sua paciência, da sua bondade e da sua longa tolerância? É porque Deus te espera para a penitência, que jamais a farás?",
+   "motivo": "Revisão 1 (R-v32-01): apóstrofe a um só pecador («Ah! miserável pecador») e citação de Rm 2,4-5, que é em «tu»: «tu» do «Ah! miserável pecador» ao «manifestação do Senhor» (seção 6.2)."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "Não é, ao contrário, diz o santo Apóstolo, essa bondade divina que deve vos levar a não mais adiar.",
+   "depois": "Ao contrário, diz o santo Apóstolo, é essa bondade divina que deve te levar a não mais adiar.",
+   "motivo": "Revisão 1 (R-v32-03): pergunta negativa que 1883 fecha com ponto: dá-se o sentido afirmativo e conserva-se o ponto, sem «?»; já em «tu» (R-v32-01)."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "pela dureza e pela impenitência do vosso coração, amontoais tesouros",
+   "depois": "pela dureza e pela impenitência do teu coração, amontoas tesouros",
+   "motivo": "Revisão 1 (R-v32-01): citação de Rm 2,5, em «tu» como na Bíblia; fim do trecho em «tu»."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "Não devemos temer que o primeiro pecado que cometermos ponha o selo à nossa reprovação!",
+   "depois": "Devemos bem temer que o primeiro pecado que cometermos ponha o selo à nossa reprovação!",
+   "motivo": "Revisão 1 (R-v32-03): pergunta negativa que 1883 fecha com «!»: sentido afirmativo, com o «!» de 1883."
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "só o faz a contragosto, diz a Escritura",
+   "depois": "só o faz com pesar, diz a Escritura",
+   "motivo": "Revisão 1 (R-v32-02): «à regret» → «com pesar» («regret» → «pesar», seção 6.3); liga com o «arrependimento» da frase seguinte."
+  },
+  {
+   "bloco": "paragrafo 1",
+   "antes": "aonde não chegou mais cedo do que convida os seus amigos",
+   "depois": "aonde, mal chega, convida os seus amigos",
+   "motivo": "Revisão 1 (R-v32-04): «n’est pas plus tôt arrivé, qu’il invite» quer dizer «mal chega, convida»."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "com prazos contínuos de conversão",
+   "depois": "com contínuos adiamentos da conversão",
+   "motivo": "Revisão 1 (R-v32-04): «délais» aqui são adiamentos."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "por mais grandes pecadores que sejais",
+   "depois": "por maiores pecadores que sejais",
+   "motivo": "Revisão 1 (R-v32-05): «por mais grandes» não é português; «por maiores… que»."
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "ai! talvez,",
+   "depois": "ai, talvez,",
+   "motivo": "Revisão 1 (R-v32-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "ai! em",
+   "depois": "ai, em",
+   "motivo": "Revisão 1 (R-v32-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "Ai! de",
+   "depois": "Ai, de",
+   "motivo": "Revisão 1 (R-v32-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "Pois bem! já",
+   "depois": "Pois bem, já",
+   "motivo": "Revisão 1 (R-v32-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "Ai! meus",
+   "depois": "Ai, meus",
+   "motivo": "Revisão 1 (R-v32-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "ai! quantos",
+   "depois": "ai, quantos",
+   "motivo": "Revisão 1 (R-v32-02): Fórmula fixa da seção 6.3."
+  }
+ ],
  "duvidas": [
   {
    "bloco": "paragrafo 2",
@@ -10,7 +101,7 @@
   {
    "bloco": "paragrafo 3",
    "frances": "il ne le fait qu’à regret, dit l’Écriture",
-   "traducao": "só o faz a contragosto, diz a Escritura",
+   "traducao": "só o faz com pesar, diz a Escritura",
    "nota": "«à regret» → «a contragosto»; alternativa «com pesar» (regret → pesar); a ideia é de relutância"
   },
   {
@@ -22,7 +113,7 @@
   {
    "bloco": "paragrafo 10",
    "frances": "quelque grands pécheurs que vous soyez, (vous ne) voudriez pas mourir dans le péché",
-   "traducao": "por mais grandes pecadores que sejais, (não) quereríeis morrer no pecado",
+   "traducao": "por maiores pecadores que sejais, (não) quereríeis morrer no pecado",
    "nota": "«(vous ne)» → «(não)»: o parêntese de 1883 envolve o sujeito e a primeira partícula da negação; em português só a negação aparece; «grands pécheurs» (concessiva com o plural «vous») → «grandes pecadores»"
   },
   {
@@ -52,7 +143,7 @@
   {
    "bloco": "paragrafo 1",
    "frances": "où il n’est pas plus tôt arrivé, qu’il invite ses amis",
-   "traducao": "aonde não chegou mais cedo do que convida os seus amigos",
+   "traducao": "aonde, mal chega, convida os seus amigos",
    "nota": "«ne… pas plus tôt… que» → «não… mais cedo do que»; a vírgula antes de «que» sai (seção 6.4)"
   },
   {
@@ -182,5 +273,7 @@
    "nota": "«monceau» → «montão»; «pourriture» → «podridão»"
   }
  ],
- "exames": {}
+ "exames": {
+  "paragrafo 3: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 20 e o português 18. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0), que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+ }
 }
