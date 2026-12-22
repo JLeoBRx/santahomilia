@@ -1796,6 +1796,13 @@ deste lote.
 
 **Veredito:** APROVADO PARA FECHAMENTO.
 
+**Correção do revisor no fechamento (2026-12-22):**
+
+- **R-v41-26** (nota 22 (1893)): «saint Macaire d’Egypte» → «São Macário do
+  Egito». O título da obra fica em francês (6.8), mas o nome do santo que
+  designa a parte da obra se traduz, como no v26 («– São Macário do
+  Egito»).
+
 #### v42
 
 **Decisões G:**

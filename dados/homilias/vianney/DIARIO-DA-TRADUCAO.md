@@ -2737,3 +2737,75 @@ custou a Jesus Cristo; 3º o que o demônio faz para perdê-la (§2–§9,
 - **Avisos.** Cinco de frases (§1, §4, §7, §15, §21), pelos «Ai,» juntados à
   frase seguinte; três de palavra francesa nas notas 5, 9 e 11 (os títulos
   e o latim). Nenhuma frase omitida.
+
+## v41 — Décimo domingo depois de Pentecostes, «Sobre o Orgulho»
+
+Tarefa 2-13, 22/12/2026. Conferência: `revisao-traducao/v41.json`. Do lote
+de dez (v39 a v48) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo
+tradutor (`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo
+revisor e revisão em `oficina/revisaoopus.md`. Cerca de 6.400 palavras em 28
+parágrafos e 28 notas (24 de 1893, 4 de 1883). O §1 parte da oração do
+fariseu e anuncia o plano: 1º quanto o orgulho cega o homem e o torna
+odioso a Deus e aos homens (§2–§8); 2º de quantas maneiras o cometemos
+(§9–§20); 3º o que devemos fazer para nos corrigir dele (§21–§28).
+
+- **Cabeçalho e epígrafe.** Duas linhas: «DÉCIMO DOMINGO DEPOIS DE
+  PENTECOSTES» e «Sobre o Orgulho», com a maiúscula da edição. O latim fica
+  letra por letra, com o «cæteri hominum» da edição; «Não sou como os
+  outros.»; «(S. Luc, XVIII, 11.)» → «(Lc 18,11)».
+- **Tratamento.** «Vós» aos fiéis. Dos três «mon ami», só o do §21 tem
+  segunda pessoa depois do vocativo: pela revisão (R-v41-15), o «tu» vai de
+  «Meu amigo, ei-lo. Ouve-me» até «o céu te está assegurado», porque o
+  singular «si vous êtes atteint» mostra que o pregador continua a falar ao
+  amigo; o «vós» volta com «écoutez ce que nous dit Jésus-Christ», no
+  plural. No §9 o «Écoutez-moi» é ao auditório; no §19 a resposta está em
+  terceira pessoa. A apóstrofe à humildade fica em «tu», como o francês.
+  «Tu» também nas falas a uma só pessoa (§22, §27).
+- **Parênteses de 1883.** Os vinte e quatro, cada um em volta da palavra
+  portuguesa correspondente: «(Essa gente) gosta que a chamem mestres»
+  (§10), na citação de Mateus.
+- **O que ficou como a edição dá.** O período sem concordância do §7; a
+  hipótese com inversão, sem «?», do §10 («Disse ele algo de que foi
+  aplaudido»); a frase interrompida do §13 («As mulheres na sua casa…»); a
+  aspa que a citação do §26 abre e não fecha; os cinco pontos do fim («o
+  céu será para nós .....»). Nas notas, «Mt 17,3» (nota 18), embora o texto
+  citado seja de Mt 18,3, e a nota 26 incompleta, «Mt 18,».
+- **Erros da edição lidos pelo sentido.** «II» por «Il» (§1, «Há bem
+  poucos»; §6; §16); «Las» por «bas» (§4, «põe-se mais baixo do que os
+  porcos»); «trouvé» por «trouver» (§7, «Tendo ido ao encontro de São
+  Palêmon»); «lire» por «tire» e «In» por «le» (§12, «Tira-se orgulho dos
+  seus animais», «de rezar bem ao bom Deus»); «Vas» por «Va» (§27, «Vai
+  dizer-lhe que a sua humildade me tocou»).
+- **Pontuação.** «Hélas !» → «Ai,» e «Eh bien !» → «Pois bem,». No §14,
+  «mais j’en ai bien, d’abord, eu vu le bout !» → «mas eu, logo, lhe vi bem
+  o fim!» (R-v41-08): «d’abord» é um advérbio só, entre as vírgulas da
+  edição.
+- **Vocabulário.** «Abiron» → «Abirão» (§6, R-v41-01), como «Datã»; «me
+  direz-vous» → «dir-me-eis» (seis vezes, R-v41-20 a R-v41-25); «Le
+  voici.» → «Ei-lo.» (§9, §21); «une personne d’état» → «uma pessoa de
+  ofício» (§11, R-v41-04); «un habitant» → «um morador» (§12); «faire
+  l’aumône» → «dar esmola» (§16, R-v41-10, R-v41-11); «la tourne en mal» →
+  «a toma em má parte» (§17) e «tourne en bien» → «toma em boa parte» (§24,
+  R-v41-12, R-v41-18); «l’humilité seule suffit» → «só a humildade basta»
+  (§22, R-v41-16, R-v41-17); «avorton» → «aborto» (§23).
+- **Notas.** As vinte e quatro de 1893: as referências bíblicas no padrão
+  brasileiro («Eclo 10,15», «1Tm 1,13; 1Cor 15,8-9», «3Rs 21»); o latim das
+  notas 1, 2, 16 e 17 letra por letra, com o «proecedit» da edição; as notas
+  em prosa 10 e 11 traduzidas; «Vie des Pères du désert» como está nas notas
+  11, 21 e 22; na nota 22, «saint Macaire d’Egypte» → «São Macário do
+  Egito», como no v26, por correção do revisor no fechamento (R-v41-26). As
+  quatro de 1883 traduzidas: as notas do Venerável (4, 13, 14) e a nota 23,
+  que explica «vous ne laisserez pas d’être damnés» e diz, pela revisão,
+  «vos exporeis ao perigo» (R-v41-19). As referências não foram conferidas
+  contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; vinte e seis correções do revisor, todas na conferência (26
+  mudanças, 30 dúvidas): as acima, os pronomes que faltavam no §12 e no §13
+  («ouvi-lo dizer», «ouvem-no dizer»), «fazer que zombem dele» (§10), «isso
+  cai bem» (§13), o «se» indeterminado do §15 («as lisonjeiam ou as
+  louvam»), o subjuntivo depois de «fazer que» (§19) e «considera-se só
+  diante do seu juiz» (§20).
+- **Avisos.** Cinco: quatro de palavra francesa nas notas 9, 11, 21 e 22 (a
+  sigla «Est» e o título da obra); um de frases
+  (§4). Nenhuma frase omitida.

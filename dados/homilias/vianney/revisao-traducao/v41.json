@@ -1,0 +1,883 @@
+{
+ "_leia": "Conferência da tradução de um sermão (Etapa 2): a segunda leitura com o francês, as mudanças que ela fez, as dúvidas de tradução e o exame de cada aviso da verificação automática (traducao.py). Os hashes amarram o registro aos dois textos: se um mudar, a conferência tem de ser refeita.",
+ "sermao": "v41",
+ "tarefa": "2-13",
+ "data": "2026-12-22",
+ "original": "frances/v41.txt",
+ "traducao": "portugues/v41.txt",
+ "sha256_original": "8a0457aa9df7544a55569b6fa553c6decf4c6d832497192e0997676e2ed991d3",
+ "sha256_traducao": "bac8e94de45340845279b661b7ded905ebaba5c71512ec69a4d11d3a3597b76a",
+ "como": "Tradução e segunda leitura do projeto (inteligência artificial), parágrafo a parágrafo, ao lado do francês; verificação automática com traducao.py. Não substitui revisão humana independente.",
+ "paragrafos_conferidos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28
+ ],
+ "notas_conferidas": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28
+ ],
+ "mudancas_na_segunda_leitura": [
+  {
+   "bloco": "paragrafo 6",
+   "antes": "Coré, Datã e Abiron",
+   "depois": "Coré, Datã e Abirão",
+   "motivo": "R-v41-01 (revisor): G-02: a forma portuguesa, como «Datã»; «Abiron» é a latina"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "– Como, meu amigo? Eis aqui.",
+   "depois": "– Como, meu amigo? Ei-lo.",
+   "motivo": "R-v41-02 (revisor): «Le voici.» → «Ei-lo.», como em v09 e v14 (e R-v39-11)"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "até aborrecê-los e fazer-se zombar",
+   "depois": "até aborrecê-los e fazer que zombem dele",
+   "motivo": "R-v41-03 (revisor): «à se faire moquer de lui»: «fazer-se zombar» não é construção portuguesa"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "Vede uma pessoa de estado",
+   "depois": "Vede uma pessoa de ofício",
+   "motivo": "R-v41-04 (revisor): «une personne d’état» é a pessoa de ofício, que examina a obra de outro do mesmo ofício; «de estado» sugere homem de Estado"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "ouvis dizer: “Não sei",
+   "depois": "ouvi-lo dizer: “Não sei",
+   "motivo": "R-v41-05 (revisor): «vous l’entendez dire»: faltava o pronome que retoma o rapaz"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "ouve-se dizer: “Tenho tantos",
+   "depois": "ouvem-no dizer: “Tenho tantos",
+   "motivo": "R-v41-06 (revisor): «on l’entend dire»: faltava o pronome que retoma o pai de família"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "“aí vai bem, não sei quem o fez.”",
+   "depois": "“isso cai bem, não sei quem o fez.”",
+   "motivo": "R-v41-07 (revisor): «voilà qui va bien»: a roupa assenta bem; «aí vai bem» não diz isso"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "mas eu logo, de saída, lhe vi bem o fim!",
+   "depois": "mas eu, logo, lhe vi bem o fim!",
+   "motivo": "R-v41-08 (revisor): G-05: «d’abord» é um advérbio só («logo»), entre as vírgulas da edição; «de saída» repetia o sentido"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "enquanto se as lisonjeia ou se as louva",
+   "depois": "enquanto as lisonjeiam ou as louvam",
+   "motivo": "R-v41-09 (revisor): «se» indeterminado com pronome oblíquo não se usa; terceira do plural, como em R-v37-05"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "só farão a esmola",
+   "depois": "só darão esmola",
+   "motivo": "R-v41-10 (revisor): «faire l’aumône» → «dar esmola», a forma do projeto (18 «dar esmola» no infinitivo nos sermões fechados, contra 4 «fazer esmola»)"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "Se fazem a esmola diante",
+   "depois": "Se dão esmola diante",
+   "motivo": "R-v41-11 (revisor): como R-v41-10"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "a toma por mal",
+   "depois": "a toma em má parte",
+   "motivo": "R-v41-12 (revisor): «la tourne en mal»: interpretar para o mal; «tomar por mal» é ofender-se. Faz par com «Toma em boa parte» do §24 (R-v41-16)"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "o que faz que quase ninguém o conhece e ele se conhece ainda menos",
+   "depois": "o que faz que quase ninguém o conheça e ele se conheça ainda menos",
+   "motivo": "R-v41-13 (revisor): «fazer que» pede o subjuntivo"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "olha-se como só diante do seu juiz",
+   "depois": "considera-se só diante do seu juiz",
+   "motivo": "R-v41-14 (revisor): «se regarde comme seul» é considerar-se; «olhar-se como» é decalque"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "– Meu amigo, eis aqui. Ouvi-me: deveis ter conhecido se estais atingidos pelo orgulho, vereis, agora, se tendes a felicidade de possuir essa bela e rara virtude; se a tendes por inteiro, o céu vos está assegurado.",
+   "depois": "– Meu amigo, ei-lo. Ouve-me: deves ter conhecido se estás atingido pelo orgulho, verás, agora, se tens a felicidade de possuir essa bela e rara virtude; se a tens por inteiro, o céu te está assegurado.",
+   "motivo": "R-v41-15 (revisor): G-01: «si vous êtes atteint», no singular, mostra que o pregador continua a falar ao «mon ami» (como «vous en serez convaincu» em v20 §9); o «tu» vai até «assuré», e o «vós» volta com «écoutez ce que nous dit Jésus-Christ», plural («couverts», «sûrs»). «Le voici» → «ei-lo» (R-v41-02)"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "lhe disse o Senhor, a humildade só basta:",
+   "depois": "lhe disse o Senhor, só a humildade basta:",
+   "motivo": "R-v41-16 (revisor): «l’humilité seule suffit»: só a humildade; «a humildade só basta» lê-se «apenas basta»"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "“A humildade só basta. Em vão",
+   "depois": "“Só a humildade basta. Em vão",
+   "motivo": "R-v41-17 (revisor): como R-v41-16"
+  },
+  {
+   "bloco": "paragrafo 24",
+   "antes": "Toma em bem tudo o que",
+   "depois": "Toma em boa parte tudo o que",
+   "motivo": "R-v41-18 (revisor): «tourne en bien»: interpretar favoravelmente, «tomar em boa parte» (o §28 dá «interpreta em boa parte»)"
+  },
+  {
+   "bloco": "nota 23 1883",
+   "antes": "isto é, vos expondes ao perigo",
+   "depois": "isto é, vos exporeis ao perigo",
+   "motivo": "R-v41-19 (revisor): «vous vous exposerez»: futuro"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "Mas, direis, por que é",
+   "depois": "Mas, dir-me-eis, por que é",
+   "motivo": "R-v41-20 (revisor): «me direz-vous» → «dir-me-eis» (forma da casa; R-v43-15)"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "Por que isso? direis.",
+   "depois": "Por que isso? dir-me-eis.",
+   "motivo": "R-v41-21 (revisor): «me direz-vous» → «dir-me-eis» (forma da casa; R-v43-15)"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "Esse pecado, direis, é",
+   "depois": "Esse pecado, dir-me-eis, é",
+   "motivo": "R-v41-22 (revisor): «me direz-vous» → «dir-me-eis» (forma da casa; R-v43-15)"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Por quê? direis.",
+   "depois": "Por quê? dir-me-eis.",
+   "motivo": "R-v41-23 (revisor): «me direz-vous» → «dir-me-eis» (forma da casa; R-v43-15)"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "– Mas, direis, em que con",
+   "depois": "– Mas, dir-me-eis, em que con",
+   "motivo": "R-v41-24 (revisor): «me direz-vous» → «dir-me-eis» (forma da casa; R-v43-15)"
+  },
+  {
+   "bloco": "paragrafo 24",
+   "antes": "Mas, direis, como é que",
+   "depois": "Mas, dir-me-eis, como é que",
+   "motivo": "R-v41-25 (revisor): «me direz-vous» → «dir-me-eis» (forma da casa; R-v43-15)"
+  },
+  {
+   "bloco": "nota 22 1893",
+   "antes": "saint Macaire d’Egypte",
+   "depois": "São Macário do Egito",
+   "motivo": "R-v41-26 (revisor): no fechamento: o título da obra fica em francês (6.8), mas o nome do santo que designa a parte da obra se traduz, como no v26 («– São Macário do Egito»)"
+  }
+ ],
+ "duvidas_de_traducao": [
+  {
+   "bloco": "epigrafe",
+   "frances": "Non sum sicut cæteri hominum. / Je ne suis pas comme les autres. / (S. Luc, XVIII, 11.)",
+   "traducao": "Non sum sicut cæteri hominum. / Não sou como os outros. / (Lc 18,11)",
+   "nota": "latim idêntico; «S. Luc, XVIII, 11.» → «(Lc 18,11)»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Les uns tirent leur orgueil de ce qu’ils croient avoir plus d’esprit",
+   "traducao": "Uns tiram o seu orgulho de crerem ter mais espírito",
+   "nota": "«de ce qu’ils croient» não é causal: infinitivo pessoal"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "Hélas ! M.F., pour un péché qui peut être d’un moment, une punition qui durera une éternité !",
+   "traducao": "Ai, meus irmãos, por um pecado que pode ser de um momento, um castigo que durará uma eternidade!",
+   "nota": "«Hélas» → «Ai,»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "se met plus Las que les pourceaux",
+   "traducao": "põe-se mais baixo do que os porcos",
+   "nota": "erro da edição: «Las» por «bas»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "“ des membres de Jésus-Christ en fait les membres d’une infâme prostituée[^2], ”",
+   "traducao": "“dos membros de Jesus Cristo faz os membros de uma infame prostituta[^2],”",
+   "nota": "a vírgula fica dentro das aspas, como a edição"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Coré, Dathan et Abiron",
+   "traducao": "Coré, Datã e Abirão",
+   "nota": "«Abiron» (Vulgata) e «Datã»; sem precedente"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "II voulut se faire passer pour Dieu",
+   "traducao": "Quis passar por Deus",
+   "nota": "erro da edição: «II» por «Il»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "Étant allé trouvé saint Palémon",
+   "traducao": "Tendo ido ao encontro de São Palêmon",
+   "nota": "erro da edição: «trouvé» por «trouver»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "qui le pressa tant, s’étant assise à côté de lui et voulut l’embrasser",
+   "traducao": "que o pressionou tanto, tendo-se sentado ao seu lado, e quis abraçá-lo",
+   "nota": "o período fica como a edição dá"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "– Comment, mon ami ? Le voici.",
+   "traducao": "– Como, meu amigo? Ei-lo.",
+   "nota": "«mon ami»: o «tu» é só o vocativo; sem pronome"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "Je vous rends grâce, Seigneur, de ce que je ne suis pas comme les autres hommes",
+   "traducao": "Eu vos agradeço, Senhor, porque não sou como os outros homens",
+   "nota": "«de ce que» causal → «porque»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "A-t-il dit quelque chose dont il aura été applaudi, il ne cesse d’en casser les oreilles",
+   "traducao": "Disse ele algo de que foi aplaudido, não cessa de quebrar os ouvidos",
+   "nota": "a hipótese com inversão sem «?»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "On lire orgueil de ses bêtes et de son ménage",
+   "traducao": "Tira-se orgulho dos seus animais e da sua casa",
+   "nota": "erro da edição: «lire» por «tire»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "de bien prier In bon Dieu",
+   "traducao": "de rezar bem ao bom Deus",
+   "nota": "erro da edição: «In» por «le»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "avec cinq sols dans sa poche",
+   "traducao": "com cinco tostões no bolso",
+   "nota": "«sol» → «tostão»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "“ Eh bien ! c’est moi, diront-ils. ”",
+   "traducao": "“Pois bem, fui eu, dirão eles.”",
+   "nota": "«Eh bien !» → «Pois bem,»; «c’est moi» → «fui eu»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "Les femmes dans leur ménage…",
+   "traducao": "As mulheres na sua casa…",
+   "nota": "a frase interrompida da edição, mantida"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "mais j’en ai bien, d’abord, eu vu le bout !",
+   "traducao": "mas eu, logo, lhe vi bem o fim!",
+   "nota": "a frase desajeitada da edição, vertida em sentido"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "II en est plusieurs qui ne feront l’aumône",
+   "traducao": "Há vários que só darão esmola",
+   "nota": "erro da edição: «II» por «Il»"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "– Mon ami, en voici la raison.",
+   "traducao": "– Meu amigo, eis a razão.",
+   "nota": "«mon ami»: o «tu» é só o vocativo"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "frances": "– Mon ami, le voici. Écoutez-moi : vous avez dû connaître si vous êtes atteint de l’orgueil",
+   "traducao": "– Meu amigo, ei-lo. Ouve-me: deves ter conhecido se estás atingido pelo orgulho",
+   "nota": "«Écoutez-moi» devolve ao «vós» [«traducao» acertada por R-v41-15]"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "frances": "O belle vertu, que tu rends une âme agréable à Dieu",
+   "traducao": "Ó bela virtude, como tornas uma alma agradável a Deus",
+   "nota": "apóstrofe, com o «tu» do francês"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "“ Antoine, lui dit le Seigneur, l’humilité seule suffit : c’est-à-dire, si vous reconnaissez ne rien mériter de vous-même",
+   "traducao": "“Antônio, lhe disse o Senhor, só a humildade basta: isto é, se reconheces nada merecer por ti mesmo",
+   "nota": "o Senhor a Antônio: «tu»"
+  },
+  {
+   "bloco": "paragrafo 23",
+   "frances": "vous ne laisserez pas d’être damnés si vous n’avez pas l’humilité[^23]",
+   "traducao": "não deixareis de ser condenados se não tendes a humildade[^23]",
+   "nota": "a nota 23 de 1883 explica a frase"
+  },
+  {
+   "bloco": "paragrafo 25",
+   "frances": "aurions-nous fait toutes les bonnes œuvres possibles, nous ne serons jamais sauvés",
+   "traducao": "tivéssemos nós feito todas as boas obras possíveis, nunca seremos salvos",
+   "nota": "a hipótese com inversão sem «?»"
+  },
+  {
+   "bloco": "paragrafo 26",
+   "frances": "C’était un roi adonné à toutes sortes d’impuretés",
+   "traducao": "Era um rei entregue a toda sorte de impurezas",
+   "nota": "as aspas da edição mantidas (a abertura sem o fecho antes da aspa interna)"
+  },
+  {
+   "bloco": "paragrafo 27",
+   "frances": "Vas lui dire que son humilité m’a touché",
+   "traducao": "Vai dizer-lhe que a sua humildade me tocou",
+   "nota": "erro da edição: «Vas» por «Va»"
+  },
+  {
+   "bloco": "paragrafo 28",
+   "frances": "nous (pouvons assurer) que votre cœur (goûtera) le bonheur",
+   "traducao": "nós (podemos assegurar) que o vosso coração (saboreará) a felicidade",
+   "nota": "dois parênteses de 1883 no mesmo período"
+  },
+  {
+   "bloco": "nota 11",
+   "frances": "après sa faille",
+   "traducao": "depois da sua falha",
+   "nota": "«faille» como a edição dá"
+  },
+  {
+   "bloco": "nota 18",
+   "frances": "MATTH. XVII, 3.",
+   "traducao": "Mt 17,3.",
+   "nota": "a referência como a edição dá (o texto está em Mt 18,3)"
+  }
+ ],
+ "avisos_examinados": {
+  "nota 11 1893: francês": {
+   "aviso": "palavras francesas na tradução: des",
+   "exame": "A palavra «des» é do título de obra («Vie des Pères du Désert»), que fica como está (seção 6.8)."
+  },
+  "nota 21 1893: francês": {
+   "aviso": "palavras francesas na tradução: des",
+   "exame": "A palavra «des» é do título de obra («Vie des Pères du désert»), que fica como está (seção 6.8)."
+  },
+  "nota 22 1893: francês": {
+   "aviso": "palavras francesas na tradução: des",
+   "exame": "A palavra «des» é do título de obra («Vie des Pères du désert»), que fica como está (seção 6.8)."
+  },
+  "nota 9 1893: francês": {
+   "aviso": "palavras francesas na tradução: est",
+   "exame": "A palavra «Est» é a sigla do livro de Ester na referência «Est 7,10.», no padrão brasileiro da seção 6.8; não é palavra francesa."
+  },
+  "paragrafo 4: frases": {
+   "aviso": "frases 19 no francês, 16 na tradução",
+   "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 19 e o português 16. A diferença de 3 vem de: «Hélas !» (0), «Eh bien !» (2) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  }
+ },
+ "medidas": [
+  {
+   "bloco": "paragrafo 1",
+   "palavras": [
+    295,
+    277
+   ],
+   "razao": 0.94,
+   "frases": [
+    10,
+    10
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 2",
+   "palavras": [
+    237,
+    221
+   ],
+   "razao": 0.93,
+   "frases": [
+    10,
+    9
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 3",
+   "palavras": [
+    133,
+    123
+   ],
+   "razao": 0.92,
+   "frases": [
+    9,
+    8
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 4",
+   "palavras": [
+    486,
+    462
+   ],
+   "razao": 0.95,
+   "frases": [
+    19,
+    16
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 5",
+   "palavras": [
+    110,
+    119
+   ],
+   "razao": 1.08,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 6",
+   "palavras": [
+    371,
+    356
+   ],
+   "razao": 0.96,
+   "frases": [
+    14,
+    14
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 7",
+   "palavras": [
+    230,
+    222
+   ],
+   "razao": 0.97,
+   "frases": [
+    7,
+    7
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 8",
+   "palavras": [
+    143,
+    135
+   ],
+   "razao": 0.94,
+   "frases": [
+    7,
+    7
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 9",
+   "palavras": [
+    285,
+    271
+   ],
+   "razao": 0.95,
+   "frases": [
+    13,
+    13
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 10",
+   "palavras": [
+    249,
+    225
+   ],
+   "razao": 0.9,
+   "frases": [
+    11,
+    11
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 11",
+   "palavras": [
+    75,
+    72
+   ],
+   "razao": 0.96,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 12",
+   "palavras": [
+    208,
+    198
+   ],
+   "razao": 0.95,
+   "frases": [
+    12,
+    12
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 13",
+   "palavras": [
+    232,
+    214
+   ],
+   "razao": 0.92,
+   "frases": [
+    14,
+    13
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 14",
+   "palavras": [
+    144,
+    130
+   ],
+   "razao": 0.9,
+   "frases": [
+    7,
+    7
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 15",
+   "palavras": [
+    138,
+    122
+   ],
+   "razao": 0.88,
+   "frases": [
+    6,
+    6
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 16",
+   "palavras": [
+    97,
+    84
+   ],
+   "razao": 0.87,
+   "frases": [
+    4,
+    4
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 17",
+   "palavras": [
+    75,
+    71
+   ],
+   "razao": 0.95,
+   "frases": [
+    3,
+    3
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 18",
+   "palavras": [
+    112,
+    99
+   ],
+   "razao": 0.88,
+   "frases": [
+    6,
+    5
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 19",
+   "palavras": [
+    293,
+    285
+   ],
+   "razao": 0.97,
+   "frases": [
+    15,
+    15
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 20",
+   "palavras": [
+    345,
+    328
+   ],
+   "razao": 0.95,
+   "frases": [
+    9,
+    9
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 21",
+   "palavras": [
+    411,
+    401
+   ],
+   "razao": 0.98,
+   "frases": [
+    17,
+    17
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 22",
+   "palavras": [
+    245,
+    236
+   ],
+   "razao": 0.96,
+   "frases": [
+    14,
+    14
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 23",
+   "palavras": [
+    205,
+    208
+   ],
+   "razao": 1.01,
+   "frases": [
+    9,
+    9
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 24",
+   "palavras": [
+    386,
+    360
+   ],
+   "razao": 0.93,
+   "frases": [
+    18,
+    18
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 25",
+   "palavras": [
+    111,
+    102
+   ],
+   "razao": 0.92,
+   "frases": [
+    4,
+    4
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 26",
+   "palavras": [
+    272,
+    268
+   ],
+   "razao": 0.99,
+   "frases": [
+    9,
+    9
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 27",
+   "palavras": [
+    174,
+    158
+   ],
+   "razao": 0.91,
+   "frases": [
+    8,
+    7
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 28",
+   "palavras": [
+    120,
+    116
+   ],
+   "razao": 0.97,
+   "frases": [
+    5,
+    4
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  }
+ ]
+}
