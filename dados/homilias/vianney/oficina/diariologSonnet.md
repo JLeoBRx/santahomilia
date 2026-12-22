@@ -1332,7 +1332,7 @@ Texto antigo das linhas do log corrigidas no lugar (com ‹ › no lugar de « �
 #### H (revisão 1)
 
 - `verificar-espec v29`: «especificação com 0 problema(s)» (27 dúvidas, 21 mudanças, 6 exames).
-- `medir-rascunho v29`: 22 parágrafos; erros 0; avisos 6; os avisos novos de contagem de frases estão examinados em D e na especificação.
+- `medir-rascunho v29`: 22 parágrafos; erros 0; avisos 6; os avisos novos de contagem de frases estão examinados na especificação.
 - `verificar-diario v29`: diário com 0 citação(ões) que não estão nos textos.
 - Testes: `node --test "ferramentas/testes/*.test.mjs"` → pass 605 fail 0.
 - Escrevi só dentro de `dados/homilias/vianney/oficina/` (rascunho, especificação e este diário).
@@ -4716,7 +4716,7 @@ Li a revisão 1 do lote (veredito DEVOLVIDO) e as seções 6.2, 6.3 e 6.4 atuali
 - R-v37-06 | APLICADO. §15: «se estais obrigado a falar» → «se estais obrigados a falar».
 - R-v37-07 | APLICADO. nota 2: «1Pe 2,2.» → «1Pd 2,2.».
 
-- R-L3-01 | APLICADO. §5 (a partir de «Meu amigo»), §10 (arqueiros e soldados a um só homem), §12 (São Pedro a Safira) e §15 (o santo ao diácono) passaram a «tu»; as linhas v37-§5-08, v37-§10-10, v37-§12-03 e v37-§15-07 foram corrigidas no lugar (texto antigo abaixo); as linhas v37-§12-05 a v37-§12-08 v37-§15-08 e v37-§20-09, da mesma fala, acompanharam a mudança. A linha v37-§7-02 (já em «tu») fica. Ficam em «vós»: a fala de São Pedro aos dois, as respostas dos santos aos soldados, «Meus filhos, por que mentistes?», «Sou eu este Fócas que procurais» e as orações a Deus.
+- R-L3-01 | APLICADO. §5 (a partir de «Meu amigo»), §10 (arqueiros e soldados a um só homem), §12 (São Pedro a Safira) e §15 (o santo ao diácono) passaram a «tu»; as linhas v37-§5-08, v37-§10-10, v37-§12-03 e v37-§15-07 foram corrigidas no lugar (texto antigo abaixo); as linhas v37-§12-05 a v37-§12-08, v37-§15-08 e v37-§20-09, da mesma fala, acompanharam a mudança. A linha v37-§7-02 (já em «tu») fica. Ficam em «vós»: a fala de São Pedro aos dois, as respostas dos santos aos soldados, «Meus filhos, por que mentistes?», «Sou eu este Fócas que procurais» e as orações a Deus.
 - R-L3-02 | APLICADO. «Ai!» → «Ai,» e «Pois bem!» → «Pois bem,» (conferidos com as listas do revisor), «Senhor pároco» (§2), «tostão» (§7, §21), «por piedade» (§14), «taberna» (§18).
 - R-L3-03 | APLICADO. §20 (R-v37-03). Varredura do francês: os outros «ne… pas» interrogativos terminam em «?» ou são exclamativos de quantidade.
 - R-L3-04 | APLICADO. Especificação, log (linhas v37-rev-NN novas, nove linhas antigas corrigidas no lugar e as citações do português acompanhando as correções) e F atualizados.
@@ -5270,3 +5270,38 @@ Verificação final de todo o lote, rodada de uma vez antes deste commit:
 Dúvidas para o revisor: estão na parte G de cada sermão, sem interromper o lote. Limitações comuns: as referências bíblicas das notas não foram conferidas contra um texto bíblico; os nomes próprios sem precedente em `portugues/` estão marcados «nenhum» no log de cada sermão.
 
 Duas correções posteriores dentro do lote, ambas já commitadas: v35 (seção duplicada e notas de dúvida vazias, em 080903f) e v36 (linhas do log com a coluna «decisão» vazia, em 4421952).
+
+## Fecho da resposta à revisão 1 (lote v29 a v38)
+
+A revisão 1 do lote (veredito DEVOLVIDO, os dez) foi respondida sermão por sermão, na ordem v29 → v38. Em cada sermão a resposta está em `### Resposta à revisão 1 (vNN)`, com uma linha para cada item R-vNN-xx e para cada item geral R-L3-01 a R-L3-04. Todos os itens foram aplicados; nenhum foi contestado. Commits de resposta:
+
+| Sermão | Commit |
+|---|---|
+| v29 | ed1eff3 |
+| v30 | e0b4e1e |
+| v31 | 6ce2371 |
+| v32 | 19ec6ae |
+| v33 | 508edd6 |
+| v34 | 9996a52 |
+| v35 | 2811662 |
+| v36 | 60a4205 |
+| v37 | dc07fb8 |
+| v38 | e9f1b40 |
+
+O que mudou no conjunto:
+
+- **Tratamento (R-L3-01):** o «tu» passou a valer para um «vous» dirigido a UMA pessoa dentro do relato, e o «mon ami» é a própria marca de singular. As linhas do log que citavam a regra errada foram corrigidas no lugar, com o texto antigo guardado em cada resposta. Em v36 achei, além das listadas, o «Ne voyez-vous pas… Pilate» do §8.
+- **Fórmulas (R-L3-02):** «Ai,», «Pois bem,», «Como,», «pecado grave», «taberna», «por piedade», «com a (única) intenção de», «tostão», «pároco», «pesar», «Conta-se».
+- **Perguntas negativas fechadas com ponto (R-L3-03):** sentido afirmativo, com o ponto ou o «!» de 1883 e sem «?». Na varredura achei casos fora das listas do revisor em v29 §4, v30 §16 e v36 §8, todos registrados nas respostas.
+- **R-L3-04:** cada correção entrou na especificação como mudança, com o «antes» copiado do rascunho anterior; o log ganhou linhas novas; a parte F de cada sermão foi atualizada; os avisos novos de contagem de frases ganharam exame escrito.
+
+Verificação final de todo o lote, rodada de uma vez antes deste commit:
+
+- `medir-rascunho`: 0 erros nos dez sermões. Os avisos que restam têm exame escrito em cada especificação (v29: 6, v30: 6, v31: 1, v32: 1, v33: 4, v34: 5, v35: 1, v36: 7, v37: 12, v38: 5).
+- `verificar-espec`: 0 problemas nos dez.
+- `verificar-diario`: 0 citações fora dos textos nos dez.
+- Testes (`node --test "ferramentas/testes/*.test.mjs"`): 605 aprovados, 0 falhas.
+
+Limitações: as referências bíblicas das notas e as dos trechos em «tu» tirados da Escritura (Rm 2,4-5, Ap 2,2-5, 1Rs 14,6, Lc 19,5, Lc 1,42-45) vêm da revisão e não foram conferidas por mim contra um texto bíblico. Os precedentes indicados pelo revisor (v06, v07, v10, v11, v22 e outros) também não foram conferidos por grep próprio.
+
+Entregue para revisão.
