@@ -8045,7 +8045,7 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 
 #### §20
 
-- v45-§20-01 | tratamento | FR: «“ Si vous voulez avoir la vie éternelle, gardez mes commandements avec fidélité» | PT: «“Se quereis ter a vida eterna, guardai os meus mandamentos com fidelidade» | Jesus ao jovem: o francês traz «vous» (plural/deferência); fica «vós» como a edição (pergunta G-05) | precedente: INSTRUCOES 6.2 | confiança: baixa
+- v45-§20-01 | tratamento | FR: «“ Si vous voulez avoir la vie éternelle, gardez mes commandements avec fidélité» | PT: «“Se queres ter a vida eterna, guarda os meus mandamentos com fidelidade» | Jesus ao jovem, uma só pessoa: «tu», como no v46 §20 (corrigido em «Correção posterior»; pergunta G-05) | precedente: INSTRUCOES 6.2 | confiança: baixa
 - v45-§20-02 | parêntese | FR: «(dit)» | PT: «(disse)» | palavra suprida pelo editor de 1883; o parêntese envolve a palavra portuguesa correspondente | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
 - v45-§20-03 | tratamento | FR: «“ Soyez-moi fidèle jusqu’à la fin, et je vous donnerai la couronne éternelle» | PT: «“Sê-me fiel até o fim, e eu te darei a coroa eterna» | Cristo ao discípulo amado, uma só pessoa («le disciple bien-aimé»): «tu» (o francês traz «vous» singular de deferência) | precedente: INSTRUCOES 6.2; R-L3-01 | confiança: média
 - v45-§20-04 | vocabulário | FR: «M.F.» | PT: «meus irmãos» | «M.F.» → «meus irmãos» (1 no francês, 1 no português neste parágrafo; a diferença, se houver, é de «meus irmãos» dentro de uma frase refeita ou de um «M.F.» que o português não repete) | precedente: Escolhas gerais | confiança: alta
@@ -8226,7 +8226,7 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - v45-G-02 | §1 e §4: «cela vient de ce que» → «isso vem de que», e «(de ce que)» → «(de que)» entre parênteses; alternativa: «porque» (lição do ciclo 3 para «de ce que» causal).
 - v45-G-03 | §9, §24 e nota 19: «sainte Reine» → «Santa Regina» (nome português); alternativa: «Santa Reina».
 - v45-G-04 | §10: o oficial pagão ao menino de dez anos («Mon enfant, vous êtes bien jeune… votre grâce»): «tu»; alternativa: «o senhor»/«a senhora» ou «vós».
-- v45-G-05 | §20: Jesus ao jovem («Si vous voulez avoir la vie éternelle…»): «vós», como o francês; alternativa: «tu».
+- v45-G-05 | §20: Jesus ao jovem («Si vous voulez avoir la vie éternelle…»): «tu», como no v46 §20 (corrigido depois da primeira entrega; ver «Correção posterior»); alternativa: «vós», como o francês.
 - v45-G-06 | Nota 12: o título «Confessions» foi traduzido («Confissões») e o francês entre parênteses também; alternativa: manter o título em francês.
 - v45-G-07 | Nomes sem precedente: «Sarepta», «Genoveva de Brabante», «Susana», «Putifar», «Santa Mônica», «São João da Cruz», «São Bartolomeu», «Ribadeneira».
 - v45-G-08 | As referências bíblicas das notas e da epígrafe não foram conferidas contra um texto bíblico.
@@ -8241,6 +8241,14 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
 - Lote v39 a v48: este sermão está entregue; os seguintes seguem sem interrupção.
 - Entregue para revisão.
+
+### Correção posterior (ciclo 4)
+
+Erro achado ao traduzir o v46, do mesmo lote: no v45 §20, Jesus fala ao jovem, uma só pessoa, e a entrega o pôs em «vós», enquanto o v46 §20 e o «Sê-me fiel» do mesmo parágrafo estão em «tu».
+
+- antes: «“Se quereis ter a vida eterna, guardai os meus mandamentos com fidelidade»
+- depois: «“Se queres ter a vida eterna, guarda os meus mandamentos com fidelidade»
+- Onde: rascunho, §20; mudança registrada na especificação; a linha v45-§20-01 e a pergunta v45-G-05 foram corrigidas no lugar.
 
 ## v46 — Sobre o primeiro Mandamento de Deus, segundo sermão (12º domingo depois de Pentecostes) (ciclo 4)
 

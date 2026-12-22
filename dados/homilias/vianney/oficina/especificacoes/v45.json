@@ -1,5 +1,12 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 20",
+   "antes": "“Se quereis ter a vida eterna, guardai os meus mandamentos com fidelidade",
+   "depois": "“Se queres ter a vida eterna, guarda os meus mandamentos com fidelidade",
+   "motivo": "Correção posterior (ciclo 4): Jesus a uma só pessoa, o jovem, em «tu», como no v46 §20; «Sê-me fiel» do mesmo parágrafo já estava em «tu»."
+  }
+ ],
  "duvidas": [
   {
    "bloco": "epigrafe",
@@ -100,8 +107,8 @@
   {
    "bloco": "paragrafo 20",
    "frances": "“ Si vous voulez avoir la vie éternelle, gardez mes commandements avec fidélité",
-   "traducao": "“Se quereis ter a vida eterna, guardai os meus mandamentos com fidelidade",
-   "nota": "Jesus ao jovem: «vós»"
+   "traducao": "“Se queres ter a vida eterna, guarda os meus mandamentos com fidelidade",
+   "nota": "Jesus ao jovem: «tu»"
   },
   {
    "bloco": "paragrafo 20",
