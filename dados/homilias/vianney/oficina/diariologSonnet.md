@@ -16994,3 +16994,44 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
 - Lote v49 a v58: este sermão está entregue; os seguintes seguem sem interrupção.
 - Entregue para revisão.
+
+## Fecho do lote v59 a v68 (tarefa 2-15)
+
+Os dez sermões foram traduzidos em ordem, um por vez, cada um com rascunho, especificação, seção no diário (partes A a H) e as verificações em 0, e cada um com commit e envio próprios. Commits de entrega de cada sermão:
+
+| Sermão | Commit |
+|---|---|
+| v59 | 7546ce5 |
+| v60 | 29f3522 |
+| v61 | e842dba |
+| v62 | bb1603f |
+| v63 | 10a76d4 |
+| v64 | 41eb536 |
+| v65 | e825278 |
+| v66 | 9c755a4 |
+| v67 | 2201269 |
+| v68 | 27328e5 |
+
+Verificação final de todo o lote, rodada de uma vez antes deste commit:
+
+- `medir-rascunho`: 0 erros nos dez sermões, sem aviso de fórmula. Os avisos que restam são de contagem de frases, de razão de palavras, de «meus irmãos» (quando vêm de «mes frères») e, nas notas, de palavras francesas do título «Vie des Pères du désert» ou do latim; todos têm exame escrito em cada especificação (v59: 10, v60: 6, v61: 8, v62: 2, v63: 4, v64: 4, v65: 2, v66: 5, v67: 1, v68: 5).
+- `verificar-espec`: 0 problemas nos dez.
+- `verificar-diario`: 0 citações fora dos textos nos dez.
+- Testes (`node --test "ferramentas/testes/*.test.mjs"`): 720 aprovados, 0 falhas.
+
+Dúvidas para o revisor: estão na parte G de cada sermão, sem interromper o lote. As que mais pedem decisão:
+
+- v59: o «mon ami» do pregador ao fiel (§3, §23), sem outra marca de singular, mantido em «vós»; a filha e a vizinha à mãe do relato em «tu» (§17); «raves» → «nabos» e «langer» → «enfaixar».
+- v60: o bêbado ao que o ameaça em «tu» (§5) e o missionário à mulher do povo em «tu» (§19); a alternância «tu»/«vós» do §20 e do §21; «Mayence» → «Mogúncia» e «MANÉ, THECEL, PHARES» → «MANÉ, TÉCEL, FARES».
+- v61: a pergunta retórica do §3, fechada com ponto na edição e mantida sem «?»; Natã a Davi em «vós» (§13); a nota 20, cujo versículo citado (Mt 26,69) é o da negação de Pedro e não o de Caifás.
+- v62: os filhos ao pai em «o senhor» (§19), que a lista de deferência não traz; as palavras de dialeto (§10, §12, §13, §16); a nota 21 («Ficai em repouso.»).
+- v63: S. Jerônimo à morte em «tu» (§2); o bispo ao camponês em «tu» e o «on» ao papa Inocêncio em «o senhor» (§7); a nota 7 com «Rm 12,24.» como a edição dá; «jusio» na nota 22.
+- v64: a cruz tratada por «vous» e por «tu» conforme o francês (§1, §2, §6, §20); o «mon ami» do §8 sem outro pronome de segunda pessoa; «christ» → «crucifixo» (§10).
+- v65: a fala dos enviados a João (§13), de Herodíades à filha e da filha ao rei (§17) em «tu»; «Crisólogo», «Areopagita», «Herodíades» e «oitava» sem precedente; a nota 10, «Ibid. III, 18», mantida como a edição dá.
+- v66: os filhos mártires ao rei Antíoco em «tu» (§5, §6), o rei à mãe em «tu» (§7) e Cosme e Damião ao prefeito em «tu» (§13); «Macabeus», «Cosme», «Lísias» e «Egéia» sem precedente; a nota 7, «Maus discursos».
+- v67: o pároco ao doente e o sacerdote ao jovem fidalgo em «tu» (§12, §14), e o fidalgo e o doente ao padre em «o senhor»; a voz a São Francisco de Borja e São Francisco de Paula a Luís XI em «tu» (§11, §15); «Ribadénéria» e «Ribadénéira» mantidos como a edição dá (notas 1 e 4); «Feliz o cristão que não deixa nada para achar tudo» ao pé da letra (§7).
+- v68: o senhor e o jardineiro entre si e o demônio ao senhor de Q….. em «tu» (§6); o Espírito Santo à Virgem em «vós» (§3); a nota 7, com «Lc 2,33» como a edição dá; «RIBADENERIA» mantido nas notas 10 e 11; «Medianeira» (§1) diferente do «mediadora» do v67.
+
+Limitações comuns: as referências bíblicas das notas e das epígrafes não foram conferidas contra um texto bíblico; os nomes próprios e os termos sem precedente em `portugues/` estão marcados «NÃO achei precedente» na parte E de cada sermão; o latim das notas vai sem espaço antes de «? ; :», porque a ferramenta de medida só aceita esse espaço no latim da epígrafe.
+
+Não houve correção posterior dentro do lote.
