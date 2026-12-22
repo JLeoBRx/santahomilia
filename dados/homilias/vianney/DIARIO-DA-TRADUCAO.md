@@ -2880,3 +2880,79 @@ garantir dele (§19–§24).
   frase seguinte; um de razão de palavras (§6); um de «meus irmãos» (§10);
   um de palavra francesa na nota 15, que é o título da obra. Nenhuma frase
   omitida.
+
+## v43 — Décimo primeiro domingo depois de Pentecostes, «Sobre a Maledicência»
+
+Tarefa 2-13, 22/12/2026. Conferência: `revisao-traducao/v43.json`. Do lote
+de dez (v39 a v48) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo
+tradutor (`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo
+revisor e revisão em `oficina/revisaoopus.md`. Cerca de 6.100 palavras em 23
+parágrafos e 16 notas (12 de 1893, 4 de 1883). É o segundo dos três sermões
+do mesmo domingo, depois do v42. O §1 parte do mudo curado e anuncia o
+plano: 1º o que é a maledicência; 2º as suas causas e as suas
+consequências; 3º a necessidade e a dificuldade de repará-la (§19–§23).
+
+- **Cabeçalho e epígrafe.** Duas linhas: «DÉCIMO PRIMEIRO DOMINGO DEPOIS
+  DE PENTECOSTES» e «Sobre a Maledicência», com a maiúscula da edição. O
+  latim fica idêntico; «A sua língua se soltou, e ele falou muito bem.»;
+  «(S. Marc, VII, 35.)» → «(Mc 7,35)».
+- **Tratamento.** «Vós» aos fiéis, também na fala dos maldizentes do §7,
+  que não tem marca de singular. «Tu» nos três «mon ami»: §5 («Enganas-te,
+  meu amigo»), §12 («Meu amigo, enganas-te») e §16 («Ai, meu amigo, talvez
+  te enganes»). No relato de Santa Marina (§9), o abade ao irmão em «tu»
+  («Que tens, meu irmão, que tanto te aflige?») e os religiosos ao abade
+  com deferência, «Venha, meu pai… venha ver o irmão Marino». No §13,
+  «lui dites-vous» é singular: «“É preciso”, dizeis-lhe?» (R-v43-18).
+- **Parênteses de 1883.** Os vinte e sete, cada um em volta da palavra
+  portuguesa correspondente. No §18, «(naqueles que vos escutavam)», com o
+  «naqueles» dentro do parêntese, porque traduz o «ceux» que 1883 supre
+  (R-v43-22); no §20, só «(não há)» fica entre parênteses e o «presque
+  point» fora: «e (não há) quase ninguém que repare» (R-v43-27).
+- **O que ficou como a edição dá.** A frase do §4 que fecha com ponto e
+  aspa; a aspa de abertura sem fecho do §8; a pergunta sem verbo principal
+  do §16 («e que, talvez, nunca se apagarão?»); o parêntese do §19 («(não
+  quero dizer que não se deva confessá-la»); os cinco pontos do fim («É o
+  que eu .....»). Na nota 4, «Mc 14,21», embora a negação de Pedro esteja
+  em Mc 14,66-72.
+- **Erros da edição lidos pelo sentido.** «II» por «Il» (§9, «Disse-lhe que
+  tomasse o nome de Marino»; §20, «Não há meio-termo»); «envoyant» por
+  «voyant» (§12, «vendo uma pessoa doente à beira de um precipício»);
+  «vous mêmes» sem hífen (§13); «définie» (§17), lido pelo sentido: «a
+  nação judia ia ser aniquilada».
+- **Pontuação.** «Hélas !» → «Ai,», juntado à frase seguinte. Duas
+  perguntas negativas que 1883 fecha com ponto tomam o sentido afirmativo
+  e guardam o ponto (R-v43-01, R-v43-04): «poderiam bem, ao contrário,
+  censurar-nos…» (§1) e «saberia bem que é uma pecadora a que está aos seus
+  pés» (§4).
+- **Vocabulário.** «médisant» → «maldizente»; «Le/La voici» → «Ei-lo»,
+  «Ei-la» (§1, §23; R-v43-02, R-v43-03, R-v43-29); «tourner en mauvaise
+  part» → «tomar em má parte» (§6, R-v43-06); «toute jeune qu’elle était»
+  → «jovem como era» (§9, R-v43-08); «plutôt que de diffamer» → «em vez de
+  difamar» (§9, R-v43-09); «affronts» → «afrontas» (§9); «Marine/Marin» →
+  «Marina/Marino»; «le maître» da hospedaria → «o dono»; «journalier» →
+  «jornaleiro» (§13); «la seule mauvaise langue» → «só a má língua» (§15,
+  R-v43-19), e «só a calúnia» (§17); «faisait bien bon ménage avec son
+  mari» → «vivia em muito boa harmonia com o seu marido» (§18); «maîtres ou
+  maîtresses» de uma criança → «mestres ou mestras» (§18), porque o texto
+  não diz que são os da casa; «sensible» → «sensível» (§20, R-v43-25), como
+  no v40; «ou jamais de ciel !» → «ou nada de céu!» (§20, R-v43-26).
+- **Notas.** As doze de 1893: as referências bíblicas no padrão brasileiro
+  («Gn 9,21; 19,32-34», «Lc 18,11.14», «Ibid. 7,10»); o latim da nota 10
+  letra por letra. As quatro de 1883 traduzidas: as do Venerável (2, 7), a
+  nota 8 e a nota 13, com «ventes» → «leilões». As referências não foram
+  conferidas contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; vinte e nove correções do revisor, todas na conferência (29
+  mudanças, 29 dúvidas): as acima, «me direz-vous» → «dir-me-eis» (§12, §20,
+  §22), o indicativo «Enganais-vos ainda» (§12, R-v43-17), a concordância
+  da passiva com «se» (§6, «quando se interpretam em má parte as boas
+  ações»), «para vos fazerdes ver» (§6), «que são acusadas falsamente»
+  (§10), «logo que o achasse bom» (§10), «pedir bem ao bom Deus para sofrer
+  tudo isso» (§10), «alegrar-nos quanto a nós» (§10) e «é crime ainda bem
+  maior ir renovar» (§16). O acréscimo «de alguém» no §14 («Se se diz bem de
+  alguém») traduz o partitivo «du bien» e fica; não estava no diário do
+  tradutor.
+- **Avisos.** Quatro de frases (§1, §9, §16, §20), pelos «Ai,» juntados à
+  frase seguinte; um de palavra francesa na nota 15, que é a sigla «Est».
+  Nenhuma frase omitida.
