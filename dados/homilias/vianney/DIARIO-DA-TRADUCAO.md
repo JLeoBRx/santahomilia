@@ -4304,3 +4304,59 @@ e nos campos, no sinal da cruz e nas festas da Invenção e da Exaltação
 - **Avisos.** Dois de frases (§11, §13), pelas interjeições juntadas à frase
   seguinte; dois de palavra francesa (notas 1 e 8), pelo título da obra.
   Nenhuma frase omitida.
+
+## v65 — 24 de junho, Festa de São João Batista
+
+Tarefa 2-15, 22/12/2026. Conferência: `revisao-traducao/v65.json`. Do lote
+de dez (v59 a v68) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo revisor e
+revisão em `oficina/revisaoopus.md`. Cerca de 6.800 palavras no francês
+(parágrafos e notas), em 18 parágrafos e 23 notas (21 de 1893 e 2 de 1883).
+Dos santos e da grandeza de São João Batista (§1–§5), o sermão percorre as
+sete grandezas: o nome, os favores, a missão, as virtudes, a grandeza diante
+de Deus e dos homens, e a morte (§6–§18).
+
+- **Cabeçalho e epígrafe.** Duas linhas, como o tomo 4: «24 DE JUNHO» e
+  «FESTA DE SÃO JOÃO BATISTA». O latim letra por letra; a linha francesa
+  traduzida; a referência → «(Sl 67,36)», com a numeração da Vulgata.
+- **Tratamento.** «Vós» ao auditório e nas falas a várias pessoas; «mes
+  amis» e «mes enfants» são plurais. «Tu» nas falas de relato a uma só
+  pessoa, que nenhuma deferência da lista cobre (G-01 a G-04; 6.2): o
+  pregador ao menino João (§10), os enviados a João (§13), Herodíades à
+  filha e a filha ao rei (§17), como o profeta ao rei (R-v50-15).
+- **Parênteses de 1883.** Nenhum no corpo do sermão; só «(Herodes)» dentro
+  da nota 12.
+- **O que ficou como a edição dá.** As reticências e os pontos dos §6, §11 e
+  §14; a aspa que fecha sem pontuação antes no §8 («Criador[^7]”»); as aspas
+  aninhadas do §15; o «iil» e a abreviatura latina da nota 1; as notas 5,
+  10, 15 e 22 sem ponto final; o título «Vie des pères du désert» em francês
+  (nota 14); a nota 10, «Ibid. III, 18», que o revisor não conferiu num
+  texto bíblico (G-21).
+- **Erros da edição lidos pelo sentido.** «II dit» por «Il dit» (§13); «êtes
+  vous allé» por «êtes-vous allés» (§14); «ici qu’un saint Venance» por
+  «tels qu’un saint Venance» (§10).
+- **Vocabulário.** «L’eau seule» → «Só a água» (§9; R-v65-05); «sa seule
+  présence» → «só a sua presença» (§10; R-v65-07); «pour celui-là seul» →
+  «só por ele» (§6; R-v65-03); «achève de mettre le comble» → «leva
+  inteiramente ao cúmulo» (§8; R-v65-04); «L’on croyait voir» → «Julgavam
+  ver» (§11; R-v65-08); «il y a bien de la différence» → «há grande
+  diferença» (§14); «mander à quelqu’un» → «mandar alguém» (§9, §17;
+  R-v65-06, -13); «Prophète-Roi» → «Profeta-Rei»; «plût à Dieu» → «prouvera
+  a Deus».
+- **Notas.** As de 1893 com as referências bíblicas no padrão brasileiro e
+  os Reis na numeração da Vulgata («Lc 1,66.», «Mt 3,8.», «3Rs 19,5.», «Jr
+  1,18.», «Ml 3,1.»); a nota 8, de 1883, explica «chaos» e remete à nota A
+  do tomo I; a nota 12, de 1883, traduzida inteira; o título do sermão do
+  Padre Lejeune, na nota 4, traduzido, «Do nascimento, vida e morte de São
+  João Batista.» (R-v65-15), como no v46, no v48 e no v58. As referências
+  não foram conferidas contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; quinze correções do revisor, todas na conferência (15 mudanças,
+  25 dúvidas): as acima; «conservar nelas» (§1); «nada vemos nele que não
+  seja grande» (§5); «não no-los querem dar» (§13); «só é dito de algumas
+  virtudes» e «E ainda termina assegurando» (§14); a exclamação «quem não
+  ficaria tocado de compaixão…!» (§17; R-v65-14, G-05), como no v07.
+- **Avisos.** Um de frases (§14), pelo «M.F. ?» e pelos pontos de «saint !
+  ...»; um de palavra francesa (nota 14), pelo título da obra. Nenhuma frase
+  omitida.
