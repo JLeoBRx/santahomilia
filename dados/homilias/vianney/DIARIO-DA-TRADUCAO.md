@@ -2355,3 +2355,65 @@ alma, a intenção, a preparação e a ação de graças.
   tivesse boa opinião» (§17).
 - **Avisos.** Um aviso de frases (§1), pelo «Ai,» e pelo «Como,» juntados à
   frase seguinte. Nenhuma frase omitida.
+
+## v36 — Sétimo domingo depois de Pentecostes, «Sobre a falsa e a verdadeira Virtude»
+
+Tarefa 2-12, 22/12/2026. Conferência: `revisao-traducao/v36.json`. Do lote
+de dez (v29 a v38) da oficina de tradução (`oficina/`): primeira redação,
+especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); revisão do lote, com uma devolução antes da
+aprovação, em `oficina/revisaoopus.md`. Cerca de 7.100 palavras em 26
+parágrafos e 10 notas (9 de 1893, 1 de 1883). §1–§3: introdução. §4–§17:
+a verdadeira virtude é interior e perfeita, e é humilde (Palêmon e Pacômio,
+Serapião, a mulher de Jeroboão). §18–§25: a perseverança (o jovem da
+tabaqueira, Jó). §26: conclusão.
+
+- **Cabeçalho e epígrafe.** Duas linhas: «SÉTIMO DOMINGO DEPOIS DE
+  PENTECOSTES» e «Sobre a falsa e a verdadeira Virtude», com o artigo antes
+  de «verdadeira» que o português pede. O latim fica idêntico; «(S.Matth.,
+  VII,16.)» → «(Mt 7,16)».
+- **Tratamento.** «Vós» aos fiéis. «Tu» onde o pregador fala a um só: a
+  mãe (§7, «mas a tua filha»), «meu amigo» (§8, §9, §10, §14, §19), «meu
+  irmão» (§12, §19), a mulher que se engana a si mesma (§13, «Vai, pobre
+  cega»). Passaram a «tu» na revisão (R-v36-01): o demônio, em figura de
+  mulher, ao solitário (§12, «Suplico-te, disse-lhe ela»); Aías à mulher de
+  Jeroboão (§15, «Vem, hipócrita»); Deus ao bispo do Apocalipse (§19, «tenho
+  uma censura a fazer-te»). Deus a Satanás no livro de Jó: «Dou-te todo o
+  poder» (§23).
+- **Parênteses de 1883.** Os vinte e um, cada um em volta da palavra
+  portuguesa correspondente; em «Esse jovem (homem)» (§20) o parêntese
+  fica só sobre «homem», como no francês.
+- **O que ficou como a edição dá.** O «que» consecutivo do §3; a frase
+  sem verbo principal do §13 («Veem-se outras que, a pretexto de que…»); a
+  pergunta fechada com ponto do §19 («Por que isso, meus irmãos, senão…»);
+  o sujeito deslocado do §20 («Uma pessoa que tem uma verdadeira virtude,
+  nada é capaz de fazê-la mudar»); «MATTH. IV, 1.» na nota 2, sem conferir
+  outra passagem.
+- **Erros da edição lidos pelo sentido.** «vit» por «vît», sem o
+  circunflexo, no §10 («que se (te) visse rezar») e no §15 («sem que ele
+  sequer a visse»); «écoutez-là» por «écoutez-la» (§15, «escuta-a»).
+- **Pontuação.** As perguntas negativas que 1883 fecha com ponto, com o
+  sentido afirmativo (R-v36-03): «Jesus Cristo não podia, meus irmãos,
+  dar-nos provas mais claras» (§1, que é «pouvait-il» sem negação); «Certamente
+  sentirias menos desgosto» (§10); «Nosso Salvador bem nos disse» (§12);
+  «Prometestes não voltar mais» (§19).
+- **Vocabulário.** «Eh quoi !» → «Como,» (§7, «Como, vens adorar»);
+  «cabaret» → «taberna» (§7, §19); «de grâce» → «por piedade» (§12); «dans
+  la vue de» → «com a intenção de» (§3, §16); «jaloux», «jalousie» →
+  família de «ciúme» («ciosos dessa forma de orgulho», §17), e «envie» →
+  «inveja» (§8); «oboles» → «óbolos» (§16); «mon bon homme Job» → «o meu
+  bom homem Jó» (§23); «III REG. XIV.» → «3Rs 14.» (nota 5), pela numeração
+  da Vulgata, como nos sermões anteriores.
+- **Notas.** De 1883: a nota 3, «Tirado dos Padres do deserto.». De 1893:
+  as referências bíblicas; a nota 4, «Vie des Pères du désert, t.II,
+  p.417.», com o título da obra em francês (6.8); a nota 7, sobre o dinheiro
+  do cofre do Templo.
+- **Segunda leitura e revisão.** Uma mudança na segunda leitura do tradutor
+  (§1, «como se todos vós devêsseis tirar proveito disso») e quarenta e três
+  da revisão 1, todas na conferência (44 mudanças, 30 dúvidas): o tratamento,
+  as fórmulas, as perguntas, «quando o ouvimos jurar» e «do que àquele que
+  repreende» (§9), «o espanca» (§12) e a ordem «da sua abundância e do seu
+  supérfluo» (§16).
+- **Avisos.** Seis avisos de frases (§12, §13, §17, §19, §21, §25), pelos
+  «Ai,» e «Pois bem,» juntados à frase seguinte; um de palavra francesa na
+  nota 4, que é o título da obra. Nenhuma frase omitida.
