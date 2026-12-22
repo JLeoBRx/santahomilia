@@ -2417,3 +2417,67 @@ tabaqueira, Jó). §26: conclusão.
 - **Avisos.** Seis avisos de frases (§12, §13, §17, §19, §21, §25), pelos
   «Ai,» e «Pois bem,» juntados à frase seguinte; um de palavra francesa na
   nota 4, que é o título da obra. Nenhuma frase omitida.
+
+## v37 — Sétimo domingo depois de Pentecostes, «Sobre a Mentira»
+
+Tarefa 2-12, 22/12/2026. Conferência: `revisao-traducao/v37.json`. Do lote
+de dez (v29 a v38) da oficina de tradução (`oficina/`): primeira redação,
+especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); revisão do lote, com uma devolução antes da
+aprovação, em `oficina/revisaoopus.md`. Cerca de 6.600 palavras em 23
+parágrafos e 17 notas (16 de 1893, 1 de 1883). O §1 anuncia o plano.
+§2–§9: o que é a mentira, o mal que faz e as mentiras nas vendas e nas
+compras. §10–§16: os castigos e os exemplos dos santos. §17–§19: a mentira
+na conversa e na oração. §20–§22: os juramentos. §23: conclusão.
+
+- **Cabeçalho e epígrafe.** Duas linhas: «SÉTIMO DOMINGO DEPOIS DE
+  PENTECOSTES» e «Sobre a Mentira». O latim fica idêntico; «(S.Matth., VII,
+  15.)» → «(Mt 7,15)». É o segundo sermão do mesmo domingo, depois do v36.
+- **Tratamento.** «Vós» aos fiéis. «Tu» onde o francês fala a um só: «mon
+  ami» é a marca (§5, «não contas por nada afastar de ti o Espírito Santo»;
+  §7; §15, «guarda-te bem de negar a graça»), pela revisão (R-v37-01, G-01);
+  os soldados aos santos que os esconderam (§10, «não temos a coragem de te
+  fazer morrer»), enquanto as respostas dos santos ficam em «vós»; São Pedro
+  a Safira, só a ela (§12; a fala aos dois, «vos encheu o coração», fica em
+  «vós»); o Senhor a Satanás (§11) e a apóstrofe ao coração humano (§17),
+  em «tu» já no francês. A menina responde ao pregador «Senhor pároco» (§2,
+  G-05).
+- **Parênteses de 1883.** Os vinte e dois dos parágrafos e os dois das
+  notas, cada um em volta da palavra portuguesa correspondente: «(tivésseis)
+  para vender apenas por um tostão» (§21), em que o parêntese cobre só
+  «n’auriez»; «(lá) apareceram» (§14).
+- **O que ficou como a edição dá.** As aspas da citação de São Pedro, que
+  abrem e não fecham, e o «?» do fim (§1); a exclamação fechada com «?»
+  (§4, «como conhecemos pouco o que é este pecado?»); «Lemos no Evangelho
+  que São João viu», que é do Apocalipse (§11); o «que» repetido do §21
+  («que ele cria que»).
+- **Erros da edição lidos pelo sentido.** «Arrêtons nous», sem o hífen (§1,
+  «Detenhamo-nos um instante»); «que avez» sem o «vous» (§7, «que cometestes
+  nas vossas vendas»); «fit» por «fît» (§19, «o que gostaríamos que se
+  fizesse por nós»).
+- **Pontuação.** A pergunta negativa que 1883 fecha com ponto, com o
+  sentido afirmativo e o ponto (R-v37-03): «Aliás, meus irmãos, devemos bem
+  preferir perder alguma coisa (antes) do que perder a nossa alma» (§20).
+- **Vocabulário.** «curé» → «pároco»; «sol» → «tostão» (§7, §21); «de
+  grâce» → «por piedade» (§14); «cabaret» → «taberna» (§18); «en imposer
+  à» → «iludir» (§12, «iludir o Espírito do Senhor»), que é enganar, não
+  dominar; «Togaste» → «Tagaste» e «Nisibe» → «Nísibis» (§16); «Gondovin»
+  → «Gondevino», o mesmo conde que o v34 dá como «Gondevin» (§22).
+- **Notas.** De 1883: a nota 3, «Mentir por orgulho, diz o Venerável (p.
+  289)…», sobre as mentiras de orgulho. De 1893: as referências bíblicas,
+  com «1Pd 2,2.» (nota 2) e «Est 7,10.» (nota 11); as notas 4 e 5 em latim,
+  letra por letra, sem o espaço francês antes dos dois-pontos; as notas 7,
+  14 e 17 com o título e a data da obra em francês («RIBADENEIRA, La Vie
+  des Saints, t. III, 5 mars.»; «Vie des Pères du désert.»; «RIBADENEIRA,
+  au 13 octobre.»), como a nota do P. Giry no v08.
+- **Segunda leitura e revisão.** Uma mudança na segunda leitura do tradutor
+  (§10, «tendo-se estes dirigido a ele mesmo») e trinta e seis da revisão 1,
+  todas na conferência (37 mudanças, 30 dúvidas): o tratamento, as fórmulas,
+  a pergunta do §20, «iludir», «e se aumenta» (§3), «já não os reconhecem»
+  (§18), «já não é possível corrigir-se» (§23), «estais obrigados» (§15) e
+  «1Pd».
+- **Avisos.** Doze examinados: cinco de frases (§4, §5, §6, §16, §17),
+  pelos «Ai,» e «Pois bem,» juntados à frase seguinte; um de razão (§9),
+  pelos sete «me direz-vous» que viram «direis»; a contagem de «meus irmãos»
+  do §10; cinco de palavra francesa nas notas, que são latim, título de obra
+  ou a sigla de Ester. Nenhuma frase omitida.
