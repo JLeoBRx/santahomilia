@@ -4003,3 +4003,57 @@ conselho aos filhos (§24–§26).
   interjeições juntadas à frase seguinte e pelo ponto de «M.F.»; três de
   razão de palavras (§12, §14, §23), pela concisão do português. Nenhuma
   frase omitida.
+
+## v60 — Vigésimo domingo depois de Pentecostes, «Sobre a Embriaguez»
+
+Tarefa 2-15, 22/12/2026. Conferência: `revisao-traducao/v60.json`. Do lote
+de dez (v59 a v68) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo revisor e
+revisão em `oficina/revisaoopus.md`. Cerca de 6.700 palavras no francês
+(parágrafos e notas), em 23 parágrafos e 18 notas (14 de 1893 e 4 de 1883).
+Depois da sentença de São Paulo e do plano (§1), o sermão mostra a grandeza
+do pecado de embriaguez (§2–§16), os meios de se corrigir (§17–§19, Santa
+Mônica, o camponês e o missionário) e desfaz os pretextos (§20–§23).
+
+- **Cabeçalho e epígrafe.** Duas linhas: «VIGÉSIMO DOMINGO DEPOIS DE
+  PENTECOSTES» e «Sobre a Embriaguez». O latim letra por letra; a linha
+  francesa em duas linhas, como a edição; a referência → «(Ef 5,18)».
+- **Tratamento.** «Vós» ao auditório e nas orações a Deus. O sorriso do §5 é
+  dito a «vous», e a fala fica em «vós», «Talvez creiais» (R-v60-01, G-01).
+  «Tu» onde há «mon ami» ou o predicado singular («un homme de rien», G-04),
+  e entre personagens a uma só pessoa (o missionário à mulher do povo,
+  G-02); «malheureux pécheurs» fica em «vós». O imperativo ao auditório
+  devolve o «vós» no §20: «Escutai», «vos dizem» (R-v60-09, -10). O camponês
+  ao missionário, «o senhor».
+- **Parênteses de 1883.** Três: «(état)» (§11), «(en gage)» (§13) e
+  «(l’homme)» (§14), cada um em volta da palavra portuguesa correspondente.
+- **O que ficou como a edição dá.** O «I. –» e o «II. –»; a nota 13 («Conf.
+  Lib.IX, cap. VIII, 18.») e a nota 15 («Ibid. cap. IX.»), com as
+  abreviaturas da edição (G-05); o latim das notas com «gui», «vine» e
+  «difundet»; a nota 6 de 1883, que explica «rouler», com a palavra ao pé da
+  letra no texto (G-07); as reticências «...» e «!...».
+- **Erros da edição lidos pelo sentido.** «IL est plein de vin» (§13); «Vas»
+  por «Va» (§5); «croyez-peut-être» com hífen (§5); «connaissance-bien
+  bornée» (§10); «Otez» (§9); «turpidités» (§21).
+- **Vocabulário.** «ivrogne» → «bêbado»; «crapule» → «devassidão»; «cabaret»
+  → «taberna»; «on suppose… à un ivrogne» → «atribui-se… a um bêbado» (§8;
+  R-v60-03); «il n’y a sorte de» → «não há sujeira nem infâmia que» (§9;
+  R-v60-04); «en être quitte pour la peur» → «livrar-se só com o susto»
+  (§14; R-v60-06); «la voici» → «Ei-la» (§21; R-v60-12); «pour essayer si» →
+  «para ver se» (§23; R-v60-13).
+- **Notas.** As de 1893 com as referências bíblicas no padrão brasileiro
+  («1Cor 6,10.», «Is 5,22.11.», «Pr 23,31.32.», «Jl 1,5.») e o latim letra
+  por letra; as quatro de 1883 (6, 7, 14 e 16) explicam palavras do texto e
+  se traduzem; a observação do editor da nota 9 e a nota 17 («Cité plus
+  haut.») se traduzem. As referências não foram conferidas contra um texto
+  bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; treze correções do revisor, todas na conferência (13 mudanças,
+  25 dúvidas): as acima, mais «diz-lhe o Espírito Santo», no presente (§5),
+  «vê-lo-eis cometer» (§9), «a quem ela veio um dia a desagradar» (§18),
+  «não nos parecemos com eles» e «procuram logo tomá-lo de volta» (§20), sem
+  o «se» indeterminado com pronome oblíquo (R-v41-09).
+- **Avisos.** Seis de frases (§11, §14, §19, §20, §21, §23), pelas
+  interjeições juntadas à frase seguinte e pelo ponto de «M.F.». Nenhuma
+  frase omitida.
