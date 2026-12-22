@@ -3510,8 +3510,8 @@ Tais, §14).
 - **Tratamento.** «Vós» ao auditório; «tu» no §10, pelo predicado
   singular («Não digas nada de ti, contenta-te em pensar que és um
   miserável», R-v52-07), e «vós» plural onde o predicado só concorda com
-  o «vous» («como miseráveis, indignos de estar na santa presença de
-  Deus», §17). Dentro dos relatos, «tu» (6.2): o demônio a São Macário
+  o «vous», no mesmo parágrafo («como miseráveis, indignos de estar na
+  santa presença de Deus»). Dentro dos relatos, «tu» (6.2): o demônio a São Macário
   (§7); São Serapião ao solitário (§8); São Pafnúcio a Santa Tais desde o
   começo do diálogo, «Sabes bem que há um Deus?» (§14; R-v52-08,
   R-v52-09; G-04). Com deferência, «o senhor»: o solitário a São Serapião
@@ -3530,10 +3530,10 @@ Tais, §14).
   referência traduzida, sem chamada criada.
 - **Erros da edição lidos pelo sentido.** «causé» por «cause» (§3);
   «cessé» por «cesse» (§5); «parait» por «paraît» (§9); «à fort» por «à
-  tort» (§10): «Mesmo que fôssemos acusados injustamente»; «pêchés» por
+  tort» (§13): «Mesmo que fôssemos acusados injustamente»; «pêchés» por
   «péchés» (§13); a vírgula por ponto em «LUC, VII, 38.» (nota 30), «I COR,
   XII, 3.» (nota 25) e «II COR, XII, 2.» (nota 32).
-- **Vocabulário.** «humilité de crochet» → «humildade de anzol» (G-03);
+- **Vocabulário.** «humilité à crochet» → «humildade de anzol» (§10, G-03);
   «bûches de paille» → «achas de palha» (G-08); «de ce que je ne suis
   point» → «porque não sou» (§1, R-v52-01); as comparações «pas plus… que
   sans le baptême» desfeitas: «não entrareis no céu, como não entraríeis
