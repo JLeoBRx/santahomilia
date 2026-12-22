@@ -249,6 +249,11 @@ muda o que a tipografia brasileira pede:
 - a vírgula antes do segundo termo de uma comparação fica (v21, v22);
 - a vírgula antes de «et» fica;
 - a pergunta que a edição termina em ponto fica em ponto.
+- a vírgula depois de um adjunto anteposto fica, mesmo quando o sujeito
+  francês some («Dans ce monde, vous pouvez» → «Neste mundo, podeis», v20;
+  «Après cela, elle» → «Depois disso, deixou», v14). A saída em v27 §9
+  (R-v27-04) foi um caso de pergunta com dois adjuntos coordenados e não
+  vale como regra (R-v28-02).
 
 **Interjeição juntada.** Ao juntar «Ai,» ou «Pois bem,» à frase seguinte, o
 português fica com uma frase a menos. É isso que gera os avisos de frases
