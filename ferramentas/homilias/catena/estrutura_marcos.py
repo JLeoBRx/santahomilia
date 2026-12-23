@@ -479,6 +479,8 @@ def limpar_indicacao(s):
     s = re.sub(r'\(\.\s*', '(', s)
     s = re.sub(r'\s{2,}', ' ', s).strip()
     s = re.sub(r'\),$', ').', s)
+    # «de Quaest. Evang. (4).»: tirada a chamada de nota, o ponto dela fica junto ao da abreviatura
+    s = re.sub(r'\.\.$', '.', s)
     if s.count('(') > s.count(')'):
         s = s.rstrip('.') + ')' if not s.endswith(').') else s
         if s.count('(') > s.count(')'):

@@ -1,714 +1,5 @@
 [
  {
-  "chave": "l373:154:2197",
-  "img": 373,
-  "caixa": [
-   154,
-   2197,
-   30,
-   32
-  ],
-  "leituras": {
-   "parma-tesseract": "A.",
-   "vives": "i",
-   "turim": "1,"
-  },
-  "capitulo": 4,
-  "pagina": 357
- },
- {
-  "chave": "l373:2312:2468",
-  "img": 373,
-  "caixa": [
-   2312,
-   2468,
-   109,
-   41
-  ],
-  "leituras": {
-   "parma-tesseract": "habet,",
-   "parma-archive": "It.tbet,",
-   "turim": "habe,"
-  },
-  "capitulo": 4,
-  "pagina": 357
- },
- {
-  "chave": "l373:1451:3239",
-  "img": 373,
-  "caixa": [
-   1451,
-   3239,
-   32,
-   31
-  ],
-  "leituras": {
-   "parma-tesseract": "9.",
-   "parma-archive": "\"}.",
-   "turim": "5,"
-  },
-  "capitulo": 4,
-  "pagina": 357
- },
- {
-  "chave": "l373:2275:3241",
-  "img": 373,
-  "caixa": [
-   2275,
-   3241,
-   133,
-   33
-  ],
-  "leituras": {
-   "parma-tesseract": "factura:",
-   "parma-archive": "factuio:",
-   "turim": "factum:"
-  },
-  "capitulo": 4,
-  "pagina": 357
- },
- {
-  "chave": "l373:2035:3423",
-  "img": 373,
-  "caixa": [
-   2035,
-   3423,
-   98,
-   41
-  ],
-  "leituras": {
-   "parma-tesseract": "poppi",
-   "parma-archive": "poppi",
-   "turim": "puppi"
-  },
-  "proposta": "poppi",
-  "motivo": "palavra desconhecida",
-  "capitulo": 4,
-  "pagina": 357
- },
- {
-  "chave": "l373:1648:3650",
-  "img": 373,
-  "caixa": [
-   1648,
-   3650,
-   125,
-   31
-  ],
-  "leituras": {
-   "parma-tesseract": "finem",
-   "parma-archive": "fineni",
-   "turim": "fidem?"
-  },
-  "capitulo": 4,
-  "pagina": 357
- },
- {
-  "chave": "l373:1461:3700",
-  "img": 373,
-  "caixa": [
-   1461,
-   3700,
-   207,
-   27
-  ],
-  "leituras": {
-   "parma-tesseract": "aiterutrum:",
-   "parma-archive": "aiterutrum:",
-   "turim": "alterntrum:"
-  },
-  "proposta": "aiterutrum:",
-  "motivo": "palavra desconhecida",
-  "capitulo": 4,
-  "pagina": 357
- },
- {
-  "chave": "l373:2533:4000",
-  "img": 373,
-  "caixa": [
-   2533,
-   4000,
-   38,
-   39
-  ],
-  "leituras": {
-   "parma-tesseract": "iu",
-   "parma-archive": "iu"
-  },
-  "proposta": "iu",
-  "motivo": "forma de erro de OCR",
-  "capitulo": 4,
-  "pagina": 357
- },
- {
-  "chave": "l374:1072:474",
-  "img": 374,
-  "caixa": [
-   1072,
-   474,
-   48,
-   39
-  ],
-  "leituras": {
-   "parma-tesseract": "15",
-   "parma-archive": "13",
-   "vives": "xiii",
-   "turim": "18,"
-  },
-  "capitulo": 4,
-  "pagina": 358
- },
- {
-  "chave": "l374:954:1211",
-  "img": 374,
-  "caixa": [
-   954,
-   1211,
-   295,
-   52
-  ],
-  "leituras": {
-   "parma-tesseract": "PraeC8gurabat",
-   "parma-archive": "Prael;gurabat",
-   "vives": "Praefigurahat",
-   "turim": "Prefigurabat"
-  },
-  "capitulo": 4,
-  "pagina": 358
- },
- {
-  "chave": "l374:1045:1627",
-  "img": 374,
-  "caixa": [
-   1045,
-   1627,
-   85,
-   35
-  ],
-  "leituras": {
-   "parma-tesseract": "zapa"
-  },
-  "proposta": "zapa",
-  "motivo": "palavra desconhecida",
-  "capitulo": 4,
-  "pagina": 358
- },
- {
-  "chave": "l374:1155:1610",
-  "img": 374,
-  "caixa": [
-   1155,
-   1610,
-   90,
-   50
-  ],
-  "leituras": {
-   "parma-tesseract": "c3,"
-  },
-  "proposta": "c3,",
-  "motivo": "número sem confirmação",
-  "capitulo": 4,
-  "pagina": 358
- },
- {
-  "chave": "l374:1253:3602",
-  "img": 374,
-  "caixa": [
-   1253,
-   3602,
-   27,
-   46
-  ],
-  "leituras": {
-   "parma-tesseract": ").",
-   "parma-archive": ")."
-  },
-  "proposta": ").",
-  "motivo": "parêntese sem abertura",
-  "capitulo": 4,
-  "pagina": 358
- },
- {
-  "chave": "l374:419:3883",
-  "img": 374,
-  "caixa": [
-   419,
-   3883,
-   315,
-   41
-  ],
-  "leituras": {
-   "parma-tesseract": "'TungornvrAcrus",
-   "parma-archive": "Theophylactls",
-   "vives": "Theophylagtus,",
-   "turim": "Turopuytacrus"
-  },
-  "capitulo": 4,
-  "pagina": 358
- },
- {
-  "chave": "l374:2415:2001",
-  "img": 374,
-  "caixa": [
-   2415,
-   2001,
-   154,
-   40
-  ],
-  "leituras": {
-   "parma-tesseract": "antmae",
-   "parma-archive": "anrmae",
-   "vives": "curantes:",
-   "turim": "nimee"
-  },
-  "capitulo": 4,
-  "pagina": 358
- },
- {
-  "chave": "l374:2244:2117",
-  "img": 374,
-  "caixa": [
-   2244,
-   2117,
-   28,
-   53
-  ],
-  "leituras": {
-   "parma-tesseract": ").",
-   "parma-archive": ")."
-  },
-  "proposta": ").",
-  "motivo": "parêntese sem abertura",
-  "capitulo": 4,
-  "pagina": 358
- },
- {
-  "chave": "l374:2665:3712",
-  "img": 374,
-  "caixa": [
-   2665,
-   3712,
-   65,
-   28
-  ],
-  "leituras": {
-   "parma-tesseract": "ezponere.",
-   "parma-archive": "ponere.",
-   "vives": "exponere.",
-   "turim": "eaponere."
-  },
-  "capitulo": 4,
-  "pagina": 358
- },
- {
-  "chave": "l375:322:1987",
-  "img": 375,
-  "caixa": [
-   322,
-   1987,
-   266,
-   51
-  ],
-  "leituras": {
-   "parma-tesseract": "aequiescunt;",
-   "parma-archive": "aequiescunl;",
-   "vives": "eequiescunt",
-   "turim": "acquiescunt;"
-  },
-  "proposta": "acquiescunt;",
-  "motivo": "grafia de outra edição",
-  "capitulo": 4,
-  "pagina": 359
- },
- {
-  "chave": "l375:1367:967",
-  "img": 375,
-  "caixa": [
-   1367,
-   967,
-   226,
-   52
-  ],
-  "leituras": {
-   "parma-tesseract": "plautationi",
-   "parma-archive": "plantaiioni",
-   "turim": "plantationi"
-  },
-  "proposta": "plantationi",
-  "motivo": "grafia de outra edição",
-  "capitulo": 4,
-  "pagina": 359
- },
- {
-  "chave": "l375:1805:1137",
-  "img": 375,
-  "caixa": [
-   1805,
-   1137,
-   26,
-   52
-  ],
-  "leituras": {
-   "parma-tesseract": ").",
-   "parma-archive": ").",
-   "turim": ")."
-  },
-  "proposta": ").",
-  "motivo": "parêntese sem abertura",
-  "capitulo": 4,
-  "pagina": 359
- },
- {
-  "chave": "l375:1799:2044",
-  "img": 375,
-  "caixa": [
-   1799,
-   2044,
-   276,
-   52
-  ],
-  "leituras": {
-   "parma-tesseract": "punetionibus",
-   "parma-archive": "punclionibus",
-   "vives": "punctionibus",
-   "turim": "punetionibus"
-  },
-  "proposta": "punctionibus",
-  "motivo": "grafia de outra edição",
-  "capitulo": 4,
-  "pagina": 359
- },
- {
-  "chave": "l375:2471:2105",
-  "img": 375,
-  "caixa": [
-   2471,
-   2105,
-   58,
-   38
-  ],
-  "leituras": {
-   "parma-tesseract": "inflietio",
-   "parma-archive": "infliciio",
-   "vives": "inflicto",
-   "turim": "inflicto"
-  },
-  "capitulo": 4,
-  "pagina": 359
- },
- {
-  "chave": "l376:493:398",
-  "img": 376,
-  "caixa": [
-   493,
-   398,
-   214,
-   45
-  ],
-  "leituras": {
-   "parma-tesseract": "perpetuae",
-   "parma-archive": "perpetuac",
-   "vives": "perpetu*",
-   "turim": "perpetuz"
-  },
-  "capitulo": 4,
-  "pagina": 360
- },
- {
-  "chave": "l376:1281:1479",
-  "img": 376,
-  "caixa": [
-   1281,
-   1479,
-   130,
-   27
-  ],
-  "leituras": {
-   "parma-tesseract": "reeordationes,",
-   "parma-archive": "recordaliones,",
-   "vives": "recordafiones,",
-   "turim": "recordationes,"
-  },
-  "capitulo": 4,
-  "pagina": 360
- },
- {
-  "chave": "l376:934:2036",
-  "img": 376,
-  "caixa": [
-   934,
-   2036,
-   29,
-   53
-  ],
-  "leituras": {
-   "parma-tesseract": ").",
-   "parma-archive": ").",
-   "turim": "—"
-  },
-  "proposta": ").",
-  "motivo": "parêntese sem abertura",
-  "capitulo": 4,
-  "pagina": 360
- },
- {
-  "chave": "l376:794:3058",
-  "img": 376,
-  "caixa": [
-   794,
-   3058,
-   270,
-   40
-  ],
-  "leituras": {
-   "parma-tesseract": "illecebrarem",
-   "parma-archive": "illecebrarem",
-   "vives": "illecebiarem",
-   "turim": "illecebrarum"
-  },
-  "proposta": "illecebrarem",
-  "motivo": "palavra desconhecida",
-  "capitulo": 4,
-  "pagina": 360
- },
- {
-  "chave": "l376:1740:958",
-  "img": 376,
-  "caixa": [
-   1740,
-   958,
-   27,
-   47
-  ],
-  "leituras": {
-   "parma-tesseract": ")."
-  },
-  "proposta": ").",
-  "motivo": "parêntese sem abertura",
-  "capitulo": 4,
-  "pagina": 360
- },
- {
-  "chave": "l376:1862:1694",
-  "img": 376,
-  "caixa": [
-   1862,
-   1694,
-   241,
-   41
-  ],
-  "leituras": {
-   "parma-tesseract": "studueritis:",
-   "parma-archive": "studucritis:",
-   "vives": ":",
-   "turim": "sfudueritis,"
-  },
-  "capitulo": 4,
-  "pagina": 360
- },
- {
-  "chave": "l376:2254:2431",
-  "img": 376,
-  "caixa": [
-   2254,
-   2431,
-   66,
-   46
-  ],
-  "leituras": {
-   "parma-tesseract": "51,",
-   "parma-archive": "51,",
-   "vives": "xxxi,",
-   "turim": "31,"
-  },
-  "proposta": "51,",
-  "motivo": "número sem confirmação",
-  "capitulo": 4,
-  "pagina": 360
- },
- {
-  "chave": "l377:208:1131",
-  "img": 377,
-  "caixa": [
-   208,
-   1131,
-   296,
-   40
-  ],
-  "leituras": {
-   "parma-tesseract": "benevolentiae",
-   "parma-archive": "benevolentiae",
-   "vives": "benevolentise",
-   "turim": "benevolentig"
-  },
-  "proposta": "benevolentiae",
-  "motivo": "palavra desconhecida",
-  "capitulo": 4,
-  "pagina": 361
- },
- {
-  "chave": "l377:322:2263",
-  "img": 377,
-  "caixa": [
-   322,
-   2263,
-   190,
-   41
-  ],
-  "leituras": {
-   "parma-tesseract": "«initium",
-   "parma-archive": "initium",
-   "vives": "initium",
-   "turim": "initium"
-  },
-  "proposta": "«initium",
-  "motivo": "aspas só no OCR novo",
-  "capitulo": 4,
-  "pagina": 361
- },
- {
-  "chave": "l377:86:2631",
-  "img": 377,
-  "caixa": [
-   86,
-   2631,
-   251,
-   85
-  ],
-  "leituras": {
-   "parma-tesseract": "eolligeudas,",
-   "parma-archive": "colligeudas,",
-   "vives": "colhgendas,",
-   "turim": "colligendas,"
-  },
-  "capitulo": 4,
-  "pagina": 361
- },
- {
-  "chave": "l377:927:2831",
-  "img": 377,
-  "caixa": [
-   927,
-   2831,
-   173,
-   39
-  ],
-  "leituras": {
-   "parma-tesseract": "arudinis",
-   "parma-archive": "arudinis",
-   "vives": "arundinis",
-   "turim": "arundinis"
-  },
-  "capitulo": 4,
-  "pagina": 361
- },
- {
-  "chave": "l377:1634:3061",
-  "img": 377,
-  "caixa": [
-   1634,
-   3061,
-   29,
-   53
-  ],
-  "leituras": {
-   "parma-tesseract": ")."
-  },
-  "proposta": ").",
-  "motivo": "parêntese sem abertura",
-  "capitulo": 4,
-  "pagina": 361
- },
- {
-  "chave": "l378:826:624",
-  "img": 378,
-  "caixa": [
-   826,
-   624,
-   28,
-   51
-  ],
-  "leituras": {
-   "parma-tesseract": ")."
-  },
-  "proposta": ").",
-  "motivo": "parêntese sem abertura",
-  "capitulo": 4,
-  "pagina": 362
- },
- {
-  "chave": "l378:292:622",
-  "img": 378,
-  "caixa": [
-   292,
-   622,
-   36,
-   38
-  ],
-  "leituras": {
-   "parma-tesseract": "9.",
-   "parma-archive": "I).",
-   "turim": "5,"
-  },
-  "capitulo": 4,
-  "pagina": 362
- },
- {
-  "chave": "l378:2305:908",
-  "img": 378,
-  "caixa": [
-   2305,
-   908,
-   28,
-   52
-  ],
-  "leituras": {
-   "parma-tesseract": ").",
-   "parma-archive": ")."
-  },
-  "proposta": ").",
-  "motivo": "parêntese sem abertura",
-  "capitulo": 4,
-  "pagina": 362
- },
- {
-  "chave": "l378:2033:1646",
-  "img": 378,
-  "caixa": [
-   2033,
-   1646,
-   27,
-   51
-  ],
-  "leituras": {
-   "parma-tesseract": ")."
-  },
-  "proposta": ").",
-  "motivo": "parêntese sem abertura",
-  "capitulo": 4,
-  "pagina": 362
- },
- {
-  "chave": "l378:1513:2673",
-  "img": 378,
-  "caixa": [
-   1513,
-   2673,
-   209,
-   39
-  ],
-  "leituras": {
-   "parma-tesseract": "sereuitate",
-   "parma-archive": "sereuitate",
-   "vives": "serenitate",
-   "turim": "se‘renitate"
-  },
-  "proposta": "sereuitate",
-  "motivo": "palavra desconhecida",
-  "capitulo": 4,
-  "pagina": 362
- },
- {
   "chave": "l379:178:2369",
   "img": 379,
   "caixa": [
@@ -1753,6 +1044,25 @@
   "pagina": 371
  },
  {
+  "chave": "l388:539:987",
+  "img": 388,
+  "caixa": [
+   539,
+   987,
+   38,
+   45
+  ],
+  "leituras": {
+   "parma-tesseract": "€,",
+   "parma-archive": "0,",
+   "vives": "VI,"
+  },
+  "proposta": null,
+  "motivo": "sinal do OCR no lugar de palavra",
+  "capitulo": 6,
+  "pagina": 372
+ },
+ {
   "chave": "l388:428:1158",
   "img": 388,
   "caixa": [
@@ -2352,6 +1662,26 @@
   },
   "proposta": ").",
   "motivo": "parêntese sem abertura",
+  "capitulo": 7,
+  "pagina": 376
+ },
+ {
+  "chave": "l392:1784:3857",
+  "img": 392,
+  "caixa": [
+   1784,
+   3857,
+   48,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "//|",
+   "parma-archive": "El",
+   "vives": ":",
+   "turim": "Mt"
+  },
+  "proposta": null,
+  "motivo": "sinal do OCR no lugar de palavra",
   "capitulo": 7,
   "pagina": 376
  },
@@ -8546,6 +7876,26 @@
   "pagina": 410
  },
  {
+  "chave": "l426:1643:1783",
+  "img": 426,
+  "caixa": [
+   1643,
+   1783,
+   37,
+   46
+  ],
+  "leituras": {
+   "parma-tesseract": "&,",
+   "parma-archive": "4,",
+   "vives": ":",
+   "turim": "4,"
+  },
+  "proposta": null,
+  "motivo": "sinal do OCR no lugar de palavra",
+  "capitulo": 12,
+  "pagina": 410
+ },
+ {
   "chave": "l426:2135:3487",
   "img": 426,
   "caixa": [
@@ -11984,6 +11334,25 @@
   "pagina": 434
  },
  {
+  "chave": "l450:2088:1020",
+  "img": 450,
+  "caixa": [
+   2088,
+   1020,
+   37,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "&.",
+   "parma-archive": "4.",
+   "turim": "4."
+  },
+  "proposta": null,
+  "motivo": "sinal do OCR no lugar de palavra",
+  "capitulo": 15,
+  "pagina": 434
+ },
+ {
   "chave": "l451:169:622",
   "img": 451,
   "caixa": [
@@ -12767,215 +12136,6 @@
   },
   "capitulo": 16,
   "pagina": 441
- },
- {
-  "chave": "l374:1128:2292",
-  "img": 374,
-  "caixa": [
-   1128,
-   2292,
-   114,
-   40
-  ],
-  "proposta": "Marc.",
-  "indicacao": "Marc. 4, non remote a princ. ).",
-  "motivo": "indicação: parênteses desiguais",
-  "leituras": {
-   "parma-tesseract": "Mare.",
-   "parma-archive": "Marc.",
-   "vives": "Marc.",
-   "turim": "(Mare."
-  },
-  "capitulo": 4,
-  "pagina": 358
- },
- {
-  "chave": "l374:311:3598",
-  "img": 374,
-  "caixa": [
-   311,
-   3598,
-   135,
-   40
-  ],
-  "proposta": "homil.",
-  "indicacao": "homil. 45 in Matth. parum ante med. ).",
-  "motivo": "indicação: parênteses desiguais",
-  "leituras": {
-   "parma-tesseract": "homil.",
-   "parma-archive": "homil.",
-   "vives": "homil.",
-   "turim": "(hom."
-  },
-  "capitulo": 4,
-  "pagina": 358
- },
- {
-  "chave": "l374:1601:2122",
-  "img": 374,
-  "caixa": [
-   1601,
-   2122,
-   105,
-   40
-  ],
-  "proposta": "hom.",
-  "indicacao": "hom. 45 in Matth. a med. ).",
-  "motivo": "indicação: parênteses desiguais",
-  "leituras": {
-   "parma-tesseract": "hom.",
-   "parma-archive": "hom.",
-   "vives": "hom.",
-   "turim": "(homil."
-  },
-  "capitulo": 4,
-  "pagina": 358
- },
- {
-  "chave": "l375:814:406",
-  "img": 375,
-  "caixa": [
-   814,
-   406,
-   16,
-   52
-  ],
-  "proposta": "(",
-  "indicacao": "( cap. 19 in Marc.",
-  "motivo": "indicação: parênteses desiguais",
-  "leituras": {
-   "parma-tesseract": "(",
-   "parma-archive": "(",
-   "vives": "%"
-  },
-  "capitulo": 4,
-  "pagina": 359
- },
- {
-  "chave": "l375:1674:1137",
-  "img": 375,
-  "caixa": [
-   1674,
-   1137,
-   112,
-   39
-  ],
-  "proposta": "Mare.",
-  "indicacao": "cap. 19 in Mare. ).",
-  "motivo": "indicação: «Mare» por «Marc.»",
-  "leituras": {
-   "parma-tesseract": "Mare.",
-   "parma-archive": "Alarc.",
-   "vives": "Matth.",
-   "turim": "Mare."
-  },
-  "capitulo": 4,
-  "pagina": 359
- },
- {
-  "chave": "l375:1405:1150",
-  "img": 375,
-  "caixa": [
-   1405,
-   1150,
-   83,
-   38
-  ],
-  "proposta": "cap.",
-  "indicacao": "cap. 19 in Mare. ).",
-  "motivo": "indicação: parênteses desiguais",
-  "leituras": {
-   "parma-tesseract": "eap.",
-   "parma-archive": "cap.",
-   "vives": "cap.",
-   "turim": "(cap."
-  },
-  "capitulo": 4,
-  "pagina": 359
- },
- {
-  "chave": "l374:1128:929",
-  "img": 374,
-  "caixa": [
-   1128,
-   929,
-   114,
-   39
-  ],
-  "proposta": "(turba",
-  "indicacao": null,
-  "motivo": "parêntese sem par no texto",
-  "leituras": {
-   "parma-tesseract": "(urba",
-   "parma-archive": "lurba",
-   "vives": "turba",
-   "turim": "turba"
-  },
-  "capitulo": 4,
-  "pagina": 358
- },
- {
-  "chave": "l375:786:1365",
-  "img": 375,
-  "caixa": [
-   786,
-   1365,
-   69,
-   53
-  ],
-  "proposta": "ipsi)",
-  "indicacao": null,
-  "motivo": "parêntese sem par no texto",
-  "leituras": {
-   "parma-tesseract": "ips)",
-   "parma-archive": "ipsi",
-   "vives": "ipsi",
-   "turim": "ipsi"
-  },
-  "capitulo": 4,
-  "pagina": 359
- },
- {
-  "chave": "l376:283:2034",
-  "img": 376,
-  "caixa": [
-   283,
-   2034,
-   115,
-   41
-  ],
-  "proposta": "Marc.",
-  "indicacao": "Marc. 4, circa med. Com. ).",
-  "motivo": "indicação: parênteses desiguais",
-  "leituras": {
-   "parma-tesseract": "Mare.",
-   "parma-archive": "Marc.",
-   "vives": "IMarc.",
-   "turim": "(Mare."
-  },
-  "capitulo": 4,
-  "pagina": 360
- },
- {
-  "chave": "l378:1554:909",
-  "img": 378,
-  "caixa": [
-   1554,
-   909,
-   113,
-   40
-  ],
-  "proposta": "Marc.",
-  "indicacao": "Marc. 4, circa finem Comment. ).",
-  "motivo": "indicação: parênteses desiguais",
-  "leituras": {
-   "parma-tesseract": "Mare.",
-   "parma-archive": "Marc.",
-   "vives": "Marc.",
-   "turim": "(Mare."
-  },
-  "capitulo": 4,
-  "pagina": 362
  },
  {
   "chave": "l379:154:3023",

@@ -514,6 +514,20 @@ def votar(base, outras, lex, freq, decisoes):
         duvidas.append({'chave': t['chave'], 'img': t['img'], 'caixa': t['caixa'], 'pos': pos, 'leituras': leituras,
                         'proposta': t['txt'], 'motivo': 'número sem confirmação'})
         ja.add(t['chave'])
+    # o sinal estranho do OCR novo («&», «|», «///», «€») onde duas outras leituras trazem palavra ou número: o OCR
+    # leu mal uma palavra curta («4», «Et»), e a regra do sinal solto a apagaria
+    for pos, t in enumerate(texto):
+        if t.get('regra') != 'pontuacao' or not t.get('chave') or t['chave'] in ja or \
+                not re.search(r'[^\s.,;:?!()«»\'"—-]', t['bruto']):
+            continue
+        al = t.get('alinh', {})
+        leit = {k: outras[k][j]['txt'] for k, j in al.items()}
+        if sum(1 for v in leit.values() if re.search(r'[A-Za-z0-9]', v)) < 2:
+            continue
+        duvidas.append({'chave': t['chave'], 'img': t['img'], 'caixa': t['caixa'], 'pos': pos,
+                        'leituras': dict({'parma-tesseract': t['bruto']}, **leit), 'proposta': None,
+                        'motivo': 'sinal do OCR no lugar de palavra'})
+        ja.add(t['chave'])
     for pos, t in enumerate(texto):
         if t.get('regra') in ('pontuacao', 'decisao', 'autor', 'acrescentada') or not t['nucleo'] or \
                 t.get('titulo') or t['chave'] in ja or re.fullmatch(r'\d+', t['nucleo']):

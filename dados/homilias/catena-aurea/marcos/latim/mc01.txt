@@ -120,7 +120,7 @@ Calceamentum enim in extrema parte corporis est: in fine enim ad justitiam est S
 @trecho Gregorius | in hom. (7 in Evang. par. a med.).
 Calceamenta etiam ex mortuis animalibus fiunt. Incarnatus ergo Dominus veniens quasi calceatus apparuit, qui in divinitate sua morticinia nostrae corruptionis assumpsit. Vel aliter. Mos apud veteres fuit, ut si quis eam quae sibi competeret accipere uxorem nollet, ille ei calceamentum solveret qui ad hanc sponsus jure propinquitatis veniret: Recte ergo se indignum esse ad solvendam corrigiam calceamenti ejus denuntiat; ac, si aperte dicat: Ego Redemptoris vestigia denudare non valeo, quia sponsi nomen mihi immeritus non usurpo.
 
-@trecho Theophylactus | (Marc. super Cujus sum dignus).
+@trecho Theophylactus | (Marc. 1 super Cujus sum dignus).
 Intelligitur vero etiam sic. Omnes qui veniebant, et a Joanne baptizabantur, per poenitentiam solvebantur a ligamine peccatorum in Christum credendo. Igitur omnium aliorum Joannes sic solvebat corrigiam, idest vinculum peccatorum: Jesu vero non valuit corrigiam solvere, quia non invenit in eo peccatum.
 
 @trecho Beda | (Marc. 1. cap. 3, secundum ord. Bedae).
@@ -347,7 +347,7 @@ Recessit enim, ut consuetudo erat in sabbato, circa vesperam ad edendum in disci
 Discipuli autem tamquam exinde utilitatem aliquam recepturi, non expectantes vespere, socrum) Petri sanari precabantur: unde sequitur: Qui statim dicunt ei de illa.
 
 @trecho Beda | (ubi supra)
-In Evangelio autem Lucae cap., scriptum est, quod «rogaverunt illum pro ea.» Modo enim Salvator rogatus, modo ultro curat aegrotos, ostendens se, contra vitiorum quoque passiones, et precibus semper annuere fidelium, et ea nonnunquam quae ipsi minime intelligunt, vel intelligenda dare, vel pie petentibus, etiam non intellecta, dimittere, juxta id quod Psalmista postulat Psal. 18, «Delicta quis intelligit? Ab occultis meis munda me, Domine.» Unde et hic rogatus sanat: sequitur enim: Et accedens elevavit eam, apprehensa manu ejus.
+In Evangelio autem Lucae cap. 4, scriptum est, quod «rogaverunt illum pro ea.» Modo enim Salvator rogatus, modo ultro curat aegrotos, ostendens se, contra vitiorum quoque passiones, et precibus semper annuere fidelium, et ea nonnunquam quae ipsi minime intelligunt, vel intelligenda dare, vel pie petentibus, etiam non intellecta, dimittere, juxta id quod Psalmista postulat Psal. 18, «Delicta quis intelligit? Ab occultis meis munda me, Domine.» Unde et hic rogatus sanat: sequitur enim: Et accedens elevavit eam, apprehensa manu ejus.
 
 @trecho Theophylactus | (Marc. 1, super Socrus Simonis).
 Per hoc significatur, quod si aliquis infirmetur, a Deo curabitur, si sanctis ministraverit ob Christi amorem.
