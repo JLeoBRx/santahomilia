@@ -50,7 +50,7 @@ itens; as revisões desses ciclos, abaixo, seguem esse formato.
 | 5 | v49 a v58 (lote de 10, fluxo novo) | preparado e autorizado pelo responsável em 2026-12-22 («Claro, bom trabalho»); entregue pelo tradutor; revisão do lote (2026-12-22): APROVADO PARA FECHAMENTO, os dez, com 186 correções aplicadas pelo revisor; os dez fechados pelo revisor em 2026-12-22, um sermão por commit; aprovado pelo responsável em 2026-12-22 («Aprovar e seguir ciclo 6») |
 | 6 | v59 a v68 (lote de 10, fluxo novo) | preparado e autorizado pelo responsável em 2026-12-22 («Aprovar e seguir ciclo 6»); entregue pelo tradutor; revisão do lote (2026-12-22): APROVADO PARA FECHAMENTO, os dez, com 178 correções aplicadas pelo revisor; os dez fechados pelo revisor em 2026-12-22, um sermão por commit; aprovado pelo responsável em 2026-12-22 («Aprovar ciclo 7») |
 | 7 | v69 a v78 (lote de 10, fluxo novo) | preparado e autorizado pelo responsável em 2026-12-22 («Aprovar ciclo 7»); entregue pelo tradutor; revisão do lote (2026-12-22): APROVADO PARA FECHAMENTO, os dez, com 126 correções aplicadas pelo revisor; os dez fechados pelo revisor em 2026-12-22, um sermão por commit; aprovado pelo responsável em 2026-12-22 («Aprovar ciclo 8») |
-| 8 | v79 a v85 (lote de 7, fluxo novo) | preparado e autorizado pelo responsável em 2026-12-22 («Aprovar ciclo 8»); entregue pelo tradutor; revisão do lote (2026-12-23): APROVADO PARA FECHAMENTO, os sete, com 79 correções aplicadas pelo revisor; fechamento em andamento (revisor, um sermão por commit) |
+| 8 | v79 a v85 (lote de 7, fluxo novo) | preparado e autorizado pelo responsável em 2026-12-22 («Aprovar ciclo 8»); entregue pelo tradutor; revisão do lote (2026-12-23): APROVADO PARA FECHAMENTO, os sete, com 79 correções aplicadas pelo revisor; os sete fechados pelo revisor em 2026-12-23 (`portugues/`, `revisao-traducao/`, entradas no diário oficial), um sermão por commit; aguarda a avaliação do responsável |
 
 ## Próxima tarefa
 
@@ -60,9 +60,12 @@ itens; as revisões desses ciclos, abaixo, seguem esse formato.
 resposta à pergunta «O senhor aprova o lote v69 a v78 e autoriza o ciclo 8
 (v79 a v85)?»). Comece pelo v79.
 
-**Situação (2026-12-23):** entregue pelo tradutor e revisado. A revisão está
-em «Revisão (lote v79 a v85)», no fim deste arquivo, com as lições para o
-ciclo 9. O revisor fecha os sete, um sermão por commit.
+**Situação (2026-12-23):** entregue pelo tradutor, revisado e fechado: os
+sete estão em `portugues/`, com a conferência em `revisao-traducao/` e a
+entrada no diário oficial. A revisão está em «Revisão (lote v79 a v85)», no
+fim deste arquivo, com as lições para o ciclo 9. Com o v85 fecham os 22
+sermões do tomo 4. Faltam v01 a v04 e os dois textos de abertura da edição
+de 1893; o ciclo 9 depende da autorização do responsável.
 
 **Como nos ciclos 4 a 7** (instruções, seções 1, 2, 9 e 11): você traduz os
 sete, sermão por sermão, cada um com commit e push, e para no fim do lote. O
