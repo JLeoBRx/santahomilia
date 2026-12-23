@@ -1,0 +1,281 @@
+{
+ "mudancas": [
+  {
+   "bloco": "paragrafo 2",
+   "antes": "boas obras, serão perdidos",
+   "depois": "boas obras, estarão perdidos",
+   "motivo": "R-v56-01 (revisor): «ils seront perdus»: o estado, não a passiva"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "aquele que quereria estar no mundo sem deixar de estar em Deus",
+   "depois": "aquele que quereria ser do mundo sem deixar de ser de Deus",
+   "motivo": "R-v56-02 (revisor): «être au monde… être à Dieu» é pertencer, não estar em"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "aquele que quer estar no mundo sem deixar de estar em Deus",
+   "depois": "aquele que quer ser do mundo sem deixar de ser de Deus",
+   "motivo": "R-v56-03 (revisor): como R-v56-02"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "pronta a morrer antes que recair no pecado",
+   "depois": "pronta a morrer em vez de recair no pecado",
+   "motivo": "R-v56-04 (revisor): «plutôt que de» + infinitivo → «em vez de» (fórmula fixa)"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "Não quereria ser vista pelos com quem dançou",
+   "depois": "Não quereria ser vista por aqueles com quem dançou",
+   "motivo": "R-v56-05 (revisor): o artigo sozinho não sustenta a relativa preposicionada"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "Conseguiu enganar o seu confessor",
+   "depois": "Se conseguiu enganar o seu confessor",
+   "motivo": "R-v56-06 (revisor): «Est-elle venue à bout de tromper…, et a-t-elle ainsi obtenu…; elle voudrait»: a inversão vale condicional; sem o «se», lia-se que enganou de fato"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "que cometeram bem outro tanto do que nós",
+   "depois": "que cometeram bem tanto quanto nós",
+   "motivo": "R-v56-07 (revisor): «en ont bien autant commis que nous»: comparativo de igualdade"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "“Ah! como és boa! isso não faz nada,",
+   "depois": "“Ah! como és ingênua! isso não importa,",
+   "motivo": "R-v56-08 (revisor): «que tu es bonne !» é ingênua, e «cela ne fait rien» é não importa; «como és boa» lia-se elogio"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "Se se tem algum mau hábito, não concede mais a absolvição enquanto não o tenhamos deixado de todo.",
+   "depois": "Se temos algum mau hábito, não concede mais a absolvição enquanto não o tivermos deixado de todo.",
+   "motivo": "R-v56-09 (revisor): a mesma pessoa nas duas orações; «enquanto não» + futuro do subjuntivo"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "Pois bem, eis:",
+   "depois": "Pois bem, ei-lo:",
+   "motivo": "R-v56-10 (revisor): «le voici» → «ei-lo» (fórmula fixa)"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "escuta com pena",
+   "depois": "escuta com custo",
+   "motivo": "R-v56-11 (revisor): «avec peine» = com dificuldade"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "ou que não foram reconhecidos dos seus benefícios",
+   "depois": "ou que não foram gratos pelos seus benefícios",
+   "motivo": "R-v56-12 (revisor): «reconnaissants de»: decalque"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "Embora se exponha bastante muitas vezes",
+   "depois": "Embora se exponha com bastante frequência",
+   "motivo": "R-v56-13 (revisor): «assez souvent»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "e mal se a vê mudar de lugar",
+   "depois": "e mal a vemos mudar de lugar",
+   "motivo": "R-v56-14 (revisor): o «se» indeterminado com pronome oblíquo não se usa (R-v41-09)"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "como uma pessoa entre dois sonos",
+   "depois": "como uma pessoa entre o sono e a vigília",
+   "motivo": "R-v56-15 (revisor): «entre deux sommeils» = meio adormecida; o decalque não tem sentido em português"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "gostar-se-ia mais de não as ter",
+   "depois": "preferiria não as ter",
+   "motivo": "R-v56-16 (revisor): «on aimerait mieux»: o «on» é a alma morna de que se fala"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "deixam-se ir e vir a seu gosto",
+   "depois": "deixa-as ir e vir a seu gosto",
+   "motivo": "R-v56-17 (revisor): «on les laisse aller et venir»: «deixam-se» lia-se reflexivo"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "bem-aventurados ainda se nada têm a acrescentar",
+   "depois": "felizes ainda se nada têm a acrescentar",
+   "motivo": "R-v56-18 (revisor): «bienheureux encore si» é locução familiar; «bem-aventurados» é o das bem-aventuranças"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "porque se ofende a ela mesma",
+   "depois": "porque a ofendem a ela mesma",
+   "motivo": "R-v56-19 (revisor): como R-v56-14"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "em vez de preveni-la",
+   "depois": "em vez de antecipar-se a ela",
+   "motivo": "R-v56-20 (revisor): «prévenir» = antecipar-se; «prevenir» é falso amigo"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "Eis, meus irmãos.",
+   "depois": "Ei-lo, meus irmãos.",
+   "motivo": "R-v56-21 (revisor): «Le voici» → «Ei-lo» (fórmula fixa)"
+  },
+  {
+   "bloco": "paragrafo 23",
+   "antes": "Não há estado mais para temer",
+   "depois": "Não há estado mais temível",
+   "motivo": "R-v56-22 (revisor): «plus à craindre»"
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "epigrafe",
+   "frances": "Mais parce que tu es tiède, et que tu n’es ni froid, ni chaud, je vais te vomir de ma bouche.",
+   "traducao": "Mas porque és morno, e não és nem frio, nem quente, vou vomitar-te da minha boca.",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "cabecalho",
+   "frances": "Sur la Tiédeur",
+   "traducao": "Sobre a Tibieza",
+   "nota": "«tibieza»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "il s’y opposait au contraire fortement",
+   "traducao": "opunha-se-lhe ao contrário fortemente",
+   "nota": "ênclise"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "si vous êtes assez malheureux que d’être du nombre (des tièdes)",
+   "traducao": "se sois tão infelizes a ponto de estar no número (dos mornos)",
+   "nota": "«a ponto de»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "Assurément, mon ami, ils ne le seront pas tous",
+   "traducao": "Certamente, meu amigo, não o serão todos",
+   "nota": "«meu amigo»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "ils savent bien de qui je parle (en ce moment)……",
+   "traducao": "bem sabem de quem falo (neste momento)……",
+   "nota": "pontos"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "Je vais vous la montrer d’une manière si claire",
+   "traducao": "Vou mostrar-vo-la de maneira tão clara",
+   "nota": "«vo-la»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Dites-moi, oseriez vous penser que cette fille",
+   "traducao": "Dizei-me, ousaríeis pensar que essa moça",
+   "nota": "sem hífen"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Est-ce bien là ce maître ou ce père de famille",
+   "traducao": "É bem esse o patrão ou o pai de família",
+   "nota": "«patrão»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "des personnes qui sont sages",
+   "traducao": "pelas pessoas que são ajuizadas",
+   "nota": "«ajuizadas»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Il a passé[^1] telles et telles qui en ont bien autant commis que nous",
+   "traducao": "Ele passou[^1] tais e tais que cometeram bem tanto quanto nós",
+   "nota": "nota 1 [«traducao» acertada por R-v56-07]"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Je ne vois les heures[^2] d’être établie pour ne plus courir",
+   "traducao": "Não vejo as horas[^2] de estar estabelecida para não correr mais",
+   "nota": "nota 2"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Mon père, disent-elles au prêtre, je viens me confesser à vous",
+   "traducao": "Meu padre, dizem elas ao sacerdote, venho confessar-me ao senhor",
+   "nota": "«o senhor»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "il voudrait que nous fussions des saints",
+   "traducao": "quereria que fôssemos santas",
+   "nota": "feminino"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Va, infâme Judas, va à là Table sainte ; va donner la mort à ton Dieu",
+   "traducao": "Vai, infame Judas, vai à santa Mesa; vai dar a morte ao teu Deus",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "vous verrez-auquel des deux vous ressemblez",
+   "traducao": "vereis a qual dos dois vos assemelhais",
+   "nota": "hífen"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "Il fera bien tous les malins sa prière",
+   "traducao": "Fará bem todas as manhãs a sua oração",
+   "nota": "«malins»"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "dire son benedicite et ses grâces",
+   "traducao": "dizer o seu Benedicite e as suas graças",
+   "nota": "«Benedicite»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "il apportera des seillons",
+   "traducao": "trará baldes",
+   "nota": "«seillons»"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "on collationne abondamment",
+   "traducao": "se faz uma colação abundante",
+   "nota": "«colação»"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "Vous ne voulez pas être une sainte, (dites-vous)",
+   "traducao": "Não queres ser santa, (dizes)",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 23",
+   "frances": "transportez vous de temps en temps",
+   "traducao": "transportai-vos de tempos em tempos",
+   "nota": "hífen"
+  },
+  {
+   "bloco": "nota 3 1893",
+   "frances": "Desideria occidunt pigrum ; noluerunt enim",
+   "traducao": "Desideria occidunt pigrum; noluerunt enim",
+   "nota": "espaço antes de «;»"
+  }
+ ],
+ "exames": {
+  "paragrafo 2: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 22 e o português 20. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 6: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 43 e o português 41. A diferença de 2 vem de: «Hélas !» (1), «Eh bien !» (1) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 16: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 6 e o português 4. A diferença de 2 vem de: «Hélas !» (1), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+ }
+}

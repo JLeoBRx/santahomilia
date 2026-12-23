@@ -1,0 +1,576 @@
+{
+ "_leia": "Conferência da tradução de um sermão (Etapa 2): a segunda leitura com o francês, as mudanças que ela fez, as dúvidas de tradução e o exame de cada aviso da verificação automática (traducao.py). Os hashes amarram o registro aos dois textos: se um mudar, a conferência tem de ser refeita.",
+ "sermao": "v77",
+ "tarefa": "2-16",
+ "data": "2026-12-22",
+ "original": "frances/v77.txt",
+ "traducao": "portugues/v77.txt",
+ "sha256_original": "646cee2e69064a43c054909258a434c145e08cb7e1d483973a9c9886b8242efb",
+ "sha256_traducao": "6c4f44bdca6b2ef60d8d221eebfae59f5fc44972af5a35a4e37157be2b4473fd",
+ "como": "Tradução e segunda leitura do projeto (inteligência artificial), parágrafo a parágrafo, ao lado do francês; verificação automática com traducao.py. Não substitui revisão humana independente.",
+ "paragrafos_conferidos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17
+ ],
+ "notas_conferidas": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "mudancas_na_segunda_leitura": [
+  {
+   "bloco": "paragrafo 3",
+   "antes": "Deus o perdoou",
+   "depois": "Deus lhe perdoou",
+   "motivo": "R-v77-01 (revisor): «perdoar a alguém»; como no v75 («perdoar-lhe», «eu lhe perdoo»)"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "que só se encontram na única religião católica",
+   "depois": "que só se encontram unicamente na religião católica",
+   "motivo": "R-v77-02 (revisor): «dans la seule religion catholique»: «na única religião católica» dizia outra coisa (que há uma só religião católica)"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "que talvez conheçais demais",
+   "depois": "que talvez tenhais conhecido demais",
+   "motivo": "R-v77-03 (revisor): «que peut-être vous n’avez que trop connu»: passado"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "talvez tivésseis dito entre vós",
+   "depois": "talvez tivésseis dito em vós mesmos",
+   "motivo": "R-v77-04 (revisor): «en vous-mêmes»: 6.2 («pensais em vós mesmos», v17); «entre vós» é «uns aos outros»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "o senhor abade Gauthier",
+   "depois": "o padre Gauthier",
+   "motivo": "R-v77-05 (revisor): G-07: «l’abbé» é em francês o título do padre secular; «abade» em português é o superior de uma abadia; «Monsieur» acompanha o título e não se traduz à parte"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "o abade Gauthier",
+   "depois": "o padre Gauthier",
+   "motivo": "R-v77-06 (revisor): como no §5 (G-07)"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "farás bem como os outros",
+   "depois": "hás de fazer como os outros",
+   "motivo": "R-v77-07 (revisor): «tu feras bien comme les autres»: o «bien» afirma a certeza; «farás bem» lia-se «agirás bem»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "mudarás bem de linguagem",
+   "depois": "hás de mudar de linguagem",
+   "motivo": "R-v77-08 (revisor): como na frase anterior"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "debitam todas essas impiedades",
+   "depois": "espalham todas essas impiedades",
+   "motivo": "R-v77-09 (revisor): «débiter»: «debitar» é lançar em débito; como no v12 («espalhando o que sabeis»)"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "têm o cérebro virado",
+   "depois": "têm a cabeça transtornada",
+   "motivo": "R-v77-10 (revisor): «la cervelle renversée»: decalque"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "debitará bem as suas impiedades",
+   "depois": "espalhará à vontade as suas impiedades",
+   "motivo": "R-v77-11 (revisor): como no §7"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "vede a sua pressa em fazer-lhes receber",
+   "depois": "vede o seu empenho em fazer-lhes receber",
+   "motivo": "R-v77-12 (revisor): «son empressement»: «empenho», como nos sermões fechados"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "antes de lhe ter dado à luz",
+   "depois": "antes de o ter dado à luz",
+   "motivo": "R-v77-13 (revisor): «dar alguém à luz»: objeto direto"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "como se não cresseis em nada",
+   "depois": "como se não crêsseis em nada",
+   "motivo": "R-v77-14 (revisor): ortografia: «crêsseis» (vós)"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "Fazeis-vos o menor escrúpulo",
+   "depois": "Tendes o menor escrúpulo",
+   "motivo": "R-v77-15 (revisor): «se faire scrupule»: decalque"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "não fazeis dificuldade em ficar",
+   "depois": "não hesitais em ficar",
+   "motivo": "R-v77-16 (revisor): «ne pas faire difficulté de»: decalque"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "a religião sozinha faz",
+   "depois": "só a religião faz",
+   "motivo": "R-v77-17 (revisor): G-19: «só» antes do artigo (R-v63-03)"
+  }
+ ],
+ "duvidas_de_traducao": [
+  {
+   "bloco": "epigrafe",
+   "frances": "(Ps., XIII, 1.)",
+   "traducao": "(Sl 13,1)",
+   "nota": "«Sl 13,1»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "O mon Dieu ? faites descendre un rayon de votre lumière",
+   "traducao": "Ó meu Deus! fazei descer um raio da vossa luz",
+   "nota": "«?»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "Si par malheur il s’en trouvait quelqu’un parmi vous (ce que je ne crois pas,) et dont la bouche fût assez impie",
+   "traducao": "Se por desgraça houvesse algum entre vós (o que não creio,) e cuja boca fosse bastante ímpia",
+   "nota": "parêntese"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "Jésus-Christ nous a promis qu’elle se conserverait parmi nous sans être interrompue jusqu’à la consommation des siècles[^1]. Elle[^2] est une, sainte, catholique, apostolique et romaine",
+   "traducao": "Jesus Cristo nos prometeu que ela se conservaria entre nós sem ser interrompida até a consumação dos séculos[^1]. Ela[^2] é una, santa, católica, apostólica e romana",
+   "nota": "«consumação»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Quand il écrivait à ses amis, c’est-à-dire à des impies, il ne manquait presque jamais d’y mettre ces mots horribles : “ Écrasons l’infâme ! ”",
+   "traducao": "Quando escrevia aos seus amigos, isto é, a ímpios, quase nunca deixava de pôr estas palavras horríveis: “Esmaguemos o infame!”",
+   "nota": "«infame»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Il ne craint pas de dire dans la préface d’un de ses ouvrages, que la jeune personne qui lirait son livre, n’aurait pas encore achevé, que son cœur serait perverti.",
+   "traducao": "Não receia dizer, no prefácio de uma das suas obras, que a jovem que lesse o seu livro não o teria ainda acabado e já o seu coração estaria pervertido.",
+   "nota": "«já»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "Le bon Dieu voulut que Monsieur l’abbé Gauthier pût pénétrer jusqu’auprès du malade",
+   "traducao": "O bom Deus quis que o padre Gauthier pudesse chegar até junto do doente",
+   "nota": "«o senhor abade» [«traducao» acertada por R-v77-05]"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "Ces impies ont prêté serment que si l’un d’eux tombe malade, on n’appellera auprès de lui aucun prêtre.",
+   "traducao": "Esses ímpios prestaram juramento de que, se um deles adoecesse, não chamariam junto dele nenhum sacerdote.",
+   "nota": "tempos"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "Avez-vous bien (fait) attention comment cet impie vous a prouvé l’existence de Dieu",
+   "traducao": "Já (prestastes) bem atenção em como esse ímpio vos provou a existência de Deus",
+   "nota": "parêntese"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "– Non, me direz-vous peut-être. La voici : “ Va, pauvre aveugle, tu feras bien comme les autres",
+   "traducao": "– Não, dir-me-eis talvez. Ei-la: “Vai, pobre cego, hás de fazer como os outros",
+   "nota": "«Ei-la» [«traducao» acertada por R-v77-07]"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "s’il y en a qui m’écoutent, (ce que je ne crois pas,) dites-moi, qui vous a donc créés ?",
+   "traducao": "se há alguns que me escutam, (o que não creio,) dizei-me, quem vos criou, então?",
+   "nota": "parêntese"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Jamais un chrétien (je ne veux pas dire un chrétien lâche, qu’un malheureux respect humain fera transgresser les lois de Dieu et de l’Église autant de fois que l’occasion se présentera",
+   "traducao": "Jamais um cristão (não quero dizer um cristão covarde, que um desgraçado respeito humano fará transgredir as leis de Deus e da Igreja tantas vezes quantas a ocasião se apresentar",
+   "nota": "parêntese"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "au contraire, vous le verrez monter sur l’échafaud avec un courage et une joie incroyable",
+   "traducao": "ao contrário, vê-lo-eis subir ao cadafalso com uma coragem e uma alegria incríveis",
+   "nota": "«cadafalso»"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "O belle religion des chrétiens, que ceux qui te connaissent sont heureux !... Que de grands biens tu nous prépares pour l’autre vie !...",
+   "traducao": "Ó bela religião dos cristãos, como são felizes os que te conhecem!... Quantos grandes bens nos preparas para a outra vida!...",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "une robe trempée dans la poix",
+   "traducao": "uma túnica embebida em piche",
+   "nota": "«piche»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "tantôt il les faisait coudre dans des peaux de bêtes, on les portait ainsi dans les bois pour les faire servir d’appât aux loups",
+   "traducao": "ora os mandava coser em peles de animais, levavam-nos assim para os bosques para os fazer servir de isca aos lobos",
+   "nota": "«isca»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "“ O belle religion, s’écrie saint Augustin, que tu rends heureux celui qui a eu le bonheur de suivre le chemin que tu lui traces ! ”",
+   "traducao": "“Ó bela religião, exclama Santo Agostinho, como tornas feliz aquele que teve a felicidade de seguir o caminho que lhe traças!”",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "personne ne doute de cela, s’il s’en trouvait quelqu’un pour avoir quelque doute là-dessus, ce ne pourrait être qu’un impudique ou un ivrogne",
+   "traducao": "ninguém duvida disso, se houvesse alguém com alguma dúvida a esse respeito, só poderia ser um impudico ou um beberrão",
+   "nota": "«se houvesse»"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "Eh bien ! dites-moi : n’est-ce pas qu’une simple compagnie vous fait rougir, au point que vous n’osez dire ni votre benedicite ni vos grâces devant le monde.",
+   "traducao": "Pois bem, dizei-me: não é verdade que uma simples companhia vos faz corar, a ponto de não ousardes dizer nem o vosso benedicite nem as vossas graças diante dos outros.",
+   "nota": "ponto"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "– Mon ami, examinez bien la chose de près. Que feriez-vous donc de moins si vous croyiez tout le contraire de ce que la religion vous enseigne ?",
+   "traducao": "– Meu amigo, examina bem a coisa de perto. Que farias, pois, de menos se cresses o contrário de tudo o que a religião te ensina?",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "et puisque, la religion seule fait notre bonheur sur la terre",
+   "traducao": "e já que só a religião faz a nossa felicidade na terra",
+   "nota": "«sozinha» [«traducao» acertada por R-v77-17]"
+  },
+  {
+   "bloco": "nota 2 1883",
+   "frances": "Le Vénérable passe sans transition de la religion de Jésus-Christ à son Église, et attribue à la religion les marques de la véritable Église de Jésus-Christ.",
+   "traducao": "O Venerável passa sem transição da religião de Jesus Cristo à sua Igreja, e atribui à religião as marcas da verdadeira Igreja de Jesus Cristo.",
+   "nota": "nota"
+  },
+  {
+   "bloco": "nota 5 1883",
+   "frances": "Trait raconté dans les mêmes termes au Sermon sur le Martyre des Machabées, p. 44.",
+   "traducao": "Traço contado nos mesmos termos no Sermão sobre o Martírio dos Macabeus, p. 44.",
+   "nota": "«Traço»"
+  },
+  {
+   "bloco": "nota 6 1883",
+   "frances": "Trait déjà cité, p. 46.",
+   "traducao": "Traço já citado, p. 46.",
+   "nota": "«p. 46»"
+  }
+ ],
+ "avisos_examinados": {
+  "paragrafo 14: razao": {
+   "aviso": "palavras 122 no francês, 100 na tradução (razão 0.82)",
+   "exame": "O parágrafo 14 tem 122 palavras no francês e 100 na tradução (razão 0,82). A diferença vem da contração do português: «Quel est celui de tous ceux qui m’écoutent qui en doutait ?» → «Quem de todos os que me escutam duvidava disso?», e «ce ne pourrait être qu’un impudique» → «só poderia ser um impudico». Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  },
+  "paragrafo 15: frases": {
+   "aviso": "frases 16 no francês, 14 na tradução",
+   "exame": "Contei as frases dos dois lados: o francês tem 16 e a tradução 14. A diferença vem de «Eh bien ! dites-moi : n’est-ce pas…», que fica «Pois bem, dizei-me: não é verdade…», e de «Vous faites-vous le moindre scrupule…» seguido de «En faites-vous moins…», que a ferramenta junta. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  },
+  "paragrafo 7: frases": {
+   "aviso": "frases 29 no francês, 27 na tradução",
+   "exame": "Contei as frases dos dois lados: o francês tem 29 e a tradução 27. A diferença vem de «Eh bien ! M.F., que pensez-vous…» e de «Eh bien ! qui donc a créé…», que em português ficam «Pois bem, …» ligados à frase seguinte. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  }
+ },
+ "medidas": [
+  {
+   "bloco": "paragrafo 1",
+   "palavras": [
+    133,
+    125
+   ],
+   "razao": 0.94,
+   "frases": [
+    9,
+    9
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 2",
+   "palavras": [
+    279,
+    239
+   ],
+   "razao": 0.86,
+   "frases": [
+    11,
+    11
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 3",
+   "palavras": [
+    253,
+    244
+   ],
+   "razao": 0.96,
+   "frases": [
+    8,
+    8
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 4",
+   "palavras": [
+    268,
+    251
+   ],
+   "razao": 0.94,
+   "frases": [
+    12,
+    12
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 5",
+   "palavras": [
+    341,
+    317
+   ],
+   "razao": 0.93,
+   "frases": [
+    23,
+    23
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 6",
+   "palavras": [
+    143,
+    129
+   ],
+   "razao": 0.9,
+   "frases": [
+    10,
+    9
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 7",
+   "palavras": [
+    401,
+    380
+   ],
+   "razao": 0.95,
+   "frases": [
+    29,
+    27
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 8",
+   "palavras": [
+    202,
+    177
+   ],
+   "razao": 0.88,
+   "frases": [
+    10,
+    9
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 9",
+   "palavras": [
+    220,
+    197
+   ],
+   "razao": 0.9,
+   "frases": [
+    8,
+    8
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 10",
+   "palavras": [
+    294,
+    290
+   ],
+   "razao": 0.99,
+   "frases": [
+    8,
+    8
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 11",
+   "palavras": [
+    116,
+    115
+   ],
+   "razao": 0.99,
+   "frases": [
+    7,
+    7
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 12",
+   "palavras": [
+    304,
+    277
+   ],
+   "razao": 0.91,
+   "frases": [
+    12,
+    11
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 13",
+   "palavras": [
+    322,
+    304
+   ],
+   "razao": 0.94,
+   "frases": [
+    10,
+    10
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 14",
+   "palavras": [
+    122,
+    100
+   ],
+   "razao": 0.82,
+   "frases": [
+    4,
+    4
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 15",
+   "palavras": [
+    411,
+    371
+   ],
+   "razao": 0.9,
+   "frases": [
+    16,
+    14
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 16",
+   "palavras": [
+    163,
+    147
+   ],
+   "razao": 0.9,
+   "frases": [
+    9,
+    9
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 17",
+   "palavras": [
+    174,
+    163
+   ],
+   "razao": 0.94,
+   "frases": [
+    7,
+    7
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  }
+ ]
+}

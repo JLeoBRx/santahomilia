@@ -1,0 +1,489 @@
+{
+ "_leia": "Conferência da tradução de um sermão (Etapa 2): a segunda leitura com o francês, as mudanças que ela fez, as dúvidas de tradução e o exame de cada aviso da verificação automática (traducao.py). Os hashes amarram o registro aos dois textos: se um mudar, a conferência tem de ser refeita.",
+ "sermao": "v25",
+ "tarefa": "2-09",
+ "data": "2026-12-21",
+ "original": "frances/v25.txt",
+ "traducao": "portugues/v25.txt",
+ "sha256_original": "bc3e0bce7015536d0ed3fef49a22b802d70b06fc2329e87465df7e24acfd8f54",
+ "sha256_traducao": "ed59a9b81608a9118d09846a7d79ebdede1fd477fd435160f49ac94d309c96fe",
+ "como": "Tradução e segunda leitura do projeto (inteligência artificial), parágrafo a parágrafo, ao lado do francês; verificação automática com traducao.py. Não substitui revisão humana independente.",
+ "paragrafos_conferidos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19
+ ],
+ "notas_conferidas": [],
+ "mudancas_na_segunda_leitura": [
+  {
+   "bloco": "paragrafo 7",
+   "antes": "Mas, pensais vós, não posso",
+   "depois": "Mas, pensais, não posso",
+   "motivo": "Na segunda leitura: o inciso «Mais, pensez-vous» foi vertido «Mas, pensais,», sem o pronome, em v11 e v16; uniformizado."
+  }
+ ],
+ "duvidas_de_traducao": [
+  {
+   "bloco": "cabecalho",
+   "frances": "TROISIÈME DIMANCHE APRÈS PÂQUES / Sur les Afflictions",
+   "traducao": "TERCEIRO DOMINGO DEPOIS DA PÁSCOA / Sobre as Aflições",
+   "nota": "A maiúscula de «Afflictions» fica, como a edição dá."
+  },
+  {
+   "bloco": "epigrafe",
+   "frances": "Amen, amen dico vobis : quia plorabitis et flebitis vos ; mundus autem gaudebit. / En vérité, en vérité je vous le dis : vous pleurerez et vous gémirez, et le monde se réjouira. / (S. Jean, XVI, 20.)",
+   "traducao": "Amen, amen dico vobis : quia plorabitis et flebitis vos ; mundus autem gaudebit. / Em verdade, em verdade vos digo: chorareis e gemereis, e o mundo se alegrará. / (Jo 16,20)",
+   "nota": "O latim fica como a edição dá, com os espaços antes de «:» e «;», como em v22. A referência confere com o texto (Jo 16,20)."
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Le partage des bons chrétiens … “ Malheur à vous, leur dit Jésus-Christ, à vous qui ne pensez … (Il faut) ou souffrir",
+   "traducao": "O quinhão dos bons cristãos … “Ai de vós, lhes diz Jesus Cristo, de vós que só pensais … (É preciso) ou sofrer",
+   "nota": "«partage» → «quinhão» (também em §11). O parêntese de 1883 envolve a locução inteira («(É preciso)»), como em v23."
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "Il semblera prendre à (tâche) de s’épuiser à nous faire souffrir. … Le premier est, que nous y trouvons … ce n’est que son petit doigt qui nous touche",
+   "traducao": "Parecerá tomar por (tarefa) esgotar-se em fazer-nos sofrer. … O primeiro é que encontramos neles … é só o seu dedo mínimo que nos toca",
+   "nota": "«prendre à tâche» → «tomar por tarefa», com o parêntese na palavra correspondente. Sai a vírgula antes do «que» integrante."
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "Si je me tourne vers un autre, je vois la tristesse peinte sur son front : si je lui en demande la raison, elle me répondra qu’elle est accusée",
+   "traducao": "Se me volto para um outro, vejo a tristeza pintada na sua fronte: se lhe pergunto a razão disso, ela me responderá que é acusada",
+   "nota": "O masculino «un autre» seguido de «elle» é da edição e fica."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Un pauvre, … ou à perdre leur vie languissante sur un poteau ; portera sa pensée … Un malade, bien loin de penser … le moindre des péchés ; il jettera les yeux … Lorsqu’étant accablés de maladies et (de perte) … cuisantes ? … Cet enfant qui vous a tant fait verser de larmes, est-il ressuscité ?",
+   "traducao": "Um pobre, … ou a perder a sua vida languescente num patíbulo, levará o seu pensamento … Um doente, bem longe de pensar … o menor dos pecados, lançará os olhos … Quando, acabrunhados de doenças e (de perda), … pungentes? … Esse filho que vos fez derramar tantas lágrimas ressuscitou?",
+   "nota": "Os três pontos e vírgulas entre a oração reduzida e a principal passam a vírgula. «poteau» (de execução) → «patíbulo». Sai a vírgula antes de «est-il ressuscité», que no português não tem o pronome de retomada."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "ce qui vous fait vous trouver si malheureux, c’est que … en êtes-vous plus avancé ? … Depuis tant d’années que vous ne cessez de crier après ce mari … en est-il devenu plus raisonnable ? Non, ma sœur, non.",
+   "traducao": "o que vos faz achar-vos tão infelizes é que … estais mais adiantados? … Há tantos anos que não cessais de gritar contra esse marido … tornou-se ele mais razoável? Não, minha irmã, não.",
+   "nota": "O singular dito ao auditório («malheureux», «avancé») vai para o plural, como em v10, v22, v23 e v24. A pergunta sobre o marido fica em «vós»: «ma sœur» só aparece na resposta, que fecha a série de perguntas. Sai a vírgula antes de «c’est que»."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "comme le saint homme Job, qui après avoir perdu des biens immenses et une famille nombreuse, ne s’en prit, ni au feu du ciel … persécuté même par sa femme qui, au lieu de le consoler … Taisez-vous, lui dit le saint homme",
+   "traducao": "como o santo homem Jó, que, depois de ter perdido bens imensos e uma família numerosa, não culpou nem o fogo do céu … perseguido até pela sua mulher que, em vez de o consolar … Cala-te, lhe disse o santo homem",
+   "nota": "Entra a vírgula que abre o inciso depois de «que»; sai a que separava o verbo do primeiro «ni», como em v22. A relativa «sa femme qui», sem vírgula, fica assim. Jó à mulher: «tu», pelo critério do «vous» dirigido a uma pessoa (v14, v15); a mulher já fala por «tu». A frase que começa por «Lorsque» não tem principal antes da citação: fica como a edição dá."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "Voyez saint Alexis qui demeura … “ Mon Dieu vous êtes juste … Voyez encore sainte Liduvine … Combien, M.F., qui sont en enfer qui seraient maintenant dans le ciel, si … malades. Écoutez saint Augustin : “ Mes enfants, nous dit-il … préparée.",
+   "traducao": "Vede Santo Aleixo, que ficou … “Meu Deus, vós sois justo … Vede ainda Santa Liduína … Quantos, meus irmãos, estão no inferno que estariam agora no céu, se … doentes. Escutai Santo Agostinho: “Meus filhos, nos diz ele … preparada.",
+   "nota": "Entram a vírgula da relativa explicativa depois de nome próprio e a do vocativo «Meu Deus,». «Liduvine» → «Liduína». A exclamação de «Combien … malades» termina em ponto, e as aspas de Santo Agostinho não se fecham no fim do parágrafo: ficam como a edição dá. Sai a vírgula entre o sujeito «les souffrances, les persécutions et autres misères» e o verbo."
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "“ Mon enfant, ne vous étonnez pas de ce que vous voyez … Sainte Elisabeth reine de Hongrie, ayant été chassée … au lieu de penser à les punir, elle courut à l’église … Saint Jean de la Croix, après avoir essuyé toute la cruauté de ses disciples, … ; que répond-il",
+   "traducao": "“Minha filha, não te espantes do que vês … Santa Isabel, rainha da Hungria, tendo sido expulsa … em vez de pensar em puni-los, correu à igreja … São João da Cruz, depois de ter sofrido toda a crueldade dos seus discípulos, …; que responde ele",
+   "nota": "Cristo a Santa Teresa, em «tu», pelo mesmo critério; «Mon enfant», dito a uma mulher, → «Minha filha». Entram as vírgulas do aposto «rainha da Hungria», e sai o «elle» que retomava o sujeito. O anacoluto de São João da Cruz fica. O «leur dit-elle», no plural depois de «on lui demanda», fica («lhes disse ela»)."
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "L’on entend dire à plusieurs (d’entre vous) … – Quel mal vous avez fait, mon ami … mais êtes-vous moins coupable ? … Si après tant de péchés, vous n’avez pas versé une larme … puisque vous ne voulez (pas) la lui faire vous-même.",
+   "traducao": "Ouve-se dizer a muitos (dentre vós) … – Que mal fizeste, meu amigo … mas és menos culpado? … Se, depois de tantos pecados, não derramaste uma lágrima … visto que (não) lha queres fazer tu mesmo.",
+   "nota": "«tu» de «Que mal fizeste, meu amigo» ao fim do parágrafo («coupable», «content», no singular). Nas quatro condicionais entra a vírgula que abre o inciso «depois de…». O parêntese de 1883 vai em «(não)». «que l’on doit se mettre à vos pieds … que vous avez de plus que les autres» → «que os outros se devem pôr aos teus pés … que tens a mais do que eles»."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "Mais, dira un autre … Eh ! vous croyez donc … Vous vous étonnez de cela, mon ami ? … Dites-moi, pourquoi est-ce que les pharisiens … Disons mieux, M.F. … de gros péchés",
+   "traducao": "Mas, dirá outro … Eh! credes então … Espantas-te disso, meu amigo? … Dize-me, por que é que os fariseus … Digamos melhor, meus irmãos … pecados graves",
+   "nota": "A objeção de «un autre» e a resposta a ela, em «vós», como em v20; «tu» de «Espantas-te disso, meu amigo?» até a resposta sobre os fariseus; volta o «vós» com «Disons mieux, M.F.». «gros péchés» → «pecados graves» (tabela)."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "N’est-ce pas parce qu’il faisait mieux que lui ? N’est-ce pas parce qu’il ne put le porter au mal, qu’il lui ôta la vie ?",
+   "traducao": "Não foi porque ele fazia melhor do que ele? Não foi porque não o pôde levar ao mal que lhe tirou a vida?",
+   "nota": "A ambiguidade dos dois «il» fica como na edição. Sai a vírgula do «c’est … que»."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "Pourquoi est-ce que Dieu souffrait les tyrans ? II lui était aussi facile … qu’en auras-tu (de plus), encore une fois ?",
+   "traducao": "Por que é que Deus tolerava os tiranos? Era-lhe tão fácil … que terás (a mais) com isso, mais uma vez?",
+   "nota": "«souffrir» no sentido de «tolerar». «II» lido como «Il». O «tu» do francês fica."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "– Tant mieux, mon ami, c’est bonne marque, vous êtes sûr … Écoutez Notre-Seigneur … Écoutez Jésus-Christ parlant à saint Pierre, martyr",
+   "traducao": "– Tanto melhor, meu amigo, é bom sinal, estás seguro … Escuta Nosso Senhor … Escuta Jesus Cristo falando a São Pedro, mártir",
+   "nota": "«tu» de «Tanto melhor, meu amigo» ao fim («sûr», no singular). As palavras de Cristo aos discípulos, em «vós». «saint Pierre, martyr» fica como a edição dá (São Pedro Mártir)."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "mais, la première petite raillerie, le premier petit mépris, ou bien la moindre plaisanterie qu’un impie … vous fera, vous rougissez … N’est-ce pas, mon ami, parce que l’on vous a dit … ; vous avez abandonné Dieu",
+   "traducao": "mas, a primeira pequena zombaria, o primeiro pequeno desprezo, ou então o menor gracejo que um ímpio … vos fizer, corais … Não é, meu amigo, porque te disseram …; abandonaste a Deus",
+   "nota": "Os dois anacolutos ficam como a edição dá. «tu» de «Ah! ingrato» (já no francês) ao fim; antes, «vós»."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "plutôt que de trahir leur foi … pour la punir de ce qu’elle avait murmuré contre (son) frère … guérissez, s’il vous plaît, ma sœur",
+   "traducao": "antes do que trair a sua fé … para a punir porque tinha murmurado contra (seu) irmão … curai, se vos apraz, a minha irmã",
+   "nota": "Fica a vírgula antes do segundo termo da comparação. «de ce que» causal → «porque». «s’il vous plaît» numa oração → «se vos apraz», como em v10, v14 e v15."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "considérant d’un côté, la charité de son évêque … que la patience et la charité de Martin, lui avaient valu",
+   "traducao": "considerando, de um lado, a caridade do seu bispo … que a paciência e a caridade de Martinho lhe tinham valido",
+   "nota": "Entra a vírgula que abre o inciso; sai a que separava o sujeito do verbo. «qu’il ne fit» por «fît» não muda a tradução."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "Nous lisons dans la vie de saint Athanase, qu’une dame … la dame toute triste, va trouver l’évêque … “ Monseigneur, vous ne m’avez pas bien servie … donnez-m’en (une) autre. ” … plus (celle-ci) la servait … (malgré tant de) peines",
+   "traducao": "Lemos na vida de Santo Atanásio que uma dama … a dama, toda triste, vai ter com o bispo … “Senhor Bispo, o senhor não me serviu bem … dê-me (uma) outra.” … mais (esta) a servia … (apesar de tantas) penas",
+   "nota": "Sai a vírgula antes do «que» integrante; entra a que abre o inciso «toda triste». «Monseigneur» → «Senhor Bispo», com «o senhor», como em v16 (em português, «Monsenhor» é outro título)."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "qu’il n’y a rien de si malheureux dans les croix, qu’un homme sans religion. … Il se souhaite la mort, il la (lui) souhaite.",
+   "traducao": "que não há nada tão infeliz nas cruzes, como um homem sem religião. … Deseja a morte a si mesmo, deseja-a (a ela).",
+   "nota": "Fica a vírgula antes do segundo termo da comparação. O «(lui)» é a pessoa acusada na frase anterior («essa pessoa»): «(a ela)»."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "sans se tourner du côté de Dieu, qui seul peut le consoler et le soulager … O mon Dieu, (dit-elle), que mes souffrances",
+   "traducao": "sem se voltar para o lado de Deus, que é o único que pode consolá-lo e aliviá-lo … Ó meu Deus, (diz ela), como os meus sofrimentos",
+   "nota": "«qui seul peut» → «que é o único que pode», para não se ler «que só pode». O parêntese de 1883 vai no inciso «(diz ela)»."
+  }
+ ],
+ "avisos_examinados": {
+  "paragrafo 10: frases": {
+   "aviso": "frases 9 no francês, 7 na tradução",
+   "exame": "«Hélas ! que nous sommes aveugles» e «Eh bien ! Seigneur» → «Ai, como somos cegos» e «Pois bem, Senhor», juntados à frase seguinte. Nenhuma frase omitida."
+  },
+  "paragrafo 4: frases": {
+   "aviso": "frases 19 no francês, 17 na tradução",
+   "exame": "«Eh bien ! M.F.» e «Hélas ! M.F.» → «Pois bem, meus irmãos» e «Ai, meus irmãos», juntados à frase seguinte. Nenhuma frase omitida."
+  },
+  "paragrafo 8: frases": {
+   "aviso": "frases 16 no francês, 14 na tradução",
+   "exame": "Dois «Hélas !» («leur dit-elle», «mes amis») → «Ai,», juntados à frase seguinte. Nenhuma frase omitida."
+  }
+ },
+ "medidas": [
+  {
+   "bloco": "paragrafo 1",
+   "palavras": [
+    303,
+    304
+   ],
+   "razao": 1.0,
+   "frases": [
+    12,
+    11
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 2",
+   "palavras": [
+    328,
+    312
+   ],
+   "razao": 0.95,
+   "frases": [
+    13,
+    13
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 3",
+   "palavras": [
+    236,
+    226
+   ],
+   "razao": 0.96,
+   "frases": [
+    7,
+    7
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 4",
+   "palavras": [
+    393,
+    376
+   ],
+   "razao": 0.96,
+   "frases": [
+    19,
+    17
+   ],
+   "mf_irmaos": [
+    7,
+    7
+   ]
+  },
+  {
+   "bloco": "paragrafo 5",
+   "palavras": [
+    109,
+    103
+   ],
+   "razao": 0.94,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 6",
+   "palavras": [
+    194,
+    182
+   ],
+   "razao": 0.94,
+   "frases": [
+    7,
+    6
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 7",
+   "palavras": [
+    482,
+    455
+   ],
+   "razao": 0.94,
+   "frases": [
+    22,
+    21
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 8",
+   "palavras": [
+    339,
+    317
+   ],
+   "razao": 0.94,
+   "frases": [
+    16,
+    14
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 9",
+   "palavras": [
+    335,
+    312
+   ],
+   "razao": 0.93,
+   "frases": [
+    14,
+    13
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 10",
+   "palavras": [
+    116,
+    110
+   ],
+   "razao": 0.95,
+   "frases": [
+    9,
+    7
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 11",
+   "palavras": [
+    458,
+    427
+   ],
+   "razao": 0.93,
+   "frases": [
+    22,
+    22
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 12",
+   "palavras": [
+    255,
+    234
+   ],
+   "razao": 0.92,
+   "frases": [
+    14,
+    13
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 13",
+   "palavras": [
+    139,
+    132
+   ],
+   "razao": 0.95,
+   "frases": [
+    8,
+    8
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 14",
+   "palavras": [
+    146,
+    133
+   ],
+   "razao": 0.91,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 15",
+   "palavras": [
+    220,
+    207
+   ],
+   "razao": 0.94,
+   "frases": [
+    9,
+    9
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 16",
+   "palavras": [
+    420,
+    387
+   ],
+   "razao": 0.92,
+   "frases": [
+    18,
+    18
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 17",
+   "palavras": [
+    304,
+    301
+   ],
+   "razao": 0.99,
+   "frases": [
+    16,
+    15
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 18",
+   "palavras": [
+    227,
+    214
+   ],
+   "razao": 0.94,
+   "frases": [
+    12,
+    11
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 19",
+   "palavras": [
+    154,
+    154
+   ],
+   "razao": 1.0,
+   "frases": [
+    7,
+    7
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  }
+ ]
+}

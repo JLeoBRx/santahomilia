@@ -1,0 +1,572 @@
+{
+ "_leia": "Conferência da tradução de um sermão (Etapa 2): a segunda leitura com o francês, as mudanças que ela fez, as dúvidas de tradução e o exame de cada aviso da verificação automática (traducao.py). Os hashes amarram o registro aos dois textos: se um mudar, a conferência tem de ser refeita.",
+ "sermao": "v15",
+ "tarefa": "2-06",
+ "data": "2026-12-21",
+ "original": "frances/v15.txt",
+ "traducao": "portugues/v15.txt",
+ "sha256_original": "cb6a66bd67623ed008e48ef770415c7dc0a2ffe3f7665e28226039107b353d59",
+ "sha256_traducao": "d99414dca6d4d8fea678aa085f08ce52cbc23dd4bfb4ebcb3882805f594a2ae3",
+ "como": "Tradução e segunda leitura do projeto (inteligência artificial), parágrafo a parágrafo, ao lado do francês; verificação automática com traducao.py. Não substitui revisão humana independente.",
+ "paragrafos_conferidos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "notas_conferidas": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17
+ ],
+ "mudancas_na_segunda_leitura": [
+  {
+   "bloco": "paragrafo 6",
+   "antes": "Estamos nos sofrimentos?",
+   "depois": "Estamos em sofrimentos?",
+   "motivo": "«Sommes-nous dans les souffrances ?»: «em sofrimentos» é a forma natural em português; a primeira redação calcava o artigo francês."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "será condenada da mesma maneira:",
+   "depois": "será condenada mesmo assim:",
+   "motivo": "«qu’elle sera tout de même damnée»: «tout de même» é «mesmo assim», não «da mesma maneira»."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "chamando-o infame, desgraçado;",
+   "depois": "chamando-o de infame, de desgraçado;",
+   "motivo": "«en l’appelant infâme, malheureux»: a regência brasileira de «chamar» com predicativo («chamar de»)."
+  }
+ ],
+ "duvidas_de_traducao": [
+  {
+   "bloco": "epigrafe",
+   "frances": "Jésus fut conduit dans le désert par le Saint-Esprit pour y être tenté par le démon. (S.Matth., IV, 1)",
+   "traducao": "Jesus foi conduzido ao deserto pelo Espírito Santo para ali ser tentado pelo demônio. (Mt 4,1)",
+   "nota": "O latim fica como está; a tradução segue a francesa."
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "qu’il (y soit) conduit par le Saint-Esprit",
+   "traducao": "que (para lá seja) conduzido pelo Espírito Santo",
+   "nota": "Parênteses de 1883 em volta das palavras portuguesas correspondentes; o mesmo em «(o tornou)», «de dar (a) volta» (§3), «(pratiqueis)» (§4), «(o) despreza», «(nós)», «(vezes)», «(o) desejamos» (§6), «(de não)», «(o seu próximo)» (§8), «(nos)» (§9), «(compreender)» (§12), «(adormeceu-nos)» (§13), «(para os cristãos)» (§14), «(vencer)», «(faze)», «(continua)» (§15) e nos seis de §16."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Mon ami, le voici, écoutez-le bien et vous verrez, vous comprendrez. Toutes les fois que le démon vous tente",
+   "traducao": "Meu amigo, ei-lo, escuta-o bem e verás, compreenderás. Todas as vezes que o demônio vos tenta",
+   "nota": "A frase com «mon ami» vai para «tu» (TRADUCAO.md, v07); a explicação que segue é para todos e volta a «vós», como a pergunta («me direz-vous»). O mesmo em §11 («Meu amigo, ei-lo, escuta-o bem»). Em §14, o «Tant pis, mon ami» e as frases que o seguem falam ao velho pecador («dire que vous n’êtes pas tenté», no singular): «tu»; a citação de São Gregório volta a «vós»."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "que vous ne fassiez jamais gras les jours défendus",
+   "traducao": "que nunca comais carne nos dias proibidos",
+   "nota": "«faire gras»: comer carne nos dias de abstinência."
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "Saint Augustin nous dit : que nous devons autant remercier le bon Dieu",
+   "traducao": "Santo Agostinho diz-nos: que devemos agradecer ao bom Deus tanto",
+   "nota": "Os dois-pontos antes de «que» são da edição e ficam."
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "un petit mal de tête, une piqûre d’épingle le fait plaindre aussi gros qu’il est",
+   "traducao": "uma pequena dor de cabeça, uma picada de alfinete fá-lo queixar-se com todas as forças",
+   "nota": "«se plaindre aussi gros qu’il est»: queixar-se tão alto quanto ele é grande, isto é, exageradamente; «com todas as forças» dá o sentido."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "à ce musicien, à ce teneur de bal, à ce cabaretier dans une battue",
+   "traducao": "a esse músico, a esse dono de baile, a esse taberneiro numa caçada",
+   "nota": "«teneur de bal»: quem mantém o baile; «battue»: caçada de batedores. «crapule» → «devassidão»."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "“ Vous n’y comprenez rien, ces religieux sont si humbles … et par ce moyen nous les aurons. Un peu plus loin",
+   "traducao": "“Não entendeis nada disso, esses religiosos são tão humildes … e por esse meio os teremos. Um pouco mais longe",
+   "nota": "O demônio fala aos outros demônios: «vós». As aspas não se fecham, como no francês. «Ce saint», mais adiante, é o jovem a quem o anjo apareceu."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "“ Mon cher ami, je viens vous faire part de mon affliction … Aidez-moi, mon cher ami, du secours de vos prières",
+   "traducao": "“Meu caro amigo, venho comunicar-te a minha aflição … Ajuda-me, meu caro amigo, com o socorro das tuas orações",
+   "nota": "Carta de São Jerônimo a um só amigo: «tu». A nota 11 dá a carta 22, a Eustóquio; o sermão diz «um dos seus amigos», e a tradução não emenda."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "dans cette vaste solitude que les ardeurs du soleil rendent insupportables … la douleur et l’amertume dont mon âme est remplie me fait verser",
+   "traducao": "nesta vasta solidão que os ardores do sol tornam insuportável … a dor e a amargura de que a minha alma está cheia fazem-me derramar",
+   "nota": "Duas concordâncias do francês que o português não segue: «insupportables» no plural, que se refere à solidão; «me fait» no singular, com dois sujeitos."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "mon esprit brûle encore d’un feu impur mon corps, déjà mort avant moi-même",
+   "traducao": "o meu espírito queima ainda com um fogo impuro o meu corpo, já morto antes de mim mesmo",
+   "nota": "«brûle» é transitivo aqui (o espírito queima o corpo): «queima … o meu corpo». «pour le tenir au bon Dieu» → «para o manter no bom Deus», à letra."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "“ Voilà, nous dit-il, la manière dont le démon se comporte … les laisse bien tranquilles, convaincus qu’ils ne peuvent pas sortir.",
+   "traducao": "“Eis, diz-nos ele, a maneira como o demônio se porta … os deixa bem tranquilos, convencidos de que não podem sair.",
+   "nota": "«convaincus» no plural: os prisioneiros, como no francês."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "si vous demandez à cette colonne de cabaret … Demandez à cette fille de vanité, quels sont ses combats ? Elle vous répondra en riant, qu’elle n’en a point",
+   "traducao": "se perguntardes a esse pilar de taberna … Perguntai a essa moça vaidosa quais são os seus combates? Responder-vos-á, rindo, que não os tem",
+   "nota": "«colonne de cabaret»: o frequentador que não sai da taberna; «fille de vanité» → «moça vaidosa». Sai a vírgula entre o verbo e a interrogativa indireta; «rindo» ganha a vírgula que abre o inciso."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "le plus grand de tous les malheurs (pour les chrétiens), c’est de n’être pas tenté … parce que, dire que vous n’êtes pas tenté, c’est comme si",
+   "traducao": "a maior de todas as desgraças (para os cristãos) é não ser tentado … porque dizer que não és tentado é como se",
+   "nota": "Saem as vírgulas das frases deslocadas com «c’est», como em v13. O mesmo em «la plus grande tentation, c’est de ne point avoir» → «a maior tentação é não ter»."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "“ Mon ami, voulez-vous que je demande au bon Dieu … ” “ Non, mon père, lui répondit le solitaire",
+   "traducao": "“Meu amigo, queres que eu peça ao bom Deus …” “Não, meu pai, respondeu-lhe o solitário",
+   "nota": "O superior fala ao monge: «tu». «mon père» do monge ao superior → «meu pai», como em v14; o jovem ao santo sacerdote → «meu padre» (v10). O sacerdote responde em «tu», com os parênteses «(faze)» e «(continua)». Santo Antônio a Deus: «tende piedade»."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "Saint Pierre, nous dit : “ Veillez sans cesse",
+   "traducao": "São Pedro diz-nos: “Vigiai sem cessar",
+   "nota": "Sai a vírgula entre o sujeito e o verbo."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "“ Ah ! Macaire, que tu me fais souffrir … que je n’ai pas moi-même. Le saint lui demanda",
+   "traducao": "“Ah! Macário, quanto me fazes sofrer … que eu mesmo não tenho. O santo perguntou-lhe",
+   "nota": "O «tu» do demônio é do francês. As aspas não se fecham, como no francês."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "Ce pauvre jeune (homme) s’en alla",
+   "traducao": "Esse pobre (jovem) foi-se embora",
+   "nota": "O parêntese de 1883 supre o substantivo «homme»; em português o substantivo é «jovem», que fica entre parênteses. Os outros de §16: «(tenho)», «(esse jovem)», «(procurar)», a frase «(o bom Deus deu-lhe a conhecer…)» e «(é)»."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "“ Ah ! mon ami, vous ne voyez donc pas … ” … “ Retournez, mon ami, lui dit le saint … Savez-vous, mon père, pourquoi",
+   "traducao": "“Ah! meu amigo, não vês então …” … “Volta, meu amigo, disse-lhe o santo … Sabes, meu pai, por que",
+   "nota": "O abade Apolo fala ao jovem e ao velho solitário em «tu» («mon ami»); o «mon père» que dá ao velho, no meio da repreensão, é o tratamento do monge mais velho e não muda o pronome. O jovem e Apolo falam a Deus em «vós». A pergunta «Savez-vous … pourquoi …» não tem ponto de interrogação no francês e fica sem ele."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "il vit le démon en forme d’un petit nègre hideux",
+   "traducao": "viu o demônio em forma de um pequeno negro horrendo",
+   "nota": "Imagem tirada das fontes antigas (Cassiano), traduzida à letra, sem atenuação."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "II se disait à lui-même … Seigneur, mon Dieu, vous connaissez nos faiblesses délivrez, s’il vous plaît",
+   "traducao": "Dizia a si mesmo … Senhor, meu Deus, conheceis as nossas fraquezas livrai, se vos apraz",
+   "nota": "«II» (dois i maiúsculos) por «Il» no francês: traduzido pelo sentido. A falta de pontuação antes de «délivrez» fica. «s’il vous plaît» numa oração a Deus → «se vos apraz», como em v10 e v14."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "A peine eût-il achevé sa prière qu’il vit le démon",
+   "traducao": "Mal tinha acabado a sua oração, viu o demônio",
+   "nota": "«À peine … que» → «Mal …», sem o «que», como em v10 e v13."
+  },
+  {
+   "bloco": "paragrafo 20",
+   "frances": "mais seulement, aidés de la grâce du bon Dieu, nous ne tomberons pas … c’est le bonheur .....",
+   "traducao": "mas somente, ajudados pela graça do bom Deus, não cairemos … é a felicidade .....",
+   "nota": "A construção solta («ne jamais croire … ; mais seulement … nous ne tomberons pas») fica como está. O sermão acaba truncado, com os pontos da edição."
+  },
+  {
+   "bloco": "nota 5 1893",
+   "frances": "Luc. vi, 26.",
+   "traducao": "Lc 6,26.",
+   "nota": "A referência fica como a edição a dá; a frase do espírito impuro que volta com outros sete está em Lc 11,26 (e Mt 12,45)."
+  },
+  {
+   "bloco": "nota 6 1883",
+   "frances": "“ Le bon Dieu veut que vous passiez saintement le saint jour de Dimanche à prier … ” A tous les offices",
+   "traducao": "“O bom Deus quer que passeis santamente o santo dia de Domingo a rezar …” A todos os ofícios",
+   "nota": "As notas 6 e 7 (de 1883) repetem a frase do sermão e seguem a tradução de §4, com a maiúscula de «Dimanche» que a nota tem."
+  },
+  {
+   "bloco": "nota 9 1893",
+   "frances": "On trouve dans la Vie des Pères des déserts une histoire semblable",
+   "traducao": "Encontra-se na Vie des Pères des déserts uma história semelhante",
+   "nota": "O título do livro fica em francês."
+  },
+  {
+   "bloco": "nota 10 1893",
+   "frances": "Voie les Confessions du saint docteur.",
+   "traducao": "Ver as Confissões do santo doutor.",
+   "nota": "«Voie» por «Voir» no francês. As «Confessions» de Santo Agostinho têm título português corrente («Confissões»), que a frase pede; a nota 11 («Epist. 22a ad Eustochium») fica em latim."
+  }
+ ],
+ "avisos_examinados": {
+  "nota 9 1893: francês": {
+   "aviso": "palavras francesas na tradução: des",
+   "exame": "«des» pertence ao título do livro citado («Vie des Pères des déserts»), que não se traduz."
+  },
+  "paragrafo 7: razao": {
+   "aviso": "palavras 33 no francês, 28 na tradução (razão 0.85)",
+   "exame": "Razão 0,85 num parágrafo de 33 palavras: «en pensant que toutes les fois qu’étant tenté, il aura recours à Dieu» → «pensando que todas as vezes que, sendo tentado, recorrer a Deus». Nada falta."
+  },
+  "paragrafo 8: frases": {
+   "aviso": "frases 20 no francês, 17 na tradução",
+   "exame": "Três «Hélas !» → «Ai,» juntados à frase seguinte («Hélas ! le bon Dieu», «; hélas ! un petit mal de tête», «Hélas ! M.F.»). Nenhuma frase omitida."
+  }
+ },
+ "medidas": [
+  {
+   "bloco": "paragrafo 1",
+   "palavras": [
+    161,
+    155
+   ],
+   "razao": 0.96,
+   "frases": [
+    7,
+    6
+   ],
+   "mf_irmaos": [
+    4,
+    4
+   ]
+  },
+  {
+   "bloco": "paragrafo 2",
+   "palavras": [
+    84,
+    75
+   ],
+   "razao": 0.89,
+   "frases": [
+    3,
+    2
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 3",
+   "palavras": [
+    317,
+    284
+   ],
+   "razao": 0.9,
+   "frases": [
+    13,
+    13
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 4",
+   "palavras": [
+    302,
+    277
+   ],
+   "razao": 0.92,
+   "frases": [
+    11,
+    11
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 5",
+   "palavras": [
+    82,
+    70
+   ],
+   "razao": 0.85,
+   "frases": [
+    2,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 6",
+   "palavras": [
+    211,
+    199
+   ],
+   "razao": 0.94,
+   "frases": [
+    15,
+    14
+   ],
+   "mf_irmaos": [
+    4,
+    4
+   ]
+  },
+  {
+   "bloco": "paragrafo 7",
+   "palavras": [
+    33,
+    28
+   ],
+   "razao": 0.85,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 8",
+   "palavras": [
+    547,
+    502
+   ],
+   "razao": 0.92,
+   "frases": [
+    20,
+    17
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 9",
+   "palavras": [
+    88,
+    76
+   ],
+   "razao": 0.86,
+   "frases": [
+    2,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 10",
+   "palavras": [
+    276,
+    259
+   ],
+   "razao": 0.94,
+   "frases": [
+    7,
+    7
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 11",
+   "palavras": [
+    380,
+    356
+   ],
+   "razao": 0.94,
+   "frases": [
+    13,
+    13
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 12",
+   "palavras": [
+    945,
+    886
+   ],
+   "razao": 0.94,
+   "frases": [
+    32,
+    32
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 13",
+   "palavras": [
+    190,
+    176
+   ],
+   "razao": 0.93,
+   "frases": [
+    9,
+    8
+   ],
+   "mf_irmaos": [
+    4,
+    4
+   ]
+  },
+  {
+   "bloco": "paragrafo 14",
+   "palavras": [
+    243,
+    223
+   ],
+   "razao": 0.92,
+   "frases": [
+    7,
+    7
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 15",
+   "palavras": [
+    739,
+    694
+   ],
+   "razao": 0.94,
+   "frases": [
+    28,
+    27
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 16",
+   "palavras": [
+    1252,
+    1154
+   ],
+   "razao": 0.92,
+   "frases": [
+    37,
+    37
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 17",
+   "palavras": [
+    97,
+    90
+   ],
+   "razao": 0.93,
+   "frases": [
+    3,
+    3
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 18",
+   "palavras": [
+    320,
+    294
+   ],
+   "razao": 0.92,
+   "frases": [
+    7,
+    7
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 19",
+   "palavras": [
+    214,
+    194
+   ],
+   "razao": 0.91,
+   "frases": [
+    8,
+    8
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 20",
+   "palavras": [
+    211,
+    184
+   ],
+   "razao": 0.87,
+   "frases": [
+    7,
+    6
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  }
+ ]
+}

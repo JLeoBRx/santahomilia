@@ -1,0 +1,309 @@
+{
+ "mudancas": [
+  {
+   "bloco": "paragrafo 2",
+   "antes": "Se me perguntais por que",
+   "depois": "Se me perguntardes por que",
+   "motivo": "segunda leitura: «Si vous me demandez» pede o futuro do subjuntivo"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "Mas se me perguntais qual foi",
+   "depois": "Mas se me perguntardes qual foi",
+   "motivo": "segunda leitura: «si vous me demandez» pede o futuro do subjuntivo"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "antes": "assuntos temporais",
+   "depois": "negócios temporais",
+   "motivo": "segunda leitura: precedente «negócios temporais» (v05, v08, v12)"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "poderíamos apegar-nos à vida, que está cheia de tantas misérias?",
+   "depois": "poderíamos apegar-nos à vida que está cheia de tantas misérias?",
+   "motivo": "R-v02-01 (revisor): «la vie qui est remplie…»: a relativa sem vírgula no francês fica sem vírgula (6.4)."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "não está mais adiantado do que ele, que acaba de entrar",
+   "depois": "não está mais adiantado do que ele que acaba de entrar",
+   "motivo": "R-v02-02 (revisor): «que lui qui ne fait que d’entrer»: a relativa sem vírgula no francês fica sem vírgula (6.4)."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "Ah! Céu! que desgraça!",
+   "depois": "Ah! Céus! que desgraça!",
+   "motivo": "R-v02-03 (revisor): G-05: «Ciel !», exclamação: em português, «Céus!». Não há outro «Ciel !» nos sermões fechados."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "Os bons grãos, que são os justos, o Pai eterno os porá no seu celeiro, que é o céu; os maus grãos e a palha, que são os pecadores, serão atados em feixes e os lançarão no fogo, que é o inferno;",
+   "depois": "Os bons grãos que são os justos, o Pai eterno os porá no seu celeiro que é o céu; os maus grãos e a palha que são os pecadores serão atados em feixes e os lançarão no fogo que é o inferno;",
+   "motivo": "R-v02-04 (revisor): As quatro relativas não têm vírgula no francês e ficam sem ela (6.4); a vírgula de 1883 entre o sujeito («la paille qui sont les pécheurs») e o verbo («seront liés») sai (6.4)."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "E por quê? vos disseram.",
+   "depois": "E por quê? disseram-vos.",
+   "motivo": "R-v02-05 (revisor): «vous a-t-on dit»: o inciso começa pelo verbo, com o pronome depois, como «diz-nos ele», «disse-me»; o pronome átono não abre a oração."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "Que teríeis de chorar em vão durante toda a eternidade",
+   "depois": "Que em vão choraríeis durante toda a eternidade",
+   "motivo": "R-v02-06 (revisor): «vous auriez beau pleurer»: choraríeis em vão; «teríeis de chorar» punha uma obrigação que o francês não tem."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "Eu tinha razão em vos dizer que",
+   "depois": "Bem tinha eu razão em vos dizer que",
+   "motivo": "R-v02-07 (revisor): «N’avais je pas raison de vous dire… .»: a pergunta negativa que a edição fecha com ponto afirma, com «bem» (R-L3-03)."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "Quando viestes aqui na vossa infância, disseram-vos que,",
+   "depois": "Quando viestes aqui na vossa infância, disseram-vos bem que,",
+   "motivo": "R-v02-08 (revisor): «ne vous a-t-on pas dit qu’… .»: a pergunta negativa que a edição fecha com ponto afirma, com «bem» (R-L3-03)."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "na casa daquele que ousara ultrajar",
+   "depois": "na casa Daquele que ousara ultrajar",
+   "motivo": "R-v02-09 (revisor): «la maison de Celui qu’il avait osé outrager»: a maiúscula de 1883 para Deus fica, como «Aquele» no v01 §8."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "Davi pecou bem, e o Senhor bem o perdoou.",
+   "depois": "Davi bem pecou, e o Senhor bem o perdoou.",
+   "motivo": "R-v02-10 (revisor): «David a bien péché, et le Seigneur l’a bien pardonné»: o «bien» reforça o verbo, «de fato pecou»; «pecou bem» dizia que pecou com habilidade."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "para ver se o bom Deus quererá perdoar-me",
+   "depois": "para ver se o bom Deus se dignará perdoar-me",
+   "motivo": "R-v02-11 (revisor): «si le bon Dieu voudra bien me pardonner»: «vouloir bien» é «dignar-se» (decalques, lição 3 do ciclo 4)."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "Assim passavam a vida, que não era senão um martírio contínuo.",
+   "depois": "Assim passavam a vida que não era senão um martírio contínuo.",
+   "motivo": "R-v02-12 (revisor): «leur vie qui n’était qu’un martyre continuel»: a relativa sem vírgula no francês fica sem vírgula (6.4)."
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "que será, então, da nossa sorte, de nós que, sendo tão pecadores, e nenhuma penitência?",
+   "depois": "qual será, então, a sorte de nós que, sendo tão pecadores, e nenhuma penitência?",
+   "motivo": "R-v02-13 (revisor): «que sera donc notre sort à nous qui…»: qual será a nossa sorte; «que será da nossa sorte» perguntava o que vai acontecer à sorte."
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "Façamos, diziam, como os ninivitas.",
+   "depois": "Façamos, dizem entre si, como os ninivitas.",
+   "motivo": "R-v02-14 (revisor): G-19: «Faisons, se disent-ils»: o presente da edição fica (lição 7 do ciclo 8, tempo e modo do francês), e o «se» recíproco não se perde, como em «ils se disaient les uns aux autres» logo antes."
+  },
+  {
+   "bloco": "paragrafo 25",
+   "antes": "Pois bem, miseráveis, prestai-me contas de tudo o que a minha misericórdia fez por vós!",
+   "depois": "Pois bem, miserável, presta-me contas de tudo o que a minha misericórdia fez por ti!",
+   "motivo": "R-v02-15 (revisor): G-22: «Eh bien ! misérable, rendez-moi compte»: o vocativo singular marca o singular (lição 2 do ciclo 5); Cristo fala a um só pecador, em «tu» (6.2), como no v01 §18 e §21."
+  },
+  {
+   "bloco": "paragrafo 25",
+   "antes": "as graças que a bondade de Deus quer ainda conceder-nos hoje",
+   "depois": "as graças que a bondade de Deus se digna ainda conceder-nos hoje",
+   "motivo": "R-v02-16 (revisor): «que la bonté de Dieu veut bien encore nous accorder»: «vouloir bien» é «dignar-se» (decalques, lição 3 do ciclo 4)."
+  },
+  {
+   "bloco": "paragrafo 25",
+   "antes": "Eis: Ah! diremos",
+   "depois": "Ei-la: Ah! diremos",
+   "motivo": "R-v02-17 (revisor): «Le voici :» (o «langage»): «Ei-la:», a forma da casa já fixada nas lições («Le/La/Les voici» → «Ei-lo/Ei-la/Ei-los»)."
+  },
+  {
+   "bloco": "paragrafo 28",
+   "antes": "Dizei-me, miseráveis, que há tantos anos tendes pecados escondidos nas vossas confissões, que sois culpados de tantos sacrilégios quantas comunhões fizestes; ai, se nisso cresseis um pouquinho, morreríeis de horror de vós mesmos, pensando a todo momento que estais expostos a ir prestar contas",
+   "depois": "Dize-me, miserável, que há tantos anos tens pecados escondidos nas tuas confissões, que és culpado de tantos sacrilégios quantas comunhões fizeste; ai, se nisso cresses um pouquinho, bem morrerias de horror de ti mesmo, pensando a todo momento que estás exposto a ir prestar contas",
+   "motivo": "R-v02-18 (revisor): G-27: o vocativo singular «misérable» e o predicado «coupable» marcam o singular (lição 2 do ciclo 5): «tu» até o fim da frase, com «exposé»; o «vós» volta com «Oui, M.F.». «ne mourriez-vous pas… .»: a negativa que a edição fecha com ponto afirma, com «bem» (R-L3-03)."
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "epigrafe",
+   "frances": "Souvenez-vous de vos fins dernières, et vous ne pécherez jamais.",
+   "traducao": "Lembrai-vos dos vossos novíssimos, e jamais pecareis.",
+   "nota": "«fins dernières» → «novíssimos», como v08 e v26; alternativa «últimos fins»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "qui est celui qui pourrait s’attacher",
+   "traducao": "quem é aquele que poderia apegar-se",
+   "nota": "«qui est celui qui» e «quel est celui qui» ficam os dois «quem é aquele que»; alternativa: «qual é aquele que»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "si je disais mieux",
+   "traducao": "para dizer melhor",
+   "nota": "alternativa: «se eu dissesse melhor»; precedente «para dizer melhor» (v05, v28)"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "si nous pensions bien à tout cela, en faudrait-il davantage",
+   "traducao": "se pensássemos bem em tudo isto, seria preciso mais alguma coisa",
+   "nota": "alternativa: «precisaríamos de mais?»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "II voit combien",
+   "traducao": "Vê quanto",
+   "nota": "«II» da edição lido «Il»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Ah ! Ciel !",
+   "traducao": "Ah! Céus!",
+   "nota": "sem precedente; alternativa: «Ah! Meu Deus!» [«traducao» acertada por R-v02-03]"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "mes parterres et mes beaux jardins",
+   "traducao": "os meus canteiros e os meus belos jardins",
+   "nota": "«parterres» → «canteiros», sem precedente; alternativa: «os meus jardins de flores»"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "mais il faudrait donc nous le montrer",
+   "traducao": "mas então seria preciso mostrar-no-lo",
+   "nota": "«mostrar-no-lo» (ênclise do infinitivo com «nos» + «o»); alternativa: «mostrá-lo a nós»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "vous voyant venir à l’église, il m’a commandé de vous fermer la porte",
+   "traducao": "vendo-te vir à igreja, mandou-me fechar-te a porta",
+   "nota": "Santo Ambrósio ao imperador (uma só pessoa em relato): «tu», pela R-L3-01; alternativa «o senhor»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "il arrache ses habits royaux en prend de pauvres et de déchirés",
+   "traducao": "arranca as suas vestes reais e toma outras pobres e rasgadas",
+   "nota": "falta um «et» na edição; lido «et en prend»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "Mais si vous me demandez quelle fut la cause de tant de larmes",
+   "traducao": "Mas se me perguntardes qual foi a causa de tantas lágrimas",
+   "nota": "«si vous me demandez» → futuro do subjuntivo; alternativa: «se me perguntais»"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "Qui est celui qui s’attacherait si fort à la vie en pensant que peut-être demain il n’y sera plus.",
+   "traducao": "Quem é aquele que se apegaria tanto à vida pensando que talvez amanhã já não esteja nela.",
+   "nota": "pergunta fechada com ponto, mantida como a edição; alternativa: «?»"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "ne mettrait pas tous ses soins à mériter les biens que le bon Dieu prépare à ceux qui l’ont aimé.",
+   "traducao": "não poria todos os seus cuidados em merecer os bens que o bom Deus prepara aos que o amaram.",
+   "nota": "a negativa faz parte da pergunta («quem não poria»), com o ponto da edição; alternativa: «?»"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "Pensez-vous, mes amis, que Dieu aura encore pitié",
+   "traducao": "Pensais, meus amigos, que Deus ainda terá piedade",
+   "nota": "«mes amis» (plural): «vós»; alternativa: «tu» não cabe"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "tête couverte de cendre et de poussière",
+   "traducao": "cabeça coberta de cinza e de poeira",
+   "nota": "«cendre» (singular) → «cinza», como o francês"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "frances": "le séjour de pleurs et de larmes",
+   "traducao": "a morada de prantos e de lágrimas",
+   "nota": "«séjour» → «morada», sem precedente; alternativa: «a mansão»"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "frances": "couvert de cendre, étant couchés",
+   "traducao": "cobertos de cinza, deitados",
+   "nota": "«couvert» (singular) lido «couverts»"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "frances": "Eh bien ! mon père, me dit-il, avez-vous vu les travaux",
+   "traducao": "Pois bem, meu pai, disse-me, viste os trabalhos",
+   "nota": "o superior a uma só pessoa em relato, «tu»; alternativa: «vistes»"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "frances": "leur mettre les fers au cou et aux mains et des entraves aux pieds",
+   "traducao": "lhes pusesse ferros no pescoço e nas mãos e grilhões nos pés",
+   "nota": "«entraves» → «grilhões», sem precedente; alternativa: «peias»"
+  },
+  {
+   "bloco": "paragrafo 24",
+   "frances": "nous soyons encore si tièdes, si lâches et si languissants",
+   "traducao": "estejamos ainda tão mornos, tão frouxos e tão languescentes",
+   "nota": "«tièdes» → «mornos» (v56); alternativa: «tíbios»"
+  },
+  {
+   "bloco": "paragrafo 24",
+   "frances": "le bon Dieu ne nous a-t-il pas poursuivi par des remords de conscience, des bonnes pensées",
+   "traducao": "o bom Deus não nos perseguiu com remorsos de consciência, com bons pensamentos",
+   "nota": "«des bonnes pensées» → «bons pensamentos»; alternativa: «boas inspirações»"
+  },
+  {
+   "bloco": "paragrafo 25",
+   "frances": "Eh bien ! misérable, rendez-moi compte de tout ce que ma miséricorde a fait pour vous !",
+   "traducao": "Pois bem, miserável, presta-me contas de tudo o que a minha misericórdia fez por ti!",
+   "nota": "singular da edição levado ao plural do auditório; alternativa: «tu» [«traducao» acertada por R-v02-15]"
+  },
+  {
+   "bloco": "paragrafo 25",
+   "frances": "aux affaires du temps, aux amusements et à des riens",
+   "traducao": "nos negócios do tempo, nos divertimentos e em ninharias",
+   "nota": "«affaires du temps» → «negócios do tempo» (sem precedente exato; «negócios temporais», v05); alternativa «negócios temporais»"
+  },
+  {
+   "bloco": "paragrafo 25",
+   "frances": "Ô temps perdu ! ô éternité oubliée ! ô quelle méprise !",
+   "traducao": "Ó tempo perdido! ó eternidade esquecida! ó que engano!",
+   "nota": "«méprise» → «engano»; alternativa: «equívoco»"
+  },
+  {
+   "bloco": "paragrafo 27",
+   "frances": "quand nous seront interrogés pour rendre compte de notre vie",
+   "traducao": "quando formos interrogados para prestar contas da nossa vida",
+   "nota": "«seront» lido «serons»"
+  },
+  {
+   "bloco": "paragrafo 28",
+   "frances": "Dites-moi, misérable, qui depuis tant d’années avez des péchés cachés",
+   "traducao": "Dize-me, miserável, que há tantos anos tens pecados escondidos",
+   "nota": "singular da edição levado ao plural; alternativa: «tu» (mas o verbo é «avez») [«traducao» acertada por R-v02-18]"
+  },
+  {
+   "bloco": "paragrafo 28",
+   "frances": "Ce que je vous souhaite...",
+   "traducao": "O que vos desejo...",
+   "nota": "o sermão acaba cortado, como a edição"
+  },
+  {
+   "bloco": "nota 1 1893",
+   "frances": "L’Échelle sainte, cinquième degré.",
+   "traducao": "L’Échelle sainte, quinto degrau.",
+   "nota": "título da obra em francês como a edição; «degré» → «degrau»; alternativa: «A Escada Santa»"
+  }
+ ],
+ "exames": {
+  "paragrafo 10: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 31 e o português 29. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 14: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 19 e o português 16. A diferença de 3 vem de: «Hélas !» (2), «Eh bien !» (1) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 16: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 12 e o português 8. A diferença de 4 vem de «Hélas !» (3), que viram «Ai,» juntado à frase seguinte, e de «M. F.» (1), escrito com espaço na edição, cujo ponto a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 19: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 9 e o português 7. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 20: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 41 e o português 37. A diferença de 4 vem de: «Hélas !» (3), «Eh bien !» (1) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 23: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 8 e o português 6. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 25: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 30 e o português 26. A diferença de 4 vem de: «Hélas !» (2), «Eh bien !» (2) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+ }
+}

@@ -1,0 +1,246 @@
+{
+ "mudancas": [
+  {
+   "bloco": "paragrafo 1",
+   "antes": "nem a vós como meu pai, pois vos desprezei tão horrivelmente; mas serei feliz demais se quiserdes pôr-me no número dos vossos servos.",
+   "depois": "nem a ti como meu pai, pois te desprezei tão horrivelmente; mas serei feliz demais se te dignares pôr-me no número dos teus servos.",
+   "motivo": "R-v81-01 (revisor): G-01: na fala do filho pródigo ao pai, dentro do sermão, o «vous» a uma só pessoa é «tu» (R-v33-01, o mesmo pródigo; v32, «que fazes? Pequei contra o céu e diante de ti»); a epígrafe, versículo citado, fica em «vós» como a linha francesa (v39). «si vous voulez bien» é «dignar-se»."
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "Mas olhemos essa humilhação com os olhos da fé: é uma coisa muito penosa trocar",
+   "depois": "Mas olhemos essa humilhação com os olhos da fé: não é uma coisa muito penosa trocar",
+   "motivo": "R-v81-02 (revisor): «est-ce une chose bien pénible que de changer… !»: a pergunta positiva que a edição fecha com «!» nega (R-v55-19); sem a pergunta e sem o «não», o português afirmava que a troca é penosa."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "ponde, por favor, uma guarda",
+   "depois": "ponde, se vos apraz, uma guarda",
+   "motivo": "R-v81-03 (revisor): «s’il vous plaît» dito a Deus → «se vos apraz» (R-v50-05; 6.2). O «por favor» do §6, dito ao confessor, fica."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "e eu receio descobrir as chagas",
+   "depois": "e eu recearia descobrir as chagas",
+   "motivo": "R-v81-04 (revisor): «et moi je craindrais»: o condicional do francês faz a pergunta indignada; o presente afirma um receio que o penitente tem."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "Se não vos sentis a coragem de declarar",
+   "depois": "Se não vos sentis com coragem de declarar",
+   "motivo": "R-v81-05 (revisor): «si vous ne vous sentez pas le courage»: em português «sentir-se com coragem»; «sentir-se a coragem» é decalque."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "que não é preciso dar a conhecer os pecados dos outros sem necessidade",
+   "depois": "que não se devem dar a conhecer os pecados dos outros sem necessidade",
+   "motivo": "R-v81-06 (revisor): «qu’il ne faut pas faire connaître»: proibição, não falta de necessidade (R-v42-10); a frase seguinte («às vezes é necessário») só se entende assim."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "falou mal diante de vários, cometeu um mais grave pecado do que aquele",
+   "depois": "falou mal diante de vários, cometeu um pecado maior do que aquele",
+   "motivo": "R-v81-07 (revisor): G-09: «un plus grand péché» → «um pecado maior», na ordem do português («um pecado maior» já está nos sermões fechados, como no v33 e no v34); «mais grave pecado» antes do nome soa forçado."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "cometeu um mais grave pecado do que se não tivesse",
+   "depois": "cometeu um pecado maior do que se não tivesse",
+   "motivo": "R-v81-08 (revisor): G-09: «un plus grand péché», como no anterior."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "num domingo é um mais grave pecado do que num dia de trabalho",
+   "depois": "num domingo é um pecado mais grave do que num dia de trabalho",
+   "motivo": "R-v81-09 (revisor): G-09: «un plus gros péché» → «um pecado mais grave», com o adjetivo depois do nome. A ferramenta de fórmulas avisa, porque só reconhece «pecado grave» e «grave pecado»; o aviso fica registrado."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "“Não muitas, sempre às vezes.”",
+   "depois": "“Não muitas, em todo caso algumas vezes.”",
+   "motivo": "R-v81-10 (revisor): «Pas souvent, toujours quelquefois»: o «toujours» popular é «em todo caso»; «sempre às vezes» diz coisa contraditória."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "Qual é a preparação de certos?",
+   "depois": "Qual é a preparação de alguns?",
+   "motivo": "R-v81-11 (revisor): «de certains», pronome: em português «alguns»; «certos» sem nome fica truncado."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "não deveríamos relegá-los ao fundo",
+   "depois": "não deveríamos relegá-las ao fundo",
+   "motivo": "R-v81-12 (revisor): «les reléguer»: são as moças que se vestem para dar lugar aos maus pensamentos (a frase anterior); o masculino as trocava pelos pensamentos."
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "Espero que um dia vos falarei delas.",
+   "depois": "Espero falar-vos delas um dia.",
+   "motivo": "R-v81-13 (revisor): «J’espère qu’un jour je vous en parlerai»: com o mesmo sujeito, o português usa o infinitivo; «espero que… falarei» fica entre o desejo e a certeza."
+  },
+  {
+   "bloco": "nota 10 1893",
+   "antes": "no 3º sermão para o décimo primeiro domingo depois de Pentecostes, t.II.",
+   "depois": "no 3º sermão para o 11º domingo depois de Pentecostes, t. II.",
+   "motivo": "R-v81-14 (revisor): G-21: o ordinal romano «XIe» das notas passa a algarismo, como «Xe» → «10º» e «xviie» → «17º» nas notas já fechadas; «t. II.» com o espaço da edição."
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "epigrafe",
+   "frances": "Je me lèverai, et j’irai me jeter aux pieds de mon père en lui disant : Mon père, j’ai péché contre le ciel et contre vous.",
+   "traducao": "Levantar-me-ei, e irei lançar-me aos pés do meu pai, dizendo-lhe: Meu pai, pequei contra o céu e contra vós.",
+   "nota": "«vós»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "je n’ose plus regarder le ciel, ni vous comme mon père, puisque je vous ai si affreusement méprisé ; mais trop heureux si vous voulez bien me ranger au nombre de vos serviteurs.",
+   "traducao": "já não ouso olhar o céu, nem a ti como meu pai, pois te desprezei tão horrivelmente; mas serei feliz demais se te dignares pôr-me no número dos teus servos.",
+   "nota": "«vós» [«traducao» acertada por R-v81-01]"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "Mais de quoi vais-je donc vous parier ?",
+   "traducao": "Mas de que vou eu falar-vos?",
+   "nota": "«parier»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "Ah ! pauvre âme, consolez-vous ; il me semble que je vous entends vous écrier comme l’aveugle de Jéricho",
+   "traducao": "Ah! pobre alma, consola-te; parece-me que te ouço exclamar como o cego de Jericó",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "4° entière, 3° sincère",
+   "traducao": "4º inteira, 5º sincera",
+   "nota": "«5º»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "– Mais pourquoi, me direz-vous, est-ce que Jésus-Christ nous assujettit à une accusation si humiliante, qui coûte tant à notre amour-propre ? Mon ami, je vous répondrai que c’est précisément pour nous humilier que Jésus-Christ nous y a condamnés.",
+   "traducao": "– Mas por que, dir-me-eis, Jesus Cristo nos sujeita a uma acusação tão humilhante, que custa tanto ao nosso amor-próprio? Meu amigo, responder-te-ei que é precisamente para nos humilhar que Jesus Cristo nos condenou a ela.",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "Mais vous ne faites pas attention que l’orgueil est la source de tous les péchés",
+   "traducao": "Mas tu não prestas atenção a que o orgulho é a fonte de todos os pecados",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Voici ce que vous devez absolument savoir écoutez-moi bien.",
+   "traducao": "Eis o que deveis absolutamente saber, escutai-me bem.",
+   "nota": "vírgula"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Dites-moi, M.F., est-ce-là une confession humble. Vous voyez clairement que non.",
+   "traducao": "Dizei-me, meus irmãos, é essa uma confissão humilde. Vedes claramente que não.",
+   "nota": "ponto"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "il faudrait encore dire “ Mon père, si vous ne m’aviez pas interrogé sur ce péché, je ne vous l’aurais pas dit. ”",
+   "traducao": "seria preciso ainda dizer: “Meu padre, se o senhor não me tivesse interrogado sobre esse pecado, eu não lho teria dito.”",
+   "nota": "«o senhor»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "“ Mon père, j’ai un péché que je n’ose pas vous dire, aidez-moi, s’il vous plaît. ”",
+   "traducao": "“Meu padre, tenho um pecado que não ouso dizer-lhe, ajude-me, por favor.”",
+   "nota": "«o senhor»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Pourrais-je bien rester dans un état de damnation pendant le reste de ma vie !",
+   "traducao": "Poderia eu ficar num estado de condenação durante o resto da minha vida!",
+   "nota": "«!»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "S’enivrer, aller à la danse, au bal, au cabaret un dimanche, est un plus gros péché qu’un jour d’œuvre",
+   "traducao": "Embriagar-se, ir à dança, ao baile, à taberna num domingo é um pecado mais grave do que num dia de trabalho",
+   "nota": "«grave pecado» [«traducao» acertada por R-v81-09]"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "vous y avez tombé par semaine, par mois, ou par ,jour",
+   "traducao": "caístes nele por semana, por mês ou por dia",
+   "nota": "«,jour»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "il est ainsi compris avec ceux que vous avez accusés. C’est pour cela que",
+   "traducao": "ele está assim compreendido com os que acusastes. É por isso que",
+   "nota": "aspa"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "Quant aux péchés véniels, où l’on tombe si souvent, l’on n’est pas obligé de s’en confesser",
+   "traducao": "Quanto aos pecados veniais, em que tantas vezes caímos, não estamos obrigados a confessá-los",
+   "nota": "«se»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "ne perdez pas de temps peut-être que le moment où vous vous promettez de revenir sur vos pas, vous ne serez plus au monde, vous brûlerez dans les enfers",
+   "traducao": "não percais tempo; talvez, no momento em que prometeis voltar sobre os vossos passos, já não estejais no mundo; ardereis nos infernos",
+   "nota": "pontuação"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "Il. – Voyons maintenant un mot en combien de manières on pèche contre ces dispositions ?",
+   "traducao": "II. – Vejamos agora, em poucas palavras, de quantas maneiras se peca contra essas disposições?",
+   "nota": "«Il.»"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "Mais, mon ami, tout bien examiné, vous auriez mieux fait cent fois de ne pas vous confesser. Vous savez très bien que tous les péchés que vous avez ainsi confessés ne sont pas pardonnés, sans parler de ceux que vous avez voulu cacher.",
+   "traducao": "Mas, meu amigo, tudo bem examinado, terias feito cem vezes melhor em não te confessar. Sabes muito bem que todos os pecados que assim confessaste não estão perdoados, sem falar dos que quiseste esconder.",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "Vous n’étiez pas assez coupables ? et vous avez voulu ajouter à tous vos énormes péchés un affreux sacrilège !",
+   "traducao": "Não éreis bastante culpados? e quisestes acrescentar a todos os vossos enormes pecados um horrível sacrilégio!",
+   "nota": "«vós»"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "frances": "N’est-ce pas, mon ami, que vous espérez de réparer le mal que vous avez fait ? – Oui, me direz-vous. – Hélas ! mon ami, tremblez que ce temps ne vous soit pas donné",
+   "traducao": "Não é verdade, meu amigo, que esperas reparar o mal que fizeste? – Sim, dir-me-ás. – Ai, meu amigo, treme que esse tempo não te seja dado",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "frances": "Rappelez-vous l’exemple d’Ananie et de sa femme qui tombèrent morts aux pieds de saint Pierre pour lui avoir menti.",
+   "traducao": "Lembrai-vos do exemplo de Ananias e da sua mulher, que caíram mortos aos pés de São Pedro por lhe terem mentido.",
+   "nota": "«Ananias»"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "Ce que je vous souhaite.",
+   "traducao": "É o que vos desejo.",
+   "nota": "frase solta"
+  },
+  {
+   "bloco": "nota 3 1893",
+   "frances": "Joan. XX, 22,23.",
+   "traducao": "Jo 20,22,23.",
+   "nota": "«22,23»"
+  },
+  {
+   "bloco": "nota 10 1893",
+   "frances": "Ce trait a été raconté au long dans le 3ème sermon pour le XIe dimanche après la Pentecôte, t. II.",
+   "traducao": "Esse traço foi contado por extenso no 3º sermão para o 11º domingo depois de Pentecostes, t. II.",
+   "nota": "«t.II» [«traducao» acertada por R-v81-14]"
+  }
+ ],
+ "exames": {
+  "paragrafo 3: frases": "Contei as frases dos dois lados: o francês tem 23 e a tradução 21. A diferença vem dos dois «Hélas ! M.F.,» do parágrafo («Hélas ! M.F., c’est que les uns ont perdu la foi…» e «Hélas ! M.F., vous le savez aussi bien que moi»), que em português ficam «Ai, meus irmãos, …» ligados à frase seguinte. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 12: frases": "Contei as frases dos dois lados: o francês tem 17 e a tradução 15. A diferença vem dos dois «Hélas !» do parágrafo («Hélas ! M.F., combien de ceux…» e «Hélas ! que de damnés !»), que em português ficam «Ai, …» ligados à frase seguinte. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 20: frases": "Contei as frases dos dois lados: o francês tem 10 e a tradução 8. A diferença vem dos dois «Hélas !» do parágrafo («Hélas ! je ne vous dis rien…» e «Hélas ! mon ami, tremblez…»), que em português ficam «Ai, …» ligados à frase seguinte. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 2: algarismos": "A lista da edição traz «1°, 2°, 3°, 4°, 3°»: o segundo «3°» é erro da edição, lido «5°» pelo sentido (são cinco qualidades: humilde, simples, prudente, inteira, sincera). Na tradução vai «1º… 5º». A diferença de algarismos é só essa."
+ }
+}

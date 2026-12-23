@@ -57,11 +57,14 @@ const LITURGICAS = {
 
 describe('Santo Antônio, Etapa 2: dados e decisões', () => {
   test('índice e antonio/DISTRIBUICAO.md estão em dia com antonio/distribuicao.json', async () => {
-    const { gerarDistribuicao, gerarDistribuicaoAntonio } = await import('../homilias/aplicar_distribuicao.mjs');
+    const { gerarDistribuicao, gerarDistribuicaoAntonio, gerarDistribuicaoVianney } = await import('../homilias/aplicar_distribuicao.mjs');
     const r = await gerarDistribuicao();
     const ra = await gerarDistribuicaoAntonio(r.indice);
+    // o índice tem também as entradas de São João Maria Vianney (Etapa 3, em prévia), geradas depois das de Santo Antônio
+    const rv = await gerarDistribuicaoVianney(ra.indice);
     const msg = 'rode: node ferramentas/homilias/aplicar_distribuicao.mjs';
-    assert.equal(fs.readFileSync(path.join(RAIZ, 'dados/homilias/indice.json'), 'utf8'), JSON.stringify(ra.indice, null, 2), msg);
+    assert.equal(fs.readFileSync(path.join(RAIZ, 'dados/homilias/indice.json'), 'utf8'), JSON.stringify(rv.indice, null, 2), msg);
+    assert.deepEqual(rv.indice.homilias.filter((h) => h.obra === 'antonio-sermones'), ra.indice.homilias.filter((h) => h.obra === 'antonio-sermones'), 'as entradas de Santo Antônio não mudam com as de Vianney');
     assert.equal(fs.readFileSync(path.join(RAIZ, 'dados/homilias/antonio/DISTRIBUICAO.md'), 'utf8'), ra.md, msg);
   });
 
@@ -257,7 +260,8 @@ describe('Santo Antônio, Etapa 2: publicação e dias no calendário (2025–20
     HM.definirPrevia(false);
     assert.ok(HM.homilia('antonio-sd50'));
     assert.equal(HM.publicadas().filter((h) => h.obra === 'antonio-sermones').length, 85);
-    assert.equal(HM.temPrevia(), false, 'nada deve ficar em prévia');
+    // nada de Santo Antônio fica em prévia (os sermões de Vianney estão em prévia desde a sua Etapa 3, por autorização própria)
+    assert.ok(!INDICE.homilias.some((h) => h.estado === 'previa' && h.obra !== 'vianney-sermons'), 'nada deve ficar em prévia');
   });
 
   // Dias esperados, escritos à mão a partir das decisões (independentes de distribuicao.json):
@@ -456,7 +460,7 @@ describe('Santo Antônio: encerramento (decisões finais de 29/11/2026)', () => 
 
   test('o site usa os dois campos novos (catálogo, página do sermão e cartão do dia)', () => {
     const app = fs.readFileSync(path.join(RAIZ, 'js', 'app.js'), 'utf8');
-    assert.equal((app.match(/complementoTitulo\(h\)/g) || []).length, 3, 'complemento no catálogo, na página do sermão e no cartão');
+    assert.equal((app.match(/complementoTitulo\(h\)/g) || []).length, 4, 'complemento no catálogo, na página do sermão (Santo Antônio e Vianney) e no cartão');
     assert.equal((app.match(/h\.rotulo_no_catalogo/g) || []).length, 4, 'rótulo do sd66 no catálogo e na página do sermão');
   });
 });

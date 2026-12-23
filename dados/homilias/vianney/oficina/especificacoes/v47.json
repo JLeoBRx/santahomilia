@@ -1,0 +1,342 @@
+{
+ "mudancas": [
+  {
+   "bloco": "paragrafo 10",
+   "antes": "aniquilaria antes os céus a deixá-la perecer",
+   "depois": "aniquilaria antes os céus do que deixá-la perecer",
+   "motivo": "R-v47-01 (revisor): «plutôt … que de la laisser périr»: com «antes», «do que»; «a» só cabe com «preferir»"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "Perguntais-nos o que somos, eis aqui:",
+   "depois": "Perguntais-nos o que somos, ei-lo:",
+   "motivo": "R-v47-02 (revisor): «le voici» → «ei-lo»"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "ninguém fala mal de outro, e ninguém faz mal.",
+   "depois": "ninguém fala mal de outro, e ninguém faz mal a outro.",
+   "motivo": "R-v47-03 (revisor): «personne ne se dit du mal, et personne ne s’en fait»: o recíproco vale para as duas orações"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "Ouvi-me, eis aqui.",
+   "depois": "Ouvi-me, ei-lo.",
+   "motivo": "R-v47-04 (revisor): «le voici» → «ei-lo»"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "já não se pode ver, suportar-se juntos",
+   "depois": "já não se podem ver, suportar-se juntos",
+   "motivo": "R-v47-05 (revisor): «l’on ne peut plus se voir»: faltava o recíproco («não se podem ver»)"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "não vos afastareis tanto deles como estais de Deus",
+   "depois": "não vos afastareis tanto deles quanto estais afastados de Deus",
+   "motivo": "R-v47-06 (revisor): «aussi loin d’eux que vous l’êtes de Dieu»: o «l’» retoma «éloignés»"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "pois nisso não há nada a mais que os pagãos",
+   "depois": "pois nisso não há nada mais do que nos pagãos",
+   "motivo": "R-v47-07 (revisor): «il n’y a rien de plus que les païens»: a comparação é com o que há nos pagãos"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "– “Mas, direis, como devemos, pois, amar o nosso próximo?” Eis aqui.",
+   "depois": "– “Mas, dir-me-eis, como devemos, pois, amar o nosso próximo?” Ei-lo.",
+   "motivo": "R-v47-08 (revisor): «me direz-vous» → «dir-me-eis»; «Le voici» → «Ei-lo»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "disse-lhe o solitário, me ofendes, asseguro-te",
+   "depois": "disse-lhe o solitário, ofendes-me, asseguro-te",
+   "motivo": "R-v47-09 (revisor): começo de oração: ênclise, como no resto do sermão («asseguro-te», «perdoo-te»)"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "Ide ver, ide, infelizes, não sois senão um hipócrita, não tendes senão uma falsa religião, que, com tudo o que fazeis de bem, vos conduzirá ao inferno.",
+   "depois": "Vai ver, vai, infeliz, não és senão um hipócrita, não tens senão uma falsa religião, que, com tudo o que fazes de bem, te conduzirá ao inferno.",
+   "motivo": "R-v47-10 (revisor): G-04 e 6.2: apóstrofe a um só («malheureux», «un hypocrite»): «tu», do «Allez voir» até o fim da frase"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "Ah! infeliz, dizei antes que não tendes caridade, e que não sois senão um miserável, que só amais os que (entram) nos vossos sentimentos ou nos vossos interesses, que em nada vos contradizem, e que vos lisonjeiam pelas vossas boas obras, que gostam de vos agradecer os vossos benefícios e que vos pagam com reconhecimento. Fareis tudo por esses, não receais sequer privar-vos do vosso necessário para aliviá-los; mas, se vos desprezam ou pagam com ingratidão, já não os amais, já não quereis vê-los, fugis das suas companhias; estais contente de cortar as conversas que tendes com eles.",
+   "depois": "Ah! infeliz, dize antes que não tens caridade, e que não és senão um miserável, que só amas os que (entram) nos teus sentimentos ou nos teus interesses, que em nada te contradizem, e que te lisonjeiam pelas tuas boas obras, que gostam de te agradecer os teus benefícios e que te pagam com reconhecimento. Farás tudo por esses, não receias sequer privar-te do teu necessário para aliviá-los; mas, se te desprezam ou pagam com ingratidão, já não os amas, já não queres vê-los, foges das suas companhias; estás contente de cortar as conversas que tens com eles.",
+   "motivo": "R-v47-11 (revisor): G-04 e 6.2: apóstrofe a um só («malheureux», «un misérable», «content»): «tu» do «Ah! infeliz» até «com eles»"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "“Ainda que desse todo o meu bem aos pobres, ainda que fizesse milagres ressuscitando os mortos, diz ele, se não tenho",
+   "depois": "“Ainda que, nos diz ele, desse todo o meu bem aos pobres, ainda que fizesse milagres ressuscitando os mortos, se não tenho",
+   "motivo": "R-v47-12 (revisor): «Quand, nous dit-il, je donnerais»: o inciso fica onde o francês o põe, com o «nos»"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "julga-as, condena-as, volta-as para o mal",
+   "depois": "julga-as, condena-as, toma-as em má parte",
+   "motivo": "R-v47-13 (revisor): «elle les tourne en mal» → «toma-as em má parte» (R-v42-02)"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "– Mas, direis, há muitas vezes",
+   "depois": "– Mas, dir-me-eis, há muitas vezes",
+   "motivo": "R-v47-14 (revisor): «me direz-vous» → «dir-me-eis»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "Via-se correr pelas estalagens",
+   "depois": "Viam-no correr pelas estalagens",
+   "motivo": "R-v47-15 (revisor): «On le voyait courir»: faltava o pronome"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "– Mas, direis, o seu caráter",
+   "depois": "– Mas, dir-me-eis, o seu caráter",
+   "motivo": "R-v47-16 (revisor): «me direz-vous» → «dir-me-eis»"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "É o ordinário que os piores creiam",
+   "depois": "É comum que os piores creiam",
+   "motivo": "R-v47-17 (revisor): «C’est l’ordinaire que»: «é o ordinário» é decalque"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "não sereis senão um hipócrita e não um bom cristão",
+   "depois": "não sereis senão hipócritas e não bons cristãos",
+   "motivo": "R-v47-18 (revisor): 6.2: volta ao «vós» com «M.F.»; o singular do francês vai para o plural (como «damnés» na frase seguinte)"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "essa virtude só parece nos assegurar o céu",
+   "depois": "só essa virtude parece nos assegurar o céu",
+   "motivo": "R-v47-19 (revisor): «cette vertu seule» → «só essa virtude» (R-v43-19)"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "a sua vida não tinha nada que o tranquilizasse",
+   "depois": "a sua vida não tinha quase nada que o tranquilizasse",
+   "motivo": "R-v47-20 (revisor): «n’avait guère de quoi»: «guère» é «quase nada», não «nada»"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "seríeis condenado. Contudo",
+   "depois": "seríeis condenados. Contudo",
+   "motivo": "R-v47-21 (revisor): 6.2: em «vós», antes do «mon ami», o particípio vai para o plural"
+  },
+  {
+   "bloco": "nota 11 1893",
+   "antes": "Vida dos Padres do deserto, t. IV, p. 23.",
+   "depois": "Vie des Pères du désert, t. IV, p. 23.",
+   "motivo": "R-v47-22 (revisor): 6.8: o título da obra fica em francês; o resto da nota é traduzido, como o subtítulo «– São Macário do Egito» no v26"
+  },
+  {
+   "bloco": "nota 13 1893",
+   "antes": "Vida dos Padres do deserto, t. VIII, p. 244,",
+   "depois": "Vie des Pères du désert, t. VIII, p. 244,",
+   "motivo": "R-v47-23 (revisor): como R-v47-22"
+  },
+  {
+   "bloco": "nota 14 1893",
+   "antes": "Vida dos Padres do Deserto, t. VIII, p. 165.",
+   "depois": "Vie des Pères du Désert, t. VIII, p. 165.",
+   "motivo": "R-v47-24 (revisor): como R-v47-22, com a maiúscula da edição"
+  },
+  {
+   "bloco": "nota 16 1893",
+   "antes": "Vida dos Padres do deserto, t. IV, p. 49.",
+   "depois": "Vie des Pères du désert, t. IV, p. 49.",
+   "motivo": "R-v47-25 (revisor): como R-v47-22"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "amos e amas a isso",
+   "depois": "patrões e patroas a isso",
+   "motivo": "R-v47-26 (revisor): «maîtres et maîtresses» (da casa) → «patrões e patroas», forma da casa desde o v07"
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "cabecalho",
+   "frances": "(Troisième Sermon)",
+   "traducao": "(Terceiro Sermão)",
+   "nota": "linha do cabeçalho traduzida no lugar"
+  },
+  {
+   "bloco": "epigrafe",
+   "frances": "Allez, et faites de même.",
+   "traducao": "Ide, e fazei o mesmo.",
+   "nota": "«vós» como o francês"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "“ Que porte votre loi, qu’y lisez-vous ? ”",
+   "traducao": "“Que diz a tua lei, que lês nela?”",
+   "nota": "Jesus ao doutor em «tu»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Vous aimerez le Seigneur votre Dieu de tout votre cœur, de toute votre âme et de toutes vos forces, et le prochain comme vous-même.",
+   "traducao": "Amarás o Senhor teu Deus de todo o teu coração, de toda a tua alma e com todas as tuas forças, e o próximo como a ti mesmo.",
+   "nota": "o doutor em «tu»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Ensuite, (le docteur) lui demanda qui était son prochain",
+   "traducao": "Em seguida, (o doutor) perguntou-lhe quem era o seu próximo",
+   "nota": "parêntese"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "il n’y a point de vertu qui nous fasse mieux (connaître) si nous sommes les enfants du bon Dieu",
+   "traducao": "não há virtude que nos faça melhor (conhecer) se somos filhos do bom Deus",
+   "nota": "parêntese em verbo"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "comment aimeront-ils à leur procurer leur salut, Puisqu’ils ne pensent pas même à leur propre salut ?",
+   "traducao": "como terão gosto em lhes procurar a salvação, pois que nem pensam na sua própria salvação?",
+   "nota": "«Puisqu’ils» maiúsculo"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "“ Ô corps, s’écriait saint Bernard, que vous êtes honoré de loger une si belle âme ! ”",
+   "traducao": "“Ó corpo, exclamava São Bernardo, como sois honrado de alojar uma tão bela alma!”",
+   "nota": "apóstrofe em «vós»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "que tons les saints ont suivis",
+   "traducao": "que todos os santos seguiram",
+   "nota": "«tons» erro da edição"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "“ Voulez-vous, mon cher frère, demeurer avec moi, je ferai tout ce que je pourrai pour vous nourrir",
+   "traducao": "“Queres, meu caro irmão, ficar comigo, farei tudo o que puder para te alimentar",
+   "nota": "o solitário em «tu»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "“ Ah ! mon fils, je sais ce qui vous amène ici, et pourquoi vous venez me trouver. Gardez-vous bien de suivre la pensée que vous avez de renvoyer ce pauvre",
+   "traducao": "“Ah! meu filho, sei o que te traz aqui, e por que vens ter comigo. Guarda-te bem de seguir o pensamento que tens de mandar embora esse pobre",
+   "nota": "Santo Antônio em «tu»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "plus il est méchant, plus vous devez eu avoir pitié",
+   "traducao": "quanto mais mau é, mais deves ter piedade dele",
+   "nota": "«eu» erro da edição"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "“ Vas, lui dit-il, tu n’es qu’un hypocrite, tu fais semblant d’aller chercher l’aumône pour moi",
+   "traducao": "“Vai, disse-lhe, não passas de um hipócrita, finges ir buscar esmola para mim",
+   "nota": "«Vas» erro da edição"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "ne doutez pas d’un seul instant que vous ne marchiez dans (celui) de la perdition",
+   "traducao": "não duvideis um só instante de que andais (naquele) da perdição",
+   "nota": "parêntese em «naquele»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "Allez voir, allez, malheureux, vous n’êtes qu’un hypocrite, vous n’avez qu’une fausse religion",
+   "traducao": "Vai ver, vai, infeliz, não és senão um hipócrita, não tens senão uma falsa religião",
+   "nota": "«vós» com predicado singular [«traducao» acertada por R-v47-10]"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "Ah ! malheureux, dites plutôt que vous n’avez pas la charité, et que vous n’êtes qu’un misérable, qui n’aimez que ceux qui (entrent)",
+   "traducao": "Ah! infeliz, dize antes que não tens caridade, e que não és senão um miserável, que só amas os que (entram)",
+   "nota": "«vós» com singular [«traducao» acertada por R-v47-11]"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "– Mon ami, comme vous n’avez point de charité, vous croyez qu’ils font mal",
+   "traducao": "– Meu amigo, como não tens caridade, crês que fazem mal",
+   "nota": "«tu» até o fim do parágrafo"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "– Vous ne pouvez pas y tenir, mon ami, vous croyez donc être un saint, et sans défaut ? pauvre aveugle !",
+   "traducao": "– Não podes aguentá-lo, meu amigo, crês então ser um santo, e sem defeito? pobre cego!",
+   "nota": "«tu» até «bon Dieu ?»"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "Non, non, M.F., tant que vous n’aimerez pas ceux qui sont d’une humeur, d’un caractère tout différents du vôtre",
+   "traducao": "Não, não, meus irmãos, enquanto não amardes os que são de um humor, de um caráter todo diferente do vosso",
+   "nota": "volta ao «vós»"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "“ Allez, mon fils, dit-il au solitaire, vous avez tout fait et tout accompli",
+   "traducao": "“Vai, meu filho, disse ao solitário, fizeste tudo e cumpriste tudo",
+   "nota": "«tu» do superior"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "vous êtes un... que si vous veniez à mourir, vous seriez damné",
+   "traducao": "sois um... que, se viésseis a morrer, seríeis condenado",
+   "nota": "frase interrompida"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "mais, prenez bien garde, mon ami, que le bon Dieu ne vous fuie pas aussi",
+   "traducao": "mas, toma bem cuidado, meu amigo, de que o bom Deus não te fuja também",
+   "nota": "«tu» a partir daqui"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "frances": "N’est-ce pas sa charité qui fut cause qu’il fut frappé et traîné par terre jusqu’à être laissé demi-mort.",
+   "traducao": "A sua caridade foi a causa de ser ele golpeado e arrastado por terra até ser deixado meio morto.",
+   "nota": "pergunta negativa fechada com ponto"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "frances": "Oh ! belle vertu ! si nous avions le bonheur de vous posséder, que d’âmes nous mènerions au bon Dieu !....",
+   "traducao": "Oh! bela virtude! se tivéssemos a felicidade de vos possuir, quantas almas conduziríamos ao bom Deus!....",
+   "nota": "quatro pontos"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "comme à ceux qui lui font du (bien) !... celui qui la possède est sûr que le ciel est pour lui !...",
+   "traducao": "como aos que lhe fazem (bem)!... aquele que a possui está certo de que o céu é para ele!...",
+   "nota": "parêntese em «bem»"
+  },
+  {
+   "bloco": "nota 3 1893",
+   "frances": "ROM. XIII, 9-1O.",
+   "traducao": "Rm 13,9-10.",
+   "nota": "«1O» com a letra O"
+  },
+  {
+   "bloco": "nota 2 1893",
+   "frances": "MATTH. XVII, 40.",
+   "traducao": "Mt 17,40.",
+   "nota": "erro da edição"
+  },
+  {
+   "bloco": "nota 10 1893",
+   "frances": "JAC. II, 2-3",
+   "traducao": "Tg 2,2-3",
+   "nota": "sem ponto final"
+  }
+ ],
+ "exames": {
+  "paragrafo 8: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 17 e o português 12. A diferença de 5 vem de: «Hélas !» (5), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 11: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 21 e o português 19. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 12: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 63 e o português 60. A diferença de 3 vem de: «Hélas !» (3), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 13: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 19 e o português 17. A diferença de 2 vem de: «Hélas !» (1), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 19: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 20 e o português 17. A diferença de 3 vem de: «Hélas !» (3), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "nota 1 1893: francês": "A palavra «est» vem do latim («Omnis qui diligit, ex Deo natus est»), que fica letra por letra.",
+  "nota 11 1893: francês": "«des» vem do título «Vie des Pères du désert», que fica em francês porque título de obra não se traduz (seção 6.8; R-v47-22).",
+  "nota 13 1893: francês": "«des» vem do título «Vie des Pères du désert», que fica em francês porque título de obra não se traduz (seção 6.8; R-v47-23).",
+  "nota 14 1893: francês": "«des» vem do título «Vie des Pères du Désert», que fica em francês porque título de obra não se traduz (seção 6.8; R-v47-24).",
+  "nota 16 1893: francês": "«des» vem do título «Vie des Pères du désert», que fica em francês porque título de obra não se traduz (seção 6.8; R-v47-25)."
+ }
+}

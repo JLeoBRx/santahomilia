@@ -1,0 +1,409 @@
+{
+ "_leia": "Conferência da tradução de um sermão (Etapa 2): a segunda leitura com o francês, as mudanças que ela fez, as dúvidas de tradução e o exame de cada aviso da verificação automática (traducao.py). Os hashes amarram o registro aos dois textos: se um mudar, a conferência tem de ser refeita.",
+ "sermao": "v00-prefacio-1893",
+ "tarefa": "2-18",
+ "data": "2026-12-23",
+ "original": "frances/v00-prefacio-1893.txt",
+ "traducao": "portugues/v00-prefacio-1893.txt",
+ "sha256_original": "4579849a3e7546a35b807da6541bf06d08cb7b44a5236aa6ea90889854cafcdb",
+ "sha256_traducao": "94f52e10c79a40fc13c455453e36af984f46792465db16e72d8c59f9986f3070",
+ "como": "Tradução e segunda leitura do projeto (inteligência artificial), parágrafo a parágrafo, ao lado do francês; verificação automática com traducao.py. Não substitui revisão humana independente.",
+ "paragrafos_conferidos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "notas_conferidas": [
+  1,
+  2
+ ],
+ "mudancas_na_segunda_leitura": [
+  {
+   "bloco": "paragrafo 3",
+   "antes": "Quais foram as fontes habituais onde foi buscar?",
+   "depois": "Quais foram as fontes habituais em que hauriu?",
+   "motivo": "R-v00-prefacio-1893-01 (revisor): «où il puisa»: «puiser» é haurir, como no §8 («haurir na fonte»); «onde foi buscar» ficava sem objeto."
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "escritas da mão do Santo",
+   "depois": "escritas pela mão do Santo",
+   "motivo": "R-v00-prefacio-1893-02 (revisor): «écrites de la main du Saint»: em português, «pela mão»."
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "sem encorajamentos vindos do alto",
+   "depois": "sem encorajamentos vindos de cima",
+   "motivo": "R-v00-prefacio-1893-03 (revisor): «venus de haut» (sem «en»): das autoridades da Igreja; «do alto» em português sugere o céu, que seria «d’en haut»."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "mal construídas e, portanto, ininteligíveis",
+   "depois": "mal construídas, e, portanto, ininteligíveis",
+   "motivo": "R-v00-prefacio-1893-04 (revisor): «mal construites, et, partant inintelligibles»: a vírgula antes de «et» fica (6.4)."
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "de um espírito que era ainda pouco cultivado",
+   "depois": "de um espírito, que era ainda pouco cultivado",
+   "motivo": "R-v00-prefacio-1893-05 (revisor): G-15: a vírgula entre o sujeito e o verbo sai (6.4), mas a da relativa explicativa «d’un esprit, qui était peu cultivé encore» fica, como a edição."
+  }
+ ],
+ "duvidas_de_traducao": [
+  {
+   "bloco": "cabecalho",
+   "frances": "PRÉFACE",
+   "traducao": "PREFÁCIO",
+   "nota": "sem precedente; alternativa: «PREFÁCIO DA EDIÇÃO DE 1893»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Sermons du Saint Curé d’Ars",
+   "traducao": "Sermões do Santo Cura d’Ars",
+   "nota": "«Santo Cura d’Ars» (fórmula do ponto 7); alternativa: «Santo Pároco d’Ars»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "les bienveillants suffrages que leur ont accordés d’Éminents Prélats",
+   "traducao": "os benévolos sufrágios que lhes concederam eminentes Prelados",
+   "nota": "«sufrágios» sem precedente; alternativa: «aprovações»; maiúsculas de «Éminents» não mantidas"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Sa Grandeur Monseigneur l’Évêque de Belley",
+   "traducao": "Sua Grandeza o Senhor Bispo de Belley",
+   "nota": "«Sa Grandeur Monseigneur» → «Sua Grandeza o Senhor»; alternativa: «Sua Grandeza Dom»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "la Sacrée Congrégation des Rites",
+   "traducao": "a Sagrada Congregação dos Ritos",
+   "nota": "sem precedente por extenso (v73 abrevia «S. Cong.»)"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "la plupart de ces sermons furent composés",
+   "traducao": "a maior parte destes sermões foram compostos",
+   "nota": "verbo no plural pelo sentido; alternativa: «foi composta»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "feu Monsieur Dubois, curé de Fareins",
+   "traducao": "o falecido padre Dubois, pároco de Fareins",
+   "nota": "ponto 7; «Fareins» sem precedente, fica como a edição"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "la Vie des Saints de Ribadeneyra",
+   "traducao": "a Vida dos Santos de Ribadeneyra",
+   "nota": "«Ribadeneyra» com a grafia da edição; alternativa: «Ribadeneira» (como as notas dos sermões)"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "quelques abrégés des Saints Pères",
+   "traducao": "alguns compêndios dos santos Padres",
+   "nota": "«abrégés» → «compêndios»; alternativa: «resumos»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "Si nous en jugeons par les notes marginales",
+   "traducao": "Se julgamos pelas notas marginais",
+   "nota": "indicativo presente, como o francês; alternativa: «Se julgarmos»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "écrivit longtemps ses prônes du Dimanche",
+   "traducao": "escreveu durante muito tempo as suas prédicas de domingo",
+   "nota": "«prônes» → «prédicas», sem precedente; alternativa: «homilias»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "“ M. Vianney, dit son biographe, le R. P. Monnin, écrivit longtemps",
+   "traducao": "“O padre Vianney, diz o seu biógrafo, o R. P. Monnin, escreveu durante muito tempo",
+   "nota": "«M. Vianney» → «o padre Vianney» (ponto 7), dentro da citação de Monnin"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "sans désemparer[^1]",
+   "traducao": "sem parar[^1]",
+   "nota": "a chamada da nota 1 fica dentro das aspas, como a edição"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "sans les avoir déférés au jugement doctrinal de l’Église",
+   "traducao": "sem os ter remetido ao juízo doutrinal da Igreja",
+   "nota": "«déférés» → «remetido»; alternativa: «deferido»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "Jamais non plus ils n’eussent paru au jour",
+   "traducao": "Tampouco jamais teriam vindo à luz",
+   "nota": "«Jamais non plus» → «Tampouco jamais»; alternativa: «Jamais tampouco»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "on a redressé la construction ou introduit quelques mots indispensables",
+   "traducao": "corrigimos a construção ou introduzimos algumas palavras indispensáveis",
+   "nota": "«on» do editor → 1ª plural; alternativa: passiva sem «se»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Bref, on s’est fait scrupule de ne modifier en rien la pensée de l’auteur.",
+   "traducao": "Em suma, tivemos escrúpulo de não modificar em nada o pensamento do autor.",
+   "nota": "«Bref» → «Em suma»; «tivemos escrúpulo» (1ª plural)"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "le travail long et opiniâtre",
+   "traducao": "o trabalho longo e obstinado",
+   "nota": "«opiniâtre» → «obstinado» (v13, v20); alternativa: «tenaz»"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "que les saints savent puiser à la source intarissable",
+   "traducao": "que os santos sabem haurir na fonte inesgotável",
+   "nota": "«puiser» → «haurir» (v21, v46); alternativa: «tirar»"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "beaucoup de gens, amateurs outrés du merveilleux, lui avaient refusé",
+   "traducao": "muita gente, amadores exagerados do maravilhoso, lhe tinha recusado",
+   "nota": "«beaucoup de gens» → verbo no singular; alternativa: «tinham recusado»"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "mais n’est-ce pas à cause de sa prudence",
+   "traducao": "mas não é por causa da sua prudência",
+   "nota": "pergunta negativa com «?»; alternativa: «mas não será por causa…?»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "La Providence qui avait voulu rétablir le diocèse de Belley, en avait préparé",
+   "traducao": "A Providência que quisera restabelecer a diocese de Belley preparara-lhe",
+   "nota": "a vírgula entre o sujeito e o verbo sai; alternativa: manter a vírgula"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "la parole de l’Écriture “ Les lèvres du prêtre garderont la science du salut",
+   "traducao": "a palavra da Escritura “Os lábios do sacerdote guardarão a ciência da salvação",
+   "nota": "sem dois-pontos antes das aspas, como a edição; a citação sem referência (ponto 7)"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "Saint-Antoine (Isère), le 4 août 1893, 34ème anniversaire",
+   "traducao": "Saint-Antoine (Isère), 4 de agosto de 1893, 34º aniversário",
+   "nota": "lugar como a edição; data na forma portuguesa; alternativa: «Santo Antônio (Isère)»"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "34ème anniversaire de la mort du Saint Serviteur de Dieu",
+   "traducao": "34º aniversário da morte do santo servo de Deus",
+   "nota": "«Saint Serviteur de Dieu» → «santo servo de Deus» (minúsculas); alternativa: «Santo Servo de Deus»"
+  },
+  {
+   "bloco": "nota 1",
+   "frances": "1er procès : Tém.",
+   "traducao": "1º processo: Test.",
+   "nota": "«Tém.» → «Test.», abreviatura portuguesa de «testemunha»; alternativa: «Dep.»"
+  },
+  {
+   "bloco": "nota 1",
+   "frances": "Quamvis magnas difficultates in illâ offenderet in præparandis concionibus, nihil eum fastidiebat ; sed integros dies et noctes insumebat.",
+   "traducao": "Quamvis magnas difficultates in illâ offenderet in præparandis concionibus, nihil eum fastidiebat; sed integros dies et noctes insumebat.",
+   "nota": "o latim letra por letra, sem espaço antes de «;» (a ferramenta aceita o espaço só no latim da epígrafe)"
+  },
+  {
+   "bloco": "nota 2",
+   "frances": "sur les vertus et les écrits du Saint Curé d’Ars",
+   "traducao": "sobre as virtudes e os escritos do Santo Cura d’Ars",
+   "nota": "a vírgula antes de «sur» sai; «Saint Curé d’Ars» → «Santo Cura d’Ars»"
+  }
+ ],
+ "avisos_examinados": {},
+ "medidas": [
+  {
+   "bloco": "paragrafo 1",
+   "palavras": [
+    61,
+    64
+   ],
+   "razao": 1.05,
+   "frases": [
+    2,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 2",
+   "palavras": [
+    45,
+    45
+   ],
+   "razao": 1.0,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 3",
+   "palavras": [
+    68,
+    65
+   ],
+   "razao": 0.96,
+   "frases": [
+    3,
+    3
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 4",
+   "palavras": [
+    63,
+    62
+   ],
+   "razao": 0.98,
+   "frases": [
+    6,
+    5
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 5",
+   "palavras": [
+    115,
+    102
+   ],
+   "razao": 0.89,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 6",
+   "palavras": [
+    104,
+    98
+   ],
+   "razao": 0.94,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 7",
+   "palavras": [
+    47,
+    46
+   ],
+   "razao": 0.98,
+   "frases": [
+    2,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 8",
+   "palavras": [
+    55,
+    52
+   ],
+   "razao": 0.95,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 9",
+   "palavras": [
+    160,
+    150
+   ],
+   "razao": 0.94,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 10",
+   "palavras": [
+    88,
+    78
+   ],
+   "razao": 0.89,
+   "frases": [
+    4,
+    4
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 11",
+   "palavras": [
+    16,
+    16
+   ],
+   "razao": 1.0,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  }
+ ]
+}

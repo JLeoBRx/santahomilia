@@ -44,6 +44,12 @@
    "registro": "revisao-1883/correcao-final-1c3.json",
    "data": "2026-12-19",
    "tarefa": "1C3-08: correção final de v70 («M F.» → «M. F.», leitura de 1883)"
+  },
+  {
+   "id": "2-19",
+   "registro": "revisao-1883/correcao-pos-etapa1.json",
+   "data": "2026-12-23",
+   "tarefa": "2-19: correção de v04, §22 («!OO jours» → «100 jours», leitura de 1883), achada na revisão da tradução"
   }
  ]
 }

@@ -1,0 +1,786 @@
+{
+ "_leia": "Conferência da tradução de um sermão (Etapa 2): a segunda leitura com o francês, as mudanças que ela fez, as dúvidas de tradução e o exame de cada aviso da verificação automática (traducao.py). Os hashes amarram o registro aos dois textos: se um mudar, a conferência tem de ser refeita.",
+ "sermao": "v01",
+ "tarefa": "2-18",
+ "data": "2026-12-23",
+ "original": "frances/v01.txt",
+ "traducao": "portugues/v01.txt",
+ "sha256_original": "5866384e1558d595fe5cb062723c94da64430c95a2984b24c50576ac3f733f8b",
+ "sha256_traducao": "50beac5d681ac5e1b7ce350bc15507baa2e6d9f70ce8cfe5dd8a6399cb7f6c96",
+ "como": "Tradução e segunda leitura do projeto (inteligência artificial), parágrafo a parágrafo, ao lado do francês; verificação automática com traducao.py. Não substitui revisão humana independente.",
+ "paragrafos_conferidos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26
+ ],
+ "notas_conferidas": [
+  1,
+  2,
+  3
+ ],
+ "mudancas_na_segunda_leitura": [
+  {
+   "bloco": "paragrafo 1",
+   "antes": "pelo eclipse do sol e da lua, pela queda das estrelas e por um completo transtorno da natureza",
+   "depois": "pelo eclipse do sol, da lua, pela queda das estrelas, e por um completo transtorno da natureza",
+   "motivo": "R-v01-01 (revisor): «par l’éclipse du soleil, de la lune, par la chute des étoiles, et par…»: o «e» entre «sol» e «lua» não está no francês, e a vírgula antes de «et» fica (6.4)."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "cai sobre ele e o esmaga",
+   "depois": "cai sobre ele, e o esmaga",
+   "motivo": "R-v01-02 (revisor): «lui tombe dessus, et l’écrase»: a vírgula antes de «et» fica (6.4)."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "As árvores e as casas serão arrastadas no caos do mar[^1]",
+   "depois": "As árvores e as casas serão arrastadas nos caos do mar[^1]",
+   "motivo": "R-v01-03 (revisor): G-09: «dans les chaos de la mer»: «caos» é invariável e o plural fica no artigo, como no §8 («nos seus caos»); a nota 1 cita a expressão sem artigo («Caos do mar») e não muda."
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "num arroubamento contínuo",
+   "depois": "num arrebatamento contínuo",
+   "motivo": "R-v01-04 (revisor): G-13: «ravissement» → «arrebatamento», como nos sermões fechados (v26, v29, v65)."
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "Ah! vós vereis ali Aquele que, tantas vezes, veio repousar no vosso coração.",
+   "depois": "Ah! tu verás ali Aquele que, tantas vezes, veio repousar no teu coração.",
+   "motivo": "R-v01-05 (revisor): G-12: «votre cœur», um só coração: depois dos olhos, dos ouvidos, dos pés e das mãos, a alma volta a falar ao corpo, em «tu» como no começo da fala (R-L3-01); o §12 confirma, com «Viens, maudit corps… tu seras»."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "estas malditas almas darão umas às outras mil e mil maldições",
+   "depois": "estas malditas almas se darão mutuamente mil e mil maldições",
+   "motivo": "R-v01-06 (revisor): G-15: «se donneront» é recíproco entre o corpo e a alma (no §8, «darão mil e mil bênçãos um ao outro»); «umas às outras» punha as almas a se maldizerem entre si. O plural «almas» fica como a edição."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "Ah! infelizes, dir-vos-á Jesus Cristo, se tivésseis nascido entre as nações idólatras que jamais ouviram falar do verdadeiro Deus, ainda poderíeis um pouco desculpar-vos com a vossa ignorância; mas vós, cristãos, que tivestes a felicidade de nascer no seio da minha Igreja, (de ser) criados no centro da luz, vós a quem falam da vossa felicidade eterna? Desde a vossa infância, ensinavam-vos tudo o que era preciso fazer para a conseguir, vós a quem jamais deixaram de instruir, de exortar e de repreender, ousais desculpar-vos com a vossa ignorância! Ah! infelizes, se vivíeis na ignorância, era bem porque não tínheis querido instruir-vos; era bem porque não tínheis querido aproveitar as instruções ou porque as tínheis fugido. Ide, infelizes! ide, as vossas desculpas só vos tornam ainda mais dignos de maldições! Ide, malditos filhos, para os infernos arder com a vossa ignorância.",
+   "depois": "Ah! infeliz, dir-te-á Jesus Cristo, se tivesses nascido entre as nações idólatras que jamais ouviram falar do verdadeiro Deus, ainda poderias um pouco desculpar-te com a tua ignorância; mas tu, cristão, que tiveste a felicidade de nascer no seio da minha Igreja, (de ser) criado no centro da luz, tu a quem falam da tua felicidade eterna? Desde a tua infância, ensinavam-te tudo o que era preciso fazer para a conseguir, tu a quem jamais deixaram de instruir, de exortar e de repreender, ousas desculpar-te com a tua ignorância! Ah! infeliz, se vivias na ignorância, era bem porque não tinhas querido instruir-te; era bem porque não tinhas querido aproveitar as instruções ou porque as tinhas fugido. Vai, infeliz! vai, as tuas desculpas só te tornam ainda mais digno de maldições! Vai, maldito filho, para os infernos arder com a tua ignorância.",
+   "motivo": "R-v01-07 (revisor): G-23: o vocativo marca o singular (lição 2 do ciclo 5): «vous, chrétien», «maudit enfant», com «né», «élevé» e «plus digne». Cristo responde a um só pecador, o que se desculpa com a ignorância: «tu» de «Ah! infeliz» até o fim do parágrafo (6.2, o «vous» a uma pessoa dentro de um relato). A convocação antes («Vinde, pecadores orgulhosos… Não sabíeis, dizeis») fica no plural."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "É que só rezastes por rotina ou hábito.",
+   "depois": "E é que só rezastes por rotina ou hábito.",
+   "motivo": "R-v01-08 (revisor): «Et c’est que…»: o «E» do francês não se perde."
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "Dizei antes, pecadores, que tínheis preferido seguir a via larga que vos conduziu a esta desgraça em que vos encontrais, ao caminho que o Filho de Deus traçou ele mesmo. A verdadeira causa das vossas quedas e da vossa reprovação não vem, pois, nem dos maus exemplos, nem das ocasiões, nem das vossas fraquezas, nem das graças que vos faltavam; mas somente das más disposições do vosso coração que não quisestes reprimir. Se fizestes o mal, é porque bem o quisestes. A vossa perda só vem, pois, de vós.",
+   "depois": "Dize antes, pecador, que tinhas preferido seguir a via larga que te conduziu a esta desgraça em que te encontras, ao caminho que o Filho de Deus traçou ele mesmo. A verdadeira causa das tuas quedas e da tua reprovação não vem, pois, nem dos maus exemplos, nem das ocasiões, nem das tuas fraquezas, nem das graças que te faltavam; mas somente das más disposições do teu coração que não quiseste reprimir. Se fizeste o mal, é porque bem o quiseste. A tua perda só vem, pois, de ti.",
+   "motivo": "R-v01-09 (revisor): G-23: «Dites plutôt, pécheur»: o vocativo marca o singular (lição 2 do ciclo 5), com «qui vous a conduit»; «tu» do vocativo até o fim do parágrafo."
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "a sua bondade e a sua misericórdia passaram para vós",
+   "depois": "a sua bondade e a sua misericórdia acabaram para vós",
+   "motivo": "R-v01-10 (revisor): «sont passées pour vous»: passaram, isto é, acabaram para vós; «passaram para vós» dizia que foram dadas a vós."
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "a caça mais terrível às feras, pintou-lhe",
+   "depois": "a caça mais terrível às feras pintou-lhe",
+   "motivo": "R-v01-11 (revisor): G-27: o «;» de 1883 está entre o sujeito («un peintre chrétien à qui…») e o verbo («lui peignit»): sai, como a vírgula entre sujeito e verbo (6.4); não vira vírgula."
+  },
+  {
+   "bloco": "paragrafo 25",
+   "antes": "até que o bom Deus me perdoasse",
+   "depois": "até que o bom Deus me perdoou",
+   "motivo": "R-v01-12 (revisor): G-29: «jusqu’à ce que le bon Dieu m’a pardonné»: o indicativo de 1883 diz o perdão como fato; o subjuntivo fazia dele um fim ainda não alcançado."
+  },
+  {
+   "bloco": "paragrafo 26",
+   "antes": "Aqui está: é que",
+   "depois": "Ei-lo: é que",
+   "motivo": "R-v01-13 (revisor): «Le voici :» → «Ei-lo:», a forma da casa já fixada nas lições («Le/La/Les voici» → «Ei-lo/Ei-la/Ei-los»)."
+  }
+ ],
+ "duvidas_de_traducao": [
+  {
+   "bloco": "epigrafe",
+   "frances": "Alors ils verront venir le Fils de Dieu avec une grande puissance et une majesté terrible,",
+   "traducao": "Então verão vir o Filho de Deus com grande poder e uma majestade terrível,",
+   "nota": "o francês diz «le Fils de Dieu», o latim «Filium hominis»: traduzi o francês, como pede o ponto 3 do ciclo 9"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "fracard",
+   "traducao": "estrondo",
+   "nota": "«fracard» da edição lido «fracas»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "s’il a tout vu vos actions",
+   "traducao": "se ele viu todas as vossas ações",
+   "nota": "«tout» lido «toutes»: o objeto vem no plural"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "les hommes sécheront de frayeur sur la plante de leurs pieds",
+   "traducao": "os homens secarão de pavor sobre a planta dos seus pés",
+   "nota": "expressão ao pé da letra, sem precedente"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "pourriez-vous, M.F., entendre tous ces hommes sans verser des torrents de larmes et crier miséricorde.",
+   "traducao": "não poderíeis, meus irmãos, ouvir todos esses homens sem derramar torrentes de lágrimas e clamar misericórdia.",
+   "nota": "pergunta positiva que a edição fecha com ponto: com o «não», para não inverter o sentido"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "que l’enfer vomit déjà",
+   "traducao": "que o inferno já vomitasse",
+   "nota": "«vomit» lido «vomît»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Voulant faire périr l’univers par un déluge, l’arche de Noé",
+   "traducao": "Querendo fazer perecer o universo por um dilúvio, a arca de Noé",
+   "nota": "gerúndio sem sujeito próprio, como a edição"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "une comète en forme de coutelas",
+   "traducao": "um cometa em forma de cutelo",
+   "nota": "«coutelas» → «cutelo»; sem precedente"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "dans les chaos de la mer[^1]",
+   "traducao": "nos caos do mar[^1]",
+   "nota": "plural francês → singular; palavra mantida por causa da nota 1 [«traducao» acertada por R-v01-03]"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "Venez, lui dira-t-elle, venez, le compagnon de mes souffrances ; si vous avez travaillé à plaire à Dieu",
+   "traducao": "Vem, dir-lhe-á ela, vem, companheiro dos meus sofrimentos; se trabalhaste para agradar a Deus",
+   "nota": "a alma ao corpo, uma só entidade: «tu»"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "Ah ! vous y verrez Celui qui, tant de fois, est venu reposer dans votre cœur.",
+   "traducao": "Ah! tu verás ali Aquele que, tantas vezes, veio repousar no teu coração.",
+   "nota": "«vós» (aos membros) depois do trecho em «tu» ao corpo [«traducao» acertada por R-v01-05]"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "autant qu’ils ont sauvé (d’âmes), autant de rayons de gloire",
+   "traducao": "quantas (almas) salvaram, tantos raios de glória",
+   "nota": "parêntese de «d’âmes» → «(almas)»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Voyez-vous toutes ces vierges, la couronne de la virginité sur la tête.",
+   "traducao": "Vedes todas essas virgens, a coroa da virgindade na cabeça.",
+   "nota": "pergunta (invitação) fechada com ponto: afirmação"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "Ah ! qui pourra comprendre et nous raconter les malédictions que le corps et l’âme vont se vomir pendant toute l’éternité.",
+   "traducao": "Ah! quem poderá compreender e contar-nos as maldições que o corpo e a alma vão vomitar um contra o outro durante toda a eternidade.",
+   "nota": "pergunta fechada com ponto, como a edição"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "Avance, malheureux, qui a tant méprisé un Dieu si bon.",
+   "traducao": "Avança, infeliz, que tanto desprezou um Deus tão bom.",
+   "nota": "«qui a» (3ª pessoa) depois do vocativo: mantido como a edição"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "Le voilà qui arrive, assis sur un trône",
+   "traducao": "Aí vem ele, sentado num trono",
+   "nota": "«Le voilà qui arrive»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "vos noirceurs",
+   "traducao": "as vossas maldades",
+   "nota": "«noirceurs» → «maldades»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "Viens, viens, ivrogne, regarde, voilà jusqu’à un verre de vin",
+   "traducao": "Vem, vem, ébrio, olha, eis até um copo de vinho",
+   "nota": "Cristo ao ébrio: «tu» do francês"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "les péchés de tes enfants sont les tiens[^2]",
+   "traducao": "os pecados dos teus filhos são os teus[^2]",
+   "nota": "«tes» e «tiens» (singular) do francês"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "Les voyez-vous ces mauvais chrétiens qui avaient si souvent à la bouche",
+   "traducao": "Vede-los, estes maus cristãos que tinham tantas vezes na boca",
+   "nota": "«vede-los» (lição 8 do ciclo 8)"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "(disaient qu’ils) trouvaient encore le pain bien bon",
+   "traducao": "(diziam que) ainda achavam o pão muito bom",
+   "nota": "parêntese que envolve «diziam que»"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "Ah ! malheureux, vous dira Jésus-Christ, si vous étiez né parmi les nations idolâtres",
+   "traducao": "Ah! infeliz, dir-te-á Jesus Cristo, se tivesses nascido entre as nações idólatras",
+   "nota": "singular marcado do francês vai ao plural do auditório (§18, §21); alternativa «tu» [«traducao» acertada por R-v01-07]"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "vous à qui l’on parle de votre bonheur éternel ?",
+   "traducao": "tu a quem falam da tua felicidade eterna?",
+   "nota": "«l’on parle» → 3ª plural [«traducao» acertada por R-v01-07]"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "frances": "Mon ami, je connais trois sortes d’occasions qui peuvent nous porter au péché.",
+   "traducao": "Meu amigo, conheço três espécies de ocasiões que nos podem levar ao pecado.",
+   "nota": "«Mon ami» abre o «tu» sem verbo em 2ª pessoa; volta ao «vós» em «Vous avez entendu»"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "frances": "Mais ne voyez-vous pas que Dieu qui nous a promis son secours dans nos tentations ne nous l’a pas promis lorsque nous avons la témérité de nous exposer de nous-même.",
+   "traducao": "Mas vedes bem que Deus, que nos prometeu o seu socorro nas nossas tentações, não no-lo prometeu quando temos a temeridade de nos expor por nós mesmos.",
+   "nota": "pergunta negativa fechada com ponto: sentido afirmativo (R-L3-03)"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "un peintre chrétien à qui il avait donné commission de peindre dans son palais la chasse la plus terrible aux bêtes farouches ; lui peignit au contraire le jugement dernier",
+   "traducao": "um pintor cristão a quem ele tinha dado a encomenda de pintar no seu palácio a caça mais terrível às feras pintou-lhe, pelo contrário, o juízo final",
+   "nota": "«;» entre subordinada e principal → vírgula (6.4) [«traducao» acertada por R-v01-11]"
+  },
+  {
+   "bloco": "paragrafo 25",
+   "frances": "lui disant, qu’il en avait la moitié",
+   "traducao": "dizendo-lhe que já tinha pago a metade",
+   "nota": "«pago» suprido pelo sentido da dívida"
+  },
+  {
+   "bloco": "paragrafo 25",
+   "frances": "jusqu’à ce que le bon Dieu m’a pardonné",
+   "traducao": "até que o bom Deus me perdoou",
+   "nota": "indicativo da edição lido subjuntivo [«traducao» acertada por R-v01-12]"
+  },
+  {
+   "bloco": "paragrafo 25",
+   "frances": "Saint Jean Climaque nous rapporte un trait qui fait frémir.",
+   "traducao": "São João Clímaco nos relata um traço que faz estremecer.",
+   "nota": "«trait» → «traço»"
+  },
+  {
+   "bloco": "paragrafo 25",
+   "frances": "(qui n’avons) point fait de pénitence",
+   "traducao": "(que não temos) feito penitência alguma",
+   "nota": "parêntese que envolve «que não temos»"
+  },
+  {
+   "bloco": "paragrafo 26",
+   "frances": "Oh ! que nous sommes aveugles, mes frères, si nous ne profitons du peu de temps qui nous reste à vivre pour nous assurer le ciel.",
+   "traducao": "Oh! como somos cegos, meus irmãos, se não aproveitamos o pouco tempo que nos resta viver para nos assegurar o céu.",
+   "nota": "exclamação fechada com ponto, como a edição"
+  },
+  {
+   "bloco": "nota 1 1883",
+   "frances": "“ Chaos de la mer, ” expression biblique.",
+   "traducao": "“Caos do mar,” expressão bíblica.",
+   "nota": "nota que explica a palavra «caos» do texto; a vírgula dentro das aspas como a edição"
+  },
+  {
+   "bloco": "nota 2 1883",
+   "frances": "Les paroles qui suivent, expliquent ce que la pensée du Vénérable paraît avoir de sévère",
+   "traducao": "As palavras que seguem explicam o que o pensamento do Venerável parece ter de severo",
+   "nota": "a vírgula entre sujeito e verbo sai (6.4)"
+  },
+  {
+   "bloco": "nota 3 1883",
+   "frances": "Chacun est “ responsable des péchés qu’il n’a pas commis lui-même, ” mais que par sa faute",
+   "traducao": "Cada um é “responsável pelos pecados que não cometeu ele mesmo,” mas que, por sua culpa",
+   "nota": "a vírgula de «mais que, par sa faute, » entra (inciso)"
+  }
+ ],
+ "avisos_examinados": {
+  "paragrafo 11: razao": {
+   "aviso": "palavras 32 no francês, 27 na tradução (razão 0.84)",
+   "exame": "Parágrafo curto (32 palavras no francês e 27 na tradução); a razão baixa vem da concisão do português («faire amende honorable» → «fazer desagravo», «Mais non» → «Mas não», «ce royaume éternel» → «neste reino eterno»). Conferi frase por frase: nenhuma foi omitida."
+  },
+  "paragrafo 16: frases": {
+   "aviso": "frases 19 no francês, 17 na tradução",
+   "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 19 e o português 17. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  },
+  "paragrafo 17: razao": {
+   "aviso": "palavras 196 no francês, 166 na tradução (razão 0.85)",
+   "exame": "A razão 0.85 vem da concisão do português: o pronome sujeito cai («il nous a donné» → «Deu-nos», «il n’a point mis» → «não pôs»), as preposições se contraem («de la» → «da») e «ne… que» vira «só». Conferi frase por frase ao lado do francês: nenhuma frase, oração ou inciso foi omitido."
+  },
+  "paragrafo 1: meus irmãos": {
+   "aviso": "«M.F.» 0 no francês, «meus irmãos» 1 na tradução",
+   "exame": "O francês traz «mes frères» (não «M.F.»), que se traduz «meus irmãos»; a ferramenta só conta «M.F.». Há um «mes frères» e um «meus irmãos»: nada foi acrescentado."
+  },
+  "paragrafo 22: frases": {
+   "aviso": "frases 9 no francês, 7 na tradução",
+   "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 9 e o português 7. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  },
+  "paragrafo 25: frases": {
+   "aviso": "frases 25 no francês, 22 na tradução",
+   "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 25 e o português 22. A diferença de 3 vem de: «Hélas !» (3), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  },
+  "paragrafo 26: meus irmãos": {
+   "aviso": "«M.F.» 1 no francês, «meus irmãos» 2 na tradução",
+   "exame": "Há um «M.F.» (na primeira frase) e um «mes frères» («Oh ! que nous sommes aveugles, mes frères»): os dois viram «meus irmãos», e por isso a ferramenta conta dois na tradução e um «M.F.» no francês."
+  },
+  "paragrafo 2: meus irmãos": {
+   "aviso": "«M.F.» 0 no francês, «meus irmãos» 1 na tradução",
+   "exame": "O francês traz «mes frères» (não «M.F.»), que se traduz «meus irmãos»; a ferramenta só conta «M.F.». Há um «mes frères» e um «meus irmãos»."
+  },
+  "paragrafo 3: frases": {
+   "aviso": "frases 16 no francês, 14 na tradução",
+   "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 16 e o português 14. A diferença de 2 vem de: «Hélas !» (1), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  }
+ },
+ "medidas": [
+  {
+   "bloco": "paragrafo 1",
+   "palavras": [
+    280,
+    269
+   ],
+   "razao": 0.96,
+   "frases": [
+    9,
+    8
+   ],
+   "mf_irmaos": [
+    0,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 2",
+   "palavras": [
+    121,
+    118
+   ],
+   "razao": 0.98,
+   "frases": [
+    7,
+    7
+   ],
+   "mf_irmaos": [
+    0,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 3",
+   "palavras": [
+    194,
+    191
+   ],
+   "razao": 0.98,
+   "frases": [
+    16,
+    14
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 4",
+   "palavras": [
+    199,
+    201
+   ],
+   "razao": 1.01,
+   "frases": [
+    4,
+    4
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 5",
+   "palavras": [
+    104,
+    96
+   ],
+   "razao": 0.92,
+   "frases": [
+    5,
+    4
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 6",
+   "palavras": [
+    301,
+    286
+   ],
+   "razao": 0.95,
+   "frases": [
+    18,
+    17
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 7",
+   "palavras": [
+    328,
+    317
+   ],
+   "razao": 0.97,
+   "frases": [
+    8,
+    8
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 8",
+   "palavras": [
+    353,
+    322
+   ],
+   "razao": 0.91,
+   "frases": [
+    15,
+    15
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 9",
+   "palavras": [
+    186,
+    175
+   ],
+   "razao": 0.94,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 10",
+   "palavras": [
+    88,
+    83
+   ],
+   "razao": 0.94,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 11",
+   "palavras": [
+    32,
+    27
+   ],
+   "razao": 0.84,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 12",
+   "palavras": [
+    332,
+    315
+   ],
+   "razao": 0.95,
+   "frases": [
+    23,
+    23
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 13",
+   "palavras": [
+    407,
+    403
+   ],
+   "razao": 0.99,
+   "frases": [
+    36,
+    36
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 14",
+   "palavras": [
+    867,
+    814
+   ],
+   "razao": 0.94,
+   "frases": [
+    43,
+    42
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 15",
+   "palavras": [
+    150,
+    146
+   ],
+   "razao": 0.97,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 16",
+   "palavras": [
+    277,
+    266
+   ],
+   "razao": 0.96,
+   "frases": [
+    19,
+    17
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 17",
+   "palavras": [
+    196,
+    166
+   ],
+   "razao": 0.85,
+   "frases": [
+    4,
+    4
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 18",
+   "palavras": [
+    352,
+    327
+   ],
+   "razao": 0.93,
+   "frases": [
+    18,
+    18
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 19",
+   "palavras": [
+    245,
+    241
+   ],
+   "razao": 0.98,
+   "frases": [
+    15,
+    15
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 20",
+   "palavras": [
+    204,
+    185
+   ],
+   "razao": 0.91,
+   "frases": [
+    11,
+    11
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 21",
+   "palavras": [
+    198,
+    177
+   ],
+   "razao": 0.89,
+   "frases": [
+    10,
+    10
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 22",
+   "palavras": [
+    240,
+    228
+   ],
+   "razao": 0.95,
+   "frases": [
+    9,
+    7
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 23",
+   "palavras": [
+    91,
+    86
+   ],
+   "razao": 0.95,
+   "frases": [
+    3,
+    2
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 24",
+   "palavras": [
+    153,
+    150
+   ],
+   "razao": 0.98,
+   "frases": [
+    7,
+    7
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 25",
+   "palavras": [
+    365,
+    348
+   ],
+   "razao": 0.95,
+   "frases": [
+    25,
+    22
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 26",
+   "palavras": [
+    169,
+    151
+   ],
+   "razao": 0.89,
+   "frases": [
+    8,
+    7
+   ],
+   "mf_irmaos": [
+    1,
+    2
+   ]
+  }
+ ]
+}

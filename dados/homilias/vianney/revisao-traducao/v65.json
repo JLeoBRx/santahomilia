@@ -1,0 +1,600 @@
+{
+ "_leia": "Conferência da tradução de um sermão (Etapa 2): a segunda leitura com o francês, as mudanças que ela fez, as dúvidas de tradução e o exame de cada aviso da verificação automática (traducao.py). Os hashes amarram o registro aos dois textos: se um mudar, a conferência tem de ser refeita.",
+ "sermao": "v65",
+ "tarefa": "2-15",
+ "data": "2026-12-22",
+ "original": "frances/v65.txt",
+ "traducao": "portugues/v65.txt",
+ "sha256_original": "565a5c3ca570717f3a5dc2de16c8b23d11a6be7eb06ed121e455ad08cfc45016",
+ "sha256_traducao": "28a26ee6381f14fd705f3ea3940f66e6e8c2603d282ac27a2b24ebaeb47cf997",
+ "como": "Tradução e segunda leitura do projeto (inteligência artificial), parágrafo a parágrafo, ao lado do francês; verificação automática com traducao.py. Não substitui revisão humana independente.",
+ "paragrafos_conferidos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18
+ ],
+ "notas_conferidas": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23
+ ],
+ "mudancas_na_segunda_leitura": [
+  {
+   "bloco": "paragrafo 1",
+   "antes": "para conservar neles uma tão bela virtude",
+   "depois": "para conservar nelas uma tão bela virtude",
+   "motivo": "R-v65-01 (revisor): concorda com «pessoas»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "nada vemos nele senão de grande",
+   "depois": "nada vemos nele que não seja grande",
+   "motivo": "R-v65-02 (revisor): «rien en lui que de grand»: «senão de grande» não se diz"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "o Filho de Deus só veio à terra por esse só",
+   "depois": "o Filho de Deus veio à terra só por ele",
+   "motivo": "R-v65-03 (revisor): «pour celui-là seul»: o «só» repetido"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "essa missão acaba inteiramente de pôr o cúmulo à sua glória",
+   "depois": "essa missão leva inteiramente ao cúmulo a sua glória",
+   "motivo": "R-v65-04 (revisor): «achève de mettre le comble»: «acaba de pôr» diz em português que acabou de acontecer"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "A água só lhe bastava como bebida",
+   "depois": "Só a água lhe bastava como bebida",
+   "motivo": "R-v65-05 (revisor): «L'eau seule»: «só» antes do artigo (como R-v63-03)"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "mandou uma vez a um anjo ir levar alimento",
+   "depois": "mandou uma vez um anjo ir levar alimento",
+   "motivo": "R-v65-06 (revisor): «mandar» com infinitivo pede objeto direto"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "a sua só presença começasse",
+   "depois": "só a sua presença começasse",
+   "motivo": "R-v65-07 (revisor): como R-v63-03"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "Cria-se ver nele o profeta Elias voltado à terra e subido no seu carro todo de fogo",
+   "depois": "Julgavam ver nele o profeta Elias de volta à terra e montado no seu carro todo de fogo",
+   "motivo": "R-v65-08 (revisor): «L'on croyait voir»: «cria-se» lê-se «cria-se» de «criar»; «monté sur son char»: montado"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "quando não querem dá-los a nós",
+   "depois": "quando não no-los querem dar",
+   "motivo": "R-v65-09 (revisor): colocação dos pronomes"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "há bem diferença entre",
+   "depois": "há grande diferença entre",
+   "motivo": "R-v65-10 (revisor): «il y a bien de la différence»: decalque"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "mas isso só é dito por algumas virtudes particulares",
+   "depois": "mas isso só é dito de algumas virtudes particulares",
+   "motivo": "R-v65-11 (revisor): «dito por» lê-se como agente"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "Ainda, termina por assegurar",
+   "depois": "E ainda termina assegurando",
+   "motivo": "R-v65-12 (revisor): «Encore, il finit par»: decalque"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "mandou ao carrasco ir cortar a cabeça a João",
+   "depois": "mandou o carrasco ir cortar a cabeça a João",
+   "motivo": "R-v65-13 (revisor): como R-v65-06"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "Ai, meus irmãos, todos ficariam tocados de compaixão à vista de tantas crueldades!",
+   "depois": "Ai, meus irmãos, quem não ficaria tocado de compaixão à vista de tantas crueldades!",
+   "motivo": "R-v65-14 (revisor): responde G-05: a exclamação do francês lê-se bem em português com «quem não…!» (cf. v07 «quem não ficaria tocado?»); a conversão em afirmativa não era necessária"
+  },
+  {
+   "bloco": "nota 4 1893",
+   "antes": "De la naissance, vie et mort de saint Jean-Baptiste.",
+   "depois": "Do nascimento, vida e morte de São João Batista.",
+   "motivo": "R-v65-15 (revisor): o título do sermão de Lejeune traduz-se (precedente das notas Lejeune)"
+  }
+ ],
+ "duvidas_de_traducao": [
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Tel fut le langage du Prophète-Roi",
+   "traducao": "Tal foi a linguagem do Profeta-Rei",
+   "nota": "«Profeta-Rei»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "Parlons-nous de sainte Madeleine ?",
+   "traducao": "Falamos de Santa Madalena?",
+   "nota": "«Madalena»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "N’ai-je pas raison de vous dire qu’on gagnerait tout autant de garder le silence, que de vouloir entreprendre l’éloge d’un si grand saint, tant ses vertus et ses privilèges sont au-dessus des connaissances d’un mortel !",
+   "traducao": "Tenho razão de vos dizer que se ganharia tanto em guardar silêncio, quanto em querer empreender o elogio de um tão grande santo, tanto as suas virtudes e os seus privilégios estão acima dos conhecimentos de um mortal!",
+   "nota": "afirmativa"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "saint Pierre Chrysologue, que Dieu le met dans le ciel",
+   "traducao": "São Pedro Crisólogo, que Deus o põe no céu",
+   "nota": "«Crisólogo»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "Saint Denis l’Aréopagite dit que, même après l’Ascension de Jésus-Christ",
+   "traducao": "São Dionísio Areopagita diz que, mesmo depois da Ascensão de Jesus Cristo",
+   "nota": "«Areopagita»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "pour la faire porter à l’infâme Hérodiade",
+   "traducao": "para a fazer levar à infame Herodíades",
+   "nota": "«Herodíades»"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "c’est un chaos[^8] qui n’a point de fond, et que Dieu seul a pu sonder",
+   "traducao": "é um caos[^8] que não tem fundo, e que só Deus pôde sondar",
+   "nota": "«caos»"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "Écumant de rage, ils l’assommèrent entre le vestibule et l’autel",
+   "traducao": "Espumando de raiva, mataram-no a pauladas entre o vestíbulo e o altar",
+   "nota": "«a pauladas»"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "aux uns, des corbeaux, tel qu’à un saint Paul, ermite ; aux autres, des chiens, comme à saint Roch ; des biches, comme à saint Gilles",
+   "traducao": "a uns, corvos, como a um São Paulo, eremita; a outros, cães, como a São Roque; corças, como a São Egídio",
+   "nota": "«Egídio»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Ah ! pauvre enfant, pourquoi faites-vous pénitence ?",
+   "traducao": "Ah! pobre menino, por que fazes penitência?",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "ici qu’un saint Venance, une sainte Reine",
+   "traducao": "como um São Venâncio, uma Santa Regina",
+   "nota": "«Venâncio»"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "“ Races de vipères, leur dit-il, qui vous a appris à fuir la colère du Seigneur prête à tomber sur vous ?",
+   "traducao": "“Raças de víboras, diz-lhes, quem vos ensinou a fugir da cólera do Senhor prestes a cair sobre vós?",
+   "nota": "«víboras»"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "Ah ! plût à Dieu que ses ministres d’aujourd’hui fussent tous dans les mêmes dispositions",
+   "traducao": "Ah! prouvera a Deus que os seus ministros de hoje estivessem todos nas mesmas disposições",
+   "nota": "«prouvera a Deus»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "“ Mais, lui disent-ils, si vous n’êtes ni le Messie, ni un prophète, dites-nous qui vous êtes, afin que nous rendions raison à ceux qui nous ont envoyés vers vous. ”",
+   "traducao": "“Mas, dizem-lhe, se não és nem o Messias, nem um profeta, dize-nos quem és, a fim de que demos resposta aos que nos enviaram a ti.”",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "II dit de nouveau : “ Non, je ne le suis pas. ”",
+   "traducao": "Ele diz de novo: “Não, não o sou.”",
+   "nota": "«II»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "5° Saint Jean-Baptiste est grand devant Dieu, parce que Jésus-Christ lui-même a fait son panégyrique",
+   "traducao": "5º São João Batista é grande diante de Deus, porque o próprio Jesus Cristo fez o seu panegírico",
+   "nota": "«panegírico»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "le Centenier et la Chananéenne",
+   "traducao": "o Centurião e a Cananeia",
+   "nota": "«Cananeia»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "Qui êtes vous allé voir ?",
+   "traducao": "Quem fostes ver?",
+   "nota": "erro"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "Malachie l’appelle un ange, pour nous montrer la beauté et la grandeur de sa pureté[^21].",
+   "traducao": "Malaquias o chama anjo, para nos mostrar a beleza e a grandeza da sua pureza[^21].",
+   "nota": "«Malaquias»"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "“ Allez, dit-elle, prenez ce plat, et apportez-moi la tête de Jean. ”",
+   "traducao": "“Vai, diz ela, toma este prato, e traze-me a cabeça de João.”",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "“ Donnez-moi, dit-elle, dans ce plat, et sur-le-champ, la tête de Jean-Baptiste. ”",
+   "traducao": "“Dá-me, diz ela, neste prato, e já, a cabeça de João Batista.”",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "prenant le poinçon dont elle bouclait ses cheveux, la perce et reperce en mille endroits",
+   "traducao": "tomando o estilete com que encrespava os cabelos, fura-a e torna a furá-la em mil lugares",
+   "nota": "«estilete»"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "Hélas ! M.F., qui ne serait pas touché de compassion à la vue de tant de cruautés !",
+   "traducao": "Ai, meus irmãos, quem não ficaria tocado de compaixão à vista de tantas crueldades!",
+   "nota": "afirmativa [«traducao» acertada por R-v65-14]"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "pendant l’octave de cette belle fête",
+   "traducao": "durante a oitava desta bela festa",
+   "nota": "«oitava»"
+  },
+  {
+   "bloco": "nota 12 1883",
+   "frances": "Les commentateurs sont loin de s’accorder sur l’identité de ce Zacharie, fils de Barachie",
+   "traducao": "Os comentadores estão longe de concordar sobre a identidade desse Zacarias, filho de Baraquias",
+   "nota": "«Baraquias»"
+  }
+ ],
+ "avisos_examinados": {
+  "nota 14 1893: francês": {
+   "aviso": "palavras francesas na tradução: des",
+   "exame": "As palavras «des» pertencem ao título da obra, «Vie des pères du désert», que fica em francês como a edição dá, e como nas notas dos sermões anteriores; a tradução da nota é só a referência «t. VII»."
+  },
+  "paragrafo 14: frases": {
+   "aviso": "frases 28 no francês, 26 na tradução",
+   "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 28 e o português 26. A diferença de 2 vem de: «Hélas !» (0), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida. Uma frase a mais no francês, além do «M.F. ?» de «Que peut-on dire de plus, M.F. ?» (contado pela ferramenta, que o português traz em «meus irmãos?»): os pontos de «saint ! ...» no fim do parágrafo, que a ferramenta conta como uma frase à parte; o português traz «santo!...» numa só."
+  }
+ },
+ "medidas": [
+  {
+   "bloco": "paragrafo 1",
+   "palavras": [
+    492,
+    469
+   ],
+   "razao": 0.95,
+   "frases": [
+    22,
+    22
+   ],
+   "mf_irmaos": [
+    5,
+    5
+   ]
+  },
+  {
+   "bloco": "paragrafo 2",
+   "palavras": [
+    384,
+    357
+   ],
+   "razao": 0.93,
+   "frases": [
+    16,
+    16
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 3",
+   "palavras": [
+    161,
+    150
+   ],
+   "razao": 0.93,
+   "frases": [
+    6,
+    6
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 4",
+   "palavras": [
+    119,
+    110
+   ],
+   "razao": 0.92,
+   "frases": [
+    2,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 5",
+   "palavras": [
+    259,
+    249
+   ],
+   "razao": 0.96,
+   "frases": [
+    12,
+    12
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 6",
+   "palavras": [
+    371,
+    351
+   ],
+   "razao": 0.95,
+   "frases": [
+    18,
+    17
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 7",
+   "palavras": [
+    398,
+    386
+   ],
+   "razao": 0.97,
+   "frases": [
+    19,
+    19
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 8",
+   "palavras": [
+    306,
+    303
+   ],
+   "razao": 0.99,
+   "frases": [
+    12,
+    12
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 9",
+   "palavras": [
+    611,
+    577
+   ],
+   "razao": 0.94,
+   "frases": [
+    26,
+    25
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 10",
+   "palavras": [
+    257,
+    254
+   ],
+   "razao": 0.99,
+   "frases": [
+    13,
+    13
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 11",
+   "palavras": [
+    398,
+    370
+   ],
+   "razao": 0.93,
+   "frases": [
+    17,
+    16
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 12",
+   "palavras": [
+    229,
+    228
+   ],
+   "razao": 1.0,
+   "frases": [
+    13,
+    12
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 13",
+   "palavras": [
+    412,
+    370
+   ],
+   "razao": 0.9,
+   "frases": [
+    18,
+    17
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 14",
+   "palavras": [
+    486,
+    462
+   ],
+   "razao": 0.95,
+   "frases": [
+    28,
+    26
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 15",
+   "palavras": [
+    379,
+    366
+   ],
+   "razao": 0.97,
+   "frases": [
+    16,
+    15
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 16",
+   "palavras": [
+    188,
+    178
+   ],
+   "razao": 0.95,
+   "frases": [
+    8,
+    8
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 17",
+   "palavras": [
+    664,
+    656
+   ],
+   "razao": 0.99,
+   "frases": [
+    26,
+    25
+   ],
+   "mf_irmaos": [
+    4,
+    4
+   ]
+  },
+  {
+   "bloco": "paragrafo 18",
+   "palavras": [
+    151,
+    150
+   ],
+   "razao": 0.99,
+   "frases": [
+    4,
+    4
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  }
+ ]
+}

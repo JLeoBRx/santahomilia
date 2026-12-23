@@ -1,0 +1,274 @@
+{
+ "mudancas": [
+  {
+   "bloco": "paragrafo 4",
+   "antes": "Contudo há às vezes em que",
+   "depois": "Contudo há vezes em que",
+   "motivo": "R-v85-01 (revisor): «il y a quelquefois que»: «há vezes em que»; «há às vezes em que» não se constrói."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "ganhamos 1.º as",
+   "depois": "ganhamos 1º as",
+   "motivo": "R-v85-02 (revisor): G-13: «1°» → «1º», a forma das instruções e de todos os sermões fechados; não há nenhum «1.º» em `portugues/`."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "; 2.º",
+   "depois": "; 2º",
+   "motivo": "R-v85-03 (revisor): A mesma razão (G-13)."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "; 3.º",
+   "depois": "; 3º",
+   "motivo": "R-v85-04 (revisor): A mesma razão (G-13)."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "; 4.º",
+   "depois": "; 4º",
+   "motivo": "R-v85-05 (revisor): A mesma razão (G-13)."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "; 5.º",
+   "depois": "; 5º",
+   "motivo": "R-v85-06 (revisor): A mesma razão (G-13)."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "; 6.º",
+   "depois": "; 6º",
+   "motivo": "R-v85-07 (revisor): A mesma razão (G-13)."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "; 7.º",
+   "depois": "; 7º",
+   "motivo": "R-v85-08 (revisor): A mesma razão (G-13)."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "; 8.º",
+   "depois": "; 8º",
+   "motivo": "R-v85-09 (revisor): A mesma razão (G-13)."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "; 9.º",
+   "depois": "; 9º",
+   "motivo": "R-v85-10 (revisor): A mesma razão (G-13)."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "; 10.º",
+   "depois": "; 10º",
+   "motivo": "R-v85-11 (revisor): A mesma razão (G-13)."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "; 11.º",
+   "depois": "; 11º",
+   "motivo": "R-v85-12 (revisor): A mesma razão (G-13)."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "; 12.º",
+   "depois": "; 12º",
+   "motivo": "R-v85-13 (revisor): A mesma razão (G-13)."
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "confessando-nos todos os oito dias",
+   "depois": "confessando-nos de oito em oito dias",
+   "motivo": "R-v85-14 (revisor): «tous les huit jours»: «de oito em oito dias», como no v35."
+  },
+  {
+   "bloco": "nota 2 1893",
+   "antes": "entre os pecadores e as almas do purgatório: os primeiros",
+   "depois": "entre os pecadores e as almas do purgatório que os primeiros",
+   "motivo": "R-v85-15 (revisor): «cette différence… que les premiers»: a edição não tem os dois-pontos; o «que» liga a diferença ao que ela é, como na nota 20 («Há esta diferença… que ela remete»)."
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "cabecalho",
+   "frances": "SUR LES INDULGENCES[^1]",
+   "traducao": "SOBRE AS INDULGÊNCIAS[^1]",
+   "nota": "chamada de nota no cabeçalho"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "dans le commencement de l’Église, l’on imposait des pénitences capables, à peu près, de satisfaire",
+   "traducao": "no começo da Igreja impunham penitências capazes, mais ou menos, de satisfazer",
+   "nota": "3ª plural"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "quelquefois vingt et trente ans ou même pour toute la vie",
+   "traducao": "às vezes vinte e trinta anos ou mesmo por toda a vida",
+   "nota": "«vinte e trinta»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "Le voici : elles sont composées des mérites surabondants",
+   "traducao": "Aqui está: são compostas dos méritos superabundantes",
+   "nota": "«Aqui está»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "Vous voyez donc cela, que tout ce que Jésus-Christ a fait pendant sa vie mortelle",
+   "traducao": "Vedes, pois, isto: que tudo o que Jesus Cristo fez durante a sua vida mortal",
+   "nota": "pontuação"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "de sorte que, malgré tout ce que nous pourrions y prendre pour satisfaire à la justice pour nos péchés, ne sera jamais dans le pouvoir de l’épuiser",
+   "traducao": "de sorte que, apesar de tudo o que poderíamos tomar dele para satisfazer à justiça pelos nossos pecados, jamais estará em nosso poder esgotá-lo",
+   "nota": "anacoluto"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "Ah ! que l’homme est heureux s’il avait le bonheur de savoir en profiter !",
+   "traducao": "Ah! como o homem seria feliz se tivesse a felicidade de saber aproveitar-se disso!",
+   "nota": "modo"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "II.- Maintenant, M.F., qui sont ceux qui ont le pouvoir d’accorder les indulgences",
+   "traducao": "II. – Agora, meus irmãos, quem são os que têm o poder de conceder as indulgências",
+   "nota": "espaço"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "il suffit pour les gagner qu’il n’y ait pas plus de huit jours qu’on ne se soit pas confessé",
+   "traducao": "basta para ganhá-las que não haja mais de oito dias que não nos tenhamos confessado",
+   "nota": "dupla negação"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "II faut encore remarquer que quand une fête est renvoyée",
+   "traducao": "É preciso ainda notar que, quando uma festa é transferida",
+   "nota": "«II»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "il faut qu’ils soient fâchés d’avoir offensé le bon Dieu",
+   "traducao": "é preciso que estejam pesarosos de ter ofendido o bom Deus",
+   "nota": "«pesarosos»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "vous pouvez autant gagner d’indulgences que vous êtes de confréries[^3]",
+   "traducao": "podeis ganhar tantas indulgências quantas as confrarias de que sois[^3]",
+   "nota": "nota 3"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "nous gagnons 1° les indulgences plénières que l’on gagne en visitant l’église de sainte Anne",
+   "traducao": "ganhamos 1º as indulgências plenárias que se ganham visitando a igreja de Santa Ana",
+   "nota": "ordinais [«traducao» acertada por R-v85-02]"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "7° dans celui où il fut revêtu d’une robe blanche par dérision",
+   "traducao": "7º naquele em que foi revestido de uma veste branca por escárnio",
+   "nota": "«veste» [«traducao» acertada por R-v85-08]"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "12° dans l’endroit du mont Thabor, ainsi que dans tous les lieux",
+   "traducao": "12º no lugar do monte Tabor, bem como em todos os lugares",
+   "nota": "«Tabor» [«traducao» acertada por R-v85-13]"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "Pour cela, tenant cette croix à la main en la remuant quatorze fois pour représenter les quatorze stations ;",
+   "traducao": "Para isso, tendo essa cruz na mão e movendo-a catorze vezes para representar as catorze estações;",
+   "nota": "fragmento"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "du péché de l’impureté et du liberti-nage",
+   "traducao": "do pecado da impureza e da libertinagem",
+   "nota": "quebra de linha"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "en récitant vingt Pater, Ave, et Gloria[^7]",
+   "traducao": "recitando vinte Pai-Nossos, Ave-Marias e Glórias[^7]",
+   "nota": "«Glórias»"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "il y aussi une indulgence plénière[^10].",
+   "traducao": "há também uma indulgência plenária[^10].",
+   "nota": "«il y aussi»"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "de saint Joseph, des saints Anges Gardiens, de saint Simon Stock et de sainte Thérèse",
+   "traducao": "de São José, dos santos Anjos da Guarda, de São Simão Stock e de Santa Teresa",
+   "nota": "«Simão Stock»"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "les indulgences ne remettent pas les péchés ni mortels ni véniels, elles abrègent seulement la peine qui leur est due, après en avoir reçu le pardon",
+   "traducao": "as indulgências não remitem os pecados nem mortais nem veniais, abreviam somente a pena que lhes é devida, depois de recebido o perdão deles",
+   "nota": "«remitem»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "un acte contrition, un acte d’amour de Dieu",
+   "traducao": "um ato de contrição, um ato de amor de Deus",
+   "nota": "falta «de»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "Pour les chapelets Brigittains, il y a 100 jours à chaque grain",
+   "traducao": "Para os terços Brigitinos, há 100 dias em cada conta",
+   "nota": "«Brigitinos»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "On peut se le donner comme un héritage à la mort.",
+   "traducao": "Podemos dá-lo como uma herança na morte.",
+   "nota": "«se le donner»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "“ O bon et très doux Jésus... ” “ Les cendres effacent aussi nos péchés",
+   "traducao": "“Ó bom e dulcíssimo Jesus...” “As cinzas apagam também os nossos pecados",
+   "nota": "aspas"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "Les pères et mères, maîtres et maîtresses qui mènent les enfants entendre le catéchisme à l’église.",
+   "traducao": "Os pais e as mães, patrões e patroas que levam os filhos a ouvir o catecismo na igreja.",
+   "nota": "«patroas»"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "de même les indulgences nous exemptent du purgatoire si nous les gagnons dans leur entier[^20].",
+   "traducao": "assim as indulgências nos isentam do purgatório se as ganhamos por inteiro[^20].",
+   "nota": "final"
+  },
+  {
+   "bloco": "nota 4 1893",
+   "frances": "Voir le Traité des Indulgences de M. l’Abbé Collomb.",
+   "traducao": "Ver o Traité des Indulgences do padre Collomb.",
+   "nota": "título"
+  },
+  {
+   "bloco": "nota 14 1893",
+   "frances": "M. Collomb.",
+   "traducao": "Padre Collomb.",
+   "nota": "assinatura"
+  }
+ ],
+ "exames": {
+  "paragrafo 15: razao": "A razão baixa vem da concisão do português («si vous me demandez quelle différence il y a» → «se me perguntais que diferença há»; «il n’y en a point» → «não há nenhuma»; «dans leur entier» → «por inteiro»); o parágrafo é curto (47 palavras no francês e 39 na tradução) e conferi frase por frase: nenhuma foi omitida.",
+  "nota 4 1893: francês": "A palavra «des» pertence ao título da obra, «Traité des Indulgences», que fica em francês como a edição dá."
+ }
+}

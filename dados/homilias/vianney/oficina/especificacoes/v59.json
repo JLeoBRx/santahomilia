@@ -1,0 +1,234 @@
+{
+ "mudancas": [
+  {
+   "bloco": "paragrafo 2",
+   "antes": "Ai, não ouso dizê-lo,",
+   "depois": "Ai, não ouso dizer-vo-lo,",
+   "motivo": "R-v59-01 (revisor): «je n'ose vous le dire»: faltava o «vos»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "mostrar em todo o seu dia.",
+   "depois": "mostrar em toda a sua luz.",
+   "motivo": "R-v59-02 (revisor): «montrer dans tout son jour»: «jour» aqui é a luz, não o dia"
+  },
+  {
+   "bloco": "paragrafo 25",
+   "antes": "mostrar-vos em todo o seu dia a grandeza",
+   "depois": "mostrar-vos em toda a sua luz a grandeza",
+   "motivo": "R-v59-03 (revisor): como R-v59-02"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "Vê-las, essas pobres bichinhas",
+   "depois": "Vê-as, essas pobres bichinhas",
+   "motivo": "R-v59-04 (revisor): «Voyez-les», imperativo no «tu» do trecho: «vê-as»; «vê-las» não existe"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "ouves-as chorar",
+   "depois": "ouve-las chorar",
+   "motivo": "R-v59-05 (revisor): «vous les entendez» no «tu»: «ouves» + «as» dá «ouve-las»"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Além disso, examinai o que acontecerá quando lhe tiverdes dado a liberdade de ir a toda parte aonde a levar a sua pobre cabeça desmiolada. Quereis que faça conhecimentos para se estabelecer.",
+   "depois": "Além disso, examina o que acontecerá quando lhe tiveres dado a liberdade de ir a toda parte aonde a levar a sua pobre cabeça desmiolada. Queres que faça conhecimentos para se estabelecer.",
+   "motivo": "R-v59-06 (revisor): o pregador continua a falar à «ma mère» de «Regardez en arrière» («lui» é a filha dela): o «tu» vai até «pour s'établir» (6.2; R-L3-01)"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Se duvidais disso o mínimo do mundo,",
+   "depois": "Se duvidais disso por pouco que seja,",
+   "motivo": "R-v59-07 (revisor): «le moins du monde»: decalque"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Parte sempre, meu filho,",
+   "depois": "Vai assim mesmo, meu filho,",
+   "motivo": "R-v59-08 (revisor): «Pars toujours»: «toujours» é «assim mesmo», não «sempre»"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "parte sempre; sê ajuizada",
+   "depois": "vai assim mesmo; sê ajuizada",
+   "motivo": "R-v59-09 (revisor): como R-v59-08"
+  },
+  {
+   "bloco": "paragrafo 25",
+   "antes": "sem poder fazer-vos tudo conhecer.",
+   "depois": "sem poder dar-vos a conhecer tudo.",
+   "motivo": "R-v59-10 (revisor): «vous tout faire connaître»: a ordem do francês não serve ao português"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Vai apenas, nunca sais",
+   "depois": "Vai lá, nunca sais",
+   "motivo": "R-v59-11 (revisor): «Vas seulement» (por «Va seulement») é incentivo, «vai lá»; «Vai apenas» é decalque"
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "cabecalho",
+   "frances": "VINGTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+   "traducao": "VIGÉSIMO DOMINGO DEPOIS DE PENTECOSTES",
+   "nota": "ordinal e festa"
+  },
+  {
+   "bloco": "epigrafe",
+   "frances": "Il crut, lui et toute sa maison.",
+   "traducao": "Ele creu, ele e toda a sua casa.",
+   "nota": "«Il» repetido"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "leur fervent et fidèle serviteur Éliézer[^1] ?",
+   "traducao": "do seu fervoroso e fiel servo Eliézer[^1]?",
+   "nota": "«Eliézer»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "la mère des Machabées",
+   "traducao": "a mãe dos Macabeus",
+   "nota": "«Macabeus»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "Mon ami, le voici.",
+   "traducao": "Meu amigo, ei-lo.",
+   "nota": "«mon ami»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "Eh ! quoi, mon ami, faut-il que le bon Dieu ne vous ait donné des connaissances si au-dessus des bêtes que pour mieux l’outrager ?",
+   "traducao": "Como, meu amigo, é preciso que o bom Deus não te tenha dado conhecimentos tão acima dos animais senão para melhor o ultrajar?",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "Voyez-les, ces pauvres petites bêtes, combien elles se réjouissent",
+   "traducao": "Vê-as, essas pobres bichinhas, como se alegram",
+   "nota": "fim do «tu» [«traducao» acertada por R-v59-04]"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "Dans le choix que vous faites des parrains et marraines",
+   "traducao": "Na escolha que fazeis dos padrinhos e madrinhas",
+   "nota": "«padrinhos»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "pour les langer, les laissent longtemps découverts",
+   "traducao": "para enfaixá-los, os deixam muito tempo descobertos",
+   "nota": "«enfaixar»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "sous prétexte qu’elles sont nourrices",
+   "traducao": "a pretexto de que são amas",
+   "nota": "«amas»"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "vos raves et vos pommes de terre",
+   "traducao": "os vossos nabos e as vossas batatas",
+   "nota": "«nabos»"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "Mon ami, c’est l’ouvrage que vous devez faire, et si vous ne le faites pas, vous en serez jugé et puni : voilà.",
+   "traducao": "Meu amigo, é o trabalho que deves fazer, e, se não o fazes, serás julgado e punido por isso: é isso.",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "disent à leur enfant : Si tu es bien gentille ou si tu fais bien cela, je te laisserai aller à la foire de Montmerle, ou à la vogue",
+   "traducao": "dizem à sua criança: Se fores bem boazinha ou se fizeres bem isto, deixar-te-ei ir à feira de Montmerle, ou à vogue",
+   "nota": "«criança»"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "Je ferai bien comme vous voudrez ; mais non, M. le curé ne veut pas",
+   "traducao": "Farei bem como quiseres; mas não, o senhor pároco não quer",
+   "nota": "filha à mãe"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "c’est son gagne-pain",
+   "traducao": "é o seu ganha-pão",
+   "nota": "«ganha-pão»"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "Il est rapporté dans l’histoire, qu’un père avait un fils",
+   "traducao": "Conta-se na história que um pai tinha um filho",
+   "nota": "«Conta-se»"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "lui dira le père tout chagrin",
+   "traducao": "lhe dirá o pai todo pesaroso",
+   "nota": "«pesaroso»"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "Ne me dites rien, si je croyais mon courage, je me tirerais un coup de fusil",
+   "traducao": "Não me digas nada, se eu escutasse a minha coragem, daria um tiro de espingarda em mim",
+   "nota": "o filho ao pai"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "Vous avez beau lui dire de ne pas brûler, cela n’empêchera pas qu’elle ne brûle.",
+   "traducao": "Em vão o senhor lhe diz que não arda, isso não impedirá que arda.",
+   "nota": "«o senhor»"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "J’en suis bien fâché, j’en ai bien du chagrin",
+   "traducao": "Estou bem pesaroso, disso tenho muito desgosto",
+   "nota": "«pesaroso»"
+  },
+  {
+   "bloco": "paragrafo 23",
+   "frances": "Hélas ! mon ami, où sont-ils ?...",
+   "traducao": "Ai, meu amigo, onde estão eles?...",
+   "nota": "«mon ami»"
+  },
+  {
+   "bloco": "paragrafo 23",
+   "frances": "Ah ! bien oui, une mère ou un père ne font point de difficulté",
+   "traducao": "Ah! pois sim, uma mãe ou um pai não fazem dificuldade",
+   "nota": "«pois sim»"
+  },
+  {
+   "bloco": "paragrafo 26",
+   "frances": "Où sont les larmes que vous avez versées",
+   "traducao": "Onde estão as lágrimas que derramastes",
+   "nota": "«vós»"
+  },
+  {
+   "bloco": "nota 2 1893",
+   "frances": "I REG. I et II.",
+   "traducao": "1Rs 1 e 2.",
+   "nota": "«1Rs»"
+  },
+  {
+   "bloco": "nota 4 1893",
+   "frances": "II MACH. VII.",
+   "traducao": "2Mc 7.",
+   "nota": "«2Mc»"
+  }
+ ],
+ "exames": {
+  "paragrafo 2: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 12 e o português 10. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 5: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 13 e o português 11. A diferença de 2 vem de: «Hélas !» (1), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida. Mais uma frase no francês: «Eh ! quoi, mon ami, …» é interjeição que em português se une à frase seguinte («Como, meu amigo, é preciso que…»).",
+  "paragrafo 11: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 30 e o português 27. A diferença de 3 vem de: «Hélas !» (3), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 13: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 26 e o português 23. A diferença de 3 vem de: «Hélas !» (2), «Eh bien !» (1) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 16: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 21 e o português 19. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 17: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 21 e o português 18. A diferença de 3 vem de: «Hélas !» (0), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida. Três frases a mais no francês: o «Eh !» de «Eh ! bon Dieu» (que o português une em «Ora, bom Deus,»), e os dois «M.» de «M. le curé», que a ferramenta conta como fim de frase e que o português traduz por «o senhor pároco».",
+  "paragrafo 19: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 36 e o português 33. A diferença de 3 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida. Mais uma frase no francês: «N’est-ce pas, mon père, …» e as interjeições («Ah !») se unem à frase seguinte em português.",
+  "paragrafo 12: razao": "A razão baixa vem da concisão do português («Mais, mon Dieu ! peut-on bien croire cela de la part de parents chrétiens ?» → «Mas, meu Deus! pode-se crer isso da parte de pais cristãos?»; «par le fait de leurs parents» → «por causa dos seus pais»); conferi frase por frase e nenhuma foi omitida.",
+  "paragrafo 14: razao": "A razão baixa vem da concisão do português («Je dis, que vous devez encore surveiller» → «Digo que deveis ainda vigiar»; «ce que votre négligence ou votre ignorance produit» → «o que produz a vossa negligência ou a vossa ignorância»); conferi frase por frase e nenhuma foi omitida.",
+  "paragrafo 23: razao": "A razão baixa vem da concisão do português («il serait presque aussi impossible d’en trouver qui reçoivent» → «seria quase tão impossível achar quem receba»); conferi frase por frase e nenhuma foi omitida."
+ }
+}

@@ -2768,21 +2768,1423 @@
     "condicao_cumprida_em": "1C3-08 (2026-12-19; revisao-1883/correcao-final-1c3.json)",
     "autorizacao": "«1C3-08 — Correção final de v70 e encerramento documental da Etapa 1» (responsável, 2026-12-19)",
     "publicacao": "A tarefa 1C3-08 não autoriza merge em main, publicação, deploy nem alteração do site; cada um depende de autorização expressa do responsável."
-   }
+   },
+   "correcoes_depois_do_encerramento": [
+    {
+     "tarefa": "2-19",
+     "data": "2026-12-23",
+     "sermao": "v04",
+     "bloco": "@paragrafo 22",
+     "forma_anterior": "il y a !OO jours",
+     "forma_adotada": "il y a 100 jours",
+     "pagina_1883_pdf": "102 (tomo 1)",
+     "camada": "2-19",
+     "registro": "revisao-1883/correcao-pos-etapa1.json",
+     "autorizacao": "«Corrigir para 100» (responsável, 2026-12-23), em resposta à pergunta «Corrijo «!OO jours» para «100 jours» no francês do v04 §22?», depois do relatório do fechamento do ciclo 9 (2-18).",
+     "nota": "Correção pontual depois do encerramento, achada na revisão da tradução (Etapa 2). A Etapa 1 não é reaberta: o relatório consolidado e as decisões V1 a V24 ficam como no encerramento; RELATORIO-ETAPA1.md tem a seção 15."
+    }
+   ]
   },
   "etapa_2": {
    "nome": "Tradução portuguesa",
-   "estado": "planejada: não iniciada; o plano de tarefas e os critérios de tradução dependem de autorização do responsável",
+   "estado": "concluída e publicada: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20), 2-08 (v21, v22, v23) e 2-09 (v24, v25, v26) aprovados em 2026-12-21; oficina de tradução: ciclo 1 (2-10, v27) aprovado em 2026-12-21, ciclo 2 (2-11, v28) aprovado em 2026-12-22, ciclo 3 (2-12, lote de dez, v29 a v38) fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 4 (2-13, v39 a v48, fluxo novo: o tradutor só traduz, o revisor aplica as correções) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 5 (2-14, v49 a v58, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 6 (2-15, v59 a v68, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 7 (2-16, v69 a v78, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 8 (2-17, v79 a v85, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-23 e aprovado pelo responsável em 2026-12-23; ciclo 9 (2-18, v01 a v04 e os dois textos de abertura de 1893) autorizado em 2026-12-23, revisado e fechado em 2026-12-23 e aprovado pelo responsável em 2026-12-23; correção do francês de v04, §22 (2-19), concluída e aprovada em 2026-12-23; tradução completa (os 85 sermões e os dois textos de abertura de 1893); integração ao site (2-02) feita em prévia em 2026-12-23, com a distribuição (Etapa 3, 3-03), e publicada no mesmo dia, com autorização expressa do responsável; o site ainda precisa de revisão humana; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v34, v35, v36, v37, v38, v33, v39, v40, v41, v42, v43, v44, v45, v46, v47, v48, v49, v50, v51, v52, v53, v54, v55, v56, v57, v58, v59, v60, v61, v62, v63, v64, v65, v66, v67, v68, v69, v70, v71, v72, v73, v74, v75, v76, v77, v78, v79, v80, v81, v82, v83, v84, v85, v01, v02, v03, v04, v00-prefacio-1893, v00-aprovacoes-1893",
    "decidida_em": "2026-12-21",
    "decisao": "«Vejo que distribuir será um trabalho grande neste, diferente de Antônio. Então minha proposta é traduzir e depois estudarmos a distribuição.» A tradução vem antes da distribuição no calendário. No site, só o português, como os demais santos («não precisa ficar os dois idiomas no site não, apenas em português igual os demais. O uso do site é mais pessoal do que público.», 2026-12-21).",
-   "base": "texto francês revisto pela edição de 1883 (Etapa 1); os 8 inéditos com a ressalva V1"
+   "base": "texto francês revisto pela edição de 1883 (Etapa 1); os 8 inéditos com a ressalva V1",
+   "historico_do_estado": [
+    "planejada: não iniciada; o plano de tarefas e os critérios de tradução dependem de autorização do responsável",
+    "em andamento: iniciada em 2026-12-21 (tarefa 2-01, piloto: critérios e os dois sermões de Natal); traduzidos e conferidos: v05, v06",
+    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; tarefa atual 2-03 (v07, v08); traduzidos e conferidos: v05, v06, v07, v08",
+    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) entregue; tarefa atual 2-03b (revisão das vírgulas de v05, v06, v07); traduzidos e conferidos: v05, v06, v07, v08",
+    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) entregue; revisão das vírgulas (2-03b) de v05, v06 e v07 entregue em 2026-12-21, à espera da avaliação do responsável; traduzidos e conferidos: v05, v06, v07, v08",
+    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lote 2-04 (v09, v10, v11) entregue, aguardando a avaliação do responsável; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11",
+    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lote 2-04 (v09, v10, v11) aprovado em 2026-12-21; lote 2-05 (v12, v13, v14) entregue, aguardando a avaliação do responsável; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14",
+    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11) e 2-05 (v12, v13, v14) aprovados em 2026-12-21; lote 2-06 (v15, v16, v17) entregue, aguardando a avaliação do responsável; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17",
+    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14) e 2-06 (v15, v16, v17) aprovados em 2026-12-21; lote 2-07 (v18, v19, v20) entregue, aguardando a avaliação do responsável; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20",
+    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17) e 2-07 (v18, v19, v20) aprovados em 2026-12-21; lote 2-08 (v21, v22, v23) entregue, aguardando a avaliação do responsável; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23",
+    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20) e 2-08 (v21, v22, v23) aprovados em 2026-12-21; lote 2-09 (v24, v25, v26) entregue, aguardando a avaliação do responsável; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26",
+    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20), 2-08 (v21, v22, v23) e 2-09 (v24, v25, v26) aprovados em 2026-12-21; oficina de tradução montada (oficina/): ciclo 1, v27, aguardando a tradução; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26",
+    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20), 2-08 (v21, v22, v23) e 2-09 (v24, v25, v26) aprovados em 2026-12-21; oficina de tradução, ciclo 1 (2-10, v27) entregue, aguardando a avaliação do responsável; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27",
+    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20), 2-08 (v21, v22, v23) e 2-09 (v24, v25, v26) aprovados em 2026-12-21; oficina de tradução: ciclo 1 (2-10, v27) aprovado em 2026-12-21, ciclo 2 (2-11, v28) aprovado em 2026-12-22, ciclo 3 (2-12, lote de dez, v29 a v38) fechado em 2026-12-22 (nove aprovados na revisão 2 do lote; o v33 na conferência da resposta à revisão 2 do v33); ciclo 4 (v39 a v48, fluxo novo: o tradutor só traduz, o revisor aplica as correções) preparado, aguarda a autorização do responsável; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v34, v35, v36, v37, v38, v33",
+    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20), 2-08 (v21, v22, v23) e 2-09 (v24, v25, v26) aprovados em 2026-12-21; oficina de tradução: ciclo 1 (2-10, v27) aprovado em 2026-12-21, ciclo 2 (2-11, v28) aprovado em 2026-12-22, ciclo 3 (2-12, lote de dez, v29 a v38) fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 4 (2-13, v39 a v48, fluxo novo: o tradutor só traduz, o revisor aplica as correções) autorizado em 2026-12-22, com o tradutor; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v34, v35, v36, v37, v38, v33",
+    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20), 2-08 (v21, v22, v23) e 2-09 (v24, v25, v26) aprovados em 2026-12-21; oficina de tradução: ciclo 1 (2-10, v27) aprovado em 2026-12-21, ciclo 2 (2-11, v28) aprovado em 2026-12-22, ciclo 3 (2-12, lote de dez, v29 a v38) fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 4 (2-13, v39 a v48, fluxo novo: o tradutor só traduz, o revisor aplica as correções) autorizado em 2026-12-22, revisado e fechado em 2026-12-22; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v34, v35, v36, v37, v38, v33, v39, v40, v41, v42, v43, v44, v45, v46, v47, v48",
+    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20), 2-08 (v21, v22, v23) e 2-09 (v24, v25, v26) aprovados em 2026-12-21; oficina de tradução: ciclo 1 (2-10, v27) aprovado em 2026-12-21, ciclo 2 (2-11, v28) aprovado em 2026-12-22, ciclo 3 (2-12, lote de dez, v29 a v38) fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 4 (2-13, v39 a v48, fluxo novo: o tradutor só traduz, o revisor aplica as correções) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 5 (2-14, v49 a v58) autorizado em 2026-12-22, com o tradutor; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v34, v35, v36, v37, v38, v33, v39, v40, v41, v42, v43, v44, v45, v46, v47, v48",
+    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20), 2-08 (v21, v22, v23) e 2-09 (v24, v25, v26) aprovados em 2026-12-21; oficina de tradução: ciclo 1 (2-10, v27) aprovado em 2026-12-21, ciclo 2 (2-11, v28) aprovado em 2026-12-22, ciclo 3 (2-12, lote de dez, v29 a v38) fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 4 (2-13, v39 a v48, fluxo novo: o tradutor só traduz, o revisor aplica as correções) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 5 (2-14, v49 a v58, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v34, v35, v36, v37, v38, v33, v39, v40, v41, v42, v43, v44, v45, v46, v47, v48, v49, v50, v51, v52, v53, v54, v55, v56, v57, v58",
+    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20), 2-08 (v21, v22, v23) e 2-09 (v24, v25, v26) aprovados em 2026-12-21; oficina de tradução: ciclo 1 (2-10, v27) aprovado em 2026-12-21, ciclo 2 (2-11, v28) aprovado em 2026-12-22, ciclo 3 (2-12, lote de dez, v29 a v38) fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 4 (2-13, v39 a v48, fluxo novo: o tradutor só traduz, o revisor aplica as correções) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 5 (2-14, v49 a v58, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 6 (2-15, v59 a v68) autorizado em 2026-12-22, com o tradutor; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v34, v35, v36, v37, v38, v33, v39, v40, v41, v42, v43, v44, v45, v46, v47, v48, v49, v50, v51, v52, v53, v54, v55, v56, v57, v58",
+    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20), 2-08 (v21, v22, v23) e 2-09 (v24, v25, v26) aprovados em 2026-12-21; oficina de tradução: ciclo 1 (2-10, v27) aprovado em 2026-12-21, ciclo 2 (2-11, v28) aprovado em 2026-12-22, ciclo 3 (2-12, lote de dez, v29 a v38) fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 4 (2-13, v39 a v48, fluxo novo: o tradutor só traduz, o revisor aplica as correções) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 5 (2-14, v49 a v58, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 6 (2-15, v59 a v68, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v34, v35, v36, v37, v38, v33, v39, v40, v41, v42, v43, v44, v45, v46, v47, v48, v49, v50, v51, v52, v53, v54, v55, v56, v57, v58, v59, v60, v61, v62, v63, v64, v65, v66, v67, v68",
+    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20), 2-08 (v21, v22, v23) e 2-09 (v24, v25, v26) aprovados em 2026-12-21; oficina de tradução: ciclo 1 (2-10, v27) aprovado em 2026-12-21, ciclo 2 (2-11, v28) aprovado em 2026-12-22, ciclo 3 (2-12, lote de dez, v29 a v38) fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 4 (2-13, v39 a v48, fluxo novo: o tradutor só traduz, o revisor aplica as correções) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 5 (2-14, v49 a v58, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 6 (2-15, v59 a v68, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 7 (2-16, v69 a v78) autorizado em 2026-12-22, com o tradutor; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v34, v35, v36, v37, v38, v33, v39, v40, v41, v42, v43, v44, v45, v46, v47, v48, v49, v50, v51, v52, v53, v54, v55, v56, v57, v58, v59, v60, v61, v62, v63, v64, v65, v66, v67, v68",
+    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20), 2-08 (v21, v22, v23) e 2-09 (v24, v25, v26) aprovados em 2026-12-21; oficina de tradução: ciclo 1 (2-10, v27) aprovado em 2026-12-21, ciclo 2 (2-11, v28) aprovado em 2026-12-22, ciclo 3 (2-12, lote de dez, v29 a v38) fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 4 (2-13, v39 a v48, fluxo novo: o tradutor só traduz, o revisor aplica as correções) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 5 (2-14, v49 a v58, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 6 (2-15, v59 a v68, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 7 (2-16, v69 a v78, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v34, v35, v36, v37, v38, v33, v39, v40, v41, v42, v43, v44, v45, v46, v47, v48, v49, v50, v51, v52, v53, v54, v55, v56, v57, v58, v59, v60, v61, v62, v63, v64, v65, v66, v67, v68, v69, v70, v71, v72, v73, v74, v75, v76, v77, v78",
+    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20), 2-08 (v21, v22, v23) e 2-09 (v24, v25, v26) aprovados em 2026-12-21; oficina de tradução: ciclo 1 (2-10, v27) aprovado em 2026-12-21, ciclo 2 (2-11, v28) aprovado em 2026-12-22, ciclo 3 (2-12, lote de dez, v29 a v38) fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 4 (2-13, v39 a v48, fluxo novo: o tradutor só traduz, o revisor aplica as correções) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 5 (2-14, v49 a v58, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 6 (2-15, v59 a v68, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 7 (2-16, v69 a v78, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 8 (2-17, v79 a v85) autorizado em 2026-12-22, com o tradutor; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v34, v35, v36, v37, v38, v33, v39, v40, v41, v42, v43, v44, v45, v46, v47, v48, v49, v50, v51, v52, v53, v54, v55, v56, v57, v58, v59, v60, v61, v62, v63, v64, v65, v66, v67, v68, v69, v70, v71, v72, v73, v74, v75, v76, v77, v78",
+    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20), 2-08 (v21, v22, v23) e 2-09 (v24, v25, v26) aprovados em 2026-12-21; oficina de tradução: ciclo 1 (2-10, v27) aprovado em 2026-12-21, ciclo 2 (2-11, v28) aprovado em 2026-12-22, ciclo 3 (2-12, lote de dez, v29 a v38) fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 4 (2-13, v39 a v48, fluxo novo: o tradutor só traduz, o revisor aplica as correções) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 5 (2-14, v49 a v58, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 6 (2-15, v59 a v68, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 7 (2-16, v69 a v78, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 8 (2-17, v79 a v85, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-23; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v34, v35, v36, v37, v38, v33, v39, v40, v41, v42, v43, v44, v45, v46, v47, v48, v49, v50, v51, v52, v53, v54, v55, v56, v57, v58, v59, v60, v61, v62, v63, v64, v65, v66, v67, v68, v69, v70, v71, v72, v73, v74, v75, v76, v77, v78, v79, v80, v81, v82, v83, v84, v85",
+    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20), 2-08 (v21, v22, v23) e 2-09 (v24, v25, v26) aprovados em 2026-12-21; oficina de tradução: ciclo 1 (2-10, v27) aprovado em 2026-12-21, ciclo 2 (2-11, v28) aprovado em 2026-12-22, ciclo 3 (2-12, lote de dez, v29 a v38) fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 4 (2-13, v39 a v48, fluxo novo: o tradutor só traduz, o revisor aplica as correções) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 5 (2-14, v49 a v58, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 6 (2-15, v59 a v68, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 7 (2-16, v69 a v78, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 8 (2-17, v79 a v85, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-23 e aprovado pelo responsável em 2026-12-23; ciclo 9 (2-18, v01 a v04 e os dois textos de abertura de 1893) autorizado em 2026-12-23, com o tradutor; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v34, v35, v36, v37, v38, v33, v39, v40, v41, v42, v43, v44, v45, v46, v47, v48, v49, v50, v51, v52, v53, v54, v55, v56, v57, v58, v59, v60, v61, v62, v63, v64, v65, v66, v67, v68, v69, v70, v71, v72, v73, v74, v75, v76, v77, v78, v79, v80, v81, v82, v83, v84, v85",
+    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20), 2-08 (v21, v22, v23) e 2-09 (v24, v25, v26) aprovados em 2026-12-21; oficina de tradução: ciclo 1 (2-10, v27) aprovado em 2026-12-21, ciclo 2 (2-11, v28) aprovado em 2026-12-22, ciclo 3 (2-12, lote de dez, v29 a v38) fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 4 (2-13, v39 a v48, fluxo novo: o tradutor só traduz, o revisor aplica as correções) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 5 (2-14, v49 a v58, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 6 (2-15, v59 a v68, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 7 (2-16, v69 a v78, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 8 (2-17, v79 a v85, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-23 e aprovado pelo responsável em 2026-12-23; ciclo 9 (2-18, v01 a v04 e os dois textos de abertura de 1893) autorizado em 2026-12-23, revisado e fechado em 2026-12-23; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v34, v35, v36, v37, v38, v33, v39, v40, v41, v42, v43, v44, v45, v46, v47, v48, v49, v50, v51, v52, v53, v54, v55, v56, v57, v58, v59, v60, v61, v62, v63, v64, v65, v66, v67, v68, v69, v70, v71, v72, v73, v74, v75, v76, v77, v78, v79, v80, v81, v82, v83, v84, v85, v01, v02, v03, v04, v00-prefacio-1893, v00-aprovacoes-1893",
+    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20), 2-08 (v21, v22, v23) e 2-09 (v24, v25, v26) aprovados em 2026-12-21; oficina de tradução: ciclo 1 (2-10, v27) aprovado em 2026-12-21, ciclo 2 (2-11, v28) aprovado em 2026-12-22, ciclo 3 (2-12, lote de dez, v29 a v38) fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 4 (2-13, v39 a v48, fluxo novo: o tradutor só traduz, o revisor aplica as correções) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 5 (2-14, v49 a v58, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 6 (2-15, v59 a v68, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 7 (2-16, v69 a v78, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 8 (2-17, v79 a v85, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-23 e aprovado pelo responsável em 2026-12-23; ciclo 9 (2-18, v01 a v04 e os dois textos de abertura de 1893) autorizado em 2026-12-23, revisado e fechado em 2026-12-23 e aprovado pelo responsável em 2026-12-23; correção do francês de v04, §22 (2-19), concluída e aprovada em 2026-12-23; tradução completa (os 85 sermões e os dois textos de abertura de 1893); a integração ao site (2-02) e a distribuição no calendário (Etapa 3) aguardam a autorização do responsável; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v34, v35, v36, v37, v38, v33, v39, v40, v41, v42, v43, v44, v45, v46, v47, v48, v49, v50, v51, v52, v53, v54, v55, v56, v57, v58, v59, v60, v61, v62, v63, v64, v65, v66, v67, v68, v69, v70, v71, v72, v73, v74, v75, v76, v77, v78, v79, v80, v81, v82, v83, v84, v85, v01, v02, v03, v04, v00-prefacio-1893, v00-aprovacoes-1893",
+    "em andamento: iniciada em 2026-12-21; piloto (2-01) aprovado em 2026-12-21; lote 2-03 (v07, v08) e revisão das vírgulas (2-03b) entregues; lotes 2-04 (v09, v10, v11), 2-05 (v12, v13, v14), 2-06 (v15, v16, v17), 2-07 (v18, v19, v20), 2-08 (v21, v22, v23) e 2-09 (v24, v25, v26) aprovados em 2026-12-21; oficina de tradução: ciclo 1 (2-10, v27) aprovado em 2026-12-21, ciclo 2 (2-11, v28) aprovado em 2026-12-22, ciclo 3 (2-12, lote de dez, v29 a v38) fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 4 (2-13, v39 a v48, fluxo novo: o tradutor só traduz, o revisor aplica as correções) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 5 (2-14, v49 a v58, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 6 (2-15, v59 a v68, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 7 (2-16, v69 a v78, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-22 e aprovado pelo responsável em 2026-12-22; ciclo 8 (2-17, v79 a v85, fluxo novo) autorizado em 2026-12-22, revisado e fechado em 2026-12-23 e aprovado pelo responsável em 2026-12-23; ciclo 9 (2-18, v01 a v04 e os dois textos de abertura de 1893) autorizado em 2026-12-23, revisado e fechado em 2026-12-23 e aprovado pelo responsável em 2026-12-23; correção do francês de v04, §22 (2-19), concluída e aprovada em 2026-12-23; tradução completa (os 85 sermões e os dois textos de abertura de 1893); integração ao site (2-02) feita em prévia em 2026-12-23, com a distribuição (Etapa 3, 3-03); a publicação aguarda a autorização do responsável; traduzidos e conferidos: v05, v06, v07, v08, v09, v10, v11, v12, v13, v14, v15, v16, v17, v18, v19, v20, v21, v22, v23, v24, v25, v26, v27, v28, v29, v30, v31, v32, v34, v35, v36, v37, v38, v33, v39, v40, v41, v42, v43, v44, v45, v46, v47, v48, v49, v50, v51, v52, v53, v54, v55, v56, v57, v58, v59, v60, v61, v62, v63, v64, v65, v66, v67, v68, v69, v70, v71, v72, v73, v74, v75, v76, v77, v78, v79, v80, v81, v82, v83, v84, v85, v01, v02, v03, v04, v00-prefacio-1893, v00-aprovacoes-1893"
+   ],
+   "iniciada_em": "2026-12-21",
+   "autorizacao": "«Pode merger sim, mas vamos seguir um caminho de traduziu um sermão, já faz um commit. Caso bate 100% aí a chance de perder algo fica mais reduzida. Podemos?» (responsável, 2026-12-21), em resposta à proposta da tarefa 2-01 (critérios e piloto de Natal) e do merge do PR #1.",
+   "regra_de_commit": "Um commit e push a cada sermão traduzido e conferido (decisão do responsável, 2026-12-21).",
+   "criterios": "TRADUCAO.md (propostos na 2-01; aprovados pelo responsável em 2026-12-21 com o piloto v05 e v06; valem para todos os sermões)",
+   "ferramenta": "ferramentas/homilias/vianney/traducao.py (medir, conferir; desde 2026-12-21, para a oficina de tradução: medir-rascunho, verificar-espec e registrar)",
+   "tarefas": [
+    {
+     "id": "2-01",
+     "nome": "Critérios e piloto",
+     "descricao": "Critérios de tradução e glossário (TRADUCAO.md), ferramenta de verificação e tradução dos dois sermões de Natal (v05, v06), cada um com segunda leitura e conferência registrada; parada para a avaliação do responsável.",
+     "sermoes": [
+      "v05",
+      "v06"
+     ],
+     "aprovada_em": "2026-12-21",
+     "avaliacao": "«Aprovou sim, pode prosseguir. Lembrar que o projeto é para uso pessoal, mas sugiro vc deixar um log documentado, não precisa estar publicado no site, mas no projeto, explicando suas escolhas de tradução.» (responsável, 2026-12-21), em resposta à pergunta «Aprova os critérios e o estilo do piloto para seguir com a tradução?»"
+    },
+    {
+     "id": "2-02",
+     "nome": "Integração no site",
+     "descricao": "Os sermões traduzidos no catálogo geral do site, sem datas (a distribuição é a Etapa 3), com prévia e aprovação do responsável antes do merge em main.",
+     "estado": "concluída e publicada em 2026-12-23: os 85 sermões no site, primeiro em prévia e, no mesmo dia, publicados com autorização expressa do responsável",
+     "historico_do_estado": [
+      "não iniciada: depende de autorização própria do responsável",
+      "concluída em prévia em 2026-12-23, junto com a 3-03: os 85 sermões no site, só com a prévia ligada (endereço com ?previa); a publicação (merge em main) aguarda a autorização do responsável"
+     ],
+     "autorizacao": "«Autorizar prévia» (responsável, 2026-12-23), em resposta à pergunta «Autoriza a integração ao site (2-02) com a distribuição (3-03), em prévia?», depois do relatório da 3-02.",
+     "resultado": {
+      "indice": "85 entradas «vianney-vNN» em dados/homilias/indice.json, estado «previa», geradas por ferramentas/homilias/aplicar_distribuicao.mjs; autor «joao-maria-vianney» e obra «vianney-sermons»",
+      "texto": "a própria tradução (portugues/vNN.txt), sem cópia nem camada nova",
+      "pagina": "js/homilias.js lê o formato da tradução (cabeçalho, epígrafe, parágrafos, chamadas [^N] e notas com a origem); js/app.js mostra a página do sermão, com a fonte, a ressalva dos inéditos e o aviso de que o texto precisa de revisão humana",
+      "catalogo": "os 85 no catálogo geral, só na prévia; sem a prévia, o catálogo continua a mostrar Vianney «em preparação», e a página Sobre foi atualizada (tradução do projeto, ainda não publicada)",
+      "fora": "os dois textos de abertura de 1893 (aprovações e prefácio) não entram: a autorização cobriu os 85 sermões"
+     },
+     "publicacao": {
+      "data": "2026-12-23",
+      "aprovacao": "«pode merger e publicar oficialmente» (responsável, 2026-12-23), depois do relatório da prévia (2-02 e 3-03) e das telas do site em prévia",
+      "merge": "ramo claude/vianney-etapa2 no main, com a mesma autorização"
+     }
+    },
+    {
+     "id": "2-03",
+     "nome": "Lote 1: 1º domingo do ano e Epifania",
+     "descricao": "Tradução de v07 e v08, cada um com segunda leitura, conferência registrada, entrada no diário e um commit; parada para a avaliação do responsável.",
+     "sermoes": [
+      "v07",
+      "v08"
+     ],
+     "autorizacao": "«Aprovou sim, pode prosseguir.» (responsável, 2026-12-21), depois do relatório do piloto, que propunha seguir em lotes de 2 ou 3 sermões, começando por v07 e v08."
+    },
+    {
+     "id": "2-03b",
+     "nome": "Revisão das vírgulas de v05, v06 e v07",
+     "descricao": "Revisão só da pontuação dos três primeiros sermões traduzidos, parágrafo a parágrafo, ao lado do francês, pelo critério aprovado (a pontuação de 1883 fica sempre que o português a admite). Registrada em cada revisao-traducao/vNN.json, sem apagar a segunda leitura, e no diário; um commit por sermão; parada para a avaliação do responsável.",
+     "sermoes": [
+      "v05",
+      "v06",
+      "v07"
+     ],
+     "autorizacao": "«Pode fazer sim» (responsável, 2026-12-21), em resposta à pergunta «Faço a revisão de vírgulas em v05, v06 e v07 antes de seguir para o próximo lote?», depois do relatório do lote 2-03, que mostrou vírgulas a mais em relação a 1883 nesses três sermões.",
+     "concluida_em": "2026-12-21",
+     "resultado": {
+      "v05": "130 mudanças de pontuação",
+      "v06": "92 mudanças de pontuação",
+      "v07": "112 mudanças de pontuação (uma delas devolve «sem o que» por «sans quoi»); um aviso novo de frases em §13, examinado"
+     },
+     "seguimento": "«Sim, pode seguir» (responsável, 2026-12-21), em resposta à pergunta «Autoriza a tradução do próximo lote, v09 a v11?», feita no relatório da 2-03b."
+    },
+    {
+     "id": "2-04",
+     "nome": "Lote 2: segundo e terceiro domingos depois da Epifania",
+     "descricao": "Tradução de v09, v10 e v11, já com a pontuação de 1883 desde a primeira redação; cada um com segunda leitura, conferência registrada, entrada no diário e um commit; parada para a avaliação do responsável.",
+     "sermoes": [
+      "v09",
+      "v10",
+      "v11"
+     ],
+     "autorizacao": "«Sim, pode seguir» (responsável, 2026-12-21), em resposta à pergunta «Autoriza a tradução do próximo lote, v09 a v11?», depois do relatório da revisão das vírgulas (2-03b).",
+     "concluida_em": "2026-12-21",
+     "resultado": {
+      "v09": "traduzido e conferido (revisao-traducao/v09.json): 6 mudanças na segunda leitura, 20 dúvidas registradas, 10 avisos de frases examinados",
+      "v10": "traduzido e conferido (revisao-traducao/v10.json): 5 mudanças na segunda leitura, 14 dúvidas registradas, 2 avisos de frases examinados",
+      "v11": "traduzido e conferido (revisao-traducao/v11.json): 2 mudanças na segunda leitura, 16 dúvidas registradas, 12 avisos examinados (11 de frases, 1 do título francês da nota 2)"
+     },
+     "situacao": "entregue e aprovada pelo responsável em 2026-12-21",
+     "aprovacao": "«Aprovar e seguir» (responsável, 2026-12-21), em resposta à pergunta «Aprova o lote 2-04 e autoriza o próximo lote?», feita no relatório da 2-04."
+    },
+    {
+     "id": "2-05",
+     "nome": "Lote 3: quarto domingo depois da Epifania, Sexagésima e Quarta-feira de Cinzas",
+     "descricao": "Tradução de v12, v13 e v14, os três sermões seguintes na ordem do tomo 1, até a Quarta-feira de Cinzas; pontuação de 1883 desde a primeira redação; cada um com segunda leitura, conferência registrada, entrada no diário e um commit; parada para a avaliação do responsável.",
+     "sermoes": [
+      "v12",
+      "v13",
+      "v14"
+     ],
+     "autorizacao": "«Aprovar e seguir» (responsável, 2026-12-21), em resposta à pergunta «Aprova o lote 2-04 e autoriza o próximo lote?», feita no relatório da 2-04.",
+     "concluida_em": "2026-12-21",
+     "resultado": {
+      "v12": "traduzido e conferido (revisao-traducao/v12.json): 1 mudança na segunda leitura, 11 dúvidas registradas, 8 avisos de frases examinados",
+      "v13": "traduzido e conferido (revisao-traducao/v13.json): 16 mudanças na segunda leitura, 17 dúvidas registradas, 9 avisos examinados (8 de frases, 1 do título francês da nota 7)",
+      "v14": "traduzido e conferido (revisao-traducao/v14.json): 4 mudanças na segunda leitura, 28 dúvidas registradas, 17 avisos examinados (8 de frases, 4 de razão de palavras, 4 de palavras francesas nas notas, 1 de «meus irmãos»); sermão inédito de 1893, com a ressalva V1 levada para a tradução"
+     },
+     "situacao": "entregue e aprovada pelo responsável em 2026-12-21",
+     "aprovacao": "«Aprovar e seguir» (responsável, 2026-12-21), em resposta à pergunta «Aprova o lote 2-05 e autoriza o próximo lote?», feita no relatório da 2-05."
+    },
+    {
+     "id": "2-06",
+     "nome": "Lote 4: primeiro e segundo domingos da Quaresma",
+     "descricao": "Tradução de v15, v16 e v17, os três sermões seguintes na ordem do tomo 1 (v17 é inédito de 1893 e leva a ressalva V1); pontuação de 1883 desde a primeira redação (em v17, a do francês de partida); cada um com segunda leitura, conferência registrada, entrada no diário e um commit; parada para a avaliação do responsável.",
+     "sermoes": [
+      "v15",
+      "v16",
+      "v17"
+     ],
+     "autorizacao": "«Aprovar e seguir» (responsável, 2026-12-21), em resposta à pergunta «Aprova o lote 2-05 e autoriza o próximo lote?», feita no relatório da 2-05.",
+     "concluida_em": "2026-12-21",
+     "resultado": {
+      "v15": "traduzido e conferido (revisao-traducao/v15.json): 3 mudanças na segunda leitura, 27 dúvidas registradas, 3 avisos examinados (1 de frases, 1 de razão de palavras, 1 de palavra francesa na nota 9)",
+      "v16": "traduzido e conferido (revisao-traducao/v16.json): 5 mudanças na segunda leitura, 29 dúvidas registradas, 4 avisos examinados (3 de frases, 1 de razão de palavras)",
+      "v17": "traduzido e conferido (revisao-traducao/v17.json): 10 mudanças na segunda leitura (uma delas restitui uma frase que faltava em §32), 45 dúvidas registradas, 6 avisos examinados (2 de frases, 3 de razão de palavras, 1 de «meus irmãos»); sermão inédito de 1893, com a ressalva V1 levada para a tradução"
+     },
+     "situacao": "entregue e aprovada pelo responsável em 2026-12-21",
+     "aprovacao": "«Pelo que vi seu processo de tradução está fiel, maduro, bem responsável e filológico, desde que mantenha uma boa documentaçao do diário de tradução podemos seguir este sistema» (responsável, 2026-12-21), depois do relatório da 2-06; em seguida, «Continuar pausado» e, na retomada, «Pode continuar», em resposta à pergunta «Começo o lote 2-07 (v18, v19, v20) agora ou continuamos pausados?»."
+    },
+    {
+     "id": "2-07",
+     "nome": "Lote 5: quarto domingo da Quaresma e domingo da Paixão",
+     "descricao": "Tradução de v18, v19 e v20, os três sermões seguintes na ordem do tomo 1 (todos revistos pela edição de 1883); pontuação de 1883 desde a primeira redação; cada um com segunda leitura, conferência registrada, entrada no diário e um commit; parada para a avaliação do responsável.",
+     "sermoes": [
+      "v18",
+      "v19",
+      "v20"
+     ],
+     "autorizacao": "«Pode continuar» (responsável, 2026-12-21), em resposta à pergunta «Começo o lote 2-07 (v18, v19, v20) agora ou continuamos pausados?»; condição posta na aprovação da 2-06: manter uma boa documentação do diário de tradução.",
+     "concluida_em": "2026-12-21",
+     "resultado": {
+      "v18": "traduzido e conferido (revisao-traducao/v18.json): 2 mudanças na segunda leitura, 21 dúvidas registradas, 5 avisos examinados (todos de frases); sermão inacabado, a tradução para no mesmo ponto",
+      "v19": "traduzido e conferido (revisao-traducao/v19.json): 18 mudanças na segunda leitura, 51 dúvidas registradas, 9 avisos examinados (todos de frases)",
+      "v20": "traduzido e conferido (revisao-traducao/v20.json): 2 mudanças na segunda leitura, 45 dúvidas registradas, 8 avisos examinados (todos de frases); sermão inacabado, com uma nota de 1883 (nota 4); a verificação da epígrafe passou a aceitar a chamada de nota depois da referência"
+     },
+     "situacao": "entregue e aprovada pelo responsável em 2026-12-21",
+     "aprovacao": "«Aprovar e seguir» (responsável, 2026-12-21), em resposta à pergunta «Aprova o lote 2-07 e autoriza o próximo lote?», depois do relatório da 2-07."
+    },
+    {
+     "id": "2-08",
+     "nome": "Lote 6: Quinta-feira Santa, Sexta-feira Santa e domingo de Quasímodo",
+     "descricao": "Tradução de v21, v22 e v23: os dois últimos sermões do tomo 1 e o primeiro do tomo 2, na ordem dos tomos (todos revistos pela edição de 1883); pontuação de 1883 desde a primeira redação; cada um com segunda leitura, conferência registrada, entrada no diário e um commit; parada para a avaliação do responsável.",
+     "sermoes": [
+      "v21",
+      "v22",
+      "v23"
+     ],
+     "autorizacao": "«Aprovar e seguir» (responsável, 2026-12-21), em resposta à pergunta «Aprova o lote 2-07 e autoriza o próximo lote?»; condição posta na aprovação da 2-06: manter uma boa documentação do diário de tradução.",
+     "concluida_em": "2026-12-21",
+     "resultado": {
+      "v21": "traduzido e conferido (revisao-traducao/v21.json): 4 mudanças na segunda leitura, 44 dúvidas registradas, 4 avisos examinados (1 de frases, 1 de «meus irmãos», 2 de palavras francesas que ficam em francês nas notas: o título de um livro e o nome «Milagre des Billettes»); 11 notas (8 de 1893, 3 de 1883)",
+      "v22": "traduzido e conferido (revisao-traducao/v22.json): 3 mudanças (1 na segunda leitura e 2, depois do commit, para pôr no plural o singular dito ao auditório, como em v10), 36 dúvidas registradas, 4 avisos examinados (todos de frases)",
+      "v23": "traduzido e conferido (revisao-traducao/v23.json): primeiro sermão do tomo 2; 10 mudanças na segunda leitura, 30 dúvidas registradas, 2 avisos examinados (ambos de frases); o parêntese aberto e não fechado de 1883 (V11) mantido, com a nota do projeto"
+     },
+     "situacao": "entregue e aprovada pelo responsável em 2026-12-21",
+     "aprovacao": "«Aprovar e seguir» (responsável, 2026-12-21), em resposta à pergunta «Aprova o lote 2-08 e autoriza o próximo lote?», depois do relatório da 2-08."
+    },
+    {
+     "id": "2-09",
+     "nome": "Lote 7: segundo, terceiro e quinto domingos depois da Páscoa",
+     "descricao": "Tradução de v24, v25 e v26: o segundo, o terceiro e o quarto sermões do tomo 2, na ordem dos tomos (todos revistos pela edição de 1883); pontuação de 1883 desde a primeira redação; cada um com segunda leitura, conferência registrada, entrada no diário e um commit; parada para a avaliação do responsável.",
+     "sermoes": [
+      "v24",
+      "v25",
+      "v26"
+     ],
+     "autorizacao": "«Aprovar e seguir» (responsável, 2026-12-21), em resposta à pergunta «Aprova o lote 2-08 e autoriza o próximo lote?»; condição posta na aprovação da 2-06: manter uma boa documentação do diário de tradução.",
+     "concluida_em": "2026-12-21",
+     "resultado": {
+      "v24": "traduzido e conferido (revisao-traducao/v24.json): 2 mudanças na segunda leitura, 35 dúvidas registradas, 4 avisos examinados (todos de frases); 12 notas (9 de 1893, 3 de 1883)",
+      "v25": "traduzido e conferido (revisao-traducao/v25.json): 1 mudança na segunda leitura, 21 dúvidas registradas, 3 avisos examinados (todos de frases); sem notas",
+      "v26": "traduzido e conferido (revisao-traducao/v26.json): nenhuma mudança na segunda leitura, 24 dúvidas registradas, 2 avisos examinados (ambos de frases); 6 notas (1 do projeto, 3 de 1893, 2 de 1883); o parêntese aberto e não fechado de 1883 (V11) mantido, com a nota do projeto; durante a pausa pedida pelo responsável, o rascunho ficou guardado como revisao-traducao/v26.rascunho.txt (commit 597b239) e voltou para portugues/v26.txt com a conferência"
+     },
+     "situacao": "entregue e aprovada pelo responsável em 2026-12-21",
+     "aprovacao": "«Aprovar lote 2-09» (responsável, 2026-12-21), em resposta à pergunta «Aprova o lote 2-09 (v24, v25, v26)?», depois do relatório da 2-09 e da montagem da oficina de tradução."
+    },
+    {
+     "id": "2-10",
+     "nome": "Oficina, ciclo 1: Rogações, procissões, abstinência e Quatro Têmporas",
+     "descricao": "Tradução de v27 (quinto sermão do tomo 2, revisto pela edição de 1883) na oficina de tradução: primeira redação, especificação da conferência e diário de trabalho pelo modelo tradutor; revisão ao lado do francês nesta conversa, com itens numerados e veredito; fechamento (passagem para portugues/, conferência registrada, entrada no diário oficial) pelo revisor; um commit por etapa.",
+     "sermoes": [
+      "v27"
+     ],
+     "autorizacao": "decisão do responsável de 2026-12-21 que criou a oficina de tradução (etapa_2.oficina_de_traducao), com v27 como primeiro ciclo; aprovação do lote 2-09 registrada antes do início («Aprovar lote 2-09»).",
+     "revisoes": [
+      "revisão 1 (2026-12-21): DEVOLVIDO — 3 correções no texto (tratamento de §4, regência de §5, colocação do pronome em §4) e 7 de documentação (40 citações do diário que não estavam nos textos, categorias, mudanças que faltavam na especificação, exame do aviso de §18, precedentes da epígrafe, plano, entrada do diário)",
+      "revisão 2 (2026-12-21): APROVADO PARA FECHAMENTO — os 10 itens aplicados; verificações limpas (medir-rascunho, verificar-espec, verificar-diario, testes)"
+     ],
+     "concluida_em": "2026-12-21",
+     "resultado": {
+      "v27": "traduzido e conferido (revisao-traducao/v27.json): 8 mudanças registradas (4 da segunda leitura do tradutor, 4 da revisão; uma quinta mudança da segunda leitura, em §3, sem o texto anterior guardado, fica só no diário de trabalho), 38 dúvidas registradas, 5 avisos examinados (todos de frases); 10 notas (5 de 1893, 5 de 1883)"
+     },
+     "situacao": "entregue e aprovada pelo responsável em 2026-12-21",
+     "aprovacao": "«Aprovar e seguir v28» (responsável, 2026-12-21), em resposta à pergunta «Aprova v27 e autoriza o ciclo 2 (v28)?», depois do relatório do fechamento de v27."
+    },
+    {
+     "id": "2-11",
+     "nome": "Oficina, ciclo 2: Para o dia da Ascensão",
+     "descricao": "Tradução de v28 (sexto sermão do tomo 2, revisto pela edição de 1883) na oficina de tradução: primeira redação, especificação da conferência e diário de trabalho pelo modelo tradutor; revisão ao lado do francês nesta conversa, com itens numerados e veredito; fechamento (passagem para portugues/, conferência registrada, entrada no diário oficial) pelo revisor; um commit por etapa.",
+     "sermoes": [
+      "v28"
+     ],
+     "autorizacao": "«Aprovar e seguir v28» (responsável, 2026-12-21).",
+     "revisoes": [
+      "revisão 1 (2026-12-22): DEVOLVIDO — 10 itens de texto (o «o senhor» do fiel ao pregador em §11 e §15; a vírgula depois do adjunto anteposto, que a primeira redação tirava por uma leitura errada de R-v27-04; «il ne faudrait pas» em §10; «par son seul amour» em §6; o «comme» omitido em §3; «déranger» em §12; «fâché» → «pesaroso»; os parênteses de §13; a epígrafe; miúdos) e 1 de documentação",
+      "revisão 2 (2026-12-22): APROVADO PARA FECHAMENTO — os 11 itens aplicados, com a varredura das vírgulas; verificações limpas (medir-rascunho, verificar-espec, verificar-diario, testes)"
+     ],
+     "concluida_em": "2026-12-22",
+     "resultado": {
+      "v28": "traduzido e conferido (revisao-traducao/v28.json): 39 mudanças registradas (11 da segunda leitura do tradutor, 28 da revisão), 26 dúvidas registradas, 1 aviso examinado (frases, §9); 1 nota (1883, do próprio Vianney)"
+     },
+     "situacao": "entregue e aprovada pelo responsável em 2026-12-22",
+     "aprovacao": "«Aprovar v28 e seguir» (responsável, 2026-12-22), em resposta à pergunta «Aprova o v28 fechado e autoriza enviar ao Sonnet o lote do v29 ao v38?», depois do relatório do fechamento de v28."
+    },
+    {
+     "id": "2-12",
+     "nome": "Oficina, ciclo 3: lote de dez sermões (v29 a v38)",
+     "descricao": "Tradução de v29 a v38 (do sétimo sermão do tomo 2 em diante, revistos pela edição de 1883) na oficina de tradução, em lote: os dez traduzidos em sequência pelo modelo tradutor, um commit por sermão; revisão dos dez de uma vez nesta conversa, com itens gerais e por sermão; resposta do tradutor sermão por sermão; fechamento pelo revisor (passagem para portugues/, conferência registrada, entrada no diário oficial), um sermão por commit.",
+     "sermoes": [
+      "v29",
+      "v30",
+      "v31",
+      "v32",
+      "v33",
+      "v34",
+      "v35",
+      "v36",
+      "v37",
+      "v38"
+     ],
+     "autorizacao": "«Acredito que podemos manter, mas precisamos ser mais longos. O Sonnet já traduzir 10, vc revisar e mandar o que deve ser corrigido.» (responsável, 2026-12-22); envio ao tradutor: «Aprovar v28 e seguir» (responsável, 2026-12-22).",
+     "revisoes": [
+      "revisão 1 do lote (2026-12-22): DEVOLVIDO, os dez — três causas gerais (R-L3-01, o tratamento nas falas dos relatos; R-L3-02, as fórmulas fixas da seção 6.3, com 97 «Ai!» e 24 «Pois bem!»; R-L3-03, as perguntas negativas que 1883 fecha com ponto), R-L3-04 (documentação) e 58 itens por sermão",
+      "revisão 2 do lote (2026-12-22): APROVADO PARA FECHAMENTO, os dez — todos os itens aplicados, nenhum contestado; medir-rascunho, verificar-espec, verificar-diario e testes limpos",
+      "revisão 2 do v33 (2026-12-22, no fechamento): DEVOLVIDO, só o v33 — duas respostas G da revisão 1 que mudavam o texto não foram aplicadas (G-04, «Saúde em Jesus Cristo»; G-05, «monturo», três vezes no §4); o veredito da revisão 2 do lote vale para os outros nove",
+      "conferência da resposta à revisão 2 do v33 (2026-12-22): os dois itens aplicados (R2-v33-01, «Saúde em Jesus Cristo»; R2-v33-02, «monturo», três vezes), com a especificação e o log atualizados; medir-rascunho, verificar-espec, verificar-diario e testes limpos; o v33 APROVADO PARA FECHAMENTO"
+     ],
+     "ferramenta": "aviso automático das fórmulas fixas (commit be7e233): medir-rascunho e o teste acusam, em cada parágrafo e nota, a fórmula da seção 6.3 sem a forma fixada e as formas excluídas; autorizado pelo responsável («Pode fazer o aviso automatico sim», 2026-12-22)",
+     "resultado": {
+      "v29": "traduzido e conferido (revisao-traducao/v29.json): 21 mudanças registradas (1 da segunda leitura do tradutor, 20 da revisão), 27 dúvidas registradas, 6 avisos examinados (frases em §13, §14, §15, §18; razão em §20; palavras francesas no título da nota 21); 24 notas (23 de 1893, 1 de 1883)",
+      "v30": "traduzido e conferido (revisao-traducao/v30.json): 29 mudanças registradas (todas da revisão), 30 dúvidas registradas, 6 avisos examinados (frases em §5, §15, §17, §21, §23; palavras francesas no título da nota 2); 20 notas (14 de 1893, 6 de 1883)",
+      "v31": "traduzido e conferido (revisao-traducao/v31.json): 20 mudanças registradas (todas da revisão), 30 dúvidas registradas, 1 aviso examinado (frases, §6); 23 notas (todas de 1893)",
+      "v32": "traduzido e conferido (revisao-traducao/v32.json): 15 mudanças registradas (todas da revisão), 30 dúvidas registradas, 1 aviso examinado (frases, §3); 20 notas (todas de 1893)",
+      "v34": "traduzido e conferido (revisao-traducao/v34.json): 44 mudanças registradas (11 da segunda leitura do tradutor, 33 da revisão), 30 dúvidas registradas, 5 avisos examinados (razão em §9, §11, §16; frases em §8, §26); 9 notas (6 de 1893, 3 de 1883)",
+      "v35": "traduzido e conferido (revisao-traducao/v35.json): 20 mudanças registradas (1 da segunda leitura do tradutor, 19 da revisão), 30 dúvidas registradas, 1 aviso examinado (frases, §1); 16 notas (15 de 1893, 1 do projeto)",
+      "v36": "traduzido e conferido (revisao-traducao/v36.json): 44 mudanças registradas (1 da segunda leitura do tradutor, 43 da revisão), 30 dúvidas registradas, 7 avisos examinados (frases em §12, §13, §17, §19, §21, §25; título francês na nota 4); 10 notas (9 de 1893, 1 de 1883)",
+      "v37": "traduzido e conferido (revisao-traducao/v37.json): 37 mudanças registradas (1 da segunda leitura do tradutor, 36 da revisão), 30 dúvidas registradas, 12 avisos examinados (frases em §4, §5, §6, §16, §17; razão em §9; «meus irmãos» em §10; latim, títulos e siglas nas notas 4, 5, 7, 11, 14); 17 notas (16 de 1893, 1 de 1883)",
+      "v38": "traduzido e conferido (revisao-traducao/v38.json): 30 mudanças registradas (todas da revisão), 30 dúvidas registradas, 5 avisos examinados (frases em §2, §7, §11, §15; título francês na nota 18); 20 notas (todas de 1893)",
+      "v33": "traduzido e conferido (revisao-traducao/v33.json): 34 mudanças registradas (30 da revisão 1, 4 da revisão 2 do v33), 30 dúvidas registradas, 4 avisos examinados (frases em §4, §7, §17; «meus irmãos» em §8); 13 notas (12 de 1893, 1 de 1883)"
+     },
+     "situacao": "entregue e aprovada pelo responsável em 2026-12-22",
+     "concluida_em": "2026-12-22",
+     "aprovacao": "«Aprovar e seguir» (responsável, 2026-12-22), em resposta à pergunta «O senhor aprova o lote v29 a v38 e autoriza o Sonnet a começar o v39 a v48?», depois do relatório do fechamento do lote e do fluxo novo."
+    },
+    {
+     "id": "2-13",
+     "nome": "Oficina, ciclo 4: lote de dez sermões (v39 a v48)",
+     "descricao": "Tradução de v39 a v48 (tomos 2 e 3, revistos pela edição de 1883) na oficina de tradução, no fluxo novo: os dez traduzidos em sequência pelo modelo tradutor, um commit por sermão, sem resposta à revisão; revisão dos dez de uma vez nesta conversa, com a decisão de cada pergunta G, as correções aplicadas pelo próprio revisor (traducao.py aplicar-revisao) e as lições para o lote seguinte; fechamento pelo revisor (passagem para portugues/, conferência registrada, entrada no diário oficial), um sermão por commit.",
+     "sermoes": [
+      "v39",
+      "v40",
+      "v41",
+      "v42",
+      "v43",
+      "v44",
+      "v45",
+      "v46",
+      "v47",
+      "v48"
+     ],
+     "autorizacao": "«Aprovar e seguir» (responsável, 2026-12-22), em resposta à pergunta «O senhor aprova o lote v29 a v38 e autoriza o Sonnet a começar o v39 a v48?»; o fluxo novo: «Os lotes de dez demoram, então não é ruim para mim, o que acho que quebra o fluxo é o Sonnet Aplicar as correções. Então o que acha dele traduzir os lotes de 10, depois vc recebe, vc altera com as correções, vc sobe. Ele fica apenas traduzindo.» e «Ajustar o fluxo» (responsável, 2026-12-22).",
+     "revisoes": [
+      "revisão do lote (2026-12-22): APROVADO PARA FECHAMENTO, os dez — 252 correções aplicadas pelo revisor com aplicar-revisao (tratamento, perguntas negativas que afirmam, formas da casa, decalques, gramática e notas), as decisões G de cada sermão e oito lições para o ciclo 5, em oficina/revisaoopus.md; cinco correções do próprio revisor, que trocavam «Como,» por «Como!», retiradas antes da aplicação (a forma da casa é «Como,», seção 6.3)",
+      "correção do revisor no fechamento do v41 (2026-12-22): R-v41-26, nota 22, «saint Macaire d’Egypte» → «São Macário do Egito», como no v26; registrada em oficina/revisaoopus.md",
+      "correção do revisor no fechamento do v44 (2026-12-22): R-v44-35 e R-v44-36, §17, corrigem a correção R-v44-20 do próprio revisor («Não é preciso contentar-se» → «Não nos devemos contentar em acusar-nos de ter faltado à nossa penitência»), porque «il ne faut pas» é aqui proibição; registrada em oficina/revisaoopus.md"
+     ],
+     "resultado": {
+      "v39": "traduzido e conferido (revisao-traducao/v39.json): 12 mudanças registradas (todas do revisor), 29 dúvidas registradas, 11 avisos examinados (frases em §3, §5, §7, §8, §9, §11, §12, §13, §16; palavra francesa em nota 1, nota 4); 7 notas (4 de 1893, 3 de 1883)",
+      "v40": "traduzido e conferido (revisao-traducao/v40.json): 13 mudanças registradas (todas do revisor), 31 dúvidas registradas, 8 avisos examinados (frases em §1, §4, §7, §15, §21; palavra francesa em nota 5, nota 9, nota 11); 11 notas (10 de 1893, 1 de 1883)",
+      "v41": "traduzido e conferido (revisao-traducao/v41.json): 26 mudanças registradas (todas do revisor), 30 dúvidas registradas, 5 avisos examinados (frases em §4; palavra francesa em nota 9, nota 11, nota 21, nota 22); 28 notas (24 de 1893, 4 de 1883)",
+      "v42": "traduzido e conferido (revisao-traducao/v42.json): 28 mudanças registradas (todas do revisor), 30 dúvidas registradas, 7 avisos examinados (frases em §8, §9, §13, §18; razão de palavras em §6; «meus irmãos» em §10; palavra francesa em nota 15); 17 notas (16 de 1893, 1 de 1883)",
+      "v43": "traduzido e conferido (revisao-traducao/v43.json): 29 mudanças registradas (todas do revisor), 29 dúvidas registradas, 5 avisos examinados (frases em §1, §9, §16, §20; palavra francesa em nota 15); 16 notas (12 de 1893, 4 de 1883)",
+      "v44": "traduzido e conferido (revisao-traducao/v44.json): 36 mudanças registradas (todas do revisor), 29 dúvidas registradas, 7 avisos examinados (frases em §6, §10, §11, §13, §15; razão de palavras em §8, §12); 3 notas (2 de 1893, 1 de 1883)",
+      "v45": "traduzido e conferido (revisao-traducao/v45.json): 21 mudanças registradas (1 do tradutor na segunda leitura e 20 do revisor), 27 dúvidas registradas, 3 avisos examinados (frases em §23; palavra francesa em nota 12, nota 18); 45 notas (43 de 1893, 1 de 1883, 1 do projeto)",
+      "v46": "traduzido e conferido (revisao-traducao/v46.json): 36 mudanças registradas (todas do revisor), 31 dúvidas registradas, 11 avisos examinados (frases em §8, §10, §12, §14, §16, §20, §24, §27; razão de palavras em §21; palavra francesa em nota 10, nota 26); 30 notas (29 de 1893, 1 de 1883)",
+      "v47": "traduzido e conferido (revisao-traducao/v47.json): 26 mudanças registradas (todas do revisor), 28 dúvidas registradas, 10 avisos examinados (frases em §8, §11, §12, §13, §19; palavra francesa em nota 1, nota 11, nota 13, nota 14, nota 16); 16 notas (16 de 1893)",
+      "v48": "traduzido e conferido (revisao-traducao/v48.json): 29 mudanças registradas (todas do revisor), 26 dúvidas registradas, 5 avisos examinados (frases em §1, §10, §11, §17, §19); 17 notas (14 de 1893, 2 de 1883, 1 do projeto)"
+     },
+     "situacao": "entregue e aprovada pelo responsável em 2026-12-22",
+     "concluida_em": "2026-12-22",
+     "aprovacao": "«Claro, bom trabalho» (responsável, 2026-12-22), em resposta à pergunta «O senhor aprova o lote v39 a v48 e autoriza o ciclo 5 (v49 a v58)?», depois do relatório do fechamento do lote."
+    },
+    {
+     "id": "2-14",
+     "nome": "Oficina, ciclo 5: lote de dez sermões (v49 a v58)",
+     "descricao": "Tradução de v49 a v58 (tomo 3, revisto pela edição de 1883) na oficina de tradução, no fluxo novo: os dez traduzidos em sequência pelo modelo tradutor, um commit por sermão, sem resposta à revisão; revisão dos dez de uma vez nesta conversa, com a decisão de cada pergunta G, as correções aplicadas pelo próprio revisor (traducao.py aplicar-revisao) e as lições para o lote seguinte; fechamento pelo revisor (passagem para portugues/, conferência registrada, entrada no diário oficial), um sermão por commit.",
+     "sermoes": [
+      "v49",
+      "v50",
+      "v51",
+      "v52",
+      "v53",
+      "v54",
+      "v55",
+      "v56",
+      "v57",
+      "v58"
+     ],
+     "autorizacao": "«Claro, bom trabalho» (responsável, 2026-12-22), em resposta à pergunta «O senhor aprova o lote v39 a v48 e autoriza o ciclo 5 (v49 a v58)?», depois do relatório do fechamento do lote; o fluxo é o do ciclo 4 (fluxo_desde_ciclo_4).",
+     "revisoes": [
+      "revisão do lote (2026-12-22): APROVADO PARA FECHAMENTO, os dez — 186 correções aplicadas pelo revisor com aplicar-revisao (tratamento entre personagens, número no «vós» ao auditório, formas da casa, «se» indeterminado com pronome oblíquo, sentidos do francês, decalques e notas), as decisões G de cada sermão e nove lições para o ciclo 6, em oficina/revisaoopus.md; uma correção do próprio revisor (R-v58-24, que voltava ao francês o título do sermão do Padre Lejeune) retirada depois da aplicação, antes do fechamento, porque o ponto de atenção 7 do ciclo 5 e os sermões fechados (v46, v48) o traduzem"
+     ],
+     "resultado": {
+      "v49": "traduzido e conferido (revisao-traducao/v49.json): 7 mudanças registradas (todas do revisor), 24 dúvidas registradas, 6 avisos examinados (frases em §5, §7, §8, §12, §16; palavra francesa em nota 16); 23 notas (21 de 1893, 2 de 1883)",
+      "v50": "traduzido e conferido (revisao-traducao/v50.json): 21 mudanças registradas (todas do revisor), 25 dúvidas registradas, 4 avisos examinados (frases em §5, §13; razão de palavras em §10; palavra francesa em nota 9); 11 notas (10 de 1893, 1 de 1883)",
+      "v51": "traduzido e conferido (revisao-traducao/v51.json): 11 mudanças registradas (todas do revisor), 26 dúvidas registradas, 8 avisos examinados (frases em §4, §9, §11, §14, §15; palavra francesa em §18, nota 10, nota 17); 18 notas (18 de 1893)",
+      "v52": "traduzido e conferido (revisao-traducao/v52.json): 10 mudanças registradas (todas do revisor), 24 dúvidas registradas, 10 avisos examinados (frases em §6, §9, §13; palavra francesa em §8, nota 8, nota 11, nota 14, nota 16, nota 18, nota 35); 38 notas (35 de 1893, 3 de 1883)",
+      "v53": "traduzido e conferido (revisao-traducao/v53.json): 20 mudanças registradas (todas do revisor), 25 dúvidas registradas, 5 avisos examinados (frases em §3, §8, §13, §14, §17); 15 notas (15 de 1893)",
+      "v54": "traduzido e conferido (revisao-traducao/v54.json): 22 mudanças registradas (todas do revisor), 25 dúvidas registradas, 7 avisos examinados (frases em §4, §18, §24; «meus irmãos» em §23; palavra francesa em nota 8, nota 11, nota 21); 21 notas (18 de 1893, 3 de 1883)",
+      "v55": "traduzido e conferido (revisao-traducao/v55.json): 24 mudanças registradas (todas do revisor), 24 dúvidas registradas, 2 avisos examinados (frases em §12; palavra francesa em nota 18); 21 notas (21 de 1893)",
+      "v56": "traduzido e conferido (revisao-traducao/v56.json): 22 mudanças registradas (todas do revisor), 23 dúvidas registradas, 3 avisos examinados (frases em §2, §6, §16); 3 notas (2 de 1883, 1 de 1893)",
+      "v57": "traduzido e conferido (revisao-traducao/v57.json): 26 mudanças registradas (todas do revisor), 23 dúvidas registradas, 2 avisos examinados (frases em §5; palavra francesa em nota 13); 32 notas (31 de 1893, 1 de 1883)",
+      "v58": "traduzido e conferido (revisao-traducao/v58.json): 23 mudanças registradas (todas do revisor), 23 dúvidas registradas, 7 avisos examinados (frases em §14, §19; razão de palavras em §8; palavra francesa em nota 2, nota 12, nota 13, nota 19); 20 notas (20 de 1893)"
+     },
+     "situacao": "entregue e aprovada pelo responsável em 2026-12-22",
+     "concluida_em": "2026-12-22",
+     "aprovacao": "«Aprovar e seguir ciclo 6» (responsável, 2026-12-22), em resposta à pergunta «O senhor aprova o lote v49 a v58 e autoriza o ciclo 6 (v59 a v68)?», depois do relatório do fechamento do lote."
+    },
+    {
+     "id": "2-15",
+     "nome": "Oficina, ciclo 6: lote de dez sermões (v59 a v68)",
+     "descricao": "Tradução de v59 a v68 (fim do tomo 3 e começo do tomo 4, revistos pela edição de 1883) na oficina de tradução, no fluxo novo: os dez traduzidos em sequência pelo modelo tradutor, um commit por sermão, sem resposta à revisão; revisão dos dez de uma vez nesta conversa, com a decisão de cada pergunta G, as correções aplicadas pelo próprio revisor (traducao.py aplicar-revisao) e as lições para o lote seguinte; fechamento pelo revisor (passagem para portugues/, conferência registrada, entrada no diário oficial), um sermão por commit.",
+     "sermoes": [
+      "v59",
+      "v60",
+      "v61",
+      "v62",
+      "v63",
+      "v64",
+      "v65",
+      "v66",
+      "v67",
+      "v68"
+     ],
+     "autorizacao": "«Aprovar e seguir ciclo 6» (responsável, 2026-12-22), em resposta à pergunta «O senhor aprova o lote v49 a v58 e autoriza o ciclo 6 (v59 a v68)?», depois do relatório do fechamento do lote; o fluxo é o do ciclo 4 (fluxo_desde_ciclo_4).",
+     "revisoes": [
+      "revisão do lote (2026-12-22): APROVADO PARA FECHAMENTO, os dez — 178 correções aplicadas pelo revisor com aplicar-revisao («se» indeterminado com pronome oblíquo, notas de Ribadeneira, tratamento entre personagens e nas apóstrofes, formas da casa, «só», decalques, sentidos do francês e notas), as decisões G de cada sermão e nove lições para o ciclo 7, em oficina/revisaoopus.md; antes da aplicação, o revisor refez três correções suas às notas de Ribadeneira (v64 nota 12, v67 notas 1 e 4), que normalizavam a grafia e traduziam a data contra o ponto 5 do ciclo 5, e acrescentou as que voltam à forma da edição as datas traduzidas pelo tradutor (v61, v63, v64, v66, v67, v68)"
+     ],
+     "resultado": {
+      "v59": "traduzido e conferido (revisao-traducao/v59.json): 11 mudanças registradas (todas do revisor), 25 dúvidas registradas, 10 avisos examinados (frases em §2, §5, §11, §13, §16, §17, §19; razão de palavras em §12, §14, §23); 7 notas (7 de 1893)",
+      "v60": "traduzido e conferido (revisao-traducao/v60.json): 13 mudanças registradas (todas do revisor), 25 dúvidas registradas, 6 avisos examinados (frases em §11, §14, §19, §20, §21, §23); 18 notas (14 de 1893, 4 de 1883)",
+      "v61": "traduzido e conferido (revisao-traducao/v61.json): 17 mudanças registradas (todas do revisor), 25 dúvidas registradas, 9 avisos examinados (palavra francesa em nota 27; frases em §12, §14, §15, §18, §22, §3, §5, §9); 31 notas (28 de 1893, 3 de 1883)",
+      "v62": "traduzido e conferido (revisao-traducao/v62.json): 27 mudanças registradas (todas do revisor), 24 dúvidas registradas, 3 avisos examinados (razão de palavras em §19, §9; frases em §6); 23 notas (13 de 1883, 10 de 1893)",
+      "v63": "traduzido e conferido (revisao-traducao/v63.json): 12 mudanças registradas (todas do revisor), 24 dúvidas registradas, 4 avisos examinados (frases em §15, §16; palavra francesa em nota 1, nota 17); 29 notas (26 de 1893, 3 de 1883)",
+      "v64": "traduzido e conferido (revisao-traducao/v64.json): 28 mudanças registradas (todas do revisor), 26 dúvidas registradas, 4 avisos examinados (frases em §11, §13; palavra francesa em nota 1, nota 8); 13 notas (8 de 1893, 5 de 1883)",
+      "v65": "traduzido e conferido (revisao-traducao/v65.json): 15 mudanças registradas (todas do revisor), 25 dúvidas registradas, 2 avisos examinados (frases em §14; palavra francesa em nota 14); 23 notas (21 de 1893, 2 de 1883)",
+      "v66": "traduzido e conferido (revisao-traducao/v66.json): 17 mudanças registradas (todas do revisor), 26 dúvidas registradas, 5 avisos examinados (frases em §3, §4, §9; «meus irmãos» em §6, §7); 7 notas (5 de 1893, 2 de 1883)",
+      "v67": "traduzido e conferido (revisao-traducao/v67.json): 16 mudanças registradas (todas do revisor), 25 dúvidas registradas, 1 avisos examinados (frases em §12); 4 notas (4 de 1893)",
+      "v68": "traduzido e conferido (revisao-traducao/v68.json): 22 mudanças registradas (todas do revisor), 25 dúvidas registradas, 5 avisos examinados (palavra francesa em nota 9; frases em §12, §5, §6, §9); 11 notas (11 de 1893)"
+     },
+     "situacao": "entregue e aprovada pelo responsável em 2026-12-22",
+     "concluida_em": "2026-12-22",
+     "aprovacao": "«Aprovar ciclo 7» (responsável, 2026-12-22), em resposta à pergunta «O senhor aprova o lote v59 a v68 e autoriza o ciclo 7 (v69 a v78)?», depois do relatório do fechamento do lote."
+    },
+    {
+     "id": "2-16",
+     "nome": "Oficina, ciclo 7: lote de dez sermões (v69 a v78)",
+     "descricao": "Tradução de v69 a v78 (tomo 4, revisto pela edição de 1883) na oficina de tradução, no fluxo novo: os dez traduzidos em sequência pelo modelo tradutor, um commit por sermão, sem resposta à revisão; revisão dos dez de uma vez nesta conversa, com a decisão de cada pergunta G, as correções aplicadas pelo próprio revisor (traducao.py aplicar-revisao) e as lições para o lote seguinte; fechamento pelo revisor (passagem para portugues/, conferência registrada, entrada no diário oficial), um sermão por commit.",
+     "sermoes": [
+      "v69",
+      "v70",
+      "v71",
+      "v72",
+      "v73",
+      "v74",
+      "v75",
+      "v76",
+      "v77",
+      "v78"
+     ],
+     "autorizacao": "«Aprovar ciclo 7» (responsável, 2026-12-22), em resposta à pergunta «O senhor aprova o lote v59 a v68 e autoriza o ciclo 7 (v69 a v78)?», depois do relatório do fechamento do lote; o fluxo é o do ciclo 4 (fluxo_desde_ciclo_4).",
+     "revisoes": [
+      "revisão do lote (2026-12-22): APROVADO PARA FECHAMENTO, os dez — 126 correções aplicadas pelo revisor com aplicar-revisao (apóstrofes a um só ouvinte deixadas em «vós», tratamento entre personagens, «empenho», «só», «talvez» com o subjuntivo, «em vós mesmos», decalques, regência e sinais de 1883), as decisões G de cada sermão e catorze lições para o ciclo 8, em oficina/revisaoopus.md; antes da aplicação, o revisor refez a sua decisão G-06 do v76, que confirmava o «vós» nas apóstrofes «ma sœur» e «jeune fille», e acrescentou as correções R-v76-08 e R-v76-09; nova decisão: «l’abbé» diante do nome → «o padre» (v77 G-07)"
+     ],
+     "resultado": {
+      "v69": "traduzido e conferido (revisao-traducao/v69.json): 7 mudanças registradas (todas do revisor), 25 dúvidas registradas, 3 avisos examinados (frases em §4, §19; palavra francesa em nota 3); 9 notas (8 de 1893, 1 de 1883)",
+      "v70": "traduzido e conferido (revisao-traducao/v70.json): 6 mudanças registradas (todas do revisor), 26 dúvidas registradas, 5 avisos examinados (frases em §17, §21; palavra francesa em nota 3, nota 31, nota 34); 34 notas (32 de 1893, 2 de 1883)",
+      "v71": "traduzido e conferido (revisao-traducao/v71.json): 9 mudanças registradas (todas do revisor), 23 dúvidas registradas, 4 avisos examinados (frases em §6, §11; razão de palavras em §10; palavra francesa em nota 7); 14 notas (13 de 1893, 1 de 1883)",
+      "v72": "traduzido e conferido (revisao-traducao/v72.json): 9 mudanças registradas (todas do revisor), 24 dúvidas registradas, 2 avisos examinados (palavra francesa em nota 6, nota 12); 16 notas (12 de 1893, 4 de 1883)",
+      "v73": "traduzido e conferido (revisao-traducao/v73.json): 13 mudanças registradas (1 do tradutor na segunda leitura e 12 do revisor), 26 dúvidas registradas, 4 avisos examinados (frases em §7; razão de palavras em §11; palavra francesa em nota 1, nota 13); 18 notas (13 de 1893, 5 de 1883)",
+      "v74": "traduzido e conferido (revisao-traducao/v74.json): 7 mudanças registradas (todas do revisor), 23 dúvidas registradas, 2 avisos examinados (algarismos em §7; razão de palavras em §8); 13 notas (11 de 1893, 2 de 1883)",
+      "v75": "traduzido e conferido (revisao-traducao/v75.json): 14 mudanças registradas (todas do revisor), 24 dúvidas registradas, 5 avisos examinados (frases em §7, §14, §16; razão de palavras em §13; palavra francesa em nota 7); 16 notas (12 de 1893, 4 de 1883)",
+      "v76": "traduzido e conferido (revisao-traducao/v76.json): 30 mudanças registradas (todas do revisor), 25 dúvidas registradas, 3 avisos examinados (frases em §4, §6, §19); 14 notas (14 de 1893)",
+      "v77": "traduzido e conferido (revisao-traducao/v77.json): 17 mudanças registradas (todas do revisor), 24 dúvidas registradas, 3 avisos examinados (frases em §7, §15; razão de palavras em §14); 6 notas (3 de 1893, 3 de 1883)",
+      "v78": "traduzido e conferido (revisao-traducao/v78.json): 15 mudanças registradas (todas do revisor), 24 dúvidas registradas, 1 avisos examinados (frases em §2); 6 notas (5 de 1893, 1 de 1883)"
+     },
+     "situacao": "entregue e aprovada pelo responsável em 2026-12-22",
+     "concluida_em": "2026-12-22",
+     "aprovacao": "«Aprovar ciclo 8» (responsável, 2026-12-22), em resposta à pergunta «O senhor aprova o lote v69 a v78 e autoriza o ciclo 8 (v79 a v85)?», depois do relatório do fechamento do lote."
+    },
+    {
+     "id": "2-17",
+     "nome": "Oficina, ciclo 8: lote de sete sermões (v79 a v85)",
+     "descricao": "Tradução de v79 a v85 (tomo 4: v79 revisto pela edição de 1883; v80 a v85, inéditos da edição de 1893, conferidos só com a transcrição, decisão V1) na oficina de tradução, no fluxo novo: os sete traduzidos em sequência pelo modelo tradutor, um commit por sermão, sem resposta à revisão; revisão dos sete de uma vez nesta conversa, com a decisão de cada pergunta G, as correções aplicadas pelo próprio revisor (traducao.py aplicar-revisao) e as lições para o lote seguinte; fechamento pelo revisor (passagem para portugues/, conferência registrada, entrada no diário oficial), um sermão por commit.",
+     "sermoes": [
+      "v79",
+      "v80",
+      "v81",
+      "v82",
+      "v83",
+      "v84",
+      "v85"
+     ],
+     "autorizacao": "«Aprovar ciclo 8» (responsável, 2026-12-22), em resposta à pergunta «O senhor aprova o lote v69 a v78 e autoriza o ciclo 8 (v79 a v85)?», depois do relatório do fechamento do lote; o fluxo é o do ciclo 4 (fluxo_desde_ciclo_4).",
+     "revisoes": [
+      "revisão do lote (2026-12-23): APROVADO PARA FECHAMENTO, os sete — 79 correções aplicadas pelo revisor com aplicar-revisao (perguntas positivas que a edição fecha com «!» ou com ponto e que negam, «plutôt que de» com infinitivo, «il ne faut pas» de proibição, decalques e palavras que não são português, tratamento entre personagens, ordinais «1º»), as decisões G de cada sermão e dez lições para o ciclo 9, em oficina/revisaoopus.md; antes da aplicação, o revisor retirou a sua correção «abreviada em 40 anos» do v82, porque o v16 fechado diz «abreviasse a penitência de tal penitente de tantos dias»; depois do registro da revisão, acertou quatro motivos (R-v81-02, R-v82-03, R-v83-15, R-v84-10) e duas lições que diziam «1883», porque v80 a v85 são inéditos de 1893"
+     ],
+     "resultado": {
+      "v79": "traduzido e conferido (revisao-traducao/v79.json): 7 mudanças registradas (todas do revisor), 24 dúvidas registradas, 3 avisos examinados (frases em §6, §16; palavra francesa em nota 6); 14 notas (12 de 1893, 2 de 1883)",
+      "v80": "traduzido e conferido (revisao-traducao/v80.json): 8 mudanças registradas (todas do revisor), 26 dúvidas registradas, 4 avisos examinados (frases em §18, §24, §28; razão de palavras em §17); 16 notas (16 de 1893)",
+      "v81": "traduzido e conferido (revisao-traducao/v81.json): 14 mudanças registradas (todas do revisor), 25 dúvidas registradas, 4 avisos examinados (frases em §3, §12, §20; algarismos em §2); 10 notas (10 de 1893)",
+      "v82": "traduzido e conferido (revisao-traducao/v82.json): 8 mudanças registradas (todas do revisor), 32 dúvidas registradas, 3 avisos examinados (frases em §1, §3, §8); 22 notas (22 de 1893)",
+      "v83": "traduzido e conferido (revisao-traducao/v83.json): 16 mudanças registradas (todas do revisor), 27 dúvidas registradas, 7 avisos examinados (frases em §1, §2, §5, §8, §11, §14, §15); 14 notas (14 de 1893)",
+      "v84": "traduzido e conferido (revisao-traducao/v84.json): 11 mudanças registradas (todas do revisor), 30 dúvidas registradas, 8 avisos examinados (frases em §3, §8, §10, §11, §18, §19, §20, §21); 14 notas (14 de 1893)",
+      "v85": "traduzido e conferido (revisao-traducao/v85.json): 15 mudanças registradas (todas do revisor), 29 dúvidas registradas, 2 avisos examinados (razão de palavras em §15; palavra francesa em nota 4); 20 notas (20 de 1893)"
+     },
+     "situacao": "entregue e aprovada pelo responsável em 2026-12-23",
+     "concluida_em": "2026-12-23",
+     "aprovacao": "«Aprovar ciclo 9» (responsável, 2026-12-23), em resposta à pergunta «O senhor aprova o lote v79 a v85 e autoriza o ciclo 9 (v01 a v04 e os dois textos de abertura)?», depois do relatório do fechamento do lote."
+    },
+    {
+     "id": "2-18",
+     "nome": "Oficina, ciclo 9: lote de seis textos (v01 a v04 e os dois textos de abertura da edição de 1893)",
+     "descricao": "Tradução de v01 a v04 (os quatro sermões do Advento, tomo 1, revistos pela edição de 1883) e dos dois textos de abertura da edição de 1893, o prefácio (v00-prefacio-1893) e o imprimatur, as aprovações e as cartas episcopais (v00-aprovacoes-1893), estes conferidos só com o texto francês de trabalho, na oficina de tradução, no fluxo novo: os seis traduzidos em sequência pelo modelo tradutor, um commit por texto, sem resposta à revisão; revisão dos seis de uma vez nesta conversa, com a decisão de cada pergunta G, as correções aplicadas pelo próprio revisor (traducao.py aplicar-revisao) e as lições do lote; fechamento pelo revisor (passagem para portugues/, conferência registrada, entrada no diário oficial), um texto por commit.",
+     "sermoes": [
+      "v01",
+      "v02",
+      "v03",
+      "v04",
+      "v00-prefacio-1893",
+      "v00-aprovacoes-1893"
+     ],
+     "autorizacao": "«Aprovar ciclo 9» (responsável, 2026-12-23), em resposta à pergunta «O senhor aprova o lote v79 a v85 e autoriza o ciclo 9 (v01 a v04 e os dois textos de abertura)?», depois do relatório do fechamento do lote; o fluxo é o do ciclo 4 (fluxo_desde_ciclo_4).",
+     "revisoes": [
+      "revisão do lote (2026-12-23): APROVADO PARA FECHAMENTO, os seis — 103 correções aplicadas pelo revisor com aplicar-revisao (o «me» de «me direz-vous», as vírgulas de 6.4, o sentido das perguntas que a edição fecha com ponto ou com «!», o número no tratamento, as formas da casa, o tempo e o modo do francês e, nas cartas, «a certeza dos meus sentimentos» e «felicitações»), as decisões G de cada texto e as lições do lote, em oficina/revisaoopus.md; no v04 §22, a imagem de 1883 (tomo 1, p. 102 do PDF) traz «100 jours» onde o texto francês tem «!OO jours»: a tradução segue a imagem, e o texto francês, fechado na Etapa 1, fica como está até decisão do responsável"
+     ],
+     "resultado": {
+      "v01": "traduzido e conferido (revisao-traducao/v01.json): 13 mudanças registradas (todas do revisor), 34 dúvidas registradas, 9 avisos examinados (frases em §3, §16, §22, §25; «meus irmãos» em §1, §2, §26; razão de palavras em §11, §17); 3 notas (3 de 1883)",
+      "v02": "traduzido e conferido (revisao-traducao/v02.json): 21 mudanças registradas (3 do tradutor na segunda leitura e 18 do revisor), 28 dúvidas registradas, 7 avisos examinados (frases em §10, §14, §16, §19, §20, §23, §25); 1 nota (1 de 1893)",
+      "v03": "traduzido e conferido (revisao-traducao/v03.json): 19 mudanças registradas (todas do revisor), 30 dúvidas registradas, 5 avisos examinados (frases em §4, §6, §14, §18; razão de palavras em §9); 1 nota (1 de 1893)",
+      "v04": "traduzido e conferido (revisao-traducao/v04.json): 36 mudanças registradas (todas do revisor), 29 dúvidas registradas, 7 avisos examinados (frases em §1, §9, §17, §19; algarismos em §17, §22; razão de palavras em §23); 7 notas (5 de 1883, 2 de 1893) [depois da correção do francês na tarefa 2-19 (2026-12-23), a conferência foi registrada de novo, com 6 avisos examinados: o de algarismos do §22 deixou de existir]",
+      "v00-prefacio-1893": "traduzido e conferido (revisao-traducao/v00-prefacio-1893.json): 5 mudanças registradas (todas do revisor), 28 dúvidas registradas, nenhum aviso; 2 notas (as 2 da própria edição de 1893)",
+      "v00-aprovacoes-1893": "traduzido e conferido (revisao-traducao/v00-aprovacoes-1893.json): 12 mudanças registradas (todas do revisor), 34 dúvidas registradas, 8 avisos examinados (razão de palavras em §10, §14, §27, §55, §57, §74, §86; palavra francesa em §37); sem notas"
+     },
+     "situacao": "entregue e aprovada pelo responsável em 2026-12-23",
+     "concluida_em": "2026-12-23",
+     "aprovacao": "«Aprovar ciclo 9» (responsável, 2026-12-23), em resposta à pergunta «Você aprova o ciclo 9 e a correção do v04?», depois do relatório da correção do francês de v04 (2-19)."
+    },
+    {
+     "id": "2-19",
+     "nome": "Correção do texto francês de v04, §22: «!OO jours» → «100 jours» (leitura de 1883)",
+     "descricao": "Caso achado na revisão da tradução do v04 (tarefa 2-18, G-19 e R-v04-29): o texto francês trazia «!OO jours», que o tradutor lera «300» pela nota 7; a imagem de 1883 (tomo 1, p. 102 do PDF) traz «100 jours», com o «1» da fonte parecido com «!» e a letra «O» por zero. Nenhum registro da Etapa 1 tratava desse ponto. Correção feita como camada posterior à V13 (id «2-19», depois da «1C3-08») por ferramentas/homilias/vianney/correcao_pos_etapa1.py, com a forma anterior preservada como variante de 1893; nada mais muda no texto francês. A Etapa 1 não é reaberta: o relatório consolidado (etapa1-consolidado.json) e as decisões V1 a V24 ficam como no encerramento.",
+     "autorizacao": "«Corrigir para 100» (responsável, 2026-12-23), em resposta à pergunta «Corrijo «!OO jours» para «100 jours» no francês do v04 §22?», depois do relatório do fechamento do ciclo 9 (2-18).",
+     "registro": "revisao-1883/correcao-pos-etapa1.json",
+     "resultado": {
+      "frances": "v04 §22: «il y a !OO jours[^7]» → «il y a 100 jours[^7]» (uma troca, v04-c001); «palavras» do catálogo de v04: 7092 → 7091; nenhum outro sermão mudado",
+      "registros": "camada «2-19» em revisao-1883/camadas-posteriores.json; v04 cita o registro no catálogo; auditoria do tomo 4 refeita com a camada (0 trocas no tomo 4); RELATORIO-ETAPA1.md, seção 15, acrescentada sem mudar as anteriores",
+      "traducao": "a tradução já trazia «há 100 dias» (R-v04-29) e não muda; a conferência revisao-traducao/v04.json foi registrada de novo sobre o francês corrigido: o aviso de algarismos do §22 deixou de existir e o seu exame saiu da especificação; a dúvida 22 cita o francês novo e guarda o antigo na nota",
+      "testes": "teste novo «2-19»; os testes da 1C3-07 e da 1C3-08 conferem o encerramento pelo texto logo depois da 1C3-08, com a mesma finalidade; etapa1_consolidado.py conferir recalcula o encerramento sem as camadas posteriores a ele (o consolidado não muda)"
+     },
+     "situacao": "concluída e aprovada pelo responsável em 2026-12-23",
+     "concluida_em": "2026-12-23",
+     "aprovacao": "«Aprovar ciclo 9» (responsável, 2026-12-23), em resposta à pergunta «Você aprova o ciclo 9 e a correção do v04?», depois do relatório da correção do francês de v04 (2-19)."
+    }
+   ],
+   "traduzidos": [
+    {
+     "sermao": "v05",
+     "tarefa": "2-01",
+     "data": "2026-12-21",
+     "arquivo": "portugues/v05.txt",
+     "conferencia": "revisao-traducao/v05.json"
+    },
+    {
+     "sermao": "v06",
+     "tarefa": "2-01",
+     "data": "2026-12-21",
+     "arquivo": "portugues/v06.txt",
+     "conferencia": "revisao-traducao/v06.json"
+    },
+    {
+     "sermao": "v07",
+     "tarefa": "2-03",
+     "data": "2026-12-21",
+     "arquivo": "portugues/v07.txt",
+     "conferencia": "revisao-traducao/v07.json"
+    },
+    {
+     "sermao": "v08",
+     "tarefa": "2-03",
+     "data": "2026-12-21",
+     "arquivo": "portugues/v08.txt",
+     "conferencia": "revisao-traducao/v08.json"
+    },
+    {
+     "sermao": "v09",
+     "tarefa": "2-04",
+     "data": "2026-12-21",
+     "arquivo": "portugues/v09.txt",
+     "conferencia": "revisao-traducao/v09.json"
+    },
+    {
+     "sermao": "v10",
+     "tarefa": "2-04",
+     "data": "2026-12-21",
+     "arquivo": "portugues/v10.txt",
+     "conferencia": "revisao-traducao/v10.json"
+    },
+    {
+     "sermao": "v11",
+     "tarefa": "2-04",
+     "data": "2026-12-21",
+     "arquivo": "portugues/v11.txt",
+     "conferencia": "revisao-traducao/v11.json"
+    },
+    {
+     "sermao": "v12",
+     "tarefa": "2-05",
+     "data": "2026-12-21",
+     "arquivo": "portugues/v12.txt",
+     "conferencia": "revisao-traducao/v12.json"
+    },
+    {
+     "sermao": "v13",
+     "tarefa": "2-05",
+     "data": "2026-12-21",
+     "arquivo": "portugues/v13.txt",
+     "conferencia": "revisao-traducao/v13.json"
+    },
+    {
+     "sermao": "v14",
+     "tarefa": "2-05",
+     "data": "2026-12-21",
+     "arquivo": "portugues/v14.txt",
+     "conferencia": "revisao-traducao/v14.json"
+    },
+    {
+     "sermao": "v15",
+     "tarefa": "2-06",
+     "data": "2026-12-21",
+     "arquivo": "portugues/v15.txt",
+     "conferencia": "revisao-traducao/v15.json"
+    },
+    {
+     "sermao": "v16",
+     "tarefa": "2-06",
+     "data": "2026-12-21",
+     "arquivo": "portugues/v16.txt",
+     "conferencia": "revisao-traducao/v16.json"
+    },
+    {
+     "sermao": "v17",
+     "tarefa": "2-06",
+     "data": "2026-12-21",
+     "arquivo": "portugues/v17.txt",
+     "conferencia": "revisao-traducao/v17.json"
+    },
+    {
+     "sermao": "v18",
+     "tarefa": "2-07",
+     "data": "2026-12-21",
+     "arquivo": "portugues/v18.txt",
+     "conferencia": "revisao-traducao/v18.json"
+    },
+    {
+     "sermao": "v19",
+     "tarefa": "2-07",
+     "data": "2026-12-21",
+     "arquivo": "portugues/v19.txt",
+     "conferencia": "revisao-traducao/v19.json"
+    },
+    {
+     "sermao": "v20",
+     "tarefa": "2-07",
+     "data": "2026-12-21",
+     "arquivo": "portugues/v20.txt",
+     "conferencia": "revisao-traducao/v20.json"
+    },
+    {
+     "sermao": "v21",
+     "tarefa": "2-08",
+     "data": "2026-12-21",
+     "arquivo": "portugues/v21.txt",
+     "conferencia": "revisao-traducao/v21.json"
+    },
+    {
+     "sermao": "v22",
+     "tarefa": "2-08",
+     "data": "2026-12-21",
+     "arquivo": "portugues/v22.txt",
+     "conferencia": "revisao-traducao/v22.json"
+    },
+    {
+     "sermao": "v23",
+     "tarefa": "2-08",
+     "data": "2026-12-21",
+     "arquivo": "portugues/v23.txt",
+     "conferencia": "revisao-traducao/v23.json"
+    },
+    {
+     "sermao": "v24",
+     "tarefa": "2-09",
+     "data": "2026-12-21",
+     "arquivo": "portugues/v24.txt",
+     "conferencia": "revisao-traducao/v24.json"
+    },
+    {
+     "sermao": "v25",
+     "tarefa": "2-09",
+     "data": "2026-12-21",
+     "arquivo": "portugues/v25.txt",
+     "conferencia": "revisao-traducao/v25.json"
+    },
+    {
+     "sermao": "v26",
+     "tarefa": "2-09",
+     "data": "2026-12-21",
+     "arquivo": "portugues/v26.txt",
+     "conferencia": "revisao-traducao/v26.json"
+    },
+    {
+     "sermao": "v27",
+     "tarefa": "2-10",
+     "data": "2026-12-21",
+     "arquivo": "portugues/v27.txt",
+     "conferencia": "revisao-traducao/v27.json"
+    },
+    {
+     "sermao": "v28",
+     "tarefa": "2-11",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v28.txt",
+     "conferencia": "revisao-traducao/v28.json"
+    },
+    {
+     "sermao": "v29",
+     "tarefa": "2-12",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v29.txt",
+     "conferencia": "revisao-traducao/v29.json"
+    },
+    {
+     "sermao": "v30",
+     "tarefa": "2-12",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v30.txt",
+     "conferencia": "revisao-traducao/v30.json"
+    },
+    {
+     "sermao": "v31",
+     "tarefa": "2-12",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v31.txt",
+     "conferencia": "revisao-traducao/v31.json"
+    },
+    {
+     "sermao": "v32",
+     "tarefa": "2-12",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v32.txt",
+     "conferencia": "revisao-traducao/v32.json"
+    },
+    {
+     "sermao": "v34",
+     "tarefa": "2-12",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v34.txt",
+     "conferencia": "revisao-traducao/v34.json"
+    },
+    {
+     "sermao": "v35",
+     "tarefa": "2-12",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v35.txt",
+     "conferencia": "revisao-traducao/v35.json"
+    },
+    {
+     "sermao": "v36",
+     "tarefa": "2-12",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v36.txt",
+     "conferencia": "revisao-traducao/v36.json"
+    },
+    {
+     "sermao": "v37",
+     "tarefa": "2-12",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v37.txt",
+     "conferencia": "revisao-traducao/v37.json"
+    },
+    {
+     "sermao": "v38",
+     "tarefa": "2-12",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v38.txt",
+     "conferencia": "revisao-traducao/v38.json"
+    },
+    {
+     "sermao": "v33",
+     "tarefa": "2-12",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v33.txt",
+     "conferencia": "revisao-traducao/v33.json"
+    },
+    {
+     "sermao": "v39",
+     "tarefa": "2-13",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v39.txt",
+     "conferencia": "revisao-traducao/v39.json"
+    },
+    {
+     "sermao": "v40",
+     "tarefa": "2-13",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v40.txt",
+     "conferencia": "revisao-traducao/v40.json"
+    },
+    {
+     "sermao": "v41",
+     "tarefa": "2-13",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v41.txt",
+     "conferencia": "revisao-traducao/v41.json"
+    },
+    {
+     "sermao": "v42",
+     "tarefa": "2-13",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v42.txt",
+     "conferencia": "revisao-traducao/v42.json"
+    },
+    {
+     "sermao": "v43",
+     "tarefa": "2-13",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v43.txt",
+     "conferencia": "revisao-traducao/v43.json"
+    },
+    {
+     "sermao": "v44",
+     "tarefa": "2-13",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v44.txt",
+     "conferencia": "revisao-traducao/v44.json"
+    },
+    {
+     "sermao": "v45",
+     "tarefa": "2-13",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v45.txt",
+     "conferencia": "revisao-traducao/v45.json"
+    },
+    {
+     "sermao": "v46",
+     "tarefa": "2-13",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v46.txt",
+     "conferencia": "revisao-traducao/v46.json"
+    },
+    {
+     "sermao": "v47",
+     "tarefa": "2-13",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v47.txt",
+     "conferencia": "revisao-traducao/v47.json"
+    },
+    {
+     "sermao": "v48",
+     "tarefa": "2-13",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v48.txt",
+     "conferencia": "revisao-traducao/v48.json"
+    },
+    {
+     "sermao": "v49",
+     "tarefa": "2-14",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v49.txt",
+     "conferencia": "revisao-traducao/v49.json"
+    },
+    {
+     "sermao": "v50",
+     "tarefa": "2-14",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v50.txt",
+     "conferencia": "revisao-traducao/v50.json"
+    },
+    {
+     "sermao": "v51",
+     "tarefa": "2-14",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v51.txt",
+     "conferencia": "revisao-traducao/v51.json"
+    },
+    {
+     "sermao": "v52",
+     "tarefa": "2-14",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v52.txt",
+     "conferencia": "revisao-traducao/v52.json"
+    },
+    {
+     "sermao": "v53",
+     "tarefa": "2-14",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v53.txt",
+     "conferencia": "revisao-traducao/v53.json"
+    },
+    {
+     "sermao": "v54",
+     "tarefa": "2-14",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v54.txt",
+     "conferencia": "revisao-traducao/v54.json"
+    },
+    {
+     "sermao": "v55",
+     "tarefa": "2-14",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v55.txt",
+     "conferencia": "revisao-traducao/v55.json"
+    },
+    {
+     "sermao": "v56",
+     "tarefa": "2-14",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v56.txt",
+     "conferencia": "revisao-traducao/v56.json"
+    },
+    {
+     "sermao": "v57",
+     "tarefa": "2-14",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v57.txt",
+     "conferencia": "revisao-traducao/v57.json"
+    },
+    {
+     "sermao": "v58",
+     "tarefa": "2-14",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v58.txt",
+     "conferencia": "revisao-traducao/v58.json"
+    },
+    {
+     "sermao": "v59",
+     "tarefa": "2-15",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v59.txt",
+     "conferencia": "revisao-traducao/v59.json"
+    },
+    {
+     "sermao": "v60",
+     "tarefa": "2-15",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v60.txt",
+     "conferencia": "revisao-traducao/v60.json"
+    },
+    {
+     "sermao": "v61",
+     "tarefa": "2-15",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v61.txt",
+     "conferencia": "revisao-traducao/v61.json"
+    },
+    {
+     "sermao": "v62",
+     "tarefa": "2-15",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v62.txt",
+     "conferencia": "revisao-traducao/v62.json"
+    },
+    {
+     "sermao": "v63",
+     "tarefa": "2-15",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v63.txt",
+     "conferencia": "revisao-traducao/v63.json"
+    },
+    {
+     "sermao": "v64",
+     "tarefa": "2-15",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v64.txt",
+     "conferencia": "revisao-traducao/v64.json"
+    },
+    {
+     "sermao": "v65",
+     "tarefa": "2-15",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v65.txt",
+     "conferencia": "revisao-traducao/v65.json"
+    },
+    {
+     "sermao": "v66",
+     "tarefa": "2-15",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v66.txt",
+     "conferencia": "revisao-traducao/v66.json"
+    },
+    {
+     "sermao": "v67",
+     "tarefa": "2-15",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v67.txt",
+     "conferencia": "revisao-traducao/v67.json"
+    },
+    {
+     "sermao": "v68",
+     "tarefa": "2-15",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v68.txt",
+     "conferencia": "revisao-traducao/v68.json"
+    },
+    {
+     "sermao": "v69",
+     "tarefa": "2-16",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v69.txt",
+     "conferencia": "revisao-traducao/v69.json"
+    },
+    {
+     "sermao": "v70",
+     "tarefa": "2-16",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v70.txt",
+     "conferencia": "revisao-traducao/v70.json"
+    },
+    {
+     "sermao": "v71",
+     "tarefa": "2-16",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v71.txt",
+     "conferencia": "revisao-traducao/v71.json"
+    },
+    {
+     "sermao": "v72",
+     "tarefa": "2-16",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v72.txt",
+     "conferencia": "revisao-traducao/v72.json"
+    },
+    {
+     "sermao": "v73",
+     "tarefa": "2-16",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v73.txt",
+     "conferencia": "revisao-traducao/v73.json"
+    },
+    {
+     "sermao": "v74",
+     "tarefa": "2-16",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v74.txt",
+     "conferencia": "revisao-traducao/v74.json"
+    },
+    {
+     "sermao": "v75",
+     "tarefa": "2-16",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v75.txt",
+     "conferencia": "revisao-traducao/v75.json"
+    },
+    {
+     "sermao": "v76",
+     "tarefa": "2-16",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v76.txt",
+     "conferencia": "revisao-traducao/v76.json"
+    },
+    {
+     "sermao": "v77",
+     "tarefa": "2-16",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v77.txt",
+     "conferencia": "revisao-traducao/v77.json"
+    },
+    {
+     "sermao": "v78",
+     "tarefa": "2-16",
+     "data": "2026-12-22",
+     "arquivo": "portugues/v78.txt",
+     "conferencia": "revisao-traducao/v78.json"
+    },
+    {
+     "sermao": "v79",
+     "tarefa": "2-17",
+     "data": "2026-12-23",
+     "arquivo": "portugues/v79.txt",
+     "conferencia": "revisao-traducao/v79.json"
+    },
+    {
+     "sermao": "v80",
+     "tarefa": "2-17",
+     "data": "2026-12-23",
+     "arquivo": "portugues/v80.txt",
+     "conferencia": "revisao-traducao/v80.json"
+    },
+    {
+     "sermao": "v81",
+     "tarefa": "2-17",
+     "data": "2026-12-23",
+     "arquivo": "portugues/v81.txt",
+     "conferencia": "revisao-traducao/v81.json"
+    },
+    {
+     "sermao": "v82",
+     "tarefa": "2-17",
+     "data": "2026-12-23",
+     "arquivo": "portugues/v82.txt",
+     "conferencia": "revisao-traducao/v82.json"
+    },
+    {
+     "sermao": "v83",
+     "tarefa": "2-17",
+     "data": "2026-12-23",
+     "arquivo": "portugues/v83.txt",
+     "conferencia": "revisao-traducao/v83.json"
+    },
+    {
+     "sermao": "v84",
+     "tarefa": "2-17",
+     "data": "2026-12-23",
+     "arquivo": "portugues/v84.txt",
+     "conferencia": "revisao-traducao/v84.json"
+    },
+    {
+     "sermao": "v85",
+     "tarefa": "2-17",
+     "data": "2026-12-23",
+     "arquivo": "portugues/v85.txt",
+     "conferencia": "revisao-traducao/v85.json"
+    },
+    {
+     "sermao": "v01",
+     "tarefa": "2-18",
+     "data": "2026-12-23",
+     "arquivo": "portugues/v01.txt",
+     "conferencia": "revisao-traducao/v01.json"
+    },
+    {
+     "sermao": "v02",
+     "tarefa": "2-18",
+     "data": "2026-12-23",
+     "arquivo": "portugues/v02.txt",
+     "conferencia": "revisao-traducao/v02.json"
+    },
+    {
+     "sermao": "v03",
+     "tarefa": "2-18",
+     "data": "2026-12-23",
+     "arquivo": "portugues/v03.txt",
+     "conferencia": "revisao-traducao/v03.json"
+    },
+    {
+     "sermao": "v04",
+     "tarefa": "2-18",
+     "data": "2026-12-23",
+     "arquivo": "portugues/v04.txt",
+     "conferencia": "revisao-traducao/v04.json"
+    },
+    {
+     "sermao": "v00-prefacio-1893",
+     "tarefa": "2-18",
+     "data": "2026-12-23",
+     "arquivo": "portugues/v00-prefacio-1893.txt",
+     "conferencia": "revisao-traducao/v00-prefacio-1893.json"
+    },
+    {
+     "sermao": "v00-aprovacoes-1893",
+     "tarefa": "2-18",
+     "data": "2026-12-23",
+     "arquivo": "portugues/v00-aprovacoes-1893.txt",
+     "conferencia": "revisao-traducao/v00-aprovacoes-1893.json"
+    }
+   ],
+   "criterios_historico": [
+    "TRADUCAO.md (propostos na 2-01; valem para o piloto até a avaliação do responsável)"
+   ],
+   "diario": "DIARIO-DA-TRADUCAO.md: as escolhas de tradução e o porquê, sermão a sermão; fica no projeto, não no site (pedido do responsável, 2026-12-21)",
+   "oficina_de_traducao": {
+    "decidida_em": "2026-12-21",
+    "decisao": "«Vamos fazer um novo caminho aqui, vou pedir para o Sonnet 5.5 fazer a tradução e fazer um log de diario de cada escolha, situação, pq o fez, para vc apenas depois revisar, retornar para ele o que ele deve alterar, ou seja, vc será o revisor, mas o trabalho mais longo pelo Sonnet 5.5. Mas acho prudente vc fechar ao menos este sermão que estava agora para não ficar incompleto.» e «faça um documento para o sonnet, com o criterio, a exigencia do cuidado, para ele gerar todo o log de cada minima alteracao ou situação, detalhar suas escolhas, ser bastante fiel ao metodo traduzido dos sermoes que vc ja estava fazendo, abrirei outra conversa aqui para ele acessar este arquivo e o fazer, ele finalizando, volta para ti revisar e colocar outro documento para ele, sera algo como revisaoopus.md e diariologSonnet.md. e vcs irão conevrsando sobre. Vc será o que irá conduzir, manter a mesma fidelidade, ele fará o trabalho mais pesado» (responsável, 2026-12-21)",
+    "como": "A partir de v27, a primeira redação de cada sermão é feita por um modelo tradutor numa conversa à parte, na pasta oficina/: rascunho (oficina/rascunhos/vNN.txt), especificação da conferência (oficina/especificacoes/vNN.json) e diário de trabalho com cada escolha (oficina/diariologSonnet.md). O revisor (esta conversa) conduz: indica a tarefa e devolve a revisão em oficina/revisaoopus.md, com itens numerados e veredito; com «APROVADO PARA FECHAMENTO», o próprio revisor passa o rascunho para portugues/, registra a conferência (traducao.py registrar), copia a entrada para DIARIO-DA-TRADUCAO.md e atualiza este registro. Critérios, glossário, conferência, testes e a regra de um commit por sermão continuam os mesmos.",
+    "instrucoes": "oficina/INSTRUCOES-SONNET.md",
+    "revisao": "oficina/revisaoopus.md",
+    "diario_de_trabalho": "oficina/diariologSonnet.md",
+    "ferramenta": "traducao.py ganhou três comandos para a oficina: medir-rascunho (mede oficina/rascunhos/vNN.txt), verificar-espec (confere que cada trecho citado nas dúvidas está nos dois textos, que as mudanças estão aplicadas e que os exames cobrem os avisos) e registrar (grava revisao-traducao/vNN.json; provado ao reproduzir byte a byte o registro de v26).",
+    "primeiro_ciclo": "v27 (tarefa 2-10, registrada no fechamento)",
+    "ciclos": [
+     {
+      "ciclo": 1,
+      "sermao": "v27",
+      "tarefa": "2-10",
+      "situacao": "aprovado pelo responsável em 2026-12-21"
+     },
+     {
+      "ciclo": 2,
+      "sermao": "v28",
+      "tarefa": "2-11",
+      "autorizacao": "«Aprovar e seguir v28» (responsável, 2026-12-21)",
+      "situacao": "aprovado pelo responsável em 2026-12-22",
+      "revisoes": [
+       "revisão 1 (2026-12-22): DEVOLVIDO, onze itens (R-v28-01 a R-v28-11) em oficina/revisaoopus.md",
+       "revisão 2 (2026-12-22): APROVADO PARA FECHAMENTO; fechado pelo revisor no mesmo dia"
+      ]
+     },
+     {
+      "ciclo": 3,
+      "sermoes": [
+       "v29",
+       "v30",
+       "v31",
+       "v32",
+       "v33",
+       "v34",
+       "v35",
+       "v36",
+       "v37",
+       "v38"
+      ],
+      "tarefa": "2-12",
+      "autorizacao": "«Acredito que podemos manter, mas precisamos ser mais longos. O Sonnet já traduzir 10, vc revisar e mandar o que deve ser corrigido. È dificil medir pq nao temos acesso dos tokens de forma tao detalhada. Entao vale o experimento. Mas acredito que ao menos eu ficaria menos preso ao computador de 10 em 10 ou algo assim.» (responsável, 2026-12-22)",
+      "como": "lote de dez sermões traduzidos em sequência, um commit por sermão, sem revisão entre eles; o revisor revisa os dez de uma vez (oficina/INSTRUCOES-SONNET.md, seção 11)",
+      "contexto": "o revisor avaliou o processo depois do ciclo 2 e propôs três ajustes (aprovar com emendas do revisor, diário mais enxuto, pontos de atenção conferidos por busca); o responsável manteve o processo e alongou o ciclo",
+      "situacao": "aprovado pelo responsável em 2026-12-22",
+      "envio": "«Aprovar v28 e seguir» (responsável, 2026-12-22): o lote segue para o tradutor",
+      "revisoes": [
+       "revisão 1 do lote (2026-12-22): DEVOLVIDO, os dez — três causas gerais (R-L3-01, o tratamento nas falas dos relatos; R-L3-02, as fórmulas fixas da seção 6.3, com 97 «Ai!» e 24 «Pois bem!»; R-L3-03, as perguntas negativas que 1883 fecha com ponto), R-L3-04 (documentação) e 58 itens por sermão",
+       "revisão 2 do lote (2026-12-22): APROVADO PARA FECHAMENTO, os dez — todos os itens aplicados, nenhum contestado; medir-rascunho, verificar-espec, verificar-diario e testes limpos",
+       "revisão 2 do v33 (2026-12-22, no fechamento): DEVOLVIDO, só o v33 — duas respostas G da revisão 1 que mudavam o texto não foram aplicadas (G-04, «Saúde em Jesus Cristo»; G-05, «monturo», três vezes no §4); o veredito da revisão 2 do lote vale para os outros nove",
+       "conferência da resposta à revisão 2 do v33 (2026-12-22): os dois itens aplicados (R2-v33-01, «Saúde em Jesus Cristo»; R2-v33-02, «monturo», três vezes), com a especificação e o log atualizados; medir-rascunho, verificar-espec, verificar-diario e testes limpos; o v33 APROVADO PARA FECHAMENTO"
+      ]
+     },
+     {
+      "ciclo": 4,
+      "sermoes": [
+       "v39",
+       "v40",
+       "v41",
+       "v42",
+       "v43",
+       "v44",
+       "v45",
+       "v46",
+       "v47",
+       "v48"
+      ],
+      "como": "lote de dez no fluxo novo (fluxo_desde_ciclo_4)",
+      "situacao": "aprovado pelo responsável em 2026-12-22",
+      "autorizacao": "«Aprovar e seguir» (responsável, 2026-12-22), em resposta à pergunta «O senhor aprova o lote v29 a v38 e autoriza o Sonnet a começar o v39 a v48?», depois do relatório do fechamento do lote e do fluxo novo.",
+      "tarefa": "2-13",
+      "revisoes": [
+       "revisão do lote (2026-12-22): APROVADO PARA FECHAMENTO, os dez — 252 correções aplicadas pelo revisor com aplicar-revisao (tratamento, perguntas negativas que afirmam, formas da casa, decalques, gramática e notas), as decisões G de cada sermão e oito lições para o ciclo 5, em oficina/revisaoopus.md; cinco correções do próprio revisor, que trocavam «Como,» por «Como!», retiradas antes da aplicação (a forma da casa é «Como,», seção 6.3)",
+       "correção do revisor no fechamento do v41 (2026-12-22): R-v41-26, nota 22, «saint Macaire d’Egypte» → «São Macário do Egito», como no v26; registrada em oficina/revisaoopus.md",
+       "correção do revisor no fechamento do v44 (2026-12-22): R-v44-35 e R-v44-36, §17, corrigem a correção R-v44-20 do próprio revisor («Não é preciso contentar-se» → «Não nos devemos contentar em acusar-nos de ter faltado à nossa penitência»), porque «il ne faut pas» é aqui proibição; registrada em oficina/revisaoopus.md"
+      ]
+     },
+     {
+      "ciclo": 5,
+      "sermoes": [
+       "v49",
+       "v50",
+       "v51",
+       "v52",
+       "v53",
+       "v54",
+       "v55",
+       "v56",
+       "v57",
+       "v58"
+      ],
+      "tarefa": "2-14",
+      "como": "lote de dez no fluxo novo (fluxo_desde_ciclo_4)",
+      "situacao": "aprovado pelo responsável em 2026-12-22",
+      "autorizacao": "«Claro, bom trabalho» (responsável, 2026-12-22), em resposta à pergunta «O senhor aprova o lote v39 a v48 e autoriza o ciclo 5 (v49 a v58)?», depois do relatório do fechamento do lote.",
+      "preparacao": "oficina/revisaoopus.md, «Próxima tarefa» (ciclo 5): a lista dos dez com os dados contados nos arquivos, as lições do ciclo 4 e sete pontos de atenção (epígrafes, cabeçalho do v54, nota sem chamada do v52, notas de 1883 do v56, Ribadeneira, Vie des Pères du désert, Padre Lejeune)",
+      "revisoes": [
+       "revisão do lote (2026-12-22): APROVADO PARA FECHAMENTO, os dez — 186 correções aplicadas pelo revisor com aplicar-revisao (tratamento entre personagens, número no «vós» ao auditório, formas da casa, «se» indeterminado com pronome oblíquo, sentidos do francês, decalques e notas), as decisões G de cada sermão e nove lições para o ciclo 6, em oficina/revisaoopus.md; uma correção do próprio revisor (R-v58-24, que voltava ao francês o título do sermão do Padre Lejeune) retirada depois da aplicação, antes do fechamento, porque o ponto de atenção 7 do ciclo 5 e os sermões fechados (v46, v48) o traduzem"
+      ]
+     },
+     {
+      "ciclo": 6,
+      "sermoes": [
+       "v59",
+       "v60",
+       "v61",
+       "v62",
+       "v63",
+       "v64",
+       "v65",
+       "v66",
+       "v67",
+       "v68"
+      ],
+      "tarefa": "2-15",
+      "como": "lote de dez no fluxo novo (fluxo_desde_ciclo_4)",
+      "situacao": "aprovado pelo responsável em 2026-12-22",
+      "autorizacao": "«Aprovar e seguir ciclo 6» (responsável, 2026-12-22), em resposta à pergunta «O senhor aprova o lote v49 a v58 e autoriza o ciclo 6 (v59 a v68)?», depois do relatório do fechamento do lote.",
+      "preparacao": "oficina/revisaoopus.md, «Próxima tarefa» (ciclo 6): a lista dos dez com os dados contados nos arquivos, as lições do ciclo 5 e sete pontos de atenção (cabeçalhos do tomo 4 com a data da festa, chamada de nota no cabeçalho do v66 e do v67, epígrafes e numeração dos salmos, o parágrafo «(Note du Saint.)» do v64 preservado pela decisão v64, notas de 1883 que explicam uma palavra do texto, assinaturas das notas, «mes enfants» e «mes amis» do tomo 4)",
+      "revisoes": [
+       "revisão do lote (2026-12-22): APROVADO PARA FECHAMENTO, os dez — 178 correções aplicadas pelo revisor com aplicar-revisao («se» indeterminado com pronome oblíquo, notas de Ribadeneira, tratamento entre personagens e nas apóstrofes, formas da casa, «só», decalques, sentidos do francês e notas), as decisões G de cada sermão e nove lições para o ciclo 7, em oficina/revisaoopus.md; antes da aplicação, o revisor refez três correções suas às notas de Ribadeneira (v64 nota 12, v67 notas 1 e 4), que normalizavam a grafia e traduziam a data contra o ponto 5 do ciclo 5, e acrescentou as que voltam à forma da edição as datas traduzidas pelo tradutor (v61, v63, v64, v66, v67, v68)"
+      ]
+     },
+     {
+      "ciclo": 7,
+      "sermoes": [
+       "v69",
+       "v70",
+       "v71",
+       "v72",
+       "v73",
+       "v74",
+       "v75",
+       "v76",
+       "v77",
+       "v78"
+      ],
+      "tarefa": "2-16",
+      "como": "lote de dez no fluxo novo (fluxo_desde_ciclo_4)",
+      "situacao": "aprovado pelo responsável em 2026-12-22",
+      "autorizacao": "«Aprovar ciclo 7» (responsável, 2026-12-22), em resposta à pergunta «O senhor aprova o lote v59 a v68 e autoriza o ciclo 7 (v69 a v78)?», depois do relatório do fechamento do lote.",
+      "preparacao": "oficina/revisaoopus.md, «Próxima tarefa» (ciclo 7): a lista dos dez com os dados contados nos arquivos, as lições do ciclo 6 e oito pontos de atenção (cabeçalhos do tomo 4, epígrafes do v69, do v71 e do v74, notas de Ribadeneira com as grafias RIBADEBERIA e RIBADENARIA preservadas na Etapa 1, obras citadas nas notas, notas de 1883 que remetem a outro sermão, a nota 10 do v72 que repete a nota 11 do v64, notas que explicam o texto, notas com «Ibid.»)",
+      "revisoes": [
+       "revisão do lote (2026-12-22): APROVADO PARA FECHAMENTO, os dez — 126 correções aplicadas pelo revisor com aplicar-revisao (apóstrofes a um só ouvinte deixadas em «vós», tratamento entre personagens, «empenho», «só», «talvez» com o subjuntivo, «em vós mesmos», decalques, regência e sinais de 1883), as decisões G de cada sermão e catorze lições para o ciclo 8, em oficina/revisaoopus.md; antes da aplicação, o revisor refez a sua decisão G-06 do v76, que confirmava o «vós» nas apóstrofes «ma sœur» e «jeune fille», e acrescentou as correções R-v76-08 e R-v76-09; nova decisão: «l’abbé» diante do nome → «o padre» (v77 G-07)"
+      ]
+     },
+     {
+      "ciclo": 8,
+      "sermoes": [
+       "v79",
+       "v80",
+       "v81",
+       "v82",
+       "v83",
+       "v84",
+       "v85"
+      ],
+      "tarefa": "2-17",
+      "como": "lote de sete no fluxo novo (fluxo_desde_ciclo_4)",
+      "situacao": "aprovado pelo responsável em 2026-12-23",
+      "autorizacao": "«Aprovar ciclo 8» (responsável, 2026-12-22), em resposta à pergunta «O senhor aprova o lote v69 a v78 e autoriza o ciclo 8 (v79 a v85)?», depois do relatório do fechamento do lote.",
+      "preparacao": "oficina/revisaoopus.md, «Próxima tarefa» (ciclo 8): a lista dos sete com os dados contados nos arquivos, as lições do ciclo 7 e dez pontos de atenção (os seis inéditos de 1893, v80 a v85, com o @original e a @ressalva de v14 e v17; cabeçalhos, com a chamada de nota no v80 e no v85; epígrafes, com «ascondit», «conse-quetur» e «Vœ» mantidos pela V19 e as referências de v83 e v84 como a edição dá; notas do editor no cabeçalho, com os títulos dos sermões citados; notas que remetem ao tomo 2; notas que explicam uma palavra; notas longas e «(Note du Saint)»; notas de Ribadeneira; o padre Collomb do v85; referências nas notas)",
+      "revisoes": [
+       "revisão do lote (2026-12-23): APROVADO PARA FECHAMENTO, os sete — 79 correções aplicadas pelo revisor com aplicar-revisao (perguntas positivas que a edição fecha com «!» ou com ponto e que negam, «plutôt que de» com infinitivo, «il ne faut pas» de proibição, decalques e palavras que não são português, tratamento entre personagens, ordinais «1º»), as decisões G de cada sermão e dez lições para o ciclo 9, em oficina/revisaoopus.md; antes da aplicação, o revisor retirou a sua correção «abreviada em 40 anos» do v82, porque o v16 fechado diz «abreviasse a penitência de tal penitente de tantos dias»; depois do registro da revisão, acertou quatro motivos (R-v81-02, R-v82-03, R-v83-15, R-v84-10) e duas lições que diziam «1883», porque v80 a v85 são inéditos de 1893"
+      ]
+     },
+     {
+      "ciclo": 9,
+      "sermoes": [
+       "v01",
+       "v02",
+       "v03",
+       "v04",
+       "v00-prefacio-1893",
+       "v00-aprovacoes-1893"
+      ],
+      "tarefa": "2-18",
+      "como": "lote de seis textos no fluxo novo (fluxo_desde_ciclo_4): os quatro sermões do Advento (tomo 1) e os dois textos de abertura da edição de 1893 (prefácio; imprimatur, aprovações e cartas episcopais)",
+      "situacao": "aprovado pelo responsável em 2026-12-23",
+      "autorizacao": "«Aprovar ciclo 9» (responsável, 2026-12-23), em resposta à pergunta «O senhor aprova o lote v79 a v85 e autoriza o ciclo 9 (v01 a v04 e os dois textos de abertura)?», depois do relatório do fechamento do lote.",
+      "preparacao": "oficina/revisaoopus.md, «Próxima tarefa» (ciclo 9): a lista dos seis com os dados contados nos arquivos, as lições do ciclo 8 e dez pontos de atenção (os quatro sermões do Advento, revistos pela edição de 1883; cabeçalhos, com «(Segundo Sermão)» no v02 e «Sobre a Satisfação» no v04; epígrafes, com o «Fils de Dieu» do v01 e o «scandatizatus» do v03 como a edição dá; notas dos sermões; tratamento, com os quinze «mon ami» do v03; o cabeçalho de metadados dos dois textos de abertura, sem tomo nem ordem e com a ressalva da edição de 1893; o prefácio; a estrutura das aprovações; nas cartas, o «vous» em «vós», decisão do revisor para este lote, e os vocativos; nomes, cargos e lugares)",
+      "revisoes": [
+       "revisão do lote (2026-12-23): APROVADO PARA FECHAMENTO, os seis — 103 correções aplicadas pelo revisor com aplicar-revisao (o «me» de «me direz-vous», as vírgulas de 6.4, o sentido das perguntas que a edição fecha com ponto ou com «!», o número no tratamento, as formas da casa, o tempo e o modo do francês e, nas cartas, «a certeza dos meus sentimentos» e «felicitações»), as decisões G de cada texto e as lições do lote, em oficina/revisaoopus.md; no v04 §22, a imagem de 1883 (tomo 1, p. 102 do PDF) traz «100 jours» onde o texto francês tem «!OO jours»: a tradução segue a imagem, e o texto francês, fechado na Etapa 1, fica como está até decisão do responsável"
+      ],
+      "aprovacao": "«Aprovar ciclo 9» (responsável, 2026-12-23), em resposta à pergunta «Você aprova o ciclo 9 e a correção do v04?», depois do relatório da correção do francês de v04 (2-19)."
+     }
+    ],
+    "fluxo_desde_ciclo_4": {
+     "decidido_em": "2026-12-22",
+     "decisao": "«Os lotes de dez demoram, então não é ruim para mim, o que acho que quebra o fluxo é o Sonnet Aplicar as correções. Então o que acha dele traduzir os lotes de 10, depois vc recebe, vc altera com as correções, vc sobe. Ele fica apenas traduzindo.» e «Ajustar o fluxo» (responsável, 2026-12-22)",
+     "contexto": "no ciclo 3 o lote foi devolvido uma vez inteiro e o v33 uma segunda vez, por duas decisões G que mudavam o texto e não foram aplicadas; o revisor recomendou que o tradutor só traduza e que o revisor aplique as correções, o que elimina a rodada de resposta e a ambiguidade entre a decisão escrita e a aplicada",
+     "como": "o tradutor traduz o lote de dez, sermão por sermão (um commit cada), e para; não responde à revisão. O revisor lê o lote ao lado do francês, decide as perguntas G, aplica as correções no rascunho e na especificação com traducao.py aplicar-revisao (cada uma com bloco, antes, depois e motivo, registrada também em oficina/revisaoopus.md), anota as lições para o lote seguinte e fecha cada sermão (portugues/, revisao-traducao/, DIARIO-DA-TRADUCAO.md, este registro), um commit por sermão. Devolução ao tradutor só para problema grande (parágrafo omitido, trecho inteiro mal entendido). As linhas do diário de trabalho continuam a citar o texto entregue; a correção fica na especificação, com o «antes» literal.",
+     "documentos": "oficina/INSTRUCOES-SONNET.md, seções 1, 2, 9 e 11; oficina/revisaoopus.md, cabeçalho e «Próxima tarefa» (ciclo 4)",
+     "ferramenta": "traducao.py aplicar-revisao vNN CORRECOES.json ESPEC.json: aplica a lista de correções de uma vez; cada «antes» tem de aparecer uma só vez no bloco; cada correção vira mudança da especificação («R-vNN-xx (revisor): motivo»); as dúvidas do bloco passam a citar o texto novo; correção dentro do «depois» de uma mudança já registrada acerta esse «depois» e fica anotada; nada é gravado se uma correção falhar ou desfizer mudança registrada; no fim lista os exames de aviso que faltam ou sobram. Provada numa cópia de v33: correção em parágrafo e em nota aplicada, verificar-espec em 0; bloco inexistente, trecho ausente, trecho repetido três vezes no bloco e correção que desfaz mudança registrada recusados sem gravar nada; exame que sobra apontado.",
+     "primeiro_ciclo": "ciclo 4 (v39 a v48)"
+    }
+   }
   },
   "etapa_3": {
    "nome": "Distribuição no calendário",
-   "estado": "planejada: depois da tradução (Etapa 2)",
+   "estado": "concluída e publicada: iniciada em 2026-12-23; estudo (3-01) concluído e decisões P1 a P10 aprovadas pelo responsável em 2026-12-23; Evangelhos conferidos em missais do século XIX (3-02) em 2026-12-23; distribuição (3-03) e integração (2-02) em prévia e publicadas em 2026-12-23, com autorização expressa do responsável; o site ainda precisa de revisão humana",
    "decidida_em": "2026-12-21",
    "criterio": "Pela ocasião para a qual o sermão foi pregado, registrada na edição: «qual homilia Vianney trazia para aquele dia. E achar a correspondência.» O sermão vai para a celebração do seu título, mesmo que trate de outro assunto: «este era Dia de Santo Estevão, mas ele falava de Maria, mas aqui está registrado que foi pregado em dia de Santo Estevão, então vai para Santo Estevão.» Nenhuma correspondência só pelo assunto: «Ir só pelo contexto: fala de Pecado, então vamos colocar aqui .. não faremos.»",
-   "a_estudar": "a correspondência atual dos dias que não existem mais com as mesmas leituras (domingos depois da Epifania e de Pentecostes, Septuagésima, Sexagésima, festas suprimidas ou mudadas) e o lugar dos sermões sem ocasião (sacramentos, inéditos)"
+   "a_estudar": "a correspondência atual dos dias que não existem mais com as mesmas leituras (domingos depois da Epifania e de Pentecostes, Septuagésima, Sexagésima, festas suprimidas ou mudadas) e o lugar dos sermões sem ocasião (sacramentos, inéditos)",
+   "historico_do_estado": [
+    "planejada: depois da tradução (Etapa 2)",
+    "em andamento: iniciada em 2026-12-23; estudo (3-01) concluído em 2026-12-23 (ESTUDO-DISTRIBUICAO.md); aguarda as decisões do responsável (P1 a P10); nada aplicado ao site",
+    "em andamento: iniciada em 2026-12-23; estudo (3-01) concluído e decisões P1 a P10 aprovadas pelo responsável em 2026-12-23; Evangelhos conferidos em missais do século XIX (3-02) em 2026-12-23; a aplicação ao site, com a integração (2-02), aguarda a autorização do responsável; nada aplicado ao site",
+    "em andamento: iniciada em 2026-12-23; estudo (3-01) concluído e decisões P1 a P10 aprovadas pelo responsável em 2026-12-23; Evangelhos conferidos em missais do século XIX (3-02) em 2026-12-23; distribuição (3-03) e integração (2-02) em prévia no site desde 2026-12-23 (endereço com ?previa); a publicação aguarda a autorização do responsável; nada publicado"
+   ],
+   "iniciada_em": "2026-12-23",
+   "tarefas": [
+    {
+     "id": "3-01",
+     "nome": "Estudo da distribuição no calendário",
+     "autorizacao": "«Iniciar estudo Etapa 3» (responsável, 2026-12-23), em resposta à pergunta «Autoriza começar pelo estudo da distribuição no calendário (Etapa 3)?», depois da aprovação do ciclo 9 da tradução.",
+     "dados": "estudo-distribuicao.json",
+     "estudo": "ESTUDO-DISTRIBUICAO.md",
+     "ferramenta": "ferramentas/homilias/vianney/estudo_distribuicao.mjs (gerar, conferir)",
+     "resultado": {
+      "classes": "A 16 (a mesma celebração existe hoje), B 9 (domingos do Advento e da Quaresma com o mesmo nome), B2 5 (o mesmo domingo com outro nome ou número), C 39 (domingos que não existem mais, de 26 domingos antigos), D 7 (festas mudadas, suprimidas ou sem data), E 9 (sem ocasião)",
+      "leitura": "Evangelho de 37 domingos antigos pelo Missal Romano de 1962 (archive.org, missale-romanum-1962), com início e fim conferidos na Vulgata Clementina; correspondência com as leituras de hoje pelos limiares do site (os de São Gregório e de Santo Antônio): os 26 domingos antigos da classe C têm todos ao menos um dia de hoje",
+      "limite": "não se conferiu um missal do tempo de Vianney nem o uso da diocese de Belley; proposto conferir antes da aplicação, se o critério pela leitura for aprovado",
+      "decisoes_pendentes": "P1 a P10, com uma recomendação cada"
+     },
+     "situacao": "concluída e aprovada pelo responsável em 2026-12-23",
+     "concluida_em": "2026-12-23",
+     "aprovacao": "«Aprovo simm» (responsável, 2026-12-23), em resposta à pergunta «Aprova as recomendações de P1 a P10?», depois do relatório do estudo (3-01).",
+     "decisoes": "P1 a P10, todas na opção recomendada (a); registradas em estudo-distribuicao.json, «decisoes»"
+    },
+    {
+     "id": "3-02",
+     "nome": "Conferência dos Evangelhos dos domingos antigos em missais do século XIX",
+     "autorizacao": "proposta no relatório do estudo («Se você aprovar o critério pela leitura, proponho conferir esses Evangelhos num missal do século XIX antes de aplicar») e aprovada com as recomendações: «Aprovo simm» (responsável, 2026-12-23), em resposta à pergunta «Aprova as recomendações de P1 a P10?», depois do relatório do estudo (3-01).",
+     "dados": "estudo-distribuicao.json, «conferencia_seculo_xix»",
+     "estudo": "ESTUDO-DISTRIBUICAO.md, seção «Conferência num missal do século XIX»",
+     "resultado": {
+      "edicoes": "Missale Romanum, Baltimore, 1835 (archive.org, missaleromanume00cath) e Missale Romanum, Typographia Simoniana, 1853 (archive.org, bub_gb_2yTVQk3kNXEC), textos OCR",
+      "conferencia": "os 37 Evangelhos do Missal de 1962 são os dos mesmos domingos em ao menos uma das duas edições: início e fim achados em 31; em 6 (3º depois da Epifania, 2º da Quaresma, 2º, 9º, 17º e 20º depois de Pentecostes) o título e o início foram lidos no texto",
+      "limite": "o uso da diocese de Belley não foi conferido"
+     },
+     "situacao": "concluída em 2026-12-23",
+     "concluida_em": "2026-12-23"
+    },
+    {
+     "id": "3-03",
+     "nome": "Distribuição no calendário, em prévia",
+     "autorizacao": "«Autorizar prévia» (responsável, 2026-12-23), em resposta à pergunta «Autoriza a integração ao site (2-02) com a distribuição (3-03), em prévia?», depois do relatório da 3-02.",
+     "dados": "distribuicao.json (montado por ferramentas/homilias/vianney/montar_distribuicao.mjs das decisões P1 a P10)",
+     "relatorio": "DISTRIBUICAO.md (gerado por ferramentas/homilias/aplicar_distribuicao.mjs, com as datas nos anos litúrgicos 2026–2029)",
+     "resultado": {
+      "calendario": "71 sermões: pela celebração do título (classes A, B, B2 e P6, P9) e pelo Evangelho do domingo de então (classe C, P3, 100 correspondências recalculadas)",
+      "catalogo": "14 só no catálogo geral (P4, P5, P7, P8, P10): v27, v64, v66, v75, v76, v77 a v85",
+      "site": "correspondência nova «primeiro_domingo_de_janeiro» (P9, v07) em js/homilias.js; o resolvedor das leituras passa a dar a data do dia",
+      "estado": "publicadas (antes, em prévia: 23/12/2026, até a aprovação)"
+     },
+     "situacao": "concluída em 2026-12-23 e publicada no mesmo dia, com autorização expressa do responsável",
+     "concluida_em": "2026-12-23",
+     "historico_da_situacao": [
+      "concluída em 2026-12-23; aguarda a conferência e a autorização do responsável para publicar"
+     ],
+     "publicacao": {
+      "data": "2026-12-23",
+      "aprovacao": "«pode merger e publicar oficialmente» (responsável, 2026-12-23), depois do relatório da prévia (2-02 e 3-03) e das telas do site em prévia"
+     }
+    }
+   ]
   }
  },
  "historico": [
@@ -3091,6 +4493,12 @@
    "origem": "Decisão do responsável, 2026-12-21, depois da proposta de distribuir antes de traduzir",
    "decisao": "Etapas seguintes: Etapa 2, tradução portuguesa; Etapa 3, distribuição no calendário pela ocasião para a qual cada sermão foi pregado, sem correspondência só pelo assunto. Nenhuma das duas foi iniciada.",
    "alteracoes": "registro-editorial.json (etapas.etapa_2, etapas.etapa_3), LEIA-ME.md, testes"
+  },
+  {
+   "data": "2026-12-21",
+   "origem": "Avaliação do piloto da Etapa 2 pelo responsável",
+   "decisao": "Critérios e estilo do piloto (v05, v06) aprovados; tradução segue em lotes, começando pela 2-03 (v07, v08); diário das escolhas de tradução no projeto, fora do site. A integração no site (2-02) depende de autorização própria.",
+   "alteracoes": "registro-editorial.json (etapas.etapa_2), TRADUCAO.md, DIARIO-DA-TRADUCAO.md, LEIA-ME.md, testes"
   }
  ],
  "decisoes": [

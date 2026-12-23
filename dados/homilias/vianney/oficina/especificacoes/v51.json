@@ -1,0 +1,238 @@
+{
+ "mudancas": [
+  {
+   "bloco": "paragrafo 2",
+   "antes": "eis que está reduzida a um pouco de pó",
+   "depois": "ei-la reduzida a um pouco de pó",
+   "motivo": "R-v51-01 (revisor): «la voilà réduite»: «ei-la», a forma da casa para «la voici / la voilà» (R-v43-03)"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "(eis-o) conduzido",
+   "depois": "(ei-lo) conduzido",
+   "motivo": "R-v51-02 (revisor): «eis» com o pronome dá «ei-lo»; «eis-o» não se escreve. O parêntese de 1883 fica"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "conduze-o ao túmulo",
+   "depois": "condu-lo ao túmulo",
+   "motivo": "R-v51-03 (revisor): «il le conduit»: «conduz» com o pronome dá «condu-lo»; «conduze-o» não é forma do presente"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "que não era preciso perder tempo",
+   "depois": "que não devia perder o seu tempo",
+   "motivo": "R-v51-04 (revisor): «qu’il ne fallait pas perder son temps»: «il ne faut pas» é proibição (lição 4 do ciclo 4; R-v42-10); o «son temps» é o do cardeal"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "para ter (o ócio) de se preparar bem",
+   "depois": "para ter (o vagar) de se preparar bem",
+   "motivo": "R-v51-05 (revisor): «(le loisir)»: «vagar» é o tempo livre; «ócio» diz preguiça. O parêntese de 1883 fica"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "tinha perfeitamente o seu conhecimento",
+   "depois": "estava perfeitamente consciente",
+   "motivo": "R-v51-06 (revisor): «il avait parfaitement sa connaissance»: estar em si, consciente; a forma literal não diz isso em português"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "e que o bom Deus que fugiram, fugirá deles",
+   "depois": "e que o bom Deus, de quem fugiram, fugirá deles",
+   "motivo": "R-v51-07 (revisor): «que le bon Dieu qu’ils ont fui»: em português se foge «de» alguém"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "achou-se todo negro e meio podre",
+   "depois": "viu-se que estava todo negro e meio podre",
+   "motivo": "R-v51-08 (revisor): «il se trouva tout noir»: o sujeito é o rosto; «achou-se» parecia dizer que alguém se achou"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "3º leva-nos a levar uma vida mais santa",
+   "depois": "3º induz-nos a levar uma vida mais santa",
+   "motivo": "R-v51-09 (revisor): «elle nous engage à mener»: evita «leva-nos a levar»"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "para nela nunca mais aparecer",
+   "depois": "para nela nunca mais reaparecer",
+   "motivo": "R-v51-10 (revisor): «pour n’y reparaître jamais»: o «re-» é do francês"
+  },
+  {
+   "bloco": "nota 6 1893",
+   "antes": "Ecl 12,5.",
+   "depois": "Eclo 12,5.",
+   "motivo": "R-v51-11 (revisor): G-04: a nota imprime «ECCLI.», que é o Eclesiástico; o texto citado no §3 é do Eclesiastes (12,5), mas o erro da referência fica como a edição dá (Mt 17,40, v41; Mt 2,38, v46) e se registra"
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "epigrafe",
+   "frances": "Jésus, étant près des portes de la ville (de Naïm,) trouva qu’on portait en terre le fils unique d’une",
+   "traducao": "Jesus, estando perto das portas da cidade (de Naim,) achou que levavam à sepultura o filho único de uma",
+   "nota": "quebra de linha e parêntese"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "que la vue d’un cadavre que l’on conduit dans le tombeau",
+   "traducao": "do que a vista de um cadáver que se leva ao túmulo",
+   "nota": "«; que»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "dans leurs débauches",
+   "traducao": "nas suas devassidões",
+   "nota": "«débauches»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "“ Mon ami, lui dit-il, venez avec moi, et vous verrez encore une fois celle qui vous fait pousser tant de soupirs et verser tant de larmes. ”",
+   "traducao": "“Meu amigo, disse-lhe, vem comigo, e verás ainda uma vez aquela que te faz dar tantos suspiros e derramar tantas lágrimas.”",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Voilà, mon ami, l’objet de votre passion, pour lequel vous avez poussé tant de soupirs",
+   "traducao": "Eis, meu amigo, o objeto da tua paixão, pelo qual deste tantos suspiros",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "le grand Saladin",
+   "traducao": "o grande Saladino",
+   "nota": "«Saladino»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "un linceul. “ Ô mon Dieu !",
+   "traducao": "uma mortalha.” Ó meu Deus!",
+   "nota": "aspa invertida"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "“ Mon Père, ce n’est pas pour cela que je vous ai demandé",
+   "traducao": "“Meu Padre, não é por isso que o chamei",
+   "nota": "«o senhor»"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "“ Mon ami, lui dit le cardinal, qui se désolait de voir sa pauvre âme tomber en enfer, pensez donc à demander pardon au bon Dieu de vos péchés et confessez-vous ; le bon Dieu vous pardonnera. ”",
+   "traducao": "“Meu amigo, disse-lhe o cardeal, que se desolava ao ver a sua pobre alma cair no inferno, pensa, pois, em pedir perdão ao bom Deus dos teus pecados e confessa-te; o bom Deus te perdoará.”",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "“ Mon père, que voulez-vous me dire par un acte de contrition ?",
+   "traducao": "“Meu padre, que quer o senhor dizer-me com um ato de contrição?",
+   "nota": "«o senhor»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Saint Guillaume, archevêque de Bourges",
+   "traducao": "São Guilherme, arcebispo de Bourges",
+   "nota": "nomes"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "pour avoir (le loisir) de se bien préparer à la mort",
+   "traducao": "para ter (o vagar) de se preparar bem para a morte",
+   "nota": "«loisir» [«traducao» acertada por R-v51-05]"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "Jésus-Christ[^8] ? ”Voulez-vous, M.F., (connaître)",
+   "traducao": "Jesus Cristo[^8]?”Quereis, meus irmãos, (conhecer)",
+   "nota": "espaço"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "Saint Pierre Damien rapporte",
+   "traducao": "São Pedro Damião conta",
+   "nota": "nome"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "l’impératrice Élisabeth[^10], femme de Charles-Quint (mourut)",
+   "traducao": "a imperatriz Elisabete[^10], mulher de Carlos V (morreu)",
+   "nota": "nomes"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "Ah ! malheureuse, si le même sort t’était arrivé, où serais-tu ?",
+   "traducao": "Ah! infeliz, se a mesma sorte te tivesse acontecido, onde estarias?",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "N’aimez rien de ce, qu’il vous faudra quitter.",
+   "traducao": "Não ameis nada daquilo que tereis de deixar.",
+   "nota": "vírgula"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "Il est rapporté dans la Vie des Pères du désert, qu’un solitaire",
+   "traducao": "Conta-se na Vie des Pères du désert que um solitário",
+   "nota": "título"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "prend dans son mouchoir un abcès qui sortait de sa bouche",
+   "traducao": "toma no seu lenço um abscesso que saía da sua boca",
+   "nota": "«abcès»"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "“ Mon fils, lui dit le saint, pensez vite à la mort et aux tourments réservés aux impudiques dans les enfers, et vous êtes sûr que cette pensée chassera le démon. ”",
+   "traducao": "“Meu filho, disse-lhe o santo, pensa depressa na morte e nos tormentos reservados aos impudicos nos infernos, e podes estar certo de que esse pensamento afastará o demônio.”",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "frances": "“ Demandez-moi, lui dit-il, tout ce que vous voudrez, et vous êtes sûr de l’obtenir. ”",
+   "traducao": "“Pede-me, disse-lhe, tudo o que quiseres, e podes estar certo de obtê-lo.”",
+   "nota": "«tu» do príncipe"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "frances": "“ Prince, lui dit ce pauvre mourant, je n’ai qu’une chose à vous demander",
+   "traducao": "“Príncipe, disse-lhe esse pobre moribundo, só tenho uma coisa a pedir-lhe",
+   "nota": "«o senhor»"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "frances": "Non, mes enfants, rien ne nous porte mieux à bien vivre que la pensée de la mort !",
+   "traducao": "Não, meus filhos, nada nos leva melhor a bem viver do que o pensamento da morte!",
+   "nota": "sem aspas de fechamento"
+  },
+  {
+   "bloco": "nota 6 1893",
+   "frances": "ECCLI. XII, 5.",
+   "traducao": "Eclo 12,5.",
+   "nota": "livro [«traducao» acertada por R-v51-11]"
+  },
+  {
+   "bloco": "nota 9 1893",
+   "frances": "ECCLI. VII, 40.",
+   "traducao": "Eclo 7,40.",
+   "nota": "livro"
+  },
+  {
+   "bloco": "nota 10 1893",
+   "frances": "Isabelle, et non Elisabeth.",
+   "traducao": "Isabel, e não Elisabete.",
+   "nota": "nomes"
+  }
+ ],
+ "exames": {
+  "paragrafo 4: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 18 e o português 16. A diferença de 2 vem de: «Hélas !» (1), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida. Mais uma: «M. F.» com espaço no francês («Quel bonheur, M. F., pour ce jeune homme !»), cujo ponto depois de «M.» a ferramenta conta como fim de frase.",
+  "paragrafo 9: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 21 e o português 17. A diferença de 4 vem de: «Hélas !» (3), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida. Mais uma: «M. F.» com espaço no francês («Hélas ! M. F., si cet ivrogne…»), cujo ponto depois de «M.» a ferramenta conta como fim de frase.",
+  "paragrafo 11: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 16 e o português 12. A diferença de 4 vem de: «Hélas !» (3), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida. Mais uma: o «?» de «Jésus-Christ[^8] ? ”Voulez-vous», que no francês é seguido de espaço e conta como fim de frase, e que em português («Jesus Cristo[^8]?”Quereis»), sem espaço depois da aspa como a edição, não conta.",
+  "paragrafo 14: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 28 e o português 26. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 15: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 11 e o português 9. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 18: francês": "A palavra «des» é do título «Vie des Pères du désert», que fica em francês como a edição o imprime (lições do ciclo 4, item 6).",
+  "nota 10 1893: francês": "A palavra «des» é do título «Vie des Saints», que fica em francês (lições do ciclo 4, item 6).",
+  "nota 17 1893: francês": "As palavras «des» e «du» são do título «Vie des Pères du désert», que fica em francês, inclusive com a abreviatura «t. V» (lições do ciclo 4, item 6)."
+ }
+}

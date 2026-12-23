@@ -1,0 +1,1026 @@
+{
+ "_leia": "Conferência da tradução de um sermão (Etapa 2): a segunda leitura com o francês, as mudanças que ela fez, as dúvidas de tradução e o exame de cada aviso da verificação automática (traducao.py). Os hashes amarram o registro aos dois textos: se um mudar, a conferência tem de ser refeita.",
+ "sermao": "v17",
+ "tarefa": "2-06",
+ "data": "2026-12-21",
+ "original": "frances/v17.txt",
+ "traducao": "portugues/v17.txt",
+ "sha256_original": "4f9a5f429456fb79232cbef50dc56af620b46bf2c6d53e06f42a81c6947c45f0",
+ "sha256_traducao": "20774c703df0a654a2865f2ca904c3c029616970f75341f207a74b25179364c6",
+ "como": "Tradução e segunda leitura do projeto (inteligência artificial), parágrafo a parágrafo, ao lado do francês; verificação automática com traducao.py. Não substitui revisão humana independente.",
+ "paragrafos_conferidos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37
+ ],
+ "notas_conferidas": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "mudancas_na_segunda_leitura": [
+  {
+   "bloco": "paragrafo 32",
+   "antes": "se não hoje, ao menos na hora da morte",
+   "depois": "se não for hoje, reconhecê-la-ás ao menos na hora da morte",
+   "motivo": "«si ce n’est aujourd’hui, vous la reconnaîtrez du moins à l’heure de la mort»: a primeira redação deixava cair o segundo «vous la reconnaîtrez»."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "que os perdoo",
+   "depois": "que lhes perdoo",
+   "motivo": "«je les pardonne»: no português do Brasil, «perdoar» pede objeto indireto de pessoa."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "Tenho pena deste povo",
+   "depois": "Tenho compaixão deste povo",
+   "motivo": "«J’ai pitié de ce peuple»: a forma corrente da frase do Evangelho em português."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "Depois disso, meus irmãos",
+   "depois": "Diante disso, meus irmãos",
+   "motivo": "«D’après cela»: é consequência, não sucessão no tempo."
+  },
+  {
+   "bloco": "paragrafo 27",
+   "antes": "o rico não queria começar",
+   "depois": "ele não queria começar",
+   "motivo": "«il ne voulait pas commencer»: o francês não diz quem; a primeira redação explicitava o sujeito."
+  },
+  {
+   "bloco": "paragrafo 33",
+   "antes": "mas tens bem dinheiro",
+   "depois": "mas bem tens dinheiro",
+   "motivo": "«mais vous avez bien de l’argent»: ordem natural do advérbio em português, como na frase anterior («mas bem tendes com que»)."
+  },
+  {
+   "bloco": "paragrafo 30",
+   "antes": "e o espancavam muitas vezes",
+   "depois": "e o espancavam com muita frequência",
+   "motivo": "«très souvent»: a primeira redação enfraquecia o «très»."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "encontrou uma criança toda miserável",
+   "depois": "encontrou um menino todo miserável",
+   "motivo": "«il trouva un enfant … il lui dit de descendre, parce qu’il était fatigué»: o francês não diz se quem está cansado é o santo ou a criança; com «criança» (feminino) o português tinha de escolher, e a primeira redação escolhia. Com «menino», a frase fica ambígua como no francês: «disse-lhe que descesse, porque estava cansado, queria beber água»."
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "ei-la: podemos dizer",
+   "depois": "ei-la: Podemos dizer",
+   "motivo": "Maiúscula depois de dois-pontos, como o francês a dá e como nas traduções anteriores (v10, v11); o mesmo em «resistir: Vou fazer» (§6), «te dou: Resgata» (§8), «pobre: Põe-no» (§28), «coração: Arranca» (§32) e «disse: Não pedes» (§33)."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "desse povo, que estava reunido",
+   "depois": "desse povo que estava reunido",
+   "motivo": "Vírgula que o francês não tem e o português não exige: volta a pontuação do francês. O mesmo em «encontrarão do seu lado com que» (§2), «ao seu hospital que tinha fundado» (§18), «o seu criado que voltava» (§27), «o demônio que apresentou» (§28), «ao seu escravo a quem amava» (§30), «as próprias esmolas que serão», «o seu companheiro que lhe devia» (§15) e «o pobre e velará» (§11); e, ao contrário, voltaram as vírgulas que o francês tem: «tinha morrido, e que» (§7), «chamado o Esmoler, por causa» e «Logo, uma pessoa» (§10)."
+  }
+ ],
+ "duvidas_de_traducao": [
+  {
+   "bloco": "cabecalho",
+   "frances": "2ème DIMANCHE DE CARÊME / Sur l’aumône[^1]",
+   "traducao": "SEGUNDO DOMINGO DA QUARESMA / Sobre a esmola[^1]",
+   "nota": "A chamada da nota 1 («Ce sermon est inédit») fica no título."
+  },
+  {
+   "bloco": "epigrafe",
+   "frances": "Date eleeomosynam, et ecce omnia munda sunt vobis. / Donnez l’aumône, et vos péchés seront effacés. / (S. Luc, XI, 41.)",
+   "traducao": "Date eleeomosynam, et ecce omnia munda sunt vobis. / Dai esmola, e os vossos pecados serão apagados. / (Lc 11,41)",
+   "nota": "O latim fica como está, com a grafia «eleeomosynam»; a tradução segue a francesa, que não traduz o latim à letra."
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "Vous voyez ; M.F., que de cette manière",
+   "traducao": "Vedes, meus irmãos, que desta maneira",
+   "nota": "Ponto e vírgula fora do lugar no francês, lido como vírgula."
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "I. -Oui, M.F.",
+   "traducao": "I. – Sim, meus irmãos",
+   "nota": "O número de seção na forma das outras («I. –»)."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "“ Écoutez, peuple ingrat et rebelle, voici ce que dit le Seigneur votre Dieu : “ Vos crimes … pour toujours. ” Vous voilà donc, leur dit Isaïe sans ressource ; … votre sentence. ”",
+   "traducao": "“Escutai, povo ingrato e rebelde, eis o que diz o Senhor vosso Deus: “Os vossos crimes … para sempre.” Eis-vos, pois, disse-lhes Isaías, sem recurso; … a vossa sentença.”",
+   "nota": "As aspas ficam como a edição dá (a fala de Deus dentro da de Isaías). Entra a vírgula que fecha o inciso «disse-lhes Isaías». Deus a Isaías, em «tu» («Vai dizer»); Isaías e Deus ao povo, em «vós»."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "vous aurez beau pleurer, jeûner, vous couvrir de cendres ; il ne détournera pas ses yeux vers vous",
+   "traducao": "por mais que choreis, jejueis, vos cubrais de cinza, ele não voltará os seus olhos para vós",
+   "nota": "O português não admite ponto e vírgula entre a oração com «por mais que» e a principal: vírgula."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "O belle vertu de charité, que vous êtes puissante pour fléchir la justice de Dieu ?",
+   "traducao": "Ó bela virtude da caridade, como sois poderosa para dobrar a justiça de Deus?",
+   "nota": "O ponto de interrogação fica como a edição dá; a apóstrofe à virtude, em «vós», também em §7."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Jésus-Christ, qui à voulu nous servir de modèle",
+   "traducao": "Jesus Cristo, que quis servir-nos de modelo",
+   "nota": "«à» por «a», erro do francês."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "avec cinq pains et quelques poissons, il rassasia quatre mille hommes … un autre jour, il en rassasia cinq mille",
+   "traducao": "com cinco pães e alguns peixes saciou quatro mil homens … outro dia, saciou cinco mil",
+   "nota": "Fica como o francês dá; a nota 2 remete a Mt 15,32-38, onde os quatro mil são saciados com sete pães. Cristo aos apóstolos, em «vós»."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "“ Mon fils, lui dit-il, je crois que bientôt le Seigneur va me retirer de ce monde, J’ai une grande chose à vous recommander",
+   "traducao": "“Meu filho, disse-lhe, creio que em breve o Senhor me vai retirar deste mundo, tenho uma grande coisa a recomendar-te",
+   "nota": "Tobias ao filho, uma só pessoa: «tu». A maiúscula de «J’ai» depois de vírgula é erro do francês."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "dansa l’éternité … La maison, lui dit-il, de celui qui fait l’aumône, prend son fondement … ceux qui sont durs, envers les pauvres périront",
+   "traducao": "na eternidade … A casa, disse-lhe, daquele que dá esmola tem o seu fundamento … os que são duros para com os pobres perecerão",
+   "nota": "Erro tipográfico «dansa»; saem a vírgula entre o sujeito e o verbo e a vírgula solta de «durs, envers». A vírgula de «Tantôt, on le voyait» cai, como no segundo «tantôt»."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "conduit en captivité en Syrie[^3]",
+   "traducao": "levado ao cativeiro na Síria[^3]",
+   "nota": "Fica «Síria», como o francês dá; a nota 3 corrige: «Na Assíria»."
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "“ Prince, vous allez être chassé de la compagnie des hommes … la rosée du ciel trempera votre corps,, et vous resterez",
+   "traducao": "“Príncipe, vais ser expulso da companhia dos homens … o orvalho do céu molhará o teu corpo, e ficarás",
+   "nota": "Daniel ao rei: «tu», o tratamento que o profeta dá ao rei no registro bíblico; «o senhor» não cabe na fala de um profeta. A vírgula dobrada do francês fica uma."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Saint Jean, surnommé l’Aumônier",
+   "traducao": "São João, chamado o Esmoler",
+   "nota": "Nas outras passagens, «saint Jean l’Aumônier» → «São João Esmoler» (§26, §28, nota 20)."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "“ Mon fils, ne souffrez pas que votre frère meure de misère … mais pour vous, vous êtes si charitable envers les pauvres ; que vous serez soulagée",
+   "traducao": "“Meu filho, não permitas que o teu irmão morra de miséria … mas tu és tão caridosa para com os pobres que serás aliviada",
+   "nota": "Davi ao «filho» e Elias à viúva, a uma só pessoa: «tu». Sai o ponto e vírgula entre «tão» e o seu «que»."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "faites l’aumône et vous serez bien reçu de votre juge … Vous voyez, M. P., le jugement",
+   "traducao": "dai esmola e sereis bem recebidos pelo vosso juiz … Vedes, meus irmãos, o juízo",
+   "nota": "O conselho é a todos: «vós», com o particípio no plural. «M. P.» é erro do francês por «M.F.» (daí o aviso de «meus irmãos»)."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "Hé ! M.F. … “ Ah ! Seigneur, ne, pensez plus à mes péchés. ” … vous serez traité",
+   "traducao": "Eh! meus irmãos … “Ah! Senhor, não penseis mais nos meus pecados.” … sereis tratados",
+   "nota": "«Hé !» → «Eh!», como «Eh !» em v07, v13 e v16. Sai a vírgula solta de «ne, pensez». A Deus, «vós»."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "“ Levez-vous, vos aumônes vous valent une seconde fois la vie. ” … le pria en grâce … “ Méchant serviteur, ne deviez-vous pas avoir pitié de votre frère comme j’ai eu pitié de vous ? ”",
+   "traducao": "“Levanta-te, as tuas esmolas valem-te uma segunda vez a vida.” … pediu-lhe por piedade … “Servo mau, não devias ter piedade do teu irmão como eu tive piedade de ti?”",
+   "nota": "São Pedro à morta e o senhor ao servo: «tu»; São Pedro aos pobres: «vós». «en grâce» → «por piedade», como em v11."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "Voilà, M.F.., la manière dont Jésus-Christ traitera au jour du jugement, ceux qui … envers leurs frères les pauvres",
+   "traducao": "Eis, meus irmãos, a maneira como Jesus Cristo tratará, no dia do juízo, os que … para com os seus irmãos, os pobres",
+   "nota": "Ponto dobrado do francês. A vírgula entre o verbo e o objeto passa a fechar o inciso «no dia do juízo», que ganha a de abertura; entra a vírgula do aposto «os pobres»."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "dans la, vie de sainte Catherine de Sienne … “ Mon fils, donnez un morceau de pain à votre frère pauvre",
+   "traducao": "na vida de Santa Catarina de Sena … “Meu filho, dá um pedaço de pão ao teu irmão pobre",
+   "nota": "Vírgula solta do francês. São João Crisóstomo ao «filho»: «tu»."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "Nous lisons dans la vie de saint Jean de la Croix, qu’un jour, ayant trouvé un pauvre tout couvert de plaies, il le prit et le porta dans son hôpital",
+   "traducao": "Lemos na vida de São João da Cruz que, um dia, tendo encontrado um pobre todo coberto de chagas, o tomou e o levou ao seu hospital",
+   "nota": "Fica o santo que o francês nomeia; a história do hospital e do pobre de pés furados costuma ser contada de São João de Deus, e talvez o texto os confunda (também em §19). Sai a vírgula antes de «que»; e a de «ce que tu fais à mes pauvres, c’est comme si» (frase deslocada com «c’est»)."
+  },
+  {
+   "bloco": "paragrafo 20",
+   "frances": "le bien qu’ils ont fait aux pauvres, c’est à Jésus-Christ lui-même qu’ils l’ont fait … c’est à moi à qui vous avez donné l’aumône",
+   "traducao": "o bem que fizeram aos pobres foi ao próprio Jesus Cristo que o fizeram … foi a mim que destes esmola",
+   "nota": "Sai a vírgula da frase deslocada com «c’est»; o pleonasmo «à moi à qui» fica «a mim que». Cristo aos bons, em «vós»."
+  },
+  {
+   "bloco": "paragrafo 21",
+   "frances": "“ Saint Père, lui dit son économe … lui demanda qui il était ?",
+   "traducao": "“Santo Padre, disse-lhe o seu ecônomo … perguntou-lhe quem era?",
+   "nota": "O ponto de interrogação da pergunta indireta fica como a edição dá. O papa é São Gregório Magno (nota 18)."
+  },
+  {
+   "bloco": "paragrafo 23",
+   "frances": "il coupe la moitié de son habit … la moitié de son manteau (quoique saint Martin ne l’eût donné qu’à un passant) … un bourgeois … il prend son habit de dessus … II se mit à crier",
+   "traducao": "corta a metade da sua veste … a metade do seu manto (embora São Martinho só o tivesse dado a um passante) … um burguês … tira a sua roupa de cima … Ele pôs-se a gritar",
+   "nota": "«habit» → «veste» na história de São Martinho e «roupa» na do burguês; «manteau» → «manto». O parêntese fica como o francês dá. «II» é erro tipográfico."
+  },
+  {
+   "bloco": "paragrafo 24",
+   "frances": "“ Vos aumônes ont été si agréables~à Dieu, qu’il m’envoie pour vous annoncer",
+   "traducao": "“As tuas esmolas foram tão agradáveis a Deus, que ele me envia para te anunciar",
+   "nota": "São Pedro a Cornélio, uma só pessoa: «tu». O «~» é erro tipográfico."
+  },
+  {
+   "bloco": "paragrafo 25",
+   "frances": "Il est rapporté dans l’Histoire de l’Église, que l’empereur Zénon … “ Vierge sainte, lui disait-elle, n’êtes-vous pas … ” … “ Sachez, ma fille",
+   "traducao": "Conta-se na História da Igreja que o imperador Zenão … “Virgem santa, dizia-lhe, não sois … ” … “Sabe, minha filha",
+   "nota": "Sai a vírgula antes de «que». A mãe à Virgem, em «vós», como em v07; a Virgem à mãe, em «tu»."
+  },
+  {
+   "bloco": "paragrafo 26",
+   "frances": "la maison d’un mauvais riche",
+   "traducao": "a casa de um mau rico",
+   "nota": "«mauvais riche», o nome do rico da parábola (Lc 16), que em português é «o mau rico»."
+  },
+  {
+   "bloco": "paragrafo 27",
+   "frances": "voyant son domestique qui venait de chez le boulanger chercher du pain pour ses chiens",
+   "traducao": "vendo o seu criado que voltava da padaria, aonde fora buscar pão para os seus cães",
+   "nota": "Em português, «que vinha da padaria buscar pão» diria o contrário (que vinha buscar); traduz-se o sentido: o criado volta com o pão dos cães."
+  },
+  {
+   "bloco": "paragrafo 28",
+   "frances": "tout triste de ne l’en avoir, lui dit en pleurant : “ Hélas !Seigneur, il n’y a rien. ” … “ Et ce pain qu’il a jeté par la tête de ce pauvre : Mettez-le dans la balance et il emportera le poids de ses péchés. ”",
+   "traducao": "todo triste de não ter nada, disse-lhe chorando: “Ai, Senhor, não há nada.” … “E esse pão que ele atirou à cabeça desse pobre: Põe-no na balança e ele pesará mais do que os seus pecados.”",
+   "nota": "«de ne l’en avoir» está truncado no francês; traduz-se o sentido. Cristo ao anjo: «tu». «emporter le poids» é pesar mais."
+  },
+  {
+   "bloco": "paragrafo 28",
+   "frances": "“ Ah ! mon père, un seul pain donné de mauvaise grâce à un pauvre, me tire d’entre les mains, du démon, combien je peux me rendre Dieu favorable",
+   "traducao": "“Ah! meu pai, um só pão dado de má vontade a um pobre tira-me das mãos do demônio, quanto posso tornar Deus favorável a mim",
+   "nota": "Saem a vírgula entre o sujeito e o verbo e a de «mains, du démon». O rico a São João Esmoler: «meu pai», como o monge ao superior em v14 e v15."
+  },
+  {
+   "bloco": "paragrafo 29",
+   "frances": "Que pensez,-vous de cela, M.F. ?",
+   "traducao": "Que pensais disso, meus irmãos?",
+   "nota": "Vírgula solta do francês."
+  },
+  {
+   "bloco": "paragrafo 30",
+   "frances": "fais-moi une grâce mène-moi à la ville",
+   "traducao": "faze-me um favor, leva-me à cidade",
+   "nota": "Falta um sinal no francês entre as duas orações; entra a vírgula."
+  },
+  {
+   "bloco": "paragrafo 31",
+   "frances": "que celui qui a le cœur dur, est avare … de fameux mange-tout, qui n’ont point de conduite",
+   "traducao": "que aquele que tem o coração duro é avarento … grandes esbanjadores, que não têm juízo",
+   "nota": "Sai a vírgula entre o sujeito e o verbo. «mange-tout» é quem come tudo o que tem: «esbanjador»."
+  },
+  {
+   "bloco": "paragrafo 32",
+   "frances": "Mais, me direz-vous, c’est une mauvaise langue … – Mais, mon ami, tout cela ne vous regarde pas",
+   "traducao": "Mas, dir-me-eis, é uma má língua … – Mas, meu amigo, tudo isso não te diz respeito",
+   "nota": "A objeção é dos fiéis, em «vós»; a resposta é ao «mon ami» e fica em «tu» até o fim do parágrafo, com a nova objeção do mesmo ouvinte («dites-vous» → «dizes tu»), como em v15."
+  },
+  {
+   "bloco": "paragrafo 32",
+   "frances": "vous en ferez votre joie. ” Ah ! dites-vous, quand je n’ai rien, personne ne me donne rien. ”",
+   "traducao": "farás dela a tua alegria.” Ah! dizes tu, quando eu não tenho nada, ninguém me dá nada.”",
+   "nota": "As duas aspas de fechar ficam como a edição dá."
+  },
+  {
+   "bloco": "paragrafo 32",
+   "frances": "que vous avez vu dans le vin … vous avez affaire à Dieu … Voulez-vous donner quelque chose de plus, donnez",
+   "traducao": "que viste tomado pelo vinho … é com Deus que tratas … Queres dar alguma coisa a mais, dá",
+   "nota": "«dans le vin» é embriagado; «avoir affaire à Dieu» é ter de se haver com Deus. A última frase fica sem ponto de interrogação, como a edição dá."
+  },
+  {
+   "bloco": "paragrafo 33",
+   "frances": "N’est-ce pas, mon père, que vous n’avez pas … N’est-ce pas, ma mère, que vous n’avez rien … ne vous fâchez pas de cela",
+   "traducao": "Não é verdade, meu pai, que não tens … Não é verdade, minha mãe, que não tens nada … não se aborreça com isso",
+   "nota": "As apóstrofes a um só ouvinte («mon ami», «mon père», «ma mère»): «tu», como «mon ami» (v07), com as objeções que esse ouvinte faz («dir-me-ás»). A mãe, quando fala ao pregador, marca deferência: «o senhor» («não se aborreça»)."
+  },
+  {
+   "bloco": "paragrafo 33",
+   "frances": "deux ou trois rangs de cols … une collerette … vous êtes en condition … vos gages … le jour de la fête patronale … à peine avons-nous de quoi vivre",
+   "traducao": "duas ou três voltas de golas … um colarinho … trabalhas como criado … o teu salário … no dia da festa do padroeiro … mal temos com que viver",
+   "nota": "«être en condition» é estar a serviço como criado. «À peine» → «Mal», como em v10 e v13."
+  },
+  {
+   "bloco": "paragrafo 34",
+   "frances": "Combien de fois n’êtes-vous pas allé à Villefranche pour vous y amuser … et à Montmerle … malgré leurs bonnes couvres",
+   "traducao": "Quantas vezes não foste a Villefranche para te divertires … e a Montmerle … apesar das suas boas obras",
+   "nota": "Continua a falar ao ouvinte de §33 (o particípio está no singular): «tu», até «Hélas ! M.F.», que volta a «vós». Os nomes das cidades ficam. «couvres» por «œuvres», erro do francês."
+  },
+  {
+   "bloco": "nota 1 1893",
+   "frances": "Ce sermon est inédit",
+   "traducao": "Este sermão é inédito",
+   "nota": "Sem ponto final, como a nota 3 («Na Assíria»): ficam como a edição dá."
+  },
+  {
+   "bloco": "nota 4 1893",
+   "frances": "fit des aumônes ; et des bonnes œuvres … le sens lui revint … (DAN. IV)",
+   "traducao": "fez esmolas e boas obras … o juízo lhe voltou … (Dn 4)",
+   "nota": "Sai o ponto e vírgula entre os dois objetos; «le sens» é a razão."
+  },
+  {
+   "bloco": "nota 9 1893",
+   "frances": "Ps. xl, 1. / Ps. cxi, 1. / III Reg. xvii.",
+   "traducao": "Sl 40,1. / Sl 111,1. / 3Rs 17.",
+   "nota": "Numeração da Vulgata, como a edição dá (hoje Sl 41 e 112; 1Rs 17, a viúva de Sarepta). As outras referências só mudam de forma: Mt 15,32-38; At 2,44-45; Lc 6,38; Pr 29,15; Pr 17,5; Jl 2,2; Mt 25; Mt 5,7; Mt 7,2; Mt 18; At 10."
+  },
+  {
+   "bloco": "nota 16 1893",
+   "frances": "la sainte veuve, nommée Tabithe … à Lydda",
+   "traducao": "a santa viúva, chamada Tabita … em Lida",
+   "nota": "Nomes na forma portuguesa corrente."
+  },
+  {
+   "bloco": "nota 18 1893",
+   "frances": "Saint Grégoire le grand.",
+   "traducao": "São Gregório Magno.",
+   "nota": "Nome português corrente."
+  },
+  {
+   "bloco": "nota 20 1893",
+   "frances": "“ animal portans siligines a mancipio, caussa prandii ipsius. ” … Voir Act. SS., Jan. t. III, 30 jan., Vita S. Joan. Eleemosyn, p.119 et 137. … “ Saint Pierre le Publicain. ”",
+   "traducao": "“animal portans siligines a mancipio, caussa prandii ipsius.” … Ver Act. SS., Jan. t. III, 30 jan., Vita S. Joan. Eleemosyn, p.119 e 137. … “São Pedro, o Publicano.”",
+   "nota": "O latim e a referência às Acta Sanctorum ficam como estão; o nome do rico vai para o português."
+  }
+ ],
+ "avisos_examinados": {
+  "paragrafo 13: meus irmãos": {
+   "aviso": "«M.F.» 1 no francês, «meus irmãos» 2 na tradução",
+   "exame": "«M. P.» é erro do francês por «M.F.» e foi traduzido «meus irmãos»; o outro «M.F.» do parágrafo também está."
+  },
+  "paragrafo 13: razao": {
+   "aviso": "palavras 211 no francês, 172 na tradução (razão 0.82)",
+   "exame": "Razão 0,82: o francês gasta pronomes que o português dispensa («vous m’avez donné à manger» → «destes-me de comer», cinco vezes). Conferido frase a frase; nada falta."
+  },
+  "paragrafo 29: razao": {
+   "aviso": "palavras 23 no francês, 16 na tradução (razão 0.70)",
+   "exame": "Duas perguntas curtas (23 palavras): «Que pensez,-vous de cela, M.F. ? N’est-ce pas que vous ne vous êtes jamais formé une idée de la grandeur de l’aumône ?» → «Que pensais disso, meus irmãos? Não é verdade que nunca fizestes ideia da grandeza da esmola?» Nada falta."
+  },
+  "paragrafo 34: frases": {
+   "aviso": "frases 12 no francês, 10 na tradução",
+   "exame": "«Hélas !» → «Ai,» e «Eh bien !» → «Pois bem,» juntados à frase seguinte. Nenhuma frase omitida."
+  },
+  "paragrafo 4: frases": {
+   "aviso": "frases 13 no francês, 11 na tradução",
+   "exame": "Um «hélas !» → «ai,» juntado à frase seguinte e a contagem dupla de «M.F. ?». Nenhuma frase omitida."
+  },
+  "paragrafo 5: razao": {
+   "aviso": "palavras 17 no francês, 14 na tradução (razão 0.82)",
+   "exame": "Parágrafo de uma frase só (17 palavras): «Nous voyons aussi que les saints l’ont tellement aimée qu’ils croyaient impossible de se sauver sans elle.» → «Vemos também que os santos a amaram tanto que julgavam impossível salvar-se sem ela.» Nada falta."
+  }
+ },
+ "medidas": [
+  {
+   "bloco": "paragrafo 1",
+   "palavras": [
+    111,
+    108
+   ],
+   "razao": 0.97,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    4,
+    4
+   ]
+  },
+  {
+   "bloco": "paragrafo 2",
+   "palavras": [
+    254,
+    226
+   ],
+   "razao": 0.89,
+   "frases": [
+    9,
+    9
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 3",
+   "palavras": [
+    70,
+    64
+   ],
+   "razao": 0.91,
+   "frases": [
+    3,
+    3
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 4",
+   "palavras": [
+    357,
+    321
+   ],
+   "razao": 0.9,
+   "frases": [
+    13,
+    11
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 5",
+   "palavras": [
+    17,
+    14
+   ],
+   "razao": 0.82,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 6",
+   "palavras": [
+    288,
+    251
+   ],
+   "razao": 0.87,
+   "frases": [
+    11,
+    11
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 7",
+   "palavras": [
+    422,
+    392
+   ],
+   "razao": 0.93,
+   "frases": [
+    17,
+    17
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 8",
+   "palavras": [
+    176,
+    177
+   ],
+   "razao": 1.01,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 9",
+   "palavras": [
+    131,
+    123
+   ],
+   "razao": 0.94,
+   "frases": [
+    4,
+    4
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 10",
+   "palavras": [
+    140,
+    128
+   ],
+   "razao": 0.91,
+   "frases": [
+    7,
+    7
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 11",
+   "palavras": [
+    174,
+    165
+   ],
+   "razao": 0.95,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 12",
+   "palavras": [
+    76,
+    70
+   ],
+   "razao": 0.92,
+   "frases": [
+    4,
+    4
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 13",
+   "palavras": [
+    211,
+    172
+   ],
+   "razao": 0.82,
+   "frases": [
+    9,
+    8
+   ],
+   "mf_irmaos": [
+    1,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 14",
+   "palavras": [
+    227,
+    213
+   ],
+   "razao": 0.94,
+   "frases": [
+    13,
+    13
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 15",
+   "palavras": [
+    319,
+    277
+   ],
+   "razao": 0.87,
+   "frases": [
+    15,
+    15
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 16",
+   "palavras": [
+    104,
+    99
+   ],
+   "razao": 0.95,
+   "frases": [
+    2,
+    2
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 17",
+   "palavras": [
+    217,
+    204
+   ],
+   "razao": 0.94,
+   "frases": [
+    8,
+    8
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 18",
+   "palavras": [
+    160,
+    142
+   ],
+   "razao": 0.89,
+   "frases": [
+    6,
+    6
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 19",
+   "palavras": [
+    42,
+    41
+   ],
+   "razao": 0.98,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 20",
+   "palavras": [
+    163,
+    146
+   ],
+   "razao": 0.9,
+   "frases": [
+    6,
+    6
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 21",
+   "palavras": [
+    226,
+    204
+   ],
+   "razao": 0.9,
+   "frases": [
+    9,
+    9
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 22",
+   "palavras": [
+    11,
+    11
+   ],
+   "razao": 1.0,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 23",
+   "palavras": [
+    231,
+    215
+   ],
+   "razao": 0.93,
+   "frases": [
+    11,
+    11
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 24",
+   "palavras": [
+    140,
+    136
+   ],
+   "razao": 0.97,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 25",
+   "palavras": [
+    180,
+    177
+   ],
+   "razao": 0.98,
+   "frases": [
+    6,
+    6
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 26",
+   "palavras": [
+    134,
+    118
+   ],
+   "razao": 0.88,
+   "frases": [
+    4,
+    4
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 27",
+   "palavras": [
+    138,
+    130
+   ],
+   "razao": 0.94,
+   "frases": [
+    4,
+    4
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 28",
+   "palavras": [
+    317,
+    299
+   ],
+   "razao": 0.94,
+   "frases": [
+    12,
+    12
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 29",
+   "palavras": [
+    23,
+    16
+   ],
+   "razao": 0.7,
+   "frases": [
+    3,
+    2
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 30",
+   "palavras": [
+    303,
+    269
+   ],
+   "razao": 0.89,
+   "frases": [
+    12,
+    12
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 31",
+   "palavras": [
+    257,
+    221
+   ],
+   "razao": 0.86,
+   "frases": [
+    7,
+    7
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 32",
+   "palavras": [
+    257,
+    241
+   ],
+   "razao": 0.94,
+   "frases": [
+    13,
+    13
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 33",
+   "palavras": [
+    471,
+    419
+   ],
+   "razao": 0.89,
+   "frases": [
+    22,
+    22
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 34",
+   "palavras": [
+    305,
+    276
+   ],
+   "razao": 0.9,
+   "frases": [
+    12,
+    10
+   ],
+   "mf_irmaos": [
+    4,
+    4
+   ]
+  },
+  {
+   "bloco": "paragrafo 35",
+   "palavras": [
+    153,
+    142
+   ],
+   "razao": 0.93,
+   "frases": [
+    6,
+    6
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 36",
+   "palavras": [
+    248,
+    239
+   ],
+   "razao": 0.96,
+   "frases": [
+    11,
+    11
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 37",
+   "palavras": [
+    132,
+    126
+   ],
+   "razao": 0.95,
+   "frases": [
+    6,
+    5
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  }
+ ]
+}

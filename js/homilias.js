@@ -7,6 +7,8 @@
  *   - "liturgica": a homilia foi pregada para esta celebração
  *       (campo "celebracao" = id da celebração do dia, ou "chaves" = chaves
  *        de leituras do dia do tempo, ex. "QUA-1-domingo-A");
+ *       ou "primeiro_domingo_de_janeiro" = o primeiro domingo do ano civil,
+ *        dia do título de um sermão de São João Maria Vianney);
  *   - "biblica": a homilia comenta a leitura proclamada neste dia
  *       (campo "leituras" = chave do conjunto de leituras em
  *        dados/leituras/indice.json; a referência é conferida pelos testes).
@@ -91,7 +93,8 @@ export function homiliasDoDia(res, ind = indice) {
       if (c.tipo === 'liturgica') {
         const porCelebracao = c.celebracao && cel.id === c.celebracao;
         const porChave = (c.chaves || []).some((k) => chaves.has(k));
-        if (porCelebracao || porChave) motivos.push({ ...c });
+        const porJaneiro = c.primeiro_domingo_de_janeiro && primeiroDomingoDeJaneiro(res.data);
+        if (porCelebracao || porChave || porJaneiro) motivos.push({ ...c });
       } else if (c.tipo === 'biblica' && !res.substitutas) {
         const conj = conjuntos.find((x) => x.chave === c.leituras);
         if (conj) motivos.push({ ...c, rotuloLeituras: conj.rotulo });
@@ -103,6 +106,12 @@ export function homiliasDoDia(res, ind = indice) {
   out.sort((a, b) => (b.motivos.some((m) => m.tipo === 'liturgica') - a.motivos.some((m) => m.tipo === 'liturgica'))
     || (a.homilia.obra || '').localeCompare(b.homilia.obra || '') || (a.homilia.numero - b.homilia.numero));
   return out;
+}
+
+/** Domingo entre 1º e 7 de janeiro (data no formato AAAA-MM-DD). */
+export function primeiroDomingoDeJaneiro(iso) {
+  if (!/^\d{4}-01-0[1-7]$/.test(iso || '')) return false;
+  return new Date(`${iso}T12:00:00Z`).getUTCDay() === 0;
 }
 
 /** Sermões de Santo Antônio: formato próprio da camada revisada (título, seções, temas, parágrafos numerados). */
@@ -128,11 +137,43 @@ function carregarSermao(t) {
   return r;
 }
 
+/** Sermões de São João Maria Vianney: tradução do projeto (dados/homilias/vianney/portugues/vNN.txt). */
+export const ehSermaoVianney = (h) => h?.obra === 'vianney-sermons';
+/** Texto com chamadas de nota "[^N]" -> partes [{texto} | {nota: 'N'}] (o texto não muda). */
+export function partesComNotas(texto) {
+  const out = [];
+  let i = 0;
+  for (const m of String(texto || '').matchAll(/\[\^(\d+)\]/g)) {
+    if (m.index > i) out.push({ texto: texto.slice(i, m.index) });
+    out.push({ nota: m[1] });
+    i = m.index + m[0].length;
+  }
+  if (i < String(texto || '').length) out.push({ texto: texto.slice(i) });
+  return out;
+}
+export const semChamadas = (texto) => String(texto || '').replace(/\[\^\d+\]/g, '');
+const ORIGEM_DA_NOTA = { 1883: 'nota da edição de 1883', 1893: 'nota da edição de 1893', projeto: 'nota do projeto' };
+function carregarSermaoVianney(t) {
+  const r = { formato: 'vianney', cabecalho: [], epigrafe: [], ressalva: null, paragrafos: [], notas: [] };
+  for (const b of lerDocumento(t).blocos) {
+    if (b.tipo === 'cabecalho') r.cabecalho.push(...b.texto.split('\n').filter((l) => l.trim()));
+    else if (b.tipo === 'epigrafe') r.epigrafe.push(...b.texto.split('\n').filter((l) => l.trim()));
+    else if (b.tipo === 'ressalva') r.ressalva = b.arg;
+    else if (b.tipo === 'paragrafo') r.paragrafos.push({ n: b.arg, texto: b.texto });
+    else if (b.tipo === 'nota' || b.tipo === 'nota-sem-chamada') {
+      const [n, origem] = b.tipo === 'nota' ? b.arg.split(/\s+/) : [null, b.arg];
+      r.notas.push({ n, origem, rotulo: ORIGEM_DA_NOTA[origem] || 'nota', semChamada: b.tipo === 'nota-sem-chamada', texto: b.texto });
+    }
+  }
+  return r;
+}
+
 /** Texto publicado (camada revisada) -> { cabecalho, rubrica, leituraTitulo, leitura, paragrafos } */
 export async function carregarTexto(h) {
   const t = await dados.texto(h.arquivo + '.txt');
   if (t == null) return null;
   if (ehSermaoAntonio(h)) return carregarSermao(t);
+  if (ehSermaoVianney(h)) return carregarSermaoVianney(t);
   const blocos = lerDocumento(t).blocos;
   const r = { cabecalho: [], rubrica: [], leituraTitulo: '', leitura: '', paragrafos: [], meta: {} };
   for (const b of blocos) {
@@ -155,6 +196,10 @@ export async function carregarTexto(h) {
  */
 export function descreverMotivo(m, h = null) {
   const antonio = ehSermaoAntonio(h);
+  if (ehSermaoVianney(h)) {
+    if (m.tipo === 'liturgica') return { rotulo: 'Pregado originalmente para esta celebração', texto: m.descricao, historia: m.observacao_historica || null };
+    return { rotulo: 'Associado a este dia pelo Evangelho do domingo para o qual foi pregado', texto: m.descricao, historia: null };
+  }
   if (m.tipo === 'liturgica') {
     return { rotulo: antonio ? 'Pregado originalmente para esta celebração' : 'Correspondência litúrgica', texto: m.descricao, historia: m.observacao_historica || null };
   }

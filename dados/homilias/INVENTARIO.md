@@ -7,7 +7,7 @@
 | Santo | Material recebido | Textos | No site | Motivo principal |
 |---|---|---|---|---|
 | São Gregório Magno | tradução portuguesa (40 homilias), texto latino de Migne (PL 76), texto latino crítico (CCSL 141, só consulta, fora deste repositório), planilha de inventário | 40 homilias | 40 (37 no calendário, 3 só no catálogo geral) | as 40 estão colacionadas com o latim (Etapa 1) e distribuídas no calendário (Etapa 2, ver DISTRIBUICAO.md) |
-| São João Maria Vianney | edição de 1883 digitalizada (Bibliothèque Saint Libère; reprodução sem fins lucrativos autorizada); transcrições em Word; texto francês de trabalho dos 85 sermões (Etapa 1) | 85 sermões | 0 | não há tradução portuguesa; texto francês em conferência com a edição de 1883 |
+| São João Maria Vianney | edição de 1883 digitalizada (Bibliothèque Saint Libère; reprodução sem fins lucrativos autorizada); transcrições em Word; texto francês de trabalho dos 85 sermões (Etapa 1) | 85 sermões | 85 (71 no calendário, 14 só no catálogo geral) | texto francês revisto pela edição de 1883 (Etapa 1); tradução portuguesa do projeto, ainda sem revisão humana independente (Etapa 2); distribuídos pela ocasião em que foram pregados (Etapa 3, ver vianney/DISTRIBUICAO.md) |
 | Santo Antônio de Pádua | tradução portuguesa do Lírio Católico (85 itens); edição crítica de 1979 em PDF (só consulta, fora deste repositório); traduções da Vozes e de Spilsbury (só consulta, fora deste repositório) | 85 itens | 0 | os 85 estão colacionados com o latim (Etapa 1 concluída em 24/11/2026, com as deliberações do responsável aplicadas); a distribuição no calendário é a Etapa 2 |
 
 ## Critérios
@@ -134,7 +134,7 @@ Publicadas no catálogo geral do site (#/homilias), sem dia no calendário: não
 
 ## São João Maria Vianney — Sermons
 
-Nenhum sermão está publicado. Edições identificadas na Etapa 0: a primeira, de 1883 (77 sermões), e a de 1893, “nouvelle édition augmentée de plusieurs sermons inédits” (85 sermões). O texto francês dos 85 está em `vianney/frances/`, conferido com a edição de 1883 (`vianney/COLACAO.md`); os 8 inéditos de 1893 ficam conferidos só com transcrição (decisão V1). Não há tradução portuguesa: traduzir é produzir um texto novo, que depende da decisão do responsável. O registro está em `vianney/registro-editorial.json`; a questão da dependência destes sermões de coletâneas de outros pregadores continua a investigar (ver a auditoria).
+Edições identificadas na Etapa 0: a primeira, de 1883 (77 sermões), e a de 1893, “nouvelle édition augmentée de plusieurs sermons inédits” (85 sermões). O texto francês dos 85 está em `vianney/frances/`, conferido com a edição de 1883 (`vianney/COLACAO.md`); os 8 inéditos de 1893 ficam conferidos só com transcrição (decisão V1). A tradução portuguesa é do projeto (Etapa 2, `vianney/TRADUCAO.md` e `vianney/DIARIO-DA-TRADUCAO.md`); a distribuição no calendário (Etapa 3) está em `vianney/DISTRIBUICAO.md`, e os 85 sermões estão publicados no site desde 23/12/2026 (71 nos dias do calendário, 14 só no catálogo geral). O registro está em `vianney/registro-editorial.json`; a questão da dependência destes sermões de coletâneas de outros pregadores continua a investigar (ver a auditoria).
 
 | Tomo, p. | Ocasião (como no texto) | Título | Ocasião atual provável (não verificada) |
 |---|---|---|---|

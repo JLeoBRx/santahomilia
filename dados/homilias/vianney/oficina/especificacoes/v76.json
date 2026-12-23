@@ -1,0 +1,341 @@
+{
+ "mudancas": [
+  {
+   "bloco": "paragrafo 1",
+   "antes": "deixa hoje estourar no seu rosto",
+   "depois": "deixa hoje irromper no seu rosto",
+   "motivo": "R-v76-01 (revisor): «laisser éclater»: «estourar» não se diz de um sentimento que aparece no rosto"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "antes": "é em vão que te insisto",
+   "depois": "é em vão que insisto contigo",
+   "motivo": "R-v76-02 (revisor): G-04: «insistir» não rege objeto de pessoa; «insistir com alguém»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "antes": "é preciso que sejam horríveis as irreverências",
+   "depois": "quão horríveis devem ser as irreverências",
+   "motivo": "R-v76-03 (revisor): «faut-il qu’elles soient affreuses… !» é exclamação, não necessidade"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "e a nossa pouca pressa em corresponder",
+   "depois": "e o nosso pouco empenho em corresponder",
+   "motivo": "R-v76-04 (revisor): «peu d’empressement»: «empenho», como nos sermões fechados («com empenho», «que empenho»)"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "estaremos todos preocupados com eles",
+   "depois": "estaremos inteiramente preocupados com eles",
+   "motivo": "R-v76-05 (revisor): «l’on en sera tout préoccupé»: «tout» é advérbio, não «todos»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "vais ir à casa do Senhor",
+   "depois": "vais à casa do Senhor",
+   "motivo": "R-v76-06 (revisor): «tu vas aller»: em português basta «vais»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "entretêm-se de negócios temporais até a porta",
+   "depois": "conversam sobre negócios temporais até a porta",
+   "motivo": "R-v76-07 (revisor): «s’entretiennent d’affaires»: galicismo"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "E vós, minha irmã, são melhores os vossos sentimentos, quando, depois de ter ocupado o vosso espírito e uma parte do vosso tempo em pensar como vos vestireis para agradar melhor ao mundo, vindes em seguida a um lugar aonde só deveríeis vir para chorar os vossos pecados? Ai, muitas vezes, o sacerdote sobe ao altar e vós ainda estais a contemplar-vos diante de um vidro de espelho, a virar-vos e revirar-vos nele.",
+   "depois": "E tu, minha irmã, são melhores os teus sentimentos, quando, depois de ter ocupado o teu espírito e uma parte do teu tempo em pensar como te vestirás para agradar melhor ao mundo, vens em seguida a um lugar aonde só deverias vir para chorar os teus pecados? Ai, muitas vezes, o sacerdote sobe ao altar e tu ainda estás a contemplar-te diante de um vidro de espelho, a virar-te e revirar-te nele.",
+   "motivo": "R-v76-08 (revisor): G-06: «ma sœur» é a marca de singular e abre o «tu» (6.2; R-v27-01, R-L3-01), como nos sermões fechados («minha irmã, quem é o teu deus?»); o «Ó meu Deus! … que vos tomaram por modelo» fala a Deus e fica em «vós»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "Escutai, moça, o que vos ensina Santo Ambrósio",
+   "depois": "Escuta, moça, o que te ensina Santo Ambrósio",
+   "motivo": "R-v76-09 (revisor): G-06: «jeune fille» continua a apóstrofe a uma só ouvinte; o «tu» vai até aqui, e o relato de Santo Ambrósio e o «Quantas jovens…» já não lhe falam"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "nós vimos bem quando podemos",
+   "depois": "nós vimos, sim, quando podemos",
+   "motivo": "R-v76-10 (revisor): «nous venons bien»: o «bien» é concessivo"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "que deveis fazer no sábado",
+   "depois": "que devíeis fazer no sábado",
+   "motivo": "R-v76-11 (revisor): «que vous deviez faire»: imperfeito (o que devia ter sido feito)"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "e chegaríeis antes que",
+   "depois": "e teríeis chegado antes que",
+   "motivo": "R-v76-12 (revisor): «vous seriez arrivés»: condicional composto, como «teríeis feito» na mesma frase"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "se não lhes mandásseis até o último toque",
+   "depois": "se não lhes désseis ordens até o último toque",
+   "motivo": "R-v76-13 (revisor): «si vous ne leur commandiez pas»: «mandar» sem objeto não se entende"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "não o creio muito",
+   "depois": "mal o creio",
+   "motivo": "R-v76-14 (revisor): «je ne le crois guère»: decalque"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "essa pouca pressa, essa moleza",
+   "depois": "esse pouco empenho, essa moleza",
+   "motivo": "R-v76-15 (revisor): «ce peu d’empressement»: como no §2"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "Há de que gemer",
+   "depois": "Há motivo para gemer",
+   "motivo": "R-v76-16 (revisor): «Il y a de quoi gémir»: decalque"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "com santa pressa",
+   "depois": "com santo empenho",
+   "motivo": "R-v76-17 (revisor): «avec un saint empressement»: como no §2"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "e o gozo do céu!",
+   "depois": "e o gozo do céu?",
+   "motivo": "R-v76-18 (revisor): a edição fecha com «?»; o ponto de 1883 não se troca"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "Este só pensamento",
+   "depois": "Só este pensamento",
+   "motivo": "R-v76-19 (revisor): «Cette seule pensée»: «só» antes do demonstrativo (R-v63-03)"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "mas pouco conhecida dos cristãos",
+   "depois": "mas demasiado pouco conhecida dos cristãos",
+   "motivo": "R-v76-20 (revisor): «trop peu connu»: o «trop» caía; como no v70 §14"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "lançar-lhe os nossos olhares",
+   "depois": "voltar para ele os nossos olhares",
+   "motivo": "R-v76-21 (revisor): «y porter nos regards»: «lançar-lhe» não se constrói"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "devem ser todo ardentes por Deus",
+   "depois": "devem ser inteiramente ardentes por Deus",
+   "motivo": "R-v76-22 (revisor): «tout ardents»: «todo» invariável diante do plural não se usa"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "de que nos fizessem conhecer a grandeza",
+   "depois": "de que nos dessem a conhecer a grandeza",
+   "motivo": "R-v76-23 (revisor): «faire connaître» → «dar a conhecer» (R-v59-10)"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "do que pode ferir os nossos olhos",
+   "depois": "do que pode impressionar os nossos olhos",
+   "motivo": "R-v76-24 (revisor): «frapper nos yeux»: o que se vê, não o que fere"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "Não me as lembrareis no dia do juízo",
+   "depois": "Não me lembrareis delas no dia do juízo",
+   "motivo": "R-v76-25 (revisor): «me as» não se escreve; «lembrar alguém de alguma coisa»"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "senhores e senhoras",
+   "depois": "patrões e patroas",
+   "motivo": "R-v76-26 (revisor): G-19: «maîtres et maîtresses» ao lado dos criados é «patrões e patroas», como nos sermões fechados (14 vezes)"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "que tendes bem tempo",
+   "depois": "que tendes tempo de sobra",
+   "motivo": "R-v76-27 (revisor): «vous avez bien le temps»: decalque"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "Desde que sairdes de casa",
+   "depois": "Assim que sairdes de casa",
+   "motivo": "R-v76-28 (revisor): «Dès que vous sortez»: «desde que» com o subjuntivo é condicional"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "seriam todo para Deus",
+   "depois": "seriam inteiramente para Deus",
+   "motivo": "R-v76-29 (revisor): «seraient tout pour Dieu»: como no §15"
+  },
+  {
+   "bloco": "nota 1 1893",
+   "antes": "Jo 8.",
+   "depois": "Jo 8",
+   "motivo": "R-v76-30 (revisor): a edição não traz ponto («Joan. VIII»)"
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "epigrafe",
+   "frances": "(S. Matth., XXI, 12.)",
+   "traducao": "(Mt 21,12)",
+   "nota": "«Mt»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "“ Ah ! ville criminelle qui a tué les prophètes que mon père avait envoyés pour t’annoncer la grandeur de ses bienfaits ! Tu vas mettre le comble à la barbarie",
+   "traducao": "“Ah! cidade criminosa que mataste os profetas que meu pai tinha enviado para te anunciar a grandeza dos seus benefícios! Tu vais pôr o cúmulo à barbárie",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Mais non, c’est en vain que je te presse[^4] ! ”",
+   "traducao": "Mas não, é em vão que insisto contigo[^4]!”",
+   "nota": "«insisto» [«traducao» acertada por R-v76-02]"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "“ O mon âme, réjouis-toi, tu vas aller dans la maison du Seigneur[^5] ”, lui rendre tes hommages, lui exposer tes besoins",
+   "traducao": "“Ó minha alma, alegra-te, vais à casa do Senhor[^5]”, render-lhe as tuas homenagens, expor-lhe as tuas necessidades",
+   "nota": "«tu» [«traducao» acertada por R-v76-06]"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Et vous, ma sœur, vos sentiments sont-ils meilleurs",
+   "traducao": "E tu, minha irmã, são melhores os teus sentimentos",
+   "nota": "«vós» [«traducao» acertada por R-v76-08]"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "il lui adressa ces paroles : “ Où allez-vous, femme ? ” Elle lui répondit qu’elle allait à l’église.",
+   "traducao": "dirigiu-lhe estas palavras: “Aonde vais, mulher?” Ela lhe respondeu que ia à igreja.",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "“ Vous allez à l’église, lui dit le saint évêque, l’on dirait bien plutôt que vous allez à la danse, à la comédie ou au spectacle ; allez, femme pécheresse, allez pleurer vos péchés en secret",
+   "traducao": "“Vais à igreja, disse-lhe o santo bispo, antes se diria que vais à dança, à comédia ou ao espetáculo; vai, mulher pecadora, vai chorar os teus pecados em segredo",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Mon Dieu ! que ce siècle nous fournit des……… !",
+   "traducao": "Meu Deus! que este século nos fornece………!",
+   "nota": "reticências"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "Et vous, pères et mères, quelles sont vos dispositions, lorsque vous venez à l’église, à la Messe.",
+   "traducao": "E vós, pais e mães, quais são as vossas disposições, quando vindes à igreja, à Missa.",
+   "nota": "ponto"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "vous auriez eu fait tout cela avant la sainte Messe",
+   "traducao": "teríeis feito tudo isso antes da santa Missa",
+   "nota": "«eu fait»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Mais pourquoi, M.F., parler en particulier, n’est-ce pas la plus grande partie qui agit de la sorte ?",
+   "traducao": "Mas por que, meus irmãos, falar em particular, não é a maior parte que age dessa maneira?",
+   "nota": "pergunta"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Eh ! mes amis, si vous me disiez que vous n’avez ni foi, ni amour de Dieu",
+   "traducao": "Ora, meus amigos, se me dissésseis que não tendes nem fé, nem amor de Deus",
+   "nota": "«Eh !»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "Tandis qu’il chantait la sainte Messe avec saint Brice son disciple",
+   "traducao": "Enquanto cantava a santa Missa com São Brício, seu discípulo",
+   "nota": "«Brício»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "Saint Brice lui répondit : “ Mon père, j’ai vu quelque chose d’extraordinaire",
+   "traducao": "São Brício lhe respondeu: “Meu pai, vi uma coisa extraordinária",
+   "nota": "tratamento"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "Nous lisons dans l’Écriture sainte[^8] qu’Héliodore, un des premiers officiers du roi d’Assyrie",
+   "traducao": "Lemos na Escritura santa[^8] que Heliodoro, um dos primeiros oficiais do rei da Assíria",
+   "nota": "«Heliodoro»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "Oui c’est là, dans ce bain salutaire",
+   "traducao": "Sim, é aí, neste banho salutar",
+   "nota": "aspa"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "ces nappes étendues",
+   "traducao": "essas toalhas estendidas",
+   "nota": "«toalhas»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "O Religion sainte, que tu es belle, que tu es riche et capable de rendre heureux un chrétien qui te connaît !",
+   "traducao": "Ó Religião santa, como és bela, como és rica e capaz de tornar feliz um cristão que te conhece!",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "qu’ils l’ont finie pour la plupart dans les tourments les plus affreux ?” Oh ! nous crient ces saints du ciel",
+   "traducao": "que a terminaram na maior parte nos tormentos mais horríveis? “Oh! gritam-nos esses santos do céu",
+   "nota": "aspa"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "“ O mon Dieu, qu’il fait bon habiter dans votre saint temple, un jour, nous y rend plus heureux que mille dans les assemblées des grands du monde[^11]. ”",
+   "traducao": "“Ó meu Deus, como é bom habitar no vosso santo templo, um dia, nos torna mais felizes do que mil nas assembleias dos grandes do mundo[^11].”",
+   "nota": "frase"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "Combien de pères et de mères, de maîtres et de maîtresses, qui, si on voulait leur parler",
+   "traducao": "Quantos pais e mães, patrões e patroas, que, se quisessem falar-lhes",
+   "nota": "«senhores» [«traducao» acertada por R-v76-26]"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "il semble que l’on écoute encore cette parole sainte ; mais, dès qu’on est sorti de l’église, on se laisse aller à toutes sortes de dissipation",
+   "traducao": "parece que ainda se escuta essa palavra santa; mas, mal se sai da igreja, deixamo-nos levar por toda sorte de dissipação",
+   "nota": "«se»"
+  },
+  {
+   "bloco": "nota 3 1893",
+   "frances": "Ibid., XV.",
+   "traducao": "Ibid., 15.",
+   "nota": "«Ibid.,»"
+  },
+  {
+   "bloco": "nota 7 1893",
+   "frances": "Ibid, I.",
+   "traducao": "Ibid, 1.",
+   "nota": "«Ibid,»"
+  },
+  {
+   "bloco": "nota 14 1893",
+   "frances": "Gen. XXVIII, 47.",
+   "traducao": "Gn 28,47.",
+   "nota": "«47»"
+  }
+ ],
+ "exames": {
+  "paragrafo 4: frases": "Contei as frases dos dois lados: o francês tem 22 e a tradução 19. A diferença vem de «Hélas ! si j’osais le dire…» e «Hélas ! bien souvent…», que em português ficam «Ai, …» ligados à frase seguinte, e de «Mon Dieu ! que ce siècle nous fournit des……… !», que a ferramenta conta junto. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 6: frases": "Contei as frases dos dois lados: o francês tem 20 e a tradução 17. A diferença vem dos «Hélas ! que peut-on penser…» e «Hélas ! pas une seule pensée…», que ficam «Ai, …» ligados à frase seguinte, e de «Mon Dieu ! sont-ce là…», que a ferramenta junta à frase anterior. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 19: frases": "Contei as frases dos dois lados: o francês tem 21 e a tradução 19. A diferença vem dos três «Hélas» (um virou «Ai, meu Deus, que vou dizer?...» e dois ficam «Ai, …» ligados à frase seguinte). Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+ }
+}

@@ -1,0 +1,421 @@
+{
+ "mudancas": [
+  {
+   "bloco": "paragrafo 2",
+   "antes": "o que é adorar a Deus. Eis aqui.",
+   "depois": "o que é adorar a Deus. Ei-lo.",
+   "motivo": "R-v46-01 (revisor): «Le voici» → «Ei-lo» (R-v43-03)"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "quero que sejais deste número",
+   "depois": "quero que sejas deste número",
+   "motivo": "R-v46-02 (revisor): G-01 e 6.2: Cristo fala a uma só pessoa dentro de um relato: «tu», como no §8, §12, §15 e §22 do mesmo sermão"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "adorar o bom Deus tão muitas vezes e de joelhos",
+   "depois": "adorar o bom Deus tantas vezes e de joelhos",
+   "motivo": "R-v46-03 (revisor): «aussi souvent»: «tão muitas vezes» não se diz"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "fazei do dever fazê-lo",
+   "depois": "tende por dever fazê-lo",
+   "motivo": "R-v46-04 (revisor): «faites-vous un devoir de»: «fazer do dever» não se diz (R-v45-02)"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "uma parte da sua casa",
+   "depois": "uma parte do serviço da casa",
+   "motivo": "R-v46-05 (revisor): «une partie de son ménage» é o serviço da casa, não a casa"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "não esquece nenhum meio de no-la fazer fazer mal, ou faltar.",
+   "depois": "não esquece nenhum meio de fazer que a façamos mal, ou que faltemos a ela.",
+   "motivo": "R-v46-06 (revisor): «de nous la faire faire mal, ou manquer»: «no-la fazer fazer mal» é decalque; «fazer que» com subjuntivo"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "um ato de fé, o mais vivo que nos for possível",
+   "depois": "um ato de fé, a mais viva que nos for possível",
+   "motivo": "R-v46-07 (revisor): «la plus vive» concorda com «foi», não com «acte»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "que quer nos suportar na sua santa presença",
+   "depois": "que se digna suportar-nos na sua santa presença",
+   "motivo": "R-v46-08 (revisor): «qui veut bien nous souffrir»: «vouloir bien» é dignar-se (R-v45-12)"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "já que quis morrer por nós",
+   "depois": "já que se dignou morrer por nós",
+   "motivo": "R-v46-09 (revisor): «puisqu’il a bien voulu mourir»: como R-v46-08"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "quão bom foi de nos fazer nascer",
+   "depois": "quão bom foi em nos fazer nascer",
+   "motivo": "R-v46-10 (revisor): «combien il a été bon de»: «bom de» é decalque"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "Esse só pensamento, meus irmãos,",
+   "depois": "Só esse pensamento, meus irmãos,",
+   "motivo": "R-v46-11 (revisor): «Cette seule pensée» → «só esse pensamento» («só a X», R-v43-19)"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "Quando amamos alguém, não temos um grande prazer em conversar",
+   "depois": "Quando amamos alguém, temos bem grande prazer em conversar",
+   "motivo": "R-v46-12 (revisor): G-02 e R-L3-03: pergunta negativa que 1883 fecha com «!»: sentido afirmativo, e o «!» fica"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "como isso se faz, eis aqui.",
+   "depois": "como isso se faz, ei-lo.",
+   "motivo": "R-v46-13 (revisor): «le voici» → «ei-lo»"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "Se fazemos alguma esmola",
+   "depois": "Se damos alguma esmola",
+   "motivo": "R-v46-14 (revisor): «faire l’aumône» → «dar esmola» (forma da casa)"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "pela só vista da minha beleza",
+   "depois": "só pela vista da minha beleza",
+   "motivo": "R-v46-15 (revisor): «par la seule vue» → «só pela vista»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "que vida feliz levaríamos preparando o céu!",
+   "depois": "que vida feliz levaríamos preparando-nos o céu!",
+   "motivo": "R-v46-16 (revisor): «en nous préparant le ciel»: faltava o pronome"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "outra coisa que Deus só",
+   "depois": "outra coisa senão Deus só",
+   "motivo": "R-v46-17 (revisor): «autre chose que»: «outra coisa que» é decalque"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "se tivesse caído entre as suas mãos?",
+   "depois": "se tivesse caído entre as mãos deles?",
+   "motivo": "R-v46-18 (revisor): «entre leurs mains»: as mãos dos hereges; «as suas» lia-se as de São Domingos"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "nós que parecemos fazer uma espécie de prazer de ofendê-lo",
+   "depois": "nós que parecemos ter uma espécie de prazer em ofendê-lo",
+   "motivo": "R-v46-19 (revisor): «nous faire une espèce de plaisir de»: decalque, como «fazer do dever»"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "que lhe somos reconhecidos de todos os seus benefícios",
+   "depois": "que lhe somos reconhecidos por todos os seus benefícios",
+   "motivo": "R-v46-20 (revisor): «reconnaissants de»: em português, «reconhecido por»"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "foram mais reconhecidos dos menores benefícios",
+   "depois": "foram mais reconhecidos pelos menores benefícios",
+   "motivo": "R-v46-21 (revisor): como R-v46-20"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "que se pôs no seu seguimento, como um cordeiro",
+   "depois": "que se pôs a segui-lo, como um cordeiro",
+   "motivo": "R-v46-22 (revisor): «se mit à sa suite»: o leão passou a segui-lo"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "Jesus Cristo lhe respondeu, eis aqui:",
+   "depois": "Jesus Cristo lhe respondeu, ei-lo:",
+   "motivo": "R-v46-23 (revisor): «le voici» → «ei-lo»"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "deixado o tumulto[^25] do século",
+   "depois": "deixado o bulício[^25] do século",
+   "motivo": "R-v46-24 (revisor): G-05 e lição 7: a nota 25 de 1883 («Tumulte.») explica a palavra rara «brouard»; com «tumulto» no texto a nota repete; «bulício» dá o sentido da nota com palavra própria, e a nota continua a explicá-la"
+  },
+  {
+   "bloco": "paragrafo 26",
+   "antes": "Mas, direis em terminando",
+   "depois": "Mas, dir-me-eis em terminando",
+   "motivo": "R-v46-25 (revisor): «me direz-vous» → «dir-me-eis»"
+  },
+  {
+   "bloco": "paragrafo 26",
+   "antes": "antes que deixar de amá-lo",
+   "depois": "em vez de deixar de amá-lo",
+   "motivo": "R-v46-26 (revisor): «plutôt que de cesser»: «antes que + infinitivo» não se diz (R-v43-09)"
+  },
+  {
+   "bloco": "paragrafo 26",
+   "antes": "antes que ofendê-lo.",
+   "depois": "a ofendê-lo.",
+   "motivo": "R-v46-27 (revisor): «ont préféré souffrir … plutôt que de l’offenser»: «preferir X a Y» (R-v45-11)"
+  },
+  {
+   "bloco": "paragrafo 27",
+   "antes": "capazes de tais torpezas",
+   "depois": "capazes de tais horrores",
+   "motivo": "R-v46-28 (revisor): «telles horreurs» → «tais horrores»"
+  },
+  {
+   "bloco": "paragrafo 29",
+   "antes": "Eis aqui, meus irmãos. É se pensamos",
+   "depois": "Ei-los, meus irmãos. É se pensamos",
+   "motivo": "R-v46-29 (revisor): «Les voici» → «Ei-los» (os sinais)"
+  },
+  {
+   "bloco": "nota 9 1893",
+   "antes": "RIBADENEIRA, em 26 de agosto.",
+   "depois": "RIBADENEIRA, au 26 août.",
+   "motivo": "R-v46-30 (revisor): G-07 e 6.8: a referência da obra fica em francês, como no v37 («au 13 octobre», G-08 do v37)"
+  },
+  {
+   "bloco": "nota 14 1893",
+   "antes": "RIBADENEIRA, em 4 de agosto.",
+   "depois": "RIBADENEIRA, au 4 août.",
+   "motivo": "R-v46-31 (revisor): como R-v46-30"
+  },
+  {
+   "bloco": "nota 18 1893",
+   "antes": "RIBADENEIRA, em 26 de janeiro.",
+   "depois": "RIBADENEIRA, au 26 Janvier.",
+   "motivo": "R-v46-32 (revisor): como R-v46-30"
+  },
+  {
+   "bloco": "nota 10 1893",
+   "antes": "Ver as Vidas dos Santos por Ribadéneira nesse dia.",
+   "depois": "Ver as Vies des Saints por Ribadéneira nesse dia.",
+   "motivo": "R-v46-33 (revisor): 6.8: o título da obra fica como está, numa nota traduzida, como a «Vie des Saints» do P. Giry no v08"
+  },
+  {
+   "bloco": "nota 13 1893",
+   "antes": "Conf. liv. X, cap. XXVII.",
+   "depois": "Conf. lib. X, cap. XXVII.",
+   "motivo": "R-v46-34 (revisor): 6.8: a abreviatura latina da referência fica como está («lib.»)"
+  },
+  {
+   "bloco": "nota 26 1893",
+   "antes": "Vida dos Padres do deserto, t. 1º, p. 42.",
+   "depois": "Vie des Pères du désert, t. 1º, p. 42.",
+   "motivo": "R-v46-35 (revisor): 6.8: o título da obra fica em francês (v15 nota 9; v36 nota 4)"
+  },
+  {
+   "bloco": "paragrafo 28",
+   "antes": "os amos e amas devem",
+   "depois": "os patrões e patroas devem",
+   "motivo": "R-v46-36 (revisor): «maîtres et maîtresses» (da casa) → «patrões e patroas», forma da casa desde o v07"
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "cabecalho",
+   "frances": "(Deuxième Sermon)",
+   "traducao": "(Segundo Sermão)",
+   "nota": "linha do cabeçalho traduzida no lugar"
+  },
+  {
+   "bloco": "epigrafe",
+   "frances": "Vous aimerez le Seigneur votre Dieu.",
+   "traducao": "Amareis o Senhor vosso Deus.",
+   "nota": "futuro em «Amareis»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "qui pourra jamais-le comprendre ?...",
+   "traducao": "quem poderá jamais compreendê-la?...",
+   "nota": "«jamais-le» erro da edição"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "il sait qu’il ne se trouve que (dans) l’amour que nous aurons (pour lui)",
+   "traducao": "sabe que ela só se encontra (no) amor que tivermos (por ele)",
+   "nota": "parênteses em «no» e «por ele»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "croire à Dieu et croire en Dieu",
+   "traducao": "crer a Deus e crer em Deus",
+   "nota": "«crer a» e «crer em»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "je veux que vous soyez de ce nombre",
+   "traducao": "quero que sejas deste número",
+   "nota": "Jesus a uma só pessoa em «vós»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Nôtre-Seigneur lui-même",
+   "traducao": "O próprio Nosso Senhor",
+   "nota": "«Nôtre» erro de acento"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "(Si vous le faisiez, vous seriez les bourreaux de leurs pauvres âmes, et, si vous l’avez fait, il faut vous en confesser et ne plus y retourner.)",
+   "traducao": "(Se o fizésseis, seríeis os carrascos das suas pobres almas, e, se o fizestes, é preciso confessar-vos disso e não voltar a isso.)",
+   "nota": "parêntese de 1883 que envolve a frase"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "IL faut bien nous persuader que si nous le faisons avec foi",
+   "traducao": "É preciso nos persuadirmos bem de que, se o fazemos com fé",
+   "nota": "«IL» erro de tipografia"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "Si maintenant vous me demandez aussi comment il faut faire pour adorer, c’est-à-dire, prier Dieu continuellement ; car l’on ne peut pas être à genoux toute la journée.",
+   "traducao": "Se agora me perguntais também como é preciso fazer para adorar, isto é, rezar a Deus continuamente; pois não se pode estar de joelhos o dia inteiro.",
+   "nota": "frase sem verbo principal"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "Notre-Seigneur dit un jour à sainte Catherine de Sienne",
+   "traducao": "Nosso Senhor disse um dia a Santa Catarina de Sena",
+   "nota": "precedente v17, v33, v35"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "que le temps me dure de vous aller voir dans le ciel !",
+   "traducao": "como o tempo me parece longo para ir ver-vos no céu!",
+   "nota": "«que le temps me dure»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Quand nous aimons quelqu’un, n’avons-nous pas un grand plaisir à nous entretenir de lui et à parler de lui !",
+   "traducao": "Quando amamos alguém, temos bem grande prazer em conversar sobre ele e em falar dele!",
+   "nota": "pergunta negativa fechada com «!»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Hélas ! M. F., s’il ne faut qu’une mauvaise conversation pour perdre une personne",
+   "traducao": "Ai, meus irmãos, se basta uma má conversa para perder uma pessoa",
+   "nota": "«M. F.» com espaço"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "Valérien ayant vu l’ange qui conservait la pureté de sainte Cécile",
+   "traducao": "Valeriano, tendo visto o anjo que conservava a pureza de Santa Cecília",
+   "nota": "nomes"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "“ Ne faites pas cela, je ne suis qu’un serviteur de Dieu comme vous. ”",
+   "traducao": "“Não faças isso, não sou senão um servo de Deus como tu.”",
+   "nota": "o anjo a São João: «tu»"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "“ Pourquoi m’appelez-vous Bon Maître, il n’y a que Dieu seul qui soit bon[^16] ; ”",
+   "traducao": "“Por que me chamas Bom Mestre, só Deus é bom[^16];”",
+   "nota": "Jesus à mulher: «tu»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "“ Pourquoi est-ce que vous n’adorez pas les idoles ? ”",
+   "traducao": "“Por que o senhor não adora os ídolos?”",
+   "nota": "«o senhor» dos carrascos a Policarpo"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "“ Écoute, juge, lui dit le saint évêque",
+   "traducao": "“Escuta, juiz, disse-lhe o santo bispo",
+   "nota": "Policarpo ao juiz em «tu»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "C’est le docteur de l’Asie, le père des chrétiens ; livrez-le nous.",
+   "traducao": "É o doutor da Ásia, o pai dos cristãos; entregue-no-lo.",
+   "nota": "o povo ao juiz"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "en (tourmentant) saint Polycarpe, ses bourreaux lui disaient",
+   "traducao": "ao (atormentarem) São Policarpo, os seus carrascos lhe diziam",
+   "nota": "«Policarpo» sem precedente"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "Un autre bienfait qui n’est pas moindre ; M.F., c’est le don que le Père éternel nous a fait de son Fils",
+   "traducao": "Outro benefício que não é menor; meus irmãos, é o dom que o Pai eterno nos fez do seu Filho",
+   "nota": "pontuação da edição"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "et se laissa dévorer parles autres lions",
+   "traducao": "e deixou-se devorar pelos outros leões",
+   "nota": "«parles» erro da edição"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "“ Vous aimerez le Seigneur de tout votre cœur, de toute votre âme et de toutes vos forces. ”",
+   "traducao": "“Amarás o Senhor de todo o teu coração, de toda a tua alma e com todas as tuas forças.”",
+   "nota": "Jesus ao doutor da lei: «tu»"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "ont quitté le brouard[^25] du siècle",
+   "traducao": "deixado o bulício[^25] do século",
+   "nota": "«brouard» e a nota 25"
+  },
+  {
+   "bloco": "paragrafo 24",
+   "frances": "sainte Catherine de Gênes",
+   "traducao": "Santa Catarina de Gênova",
+   "nota": "nome sem precedente"
+  },
+  {
+   "bloco": "paragrafo 26",
+   "frances": "Quand mon cœur, ô mon Dieu, sera trop grand pour vous aimer",
+   "traducao": "Quando o meu coração, ó meu Deus, for grande demais para vos amar",
+   "nota": "literal"
+  },
+  {
+   "bloco": "paragrafo 27",
+   "frances": "jusqu’à présent nous n’avons pas aimé le bon Dieu !....",
+   "traducao": "até agora não amamos o bom Deus!....",
+   "nota": "quatro pontos da edição"
+  },
+  {
+   "bloco": "nota 1 1893",
+   "frances": "...Et cœlites et inferi Tremente curvantur genu. Ex hymn. CREATOR ALME SIDERUM, Temp. Adv.",
+   "traducao": "...Et cœlites et inferi Tremente curvantur genu. Ex hymn. CREATOR ALME SIDERUM, Temp. Adv.",
+   "nota": "latim em nota"
+  },
+  {
+   "bloco": "nota 9 1893",
+   "frances": "RIBADENEIRA, au 26 août.",
+   "traducao": "RIBADENEIRA, au 26 août.",
+   "nota": "data traduzida"
+  },
+  {
+   "bloco": "nota 25 1883",
+   "frances": "Tumulte.",
+   "traducao": "Tumulto.",
+   "nota": "nota de 1883"
+  }
+ ],
+ "exames": {
+  "paragrafo 8: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 30 e o português 28. A diferença de 2 vem de: «Hélas !» (0), «Eh bien !» (2) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 10: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 11 e o português 8. A diferença de 3 vem de: «Hélas !» (1), «Eh bien !» (1) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida. A diferença extra vem de «M. F.,» com espaço no meio («Hélas ! M. F., s’il ne faut…»), que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe.",
+  "paragrafo 12: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 22 e o português 20. A diferença de 2 vem de: «Hélas !» (1), «Eh bien !» (1) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 14: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 11 e o português 9. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 16: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 25 e o português 22. A diferença de 3 vem de: «Hélas !» (3), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 20: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 15 e o português 13. A diferença de 2 vem de: «Hélas !» (0), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida. Além do «M.F.» seguido de espaço, o «M. F.» com espaço no meio («Comprenez, si vous le pouvez, M. F., quelle sera») conta como fim de frase no francês e não em português.",
+  "paragrafo 24: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 17 e o português 15. A diferença de 2 vem de: «Hélas !» (1), «Eh bien !» (0) e «Eh quoi !» (1), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 27: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 19 e o português 15. A diferença de 4 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (2), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 21: razao": "A razão baixa vem da concisão do português («Ô aimable commandement !» → «Ó amável mandamento!»; «Ah ! grâce inestimable, que vous êtes peu connue !» → «Ah! graça inestimável, como sois pouco conhecida!») e dos pronomes oblíquos («vous me commandez de vous aimer» → «mandais-me amar-vos»); conferi frase por frase, as oito frases de Santo Agostinho, e nenhuma foi omitida.",
+  "nota 10 1893: francês": "«des» vem do título «Vies des Saints», que fica em francês porque título de obra não se traduz (seção 6.8; R-v46-33).",
+  "nota 26 1893: francês": "«des» vem do título «Vie des Pères du désert», que fica em francês porque título de obra não se traduz (seção 6.8; R-v46-35)."
+ }
+}

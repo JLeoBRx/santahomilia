@@ -1,0 +1,288 @@
+{
+ "_leia": "Conferência da tradução de um sermão (Etapa 2): a segunda leitura com o francês, as mudanças que ela fez, as dúvidas de tradução e o exame de cada aviso da verificação automática (traducao.py). Os hashes amarram o registro aos dois textos: se um mudar, a conferência tem de ser refeita.",
+ "sermao": "v18",
+ "tarefa": "2-07",
+ "data": "2026-12-21",
+ "original": "frances/v18.txt",
+ "traducao": "portugues/v18.txt",
+ "sha256_original": "76db31c0e35da29ccf5f8465ec96a9e3f3d04125fee4477539ccabb9f7ccb2dc",
+ "sha256_traducao": "5b047a06b29279a8630cc14889c0faad497fa66644d30f48854d02cef15bd354",
+ "como": "Tradução e segunda leitura do projeto (inteligência artificial), parágrafo a parágrafo, ao lado do francês; verificação automática com traducao.py. Não substitui revisão humana independente.",
+ "paragrafos_conferidos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ],
+ "notas_conferidas": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "mudancas_na_segunda_leitura": [
+  {
+   "bloco": "paragrafo 2",
+   "antes": "dir-vos-ei que todas essas mortes não são más:",
+   "depois": "dir-vos-ei que nenhuma dessas mortes é má:",
+   "motivo": "«toutes ces morts ne sont point mauvaises»: o francês nega de todas; em português, «todas … não são» pode ler-se como «nem todas são», o contrário do que o pregador diz em seguida."
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "mas sente-a já pesar sobre ele",
+   "depois": "mas sente-a já abater-se sobre ele",
+   "motivo": "«il la sent déjà s’appesantir sur lui»: «s’appesantir» é cair com peso, não só pesar."
+  }
+ ],
+ "duvidas_de_traducao": [
+  {
+   "bloco": "cabecalho",
+   "frances": "QUATRIÈME DIMANCHE DE CARÊME / Sur la mort du pécheur / (Inachevé)",
+   "traducao": "QUARTO DOMINGO DA QUARESMA / Sobre a morte do pecador / (Inacabado)",
+   "nota": "O sermão termina no meio da frase («et là, abandonné à son désespoir…»); a tradução para no mesmo ponto, com as reticências."
+  },
+  {
+   "bloco": "epigrafe",
+   "frances": "Vous me chercherez, et vous mourrez dans votre péché. (S. Jean, VIII, 21.)",
+   "traducao": "Vós me procurareis, e morrereis no vosso pecado. (Jo 8,21)",
+   "nota": "O latim fica como está; a tradução segue a francesa."
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Pour vous la (faire) craindre et éviter",
+   "traducao": "Para vo-la (fazer) temer e evitar",
+   "nota": "Parênteses de 1883 em volta das palavras portuguesas correspondentes; o mesmo em «(é grande)» (§5) e «(de Deus)» (§6)."
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Quoi ! un chrétien comblé de tant de grâces",
+   "traducao": "Quê! um cristão cumulado de tantas graças",
+   "nota": "«Quoi !» → «Quê!», como em v10; o mesmo em «Quoi, mon Dieu !» (§2). As exclamações seguintes ficam com a minúscula da edição («um cristão, que…»)."
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Ah ! n’est-il pas de la justice que ce pécheur périsse … les mérites de sa passion.",
+   "traducao": "Ah! não é de justiça que esse pecador pereça … os méritos da sua paixão.",
+   "nota": "Sem ponto de interrogação, como a edição dá."
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "il est juste que Jésus-Christ qu’il a tant méprisé, le fuie … d’un pécheur qui n’a pas voulu se convertir, sont désespérants",
+   "traducao": "é justo que Jesus Cristo, que ele tanto desprezou, fuja dele … de um pecador que não quis converter-se são desesperadores",
+   "nota": "A vírgula de 1883 depois de «méprisé» passa a fechar o inciso, que ganha a de abertura; sai a vírgula entre o sujeito e o verbo («se convertir, sont»)."
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "“ Va, malheureux, lui dit le prophète Amos, va, malheureux, tu périras dans ton péché",
+   "traducao": "“Vai, infeliz, diz-lhe o profeta Amós, vai, infeliz, perecerás no teu pecado",
+   "nota": "A citação não tem nota de referência na edição; fica como o francês dá."
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "I.- Si vous me demandez",
+   "traducao": "I. – Se me perguntais",
+   "nota": "O número de seção na forma das outras («I. –»)."
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "pourvu qu’une personne ait bien vécu, qu’elle meure à la fleur de son âge, sa mort ne laissera pas",
+   "traducao": "contanto que uma pessoa tenha vivido bem, ainda que morra na flor da idade, a sua morte não deixará",
+   "nota": "«qu’elle meure» é concessivo («morra ela embora»): «ainda que morra»."
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "Ce n’est pas non plus une mauvaise mort, que de mourir … ce qui rend la mort du pécheur malheureuse, c’est le péché",
+   "traducao": "Também não é uma morte má morrer … o que torna a morte do pecador infeliz é o pecado",
+   "nota": "Saem as vírgulas das frases deslocadas com «c’est»."
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "Le roi Ézéchias disait : “ Quoi, mon Dieu ! faut-il que je meure au milieu de mes années, à la fleur de mon âge[^1]. ” Et le Roi-Prophète",
+   "traducao": "O rei Ezequias dizia: “Quê, meu Deus! é preciso que eu morra no meio dos meus anos, na flor da minha idade[^1].” E o Rei-Profeta",
+   "nota": "A pergunta de Ezequias fica sem ponto de interrogação, como a edição dá. «Roi-Prophète» (Davi) → «Rei-Profeta»."
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "Saint Siméon fut tué par un coup de foudre sur sa colonne ; saint François de Sales mourut d’apoplexie. Enfin mourir de la peste … saint Roch, saint François Xavier en sont morts.",
+   "traducao": "São Simeão foi morto por um raio sobre a sua coluna; São Francisco de Sales morreu de apoplexia. Enfim, morrer da peste … São Roque, São Francisco Xavier morreram dela.",
+   "nota": "Os exemplos ficam como o francês dá, sem correção."
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "ou du moins, de les diminuer ; mais dans ce moment, tout lui est représenté au grand jour",
+   "traducao": "ou, pelo menos, diminuí-los; mas, nesse momento, tudo lhe é mostrado à luz do dia",
+   "nota": "Entram as vírgulas que abrem os incisos marcados de um lado só."
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "les pécheurs, dans leurs “ derniers moments, grinceront des dents … de leurs crimes[^3] ; ” … hélas ! “ à quoi nous ont servi",
+   "traducao": "os pecadores, nos seus “últimos momentos, rangerão os dentes … dos seus crimes[^3];” … ai, “de que nos serviram",
+   "nota": "As aspas ficam onde a edição as põe, mesmo a primeira, aberta no meio da frase."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "mais non, abandonné de Dieu qui fait la consolation, il n’en pouvait pas avoir d’autres",
+   "traducao": "mas não, abandonado por Deus, que dá a consolação, não podia ter outras",
+   "nota": "Entra a vírgula da relativa explicativa; «qui fait la consolation» é «que dá a consolação»."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Ah ! Seigneur, faites, s’il vous plaît, miséricorde ! … et malgré ses instantes prières, il ne fut pas écouté",
+   "traducao": "Ah! Senhor, fazei, se vos apraz, misericórdia! … e, apesar das suas instantes orações, não foi ouvido",
+   "nota": "A Deus, «vós»; «s’il vous plaît» numa oração → «se vos apraz», como em v10, v14 e v15. Entra a vírgula que abre o inciso. Antíoco aos amigos, «vós» (plural)."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Oui, M. F., oui … Eh bien ! mon ami, vous y périrez vous allez le voir dans la mort de Voltaire",
+   "traducao": "Sim, meus irmãos, sim … Pois bem, meu amigo, nele perecerás: vais vê-lo na morte de Voltaire",
+   "nota": "A frase com «mon ami» vai para «tu» (v07) e a seguinte («Écoutez bien») volta a «vós». Falta um sinal no francês entre «périrez» e «vous allez»: entram os dois-pontos."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "“ Ah ! s’écrie-t-il, Jésus-Christ fils de Dieu, qui êtes mort pour tous les pécheurs",
+   "traducao": "“Ah! exclama, Jesus Cristo, Filho de Deus, que morrestes por todos os pecadores",
+   "nota": "«Filho» com maiúscula, como o português escreve o título de Cristo, e com a vírgula do aposto. A Cristo, «vós»; Voltaire, no apóstrofo do pregador («Oui, malheureux, tu l’es»), «tu», como no francês."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "a lassé la patience (de Dieu), qui l’a déjà réprouvé, il n’est plus qu’une victime",
+   "traducao": "cansou a paciência (de Deus), que já o reprovou, ele não é mais que uma vítima",
+   "nota": "A vírgula fica como a edição dá, sem passar a ponto e vírgula."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Ses compagnons d’impiété craignant qu’on lui apportât les Sacrements, ce qui aurait semblé les déshonorer, l’emportent",
+   "traducao": "Os seus companheiros de impiedade, receando que lhe trouxessem os Sacramentos, o que teria parecido desonrá-los, levam-no",
+   "nota": "Entra a vírgula que abre o gerúndio intercalado; «Sacrements» com a maiúscula da edição. O relato da morte de Voltaire fica como o francês dá."
+  },
+  {
+   "bloco": "nota 4 1893",
+   "frances": "Is. xxxviii, 10. / Ps. ci, 25. / Ps. cxi, 10. / Sap. v, 8, 13. / II Mach. ix.",
+   "traducao": "Is 38,10. / Sl 101,25. / Sl 111,10. / Sb 5,8.13. / 2Mc 9.",
+   "nota": "Numeração da Vulgata nos salmos, como a edição dá (hoje Sl 102 e 112); dois versículos do mesmo capítulo com ponto, como «Dt 32,13.14.» em v08."
+  }
+ ],
+ "avisos_examinados": {
+  "paragrafo 2: frases": {
+   "aviso": "frases 29 no francês, 24 na tradução",
+   "exame": "Cinco «Hélas !» → «Ai,» juntados à frase seguinte. Nenhuma frase omitida."
+  },
+  "paragrafo 3: frases": {
+   "aviso": "frases 6 no francês, 4 na tradução",
+   "exame": "Dois «Hélas !» → «Ai,» juntados à frase seguinte. Nenhuma frase omitida."
+  },
+  "paragrafo 4: frases": {
+   "aviso": "frases 19 no francês, 17 na tradução",
+   "exame": "Dois «Hélas !» → «Ai,» juntados à frase seguinte, na fala de Antíoco. Nenhuma frase omitida."
+  },
+  "paragrafo 5: frases": {
+   "aviso": "frases 5 no francês, 3 na tradução",
+   "exame": "Dois «Hélas !» → «Ai,» juntados à frase seguinte. Nenhuma frase omitida."
+  },
+  "paragrafo 6: frases": {
+   "aviso": "frases 27 no francês, 22 na tradução",
+   "exame": "«Eh bien !» → «Pois bem,», três «Hélas !» → «Ai,» juntados à frase seguinte e a contagem do ponto de «M. F.». Nenhuma frase omitida."
+  }
+ },
+ "medidas": [
+  {
+   "bloco": "paragrafo 1",
+   "palavras": [
+    404,
+    387
+   ],
+   "razao": 0.96,
+   "frases": [
+    20,
+    20
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 2",
+   "palavras": [
+    512,
+    460
+   ],
+   "razao": 0.9,
+   "frases": [
+    29,
+    24
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 3",
+   "palavras": [
+    132,
+    125
+   ],
+   "razao": 0.95,
+   "frases": [
+    6,
+    4
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 4",
+   "palavras": [
+    285,
+    264
+   ],
+   "razao": 0.93,
+   "frases": [
+    19,
+    17
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 5",
+   "palavras": [
+    79,
+    69
+   ],
+   "razao": 0.87,
+   "frases": [
+    5,
+    3
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 6",
+   "palavras": [
+    440,
+    408
+   ],
+   "razao": 0.93,
+   "frases": [
+    27,
+    22
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  }
+ ]
+}

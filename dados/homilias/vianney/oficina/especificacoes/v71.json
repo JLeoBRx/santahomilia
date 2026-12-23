@@ -1,0 +1,204 @@
+{
+ "mudancas": [
+  {
+   "bloco": "paragrafo 6",
+   "antes": "uma jovem de Franco-Condado",
+   "depois": "uma jovem do Franco-Condado",
+   "motivo": "R-v71-01 (revisor): G-08: o nome da região leva artigo em português"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "que a ridicularizavam e a punham em ridículo",
+   "depois": "que zombavam dela e a punham em ridículo",
+   "motivo": "R-v71-02 (revisor): «la raillaient et la tournaient en ridicule»: «ridicularizavam… em ridículo» repetia a mesma ideia; «railler» é zombar"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "se o meu confessor me tivesse dito outro tanto que o senhor",
+   "depois": "se o meu confessor me tivesse dito tanto quanto o senhor",
+   "motivo": "R-v71-03 (revisor): «autant que vous»: «outro tanto que» não se constrói"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "numa religião tão santa como é a nossa, ali se permitam tais abusos",
+   "depois": "numa religião tão santa como é a nossa, se permitam tais abusos",
+   "motivo": "R-v71-04 (revisor): G-16: o «y» do francês é pleonástico; «ali» repetia «numa religião»"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "desprezou e fugiu do mundo com cuidado",
+   "depois": "desprezou o mundo e dele fugiu com cuidado",
+   "motivo": "R-v71-05 (revisor): os dois verbos regem de modo diferente («desprezar o», «fugir de»)"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "preferiram a retirada às assembleias mundanas",
+   "depois": "preferiram o retiro às assembleias mundanas",
+   "motivo": "R-v71-06 (revisor): «la retraite»: o retiro; «retirada» é a do exército"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "Não é, pois, dizer que",
+   "depois": "Não é isso, pois, dizer que",
+   "motivo": "R-v71-07 (revisor): G-17: o sujeito («ce») faltava"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "“Que serve ao homem ganhar o universo",
+   "depois": "“De que serve ao homem ganhar o universo",
+   "motivo": "R-v71-08 (revisor): G-20: «servir» nesse sentido pede «de»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "Não é uma graça esses remorsos de consciência",
+   "depois": "Não são uma graça esses remorsos de consciência",
+   "motivo": "R-v71-09 (revisor): o verbo concorda com o sujeito plural («esses remorsos… essas perturbações, essas inquietações»)"
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "epigrafe",
+   "frances": "Soyez saint, parce que je suis saint.",
+   "traducao": "Sede santo, porque eu sou santo.",
+   "nota": "singular"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Soyez saint, parce que je suis saint, nous dit le Seigneur.",
+   "traducao": "Sede santo, porque eu sou santo, diz-nos o Senhor.",
+   "nota": "singular"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "“ Souvenez-vous, chrétiens, que vous êtes destinés à voir Dieu et à le posséder",
+   "traducao": "“Lembrai-vos, cristãos, de que estais destinados a ver Deus e a possuí-lo",
+   "nota": "«vós»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "Écoulez, M.F. : Jésus-Christ lui-même dit[^1]",
+   "traducao": "Escutai, meus irmãos: Jesus Cristo mesmo diz[^1]",
+   "nota": "«Écoulez»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "II rend tous les services qu’il peut à son prochain",
+   "traducao": "Presta todos os serviços que pode ao seu próximo",
+   "nota": "«II»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "“ Quel est celui-là ? nous dit le Sage, nous le com-blerons de louanges",
+   "traducao": "“Quem é esse? diz-nos o Sábio, nós o cumularemos de louvores",
+   "nota": "hífen"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "C’est un maître charitable, qui aime ses domestiques comme ses frères et ses sœurs.",
+   "traducao": "É um patrão caridoso, que ama os seus criados como a seus irmãos e irmãs.",
+   "nota": "«patrão»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "Du temps de la persécution qui sévit sur la ville de Ptolémaïde",
+   "traducao": "No tempo da perseguição que se abateu sobre a cidade de Ptolemaida",
+   "nota": "«Ptolemaida»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "Ne leur citerais-je pas encore l’exemple de sainte Colette[^4]",
+   "traducao": "Citarei ainda a essas moças o exemplo de Santa Coleta[^4]",
+   "nota": "afirmativa"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Il est rapporté qu’une jeune demoiselle de Franche-Comté, nommée Angélique",
+   "traducao": "Conta-se que uma jovem do Franco-Condado, chamada Angélica",
+   "nota": "«Franco-Condado» [«traducao» acertada por R-v71-01]"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "“ Ma mère, lui répondit-elle, le prédicateur à qui j’ai été me confesser me l’a défendu. ”",
+   "traducao": "“Minha mãe, respondeu-lhe ela, o pregador a quem fui me confessar mo proibiu.”",
+   "nota": "«mo»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "“ Je ne sais point, lui dit le confesseur, ce que j’ai dit à votre fille ; mais, il vous suffit de savoir",
+   "traducao": "“Não sei, disse-lhe o confessor, o que disse à tua filha; mas basta-te saber",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "“ Mon Père, qu’appelez-vous donc mode criminelle et dangereuse ? ”",
+   "traducao": "“Meu padre, o que o senhor chama, pois, de moda criminosa e perigosa?”",
+   "nota": "«o senhor»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Lorsqu’elle fut de retour, elle dit à sa fille : “ Bénissez le bon Dieu d’avoir trouvé un tel confesseur, et suivez ses avis. ”",
+   "traducao": "Quando voltou, disse à filha: “Bendiz o bom Deus por teres encontrado tal confessor, e segue os seus conselhos.”",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "“ Pourquoi, lui dirent-elles, ne vous habillez-vous pas comme les autres ? ”",
+   "traducao": "“Por que, disseram-lhe elas, não te vestes como as outras?”",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "“ Oui, sans doute, vous faites mal, parce que vous scandalisez ceux qui vous regardent. ”",
+   "traducao": "“Sim, sem dúvida, fazeis mal, porque escandalizais os que vos olham.”",
+   "nota": "«vós»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "“ Tant pis pour vous aussi, reprit Angélique, puisque vous en êtes l’occasion",
+   "traducao": "“Tanto pior para ti também, retomou Angélica, já que és a ocasião disso",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "il est honteux que, dans une religion aussi sainte qu’est la nôtre, l’on s’y permette de tels abus",
+   "traducao": "é vergonhoso que, numa religião tão santa como é a nossa, se permitam tais abusos",
+   "nota": "passiva [«traducao» acertada por R-v71-04]"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "N’est-ce donc pas dire, qu’il n’y aura pas un homme sur la terre, qui ne trouve quelque saint dans son état",
+   "traducao": "Não é isso, pois, dizer que não haverá um homem sobre a terra que não ache algum santo no seu estado",
+   "nota": "«?» [«traducao» acertada por R-v71-07]"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "la Pénitence de remettre nos péchés",
+   "traducao": "a Penitência de remitir os nossos pecados",
+   "nota": "«remitir»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "“ Que sert à l’homme de gagner l’univers s’il vient à perdre son âme[^14] ? ”",
+   "traducao": "“De que serve ao homem ganhar o universo se vem a perder a sua alma[^14]?”",
+   "nota": "«Que serve» [«traducao» acertada por R-v71-08]"
+  },
+  {
+   "bloco": "nota 4 1893",
+   "frances": "RIBADEBERIA, au 6 mars.",
+   "traducao": "RIBADEBERIA, au 6 mars.",
+   "nota": "grafia"
+  },
+  {
+   "bloco": "nota 3 1893",
+   "frances": "ECCLI., XXXI, 9-10.",
+   "traducao": "Eclo 31,9-10.",
+   "nota": "«Eclo»"
+  }
+ ],
+ "exames": {
+  "paragrafo 6: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 33 e o português 31. A diferença de 2 vem de: «Hélas !» (0), «Eh bien !» (1) e «Eh quoi !» (1), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 11: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 13 e o português 11. A diferença de 2 vem de: «Hélas !» (1), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 10: razao": "O parágrafo 10 tem 115 palavras no francês e 95 no português (razão 0,83), um pouco abaixo do que o resto do sermão. A diferença vem da própria língua («ne croyez pas, M.F., que les saints aient toujours été des saints» → «não creiais, meus irmãos, que os santos tenham sempre sido santos» e a ausência de «ce sera du moins» com o «il en coûte»), e das contrações do português («de la manière» → «dessa maneira»). Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "nota 7 1893: francês": "A palavra «des» pertence ao título da obra, «Vie des Pères du désert», que fica em francês como a edição dá."
+ }
+}

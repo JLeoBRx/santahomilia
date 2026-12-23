@@ -1,0 +1,2547 @@
+{
+ "_leia": "Estudo da distribuição dos sermões de São João Maria Vianney no calendário do site (Etapa 3, tarefa 3-01). Levantamento e propostas: nada aqui é aplicado ao site. Os dados escritos à mão são as classes, os dias antigos e as celebrações de hoje; as correspondências pela leitura são calculadas por ferramentas/homilias/vianney/estudo_distribuicao.mjs, que confere este arquivo e gera ESTUDO-DISTRIBUICAO.md.",
+ "etapa": 3,
+ "tarefa": "3-01",
+ "data": "2026-12-23",
+ "autorizacao": "«Iniciar estudo Etapa 3» (responsável, 2026-12-23), em resposta à pergunta «Autoriza começar pelo estudo da distribuição no calendário (Etapa 3)?»",
+ "criterio_do_responsavel": "Pela ocasião para a qual o sermão foi pregado, registrada na edição: «qual homilia Vianney trazia para aquele dia. E achar a correspondência.» O sermão vai para a celebração do seu título, mesmo que trate de outro assunto: «este era Dia de Santo Estevão, mas ele falava de Maria, mas aqui está registrado que foi pregado em dia de Santo Estevão, então vai para Santo Estevão.» Nenhuma correspondência só pelo assunto: «Ir só pelo contexto: fala de Pecado, então vamos colocar aqui .. não faremos.»",
+ "a_estudar": "a correspondência atual dos dias que não existem mais com as mesmas leituras (domingos depois da Epifania e de Pentecostes, Septuagésima, Sexagésima, festas suprimidas ou mudadas) e o lugar dos sermões sem ocasião (sacramentos, inéditos)",
+ "fontes": {
+  "ocasiao": "título de cada sermão na edição de 1883 (catalogo.json, «cabecalho»); nos inéditos, o da edição de 1893 («cabecalho_1893»)",
+  "evangelho_dos_domingos_antigos": {
+   "obra": "Missale Romanum, edição de 1962",
+   "exemplar": "archive.org, identificador «missale-romanum-1962», texto OCR (Missale Romanum 1962_djvu.txt)",
+   "como": "Lê-se o Evangelho de cada domingo («Sequentia sancti Evangelii…») e a referência impressa ao lado; como o OCR troca algarismos, o início e o fim de cada Evangelho foram conferidos com o texto da Vulgata Clementina, versículo a versículo"
+  },
+  "vulgata": {
+   "obra": "Vulgata Clementina",
+   "exemplar": "texto do Clementine Text Project, na tabela vul.tsv do repositório público theunpleasantowl/vul-complete (GitHub)"
+  },
+  "calendario_de_hoje": "dados/calendario/santoral.json e js/liturgical-calendar.js (calendário do Brasil, o do site)",
+  "leituras_de_hoje": "dados/leituras/indice.json (seção «Evangelho» de cada dia)"
+ },
+ "limites": [
+  "O uso litúrgico da diocese de Belley, onde fica Ars, no tempo de Vianney não foi conferido: os Evangelhos são os do Missal Romano, conferidos no de 1962 e em duas edições do século XIX (1835 e 1853, seção «Conferência num missal do século XIX»). A seção «Epígrafe e Evangelho do dia» mostra em quantos sermões a epígrafe está dentro desse Evangelho, o que o confirma naqueles domingos; quando a epígrafe é de outro texto, isso não o contradiz.",
+  "Os números de versículo das leituras de hoje são os do lecionário do site; os da Vulgata podem diferir em poucos lugares; nos 37 Evangelhos deste estudo, a contagem foi feita com ferramentas/homilias/referencias.mjs, como para São Gregório e Santo Antônio."
+ ],
+ "limiares_da_leitura": {
+  "origem": "os mesmos de São Gregório e de Santo Antônio (D1 de Santo Antônio, dados/homilias/antonio/distribuicao.json)",
+  "cobre_a_homilia": 0.9,
+  "cobre_o_dia": 0.9,
+  "minimo_de_versiculos_do_dia": 5,
+  "minimo_da_homilia_se_curto": 0.5
+ },
+ "dias_antigos": {
+  "ADV1": {
+   "nome": "1º domingo do Advento",
+   "titulo_no_missal": "DOMINICA PRIMA ADVENTUS",
+   "evangelho": "Lc 21,25-33",
+   "referencia_impressa_lida_no_ocr": "cdndum Lucam Luc. 21,25-33"
+  },
+  "ADV2": {
+   "nome": "2º domingo do Advento",
+   "titulo_no_missal": "DOMINICA SECUNDA ADVENTUS",
+   "evangelho": "Mt 11,2-10",
+   "referencia_impressa_lida_no_ocr": "Matt. 11, 2-10"
+  },
+  "ADV4": {
+   "nome": "4º domingo do Advento",
+   "titulo_no_missal": "DOMINICA QUARTA ADVENTUS",
+   "evangelho": "Lc 3,1-6",
+   "referencia_impressa_lida_no_ocr": "cdndum Lucam"
+  },
+  "EPI2": {
+   "nome": "2º domingo depois da Epifania",
+   "titulo_no_missal": "DOMINICA SECUNDA POST EPIPHANIAM",
+   "evangelho": "Jo 2,1-11",
+   "referencia_impressa_lida_no_ocr": "loann. 2,1-11"
+  },
+  "EPI3": {
+   "nome": "3º domingo depois da Epifania",
+   "titulo_no_missal": "DOMINICA TERTIA POST EPIPHANIAM",
+   "evangelho": "Mt 8,1-13",
+   "referencia_impressa_lida_no_ocr": "ctindum Matthseum Matth. 8,1-13"
+  },
+  "EPI4": {
+   "nome": "4º domingo depois da Epifania",
+   "titulo_no_missal": "DOMINICA QUARTA POST EPIPHANIAM",
+   "evangelho": "Mt 8,23-27",
+   "referencia_impressa_lida_no_ocr": "cundum Matthaeum Matth. 8.23-27"
+  },
+  "SEXA": {
+   "nome": "domingo da Sexagésima",
+   "titulo_no_missal": "DOMINICA IN SEXAGESIMA",
+   "evangelho": "Lc 8,4-15",
+   "referencia_impressa_lida_no_ocr": "Luc. 8,4-15"
+  },
+  "QUA1": {
+   "nome": "1º domingo da Quaresma",
+   "titulo_no_missal": "DOMINICA PRIMA IN QUADRAGESIMA",
+   "evangelho": "Mt 4,1-11",
+   "referencia_impressa_lida_no_ocr": "Mntth. 4, 1-11"
+  },
+  "QUA2": {
+   "nome": "2º domingo da Quaresma",
+   "titulo_no_missal": "DOMINICA SECUNDA IN QUADRAGESIMA",
+   "evangelho": "Mt 17,1-9",
+   "referencia_impressa_lida_no_ocr": "Matth. 17,1-9"
+  },
+  "QUA4": {
+   "nome": "4º domingo da Quaresma",
+   "titulo_no_missal": "DOMINICA QUARTA IN QUADRAGESIMA",
+   "evangelho": "Jo 6,1-15",
+   "referencia_impressa_lida_no_ocr": "cundum lodnnem loeum, 6| 1-15"
+  },
+  "PAS1": {
+   "nome": "domingo da Paixão (1º da Paixão)",
+   "titulo_no_missal": "Dominica I Passionis",
+   "evangelho": "Jo 8,46-59",
+   "referencia_impressa_lida_no_ocr": "loann. 8| 46-59"
+  },
+  "ALBIS": {
+   "nome": "domingo de Quasímodo (in Albis)",
+   "titulo_no_missal": "DOMINICA IN ALBIS IN OCTAVA PASCHAE",
+   "evangelho": "Jo 20,19-31",
+   "referencia_impressa_lida_no_ocr": "Ioann« 80,19-31"
+  },
+  "PP2": {
+   "nome": "2º domingo depois da Páscoa",
+   "titulo_no_missal": "DOMINICA SECUNDA POST PASCHA",
+   "evangelho": "Jo 10,11-16",
+   "referencia_impressa_lida_no_ocr": "loaim. 10,11«16"
+  },
+  "PP3": {
+   "nome": "3º domingo depois da Páscoa",
+   "titulo_no_missal": "DOMINICA TERTIA POST PASCHA",
+   "evangelho": "Jo 16,16-22",
+   "referencia_impressa_lida_no_ocr": "loann. 16,16-22"
+  },
+  "PP5": {
+   "nome": "5º domingo depois da Páscoa",
+   "titulo_no_missal": "DOMINICA QUINTA POST PASCHA",
+   "evangelho": "Jo 16,23-30",
+   "referencia_impressa_lida_no_ocr": "loann. 16p 23-30"
+  },
+  "PENT2": {
+   "nome": "2º domingo depois de Pentecostes",
+   "titulo_no_missal": "DOMINICA SECUNDA POST PENTECOSTEN",
+   "evangelho": "Lc 14,16-24",
+   "referencia_impressa_lida_no_ocr": "cundum Lucam Luc. 14,16-24"
+  },
+  "PENT3": {
+   "nome": "3º domingo depois de Pentecostes",
+   "titulo_no_missal": "DOMINICA TERTIA POST PENTECOSTEN",
+   "evangelho": "Lc 15,1-10",
+   "referencia_impressa_lida_no_ocr": "Luc. 16,1-10"
+  },
+  "PENT4": {
+   "nome": "4º domingo depois de Pentecostes",
+   "titulo_no_missal": "DOMINICA QUARTA POST PENTECOSTEN",
+   "evangelho": "Lc 5,1-11",
+   "referencia_impressa_lida_no_ocr": "Luc. G, 1*11"
+  },
+  "PENT5": {
+   "nome": "5º domingo depois de Pentecostes",
+   "titulo_no_missal": "DOMINICA QUINTA POST PENTECOSTEN",
+   "evangelho": "Mt 5,20-24",
+   "referencia_impressa_lida_no_ocr": "cundum Mattheemn Matth. 5,20-24"
+  },
+  "PENT6": {
+   "nome": "6º domingo depois de Pentecostes",
+   "titulo_no_missal": "DOMINICA SEXTA POST PENTECOSTEN",
+   "evangelho": "Mc 8,1-9",
+   "referencia_impressa_lida_no_ocr": "cundum Marcum Mare. 1-9"
+  },
+  "PENT7": {
+   "nome": "7º domingo depois de Pentecostes",
+   "titulo_no_missal": "DOMINICA SEPTIMA POST PENTECOSTEN",
+   "evangelho": "Mt 7,15-21",
+   "referencia_impressa_lida_no_ocr": "Matth. 7,16-21"
+  },
+  "PENT8": {
+   "nome": "8º domingo depois de Pentecostes",
+   "titulo_no_missal": "DOMINICA OCTAVA POST PENTECOSTEN",
+   "evangelho": "Lc 16,1-9",
+   "referencia_impressa_lida_no_ocr": "cundum Lucam Luc, 16,1-9"
+  },
+  "PENT9": {
+   "nome": "9º domingo depois de Pentecostes",
+   "titulo_no_missal": "DOMINICA NONA POST PENTECOSTEN",
+   "evangelho": "Lc 19,41-47",
+   "referencia_impressa_lida_no_ocr": "Luc. 19,41-17"
+  },
+  "PENT10": {
+   "nome": "10º domingo depois de Pentecostes",
+   "titulo_no_missal": "DOMINICA DECIMA POST PENTECOSTEN",
+   "evangelho": "Lc 18,9-14",
+   "referencia_impressa_lida_no_ocr": "cundum Lucam Luc. 18,9-14"
+  },
+  "PENT11": {
+   "nome": "11º domingo depois de Pentecostes",
+   "titulo_no_missal": "DOMINICA UNDECIMA POST PENTECOSTEN",
+   "evangelho": "Mc 7,31-37",
+   "referencia_impressa_lida_no_ocr": "candum Marcum Mare. 7,31-37"
+  },
+  "PENT12": {
+   "nome": "12º domingo depois de Pentecostes",
+   "titulo_no_missal": "DOMINICA DUODECIMA POST PENTECOSTEN",
+   "evangelho": "Lc 10,23-37",
+   "referencia_impressa_lida_no_ocr": "Luc. 10,23-37"
+  },
+  "PENT13": {
+   "nome": "13º domingo depois de Pentecostes",
+   "titulo_no_missal": "DOMINICA DECIMA TERTIA POST PENTECOSTEN",
+   "evangelho": "Lc 17,11-19",
+   "referencia_impressa_lida_no_ocr": "Luc. 17,11-19"
+  },
+  "PENT14": {
+   "nome": "14º domingo depois de Pentecostes",
+   "titulo_no_missal": "DOMINICA DECIMA QUARTA POST PENTECOSTEN",
+   "evangelho": "Mt 6,24-33",
+   "referencia_impressa_lida_no_ocr": "cundum Matdimum Matth. 6,24-33"
+  },
+  "PENT15": {
+   "nome": "15º domingo depois de Pentecostes",
+   "titulo_no_missal": "DOMINICA DECIMA QUINTA POST PENTECOSTEN",
+   "evangelho": "Lc 7,11-16",
+   "referencia_impressa_lida_no_ocr": "Luc. 7,11-16"
+  },
+  "PENT16": {
+   "nome": "16º domingo depois de Pentecostes",
+   "titulo_no_missal": "DOMINICA DECIMA SEXTA POST PENTECOSTEN",
+   "evangelho": "Lc 14,1-11",
+   "referencia_impressa_lida_no_ocr": "Luc. 14,1-11"
+  },
+  "PENT17": {
+   "nome": "17º domingo depois de Pentecostes",
+   "titulo_no_missal": "DOMINICA DECIMA SEPTIMA POST PENTECOSTEN",
+   "evangelho": "Mt 22,34-46",
+   "referencia_impressa_lida_no_ocr": "Matth. 22,24^6"
+  },
+  "PENT18": {
+   "nome": "18º domingo depois de Pentecostes",
+   "titulo_no_missal": "DOMINICA DECIMA OCTAVA POST PENTECOSTEN",
+   "evangelho": "Mt 9,1-8",
+   "referencia_impressa_lida_no_ocr": "Matth. 1-8"
+  },
+  "PENT19": {
+   "nome": "19º domingo depois de Pentecostes",
+   "titulo_no_missal": "DOMINICA DECIMA NONA POST PENTECOSTEN",
+   "evangelho": "Mt 22,1-14",
+   "referencia_impressa_lida_no_ocr": "Matth. 22,1-14"
+  },
+  "PENT20": {
+   "nome": "20º domingo depois de Pentecostes",
+   "titulo_no_missal": "DOMINICA VIGESIMA POST PENTECOSTEN",
+   "evangelho": "Jo 4,46-53",
+   "referencia_impressa_lida_no_ocr": "loann, 4,45-53"
+  },
+  "PENT21": {
+   "nome": "21º domingo depois de Pentecostes",
+   "titulo_no_missal": "DOMINICA VIGESIMA PRIMA POST PENTECOSTEN",
+   "evangelho": "Mt 18,23-35",
+   "referencia_impressa_lida_no_ocr": "cundum Matthabum Mattb. 18,23'3S"
+  },
+  "PENT22": {
+   "nome": "22º domingo depois de Pentecostes",
+   "titulo_no_missal": "DOMINICA VIGESIMA SECUNDA POST PENTECOSTEN",
+   "evangelho": "Mt 22,15-21",
+   "referencia_impressa_lida_no_ocr": "ctindum Matthsbum Matth. 22,15-21"
+  },
+  "PENT23": {
+   "nome": "23º domingo depois de Pentecostes",
+   "titulo_no_missal": "DOMINICA VIGESIMA TERTIA POST PENTECOSTEN",
+   "evangelho": "Mt 9,18-26",
+   "referencia_impressa_lida_no_ocr": "Matth. 9,16-28"
+  }
+ },
+ "sermoes": [
+  {
+   "codigo": "v01",
+   "tomo": 1,
+   "inedito": false,
+   "titulo_1883": [
+    "PREMIER DIMANCHE DE L’AVENT",
+    "Sur le Jugement dernier"
+   ],
+   "cabecalho_1893": [
+    "1er DIMANCHE DE L’AVENT",
+    "(PREMIER SERMON)",
+    "Sur le Jugement dernier"
+   ],
+   "cabecalho_pt": [
+    "PRIMEIRO DOMINGO DO ADVENTO",
+    "Sobre o Juízo final"
+   ],
+   "epigrafe": "Lc 21,27",
+   "classe": "B",
+   "dia_antigo": "ADV1",
+   "celebracao_de_hoje": "ADV-1-domingo"
+  },
+  {
+   "codigo": "v02",
+   "tomo": 1,
+   "inedito": false,
+   "titulo_1883": [
+    "PREMIER DIMANCHE DE L’AVENT",
+    "(Deuxième Sermon)",
+    "Sur les vérités éternelles"
+   ],
+   "cabecalho_1893": [
+    "1er DIMANCHE DE L’AVENT",
+    "(DEUXIÈME SERMON)",
+    "Sur les vérités éternelles"
+   ],
+   "cabecalho_pt": [
+    "PRIMEIRO DOMINGO DO ADVENTO",
+    "(Segundo Sermão)",
+    "Sobre as verdades eternas"
+   ],
+   "epigrafe": "Eclo 7,40",
+   "classe": "B",
+   "dia_antigo": "ADV1",
+   "celebracao_de_hoje": "ADV-1-domingo"
+  },
+  {
+   "codigo": "v03",
+   "tomo": 1,
+   "inedito": false,
+   "titulo_1883": [
+    "DEUXIÈME DIMANCHE DE L’AVENT",
+    "Sur le respect humain"
+   ],
+   "cabecalho_1893": [
+    "2ème DIMANCHE DE L’AVENT",
+    "Sur le respect humain"
+   ],
+   "cabecalho_pt": [
+    "SEGUNDO DOMINGO DO ADVENTO",
+    "Sobre o respeito humano"
+   ],
+   "epigrafe": "Mt 11,6",
+   "classe": "B",
+   "dia_antigo": "ADV2",
+   "celebracao_de_hoje": "ADV-2-domingo"
+  },
+  {
+   "codigo": "v04",
+   "tomo": 1,
+   "inedito": false,
+   "titulo_1883": [
+    "QUATRIÈME DIMANCHE DE L’AVENT",
+    "Sur la Satisfaction"
+   ],
+   "cabecalho_1893": [
+    "4ème DIMANCHE DE L’AVENT",
+    "Sur la Satisfaction"
+   ],
+   "cabecalho_pt": [
+    "QUARTO DOMINGO DO ADVENTO",
+    "Sobre a Satisfação"
+   ],
+   "epigrafe": "Lc 3,8",
+   "classe": "B",
+   "dia_antigo": "ADV4",
+   "celebracao_de_hoje": "ADV-4-domingo"
+  },
+  {
+   "codigo": "v05",
+   "tomo": 1,
+   "inedito": false,
+   "titulo_1883": [
+    "POUR LE JOUR DE NOËL",
+    "Sur le Mystère"
+   ],
+   "cabecalho_1893": [
+    "POUR LE JOUR DE NOËL",
+    "(PREMIER SERMON)",
+    "Sur le Mystère"
+   ],
+   "cabecalho_pt": [
+    "PARA O DIA DE NATAL",
+    "Sobre o Mistério"
+   ],
+   "epigrafe": "Lc 2,10",
+   "classe": "A",
+   "celebracao_de_hoje": "natal"
+  },
+  {
+   "codigo": "v06",
+   "tomo": 1,
+   "inedito": false,
+   "titulo_1883": [
+    "POUR LE JOUR DE NOËL",
+    "(Deuxième Sermon)",
+    "Sur le Mystère"
+   ],
+   "cabecalho_1893": [
+    "POUR LE JOUR DE NOËL",
+    "(DEUXIÈME SERMON)",
+    "Sur le Mystère"
+   ],
+   "cabecalho_pt": [
+    "PARA O DIA DE NATAL",
+    "(Segundo Sermão)",
+    "Sobre o Mistério"
+   ],
+   "epigrafe": "Lc 2,11",
+   "classe": "A",
+   "celebracao_de_hoje": "natal"
+  },
+  {
+   "codigo": "v07",
+   "tomo": 1,
+   "inedito": false,
+   "titulo_1883": [
+    "PREMIER DIMANCHE DE L’ANNÉE"
+   ],
+   "cabecalho_1893": [
+    "1er DIMANCHE DE L’ANNÉE",
+    "Sur la Sanctification du Chrétien"
+   ],
+   "cabecalho_pt": [
+    "PRIMEIRO DOMINGO DO ANO"
+   ],
+   "epigrafe": "Lc 13,8",
+   "classe": "D",
+   "decisao": "P9"
+  },
+  {
+   "codigo": "v08",
+   "tomo": 1,
+   "inedito": false,
+   "titulo_1883": [
+    "ÉPIPHANIE"
+   ],
+   "cabecalho_1893": [
+    "ÉPIPHANIE",
+    "Sur les Rois Mages"
+   ],
+   "cabecalho_pt": [
+    "EPIFANIA"
+   ],
+   "epigrafe": "Mt 2,2",
+   "classe": "A",
+   "celebracao_de_hoje": "epifania"
+  },
+  {
+   "codigo": "v09",
+   "tomo": 1,
+   "inedito": false,
+   "titulo_1883": [
+    "DEUXIÈME DIMANCHE APRÈS L’ÉPIPHANIE",
+    "Sur le Mariage"
+   ],
+   "cabecalho_1893": [
+    "2ème DIMANCHE APRÈS L’ÉPIPHANIE",
+    "Sur le Mariage"
+   ],
+   "cabecalho_pt": [
+    "SEGUNDO DOMINGO DEPOIS DA EPIFANIA",
+    "Sobre o Matrimônio"
+   ],
+   "epigrafe": "Jo 2,2",
+   "classe": "C",
+   "dia_antigo": "EPI2"
+  },
+  {
+   "codigo": "v10",
+   "tomo": 1,
+   "inedito": false,
+   "titulo_1883": [
+    "TROISIÈME DIMANCHE APRÈS L’ÉPIPHANIE",
+    "Sur la prière d’un pécheur qui ne veut pas quitter le péché"
+   ],
+   "cabecalho_1893": [
+    "3ème DIMANCHE APRÈS L’ÉPIPHANIE",
+    "(PREMIER SERMON)",
+    "Sur la prière d’un pécheur qui ne veut pas quitter le péché"
+   ],
+   "cabecalho_pt": [
+    "TERCEIRO DOMINGO DEPOIS DA EPIFANIA",
+    "Sobre a oração de um pecador que não quer deixar o pecado"
+   ],
+   "epigrafe": "Mt 8,1-2",
+   "classe": "C",
+   "dia_antigo": "EPI3"
+  },
+  {
+   "codigo": "v11",
+   "tomo": 1,
+   "inedito": false,
+   "titulo_1883": [
+    "TROISIÈME DIMANCHE APRÈS L’ÉPIPHANIE",
+    "Sur l’enfer des Chrétiens"
+   ],
+   "cabecalho_1893": [
+    "3ème DIMANCHE APRÈS L’ÉPIPHANIE",
+    "(DEUXIÈME SERMON)",
+    "Sur l’enfer des Chrétiens"
+   ],
+   "cabecalho_pt": [
+    "TERCEIRO DOMINGO DEPOIS DA EPIFANIA",
+    "Sobre o inferno dos cristãos"
+   ],
+   "epigrafe": "Mt 8,12",
+   "classe": "C",
+   "dia_antigo": "EPI3"
+  },
+  {
+   "codigo": "v12",
+   "tomo": 1,
+   "inedito": false,
+   "titulo_1883": [
+    "QUATRIÈME DIMANCHE APRÈS L’ÉPIPHANIE",
+    "Sur les ennemis de notre salut"
+   ],
+   "cabecalho_1893": [
+    "4ème DIMANCHE APRÈS L’ÉPIPHANIE",
+    "Sur les ennemis de notre salut"
+   ],
+   "cabecalho_pt": [
+    "QUARTO DOMINGO DEPOIS DA EPIFANIA",
+    "Sobre os inimigos da nossa salvação"
+   ],
+   "epigrafe": "Mt 8,24",
+   "classe": "C",
+   "dia_antigo": "EPI4"
+  },
+  {
+   "codigo": "v13",
+   "tomo": 1,
+   "inedito": false,
+   "titulo_1883": [
+    "LA SEXAGÉSIME",
+    "Sur la parole de Dieu"
+   ],
+   "cabecalho_1893": null,
+   "cabecalho_pt": [
+    "SEXAGÉSIMA",
+    "Sobre a palavra de Deus"
+   ],
+   "epigrafe": "Lc 11,28",
+   "classe": "C",
+   "dia_antigo": "SEXA"
+  },
+  {
+   "codigo": "v14",
+   "tomo": 1,
+   "inedito": true,
+   "titulo_1883": null,
+   "cabecalho_1893": null,
+   "cabecalho_pt": [
+    "QUARTA-FEIRA DE CINZAS",
+    "Sobre a Penitência"
+   ],
+   "epigrafe": "At 3,19",
+   "classe": "A",
+   "celebracao_de_hoje": "cinzas"
+  },
+  {
+   "codigo": "v15",
+   "tomo": 1,
+   "inedito": false,
+   "titulo_1883": [
+    "PREMIER DIMANCHE DE CARÊME",
+    "Sur les Tentations"
+   ],
+   "cabecalho_1893": [
+    "1er DIMANCHE DE CARÊME",
+    "(PREMIER SERMON)",
+    "Sur les tentations"
+   ],
+   "cabecalho_pt": [
+    "PRIMEIRO DOMINGO DA QUARESMA",
+    "Sobre as Tentações"
+   ],
+   "epigrafe": "Mt 4,1",
+   "classe": "B",
+   "dia_antigo": "QUA1",
+   "celebracao_de_hoje": "QUA-1-domingo"
+  },
+  {
+   "codigo": "v16",
+   "tomo": 1,
+   "inedito": false,
+   "titulo_1883": [
+    "PREMIER DIMANCHE DE CARÊME",
+    "Sur les Indulgences"
+   ],
+   "cabecalho_1893": [
+    "1er  DIMANCHE DE CARÊME",
+    "(DEUXIÈME SERMON)",
+    "Sur les Indulgences."
+   ],
+   "cabecalho_pt": [
+    "PRIMEIRO DOMINGO DA QUARESMA",
+    "Sobre as Indulgências"
+   ],
+   "epigrafe": "Lc 11,24",
+   "classe": "B",
+   "dia_antigo": "QUA1",
+   "celebracao_de_hoje": "QUA-1-domingo"
+  },
+  {
+   "codigo": "v17",
+   "tomo": 1,
+   "inedito": true,
+   "titulo_1883": null,
+   "cabecalho_1893": null,
+   "cabecalho_pt": [
+    "SEGUNDO DOMINGO DA QUARESMA",
+    "Sobre a esmola"
+   ],
+   "epigrafe": "Lc 11,41",
+   "classe": "B",
+   "dia_antigo": "QUA2",
+   "celebracao_de_hoje": "QUA-2-domingo"
+  },
+  {
+   "codigo": "v18",
+   "tomo": 1,
+   "inedito": false,
+   "titulo_1883": [
+    "QUATRIÈME DIMANCHE DE CARÊME",
+    "Sur la mort du pécheur",
+    "(Inachevé)"
+   ],
+   "cabecalho_1893": [
+    "4ème DIMANCHE DE CARÊME",
+    "Sur la mort du pécheur",
+    "(INACHEVÉ)"
+   ],
+   "cabecalho_pt": [
+    "QUARTO DOMINGO DA QUARESMA",
+    "Sobre a morte do pecador",
+    "(Inacabado)"
+   ],
+   "epigrafe": "Jo 8,21",
+   "classe": "B",
+   "dia_antigo": "QUA4",
+   "celebracao_de_hoje": "QUA-4-domingo"
+  },
+  {
+   "codigo": "v19",
+   "tomo": 1,
+   "inedito": false,
+   "titulo_1883": [
+    "QUATRIÈME DIMANCHE DE CARÊME",
+    "Délai de la Conversion"
+   ],
+   "cabecalho_1893": [
+    "4ème DIMANCHE DE CARÊME",
+    "Délai de la Conversion"
+   ],
+   "cabecalho_pt": [
+    "QUARTO DOMINGO DA QUARESMA",
+    "Adiamento da Conversão"
+   ],
+   "epigrafe": "Jo 8,21",
+   "classe": "B",
+   "dia_antigo": "QUA4",
+   "celebracao_de_hoje": "QUA-4-domingo"
+  },
+  {
+   "codigo": "v20",
+   "tomo": 1,
+   "inedito": false,
+   "titulo_1883": [
+    "DIMANCHE DE LA PASSION",
+    "Sur la Contrition"
+   ],
+   "cabecalho_1893": null,
+   "cabecalho_pt": [
+    "DOMINGO DA PAIXÃO",
+    "Sobre a Contrição"
+   ],
+   "epigrafe": null,
+   "classe": "B2",
+   "dia_antigo": "PAS1",
+   "celebracao_de_hoje": "QUA-5-domingo"
+  },
+  {
+   "codigo": "v21",
+   "tomo": 1,
+   "inedito": false,
+   "titulo_1883": [
+    "JEUDI SAINT"
+   ],
+   "cabecalho_1893": null,
+   "cabecalho_pt": [
+    "QUINTA-FEIRA SANTA"
+   ],
+   "epigrafe": "Jo 6,56",
+   "classe": "A",
+   "celebracao_de_hoje": "ceiadosenhor"
+  },
+  {
+   "codigo": "v22",
+   "tomo": 1,
+   "inedito": false,
+   "titulo_1883": [
+    "VENDREDI SAINT",
+    "Le péché renouvelle la passion de Jésus-Christ"
+   ],
+   "cabecalho_1893": null,
+   "cabecalho_pt": [
+    "SEXTA-FEIRA SANTA",
+    "O pecado renova a paixão de Jesus Cristo"
+   ],
+   "epigrafe": "Hb 4,6",
+   "classe": "A",
+   "celebracao_de_hoje": "paixaodosenhor"
+  },
+  {
+   "codigo": "v23",
+   "tomo": 2,
+   "inedito": false,
+   "titulo_1883": [
+    "DIMANCHE DE QUASIMODO",
+    "Sur la Confession pascale"
+   ],
+   "cabecalho_1893": [
+    "Dimanche de Quasimodo",
+    "Sur la Confession pascale."
+   ],
+   "cabecalho_pt": [
+    "DOMINGO DE QUASÍMODO",
+    "Sobre a Confissão pascal"
+   ],
+   "epigrafe": "Jo 6,4",
+   "classe": "B2",
+   "dia_antigo": "ALBIS",
+   "celebracao_de_hoje": "divinamisericordia"
+  },
+  {
+   "codigo": "v24",
+   "tomo": 2,
+   "inedito": false,
+   "titulo_1883": [
+    "DEUXIÈME DIMANCHE APRÈS PÂQUES",
+    "Sur la Persévérance"
+   ],
+   "cabecalho_1893": [
+    "2ème Dimanche après Pâques",
+    "Sur la Persévérance"
+   ],
+   "cabecalho_pt": [
+    "SEGUNDO DOMINGO DEPOIS DA PÁSCOA",
+    "Sobre a Perseverança"
+   ],
+   "epigrafe": "Mt 10,22",
+   "classe": "B2",
+   "dia_antigo": "PP2",
+   "celebracao_de_hoje": "PAS-3-domingo"
+  },
+  {
+   "codigo": "v25",
+   "tomo": 2,
+   "inedito": false,
+   "titulo_1883": [
+    "TROISIÈME DIMANCHE APRÈS PÂQUES",
+    "Sur les Afflictions"
+   ],
+   "cabecalho_1893": [
+    "3ème dimanche après Pâques",
+    "Sur les Afflictions"
+   ],
+   "cabecalho_pt": [
+    "TERCEIRO DOMINGO DEPOIS DA PÁSCOA",
+    "Sobre as Aflições"
+   ],
+   "epigrafe": "Jo 16,20",
+   "classe": "B2",
+   "dia_antigo": "PP3",
+   "celebracao_de_hoje": "PAS-4-domingo"
+  },
+  {
+   "codigo": "v26",
+   "tomo": 2,
+   "inedito": false,
+   "titulo_1883": [
+    "CINQUIÈME DIMANCHE APRÈS PÂQUES",
+    "Sur la Prière"
+   ],
+   "cabecalho_1893": [
+    "5ème dimanche après Pâques",
+    "Sur la Prière"
+   ],
+   "cabecalho_pt": [
+    "QUINTO DOMINGO DEPOIS DA PÁSCOA",
+    "Sobre a Oração"
+   ],
+   "epigrafe": "Jo 16,23",
+   "classe": "B2",
+   "dia_antigo": "PP5",
+   "celebracao_de_hoje": "PAS-6-domingo"
+  },
+  {
+   "codigo": "v27",
+   "tomo": 2,
+   "inedito": false,
+   "titulo_1883": [
+    "SUR LES ROGATIONS, LES PROCESSIONS,",
+    "L’Abstinence et les Quatre-Temps"
+   ],
+   "cabecalho_1893": [
+    "Sur les Rogations et",
+    "les Processions",
+    "L’Abstinence et les Quatre-Temps"
+   ],
+   "cabecalho_pt": [
+    "SOBRE AS ROGAÇÕES, AS PROCISSÕES,",
+    "A Abstinência e as Quatro Têmporas"
+   ],
+   "epigrafe": "2Rs 6,2",
+   "classe": "D",
+   "decisao": "P8"
+  },
+  {
+   "codigo": "v28",
+   "tomo": 2,
+   "inedito": false,
+   "titulo_1883": [
+    "POUR LE JOUR DE L’ASCENSION"
+   ],
+   "cabecalho_1893": [
+    "Pour le jour de l’Ascension"
+   ],
+   "cabecalho_pt": [
+    "PARA O DIA DA ASCENSÃO"
+   ],
+   "epigrafe": "Mt 5,12",
+   "classe": "A",
+   "celebracao_de_hoje": "ascensaodosenhor"
+  },
+  {
+   "codigo": "v29",
+   "tomo": 2,
+   "inedito": false,
+   "titulo_1883": [
+    "FÊTE-DIEU"
+   ],
+   "cabecalho_1893": [
+    "Pour le jour de",
+    "la Fête-Dieu."
+   ],
+   "cabecalho_pt": [
+    "CORPUS CHRISTI"
+   ],
+   "epigrafe": "Sl 118,19",
+   "classe": "A",
+   "celebracao_de_hoje": "corpuschristi"
+  },
+  {
+   "codigo": "v30",
+   "tomo": 2,
+   "inedito": false,
+   "titulo_1883": [
+    "DEUXIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la sainte Messe"
+   ],
+   "cabecalho_1893": [
+    "2ème dimanche après la Pentecôte",
+    "Sur la sainte Messe"
+   ],
+   "cabecalho_pt": [
+    "SEGUNDO DOMINGO DEPOIS DE PENTECOSTES",
+    "Sobre a santa Missa"
+   ],
+   "epigrafe": "Ml 1,11",
+   "classe": "C",
+   "dia_antigo": "PENT2"
+  },
+  {
+   "codigo": "v31",
+   "tomo": 2,
+   "inedito": false,
+   "titulo_1883": [
+    "TROISIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la miséricorde de Dieu"
+   ],
+   "cabecalho_1893": [
+    "3ème dimanche après la Pentecôte",
+    "(PREMIER SERMON)",
+    "Sur la miséricorde de Dieu"
+   ],
+   "cabecalho_pt": [
+    "TERCEIRO DOMINGO DEPOIS DE PENTECOSTES",
+    "Sobre a misericórdia de Deus"
+   ],
+   "epigrafe": "Lc 15,1",
+   "classe": "C",
+   "dia_antigo": "PENT3"
+  },
+  {
+   "codigo": "v32",
+   "tomo": 2,
+   "inedito": false,
+   "titulo_1883": [
+    "TROISIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la miséricorde de Dieu envers le Pécheur"
+   ],
+   "cabecalho_1893": [
+    "3ème dimanche après la Pentecôte",
+    "(DEUXIÈME SERMON)",
+    "Sur la miséricorde de Dieu envers le Pécheur."
+   ],
+   "cabecalho_pt": [
+    "TERCEIRO DOMINGO DEPOIS DE PENTECOSTES",
+    "Sobre a misericórdia de Deus para com o Pecador"
+   ],
+   "epigrafe": "Lc 15,1",
+   "classe": "C",
+   "dia_antigo": "PENT3"
+  },
+  {
+   "codigo": "v33",
+   "tomo": 2,
+   "inedito": false,
+   "titulo_1883": [
+    "QUATRIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Espérance"
+   ],
+   "cabecalho_1893": [
+    "4ème dimanche après la Pentecôte",
+    "Sur l’Espérance"
+   ],
+   "cabecalho_pt": [
+    "QUARTO DOMINGO DEPOIS DE PENTECOSTES",
+    "Sobre a Esperança"
+   ],
+   "epigrafe": "Mt 22,37",
+   "classe": "C",
+   "dia_antigo": "PENT4"
+  },
+  {
+   "codigo": "v34",
+   "tomo": 2,
+   "inedito": false,
+   "titulo_1883": [
+    "CINQUIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le deuxième Commandement de Dieu"
+   ],
+   "cabecalho_1893": [
+    "5ème dimanche après la Pentecôte.",
+    "Sur le deuxième Commandement de Dieu"
+   ],
+   "cabecalho_pt": [
+    "QUINTO DOMINGO DEPOIS DE PENTECOSTES",
+    "Sobre o segundo Mandamento de Deus"
+   ],
+   "epigrafe": null,
+   "classe": "C",
+   "dia_antigo": "PENT5"
+  },
+  {
+   "codigo": "v35",
+   "tomo": 2,
+   "inedito": false,
+   "titulo_1883": [
+    "SIXIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la Communion"
+   ],
+   "cabecalho_1893": [
+    "6ème dimanche après la Pentecôte",
+    "Sur la Communion"
+   ],
+   "cabecalho_pt": [
+    "SEXTO DOMINGO DEPOIS DE PENTECOSTES",
+    "Sobre a Comunhão"
+   ],
+   "epigrafe": "Jo 6,52",
+   "classe": "C",
+   "dia_antigo": "PENT6"
+  },
+  {
+   "codigo": "v36",
+   "tomo": 2,
+   "inedito": false,
+   "titulo_1883": [
+    "SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la fausse et vraie Vertu"
+   ],
+   "cabecalho_1893": [
+    "7ème dimanche après la Pentecôte",
+    "Sur la fausse et vraie Vertu"
+   ],
+   "cabecalho_pt": [
+    "SÉTIMO DOMINGO DEPOIS DE PENTECOSTES",
+    "Sobre a falsa e a verdadeira Virtude"
+   ],
+   "epigrafe": "Mt 7,16",
+   "classe": "C",
+   "dia_antigo": "PENT7"
+  },
+  {
+   "codigo": "v37",
+   "tomo": 2,
+   "inedito": false,
+   "titulo_1883": [
+    "SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le Mensonge"
+   ],
+   "cabecalho_1893": [
+    "7ème dimanche après la Pentecôte",
+    "Sur le Mensonge"
+   ],
+   "cabecalho_pt": [
+    "SÉTIMO DOMINGO DEPOIS DE PENTECOSTES",
+    "Sobre a Mentira"
+   ],
+   "epigrafe": "Mt 7,15",
+   "classe": "C",
+   "dia_antigo": "PENT7"
+  },
+  {
+   "codigo": "v38",
+   "tomo": 2,
+   "inedito": false,
+   "titulo_1883": [
+    "SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la nécessité de faire de bonnes œuvres"
+   ],
+   "cabecalho_1893": [
+    "7ème dimanche après la Pentecôte",
+    "(TROISIÈME SERMON)",
+    "Nécessité de faire de bonnes œuvres"
+   ],
+   "cabecalho_pt": [
+    "SÉTIMO DOMINGO DEPOIS DE PENTECOSTES",
+    "Sobre a necessidade de fazer boas obras"
+   ],
+   "epigrafe": "Mt 7,19",
+   "classe": "C",
+   "dia_antigo": "PENT7"
+  },
+  {
+   "codigo": "v39",
+   "tomo": 2,
+   "inedito": false,
+   "titulo_1883": [
+    "HUITIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le jugement particulier"
+   ],
+   "cabecalho_1893": [
+    "8ème dimanche après la Pentecôte",
+    "Sur le jugement particulier"
+   ],
+   "cabecalho_pt": [
+    "OITAVO DOMINGO DEPOIS DE PENTECOSTES",
+    "Sobre o juízo particular"
+   ],
+   "epigrafe": "Lc 16,2",
+   "classe": "C",
+   "dia_antigo": "PENT8"
+  },
+  {
+   "codigo": "v40",
+   "tomo": 2,
+   "inedito": false,
+   "titulo_1883": [
+    "NEUVIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur les larmes de Jésus-Christ"
+   ],
+   "cabecalho_1893": [
+    "9ème dimanche après la Pentecôte",
+    "Sur les larmes de Jésus-Christ"
+   ],
+   "cabecalho_pt": [
+    "NONO DOMINGO DEPOIS DE PENTECOSTES",
+    "Sobre as lágrimas de Jesus Cristo"
+   ],
+   "epigrafe": "Lc 19,41",
+   "classe": "C",
+   "dia_antigo": "PENT9"
+  },
+  {
+   "codigo": "v41",
+   "tomo": 2,
+   "inedito": false,
+   "titulo_1883": [
+    "DIXIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Orgueil"
+   ],
+   "cabecalho_1893": [
+    "10ème dimanche après la Pentecôte",
+    "Sur l’orgueil"
+   ],
+   "cabecalho_pt": [
+    "DÉCIMO DOMINGO DEPOIS DE PENTECOSTES",
+    "Sobre o Orgulho"
+   ],
+   "epigrafe": "Lc 18,11",
+   "classe": "C",
+   "dia_antigo": "PENT10"
+  },
+  {
+   "codigo": "v42",
+   "tomo": 2,
+   "inedito": false,
+   "titulo_1883": [
+    "ONZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le Jugement téméraire"
+   ],
+   "cabecalho_1893": [
+    "11ème dimanche après la Pentecôte",
+    "Sur le jugement téméraire"
+   ],
+   "cabecalho_pt": [
+    "DÉCIMO PRIMEIRO DOMINGO DEPOIS DE PENTECOSTES",
+    "Sobre o Juízo temerário"
+   ],
+   "epigrafe": "Lc 18,11",
+   "classe": "C",
+   "dia_antigo": "PENT11"
+  },
+  {
+   "codigo": "v43",
+   "tomo": 2,
+   "inedito": false,
+   "titulo_1883": [
+    "ONZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la Médisance"
+   ],
+   "cabecalho_1893": [
+    "11ème dimanche après la Pentecôte",
+    "Sur la Médisance"
+   ],
+   "cabecalho_pt": [
+    "DÉCIMO PRIMEIRO DOMINGO DEPOIS DE PENTECOSTES",
+    "Sobre a Maledicência"
+   ],
+   "epigrafe": "Mc 7,35",
+   "classe": "C",
+   "dia_antigo": "PENT11"
+  },
+  {
+   "codigo": "v44",
+   "tomo": 2,
+   "inedito": false,
+   "titulo_1883": [
+    "ONZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur les péchés cachés en confession"
+   ],
+   "cabecalho_1893": [
+    "11ème dimanche après la Pentecôte",
+    "Sur les péchés cachés en confession"
+   ],
+   "cabecalho_pt": [
+    "DÉCIMO PRIMEIRO DOMINGO DEPOIS DE PENTECOSTES",
+    "Sobre os pecados escondidos na confissão"
+   ],
+   "epigrafe": "Mc 7,32",
+   "classe": "C",
+   "dia_antigo": "PENT11"
+  },
+  {
+   "codigo": "v45",
+   "tomo": 3,
+   "inedito": false,
+   "titulo_1883": [
+    "DOUZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le premier Commandement de Dieu"
+   ],
+   "cabecalho_1893": [
+    "12ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le premier Commandement de Dieu",
+    "(PREMIER SERMON)"
+   ],
+   "cabecalho_pt": [
+    "DÉCIMO SEGUNDO DOMINGO DEPOIS DE PENTECOSTES",
+    "Sobre o primeiro Mandamento de Deus"
+   ],
+   "epigrafe": "Dt 6,5",
+   "classe": "C",
+   "dia_antigo": "PENT12"
+  },
+  {
+   "codigo": "v46",
+   "tomo": 3,
+   "inedito": false,
+   "titulo_1883": [
+    "DOUZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le premier Commandement de Dieu",
+    "(Deuxième Sermon)"
+   ],
+   "cabecalho_1893": [
+    "12ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le premier Commandement de Dieu",
+    "(DEUXIÈME SERMON)"
+   ],
+   "cabecalho_pt": [
+    "DÉCIMO SEGUNDO DOMINGO DEPOIS DE PENTECOSTES",
+    "Sobre o primeiro Mandamento de Deus",
+    "(Segundo Sermão)"
+   ],
+   "epigrafe": "Lc 10,27",
+   "classe": "C",
+   "dia_antigo": "PENT12"
+  },
+  {
+   "codigo": "v47",
+   "tomo": 3,
+   "inedito": false,
+   "titulo_1883": [
+    "DOUZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "(Troisième Sermon)",
+    "Sur l’amour du prochain"
+   ],
+   "cabecalho_1893": [
+    "12ème DIMANCHE APRÈS LA PENTECÔTE",
+    "(TROISIÈME SERMON)",
+    "Sur l’amour du prochain."
+   ],
+   "cabecalho_pt": [
+    "DÉCIMO SEGUNDO DOMINGO DEPOIS DE PENTECOSTES",
+    "(Terceiro Sermão)",
+    "Sobre o amor do próximo"
+   ],
+   "epigrafe": "Lc 10,37",
+   "classe": "C",
+   "dia_antigo": "PENT12"
+  },
+  {
+   "codigo": "v48",
+   "tomo": 3,
+   "inedito": false,
+   "titulo_1883": [
+    "TREIZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Absolution"
+   ],
+   "cabecalho_1893": [
+    "13ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Absolution"
+   ],
+   "cabecalho_pt": [
+    "DÉCIMO TERCEIRO DOMINGO DEPOIS DE PENTECOSTES",
+    "Sobre a Absolvição"
+   ],
+   "epigrafe": "Jo 20,23",
+   "classe": "C",
+   "dia_antigo": "PENT13"
+  },
+  {
+   "codigo": "v49",
+   "tomo": 3,
+   "inedito": false,
+   "titulo_1883": [
+    "QUATORZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le service de Dieu"
+   ],
+   "cabecalho_1893": [
+    "13ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le service de Dieu."
+   ],
+   "cabecalho_pt": [
+    "DÉCIMO QUARTO DOMINGO DEPOIS DE PENTECOSTES",
+    "Sobre o serviço de Deus"
+   ],
+   "epigrafe": "Mt 6,33",
+   "classe": "C",
+   "dia_antigo": "PENT14"
+  },
+  {
+   "codigo": "v50",
+   "tomo": 3,
+   "inedito": false,
+   "titulo_1883": [
+    "QUATORZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le Monde"
+   ],
+   "cabecalho_1893": [
+    "14ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur le Monde"
+   ],
+   "cabecalho_pt": [
+    "DÉCIMO QUARTO DOMINGO DEPOIS DE PENTECOSTES",
+    "Sobre o Mundo"
+   ],
+   "epigrafe": "Mt 6,24",
+   "classe": "C",
+   "dia_antigo": "PENT14"
+  },
+  {
+   "codigo": "v51",
+   "tomo": 3,
+   "inedito": false,
+   "titulo_1883": [
+    "QUINZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la pensée de la mort"
+   ],
+   "cabecalho_1893": [
+    "15ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la pensée de la mort"
+   ],
+   "cabecalho_pt": [
+    "DÉCIMO QUINTO DOMINGO DEPOIS DE PENTECOSTES",
+    "Sobre o pensamento da morte"
+   ],
+   "epigrafe": "Lc 7,12",
+   "classe": "C",
+   "dia_antigo": "PENT15"
+  },
+  {
+   "codigo": "v52",
+   "tomo": 3,
+   "inedito": false,
+   "titulo_1883": [
+    "SEIZIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Humilité"
+   ],
+   "cabecalho_1893": [
+    "16ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Humilité"
+   ],
+   "cabecalho_pt": [
+    "DÉCIMO SEXTO DOMINGO DEPOIS DE PENTECOSTES",
+    "Sobre a Humildade"
+   ],
+   "epigrafe": "Lc 18,14",
+   "classe": "C",
+   "dia_antigo": "PENT16"
+  },
+  {
+   "codigo": "v53",
+   "tomo": 3,
+   "inedito": false,
+   "titulo_1883": [
+    "DIX-SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’amour de Dieu"
+   ],
+   "cabecalho_1893": [
+    "17ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’amour de Dieu"
+   ],
+   "cabecalho_pt": [
+    "DÉCIMO SÉTIMO DOMINGO DEPOIS DE PENTECOSTES",
+    "Sobre o amor de Deus"
+   ],
+   "epigrafe": "Lc 10,27",
+   "classe": "C",
+   "dia_antigo": "PENT17"
+  },
+  {
+   "codigo": "v54",
+   "tomo": 3,
+   "inedito": false,
+   "titulo_1883": [
+    "DIX-SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la Charité",
+    "(Fragments)"
+   ],
+   "cabecalho_1893": [
+    "17ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la Charité",
+    "(FRAGMENTS)"
+   ],
+   "cabecalho_pt": [
+    "DÉCIMO SÉTIMO DOMINGO DEPOIS DE PENTECOSTES",
+    "Sobre a Caridade",
+    "(Fragmentos)"
+   ],
+   "epigrafe": "Mt 22,37",
+   "classe": "C",
+   "dia_antigo": "PENT17"
+  },
+  {
+   "codigo": "v55",
+   "tomo": 3,
+   "inedito": false,
+   "titulo_1883": [
+    "DIX-SEPTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la pureté"
+   ],
+   "cabecalho_1893": [
+    "17ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la pureté"
+   ],
+   "cabecalho_pt": [
+    "DÉCIMO SÉTIMO DOMINGO DEPOIS DE PENTECOSTES",
+    "Sobre a pureza"
+   ],
+   "epigrafe": "Mt 5,8",
+   "classe": "C",
+   "dia_antigo": "PENT17"
+  },
+  {
+   "codigo": "v56",
+   "tomo": 3,
+   "inedito": false,
+   "titulo_1883": [
+    "DIX-HUITIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la Tiédeur"
+   ],
+   "cabecalho_1893": [
+    "18ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la Tiédeur"
+   ],
+   "cabecalho_pt": [
+    "DÉCIMO OITAVO DOMINGO DEPOIS DE PENTECOSTES",
+    "Sobre a Tibieza"
+   ],
+   "epigrafe": "Ap 3,16",
+   "classe": "C",
+   "dia_antigo": "PENT18"
+  },
+  {
+   "codigo": "v57",
+   "tomo": 3,
+   "inedito": false,
+   "titulo_1883": [
+    "DIX-HUITIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Envie"
+   ],
+   "cabecalho_1893": [
+    "18ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Envie"
+   ],
+   "cabecalho_pt": [
+    "DÉCIMO OITAVO DOMINGO DEPOIS DE PENTECOSTES",
+    "Sobre a Inveja"
+   ],
+   "epigrafe": "Mt 9,4",
+   "classe": "C",
+   "dia_antigo": "PENT18"
+  },
+  {
+   "codigo": "v58",
+   "tomo": 3,
+   "inedito": false,
+   "titulo_1883": [
+    "DIX-NEUVIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Impureté"
+   ],
+   "cabecalho_1893": [
+    "19ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Impureté"
+   ],
+   "cabecalho_pt": [
+    "DÉCIMO NONO DOMINGO DEPOIS DE PENTECOSTES",
+    "Sobre a Impureza"
+   ],
+   "epigrafe": "Mt 22,13",
+   "classe": "C",
+   "dia_antigo": "PENT19"
+  },
+  {
+   "codigo": "v59",
+   "tomo": 3,
+   "inedito": false,
+   "titulo_1883": [
+    "VINGTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Devoir des parents envers les enfants"
+   ],
+   "cabecalho_1893": [
+    "20ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Devoirs des parents envers les enfants"
+   ],
+   "cabecalho_pt": [
+    "VIGÉSIMO DOMINGO DEPOIS DE PENTECOSTES",
+    "Dever dos pais para com os filhos"
+   ],
+   "epigrafe": "Jo 4,53",
+   "classe": "C",
+   "dia_antigo": "PENT20"
+  },
+  {
+   "codigo": "v60",
+   "tomo": 3,
+   "inedito": false,
+   "titulo_1883": [
+    "VINGTIÈME DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Ivrognerie"
+   ],
+   "cabecalho_1893": [
+    "20ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur l’Ivrognerie"
+   ],
+   "cabecalho_pt": [
+    "VIGÉSIMO DOMINGO DEPOIS DE PENTECOSTES",
+    "Sobre a Embriaguez"
+   ],
+   "epigrafe": "Ef 5,18",
+   "classe": "C",
+   "dia_antigo": "PENT20"
+  },
+  {
+   "codigo": "v61",
+   "tomo": 3,
+   "inedito": false,
+   "titulo_1883": [
+    "XXIe DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la Colère"
+   ],
+   "cabecalho_1893": [
+    "21ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la colère"
+   ],
+   "cabecalho_pt": [
+    "VIGÉSIMO PRIMEIRO DOMINGO DEPOIS DE PENTECOSTES",
+    "Sobre a Cólera"
+   ],
+   "epigrafe": "Mt 18,28",
+   "classe": "C",
+   "dia_antigo": "PENT21"
+  },
+  {
+   "codigo": "v62",
+   "tomo": 3,
+   "inedito": false,
+   "titulo_1883": [
+    "XXIIe DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la Restitution"
+   ],
+   "cabecalho_1893": [
+    "22ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la restitution"
+   ],
+   "cabecalho_pt": [
+    "VIGÉSIMO SEGUNDO DOMINGO DEPOIS DE PENTECOSTES",
+    "Sobre a Restituição"
+   ],
+   "epigrafe": "Mt 22,21",
+   "classe": "C",
+   "dia_antigo": "PENT22"
+  },
+  {
+   "codigo": "v63",
+   "tomo": 3,
+   "inedito": false,
+   "titulo_1883": [
+    "XXIIIe DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la mort du juste"
+   ],
+   "cabecalho_1893": [
+    "23ème DIMANCHE APRÈS LA PENTECÔTE",
+    "Sur la mort du juste"
+   ],
+   "cabecalho_pt": [
+    "VIGÉSIMO TERCEIRO DOMINGO DEPOIS DE PENTECOSTES",
+    "Sobre a morte do justo"
+   ],
+   "epigrafe": "Sl 115,15",
+   "classe": "C",
+   "dia_antigo": "PENT23"
+  },
+  {
+   "codigo": "v64",
+   "tomo": 4,
+   "inedito": false,
+   "titulo_1883": [
+    "3 MAI",
+    "INVENTION DE LA SAINTE CROIX",
+    "Sur la Croix"
+   ],
+   "cabecalho_1893": [
+    "3 MAI",
+    "INVENTION DE LA SAINTE CROIX",
+    "SUR LA CROIX",
+    "COMPLACUIT RECONCILIARE OMNIA IN IPSUM, PACIFICANS PER",
+    "SANGUINEM CRUCIS EJUS, SIVE QUÆ IN TERRIS , SIVE QUÆ IN CÆLIS",
+    "SUNT.",
+    "IL A PLU À DIEU DE RÉCONCILIER TOUT PAR JÉSUS-CHRIST ET EN",
+    "LUI, PACIFIANT PAR LE SANG DE SA CROIX CE QUI EST, SOIT SUR",
+    "LA TERRE, SOIT DANS LES CIEUX.",
+    "(S. PAUL AUX COLOSS., I, 20.)"
+   ],
+   "cabecalho_pt": [
+    "3 DE MAIO",
+    "INVENÇÃO DA SANTA CRUZ",
+    "Sobre a Cruz"
+   ],
+   "epigrafe": "Cl 1,20",
+   "classe": "D",
+   "decisao": "P4"
+  },
+  {
+   "codigo": "v65",
+   "tomo": 4,
+   "inedito": false,
+   "titulo_1883": [
+    "24 JUIN",
+    "FÊTE DE SAINT JEAN-BAPTISTE"
+   ],
+   "cabecalho_1893": [
+    "24 JUIN",
+    "FÊTE DE SAINT JEAN-BAPTISTE",
+    "MIRABILIS DEUS IN SANCTIS SUIS.",
+    "DIEU EST ADMIRABLE DANS SES SAINTS.",
+    "(PS. LXVII, 36.)"
+   ],
+   "cabecalho_pt": [
+    "24 DE JUNHO",
+    "FESTA DE SÃO JOÃO BATISTA"
+   ],
+   "epigrafe": "Sl 67,36",
+   "classe": "A",
+   "celebracao_de_hoje": "saojoao"
+  },
+  {
+   "codigo": "v66",
+   "tomo": 4,
+   "inedito": false,
+   "titulo_1883": [
+    "1er AOUT",
+    "SUR LE MARTYRE DES MACHABÉES"
+   ],
+   "cabecalho_1893": [
+    "1er  AOUT",
+    "SUR LE MARTYRE DES MACHABÉES",
+    "PARATI SUMUS MORI, MAGIS QUAM PATRIAS DEI LEGES",
+    "PRÆVARICARI.",
+    "NOUS SOMMES PRÊTS À MOURIR PLUTÔT QUE DE VIOLER LA LOI",
+    "DE DIEU ET DE NOTRE PAYS.",
+    "(II L. DES MACHABÉES, vii, 2 )"
+   ],
+   "cabecalho_pt": [
+    "1º DE AGOSTO",
+    "SOBRE O MARTÍRIO DOS MACABEUS"
+   ],
+   "epigrafe": "2Mc 7,2",
+   "classe": "D",
+   "decisao": "P5"
+  },
+  {
+   "codigo": "v67",
+   "tomo": 4,
+   "inedito": false,
+   "titulo_1883": [
+    "15 AOUT",
+    "FÊTE DE L’ASSOMPTION DE LA SAINTE VIERGE",
+    "Sur les grandeurs de Marie"
+   ],
+   "cabecalho_1893": [
+    "15 AOUT",
+    "FÊTE DE L’ASSOMPTION DE LA STE VIERGE",
+    "Sur les grandeurs de Marie.",
+    "QUIA RESPEXIT HUMILITATEM ANCILLÆ SUÆ.",
+    "PARCE QUE LE SEIGNEUR A REGARDÉ LA BASSESSE DE SA",
+    "SERVANTE.",
+    "(S. LUC, I, 48.)"
+   ],
+   "cabecalho_pt": [
+    "15 DE AGOSTO",
+    "FESTA DA ASSUNÇÃO DA SANTA VIRGEM",
+    "Sobre as grandezas de Maria"
+   ],
+   "epigrafe": "Lc 1,48",
+   "classe": "A",
+   "celebracao_de_hoje": "assuncao"
+  },
+  {
+   "codigo": "v68",
+   "tomo": 4,
+   "inedito": false,
+   "titulo_1883": [
+    "8 SEPTEMBRE",
+    "FÊTE DE LA NATIVITÉ DE LA SAINTE VIERGE"
+   ],
+   "cabecalho_1893": [
+    "8 SEPTEMBRE",
+    "FÊTE DE LA NATIVITÉ DE LA STE VIERGE",
+    "DE QUA NATUS EST JESUS.",
+    "C’EST DE MARIE QU’IL NOUS EST NÉ UN SAUVEUR.",
+    "(S. MATTH., I, !6.)"
+   ],
+   "cabecalho_pt": [
+    "8 DE SETEMBRO",
+    "FESTA DA NATIVIDADE DA SANTA VIRGEM"
+   ],
+   "epigrafe": "Mt 1,16",
+   "classe": "A",
+   "celebracao_de_hoje": "natividade"
+  },
+  {
+   "codigo": "v69",
+   "tomo": 4,
+   "inedito": false,
+   "titulo_1883": [
+    "PREMIER DIMANCHE D’OCTOBRE",
+    "FÊTE DU SAINT ROSAIRE"
+   ],
+   "cabecalho_1893": [
+    "PREMIER DIMANCHE D’OCTOBRE",
+    "FÊTE DU SAINT ROSAIRE",
+    "DICIT DISCIPULO : ECCE MATER TUA.",
+    "JÉSUS DIT AU DISCIPLE QU’IL AIMAIT : MON FILS, VOILÀ VOTRE",
+    "MÈRE.",
+    "(S. JEAN, XIX, 27.)"
+   ],
+   "cabecalho_pt": [
+    "PRIMEIRO DOMINGO DE OUTUBRO",
+    "FESTA DO SANTO ROSÁRIO"
+   ],
+   "epigrafe": "Jo 19,27",
+   "classe": "D",
+   "decisao": "P6"
+  },
+  {
+   "codigo": "v70",
+   "tomo": 4,
+   "inedito": false,
+   "titulo_1883": [
+    "2 OCTOBRE",
+    "FÊTE DES SAINTS ANGES GARDIENS"
+   ],
+   "cabecalho_1893": [
+    "2 OCTOBRE",
+    "FÊTE DES SAINTS ANGES GARDIENS",
+    "ANGELI EORUM IN COELIS SEMPER VIDENT FACIEM PATRIS MEIS",
+    "QUI IN COELIS EST.",
+    "LES ANGES DE CES PETITS ENFANTS VOIENT SANS CESSE LA FACE",
+    "DE MON PÈRE CÉLESTE.",
+    "(S. MATTH., XVIII, 10. )"
+   ],
+   "cabecalho_pt": [
+    "2 DE OUTUBRO",
+    "FESTA DOS SANTOS ANJOS DA GUARDA"
+   ],
+   "epigrafe": "Mt 18,10",
+   "classe": "A",
+   "celebracao_de_hoje": "anjos"
+  },
+  {
+   "codigo": "v71",
+   "tomo": 4,
+   "inedito": false,
+   "titulo_1883": [
+    "1er NOVEMBRE",
+    "FÊTE DE TOUS LES SAINTS",
+    "Sur la Sainteté"
+   ],
+   "cabecalho_1893": [
+    "1er  NOVEMBRE",
+    "FÊTE DE TOUS LES SAINTS",
+    "(PREMIER SERMON)",
+    "Sur la Sainteté",
+    "SANCTI ESTOTE, QUIA EGO SANCTUS SUM.",
+    "SOYEZ SAINTS, PARCE QUE JE SUIS SAINT.",
+    "(LÉVIT., XIXX, 2.)"
+   ],
+   "cabecalho_pt": [
+    "1º DE NOVEMBRO",
+    "FESTA DE TODOS OS SANTOS",
+    "Sobre a Santidade"
+   ],
+   "epigrafe": "Lv 19,2",
+   "classe": "A",
+   "celebracao_de_hoje": "todosossantos"
+  },
+  {
+   "codigo": "v72",
+   "tomo": 4,
+   "inedito": false,
+   "titulo_1883": [
+    "DEUXIÈME SERMON",
+    "POUR LA",
+    "FÊTE DE TOUS LES SAINTS",
+    "Sur le culte des Saints et des saintes Images"
+   ],
+   "cabecalho_1893": [
+    "DEUXIÈME SERMON",
+    "POUR LA",
+    "FÊTE DE TOUS LES SAINTS",
+    "Sur le culte des Saints et des saintes Images",
+    "MIRABILIS DEUS IN SANCTIS SUIS.",
+    "DIEU EST ADMIRABLE DANS SES SAINTS.",
+    "(PS. LXVII, 36)"
+   ],
+   "cabecalho_pt": [
+    "SEGUNDO SERMÃO",
+    "PARA A",
+    "FESTA DE TODOS OS SANTOS",
+    "Sobre o culto dos Santos e das santas Imagens"
+   ],
+   "epigrafe": "Sl 67,36",
+   "classe": "A",
+   "celebracao_de_hoje": "todosossantos"
+  },
+  {
+   "codigo": "v73",
+   "tomo": 4,
+   "inedito": false,
+   "titulo_1883": [
+    "2 NOVEMBRE",
+    "COMMÉMORATION DES MORTS"
+   ],
+   "cabecalho_1893": [
+    "2 NOVEMBRE",
+    "COMMÉMORATION DES MORTS",
+    "(PREMIER SERMON)",
+    "VENIL NOX, QUANDO NEMO POTEST OPERARI.",
+    "LA NUIT VIENT, PENDANT LAQUELLE PERSONNE NE PEUT PLUS",
+    "TRAVAILLER.",
+    "(S. JEAN, IX, 4.)"
+   ],
+   "cabecalho_pt": [
+    "2 DE NOVEMBRO",
+    "COMEMORAÇÃO DOS MORTOS"
+   ],
+   "epigrafe": "Jo 9,4",
+   "classe": "A",
+   "celebracao_de_hoje": "fieisdefuntos"
+  },
+  {
+   "codigo": "v74",
+   "tomo": 4,
+   "inedito": false,
+   "titulo_1883": [
+    "AUTRE SERMON",
+    "POUR LE JOUR DES MORTS"
+   ],
+   "cabecalho_1893": [
+    "AUTRE SERMON",
+    "POUR LE JOUR DES MORTS",
+    "MISEREMINI MEI MISEREMINI MEI, SALTEM VOS AMICI MEI, QUIA",
+    "MANUS DOMINI TETIGIT ME.",
+    "AYEZ PITIÉ DE MOI, VOUS AU MOINS QUI ÊTES MES AMIS, CAR LA",
+    "MAIN DU SEIGNEUR S’APPESANTIT SUR MOI.",
+    "(JOB., IX, 2L.)"
+   ],
+   "cabecalho_pt": [
+    "OUTRO SERMÃO",
+    "PARA O DIA DOS MORTOS"
+   ],
+   "epigrafe": "Jó 9,21",
+   "classe": "A",
+   "celebracao_de_hoje": "fieisdefuntos"
+  },
+  {
+   "codigo": "v75",
+   "tomo": 4,
+   "inedito": false,
+   "titulo_1883": [
+    "SERMON",
+    "POUR LA FÊTE DU SAINT PATRON"
+   ],
+   "cabecalho_1893": [
+    "SERMON",
+    "POUR LA FÊTE DU SAINT PATRON",
+    "QUÆSIVI DE EIS VIRUM, QUI INTERPONERET SEPEM ET STARET",
+    "OPPOSITUM CONTRA ME PRO TERRA, NE DISSIPAREM EAM.",
+    "J’AI CHERCHÉ PARMI EUX UN HOMME QUI SE PRÉSENTÂT COMME",
+    "UN REMPART ENTRE MOI ET EUX, QUI S’OPPOSÂT À MOI POUR LA",
+    "DÉFENSE DE CETTE TERRE, AFIN QUE JE NE LA DÉTRUISE POINT.",
+    "(ÉZÉCH., xxii, 30.)"
+   ],
+   "cabecalho_pt": [
+    "SERMÃO",
+    "PARA A FESTA DO SANTO PADROEIRO"
+   ],
+   "epigrafe": "Ez 22,30",
+   "classe": "D",
+   "decisao": "P8"
+  },
+  {
+   "codigo": "v76",
+   "tomo": 4,
+   "inedito": false,
+   "titulo_1883": [
+    "SERMON",
+    "POUR",
+    "LA FÊTE DE LA DÉDICACE",
+    "Du respect que l’on doit avoir dans les églises"
+   ],
+   "cabecalho_1893": [
+    "SERMON",
+    "POUR LA FÊTE DE LA DÉDICACE",
+    "Du respect que l’on doit avoir dans les églises",
+    "ET INTRAVIT JESUS IN TEMPLUM DEI, ET EJICIEBAT OMNES",
+    "VENDENTES ET EMENTES IN TEMPLO.",
+    "JÉSUS ENTRA DANS LE TEMPLE, IL EN CHASSA TOUS CEUX QUI",
+    "VENDAIENT ET ACHETAIENT.",
+    "(S. MATTH., XXI, !2.)"
+   ],
+   "cabecalho_pt": [
+    "SERMÃO",
+    "PARA",
+    "A FESTA DA DEDICAÇÃO",
+    "Do respeito que se deve ter nas igrejas"
+   ],
+   "epigrafe": "Mt 21,12",
+   "classe": "D",
+   "decisao": "P7"
+  },
+  {
+   "codigo": "v77",
+   "tomo": 4,
+   "inedito": false,
+   "titulo_1883": [
+    "SUR LA RELIGION"
+   ],
+   "cabecalho_1893": [
+    "SERMON",
+    "SUR LA RELIGION",
+    "DIXIT INSIPIENS IN CORDE SUO : NON EST DEUS.",
+    "L’IMPIE A DIT DANS SON CŒUR : NON, IL N’Y A POINT DE DIEU.",
+    "(PS. xiii, 1.)"
+   ],
+   "cabecalho_pt": [
+    "SOBRE A RELIGIÃO"
+   ],
+   "epigrafe": "Sl 13,1",
+   "classe": "E"
+  },
+  {
+   "codigo": "v78",
+   "tomo": 4,
+   "inedito": false,
+   "titulo_1883": [
+    "SERMON",
+    "SUR LA CONFIRMATION",
+    "Dispositions qu’il faut avoir pour recevoir ce sacrement"
+   ],
+   "cabecalho_1893": [
+    "SERMON",
+    "SUR LA CONFIRMATION",
+    "Dispositions qu’il faut avoir pour recevoir ce",
+    "sacrement.",
+    "DEUS DEDIT PIGNUS SPIRITUS IN CORDIBUS NOSTRIS.",
+    "DIEU NOUS A FAIT PART DE SON ESPRIT DIVIN QUI NOUS SERA LE",
+    "GAGE DE LA VIE ÉTERNELLE.",
+    "(II COR., I, 22. )"
+   ],
+   "cabecalho_pt": [
+    "SERMÃO",
+    "SOBRE A CONFIRMAÇÃO",
+    "Disposições que é preciso ter para receber este sacramento"
+   ],
+   "epigrafe": "2Cor 1,22",
+   "classe": "E"
+  },
+  {
+   "codigo": "v79",
+   "tomo": 4,
+   "inedito": false,
+   "titulo_1883": [
+    "SERMON",
+    "SUR L’EXTRÊME-ONCTION"
+   ],
+   "cabecalho_1893": [
+    "SERMON",
+    "SUR L’EXTRÊME-ONCTION",
+    "DOMINUS OPEM FERAT ILLI SUPER LECTUM DOLORIS EJUS :",
+    "UNVERSUM STRATUNM EJUS VERSASTI, IN INFIRMITATE EJUS.",
+    "LE SEIGNEUR PORTERA SECOURS AU MALADE SUR SON LIT DE",
+    "DOULEUR ; VOUS AVEZ, Ô DIEU, CHANGÉ SA COUCHE DANS SON",
+    "INFIRMITÉ.",
+    "(Ps. xl, 4.)"
+   ],
+   "cabecalho_pt": [
+    "SERMÃO",
+    "SOBRE A EXTREMA-UNÇÃO"
+   ],
+   "epigrafe": "Sl 40,4",
+   "classe": "E"
+  },
+  {
+   "codigo": "v80",
+   "tomo": 4,
+   "inedito": true,
+   "titulo_1883": null,
+   "cabecalho_1893": null,
+   "cabecalho_pt": [
+    "SERMÕES INÉDITOS",
+    "SERMÃO",
+    "SOBRE O EXAME DE CONSCIÊNCIA"
+   ],
+   "epigrafe": "Pr 28,13",
+   "classe": "E"
+  },
+  {
+   "codigo": "v81",
+   "tomo": 4,
+   "inedito": true,
+   "titulo_1883": null,
+   "cabecalho_1893": null,
+   "cabecalho_pt": [
+    "SERMÃO",
+    "SOBRE AS QUALIDADES DA CONFISSÃO"
+   ],
+   "epigrafe": "Lc 15,18",
+   "classe": "E"
+  },
+  {
+   "codigo": "v82",
+   "tomo": 4,
+   "inedito": true,
+   "titulo_1883": null,
+   "cabecalho_1893": null,
+   "cabecalho_pt": [
+    "SERMÃO",
+    "SOBRE O PECADO MORTAL"
+   ],
+   "epigrafe": "Lm 5,16",
+   "classe": "E"
+  },
+  {
+   "codigo": "v83",
+   "tomo": 4,
+   "inedito": true,
+   "titulo_1883": null,
+   "cabecalho_1893": null,
+   "cabecalho_pt": [
+    "SERMÃO",
+    "SOBRE A COMUNHÃO INDIGNA"
+   ],
+   "epigrafe": "Ez 18,6",
+   "classe": "E"
+  },
+  {
+   "codigo": "v84",
+   "tomo": 4,
+   "inedito": true,
+   "titulo_1883": null,
+   "cabecalho_1893": null,
+   "cabecalho_pt": [
+    "SERMÃO",
+    "SOBRE OS DEVERES DOS PAIS"
+   ],
+   "epigrafe": "Ef 6,6",
+   "classe": "E"
+  },
+  {
+   "codigo": "v85",
+   "tomo": 4,
+   "inedito": true,
+   "titulo_1883": null,
+   "cabecalho_1893": null,
+   "cabecalho_pt": [
+    "SERMÃO",
+    "SOBRE AS INDULGÊNCIAS"
+   ],
+   "epigrafe": null,
+   "classe": "E"
+  }
+ ],
+ "decisoes_pendentes": [
+  {
+   "id": "P1",
+   "classe": "B",
+   "sermoes": [
+    "v01",
+    "v02",
+    "v03",
+    "v04",
+    "v15",
+    "v16",
+    "v17",
+    "v18",
+    "v19"
+   ],
+   "pergunta": "Domingos do Advento e da Quaresma que existem hoje com o mesmo nome: o sermão vai para esse domingo em todos os anos, ou só nos anos em que o Evangelho de hoje é o de então?",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Pela ocasião: o mesmo domingo de hoje, nos três anos (A, B e C)."
+    },
+    {
+     "id": "b",
+     "texto": "Pela leitura: só nos anos cujo Evangelho é o do Missal antigo (como a D6 de Santo Antônio); o quadro da seção «Classe B» mostra o resultado."
+    }
+   ],
+   "recomendacao": "a",
+   "porque": "É o critério registrado: o sermão vai para a celebração do seu título, mesmo que trate de outro assunto. Pela leitura, os sermões do 1º, do 2º e do 4º domingo do Advento e do 4º da Quaresma não ficariam em nenhum ano desses domingos; os do 1º e do 2º da Quaresma, só no Ano A."
+  },
+  {
+   "id": "P2",
+   "classe": "B2",
+   "sermoes": [
+    "v20",
+    "v23",
+    "v24",
+    "v25",
+    "v26"
+   ],
+   "pergunta": "Domingos que existem hoje com outro nome ou número (o domingo da Paixão é hoje o 5º domingo da Quaresma; Quasímodo, o 2º domingo da Páscoa; o 2º, o 3º e o 5º depois da Páscoa, o 3º, o 4º e o 6º domingos da Páscoa): vão para o mesmo domingo de hoje?",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "O mesmo domingo de hoje, nos três anos, com uma nota que explica o nome antigo."
+    },
+    {
+     "id": "b",
+     "texto": "Pela leitura, como na opção (b) da P1."
+    }
+   ],
+   "recomendacao": "a",
+   "porque": "É o mesmo domingo no ano litúrgico (no Missal de 1962, o domingo da Paixão é o «Dominica I Passionis», antes do «Dominica II Passionis seu in Palmis»; o Quasímodo é o «Dominica in Albis in octava Paschae», e os domingos «post Pascha» vêm depois dele). Hoje «Domingo da Paixão» é o nome do Domingo de Ramos: a nota evita a confusão."
+  },
+  {
+   "id": "P3",
+   "classe": "C",
+   "sermoes": [
+    "v09",
+    "v10",
+    "v11",
+    "v12",
+    "v13",
+    "v30",
+    "v31",
+    "v32",
+    "v33",
+    "v34",
+    "v35",
+    "v36",
+    "v37",
+    "v38",
+    "v39",
+    "v40",
+    "v41",
+    "v42",
+    "v43",
+    "v44",
+    "v45",
+    "v46",
+    "v47",
+    "v48",
+    "v49",
+    "v50",
+    "v51",
+    "v52",
+    "v53",
+    "v54",
+    "v55",
+    "v56",
+    "v57",
+    "v58",
+    "v59",
+    "v60",
+    "v61",
+    "v62",
+    "v63"
+   ],
+   "pergunta": "Domingos que não existem mais (depois da Epifania, Sexagésima, depois de Pentecostes): o sermão vai para os dias de hoje que leem o Evangelho daquele domingo?",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Pela leitura, em todos os dias de hoje que leem esse Evangelho (domingos e dias de semana), com a nota «Pregado para o … domingo depois de Pentecostes, cujo Evangelho (…) se lê hoje neste dia»."
+    },
+    {
+     "id": "b",
+     "texto": "Pela leitura, só nos domingos; nos dias de semana só quando nenhum domingo lê esse Evangelho."
+    },
+    {
+     "id": "c",
+     "texto": "Só no catálogo geral, sem data."
+    }
+   ],
+   "recomendacao": "a",
+   "porque": "É a «correspondência atual dos dias que não existem mais com as mesmas leituras» que ficou para estudar, e os limiares são os do site. Todos os 26 domingos antigos dessa classe têm ao menos um dia de hoje; a correspondência é com o dia em que Vianney pregou, nunca com o assunto do sermão."
+  },
+  {
+   "id": "P4",
+   "classe": "D",
+   "sermoes": [
+    "v64"
+   ],
+   "pergunta": "v64, «Invenção da Santa Cruz» (3 de maio): onde fica?",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Só no catálogo geral."
+    },
+    {
+     "id": "b",
+     "texto": "Na Exaltação da Santa Cruz (14 de setembro), com uma nota sobre a festa de 3 de maio."
+    }
+   ],
+   "recomendacao": "a",
+   "porque": "O calendário de hoje não tem essa festa (em 3 de maio está São Filipe e São Tiago); a Exaltação é outra festa da Cruz, em outro dia. Em Santo Antônio, a Circuncisão não foi posta em Santa Maria, Mãe de Deus, como celebração (D4b)."
+  },
+  {
+   "id": "P5",
+   "classe": "D",
+   "sermoes": [
+    "v66"
+   ],
+   "pergunta": "v66, «Martírio dos Macabeus» (1º de agosto): onde fica?",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Só no catálogo geral."
+    },
+    {
+     "id": "b",
+     "texto": "Em 1º de agosto, com uma nota (o dia de hoje é Santo Afonso Maria de Ligório)."
+    }
+   ],
+   "recomendacao": "a",
+   "porque": "Os santos Macabeus não estão no calendário de hoje do site."
+  },
+  {
+   "id": "P6",
+   "classe": "D",
+   "sermoes": [
+    "v69"
+   ],
+   "pergunta": "v69, «Festa do Santo Rosário» (primeiro domingo de outubro): vai para Nossa Senhora do Rosário (7 de outubro)?",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Nossa Senhora do Rosário, 7 de outubro, com a nota de que o título de 1883 a põe no primeiro domingo de outubro."
+    },
+    {
+     "id": "b",
+     "texto": "O primeiro domingo de outubro."
+    }
+   ],
+   "recomendacao": "a",
+   "porque": "É a mesma celebração em outra data, como São Filipe e São Tiago em Santo Antônio (D4c)."
+  },
+  {
+   "id": "P7",
+   "classe": "D",
+   "sermoes": [
+    "v76"
+   ],
+   "pergunta": "v76, «Festa da Dedicação»: onde fica?",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Só no catálogo geral."
+    },
+    {
+     "id": "b",
+     "texto": "Na Dedicação da Basílica do Latrão (9 de novembro), com uma nota."
+    }
+   ],
+   "recomendacao": "a",
+   "porque": "O sermão é para a festa da dedicação da igreja do lugar, que não tem data fixa no calendário; a Dedicação da Basílica do Latrão é outra celebração."
+  },
+  {
+   "id": "P8",
+   "classe": "D",
+   "sermoes": [
+    "v27",
+    "v75"
+   ],
+   "pergunta": "v27 (Rogações, procissões, abstinência e Quatro Têmporas) e v75 (festa do Santo Padroeiro): onde ficam?",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Só no catálogo geral."
+    },
+    {
+     "id": "b",
+     "texto": "Um dia que o responsável indicar."
+    }
+   ],
+   "recomendacao": "a",
+   "porque": "O título não indica um dia; as Rogações e as Quatro Têmporas não estão no calendário de hoje, e a festa do padroeiro muda de lugar para lugar."
+  },
+  {
+   "id": "P9",
+   "classe": "D",
+   "sermoes": [
+    "v07"
+   ],
+   "pergunta": "v07, «Primeiro domingo do ano»: onde fica?",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "No primeiro domingo de janeiro (no calendário do site, é a Epifania, que cai no domingo entre 2 e 8 de janeiro, salvo quando 1º de janeiro é domingo)."
+    },
+    {
+     "id": "b",
+     "texto": "Em 1º de janeiro (Santa Maria, Mãe de Deus)."
+    },
+    {
+     "id": "c",
+     "texto": "Só no catálogo geral."
+    }
+   ],
+   "recomendacao": "a",
+   "porque": "O título dá o dia, o primeiro domingo do ano, que existe hoje; o sermão fala do ano novo. Na Epifania ficaria ao lado do v08."
+  },
+  {
+   "id": "P10",
+   "classe": "E",
+   "sermoes": [
+    "v77",
+    "v78",
+    "v79",
+    "v80",
+    "v81",
+    "v82",
+    "v83",
+    "v84",
+    "v85"
+   ],
+   "pergunta": "Sermões sem ocasião (sobre a religião, os sacramentos e os inéditos de 1893): ficam só no catálogo geral?",
+   "opcoes": [
+    {
+     "id": "a",
+     "texto": "Só no catálogo geral."
+    },
+    {
+     "id": "b",
+     "texto": "Um dia que o responsável indicar para algum deles."
+    }
+   ],
+   "recomendacao": "a",
+   "porque": "O título não indica dia, e o critério exclui a ligação só pelo assunto (como a D7 de Santo Antônio)."
+  }
+ ],
+ "observacoes": [
+  "Vários sermões no mesmo dia: todos aparecem, como em Santo Antônio (D5).",
+  "Festas que o Brasil transfere para o domingo (Epifania, Ascensão, Assunção, Todos os Santos): o sermão vai com a celebração, onde o calendário do site a põe.",
+  "Quando a epígrafe não é do Evangelho do dia antigo, vale o título (critério do responsável). O v42 tem o título do 11º domingo depois de Pentecostes e a epígrafe do Evangelho do 10º (Lc 18,9-14): fica no 11º."
+ ],
+ "conferencia_seculo_xix": {
+  "tarefa": "3-02",
+  "data": "2026-12-23",
+  "por_que": "proposta no estudo («Se o critério pela leitura for aprovado, proponho conferir os Evangelhos num missal do século XIX antes da aplicação»), aprovada com as recomendações",
+  "edicoes": [
+   {
+    "id": "1835",
+    "obra": "Missale Romanum (Baltimore, F. Lucas, 1835)",
+    "exemplar": "archive.org, «missaleromanume00cath», texto OCR"
+   },
+   {
+    "id": "1853",
+    "obra": "Missale Romanum (ex Typographia Simoniana, 1853)",
+    "exemplar": "archive.org, «bub_gb_2yTVQk3kNXEC», texto OCR"
+   }
+  ],
+  "como": "Para cada domingo antigo, procura-se o título do domingo no texto OCR e o primeiro Evangelho depois dele, e confere-se o início (primeiro versículo) e o fim (último versículo) com a Vulgata Clementina: «início e fim» quer dizer que os dois foram achados. Onde o OCR juntou palavras ou perdeu o título, o título e o início do Evangelho foram lidos no texto (coluna «Lido no texto»)",
+  "resultado": "os 37 Evangelhos do Missal de 1962 são os mesmos dos domingos correspondentes no século XIX, em ao menos uma das duas edições (início e fim em 31, só o início, lido no texto, em 6)",
+  "dias": {
+   "ADV1": {
+    "1835": true,
+    "1853": true
+   },
+   "ADV2": {
+    "1835": false,
+    "1853": true
+   },
+   "ADV4": {
+    "1835": true,
+    "1853": false
+   },
+   "EPI2": {
+    "1835": true,
+    "1853": false
+   },
+   "EPI3": {
+    "1835": false,
+    "1853": false,
+    "lido_a_mao": {
+     "edicao": "1835",
+     "o_que": "«Dominica tertia post Epiphaniam»; o Evangelho começa «Cum descendisset Jesus de monte» (Mt 8,1)"
+    }
+   },
+   "EPI4": {
+    "1835": true,
+    "1853": true
+   },
+   "SEXA": {
+    "1835": true,
+    "1853": false
+   },
+   "QUA1": {
+    "1835": true,
+    "1853": false
+   },
+   "QUA2": {
+    "1835": false,
+    "1853": false,
+    "lido_a_mao": {
+     "edicao": "1853",
+     "o_que": "«Dominica secunda in Quadragesima»; o Evangelho começa «Assumpsit Jesus Petrum et Jacobum» (Mt 17,1)"
+    }
+   },
+   "QUA4": {
+    "1835": true,
+    "1853": false
+   },
+   "PAS1": {
+    "1835": true,
+    "1853": true
+   },
+   "ALBIS": {
+    "1835": true,
+    "1853": true
+   },
+   "PP2": {
+    "1835": true,
+    "1853": true
+   },
+   "PP3": {
+    "1835": true,
+    "1853": false
+   },
+   "PP5": {
+    "1835": true,
+    "1853": true
+   },
+   "PENT2": {
+    "1835": false,
+    "1853": false,
+    "lido_a_mao": {
+     "edicao": "1835",
+     "o_que": "depois de «Dominica I. post Pentecosten» e da festa de Corpus Christi, sob «Dominica infra Octavam Corporis Christi» e antes de «Dominica III. post Pentecosten»; o Evangelho é Lc 14, «Homo quidam fecit coenam magnam» (Lc 14,16)"
+    }
+   },
+   "PENT3": {
+    "1835": true,
+    "1853": false
+   },
+   "PENT4": {
+    "1835": true,
+    "1853": true
+   },
+   "PENT5": {
+    "1835": true,
+    "1853": false
+   },
+   "PENT6": {
+    "1835": true,
+    "1853": false
+   },
+   "PENT7": {
+    "1835": false,
+    "1853": true
+   },
+   "PENT8": {
+    "1835": true,
+    "1853": true
+   },
+   "PENT9": {
+    "1835": false,
+    "1853": false,
+    "lido_a_mao": {
+     "edicao": "1835",
+     "o_que": "«Dominica IX post Pentecosten»; o Evangelho começa «Cum appropinquaret Jesus Jerusalem, videns civitatem» (Lc 19,41)"
+    }
+   },
+   "PENT10": {
+    "1835": true,
+    "1853": false
+   },
+   "PENT11": {
+    "1835": true,
+    "1853": false
+   },
+   "PENT12": {
+    "1835": true,
+    "1853": false
+   },
+   "PENT13": {
+    "1835": true,
+    "1853": true
+   },
+   "PENT14": {
+    "1835": true,
+    "1853": false
+   },
+   "PENT15": {
+    "1835": true,
+    "1853": false
+   },
+   "PENT16": {
+    "1835": true,
+    "1853": false
+   },
+   "PENT17": {
+    "1835": false,
+    "1853": false,
+    "lido_a_mao": {
+     "edicao": "1835",
+     "o_que": "«Dominica XVII post Pentecosten»; o Evangelho começa «Accesserunt ad Jesum pharisaei» (Mt 22,34)"
+    }
+   },
+   "PENT18": {
+    "1835": false,
+    "1853": true
+   },
+   "PENT19": {
+    "1835": true,
+    "1853": false
+   },
+   "PENT20": {
+    "1835": false,
+    "1853": false,
+    "lido_a_mao": {
+     "edicao": "1835",
+     "o_que": "«Dominica XX post Pentecosten»; o Evangelho começa «Erat quidam regulus» (Jo 4,46)"
+    }
+   },
+   "PENT21": {
+    "1835": true,
+    "1853": false
+   },
+   "PENT22": {
+    "1835": true,
+    "1853": false
+   },
+   "PENT23": {
+    "1835": true,
+    "1853": true
+   }
+  }
+ },
+ "decisoes": [
+  {
+   "id": "P1",
+   "opcao": "a",
+   "data": "2026-12-23",
+   "aprovacao": "«Aprovo simm» (responsável, 2026-12-23), em resposta à pergunta «Aprova as recomendações de P1 a P10?», depois do relatório do estudo (3-01)."
+  },
+  {
+   "id": "P2",
+   "opcao": "a",
+   "data": "2026-12-23",
+   "aprovacao": "«Aprovo simm» (responsável, 2026-12-23), em resposta à pergunta «Aprova as recomendações de P1 a P10?», depois do relatório do estudo (3-01)."
+  },
+  {
+   "id": "P3",
+   "opcao": "a",
+   "data": "2026-12-23",
+   "aprovacao": "«Aprovo simm» (responsável, 2026-12-23), em resposta à pergunta «Aprova as recomendações de P1 a P10?», depois do relatório do estudo (3-01)."
+  },
+  {
+   "id": "P4",
+   "opcao": "a",
+   "data": "2026-12-23",
+   "aprovacao": "«Aprovo simm» (responsável, 2026-12-23), em resposta à pergunta «Aprova as recomendações de P1 a P10?», depois do relatório do estudo (3-01)."
+  },
+  {
+   "id": "P5",
+   "opcao": "a",
+   "data": "2026-12-23",
+   "aprovacao": "«Aprovo simm» (responsável, 2026-12-23), em resposta à pergunta «Aprova as recomendações de P1 a P10?», depois do relatório do estudo (3-01)."
+  },
+  {
+   "id": "P6",
+   "opcao": "a",
+   "data": "2026-12-23",
+   "aprovacao": "«Aprovo simm» (responsável, 2026-12-23), em resposta à pergunta «Aprova as recomendações de P1 a P10?», depois do relatório do estudo (3-01)."
+  },
+  {
+   "id": "P7",
+   "opcao": "a",
+   "data": "2026-12-23",
+   "aprovacao": "«Aprovo simm» (responsável, 2026-12-23), em resposta à pergunta «Aprova as recomendações de P1 a P10?», depois do relatório do estudo (3-01)."
+  },
+  {
+   "id": "P8",
+   "opcao": "a",
+   "data": "2026-12-23",
+   "aprovacao": "«Aprovo simm» (responsável, 2026-12-23), em resposta à pergunta «Aprova as recomendações de P1 a P10?», depois do relatório do estudo (3-01)."
+  },
+  {
+   "id": "P9",
+   "opcao": "a",
+   "data": "2026-12-23",
+   "aprovacao": "«Aprovo simm» (responsável, 2026-12-23), em resposta à pergunta «Aprova as recomendações de P1 a P10?», depois do relatório do estudo (3-01)."
+  },
+  {
+   "id": "P10",
+   "opcao": "a",
+   "data": "2026-12-23",
+   "aprovacao": "«Aprovo simm» (responsável, 2026-12-23), em resposta à pergunta «Aprova as recomendações de P1 a P10?», depois do relatório do estudo (3-01)."
+  }
+ ]
+}

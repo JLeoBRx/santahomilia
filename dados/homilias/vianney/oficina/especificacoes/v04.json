@@ -1,0 +1,404 @@
+{
+ "mudancas": [
+  {
+   "bloco": "paragrafo 1",
+   "antes": "com a condição de que sofrermos uma pena temporal",
+   "depois": "com a condição de sofrermos uma pena temporal",
+   "motivo": "R-v04-01 (revisor): G-03: «à condition que nous subirons»: o futuro do subjuntivo não cabe depois de «de que»; o infinitivo pessoal «de sofrermos» guarda a pessoa e o futuro da condição."
+  },
+  {
+   "bloco": "paragrafo 1",
+   "antes": "vou mostrar-vos o que é a satisfação, que é a quarta disposição",
+   "depois": "vou mostrar-vos o que é a satisfação que é a quarta disposição",
+   "motivo": "R-v04-02 (revisor): «la satisfaction qui est la quatrième disposition»: a relativa sem vírgula no francês fica sem vírgula (6.4)."
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "como diz o vosso catecismo",
+   "depois": "como vos diz o vosso catecismo",
+   "motivo": "R-v04-03 (revisor): «comme vous dit votre catéchisme»: o «vous» tinha caído."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "Ele diz mesmo que vai descer",
+   "depois": "Ele mesmo diz que vai descer",
+   "motivo": "R-v04-04 (revisor): «Il dit lui-même»: «ele mesmo diz»; «diz mesmo» é «chega a dizer»."
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "Mas, direis, quais são, então,",
+   "depois": "Mas, dir-me-eis, quais são, então,",
+   "motivo": "R-v04-05 (revisor): «me direz-vous»: «dir-me-eis», a forma dos sermões fechados; o «me» tinha caído."
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "e a quinta, as indulgências, que são (as obras mais) fáceis",
+   "depois": "e a quinta, as indulgências que são (as obras mais) fáceis",
+   "motivo": "R-v04-06 (revisor): «les indulgences qui sont»: a relativa sem vírgula no francês fica sem vírgula (6.4)."
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "mas não pensais bem!",
+   "depois": "mas não pensais nisso!",
+   "motivo": "R-v04-07 (revisor): «vous n’y pensez pas !»: «não pensais nisso», como em v34 e v84."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "Mas só falo aqui dos que omitiram toda a sua penitência ou uma parte considerável, e não dos que a esqueceram ou que não puderam fazê-la",
+   "depois": "Mas só falo aqui dos que tivessem omitido toda a sua penitência ou uma parte considerável, e não dos que a tivessem esquecido ou que não tivessem podido fazê-la",
+   "motivo": "R-v04-08 (revisor): «ceux qui auraient omis… qui l’auraient oubliée ou qui n’auraient pas pu»: o condicional do francês é hipótese; o pretérito perfeito o fazia fato (lição 7 do ciclo 8)."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "Por exemplo, vos terá ordenado",
+   "depois": "Por exemplo, ter-vos-á ordenado",
+   "motivo": "R-v04-09 (revisor): Com o futuro, a mesóclise, como «dir-vos-ei»; a frase seguinte começava pelo pronome átono."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "Vos terá mandado mortificar-vos",
+   "depois": "Ter-vos-á mandado mortificar-vos",
+   "motivo": "R-v04-10 (revisor): A frase não começa por pronome átono; com o futuro, a mesóclise."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "não é senão por receio que tem de nos desgostar",
+   "depois": "não é senão pelo receio que tem de nos desgostar",
+   "motivo": "R-v04-11 (revisor): «dans la crainte qu’il a»: a relativa pede o artigo."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "Se vos achais de ter alguma coisa para comer",
+   "depois": "Se vos acontece ter alguma coisa para comer",
+   "motivo": "R-v04-12 (revisor): «Si vous vous trouvez d’avoir»: «achar-se de» é decalque; o sentido é «acontecer»."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "Fomos negligentes no serviço de Deus, imponhamo-nos",
+   "depois": "Se fomos negligentes no serviço de Deus, imponhamo-nos",
+   "motivo": "R-v04-13 (revisor): «Avons-nous été négligent…, imposons-nous»: a inversão do francês vale condição, como «Sentons-nous quelque répugnance…, jetons», que o rascunho verteu «Se sentimos…» no §15."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "queira perdoar-nos todas as nossas negligências",
+   "depois": "se digne perdoar-nos todas as nossas negligências",
+   "motivo": "R-v04-14 (revisor): «veuille bien nous pardonner»: «dignar-se» (lição 3 do ciclo 4)."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "Se esperarmos depois da nossa morte",
+   "depois": "Se esperarmos para depois da nossa morte",
+   "motivo": "R-v04-15 (revisor): «Si nous attendons après notre mort»: deixar para depois da morte; «esperar depois da morte» diz outra coisa."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "Mas eis as que dizem respeito à alma, que são ainda",
+   "depois": "Mas eis as que dizem respeito à alma que são ainda",
+   "motivo": "R-v04-16 (revisor): «celles qui regardent l’âme qui sont encore»: a relativa sem vírgula no francês fica sem vírgula (6.4)."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "Mas, direis, como fazemos a esmola espiritual? Eis: é quando",
+   "depois": "Mas, dir-me-eis, como damos a esmola espiritual? Ei-lo: é quando",
+   "motivo": "R-v04-17 (revisor): «me direz-vous»: «dir-me-eis»; «faire l’aumône»: «dar esmola» (lição 3 do ciclo 5); «Le voici»: «Ei-lo», forma da casa."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "e a consolais com palavras cheias de bondade",
+   "depois": "vós a consolais com as vossas palavras cheias de bondade",
+   "motivo": "R-v04-18 (revisor): «vous la consolez par vos paroles pleines de bonté»: o «e» não está no francês, e o possessivo de «vos paroles» tinha caído."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "Conheceis-os um pouco?",
+   "depois": "Conhecei-los um pouco?",
+   "motivo": "R-v04-19 (revisor): «conheceis» + «os» → «conhecei-los»."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "Meu Deus! quantas crianças perdidas por ignorância!",
+   "depois": "Meu Deus! quantos filhos perdidos por ignorância!",
+   "motivo": "R-v04-20 (revisor): «que d’enfants perdus»: são os filhos do parágrafo («vos enfants» → «os vossos filhos»); com «crianças», «instruí-los», «confiá-los» e «deixando-os» não concordavam."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Pago-lhe o salário, direis,",
+   "depois": "Pago-lhe o salário, dir-me-eis,",
+   "motivo": "R-v04-21 (revisor): «me direz-vous»: «dir-me-eis» (o «me» tinha caído)."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Meu Deus! podemos deixar perecer almas tão preciosas",
+   "depois": "Meu Deus! não podemos deixar perecer almas tão preciosas",
+   "motivo": "R-v04-22 (revisor): G-16: o «!» fica, mas a pergunta positiva que a edição fecha com «!» nega (R-v55-19)."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Mas, direis, isso é bom de dizer.",
+   "depois": "Mas, dir-me-eis, isso é bom de dizer.",
+   "motivo": "R-v04-23 (revisor): «me direz-vous»: «dir-me-eis» (o «me» tinha caído)."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Isso é só demasiado verdadeiro.",
+   "depois": "Isso é por demais verdadeiro.",
+   "motivo": "R-v04-24 (revisor): «Cela n’est que trop vrai»: «só demasiado» é decalque do «ne… que trop»."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Mas, direis, longe de ter rezado",
+   "depois": "Mas, dir-me-eis, longe de ter rezado",
+   "motivo": "R-v04-25 (revisor): «me direz-vous»: «dir-me-eis» (o «me» tinha caído)."
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "todas as nossas ações meritórias e dignas de suprimir",
+   "depois": "todas as nossas ações meritórias, e dignas de suprimir",
+   "motivo": "R-v04-26 (revisor): «méritoires, et dignes»: a vírgula antes de «et» fica (6.4)."
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "estando cegos, no último ponto, sobre o nosso bem",
+   "depois": "estando cegos, ao último ponto, sobre o nosso bem",
+   "motivo": "R-v04-27 (revisor): «au dernier point»: «ao último ponto» (ao extremo); «no último ponto» é decalque."
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "É próprio de nós, meus irmãos, sermos tão cegos",
+   "depois": "Cabe a nós, meus irmãos, sermos tão cegos",
+   "motivo": "R-v04-28 (revisor): G-17: «Est-ce à nous… d’être»: «cabe a nós», a alternativa do tradutor; «é próprio de nós» diria que é o nosso costume."
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "há 300 dias[^7]",
+   "depois": "há 100 dias[^7]",
+   "motivo": "R-v04-29 (revisor): G-19: a imagem de 1883 (tomo 1, p. 102 do PDF) traz «100 jours»; o «!OO» do texto francês é o «1» dessa fonte lido como «!», com «O» por zero. A nota 7, do editor, dá 300 dias e não muda o texto. O texto francês fica como está até decisão do responsável."
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "de todas as penas que deveríamos sofrer no purgatório",
+   "depois": "de todas as penas que devíamos sofrer no purgatório",
+   "motivo": "R-v04-30 (revisor): «que nous devions souffrir»: o imperfeito do francês (lição 7 do ciclo 8)."
+  },
+  {
+   "bloco": "paragrafo 23",
+   "antes": "por palavras injuriosas ou desprezíveis",
+   "depois": "por palavras injuriosas ou desdenhosas",
+   "motivo": "R-v04-31 (revisor): «méprisantes»: que mostram desprezo; «desprezíveis» é «méprisables»."
+  },
+  {
+   "bloco": "paragrafo 23",
+   "antes": "como se foi por maledicência",
+   "depois": "como se fosse por maledicência",
+   "motivo": "R-v04-32 (revisor): «comme si c’était»: «como se» pede o imperfeito do subjuntivo."
+  },
+  {
+   "bloco": "nota 1 1883",
+   "antes": "não pede as luzes do Espírito Santo, só pode fazer",
+   "depois": "não pede as luzes do Espírito Santo só pode fazer",
+   "motivo": "R-v04-33 (revisor): A vírgula entre o sujeito e o verbo sai (6.4), e a citação fica igual à frase do corpo (§2)."
+  },
+  {
+   "bloco": "nota 1 1883",
+   "antes": "não pede as luzes do Espírito Santo, se expõe",
+   "depois": "não pede as luzes do Espírito Santo se expõe",
+   "motivo": "R-v04-34 (revisor): A vírgula entre o sujeito e o verbo sai (6.4)."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "que esmola fazeis a esses pobres criados",
+   "depois": "que esmola dais a esses pobres criados",
+   "motivo": "R-v04-35 (revisor): «quelle aumône faites-vous»: «dar esmola» (lição 3 do ciclo 5)."
+  },
+  {
+   "bloco": "paragrafo 24",
+   "antes": "se negligenciastes fazer alguma esmola",
+   "depois": "se negligenciastes dar alguma esmola",
+   "motivo": "R-v04-36 (revisor): «faire quelque aumône»: «dar esmola» (lição 3 do ciclo 5)."
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "epigrafe",
+   "frances": "Faites donc de dignes fruits de pénitence",
+   "traducao": "Fazei, pois, dignos frutos de penitência",
+   "nota": "a linha francesa fica sem ponto final, como a edição; alternativa: pôr o ponto"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "afin que vos péchés vous soient remis",
+   "traducao": "a fim de que os vossos pecados vos sejam remitidos",
+   "nota": "«remis» → «remitidos» (v74); alternativa: «perdoados»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "à condition que nous subirons une peine temporelle",
+   "traducao": "com a condição de sofrermos uma pena temporal",
+   "nota": "«subirons» → «sofrermos»; alternativa: «sofrerão» (indicativo da edição) [«traducao» acertada por R-v04-01]"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "je vais vous montrer ce que c’est que la satisfaction qui est la quatrième disposition",
+   "traducao": "vou mostrar-vos o que é a satisfação que é a quarta disposição",
+   "nota": "«quatrième disposition», sem precedente; alternativa: «quarta condição» (como no §5) [«traducao» acertada por R-v04-02]"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "D’où peuvent venir tous ces malheurs qui précipitent tant d’âmes dans les enfers, sinon du défaut de contrition",
+   "traducao": "De onde podem vir todos estes males que precipitam tantas almas nos infernos, senão da falta de contrição",
+   "nota": "pergunta fechada com ponto, como a edição; alternativa: «?»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "sans y penser, (hélas ! ce qui est si commun, même aux enfants",
+   "traducao": "sem pensar, (ai, o que é tão comum, mesmo nas crianças",
+   "nota": "parêntese do original com «hélas !» → «ai,»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "ses larmes creusent son visage",
+   "traducao": "as suas lágrimas lhe escavam o rosto",
+   "nota": "«creusent» → «escavam», sem precedente; alternativa: «sulcam»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "Pour s’être habillé en carnaval, trois ans de pénitence.",
+   "traducao": "Por se ter vestido de carnaval, três anos de penitência.",
+   "nota": "«en carnaval» → «de carnaval», sem precedente; alternativa: «no carnaval»"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "Si l’on était pas dans l’intention de l’accomplir",
+   "traducao": "Se não tivéssemos a intenção de cumpri-la",
+   "nota": "«était pas» lido «n’était pas»"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "qui sont (les œuvres les) plus faciles à accomplir et les plus efficaces",
+   "traducao": "que são (as obras mais) fáceis de cumprir e as mais eficazes",
+   "nota": "parêntese de 1883 sobre «les œuvres les»; alternativa: «(as obras) mais fáceis»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "Il ne faut rien laisser de tout ce que l’on nous a donné",
+   "traducao": "Não se deve deixar nada de tudo o que nos deram",
+   "nota": "«il ne faut rien» → «não se deve»; alternativa: «não devemos deixar nada»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "que le bon Dieu vous pardonnera nos péchés par les mérites de Jésus-Christ",
+   "traducao": "de que o bom Deus vos perdoará os nossos pecados pelos méritos de Jesus Cristo",
+   "nota": "«vous… nos» como a edição, sem uniformizar"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "parce que vous êtes sujet à la gourmandise",
+   "traducao": "porque sois sujeitos à gula",
+   "nota": "o singular «sujet» (e «obligé», §13 e §23) vai ao plural do auditório"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "il faut vous faire (si vigilant) que votre prochain ne puisse rien voir",
+   "traducao": "é preciso tornar-vos (tão vigilantes) que o vosso próximo nada possa ver",
+   "nota": "o singular entre parênteses vai ao plural; alternativa: «(tão vigilante)»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "donner quelques sous aux pauvres",
+   "traducao": "dar alguns tostões aos pobres",
+   "nota": "«sous» → «tostões» (R-L3-02); alternativa: «moedas»"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "comme dit le prophète à Nabuchodonosor : “ Rachetez vos péchés par l’aumône [^4]. ” (Dan. IV, 24).",
+   "traducao": "como diz o profeta a Nabucodonosor: “Resgatai os vossos pecados pela esmola[^4].” (Dn 4,24).",
+   "nota": "referência no corpo do texto além da nota 4; mantidas as duas, como a edição"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "Pères et mères, maîtres et maîtresses, où sont vos devoirs ?",
+   "traducao": "Pais e mães, patrões e patroas, onde estão os vossos deveres?",
+   "nota": "«maîtres et maîtresses» → «patrões e patroas», como v48; alternativa: «senhores e senhoras»"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "le bon Dieu vous a confié ce pauvre enfant",
+   "traducao": "o bom Deus vos confiou este pobre rapaz",
+   "nota": "«enfant» (o criado) → «rapaz»; alternativa: «jovem»"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "Mon Dieu ! peut-on laisser périr des âmes si précieuses qui ont tant coûté à Jésus-Christ pour les racheter !",
+   "traducao": "Meu Deus! não podemos deixar perecer almas tão preciosas que tanto custaram a Jesus Cristo para as resgatar!",
+   "nota": "pergunta fechada com «!», mantida; alternativa: «?» [«traducao» acertada por R-v04-22]"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "frances": "Est-ce à nous, M.F., d’être si aveuglés sur notre bonheur ?",
+   "traducao": "Cabe a nós, meus irmãos, sermos tão cegos sobre a nossa felicidade?",
+   "nota": "pergunta positiva com «?»; alternativa: «Cabe a nós…?» [«traducao» acertada por R-v04-28]"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "pour lesquelles il y a 200 jours d’indulgences[^6]",
+   "traducao": "pelas quais há 200 dias de indulgências[^6]",
+   "nota": "«200 jours» no texto e «300 jours» na nota 6: mantive a edição; alternativa: corrigir para 300"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "il y a 100 jours[^7]",
+   "traducao": "há 100 dias[^7]",
+   "nota": "«!OO» lido «300», pela nota 7; alternativa: «100» [«traducao» acertada por R-v04-29] [«frances» era «il y a !OO jours[^7]»; depois da tarefa 2-19 (2026-12-23), o texto francês traz «100 jours», a leitura de 1883, e a conferência foi registrada de novo]"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "il n’y a que le chemin de la croix pour lequel on n’a pas besoin de se confesser ni de communier",
+   "traducao": "só para a via-sacra não temos necessidade de nos confessar nem de comungar",
+   "nota": "«chemin de la croix» → «via-sacra», sem precedente; alternativa: «caminho da cruz»"
+  },
+  {
+   "bloco": "paragrafo 24",
+   "frances": "si vous avez noirci sa réputation, il faut que vous ayez fait tout ce que vous avez pu pour le réparer",
+   "traducao": "se denegristes a sua reputação, é preciso que tenhais feito tudo o que pudestes para repará-la",
+   "nota": "«le» (a reputação) lido «la»; «noircir» → «denegrir», sem precedente; alternativa: «manchastes»"
+  },
+  {
+   "bloco": "paragrafo 24",
+   "frances": "C’est le bonheur que...",
+   "traducao": "É a felicidade que...",
+   "nota": "o sermão acaba cortado, como a edição"
+  },
+  {
+   "bloco": "nota 1 1883",
+   "frances": "“ Toute personne qui, dans son examen, ne demande pas les lumières du Saint-Esprit, ne peut faire qu’une confession sacrilège. ”",
+   "traducao": "“Toda pessoa que, no seu exame, não pede as luzes do Espírito Santo só pode fazer uma confissão sacrílega.”",
+   "nota": "a citação do texto com a vírgula intercalada como a edição [«traducao» acertada por R-v04-33]"
+  },
+  {
+   "bloco": "nota 3 1883",
+   "frances": "“ L’on comprend sous le nom de jeûne. ” Le Vénérable prend ce mot de jeûne",
+   "traducao": "“Compreende-se sob o nome de jejum.” O Venerável toma esta palavra jejum",
+   "nota": "nota que explica a palavra «jejum» do texto; a palavra fica no §16"
+  },
+  {
+   "bloco": "nota 6 1883",
+   "frances": "Pie IX accorda, en 1862, sur la requête d’un grand nombre d’évêques",
+   "traducao": "Pio IX concedeu, em 1862, a pedido de grande número de bispos",
+   "nota": "«Pie IX» → «Pio IX», sem precedente; «sur la requête» → «a pedido»"
+  },
+  {
+   "bloco": "nota 7 1883",
+   "frances": "Les litanies de la sainte Vierge, appelées “ litanies de Lorette ”",
+   "traducao": "As ladainhas da santa Virgem, chamadas “ladainhas de Loreto”",
+   "nota": "«Lorette» → «Loreto», sem precedente; alternativa: «Loreta»"
+  }
+ ],
+ "exames": {
+  "paragrafo 1: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 13 e o português 11. A diferença de 2 vem de: «Hélas !» (1), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 9: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 18 e o português 16. A diferença de 2 vem de: «Hélas !» (1), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 17: frases": "Frases 10 no francês e 8 na tradução. A diferença vem de «Hélas !», que em português vira «Ai,» e se junta à frase seguinte, e da abreviatura «Dan.» da referência «(Dan. IV, 24)», que a contagem do francês divide em duas frases e que em português é «(Dn 4,24)». Conferi frase por frase ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 19: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 44 e o português 40. A diferença de 4 vem de: «Hélas !» (4), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 17: algarismos": "O francês traz o algarismo «4» da chamada de nota [^4] e «24» da referência «(Dan. IV, 24)», com «IV» em algarismo romano, que a ferramenta não conta. Na tradução, «IV» virou «4» em «(Dn 4,24)», e por isso aparecem dois «4» (o da referência e o da chamada [^4]) mais o «24». Conferi: a referência é a mesma, sem número acrescentado.",
+  "paragrafo 23: razao": "Palavras 307 no francês e 249 na tradução (razão 0.81). A queda vem da concisão do português: «vous êtes obligé de» → «estais obrigados a», «si on lui avait fait tort en frappant ses bêtes» → «Se lhe tivessem feito dano batendo nos seus animais», o pronome sujeito cai, as preposições se contraem e «faire quelque tort» → «fizestes algum dano». Conferi frase por frase ao lado do francês: nenhuma frase, oração ou inciso foi omitido."
+ }
+}

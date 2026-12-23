@@ -1,7 +1,9 @@
 # Sermões de São João Maria Vianney (Cura d'Ars)
 
-Nada desta pasta está publicado no site. O registro de tudo o que foi
-decidido e feito está em `registro-editorial.json`.
+A tradução portuguesa dos 85 sermões (`portugues/`) está publicada no site
+desde 23/12/2026, distribuída no calendário (`DISTRIBUICAO.md`); o texto
+francês e os demais arquivos desta pasta não aparecem no site. O registro de
+tudo o que foi decidido e feito está em `registro-editorial.json`.
 
 ## Edições
 
@@ -76,9 +78,15 @@ concluído em 17/12/2026. O responsável aprovou o relatório consolidado da
 Etapa 1 (`revisao-1883/RELATORIO-ETAPA1.md`) em 19/12/2026, com a condição de
 corrigir v70 («M F.» → «M. F.», leitura de 1883), feita na tarefa 1C3-08; a
 forma anterior fica como variante em `revisao-1883/correcao-final-1c3.json`.
-Nada foi publicado: merge, publicação e revisão humana do site dependem de
-autorização própria. Etapas seguintes, decididas pelo responsável em
-21/12/2026 e ainda não iniciadas: a tradução portuguesa (Etapa 2) e, depois,
-a distribuição no calendário pela ocasião para a qual cada sermão foi pregado
-(Etapa 3). `colacao-1883.json` e `COLACAO.md` descrevem o texto antes da
+As Etapas 0 e 1 entraram no `main` em 21/12/2026, com autorização do
+responsável. Etapas seguintes, decididas pelo responsável em 21/12/2026: a
+tradução portuguesa (Etapa 2, de 21/12/2026 a 23/12/2026: critérios em `TRADUCAO.md`, aprovados
+com o piloto de Natal; as escolhas de cada sermão, e o porquê, em
+`DIARIO-DA-TRADUCAO.md`; os textos em `portugues/`) e, depois, a distribuição
+no calendário pela ocasião para a qual cada sermão foi pregado (Etapa 3:
+estudo e decisões em `ESTUDO-DISTRIBUICAO.md`, resultado em `DISTRIBUICAO.md`,
+dados em `distribuicao.json`). A integração ao site (tarefa 2-02) e a
+distribuição (3-03) ficaram em prévia em 23/12/2026 e foram publicadas no
+mesmo dia, com autorização expressa do responsável; o site ainda precisa de
+revisão humana. `colacao-1883.json` e `COLACAO.md` descrevem o texto antes da
 revisão.

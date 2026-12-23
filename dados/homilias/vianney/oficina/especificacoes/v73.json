@@ -1,0 +1,246 @@
+{
+ "mudancas": [
+  {
+   "bloco": "paragrafo 18",
+   "antes": "Que concluir de tudo isso, meus irmãos? Eis.",
+   "depois": "Que concluir de tudo isso, meus irmãos? Ei-lo.",
+   "motivo": "correção posterior: «Le voici» → «Ei-lo» (forma da casa, revisaoopus.md: «Le/La/Les voici» → «Ei-lo/Ei-la/Ei-los»; «Eis.» sozinho não fecha a pergunta); a entrega tinha posto «Eis.»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "talvez enfim isso enterneceria os vossos corações",
+   "depois": "talvez enfim isso enternecesse os vossos corações",
+   "motivo": "R-v73-01 (revisor): «talvez» antes do verbo pede o subjuntivo (R-v49-03)"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "julga-se bem diferentemente nas chamas todas essas faltas leves",
+   "depois": "julgam-se bem diferentemente nas chamas todas essas faltas leves",
+   "motivo": "R-v73-02 (revisor): G-06: na passiva com «se», o verbo concorda com «todas essas faltas leves»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "sem misericórdia[^6]. Se achastes",
+   "depois": "sem misericórdia[^6].” Se achastes",
+   "motivo": "R-v73-03 (revisor): G-01: a «“» depois da nota 6 lê-se como aspa de fecho, como no §1; a frase seguinte é de 1Pd 4,18 (nota 7), não do Rei-profeta, e não entra na citação dele"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "do homem pecador[^7]?”",
+   "depois": "do homem pecador[^7]?",
+   "motivo": "R-v73-04 (revisor): G-01: a aspa de fecho passa para depois da nota 6 (R-v73-03); a edição não tem aspa aqui"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "cujo só pensamento me faz morrer de pavor",
+   "depois": "cujo simples pensamento me faz morrer de pavor",
+   "motivo": "R-v73-05 (revisor): «dont la seule pensée»: «cujo só pensamento» não se diz; «só» não fica depois do possessivo (R-v63-03)"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "não satisfizemos ainda por um só pecado",
+   "depois": "ainda não tenhamos satisfeito por um só pecado",
+   "motivo": "R-v73-06 (revisor): «talvez» antes do verbo pede o subjuntivo (R-v49-03)"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "um leão de enorme grossura",
+   "depois": "um leão de enorme tamanho",
+   "motivo": "R-v73-07 (revisor): «d’une grosseur énorme»: «grossura» é decalque"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "com algum pouco de prazer",
+   "depois": "com um pouco de prazer",
+   "motivo": "R-v73-08 (revisor): «quelque peu de»: «algum pouco» é decalque"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "seríamos tão ingratos que recusássemos",
+   "depois": "seríamos tão ingratos a ponto de recusar",
+   "motivo": "R-v73-09 (revisor): «assez ingrats pour refuser»: a consecutiva com «tão… que» não leva subjuntivo"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "é ainda mais comovente",
+   "depois": "é ainda mais impressionante",
+   "motivo": "R-v73-10 (revisor): «frappant», como no v72 §8 («um fato impressionante»)"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "elas lhe sentem todo o preço",
+   "depois": "elas sentem todo o valor dele",
+   "motivo": "R-v73-11 (revisor): «elles en sentent tout le prix»: «lhe sentem o preço» não se constrói"
+  },
+  {
+   "bloco": "nota 5 1883",
+   "antes": "talvez isso enternecerá um pouco",
+   "depois": "talvez isso enterneça um pouco",
+   "motivo": "R-v73-12 (revisor): «talvez» antes do verbo pede o subjuntivo (R-v49-03)"
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "paragrafo 1",
+   "frances": "“ Oh ! qu’il est terrible, nous dit le saint Roi-prophète, de tomber entre les mains du Dieu vivant[^1] ! “ Mais pourquoi",
+   "traducao": "“Oh! como é terrível, diz-nos o santo Rei-profeta, cair nas mãos do Deus vivo[^1]!” Mas por que",
+   "nota": "aspas"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "“ Prince, choisissez l’un des trois fléaux que le Seigneur vous a préparé en punition de votre faute",
+   "traducao": "“Príncipe, escolhe um dos três flagelos que o Senhor te preparou em castigo da tua falta",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Ah ! si vous sentiez la douleur d’être séparées de son Dieu !...",
+   "traducao": "Ah! se sentísseis a dor de estar separadas do seu Deus!...",
+   "nota": "«do seu Deus»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "malheur à l’homme, même le plus juste, si vous le jugez sans miséricorde[^6]. “ Si vous avez trouvé des taches dans le soleil",
+   "traducao": "ai do homem, mesmo o mais justo, se o julgardes sem misericórdia[^6].” Se achastes manchas no sol",
+   "nota": "aspa [«traducao» acertada por R-v73-03]"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "“ Ah ! notre mère, que vous est-il donc arrivé ; craignez-vous encore la mort",
+   "traducao": "“Ah! nossa madre, que lhe aconteceu então; teme ainda a morte",
+   "nota": "«a senhora»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "“ Non, lui dit le prophète, le Seigneur me l’a défendu ; quand bien même vous me donneriez la moitié de votre royaume, je ne le ferais pas. ”",
+   "traducao": "“Não, disse-lhe o profeta, o Senhor mo proibiu; ainda que me desses a metade do teu reino, não o faria.”",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "une bonne pensée, un bon désir, c’est-à-dire, désirer faire quelque bonne oeuvre, quand bien même on ne pourrait la faire",
+   "traducao": "um bom pensamento, um bom desejo, isto é, desejar fazer alguma boa obra, ainda que não pudéssemos fazê-la",
+   "nota": "«se»"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "Voyez ce que dit à ce sujet Albert le Grand",
+   "traducao": "Vede o que diz a esse respeito Alberto Magno",
+   "nota": "Alberto"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "“ Mon père, lui répondit cet homme, vous me présentez une chose dont je ne fais point usage, quoique vous me voyiez avec un corps.",
+   "traducao": "“Meu padre, respondeu-lhe esse homem, o senhor me apresenta uma coisa de que não faço uso, embora me veja com um corpo.",
+   "nota": "«o senhor»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "“ Je veux que le Seigneur me punisse, si vous ne mourez pas aujourd’hui. ”",
+   "traducao": "“Quero que o Senhor me castigue, se não morreres hoje.”",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "“ Quoi ! vous feriez mourir Jonathas, lui qui vient de sauver Israël !",
+   "traducao": "“Quê! o senhor faria morrer Jônatas, ele que acaba de salvar Israel!",
+   "nota": "«o senhor»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Saül, son père",
+   "traducao": "Saul, seu pai",
+   "nota": "Saul"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "Voyez, M.F., l’on peut gagner quatorze indulgences plénières en faisant le chemin de la croix[^13].",
+   "traducao": "Vede, meus irmãos, podemos ganhar catorze indulgências plenárias fazendo a Via-Sacra[^13].",
+   "nota": "«podemos»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "“ Puisque vous avez le bonheur de retourner sur la terre, je vous prie de m’aider et de me soulager",
+   "traducao": "“Já que tens a felicidade de voltar à terra, peço-te que me ajudes e me alivies",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "– Mais, lui ai-je répondu, comment pourrai-je vous procurer ce bonheur ?",
+   "traducao": "– Mas, respondi-lhe, como poderei proporcionar-lhe essa felicidade?",
+   "nota": "«o senhor»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "“ Mon ami, que je souffre ! Va trouver l’évêque Hincmar, dis lui que je souffre",
+   "traducao": "“Meu amigo, como sofro! Vai ter com o bispo Hincmar, dize-lhe que sofro",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "Je m’en approchai, dit le Père Bernold, j’ai vu des beautés et des délices que le langage humain ne peut exprimer[^17]. ”",
+   "traducao": "Aproximei-me dela, disse o Padre Bernold, e vi belezas e delícias que a linguagem humana não pode exprimir[^17].”",
+   "nota": "«e vi»"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "Sainte Perpétue recommande fortement de prier pour les âmes du purgatoire.",
+   "traducao": "Santa Perpétua recomenda fortemente rezar pelas almas do purgatório.",
+   "nota": "Perpétua"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "il n’y a presque personne qui ait invoqué les âmes (du purgatoire)",
+   "traducao": "quase não há ninguém que tenha invocado as almas (do purgatório)",
+   "nota": "parêntese"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "les peines qu’on y endure sont au-delà de ce que nous pourrons jamais comprendre",
+   "traducao": "as penas que ali se suportam estão além do que jamais poderemos compreender",
+   "nota": "«se»"
+  },
+  {
+   "bloco": "nota 1 1893",
+   "frances": "Horrendum est indicere in manus Dei viventis. HEBR. X, 31. Ce texte est de Saint Paul et non de David.",
+   "traducao": "Horrendum est indicere in manus Dei viventis. Hb 10,31. Este texto é de São Paulo e não de Davi.",
+   "nota": "latim"
+  },
+  {
+   "bloco": "nota 4 1893",
+   "frances": "II REG. XXIV.",
+   "traducao": "2Rs 24.",
+   "nota": "«2Rs»"
+  },
+  {
+   "bloco": "nota 9 1893",
+   "frances": "III REG. XIII.",
+   "traducao": "3Rs 13.",
+   "nota": "«3Rs»"
+  },
+  {
+   "bloco": "nota 11 1893",
+   "frances": "Exemple cité par le Père Lejeune, dans son sermon De le justice de Dieu dans le purgatoire, t. VI, p.447.",
+   "traducao": "Exemplo citado pelo Padre Lejeune, no seu sermão Da justiça de Deus no purgatório, t. VI, p.447.",
+   "nota": "título"
+  },
+  {
+   "bloco": "nota 13 1883",
+   "frances": "Recueil de Prières et d’Œuvres Pies auxquelles les Souverains Pontifes ont attaché des Indulgences, par Mgr Prinzivalli (13e édition).",
+   "traducao": "Recueil de Prières et d’Œuvres Pies auxquelles les Souverains Pontifes ont attaché des Indulgences, por Mons. Prinzivalli (13ª edição).",
+   "nota": "título"
+  },
+  {
+   "bloco": "nota 14 1883",
+   "frances": "Ici, une note marginale du vénérable, malheureusement effacée.",
+   "traducao": "Aqui, uma nota marginal do venerável, infelizmente apagada.",
+   "nota": "apagada"
+  }
+ ],
+ "exames": {
+  "paragrafo 7: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 17 e o português 15. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 11: razao": "O parágrafo 11 é curto (49 palavras no francês e 38 na tradução, razão 0,78). A diferença vem das contrações do português («par la prière et les aumônes» → «pela oração e pelas esmolas», «par les indulgences» → «pelas indulgências», «par le saint sacrifice» → «pelo santo sacrifício»). Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "nota 1 1893: francês": "A palavra «est» pertence ao latim da Vulgata, «Horrendum est indicere in manus Dei viventis.», que fica como a edição dá.",
+  "nota 13 1883: francês": "As palavras «des» e «les» pertencem ao título francês da obra citada, «Recueil de Prières et d’Œuvres Pies auxquelles les Souverains Pontifes ont attaché des Indulgences», que fica em francês entre colchetes, como a edição dá."
+ }
+}

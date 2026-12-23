@@ -115,6 +115,7 @@ export function resolver(dia, opcaoId) {
     substitutas,
     notas,
     celebracao: cel,
+    data: dia.data,
   };
 }
 

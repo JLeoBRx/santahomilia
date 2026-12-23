@@ -1,0 +1,540 @@
+{
+ "_leia": "Conferência da tradução de um sermão (Etapa 2): a segunda leitura com o francês, as mudanças que ela fez, as dúvidas de tradução e o exame de cada aviso da verificação automática (traducao.py). Os hashes amarram o registro aos dois textos: se um mudar, a conferência tem de ser refeita.",
+ "sermao": "v68",
+ "tarefa": "2-15",
+ "data": "2026-12-22",
+ "original": "frances/v68.txt",
+ "traducao": "portugues/v68.txt",
+ "sha256_original": "3039f84b3302b244e395b016c865909995700f711d27debdeb8c08cfc604b3ba",
+ "sha256_traducao": "1184a6476636c888d293bf9c3662577e1a0e30864dc041cba6efe1ed46eb098e",
+ "como": "Tradução e segunda leitura do projeto (inteligência artificial), parágrafo a parágrafo, ao lado do francês; verificação automática com traducao.py. Não substitui revisão humana independente.",
+ "paragrafos_conferidos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12
+ ],
+ "notas_conferidas": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "mudancas_na_segunda_leitura": [
+  {
+   "bloco": "paragrafo 1",
+   "antes": "Mas emprestai-me a vossa atenção",
+   "depois": "Mas prestai-me a vossa atenção",
+   "motivo": "R-v68-01 (revisor): «prêtez-moi votre attention»: em português, «prestar atenção»; «emprestar» é decalque"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "antes": "entretendo-vos do objeto",
+   "depois": "falando-vos do objeto",
+   "motivo": "R-v68-02 (revisor): «en vous entretenant de»: decalque"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "“Levantai-vos, diz o Espírito Santo, saí do seio de vossa mãe, vós que sois a minha mais querida, assim como a minha mais bela amante, vinde, terna pomba, cuja pureza e modéstia são sem iguais, mostrai-vos sobre a terra, aparecei ao mundo, como aquela que deve embelezar o céu e tornar a terra feliz. Vinde e aparecei com todo o brilho com que Deus vos adornou, pois sois a mais bela obra do vosso Criador.”",
+   "depois": "“Levanta-te, diz o Espírito Santo, sai do seio de tua mãe, tu que és a minha mais querida, assim como a minha mais bela amante, vem, terna pomba, cuja pureza e modéstia são sem iguais, mostra-te sobre a terra, aparece ao mundo, como aquela que deve embelezar o céu e tornar a terra feliz. Vem e aparece com todo o brilho com que Deus te adornou, pois és a mais bela obra do teu Criador.”",
+   "motivo": "R-v68-03 (revisor): responde G-02: fala a uma só pessoa, sem deferência da lista (6.2; R-L3-01); o vocativo «tendre colombe» marca o singular, e o Cântico (Ct 2,10) está em «tu» nas Bíblias, como a parábola do v31 §16"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "à lua no seu cheio",
+   "depois": "à lua na sua plenitude",
+   "motivo": "R-v68-04 (revisor): «dans son plein»: decalque"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "E como, direis?",
+   "depois": "E como, dir-me-eis?",
+   "motivo": "R-v68-05 (revisor): responde G-08: «me direz-vous» → «dir-me-eis» (6.2)"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "quis fazer-lhe conhecer de antemão",
+   "depois": "quis dar-lhe a conhecer de antemão",
+   "motivo": "R-v68-06 (revisor): «lui faire connaître»: «dar a conhecer» (como R-v59-10)"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "serão um dia furados e cravados",
+   "depois": "serão um dia traspassados e cravados",
+   "motivo": "R-v68-07 (revisor): «percés»: «traspassar», como nos sermões já fechados"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "será furada por uma cruel coroa",
+   "depois": "será traspassada por uma cruel coroa",
+   "motivo": "R-v68-08 (revisor): como R-v68-07"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "os suplícios que se deviam fazer o seu Filho suportar",
+   "depois": "os suplícios que deviam fazer o seu Filho suportar",
+   "motivo": "R-v68-09 (revisor): «qu'on devait faire endurer»: sem «se» indeterminado com infinitivo e objeto; 3ª pessoa do plural (R-v41-09)"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "poupai, por favor, esse povo",
+   "depois": "poupai, se vos apraz, esse povo",
+   "motivo": "R-v68-10 (revisor): «s'il vous plaît» dito a Deus → «se vos apraz» (6.2)"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "os ataques que o demônio lhes dava",
+   "depois": "os ataques que o demônio lhes movia",
+   "motivo": "R-v68-11 (revisor): «livrer des attaques»: «dar ataques» lê-se como acessos"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "Meu Filho, disse-lhe ela, graça ainda",
+   "depois": "Meu Filho, diz-lhe ela, graça ainda",
+   "motivo": "R-v68-12 (revisor): o relato está no presente («Faz o que fez esse bom jardineiro, lança-se aos pés»)"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "Meu Filho, disse-lhe ela a cada instante",
+   "depois": "Meu Filho, diz-lhe ela a cada instante",
+   "motivo": "R-v68-13 (revisor): «lui dit-elle à chaque instant»: presente"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "À medida que entra na igreja",
+   "depois": "No momento em que entra na igreja",
+   "motivo": "R-v68-14 (revisor): «A mesure qu'elle entre»: aqui é o instante, não a proporção"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "abandonar-me-ia ele para sempre?",
+   "depois": "ter-me-ia ele abandonado para sempre?",
+   "motivo": "R-v68-15 (revisor): «m'aurait-il abandonné»: condicional passado"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "vai apresentar-se toda trêmula à porta da igreja",
+   "depois": "vai apresentar-se de novo, toda trêmula, à porta da igreja",
+   "motivo": "R-v68-16 (revisor): «se représenter»: ela volta à porta"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "Quando se ama alguém, estima-se feliz de ter dele",
+   "depois": "Quando amamos alguém, estimamo-nos felizes de ter dele",
+   "motivo": "R-v68-17 (revisor): «se» indeterminado com verbo pronominal; 1ª pessoa do plural, como o «se amamos» que segue (R-v41-09)"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "devemos fazer disso uma honra e um dever de ter em nossas casas",
+   "depois": "devemos ter por honra e por dever possuir em nossas casas",
+   "motivo": "R-v68-18 (revisor): «nous faire un honneur et un devoir d'avoir»: decalque; «ter por honra», como R-v64-10"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "para a pôr na terra",
+   "depois": "para a sepultar",
+   "motivo": "R-v68-19 (revisor): «mettre en terre»: decalque"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "Teriam de bom grado impedido",
+   "depois": "Tê-lo-iam de bom grado impedido",
+   "motivo": "R-v68-20 (revisor): «l'auraient… empêché»: faltava o objeto"
+  },
+  {
+   "bloco": "nota 10 1893",
+   "antes": "RIBADENERIA, em 6 de maio.",
+   "depois": "RIBADENERIA, au 6 mai.",
+   "motivo": "R-v68-21 (revisor): referência só de nome e data: fica em francês, como a edição dá, com a grafia da nota (ponto 5 do ciclo 5; R-v46-30; v37 G-08); a grafia «RIBADENERIA» fica (G-06)"
+  },
+  {
+   "bloco": "nota 11 1893",
+   "antes": "RIBADENERIA, em 9 de outubro. –",
+   "depois": "RIBADENERIA, au 9 octobre. –",
+   "motivo": "R-v68-22 (revisor): como R-v68-21: a referência fica em francês e a frase que a segue se traduz (v53 nota 10; ponto 5 do ciclo 5)"
+  }
+ ],
+ "duvidas_de_traducao": [
+  {
+   "bloco": "paragrafo 1",
+   "frances": "les dons et les grâces renfermés dans la Médiatrice que Dieu a préparée aux hommes",
+   "traducao": "os dons e as graças encerrados na Medianeira que Deus preparou aos homens",
+   "nota": "«Medianeira»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Mais prêtez-moi votre attention ; car, vous parler de Marie, n’est-ce pas intéresser vos cœurs",
+   "traducao": "Mas prestai-me a vossa atenção; pois, falar-vos de Maria, não é interessar os vossos corações",
+   "nota": "afirmativa [«traducao» acertada por R-v68-01]"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "Tantôt ils l’appellent l’Étoile du matin",
+   "traducao": "Ora a chamam a Estrela da manhã",
+   "nota": "«Estrela da manhã»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "parce que c’est de vous qu’il nous est né ce Soleil de justice",
+   "traducao": "porque é de vós que nos nasceu esse Sol de justiça",
+   "nota": "«Sol de justiça»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "“ Levez-vous, dit l’Esprit-Saint, sortez du sein de votre mère, vous qui êtes ma plus chère",
+   "traducao": "“Levanta-te, diz o Espírito Santo, sai do seio de tua mãe, tu que és a minha mais querida",
+   "nota": "«vós» [«traducao» acertada por R-v68-03]"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "“ Va délivrer mon peuple, qui gémit sous la tyrannie de Pharaon ; va lui annoncer",
+   "traducao": "“Vai libertar o meu povo, que geme sob a tirania do Faraó; vai anunciar-lhe",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "Dieu, M.F., ne devait-il pas dire à Marie, comme à Moïse[^5]",
+   "traducao": "Deus, meus irmãos, não devia dizer a Maria, como a Moisés[^5]",
+   "nota": "pergunta aberta"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "le saint évêque de Genève",
+   "traducao": "o santo bispo de Genebra",
+   "nota": "«Genebra»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "Et comment, me direz-vous ?",
+   "traducao": "E como, dir-me-eis?",
+   "nota": "«direis» [«traducao» acertada por R-v68-05]"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "Jésus-Christ a fait (éprouver) en particulier à sa Mère",
+   "traducao": "Jesus Cristo fez (experimentar) em particular à sua Mãe",
+   "nota": "parêntese"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "pourquoi laissez-vous cet arbre occuper la place d’un autre qui en porterait ? coupez-le et jetez-le au feu.",
+   "traducao": "por que deixas essa árvore ocupar o lugar de outra que o desse? corta-a e lança-a ao fogo.",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "si l’année prochaine, lorsque vous viendrez, il n’a point de fruit",
+   "traducao": "se no ano que vem, quando vieres, não houver fruto",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "“ Remerciez la sainte Vierge, sans elle depuis longtemps nous vous tiendrions en enfer",
+   "traducao": "“Agradece à Santa Virgem, sem ela há muito tempo te teríamos no inferno",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Voici ce que nous lisons dans la vie de Monsieur de Q…..",
+   "traducao": "Eis o que lemos na vida do senhor de Q…..",
+   "nota": "«o senhor»"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "Écoutez ce que nous dit saint Anselme : “ Ceux qui seront assez malheureux pour mépriser la Mère",
+   "traducao": "Escutai o que nos diz Santo Anselmo: “Os que forem bastante infelizes para desprezar a Mãe",
+   "nota": "«Anselmo»"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "O aveuglement ! .... Ne pas aimer celle qui ne veut que notre bonheur",
+   "traducao": "Ó cegueira!... Não amar aquela que só quer a nossa felicidade",
+   "nota": "pontos"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "Eh quoi ! M.F., après tout ce que nous venons de dire, nous n’aimerions pas Marie",
+   "traducao": "Como, meus irmãos, depois de tudo o que acabamos de dizer, não amaríamos Maria",
+   "nota": "«Como,»"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "des “ sépulcres blanchis, des hypocrites, des races de vipères, des vipereaux, qui déchirent le sein de leur mère. ”",
+   "traducao": "“sepulcros caiados, hipócritas, raças de víboras, filhotes de víbora, que dilaceram o seio de sua mãe.”",
+   "nota": "«filhotes»"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "et qu’on (prononçât) son saint nom avec beaucoup de respect",
+   "traducao": "e que se (pronunciasse) o seu santo nome com muito respeito",
+   "nota": "parêntese"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "Combien de fois ne s’est-elle pas écriée comme le prophète",
+   "traducao": "Quantas vezes não exclamou, como o profeta",
+   "nota": "pergunta aberta"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "Que conclure de tout cela, M.F. ?",
+   "traducao": "Que concluir de tudo isso, meus irmãos?",
+   "nota": "«M.F. ?»"
+  },
+  {
+   "bloco": "nota 6 1893",
+   "frances": "ECCLE. VII, 2.",
+   "traducao": "Ecl 7,2.",
+   "nota": "«Ecl»"
+  },
+  {
+   "bloco": "nota 7 1893",
+   "frances": "Luc. II, 33.",
+   "traducao": "Lc 2,33.",
+   "nota": "versículo"
+  },
+  {
+   "bloco": "nota 10 1893",
+   "frances": "RIBADENERIA, au 6 mai.",
+   "traducao": "RIBADENERIA, au 6 mai.",
+   "nota": "grafia [«traducao» acertada por R-v68-21]"
+  },
+  {
+   "bloco": "nota 11 1893",
+   "frances": "RIBADENERIA, au 9 octobre.",
+   "traducao": "RIBADENERIA, au 9 octobre.",
+   "nota": "grafia [«traducao» acertada por R-v68-22]"
+  }
+ ],
+ "avisos_examinados": {
+  "nota 9 1893: francês": {
+   "aviso": "palavras francesas na tradução: des",
+   "exame": "As palavras «des» pertencem ao título da obra, «Vie des Pères du désert», que fica em francês como a edição dá, e como nas notas dos sermões anteriores; a tradução da nota é só a referência «t.V, p.381»."
+  },
+  "paragrafo 12: frases": {
+   "aviso": "frases 27 no francês, 25 na tradução",
+   "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 27 e o português 25. A diferença de 2 vem de: «Hélas !» (0), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (2) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  },
+  "paragrafo 5: frases": {
+   "aviso": "frases 26 no francês, 24 na tradução",
+   "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 26 e o português 24. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  },
+  "paragrafo 6: frases": {
+   "aviso": "frases 38 no francês, 34 na tradução",
+   "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 38 e o português 34. A diferença de 4 vem de: «Hélas !» (1), «Eh bien !» (2) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  },
+  "paragrafo 9: frases": {
+   "aviso": "frases 19 no francês, 17 na tradução",
+   "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 19 e o português 17. A diferença de 2 vem de: «Hélas !» (0), «Eh bien !» (0) e «Eh quoi !» (1), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida. Uma frase a mais no francês, além do «Eh quoi !» (que o português junta à frase seguinte): os quatro pontos de «O aveuglement ! ....», que a ferramenta conta como uma frase à parte; o português traz «Ó cegueira!...» numa só."
+  }
+ },
+ "medidas": [
+  {
+   "bloco": "paragrafo 1",
+   "palavras": [
+    310,
+    298
+   ],
+   "razao": 0.96,
+   "frases": [
+    11,
+    11
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 2",
+   "palavras": [
+    199,
+    189
+   ],
+   "razao": 0.95,
+   "frases": [
+    4,
+    4
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 3",
+   "palavras": [
+    607,
+    611
+   ],
+   "razao": 1.01,
+   "frases": [
+    18,
+    18
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 4",
+   "palavras": [
+    365,
+    347
+   ],
+   "razao": 0.95,
+   "frases": [
+    14,
+    14
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 5",
+   "palavras": [
+    586,
+    557
+   ],
+   "razao": 0.95,
+   "frases": [
+    26,
+    24
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 6",
+   "palavras": [
+    785,
+    717
+   ],
+   "razao": 0.91,
+   "frases": [
+    38,
+    34
+   ],
+   "mf_irmaos": [
+    6,
+    6
+   ]
+  },
+  {
+   "bloco": "paragrafo 7",
+   "palavras": [
+    503,
+    494
+   ],
+   "razao": 0.98,
+   "frases": [
+    23,
+    23
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 8",
+   "palavras": [
+    294,
+    272
+   ],
+   "razao": 0.93,
+   "frases": [
+    10,
+    10
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 9",
+   "palavras": [
+    444,
+    416
+   ],
+   "razao": 0.94,
+   "frases": [
+    19,
+    17
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 10",
+   "palavras": [
+    300,
+    281
+   ],
+   "razao": 0.94,
+   "frases": [
+    10,
+    10
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 11",
+   "palavras": [
+    425,
+    392
+   ],
+   "razao": 0.92,
+   "frases": [
+    20,
+    19
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 12",
+   "palavras": [
+    558,
+    527
+   ],
+   "razao": 0.94,
+   "frases": [
+    27,
+    25
+   ],
+   "mf_irmaos": [
+    4,
+    4
+   ]
+  }
+ ]
+}

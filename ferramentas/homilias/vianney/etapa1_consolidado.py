@@ -31,6 +31,8 @@ TOMOS = (1, 2, 3, 4)
 # última camada de mudança nos sermões no fechamento da Etapa 1: o texto «logo depois dela» é o do fechamento, mesmo que
 # camadas futuras sejam acrescentadas. Na 1C3-07 era a 1C3-06 (fica em «sermoes_na_1C3_07»); a 1C3-08 corrigiu v70
 ULTIMA_CAMADA = '1C3-08'
+# correções depois do encerramento (Etapa 2, como a 2-19 em v04): camadas depois da ULTIMA_CAMADA, com o seu próprio
+# registro; o consolidado fica como no encerramento (textos logo depois da ULTIMA_CAMADA e palavras de antes delas)
 CAMADA_NA_1C3_07 = '1C3-06'
 ATUALIZACOES = [
     O([('data', '2026-12-19'), ('tarefa', '1C3-08'),
@@ -95,17 +97,26 @@ def catalogo():
         return json.load(f, object_pairs_hook=O)['sermoes']
 
 
+def depois_do_encerramento():
+    """as camadas depois da ULTIMA_CAMADA (correções posteriores ao encerramento), na ordem"""
+    cs = jl('camadas-posteriores.json')['camadas']
+    ids = [c['id'] for c in cs]
+    return cs[ids.index(ULTIMA_CAMADA) + 1:] if ULTIMA_CAMADA in ids else []
+
+
 def corpus(cat):
     no, sem = Counter(), 0
+    # «palavras» do catálogo de agora, menos o que as correções depois do encerramento mudaram (o seu registro guarda as de antes)
+    pos = sum(x['depois'] - x['antes'] for c in depois_do_encerramento() for x in jl(os.path.join(V, c['registro'])).get('palavras', {}).values())
     for s in cat:
-        _, notas = separar(ler(s['codigo']))
+        _, notas = separar(camadas_1883.depois_de(s['codigo'], ULTIMA_CAMADA) if depois_do_encerramento() else ler(s['codigo']))
         for n in notas:
             no[n['origem']] += 1
             sem += n['num'] is None
     return O([('sermoes', len(cat)), ('de_1883', sum(1 for s in cat if not s['inedito'])),
               ('de_1883_por_tomo', O((str(t), sum(1 for s in cat if s['tomo'] == t and not s['inedito'])) for t in TOMOS)),
               ('ineditos', [s['codigo'] for s in cat if s['inedito']]),
-              ('paragrafos', sum(s['paragrafos'] for s in cat)), ('palavras', sum(s['palavras'] for s in cat)),
+              ('paragrafos', sum(s['paragrafos'] for s in cat)), ('palavras', sum(s['palavras'] for s in cat) - pos),
               ('notas', sum(no.values())), ('notas_sem_chamada', sem),
               ('notas_por_origem', O(sorted(no.items())))])
 
@@ -183,7 +194,10 @@ def tarefas_1c3():
 
 def camadas():
     out = []
+    pos = {c['id'] for c in depois_do_encerramento()}
     for c in jl('camadas-posteriores.json')['camadas']:
+        if c['id'] in pos:
+            continue
         its = jl(os.path.join(V, c['registro']))['itens']
         out.append(O([('id', c['id']), ('registro', c['registro']), ('trocas', len(its)), ('sermoes', len({x['codigo'] for x in its}))]))
     return out

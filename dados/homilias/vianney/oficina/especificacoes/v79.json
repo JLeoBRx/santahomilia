@@ -1,0 +1,197 @@
+{
+ "mudancas": [
+  {
+   "bloco": "paragrafo 3",
+   "antes": "não como um castigo, mas como uma graça",
+   "depois": "não como uma punição, mas como uma graça",
+   "motivo": "R-v79-01 (revisor): «non comme une punition… la mort, non comme un châtiment»: o francês usa duas palavras; «punição» já está no v14, v35 e v44, e o segundo fica «castigo»."
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "o óleo de oliveira é ainda",
+   "depois": "o óleo de oliva é ainda",
+   "motivo": "R-v79-02 (revisor): «l’huile d’olives» é o óleo do fruto, «óleo de oliva»; «oliveira» é a árvore (o ramo de oliveira, mais adiante, fica)."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "acharam-se melhores!",
+   "depois": "sentiram-se melhor!",
+   "motivo": "R-v79-03 (revisor): «se sont trouvés mieux»: sentir-se melhor de saúde; «melhores», adjetivo, diria que ficaram pessoas melhores."
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "Não é preciso, porém, deixar-se levar ao desespero, por mais miseráveis que sejamos;",
+   "depois": "Não devemos, porém, deixar-nos levar ao desespero, por mais miseráveis que sejamos;",
+   "motivo": "R-v79-04 (revisor): «Il ne faut pas cependant se laisser aller»: proibição, não falta de necessidade (R-v42-10, lição 4 do ciclo 4); o «sejamos» da mesma frase pede a primeira do plural."
+  },
+  {
+   "bloco": "paragrafo 24",
+   "antes": "e tantas curiosidades, por que o pecado entrou",
+   "depois": "e tantas curiosidades, pelos quais o pecado entrou",
+   "motivo": "R-v79-05 (revisor): «par lesquels»: o relativo «pelos quais»; «por que» se leria «por que motivo»."
+  },
+  {
+   "bloco": "paragrafo 27",
+   "antes": "para examinar todos os seus pregueados e dobras[^14]",
+   "depois": "para examinar todas as suas dobras e redobras[^14]",
+   "motivo": "R-v79-06 (revisor): «tous les plis et replis»: a locução portuguesa é «dobras e redobras»; «pregueados» é termo de costura."
+  },
+  {
+   "bloco": "paragrafo 28",
+   "antes": "e que trazia dois ou três fios de colares;",
+   "depois": "e que trazia essas duas ou três fileiras de golas;",
+   "motivo": "R-v79-07 (revisor): «ces deux ou trois rangs de collerettes»: a «collerette» é a gola de renda franzida, não o colar (as joias vêm antes, «de riches bijoux»); o «ces» fica."
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "epigrafe",
+   "frances": "vous avez, ô Dieu, changé sa couche dans son infirmité.",
+   "traducao": "vós, ó Deus, mudastes a sua cama na sua enfermidade.",
+   "nota": "«vós»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "II veut bien, ce tendre et aimable Sauveur",
+   "traducao": "Ele se digna, esse terno e amável Salvador",
+   "nota": "«II»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "“ nous irons nous ensevelir dans la maison de notre éternité[^1]. ”",
+   "traducao": "“iremos sepultar-nos na casa da nossa eternidade[^1].”",
+   "nota": "«Ecl 5»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "N’est-ce pas lorsque nous sommes étendus sur ce lit de douleur, que nous pleurons des péchés, que peut-être sans une longue maladie, nous n’aurions jamais pleurés.",
+   "traducao": "É quando estamos estendidos nesse leito de dor que choramos pecados que, talvez sem uma longa doença, jamais tivéssemos chorado.",
+   "nota": "negativa"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "verront que les maladies leur ont gagné[^3] un grand nombre d’années de purgatoire",
+   "traducao": "verão que as doenças lhes ganharam[^3] grande número de anos de purgatório",
+   "nota": "nota 3"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "l’huile sainte, bénite par l’évêque",
+   "traducao": "o óleo santo, bento pelo bispo",
+   "nota": "«óleo»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "c’est comme si nous voyons un ange venir nous annoncer",
+   "traducao": "é como se víssemos um anjo vir anunciar-nos",
+   "nota": "subjuntivo"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "Si vous me demandez dans quel temps il faut avoir recours à ce sacrement ? je vous dirai, que c’est lorsque",
+   "traducao": "Se me perguntais em que tempo é preciso recorrer a esse sacramento? dir-vos-ei que é quando",
+   "nota": "«?»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "Les pères et mères, les maîtres et maîtresses",
+   "traducao": "Os pais e mães, os patrões e patroas",
+   "nota": "«patroas»"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "dire vous-mômes de ces paroles impies",
+   "traducao": "dizer vós mesmos palavras ímpias como estas",
+   "nota": "«mômes»"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "“ Il peut partir, ses bottes sont engraissées, ou encore : Il est… ” c’est se railler des choses saintes.",
+   "traducao": "“Pode partir, as suas botas estão engraxadas, ou ainda: Ele está…” é zombar das coisas santas.",
+   "nota": "«engraxadas»"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "une petite fille qui venait du catéchisme lui dit : “ Mon père, le médecin dit que vous allez mourir ; ma mère pleure dans sa chambre, personne ne vous parle de vous confesser ; monsieur le curé nous a dit que c’était un grand péché que de laisser mourir une personne sans sacrements, voulez-vous que je le fasse venir ? ”",
+   "traducao": "uma menininha que voltava do catecismo lhe disse: “Meu pai, o médico diz que vais morrer; a minha mãe chora no quarto dela, ninguém te fala de te confessares; o senhor pároco nos disse que era um grande pecado deixar morrer uma pessoa sem sacramentos, queres que eu o mande vir?”",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "une grande dévotion à sainte Barbe",
+   "traducao": "grande devoção a Santa Bárbara",
+   "nota": "«Bárbara»"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "saint Malachie, archevêque de Cologne",
+   "traducao": "São Malaquias, arcebispo de Colônia",
+   "nota": "nota 11"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "peut-être que le bon Dieu se laissera toucher",
+   "traducao": "talvez o bom Deus se deixe comover",
+   "nota": "subjuntivo"
+  },
+  {
+   "bloco": "paragrafo 23",
+   "frances": "“ Ah ! mon ami, n’attendez pas d’être comme moi pour faire le bien !... si Dieu me rendait la santé, oh ! que ma vie serait bien plus chrétienne qu’elle n’a été jusqu’à présent !",
+   "traducao": "“Ah! meu amigo, não esperes ser como eu para fazer o bem!... se Deus me devolvesse a saúde, oh! como a minha vida seria muito mais cristã do que foi até agora!",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 23",
+   "frances": "Ah ! priez Dieu qu’il veuille me pardonner !... ”",
+   "traducao": "Ah! pede a Deus que queira perdoar-me!...”",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 24",
+   "frances": "semble lui dire : “ Mon ami, profitez bien du peu de temps qui vous reste, si vous ne revenez pas, c’est la dernière grâce que le bon Dieu vous accorde en ce monde. ”",
+   "traducao": "parece dizer-lhe: “Meu amigo, aproveita bem o pouco tempo que te resta, se não voltares, é a última graça que o bom Deus te concede neste mundo.”",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 24",
+   "frances": "“ Fermez ces yeux qui, tant de fois, se sont ouverts sur des objets impurs, et qui ont ainsi perdu votre âme ; refusez-leur pour un instant la lumière",
+   "traducao": "“Fecha esses olhos que, tantas vezes, se abriram sobre objetos impuros, e que assim perderam a tua alma; recusa-lhes por um instante a luz",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 25",
+   "frances": "qui croyait être la seule bien faite, Ces oreilles autrefois ornées d’or ou de diamants",
+   "traducao": "que se julgava a única bem feita, Esses ouvidos outrora ornados de ouro ou de diamantes",
+   "nota": "frase"
+  },
+  {
+   "bloco": "paragrafo 26",
+   "frances": "Faites à cette pécheresse, la grâce de ne jamais entendre ces foudroyantes paroles que tout réprouvé entendra un jour sortir de votre bouche : “ Retirez-vous de moi, maudits, allez au feu éternel. ”",
+   "traducao": "Fazei a esta pecadora a graça de nunca ouvir essas fulminantes palavras que todo réprobo ouvirá um dia sair da vossa boca: “Retirai-vos de mim, malditos, ide para o fogo eterno.”",
+   "nota": "aspas"
+  },
+  {
+   "bloco": "paragrafo 27",
+   "frances": "“ Mon Dieu, dit le prêtre, pardonnez à cette malheureuse tous les péchés",
+   "traducao": "“Meu Deus, diz o sacerdote, perdoai a esta infeliz todos os pecados",
+   "nota": "aspa"
+  },
+  {
+   "bloco": "nota 11 1893",
+   "frances": "Sur ce miracle ainsi rapporté par le Saint",
+   "traducao": "Sobre esse milagre assim relatado pelo Santo",
+   "nota": "nota"
+  },
+  {
+   "bloco": "nota 10 1893",
+   "frances": "Ibid, XXVI, 39.",
+   "traducao": "Ibid, 26,39.",
+   "nota": "«Ibid,»"
+  }
+ ],
+ "exames": {
+  "paragrafo 6: frases": "Contei as frases dos dois lados: o francês tem 18 e a tradução 16. A diferença vem de dois pontos finais que a ferramenta conta no francês e não na tradução: o ponto da abreviatura «M.F.» em «Moment précieux, M.F. !» e o «Hélas !» de «Hélas ! que d’âmes sont en enfer», que em português fica «Ai, quantas almas…», ligado à frase seguinte. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 16: frases": "Contei as frases dos dois lados: o francês tem 9 e a tradução 7. A diferença vem dos dois «Hélas !» do parágrafo («Hélas ! que de maîtres sont coupables…» e «Hélas ! qu’il y en a peu !...»), que em português ficam «Ai, quantos patrões…» e «Ai, como são poucos!...», ligados à frase seguinte. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "nota 6 1893: francês": "A única palavra francesa é a do título «Vie des Pères du désert», que fica em francês, como a edição e como nos sermões já traduzidos (v36, v40 a v42)."
+ }
+}

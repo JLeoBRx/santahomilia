@@ -1,0 +1,422 @@
+{
+ "mudancas": [
+  {
+   "bloco": "paragrafo 10",
+   "antes": "eles, dirigindo-se a ele mesmo sem o conhecer, ele lhes deu boa mesa",
+   "depois": "tendo-se estes dirigido a ele mesmo sem o conhecer, ele lhes deu boa mesa",
+   "motivo": "Segunda leitura: o francês é «ceux-ci s’étant adressés à lui-même sans le connaître»: o sujeito é «estes» (os arqueiros), com gerúndio composto; o rascunho anterior deixava dois sujeitos soltos"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "Meu amigo, não contais por nada afastar de vós o Espírito Santo, diminuir em vós a fonte das graças para a vossa salvação? Não contais por nada atrair a maldição do céu sobre os vossos pobres filhos? Não contais por nada tomar",
+   "depois": "Meu amigo, não contas por nada afastar de ti o Espírito Santo, diminuir em ti a fonte das graças para a tua salvação? Não contas por nada atrair a maldição do céu sobre os teus pobres filhos? Não contas por nada tomar",
+   "motivo": "Revisão 1 (R-v37-01): «mon ami» é a marca de singular (R-L3-01; lição 5 do ciclo 3 foi lida ao contrário): a fala vai de «Meu amigo» até antes do «Meu Deus!»."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "não temos a coragem de vos fazer morrer, vós nos recebestes bem demais; ficai aí, diremos ao imperador que não vos achamos.”",
+   "depois": "não temos a coragem de te fazer morrer, tu nos recebeste bem demais; fica aí, diremos ao imperador que não te achamos.”",
+   "motivo": "Revisão 1 (R-v37-01): os arqueiros falam a UM só homem, Santo Antimo: «tu» (seção 6.2, R-L3-01); as respostas do santo a eles ficam em «vós»."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "como poderíamos fazer-vos morrer, depois de nos terdes tratado com (tanta) bondade e liberalidade? Não, não podemos; diremos ao imperador que, apesar de todas as nossas buscas, não pudemos achar-vos.”",
+   "depois": "como poderíamos fazer-te morrer, depois de nos teres tratado com (tanta) bondade e liberalidade? Não, não podemos; diremos ao imperador que, apesar de todas as nossas buscas, não pudemos achar-te.”",
+   "motivo": "Revisão 1 (R-v37-01): os soldados falam a UM só homem, Fócas: «tu» (seção 6.2, R-L3-01); «Sou eu este Fócas que procurais» é do santo aos soldados e fica em «vós»."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "É mesmo verdade que não vendestes o terreno da vossa terra senão por isso?",
+   "depois": "É mesmo verdade que não vendeste o terreno da tua terra senão por isso?",
+   "motivo": "Revisão 1 (R-v37-01): São Pedro a Safira, só a ela: «tu» (seção 6.2, R-L3-01); a fala aos dois («vos encheu o coração») fica em «vós»."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "Como o vosso marido, vós (vos) pusestes de acordo para enganar o Espírito do Senhor;",
+   "depois": "Como o teu marido, tu (te) puseste de acordo para enganar o Espírito do Senhor;",
+   "motivo": "Revisão 1 (R-v37-01): mesma fala de São Pedro a Safira: «tu»; o parêntese de 1883 cobre o reflexivo («(te)»)."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "pensais que podeis impor-vos ao Espírito do Senhor? Sereis punida pela vossa mentira como o vosso marido.",
+   "depois": "pensas que podes iludir o Espírito do Senhor? Serás punida pela tua mentira como o teu marido.",
+   "motivo": "Revisão 1 (R-v37-04): «en imposer à» é enganar, iludir (a edição usa o verbo com «tromper» na frase anterior); «impor-se a» é dominar; já em «tu» (R-v37-01)."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "Eis pessoas que acabam de levar o vosso marido à sepultura, e, agora, vão levar-vos a ela também.",
+   "depois": "Eis pessoas que acabam de levar o teu marido à sepultura, e, agora, vão levar-te a ela também.",
+   "motivo": "Revisão 1 (R-v37-01): fim da fala de São Pedro a Safira: «tu»."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "Meu amigo, guardai-vos bem de negar a graça que o bom Deus vos fez, para que não caiais numa desgraça, e para que a vossa humildade não vos faça cair (na) mentira;",
+   "depois": "Meu amigo, guarda-te bem de negar a graça que o bom Deus te fez, para que não caias numa desgraça, e para que a tua humildade não te faça cair (na) mentira;",
+   "motivo": "Revisão 1 (R-v37-01): «mon ami» é a marca de singular, e o santo fala a um só diácono: «tu» (seção 6.2, R-L3-01)."
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "“Senhor cura, mentir",
+   "depois": "“Senhor pároco, mentir",
+   "motivo": "Revisão 1 (R-v37-02): «curé» → «pároco» (seção 6.3); G-05 decidida."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "até o último soldo",
+   "depois": "até o último tostão",
+   "motivo": "Revisão 1 (R-v37-02): «sol/sou» → «tostão» (seção 6.3)."
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "apenas por um soldo, mentis",
+   "depois": "apenas por um tostão, mentis",
+   "motivo": "Revisão 1 (R-v37-02): «sol» → «tostão» (seção 6.3)."
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "contanto que ganheis dois soldos,",
+   "depois": "contanto que ganheis dois tostões,",
+   "motivo": "Revisão 1 (R-v37-02): «sols» → «tostões» (seção 6.3)."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "conjuraram-no, por graça, a rogar",
+   "depois": "conjuraram-no, por piedade, a rogar",
+   "motivo": "Revisão 1 (R-v37-02): «de grâce/en grâce» → «por piedade» (seção 6.3)."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "às tavernas e se encherá de vinho",
+   "depois": "às tabernas e se encherá de vinho",
+   "motivo": "Revisão 1 (R-v37-02): «cabarets» → «tabernas» (seção 6.3)."
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "Aliás, meus irmãos, não devemos preferir perder alguma coisa",
+   "depois": "Aliás, meus irmãos, devemos bem preferir perder alguma coisa",
+   "motivo": "Revisão 1 (R-v37-03): pergunta negativa fechada com ponto de 1883: sentido afirmativo, sem «?»."
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "e se o aumenta[^3]",
+   "depois": "e se aumenta[^3]",
+   "motivo": "Revisão 1 (R-v37-05): «on l’augmente» → o «o» é do «se» impessoal: «e se aumenta»."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "já não se os reconhece",
+   "depois": "já não os reconhecem",
+   "motivo": "Revisão 1 (R-v37-05): «on ne les reconnaît plus» → «já não os reconhecem»."
+  },
+  {
+   "bloco": "paragrafo 23",
+   "antes": "já não se pode corrigir-se",
+   "depois": "já não é possível corrigir-se",
+   "motivo": "Revisão 1 (R-v37-05): «on ne peut plus se corriger» → «já não é possível corrigir-se» (sem o «se» duplo)."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "se estais obrigado a falar",
+   "depois": "se estais obrigados a falar",
+   "motivo": "Revisão 1 (R-v37-06): plural do auditório (seção 6.2)."
+  },
+  {
+   "bloco": "nota 2",
+   "antes": "1Pe 2,2.",
+   "depois": "1Pd 2,2.",
+   "motivo": "Revisão 1 (R-v37-07): «1Pd» como em v07, v15 e v32."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "Ai! meus",
+   "depois": "Ai, meus",
+   "motivo": "Revisão 1 (R-v37-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "Ai! meu",
+   "depois": "Ai, meu",
+   "motivo": "Revisão 1 (R-v37-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "Pois bem! meus",
+   "depois": "Pois bem, meus",
+   "motivo": "Revisão 1 (R-v37-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "Ai! como",
+   "depois": "Ai, como",
+   "motivo": "Revisão 1 (R-v37-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "Ai! quantos",
+   "depois": "Ai, quantos",
+   "motivo": "Revisão 1 (R-v37-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "ai! meus",
+   "depois": "ai, meus",
+   "motivo": "Revisão 1 (R-v37-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "Ai! esses",
+   "depois": "Ai, esses",
+   "motivo": "Revisão 1 (R-v37-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "Ai! quem",
+   "depois": "Ai, quem",
+   "motivo": "Revisão 1 (R-v37-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "Ai! meus",
+   "depois": "Ai, meus",
+   "motivo": "Revisão 1 (R-v37-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "Ai! meus",
+   "depois": "Ai, meus",
+   "motivo": "Revisão 1 (R-v37-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "Ai! meus",
+   "depois": "Ai, meus",
+   "motivo": "Revisão 1 (R-v37-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "Ai! meus",
+   "depois": "Ai, meus",
+   "motivo": "Revisão 1 (R-v37-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "ai! meus",
+   "depois": "ai, meus",
+   "motivo": "Revisão 1 (R-v37-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "ai! meus",
+   "depois": "ai, meus",
+   "motivo": "Revisão 1 (R-v37-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "Ai! mal",
+   "depois": "Ai, mal",
+   "motivo": "Revisão 1 (R-v37-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 23",
+   "antes": "pois bem! que",
+   "depois": "pois bem, que",
+   "motivo": "Revisão 1 (R-v37-02): Fórmula fixa da seção 6.3."
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "paragrafo 2",
+   "frances": "I. – Si je demandais à un enfant ce que c’est que mentir, il me répondrait : “ Monsieur le curé, mentir, c’est parler contre sa pensée, c’est dire une chose et en penser une autre. ”",
+   "traducao": "I. – Se eu perguntasse a uma criança o que é mentir, ela me responderia: “Senhor pároco, mentir é falar contra o seu pensamento, é dizer uma coisa e pensar outra.”",
+   "nota": "«Monsieur le curé» → «Senhor cura»; a vírgula entre o sujeito (infinitivo) e «c’est» sai; sem precedente conferido de «Senhor cura»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "vous dites vite qu’il est un fripon, un adroit, que vous n’auriez jamais dit cela de lui",
+   "traducao": "dizes logo que é um velhaco, um esperto, que nunca terias dito isso dele",
+   "nota": "«tu» (mesmo trecho); «fripon» → «velhaco», «adroit» → «esperto»; sem precedente"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "et cela, jusqu’à un sou",
+   "traducao": "e isso, até o último tostão",
+   "nota": "«sou/sol» → «soldo»; sem precedente conferido"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "iriez-vous (vous-)même ?",
+   "traducao": "iríeis (vós) mesmos?",
+   "nota": "o parêntese cobre «vous-» → «vós»; «même» → «mesmos» (plural)"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "dans la vie de saint Anthime",
+   "traducao": "na vida de Santo Antimo",
+   "nota": "«Anthime» → «Antimo»; sem precedente"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "ceux-ci s’étant adressés à lui-même sans le connaître, il leur fit faire bonne chère",
+   "traducao": "tendo-se estes dirigido a ele mesmo sem o conhecer, ele lhes deu boa mesa",
+   "nota": "«faire bonne chère» → «dar boa mesa»; ver C (segunda leitura)"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "un homme nommé Phocas, qui était jardinier",
+   "traducao": "um homem chamado Fócas, que era jardineiro",
+   "nota": "«Phocas» → «Fócas»; sem precedente"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "Ananie et à Saphire sa femme",
+   "traducao": "Ananias e a Safira, sua mulher",
+   "nota": "«Ananie» → «Ananias»; «Saphire» → «Safira»; sem precedente"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "saint Jacques, évêque de Nisibe en Mésopotamie, qui vivait dans le quatrième siècle",
+   "traducao": "São Tiago, bispo de Nísibis, na Mesopotâmia, que vivia no quarto século",
+   "nota": "«Nisibe» → «Nísibis»; sem precedente"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "dans la ville de Togaste en Afrique, un évêque nommé Firmin",
+   "traducao": "na cidade de Tagaste, na África, um bispo chamado Firmino",
+   "nota": "«Togaste» → «Tagaste» (forma de uso); «Firmin» → «Firmino»; sem precedente"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "frances": "(n’auriez)-vous à vendre que pour un sol, vous mentez",
+   "traducao": "(tivésseis) para vender apenas por um tostão, mentis",
+   "nota": "o parêntese cobre «n’auriez» → «tivésseis»; sem o «vós» expresso"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Gardez-vous bien, nous dit Jésus-Christ, de fréquenter toute personne qui use de fourberie",
+   "traducao": "Guardai-vos bem, nos diz Jesus Cristo, de frequentar toda pessoa que usa de fraude",
+   "nota": "«fourberie» → «fraude»; imperativo com pronome: ênclise"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "lequel doit être un fidèle imitateur de son Dieu qui est la droiture et la vérité même, que de penser une chose et de dire l’autre",
+   "traducao": "o qual deve ser um fiel imitador do seu Deus, que é a retidão e a própria verdade, do que pensar uma coisa e dizer outra",
+   "nota": "«la vérité même» → «a própria verdade»; «l’autre» → «outra» (sem artigo)"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "nous recommande de ne jamais mentir : “ Dites oui ou non, cela est ou cela n’est pas[^1]. ”",
+   "traducao": "nos recomenda que nunca mintamos: “Dizei sim ou não, isso é ou isso não é[^1].”",
+   "nota": "«de ne jamais mentir» (recomendação) → «que nunca mintamos»; a chamada fica antes do ponto"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "ennemis de tout mensonge et de toute dissimulation[^2] ? Oui, M.F.",
+   "traducao": "inimigas de toda mentira e de toda dissimulação[^2]? Sim, meus irmãos",
+   "nota": "a citação abre com aspas que nunca se fecham e termina em «?» na edição; mantidas as aspas abertas e o «?»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "c’est dans ce sens que l’on dit que presque tous les hommes sont menteurs",
+   "traducao": "é nesse sentido que se diz que quase todos os homens são mentirosos",
+   "nota": "«l’on dit» → «se diz»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "qui est d’autant plus dangereuse que tout la favorise et la fomente",
+   "traducao": "que é tanto mais perigoso quanto tudo o favorece e o fomenta",
+   "nota": "«habitude» é feminino em francês e «hábito» masculino em português: «perigoso», «o favorece»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Pour vous en donner autant d’horreur que vous en devez avoir",
+   "traducao": "Para vos dar tanto horror disso quanto deveis ter",
+   "nota": "tradução direta, na ordem e com o sentido do francês; sem escolha especial"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "Mais, direz-vous, en combien de manières est-ce que l’on ment ? Le voici, M.F., écoutez-le bien.",
+   "traducao": "Mas, direis, de quantas maneiras se mente? Eis aqui, meus irmãos, escutai-o bem.",
+   "nota": "«Le voici» → «Eis aqui»; «est-ce que l’on ment» → «se mente»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "L’on ment 1° par orgueil, quand l’on raconte ce que l’on a fait ou dit et qu’on l’augmente[^3], que l’on dit plus qu’il n’y en a",
+   "traducao": "Mente-se 1º por orgulho, quando se conta o que se fez ou disse e se aumenta[^3], quando se diz mais do que houve",
+   "nota": "«l’on» → «se»; «que l’on dit plus qu’il n’y en a» → «quando se diz mais do que houve»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "l’on ment pour porter perte à son prochain",
+   "traducao": "mente-se para causar prejuízo ao próximo",
+   "nota": "«porter perte» → «causar prejuízo» em todo o sermão"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "comme font les domestiques ou les enfants qui voient des gens de la maison voler leurs maîtres",
+   "traducao": "como fazem os criados ou os filhos que veem pessoas da casa roubar os seus patrões",
+   "nota": "«maîtres» → «patrões»; «domestiques» → «criados»; «veem» (grafia do projeto) com infinitivo não flexionado"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "et étant interrogés, soutiennent que cela n’est pas, qu’ils ne les ont jamais vus",
+   "traducao": "e, interrogados, sustentam que isso não é, que nunca as viram",
+   "nota": "a vírgula depois de «e» entra (inciso marcado)"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "ou bien, c’est quand nous sommes appelés en justice, et que nous ne disons pas la vérité pour ne pas faire condamner les personnes que nous aimons",
+   "traducao": "ou ainda, é quando somos chamados à justiça, e não dizemos a verdade para não fazer condenar as pessoas que amamos",
+   "nota": "«ou bien» → «ou ainda»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "nous mentons pour attraper quelqu’un, ou pour faire rire et amuser la compagnie",
+   "traducao": "mentimos para enganar alguém, ou para fazer rir e divertir a companhia",
+   "nota": "«attraper» → «enganar»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "6° nous mentons en nous confessant",
+   "traducao": "6º mentimos ao nos confessarmos",
+   "nota": "tradução direta, na ordem e com o sentido do francês; sem escolha especial"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "de quelque côté que nous considérions le mensonge et la duplicité, ils nous doivent paraître infiniment odieux",
+   "traducao": "de qualquer lado que consideremos a mentira e a duplicidade, devem parecer-nos infinitamente odiosas",
+   "nota": "a ênclise de «parecer-nos» vem do infinitivo"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "D’abord, du côté de Dieu, qui est la vérité même, ennemi de tout mensonge.",
+   "traducao": "Primeiro, do lado de Deus, que é a própria verdade, inimigo de toda mentira.",
+   "nota": "frase sem verbo principal na edição; mantida"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Hélas ! M.F., que nous connaissons peu ce que c’est que ce péché ?",
+   "traducao": "Ai, meus irmãos, como conhecemos pouco o que é este pecado?",
+   "nota": "frase exclamativa fechada com «?» na edição; mantido o «?»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "nous ravissent le ciel pour jamais",
+   "traducao": "nos arrebatam o céu para sempre",
+   "nota": "«ravir» → «arrebatar»"
+  }
+ ],
+ "exames": {
+  "paragrafo 9: razao": "contei as frases nos dois lados: 9 no francês (sem contar o fragmento «M.F.») e 9 na tradução; cada «me direz-vous» (7 vezes) vira «direis», o que encurta o português; nenhuma frase foi omitida.",
+  "paragrafo 10: meus irmãos": "«M.F.» aparece 3 vezes no francês (pour vous donner, M.F.; Oui, M.F.; Dites-moi, M.F.) e «mes frères» 1 vez, dita pelo santo; todos viram «meus irmãos»: 4 na tradução.",
+  "nota 4 1893: francês": "«est» vem do latim «Malum est» e «est bona» da nota; é latim, não francês; nenhuma palavra francesa.",
+  "nota 5 1893: francês": "«est» vem do latim «non est bona» da nota; é latim, não francês.",
+  "nota 7 1893: francês": "«des» vem do título «La Vie des Saints», que fica em francês porque título de obra não se traduz (seção 6.8).",
+  "nota 11 1893: francês": "«Est» é a abreviatura brasileira do livro de Ester («Est 7,10»), não palavra francesa.",
+  "nota 14 1893: francês": "«des» vem do título «Vie des Pères du désert», que fica em francês porque título de obra não se traduz (seção 6.8).",
+  "paragrafo 16: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 13 e o português 10. A diferença de 3 vem de: dois «Hélas !», que viram «Ai,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e de «Oui, M.F.,», em que o «M.F.» do francês, seguido de espaço, conta uma frase a mais, e o português («meus irmãos») não. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 4: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 25 e o português 21. A diferença de 4 vem de: «Hélas !» (3), «Eh bien !» (1) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0), que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 5: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 19 e o português 16. A diferença de 3 vem de: «Hélas !» (3), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0), que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 6: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 13 e o português 11. A diferença de 2 vem de: «Hélas !» (1), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1), que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 17: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 16 e o português 13. A diferença de 3 vem de: «Hélas !» (3), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0), que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+ }
+}

@@ -1,0 +1,124 @@
+@sermao v32
+@tomo 2
+@ordem-no-tomo 10
+@lingua pt-BR
+@original frances/v32.txt (texto francês revisto pela edição de 1883)
+@traducao tradução do projeto Santa Homilia, feita do francês (Etapa 2, tarefa 2-12, 2026-12-22); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o francês, parágrafo a parágrafo, e verificação automática: revisao-traducao/v32.json
+
+@cabecalho
+TERCEIRO DOMINGO DEPOIS DE PENTECOSTES
+Sobre a misericórdia de Deus para com o Pecador
+
+@epigrafe
+Erant autem appropinquantes ei publicani et peccatores, ut audirent illum.
+Os publicanos e os pecadores estavam junto de Jesus Cristo para o escutar.
+(Lc 15,1)
+
+@paragrafo 1
+Quem poderia compreender a grandeza da misericórdia do Senhor para com esses pecadores? A sua graça vai buscá-los no meio das suas desordens, traz-os aos seus pés. Faz-se o seu protetor contra os escribas e os fariseus que não os podem suportar, e justifica a sua conduta a respeito deles pela parábola de um bom pastor que, de cem ovelhas, tendo perdido uma, abandona todo o seu rebanho para ir buscar a que se extravia, e, tendo-a achado, a põe sobre os seus ombros, a leva de volta ao redil, aonde, mal chega, convida os seus amigos a virem partilhar, com ele, a sua alegria de ter reencontrado a ovelha que julgava perdida. Junta a essa parábola a de uma mulher que, de dez dracmas, tendo perdido uma, acende a sua lâmpada para procurá-la no lugar mais escuro da sua casa, e que, tendo-a enfim recuperado, testemunha a mesma alegria que o bom pastor de ter reencontrado a sua ovelha extraviada. O Salvador do mundo, aplicando a si mesmo essas vivas imagens da sua misericórdia para com os pecadores, diz que todo o céu se alegrará assim por um pecador que se converter e fizer penitência. Se a nossa conversão causa tanta alegria a toda a corte celeste, apressemo-nos a nos converter. Por mais culpados que sejamos, por mais desregrada que seja a nossa vida, vamos sinceramente a Deus, e estamos certos do nosso perdão. Para vos levar a isso, mostrar-vos-ei quão grande é a misericórdia de Deus para com os pecadores, e depois o que o pecador deve fazer para corresponder a ela.
+
+@paragrafo 2
+I. – Tudo é atraente e consolador na conduta que a misericórdia de Deus mantém a respeito dos pecadores: espera-os, convida-os e recebe-os à penitência. “Deus, nos diz o profeta Isaías, espera o pecador, e isso, por puro efeito da sua bondade, pois o pecador, assim que caiu em falta, merece ser punido.” Nada é mais devido ao pecado do que o castigo. Assim que esse miserável pecador se revoltou contra o seu Deus, todas as criaturas pedem vingança da sua revolta. Senhor, lhe dizem elas, como os servos desse pai de família, (permiti) que vamos arrancar do campo da vossa Igreja esse joio que estraga e desonra o bom grão. Quereis, lhe diz o mar, que eu o engula nos meus abismos? A terra: que eu me abra para fazê-lo descer vivo aos infernos? O ar: que eu o sufoque? O fogo: que eu o queime. A água: que eu o afogue. Mas, que responde o Pai das misericórdias? Não, não, diz ele, esse joio pode tornar-se bom grão; esse pecador pode converter-se. Que esse pecador se extravie, ele não diz palavra. Que se afaste dele, que corra à sua perda, ele o suporta. “Ó Senhor! ó Deus das misericórdias! ainda pecador eu me afastava todos os dias mais e mais, diz Santo Agostinho; todos os meus passos e todos os meus procedimentos eram outras tantas quedas em novos precipícios, as minhas paixões se acendiam sempre mais; contudo vós tínheis paciência com isso. Ó paciência infinita do meu Deus! há tantos anos que vos ofendo, e ainda não me castigastes! De onde vem, pois, isso? Ah! agora o conheço; é que queríeis que eu me convertesse e que eu voltasse a vós pela penitência.”
+
+@paragrafo 3
+Quer ele, esse Deus de misericórdia, punir os homens no tempo do dilúvio por causa dos crimes horríveis de que se tinham tornado culpados? só o faz com pesar, diz a Escritura. Esse arrependimento que Deus testemunha, diz Santo Ambrósio, nos mostra a enormidade dos crimes com que os homens tinham manchado a terra. Contudo, contenta-se em dizer: “Eu os destruirei[^1].” Por que falar como de uma coisa futura? Acaso a sua sabedoria carecia de meios? Não, sem dúvida; mas fala desse castigo como coisa futura, a fim de dar tempo aos culpados de desarmar a sua ira. Avisa-os da desgraça com que os ameaça cento e vinte anos antes que aconteça, a fim de lhes dar tempo de afastá-la pela penitência. Envia-lhes Noé para lha pregar, essa penitência; para lhes assegurar que, se mudarem de vida, ele mesmo mudará de resolução. O santo patriarca fica cem anos a construir essa arca; a fim de que os homens, vendo esse novo edifício, lhe perguntem a razão e entrem em si mesmos. Quantos prazos! quantos adiamentos! Deus espera a sua penitência. Enfim cansam a sua paciência. É assim que Deus espera ainda hoje para a penitência esse miserável pecador, que sem cessar (vê) morrer diante dos seus olhos um número infinito, das mortes mais assustadoras. Uns são precipitados nas águas, outros, esmagados pelo raio do céu; outros, arrebatados na flor da idade; outros, arrancados do seio dos prazeres e de uma fortuna florescente. Esse Deus de bondade e de ternura, que deseja a conversão do pecador com empenho, permite que esses rumores se espalhem por diferentes partes do mundo, como uma trombeta que anuncia a todos os pecadores que se mantenham prontos, que a sua vez logo chegará, e que, se não aproveitam esses exemplos para entrar em si mesmos, ai, talvez, ai, em breve vão servir de exemplo aos outros. Mas esses miseráveis pecadores (são) semelhantes àqueles homens de que fala a Escritura, que de modo algum se comoviam com as ameaças que Deus lhes fazia pela boca do santo patriarca Noé[^2].
+
+@paragrafo 4
+“Ah! pecador, exclama um santo Padre, por que não te rendes à voz do teu Deus que te chama? Estende-te a mão para te arrancar desse abismo em que os teus pecados te precipitaram; volta, ele te promete o teu perdão.” Oh! como é triste, meus irmãos, não conhecer o seu estado deplorável! Rendamo-nos, pois, à voz daquele que só nos chama para nos curar desses males de que a nossa pobre alma está desfigurada.
+
+@paragrafo 5
+Dizemos que Deus convida ele mesmo o pecador à penitência. “Ó Jerusalém, foste infiel, prostituíste-te ao amor impuro das criaturas; contudo, volta a mim e eu te receberei[^3].” Assim falava o Senhor, pela boca do profeta Jeremias, a uma pecadora do Antigo Testamento. Escutemos o que nos diz ainda esse divino Salvador. “Pecadores, vos cansastes na estrada da iniquidade, contudo, vinde a mim e eu vos aliviarei. Vinde saborear e experimentar quanto o Senhor (é suave), quanto o seu jugo é leve, quanto os seus mandamentos são amáveis[^4].” Ó bom Pastor das nossas almas! não contente de chamar de volta as suas ovelhas extraviadas, vai buscá-las. Vede-o, acabrunhado de cansaço junto do poço de Jacó, perseguindo uma das suas ovelhas, na pessoa da Samaritana[^5]. Vede-o na casa de Simão, o leproso, (perseguindo-a) na pessoa de Madalena: pois se ela veio procurar o Salvador na casa desse fariseu, foi só por um atrativo da graça que tocou o seu coração e conduziu os seus passos[^6]. Vede-o em Jericó, fazendo de um Zaqueu, de um pecador público, um perfeito penitente[^7]. Vede ainda as suas entranhas comovidas por todos os pecadores em geral. “Quero a misericórdia e não o sacrifício, diz ele; vim chamar o pecador e não o justo[^8].” “Oh! quantas vezes, exclama, ó ingrata Jerusalém, não quis reunir os teus pequenos sob as asas da minha misericórdia, como uma galinha reúne os seus pintinhos sob as suas, e não quiseste[^9].” Não é ainda essa mesma graça que, todos os dias, pressiona e solicita o pecador a converter-se?
+
+@paragrafo 6
+3º Digo que, se o pecador é bastante feliz para voltar a Deus, ele o receberá à penitência e lhe perdoará sem demora. Sim, meus irmãos, se esse pecador deixa os seus crimes de iniquidades e volta sinceramente a Deus, (Deus) está pronto a perdoar-lhe. Vejamo-lo no mais consolador de todos os exemplos que o Evangelho nos propõe, que é o do filho pródigo. Tinha dissipado todo o seu bem vivendo como um libertino e um devasso. A sua má vida o reduziu a tão grande miséria que ficava contente de se alimentar das sobras dos porcos; contudo ninguém lhas dava. Enfim, vivamente tocado da sua miséria, volta os olhos para o seu infeliz estado: toma a resolução de voltar à casa de seu pai, onde o último dos escravos estava infinitamente melhor do que ele. Ei-lo que parte. Está ainda muito afastado, quando seu pai o avista. Vendo-o, fica tocado de compaixão, esquece a sua idade avançada, corre ao seu encontro, lança-se ao seu pescoço e o abraça. “Ah! meu pai, que fazes? Pequei contra o céu e diante de ti. Já não mereço ser chamado teu filho, põe-me somente no número dos teus escravos. – Não, não, meu filho, lhe diz esse bom pai, esqueço todo o passado. Que se traga a sua primeira veste para revesti-lo com ela, que lhe ponham um anel no dedo e sandálias nos pés, que se mate o novilho, que se alegrem; meu filho estava morto, ressuscitou; estava perdido, foi reencontrado[^10].” Eis a figura, e eis a realidade. Assim que o pecador toma a resolução de voltar a Deus e de se converter, à sua primeira iniciativa, a misericórdia é tocada de compaixão; corre ao seu encontro, prevenindo-o pela sua graça, beija-o, favorecendo-o com as suas consolações espirituais, restabelece-o no seu primeiro estado, perdoando-lhe todas as suas desordens passadas.
+
+@paragrafo 7
+“Mas, dirá esse pecador convertido, Senhor, dissipei todo o bem que me tínheis dado, só me servi dele para vos ofender. Não importa, dirá esse bom Pai, quero esquecer todo o passado. Que se devolva a esse pecador convertido a sua primeira veste, revestindo-o de Jesus Cristo, da sua graça, das suas virtudes e dos seus méritos.” Eis, meus irmãos, a maneira como a justiça de Deus trata o pecador. Com que confiança, e com que empenho não devemos voltar a Deus, quando tivemos a desgraça de abandoná-lo seguindo os desejos corrompidos do nosso coração! Podemos temer ser repelidos por ele, depois de tantas marcas de ternura e de amor para com os maiores pecadores?
+
+@paragrafo 8
+Não, meus irmãos, não adiemos mais o voltar a Deus; os tempos presente e futuro devem nos fazer tremer. Primeiro, o tempo presente; se infelizmente estamos em estado de pecado mortal, estamos num perigo iminente de morrer nele. O Espírito Santo nos diz: “Quem se expõe ao perigo nele perecerá[^11].” Assim, vivendo no ódio de Deus, temos bem motivo de temer que a morte nos surpreenda nele. Já que Deus vos oferece hoje a sua graça, por que não a aproveitais? Dizer que nada urge, que tendes tempo, não é, meus irmãos, raciocinar como insensatos? Vede, de que sois capazes quando estais doentes? Ai, de nada; não podeis nem sequer fazer como se deve um ato de contrição, porque estais tão absorvidos pelos vossos sofrimentos, que de modo algum pensais na vossa salvação.
+
+@paragrafo 9
+Pois bem, meus irmãos, não somos infelizes demais por esperar a morte para nos converter? Fazei ao menos, pela vossa pobre alma, o que fazeis pelo vosso corpo que, contudo, não passa de um montão de podridão e que, dentro de alguns momentos, será pasto dos mais vis animais. Quando estais perigosamente feridos, esperais seis meses ou um ano para aplicar os remédios que julgais necessários para vos curar? Quando sois atacados por uma fera, esperais ser devorados pela metade para gritar por socorro? Não implorais logo o socorro dos vossos vizinhos? Por que, meus irmãos, não agis do mesmo modo, quando vedes a vossa pobre alma manchada e desfigurada pelo pecado, reduzida sob a tirania dos demônios? Por que não empregais logo a assistência do céu, e não recorreis à penitência?
+
+@paragrafo 10
+Sim, meus irmãos, por maiores pecadores que sejais, (não) quereríeis morrer no pecado. Pois bem, já que desejais deixar um dia o pecado, por que não o deixaríeis hoje, já que Deus vos dá o tempo e as graças para isso? Credes que, mais tarde, Deus estará mais disposto a perdoar-vos, e que os vossos maus hábitos serão menos difíceis de romper? Não, não, meus irmãos, quanto mais adiardes a vossa volta a Deus, mais penosa será a vossa conversão. O tempo, que enfraquece tudo, só faz fortalecer as nossas más inclinações.
+
+@paragrafo 11
+II. Talvez vos tranquilizeis quanto ao tempo futuro. Ai, meus irmãos, não vos enganeis: os juízos de Deus são tão temíveis que não podeis adiar a vossa conversão nem um só minuto, sem vos expor a ficar perdidos para sempre. O Espírito Santo nos diz, pela boca do Sábio, “que o Senhor surpreenderá o pecador na sua ira[^12].” Jesus Cristo nos diz ele mesmo “que virá como um ladrão de noite, que chega no momento em que não se pensa nele[^13].” Repete-nos também estas palavras: “Vigiai e rezai continuamente, para que, quando eu vier, não vos encontre adormecidos[^14].” Jesus Cristo quer nos mostrar por essas palavras que devemos constantemente velar para que a nossa alma não seja achada em estado de pecado, quando a morte nos ferir. Façamos, meus irmãos, como as virgens prudentes, que fizeram a sua provisão de óleo para esperar a chegada do esposo, a fim de estarem prontas a partir quando as chamasse. Do mesmo modo, façamos provisão de boas obras, antes que Deus nos chame diante do seu tribunal. Não imitemos essas virgens loucas, que esperaram a chegada do esposo para ir buscar óleo; quando chegaram, a porta estava fechada; por mais que rogassem ao esposo que lhes abrisse; ele lhes respondeu que não as conhecia[^15]. Figura triste, mas bem sensível, meus irmãos, do pecador que adia a sua volta a Deus de dia em dia. Chegado à morte, ainda quereria aproveitar esse momento, mas (é) tarde demais, já não há remédio.
+
+@paragrafo 12
+Sim, meus irmãos, a só incerteza do momento em que Deus nos citará a comparecer diante dele, nos deveria fazer tremer e nos levar a não perder um só instante para assegurar a nossa salvação. Aliás, meus irmãos, sabemos o número de pecados que Deus quer suportar de nós, a medida das graças que quer nos conceder, e enfim, até onde deve ir a sua paciência? Devemos bem temer que o primeiro pecado que cometermos ponha o selo à nossa reprovação! Já que queremos salvar-nos, por que adiar por mais tempo? Quantos anjos e milhões de homens, que só cometeram um único pecado mortal! Contudo, esse só pecado será o autor do que sofrerão durante toda a eternidade. Não, meus irmãos, os ladrões não são punidos igualmente; uns envelhecem no banditismo; outros, ao primeiro crime, são surpreendidos e punidos. Não devemos temer que a mesma coisa nos aconteça? É verdade que vos tranquilizais por Deus não vos punir, embora o ofendais continuamente. Mas também, talvez seja no primeiro pecado que cometerdes, que ele vos espera para ferir-vos e precipitar-vos nos abismos. Vede um cego que caminha para um precipício, o último passo que dá não é maior do que o primeiro; contudo, é esse passo que o lança no precipício. Não, meus irmãos, para cair no inferno, não é necessário cometer grandes crimes, basta continuar a viver afastado dos sacramentos para se perder para sempre. Vamos, meus irmãos, não cansemos mais a paciência de Deus, apressemo-nos a corresponder à sua bondade, que só quer a nossa felicidade. Mas vejamos, de uma maneira ainda mais particular, o que devemos fazer para corresponder aos desígnios que a misericórdia de Deus tem sobre nós.
+
+@paragrafo 13
+Dizemos que, se a misericórdia de Deus espera o pecador para a penitência, não se deve cansar a sua paciência; ela nos chama, nos convida, devemos ir ao seu encontro; ela nos recebe e nos perdoa, devemos permanecer-lhe fiéis. Esses são deveres de reconhecimento que ela pede de nós. Sim, Deus espera e suporta o pecador. Mas, ai, quantos pecadores, que, em vez de aproveitar a sua paciência, para entrar em si mesmos, acrescentam pecado sobre pecado? Há dez, vinte anos que Deus espera esse miserável pecador para a penitência; mas, que trema, já só há um pequeno fio pelo qual a misericórdia suspende a execução das suas vinganças. Ah! miserável pecador, desprezarás sempre as riquezas da sua paciência, da sua bondade e da sua longa tolerância? É porque Deus te espera para a penitência, que jamais a farás? Ao contrário, diz o santo Apóstolo, é essa bondade divina que deve te levar a não mais adiar. “Contudo, diz ele, pela dureza e pela impenitência do teu coração, amontoas tesouros de ira para o dia da manifestação do Senhor[^16].” Com efeito, que dureza semelhante à de um homem que não é abrandado pela doçura e pela ternura de um Deus que, há tantos anos, o espera para a penitência? É, pois, só o pecador que é causa da sua perda. Sim, Deus fez tudo o que devia fazer para a sua salvação, concedeu-lhe a graça de conhecê-lo, ensinou-lhe a discernir o bem do mal, manifestou-lhe as riquezas do seu coração para atraí-lo a si, ameaçou-o até com os rigores do seu juízo para levá-lo a se converter; se, pois, o pecador morre na impenitência, só pode queixar-se de si mesmo. Aproveitemos, meus irmãos, a misericórdia que Deus tem em nos esperar para a penitência. Ah! não cansemos mais a sua paciência com contínuos adiamentos da conversão.
+
+@paragrafo 14
+2º Dizemos que a misericórdia de Deus nos chama, é preciso que vamos ao seu encontro. “Deus, diz Santo Ambrósio, empenha-se em perdoar-nos; mas é preciso que a nossa vontade se una à de Deus; quer salvar-nos, é preciso que nós também o queiramos, porque uma das suas vontades só tem o seu efeito unida conjuntamente à outra: a de Deus começa a obra, a conduz e a consuma; e a do homem deve concorrer para o cumprimento dos seus desígnios. Devemos estar na mesma disposição que São Paulo no começo da sua conversão, como ele no-lo ensina na sua epístola aos Gálatas. “Ouvistes falar da minha conduta e das minhas ações todas criminosas. Antes que Deus me fizesse a graça de me converter, eu perseguia a Igreja de Deus de uma maneira tão cruel que tenho horror disso todas as vezes que penso nisso; quem teria crido que a misericórdia divina tivesse escolhido esse momento para chamar-me a ela[^17]? Foi então que me vi todo envolvido de uma luz brilhante, e que ouvi uma voz que me disse: Saulo, Saulo, por que me persegues? Eu sou o teu Salvador e o teu Deus, contra quem voltas a tua raiva e as tuas perseguições[^18].” Sim, meus irmãos, podemos dizer que o que aconteceu uma vez, de maneira tão brilhante, a São Paulo, acontece ainda todos os dias em favor do pecador. A sua graça o procura e o persegue, mesmo quando esse miserável a ofende. Se quiser confessar a verdade, será forçado a reconhecer que todas as vezes que está prestes a fazer o mal, a voz de Deus se faz ouvir no fundo do seu coração, que parece opor-se aos seus desígnios criminosos. Que deve fazer esse pecador? Deve obedecer à voz do céu, e dizer como o santo homem Jó, “Senhor, contastes os meus passos nas minhas errâncias; mas eis que volto a vós, dignai-vos fazer-me misericórdia[^19].”
+
+@paragrafo 15
+3º Dizemos que, se Deus recebe o pecador e lhe perdoa, esse pecador deve permanecer-lhe fiel. Nada mais de recaídas nas suas desordens: deve renunciar inteiramente aos pecados que lhe foram perdoados; não ser mais um peso para a misericórdia divina, que condena tanto as conversões inconstantes quanto se alegra com as que são sólidas e perseverantes; deve gemer o resto dos seus dias, por ter esperado tanto para se dar a Deus; deve continuamente bendizer o nome do Senhor, por ter feito brilhar nele a sua infinita misericórdia, arrancando-o desse abismo em que os seus pecados o tinham precipitado. Tais devem ser os sentimentos de um pecador verdadeiramente convertido.
+
+@paragrafo 16
+Acabamos de ver quão grande é a misericórdia de Deus; assim, por mais pecadores que sejamos, nunca desesperemos da nossa salvação, porque a bondade de Deus supera infinitamente a nossa malícia. Mas também não abusemos dela; “pois, diz o Profeta, a misericórdia divina é para os que a temem e não para os que a desprezam[^20].” O justo deve esperar na misericórdia de Deus; mas lhe é preciso perseverar, a fim de que ela recupere nele os seus direitos recompensando os seus méritos. O pecador deve igualmente esperar na misericórdia de Deus; mas, que faça penitência. Para que a nossa conversão seja sincera, devemos juntar a esperança à penitência: pois fazer penitência sem esperar é o quinhão dos demônios, e esperar sem fazer penitência, a presunção do libertino. Felizes, meus irmãos, se correspondemos aos cuidados, ao empenho e às graças que Deus não cessa de nos prodigalizar para nos fazer operar a nossa salvação! O que vos desejo.
+
+@nota 1 1893
+Gn 6,7.
+
+@nota 2 1893
+Lc 17,27; 1Pd 3,20.
+
+@nota 3 1893
+Jr 3,1.
+
+@nota 4 1893
+Sb 5,7; Mt 11,28-30.
+
+@nota 5 1893
+Jo 4.
+
+@nota 6 1893
+Lc 7.
+
+@nota 7 1893
+Ibid. 19.
+
+@nota 8 1893
+Mt 9,13.
+
+@nota 9 1893
+Ibid. 23,37.
+
+@nota 10 1893
+Lc 15.
+
+@nota 11 1893
+Eclo 3,27.
+
+@nota 12 1893
+Eclo 5,9.
+
+@nota 13 1893
+Mt 24,50.
+
+@nota 14 1893
+Mc 13,36.
+
+@nota 15 1893
+Mt 25.
+
+@nota 16 1893
+Rm 2,45.
+
+@nota 17 1893
+Gl 1,13.
+
+@nota 18 1893
+At 22,6-7.
+
+@nota 19 1893
+Jó 14,16.
+
+@nota 20 1893
+Sl 102,17.

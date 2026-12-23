@@ -1,0 +1,117 @@
+@sermao v85
+@tomo 4
+@ordem-no-tomo 22
+@lingua pt-BR
+@original frances/v85.txt (sermão inédito da edição de 1893, que não está na de 1883: texto francês conferido só com a transcrição, decisão V1)
+@traducao tradução do projeto Santa Homilia, feita do francês (Etapa 2, tarefa 2-17, 2026-12-22); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o francês, parágrafo a parágrafo, e verificação automática: revisao-traducao/v85.json
+@ressalva Sermão inédito da edição de 1893 (não está na de 1883): o francês de partida foi conferido só com a transcrição (decisão V1). Se aparecer uma digitalização da edição de 1893, conferir o francês e, se ele mudar, refazer a conferência desta tradução.
+
+@cabecalho
+SERMÃO
+SOBRE AS INDULGÊNCIAS[^1]
+
+@paragrafo 1
+I. – Para compreender bem o que é uma indulgência, é preciso saber que no começo da Igreja impunham penitências capazes, mais ou menos, de satisfazer à justiça de Deus. Como agora já não nos dão penitências tão longas nem tão rigorosas, restam-nos muitos anos a sofrer no purgatório. A graça que o bom Deus nos faz pelas indulgências serve para satisfazer à justiça de Deus, que teríamos sido obrigados a fazer, se nos tivessem imposto as penitências que davam no começo da Igreja. Quando recebemos a absolvição, no santo tribunal da penitência, temos bem, é verdade, o perdão dos nossos pecados; mas como as penitências que nos são impostas não são quase nada para satisfazer à justiça de Deus, achamos no tesouro das indulgências com que suprir isso. É verdade que se, ao nos confessarmos, tivéssemos a felicidade de ter uma contrição perfeita, isso bastaria; mas como isso acontece raramente, temos, pois, grande necessidade de recorrer à graça das indulgências para satisfazer à justiça de Deus pelos nossos pecados, embora confessados e perdoados no santo tribunal da penitência.
+
+@paragrafo 2
+Mas quando é que as indulgências começaram? Começaram com os apóstolos, depois as perseguições as multiplicaram grandemente, e eis como: havia pecadores que estavam em penitência por dois ou três anos, às vezes vinte e trinta anos ou mesmo por toda a vida. Quando sabiam que alguns cristãos iam sofrer o martírio, rogavam-lhes que pedissem ao bispo que abreviasse, em consideração dos tormentos que iam suportar, a penitência de um tal, de tantos dias, de meses ou de anos ou mesmo inteira. Então o bispo avisava disso o penitente de que um tal Mártir tinha pedido que lhe abreviasse a penitência de tantos anos ou inteira. Eis o que deu lugar ao nome indulgências que chamamos plenárias ou parciais. Chamavam-nas plenárias quando a penitência era inteiramente cortada; chamavam-nas parciais quando a diminuíam somente de alguns dias ou de alguns anos. Essas indulgências são a diminuição das penitências que deveríamos ter feito se, ao nos confessarmos, nos tivessem imposto uma penitência conforme a Igreja a impunha naquele tempo.
+
+@paragrafo 3
+Mas de que são compostas as indulgências? Aqui está: são compostas dos méritos superabundantes da morte e paixão de Nosso Senhor Jesus Cristo, dos quais uma só ação, que em Jesus Cristo é de um mérito infinito, teria com que resgatar mil mundos mais culpados que o que existe. Vedes, pois, isto: que tudo o que Jesus Cristo fez durante a sua vida mortal forma um tesouro que é infinito; de sorte que, apesar de tudo o que poderíamos tomar dele para satisfazer à justiça pelos nossos pecados, jamais estará em nosso poder esgotá-lo. A isso, meus irmãos, vêm ainda juntar-se os méritos dos santos que sofreram e fizeram penitência muito mais do que era preciso pelos seus pecados, como foi a Santa Virgem, cujas ações são de tão grande preço aos olhos de Deus; ainda como um São João Batista e tantos outros que levaram a inocência do seu batismo ao túmulo. Convireis comigo, meus irmãos, de que tudo isso forma um tesouro que jamais terminará. Estamos, pois, seguros de achar nas indulgências além do que merecem os nossos pecados perante a justiça de Deus. Essa graça das indulgências é tão grande que, ainda que tivéssemos milhões de anos a sofrer no purgatório, se tivéssemos a felicidade de ganhar uma indulgência plenária, seríamos tão puros e tão quites perante a justiça de Deus como uma criança que morre depois de ser batizada. Podemos, pois, bem dizer que o bom Deus se comporta conosco como um rico se comportaria para com várias pessoas que lhe devessem todas, umas mais, outras menos, todas na impossibilidade de pagar-lhe; ordena-lhes que vão tomar no seu tesouro com que pagar-lhe e que as aceitará como se esse dinheiro viesse delas mesmas. Ah! como o homem seria feliz se tivesse a felicidade de saber aproveitar-se disso! Sim, meus irmãos, Jesus Cristo é verdadeiramente esse rico que, pelos méritos da sua morte e paixão, tem com que satisfazer à justiça de Deus seu Pai, além do que merecem os nossos pecados.
+
+@paragrafo 4
+II. – Agora, meus irmãos, quem são os que têm o poder de conceder as indulgências, de que a Igreja faz tanto caso e que nos são tão vantajosas? Só os papas podem conceder as indulgências plenárias. Os bispos podem conceder as indulgências que chamamos parciais. Que é preciso fazer para merecer uma graça tão preciosa? Aqui está: é preciso ordinariamente confessar-se e comungar e rezar segundo a intenção do Santo Padre. Não há oração designada para isso; mas cinco Pai-Nossos e cinco Ave-Marias ditos pela conversão dos pecadores e pela perseverança dos justos podem cumprir essa obrigação. Contudo há vezes em que a confissão e a comunhão não são necessárias para ganhar a indulgência; como para a Via-Sacra, como indo a certas igrejas; dizendo cinco Pai-Nossos e cinco Ave-Marias cada vez que entramos, ganhamos as indulgências.
+
+@paragrafo 5
+É preciso pronunciar as palavras: se só as disséssemos do fundo do coração, não seguiríamos as intenções do Santo Padre, não ganharíamos as indulgências. Quando as indulgências determinam que é preciso confessar-se e comungar, basta para ganhá-las que não haja mais de oito dias que não nos tenhamos confessado; e durante esse tempo ganhamos as indulgências que se apresentam durante os oito dias. É preciso ainda notar que, quando uma festa é transferida, as indulgências se ganham, não no dia em que ela cai, mas no dia em que se celebra. Quando há algumas orações a fazer, não é necessário fazê-las logo depois da santa comunhão: podemos fazê-las desde a véspera até o dia seguinte ao cair da noite. Nas festas que não são festejadas, isto é, em que trabalhamos, podemos fazer as orações desde a meia-noite da véspera até a outra noite.
+
+@paragrafo 6
+Quem são os que podem ganhar as indulgências? Meus irmãos, todos os cristãos, mesmo os que estão em estado de pecado mortal. É preciso distinguir bem que não podem ganhá-las para si, mas somente para as almas do purgatório. Contudo, é preciso que estejam pesarosos de ter ofendido o bom Deus e tenham o desejo de se converter. Eles são como as almas do purgatório, que podem pelos outros e nada por si mesmas[^2].
+
+@paragrafo 7
+Mas quantas indulgências podemos ganhar num mesmo exercício? – Quando há várias, só podemos ganhar uma para nós e todas as outras são aplicadas às almas do purgatório: como na Via-Sacra, há várias indulgências a ganhar. Em todas as grandes festas, podeis ganhar tantas indulgências quantas as confrarias de que sois[^3], dirigindo a vossa comunhão a essa intenção. Para as da Via-Sacra, podeis ganhá-las tantas vezes quantas quiserdes no mesmo dia. É preciso dizer que não há exercício em que possamos ganhar mais indulgências do que fazendo a Via-Sacra. As indulgências plenárias são em grande número; quanto às parciais, são inumeráveis. Ganhamos todas as indulgências que ganharíamos se fôssemos visitar os Santos Lugares. Em cada lugar há uma indulgência plenária: ganhamos 1º as indulgências plenárias que se ganham visitando a igreja de Santa Ana, onde nasceu a Santa Virgem; 2º na igreja em que ela se consagrou a Deus; 3º onde o seu corpo repousou até o momento da sua Assunção; 4º a que se ganha no estábulo de Belém, onde o Salvador veio ao mundo; 5º na casa de Nazaré, onde morou Jesus Cristo; 6º no lugar onde Jesus Cristo foi condenado à morte; 7º naquele em que foi revestido de uma veste branca por escárnio; 8º as que estão ligadas à entrada onde foi coroado de espinhos; 9º naquele em que foi flagelado; 10º onde foi crucificado; 11º no lugar onde foi sepultado; 12º no lugar do monte Tabor, bem como em todos os lugares onde se operaram os mistérios da nossa redenção[^4].
+
+@paragrafo 8
+Quanto a essas indulgências, são sem número. A Igreja, vendo quão vantajosas nos eram, dá-nos o poder de ganhá-las mesmo em nossa casa, se estamos doentes, sem sair do nosso leito, com uma cruz benta. Para isso, tendo essa cruz na mão e movendo-a catorze vezes para representar as catorze estações; ou mesmo sem estarmos doentes, quando temos alguns impedimentos que nos privam de ir à igreja: como uma ama que não pode deixar os seus filhos; como ainda uma pessoa que é obrigada a cuidar de um doente. Mas é preciso notar bem que, não o fazendo na igreja, depois é preciso recitar cinco Pai-Nossos e cinco Ave-Marias, e em seguida um Pai-Nosso e uma Ave-Maria segundo a intenção do Santo Padre. Quando o fazemos na igreja, é preciso sempre mexer os pés[^5], sem o que não ganharíamos as nossas indulgências. Se, porém, estivéssemos enfermos, fazendo-nos levar à igreja, ganhá-las-íamos do mesmo modo sem nos mexermos. Podemos fazer a Via em várias vezes, contanto que a façamos toda no decurso do dia[^6]. Um santo cardeal, pregando a cruzada, notou que em toda parte onde a Via-Sacra estava estabelecida e praticada, tinha reconhecido uma diferença espantosa nos costumes dos cristãos. É por isso que ele chama a Via-Sacra a rainha de todas as devoções, o flagelo do pecado, o melhor de todos os remédios contra o contágio do pecado da impureza e da libertinagem; chama-a o alimento da fé e o braseiro do amor divino. Com efeito, é de todo impossível fazer a Via refletindo tão pouco que seja sobre os sofrimentos de Jesus Cristo sem sentir-se tocado de arrependimento dos seus pecados e de amor por Jesus Cristo, que tanto nos amou. A Via-Sacra faz-se de várias maneiras: em público, meditando sobre a Paixão ou sobre o assunto representado por cada quadro; em particular, diante de um crucifixo especialmente benzido para esse efeito, recitando vinte Pai-Nossos, Ave-Marias e Glórias[^7].
+
+@paragrafo 9
+Se agora me perguntais se as indulgências que ganhamos para as almas do purgatório lhes proporcionam o mesmo grau de graça que a nós, que, ganhando uma indulgência plenária, nos quitamos inteiramente perante a justiça divina, de sorte que, depois de ter ganho uma indulgência em toda a sua extensão, estamos seguros de não passar sequer pelas chamas[^8], eis a crença da Igreja: que essas indulgências as aliviam grandemente; mas para saber até que ponto apressam a sua libertação, só Deus o sabe. Sim, meus irmãos, se vivêssemos bem cristãmente, poderíamos ganhar várias indulgências cada domingo e no decurso da semana, confessando-nos de oito em oito dias. Quando dizemos os três atos, temos à nossa disposição ganhar uma indulgência plenária uma vez cada mês, à nossa escolha. Podemos tomar para essa intenção o segundo domingo do mês; o primeiro para o Santo Rosário, o terceiro para o Santíssimo Sacramento[^9] e o quarto... – Ganhamos indulgências dizendo o Ângelus ao som do sino. – Há também uma indulgência no quinto domingo do mês para todos os que são da confraria do santo Escapulário, e ainda um dia da semana se fazemos as nossas devoções. – Dizendo: “Santo, santo, santo, o grande Deus dos exércitos, o céu e a terra estão cheios da sua glória. Glória seja ao Pai, etc.”; há também uma indulgência plenária[^10]. Ouvindo com atenção as instruções que se fazem no dia de Natal, de Reis, de Páscoa, de Pentecostes, de São Pedro e de São Paulo. – Para os que são da confraria do Santo Escapulário[^11]; há indulgência para o dia de São José, dos santos Anjos da Guarda, de São Simão Stock e de Santa Teresa.
+
+@paragrafo 10
+Há uma indulgência plenária para os que, na sexta-feira, meditam um momento sobre a morte e paixão de Jesus Cristo[^12]; assim como todas as segundas sextas-feiras do mês, meditando desde o meio-dia até as três horas, e isso à sua escolha, no dia em que quisermos confessar-nos e comungar. Há uma indulgência plenária fazendo com respeito a genuflexão ou a reverência diante do Santíssimo Sacramento, no dia da festa do padroeiro[^13]. Há uma indulgência plenária quando assistimos à procissão que se faz no primeiro domingo do mês em honra do Santo Rosário; e os que não podem ir, dizendo o seu terço em casa, ganham-na igualmente. Há uma indulgência plenária na hora da morte, pronunciando os nomes de Jesus e de Maria, de boca ou do fundo do coração, se não podemos de boca. Vedes, meus irmãos, quão fácil é ganhar as indulgências plenárias, e mesmo várias num dia.
+
+@paragrafo 11
+Agora, vejamos quais são as indulgências que chamamos parciais, isto é, de 30 dias, de 100 dias, de 7 anos e de 7 quarentenas. Eis o que podemos dizer-vos: as indulgências correspondem às penitências que teríamos sido obrigados a fazer depois de nos termos confessado, se nos tivessem imposto uma penitência proporcionada aos nossos pecados. As quarentenas são os 40 dias da Quaresma, que são ainda mais meritórios que os outros tempos. Quando nos dizem que há a remissão da terça parte dos nossos pecados, é a remissão da terça parte das penitências que teríamos sido obrigados a fazer e que os nossos pecados mereciam. Essas indulgências são tanto mais preciosas quanto podemos ganhá-las a todo momento. Contudo é preciso notar bem: as indulgências não remitem os pecados nem mortais nem veniais, abreviam somente a pena que lhes é devida, depois de recebido o perdão deles; um grande número não presta atenção, por falta de reflexão, a ganhar as indulgências pelos seus pecados veniais.
+
+@paragrafo 12
+Mas que é preciso fazer, dir-me-eis, para receber o perdão deles e ganhar as indulgências? – Aqui está: é preciso fazer algumas orações ou algumas boas ações às quais está ligada a remissão dos pecados: como dizendo o seu Confesso a Deus, um ato de contrição, um ato de amor de Deus sobre as perfeições infinitas de Jesus Cristo; tomar água benta com devoção; fazer um jejum, fazer uma esmola, dizer o Pai-Nosso; comendo pão bento. Em seguida, as indulgências que ganhamos acabam de nos quitar perante a justiça de Deus.
+
+@paragrafo 13
+Eis as indulgências parciais que estais mais ao alcance de ganhar: há cem dias de indulgências dizendo: “Bendita seja a santíssima e imaculadíssima Conceição da Bem-aventurada Virgem Maria[^14].” Ganhamos sete anos e sete quarentenas de indulgências todas as vezes que, nos domingos e nas festas, ouvimos com respeito as instruções que se fazem na santa Missa. – Há dois anos de indulgências todas as vezes que beijamos com respeito uma cruz benta. – Há 25 dias pronunciando os nomes de Jesus e de Maria. – Há também indulgências todas as vezes que assistimos à santa Missa nos dias da semana. – Há 300 dias de indulgências dizendo as ladainhas do santo Nome de Jesus; outro tanto para as da Santa Virgem. Para os terços Brigitinos, há 100 dias em cada conta: mas é preciso o dedo sobre a conta. Podemos dá-lo como uma herança na morte. Aquele que o recebe deve dizer os três terços. Ganha as mesmas indulgências que se tivesse sido benzido para ele[^15]. Os que são do Santo Rosário ganham também 100 dias cada conta. Todas as vezes que dizemos três Pai-Nossos e três Ave-Marias em honra da morte e paixão de Jesus Cristo e das dores da Santíssima Virgem, há mil anos[^16]. Há 100 dias dizendo a Salve Regina. – Há 60 dias de indulgências todas as vezes que dizemos a Ave-Maria. – Há sete anos e sete quarentenas, acompanhando o Santíssimo Sacramento que levam aos doentes, com uma vela na mão. – Há 100 dias de indulgências todas as vezes que dizemos o Veni Creator, – Há 900 dias de indulgências todas as vezes que dizemos o Pange lingua[^17]. Há 100 dias todas as vezes que dizemos esta pequena oração: “Anjo de Deus que sois o meu guarda...” Se a dizemos todos os dias, há uma indulgência plenária cada mês. – Há uma indulgência plenária para uma alma do purgatório, dizendo esta oração diante de um crucifixo[^18]: “Ó bom e dulcíssimo Jesus...” “As cinzas apagam também os nossos pecados, recebendo-as em espírito de penitência. É por isso que dizemos o Confiteor antes da santa Comunhão, a fim de apagar todos os pecados veniais de que podemos ser culpados. – Sob o nome de esmola, que apaga os pecados veniais, estão compreendidas todas as sortes de boas obras espirituais ou corporais.
+
+@paragrafo 14
+A bênção do Santíssimo Sacramento, a bênção do sacerdote na santa Missa, o sinal da cruz. – Para os três atos, sete anos e sete quarentenas cada vez; e indulgência plenária uma vez por mês, dizendo-os todos os dias. Os pais e as mães, patrões e patroas que levam os filhos a ouvir o catecismo na igreja. – 100 dias de indulgências, dizendo: “Louvado e bendito seja a todo momento o Santíssimo Sacramento.” – Dois anos de indulgências[^19], quando nos pomos de joelhos ao ouvirmos tocar a elevação da Missa, e fazemos algumas pequenas orações. – 20 dias todas as vezes que inclinamos a cabeça pronunciando o santo Nome de Jesus.
+
+@paragrafo 15
+Se me perguntais que diferença há entre as indulgências e a absolvição, dir-vos-ei que não há nenhuma. Como sabemos que a absolvição nos isenta do inferno, assim as indulgências nos isentam do purgatório se as ganhamos por inteiro[^20].
+
+@nota 1 1893
+Terminamos a obra com este sermão incompleto. O leitor poderá comparar este sermão com os sermões Sobre a Satisfação, t. I, e Sobre as Indulgências, ibid.
+
+@nota 2 1893
+Há esta diferença entre os pecadores e as almas do purgatório que os primeiros são inimigos de Deus, ao passo que as segundas estão em estado de graça: concebe-se, pois, que os pecadores não possam merecer nem para si mesmos, nem para os outros; mas compreende-se bem, ao contrário, que essas santas almas, embora expiem as suas próprias faltas, sem novos méritos para o céu, possam obter graças para os outros fiéis.
+
+@nota 3 1893
+Conforme o número de confrarias de que sois membro.
+
+@nota 4 1893
+Ver o Traité des Indulgences do padre Collomb.
+
+@nota 5 1893
+Isto é, mudar de lugar.
+
+@nota 6 1893
+O padre Collomb diz que a interrupção não deve ser notável.
+
+@nota 7 1893
+Para mais pormenores, ver o padre Collomb.
+
+@nota 8 1893
+Só por uma revelação particular podemos ter certeza de ter ganho plenamente uma indulgência plenária.
+
+@nota 9 1893
+Para os confrades do Santíssimo Sacramento.
+
+@nota 10 1893
+Uma vez por mês.
+
+@nota 11 1893
+Trata-se aqui do Escapulário do Monte Carmelo.
+
+@nota 12 1893
+Há 200 dias cada vez, e indulgência plenária uma vez por mês.
+
+@nota 13 1893
+Não sabemos que tal indulgência tenha jamais sido concedida.
+
+@nota 14 1893
+“Leão XIII mudou um pouco a fórmula desta invocação, e a ela anexou uma indulgência de 300 dias. Antes era só de 100 dias.” Padre Collomb.
+
+@nota 15 1893
+Isto é contrário à doutrina geralmente recebida sobre a transmissão dos objetos indulgenciados.
+
+@nota 16 1893
+Não sabemos se essa indulgência é autêntica.
+
+@nota 17 1893
+Ganhamos 300 dias se lhe juntarmos o versículo e a oração do Santíssimo Sacramento. Padre Collomb.
+
+@nota 18 1893
+Depois da comunhão.
+
+@nota 19 1893
+Um ano cada vez, e dois anos se entramos na igreja. Padre Collomb.
+
+@nota 20 1893
+Há esta diferença entre as indulgências e a absolvição, que ela remete a culpa dos pecados cometidos, ao passo que “as indulgências não remitem os pecados nem mortais nem veniais; abreviam somente a pena que lhes é devida, depois de recebido o perdão deles;” como o Santo mesmo o disse mais acima. Fizemos sobre este sermão um certo número de observações e mesmo de retificações: não pretendemos, contudo, apresentar ao leitor como absolutamente exatas todas as outras indulgências mencionadas pelo Santo. Todo o mundo sabe, com efeito, que os últimos Sumos Pontífices suprimiram ou aumentaram várias indulgências antigas.

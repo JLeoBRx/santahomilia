@@ -1,0 +1,765 @@
+{
+ "_leia": "Conferência da tradução de um sermão (Etapa 2): a segunda leitura com o francês, as mudanças que ela fez, as dúvidas de tradução e o exame de cada aviso da verificação automática (traducao.py). Os hashes amarram o registro aos dois textos: se um mudar, a conferência tem de ser refeita.",
+ "sermao": "v55",
+ "tarefa": "2-14",
+ "data": "2026-12-22",
+ "original": "frances/v55.txt",
+ "traducao": "portugues/v55.txt",
+ "sha256_original": "69e860aa6e0ff12bd1c2393abab8030d9b8ab4fc4f83c4d2a5c069776a7467b7",
+ "sha256_traducao": "59bec9d5f036931f90cbcf10f26c7fee12607e8c30e16d4f24b453475347b239",
+ "como": "Tradução e segunda leitura do projeto (inteligência artificial), parágrafo a parágrafo, ao lado do francês; verificação automática com traducao.py. Não substitui revisão humana independente.",
+ "paragrafos_conferidos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25
+ ],
+ "notas_conferidas": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21
+ ],
+ "mudancas_na_segunda_leitura": [
+  {
+   "bloco": "paragrafo 1",
+   "antes": "essas só palavras não deveriam fazer-nos compreender",
+   "depois": "só essas palavras deveriam bem fazer-nos compreender",
+   "motivo": "R-v55-01 (revisor): R-L3-03: a pergunta negativa que 1883 não fecha com interrogação afirma; e «ces seules paroles» é «só essas palavras»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "prontos a tudo sacrificar antes que perder",
+   "depois": "prontos a tudo sacrificar em vez de perder",
+   "motivo": "R-v55-02 (revisor): «plutôt que de» + infinitivo → «em vez de» (fórmula fixa)"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "“O senhor bem pode fazer-me morrer, mas jamais poderá fazer-me perder este tesouro:",
+   "depois": "“Bem podes fazer-me morrer, mas jamais poderás fazer-me perder este tesouro:",
+   "motivo": "R-v55-03 (revisor): G-01 e 6.2: a santa ao juiz que a persegue fala em «tu», como São Policarpo ao procônsul (v46 G-04) e São Januário ao governador (R-v50-01); não há «o senhor» nem «vós» entre personagens"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "o senhor não merece essa graça; mas para que saiba que os cristãos nunca se vingam, que, ao contrário, retribuem o bem pelo mal, saia daqui",
+   "depois": "não mereces essa graça; mas para que saibas que os cristãos nunca se vingam, que, ao contrário, retribuem o bem pelo mal, sai daqui",
+   "motivo": "R-v55-04 (revisor): como R-v55-03: a santa ao prefeito"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "o que essa virgem sofreu antes que perder",
+   "depois": "o que essa virgem sofreu em vez de perder",
+   "motivo": "R-v55-05 (revisor): como R-v55-02"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "a Santa Potâmiena, que vivia",
+   "depois": "a Santa Potamiena, que vivia",
+   "motivo": "R-v55-06 (revisor): G-04: o circunflexo punha o acento numa sílaba que não é tônica nem no grego nem no latim (Potamiaena)"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "Olha o que se te prepara",
+   "depois": "Olha o que te preparam",
+   "motivo": "R-v55-07 (revisor): «ce que l’on te prépare»: «se» indeterminado com pronome oblíquo (R-v41-09)"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "“Prefiro sofrer tudo o que a fúria do senhor puder inspirar-lhe a obedecer",
+   "depois": "“Prefiro sofrer tudo o que a tua fúria puder inspirar-te a obedecer",
+   "motivo": "R-v55-08 (revisor): como R-v55-03: a santa ao juiz"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "“Ao menos, ordene, disse-lhe ela, que eu seja lançada nela toda vestida. O senhor verá",
+   "depois": "“Ao menos, ordena, disse-lhe ela, que eu seja lançada nela toda vestida. Verás",
+   "motivo": "R-v55-09 (revisor): como R-v55-03"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "Potâmiena rendeu",
+   "depois": "Potamiena rendeu",
+   "motivo": "R-v55-10 (revisor): como R-v55-06"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "tais suportes do inferno",
+   "depois": "tais sequazes do inferno",
+   "motivo": "R-v55-11 (revisor): «suppôts» = sequazes, agentes; «suportes» é falso amigo"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "ela logo nos queimou e devorou",
+   "depois": "ela logo nos terá queimado e devorado",
+   "motivo": "R-v55-12 (revisor): «elle nous a bientôt brûlés»: o passado composto com «bientôt» depois de «si» vale futuro anterior"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "O nosso corpo não parece (também) voltar",
+   "depois": "O nosso corpo (não) parece voltar",
+   "motivo": "R-v55-13 (revisor): o «(pas)» suprido por 1883 é a negação; o parêntese envolve a palavra portuguesa que lhe corresponde, «não» (6.5), e «também» não traduz nada"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "atou-o com laços de seda",
+   "depois": "ataram-no com laços de seda",
+   "motivo": "R-v55-14 (revisor): «on l’attacha»: sujeito indeterminado, como «o puseram» antes; «atou-o» lia-se o tirano"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "antes que manchar a pureza",
+   "depois": "em vez de manchar a pureza",
+   "motivo": "R-v55-15 (revisor): como R-v55-02"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "antes que perder a (pureza)",
+   "depois": "em vez de perder a (pureza)",
+   "motivo": "R-v55-16 (revisor): como R-v55-02"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "ficar até de manhã Essa pobre mulher",
+   "depois": "ficar até de manhã. Essa pobre mulher",
+   "motivo": "R-v55-17 (revisor): falta o ponto em 1883 antes de «Cette»; o português não admite a frase sem ele (como R-v54-03); registrar em «Erros da edição lidos pelo sentido»"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "fecha a porta do quarto com chave",
+   "depois": "fecha à chave a porta do quarto",
+   "motivo": "R-v55-18 (revisor): «fermer à clé»: a locução é «fechar à chave»"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "deixá-la-eis nas chamas, pois",
+   "depois": "não a deixareis nas chamas, pois",
+   "motivo": "R-v55-19 (revisor): «la laisserez-vous dans les flammes» fecha com ponto em 1883: a pergunta positiva sem interrogação nega (R-L3-03, no sentido inverso); sem isso lia-se que a Virgem a deixaria"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "devolvei-lhe, por favor, a vida",
+   "depois": "devolvei-lhe, se vos apraz, a vida",
+   "motivo": "R-v55-20 (revisor): «s’il vous plaît» na oração → «se vos apraz» (R-v50-05)"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "Ouça a sua voz",
+   "depois": "Ouça a voz dela",
+   "motivo": "R-v55-21 (revisor): «Entendez sa voix»: com a criada tratando o patrão por «o senhor», «a sua voz» lia-se a dele"
+  },
+  {
+   "bloco": "paragrafo 23",
+   "antes": "Quereis a prova disso? Eis:",
+   "depois": "Quereis a prova disso? Ei-la:",
+   "motivo": "R-v55-22 (revisor): «La voici» → «Ei-la» (fórmula fixa)"
+  },
+  {
+   "bloco": "paragrafo 23",
+   "antes": "assim que a ela reza",
+   "depois": "assim que lhe reza",
+   "motivo": "R-v55-23 (revisor): «dès qu’elle la prie»: ordem e regência"
+  },
+  {
+   "bloco": "paragrafo 24",
+   "antes": "como se faz que pais e mães",
+   "depois": "como é possível que pais e mães",
+   "motivo": "R-v55-24 (revisor): «comment se fait-il que»: «como se faz que» é decalque"
+  }
+ ],
+ "duvidas_de_traducao": [
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Rappelez vous bien, mes enfants",
+   "traducao": "Lembrai-vos bem, meus filhos",
+   "nota": "sem hífen"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "Jésus-Christ choisit un père nourricier qui était pauvre",
+   "traducao": "Jesus Cristo escolheu um pai nutrício que era pobre",
+   "nota": "«pai nutrício»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "Selon saint Basile",
+   "traducao": "Segundo São Basílio",
+   "nota": "sem precedente"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Nous en avons un bel exemple dans la personne de sainte Agnès.",
+   "traducao": "Temos disso um belo exemplo na pessoa de Santa Inês.",
+   "nota": "«Inês»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "voulurent lui mettre un carcan et des anneaux de fer au cou et aux mains",
+   "traducao": "quiseram pôr-lhe uma gargalheira e argolas de ferro no pescoço e nas mãos",
+   "nota": "«gargalheira»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Vous pouvez bien me faire mourir, mais vous ne pourrez jamais me faire perdre ce trésor",
+   "traducao": "Bem podes fazer-me morrer, mas jamais poderás fazer-me perder este tesouro",
+   "nota": "«o senhor» [«traducao» acertada por R-v55-03]"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Prenez courage.",
+   "traducao": "Toma coragem.",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "Ils n’en n’ont jamais connu le prix",
+   "traducao": "Nunca lhe conheceram o preço",
+   "nota": "«n’en n’ont»"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "mais que celui qu’elle aurait….",
+   "traducao": "mas que aquele que ela teria….",
+   "nota": "frase interrompida"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "Mon cher Valérien, j’ai un secret à vous communiquer.",
+   "traducao": "Meu caro Valeriano, tenho um segredo a comunicar-te.",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "Quand sainte Lucie alla sur le tombeau de sainte Agathe",
+   "traducao": "Quando Santa Luzia foi ao túmulo de Santa Ágata",
+   "nota": "nomes"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Écoutez le récit de ce qui arriva à sainte Potamienne",
+   "traducao": "Ouvi o relato do que aconteceu a Santa Potamiena",
+   "nota": "«Potâmiena» [«traducao» acertada por R-v55-06]"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "J’aime mieux souffrir tout ce que votre fureur pourra vous inspirer qu’obéir aux infâmes volontés de mon maître",
+   "traducao": "Prefiro sofrer tudo o que a tua fúria puder inspirar-te a obedecer às infames vontades do meu senhor",
+   "nota": "«o senhor» [«traducao» acertada por R-v55-08]"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "dont le cœur est semblable à ces…… sur le haut des montagnes……rôtis et brûlés",
+   "traducao": "cujo coração é semelhante a esses…… sobre o alto das montanhas……assados e queimados",
+   "nota": "pontos"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "suppôts de l’enfer",
+   "traducao": "sequazes do inferno",
+   "nota": "«suppôts» [«traducao» acertada por R-v55-11]"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "que l’empereur Dèce déchaîna contre les chrétiens",
+   "traducao": "que o imperador Décio desencadeou contra os cristãos",
+   "nota": "«Décio»"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "frances": "saint Epiphane l’appelle la princesse de la chasteté",
+   "traducao": "Santo Epifânio a chama a princesa da castidade",
+   "nota": "«Epifânio»"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "tout éploré se prosterne devant son image, en, s’écriant",
+   "traducao": "debulhado em lágrimas, prostra-se diante da sua imagem, exclamando",
+   "nota": "«en,»"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "Entendez sa voix, reprit la servante.",
+   "traducao": "Ouça a voz dela, replicou a criada.",
+   "nota": "«o senhor» [«traducao» acertada por R-v55-21]"
+  },
+  {
+   "bloco": "paragrafo 23",
+   "frances": "dans la vie de sainte Justine[^21] qu’un jeune homme ayant conçu un violent amour pour elle",
+   "traducao": "na vida de Santa Justina[^21] que um jovem, tendo concebido violento amor por ela",
+   "nota": "«Justina»"
+  },
+  {
+   "bloco": "paragrafo 24",
+   "frances": "ce qui regarde surtout les personnes du sexe",
+   "traducao": "o que diz respeito sobretudo às pessoas do sexo feminino",
+   "nota": "«do sexo»"
+  },
+  {
+   "bloco": "paragrafo 24",
+   "frances": "sous prétexte que ce sont des enfantillages",
+   "traducao": "a pretexto de que são criancices",
+   "nota": "«criancices»"
+  },
+  {
+   "bloco": "nota 13 1893",
+   "frances": "Propter sepciem mulieris multi perierunt. PROV. IX, 9.",
+   "traducao": "Propter sepciem mulieris multi perierunt. Pr 9,9.",
+   "nota": "referência"
+  },
+  {
+   "bloco": "nota 14 1893",
+   "frances": "hoc donum : adii Doninum",
+   "traducao": "hoc donum: adii Doninum",
+   "nota": "espaço antes de «:»"
+  }
+ ],
+ "avisos_examinados": {
+  "nota 18 1893: francês": {
+   "aviso": "palavras francesas na tradução: des",
+   "exame": "A palavra «des» é do título «Vie des Pères du désert», que fica em francês (lições do ciclo 4, item 6)."
+  },
+  "paragrafo 12: frases": {
+   "aviso": "frases 21 no francês, 17 na tradução",
+   "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 21 e o português 17. A diferença de 4 vem de: «Hélas !» (4), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  }
+ },
+ "medidas": [
+  {
+   "bloco": "paragrafo 1",
+   "palavras": [
+    446,
+    428
+   ],
+   "razao": 0.96,
+   "frases": [
+    16,
+    15
+   ],
+   "mf_irmaos": [
+    5,
+    5
+   ]
+  },
+  {
+   "bloco": "paragrafo 2",
+   "palavras": [
+    147,
+    146
+   ],
+   "razao": 0.99,
+   "frases": [
+    6,
+    6
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 3",
+   "palavras": [
+    336,
+    305
+   ],
+   "razao": 0.91,
+   "frases": [
+    13,
+    12
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 4",
+   "palavras": [
+    158,
+    150
+   ],
+   "razao": 0.95,
+   "frases": [
+    6,
+    6
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 5",
+   "palavras": [
+    309,
+    293
+   ],
+   "razao": 0.95,
+   "frases": [
+    10,
+    10
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 6",
+   "palavras": [
+    763,
+    723
+   ],
+   "razao": 0.95,
+   "frases": [
+    31,
+    30
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 7",
+   "palavras": [
+    199,
+    193
+   ],
+   "razao": 0.97,
+   "frases": [
+    11,
+    11
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 8",
+   "palavras": [
+    378,
+    348
+   ],
+   "razao": 0.92,
+   "frases": [
+    23,
+    23
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 9",
+   "palavras": [
+    174,
+    165
+   ],
+   "razao": 0.95,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 10",
+   "palavras": [
+    300,
+    281
+   ],
+   "razao": 0.94,
+   "frases": [
+    12,
+    12
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 11",
+   "palavras": [
+    92,
+    83
+   ],
+   "razao": 0.9,
+   "frases": [
+    3,
+    2
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 12",
+   "palavras": [
+    426,
+    428
+   ],
+   "razao": 1.0,
+   "frases": [
+    21,
+    17
+   ],
+   "mf_irmaos": [
+    5,
+    5
+   ]
+  },
+  {
+   "bloco": "paragrafo 13",
+   "palavras": [
+    293,
+    276
+   ],
+   "razao": 0.94,
+   "frases": [
+    11,
+    11
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 14",
+   "palavras": [
+    59,
+    51
+   ],
+   "razao": 0.86,
+   "frases": [
+    3,
+    3
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 15",
+   "palavras": [
+    51,
+    49
+   ],
+   "razao": 0.96,
+   "frases": [
+    2,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 16",
+   "palavras": [
+    262,
+    251
+   ],
+   "razao": 0.96,
+   "frases": [
+    15,
+    15
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 17",
+   "palavras": [
+    147,
+    132
+   ],
+   "razao": 0.9,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 18",
+   "palavras": [
+    295,
+    275
+   ],
+   "razao": 0.93,
+   "frases": [
+    11,
+    11
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 19",
+   "palavras": [
+    251,
+    222
+   ],
+   "razao": 0.88,
+   "frases": [
+    14,
+    13
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 20",
+   "palavras": [
+    37,
+    32
+   ],
+   "razao": 0.86,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 21",
+   "palavras": [
+    27,
+    25
+   ],
+   "razao": 0.93,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 22",
+   "palavras": [
+    546,
+    493
+   ],
+   "razao": 0.9,
+   "frases": [
+    28,
+    29
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 23",
+   "palavras": [
+    316,
+    291
+   ],
+   "razao": 0.92,
+   "frases": [
+    14,
+    14
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 24",
+   "palavras": [
+    194,
+    180
+   ],
+   "razao": 0.93,
+   "frases": [
+    9,
+    8
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 25",
+   "palavras": [
+    97,
+    95
+   ],
+   "razao": 0.98,
+   "frases": [
+    4,
+    4
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  }
+ ]
+}

@@ -1,0 +1,498 @@
+{
+ "_leia": "Conferência da tradução de um sermão (Etapa 2): a segunda leitura com o francês, as mudanças que ela fez, as dúvidas de tradução e o exame de cada aviso da verificação automática (traducao.py). Os hashes amarram o registro aos dois textos: se um mudar, a conferência tem de ser refeita.",
+ "sermao": "v12",
+ "tarefa": "2-05",
+ "data": "2026-12-21",
+ "original": "frances/v12.txt",
+ "traducao": "portugues/v12.txt",
+ "sha256_original": "46721ae9a4e0120ca2c8c227b75df5121b8f51febde11d54c79ab10437e7da41",
+ "sha256_traducao": "82a7ac7b2254c31da4f215496aa2643cc4828bb1f2131cfb74da087636437cea",
+ "como": "Tradução e segunda leitura do projeto (inteligência artificial), parágrafo a parágrafo, ao lado do francês; verificação automática com traducao.py. Não substitui revisão humana independente.",
+ "paragrafos_conferidos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21
+ ],
+ "notas_conferidas": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14
+ ],
+ "mudancas_na_segunda_leitura": [
+  {
+   "bloco": "paragrafo 11",
+   "antes": "não poderia mais viver, tão assustada ficaria!",
+   "depois": "não poderia mais viver de tão assustada que ficaria!",
+   "motivo": "«ne pourrait plus vivre tant elle serait effrayée !»: a edição não põe vírgula; com «de tão … que» o português se lê sem a vírgula que a primeira redação acrescentava."
+  }
+ ],
+ "duvidas_de_traducao": [
+  {
+   "bloco": "epigrafe",
+   "frances": "Une grande tempête s’éleva sur la mer, de sorte que la barque fut toute couverte de flots,",
+   "traducao": "Levantou-se uma grande tempestade no mar, de sorte que a barca ficou toda coberta pelas ondas,",
+   "nota": "A vírgula no fim da linha é da edição e fica. A referência «(S. Matth., VIII. 24.)», com ponto depois do capítulo, vai para «(Mt 8,24)»."
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Mais, pour vous faire comprendre combien nous devons veiller et prier : je vais vous montrer. 1° quels sont les ennemis que nous devons craindre et éviter ; 2° ce que nous devons faire pour les vaincre.",
+   "traducao": "Mas, para vos fazer compreender quanto devemos vigiar e orar, vou mostrar-vos: 1º quais são os inimigos que devemos temer e evitar; 2º o que devemos fazer para vencê-los.",
+   "nota": "Os dois-pontos entre a subordinada e a principal viram vírgula, como nos sermões anteriores; o ponto depois de «montrer», que separa o verbo do seu objeto (1º, 2º), vira dois-pontos. Em português, com o ponto, «vou mostrar-vos.» ficaria sem objeto."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Quand votre frère ne réussit pas dans quelque chose, votre petit orgueil ne vous fait-il pas penser qu’il n’a pas su s’y prendre, … et qu’il ne suit que sa tête.",
+   "traducao": "Quando o vosso irmão não é bem-sucedido em alguma coisa, o vosso pequeno orgulho vos faz pensar que ele não soube proceder, … e que só segue a sua cabeça.",
+   "nota": "Pergunta retórica que a edição fecha com ponto; «o vosso pequeno orgulho não vos faz pensar…» com ponto diria o contrário do pregador. A tradução dá o sentido e conserva o ponto, como em v10 e v11. Ficam como estão as perguntas que em português já se leem como perguntas («Quem de nós, meus irmãos, não sentirá a necessidade…», §1; «Como quereis que possamos conhecer os nossos pecados…», §14; «quantas vezes procuramos o aplauso dos homens.», §9)."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "N’est-ce pas que je dis la vérité, M.F., quand je dis que vous n’avez pas osé, au mépris des commandements, ne pas contribuer au péché des autres en refusant de donner de l’argent ou des poules, lorsque les enfants de vos parents se sont mariés ?",
+   "traducao": "Não é que digo a verdade, meus irmãos, quando digo que não ousastes, com desprezo dos mandamentos, deixar de contribuir para o pecado dos outros recusando dar dinheiro ou galinhas, quando os filhos dos vossos parentes se casaram?",
+   "nota": "Tradução literal: o pregador censura quem, por respeito humano, não ousou recusar dinheiro ou galinhas para as bodas dos parentes, contribuindo assim para os pecados da festa; a frase seguinte e o «respeito humano» confirmam o sentido. «N’est-ce pas que» → «Não é que», como em v10."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "à dire de mauvaises raisons, à chanter de mauvaises chansons",
+   "traducao": "a dizer más razões, a cantar más canções",
+   "nota": "«mauvaises raisons», nos serões, são as conversas e ditos inconvenientes; a tradução fica literal, sem precisar mais do que o francês. «veillée» → «serão», como no glossário."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "Fuyez-les, M.F., sans quoi vous allez faire comme elles. Vous-même y périrez : “ Dis-moi qui tu fréquentes, je te dirai qui tu es. ”",
+   "traducao": "Fugi delas, meus irmãos, sem o que ides fazer como elas. Vós mesmos perecereis nisso: “Dize-me com quem andas, dir-te-ei quem és.”",
+   "nota": "«Vous-même», no singular, vai para o plural, como os adjetivos no singular com «vous» plural: o pregador fala a todos («Fuyez-les, M.F.»). O provérbio, que o francês dá em «tu», fica em «tu», na forma em que o português o diz («com quem andas»), com a vírgula da edição."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "c’est-à-dire les personnes (dangereuses), et les lieux",
+   "traducao": "isto é, as pessoas (perigosas), e os lugares",
+   "nota": "Parênteses de 1883 em volta da palavra portuguesa correspondente: «(perigosas)» (§16); «que não tenha tido (recurso) à oração» (§21); «(de tal sorte)» (§21)."
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "il est effrayant à un homme qui vit à peu près comme s’il ne devait jamais mourir, de sentir la mort qui l’environne",
+   "traducao": "é espantoso para um homem que vive mais ou menos como se nunca devesse morrer sentir a morte que o rodeia",
+   "nota": "Saem as vírgulas antes do infinitivo que é o sujeito da frase (§2, aqui e em «de se voir dépouillé»), entre o sujeito e o verbo (§1 «un chrétien qui voudrait plaire à Dieu et sauver son âme, a deux choses»; §9 «pour l’usage de l’homme, servent»; §12 «déchaîné contre vous, ne pourra rien»; §14 «sur lesquels ils se portent, ne sont pas»; §18 «les mauvais livres, ne le sont pas moins»), a de «voilà en partie, les ennemis» e a de «Jugez vous-mêmes, s’ils sont à craindre» (§10), as das frases com «ce qui …, c’est que» (§11) e «Nos véritables ennemis, ce sont ceux» (§2), e a de «Cette maison …, c’est notre âme» (§13), em que o português não repete o sujeito."
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "Ce que fit le mauvais larron, qui, de la croix descendit en enfer",
+   "traducao": "O que fez o mau ladrão, que, da cruz, desceu ao inferno",
+   "nota": "Entram as vírgulas que abrem ou fecham incisos que o francês só marca de um lado: «que, da cruz, desceu» e «e, se estivéssemos sozinhos,» e «e, por conseguinte,» (§9); «ou, se vem,» (§17); «como, por exemplo,» (§20); «Devemos, pois,» (§13). Em §13 entra a vírgula que fecha a condicional da citação de Jesus Cristo («a que hora os ladrões devem vir, não adormeceria»); em §7, a de «ei-los, esses inimigos»; em §14, a de «ou antes, que desespero», para que não se leia «antes que»."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "c’est que nous avons affaire à un bon père",
+   "traducao": "é que lidamos com um bom pai",
+   "nota": "Vocabulário: «un sou» → «um tostão» (§7), como em v09; «cabarets» → «tabernas» e «mal-embouché» → «desbocado» (§17); «manger votre argent» → «gastar o vosso dinheiro» (§17); «branler la tête» → «acenar com a cabeça» (§5); «une bête» → «um tolo» (§4); «médire» → «maldizer» (§16); «roule sans cesse autour de nous» → «ronda sem cessar à nossa volta» (§9); «Tenez, M.F.» → «Olhai, meus irmãos» (§14); «Nous sommes bien tous perdus» → «Então estamos todos perdidos» (§14)."
+  },
+  {
+   "bloco": "paragrafo 21",
+   "frances": "Voulons-nous, M.F., n’être pas vaincus par le démon, notre cruel ennemi, ayons recours sans cesse à la prière.",
+   "traducao": "Queremos, meus irmãos, não ser vencidos pelo demônio, nosso cruel inimigo, recorramos sem cessar à oração.",
+   "nota": "O francês usa a interrogação como condicional («se queremos…, recorramos»), sem ponto de interrogação; a tradução segue a construção. Em §21 também: «Le pourrons-nous ? si le Seigneur…» → «Poderemos fazê-lo? se o Senhor…», com a minúscula da edição; «à là prière» (§20) é erro tipográfico do francês, traduzido «à oração»."
+  }
+ ],
+ "avisos_examinados": {
+  "paragrafo 10: frases": {
+   "aviso": "frases 18 no francês, 15 na tradução",
+   "exame": "«Eh bien ! M.F., voilà en partie» → «Pois bem, meus irmãos, eis em parte» e dois «Hélas ! M.F.» → «Ai, meus irmãos,», juntados à frase seguinte. Nenhuma frase omitida."
+  },
+  "paragrafo 11: frases": {
+   "aviso": "frases 13 no francês, 10 na tradução",
+   "exame": "«Eh bien ! M.F., voilà ce qui a fait trembler» → «Pois bem, meus irmãos,» e dois «Hélas ! M.F.» → «Ai, meus irmãos,», juntados à frase seguinte. Nenhuma frase omitida."
+  },
+  "paragrafo 14: frases": {
+   "aviso": "frases 17 no francês, 15 na tradução",
+   "exame": "Dois «Hélas !» → «Ai,» juntados à frase seguinte («Hélas ! M.F., malgré notre vigilance», «Hélas ! quel étonnement»). Nenhuma frase omitida."
+  },
+  "paragrafo 18: frases": {
+   "aviso": "frases 8 no francês, 6 na tradução",
+   "exame": "Dois «Hélas !» → «Ai,» juntados à frase seguinte («Hélas ! M.F., combien de personnes», «Hélas ! quel sera leur jugement»). Nenhuma frase omitida."
+  },
+  "paragrafo 1: frases": {
+   "aviso": "frases 12 no francês, 9 na tradução",
+   "exame": "Dois «Hélas !» → «ai,»/«Ai,» juntados à frase seguinte («Mais, hélas ! M.F., disons-le», «Hélas ! rien autre chose»), e o ponto de «je vais vous montrer. 1°», que a tradução muda para dois-pontos (ver a dúvida de §1). Nenhuma frase omitida."
+  },
+  "paragrafo 7: frases": {
+   "aviso": "frases 21 no francês, 17 na tradução",
+   "exame": "Três «Hélas !» → «Ai,»/«ai,» juntados à frase seguinte («Hélas ! combien de fois», «Hélas ! pour gagner», «hélas ! c’est vous arracher») e «Eh bien ! M.F., les voilà» → «Pois bem, meus irmãos, ei-los». Nenhuma frase omitida."
+  },
+  "paragrafo 8: frases": {
+   "aviso": "frases 12 no francês, 10 na tradução",
+   "exame": "Dois «Hélas !» → «Ai,» juntados à frase seguinte («Hélas ! c’est que», «Hélas ! notre misérable cœur»). Nenhuma frase omitida."
+  },
+  "paragrafo 9: frases": {
+   "aviso": "frases 37 no francês, 30 na tradução",
+   "exame": "Sete «Hélas !» → «Ai,»/«ai,» juntados à frase seguinte («Mais, hélas ! que fait-il», «Hélas ! combien de distractions», «Dans nos confessions, hélas !», «Hélas ! que de sacrilèges», «Hélas ! que de vues humaines», «Hélas ! M.F., que de pièges», «Hélas ! M.F., qu’il y en a peu»). Nenhuma frase omitida."
+  }
+ },
+ "medidas": [
+  {
+   "bloco": "paragrafo 1",
+   "palavras": [
+    266,
+    257
+   ],
+   "razao": 0.97,
+   "frases": [
+    12,
+    9
+   ],
+   "mf_irmaos": [
+    5,
+    5
+   ]
+  },
+  {
+   "bloco": "paragrafo 2",
+   "palavras": [
+    318,
+    298
+   ],
+   "razao": 0.94,
+   "frases": [
+    11,
+    10
+   ],
+   "mf_irmaos": [
+    5,
+    5
+   ]
+  },
+  {
+   "bloco": "paragrafo 3",
+   "palavras": [
+    48,
+    43
+   ],
+   "razao": 0.9,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 4",
+   "palavras": [
+    176,
+    172
+   ],
+   "razao": 0.98,
+   "frases": [
+    6,
+    6
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 5",
+   "palavras": [
+    314,
+    291
+   ],
+   "razao": 0.93,
+   "frases": [
+    16,
+    15
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 6",
+   "palavras": [
+    60,
+    53
+   ],
+   "razao": 0.88,
+   "frases": [
+    3,
+    2
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 7",
+   "palavras": [
+    412,
+    380
+   ],
+   "razao": 0.92,
+   "frases": [
+    21,
+    17
+   ],
+   "mf_irmaos": [
+    6,
+    6
+   ]
+  },
+  {
+   "bloco": "paragrafo 8",
+   "palavras": [
+    191,
+    177
+   ],
+   "razao": 0.93,
+   "frases": [
+    12,
+    10
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 9",
+   "palavras": [
+    711,
+    624
+   ],
+   "razao": 0.88,
+   "frases": [
+    37,
+    30
+   ],
+   "mf_irmaos": [
+    8,
+    8
+   ]
+  },
+  {
+   "bloco": "paragrafo 10",
+   "palavras": [
+    364,
+    350
+   ],
+   "razao": 0.96,
+   "frases": [
+    18,
+    15
+   ],
+   "mf_irmaos": [
+    5,
+    5
+   ]
+  },
+  {
+   "bloco": "paragrafo 11",
+   "palavras": [
+    353,
+    324
+   ],
+   "razao": 0.92,
+   "frases": [
+    13,
+    10
+   ],
+   "mf_irmaos": [
+    6,
+    6
+   ]
+  },
+  {
+   "bloco": "paragrafo 12",
+   "palavras": [
+    208,
+    205
+   ],
+   "razao": 0.99,
+   "frases": [
+    11,
+    11
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 13",
+   "palavras": [
+    295,
+    283
+   ],
+   "razao": 0.96,
+   "frases": [
+    8,
+    8
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 14",
+   "palavras": [
+    479,
+    441
+   ],
+   "razao": 0.92,
+   "frases": [
+    17,
+    15
+   ],
+   "mf_irmaos": [
+    6,
+    6
+   ]
+  },
+  {
+   "bloco": "paragrafo 15",
+   "palavras": [
+    45,
+    43
+   ],
+   "razao": 0.96,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 16",
+   "palavras": [
+    328,
+    292
+   ],
+   "razao": 0.89,
+   "frases": [
+    13,
+    12
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 17",
+   "palavras": [
+    391,
+    378
+   ],
+   "razao": 0.97,
+   "frases": [
+    10,
+    10
+   ],
+   "mf_irmaos": [
+    6,
+    6
+   ]
+  },
+  {
+   "bloco": "paragrafo 18",
+   "palavras": [
+    121,
+    109
+   ],
+   "razao": 0.9,
+   "frases": [
+    8,
+    6
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 19",
+   "palavras": [
+    72,
+    71
+   ],
+   "razao": 0.99,
+   "frases": [
+    4,
+    4
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 20",
+   "palavras": [
+    272,
+    250
+   ],
+   "razao": 0.92,
+   "frases": [
+    7,
+    7
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 21",
+   "palavras": [
+    632,
+    574
+   ],
+   "razao": 0.91,
+   "frases": [
+    19,
+    19
+   ],
+   "mf_irmaos": [
+    6,
+    6
+   ]
+  }
+ ]
+}

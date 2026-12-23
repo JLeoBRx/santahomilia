@@ -1,0 +1,203 @@
+{
+ "mudancas": [
+  {
+   "bloco": "paragrafo 3",
+   "antes": "“Meu pai, será que o senhor",
+   "depois": "“Meu padre, será que o senhor",
+   "motivo": "R-v69-01 (revisor): «mon père» do leigo ao padre é «meu padre» (6.2; v10, v15); «meu pai» fica para o monge ao superior"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "se não temos alguém de poderoso",
+   "depois": "se não temos alguém poderoso",
+   "motivo": "R-v69-02 (revisor): «quelqu’un de puissant»: o «de» é decalque"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "Podemos bem recitar essas palavras sem nos sentirmos",
+   "depois": "Como podemos recitar essas palavras sem nos sentirmos",
+   "motivo": "R-v69-03 (revisor): G-16: a pergunta positiva que 1883 fecha com «!» nega («ninguém pode recitá-las sem se sentir penetrado»); «Podemos bem recitar… sem» lia-se como afirmação (R-L3-03, R-v55-19)"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "não podia contentar-se de dizer quantos grandes socorros recebia, para fazer a sua salvação e para vencer o demônio, quem amava a Mãe de Deus.",
+   "depois": "não podia contentar-se de dizer quantos grandes socorros recebia aquele que amava a Mãe de Deus, para fazer a sua salvação e para vencer o demônio.",
+   "motivo": "R-v69-04 (revisor): o sujeito de «recevait» («celui qui aimait la Mère de Dieu») no fim da frase deixava a frase obscura; a ordem do francês"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "tendo o santo Menino Jesus",
+   "depois": "segurando o santo Menino Jesus",
+   "motivo": "R-v69-05 (revisor): «tenant»: «tendo» lia-se «possuindo»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "Mas, já que queres saber",
+   "depois": "Mas, já que o senhor quer saber",
+   "motivo": "R-v69-06 (revisor): G-23: o prisioneiro ao missionário, o leigo ao padre, é deferência da lista, «o senhor» (6.2; R-L3-01)"
+  },
+  {
+   "bloco": "nota 3 1893",
+   "antes": "Hom. 2ª super Missus est, 17.",
+   "depois": "Homil.2 super Missus est, 17.",
+   "motivo": "R-v69-07 (revisor): G-24: a referência à obra fica como a edição dá (lição 9 do ciclo 5); não há marca francesa de ordinal a adaptar, como no «Hom. 2e» do v58"
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "epigrafe",
+   "frances": "Jésus dit au disciple qu’il aimait : Mon fils, voilà votre Mère.",
+   "traducao": "Jesus diz ao discípulo que amava: Meu filho, eis a vossa Mãe.",
+   "nota": "«vós» na epígrafe"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "ah ! vous le dirai-je, son Corps adorable et son Sang précieux",
+   "traducao": "ah! dir-vo-lo-ei, o seu Corpo adorável e o seu Sangue precioso",
+   "nota": "«dir-vo-lo-ei»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Ne semble-t-il pas lui dire : “ Ma Mère, il faut que je retourne à mon Père",
+   "traducao": "Parece dizer-lhe: “Minha Mãe, é preciso que eu volte ao meu Pai",
+   "nota": "afirmativa"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Sa Conception, sa Naissance, sa Présentation au temple, sa Visitation à sainte Élisabeth, la fête de sa Compassion, et enfin son Assomption[^1]",
+   "traducao": "A sua Conceição, o seu Nascimento, a sua Apresentação no templo, a sua Visitação a Santa Isabel, a festa da sua Compaixão e, por fim, a sua Assunção[^1]",
+   "nota": "«Isabel»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "“ Mon père, est-ce que vous vous laissez aller au désespoir ? Vous savez bien que la miséricorde de Dieu est infinie ! ”",
+   "traducao": "“Meu padre, será que o senhor se deixa levar ao desespero? O senhor bem sabe que a misericórdia de Deus é infinita!”",
+   "nota": "«o senhor» [«traducao» acertada por R-v69-01]"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "Oh ! non, mon ami, je ne désespère pas, au contraire, j’espère beaucoup",
+   "traducao": "Oh! não, meu amigo, não desespero, ao contrário, espero muito",
+   "nota": "«mon ami»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "combien de dégoûts pour le service de Dieu",
+   "traducao": "quantos desgostos pelo serviço de Deus",
+   "nota": "«desgostos»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Hélas ! si nous sommes seuls pour combattre",
+   "traducao": "Ai, se estamos sós para combater",
+   "nota": "«Ai,»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Etes-vous dans la peine ?",
+   "traducao": "Estais em aflição?",
+   "nota": "«aflição»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "Le démon, qui en connaît bien mieux que nous les dangers",
+   "traducao": "O demônio, que lhe conhece os perigos bem melhor do que nós",
+   "nota": "«lhe conhece»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "Voyez un saint Hilarion (Citer sa vie), un saint Arsène (Citer...)",
+   "traducao": "Vede um São Hilarião (Citar a sua vida), um Santo Arsênio (Citar...)",
+   "nota": "indicações"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "Mais, dites-moi, quelle plus grande consolation pour un chrétien dans les flammes",
+   "traducao": "Mas, dizei-me, que maior consolação para um cristão nas chamas",
+   "nota": "elipse"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "Ils se réunissent pour faire amende honorable à Jésus-Christ",
+   "traducao": "Reúnem-se para fazer desagravo a Jesus Cristo",
+   "nota": "«desagravo»"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "confrérie du saint Esclavage",
+   "traducao": "confraria da santa Escravidão",
+   "nota": "«Escravidão»"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "sa Circoncision, sa fuite en Égypte, sa Présentation, sa perte dans le temple",
+   "traducao": "a sua Circuncisão, a sua fuga para o Egito, a sua Apresentação, a sua perda no templo",
+   "nota": "«Circuncisão»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "II est impossible qu’il ne se laisse pas toucher par cette union de prières.",
+   "traducao": "É impossível que ele não se deixe tocar por essa união de orações.",
+   "nota": "«II»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "que (grand est) le bonheur de ceux qui sont de cette sainte confrérie",
+   "traducao": "que (grande é) a felicidade dos que são dessa santa confraria",
+   "nota": "parêntese"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "Peut-on bien réciter ces paroles sans se sentir pénétré de respect et de reconnaissance",
+   "traducao": "Como podemos recitar essas palavras sem nos sentirmos penetrados de respeito e de gratidão",
+   "nota": "exclamação [«traducao» acertada por R-v69-03]"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "les premiers mystères que nous appelons joyeux",
+   "traducao": "os primeiros mistérios, que chamamos gozosos",
+   "nota": "«gozosos»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "Nous lisons dans la vie de la bienheureuse Marguerite de Cortone",
+   "traducao": "Lemos na vida da bem-aventurada Margarida de Cortona",
+   "nota": "«Cortona»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "“ Mon ami, croyez-vous qu’un enfant bien jeune se rappelle, quand il est grand",
+   "traducao": "“Meu amigo, crês que um menino bem pequeno se lembre, quando é grande",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "II y avait, dans l’ordre de Cîteaux, un religieux",
+   "traducao": "Havia, na ordem de Cister, um religioso",
+   "nota": "«Cister»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "Mon cher ami, quel est le sujet de votre douleur ?",
+   "traducao": "Meu caro amigo, qual é o motivo da tua dor?",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "nota 3 1893",
+   "frances": "Homil.2 super Missus est, 17.",
+   "traducao": "Homil.2 super Missus est, 17.",
+   "nota": "ordinal [«traducao» acertada por R-v69-07]"
+  },
+  {
+   "bloco": "nota 4 1893",
+   "frances": "II Reg. XII",
+   "traducao": "2Rs 12",
+   "nota": "«2Rs»"
+  }
+ ],
+ "exames": {
+  "paragrafo 4: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 17 e o português 15. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 19: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 14 e o português 12. A diferença de 2 vem de: «Hélas !» (0), «Eh bien !» (1) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida. Uma frase a mais no francês, além do «Eh bien !» (que o português junta à frase seguinte): os pontos soltos depois do «!» de «ne te connaît pas ! ...», que a ferramenta conta como uma frase à parte; o português traz «!...» numa só.",
+  "nota 3 1893: francês": "A palavra «est» pertence ao latim do título da obra, «super Missus est», que fica como a edição dá."
+ }
+}

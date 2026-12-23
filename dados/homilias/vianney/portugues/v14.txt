@@ -1,0 +1,239 @@
+@sermao v14
+@tomo 1
+@ordem-no-tomo 14
+@lingua pt-BR
+@original frances/v14.txt (sermão inédito da edição de 1893, que não está na de 1883: texto francês conferido só com a transcrição, decisão V1)
+@traducao tradução do projeto Santa Homilia, feita do francês (Etapa 2, tarefa 2-05, 2026-12-21); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o francês, parágrafo a parágrafo, e verificação automática: revisao-traducao/v14.json
+@ressalva Sermão inédito da edição de 1893 (não está na de 1883): o francês de partida foi conferido só com a transcrição (decisão V1). Se aparecer uma digitalização da edição de 1893, conferir o francês e, se ele mudar, refazer a conferência desta tradução.
+
+@cabecalho
+QUARTA-FEIRA DE CINZAS
+Sobre a Penitência[^1]
+
+@epigrafe
+Penitemini igitur et convertimini ut deleantur peccata vestra.
+Convertei-vos, pois, e fazei penitência a fim de que os vossos pecados sejam apagados.
+(At 3,19)
+
+@paragrafo 1
+Eis, meus irmãos, o único recurso que São Pedro anuncia aos judeus culpados da morte de Jesus Cristo. Sim, meus irmãos, diz-lhes esse grande apóstolo, o vosso crime é horrível, porque abusastes da pregação do Evangelho e dos exemplos de Jesus Cristo, porque desprezastes os seus benefícios e os seus prodígios, e porque, não contentes com tudo isso, o rejeitastes e condenastes à morte mais cruel e mais infame. Depois de tal crime, que recurso vos pode restar, senão o da conversão e o da penitência? A estas palavras, todos os que estavam presentes desfizeram-se em lágrimas e exclamaram: “Ai, que faremos, grande apóstolo, para obter misericórdia?” São Pedro, para os consolar, disse-lhes: “Meus irmãos; não desespereis; o mesmo Jesus que crucificastes ressuscitou, e mais ainda, tornou-se a salvação de todos aqueles que esperam nele; morreu para a remissão de todos os pecados do mundo. Fazei penitência e convertei-vos, e os vossos pecados serão apagados.” Eis, meus irmãos, a mesma linguagem que a Igreja fala a todos os pecadores que estão tocados pela grandeza dos seus pecados e que desejam voltar sinceramente a Deus. Ai, meus irmãos, quantos entre nós são bem mais culpados do que os judeus, porque estes só fizeram morrer Jesus Cristo por ignorância! Quantos renegaram e condenaram Jesus Cristo à morte pelo desprezo que fazemos da sua palavra santa, pela profanação que fizemos dos seus mistérios, pela omissão dos nossos deveres, pelo abandono dos sacramentos e por um profundo esquecimento de Deus e da salvação da nossa pobre alma! Pois bem, meus irmãos, que remédio nos pode restar neste abismo de corrupção e de pecado, neste dilúvio que mancha a terra e que provoca a vingança do céu? Nenhum outro, meus irmãos, senão o da penitência e da conversão. Dizei-me, não bastam os anos passados no pecado? Não basta ter vivido para o mundo e para o demônio? Não é tempo, meus irmãos, de viver para o bom Deus e de nos assegurarmos uma eternidade bem-aventurada? Que cada um de nós, meus irmãos, ponha de novo a sua vida diante dos olhos, e veremos que todos temos necessidade de fazer penitência. Mas para vos levar a isso, meus irmãos, vou mostrar-vos quanto as lágrimas que derramamos sobre os nossos pecados, a dor que deles sentimos e as penitências que por eles fazemos nos consolam e nos tranquilizam na hora da morte; em segundo lugar, veremos que, depois de ter pecado, devemos fazer penitência neste mundo ou no outro; em terceiro lugar, examinaremos de que maneira nos podemos mortificar para fazer penitência.
+
+@paragrafo 2
+I. – Dizemos, meus irmãos, que não há nada que nos console mais durante a nossa vida e que nos tranquilize mais na hora da morte do que as lágrimas que derramamos sobre os nossos pecados, do que a dor que deles sentimos e as penitências que por eles fazemos: o que é bem fácil de compreender, pois é por aí que temos a felicidade de expiar os nossos pecados, isto é, de satisfazer à justiça de Deus. Sim, meus irmãos, é por aí que merecemos novas graças para termos a felicidade de perseverar. Santo Agostinho diz-nos que é de toda necessidade que o pecado seja punido ou por aquele que o cometeu ou por aquele contra quem foi cometido. Se não quereis, diz-nos ele, que o bom Deus vos puna, puni-vos vós mesmos. Vemos que o próprio Jesus Cristo, para nos mostrar quanto a penitência nos é necessária depois do pecado, se põe no mesmo nível dos pecadores[^2].
+
+@paragrafo 3
+Diz-nos que, sem o batismo, ninguém entrará no reino dos céus[^3]; e, noutro lugar, que se não fizermos penitência, pereceremos todos[^4]. Ai, meus irmãos, isso é muito fácil de compreender. Desde que o homem pecou, todos os seus sentidos se revoltaram contra a razão; e, por conseguinte, se queremos que a carne esteja submetida ao espírito e à razão, é preciso mortificá-la; se queremos que o nosso corpo não faça guerra à nossa alma, é preciso mortificá-lo com todos os seus sentidos; se queremos ir a Deus, é preciso mortificar a nossa alma com todas as suas potências. E se quereis convencer-vos bem da necessidade da penitência, só tendes de abrir a Sagrada Escritura, e vereis que todos aqueles que pecaram e que quiseram voltar ao bom Deus derramaram lágrimas, arrependeram-se dos seus pecados e fizeram penitência.
+
+@paragrafo 4
+Vede Adão: logo que pecou entregou-se à penitência a fim de poder dobrar a justiça de Deus. A sua penitência durou mais de novecentos anos[^5]; e uma penitência que faz estremecer, tanto parece acima das forças da natureza. Vede Davi depois do seu pecado: fazia ressoar o seu palácio com os seus gritos e os seus soluços; e levou os seus jejuns a tal excesso, que os seus pés já não o podiam sustentar[^6]. Quando o queriam consolar dizendo-lhe que, uma vez que o Senhor lhe tinha assegurado que o seu pecado lhe estava perdoado, devia moderar a sua dor, exclamava: Ah! infeliz, que fiz eu? perdi o meu Deus, vendi a minha alma ao demônio; ah! não, não, a minha dor durará tanto como a minha vida, descerá comigo ao túmulo. As suas lágrimas corriam com tanta abundância que o seu pão ficava ensopado delas e o seu leito regado[^7].
+
+@paragrafo 5
+São Pedro...[^8].
+
+@paragrafo 6
+Por que é, meus irmãos, que temos tanta repugnância pela penitência, e que temos tão pouca dor dos nossos pecados? Ai, meus irmãos, é que não conhecemos nem os ultrajes que o pecado faz a Jesus Cristo, nem os males que nos prepara para a eternidade. Estamos muito convencidos de que, depois do pecado, é preciso necessariamente fazer penitência. Mas eis o que fazemos: adiamos tudo isso para um tempo bem afastado, como se fôssemos senhores do tempo e das graças do bom Deus. Ai, meus irmãos, quem de nós, estando em pecado, não tremerá, pois não temos um momento seguro? Ai, meus irmãos, quem de nós não estremecerá, pensando que há uma medida de graças depois da qual o bom Deus não concede mais? Quem de nós não estremecerá, pensando que há uma medida de misericórdia depois da qual tudo acaba. Ai, quem de nós não estremecerá, pensando que há um certo número de pecados depois do qual o bom Deus abandona o pecador a si mesmo? Ai, meus irmãos, quando a medida está cheia, é preciso que transborde. Sim, depois que o pecador encheu tudo isso, é preciso que seja punido e que caia no inferno apesar das suas lágrimas e da sua dor... Credes, meus irmãos, que depois de vos terdes rolado, arrastado e banhado nas impurezas e nas vossas mais infames paixões, credes, meus irmãos, que depois de ter vivido muitos anos no pecado apesar de todos os remorsos que a vossa consciência vos deu para vos fazer voltar a Deus; credes, meus irmãos, que depois de ter vivido como ímpios e libertinos, desprezando tudo o que a religião tem de mais santo e de mais sagrado, vomitando contra ela tudo o que a corrupção do vosso coração pôde engendrar; credes que, quando quiserdes dizer: Meu Deus perdoai-me, tereis feito tudo? que só tereis de entrar no céu? Não, não, meus irmãos, não sejamos tão temerários, nem tão cegos que esperemos isso. Ai, meus irmãos, é precisamente nesse momento que se cumpre aquela terrível sentença de Jesus Cristo, que nos diz: “Desprezastes-me durante a vossa vida, zombastes das minhas leis, mas agora que quereis recorrer a mim, que me procurais, voltar-vos-ei as costas para não ver as vossas desgraças[^9]; taparei os ouvidos para não ouvir os vossos gritos; fugirei para longe de vós, com receio de me deixar tocar pelas vossas lágrimas.”
+
+@paragrafo 7
+Ai, meus irmãos, para nos convencermos de tudo isso, só temos de abrir a Sagrada Escritura e a história onde estão encerradas as ações desses famosos ímpios; veremos que esses castigos são mais terríveis do que pensais. Escutai o famoso ímpio Antíoco. Vendo-se ferido de maneira visível pela mão do Todo-Poderoso, humilha-se, chora dizendo: “É justo, Senhor, que a criatura reconheça o seu Criador[^10].” Promete a Deus fazer penitência, reparar todos os males que fez durante a sua vida, todos os males que fez a Jerusalém, e que dará grandes bens para manter o culto do Senhor, que se fará judeu; enfim que toda a sua vida não será senão uma vida respeitosa da lei de Deus. Se o tivésseis ouvido, teríeis dito alegrando-vos: Eis um pecador que é um santo penitente. Contudo, ouvimos o Espírito Santo dizer-nos: “Esse ímpio pede um perdão que não lhe será concedido; chora, mas chorando desce aos infernos.”
+
+@paragrafo 8
+Mas por que, meus irmãos, ir tão longe para encontrar exemplos assustadores da justiça de Deus sobre o pecador que desprezou as graças de Deus. Vede o espetáculo que nos apresentaram os ímpios, esses incrédulos e esses libertinos do século passado; vede a sua vida ímpia, incrédula e libertina. Não viveram sempre como ímpios, com a esperança de que o bom Deus os perdoaria quando lhe quisessem pedir perdão. Vede Voltaire. Todas as vezes que se via doente, não dizia: Misericórdia? Não pedia perdão a esse mesmo Deus que insultava quando estava com saúde, contra o qual não cessava de vomitar tudo o que a corrupção do seu coração podia engendrar? D’Alembert, Diderot e Jean-Jacques Rousseau, assim como todos os seus outros companheiros de libertinagem, criam que quando fosse do seu gosto pedir perdão a Deus, seriam perdoados; mas podemos dizer-lhes o que o Espírito Santo diz de Antíoco: “Esses ímpios pedem um perdão que não lhes deve ser concedido[^11].”
+
+@paragrafo 9
+E por que, meus irmãos, esses ímpios não foram perdoados apesar das suas lágrimas? É que a sua dor não vinha do arrependimento, nem do pesar dos seus pecados, nem do amor de Deus, mas somente do temor do castigo.
+
+@paragrafo 10
+Ai, meus irmãos, por mais terríveis e espantosas que sejam essas ameaças, não fazem abrir os olhos àqueles que andam pelo mesmo caminho. Ai, meus irmãos, como aquele que, sendo pecador e ímpio, guarda a esperança de que um dia deixará de o ser é infeliz e cego! Ai, meus irmãos, quantos o demônio leva ao inferno dessa maneira! a justiça de Deus fere-os no momento em que não pensam nisso de modo nenhum. Vede Saul, não sabia que zombando das ordens que lhe dava o profeta ia pôr o selo à sua reprovação e ser abandonado por Deus[^12]. Vede Amã, se pensava que, preparando uma forca para Mardoqueu, nela seria ele mesmo pendurado para perder a vida[^13]. Vede o rei Baltasar, se pensava que o crime que cometia bebendo nos vasos sagrados que o seu pai tinha roubado em Jerusalém era o último crime que Deus lhe devia deixar cometer[^14]. Vede ainda os dois infames velhos, se duvidavam o mínimo do mundo de que tentando a casta Susana seriam apedrejados e dali cairiam no inferno[^15]. Não, sem dúvida. Contudo, meus irmãos, embora esses ímpios e esses libertinos não saibam nada de tudo isso, não deixam de chegar ao ponto em que os seus crimes, estando no auge, devem necessariamente ser punidos.
+
+@paragrafo 11
+Pois bem, meus irmãos, que pensais de tudo isso, vós sobretudo que talvez tenhais concebido o desígnio espantoso de ficar no pecado ainda alguns anos, talvez até a morte? Contudo, foram esses exemplos terríveis que levaram tantos pecadores a deixar o pecado para fazer penitência, que povoaram os desertos de solitários, encheram os mosteiros de santos religiosos, e que fizeram subir tantos mártires aos cadafalsos, com mais alegria do que reis aos seus tronos, com receio de sofrer os mesmos castigos. Se duvidais disso, escutai-me um instante; e se ainda não estais endurecidos a esse ponto em que o bom Deus abandona o pecador a si mesmo, ides sentir os vossos remorsos de consciência despertar e dilacerar-vos a alma. São João Clímaco conta-nos[^16] que foi um dia a um mosteiro; os religiosos que o habitavam tinham de tal modo a grandeza da justiça divina impressa no coração, tinham tal temor de ter chegado àquele estado em que os nossos pecados cansaram a misericórdia de Deus, que a sua vida teria sido para vós um espetáculo capaz de vos fazer morrer de pavor; levavam uma vida tão humilde, tão mortificada e tão crucificada; sentiam de tal modo o peso das suas faltas; as suas lágrimas eram tão abundantes e os seus gritos tão agudos, que ainda que se tivesse o coração mais duro do que as pedras, não se poderia deixar de derramar lágrimas. Quando abri a porta do mosteiro, diz-nos o mesmo santo, vi ações verdadeiramente heroicas; ouvi gritos capazes de fazer violência ao céu; havia penitentes que se condenavam a ficar a noite inteira na ponta dos pés; e quando o seu pobre corpo caía de fraqueza, censuravam-se a sua covardia: “Infeliz, diziam a si mesmos, se tens tão pouca coragem para satisfazer à justiça de Deus, como poderás sofrer as chamas vingadoras da outra vida?” Outros, tendo sempre os olhos e as mãos levantados para o céu, soltavam gritos capazes de vos fazer desfazer em lágrimas, tão penetrados estavam da grandeza dos seus pecados; outros faziam-se atar as mãos atrás das costas como criminosos; julgavam-se indignos de olhar para o céu, lançavam-se com o rosto contra o chão: “Ah! meu Deus, exclamavam, recebei, se vos apraz, as nossas lágrimas e as nossas dores.” Havia alguns que estavam de tal modo cobertos de úlceras; o seu pobre corpo estava tão podre e exalava um cheiro tão fétido que era impossível ficar ao lado deles sem morrer. Havia alguns que só bebiam água para não morrer; tinham sempre a imagem da morte diante dos olhos; diziam uns aos outros: “Ah! meus irmãos, que será de nós? Credes que avançamos um pouco na virtude?” Corramos, meus amigos, na carreira da penitência, matemos esses malditos corpos como eles mataram as nossas pobres almas. Mas o que era mais assustador é que, quando um deles estava perto de sair deste mundo, todos os religiosos, estando junto do moribundo com o rosto abatido, os olhos banhados de lágrimas, dirigiam-se a ele dizendo-lhe: “Que pensas de ti mesmo agora que vais morrer? Esperas, crês que as tuas lágrimas e a tua dor e as tuas penitências mereceram o teu perdão? Não temes ouvir estas terríveis palavras da boca do próprio Jesus Cristo: “Retira-te de mim, maldito; vai para o fogo eterno.” “Ai, respondiam esses pobres moribundos, sabe-se se as nossas lágrimas dobraram a justa cólera de Deus? Quem sabe se os nossos pecados desapareceram aos olhos de Deus?
+
+@paragrafo 12
+Que podemos fazer? Abandonar-nos à justiça de Deus. Pediam ao seu superior que não lhes desse sepultura, mas que os lançasse ao monturo, a fim de servirem de pasto aos animais selvagens.”
+
+@paragrafo 13
+São João Clímaco diz-nos que esse espetáculo o tinha assustado tanto que só pôde ficar um mês no mosteiro: já não podia viver. Quando voltei, diz ele, o meu superior viu que eu estava tão mudado que mal me podia reconhecer. Pois bem, meu irmão, disse-me ele, viste os trabalhos e os combates dos nossos generosos soldados. Só lhe pude responder com as minhas lágrimas, tanto esse gênero de vida me tinha assustado e tinha tornado o meu corpo tão fraco e tão ressequido.
+
+@paragrafo 14
+Pois bem, meus irmãos, eis cristãos como nós e bem menos pecadores do que nós; eis, meus irmãos, penitentes que só esperavam o mesmo céu que nós, que só tinham uma alma a salvar como nós. Por que então, meus irmãos, tantas lágrimas, tantas dores e tantas penitências? Ai, meus irmãos, é que sentiam a grandeza do peso dos seus pecados, e quanto o ultraje que o pecado faz a Deus é espantoso; eis, meus irmãos, o que fizeram aqueles que compreenderam a grandeza da desgraça de perder o céu. Ó meu Deus! ser insensível a tantas desgraças, não é a maior de todas as desgraças? Ó meu Deus! cristãos que me ouvem e que têm a consciência carregada de pecados e que não têm outra sorte a esperar senão a dos réprobos! Meu Deus! podem eles viver tranquilos? Ai, como é infeliz aquele que perdeu a fé!
+
+@paragrafo 15
+II. – Dizemos que necessariamente depois do pecado é preciso fazer uma penitência neste mundo ou então ir fazê-la no outro.
+
+@paragrafo 16
+Se a Igreja estabeleceu dias de jejum e de abstinência, é para nos fazer lembrar que sendo pecadores devemos fazer penitência, se queremos que o bom Deus nos perdoe; e mais ainda, podemos dizer que o jejum, a penitência começou com o mundo. Vede Adão; vejamos Moisés que jejuou quarenta dias. Vemos também Jesus Cristo, que era a própria santidade, ficar quarenta dias num deserto sem beber nem comer, para nos mostrar que a nossa vida não deve ser senão uma vida de lágrimas, de penitência e de mortificação. Ai, meus irmãos, logo que um cristão deixa as lágrimas, a dor dos seus pecados e a mortificação, adeus religião. Sim, meus irmãos, para conservar em nós a fé, é preciso que estejamos sempre ocupados em combater as nossas inclinações e em gemer sobre as nossas misérias.
+
+@paragrafo 17
+Eis um exemplo que vos vai mostrar quanto devemos tomar cuidado de não dar às nossas inclinações tudo o que elas nos pedem. Lemos na história que havia um esposo que tinha uma mulher muito virtuosa e um filho que andava nos seus passos. Punham toda a sua felicidade na oração e na frequência dos sacramentos. Nos santos dias de domingo, depois dos ofícios, não tinham outra ocupação e outro prazer senão fazer o bem; iam visitar os doentes e forneciam-lhes todos os socorros de que eram capazes. Estando em casa, passavam o tempo a fazer leituras de piedade capazes de os animar no serviço de Deus. Alimentavam assim as suas almas na graça de Deus, o que fazia toda a sua felicidade. Mas como o pai era um ímpio e um libertino, não cessava de os censurar e de zombar deles, dizendo que o seu gênero de vida lhe desagradava grandemente e que aquela maneira de viver só podia convir a pessoas ignorantes; procurava pôr-lhes diante dos olhos os livros mais infames e mais capazes de os desviar do caminho da virtude pelo qual andavam. A pobre mãe chorava ao ouvir essa linguagem, e o filho gemia por seu lado. Mas, à força de se verem perseguidos, encontrando sem cessar esses livros diante de si, quiseram, infelizmente, ver o que continham; e, ai, sem o perceberem, tomaram gosto por essas leituras que só estavam cheias de imundícies contra a religião e os bons costumes. Ai, os seus pobres corações, outrora tão do bom Deus, logo se voltaram para o mal; a sua maneira de viver mudou inteiramente; começaram a abandonar todas as suas práticas; já não se tratou nem de jejum, nem de penitência, nem de confissão, nem de comunhão, de sorte que deixaram de todo os seus deveres de cristãos. O marido, que o percebeu, ficou muito contente de os ver passar para o seu lado. Como a mãe era ainda jovem, toda a sua ocupação foi enfeitar-se, frequentar os bailes e as comédias e qualquer outra diversão que pudesse encontrar.
+
+@paragrafo 18
+O filho, por seu lado, seguia os passos da mãe: tornou-se depois um grande libertino que escandalizou a sua terra tanto quanto antes a tinha edificado. Já não havia senão diversões e devassidão, de sorte que a mãe e o filho faziam despesas enormes; a sua fortuna depressa ficou abalada. O pai, vendo que caía em dívidas, quis saber se a sua fortuna poderia bastar para os deixar continuar esse gênero de vida de que ele mesmo era o autor; mas ficou bem surpreendido quando viu que os seus bens nem sequer podiam fazer face às dívidas. Então uma espécie de desespero apoderou-se dele, numa bela manhã levanta-se, a sangue-frio e até com reflexão carrega três pistolas, entra no quarto da mulher, estoura-lhe os miolos; passa ao quarto do filho, descarrega-lhe o segundo tiro, e o último foi para si mesmo. Ah! pai infeliz, ao menos se tivesses deixado essa pobre mulher e esse pobre filho na oração, nas lágrimas e na penitência, eles teriam sido para o céu, ao passo que os lançaste no inferno caindo nele tu mesmo. Pois bem, meus irmãos, qual foi a causa dessa grande desgraça, senão terem deixado de praticar a nossa santa religião?
+
+@paragrafo 19
+Ai, meus irmãos, que castigo pode ser comparável ao de uma alma, a quem o bom Deus tira a fé em punição dos seus pecados? Sim, meus irmãos, se queremos salvar as nossas almas, a penitência nos é tão necessária para perseverar na graça de Deus como a respiração para viver, para conservar a vida do corpo. Sim, meus irmãos, estejamos bem persuadidos de que, se queremos que a nossa carne esteja submetida ao nosso espírito e à razão, é preciso necessariamente mortificá-la; se queremos que o nosso corpo não faça guerra à nossa alma, é preciso mortificá-lo com todos os seus sentidos; se queremos que a nossa alma esteja submetida a Deus, é preciso mortificá-la com todas as suas potências.
+
+@paragrafo 20
+Lemos na Sagrada Escritura que quando o Senhor mandou Gedeão ir combater contra os madianitas, ordenou-lhe que mandasse retirar-se todos os seus soldados tímidos e medrosos. Vários milhares se retiraram. Restavam ainda dez mil. O Senhor disse a Gedeão: Tens ainda soldados demais; faze uma pequena revista, e observa todos aqueles que tomarem a água só com a mão para a levar à boca mas sem parar; são esses que conduzirás ao combate. De dez mil só houve trezentos[^17]. O Espírito Santo dá este exemplo para nos fazer ver quão poucas pessoas há que praticam a mortificação e que serão salvas.
+
+@paragrafo 21
+É verdade, meus irmãos, que a mortificação não consiste toda na privação do beber e do comer, embora seja muito necessário não conceder tudo o que o nosso corpo pede, dizendo-nos São Paulo: “Trato duramente o meu corpo, com receio de que, depois de ter pregado aos outros, eu mesmo seja reprovado.”
+
+@paragrafo 22
+Mas é também certo, meus irmãos, que uma pessoa que ama os seus prazeres, que procura as suas comodidades, que foge da ocasião de sofrer, que se inquieta, que murmura, que resmunga e que se impacienta à mínima coisa que não vai segundo os seus desejos e as suas vontades só tem o nome de cristã; só serve para desonrar a sua religião, pois Jesus Cristo nos diz: “Que aquele que quer ser meu tome a sua cruz e que me siga; que renuncie a si mesmo; que tome a sua cruz todos os dias da sua vida e que me siga[^18].” Não há dúvida, meus irmãos, de que uma pessoa sensual nunca terá essas virtudes que nos tornam agradáveis a Deus e nos asseguram o céu. Se queremos ter a mais bela de todas as virtudes, que é a castidade, saibamos que é uma rosa que só se colhe entre os espinhos; e por conseguinte ela só se encontrará, assim como todas as outras virtudes, numa pessoa mortificada. Lemos na Sagrada Escritura[^19] que o anjo Gabriel, tendo aparecido ao profeta Daniel, lhe disse: “O Senhor ouviu a tua oração, porque foi feita nos jejuns e na cinza;” a cinza marca-nos a humildade. Lemos na história que, estando dois missionários jesuítas[^20] deitados juntos, houve um que, estando incomodado por um resfriado, escarrou a noite toda sobre o companheiro sem o saber. De manhã, vendo o outro que se lavava, ficou extremamente desgostoso e pediu-lhe perdão. O outro disse-lhe: “Meu amigo, não podias escarrar num lugar mais vil do que escarrando sobre mim.” Eis, meus irmãos, um exemplo que mostra até que grau esse bom Padre levava a mortificação.
+
+@paragrafo 23
+III. – Mas, dir-me-eis, quantas espécies de mortificações há? – Meus irmãos, ei-lo, há duas: uma é interior, a outra é exterior, mas andam sempre juntas.
+
+@paragrafo 24
+Quanto à mortificação exterior, consiste em mortificar o nosso corpo com todos os seus sentidos: 1º Devemos mortificar os nossos olhos: não olhar nada por curiosidade, nem objetos diversos que nos poderiam levar a ter alguns maus pensamentos; não ler livros que não são capazes de nos levar à virtude, que, pelo contrário, só nos podem desviar dela e apagar a pouca fé que temos.
+
+@paragrafo 25
+2º Devemos mortificar os nossos ouvidos; não escutar com prazer todas essas canções, esses discursos que nos podem lisonjear e que não levam a nada: é sempre um tempo bem mal empregado e roubado aos cuidados que devemos dar à nossa alma; nunca ter prazer em escutar as maledicências e as calúnias. Sim, meus irmãos, devemos mortificar-nos em tudo isso e não ser do número dessas pessoas curiosas que querem saber tudo o que se disse, o que se fez, de onde se vem, o que se quer, o que nos disseram.
+
+@paragrafo 26
+3º Dizemos que nos devemos mortificar no nosso olfato: nunca ter prazer em cheirar o que pode satisfazer o nosso gosto. Lemos na vida de São Francisco de Borja que nunca cheirou as flores, mas que pelo contrário punha muitas vezes na boca pílulas e as mastigava[^21] a fim de se punir do prazer que pudesse ter tido ao sentir algum bom cheiro ou ao comer iguarias delicadas.
+
+@paragrafo 27
+4º Digo que devemos mortificar a nossa boca; não se deve comer por gula, nem além do necessário; não se deve dar ao corpo nada que possa excitar as paixões; nunca comer fora das refeições sem necessidade. Um bom cristão nunca faz uma refeição sem se mortificar em alguma coisa.
+
+@paragrafo 28
+5º Um bom cristão deve mortificar a sua língua falando só o quanto é necessário para cumprir o seu dever e para a glória de Deus e o bem do próximo. Vede Jesus Cristo: para nos mostrar quanto o silêncio é uma virtude que lhe é agradável e para nos levar a imitá-lo, guardou silêncio durante trinta anos. Vede a Santíssima Virgem: o Evangelho mostra-nos que ela falou só quatro vezes, quando a glória de Deus e a salvação do próximo o pediam. Falou quando o anjo lhe anunciou que seria Mãe de Deus[^22]; falou quando foi visitar a sua prima Isabel, para lhe comunicar a sua felicidade[^23]; falou ao seu Filho, quando o reencontrou no templo[^24]; falou quando esteve nas bodas de Caná, quando fez ver ao seu Filho a necessidade daquela gente[^25].
+
+@paragrafo 29
+Vemos também que, em todas as comunidades religiosas, um grande ponto das suas regras é o silêncio: por isso, Santo Agostinho nos diz que aquele que não peca pela língua é perfeito[^26]. Devemos sobretudo mortificar a nossa língua quando o demônio nos inspira a dizer más razões, más canções, maledicências e calúnias contra o próximo; do mesmo modo, não dizer pragas, palavras grosseiras.
+
+@paragrafo 30
+6º Digo que devemos mortificar o nosso corpo não lhe dando tanto repouso quanto ele quer, é uma virtude de todos os santos.
+
+@paragrafo 31
+Mortificação interior. Em segundo lugar, dissemos que devemos praticar a mortificação interior. E primeiro, mortifiquemos a nossa imaginação. Não se deve deixá-la ir de um lado para outro, nem deixá-la encher-se de coisas inúteis, sobretudo não a deixar passear por coisas que a podem conduzir ao mal, como pensar em certas pessoas que cometeram alguns maus pecados contra a santa virtude da pureza, como também pensar nos jovens que se casam: tudo isso não é outra coisa senão uma armadilha que o demônio nos arma para nos conduzir ao mal. Tantas vezes quantas se apresentarem esses pensamentos, é preciso afastá-los. Também não devemos deixar que nos ocupe a imaginação o que seria de mim, o que eu faria, se eu fosse..., se eu tivesse isto, se me dessem aquilo, se eu pudesse ganhar aquilo. Todas essas coisas não servem de nada senão para nos fazer perder muito tempo em que poderíamos pensar em Deus e na salvação da nossa alma. É preciso, pelo contrário, ocupar a nossa imaginação em pensar nos nossos pecados para gemer por eles e nos corrigirmos; pensar muitas vezes no inferno, a fim de trabalhar para o evitar; pensar muitas vezes no céu, a fim de viver de maneira a merecê-lo; pensar muitas vezes na morte e paixão de Nosso Senhor Jesus Cristo para nos ajudar a suportar os males da vida em espírito de penitência.
+
+@paragrafo 32
+Devemos também mortificar o nosso espírito: nunca querer examinar se a nossa religião não é boa, nem querer procurar compreender os mistérios, mas somente raciocinar sobre a maneira mais segura como nos devemos conduzir para agradar a Deus e salvar a nossa alma.
+
+@paragrafo 33
+Em seguida, devemos mortificar a nossa vontade, cedendo sempre à vontade dos outros quando a nossa consciência não está comprometida. E fazê-lo sem mostrar que isso nos custa; pelo contrário, ficar contentes por encontrar uma ocasião de nos mortificar a fim de podermos expiar os pecados da nossa vontade. Eis, meus irmãos, em geral, as pequenas mortificações que podemos praticar a cada instante, como ainda suportar os defeitos e os maus costumes daqueles com quem vivemos. É certo, meus irmãos, que as pessoas que só procuram contentar-se no beber e no comer e nos prazeres que o seu corpo, o seu espírito podem desejar nunca agradarão a Deus, pois a nossa vida deve ser uma imitação de Jesus Cristo. Pergunto-vos que semelhança se poderá encontrar entre a vida de um bêbado e a de Jesus Cristo, que passou a sua vida no jejum e nas lágrimas; entre a de um impudico e a pureza de Jesus Cristo; entre um vingativo e a caridade de Jesus Cristo; e assim por diante. Ai, meus irmãos, que será de nós quando Jesus Cristo for confrontar a nossa vida com a sua? Façamos ao menos alguma coisa que possa ser capaz de lhe agradar.
+
+@paragrafo 34
+Dissemos, ao começar, que a penitência, as lágrimas e a dor dos nossos pecados nos consolam grandemente na hora da morte, o que não é duvidoso. Que felicidade para um cristão nesse último momento, em que se faz tão bem o exame de consciência, lembrar-se de ter não somente observado bem os mandamentos de Deus e da Igreja, mas de ter passado a vida nas lágrimas e na penitência, na dor dos seus pecados e numa mortificação contínua de tudo o que podia contentar os seus prazeres. Se tivermos algum temor, não poderemos dizer como Santo Hilarião: “Que temes, minha alma? há tantos anos que trabalhas em fazer a vontade de Deus e não a tua! tem confiança, o Senhor terá piedade de ti[^27]”
+
+@paragrafo 35
+Para vo-lo fazer compreender melhor, citar-vos-ei um belo exemplo: São João Clímaco diz-nos[^28] que havia um jovem que tinha concebido um grande desejo de passar a vida a fazer penitência e a preparar-se para a morte; não pôs limites às suas penitências. Quando a morte chegou, mandou chamar o seu superior, dizendo-lhe: “Ah! meu pai, que felicidade para mim! Oh! como sou feliz por ter vivido nas lágrimas, na dor dos meus pecados e na penitência. O bom Deus que é tão bom prometeu-me o céu. Adeus, meu pai, vou unir-me ao meu Deus, cuja vida procurei imitar quanto me foi possível; adeus, meu pai, agradeço-lhe ter-me animado a andar por este feliz caminho.”
+
+@paragrafo 36
+Meus irmãos, que felicidade para nós nesse momento ter vivido para o bom Deus; ter fugido do pecado e tê-lo temido, ter-nos privado não somente dos prazeres maus e proibidos, mas ainda de prazeres permitidos e inocentes; ter frequentado muitas vezes e dignamente os sacramentos onde teremos encontrado tantas graças e forças para combater o demônio, o mundo e as nossas inclinações. Mas, dizei-me, meus irmãos, que se pode esperar, nesse momento espantoso em que o pecador vê diante dos olhos uma vida que não é senão uma cadeia de crimes? Que se pode esperar para um pecador que viveu mais ou menos como se não tivesse alma a salvar e como se cresse que quando está morto tudo acabou; que quase nunca frequentou os sacramentos e que, todas as vezes que os frequentou, só os profanou por más disposições; um pecador que, não contente de ter zombado e desprezado a sua religião e aqueles que tinham a felicidade de a praticar, fez ainda todos os seus esforços para arrastar os outros a andar pelo seu caminho de infâmia e de libertinagem? Ai, que pavor e que desespero para esse pobre infeliz reconhecer então que só viveu para fazer sofrer Jesus Cristo, perder a sua pobre alma e cair no inferno! Meu Deus, que desgraça! tanto mais que ele sabia muito bem que podia obter o perdão dos seus pecados se tivesse querido. Meu Deus, que desespero para a eternidade!
+
+@paragrafo 37
+Eis um exemplo admirável que nos mostra que, se formos condenados, será bem porque não teremos querido salvar-nos. Conta-se na história[^29] que Santa Taís tinha sido na sua juventude uma das mais famosas cortesãs que a terra carregou contudo era cristã. Precipitou-se em tudo o que o seu coração, que não era outra coisa senão um braseiro de fogo impuro, pôde desejar: profanou na devassidão tudo o que o céu lhe tinha dado de espírito e de beleza; e a sua própria mãe foi até o instrumento de que o inferno se serviu para a mergulhar com um furor espantoso em tantas imundícies, que a sua pobre juventude se passou em todos os desregramentos mais infames e mais desonrosos para uma pessoa como ela. Uns arruinavam-se para lhe dar presentes, vários se apunhalaram por não a terem podido possuir sozinhos. Enfim os desregramentos dessa comediante eram o escândalo de toda a província e um motivo de gemido para todas as pessoas de bem. Deixo-vos pensar o mal que ela fazia, as almas que perdia, os ultrajes que fazia a Jesus Cristo pelas pessoas que arrastava ao pecado. Tinha sido muito instruída na sua juventude, mas as suas desordens e a violência das suas paixões tinham sufocado nela todas as verdades da religião.
+
+@paragrafo 38
+Contudo o bom Deus queria manifestar a grandeza das suas misericórdias, sabendo quantas outras a sua conversão provocaria; e, lançando sobre ela um olhar de compaixão, foi ele mesmo buscá-la no meio das suas imundícies mais infames. Para operar esse grande milagre da sua graça, serviu-se de um santo solitário a quem deu a conhecer essa famosa pecadora e todos os seus desregramentos. O Senhor mandou-lhe ir ter com essa cortesã. Esse solitário era São Pafnúcio. Toma o traje de um cavaleiro, provê-se de dinheiro, e parte para a cidade onde ela tinha feito a sua morada. Como era conduzido pelo próprio Deus, chegou direto aonde ela estava, e pediu para lhe falar.
+
+@paragrafo 39
+Essa criatura, que não sabia nada de tudo isso, conduziu-o a um quarto afastado e bem ornado. Então o santo perguntou-lhe se não tinha outro mais afastado onde ele pudesse esconder-se aos olhos do próprio Deus. “Como, disse-lhe a cortesã, fica certo de que ninguém virá: mas se temes a presença de Deus, não está ele em toda parte?” O santo ficou muito espantado de a ouvir falar do bom Deus: “Como, disse-lhe ele, conheces então o bom Deus?” – “Sim, disse-lhe ela; e mais ainda, sei que há um paraíso para os que o servem com fidelidade e um inferno para os que o desprezam.” – “Mas como, disse-lhe o santo, com todos esses conhecimentos podes viver como vives, e durante tantos anos, preparando para ti mesma um inferno?” Estas simples palavras do santo, unidas à graça do bom Deus, foram um raio que derrubou a nossa cortesã, como São Paulo no caminho de Damasco. Lançou-se aos seus pés, desfazendo-se em lágrimas e pedindo-lhe por piedade que tivesse compaixão dela, que pedisse misericórdia por ela junto do Senhor. Dizia-se pronta a fazer tudo o que ele quisesse para ver se o bom Deus ainda a quereria perdoar. Só lhe pediu um prazo de três horas para pôr em ordem os seus negócios: em seguida iria para o lugar que ele lhe indicasse para não pensar mais senão em chorar os seus pecados. Tendo-lhe o santo concedido esse prazo, ela juntou o maior número que pôde dos libertinos que se tinham afundado com ela no pecado, conduziu-os à praça pública: e ali, na presença deles, despojou-se de todos os seus enfeites; mandou trazer os móveis que tinham sido comprados com o dinheiro das suas infâmias, fez deles um monte e pôs-lhe fogo sem dizer nada nem por que agia assim. Depois disso, deixou a praça para ir ter com o santo que a esperava e que a conduziu a um mosteiro de religiosas. Encerrou-a numa cela cuja porta selou, e pediu a uma religiosa que lhe levasse alguns pedaços de pão e um pouco de água. Taís perguntou ao santo que oração devia fazer no seu retiro a fim de tocar o coração de Deus. O santo respondeu-lhe: “Não és digna de pronunciar o nome de Deus, porque os teus lábios estão cheios de iniquidades, nem de levantar para o céu as tuas mãos tão criminosas: Contenta-te com voltar-te para o oriente, e dize em toda a dor do teu coração e na amargura da tua alma: “Ó vós que me criastes, tende piedade de mim.”.
+
+@paragrafo 40
+Eis toda a oração que ela fez durante os três anos em que ficou encerrada naquele buraco de muro, durante os quais nunca perdeu a lembrança dos seus pecados. Chorou tanto, maltratou tão cruelmente o seu corpo, que quando São Pafnúcio foi consultar Santo Antônio para saber se o bom Deus lhe tinha feito misericórdia, Santo Antônio, depois de ter passado a noite em oração com os seus religiosos para isso, disse-lhe que o bom Deus tinha revelado a um dos seus religiosos, que era São Paulo, o Simples, que um trono resplandecente estava preparado no céu para a penitente Taís. Então o santo, cheio de alegria e de admiração por ela ter satisfeito em tão pouco tempo à justiça de Deus, vai ter com ela para lhe dizer que os seus pecados lhe estavam perdoados e que devia deixar a sua cela. O santo perguntou-lhe o que tinha feito durante esses três anos. Ela disse-lhe: “Meu pai, pus os meus pecados diante de mim como num monte e não cessei de os chorar e de pedir misericórdia.” Foi precisamente, respondeu-lhe São Pafnúcio, por isso que ganhaste o coração de Deus, e não pelas tuas outras penitências. Tendo deixado a sua cela para ir para um mosteiro, só sobreviveu quinze dias, depois dos quais foi cantar no céu a grandeza da misericórdia de Deus.
+
+@paragrafo 41
+Meus irmãos, este exemplo mostra-nos quão depressa teríamos ganhado o coração de Deus, se quiséssemos, sem fazer nenhuma dessas grandes penitências. Quantos pesares durante toda a eternidade por não termos querido fazer-nos alguma violência para deixar o pecado! Sim, meus irmãos, veremos um dia que poderíamos ter satisfeito à justiça de Deus só com as pequenas misérias da vida que somos obrigados a sofrer no estado em que o bom Deus nos colocou, se quiséssemos ao mesmo tempo juntar-lhes algumas lágrimas e uma dor sincera dos nossos pecados. Quantos pesares teremos por ter vivido e morrido no pecado, quando virmos que Jesus Cristo sofreu tanto por nós e que desejava tanto perdoar-nos, se lhe tivéssemos pedido perdão! Meu Deus, como o pecador é cego e infeliz!
+
+@paragrafo 42
+Temos medo de fazer penitência. Mas vede, meus irmãos, a maneira como se procedia com os pecadores nos começos da Igreja. Os que queriam reconciliar-se com o bom Deus iam na Quarta-feira de Cinzas à porta da igreja com roupas sujas e rasgadas. Tendo entrado na igreja, cobriam-lhes a cabeça de cinza, davam-lhes um cilício que deviam usar durante todo o tempo que devia durar a sua penitência. Depois disso mandavam-nos prostrar-se por terra, e durante esse tempo cantavam-se os sete salmos da penitência para implorar sobre eles a misericórdia de Deus; em seguida faziam-lhes uma exortação para os levar a entregar-se à penitência, com tanto zelo quanto pudessem, esperando que talvez o bom Deus se deixasse tocar.
+
+@paragrafo 43
+Depois de tudo isso, avisavam-nos de que os iam expulsar da igreja com confusão, como Deus expulsou Adão do paraíso terrestre depois do seu pecado. Mal os deixavam sair, fechavam-lhes nas costas a porta da igreja. Mas se desejais saber como passavam esse tempo, quanto durava essa penitência, ei-lo: primeiro, eram ordinariamente obrigados a viver no retiro ou então a ocupar-se dos trabalhos mais penosos; tinham tantos dias por semana durante os quais deviam jejuar a pão e água, segundo o número e a grandeza dos seus pecados; tinham longas orações durante a noite prostrados com o rosto contra o chão; dormiam sobre tábuas; levantavam-se várias vezes de noite para chorar os seus pecados. Faziam-nos passar por diferentes graus de penitência; aos domingos, apareciam à porta da igreja vestidos de cilício, a cabeça coberta de cinza, ficando fora expostos ao mau tempo; prostravam-se diante dos fiéis que entravam na igreja, conjurando-os, com lágrimas, a rezar por eles. Ao fim de certo tempo, tinham licença de ouvir a palavra de Deus, mas logo que a instrução acabava, expulsavam-nos da igreja; vários só eram admitidos à graça da absolvição na hora da morte. E ainda olhavam isso como uma grande graça que a Igreja lhes fazia depois de terem passado dez anos, vinte anos, às vezes mais tempo ainda nas lágrimas e na penitência. Eis, meus irmãos, como a Igreja procedia outrora com os pecadores que se queriam converter deveras.
+
+@paragrafo 44
+Se agora, meus irmãos, desejais saber quais eram os que se submetiam a todas essas penitências: dir-vos-ei todos, desde os pastores até os imperadores. Se quereis um exemplo, eis um que temos na pessoa do imperador Teodósio. Tendo ele pecado mais por surpresa do que por malícia, Santo Ambrósio escreveu-lhe dizendo: “Vi esta noite numa visão em que o bom Deus me fez ver que vinhas à igreja, ordenou-me que te proibisse de entrar”. O imperador, ao ler essa carta, chorou amargamente; contudo foi prostrar-se à porta da igreja como de costume, com esperança de que as suas lágrimas e o seu arrependimento tocariam o santo bispo. Quando Santo Ambrósio o viu vir, disse-lhe: “Detém-te, imperador, és indigno de entrar na casa do Senhor”. O imperador disse-lhe: “É verdade, mas Davi bem que tinha pecado, e o Senhor o perdoou” – “Pois bem, disse-lhe Santo Ambrósio, já que o imitaste no seu pecado, segue-o na sua penitência.” O imperador, a estas palavras, retira-se sem nada dizer para o seu palácio, deixa os seus ornamentos imperiais, prostra-se com o rosto contra o chão, entrega-se a toda a dor de que o seu coração era capaz. Ficou oito meses sem pôr os pés na igreja. Quando via que os seus criados iam a ela, enquanto ele mesmo estava privado dela, ouviam-no soltar gritos capazes de tocar os corações mais endurecidos. Quando lhe permitiam assistir às orações públicas, ficava, não como os outros, de pé ou de joelhos, mas com o rosto prostrado contra o chão da maneira mais comovente, batendo no peito, arrancando os cabelos e chorando amargamente. Conservou toda a vida a lembrança do seu pecado; não podia pensar nele sem derramar lágrimas. Pois bem, meus irmãos, eis o que fez um imperador que não queria perder a sua alma.
+
+@paragrafo 45
+Que devemos concluir, meus irmãos? Ei-lo: é que, já que é preciso necessariamente chorar os nossos pecados, fazer penitência por eles ou neste mundo ou no outro, escolhamos a menos rigorosa e a menos longa. Que pesar, meus irmãos, chegar à morte sem ter feito nada para satisfazer à justiça de Deus! Que desgraça ter perdido tantos meios que tínhamos de sofrer algumas misérias que, se as tivéssemos aceitado bem pelo bom Deus, nos teriam merecido o nosso perdão! Que desgraça ter vivido no pecado, esperando sempre que o deixaríamos, e morrer sem o ter feito! Mas tomemos, meus irmãos, outro caminho que nos consolará mais nesse momento; deixemos de fazer o mal; comecemos a chorar os nossos pecados e soframos tudo o que o bom Deus nos quiser enviar. Que a nossa vida não seja senão uma vida de pesares, de arrependimento dos nossos pecados e de amor de Deus, a fim de que tenhamos a felicidade de ir unir-nos ao bom Deus por toda a eternidade. É o que vos desejo.
+
+@nota 1 1893
+Este sermão é inédito.
+
+@nota 2 1893
+Mc 2,16.
+
+@nota 3 1893
+Jo 3,5.
+
+@nota 4 1893
+Lc 13,3-5.
+
+@nota 5 1893
+Gn 3,17; 5,5.
+
+@nota 6 1893
+Genua mea infirmata sunt a jejunio. Sl 108,24.
+
+@nota 7 1893
+Sl 101,10; 6,7.
+
+@nota 8 1893
+“São Pedro”. Estas palavras postas na margem indicam que o Santo pensava contar a penitência do príncipe dos apóstolos, que “chorou amargamente” a sua tríplice negação todos os dias da sua vida.
+
+@nota 9 1893
+Jr 17,17.
+
+@nota 10 1893
+2Mc 9,12.
+
+@nota 11 1893
+Ibid.
+
+@nota 12 1893
+1Rs 15,23.
+
+@nota 13 1893
+Est 7,9.
+
+@nota 14 1893
+Dn 5,23.
+
+@nota 15 1893
+Dn 12,61.
+
+@nota 16 1893
+L’Echelle Sainte, quinto degrau.
+
+@nota 17 1893
+Jz 7,6.
+
+@nota 18 1893
+Lc 9,23.
+
+@nota 19 1893
+Dn 9,3-22.
+
+@nota 20 1893
+Estes dois missionários são São Francisco de Borja e o padre Bustamance.
+
+@nota 21 1893
+Catapotia dentibus eadem de caussa mandere solitus: “Tinha o costume de mastigar pílulas com os dentes, por mortificação.” Vita S. Franc. Borgiæ, CAP. XV. ACT. SS. T. V OCT., P. 286.
+
+@nota 22 1893
+Lc 1,34-38
+
+@nota 23 1893
+Ibid., 46.
+
+@nota 24 1893
+Ibid., 2,48.
+
+@nota 25 1893
+Jo 2,3.
+
+@nota 26 1893
+Esta palavra é primeiro do apóstolo São Tiago: “Si quis in verbo non offendit, hic perfectus est vir.” Tg 3,2.
+
+@nota 27 1893
+Vie des Pères du désert. T. V p. 208.
+
+@nota 28 1893
+L’Echelle Sainte.
+
+@nota 29 1893
+Vie des Pères du désert. T. I, cap. XV, Saint Paphnuce.

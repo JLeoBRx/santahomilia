@@ -1,0 +1,292 @@
+{
+ "mudancas": [
+  {
+   "bloco": "paragrafo 6",
+   "antes": "que abrase os nossos corações no amor e na dedicação que animavam",
+   "depois": "que abrase os nossos corações do amor e da dedicação que animavam",
+   "motivo": "R-v00-aprovacoes-1893-01 (revisor): «d’embraser nos cœurs de l’amour et du dévouement»: «abrasar de», a regência do francês e a do português («abrasado de amor»)."
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "a segurança dos meus sentimentos",
+   "depois": "a certeza dos meus sentimentos",
+   "motivo": "R-v00-aprovacoes-1893-02 (revisor): «l’assurance de mes sentiments»: na fórmula de carta, «a certeza»; «segurança» não tem esse sentido."
+  },
+  {
+   "bloco": "paragrafo 29",
+   "antes": "e junto aos ouvintes estrangeiros que atraía",
+   "depois": "e junto aos ouvintes de fora que atraía",
+   "motivo": "R-v00-aprovacoes-1893-03 (revisor): «auditeurs étrangers»: os de fora da paróquia, atraídos pela fama do santo; «estrangeiros» diria de outro país."
+  },
+  {
+   "bloco": "paragrafo 29",
+   "antes": "e os nossos sinceros cumprimentos.",
+   "depois": "e as nossas sinceras felicitações.",
+   "motivo": "R-v00-aprovacoes-1893-04 (revisor): «nos sincères félicitations»: «felicitações»; «cumprimentos» são saudações."
+  },
+  {
+   "bloco": "paragrafo 30",
+   "antes": "Queirais aceitá-la, Senhor Pároco,",
+   "depois": "Queirais aceitar a expressão delas, Senhor Pároco,",
+   "motivo": "R-v00-aprovacoes-1893-05 (revisor): G-08: «Veuillez en agréer l’expression»: o «-la» não tinha a que se referir; «a expressão delas» retoma as felicitações do parágrafo anterior."
+  },
+  {
+   "bloco": "paragrafo 37",
+   "antes": "os meus agradecimentos e os meus cumprimentos",
+   "depois": "os meus agradecimentos e as minhas felicitações",
+   "motivo": "R-v00-aprovacoes-1893-06 (revisor): «mes félicitations»: «felicitações»."
+  },
+  {
+   "bloco": "paragrafo 37",
+   "antes": "As qualidades que reclamava São Bernardo nele resplandecem",
+   "depois": "As qualidades que reclamava São Bernardo aí resplandecem",
+   "motivo": "R-v00-aprovacoes-1893-07 (revisor): «Les qualités que réclamait saint Bernard y éclatent»: o «y» são os volumes (os sermões), não o santo."
+  },
+  {
+   "bloco": "paragrafo 38",
+   "antes": "a segurança dos meus sentimentos reconhecidos",
+   "depois": "a certeza dos meus sentimentos reconhecidos",
+   "motivo": "R-v00-aprovacoes-1893-08 (revisor): «l’assurance»: como no §22."
+  },
+  {
+   "bloco": "paragrafo 45",
+   "antes": "Confesso-vos também, Senhor Padre,",
+   "depois": "Confessar-vos-ei também, Senhor Padre,",
+   "motivo": "R-v00-aprovacoes-1893-09 (revisor): «Je vous l’avouerai aussi»: o futuro do francês (lição 7 do ciclo 8)."
+  },
+  {
+   "bloco": "paragrafo 46",
+   "antes": "por falta de capacidade",
+   "depois": "por defeito de incapacidade",
+   "motivo": "R-v00-aprovacoes-1893-10 (revisor): G-14: a alternativa guarda as palavras da carta e faz sentido em português («por defeito de», por causa da falha de); «falta de capacidade» emendava o texto do bispo."
+  },
+  {
+   "bloco": "paragrafo 50",
+   "antes": "a segurança dos meus sentimentos mais afetuosos",
+   "depois": "a certeza dos meus sentimentos mais afetuosos",
+   "motivo": "R-v00-aprovacoes-1893-11 (revisor): «l’assurance»: como no §22."
+  },
+  {
+   "bloco": "paragrafo 70",
+   "antes": "a nova segurança da minha muito afetuosa dedicação",
+   "depois": "a nova certeza da minha muito afetuosa dedicação",
+   "motivo": "R-v00-aprovacoes-1893-12 (revisor): «la nouvelle assurance»: como no §22."
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "cabecalho",
+   "frances": "VIC. GÉN.",
+   "traducao": "VIG. GER.",
+   "nota": "«Vicaire général» abreviado; alternativa: «VIC. GER.»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "ARCHEVÉCHÉ de LYON",
+   "traducao": "ARCEBISPADO de LYON",
+   "nota": "«ARCHEVÉCHÉ» (transcrição) lido «ARCHEVÊCHÉ»; «Arcebispado» sem precedente; alternativa: «ARQUIDIOCESE de LYON»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "MONSIEUR ET CHER ARCHIPRÊTRE,",
+   "traducao": "SENHOR E CARO ARCIPRESTE,",
+   "nota": "«Arcipreste» sem precedente; alternativa: «Arcipreste» mantido em francês"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "du Saint Curé d’Ars",
+   "traducao": "do Santo Cura d’Ars",
+   "nota": "ponto 7; alternativa: «Santo Pároco d’Ars»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "l’expression de mes sentiments affectueux et dévoués en N.-S.",
+   "traducao": "a expressão dos meus sentimentos afetuosos e dedicados em N. S.",
+   "nota": "«N.-S.» → «N. S.»; alternativa: «em Nosso Senhor» por extenso"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "Arch. de Lyon et de Vienne.",
+   "traducao": "Arceb. de Lyon e de Vienne.",
+   "nota": "«Arch.» → «Arceb.»; alternativa: «Arcebispo de Lyon e de Vienne»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "curé d’Ars",
+   "traducao": "pároco d’Ars",
+   "nota": "«curé d’Ars» sem «Saint» → «pároco d’Ars»; alternativa: «cura d’Ars»"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "frances": "Mais on n’a jamais parlé de son éloquence.",
+   "traducao": "Mas nunca falaram da sua eloquência.",
+   "nota": "«on» → 3ª plural; alternativa: «nunca se falou»"
+  },
+  {
+   "bloco": "paragrafo 28",
+   "frances": "Sermons du Saint Monsieur Vianney",
+   "traducao": "Sermões do santo padre Vianney",
+   "nota": "«Saint Monsieur Vianney» → «santo padre Vianney»; alternativa: «Santo Vianney» (sem «padre», para não lembrar o Papa)"
+  },
+  {
+   "bloco": "paragrafo 29",
+   "frances": "le Vén. Curé d’Ars",
+   "traducao": "o Ven. Cura d’Ars",
+   "nota": "«Vén.» → «Ven.»; alternativa: «Venerável»"
+  },
+  {
+   "bloco": "paragrafo 30",
+   "frances": "Veuillez en agréer l’expression",
+   "traducao": "Queirais aceitar a expressão dela",
+   "nota": "«Queirais aceitá-la»; alternativa: «Dignai-vos aceitá-la» [«traducao» acertada por R-v00-aprovacoes-1893-05]"
+  },
+  {
+   "bloco": "paragrafo 33",
+   "frances": "évêque de Lausanne et Genève",
+   "traducao": "bispo de Lausanne e Genebra",
+   "nota": "«Genève» → «Genebra» (v68); «Lausanne» como a edição; alternativa: «Lausana»"
+  },
+  {
+   "bloco": "paragrafo 37",
+   "frances": "Lucere et ardere multum est",
+   "traducao": "Lucere et ardere multum est",
+   "nota": "latim letra por letra, sem tradução"
+  },
+  {
+   "bloco": "paragrafo 37",
+   "frances": "saint Vincent de Paul et de saint Alphonse Liguori",
+   "traducao": "São Vicente de Paulo e de Santo Afonso de Ligório",
+   "nota": "«Vicente de Paulo» sem precedente; «Afonso de Ligório» (v16, v33, v67); alternativa: «São Vicente»"
+  },
+  {
+   "bloco": "paragrafo 37",
+   "frances": "Sans préjuger en rien les décisions du Saint-Siège sur le Saint Monsieur Vianney",
+   "traducao": "Sem prejulgar em nada as decisões da Santa Sé sobre o santo padre Vianney",
+   "nota": "«Saint-Siège» → «Santa Sé»"
+  },
+  {
+   "bloco": "paragrafo 41",
+   "frances": "Lettre de Mgr BESSON, évêque de Nîmes.",
+   "traducao": "Carta de Mons. BESSON, bispo de Nîmes.",
+   "nota": "«Mgr» → «Mons.»; alternativa: «Dom»"
+  },
+  {
+   "bloco": "paragrafo 45",
+   "frances": "Monsieur le comte de Montalembert, faisant connaître au R. P. Chocarne son avis sur la Vie intime et religieuse du R. P. Lacordaire",
+   "traducao": "O senhor conde de Montalembert, dando a conhecer ao R. P. Chocarne o seu parecer sobre a Vida íntima e religiosa do R. P. Lacordaire",
+   "nota": "título da obra traduzido; alternativa: título em francês"
+  },
+  {
+   "bloco": "paragrafo 45",
+   "frances": "Vous m’avez montré tout un côté de la vie du grand Religieux",
+   "traducao": "Mostrastes-me todo um lado da vida do grande Religioso",
+   "nota": "a fala de Montalembert a Chocarne em «vós»; alternativa: «tu»"
+  },
+  {
+   "bloco": "paragrafo 46",
+   "frances": "pour défaut d’incapacité",
+   "traducao": "por defeito de incapacidade",
+   "nota": "«défaut d’incapacité» (dupla negação) lido pelo sentido; alternativa: «por defeito de incapacidade» [«traducao» acertada por R-v00-aprovacoes-1893-10]"
+  },
+  {
+   "bloco": "paragrafo 47",
+   "frances": "il emploie avec une scrupuleuse. fidélité",
+   "traducao": "emprega com escrupulosa fidelidade",
+   "nota": "o ponto indevido depois de «scrupuleuse» não passa para o português"
+  },
+  {
+   "bloco": "paragrafo 47",
+   "frances": "il compose ses prônes",
+   "traducao": "compõe as suas prédicas",
+   "nota": "«prônes» → «prédicas», como o prefácio; alternativa: «homilias»"
+  },
+  {
+   "bloco": "paragrafo 47",
+   "frances": "dit son biographe, le R.-P. Monnin",
+   "traducao": "diz o seu biógrafo, o R.-P. Monnin",
+   "nota": "«R.-P.» como a edição; alternativa: «R. P.»"
+  },
+  {
+   "bloco": "paragrafo 48",
+   "frances": "je ne dis pas autant de curés d’Ars",
+   "traducao": "não digo tantos curas d’Ars",
+   "nota": "plural genérico: «curas d’Ars»; alternativa: «párocos como o d’Ars»"
+  },
+  {
+   "bloco": "paragrafo 49",
+   "frances": "l’humilité du Saint curé d’Ars aurait voulu les condamner",
+   "traducao": "a humildade do santo Cura d’Ars os teria querido condenar",
+   "nota": "«Saint curé d’Ars» → «santo Cura d’Ars»"
+  },
+  {
+   "bloco": "paragrafo 56",
+   "frances": "Sermons, du Saint Curé d’Ars",
+   "traducao": "Sermões do Santo Cura d’Ars",
+   "nota": "a vírgula depois de «Sermons» não passa para o português"
+  },
+  {
+   "bloco": "paragrafo 60",
+   "frances": "peut-être apprendra-t-on à l’imiter",
+   "traducao": "talvez aprendam a imitá-lo",
+   "nota": "«on» → 3ª plural, sem «se» + oblíquo; alternativa: «talvez se aprenda a imitá-lo» (não aceita pelas instruções)"
+  },
+  {
+   "bloco": "paragrafo 62",
+   "frances": "faire agréer à Monsieur votre frère",
+   "traducao": "fazer aceitar ao senhor vosso irmão",
+   "nota": "«Monsieur votre frère» → «o senhor vosso irmão»; alternativa: «ao vosso irmão»"
+  },
+  {
+   "bloco": "paragrafo 65",
+   "frances": "Mgr GUIOL, recteur des Facultés catholiques de Lyon",
+   "traducao": "Mons. GUIOL, reitor das Faculdades católicas de Lyon",
+   "nota": "«recteur» → «reitor»; alternativa: «rector»"
+  },
+  {
+   "bloco": "paragrafo 67",
+   "frances": "MON CHER AMI,",
+   "traducao": "MEU CARO AMIGO,",
+   "nota": "vocativo; a carta segue em «vós», pela decisão do revisor"
+  },
+  {
+   "bloco": "paragrafo 72",
+   "frances": "M. ICARD, supérieur général de la Société de Saint-Sulpice",
+   "traducao": "o padre ICARD, superior geral da Sociedade de São Sulpício",
+   "nota": "«Saint-Sulpice» → «São Sulpício», sem precedente; alternativa: «Saint-Sulpice»"
+  },
+  {
+   "bloco": "paragrafo 75",
+   "frances": "Et bien cher en Notre-Seigneur.",
+   "traducao": "E muito caro em Nosso Senhor.",
+   "nota": "fragmento da edição, mantido como está; alternativa: unir ao vocativo anterior"
+  },
+  {
+   "bloco": "paragrafo 79",
+   "frances": "Monsieur le chanoine TOCCANIER, curé d’Ars",
+   "traducao": "o senhor cônego TOCCANIER, pároco d’Ars",
+   "nota": "ponto 10; alternativa: «o cônego TOCCANIER»"
+  },
+  {
+   "bloco": "paragrafo 84",
+   "frances": "Monseigneur s’occupe activement de la cause de béatification c’est le motif",
+   "traducao": "O senhor Bispo ocupa-se ativamente da causa de beatificação; é o motivo",
+   "nota": "«Monseigneur» → «o senhor Bispo» (ponto 9); o «;» é leitura do que falta na edição"
+  },
+  {
+   "bloco": "paragrafo 86",
+   "frances": "L’abbé TOCCANIER.",
+   "traducao": "O padre TOCCANIER.",
+   "nota": "«L’abbé» → «O padre»; alternativa: «O abade»"
+  }
+ ],
+ "exames": {
+  "paragrafo 10: razao": "Palavras 5 no francês e 4 na tradução (razão 0.80): título curto, «APPROBATION DE LA PREMIÈRE ÉDITION» → «APROVAÇÃO DA PRIMEIRA EDIÇÃO». O artigo «DE LA» vira «DA» em português. Conferi: nada foi omitido.",
+  "paragrafo 14: razao": "Palavras 4 no francês e 6 na tradução (razão 1.50): a data «Lyon, 20 août 1882.» vira «Lyon, 20 de agosto de 1882.», com os dois «de» da forma portuguesa. Conferi: nada foi acrescentado além da forma da data.",
+  "paragrafo 27: razao": "Palavras 3 no francês e 2 na tradução (razão 0.67): vocativo «MONSIEUR LE CURÉ,» → «SENHOR PÁROCO,» (sem artigo, como o ponto 9). Conferi: nada foi omitido.",
+  "paragrafo 37: francês": "A palavra «est» que a ferramenta lê como francesa é do latim «Lucere et ardere multum est», que fica letra por letra (ponto 8). Conferi: o resto do parágrafo está em português.",
+  "paragrafo 55: razao": "Palavras 3 no francês e 2 na tradução (razão 0.67): vocativo «MONSIEUR LE CURÉ,» → «SENHOR PÁROCO,». Conferi: nada foi omitido.",
+  "paragrafo 57: razao": "Palavras 42 no francês e 34 na tradução (razão 0.81): o português é mais conciso («dont la vie a été remplie par un apostolat d’une admirable fécondité» → «cuja vida foi preenchida por um apostolado de admirável fecundidade»; «vous avez fait une œuvre utile et pieuse» → «fizestes uma obra útil e piedosa», sem o pronome sujeito). Conferi frase por frase: nenhuma oração foi omitida.",
+  "paragrafo 74: razao": "Palavras 3 no francês e 2 na tradução (razão 0.67): vocativo «MONSIEUR LE CURÉ,» → «SENHOR PÁROCO,». Conferi: nada foi omitido.",
+  "paragrafo 86: razao": "Palavras 2 no francês e 3 na tradução (razão 1.50): «L’abbé TOCCANIER.» → «O padre TOCCANIER.» («L’abbé» tem uma palavra para a ferramenta, «O padre» tem duas). Conferi: nada foi acrescentado."
+ }
+}

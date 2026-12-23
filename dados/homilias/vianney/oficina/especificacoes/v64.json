@@ -1,0 +1,336 @@
+{
+ "mudancas": [
+  {
+   "bloco": "paragrafo 2",
+   "antes": "para os encher de toda sorte de bens",
+   "depois": "para as encher de toda sorte de bens",
+   "motivo": "R-v64-01 (revisor): «pour les remplir»: «les» são as mãos do Pai eterno"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "a só presença desta cruz fará",
+   "depois": "só a presença desta cruz fará",
+   "motivo": "R-v64-02 (revisor): «la seule présence»: «só» antes do artigo (como R-v63-03)"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "É ainda uma cruz invisível esses escárnios",
+   "depois": "São ainda uma cruz invisível esses escárnios",
+   "motivo": "R-v64-03 (revisor): concordância com «esses escárnios, esses desprezos»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "esse pecado só a precipitará",
+   "depois": "só esse pecado a precipitará",
+   "motivo": "R-v64-04 (revisor): «ce péché seul»: «esse pecado só a precipitará» lê-se «apenas a precipitará»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "Que se exporá aos vossos olhos, que se porá entre as vossas mãos, que se vos aplicará nos lábios?",
+   "depois": "Que exporão aos vossos olhos, que porão entre as vossas mãos, que vos aplicarão nos lábios?",
+   "motivo": "R-v64-05 (revisor): «se» indeterminado com pronome oblíquo («se vos»)"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "Que nome se vos fará pronunciar nesse momento?",
+   "depois": "Que nome vos farão pronunciar nesse momento?",
+   "motivo": "R-v64-06 (revisor): como R-v64-05"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "nunca fugi ou desprezei a vossa cruz",
+   "depois": "nunca fugi da vossa cruz nem a desprezei",
+   "motivo": "R-v64-07 (revisor): «fugir» pede «de»"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "multiplicar-lhe o número: faz dela o ornamento especial",
+   "depois": "multiplicar o seu número: faz delas o ornamento especial",
+   "motivo": "R-v64-08 (revisor): «en multiplier le nombre… elle en fait… elle les place»: são as cruzes, no plural, como em «coloca-as»"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "como um coração por pouco que seja sensível nele encontra consolações e lágrimas!",
+   "depois": "quantas consolações e lágrimas nele encontra um coração por pouco sensível que seja!",
+   "motivo": "R-v64-09 (revisor): «que de consolations et de larmes»: exclamação de quantidade"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "que faziam disso uma honra e uma santa alegria de trazer",
+   "depois": "que tinham por honra e santa alegria trazer",
+   "motivo": "R-v64-10 (revisor): «se faisaient un honneur… de porter»: decalque"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "e que, achando-vos numa casa, não ousais fazer o sinal da cruz antes de comer, ou então que, para o fazer,",
+   "depois": "e quando, achando-vos numa casa, não ousais fazer o sinal da cruz antes de comer, ou então quando, para o fazer,",
+   "motivo": "R-v64-11 (revisor): «et que… ou bien que» retomam «lorsque»: em português repete-se «quando»"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "toda a ocupação das suas filhas não é senão no adorno e no desejo de agradar",
+   "depois": "toda a ocupação das suas filhas está só no adorno e no desejo de agradar",
+   "motivo": "R-v64-12 (revisor): «n'est que dans la parure»: «não é senão no» não se diz"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "parecem premir continuamente a justiça de Deus",
+   "depois": "parecem instar continuamente a justiça de Deus",
+   "motivo": "R-v64-13 (revisor): «presser la justice»: instar; «premir» é apertar"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "o efeito que deveis esperar delas",
+   "depois": "o efeito que devíeis esperar delas",
+   "motivo": "R-v64-14 (revisor): «que vous deviez en attendre»: imperfeito"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "Oh! como a religião perdeu, pois, da sua antiga beleza!",
+   "depois": "Oh! quanto a religião perdeu, pois, da sua antiga beleza!",
+   "motivo": "R-v64-15 (revisor): «que la religion a donc perdu de»: quantidade"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "em que infeliz século chegamos, pois!",
+   "depois": "a que infeliz século chegamos, pois!",
+   "motivo": "R-v64-16 (revisor): «chegar a»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "exprimiam assim a sua gratidão de ter ele querido",
+   "depois": "exprimiam assim a sua gratidão por ter ele querido",
+   "motivo": "R-v64-17 (revisor): «reconnaissance de ce que»: «gratidão por»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "a vossa gratidão de ter ele querido",
+   "depois": "a vossa gratidão por ter ele querido",
+   "motivo": "R-v64-18 (revisor): como R-v64-17"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "quando tiverdes debulhado o vosso trigo",
+   "depois": "quando tivésseis debulhado o vosso trigo",
+   "motivo": "R-v64-19 (revisor): a recomendação é passada («não vos tinha eu recomendado»)"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "Ah! antes, estai espantados de que",
+   "depois": "Ah! antes, espantai-vos de que",
+   "motivo": "R-v64-20 (revisor): «soyez dans l'étonnement»: imperativo natural"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "para nos salvar todos do inferno",
+   "depois": "para nos salvar a todos do inferno",
+   "motivo": "R-v64-21 (revisor): «nous sauver tous»: «a todos»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "um Pater e uma Ave de joelhos",
+   "depois": "um Pai-Nosso e uma Ave-Maria de joelhos",
+   "motivo": "R-v64-22 (revisor): responde G-15: precedente do v16 («un Pater et un Ave à genoux» → «um Pai-Nosso e uma Ave-Maria»)"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "É boa marca;",
+   "depois": "É bom sinal;",
+   "motivo": "R-v64-23 (revisor): «c'est bonne marque»: «bom sinal»"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Sabeis quando seria preciso chorar? Não sei se o compreendereis; mas seria precisamente se, ao contrário, não tivésseis nada a sofrer, se todo o mundo vos estimasse e vos respeitasse; deveríeis invejar os que têm a felicidade de passar a vida no sofrimento, nos desprezos e na pobreza. Esqueceis, pois, que, no vosso batismo, aceitastes uma cruz, que só deveis deixar na morte, e que é a chave de que vos servireis para abrir a porta do céu! Esqueceis, pois, estas palavras do Salvador: “Meu filho, se queres vir após mim, toma a tua cruz e segue-me,” não um dia, não uma semana, nem um ano, mas toda a vossa vida[^13].",
+   "depois": "Sabes quando seria preciso chorar? Não sei se o compreenderás; mas seria precisamente se, ao contrário, não tivesses nada a sofrer, se todo o mundo te estimasse e te respeitasse; deverias invejar os que têm a felicidade de passar a vida no sofrimento, nos desprezos e na pobreza. Esqueces, pois, que, no teu batismo, aceitaste uma cruz, que só deves deixar na morte, e que é a chave de que te servirás para abrir a porta do céu! Esqueces, pois, estas palavras do Salvador: “Meu filho, se queres vir após mim, toma a tua cruz e segue-me,” não um dia, não uma semana, nem um ano, mas toda a tua vida[^13].",
+   "motivo": "R-v64-24 (revisor): responde o fim de G-05: o «mon ami» abre o «tu» (R-v27-01) e nada o fecha antes do fim do parágrafo (nem «M.F.», nem plural, nem imperativo ao auditório), como R-v59-06; assim «toda a tua vida» também concorda com as palavras do Salvador"
+  },
+  {
+   "bloco": "nota 5 1883",
+   "antes": "esse pecado só a precipitaria",
+   "depois": "só esse pecado a precipitaria",
+   "motivo": "R-v64-25 (revisor): como R-v64-04"
+  },
+  {
+   "bloco": "nota 12 1893",
+   "antes": "Ribadénéira, em 14 de abril.",
+   "depois": "Ribadénéira, au 14 avril.",
+   "motivo": "R-v64-26 (revisor): referência só de nome e data: fica em francês, como a edição dá, com a grafia da nota (ponto 5 do ciclo 5; R-v46-30; v37 G-08)"
+  },
+  {
+   "bloco": "nota 2 1893",
+   "antes": "RIBADENEIRA, em 14 de dezembro.",
+   "depois": "RIBADENEIRA, au 14 décembre.",
+   "motivo": "R-v64-27 (revisor): referência só de nome e data: fica em francês, como a edição dá, com a grafia da nota (ponto 5 do ciclo 5; R-v46-30; v37 G-08)"
+  },
+  {
+   "bloco": "nota 9 1893",
+   "antes": "RIBADENERIA, em 26 de setembro",
+   "depois": "RIBADENERIA, au 26 septembre",
+   "motivo": "R-v64-28 (revisor): como R-v64-26; a grafia «RIBADENERIA» da edição fica (G-21)"
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "paragrafo 1",
+   "frances": "O croix sainte ! O croix précieuse ! Sans vous, jamais de ciel sans vous, jamais de Dieu !",
+   "traducao": "Ó santa cruz! Ó preciosa cruz! Sem vós, jamais céu, sem vós, jamais Deus!",
+   "nota": "«vós» à cruz"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "O belle et sainte croix, que de biens tu nous as mérités !",
+   "traducao": "Ó bela e santa cruz, quantos bens tu nos mereceste!",
+   "nota": "«tu» à cruz"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "Etes-vous méprisé ? Voyez votre Dieu",
+   "traducao": "Sois desprezados? Vede o vosso Deus",
+   "nota": "plural"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "cela fait frémir ....",
+   "traducao": "isso faz estremecer....",
+   "nota": "pontos"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Ah ! mes enfants, vous n’aimeriez pas votre Dieu !",
+   "traducao": "Ah! meus filhos, não amaríeis o vosso Deus!",
+   "nota": "sentido"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "Mon ami, le voici : c’est que toutes nos prières et tous les sacrements tirent de la croix leur force et leur vertu.",
+   "traducao": "Meu amigo, ei-lo: é que todas as nossas orações e todos os sacramentos tiram da cruz a sua força e a sua virtude.",
+   "nota": "«meu amigo»"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "Ne semble-t-il pas nous dire : Voyez, mes enfants, ce que j’ai fait pour mériter vos hommages !",
+   "traducao": "Parece dizer-nos: Vede, meus filhos, o que fiz para merecer as vossas homenagens!",
+   "nota": "afirmativa"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "se sont contentées de porter une croix qu’elles appellent papillon",
+   "traducao": "contentaram-se em trazer uma cruz a que chamam borboleta",
+   "nota": "«borboleta»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Qui pourrait trouver difficile la pratique de la vertu, en voyant un Dieu qui n’a rien commandé qu’il n’ait commencé à pratiquer lui-même.",
+   "traducao": "Quem poderia achar difícil a prática da virtude, ao ver um Deus que nada mandou que não tenha começado a praticar ele mesmo.",
+   "nota": "ponto"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Que doit-on penser d’une maison où l’on ne trouve ni christ, ni autre signe de religion ?",
+   "traducao": "Que se deve pensar de uma casa onde não se encontra nem crucifixo, nem outro sinal de religião?",
+   "nota": "«crucifixo»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "pour mériter le bonheur dont ils (jouissent) maintenant dans le ciel",
+   "traducao": "para merecer a felicidade de que (gozam) agora no céu",
+   "nota": "parêntese"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "Pourquoi, M.F., avait-on donné le nom d’apostat à l’empereur Julien ?",
+   "traducao": "Por que, meus irmãos, se tinha dado o nome de apóstata ao imperador Juliano?",
+   "nota": "«Juliano»"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "-Vous avez raison.",
+   "traducao": "– Tendes razão.",
+   "nota": "traço"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "de les remettre sur vos gerbiers, et, quand vous avez battu votre blé, de les faire brûler",
+   "traducao": "pô-las sobre os vossos medeiros, e, quando tivésseis debulhado o vosso trigo, fazê-las queimar",
+   "nota": "«medeiros» [«traducao» acertada por R-v64-19]"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "N’est ce pas faire acte de dérision ou plutôt d’idolâtrie, que de présenter une poignée de blé comme si vous encensiez la personne qui tient la croix.",
+   "traducao": "É fazer ato de zombaria ou antes de idolatria apresentar um punhado de trigo como se incensásseis a pessoa que segura a cruz.",
+   "nota": "afirmativa"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "afin d’éviter leur Profanation ?",
+   "traducao": "a fim de evitar a sua Profanação?",
+   "nota": "maiúscula"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "fait trembler tout l’enfer[^7].Une personne tentée",
+   "traducao": "faz tremer todo o inferno[^7]. Uma pessoa tentada",
+   "nota": "espaço"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "l’empereur Constantin combattant contre le tyran Maxence",
+   "traducao": "o imperador Constantino, combatendo contra o tirano Maxêncio",
+   "nota": "«Maxêncio»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "Sainte Hélène, sa mère, conçut envers la croix de Jésus-christ une telle dévotion",
+   "traducao": "Santa Helena, sua mãe, concebeu pela cruz de Jesus Cristo uma tal devoção",
+   "nota": "«Santa Helena»"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "(Note du Saint.)",
+   "traducao": "(Nota do Santo.)",
+   "nota": "parágrafo"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "Chrysostome l’appelle, l’espérance des chrétiens, la résurrection des morts",
+   "traducao": "Crisóstomo a chama, a esperança dos cristãos, a ressurreição dos mortos",
+   "nota": "começo"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "l’espoir des riches, la confusion des orgueilleux",
+   "traducao": "a expectativa dos ricos, a confusão dos soberbos",
+   "nota": "«expectativa»"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "On vous calomnie ? mon ami, on vous accable d’injures ? on vous fait tort ? tant mieux. C’est bonne marque ; ne vous tourmentez pas: vous êtes dans le chemin qui mène au ciel.",
+   "traducao": "Caluniam-vos? Meu amigo, cobrem-te de injúrias? fazem-te mal? tanto melhor. É bom sinal; não te atormentes: estás no caminho que leva ao céu.",
+   "nota": "«tu» [«traducao» acertada por R-v64-23]"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "“ Mon fils, si vous voulez venir après moi, prenez votre croix et suivez-moi, ”",
+   "traducao": "“Meu filho, se queres vir após mim, toma a tua cruz e segue-me,”",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "nota 11 1883",
+   "frances": "Eusèbe, Théodoret, Rufin, Socrate, Sozomène, Théophane",
+   "traducao": "Eusébio, Teodoreto, Rufino, Sócrates, Sozomeno, Teófano",
+   "nota": "nomes"
+  },
+  {
+   "bloco": "epigrafe",
+   "frances": "(S. Paul aux Coloss., I, 20.)",
+   "traducao": "(Cl 1,20)",
+   "nota": "«Cl»"
+  }
+ ],
+ "exames": {
+  "paragrafo 11: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 25 e o português 22. A diferença de 3 vem de: «Hélas !» (1), «Eh bien !» (1) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida. Uma frase a mais no francês, além do «Hélas !» e do «Eh bien !» (que o português junta à frase seguinte): o «Eh !» de «– Eh ! mes amis, c’est facile.», que o português une em «– Ora, meus amigos, é fácil.».",
+  "paragrafo 13: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 23 e o português 21. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "nota 1 1893: francês": "As palavras «des» pertencem ao título da obra, «Vie des Pères du désert», que fica em francês como a edição dá, e como nas notas dos sermões anteriores; a tradução da nota é só a referência «t, Ier, p.32, 39».",
+  "nota 8 1893: francês": "As palavras «des» pertencem ao título da obra, «Vie des Pères du désert», que fica em francês como a edição dá, e como nas notas dos sermões anteriores; a tradução da nota é só a referência «t, Ier, p 32.»."
+ }
+}

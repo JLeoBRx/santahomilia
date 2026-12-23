@@ -155,7 +155,7 @@ function itemMotivo(m, h) {
 function cartaoHomilia(h, motivos, href) {
   const a = HM.autor(HM.obra(h.obra)?.autor) || {};
   const ob = HM.obra(h.obra) || {};
-  const sermao = HM.ehSermaoAntonio(h);
+  const sermao = HM.ehSermaoAntonio(h) || HM.ehSermaoVianney(h);
   return `<div class="homilia-cartao">
     <p class="homilia-autor">${esc(a.nome || '')}${a.titulo ? `<span>${esc(a.titulo)}</span>` : ''}${seloPrevia(h)}</p>
     <p class="homilia-titulo">${esc(h.titulo)}${complementoTitulo(h)} · <em>${esc(ob.titulo || '')}</em></p>
@@ -239,6 +239,7 @@ async function telaHomilia(iso, id, op) {
   carregando();
   const t = await HM.carregarTexto(h);
   if (t && HM.ehSermaoAntonio(h)) return telaSermao(iso, h, t, doDia, voltar);
+  if (t && HM.ehSermaoVianney(h)) return telaSermaoVianney(iso, h, t, doDia, voltar);
   const ob = HM.obra(h.obra) || {};
   const a = HM.autor(ob.autor) || {};
   const onde = HM.ondeAparece(h);
@@ -354,6 +355,64 @@ function telaSermao(iso, h, t, doDia, voltar) {
   window.scrollTo({ top: 0 });
 }
 
+/**
+ * Um sermão de São João Maria Vianney. O cabeçalho e a epígrafe são os do texto; as chamadas de
+ * nota ([^N]) viram números sobrescritos, e as notas vêm no fim, com a origem (edição de 1883,
+ * de 1893 ou do projeto). A correspondência com o calendário atual aparece à parte.
+ */
+function telaSermaoVianney(iso, h, t, doDia, voltar) {
+  const ob = HM.obra(h.obra) || {};
+  const a = HM.autor(ob.autor) || {};
+  const tr = ob.traducao || {};
+  const onde = HM.ondeAparece(h);
+  const comNotas = (txt) => HM.partesComNotas(txt).map((x) => (x.nota ? `<sup class="chamada-nota">${esc(x.nota)}</sup>` : esc(x.texto))).join('');
+  const ondeHTML = onde.length ? `<ul>${onde.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>` : `Sem data litúrgica: fica só no catálogo geral. ${esc(h.motivo_catalogo || '')}`;
+  const temVoz = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
+  app.innerHTML = `<div class="pagina leitura">
+    ${faixaPrevia()}
+    <a class="voltar" href="${voltar}">${svg('esq')} ${iso ? `Leituras e homilias · ${esc(dataPorExtenso(iso))}` : 'Homilias dos santos'}</a>
+    <header class="cab-oficio cab-homilia">
+      <span class="rotulo-tempo" style="display:flex"><span class="ponto-cor"></span>Sermões dos santos${seloPrevia(h)}</span>
+      <h1>${esc(a.nome || '')}</h1>
+      <div class="sub">${esc(a.titulo || '')}${a.datas ? ` · ${esc(a.datas)}` : ''}<br><strong>${esc(h.titulo)}</strong>${complementoTitulo(h)} — ${esc(ob.titulo || '')}</div>
+    </header>
+    <dl class="homilia-meta">
+      <div><dt>Ocasião em que foi pregado</dt><dd>${h.ocasiao ? `${esc(h.ocasiao)}<br><small>Título da edição de ${esc(h.edicao_do_titulo)}.</small>` : 'O título não indica ocasião.'}</dd></div>
+      ${!iso ? `<div><dt>Dias em que aparece no calendário atual</dt><dd>${ondeHTML}</dd></div>`
+        : doDia ? `<div><dt>Por que está neste dia</dt><dd><ul>${doDia.motivos.map((m) => itemMotivo(m, h)).join('')}</ul></dd></div>`
+        : `<div><dt>Este dia</dt><dd>Este sermão não está associado às leituras de ${esc(dataPorExtenso(iso))}.</dd></div>`}
+    </dl>
+    ${temVoz ? `<div class="controle-voz" role="group" aria-label="Ouvir o sermão">
+      <button class="botao fino" data-voz="ouvir">${svg('som')} Ouvir</button>
+      <button class="botao fino" data-voz="pausar" hidden>Pausar</button>
+      <button class="botao fino" data-voz="continuar" hidden>Continuar</button>
+      <button class="botao fino" data-voz="parar" hidden>Parar</button>
+      <small>Leitura pela voz sintetizada do seu aparelho (não é uma gravação).</small>
+    </div>` : ''}
+    <article class="texto-liturgico texto-homilia texto-sermao texto-vianney">
+      ${t.ressalva ? `<p class="aviso-traducao">${ICONE_INFO}<span>${esc(t.ressalva)}</span></p>` : ''}
+      <div class="cabecalho-sermao">${t.cabecalho.map((l) => `<p>${comNotas(l)}</p>`).join('')}</div>
+      ${t.epigrafe.length ? `<blockquote class="epigrafe-sermao">${t.epigrafe.map((l) => `<p>${comNotas(l)}</p>`).join('')}</blockquote>` : ''}
+      ${t.paragrafos.map((p) => `<p>${comNotas(p.texto)}</p>`).join('')}
+      ${t.notas.length ? `<section class="notas-vianney"><h3 class="secao">Notas</h3>${t.notas.map((n) => `<p>${n.semChamada ? '<span class="nota-num">*</span>' : `<span class="nota-num">${esc(n.n)}</span>`} ${esc(n.texto)} <small>(${esc(n.rotulo)}${n.semChamada ? '; sem chamada no texto' : ''})</small></p>`).join('')}</section>` : ''}
+    </article>
+    <section class="homilia-fonte">
+      <h3>Fonte</h3>
+      <p><strong>Edição de referência:</strong> ${esc(ob.edicao || '')}</p>
+      ${h.inedito ? `<p><strong>Sermão inédito em 1883:</strong> ${esc(ob.edicao_1893 || '')}</p>` : ''}
+      ${ob.digitalizacao ? `<p><strong>Digitalização:</strong> ${esc(ob.digitalizacao)}</p>` : ''}
+      <p><strong>Tradução:</strong> ${esc(tr.credito || '')} ${esc(tr.texto_frances || '')}</p>
+      ${tr.revisao_humana ? `<p><strong>Revisão:</strong> ${esc(tr.revisao_humana)}</p>` : ''}
+      ${ob.notas ? `<p><strong>Notas:</strong> ${esc(ob.notas)}</p>` : ''}
+      ${tr.criterios ? `<p>${esc(tr.criterios)}</p>` : ''}
+      <p class="homilia-arquivo">Arquivo do texto: <code>dados/${esc(h.arquivo)}.txt</code></p>
+    </section>
+    <div class="seguinte">${iso ? `<a href="${voltar}"><small>Voltar para</small><strong>Leituras e homilias</strong></a>` : ''}<a class="dir" href="#/homilias"><small>Ver todas as</small><strong>Homilias</strong></a></div>
+  </div>`;
+  if (temVoz) ligarVoz([...t.cabecalho, ...t.epigrafe, ...t.paragrafos.map((p) => p.texto)].map(HM.semChamadas).filter(Boolean));
+  window.scrollTo({ top: 0 });
+}
+
 /** Catálogo geral: todas as homilias publicadas, com ou sem data litúrgica. */
 function telaCatalogoHomilias() {
   marcarNav('homilias');
@@ -374,17 +433,18 @@ function telaCatalogoHomilias() {
         <p class="catalogo-obra-titulo">${esc(ob.titulo || '')}${ob.titulo_latino ? ` · <em>${esc(ob.titulo_latino)}</em>` : ''}</p>
         <ul class="catalogo-lista">${hs.map((h) => {
           const onde = HM.ondeAparece(h);
-          return `<li><a href="#/homilias/${encodeURIComponent(h.id)}"><strong>${esc(h.titulo)}${complementoTitulo(h)}</strong><span>${esc(h.pericope || '')}</span></a>
+          const sub = HM.ehSermaoVianney(h) ? (h.ocasiao && h.ocasiao !== h.titulo ? h.ocasiao : '') : h.pericope;
+          return `<li><a href="#/homilias/${encodeURIComponent(h.id)}"><strong>${esc(h.titulo)}${complementoTitulo(h)}</strong><span>${esc(sub || '')}</span></a>
             <p>${h.rotulo_no_catalogo ? `${esc(h.rotulo_no_catalogo)}.` : onde.length ? `No calendário: ${esc(onde.join('; '))}.` : 'Sem data litúrgica (só no catálogo).'}</p></li>`;
         }).join('')}</ul>
       </section>`;
     }).join('')}
-    <section class="catalogo-obra">
+    ${lista.some((h) => HM.ehSermaoVianney(h)) ? '' : `<section class="catalogo-obra">
       <h2>Em preparação</h2>
       <ul class="catalogo-lista catalogo-preparacao">
-        <li><p><strong>São João Maria Vianney</strong> — Sermões do Cura d’Ars (edição francesa de 1883; ainda sem tradução).</p></li>
+        <li><p><strong>São João Maria Vianney</strong> — Sermões do Cura d’Ars (edição francesa de 1883; tradução portuguesa do projeto em conferência, ainda não publicada).</p></li>
       </ul>
-    </section>
+    </section>`}
   </div>`;
   window.scrollTo({ top: 0 });
 }
@@ -471,7 +531,7 @@ function telaSobre() {
     <h2>Créditos e procedência dos textos</h2>
     <p><strong>Homilias de São Gregório Magno</strong><br>A tradução portuguesa das <em>Homilias sobre os Evangelhos</em> foi obtida no portal OpenSaints, que indica como base o texto latino da edição de Migne (<em>Patrologia Latina</em>, vol. 76). O tradutor não é identificado. O projeto conferiu essa tradução, homilia por homilia, com o latim de Migne e com a edição crítica de R. Étaix (<em>Corpus Christianorum, Series Latina</em> 141, Brepols, 1999), e corrigiu os erros encontrados. Dois trechos que faltavam na tradução recebida foram traduzidos do latim pelo projeto. Cada correção e cada trecho traduzido estão registrados com o texto latino e a justificativa; a tradução recebida é conservada, sem alteração, nos arquivos do projeto.</p>
     <p><strong>Sermões de Santo Antônio de Pádua</strong><br>A tradução de base é a do Lírio Católico (liriocatolico.com.br), creditada a ele, conferida com o latim da edição crítica (Centro Studi Antoniani, Pádua, 1979) e revisada pelo projeto. Os trechos traduzidos diretamente do latim pelo projeto são identificados um a um.</p>
-    <p><strong>Sermões de São João Maria Vianney</strong> (em preparação)<br>Ainda não há tradução portuguesa. O projeto dispõe da edição francesa em quatro tomos (Paris: Victor Lecoffre; Lyon: Librairie chrétienne, 1883), na cópia digitalizada pela Bibliothèque Saint Libère.</p>
+    <p><strong>Sermões de São João Maria Vianney</strong><br>Tradução portuguesa do projeto, feita do francês com inteligência artificial e conferida com o texto francês, parágrafo a parágrafo; ainda precisa de revisão humana independente. O francês foi revisto pela edição em quatro tomos (Paris: Victor Lecoffre; Lyon: Librairie chrétienne, 1883), na cópia digitalizada pela Bibliothèque Saint Libère; os oito sermões que só aparecem na edição de 1893 foram conferidos com a transcrição dessa edição. Cada sermão aparece no dia para o qual foi pregado, segundo o título da edição; os pregados para domingos que o calendário atual não tem aparecem nos dias em que se lê o Evangelho daquele domingo, com essa indicação.</p>
     <p><strong>Calendário e referências das leituras</strong><br>O calendário é calculado pelo próprio site. As referências bíblicas das leituras são só a indicação de qual é cada leitura; nenhum texto litúrgico (leituras, refrões, orações) é reproduzido.</p>
     <p><strong>Uso de inteligência artificial</strong><br>O projeto usa inteligência artificial na organização dos textos, no cálculo do calendário, na conferência das traduções com o latim e nas traduções feitas pelo projeto. Os critérios e as decisões editoriais são do responsável pelo projeto. O conteúdo do site ainda precisa de revisão humana independente.</p>
     <p><strong>Compromisso editorial</strong><br>Procuramos distinguir com clareza o texto original e sua edição de referência, a tradução recebida de outra fonte, as correções feitas pelo projeto, os trechos traduzidos pelo projeto e as dúvidas, variantes e limitações que permanecem em aberto. Não reivindicamos autoria de textos recebidos de terceiros.</p>

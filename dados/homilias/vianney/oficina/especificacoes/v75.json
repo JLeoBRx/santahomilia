@@ -1,0 +1,241 @@
+{
+ "mudancas": [
+  {
+   "bloco": "epigrafe",
+   "antes": "a fim de que eu não a destrua.",
+   "depois": "a fim de que eu não a destruísse.",
+   "motivo": "R-v75-01 (revisor): G-02: depois de «Procurei» e de «se apresentasse», «se opusesse», a correlação pede o imperfeito; o francês usa o presente porque não emprega mais o imperfeito do subjuntivo"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "Não teremos deixado uma cruz sem que encontremos outra.",
+   "depois": "Mal teremos deixado uma cruz, encontraremos outra.",
+   "motivo": "R-v75-02 (revisor): «Nous n’aurons pas quitté une croix que nous en trouverons une autre»: a construção francesa diz «mal… e já»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "para que lado que me volte",
+   "depois": "para onde quer que me volte",
+   "motivo": "R-v75-03 (revisor): «de quel côté que je me tourne»: «para que lado que» não se constrói"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "Eis. Devemos passar",
+   "depois": "Ei-las. Devemos passar",
+   "motivo": "R-v75-04 (revisor): «Les voici»: «Eis» sozinho não fecha a frase; como «Ei-lo» no v73 §18 e no v74 §12"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "Depois disso, meus irmãos, quem poderia duvidar",
+   "depois": "Diante disso, meus irmãos, quem poderia duvidar",
+   "motivo": "R-v75-05 (revisor): «D’après cela» não é temporal; como no v70 §11 («Diante disso»)"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "Pensamos bem que Deus pedirá contas",
+   "depois": "Quem pensa que Deus pedirá contas",
+   "motivo": "R-v75-06 (revisor): a pergunta positiva que 1883 fecha com «!» nega («ninguém pensa»); «Pensamos bem que…!» lia-se como afirmação (R-v55-19; como no v69 §13)"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "vários recusavam fazer-se cristãos a ter de se privar de tais prazeres.",
+   "depois": "vários preferiam não se fazer cristãos a privar-se de tais prazeres.",
+   "motivo": "R-v75-07 (revisor): «refusaient… plutôt que de se priver»: «recusar… a» não se constrói; a comparação pede «preferir… a»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "Deus não me pedirá, na hora da morte, se cumpriste",
+   "depois": "Deus não me perguntará, na hora da morte, se cumpriste",
+   "motivo": "R-v75-08 (revisor): «demander si»: a interrogativa indireta pede «perguntar»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "Não é preciso que isso te irrite",
+   "depois": "Isso não te deve irritar",
+   "motivo": "R-v75-09 (revisor): «Il ne faut pas que cela vous irrite»: proibição, não ausência de necessidade"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "dir-me-eis, dizeis mais do que há!",
+   "depois": "dir-me-eis, o senhor diz mais do que há!",
+   "motivo": "R-v75-10 (revisor): o auditório fala ao pregador: «o senhor» (R-v28-01; 6.2)"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "até esse ponto, de querer crer",
+   "depois": "a ponto de querer crer",
+   "motivo": "R-v75-11 (revisor): «jusqu’à ce point, que de vouloir croire»: decalque"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "a que condições vo-lo deram?",
+   "depois": "sob que condições vo-lo deram?",
+   "motivo": "R-v75-12 (revisor): «à quelles conditions»: em português, «sob que condições»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "não se meditam nessas assembleias!",
+   "depois": "não se meditam nessas assembleias?",
+   "motivo": "R-v75-13 (revisor): a edição fecha com «?»; o ponto de 1883 não se troca"
+  },
+  {
+   "bloco": "nota 2 1883",
+   "antes": "já que, separado de vós, só se sofre.",
+   "depois": "já que, separado de vós, não se faz senão sofrer.",
+   "motivo": "R-v75-14 (revisor): a nota cita o §2 com as mesmas palavras; a tradução da citação é a do §2"
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "epigrafe",
+   "frances": "(Ézéch., XXII, 30.)",
+   "traducao": "(Ez 22,30)",
+   "nota": "«Ez»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "il a voulu encore nous donner à chacun un saint Patron pour veiller continuellement sur nous",
+   "traducao": "quis ainda dar-nos a cada um um santo Padroeiro para velar continuamente sobre nós",
+   "nota": "«Padroeiro»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "pour voler vers vous[^3][^4].",
+   "traducao": "para voar até vós[^3][^4].",
+   "nota": "aspa"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "“ Vous ne savez pas ce que vous demandez ; cette grâce appartient à mon Père, pour moi, voilà tout ce que je puis vous donner",
+   "traducao": "“Não sabes o que pedes; essa graça pertence a meu Pai; quanto a mim, eis tudo o que posso dar-te",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "il fut contraint d’aller se mettre sur un fumier",
+   "traducao": "foi obrigado a ir pôr-se sobre um monturo",
+   "nota": "«monturo»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "“Seigneur, lui dit Moise, de grâce, pardonnez ce peuple ! ”",
+   "traducao": "“Senhor, disse-lhe Moisés, por favor, perdoai este povo!”",
+   "nota": "«Moise»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "dit au jardinier : “ Coupez cet arbre et mettez-le au feu, puisqu’il ne porte pas de fruit",
+   "traducao": "diz ao jardineiro: “Corta essa árvore e lança-a ao fogo, já que não dá fruto",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "“ Seigneur, laissez-le encore un an ! Je le fumerai, je travaillerai la terre",
+   "traducao": "“Senhor, deixa-a ainda um ano! Eu a adubarei, trabalharei a terra",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "Nous lisons dans l’histoire du Canada, qu’une bonne religieuse vit le saint Patron",
+   "traducao": "Lemos na história do Canadá que uma boa religiosa viu o santo Padroeiro",
+   "nota": "«Canadá»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "ensuite chacun se retirait en louant Dieu des victoires qu’il avait fait remporter au saint, et le remerciaient des grâces",
+   "traducao": "em seguida cada um se retirava louvando a Deus pelas vitórias que fizera o santo alcançar, e agradecendo-lhe as graças",
+   "nota": "número"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "Pense-t-on bien que Dieu demandera compte même d’un centime dépensé mal à propos !",
+   "traducao": "Quem pensa que Deus pedirá contas até de um tostão gasto a despropósito!",
+   "nota": "«tostão» [«traducao» acertada por R-v75-06]"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "– Mon ami, vous vous trompez : ou vous serez religieux, ou vous serez damné.",
+   "traducao": "– Meu amigo, enganas-te: ou serás religioso, ou serás condenado.",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "Dieu ne me demandera pas à l’heure de la mort, si vous avez rempli vos devoirs ; mais si je vous ai enseigné ce que vous deviez faire pour les bien remplir.",
+   "traducao": "Deus não me perguntará, na hora da morte, se cumpriste os teus deveres; mas se te ensinei o que devias fazer para cumpri-los bem.",
+   "nota": "«tu» [«traducao» acertada por R-v75-08]"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "Il ne faut pas que cela vous irrite : votre pasteur fait son devoir. Mais, me direz-vous, les commandements de Dieu ne défendent pas la danse",
+   "traducao": "Isso não te deve irritar: o teu pastor cumpre o seu dever. Mas, dir-me-eis, os mandamentos de Deus não proíbem a dança",
+   "nota": "«vós» [«traducao» acertada por R-v75-09]"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "en laissant courir[^15] vos enfants",
+   "traducao": "deixando correr[^15] os vossos filhos",
+   "nota": "«courir»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "Saint Ephrem nous dit que la danse est la perdition des filles et des femmes",
+   "traducao": "Santo Efrém nos diz que a dança é a perdição das moças e das mulheres",
+   "nota": "«Efrém»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "Quelle horreur ! chasser Jésus-Christ après l’avoir reçu clans votre cœur !",
+   "traducao": "Que horror! expulsar Jesus Cristo depois de o ter recebido no vosso coração!",
+   "nota": "«clans»"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "Le concile d’Aix-la-Chapelle défend la danse, même aux noces ; et saint Charles Borromée, archevêque de Milan",
+   "traducao": "O concílio de Aix-la-Chapelle proíbe a dança, mesmo nas bodas; e São Carlos Borromeu, arcebispo de Milão",
+   "nota": "«Aix-la-Chapelle»"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "dit que l’on donnait trois ans de pénitence à une personne qui avait dansé, et si elle y retournait, on la menaçait d’excommunication",
+   "traducao": "diz que davam três anos de penitência a uma pessoa que tinha dançado, e se voltava, ameaçavam-na com a excomunhão",
+   "nota": "3ª plural"
+  },
+  {
+   "bloco": "nota 1 1893",
+   "frances": "Les citations précédentes ne sont pas toutes de Job. La seconde est da l’Ecclésiaste, ECLLE. VII, 2.",
+   "traducao": "As citações precedentes não são todas de Jó. A segunda é do Eclesiastes, Ecl 7,2.",
+   "nota": "«da»"
+  },
+  {
+   "bloco": "nota 2 1883",
+   "frances": "Il y a quelques inexactitudes de détails dans ce récit.",
+   "traducao": "Há algumas inexatidões de pormenor nesse relato.",
+   "nota": "inexatidões"
+  },
+  {
+   "bloco": "nota 4 1883",
+   "frances": "Quelques lignes plus bas, le Vénérable attribue à David des paroles qui ne se trouvent pas toutes au psaume 54e",
+   "traducao": "Algumas linhas abaixo, o Venerável atribui a Davi palavras que nem todas se encontram no 54º salmo",
+   "nota": "«54º»"
+  },
+  {
+   "bloco": "nota 7 1893",
+   "frances": "Vie des pères du desert, t. 1er, p.52.",
+   "traducao": "Vie des pères du desert, t. I, p.52.",
+   "nota": "título"
+  },
+  {
+   "bloco": "nota 15 1883",
+   "frances": "Aller dans les fêtes.",
+   "traducao": "Ir às festas.",
+   "nota": "«courir»"
+  }
+ ],
+ "exames": {
+  "paragrafo 7: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 11 e o português 9. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 14: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 27 e o português 24. A diferença de 3 vem de: «Hélas !» (3), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 16: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 32 e o português 29. A diferença de 3 vem de: «Hélas !» (2), «Eh bien !» (1) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 13: razao": "O parágrafo 13 é um diálogo em que as réplicas do interlocutor são curtas (289 palavras no francês e 229 na tradução, razão 0,79). A diferença vem das contrações do português (a retirada de «vous» repetido: «Vous dites que je ne gagnerai rien en vous parlant» → «Dizes que nada ganharei falando-te»; «vous ne voulez pas croire» → «Não queres crer») e de «il y a du mal» → «há mal». Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "nota 7 1893: francês": "A palavra «des» pertence ao título da obra, «Vie des pères du desert», que fica em francês como a edição dá."
+ }
+}

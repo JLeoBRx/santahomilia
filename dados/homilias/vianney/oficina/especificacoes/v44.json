@@ -1,0 +1,405 @@
+{
+ "mudancas": [
+  {
+   "bloco": "paragrafo 2",
+   "antes": "Mas, direis, que é então que pode",
+   "depois": "Mas, dir-me-eis, que é então que pode",
+   "motivo": "R-v44-01 (revisor): «me direz-vous» → «dir-me-eis» (R-v43-15)"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "É verdade que não é possível determinar",
+   "depois": "É verdade que quase não é possível determinar",
+   "motivo": "R-v44-02 (revisor): «il n’est guère possible»: o «guère» faltava"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "isso não impediria que a vossa confissão seja um sacrilégio",
+   "depois": "isso não impediria que a vossa confissão fosse um sacrilégio",
+   "motivo": "R-v44-03 (revisor): correlação de tempos: condicional pede imperfeito do subjuntivo"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "Acusai-vos bem de ter trabalhado",
+   "depois": "Acusais-vos bem de ter trabalhado",
+   "motivo": "R-v44-04 (revisor): «Vous vous accusez bien» é indicativo; «acusai-vos» é imperativo"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "Acusai-vos bem de ter comido carne nos dias proibidos",
+   "depois": "Acusais-vos bem de ter comido carne nos dias proibidos",
+   "motivo": "R-v44-05 (revisor): como R-v44-04"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "Acusai-vos bem de ter comido carne; mas",
+   "depois": "Acusais-vos bem de ter comido carne; mas",
+   "motivo": "R-v44-06 (revisor): como R-v44-04"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "Acusai-vos bem de ter faltado",
+   "depois": "Acusais-vos bem de ter faltado",
+   "motivo": "R-v44-07 (revisor): como R-v44-04"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "Acusai-vos bem de ter tido distrações",
+   "depois": "Acusais-vos bem de ter tido distrações",
+   "motivo": "R-v44-08 (revisor): como R-v44-04"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "Acusai-vos bem de ter falado mal",
+   "depois": "Acusais-vos bem de ter falado mal",
+   "motivo": "R-v44-09 (revisor): como R-v44-04"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "Enganai-vos, a vossa confissão não vale nada.",
+   "depois": "Enganais-vos, a vossa confissão não vale nada.",
+   "motivo": "R-v44-10 (revisor): «Vous vous trompez» é indicativo (como R-v43-17)"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "nos diz o Padre Lejeune, que o soube,",
+   "depois": "nos diz o Padre Lejeune, que eu o soube,",
+   "motivo": "R-v44-11 (revisor): «que je l’ai appris»: sem o «eu», o verbo lê-se na terceira pessoa"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "porque não se corrigem nada dos seus maus hábitos",
+   "depois": "porque não se corrigem de modo algum dos seus maus hábitos",
+   "motivo": "R-v44-12 (revisor): «ne se corrigent nullement»"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "é muito fácil dá-la;",
+   "depois": "é muito fácil dar-vo-la;",
+   "motivo": "R-v44-13 (revisor): «de vous la donner»: o «vous» faltava"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "num jovem tão novo",
+   "depois": "num homem tão jovem",
+   "motivo": "R-v44-14 (revisor): «dans un si jeune homme»: «jovem tão novo» é redundante"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "Ai, meus irmãos, como esse pecado faz fazer más confissões, ou antes, como esse pecado conduz almas ao inferno!",
+   "depois": "Ai, meus irmãos, quantas más confissões esse pecado faz fazer, ou antes, quantas almas esse pecado conduz ao inferno!",
+   "motivo": "R-v44-15 (revisor): «que ce péché fait faire de mauvaises confessions … que ce péché conduit d’âmes en enfer»: «que de» é «quantos» (como R-v42-16)"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "direi-vos contudo que",
+   "depois": "dir-vos-ei contudo que",
+   "motivo": "R-v44-16 (revisor): futuro com pronome: mesóclise («dir-vos-ei»); «direi-vos» não é português"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "porque falar-vos-ei dela talvez domingo; direi-vos só, de passagem,",
+   "depois": "porque vos falarei dela talvez domingo; dir-vos-ei só, de passagem,",
+   "motivo": "R-v44-17 (revisor): depois de «porque» o pronome vem antes do verbo; e a mesóclise de R-v44-16"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "Mas, direis, que é preciso fazer para tê-la?",
+   "depois": "Mas, dir-me-eis, que é preciso fazer para tê-la?",
+   "motivo": "R-v44-18 (revisor): como R-v44-01"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "mas (é preciso) aproximar-se tanto quanto se pode",
+   "depois": "mas (é preciso se) aproximar tanto quanto se pode",
+   "motivo": "R-v44-19 (revisor): 6.5: 1883 supre «(il faut se)»; o pronome fica dentro do parêntese"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "Não se deve contentar em acusar-se",
+   "depois": "Não nos devemos contentar em acusar-nos",
+   "motivo": "R-v44-20 (revisor): «Il ne faut pas se contenter de s’accuser»: o «se» de «contentar-se» faltava [«depois» acertado por R-v44-35]"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "depois, se a faltastes por negligência. Se a faltastes voluntariamente",
+   "depois": "depois, se faltastes a ela por negligência. Se faltastes a ela voluntariamente",
+   "motivo": "R-v44-21 (revisor): «faltar a» rege preposição; «a faltastes» não se diz"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "dizem-nas todas de través",
+   "depois": "dizem-na toda de través",
+   "motivo": "R-v44-22 (revisor): «ils la disent tout de travers»: o «la» é a penitência"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "mas digo que os a (quem) o confessor",
+   "depois": "mas digo que aqueles a (quem) o confessor",
+   "motivo": "R-v44-23 (revisor): «ceux à (qui)»: «os a quem» não se diz"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Conta-se, pelo Padre João Romano, da Companhia de Jesus, que",
+   "depois": "Conta o Padre João Romano, da Companhia de Jesus, que",
+   "motivo": "R-v44-24 (revisor): 6.3: «Il est rapporté par …», com autor, → «Conta o …» (v30, R-v39-01)"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Morrendo a mãe,",
+   "depois": "Tendo morrido a mãe,",
+   "motivo": "R-v44-25 (revisor): «La mère étant morte»: anterioridade"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "que o Padre estava na admiração de encontrar",
+   "depois": "que o Padre estava admirado de encontrar",
+   "motivo": "R-v44-26 (revisor): «était dans l’admiration»: decalque"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "(por) confessá-la (foi)",
+   "depois": "(para a) confessar (foi)",
+   "motivo": "R-v44-27 (revisor): 6.5: 1883 supre «(pour la)»; o pronome fica dentro do parêntese"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "penas? perguntou-lhe o Padre.”",
+   "depois": "penas?” perguntou-lhe o Padre.",
+   "motivo": "R-v44-28 (revisor): 6.4: a edição fecha a fala antes de «lui demanda le Père»"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "sobretudo quando se os conhece?",
+   "depois": "sobretudo quando são conhecidos?",
+   "motivo": "R-v44-29 (revisor): «se os» não é português"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "que se experimenta continuamente?",
+   "depois": "que se experimentam continuamente?",
+   "motivo": "R-v44-30 (revisor): concordância da passiva com «se» («os remorsos»)"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "é digno de pena e em perigo de se condenar",
+   "depois": "é digno de pena e está em perigo de se condenar",
+   "motivo": "R-v44-31 (revisor): o segundo membro precisa do verbo"
+  },
+  {
+   "bloco": "paragrafo 24",
+   "antes": "Ah! infeliz, acabais de vender o vosso Deus! Ide, ide, pérfido, traidor Judas, ide à mesa santa para consumar (a obra de) o vosso furor! ide dar-lhe a morte! Ah! se ouvísseis Jesus Cristo que vos brada do fundo do seu tabernáculo:",
+   "depois": "Ah! infeliz, acabas de vender o teu Deus! Vai, vai, pérfido, traidor Judas, vai à mesa santa para consumar (a obra do) teu furor! vai dar-lhe a morte! Ah! se ouvisses Jesus Cristo que te brada do fundo do seu tabernáculo:",
+   "motivo": "R-v44-32 (revisor): 6.2: apóstrofe a um só («malheureux», «perfide, traître Judas», «mon fils») → «tu», como v42 G-01; e 6.5 «(a obra do)», com a contração dentro (R-v42-25)"
+  },
+  {
+   "bloco": "paragrafo 25",
+   "antes": "acabamos de dizer? eis aqui.",
+   "depois": "acabamos de dizer? ei-lo.",
+   "motivo": "R-v44-33 (revisor): «le voici» → «ei-lo» (R-v43-03)"
+  },
+  {
+   "bloco": "paragrafo 25",
+   "antes": "não é preciso escutar nada, vamos confessá-los depressa;",
+   "depois": "não se deve escutar nada, depressa confessá-los;",
+   "motivo": "R-v44-34 (revisor): «il ne faut rien écouter» é proibição (R-v42-10); «vite les avouer» é infinitivo, sem o «vamos» acrescentado"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "Não é preciso contentar-se em acusar-se",
+   "depois": "Não nos devemos contentar em acusar-nos",
+   "motivo": "R-v44-35 (revisor): no fechamento, corrige R-v44-20: «Il ne faut pas se contenter» é instrução, proibição (R-v42-10); «Não é preciso» dizia «não há necessidade». Com o verbo pronominal, a forma impessoal com «se» não serve; o «nós» é o da frase anterior («que o sacerdote nos dá»)"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "de ter faltado à sua penitência; mas",
+   "depois": "de ter faltado à nossa penitência; mas",
+   "motivo": "R-v44-36 (revisor): no fechamento, com R-v44-35: o possessivo acompanha o «nós»"
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "epigrafe",
+   "frances": "Adducunt et surdum et mutum.",
+   "traducao": "Adducunt et surdum et mutum.",
+   "nota": "latim idêntico"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Ah ! plaise à Dieu que tout ce que je vais dire n’attaque personne",
+   "traducao": "Ah! queira Deus que tudo o que vou dizer não atinja ninguém",
+   "nota": "«plaise à Dieu» → «queira Deus»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "O belle religion ! si l’on te méprise",
+   "traducao": "Ó bela religião! se te desprezam",
+   "nota": "apóstrofe com «te» e depois «vous» no francês"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "– Mon ami, bien des choses sont cause de ce malheur.",
+   "traducao": "– Meu amigo, muitas coisas são causa dessa desgraça.",
+   "nota": "«mon ami» sem pronome: só o vocativo"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "le prêtre vous a donné la permission de communier Si vous êtes dans le doute",
+   "traducao": "o sacerdote vos deu a permissão de comungar Se estais na dúvida",
+   "nota": "falta o ponto na edição"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "Combien de fois n’avons-nous pas dit nos péchés avec précipitation",
+   "traducao": "Quantas vezes dissemos os nossos pecados com precipitação",
+   "nota": "pergunta negativa fechada com ponto"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "combien elles avaient de mauvaises raisons",
+   "traducao": "quantas más razões elas continham",
+   "nota": "«raisons» → «razões»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Le Père Lejeune rapporte un trait",
+   "traducao": "O Padre Lejeune conta um fato",
+   "nota": "precedente v19"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "“ Ma sœur, vous rêvez : réveillez-vous et recommandez-vous au bon Dieu. ”",
+   "traducao": "“Minha irmã, sonhas: acorda e recomenda-te ao bom Deus.”",
+   "nota": "a irmã à doente: «tu»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "“ Eh bien ! ma bonne, qu’avez-vous donc (vu) qui vous a paru si effrayant ? ”",
+   "traducao": "“Pois bem, minha boa, que (viste) então que te pareceu tão assustador?”",
+   "nota": "o pároco à doente: «tu»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "“ Eh ! ma bonne, dites-le-moi en confession",
+   "traducao": "“Ora, minha boa, dize-mo em confissão",
+   "nota": "«Eh !» → «Ora,»"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "Hélas ! mon ami, qui vous garantit que Jésus-Christ ne vous aura pas (fait) la menace",
+   "traducao": "Ai, meu amigo, quem te garante que Jesus Cristo não te terá (feito) a ameaça",
+   "nota": "«tu» até a citação aos judeus"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "Pélage",
+   "traducao": "Pelágio",
+   "nota": "sem precedente"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "“ Vous, Pélage, qui avez été si obéissant pendant votre vie, dites-nous",
+   "traducao": "“Vós, Pelágio, que fostes tão obediente durante a vossa vida, dizei-nos",
+   "nota": "os religiosos ao defunto: «vós»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "qu’il fût jeté à la voirie comme une bête",
+   "traducao": "que fosse jogado no monturo como um animal",
+   "nota": "«voirie» → «monturo»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "Ah ! mon ami, lâchez la bride à vos remords",
+   "traducao": "Ah! meu amigo, solta a brida aos teus remorsos",
+   "nota": "«tu» até o fim do parágrafo"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "Ah ! mon ami, qu’est-ce que vous vous préparez à vous-même ?",
+   "traducao": "Ah! meu amigo, que preparas a ti mesmo?",
+   "nota": "«tu» por «vous-même»"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "esprit d’avarice, de cupidité",
+   "traducao": "espírito de avareza, de cupidez",
+   "nota": "sem precedente"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "Il (y) en a qui se contentent de dire",
+   "traducao": "(Há) alguns que se contentam em dizer",
+   "nota": "o «(y)» do parêntese"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "Mon ami, vous êtes un aveugle, vous ne le ferez pas",
+   "traducao": "Meu amigo, és um cego, não o farás",
+   "nota": "«tu» até «até agora»"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "Il est rapporté par le Père Jean Romain, de la Compagnie de Jésus, que le fameux Jean d’Avila",
+   "traducao": "Conta o Padre João Romano, da Companhia de Jesus, que o famoso João de Ávila",
+   "nota": "nomes sem precedente"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "“ Je suis l’âme de cette malheureuse fille que vous êtes venu confesser ce matin",
+   "traducao": "“Sou a alma dessa infeliz moça que o senhor veio confessar esta manhã",
+   "nota": "«o senhor» a um padre"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "“ Mais, quelle est la plus grande de vos peines ? ” lui demanda le Père.",
+   "traducao": "“Mas, qual é a maior das tuas penas?” perguntou-lhe o Padre.",
+   "nota": "«tu» do Padre à alma"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "frances": "“ Eh quoi ! lui dit le saint, depuis quel temps est-ce que tu observes",
+   "traducao": "“Como, disse-lhe o santo, desde quando é que observas",
+   "nota": "«Eh quoi !» → «Como,»"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "Vous êtes tombé, mon ami, vous avez sans doute fait bien du mal",
+   "traducao": "Caíste, meu amigo, certamente fizeste muito mal",
+   "nota": "«tu» até o fim do parágrafo"
+  },
+  {
+   "bloco": "paragrafo 23",
+   "frances": "“ Madame, vous voilà prête à rendre compte à Dieu de votre conduite",
+   "traducao": "“Senhora, aí está a senhora pronta a prestar contas a Deus da sua conduta",
+   "nota": "«a senhora» por deferência"
+  },
+  {
+   "bloco": "paragrafo 24",
+   "frances": "Ah ! malheureux, vous venez de vendre votre Dieu !",
+   "traducao": "Ah! infeliz, acabas de vender o teu Deus!",
+   "nota": "o pregador ao pecador: «vós» [«traducao» acertada por R-v44-32]"
+  },
+  {
+   "bloco": "paragrafo 25",
+   "frances": "C’est ce que...",
+   "traducao": "É o que...",
+   "nota": "os três pontos finais"
+  },
+  {
+   "bloco": "nota 2",
+   "frances": "Et le bien d’autrui... (Note du Vénérable.)",
+   "traducao": "E o bem alheio... (Nota do Venerável.)",
+   "nota": "nota de 1883"
+  }
+ ],
+ "exames": {
+  "paragrafo 6: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 7 e o português 5. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 10: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 31 e o português 27. A diferença de 4 vem de: «Hélas !» (2), «Eh bien !» (1) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida. O «Eh !» de «Eh ! ma bonne, dites-le-moi» também foi juntado à frase seguinte («Ora, minha boa, dize-mo»).",
+  "paragrafo 11: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 9 e o português 7. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 13: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 59 e o português 50. A diferença de 9 vem de: «Hélas !» (8), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 15: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 15 e o português 13. A diferença de 2 vem de: «Hélas !» (1), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 8: razao": "A razão baixa vem da concisão do português e das repetições de «vous dites» e «vous ne dites pas» que o português abrevia em «mas não dizeis»; conferi frase por frase, as sete acusações e as sete omissões, e nenhuma foi omitida.",
+  "paragrafo 12: razao": "A razão baixa vem da concisão do português («nous le représente» → «representa-no-lo»; «il n’y a que le premier pas qui coûte» → «só o primeiro passo custa»); conferi frase por frase e nenhuma foi omitida."
+ }
+}

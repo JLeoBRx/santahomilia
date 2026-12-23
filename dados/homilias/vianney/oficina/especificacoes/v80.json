@@ -1,0 +1,216 @@
+{
+ "mudancas": [
+  {
+   "bloco": "paragrafo 5",
+   "antes": "sem se censurar nem o seu adultério nem o seu homicídio",
+   "depois": "sem se censurar nem pelo seu adultério nem pelo seu homicídio",
+   "motivo": "R-v80-01 (revisor): «sans se reprocher ni son adultère, ni son homicide»: em português censura-se alguém «por» alguma coisa; sem a preposição, a frase não se constrói."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "Esse só pensamento deve fazer-nos",
+   "depois": "Só esse pensamento deve fazer-nos",
+   "motivo": "R-v80-02 (revisor): «Cette seule pensée»: «só» antes do demonstrativo (R-v63-03)."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "uma parte dos cristãos não vê os seus pecados",
+   "depois": "uma parte dos cristãos não veem os seus pecados",
+   "motivo": "R-v80-03 (revisor): O francês dá o plural («ne voient pas»), e os verbos seguintes da mesma frase já estão no plural («não velam», «não querem»); com o singular, a frase muda de número no meio."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "o tempo que Deus ainda quer nos dar",
+   "depois": "o tempo que Deus ainda se digna dar-nos",
+   "motivo": "R-v80-04 (revisor): «veut bien encore nous donner»: «vouloir bien» é «dignar-se», como no §1 do v79; «quer» perde a condescendência."
+  },
+  {
+   "bloco": "paragrafo 24",
+   "antes": "Esse só pensamento fazia tremer",
+   "depois": "Só esse pensamento fazia tremer",
+   "motivo": "R-v80-05 (revisor): «Cette seule pensée»: «só» antes do demonstrativo (R-v63-03)."
+  },
+  {
+   "bloco": "paragrafo 29",
+   "antes": "desde que tempo sois culpados",
+   "depois": "desde quando sois culpados",
+   "motivo": "R-v80-06 (revisor): «depuis quel temps»: em português, «desde quando»; «desde que» se lê como conjunção («contanto que» ou «a partir do momento em que»)."
+  },
+  {
+   "bloco": "paragrafo 32",
+   "antes": "não fizera senão banditismo",
+   "depois": "não fizera senão latrocínios",
+   "motivo": "R-v80-07 (revisor): G-20: «brigandages», no plural, são os roubos à mão armada; «latrocínios» guarda o plural e o sentido, e «banditismo» nomeia a condição, não os atos."
+  },
+  {
+   "bloco": "paragrafo 32",
+   "antes": "diante de todos todos os pecados",
+   "depois": "diante de toda a gente todos os pecados",
+   "motivo": "R-v80-08 (revisor): «devant tout le monde tous les péchés»: o «todos todos» seguido faz tropeçar; «toda a gente» é o «tout le monde» do francês."
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "epigrafe",
+   "frances": "Celui qui cache ses péchés se perdra ; mais celui qui les confesse et qui s’en retire obtiendra miséricorde.",
+   "traducao": "Aquele que esconde os seus pecados se perderá; mas aquele que os confessa e que deles se afasta obterá misericórdia.",
+   "nota": "«se perderá»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "qu’il ne voit point l’étal de son âme",
+   "traducao": "que não vê o estado da sua alma",
+   "nota": "«étal»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "on se contente de se rappeler quelques foules qui sont les plus ordinaires",
+   "traducao": "contenta-se em lembrar algumas faltas que são as mais ordinárias",
+   "nota": "«foules»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "Non content de déshonorer la femme d’Urie",
+   "traducao": "Não contente de desonrar a mulher de Urias",
+   "nota": "«Urias»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Voilà une image terrible d’un pécheur qui croupit dans quelques péchés d’habitude",
+   "traducao": "Eis uma imagem terrível de um pecador que se atola em alguns pecados de hábito",
+   "nota": "«atola»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "nous avons bien besoin des lumières du Sain-Esprit",
+   "traducao": "temos grande necessidade das luzes do Espírito Santo",
+   "nota": "«Sain-Esprit»"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "qui res-sentent encore une certaine satisfaction",
+   "traducao": "que sentem ainda uma certa satisfação",
+   "nota": "«res-sentent»"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "“Que voulez-vous de moi ? ” – “ Mon Dieu, lui répond l’aveugle, faites que je voie. ” – “ Eh bien, lui dit ce bon Jésus, voyez ! ”",
+   "traducao": "“Que queres de mim?” – “Meu Deus, responde-lhe o cego, fazei que eu veja.” – “Pois bem, diz-lhe esse bom Jesus, vê!”",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "-Et comment ? Cela n’est pas bien difficile.",
+   "traducao": "– E como? Isso não é muito difícil.",
+   "nota": "travessão"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "Examinez-vous sur les devoirs de votre état, comment vous les avez remplis",
+   "traducao": "Examinai-vos sobre os deveres do vosso estado, como os cumpristes",
+   "nota": "«remplis»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "Ne leur avez-vous pas fait prier le bon Dieu sans prendre de l’eau bénite, sans leur dire pourquoi l’on prenait de l’eau bénite",
+   "traducao": "Não os fizestes rezar ao bom Deus sem tomar água benta, sem lhes dizer por que se tomava água benta",
+   "nota": "«se tomava»"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "il n’est pas douteux que ceux qui ne se confessent que rarement, il leur faut plus de temps qu’à ceux qui se confessent souvent",
+   "traducao": "é fora de dúvida que aos que só raramente se confessam é preciso mais tempo do que aos que se confessam com frequência",
+   "nota": "anacoluto"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "Il en est de même pour ceux qui mènent une vie lâche et sensuelle ; qui croient que c’est assez d’une messe ; encore Dieu seul sait comment ils l’entendent !",
+   "traducao": "O mesmo se dá com os que levam uma vida frouxa e sensual; que creem que basta uma missa; e ainda só Deus sabe como a ouvem!",
+   "nota": "«só Deus»"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "les plus gros péchés de la semaine : en suivant cette marche vous ne perdrez[^6] jamais vos péchés pour les déclarer",
+   "traducao": "os mais graves pecados da semana: seguindo esse caminho nunca perdereis[^6] os vossos pecados para os declarar",
+   "nota": "nota 6"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "frances": "et ne pas faire comme les enfants qui tournent la tête, qui parfois rient et parlent Cela annoncerait que vous ne comprenez pas mieux qu’eux",
+   "traducao": "e não fazer como as crianças que viram a cabeça, que às vezes riem e falam. Isso anunciaria que não compreendeis melhor do que elas",
+   "nota": "ponto"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "frances": "renouvelez votre contrition, prenez-là de bonnes résolutions",
+   "traducao": "renovai a vossa contrição, tomai boas resoluções",
+   "nota": "«prenez-là»"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "en disant : “ Mon Père, bénissez-moi parce que j’ai beaucoup péché ”",
+   "traducao": "dizendo: “Meu padre, abençoe-me porque pequei muito”",
+   "nota": "«o senhor»"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "vous dites Mon Père, je m’accuse de tous ces péchés et de tous ceux de ma vie, tous ceux dont je ne me souviens pas ; j’en demande bien pardon à Dieu de tout mon cœur et à vous la pénitence et l’absolution, si vous le jugez à propos[^11].",
+   "traducao": "dizeis: Meu padre, acuso-me de todos estes pecados e de todos os da minha vida, de todos aqueles de que não me lembro; peço muito perdão a Deus de todo o meu coração e ao senhor a penitência e a absolvição, se o senhor julgar oportuno[^11].",
+   "nota": "«o senhor»"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "récitez votre Confesse à Dieu jusqu’à ces mots : C’est ma faute.",
+   "traducao": "recitai o vosso Confesso a Deus até estas palavras: É minha culpa.",
+   "nota": "«Confesso»"
+  },
+  {
+   "bloco": "paragrafo 24",
+   "frances": "Non. seulement nous sommes continuellement portés au mal",
+   "traducao": "Não só somos continuamente levados ao mal",
+   "nota": "«Non.»"
+  },
+  {
+   "bloco": "paragrafo 25",
+   "frances": "et les lumières de l’Esprit-Saint, à qui ils ont fermé la porte de leur cœur, ne leur montrera pas l’état épouvantable",
+   "traducao": "e as luzes do Espírito Santo, a quem fecharam a porta do seu coração, não lhes mostrarão o estado espantoso",
+   "nota": "concordância"
+  },
+  {
+   "bloco": "paragrafo 26",
+   "frances": "ceux qui vont confessera à un autre quelques gros péchés et reviennent au même dire leurs petits péchés",
+   "traducao": "os que vão confessar a outro alguns pecados graves e voltam ao mesmo para dizer os seus pequenos pecados",
+   "nota": "«confessera»"
+  },
+  {
+   "bloco": "paragrafo 27",
+   "frances": "qui ne connaissent leurs devoirs envers leurs enfants et leurs domestiques",
+   "traducao": "que não conhecem os seus deveres para com os seus filhos e os seus criados",
+   "nota": "«pas»"
+  },
+  {
+   "bloco": "paragrafo 32",
+   "frances": "pendant toute sa vie il n’avait fait que brigandages",
+   "traducao": "durante toda a sua vida não fizera senão latrocínios",
+   "nota": "«banditismo» [«traducao» acertada por R-v80-07]"
+  },
+  {
+   "bloco": "nota 1 1893",
+   "frances": "Nous avons déjà donné au tome premier deux sermons inédits : Sur la pénitence et sur l’aumône.",
+   "traducao": "Já demos no tomo primeiro dois sermões inéditos: Sobre a penitência e sobre a esmola.",
+   "nota": "tomo"
+  },
+  {
+   "bloco": "nota 2 1893",
+   "frances": "II Reg. XI, X 1.",
+   "traducao": "2Rs 11, X 1.",
+   "nota": "forma estranha"
+  }
+ ],
+ "exames": {
+  "paragrafo 18: frases": "Contei as frases dos dois lados: o francês tem 20 e a tradução 16. A diferença vem dos quatro «Hélas !» do parágrafo, que em português ficam «Ai, …» ligados à frase seguinte. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 24: frases": "Contei as frases dos dois lados: o francês tem 24 e a tradução 21. A diferença vem dos dois «Hélas !» do parágrafo, que em português ficam «Ai, …» ligados à frase seguinte, e do «Non. seulement» da edição, em que o ponto depois de «Non» conta como fim de frase no francês (lido «Não só», sem ponto). Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 28: frases": "Contei as frases dos dois lados: o francês tem 6 e a tradução 4. A diferença vem do ponto da abreviatura «M.F.» em «Que conclure de cela, M.F. ?», que conta como fim de frase no francês e não na tradução, e do «Hélas !» do fim, que em português fica «Ai, quantos sacrilégios…» ligado à frase seguinte. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 17: razao": "Contei as palavras dos dois lados: o francês tem 93 e a tradução 78 (razão 0,84, a poucos décimos do limite). Reli o parágrafo ao lado do francês: nenhuma frase foi omitida; o português é mais enxuto porque «Pour savoir combien il faut de temps, il est bien difficile de le savoir» e o anacoluto «il n’est pas douteux que ceux qui… il leur faut» ficam em frases mais curtas."
+ }
+}

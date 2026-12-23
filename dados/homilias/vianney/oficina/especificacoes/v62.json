@@ -1,0 +1,317 @@
+{
+ "mudancas": [
+  {
+   "bloco": "paragrafo 2",
+   "antes": "aqueles que poderíamos conservar",
+   "depois": "aqueles que podemos conservar",
+   "motivo": "R-v62-01 (revisor): «ceux que nous pouvons conserver»: presente"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "eu te farei tê-la bem.",
+   "depois": "eu farei com que a tenhas.",
+   "motivo": "R-v62-02 (revisor): «je vous la ferai bien avoir»: «farei tê-la bem» não se diz"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "Esse pobre homem, em vão se defendeu,",
+   "depois": "Em vão esse pobre homem se defendeu,",
+   "motivo": "R-v62-03 (revisor): «eut beau se défendre»: a vírgula separava o sujeito do verbo (como R-v61-01)"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "ordenou que se lhes cortasse a cabeça a todos, e que se pusessem em cestos",
+   "depois": "ordenou que cortassem a cabeça a todos, e que as pusessem em cestos",
+   "motivo": "R-v62-04 (revisor): «se» indeterminado com pronome oblíquo («se lhes»)"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "jamais os raptores do bem alheio veriam a Deus",
+   "depois": "jamais os que roubam o bem alheio veriam a Deus",
+   "motivo": "R-v62-05 (revisor): «ravisseurs du bien d'autrui»: «raptor» é quem rapta pessoas"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "Da parte dos seus patrões, os criados são culpados",
+   "depois": "Para com os seus patrões, os criados são culpados",
+   "motivo": "R-v62-06 (revisor): «du côté de leurs maîtres»: «para com», como na frase anterior; «da parte de» inverte o sentido"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "se se refletisse um pouco, a vaidade não subiria tão alto? O que há de mais infeliz é que, não só prodigalizais um bem que vos faltará; mas perdeis a vossa pobre alma.",
+   "depois": "se refletíssemos um pouco, a vaidade não subiria tão alto? O que há de mais infeliz é que, não só prodigalizas um bem que te faltará; mas perdes a tua pobre alma.",
+   "motivo": "R-v62-07 (revisor): o «ma sœur» abre o «tu» (R-v27-01), que vai até o fim do parágrafo; «si l'on réfléchissait»: 1ª pessoa do plural (R-v41-09)"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "Todo o mundo o foge e o despreza.",
+   "depois": "Todo o mundo foge dele e o despreza.",
+   "motivo": "R-v62-08 (revisor): «fugir» pede «de»"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "ora, se o pagassem mais do que vale",
+   "depois": "ora, ainda que o pagassem mais do que vale",
+   "motivo": "R-v62-09 (revisor): «or, ils le paieraient plus que cela ne vaut, ils sont obligés»: concessiva, não condição"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "Não é preciso enganar-me,",
+   "depois": "Não me deveis enganar,",
+   "motivo": "R-v62-10 (revisor): «Il ne faut pas me tromper»: o comprador fala ao vendedor; «não é preciso» diz que é desnecessário"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "e os receberão rindo.",
+   "depois": "e os repreenderão rindo.",
+   "motivo": "R-v62-11 (revisor): «les reprendront en riant»: «reprendre» é repreender"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "pediu aos juízes que se fizessem vir os seus pais",
+   "depois": "pediu aos juízes que mandassem vir os seus pais",
+   "motivo": "R-v62-12 (revisor): «que l'on fît venir»: «fazer vir» com «se» não se diz"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "Se se os faz trabalhar a preços feitos[^15]",
+   "depois": "Se os fazem trabalhar a preços feitos[^15]",
+   "motivo": "R-v62-13 (revisor): «se se os» é impossível em português"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "retêm-lhe o preço do seu salário",
+   "depois": "reter-lhe-ão o preço no salário",
+   "motivo": "R-v62-14 (revisor): «ils lui en retiendront le prix sur son gage»: futuro, e «retenir sur» é «reter no»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "um cabo de picareta, um vime[^19]",
+   "depois": "um cabo de picareta, um vencilho[^19]",
+   "motivo": "R-v62-15 (revisor): responde G-05: a nota 19 diz «un lien de gerbe»; o vencilho é o atilho de vara ou palha que ata o feixe; o vime é o material"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "e, depois disso, se julgarão em segurança.",
+   "depois": "e, depois disso, se julgará em segurança.",
+   "motivo": "R-v62-16 (revisor): o sujeito é «Há quem»"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "e não do vosso próximo.",
+   "depois": "e não do dinheiro do vosso próximo.",
+   "motivo": "R-v62-17 (revisor): «et non pas de celui de votre prochain»: faltava «do dinheiro»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "é a quem será o mais esperto",
+   "depois": "é ver quem será o mais esperto",
+   "motivo": "R-v62-18 (revisor): «c'est à qui sera»: decalque"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "se, ao contrário, se lhes insiste que restituam,",
+   "depois": "se, ao contrário, os instam a restituir,",
+   "motivo": "R-v62-19 (revisor): «se» indeterminado com pronome oblíquo"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "Dize-me, satisfizeste, pois, bem a todas as pequenas injustiças que os teus pais tinham feito?",
+   "depois": "Dizei-me, satisfizestes, pois, bem a todas as pequenas injustiças que os vossos pais tinham feito?",
+   "motivo": "R-v62-20 (revisor): responde G-07: a resposta «Vous vous en êtes bien gardés» é plural e responde a esta pergunta; o «vós» começa em «Dites-moi»"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Pai, o senhor sabe, esse bem que nos deixa não é nosso",
+   "depois": "Pai, tu sabes, esse bem que nos deixas não é nosso",
+   "motivo": "R-v62-21 (revisor): responde G-01: o filho ao pai não está na lista de deferência (6.2); «tu», como no v59 §18"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "a que o senhor fosse condenado.",
+   "depois": "a que fosses condenado.",
+   "motivo": "R-v62-22 (revisor): como R-v62-21"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Se o senhor não devolve, irá para o inferno.",
+   "depois": "Se não devolves, irás para o inferno.",
+   "motivo": "R-v62-23 (revisor): como R-v62-21"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "quereria o senhor desonrar-se e a nós também, fazendo-se passar por um desonesto? Quereria reduzir-nos",
+   "depois": "quererias desonrar-te e a nós também, fazendo-te passar por um desonesto? Quererias reduzir-nos",
+   "motivo": "R-v62-24 (revisor): como R-v62-21"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Meu pai, o senhor teme, pois, o inferno? Vá, habitua-se a tudo: dentro de oito dias, o senhor estará acostumado a ele...",
+   "depois": "Meu pai, temes, pois, o inferno? Vai, habituamo-nos a tudo: dentro de oito dias, estarás acostumado a ele...",
+   "motivo": "R-v62-25 (revisor): como R-v62-21; «l'on s'habitue»: 1ª pessoa do plural (R-v41-09)"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "Que sois bem cegos!",
+   "depois": "Como sois terrivelmente cegos!",
+   "motivo": "R-v62-26 (revisor): «fameusement aveugles»: o advérbio não ficava; «Que sois» não é exclamação portuguesa"
+  },
+  {
+   "bloco": "nota 21 1883",
+   "antes": "Ficai em repouso.",
+   "depois": "Fica em repouso.",
+   "motivo": "R-v62-27 (revisor): responde G-06: a nota explica «dorme tranquilo», que está no «tu»"
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Ah ! plût à Dieu, nous dit le grand saint Hilaire, que les hommes ne perdissent jamais de vue ce précepte !",
+   "traducao": "Ah! prouvera a Deus, diz-nos o grande Santo Hilário, que os homens jamais perdessem de vista esse preceito!",
+   "nota": "«Hilário»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "“ Hé quoi ! répartit la reine, où est donc votre autorité ? Ne vous mettez point en peine ; je vous la ferai bien avoir. ”",
+   "traducao": "“Como, replicou a rainha, onde está, pois, a tua autoridade? Não te preocupes; eu farei com que a tenhas.”",
+   "nota": "«tu» [«traducao» acertada por R-v62-02]"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "Un nouveau roi appelé Jéhu",
+   "traducao": "Um novo rei chamado Jeú",
+   "nota": "«Jeú»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "Saint Victor nous rapporte un exemple qui n’est pas moins étonnant.",
+   "traducao": "São Vítor nos relata um exemplo não menos espantoso.",
+   "nota": "«Vítor»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "“ Mon ami, lui dit le prêtre, vous me paraissez bien malade. Vous ne pensiez donc pas à me demander ? vous voulez bien vous confesser ?",
+   "traducao": "“Meu amigo, disse-lhe o padre, pareces-me muito doente. Não pensavas, pois, em me chamar? queres bem confessar-te?",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "“ Eh ! quoi, s’écria-t-il, ne vous avais-je pas dit que je ne voulais pas le recevoir. Dites-lui de ne pas aller plus loin. ”",
+   "traducao": "“Como, exclamou, não te tinha dito que não queria recebê-lo. Dize-lhe que não vá mais longe.”",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Hélas ! mon ami, si j’osais, je vous dirais qu’il ne faisait que ce que vous faites presque tous",
+   "traducao": "Ai, meu amigo, se ousasse, dir-vos-ia que ele só fazia o que fazeis quase todos",
+   "nota": "«vós»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "N’est ce pas, ma sœur, si l’on réfléchissait un peu, la vanité ne monterait pas si haut ?",
+   "traducao": "Não é assim, minha irmã, se refletíssemos um pouco, a vaidade não subiria tão alto?",
+   "nota": "«ma sœur» [«traducao» acertada por R-v62-07]"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "Une fille[^11] ou un garçon[^12] ont dépensé tout leur argent",
+   "traducao": "Uma moça[^11] ou um rapaz[^12] gastaram todo o seu dinheiro",
+   "nota": "notas"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "N’est-ce pas, mon ami, les autres se damnent, il faut bien que vous vous damniez aussi ; ils vont en enfer, il faut bien que vous y alliez avec eux ?",
+   "traducao": "Não é assim, meu amigo, os outros se condenam, é preciso que também te condenes; vão para o inferno, é preciso que vás com eles?",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "– Ah ! si vous étiez à notre place, vous feriez bien comme nous. – Oui, sans doute, je ferais comme vous",
+   "traducao": "– Ah! se o senhor estivesse no nosso lugar, faria bem como nós. – Sim, sem dúvida, eu faria como vós",
+   "nota": "«o senhor»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "– Si vous êtes contents, à la bonne heure !...",
+   "traducao": "– Se estais contentes, muito bem!...",
+   "nota": "«muito bem»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "dans un pré, une ravière[^13] ou un verger",
+   "traducao": "num nabal[^13] ou num pomar",
+   "nota": "«nabal»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "“ Faites-moi un billet, sur lequel vous compterez en plus à mon maître quelques bichets[^17] de blé, dix, douze quintaux de paille ou de foin que vous ne m’en livrez.",
+   "traducao": "“Faze-me uma nota, na qual contarás a mais ao meu patrão alguns alqueires[^17] de trigo, dez, doze quintais de palha ou de feno do que me entregas.",
+   "nota": "«bichets»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "coupent chez leur voisin un scion[^18] pour s’en faire un manche de pioche, une riote[^19] ou une corde à leur charrette",
+   "traducao": "cortam na casa do vizinho um rebento[^18] para fazer um cabo de picareta, um vencilho[^19] ou uma corda para a sua carroça",
+   "nota": "«riote» [«traducao» acertada por R-v62-15]"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "nous ne trouverions que des voleurs et des adroits[^20] ?",
+   "traducao": "não acharíamos senão ladrões e hábeis[^20]?",
+   "nota": "«hábeis»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "il eu est peu, comme vous voyez",
+   "traducao": "há poucos, como vedes",
+   "nota": "«eu»"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "priez pour lui et dormez tranquille[^21].",
+   "traducao": "reza por ele e dorme tranquilo[^21].",
+   "nota": "nota plural"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "Un granger[^23] détournera mille choses à son profit",
+   "traducao": "Um rendeiro[^23] desviará mil coisas em seu proveito",
+   "nota": "«rendeiro»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "Ah ! mon ami, je ne sais pas si le bon Dieu va se contenter de vos raisons ? Si vous vouliez retrancher un peu de ces vanités, de ces gourmandises, de ces jeux ; aller un peu moins au cabaret et à la danse, et redoubler votre travail ; vous auriez bientôt acquitté une partie de vos dettes.",
+   "traducao": "Ah! meu amigo, não sei se o bom Deus se vai contentar com as tuas razões? Se quisesses cortar um pouco dessas vaidades, dessas gulodices, desses jogos; ir um pouco menos à taberna e à dança, e redobrar o teu trabalho; terias logo pago uma parte das tuas dívidas.",
+   "nota": "fim do «tu»"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "Vous vous en êtes bien gardés ; et vos pauvres parents sont en enfer",
+   "traducao": "Guardastes-vos bem disso; e os vossos pobres pais estão no inferno",
+   "nota": "«vós»"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "“ Père, vous le savez, ce bien que vous nous laissez, n’est pas à nous : il faudrait le rendre.",
+   "traducao": "“Pai, tu sabes, esse bem que nos deixas não é nosso: seria preciso devolvê-lo.",
+   "nota": "filhos ao pai [«traducao» acertada por R-v62-21]"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "“ Mon père, vous craignez donc l’enfer ? Allez, l’on s’habitue à tout : dans huit jours, vous y serez accoutumé... ”",
+   "traducao": "“Meu pai, temes, pois, o inferno? Vai, habituamo-nos a tudo: dentro de oito dias, estarás acostumado a ele...”",
+   "nota": "«Vá» [«traducao» acertada por R-v62-25]"
+  },
+  {
+   "bloco": "nota 4 1893",
+   "frances": "Ep. St. Ad Macedonium, cap. VI, 22.",
+   "traducao": "Ep. St. Ad Macedonium, cap. VI, 22.",
+   "nota": "abreviatura"
+  }
+ ],
+ "exames": {
+  "paragrafo 19: razao": "A razão baixa vem do tratamento em «tu» dos filhos ao pai, aplicado pelo revisor (R-v62-21 a R-v62-25), que tira o pronome e encurta as formas («Père, vous le savez, ce bien que vous nous laissez» → «Pai, tu sabes, esse bem que nos deixas»; «voudriez-vous vous déshonorer» → «quererias desonrar-te»), e da concisão do português («Vous ne le voudrez pas» → «Não o querereis»; «Il est rapporté par un missionnaire» → «Conta-se, segundo um missionário»). O revisor conferiu o parágrafo frase por frase ao lado do francês: nenhuma foi omitida.",
+  "paragrafo 6: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 42 e o português 39. A diferença de 3 vem de: «Hélas !» (1), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida. Uma frase a mais no francês, além do «Hélas !» e do «Eh ! quoi» (que o português une em «Como,»): o «”.» solto depois de «comme celui d’un animal... », que a ferramenta conta à parte e que o português mantém junto («animal...”.»).",
+  "paragrafo 9: razao": "A razão baixa vem da concisão do português («Quand vous portez vendre vos denrées» → «Quando levais a vender os vossos gêneros»; «je ne le vendrai pas autant» → «não o venderei tanto»; «Elle vous demandera si ce blé est d’une bonne année» → «Perguntar-vos-á se esse trigo é de um bom ano»; «je viens d’emprunter cet argent» → «acabo de pedir emprestado esse dinheiro»); conferi o parágrafo frase por frase e nenhuma foi omitida."
+ }
+}

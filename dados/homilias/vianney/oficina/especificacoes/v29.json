@@ -1,0 +1,302 @@
+{
+ "mudancas": [
+  {
+   "bloco": "paragrafo 15",
+   "antes": "enquanto um Deus se levanta para abençoar",
+   "depois": "enquanto um (Deus) se levanta para abençoar",
+   "motivo": "Segunda leitura: faltava o parêntese de 1883 sobre «Deus»; apontado por `medir-rascunho` (parênteses diferentes)"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "“Zaqueu, descei, pois é em vossa casa que quero ir hospedar-me hoje.” Em vossa casa! é como se lhe tivesse dito: Zaqueu, há muito tempo a porta do vosso coração (está fechada) pelo vosso orgulho e pelas vossas injustiças; abri-me hoje, venho dar-vos o vosso perdão.",
+   "depois": "“Zaqueu, desce, pois é em tua casa que quero ir hospedar-me hoje.” Em tua casa! é como se lhe tivesse dito: Zaqueu, há muito tempo a porta do teu coração (está fechada) pelo teu orgulho e pelas tuas injustiças; abre-me hoje, venho dar-te o teu perdão.",
+   "motivo": "Revisão 1 (R-v29-01): Cristo a Zaqueu, uma só pessoa dentro do relato: «tu» (seção 6.2)."
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "pois bem! vou",
+   "depois": "pois bem, vou",
+   "motivo": "Revisão 1 (R-v29-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "ai! outros",
+   "depois": "ai, outros",
+   "motivo": "Revisão 1 (R-v29-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "Ai! um",
+   "depois": "Ai, um",
+   "motivo": "Revisão 1 (R-v29-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "Ai! quantos",
+   "depois": "Ai, quantos",
+   "motivo": "Revisão 1 (R-v29-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "Ai! representemo-nos",
+   "depois": "Ai, representemo-nos",
+   "motivo": "Revisão 1 (R-v29-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "nota 24",
+   "antes": "Ai! quantos",
+   "depois": "Ai, quantos",
+   "motivo": "Revisão 1 (R-v29-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "Não podemos dizer, como o Concílio de Trento, que é aí que a sua liberalidade e a sua generosidade esgotaram todas as suas riquezas[^13]?",
+   "depois": "Podemos dizer, como o Concílio de Trento, que é aí que a sua liberalidade e a sua generosidade esgotaram todas as suas riquezas[^13].",
+   "motivo": "Revisão 1 (R-v29-03): pergunta negativa que 1883 fecha com ponto: dá-se o sentido afirmativo e conserva-se o ponto, sem «?»."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "representemo-nos à frente de Jesus Cristo",
+   "depois": "representemo-nos atrás de Jesus Cristo",
+   "motivo": "Revisão 1 (R-v29-04): «à la suite de» é «atrás de»; o §22 diz «Marchemos atrás dele»."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "não bastava ao Filho de Deus",
+   "depois": "não basta ao Filho de Deus",
+   "motivo": "Revisão 1 (R-v29-05): o francês está no presente («ce n’est pas assez»)."
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "ele o odeia, ele o foge",
+   "depois": "ele o odeia, foge dele",
+   "motivo": "Revisão 1 (R-v29-06): «fugir» pede «de»."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "vos sentireis todo consolado",
+   "depois": "vos sentireis todos consolados",
+   "motivo": "Revisão 1 (R-v29-07): plural do auditório (seção 6.2)."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Sois desprezado do mundo",
+   "depois": "Sois desprezados do mundo",
+   "motivo": "Revisão 1 (R-v29-07): plural do auditório (seção 6.2)."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Estais tentado?",
+   "depois": "Estais tentados?",
+   "motivo": "Revisão 1 (R-v29-07): plural do auditório (seção 6.2)."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Estais oprimido pela pobreza",
+   "depois": "Estais oprimidos pela pobreza",
+   "motivo": "Revisão 1 (R-v29-07): plural do auditório (seção 6.2)."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "faríamos disso uma alegria e uma felicidade, vir, todos os domingos,",
+   "depois": "faríamos uma alegria e uma felicidade de vir, todos os domingos,",
+   "motivo": "Revisão 1 (R-v29-08): «faire une joie de» como no v27 («parecem fazer uma alegria de violar»)."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "nós, nós sabemos",
+   "depois": "quanto a nós, sabemos",
+   "motivo": "Revisão 1 (R-v29-09): «pour nous, nous savons»."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "deu-lhe várias facadas",
+   "depois": "deu-lhe vários golpes de canivete",
+   "motivo": "Revisão 1 (R-v29-09): «canif» é canivete."
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "um pecador vive num pavor",
+   "depois": "um pecador está num pavor",
+   "motivo": "Revisão 1 (R-v29-09): «est dans une frayeur»."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "Ah! não tinha eu razão de vos dizer",
+   "depois": "Ah! tinha eu bem razão de vos dizer",
+   "motivo": "Revisão 1 (R-L3-03): varredura: pergunta negativa que 1883 fecha com ponto; sem o «?», «não tinha eu razão» nega; dá-se o sentido afirmativo e fica o ponto."
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "paragrafo 3",
+   "frances": "Mais Dieu le poursuit l’épée aux reins.",
+   "traducao": "Mas Deus o persegue de espada nas costas.",
+   "nota": "«l’épée aux reins» (de perto, sem folga) → «de espada nas costas»; alternativa «de espada em punho»; sem precedente (pergunta G)"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "dans le chaos de la mer",
+   "traducao": "no caos do mar",
+   "nota": "«chaos de la mer» → «caos do mar» (a imagem do Salmo 138, «extrema maris»); alternativa «abismo do mar»; pergunta G"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "le temps nous dure en sa sainte présence",
+   "traducao": "o tempo se nos faz longo na sua santa presença",
+   "nota": "«le temps nous dure» (o tempo se faz comprido) → «o tempo se nos faz longo»; sem precedente"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "s’empresser à parer les églises et les reposoirs",
+   "traducao": "empenhar-se em ornar as igrejas e os altares de repouso",
+   "nota": "«reposoirs» (altares provisórios da procissão) → «altares de repouso»; sem precedente (grep não achou); pergunta G"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "Les Bethsamites",
+   "traducao": "Os betsamitas",
+   "nota": "«Bethsamites» (habitantes de Betsames, 1 Sm 6) → «betsamitas», minúscula; sem precedente; pergunta G"
+  },
+  {
+   "bloco": "epigrafe",
+   "frances": "Je suis comme un étranger sur la terre.",
+   "traducao": "Sou como um estrangeiro sobre a terra.",
+   "nota": "«comme un étranger» → «como um estrangeiro»; mantive «sobre a terra» como o francês"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "l’Épouse des Cantiques",
+   "traducao": "a Esposa dos Cânticos",
+   "nota": "«Cantiques» → «Cânticos» (o livro é o Cântico dos Cânticos; a nota 1 traz «CANT.» → «Ct»); sem precedente: grep «Épouse des Cantiques» não achou par"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "je ne fais plus que languir",
+   "traducao": "já não faço senão desfalecer",
+   "nota": "«ne… plus que» → «já não… senão»; «languir» → «desfalecer» (como v28 §8, «je languis d’amour» → «desfaleço de amor»)"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "Quel est mon dessein ? le voici.",
+   "traducao": "Qual é o meu desígnio? eis aqui.",
+   "nota": "«le voici» → «eis aqui»; a pergunta e a resposta ficam em duas frases, como o francês, e a resposta começa em minúscula, como a edição"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "un pécheur a beau vouloir se rassurer",
+   "traducao": "um pecador, por mais que queira tranquilizar-se",
+   "nota": "«avoir beau» → «por mais que… (subjuntivo)»; entra a vírgula depois de «pecador», que abre o inciso da concessiva"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "laissons-les se damner, puisqu’ils ne veulent pas se sauver",
+   "traducao": "deixemo-los condenar-se, já que não querem salvar-se",
+   "nota": "«se damner» → «condenar-se» («damné» → «condenado»); «puisque» antecipada de causa dada → «já que»; a oração vem depois da principal e leva vírgula, como o francês"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "ne (nous) perd pas plus de vue qu’une mère ne perd (de vue) son enfant",
+   "traducao": "não (nos) perde de vista mais do que uma mãe perde (de vista) o seu filho",
+   "nota": "«perdre de vue» → «perder de vista»; os dois parênteses ficam nas palavras supridas: «(nos)» e «(de vista)»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "“ C’est ainsi que Dieu aime le monde, ”",
+   "traducao": "“É assim que Deus ama o mundo,”",
+   "nota": "a vírgula fica dentro das aspas, como a edição; o presente «aime» fica (a citação é do Evangelho, mas a edição a dá assim)"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "faites éclater votre joie",
+   "traducao": "fazei brilhar a vossa alegria",
+   "nota": "«faire éclater» → «fazer brilhar», como a epígrafe de v28 (R-v28-09; precedente v21: «il fait éclater la grandeur de sa puissance» → «ele faz brilhar a grandeza do seu poder»)"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "hélas ! d’autres peut-être, avec le crime dans leur cœur",
+   "traducao": "ai, outros talvez, com o crime no coração",
+   "nota": "«hélas !» no meio da frase → «ai!», sem maiúscula nem junção à frase seguinte (a edição o põe depois de ponto e vírgula)"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "le pain des voyageurs",
+   "traducao": "o pão dos viajantes",
+   "nota": "«voyageurs» → «viajantes» (o Salmo e a tradição dizem «viatorum»)"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "puisque nous avons..., mais il nous donne",
+   "traducao": "pois temos..., mas ele nos dá",
+   "nota": "a frase fica interrompida pelas reticências da edição; «puisque» posposta → «pois»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Oh ! bonheur du chrétien, que tu es peu goûté !",
+   "traducao": "Oh! felicidade do cristão, como és pouco saboreada!",
+   "nota": "«goûté» → «saboreada» («goûter» → «saborear», como v28); a felicidade é invocada em «tu», como o francês"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "Quoi, M.F., de plus consolant pour un chrétien",
+   "traducao": "Que há, meus irmãos, de mais consolador para um cristão",
+   "nota": "«Quoi… de plus» → «Que há… de mais» (como v28 §11)"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "Arrive-t-il quelque nouveauté ? l’on quitte tout, et l’on court.",
+   "traducao": "Acontece alguma novidade? deixa-se tudo, e corre-se.",
+   "nota": "pergunta seguida de minúscula, como a edição; «l’on» → «se» (ênclise depois da vírgula, sem atrator)"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "ne laisseront pas que de voir les horreurs",
+   "traducao": "não deixarão de ver os horrores",
+   "nota": "«ne pas laisser que de» → «não deixar de»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "faudra-t-il bien que tu me forces à te condamner",
+   "traducao": "será preciso que me forces a condenar-te",
+   "nota": "«faudra-t-il bien que tu me forces» → «será preciso que me forces»; sem «bem» (o francês o põe como reforço)"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "Il est rapporté dans l’histoire qu’un prêtre doutant",
+   "traducao": "Conta-se na história que um padre, duvidando",
+   "nota": "«Il est rapporté» → «conta-se» (v28 §14, «como se conta»); «prêtre» → «padre»; entra a vírgula do gerúndio de dúvida"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "la sainte Hostie sua du sang",
+   "traducao": "a santa Hóstia suasse sangue",
+   "nota": "«suer du sang» → «suar sangue»; subjuntivo depois de «fit que» → «fez que… suasse»"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "(voulut lui) montrer",
+   "traducao": "(quis lhe) mostrar",
+   "nota": "suprimento de 1883 em «(voulut lui)»; o verbo e o pronome vêm juntos no parêntese, e «mostrar» fica fora; a colocação «quis lhe mostrar» (pronome depois do auxiliar) é a do português do Brasil"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "plaise à Dieu que",
+   "traducao": "queira Deus que",
+   "nota": "«plaise à Dieu que» → «queira Deus que»"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "Êtes-vous dans le chagrin ? venez un instant vous jeter à ses pieds",
+   "traducao": "Estais na tristeza? vinde um instante lançar-vos a seus pés",
+   "nota": "as perguntas ao auditório ficam em «vós»: verbos no plural e nenhuma marca de singular; nada de «tu» neste trecho até a fala de Deus mais abaixo"
+  }
+ ],
+ "exames": {
+  "paragrafo 13: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 26 e o português 24. As duas frases a menos vêm de «Hélas !» + «M.F., que de malades à guérir…» (duas frases na ferramenta, uma só em português: «Ai, meus irmãos, quantos doentes a curar») e de «Eh !» + «bien, voyez, ” leur dit ce bon Sauveur» (duas na ferramenta, uma só em português: «Pois bem, vede,» disse-lhes…). Nenhuma frase foi omitida.",
+  "paragrafo 14: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 18 e o português 16. As duas a menos: «Hélas !» + «combien de chrétiens qui…» vira «Ai, quantos cristãos que…», e «Mais, hélas ! M.F., je pourrais…» vira «Mas, ai, meus irmãos, bem poderia…» (o «hélas» no meio da frase não separa mais). Nenhuma frase foi omitida.",
+  "paragrafo 20: razao": "O francês tem 64 palavras e o português 53 (razão 0,83, apenas abaixo do piso de 0,85). Conferi frase por frase: as seis frases do francês estão no português; o português é mais curto porque «qu’il fait bon» vira «como é bom» e «vous ne les avez jamais goûtés» vira «vós nunca os saboreastes». Nenhuma palavra de sentido foi omitida.",
+  "nota 21 1893: francês": "O aviso aponta «dans, les», do título do livro «Les merveilles divines dans la Sainte Eucharistie», que fica em francês, como nas notas já traduzidas (títulos de livros e nomes de autores ficam como estão, seção 6.8).",
+  "paragrafo 15: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 27 e o português 25. A diferença de 2 vem de: «Hélas !» (1), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1), que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 18: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 11 e o português 9. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0), que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+ }
+}

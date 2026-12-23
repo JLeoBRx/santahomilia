@@ -1,0 +1,193 @@
+@sermao v57
+@tomo 3
+@ordem-no-tomo 13
+@lingua pt-BR
+@original frances/v57.txt (texto francês revisto pela edição de 1883)
+@traducao tradução do projeto Santa Homilia, feita do francês (Etapa 2, tarefa 2-14, 2026-12-22); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o francês, parágrafo a parágrafo, e verificação automática: revisao-traducao/v57.json
+
+@cabecalho
+DÉCIMO OITAVO DOMINGO DEPOIS DE PENTECOSTES
+Sobre a Inveja
+
+@epigrafe
+Ut quid cogitatis mala in cordibus vestris ?
+Por que tendes maus pensamentos nos vossos corações?
+(Mt 9,4)
+
+@paragrafo 1
+Não, meus irmãos, não há nada de tão santo nem de tão perfeito que os maus não censurem e não condenem; corrompem, pela malignidade da sua inveja, as mais belas virtudes dos homens e espalham o veneno das suas maledicências e dos seus juízos temerários sobre as melhores ações do próximo. São semelhantes às serpentes que só se alimentam das flores para fazer delas a matéria do seu veneno. O que odeiam nos seus irmãos, diz-nos São Gregório Magno, são as mais belas qualidades; e por isso parecem censurar ao bom Deus o bem que lhes faz. Por que os judeus tanto clamaram contra Jesus Cristo, esse terno e amável Salvador, que só vinha ao meio deles para salvá-los? Por que se reuniram tantas vezes, ora para precipitá-lo do alto da montanha[^1], ora para apedrejá-lo[^2], e outras vezes para fazê-lo morrer[^3]? Não é porque a sua vida santa e exemplar condenava a vida orgulhosa e criminosa deles, e era como um carrasco secreto que os torturava? Não é ainda porque os seus milagres atraíam o povo atrás de si, e porque este parecia deixar de lado esses ímpios? Devorados por uma raiva interior, não podendo mais aguentar: Que temos a deliberar, exclamavam, que esperamos? É preciso, custe o que custar, livrar-nos dele. Não vedes que ele espanta o mundo pela grandeza dos seus prodígios? Não reparais que todos correm atrás dele e nos abandonam? Façamo-lo morrer: não há outro meio de nos livrarmos dele[^4]. Ai, meus irmãos, que paixão é comparável à da inveja? Todas as belas qualidades e todos os belos traços de bondade que esses judeus viam brilhar na conduta de Jesus Cristo deveriam alegrá-los e consolá-los; mas não, a inveja que os devora é causa de se afligirem com isso; o que deveria convertê-los torna-se a matéria da sua inveja e do seu ciúme. Apresenta-se a Jesus Cristo um paralítico deitado no seu leito[^5]. Esse terno Salvador olha-o e cura-o, dizendo-lhe com bondade: “Meu filho, tem confiança, os teus pecados te são perdoados. Vai, toma o teu leito, anda.” Qualquer outro que não os fariseus teria ficado penetrado de reconhecimento e se teria apressado a ir publicar por toda parte a grandeza desse milagre; mas não, eram tão endurecidos que daí tomaram ocasião de desacreditá-lo, de tratá-lo de blasfemador. É assim, meus irmãos, que a inveja envenena as melhores ações. Ah! se ao menos esse maldito pecado tivesse morrido com os fariseus! mas, ao contrário, lançou raízes tão profundas que o encontramos em todos os estados e em todas as idades. Para vos dar uma ideia da baixeza de quem se entrega a esse pecado, vou mostrar-vos 1º que nada é mais odioso e, entretanto, nada é mais comum do que esse pecado; 2º que não há nada tão perigoso para a salvação como a inveja e que, no entanto, não há pecado de que menos nos corrijamos.
+
+@paragrafo 2
+I. – Antes de vos mostrar, meus irmãos, quanto esse pecado avilta e degrada quem o comete, e quanto o bom Deus o tem em horror, quero fazer-vos compreender, tanto quanto o puder, o que é o pecado de inveja. Esse maldito pecado, São Tomás o chama um desgosto e uma tristeza mortais que sentimos no nosso coração a propósito dos benefícios que Deus se digna derramar sobre o nosso próximo. É ainda, diz-nos ele, um prazer maligno que experimentamos quando o nosso próximo sofre alguma perda ou alguma desgraça[^6]. Tenho certeza, meus irmãos, de que essa simples exposição começa já a fazer-vos sentir quanto esse pecado é odioso, não só a Deus, mas também a toda pessoa que dele não está devorada.
+
+@paragrafo 3
+Pode-se achar uma paixão mais cega do que a que consiste em afligir-se com a felicidade dos seus irmãos e em alegrar-se com a sua desgraça? Eis precisamente o que se chama pecado de inveja, pecado tão odioso que encerra ao mesmo tempo uma covardia, uma crueldade e uma secreta perfídia. Poderíeis, meus irmãos, formar uma ideia dele? representá-lo tal como é? Não, jamais o podereis. Isso é sobretudo impossível aos que o cometem, tanto os cega. Dizei-me, por que estais pesarosos de que o vosso vizinho tenha mais êxito do que vós nos seus negócios? Ele não vos impede de fazer o que podeis para ter êxito tão bem e até melhor do que ele. Afligis-vos de que ele tenha mais talento e mais espírito do que vós; mas ele não vos tira o que tendes. Vedes com pena que ele aumenta os seus bens; mas esse aumento não diminui os vossos. Afligis-vos de que ele seja amado e estimado; mas ele não vos tira o amor nem a estima que se tem por vós. Estais fatigados de ver uma pessoa mais ajuizada; ora! quem vos impede de o serdes ainda mais do que ela, se quiserdes? O bom Deus não vos dará a sua graça tanto quanto vos é necessária? Outras vezes, ao contrário, alegrais-vos quando o vosso próximo sofre alguma perda de bens, ou quando se mancha um pouco a sua reputação; mas as suas desgraças e misérias nada vos dão. Vedes, meus irmãos, quanto essa paixão cega quem a ela se abandona.
+
+@paragrafo 4
+Não é com esse pecado como com os outros: um ladrão, por exemplo, ao tomar, experimenta certo prazer em possuir o que tomou; um impudico que se entrega às suas torpezas goza uma satisfação de um momento, embora os remorsos se sigam bem de perto; um bêbado experimenta uma satisfação no momento em que o vinho passa do copo ao estômago; um vingativo crê experimentar uma alegria no instante em que se vinga; mas um invejoso ou um ciumento nada tem que o compense. O seu pecado é semelhante a uma víbora, que gera no seu seio os filhotes que a farão perecer. Ah! maldito pecado, que guerra cruel e intestina não fazes àquele que tem a desgraça de te ter gerado!
+
+@paragrafo 5
+Mas, dir-me-eis talvez, em que lugar foi esse pecado cometido pela primeira vez? – Ai, começou no céu. Os anjos, que eram as mais belas criaturas de Deus, tornaram-se ciosos e invejosos da glória do seu Criador e quiseram atribuir a si mesmos o que só era devido a Deus só; e esse pecado de inveja foi a causa de o Senhor ter cavado um inferno para nele precipitar essa multidão infinita de anjos que são agora os demônios. Dali, o pecado de inveja desceu à terra e foi lançar raiz no paraíso terrestre; é, pois, verdadeiramente pela inveja que o pecado entrou no mundo. O demônio que, pela sua inveja, já tinha perdido o céu, não podendo suportar que o homem, que lhe era muito inferior pela sua criação, fosse tão feliz no paraíso terrestre, quis tentar arrastá-lo à sua desgraça. Ai, conseguiu-o bem demais. Dirigindo-se à mulher como à mais fraca, fez brilhar aos seus olhos os grandes conhecimentos que ela teria a mais, se comesse o fruto que o Senhor lhe tinha proibido comer[^7]. Ela deixou-se tentar e enganar e levou o marido a fazer o mesmo. Essa falta lhes custou bem caro; desde esse instante, foram condenados à morte: o que é o castigo mais humilhante, tendo sido o homem criado para nunca morrer.
+
+@paragrafo 6
+Desde então, esse pecado fez no mundo os mais pavorosos estragos. O primeiro assassinato que se cometeu teve a inveja por causa. Por que, diz-nos São João[^8], Caim matou o seu irmão Abel? É porque as ações de Caim eram más, e ele atraía o ódio de Deus e dos homens; ao passo que o seu irmão, sendo bom, era amado de Deus e dos homens, e as suas boas ações se tornavam para Caim uma censura contínua. Mas a inveja de que era devorado não se encerrou apenas na sua alma. Manifestou-se no seu rosto pela grande tristeza que deixava transparecer. Por isso o Senhor, diz-nos a santa Escritura, não olhou nem para Caim nem para a sua oferenda[^9]. Então ele disse consigo: Meu irmão é amado por todo o mundo; é a causa de eu ser desprezado. É preciso que eu me vingue desse desprezo, é preciso que o mate com as minhas próprias mãos e tire de diante dos meus olhos um objeto que me é insuportável. “Vamos, meu irmão, disse-lhe esse infeliz invejoso, vamos passear nos campos.” O pobre inocente o segue, sem saber que o irmão vai ser o seu carrasco. Logo que estão nos campos, Caim o golpeia, o fere e o mata. Abel cai aos seus pés banhado em seu sangue. Bem longe de ficar tomado de horror por tal crime, Caim, ao contrário, alegra-se com ele, ao menos por ora; pois o seu pecado não tardará a tornar-se o seu carrasco.
+
+@paragrafo 7
+Vede ainda Esaú, que a inveja devora. Como Caim, também ele quer matar o seu irmão Jacó, por causa da bênção que este recebeu do pai. Diz consigo: “Há de vir o tempo da morte do meu pai; então me vingarei, matá-lo-ei[^10].” O pobre Jacó é obrigado, para evitar a morte, a fugir para a casa do seu tio Labão, onde ficou muito tempo sem voltar, por temor de ser ainda exposto à inveja do seu próprio irmão. Foi também a inveja que animou os irmãos de José contra ele, até quererem tirar-lhe a vida[^11]. Meu Deus! como é cega essa paixão! José contou aos seus irmãos um sonho que tivera e que parecia elevá-lo acima deles. Resolveram desde então matá-lo; pois a sua vida inocente e agradável a Deus condenava a vida criminosa deles. Do mesmo modo, Saul, devorado de inveja contra Davi, a quem se davam mais elogios do que a ele próprio, armou-lhe toda sorte de armadilhas para o fazer perecer e não pôde ter repouso até a morte[^12].
+
+@paragrafo 8
+Ah! meus irmãos, como devemos tomar cuidado de não deixar nascer essa paixão nos nossos corações; pois, uma vez que lançou raiz, é difícil destruí-la! Eis um exemplo bem impressionante, referido na história do abade Pafnúcio[^13]. As suas virtudes eram tão brilhantes que era um objeto de admiração para todos os que tinham a felicidade de conhecê-lo. No mesmo mosteiro vivia outro religioso, de tal modo ciumento de tão grande reputação que tomou a resolução de fazer tudo o que pudesse para desacreditá-lo. Num domingo, esse invejoso entrou secretamente na cela de São Pafnúcio, que assistia naquele momento à santa Missa e, tendo escondido o seu livro sob um montinho de lenha, foi com os outros à igreja. Veio apresentar as suas queixas ao superior e afirmar, diante de todos, que lhe tinham roubado o livro. O superior ordenou que nenhum dos religiosos saísse da igreja; depois do que enviou três anciãos, que percorreram todas as celas e acharam esse livro na cela de São Pafnúcio. Ao voltarem, mostraram-no a todos, dizendo que o tinham achado na cela de Pafnúcio. Este, embora a sua consciência estivesse em segurança, não procurou de modo algum justificar-se; com receio de que, se o negasse, o julgassem culpado de mentira. Ninguém, com efeito, podia crer outra coisa nisso senão o que tinha visto com os próprios olhos. Esse pobre jovem contentou-se em oferecer as suas lágrimas ao bom Deus e humilhou-se profundamente diante de todos, como se fosse verdadeiramente culpado. Passou quase duas semanas a jejuar, para pedir ao bom Deus a graça de sofrer bem essa prova por seu amor. Testemunha da alegria do seu servo, Deus não tardou a fazer conhecer a verdade. A fim de revelar a inocência do seu discípulo, que suportava com tanta calma a negra calúnia que a inveja lhe tinha atraído, permitiu, por um terrível julgamento, que o autor de tão grande crime fosse possuído do demônio e forçado a (confessar) esse crime de inveja na presença de todos os religiosos. Esse espírito impuro o atacou tão violentamente e o atormentou com tanta obstinação que nenhum santo do deserto foi capaz de expulsá-lo. Esse infeliz invejoso foi por fim forçado a confessar a sua impostura e a proclamar que Pafnúcio era um santo e podia só ele libertá-lo; (acrescentou) que o demônio só o tinha possuído em castigo de ter querido fazer passar esse santo por hipócrita. Pediu-lhe muito perdão, conjurando-o a ter piedade dele. Como todos os santos, Pafnúcio, sem fel e sem ressentimento, aproximou-se do culpado e mandou o demônio deixá-lo; o que ele fez na hora.
+
+@paragrafo 9
+Ai, diz Santo Ambrósio, como são numerosos no mundo os invejosos que ficam pesarosos de que o bom Deus abençoe os seus irmãos! Segundo o santo homem Jó, a cólera faz morrer o insensato, e a inveja faz morrer os pequenos espíritos[^14]. Com efeito, meus irmãos, não é ter um espírito bem pequeno estar pesaroso de que um vizinho, e talvez até um irmão ou uma irmã, seja feliz, de que faça bem os seus negócios, de que seja amado e de que seja abençoado do bom Deus? Sim, meus filhos, diz-nos São Gregório Magno, é preciso ter um espírito bem fraco para se deixar tiranizar por uma paixão tão desonrosa e tão afastada da caridade. Um cristão não deve alegrar-se de ver o seu próximo feliz? Dizei-me, meus irmãos, pode-se conceber algo de mais odioso do que ficar pesaroso da felicidade do seu vizinho e alegrar-se com as suas penas? Por isso vemos que aquele que é atingido de uma paixão tão baixa e tão indigna de uma criatura racional tem muito cuidado de escondê-la o quanto pode. Procura envolvê-la em mil pretextos, a fim de fazer crer que só age pelo bem. Que criminosa covardia! Estar devorado de desgosto de que o bom Deus cumule de bens os que o merecem muito melhor do que nós!...
+
+@paragrafo 10
+Um invejoso não tem um momento de repouso. Sobre quem o invejoso derrama a sua baba venenosa? É, ou sobre o seu inimigo, ou sobre o seu amigo, ou enfim sobre uma pessoa que lhe é indiferente. 1º Se é sobre um inimigo, o invejoso bem sabe que não só não deve desejar-lhe mal, mas que Jesus Cristo lhe manda amá-lo como a si mesmo, fazer-lhe bem e rezar por ele[^15]; a fim de que o bom Deus o abençoe nos seus bens espirituais ou temporais. Mas, dizeis, é que me fizeram mal, é que me disseram uma coisa que não me convinha. Seja, mas por isso mesmo mostrais uma covardia horrível: não tendes a coragem de fazer o que tantos santos fizeram com a graça divina. 2º Se se trata de um amigo, fazeis-lhe bom semblante quando o vedes, falais-lhe como se lhe desejásseis toda sorte de bens, e no vosso coração quereríeis que fosse infeliz, que o bom Deus o abandonasse, o reduzisse à miséria, ou ainda que se tornasse objeto de desprezo aos olhos do mundo: que perfídia, que crueldade! Ele vos abre o seu coração, enquanto vomitais sobre ele o veneno da vossa inveja. Que pensaríeis de uma pessoa que se comportasse dessa maneira para convosco? Se vísseis o fundo do seu coração, ficaríeis indignados, diríeis em vós mesmos: eis um covarde, um pérfido, um mau, que, ao falar-me, me recebe com bom rosto e parece desejar-me toda sorte de bens; ao passo que, no seu coração, quereria ver-me o mais infeliz dos homens. Há paixão mais má do que essa? 3º Mas trata-se de uma pessoa indiferente. Que vos fez ela para atrair o veneno do vosso fel? Por que afligir-vos de que seja feliz, ou alegrar-vos de que lhe suceda alguma desgraça? Como é cruel essa paixão da inveja, meus irmãos, e como é cega!
+
+@paragrafo 11
+Como homens, vós o sabeis, meus irmãos, devemos ter humanidade uns para com os outros; mas um invejoso, ao contrário, quereria, se pudesse, destruir o que percebe de bem no seu próximo. Como cristãos, vós o sabeis também, devemos ter uma caridade sem limites para com os nossos irmãos. Vimos santos que, não contentes de dar tudo o que tinham para resgatar os seus irmãos, deram-se ainda a si mesmos. Moisés consentia em deixar-se apagar do livro da vida para salvar o seu povo, isto é, para obter o seu perdão do Senhor[^16]. São Paulo nos diz que daria mil vezes a sua vida para salvar a alma dos seus irmãos[^17]. Mas um invejoso está bem longe de todas essas (virtudes), que fazem o mais belo ornamento de um cristão. Quereria ver o seu irmão arruinar-se. Cada traço da bondade de Deus para com o seu próximo é um golpe de lança que lhe fura o coração e o faz morrer secretamente. Já que “somos todos um mesmo corpo” de que Jesus Cristo é a cabeça[^18], devemos fazer aparecer em tudo a união, a caridade, o amor e o zelo. Para nos tornarmos felizes uns aos outros, devemos alegrar-nos, como nos diz São Paulo, com a felicidade dos nossos irmãos e afligir-nos com eles quando têm algumas penas[^19]. Longe de ter esses sentimentos, o invejoso não cessa de lançar maledicências e calúnias contra o seu vizinho. Parece assim aliviar-se e adoçar um pouco o seu desgosto.
+
+@paragrafo 12
+Ai, ainda não dissemos bastante. É esse vício temível que derruba os reis e os imperadores do seu trono. Por que, meus irmãos, entre esses reis, esses imperadores, esses homens que ocupam os primeiros lugares, uns são expulsos, outros envenenados, outros apunhalados? Só para reinar no lugar deles. Não é o pão, nem o vinho, nem a moradia que faltam aos autores desses crimes. Não, sem dúvida; mas é a inveja que os devora. De outra parte, vede um comerciante, quereria ter todos os fregueses, e os outros nenhum. Se alguém o deixa para ir a outro lugar, procurará dizer tanto mal quanto puder, seja da pessoa do comerciante, seja da mercadoria. Tomará todos os meios possíveis para fazê-lo perder a reputação, dizendo que a mercadoria dele não é tão boa como a sua, ou que ele não dá bom peso. Vede ainda (a astúcia) diabólica desse invejoso: não se deve dizê-lo a outros, acrescenta, com receio de lhe causar prejuízo; ficaria muito pesaroso, digo-vos isto só para que não vos deixeis enganar. Vede um operário, se outro vai trabalhar na casa aonde ele tem o costume de ir, isso o deixa pesaroso; fará tudo o que puder para desacreditar essa pessoa a fim de que não a recebam. Vede um pai de família, como fica pesaroso se o seu vizinho faz melhor os seus negócios do que ele, se as terras dele produzem mais do que as suas. Vede uma mãe, quereria que só se falasse vantajosamente dos seus filhos; se louvam outros filhos diante dela e não louvam os seus, responderá: Não são perfeitos; e fica triste. Como és ingênua, pobre mãe! os louvores que se dão aos outros nada tiram aos teus. Vede o ciúme de um marido a respeito da sua mulher e de uma mulher pelo seu marido; vede como se examinam em tudo o que fazem, em tudo o que dizem; como notam todas as pessoas a quem falam, todas as casas aonde vão. Se um percebe que o outro fala a alguém, não há injúria de que não o cumule, embora muitas vezes seja bem inocente. Não é esse maldito pecado que divide os irmãos e as irmãs? Se um pai ou uma mãe dão alguma coisa a mais a uns do que a outros, vedes logo nascer esse ódio ciumento contra aquele ou aquela que foi favorecido; (ódio que dura) anos inteiros e algumas vezes toda a vida. Esses filhos não estão sempre a vigiar a sua mãe ou o seu pai, para ver se não dá alguma coisa, ou faz bom rosto a um deles? Então, não há mal que não digam.
+
+@paragrafo 13
+Vemos mesmo que esse pecado parece nascer com as crianças. Vede, com efeito, entre elas, esse pequeno ciúme que concebem umas contra as outras, se percebem alguma preferência da parte dos pais. Vede um jovem, quereria ser o único a ter espírito, saber, boa conduta; fica aflito se os outros fazem melhor ou são mais estimados do que ele. Vede uma moça, quereria ser a única amada, a única bem enfeitada, a única requestada. Se outras lhe são preferidas, vê-la-eis afligir-se e atormentar-se, talvez até chorar, em vez de agradecer ao bom Deus por ser desprezada das criaturas para só se prender a ele. Que cega paixão, meus irmãos! quem poderia bem compreendê-la?
+
+@paragrafo 14
+Ai, meus irmãos, esse vício se encontra mesmo entre aqueles em que não se deveria encontrá-lo; quero dizer entre as pessoas que fazem profissão de religião. Examinarão quanto tempo uma tal fica a confessar-se, a maneira como se porta para rezar ao bom Deus; falam disso e as censuram. Pensam que todas essas orações, essas boas obras não são senão para se fazer ver ou, se quiserdes, não são senão momices. Em vão se lhes diz que as ações do próximo só a ele dizem respeito; irritam-se e tomam ojeriza de que os outros ajam melhor do que elas mesmas. Vede mesmo entre os pobres, se alguém faz mais bem a um deles, dizem mal dele àquele que deu a esmola, a fim de afastá-lo para outra vez. Meu Deus! que detestável paixão! Ataca tudo, os bens espirituais como os temporais.
+
+@paragrafo 15
+Dissemos que essa paixão mostra um pequeno espírito. Isso é tão verdadeiro que ninguém crê tê-la, ao menos não quer crer-se atingido por ela. Procurar-se-á cobri-la de mil pretextos para escondê-la dos outros. Se, em nossa presença, se diz bem do nosso próximo, guardamos silêncio; isso nos aflige o coração. Se somos obrigados a falar, fazemo-lo de maneira fria. Não, meus irmãos, não há caridade num invejoso. São Paulo nos diz que devemos alegrar-nos com o bem que sucede ao nosso próximo[^20]. É, meus irmãos, o que a caridade cristã deve inspirar-nos uns pelos outros. Mas os sentimentos de um invejoso são bem diferentes. Não, não creio que haja pecado pior e mais temível do que o de inveja, porque é um pecado escondido e muitas vezes coberto de uma bela veste de virtude ou de amizade. Digamos melhor: é um leão que se finge amordaçar, ou uma serpente coberta de um punhado de folhas, que vos morderá sem que o percebais; é uma peste pública que não poupa ninguém... Não é ordinariamente senão esse maldito pecado que lança as divisões e a perturbação nas famílias.
+
+@paragrafo 16
+Digo, meus irmãos, que esse pecado é um pecado de malícia: eis um exemplo que vo-lo vai provar claramente. São Vicente Ferrer refere que um príncipe, tendo sabido que havia na sua cidade capital dois homens, um dos quais era muito avarento e o outro muito invejoso, os mandou vir à sua presença. Prometeu-lhes conceder tudo o que pedissem, com esta condição, porém, que aquele que pedisse primeiro receberia a metade menos do que o seu companheiro. Essa condição os perturbou muito. O avarento ardia no desejo de ter dinheiro, mas dizia consigo: Se peço primeiro, só vou ter a metade do que o outro terá. O invejoso estava ansioso por pedir, mas tinha ciúme de que o outro tivesse a metade mais do que ele. O tempo passava assim em disputas, sem que nem um nem outro quisesse começar: um era retido pela avareza, o outro pela inveja. Para terminar enfim essa contestação, o príncipe ordenou que o invejoso pedisse primeiro. No seu desespero, vede o que fez este. Tomado de um acesso de fúria incompreensível, exclamou: “Já que o senhor nos prometeu conceder tudo o que pedíssemos, quero que me arranquem um olho.” Sabeis, meus irmãos, por que fez esse pedido? É que, lembrai-vos, o príncipe tinha prometido o dobro àquele que pedisse por último. O invejoso dizia consigo: Terei ainda um olho para gozar o prazer de ver arrancarem os dois olhos ao meu camarada, e ele não terá mais do que eu. Não creio, diz-nos São Vicente Ferrer, ao deplorar a desgraça dos que são atingidos desse vício, não creio que jamais outra paixão tenha levado um homem a tal maldade.
+
+@paragrafo 17
+Não é ainda a inveja que fez lançar o pobre Daniel na cova dos leões[^21]? Como é, pois, comum esse pecado! Estende-se por toda parte, a todas as condições, a todas as idades. Como é detestável! Mas o que há de mais deplorável, meus irmãos, é que é pouco conhecido, e há bem poucos que queiram crer-se culpados dele, e há ainda menos que trabalhem por corrigir-se.
+
+@paragrafo 18
+II. – Para acusar-se de um pecado, humilhar-se por ele e deixar de cometê-lo, é necessário conhecê-lo. Mas um invejoso, um ciumento é tão cego que não reconhece a sua paixão. É um endurecido que não quer nem deixá-la nem acusar-se dela. Daí concluo que é muito raro que um invejoso se converta. Dir-me-eis talvez que todo pecado cega bem quem o comete. Isso é verdade; mas não há nenhum que envolva a alma de nuvens tão espessas como o pecado de inveja, e que tire mais o conhecimento de si mesmo. É por isso que o Espírito Santo nos diz, pela boca do Sábio, que não frequentemos os invejosos, porque não têm parte na sabedoria[^22]. Um pobre invejoso persuade-se de que o seu pecado não é nada, ou ao menos bem pouca coisa, porque esse pecado não o desonra aos olhos do mundo como o faria o roubo, a blasfêmia, o adultério. Olha a paixão que o resseca como uma coisa bem perdoável; não pensa que é o veneno de Caim, de quem se torna imitador. Esse miserável, diz-nos a Escritura santa, não pôde suportar que Deus preferisse a oferenda do seu irmão Abel à sua[^23]. A sua paixão o cegou a tal ponto que não teve repouso antes de lhe ter tirado a vida. O Senhor lhe fez ouvir a sua voz do alto do céu: “Caim, Caim, que fizeste? onde está o teu irmão? o seu sangue clama vingança.” Caim tremeu e estremeceu em todo o corpo. Tornou-se ele mesmo o seu carrasco e levou por toda parte consigo o seu suplício. Mas, diz-nos São Basílio, reconhece-se ele? converte-se? Não, meus irmãos, não, a inveja o cegou de tal modo que pereceu miseravelmente no seu pecado. Vede ainda os fariseus. A inveja os faz pedir aos gritos a morte de Jesus Cristo, que tinha operado tantos milagres diante dos seus olhos. Converteram-se? Não, meus irmãos, não, morreram no seu pecado.
+
+@paragrafo 19
+Digo ainda: esse pecado não só cega, mas ainda endurece. São Basílio acrescenta que um invejoso não é outra coisa senão um monstro de... que paga o mal pelo bem; o seu pecado o arrasta a uma sequência de outros pecados que sempre o afastam de Deus e sempre mais o endurecem. A sua conversão torna-se sempre mais difícil.
+
+@paragrafo 20
+Vede o que aconteceu à irmã de Moisés. Não podia suportar a honra que o Senhor fazia ao seu irmão. Terá o Senhor falado só a Moisés? dizia ela. Não nos falou também a nós tanto quanto a ele? Mas o Senhor a repreendeu por ousar ter inveja do seu irmão e lhe disse: Em breve sofrerás a pena que merece o teu pecado de ciúme; e feriu-a com uma lepra que lhe cobriu todo o corpo[^24]. Por que o bom Deus lhe enviou essa doença de preferência a outra? É porque essa doença mostra a natureza do seu pecado: como a lepra estraga todas as partes do corpo, assim a inveja corrompe todas as potências da alma. A lepra é uma corrupção da massa do sangue e um sinal de morte; assim a inveja é uma podridão espiritual que se insinua até a medula dos ossos. Isso nos mostra, meus irmãos, como é difícil curar uma pessoa que é atingida do pecado de inveja. Vede ainda o que aconteceu a Coré, Datã e Abirão. Ciosos das honras que se prestavam a Moisés, esses miseráveis lhe disseram: “Não somos nós tanto quanto tu? Não podemos nós oferecer incenso ao Senhor tão bem como tu?” Em vão se lhes representou que iam irritar o Senhor, que os puniria. Nada foi capaz de detê-los. Quiseram oferecer incenso. Mas Deus disse a Moisés e a Aarão: “Fazei-os separar, e tudo o que lhes pertence. Vou puni-los rigorosamente.” Com efeito, no momento em que julgavam contentar a sua inveja, a terra se abriu sob os seus pés e os engoliu vivos nos infernos[^25].
+
+@paragrafo 21
+Ah! meus irmãos, como é difícil deixar esse pecado quando uma vez somos atingidos por ele. Quantas pessoas conceberam esse ódio contra alguém e já não podem desfazer-se dele; conservam-no durante meses, anos inteiros e muitas vezes toda a vida. Não o deixam transparecer; prestarão serviço do mesmo modo aos que são o seu objeto; mas prefeririam não os ver. Fogem, cortam, se podem, a conversa com eles; gostam tanto de ouvir dizer mal deles como bem; procuram mil pretextos para evitar ter de tratar com eles. Se sentem alguma pena, pensam que essas pessoas são a causa dela e dizem: preferiria não as ver, porque isso me cansa, as suas maneiras me desagradam. Enganas-te, meu amigo, é a tua paixão de inveja que te rói e te resseca; tira esse pecado do teu coração e os amarás como todo o mundo.
+
+@paragrafo 22
+Quereis, meus irmãos, um exemplo que vos fará conhecer quanto esse pecado cega o homem? Vede Faraó. Ciumento das bênçãos que o Senhor derramava sobre o povo judeu, esmagou-o de trabalhos[^26]. O Senhor, pelo ministério de Moisés e de Aarão, fez milagres extraordinários para forçá-lo a deixar partir o seu povo. Mas os milagres, que deveriam ter convertido esse príncipe, só serviram para endurecê-lo cada vez mais. Entretanto, um último castigo tocou-lhe o coração. Deus fez morrer todos os primogênitos do Egito. Então o rei consentiu em deixar partir (os israelitas). Mal tinham partido, arrependeu-se e perseguiu-os com todo o seu exército. Mas o Senhor protegia sempre o seu povo... Moisés, vendo-se preso entre o mar e o exército de Faraó, feriu o mar. O mar lhe abriu uma passagem e, logo que os israelitas passaram, voltou ao seu leito ordinário, engoliu Faraó e todo o seu exército sem que sobrasse um só.
+
+@paragrafo 23
+É ainda a inveja que animou Saul contra o pobre Davi, até procurar todos os meios de tirar-lhe a vida. E sabeis por quê? Davi tinha matado dez mil inimigos. À sua volta da guerra, o povo cantou: “Saul matou mil e Davi dez mil.” A santa Escritura nos diz que isso irritou tanto Saul que, desde esse dia, não teve repouso[^27]. Mas o bom Deus, para fazer conhecer (quanto) esse pecado lhe é odioso, deu permissão ao demônio de entrar no corpo de Saul. O seu orgulho engendrou a inveja, porque essas duas paixões não vão uma sem a outra. Podemos dizer que um orgulhoso é um invejoso e que um invejoso é um orgulhoso[^28]. Vemos que quase todos os que são atingidos desse vício perdem mesmo a vida por esse carrasco. Saul, não podendo mais aguentar, degolou-se a si mesmo.
+
+@paragrafo 24
+Vedes, pois, meus irmãos, por esses exemplos, quanto esse pecado é temível, já que, quase nunca, um invejoso se converteu. O bom Deus, é verdade, não fere sempre os invejosos com esses castigos espantosos; mas nem por isso são menos infelizes e não deixam de ser condenados. Conduzimo-nos para o inferno sem o perceber.
+
+@paragrafo 25
+Mas como, meus irmãos, podemos corrigir-nos desse vício, já que não nos cremos culpados? Tenho certeza de que, de mil invejosos, examinando-os bem, não haverá um que queira crer que é desse número. Não há pecado que se conheça menos do que esse. Em alguns, a ignorância é tão grande que nem sequer conhecem a quarta parte dos seus pecados ordinários; e, como o pecado de inveja é muito mais difícil de conhecer, não é de admirar que tão poucos se confessem dele e se corrijam. Porque não fazem esses pecados graves que cometem as pessoas grosseiras e embrutecidas, pensam que os pecados de inveja não são senão pequenos defeitos de caridade, ao passo que em grande parte são pecados mortais bem maus, que alimentam e entretêm no seu coração, muitas vezes sem bem os conhecer. Mas, pensais em vós mesmos, se eu os conhecesse, procuraria bem corrigir-me. – Para conhecê-los, meus irmãos, é preciso pedir as luzes do Espírito Santo: só ele vos fará essa graça. Em vão vo-los fariam tocar com o dedo, não quereríeis convir, acharíeis sempre alguma coisa que vos faria crer que não errais em pensar e agir da maneira como agis. Sabeis ainda o que poderá contribuir para fazer-vos conhecer o estado da vossa alma e descobrir esse maldito pecado escondido nas dobras secretas do vosso coração? É a humildade: como o orgulho vo-lo esconde, a humildade vo-lo descobrirá. Santo Agostinho temia tanto esse pecado (de ignorância) que muitas vezes repetia esta oração: “Senhor, meu Deus, fazei-me conhecer o que sou[^29].” Ai, meus irmãos, quantas pessoas que, mesmo fazendo profissão de piedade, são atingidas por ele e não o creem.
+
+@paragrafo 26
+Se agora eu perguntasse a uma criança qual é a virtude oposta à inveja, ela me responderia: É o amor do próximo e a liberalidade para com os pobres. Como o mundo seria feliz, meus irmãos, se tivéssemos esse amor que a religião nos manda ter uns pelos outros; se soubéssemos alegrar-nos com os que são felizes e estão na alegria, e entristecer-nos com os que estão na pena e nos sofrimentos; agradecer ao bom Deus o bem que concede aos nossos vizinhos, como quereríamos que eles o fizessem a nosso respeito! É, entretanto, meus irmãos, o que todos os santos fizeram. Vede o próprio Jesus Cristo, como era tocado das nossas misérias e como desejava tornar-nos felizes. Deixou o seu Pai para vir devolver-nos a felicidade. Sacrificou, não só a sua reputação, mas a sua própria vida, morrendo, como um infame, numa cruz. Vede como era tocado de compaixão pelos doentes, pelos enfermos; vede com que empenho vai ele mesmo curá-los e consolá-los. Vede como as suas entranhas se comovem da mesma compaixão por essa multidão de povo que o seguia no deserto; faz até um milagre para dar-lhes de comer. “Temo, dizia aos seus apóstolos, que esses pobres homens desfaleçam no caminho[^30].” Vede como os apóstolos sacrificaram todos a sua vida para tornar felizes os seus irmãos! Vede como os primeiros cristãos eram caridosos uns para com os outros e como o pecado estava afastado deles! O Espírito Santo nos diz “que não tinham senão um só coração e uma só alma[^31]” e nos mostra assim que viam com tanto prazer o bem que o bom Deus fazia aos seus irmãos como se o tivesse feito a eles mesmos. Vede todos os santos: uns deram a sua vida para salvar a dos seus irmãos; outros se despojaram, não só dos seus bens para os pobres ou os sofredores; mas, depois de terem dado tudo o que podiam dar, deram-se ainda a si mesmos! Venderam-se para resgatar os cativos! Como seríamos felizes, meus irmãos, se víssemos entre nós essa caridade, esse amor uns pelos outros, esse prazer e essa alegria quando o nosso vizinho é feliz e estimado dos homens, essa compaixão, essa pena e esse desgosto ao vê-lo aflito e miserável! Não seria o mundo o começo do céu?
+
+@paragrafo 27
+Terminemos, meus irmãos, dizendo que devemos temer, acima de tudo, que esse maldito pecado de inveja lance raiz no nosso coração, já que torna uma pessoa tão infeliz. Se o demônio nos tenta com pensamentos de inveja contra o nosso próximo, bem longe de lho dar a conhecer por um ar indiferente; é preciso mostrar-lhe amizade e prestar-lhe serviço tanto quanto pudermos. Quanto às suas ações, se nos parecem más, pensemos logo que bem podemos enganar-nos, sendo tão cegos como somos; e que, aliás, não seremos julgados sobre o que os outros fizerem, mas somente sobre o bem e o mal que tivermos feito durante a nossa vida. Se temos pensamentos de inveja porque os outros têm mais êxito do que nós nos seus negócios temporais, pensemos logo que um bom cristão deve agradecer a Deus o bem que fez ao seu irmão. Se é pelo bem espiritual, pensemos quanto somos felizes de que o bom Deus tenha pessoas que o compensem das ofensas que lhe fazemos. Concluo, meus irmãos, dizendo-vos que, se queremos esperar ir ao céu, é absolutamente preciso estar contentes do bem que o bom Deus faz ao nosso próximo e entristecer-nos dos males que sofre, já que São João nos diz: “Como quereis fazer crer que amais o bom Deus que não vedes, ao passo que não amais o vosso irmão que vedes.[^32]” Lancemos os olhos sobre o nosso grande modelo, que, para nos curar desse maldito pecado de inveja e de ciúme, morreu pelos seus inimigos e para nos tornar felizes; é a mesma felicidade que vos desejo.
+
+@nota 1 1893
+Lc 4,29.
+
+@nota 2 1893
+Jo 7,59; 10,31.
+
+@nota 3 1893
+Ibid., 7,1; 11,53.
+
+@nota 4 1893
+Jo 11,47-48.
+
+@nota 5 1893
+Mt 9,2.
+
+@nota 6 1893
+IIa IIæ, qu. XXXVI, art. 1.
+
+@nota 7 1893
+Gn 3,5.
+
+@nota 8 1893
+1Jo 3,12.
+
+@nota 9 1893
+Gn 4,5.
+
+@nota 10 1893
+Gn 27,41.
+
+@nota 11 1893
+Gn 37,8.
+
+@nota 12 1893
+1Rs 18,8.
+
+@nota 13 1893
+Vie des Père du désert, t.III, p.16. Pafnúcio, “apelidado Bubale ou Búfalo, por causa do grande amor que tinha à solidão, tendo o animal que leva esse nome a sua morada ordinária nos desertos.”
+
+@nota 14 1893
+Vere stultum interficit iracundia, et parvulum occidit invidia. Jó 5,2.
+
+@nota 15 1893
+Mt 5,44.
+
+@nota 16 1893
+Ex 22,31-32.
+
+@nota 17 1893
+Rm 9,3.
+
+@nota 18 1893
+Rm 12,5.
+
+@nota 19 1893
+Rm 12,15.
+
+@nota 20 1893
+Rm 12,15.
+
+@nota 21 1893
+Dn 6,4.
+
+@nota 22 1893
+Pr 23,6.
+
+@nota 23 1893
+Gn 4,5.
+
+@nota 24 1893
+Nm 12.
+
+@nota 25 1893
+Nm 16.
+
+@nota 26 1893
+Ex 1;
+
+@nota 27 1893
+1Rs 18,7-8.
+
+@nota 28 1883
+Lembrai-vos do pecado dos irmãos de José. (Nota do Venerável.)
+
+@nota 29 1893
+Noverim me, ut oderim me.
+
+@nota 30 1893
+Mt 15,32.
+
+@nota 31 1893
+At 4,32.
+
+@nota 32 1893
+1Jo 4,20.

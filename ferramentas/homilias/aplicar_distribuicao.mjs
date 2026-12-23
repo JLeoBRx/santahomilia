@@ -151,7 +151,7 @@ export async function gerarDistribuicao() {
 }
 
 const LEIA_INDICE = [
-  'Homilias dos santos no site. As entradas de São Gregório Magno e de Santo Antônio de Pádua são GERADAS por ferramentas/homilias/aplicar_distribuicao.mjs a partir de dados/homilias/gregorio-magno/distribuicao.json e dados/homilias/antonio/distribuicao.json (decisões e justificativas); não as edite aqui.',
+  'Homilias dos santos no site. As entradas de São Gregório Magno, de Santo Antônio de Pádua e de São João Maria Vianney são GERADAS por ferramentas/homilias/aplicar_distribuicao.mjs a partir de dados/homilias/gregorio-magno/distribuicao.json, dados/homilias/antonio/distribuicao.json e dados/homilias/vianney/distribuicao.json (decisões e justificativas); não as edite aqui.',
   "estado: 'publicada' aparece no site; qualquer outro valor (ex.: 'suspensa') esconde a homilia sem apagar nada. 'previa' = preparada e não publicada: só aparece com a prévia ligada (endereço do site com ?previa), para conferência do responsável.",
   'ocasiao_nota: quando o lugar ou o dia da pregação (que a página mostra a partir do título da tradução, que segue Migne) não constam da edição crítica.',
   "situacao: 'calendario' (aparece na página do dia, nos dias das suas correspondências) ou 'catalogo' (só no catálogo geral, #/homilias, sem data litúrgica; motivo_catalogo diz por quê).",
@@ -562,15 +562,185 @@ function relatorioAntonio(DIST, CAT, indice, calculo, datas, SAN) {
   return L.join('\n');
 }
 
+// ================================================================ São João Maria Vianney
+// dados/homilias/vianney/distribuicao.json (montado das decisões P1 a P10 do estudo, Etapa 3)
+// -> entradas 'vianney-*' do índice e vianney/DISTRIBUICAO.md. Correspondência pela ocasião do
+// título; nos domingos que não existem mais, pelo Evangelho daquele domingo no Missal Romano,
+// conferido aqui de novo com os limiares do site.
+export const OBRA_VIANNEY = 'vianney-sermons';
+const AUTOR_VIANNEY = 'joao-maria-vianney';
+const NAO_FOI_PREGADO_VIANNEY = 'O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então.';
+
+export async function gerarDistribuicaoVianney(indiceBase) {
+  const DIST = ler('dados/homilias/vianney/distribuicao.json');
+  const EST = ler('dados/homilias/vianney/estudo-distribuicao.json');
+  const CAT = ler('dados/homilias/vianney/catalogo.json');
+  const REG = ler('dados/homilias/vianney/registro-editorial.json');
+  const LDI = ler('dados/leituras/indice.json');
+  const SAN = ler('dados/calendario/santoral.json');
+  const lim = DIST.criterios.biblica_plena.limiares;
+  const erros = [];
+  const calculo = new Map(); // codigo -> [{leituras, ref, m, criterio, outros}]
+  const estado = DIST.estado_da_publicacao === 'publicada' ? 'publicada' : 'previa';
+  if (DIST.sermoes.length !== CAT.sermoes.length) erros.push(`${DIST.sermoes.length} sermões em distribuicao.json, ${CAT.sermoes.length} no catálogo`);
+  const entradas = DIST.sermoes.map((s) => {
+    const cat = CAT.sermoes.find((x) => x.codigo === s.codigo);
+    if (!cat) { erros.push(`${s.codigo}: fora do catálogo`); return null; }
+    const arquivo = `homilias/vianney/portugues/${s.codigo}`;
+    if (!fs.existsSync(path.join(RAIZ, 'dados', `${arquivo}.txt`))) erros.push(`${s.codigo}: tradução ausente`);
+    const corr = [];
+    for (const l of s.liturgicas || []) {
+      if (!l.descricao || !l.fundamento) erros.push(`${s.codigo}: correspondência litúrgica sem descrição ou fundamento`);
+      const extra = l.observacao_historica ? { observacao_historica: l.observacao_historica } : {};
+      if (l.celebracao) {
+        const nome = nomeCelebracao(l.celebracao, SAN);
+        if (!nome) erros.push(`${s.codigo}: celebração ${l.celebracao} não está no santoral`);
+        corr.push({ tipo: 'liturgica', celebracao: l.celebracao, dia: nome, descricao: l.descricao, ...extra });
+      } else if (l.chaves) {
+        // uma correspondência por ano (A, B, C): o catálogo junta "… (anos A, B e C)"
+        for (const k of l.chaves) {
+          if (!LDI.conjuntos[k]) erros.push(`${s.codigo}: chave ${k} não existe no lecionário`);
+          corr.push({ tipo: 'liturgica', chaves: [k], dia: descreverChaveAntonio(k, SAN), descricao: l.descricao, ...extra });
+        }
+      } else if (l.primeiro_domingo_de_janeiro) {
+        corr.push({ tipo: 'liturgica', primeiro_domingo_de_janeiro: true, dia: 'Primeiro domingo de janeiro', descricao: l.descricao, ...extra });
+      } else erros.push(`${s.codigo}: correspondência litúrgica sem alvo`);
+    }
+    const calc = [];
+    for (const b of s.biblicas || []) {
+      const antigo = EST.dias_antigos[b.dia_antigo];
+      if (!antigo || antigo.evangelho !== b.evangelho_do_dia_antigo) { erros.push(`${s.codigo}: Evangelho do dia antigo ${b.dia_antigo} não confere com o estudo`); continue; }
+      if (!LDI.conjuntos[b.leituras]) { erros.push(`${s.codigo}: leituras ${b.leituras} não existem`); continue; }
+      const opcoes = leiturasDaSecao(LDI, b.leituras, 'Evangelho').map((ref) => ({ ref, m: medir(b.evangelho_do_dia_antigo, ref, lim) })).sort((x, y) => y.m.O.size - x.m.O.size);
+      const melhor = opcoes[0];
+      if (!melhor || melhor.m.forca !== 'plena') {
+        erros.push(`${s.codigo}: ${b.leituras} (${melhor ? melhor.ref : 'sem Evangelho'}) não é correspondência plena com ${b.evangelho_do_dia_antigo}`);
+        continue;
+      }
+      const criterio = criterioPleno(melhor.m, lim).replace('trecho comentado', 'Evangelho do domingo antigo');
+      calc.push({ leituras: b.leituras, ref: melhor.ref, m: melhor.m, criterio, outros: opcoes.length - 1, antigo });
+      corr.push({
+        tipo: 'biblica', leituras: b.leituras, leitura: 'Evangelho', referencia_do_dia: melhor.ref,
+        evangelho_do_dia_antigo: b.evangelho_do_dia_antigo, versiculos_em_comum: formatar(melhor.m.O),
+        cobertura_do_evangelho_antigo: Math.round(melhor.m.daHomilia * 100), cobertura_do_dia: Math.round(melhor.m.doDia * 100), criterio,
+        dia: descreverChaveAntonio(b.leituras, SAN),
+        descricao: `Pregado para o ${antigo.nome} (título da edição de ${s.titulo_da_edicao}), cujo Evangelho no Missal Romano (${b.evangelho_do_dia_antigo}) se lê neste dia (${melhor.ref}). ${NAO_FOI_PREGADO_VIANNEY}`,
+      });
+    }
+    calculo.set(s.codigo, calc);
+    if (s.situacao === 'catalogo' ? corr.length || !s.motivo_catalogo : !corr.length) erros.push(`${s.codigo}: situação '${s.situacao}' incoerente com as correspondências`);
+    return {
+      id: `vianney-${s.codigo}`, obra: OBRA_VIANNEY, numero: s.numero, codigo: s.codigo,
+      titulo: s.titulo, ...(s.complemento_do_titulo ? { complemento_do_titulo: s.complemento_do_titulo } : {}),
+      ocasiao: s.ocasiao, pericope: null, tomo: cat.tomo, edicao_do_titulo: s.inedito ? '1893' : '1883', inedito: s.inedito,
+      arquivo, estado: s.estado || estado, situacao: s.situacao,
+      ...(s.situacao === 'catalogo' ? { motivo_catalogo: s.motivo_catalogo } : {}),
+      correspondencias: corr,
+    };
+  });
+  if (erros.length) throw new Error('distribuição de São João Maria Vianney recusada:\n  - ' + erros.join('\n  - '));
+  const ed = (id) => REG.edicoes.find((e) => e.id === id).descricao;
+  const autores = { ...indiceBase.autores, [AUTOR_VIANNEY]: { nome: 'São João Maria Vianney', titulo: 'Presbítero, Cura d’Ars', datas: '1786–1859', memoria: '4 de agosto' } };
+  const obras = {
+    ...indiceBase.obras,
+    [OBRA_VIANNEY]: {
+      autor: AUTOR_VIANNEY, titulo: 'Sermões', titulo_original: 'Sermons',
+      edicao: ed('1883').replace(/\s*\(aprovação[^)]*\)/, '').replace(/^Primeira edição: /, ''),
+      edicao_1893: 'Os oito sermões que não estão na edição de 1883 (v14, v17, v80–v85) são da nova edição de 1893 (Delhomme et Briguet, Paris e Lyon), «augmentée de plusieurs sermons inédits».',
+      digitalizacao: 'Digitalização da edição de 1883: Bibliothèque Saint Libère (liberius.net), «Toute reproduction à but non lucratif est autorisée».',
+      traducao: {
+        credito: 'Tradução do projeto Santa Homilia, feita do francês com inteligência artificial e conferida com o texto francês, parágrafo a parágrafo; nenhuma tradução portuguesa foi usada como base.',
+        texto_frances: 'O francês foi revisto, palavra por palavra, pela edição de 1883 (Etapa 1); nos oito sermões inéditos, conferido só com a transcrição da edição de 1893.',
+        criterios: 'Critérios e escolhas: dados/homilias/vianney/TRADUCAO.md e DIARIO-DA-TRADUCAO.md.',
+        revisao_humana: 'O texto ainda precisa de revisão humana independente.',
+      },
+      notas: 'As notas trazem a origem: da edição de 1883, da edição de 1893 (quase todas, referências bíblicas acrescentadas pelos editores) ou do projeto.',
+    },
+  };
+  const homilias = [...indiceBase.homilias.filter((h) => h.obra !== OBRA_VIANNEY), ...entradas];
+  const indice = { ...indiceBase, autores, obras, homilias };
+  HM.definirPrevia(true);
+  const datas = await datasNosAnos(indice, SAN);
+  HM.definirPrevia(false);
+  for (const h of entradas) if (h.situacao === 'calendario' && !(datas.get(h.id) || []).length) erros.push(`${h.codigo}: no calendário, mas sem nenhuma data nos anos calculados`);
+  if (erros.length) throw new Error('distribuição de São João Maria Vianney recusada:\n  - ' + erros.join('\n  - '));
+  return { indice, md: relatorioVianney(DIST, indice, calculo, datas, SAN) };
+}
+
+function relatorioVianney(DIST, indice, calculo, datas, SAN) {
+  const H = indice.homilias.filter((h) => h.obra === OBRA_VIANNEY);
+  const dec = new Map(DIST.sermoes.map((s) => [s.codigo, s]));
+  const noCal = H.filter((h) => h.situacao === 'calendario'), cat = H.filter((h) => h.situacao === 'catalogo');
+  const lits = H.flatMap((h) => h.correspondencias.filter((c) => c.tipo === 'liturgica').map((c) => ({ h, c })));
+  const bibs = H.flatMap((h) => h.correspondencias.filter((c) => c.tipo === 'biblica').map((c) => ({ h, c })));
+  const L = [];
+  const t = (h) => `${md(h.titulo)}${h.complemento_do_titulo ? ` — ${md(h.complemento_do_titulo)}` : ''}`;
+  L.push('# Distribuição dos sermões de São João Maria Vianney no calendário (Etapa 3)', '');
+  L.push('> Gerado por `ferramentas/homilias/aplicar_distribuicao.mjs` a partir de `dados/homilias/vianney/distribuicao.json`, que é montado das decisões do estudo (`ESTUDO-DISTRIBUICAO.md`) por `ferramentas/homilias/vianney/montar_distribuicao.mjs`. Não edite à mão.', '');
+  L.push(`> **Estado: ${DIST.estado_da_publicacao === 'publicada' ? `publicado em ${DIST.publicacao.data.split('-').reverse().join('/')}.` : 'PRÉVIA, não publicado.'}** ${DIST.estado_da_publicacao === 'publicada' ? `${DIST.publicacao.aprovacao} ${DIST.publicacao.fora_da_publicacao}` : 'As entradas do índice têm estado “previa”: o site não as mostra; só aparecem com a prévia ligada (endereço com ?previa), para a conferência do responsável. A publicação depende da sua aprovação expressa.'}`, '');
+  L.push(`Autorização: ${md(DIST.autorizacao)}`, '');
+  L.push('## Critério', '', `> ${md(DIST.criterio)}`, '');
+  L.push(`Decisões aplicadas (estudo, tarefa 3-01): ${DIST.decisoes.map((d) => `${d.id} (${d.opcao})`).join(', ')}.`, '');
+  L.push('- **Pregado para esta celebração** (classes A, B, B2 e as decisões P6 e P9): o sermão vai para a celebração ou o domingo do seu título; nos domingos, nos três anos (A, B e C).');
+  L.push(`- **Pelo Evangelho do domingo de então** (classe C, decisão P3): os domingos depois da Epifania, a Sexagésima e os domingos depois de Pentecostes não existem mais; o sermão vai para os dias de hoje que leem o Evangelho daquele domingo no Missal Romano, pelos limiares do site (ao menos ${pct(DIST.criterios.biblica_plena.limiares.cobre_a_homilia)} do Evangelho antigo lido no dia, ou ao menos ${pct(DIST.criterios.biblica_plena.limiares.cobre_o_dia)} do Evangelho do dia dentro dele).`);
+  L.push('- **Só no catálogo geral** (P4, P5, P7, P8, P10): sem data no calendário de hoje, ou sem ocasião no título.', '');
+  L.push('## Resumo', '', '| | Quantidade |', '|---|---|');
+  L.push(`| Sermões no calendário (página do dia) | ${noCal.length} |`, `| Sermões só no catálogo geral | ${cat.length} (${cat.map((h) => h.codigo).join(', ')}) |`);
+  L.push(`| Correspondências pela celebração | ${lits.length} (em ${new Set(lits.map((x) => x.h.codigo)).size} sermões; os domingos contam uma por ano) |`);
+  L.push(`| Correspondências pelo Evangelho do domingo de então | ${bibs.length} (em ${new Set(bibs.map((x) => x.h.codigo)).size} sermões) |`, '');
+  L.push('## Os 85 sermões', '', '| Código | Título | Ocasião (título da edição) | Classe | Decisão | Onde aparece | Situação |', '|---|---|---|---|---|---|---|');
+  for (const h of H) {
+    const d = dec.get(h.codigo);
+    L.push(`| ${h.codigo} | ${t(h)} | ${md(h.ocasiao || '—')} (${h.edicao_do_titulo}) | ${d.classe} | ${d.decisao || '—'} | ${md(HM.ondeAparece(h).join('; ') || '—')} | ${h.situacao === 'catalogo' ? 'catálogo geral' : 'calendário'} |`);
+  }
+  L.push('');
+  L.push('## Correspondências pela celebração', '', '| Sermão | Dia de hoje | Fundamento | Texto mostrado no site | Observação histórica |', '|---|---|---|---|---|');
+  for (const { h, c } of lits) {
+    const l = (dec.get(h.codigo).liturgicas || []).find((x) => (c.celebracao && x.celebracao === c.celebracao) || (c.chaves && (x.chaves || []).includes(c.chaves[0])) || (c.primeiro_domingo_de_janeiro && x.primeiro_domingo_de_janeiro)) || {};
+    L.push(`| ${h.codigo} · ${t(h)} | ${md(c.dia)} | ${md(l.fundamento)} | ${md(c.descricao)} | ${md(c.observacao_historica || '—')} |`);
+  }
+  L.push('');
+  L.push('## Correspondências pelo Evangelho do domingo de então', '', 'Cada linha foi recalculada pelo script a partir do índice das leituras; uma correspondência que não satisfizesse a regra seria recusada e nada seria gravado.', '');
+  L.push('| Sermão | Domingo antigo e Evangelho | Dia de hoje | Evangelho do dia | Versículos em comum | Do Evangelho antigo | Do dia |', '|---|---|---|---|---|---|---|');
+  for (const h of H) {
+    for (const x of calculo.get(h.codigo) || []) {
+      L.push(`| ${h.codigo} | ${md(x.antigo.nome)}: ${x.antigo.evangelho} | ${md(descreverChaveAntonio(x.leituras, SAN))} (\`${x.leituras}\`) | ${x.ref}${x.outros ? ` (o arquivo traz mais ${x.outros})` : ''} | ${formatar(x.m.O)} (${x.m.O.size}) | ${pct(x.m.daHomilia)} | ${pct(x.m.doDia)} |`);
+    }
+  }
+  L.push('');
+  L.push('## Só no catálogo geral', '');
+  for (const h of cat) L.push(`- **${h.codigo} · ${t(h)}**: ${h.motivo_catalogo}`);
+  L.push('');
+  const porDia = new Map();
+  for (const h of H) for (const d of datas.get(h.id) || []) { if (!porDia.has(d.iso)) porDia.set(d.iso, []); porDia.get(d.iso).push(h.codigo); }
+  const multi = [...porDia].filter(([, l]) => l.length > 1).sort();
+  L.push('## Dias com mais de um sermão', '', 'Nos três anos litúrgicos calculados. A página do dia mostra todos: primeiro os pregados para a celebração, depois os associados pelo Evangelho.', '');
+  for (const [iso, l] of multi) L.push(`- ${dataCurta(iso)}: ${l.join(', ')}`);
+  L.push('');
+  const cicloDe = new Map([...datas.values()].flat().map((x) => [x.ano, x.ciclo]));
+  const anos = ANOS_LITURGICOS.map((a) => `${a}–${a + 1}${cicloDe.has(a) ? ` (Ano ${cicloDe.get(a)})` : ''}`).join(', ');
+  L.push(`## Datas nos anos litúrgicos ${anos}`, '', DIST.estado_da_publicacao === 'publicada' ? 'Calculadas pelo próprio mecanismo do site.' : 'Calculadas pelo próprio mecanismo do site, com a prévia ligada.', '');
+  for (const h of H) {
+    const ds = datas.get(h.id) || [];
+    L.push(`- **${h.codigo} · ${t(h)}:** ${ds.length ? ANOS_LITURGICOS.map((a) => { const l = ds.filter((x) => x.ano === a); return l.length ? `${a}–${a + 1}: ${l.map((x) => `${dataCurta(x.iso)}${x.op ? ` (se escolhida a memória de ${x.op})` : ''}`).join(', ')}` : null; }).filter(Boolean).join('; ') : 'nenhuma (catálogo geral).'}`);
+  }
+  L.push('');
+  return L.join('\n');
+}
+
 // ---------------------------------------------------------------- CLI
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const r = await gerarDistribuicao();
   const ra = await gerarDistribuicaoAntonio(r.indice);
-  fs.writeFileSync(path.join(RAIZ, 'dados', 'homilias', 'indice.json'), JSON.stringify(ra.indice, null, 2));
+  const rv = await gerarDistribuicaoVianney(ra.indice);
+  fs.writeFileSync(path.join(RAIZ, 'dados', 'homilias', 'indice.json'), JSON.stringify(rv.indice, null, 2));
+  fs.writeFileSync(path.join(RAIZ, 'dados', 'homilias', 'vianney', 'DISTRIBUICAO.md'), rv.md);
   fs.writeFileSync(path.join(RAIZ, 'dados', 'homilias', 'DISTRIBUICAO.md'), r.md);
   fs.writeFileSync(path.join(RAIZ, 'dados', 'homilias', 'antonio', 'DISTRIBUICAO.md'), ra.md);
   const H = ra.indice.homilias.filter((h) => h.obra === OBRA);
   console.log(`gerados: indice.json (${H.length} homilias; ${H.filter((h) => h.situacao === 'calendario').length} no calendário, ${H.filter((h) => h.situacao === 'catalogo').length} só no catálogo) e DISTRIBUICAO.md`);
   const A = ra.indice.homilias.filter((h) => h.obra === OBRA_ANTONIO);
+  const VV = rv.indice.homilias.filter((h) => h.obra === OBRA_VIANNEY);
+  console.log(`São João Maria Vianney: ${VV.length} sermões (${VV.filter((h) => h.situacao === 'calendario').length} no calendário, ${VV.filter((h) => h.situacao === 'catalogo').length} só no catálogo), estado ${[...new Set(VV.map((h) => h.estado))].join('/')}; vianney/DISTRIBUICAO.md`);
   console.log(`Santo Antônio: ${A.length} itens (${A.filter((h) => h.situacao === 'calendario').length} no calendário, ${A.filter((h) => h.situacao === 'catalogo').length} só no catálogo), estado ${[...new Set(A.map((h) => h.estado))].join('/')}; antonio/DISTRIBUICAO.md`);
 }

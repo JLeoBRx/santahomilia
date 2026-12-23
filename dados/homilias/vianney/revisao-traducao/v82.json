@@ -1,0 +1,637 @@
+{
+ "_leia": "Conferência da tradução de um sermão (Etapa 2): a segunda leitura com o francês, as mudanças que ela fez, as dúvidas de tradução e o exame de cada aviso da verificação automática (traducao.py). Os hashes amarram o registro aos dois textos: se um mudar, a conferência tem de ser refeita.",
+ "sermao": "v82",
+ "tarefa": "2-17",
+ "data": "2026-12-23",
+ "original": "frances/v82.txt",
+ "traducao": "portugues/v82.txt",
+ "sha256_original": "b7e66529801de04684d3f17d1bb90471e0c13f9bcc5fad188b203d2765c32e50",
+ "sha256_traducao": "86b5317a8cdb85c772c8840a835fda10241cbef52c87318a445790f661376dd7",
+ "como": "Tradução e segunda leitura do projeto (inteligência artificial), parágrafo a parágrafo, ao lado do francês; verificação automática com traducao.py. Não substitui revisão humana independente.",
+ "paragrafos_conferidos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20
+ ],
+ "notas_conferidas": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22
+ ],
+ "mudancas_na_segunda_leitura": [
+  {
+   "bloco": "paragrafo 1",
+   "antes": "ousarei eu entreprender falar-vos",
+   "depois": "ousarei eu empreender falar-vos",
+   "motivo": "R-v82-01 (revisor): «entreprendre» é «empreender»; «entreprender» não existe em português."
+  },
+  {
+   "bloco": "paragrafo 1",
+   "antes": "é querer entreprender destruir",
+   "depois": "é querer empreender destruir",
+   "motivo": "R-v82-02 (revisor): O mesmo «entreprendre» → «empreender»."
+  },
+  {
+   "bloco": "paragrafo 1",
+   "antes": "poderíamos cometê-lo com prazer; e, depois de o ter cometido, poderíamos viver tranquilos!",
+   "depois": "não poderíamos cometê-lo com prazer; e, depois de o ter cometido, não poderíamos viver tranquilos!",
+   "motivo": "R-v82-03 (revisor): «pourrions-nous le commettre… pourrions-nous vivre tranquilles !»: a pergunta positiva que a edição fecha com «!» nega (R-v55-19); sem a inversão nem o «não», o português afirmava que se poderia pecar com prazer."
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "Podemos, meus irmãos, imaginar uma malícia mais negra",
+   "depois": "Não podemos, meus irmãos, imaginar uma malícia mais negra",
+   "motivo": "R-v82-04 (revisor): «Pouvons-nous… nous figurer une plus noire malice… !»: a pergunta positiva fechada com «!» nega (R-v55-19)."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "É bem possível que uma vil criatura ouse revoltar-se",
+   "depois": "Será mesmo possível que uma vil criatura ouse revoltar-se",
+   "motivo": "R-v82-05 (revisor): «Est-il bien possible qu’une vile créature ose…» fecha com ponto: a pergunta positiva sem interrogação nega (R-v55-19); «É bem possível» afirmava o contrário. O futuro de conjectura guarda o espanto sem pôr o «?» que a edição não traz."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "de tormentos a cometer um só",
+   "depois": "de tormentos do que cometer um só",
+   "motivo": "R-v82-06 (revisor): «elle souffrirait plutôt tout… que d’en commettre un seul»: com «sofreria antes», o segundo termo pede «do que»; o «a» só serve com «preferir» (R-v45-11)."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "escolheríamos mil vezes a morte antes que cometer um só",
+   "depois": "escolheríamos mil vezes a morte em vez de cometer um só",
+   "motivo": "R-v82-07 (revisor): «plutôt que d’en commettre un seul»: «antes que + infinitivo» não se diz (R-v43-09)."
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "percamos tudo antes que tornar a cometer",
+   "depois": "percamos tudo em vez de tornar a cometer",
+   "motivo": "R-v82-08 (revisor): «plutôt que de recommettre»: «antes que + infinitivo» não se diz (R-v43-09)."
+  }
+ ],
+ "duvidas_de_traducao": [
+  {
+   "bloco": "epigrafe",
+   "frances": "Vœ nobis, quia peccavimus.",
+   "traducao": "Vœ nobis, quia peccavimus.",
+   "nota": "«Vœ»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Malheur à nous, parce que nous avons pêché.”",
+   "traducao": "Ai de nós, porque pecamos.”",
+   "nota": "«pêché»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "pourrions-nous vivre tranquilles !",
+   "traducao": "poderíamos viver tranquilos!",
+   "nota": "«!»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "la voici c’est qu’il faudrait pouvoir vous faire comprendre",
+   "traducao": "aqui está: é que seria preciso poder fazer-vos compreender",
+   "nota": "dois-pontos"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "Voilà donc, M.F. la matière du péché",
+   "traducao": "Eis, pois, meus irmãos, a matéria do pecado",
+   "nota": "vírgula"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "de vous prier matin et soir",
+   "traducao": "rezar-vos manhã e noite",
+   "nota": "«rezar»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "les violences qu’il faut se faire pour vaincre les penchants corrompus de son cœur",
+   "traducao": "as violências que é preciso fazer a si mesmo para vencer as inclinações corrompidas do seu coração",
+   "nota": "«se»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "dans les plaisirs brutaux et infâmes d’un homme lascif",
+   "traducao": "nos prazeres brutais e infames de um homem lascivo",
+   "nota": "«lascivo»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "Qu’est-ce qu’un emporté ?",
+   "traducao": "Que é um arrebatado?",
+   "nota": "«arrebatado»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "si tu peux l’entendre sans mourir d’horreur, malheur à toi. Ah ! malheureux pécheur, tu places ton Dieu",
+   "traducao": "se podes ouvi-lo sem morrer de horror, ai de ti. Ah! infeliz pecador, colocas o teu Deus",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "dans le jus de tes tur-pitudes impures et infâmes",
+   "traducao": "no sumo das tuas torpezas impuras e infames",
+   "nota": "«sumo»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "il vous serait impossible de jamais tomber dans ce péché “ Ne savez-vous pas",
+   "traducao": "vos seria impossível jamais cair nesse pecado: “Não sabeis",
+   "nota": "dois-pontos"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "“ Voilà bien du monde, se dit-il en lui-même ; mais où vais-je trouver de l’argent pour les payer ? Il fait établir un impôt",
+   "traducao": "“Eis muita gente, disse consigo; mas onde vou achar dinheiro para pagá-las? Manda estabelecer um imposto",
+   "nota": "aspa"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "“ Vous ne cessez de m’importuner ; eh bien ! j’abandonnerai le vrai Dieu et j’adorerai les idoles. ”",
+   "traducao": "“Não cessas de importunar-me; pois bem, abandonarei o verdadeiro Deus e adorarei os ídolos.”",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "Le prophète Élisée, à qui le Seigneur le fit savoir",
+   "traducao": "O profeta Eliseu, a quem o Senhor o deu a saber",
+   "nota": "«Eliseu»"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "“ Vous vous trompez : suivez-moi, vous n’avez pas pris la route qu’il fallait prendre",
+   "traducao": "“Enganais-vos: segui-me, não tomastes o caminho que era preciso tomar",
+   "nota": "aspa"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "Le prophète Nathan dit à David : “ Puisque vous avez commis un adultère et fait mourir le mari de cette femme, les fléaux de Dieu ne sortiront point de votre maison ”.",
+   "traducao": "O profeta Natã disse a Davi: “Já que cometeste um adultério e fizeste morrer o marido dessa mulher, os flagelos de Deus não sairão da tua casa.”",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "Mais le roi Sédécias n’en fit pas de même",
+   "traducao": "Mas o rei Sedecias não fez o mesmo",
+   "nota": "«Sedecias»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "l’empereur Anastase étant tombé malade la nuit",
+   "traducao": "o imperador Anastácio, tendo caído doente de noite",
+   "nota": "«Anastácio»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "plus que l’enfer pour elle !",
+   "traducao": "só lhe resta o inferno!",
+   "nota": "leitura"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "Ah ! plût à Dieu que l’on eût autant de crainte de la mort de l’âme que de celle du corps",
+   "traducao": "Ah! prouvesse a Deus que tivéssemos tanto temor da morte da alma quanto da do corpo.",
+   "nota": "ponto"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "Ah ! mon ami, pourquoi rester dans le péché, puisque vous y êtes si malheureux ?",
+   "traducao": "Ah! meu amigo, por que ficar no pecado, se nele és tão infeliz?",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "Voyez les trois enfants, ils aimèrent mieux être jetés dans une fournaise ardente[^20].",
+   "traducao": "Vede os três meninos, preferiram ser lançados numa fornalha ardente[^20].",
+   "nota": "«meninos»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "comme on fit à un saint Barthélemy, à une sainte Reine ; voyez un saint Venant",
+   "traducao": "como fizeram a um São Bartolomeu, a uma Santa Regina; vede um São Venâncio",
+   "nota": "«Regina»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "– Mais, me direz-vous, je ne dis pas cela. – Mon ami, je vous réponds que votre péché le dit.",
+   "traducao": "– Mas, dir-me-eis, eu não digo isso. – Meu amigo, respondo-te que o teu pecado o diz.",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "O mon Dieu, j’aimerais mieux être abîmée en enfer que de vous voir offensé. Saint Anselme",
+   "traducao": "Ó meu Deus, preferiria ser abismada no inferno a ver-vos ofendido. Santo Anselmo",
+   "nota": "aspa"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "de commettre un seul péché mortel Sainte Madeleine de Pazzi",
+   "traducao": "a cometer um só pecado mortal. Santa Madalena de Pazzi",
+   "nota": "ponto"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "qui lui fit connaître qu’elle aurait une grande ; récompense",
+   "traducao": "que lhe deu a conhecer que teria uma grande recompensa",
+   "nota": "«;»"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "“ Ah ! mon fils, vous répondra-t-il, c’est le péché qui en est la cause",
+   "traducao": "“Ah! meu filho, responder-vos-á ele, é o pecado a causa disso",
+   "nota": "«vós»"
+  },
+  {
+   "bloco": "nota 2 1893",
+   "frances": "Jer. XXIII, 24 ; Ps. XVIII, 6.",
+   "traducao": "Jr 23,24; Sl 18,6.",
+   "nota": "«;»"
+  },
+  {
+   "bloco": "nota 6 1893",
+   "frances": "IV REG., VI.",
+   "traducao": "4Rs 6.",
+   "nota": "«4Rs»"
+  },
+  {
+   "bloco": "nota 21 1893",
+   "frances": "RIBADENARIA, à la fête de ces saints.",
+   "traducao": "RIBADENARIA, à la fête de ces saints.",
+   "nota": "francês"
+  }
+ ],
+ "avisos_examinados": {
+  "paragrafo 1: frases": {
+   "aviso": "frases 22 no francês, 20 na tradução",
+   "exame": "Contei as frases dos dois lados: o francês tem 22 e a tradução 20. A diferença vem dos dois «Hélas ! M.F.,» do parágrafo («Hélas ! M.F., vous parler de détruire…» e «Hélas ! M.F., c’est vouloir anéantir…»), que em português ficam «Ai, meus irmãos, …» ligados à frase seguinte. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  },
+  "paragrafo 3: frases": {
+   "aviso": "frases 27 no francês, 18 na tradução",
+   "exame": "Contei as frases dos dois lados: o francês tem 27 e a tradução 18. A diferença vem dos oito «eh bien !» do parágrafo (um depois de «Vous voulez cela ;», outro depois de «Vous ne voulez pas cela ;», e assim por diante até «eh bien ! moi je veux mépriser votre parole…»), que em português ficam «pois bem,» ligados à frase seguinte, e do ponto de «M.F.» em «Voilà donc, M.F. la matière du péché» (sem vírgula na edição), que a ferramenta conta como fim de frase. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  },
+  "paragrafo 8: frases": {
+   "aviso": "frases 15 no francês, 12 na tradução",
+   "exame": "Contei as frases dos dois lados: o francês tem 15 e a tradução 12. A diferença vem dos dois «hélas !» do meio da frase («mais, hélas ! à peine fut-il élevé…» e «mais, hélas ! son armée fut taillée en pièces…») e do «eh bien !» da fala do rei («eh bien ! j’abandonnerai le vrai Dieu…»), que em português ficam «ai,» e «pois bem,» ligados à frase seguinte. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  }
+ },
+ "medidas": [
+  {
+   "bloco": "paragrafo 1",
+   "palavras": [
+    461,
+    439
+   ],
+   "razao": 0.95,
+   "frases": [
+    22,
+    20
+   ],
+   "mf_irmaos": [
+    6,
+    6
+   ]
+  },
+  {
+   "bloco": "paragrafo 2",
+   "palavras": [
+    168,
+    159
+   ],
+   "razao": 0.95,
+   "frases": [
+    6,
+    6
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 3",
+   "palavras": [
+    425,
+    386
+   ],
+   "razao": 0.91,
+   "frases": [
+    27,
+    18
+   ],
+   "mf_irmaos": [
+    5,
+    5
+   ]
+  },
+  {
+   "bloco": "paragrafo 4",
+   "palavras": [
+    135,
+    135
+   ],
+   "razao": 1.0,
+   "frases": [
+    3,
+    3
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 5",
+   "palavras": [
+    302,
+    292
+   ],
+   "razao": 0.97,
+   "frases": [
+    32,
+    31
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 6",
+   "palavras": [
+    273,
+    260
+   ],
+   "razao": 0.95,
+   "frases": [
+    14,
+    14
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 7",
+   "palavras": [
+    216,
+    208
+   ],
+   "razao": 0.96,
+   "frases": [
+    8,
+    8
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 8",
+   "palavras": [
+    320,
+    288
+   ],
+   "razao": 0.9,
+   "frases": [
+    15,
+    12
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 9",
+   "palavras": [
+    639,
+    596
+   ],
+   "razao": 0.93,
+   "frases": [
+    22,
+    21
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 10",
+   "palavras": [
+    29,
+    26
+   ],
+   "razao": 0.9,
+   "frases": [
+    4,
+    3
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 11",
+   "palavras": [
+    307,
+    293
+   ],
+   "razao": 0.95,
+   "frases": [
+    14,
+    14
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 12",
+   "palavras": [
+    324,
+    323
+   ],
+   "razao": 1.0,
+   "frases": [
+    14,
+    13
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 13",
+   "palavras": [
+    408,
+    390
+   ],
+   "razao": 0.96,
+   "frases": [
+    20,
+    19
+   ],
+   "mf_irmaos": [
+    5,
+    5
+   ]
+  },
+  {
+   "bloco": "paragrafo 14",
+   "palavras": [
+    117,
+    114
+   ],
+   "razao": 0.97,
+   "frases": [
+    7,
+    7
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 15",
+   "palavras": [
+    176,
+    165
+   ],
+   "razao": 0.94,
+   "frases": [
+    9,
+    9
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 16",
+   "palavras": [
+    525,
+    471
+   ],
+   "razao": 0.9,
+   "frases": [
+    25,
+    24
+   ],
+   "mf_irmaos": [
+    7,
+    7
+   ]
+  },
+  {
+   "bloco": "paragrafo 17",
+   "palavras": [
+    53,
+    49
+   ],
+   "razao": 0.92,
+   "frases": [
+    2,
+    2
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 18",
+   "palavras": [
+    347,
+    323
+   ],
+   "razao": 0.93,
+   "frases": [
+    15,
+    15
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 19",
+   "palavras": [
+    329,
+    322
+   ],
+   "razao": 0.98,
+   "frases": [
+    15,
+    15
+   ],
+   "mf_irmaos": [
+    6,
+    6
+   ]
+  },
+  {
+   "bloco": "paragrafo 20",
+   "palavras": [
+    376,
+    369
+   ],
+   "razao": 0.98,
+   "frases": [
+    18,
+    17
+   ],
+   "mf_irmaos": [
+    9,
+    9
+   ]
+  }
+ ]
+}

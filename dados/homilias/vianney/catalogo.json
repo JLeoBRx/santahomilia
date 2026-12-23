@@ -229,7 +229,7 @@
    ],
    "paragrafos": 24,
    "notas": 7,
-   "palavras": 7092,
+   "palavras": 7091,
    "arquivo": "homilias/vianney/frances/v04",
    "colacao_1883": {
     "cobertura": 98.7,
@@ -251,7 +251,8 @@
      "revisao-1883/registro-tomo1.json",
      "revisao-1883/pontuacao-aplicacao-tomo1.json",
      "revisao-1883/paragrafos-1c3.json",
-     "revisao-1883/divergencias-1c3.json"
+     "revisao-1883/divergencias-1c3.json",
+     "revisao-1883/correcao-pos-etapa1.json"
     ],
     "diferencas_conferidas": 110,
     "trocadas": 108,

@@ -1,0 +1,154 @@
+@sermao v63
+@tomo 3
+@ordem-no-tomo 19
+@lingua pt-BR
+@original frances/v63.txt (texto francês revisto pela edição de 1883)
+@traducao tradução do projeto Santa Homilia, feita do francês (Etapa 2, tarefa 2-15, 2026-12-22); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o francês, parágrafo a parágrafo, e verificação automática: revisao-traducao/v63.json
+
+@cabecalho
+VIGÉSIMO TERCEIRO DOMINGO DEPOIS DE PENTECOSTES
+Sobre a morte do justo
+
+@epigrafe
+Pretiosa in conspectu Domini, mors sanctorum ejus.
+A morte dos justos é preciosa aos olhos do Senhor.
+(Sl 115,15)
+
+@paragrafo 1
+A morte, meus irmãos, é justo motivo de perturbação e de pavor para o pecador impenitente, que se vê forçado a deixar os seus prazeres. Acabrunhado de dor, assediado pelo pensamento do julgamento que vai sofrer, devorado de antemão pelo temor dos horrores do inferno onde em breve será precipitado; vê-se como abandonado das criaturas e do próprio Deus. Mas, por uma lei toda contrária, a morte enche de alegria e de consolação o homem de bem que tiver vivido segundo o Evangelho, andado nas pegadas do próprio Jesus Cristo, e satisfeito à justiça divina por uma verdadeira penitência. Os justos olham a morte como o fim dos seus males, dos seus desgostos, das suas tentações e de todas as suas misérias; consideram-na como o começo da sua felicidade; ela lhes proporciona a entrada na vida, no repouso e na bem-aventurança eterna. Mas, meus irmãos, não há homens, mesmo os mais escandalosos, que não desejem e não almejem essa preciosa morte. O que é incompreensível é que todos desejamos uma boa morte, e que quase ninguém toma os meios de se tornar feliz. É uma cegueira difícil de explicar; contudo, como desejo ardentemente que todos façais uma boa morte, vou empenhar-vos a viver de maneira a poder esperar essa felicidade, mostrando-vos 1º as vantagens de uma boa morte, e 2º os meios de torná-la boa.
+
+@paragrafo 2
+I. – Se devêssemos morrer duas vezes, poderíamos arriscar uma; mas só se morre uma vez[^1] e da nossa morte depende a nossa eternidade. Onde a árvore cai, aí fica. Se uma pessoa se acha, no momento da morte, em algum mau hábito, a sua pobre alma cairá para o lado do inferno; se, ao contrário, está em bom estado, tomará o caminho do céu. Ó feliz caminho que nos conduz ao gozo dos bens perfeitos! Ainda que devêssemos passar pelas chamas do purgatório, estamos certos de chegar lá. Todavia, isso dependerá da vida que tivermos levado: é certo que a nossa morte será conforme à nossa vida; se vivemos como bons cristãos e segundo Deus, morreremos do mesmo modo como bons cristãos para viver eternamente com Deus. Ao contrário, se vivemos segundo as nossas paixões, nos prazeres e na libertinagem, morreremos infalivelmente no pecado[^2]. Não esqueçamos jamais esta verdade, que converteu tantos pecadores: onde a árvore cair, ficará para sempre[^3]. Mas, meus irmãos, a morte, por si mesma, não é tão assustadora como se quer crer, porquanto só depende de nós torná-la feliz, bela e agradável. São Jerônimo estava para morrer; tendo-lho anunciado os seus amigos, pareceu reunir todas as suas forças para exclamar: “Ó feliz e boa notícia! ó morte, vem depressa! ah! quanto tempo há que te desejo! vem libertar-me de todas as misérias deste mundo! Vem, és tu que me vais reunir ao meu Salvador!” Dirigindo-se aos presentes: “Meus amigos, para não temer (a morte) e achá-la doce, é preciso andar no caminho que Jesus Cristo nos traçou, e mortificar-se continuamente.” Com efeito, é à hora da morte que um bom cristão começa a ser recompensado do bem que pôde fazer durante a vida; nesse momento, o céu parece abrir-se para lhe fazer saborear a doçura dos bens celestes. Eis, a esse respeito, um belo exemplo. São Francisco de Sales, visitando a sua diocese, foi rogado a vir junto de um bom camponês doente que desejava ardentemente, antes de morrer, receber a sua bênção. Com toda a pressa, o santo bispo foi ter com ele, e achou nesse moribundo um juízo ainda muito sadio. Com efeito, o doente testemunhou ao seu bispo a alegria que tinha de vê-lo, e pediu para se confessar. Quando acabou, vendo-se a sós com o santo prelado, fez-lhe esta pergunta: “Senhor Bispo, devo morrer em breve?” O santo, crendo que o pavor levava o doente a fazer essa pergunta, respondeu-lhe, para o tranquilizar, que vira doentes voltarem de mais longe, e que, aliás, devia pôr a sua confiança em Deus, a quem só pertence a nossa vida como a nossa morte. – “Mas ainda, Senhor Bispo, o senhor crê que eu morra?” – “Meu filho, a isso um médico responderia melhor do que eu; no máximo, dir-te-ei que a tua alma está em muito bom estado, e talvez em outro tempo não terias tão boas disposições. O que tens, pois, de melhor a fazer é abandonar-te inteiramente à providência e à misericórdia de Deus; a fim de que ele disponha de ti segundo o seu bom prazer.” – “Senhor Bispo, retomou o camponês, não é o temor de morrer que me faz perguntar-lhe se morrerei desta doença; mas antes o temor de viver mais tempo.” O santo, surpreso com uma linguagem tão extraordinária, e sabendo que só uma grande virtude ou uma excessiva tristeza eram capazes de fazer nascer o desejo da morte, perguntou ao doente de onde lhe vinha essa aversão pela vida. “Oh! Senhor Bispo, exclama o doente, este mundo é tão pouca coisa! não sei como se pode amar esta vida. Se o bom Deus não nos forçasse a ficar nela até que nos retire, há muito tempo que eu já não estaria nela. – É o sofrimento, a pobreza, que te fez perder assim o gosto da vida? – Não, Senhor Bispo, levei uma vida muito serena até a idade de setenta anos em que o senhor me vê, e, graças a Deus, não sei o que é a pobreza. – Talvez tenhas tido algum descontentamento da parte da tua mulher, ou dos teus filhos? – De modo algum, nunca me causaram o menor desgosto, e sempre procuraram tornar-me feliz; a única coisa que eu lamentaria ao deixar o mundo, seria deixá-los. – Por que, pois, desejas a morte com tanto ardor? – É que ouvi dizer nas pregações tantas maravilhas sobre a outra vida e as alegrias do paraíso, que este mundo é para mim como um calabouço e uma prisão.” Então, falando da abundância do coração, esse camponês acrescentou coisas tão belas e tão sublimes sobre o céu, que o santo bispo se retirou arrebatado de admiração, e aproveitou ele mesmo desse exemplo, para se animar a desprezar as coisas criadas e a suspirar pela felicidade do céu.
+
+@paragrafo 3
+Eu tinha razão de vos dizer que a morte é doce e consoladora para um bom cristão; pois ela o liberta de todas as misérias da vida e o põe em posse dos bens eternos. Ó miserável vida, como podemos apegar-nos tanto a ti!... Jó nos diz em poucas palavras o que é a vida: “O homem vive muito pouco tempo e a sua vida está cheia de misérias. Como uma flor, só faz aparecer, e já murcha. É como a sombra que passa e foge[^4].” Não há, com efeito, animal no mundo que esteja tanto quanto o homem cheio de misérias. Da cabeça aos pés, não há lugar que não esteja sujeito a toda sorte de doenças. Sem contar os temores, os medos de males, que, o mais das vezes, nunca nos sucederão. E a morte, meus irmãos, nos liberta de todas essas misérias[^5]. São Paulo, escrevendo aos hebreus, lhes diz: “Aqui somos como pobres desterrados, que não têm cidade permanente; mas buscamos uma, que está no outro mundo[^6].” Que alegria, meus irmãos, para uma pessoa que foi desterrada da sua pátria, e conduzida por longos anos à escravidão, quando lhe anunciam que o seu exílio terminou, que vai voltar à sua pátria, rever os seus pais e os seus amigos! Ora, a mesma felicidade espera uma alma que ama a Deus, e definha aqui embaixo, no desejo de ir vê-lo no céu no meio dos santos, que são os seus verdadeiros pais e amigos. Suspira, pois, ardentemente pelo momento da sua libertação.
+
+@paragrafo 4
+A morte, meus irmãos, é para o homem de bem o que o sono é para o lavrador, que se alegra à aproximação da noite em que vai encontrar o repouso das fadigas do dia. A morte liberta o justo da prisão do seu corpo; é o que fazia dizer a São Paulo: “Ah! infeliz homem que sou! quem me libertará deste corpo de morte[^7]?” – “Tirai-me, meu Deus, dizia o santo rei Davi, tirai a minha alma da prisão deste corpo, porque os justos me esperam, até que me tenhais dado a minha recompensa. Ah! quem me dará asas como à pomba[^8]?” E a Esposa dos Cânticos: “Se vistes o meu bem-amado, dizei-lhe que desfaleço de amor[^9]!” Ai, a nossa pobre alma está no nosso corpo como um diamante na lama. Ó feliz morte, que nos liberta de tantas misérias!... São Gregório relata que um pobre homem chamado Preneste, havia muito tempo paralítico de todos os membros, estando para morrer, pediu aos presentes que cantassem. Perguntaram-lhe por quê, e o que podia alegrá-lo no estado em que estava. “Ah! disse ele, é que logo a minha alma vai deixar o meu corpo! Daqui a pouco vou ser libertado desta prisão!” Quando tinham cantado por um momento, ouviram uma agradável música de anjos. Oh! disse-lhes o moribundo, não ouvis os anjos que cantam? deixai, deixai-os cantar!” e morreu. Imediatamente, espalhou-se ao redor dele um odor tão agradável, que o quarto ficou embalsamado. Nesse exemplo, meus irmãos, vemos cumprir-se à letra o que (Deus) diz pela boca do profeta Isaías: “Levanta-te, Jerusalém, minha bem-amada, desperta, pois bebeste da minha mão, até a borra, o cálice da minha cólera... todos os males vieram juntos cair sobre ti... Escuta, Jerusalém, pobre cidade, não beberás mais no futuro o cálice da minha indignação... reveste-te da tua força, Sião; reveste-te das vestes da tua glória... Sai do teu pó, e rompe os ferros do teu pescoço[^10]!...”
+
+@paragrafo 5
+Quem poderia compreender, meus irmãos, a grandeza das alegrias de Santa Liduína? Depois de vinte e sete anos de doença, roída por um cancro e devorada pelos vermes, vendo-se no fim dos seus males, exclama: “Ó felicidade! todos os meus males acabaram!... Feliz notícia! Preciosa morte, apressa-te! Desejo-te há tanto tempo[^11]!” Que satisfação para São Clemente, mártir, quando, depois de trinta e dois anos de prisão e de suplícios, vieram anunciar-lhe a sua condenação à morte! “Ó feliz notícia! exclama, adeus prisão, torturas e carrascos! eis, pois, enfim o termo da minha vida e dos meus sofrimentos. Ó morte, como és preciosa, oh! não tardes!...; ó morte tão desejada, vem completar a minha felicidade reunindo-me ao meu Deus[^12]!…”
+
+@paragrafo 6
+Como é feliz, pois, um cristão, se tem a coragem de andar nas pegadas do seu divino Mestre!... Mas em que consiste a vida de Jesus Cristo? Ei-lo, meus irmãos. Consiste em três coisas, a saber: as orações, as ações e os sofrimentos. Vedes que na sua vida pública, o Salvador muitas vezes se retirou à parte para rezar, e que estava sempre em ação pela salvação das almas. Ora, seria preciso, meus irmãos, que o pensamento de Deus nos fosse tão natural como a respiração. Durante a sua vida de orações e de ações, Jesus Cristo sofreu muito, ora a pobreza, ora as perseguições, ora as humilhações e toda sorte de maus-tratos. “A minha vida, diz-nos ele pelo seu profeta, desfaleceu na dor, e os meus anos nos gemidos, a minha força enfraqueceu-se na pobreza[^13].” Pode a vida de um bom cristão ser outra coisa que a de um homem pregado na cruz com Jesus Cristo? Um justo é um crucificado.
+
+@paragrafo 7
+Vemos que os santos encontraram tanto prazer na dor, que pareciam não poder saciar-se dela. Vede esse grande papa Inocêncio I: estava coberto de úlceras da cabeça aos pés, contudo ainda não estava contente, e suspirava sem cessar por novos sofrimentos. Pedia-os cada dia a Deus nas suas orações. “Meu Deus, dizia, aumentai as minhas dores, enviai-me doenças ainda mais cruéis, contanto que me deis novas graças!” – “Por que, diziam-lhe, pede o senhor a Deus um acréscimo de sofrimentos? já está coberto de chagas.” – “Não sabeis quão grande é o mérito dos sofrimentos. Ah! se pudésseis compreender o que vale a dor, como a amaríeis!” Santo Inácio, mártir, receando que os leões e os tigres viessem a lamber-lhe os pés, como isso acontecia às vezes, proferiu estas belas palavras: “Quando é que vos beijarei, feras bravias, vós que estais preparadas para o meu suplício! Ah! quando vos acariciarei? Se não quiserdes devorar-me, eu vos excitarei; a fim de que caiais sobre mim com mais fúria; eu vos instigarei para que vos apresseis em devorar-me.” Escrevia aos seus discípulos: “Escrevo-vos para vos anunciar quão feliz sou! vou morrer por Jesus Cristo meu Deus! Tudo o que vos peço é que nada façais para me arrancar à morte, sei o que me é vantajoso. Sou o trigo de Deus. É preciso que eu seja moído entre os dentes dos leões para me tornar um pão digno de Jesus Cristo[^14].”
+
+@paragrafo 8
+Ouvi ainda Santo André que exclama à vista da cruz na qual vai perder a vida: “Ó feliz cruz, por ti vou ser reunido ao meu Mestre! ah! bendita cruz, recebe-me entre os teus braços; pois, dos teus braços, serei recebido entre os do meu Deus.” A multidão, vendo esse bom velho preso à cruz, queriam despedaçar o procônsul e desprender o santo. “Não, meus filhos, gritou-lhes Santo André do alto da sua cruz, deixai-me, deixai-me terminar uma vida tão miserável, pois, daqui, vou ao meu Deus[^15].” São Lourenço está estendido sobre uma grelha de ferro, as chamas que, outrora, pouparam os três meninos na fornalha da Babilônia, queimam-no impiedosamente. Já está assado de um lado, e por toda recompensa pede para ser virado do outro lado; a fim de que, no céu, todas as partes do seu corpo sejam igualmente gloriosas. Sem dúvida, meus irmãos, esse exemplo é um milagre da graça, que é todo-poderosa naquele que ama a Deus; mas vede Santa Paula. Essa dama romana era torturada por violentas dores que sentia no estômago, preferiu morrer a beber uma gota de vinho que queriam fazer-lhe tomar[^16]. São Gregório nos relata este traço de um pobre mas célebre mendigo, que, tendo permanecido vários anos paralítico, sem poder mexer-se sobre a palha em que dormia, sofria dores inconcebíveis, e, no entanto, não cessou um instante da sua vida de bendizer a Deus. Morreu cantando os seus louvores.
+
+@paragrafo 9
+Ah! diz Santo Agostinho, como é consolador morrer com a consciência em paz! O repouso da alma e a tranquilidade do coração são os dons mais preciosos que podemos obter, diz-nos o Espírito Santo, não há prazer comparável à alegria do coração[^17]. O justo, diz o mesmo Doutor, não teme a morte, porquanto ela vai reuni-lo ao seu Deus e pô-lo em posse de toda sorte de delícias. Vede a alegria que os santos mostram ao ir para a morte... Vede, diz-nos São João Crisóstomo, a intrepidez e a alegria com que São Paulo vai a Jerusalém, embora esteja certo dos maus-tratos que o aguardam. “Sei que para mim só há tribulações e cadeias; sei as perseguições e os males que ali sofrerei; mas, não importa, nada temo, porque estou persuadido de que tenho de haver-me com um bom mestre que não me abandonará. O próprio Jesus Cristo é o meu fiador e a minha garantia.” E vendo chorar os seus discípulos, o apóstolo acrescentava: “Que fazeis, chorando e afligindo o meu coração? pois eu estou pronto, não só a ser preso, mas a morrer em Jerusalém pelo nome do Senhor Jesus[^18].” Não estamos certos, é verdade, de ser como São Paulo, os amigos do bom Deus; contudo, ainda que pecadores, se confessamos os nossos pecados com sincero pesar, e procuramos satisfazer tanto quanto pudemos pela oração e pela penitência; mas sobretudo, se a uma grande dor dos nossos pecados vem juntar-se um ardente amor ao bom Deus, podemos ter confiança: os nossos pecados foram afogados no sangue precioso de Jesus Cristo, como o exército de Faraó no Mar Vermelho. Meus irmãos, havia três cruzes no calvário, a de Jesus Cristo, que é a cruz da inocência, não podemos aspirar a essa, porque pecamos. Depois, a do bom ladrão, a cruz da penitência: essa deve ser a nossa. Imitemos o bom ladrão, que aproveitou os últimos instantes da sua vida para se arrepender, e, da sua cruz, subiu ao céu. Jesus Cristo lho anunciou: “Hoje mesmo estarás comigo no paraíso[^19]...” A última cruz é a do mau ladrão, devemos deixá-la a esses pecadores que querem morrer no seu pecado... Mas, quanto a nós, meus irmãos, podemos certamente, se bem o quisermos, estar entre os que fazem uma boa morte.
+
+@paragrafo 10
+Na morte, tudo nos deixa: bens, parentes e amigos; mas aqui, o que é um suplício para o pecador proporciona ao justo grande alegria. Dizei-me que desgosto, com efeito, poderia sentir um bom cristão na sua última hora? Poderia lamentar esses bens, que desprezou toda a vida? O seu corpo? olha-o como um cruel (inimigo), que o pôs mais de uma vez em perigo de perder a sua alma. Seriam os prazeres do mundo? Não, sem dúvida, pois passou a vida nos gemidos, na penitência e nas lágrimas. Não, meus irmãos, nada disso lamenta. A morte apenas o separa daquilo que sempre odiou e desprezou; isto é, o pecado, o mundo e os prazeres. Ao partir, leva consigo tudo o que mais amou: as suas virtudes e as suas boas obras; deixa toda sorte de misérias para ir tomar posse de inumeráveis riquezas; deixa o combate para ir gozar a paz; deixa um inimigo cruel, o demônio, para ir repousar no seio do melhor de todos os pais. Sim, as suas boas obras o conduzem em triunfo diante de Deus, que lhe aparece, não como um juiz, mas como um terno amigo, que, depois de se ter compadecido dos seus sofrimentos, não deseja outra coisa senão recompensá-lo.
+
+@paragrafo 11
+O profeta Isaías nos ensina que as nossas boas obras irão solicitar a bondade de Deus, abrir-nos-ão a porta do paraíso, e nos marcarão a nossa morada no céu. É perfeitamente verdade que as nossas boas obras nos acompanharão. Eis um belo exemplo do piedoso rei Ezequias. O Espírito Santo nos mostra esse rei adornado de todos os méritos do justo. Apega-se de todo o coração à prática das boas obras, a sua intenção é pura, o motivo de todas as suas ações é unicamente o de agradar a Deus. Observa fielmente, e com grande respeito, todas as cerimônias da lei. Mas que aconteceu? Ei-lo. Tudo lhe correu bem durante a vida. Mas à hora da sua morte toda a sua magnificência e as suas riquezas, que eram muito grandes, o deixaram; os seus súditos mais fiéis foram forçados a abandoná-lo; ao passo que as suas boas obras não o deixaram. Por elas, pede a Deus que lhe faça graça: “Eu vos conjuro, Senhor, lembrai-vos de que sempre andei diante de vós com um coração puro e reto; sempre busquei o que julguei ser-vos mais agradável[^20].” Tal é, meus irmãos, o feliz fim de uma pessoa que trabalhou toda a vida para fazer bem tudo o que fez, em vista de agradar a Deus só. “Felizes, diz São João, os que morrem no Senhor, pois as suas obras os seguem[^21]!” Sim, meus irmãos, levaremos tudo o que temos de mais precioso; os bens que devem passar, deixá-los-emos na terra, e o que deve durar eternamente nos seguirá. O solitário será acompanhado do seu silêncio, do seu retiro e de todas as suas orações; o religioso será acompanhado das suas macerações, dos seus jejuns e abstinências; o sacerdote de todos os seus trabalhos apostólicos: ali verá todas as almas que converteu e que serão a sua recompensa e a sua glória; o cristão fiel reencontrará todas as boas confissões e comunhões que tiver feito, todas as virtudes que tiver praticado durante a vida. Feliz morte, meus irmãos, a do justo! Escutai o profeta Isaías: “Dizei ao justo que é feliz, porque colherá o fruto das suas obras[^22].”
+
+@paragrafo 12
+Convireis, pois, que a morte do justo é bem preciosa aos olhos de todos os homens; que um sacerdote vá visitar um tal moribundo, só a sua presença o firmará na fé e na esperança; que lhe falem de Deus e das suas graças, logo o seu amor se inflamará como uma fornalha ardente; que lhe falem dos últimos sacramentos, o que gela um pecador de pavor e de temor, ele é inundado por uma torrente de delícias; pois o seu Deus vai vir ao seu coração para o conduzir consigo ao paraíso. São Gregório nos relata que a sua tia Santa Tarsila, estando para morrer, exclamou, transportada: “Ah! eis o meu Deus! eis o meu esposo!” e expirou num ímpeto de amor. Vede ainda São Nicolau de Tolentino[^23]. Durante os oito últimos dias da sua doença, quando recebera o corpo do Salvador, ouviam-se os anjos cantar no seu quarto; e quando esses cantos cessaram, morreu: os anjos o levaram ao céu com eles. Feliz morte a do justo!.. Santa Teresa, tendo aparecido toda brilhante de glória a uma religiosa da sua ordem, assegurou-lhe que Nosso Senhor estava presente na sua morte, e conduzira a sua alma ao céu. Feliz a alma que pode ser assistida na morte pelo próprio Jesus Cristo!... Como é doce e consolador morrer na amizade de Deus!... Não é isso uma primeira recompensa do bem que se pôde fazer durante a vida?
+
+@paragrafo 13
+II. – Sei, meus irmãos, que todos desejamos fazer uma boa morte; mas não basta desejá-lo, é preciso ainda trabalhar para merecer essa felicidade, essa grande felicidade. Quereis saber o que nos pode proporcionar esse bem? Ei-lo em poucas palavras. Entre os meios que devemos tomar para bem morrer, escolho três, que, com a graça de Deus, nos conduzirão infalivelmente a uma boa morte. É preciso preparar-nos para ela 1º por uma santa vida; 2º por uma verdadeira penitência se pecamos, e 3º por uma perfeita conformidade da nossa morte com a de Jesus Cristo.
+
+@paragrafo 14
+Morre-se ordinariamente como se viveu: é essa uma das grandes verdades que a Escritura e os santos Padres nos afirmam em muitos lugares. Se viveis como bons cristãos, estais certos de morrer como bons cristãos; mas se viveis mal, estais certos de fazer uma má morte. O profeta Isaías diz: “Ai do ímpio que só pensa em fazer o mal, porque será tratado como merece: (na morte) receberá o salário das obras das suas mãos[^24].” É verdade, contudo, que às vezes se pode, por uma espécie de milagre, começar mal e acabar bem; mas isso acontece tão raramente que, segundo São Jerônimo, a morte é ordinariamente o eco da vida; credes que então voltareis ao bom Deus? não, perecereis no mal.
+
+@paragrafo 15
+Mas se, tocados de arrependimento, começais a viver cristãmente, estareis no número desses penitentes que enternecem o coração de Deus e ganham a sua amizade. Embora menos ricos, não deixam de ir ao céu, e é deles precisamente que Deus se serve para manifestar a sua misericórdia. O Espírito Santo nos diz: “Se tendes um amigo, fazei-lhe o bem antes da vossa morte[^25].” Ora, meus irmãos, podemos ter um amigo melhor do que a nossa alma? Façamos por ela tudo o que pudermos; pois no momento em que quisermos fazer-lhe bem, não o poderemos mais!... A vida é curta. Se adiais converter-vos até a hora da vossa morte, sois uns cegos; pois não sabeis nem o momento, nem o lugar em que morrereis, talvez sem socorro. Quem sabe se não ireis comparecer esta noite mesma, cobertos de pecados, diante do tribunal de Jesus Cristo?... Não, meus irmãos, não é isso o que deveis fazer; deveis purificar-vos, e manter-vos sempre em estado de comparecer diante do vosso juiz. Eis um exemplo que vos fará ver que aquele que adia de dia em dia o seu retorno a Deus, morre como viveu. O cardeal Pedro Damião nos relata que um religioso passara a melhor parte da sua vida em chicanas e disputas com os seus irmãos. Estando no leito de morte, os seus irmãos conjuravam-no a confessar os seus pecados, a pedir perdão a Deus e a fazer penitência, com bom propósito de não recair mais, se lhe fosse devolvida a saúde. Não lhe tiraram uma só palavra. Mas um pouco mais tarde, tendo retomado a palavra, falou-lhes, e de quê? Ai, do que fora o assunto das suas conversas durante a vida: de processos e outros negócios. Os seus irmãos suplicavam-lhe que pensasse na sua alma; tudo foi inútil, tornou a dormir e morreu assim, sem dar o menor sinal de arrependimento. Sim, meus irmãos, tal vida, tal morte. Não espereis um milagre que Deus só raramente faz; viveis no pecado, morrereis no pecado.
+
+@paragrafo 16
+Um grande número de exemplos nos prova que, depois de uma má vida, não devemos esperar uma boa morte. Lemos na Sagrada Escritura[^26], que Abimelec, príncipe soberbo e orgulhoso, apoderou-se do reino que devia repartir com os seus irmãos, e os fez morrer para reinar só. Como atacava uma praça, tendo-se os sitiados refugiado numa torre, aproximou-se dela para lhe pôr fogo. Uma mulher que o viu do alto da muralha, atirou-lhe uma pedra e fendeu-lhe a cabeça. Esse infeliz, sentindo-se ferido, chamou o seu escudeiro e lhe disse: “Tira a tua espada e traspassa-me o corpo... Faze-me morrer depressa, a fim de me poupar a confusão de ter sido morto por uma mulher.” Que conduta estranha, meus irmãos? É o primeiro príncipe que foi assim ferido? Por que, pois, quer que o seu escudeiro o mate? Ai, é que não foi toda a sua vida senão um ambicioso!... Saul acabava de travar batalha contra os amalecitas, a sorte dos exércitos era muito incerta; sentia-se perdido; pois já estava ferido, e via o exército inimigo pronto a cair sobre ele. Apoiando-se na sua espada, e vendo vir atrás de si um soldado, disse-lhe: “Vem cá, meu amigo, quem és tu?” – “Sou um amalecita.” – “Pois bem, faze-me um favor: lança-te sobre mim e mata-me; porque estou acabrunhado de dor; não posso morrer, acaba comigo[^27].” E por que, meus irmãos, esse miserável quer morrer pela mão de um amalecita? Era, pois, o único príncipe que perdeu uma batalha? Não vos espanteis com isso, respondem-nos os santos Padres, é um príncipe que, durante a vida, se entregou aos vícios, que se deixou dominar pela inveja, pela avareza e por toda sorte de paixões. Por que morre de maneira tão desonrosa? É que viveu mal. Todo o mundo sabe que Absalão fora toda a sua vida desobediente e rebelde ao seu bom pai. A hora da sua morte que Deus marcara desde toda a eternidade, tendo chegado enfim, quando passava debaixo de uma árvore, ali ficou suspenso pelos cabelos. Joab, vendo-o, atirou-lhe três flechadas[^28]. Donde vem, meus irmãos, o fim infeliz desse príncipe? senão de que toda a sua vida não fora senão um mau filho. Morre dessa sorte, porque vivera mal.
+
+@paragrafo 17
+Vedes, pois, claramente, meus irmãos, que, se queremos fazer uma boa morte, é preciso levar uma vida cristã e fazer penitência pelos nossos pecados; é preciso excitar em nós, com a graça de Deus, uma humildade profunda num coração cheio de pesar por ter ofendido um mestre tão bom. Mas um terceiro meio para nos prepararmos para bem morrer, é regular a nossa morte pela de Jesus Cristo. Quando se leva o bom Deus a um doente, leva-se também a cruz; não é apenas para afugentar o demônio, mas muito mais, para que esse Salvador crucificado sirva de modelo ao moribundo, e a fim de que, pondo os olhos na imagem de um Deus crucificado pela sua salvação, ele se prepare para a morte como Jesus Cristo se preparou. A primeira coisa que fez Jesus Cristo antes de morrer foi separar-se dos seus apóstolos; um doente deve fazer o mesmo, afastar-se do mundo, e desprender-se tanto quanto pode das pessoas que lhe são mais caras, para não se ocupar mais senão de Deus só e da sua salvação. Jesus Cristo, sabendo que a sua morte estava próxima, prostrou-se com a face contra a terra no jardim das Oliveiras, rezando com instância[^29]. Eis bem o que deve fazer um doente à aproximação da morte; deve rezar com fervor, e, na sua agonia, unir-se à agonia de Jesus Cristo. O doente que quer tornar meritório o seu mal deve aceitar a morte com alegria, ou, ao menos, com grande submissão à vontade do seu Pai celeste, pensando que é absolutamente preciso morrer para ir ver Deus, e que nisso está toda a nossa felicidade. Santo Agostinho nos diz que aquele que não quer morrer traz a marca de um réprobo. Oh! meus irmãos, como é feliz, neste último momento, um cristão que viveu bem! Deixa toda sorte de misérias para entrar na posse de toda sorte de bens!... Feliz separação! Ela nos une ao nosso soberano bem, que é o próprio Deus!... É o que vos desejo.
+
+@nota 1 1893
+Satutum est hominibus SEMEL mori. Hb 9,27.
+
+@nota 2 1883
+Mas, em vez de trabalhar para tornar feliz a nossa morte, fazemos tudo o contrário; dizei-me, é esse orgulho que vos vai proporcionar uma boa morte? é esse... Pormenor de todos os outros pecados... Morte da Santa Virgem. (Nota do Venerável.)
+
+@nota 3 1893
+Si ceciderit lignum ad austrum, aut ad aquilonem, in quocumque loco ceciderit, ibi erit. Eclo 11,3.
+
+@nota 4 1893
+Jó 14,1-2.
+
+@nota 5 1883
+Três coisas consolarão um bom cristão na hora da morte, o passado, o presente e o futuro... (Nota do Venerável.)
+
+@nota 6 1893
+Hb 12,14.
+
+@nota 7 1893
+Rm 12,24.
+
+@nota 8 1893
+Sl 141,8; 54,7.
+
+@nota 9 1893
+Ct 5,8.
+
+@nota 10 1893
+Is 51,17.22; 52,1-2.
+
+@nota 11 1893
+RIBADENEIRA, au 14 avril.
+
+@nota 12 1893
+Ibid. au 23 janvier, São Clemente, bispo de Ancira e mártir.
+
+@nota 13 1883
+Sl 30,10.
+
+@nota 14 1893
+RIBADENEIRA au 1er février.
+
+@nota 15 1893
+RIBADENEIRA au 30 novembre
+
+@nota 16 1893
+Ibid. au 26 janvier
+
+@nota 17 1893
+Non est oblectamentum super cordis gaudium. Eclo 30,16.
+
+@nota 18 1893
+At 20.
+
+@nota 19 1893
+Lc 23,43.
+
+@nota 20 1893
+Is 38,3.
+
+@nota 21 1893
+Beati, qui in Domino moriuntur... Opera enim illorum sequuntur illos. Ap 14,13.
+
+@nota 22 1893
+Dicite jusio quoniam bene, quoniam fructum adinventionum suarum comedet. Is 3,10.
+
+@nota 23 1893
+RIBADENEIRA, au 10 septembre
+
+@nota 24 1893
+Væ impio in malum: retributio enim manuum ejus fiet ei. Is 3,11.
+
+@nota 25 1893
+Eclo 14,13.
+
+@nota 26 1893
+Jz 9.
+
+@nota 27 1893
+1Rs 31.
+
+@nota 28 1893
+2Rs 18.
+
+@nota 29 1893
+Mt 26,39.

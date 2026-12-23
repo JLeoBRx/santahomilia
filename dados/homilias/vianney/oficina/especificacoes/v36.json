@@ -1,0 +1,459 @@
+{
+ "mudancas": [
+  {
+   "bloco": "paragrafo 1",
+   "antes": "como se todos devêsseis aproveitá-la",
+   "depois": "como se todos vós devêsseis tirar proveito disso",
+   "motivo": "Segunda leitura: «todos» sozinho com «devêsseis» e «aproveitá-la» (a instrução) deixava o sujeito ambíguo; o francês «tous en profiter» é «todos vós tirardes proveito disso»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "“Suplico-vos, disse-lhe ela, que me recebais na vossa cela, a fim de que eu seja preservada desse perigo.”",
+   "depois": "“Suplico-te, disse-lhe ela, que me recebas na tua cela, a fim de que eu seja preservada desse perigo.”",
+   "motivo": "Revisão 1 (R-v36-01): o demônio em figura de mulher fala a UM solitário: uma pessoa dentro do relato, «tu» (seção 6.2, R-L3-01); a fala termina aí."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "“Mulher de Jeroboão, por que fingis ser outra que não sois? Vinde, hipócrita, vou anunciar-vos uma má notícia da parte do Senhor. Sim, uma má notícia, escutai-a: o Senhor me mandou dizer-vos que vai fazer",
+   "depois": "“Mulher de Jeroboão, por que finges ser outra que não és? Vem, hipócrita, vou anunciar-te uma má notícia da parte do Senhor. Sim, uma má notícia, escuta-a: o Senhor me mandou dizer-te que vai fazer",
+   "motivo": "Revisão 1 (R-v36-01): o profeta Aías fala a UMA mulher: «tu» (seção 6.2, R-L3-01); 1Rs 14,6-12 é em «tu»."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "Ide, mulher de Jeroboão, ide anunciar isso ao vosso marido. E no mesmo momento em que puserdes o pé na cidade, o vosso filho morrerá.”",
+   "depois": "Vai, mulher de Jeroboão, vai anunciar isso ao teu marido. E no mesmo momento em que puseres o pé na cidade, o teu filho morrerá.”",
+   "motivo": "Revisão 1 (R-v36-01): continuação da fala de Aías à mulher de Jeroboão, até o fim: «tu»."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "todas as boas obras que fizestes, todas as penas que suportastes, a paciência que tivestes; sim, sei que não podeis suportar os maus e que suportastes todas essas coisas pela glória do meu nome; sim, sei tudo isso, contudo, tenho uma censura a fazer-vos: é que, em vez de perseverar em todas as vossas boas obras, em todas as vossas virtudes, relaxastes-vos, deixastes o vosso primeiro fervor, já não sois o que éreis outrora. Lembrai-vos de onde caístes, retomai o vosso primeiro fervor por uma pronta penitência, senão vou rejeitar-vos e punir-vos[^9].”",
+   "depois": "todas as boas obras que fizeste, todas as penas que suportaste, a paciência que tiveste; sim, sei que não podes suportar os maus e que suportaste todas essas coisas pela glória do meu nome; sim, sei tudo isso, contudo, tenho uma censura a fazer-te: é que, em vez de perseverar em todas as tuas boas obras, em todas as tuas virtudes, relaxaste-te, deixaste o teu primeiro fervor, já não és o que eras outrora. Lembra-te de onde caíste, retoma o teu primeiro fervor por uma pronta penitência, senão vou rejeitar-te e punir-te[^9].”",
+   "motivo": "Revisão 1 (R-v36-01): Deus ao bispo de Éfeso (Ap 2,2-5): uma só pessoa dentro do relato, «tu» (seção 6.2, R-L3-01); Ap 2,2-5 é em «tu». A ênclise «relaxaste-te» fica, depois do adjunto longo anteposto (6.4, Ficam)."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "Eh! quê, vens adorar",
+   "depois": "Como, vens adorar",
+   "motivo": "Revisão 1 (R-v36-02): «Eh quoi !» → «Como,» (seção 6.3)."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "na taverna com libertinos",
+   "depois": "na taberna com libertinos",
+   "motivo": "Revisão 1 (R-v36-02): «cabaret» → «taberna» (seção 6.3)."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "às tavernas, e que recaístes",
+   "depois": "às tabernas, e que recaístes",
+   "motivo": "Revisão 1 (R-v36-02): «cabarets» → «tabernas» (seção 6.3)."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "Peço-vos bem, por graça, que me assistais",
+   "depois": "Peço-vos bem, por piedade, que me assistais",
+   "motivo": "Revisão 1 (R-v36-02): «en grâce» → «por piedade» (seção 6.3); o solitário fala aos dois santos: «vós»."
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "agem unicamente com a vista de agradar a Deus",
+   "depois": "agem unicamente com a intenção de agradar a Deus",
+   "motivo": "Revisão 1 (R-v36-02): «dans la (seule) vue de» → «com a intenção de» (seção 6.3; v22)."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "só deu com a vista de agradar só a Deus",
+   "depois": "só deu com a intenção de agradar só a Deus",
+   "motivo": "Revisão 1 (R-v36-02): «dans la vue de» → «com a intenção de» (seção 6.3; v22)."
+  },
+  {
+   "bloco": "paragrafo 1",
+   "antes": "Jesus Cristo podia, meus irmãos, dar-nos",
+   "depois": "Jesus Cristo não podia, meus irmãos, dar-nos",
+   "motivo": "Revisão 1 (R-v36-03): «pouvait-il… ?» com ponto de 1883: a pergunta retórica pede o sentido «não podia dar provas mais claras do que essa»; sem «?»."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "Não é verdade que sentirias menos desgosto se te vissem",
+   "depois": "Certamente sentirias menos desgosto se te vissem",
+   "motivo": "Revisão 1 (R-v36-03): pergunta negativa fechada com ponto: sentido afirmativo, sem «?»; os «?» das outras perguntas do parágrafo ficam."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "Nosso Salvador não nos disse que nunca",
+   "depois": "Nosso Salvador bem nos disse que nunca",
+   "motivo": "Revisão 1 (R-v36-03): pergunta negativa fechada com ponto: sentido afirmativo, sem «?»."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Não é verdade que prometestes não voltar mais com essas pessoas que vos levaram ao mal, e que, na primeira ocasião, as recebestes.",
+   "depois": "Prometestes não voltar mais com essas pessoas que vos levaram ao mal, e, na primeira ocasião, as recebestes.",
+   "motivo": "Revisão 1 (R-v36-03): pergunta negativa fechada com ponto: afirmativa; o «e que» seguinte perde o «que»."
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "Não vês que fazes as funções de Pilatos",
+   "depois": "Vês bem que fazes as funções de Pilatos",
+   "motivo": "Revisão 1 (R-v36-03): varredura de R-L3-03: pergunta negativa fechada com ponto de 1883: sentido afirmativo, sem «?»."
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "quando se ouve ele mesmo jurar e blasfemar por alguma coisa",
+   "depois": "quando o ouvimos jurar e blasfemar ele mesmo por alguma coisa",
+   "motivo": "Revisão 1 (R-v36-04): «on l’entend… lui-même»: o «ele mesmo» é do patrão que jura, não do «se»."
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "muito mais defeitos do que aquele que repreende",
+   "depois": "muito mais defeitos do que àquele que repreende",
+   "motivo": "Revisão 1 (R-v36-04): «qu’à celui»: «do que àquele», com a crase, senão o sentido muda."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "onde o bate com tanta força",
+   "depois": "onde o espanca com tanta força",
+   "motivo": "Revisão 1 (R-v36-05): «battre» com «tant de force» → «espancar»."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "do seu supérfluo e da sua abundância",
+   "depois": "da sua abundância e do seu supérfluo",
+   "motivo": "Revisão 1 (R-v36-05): a ordem do francês."
+  },
+  {
+   "bloco": "paragrafo 1",
+   "antes": "Ai! quase",
+   "depois": "Ai, quase",
+   "motivo": "Revisão 1 (R-v36-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "Ai! quantos",
+   "depois": "Ai, quantos",
+   "motivo": "Revisão 1 (R-v36-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "ai! pouco",
+   "depois": "ai, pouco",
+   "motivo": "Revisão 1 (R-v36-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "Pois bem! meus",
+   "depois": "Pois bem, meus",
+   "motivo": "Revisão 1 (R-v36-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "Ai! é",
+   "depois": "Ai, é",
+   "motivo": "Revisão 1 (R-v36-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "Ai! quantas",
+   "depois": "Ai, quantas",
+   "motivo": "Revisão 1 (R-v36-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "Ai! como",
+   "depois": "Ai, como",
+   "motivo": "Revisão 1 (R-v36-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "Ai! é",
+   "depois": "Ai, é",
+   "motivo": "Revisão 1 (R-v36-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "Ai! é",
+   "depois": "Ai, é",
+   "motivo": "Revisão 1 (R-v36-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "Ai! meus",
+   "depois": "Ai, meus",
+   "motivo": "Revisão 1 (R-v36-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "Ai! quantas",
+   "depois": "Ai, quantas",
+   "motivo": "Revisão 1 (R-v36-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "Ai! meus",
+   "depois": "Ai, meus",
+   "motivo": "Revisão 1 (R-v36-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "Ai! uma",
+   "depois": "Ai, uma",
+   "motivo": "Revisão 1 (R-v36-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Ai! meus",
+   "depois": "Ai, meus",
+   "motivo": "Revisão 1 (R-v36-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "ai! que",
+   "depois": "ai, que",
+   "motivo": "Revisão 1 (R-v36-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Ai! meus",
+   "depois": "Ai, meus",
+   "motivo": "Revisão 1 (R-v36-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Ai! se",
+   "depois": "Ai, se",
+   "motivo": "Revisão 1 (R-v36-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "Ai! quantos",
+   "depois": "Ai, quantos",
+   "motivo": "Revisão 1 (R-v36-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "Pois bem! meus",
+   "depois": "Pois bem, meus",
+   "motivo": "Revisão 1 (R-v36-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "Ai! meus",
+   "depois": "Ai, meus",
+   "motivo": "Revisão 1 (R-v36-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "Ai! meus",
+   "depois": "Ai, meus",
+   "motivo": "Revisão 1 (R-v36-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 23",
+   "antes": "Ai! senhor,",
+   "depois": "Ai, senhor,",
+   "motivo": "Revisão 1 (R-v36-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 25",
+   "antes": "Ai! meus",
+   "depois": "Ai, meus",
+   "motivo": "Revisão 1 (R-v36-02): Fórmula fixa da seção 6.3."
+  },
+  {
+   "bloco": "paragrafo 25",
+   "antes": "Ai! meus",
+   "depois": "Ai, meus",
+   "motivo": "Revisão 1 (R-v36-02): Fórmula fixa da seção 6.3."
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "paragrafo 7",
+   "frances": "les danses, les mariages et quelquefois les veillées",
+   "traducao": "às danças, aos casamentos e algumas vezes aos serões",
+   "nota": "«veillées» → «serões»; sem precedente conferido"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "ses moissonneurs ou ses batteurs",
+   "traducao": "os seus ceifeiros ou os seus debulhadores",
+   "nota": "«batteurs» (os que debulham o grão) → «debulhadores»; sem precedente"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "L’on ne peut que louer un maître",
+   "traducao": "Só se pode louvar um patrão",
+   "nota": "«maître» (de criados) → «patrão»; sem precedente conferido"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "saint Palémon et saint Pacôme",
+   "traducao": "São Palêmon e São Pacômio",
+   "nota": "«Palémon» → «Palêmon», «Pacôme» → «Pacômio»; sem precedente conferido"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "à la ville de Panople, où il y avait un fourneau",
+   "traducao": "até a cidade de Panople, onde havia uma fornalha",
+   "nota": "nome da cidade como no francês; sem precedente"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "saint Sérapion",
+   "traducao": "São Serapião",
+   "nota": "«Sérapion» → «Serapião»; sem precedente"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "le roi Jéroboam envoya sa femme vers le prophète Ahias",
+   "traducao": "o rei Jeroboão enviou a sua mulher ao profeta Aías",
+   "nota": "«Jéroboam» → «Jeroboão»; «Ahias» → «Aías»; sem precedente conferido"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "n’y a mis que deux oboles",
+   "traducao": "não pôs nele senão dois óbolos",
+   "nota": "«oboles» → «óbolos» (moeda); alternativa «moedinhas»; sem precedente"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "nous sommes jaloux de cette forme d’orgueil",
+   "traducao": "somos ciosos dessa forma de orgulho",
+   "nota": "«jaloux de» → «cioso de» (zeloso, apegado a): sentido de «apegados»; alternativa «ciumentos»; pergunta G"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "frances": "une belle tabatière en or",
+   "traducao": "uma bela tabaqueira de ouro",
+   "nota": "«tabatière» → «tabaqueira»; sem precedente"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "frances": "Ce jeune (homme) ne pouvait pas se défendre, vu qu’on l’avait trouvée dans sa poche",
+   "traducao": "Esse jovem (homem) não podia defender-se, visto que a tinham achado no seu bolso",
+   "nota": "o parêntese cobre só «homme» → «homem» (o «jeune» é a palavra impressa sem parêntese); pergunta G"
+  },
+  {
+   "bloco": "paragrafo 23",
+   "frances": "mon bon homme Job",
+   "traducao": "o meu bom homem Jó",
+   "nota": "«mon bon homme» (bom servo) mantido literal; alternativa «o meu bom servo»; pergunta G"
+  },
+  {
+   "bloco": "paragrafo 24",
+   "frances": "saint Eustache",
+   "traducao": "Santo Eustáquio",
+   "nota": "«Eustache» → «Eustáquio»; sem precedente"
+  },
+  {
+   "bloco": "epigrafe",
+   "frances": "Vous les connaîtrez à leurs fruits.",
+   "traducao": "Conhecê-los-eis pelos seus frutos.",
+   "nota": "«vous les connaîtrez» futuro com pronome: mesóclise obrigatória («Conhecê-los-eis»)"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Jésus-Christ pouvait-il, M.F., nous donner des preuves plus claires",
+   "traducao": "Jesus Cristo não podia, meus irmãos, dar-nos provas mais claras",
+   "nota": "o francês é pergunta («pouvait-il») fechada com ponto; mantido o ponto e a ordem direta, como a edição dá"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "qu’en nous disant que nous les connaîtrons",
+   "traducao": "do que nos dizendo que os conheceremos",
+   "nota": "«qu’en nous disant» → «do que nos dizendo»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "“ Un bon arbre, nous dit-il, ne peut porter de mauvais fruits, comme un mauvais arbre n’en peut porter de bons. ”",
+   "traducao": "“Uma boa árvore, nos diz ele, não pode dar maus frutos, como uma má árvore não pode dá-los bons.”",
+   "nota": "«n’en peut porter» → «não pode dá-los»; a ênclise vem do infinitivo, sem atrator proclítico"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "ne tardera pas de laisser paraître de temps (en temps)",
+   "traducao": "não tardará a deixar aparecer de tempos (em tempos)",
+   "nota": "o parêntese cobre «en» → «em»; «tarder de» → «tardar a»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "rien de si commun que ces vertus en apparence ; c’est-à-dire, cette hypocrisie",
+   "traducao": "nada tão comum como essas virtudes na aparência; isto é, essa hipocrisia",
+   "nota": "«c’est-à-dire» → «isto é»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Faudra-t-il, M.F., les laisser dans un état si malheureux",
+   "traducao": "Será preciso, meus irmãos, deixá-los num estado tão infeliz",
+   "nota": "«faudra-t-il» aqui não é proibição (é pergunta): «será preciso»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "comme si vous deviez tous en profiter",
+   "traducao": "como se todos vós devêsseis tirar proveito disso",
+   "nota": "«en profiter» → «tirar proveito disso»; ver C (segunda leitura)"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "qui, peut-être, se damnent en faisant le bien",
+   "traducao": "que, talvez, se condenam fazendo o bem",
+   "nota": "«se damner» → «condenar-se» (proclítico depois da vírgula e de «que»)"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "par rapport à Dieu",
+   "traducao": "em relação a Deus",
+   "nota": "«par rapport à» → «em relação a»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "I. Si vous me demandez, M.F., pourquoi est-ce qu’il y a si peu de chrétiens qui agissent uniquement dans la vue de plaire à Dieu ?",
+   "traducao": "I. Se me perguntardes, meus irmãos, por que há tão poucos cristãos que agem unicamente com a intenção de agradar a Deus?",
+   "nota": "a numeração romana «I.» fica; «si vous me demandez» → «se me perguntardes» (futuro do subjuntivo)"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "En voici la raison toute pure.",
+   "traducao": "Eis a razão pura e simples.",
+   "nota": "«toute pure» → «pura e simples»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "sont ensevelis dans l’ignorance la plus épouvantable, qu’ils font humainement",
+   "traducao": "estão sepultados na ignorância mais espantosa, que fazem humanamente",
+   "nota": "o segundo «que» (consecutivo/anacoluto) fica como o francês"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "si vous compariez leurs intentions avec celles des païens",
+   "traducao": "se comparásseis as suas intenções com as dos pagãos",
+   "nota": "imperfeito do subjuntivo «comparásseis»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "tandis que “ leur intérieur est rempli d’ordures et de duplicité[^1]. ”",
+   "traducao": "ao passo que “o seu interior está cheio de imundície e de duplicidade[^1].”",
+   "nota": "«ordures» → «imundície»; a chamada da nota fica na mesma posição"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "une religion de caprice ou d’humeur : c’est-à-dire, de penchants",
+   "traducao": "uma religião de capricho ou de humor: isto é, de inclinações",
+   "nota": "«penchant» → «inclinação» em todo o sermão"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "il lui faut encore savoir pour qui il les fait",
+   "traducao": "lhe é preciso ainda saber para quem as faz",
+   "nota": "«il lui faut» → «lhe é preciso»"
+  }
+ ],
+ "exames": {
+  "nota 4 1893: francês": "«des» na nota 4 vem do título «Vie des Pères du désert», que fica em francês porque título de obra não se traduz (seção 6.8); precedente: «Vie des Pères du désert. T. V p. 208.» no portugues/. Nenhuma outra palavra francesa na nota.",
+  "paragrafo 12: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 27 e o português 24. A diferença de 3 vem de: «Hélas !» (2), «Eh bien !» (1) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0), que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 13: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 27 e o português 22. A diferença de 5 vem de: «Hélas !» (4), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1), que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 17: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 10 e o português 8. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0), que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 19: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 26 e o português 21. A diferença de 5 vem de: «Hélas !» (5), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0), que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 21: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 11 e o português 7. A diferença de 4 vem de: «Hélas !» (2), «Eh bien !» (1) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1), que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 25: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 4 e o português 2. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0), que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+ }
+}

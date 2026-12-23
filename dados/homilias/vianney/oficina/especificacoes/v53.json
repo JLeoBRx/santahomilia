@@ -1,0 +1,283 @@
+{
+ "mudancas": [
+  {
+   "bloco": "paragrafo 1",
+   "antes": "bastasse dizer que se o ama",
+   "depois": "bastasse dizer que o amamos",
+   "motivo": "R-v53-01 (revisor): o «se» indeterminado com pronome oblíquo não se usa (R-v41-09); «on» genérico na primeira do plural, como o resto da frase"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "ao objeto que só é capaz de preencher",
+   "depois": "ao único objeto que é capaz de preencher",
+   "motivo": "R-v53-02 (revisor): «l’objet qui seul est capable»: «que só é capaz» lia-se «que apenas é capaz»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "ai, que injúrias, que tormentos não suportou!",
+   "depois": "ai, que injúrias, que tormentos não suportou?",
+   "motivo": "R-v53-03 (revisor): G-05: 1883 fecha com interrogação e o português a admite; segue-se a pontuação de 1883 (regra geral da pontuação)"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "Cortaram-se nas suas palavras",
+   "depois": "Contradisseram-se nas suas palavras",
+   "motivo": "R-v53-04 (revisor): «se couper» = contradizer-se; «cortar-se» não tem esse sentido em português"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "pois (escolhe) a morte",
+   "depois": "pois (escolheu) a morte",
+   "motivo": "R-v53-05 (revisor): «(choisit)» é passado simples, ao lado de «n’en pouvait pas donner»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "de tudo sacrificar antes que ofender o bom Deus",
+   "depois": "de tudo sacrificar em vez de ofender o bom Deus",
+   "motivo": "R-v53-06 (revisor): «plutôt que de» + infinitivo → «em vez de» (fórmula fixa)"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "um cervo de uma grossura enorme",
+   "depois": "um cervo de um tamanho enorme",
+   "motivo": "R-v53-07 (revisor): «d’une grosseur énorme»: o tamanho do animal, não a espessura"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "quando se os instruía sobre Deus",
+   "depois": "quando os instruíam sobre Deus",
+   "motivo": "R-v53-08 (revisor): como R-v53-01 (R-v41-09)"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "pensar naqueles que se ama",
+   "depois": "pensar naqueles que amamos",
+   "motivo": "R-v53-09 (revisor): «ceux qu’on aime»: com antecedente no plural, «que se ama» não concorda; primeira do plural"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "Ó meu Deus, como não se vos ama!",
+   "depois": "Ó meu Deus, como é que não vos amam!",
+   "motivo": "R-v53-10 (revisor): como R-v53-01: «se» indeterminado com pronome oblíquo"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "façamos deles parte aos pobres",
+   "depois": "repartamo-los com os pobres",
+   "motivo": "R-v53-11 (revisor): «faisons-en part aux pauvres»: decalque; em português, «repartir com»"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "não diríamos ao divino Salvador:",
+   "depois": "diríamos bem ao divino Salvador:",
+   "motivo": "R-v53-12 (revisor): R-L3-03: a pergunta negativa que 1883 não fecha com interrogação afirma; «bem» + afirmativa"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "cujo estabelecimento tanto lhe custou!",
+   "depois": "cujo estabelecimento tanto lhe custou?",
+   "motivo": "R-v53-13 (revisor): como R-v53-03: 1883 fecha com interrogação"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "Uma vez que foi dele",
+   "depois": "Depois que foi dele",
+   "motivo": "R-v53-14 (revisor): «Une fois qu’elle fut à lui» é temporal; «uma vez que» lia-se causal"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "prende-se ao céu, à terra",
+   "depois": "queixa-se ao céu, à terra",
+   "motivo": "R-v53-15 (revisor): «elle s’en prend au ciel, à la terre»: «s’en prendre à» = voltar-se contra, queixar-se a; «prender-se» é decalque"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "Esse santo patriarca, cujos desejos o amor de Deus tinha preenchido todos,",
+   "depois": "Esse santo patriarca, de quem o amor de Deus tinha preenchido todos os desejos,",
+   "motivo": "R-v53-16 (revisor): ordem das palavras: «todos» solto no fim da relativa"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "Um dia que foi preso",
+   "depois": "Um dia em que foi preso",
+   "motivo": "R-v53-17 (revisor): regência da relativa de tempo"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "“Que teríeis feito, disse-lhe um dos seus amigos, se tivessem querido fazer-vos morrer?”",
+   "depois": "“Que terias feito, disse-lhe um dos seus amigos, se tivessem querido fazer-te morrer?”",
+   "motivo": "R-v53-18 (revisor): G-04 e 6.2: um amigo a uma só pessoa dentro de um relato fala em «tu», como o amigo de Eleazar no §10 (R-L3-01)"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "Que belo linguajar",
+   "depois": "Que bela linguagem",
+   "motivo": "R-v53-19 (revisor): «langage»: «linguajar» é familiar"
+  },
+  {
+   "bloco": "paragrafo 23",
+   "antes": "não saberia satisfazer",
+   "depois": "não poderia satisfazer",
+   "motivo": "R-v53-20 (revisor): «ne saurait» = não poderia; «não saberia» é decalque e não tem precedente nas traduções fechadas"
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "epigrafe",
+   "frances": "Vous aimerez le Seigneur votre Dieu.",
+   "traducao": "Amareis o Senhor vosso Deus.",
+   "nota": "«vós»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Vous aimerez le Seigneur votre Dieu, lui répondit le jeune homme, de tout votre cœur, de toute votre âme et de toutes vos forces, et le prochain comme vous-même.",
+   "traducao": "Amarás o Senhor teu Deus, respondeu-lhe o jovem, de todo o teu coração, de toda a tua alma e com todas as tuas forças, e o próximo como a ti mesmo.",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Eh bien ! lui repartit Jésus-Christ, vendez votre bien, donnez-le aux pauvres, et vous aurez un trésor dans le ciel.",
+   "traducao": "Pois bem, replicou-lhe Jesus Cristo, vende o teu bem, dá-o aos pobres, e terás um tesouro no céu.",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "le chagrina grandement",
+   "traducao": "o afligiu grandemente",
+   "nota": "«chagriner»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "Il a été garrotté, souffleté, accusé, condamné",
+   "traducao": "Foi amarrado, esbofeteado, acusado, condenado",
+   "nota": "«garrotté», «souffleté»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "hélas ! que d’injures, que de tourments n’a-t-il pas endurés ?",
+   "traducao": "ai, que injúrias, que tormentos não suportou?",
+   "nota": "pergunta em exclamação [«traducao» acertada por R-v53-03]"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Il ne tient qu’à vous, lui dit un de ses amis, de sauver votre vie, comme nous l’avons fait nous-mêmes.",
+   "traducao": "Só depende de ti, disse-lhe um dos seus amigos, salvar a tua vida, como nós mesmos o fizemos.",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Un saint vieillard nommé Eléazar",
+   "traducao": "Um santo ancião chamado Eleazar",
+   "nota": "sem precedente"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Eh bien ! M.F., voilà ce que nous appelons aimer véritablement",
+   "traducao": "Pois bem, meus irmãos, eis o que chamamos amar verdadeiramente",
+   "nota": "«Pois bem,»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "il ne faut point nous chagriner",
+   "traducao": "não devemos ficar pesarosos",
+   "nota": "«chagriner»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "par des jurements, par des rapports, des médisances",
+   "traducao": "com juramentos, com mexericos, maledicências",
+   "nota": "«rapports»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "si je fous disais que je suis votre ami",
+   "traducao": "se eu vos dissesse que sou vosso amigo",
+   "nota": "«fous»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "Vous dites que vous aimez le bon Dieu, ou du moins que vous désirez l’aimer, vous êtes un menteur.",
+   "traducao": "Dizes que amas o bom Deus, ou ao menos que desejas amá-lo, és um mentiroso.",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "vous livrez-vous à ces murmures",
+   "traducao": "entregas-te a esses murmúrios",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "L’on raconté dans l’histoire des Japonais",
+   "traducao": "Conta-se na história dos japoneses",
+   "nota": "«raconté»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "oh !qu’il est aimable, le Dieu des chrétiens !",
+   "traducao": "oh! como é amável, o Deus dos cristãos!",
+   "nota": "sem espaço"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "Je dis 1° , que nous devons souvent penser à Jésus-Christ.",
+   "traducao": "Digo 1º que devemos pensar muitas vezes em Jesus Cristo.",
+   "nota": "«1° ,»"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "frances": "elle n’a désiré et n’à voulu que lui",
+   "traducao": "só desejou e só quis a ele",
+   "nota": "«n’à»"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "frances": "Qu’auriez-vous fait, lui dit un de ses amis, s’ils avaient voulu vous faire mourir ?",
+   "traducao": "Que terias feito, disse-lhe um dos seus amigos, se tivessem querido fazer-te morrer?",
+   "nota": "«vós» [«traducao» acertada por R-v53-18]"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "IL n’avait qu’une seule crainte",
+   "traducao": "Não tinha senão um só temor",
+   "nota": "«IL»"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "saint Ignace, martyr, évêque d’Antioche, qui fut condamné, par l’empereur Trajan",
+   "traducao": "Santo Inácio, mártir, bispo de Antioquia, que foi condenado, pelo imperador Trajano",
+   "nota": "«Trajano»"
+  },
+  {
+   "bloco": "nota 10 1893",
+   "frances": "Ribadeneira au 20 septembre. L’histoire de Sainte Eustache est plusieurs fois citée par le Saint.",
+   "traducao": "Ribadeneira au 20 septembre. A história de Santo Eustáquio é muitas vezes citada pelo Santo.",
+   "nota": "nota mista"
+  },
+  {
+   "bloco": "nota 14 1893",
+   "frances": "Ribadeneira, au 4 août.",
+   "traducao": "Ribadeneira, au 4 août.",
+   "nota": "só nome e data"
+  },
+  {
+   "bloco": "nota 15 1893",
+   "frances": "Ribadeneira au 1er février.",
+   "traducao": "Ribadeneira au 1er février.",
+   "nota": "só nome e data"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "Les ayant fait séparer l’un de l’autre (il les interrogea).",
+   "traducao": "Tendo-os feito separar um do outro (interrogou-os).",
+   "nota": "parêntese"
+  }
+ ],
+ "exames": {
+  "paragrafo 3: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 22 e o português 20. A diferença de 2 vem de: «Hélas !» (1), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 8: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 12 e o português 10. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 13: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 11 e o português 9. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 14: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 19 e o português 16. A diferença de 3 vem de: «Hélas !» (2), «Eh bien !» (1) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 17: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 9 e o português 6. A diferença de 3 vem de: «Hélas !» (3), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+ }
+}

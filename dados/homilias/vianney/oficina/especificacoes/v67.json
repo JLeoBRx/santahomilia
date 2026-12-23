@@ -1,0 +1,255 @@
+{
+ "mudancas": [
+  {
+   "bloco": "paragrafo 2",
+   "antes": "não será sempre nada ou quase nada",
+   "depois": "será sempre nada ou quase nada",
+   "motivo": "R-v67-01 (revisor): «ne sera toujours rien»: o «não» invertia o sentido"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "Maria só tem a felicidade de ser a filha do Pai Eterno",
+   "depois": "Só Maria tem a felicidade de ser a filha do Pai Eterno",
+   "motivo": "R-v67-02 (revisor): «Marie seule»: «só» antes do nome"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "antes": "ela faz o mais belo ornamento da corte celeste",
+   "depois": "ela é o mais belo ornamento da corte celeste",
+   "motivo": "R-v67-03 (revisor): «elle fait le plus bel ornement»: decalque"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "É Maria que revelou aos apóstolos",
+   "depois": "Foi Maria que revelou aos apóstolos",
+   "motivo": "R-v67-04 (revisor): concordância do tempo com «revelou»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "É ainda Maria que levantou o estandarte da virgindade, que lhe fez conhecer todo o brilho",
+   "depois": "Foi ainda Maria que levantou o estandarte da virgindade, que deu a conhecer todo o seu brilho",
+   "motivo": "R-v67-05 (revisor): como R-v67-04; «qui en a fait connaître»: «lhe fez conhecer» lê-se «fez Maria conhecer»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "mas todo outro do que no dia em que o vira",
+   "depois": "mas bem diferente do que no dia em que o vira",
+   "motivo": "R-v67-06 (revisor): «tout autre que»: decalque"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "tão bela, tão perfeita, tão completa e tão rica de virtudes",
+   "depois": "tão bela, tão completa, tão perfeita e tão rica de virtudes",
+   "motivo": "R-v67-07 (revisor): a ordem do francês («si belle, si accomplie, si parfaite»)"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "de nunca desprezar nem ela, nem o culto que se lhe presta",
+   "depois": "de nunca desprezar nem a ela, nem o culto que lhe prestam",
+   "motivo": "R-v67-08 (revisor): objeto pessoal com «a»; «se» indeterminado com pronome oblíquo"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "de ter zombado e desprezado a Santa Virgem, nas honras que se lhe prestavam",
+   "depois": "de ter zombado da Santa Virgem e de a ter desprezado, nas honras que lhe prestavam",
+   "motivo": "R-v67-09 (revisor): «zombar» pede «de»; «se lhe» como R-v67-08"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "Ah! disse, sim, todos os dias uma Ave-Maria;",
+   "depois": "Ah! é verdade que disse todos os dias uma Ave-Maria;",
+   "motivo": "R-v67-10 (revisor): «j'ai bien dit»: «disse, sim» lia-se como fala de outro"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "pisar aos pés a santa hóstia",
+   "depois": "calcar aos pés a santa hóstia",
+   "motivo": "R-v67-11 (revisor): «fouler aux pieds» (como R-v66-09)"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "que te atraiu a essa igreja que lhe é consagrada",
+   "depois": "que te atraiu a esta igreja que lhe é consagrada",
+   "motivo": "R-v67-12 (revisor): estão dentro da igreja («cette église»)"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "Contudo não se deve contentar com rogar-lhe",
+   "depois": "Contudo não nos devemos contentar com rogar-lhe",
+   "motivo": "R-v67-13 (revisor): «se» indeterminado com verbo pronominal; 1ª pessoa do plural (R-v41-09)"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "fazia muitas esmolas",
+   "depois": "dava muitas esmolas",
+   "motivo": "R-v67-14 (revisor): «dar esmola» (fórmula fixa)"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "como nos fez fazer o bem",
+   "depois": "como nos levou a fazer o bem",
+   "motivo": "R-v67-15 (revisor): «fazer fazer»"
+  },
+  {
+   "bloco": "nota 4 1893",
+   "antes": "Ribadénéira, em 15 de agosto.",
+   "depois": "Ribadénéira, au 15 août.",
+   "motivo": "R-v67-16 (revisor): responde G-05: referência só de nome e data: fica em francês, como a edição dá, com a grafia da nota (ponto 5 do ciclo 5; R-v46-30; v37 G-08); a nota 1, com verbo, se traduz e guarda «Ribadénéria» (ponto 2 do ciclo 6)"
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "paragrafo 1",
+   "frances": "Oui, Marie est notre médiatrice",
+   "traducao": "Sim, Maria é a nossa mediadora",
+   "nota": "«mediadora»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "Heureux le chrétien qui ne quitte rien pour trouver tout !...",
+   "traducao": "Feliz o cristão que não deixa nada para achar tudo!...",
+   "nota": "«ne quitte rien»"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "accompagnons, du moins en esprit, ce convoi sacré ; suivons ce tabernacle",
+   "traducao": "acompanhemos, ao menos em espírito, esse cortejo sagrado; sigamos esse tabernáculo",
+   "nota": "«cortejo»"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "célébrer les obsèques du saint corps",
+   "traducao": "celebrar as exéquias do santo corpo",
+   "nota": "«exéquias»"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "employer toute leur industrie céleste",
+   "traducao": "empregar toda a sua indústria celeste",
+   "nota": "«indústria»"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "qui était le bourg de Gethsémani, dans la vallée de Josaphat",
+   "traducao": "que era o povoado de Getsêmani, no vale de Josafá",
+   "nota": "«Getsêmani»"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "qui portait l’arche de la nouvelle alliance",
+   "traducao": "que levava a arca da nova aliança",
+   "nota": "«nova aliança»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Nous lisons dans la vie de saint Stanislas, grand dévot envers la Reine du ciel[^4]",
+   "traducao": "Lemos na vida de São Estanislau, grande devoto da Rainha do céu[^4]",
+   "nota": "«Estanislau»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "une maison de luthériens",
+   "traducao": "uma casa de luteranos",
+   "nota": "«luteranos»"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "“ Allez, François, allez porter ma voix à ce malheureux, exhortez-le à la pénitence. ”",
+   "traducao": "“Vai, Francisco, vai levar a minha voz a esse infeliz, exorta-o à penitência.”",
+   "nota": "«tu» a Francisco"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "il mourut en blasphémant le saint nom de Dieu: et son malheur venait de ce qu’il avait raillé et méprisé la sainte Vierge",
+   "traducao": "morreu blasfemando o santo nome de Deus: e a sua desgraça vinha de ter zombado da Santa Virgem e de a ter desprezado",
+   "nota": "dois pontos [«traducao» acertada por R-v67-09]"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "Comment ! répliqua l’autre, cela te servira de tout.",
+   "traducao": "Como! replicou o outro, isso te servirá de tudo.",
+   "nota": "«Como!»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "combien je suis lâché de l’avoir tant offensé",
+   "traducao": "quanto estou pesaroso de o ter tão ofendido",
+   "nota": "«lâché»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "va chercher M. le curé pour me confesser tout de bon",
+   "traducao": "vai buscar o senhor pároco para me confessar de verdade",
+   "nota": "«M. le curé»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "“ Vous voulez bien vous confesser ? ”",
+   "traducao": "“Queres confessar-te?”",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "Tout libertin qu’il était, il n’avait pourtant jamais manqué de dire tous les jours un Ave Maria",
+   "traducao": "Libertino embora fosse, nunca deixara de dizer todos os dias uma Ave-Maria",
+   "nota": "«Ave-Maria»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "Le bienheureux Alphonse de Liguori raconte qu’un de ses compagnons, prêtre",
+   "traducao": "O bem-aventurado Afonso de Ligório conta que um dos seus companheiros, sacerdote",
+   "nota": "«Afonso»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "“ Mon père, je suis étranger et gentilhomme",
+   "traducao": "“Meu padre, sou estrangeiro e fidalgo",
+   "nota": "«o senhor»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "“ N’avez-vous pas fait quelques bonnes oeuvres qui vous ont mérité une telle grâce ? peut-être avez-vous offert quelques sacrifices à la sainte Vierge ou imploré son assistance",
+   "traducao": "“Não fizeste algumas boas obras que te mereceram tal graça? talvez tenhas oferecido alguns sacrifícios à Santa Virgem ou implorado a sua assistência",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "(et dans ce moment, il remit à son confesseur la sainte hostie qu’il avait conservée dans un papier)",
+   "traducao": "(e nesse momento, entregou ao seu confessor a santa hóstia que conservara num papel)",
+   "nota": "parêntese"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "saint François de Paule, fut un jour appelé par Louis XI",
+   "traducao": "São Francisco de Paula, foi um dia chamado por Luís XI",
+   "nota": "«Luís XI»"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "“ Prince, croyez-vous que toutes vos dévotions soient agréables à la sainte Vierge ?",
+   "traducao": "“Príncipe, crês que todas as tuas devoções sejam agradáveis à Santa Virgem?",
+   "nota": "«tu» ao rei"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "bonnes couvres et de prières",
+   "traducao": "boas obras e de orações",
+   "nota": "«couvres»"
+  },
+  {
+   "bloco": "nota 1 1893",
+   "frances": "Voir Ribadénéria, au 15 août.",
+   "traducao": "Ver Ribadénéria, em 15 de agosto.",
+   "nota": "grafia"
+  },
+  {
+   "bloco": "nota 4 1893",
+   "frances": "Ribadénéira, au 15 août.",
+   "traducao": "Ribadénéira, au 15 août.",
+   "nota": "grafia [«traducao» acertada por R-v67-16]"
+  }
+ ],
+ "exames": {
+  "paragrafo 12: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 44 e o português 41. A diferença de 3 vem de: «Hélas !» (1), «Eh bien !» (1) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida. Uma frase a mais no francês, além do «Eh bien !» e do «Hélas !» (que o português junta à frase seguinte): o «M.» de «M. le curé» em «va chercher M. le curé pour me confesser tout de bon», que a ferramenta conta como o fim de uma frase; o português traz «o senhor pároco» sem ponto."
+ }
+}
