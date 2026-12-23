@@ -6,6 +6,12 @@ Aquino»). Nada foi decidido nem aplicado ao site. Este documento reúne o que
 foi verificado, o que não pôde ser confirmado e as decisões que cabem ao
 responsável.
 
+> **Situação (23/12/2026):** o responsável aprovou começar por Marcos como
+> piloto, com as recomendações deste estudo («Aprovar piloto Marcos»). As
+> quatro decisões da seção 8 estão registradas como D1 a D4 em
+> `registro-editorial.json`; o inventário de Marcos está em
+> `marcos/INVENTARIO-ETAPA0.md`. O texto abaixo é o do estudo, sem mudança.
+
 ## 1. A obra
 
 A *Catena aurea in quatuor Evangelia* é um comentário contínuo aos quatro

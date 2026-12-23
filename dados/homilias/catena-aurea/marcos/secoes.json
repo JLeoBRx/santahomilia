@@ -1,0 +1,751 @@
+{
+ "_leia": "Tabela provisória (Etapa 0) das seções da Catena Aurea sobre Marcos: o alcance de cada seção em versículos da Vulgata Clementina e na numeração atual das leituras do site. Feita pelo alinhamento automático do texto do Evangelho no início de cada capítulo (OCR de Turim 1902 e de Parma) com a Vulgata Clementina. Será conferida na Etapa 1, com o texto latino estabelecido. Os alcances marcados com fonte diferente de «Turim 1902» vieram do OCR de Parma ou foram inferidos pela sequência das seções vizinhas. As palavras do comentário por capítulo são uma contagem aproximada do OCR de Turim.",
+ "numeracao": "A Vulgata Clementina numera Mc 4,40 o que hoje é Mc 4,40-41, Mc 8,39 o que hoje é Mc 9,1, e Mc 9,1-49 o que hoje é Mc 9,2-50. Nos outros capítulos a numeração é a mesma.",
+ "total_de_secoes": 105,
+ "capitulos": [
+  {
+   "capitulo": 1,
+   "versiculos_vulgata": 45,
+   "secoes": [
+    {
+     "secao": 1,
+     "vulgata": "Mc 1,1-1",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 1,1-1"
+    },
+    {
+     "secao": 2,
+     "vulgata": "Mc 1,2-3",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 1,2-3"
+    },
+    {
+     "secao": 3,
+     "vulgata": "Mc 1,4-8",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 1,4-8"
+    },
+    {
+     "secao": 4,
+     "vulgata": "Mc 1,9-11",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 1,9-11"
+    },
+    {
+     "secao": 5,
+     "vulgata": "Mc 1,12-13",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 1,12-13"
+    },
+    {
+     "secao": 6,
+     "vulgata": "Mc 1,14-15",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 1,14-15"
+    },
+    {
+     "secao": 7,
+     "vulgata": "Mc 1,16-20",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 1,16-20"
+    },
+    {
+     "secao": 8,
+     "vulgata": "Mc 1,21-22",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 1,21-22"
+    },
+    {
+     "secao": 9,
+     "vulgata": "Mc 1,23-28",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 1,23-28"
+    },
+    {
+     "secao": 10,
+     "vulgata": "Mc 1,29-31",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 1,29-31"
+    },
+    {
+     "secao": 11,
+     "vulgata": "Mc 1,32-34",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 1,32-34"
+    },
+    {
+     "secao": 12,
+     "vulgata": "Mc 1,35-39",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 1,35-39"
+    },
+    {
+     "secao": 13,
+     "vulgata": "Mc 1,40-45",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 1,40-45"
+    }
+   ],
+   "palavras_do_comentario_turim_aprox": 8424
+  },
+  {
+   "capitulo": 2,
+   "versiculos_vulgata": 28,
+   "secoes": [
+    {
+     "secao": 1,
+     "vulgata": "Mc 2,1-12",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 2,1-12"
+    },
+    {
+     "secao": 2,
+     "vulgata": "Mc 2,13-17",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 2,13-17"
+    },
+    {
+     "secao": 3,
+     "vulgata": "Mc 2,18-22",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 2,18-22"
+    },
+    {
+     "secao": 4,
+     "vulgata": "Mc 2,23-28",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 2,23-28"
+    }
+   ],
+   "palavras_do_comentario_turim_aprox": 4162
+  },
+  {
+   "capitulo": 3,
+   "versiculos_vulgata": 35,
+   "secoes": [
+    {
+     "secao": 1,
+     "vulgata": "Mc 3,1-5",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 3,1-5"
+    },
+    {
+     "secao": 2,
+     "vulgata": "Mc 3,6-12",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 3,6-12"
+    },
+    {
+     "secao": 3,
+     "vulgata": "Mc 3,13-19",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 3,13-19"
+    },
+    {
+     "secao": 4,
+     "vulgata": "Mc 3,20-22",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 3,20-22"
+    },
+    {
+     "secao": 5,
+     "vulgata": "Mc 3,23-30",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 3,23-30"
+    },
+    {
+     "secao": 6,
+     "vulgata": "Mc 3,31-35",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 3,31-35"
+    }
+   ],
+   "palavras_do_comentario_turim_aprox": 4197
+  },
+  {
+   "capitulo": 4,
+   "versiculos_vulgata": 40,
+   "secoes": [
+    {
+     "secao": 1,
+     "vulgata": "Mc 4,1-20",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 4,1-20"
+    },
+    {
+     "secao": 2,
+     "vulgata": "Mc 4,21-25",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 4,21-25"
+    },
+    {
+     "secao": 3,
+     "vulgata": "Mc 4,26-29",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 4,26-29"
+    },
+    {
+     "secao": 4,
+     "vulgata": "Mc 4,30-34",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 4,30-34"
+    },
+    {
+     "secao": 5,
+     "vulgata": "Mc 4,35-40",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 4,35-41"
+    }
+   ],
+   "palavras_do_comentario_turim_aprox": 4418
+  },
+  {
+   "capitulo": 5,
+   "versiculos_vulgata": 43,
+   "secoes": [
+    {
+     "secao": 1,
+     "vulgata": "Mc 5,1-20",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 5,1-20"
+    },
+    {
+     "secao": 2,
+     "vulgata": "Mc 5,21-34",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 5,21-34"
+    },
+    {
+     "secao": 3,
+     "vulgata": "Mc 5,35-43",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 5,35-43"
+    }
+   ],
+   "palavras_do_comentario_turim_aprox": 3816
+  },
+  {
+   "capitulo": 6,
+   "versiculos_vulgata": 56,
+   "secoes": [
+    {
+     "secao": 1,
+     "vulgata": "Mc 6,1-6",
+     "fonte_do_alcance": "Parma",
+     "referencia_atual": "Mc 6,1-6"
+    },
+    {
+     "secao": 2,
+     "vulgata": "Mc 6,6-13",
+     "fonte_do_alcance": "Turim 1902",
+     "versiculo_inicial_partido": true,
+     "referencia_atual": "Mc 6,6-13"
+    },
+    {
+     "secao": 3,
+     "vulgata": "Mc 6,14-16",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 6,14-16"
+    },
+    {
+     "secao": 4,
+     "vulgata": "Mc 6,17-29",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 6,17-29"
+    },
+    {
+     "secao": 5,
+     "vulgata": "Mc 6,30-34",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 6,30-34"
+    },
+    {
+     "secao": 6,
+     "vulgata": "Mc 6,35-44",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 6,35-44"
+    },
+    {
+     "secao": 7,
+     "vulgata": "Mc 6,45-52",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 6,45-52"
+    },
+    {
+     "secao": 8,
+     "vulgata": "Mc 6,53-56",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 6,53-56"
+    }
+   ],
+   "palavras_do_comentario_turim_aprox": 6276
+  },
+  {
+   "capitulo": 7,
+   "versiculos_vulgata": 37,
+   "secoes": [
+    {
+     "secao": 1,
+     "vulgata": "Mc 7,1-13",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 7,1-13"
+    },
+    {
+     "secao": 2,
+     "vulgata": "Mc 7,14-23",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 7,14-23"
+    },
+    {
+     "secao": 3,
+     "vulgata": "Mc 7,24-30",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 7,24-30"
+    },
+    {
+     "secao": 4,
+     "vulgata": "Mc 7,31-37",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 7,31-37"
+    }
+   ],
+   "palavras_do_comentario_turim_aprox": 3668
+  },
+  {
+   "capitulo": 8,
+   "versiculos_vulgata": 39,
+   "secoes": [
+    {
+     "secao": 1,
+     "vulgata": "Mc 8,1-9",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 8,1-9"
+    },
+    {
+     "secao": 2,
+     "vulgata": "Mc 8,10-21",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 8,10-21"
+    },
+    {
+     "secao": 3,
+     "vulgata": "Mc 8,22-26",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 8,22-26"
+    },
+    {
+     "secao": 4,
+     "vulgata": "Mc 8,27-33",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 8,27-33"
+    },
+    {
+     "secao": 5,
+     "vulgata": "Mc 8,34-39",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 8,34-9,1"
+    }
+   ],
+   "palavras_do_comentario_turim_aprox": 4667
+  },
+  {
+   "capitulo": 9,
+   "versiculos_vulgata": 49,
+   "secoes": [
+    {
+     "secao": 1,
+     "vulgata": "Mc 9,1-7",
+     "fonte_do_alcance": "inferido pela sequência",
+     "referencia_atual": "Mc 9,2-8"
+    },
+    {
+     "secao": 2,
+     "vulgata": "Mc 9,8-12",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 9,9-13"
+    },
+    {
+     "secao": 3,
+     "vulgata": "Mc 9,13-28",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 9,14-29"
+    },
+    {
+     "secao": 4,
+     "vulgata": "Mc 9,29-36",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 9,30-37"
+    },
+    {
+     "secao": 5,
+     "vulgata": "Mc 9,37-41",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 9,38-42"
+    },
+    {
+     "secao": 6,
+     "vulgata": "Mc 9,42-49",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 9,43-50"
+    }
+   ],
+   "palavras_do_comentario_turim_aprox": 7336
+  },
+  {
+   "capitulo": 10,
+   "versiculos_vulgata": 52,
+   "secoes": [
+    {
+     "secao": 1,
+     "vulgata": "Mc 10,1-12",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 10,1-12"
+    },
+    {
+     "secao": 2,
+     "vulgata": "Mc 10,13-16",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 10,13-16"
+    },
+    {
+     "secao": 3,
+     "vulgata": "Mc 10,17-27",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 10,17-27"
+    },
+    {
+     "secao": 4,
+     "vulgata": "Mc 10,28-31",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 10,28-31"
+    },
+    {
+     "secao": 5,
+     "vulgata": "Mc 10,32-34",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 10,32-34"
+    },
+    {
+     "secao": 6,
+     "vulgata": "Mc 10,35-40",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 10,35-40"
+    },
+    {
+     "secao": 7,
+     "vulgata": "Mc 10,41-45",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 10,41-45"
+    },
+    {
+     "secao": 8,
+     "vulgata": "Mc 10,46-52",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 10,46-52"
+    }
+   ],
+   "palavras_do_comentario_turim_aprox": 6728
+  },
+  {
+   "capitulo": 11,
+   "versiculos_vulgata": 33,
+   "secoes": [
+    {
+     "secao": 1,
+     "vulgata": "Mc 11,1-10",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 11,1-10"
+    },
+    {
+     "secao": 2,
+     "vulgata": "Mc 11,11-14",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 11,11-14"
+    },
+    {
+     "secao": 3,
+     "vulgata": "Mc 11,15-18",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 11,15-18"
+    },
+    {
+     "secao": 4,
+     "vulgata": "Mc 11,19-26",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 11,19-26"
+    },
+    {
+     "secao": 5,
+     "vulgata": "Mc 11,27-33",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 11,27-33"
+    }
+   ],
+   "palavras_do_comentario_turim_aprox": 4316
+  },
+  {
+   "capitulo": 12,
+   "versiculos_vulgata": 44,
+   "secoes": [
+    {
+     "secao": 1,
+     "vulgata": "Mc 12,1-12",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 12,1-12"
+    },
+    {
+     "secao": 2,
+     "vulgata": "Mc 12,13-17",
+     "fonte_do_alcance": "Parma (o de Turim invadia a seção seguinte)",
+     "referencia_atual": "Mc 12,13-17"
+    },
+    {
+     "secao": 3,
+     "vulgata": "Mc 12,18-27",
+     "fonte_do_alcance": "Parma",
+     "referencia_atual": "Mc 12,18-27"
+    },
+    {
+     "secao": 4,
+     "vulgata": "Mc 12,28-34",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 12,28-34"
+    },
+    {
+     "secao": 5,
+     "vulgata": "Mc 12,35-37",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 12,35-37"
+    },
+    {
+     "secao": 6,
+     "vulgata": "Mc 12,38-40",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 12,38-40"
+    },
+    {
+     "secao": 7,
+     "vulgata": "Mc 12,41-44",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 12,41-44"
+    }
+   ],
+   "palavras_do_comentario_turim_aprox": 4304
+  },
+  {
+   "capitulo": 13,
+   "versiculos_vulgata": 37,
+   "secoes": [
+    {
+     "secao": 1,
+     "vulgata": "Mc 13,1-2",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 13,1-2"
+    },
+    {
+     "secao": 2,
+     "vulgata": "Mc 13,3-8",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 13,3-8"
+    },
+    {
+     "secao": 3,
+     "vulgata": "Mc 13,9-13",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 13,9-13"
+    },
+    {
+     "secao": 4,
+     "vulgata": "Mc 13,14-20",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 13,14-20"
+    },
+    {
+     "secao": 5,
+     "vulgata": "Mc 13,21-27",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 13,21-27"
+    },
+    {
+     "secao": 6,
+     "vulgata": "Mc 13,28-31",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 13,28-31"
+    },
+    {
+     "secao": 7,
+     "vulgata": "Mc 13,32-37",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 13,32-37"
+    }
+   ],
+   "palavras_do_comentario_turim_aprox": 4890
+  },
+  {
+   "capitulo": 14,
+   "versiculos_vulgata": 72,
+   "secoes": [
+    {
+     "secao": 1,
+     "vulgata": "Mc 14,1-2",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 14,1-2"
+    },
+    {
+     "secao": 2,
+     "vulgata": "Mc 14,3-9",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 14,3-9"
+    },
+    {
+     "secao": 3,
+     "vulgata": "Mc 14,10-11",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 14,10-11"
+    },
+    {
+     "secao": 4,
+     "vulgata": "Mc 14,12-16",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 14,12-16"
+    },
+    {
+     "secao": 5,
+     "vulgata": "Mc 14,17-21",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 14,17-21"
+    },
+    {
+     "secao": 6,
+     "vulgata": "Mc 14,22-25",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 14,22-25"
+    },
+    {
+     "secao": 7,
+     "vulgata": "Mc 14,26-31",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 14,26-31"
+    },
+    {
+     "secao": 8,
+     "vulgata": "Mc 14,32-42",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 14,32-42"
+    },
+    {
+     "secao": 9,
+     "vulgata": "Mc 14,43-52",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 14,43-52"
+    },
+    {
+     "secao": 10,
+     "vulgata": "Mc 14,53-59",
+     "fonte_do_alcance": "Parma (o de Turim invadia a seção seguinte)",
+     "referencia_atual": "Mc 14,53-59"
+    },
+    {
+     "secao": 11,
+     "vulgata": "Mc 14,60-65",
+     "fonte_do_alcance": "Parma",
+     "referencia_atual": "Mc 14,60-65"
+    },
+    {
+     "secao": 12,
+     "vulgata": "Mc 14,66-72",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 14,66-72"
+    }
+   ],
+   "palavras_do_comentario_turim_aprox": 9237
+  },
+  {
+   "capitulo": 15,
+   "versiculos_vulgata": 47,
+   "secoes": [
+    {
+     "secao": 1,
+     "vulgata": "Mc 15,1-5",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 15,1-5"
+    },
+    {
+     "secao": 2,
+     "vulgata": "Mc 15,6-15",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 15,6-15"
+    },
+    {
+     "secao": 3,
+     "vulgata": "Mc 15,16-20",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 15,16-20"
+    },
+    {
+     "secao": 4,
+     "vulgata": "Mc 15,20-28",
+     "fonte_do_alcance": "Turim 1902",
+     "versiculo_inicial_partido": true,
+     "referencia_atual": "Mc 15,20-28"
+    },
+    {
+     "secao": 5,
+     "vulgata": "Mc 15,29-32",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 15,29-32"
+    },
+    {
+     "secao": 6,
+     "vulgata": "Mc 15,33-37",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 15,33-37"
+    },
+    {
+     "secao": 7,
+     "vulgata": "Mc 15,38-41",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 15,38-41"
+    },
+    {
+     "secao": 8,
+     "vulgata": "Mc 15,42-47",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 15,42-47"
+    }
+   ],
+   "palavras_do_comentario_turim_aprox": 6138
+  },
+  {
+   "capitulo": 16,
+   "versiculos_vulgata": 20,
+   "secoes": [
+    {
+     "secao": 1,
+     "vulgata": "Mc 16,1-8",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 16,1-8"
+    },
+    {
+     "secao": 2,
+     "vulgata": "Mc 16,9-13",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 16,9-13"
+    },
+    {
+     "secao": 3,
+     "vulgata": "Mc 16,14-18",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 16,14-18"
+    },
+    {
+     "secao": 4,
+     "vulgata": "Mc 16,19-20",
+     "fonte_do_alcance": "Turim 1902",
+     "referencia_atual": "Mc 16,19-20"
+    }
+   ],
+   "palavras_do_comentario_turim_aprox": 4781
+  }
+ ]
+}
