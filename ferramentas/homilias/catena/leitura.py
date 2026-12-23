@@ -353,7 +353,13 @@ def parma_tesseract(imagens):
             # a primeira palavra de verdade da linha (o OCR às vezes põe um ponto ou um traço solto na margem)
             k0 = next((k for k, (t, c) in enumerate(l['ws']) if re.search(r'[A-Za-z0-9]', t)), 0)
             for k, (t, c) in enumerate(l['ws']):
+                # o que vem antes fica de fora, menos as aspas «: a de abrir uma citação no começo da linha é texto
+                # (a repetida nas linhas seguintes da citação sai em tirar_aspas_de_linha)
+                if k < k0 and t.strip() != '«':
+                    continue
                 if k < k0:
+                    palavras.append(palavra(t, img=n, caixa=c, linha=nlin, titulo=(tipo == 'titulo'),
+                                            inicio_de_linha=True, altura=l['h']))
                     continue
                 # o E maiúsculo desta fonte sai «£» no OCR novo
                 p = palavra(re.sub(r'^(\W*)£', r'\1E', t), img=n, caixa=c, linha=nlin, titulo=(tipo == 'titulo'),

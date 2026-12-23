@@ -475,7 +475,7 @@ def votar(base, outras, lex, freq, decisoes):
                       'alinh': {k: mapas[k][0][i] for k in nomes if i in mapas[k][0]},
                       'altura': p.get('altura')})
     # o ponto seguido de minúscula é vírgula mal lida, quando outra leitura traz vírgula ali (e a palavra não é
-    # abreviatura: «cap.», «lib.», «Matth.», «par.» e «aliq.» de «par. ante med.» e «aliq. ante medium»...)
+    # abreviatura: «cap.», «lib.», «Matth.», «par.», «aliq.», «paul.» de «par. ante med.», «aliq. ante medium», «paul. ante medium»...)
     for k, t in enumerate(texto[:-1]):
         if t['regra'] not in ('decisao', 'pontuacao') and t['txt'].endswith('.') and not t['txt'].endswith('..') and \
                 texto[k + 1]['nucleo'][:1].islower() and L.normalizar(t['nucleo']) in lex and \
@@ -642,7 +642,7 @@ def votar(base, outras, lex, freq, decisoes):
     return texto, duvidas, variantes, est
 
 
-ABREVIATURA = re.compile(r'^\W*(cap|lib|hom|homil|tract|serm|epist|Matth|Marc|Luc|Joan|Isa|Psal|Psalm|Gen|Exod|ult|circ|med|princ|prin|vers|ibid|art|quaest|qu|cons|Evang|Comm|Com|edit|tom|Ps|Rom|Cor|Corinth|Hebr|Ephes|Gal|Philip|Coloss|Thess|Tim|Tit|Apoc|Act|Reg|Paral|Prov|Eccle|Eccli|Cant|Sap|Jer|Ezech|Dan|Os|Joel|Mich|Zach|Malach|Mal|Hab|Num|Deut|Lev|Jud|Job|Bar|Tob|Mac|praef|Praefat|Prol|Glos|Comment|Commen|vet|veter|testam|ord|ordin|med|circ|cir|civ|civit|Trin|Mor|imperf|Hist|Quaest|nov|exempl|exemp|init|Eccl|Bedae|par|aliq|aliquant)\.', re.I)
+ABREVIATURA = re.compile(r'^\W*(cap|lib|hom|homil|tract|serm|epist|Matth|Marc|Luc|Joan|Isa|Psal|Psalm|Gen|Exod|ult|circ|med|princ|prin|vers|ibid|art|quaest|qu|cons|Evang|Comm|Com|edit|tom|Ps|Rom|Cor|Corinth|Hebr|Ephes|Gal|Philip|Coloss|Thess|Tim|Tit|Apoc|Act|Reg|Paral|Prov|Eccle|Eccli|Cant|Sap|Jer|Ezech|Dan|Os|Joel|Mich|Zach|Malach|Mal|Hab|Num|Deut|Lev|Jud|Job|Bar|Tob|Mac|praef|Praefat|Prol|Glos|Comment|Commen|vet|veter|testam|ord|ordin|med|circ|cir|civ|civit|Trin|Mor|imperf|Hist|Quaest|nov|exempl|exemp|init|Eccl|Bedae|par|aliq|aliquant|paul|mul)\.', re.I)
 # as abreviaturas das indicações de obra, que levam ponto e nunca vírgula (fora as que também são palavras: «par»,
 # «prope»)
 ABREV_COM_PONTO = {'comment', 'comm', 'commen', 'com', 'vet', 'veter', 'marc', 'mar', 'matth', 'luc', 'joan', 'cap',
