@@ -5641,3 +5641,67 @@ conclusão (§26). É o primeiro sermão do tomo 1, revisto pela edição de 188
 - **Avisos.** Quatro de frases (§3, §16, §22, §25), dois de razão de
   palavras (§11, §17) e três de «meus irmãos» (§1, §2, §26), com exame
   escrito. Nenhuma frase omitida.
+
+## v02 — Primeiro domingo do Advento (segundo sermão), «Sobre as verdades eternas»
+
+Tarefa 2-18, 23/12/2026. Conferência: `revisao-traducao/v02.json`. Do lote
+de seis (v01 a v04 e os dois textos de abertura da edição de 1893) da
+oficina de tradução (`oficina/`), no fluxo novo: primeira redação,
+especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo revisor e
+revisão em `oficina/revisaoopus.md`. Cerca de 7.200 palavras no francês
+(parágrafos e notas), em 28 parágrafos e 1 nota, de 1893. Das verdades
+eternas que o Espírito Santo manda não perder de vista (§1–§4), o sermão
+mostra as quatro coisas que fazem a felicidade do bom cristão, a brevidade
+da vida, o julgamento e a eternidade (§5–§8), e o que elas são para quem
+perdeu de vista os seus novíssimos (§9–§12); depois, o que essas verdades
+fizeram nos santos e nos penitentes (§13–§22) e o que teremos a responder a
+Deus (§23–§25), e acaba no Deus que nos espera de braços abertos (§26–§28).
+A edição corta o sermão no fim do §28. Do tomo 1, revisto pela edição de
+1883.
+
+- **Cabeçalho e epígrafe.** Três linhas, como a edição: «PRIMEIRO DOMINGO DO
+  ADVENTO», «(Segundo Sermão)» e «Sobre as verdades eternas». O latim letra
+  por letra; a linha francesa traduzida, «Lembrai-vos dos vossos novíssimos,
+  e jamais pecareis» (G-01); a referência → «(Eclo 7,40)».
+- **Tratamento.** «Vós» ao auditório; «meus amigos» é plural, em «vós»
+  (G-13). «Tu» onde o francês já o usa (Santo Agostinho ao pecador, §12; a
+  cegueira personificada, §22) e onde uma só pessoa é tratada num relato:
+  Santo Ambrósio ao imperador (§14; G-08), o superior a São João Clímaco,
+  com «meu pai» (§20; G-18). O vocativo no singular marca o singular (lição
+  2 do ciclo 5): «Pois bem, miserável, presta-me contas» (§25; R-v02-15,
+  G-22) e «Dize-me, miserável, que há tantos anos tens pecados escondidos»
+  (§28; R-v02-18, G-27).
+- **O que ficou como a edição dá.** O «Ele» maiúsculo depois de «;» (§10);
+  as perguntas fechadas com ponto (G-11): a positiva do §15 nega, «não
+  poderíamos viver» (R-v55-19); o futuro do indicativo da edição (G-25); o
+  fim cortado do §28 (G-28); o título «L’Échelle sainte» na nota (G-29).
+- **Erros da edição lidos pelo sentido.** «II voit» lido «Il voit» (§10;
+  G-05); «en prend» lido «et prend», «arranca… e toma» (§14; G-09);
+  «couvert» → «cobertos» e a minúscula de «ils s’offraient» (§20; G-16);
+  «nous seront» → «formos» (§27; G-26).
+- **Perguntas que a edição fecha com ponto.** As negativas afirmam, com
+  «bem» (R-L3-03): «Bem tinha eu razão em vos dizer» e «disseram-vos bem
+  que» (§13; R-v02-07, -08).
+- **Vocabulário e pontuação.** «Ah! Céus!» para a exclamação «Ciel !» (§10;
+  R-v02-03, G-05); «vous a-t-on dit» → «disseram-vos», sem pronome átono no
+  começo do inciso (§12; R-v02-05); «vous auriez beau pleurer» → «em vão
+  choraríeis» (§13; R-v02-06); «Davi bem pecou», com o «bien» que reforça o
+  verbo (§14; R-v02-10); «la maison de Celui» → «a casa Daquele», com a
+  maiúscula de 1883 (§14; R-v02-09); «vouloir bien» → «dignar-se» (§17, §25;
+  R-v02-11, -16); «qual será, então, a sorte de nós» (§20; R-v02-13); «Le
+  voici» → «Ei-la» (§25; R-v02-17); «novíssimos»; «mornos» (G-20); «negócios
+  do tempo» (G-23); «Hélas !» → «Ai,»; «Eh bien !» → «Pois bem,». As
+  relativas sem vírgula no francês ficam sem vírgula, e a vírgula entre o
+  sujeito e o verbo sai (§6, §10, §11, §17; R-v02-01, -02, -04, -12; 6.4).
+- **Tempo e modo.** «Façamos, dizem entre si», com o presente da edição e o
+  recíproco (§20; R-v02-14, G-19); «se me perguntardes» (§2, §14; G-10).
+- **Notas.** A única, de 1893, dá a fonte: o título «L’Échelle sainte» fica
+  em francês, como a edição, e «cinquième degré» → «quinto degrau». As
+  referências não foram conferidas contra um texto bíblico.
+- **Segunda leitura e revisão.** Três mudanças na segunda leitura do
+  tradutor: «se me perguntardes» (§2, §14) e «negócios temporais», como em
+  v05, v08 e v12 (§1); dezoito correções do revisor, todas na conferência
+  (21 mudanças, 28 dúvidas): as acima.
+- **Avisos.** Sete de frases (§10, §14, §16, §19, §20, §23, §25), com exame
+  escrito. Nenhuma frase omitida.
