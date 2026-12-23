@@ -1,0 +1,2005 @@
+{
+ "_leia": [
+  "Distribuição dos 85 sermões de São João Maria Vianney no calendário do site (Etapa 3, tarefa 3-03). Gerado por ferramentas/homilias/vianney/montar_distribuicao.mjs a partir das decisões aprovadas no estudo (estudo-distribuicao.json); não editar à mão.",
+  "As entradas do índice do site (dados/homilias/indice.json) e o vianney/DISTRIBUICAO.md são gerados daqui por ferramentas/homilias/aplicar_distribuicao.mjs, que confere de novo cada correspondência.",
+  "estado_da_publicacao: 'previa' = as entradas só aparecem no site com a prévia ligada (endereço com ?previa). A publicação depende de autorização expressa do responsável."
+ ],
+ "etapa": 3,
+ "tarefa": "3-03",
+ "autorizacao": "«Autorizar prévia» (responsável, 2026-12-23), em resposta à pergunta «Autoriza a integração ao site (2-02) com a distribuição (3-03), em prévia?».",
+ "estado_da_publicacao": "previa",
+ "criterio": "Pela ocasião para a qual o sermão foi pregado, registrada na edição: «qual homilia Vianney trazia para aquele dia. E achar a correspondência.» O sermão vai para a celebração do seu título, mesmo que trate de outro assunto: «este era Dia de Santo Estevão, mas ele falava de Maria, mas aqui está registrado que foi pregado em dia de Santo Estevão, então vai para Santo Estevão.» Nenhuma correspondência só pelo assunto: «Ir só pelo contexto: fala de Pecado, então vamos colocar aqui .. não faremos.»",
+ "decisoes": [
+  {
+   "id": "P1",
+   "opcao": "a"
+  },
+  {
+   "id": "P2",
+   "opcao": "a"
+  },
+  {
+   "id": "P3",
+   "opcao": "a"
+  },
+  {
+   "id": "P4",
+   "opcao": "a"
+  },
+  {
+   "id": "P5",
+   "opcao": "a"
+  },
+  {
+   "id": "P6",
+   "opcao": "a"
+  },
+  {
+   "id": "P7",
+   "opcao": "a"
+  },
+  {
+   "id": "P8",
+   "opcao": "a"
+  },
+  {
+   "id": "P9",
+   "opcao": "a"
+  },
+  {
+   "id": "P10",
+   "opcao": "a"
+  }
+ ],
+ "criterios": {
+  "biblica_plena": {
+   "limiares": {
+    "origem": "os mesmos de São Gregório e de Santo Antônio (D1 de Santo Antônio, dados/homilias/antonio/distribuicao.json)",
+    "cobre_a_homilia": 0.9,
+    "cobre_o_dia": 0.9,
+    "minimo_de_versiculos_do_dia": 5,
+    "minimo_da_homilia_se_curto": 0.5
+   }
+  }
+ },
+ "sermoes": [
+  {
+   "codigo": "v01",
+   "numero": 1,
+   "titulo": "Sobre o Juízo final",
+   "complemento_do_titulo": null,
+   "ocasiao": "Primeiro domingo do Advento",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "B",
+   "decisao": "P1",
+   "situacao": "calendario",
+   "liturgicas": [
+    {
+     "chaves": [
+      "ADV-1-domingo-A",
+      "ADV-1-domingo-B",
+      "ADV-1-domingo-C"
+     ],
+     "descricao": "Título na edição de 1883: «Primeiro domingo do Advento».",
+     "fundamento": "O mesmo domingo, com o mesmo nome, nos três anos. Classe B do estudo; decisão P1 do responsável, opção (a)."
+    }
+   ]
+  },
+  {
+   "codigo": "v02",
+   "numero": 2,
+   "titulo": "Sobre as verdades eternas",
+   "complemento_do_titulo": "Segundo sermão",
+   "ocasiao": "Primeiro domingo do Advento",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "B",
+   "decisao": "P1",
+   "situacao": "calendario",
+   "liturgicas": [
+    {
+     "chaves": [
+      "ADV-1-domingo-A",
+      "ADV-1-domingo-B",
+      "ADV-1-domingo-C"
+     ],
+     "descricao": "Título na edição de 1883: «Primeiro domingo do Advento».",
+     "fundamento": "O mesmo domingo, com o mesmo nome, nos três anos. Classe B do estudo; decisão P1 do responsável, opção (a)."
+    }
+   ]
+  },
+  {
+   "codigo": "v03",
+   "numero": 3,
+   "titulo": "Sobre o respeito humano",
+   "complemento_do_titulo": null,
+   "ocasiao": "Segundo domingo do Advento",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "B",
+   "decisao": "P1",
+   "situacao": "calendario",
+   "liturgicas": [
+    {
+     "chaves": [
+      "ADV-2-domingo-A",
+      "ADV-2-domingo-B",
+      "ADV-2-domingo-C"
+     ],
+     "descricao": "Título na edição de 1883: «Segundo domingo do Advento».",
+     "fundamento": "O mesmo domingo, com o mesmo nome, nos três anos. Classe B do estudo; decisão P1 do responsável, opção (a)."
+    }
+   ]
+  },
+  {
+   "codigo": "v04",
+   "numero": 4,
+   "titulo": "Sobre a Satisfação",
+   "complemento_do_titulo": null,
+   "ocasiao": "Quarto domingo do Advento",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "B",
+   "decisao": "P1",
+   "situacao": "calendario",
+   "liturgicas": [
+    {
+     "chaves": [
+      "ADV-4-domingo-A",
+      "ADV-4-domingo-B",
+      "ADV-4-domingo-C"
+     ],
+     "descricao": "Título na edição de 1883: «Quarto domingo do Advento».",
+     "fundamento": "O mesmo domingo, com o mesmo nome, nos três anos. Classe B do estudo; decisão P1 do responsável, opção (a)."
+    }
+   ]
+  },
+  {
+   "codigo": "v05",
+   "numero": 5,
+   "titulo": "Sobre o Mistério",
+   "complemento_do_titulo": null,
+   "ocasiao": "Para o dia de Natal",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "A",
+   "decisao": null,
+   "situacao": "calendario",
+   "liturgicas": [
+    {
+     "celebracao": "natal",
+     "descricao": "Título na edição de 1883: «Para o dia de Natal».",
+     "fundamento": "A celebração do título existe no calendário de hoje. Classe A do estudo."
+    }
+   ]
+  },
+  {
+   "codigo": "v06",
+   "numero": 6,
+   "titulo": "Sobre o Mistério",
+   "complemento_do_titulo": "Segundo sermão",
+   "ocasiao": "Para o dia de Natal",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "A",
+   "decisao": null,
+   "situacao": "calendario",
+   "liturgicas": [
+    {
+     "celebracao": "natal",
+     "descricao": "Título na edição de 1883: «Para o dia de Natal».",
+     "fundamento": "A celebração do título existe no calendário de hoje. Classe A do estudo."
+    }
+   ]
+  },
+  {
+   "codigo": "v07",
+   "numero": 7,
+   "titulo": "Primeiro domingo do ano",
+   "complemento_do_titulo": null,
+   "ocasiao": "Primeiro domingo do ano",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "D",
+   "decisao": "P9",
+   "situacao": "calendario",
+   "liturgicas": [
+    {
+     "primeiro_domingo_de_janeiro": true,
+     "descricao": "Título na edição de 1883: «Primeiro domingo do ano».",
+     "fundamento": "O dia do título, o primeiro domingo do ano, existe hoje. Classe D do estudo; decisão P9 do responsável, opção (a).",
+     "observacao_historica": "No calendário de hoje, o primeiro domingo de janeiro é quase sempre a Epifania do Senhor (no Brasil, no domingo entre 2 e 8 de janeiro); quando 1º de janeiro cai num domingo, é a solenidade de Santa Maria, Mãe de Deus."
+    }
+   ]
+  },
+  {
+   "codigo": "v08",
+   "numero": 8,
+   "titulo": "Epifania",
+   "complemento_do_titulo": null,
+   "ocasiao": "Epifania",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "A",
+   "decisao": null,
+   "situacao": "calendario",
+   "liturgicas": [
+    {
+     "celebracao": "epifania",
+     "descricao": "Título na edição de 1883: «Epifania».",
+     "fundamento": "A celebração do título existe no calendário de hoje. Classe A do estudo."
+    }
+   ]
+  },
+  {
+   "codigo": "v09",
+   "numero": 9,
+   "titulo": "Sobre o Matrimônio",
+   "complemento_do_titulo": null,
+   "ocasiao": "Segundo domingo depois da Epifania",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "NAT-jan07",
+     "dia_antigo": "EPI2",
+     "evangelho_do_dia_antigo": "Jo 2,1-11"
+    },
+    {
+     "leituras": "TC-2-domingo-C",
+     "dia_antigo": "EPI2",
+     "evangelho_do_dia_antigo": "Jo 2,1-11"
+    },
+    {
+     "leituras": "santo:NSAparecida",
+     "dia_antigo": "EPI2",
+     "evangelho_do_dia_antigo": "Jo 2,1-11"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Jo 2,1-11) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v10",
+   "numero": 10,
+   "titulo": "Sobre a oração de um pecador que não quer deixar o pecado",
+   "complemento_do_titulo": null,
+   "ocasiao": "Terceiro domingo depois da Epifania",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "ADV-1-segunda",
+     "dia_antigo": "EPI3",
+     "evangelho_do_dia_antigo": "Mt 8,1-13"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Mt 8,1-13) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v11",
+   "numero": 11,
+   "titulo": "Sobre o inferno dos cristãos",
+   "complemento_do_titulo": null,
+   "ocasiao": "Terceiro domingo depois da Epifania",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "ADV-1-segunda",
+     "dia_antigo": "EPI3",
+     "evangelho_do_dia_antigo": "Mt 8,1-13"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Mt 8,1-13) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v12",
+   "numero": 12,
+   "titulo": "Sobre os inimigos da nossa salvação",
+   "complemento_do_titulo": null,
+   "ocasiao": "Quarto domingo depois da Epifania",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "TC-13-terca-I",
+     "dia_antigo": "EPI4",
+     "evangelho_do_dia_antigo": "Mt 8,23-27"
+    },
+    {
+     "leituras": "TC-13-terca-II",
+     "dia_antigo": "EPI4",
+     "evangelho_do_dia_antigo": "Mt 8,23-27"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Mt 8,23-27) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v13",
+   "numero": 13,
+   "titulo": "Sobre a palavra de Deus",
+   "complemento_do_titulo": null,
+   "ocasiao": "Sexagésima",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "TC-24-sabado-I",
+     "dia_antigo": "SEXA",
+     "evangelho_do_dia_antigo": "Lc 8,4-15"
+    },
+    {
+     "leituras": "TC-24-sabado-II",
+     "dia_antigo": "SEXA",
+     "evangelho_do_dia_antigo": "Lc 8,4-15"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Lc 8,4-15) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v14",
+   "numero": 14,
+   "titulo": "Sobre a Penitência",
+   "complemento_do_titulo": null,
+   "ocasiao": "Quarta-feira de Cinzas",
+   "titulo_da_edicao": "1893",
+   "inedito": true,
+   "classe": "A",
+   "decisao": null,
+   "situacao": "calendario",
+   "liturgicas": [
+    {
+     "celebracao": "cinzas",
+     "descricao": "Título na edição de 1893: «Quarta-feira de Cinzas».",
+     "fundamento": "A celebração do título existe no calendário de hoje. Classe A do estudo."
+    }
+   ]
+  },
+  {
+   "codigo": "v15",
+   "numero": 15,
+   "titulo": "Sobre as Tentações",
+   "complemento_do_titulo": null,
+   "ocasiao": "Primeiro domingo da Quaresma",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "B",
+   "decisao": "P1",
+   "situacao": "calendario",
+   "liturgicas": [
+    {
+     "chaves": [
+      "QUA-1-domingo-A",
+      "QUA-1-domingo-B",
+      "QUA-1-domingo-C"
+     ],
+     "descricao": "Título na edição de 1883: «Primeiro domingo da Quaresma».",
+     "fundamento": "O mesmo domingo, com o mesmo nome, nos três anos. Classe B do estudo; decisão P1 do responsável, opção (a)."
+    }
+   ]
+  },
+  {
+   "codigo": "v16",
+   "numero": 16,
+   "titulo": "Sobre as Indulgências",
+   "complemento_do_titulo": null,
+   "ocasiao": "Primeiro domingo da Quaresma",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "B",
+   "decisao": "P1",
+   "situacao": "calendario",
+   "liturgicas": [
+    {
+     "chaves": [
+      "QUA-1-domingo-A",
+      "QUA-1-domingo-B",
+      "QUA-1-domingo-C"
+     ],
+     "descricao": "Título na edição de 1883: «Primeiro domingo da Quaresma».",
+     "fundamento": "O mesmo domingo, com o mesmo nome, nos três anos. Classe B do estudo; decisão P1 do responsável, opção (a)."
+    }
+   ]
+  },
+  {
+   "codigo": "v17",
+   "numero": 17,
+   "titulo": "Sobre a esmola",
+   "complemento_do_titulo": null,
+   "ocasiao": "Segundo domingo da Quaresma",
+   "titulo_da_edicao": "1893",
+   "inedito": true,
+   "classe": "B",
+   "decisao": "P1",
+   "situacao": "calendario",
+   "liturgicas": [
+    {
+     "chaves": [
+      "QUA-2-domingo-A",
+      "QUA-2-domingo-B",
+      "QUA-2-domingo-C"
+     ],
+     "descricao": "Título na edição de 1893: «Segundo domingo da Quaresma».",
+     "fundamento": "O mesmo domingo, com o mesmo nome, nos três anos. Classe B do estudo; decisão P1 do responsável, opção (a)."
+    }
+   ]
+  },
+  {
+   "codigo": "v18",
+   "numero": 18,
+   "titulo": "Sobre a morte do pecador",
+   "complemento_do_titulo": "Inacabado",
+   "ocasiao": "Quarto domingo da Quaresma",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "B",
+   "decisao": "P1",
+   "situacao": "calendario",
+   "liturgicas": [
+    {
+     "chaves": [
+      "QUA-4-domingo-A",
+      "QUA-4-domingo-B",
+      "QUA-4-domingo-C"
+     ],
+     "descricao": "Título na edição de 1883: «Quarto domingo da Quaresma».",
+     "fundamento": "O mesmo domingo, com o mesmo nome, nos três anos. Classe B do estudo; decisão P1 do responsável, opção (a)."
+    }
+   ]
+  },
+  {
+   "codigo": "v19",
+   "numero": 19,
+   "titulo": "Adiamento da Conversão",
+   "complemento_do_titulo": null,
+   "ocasiao": "Quarto domingo da Quaresma",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "B",
+   "decisao": "P1",
+   "situacao": "calendario",
+   "liturgicas": [
+    {
+     "chaves": [
+      "QUA-4-domingo-A",
+      "QUA-4-domingo-B",
+      "QUA-4-domingo-C"
+     ],
+     "descricao": "Título na edição de 1883: «Quarto domingo da Quaresma».",
+     "fundamento": "O mesmo domingo, com o mesmo nome, nos três anos. Classe B do estudo; decisão P1 do responsável, opção (a)."
+    }
+   ]
+  },
+  {
+   "codigo": "v20",
+   "numero": 20,
+   "titulo": "Sobre a Contrição",
+   "complemento_do_titulo": null,
+   "ocasiao": "Domingo da Paixão",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "B2",
+   "decisao": "P2",
+   "situacao": "calendario",
+   "liturgicas": [
+    {
+     "chaves": [
+      "QUA-5-domingo-A",
+      "QUA-5-domingo-B",
+      "QUA-5-domingo-C"
+     ],
+     "descricao": "Título na edição de 1883: «Domingo da Paixão».",
+     "fundamento": "O mesmo domingo no ano litúrgico, hoje com outro nome ou número, nos três anos. Classe B2 do estudo; decisão P2 do responsável, opção (a).",
+     "observacao_historica": "No calendário antigo, o domingo da Paixão é o que vem antes do Domingo de Ramos: no calendário de hoje, o 5º domingo da Quaresma. Hoje, «Domingo da Paixão» é o nome do Domingo de Ramos."
+    }
+   ]
+  },
+  {
+   "codigo": "v21",
+   "numero": 21,
+   "titulo": "Quinta-feira Santa",
+   "complemento_do_titulo": null,
+   "ocasiao": "Quinta-feira Santa",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "A",
+   "decisao": null,
+   "situacao": "calendario",
+   "liturgicas": [
+    {
+     "celebracao": "ceiadosenhor",
+     "descricao": "Título na edição de 1883: «Quinta-feira Santa».",
+     "fundamento": "A celebração do título existe no calendário de hoje. Classe A do estudo."
+    }
+   ]
+  },
+  {
+   "codigo": "v22",
+   "numero": 22,
+   "titulo": "O pecado renova a paixão de Jesus Cristo",
+   "complemento_do_titulo": null,
+   "ocasiao": "Sexta-feira Santa",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "A",
+   "decisao": null,
+   "situacao": "calendario",
+   "liturgicas": [
+    {
+     "celebracao": "paixaodosenhor",
+     "descricao": "Título na edição de 1883: «Sexta-feira Santa».",
+     "fundamento": "A celebração do título existe no calendário de hoje. Classe A do estudo."
+    }
+   ]
+  },
+  {
+   "codigo": "v23",
+   "numero": 23,
+   "titulo": "Sobre a Confissão pascal",
+   "complemento_do_titulo": null,
+   "ocasiao": "Domingo de Quasímodo",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "B2",
+   "decisao": "P2",
+   "situacao": "calendario",
+   "liturgicas": [
+    {
+     "chaves": [
+      "divinamisericordia-A",
+      "divinamisericordia-B",
+      "divinamisericordia-C"
+     ],
+     "descricao": "Título na edição de 1883: «Domingo de Quasímodo».",
+     "fundamento": "O mesmo domingo no ano litúrgico, hoje com outro nome ou número, nos três anos. Classe B2 do estudo; decisão P2 do responsável, opção (a).",
+     "observacao_historica": "O domingo de Quasímodo é o domingo depois da Páscoa: no calendário de hoje, o 2º domingo da Páscoa (da Divina Misericórdia)."
+    }
+   ]
+  },
+  {
+   "codigo": "v24",
+   "numero": 24,
+   "titulo": "Sobre a Perseverança",
+   "complemento_do_titulo": null,
+   "ocasiao": "Segundo domingo depois da Páscoa",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "B2",
+   "decisao": "P2",
+   "situacao": "calendario",
+   "liturgicas": [
+    {
+     "chaves": [
+      "PAS-3-domingo-A",
+      "PAS-3-domingo-B",
+      "PAS-3-domingo-C"
+     ],
+     "descricao": "Título na edição de 1883: «Segundo domingo depois da Páscoa».",
+     "fundamento": "O mesmo domingo no ano litúrgico, hoje com outro nome ou número, nos três anos. Classe B2 do estudo; decisão P2 do responsável, opção (a).",
+     "observacao_historica": "O calendário antigo contava os domingos «depois da Páscoa»; o de hoje conta o próprio domingo da Páscoa como o 1º do tempo pascal. O 2º domingo depois da Páscoa é hoje o 3º domingo da Páscoa."
+    }
+   ]
+  },
+  {
+   "codigo": "v25",
+   "numero": 25,
+   "titulo": "Sobre as Aflições",
+   "complemento_do_titulo": null,
+   "ocasiao": "Terceiro domingo depois da Páscoa",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "B2",
+   "decisao": "P2",
+   "situacao": "calendario",
+   "liturgicas": [
+    {
+     "chaves": [
+      "PAS-4-domingo-A",
+      "PAS-4-domingo-B",
+      "PAS-4-domingo-C"
+     ],
+     "descricao": "Título na edição de 1883: «Terceiro domingo depois da Páscoa».",
+     "fundamento": "O mesmo domingo no ano litúrgico, hoje com outro nome ou número, nos três anos. Classe B2 do estudo; decisão P2 do responsável, opção (a).",
+     "observacao_historica": "O calendário antigo contava os domingos «depois da Páscoa»; o de hoje conta o próprio domingo da Páscoa como o 1º do tempo pascal. O 3º domingo depois da Páscoa é hoje o 4º domingo da Páscoa."
+    }
+   ]
+  },
+  {
+   "codigo": "v26",
+   "numero": 26,
+   "titulo": "Sobre a Oração",
+   "complemento_do_titulo": null,
+   "ocasiao": "Quinto domingo depois da Páscoa",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "B2",
+   "decisao": "P2",
+   "situacao": "calendario",
+   "liturgicas": [
+    {
+     "chaves": [
+      "PAS-6-domingo-A",
+      "PAS-6-domingo-B",
+      "PAS-6-domingo-C"
+     ],
+     "descricao": "Título na edição de 1883: «Quinto domingo depois da Páscoa».",
+     "fundamento": "O mesmo domingo no ano litúrgico, hoje com outro nome ou número, nos três anos. Classe B2 do estudo; decisão P2 do responsável, opção (a).",
+     "observacao_historica": "O calendário antigo contava os domingos «depois da Páscoa»; o de hoje conta o próprio domingo da Páscoa como o 1º do tempo pascal. O 5º domingo depois da Páscoa é hoje o 6º domingo da Páscoa."
+    }
+   ]
+  },
+  {
+   "codigo": "v27",
+   "numero": 27,
+   "titulo": "Sobre as Rogações, as Procissões, a Abstinência e as Quatro Têmporas",
+   "complemento_do_titulo": null,
+   "ocasiao": null,
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "D",
+   "decisao": "P8",
+   "situacao": "catalogo",
+   "motivo_catalogo": "O título não indica um dia; as Rogações e as Quatro Têmporas não estão no calendário de hoje. Decisão P8 do responsável."
+  },
+  {
+   "codigo": "v28",
+   "numero": 28,
+   "titulo": "Para o dia da Ascensão",
+   "complemento_do_titulo": null,
+   "ocasiao": "Para o dia da Ascensão",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "A",
+   "decisao": null,
+   "situacao": "calendario",
+   "liturgicas": [
+    {
+     "celebracao": "ascensaodosenhor",
+     "descricao": "Título na edição de 1883: «Para o dia da Ascensão».",
+     "fundamento": "A celebração do título existe no calendário de hoje. Classe A do estudo."
+    }
+   ]
+  },
+  {
+   "codigo": "v29",
+   "numero": 29,
+   "titulo": "Corpus Christi",
+   "complemento_do_titulo": null,
+   "ocasiao": "Corpus Christi",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "A",
+   "decisao": null,
+   "situacao": "calendario",
+   "liturgicas": [
+    {
+     "celebracao": "corpuschristi",
+     "descricao": "Título na edição de 1883: «Corpus Christi».",
+     "fundamento": "A celebração do título existe no calendário de hoje. Classe A do estudo."
+    }
+   ]
+  },
+  {
+   "codigo": "v30",
+   "numero": 30,
+   "titulo": "Sobre a santa Missa",
+   "complemento_do_titulo": null,
+   "ocasiao": "Segundo domingo depois de Pentecostes",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "TC-31-terca-I",
+     "dia_antigo": "PENT2",
+     "evangelho_do_dia_antigo": "Lc 14,16-24"
+    },
+    {
+     "leituras": "TC-31-terca-II",
+     "dia_antigo": "PENT2",
+     "evangelho_do_dia_antigo": "Lc 14,16-24"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Lc 14,16-24) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v31",
+   "numero": 31,
+   "titulo": "Sobre a misericórdia de Deus",
+   "complemento_do_titulo": null,
+   "ocasiao": "Terceiro domingo depois de Pentecostes",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "TC-24-domingo-C",
+     "dia_antigo": "PENT3",
+     "evangelho_do_dia_antigo": "Lc 15,1-10"
+    },
+    {
+     "leituras": "TC-31-quinta-I",
+     "dia_antigo": "PENT3",
+     "evangelho_do_dia_antigo": "Lc 15,1-10"
+    },
+    {
+     "leituras": "TC-31-quinta-II",
+     "dia_antigo": "PENT3",
+     "evangelho_do_dia_antigo": "Lc 15,1-10"
+    },
+    {
+     "leituras": "scj-C",
+     "dia_antigo": "PENT3",
+     "evangelho_do_dia_antigo": "Lc 15,1-10"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Lc 15,1-10) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v32",
+   "numero": 32,
+   "titulo": "Sobre a misericórdia de Deus para com o Pecador",
+   "complemento_do_titulo": null,
+   "ocasiao": "Terceiro domingo depois de Pentecostes",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "TC-24-domingo-C",
+     "dia_antigo": "PENT3",
+     "evangelho_do_dia_antigo": "Lc 15,1-10"
+    },
+    {
+     "leituras": "TC-31-quinta-I",
+     "dia_antigo": "PENT3",
+     "evangelho_do_dia_antigo": "Lc 15,1-10"
+    },
+    {
+     "leituras": "TC-31-quinta-II",
+     "dia_antigo": "PENT3",
+     "evangelho_do_dia_antigo": "Lc 15,1-10"
+    },
+    {
+     "leituras": "scj-C",
+     "dia_antigo": "PENT3",
+     "evangelho_do_dia_antigo": "Lc 15,1-10"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Lc 15,1-10) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v33",
+   "numero": 33,
+   "titulo": "Sobre a Esperança",
+   "complemento_do_titulo": null,
+   "ocasiao": "Quarto domingo depois de Pentecostes",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "TC-22-quinta-I",
+     "dia_antigo": "PENT4",
+     "evangelho_do_dia_antigo": "Lc 5,1-11"
+    },
+    {
+     "leituras": "TC-22-quinta-II",
+     "dia_antigo": "PENT4",
+     "evangelho_do_dia_antigo": "Lc 5,1-11"
+    },
+    {
+     "leituras": "TC-5-domingo-C",
+     "dia_antigo": "PENT4",
+     "evangelho_do_dia_antigo": "Lc 5,1-11"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Lc 5,1-11) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v34",
+   "numero": 34,
+   "titulo": "Sobre o segundo Mandamento de Deus",
+   "complemento_do_titulo": null,
+   "ocasiao": "Quinto domingo depois de Pentecostes",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "QUA-1-sexta",
+     "dia_antigo": "PENT5",
+     "evangelho_do_dia_antigo": "Mt 5,20-24"
+    },
+    {
+     "leituras": "TC-10-quinta-I",
+     "dia_antigo": "PENT5",
+     "evangelho_do_dia_antigo": "Mt 5,20-24"
+    },
+    {
+     "leituras": "TC-10-quinta-II",
+     "dia_antigo": "PENT5",
+     "evangelho_do_dia_antigo": "Mt 5,20-24"
+    },
+    {
+     "leituras": "TC-6-domingo-A",
+     "dia_antigo": "PENT5",
+     "evangelho_do_dia_antigo": "Mt 5,20-24"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Mt 5,20-24) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v35",
+   "numero": 35,
+   "titulo": "Sobre a Comunhão",
+   "complemento_do_titulo": null,
+   "ocasiao": "Sexto domingo depois de Pentecostes",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "TC-5-sabado-I",
+     "dia_antigo": "PENT6",
+     "evangelho_do_dia_antigo": "Mc 8,1-9"
+    },
+    {
+     "leituras": "TC-5-sabado-II",
+     "dia_antigo": "PENT6",
+     "evangelho_do_dia_antigo": "Mc 8,1-9"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Mc 8,1-9) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v36",
+   "numero": 36,
+   "titulo": "Sobre a falsa e a verdadeira Virtude",
+   "complemento_do_titulo": null,
+   "ocasiao": "Sétimo domingo depois de Pentecostes",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "TC-12-quarta-I",
+     "dia_antigo": "PENT7",
+     "evangelho_do_dia_antigo": "Mt 7,15-21"
+    },
+    {
+     "leituras": "TC-12-quarta-II",
+     "dia_antigo": "PENT7",
+     "evangelho_do_dia_antigo": "Mt 7,15-21"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Mt 7,15-21) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v37",
+   "numero": 37,
+   "titulo": "Sobre a Mentira",
+   "complemento_do_titulo": null,
+   "ocasiao": "Sétimo domingo depois de Pentecostes",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "TC-12-quarta-I",
+     "dia_antigo": "PENT7",
+     "evangelho_do_dia_antigo": "Mt 7,15-21"
+    },
+    {
+     "leituras": "TC-12-quarta-II",
+     "dia_antigo": "PENT7",
+     "evangelho_do_dia_antigo": "Mt 7,15-21"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Mt 7,15-21) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v38",
+   "numero": 38,
+   "titulo": "Sobre a necessidade de fazer boas obras",
+   "complemento_do_titulo": null,
+   "ocasiao": "Sétimo domingo depois de Pentecostes",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "TC-12-quarta-I",
+     "dia_antigo": "PENT7",
+     "evangelho_do_dia_antigo": "Mt 7,15-21"
+    },
+    {
+     "leituras": "TC-12-quarta-II",
+     "dia_antigo": "PENT7",
+     "evangelho_do_dia_antigo": "Mt 7,15-21"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Mt 7,15-21) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v39",
+   "numero": 39,
+   "titulo": "Sobre o juízo particular",
+   "complemento_do_titulo": null,
+   "ocasiao": "Oitavo domingo depois de Pentecostes",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "TC-25-domingo-C",
+     "dia_antigo": "PENT8",
+     "evangelho_do_dia_antigo": "Lc 16,1-9"
+    },
+    {
+     "leituras": "TC-31-sexta-I",
+     "dia_antigo": "PENT8",
+     "evangelho_do_dia_antigo": "Lc 16,1-9"
+    },
+    {
+     "leituras": "TC-31-sexta-II",
+     "dia_antigo": "PENT8",
+     "evangelho_do_dia_antigo": "Lc 16,1-9"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Lc 16,1-9) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v40",
+   "numero": 40,
+   "titulo": "Sobre as lágrimas de Jesus Cristo",
+   "complemento_do_titulo": null,
+   "ocasiao": "Nono domingo depois de Pentecostes",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "TC-33-quinta-I",
+     "dia_antigo": "PENT9",
+     "evangelho_do_dia_antigo": "Lc 19,41-47"
+    },
+    {
+     "leituras": "TC-33-quinta-II",
+     "dia_antigo": "PENT9",
+     "evangelho_do_dia_antigo": "Lc 19,41-47"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Lc 19,41-47) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v41",
+   "numero": 41,
+   "titulo": "Sobre o Orgulho",
+   "complemento_do_titulo": null,
+   "ocasiao": "Décimo domingo depois de Pentecostes",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "QUA-3-sabado",
+     "dia_antigo": "PENT10",
+     "evangelho_do_dia_antigo": "Lc 18,9-14"
+    },
+    {
+     "leituras": "TC-30-domingo-C",
+     "dia_antigo": "PENT10",
+     "evangelho_do_dia_antigo": "Lc 18,9-14"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Lc 18,9-14) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v42",
+   "numero": 42,
+   "titulo": "Sobre o Juízo temerário",
+   "complemento_do_titulo": null,
+   "ocasiao": "Décimo primeiro domingo depois de Pentecostes",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "TC-23-domingo-B",
+     "dia_antigo": "PENT11",
+     "evangelho_do_dia_antigo": "Mc 7,31-37"
+    },
+    {
+     "leituras": "TC-5-sexta-I",
+     "dia_antigo": "PENT11",
+     "evangelho_do_dia_antigo": "Mc 7,31-37"
+    },
+    {
+     "leituras": "TC-5-sexta-II",
+     "dia_antigo": "PENT11",
+     "evangelho_do_dia_antigo": "Mc 7,31-37"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Mc 7,31-37) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v43",
+   "numero": 43,
+   "titulo": "Sobre a Maledicência",
+   "complemento_do_titulo": null,
+   "ocasiao": "Décimo primeiro domingo depois de Pentecostes",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "TC-23-domingo-B",
+     "dia_antigo": "PENT11",
+     "evangelho_do_dia_antigo": "Mc 7,31-37"
+    },
+    {
+     "leituras": "TC-5-sexta-I",
+     "dia_antigo": "PENT11",
+     "evangelho_do_dia_antigo": "Mc 7,31-37"
+    },
+    {
+     "leituras": "TC-5-sexta-II",
+     "dia_antigo": "PENT11",
+     "evangelho_do_dia_antigo": "Mc 7,31-37"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Mc 7,31-37) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v44",
+   "numero": 44,
+   "titulo": "Sobre os pecados escondidos na confissão",
+   "complemento_do_titulo": null,
+   "ocasiao": "Décimo primeiro domingo depois de Pentecostes",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "TC-23-domingo-B",
+     "dia_antigo": "PENT11",
+     "evangelho_do_dia_antigo": "Mc 7,31-37"
+    },
+    {
+     "leituras": "TC-5-sexta-I",
+     "dia_antigo": "PENT11",
+     "evangelho_do_dia_antigo": "Mc 7,31-37"
+    },
+    {
+     "leituras": "TC-5-sexta-II",
+     "dia_antigo": "PENT11",
+     "evangelho_do_dia_antigo": "Mc 7,31-37"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Mc 7,31-37) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v45",
+   "numero": 45,
+   "titulo": "Sobre o primeiro Mandamento de Deus",
+   "complemento_do_titulo": null,
+   "ocasiao": "Décimo segundo domingo depois de Pentecostes",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "TC-15-domingo-C",
+     "dia_antigo": "PENT12",
+     "evangelho_do_dia_antigo": "Lc 10,23-37"
+    },
+    {
+     "leituras": "TC-27-segunda-I",
+     "dia_antigo": "PENT12",
+     "evangelho_do_dia_antigo": "Lc 10,23-37"
+    },
+    {
+     "leituras": "TC-27-segunda-II",
+     "dia_antigo": "PENT12",
+     "evangelho_do_dia_antigo": "Lc 10,23-37"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Lc 10,23-37) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v46",
+   "numero": 46,
+   "titulo": "Sobre o primeiro Mandamento de Deus",
+   "complemento_do_titulo": "Segundo sermão",
+   "ocasiao": "Décimo segundo domingo depois de Pentecostes",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "TC-15-domingo-C",
+     "dia_antigo": "PENT12",
+     "evangelho_do_dia_antigo": "Lc 10,23-37"
+    },
+    {
+     "leituras": "TC-27-segunda-I",
+     "dia_antigo": "PENT12",
+     "evangelho_do_dia_antigo": "Lc 10,23-37"
+    },
+    {
+     "leituras": "TC-27-segunda-II",
+     "dia_antigo": "PENT12",
+     "evangelho_do_dia_antigo": "Lc 10,23-37"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Lc 10,23-37) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v47",
+   "numero": 47,
+   "titulo": "Sobre o amor do próximo",
+   "complemento_do_titulo": "Terceiro sermão",
+   "ocasiao": "Décimo segundo domingo depois de Pentecostes",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "TC-15-domingo-C",
+     "dia_antigo": "PENT12",
+     "evangelho_do_dia_antigo": "Lc 10,23-37"
+    },
+    {
+     "leituras": "TC-27-segunda-I",
+     "dia_antigo": "PENT12",
+     "evangelho_do_dia_antigo": "Lc 10,23-37"
+    },
+    {
+     "leituras": "TC-27-segunda-II",
+     "dia_antigo": "PENT12",
+     "evangelho_do_dia_antigo": "Lc 10,23-37"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Lc 10,23-37) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v48",
+   "numero": 48,
+   "titulo": "Sobre a Absolvição",
+   "complemento_do_titulo": null,
+   "ocasiao": "Décimo terceiro domingo depois de Pentecostes",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "TC-28-domingo-C",
+     "dia_antigo": "PENT13",
+     "evangelho_do_dia_antigo": "Lc 17,11-19"
+    },
+    {
+     "leituras": "TC-32-quarta-I",
+     "dia_antigo": "PENT13",
+     "evangelho_do_dia_antigo": "Lc 17,11-19"
+    },
+    {
+     "leituras": "TC-32-quarta-II",
+     "dia_antigo": "PENT13",
+     "evangelho_do_dia_antigo": "Lc 17,11-19"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Lc 17,11-19) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v49",
+   "numero": 49,
+   "titulo": "Sobre o serviço de Deus",
+   "complemento_do_titulo": null,
+   "ocasiao": "Décimo quarto domingo depois de Pentecostes",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "TC-11-sabado-I",
+     "dia_antigo": "PENT14",
+     "evangelho_do_dia_antigo": "Mt 6,24-33"
+    },
+    {
+     "leituras": "TC-11-sabado-II",
+     "dia_antigo": "PENT14",
+     "evangelho_do_dia_antigo": "Mt 6,24-33"
+    },
+    {
+     "leituras": "TC-8-domingo-A",
+     "dia_antigo": "PENT14",
+     "evangelho_do_dia_antigo": "Mt 6,24-33"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Mt 6,24-33) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v50",
+   "numero": 50,
+   "titulo": "Sobre o Mundo",
+   "complemento_do_titulo": null,
+   "ocasiao": "Décimo quarto domingo depois de Pentecostes",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "TC-11-sabado-I",
+     "dia_antigo": "PENT14",
+     "evangelho_do_dia_antigo": "Mt 6,24-33"
+    },
+    {
+     "leituras": "TC-11-sabado-II",
+     "dia_antigo": "PENT14",
+     "evangelho_do_dia_antigo": "Mt 6,24-33"
+    },
+    {
+     "leituras": "TC-8-domingo-A",
+     "dia_antigo": "PENT14",
+     "evangelho_do_dia_antigo": "Mt 6,24-33"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Mt 6,24-33) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v51",
+   "numero": 51,
+   "titulo": "Sobre o pensamento da morte",
+   "complemento_do_titulo": null,
+   "ocasiao": "Décimo quinto domingo depois de Pentecostes",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "TC-10-domingo-C",
+     "dia_antigo": "PENT15",
+     "evangelho_do_dia_antigo": "Lc 7,11-16"
+    },
+    {
+     "leituras": "TC-24-terca-I",
+     "dia_antigo": "PENT15",
+     "evangelho_do_dia_antigo": "Lc 7,11-16"
+    },
+    {
+     "leituras": "TC-24-terca-II",
+     "dia_antigo": "PENT15",
+     "evangelho_do_dia_antigo": "Lc 7,11-16"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Lc 7,11-16) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v52",
+   "numero": 52,
+   "titulo": "Sobre a Humildade",
+   "complemento_do_titulo": null,
+   "ocasiao": "Décimo sexto domingo depois de Pentecostes",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "TC-30-sabado-I",
+     "dia_antigo": "PENT16",
+     "evangelho_do_dia_antigo": "Lc 14,1-11"
+    },
+    {
+     "leituras": "TC-30-sabado-II",
+     "dia_antigo": "PENT16",
+     "evangelho_do_dia_antigo": "Lc 14,1-11"
+    },
+    {
+     "leituras": "TC-30-sexta-I",
+     "dia_antigo": "PENT16",
+     "evangelho_do_dia_antigo": "Lc 14,1-11"
+    },
+    {
+     "leituras": "TC-30-sexta-II",
+     "dia_antigo": "PENT16",
+     "evangelho_do_dia_antigo": "Lc 14,1-11"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Lc 14,1-11) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v53",
+   "numero": 53,
+   "titulo": "Sobre o amor de Deus",
+   "complemento_do_titulo": null,
+   "ocasiao": "Décimo sétimo domingo depois de Pentecostes",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "TC-20-sexta-I",
+     "dia_antigo": "PENT17",
+     "evangelho_do_dia_antigo": "Mt 22,34-46"
+    },
+    {
+     "leituras": "TC-20-sexta-II",
+     "dia_antigo": "PENT17",
+     "evangelho_do_dia_antigo": "Mt 22,34-46"
+    },
+    {
+     "leituras": "TC-30-domingo-A",
+     "dia_antigo": "PENT17",
+     "evangelho_do_dia_antigo": "Mt 22,34-46"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Mt 22,34-46) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v54",
+   "numero": 54,
+   "titulo": "Sobre a Caridade",
+   "complemento_do_titulo": "Fragmentos",
+   "ocasiao": "Décimo sétimo domingo depois de Pentecostes",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "TC-20-sexta-I",
+     "dia_antigo": "PENT17",
+     "evangelho_do_dia_antigo": "Mt 22,34-46"
+    },
+    {
+     "leituras": "TC-20-sexta-II",
+     "dia_antigo": "PENT17",
+     "evangelho_do_dia_antigo": "Mt 22,34-46"
+    },
+    {
+     "leituras": "TC-30-domingo-A",
+     "dia_antigo": "PENT17",
+     "evangelho_do_dia_antigo": "Mt 22,34-46"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Mt 22,34-46) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v55",
+   "numero": 55,
+   "titulo": "Sobre a pureza",
+   "complemento_do_titulo": null,
+   "ocasiao": "Décimo sétimo domingo depois de Pentecostes",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "TC-20-sexta-I",
+     "dia_antigo": "PENT17",
+     "evangelho_do_dia_antigo": "Mt 22,34-46"
+    },
+    {
+     "leituras": "TC-20-sexta-II",
+     "dia_antigo": "PENT17",
+     "evangelho_do_dia_antigo": "Mt 22,34-46"
+    },
+    {
+     "leituras": "TC-30-domingo-A",
+     "dia_antigo": "PENT17",
+     "evangelho_do_dia_antigo": "Mt 22,34-46"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Mt 22,34-46) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v56",
+   "numero": 56,
+   "titulo": "Sobre a Tibieza",
+   "complemento_do_titulo": null,
+   "ocasiao": "Décimo oitavo domingo depois de Pentecostes",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "TC-13-quinta-I",
+     "dia_antigo": "PENT18",
+     "evangelho_do_dia_antigo": "Mt 9,1-8"
+    },
+    {
+     "leituras": "TC-13-quinta-II",
+     "dia_antigo": "PENT18",
+     "evangelho_do_dia_antigo": "Mt 9,1-8"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Mt 9,1-8) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v57",
+   "numero": 57,
+   "titulo": "Sobre a Inveja",
+   "complemento_do_titulo": null,
+   "ocasiao": "Décimo oitavo domingo depois de Pentecostes",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "TC-13-quinta-I",
+     "dia_antigo": "PENT18",
+     "evangelho_do_dia_antigo": "Mt 9,1-8"
+    },
+    {
+     "leituras": "TC-13-quinta-II",
+     "dia_antigo": "PENT18",
+     "evangelho_do_dia_antigo": "Mt 9,1-8"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Mt 9,1-8) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v58",
+   "numero": 58,
+   "titulo": "Sobre a Impureza",
+   "complemento_do_titulo": null,
+   "ocasiao": "Décimo nono domingo depois de Pentecostes",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "TC-20-quinta-I",
+     "dia_antigo": "PENT19",
+     "evangelho_do_dia_antigo": "Mt 22,1-14"
+    },
+    {
+     "leituras": "TC-20-quinta-II",
+     "dia_antigo": "PENT19",
+     "evangelho_do_dia_antigo": "Mt 22,1-14"
+    },
+    {
+     "leituras": "TC-28-domingo-A",
+     "dia_antigo": "PENT19",
+     "evangelho_do_dia_antigo": "Mt 22,1-14"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Mt 22,1-14) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v59",
+   "numero": 59,
+   "titulo": "Dever dos pais para com os filhos",
+   "complemento_do_titulo": null,
+   "ocasiao": "Vigésimo domingo depois de Pentecostes",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "QUA-4-segunda",
+     "dia_antigo": "PENT20",
+     "evangelho_do_dia_antigo": "Jo 4,46-53"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Jo 4,46-53) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v60",
+   "numero": 60,
+   "titulo": "Sobre a Embriaguez",
+   "complemento_do_titulo": null,
+   "ocasiao": "Vigésimo domingo depois de Pentecostes",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "QUA-4-segunda",
+     "dia_antigo": "PENT20",
+     "evangelho_do_dia_antigo": "Jo 4,46-53"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Jo 4,46-53) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v61",
+   "numero": 61,
+   "titulo": "Sobre a Cólera",
+   "complemento_do_titulo": null,
+   "ocasiao": "Vigésimo primeiro domingo depois de Pentecostes",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "QUA-3-terca",
+     "dia_antigo": "PENT21",
+     "evangelho_do_dia_antigo": "Mt 18,23-35"
+    },
+    {
+     "leituras": "TC-19-quinta-I",
+     "dia_antigo": "PENT21",
+     "evangelho_do_dia_antigo": "Mt 18,23-35"
+    },
+    {
+     "leituras": "TC-19-quinta-II",
+     "dia_antigo": "PENT21",
+     "evangelho_do_dia_antigo": "Mt 18,23-35"
+    },
+    {
+     "leituras": "TC-24-domingo-A",
+     "dia_antigo": "PENT21",
+     "evangelho_do_dia_antigo": "Mt 18,23-35"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Mt 18,23-35) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v62",
+   "numero": 62,
+   "titulo": "Sobre a Restituição",
+   "complemento_do_titulo": null,
+   "ocasiao": "Vigésimo segundo domingo depois de Pentecostes",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "TC-29-domingo-A",
+     "dia_antigo": "PENT22",
+     "evangelho_do_dia_antigo": "Mt 22,15-21"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Mt 22,15-21) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v63",
+   "numero": 63,
+   "titulo": "Sobre a morte do justo",
+   "complemento_do_titulo": null,
+   "ocasiao": "Vigésimo terceiro domingo depois de Pentecostes",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "C",
+   "decisao": "P3",
+   "situacao": "calendario",
+   "biblicas": [
+    {
+     "leituras": "TC-14-segunda-I",
+     "dia_antigo": "PENT23",
+     "evangelho_do_dia_antigo": "Mt 9,18-26"
+    },
+    {
+     "leituras": "TC-14-segunda-II",
+     "dia_antigo": "PENT23",
+     "evangelho_do_dia_antigo": "Mt 9,18-26"
+    }
+   ],
+   "fundamento_biblico": "Domingo que não existe mais; o Evangelho desse domingo no Missal Romano (Mt 9,18-26) é lido nestes dias, pelos limiares do site. Classe C do estudo; decisão P3 do responsável, opção (a)."
+  },
+  {
+   "codigo": "v64",
+   "numero": 64,
+   "titulo": "Sobre a Cruz",
+   "complemento_do_titulo": null,
+   "ocasiao": "3 de maio — Invenção da Santa Cruz",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "D",
+   "decisao": "P4",
+   "situacao": "catalogo",
+   "motivo_catalogo": "A Invenção da Santa Cruz (3 de maio, no título) não está no calendário de hoje; a Exaltação da Santa Cruz (14 de setembro) é outra festa. Decisão P4 do responsável."
+  },
+  {
+   "codigo": "v65",
+   "numero": 65,
+   "titulo": "Festa de São João Batista",
+   "complemento_do_titulo": null,
+   "ocasiao": "24 de junho — Festa de São João Batista",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "A",
+   "decisao": null,
+   "situacao": "calendario",
+   "liturgicas": [
+    {
+     "celebracao": "saojoao",
+     "descricao": "Título na edição de 1883: «24 de junho — Festa de São João Batista».",
+     "fundamento": "A celebração do título existe no calendário de hoje. Classe A do estudo."
+    }
+   ]
+  },
+  {
+   "codigo": "v66",
+   "numero": 66,
+   "titulo": "Sobre o martírio dos Macabeus",
+   "complemento_do_titulo": null,
+   "ocasiao": "1º de agosto",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "D",
+   "decisao": "P5",
+   "situacao": "catalogo",
+   "motivo_catalogo": "O martírio dos Macabeus (1º de agosto, no título) não tem celebração no calendário de hoje; nesse dia se celebra Santo Afonso Maria de Ligório. Decisão P5 do responsável."
+  },
+  {
+   "codigo": "v67",
+   "numero": 67,
+   "titulo": "Sobre as grandezas de Maria",
+   "complemento_do_titulo": null,
+   "ocasiao": "15 de agosto — Festa da Assunção da Santa Virgem",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "A",
+   "decisao": null,
+   "situacao": "calendario",
+   "liturgicas": [
+    {
+     "celebracao": "assuncao",
+     "descricao": "Título na edição de 1883: «15 de agosto — Festa da Assunção da Santa Virgem».",
+     "fundamento": "A celebração do título existe no calendário de hoje. Classe A do estudo."
+    }
+   ]
+  },
+  {
+   "codigo": "v68",
+   "numero": 68,
+   "titulo": "Festa da Natividade da Santa Virgem",
+   "complemento_do_titulo": null,
+   "ocasiao": "8 de setembro — Festa da Natividade da Santa Virgem",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "A",
+   "decisao": null,
+   "situacao": "calendario",
+   "liturgicas": [
+    {
+     "celebracao": "natividade",
+     "descricao": "Título na edição de 1883: «8 de setembro — Festa da Natividade da Santa Virgem».",
+     "fundamento": "A celebração do título existe no calendário de hoje. Classe A do estudo."
+    }
+   ]
+  },
+  {
+   "codigo": "v69",
+   "numero": 69,
+   "titulo": "Festa do Santo Rosário",
+   "complemento_do_titulo": null,
+   "ocasiao": "Primeiro domingo de outubro — Festa do Santo Rosário",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "D",
+   "decisao": "P6",
+   "situacao": "calendario",
+   "liturgicas": [
+    {
+     "celebracao": "NSRosario",
+     "descricao": "Título na edição de 1883: «Primeiro domingo de outubro — Festa do Santo Rosário».",
+     "fundamento": "A mesma festa em outra data. Classe D do estudo; decisão P6 do responsável, opção (a).",
+     "observacao_historica": "O título põe a festa no primeiro domingo de outubro; hoje Nossa Senhora do Rosário se celebra em 7 de outubro."
+    }
+   ]
+  },
+  {
+   "codigo": "v70",
+   "numero": 70,
+   "titulo": "Festa dos Santos Anjos da Guarda",
+   "complemento_do_titulo": null,
+   "ocasiao": "2 de outubro — Festa dos Santos Anjos da Guarda",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "A",
+   "decisao": null,
+   "situacao": "calendario",
+   "liturgicas": [
+    {
+     "celebracao": "anjos",
+     "descricao": "Título na edição de 1883: «2 de outubro — Festa dos Santos Anjos da Guarda».",
+     "fundamento": "A celebração do título existe no calendário de hoje. Classe A do estudo."
+    }
+   ]
+  },
+  {
+   "codigo": "v71",
+   "numero": 71,
+   "titulo": "Sobre a Santidade",
+   "complemento_do_titulo": null,
+   "ocasiao": "1º de novembro — Festa de Todos os Santos",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "A",
+   "decisao": null,
+   "situacao": "calendario",
+   "liturgicas": [
+    {
+     "celebracao": "todosossantos",
+     "descricao": "Título na edição de 1883: «1º de novembro — Festa de Todos os Santos».",
+     "fundamento": "A celebração do título existe no calendário de hoje. Classe A do estudo."
+    }
+   ]
+  },
+  {
+   "codigo": "v72",
+   "numero": 72,
+   "titulo": "Sobre o culto dos Santos e das santas Imagens",
+   "complemento_do_titulo": "Segundo sermão",
+   "ocasiao": "Festa de Todos os Santos",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "A",
+   "decisao": null,
+   "situacao": "calendario",
+   "liturgicas": [
+    {
+     "celebracao": "todosossantos",
+     "descricao": "Título na edição de 1883: «Festa de Todos os Santos».",
+     "fundamento": "A celebração do título existe no calendário de hoje. Classe A do estudo."
+    }
+   ]
+  },
+  {
+   "codigo": "v73",
+   "numero": 73,
+   "titulo": "Comemoração dos mortos",
+   "complemento_do_titulo": null,
+   "ocasiao": "2 de novembro — Comemoração dos mortos",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "A",
+   "decisao": null,
+   "situacao": "calendario",
+   "liturgicas": [
+    {
+     "celebracao": "fieisdefuntos",
+     "descricao": "Título na edição de 1883: «2 de novembro — Comemoração dos mortos».",
+     "fundamento": "A celebração do título existe no calendário de hoje. Classe A do estudo."
+    }
+   ]
+  },
+  {
+   "codigo": "v74",
+   "numero": 74,
+   "titulo": "Para o dia dos mortos",
+   "complemento_do_titulo": "Outro sermão",
+   "ocasiao": "Para o dia dos mortos",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "A",
+   "decisao": null,
+   "situacao": "calendario",
+   "liturgicas": [
+    {
+     "celebracao": "fieisdefuntos",
+     "descricao": "Título na edição de 1883: «Para o dia dos mortos».",
+     "fundamento": "A celebração do título existe no calendário de hoje. Classe A do estudo."
+    }
+   ]
+  },
+  {
+   "codigo": "v75",
+   "numero": 75,
+   "titulo": "Para a festa do santo padroeiro",
+   "complemento_do_titulo": null,
+   "ocasiao": "Para a festa do santo padroeiro",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "D",
+   "decisao": "P8",
+   "situacao": "catalogo",
+   "motivo_catalogo": "A festa do santo padroeiro muda de lugar para lugar, e o título não indica um dia. Decisão P8 do responsável."
+  },
+  {
+   "codigo": "v76",
+   "numero": 76,
+   "titulo": "Do respeito que se deve ter nas igrejas",
+   "complemento_do_titulo": null,
+   "ocasiao": "Para a festa da Dedicação",
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "D",
+   "decisao": "P7",
+   "situacao": "catalogo",
+   "motivo_catalogo": "O sermão é para a festa da dedicação da igreja do lugar, que não tem data fixa no calendário; a Dedicação da Basílica do Latrão é outra celebração. Decisão P7 do responsável."
+  },
+  {
+   "codigo": "v77",
+   "numero": 77,
+   "titulo": "Sobre a religião",
+   "complemento_do_titulo": null,
+   "ocasiao": null,
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "E",
+   "decisao": "P10",
+   "situacao": "catalogo",
+   "motivo_catalogo": "O título não indica ocasião, e o sermão não é ligado a um dia só pelo assunto. Decisão P10 do responsável."
+  },
+  {
+   "codigo": "v78",
+   "numero": 78,
+   "titulo": "Sobre a confirmação",
+   "complemento_do_titulo": null,
+   "ocasiao": null,
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "E",
+   "decisao": "P10",
+   "situacao": "catalogo",
+   "motivo_catalogo": "O título não indica ocasião, e o sermão não é ligado a um dia só pelo assunto. Decisão P10 do responsável."
+  },
+  {
+   "codigo": "v79",
+   "numero": 79,
+   "titulo": "Sobre a extrema-unção",
+   "complemento_do_titulo": null,
+   "ocasiao": null,
+   "titulo_da_edicao": "1883",
+   "inedito": false,
+   "classe": "E",
+   "decisao": "P10",
+   "situacao": "catalogo",
+   "motivo_catalogo": "O título não indica ocasião, e o sermão não é ligado a um dia só pelo assunto. Decisão P10 do responsável."
+  },
+  {
+   "codigo": "v80",
+   "numero": 80,
+   "titulo": "Sobre o exame de consciência",
+   "complemento_do_titulo": null,
+   "ocasiao": null,
+   "titulo_da_edicao": "1893",
+   "inedito": true,
+   "classe": "E",
+   "decisao": "P10",
+   "situacao": "catalogo",
+   "motivo_catalogo": "O título não indica ocasião, e o sermão não é ligado a um dia só pelo assunto. Decisão P10 do responsável."
+  },
+  {
+   "codigo": "v81",
+   "numero": 81,
+   "titulo": "Sobre as qualidades da confissão",
+   "complemento_do_titulo": null,
+   "ocasiao": null,
+   "titulo_da_edicao": "1893",
+   "inedito": true,
+   "classe": "E",
+   "decisao": "P10",
+   "situacao": "catalogo",
+   "motivo_catalogo": "O título não indica ocasião, e o sermão não é ligado a um dia só pelo assunto. Decisão P10 do responsável."
+  },
+  {
+   "codigo": "v82",
+   "numero": 82,
+   "titulo": "Sobre o pecado mortal",
+   "complemento_do_titulo": null,
+   "ocasiao": null,
+   "titulo_da_edicao": "1893",
+   "inedito": true,
+   "classe": "E",
+   "decisao": "P10",
+   "situacao": "catalogo",
+   "motivo_catalogo": "O título não indica ocasião, e o sermão não é ligado a um dia só pelo assunto. Decisão P10 do responsável."
+  },
+  {
+   "codigo": "v83",
+   "numero": 83,
+   "titulo": "Sobre a comunhão indigna",
+   "complemento_do_titulo": null,
+   "ocasiao": null,
+   "titulo_da_edicao": "1893",
+   "inedito": true,
+   "classe": "E",
+   "decisao": "P10",
+   "situacao": "catalogo",
+   "motivo_catalogo": "O título não indica ocasião, e o sermão não é ligado a um dia só pelo assunto. Decisão P10 do responsável."
+  },
+  {
+   "codigo": "v84",
+   "numero": 84,
+   "titulo": "Sobre os deveres dos pais",
+   "complemento_do_titulo": null,
+   "ocasiao": null,
+   "titulo_da_edicao": "1893",
+   "inedito": true,
+   "classe": "E",
+   "decisao": "P10",
+   "situacao": "catalogo",
+   "motivo_catalogo": "O título não indica ocasião, e o sermão não é ligado a um dia só pelo assunto. Decisão P10 do responsável."
+  },
+  {
+   "codigo": "v85",
+   "numero": 85,
+   "titulo": "Sobre as indulgências",
+   "complemento_do_titulo": null,
+   "ocasiao": null,
+   "titulo_da_edicao": "1893",
+   "inedito": true,
+   "classe": "E",
+   "decisao": "P10",
+   "situacao": "catalogo",
+   "motivo_catalogo": "O título não indica ocasião, e o sermão não é ligado a um dia só pelo assunto. Decisão P10 do responsável."
+  }
+ ]
+}

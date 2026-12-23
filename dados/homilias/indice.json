@@ -1,6 +1,6 @@
 {
   "_leia": [
-    "Homilias dos santos no site. As entradas de São Gregório Magno e de Santo Antônio de Pádua são GERADAS por ferramentas/homilias/aplicar_distribuicao.mjs a partir de dados/homilias/gregorio-magno/distribuicao.json e dados/homilias/antonio/distribuicao.json (decisões e justificativas); não as edite aqui.",
+    "Homilias dos santos no site. As entradas de São Gregório Magno, de Santo Antônio de Pádua e de São João Maria Vianney são GERADAS por ferramentas/homilias/aplicar_distribuicao.mjs a partir de dados/homilias/gregorio-magno/distribuicao.json, dados/homilias/antonio/distribuicao.json e dados/homilias/vianney/distribuicao.json (decisões e justificativas); não as edite aqui.",
     "estado: 'publicada' aparece no site; qualquer outro valor (ex.: 'suspensa') esconde a homilia sem apagar nada. 'previa' = preparada e não publicada: só aparece com a prévia ligada (endereço do site com ?previa), para conferência do responsável.",
     "ocasiao_nota: quando o lugar ou o dia da pregação (que a página mostra a partir do título da tradução, que segue Migne) não constam da edição crítica.",
     "situacao: 'calendario' (aparece na página do dia, nos dias das suas correspondências) ou 'catalogo' (só no catálogo geral, #/homilias, sem data litúrgica; motivo_catalogo diz por quê).",
@@ -21,6 +21,12 @@
       "titulo": "Presbítero e Doutor da Igreja",
       "datas": "1195–1231",
       "memoria": "13 de junho"
+    },
+    "joao-maria-vianney": {
+      "nome": "São João Maria Vianney",
+      "titulo": "Presbítero, Cura d’Ars",
+      "datas": "1786–1859",
+      "memoria": "4 de agosto"
     }
   },
   "obras": {
@@ -54,6 +60,21 @@
         "nota_editorial": "A tradução portuguesa de base foi obtida do Lírio Católico (liriocatolico.com.br), que não proíbe o uso de seu conteúdo e pede que seja citado como fonte. Segundo o próprio Lírio Católico, suas traduções são preparadas com auxílio de inteligência artificial a partir do latim, com o apoio de traduções existentes em outras línguas, entre elas o italiano, e passam por revisão humana. O projeto conferiu o texto com o latim da edição crítica (Centro Studi Antoniani, Pádua, 1979), revisou-o e corrigiu-o; os trechos traduzidos diretamente do latim pelo projeto são identificados um a um. O projeto não reivindica a autoria da tradução recebida e não tem vínculo institucional, parceria ou afiliação com o Lírio Católico."
       },
       "etapa_1": "As dez traduções próprias do programa de retradução (SD19-02, SM04-05, SD33-03, SD50-01, SD59-02, SM03-06, SD02-13, SD40-20, SD54-08 e SD61-09) foram conferidas frase a frase com o latim (auditoria complementar, revisão corretiva e reavaliação, 25 a 27/11/2026) e comparadas com a tradução da Vozes quanto a afastamentos do latim em comum, sem que se encontrasse nenhum; ainda precisam de revisão humana independente."
+    },
+    "vianney-sermons": {
+      "autor": "joao-maria-vianney",
+      "titulo": "Sermões",
+      "titulo_original": "Sermons",
+      "edicao": "Sermons du vénérable serviteur de Dieu Jean-Baptiste-Marie Vianney, curé d’Ars, 4 tomos. Paris, Victor Lecoffre; Lyon, Librairie chrétienne, 1883. Domínio público.",
+      "edicao_1893": "Os oito sermões que não estão na edição de 1883 (v14, v17, v80–v85) são da nova edição de 1893 (Delhomme et Briguet, Paris e Lyon), «augmentée de plusieurs sermons inédits».",
+      "digitalizacao": "Digitalização da edição de 1883: Bibliothèque Saint Libère (liberius.net), «Toute reproduction à but non lucratif est autorisée».",
+      "traducao": {
+        "credito": "Tradução do projeto Santa Homilia, feita do francês com inteligência artificial e conferida com o texto francês, parágrafo a parágrafo; nenhuma tradução portuguesa foi usada como base.",
+        "texto_frances": "O francês foi revisto, palavra por palavra, pela edição de 1883 (Etapa 1); nos oito sermões inéditos, conferido só com a transcrição da edição de 1893.",
+        "criterios": "Critérios e escolhas: dados/homilias/vianney/TRADUCAO.md e DIARIO-DA-TRADUCAO.md.",
+        "revisao_humana": "O texto ainda precisa de revisão humana independente."
+      },
+      "notas": "As notas trazem a origem: da edição de 1883, da edição de 1893 (quase todas, referências bíblicas acrescentadas pelos editores) ou do projeto."
     }
   },
   "homilias": [
@@ -5624,6 +5645,3220 @@
           "descricao": "Comenta o Evangelho deste dia: Jo 21,15-19. O sermão não foi pregado para este dia: a ligação é a leitura."
         }
       ]
+    },
+    {
+      "id": "vianney-v01",
+      "obra": "vianney-sermons",
+      "numero": 1,
+      "codigo": "v01",
+      "titulo": "Sobre o Juízo final",
+      "ocasiao": "Primeiro domingo do Advento",
+      "pericope": null,
+      "tomo": 1,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v01",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "ADV-1-domingo-A"
+          ],
+          "dia": "1º Domingo do Advento, Ano A",
+          "descricao": "Título na edição de 1883: «Primeiro domingo do Advento»."
+        },
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "ADV-1-domingo-B"
+          ],
+          "dia": "1º Domingo do Advento, Ano B",
+          "descricao": "Título na edição de 1883: «Primeiro domingo do Advento»."
+        },
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "ADV-1-domingo-C"
+          ],
+          "dia": "1º Domingo do Advento, Ano C",
+          "descricao": "Título na edição de 1883: «Primeiro domingo do Advento»."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v02",
+      "obra": "vianney-sermons",
+      "numero": 2,
+      "codigo": "v02",
+      "titulo": "Sobre as verdades eternas",
+      "complemento_do_titulo": "Segundo sermão",
+      "ocasiao": "Primeiro domingo do Advento",
+      "pericope": null,
+      "tomo": 1,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v02",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "ADV-1-domingo-A"
+          ],
+          "dia": "1º Domingo do Advento, Ano A",
+          "descricao": "Título na edição de 1883: «Primeiro domingo do Advento»."
+        },
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "ADV-1-domingo-B"
+          ],
+          "dia": "1º Domingo do Advento, Ano B",
+          "descricao": "Título na edição de 1883: «Primeiro domingo do Advento»."
+        },
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "ADV-1-domingo-C"
+          ],
+          "dia": "1º Domingo do Advento, Ano C",
+          "descricao": "Título na edição de 1883: «Primeiro domingo do Advento»."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v03",
+      "obra": "vianney-sermons",
+      "numero": 3,
+      "codigo": "v03",
+      "titulo": "Sobre o respeito humano",
+      "ocasiao": "Segundo domingo do Advento",
+      "pericope": null,
+      "tomo": 1,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v03",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "ADV-2-domingo-A"
+          ],
+          "dia": "2º Domingo do Advento, Ano A",
+          "descricao": "Título na edição de 1883: «Segundo domingo do Advento»."
+        },
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "ADV-2-domingo-B"
+          ],
+          "dia": "2º Domingo do Advento, Ano B",
+          "descricao": "Título na edição de 1883: «Segundo domingo do Advento»."
+        },
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "ADV-2-domingo-C"
+          ],
+          "dia": "2º Domingo do Advento, Ano C",
+          "descricao": "Título na edição de 1883: «Segundo domingo do Advento»."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v04",
+      "obra": "vianney-sermons",
+      "numero": 4,
+      "codigo": "v04",
+      "titulo": "Sobre a Satisfação",
+      "ocasiao": "Quarto domingo do Advento",
+      "pericope": null,
+      "tomo": 1,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v04",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "ADV-4-domingo-A"
+          ],
+          "dia": "4º Domingo do Advento, Ano A",
+          "descricao": "Título na edição de 1883: «Quarto domingo do Advento»."
+        },
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "ADV-4-domingo-B"
+          ],
+          "dia": "4º Domingo do Advento, Ano B",
+          "descricao": "Título na edição de 1883: «Quarto domingo do Advento»."
+        },
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "ADV-4-domingo-C"
+          ],
+          "dia": "4º Domingo do Advento, Ano C",
+          "descricao": "Título na edição de 1883: «Quarto domingo do Advento»."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v05",
+      "obra": "vianney-sermons",
+      "numero": 5,
+      "codigo": "v05",
+      "titulo": "Sobre o Mistério",
+      "ocasiao": "Para o dia de Natal",
+      "pericope": null,
+      "tomo": 1,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v05",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "liturgica",
+          "celebracao": "natal",
+          "dia": "Natal do Senhor",
+          "descricao": "Título na edição de 1883: «Para o dia de Natal»."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v06",
+      "obra": "vianney-sermons",
+      "numero": 6,
+      "codigo": "v06",
+      "titulo": "Sobre o Mistério",
+      "complemento_do_titulo": "Segundo sermão",
+      "ocasiao": "Para o dia de Natal",
+      "pericope": null,
+      "tomo": 1,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v06",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "liturgica",
+          "celebracao": "natal",
+          "dia": "Natal do Senhor",
+          "descricao": "Título na edição de 1883: «Para o dia de Natal»."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v07",
+      "obra": "vianney-sermons",
+      "numero": 7,
+      "codigo": "v07",
+      "titulo": "Primeiro domingo do ano",
+      "ocasiao": "Primeiro domingo do ano",
+      "pericope": null,
+      "tomo": 1,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v07",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "liturgica",
+          "primeiro_domingo_de_janeiro": true,
+          "dia": "Primeiro domingo de janeiro",
+          "descricao": "Título na edição de 1883: «Primeiro domingo do ano».",
+          "observacao_historica": "No calendário de hoje, o primeiro domingo de janeiro é quase sempre a Epifania do Senhor (no Brasil, no domingo entre 2 e 8 de janeiro); quando 1º de janeiro cai num domingo, é a solenidade de Santa Maria, Mãe de Deus."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v08",
+      "obra": "vianney-sermons",
+      "numero": 8,
+      "codigo": "v08",
+      "titulo": "Epifania",
+      "ocasiao": "Epifania",
+      "pericope": null,
+      "tomo": 1,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v08",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "liturgica",
+          "celebracao": "epifania",
+          "dia": "Epifania do Senhor",
+          "descricao": "Título na edição de 1883: «Epifania»."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v09",
+      "obra": "vianney-sermons",
+      "numero": 9,
+      "codigo": "v09",
+      "titulo": "Sobre o Matrimônio",
+      "ocasiao": "Segundo domingo depois da Epifania",
+      "pericope": null,
+      "tomo": 1,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v09",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "NAT-jan07",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Jo 2,1-11",
+          "evangelho_do_dia_antigo": "Jo 2,1-11",
+          "versiculos_em_comum": "Jo 2,1-11",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "7 de janeiro (tempo do Natal)",
+          "descricao": "Pregado para o 2º domingo depois da Epifania (título da edição de 1883), cujo Evangelho no Missal Romano (Jo 2,1-11) se lê neste dia (Jo 2,1-11). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-2-domingo-C",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Jo 2,1-11",
+          "evangelho_do_dia_antigo": "Jo 2,1-11",
+          "versiculos_em_comum": "Jo 2,1-11",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "2º Domingo do Tempo Comum, Ano C",
+          "descricao": "Pregado para o 2º domingo depois da Epifania (título da edição de 1883), cujo Evangelho no Missal Romano (Jo 2,1-11) se lê neste dia (Jo 2,1-11). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "santo:NSAparecida",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Jo 2,1-11",
+          "evangelho_do_dia_antigo": "Jo 2,1-11",
+          "versiculos_em_comum": "Jo 2,1-11",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Bem-aventurada Virgem Maria da Conceição Aparecida (12/10)",
+          "descricao": "Pregado para o 2º domingo depois da Epifania (título da edição de 1883), cujo Evangelho no Missal Romano (Jo 2,1-11) se lê neste dia (Jo 2,1-11). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v10",
+      "obra": "vianney-sermons",
+      "numero": 10,
+      "codigo": "v10",
+      "titulo": "Sobre a oração de um pecador que não quer deixar o pecado",
+      "ocasiao": "Terceiro domingo depois da Epifania",
+      "pericope": null,
+      "tomo": 1,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v10",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "ADV-1-segunda",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 8,5-11",
+          "evangelho_do_dia_antigo": "Mt 8,1-13",
+          "versiculos_em_comum": "Mt 8,5-11",
+          "cobertura_do_evangelho_antigo": 54,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela tem 5 versículos ou mais",
+          "dia": "Segunda-feira da 1ª semana do Advento",
+          "descricao": "Pregado para o 3º domingo depois da Epifania (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 8,1-13) se lê neste dia (Mt 8,5-11). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v11",
+      "obra": "vianney-sermons",
+      "numero": 11,
+      "codigo": "v11",
+      "titulo": "Sobre o inferno dos cristãos",
+      "ocasiao": "Terceiro domingo depois da Epifania",
+      "pericope": null,
+      "tomo": 1,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v11",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "ADV-1-segunda",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 8,5-11",
+          "evangelho_do_dia_antigo": "Mt 8,1-13",
+          "versiculos_em_comum": "Mt 8,5-11",
+          "cobertura_do_evangelho_antigo": 54,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela tem 5 versículos ou mais",
+          "dia": "Segunda-feira da 1ª semana do Advento",
+          "descricao": "Pregado para o 3º domingo depois da Epifania (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 8,1-13) se lê neste dia (Mt 8,5-11). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v12",
+      "obra": "vianney-sermons",
+      "numero": 12,
+      "codigo": "v12",
+      "titulo": "Sobre os inimigos da nossa salvação",
+      "ocasiao": "Quarto domingo depois da Epifania",
+      "pericope": null,
+      "tomo": 1,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v12",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "TC-13-terca-I",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 8,23-27",
+          "evangelho_do_dia_antigo": "Mt 8,23-27",
+          "versiculos_em_comum": "Mt 8,23-27",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Terça-feira da 13ª semana do Tempo Comum, Ano I",
+          "descricao": "Pregado para o 4º domingo depois da Epifania (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 8,23-27) se lê neste dia (Mt 8,23-27). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-13-terca-II",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 8,23-27",
+          "evangelho_do_dia_antigo": "Mt 8,23-27",
+          "versiculos_em_comum": "Mt 8,23-27",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Terça-feira da 13ª semana do Tempo Comum, Ano II",
+          "descricao": "Pregado para o 4º domingo depois da Epifania (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 8,23-27) se lê neste dia (Mt 8,23-27). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v13",
+      "obra": "vianney-sermons",
+      "numero": 13,
+      "codigo": "v13",
+      "titulo": "Sobre a palavra de Deus",
+      "ocasiao": "Sexagésima",
+      "pericope": null,
+      "tomo": 1,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v13",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "TC-24-sabado-I",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 8,4-15",
+          "evangelho_do_dia_antigo": "Lc 8,4-15",
+          "versiculos_em_comum": "Lc 8,4-15",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Sábado da 24ª semana do Tempo Comum, Ano I",
+          "descricao": "Pregado para o domingo da Sexagésima (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 8,4-15) se lê neste dia (Lc 8,4-15). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-24-sabado-II",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 8,4-15",
+          "evangelho_do_dia_antigo": "Lc 8,4-15",
+          "versiculos_em_comum": "Lc 8,4-15",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Sábado da 24ª semana do Tempo Comum, Ano II",
+          "descricao": "Pregado para o domingo da Sexagésima (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 8,4-15) se lê neste dia (Lc 8,4-15). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v14",
+      "obra": "vianney-sermons",
+      "numero": 14,
+      "codigo": "v14",
+      "titulo": "Sobre a Penitência",
+      "ocasiao": "Quarta-feira de Cinzas",
+      "pericope": null,
+      "tomo": 1,
+      "edicao_do_titulo": "1893",
+      "inedito": true,
+      "arquivo": "homilias/vianney/portugues/v14",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "liturgica",
+          "celebracao": "cinzas",
+          "dia": "Quarta-feira de Cinzas",
+          "descricao": "Título na edição de 1893: «Quarta-feira de Cinzas»."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v15",
+      "obra": "vianney-sermons",
+      "numero": 15,
+      "codigo": "v15",
+      "titulo": "Sobre as Tentações",
+      "ocasiao": "Primeiro domingo da Quaresma",
+      "pericope": null,
+      "tomo": 1,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v15",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "QUA-1-domingo-A"
+          ],
+          "dia": "1º Domingo da Quaresma, Ano A",
+          "descricao": "Título na edição de 1883: «Primeiro domingo da Quaresma»."
+        },
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "QUA-1-domingo-B"
+          ],
+          "dia": "1º Domingo da Quaresma, Ano B",
+          "descricao": "Título na edição de 1883: «Primeiro domingo da Quaresma»."
+        },
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "QUA-1-domingo-C"
+          ],
+          "dia": "1º Domingo da Quaresma, Ano C",
+          "descricao": "Título na edição de 1883: «Primeiro domingo da Quaresma»."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v16",
+      "obra": "vianney-sermons",
+      "numero": 16,
+      "codigo": "v16",
+      "titulo": "Sobre as Indulgências",
+      "ocasiao": "Primeiro domingo da Quaresma",
+      "pericope": null,
+      "tomo": 1,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v16",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "QUA-1-domingo-A"
+          ],
+          "dia": "1º Domingo da Quaresma, Ano A",
+          "descricao": "Título na edição de 1883: «Primeiro domingo da Quaresma»."
+        },
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "QUA-1-domingo-B"
+          ],
+          "dia": "1º Domingo da Quaresma, Ano B",
+          "descricao": "Título na edição de 1883: «Primeiro domingo da Quaresma»."
+        },
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "QUA-1-domingo-C"
+          ],
+          "dia": "1º Domingo da Quaresma, Ano C",
+          "descricao": "Título na edição de 1883: «Primeiro domingo da Quaresma»."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v17",
+      "obra": "vianney-sermons",
+      "numero": 17,
+      "codigo": "v17",
+      "titulo": "Sobre a esmola",
+      "ocasiao": "Segundo domingo da Quaresma",
+      "pericope": null,
+      "tomo": 1,
+      "edicao_do_titulo": "1893",
+      "inedito": true,
+      "arquivo": "homilias/vianney/portugues/v17",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "QUA-2-domingo-A"
+          ],
+          "dia": "2º Domingo da Quaresma, Ano A",
+          "descricao": "Título na edição de 1893: «Segundo domingo da Quaresma»."
+        },
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "QUA-2-domingo-B"
+          ],
+          "dia": "2º Domingo da Quaresma, Ano B",
+          "descricao": "Título na edição de 1893: «Segundo domingo da Quaresma»."
+        },
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "QUA-2-domingo-C"
+          ],
+          "dia": "2º Domingo da Quaresma, Ano C",
+          "descricao": "Título na edição de 1893: «Segundo domingo da Quaresma»."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v18",
+      "obra": "vianney-sermons",
+      "numero": 18,
+      "codigo": "v18",
+      "titulo": "Sobre a morte do pecador",
+      "complemento_do_titulo": "Inacabado",
+      "ocasiao": "Quarto domingo da Quaresma",
+      "pericope": null,
+      "tomo": 1,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v18",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "QUA-4-domingo-A"
+          ],
+          "dia": "4º Domingo da Quaresma, Ano A",
+          "descricao": "Título na edição de 1883: «Quarto domingo da Quaresma»."
+        },
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "QUA-4-domingo-B"
+          ],
+          "dia": "4º Domingo da Quaresma, Ano B",
+          "descricao": "Título na edição de 1883: «Quarto domingo da Quaresma»."
+        },
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "QUA-4-domingo-C"
+          ],
+          "dia": "4º Domingo da Quaresma, Ano C",
+          "descricao": "Título na edição de 1883: «Quarto domingo da Quaresma»."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v19",
+      "obra": "vianney-sermons",
+      "numero": 19,
+      "codigo": "v19",
+      "titulo": "Adiamento da Conversão",
+      "ocasiao": "Quarto domingo da Quaresma",
+      "pericope": null,
+      "tomo": 1,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v19",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "QUA-4-domingo-A"
+          ],
+          "dia": "4º Domingo da Quaresma, Ano A",
+          "descricao": "Título na edição de 1883: «Quarto domingo da Quaresma»."
+        },
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "QUA-4-domingo-B"
+          ],
+          "dia": "4º Domingo da Quaresma, Ano B",
+          "descricao": "Título na edição de 1883: «Quarto domingo da Quaresma»."
+        },
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "QUA-4-domingo-C"
+          ],
+          "dia": "4º Domingo da Quaresma, Ano C",
+          "descricao": "Título na edição de 1883: «Quarto domingo da Quaresma»."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v20",
+      "obra": "vianney-sermons",
+      "numero": 20,
+      "codigo": "v20",
+      "titulo": "Sobre a Contrição",
+      "ocasiao": "Domingo da Paixão",
+      "pericope": null,
+      "tomo": 1,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v20",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "QUA-5-domingo-A"
+          ],
+          "dia": "5º Domingo da Quaresma, Ano A",
+          "descricao": "Título na edição de 1883: «Domingo da Paixão».",
+          "observacao_historica": "No calendário antigo, o domingo da Paixão é o que vem antes do Domingo de Ramos: no calendário de hoje, o 5º domingo da Quaresma. Hoje, «Domingo da Paixão» é o nome do Domingo de Ramos."
+        },
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "QUA-5-domingo-B"
+          ],
+          "dia": "5º Domingo da Quaresma, Ano B",
+          "descricao": "Título na edição de 1883: «Domingo da Paixão».",
+          "observacao_historica": "No calendário antigo, o domingo da Paixão é o que vem antes do Domingo de Ramos: no calendário de hoje, o 5º domingo da Quaresma. Hoje, «Domingo da Paixão» é o nome do Domingo de Ramos."
+        },
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "QUA-5-domingo-C"
+          ],
+          "dia": "5º Domingo da Quaresma, Ano C",
+          "descricao": "Título na edição de 1883: «Domingo da Paixão».",
+          "observacao_historica": "No calendário antigo, o domingo da Paixão é o que vem antes do Domingo de Ramos: no calendário de hoje, o 5º domingo da Quaresma. Hoje, «Domingo da Paixão» é o nome do Domingo de Ramos."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v21",
+      "obra": "vianney-sermons",
+      "numero": 21,
+      "codigo": "v21",
+      "titulo": "Quinta-feira Santa",
+      "ocasiao": "Quinta-feira Santa",
+      "pericope": null,
+      "tomo": 1,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v21",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "liturgica",
+          "celebracao": "ceiadosenhor",
+          "dia": "Quinta-feira Santa — Ceia do Senhor",
+          "descricao": "Título na edição de 1883: «Quinta-feira Santa»."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v22",
+      "obra": "vianney-sermons",
+      "numero": 22,
+      "codigo": "v22",
+      "titulo": "O pecado renova a paixão de Jesus Cristo",
+      "ocasiao": "Sexta-feira Santa",
+      "pericope": null,
+      "tomo": 1,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v22",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "liturgica",
+          "celebracao": "paixaodosenhor",
+          "dia": "Sexta-feira da Paixão do Senhor",
+          "descricao": "Título na edição de 1883: «Sexta-feira Santa»."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v23",
+      "obra": "vianney-sermons",
+      "numero": 23,
+      "codigo": "v23",
+      "titulo": "Sobre a Confissão pascal",
+      "ocasiao": "Domingo de Quasímodo",
+      "pericope": null,
+      "tomo": 2,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v23",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "divinamisericordia-A"
+          ],
+          "dia": "2º Domingo da Páscoa (da Divina Misericórdia), Ano A",
+          "descricao": "Título na edição de 1883: «Domingo de Quasímodo».",
+          "observacao_historica": "O domingo de Quasímodo é o domingo depois da Páscoa: no calendário de hoje, o 2º domingo da Páscoa (da Divina Misericórdia)."
+        },
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "divinamisericordia-B"
+          ],
+          "dia": "2º Domingo da Páscoa (da Divina Misericórdia), Ano B",
+          "descricao": "Título na edição de 1883: «Domingo de Quasímodo».",
+          "observacao_historica": "O domingo de Quasímodo é o domingo depois da Páscoa: no calendário de hoje, o 2º domingo da Páscoa (da Divina Misericórdia)."
+        },
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "divinamisericordia-C"
+          ],
+          "dia": "2º Domingo da Páscoa (da Divina Misericórdia), Ano C",
+          "descricao": "Título na edição de 1883: «Domingo de Quasímodo».",
+          "observacao_historica": "O domingo de Quasímodo é o domingo depois da Páscoa: no calendário de hoje, o 2º domingo da Páscoa (da Divina Misericórdia)."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v24",
+      "obra": "vianney-sermons",
+      "numero": 24,
+      "codigo": "v24",
+      "titulo": "Sobre a Perseverança",
+      "ocasiao": "Segundo domingo depois da Páscoa",
+      "pericope": null,
+      "tomo": 2,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v24",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "PAS-3-domingo-A"
+          ],
+          "dia": "3º Domingo da Páscoa, Ano A",
+          "descricao": "Título na edição de 1883: «Segundo domingo depois da Páscoa».",
+          "observacao_historica": "O calendário antigo contava os domingos «depois da Páscoa»; o de hoje conta o próprio domingo da Páscoa como o 1º do tempo pascal. O 2º domingo depois da Páscoa é hoje o 3º domingo da Páscoa."
+        },
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "PAS-3-domingo-B"
+          ],
+          "dia": "3º Domingo da Páscoa, Ano B",
+          "descricao": "Título na edição de 1883: «Segundo domingo depois da Páscoa».",
+          "observacao_historica": "O calendário antigo contava os domingos «depois da Páscoa»; o de hoje conta o próprio domingo da Páscoa como o 1º do tempo pascal. O 2º domingo depois da Páscoa é hoje o 3º domingo da Páscoa."
+        },
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "PAS-3-domingo-C"
+          ],
+          "dia": "3º Domingo da Páscoa, Ano C",
+          "descricao": "Título na edição de 1883: «Segundo domingo depois da Páscoa».",
+          "observacao_historica": "O calendário antigo contava os domingos «depois da Páscoa»; o de hoje conta o próprio domingo da Páscoa como o 1º do tempo pascal. O 2º domingo depois da Páscoa é hoje o 3º domingo da Páscoa."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v25",
+      "obra": "vianney-sermons",
+      "numero": 25,
+      "codigo": "v25",
+      "titulo": "Sobre as Aflições",
+      "ocasiao": "Terceiro domingo depois da Páscoa",
+      "pericope": null,
+      "tomo": 2,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v25",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "PAS-4-domingo-A"
+          ],
+          "dia": "4º Domingo da Páscoa, Ano A",
+          "descricao": "Título na edição de 1883: «Terceiro domingo depois da Páscoa».",
+          "observacao_historica": "O calendário antigo contava os domingos «depois da Páscoa»; o de hoje conta o próprio domingo da Páscoa como o 1º do tempo pascal. O 3º domingo depois da Páscoa é hoje o 4º domingo da Páscoa."
+        },
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "PAS-4-domingo-B"
+          ],
+          "dia": "4º Domingo da Páscoa, Ano B",
+          "descricao": "Título na edição de 1883: «Terceiro domingo depois da Páscoa».",
+          "observacao_historica": "O calendário antigo contava os domingos «depois da Páscoa»; o de hoje conta o próprio domingo da Páscoa como o 1º do tempo pascal. O 3º domingo depois da Páscoa é hoje o 4º domingo da Páscoa."
+        },
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "PAS-4-domingo-C"
+          ],
+          "dia": "4º Domingo da Páscoa, Ano C",
+          "descricao": "Título na edição de 1883: «Terceiro domingo depois da Páscoa».",
+          "observacao_historica": "O calendário antigo contava os domingos «depois da Páscoa»; o de hoje conta o próprio domingo da Páscoa como o 1º do tempo pascal. O 3º domingo depois da Páscoa é hoje o 4º domingo da Páscoa."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v26",
+      "obra": "vianney-sermons",
+      "numero": 26,
+      "codigo": "v26",
+      "titulo": "Sobre a Oração",
+      "ocasiao": "Quinto domingo depois da Páscoa",
+      "pericope": null,
+      "tomo": 2,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v26",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "PAS-6-domingo-A"
+          ],
+          "dia": "6º Domingo da Páscoa, Ano A",
+          "descricao": "Título na edição de 1883: «Quinto domingo depois da Páscoa».",
+          "observacao_historica": "O calendário antigo contava os domingos «depois da Páscoa»; o de hoje conta o próprio domingo da Páscoa como o 1º do tempo pascal. O 5º domingo depois da Páscoa é hoje o 6º domingo da Páscoa."
+        },
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "PAS-6-domingo-B"
+          ],
+          "dia": "6º Domingo da Páscoa, Ano B",
+          "descricao": "Título na edição de 1883: «Quinto domingo depois da Páscoa».",
+          "observacao_historica": "O calendário antigo contava os domingos «depois da Páscoa»; o de hoje conta o próprio domingo da Páscoa como o 1º do tempo pascal. O 5º domingo depois da Páscoa é hoje o 6º domingo da Páscoa."
+        },
+        {
+          "tipo": "liturgica",
+          "chaves": [
+            "PAS-6-domingo-C"
+          ],
+          "dia": "6º Domingo da Páscoa, Ano C",
+          "descricao": "Título na edição de 1883: «Quinto domingo depois da Páscoa».",
+          "observacao_historica": "O calendário antigo contava os domingos «depois da Páscoa»; o de hoje conta o próprio domingo da Páscoa como o 1º do tempo pascal. O 5º domingo depois da Páscoa é hoje o 6º domingo da Páscoa."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v27",
+      "obra": "vianney-sermons",
+      "numero": 27,
+      "codigo": "v27",
+      "titulo": "Sobre as Rogações, as Procissões, a Abstinência e as Quatro Têmporas",
+      "ocasiao": null,
+      "pericope": null,
+      "tomo": 2,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v27",
+      "estado": "previa",
+      "situacao": "catalogo",
+      "motivo_catalogo": "O título não indica um dia; as Rogações e as Quatro Têmporas não estão no calendário de hoje. Decisão P8 do responsável.",
+      "correspondencias": []
+    },
+    {
+      "id": "vianney-v28",
+      "obra": "vianney-sermons",
+      "numero": 28,
+      "codigo": "v28",
+      "titulo": "Para o dia da Ascensão",
+      "ocasiao": "Para o dia da Ascensão",
+      "pericope": null,
+      "tomo": 2,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v28",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "liturgica",
+          "celebracao": "ascensaodosenhor",
+          "dia": "Ascensão do Senhor",
+          "descricao": "Título na edição de 1883: «Para o dia da Ascensão»."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v29",
+      "obra": "vianney-sermons",
+      "numero": 29,
+      "codigo": "v29",
+      "titulo": "Corpus Christi",
+      "ocasiao": "Corpus Christi",
+      "pericope": null,
+      "tomo": 2,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v29",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "liturgica",
+          "celebracao": "corpuschristi",
+          "dia": "Santíssimo Corpo e Sangue de Cristo",
+          "descricao": "Título na edição de 1883: «Corpus Christi»."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v30",
+      "obra": "vianney-sermons",
+      "numero": 30,
+      "codigo": "v30",
+      "titulo": "Sobre a santa Missa",
+      "ocasiao": "Segundo domingo depois de Pentecostes",
+      "pericope": null,
+      "tomo": 2,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v30",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "TC-31-terca-I",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 14,15-24",
+          "evangelho_do_dia_antigo": "Lc 14,16-24",
+          "versiculos_em_comum": "Lc 14,16-24",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 90,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Terça-feira da 31ª semana do Tempo Comum, Ano I",
+          "descricao": "Pregado para o 2º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 14,16-24) se lê neste dia (Lc 14,15-24). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-31-terca-II",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 14,15-24",
+          "evangelho_do_dia_antigo": "Lc 14,16-24",
+          "versiculos_em_comum": "Lc 14,16-24",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 90,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Terça-feira da 31ª semana do Tempo Comum, Ano II",
+          "descricao": "Pregado para o 2º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 14,16-24) se lê neste dia (Lc 14,15-24). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v31",
+      "obra": "vianney-sermons",
+      "numero": 31,
+      "codigo": "v31",
+      "titulo": "Sobre a misericórdia de Deus",
+      "ocasiao": "Terceiro domingo depois de Pentecostes",
+      "pericope": null,
+      "tomo": 2,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v31",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "TC-24-domingo-C",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 15,1-32",
+          "evangelho_do_dia_antigo": "Lc 15,1-10",
+          "versiculos_em_comum": "Lc 15,1-10",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 31,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "24º Domingo do Tempo Comum, Ano C",
+          "descricao": "Pregado para o 3º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 15,1-10) se lê neste dia (Lc 15,1-32). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-31-quinta-I",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 15,1-10",
+          "evangelho_do_dia_antigo": "Lc 15,1-10",
+          "versiculos_em_comum": "Lc 15,1-10",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Quinta-feira da 31ª semana do Tempo Comum, Ano I",
+          "descricao": "Pregado para o 3º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 15,1-10) se lê neste dia (Lc 15,1-10). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-31-quinta-II",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 15,1-10",
+          "evangelho_do_dia_antigo": "Lc 15,1-10",
+          "versiculos_em_comum": "Lc 15,1-10",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Quinta-feira da 31ª semana do Tempo Comum, Ano II",
+          "descricao": "Pregado para o 3º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 15,1-10) se lê neste dia (Lc 15,1-10). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "scj-C",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 15,3-7",
+          "evangelho_do_dia_antigo": "Lc 15,1-10",
+          "versiculos_em_comum": "Lc 15,3-7",
+          "cobertura_do_evangelho_antigo": 50,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela tem 5 versículos ou mais",
+          "dia": "Sagrado Coração de Jesus, Ano C",
+          "descricao": "Pregado para o 3º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 15,1-10) se lê neste dia (Lc 15,3-7). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v32",
+      "obra": "vianney-sermons",
+      "numero": 32,
+      "codigo": "v32",
+      "titulo": "Sobre a misericórdia de Deus para com o Pecador",
+      "ocasiao": "Terceiro domingo depois de Pentecostes",
+      "pericope": null,
+      "tomo": 2,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v32",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "TC-24-domingo-C",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 15,1-32",
+          "evangelho_do_dia_antigo": "Lc 15,1-10",
+          "versiculos_em_comum": "Lc 15,1-10",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 31,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "24º Domingo do Tempo Comum, Ano C",
+          "descricao": "Pregado para o 3º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 15,1-10) se lê neste dia (Lc 15,1-32). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-31-quinta-I",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 15,1-10",
+          "evangelho_do_dia_antigo": "Lc 15,1-10",
+          "versiculos_em_comum": "Lc 15,1-10",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Quinta-feira da 31ª semana do Tempo Comum, Ano I",
+          "descricao": "Pregado para o 3º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 15,1-10) se lê neste dia (Lc 15,1-10). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-31-quinta-II",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 15,1-10",
+          "evangelho_do_dia_antigo": "Lc 15,1-10",
+          "versiculos_em_comum": "Lc 15,1-10",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Quinta-feira da 31ª semana do Tempo Comum, Ano II",
+          "descricao": "Pregado para o 3º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 15,1-10) se lê neste dia (Lc 15,1-10). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "scj-C",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 15,3-7",
+          "evangelho_do_dia_antigo": "Lc 15,1-10",
+          "versiculos_em_comum": "Lc 15,3-7",
+          "cobertura_do_evangelho_antigo": 50,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela tem 5 versículos ou mais",
+          "dia": "Sagrado Coração de Jesus, Ano C",
+          "descricao": "Pregado para o 3º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 15,1-10) se lê neste dia (Lc 15,3-7). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v33",
+      "obra": "vianney-sermons",
+      "numero": 33,
+      "codigo": "v33",
+      "titulo": "Sobre a Esperança",
+      "ocasiao": "Quarto domingo depois de Pentecostes",
+      "pericope": null,
+      "tomo": 2,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v33",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "TC-22-quinta-I",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 5,1-11",
+          "evangelho_do_dia_antigo": "Lc 5,1-11",
+          "versiculos_em_comum": "Lc 5,1-11",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Quinta-feira da 22ª semana do Tempo Comum, Ano I",
+          "descricao": "Pregado para o 4º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 5,1-11) se lê neste dia (Lc 5,1-11). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-22-quinta-II",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 5,1-11",
+          "evangelho_do_dia_antigo": "Lc 5,1-11",
+          "versiculos_em_comum": "Lc 5,1-11",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Quinta-feira da 22ª semana do Tempo Comum, Ano II",
+          "descricao": "Pregado para o 4º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 5,1-11) se lê neste dia (Lc 5,1-11). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-5-domingo-C",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 5,1-11",
+          "evangelho_do_dia_antigo": "Lc 5,1-11",
+          "versiculos_em_comum": "Lc 5,1-11",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "5º Domingo do Tempo Comum, Ano C",
+          "descricao": "Pregado para o 4º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 5,1-11) se lê neste dia (Lc 5,1-11). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v34",
+      "obra": "vianney-sermons",
+      "numero": 34,
+      "codigo": "v34",
+      "titulo": "Sobre o segundo Mandamento de Deus",
+      "ocasiao": "Quinto domingo depois de Pentecostes",
+      "pericope": null,
+      "tomo": 2,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v34",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "QUA-1-sexta",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 5,20-26",
+          "evangelho_do_dia_antigo": "Mt 5,20-24",
+          "versiculos_em_comum": "Mt 5,20-24",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 71,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Sexta-feira da 1ª semana da Quaresma",
+          "descricao": "Pregado para o 5º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 5,20-24) se lê neste dia (Mt 5,20-26). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-10-quinta-I",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 5,20-26",
+          "evangelho_do_dia_antigo": "Mt 5,20-24",
+          "versiculos_em_comum": "Mt 5,20-24",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 71,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Quinta-feira da 10ª semana do Tempo Comum, Ano I",
+          "descricao": "Pregado para o 5º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 5,20-24) se lê neste dia (Mt 5,20-26). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-10-quinta-II",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 5,20-26",
+          "evangelho_do_dia_antigo": "Mt 5,20-24",
+          "versiculos_em_comum": "Mt 5,20-24",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 71,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Quinta-feira da 10ª semana do Tempo Comum, Ano II",
+          "descricao": "Pregado para o 5º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 5,20-24) se lê neste dia (Mt 5,20-26). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-6-domingo-A",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 5,17-37",
+          "evangelho_do_dia_antigo": "Mt 5,20-24",
+          "versiculos_em_comum": "Mt 5,20-24",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 24,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "6º Domingo do Tempo Comum, Ano A",
+          "descricao": "Pregado para o 5º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 5,20-24) se lê neste dia (Mt 5,17-37). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v35",
+      "obra": "vianney-sermons",
+      "numero": 35,
+      "codigo": "v35",
+      "titulo": "Sobre a Comunhão",
+      "ocasiao": "Sexto domingo depois de Pentecostes",
+      "pericope": null,
+      "tomo": 2,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v35",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "TC-5-sabado-I",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mc 8,1-10",
+          "evangelho_do_dia_antigo": "Mc 8,1-9",
+          "versiculos_em_comum": "Mc 8,1-9",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 90,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Sábado da 5ª semana do Tempo Comum, Ano I",
+          "descricao": "Pregado para o 6º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mc 8,1-9) se lê neste dia (Mc 8,1-10). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-5-sabado-II",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mc 8,1-10",
+          "evangelho_do_dia_antigo": "Mc 8,1-9",
+          "versiculos_em_comum": "Mc 8,1-9",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 90,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Sábado da 5ª semana do Tempo Comum, Ano II",
+          "descricao": "Pregado para o 6º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mc 8,1-9) se lê neste dia (Mc 8,1-10). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v36",
+      "obra": "vianney-sermons",
+      "numero": 36,
+      "codigo": "v36",
+      "titulo": "Sobre a falsa e a verdadeira Virtude",
+      "ocasiao": "Sétimo domingo depois de Pentecostes",
+      "pericope": null,
+      "tomo": 2,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v36",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "TC-12-quarta-I",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 7,15-20",
+          "evangelho_do_dia_antigo": "Mt 7,15-21",
+          "versiculos_em_comum": "Mt 7,15-20",
+          "cobertura_do_evangelho_antigo": 86,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela tem 5 versículos ou mais",
+          "dia": "Quarta-feira da 12ª semana do Tempo Comum, Ano I",
+          "descricao": "Pregado para o 7º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 7,15-21) se lê neste dia (Mt 7,15-20). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-12-quarta-II",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 7,15-20",
+          "evangelho_do_dia_antigo": "Mt 7,15-21",
+          "versiculos_em_comum": "Mt 7,15-20",
+          "cobertura_do_evangelho_antigo": 86,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela tem 5 versículos ou mais",
+          "dia": "Quarta-feira da 12ª semana do Tempo Comum, Ano II",
+          "descricao": "Pregado para o 7º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 7,15-21) se lê neste dia (Mt 7,15-20). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v37",
+      "obra": "vianney-sermons",
+      "numero": 37,
+      "codigo": "v37",
+      "titulo": "Sobre a Mentira",
+      "ocasiao": "Sétimo domingo depois de Pentecostes",
+      "pericope": null,
+      "tomo": 2,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v37",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "TC-12-quarta-I",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 7,15-20",
+          "evangelho_do_dia_antigo": "Mt 7,15-21",
+          "versiculos_em_comum": "Mt 7,15-20",
+          "cobertura_do_evangelho_antigo": 86,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela tem 5 versículos ou mais",
+          "dia": "Quarta-feira da 12ª semana do Tempo Comum, Ano I",
+          "descricao": "Pregado para o 7º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 7,15-21) se lê neste dia (Mt 7,15-20). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-12-quarta-II",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 7,15-20",
+          "evangelho_do_dia_antigo": "Mt 7,15-21",
+          "versiculos_em_comum": "Mt 7,15-20",
+          "cobertura_do_evangelho_antigo": 86,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela tem 5 versículos ou mais",
+          "dia": "Quarta-feira da 12ª semana do Tempo Comum, Ano II",
+          "descricao": "Pregado para o 7º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 7,15-21) se lê neste dia (Mt 7,15-20). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v38",
+      "obra": "vianney-sermons",
+      "numero": 38,
+      "codigo": "v38",
+      "titulo": "Sobre a necessidade de fazer boas obras",
+      "ocasiao": "Sétimo domingo depois de Pentecostes",
+      "pericope": null,
+      "tomo": 2,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v38",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "TC-12-quarta-I",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 7,15-20",
+          "evangelho_do_dia_antigo": "Mt 7,15-21",
+          "versiculos_em_comum": "Mt 7,15-20",
+          "cobertura_do_evangelho_antigo": 86,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela tem 5 versículos ou mais",
+          "dia": "Quarta-feira da 12ª semana do Tempo Comum, Ano I",
+          "descricao": "Pregado para o 7º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 7,15-21) se lê neste dia (Mt 7,15-20). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-12-quarta-II",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 7,15-20",
+          "evangelho_do_dia_antigo": "Mt 7,15-21",
+          "versiculos_em_comum": "Mt 7,15-20",
+          "cobertura_do_evangelho_antigo": 86,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela tem 5 versículos ou mais",
+          "dia": "Quarta-feira da 12ª semana do Tempo Comum, Ano II",
+          "descricao": "Pregado para o 7º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 7,15-21) se lê neste dia (Mt 7,15-20). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v39",
+      "obra": "vianney-sermons",
+      "numero": 39,
+      "codigo": "v39",
+      "titulo": "Sobre o juízo particular",
+      "ocasiao": "Oitavo domingo depois de Pentecostes",
+      "pericope": null,
+      "tomo": 2,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v39",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "TC-25-domingo-C",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 16,1-13",
+          "evangelho_do_dia_antigo": "Lc 16,1-9",
+          "versiculos_em_comum": "Lc 16,1-9",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 69,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "25º Domingo do Tempo Comum, Ano C",
+          "descricao": "Pregado para o 8º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 16,1-9) se lê neste dia (Lc 16,1-13). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-31-sexta-I",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 16,1-8",
+          "evangelho_do_dia_antigo": "Lc 16,1-9",
+          "versiculos_em_comum": "Lc 16,1-8",
+          "cobertura_do_evangelho_antigo": 89,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela tem 5 versículos ou mais",
+          "dia": "Sexta-feira da 31ª semana do Tempo Comum, Ano I",
+          "descricao": "Pregado para o 8º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 16,1-9) se lê neste dia (Lc 16,1-8). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-31-sexta-II",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 16,1-8",
+          "evangelho_do_dia_antigo": "Lc 16,1-9",
+          "versiculos_em_comum": "Lc 16,1-8",
+          "cobertura_do_evangelho_antigo": 89,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela tem 5 versículos ou mais",
+          "dia": "Sexta-feira da 31ª semana do Tempo Comum, Ano II",
+          "descricao": "Pregado para o 8º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 16,1-9) se lê neste dia (Lc 16,1-8). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v40",
+      "obra": "vianney-sermons",
+      "numero": 40,
+      "codigo": "v40",
+      "titulo": "Sobre as lágrimas de Jesus Cristo",
+      "ocasiao": "Nono domingo depois de Pentecostes",
+      "pericope": null,
+      "tomo": 2,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v40",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "TC-33-quinta-I",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 19,41-44",
+          "evangelho_do_dia_antigo": "Lc 19,41-47",
+          "versiculos_em_comum": "Lc 19,41-44",
+          "cobertura_do_evangelho_antigo": 57,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela cobre ao menos metade do trecho",
+          "dia": "Quinta-feira da 33ª semana do Tempo Comum, Ano I",
+          "descricao": "Pregado para o 9º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 19,41-47) se lê neste dia (Lc 19,41-44). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-33-quinta-II",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 19,41-44",
+          "evangelho_do_dia_antigo": "Lc 19,41-47",
+          "versiculos_em_comum": "Lc 19,41-44",
+          "cobertura_do_evangelho_antigo": 57,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela cobre ao menos metade do trecho",
+          "dia": "Quinta-feira da 33ª semana do Tempo Comum, Ano II",
+          "descricao": "Pregado para o 9º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 19,41-47) se lê neste dia (Lc 19,41-44). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v41",
+      "obra": "vianney-sermons",
+      "numero": 41,
+      "codigo": "v41",
+      "titulo": "Sobre o Orgulho",
+      "ocasiao": "Décimo domingo depois de Pentecostes",
+      "pericope": null,
+      "tomo": 2,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v41",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "QUA-3-sabado",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 18,9-14",
+          "evangelho_do_dia_antigo": "Lc 18,9-14",
+          "versiculos_em_comum": "Lc 18,9-14",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Sábado da 3ª semana da Quaresma",
+          "descricao": "Pregado para o 10º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 18,9-14) se lê neste dia (Lc 18,9-14). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-30-domingo-C",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 18,9-14",
+          "evangelho_do_dia_antigo": "Lc 18,9-14",
+          "versiculos_em_comum": "Lc 18,9-14",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "30º Domingo do Tempo Comum, Ano C",
+          "descricao": "Pregado para o 10º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 18,9-14) se lê neste dia (Lc 18,9-14). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v42",
+      "obra": "vianney-sermons",
+      "numero": 42,
+      "codigo": "v42",
+      "titulo": "Sobre o Juízo temerário",
+      "ocasiao": "Décimo primeiro domingo depois de Pentecostes",
+      "pericope": null,
+      "tomo": 2,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v42",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "TC-23-domingo-B",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mc 7,31-37",
+          "evangelho_do_dia_antigo": "Mc 7,31-37",
+          "versiculos_em_comum": "Mc 7,31-37",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "23º Domingo do Tempo Comum, Ano B",
+          "descricao": "Pregado para o 11º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mc 7,31-37) se lê neste dia (Mc 7,31-37). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-5-sexta-I",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mc 7,31-37",
+          "evangelho_do_dia_antigo": "Mc 7,31-37",
+          "versiculos_em_comum": "Mc 7,31-37",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Sexta-feira da 5ª semana do Tempo Comum, Ano I",
+          "descricao": "Pregado para o 11º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mc 7,31-37) se lê neste dia (Mc 7,31-37). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-5-sexta-II",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mc 7,31-37",
+          "evangelho_do_dia_antigo": "Mc 7,31-37",
+          "versiculos_em_comum": "Mc 7,31-37",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Sexta-feira da 5ª semana do Tempo Comum, Ano II",
+          "descricao": "Pregado para o 11º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mc 7,31-37) se lê neste dia (Mc 7,31-37). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v43",
+      "obra": "vianney-sermons",
+      "numero": 43,
+      "codigo": "v43",
+      "titulo": "Sobre a Maledicência",
+      "ocasiao": "Décimo primeiro domingo depois de Pentecostes",
+      "pericope": null,
+      "tomo": 2,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v43",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "TC-23-domingo-B",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mc 7,31-37",
+          "evangelho_do_dia_antigo": "Mc 7,31-37",
+          "versiculos_em_comum": "Mc 7,31-37",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "23º Domingo do Tempo Comum, Ano B",
+          "descricao": "Pregado para o 11º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mc 7,31-37) se lê neste dia (Mc 7,31-37). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-5-sexta-I",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mc 7,31-37",
+          "evangelho_do_dia_antigo": "Mc 7,31-37",
+          "versiculos_em_comum": "Mc 7,31-37",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Sexta-feira da 5ª semana do Tempo Comum, Ano I",
+          "descricao": "Pregado para o 11º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mc 7,31-37) se lê neste dia (Mc 7,31-37). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-5-sexta-II",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mc 7,31-37",
+          "evangelho_do_dia_antigo": "Mc 7,31-37",
+          "versiculos_em_comum": "Mc 7,31-37",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Sexta-feira da 5ª semana do Tempo Comum, Ano II",
+          "descricao": "Pregado para o 11º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mc 7,31-37) se lê neste dia (Mc 7,31-37). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v44",
+      "obra": "vianney-sermons",
+      "numero": 44,
+      "codigo": "v44",
+      "titulo": "Sobre os pecados escondidos na confissão",
+      "ocasiao": "Décimo primeiro domingo depois de Pentecostes",
+      "pericope": null,
+      "tomo": 2,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v44",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "TC-23-domingo-B",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mc 7,31-37",
+          "evangelho_do_dia_antigo": "Mc 7,31-37",
+          "versiculos_em_comum": "Mc 7,31-37",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "23º Domingo do Tempo Comum, Ano B",
+          "descricao": "Pregado para o 11º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mc 7,31-37) se lê neste dia (Mc 7,31-37). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-5-sexta-I",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mc 7,31-37",
+          "evangelho_do_dia_antigo": "Mc 7,31-37",
+          "versiculos_em_comum": "Mc 7,31-37",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Sexta-feira da 5ª semana do Tempo Comum, Ano I",
+          "descricao": "Pregado para o 11º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mc 7,31-37) se lê neste dia (Mc 7,31-37). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-5-sexta-II",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mc 7,31-37",
+          "evangelho_do_dia_antigo": "Mc 7,31-37",
+          "versiculos_em_comum": "Mc 7,31-37",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Sexta-feira da 5ª semana do Tempo Comum, Ano II",
+          "descricao": "Pregado para o 11º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mc 7,31-37) se lê neste dia (Mc 7,31-37). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v45",
+      "obra": "vianney-sermons",
+      "numero": 45,
+      "codigo": "v45",
+      "titulo": "Sobre o primeiro Mandamento de Deus",
+      "ocasiao": "Décimo segundo domingo depois de Pentecostes",
+      "pericope": null,
+      "tomo": 3,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v45",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "TC-15-domingo-C",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 10,25-37",
+          "evangelho_do_dia_antigo": "Lc 10,23-37",
+          "versiculos_em_comum": "Lc 10,25-37",
+          "cobertura_do_evangelho_antigo": 87,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela tem 5 versículos ou mais",
+          "dia": "15º Domingo do Tempo Comum, Ano C",
+          "descricao": "Pregado para o 12º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 10,23-37) se lê neste dia (Lc 10,25-37). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-27-segunda-I",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 10,25-37",
+          "evangelho_do_dia_antigo": "Lc 10,23-37",
+          "versiculos_em_comum": "Lc 10,25-37",
+          "cobertura_do_evangelho_antigo": 87,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela tem 5 versículos ou mais",
+          "dia": "Segunda-feira da 27ª semana do Tempo Comum, Ano I",
+          "descricao": "Pregado para o 12º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 10,23-37) se lê neste dia (Lc 10,25-37). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-27-segunda-II",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 10,25-37",
+          "evangelho_do_dia_antigo": "Lc 10,23-37",
+          "versiculos_em_comum": "Lc 10,25-37",
+          "cobertura_do_evangelho_antigo": 87,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela tem 5 versículos ou mais",
+          "dia": "Segunda-feira da 27ª semana do Tempo Comum, Ano II",
+          "descricao": "Pregado para o 12º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 10,23-37) se lê neste dia (Lc 10,25-37). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v46",
+      "obra": "vianney-sermons",
+      "numero": 46,
+      "codigo": "v46",
+      "titulo": "Sobre o primeiro Mandamento de Deus",
+      "complemento_do_titulo": "Segundo sermão",
+      "ocasiao": "Décimo segundo domingo depois de Pentecostes",
+      "pericope": null,
+      "tomo": 3,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v46",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "TC-15-domingo-C",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 10,25-37",
+          "evangelho_do_dia_antigo": "Lc 10,23-37",
+          "versiculos_em_comum": "Lc 10,25-37",
+          "cobertura_do_evangelho_antigo": 87,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela tem 5 versículos ou mais",
+          "dia": "15º Domingo do Tempo Comum, Ano C",
+          "descricao": "Pregado para o 12º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 10,23-37) se lê neste dia (Lc 10,25-37). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-27-segunda-I",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 10,25-37",
+          "evangelho_do_dia_antigo": "Lc 10,23-37",
+          "versiculos_em_comum": "Lc 10,25-37",
+          "cobertura_do_evangelho_antigo": 87,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela tem 5 versículos ou mais",
+          "dia": "Segunda-feira da 27ª semana do Tempo Comum, Ano I",
+          "descricao": "Pregado para o 12º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 10,23-37) se lê neste dia (Lc 10,25-37). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-27-segunda-II",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 10,25-37",
+          "evangelho_do_dia_antigo": "Lc 10,23-37",
+          "versiculos_em_comum": "Lc 10,25-37",
+          "cobertura_do_evangelho_antigo": 87,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela tem 5 versículos ou mais",
+          "dia": "Segunda-feira da 27ª semana do Tempo Comum, Ano II",
+          "descricao": "Pregado para o 12º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 10,23-37) se lê neste dia (Lc 10,25-37). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v47",
+      "obra": "vianney-sermons",
+      "numero": 47,
+      "codigo": "v47",
+      "titulo": "Sobre o amor do próximo",
+      "complemento_do_titulo": "Terceiro sermão",
+      "ocasiao": "Décimo segundo domingo depois de Pentecostes",
+      "pericope": null,
+      "tomo": 3,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v47",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "TC-15-domingo-C",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 10,25-37",
+          "evangelho_do_dia_antigo": "Lc 10,23-37",
+          "versiculos_em_comum": "Lc 10,25-37",
+          "cobertura_do_evangelho_antigo": 87,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela tem 5 versículos ou mais",
+          "dia": "15º Domingo do Tempo Comum, Ano C",
+          "descricao": "Pregado para o 12º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 10,23-37) se lê neste dia (Lc 10,25-37). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-27-segunda-I",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 10,25-37",
+          "evangelho_do_dia_antigo": "Lc 10,23-37",
+          "versiculos_em_comum": "Lc 10,25-37",
+          "cobertura_do_evangelho_antigo": 87,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela tem 5 versículos ou mais",
+          "dia": "Segunda-feira da 27ª semana do Tempo Comum, Ano I",
+          "descricao": "Pregado para o 12º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 10,23-37) se lê neste dia (Lc 10,25-37). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-27-segunda-II",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 10,25-37",
+          "evangelho_do_dia_antigo": "Lc 10,23-37",
+          "versiculos_em_comum": "Lc 10,25-37",
+          "cobertura_do_evangelho_antigo": 87,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela tem 5 versículos ou mais",
+          "dia": "Segunda-feira da 27ª semana do Tempo Comum, Ano II",
+          "descricao": "Pregado para o 12º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 10,23-37) se lê neste dia (Lc 10,25-37). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v48",
+      "obra": "vianney-sermons",
+      "numero": 48,
+      "codigo": "v48",
+      "titulo": "Sobre a Absolvição",
+      "ocasiao": "Décimo terceiro domingo depois de Pentecostes",
+      "pericope": null,
+      "tomo": 3,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v48",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "TC-28-domingo-C",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 17,11-19",
+          "evangelho_do_dia_antigo": "Lc 17,11-19",
+          "versiculos_em_comum": "Lc 17,11-19",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "28º Domingo do Tempo Comum, Ano C",
+          "descricao": "Pregado para o 13º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 17,11-19) se lê neste dia (Lc 17,11-19). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-32-quarta-I",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 17,11-19",
+          "evangelho_do_dia_antigo": "Lc 17,11-19",
+          "versiculos_em_comum": "Lc 17,11-19",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Quarta-feira da 32ª semana do Tempo Comum, Ano I",
+          "descricao": "Pregado para o 13º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 17,11-19) se lê neste dia (Lc 17,11-19). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-32-quarta-II",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 17,11-19",
+          "evangelho_do_dia_antigo": "Lc 17,11-19",
+          "versiculos_em_comum": "Lc 17,11-19",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Quarta-feira da 32ª semana do Tempo Comum, Ano II",
+          "descricao": "Pregado para o 13º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 17,11-19) se lê neste dia (Lc 17,11-19). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v49",
+      "obra": "vianney-sermons",
+      "numero": 49,
+      "codigo": "v49",
+      "titulo": "Sobre o serviço de Deus",
+      "ocasiao": "Décimo quarto domingo depois de Pentecostes",
+      "pericope": null,
+      "tomo": 3,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v49",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "TC-11-sabado-I",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 6,24-34",
+          "evangelho_do_dia_antigo": "Mt 6,24-33",
+          "versiculos_em_comum": "Mt 6,24-33",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 91,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Sábado da 11ª semana do Tempo Comum, Ano I",
+          "descricao": "Pregado para o 14º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 6,24-33) se lê neste dia (Mt 6,24-34). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-11-sabado-II",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 6,24-34",
+          "evangelho_do_dia_antigo": "Mt 6,24-33",
+          "versiculos_em_comum": "Mt 6,24-33",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 91,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Sábado da 11ª semana do Tempo Comum, Ano II",
+          "descricao": "Pregado para o 14º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 6,24-33) se lê neste dia (Mt 6,24-34). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-8-domingo-A",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 6,24-34",
+          "evangelho_do_dia_antigo": "Mt 6,24-33",
+          "versiculos_em_comum": "Mt 6,24-33",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 91,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "8º Domingo do Tempo Comum, Ano A",
+          "descricao": "Pregado para o 14º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 6,24-33) se lê neste dia (Mt 6,24-34). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v50",
+      "obra": "vianney-sermons",
+      "numero": 50,
+      "codigo": "v50",
+      "titulo": "Sobre o Mundo",
+      "ocasiao": "Décimo quarto domingo depois de Pentecostes",
+      "pericope": null,
+      "tomo": 3,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v50",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "TC-11-sabado-I",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 6,24-34",
+          "evangelho_do_dia_antigo": "Mt 6,24-33",
+          "versiculos_em_comum": "Mt 6,24-33",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 91,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Sábado da 11ª semana do Tempo Comum, Ano I",
+          "descricao": "Pregado para o 14º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 6,24-33) se lê neste dia (Mt 6,24-34). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-11-sabado-II",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 6,24-34",
+          "evangelho_do_dia_antigo": "Mt 6,24-33",
+          "versiculos_em_comum": "Mt 6,24-33",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 91,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Sábado da 11ª semana do Tempo Comum, Ano II",
+          "descricao": "Pregado para o 14º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 6,24-33) se lê neste dia (Mt 6,24-34). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-8-domingo-A",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 6,24-34",
+          "evangelho_do_dia_antigo": "Mt 6,24-33",
+          "versiculos_em_comum": "Mt 6,24-33",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 91,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "8º Domingo do Tempo Comum, Ano A",
+          "descricao": "Pregado para o 14º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 6,24-33) se lê neste dia (Mt 6,24-34). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v51",
+      "obra": "vianney-sermons",
+      "numero": 51,
+      "codigo": "v51",
+      "titulo": "Sobre o pensamento da morte",
+      "ocasiao": "Décimo quinto domingo depois de Pentecostes",
+      "pericope": null,
+      "tomo": 3,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v51",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "TC-10-domingo-C",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 7,11-17",
+          "evangelho_do_dia_antigo": "Lc 7,11-16",
+          "versiculos_em_comum": "Lc 7,11-16",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 86,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "10º Domingo do Tempo Comum, Ano C",
+          "descricao": "Pregado para o 15º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 7,11-16) se lê neste dia (Lc 7,11-17). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-24-terca-I",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 7,11-17",
+          "evangelho_do_dia_antigo": "Lc 7,11-16",
+          "versiculos_em_comum": "Lc 7,11-16",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 86,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Terça-feira da 24ª semana do Tempo Comum, Ano I",
+          "descricao": "Pregado para o 15º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 7,11-16) se lê neste dia (Lc 7,11-17). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-24-terca-II",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 7,11-17",
+          "evangelho_do_dia_antigo": "Lc 7,11-16",
+          "versiculos_em_comum": "Lc 7,11-16",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 86,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Terça-feira da 24ª semana do Tempo Comum, Ano II",
+          "descricao": "Pregado para o 15º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 7,11-16) se lê neste dia (Lc 7,11-17). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v52",
+      "obra": "vianney-sermons",
+      "numero": 52,
+      "codigo": "v52",
+      "titulo": "Sobre a Humildade",
+      "ocasiao": "Décimo sexto domingo depois de Pentecostes",
+      "pericope": null,
+      "tomo": 3,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v52",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "TC-30-sabado-I",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 14,1.7-11",
+          "evangelho_do_dia_antigo": "Lc 14,1-11",
+          "versiculos_em_comum": "Lc 14,1.7-11",
+          "cobertura_do_evangelho_antigo": 55,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela tem 5 versículos ou mais",
+          "dia": "Sábado da 30ª semana do Tempo Comum, Ano I",
+          "descricao": "Pregado para o 16º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 14,1-11) se lê neste dia (Lc 14,1.7-11). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-30-sabado-II",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 14,1.7-11",
+          "evangelho_do_dia_antigo": "Lc 14,1-11",
+          "versiculos_em_comum": "Lc 14,1.7-11",
+          "cobertura_do_evangelho_antigo": 55,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela tem 5 versículos ou mais",
+          "dia": "Sábado da 30ª semana do Tempo Comum, Ano II",
+          "descricao": "Pregado para o 16º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 14,1-11) se lê neste dia (Lc 14,1.7-11). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-30-sexta-I",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 14,1-6",
+          "evangelho_do_dia_antigo": "Lc 14,1-11",
+          "versiculos_em_comum": "Lc 14,1-6",
+          "cobertura_do_evangelho_antigo": 55,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela tem 5 versículos ou mais",
+          "dia": "Sexta-feira da 30ª semana do Tempo Comum, Ano I",
+          "descricao": "Pregado para o 16º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 14,1-11) se lê neste dia (Lc 14,1-6). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-30-sexta-II",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Lc 14,1-6",
+          "evangelho_do_dia_antigo": "Lc 14,1-11",
+          "versiculos_em_comum": "Lc 14,1-6",
+          "cobertura_do_evangelho_antigo": 55,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela tem 5 versículos ou mais",
+          "dia": "Sexta-feira da 30ª semana do Tempo Comum, Ano II",
+          "descricao": "Pregado para o 16º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Lc 14,1-11) se lê neste dia (Lc 14,1-6). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v53",
+      "obra": "vianney-sermons",
+      "numero": 53,
+      "codigo": "v53",
+      "titulo": "Sobre o amor de Deus",
+      "ocasiao": "Décimo sétimo domingo depois de Pentecostes",
+      "pericope": null,
+      "tomo": 3,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v53",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "TC-20-sexta-I",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 22,34-40",
+          "evangelho_do_dia_antigo": "Mt 22,34-46",
+          "versiculos_em_comum": "Mt 22,34-40",
+          "cobertura_do_evangelho_antigo": 54,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela tem 5 versículos ou mais",
+          "dia": "Sexta-feira da 20ª semana do Tempo Comum, Ano I",
+          "descricao": "Pregado para o 17º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 22,34-46) se lê neste dia (Mt 22,34-40). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-20-sexta-II",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 22,34-40",
+          "evangelho_do_dia_antigo": "Mt 22,34-46",
+          "versiculos_em_comum": "Mt 22,34-40",
+          "cobertura_do_evangelho_antigo": 54,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela tem 5 versículos ou mais",
+          "dia": "Sexta-feira da 20ª semana do Tempo Comum, Ano II",
+          "descricao": "Pregado para o 17º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 22,34-46) se lê neste dia (Mt 22,34-40). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-30-domingo-A",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 22,34-40",
+          "evangelho_do_dia_antigo": "Mt 22,34-46",
+          "versiculos_em_comum": "Mt 22,34-40",
+          "cobertura_do_evangelho_antigo": 54,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela tem 5 versículos ou mais",
+          "dia": "30º Domingo do Tempo Comum, Ano A",
+          "descricao": "Pregado para o 17º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 22,34-46) se lê neste dia (Mt 22,34-40). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v54",
+      "obra": "vianney-sermons",
+      "numero": 54,
+      "codigo": "v54",
+      "titulo": "Sobre a Caridade",
+      "complemento_do_titulo": "Fragmentos",
+      "ocasiao": "Décimo sétimo domingo depois de Pentecostes",
+      "pericope": null,
+      "tomo": 3,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v54",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "TC-20-sexta-I",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 22,34-40",
+          "evangelho_do_dia_antigo": "Mt 22,34-46",
+          "versiculos_em_comum": "Mt 22,34-40",
+          "cobertura_do_evangelho_antigo": 54,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela tem 5 versículos ou mais",
+          "dia": "Sexta-feira da 20ª semana do Tempo Comum, Ano I",
+          "descricao": "Pregado para o 17º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 22,34-46) se lê neste dia (Mt 22,34-40). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-20-sexta-II",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 22,34-40",
+          "evangelho_do_dia_antigo": "Mt 22,34-46",
+          "versiculos_em_comum": "Mt 22,34-40",
+          "cobertura_do_evangelho_antigo": 54,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela tem 5 versículos ou mais",
+          "dia": "Sexta-feira da 20ª semana do Tempo Comum, Ano II",
+          "descricao": "Pregado para o 17º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 22,34-46) se lê neste dia (Mt 22,34-40). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-30-domingo-A",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 22,34-40",
+          "evangelho_do_dia_antigo": "Mt 22,34-46",
+          "versiculos_em_comum": "Mt 22,34-40",
+          "cobertura_do_evangelho_antigo": 54,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela tem 5 versículos ou mais",
+          "dia": "30º Domingo do Tempo Comum, Ano A",
+          "descricao": "Pregado para o 17º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 22,34-46) se lê neste dia (Mt 22,34-40). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v55",
+      "obra": "vianney-sermons",
+      "numero": 55,
+      "codigo": "v55",
+      "titulo": "Sobre a pureza",
+      "ocasiao": "Décimo sétimo domingo depois de Pentecostes",
+      "pericope": null,
+      "tomo": 3,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v55",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "TC-20-sexta-I",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 22,34-40",
+          "evangelho_do_dia_antigo": "Mt 22,34-46",
+          "versiculos_em_comum": "Mt 22,34-40",
+          "cobertura_do_evangelho_antigo": 54,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela tem 5 versículos ou mais",
+          "dia": "Sexta-feira da 20ª semana do Tempo Comum, Ano I",
+          "descricao": "Pregado para o 17º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 22,34-46) se lê neste dia (Mt 22,34-40). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-20-sexta-II",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 22,34-40",
+          "evangelho_do_dia_antigo": "Mt 22,34-46",
+          "versiculos_em_comum": "Mt 22,34-40",
+          "cobertura_do_evangelho_antigo": 54,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela tem 5 versículos ou mais",
+          "dia": "Sexta-feira da 20ª semana do Tempo Comum, Ano II",
+          "descricao": "Pregado para o 17º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 22,34-46) se lê neste dia (Mt 22,34-40). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-30-domingo-A",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 22,34-40",
+          "evangelho_do_dia_antigo": "Mt 22,34-46",
+          "versiculos_em_comum": "Mt 22,34-40",
+          "cobertura_do_evangelho_antigo": 54,
+          "cobertura_do_dia": 100,
+          "criterio": "(b) ao menos 90% da leitura do dia está no Evangelho do domingo antigo, e ela tem 5 versículos ou mais",
+          "dia": "30º Domingo do Tempo Comum, Ano A",
+          "descricao": "Pregado para o 17º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 22,34-46) se lê neste dia (Mt 22,34-40). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v56",
+      "obra": "vianney-sermons",
+      "numero": 56,
+      "codigo": "v56",
+      "titulo": "Sobre a Tibieza",
+      "ocasiao": "Décimo oitavo domingo depois de Pentecostes",
+      "pericope": null,
+      "tomo": 3,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v56",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "TC-13-quinta-I",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 9,1-8",
+          "evangelho_do_dia_antigo": "Mt 9,1-8",
+          "versiculos_em_comum": "Mt 9,1-8",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Quinta-feira da 13ª semana do Tempo Comum, Ano I",
+          "descricao": "Pregado para o 18º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 9,1-8) se lê neste dia (Mt 9,1-8). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-13-quinta-II",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 9,1-8",
+          "evangelho_do_dia_antigo": "Mt 9,1-8",
+          "versiculos_em_comum": "Mt 9,1-8",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Quinta-feira da 13ª semana do Tempo Comum, Ano II",
+          "descricao": "Pregado para o 18º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 9,1-8) se lê neste dia (Mt 9,1-8). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v57",
+      "obra": "vianney-sermons",
+      "numero": 57,
+      "codigo": "v57",
+      "titulo": "Sobre a Inveja",
+      "ocasiao": "Décimo oitavo domingo depois de Pentecostes",
+      "pericope": null,
+      "tomo": 3,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v57",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "TC-13-quinta-I",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 9,1-8",
+          "evangelho_do_dia_antigo": "Mt 9,1-8",
+          "versiculos_em_comum": "Mt 9,1-8",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Quinta-feira da 13ª semana do Tempo Comum, Ano I",
+          "descricao": "Pregado para o 18º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 9,1-8) se lê neste dia (Mt 9,1-8). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-13-quinta-II",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 9,1-8",
+          "evangelho_do_dia_antigo": "Mt 9,1-8",
+          "versiculos_em_comum": "Mt 9,1-8",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Quinta-feira da 13ª semana do Tempo Comum, Ano II",
+          "descricao": "Pregado para o 18º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 9,1-8) se lê neste dia (Mt 9,1-8). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v58",
+      "obra": "vianney-sermons",
+      "numero": 58,
+      "codigo": "v58",
+      "titulo": "Sobre a Impureza",
+      "ocasiao": "Décimo nono domingo depois de Pentecostes",
+      "pericope": null,
+      "tomo": 3,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v58",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "TC-20-quinta-I",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 22,1-14",
+          "evangelho_do_dia_antigo": "Mt 22,1-14",
+          "versiculos_em_comum": "Mt 22,1-14",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Quinta-feira da 20ª semana do Tempo Comum, Ano I",
+          "descricao": "Pregado para o 19º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 22,1-14) se lê neste dia (Mt 22,1-14). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-20-quinta-II",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 22,1-14",
+          "evangelho_do_dia_antigo": "Mt 22,1-14",
+          "versiculos_em_comum": "Mt 22,1-14",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Quinta-feira da 20ª semana do Tempo Comum, Ano II",
+          "descricao": "Pregado para o 19º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 22,1-14) se lê neste dia (Mt 22,1-14). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-28-domingo-A",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 22,1-14",
+          "evangelho_do_dia_antigo": "Mt 22,1-14",
+          "versiculos_em_comum": "Mt 22,1-14",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "28º Domingo do Tempo Comum, Ano A",
+          "descricao": "Pregado para o 19º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 22,1-14) se lê neste dia (Mt 22,1-14). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v59",
+      "obra": "vianney-sermons",
+      "numero": 59,
+      "codigo": "v59",
+      "titulo": "Dever dos pais para com os filhos",
+      "ocasiao": "Vigésimo domingo depois de Pentecostes",
+      "pericope": null,
+      "tomo": 3,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v59",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "QUA-4-segunda",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Jo 4,43-54",
+          "evangelho_do_dia_antigo": "Jo 4,46-53",
+          "versiculos_em_comum": "Jo 4,46-53",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 67,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Segunda-feira da 4ª semana da Quaresma",
+          "descricao": "Pregado para o 20º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Jo 4,46-53) se lê neste dia (Jo 4,43-54). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v60",
+      "obra": "vianney-sermons",
+      "numero": 60,
+      "codigo": "v60",
+      "titulo": "Sobre a Embriaguez",
+      "ocasiao": "Vigésimo domingo depois de Pentecostes",
+      "pericope": null,
+      "tomo": 3,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v60",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "QUA-4-segunda",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Jo 4,43-54",
+          "evangelho_do_dia_antigo": "Jo 4,46-53",
+          "versiculos_em_comum": "Jo 4,46-53",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 67,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Segunda-feira da 4ª semana da Quaresma",
+          "descricao": "Pregado para o 20º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Jo 4,46-53) se lê neste dia (Jo 4,43-54). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v61",
+      "obra": "vianney-sermons",
+      "numero": 61,
+      "codigo": "v61",
+      "titulo": "Sobre a Cólera",
+      "ocasiao": "Vigésimo primeiro domingo depois de Pentecostes",
+      "pericope": null,
+      "tomo": 3,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v61",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "QUA-3-terca",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 18,21-35",
+          "evangelho_do_dia_antigo": "Mt 18,23-35",
+          "versiculos_em_comum": "Mt 18,23-35",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 87,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Terça-feira da 3ª semana da Quaresma",
+          "descricao": "Pregado para o 21º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 18,23-35) se lê neste dia (Mt 18,21-35). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-19-quinta-I",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 18,21-19,1",
+          "evangelho_do_dia_antigo": "Mt 18,23-35",
+          "versiculos_em_comum": "Mt 18,23-35",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 81,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Quinta-feira da 19ª semana do Tempo Comum, Ano I",
+          "descricao": "Pregado para o 21º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 18,23-35) se lê neste dia (Mt 18,21-19,1). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-19-quinta-II",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 18,21-19,1",
+          "evangelho_do_dia_antigo": "Mt 18,23-35",
+          "versiculos_em_comum": "Mt 18,23-35",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 81,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Quinta-feira da 19ª semana do Tempo Comum, Ano II",
+          "descricao": "Pregado para o 21º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 18,23-35) se lê neste dia (Mt 18,21-19,1). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-24-domingo-A",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 18,21-35",
+          "evangelho_do_dia_antigo": "Mt 18,23-35",
+          "versiculos_em_comum": "Mt 18,23-35",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 87,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "24º Domingo do Tempo Comum, Ano A",
+          "descricao": "Pregado para o 21º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 18,23-35) se lê neste dia (Mt 18,21-35). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v62",
+      "obra": "vianney-sermons",
+      "numero": 62,
+      "codigo": "v62",
+      "titulo": "Sobre a Restituição",
+      "ocasiao": "Vigésimo segundo domingo depois de Pentecostes",
+      "pericope": null,
+      "tomo": 3,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v62",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "TC-29-domingo-A",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 22,15-21",
+          "evangelho_do_dia_antigo": "Mt 22,15-21",
+          "versiculos_em_comum": "Mt 22,15-21",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "29º Domingo do Tempo Comum, Ano A",
+          "descricao": "Pregado para o 22º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 22,15-21) se lê neste dia (Mt 22,15-21). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v63",
+      "obra": "vianney-sermons",
+      "numero": 63,
+      "codigo": "v63",
+      "titulo": "Sobre a morte do justo",
+      "ocasiao": "Vigésimo terceiro domingo depois de Pentecostes",
+      "pericope": null,
+      "tomo": 3,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v63",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "biblica",
+          "leituras": "TC-14-segunda-I",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 9,18-26",
+          "evangelho_do_dia_antigo": "Mt 9,18-26",
+          "versiculos_em_comum": "Mt 9,18-26",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Segunda-feira da 14ª semana do Tempo Comum, Ano I",
+          "descricao": "Pregado para o 23º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 9,18-26) se lê neste dia (Mt 9,18-26). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        },
+        {
+          "tipo": "biblica",
+          "leituras": "TC-14-segunda-II",
+          "leitura": "Evangelho",
+          "referencia_do_dia": "Mt 9,18-26",
+          "evangelho_do_dia_antigo": "Mt 9,18-26",
+          "versiculos_em_comum": "Mt 9,18-26",
+          "cobertura_do_evangelho_antigo": 100,
+          "cobertura_do_dia": 100,
+          "criterio": "(a) ao menos 90% do Evangelho do domingo antigo é lido no dia",
+          "dia": "Segunda-feira da 14ª semana do Tempo Comum, Ano II",
+          "descricao": "Pregado para o 23º domingo depois de Pentecostes (título da edição de 1883), cujo Evangelho no Missal Romano (Mt 9,18-26) se lê neste dia (Mt 9,18-26). O sermão não foi pregado para este dia: a ligação é o Evangelho do domingo de então."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v64",
+      "obra": "vianney-sermons",
+      "numero": 64,
+      "codigo": "v64",
+      "titulo": "Sobre a Cruz",
+      "ocasiao": "3 de maio — Invenção da Santa Cruz",
+      "pericope": null,
+      "tomo": 4,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v64",
+      "estado": "previa",
+      "situacao": "catalogo",
+      "motivo_catalogo": "A Invenção da Santa Cruz (3 de maio, no título) não está no calendário de hoje; a Exaltação da Santa Cruz (14 de setembro) é outra festa. Decisão P4 do responsável.",
+      "correspondencias": []
+    },
+    {
+      "id": "vianney-v65",
+      "obra": "vianney-sermons",
+      "numero": 65,
+      "codigo": "v65",
+      "titulo": "Festa de São João Batista",
+      "ocasiao": "24 de junho — Festa de São João Batista",
+      "pericope": null,
+      "tomo": 4,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v65",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "liturgica",
+          "celebracao": "saojoao",
+          "dia": "Nascimento de São João Batista (24/06)",
+          "descricao": "Título na edição de 1883: «24 de junho — Festa de São João Batista»."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v66",
+      "obra": "vianney-sermons",
+      "numero": 66,
+      "codigo": "v66",
+      "titulo": "Sobre o martírio dos Macabeus",
+      "ocasiao": "1º de agosto",
+      "pericope": null,
+      "tomo": 4,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v66",
+      "estado": "previa",
+      "situacao": "catalogo",
+      "motivo_catalogo": "O martírio dos Macabeus (1º de agosto, no título) não tem celebração no calendário de hoje; nesse dia se celebra Santo Afonso Maria de Ligório. Decisão P5 do responsável.",
+      "correspondencias": []
+    },
+    {
+      "id": "vianney-v67",
+      "obra": "vianney-sermons",
+      "numero": 67,
+      "codigo": "v67",
+      "titulo": "Sobre as grandezas de Maria",
+      "ocasiao": "15 de agosto — Festa da Assunção da Santa Virgem",
+      "pericope": null,
+      "tomo": 4,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v67",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "liturgica",
+          "celebracao": "assuncao",
+          "dia": "Assunção da Bem-aventurada Virgem Maria (15/08)",
+          "descricao": "Título na edição de 1883: «15 de agosto — Festa da Assunção da Santa Virgem»."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v68",
+      "obra": "vianney-sermons",
+      "numero": 68,
+      "codigo": "v68",
+      "titulo": "Festa da Natividade da Santa Virgem",
+      "ocasiao": "8 de setembro — Festa da Natividade da Santa Virgem",
+      "pericope": null,
+      "tomo": 4,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v68",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "liturgica",
+          "celebracao": "natividade",
+          "dia": "Natividade da Bem-aventurada Virgem Maria (08/09)",
+          "descricao": "Título na edição de 1883: «8 de setembro — Festa da Natividade da Santa Virgem»."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v69",
+      "obra": "vianney-sermons",
+      "numero": 69,
+      "codigo": "v69",
+      "titulo": "Festa do Santo Rosário",
+      "ocasiao": "Primeiro domingo de outubro — Festa do Santo Rosário",
+      "pericope": null,
+      "tomo": 4,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v69",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "liturgica",
+          "celebracao": "NSRosario",
+          "dia": "Nossa Senhora do Rosário (07/10)",
+          "descricao": "Título na edição de 1883: «Primeiro domingo de outubro — Festa do Santo Rosário».",
+          "observacao_historica": "O título põe a festa no primeiro domingo de outubro; hoje Nossa Senhora do Rosário se celebra em 7 de outubro."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v70",
+      "obra": "vianney-sermons",
+      "numero": 70,
+      "codigo": "v70",
+      "titulo": "Festa dos Santos Anjos da Guarda",
+      "ocasiao": "2 de outubro — Festa dos Santos Anjos da Guarda",
+      "pericope": null,
+      "tomo": 4,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v70",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "liturgica",
+          "celebracao": "anjos",
+          "dia": "Santos Anjos da Guarda (02/10)",
+          "descricao": "Título na edição de 1883: «2 de outubro — Festa dos Santos Anjos da Guarda»."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v71",
+      "obra": "vianney-sermons",
+      "numero": 71,
+      "codigo": "v71",
+      "titulo": "Sobre a Santidade",
+      "ocasiao": "1º de novembro — Festa de Todos os Santos",
+      "pericope": null,
+      "tomo": 4,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v71",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "liturgica",
+          "celebracao": "todosossantos",
+          "dia": "Todos os Santos (01/11)",
+          "descricao": "Título na edição de 1883: «1º de novembro — Festa de Todos os Santos»."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v72",
+      "obra": "vianney-sermons",
+      "numero": 72,
+      "codigo": "v72",
+      "titulo": "Sobre o culto dos Santos e das santas Imagens",
+      "complemento_do_titulo": "Segundo sermão",
+      "ocasiao": "Festa de Todos os Santos",
+      "pericope": null,
+      "tomo": 4,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v72",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "liturgica",
+          "celebracao": "todosossantos",
+          "dia": "Todos os Santos (01/11)",
+          "descricao": "Título na edição de 1883: «Festa de Todos os Santos»."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v73",
+      "obra": "vianney-sermons",
+      "numero": 73,
+      "codigo": "v73",
+      "titulo": "Comemoração dos mortos",
+      "ocasiao": "2 de novembro — Comemoração dos mortos",
+      "pericope": null,
+      "tomo": 4,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v73",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "liturgica",
+          "celebracao": "fieisdefuntos",
+          "dia": "Comemoração de Todos os Fiéis Defuntos (02/11)",
+          "descricao": "Título na edição de 1883: «2 de novembro — Comemoração dos mortos»."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v74",
+      "obra": "vianney-sermons",
+      "numero": 74,
+      "codigo": "v74",
+      "titulo": "Para o dia dos mortos",
+      "complemento_do_titulo": "Outro sermão",
+      "ocasiao": "Para o dia dos mortos",
+      "pericope": null,
+      "tomo": 4,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v74",
+      "estado": "previa",
+      "situacao": "calendario",
+      "correspondencias": [
+        {
+          "tipo": "liturgica",
+          "celebracao": "fieisdefuntos",
+          "dia": "Comemoração de Todos os Fiéis Defuntos (02/11)",
+          "descricao": "Título na edição de 1883: «Para o dia dos mortos»."
+        }
+      ]
+    },
+    {
+      "id": "vianney-v75",
+      "obra": "vianney-sermons",
+      "numero": 75,
+      "codigo": "v75",
+      "titulo": "Para a festa do santo padroeiro",
+      "ocasiao": "Para a festa do santo padroeiro",
+      "pericope": null,
+      "tomo": 4,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v75",
+      "estado": "previa",
+      "situacao": "catalogo",
+      "motivo_catalogo": "A festa do santo padroeiro muda de lugar para lugar, e o título não indica um dia. Decisão P8 do responsável.",
+      "correspondencias": []
+    },
+    {
+      "id": "vianney-v76",
+      "obra": "vianney-sermons",
+      "numero": 76,
+      "codigo": "v76",
+      "titulo": "Do respeito que se deve ter nas igrejas",
+      "ocasiao": "Para a festa da Dedicação",
+      "pericope": null,
+      "tomo": 4,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v76",
+      "estado": "previa",
+      "situacao": "catalogo",
+      "motivo_catalogo": "O sermão é para a festa da dedicação da igreja do lugar, que não tem data fixa no calendário; a Dedicação da Basílica do Latrão é outra celebração. Decisão P7 do responsável.",
+      "correspondencias": []
+    },
+    {
+      "id": "vianney-v77",
+      "obra": "vianney-sermons",
+      "numero": 77,
+      "codigo": "v77",
+      "titulo": "Sobre a religião",
+      "ocasiao": null,
+      "pericope": null,
+      "tomo": 4,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v77",
+      "estado": "previa",
+      "situacao": "catalogo",
+      "motivo_catalogo": "O título não indica ocasião, e o sermão não é ligado a um dia só pelo assunto. Decisão P10 do responsável.",
+      "correspondencias": []
+    },
+    {
+      "id": "vianney-v78",
+      "obra": "vianney-sermons",
+      "numero": 78,
+      "codigo": "v78",
+      "titulo": "Sobre a confirmação",
+      "ocasiao": null,
+      "pericope": null,
+      "tomo": 4,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v78",
+      "estado": "previa",
+      "situacao": "catalogo",
+      "motivo_catalogo": "O título não indica ocasião, e o sermão não é ligado a um dia só pelo assunto. Decisão P10 do responsável.",
+      "correspondencias": []
+    },
+    {
+      "id": "vianney-v79",
+      "obra": "vianney-sermons",
+      "numero": 79,
+      "codigo": "v79",
+      "titulo": "Sobre a extrema-unção",
+      "ocasiao": null,
+      "pericope": null,
+      "tomo": 4,
+      "edicao_do_titulo": "1883",
+      "inedito": false,
+      "arquivo": "homilias/vianney/portugues/v79",
+      "estado": "previa",
+      "situacao": "catalogo",
+      "motivo_catalogo": "O título não indica ocasião, e o sermão não é ligado a um dia só pelo assunto. Decisão P10 do responsável.",
+      "correspondencias": []
+    },
+    {
+      "id": "vianney-v80",
+      "obra": "vianney-sermons",
+      "numero": 80,
+      "codigo": "v80",
+      "titulo": "Sobre o exame de consciência",
+      "ocasiao": null,
+      "pericope": null,
+      "tomo": 4,
+      "edicao_do_titulo": "1893",
+      "inedito": true,
+      "arquivo": "homilias/vianney/portugues/v80",
+      "estado": "previa",
+      "situacao": "catalogo",
+      "motivo_catalogo": "O título não indica ocasião, e o sermão não é ligado a um dia só pelo assunto. Decisão P10 do responsável.",
+      "correspondencias": []
+    },
+    {
+      "id": "vianney-v81",
+      "obra": "vianney-sermons",
+      "numero": 81,
+      "codigo": "v81",
+      "titulo": "Sobre as qualidades da confissão",
+      "ocasiao": null,
+      "pericope": null,
+      "tomo": 4,
+      "edicao_do_titulo": "1893",
+      "inedito": true,
+      "arquivo": "homilias/vianney/portugues/v81",
+      "estado": "previa",
+      "situacao": "catalogo",
+      "motivo_catalogo": "O título não indica ocasião, e o sermão não é ligado a um dia só pelo assunto. Decisão P10 do responsável.",
+      "correspondencias": []
+    },
+    {
+      "id": "vianney-v82",
+      "obra": "vianney-sermons",
+      "numero": 82,
+      "codigo": "v82",
+      "titulo": "Sobre o pecado mortal",
+      "ocasiao": null,
+      "pericope": null,
+      "tomo": 4,
+      "edicao_do_titulo": "1893",
+      "inedito": true,
+      "arquivo": "homilias/vianney/portugues/v82",
+      "estado": "previa",
+      "situacao": "catalogo",
+      "motivo_catalogo": "O título não indica ocasião, e o sermão não é ligado a um dia só pelo assunto. Decisão P10 do responsável.",
+      "correspondencias": []
+    },
+    {
+      "id": "vianney-v83",
+      "obra": "vianney-sermons",
+      "numero": 83,
+      "codigo": "v83",
+      "titulo": "Sobre a comunhão indigna",
+      "ocasiao": null,
+      "pericope": null,
+      "tomo": 4,
+      "edicao_do_titulo": "1893",
+      "inedito": true,
+      "arquivo": "homilias/vianney/portugues/v83",
+      "estado": "previa",
+      "situacao": "catalogo",
+      "motivo_catalogo": "O título não indica ocasião, e o sermão não é ligado a um dia só pelo assunto. Decisão P10 do responsável.",
+      "correspondencias": []
+    },
+    {
+      "id": "vianney-v84",
+      "obra": "vianney-sermons",
+      "numero": 84,
+      "codigo": "v84",
+      "titulo": "Sobre os deveres dos pais",
+      "ocasiao": null,
+      "pericope": null,
+      "tomo": 4,
+      "edicao_do_titulo": "1893",
+      "inedito": true,
+      "arquivo": "homilias/vianney/portugues/v84",
+      "estado": "previa",
+      "situacao": "catalogo",
+      "motivo_catalogo": "O título não indica ocasião, e o sermão não é ligado a um dia só pelo assunto. Decisão P10 do responsável.",
+      "correspondencias": []
+    },
+    {
+      "id": "vianney-v85",
+      "obra": "vianney-sermons",
+      "numero": 85,
+      "codigo": "v85",
+      "titulo": "Sobre as indulgências",
+      "ocasiao": null,
+      "pericope": null,
+      "tomo": 4,
+      "edicao_do_titulo": "1893",
+      "inedito": true,
+      "arquivo": "homilias/vianney/portugues/v85",
+      "estado": "previa",
+      "situacao": "catalogo",
+      "motivo_catalogo": "O título não indica ocasião, e o sermão não é ligado a um dia só pelo assunto. Decisão P10 do responsável.",
+      "correspondencias": []
     }
   ]
 }

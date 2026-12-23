@@ -134,7 +134,7 @@ Publicadas no catálogo geral do site (#/homilias), sem dia no calendário: não
 
 ## São João Maria Vianney — Sermons
 
-Nenhum sermão está publicado. Edições identificadas na Etapa 0: a primeira, de 1883 (77 sermões), e a de 1893, “nouvelle édition augmentée de plusieurs sermons inédits” (85 sermões). O texto francês dos 85 está em `vianney/frances/`, conferido com a edição de 1883 (`vianney/COLACAO.md`); os 8 inéditos de 1893 ficam conferidos só com transcrição (decisão V1). Não há tradução portuguesa: traduzir é produzir um texto novo, que depende da decisão do responsável. O registro está em `vianney/registro-editorial.json`; a questão da dependência destes sermões de coletâneas de outros pregadores continua a investigar (ver a auditoria).
+Nenhum sermão está publicado. Edições identificadas na Etapa 0: a primeira, de 1883 (77 sermões), e a de 1893, “nouvelle édition augmentée de plusieurs sermons inédits” (85 sermões). O texto francês dos 85 está em `vianney/frances/`, conferido com a edição de 1883 (`vianney/COLACAO.md`); os 8 inéditos de 1893 ficam conferidos só com transcrição (decisão V1). A tradução portuguesa é do projeto (Etapa 2, `vianney/TRADUCAO.md` e `vianney/DIARIO-DA-TRADUCAO.md`); a distribuição no calendário (Etapa 3) está em `vianney/DISTRIBUICAO.md`, e os 85 sermões estão no site só em prévia, sem publicação. O registro está em `vianney/registro-editorial.json`; a questão da dependência destes sermões de coletâneas de outros pregadores continua a investigar (ver a auditoria).
 
 | Tomo, p. | Ocasião (como no texto) | Título | Ocasião atual provável (não verificada) |
 |---|---|---|---|

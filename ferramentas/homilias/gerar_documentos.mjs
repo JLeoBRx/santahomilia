@@ -158,7 +158,7 @@ function inventarioMd(inv, REG) {
     L.push(`| ${h.titulo} | ${h.pericope} | ${md(h.ocasiao_na_traducao)} | ${md(h.motivo_catalogo)} | ${c} |`);
   }
   L.push('', '## São João Maria Vianney — Sermons', '');
-  L.push('Nenhum sermão está publicado. Edições identificadas na Etapa 0: a primeira, de 1883 (77 sermões), e a de 1893, “nouvelle édition augmentée de plusieurs sermons inédits” (85 sermões). O texto francês dos 85 está em `vianney/frances/`, conferido com a edição de 1883 (`vianney/COLACAO.md`); os 8 inéditos de 1893 ficam conferidos só com transcrição (decisão V1). Não há tradução portuguesa: traduzir é produzir um texto novo, que depende da decisão do responsável. O registro está em `vianney/registro-editorial.json`; a questão da dependência destes sermões de coletâneas de outros pregadores continua a investigar (ver a auditoria).', '');
+  L.push('Nenhum sermão está publicado. Edições identificadas na Etapa 0: a primeira, de 1883 (77 sermões), e a de 1893, “nouvelle édition augmentée de plusieurs sermons inédits” (85 sermões). O texto francês dos 85 está em `vianney/frances/`, conferido com a edição de 1883 (`vianney/COLACAO.md`); os 8 inéditos de 1893 ficam conferidos só com transcrição (decisão V1). A tradução portuguesa é do projeto (Etapa 2, `vianney/TRADUCAO.md` e `vianney/DIARIO-DA-TRADUCAO.md`); a distribuição no calendário (Etapa 3) está em `vianney/DISTRIBUICAO.md`, e os 85 sermões estão no site só em prévia, sem publicação. O registro está em `vianney/registro-editorial.json`; a questão da dependência destes sermões de coletâneas de outros pregadores continua a investigar (ver a auditoria).', '');
   L.push('| Tomo, p. | Ocasião (como no texto) | Título | Ocasião atual provável (não verificada) |', '|---|---|---|---|');
   for (const s of inv.joao_maria_vianney) L.push(`| ${s.tomo}, ${s.pagina} | ${md(s.ocasiao)} | ${md(s.titulo)} | ${md(s.ocasiao_atual_provavel || '— (domingo do calendário antigo ou tema; sem correspondência definida)')} |`);
   L.push('', '## Santo Antônio de Pádua — Sermones dominicales et festivi', '');
@@ -255,7 +255,7 @@ function auditoriaMd(REG, IND, gregorio, antonio) {
   L.push('| Santo | Texto | Motivo |', '|---|---|---|');
   for (const h of gregorio.filter((x) => x.estado !== 'publicada')) L.push(`| São Gregório Magno | ${h.titulo} (${h.pericope}) | colacionada (estado: ${h.estado_final === 'finalizada-com-ressalvas' ? 'finalizada com ressalvas' : h.estado_final}); não publicada |`);
   for (const h of gregorio.filter((x) => x.situacao === 'catalogo')) L.push(`| São Gregório Magno | ${h.titulo} (${h.pericope}) | publicada só no catálogo geral, sem data litúrgica: ${md(h.motivo_catalogo)} |`);
-  L.push('| São João Maria Vianney | todos os sermões | sem tradução portuguesa; texto francês em conferência com a edição de 1883 |');
+  L.push('| São João Maria Vianney | todos os sermões | traduzidos pelo projeto e distribuídos no calendário; só em prévia no site, aguardando a autorização do responsável para publicar |');
   const antNaoPub = antonio.filter((x) => !x.estado.startsWith('publicado'));
   if (antNaoPub.length) L.push(`| Santo Antônio de Pádua | ${antNaoPub.length === antonio.length ? 'todos os sermões' : antNaoPub.map((x) => x.codigo).join(', ')} | colacionados com o latim (Etapa 1 concluída); não publicados |`);
   for (const x of antonio.filter((y) => y.estado === 'publicado só no catálogo geral')) L.push(`| Santo Antônio de Pádua | ${x.titulo} (${x.codigo}) | publicado só no catálogo geral, sem data litúrgica: ${md(x.motivo_catalogo)} |`);

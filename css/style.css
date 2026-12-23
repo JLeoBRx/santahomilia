@@ -520,6 +520,17 @@ h4.subsecao .ref { color: var(--texto-3); font-weight: 500; margin-left: .4em; }
   font-family: var(--fonte-ui); font-size: .8rem; line-height: 1.5; color: var(--texto-2);
 }
 .nota-sermao strong { color: var(--texto); }
+.texto-vianney .cabecalho-sermao { margin: 0 0 1.2em; text-align: center; }
+.texto-vianney .cabecalho-sermao p { margin: 0 0 .2em; text-align: center !important; font-family: var(--fonte-titulo); }
+.texto-vianney .cabecalho-sermao p:first-child { letter-spacing: .04em; }
+.epigrafe-sermao { margin: 0 0 1.4em; padding: 0 0 0 14px; border-left: 3px solid var(--linha); color: var(--texto-2); }
+.epigrafe-sermao p { margin: 0 0 .3em; font-style: italic; }
+.epigrafe-sermao p:last-child { font-style: normal; font-family: var(--fonte-ui); font-size: .85rem; }
+.chamada-nota { font-family: var(--fonte-ui); font-size: .66em; color: var(--rubrica); margin-left: 1px; }
+.notas-vianney { margin: 2em 0 0; font-family: var(--fonte-ui); font-size: .82rem; line-height: 1.5; color: var(--texto-2); }
+.notas-vianney p { margin: 0 0 .5em; }
+.notas-vianney .nota-num { display: inline-block; min-width: 1.6em; color: var(--rubrica); font-weight: 600; }
+.notas-vianney small { color: var(--texto-3); }
 
 /* ---------------------------------------------------------- referências das leituras (Santa Homilia) */
 .bloco-indicacoes { font-family: var(--fonte-ui); }

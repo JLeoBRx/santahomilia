@@ -1,13 +1,19 @@
 /**
- * São João Maria Vianney, Etapa 3 (distribuição no calendário), tarefa 3-01: estudo.
- * Confere os dados do estudo, as correspondências pela leitura recalculadas e o documento
- * gerado, e que nada foi aplicado ao site enquanto as decisões P1 a P10 estão pendentes.
+ * São João Maria Vianney, Etapa 3 (distribuição no calendário).
+ * 3-01 e 3-02: confere os dados do estudo, as correspondências pela leitura recalculadas, as
+ * decisões e o documento gerado.
+ * 2-02 e 3-03: confere a integração ao site e a distribuição, em prévia (nada publicado), com
+ * dias esperados escritos à mão a partir das decisões.
  */
 import { test, describe } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import * as dados from '../../js/dados.js';
+import { CalendarioLiturgico } from '../../js/liturgical-calendar.js';
+import * as LD from '../../js/leituras.js';
+import * as HM from '../../js/homilias.js';
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 const V = path.join(RAIZ, 'dados', 'homilias', 'vianney');
@@ -86,13 +92,112 @@ describe('Vianney, Etapa 3: estudo da distribuição (3-01)', { skip: !fs.exists
     assert.match(R.md, /## Conferência num missal do século XIX/);
   });
 
-  test('nada aplicado ao site: sem distribuição de Vianney, sem Vianney no índice das homilias', () => {
-    assert.ok(!fs.existsSync(path.join(V, 'distribuicao.json')));
-    assert.ok(!JSON.stringify(ler('dados/homilias/indice.json')).includes('vianney'));
+  test('o site não lê o estudo; o registro guarda as tarefas 3-01 a 3-03 e nada publicado', () => {
     for (const f of fs.readdirSync(path.join(RAIZ, 'js'))) assert.ok(!fs.readFileSync(path.join(RAIZ, 'js', f), 'utf8').includes('estudo-distribuicao'), f);
     const E3 = ler('dados/homilias/vianney/registro-editorial.json').etapas.etapa_3;
-    assert.match(E3.estado, /decisões P1 a P10 aprovadas .*a aplicação ao site, com a integração \(2-02\), aguarda a autorização do responsável; nada aplicado ao site$/);
+    assert.match(E3.estado, /decisões P1 a P10 aprovadas .*em prévia no site .*a publicação aguarda a autorização do responsável; nada publicado$/);
     assert.equal(E3.tarefas.find((t) => t.id === '3-01').estudo, 'ESTUDO-DISTRIBUICAO.md');
-    assert.deepEqual(E3.tarefas.map((t) => t.id), ['3-01', '3-02']);
+    assert.deepEqual(E3.tarefas.map((t) => t.id), ['3-01', '3-02', '3-03']);
+    assert.match(E3.historico_do_estado.at(-1), /aguarda a autorização do responsável; nada aplicado ao site$/);
+  });
+});
+
+const DIST_ARQ = path.join(V, 'distribuicao.json');
+describe('Vianney, Etapa 3: integração e distribuição em prévia (2-02, 3-03)', { skip: !fs.existsSync(DIST_ARQ) }, async () => {
+  const { montarDistribuicao } = await import('../homilias/vianney/montar_distribuicao.mjs');
+  const DIST = ler('dados/homilias/vianney/distribuicao.json');
+  const INDICE = ler('dados/homilias/indice.json');
+  const H = INDICE.homilias.filter((h) => h.obra === 'vianney-sermons');
+  const porCod = new Map(H.map((h) => [h.codigo, h]));
+  dados.definirCarregador(async (c) => { try { return fs.readFileSync(path.join(RAIZ, c), 'utf8'); } catch { return null; } });
+  await LD.iniciar();
+  const cal = new CalendarioLiturgico(ler('dados/calendario/santoral.json'));
+  const doDia = (iso, previa = true) => {
+    HM.definirPrevia(previa);
+    const d = cal.dia(iso);
+    const ids = new Set();
+    for (const op of [null, ...d.opcoes.map((o) => o.id)]) for (const x of HM.homiliasDoDia(LD.resolver(d, op), INDICE)) if (x.homilia.obra === 'vianney-sermons') ids.add(x.homilia.codigo);
+    HM.definirPrevia(false);
+    return [...ids].sort();
+  };
+
+  test('distribuicao.json é o que as decisões aprovadas dão (montar_distribuicao.mjs)', () => {
+    assert.equal(fs.readFileSync(DIST_ARQ, 'utf8'), JSON.stringify(montarDistribuicao(), null, 1) + '\n', 'rode: node ferramentas/homilias/vianney/montar_distribuicao.mjs');
+    assert.equal(DIST.estado_da_publicacao, 'previa');
+    assert.match(DIST.autorizacao, /^«Autorizar prévia» \(responsável, 2026-12-23\)/);
+    assert.deepEqual(DIST.decisoes.map((d) => d.opcao), Array(10).fill('a'));
+  });
+
+  test('os 85 sermões no índice, todos em prévia, com a tradução e o autor', () => {
+    assert.deepEqual(H.map((h) => h.codigo), Array.from({ length: 85 }, (_, i) => `v${String(i + 1).padStart(2, '0')}`));
+    assert.deepEqual([...new Set(H.map((h) => h.estado))], ['previa']);
+    for (const h of H) assert.ok(fs.existsSync(path.join(RAIZ, 'dados', `${h.arquivo}.txt`)), h.codigo);
+    assert.equal(INDICE.obras['vianney-sermons'].autor, 'joao-maria-vianney');
+    assert.equal(INDICE.autores['joao-maria-vianney'].memoria, '4 de agosto');
+    assert.match(INDICE.obras['vianney-sermons'].traducao.revisao_humana, /revisão humana independente/);
+    assert.ok(!/recursos/i.test(JSON.stringify(INDICE.obras['vianney-sermons'])));
+    const n = (x) => H.filter((h) => h.situacao === x).map((h) => h.codigo);
+    assert.deepEqual(n('catalogo'), ['v27', 'v64', 'v66', 'v75', 'v76', 'v77', 'v78', 'v79', 'v80', 'v81', 'v82', 'v83', 'v84', 'v85']);
+    for (const c of n('catalogo')) assert.ok(porCod.get(c).motivo_catalogo && !porCod.get(c).correspondencias.length, c);
+    assert.equal(n('calendario').length, 71);
+  });
+
+  test('sem a prévia, nada de Vianney aparece (nem no catálogo, nem num dia)', () => {
+    HM.definirPrevia(false);
+    assert.ok(!H.some(HM.visivel));
+    assert.deepEqual(doDia('2026-11-29', false), []);
+    assert.deepEqual(doDia('2026-11-29'), ['v01', 'v02']);
+  });
+
+  test('pela celebração (P1, P2, P6, P9 e classe A): os dias esperados', () => {
+    // escritos à mão: datas do calendário de 2027 e 2034 (1º de janeiro de 2034 é domingo)
+    const esperado = {
+      '2026-12-25': ['v05', 'v06'], '2027-01-03': ['v07', 'v08'], '2027-02-10': ['v14'], '2027-02-14': ['v15', 'v16'], '2027-02-21': ['v17'],
+      '2027-03-07': ['v18', 'v19'], '2027-03-14': ['v20'], '2027-03-25': ['v21'], '2027-03-26': ['v22'], '2027-04-04': ['v23'],
+      '2027-04-11': ['v24'], '2027-04-18': ['v25'], '2027-05-02': ['v26'], '2027-06-24': ['v65'], '2027-08-15': ['v67'],
+      '2027-09-08': ['v68'], '2027-10-07': ['v69'], '2027-11-02': ['v73', 'v74'], '2027-12-05': ['v03'], '2027-12-19': ['v04'],
+      '2034-01-01': ['v07'], '2034-01-08': ['v08'],
+    };
+    for (const [iso, l] of Object.entries(esperado)) assert.deepEqual(doDia(iso).filter((c) => l.includes(c) || ['v07', 'v08'].includes(c)), l, iso);
+    // o domingo de Ramos não recebe o sermão do domingo da Paixão (P2)
+    assert.ok(!doDia('2027-03-21').includes('v20'));
+    // v07 só no primeiro domingo de janeiro
+    assert.ok(HM.primeiroDomingoDeJaneiro('2034-01-01') && !HM.primeiroDomingoDeJaneiro('2034-01-08') && !HM.primeiroDomingoDeJaneiro('2027-01-04'));
+    // classe A: celebração do título
+    for (const [c, cel] of [['v28', 'ascensaodosenhor'], ['v29', 'corpuschristi'], ['v70', 'anjos'], ['v71', 'todosossantos'], ['v72', 'todosossantos']]) {
+      assert.deepEqual(porCod.get(c).correspondencias.map((x) => x.celebracao), [cel], c);
+    }
+    // P2: a nota sobre o nome antigo vai junto
+    assert.match(porCod.get('v20').correspondencias[0].observacao_historica, /5º domingo da Quaresma/);
+    assert.match(porCod.get('v69').correspondencias[0].observacao_historica, /7 de outubro/);
+  });
+
+  test('pelo Evangelho do domingo de então (P3): todos os dias que o leem, e só eles', () => {
+    assert.deepEqual(porCod.get('v31').correspondencias.map((c) => c.leituras), ['TC-24-domingo-C', 'TC-31-quinta-I', 'TC-31-quinta-II', 'scj-C']);
+    assert.deepEqual(porCod.get('v62').correspondencias.map((c) => c.leituras), ['TC-29-domingo-A']);
+    assert.deepEqual(doDia('2027-11-04').filter((c) => ['v31', 'v32'].includes(c)), ['v31', 'v32']);
+    assert.deepEqual(doDia('2028-06-23').filter((c) => ['v31', 'v32'].includes(c)), ['v31', 'v32']);
+    for (const h of H) for (const c of h.correspondencias.filter((x) => x.tipo === 'biblica')) {
+      assert.match(c.descricao, /não foi pregado para este dia/, `${h.codigo} × ${c.leituras}`);
+      assert.equal(DIST.sermoes.find((s) => s.codigo === h.codigo).classe, 'C', h.codigo);
+    }
+    // nenhum sermão de outra classe vai para um dia só pela leitura
+    for (const s of DIST.sermoes.filter((x) => x.classe !== 'C')) assert.ok(!s.biblicas, s.codigo);
+  });
+
+  test('a página lê o formato da tradução: cabeçalho, epígrafe, parágrafos e notas', async () => {
+    HM.definirPrevia(true);
+    for (const h of H) {
+      const txt = fs.readFileSync(path.join(RAIZ, 'dados', `${h.arquivo}.txt`), 'utf8');
+      const t = await HM.carregarTexto(h);
+      assert.equal(t.formato, 'vianney');
+      assert.equal(t.paragrafos.length, (txt.match(/^@paragrafo /gm) || []).length, h.codigo);
+      assert.equal(t.notas.length, (txt.match(/^@nota(-sem-chamada)? /gm) || []).length, h.codigo);
+      assert.ok(t.cabecalho.length >= 1, h.codigo);
+      for (const n of t.notas) assert.ok(['nota da edição de 1883', 'nota da edição de 1893', 'nota do projeto'].includes(n.rotulo), `${h.codigo}: ${n.origem}`);
+      // as chamadas viram partes, sem perder texto
+      for (const p of t.paragrafos) assert.equal(HM.partesComNotas(p.texto).map((x) => (x.nota ? `[^${x.nota}]` : x.texto)).join(''), p.texto);
+    }
+    HM.definirPrevia(false);
   });
 });
