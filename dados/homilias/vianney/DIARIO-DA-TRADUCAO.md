@@ -5306,3 +5306,72 @@ conclui no §22.
   exame escrito; um de fórmula fixa (§10), pelo «mais» no meio de «um pecado
   mais grave» (R-v81-09), com exame escrito pelo revisor. Nenhuma frase
   omitida.
+
+## v82 — Sermão sobre o pecado mortal
+
+Tarefa 2-17, 23/12/2026. Conferência: `revisao-traducao/v82.json`. Do lote
+de sete (v79 a v85) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo revisor e
+revisão em `oficina/revisaoopus.md`. Cerca de 6.500 palavras no francês
+(parágrafos e notas), em 20 parágrafos e 22 notas, todas de 1893. Depois da
+introdução (§1), o sermão mostra a malícia do pecado mortal, aversão a Deus
+e apego às criaturas, e a cegueira do pecador (§2–§9), e os males que ele
+nos atrai: as misérias temporais, a vida abreviada, a morte da alma, a perda
+da paz, a escravidão ao demônio, a inimizade com Deus e a perda do céu
+(§10–§19); conclui no §20.
+
+- **Inédito.** Sermão inédito da edição de 1893, que não está na de 1883: o
+  francês de partida foi conferido só com a transcrição (decisão V1). O
+  cabeçalho da tradução diz isso em `@original` e traz a mesma `@ressalva`
+  de v14 e v17: se aparecer uma digitalização da edição de 1893, conferir o
+  francês e, se ele mudar, refazer a conferência da tradução. Sem parênteses
+  de 1883, porque o sermão não está nessa edição.
+- **Cabeçalho e epígrafe.** Duas linhas, como a edição: «SERMÃO» e «SOBRE O
+  PECADO MORTAL». O latim letra por letra, com «Vœ» (V19); a linha francesa
+  → «Ai de nós, porque pecamos.», com o «ai de» das Bíblias (G-01); a
+  referência → «(Lm 5,16)» (G-02).
+- **Tratamento.** «Vós» ao auditório e em todas as orações, com «rezar-vos»
+  na oração a Deus (G-06). Os dois «mon ami» e as apóstrofes «pauvre âme» e
+  «malheureux» abrem o «tu» até o fim da fala (R-v27-01; G-09); o «tu» do §5
+  e o «ta vie» do §12 já vêm no francês. Nas falas de relato: o rei Amasias
+  ao profeta em «tu», como o profeta ao rei (G-12; R-v50-15); Natã a Davi em
+  «tu», como no v34 e no v61 (G-15); Eliseu aos soldados sírios em «vós»,
+  que é plural (G-13, G-14). O «mon fils» de Jesus Cristo no §19 abre o
+  «tu», mas a fala não traz forma de 2ª pessoa. «Responder-vos-á ele» é o
+  narrador aos ouvintes (G-22).
+- **O que ficou como a edição dá.** As aspas abertas e não fechadas do §8,
+  do §9 e do §18 (G-11, G-21); a nota 21, só de nome e data de Ribadeneira,
+  em francês, com «RIBADENARIA» (G-26); «idumeus», «Laquis» e os números
+  como a edição dá (G-23); «4Rs 6.», na numeração da Vulgata (G-25).
+- **Erros da edição lidos pelo sentido.** «pêché» lido «péché» (§1; G-03); a
+  pontuação que falta, posta pelo sentido (§2, §3, §6, §18; G-04, G-05,
+  G-21); «plus que l’enfer» lido «plus rien que l’enfer», «só lhe resta o
+  inferno!» (§13; G-17), com o ponto final acrescentado (G-18); o «;» solto
+  de «une grande ; récompense» (§18); os hífens de fim de linha
+  («Sei-gneur», «mal-heureux», «tou-jours» e outros).
+- **Vocabulário.** «entreprendre» → «empreender», duas vezes (§1; R-v82-01,
+  -02); «elle souffrirait plutôt tout… que d’en commettre un seul» →
+  «sofreria antes tudo o que o inferno jamais pudesse inventar de tormentos
+  do que cometer um só», com o «do que» que pede «sofreria antes» (§18;
+  R-v82-06; R-v45-11); «plutôt que d’en commettre un seul» e «plutôt que de
+  recommettre» → «em vez de cometer», «em vez de tornar» (§19, §20;
+  R-v82-07, -08; R-v43-09); «lascivo» e «arrebatado» (G-07, G-08); «meninos»
+  e «Santa Regina» (G-20); «Dotã» (G-24); «faire gras» → «comer carne»;
+  «bourreau» → «carrasco».
+- **Notas.** As referências no padrão brasileiro («Is 41,12.», «Jr 23,24; Sl
+  18,6.», «1Cor 6,15.», «Ibid. 6,13.», «Pr 15,15.», «Fl 4,7.», «1Jo 3,8.»,
+  «Lc 16,27-28.»); as notas 4 e 6, do editor, que corrigem o relato do Santo
+  sobre Amasias e sobre Eliseu, traduzidas inteiras; a nota 5, «Dotã.», que
+  explica o nome do texto. As referências não foram conferidas contra um
+  texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; oito correções do revisor, todas na conferência (8 mudanças, 32
+  dúvidas): as acima, mais três perguntas positivas que a edição fecha com
+  «!» ou com ponto e que negam (R-v55-19): «não poderíamos cometê-lo com
+  prazer; … não poderíamos viver tranquilos!» (§1; R-v82-03), «Não podemos,
+  meus irmãos, imaginar» (§3; R-v82-04) e «Será mesmo possível que uma vil
+  criatura ouse revoltar-se», com o futuro de conjectura no lugar do «?» que
+  a edição não põe (§4; R-v82-05).
+- **Avisos.** Três de frases (§1, §3, §8), com exame escrito. Nenhuma frase
+  omitida.
