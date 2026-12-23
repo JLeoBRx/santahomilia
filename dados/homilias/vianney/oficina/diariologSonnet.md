@@ -24883,3 +24883,577 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
 - Lote v01 a v04 e textos de abertura: este texto está entregue; os seguintes seguem sem interrupção.
 - Entregue para revisão.
+
+## v00-aprovacoes-1893 — Imprimatur, aprovações e cartas episcopais da edição de 1893 (ciclo 9)
+
+### A. Ficha
+
+- Texto de abertura da edição de 1893 v00-aprovacoes-1893 (não é sermão: sem tomo e sem ordem); tarefa 2-18 (o registro é feito pelo revisor, não por mim).
+- Rascunho: `oficina/rascunhos/v00-aprovacoes-1893.txt`. Especificação: `oficina/especificacoes/v00-aprovacoes-1893.json`.
+- Tamanho (só parágrafos): 86 parágrafos; francês 2532 palavras, português 2398 (razão 0.95). 0 «M.F.» no francês, 0 «meus irmãos» no português.
+- Notas: 0 ().
+- «mon ami» (e variantes de apóstrofe a um só ouvinte) no francês: 0. Cada ocorrência tem linha de tratamento no log, com o começo e o fim de cada trecho em «tu» e a marca de singular.
+- Parênteses de 1883: 1 «(» no francês, o mesmo número no português (a ferramenta confere por bloco); cada um tem linha no log.
+- Texto de abertura da edição de 1893, não sermão: o cabeçalho de metadados vai sem tomo e sem ordem, com a ressalva «Texto da edição de 1893, conferido só com a transcrição». O texto francês é uma transcrição digitada (uso interno), sem revisão pela edição de 1883.
+- Estrutura: cabeçalho de quatro linhas («IMPRIMATUR.», «Lugduni, die 8 septembris 1893.», «J. DÉCHELETTE,», «VIC. GÉN.» → «VIG. GER.»), sem epígrafe; 86 parágrafos curtos, cada um no seu bloco (títulos, lugares e datas, vocativos, corpo das cartas e assinaturas); nenhuma nota; um parêntese (§48).
+- Plano: §1–§9 a aprovação de Mons. Pierre, arcebispo de Lyon (1893); §10–§15 a aprovação da primeira edição (Caverot, 1882); §16–§64 as cartas episcopais (Guibert, Langénieux, Mermillod, Besson, Cabrières); §65–§71 Guiol; §72–§78 Icard; §79–§86 Toccanier, pároco d’Ars.
+- Tratamento: cartas formais, o «vous» do autor ao destinatário vai em «vós» (decisão do revisor, ponto 9), também depois de «Mon cher ami» e «Cher confrère». Não há «mon ami» de apóstrofe a um ouvinte. A fala de Montalembert a Chocarne (§45), citada, fica em «vós», como a carta.
+- Nomes: prenomes em francês, sobrenomes em maiúsculas, como a edição («PIERRE,», «BENOIT-MARIE,», «L. GUIOL.», «J.-Hipp.»); cargos e títulos traduzidos com abreviatura portuguesa («Arceb.», «Mons.», «S. Em.ª», «Ven.»); lugares em português só quando já estão nos sermões fechados («Genebra», «Friburgo»), os outros como a edição.
+- Lições dos ciclos anteriores aplicadas: citações copiadas do arquivo e `verificar-diario` rodado antes da entrega; «antes» literal guardado em cada mudança; «tu» em relato e em «mon ami» (R-L3-01); fórmulas fixas (6.3); pergunta negativa fechada com ponto, em sentido afirmativo (R-L3-03); plural ao auditório; notas de 1883 que explicam uma palavra francesa (a palavra fica no texto); «1Pd».
+
+### B. Log, parágrafo a parágrafo
+
+#### Cabeçalho e epígrafe
+
+- v00-aprovacoes-1893-cab-01 | cargo | FR: «VIC. GÉN.» | PT: «VIG. GER.» | «Vicaire général» abreviado → «Vigário geral» abreviado | precedente: INSTRUCOES ponto 8 | confiança: alta
+- v00-aprovacoes-1893-cab-02 | latim | FR: «IMPRIMATUR. / Lugduni, die 8 septembris 1893. / J. DÉCHELETTE,» | PT: «IMPRIMATUR. / Lugduni, die 8 septembris 1893. / J. DÉCHELETTE,» | o latim letra por letra; «J. DÉCHELETTE,» como a edição | precedente: INSTRUCOES ponto 8 | confiança: alta
+
+#### §1
+
+- v00-aprovacoes-1893-§1-01 | título | FR: «APPROBATION» | PT: «APROVAÇÃO» | título em maiúsculas, como a edição | precedente: INSTRUCOES ponto 8 | confiança: alta
+
+#### §2
+
+- v00-aprovacoes-1893-§2-01 | lugar | FR: «ARCHEVÉCHÉ de LYON» | PT: «ARCEBISPADO de LYON» | «ARCHEVÉCHÉ» (erro de transcrição) lido «ARCHEVÊCHÉ» → «ARCEBISPADO»; «de LYON» com a caixa da edição | precedente: INSTRUCOES ponto 8; «Arcebispado» sem precedente | confiança: média
+
+#### §3
+
+- v00-aprovacoes-1893-§3-01 | data | FR: «Lyon, le 26 septembre 1893.» | PT: «Lyon, 26 de setembro de 1893.» | data na forma portuguesa; «Lyon» como a edição | precedente: INSTRUCOES ponto 8 | confiança: alta
+
+#### §4
+
+- v00-aprovacoes-1893-§4-01 | vocativo | FR: «MONSIEUR ET CHER ARCHIPRÊTRE,» | PT: «SENHOR E CARO ARCIPRESTE,» | vocativo com a caixa da edição | precedente: INSTRUCOES ponto 9; «Arcipreste» sem precedente | confiança: alta
+
+#### §5
+
+- v00-aprovacoes-1893-§5-01 | sintaxe | FR: «Comment ne pas applaudir à votre pensée de donner une nouvelle édition des sermons du Saint Curé d’Ars ?» | PT: «Como não aplaudir o vosso pensamento de dar uma nova edição dos sermões do Santo Cura d’Ars?» | «le Saint Curé d’Ars» → «o Santo Cura d’Ars»; «vous» → «vós» | precedente: INSTRUCOES ponto 7 | confiança: alta
+- v00-aprovacoes-1893-§5-02 | sintaxe | FR: «ont jeté un vif éclat dans la seconde moitié de ce siècle» | PT: «lançaram um vivo brilho na segunda metade deste século» | tradução direta | precedente: nenhum | confiança: média
+
+#### §6
+
+- v00-aprovacoes-1893-§6-01 | sintaxe | FR: «Je vous remercie de me procurer l’occasion de placer sous la protection de ce prêtre vénéré les prémices de ma nouvelle mission.» | PT: «Agradeço-vos por me proporcionardes a ocasião de colocar sob a proteção desse sacerdote venerado as primícias da minha nova missão.» | «de me procurer» → «por me proporcionardes» (infinitivo flexionado) | precedente: nenhum | confiança: média
+- v00-aprovacoes-1893-§6-02 | vocabulário | FR: «je demande à Notre-Seigneur d’embraser nos cœurs de l’amour et du dévouement qui animaient le Saint serviteur de Dieu» | PT: «peço a Nosso Senhor que abrase os nossos corações no amor e na dedicação que animavam o santo servo de Deus» | «Notre-Seigneur» → «Nosso Senhor»; «Saint serviteur de Dieu» → «santo servo de Deus» | precedente: INSTRUCOES ponto 7 | confiança: alta
+
+#### §7
+
+- v00-aprovacoes-1893-§7-01 | fórmula | FR: «Je vous prie d’agréer, Monsieur et cher Archiprêtre, l’expression de mes sentiments affectueux et dévoués en N.-S.» | PT: «Peço-vos que aceiteis, Senhor e caro Arcipreste, a expressão dos meus sentimentos afetuosos e dedicados em N. S.» | «en N.-S.» → «em N. S.»; vocativo no meio, entre vírgulas | precedente: INSTRUCOES ponto 8 | confiança: alta
+
+#### §8
+
+- v00-aprovacoes-1893-§8-01 | assinatura | FR: «PIERRE,» | PT: «PIERRE,» | assinatura como a edição | precedente: INSTRUCOES ponto 10 | confiança: alta
+
+#### §9
+
+- v00-aprovacoes-1893-§9-01 | cargo | FR: «Arch. de Lyon et de Vienne.» | PT: «Arceb. de Lyon e de Vienne.» | «Arch.» → «Arceb.»; «et» → «e»; lugares como a edição | precedente: INSTRUCOES ponto 10 | confiança: alta
+
+#### §10
+
+- v00-aprovacoes-1893-§10-01 | título | FR: «APPROBATION DE LA PREMIÈRE ÉDITION» | PT: «APROVAÇÃO DA PRIMEIRA EDIÇÃO» | título em maiúsculas | precedente: INSTRUCOES ponto 8 | confiança: alta
+
+#### §11
+
+- v00-aprovacoes-1893-§11-01 | lugar | FR: «ARCHEVÊCHÉ de LYON» | PT: «ARCEBISPADO de LYON» | «ARCHEVÊCHÉ» → «ARCEBISPADO» | precedente: INSTRUCOES ponto 8 | confiança: média
+
+#### §12
+
+- v00-aprovacoes-1893-§12-01 | sintaxe | FR: «Nous approuvons bien volontiers le dessein qu’ont formé des ecclésiastiques de Lyon, de livrer à l’impression le manuscrit des Sermons du Saint serviteur de Dieu, J.-B.-M. VIANNEY, curé d’Ars.» | PT: «Aprovamos de bom grado o projeto que formaram eclesiásticos de Lyon, de dar à impressão o manuscrito dos Sermões do santo servo de Deus, J.-B.-M. VIANNEY, pároco d’Ars.» | «curé d’Ars» → «pároco d’Ars» (sem «Santo»); o nome como a edição | precedente: INSTRUCOES ponto 7 | confiança: média
+
+#### §13
+
+- v00-aprovacoes-1893-§13-01 | sintaxe | FR: «dont la cause de béatification est soumise au jugement de la sainte Église» | PT: «cuja causa de beatificação está submetida ao julgamento da santa Igreja» | tradução direta | precedente: nenhum | confiança: média
+
+#### §14
+
+- v00-aprovacoes-1893-§14-01 | data | FR: «Lyon, 20 août 1882.» | PT: «Lyon, 20 de agosto de 1882.» | data na forma portuguesa | precedente: INSTRUCOES ponto 8 | confiança: alta
+
+#### §15
+
+- v00-aprovacoes-1893-§15-01 | assinatura | FR: «L. M. Card. CAVEROT, Archevêque de Lyon.» | PT: «L. M. Card. CAVEROT, Arcebispo de Lyon.» | «Archevêque» → «Arcebispo»; nome como a edição | precedente: INSTRUCOES ponto 10 | confiança: alta
+
+#### §16
+
+- v00-aprovacoes-1893-§16-01 | título | FR: «LETTRES ÉPISCOPALES.» | PT: «CARTAS EPISCOPAIS.» | título em maiúsculas | precedente: INSTRUCOES ponto 8 | confiança: alta
+
+#### §17
+
+- v00-aprovacoes-1893-§17-01 | cargo | FR: «Lettre de S. Ém. le cardinal GUIBERT, archevêque de Paris.» | PT: «Carta de S. Em.ª o cardeal GUIBERT, arcebispo de Paris.» | «S. Ém.» → «S. Em.ª»; «archevêque» → «arcebispo» | precedente: INSTRUCOES ponto 10 | confiança: alta
+
+#### §18
+
+- v00-aprovacoes-1893-§18-01 | data | FR: «Paris, le 4 mars 1883.» | PT: «Paris, 4 de março de 1883.» | data na forma portuguesa | precedente: INSTRUCOES ponto 8 | confiança: alta
+
+#### §19
+
+- v00-aprovacoes-1893-§19-01 | vocativo | FR: «MONSIEUR L’ARCHIPRÊTRE,» | PT: «SENHOR ARCIPRESTE,» | vocativo com a caixa da edição | precedente: INSTRUCOES ponto 9 | confiança: alta
+
+#### §20
+
+- v00-aprovacoes-1893-§20-01 | tratamento | FR: «Je vous remercie de la bonté que vous avez eue de m’envoyer un exemplaire» | PT: «Agradeço-vos a bondade que tivestes de me enviar um exemplar» | «vous» autor → destinatário em «vós» (carta formal) | precedente: INSTRUCOES ponto 9 | confiança: alta
+- v00-aprovacoes-1893-§20-02 | sintaxe | FR: «Mais on n’a jamais parlé de son éloquence.» | PT: «Mas nunca falaram da sua eloquência.» | «on» → 3ª plural, sem «se» | precedente: lição do ciclo 7 | confiança: média
+- v00-aprovacoes-1893-§20-03 | sintaxe | FR: «Assurément, ce n’était pas un orateur, comme Bourdaloue ou Massillon» | PT: «Decerto, não era um orador, como Bourdaloue ou Massillon» | «Assurément» → «Decerto»; «Bourdaloue», «Massillon» como a edição | precedente: grep: «Massillon» (v24); «Bourdaloue» sem precedente | confiança: média
+- v00-aprovacoes-1893-§20-04 | sintaxe | FR: «il est à désirer que tous les prêtres des paroisses préparassent leurs instructions» | PT: «é para desejar que todos os sacerdotes das paróquias preparassem as suas instruções» | imperfeito do subjuntivo do francês → «preparassem» | precedente: nenhum | confiança: média
+
+#### §21
+
+- v00-aprovacoes-1893-§21-01 | pontuação | FR: «Votre publication, à ce point de vue, est très utile» | PT: «A vossa publicação, desse ponto de vista, é muito útil» | o inciso entre vírgulas fica | precedente: INSTRUCOES 6.4 | confiança: média
+
+#### §22
+
+- v00-aprovacoes-1893-§22-01 | fórmula | FR: «Agréez, Monsieur l’Archiprêtre, avec mes sincères remerciements, l’assurance de mes sentiments affectueux et dévoués.» | PT: «Aceitai, Senhor Arcipreste, com os meus sinceros agradecimentos, a segurança dos meus sentimentos afetuosos e dedicados.» | «l’assurance» → «a segurança» | precedente: nenhum | confiança: média
+
+#### §23
+
+- v00-aprovacoes-1893-§23-01 | erro da edição | FR: «J.-Hipp. Gard. GUIBERT,» | PT: «J.-Hipp. Card. GUIBERT,» | «Gard.» (erro de transcrição) lido «Card.» | precedente: sentido (registro em F) | confiança: alta
+
+#### §24
+
+- v00-aprovacoes-1893-§24-01 | cargo | FR: «Arch. de Paris.» | PT: «Arceb. de Paris.» | «Arch.» → «Arceb.» | precedente: INSTRUCOES ponto 10 | confiança: alta
+
+#### §25
+
+- v00-aprovacoes-1893-§25-01 | cargo | FR: «Lettre de S. Ém. le cardinal LANGÉNIEUX, archevêque de Reims.» | PT: «Carta de S. Em.ª o cardeal LANGÉNIEUX, arcebispo de Reims.» | «Reims» como a edição | precedente: INSTRUCOES ponto 10 | confiança: alta
+
+#### §26
+
+- v00-aprovacoes-1893-§26-01 | data | FR: «Reims, le 18 août 1883.» | PT: «Reims, 18 de agosto de 1883.» | data na forma portuguesa | precedente: INSTRUCOES ponto 8 | confiança: alta
+
+#### §27
+
+- v00-aprovacoes-1893-§27-01 | vocativo | FR: «MONSIEUR LE CURÉ,» | PT: «SENHOR PÁROCO,» | vocativo com a caixa da edição | precedente: INSTRUCOES ponto 9 | confiança: alta
+
+#### §28
+
+- v00-aprovacoes-1893-§28-01 | sintaxe | FR: «Nous avons lu les Sermons du Saint Monsieur Vianney» | PT: «Lemos os Sermões do santo padre Vianney» | «le Saint Monsieur Vianney» → «o santo padre Vianney»; «nous» do autor (cardeal) em 1ª plural | precedente: INSTRUCOES ponto 7 (G) | confiança: média
+- v00-aprovacoes-1893-§28-02 | cargo | FR: «son Éminence le Cardinal-Archevêque de Lyon» | PT: «Sua Eminência o Cardeal-Arcebispo de Lyon» | tradução direta, com a caixa da edição | precedente: nenhum | confiança: média
+
+#### §29
+
+- v00-aprovacoes-1893-§29-01 | vocabulário | FR: «ce que l’apôtre saint Paul appelle “ la rhétorique de la sagesse humaine ”» | PT: «o que o apóstolo São Paulo chama “a retórica da sabedoria humana”» | «saint Paul» → «São Paulo»; aspas sem espaço dentro | precedente: grep: «São Paulo» (sermões) | confiança: média
+- v00-aprovacoes-1893-§29-02 | sintaxe | FR: «cette éloquence vive, ardente, passionnée que les saints savent puiser à la source intarissable du cœur de Jésus» | PT: «essa eloquência viva, ardente, apaixonada que os santos sabem haurir na fonte inesgotável do coração de Jesus» | «puiser» → «haurir» (como o prefácio); «cœur» em minúscula, como a edição | precedente: grep: «haurir» (v21, v46) | confiança: média
+- v00-aprovacoes-1893-§29-03 | sintaxe | FR: «le Vén. Curé d’Ars poursuivait dans la chaire chrétienne» | PT: «o Ven. Cura d’Ars perseguia no púlpito cristão» | «Vén.» → «Ven.»; «Curé d’Ars» → «Cura d’Ars» | precedente: grep: «Ven.» (v06, v08, v10, v26, v30) | confiança: média
+- v00-aprovacoes-1893-§29-04 | sintaxe | FR: «vous avez rendu à l’Église un éminent service» | PT: «prestastes à Igreja um eminente serviço» | «rendre service» → «prestar serviço» | precedente: nenhum | confiança: média
+
+#### §30
+
+- v00-aprovacoes-1893-§30-01 | fórmula | FR: «Veuillez en agréer l’expression, Monsieur le Curé, et croyez-moi votre tout dévoué en N.-S.» | PT: «Queirais aceitá-la, Senhor Pároco, e crede-me vosso inteiramente dedicado em N. S.» | «Veuillez… agréer» → «Queirais aceitá-la»; «en N.-S.» → «em N. S.» | precedente: INSTRUCOES ponto 8 | confiança: média
+
+#### §31
+
+- v00-aprovacoes-1893-§31-01 | assinatura | FR: «BENOIT-MARIE,» | PT: «BENOIT-MARIE,» | assinatura como a edição | precedente: INSTRUCOES ponto 10 | confiança: alta
+
+#### §32
+
+
+#### §33
+
+- v00-aprovacoes-1893-§33-01 | cargo | FR: «Lettre de S. Ém. le cardinal MERMILLOD, évêque de Lausanne et Genève.» | PT: «Carta de S. Em.ª o cardeal MERMILLOD, bispo de Lausanne e Genebra.» | «Genève» → «Genebra» (v68); «Lausanne» como a edição | precedente: grep: «Genebra» (v68) | confiança: alta
+
+#### §34
+
+- v00-aprovacoes-1893-§34-01 | data | FR: «Fribourg, le 3 décembre 1883,» | PT: «Friburgo, 3 de dezembro de 1883,» | «Fribourg» → «Friburgo» (v21); data na forma portuguesa; a vírgula final fica | precedente: grep: «Friburgo» (v21) | confiança: alta
+
+#### §35
+
+- v00-aprovacoes-1893-§35-01 | data | FR: «en la fête de saint François Xavier.» | PT: «na festa de São Francisco Xavier.» | «saint François Xavier» → «São Francisco Xavier» | precedente: grep: «São Francisco Xavier» (v17, v18, v33, v47, v59) | confiança: alta
+
+#### §36
+
+- v00-aprovacoes-1893-§36-01 | vocativo | FR: «MONSIEUR L’ABBÉ,» | PT: «SENHOR PADRE,» | vocativo com a caixa da edição | precedente: INSTRUCOES ponto 9 | confiança: alta
+
+#### §37
+
+- v00-aprovacoes-1893-§37-01 | sintaxe | FR: «Votre publication des Sermons du Saint Curé d’Ars a mérité les suffrages d’éminents évêques» | PT: «A vossa publicação dos Sermões do Santo Cura d’Ars mereceu os sufrágios de eminentes bispos» | «suffrages» → «sufrágios» (como o prefácio) | precedente: NÃO achei precedente | confiança: média
+- v00-aprovacoes-1893-§37-02 | sintaxe | FR: «Les qualités que réclamait saint Bernard y éclatent» | PT: «As qualidades que reclamava São Bernardo nele resplandecem» | «y éclatent» → «nele resplandecem»; «saint Bernard» → «São Bernardo» | precedente: grep: «São Bernardo» (v05, v06, v11, v15, v20) | confiança: média
+- v00-aprovacoes-1893-§37-03 | latim | FR: «Lucere et ardere multum est» | PT: «Lucere et ardere multum est» | o latim letra por letra, com dois-pontos antes, sem espaço | precedente: INSTRUCOES ponto 8 | confiança: alta
+- v00-aprovacoes-1893-§37-04 | sintaxe | FR: «Sans préjuger en rien les décisions du Saint-Siège sur le Saint Monsieur Vianney» | PT: «Sem prejulgar em nada as decisões da Santa Sé sobre o santo padre Vianney» | «Saint-Siège» → «Santa Sé» | precedente: nenhum | confiança: média
+- v00-aprovacoes-1893-§37-05 | nome próprio | FR: «saint Vincent de Paul et de saint Alphonse Liguori» | PT: «São Vicente de Paulo e de Santo Afonso de Ligório» | «Vincent de Paul» → «Vicente de Paulo»; «Alphonse Liguori» → «Afonso de Ligório» | precedente: grep: «Afonso de Ligório» (v16, v33, v67); «Vicente de Paulo» sem precedente | confiança: média
+
+#### §38
+
+- v00-aprovacoes-1893-§38-01 | fórmula | FR: «Recevez, Monsieur l’Abbé, l’assurance de mes sentiments reconnaissants et dévoués en N.-S.» | PT: «Recebei, Senhor Padre, a segurança dos meus sentimentos reconhecidos e dedicados em N. S.» | «Recevez» → «Recebei» | precedente: INSTRUCOES ponto 8 | confiança: alta
+
+#### §39
+
+- v00-aprovacoes-1893-§39-01 | assinatura | FR: «GASPARD,» | PT: «GASPARD,» | assinatura como a edição | precedente: INSTRUCOES ponto 10 | confiança: alta
+
+#### §40
+
+- v00-aprovacoes-1893-§40-01 | cargo | FR: «Évêque de Lausanne et Genève.» | PT: «Bispo de Lausanne e Genebra.» | «Évêque» → «Bispo» | precedente: INSTRUCOES ponto 10 | confiança: alta
+
+#### §41
+
+- v00-aprovacoes-1893-§41-01 | cargo | FR: «Lettre de Mgr BESSON, évêque de Nîmes.» | PT: «Carta de Mons. BESSON, bispo de Nîmes.» | «Mgr» → «Mons.» | precedente: INSTRUCOES ponto 10 | confiança: alta
+
+#### §42
+
+- v00-aprovacoes-1893-§42-01 | data | FR: «Nîmes, le 8 novembre 1881.» | PT: «Nîmes, 8 de novembro de 1881.» | data na forma portuguesa | precedente: INSTRUCOES ponto 8 | confiança: alta
+
+#### §43
+
+
+#### §44
+
+- v00-aprovacoes-1893-§44-01 | sintaxe | FR: «J’ai beaucoup tardé à vous remercier de l’envoi que vous avez bien voulu me faire des Sermons du Saint Serviteur de Dieu» | PT: «Demorei muito a agradecer-vos o envio que tivestes a bondade de me fazer dos Sermões do santo servo de Deus» | «Saint Serviteur de Dieu» → «santo servo de Deus» | precedente: INSTRUCOES ponto 7 | confiança: média
+
+#### §45
+
+- v00-aprovacoes-1893-§45-01 | nome próprio | FR: «Monsieur le comte de Montalembert, faisant connaître au R. P. Chocarne son avis sur la Vie intime et religieuse du R. P. Lacordaire» | PT: «O senhor conde de Montalembert, dando a conhecer ao R. P. Chocarne o seu parecer sobre a Vida íntima e religiosa do R. P. Lacordaire» | «Monsieur le comte» → «O senhor conde»; o título da obra em português; nomes como a edição | precedente: NÃO achei precedente (Montalembert, Chocarne, Lacordaire) | confiança: média
+- v00-aprovacoes-1893-§45-02 | tratamento | FR: «Vous m’avez montré tout un côté de la vie du grand Religieux que j’ignorais» | PT: «Mostrastes-me todo um lado da vida do grande Religioso que eu ignorava» | a fala citada de Montalembert a Chocarne: «vous» → «vós», como as cartas | precedente: INSTRUCOES ponto 9 (G) | confiança: média
+- v00-aprovacoes-1893-§45-03 | sintaxe | FR: «M. Vianney s’était présenté à ma vénération environné de l’auréole de la sainteté» | PT: «o padre Vianney se apresentara à minha veneração cercado da auréola da santidade» | «M. Vianney» → «o padre Vianney» | precedente: INSTRUCOES ponto 7 | confiança: média
+
+#### §46
+
+- v00-aprovacoes-1893-§46-01 | erro da edição | FR: «pour défaut d’incapacité» | PT: «por falta de capacidade» | «défaut d’incapacité» (dupla negação da edição) lido pelo sentido: «por falta de capacidade» | precedente: sentido (registro em F) | confiança: média
+
+#### §47
+
+- v00-aprovacoes-1893-§47-01 | erro da edição | FR: «il emploie avec une scrupuleuse. fidélité» | PT: «emprega com escrupulosa fidelidade» | o ponto indevido depois de «scrupuleuse» não passa para o português | precedente: sentido (registro em F) | confiança: média
+- v00-aprovacoes-1893-§47-02 | sintaxe | FR: «il compose ses prônes au prix de peines et de fatigues inouïes» | PT: «compõe as suas prédicas à custa de penas e de fadigas inauditas» | «prônes» → «prédicas» (como o prefácio) | precedente: NÃO achei precedente | confiança: média
+- v00-aprovacoes-1893-§47-03 | sintaxe | FR: «dit son biographe, le R.-P. Monnin» | PT: «diz o seu biógrafo, o R.-P. Monnin» | «R.-P.» fica como a edição | precedente: nenhum | confiança: média
+- v00-aprovacoes-1893-§47-04 | sintaxe | FR: «la sainte Écriture, la Théologie élémentaire, la Vie des Saints, la vie des Pères du désert» | PT: «a santa Escritura, a Teologia elementar, a Vida dos Santos, a vida dos Padres do deserto» | «sainte Écriture» → «santa Escritura» | precedente: grep: «santa Escritura» (v26, v29, v30, v33, v34) | confiança: média
+- v00-aprovacoes-1893-§47-05 | sintaxe | FR: «Voilà comment le Saint J.-B. Vianney acquiert assez de facilité» | PT: «Eis como o Santo J.-B. Vianney adquire facilidade bastante» | tradução direta | precedente: nenhum | confiança: média
+
+#### §48
+
+- v00-aprovacoes-1893-§48-01 | interjeição | FR: «Ah ! si, depuis soixante ans, nous avions eu dans toutes les paroisses» | PT: «Ah! se, há sessenta anos, tivéssemos tido em todas as paróquias» | «Ah !» → «Ah!» sem espaço | precedente: nenhum | confiança: média
+- v00-aprovacoes-1893-§48-02 | sintaxe | FR: «je ne dis pas autant de curés d’Ars» | PT: «não digo tantos curas d’Ars» | «curés d’Ars» no plural → «curas d’Ars» | precedente: nenhum | confiança: média
+- v00-aprovacoes-1893-§48-03 | parêntese | FR: «(il n’est pas donné à tous de s’élever à ce degré de sainteté)» | PT: «(não é dado a todos elevar-se a esse grau de santidade)» | «(il n’est pas donné à tous de s’élever à ce degré de sainteté)» → «(não é dado a todos elevar-se a esse grau de santidade)»: o parêntese é do original (de Mons. Besson), não de 1883 | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### §49
+
+- v00-aprovacoes-1893-§49-01 | sintaxe | FR: «l’humilité du Saint curé d’Ars aurait voulu les condamner» | PT: «a humildade do santo Cura d’Ars os teria querido condenar» | «Saint curé d’Ars» → «santo Cura d’Ars» | precedente: INSTRUCOES ponto 7 | confiança: média
+
+#### §50
+
+- v00-aprovacoes-1893-§50-01 | fórmula | FR: «Recevez, Monsieur l’Abbé, l’assurance de mes sentiments les plus affectueux et religieusement dévoués en N.-S.» | PT: «Recebei, Senhor Padre, a segurança dos meus sentimentos mais afetuosos e religiosamente dedicados em N. S.» | «en N.-S.» → «em N. S.» | precedente: INSTRUCOES ponto 8 | confiança: alta
+
+#### §51
+
+- v00-aprovacoes-1893-§51-01 | assinatura | FR: «LOUIS,» | PT: «LOUIS,» | assinatura como a edição | precedente: INSTRUCOES ponto 10 | confiança: alta
+
+#### §52
+
+- v00-aprovacoes-1893-§52-01 | cargo | FR: «Évêque de Nîmes.» | PT: «Bispo de Nîmes.» | «Évêque» → «Bispo» | precedente: INSTRUCOES ponto 10 | confiança: alta
+
+#### §53
+
+- v00-aprovacoes-1893-§53-01 | cargo | FR: «Lettre de Mgr de CABRIÈRES, évêque de Montpellier.» | PT: «Carta de Mons. de CABRIÈRES, bispo de Montpellier.» | «Mgr» → «Mons.» | precedente: INSTRUCOES ponto 10 | confiança: alta
+
+#### §54
+
+- v00-aprovacoes-1893-§54-01 | data | FR: «Montpellier, le 16 décembre 1883.» | PT: «Montpellier, 16 de dezembro de 1883.» | data na forma portuguesa | precedente: INSTRUCOES ponto 8 | confiança: alta
+
+#### §55
+
+
+#### §56
+
+- v00-aprovacoes-1893-§56-01 | erro da edição | FR: «Sermons, du Saint Curé d’Ars» | PT: «Sermões do Santo Cura d’Ars» | a vírgula depois de «Sermons» (entre o nome e o complemento) não passa para o português | precedente: INSTRUCOES 6.4 (registro em F) | confiança: média
+
+#### §57
+
+
+#### §58
+
+- v00-aprovacoes-1893-§58-01 | sintaxe | FR: «Si les sermons que vous avez rassemblés pour l’édification de vos confrères et des âmes chrétiennes, paraissent manquer» | PT: «Se os sermões que reunistes para a edificação dos vossos confrades e das almas cristãs parecem carecer» | a vírgula entre o sujeito e o verbo sai | precedente: INSTRUCOES 6.4 | confiança: média
+
+#### §59
+
+- v00-aprovacoes-1893-§59-01 | sintaxe | FR: «Dédaignant les ressources de l’art, le zélé prédicateur n’a fait appel qu’au secours de la grâce.» | PT: «Desdenhando os recursos da arte, o zeloso pregador só apelou para o socorro da graça.» | «n’a fait appel qu’» → «só apelou» | precedente: lição do ciclo 8 | confiança: média
+
+#### §60
+
+- v00-aprovacoes-1893-§60-01 | sintaxe | FR: «En lisant ses sermons apostoliques, peut-être apprendra-t-on à l’imiter.» | PT: «Ao lerem os seus sermões apostólicos, talvez aprendam a imitá-lo.» | «on» → 3ª plural, sem oblíquo; «peut-être» → «talvez» + subjuntivo | precedente: lições do ciclo 7 e 8 | confiança: média
+
+#### §61
+
+
+#### §62
+
+- v00-aprovacoes-1893-§62-01 | fórmula | FR: «faire agréer à Monsieur votre frère» | PT: «fazer aceitar ao senhor vosso irmão» | «Monsieur votre frère» → «o senhor vosso irmão» | precedente: nenhum | confiança: média
+
+#### §63
+
+- v00-aprovacoes-1893-§63-01 | assinatura | FR: «MARIE-ANATOLE,» | PT: «MARIE-ANATOLE,» | assinatura como a edição | precedente: INSTRUCOES ponto 10 | confiança: alta
+
+#### §64
+
+
+#### §65
+
+- v00-aprovacoes-1893-§65-01 | cargo | FR: «Lettre de Mgr GUIOL, recteur des Facultés catholiques de Lyon.» | PT: «Carta de Mons. GUIOL, reitor das Faculdades católicas de Lyon.» | «Mgr» → «Mons.»; «recteur» → «reitor» | precedente: INSTRUCOES ponto 10 | confiança: alta
+
+#### §66
+
+- v00-aprovacoes-1893-§66-01 | data | FR: «Lyon, le 1er décembre 1882.» | PT: «Lyon, 1º de dezembro de 1882.» | «1er» → «1º» | precedente: INSTRUCOES ponto 8 | confiança: alta
+
+#### §67
+
+- v00-aprovacoes-1893-§67-01 | vocativo | FR: «MON CHER AMI,» | PT: «MEU CARO AMIGO,» | vocativo com a caixa da edição; a carta segue em «vós», sem «tu» | precedente: INSTRUCOES ponto 9 | confiança: alta
+
+#### §68
+
+- v00-aprovacoes-1893-§68-01 | pontuação | FR: «J’ai lu avec le plus vif intérêt, plusieurs sermons du saint Curé d’Ars» | PT: «Li com o mais vivo interesse vários sermões do santo Cura d’Ars» | a vírgula entre o verbo e o complemento sai | precedente: INSTRUCOES 6.4 | confiança: média
+
+#### §69
+
+- v00-aprovacoes-1893-§69-01 | sintaxe | FR: «Il s’y trouve même bien plus de doctrine qu’on n’aurait osé en attendre de ce Saint prêtre, auquel on avait presque fait une réputation d’ignorance» | PT: «Nelas se encontra até muito mais doutrina do que se teria ousado esperar desse Santo sacerdote, a quem tinham quase feito uma reputação de ignorância» | «Il s’y trouve» → «Nelas se encontra» (passiva sintética sem outro pronome); «on avait fait» → «tinham feito» | precedente: lição do ciclo 7 | confiança: média
+
+#### §70
+
+- v00-aprovacoes-1893-§70-01 | fórmula | FR: «Veuillez agréer, cher Ami, la nouvelle assurance de mon bien affectueux dévouement en N.-S.» | PT: «Dignai-vos aceitar, caro Amigo, a nova segurança da minha muito afetuosa dedicação em N. S.» | «cher Ami» → «caro Amigo» (caixa da edição); «Veuillez agréer» → «Dignai-vos aceitar» | precedente: INSTRUCOES ponto 9 | confiança: média
+
+#### §71
+
+- v00-aprovacoes-1893-§71-01 | assinatura | FR: «L. GUIOL.» | PT: «L. GUIOL.» | assinatura como a edição | precedente: INSTRUCOES ponto 10 | confiança: alta
+
+#### §72
+
+- v00-aprovacoes-1893-§72-01 | cargo | FR: «Lettre de M. ICARD, supérieur général de la Société de Saint-Sulpice.» | PT: «Carta do padre ICARD, superior geral da Sociedade de São Sulpício.» | «M. ICARD» → «o padre ICARD»; «Saint-Sulpice» → «São Sulpício» | precedente: INSTRUCOES ponto 10; «São Sulpício» sem precedente | confiança: média
+
+#### §73
+
+- v00-aprovacoes-1893-§73-01 | data | FR: «Paris, le 1er novembre 1882.» | PT: «Paris, 1º de novembro de 1882.» | «1er» → «1º» | precedente: INSTRUCOES ponto 8 | confiança: alta
+
+#### §74
+
+- v00-aprovacoes-1893-§74-01 | vocativo | FR: «MONSIEUR LE CURÉ,» | PT: «SENHOR PÁROCO,» | vocativo com a caixa da edição | precedente: INSTRUCOES ponto 9 | confiança: alta
+
+#### §75
+
+- v00-aprovacoes-1893-§75-01 | vocativo | FR: «Et bien cher en Notre-Seigneur.» | PT: «E muito caro em Nosso Senhor.» | fragmento da edição, traduzido como está; «Notre-Seigneur» → «Nosso Senhor» | precedente: INSTRUCOES ponto 8 | confiança: média
+
+#### §76
+
+- v00-aprovacoes-1893-§76-01 | tratamento | FR: «Je vous suis très reconnaissant, ainsi qu’à Monsieur votre frère» | PT: «Estou-vos muito reconhecido, bem como ao senhor vosso irmão» | «vous» → «vós»; «Monsieur votre frère» → «o senhor vosso irmão» | precedente: INSTRUCOES ponto 9 | confiança: média
+- v00-aprovacoes-1893-§76-02 | sintaxe | FR: «J’ai déjà lu deux de ces sermons pour la fête de tous les Saints, que nous célébrons aujourd’hui» | PT: «Já li dois desses sermões para a festa de todos os Santos, que celebramos hoje» | «tous les Saints» → «todos os Santos», com a caixa da edição | precedente: nenhum | confiança: média
+
+#### §77
+
+- v00-aprovacoes-1893-§77-01 | vocativo | FR: «Veuillez agréer, Messieurs et bien chers Confrères, l’expression de mes meilleurs sentiments» | PT: «Dignai-vos aceitar, Senhores e muito caros Confrades, a expressão dos meus melhores sentimentos» | «Messieurs et bien chers Confrères» → «Senhores e muito caros Confrades» | precedente: INSTRUCOES ponto 9 | confiança: alta
+
+#### §78
+
+- v00-aprovacoes-1893-§78-01 | assinatura | FR: «H. ICARD.» | PT: «H. ICARD.» | assinatura como a edição | precedente: INSTRUCOES ponto 10 | confiança: alta
+
+#### §79
+
+- v00-aprovacoes-1893-§79-01 | cargo | FR: «Lettre de Monsieur le chanoine TOCCANIER, curé d’Ars.» | PT: «Carta do senhor cônego TOCCANIER, pároco d’Ars.» | «Monsieur le chanoine» → «o senhor cônego»; «curé d’Ars» → «pároco d’Ars» | precedente: INSTRUCOES ponto 10 | confiança: média
+
+#### §80
+
+- v00-aprovacoes-1893-§80-01 | data | FR: «Ars, le 26 novembre 1882.» | PT: «Ars, 26 de novembro de 1882.» | data na forma portuguesa | precedente: INSTRUCOES ponto 8 | confiança: alta
+
+#### §81
+
+- v00-aprovacoes-1893-§81-01 | vocativo | FR: «CHER CONFRÈRE,» | PT: «CARO CONFRADE,» | vocativo com a caixa da edição; a carta segue em «vós» | precedente: INSTRUCOES ponto 9 | confiança: alta
+
+#### §82
+
+- v00-aprovacoes-1893-§82-01 | sintaxe | FR: «les quatre volumes des Sermons du Saint Vianney, que votre générosité m’a adressés» | PT: «os quatro volumes dos Sermões do Santo Vianney, que a vossa generosidade me enviou» | tradução direta | precedente: nenhum | confiança: média
+
+#### §83
+
+- v00-aprovacoes-1893-§83-01 | sintaxe | FR: «Je m’efforcerai d’en profiter pour la gloire de Dieu, de notre saint curé et de sa paroisse.» | PT: «Esforçar-me-ei por tirar proveito deles para a glória de Deus, do nosso santo pároco e da sua paróquia.» | «mon saint curé» → «o meu santo pároco» (fórmula do ponto 7) | precedente: INSTRUCOES ponto 7 | confiança: média
+
+#### §84
+
+- v00-aprovacoes-1893-§84-01 | erro da edição | FR: «Monseigneur s’occupe activement de la cause de béatification c’est le motif pour lequel» | PT: «O senhor Bispo ocupa-se ativamente da causa de beatificação; é o motivo pelo qual» | «Monseigneur» → «o senhor Bispo» (ponto 9); a pontuação que falta antes de «c’est» entra como «;» | precedente: INSTRUCOES ponto 9 (registro em F) | confiança: média
+
+#### §85
+
+- v00-aprovacoes-1893-§85-01 | fórmula | FR: «Daignez agréer avec ma reconnaissance mon affectueux dévouement en Notre-Seigneur.» | PT: «Dignai-vos aceitar, com o meu reconhecimento, a minha afetuosa dedicação em Nosso Senhor.» | «en Notre-Seigneur» → «em Nosso Senhor» | precedente: INSTRUCOES ponto 8 | confiança: alta
+
+#### §86
+
+- v00-aprovacoes-1893-§86-01 | assinatura | FR: «L’abbé TOCCANIER.» | PT: «O padre TOCCANIER.» | «L’abbé» → «O padre»; sobrenome como a edição | precedente: INSTRUCOES ponto 10 | confiança: média
+
+#### Notas
+
+
+### C. Segunda leitura
+
+Reli os 86 parágrafos e as 0 notas ao lado do francês, frase por frase, depois de escrito o rascunho. Mudanças feitas na segunda leitura (cada «antes» é o texto do rascunho antes da mudança, e consta da especificação):
+
+- (nenhuma além das registradas no log)
+
+Frases conferidas e verificação de omissões, por parágrafo (contagem da ferramenta, francês / português; a diferença é explicada em D):
+
+- §1: 0 frases no francês, 0 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §2: 0 frases no francês, 0 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §3: 1 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §4: 0 frases no francês, 0 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §5: 2 frases no francês, 2 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §6: 2 frases no francês, 2 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §7: 1 frases no francês, 2 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §8: 0 frases no francês, 0 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §9: 2 frases no francês, 2 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §10: 0 frases no francês, 0 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §11: 0 frases no francês, 0 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §12: 2 frases no francês, 2 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §13: 1 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §14: 1 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §15: 4 frases no francês, 4 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §16: 1 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §17: 3 frases no francês, 2 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §18: 1 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §19: 0 frases no francês, 0 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §20: 5 frases no francês, 5 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §21: 1 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §22: 1 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §23: 2 frases no francês, 2 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §24: 2 frases no francês, 2 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §25: 3 frases no francês, 2 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §26: 1 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §27: 0 frases no francês, 0 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §28: 1 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §29: 5 frases no francês, 5 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §30: 1 frases no francês, 2 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §31: 0 frases no francês, 0 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §32: 2 frases no francês, 2 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §33: 3 frases no francês, 2 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §34: 0 frases no francês, 0 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §35: 1 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §36: 0 frases no francês, 0 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §37: 5 frases no francês, 5 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §38: 1 frases no francês, 2 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §39: 0 frases no francês, 0 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §40: 1 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §41: 1 frases no francês, 2 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §42: 1 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §43: 0 frases no francês, 0 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §44: 2 frases no francês, 2 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §45: 11 frases no francês, 10 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §46: 3 frases no francês, 3 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §47: 8 frases no francês, 7 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §48: 4 frases no francês, 4 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §49: 2 frases no francês, 2 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §50: 1 frases no francês, 2 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §51: 0 frases no francês, 0 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §52: 1 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §53: 1 frases no francês, 2 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §54: 1 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §55: 0 frases no francês, 0 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §56: 1 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §57: 1 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §58: 1 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §59: 2 frases no francês, 2 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §60: 1 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §61: 1 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §62: 1 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §63: 0 frases no francês, 0 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §64: 1 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §65: 1 frases no francês, 2 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §66: 1 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §67: 0 frases no francês, 0 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §68: 2 frases no francês, 2 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §69: 4 frases no francês, 4 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §70: 1 frases no francês, 2 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §71: 2 frases no francês, 2 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §72: 2 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §73: 1 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §74: 0 frases no francês, 0 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §75: 1 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §76: 4 frases no francês, 4 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §77: 1 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §78: 2 frases no francês, 2 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §79: 1 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §80: 1 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §81: 0 frases no francês, 0 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §82: 2 frases no francês, 2 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §83: 2 frases no francês, 2 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §84: 1 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §85: 1 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §86: 1 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+
+### D. Medida e avisos
+
+Saída de `medir-rascunho v00-aprovacoes-1893`:
+
+```
+== v00-aprovacoes-1893: 86 parágrafos; erros 0; avisos 9
+AVISO paragrafo 10: razao — palavras 5 no francês, 4 na tradução (razão 0.80)
+AVISO paragrafo 14: razao — palavras 4 no francês, 6 na tradução (razão 1.50)
+AVISO paragrafo 27: razao — palavras 3 no francês, 2 na tradução (razão 0.67)
+AVISO paragrafo 30: razao — palavras 15 no francês, 12 na tradução (razão 0.80)
+AVISO paragrafo 37: francês — palavras francesas na tradução: est
+AVISO paragrafo 55: razao — palavras 3 no francês, 2 na tradução (razão 0.67)
+AVISO paragrafo 57: razao — palavras 42 no francês, 34 na tradução (razão 0.81)
+AVISO paragrafo 74: razao — palavras 3 no francês, 2 na tradução (razão 0.67)
+AVISO paragrafo 86: razao — palavras 2 no francês, 3 na tradução (razão 1.50)
+```
+
+Cada aviso está examinado em `exames` da especificação (contagem frase por frase, com as interjeições juntadas e os «M.F.» seguidos de espaço); nenhuma frase foi omitida nem acrescentada. Não há aviso de fórmula.
+
+### E. Precedentes conferidos
+
+Greps feitos em `portugues/` e em `oficina/rascunhos/`:
+
+- «Genebra» (v68); «Friburgo» (v21); «São Francisco Xavier» (v17, v18, v33, v47, v59); «São Bernardo» (v05, v06, v11, v15, v20); «Afonso de Ligório» (v16, v33, v67); «santa Escritura» (v26, v29, v30, v33, v34); «haurir» (v21, v46); «Ven.» (v06, v08, v10, v26, v30); «Massillon» (v24); «cardeal» (v20, v21, v34, v37, v51); «Mons.» (Bougaud, Prinzivalli, nas notas fechadas).
+- NÃO achei precedente para: «Arcebispado», «Arcipreste», «Bourdaloue», «Lacordaire», «Montalembert», «Chocarne», «Lausanne», «Vicente de Paulo» (só «São Vicente»), «São Sulpício», «sufrágios», «prédicas», «aprisco» e os nomes dos prelados signatários («Caverot», «Guibert», «Langénieux», «Mermillod», «Besson», «Cabrières», «Guiol», «Icard», «Toccanier»).
+
+### F. Rascunho da entrada do diário oficial
+
+**v00-aprovacoes-1893 — Imprimatur, aprovações e cartas episcopais da edição de 1893.** Texto de abertura, não sermão: sem tomo e sem ordem; 86 parágrafos curtos, nenhuma nota, um parêntese (§48).
+
+**Cabeçalho e epígrafe.** Quatro linhas: «IMPRIMATUR.» e «Lugduni, die 8 septembris 1893.» em latim, letra por letra; «J. DÉCHELETTE,» como a edição; «VIC. GÉN.» → «VIG. GER.». Sem epígrafe. O cabeçalho de metadados vai sem `@tomo` e sem `@ordem-no-tomo`, com a ressalva do texto de 1893.
+
+**Tratamento.** Cartas formais: o «vous» do autor ao destinatário vai em «vós» (decisão do revisor, ponto 9), também depois de «Mon cher ami» e «Cher confrère»; a fala citada de Montalembert a Chocarne (§45) também. Vocativos com a caixa da edição: «SENHOR E CARO ARCIPRESTE,», «SENHOR ARCIPRESTE,», «SENHOR PÁROCO,», «SENHOR PADRE,», «MEU CARO AMIGO,», «CARO CONFRADE,», «Senhores e muito caros Confrades». «Monseigneur» do §84 → «o senhor Bispo». «Monsieur votre frère» → «o senhor vosso irmão».
+
+**Fórmulas do ponto 7.** «le Saint Curé d’Ars» → «o Santo Cura d’Ars»; «le saint Curé» → «o santo Pároco»; «mon saint curé» → «o meu santo pároco»; «Saint serviteur de Dieu» → «santo servo de Deus»; «curé d’Ars» (sem «Saint») → «pároco d’Ars»; «M. Vianney» → «o padre Vianney»; «M. ICARD» → «o padre ICARD»; «Monsieur le chanoine TOCCANIER» → «o senhor cônego TOCCANIER»; «L’abbé TOCCANIER» → «O padre TOCCANIER».
+
+**Parênteses.** Um só, no §48: «(il n’est pas donné à tous de s’élever à ce degré de sainteté)» → «(não é dado a todos elevar-se a esse grau de santidade)»; é do original (de Mons. Besson), não de 1883.
+
+**O que ficou como a edição dá.** Prenomes em francês e sobrenomes em maiúsculas nas assinaturas («PIERRE,», «BENOIT-MARIE,», «GASPARD,», «LOUIS,», «MARIE-ANATOLE,», «L. GUIOL.», «H. ICARD.»); «Lyon», «Reims», «Nîmes», «Montpellier», «Lausanne», «Vienne»; «R.-P. Monnin» (§47); «cœur de Jésus» em minúscula (§29); a vírgula final de «Friburgo, 3 de dezembro de 1883,» (§34); o fragmento «E muito caro em Nosso Senhor.» (§75).
+
+**Erros da edição lidos pelo sentido.** «ARCHEVÉCHÉ» (§2) por «ARCHEVÊCHÉ»; «Gard. GUIBERT» (§23) por «Card. GUIBERT»; «défaut d’incapacité» (§46) por «falta de capacidade»; o ponto indevido em «scrupuleuse. fidélité» (§47); a vírgula depois de «Sermons,» (§56); a pontuação que falta antes de «c’est le motif» (§84), lida como «;».
+
+**Pontuação.** Segue-se a de 1893 com os ajustes do português: saem a vírgula entre o sujeito e o verbo (§58) e entre o verbo e o complemento (§68). Aspas “assim”, sem espaço dentro. O latim do §37 sem espaço antes de «:».
+
+**Vocabulário.** «Notre-Seigneur» → «Nosso Senhor»; «en N.-S.» → «em N. S.»; «Archevêque» → «Arcebispo»; «Évêque» → «Bispo»; «S. Ém.» → «S. Em.ª»; «Mgr» → «Mons.»; «Vén.» → «Ven.»; «puiser» → «haurir»; «prônes» → «prédicas»; «datas» → «26 de setembro de 1893», «1º de dezembro de 1882».
+
+**Notas.** Nenhuma.
+
+**Segunda leitura e avisos.** Cada parágrafo conferido ao lado do francês. Os nove avisos (palavras curtas, razão e «est» do latim) têm exame escrito.
+
+### G. Perguntas ao revisor
+
+- v00-aprovacoes-1893-G-01 | Cabeçalho: «VIC. GÉN.» → «VIG. GER.». Alternativa: «VIC. GER.».
+- v00-aprovacoes-1893-G-02 | §2 e §11: «ARCHEVÊCHÉ» → «ARCEBISPADO». Alternativa: «ARQUIDIOCESE».
+- v00-aprovacoes-1893-G-03 | §4, §19: «Arcipreste», sem precedente. Alternativa: manter em francês.
+- v00-aprovacoes-1893-G-04 | §5 e outros: «Saint Curé d’Ars» → «Santo Cura d’Ars» (ponto 7). Alternativa: «Santo Pároco d’Ars».
+- v00-aprovacoes-1893-G-05 | §12 e §79: «curé d’Ars» → «pároco d’Ars». Alternativa: «cura d’Ars».
+- v00-aprovacoes-1893-G-06 | §20: «on n’a jamais parlé» → «nunca falaram». Alternativa: «nunca se falou».
+- v00-aprovacoes-1893-G-07 | §28 e §37: «le Saint Monsieur Vianney» → «o santo padre Vianney». Alternativa: «o Santo Vianney» (sem «padre», para não lembrar o Santo Padre).
+- v00-aprovacoes-1893-G-08 | §30: «Veuillez en agréer» → «Queirais aceitá-la». Alternativa: «Dignai-vos aceitá-la».
+- v00-aprovacoes-1893-G-09 | §33 e §40: «Lausanne» como a edição; «Genève» → «Genebra». Alternativa: «Lausana».
+- v00-aprovacoes-1893-G-10 | §37: «Vincent de Paul» → «Vicente de Paulo», sem precedente. Alternativa: «Vicente».
+- v00-aprovacoes-1893-G-11 | §41, §53, §65: «Mgr» → «Mons.». Alternativa: «Dom».
+- v00-aprovacoes-1893-G-12 | §45: o título «Vie intime et religieuse du R. P. Lacordaire» traduzido como «Vida íntima e religiosa». Alternativa: em francês.
+- v00-aprovacoes-1893-G-13 | §45: a fala de Montalembert a Chocarne em «vós». Alternativa: «tu» (fala citada).
+- v00-aprovacoes-1893-G-14 | §46: «défaut d’incapacité» lido «falta de capacidade». Alternativa: «defeito de incapacidade».
+- v00-aprovacoes-1893-G-15 | §47: «prônes» → «prédicas». Alternativa: «homilias».
+- v00-aprovacoes-1893-G-16 | §47: «R.-P. Monnin» como a edição (o prefácio usa «R. P. Monnin»). Alternativa: «R. P.».
+- v00-aprovacoes-1893-G-17 | §48: «curés d’Ars» → «curas d’Ars». Alternativa: «párocos como o d’Ars».
+- v00-aprovacoes-1893-G-18 | §56: a vírgula depois de «Sermons» (erro da edição) não passa. Alternativa: manter.
+- v00-aprovacoes-1893-G-19 | §60: «on» → 3ª plural (sem «se» + oblíquo). Alternativa: «talvez se aprenda a imitá-lo».
+- v00-aprovacoes-1893-G-20 | §62: «Monsieur votre frère» → «o senhor vosso irmão». Alternativa: «vosso irmão».
+- v00-aprovacoes-1893-G-21 | §72: «Saint-Sulpice» → «São Sulpício», sem precedente. Alternativa: manter em francês.
+- v00-aprovacoes-1893-G-22 | §75: o fragmento «Et bien cher en Notre-Seigneur.» mantido como bloco à parte. Alternativa: juntar ao vocativo anterior.
+- v00-aprovacoes-1893-G-23 | §84: «Monseigneur» → «o senhor Bispo» e a pontuação que falta lida como «;». Alternativa: «Monsenhor».
+- v00-aprovacoes-1893-G-24 | §86: «L’abbé TOCCANIER» → «O padre TOCCANIER». Alternativa: «O abade TOCCANIER».
+- v00-aprovacoes-1893-G-25 | Datas: «le 26 septembre 1893» → «26 de setembro de 1893» (sem o «le»). Alternativa: «a 26 de setembro de 1893».
+- v00-aprovacoes-1893-G-26 | Nomes sem precedente em `portugues/`: os signatários e os autores citados (Caverot, Guibert, Langénieux, Mermillod, Besson, Cabrières, Guiol, Icard, Toccanier, Montalembert, Chocarne, Lacordaire, Bourdaloue). Ficam como a edição.
+- v00-aprovacoes-1893-G-27 | O texto de 1893 foi conferido só com a transcrição; a ressalva está no cabeçalho de metadados.
+- v00-aprovacoes-1893-G-28 | As referências bíblicas e o latim do §37 («Lucere et ardere multum est») não foram conferidos contra um texto bíblico nem contra a fonte de São Bernardo.
+
+### H. Entrega
+
+- Medida: v00-aprovacoes-1893: 86 parágrafos; erros 0; avisos 9; os avisos de frases estão examinados na especificação; sem aviso de fórmula.
+- Especificação: v00-aprovacoes-1893: especificação com 0 problema(s).
+- Diário: v00-aprovacoes-1893: diário com 0 citação(ões) que não estão nos textos.
+- Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 801 # fail 0.
+- Commit: o hash está na tabela do «Fecho do lote v01 a v04 e textos de abertura (tarefa 2-18)», no fim do diário.
+- Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
+- Lote v01 a v04 e textos de abertura: este texto está entregue; os seguintes seguem sem interrupção.
+- Entregue para revisão.
