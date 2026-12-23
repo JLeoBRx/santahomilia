@@ -5447,3 +5447,72 @@ Jesus aos que o recebem indignamente (§2–§11), e os castigos que ele atrai
   R-v83-16; R-v55-19).
 - **Avisos.** Sete de frases (§1, §2, §5, §8, §11, §14, §15), com exame
   escrito. Nenhuma frase omitida.
+
+## v84 — Sermão sobre os deveres dos pais
+
+Tarefa 2-17, 23/12/2026. Conferência: `revisao-traducao/v84.json`. Do lote
+de sete (v79 a v85) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo revisor e
+revisão em `oficina/revisaoopus.md`. Cerca de 8.200 palavras no francês
+(parágrafos e notas), em 24 parágrafos e 14 notas, todas de 1893. Dos três
+deveres dos pais, instruir os filhos, dar-lhes bom exemplo e corrigi-los
+(§1), o sermão trata da instrução (§2–§8), do bom exemplo (§9–§19) e da
+correção (§20–§24); acaba cortado, como a edição o deixa.
+
+- **Inédito.** Sermão inédito da edição de 1893, que não está na de 1883: o
+  francês de partida foi conferido só com a transcrição (decisão V1). O
+  cabeçalho da tradução diz isso em `@original` e traz a mesma `@ressalva`
+  de v14 e v17: se aparecer uma digitalização da edição de 1893, conferir o
+  francês e, se ele mudar, refazer a conferência da tradução. Sem parênteses
+  de 1883, porque o sermão não está nessa edição.
+- **Cabeçalho e epígrafe.** Duas linhas, como a edição: «SERMÃO» e «SOBRE OS
+  DEVERES DOS PAIS». O latim letra por letra; a linha francesa → «Pais e
+  mães, educai os vossos filhos instruindo-os e corrigindo-os segundo o
+  Senhor.»; a referência → «(Ef 6,6)», como a edição dá, embora o texto
+  citado esteja em Ef 6,4 (G-01).
+- **Tratamento.** «Vós» ao auditório e aos pais; o pregador a um pai de
+  família, «mon père», em «vós» (G-10). O «mon ami» e as apóstrofes «mon
+  fils», «mon enfant» e «ma fille» abrem o «tu» (R-v27-01): o rei ao oficial
+  (§3; G-05), Tobias ao filho (§3), a mãe ao menino (§6), a mãe à filha
+  (§13), João ao jovem (§16), o pai à filha (§18). Nas falas de relato a uma
+  só pessoa, «tu»: o filho ao pai (§11, §15; G-11; R-v33-01), João ao bispo
+  (§16), a menina ao homem e à vizinha (§18; G-19 a G-22), o filho ao pai no
+  inferno (§23); o bispo ao apóstolo, como o monge ao superior, em «o
+  senhor» (§16; G-18). No §22, o plural «vous-mêmes» devolve o «vós»: «Vós
+  mesmos deveis… vossa correção» (R-v84-11).
+- **O que ficou como a edição dá.** As aspas abertas que não se fecham (§6,
+  §7, §16, §18, §22); o corte do fim do sermão; o anacoluto «c’est de… c’est
+  de…» (§22, §24); «Dionísio, o Cartuxo»; «A Joinville.» (nota 4); «esse
+  homem caiu», sem o «doente» que o francês também não traz (§18); a nota 11
+  com «RIBADENERIA, au 27 décembre.» em francês (ponto 8 do ciclo 8).
+- **Erros da edição lidos pelo sentido.** «II» lido «Il» (§10, §15, §24);
+  «dit. :» (§3); o ponto que falta antes de «Comment», «Jésus--Christ» e
+  «vous mêmes» (§18); «sept garçons trois filles» (§22); os espaços antes do
+  ponto nas notas 5 e 9; os hífens de fim de linha («res-pect», «che-min»).
+- **Vocabulário.** «je vous laisse à penser» → «deixo-vos considerar», a
+  alternativa do próprio tradutor (§1; R-v84-01, G-03); «ne pas tant leur
+  prodiguer d’affaires… vous feriez beaucoup mieux» → «tantas coisas…
+  faríeis», porque as «affaires» são as coisas que se dão aos filhos (§1;
+  R-v84-02); «c’est perdu» → «está perdido» (§11; R-v84-03);
+  «repreendei-los» (§12; R-v84-04); «égorge les gens» → «degola as pessoas»,
+  como no v83 (§16; R-v84-05); «s’il vous plaît» dito a Deus → «se vos
+  apraz» (§18; R-v84-07; R-v50-05); «les équevilles» → «o cisco», com a nota
+  12, «As varreduras.», que explica a palavra, como no v62 (§19; R-v84-09,
+  G-23); «juradores» (G-16); «Tomás de Vilanova» (G-04); «patrões» e
+  «criados» (G-02); «empressement» → «empenho»; «cabaret» → «taberna».
+- **Notas.** As referências no padrão brasileiro («1Tm 5,8.», «Dt 6,5-7.»,
+  «Tb 4.», «Gn 18,17.», «Jó 1,5.»); a nota 3 com o latim do Eclesiástico
+  letra por letra e «Eclo 7,25.»; as notas 7, 8, 10 e 12 explicam palavras
+  do texto (ponto 5 do ciclo 6; G-06 a G-09); as notas 9 e 13, do Santo,
+  traduzidas inteiras; a nota 11 com «São João Evangelista» traduzido e a
+  referência de Ribadeneira em francês. As referências não foram conferidas
+  contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; onze correções do revisor, todas na conferência (11 mudanças, 30
+  dúvidas): as acima, mais «em alguns filhos», que faz o par com «em
+  outros», e «já não a ouviram queixar-se», com o pronome da mulher (§18;
+  R-v84-06, -08); e o ponto que fecha a frase do §21, onde o rascunho pusera
+  «!» (R-v84-10).
+- **Avisos.** Oito de frases (§3, §8, §10, §11, §18, §19, §20, §21), com
+  exame escrito. Nenhuma frase omitida.
