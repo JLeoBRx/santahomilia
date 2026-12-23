@@ -366,8 +366,9 @@ def parma_tesseract(imagens):
                             inicio_de_linha=(k == k0), altura=l['h'])
                 if k == k0 and tipo != 'titulo':
                     # o começo de parágrafo tem recuo de 60 a 90 pontos; as aspas que abrem cada linha de uma citação
-                    # («« ne abieritis») ficam na margem e não são recuo; o OCR novo lê algumas como «*» ou «•»
-                    x = l['ws'][0][1][0] if k0 and all(re.fullmatch(r'[«»"“”„\'*•·]+', w) for w, _ in l['ws'][:k0]) \
+                    # («« ne abieritis») ficam na margem e não são recuo; o OCR novo lê algumas como «*» ou «•»; o mesmo
+                    # vale para o parêntese que abre a linha depois delas («« ( inquit Joan. 8 )»)
+                    x = l['ws'][0][1][0] if k0 and all(re.fullmatch(r'[«»"“”„\'*•·(]+', w) for w, _ in l['ws'][:k0]) \
                         else c[0]
                     p['recuo'] = x - margem[tipo]
                 if k == len(l['ws']) - 1:

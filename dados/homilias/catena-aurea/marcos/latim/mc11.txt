@@ -2,10 +2,10 @@
 
 @secao 1 | Vulgata Mc 11,1-10 | atual Mc 11,1-10 | Parma p. 402–405
 @evangelho
-Et cum appropinquaret Hierosolimae et Bethaniae ad montem olivarum, mittit duos ex discipulis suis, et ait illis: Ite in castellum quod contra vos est, et statim introeuntes illuc, invenietis pullum ligatum, super quem nemo adhuc hominum sedit. Solvite illum et adducite. Et si quis vobis dixerit, Quid facitis? dicite quia Domino necessarius est; et continuo illum dimittet huc. Et abeuntes invenerunt pullum ligatum ante januam foris in bivio, et solvunt eum. Et quidam de illic stantibus dicebant illis: Quid facitis, solventes pullum? Qui dixerunt eis sicut praeceperat illis Jesus; et dimiserunt duxerunt pullum ad Jesum, et imponunt illi vestimenta et sedit super eum. Multi autem vestimenta sua straverunt via; alii autem frondes caedebant de arboribus, et sternebaut in via. Et qui praeibant et qui sequebantur clamabant dicentes Hosanna, benedictus qui venit in nomine Domini: benedictum quod venit regnum patris nostri David: Hosanna in excelsis.
+Et cum appropinquaret Hierosolimae et Bethaniae ad montem olivarum, mittit duos ex discipulis suis, et ait illis: Ite in castellum quod contra vos est, et statim introeuntes illuc, invenietis pullum ligatum, super quem nemo adhuc hominum sedit. Solvite illum et adducite. Et si quis vobis dixerit, Quid facitis? dicite quia Domino necessarius est; et continuo illum dimittet huc. Et abeuntes invenerunt pullum ligatum ante januam foris in bivio, et solvunt eum. Et quidam de illic stantibus dicebant illis: Quid facitis, solventes pullum? Qui dixerunt eis sicut praeceperat illis Jesus; et dimiserunt duxerunt pullum ad Jesum, et imponunt illi vestimenta sua, et sedit super eum. Multi autem vestimenta sua straverunt via; alii autem frondes caedebant de arboribus, et sternebaut in via. Et qui praeibant et qui sequebantur clamabant dicentes Hosanna, benedictus qui venit in nomine Domini: benedictum quod venit regnum patris nostri David: Hosanna in excelsis.
 
 @trecho Chrysostomus | (hom. 67 in Matth.).
-Postquam Dominus suae virtutis sufficientem experientiam dederat, et crux instabat in januis, omnia jam cum majori agit claritate, quae adversarios inflammatura erant; et ideo quamvis multoties prius ascenderit Hierosolymam,, nunquam tamen cum tanta excellentia sicut modo.
+Postquam Dominus suae virtutis sufficientem experientiam dederat, et crux instabat in januis, omnia jam cum majori agit claritate, quae adversarios inflammatura erant; et ideo quamvis multoties prius ascenderit Hierosolymam, nunquam tamen cum tanta excellentia sicut modo.
 
 @trecho Theophylactus | (circa princ. Comm. in cap. 11. Marci).
 Ut si velint, valeant gloriam agnoscere, et per prophetias de eo completas scirent quod est verus Deus; si vero noluerint, majus fieret eis judicium, quia tot claris miraculis non crediderunt. Hujus igitur adventus claritatem Evangelista describens, dicit: Et cum appropinquaret Jerosolyme et Bethaniae ad montem olivarum, mittit duos ex discipulis suis.
@@ -29,7 +29,7 @@ Non autem hoc permitterent, nisi divina virtus eis incumberet, cogens illos; pra
 Sequitur: Et duxerunt pullum ad Jesum, et imponunt illi vestimenta sua; et sedit super eum.
 
 @trecho Chrysostomus | (hom. 67 in Matth.).
-Non quidem quod ex necessitate a monte Oliveti usque Hierusalem super pullum ire Dominum oportebat, cum Judaeam et omnem Galilaeam pedes perambulaverat; sed signum erat quod fiebat. Sequitur: Multi autem vestimenta sua straverunt in via. Magis autem ad ornatum et ad sacramentum pertinet quam ad necessitatem. Sequitur: Et qui preibant et qui sequebantur clamabant dicentes: Hosanna, benedictus qui venit in nomine Domini. Multitudo enim donec corrupta non fuit, cognovit quod congruum erat: propter hoc honorificavit Jesum unusquisque secundum propriam virtutem: unde laudantes ipsum, hymnum leviticum assumpserunt, dicentes, Hosanna, quod secundum quosdam idem est quod salvum me fac; secundum vero quosdam idem quod hymnus. Estimo autem primum esse verius: nam in 117 Psalmo habetur: «O Domine salvum me fac:» quod in Hebraico scriptum est, «Hosanna.»
+Non quidem quod ex necessitate a monte Oliveti usque Hierusalem super pullum ire Dominum oportebat, cum Judaeam et omnem Galilaeam pedes perambulaverat; sed signum erat quod fiebat. Sequitur: Multi autem vestimenta sua straverunt in via. Magis autem ad ornatum et ad sacramentum pertinet quam ad necessitatem. Sequitur: Et qui preibant et qui sequebantur clamabant dicentes: Hosanna, benedictus qui venit in nomine Domini. Multitudo enim donec corrrupta non fuit, cognovit quod congruum erat: propter hoc honorificavit Jesum unusquisque secundum propriam virtutem: unde laudantes ipsum, hymnum leviticum assumpserunt, dicentes, Hosanna, quod secundum quosdam idem est quod salvum me fac; secundum vero quosdam idem quod hymnus. Estimo autem primum esse verius: nam in 117 Psalmo habetur: «O Domine salvum me fac:» quod in Hebraico scriptum est, «Hosanna.»
 
 @trecho Beda | (cap. 44, in Marc.).
 Est autem Hosanna verbum Hebraicum compositum ex duobus, corrupto et integro: salva namque sive salvifica apud eos dicitur hosy; at vero anna interjectio est deprecantis, quomodo apud latinos est dolentis heu.
@@ -209,7 +209,7 @@ Ficus autem aridam a radicibus, synagoga est a Cain et a ceteris, a quibus omnis
 A radicibus autem arefacta est ficus, ut ostenderetur gens impia non ad tempus vel ex parte corripienda externorum incursibus, et per poenitentiam liberanda, sicut saepe factum est; sed aeterna damnatione ferienda. Vel arefacta est a radicibus, ut ostendatur non solum humano extrinsecus, sed divino intus favore funditus destituenda: nam et vitam perdit in caelis, et patriam in terris.
 
 @trecho Hieronymus | (super Et dixit Petrus).
-Petrus autem agnoscit aridam et abscissam radicem, cui succedit oliva fructifera, pulchra vocata a Domino: unde sequitur: Et recordatus Petrus dixit ei: Rabbi, ecce ficus cui maledixisti, aruit.
+Petrus autem agnoscit aridam et abscissam radicem, cui succedit oliva fructifera, pulcra vocata a Domino: unde sequitur: Et recordatus Petrus dixit ei: Rabbi, ecce ficus cui maledixisti, aruit.
 
 @trecho Chrysostomus
 Quod autem Petrus et alii discipuli mirati sunt, non erat perfectae fidei: non enim magnum erat hoc Deo. Quia ergo non manifeste noverant ejus virtutem, eorum ignorantia fecit eos in admirationem prorumpere: et ideo subditur: Et respondens Jesus ait illis: Habete idem Dei. Amen dico vobis, quia qui dixerit huic monti etc.: quasi dicat: Non solum lignum siccare poteritis, sed et montem jussu ac praecepto transmutare.
@@ -261,7 +261,7 @@ Poterat quidem Dominus, aperta responsione, tentatorum calumnias confutare; sed 
 De lucerna invidi obscurantur: unde dicitur Psal. 131: «Paravi lucernam Christo meo: inimicos ejus induam confusione.»
 
 @ligacao
-Sequitur: Respondens Jesus, ait illis: Neque ego dico vobis in qua potestate haec faciam.
+Sequitur: Respondens Jesus, ait illis: Neque ego dico vovis in qua potestate haec faciam.
 
 @trecho Beda | (in fin. Comment. in 11 cap. Marc.).
 Quasi dicat: Non vobis dico quod scio, quia non vultis fateri quod scitis. Notandum autem, quod duas ob causas maxime scientia veritatis est occultanda quaerentibus; scilicet cum is qui quaerit, aut minus capax est ad intelligendum quod quaerit; aut contemptu veritatis, aut aliquo alio indignus est cui debeat aperiri quod quaerit.;

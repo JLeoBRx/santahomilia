@@ -66,7 +66,7 @@ Quid autem clamaret aperitur cum subditur: Parate viam Domini, rectas facite sem
 Vel aliter. Parate viam Domini; hoc est, poenitentiam agite, et praedicate: rectas facite semitas ejus, ut via regia incedentes proximos nostros ut nos, et nosmetipsos ut proximos diligamus: qui enim semetipsum diligit, et non diligit proximum, ad dexteram declinat: nam multi bene agunt, sed bene non corrigunt, ut fuit Heli: et qui semetipsum, odiens, proximum diligit ad sinistram divertit: multi enim bene corrigunt, sed non bene agunt, ut fuerunt Scribae et Pharisaei. Semitae autem post viam sequuntur, quia mandata moralia post poenitentiam explanantur.
 
 @trecho Theophylactus | (ibidem).
-Vel via est novum testamentum, semitae vero vetus, quasi attritum: ad viam enim necesse erat praeparari, scilicet ad novum testamentum;; veteris autem testamenti semitas rectas fieri oportebat.
+Vel via est novum testamentum, semitae vero vetus, quasi attritum: ad viam enim necesse erat praeparari, scilicet ad novum testamentum; veteris autem testamenti semitas rectas fieri oportebat.
 
 @secao 3 | Vulgata Mc 1,4-8 | atual Mc 1,4-8 | Parma p. 337–340
 @evangelho
@@ -106,7 +106,7 @@ Vel ipsa ciborum specie designavit Dominum quem praevenit qui, quia infructuosae
 Potest enim habitus, et victus Joannis qualitatem internàe conversationis ejus exprimere: namque austerioribus utebantur indumentis, quia vitam peccantium non blandimentis fovit, sed vigore asperae invectionis increpavit: zonam pelliceam habebat circa lumbos, quia carnem suam crucifixit cum vitiis et concupiscentiis; locustas et mel silvestre edebat, quia dulce quiddam sapiebat turbis praedicatio ejus, existimante populo ne ipse esset Christus; sed potius finem sortita est, intelligentibus ejus auditoribus quia non ipse Christus, sed Praecursor, et Propheta esset Christi. In melle etenim dulcedo, in locustis est alacer volatus: unde sequitur: Et praedicabat dicens: Veniet fortior me post me.
 
 @trecho Glossa
-Hoc dicebat ad removendum turbae opinionem, quae eum Christum esse credebat; fortiorem autem Christum esse praenuntiat, qui remissurus erat peccata,, quod ipse facere non valebat.
+Hoc dicebat ad removendum turbae opinionem, quae eum Christum esse credebat; fortiorem autem Christum esse praenuntiat, qui remissurus erat peccata, quod ipse facere non valebat.
 
 @trecho Hieronymus | (super Et praedicabat dicens).
 Quis etiam fortior est gratia qua abluuntur peccata, quam Joannes significat?? Ille nimirum qui septies et septuagies dimittit peccata. Gratia quidem prior est, sed semel dimittit peccata per baptismum; misericordia vero ad Adam usque ad Christum per septuaginta septem generationes, et usque ad centum quadraginta quatuor millia pervenit.
@@ -220,7 +220,7 @@ Joanne tradito; recte incipit Dominus praedicare: unde sequitur: Praedicans Evan
 Cessante umbra, adest veritas; Joannes in carcere, lex in Judaea, Jesus in Galilaea, Paulus in Gentibus praedicans Evangelium regni, Regno enim terreno succedit paupertas, paupertati Christianorum regnum tribuitur sempiternum. Honor autem terrenus spumae aquae, vel fumo, vel somnio comparatur.
 
 @trecho Beda | (cap. 5 in Matth.)
-Nemo autem putet traditionem Joannis in carcerem statim post jejunium quadraginta dierum Domini factam. quisquis enim Evangelium Joannis legerit, inveniet Dominum ante traditionem Joannis multa docuisse, et multa miracula fecisse: habes enim in Evangelio ipsius cap. 2: «Hoc fecit initium signorum Jesus:» et postea: «Necdum enim erat missus Joannes in carcerem.» Fertur autem quia cum legisset Joannes Matthaei, Marci, et Lucae volumina, probaverit quidem textum historiae, et vera eos dixisse firmaverit, sed unius tantum anni, in quo et passus est, post carcerem Joannis, historiam texuisse. Praetermisso itaque anno cujus acta a tribus exposita fuerant, superioris temporis, ante quam clauderetur Joannes in carcere, gesta narravit. Cum ergo dixisset Marcus, quia venit Jesus in Galilaeam, praedicans Evangelium regni, subjungit dicens: Quoniam impletum est tempus, et appropinquabit regnum Dei.
+Nemo autem putet traditionem Joannis in carcerem statim post jejunium quadraginta dierum Domini factam. quisquis enim Evangelium Joannis legerit, inveniet Dominum ante traditionem Joannis multa docuisse, et multa miracula fecisse: habes enim in Evangelio ipsius cap. 2: «Hoc fecit initium signorum Jesus:» et postea: «Necdum enim erat missus Joannes in carcerem.» Fertur autem quia cum legisset Joannes Matthaei, Marci, et Lucae volumina, probaverit quidem textum historiae, et vera eos dixisse firmaverit, sed unius tantum anni, in quo et passus est, post carcerem Joannis, historiam texuisse. Praetermisso itaque anno cujus acta a tribus exposita fuerant, superioris temporis, ante quam clauderetur Joannes in carcere, gesta narravit. Cum ergo dixisset Marcus, quia venit Jesus in Galilaeam, praedicans Evangelium regni, subjungit dicens: Quonian impletum est tempus, et appropinquabit regnum Dei.
 
 @trecho Chrysostomus
 Siquidem completo tempore, quando scilicet venit plenitudo temporis, misitque Deus Filium suum, conveniens fuit humanum genus ultimam consequi Dei dispensationem: et ideo dicit, quod appropinquabit regnum Dei. Regnum autem Dei idem est secundum substantiam cum regno caelorum, quamvis differt ratione: regnum enim Dei intelligitur quo Deus regnat; hoc vero est in regione viventium, quando facie ad faciem Deum videntes, in bonis promissis existent. Sive amorem quis velit suscipere illam regionem, sive aliquam aliam confirmationem eorum qui imaginem induunt supernorum, quae per caelos intelliguntur. Satis enim apparens est quod regnum Dei neque loco, neque tempore concluditur.
@@ -232,7 +232,7 @@ Vel completum esse dicit Dominus tempus legis; quasi diceret: Usque ad tempus pr
 Sequitur: Poenitemini.
 
 @trecho Hieronymus | (super Poenitemini, et credite Evangelio).
-Poenitentiam enim agit qui vult aeterno bono, scilicet regno Dei, adhaerere. Qui enim designat nucleum, frangit nucem. Amaritudinem radicis, dulcedo pomi compensat; periculum maris, spes lucri delectat; dolorem medicinae, spes salutis mitigat. Praeconia autem Christi illi narrare digne possunt qui ad palmam indulgentiae meruerunt pervenire: et ideo postquam dixit, Poenitemini,, subjunxit, Et credite Evangelio: nam nisi credideritis, non intelligetis. Poenitemini igitur, et credite; idest, renuntiate operibus mortuis: quid enim prodest credere sine bonis operibus? Non tamen bonorum operum meritum adducit ad fidem; sed fides incipit, ut bona opera consequantur.
+Poenitentiam enim agit qui vult aeterno bono, scilicet regno Dei, adhaerere. Qui enim designat nucleum, frangit nucem. Amaritudinem radicis, dulcedo pomi compensat; periculum maris, spes lucri delectat; dolorem medicinae, spes salutis mitigat. Praeconia autem Christi illi narrare digne possunt qui ad palmam indulgentiae meruerunt pervenire: et ideo postquam dixit, Poenitemini, subjunxit, Et credite Evangelio: nam nisi credideritis, non intelligetis. Poenitemini igitur, et credite; idest, renuntiate operibus mortuis: quid enim prodest credere sine bonis operibus? Non tamen bonorum operum meritum adducit ad fidem; sed fides incipit, ut bona opera consequantur.
 
 @secao 7 | Vulgata Mc 1,16-20 | atual Mc 1,16-20 | Parma p. 337–343
 @evangelho
@@ -350,7 +350,7 @@ In Evangelio autem Lucae cap. 4, scriptum est, quod «rogaverunt illum pro ea.»
 Per hoc significatur, quod si aliquis infirmetur, a Deo curabitur, si sanctis ministraverit ob Christi amorem.
 
 @trecho Beda | super Lucam (cap. 4).
-Quod autem sabbatis maxime medicinae, doctrinaeque suae dona frequentat, docet se non sub lege esse, sed supra legem, nec Judaicum eligere sabbatum; dilectamque Domino esse requiem, si saluti studentes animarum ab opere servili, idest a cunctis contineamus illicitis. Sequitur: Et continuo dimisit eam febris: et ministrabat eis. Sanitas quae Domini confertur imperio, simul tota redit, tanto robore comitante, ut eis continuo qui se adjuvant, ministrare sufficiat. Si autem virum a daemonio liberatum, moraliter ab immunda cogitatione purgatum significare dixerimus; convenienter femina a febribus ad imperium Domini curata carne ostendit a concupiscentiae suae fervore, per continentiae praecepta frenatam.
+Quod autem sabbatis maxime medicinae, doctrinaeque suae dona frequentat, docet se non sub lege esse, sed supra legem, nec Judaicum eligere sabbatum; dilectamque Domino esse requiem, si saluti studentes animarum ab opere servili, idest a cunctis contineamus illicitis. Sequitur: Et continuo dimisit eam febris: et ministrabat eis. Sanitas quae Domini confertur imperio, simul tota redit, tanto robore comitante, ut eis continuo qui se adjuvant, ministrare sufficiat. Si autem virum a daemonio liberatum, moraliter animum ab immunda cogitatione purgatum significare dixerimus; convenienter femina a febribus ad imperium Domini curata carne ostendit a concupiscentiae suae fervore, per continentiae praecepta frenatam.
 
 @trecho Hieronymus | (ubi supra).
 Febris enim intemperantiam significat, de qua nos filii synagogae per manum disciplinae, desiderii elevatione sanamur, et hujus qui sanat nos ministramus voluntati.
@@ -366,7 +366,7 @@ Vespere autem facto, cum occidisset sol, afferebant ad eum omnes male habentes, 
 Quia turbae considerabant neminem licere die sabbati curare, hujus gratia solis expectabant occasum, ut curandos ad Jesum adducant; unde dicitur: Vespere autem facto, cum occidisset sol.
 
 @ligacao
-Sequitur: Et curavit multos qui vexabantur variis languoribus.
+Sequitur: Et curavit multos qui vezabantur variis languoribus.
 
 @trecho Chrysostomus
 Per hoc autem quod dicit multos, omnes oportet intelligere, juxta Scripturae consuetudinem.
@@ -400,7 +400,7 @@ Janua autem regni moraliter poenitentia est cum fide, quae operatur salutem lang
 Et diluculo valde surgens abiit in desertum locum, ibique orabat. Et prosecutus est eum Simon, et qui cum illo erant Et cum venissent ad eum, dixerunt ei: Quia omnes quaerunt te. Et ait illis: Eamus in proximos vicos, et civitates, ut et ibi praedicem: ad hoc enim veni. Et erat praedicans in synagogis eorum in omni Galilaea, et daemonia ejiciens.
 
 @trecho Theophylactus | (Marc. 1, super Et mane diluculo).
-Postquam Dominus infirmos curavit, seorsum recedit: unde dicitur: Et diluculo valde surgens, egressus abiit in desertum locum: in quo docuit nos non facere aliquid ad apparentiam, sed, et si boni aliquid operamur, non propalare.
+Postquam Dominns infirmos curavit, seorsum recedit: unde dicitur: Et diluculo vulde surgens, egressus abiit in desertum locum: in quo docuit nos non facere aliquid ad apparentiam, sed, et si boni aliquid operamur, non propalare.
 
 @ligacao
 Sequitur, Ibique orabat.
@@ -433,7 +433,7 @@ Sequitur: Et erat praedicans in synagogis eorum in omni Galilaea.
 In hac autem pradicatione quam dicit eum habuisse in omni Galilaea, intelligitur etiam sermo Domini habitus in monte, cujus commemorationem facit Matthaeus; quem Marcus omnino non commemoravit, nec aliquid simile ei dixit, nisi quasdam sententias non contextim, sed sparsim repetivit, quas Dominus aliis locis dixit.
 
 @trecho Theophylactus | (super Praedicabat in synagogis).
-Doctrinae autem operationem immiscuit: praedicans enim postmodum fugavit daemonia: sequitur enim, Et daemonia ejiciens: nisi enim ostenderet Christus miracula, ejus sermoni non crederetur: sic et tu post doctrinam, operare, ut non sit in te vacuus tuus sermo.
+Doctrinae autem operationem immiscuit: praedicans enim posmodum fugavit daemonia: sequitur enim, Et daemonia ejiciens: nisi enim ostenderet Christus miracula, ejus sermoni non crederetur: sic et tu post doctrinam, operare, ut non sit in te vacuus tuus sermo.
 
 @trecho Beda | (Marc. 1, cap. 8, secundum ord. Bedae).
 Mystice autem si occasu solis mors exprimitur Salvatoris, quare non diluculo redeunte resurrectio ejus indicetur?? Cujus manifesta luce abiit in desertum Gentium, ibique in suis fidelibus orabat, quia corda eorum per gratiam sancti Spiritus ad virtutem orationis excitabat.
@@ -488,7 +488,7 @@ Praecepit quidem munus offerre quod habebant in consuetudine qui mundabantur off
 Si quem vero movet quomodo Dominus Judaicum videtur approbare sacrificium, cum id non recipiat Ecclesia, meminerit quod nondum obtulerat in passione holocaustum suum. Non autem oportebat auferri significantia sacrificia priusquam illud quod significabatur, confirmatum esset contestatione Apostolorum praedicantium, et fide credentium populorum, Theophylactus (parum a fine Com. in 1 cap. Marc.). Leprosus autem, quamvis Dominus prohibuerit, beneficium patefecit: unde sequitur: At ille egressus coepit praedicare, et diffamare sermonem. Oportet enim beneficiatum gratum esse, et gratias reddere, etiam si benefaciens non indigeat.
 
 @trecho Gregorius | 19 Moral. (cap. 18).
-Merito autem quaeritur quidnam sit quod Dominus quae gessit, abscondi jussit, et nec ad horam potuerunt abscondi?? Sed notandum. Miraculum faciens taceri jussit, et tamen taceri non potuit, ut videlicet electi ejus exempla doctrinae illius sequentes in magnis quae faciunt latere quidem in voluntate habeant, sed ut prosint aliis, prodantur inviti. Non ergo voluit quicquam fieri, et minime potuit; sed quid velle ejus membra debeant quidve de eis etiam nolentibus fiat, doctrinae magisterio exemplum dedit.
+Merito autem quaeritur quidnam sit quod Dominus quae gessit, abscondi jussit, et nec ad horam potuerunt abscondi?? Sed notandum. Miraculum faciens tacerit jussit, et tamen taceri non potuit, ut videlicet electi ejus exempla doctrinae illius sequentes in magnis quae faciunt latere quidem in voluntate habeant, sed ut prosint aliis, prodantur inviti. Non ergo voluit quicquam fieri, et minime potuit; sed quid velle ejus membra debeant quidve de eis etiam nolentibus fiat, doctrinae magisterio exemplum dedit.
 
 @trecho Beda
 Unius autem perfecta salvatio multas ad Dominum cogit turbas: unde subditur: Ita ut jam non posset manifeste introire in civitatem, sed foris in desertis locis esset.
@@ -503,7 +503,7 @@ Mystice lepra nostra peccatum primi hominis est, quae a capite coepit quando reg
 Extenta vero manu Salvatoris, hoc est incarnato Dei Verbo, humanamque contingente naturam, ab erroris prisci varietate mundatur.
 
 @trecho Hieronymus | (ubi supra).
-Quae quidem lepra vero Sacerdoti secundum ordinem Melchisedech ostensa, oblatione mundatur, eo dicente nobis Luc. 11; «Date eleemosynam, et omnia munda sunt vobis.» Quod autem non poterat Jesus manifeste in civitatem introire etc, significatur quod non omnibus manifestatus est Jesus, qui latis, atque plataneis serviunt laudibus, et propriis voluntatibus; sed his qui foras cum Petro exeunt, et in desertis locis sunt, quae elegit Dominus ad orandum et reficiendum populum, qui scilicet deserunt delectationes mundi, et omnia quae possident, ut dicant, Portio mea Dominus. Gloria vero Domini manifestatur his qui conveniunt undique, idest per plana, et ardua, quos nihil potest separare a caritate Christi.
+Quae quidem lepra vero Sacerdoti secundum ordinem Melchisedech ostensa, oblatione mundatur, eo dicente nobis Luc. 11; «Date eleemsynam, et omnia munda sunt vobis.» Quod autem non poterat Jesus manifeste in civitatem introire etc, significatur quod non omnibus manifestatus est Jesus, qui latis, atque plataneis serviunt laudibus, et propriis voluntatibus; sed his qui foras cum Petro exeunt, et in desertis locis sunt, quae elegit Dominus ad orandum et reficiendum populum, qui scilicet deserunt delectationes mundi, et omnia quae possident, ut dicant, Portio mea Dominus. Gloria vero Domini manifestatur his qui conveniunt undique, idest per plana, et ardua, quos nihil potest separare a caritate Christi.
 
 @trecho Beda | (Marc. 2, cap. 10).
 Post factum etiam in civitate miraculum secedit Dominus in desertum ut ostendat se magis quietam, et a saeculi curis remotam diligere vitam, atque ob hujus appetitum se sanandis curam adhibere corporibus.

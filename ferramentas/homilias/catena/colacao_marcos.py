@@ -599,7 +599,12 @@ def votar(base, outras, lex, freq, decisoes):
         p1 = outras['parma-archive'][al['parma-archive']]['n'] if 'parma-archive' in al else None
         motivo = None
         vt = [outras[k][al[k]]['n'] for k in ('vives', 'turim') if k in al]
-        if n != L.normalizar(t['bruto']) and n != p1 and n not in lex and not (len(vt) == 2 and set(vt) == {n}):
+        if t.get('regra') == 'erro_comum_de_parma':
+            # os dois OCRs de Parma trazem a mesma forma desconhecida, e Vivès e Turim outra: pode ser erro de leitura
+            # comum aos dois, erro de impressão de Parma (que fica, D4) ou duas palavras que o OCR juntou («sua,et»),
+            # das quais as outras edições só dão uma; vai sempre para a imagem
+            motivo = 'mesma forma nos dois OCRs de Parma'
+        elif n != L.normalizar(t['bruto']) and n != p1 and n not in lex and not (len(vt) == 2 and set(vt) == {n}):
             motivo = 'grafia de outra edição'
         elif n not in lex and n not in LEX_FRACO and n not in POUCO_CONHECIDAS and freq[n] == 0:
             motivo = 'palavra desconhecida'

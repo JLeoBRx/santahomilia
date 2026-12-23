@@ -519,6 +519,10 @@ def frase(ts):
         if t.get('recuo', 0) > 35 and partes:
             partes.append('\n\n')
         if partes and re.fullmatch(r'[\.,;:\?\!\)»]+', x):
+            # o sinal solto de Parma que repete o que a palavra já traz de outra testemunha («sacrificiis,» + «,»)
+            # não se dobra
+            if x in ('.', ',', ';', ':') and partes[-1].endswith(x):
+                continue
             partes[-1] = partes[-1] + x
         else:
             partes.append(x)
