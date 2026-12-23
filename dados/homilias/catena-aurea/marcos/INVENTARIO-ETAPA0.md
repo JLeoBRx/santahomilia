@@ -123,8 +123,11 @@ palavra nas três testemunhas:
   - «appropinquabit» (Parma e Turim) e «appropinquavit» (Vivès, como a
     Vulgata);
   - «designat» (Parma) e «desiderat» (Vivès e Turim);
-  - na seção 5, a homilia de Crisóstomo citada: «hom. 15» (Parma),
-    «hom. XIII» (Vivès), «hom. 18» (Turim).
+  - na seção 5, a homilia de Crisóstomo citada: «hom. 15» (OCR de Parma),
+    «hom. XIII» (Vivès), «hom. 18» (Turim). **Resolvido na imagem** (seção 7
+    deste inventário): Parma imprime «hom. 13». O 3 desse tipo tem o alto reto e o OCR o lê
+    como 5. A homilia 13 de Crisóstomo sobre Mateus é a da tentação (Mt 4),
+    o que também confere.
 
 Os casos que pedem a imagem foram poucos na amostra. A extrapolação, que é só
 uma estimativa, dá algumas centenas para todo o Marcos.
@@ -132,11 +135,17 @@ uma estimativa, dá algumas centenas para todo o Marcos.
 ## 7. Imagens das páginas
 
 O texto do OCR é lido pelo endereço `archive.org/stream/…`. As imagens das
-páginas não: os servidores de imagens do archive.org (`iiif.archive.org` e
-os servidores de dados) não estão liberados na rede desta sessão. Sem elas,
-a Etapa 1 pode montar o texto e a lista de dúvidas, mas não resolver as
-dúvidas que só a página resolve. Pediu-se ao responsável a liberação de
-`iiif.archive.org`.
+páginas, no começo, não: os servidores de imagens do archive.org não estavam
+liberados na rede desta sessão. Em 23/12/2026 o responsável liberou
+`iiif.archive.org`, e as imagens passaram a ser lidas por ele. Assim:
+
+- **Parma, tomo 11:** a imagem de número *n* no archive.org é a página
+  impressa *n* − 16. Isso foi conferido nas imagens 300, 356, 357, 362 e 368
+  (páginas 284, 340, 341, 346 e 352). Mc 1,9-13 está na página 341.
+- **Prova:** a dúvida «hom. 15 / XIII / 18» da amostra (seção 6 deste
+  inventário) foi resolvida na página 341 de Parma, que imprime «hom. 13».
+- **Lição para a Etapa 1:** onde o OCR de Parma traz um 5 numa indicação de
+  obra, pode ser um 3.
 
 ## 8. Plano proposto para a Etapa 1 (texto latino de trabalho)
 
@@ -151,7 +160,8 @@ dúvidas que só a página resolve. Pediu-se ao responsável a liberação de
    - diferença real entre edições, ou nenhuma maioria entre palavras
      latinas: vai para a lista de dúvidas.
 3. **Dúvidas na imagem.** A lista de cada capítulo é conferida na imagem de
-   Parma; quando Parma tem a leitura, segue-se Parma (D4). As decisões ficam
+   Parma, pelo `iiif.archive.org`; quando Parma tem a leitura, segue-se
+   Parma (D4). As decisões ficam
    registradas, como na Etapa 1 de Vianney.
 4. **O que fica fora do texto.** As notas de rodapé dos editores (variantes
    e aparato) não entram no texto de trabalho. As indicações de obra entre

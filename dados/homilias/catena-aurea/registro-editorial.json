@@ -54,7 +54,8 @@
     {
      "id": "0-02",
      "titulo": "Localizar Marcos nas três testemunhas e testar o acesso às imagens",
-     "resultado": "Marcos localizado no OCR de Parma (tomo 11), Vivès (tomo 16) e Turim (1902, vol. 1). O texto do OCR é acessível; as imagens das páginas não, porque os servidores de imagens do archive.org não estão liberados na rede desta sessão (ver o inventário, seção 7)."
+     "resultado": "Marcos localizado no OCR de Parma (tomo 11), Vivès (tomo 16) e Turim (1902, vol. 1). O texto do OCR é acessível; as imagens das páginas não, porque os servidores de imagens do archive.org não estão liberados na rede desta sessão (ver o inventário, seção 7).",
+     "depois": "Em 23/12/2026 o responsável liberou iiif.archive.org na rede desta sessão. As imagens de Parma passaram a ser lidas: a imagem n é a página impressa n − 16 (conferido em cinco imagens), e a dúvida «hom. 15 / XIII / 18» da amostra foi resolvida na página 341 («hom. 13»)."
     },
     {
      "id": "0-03",
