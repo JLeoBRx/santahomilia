@@ -44,7 +44,9 @@ ABREV = re.compile(r'^(cons|Evang|lib|cap|hom|homil|Matth|Marc|Mare|Mar|Luc|Joan
                    r'med|sup|serm|epist|tract|quaest|ord|al|vel|init|circ|ant|post|Psal|Isa|Gen|Exod|Rom|Cor|'
                    r'Gal|Ephes|Hebr|Jac|Petr|Apoc|Ps|Prov|Eccl|Sap|Eccli|Jer|Ezech|Dan|Os|Mich|Zach|Mal|Tim|Tit|'
                    r'Thess|Phil|Col|Reg|Paral|Esd|Num|Deut|Jos|Jud|Ruth|Tob|Judith|Esth|Job|Cant|Bar|Joel|Amos|'
-                   r'Abd|Jon|Nah|Hab|Soph|Agg|Mach|Act|Joann|Moral|Dial|ep|n|c|v|tom|Opp|Bibl|Biblioth|PP|S)\.$')
+                   r'Abd|Jon|Nah|Hab|Soph|Agg|Mach|Act|Joann|Moral|Dial|ep|n|c|v|tom|Opp|Bibl|Biblioth|PP|S|'
+                   r'civit|civ|Trin|vet|veter|testam|Quaest|nov|exempl|exemp|Hist|hist|Eccle|ordin|cir|Mor|imperf|'
+                   r'prin|ibid|ult|par|Com)\.$')
 
 
 def numero(t):
@@ -62,6 +64,43 @@ def numero(t):
 
 LEX = set()          # o léxico da colação; quem chama o preenche
 PROVAVEIS = []       # nomes de autor deduzidos só pelo lugar, para a conferência
+SUSPEITAS = []       # palavras das indicações de obra com sinal de erro de leitura, para a conferência
+# as abreviaturas das indicações, que nunca levam vírgula logo depois («Comment, in Marc.» é «Comment. in Marc.»)
+ABREV_SEM_VIRGULA = {'comment', 'comm', 'commen', 'com', 'vet', 'veter', 'marc', 'mar', 'matth', 'luc', 'joan',
+                     'cap', 'lib', 'hom', 'homil', 'quaest', 'evang', 'ord', 'ordin', 'princ', 'prin', 'med', 'circ',
+                     'cir', 'testam', 'trin', 'civ', 'civit', 'tract', 'serm', 'epist', 'mor', 'par', 'ibid', 'ult',
+                     'cons', 'imperf', 'prope', 'init'}
+
+
+def suspeitas_da_indicacao(ind_ts, texto_ind):
+    """as palavras da indicação que pedem a imagem: sinal estranho, palavra de nenhum léxico, «Mare» por «Marc.»,
+    abreviatura com vírgula, dois-pontos, parênteses desiguais"""
+    achadas = []
+    for t in ind_ts:
+        if t.get('regra') == 'decisao' or not t.get('chave'):
+            continue
+        txt, n = t['txt'], L.normalizar(t['nucleo'])
+        motivo = None
+        if re.search(r"[^A-Za-zÀ-ÿ0-9 .,;:()'«»\-]", txt):
+            motivo = 'sinal estranho'
+        elif n == 'mare':
+            motivo = '«Mare» por «Marc.»'
+        elif re.fullmatch(r'[A-Za-z]+,', txt) and n in ABREV_SEM_VIRGULA - {'par', 'prope'}:
+            motivo = 'abreviatura com vírgula'
+        elif ':' in txt:
+            motivo = 'dois-pontos'
+        elif n and not n.isdigit() and n not in LEX and n not in ABREV_SEM_VIRGULA and len(n) > 1 and \
+                not ABREV.match(txt) and t.get('regra') not in ('unanime', 'maioria'):
+            motivo = 'palavra de nenhum léxico'
+        if motivo:
+            achadas.append((t, motivo))
+    if texto_ind.count('(') != texto_ind.count(')') and ind_ts and not any(t.get('regra') == 'decisao' for t in ind_ts):
+        alvo = next((t for t in ind_ts if t.get('chave') and t.get('regra') != 'decisao'), None)
+        if alvo is not None and all(a[0] is not alvo for a in achadas):
+            achadas.append((alvo, 'parênteses desiguais'))
+    for t, motivo in achadas:
+        SUSPEITAS.append({'chave': t['chave'], 'img': t['img'], 'caixa': t['caixa'], 'proposta': t['txt'],
+                          'indicacao': texto_ind, 'motivo': 'indicação: ' + motivo})
 
 
 def eh_autor(t, frouxo=False, seguinte=None):
@@ -398,6 +437,7 @@ def trechos(ts, comeca_com_autor=True):
         abre = t.get('recuo', 0) > 35
         if a and (i == 0 or FIM_DE_FRASE.search(ant) or abre) and (t['nucleo'][:1].isupper()):
             ind, j = indicacao(ts, i)
+            suspeitas_da_indicacao(ts[i + 1:j], ind)
             nome = a if not (i + 1 < len(ts) and ts[i + 1]['nucleo'] in SEGUNDO_NOME) else a + ' ' + ts[i + 1]['nucleo']
             atual = ['trecho', nome, limpar_indicacao(ind), []]
             out.append(atual)
@@ -470,6 +510,25 @@ def ler_secoes():
         return {c['capitulo']: c for c in json.load(f)['capitulos']}
 
 
+def parenteses_do_texto(ws):
+    """o parêntese do texto que fica sem par (um «(idem» por «fidem», um «)» perdido): vai para a conferência"""
+    abertos = []
+    for t in ws:
+        for ch in t['txt']:
+            if ch == '(':
+                abertos.append(t)
+            elif ch == ')':
+                if abertos:
+                    abertos.pop()
+                elif t.get('chave') and t.get('regra') != 'decisao':
+                    SUSPEITAS.append({'chave': t['chave'], 'img': t['img'], 'caixa': t['caixa'], 'proposta': t['txt'],
+                                      'indicacao': None, 'motivo': 'parêntese sem par no texto'})
+    for t in abertos:
+        if t.get('chave') and t.get('regra') != 'decisao':
+            SUSPEITAS.append({'chave': t['chave'], 'img': t['img'], 'caixa': t['caixa'], 'proposta': t['txt'],
+                              'indicacao': None, 'motivo': 'parêntese sem par no texto'})
+
+
 def escrever_capitulo(c, ts, partes, tab):
     linhas = [f'@capitulo {c} | Parma {paginas(ts)}', '']
     for k, sec in enumerate(tab['secoes']):
@@ -478,7 +537,9 @@ def escrever_capitulo(c, ts, partes, tab):
         linhas.append(f"@secao {k + 1} | Vulgata {sec['vulgata']} | atual {sec['referencia_atual']} | "
                       f"Parma {paginas(ev + com)}")
         linhas += ['@evangelho', frase(ev), '']
+        parenteses_do_texto(ev)
         for tipo, autor, ind, ws in trechos(list(com)):
+            parenteses_do_texto(ws)
             if tipo == 'trecho':
                 linhas.append(f'@trecho {autor}' + (f' | {ind}' if ind else ''))
             else:
@@ -546,7 +607,9 @@ def capitulo_zero(ts):
     linhas = [f'@capitulo 0 | Parma {paginas(carta + resto)}', '',
               f'@parte Epistola dedicatoria | Parma {paginas(carta)}', frase(carta), '',
               f'@parte Praefatio | Parma {paginas(resto)}', '@epigrafe', frase([dict(t, recuo=0) for t in epigrafe]), '']
+    parenteses_do_texto(carta)
     for tipo, autor, ind, ws in trechos(list(prefacio)):
+        parenteses_do_texto(ws)
         linhas.append(f'@trecho {autor}' + (f' | {ind}' if ind else '') if tipo == 'trecho' else '@ligacao')
         linhas += [frase(ws), '']
     return '\n'.join(linhas).rstrip('\n') + '\n', {'carta': len(carta), 'epigrafe': len(epigrafe),
@@ -561,7 +624,7 @@ def gerar_textos(texto, outras):
     caps = titulos_de_capitulo(texto)
     if len(caps) != 16:
         raise SystemExit(f'achados {len(caps)} títulos de capítulo, e não 16')
-    del PROVAVEIS[:], avisos_indicacao[:]
+    del PROVAVEIS[:], avisos_indicacao[:], SUSPEITAS[:]
     out, cap_de = {}, {}
     zero, info = capitulo_zero(texto[:caps[0][0]])
     out[0] = (zero, [f'epístola: {info["carta"]} palavras; epígrafe: {info["epigrafe"]}; prefácio: {info["prefacio"]}'], [])

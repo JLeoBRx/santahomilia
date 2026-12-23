@@ -46,7 +46,21 @@ LIXO = {'el', 'esl', 'ul', 'ct', 'cnim', 'aulem', 'uon', 'nou', 'iu', 'ia', 'hoe
         'lus', 'ol', 'ium', 'ins', 'propler', 'ilii', 'niam', 'sicul', 'lot', 'sicnt', 'lesus', 'ir', 'sul', 'maith',
         'll', 'iia', 'iilud', 'cr', 'omuia', 'fucrunt', 'lem', 'esi', 'uilium', 'lam', 'iilius', 'iil', 'xxuil', 'sil',
         'ula', 'lestis', 'uili', 'fict', 'inteiligendum', 'niui', 'ail', 'iile', 'nm', 'flunt'}
+# lidas iguais pelos dois OCRs de Parma, vistas na conferência dos capítulos 0 e 1 («Ef» por «Et», «enm» por «eum»,
+# «tune» por «tunc», «Haee» por «Haec»)
+LIXO |= {'ef', 'enm', 'tune', 'haee'}
 LIXO_N = {L.normalizar(w) for w in LIXO} - {'eum', 'mare'}
+# as trocas de letra mais comuns dos OCRs nesta letra (c/e, n/u, f/t, l/t, h/b, m/n...)
+TROCAS = {('c', 'e'), ('n', 'u'), ('f', 't'), ('l', 't'), ('i', 'l'), ('h', 'b'), ('a', 'e'), ('o', 'e'), ('n', 'r'),
+          ('m', 'n'), ('c', 'o'), ('f', 's'), ('i', 't')}
+
+
+def a_uma_troca(a, b):
+    """a e b têm o mesmo tamanho e diferem só em uma ou duas letras, por trocas comuns dos OCRs"""
+    if len(a) != len(b) or a.replace('ae', 'e') == b.replace('ae', 'e'):
+        return False
+    d = [(x, y) for x, y in zip(a, b) if x != y]
+    return 1 <= len(d) <= 2 and all((x, y) in TROCAS or (y, x) in TROCAS for x, y in d)
 ARCHIVE_VOLUMES = {'parma-archive': 'sanctithomaeaqui11thom', 'vives': 'doctorisangelici16thom',
                    'turim': 'catenaaureainqua0000stho'}
 
@@ -458,6 +472,11 @@ def votar(base, outras, lex, freq, decisoes):
                 any(v.endswith(',') for v in t.get('outras_leituras', ())):
             t['txt'] = t['txt'][:-1] + ','
             est['virgula'] += 1
+        elif t['regra'] != 'decisao' and re.fullmatch(r'[A-Za-z]+,', t['txt']) and \
+                L.normalizar(t['nucleo']) in ABREV_COM_PONTO and \
+                any(L.nucleo(v) and v.rstrip(')').endswith('.') for v in t.get('outras_leituras', ())):
+            t['txt'] = t['txt'][:-1] + '.'  # «Marc, 1» é «Marc. 1»: a abreviatura leva ponto
+            est['ponto_da_abreviatura'] += 1
         elif t['regra'] not in ('decisao', 'pontuacao') and t['txt'].endswith('.') and \
                 not t['txt'].endswith('..') and texto[k + 1]['nucleo'][:1].islower() and \
                 L.normalizar(t['nucleo']) in lex and not ABREVIATURA.match(t['txt']) and \
@@ -465,6 +484,13 @@ def votar(base, outras, lex, freq, decisoes):
                                                                    for v in t['outras_leituras']):
             t['txt'] = t['txt'][:-1]  # ponto que só o OCR novo vê, antes de minúscula: mancha
             est['ponto_tirado'] += 1
+    # a maiúscula no meio de uma palavra minúscula («diXit», «sanCti») é erro de leitura, quando a palavra em
+    # minúsculas é conhecida; as outras («viaEt») vão para a conferência
+    for t in texto:
+        if t['regra'] != 'decisao' and re.match(r'^\W*[a-zà-ÿ]', t['txt']) and re.search(r'[a-zà-ÿ][A-Z]', t['nucleo']) \
+                and L.normalizar(t['nucleo'].lower()) in lex:
+            t['txt'], t['nucleo'] = t['txt'].lower(), t['nucleo'].lower()
+            est['caixa_no_meio'] += 1
     texto, tirados = tirar_sobras(texto, lex)
     TIRADAS[:] = tirados
     est['tirada'] = len(tirados)
@@ -485,8 +511,15 @@ def votar(base, outras, lex, freq, decisoes):
             motivo = 'grafia de outra edição'
         elif n not in lex and n not in LEX_FRACO and n not in POUCO_CONHECIDAS and freq[n] == 0:
             motivo = 'palavra desconhecida'
-        elif n in LIXO_N:
-            motivo = 'forma de erro de OCR'
+        elif t.get('regra') in ('unanime', 'maioria', 'parma_no_empate') and n not in lex and \
+                any(v in lex and a_uma_troca(n, v) for v in vt):
+            motivo = 'erro dos dois OCRs de Parma?'
+        elif re.match(r'^\W*J[bcdfghklmnpqrstvwxz]', t['txt']):
+            motivo = 'J antes de consoante'
+        elif re.match(r'^\W*[a-zà-ÿ]', t['txt']) and re.search(r'[a-zà-ÿ][A-Z]', t['nucleo']):
+            motivo = 'maiúscula no meio da palavra'
+        elif n in LIXO_N and not (t['txt'] == 'nov.' and pos > 0 and re.match(r'(?i)quaest', texto[pos - 1]['txt'])):
+            motivo = 'forma de erro de OCR'  # «de Quaest. nov. et vet. testam.» é a obra de Agostinho
         if not motivo and re.search(r'[£¢§¥©®°±µ¶·¿×ßðøþ^]', t['bruto']) and n == L.normalizar(t['bruto']):
             motivo = 'sinal estranho no OCR'
         if not motivo and t['txt'].startswith('«') and not any('«' in v or '"' in v or '„' in v
@@ -517,7 +550,13 @@ def votar(base, outras, lex, freq, decisoes):
     return texto, duvidas, variantes, est
 
 
-ABREVIATURA = re.compile(r'^\W*(cap|lib|hom|homil|tract|serm|epist|Matth|Marc|Luc|Joan|Isa|Psal|Psalm|Gen|Exod|ult|circ|med|princ|prin|vers|ibid|art|quaest|qu|cons|Evang|Comm|Com|edit|tom|Ps|Rom|Cor|Corinth|Hebr|Ephes|Gal|Philip|Coloss|Thess|Tim|Tit|Apoc|Act|Reg|Paral|Prov|Eccle|Eccli|Cant|Sap|Jer|Ezech|Dan|Os|Joel|Mich|Zach|Malach|Mal|Hab|Num|Deut|Lev|Jud|Job|Bar|Tob|Mac|praef|Praefat|Prol|Glos)\.', re.I)
+ABREVIATURA = re.compile(r'^\W*(cap|lib|hom|homil|tract|serm|epist|Matth|Marc|Luc|Joan|Isa|Psal|Psalm|Gen|Exod|ult|circ|med|princ|prin|vers|ibid|art|quaest|qu|cons|Evang|Comm|Com|edit|tom|Ps|Rom|Cor|Corinth|Hebr|Ephes|Gal|Philip|Coloss|Thess|Tim|Tit|Apoc|Act|Reg|Paral|Prov|Eccle|Eccli|Cant|Sap|Jer|Ezech|Dan|Os|Joel|Mich|Zach|Malach|Mal|Hab|Num|Deut|Lev|Jud|Job|Bar|Tob|Mac|praef|Praefat|Prol|Glos|Comment|Commen|vet|veter|testam|ord|ordin|med|circ|cir|civ|civit|Trin|Mor|imperf|Hist|Quaest|nov|exempl|exemp|init|Eccl|Bedae)\.', re.I)
+# as abreviaturas das indicações de obra, que levam ponto e nunca vírgula (fora as que também são palavras: «par»,
+# «prope»)
+ABREV_COM_PONTO = {'comment', 'comm', 'commen', 'com', 'vet', 'veter', 'marc', 'mar', 'matth', 'luc', 'joan', 'cap',
+                   'lib', 'hom', 'homil', 'quaest', 'evang', 'ord', 'ordin', 'princ', 'prin', 'med', 'circ', 'cir',
+                   'testam', 'trin', 'civ', 'civit', 'tract', 'serm', 'epist', 'mor', 'ibid', 'ult', 'cons',
+                   'imperf', 'init'}
 TIRADAS = []  # as palavras que tirar_sobras tirou na última votação
 POUCO_CONHECIDAS = {'eum', 'mare'}  # tiradas do léxico (LIXO) por serem leituras erradas de «cum» e «Marc.», mas palavras
 RODAPE_SOBRA = re.compile(r'^(\(?\d{1,2}\)|A[lL]\.|\d{1,2})$')
@@ -785,6 +824,16 @@ def gerar(capitulos=None):
 
     def onde(chave, img):
         return {'capitulo': cap_de.get(chave), 'pagina': img - E.DESLOCAMENTO}
+    ja = {d['chave'] for d in duvidas}
+    por_chave = {t.get('chave'): t for t in texto}
+    for x in E.SUSPEITAS:
+        if x['chave'] in ja:
+            continue
+        ja.add(x['chave'])
+        t = por_chave.get(x['chave'], {})
+        leituras = {'parma-tesseract': t.get('bruto', x['proposta'])}
+        leituras.update({k: outras[k][j]['txt'] for k, j in t.get('alinh', {}).items()})
+        duvidas.append(dict(x, leituras=leituras, pos=0))
     pend = [dict(d, **onde(d['chave'], d['img'])) for d in duvidas if d['img'] <= E.FIM_DE_MARCOS]
     for d in pend:
         d.pop('pos', None)
@@ -832,28 +881,42 @@ def recortes(capitulo, saida=None, por_folha=36):
     for x in col['nomes_pela_posicao']:
         if x['capitulo'] == capitulo and x['chave'] not in ja:
             itens.append((x['chave'], 'nome pela posição', x['autor'], {'parma-tesseract': x['lido']}, None))
-    folhas, tiras = [], []
+    folhas, tiras, tiras_num = [], [], []
     for k, (chave, motivo, prop, leit, caixa) in enumerate(itens, 1):
         n, x, y = map(int, chave[1:].split(':'))
         im = imagem(n)
         w, h = (caixa[2], caixa[3]) if caixa else (200, 45)
-        x0, x1 = max(0, x - 330), min(im.width, x + w + 330)
+        # os números vão para folhas próprias, em tamanho natural: o 3 e o 5 de Parma só se distinguem de perto
+        # (o 3 tem o alto reto e nenhuma haste; o 5 tem a haste vertical à esquerda)
+        e_num = all(re.fullmatch(r'\W*(\d+|[ivxlc]+)\W*', v.strip()) for v in leit.values())
+        lado, esc = (130, 1.0) if e_num else (330, 0.5)
+        x0, x1 = max(0, x - lado), min(im.width, x + w + lado)
         y0, y1 = max(0, y - 22), min(im.height, y + h + 22)
         r = im.crop((x0, y0, x1, y1)).convert('RGB')
-        ImageDraw.Draw(r).rectangle((x - x0 - 4, y - y0 - 4, x - x0 + w + 4, y - y0 + h + 4), outline=(220, 0, 0), width=3)
-        r = r.resize((int(r.width * 0.5), int(r.height * 0.5)))
+        ImageDraw.Draw(r).rectangle((x - x0 - 4, y - y0 - 4, x - x0 + w + 4, y - y0 + h + 4), outline=(220, 0, 0),
+                                    width=2 if e_num else 3)
+        r = r.resize((int(r.width * esc), int(r.height * esc)))
         from PIL import Image
         t = Image.new('RGB', (r.width + 46, r.height + 4), 'white')
         t.paste(r, (46, 2))
         ImageDraw.Draw(t).text((2, r.height // 2 - 6), str(k), fill=(0, 0, 200))
-        tiras.append(t)
+        (tiras_num if e_num else tiras).append(t)
         print(f'{k}\t{chave}\tp.{n - 16}\t{motivo}\t{prop}\t' + ' | '.join(f'{a[:2]}={b}' for a, b in leit.items()))
-    # duas colunas por folha
+    folhas += montar(tiras_num, por_folha, 3, os.path.join(saida, f'mc{capitulo:02}-num'))
+    folhas += montar(tiras, por_folha, 2, os.path.join(saida, f'mc{capitulo:02}'))
+    for a in folhas:
+        print(a)
+    return folhas
+
+
+def montar(tiras, por_folha, ncol, prefixo):
+    """as tiras em folhas de ncol colunas; devolve os arquivos"""
+    from PIL import Image
+    folhas = []
     for i in range(0, len(tiras), por_folha):
         lote = tiras[i:i + por_folha]
-        meio = (len(lote) + 1) // 2
-        cols = [lote[:meio], lote[meio:]]
-        from PIL import Image
+        meio = -(-len(lote) // ncol)
+        cols = [lote[j:j + meio] for j in range(0, len(lote), meio)]
         W = sum(max([t.width for t in c] or [0]) for c in cols) + 12
         H = max(sum(t.height + 4 for t in c) for c in cols)
         folha = Image.new('RGB', (W, H), (235, 235, 235))
@@ -864,11 +927,9 @@ def recortes(capitulo, saida=None, por_folha=36):
                 folha.paste(t, (x, y))
                 y += t.height + 4
             x += max([t.width for t in c] or [0]) + 12
-        arq = os.path.join(saida, f'mc{capitulo:02}-{i // por_folha + 1:02}.png')
+        arq = f'{prefixo}-{i // por_folha + 1:02}.png'
         folha.save(arq)
         folhas.append(arq)
-    for a in folhas:
-        print(a)
     return folhas
 
 

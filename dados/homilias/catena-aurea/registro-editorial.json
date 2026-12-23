@@ -92,7 +92,7 @@
      "id": "1-03",
      "titulo": "Texto latino capítulo por capítulo (prefácio e capítulos 1 a 16), com as dúvidas conferidas na imagem",
      "estado": "em andamento",
-     "andamento": "Capítulo 0 (epístola dedicatória e prefácio): 39 decisões na imagem; durante a conferência a ferramenta passou a acertar sozinha a pontuação que só o OCR novo vê, as aspas do começo das linhas de citação, as indicações de obra com algarismos e o «Petrus vero» do texto tomado por nome de autor."
+     "andamento": "Capítulos 0 e 1 prontos: 149 decisões na imagem (39 no capítulo 0, 110 no 1). No capítulo 1 a ferramenta passou a: pôr os números em folhas próprias, em tamanho natural (o 3 de Parma tem o alto reto e nenhuma haste, o 5 tem haste à esquerda, e os dois OCRs leem o 3 como 5); conferir as indicações de obra (sinal estranho, abreviatura com vírgula, dois-pontos, «Mare» por «Marc.», parênteses desiguais) e os parênteses sem par no texto («per (idem» por «fidem»); marcar o J antes de consoante e as formas que os dois OCRs de Parma leem iguais e erradas; corrigir a maiúscula no meio de palavra conhecida («diXit»). Os erros de impressão de Parma ficam como Parma os traz, com a nota «erro de impressão de Parma» na decisão, para a lista que irá ao responsável no fim da Etapa 1."
     },
     {
      "id": "1-04",
