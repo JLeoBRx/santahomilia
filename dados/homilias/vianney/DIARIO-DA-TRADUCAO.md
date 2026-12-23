@@ -5516,3 +5516,62 @@ correção (§20–§24); acaba cortado, como a edição o deixa.
   «!» (R-v84-10).
 - **Avisos.** Oito de frases (§3, §8, §10, §11, §18, §19, §20, §21), com
   exame escrito. Nenhuma frase omitida.
+
+## v85 — Sermão sobre as indulgências
+
+Tarefa 2-17, 23/12/2026. Conferência: `revisao-traducao/v85.json`. Do lote
+de sete (v79 a v85) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo revisor e
+revisão em `oficina/revisaoopus.md`. Cerca de 3.500 palavras no francês
+(parágrafos e notas), em 15 parágrafos e 20 notas, todas de 1893. Do que é a
+indulgência e de como nasceu (§1–§2), o sermão trata do tesouro das
+indulgências (§3), de quem as concede, do que é preciso fazer e de quem as
+pode ganhar (§4–§6), das indulgências plenárias (§7–§10) e das parciais
+(§11–§14), e chega à diferença entre a indulgência e a absolvição (§15),
+onde a edição o deixa incompleto. É o último sermão da obra, como diz a nota
+1.
+
+- **Inédito.** Sermão inédito da edição de 1893, que não está na de 1883: o
+  francês de partida foi conferido só com a transcrição (decisão V1). O
+  cabeçalho da tradução diz isso em `@original` e traz a mesma `@ressalva`
+  de v14 e v17: se aparecer uma digitalização da edição de 1893, conferir o
+  francês e, se ele mudar, refazer a conferência da tradução. Sem parênteses
+  de 1883, porque o sermão não está nessa edição.
+- **Cabeçalho e epígrafe.** Duas linhas, como a edição: «SERMÃO» e «SOBRE AS
+  INDULGÊNCIAS[^1]», com a chamada da nota 1 onde a edição a põe (G-01). Não
+  há epígrafe.
+- **Tratamento.** Todo o sermão é do pregador ao auditório, em «vós» e na 1ª
+  pessoa do plural; não há «mon ami» nem relato com falas. A oração ao anjo
+  da guarda fica em «vós».
+- **O que ficou como a edição dá.** O fragmento do §8; a dupla negação do
+  §5, que diz o que a edição quer dizer (G-09); o anacoluto do §3; as aspas
+  que se abrem e não se fecham no §13; as indicações em algarismos; as
+  orações em latim («Salve Regina», «Veni Creator», «Pange lingua»,
+  «Confiteor»); o título «Traité des Indulgences» na nota 4 (G-29).
+- **Erros da edição lidos pelo sentido.** «II» lido «Il» (§5, §13); «il y
+  aussi» lido «il y a aussi» (§9); «un acte contrition», com o «de»
+  acrescentado (§12); os hífens de fim de linha («liberti-nage»,
+  «Sacre-ment»).
+- **Vocabulário.** Os ordinais da lista do §7, «1°» a «12°», → «1º» a «12º»,
+  a forma das instruções e dos sermões fechados, onde o rascunho dera «1.º»
+  (R-v85-02 a -13, G-13); «il y a quelquefois que» → «há vezes em que» (§4;
+  R-v85-01); «tous les huit jours» → «de oito em oito dias», como no v35
+  (§9; R-v85-14); «M. Collomb» → «o padre Collomb» (G-30); «Saint-Père» →
+  «Santo Padre»; «Chemin de la Croix» → «Via-Sacra»; «Pater» e «Ave» →
+  «Pai-Nosso» e «Ave-Maria»; «Saint-Sacrement» → «Santíssimo Sacramento»;
+  «quarantaines» → «quarentenas»; «chapelet» → «terço».
+- **Notas.** As vinte traduzidas; as que explicam palavras ou indicações do
+  texto (como as notas 3, 5, 9, 10, 11 e 18) deixam o texto como está (ponto
+  5 do ciclo 6); as que citam o padre Collomb (notas 4, 6, 7, 14, 17 e 19),
+  com a assinatura «Padre Collomb.» e o título da obra em francês (G-29,
+  G-30); na nota 2, «Há esta diferença entre os pecadores e as almas do
+  purgatório que os primeiros…», sem os dois-pontos que a edição não tem,
+  como na nota 20 (R-v85-15). As referências não foram conferidas contra um
+  texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; quinze correções do revisor, todas na conferência (15 mudanças,
+  29 dúvidas): as acima. Fecha o lote e, com ele, os 22 sermões do tomo 4
+  (v64 a v85).
+- **Avisos.** Um de razão de palavras (§15) e um de palavra francesa (nota
+  4), pelo título da obra, com exame escrito. Nenhuma frase omitida.
