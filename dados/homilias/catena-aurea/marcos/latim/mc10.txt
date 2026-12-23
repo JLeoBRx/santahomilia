@@ -1,6 +1,6 @@
 @capitulo 10 | Parma p. 395–402
 
-@secao 1 | Vulgata Mc 10,1-12 | atual Mc 10,1-12 | Parma p. 395–397
+@secao 1 | Vulgata Mc 10,1-12 | atual Mc 10,1-12 | Parma p. 395 (Evangelho), p. 395–397 (comentário)
 @evangelho
 Et inde exurgens, venit in fines Judaeae ultra Jordanem; et conveniunt iterum turbae ad eum; et sicut consueverat, iterum docebat illos. Et accedentes Pharisaei interrogabant eum, si licet viro uxorem dimittere, tentantes eum. At ille respondens dixit eis: Quid vobis praecepit Moyses? Qui dixerunt: Moyses permisit libellum repudii scribere, et dimittere. Quibus respondens Jesus ait: Ad duritiam cordis vestri scripsit vobis praeceptum istud. Ab initio autem creaturae, masculum et feminam fecit eos Deus. Propter hoc relinquet homo patrem suum et matrem, et adhaerebit ad uxorem suam, et erunt duo in carne una. Itaque jam non sunt duo, sed una caro. Quod ergo Deus conjunxit, homo non separet. Et in domo iterum discipuli ejus de eodem interrogaverunt eum. Et ait illis: Quicumque dimiserit uxorem suam et aliam duxerit, adulterium committit super eam; et si uxor dimiserit virum suum et alii nupserit, moechatur.
 
@@ -79,7 +79,7 @@ In Matthaeo vero cap. 19, scriptum est plenius: «Quicumque dimiserit uxorem sua
 @trecho Chrysostomus
 Quod autem Matthaeus dicit, Pharisaeis haec verba dixisse, Marcus vero discipulis, non est contrarium: contingit enim haec et his et illis dicta esse.
 
-@secao 2 | Vulgata Mc 10,13-16 | atual Mc 10,13-16 | Parma p. 395–397
+@secao 2 | Vulgata Mc 10,13-16 | atual Mc 10,13-16 | Parma p. 395 (Evangelho), p. 397 (comentário)
 @evangelho
 Et offerebant illi parvulos, ut tangeret illos. Discipuli autem comminabantur offerentibus. Quos cum videret Jesus, indigne tulit, et ait illis; Sinite parvulos venire ad me, et ne prohibueritis eos: talium enim est regnum Dei. Amen dico vobis: quisquis non receperit regnum Dei velut parvulus, non intrabit in illud. Et complexans eos, et imponens manus super illos, benedicebat eos.
 
@@ -110,7 +110,7 @@ Bene autem amplexatur eos ad benedictionem tamquam in proprium sinum elevans, pr
 @trecho Beda | (ibid. super Et complexans eos).
 Complexus etiam benedixit parvulos, ut humiles spiritu sua benedictione, et gratia, et dilectione dignos esse significet.
 
-@secao 3 | Vulgata Mc 10,17-27 | atual Mc 10,17-27 | Parma p. 395–399
+@secao 3 | Vulgata Mc 10,17-27 | atual Mc 10,17-27 | Parma p. 395 (Evangelho), p. 397–399 (comentário)
 @evangelho
 Et cum egressus esset in viam, procurrens quidam genuflexo ante eum, rogabat eum, dicens: Magister bone, quid faciam ut vitam aeternam percipiam? Jesus autem dixit ei: Quid me dicis bonum? Nemo bonus nisi unus Deus. Praecepta nostri? Ne adulteres, ne occidas, ne fureris, ne falsum testimonium dixeris, ne fraudem feceris: honora patrem tuum et matrem. At ille respondens ait illi: Magister, haec omnia observavi a juventute mea Jesus autem intuitus eum, dilexit eum, et dixit ei: Unum tibi deest. Vade, quaecumque habes vende, et da pauperibus, et habebis thesaurum in caelo; et veni sequere me. Qui contristatus in verbo, abiit moerens: erat enim habens multas possessiones. Et circumspiciens Jesus, ait discipulis suis: Quam difficile qui pecunias habent in regnum Dei introibunt! Discipuli autem obstupescebant in verbis ejus. At Jesus rursus respondens, ait illis: Filioli, quam difficile est confidentes in pecuniis in regnum Dei introire! Facilius est camelum per foramen acus transire, quam divitem intrare in regnum Dei. Qui magis admirabantur dicentes ad semetipsos. Et quis potest salvus fieri? Et intuens illos Jesus ait: Apud homines impossibile est, sed non apud Deum; omnia enim possibilia sunt apud Deum.
 
@@ -182,7 +182,7 @@ Ideo autem hoc opus Dei esse dixit, ut ostenderet quod multa opus est illi grati
 @trecho Theophylactus | (super illud, Apud homines impossibile est).
 Vel intelligendum est quod dicit, Apud homines impossibile est, sed non apud Deum, quia cum Deum audimus, hoc fit possibile; cum vero humana sapimus, impossibile. Sequitur: Omnia enim possibilia svnt apud Deum. Cum omnia dicit, entia subintelligas: peccatum non est ens: est enim res absque essentia et hypostasi peccatum. Vel aliter. Peccatum non virtutis, sed infirmitatis est; et ideo peccatum sicut et infirmitas impossibile est apud Deum. Sed numquid Deus facere potest ut id quod factum est, non sit factum? Ad quod dicitur, quod Deus est summa veritas; facere autem quod factum est, ut non sit factum, falsum est. Qualiter ergo veritas faciet falsum? Prius igitur destruet propriam naturam, ut quidam dicunt. Numquid potest Deus non esse Deus? Hoc enim ridiculum
 
-@secao 4 | Vulgata Mc 10,28-31 | atual Mc 10,28-31 | Parma p. 395–399
+@secao 4 | Vulgata Mc 10,28-31 | atual Mc 10,28-31 | Parma p. 395 (Evangelho), p. 399 (comentário)
 @evangelho
 Et post haec coepit ei Petrus dicere: Ecce nos dimisimus omnia, et secuti sumus te. Respondens Jesus ait; Amen dico vobis: nemo est qui reliquerit domum aut fratres aut sorores aut patrem aut matrem aut filios aut agros propter me et propter Evangelium, qui non accipiat centies tantum: nunc in tempore hoc domos et fratres et sorores et matres et filios et agros cum persecutionibus, et in saeculo futuro vitam aeternam. Multi autem primi erunt novissimi, et novissimi primi.
 
@@ -210,7 +210,7 @@ Uxor enim in domo circa viri cibum negotiatur et vestimenta. Vide igitur hoc et 
 @trecho Beda | (cap. 40, ibid.).
 Potest sane hoc quod ait, Accipiet centies tantum, altius intelligi. Centenarius quippe numerus de laeva translatus in dexteram, licet eamdem in flexu digitorum videatur habere figuram quam habuerat denarius in laeva, tamen quantitatis magnitudine sursum crescit: quia videlicet omnes qui propter regnum Dei temporalia spreverunt, et in hac vita persecutionibus plenissima, ejusdem regni gaudium fide certa degustant, atque in expectatione patriae caelestis, quae significatur in dextera, omnium electorum delectatione fruuntur. Verum quia multi virtutum studia non eadem qua incipiunt intentione pietatis consummant, mox subinfertur: Multi autem erunt etc. Quotidie enim videmus multos in laico habitu constitutos, magnis vitae meritis excellere; et alios a prima aetate spirituali studio ferventes, ad extremum otio torpente lassescere, atque inerti stultitia quod spiritu coepere, carne consummare.
 
-@secao 5 | Vulgata Mc 10,32-34 | atual Mc 10,32-34 | Parma p. 395–400
+@secao 5 | Vulgata Mc 10,32-34 | atual Mc 10,32-34 | Parma p. 395 (Evangelho), p. 399–400 (comentário)
 @evangelho
 Erant autem in via ascendentes Hierosolymam, et praecedebat illos Jesus: et stupebant, et sequentes timebant. Et assumens iterum duodecim, coepit illis dicere quae essent eis ventura. Quia ecce ascendimus Jerosolymam, et Filius hominis tradetur principibus sacerdotum et scribis et senioribus et damnabunt eum morte, et tradent eum Gentibus. et illudent ei, et conspuent eum et flagellabunt eum et interficient eum, et tertia die resurget.
 
@@ -238,7 +238,7 @@ Ad quem scilicet pertinet pati: nam divinitas pati non potest. Tradetur, scilice
 @trecho Chrysostomus | (hom. 66 in Matth.).
 Ut autem cum fuerint contristati propter passionem et mortem, tunc et resurrectionem expectent, subdit: Et tertia die resurget: cum enim tristitias et opprobria quae contigerunt non occultaverit, conveniens erat ut ei et de reliquis crederent.
 
-@secao 6 | Vulgata Mc 10,35-40 | atual Mc 10,35-40 | Parma p. 395–401
+@secao 6 | Vulgata Mc 10,35-40 | atual Mc 10,35-40 | Parma p. 395 (Evangelho), p. 400–401 (comentário)
 @evangelho
 Et accedunt ad eum Jacobus et Joannes filii Zebedaei, dicentes: Magister, volumus ut quodcumque petierimus facias nobis. At ille dixit eis: Quid vultis ut faciam vobis? Et dixerunt: Da nobis ut unus ad dexteram tuam et alius ad sinistram tuam sedeamus in gloria tua. Jesus autem dixit eis: Nescitis quid petatis. Potestis bibere calicem quem ego bibo, aut baptismo quo ego baptizor, baptizari? At illi dixerunt ei, Possumus. Jesus autem ait eis: Calicem quidem quem ego bibo, bibetis, et baptismo quo ego baptizor, baptizabimini; sedere autem ad dexteram meam vel ad sinistram, non est meum dare vobis, sed quibus paratum est.
 
@@ -284,7 +284,7 @@ Ubi duo quaeruntur: unum est, si paratum est alicui sedere a dextris ejus: alter
 @trecho Beda | (cap. 40, super Non est meum dare).
 Vel non est meum vobis dare, idest superbis: hoc enim adhuc erant. Aliis paratum est; et vos alii estote, idest humiles, et vobis paratum est.
 
-@secao 7 | Vulgata Mc 10,41-45 | atual Mc 10,41-45 | Parma p. 395–401
+@secao 7 | Vulgata Mc 10,41-45 | atual Mc 10,41-45 | Parma p. 395 (Evangelho), p. 401 (comentário)
 @evangelho
 Et audientes decem indignati sunt de Jacobo et Joanne. Jesus autem vocans eos, ait illis: Scitis quia hi qui videntur principari gentibus, dominantur eis; et principes eorum potestatem habent ipsorum. Non ita est autem in vobis: sed quicumque voluerit fieri major, erit vester minister; et quicumque voluerit in vobis primus esse, erit omnium servus: nam et Filius hominis non venit ut ministraretur ei, sed ut ministraret, et daret animam suam redemptionem pro multis.
 
@@ -303,7 +303,7 @@ Quod majus est quam ministrare. Cum enim aliquis pro eo cui ministrat moritur, q
 @trecho Beda | (cap. 40 in Marcum).
 Non autem dixit, Animam suam redemptionem dare pro omnibus, sed pro multis, idest qui credere voluerint.
 
-@secao 8 | Vulgata Mc 10,46-52 | atual Mc 10,46-52 | Parma p. 395–402
+@secao 8 | Vulgata Mc 10,46-52 | atual Mc 10,46-52 | Parma p. 395 (Evangelho), p. 401–402 (comentário)
 @evangelho
 Et veniunt Hiericho: et proficiscente eo de Jericho, et discipulis ejus, et plurima multitudine, filius Timaei, Bartimaeus caecus, sedebat juxta viam, mendicans. Qui cum audisset quia Jesus Nazarenus est, coepit clamare et dicere: Jesu fili David miserere mei. Et comminabantur illi multi ut taceret; at ille multo magis clamabat: Fili David, miserere mei. Et stans Jesus praecepit illum vocari. Et vocant caecum, dicentes ei: Animaequior esto: surge, vocat te. Qui projecto vestimento suo, exiliens venit ad cum. Et respondens Jesus dixit illi: Quid tibi vis faciam? Caecus autem dixit ei: Rabboni, ut videam. Jesus autem ait illi: Vade: fides tua te salvum fecit. Et confestim vidit, et sequebatur eum in via.
 

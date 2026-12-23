@@ -1,6 +1,6 @@
 @capitulo 8 | Parma p. 380–386
 
-@secao 1 | Vulgata Mc 8,1-9 | atual Mc 8,1-9 | Parma p. 380–382
+@secao 1 | Vulgata Mc 8,1-9 | atual Mc 8,1-9 | Parma p. 380 (Evangelho), p. 380–382 (comentário)
 @evangelho
 In diebus illis iterum cum turba multa esset cum Jesu, nec haberent quod manducarent, convocatis discipulis ait illis: Misereor super turbam: quia ecce Jam triduo sustinent me, nec babent quod manducent. Et si dimisero eos jejunos in domum suam, deficient in via: quidam enim ex eis de longe venerunt. Et responderunt ei discipuli sui: Unde illos quis poterit hic saturare panibus in solitudine? Et interrogavit eos, Quot panes habetis? Qui dixerunt, Septem. Et praecepit turbae discumbere super terram: et accipiens septem panes, gratias agens fregit, et dabat discipulis suis ut apponerent; et apposuerunt turbae. Et habebant discipulos paucos; et ipsos benedixit, et jussit apponi. Et manducaverunt, et saturati sunt: et sustulerunt quod superaverat de fragmentis septem sportas: erant autem qui manducaverant quasi quatuor millia: et dimisit eos.
 
@@ -61,7 +61,7 @@ Septem autem sportae, septem Ecclesiae, Quatuor millia, annus est novi testament
 @trecho Theophylactus | (al. a princ. Commen. in 8 cap. Marc.).
 Vel quatuor millia sunt, idest quatuor virtutibus perfectis; et propter hoc veluti fortiores plura comedentes, pauciora relinquerunt. In isto enim miraculo septem sportae remanent, in miraculo autem quinque panum duodecim cophini: quia quinque millia erant, idest quinque sensibus servientes, et propter hoc non potuerunt comedere, sed pauci contenti fuerunt: unde multae superabundant reliquiae fragmentorum.
 
-@secao 2 | Vulgata Mc 8,10-21 | atual Mc 8,10-21 | Parma p. 380–383
+@secao 2 | Vulgata Mc 8,10-21 | atual Mc 8,10-21 | Parma p. 380 (Evangelho), p. 382–383 (comentário)
 @evangelho
 Et statim ascendens navim cum discipulis suis, venit in partes Dalmanutha. Et exierunt Pharisaei, et coeperunt conquirere cum eo, quaerentes ab illo signum de caelo, tentantes eum. Et ingemiscens spiritu, ait: Quid generatio ista signum quaeri? Amen dico vobis, si dabitur generationi isti signum. Et dimittens eos, ascendit iterum navim, et abiit trans fretum. Et obliti sunt panem sumere, et nisi unum panem non habebant secum in navi. Et praecipiebat eis dicens: Videte et cavete a fermento Pharisaeorum et fermento Herodis. Et cogitabant ad alterutrum, dicentes, Quia panes non habemus. Quo cognito, ait illis Jesus: Quid cogitatis, quia panes non habetis? Nondum cognoscitis, nec intelligitis? Adhuc caecatum habetis cor vestrum? Oculos habentes non videtis, et aures habentes non auditis? Nec recordamini quando quinque panes fregi in quinque millia, et quot cophinos fragmentorum plenos sustulistis? Dicunt ei, Duodecim. Quando et septem panes in quatuor millia, quot sportas fragmentorum tulistis? Et dicunt ei, Septem. Et dicebat eis: Quomodo nondum intelligitis?
 
@@ -122,7 +122,7 @@ Ipsi autem discipuli de fermento panum dixisse Dominum putaverunt: unde sequitur
 @trecho Beda | (cap. 33, non procul a fine).
 Per occasionem autem praecepti quod Salvator jusserat, dicens: Cavete a fermento Pharisaeorum et fermento Herodis: docet eos quid significent quinque panes, et septem, de quibus subdit: Nec recordamini quando quinque panes fregi? etc. Si enim fermentum praedictum traditiones perversas significaret; quare cibi quibus nutritus est populus Dei, non veram doctrinam significent?
 
-@secao 3 | Vulgata Mc 8,22-26 | atual Mc 8,22-26 | Parma p. 380–383
+@secao 3 | Vulgata Mc 8,22-26 | atual Mc 8,22-26 | Parma p. 380 (Evangelho), p. 383 (comentário)
 @evangelho
 Et veniunt Bethsaidam, et adducunt ei caecum, et rogabant eum ut illum tangeret. Et apprehensa manu caeci, eduxit eum extra vicum, et expuens in oculos ejus, impositis manibus suis interrogavit eum si aliquid videret. Et aspiciens ait: Video homines velut arbores ambulantes. Deinde iterum imposuit manus super oculos ejus; et coepit videre, et restitutus est, ita ut clare videret omnia. Et misit illum in domum suam, dicens: Vade in domum tuam, et si in vicum introieris, nemini dixeris.
 
@@ -180,7 +180,7 @@ Vel postquam sanavit, mitti in domum: nam domus uniuscujusque nostrum, coelum es
 @trecho Hieronymus | (super Et si in vicum introieris).
 Dicit autem ei: Et si in vicum introieris, nemini dixeris; idest, vicinis caecitatem tuam semper enarra, non virtutem.
 
-@secao 4 | Vulgata Mc 8,27-33 | atual Mc 8,27-33 | Parma p. 380–384
+@secao 4 | Vulgata Mc 8,27-33 | atual Mc 8,27-33 | Parma p. 380 (Evangelho), p. 383–384 (comentário)
 @evangelho
 Et ingressus est Jesus, et discipuli ejus castella Caesareae Philippi; et in via interrogabat discipulos suos, dicens eis: Quem me dicunt esse homines? Qui responderunt illi dicentes: Alii Joannem Baptistam, alii Eliam, alii vero quasi unum de Prophetis. Tunc dicit illis: Vos vero quem me esse dicitis? Respondens Petrus ait ei: Tu es Christus. Et comminatus est eis, ne cui dicerent de illo. Et coepit docere eos, quoniam oportet Filium hominis pati multa, et reprobari a senioribus et a summis sacerdotibus et Scribis, et occidi, et post tres dies resurgere: et palam verbum loquebatur. Et apprehendens eum Petrus, coepit increpare eum: Domine propitius esto tibi: nam hoc non erit. Qui conversus, et videns discipulos suos, comminatus est Petro, dicens: Vade retro me satana, quoniam non sapis quae Dei sunt, sed quae sunt hominum.
 
@@ -247,7 +247,7 @@ Sequitur: Quoniam non sapis ea quae Dei sunt, sed quae hominum.
 @trecho Theophylactus | (ubi supra).
 Quae hominum sunt dicit Petrum sapere, secundum quod affectiones carnales quodammodo sapiebat: volebat enim Petrus quod sibi Christus praestaret requiem, et non crucifigeretur.
 
-@secao 5 | Vulgata Mc 8,34-39 | atual Mc 8,34-9,1 | Parma p. 380–386
+@secao 5 | Vulgata Mc 8,34-39 | atual Mc 8,34-9,1 | Parma p. 380 (Evangelho), p. 384–386 (comentário)
 @evangelho
 Et convocata turba cum discipulis suis, dixit eis: Si quis vult me sequi, deneget semetipsum, et tollat crucem suam, et sequatur me. Qui enim voluerit animam suam salvam facere, perdet eam; qui autem perdiderit animam suam propter me, et Evangelium, salvam faciet eam. Quid enim proderit homini, si lucretur totum mundum, et detrimentum animae suae faciat? Aut quid homo commutationis dabit pro anima sua? Qui enim me confessus fuerit, et verba mea in generatione ista adultera, et peccatrice, et Filius hominis confitebitur eum cum venerit in gloria Patris sui cum Angelis sanctis. Et dicebat illis: Amen dico vobis, quia sunt quidam de hic stantibus qui non gustabunt mortem donec videant regnum Dei venientis in virtute.
 

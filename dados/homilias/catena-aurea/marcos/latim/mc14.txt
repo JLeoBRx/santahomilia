@@ -1,6 +1,6 @@
 @capitulo 14 | Parma p. 419–429
 
-@secao 1 | Vulgata Mc 14,1-2 | atual Mc 14,1-2 | Parma p. 419–420
+@secao 1 | Vulgata Mc 14,1-2 | atual Mc 14,1-2 | Parma p. 419 (Evangelho), p. 419–420 (comentário)
 @evangelho
 Erat autem pascha et azyma post biduum; et quaerebant summi sacerdotes et scribae quomodo eum dolo tenerent, et occiderent. Dicebant enim: Non in die festo, ne forte tumultus fieret in populo.
 
@@ -25,7 +25,7 @@ Non quidem metuentes seditionem, ut simplex sermo demonstrat; sed caventes ne au
 @trecho Theophylactus | (in princ. Comment.).
 Ipse tamen Christus tempus sibi constituerat passionis: voluit enim in paschate crucifigi, quia ipse verum erat pascha.
 
-@secao 2 | Vulgata Mc 14,3-9 | atual Mc 14,3-9 | Parma p. 419–421
+@secao 2 | Vulgata Mc 14,3-9 | atual Mc 14,3-9 | Parma p. 419 (Evangelho), p. 420–421 (comentário)
 @evangelho
 Et cum esset Bethaniae in domo Simonis leprosi, et recumberet, venit mulier habens alabastrum unguenti nardi pistici pretiosi; et fracto alabastro, effudit super caput ejus. Erant autem quidam indigne ferentes intra semetipsos, et dicentes: Ut quid perditio ista unguenti facta est? Poterat enim unguentum istud venumdari plusquam trecentis denariis, et dari pauperibus. Et fremebant in eam. Jesus autem dixit: Sinite eam, quid illi molesti estis? Bonum opus operata est in me. Semper enim pauperes habetis vobiscum, et cum volueritis, potestis illis benefacere; me autem non semper habebitis. Quod habuit, haec fecit; praevenit ungere corpus meum in sepulturam. Amen dico vobis: ubicumque praedicatum fuerit Evangelium istud in universo mundo, et quod fecit haec narrabitur in memoriam ejus.
 
@@ -83,7 +83,7 @@ Praevenit enim, quasi a Deo ducta, ungere corpus meum, in signum sepulturae; in 
 @trecho Beda | (super Ubicumque fuerit praedicatum Evangelium).
 Notandum autem, quod sicut Maria gloriam adepta est in toto orbe de obsequio quod Domino exhibuit: ita e converso ille qui obsequio ejus detrahere non timuit, longe lateque infamatus est: sed Dominus bonum laude digna remunerans, futuras impii contumelias tacendo praeteriit.
 
-@secao 3 | Vulgata Mc 14,10-11 | atual Mc 14,10-11 | Parma p. 419–422
+@secao 3 | Vulgata Mc 14,10-11 | atual Mc 14,10-11 | Parma p. 419 (Evangelho), p. 421–422 (comentário)
 @evangelho
 kt Judas Iscariotes unus de duodecim abiit ad summos sacerdotes, ut proderet eum illis: qui audientes gavisi sunt, et promiserunt ei pecuniam se daturos. Et quaerebat quomodo illum opportune traderet. 4
 
@@ -114,7 +114,7 @@ Sed opportunitas doli nunquam invenitur, ut non vindicetur hic aut illie.
 @trecho Beda | (super Qui audientes gavisi sunt).
 Multi hodie scelus Judae, quod Dominum ae Magistrum Deumque suum pecunia vendiderit, velut immane et nefarium exhorrent, nec tamen cavent: nam cum pro muneribus, caritatis et veritatis jura spernunt, Deum, qui est caritas et veritas, produnt.
 
-@secao 4 | Vulgata Mc 14,12-16 | atual Mc 14,12-16 | Parma p. 419–422
+@secao 4 | Vulgata Mc 14,12-16 | atual Mc 14,12-16 | Parma p. 419 (Evangelho), p. 422 (comentário)
 @evangelho
 Et primo die azymorum, quando pascha immolabant, dicunt ei discipuli: Quo vis eamus, et paremus tibi ut manduces pascha? Et mittit duos ex discipulis suis, et dicit, eis: Ite in civitatem, et occurret vobis homo lagenam aquae bajulans: sequimini eum; et quocumque introierit, dicite domino domus, quia Magister dicit: Ubi est refectio mea, ubi pascha cum discipulis meis manducem? Et ipse vobis demonstrabit coenaculum grande stratum, et illic parate nobis. Et abierunt discipuli ejus, et venerunt in civitatem, et invenerunt sicut dixerat illis, et paraverunt pascha.
 
@@ -163,7 +163,7 @@ Vel coenaculum magnum spiritualiter lex est, quae de angustiis litterae egredien
 @trecho Theophylactus
 Vel Dominus domus intellectus est, qui ostendit coenaculum grande, idest altitudinem intelligentiarum; quod etsi altum sit, tamen nihil habet vanae gloriae et tumoris: sed sternitur, et planum fit humilitate. Ibi autem, idest in tali mente, pascha Christo paratur, a Petro scilicet et Joanne, idest ab actione et contemplatione.
 
-@secao 5 | Vulgata Mc 14,17-21 | atual Mc 14,17-21 | Parma p. 419–423
+@secao 5 | Vulgata Mc 14,17-21 | atual Mc 14,17-21 | Parma p. 419 (Evangelho), p. 422–423 (comentário)
 @evangelho
 Vespere autem facto, venit cum duodecim. Et discumbentibus eis et manducantibus, ait Jesus: Amen dico vobis quia unus ex vobis tradet me, qui manducat mecum. At illi coeperunt contristari, et dicere ei singillatim: Numquid ego? Qui ait illis: Unus ex duodecim, qui intingit mecum manum in catino. Et Filius quidem hominis vadit, sicut scriptum est de eo: vae autem homini illi per quem Filius hominis tradetur: bonum erat ei, si non esset natus homo ille.
 
@@ -209,7 +209,7 @@ Scilicet intimo latens utero materno: melius enim est non esse, quam ad tormenta
 @trecho Theophylactus
 Quantum enim ex fine melius fuisset ei quod esset, si non proditor existeret; nam Deus facit ipsum ad opera bona; sed postquam ad tantam devenit malitiam, melius fuisset ei si natus non fuisset.
 
-@secao 6 | Vulgata Mc 14,22-25 | atual Mc 14,22-25 | Parma p. 419–424
+@secao 6 | Vulgata Mc 14,22-25 | atual Mc 14,22-25 | Parma p. 419 (Evangelho), p. 423–424 (comentário)
 @evangelho
 Et manducantibus illis, accepit Jesus panem, et benedicens fregit, et dedit eis, et ait: Sumite, hoc est corpus meum. Et accepto calice, gratias agens dedit eis; et biberunt ex illo omnes. Et ait illis: Hic est sanguis meus novi testamenti, qui pro multis effundetur. Amen dico vobis, quod jam non bibam de hoc genimine vitis usque in diem illum cum illud bibam novum in regno Dei.
 
@@ -285,7 +285,7 @@ Vel aliter. Vitem sive vineam Domini appellatam esse synagogam, Isaias cap. 5 te
 @trecho Hieronymus | (ibidem).
 Considerandum autem, quod hic Dominus mutat tantum sacrificium, sed non mutat tempus, ut nos nunquam coenam Domini ante quartamdecimam lunam faciamus. Qui facit in quartadecima resurrectionem, in undecima luna coenam Domini faciet; quod nunquam in testamento veteri nec in novo factum est.
 
-@secao 7 | Vulgata Mc 14,26-31 | atual Mc 14,26-31 | Parma p. 419–425
+@secao 7 | Vulgata Mc 14,26-31 | atual Mc 14,26-31 | Parma p. 419 (Evangelho), p. 424–425 (comentário)
 @evangelho
 Et hymno dicto, exierunt in montem olivarum, Et ait eis Jesus: Omnes scandalizabimini in me in nocte ista: quia scriptum est: Percutiam pastorem, et dispergentur oves. Sed postquam resurrexero, praecedam vos in Galilaeam. Petrus autem ait illi: Et si omnes scandalizati fuerint, sed non ego. Et ait illi Jesus: Amen dico tibi, quia tu hodie in nocte hac, priusquam gallus vocem bis dederit, ter me es negaturus. At ille amplius loquebatur: Et si oportuerit me simul commori tibi, non te negabo. Similiter autem et omnes dicebant.
 
@@ -346,7 +346,7 @@ Fides autem Apostoli Petri et ardens affectus ad Dominum consequenter ostenditur
 @trecho Theophylactus | (ubi supra).
 Fervorem etiam intrepidum et alii discipuli ostenderunt: nam sequitur: Similiter autem et omnes dicebant: sed tamen resistebant veritati, quam Christus praedixerat.
 
-@secao 8 | Vulgata Mc 14,32-42 | atual Mc 14,32-42 | Parma p. 419–426
+@secao 8 | Vulgata Mc 14,32-42 | atual Mc 14,32-42 | Parma p. 419 (Evangelho), p. 425–426 (comentário)
 @evangelho
 Et veniunt in praedium, cui nomen Gethsemani; et ait discipulis suis: Sedete hic donec orem. Et assumit Petrum et Jacobum et Joannem secum; et coepit pavere et laederet Et ait illis: Tristis est anima mea usque ad mortem. Sustinete hic et vigilate. Et cum processisset paululum, procidi super terram, et orabat, ut si fieri posset, transiret ab eo hora: et dixit: Abba Pater, omnia tibi possibilia sunt: transfer calicem hunc a me. Sed non quod ego volo, sed quod tu. Et venit, et invenit eos dormientes; et ait Petro: Simon, dormis? Non potuistis una hora vigilare mecum? Vigilate et orate, ut non intretis in tentationem. Spiritus quidem promptus est, caro autem infirma. Et iterum abiens oravit, eumdem sermonem dicens. Et reversus denuo, invenit eos dormientes: erant enim oculi eorum gravati, et ignorabant quid responderent ei. Et venit tertio, et ait illis: Dormite jam et requiescite. Sufficit. Venit hora, ecce Filius hominis tradetur in manus peccatorum. Surgite, eamus. Ecce qui me tradet prope est.
 
@@ -416,7 +416,7 @@ Vel aliter. Per hoc quod cum dixisset, Dormite jam et requiescite, adjungit, Suf
 @trecho Hieronymus | (ubi supra).
 Trina autem discipulorum dormitio tres mortuos quos Dominus suscitavit significat: primus in domo, secundus ad sepulcrum, tertius de sepulcro. Trina autem Domini vigilia docet nos orando et de praeteritis et de futuris et de praesentibus veniam rogare.
 
-@secao 9 | Vulgata Mc 14,43-52 | atual Mc 14,43-52 | Parma p. 419–427
+@secao 9 | Vulgata Mc 14,43-52 | atual Mc 14,43-52 | Parma p. 419 (Evangelho), p. 426–427 (comentário)
 @evangelho
 Et adhuc eo loquente, venit Judas Iscariotes unus de duodecim, et cum eo turba multa cum gladiis et lignis, missi a summis sacerdotibus et scribis et senioribus. Dederat autem traditor eis signum, dicens: Quemcumque osculatus fuero, ipse est, tenete eum, et ducite caute. Et cum venisset, statim accedens ad eum, ait, Ave Rabbi; et osculatus est eum. At illi manus injecerunt in Jesum, et tenuerunt eum. Unus autem de circumstantibus educens gradium percussit servum summi sacerdotis, et amputavit illi auriculam. Et respondens ait illis: Tamquam ad latronem existis cum gladiis et lignis comprehendere me? Quotidie eram apud vos in templo docens, et non me tenuistis; sed ut impleantur Scripturae. Tunc discipuli ejus relinquentes eum omnes fugerunt. Adolescens autem quidam sequebatur illum, amictus sindone super nudo; et tenuerunt eum; at ille relicta sindone, nudus profugit ab eis.
 
@@ -480,7 +480,7 @@ Probabile autem videtur quod hic adolescens erat de illa domo in qua pascha come
 @trecho Gregorius | 14 Moral. (cap. 26. super illud: «Pelli meae consumptis carnibus;» in nov. exemp. est 23).
 Vel hoc de Joanne dicitur, qui, etsi post, ut verba Redemptoris audiret, ad crucem rediit, prius tamen territus fugit. Nam, et illum eo tempore fuisse adolescentem, longa post hoc in carne vita ejus indicio est. Potuit enim fieri ut ad horam tenentium manibus elapsus, mox resumpto indumento redierit, et sub dubia lucis nocte, se turbis ducentium Jesum, quasi unus de ipsis immiscuerit, donec ad atrium pontificis, cui erat notus, perveniret, ut ipse in suo Evangelio commemorat. Sicut autem Petrus, qui culpam negationis poenitentiae lacrymis abluit, recuperationem ostendit eorum qui in martyrio labuntur; ita ceteri discipuli qui articulum comprehensionis fugiendo praevenerunt, cautelam fugiendi docent eos qui se minus idoneos ad toleranda supplicia sentiunt.
 
-@secao 10 | Vulgata Mc 14,53-59 | atual Mc 14,53-59 | Parma p. 419–427
+@secao 10 | Vulgata Mc 14,53-59 | atual Mc 14,53-59 | Parma p. 419 (Evangelho), p. 427 (comentário)
 @evangelho
 Et adduxerunt Jesum ad summum sacerdotem, et convenerunt omnes sacerdotes et scribae et seniores. Petrus autem a longe secutus est eum usque intro in atrium summi sacerdotis, et sedebat cum ministris ad ignem, et calefaciebat se. Summi vero sacerdotes et omne concilium quaerebant adversus Jesum testimonium, ut eum morti traderent; nec inveniebant. Multi autem testimonium falsum dicebant adversus eum, et convenientia testimonia non erant. Et quidam surgentes, falsum testimonium ferebant adversus eum, dicentes: Quoniam nos audivimus eum dicentem: Ego dissolvam templum hoc manufactum, et post triduum aliud non manufactum aedificabo. Et non erat conveniens testimonium illorum.
 
@@ -523,7 +523,7 @@ Non enim Dominus dixerat, Ego dissolvam illud; sed «Solvite:» neque manufactum
 @trecho Hieronymus
 Dixit etiam, Suscitabo, vivum animal significans, et spirans templum. Falsus testis est qui in eo sensu dicta intelligit quo non dicuntur.
 
-@secao 11 | Vulgata Mc 14,60-65 | atual Mc 14,60-65 | Parma p. 419–428
+@secao 11 | Vulgata Mc 14,60-65 | atual Mc 14,60-65 | Parma p. 419 (Evangelho), p. 427–428 (comentário)
 @evangelho
 Exurgens autem summus sacerdos in medium interrogavit Jesum, dicens: Non respondes quidquam ad ea quae tibi objiciuntur ab his? Ille autem tacebat, et nihil respondit. Rursum summus sacerdos interrogabat eum, et dixit: Tu es Christus Filius Dei benedicti? Jesus autem dixit illi: Ego sum: et videbitis Filium hominis sedentem a dextris virtutis Dei, et venientem cum nubibus caeli. Summus autem sacerdos scindens vestimenta sua, ait: Quid adhuc desideramus testes? Audistis blasphemiam. Quid vobis videtur? Qui omnes condemnaverunt eum esse reum mortis. Et coeperunt quidam conspuere in eum, et velare faciem ejus, et colaphis eum caedere, et dicere ei, Prophetiza. Et ministri alapis eum caedebant.
 
@@ -578,7 +578,7 @@ Quod vero dicunt ei: Prophetiza: quis est qui te percussit? quasi in contumeliam
 @trecho Augustinus | de cons. Evang. (lib. 3, cap. 6).
 Hoc autem intelligitur passus Dominus usque ad mane in domo principis sacerdotum; quo prius adductus est.
 
-@secao 12 | Vulgata Mc 14,66-72 | atual Mc 14,66-72 | Parma p. 419–429
+@secao 12 | Vulgata Mc 14,66-72 | atual Mc 14,66-72 | Parma p. 419 (Evangelho), p. 428–429 (comentário)
 @evangelho
 Et cum esset Petrus in atrio deorsum, venit una ex ancillis summi sacerdotis: et cum vidisset Petrum calefacientem se, aspiciens illum ait: Et tu cum Jesu Nazareno eras. At ille negavit, dicens: Neque scio, neque novi quid dicas. Et exiit foras ante atrium, et gallus cantavit. Rursus autem cum vidisset illum ancilla, coepit dicere circumstantibus, quia hic ex illis est. At ille iterum negavit. Et post pusillum rursus qui astabant, dicebant Petro: Vere ex illis es: nam et Galilaeus es. Ille autem coepit anathematizare, et jurare: Quia nescio hominem istum quem dicitis. Et statim gallus iterum cantavit: et recordatus est Petrus verbi quod dixerat ei Jesus: Priusquam gallus cantet bis, ter me negabis: et coepit flere.
 

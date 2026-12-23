@@ -169,9 +169,14 @@ def linhas_da_imagem(n):
         # e numa linha de palavras curtas sem haste («an mane ); ne cum») a mediana é a do olho da letra: para não a
         # tomar por ruído, vale também a altura das palavras com haste, maiúscula ou algarismo
         plenas = [c[3] for w, c in zip(ws, caixa) if re.search(r'[A-Zbdfhklgjpqty0-9]', w['text'])]
+        # e numa linha de uma palavra só com sujeira ao lado («mitteretur. . E»), as alturas dos pontos baixam a mediana:
+        # vale também a das palavras de três letras ou mais
+        longas = [c[3] for w, c in zip(ws, caixa) if len(re.findall(r'[A-Za-z]', w['text'])) >= 3]
         h = statistics.median(alturas)
         if h < 24 and plenas:
-            h = statistics.median(plenas)
+            h = max(h, statistics.median(plenas))
+        if h < 24 and longas:
+            h = max(h, statistics.median(longas))
         out.append({'top': min(c[1] for c in caixa), 'left': min(c[0] for c in caixa),
                     'right': max(c[0] + c[2] for c in caixa), 'h': h,
                     'texto': ' '.join(w['text'] for w in ws), 'ws': list(zip([w['text'] for w in ws], caixa))})

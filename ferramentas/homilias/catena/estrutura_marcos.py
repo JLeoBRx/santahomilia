@@ -564,9 +564,9 @@ def escrever_capitulo(c, ts, partes, tab):
     linhas = [f'@capitulo {c} | Parma {paginas(ts)}', '']
     for k, sec in enumerate(tab['secoes']):
         ev, com = partes['evangelho'][k], partes['comentario'][k]
-        atual = sec['referencia_atual'].replace('-', '–') if '-' in sec['referencia_atual'] else sec['referencia_atual']
+        # o Evangelho de todas as seções vem junto no começo do capítulo: as páginas dele e as do comentário vão à parte
         linhas.append(f"@secao {k + 1} | Vulgata {sec['vulgata']} | atual {sec['referencia_atual']} | "
-                      f"Parma {paginas(ev + com)}")
+                      f"Parma {paginas(ev)} (Evangelho), {paginas(com)} (comentário)")
         linhas += ['@evangelho', frase(ev), '']
         parenteses_do_texto(ev)
         for tipo, autor, ind, ws in trechos(list(com)):
@@ -581,15 +581,35 @@ def escrever_capitulo(c, ts, partes, tab):
 
 # ---------- conferência da divisão ----------
 
+# seções cujo Evangelho, em Parma, não acaba como o último versículo da Vulgata (conferido na imagem)
+FIM_DIFERENTE = {
+    (1, 9): 'Parma acrescenta a Mc 1,28 «quoniam invidia diaboli mors intravit in orbem terrarum contra ipsum», '
+            'com a nota dos editores de que Nicolai omite e de que não está na Bíblia (p. 337)',
+}
+
+
+def acaba_como(bloco, c, v, k=3):
+    """o texto acaba como o versículo c,v? Pelo menos uma das k últimas palavras igual à do versículo, na mesma
+    posição a contar do fim (a Catena às vezes muda a ordem ou um verbo no fim)"""
+    fim = [L.normalizar(t['nucleo']) for t in bloco if t['nucleo'] and numero(t) is None][-k:]
+    alvo = [L.normalizar(w) for w in re.findall(r'[A-Za-zæœÆŒ]+', versiculo(c, v))][-k:]
+    return any(difflib.SequenceMatcher(None, x, y).ratio() >= 0.75 for x, y in zip(fim[::-1], alvo[::-1]))
+
+
 def conferir_divisao(c, partes, secoes, outras):
-    """confere a divisão de um capítulo: cada seção do Evangelho começa pelo versículo inicial da Vulgata, e o começo
-    de cada seção do comentário corresponde, em Vivès e em Turim, a um número de seção igual ao esperado"""
+    """confere a divisão de um capítulo: cada seção do Evangelho começa pelo versículo inicial da Vulgata e acaba
+    pelo final (a não ser que a seção seguinte comece no meio dele), e o começo de cada seção do comentário
+    corresponde, em Vivès e em Turim, a um número de seção igual ao esperado"""
     problemas = []
     for k, sec in enumerate(secoes):
-        cc, a = map(int, re.match(r'Mc (\d+),(\d+)', sec['vulgata']).groups())
+        cc, a, b = map(int, re.match(r'Mc (\d+),(\d+)-(\d+)', sec['vulgata']).groups())
         ev = partes['evangelho'][k]
         if not sec.get('versiculo_inicial_partido') and not casa_incipit(ev, 0, cc, a):
             problemas.append(f'seção {k + 1}: o Evangelho não começa por Mc {cc},{a} ({" ".join(t["txt"] for t in ev[:5])})')
+        partido = k + 1 < len(secoes) and secoes[k + 1].get('versiculo_inicial_partido')
+        if not partido and (c, k + 1) not in FIM_DIFERENTE and not acaba_como(ev, cc, b):
+            problemas.append(f'seção {k + 1}: o Evangelho não acaba como Mc {cc},{b} '
+                             f'(«… {" ".join(t["txt"] for t in ev[-5:])}»)')
         com = partes['comentario'][k]
         if not com:
             problemas.append(f'seção {k + 1}: comentário vazio')

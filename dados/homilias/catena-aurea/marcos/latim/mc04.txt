@@ -1,6 +1,6 @@
 @capitulo 4 | Parma p. 357–363
 
-@secao 1 | Vulgata Mc 4,1-20 | atual Mc 4,1-20 | Parma p. 357–360
+@secao 1 | Vulgata Mc 4,1-20 | atual Mc 4,1-20 | Parma p. 357 (Evangelho), p. 357–360 (comentário)
 @evangelho
 Et iterum coepit docere ad mare; et congregata est ad eum turba multa, ita ut in navim ascendens sederet in mari: et omnis turba circa mare super terram erat: et docebat eos in parabolis multa, et dicebat illis in doctrina sua: Audite: ecce exiit seminans ad seminandum: et dum seminat, aliud cecidit circa viam, et venerunt volucres caeli, et comederunt illud: aliud vero cecidit super petrosa, ubi non habuit terram multam; et statim exortum est, quoniam non habebat altitudinem terrae; et quando exortus est sol, exaestuavit, et eo quod non habebat radicem, exaruit: et aliud cecidit in spinas, et ascenderunt spinae, et suffocaverunt illud, et fructum non dedit: et aliud cecidit in terram bonam, et dabat fructum ascendentem, et crescentem, et afferebat unum tricesimum, et unum sexagesimum, et unum centesimum. Et dicebat: Qui habet aures audiendi, audiat. Et cum esset singularis, interrogaverunt eum hi qui cum eo erant duodecim, parabolam. Et dicebat eis: Vobis datum est nosse mysterium regni Dei, illis autem qui foris sunt, in parabolis omnia fiunt: ut videntes videant, et non videant; et audientes audiant, et non intelligant, ne quando convertantur, et dimittantur eis peccata. Et ait illis: Nescitis parabolam hanc? Et quomodo omnes parabolas cognoscetis? Qui seminat, verbum seminat. Hi autem sunt qui circa viam ubi seminatur verbum, et cum audierunt, confestim venit satanas, et aufert verbum quod seminatum est in cordibus eorum: et hi sunt similiter qui super petrosa seminantur, qui cum audierint verbum, statim cum gaudio accipiunt illud, et non habent radicem in se; sed temporales sunt, deinde orta tribulatione, et persecutione propter verbum, confestim scandalizantur: et alii sunt qui in spinis seminantur; hi sunt qui verbum audiunt, et aerumnae saeculi, et deceptio divitiarum, et circa reliqua concupiscentiae introeuntes, suffocant verbum, et sine fructu efficitur: et bi sunt qui super terram bonam seminati sunt qui audiunt verbum, et suscipiunt, et fructificant, unum tricesimum, et unum sexagesimum, et unum centesimum.
 
@@ -115,7 +115,7 @@ Vel triginta fructificat, cum aliquis fidem sanctae Trinitatis electorum cordibu
 @trecho Hieronymus | (Marc. 4, al. a princ. Com.).
 Vel fructus terrae in triginta et sexaginta et centum continetur; hoc est lege et prophetia et Evangelio.
 
-@secao 2 | Vulgata Mc 4,21-25 | atual Mc 4,21-25 | Parma p. 357–360
+@secao 2 | Vulgata Mc 4,21-25 | atual Mc 4,21-25 | Parma p. 357 (Evangelho), p. 360 (comentário)
 @evangelho
 Et dicebat illis. Numquid venit lucerna, ut sub modio ponatur, aut sub lecto? Nonne ut super candelabrum ponatur? Non est enim aliquid absconditum quod non manifestetur, nec factum est occultum quod non veniat in palam. Si quis habet aures audiendi, audiat. Et dicebat illis: Videte quid audiatis. In qua mensura mensi fueritis, remetietur vobis. Qui enim habet, dabitur illi: et qui non habet, etiam quod habet, auferetur ab co.
 
@@ -164,7 +164,7 @@ Nonnunquam enim lector ingeniosus negligendo se, privat se sapientia, quam tardu
 @trecho Chrysostomus
 Potest autem ideo dici, quod non habet, quia veritatem non habet. Dicit autem: Quod habet, propter hoc quod mendacium habet: putat enim aliquid se habere, qui mendacis intellectus existit.
 
-@secao 3 | Vulgata Mc 4,26-29 | atual Mc 4,26-29 | Parma p. 357–361
+@secao 3 | Vulgata Mc 4,26-29 | atual Mc 4,26-29 | Parma p. 357 (Evangelho), p. 360–361 (comentário)
 @evangelho
 Et dicebat: Sic est regnum Dei, quemadmodum si homo jactet semen in terram, et dormiat, et exurgat nocte, et die, et semen germinet, et increscat dum nescit ille. Ultro enim terra fructificat primum herbam, deinde spicam, deinde plenum frumentum in spica. Et cum ex se produxerit fructus, statim mittit falcem, quoniam adest messis.
 
@@ -177,8 +177,8 @@ Regnum Dei Ecclesia est, quae regitur a Deo, et ipsa regit homines et contrarias
 @trecho Chrysostomus
 Vel regnum Dei dicit fidem, quae est in ipsum, ac dispensationem humanitatis; quod quidem regnum est sicut si jaciat sementem homo: ipse enim existens Deus, et Dei Filius, homo incommutabiliter factus pro nobis, terram seminavit; idest, totum mundum verbo divinae cognitionis illuminavit.
 
-@trecho Hieronymus
-. (ubi supra) Semen enim verbum vitae est; terra corda humana; et dormitio hominis mors est Salvatoris. Exurgit semen nocte, ac die: quia post somnum Christi, numerus credentium per adversa et prospera magis magisque germinavit in fide, et crevit in opere.
+@trecho Hieronymus | (ubi supra).
+Semen enim verbum vitae est; terra corda humana; et dormitio hominis mors est Salvatoris. Exurgit semen nocte, ac die: quia post somnum Christi, numerus credentium per adversa et prospera magis magisque germinavit in fide, et crevit in opere.
 
 @trecho Chrysostomus
 Vel exurgit ipse Christus, qui sedebat expectans, per longanimitatem, quod recipientes semen fructificarent. Surgit autem, idest benevolentiae suae verbo ad fructificationem nos erigens per arma justitiae a dextris, quibus significatur dies, et a sinistris, quibus significatur nox persecutionum: per haec enim semen germinat, nec arescit.
@@ -213,7 +213,7 @@ Falx est mors, vel judicium, quod secat omnia; messis est consummatio saeculi.
 @trecho Gregorius | (lib. 22 Moral., cap. 20).
 Vel aliter. Semen homo jactat in terram, cum cordi suo bonam intentionem inserit; dormit autem qui jam in spe boni operis quiescit; nocte vero exurgit, ac die, quia inter adversa et prospera proficit, dum ille nescit qui adhuc metiri incrementa sua non valet, et tamen concepta virtus ad perfectum ducitur. Cum igitur desideria bona concipimus, semen in terram mittimus; cum recte operari incipimus; herba sumus; cum ad profectum boni operis crescimus, ad spicam pervenimus; cum in ejusdem operis perfectione solidamur, jam plenum frumentum in spica proferimus.
 
-@secao 4 | Vulgata Mc 4,30-34 | atual Mc 4,30-34 | Parma p. 357–362
+@secao 4 | Vulgata Mc 4,30-34 | atual Mc 4,30-34 | Parma p. 357 (Evangelho), p. 361–362 (comentário)
 @evangelho
 Et dicebat. Cui assimilabimus regnum Dei, aut cui parabolae comparabimus illud? Sicut granum sinapis, quod cum seminatum fuerit in terra, minus est omnibus seminibus quae sunt in terra, et cum natum fuerit, ascendit in arborem, et fit majus omnibus oleribus, et facit ramos magnos, ita ut possint sub umbra ejus aves caeli habitare. Et talibus multis parabolis loquebatur eis verbum, prout poterant audire; sine parabola autem non loquebatur eis. Seorsum autem discipulis suis disserebat omnia.
 
@@ -244,7 +244,7 @@ Quoniam enim turbae erant indoctae, a commestibilibus, et consuetis nominibus in
 @trecho Hieronymus | (super Seorsum autem discipuli).
 Illi enim digni erant seorsum audire mysteria in penetrali, in timore sapientiae qui remoti a cogitationum malarum tumultibus in solitudine virtutum permanebant: sapientia enim in tempore otii percipitur.
 
-@secao 5 | Vulgata Mc 4,35-40 | atual Mc 4,35-41 | Parma p. 357–363
+@secao 5 | Vulgata Mc 4,35-40 | atual Mc 4,35-41 | Parma p. 357 (Evangelho), p. 362–363 (comentário)
 @evangelho
 Et ait illis in illa die, cum sero esset factum: Transeamus contra. Et dimittentes turbam assumunt eum, ita ut erat in navi, et aliae naves erant cum illo. Et facta est procella magna venti, et fluctus mittebat in navim, ita ut impleretur navis. Et erat ipse in poppi super cervical dormiens; et excitant eum, et dicunt illi: Magister, non ad te pertinet quia perimus? Et exurgens comminatus est vento, et dixit mari: Tace, obmutesce. Et cessavit ventus. Et facta est tranquillitas magna. Et ait illis: Quid timidi estis? Necdum habetis finem? Et timuerunt timore magno, et dicebant ad alterutrum: Quis putas est iste, quia mare, et venti obediunt ei?
 

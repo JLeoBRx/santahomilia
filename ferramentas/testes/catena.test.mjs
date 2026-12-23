@@ -1,6 +1,6 @@
 /**
  * Catena Aurea de Santo Tomás de Aquino, piloto de Marcos (Etapas 0 e 1).
- * Confere o registro das decisões do responsável, a tabela provisória das seções (cobertura de
+ * Confere o registro das decisões do responsável, a tabela das seções (cobertura de
  * todos os versículos, na Vulgata e na numeração atual) e que nada da Catena entrou no site.
  */
 import { test, describe } from 'node:test';
@@ -127,6 +127,13 @@ describe('Catena Aurea, Marcos, Etapa 1: texto latino', { skip: !fs.existsSync(p
     assert.deepEqual(colacao.decisoes.sem_lugar, []);
   });
 
+  test('a divisão em seções confere: começo e fim do Evangelho pela Vulgata e números de Vivès e Turim', () => {
+    // a única exceção conhecida: a seção 4 do capítulo 3 não tem número em Vivès nem em Turim
+    for (const [c, d] of Object.entries(colacao.divisao)) {
+      assert.deepEqual(d.conferencia, c === '3' ? ['seção 4: sem número correspondente em Vivès ou Turim'] : [], `capítulo ${c}`);
+    }
+  });
+
   for (const n of caps) {
     const txt = fs.readFileSync(path.join(LAT, `mc${String(n).padStart(2, '0')}.txt`), 'utf8');
     test(`capítulo ${n}: estrutura, sem notas dos editores e sem dúvida pendente`, () => {
@@ -141,11 +148,15 @@ describe('Catena Aurea, Marcos, Etapa 1: texto latino', { skip: !fs.existsSync(p
         assert.deepEqual(secoes.map((m) => Number(m[1])), tab.map((s) => s.secao));
         assert.deepEqual(secoes.map((m) => m[2]), tab.map((s) => s.vulgata));
         assert.equal((txt.match(/^@evangelho$/gm) || []).length, tab.length);
+        // as páginas do Evangelho (no começo do capítulo) e as do comentário de cada seção
+        assert.equal((txt.match(/^@secao \d+ \| [^\n]* \| Parma p\. [\d–]+ \(Evangelho\), p\. [\d–]+ \(comentário\)$/gm) || []).length, tab.length);
       }
       assert.ok((txt.match(/^@trecho /gm) || []).length > 0);
       // todo trecho tem texto, e «Petrus» sozinho não é autor (é o começo do texto de outro trecho)
       assert.doesNotMatch(txt, /^@trecho [^\n]*\n(\s*\n)*@/m);
       assert.doesNotMatch(txt, /^@trecho Petrus\s*$/m);
+      // nenhuma linha de texto começa por sinal (o ponto do nome do autor ou um resíduo que caiu no texto)
+      assert.doesNotMatch(txt, /^[.,;:)?!»]/m);
       assert.doesNotMatch(txt, /Nicolai|\bAl\. |Ex edit|Opera omnia/);
       assert.deepEqual(duvidas.filter((d) => d.capitulo === n).map((d) => d.chave), []);
     });

@@ -1,6 +1,6 @@
 @capitulo 16 | Parma p. 436–441
 
-@secao 1 | Vulgata Mc 16,1-8 | atual Mc 16,1-8 | Parma p. 436–439
+@secao 1 | Vulgata Mc 16,1-8 | atual Mc 16,1-8 | Parma p. 436 (Evangelho), p. 437–439 (comentário)
 @evangelho
 Et cum transisset sabbatum, Maria Magdalene et Maria Jacobi et Salome emerunt aromata, ut venientes ungerent Jesum. Et valde mane una sabbatorum veniunt ad monumentum orto jam sole, et dicebant ad invicem: Quis revolvet nobis lapidem ab ostio monumenti? Et respicientes viderunt revolutum lapidem. Erat quippe magnus valde. Et introeuntes in monumentum, viderunt juvenem sedentem in dextris, coopertum stola candida, et obstupuerunt; qui dicit illis: Nolite expavescere: Jesum quaeritis Nazarenum crucifixum; surrexit, non est hic. Ecce locus ubi posuerunt eum. Sed ite, dicite discipulis ejus et Petro, quia praecedet vos in Galilaeam. Ibi eum videbitis, sicut dixit vobis. At illae exeuntes fugerunt de monumento: invaserat enim eas tremor et pavor: et nemini quicquam dixerunt, timebant enim.
 
@@ -148,7 +148,7 @@ Quaeri autem potest quemadmodum hoc dicat Marcus, cum dicat Matthaeus: «Et exie
 @trecho Severianus
 Signanter etiam dicitur, quod nemini quicquam dixerunt: quia mulieribus audire, non loqui datum est; discere, non docere.
 
-@secao 2 | Vulgata Mc 16,9-13 | atual Mc 16,9-13 | Parma p. 436–440
+@secao 2 | Vulgata Mc 16,9-13 | atual Mc 16,9-13 | Parma p. 436 (Evangelho), p. 439–440 (comentário)
 @evangelho
 Surgens autem Jesus mane prima sabbati, apparuit primo Mariae Magdalenae, de qua ejecerat septem daemonia. Illa vadens nuntiavit his qui cum eo fuerant, lugentibus et flentibus. Et illi audientes quia viveret, et visus esset ab ea, non crediderunt. Post haec autem duobus ex his ambulantibus, ostensus est in alia effigie euntibus in villam, et illi euntes nuntiaverunt ceteris: nec illis crediderunt.
 
@@ -203,7 +203,7 @@ Non enim de undecim Apostolis hoc dicit, sed de quibusdam aliis quos ceteros nom
 @trecho Hieronymus | (ubi supra).
 Mystice autem intelligitur, quod fides hic laborat agens activam vitam, illic contemplativa secura visione regnat: hic per speculum contuemur imaginem, illic facie ad faciem videbimus veritatem: unde ambulantibus, idest laborantibus, ostensus est in alia effigie: et nuntiantibus non est creditum, dum, sicut Moyses, viderunt quod non sufficiebat ei, qui dicit Exod. 33: «Ostende mihi temetipsum:» oblitus enim carnis suae, postulat in vita ista quod speramus in futura.
 
-@secao 3 | Vulgata Mc 16,14-18 | atual Mc 16,14-18 | Parma p. 436–441
+@secao 3 | Vulgata Mc 16,14-18 | atual Mc 16,14-18 | Parma p. 436 (Evangelho), p. 440–441 (comentário)
 @evangelho
 Novissime autem recumbentibus illis undecim apparuit, et exprobravit incredulitatem eorum et duritiam cordis, quia iis qui viderant eum resurrexisse, non crediderunt, Et dixit eis: Euntes in mundum universum, praedicate Evangelium omni creaturae. Qui crediderit et baptizatus fuerit, salvus erit; qui vero non crediderit, condemnabitur. Signa autem eos qui crediderint, haec sequentur. In nomine meo daemonia ejicient, linguis loquentur novis, serpentes tollent; et si mortiferum quid biberint, non eis nocebit: super aegros manus imponent, et bene habebunt.
 
@@ -255,7 +255,7 @@ Sequitur: Super aegros manus imponent, et bene habebunt.
 @trecho Gregorius | in hom. (29 in Evang.).
 Numquid autem quia ista signa non facimus, minime credimus? Sed haec necessaria in exordio Ecclesiae fuerunt; ut enim fides cresceret credentium, miraculis fuit nutrienda: quia et nos cum arbusta plantamus, tamdiu eis aquam fundimus, quousque ea in terra convaluisse videamus; at si semel radicem fixerint, a rigando cessamus. Habemus de his signis atque virtutibus quae adhuc subtilius considerare debeamus. Sancta quippe Ecclesia quotidie spiritualiter facit quod tunc per Apostolos corporaliter faciebat: nam sacerdotes ejus cum per exorcismi gratiam manum credentibus imponunt, et habitare malignos spiritus in eorum mentibus contradicunt, quid aliud faciunt, nisi daemonia ejiciunt? Et fideles quippe, qui jam saecularia verba derelinquunt, sancta autem mysteria insonant, linguis loquuntur novis; qui dum bonis suis exhortationibus malitiam de alienis cordibus auferunt, serpentes tollunt; et dum pestiferas suasiones audiunt, sed tamen ad operationem pravam minime pertrahuntur, mortiferum est quod bibunt, sed non eis nocebit qui, quoties proximos suos in bono opere infirmari conspiciunt, dum exemplo suae operationis illorum vitam roborant, super aegros manus imponunt ut bene habeant. Quae nimirum miracula tanto majora sunt quanto spiritualia, et quanto per haec non corpora, sed animae suscitantur.
 
-@secao 4 | Vulgata Mc 16,19-20 | atual Mc 16,19-20 | Parma p. 436–441
+@secao 4 | Vulgata Mc 16,19-20 | atual Mc 16,19-20 | Parma p. 436 (Evangelho), p. 441 (comentário)
 @evangelho
 Et Dominus quidem Jesus postquam locutus est eis, assumptus est in caelum, et sedet a dextris Dei. Illi autem profecti, praedicaverunt ubique, Domino cooperante, et sermonem confirmante sequentibus signis.
 

@@ -1,6 +1,6 @@
 @capitulo 9 | Parma p. 386–394
 
-@secao 1 | Vulgata Mc 9,1-7 | atual Mc 9,2-8 | Parma p. 386–388
+@secao 1 | Vulgata Mc 9,1-7 | atual Mc 9,2-8 | Parma p. 386 (Evangelho), p. 386–388 (comentário)
 @evangelho
 Et post dies sex assumpsit Jesus Petrum et Jacobum, et Joannem, et duxit illos in montem excelsum seorsum solos, et transfiguratus est coram ipsis. Et vestimenta ejus facta sunt splendentia et candida nimis velut nix, qualia fullo non potest super terram candida facere. Et apparuit illis Elias cum Moyse, et erant loquentes cum Jesu. Et respondens Petrus ait Jesu: Rabbi, bonum est nos hic esse: et faciamus hic tria tabernacula, tibi unum, et Moysi unum, et Eliae unum. Non enim sciebat quid diceret: erant enim timore exterriti. Et facta est nubes obumbrans eos, et venit vox de nube dicens: Hic est Filius meus carissimus; audite illum. Et statim circumspicientes, neminem amplius viderunt nisi Jesum tantum secum.
 
@@ -87,7 +87,7 @@ Vel hoc significat, quia in gloria videbimus et legem et Prophetas cum ipso loqu
 @trecho Beda | (cap. 37, a med.).
 Et notandum quod sicut, Domino in Jordano baptizato, sic et in monte clarificato, totius sanctae Trinitatis mysterium declaratur: quia gloriam ejus quam in baptismo credentes confitemur in resurrectione videntes collaudabimus. Nec frustra Spiritus sanctus hic in lucida nube, illic apparuit in columba: quia qui nunc simplici corde fidem quam percepit servat, tunc luce apertae visionis quod crediderat contemplabitur. Cum autem fieret vox super Filium, inventus est ipse solus: quia cum manifestaverit ipsum electus, erit Deus omnia in omnibus: immo cum suis per omnia Christus, caput cum corpore splendebit.
 
-@secao 2 | Vulgata Mc 9,8-12 | atual Mc 9,9-13 | Parma p. 386–389
+@secao 2 | Vulgata Mc 9,8-12 | atual Mc 9,9-13 | Parma p. 386 (Evangelho), p. 388–389 (comentário)
 @evangelho
 Et descendentibus illis de monte praecepit illis ne cuiquam quae vidissent, narrarent nisi cum Filius hominis a mortuis resurrexerit: et verbum continuerunt apud se, conquirentes quid esset, Cum a mortuis resurrexerit. Et interrogabant eum, dicentes: quid ergo dicunt Pharisaei, et Scribae, quia Eliam oportet venire primum? Qui respondens ait illis: Elias cum venerit primo, restituet omnia: et quomodo scriptum est in Filium hominis, ut multa patiatur, et contemnatur. Sed dico vobis, quia et Elias venit, et fecerunt illi quaecumque voluerunt sicut scriptum est de eo.
 
@@ -139,7 +139,7 @@ Erat etiam Joannes redargutor, et zelotes, et eremita ut Elias; non tamen audier
 @trecho Chrysostomus
 Vel aliter. Interrogabant discipuli Jesum: Quomodo scriptum est pati Filium hominis? Ad hoc autem quasi respondens dicit: Sicut ad similitudinem Eliae Joannes venit, et ei mala intulerunt sic secundum Scripturas oportet Filium hominis pati.
 
-@secao 3 | Vulgata Mc 9,13-28 | atual Mc 9,14-29 | Parma p. 386–391
+@secao 3 | Vulgata Mc 9,13-28 | atual Mc 9,14-29 | Parma p. 386 (Evangelho), p. 389–391 (comentário)
 @evangelho
 Et veniens ad discipulos suos, vidit turbam magnam circa eos, et scribas conquirentes cum illis. Et confestim omnis populus videns Jesum, stupefactus est, et expaverunt, et accurrentes salutabant eum. Et interrogavit eos: Quid inter vos conquiritis? Et respondens unus de turba dixit: Magister, attuli filium meum ad te habentem spiritum mutum, qui ubicumque eum apprehenderit, allidit illum, et spumat, et stridet dentibus, et arescit. Et dixi discipulis tuis ut ejicerent illum; et non potuerunt. Qui respondens eis, dixit: O generatio incredula, quamdiu apud vos ero; quamdiu vos patiar? Afferte illum ad me. Et attulerunt eum. Et cum vidisset eum, statim spiritus conturbavit illum; et elisus in terram volutabatur spumans. Et interrogavit patrem ejus: Quantum temporis est ex quo ei hoc accidit? At ille ait, Ab infantia: et frequenter eum in ignem, et in aquam misit, ut eum perderet. Sed si quid potes, adjuva nos, misertus nostri. Jesus autem ait illi. Si potes credere, omnia possibilia sunt credenti. Et continuo exclamans pater pueri cum lacrymis ajebat: Credo, Domine: adjuva incredulitatem meam. Et cum vidisset Jesus concurrentem turbam, comminatus est spiritui immundo, dicens illi: Surde et mute spiritus, ergo praecipio tibi, exi ab eo, et amplius ne introeas in eum. Et exclamans, et multum discerpens eum, exiit ab eo, et factus est. sicut mortuus; ita ut multi dicerent, quia mortuus est. Jesus autem tenens manum ejus elevavit eum; et surrexit. Et cum introisset in domum, discipuli ejus secreto interrogabant eum: Quare nos non potuimus ejicere? Et dixit illis: Hoc genus in nullo potest exire, nisi in oratione, et jejunio.
 
@@ -257,7 +257,7 @@ Dum autem docet Dominus Apostolos quomodo daemon nequissimus debeat expelli, omn
 @trecho Hieronymus | (super Hoc genus daemoniorum).
 Vel stultitia, quae ad luxuriam carnis pertinet, sanatur; ira, et ignavia oratione depellitur. Medicina cujusque vulneris adhibenda est ei. Non sanat oculum quod calcaneo adhibetur. Jejunio passiones corporis et oratione pestes sanandae sunt mentis.
 
-@secao 4 | Vulgata Mc 9,29-36 | atual Mc 9,30-37 | Parma p. 386–392
+@secao 4 | Vulgata Mc 9,29-36 | atual Mc 9,30-37 | Parma p. 386 (Evangelho), p. 391–392 (comentário)
 @evangelho
 Et inde profecti praetergrediebantur Galilaeam: nec volebat quemquam scire; docebat autem discipulos suos, et dicebat illis, quoniam Filius hominis tradetur in manus hominum, et occident eum; et occisus, tertia die resurget. At illi ignorabant verbum, et timebant interrogare eum. Et venerunt Capharnaum. Qui cum domi essent, interrogabat eos: Quid in via tractabatis? At illi tacebant: siquidem in via inter se disputaverant quis eorum major esset. Et residens vocavit duodecim, et ait illis: Si quis vult primus esse, erit omnium novissimus, et omnium minister. Et accipiens puerum statuit eum in medio eorum; quem cum complexus esset, ait illis: Quisquis unum ex hujusmodi pueris receperit in nomine meo, me recipit; et quicumque me susceperit, non me suscipit, sed eum qui misit me.
 
@@ -309,9 +309,9 @@ In quo vel simpliciter pauperes Christi ab his qui volunt esse majores, pro ejus
 @trecho Theophylactus | (a medio Comm.).
 Vide quantum valet humilitas, Patris namque, et filii inhabitationem meretur, et etiam Spiritus sancti.
 
-@secao 5 | Vulgata Mc 9,37-41 | atual Mc 9,38-42 | Parma p. 386–393
+@secao 5 | Vulgata Mc 9,37-41 | atual Mc 9,38-42 | Parma p. 386 (Evangelho), p. 392–393 (comentário)
 @evangelho
-Respondit illi Joannes dicens: Magister, vidimus quemdam in nomine tuo ejicientem daemonia qui non sequitur nos, et prohibuimus eum. Jesus autem ait: Nolite prohibere eum: nemo est enim qui faciat virtutem in nomine meo, et possit cito male loqui de me: qui enim non est adversum vos, pro vobis est. Quisquis enim potum dederit vobis calicem aquae frigidae in nomine meo, quia Christi estis, amen dico vobis non perdet mercedem suam; et quisquis scandalizaverit unum ex his pusillis credentibus in me, bonum est ei magis si circumdaretur mola asinaria collo ejus, et in mare
+Respondit illi Joannes dicens: Magister, vidimus quemdam in nomine tuo ejicientem daemonia qui non sequitur nos, et prohibuimus eum. Jesus autem ait: Nolite prohibere eum: nemo est enim qui faciat virtutem in nomine meo, et possit cito male loqui de me: qui enim non est adversum vos, pro vobis est. Quisquis enim potum dederit vobis calicem aquae frigidae in nomine meo, quia Christi estis, amen dico vobis non perdet mercedem suam; et quisquis scandalizaverit unum ex his pusillis credentibus in me, bonum est ei magis si circumdaretur mola asinaria collo ejus, et in mare mitteretur.
 
 @trecho Beda | (cap. 39 super Magister, vidimus).
 Joannes praecipua devotione Dominum amans, excludendum beneficio putavit eum qui non recte utatur officio: unde dicitur: Respondit illi Joannes dicens?. Magister, vidimus quemdam in nomine tuo ejicientem daemonia, qui non sequitur nos, et prohibuimus eum.
@@ -364,7 +364,7 @@ Notandum tamen, quod in nostro bono opere aliquando cavendum est scandalum proxi
 @trecho Gregorius | in Pastor. (1 par. cap. 2).
 Mystice autem in mola asinaria saecularis vitae circuitus, ac labor exprimitur, et per profundum maris extrema damnatio designatur. Qui ergo ad sanctitatis speciem deductus, vel verbo ceteros destruit, vel exemplo; melius profecto erat ut hunc ad mortem sub exteriore habitu terrena acta constringerent, quam sacra officia in culpa ceteris imitabilem demonstrarent: quia nimirum si solus caderet, utcumque hunc tolerabilior inferni poena cruciaret.
 
-@secao 6 | Vulgata Mc 9,42-49 | atual Mc 9,43-50 | Parma p. 386–394
+@secao 6 | Vulgata Mc 9,42-49 | atual Mc 9,43-50 | Parma p. 386 (Evangelho), p. 393–394 (comentário)
 @evangelho
 Et si scandalizaverit te manus tua, abscinde illam. Bonum est tibi debilem introire in vitam, quam duas manus habentem ire in gehennam, in ignem inextinguibilem, ubi vermis eorum non moritur, et ignis non extinguitur. Et si pes tuus te scandalizat, amputa illum. Bonum est tibi claudum introire in vitam aeternam, quam duos pedes habentem mitti in gehennam ignis inextinguibilis, ubi vermis eorum non moritur, et ignis non extinguitur. Quod si oculus tuus scandalizat te, ejice illum. Bonum est tibi luscum introire in regnum Dei, quam duos oculos habentem mitti in gehennam ignis, ubi vermis eorum non moritur, et ignis non extinguitur. Omnis enim igne salietur, et omnis victima sale salietur. Bonum est sal. Quod si sal insulsum fuerit, in quo illud condietis? Habete in vobis sal, et pacem habete inter vos.
 

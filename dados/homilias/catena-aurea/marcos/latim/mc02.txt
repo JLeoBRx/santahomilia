@@ -1,6 +1,6 @@
 @capitulo 2 | Parma p. 347–352
 
-@secao 1 | Vulgata Mc 2,1-12 | atual Mc 2,1-12 | Parma p. 347–349
+@secao 1 | Vulgata Mc 2,1-12 | atual Mc 2,1-12 | Parma p. 347 (Evangelho), p. 347–349 (comentário)
 @evangelho
 Et iterum intravit Capharnum post dies octo, et auditum est quod in domo esset, et convenerunt multi, ita ut non caperet eos domus neque ad januam, et loquebatur eis verbum. Et venerunt ad eum ferentes paralyticum, qui a quatuor portabatur, et cum non possent offerre eum illi prae turba, nudaverunt tectum ubi erat, et patefacientes submiserunt grabatum, in quo paralyticus jacebat. Cum autem vidisset Jesus fidem illorum, ait paralytico: Fili, dimittuntur tibi peccata tua. Erant autem illic quidam de scribis sedentes, et cogitantes in cordibus suis: Quid hic sic loquitur? Blasphemat. Quis potest dimittere peccata nisi solus Deus? Quo statim cognito Jesus spiritu suo, quia sic cogitarent intra se, dicit illis: Quid ista cogitatis in cordibus vestris? Quid est facilius, dicere paralytico, Dimittuntur tibi peccata tua, an dicere: Surge, tolle grabatum tuum, et ambula? Ut autem sciatis quia Filius hominis habet potestatem in terra dimittendi peccata, ait paralytico: Tibi dico, surge, tolle grabatum tuum, et vade in domum tuam. Et statim surrexit ille, et sublato grabato, abiit inde coram omnibus, ita ut mirarentur omnes, et honorificarent Deum, dicentes, Quia numquam sic vidimus.
 
@@ -70,7 +70,7 @@ Vel patefacto tecto aeger submittitur, quia reseratis Scripturarum mysteriis ad 
 @trecho Theophylactus | (Marc. 2, par. ante med.).
 Oportet etiam grabatum, id est corpus tollere ad operationem boni: tunc enim ad contemplationem pertingere valebimus, ita ut quae in nobis sunt cogitationes dicant, Quoniam nunquam sic vidimus, idest nunquam sic intelleximus, sicut nune a paralysi curati: qui enim a peccatis mundatus est, mundius videt.
 
-@secao 2 | Vulgata Mc 2,13-17 | atual Mc 2,13-17 | Parma p. 347–350
+@secao 2 | Vulgata Mc 2,13-17 | atual Mc 2,13-17 | Parma p. 347 (Evangelho), p. 349–350 (comentário)
 @evangelho
 Et egressus est rusus ad mare, omnisque turba veniebat ad eum, et docebat eos. Et cum praeteriret, vidit Levi Alphaei sedentem ad telonium, et ait illi Sequere me, et suergens secutus est eum. Et factum est cum accumberet in domo illius, multi publicani, et peccatores simul discumbebant cum Jesu, et discipulis ejus: erant enim multi, qui sequebantur eum et scribae et pharisaei videntes quia manducaret cum publicanis et peccatoribus, dixerunt discipulsi ejus: Quare cum publicanis et peccatoribus manducat et bibit magister vester? Hoc audito Jesus, ait illis: Non necesse habent sani medico, sed qui male habent. Non enim veni vocare justos sed peccatores.
 
@@ -104,7 +104,7 @@ Pharisaei autem hoc arguunt, quasi puros se facientes: unde sequitur: Et Pharisa
 @trecho Beda | (cap. 12 in Marc. super illud Videntes Pharisaei).
 Si per Matthaei electionem et vocationem publicanorum, fides exprimitur Gentium, quae prius mundi lucris inhiabant: profecto supercilium Scribarum et Pharisaeorum, Judaeorum invidiam insinuat, qui de Gentium salute torquentur. Sequitur: Hoc audito Jesus ait illis: Non necesse habent sani medico, sed qui male habent. Sugillat Scribas et Pharisaeos, qui justos se putantes, peccatorum consortia declinabant. Seipsum medicum dicit, qui miro medicandi genere vulneratus est propter iniquitates nostras, et ejus livore sanati sumus: sanos autem, et justos appellat eos, qui suam justitiam nolentes statuere, justitiae Dei sunt subjecti; porro male habentes, et peccatores vocat eos qui suae fragilitatis conscientia devicti, nec per legem se justificari posse videntes, Christi gratiae poenitendo colla submittunt: unde subditur: Non enim veni vocare justos, sed peccatores: non quidem ut maneant peccatores, ut ad poenitentiam convertantur.
 
-@secao 3 | Vulgata Mc 2,18-22 | atual Mc 2,18-22 | Parma p. 347–351
+@secao 3 | Vulgata Mc 2,18-22 | atual Mc 2,18-22 | Parma p. 347 (Evangelho), p. 350–351 (comentário)
 @evangelho
 Et erant discipuli Joannis et pharisacorum jejunantes; et veniunt, et dicunt illi: Quare discipulis Joannis et pharisaeorum jejunant; tui autem discipuli non jejunant? Et ait illis Jesus: Numquid possunt filii nuptiarum, quamdiu sponsus cum illis est, jejunare? Quanto tempore habent secum sponsum, non possunt jejunare. Venient autem dies cum auferetur ab eis sponsus, et tunc jejunabunt in illis diebus. Nemo assumentum panni rudis assuit vestimento veteri: alioquin aufert supplementum novum a veteri, et major scissura fit. Et nemo mittit vinum novum in utres veteres: alioquin disrumpet vinum utres, et vinum effundetur et utres peribunt. Sed vinum novum in utres novos mitti debet.
 
@@ -159,7 +159,7 @@ Vel aliter. Discipuli veteribus vestimentis assimilati sunt propter eorum mentis
 @trecho Beda | (cap. 12 in Marc.).
 Neque conveniens erat novum pannum assuere, quod est aliqua particula doctrinae, quae ad novae vitae temperantiam pertinet, quae generale docet jejunium ab omni laetitia temporalium delectationum: quia si hoc fiat, et doctrina scinditur, et non convenit vetustati. Vestimento autem novo bona opera, quae foris aguntur, insinuantur; vino autem novo fervor fidei, spei et caritatis, quo intus reformamur, exprimitur.
 
-@secao 4 | Vulgata Mc 2,23-28 | atual Mc 2,23-28 | Parma p. 347–352
+@secao 4 | Vulgata Mc 2,23-28 | atual Mc 2,23-28 | Parma p. 347 (Evangelho), p. 351–352 (comentário)
 @evangelho
 Et factum est iterum cum Dominus sabbatis ambularet per sata, et discipuli ejus coeperunt progredi, et vellere spicas. Pharisaei autem dicebant ei: Ecce quid faciunt discipuli tui sabbatis quod non licet. Et ait illis, Numquam legistis quid fecerit David quando necessitatem habuit, et esuriit ipse, et qui cum eo erant, quomodo introvit in domum Dei sub Abiathar principe sacerdotum, et panes propositionis manducavit, quos non licebat manducare, nisi solis sacerdotibus, et dedit eis qui cum eo erant? Et dicebat eis; Sabbatum propter hominem factum est et non homo propter sabbatum. Itaque dominus est Filius hominis etiam sabbati.
 

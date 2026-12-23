@@ -1,6 +1,6 @@
 @capitulo 1 | Parma p. 337–347
 
-@secao 1 | Vulgata Mc 1,1-1 | atual Mc 1,1-1 | Parma p. 337–338
+@secao 1 | Vulgata Mc 1,1-1 | atual Mc 1,1-1 | Parma p. 337 (Evangelho), p. 337–338 (comentário)
 @evangelho
 Initium Evangelii Jesu Christi Filii Dei.
 
@@ -16,7 +16,7 @@ Conferendum autem est hoc Evangelii principium principio Matthaei quo ait: «Lib
 @trecho Hilarius | (lib. 2 de Trin. circa medium).
 Non autem solo nomine contestatus est Christum Filium Dei, sed etiam proprietate. Nos (filii Dei sumus; sed non talis hic Filius: hic enim verus et proprius est Filius origine, non adoptione; veritate, non nuncupatione; nativitate, non creatione.
 
-@secao 2 | Vulgata Mc 1,2-3 | atual Mc 1,2-3 | Parma p. 337–339
+@secao 2 | Vulgata Mc 1,2-3 | atual Mc 1,2-3 | Parma p. 337 (Evangelho), p. 338–339 (comentário)
 @evangelho
 Sicut scriptum est in Isaia Propheta: Ecce mitto Angelum meum ante faciem tuam, qui praeparabit viam tuam ante te. Vox clamantis in deserto: Parate viam Domini, rectas facite semitas ejus.
 
@@ -68,7 +68,7 @@ Vel aliter. Parate viam Domini; hoc est, poenitentiam agite, et praedicate: rect
 @trecho Theophylactus | (ibidem).
 Vel via est novum testamentum, semitae vero vetus, quasi attritum: ad viam enim necesse erat praeparari, scilicet ad novum testamentum; veteris autem testamenti semitas rectas fieri oportebat.
 
-@secao 3 | Vulgata Mc 1,4-8 | atual Mc 1,4-8 | Parma p. 337–340
+@secao 3 | Vulgata Mc 1,4-8 | atual Mc 1,4-8 | Parma p. 337 (Evangelho), p. 339–340 (comentário)
 @evangelho
 Fuit Joannes in deserto baptizans, et praedicans baptismum poenitentiae in remissionem peccatorum. Et egrediebatur ad eum omnis Judaea regio, et Hierosolymitae universi, et baptizabantur ab illo in Jordanis flumine, confitentes peccata sua. Et erat Joannes vestitus pilis camelorum, et zona pellicea circa lumbos ejus, et locustas, et mel silvestre edebat, et praedicabat dicens: Veniet fortior me post me, cujus non sum dignus procumbens solvere corrigiam calceamentorum ejus. Ego baptizo vos aqua, ille vero baptizabit vos Spiritu sancto.
 
@@ -132,7 +132,7 @@ Quid enim interest inter aquam et Spiritum sanctum qui ferebatur super aquas? Aq
 @trecho Beda | (Marc. 1, cap. 3 secundum Bedam).
 Baptizamur autem a Domino in Spiritu sancto, non solum cum in die baptismatis fonte vitae in remissionem peccatorum abluimur, verum etiam quotidie per gratiam ejusdem Spiritus ad agenda quae Deo placent accendimur.
 
-@secao 4 | Vulgata Mc 1,9-11 | atual Mc 1,9-11 | Parma p. 337–341
+@secao 4 | Vulgata Mc 1,9-11 | atual Mc 1,9-11 | Parma p. 337 (Evangelho), p. 340–341 (comentário)
 @evangelho
 Et factum est in diebus illis, venit Jesus a Nazareth Galilaeae, et baptizatus est a Joanne in Jordane. Et statim ascendens de aqua, vidit caelos apertos, et Spiritum sanctum tamquam columbam descendentem, et manentem in ipso: et vox facta est de caelis: Tu es Filius meus dilectus, in te complacui.
 
@@ -172,7 +172,7 @@ Nos quoque vox eadem docuit aquam ablutionis, et Spiritum sanctificationis Dei p
 @trecho Hieronymus | (super Et factum est in diebus illis).
 Moraliter et nos de volubilitate mundi, odore florum, et munditie tracti cum adolescentulis post sponsum currimus, et baptismi sacramento de duobus fontibus dilectionis Dei et proximi, gratia remissionis abluimur, et ascendentes spe caelestia secreta mundi cordis oculis intuemur. Dehinc Spiritum sanctum spiritu contrito et humiliato cum simplici corde descendentem ad mansuetos, et cum caritate nunquam cadente manentem suscipimus. Et vox Domini de caelis ad nos a Deo dilectos dirigitur: «Beati pacifici, quoniam filii Dei vocabuntur:» Matth. 5, tunc in nobis complacet Pater cum Filio, et Spiritu sancto quando efficimur unus spiritus cum Deo.
 
-@secao 5 | Vulgata Mc 1,12-13 | atual Mc 1,12-13 | Parma p. 337–342
+@secao 5 | Vulgata Mc 1,12-13 | atual Mc 1,12-13 | Parma p. 337 (Evangelho), p. 341–342 (comentário)
 @evangelho
 Et statim Spiritus expulit eum in desertum. Et erat in deserto quadraginta diebus, et quadraginta noctibus, et tentabatur a satana; eratque cum bestiis, et Angeli ministrabant illi.
 
@@ -200,7 +200,7 @@ Considerandum etiam, quod Christus inter bestias commoratur ut homo, sed ministe
 @trecho Hieronymus | (super Factus est in diebus illis).
 Vel tunc bestiae pacatae nobiscum sunt, sicut in arca animalia munda cum immundis, cum caro non concupiscit adversus spiritum: post hoc Angeli ministri mittuntur nobis, ut responsa, et solatia cordibus vigilantibus dent.
 
-@secao 6 | Vulgata Mc 1,14-15 | atual Mc 1,14-15 | Parma p. 337–342
+@secao 6 | Vulgata Mc 1,14-15 | atual Mc 1,14-15 | Parma p. 337 (Evangelho), p. 342 (comentário)
 @evangelho
 Postquam autem traditus est Joannes, venit Jesus in Galilaeam praedicans Evangelium regni Dei, dicens: Quoniam impletum est tempus, et appropinquabit regnum Dei, poenitemini, et credite Evangelio.
 
@@ -234,7 +234,7 @@ Sequitur: Poenitemini.
 @trecho Hieronymus | (super Poenitemini, et credite Evangelio).
 Poenitentiam enim agit qui vult aeterno bono, scilicet regno Dei, adhaerere. Qui enim designat nucleum, frangit nucem. Amaritudinem radicis, dulcedo pomi compensat; periculum maris, spes lucri delectat; dolorem medicinae, spes salutis mitigat. Praeconia autem Christi illi narrare digne possunt qui ad palmam indulgentiae meruerunt pervenire: et ideo postquam dixit, Poenitemini, subjunxit, Et credite Evangelio: nam nisi credideritis, non intelligetis. Poenitemini igitur, et credite; idest, renuntiate operibus mortuis: quid enim prodest credere sine bonis operibus? Non tamen bonorum operum meritum adducit ad fidem; sed fides incipit, ut bona opera consequantur.
 
-@secao 7 | Vulgata Mc 1,16-20 | atual Mc 1,16-20 | Parma p. 337–343
+@secao 7 | Vulgata Mc 1,16-20 | atual Mc 1,16-20 | Parma p. 337 (Evangelho), p. 342–343 (comentário)
 @evangelho
 Et praeteriens secus mare Galilaeae, vidit Simonem, et Andream fratrem ejus mittentes retia in mare: erant enim piscatores. Et dixit eis Jesus: Venite post me, et faciam vos fieri piscatores hominum. Et protinus, relictis retibus, secuti sunt eum. Et progressus inde pusillum, vidit Jacobum Zebedaei, et Joannem fratrem ejus, et ipsos componentes retia in navi, et statim vocavit illos. Et relicto patre suo Zebedaeo in navi cum mercenariis, secuti sunt eum.
 
@@ -265,7 +265,7 @@ Mystice autem hac quadriga piscatorum vehimur ad aethera, ut Elias; his quatuor 
 @trecho Theophylactus | (Marc. 1, a med. Comm.).
 Scias item primum hic vocari actionem, deinde contemplationem: Petrus enim activae symbolum est, ferventior enim erat aliis, sicut activa est; Joannes vero contemplationem significat, plus enim de rebus divinis disserit Joannes.
 
-@secao 8 | Vulgata Mc 1,21-22 | atual Mc 1,21-22 | Parma p. 337–343
+@secao 8 | Vulgata Mc 1,21-22 | atual Mc 1,21-22 | Parma p. 337 (Evangelho), p. 343 (comentário)
 @evangelho
 Et ingrediuntur Capharnaum, et statim sabbatis ingressus in synagogam docebat eos. Et stupebant super doctrina ejus: erat enim docens eos quasi potestatem habens, et non sicut scribae.
 
@@ -278,7 +278,7 @@ A Nazareth recedens. In die autem sabbati, quando scribae congregabantur, tunc d
 @trecho Beda | (cap. 6, in Marc. 1).
 Scribae etiam docebant populos quae scripta sunt in Moyse et Prophetis; Jesus vero quasi Deus et Dominus ipsius Moysi pro libertate voluntatis suae, vel ea quae minus videbantur, addebat in lege, vel commutans praedicabat populis, ut in Matthaeo legimus cap. 5. «Dictum est antiquis... ego autem dico vobis.»
 
-@secao 9 | Vulgata Mc 1,23-28 | atual Mc 1,23-28 | Parma p. 337–344
+@secao 9 | Vulgata Mc 1,23-28 | atual Mc 1,23-28 | Parma p. 337 (Evangelho), p. 343–344 (comentário)
 @evangelho
 Et erat in synagoga eorum homo in spiritu immundo et exclamavit dicens: Quid nobis, et tibi Jesu Nazarene? Venisti ante tempus perdere nos? Scio quod sis Sanctus Dei. Et comminatus est ei Jesus dicens: Obmutesce, et exi de homine. Et discerpens eum spiritus immundus et exclamans voce magna, exiit ab eo. Et mirati sunt omnes, ita ut conquirerent inter se dicentes: Quidnam est hoc? Quaenam doctrina haec nova? Quia in potestate etiam spiritibus immundis imperat, et obediunt ei. Et processit rumor ejus statim in omnem regionem Galilaeae: quoniam invidia diaboli mors intravit in orbem terrarum contra ipsum.
 
@@ -330,7 +330,7 @@ Ea enim quae homines multum mirantur prompte divulgant: quia «ex abundantia cor
 @trecho Hieronymus | (super Ingrediuntur Capharnaum).
 Mystice autem Capharnaum villa consolationis interpretatur, sabbatum autem requies. Homo in spiritu immundo requie, et consolatione sanatur, ut locus et tempus congruant saluti. Homo in spiritu immundo genus humanum est, in quo immunditia regnavit ab Adam usque ad Moysen: nam sine lege peccaverunt, sine lege perierunt. Qui sciens Sanctum Dei, obmutescere jubetur, dum scientes quidem Deum, non sicut Deum glorificaverunt, sed servierunt potius creaturae quam creatori. Spiritus discerpens hominem exiit ab eo. Appropinquante salute, appropinquavit tentatio: Pharao dimissurus Israel persequitur Israel; diabolus contemptus surgit in scandala.
 
-@secao 10 | Vulgata Mc 1,29-31 | atual Mc 1,29-31 | Parma p. 337–345
+@secao 10 | Vulgata Mc 1,29-31 | atual Mc 1,29-31 | Parma p. 337 (Evangelho), p. 344–345 (comentário)
 @evangelho
 Et protinus egredientes de synagoga venerunt in domum Simonis et Andraeae, cum Jacobo, et Joanne. Decumbebat autem socrus Simonis febricitans: qui statim dicunt ei de illa. Et accedens elevavit eam, apprehensa manu ejus: et continuo dimisit eam febris, et ministrabat eis.
 
@@ -358,7 +358,7 @@ Febris enim intemperantiam significat, de qua nos filii synagogae per manum disc
 @trecho Theophylactus | (ut supra).
 Febricitat autem qui irascitur, ut ex ira manus effrenatus extendat; sed si ratio retineat manum ejus, surgit, et sic ratio ministrat.
 
-@secao 11 | Vulgata Mc 1,32-34 | atual Mc 1,32-34 | Parma p. 337–345
+@secao 11 | Vulgata Mc 1,32-34 | atual Mc 1,32-34 | Parma p. 337 (Evangelho), p. 345 (comentário)
 @evangelho
 Vespere autem facto, cum occidisset sol, afferebant ad eum omnes male habentes, et daemonia habentes; et erat omnis civitas congregata ad januam. Et curavit multos, qui vexabantur variis languoribus, et daemonia multa ejiciebat, et non sinebat ea loqui, quoniam sciebant eum.
 
@@ -395,7 +395,7 @@ Mystice autem solis occubitus passionem, mortemque significat illius qui dixit J
 @trecho Hieronymus | (Marc. 1, super Et erat omnis civitas).
 Janua autem regni moraliter poenitentia est cum fide, quae operatur salutem languoribus variis: varia etenim sunt vitia quibus languescit civitas mundi.
 
-@secao 12 | Vulgata Mc 1,35-39 | atual Mc 1,35-39 | Parma p. 337–346
+@secao 12 | Vulgata Mc 1,35-39 | atual Mc 1,35-39 | Parma p. 337 (Evangelho), p. 345–346 (comentário)
 @evangelho
 Et diluculo valde surgens abiit in desertum locum, ibique orabat. Et prosecutus est eum Simon, et qui cum illo erant Et cum venissent ad eum, dixerunt ei: Quia omnes quaerunt te. Et ait illis: Eamus in proximos vicos, et civitates, ut et ibi praedicem: ad hoc enim veni. Et erat praedicans in synagogis eorum in omni Galilaea, et daemonia ejiciens.
 
@@ -438,7 +438,7 @@ Doctrinae autem operationem immiscuit: praedicans enim posmodum fugavit daemonia
 @trecho Beda | (Marc. 1, cap. 8, secundum ord. Bedae).
 Mystice autem si occasu solis mors exprimitur Salvatoris, quare non diluculo redeunte resurrectio ejus indicetur? Cujus manifesta luce abiit in desertum Gentium, ibique in suis fidelibus orabat, quia corda eorum per gratiam sancti Spiritus ad virtutem orationis excitabat.
 
-@secao 13 | Vulgata Mc 1,40-45 | atual Mc 1,40-45 | Parma p. 337–347
+@secao 13 | Vulgata Mc 1,40-45 | atual Mc 1,40-45 | Parma p. 337 (Evangelho), p. 346–347 (comentário)
 @evangelho
 Et venit ad eum leprosus deprecans eum, et genuflexo dixit: Si vis, potes me mundare. Jesus autem misertus ejus, extendit manum suam, et tangens eum ait illi: Volo: mundare. Et cum dixisset, statim discessit ab eo lepra, et mundatus est. Et comminatus est ei; statimque ejecit illum, et dixit ei: Vide nemini dixeris; sed vade, ostende te principi sacerdotum, et offer pro emundatione tua quae praecepit Moyses in testimonium illis. At ille egressus coepit praedicare, et diffamare sermonem, ita ut jam non posset manifeste introire in civitatem, sed foris in desertis locis esset. Et conveniebant ad eum undique.
 

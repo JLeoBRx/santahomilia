@@ -1,6 +1,6 @@
 @capitulo 15 | Parma p. 429–436
 
-@secao 1 | Vulgata Mc 15,1-5 | atual Mc 15,1-5 | Parma p. 429–430
+@secao 1 | Vulgata Mc 15,1-5 | atual Mc 15,1-5 | Parma p. 429 (Evangelho), p. 430 (comentário)
 @evangelho
 Et confestim mane consilium facientes summi sacerdotes cum senioribus et scribis et universo concilio, vincientes Jesum, duxerunt et tradiderunt Pilato. Et interrogavit eum Pilatus: Tu es rex Judaeorum? At ille respondens, ait illi, Tu dicis. Et accusabant eum summi sacerdotes in multis. Pilatus autem rursum interrogavit eum, dicens: Non respondes quidquam? Vides in quantis te accusant? Jesus autem nihil amplius respondit, ita ut miraretur Pilatus.
 
@@ -34,7 +34,7 @@ Ethnicus quidem est qui condemnat Jesum; sed causam refert in populum Judaeorum.
 @trecho Theophylactus | (non procul a princ. Comm.).
 Mirabatur autem Pilatus: quia cum legis doctor esset, et eloquens, et potens responsione sua eorum accusationes infringere, non respondebat quicquam, sed magis accusationes viriliter sustinebat.
 
-@secao 2 | Vulgata Mc 15,6-15 | atual Mc 15,6-15 | Parma p. 429–431
+@secao 2 | Vulgata Mc 15,6-15 | atual Mc 15,6-15 | Parma p. 429 (Evangelho), p. 430–431 (comentário)
 @evangelho
 Per diem autem festum solebat dimittere illis unum ex vinctis quemcumque petiissent. Erat autem qui dicebatur Barabbas, qui cum seditiosis erat vinctus, qui in seditione fecerat homicidium. Et cum ascendisset turba, coepit rogare, sicut semper faciebat illis. Pilatus autem respondit eis, et dixit: Vultis dimittam vobis regem Judaeorum? Sciebat enim quod per invidiam tradidissent eum summi sacerdotes. Pontifices autem concitaverunt turbam, ut magis Barabbam dimitteret eis. Pilatus autem iterum respondens ait illis: Quid ergo vultis faciam regi Judaeorum? At illi iterum clamaverunt, Crucifige eum. Pilatus vero dicebat illis: Quid enim mali fecit? At illis magis clamabant, Crucifige eum. Pilatus autem volens populo satisfacere, dimisit illis Barabbam, et tradidit Jesum flagellis caesum ut crucifigeretur.
 
@@ -77,7 +77,7 @@ Hic duo hirci adsunt: unus apompaeos, idest emissarius, cum peccato populi in de
 @trecho Beda | (super Pilatus tradidit Jesum flagellatum).
 Jesus autem flagellatus non ab alio quam ab ipso Pilato intelligendus est: scribit namque Joannes cap. 19: «Apprehendit Pilatus Jesum, et flagellavit:» quod quidem ideo fecisse credendus est, ut satiati poenis ac opprobriis ejus, Judoei mortem ultra sitire desisterent.
 
-@secao 3 | Vulgata Mc 15,16-20 | atual Mc 15,16-20 | Parma p. 429–431
+@secao 3 | Vulgata Mc 15,16-20 | atual Mc 15,16-20 | Parma p. 429 (Evangelho), p. 431 (comentário)
 @evangelho
 Milites autem duxerunt eum in atrium praetorii, et convocant totam cohortem, induunt eum purpura, et imponunt ei plectentes spineam coronam, et coeperunt salutare eum, Ave rex Judaeorum. Et percutiebant caput ejus arundine, et conspuebant eum, et ponentes genua, adorabant eum. Et postquam illuserunt ei, exuerunt illum purpura, et induerunt eum vestimentis suis.
 
@@ -111,7 +111,7 @@ Induamus et nos purpuram stolam regalem: quia ut reges ambulare debemus calcante
 @trecho Beda | (super Percutiebant caput ejus).
 Caput autem Christi percutiunt qui eum verum Deum esse negant. Et quia per arundinem scriptura solet confici; quasi arundine caput Christi feriunt qui divinitati illius contradicentes, errorem suum confirmare auctoritate sacrae Scripturae conantur. Spuunt in faciem ejus qui gratiae praesentiam verbis execrandis respuunt. Sunt et hodie qui eum certa fide ut Deum verum adorant; sed perversis actibus verba ejus quasi fabulosa despiciunt, ac promissa verbi illius temporalibus illecebris postponunt. Sicut autem Caiphas nescius dixit Joan. 11: «Oportet unum hominem mori pro populo;» sic milites nescientes faciunt.
 
-@secao 4 | Vulgata Mc 15,20-28 | atual Mc 15,20-28 | Parma p. 429–433
+@secao 4 | Vulgata Mc 15,20-28 | atual Mc 15,20-28 | Parma p. 429 (Evangelho), p. 431–433 (comentário)
 @evangelho
 Et educunt illum, ut crucifigerent eum. Et angariaverunt praetereuntem quempiam Simonem Cyrenaeum venientem de villa, patrem Alexandri et Rufi, ut tolleret crucem ejus. Et perducunt illum in Golgotha locum, quod est interpretatum Calvariae locus. Et dabant ei bibere myrrhatum vinum, et non accepit. Et crucifigentes eum, diviserunt vestimenta ejus, mittentes sortem super eis, quis quid tolleret. Erat autem hora tertia, et crucifixerunt eum. Et erat titulus causae ejus inscriptus, rex Judaeorum. Et cum eo crucifigunt duos latrones: unum a dextris, et alium a sinistris ejus. Et impleta est Scriptura quae dicit: Et cum iniquis reputatus est.
 
@@ -202,7 +202,7 @@ Mystice autem latrones qui cum Domino crucifixi sunt, significant eos qui sub fi
 @trecho Theophylactus | (circa med. Comment.).
 Vel aliter. Indicium erant duo latrones duorum populorum, scilicet Judaici et Gentilis: ambo namque iniqui: Gentilis quidem tamquam legem naturalem praetergrediens; Judaicus vero scriptam legem quam ei tradiderat Dominus; sed Gentilis poenitens, Judaicus usque in finem blasphemus: in quorum medio crucifigitur Dominus: ipse enim est lapis angularis nos conjungens.
 
-@secao 5 | Vulgata Mc 15,29-32 | atual Mc 15,29-32 | Parma p. 429–434
+@secao 5 | Vulgata Mc 15,29-32 | atual Mc 15,29-32 | Parma p. 429 (Evangelho), p. 433–434 (comentário)
 @evangelho
 Et praetereuntes blasphemabant eum, moventes capita sua, et dicentes: Vah qui destruis templum Dei, et in tribus diebus reaedificas. Salvum fac temetipsum, descendens de cruce. Similiter et summi sacerdotes illudentes ad alterutrum cum scribis dicebant. Alios salvos fecit, seipsum non potest salvum facere. Christus rex Israel descendat nunc de cruce, ut videamus et credamus. Et qui cum eo crucifixi erant, conviciabantur ei.
 
@@ -227,7 +227,7 @@ Quomodo hoc verum est, quandoquidem unus eorum conviciatus est, secundum Lucae t
 @trecho Theophylactus | (super Similiter et qui cum eo crucifixi fuerant).
 Vel duo a principio conviciabantur ei; deinde unus cognoscens ipsum innocentem, increpat alterum blasphemantem.
 
-@secao 6 | Vulgata Mc 15,33-37 | atual Mc 15,33-37 | Parma p. 429–435
+@secao 6 | Vulgata Mc 15,33-37 | atual Mc 15,33-37 | Parma p. 429 (Evangelho), p. 434–435 (comentário)
 @evangelho
 Et facta hora sexta, tenebrae factae sunt super totam terram usque in horam nonam. Et hora nona exclamavit Jesus voce magna, dicens: Eli, Eli lammasabactani: quod est interpretatum: Deus meus, Deus meus, ut quid dereliquisti me? Et quidam de circumstantibus dicebant; Ecce Eliam vocat. Currens autem unus, et implens spongiam aceto, circumponensque calamo, potum dabat ei, dicens: Sinite, videamus si veniat Elias ad deponendum eum. Jesus autem emissa voce magna, expiravit
 
@@ -267,7 +267,7 @@ Infirmata autem carne, vox invaluit divina, quae dicit: «Aperite mihi portas ju
 @trecho Theophylactus | (ibidem).
 Et qui morti dominatur et praecipit, sicut Dominus potestative expirat. Qualis autem haec vox fuerit, Lucas declarat cap. 23: «Pater (inquit) in manus tuas commendo Spiritum meum.» Etenim Christus ex tunc per hoc nobis voluit declarare quod sanctorum animae in manus Dei ascendunt: nam prius ab inferis omnium animae tenebantur, donec venit qui praedicavit captivis remissionem.
 
-@secao 7 | Vulgata Mc 15,38-41 | atual Mc 15,38-41 | Parma p. 429–435
+@secao 7 | Vulgata Mc 15,38-41 | atual Mc 15,38-41 | Parma p. 429–430 (Evangelho), p. 435 (comentário)
 @evangelho
 Et velum templi scissum est in duo, a summo usque deorsum. Videns autem Centurio, qui ex adverso stabat, quia sic clamans expirasset, ait: Vere hic homo Filius Dei erat. Erant autem et mulieres de longe aspicientes, inter quas erat Maria Magdalene et Maria Jacobi minoris et Joseph mater, et Salome; et cum esset in Galilaea, sequebantur eum, et ministrabant ei. et aliae multae, quae simul cum eo ascenderant Hierosolymam.
 
@@ -298,7 +298,7 @@ Jacobum autem minorem dicit Jacobum Alphaei, qui et frater Domini dicebatur, eo 
 @trecho Hieronymus | (super Erant autem mulieres de longe).
 Sicut non excluditur muliebris sexus a salute per Mariam Virginem; ita non repellitur a mysterio crucis scientia et resurrectionis per viduam Mariam Magdalenam et ceteras matres.
 
-@secao 8 | Vulgata Mc 15,42-47 | atual Mc 15,42-47 | Parma p. 430–436
+@secao 8 | Vulgata Mc 15,42-47 | atual Mc 15,42-47 | Parma p. 430 (Evangelho), p. 435–436 (comentário)
 @evangelho
 Et cum jam sero esset factum, quia erat parasceve, quod est ante sabbatum, venit Joseph ab Arimathaea nobilis decurio, qui et ipse erat expectans regnum Dei. Et audacter introivit ad Pilatum, et petiit corpus Jesu. Pilatus autem mirabatur, si jam obiisset. Et accersito Centurione, interrogavit eum, si jam mortuus esset. Et cum cognovisset a Centurione, donavit corpus Joseph. Joseph autem mercatus sindonem, et deponens eum, involvit in sindone, et posuit eum in monumento quod erat excisum de petra, et advolvit lapidem ad ostium monumenti. Maria autem Magdalene et Maria Joseph aspiciebant ubi poneretur.
 

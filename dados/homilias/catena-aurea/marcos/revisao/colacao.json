@@ -1,10 +1,10 @@
 {
  "estatisticas": {
-  "so_a_base": 791,
-  "decisao": 1552,
-  "unanime": 75537,
+  "so_a_base": 840,
+  "decisao": 1561,
+  "pontuacao": 2775,
+  "unanime": 75535,
   "maioria": 15618,
-  "pontuacao": 2772,
   "lexico": 255,
   "autor": 1408,
   "parma_no_empate": 61,
@@ -17,11 +17,11 @@
   "fecho_repetido": 28,
   "mare_marc": 5,
   "metade_tirada": 17,
-  "tirada": 426
+  "tirada": 478
  },
  "decisoes": {
-  "registradas": 1552,
-  "aplicadas": 1552,
+  "registradas": 1561,
+  "aplicadas": 1561,
   "sem_lugar": []
  },
  "duvidas_pendentes": 0,
@@ -653,6 +653,180 @@
  ],
  "linhas_tiradas": [
   {
+   "chave": "l351:700:1431",
+   "texto": "RO",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:769:1431",
+   "texto": "CHE",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:836:1427",
+   "texto": "EE",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:971:1431",
+   "texto": "L6",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:1039:1431",
+   "texto": "CE",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:1107:1433",
+   "texto": "C.",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:1132:1433",
+   "texto": "2",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:1174:1432",
+   "texto": "0o",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:1241:1431",
+   "texto": "9",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:1308:1427",
+   "texto": "v.",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:1343:1431",
+   "texto": "CEoE",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:1416:1433",
+   "texto": "C",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:1483:1427",
+   "texto": "E67",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:1550:1427",
+   "texto": "cro",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:1617:1427",
+   "texto": "E»",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:1687:1427",
+   "texto": "t6»",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:1754:1427",
+   "texto": "E",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:1821:1427",
+   "texto": "P",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:1888:1427",
+   "texto": "CAD",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:1955:1433",
+   "texto": "e",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:1987:1432",
+   "texto": "E",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:2023:1434",
+   "texto": "C65",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:2096:1434",
+   "texto": "373",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:2157:1432",
+   "texto": "EC",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:2294:1432",
+   "texto": "E",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:2364:1427",
+   "texto": "E»",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:2431:1434",
+   "texto": "E",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:2460:1427",
+   "texto": "E",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
+   "chave": "l351:2498:1431",
+   "texto": "ET",
+   "capitulo": null,
+   "pagina": 335
+  },
+  {
    "chave": "l381:2958:1261",
    "texto": "ualeat",
    "capitulo": null,
@@ -849,6 +1023,42 @@
    "texto": "EE",
    "capitulo": null,
    "pagina": 375
+  },
+  {
+   "chave": "l408:0:2253",
+   "texto": "000",
+   "capitulo": null,
+   "pagina": 392
+  },
+  {
+   "chave": "l408:0:2164",
+   "texto": "9o",
+   "capitulo": null,
+   "pagina": 392
+  },
+  {
+   "chave": "l408:0:2134",
+   "texto": "tM",
+   "capitulo": null,
+   "pagina": 392
+  },
+  {
+   "chave": "l408:0:2113",
+   "texto": "o0",
+   "capitulo": null,
+   "pagina": 392
+  },
+  {
+   "chave": "l408:0:2094",
+   "texto": "o",
+   "capitulo": null,
+   "pagina": 392
+  },
+  {
+   "chave": "l408:0:1693",
+   "texto": "2EERNEEEttÉExEDEEEN",
+   "capitulo": null,
+   "pagina": 392
   },
   {
    "chave": "l435:176:271",
@@ -2147,6 +2357,48 @@
    "pagina": 442
   },
   {
+   "chave": "l458:672:2933",
+   "texto": "um",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:766:2928",
+   "texto": "Ju",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:851:2924",
+   "texto": "Ai.",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:927:2931",
+   "texto": "94",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:968:2923",
+   "texto": "i",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1303:2920",
+   "texto": "j2n",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1367:2922",
+   "texto": "(PTS",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
    "chave": "l458:427:2970",
    "texto": "9",
    "capitulo": null,
@@ -2179,6 +2431,66 @@
   {
    "chave": "l458:1400:2965",
    "texto": "trap",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:16:3066",
+   "texto": "Ere",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:180:3086",
+   "texto": ":",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:304:3070",
+   "texto": "m",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:446:3070",
+   "texto": "y",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:592:3054",
+   "texto": "dra",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:723:3074",
+   "texto": "n",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1040:3071",
+   "texto": ":",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1174:3069",
+   "texto": "2",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1311:3077",
+   "texto": "f",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1496:3064",
+   "texto": "TN",
    "capitulo": null,
    "pagina": 442
   },

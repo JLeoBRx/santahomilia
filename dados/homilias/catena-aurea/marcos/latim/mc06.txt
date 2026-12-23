@@ -1,6 +1,6 @@
 @capitulo 6 | Parma p. 368–375
 
-@secao 1 | Vulgata Mc 6,1-6 | atual Mc 6,1-6 | Parma p. 368–369
+@secao 1 | Vulgata Mc 6,1-6 | atual Mc 6,1-6 | Parma p. 368 (Evangelho), p. 368–369 (comentário)
 @evangelho
 Et egressus inde, abiit in patriam suam: et sequebantur eum discipuli sui. Et facto sabbato, coepit in synagoga docere: et multi audientes admirabantur in doctrina ejus, dicentes: Unde huic haec omnia; et quae est sapientia quae data est illi, et virtutes tales quae per manus ejus efficiuntur? Nonne hic est faber filius Mariae, frater Jacobi, et Joseph, et Judae, et Simonis? Nonne et sorores ejus hic nobiscum sunt? Et scandalizabantur in illo. Et dicebat illis Jesus, quia non est Propheta sine honore, nisi in patria sua, et in domo sua, et in cognatione sua. Et non poterat ibi virtutem ullam facere; nisi paucos infirmos impositis manibus curavit; et mirabatur propter incredulitatem eorum.
 
@@ -34,7 +34,7 @@ Sequitur: Et mirabatur propter incredulitatem illorum.
 @trecho Beda | (cap. 23, a med.).
 Non quasi inopinata et improvisa miratur qui novit omnia antequam fiant; sed qui novit occulta cordis, quod mirandum intimare vult hominibus, mirari se coram hominibus ostendit: Judaeorum enim miranda notatur caecitas, qui nec Prophetis suis credere de Christo, nec ipsi inter se nato voluerunt credere Christo. Mystice autem Jesus despicitur in domo, et in patria sua, hoc est in populo Judaeorum; et ideo pauca ihi signa fecit, ne penitus excusabiles ibi fierent. Majora autem signa quotidie in Gentium populo facit, non tam in sanitate corporum quam in animarum salute.
 
-@secao 2 | Vulgata Mc 6,6-13 | atual Mc 6,6-13 | Parma p. 368–370
+@secao 2 | Vulgata Mc 6,6-13 | atual Mc 6,6-13 | Parma p. 368 (Evangelho), p. 369–370 (comentário)
 @evangelho
 Et circuibat castella in circuito docens. Et vocavit duodecim, et coepit eos mittere binos, et dabat illis potestatem spirituum immundorum Et praecepit eis ne quid tollerent in via, nisi virgam tantum, non peram, neque panem, neque in zona aes, sed calceatos sandaliis, et ne indueruntur duabus tunicis. Et dicebat eis: Quocumque introieritis in domum, illic manete donec exeatis inde. Et quicumque non receperint vos, nec audierint vos; exeuntes inde, excutite pulverem de pedibus vestris in testimonium illis. Et exeuntes praedicabant, ut poenitentiam agerent, et daemonia multa ejiciebant, et ungebant oleo multos aegrotos et sanabantur.
 
@@ -86,7 +86,7 @@ Significat etiam gratiam Spiritus sancti, per quam a laboribus transmutamur, et 
 @trecho Beda | (cap. 24, in fin.).
 Unde patet ab ipsis Apostolis hunc sanctae Ecclesiae morem esse traditum, ut energumeni, vel alii quilibet aegroti, ungantur oleo, pontificali benedictione consacrato.
 
-@secao 3 | Vulgata Mc 6,14-16 | atual Mc 6,14-16 | Parma p. 368–371
+@secao 3 | Vulgata Mc 6,14-16 | atual Mc 6,14-16 | Parma p. 368 (Evangelho), p. 370–371 (comentário)
 @evangelho
 Et audivit Herodes rex: manifestum enim factum est nomen ejus: et dicebant, quia Joannes Baptista resurrexit a mortuis, et propterea operantur virtutes in illo; alii autem dicebant, quia Elias est; alii vero dicebant, quia Propheta est, quasi unus ex Prophetis. Quo audito, Herodes ait: Quem ego decollavi Joannem, hic a mortuis resurrexit. 4.
 
@@ -116,7 +116,7 @@ Vel aliter. Sciens Herodes quod Joannem justum existentem sine causa occiderat, 
 @trecho Augustinus | de cons. Evang. (lib. 2, cap. 34).
 In his autem verbis Lucas Marco attestatur, ad hoc dumtaxat quod alii dixerint, non Herodes, Joannem surrexisse; sed haesitantem Lucas cap. 9, commemoravit Herodem, verbaque ejus ita posuit dicentis: «Joannem ego decollavi. Quis autem est iste, de quo audio talia?» Intelligendum est autem post hanc haesitationem confirmasse in animo suo quod ab aliis dicebatur, cum ait pueris suis, sicut Matthaeus narrat cap. 14: «Hic est Joannes Baptista, ipse surrexit a mortuis.» Aut ita pronuntianda sunt haec verba ut haesitantem adhuc indicent; praesertim quia et Marcus, qui superius dixerat ab alii dictum fuisse, quod Joannes a mortuis resurrexerit; in extremo tamen ipsum Herodem dixisse non tacet: Quem ego decollavit Joannem, hic a mortuis resurrexit. Quae item verba duobus modis pronuntiari possunt, ut aut confirmantis, aut dubitantis intelligantur.
 
-@secao 4 | Vulgata Mc 6,17-29 | atual Mc 6,17-29 | Parma p. 368–372
+@secao 4 | Vulgata Mc 6,17-29 | atual Mc 6,17-29 | Parma p. 368 (Evangelho), p. 371–372 (comentário)
 @evangelho
 Ipse enim Herodes misit, ac tenuit Joannem, et vinxit eum in carcere propter Herodiadem uxorem Philippi fratris sui, quia duxerat eam: dicebat enim Joannes Herodi: Non licet tibi habere uxorem fratris tui. Herodias autem insidiabatur illi, et volebat occidere eum, nec poterat. Herodes autem metuebat Joannem, sciens eum virum justum, et sanctum, et custodiebat eum, et audito eo multa faciebat, et libenter eum audiebat. Et cum dies opportunus accidisset, Herodes natalis sui coenam fecit principibus et tribunis, et primis Galilaeae. Cumque introisset filia ipsius Herodiadis, et saltasset, et placuisset Herodi, simulque recumbentibus, rex ait puellae: Pete a me quod vis, et dabo tibi: et Juravit illi: Quia quicquid petieris dabo tibi, licet dimidium regni mei. Quae cum exisset, dixit matri suae. Quid petam? At illa dixit, Caput Joannis Baptistae. Cumque introisset statim cum festinatione ad regem, petivit dicens: Volo ut potinus des mihi in disco caput Joannis Baptistae. Et contristatus est rex, propter jusjurandum, et propter simul discumbentes noluit eam contristare; sed misso spiculatore praecepit afferri caput Joannis in disco, et decollavit eum in carcere. Et attulit caput ejus in disco, et dedit illud puellae, et puella dedit matri suae. Quo audito discipuli ejus venerunt et tulerunt corpus et posuerunt illud in monumento.
 
@@ -198,7 +198,7 @@ Mystice autem Herodes, qui interpretatur pelliceus, populus est Judaeorum; qui h
 @trecho Hieronymus | (Marc. 6, super Quo audito Herodes ait).
 Vel aliter. Caput legis, quod est Christus, de corpore abscinditur proprio, idest Judaico populo, et datur gentili puellae, idest Romanae Ecclesiae, et puella dat matri suae adulterae, idest synagogae crediturae in fine. Corpus Joannis sepelitur, caput in disco collocatur: littera humana tegitur, spiritus in altari honoratur et sumitur.
 
-@secao 5 | Vulgata Mc 6,30-34 | atual Mc 6,30-34 | Parma p. 368–373
+@secao 5 | Vulgata Mc 6,30-34 | atual Mc 6,30-34 | Parma p. 368 (Evangelho), p. 372–373 (comentário)
 @evangelho
 Et convenientes Apostoli ad Jesum, renuntiaverunt ei omnia quae egerant et docuerant. Et ait illis: Venite seorsum in desertum locum, et requiescite pusillum: erant enim qui veniebant, et redibant multi, et nec spatium manducandi habebant. Et ascendentes in navim, abierunt in desertum locum seorsum. Et viderunt eos abeuntes, et cognoverunt multi; et pedestres de omnibus civitatibus cucurrerunt illuc, et praevenerunt eos. Et exiens vidit turbam multam Jesus, et misertus est super eos, quia erant sicut oves non habentes pastorem, et coepit illos docere multa.
 
@@ -244,7 +244,7 @@ Pusilla tamen est hic sanctis requies, longus labor; sed postea dicitur illis ut
 @trecho Beda | (cap. 26).
 Christum autem petentem deserta Gentium, multa fidelium catervae relictis moenibus priscae conversationis sequuntur.
 
-@secao 6 | Vulgata Mc 6,35-44 | atual Mc 6,35-44 | Parma p. 368–374
+@secao 6 | Vulgata Mc 6,35-44 | atual Mc 6,35-44 | Parma p. 368 (Evangelho), p. 373–374 (comentário)
 @evangelho
 Et cum jam hora multa fieret, accesserunt discipuli ejus dicentes: Desertus est locus hic, et jam hora praeterivit: dimitte illos, ut euntes in proximas villas, et vicos, emant sibi cibos quos manducent. Et respondens ait illis: Date illis vos manducare. Et dixerunt ei: Euntes emamus ducentis denariis panes, et dabimus illi manducare. Et dicit eis: Quot pa nes habetis? Ite, et videte. Et cum cognovissent, dicunt Quinque, et duos pisces. Et praecepit illis ut accumbere facerent omnes secundum contubernia super viride fenum. Et discubuerunt in partes per centenos, et per quinquagenos. Et acceptis quinque panibus, et duobus piscibus, intuens in caelum, benedixit, et fregit panes, et dedit discipulis suis, ut ponerent ante eos, et duos pisces divisit omnibus: et manducaverunt omnes et saturati sunt. Et sustulerunt reliquias fragmentorum duodecim cophinos plenos, et de piscibus Erant autem qui manducaverunt quinque millia virorum.
 
@@ -296,7 +296,7 @@ Super fenum autem discumbentes dominicis pascuntur alimentis. qui per continenti
 @trecho Hieronymus | (parum ante fin. Comment. in cap. 6 Marci).
 Vel duodecim cophini pleni fragmentis colliguntur, cum sedent super thronos judicantes duodecim tribus Israel, qui sunt fragmenta Abraham, Isaac et Jacob, quando ex Israel reliquiae salvae
 
-@secao 7 | Vulgata Mc 6,45-52 | atual Mc 6,45-52 | Parma p. 368–375
+@secao 7 | Vulgata Mc 6,45-52 | atual Mc 6,45-52 | Parma p. 368 (Evangelho), p. 374–375 (comentário)
 @evangelho
 Et statim coegit discipulos suos ascendere navim, ut praecederent eum transfretum ad Bethsaidam, dum ipse dimitteret populum. Et cum dimisisset eos, abiit in montem orare. Et cum sero esset, erat navis in medio mari, et ipse solus in terra, et videns eos laborantes in remigando: erat enim ventus contrarius eis: et circa quartam vigiliam noctis, venit ad eos ambulans supra mare, et volebat praeterire eos. At illi ut viderunt eum ambulantem supra mare, putaverunt phantasma esse, et exclamaverunt: omnes enim viderunt eum, et conturbati sunt. Et statim locutus est cum eis, et dixit eis: Confidite: ego sum: nolite timere. Et ascendit ad illos in navim, et cessavit ventus. Et plus magis intra se stupebant: non enim intellexerant de panibus: erat enim cor eorum obcaecatum.
 
@@ -366,7 +366,7 @@ Dicit autem eis: Confidite: ego sum: quia videbimus eum sicuti est. Cessavit aut
 @trecho Beda | (cap. 28, inter med. et fin.).
 In quocumque etiam corde per gratiam sui adest amoris, mox universa vitiorum et adversantis mundi, sive spirituum malignorum bella compressa quiescunt.
 
-@secao 8 | Vulgata Mc 6,53-56 | atual Mc 6,53-56 | Parma p. 368–375
+@secao 8 | Vulgata Mc 6,53-56 | atual Mc 6,53-56 | Parma p. 368 (Evangelho), p. 375 (comentário)
 @evangelho
 Et cum transfretassent, venerunt in terram Genezareth, et applicuerunt. Cumque egressi essent de navi, continuo cognoverunt eum, et percurrentes universam regionem illam, coeperunt in grabatis eos qui se male habebant circumferre ubi audiebant eum esse. Et quocumque introibat in vicos, vel in villas, aut civitates, in plateis ponebant infirmos, et deprecabantur eum ut vel fimbriam vestimenti ejus tangerent. Et quotquot tangebant eum salvi fiebant.
 

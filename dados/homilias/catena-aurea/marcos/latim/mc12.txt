@@ -1,6 +1,6 @@
 @capitulo 12 | Parma p. 408–413
 
-@secao 1 | Vulgata Mc 12,1-12 | atual Mc 12,1-12 | Parma p. 408–409
+@secao 1 | Vulgata Mc 12,1-12 | atual Mc 12,1-12 | Parma p. 408 (Evangelho), p. 408–409 (comentário)
 @evangelho
 Et coepit illis in parabolis loqui. Vineam pastinavit homo, et circumdedit sepem, et fodit lacum, et aedificavit turrim, et locavit eam agricolis, et peregre profectus est. Et misit ad agricolas in tempore servum, ut ab agricolis acciperet de fructu vineae: qui apprehensum eum caeciderunt, et dimiserunt vacuum. Et iterum misit ad illos alium servum; et illum in capite vulneraverunt, et contumeliis affecerunt. Et rursum alium misit; et illum occiderunt, et plures alios, quosdam caedentes, alios vero occidentes. Adhuc ergo unum habens filium carissimum, et illum misit ad eos novissimum, dicens: Quia reverebuntur filium meum. Coloni autem dixerunt ad invicem: Hic est heres: venite, occidamus eum, et nostra erit hereditas. Et apprehendentes eum occiderunt, et ejecerunt extra vineam. Quid ergo faciet dominus vineae? Veniet et perdet colonos et dabit aliis. Nec Scripturam hanc legistis: Lapidem quem reprobaverunt aedificantes, hic factus est in caput anguli? A Domino factum est istud, et est mirabile in oculis nostris? Et quaerebant eum tenere, et timuerunt turbam. Cognoverunt enim quoniam ad eos parabolam hanc dixerit: et relicto eo abierunt.
 
@@ -82,7 +82,7 @@ Vel aliter. Hic lapis reprobus, quem gestat angulus conjungens in coena agnum cu
 @trecho Beda | (super Quaerebant eum tenere).
 Principes autem sacerdotum ostendebant vera esse quae Dominus dixerat; quod patet ex hoc quod subditur: Et quaerebant eum tenere. Ipse enim est heres cujus injustam necem dicebat esse vindicandam a Patre. Moraliter autem cuique fidelium cum mysterium baptismi committitur, quasi vinea quam excolat locatur. Sed missus servus contumeliis affectus vel caesus ejicitur, cum sermo auditus vel contemnitur, vel, quod pejus est, blasphematur. Missum insuper heredem, quantum in se est, occidit qui Filium Dei conculcavit. Perdito malo cultore, vinea datur alteri, cum dono gratiae, quod superbus sprevit, humilis quisque ditabitur. Sed hoc quod principes sacerdotum manum mittere quaerentes in Jesum, timore turbae retinentur, quotidie geritur in Ecclesia, cum quilibet solo nomine frater eam quam non diligit ecclesiasticae fidei et pacis unitatem propter cohabitantium fratrum bonorum multitudinem aut erubescit aut timet impugnare.
 
-@secao 2 | Vulgata Mc 12,13-17 | atual Mc 12,13-17 | Parma p. 408–410
+@secao 2 | Vulgata Mc 12,13-17 | atual Mc 12,13-17 | Parma p. 408 (Evangelho), p. 409–410 (comentário)
 @evangelho
 Et mittunt ad eum quosdam ex Pharisaeis et Herodianis, ut eum caperent in verbo. Qui venientes dicunt ei: Magister, scimus quia verax es, et non curas quemquam. Nec enim vides in faciem hominum, sed in veritate viam Dei doces. Licet dari tributum Caesari, an non dabimus? Qui sciens versutiam illorum, ait illis: Quid me tentatis? Afferte mihi denarium ut videam. At illi obtulerunt ei. Et ait illis: Cujus est imago haec et inscriptio? Dicunt ei, Caesaris. Respondens autem Jesus dixit illis: Reddite igitur quae sunt Caesaris Caesari, et quae sunt Dei Deo. Et mirabantur super eo.
 
@@ -102,7 +102,7 @@ Blanda autem et fraudulenta interrogatio illuc provocat respondentem ut magis De
 Ita ut Caesarem non honores, scilicet contra veritatem. Ideo subdunt: Sed in veritate viam Dei doces Licet tributum dari Caesari, an non dabimus? Totum enim artificium eorum erat undique praecipitium habens: ut si diceret quod licet censum Caesari dari, provocent contra eum plebem quasi in servitutem reducentem ipsum populum; si vero diceret quod non licet dari, sic accusarent eum tamquam excitaret populum contra Caesarem. Sed sapientiae fons fugit dolos eorum: unde sequitur: Qui sciens versutiam eorum, ait illis: Quid me tentatis?. Afferte mihi denarium, ut videam. At illi obtulerunt ei.
 
 @trecho Beda | (cap. 42 in Marc. super Afferte mihi denarium).
-Denarius est genus nummi quod pro decem nummis imputabatur, et habebat imaginem Caesaris: unde sequitur: Et ait illis: Cujus est imago haec et inscriptio? Dicunt ei, Caesaris. Qui putant interrogationem Salvatoris ignorantiam esse, non dispensationem, ex hoc discant quod potuit scire cujus imago esset, sed interrogat, ut ad sermonem eorum competenter respondeat: unde sequitur: Respondens autem Jesus dixit illis: Reddite igitur quae sunt Caesaris Caesari, et quae sunt sunt. Dei Deo.
+Denarius est genus nummi quod pro decem nummis imputabatur, et habebat imaginem Caesaris: unde sequitur: Et ait illis: Cujus est imago haec et inscriptio? Dicunt ei, Caesaris. Qui putant interrogationem Salvatoris ignorantiam esse, non dispensationem, ex hoc discant quod potuit scire cujus imago esset, sed interrogat, ut ad sermonem eorum competenter respondeat: unde sequitur: Respondens autem Jesus dixit illis: Reddite igitur quae sunt Caesaris Caesari, et quae sunt Dei Deo.
 
 @trecho Theophylactus | (super Reddite quae sunt Caesaris Caesari).
 Quasi dicat: Date quod imaginem habet imaginato, idest denarium Caesari: potestis enim et censum Caesari dare, et Deo propria offerre.
@@ -119,7 +119,7 @@ non Caesaris.
 @trecho Theophylactus | (ubi supra).
 Quasi Caesar etiam est uniuscujusque nostrorum corporum inevitabilis necessitas. Jubet ergo Dominus dari corpori cibaria propria et vestitum, et quae sunt Dei Deo. Sequitur: Et mirabantur super eo. Qui credere debuerant, ad tantam sapientiam sunt mirati, quod calliditas eorum non invenisset locum.
 
-@secao 3 | Vulgata Mc 12,18-27 | atual Mc 12,18-27 | Parma p. 408–411
+@secao 3 | Vulgata Mc 12,18-27 | atual Mc 12,18-27 | Parma p. 408 (Evangelho), p. 410–411 (comentário)
 @evangelho
 Et venerunt ad eum Sadducaei, qui dicunt resurrectionem non esse, et interrogabant eum dicentes: Magister, Moyses nobis scripsit, ut si cujus frater mortuus fuerit, et dimiserit uxorem et filios non reliquerit, accipiat frater ejus uxorem ipsius, et resuscitet semen fratri suo. Septem ergo fratres erant, et primus accepit uxorem, et mortuus est, non relicto semine: et secundus accepit eam, et mortuus est, et nec iste reliquit semen: et tertius similiter: et acceperunt eam similiter septem, et non reliquerunt semen. Novissime omnium defuncta est et mulier. In resurrectione ergo, cum resurrexerint, cujus de his erit uxor? Septem enim habuerunt eam uxorem. Et respondens Jesus ait illis: Nonne ideo erratis, non scientes Scripturas, neque virtutem Dei? Cum enim a mortuis resurrexerint, neque nubent neque nubentur sed erunt sicut Angeli Dei in caelis, De mortuis autem quod resurgant non legistis in libro Moysi, super rubum quomodo dixerit illi Deus, inquiens: Ego sum Deus Abraham, et Deus Isaac, et Deus Jacob? Non est Deus mortuorum, sed vivorum. Vos ergo multum erratis.
 
@@ -165,7 +165,7 @@ Vos ergo multvm erratis.
 @trecho Glossa
 Quia videlicet et Scripturis contradicebant, et virtuti Dei derogabant.
 
-@secao 4 | Vulgata Mc 12,28-34 | atual Mc 12,28-34 | Parma p. 408–411
+@secao 4 | Vulgata Mc 12,28-34 | atual Mc 12,28-34 | Parma p. 408 (Evangelho), p. 411 (comentário)
 @evangelho
 Et accessit unus de scribis, qui audierat illos conquirentes; et videns quoniam bene illis responderit, interrogavit eum quod esset primum omnium mandatorum. Jesus autem respondit ei, quia primum omnium mandatum est, Audi Israel: Dominus Deus tuus, Deus unus est: et diliges Dominum Deum tuum ex toto corde tuo, et ex tota anima tua, et ex tota virtute tua: hoc est primum mandatum. Secundum autem simile est illi: Diliges proximum tuum tamquam te ipsum. Majus horum aliud mandatum non est. Et ait illi scriba: Bene, magister, in veritate dixisti, quia unus est Deus, et non est alius praeter eum: et ut diligatur ex toto intellectu, et ex tota anima, et ex tota fortitudine; et diligere proximum sicut seipsum, majus est omnibus holocautomatibus et sacrificiis. Jesus autem videns quod sapienter respondisset, dixit illi, Non es longe a regno Dei. Et nemo jam audebat eum interrogare.
 
@@ -208,7 +208,7 @@ Nec moveat quod Matthaeus dicit tentantem fuisse, a quo Dominus interrogatus est
 @trecho Hieronymus | (super Et ait illi scriba)
 Vel non est longe qui venit callide: longior namque est ignorantia a regno Dei quam scientia: unde supra Sadducaeis, Erratis, inquit, nescientes Scripturam neque virtutem Dei. Sequitur: Et nemo audebat jam eum interrogare. Quia enim in sermonibus confutati sunt, ultra non interrogant, sed apertissime comprehensum Romanae tradunt potestati. Ex quo intelligimus, venena invidiae posse quidem superari, sed difficile conquiescere.
 
-@secao 5 | Vulgata Mc 12,35-37 | atual Mc 12,35-37 | Parma p. 408–412
+@secao 5 | Vulgata Mc 12,35-37 | atual Mc 12,35-37 | Parma p. 408 (Evangelho), p. 411–412 (comentário)
 @evangelho
 Respondens Jesus dicebat, docens in templo: Quomodo dicunt scribae, Christum filium esse David? Ipse enim David dicit in Spiritu sancto: Dixit Dominus Domino meo: Sede a dextris meis, donec ponam inimicos tuos scabellum pedum tuorum. Ipse ergo David dicit ipsum Dominum, et unde est filius ejus? Et multa turba eum libenter audiebat.
 
@@ -233,7 +233,7 @@ Sequitur: Et multa turba libenter eum audiebat.
 @trecho Glossa
 Quia scilicet videbant eum sapienter respondentem et interrogantem.
 
-@secao 6 | Vulgata Mc 12,38-40 | atual Mc 12,38-40 | Parma p. 408–412
+@secao 6 | Vulgata Mc 12,38-40 | atual Mc 12,38-40 | Parma p. 408 (Evangelho), p. 412 (comentário)
 @evangelho
 Et dicebat eis in doctrina sua: Cavete a scribis, qui volunt in stolis ambulare, et salutari in foro, et in primis cathedris sedere in synagogis, et primos discubitus in coenis; qui devorant domos viduarum sub obtentu prolixae orationis: hi accipient prolixius judicium.
 
@@ -258,7 +258,7 @@ Non solum autem laudes ab hominibus, verum etiam pecunias quaerunt: unde sequitu
 @trecho Theophylactus | (Marc. 12, aliq. ante finem).
 Accedebant autem scribae ad has mulieres, quae sine protectione viri manebant, quasi earum fierent protectores; et simulatione orationis, et habitu reverentiae, et hypocrisi viduas decipiebant, et sic etiam devorabant divitum domus. Sequitur: Hi accipient prolixius judicium, scilicet quam ceteri Judaeorum peccantium.
 
-@secao 7 | Vulgata Mc 12,41-44 | atual Mc 12,41-44 | Parma p. 408–413
+@secao 7 | Vulgata Mc 12,41-44 | atual Mc 12,41-44 | Parma p. 408 (Evangelho), p. 412–413 (comentário)
 @evangelho
 Et sedens Jesus contra gazophylacium, aspiciebat quomodo turba jactaret aes in gazophylacium, et multi divites jactabant multa. Cum venisset autem una vidua pauper, misit duo minuta, quod est quadrans. Et convocans discipulos suos, ait illis: Amen dico vobis, quoniam vidua haec pauper plus omnibus misit qui miserunt in gazophylacium. Omnes enim ex eo quod abundabat illis, miserunt; haec vero de penuria sua omnia quae habuit misit totum victum suum.
 

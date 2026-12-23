@@ -1,5 +1,5 @@
 {
- "_leia": "Tabela provisória (Etapa 0) das seções da Catena Aurea sobre Marcos: o alcance de cada seção em versículos da Vulgata Clementina e na numeração atual das leituras do site. Feita pelo alinhamento automático do texto do Evangelho no início de cada capítulo (OCR de Turim 1902 e de Parma) com a Vulgata Clementina. Será conferida na Etapa 1, com o texto latino estabelecido. Os alcances marcados com fonte diferente de «Turim 1902» vieram do OCR de Parma ou foram inferidos pela sequência das seções vizinhas. As palavras do comentário por capítulo são uma contagem aproximada do OCR de Turim.",
+ "_leia": "Tabela das seções da Catena Aurea sobre Marcos: o alcance de cada seção em versículos da Vulgata Clementina e na numeração atual das leituras do site. Feita na Etapa 0 pelo alinhamento automático do texto do Evangelho no início de cada capítulo (OCR de Turim 1902 e de Parma) com a Vulgata Clementina; os alcances marcados com fonte diferente de «Turim 1902» vieram do OCR de Parma ou foram inferidos pela sequência das seções vizinhas. Conferida na Etapa 1 (tarefa 1-04) pelo texto latino estabelecido: o Evangelho de cada uma das 105 seções começa pelo primeiro versículo do alcance e acaba pelo último; o comentário de cada seção começa onde Vivès e Turim põem o número dela (a seção 4 do capítulo 3 não tem número nas duas). Os versículos partidos são Mc 6,6 e 15,20: a primeira metade fica na seção anterior. Em Mc 1,28 Parma acrescenta ao fim «quoniam invidia diaboli mors intravit in orbem terrarum contra ipsum», que fica no texto latino, com registro. As palavras do comentário por capítulo são uma contagem aproximada do OCR de Turim.",
  "numeracao": "A Vulgata Clementina numera Mc 4,40 o que hoje é Mc 4,40-41, Mc 8,39 o que hoje é Mc 9,1, e Mc 9,1-49 o que hoje é Mc 9,2-50. Nos outros capítulos a numeração é a mesma.",
  "total_de_secoes": 105,
  "capitulos": [
@@ -747,5 +747,6 @@
    ],
    "palavras_do_comentario_turim_aprox": 4781
   }
- ]
+ ],
+ "conferida": "Etapa 1, tarefa 1-04 (estrutura_marcos.py, conferir_divisao; resultado em revisao/colacao.json, divisao)"
 }
