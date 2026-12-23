@@ -35,7 +35,7 @@ VALOR = str.maketrans({'I': '1', 'i': '1', 'l': '1', 'L': '1', 't': '1', 'T': '1
 CONFUSOES = {3: {5, 9, 8}, 5: {3, 9, 6}, 9: {3, 5}, 6: {5, 8}, 8: {3, 6}, 13: {15, 18, 12}, 15: {13, 16}, 1: {4}, 12: {19, 15, 13},
              4: {1}, 11: {1}, 10: {1}}
 FIM_DE_FRASE = re.compile(r'[\.\?\!\:\)»;]$')
-SEGUNDO_NOME = {'Nyssenus', 'Antiochenus', 'Chrysologus', 'Damascenus', 'Magnus', 'Papa', 'Presbyter',
+SEGUNDO_NOME = {'Nyssenus', 'Nissenus', 'Antiochenus', 'Chrysologus', 'Damascenus', 'Magnus', 'Papa', 'Presbyter',
                 'Episcopus', 'Alexandrinus', 'Hierosolymitanus'}
 INDICACAO_INICIO = {'in', 'super', 'de', 'ubi', 'ad', 'contra', 'lib', 'hom', 'homil', 'serm', 'epist', 'tract',
                     'cap', 'quaest', 'quaestionum', 'Marc', 'Mare', 'Matth', 'Luc', 'Joan', 'Commen', 'Comment',
@@ -365,13 +365,22 @@ def indicacao(ts, i):
         return '', j
     partes = []
     k = j
+    # «Gregorius 7 Moral.»: o número do livro antes da abreviatura da obra também abre a indicação
+    livro = k + 1 < len(ts) and numero(ts[k]) is not None and ABREV.match(ts[k + 1]['txt'])
     if k < len(ts) and not ts[k]['txt'].startswith('(') and ts[k]['nucleo'].rstrip('.') not in INDICACAO_INICIO \
-            and not ABREV.match(ts[k]['txt']):
+            and not ABREV.match(ts[k]['txt']) and not livro:
         return '', j
     # palavras soltas («in Prologo», «de cons. Evang.»), depois os parênteses
     while k < len(ts) and len(partes) < 12 and not ts[k]['txt'].startswith('('):
         partes.append(ts[k]['txt'])
         adiante = ts[k + 1:k + 9]
+        # «Remigius super Matth. Idcirco»: depois da abreviatura, a palavra maiúscula que não é abreviatura, número
+        # nem começo de indicação já é o trecho
+        if ts[k]['txt'].endswith('.') and ABREV.match(ts[k]['txt']) and k + 1 < len(ts) and len(partes) >= 2 and \
+                ts[k + 1]['nucleo'][:1].isupper() and not ts[k + 1]['txt'].startswith('(') and \
+                not ABREV.match(ts[k + 1]['txt']) and ts[k + 1]['nucleo'] not in INDICACAO_INICIO and \
+                numero(ts[k + 1]) is None and not ts[k + 1]['txt'].endswith('.'):
+            return ' '.join(partes), k + 1
         if ts[k]['txt'].endswith('.') and not ABREV.match(ts[k]['txt']) and \
                 not (k + 1 < len(ts) and ts[k + 1]['nucleo'][:1].islower()) and \
                 not (any(')' in x['txt'] for x in adiante) and not any('(' in x['txt'] for x in adiante)):
@@ -476,6 +485,8 @@ def limpar_indicacao(s):
     s = re.sub(r'\(\s+', '(', s)
     s = re.sub(r'\s+\)', ')', s)
     s = re.sub(r'\s+([\.,;:\?])', r'\1', s)
+    s = re.sub(r'«\s+', '«', s)
+    s = re.sub(r'\s+»', '»', s)
     s = re.sub(r'\(\.\s*', '(', s)
     s = re.sub(r'\s{2,}', ' ', s).strip()
     s = re.sub(r'\),$', ').', s)

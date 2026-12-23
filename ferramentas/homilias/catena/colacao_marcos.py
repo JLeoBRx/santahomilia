@@ -514,6 +514,15 @@ def votar(base, outras, lex, freq, decisoes):
         duvidas.append({'chave': t['chave'], 'img': t['img'], 'caixa': t['caixa'], 'pos': pos, 'leituras': leituras,
                         'proposta': t['txt'], 'motivo': 'número sem confirmação'})
         ja.add(t['chave'])
+    # a palavra que só o OCR novo leu, sem nenhuma outra leitura no lugar: sobra da margem («oom vm n»), metade de
+    # palavra («Ve. Venisti») ou palavra que as outras perderam; todas vão à imagem
+    for pos, t in enumerate(texto):
+        if t.get('regra') != 'so_a_base' or t.get('titulo') or not t.get('chave') or t['chave'] in ja:
+            continue
+        duvidas.append({'chave': t['chave'], 'img': t['img'], 'caixa': t['caixa'], 'pos': pos,
+                        'leituras': {'parma-tesseract': t['bruto']}, 'proposta': t['txt'],
+                        'motivo': 'só no OCR novo'})
+        ja.add(t['chave'])
     # o sinal estranho do OCR novo («&», «|», «///», «€») onde duas outras leituras trazem palavra ou número: o OCR
     # leu mal uma palavra curta («4», «Et»), e a regra do sinal solto a apagaria
     for pos, t in enumerate(texto):
