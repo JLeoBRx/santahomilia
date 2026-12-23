@@ -2,8 +2,8 @@
  * São João Maria Vianney, Etapa 3 (distribuição no calendário).
  * 3-01 e 3-02: confere os dados do estudo, as correspondências pela leitura recalculadas, as
  * decisões e o documento gerado.
- * 2-02 e 3-03: confere a integração ao site e a distribuição, em prévia (nada publicado), com
- * dias esperados escritos à mão a partir das decisões.
+ * 2-02 e 3-03: confere a integração ao site e a distribuição (em prévia e, depois da autorização
+ * expressa do responsável, publicadas), com dias esperados escritos à mão a partir das decisões.
  */
 import { test, describe } from 'node:test';
 import assert from 'node:assert/strict';
@@ -92,18 +92,21 @@ describe('Vianney, Etapa 3: estudo da distribuição (3-01)', { skip: !fs.exists
     assert.match(R.md, /## Conferência num missal do século XIX/);
   });
 
-  test('o site não lê o estudo; o registro guarda as tarefas 3-01 a 3-03 e nada publicado', () => {
+  test('o site não lê o estudo; o registro guarda as tarefas 3-01 a 3-03 e a publicação', () => {
     for (const f of fs.readdirSync(path.join(RAIZ, 'js'))) assert.ok(!fs.readFileSync(path.join(RAIZ, 'js', f), 'utf8').includes('estudo-distribuicao'), f);
     const E3 = ler('dados/homilias/vianney/registro-editorial.json').etapas.etapa_3;
-    assert.match(E3.estado, /decisões P1 a P10 aprovadas .*em prévia no site .*a publicação aguarda a autorização do responsável; nada publicado$/);
+    assert.match(E3.estado, /^concluída e publicada: .*decisões P1 a P10 aprovadas .*em prévia e publicadas em 2026-12-23, com autorização expressa do responsável; o site ainda precisa de revisão humana$/);
+    // a prévia, antes da publicação, continua no histórico
+    assert.match(E3.historico_do_estado.at(-1), /em prévia no site .*a publicação aguarda a autorização do responsável; nada publicado$/);
     assert.equal(E3.tarefas.find((t) => t.id === '3-01').estudo, 'ESTUDO-DISTRIBUICAO.md');
     assert.deepEqual(E3.tarefas.map((t) => t.id), ['3-01', '3-02', '3-03']);
-    assert.match(E3.historico_do_estado.at(-1), /aguarda a autorização do responsável; nada aplicado ao site$/);
+    assert.match(E3.historico_do_estado.at(-2), /aguarda a autorização do responsável; nada aplicado ao site$/);
+    assert.match(E3.tarefas.find((t) => t.id === '3-03').publicacao.aprovacao, /^«pode merger e publicar oficialmente» \(responsável, 2026-12-23\)/);
   });
 });
 
 const DIST_ARQ = path.join(V, 'distribuicao.json');
-describe('Vianney, Etapa 3: integração e distribuição em prévia (2-02, 3-03)', { skip: !fs.existsSync(DIST_ARQ) }, async () => {
+describe('Vianney, Etapa 3: integração e distribuição no site (2-02, 3-03)', { skip: !fs.existsSync(DIST_ARQ) }, async () => {
   const { montarDistribuicao } = await import('../homilias/vianney/montar_distribuicao.mjs');
   const DIST = ler('dados/homilias/vianney/distribuicao.json');
   const INDICE = ler('dados/homilias/indice.json');
@@ -123,14 +126,19 @@ describe('Vianney, Etapa 3: integração e distribuição em prévia (2-02, 3-03
 
   test('distribuicao.json é o que as decisões aprovadas dão (montar_distribuicao.mjs)', () => {
     assert.equal(fs.readFileSync(DIST_ARQ, 'utf8'), JSON.stringify(montarDistribuicao(), null, 1) + '\n', 'rode: node ferramentas/homilias/vianney/montar_distribuicao.mjs');
-    assert.equal(DIST.estado_da_publicacao, 'previa');
+    assert.equal(DIST.estado_da_publicacao, 'publicada');
     assert.match(DIST.autorizacao, /^«Autorizar prévia» \(responsável, 2026-12-23\)/);
+    assert.equal(DIST.publicacao.data, '2026-12-23');
+    assert.match(DIST.publicacao.aprovacao, /«pode merger e publicar oficialmente»/);
+    assert.match(DIST.publicacao.fora_da_publicacao, /textos de abertura/);
     assert.deepEqual(DIST.decisoes.map((d) => d.opcao), Array(10).fill('a'));
   });
 
-  test('os 85 sermões no índice, todos em prévia, com a tradução e o autor', () => {
+  test('os 85 sermões no índice, todos publicados, com a tradução e o autor', () => {
     assert.deepEqual(H.map((h) => h.codigo), Array.from({ length: 85 }, (_, i) => `v${String(i + 1).padStart(2, '0')}`));
-    assert.deepEqual([...new Set(H.map((h) => h.estado))], ['previa']);
+    assert.deepEqual([...new Set(H.map((h) => h.estado))], ['publicada']);
+    // os dois textos de abertura de 1893 não entram no site
+    assert.ok(!H.some((h) => /v00/.test(h.codigo) || /v00/.test(h.arquivo)));
     for (const h of H) assert.ok(fs.existsSync(path.join(RAIZ, 'dados', `${h.arquivo}.txt`)), h.codigo);
     assert.equal(INDICE.obras['vianney-sermons'].autor, 'joao-maria-vianney');
     assert.equal(INDICE.autores['joao-maria-vianney'].memoria, '4 de agosto');
@@ -142,11 +150,13 @@ describe('Vianney, Etapa 3: integração e distribuição em prévia (2-02, 3-03
     assert.equal(n('calendario').length, 71);
   });
 
-  test('sem a prévia, nada de Vianney aparece (nem no catálogo, nem num dia)', () => {
+  test('publicados: aparecem sem a prévia (catálogo e dias), e nada fica em prévia', () => {
     HM.definirPrevia(false);
-    assert.ok(!H.some(HM.visivel));
-    assert.deepEqual(doDia('2026-11-29', false), []);
-    assert.deepEqual(doDia('2026-11-29'), ['v01', 'v02']);
+    assert.ok(H.every(HM.visivel));
+    assert.equal(H.filter(HM.visivel).length, 85);
+    assert.ok(!INDICE.homilias.some((h) => h.estado === 'previa'), 'nada deve ficar em prévia');
+    assert.deepEqual(doDia('2026-11-29', false), ['v01', 'v02']);
+    assert.deepEqual(doDia('2027-11-04', false).filter((c) => ['v31', 'v32'].includes(c)), ['v31', 'v32']);
   });
 
   test('pela celebração (P1, P2, P6, P9 e classe A): os dias esperados', () => {

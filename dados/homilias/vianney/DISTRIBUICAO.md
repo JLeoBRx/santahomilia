@@ -2,7 +2,7 @@
 
 > Gerado por `ferramentas/homilias/aplicar_distribuicao.mjs` a partir de `dados/homilias/vianney/distribuicao.json`, que é montado das decisões do estudo (`ESTUDO-DISTRIBUICAO.md`) por `ferramentas/homilias/vianney/montar_distribuicao.mjs`. Não edite à mão.
 
-> **Estado: PRÉVIA, não publicado.** As entradas do índice têm estado “previa”: o site não as mostra; só aparecem com a prévia ligada (endereço com ?previa), para a conferência do responsável. A publicação depende da sua aprovação expressa.
+> **Estado: publicado em 23/12/2026.** Autorização expressa do responsável («pode merger e publicar oficialmente», 2026-12-23), depois do relatório da prévia (2-02 e 3-03) e das telas do site em prévia. Os dois textos de abertura da edição de 1893 (aprovações e prefácio), traduzidos na Etapa 2, não entram no site: a integração cobriu os 85 sermões.
 
 Autorização: «Autorizar prévia» (responsável, 2026-12-23), em resposta à pergunta «Autoriza a integração ao site (2-02) com a distribuição (3-03), em prévia?».
 
@@ -359,7 +359,7 @@ Nos três anos litúrgicos calculados. A página do dia mostra todos: primeiro o
 
 ## Datas nos anos litúrgicos 2026–2027 (Ano B), 2027–2028 (Ano C), 2028–2029 (Ano A)
 
-Calculadas pelo próprio mecanismo do site, com a prévia ligada.
+Calculadas pelo próprio mecanismo do site.
 
 - **v01 · Sobre o Juízo final:** 2026–2027: 29/11/2026; 2027–2028: 28/11/2027; 2028–2029: 03/12/2028
 - **v02 · Sobre as verdades eternas — Segundo sermão:** 2026–2027: 29/11/2026; 2027–2028: 28/11/2027; 2028–2029: 03/12/2028

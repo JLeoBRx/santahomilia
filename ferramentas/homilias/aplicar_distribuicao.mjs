@@ -677,7 +677,7 @@ function relatorioVianney(DIST, indice, calculo, datas, SAN) {
   const t = (h) => `${md(h.titulo)}${h.complemento_do_titulo ? ` — ${md(h.complemento_do_titulo)}` : ''}`;
   L.push('# Distribuição dos sermões de São João Maria Vianney no calendário (Etapa 3)', '');
   L.push('> Gerado por `ferramentas/homilias/aplicar_distribuicao.mjs` a partir de `dados/homilias/vianney/distribuicao.json`, que é montado das decisões do estudo (`ESTUDO-DISTRIBUICAO.md`) por `ferramentas/homilias/vianney/montar_distribuicao.mjs`. Não edite à mão.', '');
-  L.push(`> **Estado: ${DIST.estado_da_publicacao === 'publicada' ? 'publicado.' : 'PRÉVIA, não publicado.'}** ${DIST.estado_da_publicacao === 'publicada' ? '' : 'As entradas do índice têm estado “previa”: o site não as mostra; só aparecem com a prévia ligada (endereço com ?previa), para a conferência do responsável. A publicação depende da sua aprovação expressa.'}`, '');
+  L.push(`> **Estado: ${DIST.estado_da_publicacao === 'publicada' ? `publicado em ${DIST.publicacao.data.split('-').reverse().join('/')}.` : 'PRÉVIA, não publicado.'}** ${DIST.estado_da_publicacao === 'publicada' ? `${DIST.publicacao.aprovacao} ${DIST.publicacao.fora_da_publicacao}` : 'As entradas do índice têm estado “previa”: o site não as mostra; só aparecem com a prévia ligada (endereço com ?previa), para a conferência do responsável. A publicação depende da sua aprovação expressa.'}`, '');
   L.push(`Autorização: ${md(DIST.autorizacao)}`, '');
   L.push('## Critério', '', `> ${md(DIST.criterio)}`, '');
   L.push(`Decisões aplicadas (estudo, tarefa 3-01): ${DIST.decisoes.map((d) => `${d.id} (${d.opcao})`).join(', ')}.`, '');

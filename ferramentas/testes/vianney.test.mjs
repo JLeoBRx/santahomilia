@@ -1672,8 +1672,11 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.deepEqual(T2.decisoes_registradas.map((d) => [d.tarefa, d.decisao]), [['1C2-07', 'V12'], ['1C2-03', 'V13'], ['1C2-03', 'V14'], ['1C2-06', 'V15'], ['1C2-06', 'V17'], ['1C2-13', 'V18'], ['1C2-06', 'V19'], ['1C2-09', 'V20']]);
     for (const id of ['V2', 'V3', 'V4', 'V5', 'V6', 'V7', 'V8', 'V9', 'V10', 'V11', 'V12', 'V13', 'V14', 'V15', 'V16', 'V17', 'V18', 'V19', 'V20']) assert.ok(REG.decisoes.some((d) => d.id === id), id);
     const indice = JSON.parse(fs.readFileSync(path.join(RAIZ, 'dados', 'homilias', 'indice.json'), 'utf8'));
-    // desde a 3-03 (prévia autorizada em 23/12/2026) os sermões estão no índice, mas só em prévia
-    assert.ok(!indice.homilias.some((h) => (/vianney/i.test(h.obra || '') || /vianney/i.test(h.id)) && h.estado !== 'previa'), 'nenhum sermão de Vianney publicado no site');
+    // a Etapa 1 (texto francês) não publica nada; a tradução entra no índice na 3-03 (prévia e,
+    // depois da autorização expressa do responsável, publicação, em 23/12/2026), nunca o francês
+    const via = indice.homilias.filter((h) => /vianney/i.test(h.obra || '') || /vianney/i.test(h.id));
+    assert.ok(via.every((h) => /^homilias\/vianney\/portugues\/v\d\d$/.test(h.arquivo)), 'só a tradução portuguesa no índice do site');
+    if (via.some((h) => h.estado === 'publicada')) assert.equal(REG.etapas.etapa_3.tarefas.find((t) => t.id === '3-03').publicacao.data, '2026-12-23');
   });
 
   test('V13 (levantamento e conferência): os quatro tomos vistos na imagem, decisões válidas', () => {

@@ -56,6 +56,9 @@ export function gerar() {
   const REG = ler('dados/homilias/gregorio-magno/registro-editorial.json');
   const CAT = ler('dados/homilias/gregorio-magno/catalogo.json');
   const VIA = ler('dados/homilias/vianney/sumario.json');
+  // no site: a tradução dos 85 sermões (Etapa 3); o estado vem do índice
+  const vianneySite = IND.homilias.filter((h) => h.obra === 'vianney-sermons');
+  const vianneyPublicado = vianneySite.length > 0 && vianneySite.every((h) => h.estado === 'publicada');
   const ACAT = ler('dados/homilias/antonio/catalogo.json');
   const AREG = ler('dados/homilias/antonio/registro-editorial.json');
   const LDI = ler('dados/leituras/indice.json');
@@ -84,7 +87,7 @@ export function gerar() {
       observacao: c.numero === 2 ? 'Na tradução recebida faltam o cabeçalho e a rubrica desta homilia; foram traduzidos de Migne na camada revisada (G02-01).' : '',
     };
   });
-  const vianney = VIA.sermoes.map((s) => ({ tomo: s.tomo, pagina: s.pagina, ocasiao: s.ocasiao, titulo: s.titulo, ocasiao_atual_provavel: ocasiaoAtual(VIANNEY_OCASIOES, s.ocasiao), estado: 'não publicado' }));
+  const vianney = VIA.sermoes.map((s) => ({ tomo: s.tomo, pagina: s.pagina, ocasiao: s.ocasiao, titulo: s.titulo, ocasiao_atual_provavel: ocasiaoAtual(VIANNEY_OCASIOES, s.ocasiao), estado: vianneyPublicado ? 'publicado (tradução do projeto)' : 'não publicado' }));
   const antonio = ACAT.itens.map((it) => {
     const c = AREG.colacao.find((x) => x.sermao === it.codigo);
     const e = IND.homilias.find((h) => h.id === `antonio-${it.codigo}`);
@@ -104,11 +107,16 @@ export function gerar() {
     _leia: ['Gerado por ferramentas/homilias/gerar_documentos.mjs — não editar à mão.', 'As correspondências "candidatas" e "prováveis" NÃO estão no site: foram calculadas para orientar o trabalho e precisam de verificação antes de qualquer publicação.', 'A distribuição das homilias de São Gregório no calendário (Etapa 2) está em gregorio-magno/distribuicao.json e DISTRIBUICAO.md.'],
     gregorio_magno: gregorio, joao_maria_vianney: vianney, antonio_de_padua: antonio,
   };
-  return { inventario, inventarioMd: inventarioMd(inventario, REG), auditoriaMd: auditoriaMd(REG, IND, gregorio, antonio), auditoriaAntonioMd: auditoriaAntonioMd(AREG, ACAT) };
+  return { inventario, inventarioMd: inventarioMd(inventario, REG, vianneySite), auditoriaMd: auditoriaMd(REG, IND, gregorio, antonio, vianneySite), auditoriaAntonioMd: auditoriaAntonioMd(AREG, ACAT) };
 }
 
+const vianneyNoSite = (v) => {
+  const pub = v.filter((h) => h.estado === 'publicada');
+  return `${pub.length}${pub.length ? ` (${pub.filter((h) => h.situacao !== 'catalogo').length} no calendário, ${pub.filter((h) => h.situacao === 'catalogo').length} só no catálogo geral)` : ''}`;
+};
+
 // ---------------------------------------------------------------- INVENTARIO.md
-function inventarioMd(inv, REG) {
+function inventarioMd(inv, REG, vianney = []) {
   const g = inv.gregorio_magno;
   const pub = g.filter((h) => h.estado === 'publicada');
   const noCal = pub.filter((h) => h.situacao !== 'catalogo');
@@ -117,7 +125,7 @@ function inventarioMd(inv, REG) {
   L.push('# Inventário das homilias dos santos', '', '> Gerado a partir dos dados por `ferramentas/homilias/gerar_documentos.mjs`. Não edite à mão: altere os dados e rode o script.', '');
   L.push('## Resumo', '', '| Santo | Material recebido | Textos | No site | Motivo principal |', '|---|---|---|---|---|');
   L.push(`| São Gregório Magno | tradução portuguesa (40 homilias), texto latino de Migne (PL 76), texto latino crítico (CCSL 141, só consulta, fora deste repositório), planilha de inventário | 40 homilias | ${pub.length} (${noCal.length} no calendário, ${soCat.length} só no catálogo geral) | as 40 estão colacionadas com o latim (Etapa 1) e distribuídas no calendário (Etapa 2, ver DISTRIBUICAO.md) |`);
-  L.push(`| São João Maria Vianney | edição de 1883 digitalizada (Bibliothèque Saint Libère; reprodução sem fins lucrativos autorizada); transcrições em Word; texto francês de trabalho dos 85 sermões (Etapa 1) | ${inv.joao_maria_vianney.length} sermões | 0 | não há tradução portuguesa; texto francês em conferência com a edição de 1883 |`);
+  L.push(`| São João Maria Vianney | edição de 1883 digitalizada (Bibliothèque Saint Libère; reprodução sem fins lucrativos autorizada); transcrições em Word; texto francês de trabalho dos 85 sermões (Etapa 1) | ${inv.joao_maria_vianney.length} sermões | ${vianneyNoSite(vianney)} | texto francês revisto pela edição de 1883 (Etapa 1); tradução portuguesa do projeto, ainda sem revisão humana independente (Etapa 2); distribuídos pela ocasião em que foram pregados (Etapa 3, ver vianney/DISTRIBUICAO.md) |`);
   const ant = inv.antonio_de_padua;
   L.push(`| Santo Antônio de Pádua | tradução portuguesa do Lírio Católico (85 itens); edição crítica de 1979 em PDF (só consulta, fora deste repositório); traduções da Vozes e de Spilsbury (só consulta, fora deste repositório) | ${ant.length} itens | 0 | os ${ant.filter((x) => x.colacao_com_o_latim === 'integral').length} estão colacionados com o latim (Etapa 1 concluída em 24/11/2026, com as deliberações do responsável aplicadas); a distribuição no calendário é a Etapa 2 |`, '');
   L.push('## Critérios', '');
@@ -158,7 +166,7 @@ function inventarioMd(inv, REG) {
     L.push(`| ${h.titulo} | ${h.pericope} | ${md(h.ocasiao_na_traducao)} | ${md(h.motivo_catalogo)} | ${c} |`);
   }
   L.push('', '## São João Maria Vianney — Sermons', '');
-  L.push('Nenhum sermão está publicado. Edições identificadas na Etapa 0: a primeira, de 1883 (77 sermões), e a de 1893, “nouvelle édition augmentée de plusieurs sermons inédits” (85 sermões). O texto francês dos 85 está em `vianney/frances/`, conferido com a edição de 1883 (`vianney/COLACAO.md`); os 8 inéditos de 1893 ficam conferidos só com transcrição (decisão V1). A tradução portuguesa é do projeto (Etapa 2, `vianney/TRADUCAO.md` e `vianney/DIARIO-DA-TRADUCAO.md`); a distribuição no calendário (Etapa 3) está em `vianney/DISTRIBUICAO.md`, e os 85 sermões estão no site só em prévia, sem publicação. O registro está em `vianney/registro-editorial.json`; a questão da dependência destes sermões de coletâneas de outros pregadores continua a investigar (ver a auditoria).', '');
+  L.push('Edições identificadas na Etapa 0: a primeira, de 1883 (77 sermões), e a de 1893, “nouvelle édition augmentée de plusieurs sermons inédits” (85 sermões). O texto francês dos 85 está em `vianney/frances/`, conferido com a edição de 1883 (`vianney/COLACAO.md`); os 8 inéditos de 1893 ficam conferidos só com transcrição (decisão V1). A tradução portuguesa é do projeto (Etapa 2, `vianney/TRADUCAO.md` e `vianney/DIARIO-DA-TRADUCAO.md`); a distribuição no calendário (Etapa 3) está em `vianney/DISTRIBUICAO.md`, e os 85 sermões estão publicados no site desde 23/12/2026 (71 nos dias do calendário, 14 só no catálogo geral). O registro está em `vianney/registro-editorial.json`; a questão da dependência destes sermões de coletâneas de outros pregadores continua a investigar (ver a auditoria).', '');
   L.push('| Tomo, p. | Ocasião (como no texto) | Título | Ocasião atual provável (não verificada) |', '|---|---|---|---|');
   for (const s of inv.joao_maria_vianney) L.push(`| ${s.tomo}, ${s.pagina} | ${md(s.ocasiao)} | ${md(s.titulo)} | ${md(s.ocasiao_atual_provavel || '— (domingo do calendário antigo ou tema; sem correspondência definida)')} |`);
   L.push('', '## Santo Antônio de Pádua — Sermones dominicales et festivi', '');
@@ -188,7 +196,7 @@ function entrada(r) {
   L.push(`- **Grau de segurança:** ${r.confianca} · **estado:** ${ESTADO[r.estado]}`, '');
   return L.join('\n');
 }
-function auditoriaMd(REG, IND, gregorio, antonio) {
+function auditoriaMd(REG, IND, gregorio, antonio, vianney = []) {
   const R = REG.registros;
   const grupo = (f) => R.filter(f).sort((a, b) => a.homilia - b.homilia || a.bloco - b.bloco || a.id.localeCompare(b.id));
   const aplic = grupo((r) => r.estado === 'aplicada');
@@ -255,7 +263,9 @@ function auditoriaMd(REG, IND, gregorio, antonio) {
   L.push('| Santo | Texto | Motivo |', '|---|---|---|');
   for (const h of gregorio.filter((x) => x.estado !== 'publicada')) L.push(`| São Gregório Magno | ${h.titulo} (${h.pericope}) | colacionada (estado: ${h.estado_final === 'finalizada-com-ressalvas' ? 'finalizada com ressalvas' : h.estado_final}); não publicada |`);
   for (const h of gregorio.filter((x) => x.situacao === 'catalogo')) L.push(`| São Gregório Magno | ${h.titulo} (${h.pericope}) | publicada só no catálogo geral, sem data litúrgica: ${md(h.motivo_catalogo)} |`);
-  L.push('| São João Maria Vianney | todos os sermões | traduzidos pelo projeto e distribuídos no calendário; só em prévia no site, aguardando a autorização do responsável para publicar |');
+  const viaNaoPub = vianney.filter((h) => h.estado !== 'publicada');
+  if (viaNaoPub.length) L.push(`| São João Maria Vianney | ${viaNaoPub.length === vianney.length ? 'todos os sermões' : viaNaoPub.map((x) => x.codigo).join(', ')} | traduzidos e distribuídos no calendário; não publicados (estado: ${[...new Set(viaNaoPub.map((x) => x.estado))].join(', ')}) |`);
+  for (const h of vianney.filter((x) => x.estado === 'publicada' && x.situacao === 'catalogo')) L.push(`| São João Maria Vianney | ${h.titulo}${h.complemento_do_titulo ? ` — ${h.complemento_do_titulo}` : ''} (${h.codigo}) | publicado só no catálogo geral, sem data litúrgica: ${md(h.motivo_catalogo)} |`);
   const antNaoPub = antonio.filter((x) => !x.estado.startsWith('publicado'));
   if (antNaoPub.length) L.push(`| Santo Antônio de Pádua | ${antNaoPub.length === antonio.length ? 'todos os sermões' : antNaoPub.map((x) => x.codigo).join(', ')} | colacionados com o latim (Etapa 1 concluída); não publicados |`);
   for (const x of antonio.filter((y) => y.estado === 'publicado só no catálogo geral')) L.push(`| Santo Antônio de Pádua | ${x.titulo} (${x.codigo}) | publicado só no catálogo geral, sem data litúrgica: ${md(x.motivo_catalogo)} |`);
