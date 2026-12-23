@@ -1,5 +1,5 @@
 /**
- * Catena Aurea de Santo Tomás de Aquino, piloto de Marcos (Etapa 0).
+ * Catena Aurea de Santo Tomás de Aquino, piloto de Marcos (Etapas 0 e 1).
  * Confere o registro das decisões do responsável, a tabela provisória das seções (cobertura de
  * todos os versículos, na Vulgata e na numeração atual) e que nada da Catena entrou no site.
  */
@@ -7,6 +7,7 @@ import { test, describe } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
@@ -28,7 +29,8 @@ describe('Catena Aurea, Marcos, Etapa 0', { skip: !fs.existsSync(C) }, () => {
       assert.equal(d.estado, 'aprovada', d.id);
       assert.match(d.aprovacao, /«Aprovar piloto Marcos»/, d.id);
     }
-    assert.match(R.etapas.etapa_1.estado, /depende de autorização/);
+    assert.match(R.etapas.etapa_1.estado, /em andamento|concluída/);
+    assert.match(R.etapas.etapa_1.aprovacao, /Autorizar Etapa 1/);
   });
 
   test('105 seções que cobrem, sem lacuna, todos os versículos de Marcos na Vulgata', () => {
@@ -74,6 +76,30 @@ describe('Catena Aurea, Marcos, Etapa 0', { skip: !fs.existsSync(C) }, () => {
     assert.doesNotMatch(indice, /catena/i);
     for (const f of fs.readdirSync(path.join(RAIZ, 'js'))) {
       assert.doesNotMatch(fs.readFileSync(path.join(RAIZ, 'js', f), 'utf8'), /catena/i, f);
+    }
+  });
+});
+
+describe('Catena Aurea, Marcos, Etapa 1: fontes', { skip: !fs.existsSync(path.join(C, 'marcos/fontes/fontes.json')) }, () => {
+  const F = ler('marcos/fontes/fontes.json');
+  const sha = (arq) => crypto.createHash('sha256').update(fs.readFileSync(arq, 'utf8'), 'utf8').digest('hex');
+
+  test('os três OCRs do archive.org estão guardados sem mudança (sha256 conferido)', () => {
+    assert.deepEqual(Object.keys(F.archive).sort(), ['parma-archive', 'turim', 'vives']);
+    for (const [k, a] of Object.entries(F.archive)) {
+      assert.equal(sha(path.join(C, 'marcos', a.arquivo)), a.sha256_do_arquivo, k);
+      assert.match(a.origem, /^https:\/\/archive\.org\/stream\//, k);
+    }
+  });
+
+  test('o OCR novo de Parma cobre as imagens 351 a 460, com a página impressa n − 16', () => {
+    const ns = Object.keys(F.tesseract).map(Number).sort((a, b) => a - b);
+    assert.equal(ns.length, 110);
+    assert.equal(ns[0], 351);
+    assert.equal(ns.at(-1), 460);
+    for (const n of ns) {
+      assert.equal(F.tesseract[n].pagina_impressa, n - 16, String(n));
+      assert.equal(sha(path.join(C, 'marcos/fontes/parma-tesseract', `l${n}.txt`)), F.tesseract[n].sha256, String(n));
     }
   });
 });

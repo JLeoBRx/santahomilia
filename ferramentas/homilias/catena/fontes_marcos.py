@@ -1,0 +1,176 @@
+"""Catena Aurea, Marcos, Etapa 1 (tarefa 1-01): as fontes do texto latino de trabalho.
+
+Quatro leituras da mesma obra, todas de edições de domínio público no archive.org:
+
+- parma-archive: o OCR do archive.org de Parma (Fiaccadori), tomo 11 (`sanctithomaeaqui11thom`), a edição de base (D4);
+- parma-tesseract: um OCR novo das imagens de Parma, feito aqui com o Tesseract (latim), página por página;
+- vives: o OCR do archive.org de Vivès, tomo 16 (`doctorisangelici16thom`);
+- turim: o OCR do archive.org de Turim, Marietti, 1902, volume 1 (`catenaaureainqua0000stho`).
+
+Dos três OCRs do archive.org guarda-se só a parte de Marcos (da epístola dedicatória ao fim do capítulo 16), sem
+mudança, em dados/homilias/catena-aurea/marcos/fontes/, com as linhas e o sha256 em fontes.json. Do OCR novo
+guarda-se o texto de cada imagem (fontes/parma-tesseract/lNNN.txt); as coordenadas das palavras (TSV) ficam no
+cache, porque servem só para recortar as imagens na conferência das dúvidas.
+
+Uso:
+  python3 fontes_marcos.py baixar        # os três OCRs do archive.org (parte de Marcos)
+  python3 fontes_marcos.py tesseract     # o OCR novo das imagens 351 a 460 de Parma
+  python3 fontes_marcos.py conferir      # confere os arquivos guardados com fontes.json
+O cache fica em $CATENA_CACHE ou, sem ela, numa pasta catena-aurea dentro da pasta temporária do sistema.
+"""
+import hashlib
+import html
+import json
+import os
+import re
+import subprocess
+import sys
+import tempfile
+import urllib.request
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+RAIZ = os.path.abspath(os.path.join(AQUI, '..', '..', '..'))
+M = os.path.join(RAIZ, 'dados', 'homilias', 'catena-aurea', 'marcos')
+F = os.path.join(M, 'fontes')
+CACHE = os.environ.get('CATENA_CACHE') or os.path.join(tempfile.gettempdir(), 'catena-aurea')
+REGISTRO = os.path.join(F, 'fontes.json')
+
+ARCHIVE = {
+    'parma-archive': {'id': 'sanctithomaeaqui11thom', 'edicao': 'Parma, Fiaccadori, tomo 11 (série de 1852–1873)'},
+    'vives': {'id': 'doctorisangelici16thom', 'edicao': 'Paris, Vivès, 1871, tomo 16'},
+    'turim': {'id': 'catenaaureainqua0000stho', 'edicao': 'Turim, Marietti, 1902, volume 1'},
+}
+# Imagens de Parma com Marcos: 352 (prefácio, p. 336) a 455 (Mc 16, p. 439); com margem dos dois lados.
+IMAGENS = range(351, 461)
+DESLOCAMENTO_PARMA = 16  # imagem n = página impressa n - 16 (conferido nas imagens 300, 356, 357, 362 e 368)
+
+
+def sha(texto):
+    return hashlib.sha256(texto.encode('utf-8')).hexdigest()
+
+
+def baixar_ocr(ident):
+    os.makedirs(CACHE, exist_ok=True)
+    arq = os.path.join(CACHE, ident + '_djvu.txt')
+    if not os.path.exists(arq):
+        url = f'https://archive.org/stream/{ident}/{ident}_djvu.txt'
+        with urllib.request.urlopen(url, timeout=300) as r:
+            s = r.read().decode('utf-8', 'replace')
+        m = re.search(r'<pre[^>]*>(.*?)</pre>', s, re.S)
+        if not m:
+            raise SystemExit(f'sem o texto do OCR em {url}')
+        with open(arq, 'w', encoding='utf-8') as f:
+            f.write(html.unescape(m.group(1)))
+    with open(arq, encoding='utf-8') as f:
+        return f.read()
+
+
+def limites(chave, linhas):
+    """(primeira, última) linha (base 0, inclusive) da parte de Marcos: da epístola dedicatória a Aníbal até o fim
+    do capítulo 16, antes do que vem depois no volume (explicit, índice)."""
+    n = len(linhas)
+    saud = [i for i, l in enumerate(linhas) if i > n * 0.5 and re.search(r'Hannibald', l)]
+    if not saud:
+        raise SystemExit(f'{chave}: saudação a Aníbal não encontrada')
+    ini = saud[0]
+    for j in range(ini, max(ini - 40, 0), -1):
+        if re.search(r'EPISTOLA\s+DEDICATORIA', linhas[j]):
+            ini = j
+            break
+    fim = n - 1
+    for j in range(ini, n):
+        if re.search(r'EXPLICIT\s+VOLUMEN|^\s*INDEX\s*$', linhas[j]):
+            fim = j - 1
+            break
+    return ini, fim
+
+
+def baixar():
+    os.makedirs(F, exist_ok=True)
+    reg = ler_registro()
+    for chave, a in ARCHIVE.items():
+        texto = baixar_ocr(a['id'])
+        linhas = texto.split('\n')
+        ini, fim = limites(chave, linhas)
+        parte = '\n'.join(linhas[ini:fim + 1]) + '\n'
+        with open(os.path.join(F, chave + '.txt'), 'w', encoding='utf-8') as f:
+            f.write(parte)
+        reg['archive'][chave] = {
+            'edicao': a['edicao'], 'identificador': a['id'],
+            'origem': f"https://archive.org/stream/{a['id']}/{a['id']}_djvu.txt",
+            'linhas_no_ocr_completo': [ini + 1, fim + 1], 'sha256_do_ocr_completo': sha(texto),
+            'arquivo': f'fontes/{chave}.txt', 'sha256_do_arquivo': sha(parte),
+            'palavras': len(re.findall(r'[A-Za-z]{2,}', parte))}
+        print(f'{chave}: linhas {ini + 1}–{fim + 1}, {reg["archive"][chave]["palavras"]} palavras')
+    gravar_registro(reg)
+
+
+def tesseract():
+    pasta = os.path.join(F, 'parma-tesseract')
+    os.makedirs(pasta, exist_ok=True)
+    tsv = os.path.join(CACHE, 'parma-tsv')
+    os.makedirs(tsv, exist_ok=True)
+    reg = ler_registro()
+    versao = subprocess.run(['tesseract', '--version'], capture_output=True, text=True).stdout.split('\n')[0]
+    for n in IMAGENS:
+        base = os.path.join(tsv, f'l{n}')
+        if not os.path.exists(base + '.tsv'):
+            img = base + '.jpg'
+            url = f"https://iiif.archive.org/iiif/{ARCHIVE['parma-archive']['id']}${n}/full/full/0/default.jpg"
+            urllib.request.urlretrieve(url, img)
+            subprocess.run(['tesseract', img, base, '-l', 'lat', '--psm', '3', 'txt', 'tsv'], capture_output=True)
+            os.remove(img)
+        with open(base + '.txt', encoding='utf-8') as f:
+            t = f.read()
+        with open(os.path.join(pasta, f'l{n}.txt'), 'w', encoding='utf-8') as f:
+            f.write(t)
+        reg['tesseract'][str(n)] = {'pagina_impressa': n - DESLOCAMENTO_PARMA, 'sha256': sha(t)}
+    reg['tesseract_info'] = {
+        'programa': versao, 'idioma': 'lat', 'modo': '--psm 3',
+        'imagens': f'{IMAGENS.start}–{IMAGENS.stop - 1}',
+        'origem': f"https://iiif.archive.org/iiif/{ARCHIVE['parma-archive']['id']}$N/full/full/0/default.jpg",
+        'deslocamento': f'imagem n = página impressa n − {DESLOCAMENTO_PARMA}'}
+    gravar_registro(reg)
+    print(len(reg['tesseract']), 'imagens')
+
+
+def ler_registro():
+    if os.path.exists(REGISTRO):
+        with open(REGISTRO, encoding='utf-8') as f:
+            return json.load(f)
+    return {'_leia': 'Procedência das fontes do texto latino de trabalho de Marcos (Etapa 1). Gerado por '
+                     'ferramentas/homilias/catena/fontes_marcos.py; não editar à mão.',
+            'archive': {}, 'tesseract': {}}
+
+
+def gravar_registro(reg):
+    with open(REGISTRO, 'w', encoding='utf-8') as f:
+        json.dump(reg, f, ensure_ascii=False, indent=1)
+        f.write('\n')
+
+
+def conferir():
+    reg = ler_registro()
+    erros = 0
+    for chave, a in reg['archive'].items():
+        with open(os.path.join(M, a['arquivo']), encoding='utf-8') as f:
+            if sha(f.read()) != a['sha256_do_arquivo']:
+                print('diferente:', a['arquivo']); erros += 1
+    for n, t in reg['tesseract'].items():
+        with open(os.path.join(F, 'parma-tesseract', f'l{n}.txt'), encoding='utf-8') as f:
+            if sha(f.read()) != t['sha256']:
+                print('diferente: imagem', n); erros += 1
+    print('erros:', erros)
+    return erros
+
+
+if __name__ == '__main__':
+    cmd = sys.argv[1] if len(sys.argv) > 1 else ''
+    if cmd == 'baixar':
+        baixar()
+    elif cmd == 'tesseract':
+        tesseract()
+    elif cmd == 'conferir':
+        sys.exit(1 if conferir() else 0)
+    else:
+        print(__doc__)

@@ -71,7 +71,33 @@
   },
   "etapa_1": {
    "titulo": "Texto latino de trabalho de Marcos",
-   "estado": "não iniciada; depende de autorização do responsável"
+   "estado": "em andamento",
+   "aprovacao": "«Autorizar Etapa 1», resposta do responsável, em 23/12/2026, à pergunta «Autoriza a Etapa 1 (texto latino de Marcos) conforme o plano?»",
+   "plano": "marcos/INVENTARIO-ETAPA0.md, seção 8",
+   "metodo": "Base: Parma, tomo 11 (D4). Além dos OCRs do archive.org de Parma, Vivès e Turim, entra uma quarta leitura: um OCR novo das imagens de Parma (Tesseract, latim), página por página, que dá a imagem e a posição de cada palavra. As quatro leituras são alinhadas palavra a palavra e votam; o que não se resolve pelas regras vai para a conferência na imagem de Parma, com a decisão registrada em marcos/revisao/. Ferramentas em ferramentas/homilias/catena/.",
+   "tarefas": [
+    {
+     "id": "1-01",
+     "titulo": "Fontes: a parte de Marcos dos três OCRs e o OCR novo das imagens de Parma",
+     "estado": "concluída",
+     "resultado": "Em marcos/fontes/: a parte de Marcos (da epístola dedicatória ao fim do capítulo 16) dos OCRs do archive.org de Parma (linhas 53941–71190, cerca de 102 mil palavras), Vivès (63200–83346) e Turim (65807–86365), sem mudança; e o OCR novo das imagens 351 a 460 de Parma (Tesseract 5.3.4, latim), um arquivo por imagem. Procedência, linhas e sha256 em fontes.json, conferidos pelos testes. A imagem n é a página impressa n − 16."
+    },
+    {
+     "id": "1-02",
+     "titulo": "Ferramenta de colação e de divisão em capítulos, seções e trechos",
+     "estado": "em andamento"
+    },
+    {
+     "id": "1-03",
+     "titulo": "Texto latino capítulo por capítulo (prefácio e capítulos 1 a 16), com as dúvidas conferidas na imagem",
+     "estado": "não iniciada"
+    },
+    {
+     "id": "1-04",
+     "titulo": "Tabela de seções confirmada pelo texto, testes e relatório da Etapa 1",
+     "estado": "não iniciada"
+    }
+   ]
   },
   "etapa_2": {
    "titulo": "Tradução portuguesa de Marcos",
