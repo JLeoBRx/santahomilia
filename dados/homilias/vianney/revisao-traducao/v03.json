@@ -1,0 +1,763 @@
+{
+ "_leia": "Conferência da tradução de um sermão (Etapa 2): a segunda leitura com o francês, as mudanças que ela fez, as dúvidas de tradução e o exame de cada aviso da verificação automática (traducao.py). Os hashes amarram o registro aos dois textos: se um mudar, a conferência tem de ser refeita.",
+ "sermao": "v03",
+ "tarefa": "2-18",
+ "data": "2026-12-23",
+ "original": "frances/v03.txt",
+ "traducao": "portugues/v03.txt",
+ "sha256_original": "6e3fbf2b7f6d96752cedb0c2d0a1ed99d492cc23e3ad5ba5a59b2aaf671f0d33",
+ "sha256_traducao": "cc2c42a2ff226f68eb58df5ceed1e0a6e71a6af18dfb3799615d280a30ce9847",
+ "como": "Tradução e segunda leitura do projeto (inteligência artificial), parágrafo a parágrafo, ao lado do francês; verificação automática com traducao.py. Não substitui revisão humana independente.",
+ "paragrafos_conferidos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25
+ ],
+ "notas_conferidas": [
+  1
+ ],
+ "mudancas_na_segunda_leitura": [
+  {
+   "bloco": "paragrafo 4",
+   "antes": "só passaram a vida a vomitar, pelos seus escritos, tudo o que",
+   "depois": "só passaram a vida a vomitar pelos seus escritos tudo o que",
+   "motivo": "R-v03-01 (revisor): «qu’à vomir par leurs écrits tous ce que»: o francês não separa o verbo do objeto com vírgulas (6.4)."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "e que, abandonando-a, só poderíamos ser infelizes?",
+   "depois": "e que, abandonando-a, só podíamos ser infelizes?",
+   "motivo": "R-v03-02 (revisor): «nous ne pouvions être que malheureux»: o imperfeito do francês (lição 7 do ciclo 8)."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "Mas, direis agora:",
+   "depois": "Mas, dir-me-eis agora:",
+   "motivo": "R-v03-03 (revisor): «me direz-vous»: «dir-me-eis», a forma dos sermões fechados (168 vezes); o «me» tinha caído."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "um miserável que dirão e de não temer",
+   "depois": "um miserável que dirão, e de não temer",
+   "motivo": "R-v03-04 (revisor): «qu’en-dira-t-on, et de ne pas craindre»: a vírgula antes de «et» fica (6.4)."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "É verdade, direis, que",
+   "depois": "É verdade, dir-me-eis, que",
+   "motivo": "R-v03-05 (revisor): «me direz-vous»: «dir-me-eis» (o «me» tinha caído)."
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "Ah! dirás, farei muito mais mal",
+   "depois": "Ah! dir-me-ás, farei muito mais mal",
+   "motivo": "R-v03-06 (revisor): «me direz-vous», dentro do «tu» do «mon ami»: «dir-me-ás» (o «me» tinha caído)."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "– Mas, direis, somos bem forçados",
+   "depois": "– Mas, dir-me-eis, somos bem forçados",
+   "motivo": "R-v03-07 (revisor): «me direz-vous»: «dir-me-eis» (o «me» tinha caído)."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "Quantas vezes este maldito respeito humano te impediu de assistir ao catecismo, à oração da noite? Quantas vezes, estando em tua casa e fazendo algumas orações ou algumas leituras de piedade, te escondeste ao ver chegar alguém. Quantas vezes o respeito humano te fez violar a lei do jejum ou da abstinência, não ousando assim dizer que jejuavas, ou que não comias carne? Quantas vezes não ousaste dizer o teu Angelus diante dos outros, ou te contentaste em dizê-lo no teu coração, ou saíste para dizê-lo fora? Quantas vezes não fizeste orações de manhã ou à noite, porque te encontravas com pessoas que não as faziam; e tudo isso por receio de que zombassem de ti.",
+   "depois": "Quantas vezes este maldito respeito humano vos impediu de assistir ao catecismo, à oração da noite? Quantas vezes, estando em vossa casa e fazendo algumas orações ou algumas leituras de piedade, vos escondestes ao ver chegar alguém. Quantas vezes o respeito humano vos fez violar a lei do jejum ou da abstinência, e não ousando assim dizer que jejuáveis, ou que não comíeis carne? Quantas vezes não ousastes dizer o vosso Angelus diante dos outros, ou vos contentastes em dizê-lo no vosso coração, ou saístes para dizê-lo fora? Quantas vezes não fizestes orações de manhã ou à noite, porque vos encontrastes com pessoas que não as faziam; e tudo isso por receio de que zombassem de vós.",
+   "motivo": "R-v03-08 (revisor): G-13: sem vocativo no singular, os particípios «caché», «contenté», «sorti» só concordam com o «vous» e vão para o plural (lição 2 do ciclo 5); o «tu» do «mon ami» do §10 fecha com o parágrafo, e o §11 acaba no plural «Allez, pauvres esclaves du monde». Junto: «, et n’osant» → «, e não ousando» (6.4); «parce que vous vous êtes trouvé» → «vos encontrastes» (tempo do francês, lição 7 do ciclo 8)."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "não procures nem sigas senão um senhor",
+   "depois": "não procures, e não sigas senão um senhor",
+   "motivo": "R-v03-09 (revisor): «ne cherchez, et ne suivez qu’un maître»: a vírgula e o «et» do francês ficam (6.4)."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "Mas a infeliz não se atreveu a pedi-la",
+   "depois": "Mas a infeliz guardou-se bem de lha pedir",
+   "motivo": "R-v03-10 (revisor): «se garda bien de la lui demander»: «guardar-se bem de», como em v41 e v47; «não se atrever» muda o sentido."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "Quantos que são mais reservados nas suas palavras e mais modestos na igreja",
+   "depois": "Quantas que são mais reservadas nas suas palavras e mais modestas na igreja",
+   "motivo": "R-v03-11 (revisor): «Combien qui sont plus réservées … et plus modestes»: o feminino do francês (as pessoas)."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "Mas, direis, há bem com que fazer para que o mundo",
+   "depois": "Mas, dir-me-eis, há muito que fazer para que o mundo",
+   "motivo": "R-v03-12 (revisor): «me direz-vous»: «dir-me-eis»; «il y a bien de quoi faire» é «há muito que fazer», como «Il y a bien à faire» no §23; «há bem com que fazer» é decalque."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "Além disso, Jesus Cristo nos disse: Bem-aventurados",
+   "depois": "Além disso, Jesus Cristo bem nos disse: Bem-aventurados",
+   "motivo": "R-v03-13 (revisor): G-21: a pergunta negativa que a edição fecha com «!» afirma, com «bem» (R-L3-03)."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "Mas, direis, há ainda bem com que fazer.",
+   "depois": "Mas, dir-me-eis, há ainda muito que fazer.",
+   "motivo": "R-v03-14 (revisor): Como no §16: «dir-me-eis» e «há muito que fazer»."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "por mais que soframos, nada os pode deter",
+   "depois": "por mais que sofram, nada os pode deter",
+   "motivo": "R-v03-15 (revisor): «ils ont beau souffrir»: terceira pessoa do plural, não «nós»."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "Como, meus irmãos, não parece natural que",
+   "depois": "Como, meus irmãos, bem parece natural que",
+   "motivo": "R-v03-16 (revisor): G-22: a pergunta negativa fechada com ponto afirma, com «bem» (R-L3-03)."
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "quereis uma prova? eis.",
+   "depois": "quereis uma prova? ei-la.",
+   "motivo": "R-v03-17 (revisor): «la voici»: «ei-la», forma da casa."
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "Está bem convencida de que só",
+   "depois": "Está por demais convencida de que só",
+   "motivo": "R-v03-18 (revisor): «Elle est trop bien convaincue»: o «trop» tinha caído."
+  },
+  {
+   "bloco": "paragrafo 23",
+   "antes": "Toma, meu amigo, escuta-me",
+   "depois": "Olha, meu amigo, escuta-me",
+   "motivo": "R-v03-19 (revisor): «Tenez», interjeição: «Olha/Olhai», como em v12, v19, v31, v42, v43, v47, v50; «Toma» só quando se entrega algo (v48, v84)."
+  }
+ ],
+ "duvidas_de_traducao": [
+  {
+   "bloco": "epigrafe",
+   "frances": "Beatus qui non fuerit scandatizatus in me.",
+   "traducao": "Beatus qui non fuerit scandatizatus in me.",
+   "nota": "«scandatizatus» como a edição dá (latim «scandalizatus»); alternativa: corrigir"
+  },
+  {
+   "bloco": "epigrafe",
+   "frances": "Bienheureux celui qui ne prendra pas de moi un sujet de scandale.",
+   "traducao": "Bem-aventurado aquele que não tomar de mim motivo de escândalo.",
+   "nota": "«ne prendra pas» → «não tomar» (futuro do subjuntivo); alternativa: «não tomará»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "la vaine gloire",
+   "traducao": "a vanglória",
+   "nota": "«vaine gloire» → «vanglória» (sem precedente exato); alternativa «vã glória»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "annonce un esprit faible et borné",
+   "traducao": "revela um espírito fraco e limitado",
+   "nota": "«borné» → «limitado», sem precedente; alternativa «acanhado»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "nous soyons si lâches, qu’à la première occasion nous violons",
+   "traducao": "sejamos tão covardes que, na primeira ocasião, violamos",
+   "nota": "a construção da edição (subjuntivo + indicativo) mantida; alternativa: «violemos»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "Malheureux ! que vous a fait cette belle et sainte religion pour tant la persécuter, puisqu’elle seule peut rendre l’homme heureux sur la terre.",
+   "traducao": "Infelizes! que vos fez esta bela e santa religião para tanto persegui-la, já que só ela pode tornar o homem feliz na terra.",
+   "nota": "pergunta fechada com ponto, mantida; o singular vai ao plural; alternativa «?»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Mais il n’ont pas brisé la pierre",
+   "traducao": "Mas não quebraram a pedra",
+   "nota": "«il n’ont» lido «ils n’ont»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "tous ce que le démon pouvait leur inspirer",
+   "traducao": "tudo o que o demônio podia inspirar-lhes",
+   "nota": "«tous ce que» lido «tout ce que»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "Dites-moi, mon ami, que vous a fait cette religion",
+   "traducao": "Dize-me, meu amigo, que te fez esta religião",
+   "nota": "o 1º «mon ami» do §4 abre o «tu» até o fim do parágrafo; alternativa «vós» (o francês usa «vous»)"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "il ne faut pas leur en parler",
+   "traducao": "não devemos falar disso com eles",
+   "nota": "1ª plural, sem «se» + oblíquo; alternativa: «não se deve falar-lhes disso»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "soyez bien sûr que dans le cœur",
+   "traducao": "tende bem a certeza de que, no coração",
+   "nota": "«sûr» (singular) → plural do auditório; alternativa: «tu» não cabe (sem «mon ami» antes)"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Ah ! mon Dieu, peut-on bien y penser et vivre encore esclave du monde ?",
+   "traducao": "Ah! meu Deus, podemos bem pensar nisso e viver ainda escravos do mundo?",
+   "nota": "«on» → 1ª plural, «esclave» → plural; o trecho em «tu» acaba antes"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Vous craignez d’être raillé ? Ah ! malheureux, regardez Jésus-Christ sur la croix",
+   "traducao": "Temeis ser escarnecidos? Ah! infelizes, olhai Jesus Cristo na cruz",
+   "nota": "os singulares antes do primeiro «mon ami» do §10 vão ao plural do auditório; alternativa: «tu» desde «Vous craignez d’être raillé ?»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "vous en avez souri.- Mais, me direz-vous",
+   "traducao": "sorristes disso. – Mas, dir-me-eis",
+   "nota": "«.-» da edição → «. –» [«traducao» acertada por R-v03-07]"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Vous craignez, mon ami, d’être raillé ?",
+   "traducao": "Temes, meu amigo, ser escarnecido?",
+   "nota": "abre o «tu» até o plural marcado do §11 («Allez, pauvres esclaves»)"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "Combien de fois ce maudit respect humain vous a empêché d’assister au catéchisme",
+   "traducao": "Quantas vezes este maldito respeito humano vos impediu de assistir ao catecismo",
+   "nota": "o «tu» continua do §10 até «Allez, pauvres esclaves»; alternativa: «vós» no §11 com os particípios no plural [«traducao» acertada por R-v03-08]"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "Vous ne pouvez servir Dieu et le monde",
+   "traducao": "Não podeis servir a Deus e ao mundo",
+   "nota": "citação de Mt 6,24 em «vós» dentro do trecho em «tu»; alternativa: «Não podes servir»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "N’est-ce pas que vous avez bonne grâce d’être tantôt à Dieu et tantôt au monde !",
+   "traducao": "Não é verdade que ficas muito bem, sendo ora de Deus, ora do mundo!",
+   "nota": "pergunta irônica fechada com «!»; alternativa: «Que bela figura fazes, sendo ora de Deus, ora do mundo!»"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "Pauvre aveugle ! que vous êtes à plaindre !",
+   "traducao": "Pobre cego! como és digno de lástima!",
+   "nota": "«Pauvre aveugle» abre o «tu»; o francês usa «vous»; alternativa: «vós»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "afin que tu me l’apportes",
+   "traducao": "a fim de que ma tragas",
+   "nota": "«ma» (me + a), sem precedente; alternativa: «a fim de que ma traga»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "Allez, dit ce malheureux roi à un bourreau, allez couper la tête de Jean-Baptiste",
+   "traducao": "Vai, disse esse infeliz rei a um carrasco, vai cortar a cabeça de João Batista",
+   "nota": "o rei a uma só pessoa em relato: «tu» (R-L3-01), embora o francês use «vous»; alternativa: «ide»"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "Combien de personnes qui ne seraient pas si bien ce qu’elles (sont) si elles ne savaient pas être louées du monde.",
+   "traducao": "Quantas pessoas que não seriam tão bem o que (são) se não soubessem ser louvadas do mundo.",
+   "nota": "frase obscura na edição, mantida ao pé da letra; alternativa: «se não esperassem ser louvadas»"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "D’ailleurs, Jésus-Christ ne nous a-t-il pas dit : Bienheureux ceux qui seront méprisés et persécutés !",
+   "traducao": "Além disso, Jesus Cristo bem nos disse: Bem-aventurados os que forem desprezados e perseguidos!",
+   "nota": "pergunta negativa fechada com «!» → afirmação; alternativa: «Jesus Cristo não nos disse…?» [«traducao» acertada por R-v03-13]"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "Et s’il s’agit déjuger des gens de bien",
+   "traducao": "E se se trata de julgar pessoas de bem",
+   "nota": "«déjuger» lido «de juger»"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "Eh quoi ! M.F., ne parait-il pas naturel que",
+   "traducao": "Como, meus irmãos, bem parece natural que",
+   "nota": "pergunta negativa fechada com ponto → afirmação mantendo o ponto; alternativa: «?» [«traducao» acertada por R-v03-16]"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "(du moins si vous ne le faites pas, vous manquez à un de vos premiers devoirs.)",
+   "traducao": "(ao menos se não o fazeis, faltais a um dos vossos primeiros deveres.)",
+   "nota": "parêntese de uma frase inteira, como a edição"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "Oh ! belle religion, que ceux qui vous pratiquent tout de bon sont heureux",
+   "traducao": "Oh! bela religião, como são felizes os que vos praticam de verdade",
+   "nota": "«vous» à religião personificada: «vós»; alternativa: «tu» (mas o francês não usa «tu»)"
+  },
+  {
+   "bloco": "paragrafo 23",
+   "frances": "Tenez, mon ami, écoutez-moi, et je vous dirai ce que vous devez faire",
+   "traducao": "Olha, meu amigo, escuta-me, e dir-te-ei o que deves fazer",
+   "nota": "abre o «tu» até o fim do §23, incluindo as perguntas «Est-ce bien difficile…» e as ações proibidas [«traducao» acertada por R-v03-19]"
+  },
+  {
+   "bloco": "paragrafo 24",
+   "frances": "Sont-ils fâchés, M.F., maintenant, d’avoir méprisé le monde, et ses qu’en dira-t-on.",
+   "traducao": "Não estão eles pesarosos, meus irmãos, agora, de ter desprezado o mundo, e os seus que dirão.",
+   "nota": "pergunta positiva fechada com ponto → «não»; alternativa: «Estão eles pesarosos…?»"
+  },
+  {
+   "bloco": "nota 1 1893",
+   "frances": "Conf. lib. II, c. II, 7.",
+   "traducao": "Conf. lib. II, c. II, 7.",
+   "nota": "fica como a edição (abreviatura latina das «Confissões»); alternativa: «Conf. liv. II, cap. II, 7.»"
+  }
+ ],
+ "avisos_examinados": {
+  "paragrafo 14: frases": {
+   "aviso": "frases 27 no francês, 24 na tradução",
+   "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 27 e o português 24. A diferença de 3 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  },
+  "paragrafo 18: frases": {
+   "aviso": "frases 14 no francês, 12 na tradução",
+   "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 14 e o português 12. A diferença de 2 vem de: «Hélas !» (0), «Eh bien !» (0) e «Eh quoi !» (1), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  },
+  "paragrafo 4: frases": {
+   "aviso": "frases 12 no francês, 9 na tradução",
+   "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 12 e o português 9. A diferença de 3 vem de: «Hélas !» (3), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  },
+  "paragrafo 6: frases": {
+   "aviso": "frases 32 no francês, 30 na tradução",
+   "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 32 e o português 30. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  },
+  "paragrafo 9: razao": {
+   "aviso": "palavras 170 no francês, 143 na tradução (razão 0.84)",
+   "exame": "Palavras 170 no francês e 143 na tradução (razão 0.84). A queda vem da concisão do português: «vous» e «on» somem («on vous pria» → «te pediram»), as contrações («de la» → «da»), «ne… que» → «só» e o pronome sujeito que cai. Conferi frase por frase ao lado do francês: nenhuma frase, oração ou inciso foi omitido."
+  }
+ },
+ "medidas": [
+  {
+   "bloco": "paragrafo 1",
+   "palavras": [
+    318,
+    314
+   ],
+   "razao": 0.99,
+   "frases": [
+    16,
+    15
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 2",
+   "palavras": [
+    97,
+    98
+   ],
+   "razao": 1.01,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 3",
+   "palavras": [
+    142,
+    128
+   ],
+   "razao": 0.9,
+   "frases": [
+    8,
+    7
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 4",
+   "palavras": [
+    271,
+    241
+   ],
+   "razao": 0.89,
+   "frases": [
+    12,
+    9
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 5",
+   "palavras": [
+    151,
+    153
+   ],
+   "razao": 1.01,
+   "frases": [
+    9,
+    9
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 6",
+   "palavras": [
+    494,
+    467
+   ],
+   "razao": 0.95,
+   "frases": [
+    32,
+    30
+   ],
+   "mf_irmaos": [
+    6,
+    6
+   ]
+  },
+  {
+   "bloco": "paragrafo 7",
+   "palavras": [
+    51,
+    47
+   ],
+   "razao": 0.92,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 8",
+   "palavras": [
+    98,
+    93
+   ],
+   "razao": 0.95,
+   "frases": [
+    7,
+    6
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 9",
+   "palavras": [
+    170,
+    143
+   ],
+   "razao": 0.84,
+   "frases": [
+    11,
+    11
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 10",
+   "palavras": [
+    368,
+    322
+   ],
+   "razao": 0.88,
+   "frases": [
+    15,
+    15
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 11",
+   "palavras": [
+    167,
+    142
+   ],
+   "razao": 0.85,
+   "frases": [
+    6,
+    6
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 12",
+   "palavras": [
+    244,
+    226
+   ],
+   "razao": 0.93,
+   "frases": [
+    9,
+    9
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 13",
+   "palavras": [
+    207,
+    187
+   ],
+   "razao": 0.9,
+   "frases": [
+    16,
+    15
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 14",
+   "palavras": [
+    484,
+    460
+   ],
+   "razao": 0.95,
+   "frases": [
+    27,
+    24
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 15",
+   "palavras": [
+    199,
+    175
+   ],
+   "razao": 0.88,
+   "frases": [
+    10,
+    10
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 16",
+   "palavras": [
+    277,
+    257
+   ],
+   "razao": 0.93,
+   "frases": [
+    9,
+    8
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 17",
+   "palavras": [
+    198,
+    190
+   ],
+   "razao": 0.96,
+   "frases": [
+    11,
+    11
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 18",
+   "palavras": [
+    234,
+    216
+   ],
+   "razao": 0.92,
+   "frases": [
+    14,
+    12
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 19",
+   "palavras": [
+    169,
+    144
+   ],
+   "razao": 0.85,
+   "frases": [
+    4,
+    4
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 20",
+   "palavras": [
+    422,
+    404
+   ],
+   "razao": 0.96,
+   "frases": [
+    15,
+    14
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 21",
+   "palavras": [
+    106,
+    97
+   ],
+   "razao": 0.92,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 22",
+   "palavras": [
+    320,
+    291
+   ],
+   "razao": 0.91,
+   "frases": [
+    15,
+    15
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 23",
+   "palavras": [
+    299,
+    269
+   ],
+   "razao": 0.9,
+   "frases": [
+    14,
+    13
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 24",
+   "palavras": [
+    62,
+    62
+   ],
+   "razao": 1.0,
+   "frases": [
+    3,
+    3
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 25",
+   "palavras": [
+    182,
+    167
+   ],
+   "razao": 0.92,
+   "frases": [
+    7,
+    6
+   ],
+   "mf_irmaos": [
+    4,
+    4
+   ]
+  }
+ ]
+}

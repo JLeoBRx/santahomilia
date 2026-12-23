@@ -5705,3 +5705,70 @@ A edição corta o sermão no fim do §28. Do tomo 1, revisto pela edição de
   (21 mudanças, 28 dúvidas): as acima.
 - **Avisos.** Sete de frases (§10, §14, §16, §19, §20, §23, §25), com exame
   escrito. Nenhuma frase omitida.
+
+## v03 — Segundo domingo do Advento, «Sobre o respeito humano»
+
+Tarefa 2-18, 23/12/2026. Conferência: `revisao-traducao/v03.json`. Do lote
+de seis (v01 a v04 e os dois textos de abertura da edição de 1893) da
+oficina de tradução (`oficina/`), no fluxo novo: primeira redação,
+especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo revisor e
+revisão em `oficina/revisaoopus.md`. Cerca de 5.900 palavras no francês
+(parágrafos e notas), em 25 parágrafos e 1 nota, de 1893. Da glória de levar
+o nome de cristão (§1), o sermão mostra, na primeira parte, quem são os
+culpados de respeito humano, deixando de lado os ímpios declarados, e quando
+se age por respeito humano (§2–§17); na segunda, por que se escarnece dos
+que fazem profissão de piedade (§18–§24); e conclui com quão poucos servem
+verdadeiramente a Deus (§25). Do tomo 1, revisto pela edição de 1883.
+
+- **Cabeçalho e epígrafe.** Duas linhas, como a edição: «SEGUNDO DOMINGO DO
+  ADVENTO» e «Sobre o respeito humano». O latim letra por letra, com
+  «scandatizatus» como a edição o dá (G-01); a linha francesa traduzida, com
+  a referência no fim da mesma linha, «(Mt 11,6)».
+- **Tratamento.** «Vós» ao auditório. Os quinze «mon ami» abrem o «tu» até o
+  fim do parágrafo ou até um plural marcado (R-v27-01; G-06, G-25). O §11
+  fica em «vós»: sem vocativo no singular, os particípios «caché»,
+  «contenté», «sorti» só concordam com o «vous» e vão ao plural (lição 2 do
+  ciclo 5), e o parágrafo acaba no plural «pauvres esclaves» (R-v03-08,
+  G-13); pela mesma razão, os singulares antes do «mon ami» do §10 vão ao
+  plural (G-11). A palavra de Cristo citada (Mt 6,24) fica em «vós» dentro
+  do «tu» (§12; G-14). «Tu» também onde uma só pessoa é tratada num relato:
+  a mãe de Herodíades à filha e Herodes ao carrasco (G-17, G-18). A religião
+  personificada em «vós» (G-24).
+- **Parênteses de 1883.** Nove, nos dois lados, bloco por bloco: §14, §15,
+  §19 (a frase inteira), §22, §23 (dois), §24 e §25 (dois).
+- **O que ficou como a edição dá.** «scandatizatus» na epígrafe; a frase
+  quebrada do §4; a frase obscura do §15 («não seriam tão bem o que (são)»,
+  G-20); a nota 1, «Conf. lib. II, c. II, 7.» (G-28); as falas sem aspas.
+- **Erros da edição lidos pelo sentido.** «il n’ont» lido «ils n’ont» e
+  «tous ce que» lido «tout ce que» (§4); «où» lido «ou» (§6); «déjuger» lido
+  «de juger» (§18); «.-» lido «. –» (§10; G-12).
+- **Perguntas que a edição fecha com ponto ou com «!».** As negativas
+  afirmam, com «bem» (R-L3-03): «Jesus Cristo bem nos disse» (§16; R-v03-13,
+  G-21) e «bem parece natural» (§18; R-v03-16, G-22); «Não estão eles
+  pesarosos…», positiva com ponto, nega como está (§24; G-26).
+- **Vocabulário e pontuação.** «me direz-vous» → «dir-me-eis» (§6, §7, §10,
+  §16, §17), e «dir-me-ás» dentro do «tu» (§9) (R-v03-03, -05, -06, -07,
+  -12, -14); «il y a bien de quoi faire» → «há muito que fazer» (§16, §17);
+  «se garda bien de la lui demander» → «guardou-se bem de lha pedir», como
+  em v41 e v47 (§14; R-v03-10); «Combien qui sont plus réservées» → «Quantas
+  que são mais reservadas», no feminino (§15; R-v03-11); «ils ont beau
+  souffrir» → «por mais que sofram» (§17; R-v03-15); «la voici» → «ei-la»
+  (§22; R-v03-17); «trop bien convaincue» → «por demais convencida» (§22;
+  R-v03-18); «Tenez» → «Olha», a interjeição, como em v12, v19, v31 e outros
+  (§23; R-v03-19); «que dirão»; «Eh quoi !» → «Como,»; «gros péché» →
+  «pecado grave»; «cabaret» → «taberna». As vírgulas de 6.4: o verbo não se
+  separa do objeto (§4; R-v03-01), e a vírgula antes de «et» fica (§6, §12;
+  R-v03-04, -09).
+- **Tempo e modo.** «só podíamos ser infelizes», com o imperfeito do francês
+  (§4; R-v03-02, lição 7 do ciclo 8); «sejamos tão covardes que… violamos»
+  (G-04); «não tomar», o futuro do subjuntivo da epígrafe (G-02).
+- **Notas.** A única, de 1893, fica como a edição: «Conf. lib. II, c. II,
+  7.». As referências não foram conferidas contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; dezenove correções do revisor, todas na conferência (19
+  mudanças, 30 dúvidas): as acima. Com a passagem do §11 para «vós», o aviso
+  de razão de palavras desse parágrafo deixou de existir, e o exame saiu da
+  especificação.
+- **Avisos.** Quatro de frases (§4, §6, §14, §18) e um de razão de palavras
+  (§9), com exame escrito. Nenhuma frase omitida.
