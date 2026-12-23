@@ -1,17 +1,17 @@
 {
  "estatisticas": {
-  "so_a_base": 801,
-  "decisao": 1376,
-  "unanime": 75575,
-  "maioria": 15661,
-  "pontuacao": 2782,
-  "lexico": 256,
-  "autor": 1409,
-  "parma_no_empate": 62,
+  "so_a_base": 794,
+  "decisao": 1499,
+  "unanime": 75544,
+  "maioria": 15634,
+  "pontuacao": 2776,
+  "lexico": 255,
+  "autor": 1408,
+  "parma_no_empate": 61,
   "acrescentada": 6,
-  "duvida": 89,
-  "erro_comum_de_parma": 17,
-  "virgula": 117,
+  "duvida": 51,
+  "erro_comum_de_parma": 6,
+  "virgula": 116,
   "ponto_tirado": 50,
   "ponto_da_abreviatura": 1,
   "caixa_no_meio": 14,
@@ -21,11 +21,11 @@
   "tirada": 426
  },
  "decisoes": {
-  "registradas": 1376,
-  "aplicadas": 1376,
+  "registradas": 1499,
+  "aplicadas": 1499,
   "sem_lugar": []
  },
- "duvidas_pendentes": 153,
+ "duvidas_pendentes": 50,
  "divisao": {
   "0": {
    "avisos": [
@@ -142,9 +142,7 @@
   "15": {
    "avisos": [
     "seção 3: no Evangelho o OCR lê «9.»",
-    "seção 3: no comentário o OCR lê «9.»",
-    "seção 5: no Evangelho o OCR lê «9.»",
-    "seção 5: no comentário o OCR lê «9.»"
+    "seção 5: no Evangelho o OCR lê «9.»"
    ],
    "conferencia": []
   },
@@ -631,17 +629,6 @@
    "regra": "parma_no_empate",
    "capitulo": 15,
    "pagina": 433
-  },
-  {
-   "chave": "l451:1036:1133",
-   "texto": "n",
-   "outras": {
-    "vives": "in",
-    "turim": "in"
-   },
-   "regra": "parma_no_empate",
-   "capitulo": 15,
-   "pagina": 435
   },
   {
    "chave": "l453:2300:3566",

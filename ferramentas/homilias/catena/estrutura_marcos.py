@@ -40,7 +40,7 @@ SEGUNDO_NOME = {'Nyssenus', 'Nissenus', 'Antiochenus', 'Chrysologus', 'Damascenu
 INDICACAO_INICIO = {'in', 'super', 'de', 'ubi', 'ad', 'contra', 'lib', 'hom', 'homil', 'serm', 'epist', 'tract',
                     'cap', 'quaest', 'quaestionum', 'Marc', 'Mare', 'Matth', 'Luc', 'Joan', 'Commen', 'Comment',
                     'Comm', 'prope', 'non', 'paulo', 'circa', 'versus', 'post', 'ante', 'inter', 'sup', 'Moral'}
-ABREV = re.compile(r'^(cons|Evang|lib|cap|hom|homil|Matth|Marc|Mare|Mar|Luc|Joan|Comm|Commen|Comment|princ|prine|'
+ABREV = re.compile(r'^(cons|consen|conc|Evang|lib|cap|hom|homil|Matth|Marc|Mare|Mar|Luc|Joan|Comm|Commen|Comment|princ|prine|'
                    r'med|sup|serm|epist|tract|quaest|ord|al|vel|init|circ|ant|post|Psal|Isa|Gen|Exod|Rom|Cor|'
                    r'Gal|Ephes|Hebr|Jac|Petr|Apoc|Ps|Prov|Eccl|Sap|Eccli|Jer|Ezech|Dan|Os|Mich|Zach|Mal|Tim|Tit|'
                    r'Thess|Phil|Col|Reg|Paral|Esd|Num|Deut|Jos|Jud|Ruth|Tob|Judith|Esth|Job|Cant|Bar|Joel|Amos|'
