@@ -17,6 +17,25 @@ M = os.path.join(RAIZ, 'dados', 'homilias', 'catena-aurea', 'marcos')
 F = os.path.join(M, 'fontes')
 CACHE = os.environ.get('CATENA_CACHE') or os.path.join(tempfile.gettempdir(), 'catena-aurea')
 
+# o texto de Marcos da Vulgata Clementina (Clementine Vulgate Project), para o léxico e para achar os começos de seção
+VULGATA_URL = 'https://raw.githubusercontent.com/BibleGet-I-O/Clementine-Vulgate/master/src/utf8/Mc.lat'
+
+
+def vulgata():
+    """o texto da Vulgata de Marcos, como baixado (fica no cache), e o mesmo texto com as ligaduras æ e œ reparadas:
+    o arquivo traz «œ» como o caractere de controle U+009C (e «Œ» como U+008C), herança de uma conversão de código"""
+    arq = os.path.join(CACHE, 'vulgata-Mc.lat')
+    if not os.path.exists(arq):
+        import urllib.request
+        os.makedirs(CACHE, exist_ok=True)
+        with urllib.request.urlopen(VULGATA_URL, timeout=120) as r:
+            dados = r.read().decode('utf-8')
+        with open(arq, 'w', encoding='utf-8') as f:
+            f.write(dados)
+    with open(arq, encoding='utf-8') as f:
+        bruto = f.read()
+    return bruto, bruto.replace('\x9c', 'œ').replace('\x8c', 'Œ')
+
 NOTA = re.compile(r'^\W{0,2}\(\s*[\w&]{1,2}\s*[\)\]j]')          # «(1) Al. ...», com as variantes do OCR
 CHAMADA = re.compile(r'^\(\s*[\w&]{1,2}\s*\)([\.,:;»]*)$')       # «(1)» dentro do texto
 CABECALHO = re.compile(r'CATENA\s+AUR|EVANGEL\w*\s*,?\s+(CAP|PR)|Opera\s+omnia|^\W*\d{1,4}\W*$', re.I)
@@ -148,6 +167,14 @@ def ordem_de_leitura(W, H, linhas):
     g = medianiz(W, linhas)
     sep = sorted([l for l in linhas if l['left'] < g - 30 and l['right'] > g + 30], key=lambda l: l['top'])
     cortes = [-1] + [l['top'] for l in sep] + [H + 1]
+    # o passo de uma linha à outra no corpo do texto, medido na página inteira (cada coluna, linhas em letra do corpo)
+    corpo = statistics.median([l['h'] for l in linhas if l['h'] >= 24] or [40])
+    passos = []
+    for col in (True, False):
+        ls = sorted([l for l in linhas if l not in sep and l['h'] > 0.9 * corpo and
+                     ((l['left'] + l['right']) / 2 < g) == col], key=lambda l: l['top'])
+        passos += [b['top'] - a['top'] for a, b in zip(ls, ls[1:]) if 45 <= b['top'] - a['top'] <= 70]
+    passo = statistics.median(passos) if len(passos) >= 10 else None
     ordem = []
     for i in range(len(cortes) - 1):
         a, b = cortes[i], cortes[i + 1]
@@ -158,7 +185,7 @@ def ordem_de_leitura(W, H, linhas):
         for col in ('e', 'd'):
             ls = sorted([l for l in linhas if l not in sep and a < l['top'] < b
                          and (((l['left'] + l['right']) / 2 < g) == (col == 'e'))], key=lambda l: l['top'])
-            cols[col] = sem_rodape(ls, limite)
+            cols[col] = sem_rodape(ls, limite, passo)
         # faixas menores, separadas por um espaço em branco que corta as duas colunas (a epígrafe do prefácio, o
         # bloco do Evangelho no começo de cada capítulo): cada uma se lê coluna da esquerda e depois da direita
         todas = sorted(cols['e'] + cols['d'], key=lambda l: l['top'])
@@ -178,8 +205,8 @@ def ordem_de_leitura(W, H, linhas):
         letras = len(re.findall(r'[A-Za-z]', t))
         if l['h'] < 24 or boas < 0.6 * n or letras < 3 or (letras < 0.4 * n and not (n <= 15 and re.search(r'[A-Za-z]{3}', t))):
             continue  # ornamento ou ruído (fica uma linha curta como «Isa. 49, 6.»)
-        if tipo == 'titulo' and l['top'] < H * 0.058:
-            continue  # cabeçalho da página (título corrente e número)
+        if l['top'] < H * 0.058:
+            continue  # cabeçalho da página (título corrente e número), numa linha só ou em pedaços
         if l['top'] > H * 0.88 and (CABECALHO.search(t) or len(t) < 6):
             continue  # número da página, assinatura do caderno
         out.append((tipo, l))
@@ -205,18 +232,61 @@ def medianiz(W, linhas):
     return (f[0] + f[-1]) / 2
 
 
-RODAPE = re.compile(r'^\W{0,2}\(\s*[^\s()]{1,3}\s*[\)\];j]|^\(\w{0,2}\s+A[lLIJ1i4/]\b')
+RODAPE = re.compile(r'^\W{0,2}\(\s*[^\s()]{1,3}\s*[\)\];j]|^\(\w{0,2}\s+A[lLIJ1i4/]\b|^\d{1,2}\)\s|^\(?\s*\d{1,2}\)?\s*A[lL]\.')
 
 
-def sem_rodape(ls, limite):
-    """as linhas da coluna sem as notas de rodapé dos editores: a nota começa, na metade de baixo da página, por
-    «(1)» (ou o que o OCR fizer dele) no início de um bloco ou de uma linha em letra menor; vão com ela as linhas
-    seguintes do bloco e os blocos seguintes que também começam assim (limite: a altura abaixo da qual a nota pode
-    começar, 40% da faixa da página)"""
+MARCA_DE_NOTA = re.compile(r'Nicol|edit\.|\bA[lL]\.|Opera omnia|Veneta|exempla')
+NOTAS_TIRADAS = []  # as linhas de nota tiradas (em parma_tesseract: pares imagem, linha), para conferir
+
+
+def sem_rodape(ls, limite, passo_da_pagina=None):
+    """as linhas da coluna sem as notas de rodapé dos editores (variantes «Al. ...», observações «Ex edit. P.
+    Nicolai»): o bloco depois do último espaço em branco, em letra menor e com as linhas mais juntas; e, como antes,
+    a linha que começa por «(1)» (ou o que o OCR fizer dele) no início de um bloco ou em letra menor, com as
+    seguintes (limite: a altura abaixo da qual a nota pode começar, 40% da faixa da página)"""
     out = []
     em_nota = False
+    ls = [l for l in ls if l['h'] >= 24 and len(re.findall(r'[A-Za-z]', l['texto'])) >= 3]  # fora os fios «|»
     corpo = statistics.median([l['h'] for l in ls]) if ls else 40
-    for bloco in blocos_por_espaco(ls):
+    # a nota é composta em letra menor, com as linhas mais juntas (uns 45 pontos de uma à outra, contra 55 no corpo);
+    # o passo do corpo se mede só entre linhas em letra do corpo (a epígrafe e o bloco do Evangelho também são
+    # compostos mais juntos)
+    passos = [b['top'] - a['top'] for a, b in zip(ls, ls[1:])
+              if 20 <= b['top'] - a['top'] <= 90 and a['h'] > 0.9 * corpo and b['h'] > 0.9 * corpo]
+    passo = passo_da_pagina or (statistics.median(passos) if passos else 56)
+    # o bloco de notas fica depois do último espaço em branco da coluna (abaixo do limite), com as linhas mais juntas
+    # e a letra menor; o bloco logo acima, se também é assim, também é nota
+    def junto(bl):
+        esp = [b['top'] - a['top'] for a, b in zip(bl, bl[1:]) if b['top'] - a['top'] >= 20]
+        return statistics.median(esp) <= 0.9 * passo if esp else None
+    vaos = [k for k in range(1, len(ls)) if ls[k]['top'] > limite and (ls[k]['top'] - ls[k - 1]['top'] > 1.15 * passo or
+            (ls[k]['top'] - ls[k - 1]['top'] > 1.08 * passo and RODAPE.match(ls[k]['texto'])))]
+    corte = None
+    fim_bloco = len(ls)
+    for k in reversed(vaos):
+        bl = ls[k:fim_bloco]
+        h = statistics.median([l['h'] for l in bl])
+        j = junto(bl)
+        nota = (j and len(bl) >= 2 and (h <= 0.95 * corpo or RODAPE.match(bl[0]['texto']))) or \
+            (j is None and (RODAPE.match(bl[0]['texto']) or bl[0]['h'] <= 0.85 * corpo))
+        # o bloco de cima só é nota se começa como nota ou traz as marcas dos editores (no fim de um parágrafo o
+        # corpo também pode ter duas linhas mais baixas e juntas)
+        if nota and corte is not None and not RODAPE.match(bl[0]['texto']) and \
+                not MARCA_DE_NOTA.search(' '.join(l['texto'] for l in bl)):
+            nota = False
+        if not nota or k < 2:
+            break
+        corte, fim_bloco = k, k
+    if corte is not None:
+        NOTAS_TIRADAS.extend(ls[corte:])
+        ls = ls[:corte]
+    blocos = blocos_por_espaco(ls)
+    # os blocos do fim da coluna em letra menor, depois de um espaço, também são nota (a nota que continua da página
+    # anterior não traz número); nunca o primeiro bloco (o do Evangelho, também em letra menor, abre a faixa)
+    while len(blocos) > 1 and blocos[-1][0]['top'] > limite and len(blocos[-1]) <= 14 and \
+            statistics.median([l['h'] for l in blocos[-1]]) <= corpo * 0.88:
+        NOTAS_TIRADAS.extend(blocos.pop())
+    for bloco in blocos:
         if em_nota and not RODAPE.match(bloco[0]['texto']):
             em_nota = False
         for k, l in enumerate(bloco):
@@ -225,6 +295,8 @@ def sem_rodape(ls, limite):
                 em_nota = True
             if not em_nota:
                 out.append(l)
+            else:
+                NOTAS_TIRADAS.append(l)
     return out
 
 
@@ -256,7 +328,9 @@ def parma_tesseract(imagens):
         if not os.path.exists(arq):
             continue
         W, H, linhas = linhas_da_imagem(n)
+        antes = len(NOTAS_TIRADAS)
         ordem = ordem_de_leitura(W, H, linhas)
+        NOTAS_TIRADAS[antes:] = [(n, l) for l in NOTAS_TIRADAS[antes:]]
         margem = {}
         for col in ('e', 'd'):
             lefts = [l['left'] for t, l in ordem if t == col]
@@ -268,8 +342,9 @@ def parma_tesseract(imagens):
             for k, (t, c) in enumerate(l['ws']):
                 if k < k0:
                     continue
-                p = palavra(t, img=n, caixa=c, linha=nlin, titulo=(tipo == 'titulo'), inicio_de_linha=(k == k0),
-                            altura=l['h'])
+                # o E maiúsculo desta fonte sai «£» no OCR novo
+                p = palavra(re.sub(r'^(\W*)£', r'\1E', t), img=n, caixa=c, linha=nlin, titulo=(tipo == 'titulo'),
+                            inicio_de_linha=(k == k0), altura=l['h'])
                 if k == k0 and tipo != 'titulo':
                     p['recuo'] = c[0] - margem[tipo]  # o começo de parágrafo tem recuo de 60 a 90 pontos
                 if k == len(l['ws']) - 1:

@@ -13,7 +13,7 @@ guarda-se o texto de cada imagem (fontes/parma-tesseract/lNNN.txt); as coordenad
 cache, porque servem só para recortar as imagens na conferência das dúvidas.
 
 Uso:
-  python3 fontes_marcos.py baixar        # os três OCRs do archive.org (parte de Marcos)
+  python3 fontes_marcos.py baixar        # os três OCRs do archive.org (parte de Marcos) e a Vulgata (só no cache)
   python3 fontes_marcos.py tesseract     # o OCR novo das imagens 351 a 460 de Parma
   python3 fontes_marcos.py conferir      # confere os arquivos guardados com fontes.json
 O cache fica em $CATENA_CACHE ou, sem ela, numa pasta catena-aurea dentro da pasta temporária do sistema.
@@ -149,9 +149,23 @@ def gravar_registro(reg):
         f.write('\n')
 
 
+def registrar_vulgata():
+    import leitura as L
+    bruto, _ = L.vulgata()
+    reg = ler_registro()
+    reg['vulgata'] = {'origem': L.VULGATA_URL, 'texto': 'Vulgata Clementina, Marcos (Clementine Vulgate Project)',
+                      'uso': 'léxico da colação e começo das seções do Evangelho; não entra no texto da Catena',
+                      'guardada': 'só no cache, não no repositório', 'sha256': sha(bruto)}
+    gravar_registro(reg)
+
+
 def conferir():
     reg = ler_registro()
     erros = 0
+    if 'vulgata' in reg:
+        import leitura as L
+        if sha(L.vulgata()[0]) != reg['vulgata']['sha256']:
+            print('diferente: a Vulgata do cache'); erros += 1
     for chave, a in reg['archive'].items():
         with open(os.path.join(M, a['arquivo']), encoding='utf-8') as f:
             if sha(f.read()) != a['sha256_do_arquivo']:
@@ -168,6 +182,7 @@ if __name__ == '__main__':
     cmd = sys.argv[1] if len(sys.argv) > 1 else ''
     if cmd == 'baixar':
         baixar()
+        registrar_vulgata()
     elif cmd == 'tesseract':
         tesseract()
     elif cmd == 'conferir':

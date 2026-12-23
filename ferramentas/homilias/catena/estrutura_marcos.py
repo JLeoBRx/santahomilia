@@ -32,7 +32,7 @@ SECOES = os.path.join(L.M, 'secoes.json')
 DESLOCAMENTO = 16
 VALOR = str.maketrans({'I': '1', 'i': '1', 'l': '1', 'L': '1', 't': '1', 'T': '1', 'S': '5', 's': '5', 'O': '0',
                        'o': '0', 'Z': '2', 'À': '4', 'A': '4', '&': '4'})
-CONFUSOES = {3: {5, 9, 8}, 5: {3, 9, 6}, 9: {3, 5}, 6: {5, 8}, 8: {3, 6}, 13: {15, 18, 12}, 15: {13, 16}, 1: {4},
+CONFUSOES = {3: {5, 9, 8}, 5: {3, 9, 6}, 9: {3, 5}, 6: {5, 8}, 8: {3, 6}, 13: {15, 18, 12}, 15: {13, 16}, 1: {4}, 12: {19, 15, 13},
              4: {1}, 11: {1}, 10: {1}}
 FIM_DE_FRASE = re.compile(r'[\.\?\!\:\)»;]$')
 SEGUNDO_NOME = {'Nyssenus', 'Antiochenus', 'Chrysologus', 'Damascenus', 'Magnus', 'Papa', 'Presbyter',
@@ -48,23 +48,57 @@ ABREV = re.compile(r'^(cons|Evang|lib|cap|hom|homil|Matth|Marc|Mare|Mar|Luc|Joan
 
 
 def numero(t):
-    m = re.match(r'^([0-9IilLtSsOoTZÀA&]{1,2})[\.,;:]?$', t.get('bruto', t['txt']).strip()) or \
-        re.match(r'^([0-9IilLtSsOoTZÀA&]{1,2})[\.,;:]?$', t['txt'].strip())
-    if not m:
-        return None
-    v = m.group(1).translate(VALOR)
-    return int(v) if v.isdigit() else None
+    """o número de parágrafo ou de seção que a palavra é, lido com as trocas do OCR (l por 1, S por 5, À por 4…);
+    só de letras, precisa do ponto ou da vírgula depois (para não ler «si» ou «A» como número)"""
+    for txt in (t.get('bruto', t['txt']).strip(), t['txt'].strip()):
+        m = re.match(r'^([0-9IilLtSsOoTZÀA&]{1,2})([\.,;:]?)$', txt)
+        if not m or (not re.search(r'\d', m.group(1)) and m.group(2) not in ('.', ',')):
+            continue
+        v = m.group(1).translate(VALOR)
+        if v.isdigit():
+            return int(v)
+    return None
 
 
-def eh_autor(t, frouxo=False):
+LEX = set()          # o léxico da colação; quem chama o preenche
+PROVAVEIS = []       # nomes de autor deduzidos só pelo lugar, para a conferência
+
+
+def eh_autor(t, frouxo=False, seguinte=None):
     """o nome do autor, se a palavra é um: exata, ou trocada pelo nome na votação (regra 'autor'); com frouxo, também
-    o nome deformado pelo versalete numa palavra que a votação não resolveu"""
+    o nome deformado pelo versalete numa palavra que não é latim conhecido; e, se a palavra seguinte abre parênteses
+    (o lugar típico do nome, antes da indicação da obra), o nome mais próximo, que fica anotado para conferência"""
     n = L.normalizar(t['nucleo'])
     if n in C.AUTOR_N:
         return C.AUTOR_N[n]
-    if frouxo and t.get('regra') in ('duvida', 'so_a_base'):
-        return C.autor_versalete(t['nucleo'])
+    if not frouxo or not t['nucleo'] or n in LEX or not (t['nucleo'][0].isupper() or t['nucleo'][0] in 'l1['):
+        return None
+    a = C.autor_versalete(t['nucleo'])
+    if a:
+        return a
+    if seguinte is not None and (seguinte['txt'].startswith('(') or t['txt'].endswith('.')) and len(n) >= 3 \
+            and not ABREV.match(t['txt']):
+        a, d = C.autor_mais_proximo(t['nucleo'])
+        if d <= 0.45 * len(a):
+            PROVAVEIS.append({'chave': t.get('chave'), 'lido': t['txt'], 'autor': a})
+            return a
     return None
+
+
+def sem_vazias(ts):
+    """tira as palavras vazias (sinais soltos que a votação descartou, como «|» e «—»); o recuo de parágrafo de uma
+    delas passa à palavra seguinte"""
+    out, recuo = [], 0
+    for t in ts:
+        if not t['txt'].strip():
+            recuo = max(recuo, t.get('recuo', 0))
+            continue
+        if recuo > 35 and t.get('recuo', 0) <= 35 and not out or (recuo > 35 and out and out[-1]['linha'] != t['linha']
+                                                                   and t.get('recuo', 0) <= 35):
+            t = dict(t, recuo=recuo)
+        out.append(t)
+        recuo = 0
+    return out
 
 
 def paginas(ts):
@@ -153,7 +187,52 @@ def escolher(cands, n, valores):
     return list(reversed(escolha))
 
 
-def dividir_capitulo(ts, n):
+VULGATA = {}
+
+
+def versiculo(c, v):
+    if not VULGATA:
+        for l in L.vulgata()[1].split('\n'):
+                m = re.match(r'(\d+):(\d+)\s+(.*)', l.strip())
+                if m:
+                    VULGATA[(int(m.group(1)), int(m.group(2)))] = m.group(3)
+    return VULGATA.get((c, v), '')
+
+
+def palavras_n(ts, i, k):
+    """as k primeiras palavras normalizadas a partir de i, sem números e pontuação"""
+    out = []
+    while i < len(ts) and len(out) < k:
+        if ts[i]['nucleo'] and numero(ts[i]) is None:
+            out.append(L.normalizar(ts[i]['nucleo']))
+        i += 1
+    return out
+
+
+def casa_incipit(bloco, i, c, v, k=3):
+    """o texto a partir de i começa pelo versículo c,v? Pelo menos k − 1 das k primeiras palavras do versículo entre
+    as k + 1 primeiras do texto, na ordem (a Catena às vezes tira o «Et» inicial ou põe um «autem»)"""
+    alvo = [L.normalizar(w) for w in re.findall(r'[A-Za-zæœ]+', versiculo(c, v))][:k]
+    tem = palavras_n(bloco, i, k + 1)
+    if len(alvo) < k:
+        return False
+    achou, j = 0, 0
+    for a in alvo:
+        for x in range(j, len(tem)):
+            if difflib.SequenceMatcher(None, a, tem[x]).ratio() >= 0.75:
+                achou, j = achou + 1, x + 1
+                break
+    return achou >= k - 1
+
+
+def procurar_incipit(bloco, c, v, desde):
+    for i in range(desde + 1, len(bloco)):
+        if bloco[i]['nucleo'] and casa_incipit(bloco, i, c, v, 4):
+            return i
+    return None
+
+
+def dividir_capitulo(ts, n, secoes=None):
     """o bloco do Evangelho e o comentário, cada um dividido nas n seções: {'evangelho': [[...]...],
     'comentario': [[...]...], 'avisos': [...]}"""
     avisos = []
@@ -161,33 +240,56 @@ def dividir_capitulo(ts, n):
     ini_com = None
     for i in range(len(ts) - 1):
         t = ts[i]
-        if t.get('recuo', 0) > 35 and numero(t) in (1, 4, 11) and eh_autor(ts[i + 1], frouxo=True) and \
+        if t.get('recuo', 0) > 35 and numero(t) in (1, 4, 11) and eh_autor(ts[i + 1], True, ts[i + 2]) and \
                 (t.get('altura') or 0) >= 35:
             ini_com = i
             break
     if ini_com is None:
         return None, ['começo do comentário não encontrado']
     bloco, com = ts[:ini_com], ts[ini_com:]
-    # seções do Evangelho: parágrafos que começam por número
-    ev = [i for i, t in enumerate(bloco) if t.get('recuo', 0) > 35 and numero(t) is not None]
+    # seções do Evangelho: no bloco, cada parágrafo é uma seção (o número pode faltar ou vir colado à palavra);
+    # se um começo de parágrafo se perdeu, acha-se o começo do versículo inicial da seção (Vulgata)
+    ev = [i for i, t in enumerate(bloco) if t.get('recuo', 0) > 35]
+    if len(ev) != n and secoes is not None:
+        achados = []
+        for k, sec in enumerate(secoes):
+            c, a = map(int, re.match(r'Mc (\d+),(\d+)', sec['vulgata']).groups())
+            perto = [i for i in ev if casa_incipit(bloco, i, c, a)]
+            if perto:
+                achados.append(perto[0])
+            elif not sec.get('versiculo_inicial_partido'):
+                x = procurar_incipit(bloco, c, a, achados[-1] if achados else 0)
+                if x is not None:
+                    achados.append(x)
+                    avisos.append(f'seção {k + 1}: começo achado pelo texto da Vulgata (Mc {c},{a}), sem recuo')
+        if len(achados) == n and achados == sorted(set(achados)):
+            ev = achados
     if len(ev) != n:
-        avisos.append(f'bloco do Evangelho: {len(ev)} parágrafos numerados, {n} seções esperadas')
-        vals = [numero(bloco[i]) for i in ev]
-        esc = escolher([(i, True) for i in ev], n, vals) if len(ev) > n else None
-        if esc is None:
-            return None, avisos
-        ev = [ev[e] for e in esc]
-    evangelho = [bloco[ev[k] + 1:(ev[k + 1] if k + 1 < n else len(bloco))] for k in range(n)]
-    nums_ev = [bloco[i]['txt'] for i in ev]
+        return None, avisos + [f'bloco do Evangelho: {len(ev)} parágrafos, {n} seções esperadas']
+    nums_ev = [bloco[i]['bruto'] for i in ev]
+    evangelho = []
+    for k in range(n):
+        parte = bloco[ev[k]:(ev[k + 1] if k + 1 < n else len(bloco))]
+        if parte and numero(parte[0]) is not None:
+            parte = parte[1:]
+        elif parte and re.match(r'^\d{1,2}\.-?', parte[0]['bruto']):
+            pass  # «9.-Et»: o número colado já saiu na votação
+        evangelho.append(parte)
     # seções do comentário
     cands, vals = [], []
-    for i in range(len(com) - 1):
+    for i in range(len(com) - 2):
         t = com[i]
-        if numero(t) is None or not eh_autor(com[i + 1], frouxo=True):
+        if numero(t) is None:
+            # parágrafo que abre com nome de autor e recuo grande: o número se perdeu no OCR
+            if t.get('recuo', 0) > 35 and eh_autor(t, True, com[i + 1]):
+                cands.append((i - 1, True, None))
+                vals.append(None)
+            continue
+        if numero(t) > n + 8 or not eh_autor(com[i + 1], True, com[i + 2]):
             continue
         ant = com[i - 1]['txt'] if i > 0 else '.'
         if i == 0 or FIM_DE_FRASE.search(ant) or t.get('recuo', 0) > 35:
-            cands.append((i, t.get('recuo', 0) > 35))
+            cands.append((i, t.get('recuo', 0) > 35, numero(t)))
             vals.append(numero(t))
     esc = escolher(cands, n, vals)
     if esc is None:
@@ -206,6 +308,10 @@ def dividir_capitulo(ts, n):
 
 
 # ---------- trechos ----------
+
+FECHO_LIDO_ERRADO = re.compile(r'^[jJ\]1I35l|;]{1,2}[\.\);,]{0,2}$')
+avisos_indicacao = []  # chaves de indicações cujo fim não se achou, para a conferência
+
 
 def indicacao(ts, i):
     """a indicação da obra depois do nome do autor em ts[i]; devolve (texto, índice do começo do trecho)"""
@@ -231,12 +337,33 @@ def indicacao(ts, i):
         k += 1
     if k < len(ts) and ts[k]['txt'].startswith('('):
         prof = 0
-        while k < len(ts) and len(partes) < 30:
-            partes.append(ts[k]['txt'])
-            prof += ts[k]['txt'].count('(') - ts[k]['txt'].count(')')
-            k += 1
-            if prof <= 0:
+        inicio = k
+        while k < len(ts) and k - inicio < 30:
+            t = ts[k]
+            if k > inicio and FECHO_LIDO_ERRADO.match(t['txt']):
+                # o «)» que o OCR leu como «j», «J», «]», «3»...: vale como «)» e sai do texto
+                partes.append(')' + ('.' if t['txt'].endswith('.') else ''))
+                k += 1
                 break
+            partes.append(t['txt'])
+            prof += t['txt'].count('(') - t['txt'].count(')')
+            k += 1
+            if prof <= 0 or t.get('fecha'):
+                break
+            if k < len(ts) and k - inicio >= 2 and re.search(r'[\.\?]$', t['txt']) and \
+                    ts[k]['nucleo'][:1].isupper() and not ABREV.match(ts[k]['txt']) and \
+                    ts[k]['nucleo'] not in INDICACAO_INICIO and numero(ts[k]) is None:
+                break  # fim de frase e palavra maiúscula: começa o trecho (o «)» se perdeu)
+        else:
+            avisos_indicacao.append(ts[inicio].get('chave'))
+        # o «)» que só a base traz depois do fim da indicação (mal lido «3.», ou solto: «). Magnum»): sai do texto
+        if k < len(ts) and partes and ((FECHO_LIDO_ERRADO.match(ts[k]['txt']) and ts[k].get('regra') == 'so_a_base')
+                                       or (not ts[k]['nucleo'] and ts[k]['txt'].startswith(')'))):
+            if ')' not in partes[-1]:
+                partes.append(')')
+            if ts[k]['txt'].endswith('.') and not partes[-1].endswith('.'):
+                partes[-1] += '.'
+            k += 1
         if k < len(ts) and ts[k]['txt'] in ('.', ':', ','):
             partes.append(ts[k]['txt'])
             k += 1
@@ -285,10 +412,22 @@ def trechos(ts, comeca_com_autor=True):
 
 
 def limpar_indicacao(s):
+    """a indicação da obra em forma limpa: sem espaços junto dos parênteses e dos sinais, sem o ponto solto depois
+    do «(», com o parêntese que o OCR perdeu de um dos lados"""
     s = re.sub(r'\(\s+', '(', s)
     s = re.sub(r'\s+\)', ')', s)
-    s = re.sub(r'\s+([\.,;:])', r'\1', s)
-    return s.strip()
+    s = re.sub(r'\s+([\.,;:\?])', r'\1', s)
+    s = re.sub(r'\(\.\s*', '(', s)
+    s = re.sub(r'\s{2,}', ' ', s).strip()
+    s = re.sub(r'\),$', ').', s)
+    if s.count('(') > s.count(')'):
+        s = s.rstrip('.') + ')' if not s.endswith(').') else s
+        if s.count('(') > s.count(')'):
+            s += ')'
+    elif s.count(')') > s.count('(') and s[0] != '(':
+        m = re.match(r'^((?:de|in|super|contra|ad)\b[^()]*?)\s+(\S.*\))', s)
+        s = '(' + s if not m else s
+    return s
 
 
 # ---------- escrita ----------
@@ -332,3 +471,96 @@ def escrever_capitulo(c, ts, partes, tab):
                 linhas.append('@ligacao')
             linhas += [frase(ws), '']
     return '\n'.join(linhas).rstrip('\n') + '\n'
+
+
+# ---------- conferência da divisão ----------
+
+def conferir_divisao(c, partes, secoes, outras):
+    """confere a divisão de um capítulo: cada seção do Evangelho começa pelo versículo inicial da Vulgata, e o começo
+    de cada seção do comentário corresponde, em Vivès e em Turim, a um número de seção igual ao esperado"""
+    problemas = []
+    for k, sec in enumerate(secoes):
+        cc, a = map(int, re.match(r'Mc (\d+),(\d+)', sec['vulgata']).groups())
+        ev = partes['evangelho'][k]
+        if not sec.get('versiculo_inicial_partido') and not casa_incipit(ev, 0, cc, a):
+            problemas.append(f'seção {k + 1}: o Evangelho não começa por Mc {cc},{a} ({" ".join(t["txt"] for t in ev[:5])})')
+        com = partes['comentario'][k]
+        if not com:
+            problemas.append(f'seção {k + 1}: comentário vazio')
+            continue
+        votos = []
+        for nome in ('vives', 'turim'):
+            # a primeira das palavras do começo que se alinhou nesta testemunha (o nome do autor, deformado, às
+            # vezes não se alinha), e o número logo antes dela
+            d, j = next(((d, t['alinh'][nome]) for d, t in enumerate(com[:8]) if nome in t.get('alinh', {})),
+                        (None, None))
+            if j is None:
+                continue
+            ws = outras[nome][max(0, j - d - 3):j - d + 1]
+            nums = [numero(w) if numero(w) is not None else C.ROMANOS.get(L.normalizar(w['nucleo']))
+                    for w in ws]
+            nums = [int(x) for x in nums if x is not None]
+            if nums:
+                votos.append((nome, nums[-1]))
+        bate = lambda v: v == k + 1 or v in CONFUSOES.get(k + 1, ())
+        if votos and not any(bate(v) for _, v in votos):
+            problemas.append(f'seção {k + 1}: no começo do comentário, ' +
+                             ', '.join(f'{n} traz o número {v}' for n, v in votos))
+        if not votos:
+            problemas.append(f'seção {k + 1}: sem número correspondente em Vivès ou Turim')
+    return problemas
+
+
+# ---------- o livro inteiro ----------
+
+FIM_DE_MARCOS = 457  # a última imagem de Marcos: o capítulo 16 acaba com «Amen.»; as seguintes não são de Marcos
+
+
+def capitulo_zero(ts):
+    """a epístola dedicatória (depois do título «EPISTOLA DEDICATORIA») e o prefácio (depois do título «PRAEFATIO»,
+    até o título do Evangelho), com a epígrafe (Isa. 49) em letra menor no começo do prefácio"""
+    ini = next(k for k, t in enumerate(ts) if L.normalizar(t['nucleo']).startswith('dedicator')) + 1
+    pref = next(k for k, t in enumerate(ts) if k > ini and t.get('titulo'))
+    carta = [t for t in ts[ini:pref] if not t.get('titulo')]
+    resto = sem_vazias([t for t in ts[pref:] if not t.get('titulo')])
+    k = 0
+    while k < len(resto) and (resto[k].get('altura') or 40) < 36:
+        k += 1
+    epigrafe, prefacio = resto[:k], resto[k:]
+    if carta:
+        carta[0] = dict(carta[0], recuo=0)
+    linhas = [f'@capitulo 0 | Parma {paginas(carta + resto)}', '',
+              f'@parte Epistola dedicatoria | Parma {paginas(carta)}', frase(carta), '',
+              f'@parte Praefatio | Parma {paginas(resto)}', '@epigrafe', frase([dict(t, recuo=0) for t in epigrafe]), '']
+    for tipo, autor, ind, ws in trechos(list(prefacio)):
+        linhas.append(f'@trecho {autor}' + (f' | {ind}' if ind else '') if tipo == 'trecho' else '@ligacao')
+        linhas += [frase(ws), '']
+    return '\n'.join(linhas).rstrip('\n') + '\n', {'carta': len(carta), 'epigrafe': len(epigrafe),
+                                                     'prefacio': len(prefacio)}
+
+
+def gerar_textos(texto, outras):
+    """{capítulo: (texto do arquivo latim/mcNN.txt, avisos da divisão, problemas da conferência da divisão)} e, para
+    cada palavra do texto votado, o capítulo em que ficou"""
+    tab = ler_secoes()
+    texto = [t for t in texto if t['img'] <= FIM_DE_MARCOS]
+    caps = titulos_de_capitulo(texto)
+    if len(caps) != 16:
+        raise SystemExit(f'achados {len(caps)} títulos de capítulo, e não 16')
+    del PROVAVEIS[:], avisos_indicacao[:]
+    out, cap_de = {}, {}
+    zero, info = capitulo_zero(texto[:caps[0][0]])
+    out[0] = (zero, [f'epístola: {info["carta"]} palavras; epígrafe: {info["epigrafe"]}; prefácio: {info["prefacio"]}'], [])
+    for t in texto[:caps[0][0]]:
+        cap_de[t.get('chave') or f"+{t['img']}:{t['caixa'][0]}:{t['caixa'][1]}"] = 0
+    for c in range(1, 17):
+        i, j, s = caps[c - 1]
+        fim = caps[c][0] if c < 16 else len(texto)
+        for t in texto[i:fim]:
+            cap_de[t.get('chave') or f"+{t['img']}:{t['caixa'][0]}:{t['caixa'][1]}"] = c
+        ts = sem_vazias([t for t in texto[j:fim] if not t.get('titulo')])
+        partes, av = dividir_capitulo(ts, len(tab[c]['secoes']), tab[c]['secoes'])
+        if not partes:
+            raise SystemExit(f'capítulo {c}: a divisão em seções falhou: {av}')
+        out[c] = (escrever_capitulo(c, ts, partes, tab[c]), av, conferir_divisao(c, partes, tab[c]['secoes'], outras))
+    return out, cap_de

@@ -85,12 +85,13 @@
     {
      "id": "1-02",
      "titulo": "Ferramenta de colação e de divisão em capítulos, seções e trechos",
-     "estado": "em andamento"
+     "estado": "concluída",
+     "resultado": "Em ferramentas/homilias/catena/: leitura.py lê as páginas de Parma na ordem das colunas e faixas e tira as notas dos editores (o bloco depois do último espaço em branco da coluna, em letra menor e com as linhas mais juntas; acima dele, só o bloco que começa por «(1)» ou traz as marcas dos editores, «Al.», «Ex edit. P. Nicolai»; e as linhas que começam por «(1)»); as 1063 linhas tiradas, em 205 blocos, estão em marcos/revisao/notas-tiradas.tsv; todos os blocos trazem número de nota ou as marcas dos editores, menos um (p. 400, só variantes «fuit», «ex communione», «quidam», vista na imagem); dos nove que não começam por número, três foram vistos na imagem (p. 348, 390 e 400; na p. 348 duas linhas do corpo saíam e a regra foi corrigida) e os outros seis pelo texto (continuações de notas). colacao_marcos.py alinha as quatro leituras palavra a palavra e vota; tira os frisos e as linhas de nota que sobraram; grava o texto e a revisão (comando gerar) e monta as imagens das dúvidas (comando recortes). estrutura_marcos.py divide a epístola, o prefácio e os 16 capítulos nas 105 seções da tabela, e cada seção em trechos com o autor e a indicação da obra; confere a divisão pelo começo dos versículos na Vulgata e pelos números das seções em Vivès e Turim (um aviso: a seção 4 do capítulo 3 não tem número correspondente nas duas). Primeira votação: 712 palavras para conferir na imagem de Parma, em marcos/revisao/duvidas.json (527 sem maioria, 102 que não aparecem em Vivès nem em Turim, 58 com a grafia tomada de outra edição, 25 formas de erro de OCR); a contagem das regras e as variantes de Vivès e Turim em marcos/revisao/colacao.json."
     },
     {
      "id": "1-03",
      "titulo": "Texto latino capítulo por capítulo (prefácio e capítulos 1 a 16), com as dúvidas conferidas na imagem",
-     "estado": "não iniciada"
+     "estado": "em andamento"
     },
     {
      "id": "1-04",

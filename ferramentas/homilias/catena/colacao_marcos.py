@@ -37,7 +37,16 @@ REV = os.path.join(M, 'revisao')
 LAT = os.path.join(M, 'latim')
 DECISOES = os.path.join(REV, 'decisoes.tsv')
 IMAGENS = range(351, 461)
-LIXO = {'el', 'esl', 'ul', 'ct', 'cnim', 'aulem', 'uon', 'nou', 'iu', 'ia', 'hoe', 'eum_', 'csl', 'eap', 'vcl', 'mare_'}
+LIXO = {'el', 'esl', 'ul', 'ct', 'cnim', 'aulem', 'uon', 'nou', 'iu', 'ia', 'hoe', 'eum_', 'csl', 'eap', 'vcl', 'mare_',
+        # erros de OCR que se repetem nos volumes de Vivès e Turim e por isso pareciam palavras («hie» por «hic»,
+        # «antem» por «autem», «qnod» por «quod»...): conferidos um a um na lista das formas a uma troca de letra
+        # de uma forma muito mais frequente, deixadas de fora as que são palavras latinas (vivum, nolo, pius...)
+        'ui', 'hie', 'ai', 'au', 'ca', 'sie', 'ili', 'antem', 'nt', 'cos', 'ci', 'ie', 'corum', 'cx', 'ete', 'cius',
+        'cam', 'il', 'nis', 'ila', 'le', 'lu', 'tn', 'oi', 'iua', 'sc', 'suut', 'ant', 'qni', 'quce', 'qnod', 'iliud',
+        'lus', 'ol', 'ium', 'ins', 'propler', 'ilii', 'niam', 'sicul', 'lot', 'sicnt', 'lesus', 'ir', 'sul', 'maith',
+        'll', 'iia', 'iilud', 'cr', 'omuia', 'fucrunt', 'lem', 'esi', 'uilium', 'lam', 'iilius', 'iil', 'xxuil', 'sil',
+        'ula', 'lestis', 'uili', 'fict', 'inteiligendum', 'niui', 'ail', 'iile', 'nm', 'flunt'}
+LIXO_N = {L.normalizar(w) for w in LIXO} - {'eum', 'mare'}
 ARCHIVE_VOLUMES = {'parma-archive': 'sanctithomaeaqui11thom', 'vives': 'doctorisangelici16thom',
                    'turim': 'catenaaureainqua0000stho'}
 
@@ -90,6 +99,12 @@ def alinhar(base, outra, k=4):
                         mapa[a0 + 1 + i1 + d] = b0 + 1 + j1 + d
                 elif tag == 'insert':
                     ins[a0 + 1 + i1] = list(range(b0 + 1 + j1, b0 + 1 + j2))
+                elif tag == 'replace' and len([x for x in sa[i1:i2] if x]) == len([x for x in sb[j1:j2] if x]):
+                    # tamanhos diferentes só por sinais soltos («|», «^»): casa as palavras, uma a uma
+                    ia = [ii for ii in range(i1, i2) if sa[ii]]
+                    ib = [j for j in range(j1, j2) if sb[j]]
+                    for ii, j in zip(ia, ib):
+                        mapa[a0 + 1 + ii] = b0 + 1 + j
                 elif tag == 'replace':
                     # tamanhos diferentes: casa as palavras parecidas, uma a uma, em ordem
                     jj = j1
@@ -111,6 +126,10 @@ def contar(palavras):
     return collections.Counter(p['nucleo'].lower().replace('æ', 'ae').replace('œ', 'oe') for p in palavras)
 
 
+LEX_FRACO = set()
+GRAFIAS = {}  # forma normalizada -> Counter das grafias (minúsculas) em Vivès e Turim
+
+
 def lexico(leituras):
     """formas que aparecem ao menos duas vezes no volume de Vivès e ao menos duas no de Turim (outras edições, outros
     OCRs: os erros de leitura de Parma, que os dois OCRs de Parma repetem, não entram), mais as da Vulgata de Marcos"""
@@ -128,10 +147,22 @@ def lexico(leituras):
     for c in conts.values():
         freq.update(c)
     lex -= nomes_deformados(lex, freq)
-    vulg = os.path.join(L.CACHE, 'vulgata-Mc.lat')
-    if os.path.exists(vulg):
-        with open(vulg, encoding='utf-8') as f:
-            lex.update(L.normalizar(w) for w in re.findall(r'[A-Za-zæœÆŒ]+', f.read()))
+    lex.update(L.normalizar(w) for w in re.findall(r'[A-Za-zæœÆŒ]+', L.vulgata()[1]))
+    # as formas que aparecem ao menos uma vez em cada um dos dois volumes (impressões e OCRs diferentes): servem só
+    # para escolher, dentro de um grupo já vencedor, a grafia quando nenhuma é palavra conhecida («accedimus» de
+    # Vivès contra «aceedimus», o mesmo erro dos dois OCRs de Parma)
+    fraco = {w for w, c in conts['vives'].items() if conts['turim'][w] >= 1}
+    GRAFIAS.clear()
+    for chave in ('vives', 'turim'):
+        arq = os.path.join(L.CACHE, ARCHIVE_VOLUMES[chave] + '_djvu.txt')
+        if os.path.exists(arq):
+            with open(arq, encoding='utf-8') as f:
+                t = re.sub(r'-\s*\n\s*', '', f.read())
+            for w in re.findall(r'[A-Za-zæœÆŒ]+', t):
+                w = w.lower().replace('æ', 'ae').replace('œ', 'oe')
+                GRAFIAS.setdefault(L.normalizar(w), collections.Counter())[w] += 1
+    LEX_FRACO.clear()
+    LEX_FRACO.update(fraco - nomes_deformados(fraco, freq) - {L.normalizar(w) for w in LIXO})
     return lex - {L.normalizar(w) for w in LIXO}, freq
 
 
@@ -157,6 +188,42 @@ def chave_solta(p):
     return p['n'].replace('rn', 'm').translate(SOLTA)
 
 
+def chave_crua(p):
+    """a mesma troca de letras feita antes de juntar os ditongos: «hoe» (o «hoc» mal lido) se normaliza «he» e não
+    cai com «hoc» na chave solta; aqui cai"""
+    s = re.sub(r'[^a-z0-9]', '', p['txt'].lower().replace('æ', 'ae').replace('œ', 'oe'))
+    return s.replace('rn', 'm').replace('j', 'i').replace('v', 'u').translate(SOLTA)
+
+
+def chave_turim(p):
+    """o OCR de Turim lê o E maiúsculo como H («Ht», «Hvangeliste»): a chave crua com o H inicial trocado"""
+    return chave_crua(dict(p, txt=re.sub(r'^(\W*)H', r'\1E', p['txt'])))
+
+
+def agrupar(leit):
+    """as leituras da posição em grupos: juntas as que têm a mesma chave solta ou a mesma chave crua"""
+    ks = list(leit)
+    solta = {k: chave_solta(leit[k]) for k in ks}
+    crua = {k: chave_crua(leit[k]) for k in ks}
+    turim = chave_turim(leit['turim']) if 'turim' in leit and re.match(r'\W*H', leit['turim']['txt']) else None
+    pai = {k: k for k in ks}
+
+    def raiz(k):
+        while pai[k] != k:
+            k = pai[k]
+        return k
+    for i, a in enumerate(ks):
+        for b in ks[i + 1:]:
+            nomes = solta[a].startswith('@') or solta[b].startswith('@')
+            if solta[a] == solta[b] or (not nomes and (crua[a] == crua[b] or
+                                                       (turim and b == 'turim' and crua[a] == turim))):
+                pai[raiz(b)] = raiz(a)
+    grupos = collections.defaultdict(list)
+    for k in ks:
+        grupos[solta[raiz(k)]].append(k)
+    return grupos
+
+
 # ---------- votação ----------
 
 def chave_de(p):
@@ -180,22 +247,42 @@ ANTES, DEPOIS = set('(«['), set('.,;:?!)»]')
 
 
 def pontuacao(txt):
+    """os sinais antes e depois do núcleo da palavra; numa palavra só de sinais («).», «(»), os de abrir vão antes
+    e os de fechar depois"""
     m = re.match(r'^(\W*)(.*?)(\W*)$', txt)
+    if not m.group(2):
+        return ''.join(c for c in txt if c in ANTES), ''.join(c for c in txt if c in DEPOIS)
     a = ''.join(c for c in m.group(1) if c in ANTES)
     d = ''.join(c for c in m.group(3) if c in DEPOIS)
     return a, d
 
 
-def com_pontuacao(forma, modelo, outros=()):
+SINAIS_TROCADOS = set('.,;:!')  # o «?» fica: o OCR não o inventa
+
+
+def com_pontuacao(forma, modelo, outros=None):
     """a forma escolhida com a pontuação do modelo (a palavra da base), só com sinais de verdade; se o modelo não traz
-    sinal depois da palavra e duas das outras leituras trazem o mesmo, vale esse"""
+    sinal depois da palavra e duas das outras leituras trazem o mesmo, vale esse. O OCR novo de Parma põe pontos e
+    vírgulas que não há (manchas do papel) e troca vírgula e ponto: quando o OCR do archive.org de Parma (a mesma
+    impressão) e mais uma leitura trazem outro desses sinais depois da palavra, ou nenhum, vale o deles (outros: as
+    leituras da posição, por testemunha)"""
     a, d = pontuacao(modelo['txt'])
-    if not d and outros:
-        c = collections.Counter(pontuacao(q['txt'])[1] for q in outros if q is not modelo)
-        if c:
-            sinal, n = c.most_common(1)[0]
-            if sinal and n >= 2:
-                d = sinal
+    if outros:
+        sinais = {k: pontuacao(q['txt'])[1] for k, q in outros.items() if q is not modelo}
+        if not d:
+            c = collections.Counter(sinais.values())
+            if c:
+                sinal, n = c.most_common(1)[0]
+                if sinal and n >= 2:
+                    d = sinal
+        elif set(d) <= SINAIS_TROCADOS:
+            # (só quando o OCR do archive.org leu a palavra inteira, sem engolir o sinal: «esfi» por «est?»)
+            q1 = outros.get('parma-archive')
+            s1 = sinais.get('parma-archive')
+            nuc = forma['n'] if isinstance(forma, dict) else L.normalizar(forma)
+            if s1 is not None and s1 != d and set(s1) <= SINAIS_TROCADOS and q1['n'] == nuc and \
+                    any(v == s1 for k, v in sinais.items() if k != 'parma-archive'):
+                d = s1
     nuc = forma['nucleo'] if isinstance(forma, dict) else forma
     return a + nuc + d
 
@@ -232,23 +319,57 @@ def votar(base, outras, lex, freq, decisoes):
         grupos = collections.defaultdict(list)
         nums = {k: numero(q) for k, q in leit.items()}
         so_numeros = all(nums.values()) and len(leit) > 1
-        for k, q in leit.items():
-            grupos[('#' + nums[k]) if so_numeros else chave_solta(q)].append(k)
+        if so_numeros:
+            for k, q in leit.items():
+                grupos['#' + nums[k]].append(k)
+        else:
+            grupos.update(agrupar(leit))
         orden = sorted(grupos.items(), key=lambda kv: -len(kv[1]))
         regra, escolha = None, None
         dec = decisoes.get(chave_de(p))
         # o nome do autor: uma das leituras o traz exato, ou a base o traz deformado pelo versalete
         fortes = {a for q in leit.values() for a in [autor_de(q)] if a and q['n'] == L.normalizar(a)}
+        if fortes:
+            # não vale contra duas leituras que concordam numa palavra conhecida que não é nome («Solus» em Parma e
+            # Turim, «Chrysostomus» só em Vivès, que acrescenta o nome)
+            com_nome = sum(len(ks) for g, ks in grupos.items() if g.startswith('@'))
+            fora = [g for g, ks in grupos.items() if not g.startswith('@') and len(ks) >= 2 and
+                    (any(conhecida(leit[k], lex) for k in ks) or len(ks) > com_nome)]
+            if fora:
+                fortes = set()
+        vizinhas = (base[i - 1] if i > 0 else None, base[i + 1] if i + 1 < len(base) else None)
         if not fortes and not any(conhecida(q, lex) for q in leit.values()):
             a = autor_versalete(p['nucleo'])
-            if a:
+            if a and pode_ser_autor(p, a, *vizinhas):
                 fortes = {a}
         if not p['nucleo']:
             a, d = pontuacao(p['txt'])
+            # o sinal solto da base contra o das outras: o que outra leitura traz solta no mesmo lugar, ou colado à
+            # palavra anterior (Turim lê «Pharisaei).» onde o OCR novo de Parma lê «».»); dois iguais vencem
+            outros = collections.Counter()
+            for k in nomes:
+                q = leit.get(k)
+                if q is not None and not q['nucleo']:
+                    outros[pontuacao(q['txt'])[1]] += 1
+                elif i > 0 and mapas[k][0].get(i - 1) is not None:
+                    outros[pontuacao(outras[k][mapas[k][0][i - 1]]['txt'])[1]] += 1
+            sinal, n = (outros.most_common(1)[0] if outros else ('', 0))
+            if d and sinal and n >= 2 and sinal != d and ('»' in d) != ('»' in sinal):
+                d = sinal
             regra, escolha = 'pontuacao', (a + d if p['txt'].strip() not in ('—', '-') else '')
         elif dec:
+            # a decisão tomada na imagem: «∅» tira a palavra, «=» fica a leitura da base como está, uma leitura com
+            # sinais ou espaços vale como está escrita, uma palavra só recebe a pontuação da base
             regra = 'decisao'
-            escolha = com_pontuacao(dec['leitura'], p)
+            lei = dec['leitura']
+            if lei == '∅':
+                escolha = ''
+            elif lei == '=':
+                escolha = p['txt']
+            elif re.search(r'[^A-Za-zÀ-ÿæœÆŒ0-9]', lei):
+                escolha = lei
+            else:
+                escolha = com_pontuacao(lei, p, leit)
         elif so_numeros and len(orden) > 1:
             pass  # números que divergem (o 3 de Parma sai 5 nos dois OCRs): sempre conferidos na imagem
         elif len(fortes) == 1 and not conhecida(p, lex) and (len(orden) > 1 or L.normalizar(p['nucleo']) !=
@@ -287,7 +408,9 @@ def votar(base, outras, lex, freq, decisoes):
                             'leituras': {k: q['txt'] for k, q in leit.items()}})
             forma = p
         if escolha is None:
-            escolha = com_pontuacao(forma, p, list(leit.values()))
+            if forma is not p and forma is not leit.get('parma-archive'):
+                forma = grafia_usual(forma)
+            escolha = com_pontuacao(forma, p, leit)
         if regra in ('maioria', 'parma_no_empate', 'lexico', 'erro_comum_de_parma') and len(orden) > 1:
             # o que as outras edições trazem de diferente, fora os erros de OCR, fica registrado
             for g in orden[1:]:
@@ -299,22 +422,108 @@ def votar(base, outras, lex, freq, decisoes):
         if regra not in ('autor', 'decisao', 'pontuacao') and L.nucleo(escolha)[:1].isupper() and \
                 L.normalizar(L.nucleo(escolha)) not in lex:
             a = autor_versalete(L.nucleo(escolha)) or autor_versalete(p['nucleo'])
-            if a and L.normalizar(a) != L.normalizar(L.nucleo(escolha)):
+            if a and L.normalizar(a) != L.normalizar(L.nucleo(escolha)) and pode_ser_autor(p, a, *vizinhas) and \
+                    pode_ser_autor({'nucleo': L.nucleo(escolha), 'txt': escolha}, a, *vizinhas):
                 if regra == 'duvida':
                     duvidas.pop()
-                regra, escolha = 'autor', com_pontuacao(a, p, list(leit.values()))
+                regra, escolha = 'autor', com_pontuacao(a, p, leit)
         est[regra] += 1
-        texto.append({'txt': escolha, 'nucleo': L.nucleo(escolha), 'img': p['img'], 'caixa': p['caixa'],
+        # alguma das outras leituras fecha parêntese aqui (na palavra, ou num sinal solto logo depois)? Serve para
+        # achar o fim da indicação da obra quando o OCR novo de Parma lê o «)» como «j», «J», «3»...
+        fecha = any(')' in q['txt'] for k, q in leit.items() if k != 'parma-tesseract') or any(
+            ')' in outras[k][j]['txt'] and not outras[k][j]['nucleo'] for k in nomes for j in mapas[k][1].get(i + 1, [])[:2])
+        texto.append({'txt': escolha, 'nucleo': L.nucleo(escolha), 'img': p['img'], 'caixa': p['caixa'], 'fecha': fecha,
                       'linha': p['linha'], 'regra': regra, 'inicio_de_linha': p.get('inicio_de_linha'),
                       'titulo': p.get('titulo'), 'chave': chave_de(p), 'recuo': p.get('recuo', 0), 'bruto': p['txt'],
+                      'alinh': {k: mapas[k][0][i] for k in nomes if i in mapas[k][0]},
                       'altura': p.get('altura')})
+    texto, tirados = tirar_sobras(texto, lex)
+    TIRADAS[:] = tirados
+    est['tirada'] = len(tirados)
+    # também vão para a conferência na imagem: a grafia tomada de Vivès ou Turim que não é palavra do léxico, nem é a
+    # do OCR do archive.org de Parma, nem é a de Vivès e Turim juntos; e a palavra que não aparece em Vivès nem em
+    # Turim (nem no léxico)
+    ja = {d['chave'] for d in duvidas}
+    for pos, t in enumerate(texto):
+        if t.get('regra') in ('pontuacao', 'decisao', 'autor', 'acrescentada') or not t['nucleo'] or \
+                t.get('titulo') or t['chave'] in ja or re.fullmatch(r'\d+', t['nucleo']):
+            continue
+        n = L.normalizar(t['nucleo'])
+        al = t.get('alinh', {})
+        p1 = outras['parma-archive'][al['parma-archive']]['n'] if 'parma-archive' in al else None
+        motivo = None
+        vt = [outras[k][al[k]]['n'] for k in ('vives', 'turim') if k in al]
+        if n != L.normalizar(t['bruto']) and n != p1 and n not in lex and not (len(vt) == 2 and set(vt) == {n}):
+            motivo = 'grafia de outra edição'
+        elif n not in lex and n not in LEX_FRACO and n not in POUCO_CONHECIDAS and freq[n] == 0:
+            motivo = 'palavra desconhecida'
+        elif n in LIXO_N:
+            motivo = 'forma de erro de OCR'
+        if motivo:
+            leituras = {'parma-tesseract': t['bruto']}
+            leituras.update({k: outras[k][j]['txt'] for k, j in al.items()})
+            duvidas.append({'chave': t['chave'], 'img': t['img'], 'caixa': t['caixa'], 'pos': pos,
+                            'leituras': leituras, 'proposta': t['txt'], 'motivo': motivo})
+    duvidas = [d for d in duvidas if d['chave'] not in {t['chave'] for t in tirados}]
+    duvidas.sort(key=lambda d: d['pos'])
     return texto, duvidas, variantes, est
+
+
+TIRADAS = []  # as palavras que tirar_sobras tirou na última votação
+POUCO_CONHECIDAS = {'eum', 'mare'}  # tiradas do léxico (LIXO) por serem leituras erradas de «cum» e «Marc.», mas palavras
+RODAPE_SOBRA = re.compile(r'^(\(?\d{1,2}\)|A[lL]\.|\d{1,2})$')
+
+
+def tirar_sobras(texto, lex):
+    """tira, depois da votação, as linhas que só o OCR novo de Parma leu e que não são texto: os frisos e ornamentos
+    lidos como letras («EHE CHO EC 60...») e as notas de rodapé dos editores que escaparam ao corte (no pé da página,
+    começando por «(1)», «1)» ou «Al.»); devolve o texto e as palavras tiradas, para o registro"""
+    linhas = collections.defaultdict(list)
+    for k, t in enumerate(texto):
+        linhas[(t['img'], t['linha'])].append(k)
+    alturas = {}
+    tirar = set()
+    for (img, _), ks in linhas.items():
+        ks = [k for k in ks if texto[k]['txt'].strip()]
+        ts = [texto[k] for k in ks]
+        if not ts:
+            continue
+        sos = [t for t in ts if t['regra'] == 'so_a_base']
+        desconhecidas = [t for t in sos if L.normalizar(t['nucleo']) not in lex]
+        palavras = [t for t in ts if L.nucleo(t['txt'])]
+        longas = [t for t in palavras if len(t['nucleo']) >= 4 and L.normalizar(t['nucleo']) in lex]
+        friso = (len(ts) >= 4 and len(desconhecidas) >= 0.7 * len(ts) and
+                 sum(1 for t in desconhecidas if len(t['nucleo']) <= 4 or re.search(r'\d|[A-Z]{2}', t['nucleo']))
+                 >= 0.6 * len(ts)) or \
+            (len(palavras) >= 8 and sum(len(t['nucleo']) for t in palavras) <= 3 * len(palavras) and
+             len(longas) <= 0.15 * len(palavras) and len(sos) >= 0.5 * len(palavras))
+        if img not in alturas:
+            da_pagina = [t['altura'] for t in texto if t['img'] == img and t.get('altura')]
+            alturas[img] = (L.linhas_da_imagem(img)[1], sorted(da_pagina)[len(da_pagina) // 2] if da_pagina else 40)
+        H, mediana = alturas[img]
+        pe = ts[0]['caixa'][1] > 0.75 * H
+        rodape = pe and ((bool(RODAPE_SOBRA.match(ts[0]['txt'].strip(','))) and len(sos) >= 0.5 * len(ts)) or
+                         (len(ts) >= 5 and len(sos) >= 0.8 * len(ts) and (ts[0].get('altura') or 99) < 0.88 * mediana))
+        if friso or rodape:
+            tirar.update(ks)
+            for k in ks:
+                texto[k] = dict(texto[k], tirada='friso' if friso else 'rodapé')
+    # o rodapé continua nas linhas seguintes da mesma coluna, até o fim da página
+    for k in sorted(tirar):
+        if texto[k].get('tirada') == 'rodapé':
+            j = k + 1
+            while j < len(texto) and texto[j]['img'] == texto[k]['img'] and texto[j]['regra'] == 'so_a_base' and \
+                    j not in tirar:
+                tirar.add(j); texto[j] = dict(texto[j], tirada='rodapé'); j += 1
+    return [t for k, t in enumerate(texto) if k not in tirar], [texto[k] for k in sorted(tirar)]
 
 
 def grafia(ks, leit, lex, freq):
     """a forma escrita, dentro do grupo vencedor: a das duas leituras de Parma, se coincidem e é palavra conhecida;
     senão a mais votada das conhecidas (no empate, a mais frequente em Vivès e Turim), escrita como Parma a escreve
-    quando uma das leituras de Parma a traz; sem nenhuma conhecida, a que duas leituras trazem iguais"""
+    quando uma das leituras de Parma a traz; sem nenhuma conhecida, a mais votada das que aparecem nos dois volumes
+    (LEX_FRACO); se a de Parma não aparece em Vivès nem em Turim, a que lá aparece; sem nenhuma destas, a que duas
+    leituras trazem iguais"""
     formas = collections.defaultdict(list)
     for k in ks:
         formas[leit[k]['n']].append(k)
@@ -323,10 +532,31 @@ def grafia(ks, leit, lex, freq):
             return leit['parma-tesseract']
     boas = [(w, kk) for w, kk in formas.items() if w.isdigit() or w in lex]
     if not boas:
+        boas = [(w, kk) for w, kk in formas.items() if w in LEX_FRACO]
+    if not boas and all(freq[leit[k]['n']] == 0 for k in ks if k in ('parma-tesseract', 'parma-archive')):
+        # a forma de Parma não aparece em Vivès nem em Turim: vale a que aparece lá também fora desta passagem
+        # («accedimus» de Vivès contra «aceedimus», o mesmo «c» lido «e» nos dois OCRs de Parma)
+        boas = [(w, kk) for w, kk in formas.items() if freq[w] > sum(1 for k in kk if k in ('vives', 'turim'))]
+    if not boas:
         w, kk = max(formas.items(), key=lambda x: len(x[1]))
         return leit[ordem_de_grafia(kk)[0]] if len(kk) >= 2 else None
     boas.sort(key=lambda x: (-len(x[1]), -freq[x[0]]))
     return leit[ordem_de_grafia(boas[0][1])[0]]
+
+
+def grafia_usual(q):
+    """a forma tomada de Vivès ou Turim escrita com a grafia mais comum dos dois volumes para a mesma forma
+    normalizada (o OCR de um deles lê «predicabatur» onde a impressão traz «praedicabatur»); a inicial maiúscula
+    fica"""
+    c = GRAFIAS.get(q['n'])
+    if not c:
+        return q
+    w = c.most_common(1)[0][0]
+    if q['nucleo'][:1].isupper():
+        w = w[:1].upper() + w[1:]
+    if w == q['nucleo']:
+        return q
+    return dict(q, nucleo=w)
 
 
 def ordem_de_grafia(kk):
@@ -352,6 +582,30 @@ AUTORES = ['Hieronymus', 'Beda', 'Chrysostomus', 'Theophylactus', 'Augustinus', 
            'Prosper', 'Fulgentius', 'Cyprianus', 'Petrus', 'Maximus', 'Hesychius', 'Didymus', 'Gregorius Nyssenus',
            'Ignatius', 'Leontius', 'Apollinarius', 'Hieronymus']
 AUTOR_N = {L.normalizar(a): a for a in AUTORES}
+
+
+CASOS = ('orum', 'ibus', 'ium', 'eae', 'um', 'is', 'ae', 'em', 'os', 'am', 'o', 'i', 'e')
+
+
+def pode_ser_autor(p, a, ant=None, prox=None):
+    """a palavra pode ser o nome do autor a, lido torto pelo OCR? Não, se é o nome noutro caso («Theophylacto»,
+    «ad Hesychium», «Origenis») ou palavra minúscula comum («legentibus»); sim, se tem o jeito do versalete deformado
+    (maiúsculas no meio) ou está no lugar do nome: depois de fim de frase, antes de «(», ou com ponto depois"""
+    w = p['nucleo']
+    n, na = L.normalizar(w), L.normalizar(a)
+    if not w:
+        return False
+    raiz = max(3, len(na) - 3)
+    if n != na and n[:raiz] == na[:raiz] and any(n.endswith(c) for c in CASOS) and not na.endswith(n[raiz:]):
+        return False
+    meio = any(ch.isupper() for ch in w[1:])
+    if not (w[0].isupper() or meio):
+        return False
+    if meio:
+        return True
+    antes = ant['txt'] if ant else '.'
+    return bool(re.search(r'[\.\?\!\:\)»;]$', antes) or (ant and autor_de(ant)) or p['txt'].rstrip().endswith('.')
+                or (prox and prox['txt'].startswith('(')))
 
 
 def autor_de(p, frouxo=False):
@@ -389,7 +643,8 @@ TROCAS = {('u', 'h'), ('n', 'r'), ('v', 'y'), ('w', 'm'), ('r', 't'), ('r', 'l')
           ('c', 'o'), ('i', 'l'), ('l', 'i'), ('y', 'u'), ('m', 'h'), ('a', 'r'), ('o', 'd'), ('s', 'a'),
           ('c', 'e'), ('e', 'c'), ('t', 'l'), ('l', 't'), ('n', 'u'), ('u', 'n'), ('o', 'e'), ('l', 'h'),
           ('w', 'h'), ('[', 'h'), ('1', 'i'), ('i', 't'), ('k', 'r'), ('x', 'y'), ('o', 'a'), ('g', 'o'),
-          ('g', 'r'), ('s', 'n'), ('u', 'm'), ('n', 'm'), ('i', 'u'), ('c', 'u'), ('s', 'r'), ('m', 'u')}
+          ('g', 'r'), ('s', 'n'), ('u', 'm'), ('n', 'm'), ('i', 'u'), ('c', 'u'), ('s', 'r'), ('m', 'u'),
+          ('u', 'd')}
 
 
 def distancia_versalete(lido, nome):
@@ -405,6 +660,12 @@ def distancia_versalete(lido, nome):
 
 
 NOMES_VERSALETE = sorted({a for a in AUTORES if ' ' not in a})
+
+
+def autor_mais_proximo(nucleo):
+    """(o nome de autor mais próximo da palavra, a distância), sem limite: para quando o lugar já mostra que é nome"""
+    w = re.sub(r'[^A-Za-zàé0-9\[]', '', nucleo)
+    return min(((a, distancia_versalete(w, a)) for a in NOMES_VERSALETE), key=lambda x: x[1])
 
 
 def autor_versalete(nucleo):
@@ -431,10 +692,138 @@ def nomes_deformados(lex, freq):
     da Vulgata, a uma troca do nome"""
     fora = set()
     for w in lex:
-        if freq[w] >= 30 or len(w) < 3:
+        if len(w) < 3:
             continue
         for a in NOMES_VERSALETE:
             na = L.normalizar(a)
-            if w != na and abs(len(w) - len(na)) <= 1 and distancia_versalete(w, na) <= (0.5 if len(na) <= 5 else 1):
+            if w != na and len(w) == len(na) and distancia_versalete(w, na) <= (0.5 if len(na) <= 5 else 1):
                 fora.add(w)
     return fora
+
+
+# ---------- comandos ----------
+
+def imagem(n):
+    """a imagem n de Parma (no cache; baixada do archive.org se falta)"""
+    from PIL import Image
+    pasta = os.path.join(L.CACHE, 'img')
+    os.makedirs(pasta, exist_ok=True)
+    arq = os.path.join(pasta, f'l{n}.jpg')
+    if not os.path.exists(arq):
+        url = f"https://iiif.archive.org/iiif/{ARCHIVE_VOLUMES['parma-archive']}${n}/full/full/0/default.jpg"
+        urllib.request.urlretrieve(url, arq)
+    return Image.open(arq)
+
+
+def gerar(capitulos=None):
+    """vota, divide e grava latim/mcNN.txt (todos, ou só os capítulos pedidos) e os dados da revisão"""
+    import estrutura_marcos as E
+    del L.NOTAS_TIRADAS[:]
+    base, outras, lex, freq = preparar()
+    decisoes = ler_decisoes()
+    texto, duvidas, variantes, est = votar(base, outras, lex, freq, decisoes)
+    E.LEX = lex
+    textos, cap_de = E.gerar_textos(texto, outras)
+    os.makedirs(LAT, exist_ok=True)
+    os.makedirs(REV, exist_ok=True)
+    for c, (txt, _, _) in textos.items():
+        if capitulos is None or c in capitulos:
+            with open(os.path.join(LAT, f'mc{c:02}.txt'), 'w', encoding='utf-8') as f:
+                f.write(txt)
+
+    def onde(chave, img):
+        return {'capitulo': cap_de.get(chave), 'pagina': img - E.DESLOCAMENTO}
+    pend = [dict(d, **onde(d['chave'], d['img'])) for d in duvidas if d['img'] <= E.FIM_DE_MARCOS]
+    for d in pend:
+        d.pop('pos', None)
+    usadas = {t.get('chave') for t in texto if t.get('regra') == 'decisao'}
+    colacao = {
+        'estatisticas': dict(est),
+        'decisoes': {'registradas': len(decisoes), 'aplicadas': len(usadas & set(decisoes)),
+                     'sem_lugar': sorted(set(decisoes) - usadas)},
+        'duvidas_pendentes': len(pend),
+        'divisao': {str(c): {'avisos': av, 'conferencia': pr} for c, (_, av, pr) in textos.items()},
+        'nomes_pela_posicao': [dict(x, **onde(x['chave'], int(x['chave'][1:].split(':')[0])))
+                               for x in E.PROVAVEIS],
+        'indicacoes_sem_fim': [k for k in E.avisos_indicacao if k],
+        'variantes': [dict(v, **onde(v['chave'], int(v['chave'][1:].split(':')[0]))) for v in variantes],
+        'linhas_tiradas': [{'chave': t.get('chave'), 'texto': t['txt'], **onde(t.get('chave'), t['img'])}
+                           for t in TIRADAS],
+    }
+    with open(os.path.join(REV, 'duvidas.json'), 'w', encoding='utf-8') as f:
+        json.dump(pend, f, ensure_ascii=False, indent=1)
+    with open(os.path.join(REV, 'colacao.json'), 'w', encoding='utf-8') as f:
+        json.dump(colacao, f, ensure_ascii=False, indent=1)
+    with open(os.path.join(REV, 'notas-tiradas.tsv'), 'w', encoding='utf-8') as f:
+        f.write('imagem\tpagina\ttopo\tesquerda\ttexto\n')
+        for n, l in L.NOTAS_TIRADAS:
+            if n > E.FIM_DE_MARCOS:
+                continue
+            f.write(f"{n}\t{n - E.DESLOCAMENTO}\t{l['top']}\t{l['left']}\t{l['texto']}\n")
+    print(dict(est))
+    print(f'dúvidas pendentes: {len(pend)}; decisões: {len(decisoes)} (sem lugar: {len(colacao["decisoes"]["sem_lugar"])})')
+    return textos
+
+
+def recortes(capitulo, saida=None, por_folha=36):
+    """as imagens das dúvidas pendentes do capítulo (e dos nomes lidos pela posição e das indicações sem fim), cada
+    palavra num recorte da sua linha, numeradas; imprime a tabela das leituras"""
+    from PIL import ImageDraw
+    saida = saida or os.path.join(L.CACHE, 'recortes')
+    os.makedirs(saida, exist_ok=True)
+    with open(os.path.join(REV, 'duvidas.json'), encoding='utf-8') as f:
+        duv = [d for d in json.load(f) if d['capitulo'] == capitulo]
+    with open(os.path.join(REV, 'colacao.json'), encoding='utf-8') as f:
+        col = json.load(f)
+    itens = [(d['chave'], d.get('motivo', 'dúvida'), d.get('proposta', ''), d['leituras'], d['caixa']) for d in duv]
+    ja = {i[0] for i in itens}
+    for x in col['nomes_pela_posicao']:
+        if x['capitulo'] == capitulo and x['chave'] not in ja:
+            itens.append((x['chave'], 'nome pela posição', x['autor'], {'parma-tesseract': x['lido']}, None))
+    folhas, tiras = [], []
+    for k, (chave, motivo, prop, leit, caixa) in enumerate(itens, 1):
+        n, x, y = map(int, chave[1:].split(':'))
+        im = imagem(n)
+        w, h = (caixa[2], caixa[3]) if caixa else (200, 45)
+        x0, x1 = max(0, x - 330), min(im.width, x + w + 330)
+        y0, y1 = max(0, y - 22), min(im.height, y + h + 22)
+        r = im.crop((x0, y0, x1, y1)).convert('RGB')
+        ImageDraw.Draw(r).rectangle((x - x0 - 4, y - y0 - 4, x - x0 + w + 4, y - y0 + h + 4), outline=(220, 0, 0), width=3)
+        r = r.resize((int(r.width * 0.5), int(r.height * 0.5)))
+        from PIL import Image
+        t = Image.new('RGB', (r.width + 46, r.height + 4), 'white')
+        t.paste(r, (46, 2))
+        ImageDraw.Draw(t).text((2, r.height // 2 - 6), str(k), fill=(0, 0, 200))
+        tiras.append(t)
+        print(f'{k}\t{chave}\tp.{n - 16}\t{motivo}\t{prop}\t' + ' | '.join(f'{a[:2]}={b}' for a, b in leit.items()))
+    # duas colunas por folha
+    for i in range(0, len(tiras), por_folha):
+        lote = tiras[i:i + por_folha]
+        meio = (len(lote) + 1) // 2
+        cols = [lote[:meio], lote[meio:]]
+        from PIL import Image
+        W = sum(max([t.width for t in c] or [0]) for c in cols) + 12
+        H = max(sum(t.height + 4 for t in c) for c in cols)
+        folha = Image.new('RGB', (W, H), (235, 235, 235))
+        x = 0
+        for c in cols:
+            y = 0
+            for t in c:
+                folha.paste(t, (x, y))
+                y += t.height + 4
+            x += max([t.width for t in c] or [0]) + 12
+        arq = os.path.join(saida, f'mc{capitulo:02}-{i // por_folha + 1:02}.png')
+        folha.save(arq)
+        folhas.append(arq)
+    for a in folhas:
+        print(a)
+    return folhas
+
+
+if __name__ == '__main__':
+    if len(sys.argv) > 1 and sys.argv[1] == 'gerar':
+        gerar({int(c) for c in sys.argv[2:]} or None)
+    elif len(sys.argv) > 2 and sys.argv[1] == 'recortes':
+        recortes(int(sys.argv[2]))
+    else:
+        print(__doc__)

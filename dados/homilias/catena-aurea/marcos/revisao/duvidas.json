@@ -1,0 +1,12756 @@
+[
+ {
+  "chave": "l351:74:1970",
+  "img": 351,
+  "caixa": [
+   74,
+   1970,
+   189,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "Basilieae.",
+   "parma-archive": "Rasilicae",
+   "vives": "Basilica^.",
+   "turim": "Basilicee"
+  },
+  "capitulo": 0,
+  "pagina": 335
+ },
+ {
+  "chave": "l351:707:2428",
+  "img": 351,
+  "caixa": [
+   707,
+   2428,
+   218,
+   49
+  ],
+  "leituras": {
+   "parma-tesseract": "praefertur",
+   "parma-archive": "praeCcrtur",
+   "vives": "imperfectum",
+   "turim": "preefertur"
+  },
+  "capitulo": 0,
+  "pagina": 335
+ },
+ {
+  "chave": "l351:501:2596",
+  "img": 351,
+  "caixa": [
+   501,
+   2596,
+   223,
+   52
+  ],
+  "leituras": {
+   "parma-tesseract": "degustar",
+   "parma-archive": "degustar",
+   "vives": "degustare",
+   "turim": "degustare"
+  },
+  "capitulo": 0,
+  "pagina": 335
+ },
+ {
+  "chave": "l351:1022:2654",
+  "img": 351,
+  "caixa": [
+   1022,
+   2654,
+   237,
+   47
+  ],
+  "leituras": {
+   "parma-tesseract": "aceedimus,",
+   "parma-archive": "aceedimus,",
+   "vives": "accedimus,",
+   "turim": "accedi-"
+  },
+  "proposta": "aceedimus,",
+  "motivo": "palavra desconhecida",
+  "capitulo": 0,
+  "pagina": 335
+ },
+ {
+  "chave": "l351:299:2764",
+  "img": 351,
+  "caixa": [
+   299,
+   2764,
+   257,
+   50
+  ],
+  "leituras": {
+   "parma-tesseract": "praeferatur.",
+   "parma-archive": "praeferatur.",
+   "vives": "latipraeferatur.",
+   "turim": "feratur."
+  },
+  "proposta": "praeferatur.",
+  "motivo": "palavra desconhecida",
+  "capitulo": 0,
+  "pagina": 335
+ },
+ {
+  "chave": "l351:951:3110",
+  "img": 351,
+  "caixa": [
+   951,
+   3110,
+   202,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "Praecellit",
+   "parma-archive": "Praecellit",
+   "turim": "Preecellit"
+  },
+  "proposta": "Praecellit",
+  "motivo": "palavra desconhecida",
+  "capitulo": 0,
+  "pagina": 335
+ },
+ {
+  "chave": "l351:1089:3281",
+  "img": 351,
+  "caixa": [
+   1089,
+   3281,
+   165,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "saeeulis",
+   "parma-archive": "saeculis",
+   "turim": "seeculis"
+  },
+  "capitulo": 0,
+  "pagina": 335
+ },
+ {
+  "chave": "l351:1678:1913",
+  "img": 351,
+  "caixa": [
+   1678,
+   1913,
+   265,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "absceonditae,",
+   "parma-archive": "abscondiiae.",
+   "turim": "abscondite,"
+  },
+  "proposta": "absconditae,",
+  "motivo": "grafia de outra edição",
+  "capitulo": 0,
+  "pagina": 335
+ },
+ {
+  "chave": "l351:2092:2198",
+  "img": 351,
+  "caixa": [
+   2092,
+   2198,
+   216,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "subtraeto.",
+   "parma-archive": "subiracto,",
+   "turim": "subtracto,"
+  },
+  "proposta": "subtracto.",
+  "motivo": "grafia de outra edição",
+  "capitulo": 0,
+  "pagina": 335
+ },
+ {
+  "chave": "l351:1561:2484",
+  "img": 351,
+  "caixa": [
+   1561,
+   2484,
+   259,
+   50
+  ],
+  "leituras": {
+   "parma-tesseract": "eomplerem,",
+   "parma-archive": "eompleiem,",
+   "turim": "complerem,"
+  },
+  "proposta": "complerem,",
+  "motivo": "grafia de outra edição",
+  "capitulo": 0,
+  "pagina": 335
+ },
+ {
+  "chave": "l351:1613:2653",
+  "img": 351,
+  "caixa": [
+   1613,
+   2653,
+   197,
+   51
+  ],
+  "leituras": {
+   "parma-tesseract": "praedieta",
+   "parma-archive": "praedictn",
+   "turim": "preedicta"
+  },
+  "capitulo": 0,
+  "pagina": 335
+ },
+ {
+  "chave": "l352:2673:872",
+  "img": 352,
+  "caixa": [
+   2673,
+   872,
+   31,
+   33
+  ],
+  "leituras": {
+   "parma-tesseract": "0.",
+   "turim": "6)."
+  },
+  "capitulo": 0,
+  "pagina": 336
+ },
+ {
+  "chave": "l352:898:1942",
+  "img": 352,
+  "caixa": [
+   898,
+   1942,
+   225,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "eousolatus",
+   "turim": "consolatus"
+  },
+  "proposta": "consolatus",
+  "motivo": "grafia de outra edição",
+  "capitulo": 0,
+  "pagina": 336
+ },
+ {
+  "chave": "l352:1430:2514",
+  "img": 352,
+  "caixa": [
+   1430,
+   2514,
+   198,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "illuiiinaüonem;",
+   "parma-archive": "illuminalionem;"
+  },
+  "capitulo": 0,
+  "pagina": 336
+ },
+ {
+  "chave": "l352:1926:1320",
+  "img": 352,
+  "caixa": [
+   1926,
+   1320,
+   352,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "ecommonitionem",
+   "parma-archive": "commonilionem",
+   "vives": "commonitioncm",
+   "turim": "commonitionem"
+  },
+  "capitulo": 0,
+  "pagina": 336
+ },
+ {
+  "chave": "l352:2028:1774",
+  "img": 352,
+  "caixa": [
+   2028,
+   1774,
+   207,
+   54
+  ],
+  "leituras": {
+   "parma-tesseract": "legeudam",
+   "parma-archive": "legeudam",
+   "turim": "legendam"
+  },
+  "proposta": "legeudam",
+  "motivo": "palavra desconhecida",
+  "capitulo": 0,
+  "pagina": 336
+ },
+ {
+  "chave": "l352:2546:1770",
+  "img": 352,
+  "caixa": [
+   2546,
+   1770,
+   186,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "Ecele-iis.",
+   "parma-archive": "Eccle-iis",
+   "turim": "Kcclesiis"
+  },
+  "capitulo": 0,
+  "pagina": 336
+ },
+ {
+  "chave": "l352:2085:2058",
+  "img": 352,
+  "caixa": [
+   2085,
+   2058,
+   331,
+   52
+  ],
+  "leituras": {
+   "parma-tesseract": "Compendiosaim.",
+   "parma-archive": "Compcndiosam",
+   "turim": "Compendiosam"
+  },
+  "proposta": "Compendiosam.",
+  "motivo": "grafia de outra edição",
+  "capitulo": 0,
+  "pagina": 336
+ },
+ {
+  "chave": "l352:2416:2228",
+  "img": 352,
+  "caixa": [
+   2416,
+   2228,
+   54,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "50",
+   "parma-archive": "oO",
+   "turim": "30)."
+  },
+  "capitulo": 0,
+  "pagina": 336
+ },
+ {
+  "chave": "l352:2803:2337",
+  "img": 352,
+  "caixa": [
+   2803,
+   2337,
+   143,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "abbreviatorez",
+   "parma-archive": "abbrevialorem",
+   "turim": "abbreviatorem"
+  },
+  "proposta": "abbreviatorem",
+  "motivo": "grafia de outra edição",
+  "capitulo": 0,
+  "pagina": 336
+ },
+ {
+  "chave": "l352:2753:2460",
+  "img": 352,
+  "caixa": [
+   2753,
+   2460,
+   190,
+   31
+  ],
+  "leituras": {
+   "parma-tesseract": "comituim",
+   "parma-archive": "coinilum",
+   "turim": "comitum"
+  },
+  "capitulo": 0,
+  "pagina": 336
+ },
+ {
+  "chave": "l352:1915:2693",
+  "img": 352,
+  "caixa": [
+   1915,
+   2693,
+   151,
+   36
+  ],
+  "leituras": {
+   "parma-tesseract": "soeium",
+   "parma-archive": "soeium",
+   "turim": "socium"
+  },
+  "proposta": "socium",
+  "motivo": "grafia de outra edição",
+  "capitulo": 0,
+  "pagina": 336
+ },
+ {
+  "chave": "l352:2100:2689",
+  "img": 352,
+  "caixa": [
+   2100,
+   2689,
+   301,
+   50
+  ],
+  "leituras": {
+   "parma-tesseract": "obsequenteir,",
+   "parma-archive": "obseq-.ienleir,",
+   "turim": "obsequentem,"
+  },
+  "capitulo": 0,
+  "pagina": 336
+ },
+ {
+  "chave": "l352:2332:2743",
+  "img": 352,
+  "caixa": [
+   2332,
+   2743,
+   102,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "Brba",
+   "parma-archive": "Beua",
+   "turim": "BepA"
+  },
+  "capitulo": 0,
+  "pagina": 336
+ },
+ {
+  "chave": "l352:2837:2735",
+  "img": 352,
+  "caixa": [
+   2837,
+   2735,
+   111,
+   62
+  ],
+  "leituras": {
+   "parma-tesseract": "Coui.",
+   "parma-archive": "Com.",
+   "turim": "Comm."
+  },
+  "capitulo": 0,
+  "pagina": 336
+ },
+ {
+  "chave": "l352:2418:3248",
+  "img": 352,
+  "caixa": [
+   2418,
+   3248,
+   24,
+   67
+  ],
+  "leituras": {
+   "parma-tesseract": "e",
+   "turim": "a"
+  },
+  "capitulo": 0,
+  "pagina": 336
+ },
+ {
+  "chave": "l352:1873:3544",
+  "img": 352,
+  "caixa": [
+   1873,
+   3544,
+   243,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "Praefatione",
+   "parma-archive": "Praefalione",
+   "vives": "Prsefatione.",
+   "turim": "Pref."
+  },
+  "capitulo": 0,
+  "pagina": 336
+ },
+ {
+  "chave": "l353:159:1695",
+  "img": 353,
+  "caixa": [
+   159,
+   1695,
+   33,
+   33
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "o.",
+   "turim": "3."
+  },
+  "capitulo": 1,
+  "pagina": 337
+ },
+ {
+  "chave": "l353:157:2421",
+  "img": 353,
+  "caixa": [
+   157,
+   2421,
+   33,
+   32
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "5.",
+   "turim": "5."
+  },
+  "capitulo": 1,
+  "pagina": 337
+ },
+ {
+  "chave": "l353:1473:2695",
+  "img": 353,
+  "caixa": [
+   1473,
+   2695,
+   54,
+   33
+  ],
+  "leituras": {
+   "parma-tesseract": "15.",
+   "parma-archive": "13.",
+   "turim": "13"
+  },
+  "capitulo": 1,
+  "pagina": 337
+ },
+ {
+  "chave": "l353:1188:3748",
+  "img": 353,
+  "caixa": [
+   1188,
+   3748,
+   87,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "prophetieae",
+   "parma-archive": "propheiicae",
+   "vives": "prophetic*",
+   "turim": "propheticee"
+  },
+  "capitulo": 1,
+  "pagina": 337
+ },
+ {
+  "chave": "l353:605:4015",
+  "img": 353,
+  "caixa": [
+   605,
+   4015,
+   243,
+   52
+  ],
+  "leituras": {
+   "parma-tesseract": "dveyyshiov,",
+   "parma-archive": "iua.yyslt.ov,",
+   "turim": "évayyedov,"
+  },
+  "capitulo": 1,
+  "pagina": 337
+ },
+ {
+  "chave": "l353:2475:3751",
+  "img": 353,
+  "caixa": [
+   2475,
+   3751,
+   114,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "cero",
+   "parma-archive": "crwry.p",
+   "turim": "gwtyo,"
+  },
+  "capitulo": 1,
+  "pagina": 337
+ },
+ {
+  "chave": "l353:1602:3862",
+  "img": 353,
+  "caixa": [
+   1602,
+   3862,
+   104,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "e:«cc,"
+  },
+  "proposta": "ecc,",
+  "motivo": "palavra desconhecida",
+  "capitulo": 1,
+  "pagina": 337
+ },
+ {
+  "chave": "l354:831:321",
+  "img": 354,
+  "caixa": [
+   831,
+   321,
+   182,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "Matiliae?",
+   "parma-archive": "Maiihaci"
+  },
+  "capitulo": 1,
+  "pagina": 338
+ },
+ {
+  "chave": "l354:573:1002",
+  "img": 354,
+  "caixa": [
+   573,
+   1002,
+   250,
+   54
+  ],
+  "leituras": {
+   "parma-tesseract": "evangelieae",
+   "vives": "cvangeUcae"
+  },
+  "capitulo": 1,
+  "pagina": 338
+ },
+ {
+  "chave": "l354:827:1399",
+  "img": 354,
+  "caixa": [
+   827,
+   1399,
+   67,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "(ilii",
+   "parma-archive": "(ilii",
+   "vives": "fiUi",
+   "turim": "filii"
+  },
+  "proposta": "(ilii",
+  "motivo": "forma de erro de OCR",
+  "capitulo": 1,
+  "pagina": 338
+ },
+ {
+  "chave": "l354:1547:2426",
+  "img": 354,
+  "caixa": [
+   1547,
+   2426,
+   23,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "5",
+   "parma-archive": "5",
+   "turim": "3)."
+  },
+  "capitulo": 1,
+  "pagina": 338
+ },
+ {
+  "chave": "l354:434:2826",
+  "img": 354,
+  "caixa": [
+   434,
+   2826,
+   185,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "Ezeehiae",
+   "parma-archive": "Ezechiae",
+   "vives": "Ezechi*",
+   "turim": "Hzechie"
+  },
+  "capitulo": 1,
+  "pagina": 338
+ },
+ {
+  "chave": "l354:1288:3122",
+  "img": 354,
+  "caixa": [
+   1288,
+   3122,
+   88,
+   27
+  ],
+  "leituras": {
+   "parma-tesseract": "nov.",
+   "parma-archive": "nov.",
+   "vives": "nov.",
+   "turim": "novi"
+  },
+  "proposta": "nov.",
+  "motivo": "forma de erro de OCR",
+  "capitulo": 1,
+  "pagina": 338
+ },
+ {
+  "chave": "l354:936:3166",
+  "img": 354,
+  "caixa": [
+   936,
+   3166,
+   54,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "58",
+   "parma-archive": "58",
+   "turim": "57)."
+  },
+  "capitulo": 1,
+  "pagina": 338
+ },
+ {
+  "chave": "l354:1408:3224",
+  "img": 354,
+  "caixa": [
+   1408,
+   3224,
+   210,
+   45
+  ],
+  "leituras": {
+   "parma-tesseract": "revoeavit,",
+   "parma-archive": "revocavil,",
+   "vives": "revocavit,",
+   "turim": "revocavyit,"
+  },
+  "capitulo": 1,
+  "pagina": 338
+ },
+ {
+  "chave": "l354:1997:882",
+  "img": 354,
+  "caixa": [
+   1997,
+   882,
+   283,
+   43
+  ],
+  "leituras": {
+   "parma-tesseract": "conseribentis",
+   "parma-archive": "conscribenlis",
+   "turim": "conscribentis-"
+  },
+  "capitulo": 1,
+  "pagina": 338
+ },
+ {
+  "chave": "l354:2567:1402",
+  "img": 354,
+  "caixa": [
+   2567,
+   1402,
+   211,
+   37
+  ],
+  "leituras": {
+   "parma-tesseract": "zveupatoc",
+   "parma-archive": "irievpaTQi",
+   "turim": "rvevpatos"
+  },
+  "capitulo": 1,
+  "pagina": 338
+ },
+ {
+  "chave": "l354:2112:1908",
+  "img": 354,
+  "caixa": [
+   2112,
+   1908,
+   182,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "nuüiaret:",
+   "parma-archive": "nutiaret:",
+   "turim": "nuntiaret:"
+  },
+  "capitulo": 1,
+  "pagina": 338
+ },
+ {
+  "chave": "l354:1745:2087",
+  "img": 354,
+  "caixa": [
+   1745,
+   2087,
+   37,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "9:",
+   "parma-archive": "5:",
+   "turim": "2:"
+  },
+  "capitulo": 1,
+  "pagina": 338
+ },
+ {
+  "chave": "l354:2845:2696",
+  "img": 354,
+  "caixa": [
+   2845,
+   2696,
+   87,
+   63
+  ],
+  "leituras": {
+   "parma-tesseract": "llienoxvwus",
+   "parma-archive": "Hiedoryuds",
+   "turim": "H1xRonyMus"
+  },
+  "capitulo": 1,
+  "pagina": 338
+ },
+ {
+  "chave": "l354:1850:3168",
+  "img": 354,
+  "caixa": [
+   1850,
+   3168,
+   48,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "ila",
+   "parma-archive": "iia",
+   "vives": "via"
+  },
+  "capitulo": 1,
+  "pagina": 338
+ },
+ {
+  "chave": "l355:1204:286",
+  "img": 355,
+  "caixa": [
+   1204,
+   286,
+   69,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "obturaverunt",
+   "parma-archive": "obturaveruut",
+   "vives": "ohturaverunt",
+   "turim": "obturayerunt"
+  },
+  "capitulo": 1,
+  "pagina": 339
+ },
+ {
+  "chave": "l355:204:1470",
+  "img": 355,
+  "caixa": [
+   204,
+   1470,
+   192,
+   42
+  ],
+  "leituras": {
+   "parma-tesseract": "Hlustret?",
+   "parma-archive": "illustrel?",
+   "turim": "illustret?"
+  },
+  "proposta": "illustret?",
+  "motivo": "grafia de outra edição",
+  "capitulo": 1,
+  "pagina": 339
+ },
+ {
+  "chave": "l355:164:2547",
+  "img": 355,
+  "caixa": [
+   164,
+   2547,
+   36,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "5.",
+   "turim": "3,"
+  },
+  "capitulo": 1,
+  "pagina": 339
+ },
+ {
+  "chave": "l355:866:2783",
+  "img": 355,
+  "caixa": [
+   866,
+   2783,
+   207,
+   51
+  ],
+  "leituras": {
+   "parma-tesseract": "pelliceae,",
+   "parma-archive": "pelliceae,",
+   "vives": "pelliccae,",
+   "turim": "pellices,."
+  },
+  "proposta": "pelliceae,",
+  "motivo": "palavra desconhecida",
+  "capitulo": 1,
+  "pagina": 339
+ },
+ {
+  "chave": "l355:864:2840",
+  "img": 355,
+  "caixa": [
+   864,
+   2840,
+   246,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "humillimae",
+   "parma-archive": "humillimae",
+   "vives": "humilUmae",
+   "turim": "thumillime"
+  },
+  "proposta": "humillimae",
+  "motivo": "palavra desconhecida",
+  "capitulo": 1,
+  "pagina": 339
+ },
+ {
+  "chave": "l355:83:3577",
+  "img": 355,
+  "caixa": [
+   83,
+   3577,
+   37,
+   34
+  ],
+  "leituras": {
+   "parma-tesseract": "2,",
+   "parma-archive": "3,",
+   "vives": "iii,",
+   "turim": "8,"
+  },
+  "capitulo": 1,
+  "pagina": 339
+ },
+ {
+  "chave": "l355:1677:1649",
+  "img": 355,
+  "caixa": [
+   1677,
+   1649,
+   22,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "5",
+   "parma-archive": "5",
+   "vives": "iii."
+  },
+  "capitulo": 1,
+  "pagina": 339
+ },
+ {
+  "chave": "l355:1967:2047",
+  "img": 355,
+  "caixa": [
+   1967,
+   2047,
+   37,
+   46
+  ],
+  "leituras": {
+   "parma-tesseract": "5,",
+   "parma-archive": "3,",
+   "vives": "iii,",
+   "turim": "3,"
+  },
+  "capitulo": 1,
+  "pagina": 339
+ },
+ {
+  "chave": "l356:421:379",
+  "img": 356,
+  "caixa": [
+   421,
+   379,
+   77,
+   43
+  ],
+  "leituras": {
+   "parma-tesseract": "lem",
+   "parma-archive": "lcin"
+  },
+  "capitulo": 1,
+  "pagina": 340
+ },
+ {
+  "chave": "l356:813:607",
+  "img": 356,
+  "caixa": [
+   813,
+   607,
+   44,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "51.",
+   "parma-archive": "51",
+   "turim": "381"
+  },
+  "capitulo": 1,
+  "pagina": 340
+ },
+ {
+  "chave": "l356:815:664",
+  "img": 356,
+  "caixa": [
+   815,
+   664,
+   205,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "suseitabis",
+   "parma-archive": "suscilabis",
+   "turim": "suscitabis"
+  },
+  "capitulo": 1,
+  "pagina": 340
+ },
+ {
+  "chave": "l356:699:734",
+  "img": 356,
+  "caixa": [
+   699,
+   734,
+   87,
+   25
+  ],
+  "leituras": {
+   "parma-tesseract": "nov.",
+   "parma-archive": "nov.",
+   "turim": "nov."
+  },
+  "proposta": "nov.",
+  "motivo": "forma de erro de OCR",
+  "capitulo": 1,
+  "pagina": 340
+ },
+ {
+  "chave": "l356:964:834",
+  "img": 356,
+  "caixa": [
+   964,
+   834,
+   250,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "duleedinem",
+   "parma-archive": "dulccdinem",
+   "vives": "dulcedinem",
+   "turim": "duleedinem"
+  },
+  "proposta": "dulcedinem",
+  "motivo": "grafia de outra edição",
+  "capitulo": 1,
+  "pagina": 340
+ },
+ {
+  "chave": "l356:1394:1289",
+  "img": 356,
+  "caixa": [
+   1394,
+   1289,
+   23,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "5",
+   "parma-archive": "5",
+   "vives": "iii.",
+   "turim": "3)."
+  },
+  "capitulo": 1,
+  "pagina": 340
+ },
+ {
+  "chave": "l356:1509:3169",
+  "img": 356,
+  "caixa": [
+   1509,
+   3169,
+   120,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "Évangclistae,",
+   "parma-archive": "Evangelislae,",
+   "vives": "Evangehstae,",
+   "turim": "Hvangeliste,"
+  },
+  "capitulo": 1,
+  "pagina": 340
+ },
+ {
+  "chave": "l356:2340:319",
+  "img": 356,
+  "caixa": [
+   2340,
+   319,
+   333,
+   53
+  ],
+  "leituras": {
+   "parma-tesseract": "inexplieabilium",
+   "parma-archive": "incxplicabilium",
+   "vives": "inexphcabihum",
+   "turim": "inexplicabilium"
+  },
+  "capitulo": 1,
+  "pagina": 340
+ },
+ {
+  "chave": "l356:1879:609",
+  "img": 356,
+  "caixa": [
+   1879,
+   609,
+   38,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "9:",
+   "parma-archive": "9:",
+   "vives": "ix",
+   "turim": "59:"
+  },
+  "capitulo": 1,
+  "pagina": 340
+ },
+ {
+  "chave": "l356:2550:1739",
+  "img": 356,
+  "caixa": [
+   2550,
+   1739,
+   39,
+   47
+  ],
+  "leituras": {
+   "parma-tesseract": "5,",
+   "parma-archive": "5,",
+   "vives": "iii,",
+   "turim": "3,"
+  },
+  "capitulo": 1,
+  "pagina": 340
+ },
+ {
+  "chave": "l356:2610:2305",
+  "img": 356,
+  "caixa": [
+   2610,
+   2305,
+   216,
+   53
+  ],
+  "leituras": {
+   "parma-tesseract": "baptizab.4",
+   "parma-archive": "baplizab",
+   "vives": "baptizabat",
+   "turim": "baptizabit"
+  },
+  "capitulo": 1,
+  "pagina": 340
+ },
+ {
+  "chave": "l356:2105:2715",
+  "img": 356,
+  "caixa": [
+   2105,
+   2715,
+   23,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "5",
+   "parma-archive": "5",
+   "turim": "3,"
+  },
+  "capitulo": 1,
+  "pagina": 340
+ },
+ {
+  "chave": "l357:307:1146",
+  "img": 357,
+  "caixa": [
+   307,
+   1146,
+   258,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "sanetifieatio",
+   "parma-archive": "sanclificalio",
+   "turim": "sanctificatio"
+  },
+  "proposta": "sanctificatio",
+  "motivo": "grafia de outra edição",
+  "capitulo": 1,
+  "pagina": 341
+ },
+ {
+  "chave": "l357:138:1372",
+  "img": 357,
+  "caixa": [
+   138,
+   1372,
+   246,
+   54
+  ],
+  "leituras": {
+   "parma-tesseract": "derelietus",
+   "parma-archive": "dere)ic(us)",
+   "turim": "derelictus),"
+  },
+  "proposta": "derelictus",
+  "motivo": "grafia de outra edição",
+  "capitulo": 1,
+  "pagina": 341
+ },
+ {
+  "chave": "l357:547:1600",
+  "img": 357,
+  "caixa": [
+   547,
+   1600,
+   263,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "eonferendae",
+   "parma-archive": "conferendae",
+   "turim": "conferendz"
+  },
+  "capitulo": 1,
+  "pagina": 341
+ },
+ {
+  "chave": "l357:1118:1828",
+  "img": 357,
+  "caixa": [
+   1118,
+   1828,
+   109,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "laetitiae",
+   "parma-archive": "laeii-",
+   "turim": "letitiz"
+  },
+  "capitulo": 1,
+  "pagina": 341
+ },
+ {
+  "chave": "l357:335:1883",
+  "img": 357,
+  "caixa": [
+   335,
+   1883,
+   248,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "consortibus",
+   "parma-archive": "consortibus",
+   "turim": "consortibns"
+  },
+  "proposta": "consortibus",
+  "motivo": "palavra desconhecida",
+  "capitulo": 1,
+  "pagina": 341
+ },
+ {
+  "chave": "l357:845:2396",
+  "img": 357,
+  "caixa": [
+   845,
+   2396,
+   139,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "dileeta",
+   "parma-archive": "dilccia",
+   "turim": "dilecta"
+  },
+  "proposta": "dilecta",
+  "motivo": "grafia de outra edição",
+  "capitulo": 1,
+  "pagina": 341
+ },
+ {
+  "chave": "l357:52:2904",
+  "img": 357,
+  "caixa": [
+   52,
+   2904,
+   74,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "hoe",
+   "parma-archive": "boc",
+   "turim": "hoe"
+  },
+  "proposta": "hoe",
+  "motivo": "forma de erro de OCR",
+  "capitulo": 1,
+  "pagina": 341
+ },
+ {
+  "chave": "l357:1895:749",
+  "img": 357,
+  "caixa": [
+   1895,
+   749,
+   25,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "5",
+   "turim": "4"
+  },
+  "capitulo": 1,
+  "pagina": 341
+ },
+ {
+  "chave": "l357:1582:863",
+  "img": 357,
+  "caixa": [
+   1582,
+   863,
+   319,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": " sanetificationis",
+   "parma-archive": "sanctificaiionis",
+   "vives": "sanctificationisDei",
+   "turim": "sanctificationis"
+  },
+  "proposta": "sanctificationis",
+  "motivo": "grafia de outra edição",
+  "capitulo": 1,
+  "pagina": 341
+ },
+ {
+  "chave": "l357:1442:1940",
+  "img": 357,
+  "caixa": [
+   1442,
+   1940,
+   36,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "5.",
+   "turim": "5."
+  },
+  "capitulo": 1,
+  "pagina": 341
+ },
+ {
+  "chave": "l357:1367:3531",
+  "img": 357,
+  "caixa": [
+   1367,
+   3531,
+   122,
+   53
+  ],
+  "leituras": {
+   "parma-tesseract": "prine.",
+   "parma-archive": "piinc.",
+   "vives": "aprinc.",
+   "turim": "prixe.)."
+  },
+  "capitulo": 1,
+  "pagina": 341
+ },
+ {
+  "chave": "l357:1558:3813",
+  "img": 357,
+  "caixa": [
+   1558,
+   3813,
+   23,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "6.",
+   "vives": "vi",
+   "turim": "5"
+  },
+  "capitulo": 1,
+  "pagina": 341
+ },
+ {
+  "chave": "l358:1153:440",
+  "img": 358,
+  "caixa": [
+   1153,
+   440,
+   37,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "5:",
+   "parma-archive": "5:",
+   "vives": "iii",
+   "turim": "3;"
+  },
+  "capitulo": 1,
+  "pagina": 342
+ },
+ {
+  "chave": "l358:260:1567",
+  "img": 358,
+  "caixa": [
+   260,
+   1567,
+   36,
+   47
+  ],
+  "leituras": {
+   "parma-tesseract": "1;",
+   "parma-archive": "i;",
+   "vives": "i",
+   "turim": "1,"
+  },
+  "capitulo": 1,
+  "pagina": 342
+ },
+ {
+  "chave": "l358:595:3758",
+  "img": 358,
+  "caixa": [
+   595,
+   3758,
+   165,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "spuimae",
+   "parma-archive": "spuinae",
+   "vives": "spumae"
+  },
+  "capitulo": 1,
+  "pagina": 342
+ },
+ {
+  "chave": "l358:828:3802",
+  "img": 358,
+  "caixa": [
+   828,
+   3802,
+   24,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "5",
+   "vives": "V"
+  },
+  "capitulo": 1,
+  "pagina": 342
+ },
+ {
+  "chave": "l358:1724:3180",
+  "img": 358,
+  "caixa": [
+   1724,
+   3180,
+   282,
+   45
+  ],
+  "leituras": {
+   "parma-tesseract": "Poenizemini",
+   "parma-archive": "Poenilemini",
+   "vives": "Pcenitemini,",
+   "turim": "Ponitemini,"
+  },
+  "capitulo": 1,
+  "pagina": 342
+ },
+ {
+  "chave": "l358:2445:3855",
+  "img": 358,
+  "caixa": [
+   2445,
+   3855,
+   108,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "Sicit",
+   "parma-archive": "Sicel",
+   "vives": "Sic",
+   "turim": "Sicut"
+  },
+  "capitulo": 1,
+  "pagina": 342
+ },
+ {
+  "chave": "l359:280:1630",
+  "img": 359,
+  "caixa": [
+   280,
+   1630,
+   315,
+   44
+  ],
+  "leituras": {
+   "parma-tesseract": "'TutoPenviacrUs",
+   "parma-archive": "Theophylactls",
+   "turim": "THropHyLactus."
+  },
+  "capitulo": 1,
+  "pagina": 343
+ },
+ {
+  "chave": "l359:620:3286",
+  "img": 359,
+  "caixa": [
+   620,
+   3286,
+   170,
+   51
+  ],
+  "leituras": {
+   "parma-tesseract": "ze722702"
+  },
+  "proposta": "ze722702",
+  "motivo": "palavra desconhecida",
+  "capitulo": 1,
+  "pagina": 343
+ },
+ {
+  "chave": "l359:2023:784",
+  "img": 359,
+  "caixa": [
+   2023,
+   784,
+   33,
+   47
+  ],
+  "leituras": {
+   "parma-tesseract": "1,",
+   "parma-archive": "I,",
+   "vives": "i,",
+   "turim": "1,"
+  },
+  "capitulo": 1,
+  "pagina": 343
+ },
+ {
+  "chave": "l360:873:1819",
+  "img": 360,
+  "caixa": [
+   873,
+   1819,
+   229,
+   52
+  ],
+  "leituras": {
+   "parma-tesseract": "parücipata",
+   "parma-archive": "participala",
+   "vives": "parlicipata",
+   "turim": "participata"
+  },
+  "capitulo": 1,
+  "pagina": 344
+ },
+ {
+  "chave": "l360:1527:1946",
+  "img": 360,
+  "caixa": [
+   1527,
+   1946,
+   111,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "praedestinatos.",
+   "parma-archive": "praedestinalos.",
+   "vives": "prsedestinatos.",
+   "turim": "predestina="
+  },
+  "capitulo": 1,
+  "pagina": 344
+ },
+ {
+  "chave": "l360:1768:516",
+  "img": 360,
+  "caixa": [
+   1768,
+   516,
+   318,
+   52
+  ],
+  "leituras": {
+   "parma-tesseract": "praedieabatur,",
+   "parma-archive": "praedicaLalur,",
+   "vives": "pra^dicabaturj",
+   "turim": "predicabatur,"
+  },
+  "proposta": "predicabatur,",
+  "motivo": "grafia de outra edição",
+  "capitulo": 1,
+  "pagina": 344
+ },
+ {
+  "chave": "l360:2742:1307",
+  "img": 360,
+  "caixa": [
+   2742,
+   1307,
+   41,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "n",
+   "parma-archive": "in",
+   "turim": "ain"
+  },
+  "capitulo": 1,
+  "pagina": 344
+ },
+ {
+  "chave": "l360:2032:3184",
+  "img": 360,
+  "caixa": [
+   2032,
+   3184,
+   207,
+   46
+  ],
+  "leituras": {
+   "parma-tesseract": "intelleeta,",
+   "parma-archive": "inlellecla,",
+   "vives": "inteilecta,",
+   "turim": "intellecta,"
+  },
+  "proposta": "intellecta,",
+  "motivo": "grafia de outra edição",
+  "capitulo": 1,
+  "pagina": 344
+ },
+ {
+  "chave": "l361:167:1349",
+  "img": 361,
+  "caixa": [
+   167,
+   1349,
+   65,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "11.",
+   "parma-archive": "1",
+   "vives": "11.",
+   "turim": "11,"
+  },
+  "capitulo": 1,
+  "pagina": 345
+ },
+ {
+  "chave": "l361:345:2212",
+  "img": 361,
+  "caixa": [
+   345,
+   2212,
+   90,
+   27
+  ],
+  "leituras": {
+   "parma-tesseract": "nov.",
+   "parma-archive": "nov.",
+   "vives": "7iov.",
+   "turim": "novi"
+  },
+  "proposta": "nov.",
+  "motivo": "forma de erro de OCR",
+  "capitulo": 1,
+  "pagina": 345
+ },
+ {
+  "chave": "l361:958:2204",
+  "img": 361,
+  "caixa": [
+   958,
+   2204,
+   53,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "64",
+   "parma-archive": "G4",
+   "vives": "lxiv.",
+   "turim": "66)."
+  },
+  "capitulo": 1,
+  "pagina": 345
+ },
+ {
+  "chave": "l361:886:2543",
+  "img": 361,
+  "caixa": [
+   886,
+   2543,
+   39,
+   46
+  ],
+  "leituras": {
+   "parma-tesseract": "9,",
+   "parma-archive": "9,",
+   "vives": "ix,",
+   "turim": "8"
+  },
+  "capitulo": 1,
+  "pagina": 345
+ },
+ {
+  "chave": "l361:1991:2257",
+  "img": 361,
+  "caixa": [
+   1991,
+   2257,
+   236,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "eoncludere",
+   "parma-archive": "concludcre",
+   "turim": "concludere"
+  },
+  "proposta": "concludere",
+  "motivo": "grafia de outra edição",
+  "capitulo": 1,
+  "pagina": 345
+ },
+ {
+  "chave": "l361:2292:2655",
+  "img": 361,
+  "caixa": [
+   2292,
+   2655,
+   214,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "volutatem",
+   "parma-archive": "volutatem",
+   "vives": "vohilatem",
+   "turim": "voluntatem"
+  },
+  "proposta": "volutatem",
+  "motivo": "palavra desconhecida",
+  "capitulo": 1,
+  "pagina": 345
+ },
+ {
+  "chave": "l361:2159:2882",
+  "img": 361,
+  "caixa": [
+   2159,
+   2882,
+   267,
+   53
+  ],
+  "leituras": {
+   "parma-tesseract": "pradieatione",
+   "parma-archive": "pradicalione",
+   "vives": "pra^dicatione",
+   "turim": "predicatione"
+  },
+  "capitulo": 1,
+  "pagina": 345
+ },
+ {
+  "chave": "l362:494:479",
+  "img": 362,
+  "caixa": [
+   494,
+   479,
+   59,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "15.",
+   "parma-archive": "15.",
+   "turim": "13,"
+  },
+  "capitulo": 1,
+  "pagina": 346
+ },
+ {
+  "chave": "l362:942:2015",
+  "img": 362,
+  "caixa": [
+   942,
+   2015,
+   34,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "s?",
+   "parma-archive": "si",
+   "vives": "si",
+   "turim": "s?"
+  },
+  "capitulo": 1,
+  "pagina": 346
+ },
+ {
+  "chave": "l362:1001:3154",
+  "img": 362,
+  "caixa": [
+   1001,
+   3154,
+   32,
+   44
+  ],
+  "leituras": {
+   "parma-tesseract": "1,",
+   "parma-archive": "I,",
+   "vives": "i,",
+   "turim": "1,"
+  },
+  "capitulo": 1,
+  "pagina": 346
+ },
+ {
+  "chave": "l362:2258:309",
+  "img": 362,
+  "caixa": [
+   2258,
+   309,
+   184,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "mudatus",
+   "parma-archive": "mudaius",
+   "vives": "mimdatus",
+   "turim": "mundatus"
+  },
+  "capitulo": 1,
+  "pagina": 346
+ },
+ {
+  "chave": "l362:2321:3151",
+  "img": 362,
+  "caixa": [
+   2321,
+   3151,
+   144,
+   52
+  ],
+  "leituras": {
+   "parma-tesseract": "quidve",
+   "parma-archive": "quidve",
+   "turim": "quidye"
+  },
+  "proposta": "quidve",
+  "motivo": "palavra desconhecida",
+  "capitulo": 1,
+  "pagina": 346
+ },
+ {
+  "chave": "l362:1733:3618",
+  "img": 362,
+  "caixa": [
+   1733,
+   3618,
+   208,
+   29
+  ],
+  "leituras": {
+   "parma-tesseract": "eurrerent",
+   "parma-archive": "currerenl",
+   "vives": "currerentad",
+   "turim": "currerent"
+  },
+  "capitulo": 1,
+  "pagina": 346
+ },
+ {
+  "chave": "l363:1078:347",
+  "img": 363,
+  "caixa": [
+   1078,
+   347,
+   120,
+   55
+  ],
+  "leituras": {
+   "parma-tesseract": "eap.9"
+  },
+  "proposta": "eap9",
+  "motivo": "palavra desconhecida",
+  "capitulo": 1,
+  "pagina": 347
+ },
+ {
+  "chave": "l363:529:2501",
+  "img": 363,
+  "caixa": [
+   529,
+   2501,
+   98,
+   22
+  ],
+  "leituras": {
+   "parma-tesseract": "rusus",
+   "parma-archive": "rusus",
+   "turim": "rursus"
+  },
+  "proposta": "rusus",
+  "motivo": "palavra desconhecida",
+  "capitulo": 2,
+  "pagina": 347
+ },
+ {
+  "chave": "l363:89:2633",
+  "img": 363,
+  "caixa": [
+   89,
+   2633,
+   164,
+   31
+  ],
+  "leituras": {
+   "parma-tesseract": "suergens",
+   "parma-archive": "suergens",
+   "turim": "surgens"
+  },
+  "proposta": "suergens",
+  "motivo": "palavra desconhecida",
+  "capitulo": 2,
+  "pagina": 347
+ },
+ {
+  "chave": "l363:2406:1536",
+  "img": 363,
+  "caixa": [
+   2406,
+   1536,
+   168,
+   42
+  ],
+  "leituras": {
+   "parma-tesseract": "discipulsi",
+   "parma-archive": "discipulsi",
+   "turim": "discipulis"
+  },
+  "proposta": "discipulsi",
+  "motivo": "palavra desconhecida",
+  "capitulo": 2,
+  "pagina": 347
+ },
+ {
+  "chave": "l363:1460:1763",
+  "img": 363,
+  "caixa": [
+   1460,
+   1763,
+   31,
+   31
+  ],
+  "leituras": {
+   "parma-tesseract": "5.",
+   "parma-archive": "7>.",
+   "turim": "3."
+  },
+  "capitulo": 2,
+  "pagina": 347
+ },
+ {
+  "chave": "l363:2113:1761",
+  "img": 363,
+  "caixa": [
+   2113,
+   1761,
+   247,
+   43
+  ],
+  "leituras": {
+   "parma-tesseract": "pharisacorum",
+   "parma-archive": "pharisacorum",
+   "turim": "pharisseeorum"
+  },
+  "proposta": "pharisacorum",
+  "motivo": "palavra desconhecida",
+  "capitulo": 2,
+  "pagina": 347
+ },
+ {
+  "chave": "l363:1876:2401",
+  "img": 363,
+  "caixa": [
+   1876,
+   2401,
+   154,
+   32
+  ],
+  "leituras": {
+   "parma-tesseract": "dicebant",
+   "parma-archive": "dicebaiit",
+   "turim": "dices"
+  },
+  "capitulo": 2,
+  "pagina": 347
+ },
+ {
+  "chave": "l363:1752:2548",
+  "img": 363,
+  "caixa": [
+   1752,
+   2548,
+   38,
+   21
+  ],
+  "leituras": {
+   "parma-tesseract": "«0",
+   "parma-archive": "to",
+   "turim": "eo"
+  },
+  "capitulo": 2,
+  "pagina": 347
+ },
+ {
+  "chave": "l363:1697:2766",
+  "img": 363,
+  "caixa": [
+   1697,
+   2766,
+   152,
+   31
+  ],
+  "leituras": {
+   "parma-tesseract": "dominus",
+   "parma-archive": "doininus",
+   "turim": "Dominus"
+  },
+  "capitulo": 2,
+  "pagina": 347
+ },
+ {
+  "chave": "l364:1255:3272",
+  "img": 364,
+  "caixa": [
+   1255,
+   3272,
+   155,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "inlueor",
+   "parma-archive": "inlueor",
+   "vives": "intuor",
+   "turim": "intueor,"
+  },
+  "proposta": "intueor",
+  "motivo": "grafia de outra edição",
+  "capitulo": 2,
+  "pagina": 348
+ },
+ {
+  "chave": "l364:1862:1512",
+  "img": 364,
+  "caixa": [
+   1862,
+   1512,
+   290,
+   48
+  ],
+  "leituras": {
+   "parma-tesseract": "perpetrare,ac",
+   "parma-archive": "pcrpctrare.ac",
+   "vives": "perpetrare,",
+   "turim": "perpetrare,"
+  },
+  "capitulo": 2,
+  "pagina": 348
+ },
+ {
+  "chave": "l364:2800:2861",
+  "img": 364,
+  "caixa": [
+   2800,
+   2861,
+   69,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "dir"
+  },
+  "proposta": "dir",
+  "motivo": "palavra desconhecida",
+  "capitulo": 2,
+  "pagina": 348
+ },
+ {
+  "chave": "l364:2611:2976",
+  "img": 364,
+  "caixa": [
+   2611,
+   2976,
+   227,
+   53
+  ],
+  "leituras": {
+   "parma-tesseract": "afiligantur",
+   "parma-archive": "oilligunlur",
+   "vives": "affliguuntur",
+   "turim": "affliguntur"
+  },
+  "capitulo": 2,
+  "pagina": 348
+ },
+ {
+  "chave": "l364:2003:3725",
+  "img": 364,
+  "caixa": [
+   2003,
+   3725,
+   315,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "TuoprnvrAcrus",
+   "parma-archive": "Theopiiylactls",
+   "turim": "Turornyiacetus"
+  },
+  "capitulo": 2,
+  "pagina": 348
+ },
+ {
+  "chave": "l365:732:791",
+  "img": 365,
+  "caixa": [
+   732,
+   791,
+   163,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "molliue",
+   "parma-archive": "molliiie",
+   "vives": "molUtie",
+   "turim": "mollitie"
+  },
+  "proposta": "mollitie",
+  "motivo": "grafia de outra edição",
+  "capitulo": 2,
+  "pagina": 349
+ },
+ {
+  "chave": "l365:351:3069",
+  "img": 365,
+  "caixa": [
+   351,
+   3069,
+   116,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "aegra",
+   "parma-archive": "aegra",
+   "vives": "a^gra",
+   "turim": "wgra"
+  },
+  "proposta": "aegra",
+  "motivo": "palavra desconhecida",
+  "capitulo": 2,
+  "pagina": 349
+ },
+ {
+  "chave": "l365:2372:705",
+  "img": 365,
+  "caixa": [
+   2372,
+   705,
+   219,
+   84
+  ],
+  "leituras": {
+   "parma-tesseract": "labenzium",
+   "parma-archive": "labentium",
+   "vives": "rerumlabentium",
+   "turim": "lJabentium"
+  },
+  "capitulo": 2,
+  "pagina": 349
+ },
+ {
+  "chave": "l365:1978:1300",
+  "img": 365,
+  "caixa": [
+   1978,
+   1300,
+   253,
+   52
+  ],
+  "leituras": {
+   "parma-tesseract": "praetreriret,",
+   "parma-archive": "praclerirel,",
+   "vives": "prseteriet,",
+   "turim": "preteniret,"
+  },
+  "capitulo": 2,
+  "pagina": 349
+ },
+ {
+  "chave": "l365:2136:1982",
+  "img": 365,
+  "caixa": [
+   2136,
+   1982,
+   58,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "15:",
+   "parma-archive": "13:",
+   "vives": "xiii",
+   "turim": "138:"
+  },
+  "capitulo": 2,
+  "pagina": 349
+ },
+ {
+  "chave": "l365:1732:2322",
+  "img": 365,
+  "caixa": [
+   1732,
+   2322,
+   120,
+   49
+  ],
+  "leituras": {
+   "parma-tesseract": "7éxoc,",
+   "parma-archive": "ri\\o<;,",
+   "vives": ":",
+   "turim": "ré)oc,"
+  },
+  "capitulo": 2,
+  "pagina": 349
+ },
+ {
+  "chave": "l365:2358:3513",
+  "img": 365,
+  "caixa": [
+   2358,
+   3513,
+   61,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "!4:",
+   "vives": "xiv",
+   "turim": "14:"
+  },
+  "capitulo": 2,
+  "pagina": 349
+ },
+ {
+  "chave": "l366:429:589",
+  "img": 366,
+  "caixa": [
+   429,
+   589,
+   256,
+   53
+  ],
+  "leituras": {
+   "parma-tesseract": "publieunum",
+   "parma-archive": "publicunum",
+   "vives": "itaquepublicanum",
+   "turim": "publicanum~"
+  },
+  "capitulo": 2,
+  "pagina": 350
+ },
+ {
+  "chave": "l366:636:930",
+  "img": 366,
+  "caixa": [
+   636,
+   930,
+   261,
+   54
+  ],
+  "leituras": {
+   "parma-tesseract": "sequebantur",
+   "parma-archive": "seqnebantuf",
+   "vives": "sequchantur",
+   "turim": "Sequebantur"
+  },
+  "capitulo": 2,
+  "pagina": 350
+ },
+ {
+  "chave": "l366:973:1786",
+  "img": 366,
+  "caixa": [
+   973,
+   1786,
+   50,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "!2",
+   "parma-archive": "1*2",
+   "vives": "xii"
+  },
+  "capitulo": 2,
+  "pagina": 350
+ },
+ {
+  "chave": "l366:350:2985",
+  "img": 366,
+  "caixa": [
+   350,
+   2985,
+   37,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "3.",
+   "turim": "3."
+  },
+  "capitulo": 2,
+  "pagina": 350
+ },
+ {
+  "chave": "l366:1696:310",
+  "img": 366,
+  "caixa": [
+   1696,
+   310,
+   64,
+   46
+  ],
+  "leituras": {
+   "parma-tesseract": "18,",
+   "parma-archive": "18,",
+   "vives": "xviii,",
+   "turim": "27"
+  },
+  "capitulo": 2,
+  "pagina": 350
+ },
+ {
+  "chave": "l367:170:346",
+  "img": 367,
+  "caixa": [
+   170,
+   346,
+   226,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "affeetanies",
+   "parma-archive": "affecianies",
+   "vives": "affectantes",
+   "turim": "afteetantes"
+  },
+  "capitulo": 2,
+  "pagina": 351
+ },
+ {
+  "chave": "l367:1073:2679",
+  "img": 367,
+  "caixa": [
+   1073,
+   2679,
+   49,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "19",
+   "parma-archive": "12",
+   "vives": "xii",
+   "turim": "12"
+  },
+  "capitulo": 2,
+  "pagina": 351
+ },
+ {
+  "chave": "l367:1879:801",
+  "img": 367,
+  "caixa": [
+   1879,
+   801,
+   45,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "E&",
+   "parma-archive": "Et"
+  },
+  "capitulo": 2,
+  "pagina": 351
+ },
+ {
+  "chave": "l367:1955:801",
+  "img": 367,
+  "caixa": [
+   1955,
+   801,
+   148,
+   51
+  ],
+  "leituras": {
+   "parma-tesseract": "fucium.",
+   "parma-archive": "fucium",
+   "turim": "factum"
+  },
+  "proposta": "fucium",
+  "motivo": "palavra desconhecida",
+  "capitulo": 2,
+  "pagina": 351
+ },
+ {
+  "chave": "l367:2449:815",
+  "img": 367,
+  "caixa": [
+   2449,
+   815,
+   86,
+   25
+  ],
+  "leituras": {
+   "parma-tesseract": "cn",
+   "parma-archive": "cu»i",
+   "turim": "cum"
+  },
+  "capitulo": 2,
+  "pagina": 351
+ },
+ {
+  "chave": "l367:1508:971",
+  "img": 367,
+  "caixa": [
+   1508,
+   971,
+   48,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "159",
+   "parma-archive": "13",
+   "vives": "xui"
+  },
+  "capitulo": 2,
+  "pagina": 351
+ },
+ {
+  "chave": "l367:1497:2673",
+  "img": 367,
+  "caixa": [
+   1497,
+   2673,
+   49,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "159",
+   "parma-archive": "13",
+   "vives": "xiii",
+   "turim": "18"
+  },
+  "capitulo": 2,
+  "pagina": 351
+ },
+ {
+  "chave": "l367:1533:3072",
+  "img": 367,
+  "caixa": [
+   1533,
+   3072,
+   256,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "excellentiae",
+   "parma-archive": "excellentiae",
+   "vives": "exceilentiae",
+   "turim": "excellentis"
+  },
+  "proposta": "excellentiae",
+  "motivo": "palavra desconhecida",
+  "capitulo": 2,
+  "pagina": 351
+ },
+ {
+  "chave": "l368:525:883",
+  "img": 368,
+  "caixa": [
+   525,
+   883,
+   50,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "15",
+   "parma-archive": "13",
+   "vives": "xiii",
+   "turim": "18"
+  },
+  "capitulo": 2,
+  "pagina": 352
+ },
+ {
+  "chave": "l368:902:1000",
+  "img": 368,
+  "caixa": [
+   902,
+   1000,
+   258,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "solieitudinis",
+   "parma-archive": "soliciludinis",
+   "vives": "soUicitudinis",
+   "turim": "sollicitudinis"
+  },
+  "capitulo": 2,
+  "pagina": 352
+ },
+ {
+  "chave": "l368:2332:830",
+  "img": 368,
+  "caixa": [
+   2332,
+   830,
+   64,
+   47
+  ],
+  "leituras": {
+   "parma-tesseract": "15,",
+   "parma-archive": "13,",
+   "vives": "xiii,",
+   "turim": "18,"
+  },
+  "capitulo": 2,
+  "pagina": 352
+ },
+ {
+  "chave": "l368:1489:2757",
+  "img": 368,
+  "caixa": [
+   1489,
+   2757,
+   58,
+   21
+  ],
+  "leituras": {
+   "parma-tesseract": "1mmundi,",
+   "parma-archive": "tmmundi,",
+   "turim": "imnaundi,"
+  },
+  "capitulo": 3,
+  "pagina": 352
+ },
+ {
+  "chave": "l368:1171:3337",
+  "img": 368,
+  "caixa": [
+   1171,
+   3337,
+   36,
+   47
+  ],
+  "leituras": {
+   "parma-tesseract": "5,",
+   "parma-archive": "o,",
+   "vives": "iii,",
+   "turim": "3,"
+  },
+  "capitulo": 3,
+  "pagina": 352
+ },
+ {
+  "chave": "l368:1434:3407",
+  "img": 368,
+  "caixa": [
+   1434,
+   3407,
+   95,
+   27
+  ],
+  "leituras": {
+   "parma-tesseract": "accu",
+   "parma-archive": "accu"
+  },
+  "proposta": "accu",
+  "motivo": "palavra desconhecida",
+  "capitulo": 3,
+  "pagina": 352
+ },
+ {
+  "chave": "l368:359:3456",
+  "img": 368,
+  "caixa": [
+   359,
+   3456,
+   198,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "saverant,",
+   "parma-archive": "saverant,",
+   "vives": "accusaverant,",
+   "turim": "-accusaverant,"
+  },
+  "capitulo": 3,
+  "pagina": 352
+ },
+ {
+  "chave": "l369:823:425",
+  "img": 369,
+  "caixa": [
+   823,
+   425,
+   65,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "25:",
+   "parma-archive": "23:",
+   "vives": "xxiii"
+  },
+  "capitulo": 3,
+  "pagina": 353
+ },
+ {
+  "chave": "l369:856:1103",
+  "img": 369,
+  "caixa": [
+   856,
+   1103,
+   78,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "lHlae",
+   "parma-archive": "Hae",
+   "vives": "Haec",
+   "turim": "He"
+  },
+  "proposta": "Hae",
+  "motivo": "forma de erro de OCR",
+  "capitulo": 3,
+  "pagina": 353
+ },
+ {
+  "chave": "l369:67:2002",
+  "img": 369,
+  "caixa": [
+   67,
+   2002,
+   247,
+   48
+  ],
+  "leituras": {
+   "parma-tesseract": "conclusiste,",
+   "parma-archive": "conclusiste,",
+   "vives": "conclusisse,",
+   "turim": "conclusisse,"
+  },
+  "capitulo": 3,
+  "pagina": 353
+ },
+ {
+  "chave": "l369:379:2060",
+  "img": 369,
+  "caixa": [
+   379,
+   2060,
+   50,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "A£—",
+   "parma-archive": "Al",
+   "vives": "At",
+   "turim": "Aé"
+  },
+  "capitulo": 3,
+  "pagina": 353
+ },
+ {
+  "chave": "l369:398:2853",
+  "img": 369,
+  "caixa": [
+   398,
+   2853,
+   140,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "vetitae",
+   "parma-archive": "vetitae",
+   "vives": "vetitse",
+   "turim": "vyetite"
+  },
+  "proposta": "vetitae",
+  "motivo": "palavra desconhecida",
+  "capitulo": 3,
+  "pagina": 353
+ },
+ {
+  "chave": "l369:1657:435",
+  "img": 369,
+  "caixa": [
+   1657,
+   435,
+   82,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "ezp.",
+   "parma-archive": "Cu[).",
+   "turim": "(cap."
+  },
+  "capitulo": 3,
+  "pagina": 353
+ },
+ {
+  "chave": "l369:1365:985",
+  "img": 369,
+  "caixa": [
+   1365,
+   985,
+   188,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "couvinci.",
+   "parma-archive": "couvinci.",
+   "turim": "convinci."
+  },
+  "proposta": "convinci.",
+  "motivo": "grafia de outra edição",
+  "capitulo": 3,
+  "pagina": 353
+ },
+ {
+  "chave": "l369:2062:985",
+  "img": 369,
+  "caixa": [
+   2062,
+   985,
+   36,
+   47
+  ],
+  "leituras": {
+   "parma-tesseract": "9,",
+   "parma-archive": "3,",
+   "turim": "3,"
+  },
+  "capitulo": 3,
+  "pagina": 353
+ },
+ {
+  "chave": "l369:1970:3760",
+  "img": 369,
+  "caixa": [
+   1970,
+   3760,
+   34,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "vi",
+   "parma-archive": "vi",
+   "vives": "vi",
+   "turim": "vi"
+  },
+  "proposta": "vi",
+  "motivo": "forma de erro de OCR",
+  "capitulo": 3,
+  "pagina": 353
+ },
+ {
+  "chave": "l370:772:342",
+  "img": 370,
+  "caixa": [
+   772,
+   342,
+   139,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "Filiun",
+   "parma-archive": "Filiuin",
+   "vives": "Fihum",
+   "turim": "Filium"
+  },
+  "capitulo": 3,
+  "pagina": 354
+ },
+ {
+  "chave": "l370:1030:1021",
+  "img": 370,
+  "caixa": [
+   1030,
+   1021,
+   235,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "diflerretur.",
+   "parma-archive": "differrelur.",
+   "vives": "ditterretur.",
+   "turim": "differretur."
+  },
+  "proposta": "differretur.",
+  "motivo": "grafia de outra edição",
+  "capitulo": 3,
+  "pagina": 354
+ },
+ {
+  "chave": "l370:580:1307",
+  "img": 370,
+  "caixa": [
+   580,
+   1307,
+   239,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "aníraetibus",
+   "parma-archive": "anlraclibus",
+   "vives": "anfractibus",
+   "turim": "apfractibus"
+  },
+  "proposta": "anfractibus",
+  "motivo": "grafia de outra edição",
+  "capitulo": 3,
+  "pagina": 354
+ },
+ {
+  "chave": "l370:1445:2161",
+  "img": 370,
+  "caixa": [
+   1445,
+   2161,
+   105,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "herodiunis",
+   "parma-archive": "herodiunis",
+   "vives": "herodiayiis.",
+   "turim": "herodianis)."
+  },
+  "proposta": "herodiunis",
+  "motivo": "palavra desconhecida",
+  "capitulo": 3,
+  "pagina": 354
+ },
+ {
+  "chave": "l370:469:2673",
+  "img": 370,
+  "caixa": [
+   469,
+   2673,
+   37,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "3.",
+   "parma-archive": "5.",
+   "vives": "3.",
+   "turim": "8."
+  },
+  "capitulo": 3,
+  "pagina": 354
+ },
+ {
+  "chave": "l370:388:2956",
+  "img": 370,
+  "caixa": [
+   388,
+   2956,
+   24,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "3",
+   "parma-archive": "5",
+   "vives": "III,"
+  },
+  "capitulo": 3,
+  "pagina": 354
+ },
+ {
+  "chave": "l370:544:3242",
+  "img": 370,
+  "caixa": [
+   544,
+   3242,
+   193,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "Eeclesiae",
+   "parma-archive": "Ecclcsiae",
+   "vives": "Kcclesiae",
+   "turim": "Ecclesize"
+  },
+  "capitulo": 3,
+  "pagina": 354
+ },
+ {
+  "chave": "l370:1195:3812",
+  "img": 370,
+  "caixa": [
+   1195,
+   3812,
+   45,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "Z4",
+   "parma-archive": "Et",
+   "turim": "Lt"
+  },
+  "capitulo": 3,
+  "pagina": 354
+ },
+ {
+  "chave": "l370:730:3981",
+  "img": 370,
+  "caixa": [
+   730,
+   3981,
+   197,
+   52
+  ],
+  "leituras": {
+   "parma-tesseract": "piuguedo",
+   "parma-archive": "piuguedo",
+   "vives": "ping-uedo",
+   "turim": "pinguedo"
+  },
+  "proposta": "piuguedo",
+  "motivo": "palavra desconhecida",
+  "capitulo": 3,
+  "pagina": 354
+ },
+ {
+  "chave": "l370:2143:899",
+  "img": 370,
+  "caixa": [
+   2143,
+   899,
+   422,
+   43
+  ],
+  "leituras": {
+   "parma-tesseract": "eastramentabantur,",
+   "parma-archive": "castramentabanlur,",
+   "vives": "castramentabautur,",
+   "turim": "castrametabantur,"
+  },
+  "capitulo": 3,
+  "pagina": 354
+ },
+ {
+  "chave": "l370:1877:1302",
+  "img": 370,
+  "caixa": [
+   1877,
+   1302,
+   222,
+   45
+  ],
+  "leituras": {
+   "parma-tesseract": "daemone;",
+   "parma-archive": "daemonia;",
+   "vives": "dxmonia",
+   "turim": "deemonia;"
+  },
+  "capitulo": 3,
+  "pagina": 354
+ },
+ {
+  "chave": "l370:2004:1472",
+  "img": 370,
+  "caixa": [
+   2004,
+   1472,
+   24,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "9",
+   "parma-archive": "3",
+   "vives": "iii",
+   "turim": "8"
+  },
+  "capitulo": 3,
+  "pagina": 354
+ },
+ {
+  "chave": "l371:632:546",
+  "img": 371,
+  "caixa": [
+   632,
+   546,
+   156,
+   80
+  ],
+  "leituras": {
+   "parma-tesseract": "iius",
+   "parma-archive": "JAv£po«,",
+   "vives": "anir",
+   "turim": "“Avdooe,"
+  },
+  "capitulo": 3,
+  "pagina": 355
+ },
+ {
+  "chave": "l371:420:685",
+  "img": 371,
+  "caixa": [
+   420,
+   685,
+   238,
+   51
+  ],
+  "leituras": {
+   "parma-tesseract": "Fhilippum.",
+   "parma-archive": "Fhilippum.",
+   "vives": "Philippum.",
+   "turim": "Philippwm."
+  },
+  "proposta": "Fhilippum.",
+  "motivo": "palavra desconhecida",
+  "capitulo": 3,
+  "pagina": 355
+ },
+ {
+  "chave": "l371:48:2833",
+  "img": 371,
+  "caixa": [
+   48,
+   2833,
+   236,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "MigkoNYMus",
+   "parma-archive": "Hiehonymus",
+   "vives": "HiekoNYMUS,",
+   "turim": "Hisronymus"
+  },
+  "capitulo": 3,
+  "pagina": 355
+ },
+ {
+  "chave": "l371:1015:3062",
+  "img": 371,
+  "caixa": [
+   1015,
+   3062,
+   201,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": " lscariotes",
+   "parma-archive": "Iscarioles",
+   "vives": "Judasautemlscariotes",
+   "turim": "Scarioth"
+  },
+  "capitulo": 3,
+  "pagina": 355
+ },
+ {
+  "chave": "l371:207:3511",
+  "img": 371,
+  "caixa": [
+   207,
+   3511,
+   101,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "Bzgpa"
+  },
+  "proposta": "Bzgpa",
+  "motivo": "palavra desconhecida",
+  "capitulo": 3,
+  "pagina": 355
+ },
+ {
+  "chave": "l371:1504:344",
+  "img": 371,
+  "caixa": [
+   1504,
+   344,
+   177,
+   51
+  ],
+  "leituras": {
+   "parma-tesseract": "Ingra'ae",
+   "parma-archive": "Ingratae",
+   "vives": "Ingrataj",
+   "turim": "Ingratze"
+  },
+  "capitulo": 3,
+  "pagina": 355
+ },
+ {
+  "chave": "l371:1882:1135",
+  "img": 371,
+  "caixa": [
+   1882,
+   1135,
+   36,
+   44
+  ],
+  "leituras": {
+   "parma-tesseract": "5,",
+   "vives": "III,",
+   "turim": "8,"
+  },
+  "capitulo": 3,
+  "pagina": 355
+ },
+ {
+  "chave": "l371:1984:1363",
+  "img": 371,
+  "caixa": [
+   1984,
+   1363,
+   279,
+   50
+  ],
+  "leituras": {
+   "parma-tesseract": "eompatriotae",
+   "parma-archive": "compati",
+   "vives": "compatriolae",
+   "turim": "compatriote"
+  },
+  "capitulo": 3,
+  "pagina": 355
+ },
+ {
+  "chave": "l371:1624:2441",
+  "img": 371,
+  "caixa": [
+   1624,
+   2441,
+   37,
+   46
+  ],
+  "leituras": {
+   "parma-tesseract": "5,",
+   "parma-archive": "5,",
+   "turim": "8,"
+  },
+  "capitulo": 3,
+  "pagina": 355
+ },
+ {
+  "chave": "l371:1433:3233",
+  "img": 371,
+  "caixa": [
+   1433,
+   3233,
+   36,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "5.",
+   "turim": "5."
+  },
+  "capitulo": 3,
+  "pagina": 355
+ },
+ {
+  "chave": "l372:1130:2424",
+  "img": 372,
+  "caixa": [
+   1130,
+   2424,
+   164,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "ederint:",
+   "parma-archive": "ederint:",
+   "vives": "edcrint",
+   "turim": "egerint:"
+  },
+  "proposta": "ederint:",
+  "motivo": "palavra desconhecida",
+  "capitulo": 3,
+  "pagina": 356
+ },
+ {
+  "chave": "l372:193:2527",
+  "img": 372,
+  "caixa": [
+   193,
+   2527,
+   290,
+   51
+  ],
+  "leituras": {
+   "parma-tesseract": "poenitentüibus",
+   "parma-archive": "poenitcntibus",
+   "vives": "poenitcntil)us",
+   "turim": "pcenitentibus,"
+  },
+  "capitulo": 3,
+  "pagina": 356
+ },
+ {
+  "chave": "l373:1121:386",
+  "img": 373,
+  "caixa": [
+   1121,
+   386,
+   36,
+   30
+  ],
+  "leituras": {
+   "parma-tesseract": "el",
+   "vives": ":"
+  },
+  "capitulo": 3,
+  "pagina": 357
+ },
+ {
+  "chave": "l373:1188:391",
+  "img": 373,
+  "caixa": [
+   1188,
+   391,
+   55,
+   25
+  ],
+  "leituras": {
+   "parma-tesseract": "se.",
+   "vives": "et"
+  },
+  "capitulo": 3,
+  "pagina": 357
+ },
+ {
+  "chave": "l373:814:831",
+  "img": 373,
+  "caixa": [
+   814,
+   831,
+   311,
+   44
+  ],
+  "leituras": {
+   "parma-tesseract": "colloeutionem,",
+   "parma-archive": "colloculionem,",
+   "vives": "coUocutionem,",
+   "turim": "collocutionem,"
+  },
+  "capitulo": 3,
+  "pagina": 357
+ },
+ {
+  "chave": "l373:1064:1678",
+  "img": 373,
+  "caixa": [
+   1064,
+   1678,
+   180,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "HiEnoNvautem"
+  },
+  "proposta": "HiEnoNvautem",
+  "motivo": "palavra desconhecida",
+  "capitulo": 3,
+  "pagina": 357
+ },
+ {
+  "chave": "l373:1710:1053",
+  "img": 373,
+  "caixa": [
+   1710,
+   1053,
+   273,
+   52
+  ],
+  "leituras": {
+   "parma-tesseract": "Praeoeupans",
+   "parma-archive": "Praeocupans",
+   "vives": "Praeoccupans",
+   "turim": "Preoccupans"
+  },
+  "capitulo": 3,
+  "pagina": 357
+ },
+ {
+  "chave": "l373:154:2197",
+  "img": 373,
+  "caixa": [
+   154,
+   2197,
+   30,
+   32
+  ],
+  "leituras": {
+   "parma-tesseract": "A.",
+   "vives": "i",
+   "turim": "1,"
+  },
+  "capitulo": 4,
+  "pagina": 357
+ },
+ {
+  "chave": "l373:2312:2468",
+  "img": 373,
+  "caixa": [
+   2312,
+   2468,
+   109,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "habet,",
+   "parma-archive": "It.tbet,",
+   "turim": "habe,"
+  },
+  "capitulo": 4,
+  "pagina": 357
+ },
+ {
+  "chave": "l373:1451:3239",
+  "img": 373,
+  "caixa": [
+   1451,
+   3239,
+   32,
+   31
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "\"}.",
+   "turim": "5,"
+  },
+  "capitulo": 4,
+  "pagina": 357
+ },
+ {
+  "chave": "l373:2275:3241",
+  "img": 373,
+  "caixa": [
+   2275,
+   3241,
+   133,
+   33
+  ],
+  "leituras": {
+   "parma-tesseract": "factura:",
+   "parma-archive": "factuio:",
+   "turim": "factum:"
+  },
+  "capitulo": 4,
+  "pagina": 357
+ },
+ {
+  "chave": "l373:2035:3423",
+  "img": 373,
+  "caixa": [
+   2035,
+   3423,
+   98,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "poppi",
+   "parma-archive": "poppi",
+   "turim": "puppi"
+  },
+  "proposta": "poppi",
+  "motivo": "palavra desconhecida",
+  "capitulo": 4,
+  "pagina": 357
+ },
+ {
+  "chave": "l373:1648:3650",
+  "img": 373,
+  "caixa": [
+   1648,
+   3650,
+   125,
+   31
+  ],
+  "leituras": {
+   "parma-tesseract": "finem",
+   "parma-archive": "fineni",
+   "turim": "fidem?"
+  },
+  "capitulo": 4,
+  "pagina": 357
+ },
+ {
+  "chave": "l373:1461:3700",
+  "img": 373,
+  "caixa": [
+   1461,
+   3700,
+   207,
+   27
+  ],
+  "leituras": {
+   "parma-tesseract": "aiterutrum:",
+   "parma-archive": "aiterutrum:",
+   "turim": "alterntrum:"
+  },
+  "proposta": "aiterutrum:",
+  "motivo": "palavra desconhecida",
+  "capitulo": 4,
+  "pagina": 357
+ },
+ {
+  "chave": "l373:2533:4000",
+  "img": 373,
+  "caixa": [
+   2533,
+   4000,
+   38,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "iu",
+   "parma-archive": "iu"
+  },
+  "proposta": "iu",
+  "motivo": "forma de erro de OCR",
+  "capitulo": 4,
+  "pagina": 357
+ },
+ {
+  "chave": "l374:1072:474",
+  "img": 374,
+  "caixa": [
+   1072,
+   474,
+   48,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "15",
+   "parma-archive": "13",
+   "vives": "xiii",
+   "turim": "18,"
+  },
+  "capitulo": 4,
+  "pagina": 358
+ },
+ {
+  "chave": "l374:954:1211",
+  "img": 374,
+  "caixa": [
+   954,
+   1211,
+   295,
+   52
+  ],
+  "leituras": {
+   "parma-tesseract": "PraeC8gurabat",
+   "parma-archive": "Prael;gurabat",
+   "vives": "Praefigurahat",
+   "turim": "Prefigurabat"
+  },
+  "capitulo": 4,
+  "pagina": 358
+ },
+ {
+  "chave": "l374:1045:1627",
+  "img": 374,
+  "caixa": [
+   1045,
+   1627,
+   85,
+   35
+  ],
+  "leituras": {
+   "parma-tesseract": "zapa"
+  },
+  "proposta": "zapa",
+  "motivo": "palavra desconhecida",
+  "capitulo": 4,
+  "pagina": 358
+ },
+ {
+  "chave": "l374:1155:1610",
+  "img": 374,
+  "caixa": [
+   1155,
+   1610,
+   90,
+   50
+  ],
+  "leituras": {
+   "parma-tesseract": "c3,"
+  },
+  "proposta": "c3,",
+  "motivo": "palavra desconhecida",
+  "capitulo": 4,
+  "pagina": 358
+ },
+ {
+  "chave": "l374:419:3883",
+  "img": 374,
+  "caixa": [
+   419,
+   3883,
+   315,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "'TungornvrAcrus",
+   "parma-archive": "Theophylactls",
+   "vives": "Theophylagtus,",
+   "turim": "Turopuytacrus"
+  },
+  "capitulo": 4,
+  "pagina": 358
+ },
+ {
+  "chave": "l374:2665:3712",
+  "img": 374,
+  "caixa": [
+   2665,
+   3712,
+   65,
+   28
+  ],
+  "leituras": {
+   "parma-tesseract": "ezponere.",
+   "parma-archive": "ponere.",
+   "vives": "exponere.",
+   "turim": "eaponere."
+  },
+  "capitulo": 4,
+  "pagina": 358
+ },
+ {
+  "chave": "l375:322:1987",
+  "img": 375,
+  "caixa": [
+   322,
+   1987,
+   266,
+   51
+  ],
+  "leituras": {
+   "parma-tesseract": "aequiescunt;",
+   "parma-archive": "aequiescunl;",
+   "vives": "eequiescunt",
+   "turim": "acquiescunt;"
+  },
+  "proposta": "acquiescunt;",
+  "motivo": "grafia de outra edição",
+  "capitulo": 4,
+  "pagina": 359
+ },
+ {
+  "chave": "l375:1367:967",
+  "img": 375,
+  "caixa": [
+   1367,
+   967,
+   226,
+   52
+  ],
+  "leituras": {
+   "parma-tesseract": "plautationi",
+   "parma-archive": "plantaiioni",
+   "turim": "plantationi"
+  },
+  "proposta": "plantationi",
+  "motivo": "grafia de outra edição",
+  "capitulo": 4,
+  "pagina": 359
+ },
+ {
+  "chave": "l375:1799:2044",
+  "img": 375,
+  "caixa": [
+   1799,
+   2044,
+   276,
+   52
+  ],
+  "leituras": {
+   "parma-tesseract": "punetionibus",
+   "parma-archive": "punclionibus",
+   "vives": "punctionibus",
+   "turim": "punetionibus"
+  },
+  "proposta": "punctionibus",
+  "motivo": "grafia de outra edição",
+  "capitulo": 4,
+  "pagina": 359
+ },
+ {
+  "chave": "l375:2471:2105",
+  "img": 375,
+  "caixa": [
+   2471,
+   2105,
+   58,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "inflietio",
+   "parma-archive": "infliciio",
+   "vives": "inflicto",
+   "turim": "inflicto"
+  },
+  "capitulo": 4,
+  "pagina": 359
+ },
+ {
+  "chave": "l376:493:398",
+  "img": 376,
+  "caixa": [
+   493,
+   398,
+   214,
+   45
+  ],
+  "leituras": {
+   "parma-tesseract": "perpetuae",
+   "parma-archive": "perpetuac",
+   "vives": "perpetu*",
+   "turim": "perpetuz"
+  },
+  "capitulo": 4,
+  "pagina": 360
+ },
+ {
+  "chave": "l376:1281:1479",
+  "img": 376,
+  "caixa": [
+   1281,
+   1479,
+   130,
+   27
+  ],
+  "leituras": {
+   "parma-tesseract": "reeordationes,",
+   "parma-archive": "recordaliones,",
+   "vives": "recordafiones,",
+   "turim": "recordationes,"
+  },
+  "capitulo": 4,
+  "pagina": 360
+ },
+ {
+  "chave": "l376:794:3058",
+  "img": 376,
+  "caixa": [
+   794,
+   3058,
+   270,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "illecebrarem",
+   "parma-archive": "illecebrarem",
+   "vives": "illecebiarem",
+   "turim": "illecebrarum"
+  },
+  "proposta": "illecebrarem",
+  "motivo": "palavra desconhecida",
+  "capitulo": 4,
+  "pagina": 360
+ },
+ {
+  "chave": "l376:1862:1694",
+  "img": 376,
+  "caixa": [
+   1862,
+   1694,
+   241,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "studueritis:",
+   "parma-archive": "studucritis:",
+   "vives": ":",
+   "turim": "sfudueritis,"
+  },
+  "capitulo": 4,
+  "pagina": 360
+ },
+ {
+  "chave": "l377:208:1131",
+  "img": 377,
+  "caixa": [
+   208,
+   1131,
+   296,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "benevolentiae",
+   "parma-archive": "benevolentiae",
+   "vives": "benevolentise",
+   "turim": "benevolentig"
+  },
+  "proposta": "benevolentiae",
+  "motivo": "palavra desconhecida",
+  "capitulo": 4,
+  "pagina": 361
+ },
+ {
+  "chave": "l377:86:2631",
+  "img": 377,
+  "caixa": [
+   86,
+   2631,
+   251,
+   85
+  ],
+  "leituras": {
+   "parma-tesseract": "eolligeudas,",
+   "parma-archive": "colligeudas,",
+   "vives": "colhgendas,",
+   "turim": "colligendas,"
+  },
+  "capitulo": 4,
+  "pagina": 361
+ },
+ {
+  "chave": "l377:927:2831",
+  "img": 377,
+  "caixa": [
+   927,
+   2831,
+   173,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "arudinis",
+   "parma-archive": "arudinis",
+   "vives": "arundinis",
+   "turim": "arundinis"
+  },
+  "capitulo": 4,
+  "pagina": 361
+ },
+ {
+  "chave": "l378:292:622",
+  "img": 378,
+  "caixa": [
+   292,
+   622,
+   36,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "I).",
+   "turim": "5,"
+  },
+  "capitulo": 4,
+  "pagina": 362
+ },
+ {
+  "chave": "l378:1513:2673",
+  "img": 378,
+  "caixa": [
+   1513,
+   2673,
+   209,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "sereuitate",
+   "parma-archive": "sereuitate",
+   "vives": "serenitate",
+   "turim": "se‘renitate"
+  },
+  "proposta": "sereuitate",
+  "motivo": "palavra desconhecida",
+  "capitulo": 4,
+  "pagina": 362
+ },
+ {
+  "chave": "l379:178:2369",
+  "img": 379,
+  "caixa": [
+   178,
+   2369,
+   33,
+   28
+  ],
+  "leituras": {
+   "parma-tesseract": "2.",
+   "parma-archive": "1.",
+   "turim": "2."
+  },
+  "capitulo": 5,
+  "pagina": 363
+ },
+ {
+  "chave": "l379:607:2422",
+  "img": 379,
+  "caixa": [
+   607,
+   2422,
+   88,
+   29
+  ],
+  "leituras": {
+   "parma-tesseract": "euo»",
+   "parma-archive": "emii,",
+   "turim": "eum,"
+  },
+  "capitulo": 5,
+  "pagina": 363
+ },
+ {
+  "chave": "l379:1479:1771",
+  "img": 379,
+  "caixa": [
+   1479,
+   1771,
+   32,
+   32
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "5.",
+   "turim": "3,"
+  },
+  "capitulo": 5,
+  "pagina": 363
+ },
+ {
+  "chave": "l380:392:365",
+  "img": 380,
+  "caixa": [
+   392,
+   365,
+   342,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "conertebantur.",
+   "parma-archive": "con^eriebantur.",
+   "vives": "convertebantur.",
+   "turim": "conyertebantur.Grecorius"
+  },
+  "capitulo": 5,
+  "pagina": 364
+ },
+ {
+  "chave": "l380:1341:2473",
+  "img": 380,
+  "caixa": [
+   1341,
+   2473,
+   60,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "Liquefaeti",
+   "vives": "Liqucfacti",
+   "turim": "Liquefacti"
+  },
+  "capitulo": 5,
+  "pagina": 364
+ },
+ {
+  "chave": "l380:810:3153",
+  "img": 380,
+  "caixa": [
+   810,
+   3153,
+   156,
+   53
+  ],
+  "leituras": {
+   "parma-tesseract": "prodes!",
+   "parma-archive": "prodes!",
+   "vives": "prodestad",
+   "turim": "prodest"
+  },
+  "proposta": "prodes!",
+  "motivo": "palavra desconhecida",
+  "capitulo": 5,
+  "pagina": 364
+ },
+ {
+  "chave": "l381:667:2851",
+  "img": 381,
+  "caixa": [
+   667,
+   2851,
+   205,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "idolatriae",
+   "parma-archive": "idolatriae",
+   "vives": "idololatriae",
+   "turim": "idololatriz"
+  },
+  "proposta": "idolatriae",
+  "motivo": "palavra desconhecida",
+  "capitulo": 5,
+  "pagina": 365
+ },
+ {
+  "chave": "l381:723:3472",
+  "img": 381,
+  "caixa": [
+   723,
+   3472,
+   37,
+   45
+  ],
+  "leituras": {
+   "parma-tesseract": "3,",
+   "parma-archive": "o,",
+   "vives": "v"
+  },
+  "capitulo": 5,
+  "pagina": 365
+ },
+ {
+  "chave": "l381:2223:749",
+  "img": 381,
+  "caixa": [
+   2223,
+   749,
+   37,
+   47
+  ],
+  "leituras": {
+   "parma-tesseract": "9,",
+   "parma-archive": "S,",
+   "vives": "v",
+   "turim": "5,"
+  },
+  "capitulo": 5,
+  "pagina": 365
+ },
+ {
+  "chave": "l381:1354:2679",
+  "img": 381,
+  "caixa": [
+   1354,
+   2679,
+   39,
+   45
+  ],
+  "leituras": {
+   "parma-tesseract": "2,",
+   "vives": "II,"
+  },
+  "capitulo": 5,
+  "pagina": 365
+ },
+ {
+  "chave": "l382:1063:2268",
+  "img": 382,
+  "caixa": [
+   1063,
+   2268,
+   38,
+   49
+  ],
+  "leituras": {
+   "parma-tesseract": "9,",
+   "parma-archive": "5,",
+   "vives": "\\,",
+   "turim": "o"
+  },
+  "capitulo": 5,
+  "pagina": 366
+ },
+ {
+  "chave": "l382:1811:1754",
+  "img": 382,
+  "caixa": [
+   1811,
+   1754,
+   203,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "idolatriae",
+   "parma-archive": "idolatriae",
+   "vives": "idololatriae",
+   "turim": "idololatriz"
+  },
+  "proposta": "idolatriae",
+  "motivo": "palavra desconhecida",
+  "capitulo": 5,
+  "pagina": 366
+ },
+ {
+  "chave": "l382:1983:2719",
+  "img": 382,
+  "caixa": [
+   1983,
+   2719,
+   246,
+   53
+  ],
+  "leituras": {
+   "parma-tesseract": "perversibus",
+   "parma-archive": "perversibus",
+   "vives": "perversi",
+   "turim": "perversis"
+  },
+  "proposta": "perversibus",
+  "motivo": "palavra desconhecida",
+  "capitulo": 5,
+  "pagina": 366
+ },
+ {
+  "chave": "l382:1684:3347",
+  "img": 382,
+  "caixa": [
+   1684,
+   3347,
+   37,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "8.",
+   "parma-archive": "3.",
+   "turim": "8."
+  },
+  "capitulo": 5,
+  "pagina": 366
+ },
+ {
+  "chave": "l383:728:1014",
+  "img": 383,
+  "caixa": [
+   728,
+   1014,
+   22,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "b",
+   "turim": "5,"
+  },
+  "capitulo": 5,
+  "pagina": 367
+ },
+ {
+  "chave": "l383:982:1300",
+  "img": 383,
+  "caixa": [
+   982,
+   1300,
+   236,
+   53
+  ],
+  "leituras": {
+   "parma-tesseract": "ululare(3),",
+   "parma-archive": "ululare(3),",
+   "vives": "ululare",
+   "turim": "ululare,"
+  },
+  "capitulo": 5,
+  "pagina": 367
+ },
+ {
+  "chave": "l383:2365:1410",
+  "img": 383,
+  "caixa": [
+   2365,
+   1410,
+   156,
+   53
+  ],
+  "leituras": {
+   "parma-tesseract": "sinagogae",
+   "turim": "synagoges"
+  },
+  "capitulo": 5,
+  "pagina": 367
+ },
+ {
+  "chave": "l383:1991:1466",
+  "img": 383,
+  "caixa": [
+   1991,
+   1466,
+   211,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "restaurar]",
+   "parma-archive": "restauiari",
+   "turim": "restaurari"
+  },
+  "capitulo": 5,
+  "pagina": 367
+ },
+ {
+  "chave": "l383:1880:1522",
+  "img": 383,
+  "caixa": [
+   1880,
+   1522,
+   297,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": " resuseitatione",
+   "parma-archive": "resuscitaiione",
+   "turim": "resuscitatione"
+  },
+  "proposta": "resuscitatione",
+  "motivo": "grafia de outra edição",
+  "capitulo": 5,
+  "pagina": 367
+ },
+ {
+  "chave": "l383:1933:2726",
+  "img": 383,
+  "caixa": [
+   1933,
+   2726,
+   87,
+   26
+  ],
+  "leituras": {
+   "parma-tesseract": "nov.",
+   "parma-archive": "nov.",
+   "turim": "nov."
+  },
+  "proposta": "nov.",
+  "motivo": "forma de erro de OCR",
+  "capitulo": 5,
+  "pagina": 367
+ },
+ {
+  "chave": "l384:590:393",
+  "img": 384,
+  "caixa": [
+   590,
+   393,
+   250,
+   54
+  ],
+  "leituras": {
+   "parma-tesseract": "praeeipitur.",
+   "parma-archive": "praeeipilur.",
+   "vives": "prsecipitur.",
+   "turim": "preecipitur."
+  },
+  "capitulo": 5,
+  "pagina": 368
+ },
+ {
+  "chave": "l384:650:1253",
+  "img": 384,
+  "caixa": [
+   650,
+   1253,
+   79,
+   32
+  ],
+  "leituras": {
+   "parma-tesseract": "haec",
+   "parma-archive": "liaec",
+   "vives": "bsec",
+   "turim": "heec"
+  },
+  "capitulo": 6,
+  "pagina": 368
+ },
+ {
+  "chave": "l384:445:2164",
+  "img": 384,
+  "caixa": [
+   445,
+   2164,
+   30,
+   31
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "5.",
+   "turim": "3."
+  },
+  "capitulo": 6,
+  "pagina": 368
+ },
+ {
+  "chave": "l384:1333:3125",
+  "img": 384,
+  "caixa": [
+   1333,
+   3125,
+   133,
+   42
+  ],
+  "leituras": {
+   "parma-tesseract": "polinus",
+   "parma-archive": "polinus",
+   "turim": "protinus"
+  },
+  "proposta": "polinus",
+  "motivo": "palavra desconhecida",
+  "capitulo": 6,
+  "pagina": 368
+ },
+ {
+  "chave": "l384:936:3168",
+  "img": 384,
+  "caixa": [
+   936,
+   3168,
+   183,
+   42
+  ],
+  "leituras": {
+   "parma-tesseract": "Baplistae.",
+   "parma-archive": "Baplistae.",
+   "turim": "Baptiste,"
+  },
+  "proposta": "Baplistae.",
+  "motivo": "palavra desconhecida",
+  "capitulo": 6,
+  "pagina": 368
+ },
+ {
+  "chave": "l384:1755:1209",
+  "img": 384,
+  "caixa": [
+   1755,
+   1209,
+   29,
+   31
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "b.",
+   "turim": "5,"
+  },
+  "capitulo": 6,
+  "pagina": 368
+ },
+ {
+  "chave": "l384:2657:1710",
+  "img": 384,
+  "caixa": [
+   2657,
+   1710,
+   207,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "praeterivit:",
+   "parma-archive": "praeterivit:",
+   "turim": "prexterivit:"
+  },
+  "proposta": "praeterivit:",
+  "motivo": "palavra desconhecida",
+  "capitulo": 6,
+  "pagina": 368
+ },
+ {
+  "chave": "l384:2043:2440",
+  "img": 384,
+  "caixa": [
+   2043,
+   2440,
+   214,
+   33
+  ],
+  "leituras": {
+   "parma-tesseract": "transfretum",
+   "parma-archive": "transfretum",
+   "turim": "trans"
+  },
+  "proposta": "transfretum",
+  "motivo": "palavra desconhecida",
+  "capitulo": 6,
+  "pagina": 368
+ },
+ {
+  "chave": "l384:1755:2717",
+  "img": 384,
+  "caixa": [
+   1755,
+   2717,
+   46,
+   32
+  ],
+  "leituras": {
+   "parma-tesseract": "i'li",
+   "parma-archive": "i!li",
+   "turim": "illi"
+  },
+  "proposta": "ili",
+  "motivo": "forma de erro de OCR",
+  "capitulo": 6,
+  "pagina": 368
+ },
+ {
+  "chave": "l384:2259:3350",
+  "img": 384,
+  "caixa": [
+   2259,
+   3350,
+   83,
+   30
+  ],
+  "leituras": {
+   "parma-tesseract": "eunf",
+   "parma-archive": "eurrf",
+   "turim": "eum"
+  },
+  "capitulo": 6,
+  "pagina": 368
+ },
+ {
+  "chave": "l385:44:331",
+  "img": 385,
+  "caixa": [
+   44,
+   331,
+   208,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "fabrieatus",
+   "parma-archive": "fabricalus",
+   "vives": "fal)ricatus",
+   "turim": "fabricatus"
+  },
+  "proposta": "fabricatus",
+  "motivo": "grafia de outra edição",
+  "capitulo": 6,
+  "pagina": 369
+ },
+ {
+  "chave": "l385:54:951",
+  "img": 385,
+  "caixa": [
+   54,
+   951,
+   71,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "Lot",
+   "parma-archive": "Lot",
+   "vives": "etLot",
+   "turim": "Lot"
+  },
+  "proposta": "Lot",
+  "motivo": "forma de erro de OCR",
+  "capitulo": 6,
+  "pagina": 369
+ },
+ {
+  "chave": "l385:866:951",
+  "img": 385,
+  "caixa": [
+   866,
+   951,
+   67,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "Lot",
+   "parma-archive": "Lot",
+   "vives": "Lot",
+   "turim": "Lot"
+  },
+  "proposta": "Lot",
+  "motivo": "forma de erro de OCR",
+  "capitulo": 6,
+  "pagina": 369
+ },
+ {
+  "chave": "l385:556:3102",
+  "img": 385,
+  "caixa": [
+   556,
+   3102,
+   65,
+   47
+  ],
+  "leituras": {
+   "parma-tesseract": "25,",
+   "parma-archive": "25,",
+   "turim": "23,"
+  },
+  "capitulo": 6,
+  "pagina": 369
+ },
+ {
+  "chave": "l385:2071:836",
+  "img": 385,
+  "caixa": [
+   2071,
+   836,
+   49,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "Z/",
+   "vives": "Et",
+   "turim": "Bt"
+  },
+  "capitulo": 6,
+  "pagina": 369
+ },
+ {
+  "chave": "l385:1721:1175",
+  "img": 385,
+  "caixa": [
+   1721,
+   1175,
+   36,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "5:",
+   "parma-archive": "5:",
+   "vives": "iii",
+   "turim": "3:"
+  },
+  "capitulo": 6,
+  "pagina": 369
+ },
+ {
+  "chave": "l386:626:1377",
+  "img": 386,
+  "caixa": [
+   626,
+   1377,
+   174,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "solieitus",
+   "parma-archive": "solicitus",
+   "vives": "solHcitus",
+   "turim": "sollicitus"
+  },
+  "capitulo": 6,
+  "pagina": 370
+ },
+ {
+  "chave": "l386:1809:699",
+  "img": 386,
+  "caixa": [
+   1809,
+   699,
+   276,
+   52
+  ],
+  "leituras": {
+   "parma-tesseract": "poenitentiam",
+   "parma-archive": "poenilendam",
+   "vives": "pcenitentiam",
+   "turim": "ponitentiam"
+  },
+  "capitulo": 6,
+  "pagina": 370
+ },
+ {
+  "chave": "l386:1536:1153",
+  "img": 386,
+  "caixa": [
+   1536,
+   1153,
+   309,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "Tukoprnvracrus",
+   "parma-archive": "Tiieopiiylactus",
+   "vives": "Thkoi'hvuactus,",
+   "turim": "T'uzopnyztacrus"
+  },
+  "capitulo": 6,
+  "pagina": 370
+ },
+ {
+  "chave": "l386:1618:1608",
+  "img": 386,
+  "caixa": [
+   1618,
+   1608,
+   35,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "5.",
+   "parma-archive": "5.",
+   "turim": "8."
+  },
+  "capitulo": 6,
+  "pagina": 370
+ },
+ {
+  "chave": "l386:2588:1888",
+  "img": 386,
+  "caixa": [
+   2588,
+   1888,
+   115,
+   54
+  ],
+  "leituras": {
+   "parma-tesseract": "Z7Egyptum.",
+   "parma-archive": "y£gyplum.",
+   "vives": "iEgyptum.",
+   "turim": "Mgyptum."
+  },
+  "capitulo": 6,
+  "pagina": 370
+ },
+ {
+  "chave": "l386:1687:2971",
+  "img": 386,
+  "caixa": [
+   1687,
+   2971,
+   247,
+   53
+  ],
+  "leituras": {
+   "parma-tesseract": "praecabant,",
+   "parma-archive": "praecabant,",
+   "vives": "femina^praedicabant,",
+   "turim": "predicabant,"
+  },
+  "proposta": "praecabant,",
+  "motivo": "palavra desconhecida",
+  "capitulo": 6,
+  "pagina": 370
+ },
+ {
+  "chave": "l387:668:281",
+  "img": 387,
+  "caixa": [
+   668,
+   281,
+   36,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "5:",
+   "parma-archive": "o:",
+   "turim": "3:"
+  },
+  "capitulo": 6,
+  "pagina": 371
+ },
+ {
+  "chave": "l387:567:1243",
+  "img": 387,
+  "caixa": [
+   567,
+   1243,
+   51,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "54",
+   "parma-archive": "oi",
+   "turim": "34)."
+  },
+  "capitulo": 6,
+  "pagina": 371
+ },
+ {
+  "chave": "l387:392:2656",
+  "img": 387,
+  "caixa": [
+   392,
+   2656,
+   171,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "Jferodes",
+   "parma-archive": "llcrodcs",
+   "vives": "Herodesmisit.",
+   "turim": "Herodes"
+  },
+  "capitulo": 6,
+  "pagina": 371
+ },
+ {
+  "chave": "l387:1020:2826",
+  "img": 387,
+  "caixa": [
+   1020,
+   2826,
+   258,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "llerodiadem",
+   "parma-archive": "Ilerodiadem",
+   "vives": "Herodiademuxorem",
+   "turim": "Herodiadem"
+  },
+  "capitulo": 6,
+  "pagina": 371
+ },
+ {
+  "chave": "l387:1998:506",
+  "img": 387,
+  "caixa": [
+   1998,
+   506,
+   154,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "illicitae",
+   "parma-archive": "illieitat:",
+   "vives": "ihicitai",
+   "turim": "illicitee"
+  },
+  "capitulo": 6,
+  "pagina": 371
+ },
+ {
+  "chave": "l387:1985:908",
+  "img": 387,
+  "caixa": [
+   1985,
+   908,
+   33,
+   31
+  ],
+  "leituras": {
+   "parma-tesseract": "e£.",
+   "parma-archive": "cl",
+   "vives": "et",
+   "turim": "e¢"
+  },
+  "capitulo": 6,
+  "pagina": 371
+ },
+ {
+  "chave": "l387:1410:3166",
+  "img": 387,
+  "caixa": [
+   1410,
+   3166,
+   100,
+   37
+  ],
+  "leituras": {
+   "parma-tesseract": "lione",
+   "parma-archive": "lione"
+  },
+  "proposta": "lione",
+  "motivo": "palavra desconhecida",
+  "capitulo": 6,
+  "pagina": 371
+ },
+ {
+  "chave": "l388:428:1158",
+  "img": 388,
+  "caixa": [
+   428,
+   1158,
+   152,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "Herode",
+   "parma-archive": "llerode",
+   "turim": "Herodem"
+  },
+  "capitulo": 6,
+  "pagina": 372
+ },
+ {
+  "chave": "l388:805:1781",
+  "img": 388,
+  "caixa": [
+   805,
+   1781,
+   39,
+   47
+  ],
+  "leituras": {
+   "parma-tesseract": "9,",
+   "parma-archive": "5,",
+   "turim": "5,"
+  },
+  "capitulo": 6,
+  "pagina": 372
+ },
+ {
+  "chave": "l388:898:2749",
+  "img": 388,
+  "caixa": [
+   898,
+   2749,
+   357,
+   55
+  ],
+  "leituras": {
+   "parma-tesseract": "incomprensibilia",
+   "parma-archive": "incomprensibilia",
+   "vives": "adincomprehensibiha",
+   "turim": "incomprehensibilia"
+  },
+  "proposta": "incomprensibilia",
+  "motivo": "palavra desconhecida",
+  "capitulo": 6,
+  "pagina": 372
+ },
+ {
+  "chave": "l388:2276:1540",
+  "img": 388,
+  "caixa": [
+   2276,
+   1540,
+   38,
+   47
+  ],
+  "leituras": {
+   "parma-tesseract": "6,",
+   "parma-archive": "6,",
+   "vives": "iv,",
+   "turim": "6,"
+  },
+  "capitulo": 6,
+  "pagina": 372
+ },
+ {
+  "chave": "l389:1205:290",
+  "img": 389,
+  "caixa": [
+   1205,
+   290,
+   37,
+   47
+  ],
+  "leituras": {
+   "parma-tesseract": "6,",
+   "parma-archive": "6,",
+   "vives": "iv,",
+   "turim": "6,"
+  },
+  "capitulo": 6,
+  "pagina": 373
+ },
+ {
+  "chave": "l389:68:1415",
+  "img": 389,
+  "caixa": [
+   68,
+   1415,
+   68,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "Lot",
+   "parma-archive": "Lot",
+   "vives": "Lot",
+   "turim": "Lot"
+  },
+  "proposta": "Lot",
+  "motivo": "forma de erro de OCR",
+  "capitulo": 6,
+  "pagina": 373
+ },
+ {
+  "chave": "l389:180:2165",
+  "img": 389,
+  "caixa": [
+   180,
+   2165,
+   192,
+   27
+  ],
+  "leituras": {
+   "parma-tesseract": "moerore:",
+   "parma-archive": "moerore:",
+   "vives": "moprore",
+   "turim": "rore:"
+  },
+  "proposta": "moerore:",
+  "motivo": "palavra desconhecida",
+  "capitulo": 6,
+  "pagina": 373
+ },
+ {
+  "chave": "l389:218:2605",
+  "img": 389,
+  "caixa": [
+   218,
+   2605,
+   314,
+   43
+  ],
+  "leituras": {
+   "parma-tesseract": "TuEoenviicrus",
+   "parma-archive": "Theopiiylactus",
+   "turim": "Turopnytactus"
+  },
+  "capitulo": 6,
+  "pagina": 373
+ },
+ {
+  "chave": "l389:1042:3686",
+  "img": 389,
+  "caixa": [
+   1042,
+   3686,
+   74,
+   47
+  ],
+  "leituras": {
+   "parma-tesseract": "6,a",
+   "parma-archive": "6,°a",
+   "vives": "a",
+   "turim": "6,"
+  },
+  "proposta": "6a",
+  "motivo": "palavra desconhecida",
+  "capitulo": 6,
+  "pagina": 373
+ },
+ {
+  "chave": "l389:1729:1700",
+  "img": 389,
+  "caixa": [
+   1729,
+   1700,
+   196,
+   51
+  ],
+  "leituras": {
+   "parma-tesseract": "cujzocia",
+   "parma-archive": "avjxnoatoL",
+   "turim": "cuyrocim"
+  },
+  "capitulo": 6,
+  "pagina": 373
+ },
+ {
+  "chave": "l389:1958:1702",
+  "img": 389,
+  "caixa": [
+   1958,
+   1702,
+   209,
+   48
+  ],
+  "leituras": {
+   "parma-tesseract": "coj.mocia,",
+   "parma-archive": "gvjxkosicil,",
+   "turim": "cuymocia,"
+  },
+  "capitulo": 6,
+  "pagina": 373
+ },
+ {
+  "chave": "l389:2479:1985",
+  "img": 389,
+  "caixa": [
+   2479,
+   1985,
+   67,
+   49
+  ],
+  "leituras": {
+   "parma-tesseract": "50,",
+   "parma-archive": "50,",
+   "turim": "30,"
+  },
+  "capitulo": 6,
+  "pagina": 373
+ },
+ {
+  "chave": "l389:1602:2266",
+  "img": 389,
+  "caixa": [
+   1602,
+   2266,
+   146,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "retullit",
+   "parma-archive": "retullil",
+   "vives": "retiilit",
+   "turim": "retulit"
+  },
+  "capitulo": 6,
+  "pagina": 373
+ },
+ {
+  "chave": "l389:1921:2608",
+  "img": 389,
+  "caixa": [
+   1921,
+   2608,
+   200,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "tractando",
+   "parma-archive": "tractando",
+   "vives": "uttractando",
+   "turim": "traetando"
+  },
+  "proposta": "tractando",
+  "motivo": "palavra desconhecida",
+  "capitulo": 6,
+  "pagina": 373
+ },
+ {
+  "chave": "l389:2332:2893",
+  "img": 389,
+  "caixa": [
+   2332,
+   2893,
+   211,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "humerum",
+   "parma-archive": "humerum",
+   "vives": "humeram",
+   "turim": "hume-"
+  },
+  "proposta": "humerum",
+  "motivo": "palavra desconhecida",
+  "capitulo": 6,
+  "pagina": 373
+ },
+ {
+  "chave": "l390:1346:3438",
+  "img": 390,
+  "caixa": [
+   1346,
+   3438,
+   300,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "solieitabantur",
+   "parma-archive": "solicitabantur",
+   "vives": "sollicitabantur",
+   "turim": "sollicitabantur"
+  },
+  "capitulo": 6,
+  "pagina": 374
+ },
+ {
+  "chave": "l390:2496:1900",
+  "img": 390,
+  "caixa": [
+   2496,
+   1900,
+   234,
+   62
+  ],
+  "leituras": {
+   "parma-tesseract": "docereteos",
+   "parma-archive": "docereteos",
+   "vives": "utdocereteos",
+   "turim": "dcoceret"
+  },
+  "proposta": "docereteos",
+  "motivo": "palavra desconhecida",
+  "capitulo": 6,
+  "pagina": 374
+ },
+ {
+  "chave": "l391:1169:1263",
+  "img": 391,
+  "caixa": [
+   1169,
+   1263,
+   83,
+   54
+  ],
+  "leituras": {
+   "parma-tesseract": "98).",
+   "vives": "xxviii.",
+   "turim": "28)."
+  },
+  "capitulo": 6,
+  "pagina": 375
+ },
+ {
+  "chave": "l391:2367:820",
+  "img": 391,
+  "caixa": [
+   2367,
+   820,
+   190,
+   50
+  ],
+  "leituras": {
+   "parma-tesseract": "esposuerat",
+   "parma-archive": "exposucrat",
+   "vives": "QuiaEvangehstaexposuerat",
+   "turim": "exposuerat"
+  },
+  "capitulo": 6,
+  "pagina": 375
+ },
+ {
+  "chave": "l391:399:3920",
+  "img": 391,
+  "caixa": [
+   399,
+   3920,
+   278,
+   35
+  ],
+  "leituras": {
+   "parma-tesseract": "aerameutorum,",
+   "parma-archive": "l.-ctorum.",
+   "vives": "ajramentorum,",
+   "turim": "exramentorum,"
+  },
+  "capitulo": 7,
+  "pagina": 375
+ },
+ {
+  "chave": "l391:1958:3786",
+  "img": 391,
+  "caixa": [
+   1958,
+   3786,
+   126,
+   29
+  ],
+  "leituras": {
+   "parma-tesseract": "irrituin.",
+   "parma-archive": "irrituin",
+   "turim": "irritum"
+  },
+  "proposta": "irrituin",
+  "motivo": "palavra desconhecida",
+  "capitulo": 7,
+  "pagina": 375
+ },
+ {
+  "chave": "l392:258:866",
+  "img": 392,
+  "caixa": [
+   258,
+   866,
+   242,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "fornieationes,",
+   "parma-archive": "fornicalionrs,",
+   "turim": "forvicationes,"
+  },
+  "capitulo": 7,
+  "pagina": 376
+ },
+ {
+  "chave": "l392:323:1047",
+  "img": 392,
+  "caixa": [
+   323,
+   1047,
+   31,
+   32
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "5.",
+   "turim": "3."
+  },
+  "capitulo": 7,
+  "pagina": 376
+ },
+ {
+  "chave": "l392:2452:914",
+  "img": 392,
+  "caixa": [
+   2452,
+   914,
+   156,
+   44
+  ],
+  "leituras": {
+   "parma-tesseract": "Ephetha,",
+   "parma-archive": "Ephctha,",
+   "turim": "Ephphetha,"
+  },
+  "capitulo": 7,
+  "pagina": 376
+ },
+ {
+  "chave": "l392:2631:1149",
+  "img": 392,
+  "caixa": [
+   2631,
+   1149,
+   108,
+   29
+  ],
+  "leituras": {
+   "parma-tesseract": "multos",
+   "parma-archive": "mulo*",
+   "turim": "mutos"
+  },
+  "capitulo": 7,
+  "pagina": 376
+ },
+ {
+  "chave": "l392:704:2664",
+  "img": 392,
+  "caixa": [
+   704,
+   2664,
+   306,
+   55
+  ],
+  "leituras": {
+   "parma-tesseract": "praecipiebant,",
+   "parma-archive": "praecipiebant,",
+   "vives": "praicipiebant,",
+   "turim": "preecipiebant"
+  },
+  "proposta": "praecipiebant,",
+  "motivo": "palavra desconhecida",
+  "capitulo": 7,
+  "pagina": 376
+ },
+ {
+  "chave": "l392:580:3627",
+  "img": 392,
+  "caixa": [
+   580,
+   3627,
+   47,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "£E",
+   "parma-archive": "Et",
+   "turim": "Mt"
+  },
+  "capitulo": 7,
+  "pagina": 376
+ },
+ {
+  "chave": "l393:919:1027",
+  "img": 393,
+  "caixa": [
+   919,
+   1027,
+   52,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "52",
+   "parma-archive": "52",
+   "turim": "82"
+  },
+  "capitulo": 7,
+  "pagina": 377
+ },
+ {
+  "chave": "l393:395:1196",
+  "img": 393,
+  "caixa": [
+   395,
+   1196,
+   135,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "offeret",
+   "parma-archive": "offerel",
+   "vives": "oflerret",
+   "turim": "offerret"
+  },
+  "capitulo": 7,
+  "pagina": 377
+ },
+ {
+  "chave": "l393:361:1819",
+  "img": 393,
+  "caixa": [
+   361,
+   1819,
+   236,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "liggosvwus",
+   "parma-archive": "Hieronymls",
+   "turim": "Hrmronymus"
+  },
+  "capitulo": 7,
+  "pagina": 377
+ },
+ {
+  "chave": "l393:1075:2230",
+  "img": 393,
+  "caixa": [
+   1075,
+   2230,
+   177,
+   26
+  ],
+  "leituras": {
+   "parma-tesseract": "murmaurantibus,",
+   "parma-archive": "murmuranlibus,",
+   "vives": "hacmurmurantibus,",
+   "turim": "murmurantibus,"
+  },
+  "capitulo": 7,
+  "pagina": 377
+ },
+ {
+  "chave": "l393:1150:2447",
+  "img": 393,
+  "caixa": [
+   1150,
+   2447,
+   102,
+   37
+  ],
+  "leituras": {
+   "parma-tesseract": "coinquinore;",
+   "parma-archive": "coinquinore;",
+   "turim": "coinguinare;"
+  },
+  "proposta": "coinquinore;",
+  "motivo": "palavra desconhecida",
+  "capitulo": 7,
+  "pagina": 377
+ },
+ {
+  "chave": "l393:1653:681",
+  "img": 393,
+  "caixa": [
+   1653,
+   681,
+   189,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "insocatio",
+   "parma-archive": "invpealio",
+   "vives": "invocatio",
+   "turim": "inyocatio"
+  },
+  "proposta": "invocatio",
+  "motivo": "grafia de outra edição",
+  "capitulo": 7,
+  "pagina": 377
+ },
+ {
+  "chave": "l393:2491:1880",
+  "img": 393,
+  "caixa": [
+   2491,
+   1880,
+   67,
+   48
+  ],
+  "leituras": {
+   "parma-tesseract": "85,",
+   "parma-archive": "83,",
+   "turim": "83"
+  },
+  "capitulo": 7,
+  "pagina": 377
+ },
+ {
+  "chave": "l393:1878:1931",
+  "img": 393,
+  "caixa": [
+   1878,
+   1931,
+   51,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "75",
+   "parma-archive": "75",
+   "turim": "73),"
+  },
+  "capitulo": 7,
+  "pagina": 377
+ },
+ {
+  "chave": "l393:2249:2116",
+  "img": 393,
+  "caixa": [
+   2249,
+   2116,
+   308,
+   31
+  ],
+  "leituras": {
+   "parma-tesseract": "commutamur.",
+   "parma-archive": "commulamur.",
+   "vives": "commutamnr.",
+   "turim": "commutamur.Sed"
+  },
+  "capitulo": 7,
+  "pagina": 377
+ },
+ {
+  "chave": "l393:2192:3240",
+  "img": 393,
+  "caixa": [
+   2192,
+   3240,
+   194,
+   42
+  ],
+  "leituras": {
+   "parma-tesseract": "violationi",
+   "parma-archive": "violationi",
+   "vives": "violatione",
+   "turim": "violatione"
+  },
+  "capitulo": 7,
+  "pagina": 377
+ },
+ {
+  "chave": "l394:908:374",
+  "img": 394,
+  "caixa": [
+   908,
+   374,
+   234,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "solutlarum,",
+   "parma-archive": "solutaruin.",
+   "vives": "solntarum,",
+   "turim": "solutarum;"
+  },
+  "capitulo": 7,
+  "pagina": 378
+ },
+ {
+  "chave": "l394:235:1451",
+  "img": 394,
+  "caixa": [
+   235,
+   1451,
+   80,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "Moe",
+   "parma-archive": "IIoc",
+   "vives": "lloc",
+   "turim": "Hoc"
+  },
+  "capitulo": 7,
+  "pagina": 378
+ },
+ {
+  "chave": "l394:318:1679",
+  "img": 394,
+  "caixa": [
+   318,
+   1679,
+   36,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "o.",
+   "turim": "3."
+  },
+  "capitulo": 7,
+  "pagina": 378
+ },
+ {
+  "chave": "l394:433:2832",
+  "img": 394,
+  "caixa": [
+   433,
+   2832,
+   87,
+   26
+  ],
+  "leituras": {
+   "parma-tesseract": "nov.",
+   "parma-archive": "nov.",
+   "vives": "nov.",
+   "turim": "novi"
+  },
+  "proposta": "nov.",
+  "motivo": "forma de erro de OCR",
+  "capitulo": 7,
+  "pagina": 378
+ },
+ {
+  "chave": "l394:962:2878",
+  "img": 394,
+  "caixa": [
+   962,
+   2878,
+   155,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "iafirma",
+   "parma-archive": "iufiruia",
+   "vives": "infirmata",
+   "turim": "infirma"
+  },
+  "capitulo": 7,
+  "pagina": 378
+ },
+ {
+  "chave": "l394:1548:673",
+  "img": 394,
+  "caixa": [
+   1548,
+   673,
+   86,
+   25
+  ],
+  "leituras": {
+   "parma-tesseract": "nov.",
+   "parma-archive": "nov.",
+   "vives": "nov.",
+   "turim": "novi"
+  },
+  "proposta": "nov.",
+  "motivo": "forma de erro de OCR",
+  "capitulo": 7,
+  "pagina": 378
+ },
+ {
+  "chave": "l394:2231:1224",
+  "img": 394,
+  "caixa": [
+   2231,
+   1224,
+   218,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "Phoenieis.",
+   "parma-archive": "Pboenicis.",
+   "vives": "Phcenicis.",
+   "turim": "Phonicis."
+  },
+  "capitulo": 7,
+  "pagina": 378
+ },
+ {
+  "chave": "l394:1696:2309",
+  "img": 394,
+  "caixa": [
+   1696,
+   2309,
+   102,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "Bp",
+   "vives": "I3eda,",
+   "turim": "Bepa"
+  },
+  "capitulo": 7,
+  "pagina": 378
+ },
+ {
+  "chave": "l394:1984:2308",
+  "img": 394,
+  "caixa": [
+   1984,
+   2308,
+   65,
+   46
+  ],
+  "leituras": {
+   "parma-tesseract": "50,",
+   "vives": "xxx,",
+   "turim": "80,"
+  },
+  "capitulo": 7,
+  "pagina": 378
+ },
+ {
+  "chave": "l394:1758:2992",
+  "img": 394,
+  "caixa": [
+   1758,
+   2992,
+   315,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "Tuzoenvtcrós",
+   "parma-archive": "Theopiiylactus",
+   "vives": "Theophvi.ACTUs,",
+   "turim": "Turoruyxactus"
+  },
+  "capitulo": 7,
+  "pagina": 378
+ },
+ {
+  "chave": "l394:2370:3609",
+  "img": 394,
+  "caixa": [
+   2370,
+   3609,
+   229,
+   62
+  ],
+  "leituras": {
+   "parma-tesseract": "al.enigenis",
+   "parma-archive": "enigenis",
+   "vives": "alicnigcnis",
+   "turim": "alienigenis"
+  },
+  "proposta": "alienigenis",
+  "motivo": "grafia de outra edição",
+  "capitulo": 7,
+  "pagina": 378
+ },
+ {
+  "chave": "l394:1867:3671",
+  "img": 394,
+  "caixa": [
+   1867,
+   3671,
+   187,
+   53
+  ],
+  "leituras": {
+   "parma-tesseract": "patefaeta.",
+   "parma-archive": "palefacla",
+   "vives": "palcfacta",
+   "turim": "patefacta"
+  },
+  "proposta": "patefacta.",
+  "motivo": "grafia de outra edição",
+  "capitulo": 7,
+  "pagina": 378
+ },
+ {
+  "chave": "l395:273:842",
+  "img": 395,
+  "caixa": [
+   273,
+   842,
+   47,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "E/",
+   "parma-archive": "Et",
+   "turim": "Lt"
+  },
+  "capitulo": 7,
+  "pagina": 379
+ },
+ {
+  "chave": "l395:92:1351",
+  "img": 395,
+  "caixa": [
+   92,
+   1351,
+   266,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "eateehizandi/",
+   "parma-archive": "ealeehizandi",
+   "vives": "catcchizandi",
+   "turim": "catechizandi"
+  },
+  "proposta": "catechizandi",
+  "motivo": "grafia de outra edição",
+  "capitulo": 7,
+  "pagina": 379
+ },
+ {
+  "chave": "l395:496:1183",
+  "img": 395,
+  "caixa": [
+   496,
+   1183,
+   51,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "590",
+   "parma-archive": "50",
+   "vives": "xxx,",
+   "turim": "30"
+  },
+  "capitulo": 7,
+  "pagina": 379
+ },
+ {
+  "chave": "l395:244:1918",
+  "img": 395,
+  "caixa": [
+   244,
+   1918,
+   313,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "Turzoenvracrcs",
+   "parma-archive": "Theopiiylactls",
+   "turim": "Tanorsytacrus"
+  },
+  "capitulo": 7,
+  "pagina": 379
+ },
+ {
+  "chave": "l395:1107:2375",
+  "img": 395,
+  "caixa": [
+   1107,
+   2375,
+   157,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "bumililatem",
+   "parma-archive": "bumililatem",
+   "turim": "humilitatem"
+  },
+  "proposta": "bumililatem",
+  "motivo": "palavra desconhecida",
+  "capitulo": 7,
+  "pagina": 379
+ },
+ {
+  "chave": "l395:835:2440",
+  "img": 395,
+  "caixa": [
+   835,
+   2440,
+   155,
+   42
+  ],
+  "leituras": {
+   "parma-tesseract": "peecata",
+   "parma-archive": "peccala",
+   "turim": "peccata.nostra,"
+  },
+  "capitulo": 7,
+  "pagina": 379
+ },
+ {
+  "chave": "l395:1011:2440",
+  "img": 395,
+  "caixa": [
+   1011,
+   2440,
+   144,
+   36
+  ],
+  "leituras": {
+   "parma-tesseract": "nos!ra,",
+   "parma-archive": "nosfra,"
+  },
+  "capitulo": 7,
+  "pagina": 379
+ },
+ {
+  "chave": "l395:103:2935",
+  "img": 395,
+  "caixa": [
+   103,
+   2935,
+   99,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "Dgpa"
+  },
+  "proposta": "Dgpa",
+  "motivo": "palavra desconhecida",
+  "capitulo": 7,
+  "pagina": 379
+ },
+ {
+  "chave": "l395:1016:2884",
+  "img": 395,
+  "caixa": [
+   1016,
+   2884,
+   102,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "Deca",
+   "turim": "(ec."
+  },
+  "capitulo": 7,
+  "pagina": 379
+ },
+ {
+  "chave": "l395:506:3517",
+  "img": 395,
+  "caixa": [
+   506,
+   3517,
+   82,
+   24
+  ],
+  "leituras": {
+   "parma-tesseract": "ewn.",
+   "parma-archive": "eum",
+   "turim": "ewm"
+  },
+  "capitulo": 7,
+  "pagina": 379
+ },
+ {
+  "chave": "l395:2479:1480",
+  "img": 395,
+  "caixa": [
+   2479,
+   1480,
+   86,
+   25
+  ],
+  "leituras": {
+   "parma-tesseract": "mntis",
+   "turim": "mutis"
+  },
+  "proposta": "mutis",
+  "motivo": "grafia de outra edição",
+  "capitulo": 7,
+  "pagina": 379
+ },
+ {
+  "chave": "l395:2299:1352",
+  "img": 395,
+  "caixa": [
+   2299,
+   1352,
+   24,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "d.",
+   "parma-archive": "ii"
+  },
+  "capitulo": 7,
+  "pagina": 379
+ },
+ {
+  "chave": "l396:1084:882",
+  "img": 396,
+  "caixa": [
+   1084,
+   882,
+   44,
+   43
+  ],
+  "leituras": {
+   "parma-tesseract": "E/",
+   "parma-archive": "llt",
+   "vives": ":",
+   "turim": "Ht"
+  },
+  "capitulo": 7,
+  "pagina": 380
+ },
+ {
+  "chave": "l396:871:1337",
+  "img": 396,
+  "caixa": [
+   871,
+   1337,
+   188,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "fluetuosa",
+   "parma-archive": "flucluosa",
+   "turim": "fluctuosa"
+  },
+  "capitulo": 7,
+  "pagina": 380
+ },
+ {
+  "chave": "l396:2754:543",
+  "img": 396,
+  "caixa": [
+   2754,
+   543,
+   64,
+   47
+  ],
+  "leituras": {
+   "parma-tesseract": "51,",
+   "parma-archive": "31,",
+   "vives": "xxxi,",
+   "turim": "81,"
+  },
+  "capitulo": 7,
+  "pagina": 380
+ },
+ {
+  "chave": "l396:1719:1115",
+  "img": 396,
+  "caixa": [
+   1719,
+   1115,
+   42,
+   37
+  ],
+  "leituras": {
+   "parma-tesseract": "9:",
+   "parma-archive": "8:",
+   "vives": "viii"
+  },
+  "capitulo": 7,
+  "pagina": 380
+ },
+ {
+  "chave": "l396:481:3793",
+  "img": 396,
+  "caixa": [
+   481,
+   3793,
+   31,
+   31
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "5.",
+   "turim": "3."
+  },
+  "capitulo": 8,
+  "pagina": 380
+ },
+ {
+  "chave": "l396:2115:2796",
+  "img": 396,
+  "caixa": [
+   2115,
+   2796,
+   119,
+   30
+  ],
+  "leituras": {
+   "parma-tesseract": "Peirus",
+   "parma-archive": "Pelrus",
+   "turim": "Petrus"
+  },
+  "capitulo": 8,
+  "pagina": 380
+ },
+ {
+  "chave": "l397:339:733",
+  "img": 397,
+  "caixa": [
+   339,
+   733,
+   214,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "Matthaeus.",
+   "parma-archive": "Matihaeus",
+   "vives": "Mattliaeus",
+   "turim": "Matthzeus"
+  },
+  "proposta": "Mattliaeus.",
+  "motivo": "grafia de outra edição",
+  "capitulo": 8,
+  "pagina": 381
+ },
+ {
+  "chave": "l397:654:2387",
+  "img": 397,
+  "caixa": [
+   654,
+   2387,
+   35,
+   33
+  ],
+  "leituras": {
+   "parma-tesseract": "el",
+   "vives": "ct"
+  },
+  "capitulo": 8,
+  "pagina": 381
+ },
+ {
+  "chave": "l397:249:2603",
+  "img": 397,
+  "caixa": [
+   249,
+   2603,
+   179,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "distineta",
+   "parma-archive": "distineia",
+   "vives": "nostrodistincta",
+   "turim": "distincta"
+  },
+  "proposta": "distincta",
+  "motivo": "grafia de outra edição",
+  "capitulo": 8,
+  "pagina": 381
+ },
+ {
+  "chave": "l397:234:2659",
+  "img": 397,
+  "caixa": [
+   234,
+   2659,
+   246,
+   55
+  ],
+  "leituras": {
+   "parma-tesseract": "Euthychetis",
+   "parma-archive": "Eufhychetis",
+   "vives": "Euthychetis",
+   "turim": "Eutychetis"
+  },
+  "proposta": "Eutychetis",
+  "motivo": "grafia de outra edição",
+  "capitulo": 8,
+  "pagina": 381
+ },
+ {
+  "chave": "l397:84:2771",
+  "img": 397,
+  "caixa": [
+   84,
+   2771,
+   200,
+   42
+  ],
+  "leituras": {
+   "parma-tesseract": "chistianis",
+   "parma-archive": "chistianis",
+   "vives": "christianis",
+   "turim": "achristianis"
+  },
+  "proposta": "chistianis",
+  "motivo": "palavra desconhecida",
+  "capitulo": 8,
+  "pagina": 381
+ },
+ {
+  "chave": "l397:84:3223",
+  "img": 397,
+  "caixa": [
+   84,
+   3223,
+   39,
+   45
+  ],
+  "leituras": {
+   "parma-tesseract": "9,",
+   "parma-archive": "8,",
+   "vives": "viii,",
+   "turim": "8,"
+  },
+  "capitulo": 8,
+  "pagina": 381
+ },
+ {
+  "chave": "l397:2448:622",
+  "img": 397,
+  "caixa": [
+   2448,
+   622,
+   131,
+   53
+  ],
+  "leituras": {
+   "parma-tesseract": "Bapt",
+   "vives": "Baptismum",
+   "turim": "Baptismus"
+  },
+  "capitulo": 8,
+  "pagina": 381
+ },
+ {
+  "chave": "l397:2336:1813",
+  "img": 397,
+  "caixa": [
+   2336,
+   1813,
+   66,
+   47
+  ],
+  "leituras": {
+   "parma-tesseract": "52,",
+   "parma-archive": "32,",
+   "vives": "xxxii,"
+  },
+  "capitulo": 8,
+  "pagina": 381
+ },
+ {
+  "chave": "l397:1873:3061",
+  "img": 397,
+  "caixa": [
+   1873,
+   3061,
+   66,
+   47
+  ],
+  "leituras": {
+   "parma-tesseract": "32,",
+   "parma-archive": "52,",
+   "vives": "XXXII,",
+   "turim": "82,"
+  },
+  "capitulo": 8,
+  "pagina": 381
+ },
+ {
+  "chave": "l397:2111:3629",
+  "img": 397,
+  "caixa": [
+   2111,
+   3629,
+   197,
+   53
+  ],
+  "leituras": {
+   "parma-tesseract": "piseieulis",
+   "vives": "piscicuUs",
+   "turim": "pisciculis"
+  },
+  "proposta": "pisciculis",
+  "motivo": "grafia de outra edição",
+  "capitulo": 8,
+  "pagina": 381
+ },
+ {
+  "chave": "l397:2290:3459",
+  "img": 397,
+  "caixa": [
+   2290,
+   3459,
+   37,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "8.",
+   "parma-archive": "8.",
+   "vives": "vii,",
+   "turim": "8,"
+  },
+  "capitulo": 8,
+  "pagina": 381
+ },
+ {
+  "chave": "l397:2062:3515",
+  "img": 397,
+  "caixa": [
+   2062,
+   3515,
+   228,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "benedietis,",
+   "parma-archive": "benediciis.",
+   "vives": "benedictis,",
+   "turim": "benedicti,"
+  },
+  "capitulo": 8,
+  "pagina": 381
+ },
+ {
+  "chave": "l398:886:1669",
+  "img": 398,
+  "caixa": [
+   886,
+   1669,
+   44,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "E!",
+   "parma-archive": "El",
+   "turim": "Mt"
+  },
+  "capitulo": 8,
+  "pagina": 382
+ },
+ {
+  "chave": "l398:236:3375",
+  "img": 398,
+  "caixa": [
+   236,
+   3375,
+   51,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "99",
+   "parma-archive": "53",
+   "vives": "XXXIII.",
+   "turim": "33),"
+  },
+  "capitulo": 8,
+  "pagina": 382
+ },
+ {
+  "chave": "l398:1245:3378",
+  "img": 398,
+  "caixa": [
+   1245,
+   3378,
+   159,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "refectu:",
+   "parma-archive": "refecfu",
+   "vives": "refecturus",
+   "turim": "refecturus"
+  },
+  "capitulo": 8,
+  "pagina": 382
+ },
+ {
+  "chave": "l398:1688:1671",
+  "img": 398,
+  "caixa": [
+   1688,
+   1671,
+   65,
+   45
+  ],
+  "leituras": {
+   "parma-tesseract": "533,",
+   "parma-archive": "55,",
+   "vives": "xxxni,",
+   "turim": "88,"
+  },
+  "capitulo": 8,
+  "pagina": 382
+ },
+ {
+  "chave": "l398:1544:2362",
+  "img": 398,
+  "caixa": [
+   1544,
+   2362,
+   128,
+   33
+  ],
+  "leituras": {
+   "parma-tesseract": "cave'e.",
+   "vives": "carete",
+   "turim": "cavele"
+  },
+  "capitulo": 8,
+  "pagina": 382
+ },
+ {
+  "chave": "l398:1544:3208",
+  "img": 398,
+  "caixa": [
+   1544,
+   3208,
+   66,
+   45
+  ],
+  "leituras": {
+   "parma-tesseract": "95,",
+   "parma-archive": "55,",
+   "vives": "xxxiii,"
+  },
+  "capitulo": 8,
+  "pagina": 382
+ },
+ {
+  "chave": "l399:151:1145",
+  "img": 399,
+  "caixa": [
+   151,
+   1145,
+   36,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "3.",
+   "parma-archive": "3.",
+   "vives": "3.",
+   "turim": "83."
+  },
+  "capitulo": 8,
+  "pagina": 383
+ },
+ {
+  "chave": "l399:69:2731",
+  "img": 399,
+  "caixa": [
+   69,
+   2731,
+   64,
+   46
+  ],
+  "leituras": {
+   "parma-tesseract": "$5",
+   "parma-archive": "34,",
+   "vives": "xxxiv,",
+   "turim": "84,"
+  },
+  "capitulo": 8,
+  "pagina": 383
+ },
+ {
+  "chave": "l399:538:3018",
+  "img": 399,
+  "caixa": [
+   538,
+   3018,
+   190,
+   53
+  ],
+  "leituras": {
+   "parma-tesseract": "dignosci.",
+   "parma-archive": "dignosci.",
+   "turim": "dinosci,"
+  },
+  "proposta": "dignosci.",
+  "motivo": "palavra desconhecida",
+  "capitulo": 8,
+  "pagina": 383
+ },
+ {
+  "chave": "l399:1363:1829",
+  "img": 399,
+  "caixa": [
+   1363,
+   1829,
+   140,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "invisib",
+   "parma-archive": "invisib",
+   "vives": "invisibiUa",
+   "turim": "invisibilia"
+  },
+  "proposta": "invisib",
+  "motivo": "palavra desconhecida",
+  "capitulo": 8,
+  "pagina": 383
+ },
+ {
+  "chave": "l399:2177:1658",
+  "img": 399,
+  "caixa": [
+   2177,
+   1658,
+   65,
+   45
+  ],
+  "leituras": {
+   "parma-tesseract": "34,",
+   "parma-archive": "54,",
+   "vives": "xxxiv,",
+   "turim": "84,"
+  },
+  "capitulo": 8,
+  "pagina": 383
+ },
+ {
+  "chave": "l399:2441:3082",
+  "img": 399,
+  "caixa": [
+   2441,
+   3082,
+   109,
+   46
+  ],
+  "leituras": {
+   "parma-tesseract": "(cire.",
+   "parma-archive": "(cire.",
+   "vives": "circ.",
+   "turim": "(circa"
+  },
+  "proposta": "(circ.",
+  "motivo": "grafia de outra edição",
+  "capitulo": 8,
+  "pagina": 383
+ },
+ {
+  "chave": "l400:1210:1061",
+  "img": 400,
+  "caixa": [
+   1210,
+   1061,
+   65,
+   46
+  ],
+  "leituras": {
+   "parma-tesseract": "53,",
+   "parma-archive": "55,",
+   "vives": "xxxv,",
+   "turim": "33,"
+  },
+  "capitulo": 8,
+  "pagina": 384
+ },
+ {
+  "chave": "l400:1003:1631",
+  "img": 400,
+  "caixa": [
+   1003,
+   1631,
+   266,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "seisceitaturus",
+   "parma-archive": "scisciiaturus",
+   "vives": "sciscitaturus",
+   "turim": "sciscitatus"
+  },
+  "capitulo": 8,
+  "pagina": 384
+ },
+ {
+  "chave": "l400:2673:944",
+  "img": 400,
+  "caixa": [
+   2673,
+   944,
+   172,
+   42
+  ],
+  "leituras": {
+   "parma-tesseract": " Chistum",
+   "parma-archive": "Chistum",
+   "vives": "Chhstum",
+   "turim": "Christum"
+  },
+  "proposta": "Chistum",
+  "motivo": "palavra desconhecida",
+  "capitulo": 8,
+  "pagina": 384
+ },
+ {
+  "chave": "l400:2587:2310",
+  "img": 400,
+  "caixa": [
+   2587,
+   2310,
+   218,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "salvaretur",
+   "parma-archive": "salvaretur",
+   "vives": "nonsalvaretur",
+   "turim": "non*salvaretur"
+  },
+  "capitulo": 8,
+  "pagina": 384
+ },
+ {
+  "chave": "l400:2140:3111",
+  "img": 400,
+  "caixa": [
+   2140,
+   3111,
+   52,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "56",
+   "parma-archive": "56",
+   "turim": "86"
+  },
+  "capitulo": 8,
+  "pagina": 384
+ },
+ {
+  "chave": "l400:2199:3451",
+  "img": 400,
+  "caixa": [
+   2199,
+   3451,
+   52,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "36",
+   "parma-archive": "56",
+   "turim": "56"
+  },
+  "capitulo": 8,
+  "pagina": 384
+ },
+ {
+  "chave": "l401:73:1043",
+  "img": 401,
+  "caixa": [
+   73,
+   1043,
+   199,
+   28
+  ],
+  "leituras": {
+   "parma-tesseract": "euremus.",
+   "parma-archive": "euremus.",
+   "vives": "curemus.",
+   "turim": "euremtin,"
+  },
+  "proposta": "curemus.",
+  "motivo": "grafia de outra edição",
+  "capitulo": 8,
+  "pagina": 385
+ },
+ {
+  "chave": "l401:798:1035",
+  "img": 401,
+  "caixa": [
+   798,
+   1035,
+   50,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "56",
+   "parma-archive": "'»6",
+   "vives": "XXXVI",
+   "turim": "66"
+  },
+  "capitulo": 8,
+  "pagina": 385
+ },
+ {
+  "chave": "l401:1036:1486",
+  "img": 401,
+  "caixa": [
+   1036,
+   1486,
+   46,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "77",
+   "parma-archive": "Kt",
+   "vives": "Et"
+  },
+  "capitulo": 8,
+  "pagina": 385
+ },
+ {
+  "chave": "l401:445:1708",
+  "img": 401,
+  "caixa": [
+   445,
+   1708,
+   164,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "malefici",
+   "parma-archive": "malefici",
+   "vives": "maleficia",
+   "turim": "malofled"
+  },
+  "proposta": "malefici",
+  "motivo": "palavra desconhecida",
+  "capitulo": 8,
+  "pagina": 385
+ },
+ {
+  "chave": "l401:642:1709",
+  "img": 401,
+  "caixa": [
+   642,
+   1709,
+   233,
+   53
+  ],
+  "leituras": {
+   "parma-tesseract": "figebantur.",
+   "parma-archive": "figebanlur.",
+   "vives": "ligebantur",
+   "turim": "fgobantur,"
+  },
+  "capitulo": 8,
+  "pagina": 385
+ },
+ {
+  "chave": "l401:71:1821",
+  "img": 401,
+  "caixa": [
+   71,
+   1821,
+   244,
+   53
+  ],
+  "leituras": {
+   "parma-tesseract": "gubernatur",
+   "parma-archive": "gubernaiur",
+   "vives": "gubernator",
+   "turim": "gubernmbor"
+  },
+  "capitulo": 8,
+  "pagina": 385
+ },
+ {
+  "chave": "l401:222:2047",
+  "img": 401,
+  "caixa": [
+   222,
+   2047,
+   65,
+   52
+  ],
+  "leituras": {
+   "parma-tesseract": "956.",
+   "parma-archive": "56",
+   "vives": "xxxvi"
+  },
+  "capitulo": 8,
+  "pagina": 385
+ },
+ {
+  "chave": "l401:276:3176",
+  "img": 401,
+  "caixa": [
+   276,
+   3176,
+   45,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "«d",
+   "parma-archive": ";sd",
+   "vives": "ad",
+   "turim": "al"
+  },
+  "capitulo": 8,
+  "pagina": 385
+ },
+ {
+  "chave": "l401:1380:3239",
+  "img": 401,
+  "caixa": [
+   1380,
+   3239,
+   266,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "erubessimus",
+   "parma-archive": "erubessimus",
+   "vives": "erubescimus",
+   "turim": "erubescimus"
+  },
+  "capitulo": 8,
+  "pagina": 385
+ },
+ {
+  "chave": "l402:498:2605",
+  "img": 402,
+  "caixa": [
+   498,
+   2605,
+   31,
+   31
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "5.",
+   "turim": "3."
+  },
+  "capitulo": 9,
+  "pagina": 386
+ },
+ {
+  "chave": "l402:1157:3519",
+  "img": 402,
+  "caixa": [
+   1157,
+   3519,
+   145,
+   42
+  ],
+  "leituras": {
+   "parma-tesseract": "spiritus,",
+   "parma-archive": "spiiitus,",
+   "turim": "Spiritus,"
+  },
+  "capitulo": 9,
+  "pagina": 386
+ },
+ {
+  "chave": "l402:2735:2329",
+  "img": 402,
+  "caixa": [
+   2735,
+   2329,
+   31,
+   21
+  ],
+  "leituras": {
+   "parma-tesseract": "im",
+   "parma-archive": "111",
+   "turim": "in"
+  },
+  "capitulo": 9,
+  "pagina": 386
+ },
+ {
+  "chave": "l402:2564:2513",
+  "img": 402,
+  "caixa": [
+   2564,
+   2513,
+   58,
+   42
+  ],
+  "leituras": {
+   "parma-tesseract": "qu!",
+   "parma-archive": "qui",
+   "turim": "gui"
+  },
+  "capitulo": 9,
+  "pagina": 386
+ },
+ {
+  "chave": "l402:2738:2637",
+  "img": 402,
+  "caixa": [
+   2738,
+   2637,
+   174,
+   65
+  ],
+  "leituras": {
+   "parma-tesseract": "acosden",
+   "parma-archive": "ailversum",
+   "turim": "adyersum"
+  },
+  "capitulo": 9,
+  "pagina": 386
+ },
+ {
+  "chave": "l402:2729:2869",
+  "img": 402,
+  "caixa": [
+   2729,
+   2869,
+   77,
+   27
+  ],
+  "leituras": {
+   "parma-tesseract": "etin",
+   "turim": "et"
+  },
+  "capitulo": 9,
+  "pagina": 386
+ },
+ {
+  "chave": "l402:2572:3323",
+  "img": 402,
+  "caixa": [
+   2572,
+   3323,
+   124,
+   49
+  ],
+  "leituras": {
+   "parma-tesseract": "luseum",
+   "parma-archive": "luscuin",
+   "turim": "juscum"
+  },
+  "capitulo": 9,
+  "pagina": 386
+ },
+ {
+  "chave": "l402:2883:3328",
+  "img": 402,
+  "caixa": [
+   2883,
+   3328,
+   32,
+   20
+  ],
+  "leituras": {
+   "parma-tesseract": "10",
+   "parma-archive": "m",
+   "turim": "in"
+  },
+  "capitulo": 9,
+  "pagina": 386
+ },
+ {
+  "chave": "l402:1048:3792",
+  "img": 402,
+  "caixa": [
+   1048,
+   3792,
+   37,
+   45
+  ],
+  "leituras": {
+   "parma-tesseract": "9,",
+   "parma-archive": "0,",
+   "turim": "9,"
+  },
+  "capitulo": 9,
+  "pagina": 386
+ },
+ {
+  "chave": "l402:2852:3770",
+  "img": 402,
+  "caixa": [
+   2852,
+   3770,
+   63,
+   65
+  ],
+  "leituras": {
+   "parma-tesseract": "1",
+   "parma-archive": "b/",
+   "vives": "LVII",
+   "turim": "57"
+  },
+  "capitulo": 9,
+  "pagina": 386
+ },
+ {
+  "chave": "l403:906:341",
+  "img": 403,
+  "caixa": [
+   906,
+   341,
+   146,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "solicita",
+   "parma-archive": "solieita",
+   "vives": "soUicita",
+   "turim": "sollicita"
+  },
+  "capitulo": 9,
+  "pagina": 387
+ },
+ {
+  "chave": "l403:404:3507",
+  "img": 403,
+  "caixa": [
+   404,
+   3507,
+   50,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "57",
+   "parma-archive": "57",
+   "turim": "37"
+  },
+  "capitulo": 9,
+  "pagina": 387
+ },
+ {
+  "chave": "l403:2042:1245",
+  "img": 403,
+  "caixa": [
+   2042,
+   1245,
+   170,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "relieturi.",
+   "parma-archive": "relicluri",
+   "vives": "reUcturi",
+   "turim": "relicturi"
+  },
+  "capitulo": 9,
+  "pagina": 387
+ },
+ {
+  "chave": "l403:1911:1980",
+  "img": 403,
+  "caixa": [
+   1911,
+   1980,
+   171,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "furentes",
+   "parma-archive": "furentes",
+   "vives": "furenles",
+   "turim": "fwrentes"
+  },
+  "proposta": "furentes",
+  "motivo": "palavra desconhecida",
+  "capitulo": 9,
+  "pagina": 387
+ },
+ {
+  "chave": "l403:2213:2156",
+  "img": 403,
+  "caixa": [
+   2213,
+   2156,
+   35,
+   45
+  ],
+  "leituras": {
+   "parma-tesseract": "5,",
+   "parma-archive": "5,",
+   "vives": "iii,",
+   "turim": "8,"
+  },
+  "capitulo": 9,
+  "pagina": 387
+ },
+ {
+  "chave": "l403:2102:3186",
+  "img": 403,
+  "caixa": [
+   2102,
+   3186,
+   70,
+   26
+  ],
+  "leituras": {
+   "parma-tesseract": "voz",
+   "parma-archive": "rox",
+   "turim": "vow"
+  },
+  "capitulo": 9,
+  "pagina": 387
+ },
+ {
+  "chave": "l403:1838:3455",
+  "img": 403,
+  "caixa": [
+   1838,
+   3455,
+   70,
+   37
+  ],
+  "leituras": {
+   "parma-tesseract": "//ie",
+   "parma-archive": "Uic",
+   "vives": "Eic",
+   "turim": "Hie"
+  },
+  "proposta": "Hie",
+  "motivo": "grafia de outra edição",
+  "capitulo": 9,
+  "pagina": 387
+ },
+ {
+  "chave": "l404:261:419",
+  "img": 404,
+  "caixa": [
+   261,
+   419,
+   365,
+   49
+  ],
+  "leituras": {
+   "parma-tesseract": "circunspicientes,",
+   "parma-archive": "circutnspicientes,",
+   "vives": "circumspicicntes,",
+   "turim": "cireumspicientes,"
+  },
+  "capitulo": 9,
+  "pagina": 388
+ },
+ {
+  "chave": "l404:749:2004",
+  "img": 404,
+  "caixa": [
+   749,
+   2004,
+   38,
+   47
+  ],
+  "leituras": {
+   "parma-tesseract": "9,",
+   "parma-archive": "5,",
+   "vives": "iii.",
+   "turim": "8,"
+  },
+  "capitulo": 9,
+  "pagina": 388
+ },
+ {
+  "chave": "l404:545:2460",
+  "img": 404,
+  "caixa": [
+   545,
+   2460,
+   65,
+   47
+  ],
+  "leituras": {
+   "parma-tesseract": "97,",
+   "parma-archive": "57,",
+   "vives": "XXXVII,",
+   "turim": "37,"
+  },
+  "capitulo": 9,
+  "pagina": 388
+ },
+ {
+  "chave": "l404:1125:3313",
+  "img": 404,
+  "caixa": [
+   1125,
+   3313,
+   173,
+   42
+  ],
+  "leituras": {
+   "parma-tesseract": "Jordano",
+   "parma-archive": "Jordano",
+   "vives": "Jordauo",
+   "turim": "Jordane"
+  },
+  "proposta": "Jordano",
+  "motivo": "palavra desconhecida",
+  "capitulo": 9,
+  "pagina": 388
+ },
+ {
+  "chave": "l404:1012:3257",
+  "img": 404,
+  "caixa": [
+   1012,
+   3257,
+   65,
+   45
+  ],
+  "leituras": {
+   "parma-tesseract": "97,",
+   "parma-archive": "57,",
+   "turim": "37,"
+  },
+  "capitulo": 9,
+  "pagina": 388
+ },
+ {
+  "chave": "l404:2459:420",
+  "img": 404,
+  "caixa": [
+   2459,
+   420,
+   38,
+   47
+  ],
+  "leituras": {
+   "parma-tesseract": "5,",
+   "parma-archive": "5,",
+   "vives": "iii,",
+   "turim": "3,"
+  },
+  "capitulo": 9,
+  "pagina": 388
+ },
+ {
+  "chave": "l404:1977:983",
+  "img": 404,
+  "caixa": [
+   1977,
+   983,
+   313,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "TnuEoprnvtacrus",
+   "parma-archive": "Tiieophylactus",
+   "vives": "Tueoimiylactus,",
+   "turim": "Toropaynacrus"
+  },
+  "capitulo": 9,
+  "pagina": 388
+ },
+ {
+  "chave": "l404:1928:1662",
+  "img": 404,
+  "caixa": [
+   1928,
+   1662,
+   154,
+   42
+  ],
+  "leituras": {
+   "parma-tesseract": "absoria",
+   "parma-archive": "absoria",
+   "turim": "absorpta"
+  },
+  "proposta": "absoria",
+  "motivo": "palavra desconhecida",
+  "capitulo": 9,
+  "pagina": 388
+ },
+ {
+  "chave": "l404:1821:1550",
+  "img": 404,
+  "caixa": [
+   1821,
+   1550,
+   237,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "lligkosvwus",
+   "parma-archive": "Hieuonymus",
+   "vives": "IIiero.nymus",
+   "turim": "HirroNYMUS"
+  },
+  "capitulo": 9,
+  "pagina": 388
+ },
+ {
+  "chave": "l404:2387:2174",
+  "img": 404,
+  "caixa": [
+   2387,
+   2174,
+   65,
+   48
+  ],
+  "leituras": {
+   "parma-tesseract": "96,",
+   "parma-archive": "5G,",
+   "vives": "xxxvi,",
+   "turim": "87,"
+  },
+  "capitulo": 9,
+  "pagina": 388
+ },
+ {
+  "chave": "l404:2194:2460",
+  "img": 404,
+  "caixa": [
+   2194,
+   2460,
+   197,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "reeesisse.",
+   "parma-archive": "recesisse.",
+   "turim": "recessisse."
+  },
+  "capitulo": 9,
+  "pagina": 388
+ },
+ {
+  "chave": "l404:2136:2915",
+  "img": 404,
+  "caixa": [
+   2136,
+   2915,
+   124,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "alferit",
+   "parma-archive": "allerii",
+   "vives": "EliamafTerit",
+   "turim": "asserit"
+  },
+  "capitulo": 9,
+  "pagina": 388
+ },
+ {
+  "chave": "l404:1714:2972",
+  "img": 404,
+  "caixa": [
+   1714,
+   2972,
+   67,
+   47
+  ],
+  "leituras": {
+   "parma-tesseract": "97,",
+   "parma-archive": "57.",
+   "turim": "37,"
+  },
+  "capitulo": 9,
+  "pagina": 388
+ },
+ {
+  "chave": "l405:408:848",
+  "img": 405,
+  "caixa": [
+   408,
+   848,
+   66,
+   47
+  ],
+  "leituras": {
+   "parma-tesseract": "57,",
+   "parma-archive": "57,",
+   "turim": "37,"
+  },
+  "capitulo": 9,
+  "pagina": 389
+ },
+ {
+  "chave": "l405:194:2262",
+  "img": 405,
+  "caixa": [
+   194,
+   2262,
+   37,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "5.",
+   "turim": "3."
+  },
+  "capitulo": 9,
+  "pagina": 389
+ },
+ {
+  "chave": "l405:113:3164",
+  "img": 405,
+  "caixa": [
+   113,
+   3164,
+   66,
+   47
+  ],
+  "leituras": {
+   "parma-tesseract": "98,",
+   "parma-archive": "38,",
+   "vives": "xxxvin,",
+   "turim": "88,"
+  },
+  "capitulo": 9,
+  "pagina": 389
+ },
+ {
+  "chave": "l405:1936:565",
+  "img": 405,
+  "caixa": [
+   1936,
+   565,
+   64,
+   46
+  ],
+  "leituras": {
+   "parma-tesseract": "58,",
+   "parma-archive": "38,",
+   "vives": "xxxvui,",
+   "turim": "88,"
+  },
+  "capitulo": 9,
+  "pagina": 389
+ },
+ {
+  "chave": "l405:2387:1072",
+  "img": 405,
+  "caixa": [
+   2387,
+   1072,
+   33,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "O",
+   "parma-archive": "0",
+   "vives": "0",
+   "turim": "O"
+  },
+  "capitulo": 9,
+  "pagina": 389
+ },
+ {
+  "chave": "l405:1911:1811",
+  "img": 405,
+  "caixa": [
+   1911,
+   1811,
+   33,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "O",
+   "parma-archive": "0",
+   "vives": "0",
+   "turim": "O"
+  },
+  "capitulo": 9,
+  "pagina": 389
+ },
+ {
+  "chave": "l405:2271:2774",
+  "img": 405,
+  "caixa": [
+   2271,
+   2774,
+   65,
+   49
+  ],
+  "leituras": {
+   "parma-tesseract": "98,",
+   "parma-archive": "38,",
+   "vives": "xxxvni,",
+   "turim": "88,"
+  },
+  "capitulo": 9,
+  "pagina": 389
+ },
+ {
+  "chave": "l406:413:362",
+  "img": 406,
+  "caixa": [
+   413,
+   362,
+   64,
+   46
+  ],
+  "leituras": {
+   "parma-tesseract": "99,",
+   "parma-archive": "59,",
+   "vives": "xxxix,",
+   "turim": "89,"
+  },
+  "capitulo": 9,
+  "pagina": 390
+ },
+ {
+  "chave": "l406:412:590",
+  "img": 406,
+  "caixa": [
+   412,
+   590,
+   36,
+   35
+  ],
+  "leituras": {
+   "parma-tesseract": "9:",
+   "parma-archive": "8:"
+  },
+  "capitulo": 9,
+  "pagina": 390
+ },
+ {
+  "chave": "l406:414:1493",
+  "img": 406,
+  "caixa": [
+   414,
+   1493,
+   52,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "98",
+   "parma-archive": "58",
+   "vives": "xxxviii.",
+   "turim": "88)."
+  },
+  "capitulo": 9,
+  "pagina": 390
+ },
+ {
+  "chave": "l406:603:1720",
+  "img": 406,
+  "caixa": [
+   603,
+   1720,
+   295,
+   53
+  ],
+  "leituras": {
+   "parma-tesseract": "ipspirationem",
+   "parma-archive": "inspiraiionem",
+   "vives": "inspirationem",
+   "turim": "inspirationom"
+  },
+  "proposta": "inspirationem",
+  "motivo": "grafia de outra edição",
+  "capitulo": 9,
+  "pagina": 390
+ },
+ {
+  "chave": "l406:1417:2121",
+  "img": 406,
+  "caixa": [
+   1417,
+   2121,
+   44,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "À//",
+   "parma-archive": "£t",
+   "vives": ":"
+  },
+  "proposta": "À",
+  "motivo": "palavra desconhecida",
+  "capitulo": 9,
+  "pagina": 390
+ },
+ {
+  "chave": "l406:605:2233",
+  "img": 406,
+  "caixa": [
+   605,
+   2233,
+   216,
+   47
+  ],
+  "leituras": {
+   "parma-tesseract": "inunundo,",
+   "parma-archive": "immundo,",
+   "turim": "mundo,"
+  },
+  "capitulo": 9,
+  "pagina": 390
+ },
+ {
+  "chave": "l406:706:3143",
+  "img": 406,
+  "caixa": [
+   706,
+   3143,
+   65,
+   46
+  ],
+  "leituras": {
+   "parma-tesseract": "98,",
+   "parma-archive": "58,",
+   "vives": "xxxviii,",
+   "turim": "88,"
+  },
+  "capitulo": 9,
+  "pagina": 390
+ },
+ {
+  "chave": "l406:2837:2180",
+  "img": 406,
+  "caixa": [
+   2837,
+   2180,
+   66,
+   48
+  ],
+  "leituras": {
+   "parma-tesseract": "927,",
+   "parma-archive": "27,",
+   "turim": "27,"
+  },
+  "capitulo": 9,
+  "pagina": 390
+ },
+ {
+  "chave": "l407:594:631",
+  "img": 407,
+  "caixa": [
+   594,
+   631,
+   36,
+   44
+  ],
+  "leituras": {
+   "parma-tesseract": "5,",
+   "parma-archive": "5,",
+   "vives": "iii,",
+   "turim": "8,"
+  },
+  "capitulo": 9,
+  "pagina": 391
+ },
+ {
+  "chave": "l407:134:2319",
+  "img": 407,
+  "caixa": [
+   134,
+   2319,
+   38,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "2.",
+   "parma-archive": "\"2.",
+   "turim": "4,"
+  },
+  "capitulo": 9,
+  "pagina": 391
+ },
+ {
+  "chave": "l407:654:2734",
+  "img": 407,
+  "caixa": [
+   654,
+   2734,
+   97,
+   26
+  ],
+  "leituras": {
+   "parma-tesseract": "eum.",
+   "parma-archive": "eum.",
+   "vives": "enm.",
+   "turim": "ewm."
+  },
+  "proposta": "enm.",
+  "motivo": "grafia de outra edição",
+  "capitulo": 9,
+  "pagina": 391
+ },
+ {
+  "chave": "l407:1075:2723",
+  "img": 407,
+  "caixa": [
+   1075,
+   2723,
+   65,
+   44
+  ],
+  "leituras": {
+   "parma-tesseract": "59,",
+   "parma-archive": "59,",
+   "turim": "39,"
+  },
+  "capitulo": 9,
+  "pagina": 391
+ },
+ {
+  "chave": "l407:729:3231",
+  "img": 407,
+  "caixa": [
+   729,
+   3231,
+   51,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "99",
+   "parma-archive": "59",
+   "vives": "xxxix.",
+   "turim": "39)."
+  },
+  "capitulo": 9,
+  "pagina": 391
+ },
+ {
+  "chave": "l407:120:3900",
+  "img": 407,
+  "caixa": [
+   120,
+   3900,
+   233,
+   50
+  ],
+  "leituras": {
+   "parma-tesseract": "praedietam",
+   "parma-archive": "praedictam",
+   "vives": "prsedictam",
+   "turim": "preedictam"
+  },
+  "capitulo": 9,
+  "pagina": 391
+ },
+ {
+  "chave": "l407:1659:1361",
+  "img": 407,
+  "caixa": [
+   1659,
+   1361,
+   201,
+   49
+  ],
+  "leituras": {
+   "parma-tesseract": "deferitur,",
+   "parma-archive": "deferitur,",
+   "vives": "defcritur,",
+   "turim": "deseritur,"
+  },
+  "proposta": "deferitur,",
+  "motivo": "palavra desconhecida",
+  "capitulo": 9,
+  "pagina": 391
+ },
+ {
+  "chave": "l407:2268:3407",
+  "img": 407,
+  "caixa": [
+   2268,
+   3407,
+   127,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "Satuit",
+   "parma-archive": "Satuit",
+   "vives": "Statuit",
+   "turim": "Statuit'eum"
+  },
+  "proposta": "Satuit",
+  "motivo": "palavra desconhecida",
+  "capitulo": 9,
+  "pagina": 391
+ },
+ {
+  "chave": "l407:2021:3403",
+  "img": 407,
+  "caixa": [
+   2021,
+   3403,
+   64,
+   43
+  ],
+  "leituras": {
+   "parma-tesseract": "59,",
+   "parma-archive": "59,",
+   "turim": "39,"
+  },
+  "capitulo": 9,
+  "pagina": 391
+ },
+ {
+  "chave": "l407:2423:3425",
+  "img": 407,
+  "caixa": [
+   2423,
+   3425,
+   86,
+   24
+  ],
+  "leituras": {
+   "parma-tesseract": "eum",
+   "parma-archive": "cttm",
+   "vives": "eurn"
+  },
+  "capitulo": 9,
+  "pagina": 391
+ },
+ {
+  "chave": "l408:1087:802",
+  "img": 408,
+  "caixa": [
+   1087,
+   802,
+   85,
+   26
+  ],
+  "leituras": {
+   "parma-tesseract": "eun",
+   "parma-archive": "eum",
+   "vives": "eu?n",
+   "turim": "eum"
+  },
+  "capitulo": 9,
+  "pagina": 392
+ },
+ {
+  "chave": "l408:531:1071",
+  "img": 408,
+  "caixa": [
+   531,
+   1071,
+   35,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "5.",
+   "turim": "5."
+  },
+  "capitulo": 9,
+  "pagina": 392
+ },
+ {
+  "chave": "l408:885:1071",
+  "img": 408,
+  "caixa": [
+   885,
+   1071,
+   52,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "59",
+   "parma-archive": "59",
+   "turim": "89,"
+  },
+  "capitulo": 9,
+  "pagina": 392
+ },
+ {
+  "chave": "l408:455:3628",
+  "img": 408,
+  "caixa": [
+   455,
+   3628,
+   37,
+   47
+  ],
+  "leituras": {
+   "parma-tesseract": "2,",
+   "parma-archive": "o,",
+   "vives": "v,",
+   "turim": "5,"
+  },
+  "capitulo": 9,
+  "pagina": 392
+ },
+ {
+  "chave": "l408:2349:730",
+  "img": 408,
+  "caixa": [
+   2349,
+   730,
+   104,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "eunf",
+   "parma-archive": "eunf",
+   "vives": "eum",
+   "turim": "eum"
+  },
+  "capitulo": 9,
+  "pagina": 392
+ },
+ {
+  "chave": "l408:2841:2944",
+  "img": 408,
+  "caixa": [
+   2841,
+   2944,
+   94,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "haeretieus",
+   "parma-archive": "haerelicus"
+  },
+  "capitulo": 9,
+  "pagina": 392
+ },
+ {
+  "chave": "l408:1939:3006",
+  "img": 408,
+  "caixa": [
+   1939,
+   3006,
+   254,
+   54
+  ],
+  "leituras": {
+   "parma-tesseract": "improbaret;",
+   "parma-archive": "improbarel;",
+   "vives": "haereticusimprobaret"
+  },
+  "capitulo": 9,
+  "pagina": 392
+ },
+ {
+  "chave": "l409:89:1871",
+  "img": 409,
+  "caixa": [
+   89,
+   1871,
+   148,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "lizetur.",
+   "parma-archive": "lizetur.",
+   "turim": "scandalizetur."
+  },
+  "proposta": "lizetur.",
+  "motivo": "palavra desconhecida",
+  "capitulo": 9,
+  "pagina": 393
+ },
+ {
+  "chave": "l409:1094:1813",
+  "img": 409,
+  "caixa": [
+   1094,
+   1813,
+   161,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "seanda-.",
+   "parma-archive": "scanda*"
+  },
+  "capitulo": 9,
+  "pagina": 393
+ },
+ {
+  "chave": "l409:531:3007",
+  "img": 409,
+  "caixa": [
+   531,
+   3007,
+   50,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "59",
+   "parma-archive": "39",
+   "turim": "389"
+  },
+  "capitulo": 9,
+  "pagina": 393
+ },
+ {
+  "chave": "l409:2181:463",
+  "img": 409,
+  "caixa": [
+   2181,
+   463,
+   54,
+   32
+  ],
+  "leituras": {
+   "parma-tesseract": "est",
+   "parma-archive": "e&t",
+   "vives": "e<>t",
+   "turim": "est"
+  },
+  "capitulo": 9,
+  "pagina": 393
+ },
+ {
+  "chave": "l409:2033:1475",
+  "img": 409,
+  "caixa": [
+   2033,
+   1475,
+   51,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "59",
+   "parma-archive": "59",
+   "turim": "39)."
+  },
+  "capitulo": 9,
+  "pagina": 393
+ },
+ {
+  "chave": "l409:1531:2340",
+  "img": 409,
+  "caixa": [
+   1531,
+   2340,
+   157,
+   27
+  ],
+  "leituras": {
+   "parma-tesseract": "moeror",
+   "parma-archive": "moeror",
+   "vives": "mceror",
+   "turim": "mosror"
+  },
+  "proposta": "moeror",
+  "motivo": "palavra desconhecida",
+  "capitulo": 9,
+  "pagina": 393
+ },
+ {
+  "chave": "l409:1565:3459",
+  "img": 409,
+  "caixa": [
+   1565,
+   3459,
+   289,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "acecomodatus.",
+   "parma-archive": "accomodalus.",
+   "vives": "accomodatus.",
+   "turim": "accommodatus."
+  },
+  "capitulo": 9,
+  "pagina": 393
+ },
+ {
+  "chave": "l409:2487:3518",
+  "img": 409,
+  "caixa": [
+   2487,
+   3518,
+   88,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "solieitus",
+   "parma-archive": "solicilus",
+   "vives": "sollicituset",
+   "turim": "sollicitus"
+  },
+  "capitulo": 9,
+  "pagina": 393
+ },
+ {
+  "chave": "l410:425:372",
+  "img": 410,
+  "caixa": [
+   425,
+   372,
+   37,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "bi",
+   "parma-archive": "kii",
+   "vives": "hi"
+  },
+  "capitulo": 9,
+  "pagina": 394
+ },
+ {
+  "chave": "l410:816:1392",
+  "img": 410,
+  "caixa": [
+   816,
+   1392,
+   65,
+   49
+  ],
+  "leituras": {
+   "parma-tesseract": "99.",
+   "parma-archive": "59.",
+   "vives": "XXXIX,",
+   "turim": "89,"
+  },
+  "capitulo": 9,
+  "pagina": 394
+ },
+ {
+  "chave": "l410:557:2133",
+  "img": 410,
+  "caixa": [
+   557,
+   2133,
+   180,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "loetorem",
+   "parma-archive": "loelorem",
+   "vives": "foetorem",
+   "turim": "fietorem"
+  },
+  "proposta": "foetorem",
+  "motivo": "grafia de outra edição",
+  "capitulo": 9,
+  "pagina": 394
+ },
+ {
+  "chave": "l410:574:2702",
+  "img": 410,
+  "caixa": [
+   574,
+   2702,
+   36,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "3:",
+   "parma-archive": "5:",
+   "vives": "iii",
+   "turim": "8:"
+  },
+  "capitulo": 9,
+  "pagina": 394
+ },
+ {
+  "chave": "l410:730:2816",
+  "img": 410,
+  "caixa": [
+   730,
+   2816,
+   156,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "Levitiei",
+   "parma-archive": "Levilici",
+   "vives": "Levitici",
+   "turim": "Loyitici"
+  },
+  "capitulo": 9,
+  "pagina": 394
+ },
+ {
+  "chave": "l410:2565:600",
+  "img": 410,
+  "caixa": [
+   2565,
+   600,
+   65,
+   46
+  ],
+  "leituras": {
+   "parma-tesseract": "59,",
+   "parma-archive": "39,",
+   "vives": "xxxix,",
+   "turim": "89,"
+  },
+  "capitulo": 9,
+  "pagina": 394
+ },
+ {
+  "chave": "l410:2147:2417",
+  "img": 410,
+  "caixa": [
+   2147,
+   2417,
+   14,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "9",
+   "parma-archive": "(2",
+   "turim": "(2"
+  },
+  "capitulo": 9,
+  "pagina": 394
+ },
+ {
+  "chave": "l411:202:292",
+  "img": 411,
+  "caixa": [
+   202,
+   292,
+   49,
+   21
+  ],
+  "leituras": {
+   "parma-tesseract": "E",
+   "parma-archive": "(Ex",
+   "vives": "et"
+  },
+  "capitulo": 9,
+  "pagina": 395
+ },
+ {
+  "chave": "l411:272:283",
+  "img": 411,
+  "caixa": [
+   272,
+   283,
+   108,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "€——€E—",
+   "parma-archive": "et",
+   "vives": "Ex"
+  },
+  "capitulo": 9,
+  "pagina": 395
+ },
+ {
+  "chave": "l411:808:283",
+  "img": 411,
+  "caixa": [
+   808,
+   283,
+   50,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "6€",
+   "vives": "Al."
+  },
+  "capitulo": 9,
+  "pagina": 395
+ },
+ {
+  "chave": "l411:2251:283",
+  "img": 411,
+  "caixa": [
+   2251,
+   283,
+   27,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "E",
+   "parma-archive": "(Ex"
+  },
+  "capitulo": 9,
+  "pagina": 395
+ },
+ {
+  "chave": "l411:198:620",
+  "img": 411,
+  "caixa": [
+   198,
+   620,
+   31,
+   34
+  ],
+  "leituras": {
+   "parma-tesseract": "1.",
+   "parma-archive": "4.",
+   "vives": "1.",
+   "turim": "’'1,"
+  },
+  "capitulo": 10,
+  "pagina": 395
+ },
+ {
+  "chave": "l411:194:1661",
+  "img": 411,
+  "caixa": [
+   194,
+   1661,
+   32,
+   32
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "3.",
+   "turim": "3."
+  },
+  "capitulo": 10,
+  "pagina": 395
+ },
+ {
+  "chave": "l411:133:2070",
+  "img": 411,
+  "caixa": [
+   133,
+   2070,
+   116,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "veude,",
+   "parma-archive": "veude,",
+   "turim": "vend2,"
+  },
+  "proposta": "veude,",
+  "motivo": "palavra desconhecida",
+  "capitulo": 10,
+  "pagina": 395
+ },
+ {
+  "chave": "l411:2159:935",
+  "img": 411,
+  "caixa": [
+   2159,
+   935,
+   276,
+   43
+  ],
+  "leituras": {
+   "parma-tesseract": "Hieroso!ymam,",
+   "parma-archive": "Hierosolyniam,",
+   "turim": "Jerosolymam,"
+  },
+  "capitulo": 10,
+  "pagina": 395
+ },
+ {
+  "chave": "l411:2545:2669",
+  "img": 411,
+  "caixa": [
+   2545,
+   2669,
+   65,
+   34
+  ],
+  "leituras": {
+   "parma-tesseract": "vig.",
+   "parma-archive": "via.",
+   "turim": "vis."
+  },
+  "capitulo": 10,
+  "pagina": 395
+ },
+ {
+  "chave": "l411:1127:3741",
+  "img": 411,
+  "caixa": [
+   1127,
+   3741,
+   179,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "Hierorolymam,",
+   "parma-archive": "Hierorolymam,",
+   "vives": "Hierosolymam,",
+   "turim": "Jerosolymam,"
+  },
+  "proposta": "Hierosolymam,",
+  "motivo": "grafia de outra edição",
+  "capitulo": 10,
+  "pagina": 395
+ },
+ {
+  "chave": "l411:849:3966",
+  "img": 411,
+  "caixa": [
+   849,
+   3966,
+   137,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "(urbae",
+   "parma-archive": "twbae",
+   "vives": "turbx",
+   "turim": "turbe"
+  },
+  "capitulo": 10,
+  "pagina": 395
+ },
+ {
+  "chave": "l411:1435:3179",
+  "img": 411,
+  "caixa": [
+   1435,
+   3179,
+   242,
+   50
+  ],
+  "leituras": {
+   "parma-tesseract": "interrogant",
+   "vives": "Pharisseiinterrogant",
+   "turim": "interrogabant"
+  },
+  "capitulo": 10,
+  "pagina": 395
+ },
+ {
+  "chave": "l411:2559:3801",
+  "img": 411,
+  "caixa": [
+   2559,
+   3801,
+   51,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "65",
+   "parma-archive": "fio",
+   "vives": "LXIIl",
+   "turim": "63"
+  },
+  "capitulo": 10,
+  "pagina": 395
+ },
+ {
+  "chave": "l412:919:2133",
+  "img": 412,
+  "caixa": [
+   919,
+   2133,
+   290,
+   51
+  ],
+  "leituras": {
+   "parma-tesseract": "eonscriptione",
+   "parma-archive": "conscriplione",
+   "vives": "coiiscriptione",
+   "turim": "conseriptione"
+  },
+  "capitulo": 10,
+  "pagina": 396
+ },
+ {
+  "chave": "l412:400:2536",
+  "img": 412,
+  "caixa": [
+   400,
+   2536,
+   38,
+   24
+  ],
+  "leituras": {
+   "parma-tesseract": "sc",
+   "parma-archive": "sc"
+  },
+  "proposta": "sc",
+  "motivo": "forma de erro de OCR",
+  "capitulo": 10,
+  "pagina": 396
+ },
+ {
+  "chave": "l412:1467:3447",
+  "img": 412,
+  "caixa": [
+   1467,
+   3447,
+   101,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "desideris,",
+   "parma-archive": "desideris,",
+   "vives": "Priedesideriis,",
+   "turim": "desideriis"
+  },
+  "proposta": "desideris,",
+  "motivo": "palavra desconhecida",
+  "capitulo": 10,
+  "pagina": 396
+ },
+ {
+  "chave": "l412:608:3548",
+  "img": 412,
+  "caixa": [
+   608,
+   3548,
+   263,
+   54
+  ],
+  "leituras": {
+   "parma-tesseract": "Multiplieatis",
+   "parma-archive": "Multiplicaiis",
+   "vives": "MuUiplicatis",
+   "turim": "Multiplicatis"
+  },
+  "capitulo": 10,
+  "pagina": 396
+ },
+ {
+  "chave": "l412:935:3669",
+  "img": 412,
+  "caixa": [
+   935,
+   3669,
+   245,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "ineusatione",
+   "parma-archive": "incusalione",
+   "vives": "incusatione",
+   "turim": "abincusatione"
+  },
+  "capitulo": 10,
+  "pagina": 396
+ },
+ {
+  "chave": "l412:2503:433",
+  "img": 412,
+  "caixa": [
+   2503,
+   433,
+   156,
+   53
+  ],
+  "leituras": {
+   "parma-tesseract": "eonjugi",
+   "parma-archive": "conjugi",
+   "vives": "conjugii",
+   "turim": "conjugis"
+  },
+  "capitulo": 10,
+  "pagina": 396
+ },
+ {
+  "chave": "l412:2565:490",
+  "img": 412,
+  "caixa": [
+   2565,
+   490,
+   64,
+   45
+  ],
+  "leituras": {
+   "parma-tesseract": "65,",
+   "parma-archive": "63,",
+   "vives": "LXJH,"
+  },
+  "capitulo": 10,
+  "pagina": 396
+ },
+ {
+  "chave": "l412:2837:1566",
+  "img": 412,
+  "caixa": [
+   2837,
+   1566,
+   50,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "65",
+   "parma-archive": "05",
+   "turim": "63"
+  },
+  "capitulo": 10,
+  "pagina": 396
+ },
+ {
+  "chave": "l413:208:1766",
+  "img": 413,
+  "caixa": [
+   208,
+   1766,
+   312,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "TugornracrUs",
+   "parma-archive": "Theophylactijs",
+   "turim": "Turorpnytactus"
+  },
+  "capitulo": 10,
+  "pagina": 397
+ },
+ {
+  "chave": "l413:298:2270",
+  "img": 413,
+  "caixa": [
+   298,
+   2270,
+   72,
+   63
+  ],
+  "leituras": {
+   "parma-tesseract": "offe",
+   "parma-archive": "ofjet"
+  },
+  "capitulo": 10,
+  "pagina": 397
+ },
+ {
+  "chave": "l413:573:3182",
+  "img": 413,
+  "caixa": [
+   573,
+   3182,
+   66,
+   48
+  ],
+  "leituras": {
+   "parma-tesseract": "65,",
+   "parma-archive": "65,",
+   "turim": "63,"
+  },
+  "capitulo": 10,
+  "pagina": 397
+ },
+ {
+  "chave": "l413:1464:1937",
+  "img": 413,
+  "caixa": [
+   1464,
+   1937,
+   39,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "5.",
+   "parma-archive": "5.",
+   "turim": "3."
+  },
+  "capitulo": 10,
+  "pagina": 397
+ },
+ {
+  "chave": "l414:953:781",
+  "img": 414,
+  "caixa": [
+   953,
+   781,
+   204,
+   54
+  ],
+  "leituras": {
+   "parma-tesseract": "quaerenti",
+   "parma-archive": "quacrcnti",
+   "vives": "qucerenti",
+   "turim": "queerenti"
+  },
+  "capitulo": 10,
+  "pagina": 398
+ },
+ {
+  "chave": "l414:660:2433",
+  "img": 414,
+  "caixa": [
+   660,
+   2433,
+   107,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "Zaec",
+   "parma-archive": "Hacc",
+   "vives": "Hsec",
+   "turim": "Hee"
+  },
+  "capitulo": 10,
+  "pagina": 398
+ },
+ {
+  "chave": "l415:467:1870",
+  "img": 415,
+  "caixa": [
+   467,
+   1870,
+   195,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "solicitare",
+   "parma-archive": "solicilare",
+   "vives": "solUcitare",
+   "turim": "sollicitare"
+  },
+  "capitulo": 10,
+  "pagina": 399
+ },
+ {
+  "chave": "l415:1221:1887",
+  "img": 415,
+  "caixa": [
+   1221,
+   1887,
+   63,
+   26
+  ],
+  "leituras": {
+   "parma-tesseract": "aesüimantes",
+   "parma-archive": "aeslimantes",
+   "vives": "timantes",
+   "turim": "wstimantes"
+  },
+  "capitulo": 10,
+  "pagina": 399
+ },
+ {
+  "chave": "l415:113:2377",
+  "img": 415,
+  "caixa": [
+   113,
+   2377,
+   242,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "beatficetur",
+   "parma-archive": "bealificetur",
+   "vives": "ficetur",
+   "turim": "beatificetur"
+  },
+  "capitulo": 10,
+  "pagina": 399
+ },
+ {
+  "chave": "l415:950:2383",
+  "img": 415,
+  "caixa": [
+   950,
+   2383,
+   101,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "Bra",
+   "parma-archive": "Bf.da",
+   "turim": "Bena"
+  },
+  "capitulo": 10,
+  "pagina": 399
+ },
+ {
+  "chave": "l415:1414:1531",
+  "img": 415,
+  "caixa": [
+   1414,
+   1531,
+   223,
+   52
+  ],
+  "leituras": {
+   "parma-tesseract": "engusliati:",
+   "parma-archive": "angusliali:",
+   "vives": "angusliati",
+   "turim": "angustiati;"
+  },
+  "capitulo": 10,
+  "pagina": 399
+ },
+ {
+  "chave": "l415:2503:2171",
+  "img": 415,
+  "caixa": [
+   2503,
+   2171,
+   83,
+   27
+  ],
+  "leituras": {
+   "parma-tesseract": "ere.",
+   "vives": "crescit"
+  },
+  "capitulo": 10,
+  "pagina": 399
+ },
+ {
+  "chave": "l415:1412:2210",
+  "img": 415,
+  "caixa": [
+   1412,
+   2210,
+   81,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "seit:",
+   "vives": ":"
+  },
+  "capitulo": 10,
+  "pagina": 399
+ },
+ {
+  "chave": "l415:1493:2945",
+  "img": 415,
+  "caixa": [
+   1493,
+   2945,
+   34,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "5.",
+   "turim": "5."
+  },
+  "capitulo": 10,
+  "pagina": 399
+ },
+ {
+  "chave": "l415:2469:3304",
+  "img": 415,
+  "caixa": [
+   2469,
+   3304,
+   111,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "praeeurrit,",
+   "parma-archive": "praecurrit,",
+   "vives": "praiCuiTit,"
+  },
+  "capitulo": 10,
+  "pagina": 399
+ },
+ {
+  "chave": "l416:342:1878",
+  "img": 416,
+  "caixa": [
+   342,
+   1878,
+   36,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "6.",
+   "parma-archive": "0.",
+   "vives": "6.",
+   "turim": "6."
+  },
+  "capitulo": 10,
+  "pagina": 400
+ },
+ {
+  "chave": "l417:2219:1936",
+  "img": 417,
+  "caixa": [
+   2219,
+   1936,
+   111,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "multi",
+   "vives": "/nu/fi",
+   "turim": "multe"
+  },
+  "capitulo": 10,
+  "pagina": 401
+ },
+ {
+  "chave": "l417:1792:1992",
+  "img": 417,
+  "caixa": [
+   1792,
+   1992,
+   49,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "55.",
+   "parma-archive": "13",
+   "vives": "xiii",
+   "turim": "18"
+  },
+  "capitulo": 10,
+  "pagina": 401
+ },
+ {
+  "chave": "l417:2067:2277",
+  "img": 417,
+  "caixa": [
+   2067,
+   2277,
+   69,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "///e",
+   "parma-archive": "llle",
+   "vives": "Et",
+   "turim": "Ile"
+  },
+  "capitulo": 10,
+  "pagina": 401
+ },
+ {
+  "chave": "l417:1795:3013",
+  "img": 417,
+  "caixa": [
+   1795,
+   3013,
+   194,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "eaecitatis",
+   "parma-archive": "cuecitatis",
+   "vives": "caecitatis",
+   "turim": "cacitatis"
+  },
+  "proposta": "caecitatis",
+  "motivo": "grafia de outra edição",
+  "capitulo": 10,
+  "pagina": 401
+ },
+ {
+  "chave": "l418:964:1752",
+  "img": 418,
+  "caixa": [
+   964,
+   1752,
+   181,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "Miericho",
+   "parma-archive": "Hiericho",
+   "vives": "Hierichoduos",
+   "turim": "Jerickc"
+  },
+  "capitulo": 10,
+  "pagina": 402
+ },
+ {
+  "chave": "l418:1902:447",
+  "img": 418,
+  "caixa": [
+   1902,
+   447,
+   317,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "eontradicebant",
+   "parma-archive": "conlradieebnnt",
+   "vives": "cui",
+   "turim": "contradicebant"
+  },
+  "proposta": "contradicebant",
+  "motivo": "grafia de outra edição",
+  "capitulo": 10,
+  "pagina": 402
+ },
+ {
+  "chave": "l418:1685:1875",
+  "img": 418,
+  "caixa": [
+   1685,
+   1875,
+   86,
+   27
+  ],
+  "leituras": {
+   "parma-tesseract": "mus",
+   "vives": "Audivimus"
+  },
+  "capitulo": 10,
+  "pagina": 402
+ },
+ {
+  "chave": "l418:1685:1978",
+  "img": 418,
+  "caixa": [
+   1685,
+   1978,
+   281,
+   50
+  ],
+  "leituras": {
+   "parma-tesseract": "poenitentiam,",
+   "parma-archive": "poenitontiam,",
+   "vives": "pcenitentiam",
+   "turim": "ponitentiam,"
+  },
+  "capitulo": 10,
+  "pagina": 402
+ },
+ {
+  "chave": "l418:1996:2773",
+  "img": 418,
+  "caixa": [
+   1996,
+   2773,
+   184,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "redeatur",
+   "parma-archive": "redeatur",
+   "vives": "redeaturostendit.",
+   "turim": "ilucredeatur"
+  },
+  "proposta": "redeatur",
+  "motivo": "palavra desconhecida",
+  "capitulo": 10,
+  "pagina": 402
+ },
+ {
+  "chave": "l418:2814:2774",
+  "img": 418,
+  "caixa": [
+   2814,
+   2774,
+   37,
+   36
+  ],
+  "leituras": {
+   "parma-tesseract": "in",
+   "parma-archive": "m"
+  },
+  "capitulo": 10,
+  "pagina": 402
+ },
+ {
+  "chave": "l418:2719:2997",
+  "img": 418,
+  "caixa": [
+   2719,
+   2997,
+   131,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "Hignos",
+   "parma-archive": "Hiero»"
+  },
+  "capitulo": 10,
+  "pagina": 402
+ },
+ {
+  "chave": "l418:959:4012",
+  "img": 418,
+  "caixa": [
+   959,
+   4012,
+   234,
+   31
+  ],
+  "leituras": {
+   "parma-tesseract": "Hierosolimae",
+   "parma-archive": "Hierosolimae",
+   "vives": "Hierosolymae",
+   "turim": "Jerosolymx"
+  },
+  "capitulo": 11,
+  "pagina": 402
+ },
+ {
+  "chave": "l419:399:503",
+  "img": 419,
+  "caixa": [
+   399,
+   503,
+   105,
+   31
+  ],
+  "leituras": {
+   "parma-tesseract": "via.Et",
+   "parma-archive": "via.Et"
+  },
+  "proposta": "viaEt",
+  "motivo": "palavra desconhecida",
+  "capitulo": 11,
+  "pagina": 403
+ },
+ {
+  "chave": "l419:1521:861",
+  "img": 419,
+  "caixa": [
+   1521,
+   861,
+   27,
+   32
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "5.",
+   "turim": "5,"
+  },
+  "capitulo": 11,
+  "pagina": 403
+ },
+ {
+  "chave": "l419:2394:1089",
+  "img": 419,
+  "caixa": [
+   2394,
+   1089,
+   78,
+   31
+  ],
+  "leituras": {
+   "parma-tesseract": "haee",
+   "parma-archive": "hacc",
+   "turim": "hxo"
+  },
+  "capitulo": 11,
+  "pagina": 403
+ },
+ {
+  "chave": "l419:1702:1361",
+  "img": 419,
+  "caixa": [
+   1702,
+   1361,
+   178,
+   32
+  ],
+  "leituras": {
+   "parma-tesseract": "Neseimus.",
+   "parma-archive": "Ncscimus.",
+   "turim": "Nescimus."
+  },
+  "capitulo": 11,
+  "pagina": 403
+ },
+ {
+  "chave": "l419:1171:1750",
+  "img": 419,
+  "caixa": [
+   1171,
+   1750,
+   150,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "inflammatura",
+   "parma-archive": "inflaminatura",
+   "vives": "inflammaiura",
+   "turim": "inflaxnmatura"
+  },
+  "capitulo": 11,
+  "pagina": 403
+ },
+ {
+  "chave": "l419:156:3039",
+  "img": 419,
+  "caixa": [
+   156,
+   3039,
+   44,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "Li",
+   "parma-archive": "Et",
+   "vives": "Et",
+   "turim": "Lt"
+  },
+  "capitulo": 11,
+  "pagina": 403
+ },
+ {
+  "chave": "l419:1766:1747",
+  "img": 419,
+  "caixa": [
+   1766,
+   1747,
+   47,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "£E",
+   "parma-archive": "Et",
+   "turim": "Lt"
+  },
+  "capitulo": 11,
+  "pagina": 403
+ },
+ {
+  "chave": "l419:2243:2257",
+  "img": 419,
+  "caixa": [
+   2243,
+   2257,
+   47,
+   43
+  ],
+  "leituras": {
+   "parma-tesseract": "£E.",
+   "parma-archive": "Et",
+   "turim": "Bt"
+  },
+  "capitulo": 11,
+  "pagina": 403
+ },
+ {
+  "chave": "l419:2052:2484",
+  "img": 419,
+  "caixa": [
+   2052,
+   2484,
+   269,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "honorifieavit",
+   "parma-archive": "honorilicavit",
+   "vives": "hochonorificavit",
+   "turim": "honorificavit"
+  },
+  "capitulo": 11,
+  "pagina": 403
+ },
+ {
+  "chave": "l419:2403:2826",
+  "img": 419,
+  "caixa": [
+   2403,
+   2826,
+   32,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "O",
+   "parma-archive": "0",
+   "vives": "0",
+   "turim": "“O"
+  },
+  "capitulo": 11,
+  "pagina": 403
+ },
+ {
+  "chave": "l419:2387:3560",
+  "img": 419,
+  "caixa": [
+   2387,
+   3560,
+   242,
+   42
+  ],
+  "leituras": {
+   "parma-tesseract": "Benedieunt",
+   "parma-archive": "Benedieunt",
+   "turim": "Benedicunt"
+  },
+  "proposta": "Benedieunt",
+  "motivo": "palavra desconhecida",
+  "capitulo": 11,
+  "pagina": 403
+ },
+ {
+  "chave": "l420:1246:412",
+  "img": 420,
+  "caixa": [
+   1246,
+   412,
+   149,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "seniine",
+   "parma-archive": "seniine",
+   "turim": "semine"
+  },
+  "proposta": "seniine",
+  "motivo": "palavra desconhecida",
+  "capitulo": 11,
+  "pagina": 404
+ },
+ {
+  "chave": "l419:2571:3633",
+  "img": 419,
+  "caixa": [
+   2571,
+   3633,
+   56,
+   25
+  ],
+  "leituras": {
+   "parma-tesseract": "venil",
+   "parma-archive": "quuil",
+   "turim": "wenit"
+  },
+  "capitulo": 11,
+  "pagina": 403
+ },
+ {
+  "chave": "l420:744:411",
+  "img": 420,
+  "caixa": [
+   744,
+   411,
+   199,
+   44
+  ],
+  "leituras": {
+   "parma-tesseract": "dieebant,",
+   "parma-archive": "dicebani,",
+   "turim": "dicabant,"
+  },
+  "capitulo": 11,
+  "pagina": 404
+ },
+ {
+  "chave": "l420:370:1257",
+  "img": 420,
+  "caixa": [
+   370,
+   1257,
+   36,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "2:",
+   "parma-archive": "2:",
+   "turim": "1:"
+  },
+  "capitulo": 11,
+  "pagina": 404
+ },
+ {
+  "chave": "l420:1470:1771",
+  "img": 420,
+  "caixa": [
+   1470,
+   1771,
+   81,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "subterranei",
+   "parma-archive": "sublerranei",
+   "turim": "subterranel"
+  },
+  "capitulo": 11,
+  "pagina": 404
+ },
+ {
+  "chave": "l420:880:2279",
+  "img": 420,
+  "caixa": [
+   880,
+   2279,
+   280,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "eharismatum",
+   "parma-archive": "cbarisinaium",
+   "turim": "charismatum"
+  },
+  "proposta": "charismatum",
+  "motivo": "grafia de outra edição",
+  "capitulo": 11,
+  "pagina": 404
+ },
+ {
+  "chave": "l420:653:3075",
+  "img": 420,
+  "caixa": [
+   653,
+   3075,
+   320,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "\"ngoruvracrts",
+   "parma-archive": "Theophylactls",
+   "turim": "TunorpuyLactus"
+  },
+  "capitulo": 11,
+  "pagina": 404
+ },
+ {
+  "chave": "l420:1501:3305",
+  "img": 420,
+  "caixa": [
+   1501,
+   3305,
+   56,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "atligatum",
+   "parma-archive": "alLigalum",
+   "turim": "alligatum)."
+  },
+  "proposta": "alligatum",
+  "motivo": "grafia de outra edição",
+  "capitulo": 11,
+  "pagina": 404
+ },
+ {
+  "chave": "l420:2571:266",
+  "img": 420,
+  "caixa": [
+   2571,
+   266,
+   85,
+   106
+  ],
+  "leituras": {
+   "parma-tesseract": "euin",
+   "parma-archive": "eurn",
+   "turim": "eum"
+  },
+  "capitulo": 11,
+  "pagina": 404
+ },
+ {
+  "chave": "l420:2746:479",
+  "img": 420,
+  "caixa": [
+   2746,
+   479,
+   103,
+   32
+  ],
+  "leituras": {
+   "parma-tesseract": "eeita",
+   "parma-archive": "ceiia",
+   "turim": "certa"
+  },
+  "capitulo": 11,
+  "pagina": 404
+ },
+ {
+  "chave": "l420:2734:695",
+  "img": 420,
+  "caixa": [
+   2734,
+   695,
+   114,
+   50
+  ],
+  "leituras": {
+   "parma-tesseract": "vehemenüora",
+   "parma-archive": "vcbemenliora",
+   "turim": "vehementiora"
+  },
+  "capitulo": 11,
+  "pagina": 404
+ },
+ {
+  "chave": "l420:2175:862",
+  "img": 420,
+  "caixa": [
+   2175,
+   862,
+   169,
+   53
+  ],
+  "leituras": {
+   "parma-tesseract": "íideique",
+   "parma-archive": "ndeique",
+   "turim": "fideique"
+  },
+  "capitulo": 11,
+  "pagina": 404
+ },
+ {
+  "chave": "l420:1685:977",
+  "img": 420,
+  "caixa": [
+   1685,
+   977,
+   233,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "lligkovucs",
+   "parma-archive": "Hieronymls",
+   "turim": "Himronymus"
+  },
+  "capitulo": 11,
+  "pagina": 404
+ },
+ {
+  "chave": "l420:2027:1658",
+  "img": 420,
+  "caixa": [
+   2027,
+   1658,
+   169,
+   52
+  ],
+  "leituras": {
+   "parma-tesseract": "quereiis",
+   "parma-archive": "quereiis",
+   "turim": "querelis"
+  },
+  "proposta": "querelis",
+  "motivo": "grafia de outra edição",
+  "capitulo": 11,
+  "pagina": 404
+ },
+ {
+  "chave": "l420:2500:2732",
+  "img": 420,
+  "caixa": [
+   2500,
+   2732,
+   143,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "anietu",
+   "turim": "amictu"
+  },
+  "capitulo": 11,
+  "pagina": 404
+ },
+ {
+  "chave": "l420:2660:2854",
+  "img": 420,
+  "caixa": [
+   2660,
+   2854,
+   193,
+   36
+  ],
+  "leituras": {
+   "parma-tesseract": "Sslernunt,",
+   "vives": "nunt,",
+   "turim": "sternunt,"
+  },
+  "capitulo": 11,
+  "pagina": 404
+ },
+ {
+  "chave": "l420:1822:3021",
+  "img": 420,
+  "caixa": [
+   1822,
+   3021,
+   226,
+   53
+  ],
+  "leituras": {
+   "parma-tesseract": "praebeaat.",
+   "parma-archive": "praebeaat.",
+   "vives": "praebeant.",
+   "turim": "prebeant."
+  },
+  "capitulo": 11,
+  "pagina": 404
+ },
+ {
+  "chave": "l420:2713:3185",
+  "img": 420,
+  "caixa": [
+   2713,
+   3185,
+   138,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "hunuili",
+   "parma-archive": "bumili"
+  },
+  "capitulo": 11,
+  "pagina": 404
+ },
+ {
+  "chave": "l420:2766:3468",
+  "img": 420,
+  "caixa": [
+   2766,
+   3468,
+   86,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "iumitatur",
+   "parma-archive": "iinitatur",
+   "vives": "iniitatur",
+   "turim": "imitatur:eorum."
+  },
+  "capitulo": 11,
+  "pagina": 404
+ },
+ {
+  "chave": "l421:566:401",
+  "img": 421,
+  "caixa": [
+   566,
+   401,
+   46,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "E/",
+   "vives": "Et",
+   "turim": "Lt"
+  },
+  "capitulo": 11,
+  "pagina": 405
+ },
+ {
+  "chave": "l421:1517:2435",
+  "img": 421,
+  "caixa": [
+   1517,
+   2435,
+   36,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "5.",
+   "turim": "8."
+  },
+  "capitulo": 11,
+  "pagina": 405
+ },
+ {
+  "chave": "l422:428:2124",
+  "img": 422,
+  "caixa": [
+   428,
+   2124,
+   63,
+   45
+  ],
+  "leituras": {
+   "parma-tesseract": "11,",
+   "parma-archive": "11,",
+   "vives": "ix,",
+   "turim": "11,"
+  },
+  "capitulo": 11,
+  "pagina": 406
+ },
+ {
+  "chave": "l422:1719:381",
+  "img": 422,
+  "caixa": [
+   1719,
+   381,
+   38,
+   29
+  ],
+  "leituras": {
+   "parma-tesseract": "el"
+  },
+  "proposta": "el",
+  "motivo": "forma de erro de OCR",
+  "capitulo": 11,
+  "pagina": 406
+ },
+ {
+  "chave": "l422:1804:1216",
+  "img": 422,
+  "caixa": [
+   1804,
+   1216,
+   38,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "A.",
+   "parma-archive": "4.",
+   "vives": "a",
+   "turim": "4,"
+  },
+  "capitulo": 11,
+  "pagina": 406
+ },
+ {
+  "chave": "l423:530:1095",
+  "img": 423,
+  "caixa": [
+   530,
+   1095,
+   287,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "Neocaesareae",
+   "parma-archive": "Neocaesareae",
+   "vives": "Neocajsariensis",
+   "turim": "Neocresaree"
+  },
+  "proposta": "Neocaesareae",
+  "motivo": "palavra desconhecida",
+  "capitulo": 11,
+  "pagina": 407
+ },
+ {
+  "chave": "l423:1507:1149",
+  "img": 423,
+  "caixa": [
+   1507,
+   1149,
+   36,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "5."
+  },
+  "capitulo": 11,
+  "pagina": 407
+ },
+ {
+  "chave": "l423:1423:1769",
+  "img": 423,
+  "caixa": [
+   1423,
+   1769,
+   41,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "11",
+   "parma-archive": "1",
+   "vives": "xi",
+   "turim": "11"
+  },
+  "capitulo": 11,
+  "pagina": 407
+ },
+ {
+  "chave": "l423:1529:3694",
+  "img": 423,
+  "caixa": [
+   1529,
+   3694,
+   105,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "voois",
+   "parma-archive": "voois",
+   "vives": "vobis"
+  },
+  "proposta": "voois",
+  "motivo": "palavra desconhecida",
+  "capitulo": 11,
+  "pagina": 407
+ },
+ {
+  "chave": "l423:2164:3470",
+  "img": 423,
+  "caixa": [
+   2164,
+   3470,
+   90,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "151:",
+   "parma-archive": "131:",
+   "vives": "cxxxi"
+  },
+  "capitulo": 11,
+  "pagina": 407
+ },
+ {
+  "chave": "l424:428:2407",
+  "img": 424,
+  "caixa": [
+   428,
+   2407,
+   30,
+   32
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "3."
+  },
+  "capitulo": 12,
+  "pagina": 408
+ },
+ {
+  "chave": "l424:486:2408",
+  "img": 424,
+  "caixa": [
+   486,
+   2408,
+   36,
+   31
+  ],
+  "leituras": {
+   "parma-tesseract": "Et",
+   "parma-archive": "Kt"
+  },
+  "capitulo": 12,
+  "pagina": 408
+ },
+ {
+  "chave": "l424:1754:996",
+  "img": 424,
+  "caixa": [
+   1754,
+   996,
+   204,
+   32
+  ],
+  "leituras": {
+   "parma-tesseract": "uxorem.Et",
+   "parma-archive": "uxorem.Et",
+   "turim": "uxorem."
+  },
+  "proposta": "uxoremEt",
+  "motivo": "palavra desconhecida",
+  "capitulo": 12,
+  "pagina": 408
+ },
+ {
+  "chave": "l424:1663:1315",
+  "img": 424,
+  "caixa": [
+   1663,
+   1315,
+   140,
+   32
+  ],
+  "leituras": {
+   "parma-tesseract": "inultum",
+   "parma-archive": "inultum",
+   "turim": "multum"
+  },
+  "proposta": "inultum",
+  "motivo": "palavra desconhecida",
+  "capitulo": 12,
+  "pagina": 408
+ },
+ {
+  "chave": "l424:1731:2044",
+  "img": 424,
+  "caixa": [
+   1731,
+   2044,
+   28,
+   32
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "5.",
+   "turim": "5,"
+  },
+  "capitulo": 12,
+  "pagina": 408
+ },
+ {
+  "chave": "l424:2395:3101",
+  "img": 424,
+  "caixa": [
+   2395,
+   3101,
+   114,
+   45
+  ],
+  "leituras": {
+   "parma-tesseract": "caesi,",
+   "parma-archive": "caesi,",
+   "vives": "ceesi,",
+   "turim": "casi,"
+  },
+  "proposta": "caesi,",
+  "motivo": "palavra desconhecida",
+  "capitulo": 12,
+  "pagina": 408
+ },
+ {
+  "chave": "l424:2816:3725",
+  "img": 424,
+  "caixa": [
+   2816,
+   3725,
+   25,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "5",
+   "parma-archive": "o",
+   "vives": "\\\\\\",
+   "turim": "3"
+  },
+  "capitulo": 12,
+  "pagina": 408
+ },
+ {
+  "chave": "l425:885:1749",
+  "img": 425,
+  "caixa": [
+   885,
+   1749,
+   71,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "/lic",
+   "parma-archive": "IJic",
+   "vives": "Ilic",
+   "turim": "Hie"
+  },
+  "proposta": "Ilic",
+  "motivo": "grafia de outra edição",
+  "capitulo": 12,
+  "pagina": 409
+ },
+ {
+  "chave": "l425:1857:1182",
+  "img": 425,
+  "caixa": [
+   1857,
+   1182,
+   261,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "inhabitatore",
+   "parma-archive": "inhabitatore",
+   "turim": "inhabitature"
+  },
+  "proposta": "inhabitatore",
+  "motivo": "palavra desconhecida",
+  "capitulo": 12,
+  "pagina": 409
+ },
+ {
+  "chave": "l425:2036:1240",
+  "img": 425,
+  "caixa": [
+   2036,
+   1240,
+   350,
+   53
+  ],
+  "leituras": {
+   "parma-tesseract": "praeciptebantur.",
+   "parma-archive": "praccipiebanlur.",
+   "vives": "preecipiebantur.",
+   "turim": "precipiebantur,"
+  },
+  "capitulo": 12,
+  "pagina": 409
+ },
+ {
+  "chave": "l426:500:2024",
+  "img": 426,
+  "caixa": [
+   500,
+   2024,
+   91,
+   26
+  ],
+  "leituras": {
+   "parma-tesseract": "num",
+   "parma-archive": "numnis",
+   "turim": "nummis"
+  },
+  "capitulo": 12,
+  "pagina": 410
+ },
+ {
+  "chave": "l426:602:2009",
+  "img": 426,
+  "caixa": [
+   602,
+   2009,
+   71,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "mis",
+   "vives": "mimmis"
+  },
+  "capitulo": 12,
+  "pagina": 410
+ },
+ {
+  "chave": "l426:301:3547",
+  "img": 426,
+  "caixa": [
+   301,
+   3547,
+   36,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "5.",
+   "turim": "8."
+  },
+  "capitulo": 12,
+  "pagina": 410
+ },
+ {
+  "chave": "l426:1923:1328",
+  "img": 426,
+  "caixa": [
+   1923,
+   1328,
+   174,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "relietam",
+   "parma-archive": "reiiclam",
+   "vives": "rehctam",
+   "turim": "relictam"
+  },
+  "proposta": "relictam",
+  "motivo": "grafia de outra edição",
+  "capitulo": 12,
+  "pagina": 410
+ },
+ {
+  "chave": "l427:282:631",
+  "img": 427,
+  "caixa": [
+   282,
+   631,
+   217,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "iuflammat",
+   "parma-archive": "iuflammat",
+   "vives": "inflammat",
+   "turim": "flammat"
+  },
+  "proposta": "iuflammat",
+  "motivo": "palavra desconhecida",
+  "capitulo": 12,
+  "pagina": 411
+ },
+ {
+  "chave": "l427:527:2272",
+  "img": 427,
+  "caixa": [
+   527,
+   2272,
+   247,
+   42
+  ],
+  "leituras": {
+   "parma-tesseract": "Saddueaeos",
+   "parma-archive": "Sadducaeos",
+   "turim": "Sadduczos"
+  },
+  "capitulo": 12,
+  "pagina": 411
+ },
+ {
+  "chave": "l427:2380:1366",
+  "img": 427,
+  "caixa": [
+   2380,
+   1366,
+   278,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": " mandatoruin",
+   "parma-archive": "mandaloruin",
+   "vives": "horummandatorum",
+   "turim": "mandatorum"
+  },
+  "capitulo": 12,
+  "pagina": 411
+ },
+ {
+  "chave": "l427:1568:3688",
+  "img": 427,
+  "caixa": [
+   1568,
+   3688,
+   37,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "turim": "5."
+  },
+  "capitulo": 12,
+  "pagina": 411
+ },
+ {
+  "chave": "l428:474:2486",
+  "img": 428,
+  "caixa": [
+   474,
+   2486,
+   36,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "6.",
+   "parma-archive": "0.",
+   "vives": "6.",
+   "turim": "6,"
+  },
+  "capitulo": 12,
+  "pagina": 412
+ },
+ {
+  "chave": "l428:566:3171",
+  "img": 428,
+  "caixa": [
+   566,
+   3171,
+   44,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "Eí",
+   "parma-archive": "Et",
+   "vives": ":",
+   "turim": "Lt"
+  },
+  "capitulo": 12,
+  "pagina": 412
+ },
+ {
+  "chave": "l428:1909:1174",
+  "img": 428,
+  "caixa": [
+   1909,
+   1174,
+   245,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "Aecedebant",
+   "parma-archive": "Accedebanl",
+   "turim": "Acecedebant"
+  },
+  "capitulo": 12,
+  "pagina": 412
+ },
+ {
+  "chave": "l429:215:2590",
+  "img": 429,
+  "caixa": [
+   215,
+   2590,
+   31,
+   32
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "5.",
+   "turim": "3,"
+  },
+  "capitulo": 13,
+  "pagina": 413
+ },
+ {
+  "chave": "l429:301:2647",
+  "img": 429,
+  "caixa": [
+   301,
+   2647,
+   34,
+   21
+  ],
+  "leituras": {
+   "parma-tesseract": "1n",
+   "parma-archive": "m",
+   "turim": "in"
+  },
+  "capitulo": 13,
+  "pagina": 413
+ },
+ {
+  "chave": "l429:2278:2276",
+  "img": 429,
+  "caixa": [
+   2278,
+   2276,
+   220,
+   32
+  ],
+  "leituras": {
+   "parma-tesseract": "vobisomnia.",
+   "parma-archive": "vobisomnia.",
+   "turim": "vobis"
+  },
+  "proposta": "vobisomnia.",
+  "motivo": "palavra desconhecida",
+  "capitulo": 13,
+  "pagina": 413
+ },
+ {
+  "chave": "l429:2119:2685",
+  "img": 429,
+  "caixa": [
+   2119,
+   2685,
+   193,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "coguosciüs",
+   "parma-archive": "cognoscilis",
+   "turim": "gnoscitis"
+  },
+  "capitulo": 13,
+  "pagina": 413
+ },
+ {
+  "chave": "l429:614:3395",
+  "img": 429,
+  "caixa": [
+   614,
+   3395,
+   66,
+   48
+  ],
+  "leituras": {
+   "parma-tesseract": "45,",
+   "parma-archive": "45,",
+   "turim": "43"
+  },
+  "capitulo": 13,
+  "pagina": 413
+ },
+ {
+  "chave": "l430:849:841",
+  "img": 430,
+  "caixa": [
+   849,
+   841,
+   61,
+   46
+  ],
+  "leituras": {
+   "parma-tesseract": "15,",
+   "parma-archive": "13,",
+   "vives": "xiii,",
+   "turim": "13,"
+  },
+  "capitulo": 13,
+  "pagina": 414
+ },
+ {
+  "chave": "l430:731:1179",
+  "img": 430,
+  "caixa": [
+   731,
+   1179,
+   271,
+   42
+  ],
+  "leituras": {
+   "parma-tesseract": "Macbabaeos.",
+   "parma-archive": "Macbabaeos.",
+   "vives": "Machabaeos.",
+   "turim": "Machabeos."
+  },
+  "capitulo": 13,
+  "pagina": 414
+ },
+ {
+  "chave": "l430:1344:1464",
+  "img": 430,
+  "caixa": [
+   1344,
+   1464,
+   48,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "13",
+   "parma-archive": "15).",
+   "turim": "13)."
+  },
+  "capitulo": 13,
+  "pagina": 414
+ },
+ {
+  "chave": "l430:1003:2661",
+  "img": 430,
+  "caixa": [
+   1003,
+   2661,
+   49,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "15",
+   "parma-archive": "13",
+   "vives": "xiii",
+   "turim": "13"
+  },
+  "capitulo": 13,
+  "pagina": 414
+ },
+ {
+  "chave": "l430:1702:899",
+  "img": 430,
+  "caixa": [
+   1702,
+   899,
+   245,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "llierusalem",
+   "parma-archive": "Hierusalem",
+   "vives": "IHerusalcm",
+   "turim": "Jerusalem"
+  },
+  "capitulo": 13,
+  "pagina": 414
+ },
+ {
+  "chave": "l430:1793:1751",
+  "img": 430,
+  "caixa": [
+   1793,
+   1751,
+   37,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "3.",
+   "parma-archive": "3.",
+   "vives": "3.",
+   "turim": "8,"
+  },
+  "capitulo": 13,
+  "pagina": 414
+ },
+ {
+  "chave": "l430:1697:3229",
+  "img": 430,
+  "caixa": [
+   1697,
+   3229,
+   52,
+   46
+  ],
+  "leituras": {
+   "parma-tesseract": "9,",
+   "parma-archive": "%",
+   "vives": "II,",
+   "turim": "2,"
+  },
+  "capitulo": 13,
+  "pagina": 414
+ },
+ {
+  "chave": "l431:554:422",
+  "img": 431,
+  "caixa": [
+   554,
+   422,
+   207,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "solicitudo",
+   "parma-archive": "soliciludo",
+   "vives": "solhcitudo",
+   "turim": "sollicitudo"
+  },
+  "capitulo": 13,
+  "pagina": 415
+ },
+ {
+  "chave": "l431:1141:2345",
+  "img": 431,
+  "caixa": [
+   1141,
+   2345,
+   122,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": " contigereut,",
+   "parma-archive": "conligereut,",
+   "vives": "contigerent,",
+   "turim": "contigerunt,"
+  },
+  "capitulo": 13,
+  "pagina": 415
+ },
+ {
+  "chave": "l431:1184:3534",
+  "img": 431,
+  "caixa": [
+   1184,
+   3534,
+   88,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "Hierusalem,",
+   "parma-archive": "rusalem,",
+   "vives": "Ilierusalem",
+   "turim": "Jerusalem,"
+  },
+  "capitulo": 13,
+  "pagina": 415
+ },
+ {
+  "chave": "l432:1076:2380",
+  "img": 432,
+  "caixa": [
+   1076,
+   2380,
+   48,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "15",
+   "parma-archive": "15",
+   "vives": "xiii",
+   "turim": "13"
+  },
+  "capitulo": 13,
+  "pagina": 416
+ },
+ {
+  "chave": "l432:520:3627",
+  "img": 432,
+  "caixa": [
+   520,
+   3627,
+   43,
+   62
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "3.",
+   "turim": "5,"
+  },
+  "capitulo": 13,
+  "pagina": 416
+ },
+ {
+  "chave": "l432:2005:335",
+  "img": 432,
+  "caixa": [
+   2005,
+   335,
+   36,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "9:",
+   "parma-archive": "o:",
+   "vives": "iii",
+   "turim": "3:"
+  },
+  "capitulo": 13,
+  "pagina": 416
+ },
+ {
+  "chave": "l432:1963:619",
+  "img": 432,
+  "caixa": [
+   1963,
+   619,
+   195,
+   51
+  ],
+  "leituras": {
+   "parma-tesseract": "JGurgent",
+   "vives": "Exurgent",
+   "turim": "Heurgent"
+  },
+  "capitulo": 13,
+  "pagina": 416
+ },
+ {
+  "chave": "l432:2509:1693",
+  "img": 432,
+  "caixa": [
+   2509,
+   1693,
+   258,
+   56
+  ],
+  "leituras": {
+   "parma-tesseract": "praeseiatur?",
+   "parma-archive": "praeseialur?",
+   "vives": "prffisciatur?",
+   "turim": "presciatur?"
+  },
+  "capitulo": 13,
+  "pagina": 416
+ },
+ {
+  "chave": "l432:2794:2772",
+  "img": 432,
+  "caixa": [
+   2794,
+   2772,
+   74,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "157",
+   "parma-archive": "137).",
+   "vives": "cxxxvii.",
+   "turim": "187)."
+  },
+  "capitulo": 13,
+  "pagina": 416
+ },
+ {
+  "chave": "l433:228:3804",
+  "img": 433,
+  "caixa": [
+   228,
+   3804,
+   36,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "5.",
+   "turim": "6."
+  },
+  "capitulo": 13,
+  "pagina": 417
+ },
+ {
+  "chave": "l433:2468:743",
+  "img": 433,
+  "caixa": [
+   2468,
+   743,
+   51,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "55",
+   "parma-archive": "o3",
+   "vives": "liii.",
+   "turim": "53),"
+  },
+  "capitulo": 13,
+  "pagina": 417
+ },
+ {
+  "chave": "l433:2107:1307",
+  "img": 433,
+  "caixa": [
+   2107,
+   1307,
+   85,
+   52
+  ],
+  "leituras": {
+   "parma-tesseract": "fier",
+   "parma-archive": "(ieri",
+   "vives": "fleril",
+   "turim": "fiert"
+  },
+  "capitulo": 13,
+  "pagina": 417
+ },
+ {
+  "chave": "l433:1761:2780",
+  "img": 433,
+  "caixa": [
+   1761,
+   2780,
+   48,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "15.",
+   "parma-archive": "13",
+   "vives": "xiii",
+   "turim": "18,"
+  },
+  "capitulo": 13,
+  "pagina": 417
+ },
+ {
+  "chave": "l434:1086:1176",
+  "img": 434,
+  "caixa": [
+   1086,
+   1176,
+   194,
+   52
+  ],
+  "leituras": {
+   "parma-tesseract": "lgnoratio",
+   "parma-archive": "Ignoratio",
+   "vives": "Ignoralio",
+   "turim": "Ignoratio"
+  },
+  "capitulo": 13,
+  "pagina": 418
+ },
+ {
+  "chave": "l434:396:1800",
+  "img": 434,
+  "caixa": [
+   396,
+   1800,
+   235,
+   51
+  ],
+  "leituras": {
+   "parma-tesseract": "praeseiunt,",
+   "parma-archive": "praesciunt,",
+   "vives": "praisciunt,",
+   "turim": "preesciunt,"
+  },
+  "capitulo": 13,
+  "pagina": 418
+ },
+ {
+  "chave": "l434:759:2140",
+  "img": 434,
+  "caixa": [
+   759,
+   2140,
+   241,
+   53
+  ],
+  "leituras": {
+   "parma-tesseract": "indignitatis",
+   "parma-archive": "indignitatis",
+   "turim": "indignitatis"
+  },
+  "proposta": "indignitatis",
+  "motivo": "palavra desconhecida",
+  "capitulo": 13,
+  "pagina": 418
+ },
+ {
+  "chave": "l434:398:2427",
+  "img": 434,
+  "caixa": [
+   398,
+   2427,
+   193,
+   53
+  ],
+  "leituras": {
+   "parma-tesseract": "lgnoratio",
+   "parma-archive": "Ignoralio",
+   "vives": "Ignoratio",
+   "turim": "Ignoratio"
+  },
+  "capitulo": 13,
+  "pagina": 418
+ },
+ {
+  "chave": "l434:2044:1970",
+  "img": 434,
+  "caixa": [
+   2044,
+   1970,
+   222,
+   46
+  ],
+  "leituras": {
+   "parma-tesseract": "occeultavit,",
+   "parma-archive": "occullavit,",
+   "vives": "occuUavit,",
+   "turim": "occultavit,"
+  },
+  "proposta": "occultavit,",
+  "motivo": "grafia de outra edição",
+  "capitulo": 13,
+  "pagina": 418
+ },
+ {
+  "chave": "l434:2683:2650",
+  "img": 434,
+  "caixa": [
+   2683,
+   2650,
+   49,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "15",
+   "parma-archive": "13",
+   "vives": "xui",
+   "turim": "18"
+  },
+  "capitulo": 13,
+  "pagina": 418
+ },
+ {
+  "chave": "l435:255:1421",
+  "img": 435,
+  "caixa": [
+   255,
+   1421,
+   31,
+   33
+  ],
+  "leituras": {
+   "parma-tesseract": "5.",
+   "parma-archive": "5.",
+   "turim": "3,"
+  },
+  "capitulo": 14,
+  "pagina": 419
+ },
+ {
+  "chave": "l435:850:2600",
+  "img": 435,
+  "caixa": [
+   850,
+   2600,
+   102,
+   31
+  ],
+  "leituras": {
+   "parma-tesseract": "ÀÁmen",
+   "parma-archive": "Anien",
+   "turim": "Amen"
+  },
+  "capitulo": 14,
+  "pagina": 419
+ },
+ {
+  "chave": "l435:253:2734",
+  "img": 435,
+  "caixa": [
+   253,
+   2734,
+   32,
+   32
+  ],
+  "leituras": {
+   "parma-tesseract": "4.",
+   "parma-archive": "7.",
+   "turim": "7."
+  },
+  "capitulo": 14,
+  "pagina": 419
+ },
+ {
+  "chave": "l435:1235:3324",
+  "img": 435,
+  "caixa": [
+   1235,
+   3324,
+   125,
+   44
+  ],
+  "leituras": {
+   "parma-tesseract": "procidi",
+   "parma-archive": "procidi",
+   "turim": "procidit"
+  },
+  "proposta": "procidi",
+  "motivo": "palavra desconhecida",
+  "capitulo": 14,
+  "pagina": 419
+ },
+ {
+  "chave": "l435:1784:1252",
+  "img": 435,
+  "caixa": [
+   1784,
+   1252,
+   86,
+   28
+  ],
+  "leituras": {
+   "parma-tesseract": "eum,",
+   "parma-archive": "eum,",
+   "turim": "enm,"
+  },
+  "proposta": "enm,",
+  "motivo": "grafia de outra edição",
+  "capitulo": 14,
+  "pagina": 419
+ },
+ {
+  "chave": "l435:2031:1378",
+  "img": 435,
+  "caixa": [
+   2031,
+   1378,
+   148,
+   42
+  ],
+  "leituras": {
+   "parma-tesseract": "gradium",
+   "parma-archive": "gradium",
+   "turim": "gladium"
+  },
+  "proposta": "gradium",
+  "motivo": "palavra desconhecida",
+  "capitulo": 14,
+  "pagina": 419
+ },
+ {
+  "chave": "l435:2061:1197",
+  "img": 435,
+  "caixa": [
+   2061,
+   1197,
+   248,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "Quemceumque",
+   "parma-archive": "Qtremcumque",
+   "turim": "Quemcumgue"
+  },
+  "capitulo": 14,
+  "pagina": 419
+ },
+ {
+  "chave": "l435:2247:2150",
+  "img": 435,
+  "caixa": [
+   2247,
+   2150,
+   175,
+   31
+  ],
+  "leituras": {
+   "parma-tesseract": "dicenlem:",
+   "parma-archive": "dicenlem:",
+   "turim": "dicent>m:"
+  },
+  "proposta": "dicenlem:",
+  "motivo": "palavra desconhecida",
+  "capitulo": 14,
+  "pagina": 419
+ },
+ {
+  "chave": "l435:1551:2332",
+  "img": 435,
+  "caixa": [
+   1551,
+   2332,
+   51,
+   32
+  ],
+  "leituras": {
+   "parma-tesseract": "11.",
+   "parma-archive": "11.",
+   "turim": "1),"
+  },
+  "capitulo": 14,
+  "pagina": 419
+ },
+ {
+  "chave": "l435:2154:3238",
+  "img": 435,
+  "caixa": [
+   2154,
+   3238,
+   163,
+   32
+  ],
+  "leituras": {
+   "parma-tesseract": "Golilaeus",
+   "parma-archive": "Gidilaeus",
+   "turim": "Galileeus"
+  },
+  "capitulo": 14,
+  "pagina": 419
+ },
+ {
+  "chave": "l435:1193:3898",
+  "img": 435,
+  "caixa": [
+   1193,
+   3898,
+   167,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "oecisam",
+   "parma-archive": "oceisam",
+   "vives": "occisam",
+   "turim": "oc¢isam"
+  },
+  "capitulo": 14,
+  "pagina": 419
+ },
+ {
+  "chave": "l436:1380:646",
+  "img": 436,
+  "caixa": [
+   1380,
+   646,
+   188,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "immaeulati,",
+   "parma-archive": "inunaculati,",
+   "vives": "immaculali,",
+   "turim": "immaculati,"
+  },
+  "capitulo": 14,
+  "pagina": 420
+ },
+ {
+  "chave": "l436:929:758",
+  "img": 436,
+  "caixa": [
+   929,
+   758,
+   158,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "caleeau",
+   "parma-archive": "calcean",
+   "vives": "calceati",
+   "turim": "calceati"
+  },
+  "capitulo": 14,
+  "pagina": 420
+ },
+ {
+  "chave": "l436:583:1153",
+  "img": 436,
+  "caixa": [
+   583,
+   1153,
+   180,
+   54
+  ],
+  "leituras": {
+   "parma-tesseract": ";E2ypto,",
+   "parma-archive": ".Egypto,",
+   "vives": "jEgypto,",
+   "turim": "Aigypto,"
+  },
+  "capitulo": 14,
+  "pagina": 420
+ },
+ {
+  "chave": "l436:548:2744",
+  "img": 436,
+  "caixa": [
+   548,
+   2744,
+   100,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "Bep",
+   "parma-archive": "Beua",
+   "turim": "Bepa"
+  },
+  "capitulo": 14,
+  "pagina": 420
+ },
+ {
+  "chave": "l436:2012:814",
+  "img": 436,
+  "caixa": [
+   2012,
+   814,
+   53,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "73",
+   "parma-archive": "75",
+   "turim": "75)."
+  },
+  "capitulo": 14,
+  "pagina": 420
+ },
+ {
+  "chave": "l436:1975:3598",
+  "img": 436,
+  "caixa": [
+   1975,
+   3598,
+   147,
+   52
+  ],
+  "leituras": {
+   "parma-tesseract": "petioso",
+   "parma-archive": "petioso",
+   "vives": "tioso",
+   "turim": "pretioso"
+  },
+  "proposta": "petioso",
+  "motivo": "palavra desconhecida",
+  "capitulo": 14,
+  "pagina": 420
+ },
+ {
+  "chave": "l437:909:545",
+  "img": 437,
+  "caixa": [
+   909,
+   545,
+   137,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "Pistiea",
+   "parma-archive": "Pislica",
+   "vives": "Pistica",
+   "turim": "Pistica-nardus"
+  },
+  "proposta": "Pistica",
+  "motivo": "grafia de outra edição",
+  "capitulo": 14,
+  "pagina": 421
+ },
+ {
+  "chave": "l437:1558:1619",
+  "img": 437,
+  "caixa": [
+   1558,
+   1619,
+   37,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "5.",
+   "turim": "8,"
+  },
+  "capitulo": 14,
+  "pagina": 421
+ },
+ {
+  "chave": "l438:1135:300",
+  "img": 438,
+  "caixa": [
+   1135,
+   300,
+   32,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "O",
+   "parma-archive": "0",
+   "vives": "0",
+   "turim": "O"
+  },
+  "capitulo": 14,
+  "pagina": 422
+ },
+ {
+  "chave": "l438:593:1772",
+  "img": 438,
+  "caixa": [
+   593,
+   1772,
+   35,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "5:",
+   "parma-archive": "5:",
+   "vives": "iii",
+   "turim": "8:"
+  },
+  "capitulo": 14,
+  "pagina": 422
+ },
+ {
+  "chave": "l438:2499:1888",
+  "img": 438,
+  "caixa": [
+   2499,
+   1888,
+   256,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "eoenaeulum",
+   "parma-archive": "coenaeulum",
+   "vives": "caenaculum",
+   "turim": "conaculum"
+  },
+  "capitulo": 14,
+  "pagina": 422
+ },
+ {
+  "chave": "l438:2119:2456",
+  "img": 438,
+  "caixa": [
+   2119,
+   2456,
+   316,
+   50
+  ],
+  "leituras": {
+   "parma-tesseract": "poenitereteum",
+   "parma-archive": "poenitereteum",
+   "vives": "poeniteret",
+   "turim": "poeniteret"
+  },
+  "capitulo": 14,
+  "pagina": 422
+ },
+ {
+  "chave": "l438:1941:3024",
+  "img": 438,
+  "caixa": [
+   1941,
+   3024,
+   242,
+   83
+  ],
+  "leituras": {
+   "parma-tesseract": "doge",
+   "parma-archive": "praeciperet",
+   "vives": "pra^ciperet",
+   "turim": "preeciperet"
+  },
+  "capitulo": 14,
+  "pagina": 422
+ },
+ {
+  "chave": "l438:2421:3474",
+  "img": 438,
+  "caixa": [
+   2421,
+   3474,
+   184,
+   49
+  ],
+  "leituras": {
+   "parma-tesseract": "eiharae,",
+   "parma-archive": "ciiharae,",
+   "vives": "citharae,",
+   "turim": "citharee,"
+  },
+  "capitulo": 14,
+  "pagina": 422
+ },
+ {
+  "chave": "l439:2108:2072",
+  "img": 439,
+  "caixa": [
+   2108,
+   2072,
+   85,
+   25
+  ],
+  "leituras": {
+   "parma-tesseract": "nov.",
+   "parma-archive": "nov.",
+   "turim": "nov."
+  },
+  "proposta": "nov.",
+  "motivo": "forma de erro de OCR",
+  "capitulo": 14,
+  "pagina": 423
+ },
+ {
+  "chave": "l439:2100:3473",
+  "img": 439,
+  "caixa": [
+   2100,
+   3473,
+   217,
+   52
+  ],
+  "leituras": {
+   "parma-tesseract": "largiretur.",
+   "parma-archive": "largiretur.",
+   "turim": "lJargiretur."
+  },
+  "proposta": "largiretur.",
+  "motivo": "palavra desconhecida",
+  "capitulo": 14,
+  "pagina": 423
+ },
+ {
+  "chave": "l440:2594:3109",
+  "img": 440,
+  "caixa": [
+   2594,
+   3109,
+   125,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "ineartur",
+   "parma-archive": "incartur",
+   "vives": "incarnatur",
+   "turim": "idestincarnatur"
+  },
+  "capitulo": 14,
+  "pagina": 424
+ },
+ {
+  "chave": "l441:273:1939",
+  "img": 441,
+  "caixa": [
+   273,
+   1939,
+   217,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "excilamur",
+   "parma-archive": "excilainur",
+   "vives": "excitamur",
+   "turim": "excita:"
+  },
+  "capitulo": 14,
+  "pagina": 425
+ },
+ {
+  "chave": "l441:424:1995",
+  "img": 441,
+  "caixa": [
+   424,
+   1995,
+   258,
+   63
+  ],
+  "leituras": {
+   "parma-tesseract": "cogitaviinus",
+   "parma-archive": "cogiiavimus",
+   "vives": "cogitavimus",
+   "turim": "cogitaviunus"
+  },
+  "capitulo": 14,
+  "pagina": 425
+ },
+ {
+  "chave": "l441:197:2896",
+  "img": 441,
+  "caixa": [
+   197,
+   2896,
+   98,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "Bep",
+   "turim": "Bepa"
+  },
+  "capitulo": 14,
+  "pagina": 425
+ },
+ {
+  "chave": "l441:1491:865",
+  "img": 441,
+  "caixa": [
+   1491,
+   865,
+   71,
+   36
+  ],
+  "leituras": {
+   "parma-tesseract": "slis",
+   "parma-archive": "stis"
+  },
+  "capitulo": 14,
+  "pagina": 425
+ },
+ {
+  "chave": "l441:2464:1769",
+  "img": 441,
+  "caixa": [
+   2464,
+   1769,
+   198,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "dormuuo.",
+   "parma-archive": "dormilio"
+  },
+  "capitulo": 14,
+  "pagina": 425
+ },
+ {
+  "chave": "l441:2630:2167",
+  "img": 441,
+  "caixa": [
+   2630,
+   2167,
+   45,
+   47
+  ],
+  "leituras": {
+   "parma-tesseract": "5,",
+   "parma-archive": "3,",
+   "vives": "III,",
+   "turim": "8,"
+  },
+  "capitulo": 14,
+  "pagina": 425
+ },
+ {
+  "chave": "l441:2035:2337",
+  "img": 441,
+  "caixa": [
+   2035,
+   2337,
+   42,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "Sí",
+   "vives": ".SV",
+   "turim": "Si"
+  },
+  "capitulo": 14,
+  "pagina": 425
+ },
+ {
+  "chave": "l443:1245:543",
+  "img": 443,
+  "caixa": [
+   1245,
+   543,
+   64,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "393.",
+   "parma-archive": "53.",
+   "vives": "Liii."
+  },
+  "capitulo": 14,
+  "pagina": 427
+ },
+ {
+  "chave": "l443:453:1788",
+  "img": 443,
+  "caixa": [
+   453,
+   1788,
+   360,
+   54
+  ],
+  "leituras": {
+   "parma-tesseract": "Hierosolyimoruin",
+   "parma-archive": "Ilierosolymorum",
+   "vives": "Hierosolymorum",
+   "turim": "Jerosolymorum"
+  },
+  "proposta": "Hierosolymorum",
+  "motivo": "grafia de outra edição",
+  "capitulo": 14,
+  "pagina": 427
+ },
+ {
+  "chave": "l443:820:1915",
+  "img": 443,
+  "caixa": [
+   820,
+   1915,
+   87,
+   26
+  ],
+  "leituras": {
+   "parma-tesseract": "nov.",
+   "parma-archive": "nov.",
+   "turim": "noy."
+  },
+  "proposta": "nov.",
+  "motivo": "forma de erro de OCR",
+  "capitulo": 14,
+  "pagina": 427
+ },
+ {
+  "chave": "l443:1116:1860",
+  "img": 443,
+  "caixa": [
+   1116,
+   1860,
+   110,
+   25
+  ],
+  "leituras": {
+   "parma-tesseract": ":eae",
+   "parma-archive": "ineae",
+   "turim": "mes"
+  },
+  "capitulo": 14,
+  "pagina": 427
+ },
+ {
+  "chave": "l443:1261:1903",
+  "img": 443,
+  "caixa": [
+   1261,
+   1903,
+   52,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "29",
+   "parma-archive": "25",
+   "turim": "23),"
+  },
+  "capitulo": 14,
+  "pagina": 427
+ },
+ {
+  "chave": "l443:1209:2422",
+  "img": 443,
+  "caixa": [
+   1209,
+   2422,
+   39,
+   29
+  ],
+  "leituras": {
+   "parma-tesseract": "ul",
+   "parma-archive": "ul"
+  },
+  "proposta": "ul",
+  "motivo": "forma de erro de OCR",
+  "capitulo": 14,
+  "pagina": 427
+ },
+ {
+  "chave": "l443:187:2298",
+  "img": 443,
+  "caixa": [
+   187,
+   2298,
+   173,
+   49
+  ],
+  "leituras": {
+   "parma-tesseract": "r-dierit,",
+   "parma-archive": "rdieril,",
+   "vives": "redierit,",
+   "turim": "redierit,"
+  },
+  "capitulo": 14,
+  "pagina": 427
+ },
+ {
+  "chave": "l443:2573:1973",
+  "img": 443,
+  "caixa": [
+   2573,
+   1973,
+   104,
+   26
+  ],
+  "leituras": {
+   "parma-tesseract": "eom.",
+   "parma-archive": "coiu"
+  },
+  "capitulo": 14,
+  "pagina": 427
+ },
+ {
+  "chave": "l443:1589:3211",
+  "img": 443,
+  "caixa": [
+   1589,
+   3211,
+   59,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "11.",
+   "parma-archive": "II.",
+   "vives": "11.",
+   "turim": "li,"
+  },
+  "capitulo": 14,
+  "pagina": 427
+ },
+ {
+  "chave": "l443:1500:3831",
+  "img": 443,
+  "caixa": [
+   1500,
+   3831,
+   237,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "lignoxvuus",
+   "vives": "Hieronymhs,",
+   "turim": "H1irronymus"
+  },
+  "capitulo": 14,
+  "pagina": 427
+ },
+ {
+  "chave": "l444:388:526",
+  "img": 444,
+  "caixa": [
+   388,
+   526,
+   66,
+   42
+  ],
+  "leituras": {
+   "parma-tesseract": "232,",
+   "parma-archive": "22,",
+   "turim": "22,"
+  },
+  "capitulo": 14,
+  "pagina": 428
+ },
+ {
+  "chave": "l444:1228:528",
+  "img": 444,
+  "caixa": [
+   1228,
+   528,
+   166,
+   37
+  ],
+  "leituras": {
+   "parma-tesseract": "ecredetis",
+   "parma-archive": "credetis",
+   "vives": "creditis",
+   "turim": "eredetis"
+  },
+  "capitulo": 14,
+  "pagina": 428
+ },
+ {
+  "chave": "l444:983:2291",
+  "img": 444,
+  "caixa": [
+   983,
+   2291,
+   334,
+   53
+  ],
+  "leituras": {
+   "parma-tesseract": "erucifigentibus,",
+   "parma-archive": "crucifigenlibus,",
+   "vives": "cruciflgentibus,",
+   "turim": "crucifigentibus,"
+  },
+  "capitulo": 14,
+  "pagina": 428
+ },
+ {
+  "chave": "l444:1293:3603",
+  "img": 444,
+  "caixa": [
+   1293,
+   3603,
+   184,
+   53
+  ],
+  "leituras": {
+   "parma-tesseract": "deponct,",
+   "parma-archive": "deponct,",
+   "turim": "deponet,"
+  },
+  "proposta": "deponet,",
+  "motivo": "grafia de outra edição",
+  "capitulo": 14,
+  "pagina": 428
+ },
+ {
+  "chave": "l444:2694:1886",
+  "img": 444,
+  "caixa": [
+   2694,
+   1886,
+   38,
+   44
+  ],
+  "leituras": {
+   "parma-tesseract": "9,",
+   "parma-archive": "3,",
+   "vives": "111,",
+   "turim": "3,"
+  },
+  "capitulo": 14,
+  "pagina": 428
+ },
+ {
+  "chave": "l444:1775:2121",
+  "img": 444,
+  "caixa": [
+   1775,
+   2121,
+   61,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "19.",
+   "parma-archive": "12.",
+   "turim": "12,"
+  },
+  "capitulo": 14,
+  "pagina": 428
+ },
+ {
+  "chave": "l444:2601:3826",
+  "img": 444,
+  "caixa": [
+   2601,
+   3826,
+   252,
+   48
+  ],
+  "leituras": {
+   "parma-tesseract": "praetcreunt",
+   "parma-archive": "praetcreunt",
+   "vives": "pra^tereunt",
+   "turim": "pretereunt"
+  },
+  "proposta": "praetcreunt",
+  "motivo": "palavra desconhecida",
+  "capitulo": 14,
+  "pagina": 428
+ },
+ {
+  "chave": "l445:910:329",
+  "img": 445,
+  "caixa": [
+   910,
+   329,
+   37,
+   46
+  ],
+  "leituras": {
+   "parma-tesseract": "5,",
+   "parma-archive": "3,",
+   "vives": "111,",
+   "turim": "3,"
+  },
+  "capitulo": 14,
+  "pagina": 429
+ },
+ {
+  "chave": "l445:2293:440",
+  "img": 445,
+  "caixa": [
+   2293,
+   440,
+   70,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "///e",
+   "parma-archive": "lUc",
+   "vives": "Ille",
+   "turim": "Ile"
+  },
+  "capitulo": 14,
+  "pagina": 429
+ },
+ {
+  "chave": "l445:2412:1061",
+  "img": 445,
+  "caixa": [
+   2412,
+   1061,
+   208,
+   54
+  ],
+  "leituras": {
+   "parma-tesseract": "Lserymae",
+   "parma-archive": "Lserymae",
+   "vives": "Lacrymae",
+   "turim": "Lacrymea"
+  },
+  "proposta": "Lserymae",
+  "motivo": "palavra desconhecida",
+  "capitulo": 14,
+  "pagina": 429
+ },
+ {
+  "chave": "l445:611:3124",
+  "img": 445,
+  "caixa": [
+   611,
+   3124,
+   180,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "peliissent.",
+   "parma-archive": "pctiissent.",
+   "turim": "petiissent,"
+  },
+  "proposta": "petiissent.",
+  "motivo": "grafia de outra edição",
+  "capitulo": 15,
+  "pagina": 429
+ },
+ {
+  "chave": "l445:257:3526",
+  "img": 445,
+  "caixa": [
+   257,
+   3526,
+   160,
+   42
+  ],
+  "leituras": {
+   "parma-tesseract": "Crucifise",
+   "parma-archive": "Oucifigc",
+   "turim": "Orucifige"
+  },
+  "capitulo": 15,
+  "pagina": 429
+ },
+ {
+  "chave": "l445:425:3573",
+  "img": 445,
+  "caixa": [
+   425,
+   3573,
+   62,
+   30
+  ],
+  "leituras": {
+   "parma-tesseract": "illis",
+   "parma-archive": "ilhs",
+   "turim": "illi"
+  },
+  "capitulo": 15,
+  "pagina": 429
+ },
+ {
+  "chave": "l445:208:3705",
+  "img": 445,
+  "caixa": [
+   208,
+   3705,
+   32,
+   31
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "3.",
+   "turim": "3."
+  },
+  "capitulo": 15,
+  "pagina": 429
+ },
+ {
+  "chave": "l445:1512:3123",
+  "img": 445,
+  "caixa": [
+   1512,
+   3123,
+   30,
+   31
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "5.",
+   "turim": "5."
+  },
+  "capitulo": 15,
+  "pagina": 429
+ },
+ {
+  "chave": "l445:2034:3576",
+  "img": 445,
+  "caixa": [
+   2034,
+   3576,
+   297,
+   32
+  ],
+  "leituras": {
+   "parma-tesseract": "lammasabactani:",
+   "parma-archive": "lanimasahactani:",
+   "turim": "lammasabacthani"
+  },
+  "capitulo": 15,
+  "pagina": 429
+ },
+ {
+  "chave": "l446:2667:284",
+  "img": 446,
+  "caixa": [
+   2667,
+   284,
+   215,
+   68
+  ],
+  "leituras": {
+   "parma-tesseract": "interrogavi'",
+   "parma-archive": "interrogavi",
+   "turim": "interrogavit"
+  },
+  "proposta": "interrogavi",
+  "motivo": "palavra desconhecida",
+  "capitulo": 15,
+  "pagina": 430
+ },
+ {
+  "chave": "l446:526:395",
+  "img": 446,
+  "caixa": [
+   526,
+   395,
+   268,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "Hierosolymam.",
+   "parma-archive": "Hierosolyniam.",
+   "turim": "Jerosolymam."
+  },
+  "capitulo": 15,
+  "pagina": 430
+ },
+ {
+  "chave": "l446:1421:1669",
+  "img": 446,
+  "caixa": [
+   1421,
+   1669,
+   153,
+   46
+  ],
+  "leituras": {
+   "parma-tesseract": "Judaei,",
+   "parma-archive": "Juclaei,",
+   "vives": "Judsei,",
+   "turim": "Judai,"
+  },
+  "capitulo": 15,
+  "pagina": 430
+ },
+ {
+  "chave": "l446:640:2293",
+  "img": 446,
+  "caixa": [
+   640,
+   2293,
+   246,
+   54
+  ],
+  "leituras": {
+   "parma-tesseract": "juulcaverit.",
+   "parma-archive": "jutiicaverit.",
+   "vives": "judicaverit.",
+   "turim": "judicayerit."
+  },
+  "proposta": "judicaverit.",
+  "motivo": "grafia de outra edição",
+  "capitulo": 15,
+  "pagina": 430
+ },
+ {
+  "chave": "l446:1430:2409",
+  "img": 446,
+  "caixa": [
+   1430,
+   2409,
+   36,
+   47
+  ],
+  "leituras": {
+   "parma-tesseract": "5,",
+   "parma-archive": "3,",
+   "vives": "111,",
+   "turim": "3,"
+  },
+  "capitulo": 15,
+  "pagina": 430
+ },
+ {
+  "chave": "l446:1355:2522",
+  "img": 446,
+  "caixa": [
+   1355,
+   2522,
+   65,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "25:",
+   "parma-archive": "2o:",
+   "vives": "xxin",
+   "turim": "23:"
+  },
+  "capitulo": 15,
+  "pagina": 430
+ },
+ {
+  "chave": "l446:967:3091",
+  "img": 446,
+  "caixa": [
+   967,
+   3091,
+   57,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "(tà.",
+   "parma-archive": "ila",
+   "turim": "ite"
+  },
+  "capitulo": 15,
+  "pagina": 430
+ },
+ {
+  "chave": "l446:483:3603",
+  "img": 446,
+  "caixa": [
+   483,
+   3603,
+   191,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "liberaudi",
+   "parma-archive": "liberaudi",
+   "vives": "libcrandi",
+   "turim": "Jiberandi"
+  },
+  "proposta": "liberaudi",
+  "motivo": "palavra desconhecida",
+  "capitulo": 15,
+  "pagina": 430
+ },
+ {
+  "chave": "l446:1971:1155",
+  "img": 446,
+  "caixa": [
+   1971,
+   1155,
+   246,
+   46
+  ],
+  "leituras": {
+   "parma-tesseract": "coneitando;",
+   "parma-archive": "coneitando;",
+   "vives": "concitando;",
+   "turim": "conci-tando;"
+  },
+  "proposta": "coneitando;",
+  "motivo": "palavra desconhecida",
+  "capitulo": 15,
+  "pagina": 430
+ },
+ {
+  "chave": "l446:2277:2529",
+  "img": 446,
+  "caixa": [
+   2277,
+   2529,
+   62,
+   32
+  ],
+  "leituras": {
+   "parma-tesseract": "twr"
+  },
+  "proposta": "twr",
+  "motivo": "palavra desconhecida",
+  "capitulo": 15,
+  "pagina": 430
+ },
+ {
+  "chave": "l446:2345:2521",
+  "img": 446,
+  "caixa": [
+   2345,
+   2521,
+   100,
+   46
+  ],
+  "leituras": {
+   "parma-tesseract": "bain,"
+  },
+  "proposta": "bain,",
+  "motivo": "palavra desconhecida",
+  "capitulo": 15,
+  "pagina": 430
+ },
+ {
+  "chave": "l446:1895:2635",
+  "img": 446,
+  "caixa": [
+   1895,
+   2635,
+   308,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "WaeretJudaels"
+  },
+  "proposta": "WaeretJudaels",
+  "motivo": "palavra desconhecida",
+  "capitulo": 15,
+  "pagina": 430
+ },
+ {
+  "chave": "l447:237:418",
+  "img": 447,
+  "caixa": [
+   237,
+   418,
+   46,
+   36
+  ],
+  "leituras": {
+   "parma-tesseract": "A4/",
+   "parma-archive": "At",
+   "turim": "Aé"
+  },
+  "capitulo": 15,
+  "pagina": 431
+ },
+ {
+  "chave": "l447:1246:488",
+  "img": 447,
+  "caixa": [
+   1246,
+   488,
+   54,
+   80
+  ],
+  "leituras": {
+   "parma-tesseract": "\"gi",
+   "parma-archive": "re"
+  },
+  "capitulo": 15,
+  "pagina": 431
+ },
+ {
+  "chave": "l447:133:528",
+  "img": 447,
+  "caixa": [
+   133,
+   528,
+   205,
+   50
+  ],
+  "leituras": {
+   "parma-tesseract": "spondent:",
+   "parma-archive": "spondcnt:",
+   "vives": "nonrespondent",
+   "turim": "respondent;"
+  },
+  "capitulo": 15,
+  "pagina": 431
+ },
+ {
+  "chave": "l447:209:1830",
+  "img": 447,
+  "caixa": [
+   209,
+   1830,
+   36,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "5.",
+   "turim": "3."
+  },
+  "capitulo": 15,
+  "pagina": 431
+ },
+ {
+  "chave": "l447:677:2122",
+  "img": 447,
+  "caixa": [
+   677,
+   2122,
+   34,
+   31
+  ],
+  "leituras": {
+   "parma-tesseract": "e£",
+   "parma-archive": "et",
+   "vives": "et",
+   "turim": "eé"
+  },
+  "capitulo": 15,
+  "pagina": 431
+ },
+ {
+  "chave": "l447:2238:825",
+  "img": 447,
+  "caixa": [
+   2238,
+   825,
+   87,
+   26
+  ],
+  "leituras": {
+   "parma-tesseract": "eum",
+   "parma-archive": "ciim"
+  },
+  "capitulo": 15,
+  "pagina": 431
+ },
+ {
+  "chave": "l447:1926:3418",
+  "img": 447,
+  "caixa": [
+   1926,
+   3418,
+   114,
+   51
+  ],
+  "leituras": {
+   "parma-tesseract": "Ruffi,",
+   "parma-archive": "Ruffi,",
+   "vives": "Rufi,",
+   "turim": "Rui,"
+  },
+  "proposta": "Ruffi,",
+  "motivo": "palavra desconhecida",
+  "capitulo": 15,
+  "pagina": 431
+ },
+ {
+  "chave": "l448:436:1074",
+  "img": 448,
+  "caixa": [
+   436,
+   1074,
+   311,
+   54
+  ],
+  "leituras": {
+   "parma-tesseract": "Hlierosolymita,",
+   "parma-archive": "llierosolyuiiia,",
+   "vives": "Hierosolymita,",
+   "turim": "Jerosolymita,"
+  },
+  "capitulo": 15,
+  "pagina": 432
+ },
+ {
+  "chave": "l448:1357:1146",
+  "img": 448,
+  "caixa": [
+   1357,
+   1146,
+   91,
+   25
+  ],
+  "leituras": {
+   "parma-tesseract": "euin",
+   "parma-archive": "euin",
+   "vives": "eum",
+   "turim": "eum"
+  },
+  "capitulo": 15,
+  "pagina": 432
+ },
+ {
+  "chave": "l448:553:3011",
+  "img": 448,
+  "caixa": [
+   553,
+   3011,
+   179,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "laethalis",
+   "parma-archive": "lacthalis",
+   "vives": "succuslaethalispomi",
+   "turim": "Jethalis"
+  },
+  "capitulo": 15,
+  "pagina": 432
+ },
+ {
+  "chave": "l448:2625:1529",
+  "img": 448,
+  "caixa": [
+   2625,
+   1529,
+   158,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "sub!imi",
+   "parma-archive": "subluni",
+   "vives": "subhmi",
+   "turim": "sublimi"
+  },
+  "capitulo": 15,
+  "pagina": 432
+ },
+ {
+  "chave": "l448:2463:2951",
+  "img": 448,
+  "caixa": [
+   2463,
+   2951,
+   98,
+   51
+  ],
+  "leituras": {
+   "parma-tesseract": "19",
+   "parma-archive": "15).",
+   "vives": "xiii.",
+   "turim": "13)."
+  },
+  "capitulo": 15,
+  "pagina": 432
+ },
+ {
+  "chave": "l449:319:480",
+  "img": 449,
+  "caixa": [
+   319,
+   480,
+   72,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "hae",
+   "parma-archive": "hae",
+   "vives": "hae",
+   "turim": "he"
+  },
+  "proposta": "hae",
+  "motivo": "forma de erro de OCR",
+  "capitulo": 15,
+  "pagina": 433
+ },
+ {
+  "chave": "l449:139:929",
+  "img": 449,
+  "caixa": [
+   139,
+   929,
+   110,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "eum?",
+   "parma-archive": "eumt",
+   "vives": "euml",
+   "turim": "ewm?"
+  },
+  "capitulo": 15,
+  "pagina": 433
+ },
+ {
+  "chave": "l449:490:2693",
+  "img": 449,
+  "caixa": [
+   490,
+   2693,
+   86,
+   27
+  ],
+  "leituras": {
+   "parma-tesseract": "nov.",
+   "parma-archive": "nov.",
+   "vives": "ctnov.",
+   "turim": "novi"
+  },
+  "proposta": "nov.",
+  "motivo": "forma de erro de OCR",
+  "capitulo": 15,
+  "pagina": 433
+ },
+ {
+  "chave": "l449:820:2350",
+  "img": 449,
+  "caixa": [
+   820,
+   2350,
+   258,
+   35
+  ],
+  "leituras": {
+   "parma-tesseract": "eonverteret,",
+   "parma-archive": "converleret,",
+   "vives": "converteret,",
+   "turim": "conyerteret,"
+  },
+  "capitulo": 15,
+  "pagina": 433
+ },
+ {
+  "chave": "l449:610:2680",
+  "img": 449,
+  "caixa": [
+   610,
+   2680,
+   251,
+   53
+  ],
+  "leituras": {
+   "parma-tesseract": "testamen.",
+   "parma-archive": "teslamen.",
+   "vives": "tcstamen.",
+   "turim": "testament,"
+  },
+  "capitulo": 15,
+  "pagina": 433
+ },
+ {
+  "chave": "l449:152:3129",
+  "img": 449,
+  "caixa": [
+   152,
+   3129,
+   37,
+   47
+  ],
+  "leituras": {
+   "parma-tesseract": "9,",
+   "parma-archive": "5,",
+   "vives": "III,",
+   "turim": "3,"
+  },
+  "capitulo": 15,
+  "pagina": 433
+ },
+ {
+  "chave": "l449:1251:3527",
+  "img": 449,
+  "caixa": [
+   1251,
+   3527,
+   66,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "Ju."
+  },
+  "proposta": "Ju.",
+  "motivo": "forma de erro de OCR",
+  "capitulo": 15,
+  "pagina": 433
+ },
+ {
+  "chave": "l449:343:3129",
+  "img": 449,
+  "caixa": [
+   343,
+   3129,
+   47,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "15",
+   "parma-archive": "15",
+   "turim": "13)."
+  },
+  "capitulo": 15,
+  "pagina": 433
+ },
+ {
+  "chave": "l449:2511:597",
+  "img": 449,
+  "caixa": [
+   2511,
+   597,
+   86,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "perduetus",
+   "parma-archive": "perduclus",
+   "vives": "perchictus",
+   "turim": "perductus"
+  },
+  "proposta": "perductus",
+  "motivo": "grafia de outra edição",
+  "capitulo": 15,
+  "pagina": 433
+ },
+ {
+  "chave": "l449:2499:924",
+  "img": 449,
+  "caixa": [
+   2499,
+   924,
+   51,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "26",
+   "parma-archive": "20",
+   "turim": "26):"
+  },
+  "capitulo": 15,
+  "pagina": 433
+ },
+ {
+  "chave": "l449:2529:1718",
+  "img": 449,
+  "caixa": [
+   2529,
+   1718,
+   78,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "Hae",
+   "parma-archive": "Hae",
+   "vives": "Hae",
+   "turim": "He"
+  },
+  "proposta": "Hae",
+  "motivo": "forma de erro de OCR",
+  "capitulo": 15,
+  "pagina": 433
+ },
+ {
+  "chave": "l449:1536:3865",
+  "img": 449,
+  "caixa": [
+   1536,
+   3865,
+   37,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "turim": "5."
+  },
+  "capitulo": 15,
+  "pagina": 433
+ },
+ {
+  "chave": "l450:406:2554",
+  "img": 450,
+  "caixa": [
+   406,
+   2554,
+   305,
+   47
+  ],
+  "leituras": {
+   "parma-tesseract": "deelinaverunt,",
+   "parma-archive": "declinaverunt,",
+   "vives": "dechnaverunt,",
+   "turim": "declinayerunt,"
+  },
+  "capitulo": 15,
+  "pagina": 434
+ },
+ {
+  "chave": "l450:353:2612",
+  "img": 450,
+  "caixa": [
+   353,
+   2612,
+   62,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": ")5:",
+   "parma-archive": "15:",
+   "vives": "xin",
+   "turim": "18;"
+  },
+  "capitulo": 15,
+  "pagina": 434
+ },
+ {
+  "chave": "l450:655:3637",
+  "img": 450,
+  "caixa": [
+   655,
+   3637,
+   37,
+   47
+  ],
+  "leituras": {
+   "parma-tesseract": "5,",
+   "parma-archive": "3,",
+   "turim": "8,"
+  },
+  "capitulo": 15,
+  "pagina": 434
+ },
+ {
+  "chave": "l451:169:622",
+  "img": 451,
+  "caixa": [
+   169,
+   622,
+   64,
+   38
+  ],
+  "leituras": {
+   "parma-tesseract": "25:",
+   "parma-archive": "^o:",
+   "turim": "23:"
+  },
+  "capitulo": 15,
+  "pagina": 435
+ },
+ {
+  "chave": "l451:577:3669",
+  "img": 451,
+  "caixa": [
+   577,
+   3669,
+   51,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "59.",
+   "parma-archive": "33",
+   "vives": "xxxv",
+   "turim": "35"
+  },
+  "capitulo": 15,
+  "pagina": 435
+ },
+ {
+  "chave": "l451:2549:1750",
+  "img": 451,
+  "caixa": [
+   2549,
+   1750,
+   91,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "HHierolymam.",
+   "parma-archive": "Hierolymam.",
+   "vives": "Hierosolymam.",
+   "turim": "Jerosolymam."
+  },
+  "proposta": "Hierosolymam.",
+  "motivo": "grafia de outra edição",
+  "capitulo": 15,
+  "pagina": 435
+ },
+ {
+  "chave": "l452:478:368",
+  "img": 452,
+  "caixa": [
+   478,
+   368,
+   253,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "Arizathaea",
+   "parma-archive": "Arirnalhaea",
+   "vives": "Arimathsea.",
+   "turim": "Arimathwa)."
+  },
+  "capitulo": 15,
+  "pagina": 436
+ },
+ {
+  "chave": "l452:1434:1840",
+  "img": 452,
+  "caixa": [
+   1434,
+   1840,
+   129,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "Pontificalibus",
+   "parma-archive": "Pontiticahbus",
+   "vives": "Pontificahbus",
+   "turim": "Pontificalibus"
+  },
+  "capitulo": 15,
+  "pagina": 436
+ },
+ {
+  "chave": "l452:658:2065",
+  "img": 452,
+  "caixa": [
+   658,
+   2065,
+   132,
+   53
+  ],
+  "leituras": {
+   "parma-tesseract": "pesuit.",
+   "parma-archive": "pesuil",
+   "vives": "posuit",
+   "turim": "poswit"
+  },
+  "capitulo": 15,
+  "pagina": 436
+ },
+ {
+  "chave": "l452:2804:3719",
+  "img": 452,
+  "caixa": [
+   2804,
+   3719,
+   57,
+   21
+  ],
+  "leituras": {
+   "parma-tesseract": "au:",
+   "parma-archive": "au"
+  },
+  "proposta": "au:",
+  "motivo": "forma de erro de OCR",
+  "capitulo": 16,
+  "pagina": 436
+ },
+ {
+  "chave": "l452:1759:3483",
+  "img": 452,
+  "caixa": [
+   1759,
+   3483,
+   30,
+   32
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "3.",
+   "turim": "3."
+  },
+  "capitulo": 16,
+  "pagina": 436
+ },
+ {
+  "chave": "l453:1210:1022",
+  "img": 453,
+  "caixa": [
+   1210,
+   1022,
+   108,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "praeoceupante",
+   "parma-archive": "praeoccupanle",
+   "vives": "prse.occupante",
+   "turim": "preoccupante"
+  },
+  "capitulo": 16,
+  "pagina": 437
+ },
+ {
+  "chave": "l453:764:2304",
+  "img": 453,
+  "caixa": [
+   764,
+   2304,
+   37,
+   49
+  ],
+  "leituras": {
+   "parma-tesseract": "5,",
+   "parma-archive": "3,",
+   "vives": "III,",
+   "turim": "8,"
+  },
+  "capitulo": 16,
+  "pagina": 437
+ },
+ {
+  "chave": "l454:718:2178",
+  "img": 454,
+  "caixa": [
+   718,
+   2178,
+   147,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "audiit",
+   "parma-archive": "audi\\it",
+   "vives": "audivitnec",
+   "turim": "audivit,"
+  },
+  "proposta": "audiit",
+  "motivo": "palavra desconhecida",
+  "capitulo": 16,
+  "pagina": 438
+ },
+ {
+  "chave": "l454:2778:709",
+  "img": 454,
+  "caixa": [
+   2778,
+   709,
+   112,
+   40
+  ],
+  "leituras": {
+   "parma-tesseract": "diseipulatu,",
+   "parma-archive": "discijnilaiu,",
+   "vives": "discipuiata",
+   "turim": "discipulatu,"
+  },
+  "capitulo": 16,
+  "pagina": 438
+ },
+ {
+  "chave": "l454:2579:1100",
+  "img": 454,
+  "caixa": [
+   2579,
+   1100,
+   37,
+   46
+  ],
+  "leituras": {
+   "parma-tesseract": "5,",
+   "parma-archive": "3,",
+   "vives": "III,",
+   "turim": "8,"
+  },
+  "capitulo": 16,
+  "pagina": 438
+ },
+ {
+  "chave": "l454:1723:2008",
+  "img": 454,
+  "caixa": [
+   1723,
+   2008,
+   320,
+   52
+  ],
+  "leituras": {
+   "parma-tesseract": "praedietionem.",
+   "parma-archive": "praediclionem.",
+   "vives": "praedictionem.",
+   "turim": "preedictionem,"
+  },
+  "capitulo": 16,
+  "pagina": 438
+ },
+ {
+  "chave": "l454:2409:3713",
+  "img": 454,
+  "caixa": [
+   2409,
+   3713,
+   281,
+   45
+  ],
+  "leituras": {
+   "parma-tesseract": "praeparasset;",
+   "parma-archive": "praeparasset;",
+   "vives": "praiveniensprseparasset,",
+   "turim": "praparasset;"
+  },
+  "proposta": "praeparasset;",
+  "motivo": "palavra desconhecida",
+  "capitulo": 16,
+  "pagina": 438
+ },
+ {
+  "chave": "l455:430:1275",
+  "img": 455,
+  "caixa": [
+   430,
+   1275,
+   37,
+   46
+  ],
+  "leituras": {
+   "parma-tesseract": "3,",
+   "parma-archive": "5,",
+   "vives": "III,",
+   "turim": "8,"
+  },
+  "capitulo": 16,
+  "pagina": 439
+ },
+ {
+  "chave": "l455:1598:2860",
+  "img": 455,
+  "caixa": [
+   1598,
+   2860,
+   176,
+   41
+  ],
+  "leituras": {
+   "parma-tesseract": "coloniae",
+   "parma-archive": "coloniae",
+   "vives": "colonia;",
+   "turim": "coloniew"
+  },
+  "proposta": "coloniae",
+  "motivo": "palavra desconhecida",
+  "capitulo": 16,
+  "pagina": 439
+ },
+ {
+  "chave": "l456:1085:901",
+  "img": 456,
+  "caixa": [
+   1085,
+   901,
+   64,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "55:",
+   "parma-archive": "33:",
+   "vives": "xxxiii:",
+   "turim": "83:"
+  },
+  "capitulo": 16,
+  "pagina": 440
+ },
+ {
+  "chave": "l456:482:1069",
+  "img": 456,
+  "caixa": [
+   482,
+   1069,
+   37,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "9.",
+   "parma-archive": "3.",
+   "turim": "3."
+  },
+  "capitulo": 16,
+  "pagina": 440
+ },
+ {
+  "chave": "l456:711:2150",
+  "img": 456,
+  "caixa": [
+   711,
+   2150,
+   36,
+   47
+  ],
+  "leituras": {
+   "parma-tesseract": "5,",
+   "parma-archive": "5,",
+   "turim": "3,"
+  },
+  "capitulo": 16,
+  "pagina": 440
+ },
+ {
+  "chave": "l456:2366:3453",
+  "img": 456,
+  "caixa": [
+   2366,
+   3453,
+   224,
+   46
+  ],
+  "leituras": {
+   "parma-tesseract": "erediderit,",
+   "parma-archive": "credideril,",
+   "turim": "con»"
+  },
+  "capitulo": 16,
+  "pagina": 440
+ },
+ {
+  "chave": "l457:891:768",
+  "img": 457,
+  "caixa": [
+   891,
+   768,
+   90,
+   54
+  ],
+  "leituras": {
+   "parma-tesseract": "(99",
+   "parma-archive": "29",
+   "turim": "(29"
+  },
+  "capitulo": 16,
+  "pagina": 441
+ },
+ {
+  "chave": "l457:2280:998",
+  "img": 457,
+  "caixa": [
+   2280,
+   998,
+   331,
+   46
+  ],
+  "leituras": {
+   "parma-tesseract": "positusstantem",
+   "parma-archive": "positusstantem",
+   "turim": "positus"
+  },
+  "proposta": "positusstantem",
+  "motivo": "palavra desconhecida",
+  "capitulo": 16,
+  "pagina": 441
+ },
+ {
+  "chave": "l457:1736:1903",
+  "img": 457,
+  "caixa": [
+   1736,
+   1903,
+   66,
+   39
+  ],
+  "leituras": {
+   "parma-tesseract": "/l/j",
+   "parma-archive": "////",
+   "turim": "Illi"
+  },
+  "capitulo": 16,
+  "pagina": 441
+ },
+ {
+  "chave": "l457:2570:3669",
+  "img": 457,
+  "caixa": [
+   2570,
+   3669,
+   41,
+   56
+  ],
+  "leituras": {
+   "parma-tesseract": "o",
+   "turim": "opera"
+  },
+  "capitulo": 16,
+  "pagina": 441
+ },
+ {
+  "chave": "l457:1550:3719",
+  "img": 457,
+  "caixa": [
+   1550,
+   3719,
+   330,
+   42
+  ],
+  "leituras": {
+   "parma-tesseract": "confirmenturet",
+   "parma-archive": "confirmenluret",
+   "vives": "confirmenhabitatin",
+   "turim": "et"
+  },
+  "capitulo": 16,
+  "pagina": 441
+ }
+]
