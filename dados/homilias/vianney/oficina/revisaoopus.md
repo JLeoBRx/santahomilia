@@ -51,7 +51,7 @@ itens; as revisões desses ciclos, abaixo, seguem esse formato.
 | 6 | v59 a v68 (lote de 10, fluxo novo) | preparado e autorizado pelo responsável em 2026-12-22 («Aprovar e seguir ciclo 6»); entregue pelo tradutor; revisão do lote (2026-12-22): APROVADO PARA FECHAMENTO, os dez, com 178 correções aplicadas pelo revisor; os dez fechados pelo revisor em 2026-12-22, um sermão por commit; aprovado pelo responsável em 2026-12-22 («Aprovar ciclo 7») |
 | 7 | v69 a v78 (lote de 10, fluxo novo) | preparado e autorizado pelo responsável em 2026-12-22 («Aprovar ciclo 7»); entregue pelo tradutor; revisão do lote (2026-12-22): APROVADO PARA FECHAMENTO, os dez, com 126 correções aplicadas pelo revisor; os dez fechados pelo revisor em 2026-12-22, um sermão por commit; aprovado pelo responsável em 2026-12-22 («Aprovar ciclo 8») |
 | 8 | v79 a v85 (lote de 7, fluxo novo) | preparado e autorizado pelo responsável em 2026-12-22 («Aprovar ciclo 8»); entregue pelo tradutor; revisão do lote (2026-12-23): APROVADO PARA FECHAMENTO, os sete, com 79 correções aplicadas pelo revisor; os sete fechados pelo revisor em 2026-12-23 (`portugues/`, `revisao-traducao/`, entradas no diário oficial), um sermão por commit; aprovado pelo responsável em 2026-12-23 («Aprovar ciclo 9») |
-| 9 | v01 a v04 e os dois textos de abertura da edição de 1893 (lote de 6, fluxo novo) | preparado e autorizado pelo responsável em 2026-12-23 («Aprovar ciclo 9»); entregue pelo tradutor; revisão do lote (2026-12-23): APROVADO PARA FECHAMENTO, os seis, com 103 correções aplicadas pelo revisor; fechamento em andamento (revisor, um texto por commit) |
+| 9 | v01 a v04 e os dois textos de abertura da edição de 1893 (lote de 6, fluxo novo) | preparado e autorizado pelo responsável em 2026-12-23 («Aprovar ciclo 9»); entregue pelo tradutor; revisão do lote (2026-12-23): APROVADO PARA FECHAMENTO, os seis, com 103 correções aplicadas pelo revisor; os seis fechados pelo revisor em 2026-12-23 (`portugues/`, `revisao-traducao/`, entradas no diário oficial), um texto por commit; aguarda a avaliação do responsável |
 
 ## Próxima tarefa
 
@@ -65,9 +65,15 @@ quatro sermões na ordem; depois o prefácio (`v00-prefacio-1893`) e, por
 abertura vêm antes, mas os sermões seguem o método de sempre e os textos de
 abertura pedem os pontos 6 a 10 abaixo.
 
-**Situação (2026-12-23):** entregue pelo tradutor e revisado. A revisão está
-em «Revisão (lote v01 a v04 e textos de abertura)», no fim deste arquivo,
-com as lições do lote. O revisor fecha os seis, um texto por commit.
+**Situação (2026-12-23):** entregue pelo tradutor, revisado e fechado: os
+seis estão em `portugues/`, com a conferência em `revisao-traducao/` e a
+entrada no diário oficial. A revisão está em «Revisão (lote v01 a v04 e
+textos de abertura)», no fim deste arquivo, com as lições do lote. Com este
+lote, a tradução está completa: os 85 sermões e os dois textos de abertura
+da edição de 1893. Não há próximo lote; a integração ao site (2-02) e a
+distribuição no calendário (Etapa 3) dependem da autorização do
+responsável. No v04 §22, o «!OO jours» do texto francês aguarda a decisão
+do responsável (a imagem de 1883 traz «100 jours»).
 
 **Como nos ciclos 4 a 8** (instruções, seções 1, 2, 9 e 11): você traduz os
 seis, um por um, cada um com commit e push, e para no fim do lote. O
@@ -4792,7 +4798,7 @@ conferidos só com o texto francês de trabalho.
 
 #### Lições do lote
 
-Este é o último lote da tradução: com ele, os 81 sermões e os dois textos de
+Este é o último lote da tradução: com ele, os 85 sermões e os dois textos de
 abertura estão traduzidos. As lições ficam registradas para uma revisão
 futura e não substituem as dos ciclos 4 a 8. Os exemplos são deste lote.
 
