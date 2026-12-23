@@ -412,7 +412,8 @@ def indicacao(ts, i):
             fecha_adiante = any(')' in x['txt'] or x.get('fecha') for x in adiante)
             if prof <= 0 or (t.get('fecha') and not fecha_adiante):
                 break
-            if k < len(ts) and k - inicio >= 2 and re.search(r'[\.\?]$', t['txt']) and \
+            # depois de «sup.» vem o lema citado, com maiúscula («sup. «Et filii ejus ibant...» cap. 8...)»)
+            if k < len(ts) and k - inicio >= 2 and re.search(r'[\.\?]$', t['txt']) and t['nucleo'] != 'sup' and \
                     ts[k]['nucleo'][:1].isupper() and not ABREV.match(ts[k]['txt']) and \
                     ts[k]['nucleo'] not in INDICACAO_INICIO and numero(ts[k]) is None and not fecha_adiante:
                 break  # fim de frase e palavra maiúscula: começa o trecho (o «)» se perdeu)

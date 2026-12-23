@@ -1,31 +1,31 @@
 {
  "estatisticas": {
-  "so_a_base": 818,
-  "decisao": 584,
-  "unanime": 75678,
-  "maioria": 15856,
-  "pontuacao": 2801,
-  "lexico": 264,
+  "so_a_base": 815,
+  "decisao": 677,
+  "unanime": 75656,
+  "maioria": 15830,
+  "pontuacao": 2796,
+  "lexico": 263,
   "autor": 1410,
-  "parma_no_empate": 67,
+  "parma_no_empate": 66,
   "erro_comum_de_parma": 147,
   "acrescentada": 6,
-  "duvida": 362,
-  "virgula": 126,
+  "duvida": 327,
+  "virgula": 125,
   "ponto_tirado": 50,
   "ponto_da_abreviatura": 1,
-  "caixa_no_meio": 14,
+  "caixa_no_meio": 13,
   "fecho_repetido": 28,
   "mare_marc": 5,
   "metade_tirada": 17,
   "tirada": 393
  },
  "decisoes": {
-  "registradas": 584,
-  "aplicadas": 584,
+  "registradas": 677,
+  "aplicadas": 677,
   "sem_lugar": []
  },
- "duvidas_pendentes": 713,
+ "duvidas_pendentes": 632,
  "divisao": {
   "0": {
    "avisos": [
@@ -379,17 +379,6 @@
    "outras": {
     "vives": "ei:",
     "turim": "ei:"
-   },
-   "regra": "parma_no_empate",
-   "capitulo": 8,
-   "pagina": 382
-  },
-  {
-   "chave": "l398:2376:1612",
-   "texto": "n",
-   "outras": {
-    "vives": "in",
-    "turim": "in"
    },
    "regra": "parma_no_empate",
    "capitulo": 8,
