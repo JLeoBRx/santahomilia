@@ -4099,10 +4099,32 @@
   },
   "etapa_3": {
    "nome": "Distribuição no calendário",
-   "estado": "planejada: depois da tradução (Etapa 2)",
+   "estado": "em andamento: iniciada em 2026-12-23; estudo (3-01) concluído em 2026-12-23 (ESTUDO-DISTRIBUICAO.md); aguarda as decisões do responsável (P1 a P10); nada aplicado ao site",
    "decidida_em": "2026-12-21",
    "criterio": "Pela ocasião para a qual o sermão foi pregado, registrada na edição: «qual homilia Vianney trazia para aquele dia. E achar a correspondência.» O sermão vai para a celebração do seu título, mesmo que trate de outro assunto: «este era Dia de Santo Estevão, mas ele falava de Maria, mas aqui está registrado que foi pregado em dia de Santo Estevão, então vai para Santo Estevão.» Nenhuma correspondência só pelo assunto: «Ir só pelo contexto: fala de Pecado, então vamos colocar aqui .. não faremos.»",
-   "a_estudar": "a correspondência atual dos dias que não existem mais com as mesmas leituras (domingos depois da Epifania e de Pentecostes, Septuagésima, Sexagésima, festas suprimidas ou mudadas) e o lugar dos sermões sem ocasião (sacramentos, inéditos)"
+   "a_estudar": "a correspondência atual dos dias que não existem mais com as mesmas leituras (domingos depois da Epifania e de Pentecostes, Septuagésima, Sexagésima, festas suprimidas ou mudadas) e o lugar dos sermões sem ocasião (sacramentos, inéditos)",
+   "historico_do_estado": [
+    "planejada: depois da tradução (Etapa 2)"
+   ],
+   "iniciada_em": "2026-12-23",
+   "tarefas": [
+    {
+     "id": "3-01",
+     "nome": "Estudo da distribuição no calendário",
+     "autorizacao": "«Iniciar estudo Etapa 3» (responsável, 2026-12-23), em resposta à pergunta «Autoriza começar pelo estudo da distribuição no calendário (Etapa 3)?», depois da aprovação do ciclo 9 da tradução.",
+     "dados": "estudo-distribuicao.json",
+     "estudo": "ESTUDO-DISTRIBUICAO.md",
+     "ferramenta": "ferramentas/homilias/vianney/estudo_distribuicao.mjs (gerar, conferir)",
+     "resultado": {
+      "classes": "A 16 (a mesma celebração existe hoje), B 9 (domingos do Advento e da Quaresma com o mesmo nome), B2 5 (o mesmo domingo com outro nome ou número), C 39 (domingos que não existem mais, de 26 domingos antigos), D 7 (festas mudadas, suprimidas ou sem data), E 9 (sem ocasião)",
+      "leitura": "Evangelho de 37 domingos antigos pelo Missal Romano de 1962 (archive.org, missale-romanum-1962), com início e fim conferidos na Vulgata Clementina; correspondência com as leituras de hoje pelos limiares do site (os de São Gregório e de Santo Antônio): os 26 domingos antigos da classe C têm todos ao menos um dia de hoje",
+      "limite": "não se conferiu um missal do tempo de Vianney nem o uso da diocese de Belley; proposto conferir antes da aplicação, se o critério pela leitura for aprovado",
+      "decisoes_pendentes": "P1 a P10, com uma recomendação cada"
+     },
+     "situacao": "concluída em 2026-12-23; aguarda as decisões do responsável",
+     "concluida_em": "2026-12-23"
+    }
+   ]
   }
  },
  "historico": [
