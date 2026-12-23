@@ -492,6 +492,9 @@ def votar(base, outras, lex, freq, decisoes):
             t['txt'], t['nucleo'] = t['txt'].lower(), t['nucleo'].lower()
             est['caixa_no_meio'] += 1
     texto, tirados = tirar_sobras(texto, lex)
+    texto, metades = tirar_metades(texto, lex)
+    tirados += metades
+    est['metade_tirada'] += len(metades)
     TIRADAS[:] = tirados
     est['tirada'] = len(tirados)
     # também vão para a conferência na imagem: a grafia tomada de Vivès ou Turim que não é palavra do léxico, nem é a
@@ -560,6 +563,31 @@ ABREV_COM_PONTO = {'comment', 'comm', 'commen', 'com', 'vet', 'veter', 'marc', '
 TIRADAS = []  # as palavras que tirar_sobras tirou na última votação
 POUCO_CONHECIDAS = {'eum', 'mare'}  # tiradas do léxico (LIXO) por serem leituras erradas de «cum» e «Marc.», mas palavras
 RODAPE_SOBRA = re.compile(r'^(\(?\d{1,2}\)|A[lL]\.|\d{1,2})$')
+
+
+def tirar_metades(texto, lex):
+    """tira a segunda metade da palavra partida no fim da linha que ficou sozinha: o OCR de Parma leu mal o hífen
+    («aufee» + «retur»), a votação pôs no lugar da primeira metade a palavra inteira de Vivès e Turim («auferetur»), e
+    a segunda metade, no começo da linha seguinte, sobrou"""
+    fora = []
+    out = []
+    for k, t in enumerate(texto):
+        u = out[-1] if out else None
+        if u is not None and t.get('regra') not in ('decisao',) and u.get('linha') != t.get('linha') and \
+                u['img'] == t['img'] and len(t['nucleo']) >= 2 and t['nucleo'][0].islower():
+            nu, nt = L.normalizar(u['nucleo']), L.normalizar(t['nucleo'])
+            nb = L.normalizar(L.nucleo(u.get('bruto', '')))
+            if nu.endswith(nt) and len(nu) > len(nt) + 1 and nb != nu and \
+                    (nt not in lex or difflib.SequenceMatcher(None, nb + nt, nu).ratio() >= 0.85):
+                fora.append(dict(t, tirada='metade de palavra partida'))
+                # o sinal do fim da palavra é o que vem depois da segunda metade; o que a primeira trazia era o hífen
+                # mal lido («discume»»)
+                fim_t = re.search(r'[^\w]*$', t['txt']).group(0)
+                corpo = re.sub(r'[^\w]+$', '', u['txt'])
+                out[-1] = dict(u, txt=corpo + fim_t)
+                continue
+        out.append(t)
+    return out, fora
 
 
 def tirar_sobras(texto, lex):

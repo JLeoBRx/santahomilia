@@ -81,7 +81,7 @@ def suspeitas_da_indicacao(ind_ts, texto_ind):
             continue
         txt, n = t['txt'], L.normalizar(t['nucleo'])
         motivo = None
-        if re.search(r"[^A-Za-zÀ-ÿ0-9 .,;:()'«»\-]", txt):
+        if re.search(r"[^A-Za-zÀ-ÿ0-9 .,;:?()'«»\-]", txt):  # o «?» vem das palavras do Evangelho citadas
             motivo = 'sinal estranho'
         elif n == 'mare':
             motivo = '«Mare» por «Marc.»'
@@ -395,7 +395,12 @@ def indicacao(ts, i):
             prof += t['txt'].count('(') - t['txt'].count(')')
             k += 1
             # o «)» que a base traz logo adiante vale mais que o fecho das outras leituras
-            fecha_adiante = any(')' in x['txt'] or x.get('fecha') for x in ts[k:k + 6])
+            adiante = []
+            for x in ts[k:k + 10]:
+                if '(' in x['txt']:
+                    break  # outra indicação: o fecho dela não é desta
+                adiante.append(x)
+            fecha_adiante = any(')' in x['txt'] or x.get('fecha') for x in adiante)
             if prof <= 0 or (t.get('fecha') and not fecha_adiante):
                 break
             if k < len(ts) and k - inicio >= 2 and re.search(r'[\.\?]$', t['txt']) and \
