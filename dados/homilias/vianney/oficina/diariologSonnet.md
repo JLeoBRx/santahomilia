@@ -24683,3 +24683,203 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
 - Lote v01 a v04 e textos de abertura: este texto está entregue; os seguintes seguem sem interrupção.
 - Entregue para revisão.
+
+## v00-prefacio-1893 — Prefácio da edição de 1893 (ciclo 9)
+
+### A. Ficha
+
+- Texto de abertura da edição de 1893 v00-prefacio-1893 (não é sermão: sem tomo e sem ordem); tarefa 2-18 (o registro é feito pelo revisor, não por mim).
+- Rascunho: `oficina/rascunhos/v00-prefacio-1893.txt`. Especificação: `oficina/especificacoes/v00-prefacio-1893.json`.
+- Tamanho (só parágrafos): 11 parágrafos; francês 831 palavras, português 776 (razão 0.93). 0 «M.F.» no francês, 0 «meus irmãos» no português.
+- Notas: 2 (de edição de 1893: 1, 2).
+- «mon ami» (e variantes de apóstrofe a um só ouvinte) no francês: 0. Cada ocorrência tem linha de tratamento no log, com o começo e o fim de cada trecho em «tu» e a marca de singular.
+- Parênteses de 1883: 1 «(» no francês, o mesmo número no português (a ferramenta confere por bloco); cada um tem linha no log.
+- Texto de abertura da edição de 1893, não sermão: o cabeçalho de metadados vai sem tomo e sem ordem, com a ressalva «Texto da edição de 1893, conferido só com a transcrição». O texto francês é uma transcrição digitada (uso interno), sem revisão pela edição de 1883.
+- Estrutura: cabeçalho de uma linha («PRÉFACE» → «PREFÁCIO»), sem epígrafe; 11 parágrafos; duas notas, ambas do editor de 1893 (a 1, com o latim do processo; a 2 sobre os favores sobrenaturais). Um parêntese, o do lugar da data final.
+- Plano: §1–§2 a segunda edição e a composição dos sermões; §3–§4 as fontes e o trabalho de escrever; §5–§7 o cuidado do santo e o trabalho de edição; §8–§9 o valor dos sermões e o Santo sob uma luz nova; §10 a Providência e a diocese de Belley; §11 o lugar e a data.
+- Voz: o editor fala na 1ª pessoa do plural («nos engagent» → «nos levam»; «nous parlons» → «falamos»). As citações de Monnin (§4) e da Escritura (§10) ficam entre aspas, sem referência, como a edição. Não há «mon ami», nem fala direta a um só ouvinte.
+- Latim: só a nota 1, letra por letra, sem espaço antes de «;». Notas: duas, ambas do próprio prefácio (sem origem de 1883).
+- Lições dos ciclos anteriores aplicadas: citações copiadas do arquivo e `verificar-diario` rodado antes da entrega; «antes» literal guardado em cada mudança; «tu» em relato e em «mon ami» (R-L3-01); fórmulas fixas (6.3); pergunta negativa fechada com ponto, em sentido afirmativo (R-L3-03); plural ao auditório; notas de 1883 que explicam uma palavra francesa (a palavra fica no texto); «1Pd».
+
+### B. Log, parágrafo a parágrafo
+
+#### Cabeçalho e epígrafe
+
+- v00-prefacio-1893-cab-01 | estrutura | FR: «PRÉFACE» | PT: «PREFÁCIO» | uma linha, em maiúsculas, como a edição | precedente: grep: «PREFÁCIO» (v00 não há; sem precedente) | confiança: alta
+
+#### §1
+
+- v00-prefacio-1893-§1-01 | vocabulário | FR: «Sermons du Saint Curé d’Ars» | PT: «Sermões do Santo Cura d’Ars» | «le Saint Curé d’Ars» → «o Santo Cura d’Ars» (a verificação não pede «pároco» em «curé d’Ars»); maiúsculas como a edição | precedente: INSTRUCOES ponto 7; NÃO achei precedente no corpo dos sermões | confiança: alta
+- v00-prefacio-1893-§1-02 | sintaxe | FR: «les bienveillants suffrages que leur ont accordés d’Éminents Prélats nous engagent» | PT: «os benévolos sufrágios que lhes concederam eminentes Prelados nos levam» | «bienveillants suffrages» → «benévolos sufrágios»; «d’Éminents Prélats» → «eminentes Prelados» (sem a maiúscula de «Éminents», que é do francês) | precedente: grep: «Prelados» (v13); «sufrágios» sem precedente | confiança: média
+- v00-prefacio-1893-§1-03 | sintaxe | FR: «nous engagent à en donner une seconde édition» | PT: «nos levam a dar deles uma segunda edição» | «en donner» → «dar deles» | precedente: nenhum | confiança: média
+- v00-prefacio-1893-§1-04 | sintaxe | FR: «Celle-ci vient à propos, ce nous semble, au moment où» | PT: «Esta vem a propósito, ao que nos parece, no momento em que» | «ce nous semble» → «ao que nos parece» | precedente: nenhum | confiança: média
+- v00-prefacio-1893-§1-05 | cargo | FR: «grâce au zèle de Sa Grandeur Monseigneur l’Évêque de Belley» | PT: «graças ao zelo de Sua Grandeza o Senhor Bispo de Belley» | «Sa Grandeur Monseigneur l’Évêque» → «Sua Grandeza o Senhor Bispo»; «Monseigneur» sem nome → «o Senhor Bispo» (como o ponto 9) | precedente: INSTRUCOES ponto 9; «Belley» (v66, v79) | confiança: média
+- v00-prefacio-1893-§1-06 | vocabulário | FR: «la Sacrée Congrégation des Rites achève l’examen des écrits du Serviteur de Dieu» | PT: «a Sagrada Congregação dos Ritos conclui o exame dos escritos do Servo de Deus» | «Sacrée Congrégation des Rites» → «Sagrada Congregação dos Ritos» (v73 usa «S. Cong.» abreviado); «Serviteur de Dieu» → «Servo de Deus» | precedente: grep: «S. Cong.» (v73); «Sagrada Congregação» sem precedente | confiança: média
+
+#### §2
+
+- v00-prefacio-1893-§2-01 | nome próprio | FR: «feu Monsieur Dubois, curé de Fareins» | PT: «o falecido padre Dubois, pároco de Fareins» | «feu Monsieur» → «o falecido padre»; «curé de Fareins» → «pároco de Fareins»; «Fareins» fica como a edição | precedente: INSTRUCOES ponto 7; «Fareins» sem precedente | confiança: alta
+- v00-prefacio-1893-§2-02 | sintaxe | FR: «la plupart de ces sermons furent composés» | PT: «a maior parte destes sermões foram compostos» | «la plupart… furent composés» → verbo no plural, concordância pelo sentido | precedente: nenhum | confiança: média
+- v00-prefacio-1893-§2-03 | sintaxe | FR: «avant les grands travaux suscités par la foule des pèlerins qui venaient le visiter» | PT: «antes dos grandes trabalhos suscitados pela multidão de peregrinos que vinham visitá-lo» | tradução direta | precedente: grep: «peregrinos» (v21, v40) | confiança: média
+
+#### §3
+
+- v00-prefacio-1893-§3-01 | sintaxe | FR: «Quelles furent les sources habituelles où il puisa ?» | PT: «Quais foram as fontes habituais onde foi buscar?» | «puisa» → «foi buscar» | precedente: nenhum | confiança: média
+- v00-prefacio-1893-§3-02 | sintaxe | FR: «Si nous en jugeons par les notes marginales écrites de la main du Saint» | PT: «Se julgamos pelas notas marginais escritas da mão do Santo» | «Si nous… jugeons» → «Se julgamos» (indicativo presente, como o francês); «le Saint» → «o Santo» | precedente: INSTRUCOES ponto 7 | confiança: média
+- v00-prefacio-1893-§3-03 | título de obra | FR: «l’Écriture sainte, une Théologie élémentaire, la Vie des Saints de Ribadeneyra, la Vie des Pères du désert» | PT: «a Sagrada Escritura, uma Teologia elementar, a Vida dos Santos de Ribadeneyra, a Vida dos Padres do deserto» | os títulos em maiúscula inicial; «Ribadeneyra» com a grafia da edição (as notas de sermões usam «Ribadeneira») | precedente: grep: «Sagrada Escritura» (v08, v11, v12, v14, v17); «Ribadeneira» (v40, v45, v51) | confiança: média
+- v00-prefacio-1893-§3-04 | título de obra | FR: «quelques abrégés des Saints Pères, l’Histoire de l’Église, la Perfection chrétienne de Rodriguez et les Œuvres du P. Lejeune» | PT: «alguns compêndios dos santos Padres, a História da Igreja, a Perfeição cristã de Rodriguez e as Obras do P. Lejeune» | «Saints Pères» → «santos Padres»; «abrégés» → «compêndios» | precedente: grep: «santos Padres» (v28, v35, v45); «Rodriguez» (v27, v30, v41); «Lejeune» (v19, v44, v46) | confiança: média
+
+#### §4
+
+- v00-prefacio-1893-§4-01 | vocabulário | FR: «M. Vianney, dit son biographe, le R. P. Monnin, écrivit longtemps ses prônes du Dimanche» | PT: «O padre Vianney, diz o seu biógrafo, o R. P. Monnin, escreveu durante muito tempo as suas prédicas de domingo» | «M. Vianney» → «o padre Vianney»; «le R. P. Monnin» → «o R. P. Monnin»; «prônes» → «prédicas»; «du Dimanche» → «de domingo» | precedente: INSTRUCOES ponto 7; «prédicas» sem precedente | confiança: média
+- v00-prefacio-1893-§4-02 | sintaxe | FR: «il a avoué que ce travail lui causait des peines et des fatigues inouïes» | PT: «confessou que esse trabalho lhe causava penas e fadigas inauditas» | «il a avoué» → «confessou» (o pronome sujeito cai) | precedente: nenhum | confiança: média
+- v00-prefacio-1893-§4-03 | sintaxe | FR: «Il les composait tout d’une haleine, y employait les nuits, renfermé dans sa sacristie» | PT: «Compunha-as de um só fôlego, empregava nisso as noites, encerrado na sua sacristia» | «tout d’une haleine» → «de um só fôlego»; «les» → «as» (as prédicas) | precedente: nenhum | confiança: média
+- v00-prefacio-1893-§4-04 | sintaxe | FR: «sans désemparer[^1]» | PT: «sem parar[^1]» | «sans désemparer» → «sem parar»; chamada de nota depois da palavra e antes das aspas | precedente: INSTRUCOES 6.7 | confiança: alta
+
+#### §5
+
+- v00-prefacio-1893-§5-01 | sintaxe | FR: «il était plus préoccupé d’instruire et d’édifier ses ouailles que de produire une œuvre littéraire» | PT: «estava mais preocupado em instruir e edificar as suas ovelhas do que em produzir uma obra literária» | «ouailles» → «ovelhas» | precedente: grep: «ovelhas» (v31, v32) | confiança: média
+- v00-prefacio-1893-§5-02 | sintaxe | FR: «sans les avoir auparavant soumis à une sévère correction, et sans les avoir déférés au jugement doctrinal de l’Église» | PT: «sem antes os ter submetido a uma severa correção, e sem os ter remetido ao juízo doutrinal da Igreja» | «déférés» → «remetido» (evita repetir «submetido»); «l’on cherchait» adiante → «procuravam» (3ª plural) | precedente: lição do ciclo 7 | confiança: média
+- v00-prefacio-1893-§5-03 | sintaxe | FR: «dans un moment où l’on cherchait à lui soustraire quelques sermons» | PT: «num momento em que procuravam subtrair-lhe alguns sermões» | «l’on cherchait» → 3ª plural, sem «se» | precedente: lição do ciclo 7 | confiança: média
+- v00-prefacio-1893-§5-04 | sintaxe | FR: «Jamais non plus ils n’eussent paru au jour sans des encouragements venus de haut.» | PT: «Tampouco jamais teriam vindo à luz sem encorajamentos vindos do alto.» | «Jamais non plus» → «Tampouco jamais»; «paru au jour» → «vindo à luz» | precedente: nenhum | confiança: média
+
+#### §6
+
+- v00-prefacio-1893-§6-01 | sintaxe | FR: «C’est donc pour répondre tout à la fois, et à ces intentions et à ces encouragements, qu’un modeste travail a été entrepris sur ces manuscrits.» | PT: «É, pois, para responder ao mesmo tempo a essas intenções e a esses encorajamentos que um modesto trabalho foi empreendido sobre esses manuscritos.» | as vírgulas do inciso «et à ces intentions et à ces encouragements» saem na tradução (a construção «ao mesmo tempo a… e a…» não pede inciso) | precedente: INSTRUCOES 6.4 | confiança: média
+- v00-prefacio-1893-§6-02 | sintaxe | FR: «les idiotismes ont été conservés, ainsi que certains barbarismes dont le Saint Curé se servait familièrement» | PT: «os idiotismos foram conservados, assim como certos barbarismos de que o santo Pároco se servia familiarmente» | «le Saint Curé» → «o santo Pároco» (fórmula do ponto 7) | precedente: INSTRUCOES ponto 7 | confiança: alta
+- v00-prefacio-1893-§6-03 | sintaxe | FR: «on a redressé la construction ou introduit quelques mots indispensables» | PT: «corrigimos a construção ou introduzimos algumas palavras indispensáveis» | «on» do editor → 1ª plural, como a voz do editor | precedente: INSTRUCOES ponto 7 | confiança: média
+- v00-prefacio-1893-§6-04 | sintaxe | FR: «Bref, on s’est fait scrupule de ne modifier en rien la pensée de l’auteur.» | PT: «Em suma, tivemos escrúpulo de não modificar em nada o pensamento do autor.» | «on s’est fait scrupule» → «tivemos escrúpulo» (1ª plural do editor) | precedente: INSTRUCOES ponto 7 | confiança: média
+
+#### §7
+
+- v00-prefacio-1893-§7-01 | sintaxe | FR: «un grand nombre ont été perdus ou détruits» | PT: «muitos foram perdidos ou destruídos» | «un grand nombre» → «muitos» | precedente: nenhum | confiança: média
+- v00-prefacio-1893-§7-02 | sintaxe | FR: «le travail long et opiniâtre auquel s’était condamné sans relâche et sans dégoût le serviteur de Dieu» | PT: «o trabalho longo e obstinado a que se condenara sem descanso e sem desgosto o servo de Deus» | «opiniâtre» → «obstinado»; «serviteur de Dieu» → «servo de Deus» | precedente: grep: «obstinado» (v13, v20, v30, v84) | confiança: média
+
+#### §8
+
+- v00-prefacio-1893-§8-01 | sintaxe | FR: «la liberté apostolique avec laquelle il flagellait leurs désordres» | PT: «a liberdade apostólica com que flagelava as suas desordens» | «désordres» → «desordens» | precedente: nenhum | confiança: média
+- v00-prefacio-1893-§8-02 | sintaxe | FR: «que les saints savent puiser à la source intarissable du Cœur de Jésus» | PT: «que os santos sabem haurir na fonte inesgotável do Coração de Jesus» | «puiser» → «haurir» | precedente: grep: «haurir» (v21, v46); «Coração de Jesus» (v16, v69) | confiança: média
+
+#### §9
+
+- v00-prefacio-1893-§9-01 | sintaxe | FR: «Ils auront ainsi l’avantage de faire connaître le Saint sous un jour nouveau.» | PT: «Terão assim a vantagem de fazer conhecer o Santo sob uma luz nova.» | «le Saint» → «o Santo» | precedente: INSTRUCOES ponto 7 | confiança: média
+- v00-prefacio-1893-§9-02 | sintaxe | FR: «beaucoup de gens, amateurs outrés du merveilleux, lui avaient refusé presque totalement les dons naturels» | PT: «muita gente, amadores exagerados do maravilhoso, lhe tinha recusado quase totalmente os dons naturais» | «beaucoup de gens» → «muita gente» com o verbo no singular; «outrés» → «exagerados» | precedente: nenhum | confiança: média
+- v00-prefacio-1893-§9-03 | pontuação | FR: «mais n’est-ce pas à cause de sa prudence à faire fructifier le modeste talent que Dieu lui avait confié ?» | PT: «mas não é por causa da sua prudência em fazer frutificar o modesto talento que Deus lhe confiara?» | pergunta negativa com «?», como a edição | precedente: lição 1 do ciclo 8 | confiança: média
+- v00-prefacio-1893-§9-04 | pontuação | FR: «il avait employé avec une fidélité jalouse, les temps libres» | PT: «empregara com fidelidade zelosa os tempos livres» | a vírgula entre o verbo e o complemento sai | precedente: INSTRUCOES 6.4 | confiança: média
+- v00-prefacio-1893-§9-05 | pontuação | FR: «d’un esprit, qui était peu cultivé encore, mais qui ne manquait ni de pénétration» | PT: «de um espírito que era ainda pouco cultivado, mas a que não faltavam nem penetração» | a vírgula antes do «que» restritivo sai; «ne manquait ni de… ni de» → «não faltavam nem… nem» | precedente: INSTRUCOES 6.4 | confiança: média
+- v00-prefacio-1893-§9-06 | pontuação | FR: «quand la foule toujours croissante des pèlerins, ne lui laissa plus le loisir d’étudier et d’écrire[^2]» | PT: «quando a multidão sempre crescente dos peregrinos já não lhe deixou o tempo de estudar e de escrever[^2]» | a vírgula entre o sujeito e o verbo sai; «le loisir» → «o tempo» | precedente: INSTRUCOES 6.4 | confiança: média
+
+#### §10
+
+- v00-prefacio-1893-§10-01 | pontuação | FR: «La Providence qui avait voulu rétablir le diocèse de Belley, en avait préparé de longue main les éléments fondateurs.» | PT: «A Providência que quisera restabelecer a diocese de Belley preparara-lhe de longa data os elementos fundadores.» | a vírgula entre o sujeito e o verbo sai; «de longue main» → «de longa data»; «en» → «lhe» | precedente: INSTRUCOES 6.4 | confiança: média
+- v00-prefacio-1893-§10-02 | sintaxe | FR: «de savants et pieux évêques dont la mémoire est restée bénie par le clergé comme par les populations» | PT: «sábios e piedosos bispos cuja memória permanece abençoada pelo clero como pelas populações» | «est restée» → «permanece» | precedente: nenhum | confiança: média
+- v00-prefacio-1893-§10-03 | citação | FR: «la parole de l’Écriture “ Les lèvres du prêtre garderont la science du salut, et de sa bouche on recueillera les enseignements du Seigneur. ”» | PT: «a palavra da Escritura “Os lábios do sacerdote guardarão a ciência da salvação, e da sua boca se recolherão os ensinamentos do Senhor.”» | citação da Escritura entre aspas, sem referência, sem dois-pontos antes das aspas, como a edição; «on recueillera» → «se recolherão» (passiva sintética, sem oblíquo) | precedente: INSTRUCOES ponto 7 | confiança: média
+
+#### §11
+
+- v00-prefacio-1893-§11-01 | data | FR: «Saint-Antoine (Isère), le 4 août 1893, 34ème anniversaire de la mort du Saint Serviteur de Dieu.» | PT: «Saint-Antoine (Isère), 4 de agosto de 1893, 34º aniversário da morte do santo servo de Deus.» | «le 4 août 1893» → «4 de agosto de 1893»; «34ème» → «34º»; «Saint Serviteur de Dieu» → «santo servo de Deus»; «Saint-Antoine (Isère)» fica como a edição | precedente: INSTRUCOES ponto 7 e ponto 8 | confiança: média
+- v00-prefacio-1893-§11-02 | parêntese | FR: «(Isère)» | PT: «(Isère)» | «(Isère)» → «(Isère)»: o parêntese é do original e traz o departamento do lugar da data; o nome fica como a edição, sem forma portuguesa, e o parêntese não é de 1883 | precedente: Escolhas gerais (seção 6.5 das instruções) | confiança: alta
+
+#### Notas
+
+- v00-prefacio-1893-nota-01 | nota | FR: «“ Prœdicationi impensissimam operam dabat. Quamvis magnas difficultates in illâ offenderet» | PT: «“Prœdicationi impensissimam operam dabat. Quamvis magnas difficultates in illâ offenderet » | nota do editor de 1893: o latim do processo letra por letra, com «œ», «æ» e «â», sem espaço antes de «;»; «1er procès : Tém.» → «1º processo: Test.» (abreviatura portuguesa de «testemunha», dois-pontos sem espaço antes) | precedente: INSTRUCOES ponto 7; NÃO achei precedente para «Test.» | confiança: média
+- v00-prefacio-1893-nota-02 | nota | FR: «Quand nous parlons ici de ces faveurs surnaturelles, il est bien évident que nous exprimon» | PT: «Quando falamos aqui desses favores sobrenaturais, é bem evidente que exprimimos uma apreci» | nota do editor de 1893 traduzida inteira, na 1ª plural («nous parlons» → «falamos»); a vírgula antes de «sur les vertus» sai (entre o verbo e o complemento) | precedente: INSTRUCOES ponto 7 e 6.4 | confiança: média
+
+### C. Segunda leitura
+
+Reli os 11 parágrafos e as 2 notas ao lado do francês, frase por frase, depois de escrito o rascunho. Mudanças feitas na segunda leitura (cada «antes» é o texto do rascunho antes da mudança, e consta da especificação):
+
+- (nenhuma além das registradas no log)
+
+Frases conferidas e verificação de omissões, por parágrafo (contagem da ferramenta, francês / português; a diferença é explicada em D):
+
+- §1: 2 frases no francês, 2 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §2: 1 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §3: 3 frases no francês, 3 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §4: 6 frases no francês, 5 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §5: 5 frases no francês, 5 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §6: 5 frases no francês, 5 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §7: 2 frases no francês, 2 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §8: 1 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §9: 5 frases no francês, 5 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §10: 4 frases no francês, 4 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+- §11: 1 frases no francês, 1 no português; nenhuma frase, oração ou inciso ficou sem tradução.
+
+### D. Medida e avisos
+
+Saída de `medir-rascunho v00-prefacio-1893`:
+
+```
+== v00-prefacio-1893: 11 parágrafos; erros 0; avisos 0
+```
+
+Cada aviso está examinado em `exames` da especificação (contagem frase por frase, com as interjeições juntadas e os «M.F.» seguidos de espaço); nenhuma frase foi omitida nem acrescentada. Não há aviso de fórmula.
+
+### E. Precedentes conferidos
+
+Greps feitos em `portugues/` e em `oficina/rascunhos/`:
+
+- «Sagrada Escritura» (v08, v11, v12, v14, v17); «Prelados» (v13); «peregrinos» (v21, v40); «ovelhas» (v31, v32); «obstinado» (v13, v20, v30, v84); «haurir» (v21, v46); «Coração de Jesus» (v16, v69); «santos Padres» (v28, v35, v45, v54, v58); «Rodriguez» (v27, v30, v41, v52); «Lejeune» (v19, v44, v46, v48, v58); «Ribadeneira» (v40, v45, v51, v52, v53); «Belley» (v66, v79); «S. Cong.» (v73); «paroquianos» (v30, v60, v61, v73).
+- NÃO achei precedente para: «PREFÁCIO», «sufrágios», «Sagrada Congregação» por extenso, «Fareins», «Dubois», «Monnin», «prédicas», «Santo Cura d’Ars», «Test.» e «Isère».
+
+### F. Rascunho da entrada do diário oficial
+
+**v00-prefacio-1893 — Prefácio da edição de 1893.** Texto de abertura, não sermão: sem tomo e sem ordem; 11 parágrafos e 2 notas; um parêntese (lugar da data).
+
+**Cabeçalho e epígrafe.** Uma linha («PRÉFACE» → «PREFÁCIO»), sem epígrafe. O cabeçalho de metadados vai sem `@tomo` e sem `@ordem-no-tomo`, com a ressalva do texto de 1893.
+
+**Tratamento.** O editor fala na 1ª pessoa do plural. Não há fala direta a um ouvinte nem «mon ami». As citações de Monnin (§4) e da Escritura (§10) ficam entre aspas, sem referência, como a edição.
+
+**Fórmulas do ponto 7.** «le Saint Curé d’Ars» → «o Santo Cura d’Ars»; «le Saint Curé» → «o santo Pároco»; «le Saint» → «o Santo»; «Serviteur de Dieu» → «servo de Deus»; «M. Vianney» → «o padre Vianney»; «feu Monsieur Dubois, curé de Fareins» → «o falecido padre Dubois, pároco de Fareins»; «le R. P. Monnin» → «o R. P. Monnin»; «34ème» → «34º».
+
+**Parênteses.** Um só: «(Isère)» da data final, do original (não é de 1883), mantido como a edição.
+
+**O que ficou como a edição dá.** «Saint-Antoine (Isère)», «Ribadeneyra» (grafia da edição) e «Fareins»; a citação da Escritura sem dois-pontos antes das aspas e sem referência.
+
+**Erros da edição lidos pelo sentido.** Nenhum.
+
+**Pontuação.** Segue-se a de 1893 com os ajustes do português: saem a vírgula entre o sujeito e o verbo (§10, §9) e a vírgula entre o verbo e o complemento (§9, nota 2). Aspas “assim”, sem espaço dentro. Latim da nota 1 sem espaço antes de «;».
+
+**Vocabulário.** «ouailles» → «ovelhas»; «puiser» → «haurir»; «opiniâtre» → «obstinado»; «prônes» → «prédicas»; «Sacrée Congrégation des Rites» → «Sagrada Congregação dos Ritos».
+
+**Notas.** Duas: a 1 traz o latim do processo letra por letra e «1er procès : Tém.» → «1º processo: Test.»; a 2, traduzida inteira, na 1ª plural.
+
+**Segunda leitura e avisos.** Cada parágrafo conferido ao lado do francês; a medição não deu aviso algum.
+
+### G. Perguntas ao revisor
+
+- v00-prefacio-1893-G-01 | Cabeçalho: «PRÉFACE» → «PREFÁCIO». Alternativa: «PREFÁCIO DA EDIÇÃO DE 1893».
+- v00-prefacio-1893-G-02 | §1: «Saint Curé d’Ars» → «Santo Cura d’Ars» (ponto 7). Alternativa: «Santo Pároco d’Ars».
+- v00-prefacio-1893-G-03 | §1: «Sa Grandeur Monseigneur l’Évêque de Belley» → «Sua Grandeza o Senhor Bispo de Belley». Alternativa: «Sua Grandeza Dom…».
+- v00-prefacio-1893-G-04 | §1: «suffrages» → «sufrágios», sem precedente. Alternativa: «aprovações».
+- v00-prefacio-1893-G-05 | §1: «Sacrée Congrégation des Rites» → «Sagrada Congregação dos Ritos». Alternativa: «S. Cong. dos Ritos», como v73.
+- v00-prefacio-1893-G-06 | §2: «la plupart… furent composés» → «a maior parte… foram compostos». Alternativa: singular.
+- v00-prefacio-1893-G-07 | §3: «Ribadeneyra» mantido com a grafia da edição; os sermões usam «Ribadeneira». Alternativa: «Ribadeneira».
+- v00-prefacio-1893-G-08 | §3: «abrégés» → «compêndios». Alternativa: «resumos».
+- v00-prefacio-1893-G-09 | §4: «prônes» → «prédicas», sem precedente. Alternativa: «homilias».
+- v00-prefacio-1893-G-10 | §4: «M. Vianney» → «o padre Vianney» dentro da citação de Monnin.
+- v00-prefacio-1893-G-11 | §5: «déférés» → «remetido». Alternativa: «deferido».
+- v00-prefacio-1893-G-12 | §6: «on a redressé» e «on s’est fait scrupule» → 1ª plural do editor. Alternativa: passiva.
+- v00-prefacio-1893-G-13 | §9: «beaucoup de gens… avaient refusé» → «muita gente… tinha recusado». Alternativa: plural.
+- v00-prefacio-1893-G-14 | §9: a pergunta negativa «n’est-ce pas…?» mantida com «?». Alternativa: «não será…?».
+- v00-prefacio-1893-G-15 | §10: tirei a vírgula entre o sujeito e o verbo e a do incisal «qui était peu cultivé». Alternativa: manter as vírgulas da edição.
+- v00-prefacio-1893-G-16 | §10: a citação da Escritura sem dois-pontos antes das aspas e sem referência, como a edição.
+- v00-prefacio-1893-G-17 | §11: «le 4 août 1893» → «4 de agosto de 1893»; lugar «Saint-Antoine (Isère)» como a edição. Alternativa: «Santo Antônio».
+- v00-prefacio-1893-G-18 | §11: «Saint Serviteur de Dieu» → «santo servo de Deus». Alternativa: «Santo Servo de Deus».
+- v00-prefacio-1893-G-19 | Nota 1: «1er procès : Tém.» → «1º processo: Test.». Alternativa: «1º processo: Dep.».
+- v00-prefacio-1893-G-20 | Nota 1: o latim do processo sem espaço antes de «;», porque a ferramenta aceita o espaço só no latim da epígrafe.
+- v00-prefacio-1893-G-21 | Nota 2: a vírgula antes de «sur les vertus» saiu. Alternativa: mantê-la.
+- v00-prefacio-1893-G-22 | Nome próprio sem precedente: «Fareins», «Dubois», «Monnin», «Isère». Ficam como a edição.
+- v00-prefacio-1893-G-23 | O texto de 1893 foi conferido só com a transcrição; a ressalva está no cabeçalho de metadados.
+- v00-prefacio-1893-G-24 | As referências bíblicas e o latim do processo da nota 1 não foram conferidos contra um texto bíblico nem contra o processo.
+
+### H. Entrega
+
+- Medida: v00-prefacio-1893: 11 parágrafos; erros 0; avisos 0; os avisos de frases estão examinados na especificação; sem aviso de fórmula.
+- Especificação: v00-prefacio-1893: especificação com 0 problema(s).
+- Diário: v00-prefacio-1893: diário com 0 citação(ões) que não estão nos textos.
+- Testes (`node --test "ferramentas/testes/*.test.mjs"`): # pass 801 # fail 0.
+- Commit: o hash está na tabela do «Fecho do lote v01 a v04 e textos de abertura (tarefa 2-18)», no fim do diário.
+- Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
+- Lote v01 a v04 e textos de abertura: este texto está entregue; os seguintes seguem sem interrupção.
+- Entregue para revisão.
