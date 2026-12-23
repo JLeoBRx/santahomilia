@@ -2,7 +2,7 @@
 
 @secao 1 | Vulgata Mc 8,1-9 | atual Mc 8,1-9 | Parma p. 380–382
 @evangelho
-In diebus illis iterum cum turba multa esset cum Jesu, nec haberent quod manducarent, convocatis discipulis ait illis: Misereor super turbam: quia ecce Jam triduo sustinent me, nec babent quod manducent. Et si dimisero eos jejunos in domum suam, deficient in via: quidam enim ex eis de longe venerunt. Et responderunt ei discipuli sui: Unde illos quis poterit hic saturare panibus in solitudine?? Et interrogavit eos, Quot panes habetis? Qui dixerunt, Septem. Et praecepit turbae discumbere super terram: et accipiens septem panes, gratias agens fregit, et dabat discipulis suis ut apponerent; et apposuerunt turbae. Et habebant discipulos paucos; et ipsos benedixit, et jussit apponi. Et manducaverunt, et saturati sunt: et sustulerunt quod superaverat de fragmentis septem sportas: erant autem qui manducaverant quasi quatuor millia: et dimisit eos.
+In diebus illis iterum cum turba multa esset cum Jesu, nec haberent quod manducarent, convocatis discipulis ait illis: Misereor super turbam: quia ecce Jam triduo sustinent me, nec babent quod manducent. Et si dimisero eos jejunos in domum suam, deficient in via: quidam enim ex eis de longe venerunt. Et responderunt ei discipuli sui: Unde illos quis poterit hic saturare panibus in solitudine? Et interrogavit eos, Quot panes habetis? Qui dixerunt, Septem. Et praecepit turbae discumbere super terram: et accipiens septem panes, gratias agens fregit, et dabat discipulis suis ut apponerent; et apposuerunt turbae. Et habebant discipulos paucos; et ipsos benedixit, et jussit apponi. Et manducaverunt, et saturati sunt: et sustulerunt quod superaverat de fragmentis septem sportas: erant autem qui manducaverant quasi quatuor millia: et dimisit eos.
 
 @trecho Theophylactus | (in princ. Comm. in 8 cap. Marc.).
 Postquam Dominus superius miraculum de multiplicatione panum perpetrasset, nunc iterum occasione habita congruenti, adducit simile miraculum operari: unde dicitur: In diebus illi: iterum cum turba esset cum Jesu, nec haberent quod manducarent, convocatis discipulis ait illis. Misereor super turbam: quia ecce jam triduo sustinent me, nec habent quod manducent. Non enim semper circa alimenta miracula faciebat, ne propter cibum ipsum sequerentur. Et nunc igitur hoc miraculum non fecisset, nisi quia videbat turbis periculum imminere: unde sequitur: Et si dimisero eos jejunos in domum suam, deficient in via: quidam enim ex eis de longe venerunt.
@@ -75,7 +75,7 @@ In Matthaeo autem cap. 16, legitur, quod «venit in fines Magedam:» Non autem d
 Sequitur: Et exierunt Pharisaei, et coeperunt conquirere cum eo, quaerentes ab illo signum de caelo, tentantes eum.
 
 @trecho Beda | (cap. 33, parum a princ.).
-Pharisaei siquidem signum quaerunt de caelo, ut qui multa hominum millia secundo de paucis panibus saturavit, nunc in exemplo Moysi, manna caelitus misso, et per omnia passim disperso. populum omnem in ultimo tempore reficiat: quod in Evangelium Joannis quaerunt dicentes cap. 6: «Quod signum facis, ut videamus et credamus tibi?? Patres nostri manducaverunt manna in deserto, sicut scriptum est: Panem de caelis dedit eis manducare.»
+Pharisaei siquidem signum quaerunt de caelo, ut qui multa hominum millia secundo de paucis panibus saturavit, nunc in exemplo Moysi, manna caelitus misso, et per omnia passim disperso. populum omnem in ultimo tempore reficiat: quod in Evangelium Joannis quaerunt dicentes cap. 6: «Quod signum facis, ut videamus et credamus tibi? Patres nostri manducaverunt manna in deserto, sicut scriptum est: Panem de caelis dedit eis manducare.»
 
 @trecho Theophylactus | (Marc. 8, super Quaerentes signum).
 Vel quaerunt signum de caelo, scilicet ut solem et lunam sisteret, grandinem peteret, et aerem immutaret. Credebant enim quod de caelo signa facere non poterat, sed quod in Belzebub solum poterat facere signum in terra.
@@ -102,7 +102,7 @@ Dimittit quidem Dominus, pharisaeos quasi incorrectos: nam ubi spes est correcti
 Sequitur: Et obliti sunt panem sumere et nisi unum panem non habebant secum in navi.
 
 @trecho Beda | (cap. 33, in med.)
-Quaerit autem aliquis: Quomodo panes non habebant qui statim impletis septem sportis ascenderunt in naviculam?? Sed Scriptura testatur, quod obliti sunt eos secum tollere: quod indicium est quam modicam carnis curam haberent in reliquis, quibus ipsa reficiendi corporis necessitas intentione dominici comitatus mente excesserat.
+Quaerit autem aliquis: Quomodo panes non habebant qui statim impletis septem sportis ascenderunt in naviculam? Sed Scriptura testatur, quod obliti sunt eos secum tollere: quod indicium est quam modicam carnis curam haberent in reliquis, quibus ipsa reficiendi corporis necessitas intentione dominici comitatus mente excesserat.
 
 @trecho Theophylactus | (super Obliti sunt sumere panes).
 Dispensative etiam panes sumere discipuli sunt obliti, ut reprehensi a Christo, fierent meliores, et ad virtutis Christi notitiam pervenirent: sequitur enim: Et praecipiebat eis, dicens: Videte, et cavete. a fermento Pharisaeorum, et fermento Herodis.

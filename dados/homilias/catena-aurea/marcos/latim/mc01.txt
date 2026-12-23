@@ -109,7 +109,7 @@ Potest enim habitus, et victus Joannis qualitatem internàe conversationis ejus 
 Hoc dicebat ad removendum turbae opinionem, quae eum Christum esse credebat; fortiorem autem Christum esse praenuntiat, qui remissurus erat peccata, quod ipse facere non valebat.
 
 @trecho Hieronymus | (super Et praedicabat dicens).
-Quis etiam fortior est gratia qua abluuntur peccata, quam Joannes significat?? Ille nimirum qui septies et septuagies dimittit peccata. Gratia quidem prior est, sed semel dimittit peccata per baptismum; misericordia vero ad Adam usque ad Christum per septuaginta septem generationes, et usque ad centum quadraginta quatuor millia pervenit.
+Quis etiam fortior est gratia qua abluuntur peccata, quam Joannes significat? Ille nimirum qui septies et septuagies dimittit peccata. Gratia quidem prior est, sed semel dimittit peccata per baptismum; misericordia vero ad Adam usque ad Christum per septuaginta septem generationes, et usque ad centum quadraginta quatuor millia pervenit.
 
 @trecho Chrysostomus | (hom. 11 in Matth.).
 Ne autem aestimaretur hoc secundum: comparationem sui ad Christum dicere subjungit: Cujus non sum dignus procumbens solvere corrigiam calceamentorum ejus. Non est autem idem solvere corrigiam calceamentorum ejus, quod hic Marcus dicit, et calceamenta portare, quod dicit Matthaeus. Et quidem narrationis ordinem prosequentes Evangelistae, nec in aliquo fallentes, dicunt utrumque Joannem dixisse secundum alterum sensum; commentantes vero circa hoc differenter exposuerunt unumquodque: corrigiam enim vocant ligamen calceamentorum. Ad excellentiam igitur potestatis Christi, et divinitatis magnitudinem extollendam hoc dicit; ac si diceret: Neque in ministri ordine deputari sufficiens sum. Magnum enim est in his quae sunt corporis Christi quasi procumbendo inferius attendere, et imaginem supernorum inferius videre, et solvere unumquodque inexplicabilium quae sunt circa mysterium incarnationis.
@@ -127,7 +127,7 @@ Intelligitur vero etiam sic. Omnes qui veniebant, et a Joanne baptizabantur, per
 Sic ergo Joannes Dominum non adhuc manifeste Dominum, aut Dei Filium, sed tantum virum se fortiorem praedicat. Non enim rudes adhuc auditores tanti capiebant arcana sacramenti, quod Filius Dei aeternus homine assumpto ex Virgine, denuo natus esset in mundum: sed paulatim per agnitionem glorificatae humilitatis introducendi erant ad fidem divinae aeternitatis: quibus tamen latenter Deum hunc esse verum declarans subdit: Ego baptizo vos in aqua; ille vero baptizabit vos in Spiritu sancto. Cui enim dubium est nullum posse alium gratiam Spiritus sancti nisi Deum dare?
 
 @trecho Hieronymus | (super Ego baptizo vos).
-Quid enim interest inter aquam et Spiritum sanctum qui ferebatur super aquas?? Aqua ministerium est hominis, spiritus vero mysterium Dei est.
+Quid enim interest inter aquam et Spiritum sanctum qui ferebatur super aquas? Aqua ministerium est hominis, spiritus vero mysterium Dei est.
 
 @trecho Beda | (Marc. 1, cap. 3 secundum Bedam).
 Baptizamur autem a Domino in Spiritu sancto, non solum cum in die baptismatis fonte vitae in remissionem peccatorum abluimur, verum etiam quotidie per gratiam ejusdem Spiritus ad agenda quae Deo placent accendimur.
@@ -436,7 +436,7 @@ In hac autem pradicatione quam dicit eum habuisse in omni Galilaea, intelligitur
 Doctrinae autem operationem immiscuit: praedicans enim posmodum fugavit daemonia: sequitur enim, Et daemonia ejiciens: nisi enim ostenderet Christus miracula, ejus sermoni non crederetur: sic et tu post doctrinam, operare, ut non sit in te vacuus tuus sermo.
 
 @trecho Beda | (Marc. 1, cap. 8, secundum ord. Bedae).
-Mystice autem si occasu solis mors exprimitur Salvatoris, quare non diluculo redeunte resurrectio ejus indicetur?? Cujus manifesta luce abiit in desertum Gentium, ibique in suis fidelibus orabat, quia corda eorum per gratiam sancti Spiritus ad virtutem orationis excitabat.
+Mystice autem si occasu solis mors exprimitur Salvatoris, quare non diluculo redeunte resurrectio ejus indicetur? Cujus manifesta luce abiit in desertum Gentium, ibique in suis fidelibus orabat, quia corda eorum per gratiam sancti Spiritus ad virtutem orationis excitabat.
 
 @secao 13 | Vulgata Mc 1,40-45 | atual Mc 1,40-45 | Parma p. 337–347
 @evangelho
@@ -488,7 +488,7 @@ Praecepit quidem munus offerre quod habebant in consuetudine qui mundabantur off
 Si quem vero movet quomodo Dominus Judaicum videtur approbare sacrificium, cum id non recipiat Ecclesia, meminerit quod nondum obtulerat in passione holocaustum suum. Non autem oportebat auferri significantia sacrificia priusquam illud quod significabatur, confirmatum esset contestatione Apostolorum praedicantium, et fide credentium populorum, Theophylactus (parum a fine Com. in 1 cap. Marc.). Leprosus autem, quamvis Dominus prohibuerit, beneficium patefecit: unde sequitur: At ille egressus coepit praedicare, et diffamare sermonem. Oportet enim beneficiatum gratum esse, et gratias reddere, etiam si benefaciens non indigeat.
 
 @trecho Gregorius | 19 Moral. (cap. 18).
-Merito autem quaeritur quidnam sit quod Dominus quae gessit, abscondi jussit, et nec ad horam potuerunt abscondi?? Sed notandum. Miraculum faciens tacerit jussit, et tamen taceri non potuit, ut videlicet electi ejus exempla doctrinae illius sequentes in magnis quae faciunt latere quidem in voluntate habeant, sed ut prosint aliis, prodantur inviti. Non ergo voluit quicquam fieri, et minime potuit; sed quid velle ejus membra debeant quidve de eis etiam nolentibus fiat, doctrinae magisterio exemplum dedit.
+Merito autem quaeritur quidnam sit quod Dominus quae gessit, abscondi jussit, et nec ad horam potuerunt abscondi? Sed notandum. Miraculum faciens tacerit jussit, et tamen taceri non potuit, ut videlicet electi ejus exempla doctrinae illius sequentes in magnis quae faciunt latere quidem in voluntate habeant, sed ut prosint aliis, prodantur inviti. Non ergo voluit quicquam fieri, et minime potuit; sed quid velle ejus membra debeant quidve de eis etiam nolentibus fiat, doctrinae magisterio exemplum dedit.
 
 @trecho Beda
 Unius autem perfecta salvatio multas ad Dominum cogit turbas: unde subditur: Ita ut jam non posset manifeste introire in civitatem, sed foris in desertis locis esset.

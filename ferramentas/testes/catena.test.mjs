@@ -143,6 +143,9 @@ describe('Catena Aurea, Marcos, Etapa 1: texto latino', { skip: !fs.existsSync(p
         assert.equal((txt.match(/^@evangelho$/gm) || []).length, tab.length);
       }
       assert.ok((txt.match(/^@trecho /gm) || []).length > 0);
+      // todo trecho tem texto, e «Petrus» sozinho não é autor (é o começo do texto de outro trecho)
+      assert.doesNotMatch(txt, /^@trecho [^\n]*\n(\s*\n)*@/m);
+      assert.doesNotMatch(txt, /^@trecho Petrus\s*$/m);
       assert.doesNotMatch(txt, /Nicolai|\bAl\. |Ex edit|Opera omnia/);
       assert.deepEqual(duvidas.filter((d) => d.capitulo === n).map((d) => d.chave), []);
     });

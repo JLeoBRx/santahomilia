@@ -452,6 +452,10 @@ def trechos(ts, comeca_com_autor=True):
         a = eh_autor(t)
         if a and i + 1 < len(ts) and L.normalizar(ts[i + 1]['nucleo']) in POSPOSITIVAS:
             a = None  # «Petrus vero ut...»: o nome é do texto, não do autor do trecho
+        if a == 'Petrus' and not (i + 1 < len(ts) and ts[i + 1]['nucleo'] in SEGUNDO_NOME):
+            # Pedro só é autor na Catena com o segundo nome («Petrus Chrysologus»); «Petrus semel negavit», no começo
+            # do trecho de outro autor, é do texto
+            a = None
         ant = ts[i - 1]['txt'] if i > 0 else '.'
         abre = t.get('recuo', 0) > 35
         if a and (i == 0 or FIM_DE_FRASE.search(ant) or abre) and (t['nucleo'][:1].isupper()):
@@ -520,8 +524,8 @@ def frase(ts):
             partes.append('\n\n')
         if partes and re.fullmatch(r'[\.,;:\?\!\)»]+', x):
             # o sinal solto de Parma que repete o que a palavra já traz de outra testemunha («sacrificiis,» + «,»)
-            # não se dobra
-            if x in ('.', ',', ';', ':') and partes[-1].endswith(x):
+            # não se dobra («dicis?» + «?»)
+            if x in ('.', ',', ';', ':', '?', '!') and partes[-1].endswith(x):
                 continue
             partes[-1] = partes[-1] + x
         else:

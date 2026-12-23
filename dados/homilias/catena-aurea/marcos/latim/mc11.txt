@@ -20,7 +20,7 @@ Considera vero quanta Dominus discipulis praedixerit, scilicet quod invenirent p
 Matthaeus asinam dicit et pullum, ceteri autem de asina tacent: ubi ergo utrumque factum potest intelligi, nulla repugnantia est, nec si alius unum, alius alium commemoraret; quanto minus moveri oportet, si alius unum, alius utrumque commemoret?
 
 @ligacao
-Sequitur: Et quidam de illic stantibus dicebant illis: Quid facitis, solventes pullum?? Qui dixerunt eis sicut praeceperat illis Jesus, et dimiserunt eis, scilicet pullum.
+Sequitur: Et quidam de illic stantibus dicebant illis: Quid facitis, solventes pullum? Qui dixerunt eis sicut praeceperat illis Jesus, et dimiserunt eis, scilicet pullum.
 
 @trecho Theophylactus | (ubi supra).
 Non autem hoc permitterent, nisi divina virtus eis incumberet, cogens illos; praesertim quia rurales existentes et coloni permiserunt pullum auferre.
@@ -233,7 +233,7 @@ Vel quia montis nomine diabolus significatur propter superbiam, mons ad praecept
 Sequitur: Propterea dico vobis: omnia quae orantes petitis credite quia accipietis, et evenient vobis.
 
 @trecho Theophylactus | (sup. Omnia quaecumque orantes petitis).
-Qui enim ex affectu credit, manifestum est quod in Deum erigit cor suum, et illi conjungitur, et certificatur cor ejus calefactum, quasi suam petitionem jam consecutum: quod quidem intelligibile est ei qui passus est hoc. Et mihi quidem videtur illos hoc pati qui mensuram et modum attendunt: propter hoc Dominus dicit, quod omnia accipietis quaecumque fide petieritis. Qui enim credit se totum disponi a Deo, cum lacrymis intercedens, et quasi Domini pedes in oratione tenere se cogitans, quae juste postulat consequetur. Vis autem et aliter quae petis accipere?? Dimitte, si quid contra te peccaverit frater tuus: et hoc est quod subditur: Et dum stabitis ad orandum, dimittite, si quid habetis adversus aliquem, ut et Pater vester qui in caelis est dimittat vobis peccata vestra.
+Qui enim ex affectu credit, manifestum est quod in Deum erigit cor suum, et illi conjungitur, et certificatur cor ejus calefactum, quasi suam petitionem jam consecutum: quod quidem intelligibile est ei qui passus est hoc. Et mihi quidem videtur illos hoc pati qui mensuram et modum attendunt: propter hoc Dominus dicit, quod omnia accipietis quaecumque fide petieritis. Qui enim credit se totum disponi a Deo, cum lacrymis intercedens, et quasi Domini pedes in oratione tenere se cogitans, quae juste postulat consequetur. Vis autem et aliter quae petis accipere? Dimitte, si quid contra te peccaverit frater tuus: et hoc est quod subditur: Et dum stabitis ad orandum, dimittite, si quid habetis adversus aliquem, ut et Pater vester qui in caelis est dimittat vobis peccata vestra.
 
 @trecho Hieronymus | (super illud, Et cum stabitis ad orandum).
 Septem versus orationis dominicae Marcus suo more in una oratione comprehendit. Is autem cui dimissa sunt omnia, peccata, quid amplius rogabit nisi ut: perseveret in eo quod obtinuit?
@@ -249,7 +249,7 @@ Et veniunt rursus Hierosolymam. Et cum ambularet in templo, accedunt ad eum summ
 Quia Dominus de templo ejecerat eos qui templum quasi tabernam rerum venalium faciebant; irati fuerant: ideo accedunt ut interrogent et tentent: unde dicitur: Et veniunt rursus Hierosolymam. Et cum ambularet in templo, accedunt ad eum summi sacerdotes et scribae et seniores, et dicunt ei: In qua potestate haec facis: et quis dedit tibi hanc potestatem ut ista facias? Quasi dicant: Quis es tu qui talia facis? Numquid doctorem te constituis et te ordinas principem sacerdotum?
 
 @trecho Beda | (in fin. Comment. 11 cap.).
-Et quidem quando dicunt, In qua potestate haec facis?? de Dei dubitant potestate et subintelligi volunt diaboli esse quod facit, addentes quoque, Quis dedit tibi hanc potestatem? manifestissime Dei Filium negant, quem putant non suis sed alienis viribus signa facere.
+Et quidem quando dicunt, In qua potestate haec facis? de Dei dubitant potestate et subintelligi volunt diaboli esse quod facit, addentes quoque, Quis dedit tibi hanc potestatem? manifestissime Dei Filium negant, quem putant non suis sed alienis viribus signa facere.
 
 @trecho Theophylactus | (in fine Comment.).
 Haec autem dicebant, credentes ipsum in judicationem reducere: ut si diceret, In potestate mea, ipsum tenerent; si autem diceret, ita potestate alterius: ab eo discedere populum procurarent, qui ipsum Deum esse credebant. Dominus vero illos interrogat de Joanne, non frustra neque sophistice, sed quia de eo Joannes perhibuerat testimonium: unde sequitur; Ille autem respondens ait illis: Interrogabo vos et ego.

@@ -1,17 +1,17 @@
 {
  "estatisticas": {
-  "so_a_base": 804,
-  "decisao": 1236,
-  "unanime": 75602,
-  "maioria": 15698,
-  "pontuacao": 2791,
-  "lexico": 257,
+  "so_a_base": 801,
+  "decisao": 1376,
+  "unanime": 75575,
+  "maioria": 15661,
+  "pontuacao": 2782,
+  "lexico": 256,
   "autor": 1409,
-  "parma_no_empate": 63,
+  "parma_no_empate": 62,
   "acrescentada": 6,
-  "duvida": 134,
-  "erro_comum_de_parma": 34,
-  "virgula": 118,
+  "duvida": 89,
+  "erro_comum_de_parma": 17,
+  "virgula": 117,
   "ponto_tirado": 50,
   "ponto_da_abreviatura": 1,
   "caixa_no_meio": 14,
@@ -21,11 +21,11 @@
   "tirada": 426
  },
  "decisoes": {
-  "registradas": 1236,
-  "aplicadas": 1236,
+  "registradas": 1376,
+  "aplicadas": 1376,
   "sem_lugar": []
  },
- "duvidas_pendentes": 274,
+ "duvidas_pendentes": 153,
  "divisao": {
   "0": {
    "avisos": [
@@ -133,11 +133,9 @@
    "avisos": [
     "seção 1: no Evangelho o OCR lê «4.»",
     "seção 3: no Evangelho o OCR lê «5.»",
-    "seção 3: no comentário o OCR lê «9.»",
     "seção 4: no Evangelho o OCR lê «Et»",
     "seção 7: no Evangelho o OCR lê «4.»",
-    "seção 9: no Evangelho o OCR lê «9.-Et»",
-    "seção 12: no comentário o OCR lê «19.»"
+    "seção 9: no Evangelho o OCR lê «9.-Et»"
    ],
    "conferencia": []
   },
@@ -158,15 +156,7 @@
    "conferencia": []
   }
  },
- "nomes_pela_posicao": [
-  {
-   "chave": "l436:548:2744",
-   "lido": "Bep",
-   "autor": "Beda",
-   "capitulo": 14,
-   "pagina": 420
-  }
- ],
+ "nomes_pela_posicao": [],
  "indicacoes_sem_fim": [],
  "variantes": [
   {
@@ -575,17 +565,6 @@
    "regra": "parma_no_empate",
    "capitulo": 14,
    "pagina": 420
-  },
-  {
-   "chave": "l437:1706:1915",
-   "texto": "ser",
-   "outras": {
-    "vives": "serm.",
-    "turim": "serm,"
-   },
-   "regra": "parma_no_empate",
-   "capitulo": 14,
-   "pagina": 421
   },
   {
    "chave": "l444:1174:1323",

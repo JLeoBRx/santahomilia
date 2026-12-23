@@ -49,10 +49,7 @@ Non etiam intellexit Petrus quod ad demonstrationem verae gloriae transfiguratio
 Sequitur: Erant enim timore exterriti. Erat autem hic timor secundum quem de communi mente in statum elevabantur meliorem: quod enim in exterioribus videbatur, Moyses et Elias erat. Ducebatur autem anima ad quemdam divinum affectum, quasi ex divina visione ab humano sensu abstracta.
 
 @trecho Theophylactus | (super Bonum est nos hic esse).
-Vel aliter.
-
-@trecho Petrus
-timens a monte descendere, quia jam praesenserat quod Christus crucifigi debebat, dixit Bonum est nos hic esse; et non illuc descendere, in medium scilicet Judaeorum. Si autem huc venient furentes contra te, habemus Moysen qui Aegyptios debellavit, habemus et Eliam, qui ignem eduxit de caelo, et quinquagenos destruxit.
+Vel aliter. Petrus timens a monte descendere, quia jam praesenserat quod Christus crucifigi debebat, dixit Bonum est nos hic esse; et non illuc descendere, in medium scilicet Judaeorum. Si autem huc venient furentes contra te, habemus Moysen qui Aegyptios debellavit, habemus et Eliam, qui ignem eduxit de caelo, et quinquagenos destruxit.
 
 @trecho Origenes | super Matth. (tract. 3, circ. med.).
 Marcus autem ex persona sua dicit: Non enim sciebat quid diceret. Ubi considerandum, ne forte per excessum mentis hoc loquebatur, motus quodam spiritu alieno, ne forte scilicet ille spiritus qui voluit, quantum ad se, Christum scandalizare, ut recederet a passione omnibus hominibus salutari, ipse operans etiam hic seductorie vult evellere Christum sub colore boni, ut non condescendat hominibus, nec veniat ad eos, nec suscipiat mortem pro eis.
@@ -289,7 +286,7 @@ Capharnaum dicitur villa consolationis: et congruit interpretatio ad praedictam 
 Sequitur. Qui cum domi essent, interrogabat eos: Quid in via tractabatis? At illi tacebant.
 
 @trecho Chrysostomus
-Matthaeus autem dicit cap. 19, quod accesserunt ad Jesum discipuli dicentes: «Quis putas major est in regno caelorum??» Non enim ab initio narrationem incepit, sed tacuit de intelligentia Salvatoris circa discipulorum cogitationes; et dicta; quamvis posset intelligi quod ea etiam quae seorsum cogitabant, aut dicebant, dicebant ad eum, quia omnia erant ei ita cognita ac si ad eum dicta fuissent. Sequitur: Siquidem inter se in via disputaverant, qui esset illorum major. Lucas autem dicit cap. 9, quod «cogitatio intravit in discipulos, quis esset illorum major.» Cogitationem enim et intentionem eorum Dominus ex illorum verbis manifestavit secundum historiam evangelicam.
+Matthaeus autem dicit cap. 19, quod accesserunt ad Jesum discipuli dicentes: «Quis putas major est in regno caelorum?» Non enim ab initio narrationem incepit, sed tacuit de intelligentia Salvatoris circa discipulorum cogitationes; et dicta; quamvis posset intelligi quod ea etiam quae seorsum cogitabant, aut dicebant, dicebant ad eum, quia omnia erant ei ita cognita ac si ad eum dicta fuissent. Sequitur: Siquidem inter se in via disputaverant, qui esset illorum major. Lucas autem dicit cap. 9, quod «cogitatio intravit in discipulos, quis esset illorum major.» Cogitationem enim et intentionem eorum Dominus ex illorum verbis manifestavit secundum historiam evangelicam.
 
 @trecho Hieronymus | (super Qui cum domi essent).
 Recte autem in via tractabant de principatu. Similis enim est haec tractatio loco. Principatus enim sicut ingreditur, sic deferitur, et quamdiu tenetur, labitur et incertum est in qua mansione, idest in qua die, finiatur.
@@ -426,7 +423,7 @@ Vel hoc dicitur, quia omne munus victimae nostrae, quae est secundum orationem e
 Vel bonum est sal: bonum est Dei verbum audire frequentius et sale sapientiae spiritualis cordis arcana condire.
 
 @trecho Theophylactus | (circa finem Comment.)
-Sicut enim sal carnes conservat, et vermes eas non sinit generari; sic et sermo doctoris, si desiccativus erit, carnales homines constringit et in eis inextinguibilem vermem non sinit generari: si vero sit insulsus, idest si virtutem desiccativam et conservativam non habeat, in quo condietur??
+Sicut enim sal carnes conservat, et vermes eas non sinit generari; sic et sermo doctoris, si desiccativus erit, carnales homines constringit et in eis inextinguibilem vermem non sinit generari: si vero sit insulsus, idest si virtutem desiccativam et conservativam non habeat, in quo condietur?
 
 @trecho Chrysostomus
 Vel secundum Matthaeum, discipuli Christi sunt sal, qui totum orbem conservant, resistentes putredini, quae est ab idololatria et fornicatione peccatorum. Potest etiam intelligi quod unusquisque nostrum habeat tantum salis quantum capax est Dei gratiarum: unde et Apostolus conjungit gratiam sali, dicens Coloss. 4: «Sermo vester sit in gratia sale conditus.» Sal etiam est Dominus Jesus Christus, qui fuit sufficiens totam terram conservare et multos in terra fecit sales: quorum si aliquis marcescat (possibile est enim et bonos in putredinem transmutari) dignum est ut foras mittatur.

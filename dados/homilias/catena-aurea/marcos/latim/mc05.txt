@@ -170,7 +170,7 @@ Sequitur: Dicebat enim Quia si vel vestimenta ejus tetigero, salva ero.
 Fidelissima quidem est haec mulier, quae a fimbriis curationem speravit, propter quod consequitur sanitatem: unde sequitur: Et confestim, siccatus est fons sanguinis ejus, et sensit corpore quia sanata esset a plaga.
 
 @trecho Chrysostomus
-His autem qui fide tangunt Christum, virtutes cum sua voluntate donantur: unde sequitur: Et statim Jesus cognoscens in semetipso virtutem quae exierat de illo, conversus ad turbam ajebat: Quis tetigit vestimenta mea? Virtutes quidem Salvatoris exeunt ab eo non localiter, aut corporaliter, ipsum modo aliquo relinquentes: incorporales enim cum sint, ad alios exeunt, aliisque donantur, neque tamen extra eum sunt a quo exire dicuntur; sicut scientiae, quae a doctore discentibus tribuuntur. Dicit ergo: Cognoscens in semetipso virtutem quae exierat de eo: ut intelligeres quod eo sciente, non ignorante mulier salutem recepit. Interrogabat vero, Quis me tetigit? licet sciret tangentem, ut mulierem venientem manifestet, et ejus publicet fidem, et ne virtus miraculosi operis oblivioni tradatur. Sequitur: Et dicebant ei discipuli sui: Vides turbam comprimentem te, et dicis, Quis me tetigit?? Quaesierat autem Dominus, Quis me tetigit? idest cogitatione, et fide: non enim comprimentes turbae me tangunt, quia non cogitatu, et fide accedunt.
+His autem qui fide tangunt Christum, virtutes cum sua voluntate donantur: unde sequitur: Et statim Jesus cognoscens in semetipso virtutem quae exierat de illo, conversus ad turbam ajebat: Quis tetigit vestimenta mea? Virtutes quidem Salvatoris exeunt ab eo non localiter, aut corporaliter, ipsum modo aliquo relinquentes: incorporales enim cum sint, ad alios exeunt, aliisque donantur, neque tamen extra eum sunt a quo exire dicuntur; sicut scientiae, quae a doctore discentibus tribuuntur. Dicit ergo: Cognoscens in semetipso virtutem quae exierat de eo: ut intelligeres quod eo sciente, non ignorante mulier salutem recepit. Interrogabat vero, Quis me tetigit? licet sciret tangentem, ut mulierem venientem manifestet, et ejus publicet fidem, et ne virtus miraculosi operis oblivioni tradatur. Sequitur: Et dicebant ei discipuli sui: Vides turbam comprimentem te, et dicis, Quis me tetigit? Quaesierat autem Dominus, Quis me tetigit? idest cogitatione, et fide: non enim comprimentes turbae me tangunt, quia non cogitatu, et fide accedunt.
 
 @ligacao
 Sequitur: Et circumspiciebat videre eam quae hoc fecerat.
@@ -222,7 +222,7 @@ Non enim humilis Christus ad ostentationem voluit aliquid operari.
 Sequitur: Et veniunt in domum Archisynagogi, et vident tumultum et flentes et ejulantes multum.
 
 @trecho Chrysostomus
-Ipse autem jubet non ululare, tamquam puella non sit mortua, sed dormiens: unde sequitur: Et ingressus ait: Quid turbamini et ploratis?? Puella non est mortua, sed dormit.
+Ipse autem jubet non ululare, tamquam puella non sit mortua, sed dormiens: unde sequitur: Et ingressus ait: Quid turbamini et ploratis? Puella non est mortua, sed dormit.
 
 @trecho Hieronymus | (Marc. 5 circ. fin. Comment.).
 Archisynagogo dicitur: Filia tua mortua est; Jesus autem dixit: Non est mortua, sed dormit. Utrumque verum est; quasi dicat: Mortua est vobis, mihi dormit.
