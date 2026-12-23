@@ -1,31 +1,31 @@
 {
  "estatisticas": {
-  "so_a_base": 791,
-  "decisao": 1176,
-  "unanime": 75600,
-  "maioria": 15707,
-  "pontuacao": 2794,
-  "lexico": 258,
+  "so_a_base": 804,
+  "decisao": 1236,
+  "unanime": 75602,
+  "maioria": 15698,
+  "pontuacao": 2791,
+  "lexico": 257,
   "autor": 1409,
-  "parma_no_empate": 64,
+  "parma_no_empate": 63,
   "acrescentada": 6,
-  "duvida": 163,
-  "erro_comum_de_parma": 38,
+  "duvida": 134,
+  "erro_comum_de_parma": 34,
   "virgula": 118,
   "ponto_tirado": 50,
   "ponto_da_abreviatura": 1,
   "caixa_no_meio": 14,
-  "fecho_repetido": 27,
+  "fecho_repetido": 28,
   "mare_marc": 5,
   "metade_tirada": 17,
-  "tirada": 408
+  "tirada": 426
  },
  "decisoes": {
-  "registradas": 1176,
-  "aplicadas": 1176,
+  "registradas": 1236,
+  "aplicadas": 1236,
   "sem_lugar": []
  },
- "duvidas_pendentes": 328,
+ "duvidas_pendentes": 274,
  "divisao": {
   "0": {
    "avisos": [
@@ -124,8 +124,8 @@
   "13": {
    "avisos": [
     "seção 3: no Evangelho o OCR lê «9.»",
-    "seção 5: no comentário o OCR lê «9.»",
-    "seção 6: no comentário o OCR lê «9.»"
+    "seção 5: no comentário o OCR lê «3.»",
+    "seção 6: no comentário o OCR lê «5.»"
    ],
    "conferencia": []
   },
@@ -566,17 +566,6 @@
    "pagina": 406
   },
   {
-   "chave": "l432:1265:3632",
-   "texto": "s",
-   "outras": {
-    "vives": "si",
-    "turim": "st"
-   },
-   "regra": "parma_no_empate",
-   "capitulo": 13,
-   "pagina": 416
-  },
-  {
    "chave": "l436:1183:2746",
    "texto": "Bethaniae",
    "outras": {
@@ -699,6 +688,54 @@
   }
  ],
  "linhas_tiradas": [
+  {
+   "chave": "l381:2958:1261",
+   "texto": "ualeat",
+   "capitulo": null,
+   "pagina": 365
+  },
+  {
+   "chave": "l381:2958:1194",
+   "texto": "na",
+   "capitulo": null,
+   "pagina": 365
+  },
+  {
+   "chave": "l381:2958:1167",
+   "texto": "UR",
+   "capitulo": null,
+   "pagina": 365
+  },
+  {
+   "chave": "l381:2958:1147",
+   "texto": "o",
+   "capitulo": null,
+   "pagina": 365
+  },
+  {
+   "chave": "l381:2958:1128",
+   "texto": "sw",
+   "capitulo": null,
+   "pagina": 365
+  },
+  {
+   "chave": "l381:2958:1047",
+   "texto": "m",
+   "capitulo": null,
+   "pagina": 365
+  },
+  {
+   "chave": "l381:2962:1037",
+   "texto": "es",
+   "capitulo": null,
+   "pagina": 365
+  },
+  {
+   "chave": "l381:2971:1214",
+   "texto": "rar",
+   "capitulo": null,
+   "pagina": 365
+  },
   {
    "chave": "l391:164:3250",
    "texto": "El",
@@ -2182,6 +2219,42 @@
    "pagina": 442
   },
   {
+   "chave": "l458:449:3270",
+   "texto": "ornnes",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:624:3265",
+   "texto": "HEHIQSIDSTHBUROO?",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1024:3264",
+   "texto": "D62IUDSIP",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1246:3268",
+   "texto": "HOT",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1366:3265",
+   "texto": "IGOSSIA.",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1550:3270",
+   "texto": "9»",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
    "chave": "l458:642:3429",
    "texto": "gen",
    "capitulo": null,
@@ -2316,6 +2389,30 @@
   {
    "chave": "l458:1286:3546",
    "texto": "l",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:81:3690",
+   "texto": "z",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:844:3673",
+   "texto": "1",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:959:3664",
+   "texto": "kin",
+   "capitulo": null,
+   "pagina": 442
+  },
+  {
+   "chave": "l458:1100:3653",
+   "texto": "pdifsomds",
    "capitulo": null,
    "pagina": 442
   },

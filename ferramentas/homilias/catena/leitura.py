@@ -166,8 +166,14 @@ def linhas_da_imagem(n):
         # a altura da linha é a das palavras: as aspas e os sinais soltos são baixos, e numa linha curta de citação
         # («« babit. »») a mediana com eles tomava a linha por ruído
         alturas = [c[3] for w, c in zip(ws, caixa) if re.search(r'[A-Za-z0-9]', w['text'])] or [c[3] for c in caixa]
+        # e numa linha de palavras curtas sem haste («an mane ); ne cum») a mediana é a do olho da letra: para não a
+        # tomar por ruído, vale também a altura das palavras com haste, maiúscula ou algarismo
+        plenas = [c[3] for w, c in zip(ws, caixa) if re.search(r'[A-Zbdfhklgjpqty0-9]', w['text'])]
+        h = statistics.median(alturas)
+        if h < 24 and plenas:
+            h = statistics.median(plenas)
         out.append({'top': min(c[1] for c in caixa), 'left': min(c[0] for c in caixa),
-                    'right': max(c[0] + c[2] for c in caixa), 'h': statistics.median(alturas),
+                    'right': max(c[0] + c[2] for c in caixa), 'h': h,
                     'texto': ' '.join(w['text'] for w in ws), 'ws': list(zip([w['text'] for w in ws], caixa))})
     return W, H, out
 
