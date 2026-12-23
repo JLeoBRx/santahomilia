@@ -1,0 +1,220 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "epigrafe",
+   "frances": "Alors ils verront venir le Fils de Dieu avec une grande puissance et une majesté terrible,",
+   "traducao": "Então verão vir o Filho de Deus com grande poder e uma majestade terrível,",
+   "nota": "o francês diz «le Fils de Dieu», o latim «Filium hominis»: traduzi o francês, como pede o ponto 3 do ciclo 9"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "fracard",
+   "traducao": "estrondo",
+   "nota": "«fracard» da edição lido «fracas»"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "s’il a tout vu vos actions",
+   "traducao": "se ele viu todas as vossas ações",
+   "nota": "«tout» lido «toutes»: o objeto vem no plural"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "les hommes sécheront de frayeur sur la plante de leurs pieds",
+   "traducao": "os homens secarão de pavor sobre a planta dos seus pés",
+   "nota": "expressão ao pé da letra, sem precedente"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "pourriez-vous, M.F., entendre tous ces hommes sans verser des torrents de larmes et crier miséricorde.",
+   "traducao": "não poderíeis, meus irmãos, ouvir todos esses homens sem derramar torrentes de lágrimas e clamar misericórdia.",
+   "nota": "pergunta positiva que a edição fecha com ponto: com o «não», para não inverter o sentido"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "que l’enfer vomit déjà",
+   "traducao": "que o inferno já vomitasse",
+   "nota": "«vomit» lido «vomît»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Voulant faire périr l’univers par un déluge, l’arche de Noé",
+   "traducao": "Querendo fazer perecer o universo por um dilúvio, a arca de Noé",
+   "nota": "gerúndio sem sujeito próprio, como a edição"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "une comète en forme de coutelas",
+   "traducao": "um cometa em forma de cutelo",
+   "nota": "«coutelas» → «cutelo»; sem precedente"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "dans les chaos de la mer[^1]",
+   "traducao": "no caos do mar[^1]",
+   "nota": "plural francês → singular; palavra mantida por causa da nota 1"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "Venez, lui dira-t-elle, venez, le compagnon de mes souffrances ; si vous avez travaillé à plaire à Dieu",
+   "traducao": "Vem, dir-lhe-á ela, vem, companheiro dos meus sofrimentos; se trabalhaste para agradar a Deus",
+   "nota": "a alma ao corpo, uma só entidade: «tu»"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "Ah ! vous y verrez Celui qui, tant de fois, est venu reposer dans votre cœur.",
+   "traducao": "Ah! vós vereis ali Aquele que, tantas vezes, veio repousar no vosso coração.",
+   "nota": "«vós» (aos membros) depois do trecho em «tu» ao corpo"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "autant qu’ils ont sauvé (d’âmes), autant de rayons de gloire",
+   "traducao": "quantas (almas) salvaram, tantos raios de glória",
+   "nota": "parêntese de «d’âmes» → «(almas)»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Voyez-vous toutes ces vierges, la couronne de la virginité sur la tête.",
+   "traducao": "Vedes todas essas virgens, a coroa da virgindade na cabeça.",
+   "nota": "pergunta (invitação) fechada com ponto: afirmação"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "Ah ! qui pourra comprendre et nous raconter les malédictions que le corps et l’âme vont se vomir pendant toute l’éternité.",
+   "traducao": "Ah! quem poderá compreender e contar-nos as maldições que o corpo e a alma vão vomitar um contra o outro durante toda a eternidade.",
+   "nota": "pergunta fechada com ponto, como a edição"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "Avance, malheureux, qui a tant méprisé un Dieu si bon.",
+   "traducao": "Avança, infeliz, que tanto desprezou um Deus tão bom.",
+   "nota": "«qui a» (3ª pessoa) depois do vocativo: mantido como a edição"
+  },
+  {
+   "bloco": "paragrafo 13",
+   "frances": "Le voilà qui arrive, assis sur un trône",
+   "traducao": "Aí vem ele, sentado num trono",
+   "nota": "«Le voilà qui arrive»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "vos noirceurs",
+   "traducao": "as vossas maldades",
+   "nota": "«noirceurs» → «maldades»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "Viens, viens, ivrogne, regarde, voilà jusqu’à un verre de vin",
+   "traducao": "Vem, vem, ébrio, olha, eis até um copo de vinho",
+   "nota": "Cristo ao ébrio: «tu» do francês"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "les péchés de tes enfants sont les tiens[^2]",
+   "traducao": "os pecados dos teus filhos são os teus[^2]",
+   "nota": "«tes» e «tiens» (singular) do francês"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "Les voyez-vous ces mauvais chrétiens qui avaient si souvent à la bouche",
+   "traducao": "Vede-los, estes maus cristãos que tinham tantas vezes na boca",
+   "nota": "«vede-los» (lição 8 do ciclo 8)"
+  },
+  {
+   "bloco": "paragrafo 16",
+   "frances": "(disaient qu’ils) trouvaient encore le pain bien bon",
+   "traducao": "(diziam que) ainda achavam o pão muito bom",
+   "nota": "parêntese que envolve «diziam que»"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "Ah ! malheureux, vous dira Jésus-Christ, si vous étiez né parmi les nations idolâtres",
+   "traducao": "Ah! infelizes, dir-vos-á Jesus Cristo, se tivésseis nascido entre as nações idólatras",
+   "nota": "singular marcado do francês vai ao plural do auditório (§18, §21); alternativa «tu»"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "vous à qui l’on parle de votre bonheur éternel ?",
+   "traducao": "vós a quem falam da vossa felicidade eterna?",
+   "nota": "«l’on parle» → 3ª plural"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "frances": "Mon ami, je connais trois sortes d’occasions qui peuvent nous porter au péché.",
+   "traducao": "Meu amigo, conheço três espécies de ocasiões que nos podem levar ao pecado.",
+   "nota": "«Mon ami» abre o «tu» sem verbo em 2ª pessoa; volta ao «vós» em «Vous avez entendu»"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "frances": "Mais ne voyez-vous pas que Dieu qui nous a promis son secours dans nos tentations ne nous l’a pas promis lorsque nous avons la témérité de nous exposer de nous-même.",
+   "traducao": "Mas vedes bem que Deus, que nos prometeu o seu socorro nas nossas tentações, não no-lo prometeu quando temos a temeridade de nos expor por nós mesmos.",
+   "nota": "pergunta negativa fechada com ponto: sentido afirmativo (R-L3-03)"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "un peintre chrétien à qui il avait donné commission de peindre dans son palais la chasse la plus terrible aux bêtes farouches ; lui peignit au contraire le jugement dernier",
+   "traducao": "um pintor cristão a quem ele tinha dado a encomenda de pintar no seu palácio a caça mais terrível às feras, pintou-lhe, pelo contrário, o juízo final",
+   "nota": "«;» entre subordinada e principal → vírgula (6.4)"
+  },
+  {
+   "bloco": "paragrafo 25",
+   "frances": "lui disant, qu’il en avait la moitié",
+   "traducao": "dizendo-lhe que já tinha pago a metade",
+   "nota": "«pago» suprido pelo sentido da dívida"
+  },
+  {
+   "bloco": "paragrafo 25",
+   "frances": "jusqu’à ce que le bon Dieu m’a pardonné",
+   "traducao": "até que o bom Deus me perdoasse",
+   "nota": "indicativo da edição lido subjuntivo"
+  },
+  {
+   "bloco": "paragrafo 25",
+   "frances": "Saint Jean Climaque nous rapporte un trait qui fait frémir.",
+   "traducao": "São João Clímaco nos relata um traço que faz estremecer.",
+   "nota": "«trait» → «traço»"
+  },
+  {
+   "bloco": "paragrafo 25",
+   "frances": "(qui n’avons) point fait de pénitence",
+   "traducao": "(que não temos) feito penitência alguma",
+   "nota": "parêntese que envolve «que não temos»"
+  },
+  {
+   "bloco": "paragrafo 26",
+   "frances": "Oh ! que nous sommes aveugles, mes frères, si nous ne profitons du peu de temps qui nous reste à vivre pour nous assurer le ciel.",
+   "traducao": "Oh! como somos cegos, meus irmãos, se não aproveitamos o pouco tempo que nos resta viver para nos assegurar o céu.",
+   "nota": "exclamação fechada com ponto, como a edição"
+  },
+  {
+   "bloco": "nota 1 1883",
+   "frances": "“ Chaos de la mer, ” expression biblique.",
+   "traducao": "“Caos do mar,” expressão bíblica.",
+   "nota": "nota que explica a palavra «caos» do texto; a vírgula dentro das aspas como a edição"
+  },
+  {
+   "bloco": "nota 2 1883",
+   "frances": "Les paroles qui suivent, expliquent ce que la pensée du Vénérable paraît avoir de sévère",
+   "traducao": "As palavras que seguem explicam o que o pensamento do Venerável parece ter de severo",
+   "nota": "a vírgula entre sujeito e verbo sai (6.4)"
+  },
+  {
+   "bloco": "nota 3 1883",
+   "frances": "Chacun est “ responsable des péchés qu’il n’a pas commis lui-même, ” mais que par sa faute",
+   "traducao": "Cada um é “responsável pelos pecados que não cometeu ele mesmo,” mas que, por sua culpa",
+   "nota": "a vírgula de «mais que, par sa faute, » entra (inciso)"
+  }
+ ],
+ "exames": {
+  "paragrafo 3: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 16 e o português 14. A diferença de 2 vem de: «Hélas !» (1), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 16: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 19 e o português 17. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 22: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 9 e o português 7. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 25: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 25 e o português 22. A diferença de 3 vem de: «Hélas !» (3), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 1: meus irmãos": "O francês traz «mes frères» (não «M.F.»), que se traduz «meus irmãos»; a ferramenta só conta «M.F.». Há um «mes frères» e um «meus irmãos»: nada foi acrescentado.",
+  "paragrafo 2: meus irmãos": "O francês traz «mes frères» (não «M.F.»), que se traduz «meus irmãos»; a ferramenta só conta «M.F.». Há um «mes frères» e um «meus irmãos».",
+  "paragrafo 11: razao": "Parágrafo curto (32 palavras no francês e 27 na tradução); a razão baixa vem da concisão do português («faire amende honorable» → «fazer desagravo», «Mais non» → «Mas não», «ce royaume éternel» → «neste reino eterno»). Conferi frase por frase: nenhuma foi omitida.",
+  "paragrafo 17: razao": "A razão 0.85 vem da concisão do português: o pronome sujeito cai («il nous a donné» → «Deu-nos», «il n’a point mis» → «não pôs»), as preposições se contraem («de la» → «da») e «ne… que» vira «só». Conferi frase por frase ao lado do francês: nenhuma frase, oração ou inciso foi omitido.",
+  "paragrafo 26: meus irmãos": "Há um «M.F.» (na primeira frase) e um «mes frères» («Oh ! que nous sommes aveugles, mes frères»): os dois viram «meus irmãos», e por isso a ferramenta conta dois na tradução e um «M.F.» no francês."
+ }
+}
