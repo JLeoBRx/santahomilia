@@ -5575,3 +5575,69 @@ onde a edição o deixa incompleto. É o último sermão da obra, como diz a not
   (v64 a v85).
 - **Avisos.** Um de razão de palavras (§15) e um de palavra francesa (nota
   4), pelo título da obra, com exame escrito. Nenhuma frase omitida.
+
+## v01 — Primeiro domingo do Advento, «Sobre o Juízo final»
+
+Tarefa 2-18, 23/12/2026. Conferência: `revisao-traducao/v01.json`. Do lote
+de seis (v01 a v04 e os dois textos de abertura da edição de 1893) da
+oficina de tradução (`oficina/`), no fluxo novo: primeira redação,
+especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo revisor e
+revisão em `oficina/revisaoopus.md`. Cerca de 6.900 palavras no francês
+(parágrafos e notas), em 26 parágrafos e 3 notas, todas de 1883. Da segunda
+vinda de Jesus Cristo, já não escondido num estábulo, mas em majestade
+(§1–§5), o sermão descreve os sinais que precedem o julgamento, a
+ressurreição dos corpos e a separação dos justos e dos réprobos (§6–§13);
+depois o julgamento, em que Jesus Cristo convence os pecadores dos seus
+pecados e responde às suas desculpas (§14–§22), e os exemplos dos que o
+pensamento do julgamento converteu ou levou à penitência (§22–§25), antes da
+conclusão (§26). É o primeiro sermão do tomo 1, revisto pela edição de 1883.
+
+- **Cabeçalho e epígrafe.** Duas linhas, como a edição: «PRIMEIRO DOMINGO DO
+  ADVENTO» e «Sobre o Juízo final». O latim letra por letra; as duas linhas
+  francesas traduzidas, com «o Filho de Deus» onde o latim diz «Filium
+  hominis», porque a tradução segue o francês da edição (G-01); a referência
+  → «(Lc 21,27)».
+- **Tratamento.** «Vós» ao auditório e nas orações. «Tu» onde o francês o
+  usa e onde há uma só pessoa: a alma ao corpo (§8, §12), com «tu verás ali
+  Aquele que… veio repousar no teu coração», porque o «votre cœur» volta ao
+  corpo depois dos membros (R-v01-05, G-12); Cristo ao condenado e ao ébrio
+  (§13, §14). O vocativo no singular marca o singular (lição 2 do ciclo 5):
+  «Ah! infeliz, dir-te-á Jesus Cristo» (§18; R-v01-07) e «Dize antes,
+  pecador» (§21; R-v01-09), com o «tu» até o fim da fala (G-23); o §19 fica
+  no plural, como a edição o dá. O «Meu amigo» do §20 não traz segunda
+  pessoa do singular, e o parágrafo segue em «vós», «Ouvistes cantar»
+  (G-24).
+- **Parênteses de 1883.** Dezessete, nos dois lados, bloco por bloco; quando
+  o pronome se funde no verbo, o parêntese envolve o verbo («(Fostes)»,
+  «(sereis)», «(quisemos)»).
+- **O que ficou como a edição dá.** A frase do §6 sem sujeito próprio
+  («Querendo… a arca de Noé», G-07); as perguntas com «quem» fechadas com
+  ponto (G-16); «que tanto desprezou», na terceira pessoa (§13; G-17); «os
+  pecados dos teus filhos são os teus», que a nota 2 cita (G-20); as falas
+  sem aspas.
+- **Erros da edição lidos pelo sentido.** «fracard» → «estrondo» (§2; G-03);
+  «tout vu vos actions» → «viu todas as vossas ações» (§3; G-05); «vomit»
+  lido «vomît» (§4); «s’écria-il» → «exclamou» (§25); «qu’il en avait la
+  moitié» → «já tinha pago a metade» (§25; G-28).
+- **Vocabulário e pontuação.** «nos caos do mar», com o plural no artigo,
+  como no §8 (§7; R-v01-03, G-09); «ravissement» → «arrebatamento», como nos
+  sermões fechados (§8; R-v01-04, G-13); «se donneront» recíproco, «se darão
+  mutuamente mil e mil maldições» (§12; R-v01-06, G-15); «sont passées pour
+  vous» → «acabaram para vós» (§22; R-v01-10); «Le voici» → «Ei-lo» (§26;
+  R-v01-13); «juramentos» (G-21); «côvados» (G-10); «Hélas !» → «Ai,»;
+  «Malheur à» → «Ai de». As vírgulas de 6.4: a de antes de «et» fica (§1,
+  §6; R-v01-01, -02), e o «;» entre o sujeito e o verbo sai (§22; R-v01-11,
+  G-27).
+- **Tempo e modo.** «até que o bom Deus me perdoou», com o indicativo de
+  1883 (§25; R-v01-12, G-29); «talvez… ouçamos» (G-02).
+- **Notas.** As três de 1883 traduzidas inteiras, com o latim letra por
+  letra; «Jonas, c. II, v. 6.» → «Jn 2,6.». As referências não foram
+  conferidas contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; treze correções do revisor, todas na conferência (13 mudanças,
+  34 dúvidas): as acima, mais «E é que só rezastes por rotina», com o «Et»
+  do francês (§19; R-v01-08).
+- **Avisos.** Quatro de frases (§3, §16, §22, §25), dois de razão de
+  palavras (§11, §17) e três de «meus irmãos» (§1, §2, §26), com exame
+  escrito. Nenhuma frase omitida.
