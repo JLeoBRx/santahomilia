@@ -5772,3 +5772,85 @@ verdadeiramente a Deus (§25). Do tomo 1, revisto pela edição de 1883.
   especificação.
 - **Avisos.** Quatro de frases (§4, §6, §14, §18) e um de razão de palavras
   (§9), com exame escrito. Nenhuma frase omitida.
+
+## v04 — Quarto domingo do Advento, «Sobre a Satisfação»
+
+Tarefa 2-18, 23/12/2026. Conferência: `revisao-traducao/v04.json`. Do lote
+de seis (v01 a v04 e os dois textos de abertura da edição de 1893) da
+oficina de tradução (`oficina/`), no fluxo novo: primeira redação,
+especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo revisor e
+revisão em `oficina/revisaoopus.md`. Cerca de 7.300 palavras no francês
+(parágrafos e notas), em 24 parágrafos e 7 notas (5 de 1883 e 2 de 1893).
+Das condições do sacramento da penitência, de que a satisfação é a quarta
+(§1–§5), o sermão mostra que Deus sempre exigiu satisfação pelo pecado
+(§6–§10), que é preciso cumprir a penitência dada pelo confessor, inteira e
+no tempo marcado, sem se contentar com ela (§11–§15), e os meios de
+satisfazer à justiça de Deus: a oração, o jejum, a esmola corporal e
+espiritual, com os deveres dos pais e dos patrões, as ações de cada dia e as
+indulgências (§16–§22); por fim, a satisfação ao próximo (§23–§24), onde a
+edição corta o sermão. Do tomo 1, revisto pela edição de 1883.
+
+- **Cabeçalho e epígrafe.** Duas linhas, como a edição: «QUARTO DOMINGO DO
+  ADVENTO» e «Sobre a Satisfação». O latim letra por letra; a linha francesa
+  traduzida sem ponto final, como a edição (G-01); a referência → «(Lc
+  3,8)».
+- **Tratamento.** «Vós» ao auditório e «nós» onde o pregador se inclui; não
+  há «mon ami» nem outra apóstrofe a um só ouvinte. Os singulares que só
+  concordam com o «vous» («sûr», «obligé», «négligent») vão ao plural (G-11;
+  lição 2 do ciclo 5). As falas aos criados e ao devedor e as orações a Deus
+  ficam em «vós».
+- **Parênteses.** Seis, nos dois lados, bloco por bloco: §7, §9 («(as obras
+  mais)», G-08), §13, §14, §16 e §17 («(Dan. IV, 24)», com a nota 4; G-06,
+  G-13).
+- **O que ficou como a edição dá.** A epígrafe sem ponto final; o ponto que
+  fecha a pergunta do §4 (G-05); «vos perdoará os nossos pecados» (§13;
+  G-10); a pergunta do §19 fechada com «!», que nega: «Meu Deus! não podemos
+  deixar perecer almas tão preciosas» (R-v04-22, G-16; R-v55-19); «200 dias»
+  no §22, conferido na imagem de 1883, embora a nota 6 dê 300 (G-18); o fim
+  cortado em «É a felicidade que…» (G-22).
+- **O «!OO» do §22.** O texto francês traz «!OO jours». O tradutor o leu
+  «300», pela nota 7; a imagem de 1883 (tomo 1, p. 102 do PDF) traz «100
+  jours», com o «1» da fonte parecido com «!» e «O» por zero. A tradução
+  segue a imagem, «há 100 dias» (R-v04-29, G-19). Os registros da Etapa 1
+  não tratam desse ponto; o texto francês fica como está até decisão do
+  responsável.
+- **Erros da edição lidos pelo sentido.** «était pas» lido «n’était pas»
+  (§9; G-08); «par là faute» lido «par la faute» (§18); «le réparer» (a
+  reputação) → «repará-la» (§24).
+- **Vocabulário e pontuação.** «me direz-vous» → «dir-me-eis» (§9, §17, §19
+  três vezes; R-v04-05, -17, -21, -23, -25); «faire l’aumône» → «dar esmola»
+  (§17, §19, §24; R-v04-17, -35, -36); «Le voici» → «Ei-lo» (§17); «vouloir
+  bien» → «dignar-se» (§14; R-v04-14); «comme vous dit» → «como vos diz»
+  (§3; R-v04-03); «Il dit lui-même» → «Ele mesmo diz» (§7; R-v04-04); «vous
+  n’y pensez pas» → «não pensais nisso», como em v34 e v84 (§9; R-v04-07);
+  «ter-vos-á ordenado», com a mesóclise (§13; R-v04-09, -10); «pelo receio
+  que tem» (§14; R-v04-11); «Si vous vous trouvez d’avoir» → «Se vos
+  acontece ter» (§14; R-v04-12); «Avons-nous été négligent…, imposons-nous»
+  → «Se fomos negligentes…, imponhamo-nos» (§14; R-v04-13); «para depois da
+  nossa morte» (§15; R-v04-15); «vós a consolais com as vossas palavras»
+  (§17; R-v04-18); «Conhecei-los» (§18; R-v04-19); «quantos filhos
+  perdidos», os filhos do parágrafo (§18; R-v04-20); «por demais verdadeiro»
+  (§19; R-v04-24); «ao último ponto» (§21; R-v04-27); «Cabe a nós» (§21;
+  R-v04-28, G-17); «desdenhosas» para «méprisantes» (§23; R-v04-31);
+  «remitidos» (G-02); «tostões» (G-12); «patrões e patroas», «criados»
+  (G-14); «via-sacra» (G-20). As vírgulas de 6.4: as relativas sem vírgula
+  no francês ficam sem ela (§1, §9, §17; R-v04-02, -06, -16), a vírgula
+  antes de «et» fica (§21; R-v04-26), e a vírgula entre o sujeito e o verbo
+  sai (nota 1; R-v04-33, -34).
+- **Tempo e modo.** «com a condição de sofrermos» (§1; R-v04-01, G-03); «dos
+  que tivessem omitido… tivessem esquecido… não tivessem podido», o
+  condicional do francês como hipótese (§12; R-v04-08); «que devíamos
+  sofrer» (§22; R-v04-30); «como se fosse por maledicência» (§23; R-v04-32).
+- **Notas.** As cinco de 1883 e as duas de 1893 traduzidas inteiras: a 1 e a
+  2 retomam o texto; a 3 explica uma palavra do §16, que fica no texto; a 4
+  e a 5 são referências de 1893 («Dn 4,24.», «Lc 7,47.»); a 6 e a 7 trazem
+  as ladainhas e as suas indulgências, com os nomes em português, «Pio IX»,
+  «Loreto», «S. Cong. dos Ritos» e as datas por extenso (G-23, G-24). As
+  referências não foram conferidas contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; trinta e seis correções do revisor, todas na conferência (36
+  mudanças, 29 dúvidas): as acima.
+- **Avisos.** Quatro de frases (§1, §9, §17, §19), dois de algarismos (§17,
+  §22) e um de razão de palavras (§23), com exame escrito. Nenhuma frase
+  omitida.
