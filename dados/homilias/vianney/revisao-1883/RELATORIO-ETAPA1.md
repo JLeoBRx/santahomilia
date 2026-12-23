@@ -402,3 +402,32 @@ O teste «1C3-08» confere a correção de v70 no lugar, a forma anterior regist
 - **Divergências não cobertas** (seção 11): corrigir qualquer uma depende de decisão do responsável.
 - **Merge em `main` e publicação.** Dependem de autorização expressa do responsável; a aprovação da Etapa 1 e a tarefa 1C3-08 não os autorizam.
 - **Revisão humana do site.** O site precisa de revisão humana, como etapa separada, depois da publicação autorizada.
+
+## 15. Correção depois do encerramento (tarefa 2-19)
+
+Esta seção foi acrescentada em 23/12/2026. As seções 1 a 14 ficam como no
+encerramento, e o relatório consolidado (`etapa1-consolidado.json`) também.
+
+Na revisão da tradução do v04 (tarefa 2-18, G-19 e R-v04-29), o revisor viu
+na imagem de 1883 uma leitura que nenhuma tarefa da Etapa 1 tratava:
+
+| Sermão | Lugar | Forma anterior | Forma adotada | Imagem de 1883 |
+|---|---|---|---|---|
+| v04 | §22 | «il y a !OO jours» | «il y a 100 jours» | p. 102 do PDF do tomo 1 |
+
+- **Leitura:** o «1» dessa fonte parece um «!», e «OO» são a letra «O» no
+  lugar do zero. A camada de texto do PDF lê «400». Na mesma página, a imagem
+  confirma o «200 jours» do texto.
+- **Por que ficou fora:** a V13 conferiu a pontuação e não registrou o «!»
+  desse número; a 1C3-05 tratou dos algarismos no lugar de letras, não do
+  contrário.
+- **Autorização:** «Corrigir para 100» (responsável, 23/12/2026).
+- **Aplicação:** camada «2-19», depois da «1C3-08», em
+  `revisao-1883/correcao-pos-etapa1.json`. A forma anterior fica em
+  «variantes_1893». Só esse número muda; os outros sermões, as notas e as
+  chamadas ficam como estavam.
+- **Contagens:** «palavras» do catálogo de v04 passa de 7.092 a 7.091; as
+  contagens da seção 13 são as do encerramento.
+
+O teste «2-19» confere a troca no lugar, a forma anterior registrada como
+variante e nenhum outro sermão mudado.

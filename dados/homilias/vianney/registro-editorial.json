@@ -2768,7 +2768,22 @@
     "condicao_cumprida_em": "1C3-08 (2026-12-19; revisao-1883/correcao-final-1c3.json)",
     "autorizacao": "«1C3-08 — Correção final de v70 e encerramento documental da Etapa 1» (responsável, 2026-12-19)",
     "publicacao": "A tarefa 1C3-08 não autoriza merge em main, publicação, deploy nem alteração do site; cada um depende de autorização expressa do responsável."
-   }
+   },
+   "correcoes_depois_do_encerramento": [
+    {
+     "tarefa": "2-19",
+     "data": "2026-12-23",
+     "sermao": "v04",
+     "bloco": "@paragrafo 22",
+     "forma_anterior": "il y a !OO jours",
+     "forma_adotada": "il y a 100 jours",
+     "pagina_1883_pdf": "102 (tomo 1)",
+     "camada": "2-19",
+     "registro": "revisao-1883/correcao-pos-etapa1.json",
+     "autorizacao": "«Corrigir para 100» (responsável, 2026-12-23), em resposta à pergunta «Corrijo «!OO jours» para «100 jours» no francês do v04 §22?», depois do relatório do fechamento do ciclo 9 (2-18).",
+     "nota": "Correção pontual depois do encerramento, achada na revisão da tradução (Etapa 2). A Etapa 1 não é reaberta: o relatório consolidado e as decisões V1 a V24 ficam como no encerramento; RELATORIO-ETAPA1.md tem a seção 15."
+    }
+   ]
   },
   "etapa_2": {
    "nome": "Tradução portuguesa",
@@ -3242,11 +3257,26 @@
       "v01": "traduzido e conferido (revisao-traducao/v01.json): 13 mudanças registradas (todas do revisor), 34 dúvidas registradas, 9 avisos examinados (frases em §3, §16, §22, §25; «meus irmãos» em §1, §2, §26; razão de palavras em §11, §17); 3 notas (3 de 1883)",
       "v02": "traduzido e conferido (revisao-traducao/v02.json): 21 mudanças registradas (3 do tradutor na segunda leitura e 18 do revisor), 28 dúvidas registradas, 7 avisos examinados (frases em §10, §14, §16, §19, §20, §23, §25); 1 nota (1 de 1893)",
       "v03": "traduzido e conferido (revisao-traducao/v03.json): 19 mudanças registradas (todas do revisor), 30 dúvidas registradas, 5 avisos examinados (frases em §4, §6, §14, §18; razão de palavras em §9); 1 nota (1 de 1893)",
-      "v04": "traduzido e conferido (revisao-traducao/v04.json): 36 mudanças registradas (todas do revisor), 29 dúvidas registradas, 7 avisos examinados (frases em §1, §9, §17, §19; algarismos em §17, §22; razão de palavras em §23); 7 notas (5 de 1883, 2 de 1893)",
+      "v04": "traduzido e conferido (revisao-traducao/v04.json): 36 mudanças registradas (todas do revisor), 29 dúvidas registradas, 7 avisos examinados (frases em §1, §9, §17, §19; algarismos em §17, §22; razão de palavras em §23); 7 notas (5 de 1883, 2 de 1893) [depois da correção do francês na tarefa 2-19 (2026-12-23), a conferência foi registrada de novo, com 6 avisos examinados: o de algarismos do §22 deixou de existir]",
       "v00-prefacio-1893": "traduzido e conferido (revisao-traducao/v00-prefacio-1893.json): 5 mudanças registradas (todas do revisor), 28 dúvidas registradas, nenhum aviso; 2 notas (as 2 da própria edição de 1893)",
       "v00-aprovacoes-1893": "traduzido e conferido (revisao-traducao/v00-aprovacoes-1893.json): 12 mudanças registradas (todas do revisor), 34 dúvidas registradas, 8 avisos examinados (razão de palavras em §10, §14, §27, §55, §57, §74, §86; palavra francesa em §37); sem notas"
      },
      "situacao": "entregue em 2026-12-23; aguarda a avaliação do responsável",
+     "concluida_em": "2026-12-23"
+    },
+    {
+     "id": "2-19",
+     "nome": "Correção do texto francês de v04, §22: «!OO jours» → «100 jours» (leitura de 1883)",
+     "descricao": "Caso achado na revisão da tradução do v04 (tarefa 2-18, G-19 e R-v04-29): o texto francês trazia «!OO jours», que o tradutor lera «300» pela nota 7; a imagem de 1883 (tomo 1, p. 102 do PDF) traz «100 jours», com o «1» da fonte parecido com «!» e a letra «O» por zero. Nenhum registro da Etapa 1 tratava desse ponto. Correção feita como camada posterior à V13 (id «2-19», depois da «1C3-08») por ferramentas/homilias/vianney/correcao_pos_etapa1.py, com a forma anterior preservada como variante de 1893; nada mais muda no texto francês. A Etapa 1 não é reaberta: o relatório consolidado (etapa1-consolidado.json) e as decisões V1 a V24 ficam como no encerramento.",
+     "autorizacao": "«Corrigir para 100» (responsável, 2026-12-23), em resposta à pergunta «Corrijo «!OO jours» para «100 jours» no francês do v04 §22?», depois do relatório do fechamento do ciclo 9 (2-18).",
+     "registro": "revisao-1883/correcao-pos-etapa1.json",
+     "resultado": {
+      "frances": "v04 §22: «il y a !OO jours[^7]» → «il y a 100 jours[^7]» (uma troca, v04-c001); «palavras» do catálogo de v04: 7092 → 7091; nenhum outro sermão mudado",
+      "registros": "camada «2-19» em revisao-1883/camadas-posteriores.json; v04 cita o registro no catálogo; auditoria do tomo 4 refeita com a camada (0 trocas no tomo 4); RELATORIO-ETAPA1.md, seção 15, acrescentada sem mudar as anteriores",
+      "traducao": "a tradução já trazia «há 100 dias» (R-v04-29) e não muda; a conferência revisao-traducao/v04.json foi registrada de novo sobre o francês corrigido: o aviso de algarismos do §22 deixou de existir e o seu exame saiu da especificação; a dúvida 22 cita o francês novo e guarda o antigo na nota",
+      "testes": "teste novo «2-19»; os testes da 1C3-07 e da 1C3-08 conferem o encerramento pelo texto logo depois da 1C3-08, com a mesma finalidade; etapa1_consolidado.py conferir recalcula o encerramento sem as camadas posteriores a ele (o consolidado não muda)"
+     },
+     "situacao": "concluída em 2026-12-23; aguarda a avaliação do responsável",
      "concluida_em": "2026-12-23"
     }
    ],

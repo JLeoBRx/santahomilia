@@ -72,8 +72,9 @@ textos de abertura)», no fim deste arquivo, com as lições do lote. Com este
 lote, a tradução está completa: os 85 sermões e os dois textos de abertura
 da edição de 1893. Não há próximo lote; a integração ao site (2-02) e a
 distribuição no calendário (Etapa 3) dependem da autorização do
-responsável. No v04 §22, o «!OO jours» do texto francês aguarda a decisão
-do responsável (a imagem de 1883 traz «100 jours»).
+responsável. No v04 §22, o «!OO jours» do texto francês foi corrigido para
+«100 jours», a leitura da imagem de 1883, com a autorização do responsável
+(«Corrigir para 100», 2026-12-23; tarefa 2-19).
 
 **Como nos ciclos 4 a 8** (instruções, seções 1, 2, 9 e 11): você traduz os
 seis, um por um, cada um com commit e push, e para no fim do lote. O
@@ -4789,6 +4790,12 @@ fonte parece um «!», e «OO» são zeros. Na mesma página a imagem confirma o
 «200 jours» do texto (G-18). A tradução segue a imagem: «há 100 dias»
 (R-v04-29). Os registros da Etapa 1 não tratam desse ponto. O texto francês,
 fechado na Etapa 1, fica como está até decisão do responsável.
+
+Depois do fechamento, o responsável autorizou a correção («Corrigir para
+100», 2026-12-23): o texto francês traz agora «100 jours» (tarefa 2-19,
+`revisao-1883/correcao-pos-etapa1.json`), a conferência do v04 foi
+registrada de novo, e o exame do aviso de algarismos do §22, que deixou de
+existir, saiu da especificação.
 
 **Limitação.** Nem o tradutor nem o revisor conferiram as referências
 bíblicas das notas e das epígrafes, o latim do processo (prefácio, nota 1)

@@ -346,9 +346,9 @@
   },
   {
    "bloco": "paragrafo 22",
-   "frances": "il y a !OO jours[^7]",
+   "frances": "il y a 100 jours[^7]",
    "traducao": "há 100 dias[^7]",
-   "nota": "«!OO» lido «300», pela nota 7; alternativa: «100» [«traducao» acertada por R-v04-29]"
+   "nota": "«!OO» lido «300», pela nota 7; alternativa: «100» [«traducao» acertada por R-v04-29] [«frances» era «il y a !OO jours[^7]»; depois da tarefa 2-19 (2026-12-23), o texto francês traz «100 jours», a leitura de 1883, e a conferência foi registrada de novo]"
   },
   {
    "bloco": "paragrafo 22",
@@ -399,7 +399,6 @@
   "paragrafo 17: frases": "Frases 10 no francês e 8 na tradução. A diferença vem de «Hélas !», que em português vira «Ai,» e se junta à frase seguinte, e da abreviatura «Dan.» da referência «(Dan. IV, 24)», que a contagem do francês divide em duas frases e que em português é «(Dn 4,24)». Conferi frase por frase ao lado do francês: nenhuma frase foi omitida.",
   "paragrafo 19: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 44 e o português 40. A diferença de 4 vem de: «Hélas !» (4), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
   "paragrafo 17: algarismos": "O francês traz o algarismo «4» da chamada de nota [^4] e «24» da referência «(Dan. IV, 24)», com «IV» em algarismo romano, que a ferramenta não conta. Na tradução, «IV» virou «4» em «(Dn 4,24)», e por isso aparecem dois «4» (o da referência e o da chamada [^4]) mais o «24». Conferi: a referência é a mesma, sem número acrescentado.",
-  "paragrafo 22: algarismos": "O francês traz «200», «6» e «7» (chamadas) e «!OO» (erro da edição, sem algarismo reconhecível); a tradução traz «200», «6», «300» e «7», porque li «!OO» como «300», pela nota 7. Conferi: «200» e as chamadas coincidem; o «300» é a leitura do erro da edição (G).",
   "paragrafo 23: razao": "Palavras 307 no francês e 249 na tradução (razão 0.81). A queda vem da concisão do português: «vous êtes obligé de» → «estais obrigados a», «si on lui avait fait tort en frappant ses bêtes» → «Se lhe tivessem feito dano batendo nos seus animais», o pronome sujeito cai, as preposições se contraem e «faire quelque tort» → «fizestes algum dano». Conferi frase por frase ao lado do francês: nenhuma frase, oração ou inciso foi omitido."
  }
 }

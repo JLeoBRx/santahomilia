@@ -5,7 +5,7 @@
  "data": "2026-12-23",
  "original": "frances/v04.txt",
  "traducao": "portugues/v04.txt",
- "sha256_original": "0ed95b393a569794028d18d9a278be06cce3451516728b09a36b45db53dcedab",
+ "sha256_original": "58922b2ec4f109a51b05ca2a2be472bb3d4bf7f04cf9892ea1880727aa602dd6",
  "sha256_traducao": "c301ca487351030c8c05e7918cc496f13b61b341a45aae9ba8622f89f50c9f62",
  "como": "Tradução e segunda leitura do projeto (inteligência artificial), parágrafo a parágrafo, ao lado do francês; verificação automática com traducao.py. Não substitui revisão humana independente.",
  "paragrafos_conferidos": [
@@ -390,9 +390,9 @@
   },
   {
    "bloco": "paragrafo 22",
-   "frances": "il y a !OO jours[^7]",
+   "frances": "il y a 100 jours[^7]",
    "traducao": "há 100 dias[^7]",
-   "nota": "«!OO» lido «300», pela nota 7; alternativa: «100» [«traducao» acertada por R-v04-29]"
+   "nota": "«!OO» lido «300», pela nota 7; alternativa: «100» [«traducao» acertada por R-v04-29] [«frances» era «il y a !OO jours[^7]»; depois da tarefa 2-19 (2026-12-23), o texto francês traz «100 jours», a leitura de 1883, e a conferência foi registrada de novo]"
   },
   {
    "bloco": "paragrafo 22",
@@ -453,10 +453,6 @@
   "paragrafo 1: frases": {
    "aviso": "frases 13 no francês, 11 na tradução",
    "exame": "Contado frase por frase com o critério da ferramenta: o francês tem 13 e o português 11. A diferença de 2 vem de: «Hélas !» (1), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
-  },
-  "paragrafo 22: algarismos": {
-   "aviso": "algarismos ['4', '200', '6', '7'] no francês, ['4', '200', '6', '100', '7'] na tradução",
-   "exame": "O francês traz «200», «6» e «7» (chamadas) e «!OO» (erro da edição, sem algarismo reconhecível); a tradução traz «200», «6», «300» e «7», porque li «!OO» como «300», pela nota 7. Conferi: «200» e as chamadas coincidem; o «300» é a leitura do erro da edição (G)."
   },
   "paragrafo 23: razao": {
    "aviso": "palavras 307 no francês, 249 na tradução (razão 0.81)",

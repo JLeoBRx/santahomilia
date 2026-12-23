@@ -5814,7 +5814,10 @@ edição corta o sermão. Do tomo 1, revisto pela edição de 1883.
   jours», com o «1» da fonte parecido com «!» e «O» por zero. A tradução
   segue a imagem, «há 100 dias» (R-v04-29, G-19). Os registros da Etapa 1
   não tratam desse ponto; o texto francês fica como está até decisão do
-  responsável.
+  responsável. Depois do fechamento, o responsável autorizou a correção
+  («Corrigir para 100», 23/12/2026): o texto francês traz agora «100 jours»
+  (tarefa 2-19, `revisao-1883/correcao-pos-etapa1.json`), e a conferência
+  foi registrada de novo sobre ele.
 - **Erros da edição lidos pelo sentido.** «était pas» lido «n’était pas»
   (§9; G-08); «par là faute» lido «par la faute» (§18); «le réparer» (a
   reputação) → «repará-la» (§24).
@@ -5851,9 +5854,10 @@ edição corta o sermão. Do tomo 1, revisto pela edição de 1883.
 - **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
   tradutor; trinta e seis correções do revisor, todas na conferência (36
   mudanças, 29 dúvidas): as acima.
-- **Avisos.** Quatro de frases (§1, §9, §17, §19), dois de algarismos (§17,
-  §22) e um de razão de palavras (§23), com exame escrito. Nenhuma frase
-  omitida.
+- **Avisos.** Quatro de frases (§1, §9, §17, §19), um de algarismos (§17) e
+  um de razão de palavras (§23), com exame escrito. O de algarismos do §22,
+  examinado no fechamento, deixou de existir com a correção do francês
+  (2-19), e o seu exame saiu da especificação. Nenhuma frase omitida.
 
 ## v00-prefacio-1893 — Prefácio da edição de 1893
 
