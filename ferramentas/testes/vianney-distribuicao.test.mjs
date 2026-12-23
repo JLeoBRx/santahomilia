@@ -66,12 +66,33 @@ describe('Vianney, Etapa 3: estudo da distribuição (3-01)', { skip: !fs.exists
     assert.match(R.md, /O v42 tem o título do 11º domingo/);
   });
 
+  test('decisões do responsável: P1 a P10 na opção recomendada, com a aprovação', () => {
+    const D = R.E.decisoes;
+    assert.deepEqual(D.map((x) => x.id), R.E.decisoes_pendentes.map((p) => p.id));
+    for (const x of D) {
+      assert.equal(x.opcao, R.E.decisoes_pendentes.find((p) => p.id === x.id).recomendacao, x.id);
+      assert.match(x.aprovacao, /^«Aprovo simm» \(responsável, 2026-12-23\)/);
+    }
+    assert.equal((R.md.match(/^\*\*Decidido \(2026-12-23\):\*\* opção \(a\)\.$/gm) || []).length, 10);
+  });
+
+  test('Evangelhos conferidos em missais do século XIX (3-02)', () => {
+    const X = R.E.conferencia_seculo_xix;
+    assert.deepEqual(X.edicoes.map((e) => e.id), ['1835', '1853']);
+    assert.deepEqual(Object.keys(X.dias), Object.keys(R.E.dias_antigos));
+    const lidos = Object.entries(X.dias).filter(([, c]) => !c['1835'] && !c['1853']).map(([k]) => k);
+    assert.deepEqual(lidos, ['EPI3', 'QUA2', 'PENT2', 'PENT9', 'PENT17', 'PENT20']);
+    for (const k of lidos) assert.match(X.dias[k].lido_a_mao.o_que, /«/, k);
+    assert.match(R.md, /## Conferência num missal do século XIX/);
+  });
+
   test('nada aplicado ao site: sem distribuição de Vianney, sem Vianney no índice das homilias', () => {
     assert.ok(!fs.existsSync(path.join(V, 'distribuicao.json')));
     assert.ok(!JSON.stringify(ler('dados/homilias/indice.json')).includes('vianney'));
     for (const f of fs.readdirSync(path.join(RAIZ, 'js'))) assert.ok(!fs.readFileSync(path.join(RAIZ, 'js', f), 'utf8').includes('estudo-distribuicao'), f);
     const E3 = ler('dados/homilias/vianney/registro-editorial.json').etapas.etapa_3;
-    assert.match(E3.estado, /aguarda as decisões do responsável \(P1 a P10\); nada aplicado ao site$/);
+    assert.match(E3.estado, /decisões P1 a P10 aprovadas .*a aplicação ao site, com a integração \(2-02\), aguarda a autorização do responsável; nada aplicado ao site$/);
     assert.equal(E3.tarefas.find((t) => t.id === '3-01').estudo, 'ESTUDO-DISTRIBUICAO.md');
+    assert.deepEqual(E3.tarefas.map((t) => t.id), ['3-01', '3-02']);
   });
 });

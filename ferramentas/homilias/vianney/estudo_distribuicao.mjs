@@ -82,6 +82,25 @@ export function estudo() {
     for (const c of p.sermoes) if (!sermoes.some((s) => s.codigo === c && (s.classe === p.classe))) erros.push(`${p.id}: ${c} não é da classe ${p.classe}`);
     if (!p.opcoes.some((o) => o.id === p.recomendacao)) erros.push(`${p.id}: recomendação sem opção`);
   }
+  // decisões do responsável (uma por decisão pendente, numa das opções)
+  const DEC = Object.fromEntries((E.decisoes ?? []).map((x) => [x.id, x]));
+  for (const x of E.decisoes ?? []) {
+    const p = E.decisoes_pendentes.find((q) => q.id === x.id);
+    if (!p) erros.push(`decisão ${x.id} sem pergunta`);
+    else if (!p.opcoes.some((o) => o.id === x.opcao)) erros.push(`decisão ${x.id}: opção ${x.opcao} não existe`);
+  }
+  if (E.decisoes && E.decisoes.length !== E.decisoes_pendentes.length) erros.push(`${E.decisoes.length} decisões para ${E.decisoes_pendentes.length} perguntas`);
+  // conferência dos Evangelhos em missais do século XIX
+  const X = E.conferencia_seculo_xix;
+  if (X) {
+    const eds = X.edicoes.map((e) => e.id);
+    for (const k of Object.keys(E.dias_antigos)) {
+      const c = X.dias[k];
+      if (!c) { erros.push(`${k}: sem conferência no século XIX`); continue; }
+      if (!eds.some((e) => c[e] === true) && !(c.lido_a_mao && eds.includes(c.lido_a_mao.edicao))) erros.push(`${k}: Evangelho não conferido no século XIX`);
+    }
+    for (const k of Object.keys(X.dias)) if (!E.dias_antigos[k]) erros.push(`${k}: conferido mas não está nos dias antigos`);
+  }
   for (const k of ['B', 'B2', 'C']) for (const s of sermoes.filter((x) => x.classe === k)) if (!dias[s.dia_antigo].plenas.length && k === 'C') erros.push(`${s.codigo}: nenhum dia de hoje lê o Evangelho de ${s.dia_antigo}`);
   // classe B, opção (b) da P1: em que anos do mesmo domingo o Evangelho de hoje é o de então
   const anosB = {};
@@ -89,17 +108,19 @@ export function estudo() {
     const base = s.celebracao_de_hoje;
     anosB[s.codigo] = dias[s.dia_antigo].plenas.filter((p) => p.chave === base || p.chave.startsWith(`${base}-`)).map((p) => p.chave.replace(`${base}-`, ''));
   }
-  return { E, sermoes, dias, anosB, erros, SAN };
+  return { E, sermoes, dias, anosB, erros, SAN, DEC };
 }
 
-function gerar({ E, sermoes, dias, anosB, SAN }) {
+function gerar({ E, sermoes, dias, anosB, SAN, DEC }) {
   const L = [];
   const por = (k) => sermoes.filter((s) => s.classe === k);
   const cab = (s) => md(s.cabecalho_pt.join(' — '));
   const plenas = (d, soDomingo) => (soDomingo ? d.plenas.filter((p) => p.domingo) : d.plenas);
   L.push('# Estudo da distribuição dos sermões de São João Maria Vianney no calendário (Etapa 3, tarefa 3-01)', '',
     '> Gerado por `ferramentas/homilias/vianney/estudo_distribuicao.mjs` a partir de `dados/homilias/vianney/estudo-distribuicao.json`. Não edite à mão.', '',
-    '**Situação:** estudo, sem nada aplicado ao site. As decisões P1 a P10 são do responsável; depois delas vem a aplicação, com prévia e aprovação antes do merge.', '',
+    (Object.keys(DEC).length
+      ? `**Situação:** estudo concluído; decisões P1 a P10 tomadas pelo responsável (${md(E.decisoes[0].aprovacao)}). Nada aplicado ao site: a aplicação, com prévia e aprovação antes do merge, depende de nova autorização.`
+      : '**Situação:** estudo, sem nada aplicado ao site. As decisões P1 a P10 são do responsável; depois delas vem a aplicação, com prévia e aprovação antes do merge.'), '',
     '## Critério do responsável', '', `> ${md(E.criterio_do_responsavel)}`, '', `Ficou para estudar: ${md(E.a_estudar)}.`, '',
     `Autorização: ${md(E.autorizacao)}.`, '',
     '## Fontes', '',
@@ -155,12 +176,26 @@ function gerar({ E, sermoes, dias, anosB, SAN }) {
   const dentro = comDia.filter((s) => s.epigrafe_no_evangelho);
   L.push('## Epígrafe e Evangelho do dia', '', `Em ${dentro.length} dos ${comDia.length} sermões com dia antigo, a epígrafe está dentro do Evangelho desse dia no Missal de 1962: ${dentro.map((s) => s.codigo).join(', ')}.`, '',
     `Nos outros ${comDia.length - dentro.length}, a epígrafe é de outro texto (o critério manda seguir o título): ${comDia.filter((s) => !s.epigrafe_no_evangelho).map((s) => `${s.codigo} (${s.epigrafe ?? 'sem referência'})`).join(', ')}.`, '');
+  // Conferência no século XIX
+  const X = E.conferencia_seculo_xix;
+  if (X) {
+    const eds = X.edicoes.map((e) => e.id);
+    L.push('## Conferência num missal do século XIX', '', `Tarefa ${X.tarefa} (${X.data}): ${md(X.por_que)}.`, '',
+      ...X.edicoes.map((e) => `- **${e.id}:** ${md(e.obra)}; ${md(e.exemplar)}.`), '', md(X.como), '', `**Resultado:** ${md(X.resultado)}.`, '',
+      `| Dia antigo | Evangelho | ${eds.join(' | ')} | Lido no texto |`, `|---|---|${eds.map(() => '---|').join('')}---|`);
+    for (const [k, d] of Object.entries(dias)) {
+      const c = X.dias[k];
+      L.push(`| ${md(d.nome)} | ${d.evangelho} | ${eds.map((e) => (c[e] ? 'início e fim' : '—')).join(' | ')} | ${c.lido_a_mao ? `${c.lido_a_mao.edicao}: ${md(c.lido_a_mao.o_que)}` : '—'} |`);
+    }
+    L.push('');
+  }
   // Decisões
-  L.push('## Decisões pendentes (do responsável)', '');
+  L.push(Object.keys(DEC).length ? '## Decisões do responsável' : '## Decisões pendentes (do responsável)', '');
   for (const p of E.decisoes_pendentes) {
     L.push(`### ${p.id} — ${md(p.pergunta)}`, '', `Sermões: ${p.sermoes.join(', ')}.`, '');
     for (const o of p.opcoes) L.push(`- (${o.id}) ${md(o.texto)}${o.id === p.recomendacao ? ' **Recomendada.**' : ''}`);
     L.push('', `Por quê: ${md(p.porque)}`, '');
+    if (DEC[p.id]) L.push(`**Decidido (${DEC[p.id].data}):** opção (${DEC[p.id].opcao}).`, '');
   }
   L.push('## Observações (sem decisão, salvo indicação do responsável)', '', ...E.observacoes.map((x) => `- ${md(x)}`), '');
   L.push('## Os 85 sermões', '', '| Sermão | Tomo | Título | Epígrafe | Classe | Dia antigo | Celebração de hoje | Decisão |', '|---|---|---|---|---|---|---|---|');

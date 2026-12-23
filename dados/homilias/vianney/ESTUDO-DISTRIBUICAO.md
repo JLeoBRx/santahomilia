@@ -2,7 +2,7 @@
 
 > Gerado por `ferramentas/homilias/vianney/estudo_distribuicao.mjs` a partir de `dados/homilias/vianney/estudo-distribuicao.json`. Não edite à mão.
 
-**Situação:** estudo, sem nada aplicado ao site. As decisões P1 a P10 são do responsável; depois delas vem a aplicação, com prévia e aprovação antes do merge.
+**Situação:** estudo concluído; decisões P1 a P10 tomadas pelo responsável («Aprovo simm» (responsável, 2026-12-23), em resposta à pergunta «Aprova as recomendações de P1 a P10?», depois do relatório do estudo (3-01).). Nada aplicado ao site: a aplicação, com prévia e aprovação antes do merge, depende de nova autorização.
 
 ## Critério do responsável
 
@@ -23,7 +23,7 @@ Autorização: «Iniciar estudo Etapa 3» (responsável, 2026-12-23), em respost
 
 **Limites.**
 
-- O Missal de 1962 não é o do tempo de Vianney: não se conferiu, página a página, um missal da primeira metade do século XIX nem o uso da diocese de Belley, onde fica Ars. A seção «Epígrafe e Evangelho do dia» mostra em quantos sermões a epígrafe está dentro do Evangelho do Missal de 1962, o que confirma esse Evangelho naqueles domingos; quando a epígrafe é de outro texto, isso não o contradiz. Se o critério pela leitura for aprovado, proponho conferir os Evangelhos num missal do século XIX antes da aplicação.
+- O uso litúrgico da diocese de Belley, onde fica Ars, no tempo de Vianney não foi conferido: os Evangelhos são os do Missal Romano, conferidos no de 1962 e em duas edições do século XIX (1835 e 1853, seção «Conferência num missal do século XIX»). A seção «Epígrafe e Evangelho do dia» mostra em quantos sermões a epígrafe está dentro desse Evangelho, o que o confirma naqueles domingos; quando a epígrafe é de outro texto, isso não o contradiz.
 - Os números de versículo das leituras de hoje são os do lecionário do site; os da Vulgata podem diferir em poucos lugares; nos 37 Evangelhos deste estudo, a contagem foi feita com ferramentas/homilias/referencias.mjs, como para São Gregório e Santo Antônio.
 
 ## Resumo
@@ -152,7 +152,58 @@ Em 30 dos 53 sermões com dia antigo, a epígrafe está dentro do Evangelho dess
 
 Nos outros 23, a epígrafe é de outro texto (o critério manda seguir o título): v02 (Eclo 7,40), v04 (Lc 3,8), v13 (Lc 11,28), v16 (Lc 11,24), v17 (Lc 11,41), v18 (Jo 8,21), v19 (Jo 8,21), v20 (sem referência), v23 (Jo 6,4), v24 (Mt 10,22), v30 (Ml 1,11), v33 (Mt 22,37), v34 (sem referência), v35 (Jo 6,52), v42 (Lc 18,11), v45 (Dt 6,5), v48 (Jo 20,23), v52 (Lc 18,14), v53 (Lc 10,27), v55 (Mt 5,8), v56 (Ap 3,16), v60 (Ef 5,18), v63 (Sl 115,15).
 
-## Decisões pendentes (do responsável)
+## Conferência num missal do século XIX
+
+Tarefa 3-02 (2026-12-23): proposta no estudo («Se o critério pela leitura for aprovado, proponho conferir os Evangelhos num missal do século XIX antes da aplicação»), aprovada com as recomendações.
+
+- **1835:** Missale Romanum (Baltimore, F. Lucas, 1835); archive.org, «missaleromanume00cath», texto OCR.
+- **1853:** Missale Romanum (ex Typographia Simoniana, 1853); archive.org, «bub_gb_2yTVQk3kNXEC», texto OCR.
+
+Para cada domingo antigo, procura-se o título do domingo no texto OCR e o primeiro Evangelho depois dele, e confere-se o início (primeiro versículo) e o fim (último versículo) com a Vulgata Clementina: «início e fim» quer dizer que os dois foram achados. Onde o OCR juntou palavras ou perdeu o título, o título e o início do Evangelho foram lidos no texto (coluna «Lido no texto»)
+
+**Resultado:** os 37 Evangelhos do Missal de 1962 são os mesmos dos domingos correspondentes no século XIX, em ao menos uma das duas edições (início e fim em 31, só o início, lido no texto, em 6).
+
+| Dia antigo | Evangelho | 1835 | 1853 | Lido no texto |
+|---|---|---|---|---|
+| 1º domingo do Advento | Lc 21,25-33 | início e fim | início e fim | — |
+| 2º domingo do Advento | Mt 11,2-10 | — | início e fim | — |
+| 4º domingo do Advento | Lc 3,1-6 | início e fim | — | — |
+| 2º domingo depois da Epifania | Jo 2,1-11 | início e fim | — | — |
+| 3º domingo depois da Epifania | Mt 8,1-13 | — | — | 1835: «Dominica tertia post Epiphaniam»; o Evangelho começa «Cum descendisset Jesus de monte» (Mt 8,1) |
+| 4º domingo depois da Epifania | Mt 8,23-27 | início e fim | início e fim | — |
+| domingo da Sexagésima | Lc 8,4-15 | início e fim | — | — |
+| 1º domingo da Quaresma | Mt 4,1-11 | início e fim | — | — |
+| 2º domingo da Quaresma | Mt 17,1-9 | — | — | 1853: «Dominica secunda in Quadragesima»; o Evangelho começa «Assumpsit Jesus Petrum et Jacobum» (Mt 17,1) |
+| 4º domingo da Quaresma | Jo 6,1-15 | início e fim | — | — |
+| domingo da Paixão (1º da Paixão) | Jo 8,46-59 | início e fim | início e fim | — |
+| domingo de Quasímodo (in Albis) | Jo 20,19-31 | início e fim | início e fim | — |
+| 2º domingo depois da Páscoa | Jo 10,11-16 | início e fim | início e fim | — |
+| 3º domingo depois da Páscoa | Jo 16,16-22 | início e fim | — | — |
+| 5º domingo depois da Páscoa | Jo 16,23-30 | início e fim | início e fim | — |
+| 2º domingo depois de Pentecostes | Lc 14,16-24 | — | — | 1835: depois de «Dominica I. post Pentecosten» e da festa de Corpus Christi, sob «Dominica infra Octavam Corporis Christi» e antes de «Dominica III. post Pentecosten»; o Evangelho é Lc 14, «Homo quidam fecit coenam magnam» (Lc 14,16) |
+| 3º domingo depois de Pentecostes | Lc 15,1-10 | início e fim | — | — |
+| 4º domingo depois de Pentecostes | Lc 5,1-11 | início e fim | início e fim | — |
+| 5º domingo depois de Pentecostes | Mt 5,20-24 | início e fim | — | — |
+| 6º domingo depois de Pentecostes | Mc 8,1-9 | início e fim | — | — |
+| 7º domingo depois de Pentecostes | Mt 7,15-21 | — | início e fim | — |
+| 8º domingo depois de Pentecostes | Lc 16,1-9 | início e fim | início e fim | — |
+| 9º domingo depois de Pentecostes | Lc 19,41-47 | — | — | 1835: «Dominica IX post Pentecosten»; o Evangelho começa «Cum appropinquaret Jesus Jerusalem, videns civitatem» (Lc 19,41) |
+| 10º domingo depois de Pentecostes | Lc 18,9-14 | início e fim | — | — |
+| 11º domingo depois de Pentecostes | Mc 7,31-37 | início e fim | — | — |
+| 12º domingo depois de Pentecostes | Lc 10,23-37 | início e fim | — | — |
+| 13º domingo depois de Pentecostes | Lc 17,11-19 | início e fim | início e fim | — |
+| 14º domingo depois de Pentecostes | Mt 6,24-33 | início e fim | — | — |
+| 15º domingo depois de Pentecostes | Lc 7,11-16 | início e fim | — | — |
+| 16º domingo depois de Pentecostes | Lc 14,1-11 | início e fim | — | — |
+| 17º domingo depois de Pentecostes | Mt 22,34-46 | — | — | 1835: «Dominica XVII post Pentecosten»; o Evangelho começa «Accesserunt ad Jesum pharisaei» (Mt 22,34) |
+| 18º domingo depois de Pentecostes | Mt 9,1-8 | — | início e fim | — |
+| 19º domingo depois de Pentecostes | Mt 22,1-14 | início e fim | — | — |
+| 20º domingo depois de Pentecostes | Jo 4,46-53 | — | — | 1835: «Dominica XX post Pentecosten»; o Evangelho começa «Erat quidam regulus» (Jo 4,46) |
+| 21º domingo depois de Pentecostes | Mt 18,23-35 | início e fim | — | — |
+| 22º domingo depois de Pentecostes | Mt 22,15-21 | início e fim | — | — |
+| 23º domingo depois de Pentecostes | Mt 9,18-26 | início e fim | início e fim | — |
+
+## Decisões do responsável
 
 ### P1 — Domingos do Advento e da Quaresma que existem hoje com o mesmo nome: o sermão vai para esse domingo em todos os anos, ou só nos anos em que o Evangelho de hoje é o de então?
 
@@ -163,6 +214,8 @@ Sermões: v01, v02, v03, v04, v15, v16, v17, v18, v19.
 
 Por quê: É o critério registrado: o sermão vai para a celebração do seu título, mesmo que trate de outro assunto. Pela leitura, os sermões do 1º, do 2º e do 4º domingo do Advento e do 4º da Quaresma não ficariam em nenhum ano desses domingos; os do 1º e do 2º da Quaresma, só no Ano A.
 
+**Decidido (2026-12-23):** opção (a).
+
 ### P2 — Domingos que existem hoje com outro nome ou número (o domingo da Paixão é hoje o 5º domingo da Quaresma; Quasímodo, o 2º domingo da Páscoa; o 2º, o 3º e o 5º depois da Páscoa, o 3º, o 4º e o 6º domingos da Páscoa): vão para o mesmo domingo de hoje?
 
 Sermões: v20, v23, v24, v25, v26.
@@ -171,6 +224,8 @@ Sermões: v20, v23, v24, v25, v26.
 - (b) Pela leitura, como na opção (b) da P1.
 
 Por quê: É o mesmo domingo no ano litúrgico (no Missal de 1962, o domingo da Paixão é o «Dominica I Passionis», antes do «Dominica II Passionis seu in Palmis»; o Quasímodo é o «Dominica in Albis in octava Paschae», e os domingos «post Pascha» vêm depois dele). Hoje «Domingo da Paixão» é o nome do Domingo de Ramos: a nota evita a confusão.
+
+**Decidido (2026-12-23):** opção (a).
 
 ### P3 — Domingos que não existem mais (depois da Epifania, Sexagésima, depois de Pentecostes): o sermão vai para os dias de hoje que leem o Evangelho daquele domingo?
 
@@ -182,6 +237,8 @@ Sermões: v09, v10, v11, v12, v13, v30, v31, v32, v33, v34, v35, v36, v37, v38, 
 
 Por quê: É a «correspondência atual dos dias que não existem mais com as mesmas leituras» que ficou para estudar, e os limiares são os do site. Todos os 26 domingos antigos dessa classe têm ao menos um dia de hoje; a correspondência é com o dia em que Vianney pregou, nunca com o assunto do sermão.
 
+**Decidido (2026-12-23):** opção (a).
+
 ### P4 — v64, «Invenção da Santa Cruz» (3 de maio): onde fica?
 
 Sermões: v64.
@@ -190,6 +247,8 @@ Sermões: v64.
 - (b) Na Exaltação da Santa Cruz (14 de setembro), com uma nota sobre a festa de 3 de maio.
 
 Por quê: O calendário de hoje não tem essa festa (em 3 de maio está São Filipe e São Tiago); a Exaltação é outra festa da Cruz, em outro dia. Em Santo Antônio, a Circuncisão não foi posta em Santa Maria, Mãe de Deus, como celebração (D4b).
+
+**Decidido (2026-12-23):** opção (a).
 
 ### P5 — v66, «Martírio dos Macabeus» (1º de agosto): onde fica?
 
@@ -200,6 +259,8 @@ Sermões: v66.
 
 Por quê: Os santos Macabeus não estão no calendário de hoje do site.
 
+**Decidido (2026-12-23):** opção (a).
+
 ### P6 — v69, «Festa do Santo Rosário» (primeiro domingo de outubro): vai para Nossa Senhora do Rosário (7 de outubro)?
 
 Sermões: v69.
@@ -208,6 +269,8 @@ Sermões: v69.
 - (b) O primeiro domingo de outubro.
 
 Por quê: É a mesma celebração em outra data, como São Filipe e São Tiago em Santo Antônio (D4c).
+
+**Decidido (2026-12-23):** opção (a).
 
 ### P7 — v76, «Festa da Dedicação»: onde fica?
 
@@ -218,6 +281,8 @@ Sermões: v76.
 
 Por quê: O sermão é para a festa da dedicação da igreja do lugar, que não tem data fixa no calendário; a Dedicação da Basílica do Latrão é outra celebração.
 
+**Decidido (2026-12-23):** opção (a).
+
 ### P8 — v27 (Rogações, procissões, abstinência e Quatro Têmporas) e v75 (festa do Santo Padroeiro): onde ficam?
 
 Sermões: v27, v75.
@@ -226,6 +291,8 @@ Sermões: v27, v75.
 - (b) Um dia que o responsável indicar.
 
 Por quê: O título não indica um dia; as Rogações e as Quatro Têmporas não estão no calendário de hoje, e a festa do padroeiro muda de lugar para lugar.
+
+**Decidido (2026-12-23):** opção (a).
 
 ### P9 — v07, «Primeiro domingo do ano»: onde fica?
 
@@ -237,6 +304,8 @@ Sermões: v07.
 
 Por quê: O título dá o dia, o primeiro domingo do ano, que existe hoje; o sermão fala do ano novo. Na Epifania ficaria ao lado do v08.
 
+**Decidido (2026-12-23):** opção (a).
+
 ### P10 — Sermões sem ocasião (sobre a religião, os sacramentos e os inéditos de 1893): ficam só no catálogo geral?
 
 Sermões: v77, v78, v79, v80, v81, v82, v83, v84, v85.
@@ -245,6 +314,8 @@ Sermões: v77, v78, v79, v80, v81, v82, v83, v84, v85.
 - (b) Um dia que o responsável indicar para algum deles.
 
 Por quê: O título não indica dia, e o critério exclui a ligação só pelo assunto (como a D7 de Santo Antônio).
+
+**Decidido (2026-12-23):** opção (a).
 
 ## Observações (sem decisão, salvo indicação do responsável)
 

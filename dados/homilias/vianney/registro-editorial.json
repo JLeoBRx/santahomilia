@@ -4099,12 +4099,13 @@
   },
   "etapa_3": {
    "nome": "Distribuição no calendário",
-   "estado": "em andamento: iniciada em 2026-12-23; estudo (3-01) concluído em 2026-12-23 (ESTUDO-DISTRIBUICAO.md); aguarda as decisões do responsável (P1 a P10); nada aplicado ao site",
+   "estado": "em andamento: iniciada em 2026-12-23; estudo (3-01) concluído e decisões P1 a P10 aprovadas pelo responsável em 2026-12-23; Evangelhos conferidos em missais do século XIX (3-02) em 2026-12-23; a aplicação ao site, com a integração (2-02), aguarda a autorização do responsável; nada aplicado ao site",
    "decidida_em": "2026-12-21",
    "criterio": "Pela ocasião para a qual o sermão foi pregado, registrada na edição: «qual homilia Vianney trazia para aquele dia. E achar a correspondência.» O sermão vai para a celebração do seu título, mesmo que trate de outro assunto: «este era Dia de Santo Estevão, mas ele falava de Maria, mas aqui está registrado que foi pregado em dia de Santo Estevão, então vai para Santo Estevão.» Nenhuma correspondência só pelo assunto: «Ir só pelo contexto: fala de Pecado, então vamos colocar aqui .. não faremos.»",
    "a_estudar": "a correspondência atual dos dias que não existem mais com as mesmas leituras (domingos depois da Epifania e de Pentecostes, Septuagésima, Sexagésima, festas suprimidas ou mudadas) e o lugar dos sermões sem ocasião (sacramentos, inéditos)",
    "historico_do_estado": [
-    "planejada: depois da tradução (Etapa 2)"
+    "planejada: depois da tradução (Etapa 2)",
+    "em andamento: iniciada em 2026-12-23; estudo (3-01) concluído em 2026-12-23 (ESTUDO-DISTRIBUICAO.md); aguarda as decisões do responsável (P1 a P10); nada aplicado ao site"
    ],
    "iniciada_em": "2026-12-23",
    "tarefas": [
@@ -4121,7 +4122,23 @@
       "limite": "não se conferiu um missal do tempo de Vianney nem o uso da diocese de Belley; proposto conferir antes da aplicação, se o critério pela leitura for aprovado",
       "decisoes_pendentes": "P1 a P10, com uma recomendação cada"
      },
-     "situacao": "concluída em 2026-12-23; aguarda as decisões do responsável",
+     "situacao": "concluída e aprovada pelo responsável em 2026-12-23",
+     "concluida_em": "2026-12-23",
+     "aprovacao": "«Aprovo simm» (responsável, 2026-12-23), em resposta à pergunta «Aprova as recomendações de P1 a P10?», depois do relatório do estudo (3-01).",
+     "decisoes": "P1 a P10, todas na opção recomendada (a); registradas em estudo-distribuicao.json, «decisoes»"
+    },
+    {
+     "id": "3-02",
+     "nome": "Conferência dos Evangelhos dos domingos antigos em missais do século XIX",
+     "autorizacao": "proposta no relatório do estudo («Se você aprovar o critério pela leitura, proponho conferir esses Evangelhos num missal do século XIX antes de aplicar») e aprovada com as recomendações: «Aprovo simm» (responsável, 2026-12-23), em resposta à pergunta «Aprova as recomendações de P1 a P10?», depois do relatório do estudo (3-01).",
+     "dados": "estudo-distribuicao.json, «conferencia_seculo_xix»",
+     "estudo": "ESTUDO-DISTRIBUICAO.md, seção «Conferência num missal do século XIX»",
+     "resultado": {
+      "edicoes": "Missale Romanum, Baltimore, 1835 (archive.org, missaleromanume00cath) e Missale Romanum, Typographia Simoniana, 1853 (archive.org, bub_gb_2yTVQk3kNXEC), textos OCR",
+      "conferencia": "os 37 Evangelhos do Missal de 1962 são os dos mesmos domingos em ao menos uma das duas edições: início e fim achados em 31; em 6 (3º depois da Epifania, 2º da Quaresma, 2º, 9º, 17º e 20º depois de Pentecostes) o título e o início foram lidos no texto",
+      "limite": "o uso da diocese de Belley não foi conferido"
+     },
+     "situacao": "concluída em 2026-12-23",
      "concluida_em": "2026-12-23"
     }
    ]

@@ -21,7 +21,7 @@
   "leituras_de_hoje": "dados/leituras/indice.json (seção «Evangelho» de cada dia)"
  },
  "limites": [
-  "O Missal de 1962 não é o do tempo de Vianney: não se conferiu, página a página, um missal da primeira metade do século XIX nem o uso da diocese de Belley, onde fica Ars. A seção «Epígrafe e Evangelho do dia» mostra em quantos sermões a epígrafe está dentro do Evangelho do Missal de 1962, o que confirma esse Evangelho naqueles domingos; quando a epígrafe é de outro texto, isso não o contradiz. Se o critério pela leitura for aprovado, proponho conferir os Evangelhos num missal do século XIX antes da aplicação.",
+  "O uso litúrgico da diocese de Belley, onde fica Ars, no tempo de Vianney não foi conferido: os Evangelhos são os do Missal Romano, conferidos no de 1962 e em duas edições do século XIX (1835 e 1853, seção «Conferência num missal do século XIX»). A seção «Epígrafe e Evangelho do dia» mostra em quantos sermões a epígrafe está dentro desse Evangelho, o que o confirma naqueles domingos; quando a epígrafe é de outro texto, isso não o contradiz.",
   "Os números de versículo das leituras de hoje são os do lecionário do site; os da Vulgata podem diferir em poucos lugares; nos 37 Evangelhos deste estudo, a contagem foi feita com ferramentas/homilias/referencias.mjs, como para São Gregório e Santo Antônio."
  ],
  "limiares_da_leitura": {
@@ -2288,5 +2288,260 @@
   "Vários sermões no mesmo dia: todos aparecem, como em Santo Antônio (D5).",
   "Festas que o Brasil transfere para o domingo (Epifania, Ascensão, Assunção, Todos os Santos): o sermão vai com a celebração, onde o calendário do site a põe.",
   "Quando a epígrafe não é do Evangelho do dia antigo, vale o título (critério do responsável). O v42 tem o título do 11º domingo depois de Pentecostes e a epígrafe do Evangelho do 10º (Lc 18,9-14): fica no 11º."
+ ],
+ "conferencia_seculo_xix": {
+  "tarefa": "3-02",
+  "data": "2026-12-23",
+  "por_que": "proposta no estudo («Se o critério pela leitura for aprovado, proponho conferir os Evangelhos num missal do século XIX antes da aplicação»), aprovada com as recomendações",
+  "edicoes": [
+   {
+    "id": "1835",
+    "obra": "Missale Romanum (Baltimore, F. Lucas, 1835)",
+    "exemplar": "archive.org, «missaleromanume00cath», texto OCR"
+   },
+   {
+    "id": "1853",
+    "obra": "Missale Romanum (ex Typographia Simoniana, 1853)",
+    "exemplar": "archive.org, «bub_gb_2yTVQk3kNXEC», texto OCR"
+   }
+  ],
+  "como": "Para cada domingo antigo, procura-se o título do domingo no texto OCR e o primeiro Evangelho depois dele, e confere-se o início (primeiro versículo) e o fim (último versículo) com a Vulgata Clementina: «início e fim» quer dizer que os dois foram achados. Onde o OCR juntou palavras ou perdeu o título, o título e o início do Evangelho foram lidos no texto (coluna «Lido no texto»)",
+  "resultado": "os 37 Evangelhos do Missal de 1962 são os mesmos dos domingos correspondentes no século XIX, em ao menos uma das duas edições (início e fim em 31, só o início, lido no texto, em 6)",
+  "dias": {
+   "ADV1": {
+    "1835": true,
+    "1853": true
+   },
+   "ADV2": {
+    "1835": false,
+    "1853": true
+   },
+   "ADV4": {
+    "1835": true,
+    "1853": false
+   },
+   "EPI2": {
+    "1835": true,
+    "1853": false
+   },
+   "EPI3": {
+    "1835": false,
+    "1853": false,
+    "lido_a_mao": {
+     "edicao": "1835",
+     "o_que": "«Dominica tertia post Epiphaniam»; o Evangelho começa «Cum descendisset Jesus de monte» (Mt 8,1)"
+    }
+   },
+   "EPI4": {
+    "1835": true,
+    "1853": true
+   },
+   "SEXA": {
+    "1835": true,
+    "1853": false
+   },
+   "QUA1": {
+    "1835": true,
+    "1853": false
+   },
+   "QUA2": {
+    "1835": false,
+    "1853": false,
+    "lido_a_mao": {
+     "edicao": "1853",
+     "o_que": "«Dominica secunda in Quadragesima»; o Evangelho começa «Assumpsit Jesus Petrum et Jacobum» (Mt 17,1)"
+    }
+   },
+   "QUA4": {
+    "1835": true,
+    "1853": false
+   },
+   "PAS1": {
+    "1835": true,
+    "1853": true
+   },
+   "ALBIS": {
+    "1835": true,
+    "1853": true
+   },
+   "PP2": {
+    "1835": true,
+    "1853": true
+   },
+   "PP3": {
+    "1835": true,
+    "1853": false
+   },
+   "PP5": {
+    "1835": true,
+    "1853": true
+   },
+   "PENT2": {
+    "1835": false,
+    "1853": false,
+    "lido_a_mao": {
+     "edicao": "1835",
+     "o_que": "depois de «Dominica I. post Pentecosten» e da festa de Corpus Christi, sob «Dominica infra Octavam Corporis Christi» e antes de «Dominica III. post Pentecosten»; o Evangelho é Lc 14, «Homo quidam fecit coenam magnam» (Lc 14,16)"
+    }
+   },
+   "PENT3": {
+    "1835": true,
+    "1853": false
+   },
+   "PENT4": {
+    "1835": true,
+    "1853": true
+   },
+   "PENT5": {
+    "1835": true,
+    "1853": false
+   },
+   "PENT6": {
+    "1835": true,
+    "1853": false
+   },
+   "PENT7": {
+    "1835": false,
+    "1853": true
+   },
+   "PENT8": {
+    "1835": true,
+    "1853": true
+   },
+   "PENT9": {
+    "1835": false,
+    "1853": false,
+    "lido_a_mao": {
+     "edicao": "1835",
+     "o_que": "«Dominica IX post Pentecosten»; o Evangelho começa «Cum appropinquaret Jesus Jerusalem, videns civitatem» (Lc 19,41)"
+    }
+   },
+   "PENT10": {
+    "1835": true,
+    "1853": false
+   },
+   "PENT11": {
+    "1835": true,
+    "1853": false
+   },
+   "PENT12": {
+    "1835": true,
+    "1853": false
+   },
+   "PENT13": {
+    "1835": true,
+    "1853": true
+   },
+   "PENT14": {
+    "1835": true,
+    "1853": false
+   },
+   "PENT15": {
+    "1835": true,
+    "1853": false
+   },
+   "PENT16": {
+    "1835": true,
+    "1853": false
+   },
+   "PENT17": {
+    "1835": false,
+    "1853": false,
+    "lido_a_mao": {
+     "edicao": "1835",
+     "o_que": "«Dominica XVII post Pentecosten»; o Evangelho começa «Accesserunt ad Jesum pharisaei» (Mt 22,34)"
+    }
+   },
+   "PENT18": {
+    "1835": false,
+    "1853": true
+   },
+   "PENT19": {
+    "1835": true,
+    "1853": false
+   },
+   "PENT20": {
+    "1835": false,
+    "1853": false,
+    "lido_a_mao": {
+     "edicao": "1835",
+     "o_que": "«Dominica XX post Pentecosten»; o Evangelho começa «Erat quidam regulus» (Jo 4,46)"
+    }
+   },
+   "PENT21": {
+    "1835": true,
+    "1853": false
+   },
+   "PENT22": {
+    "1835": true,
+    "1853": false
+   },
+   "PENT23": {
+    "1835": true,
+    "1853": true
+   }
+  }
+ },
+ "decisoes": [
+  {
+   "id": "P1",
+   "opcao": "a",
+   "data": "2026-12-23",
+   "aprovacao": "«Aprovo simm» (responsável, 2026-12-23), em resposta à pergunta «Aprova as recomendações de P1 a P10?», depois do relatório do estudo (3-01)."
+  },
+  {
+   "id": "P2",
+   "opcao": "a",
+   "data": "2026-12-23",
+   "aprovacao": "«Aprovo simm» (responsável, 2026-12-23), em resposta à pergunta «Aprova as recomendações de P1 a P10?», depois do relatório do estudo (3-01)."
+  },
+  {
+   "id": "P3",
+   "opcao": "a",
+   "data": "2026-12-23",
+   "aprovacao": "«Aprovo simm» (responsável, 2026-12-23), em resposta à pergunta «Aprova as recomendações de P1 a P10?», depois do relatório do estudo (3-01)."
+  },
+  {
+   "id": "P4",
+   "opcao": "a",
+   "data": "2026-12-23",
+   "aprovacao": "«Aprovo simm» (responsável, 2026-12-23), em resposta à pergunta «Aprova as recomendações de P1 a P10?», depois do relatório do estudo (3-01)."
+  },
+  {
+   "id": "P5",
+   "opcao": "a",
+   "data": "2026-12-23",
+   "aprovacao": "«Aprovo simm» (responsável, 2026-12-23), em resposta à pergunta «Aprova as recomendações de P1 a P10?», depois do relatório do estudo (3-01)."
+  },
+  {
+   "id": "P6",
+   "opcao": "a",
+   "data": "2026-12-23",
+   "aprovacao": "«Aprovo simm» (responsável, 2026-12-23), em resposta à pergunta «Aprova as recomendações de P1 a P10?», depois do relatório do estudo (3-01)."
+  },
+  {
+   "id": "P7",
+   "opcao": "a",
+   "data": "2026-12-23",
+   "aprovacao": "«Aprovo simm» (responsável, 2026-12-23), em resposta à pergunta «Aprova as recomendações de P1 a P10?», depois do relatório do estudo (3-01)."
+  },
+  {
+   "id": "P8",
+   "opcao": "a",
+   "data": "2026-12-23",
+   "aprovacao": "«Aprovo simm» (responsável, 2026-12-23), em resposta à pergunta «Aprova as recomendações de P1 a P10?», depois do relatório do estudo (3-01)."
+  },
+  {
+   "id": "P9",
+   "opcao": "a",
+   "data": "2026-12-23",
+   "aprovacao": "«Aprovo simm» (responsável, 2026-12-23), em resposta à pergunta «Aprova as recomendações de P1 a P10?», depois do relatório do estudo (3-01)."
+  },
+  {
+   "id": "P10",
+   "opcao": "a",
+   "data": "2026-12-23",
+   "aprovacao": "«Aprovo simm» (responsável, 2026-12-23), em resposta à pergunta «Aprova as recomendações de P1 a P10?», depois do relatório do estudo (3-01)."
+  }
  ]
 }
