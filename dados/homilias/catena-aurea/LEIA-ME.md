@@ -9,9 +9,13 @@ por Marcos, como piloto, com aprovação do responsável em 23/12/2026.
 | [`ESTUDO-PRELIMINAR.md`](ESTUDO-PRELIMINAR.md) | o levantamento inicial: a obra, as fontes de domínio público, o tamanho, como entraria no site e as decisões propostas |
 | [`registro-editorial.json`](registro-editorial.json) | as decisões do responsável (D1 a D4), as etapas, as tarefas e as observações fora do escopo |
 | [`marcos/INVENTARIO-ETAPA0.md`](marcos/INVENTARIO-ETAPA0.md) | o inventário de Marcos (Etapa 0) e o plano proposto para a Etapa 1 |
-| [`marcos/secoes.json`](marcos/secoes.json) | a tabela provisória das 105 seções de Marcos, com os versículos na Vulgata e na numeração atual |
+| [`marcos/secoes.json`](marcos/secoes.json) | a tabela das 105 seções de Marcos, com os versículos na Vulgata e na numeração atual; feita na Etapa 0 e confirmada pelo texto na Etapa 1 |
 | [`marcos/fontes/`](marcos/fontes/) | as fontes do texto latino (Etapa 1): a parte de Marcos dos OCRs do archive.org de Parma, Vivès e Turim, sem mudança, e o OCR novo das imagens de Parma, página por página; procedência e sha256 em `fontes.json` |
+| [`marcos/latim/`](marcos/latim/) | o texto latino de trabalho (Etapa 1): `mc00.txt` (epístola dedicatória e prefácio) e `mc01.txt` a `mc16.txt`, com as seções, o Evangelho e os trechos com autor e indicação |
+| [`marcos/revisao/`](marcos/revisao/) | a revisão do texto latino: as decisões tomadas na imagem de Parma (`decisoes.tsv`), as notas dos editores tiradas (`notas-tiradas.tsv`), as dúvidas (`duvidas.json`) e o relatório da colação (`colacao.json`) |
+| [`marcos/RELATORIO-ETAPA1.md`](marcos/RELATORIO-ETAPA1.md) | o relatório da Etapa 1: como o texto foi feito, o que o garante, os limites e a lista dos erros de impressão de Parma para a decisão do responsável |
 
-Situação: Etapa 0 concluída; a Etapa 1 (texto latino de trabalho) foi
-autorizada pelo responsável em 23/12/2026 e está em andamento. A tradução será do projeto, feita do latim, e o
+Situação: Etapas 0 e 1 concluídas. A Etapa 1 (texto latino de trabalho)
+aguarda a avaliação do responsável e a decisão sobre os erros de impressão de
+Parma (seção 6 do relatório). A tradução será do projeto, feita do latim, e o
 site precisará de revisão humana.
