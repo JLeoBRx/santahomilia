@@ -1,5 +1,78 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 6",
+   "antes": "que abrase os nossos corações no amor e na dedicação que animavam",
+   "depois": "que abrase os nossos corações do amor e da dedicação que animavam",
+   "motivo": "R-v00-aprovacoes-1893-01 (revisor): «d’embraser nos cœurs de l’amour et du dévouement»: «abrasar de», a regência do francês e a do português («abrasado de amor»)."
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "a segurança dos meus sentimentos",
+   "depois": "a certeza dos meus sentimentos",
+   "motivo": "R-v00-aprovacoes-1893-02 (revisor): «l’assurance de mes sentiments»: na fórmula de carta, «a certeza»; «segurança» não tem esse sentido."
+  },
+  {
+   "bloco": "paragrafo 29",
+   "antes": "e junto aos ouvintes estrangeiros que atraía",
+   "depois": "e junto aos ouvintes de fora que atraía",
+   "motivo": "R-v00-aprovacoes-1893-03 (revisor): «auditeurs étrangers»: os de fora da paróquia, atraídos pela fama do santo; «estrangeiros» diria de outro país."
+  },
+  {
+   "bloco": "paragrafo 29",
+   "antes": "e os nossos sinceros cumprimentos.",
+   "depois": "e as nossas sinceras felicitações.",
+   "motivo": "R-v00-aprovacoes-1893-04 (revisor): «nos sincères félicitations»: «felicitações»; «cumprimentos» são saudações."
+  },
+  {
+   "bloco": "paragrafo 30",
+   "antes": "Queirais aceitá-la, Senhor Pároco,",
+   "depois": "Queirais aceitar a expressão delas, Senhor Pároco,",
+   "motivo": "R-v00-aprovacoes-1893-05 (revisor): G-08: «Veuillez en agréer l’expression»: o «-la» não tinha a que se referir; «a expressão delas» retoma as felicitações do parágrafo anterior."
+  },
+  {
+   "bloco": "paragrafo 37",
+   "antes": "os meus agradecimentos e os meus cumprimentos",
+   "depois": "os meus agradecimentos e as minhas felicitações",
+   "motivo": "R-v00-aprovacoes-1893-06 (revisor): «mes félicitations»: «felicitações»."
+  },
+  {
+   "bloco": "paragrafo 37",
+   "antes": "As qualidades que reclamava São Bernardo nele resplandecem",
+   "depois": "As qualidades que reclamava São Bernardo aí resplandecem",
+   "motivo": "R-v00-aprovacoes-1893-07 (revisor): «Les qualités que réclamait saint Bernard y éclatent»: o «y» são os volumes (os sermões), não o santo."
+  },
+  {
+   "bloco": "paragrafo 38",
+   "antes": "a segurança dos meus sentimentos reconhecidos",
+   "depois": "a certeza dos meus sentimentos reconhecidos",
+   "motivo": "R-v00-aprovacoes-1893-08 (revisor): «l’assurance»: como no §22."
+  },
+  {
+   "bloco": "paragrafo 45",
+   "antes": "Confesso-vos também, Senhor Padre,",
+   "depois": "Confessar-vos-ei também, Senhor Padre,",
+   "motivo": "R-v00-aprovacoes-1893-09 (revisor): «Je vous l’avouerai aussi»: o futuro do francês (lição 7 do ciclo 8)."
+  },
+  {
+   "bloco": "paragrafo 46",
+   "antes": "por falta de capacidade",
+   "depois": "por defeito de incapacidade",
+   "motivo": "R-v00-aprovacoes-1893-10 (revisor): G-14: a alternativa guarda as palavras da carta e faz sentido em português («por defeito de», por causa da falha de); «falta de capacidade» emendava o texto do bispo."
+  },
+  {
+   "bloco": "paragrafo 50",
+   "antes": "a segurança dos meus sentimentos mais afetuosos",
+   "depois": "a certeza dos meus sentimentos mais afetuosos",
+   "motivo": "R-v00-aprovacoes-1893-11 (revisor): «l’assurance»: como no §22."
+  },
+  {
+   "bloco": "paragrafo 70",
+   "antes": "a nova segurança da minha muito afetuosa dedicação",
+   "depois": "a nova certeza da minha muito afetuosa dedicação",
+   "motivo": "R-v00-aprovacoes-1893-12 (revisor): «la nouvelle assurance»: como no §22."
+  }
+ ],
  "duvidas": [
   {
    "bloco": "cabecalho",
@@ -64,8 +137,8 @@
   {
    "bloco": "paragrafo 30",
    "frances": "Veuillez en agréer l’expression",
-   "traducao": "Queirais aceitá-la",
-   "nota": "«Queirais aceitá-la»; alternativa: «Dignai-vos aceitá-la»"
+   "traducao": "Queirais aceitar a expressão dela",
+   "nota": "«Queirais aceitá-la»; alternativa: «Dignai-vos aceitá-la» [«traducao» acertada por R-v00-aprovacoes-1893-05]"
   },
   {
    "bloco": "paragrafo 33",
@@ -112,8 +185,8 @@
   {
    "bloco": "paragrafo 46",
    "frances": "pour défaut d’incapacité",
-   "traducao": "por falta de capacidade",
-   "nota": "«défaut d’incapacité» (dupla negação) lido pelo sentido; alternativa: «por defeito de incapacidade»"
+   "traducao": "por defeito de incapacidade",
+   "nota": "«défaut d’incapacité» (dupla negação) lido pelo sentido; alternativa: «por defeito de incapacidade» [«traducao» acertada por R-v00-aprovacoes-1893-10]"
   },
   {
    "bloco": "paragrafo 47",
@@ -210,7 +283,6 @@
   "paragrafo 10: razao": "Palavras 5 no francês e 4 na tradução (razão 0.80): título curto, «APPROBATION DE LA PREMIÈRE ÉDITION» → «APROVAÇÃO DA PRIMEIRA EDIÇÃO». O artigo «DE LA» vira «DA» em português. Conferi: nada foi omitido.",
   "paragrafo 14: razao": "Palavras 4 no francês e 6 na tradução (razão 1.50): a data «Lyon, 20 août 1882.» vira «Lyon, 20 de agosto de 1882.», com os dois «de» da forma portuguesa. Conferi: nada foi acrescentado além da forma da data.",
   "paragrafo 27: razao": "Palavras 3 no francês e 2 na tradução (razão 0.67): vocativo «MONSIEUR LE CURÉ,» → «SENHOR PÁROCO,» (sem artigo, como o ponto 9). Conferi: nada foi omitido.",
-  "paragrafo 30: razao": "Palavras 15 no francês e 12 na tradução (razão 0.80): «Veuillez en agréer l’expression» → «Queirais aceitá-la» (o «l’expression» já é retomado pelo pronome «-la»), e «croyez-moi votre tout dévoué» → «crede-me vosso inteiramente dedicado». Conferi frase por frase: nenhuma oração foi omitida.",
   "paragrafo 37: francês": "A palavra «est» que a ferramenta lê como francesa é do latim «Lucere et ardere multum est», que fica letra por letra (ponto 8). Conferi: o resto do parágrafo está em português.",
   "paragrafo 55: razao": "Palavras 3 no francês e 2 na tradução (razão 0.67): vocativo «MONSIEUR LE CURÉ,» → «SENHOR PÁROCO,». Conferi: nada foi omitido.",
   "paragrafo 57: razao": "Palavras 42 no francês e 34 na tradução (razão 0.81): o português é mais conciso («dont la vie a été remplie par un apostolat d’une admirable fécondité» → «cuja vida foi preenchida por um apostolado de admirável fecundidade»; «vous avez fait une œuvre utile et pieuse» → «fizestes uma obra útil e piedosa», sem o pronome sujeito). Conferi frase por frase: nenhuma oração foi omitida.",

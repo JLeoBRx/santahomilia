@@ -1,5 +1,36 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 3",
+   "antes": "Quais foram as fontes habituais onde foi buscar?",
+   "depois": "Quais foram as fontes habituais em que hauriu?",
+   "motivo": "R-v00-prefacio-1893-01 (revisor): «où il puisa»: «puiser» é haurir, como no §8 («haurir na fonte»); «onde foi buscar» ficava sem objeto."
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "escritas da mão do Santo",
+   "depois": "escritas pela mão do Santo",
+   "motivo": "R-v00-prefacio-1893-02 (revisor): «écrites de la main du Saint»: em português, «pela mão»."
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "sem encorajamentos vindos do alto",
+   "depois": "sem encorajamentos vindos de cima",
+   "motivo": "R-v00-prefacio-1893-03 (revisor): «venus de haut» (sem «en»): das autoridades da Igreja; «do alto» em português sugere o céu, que seria «d’en haut»."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "mal construídas e, portanto, ininteligíveis",
+   "depois": "mal construídas, e, portanto, ininteligíveis",
+   "motivo": "R-v00-prefacio-1893-04 (revisor): «mal construites, et, partant inintelligibles»: a vírgula antes de «et» fica (6.4)."
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "de um espírito que era ainda pouco cultivado",
+   "depois": "de um espírito, que era ainda pouco cultivado",
+   "motivo": "R-v00-prefacio-1893-05 (revisor): G-15: a vírgula entre o sujeito e o verbo sai (6.4), mas a da relativa explicativa «d’un esprit, qui était peu cultivé encore» fica, como a edição."
+  }
+ ],
  "duvidas": [
   {
    "bloco": "cabecalho",

@@ -17,6 +17,114 @@
    "antes": "assuntos temporais",
    "depois": "negócios temporais",
    "motivo": "segunda leitura: precedente «negócios temporais» (v05, v08, v12)"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "poderíamos apegar-nos à vida, que está cheia de tantas misérias?",
+   "depois": "poderíamos apegar-nos à vida que está cheia de tantas misérias?",
+   "motivo": "R-v02-01 (revisor): «la vie qui est remplie…»: a relativa sem vírgula no francês fica sem vírgula (6.4)."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "não está mais adiantado do que ele, que acaba de entrar",
+   "depois": "não está mais adiantado do que ele que acaba de entrar",
+   "motivo": "R-v02-02 (revisor): «que lui qui ne fait que d’entrer»: a relativa sem vírgula no francês fica sem vírgula (6.4)."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "Ah! Céu! que desgraça!",
+   "depois": "Ah! Céus! que desgraça!",
+   "motivo": "R-v02-03 (revisor): G-05: «Ciel !», exclamação: em português, «Céus!». Não há outro «Ciel !» nos sermões fechados."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "Os bons grãos, que são os justos, o Pai eterno os porá no seu celeiro, que é o céu; os maus grãos e a palha, que são os pecadores, serão atados em feixes e os lançarão no fogo, que é o inferno;",
+   "depois": "Os bons grãos que são os justos, o Pai eterno os porá no seu celeiro que é o céu; os maus grãos e a palha que são os pecadores serão atados em feixes e os lançarão no fogo que é o inferno;",
+   "motivo": "R-v02-04 (revisor): As quatro relativas não têm vírgula no francês e ficam sem ela (6.4); a vírgula de 1883 entre o sujeito («la paille qui sont les pécheurs») e o verbo («seront liés») sai (6.4)."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "E por quê? vos disseram.",
+   "depois": "E por quê? disseram-vos.",
+   "motivo": "R-v02-05 (revisor): «vous a-t-on dit»: o inciso começa pelo verbo, com o pronome depois, como «diz-nos ele», «disse-me»; o pronome átono não abre a oração."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "Que teríeis de chorar em vão durante toda a eternidade",
+   "depois": "Que em vão choraríeis durante toda a eternidade",
+   "motivo": "R-v02-06 (revisor): «vous auriez beau pleurer»: choraríeis em vão; «teríeis de chorar» punha uma obrigação que o francês não tem."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "Eu tinha razão em vos dizer que",
+   "depois": "Bem tinha eu razão em vos dizer que",
+   "motivo": "R-v02-07 (revisor): «N’avais je pas raison de vous dire… .»: a pergunta negativa que a edição fecha com ponto afirma, com «bem» (R-L3-03)."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "Quando viestes aqui na vossa infância, disseram-vos que,",
+   "depois": "Quando viestes aqui na vossa infância, disseram-vos bem que,",
+   "motivo": "R-v02-08 (revisor): «ne vous a-t-on pas dit qu’… .»: a pergunta negativa que a edição fecha com ponto afirma, com «bem» (R-L3-03)."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "na casa daquele que ousara ultrajar",
+   "depois": "na casa Daquele que ousara ultrajar",
+   "motivo": "R-v02-09 (revisor): «la maison de Celui qu’il avait osé outrager»: a maiúscula de 1883 para Deus fica, como «Aquele» no v01 §8."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "Davi pecou bem, e o Senhor bem o perdoou.",
+   "depois": "Davi bem pecou, e o Senhor bem o perdoou.",
+   "motivo": "R-v02-10 (revisor): «David a bien péché, et le Seigneur l’a bien pardonné»: o «bien» reforça o verbo, «de fato pecou»; «pecou bem» dizia que pecou com habilidade."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "para ver se o bom Deus quererá perdoar-me",
+   "depois": "para ver se o bom Deus se dignará perdoar-me",
+   "motivo": "R-v02-11 (revisor): «si le bon Dieu voudra bien me pardonner»: «vouloir bien» é «dignar-se» (decalques, lição 3 do ciclo 4)."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "Assim passavam a vida, que não era senão um martírio contínuo.",
+   "depois": "Assim passavam a vida que não era senão um martírio contínuo.",
+   "motivo": "R-v02-12 (revisor): «leur vie qui n’était qu’un martyre continuel»: a relativa sem vírgula no francês fica sem vírgula (6.4)."
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "que será, então, da nossa sorte, de nós que, sendo tão pecadores, e nenhuma penitência?",
+   "depois": "qual será, então, a sorte de nós que, sendo tão pecadores, e nenhuma penitência?",
+   "motivo": "R-v02-13 (revisor): «que sera donc notre sort à nous qui…»: qual será a nossa sorte; «que será da nossa sorte» perguntava o que vai acontecer à sorte."
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "Façamos, diziam, como os ninivitas.",
+   "depois": "Façamos, dizem entre si, como os ninivitas.",
+   "motivo": "R-v02-14 (revisor): G-19: «Faisons, se disent-ils»: o presente da edição fica (lição 7 do ciclo 8, tempo e modo do francês), e o «se» recíproco não se perde, como em «ils se disaient les uns aux autres» logo antes."
+  },
+  {
+   "bloco": "paragrafo 25",
+   "antes": "Pois bem, miseráveis, prestai-me contas de tudo o que a minha misericórdia fez por vós!",
+   "depois": "Pois bem, miserável, presta-me contas de tudo o que a minha misericórdia fez por ti!",
+   "motivo": "R-v02-15 (revisor): G-22: «Eh bien ! misérable, rendez-moi compte»: o vocativo singular marca o singular (lição 2 do ciclo 5); Cristo fala a um só pecador, em «tu» (6.2), como no v01 §18 e §21."
+  },
+  {
+   "bloco": "paragrafo 25",
+   "antes": "as graças que a bondade de Deus quer ainda conceder-nos hoje",
+   "depois": "as graças que a bondade de Deus se digna ainda conceder-nos hoje",
+   "motivo": "R-v02-16 (revisor): «que la bonté de Dieu veut bien encore nous accorder»: «vouloir bien» é «dignar-se» (decalques, lição 3 do ciclo 4)."
+  },
+  {
+   "bloco": "paragrafo 25",
+   "antes": "Eis: Ah! diremos",
+   "depois": "Ei-la: Ah! diremos",
+   "motivo": "R-v02-17 (revisor): «Le voici :» (o «langage»): «Ei-la:», a forma da casa já fixada nas lições («Le/La/Les voici» → «Ei-lo/Ei-la/Ei-los»)."
+  },
+  {
+   "bloco": "paragrafo 28",
+   "antes": "Dizei-me, miseráveis, que há tantos anos tendes pecados escondidos nas vossas confissões, que sois culpados de tantos sacrilégios quantas comunhões fizestes; ai, se nisso cresseis um pouquinho, morreríeis de horror de vós mesmos, pensando a todo momento que estais expostos a ir prestar contas",
+   "depois": "Dize-me, miserável, que há tantos anos tens pecados escondidos nas tuas confissões, que és culpado de tantos sacrilégios quantas comunhões fizeste; ai, se nisso cresses um pouquinho, bem morrerias de horror de ti mesmo, pensando a todo momento que estás exposto a ir prestar contas",
+   "motivo": "R-v02-18 (revisor): G-27: o vocativo singular «misérable» e o predicado «coupable» marcam o singular (lição 2 do ciclo 5): «tu» até o fim da frase, com «exposé»; o «vós» volta com «Oui, M.F.». «ne mourriez-vous pas… .»: a negativa que a edição fecha com ponto afirma, com «bem» (R-L3-03)."
   }
  ],
  "duvidas": [
@@ -53,8 +161,8 @@
   {
    "bloco": "paragrafo 10",
    "frances": "Ah ! Ciel !",
-   "traducao": "Ah! Céu!",
-   "nota": "sem precedente; alternativa: «Ah! Meu Deus!»"
+   "traducao": "Ah! Céus!",
+   "nota": "sem precedente; alternativa: «Ah! Meu Deus!» [«traducao» acertada por R-v02-03]"
   },
   {
    "bloco": "paragrafo 10",
@@ -149,8 +257,8 @@
   {
    "bloco": "paragrafo 25",
    "frances": "Eh bien ! misérable, rendez-moi compte de tout ce que ma miséricorde a fait pour vous !",
-   "traducao": "Pois bem, miseráveis, prestai-me contas de tudo o que a minha misericórdia fez por vós!",
-   "nota": "singular da edição levado ao plural do auditório; alternativa: «tu»"
+   "traducao": "Pois bem, miserável, presta-me contas de tudo o que a minha misericórdia fez por ti!",
+   "nota": "singular da edição levado ao plural do auditório; alternativa: «tu» [«traducao» acertada por R-v02-15]"
   },
   {
    "bloco": "paragrafo 25",
@@ -173,8 +281,8 @@
   {
    "bloco": "paragrafo 28",
    "frances": "Dites-moi, misérable, qui depuis tant d’années avez des péchés cachés",
-   "traducao": "Dizei-me, miseráveis, que há tantos anos tendes pecados escondidos",
-   "nota": "singular da edição levado ao plural; alternativa: «tu» (mas o verbo é «avez»)"
+   "traducao": "Dize-me, miserável, que há tantos anos tens pecados escondidos",
+   "nota": "singular da edição levado ao plural; alternativa: «tu» (mas o verbo é «avez») [«traducao» acertada por R-v02-18]"
   },
   {
    "bloco": "paragrafo 28",

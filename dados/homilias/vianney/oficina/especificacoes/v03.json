@@ -1,5 +1,120 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 4",
+   "antes": "só passaram a vida a vomitar, pelos seus escritos, tudo o que",
+   "depois": "só passaram a vida a vomitar pelos seus escritos tudo o que",
+   "motivo": "R-v03-01 (revisor): «qu’à vomir par leurs écrits tous ce que»: o francês não separa o verbo do objeto com vírgulas (6.4)."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "e que, abandonando-a, só poderíamos ser infelizes?",
+   "depois": "e que, abandonando-a, só podíamos ser infelizes?",
+   "motivo": "R-v03-02 (revisor): «nous ne pouvions être que malheureux»: o imperfeito do francês (lição 7 do ciclo 8)."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "Mas, direis agora:",
+   "depois": "Mas, dir-me-eis agora:",
+   "motivo": "R-v03-03 (revisor): «me direz-vous»: «dir-me-eis», a forma dos sermões fechados (168 vezes); o «me» tinha caído."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "um miserável que dirão e de não temer",
+   "depois": "um miserável que dirão, e de não temer",
+   "motivo": "R-v03-04 (revisor): «qu’en-dira-t-on, et de ne pas craindre»: a vírgula antes de «et» fica (6.4)."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "É verdade, direis, que",
+   "depois": "É verdade, dir-me-eis, que",
+   "motivo": "R-v03-05 (revisor): «me direz-vous»: «dir-me-eis» (o «me» tinha caído)."
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "Ah! dirás, farei muito mais mal",
+   "depois": "Ah! dir-me-ás, farei muito mais mal",
+   "motivo": "R-v03-06 (revisor): «me direz-vous», dentro do «tu» do «mon ami»: «dir-me-ás» (o «me» tinha caído)."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "– Mas, direis, somos bem forçados",
+   "depois": "– Mas, dir-me-eis, somos bem forçados",
+   "motivo": "R-v03-07 (revisor): «me direz-vous»: «dir-me-eis» (o «me» tinha caído)."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "Quantas vezes este maldito respeito humano te impediu de assistir ao catecismo, à oração da noite? Quantas vezes, estando em tua casa e fazendo algumas orações ou algumas leituras de piedade, te escondeste ao ver chegar alguém. Quantas vezes o respeito humano te fez violar a lei do jejum ou da abstinência, não ousando assim dizer que jejuavas, ou que não comias carne? Quantas vezes não ousaste dizer o teu Angelus diante dos outros, ou te contentaste em dizê-lo no teu coração, ou saíste para dizê-lo fora? Quantas vezes não fizeste orações de manhã ou à noite, porque te encontravas com pessoas que não as faziam; e tudo isso por receio de que zombassem de ti.",
+   "depois": "Quantas vezes este maldito respeito humano vos impediu de assistir ao catecismo, à oração da noite? Quantas vezes, estando em vossa casa e fazendo algumas orações ou algumas leituras de piedade, vos escondestes ao ver chegar alguém. Quantas vezes o respeito humano vos fez violar a lei do jejum ou da abstinência, e não ousando assim dizer que jejuáveis, ou que não comíeis carne? Quantas vezes não ousastes dizer o vosso Angelus diante dos outros, ou vos contentastes em dizê-lo no vosso coração, ou saístes para dizê-lo fora? Quantas vezes não fizestes orações de manhã ou à noite, porque vos encontrastes com pessoas que não as faziam; e tudo isso por receio de que zombassem de vós.",
+   "motivo": "R-v03-08 (revisor): G-13: sem vocativo no singular, os particípios «caché», «contenté», «sorti» só concordam com o «vous» e vão para o plural (lição 2 do ciclo 5); o «tu» do «mon ami» do §10 fecha com o parágrafo, e o §11 acaba no plural «Allez, pauvres esclaves du monde». Junto: «, et n’osant» → «, e não ousando» (6.4); «parce que vous vous êtes trouvé» → «vos encontrastes» (tempo do francês, lição 7 do ciclo 8)."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "não procures nem sigas senão um senhor",
+   "depois": "não procures, e não sigas senão um senhor",
+   "motivo": "R-v03-09 (revisor): «ne cherchez, et ne suivez qu’un maître»: a vírgula e o «et» do francês ficam (6.4)."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "Mas a infeliz não se atreveu a pedi-la",
+   "depois": "Mas a infeliz guardou-se bem de lha pedir",
+   "motivo": "R-v03-10 (revisor): «se garda bien de la lui demander»: «guardar-se bem de», como em v41 e v47; «não se atrever» muda o sentido."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "Quantos que são mais reservados nas suas palavras e mais modestos na igreja",
+   "depois": "Quantas que são mais reservadas nas suas palavras e mais modestas na igreja",
+   "motivo": "R-v03-11 (revisor): «Combien qui sont plus réservées … et plus modestes»: o feminino do francês (as pessoas)."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "Mas, direis, há bem com que fazer para que o mundo",
+   "depois": "Mas, dir-me-eis, há muito que fazer para que o mundo",
+   "motivo": "R-v03-12 (revisor): «me direz-vous»: «dir-me-eis»; «il y a bien de quoi faire» é «há muito que fazer», como «Il y a bien à faire» no §23; «há bem com que fazer» é decalque."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "Além disso, Jesus Cristo nos disse: Bem-aventurados",
+   "depois": "Além disso, Jesus Cristo bem nos disse: Bem-aventurados",
+   "motivo": "R-v03-13 (revisor): G-21: a pergunta negativa que a edição fecha com «!» afirma, com «bem» (R-L3-03)."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "Mas, direis, há ainda bem com que fazer.",
+   "depois": "Mas, dir-me-eis, há ainda muito que fazer.",
+   "motivo": "R-v03-14 (revisor): Como no §16: «dir-me-eis» e «há muito que fazer»."
+  },
+  {
+   "bloco": "paragrafo 17",
+   "antes": "por mais que soframos, nada os pode deter",
+   "depois": "por mais que sofram, nada os pode deter",
+   "motivo": "R-v03-15 (revisor): «ils ont beau souffrir»: terceira pessoa do plural, não «nós»."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "Como, meus irmãos, não parece natural que",
+   "depois": "Como, meus irmãos, bem parece natural que",
+   "motivo": "R-v03-16 (revisor): G-22: a pergunta negativa fechada com ponto afirma, com «bem» (R-L3-03)."
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "quereis uma prova? eis.",
+   "depois": "quereis uma prova? ei-la.",
+   "motivo": "R-v03-17 (revisor): «la voici»: «ei-la», forma da casa."
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "Está bem convencida de que só",
+   "depois": "Está por demais convencida de que só",
+   "motivo": "R-v03-18 (revisor): «Elle est trop bien convaincue»: o «trop» tinha caído."
+  },
+  {
+   "bloco": "paragrafo 23",
+   "antes": "Toma, meu amigo, escuta-me",
+   "depois": "Olha, meu amigo, escuta-me",
+   "motivo": "R-v03-19 (revisor): «Tenez», interjeição: «Olha/Olhai», como em v12, v19, v31, v42, v43, v47, v50; «Toma» só quando se entrega algo (v48, v84)."
+  }
+ ],
  "duvidas": [
   {
    "bloco": "epigrafe",
@@ -82,8 +197,8 @@
   {
    "bloco": "paragrafo 10",
    "frances": "vous en avez souri.- Mais, me direz-vous",
-   "traducao": "sorristes disso. – Mas, direis",
-   "nota": "«.-» da edição → «. –»"
+   "traducao": "sorristes disso. – Mas, dir-me-eis",
+   "nota": "«.-» da edição → «. –» [«traducao» acertada por R-v03-07]"
   },
   {
    "bloco": "paragrafo 10",
@@ -94,8 +209,8 @@
   {
    "bloco": "paragrafo 11",
    "frances": "Combien de fois ce maudit respect humain vous a empêché d’assister au catéchisme",
-   "traducao": "Quantas vezes este maldito respeito humano te impediu de assistir ao catecismo",
-   "nota": "o «tu» continua do §10 até «Allez, pauvres esclaves»; alternativa: «vós» no §11 com os particípios no plural"
+   "traducao": "Quantas vezes este maldito respeito humano vos impediu de assistir ao catecismo",
+   "nota": "o «tu» continua do §10 até «Allez, pauvres esclaves»; alternativa: «vós» no §11 com os particípios no plural [«traducao» acertada por R-v03-08]"
   },
   {
    "bloco": "paragrafo 12",
@@ -136,8 +251,8 @@
   {
    "bloco": "paragrafo 16",
    "frances": "D’ailleurs, Jésus-Christ ne nous a-t-il pas dit : Bienheureux ceux qui seront méprisés et persécutés !",
-   "traducao": "Além disso, Jesus Cristo nos disse: Bem-aventurados os que forem desprezados e perseguidos!",
-   "nota": "pergunta negativa fechada com «!» → afirmação; alternativa: «Jesus Cristo não nos disse…?»"
+   "traducao": "Além disso, Jesus Cristo bem nos disse: Bem-aventurados os que forem desprezados e perseguidos!",
+   "nota": "pergunta negativa fechada com «!» → afirmação; alternativa: «Jesus Cristo não nos disse…?» [«traducao» acertada por R-v03-13]"
   },
   {
    "bloco": "paragrafo 18",
@@ -148,8 +263,8 @@
   {
    "bloco": "paragrafo 18",
    "frances": "Eh quoi ! M.F., ne parait-il pas naturel que",
-   "traducao": "Como, meus irmãos, não parece natural que",
-   "nota": "pergunta negativa fechada com ponto → afirmação mantendo o ponto; alternativa: «?»"
+   "traducao": "Como, meus irmãos, bem parece natural que",
+   "nota": "pergunta negativa fechada com ponto → afirmação mantendo o ponto; alternativa: «?» [«traducao» acertada por R-v03-16]"
   },
   {
    "bloco": "paragrafo 19",
@@ -166,8 +281,8 @@
   {
    "bloco": "paragrafo 23",
    "frances": "Tenez, mon ami, écoutez-moi, et je vous dirai ce que vous devez faire",
-   "traducao": "Toma, meu amigo, escuta-me, e dir-te-ei o que deves fazer",
-   "nota": "abre o «tu» até o fim do §23, incluindo as perguntas «Est-ce bien difficile…» e as ações proibidas"
+   "traducao": "Olha, meu amigo, escuta-me, e dir-te-ei o que deves fazer",
+   "nota": "abre o «tu» até o fim do §23, incluindo as perguntas «Est-ce bien difficile…» e as ações proibidas [«traducao» acertada por R-v03-19]"
   },
   {
    "bloco": "paragrafo 24",
@@ -187,7 +302,6 @@
   "paragrafo 6: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 32 e o português 30. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
   "paragrafo 14: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 27 e o português 24. A diferença de 3 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
   "paragrafo 18: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 14 e o português 12. A diferença de 2 vem de: «Hélas !» (0), «Eh bien !» (0) e «Eh quoi !» (1), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (1) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
-  "paragrafo 9: razao": "Palavras 170 no francês e 143 na tradução (razão 0.84). A queda vem da concisão do português: «vous» e «on» somem («on vous pria» → «te pediram»), as contrações («de la» → «da»), «ne… que» → «só» e o pronome sujeito que cai. Conferi frase por frase ao lado do francês: nenhuma frase, oração ou inciso foi omitido.",
-  "paragrafo 11: razao": "Palavras 167 no francês e 141 na tradução (razão 0.84). O «vous êtes-vous» e os pronomes sujeito somem em português, «étant chez vous» → «em tua casa» e as contrações encurtam o texto. Conferi frase por frase: nenhuma pergunta ou inciso foi omitido."
+  "paragrafo 9: razao": "Palavras 170 no francês e 143 na tradução (razão 0.84). A queda vem da concisão do português: «vous» e «on» somem («on vous pria» → «te pediram»), as contrações («de la» → «da»), «ne… que» → «só» e o pronome sujeito que cai. Conferi frase por frase ao lado do francês: nenhuma frase, oração ou inciso foi omitido."
  }
 }

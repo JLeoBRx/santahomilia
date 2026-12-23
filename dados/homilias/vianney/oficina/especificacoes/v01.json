@@ -1,5 +1,84 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 1",
+   "antes": "pelo eclipse do sol e da lua, pela queda das estrelas e por um completo transtorno da natureza",
+   "depois": "pelo eclipse do sol, da lua, pela queda das estrelas, e por um completo transtorno da natureza",
+   "motivo": "R-v01-01 (revisor): «par l’éclipse du soleil, de la lune, par la chute des étoiles, et par…»: o «e» entre «sol» e «lua» não está no francês, e a vírgula antes de «et» fica (6.4)."
+  },
+  {
+   "bloco": "paragrafo 6",
+   "antes": "cai sobre ele e o esmaga",
+   "depois": "cai sobre ele, e o esmaga",
+   "motivo": "R-v01-02 (revisor): «lui tombe dessus, et l’écrase»: a vírgula antes de «et» fica (6.4)."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "As árvores e as casas serão arrastadas no caos do mar[^1]",
+   "depois": "As árvores e as casas serão arrastadas nos caos do mar[^1]",
+   "motivo": "R-v01-03 (revisor): G-09: «dans les chaos de la mer»: «caos» é invariável e o plural fica no artigo, como no §8 («nos seus caos»); a nota 1 cita a expressão sem artigo («Caos do mar») e não muda."
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "num arroubamento contínuo",
+   "depois": "num arrebatamento contínuo",
+   "motivo": "R-v01-04 (revisor): G-13: «ravissement» → «arrebatamento», como nos sermões fechados (v26, v29, v65)."
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "Ah! vós vereis ali Aquele que, tantas vezes, veio repousar no vosso coração.",
+   "depois": "Ah! tu verás ali Aquele que, tantas vezes, veio repousar no teu coração.",
+   "motivo": "R-v01-05 (revisor): G-12: «votre cœur», um só coração: depois dos olhos, dos ouvidos, dos pés e das mãos, a alma volta a falar ao corpo, em «tu» como no começo da fala (R-L3-01); o §12 confirma, com «Viens, maudit corps… tu seras»."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "estas malditas almas darão umas às outras mil e mil maldições",
+   "depois": "estas malditas almas se darão mutuamente mil e mil maldições",
+   "motivo": "R-v01-06 (revisor): G-15: «se donneront» é recíproco entre o corpo e a alma (no §8, «darão mil e mil bênçãos um ao outro»); «umas às outras» punha as almas a se maldizerem entre si. O plural «almas» fica como a edição."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "Ah! infelizes, dir-vos-á Jesus Cristo, se tivésseis nascido entre as nações idólatras que jamais ouviram falar do verdadeiro Deus, ainda poderíeis um pouco desculpar-vos com a vossa ignorância; mas vós, cristãos, que tivestes a felicidade de nascer no seio da minha Igreja, (de ser) criados no centro da luz, vós a quem falam da vossa felicidade eterna? Desde a vossa infância, ensinavam-vos tudo o que era preciso fazer para a conseguir, vós a quem jamais deixaram de instruir, de exortar e de repreender, ousais desculpar-vos com a vossa ignorância! Ah! infelizes, se vivíeis na ignorância, era bem porque não tínheis querido instruir-vos; era bem porque não tínheis querido aproveitar as instruções ou porque as tínheis fugido. Ide, infelizes! ide, as vossas desculpas só vos tornam ainda mais dignos de maldições! Ide, malditos filhos, para os infernos arder com a vossa ignorância.",
+   "depois": "Ah! infeliz, dir-te-á Jesus Cristo, se tivesses nascido entre as nações idólatras que jamais ouviram falar do verdadeiro Deus, ainda poderias um pouco desculpar-te com a tua ignorância; mas tu, cristão, que tiveste a felicidade de nascer no seio da minha Igreja, (de ser) criado no centro da luz, tu a quem falam da tua felicidade eterna? Desde a tua infância, ensinavam-te tudo o que era preciso fazer para a conseguir, tu a quem jamais deixaram de instruir, de exortar e de repreender, ousas desculpar-te com a tua ignorância! Ah! infeliz, se vivias na ignorância, era bem porque não tinhas querido instruir-te; era bem porque não tinhas querido aproveitar as instruções ou porque as tinhas fugido. Vai, infeliz! vai, as tuas desculpas só te tornam ainda mais digno de maldições! Vai, maldito filho, para os infernos arder com a tua ignorância.",
+   "motivo": "R-v01-07 (revisor): G-23: o vocativo marca o singular (lição 2 do ciclo 5): «vous, chrétien», «maudit enfant», com «né», «élevé» e «plus digne». Cristo responde a um só pecador, o que se desculpa com a ignorância: «tu» de «Ah! infeliz» até o fim do parágrafo (6.2, o «vous» a uma pessoa dentro de um relato). A convocação antes («Vinde, pecadores orgulhosos… Não sabíeis, dizeis») fica no plural."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "É que só rezastes por rotina ou hábito.",
+   "depois": "E é que só rezastes por rotina ou hábito.",
+   "motivo": "R-v01-08 (revisor): «Et c’est que…»: o «E» do francês não se perde."
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "Dizei antes, pecadores, que tínheis preferido seguir a via larga que vos conduziu a esta desgraça em que vos encontrais, ao caminho que o Filho de Deus traçou ele mesmo. A verdadeira causa das vossas quedas e da vossa reprovação não vem, pois, nem dos maus exemplos, nem das ocasiões, nem das vossas fraquezas, nem das graças que vos faltavam; mas somente das más disposições do vosso coração que não quisestes reprimir. Se fizestes o mal, é porque bem o quisestes. A vossa perda só vem, pois, de vós.",
+   "depois": "Dize antes, pecador, que tinhas preferido seguir a via larga que te conduziu a esta desgraça em que te encontras, ao caminho que o Filho de Deus traçou ele mesmo. A verdadeira causa das tuas quedas e da tua reprovação não vem, pois, nem dos maus exemplos, nem das ocasiões, nem das tuas fraquezas, nem das graças que te faltavam; mas somente das más disposições do teu coração que não quiseste reprimir. Se fizeste o mal, é porque bem o quiseste. A tua perda só vem, pois, de ti.",
+   "motivo": "R-v01-09 (revisor): G-23: «Dites plutôt, pécheur»: o vocativo marca o singular (lição 2 do ciclo 5), com «qui vous a conduit»; «tu» do vocativo até o fim do parágrafo."
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "a sua bondade e a sua misericórdia passaram para vós",
+   "depois": "a sua bondade e a sua misericórdia acabaram para vós",
+   "motivo": "R-v01-10 (revisor): «sont passées pour vous»: passaram, isto é, acabaram para vós; «passaram para vós» dizia que foram dadas a vós."
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "a caça mais terrível às feras, pintou-lhe",
+   "depois": "a caça mais terrível às feras pintou-lhe",
+   "motivo": "R-v01-11 (revisor): G-27: o «;» de 1883 está entre o sujeito («un peintre chrétien à qui…») e o verbo («lui peignit»): sai, como a vírgula entre sujeito e verbo (6.4); não vira vírgula."
+  },
+  {
+   "bloco": "paragrafo 25",
+   "antes": "até que o bom Deus me perdoasse",
+   "depois": "até que o bom Deus me perdoou",
+   "motivo": "R-v01-12 (revisor): G-29: «jusqu’à ce que le bon Dieu m’a pardonné»: o indicativo de 1883 diz o perdão como fato; o subjuntivo fazia dele um fim ainda não alcançado."
+  },
+  {
+   "bloco": "paragrafo 26",
+   "antes": "Aqui está: é que",
+   "depois": "Ei-lo: é que",
+   "motivo": "R-v01-13 (revisor): «Le voici :» → «Ei-lo:», a forma da casa já fixada nas lições («Le/La/Les voici» → «Ei-lo/Ei-la/Ei-los»)."
+  }
+ ],
  "duvidas": [
   {
    "bloco": "epigrafe",
@@ -52,8 +131,8 @@
   {
    "bloco": "paragrafo 7",
    "frances": "dans les chaos de la mer[^1]",
-   "traducao": "no caos do mar[^1]",
-   "nota": "plural francês → singular; palavra mantida por causa da nota 1"
+   "traducao": "nos caos do mar[^1]",
+   "nota": "plural francês → singular; palavra mantida por causa da nota 1 [«traducao» acertada por R-v01-03]"
   },
   {
    "bloco": "paragrafo 8",
@@ -64,8 +143,8 @@
   {
    "bloco": "paragrafo 8",
    "frances": "Ah ! vous y verrez Celui qui, tant de fois, est venu reposer dans votre cœur.",
-   "traducao": "Ah! vós vereis ali Aquele que, tantas vezes, veio repousar no vosso coração.",
-   "nota": "«vós» (aos membros) depois do trecho em «tu» ao corpo"
+   "traducao": "Ah! tu verás ali Aquele que, tantas vezes, veio repousar no teu coração.",
+   "nota": "«vós» (aos membros) depois do trecho em «tu» ao corpo [«traducao» acertada por R-v01-05]"
   },
   {
    "bloco": "paragrafo 10",
@@ -130,14 +209,14 @@
   {
    "bloco": "paragrafo 18",
    "frances": "Ah ! malheureux, vous dira Jésus-Christ, si vous étiez né parmi les nations idolâtres",
-   "traducao": "Ah! infelizes, dir-vos-á Jesus Cristo, se tivésseis nascido entre as nações idólatras",
-   "nota": "singular marcado do francês vai ao plural do auditório (§18, §21); alternativa «tu»"
+   "traducao": "Ah! infeliz, dir-te-á Jesus Cristo, se tivesses nascido entre as nações idólatras",
+   "nota": "singular marcado do francês vai ao plural do auditório (§18, §21); alternativa «tu» [«traducao» acertada por R-v01-07]"
   },
   {
    "bloco": "paragrafo 18",
    "frances": "vous à qui l’on parle de votre bonheur éternel ?",
-   "traducao": "vós a quem falam da vossa felicidade eterna?",
-   "nota": "«l’on parle» → 3ª plural"
+   "traducao": "tu a quem falam da tua felicidade eterna?",
+   "nota": "«l’on parle» → 3ª plural [«traducao» acertada por R-v01-07]"
   },
   {
    "bloco": "paragrafo 20",
@@ -154,8 +233,8 @@
   {
    "bloco": "paragrafo 22",
    "frances": "un peintre chrétien à qui il avait donné commission de peindre dans son palais la chasse la plus terrible aux bêtes farouches ; lui peignit au contraire le jugement dernier",
-   "traducao": "um pintor cristão a quem ele tinha dado a encomenda de pintar no seu palácio a caça mais terrível às feras, pintou-lhe, pelo contrário, o juízo final",
-   "nota": "«;» entre subordinada e principal → vírgula (6.4)"
+   "traducao": "um pintor cristão a quem ele tinha dado a encomenda de pintar no seu palácio a caça mais terrível às feras pintou-lhe, pelo contrário, o juízo final",
+   "nota": "«;» entre subordinada e principal → vírgula (6.4) [«traducao» acertada por R-v01-11]"
   },
   {
    "bloco": "paragrafo 25",
@@ -166,8 +245,8 @@
   {
    "bloco": "paragrafo 25",
    "frances": "jusqu’à ce que le bon Dieu m’a pardonné",
-   "traducao": "até que o bom Deus me perdoasse",
-   "nota": "indicativo da edição lido subjuntivo"
+   "traducao": "até que o bom Deus me perdoou",
+   "nota": "indicativo da edição lido subjuntivo [«traducao» acertada por R-v01-12]"
   },
   {
    "bloco": "paragrafo 25",
