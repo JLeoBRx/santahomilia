@@ -50,7 +50,7 @@ itens; as revisões desses ciclos, abaixo, seguem esse formato.
 | 5 | v49 a v58 (lote de 10, fluxo novo) | preparado e autorizado pelo responsável em 2026-12-22 («Claro, bom trabalho»); entregue pelo tradutor; revisão do lote (2026-12-22): APROVADO PARA FECHAMENTO, os dez, com 186 correções aplicadas pelo revisor; os dez fechados pelo revisor em 2026-12-22, um sermão por commit; aprovado pelo responsável em 2026-12-22 («Aprovar e seguir ciclo 6») |
 | 6 | v59 a v68 (lote de 10, fluxo novo) | preparado e autorizado pelo responsável em 2026-12-22 («Aprovar e seguir ciclo 6»); entregue pelo tradutor; revisão do lote (2026-12-22): APROVADO PARA FECHAMENTO, os dez, com 178 correções aplicadas pelo revisor; os dez fechados pelo revisor em 2026-12-22, um sermão por commit; aprovado pelo responsável em 2026-12-22 («Aprovar ciclo 7») |
 | 7 | v69 a v78 (lote de 10, fluxo novo) | preparado e autorizado pelo responsável em 2026-12-22 («Aprovar ciclo 7»); entregue pelo tradutor; revisão do lote (2026-12-22): APROVADO PARA FECHAMENTO, os dez, com 126 correções aplicadas pelo revisor; os dez fechados pelo revisor em 2026-12-22, um sermão por commit; aprovado pelo responsável em 2026-12-22 («Aprovar ciclo 8») |
-| 8 | v79 a v85 (lote de 7, fluxo novo) | preparado e autorizado pelo responsável em 2026-12-22 («Aprovar ciclo 8»); com o tradutor |
+| 8 | v79 a v85 (lote de 7, fluxo novo) | preparado e autorizado pelo responsável em 2026-12-22 («Aprovar ciclo 8»); entregue pelo tradutor; revisão do lote (2026-12-23): APROVADO PARA FECHAMENTO, os sete, com 79 correções aplicadas pelo revisor; fechamento em andamento (revisor, um sermão por commit) |
 
 ## Próxima tarefa
 
@@ -59,6 +59,10 @@ itens; as revisões desses ciclos, abaixo, seguem esse formato.
 **Autorizado pelo responsável em 2026-12-22** («Aprovar ciclo 8», em
 resposta à pergunta «O senhor aprova o lote v69 a v78 e autoriza o ciclo 8
 (v79 a v85)?»). Comece pelo v79.
+
+**Situação (2026-12-23):** entregue pelo tradutor e revisado. A revisão está
+em «Revisão (lote v79 a v85)», no fim deste arquivo, com as lições para o
+ciclo 9. O revisor fecha os sete, um sermão por commit.
 
 **Como nos ciclos 4 a 7** (instruções, seções 1, 2, 9 e 11): você traduz os
 sete, sermão por sermão, cada um com commit e push, e para no fim do lote. O
@@ -4110,5 +4114,415 @@ são deste lote.
 - **R-v78-13** (§20): «Mas, pensais entre vós» → «Mas, pensais em vós mesmos». «pensez-vous en vous-mêmes» → «pensais em vós mesmos» (6.2, v17).
 - **R-v78-14** (§20): «a só considerar este mundo como» → «a considerar este mundo só como». «à ne considérer ce monde que comme»: «só» junto do que restringe (R-v63-03).
 - **R-v78-15** (§25): «É uma santa pressa por tudo» → «É um santo empenho por tudo». «un saint empressement»: «empenho», como nos sermões fechados e no §25 mesmo («com empenho»).
+
+**Veredito:** APROVADO PARA FECHAMENTO.
+
+
+### Revisão (lote v79 a v85) — 2026-12-23
+
+**Veredito: APROVADO PARA FECHAMENTO, os sete, com as 79 correções do revisor aplicadas.**
+
+**Juízo geral.** O revisor leu os sete sermões inteiros ao lado do francês,
+com as notas. A tradução é fiel e completa:
+
+- nenhuma frase ou parágrafo omitido na leitura;
+- os seis inéditos (v80 a v85) levam as linhas `@original` e `@ressalva`
+  como os inéditos fechados;
+- as notas estão inteiras: as de 1893 que explicam uma palavra do texto
+  traduzidas, com o texto ao pé da letra (v84 notas 7, 8 e 10); as de
+  Ribadeneira na forma do ponto 8 do ciclo 8 (v82 nota 21, v84 nota 11);
+  as que corrigem o relato do Santo (v82 notas 4 e 6) traduzidas inteiras;
+- o v85, incompleto, acaba onde a edição o deixa;
+- as verificações da entrega passam: `medir-rascunho` com 0 erros nos sete,
+  `verificar-espec` e `verificar-diario` em 0 nos sete, 780 testes e 0
+  falhas, um commit por sermão.
+
+O lote saiu mais limpo, por sermão, que o do ciclo 7: 79 correções em sete
+sermões, contra 126 em dez. Doze das 15 do v85 são uma só decisão, a forma
+do ordinal «1º» (G-13). As lições do ciclo 7 pegaram: nenhuma correção de
+«empressement», de «en vous-mêmes» nem do «tout» advérbio. As correções se
+concentram em quatro pontos, que viram as lições abaixo: a pergunta
+positiva que 1883 fecha com «!» ou com ponto e que, em português, virou
+afirmação (seis correções, três no v82); o «plutôt que de» com
+infinitivo (quatro); o «il ne faut pas» de proibição vertido «não é preciso» (três); e
+os decalques e palavras que não são português («entreprender»,
+«equevilas», «afazeres» por «affaires»).
+
+**Como foram aplicadas.** Com `traducao.py aplicar-revisao`, sermão por
+sermão, de uma vez. Cada correção virou mudança da especificação, com o
+motivo «R-vNN-xx (revisor): …». A ferramenta acertou sozinha o trecho
+«traducao» de 11 dúvidas que citavam o texto corrigido; o revisor anotou
+cada uma na própria dúvida com «[«traducao» acertada por R-…]»: v80, v81
+(3), v83 (4), v84 (2) e v85. Outras três dúvidas citavam um trecho maior
+que a correção e ficaram com o texto antigo; o revisor acertou-as à mão, com
+a mesma anotação: v83 nº 20 (R-v83-12) e v85 nº 14 e 15 (R-v85-08, -13). Um
+exame de aviso foi acrescentado pelo revisor: no v81, «paragrafo 10:
+fórmula», porque o comparativo «um pecado mais grave» (R-v81-09) tem a forma
+fixa «pecado grave» com o «mais» no meio, que a busca não reconhece. Com
+isso, `medir-rascunho` sem erro e `verificar-espec` em 0 nos sete.
+
+**Correção antes da aplicação.** Na primeira redação, o revisor propôs no
+v82 §12 «abreviada em 40 anos» por «abreviada de 40 anos». Ao ler o v85,
+conferiu o sermão fechado sobre o mesmo assunto, o v16, que diz «abreviasse
+a penitência de tal penitente de tantos dias». A correção foi retirada
+antes da aplicação, e o v82 e o v85 ficam com o «de», como o v16. No
+motivo de R-v81-07, o precedente citado foi conferido com grep e acertado
+(«um pecado maior» está no v33 e no v34). Na pergunta G-22 do v81, o
+tradutor diz ter reduzido a um os dois espaços da edição; o rascunho tem
+os dois, como a edição, e nada muda.
+
+**O que ficou como a edição dá.** As epígrafes cujo texto está noutro
+versículo: v83 «(Ez 18,6)», com o texto em Ez 18,4 e 18,20; v84 «(Ef 6,6)»,
+com o texto em Ef 6,4. No v83 §14, «contado por um judeu», como a edição. No
+v84 §18, «esse homem caiu», sem o «doente» que o francês também não traz.
+
+**Limitação.** Nem o tradutor nem o revisor conferiram as referências
+bíblicas das notas e das epígrafes contra um texto bíblico aberto. O
+revisor as comparou de memória com a Vulgata, e cada caso está nas decisões
+G de seu sermão.
+
+#### Lições para o lote seguinte
+
+Valem para o ciclo 9, se o responsável o autorizar, e não substituem as dos
+ciclos 4 a 7. Os exemplos são deste lote.
+
+1. **A pergunta positiva que 1883 fecha com «!» ou com ponto nega**
+   (R-v55-19). Quando o português perde a forma de pergunta, a frase vira
+   afirmação e diz o contrário: «poderíamos cometê-lo com prazer; … poderíamos
+   viver tranquilos!» por «pourrions-nous le commettre avec plaisir ; …
+   pourrions-nous vivre tranquilles !» (v82 §1). Ponha o «não»
+   («não poderíamos cometê-lo», «Não podemos imaginar», v82 §1 e §3) ou
+   guarde a pergunta com o futuro de conjectura («Será mesmo possível…»,
+   «haverá alguma coisa comparável…!», v82 §4, v83 §5 e §15). O mesmo no
+   v81 §3 («não é uma coisa muito penosa»). Se a inversão mantém a
+   pergunta («podem cristãos tornar-se culpados…!»), fica.
+2. **«plutôt que de» + infinitivo não é «antes que»** (R-v43-09): «em vez
+   de cometer», «em vez de tornar a cometer» (v82 §19, §20; v83 §13). Com
+   «sofrer antes», o segundo termo é «do que»: «sofreria antes tudo o que
+   o inferno jamais pudesse inventar de tormentos do que cometer um só» (v82 §18); «a» só com «preferir».
+3. **«il ne faut pas» de proibição é «não se deve»** (R-v42-10): «Não
+   devemos deixar-nos levar ao desespero» (v79 §20), «não se devem dar a
+   conhecer» (v81 §7), «Não se deveria ousar agir assim» (v83 §13). «não
+   é preciso» só quando é «não há necessidade» (v81 §18).
+4. **Tratamento** (6.2):
+   - os incisos do pregador ao auditório ficam em «vós» mesmo dentro de um
+     diálogo em «tu»: «Quê? vos diz o demônio», «É, lhe dizeis, o meu
+     coração» (v83 §15, R-v83-13, -14); o «tu» fica na fala da personagem;
+   - o plural devolve ao «vós»: «Vous-mêmes, vous devez» → «Vós mesmos
+     deveis» (v84 §22); «Si vous êtes coupables, malheureux» → «infelizes»,
+     porque o «malheureux» não varia em francês e o «coupables» é plural
+     (v83 §11);
+   - o filho pródigo ao pai, no corpo do sermão, em «tu», ainda que a
+     epígrafe fique em «vós» com o francês (v81 §1, R-v33-01);
+   - «s’il vous plaît» dito a Deus é «se vos apraz» (R-v50-05; v81 §4,
+     v84 §18).
+5. **Palavras que não são português nem estão no francês**:
+   - «entreprendre» → «empreender», nunca «entreprender» (v82 §1);
+   - «affaires» das coisas que se dão ou se penhoram → «coisas», não
+     «afazeres» (v84 §1; v83 §6);
+   - a palavra de dialeto que a nota explica vai pela palavra portuguesa
+     mais próxima, não pela francesa aportuguesada: «équevilles» → «cisco»,
+     com a nota «As varreduras.» (v84 §19; ponto 5 do ciclo 6, v62);
+   - «égorger les gens» → «degolar as pessoas»: «mata a gente» lê-se, no
+     Brasil, «mata-nos» (v84 §16).
+6. **Formas fixadas que têm precedente** (verifique com grep antes de
+   dizer «sem precedente»):
+   - «Hé !» → «Eh!» (v17; v83 §5, §11);
+   - «Il est rapporté par X» → «Conta X que» (v30, v39; v83 §14);
+   - «tout Dieu qu’il est» → «por mais Deus que seja» (v29, v31; v83 §9);
+   - «tous les huit jours» → «de oito em oito dias» (v35; v85 §9);
+   - os ordinais «1º», «2º», nunca «1.º» (v85 §7);
+   - «Trait» → «Traço» (v72, v77; v83 notas 3 e 14).
+7. **Tempo e modo do francês:**
+   - «si vous aviez eu ce malheur… pourrais-je» → «se tivésseis tido» (v83
+     §1); «où mettrez-vous» → «onde poreis» (v83 §11); «vous feriez» →
+     «faríeis» (v84 §1);
+   - o «ne» expletivo cai: «tremblez que les foudres ne viennent» → «tremei
+     de que os raios venham» (v83 §11, como o v08); «não venham» diria o
+     contrário.
+8. **Colocação e regência:**
+   - depois de «que», o pronome vai antes do auxiliar: «vós que vos
+     tínheis tornado» (v83 §8);
+   - com a forma em «-s», «repreendei-los», não «repreendeis-os» (v84
+     §12);
+   - «já não a ouviram queixar-se», com o pronome (v84 §18).
+9. **Os sinais de 1883 não se trocam:** a pergunta «a-t-on jamais vu… ?»
+   fica pergunta, «já se viu alguma vez… ?» (v83 §15, como o v29), e não
+   afirmação com ponto; o ponto da edição não vira «!» (v84 §21); a nota
+   do editor não ganha dois-pontos que não tem (v85 nota 2).
+10. **O «du moins» e os advérbios pequenos não se perdem:** «isso ao menos
+    só foi durante a sua vida mortal» (v83 §10).
+
+#### v79
+
+**Decisões G:**
+
+- G-01 «vós» na epígrafe: confirmado (oração a Deus; ponto 3 do ciclo 8).
+- G-02 «Il veut bien» lido pelo sentido: confirmado.
+- G-03 «Ecl 5.», como a edição dá: confirmado; a citação é de Ecl 12,5, não conferida contra um texto bíblico.
+- G-04 a negativa fechada com ponto afirma: confirmado (R-L3-03).
+- G-05 a nota 3 explica «gagné», que fica ao pé da letra: confirmado (ponto 6 do ciclo 8).
+- G-06 «óleo santo»: confirmado.
+- G-07 «é como se víssemos»: confirmado.
+- G-08 o «?» da edição: confirmado.
+- G-09 «patrões e patroas»: confirmado (é a forma fixa já adotada).
+- G-10 «vous-mêmes» lido pelo sentido: confirmado.
+- G-11 «as suas botas estão engraxadas»: confirmado (a expressão popular diz do doente já ungido).
+- G-12 a menina ao pai em «tu»: confirmado (a filha ao pai não está entre as deferências de 6.2).
+- G-13 a G-15 confirmados («Santa Bárbara»; a frase inacabada; «Colônia», que a nota 11 corrige).
+- G-16 o moribundo em «tu» do «mon ami» até o fim da fala: confirmado (R-v27-01).
+- G-17 o sacerdote ao moribundo em «tu»: confirmado (o padre a um fiel, como no v63 e no v69).
+- G-18 e G-19 a pontuação e as aspas da edição: confirmados.
+- G-20 «tocha»: confirmado.
+- G-21 «Ibid, 26,39.», com a vírgula da edição: confirmado.
+- G-22 «convalvit» como a edição dá: confirmado (V19).
+- G-23 «Sf 1,12.»: confirmado (Sf é a sigla de Sofonias).
+- G-24 Limitação registrada.
+
+**Correções aplicadas pelo revisor (7):**
+
+- **R-v79-01** (§3): «não como um castigo, mas como uma graça» → «não como uma punição, mas como uma graça». «non comme une punition… la mort, non comme un châtiment»: o francês usa duas palavras; «punição» já está no v14, v35 e v44, e o segundo fica «castigo».
+- **R-v79-02** (§8): «o óleo de oliveira é ainda» → «o óleo de oliva é ainda». «l’huile d’olives» é o óleo do fruto, «óleo de oliva»; «oliveira» é a árvore (o ramo de oliveira, mais adiante, fica).
+- **R-v79-03** (§11): «acharam-se melhores!» → «sentiram-se melhor!». «se sont trouvés mieux»: sentir-se melhor de saúde; «melhores», adjetivo, diria que ficaram pessoas melhores.
+- **R-v79-04** (§20): «Não é preciso, porém, deixar-se levar ao desespero, por mais miseráveis que sejamos;» → «Não devemos, porém, deixar-nos levar ao desespero, por mais miseráveis que sejamos;». «Il ne faut pas cependant se laisser aller»: proibição, não falta de necessidade (R-v42-10, lição 4 do ciclo 4); o «sejamos» da mesma frase pede a primeira do plural.
+- **R-v79-05** (§24): «e tantas curiosidades, por que o pecado entrou» → «e tantas curiosidades, pelos quais o pecado entrou». «par lesquels»: o relativo «pelos quais»; «por que» se leria «por que motivo».
+- **R-v79-06** (§27): «para examinar todos os seus pregueados e dobras[^14]» → «para examinar todas as suas dobras e redobras[^14]». «tous les plis et replis»: a locução portuguesa é «dobras e redobras»; «pregueados» é termo de costura.
+- **R-v79-07** (§28): «e que trazia dois ou três fios de colares;» → «e que trazia essas duas ou três fileiras de golas;». «ces deux ou trois rangs de collerettes»: a «collerette» é a gola de renda franzida, não o colar (as joias vêm antes, «de riches bijoux»); o «ces» fica.
+
+**Veredito:** APROVADO PARA FECHAMENTO.
+
+#### v80
+
+**Decisões G:**
+
+- G-01 «SERMÕES INÉDITOS[^1]» com a chamada na primeira linha: confirmado (ponto 2 do ciclo 8; a chamada fica onde a edição a põe).
+- G-02 «se perderá»: confirmado.
+- G-03 «ascondit» e «conse-quetur» como a edição dá: confirmado (V19).
+- G-04 «l’état» e «fautes» lidos pelo sentido: confirmado.
+- G-05 «Urias»: confirmado.
+- G-06 «se atola»: confirmado.
+- G-07 «Saint-Esprit» lido pelo sentido: confirmado.
+- G-08 Jesus ao cego em «tu»: confirmado (como nas Bíblias; o cego a Jesus fica em «vós»).
+- G-09 e G-10 o travessão e «remplies» lidos pelo sentido: confirmados.
+- G-11 o anacoluto desfeito («aos que só raramente se confessam é preciso mais tempo»): confirmado.
+- G-12 o ponto suprido depois de «falam»: confirmado.
+- G-13 «prenez-en» lido pelo sentido: confirmado.
+- G-14 «o senhor» do penitente ao confessor: confirmado (o leigo ao padre, 6.2).
+- G-15 «Confesso a Deus… É minha culpa»: confirmado (o nome da oração como no v48, «o Confesso a Deus»; as palavras ao pé da letra).
+- G-16 a G-19 confirmados.
+- G-20 → «latrocínios» (R-v80-07).
+- G-21 «dia assinalado»: confirmado.
+- G-22 «2Rs 11, X 1.», como a edição dá: confirmado (os Reis na numeração da Vulgata; a forma estranha não foi corrigida por conjectura).
+- G-23 «Não deixar de lembrar» e «(Nota do Santo.)»: confirmados (ponto 7 do ciclo 8).
+- G-24 Limitação registrada.
+
+**Correções aplicadas pelo revisor (8):**
+
+- **R-v80-01** (§5): «sem se censurar nem o seu adultério nem o seu homicídio» → «sem se censurar nem pelo seu adultério nem pelo seu homicídio». «sans se reprocher ni son adultère, ni son homicide»: em português censura-se alguém «por» alguma coisa; sem a preposição, a frase não se constrói.
+- **R-v80-02** (§18): «Esse só pensamento deve fazer-nos» → «Só esse pensamento deve fazer-nos». «Cette seule pensée»: «só» antes do demonstrativo (R-v63-03).
+- **R-v80-03** (§18): «uma parte dos cristãos não vê os seus pecados» → «uma parte dos cristãos não veem os seus pecados». O francês dá o plural («ne voient pas»), e os verbos seguintes da mesma frase já estão no plural («não velam», «não querem»); com o singular, a frase muda de número no meio.
+- **R-v80-04** (§19): «o tempo que Deus ainda quer nos dar» → «o tempo que Deus ainda se digna dar-nos». «veut bien encore nous donner»: «vouloir bien» é «dignar-se», como no §1 do v79; «quer» perde a condescendência.
+- **R-v80-05** (§24): «Esse só pensamento fazia tremer» → «Só esse pensamento fazia tremer». «Cette seule pensée»: «só» antes do demonstrativo (R-v63-03).
+- **R-v80-06** (§29): «desde que tempo sois culpados» → «desde quando sois culpados». «depuis quel temps»: em português, «desde quando»; «desde que» se lê como conjunção («contanto que» ou «a partir do momento em que»).
+- **R-v80-07** (§32): «não fizera senão banditismo» → «não fizera senão latrocínios». G-20: «brigandages», no plural, são os roubos à mão armada; «latrocínios» guarda o plural e o sentido, e «banditismo» nomeia a condição, não os atos.
+- **R-v80-08** (§32): «diante de todos todos os pecados» → «diante de toda a gente todos os pecados». «devant tout le monde tous les péchés»: o «todos todos» seguido faz tropeçar; «toda a gente» é o «tout le monde» do francês.
+
+**Veredito:** APROVADO PARA FECHAMENTO.
+
+#### v81
+
+**Decisões G:**
+
+- G-01 → a epígrafe fica em «vós», como a linha francesa (v39); a fala do pródigo ao pai no §1 passa a «tu» (R-v81-01), como no R-v33-01 e no v32.
+- G-02 e G-03 «parler» e «5°» lidos pelo sentido: confirmados.
+- G-04 e G-05 «pobre alma» e «meu amigo» abrem o «tu»: confirmados (R-v27-01, R-L3-01).
+- G-06 «é essa uma confissão humilde.», com o ponto da edição: confirmado (a resposta «Vedes claramente que não» segue; a inversão já faz a pergunta).
+- G-07 «meu padre… o senhor» do penitente ao confessor: confirmado (6.2).
+- G-08 «Poderia eu ficar…!»: confirmado (a inversão guarda a pergunta que nega; R-v55-19). No §3, onde a pergunta se perdera, entra o «não» (R-v81-02).
+- G-09 → «um pecado maior» para «plus grand péché» e «um pecado mais grave» para «plus gros péché» (R-v81-07 a R-v81-09).
+- G-10 a aspa sem fechamento, como a edição: confirmado.
+- G-11 a 1ª do plural: confirmado.
+- G-12 a pontuação posta pelo sentido: confirmado.
+- G-13 «II.» lido pelo sentido: confirmado.
+- G-14 e G-15 os trechos em «tu» e a volta ao «vós» no plural marcado: confirmados.
+- G-16 «Ananias»: confirmado.
+- G-17 «É o que vos desejo.»: confirmado (é o fecho dos outros sermões).
+- G-18 a G-20 as referências como a edição dá: confirmadas.
+- G-21 → «11º domingo» (R-v81-14), como «10º» e «17º» nas notas já fechadas.
+- G-22 os dois espaços da edição ficam: o rascunho já os tem, ao contrário do que a pergunta diz; nada a mudar.
+- G-23 «Assim que»: confirmado (fórmula fixa).
+- G-24 Limitação registrada.
+
+**Correções aplicadas pelo revisor (14):**
+
+- **R-v81-01** (§1): «nem a vós como meu pai, pois vos desprezei tão horrivelmente; mas serei feliz demais se quiserdes pôr-me no número dos vossos servos.» → «nem a ti como meu pai, pois te desprezei tão horrivelmente; mas serei feliz demais se te dignares pôr-me no número dos teus servos.». G-01: na fala do filho pródigo ao pai, dentro do sermão, o «vous» a uma só pessoa é «tu» (R-v33-01, o mesmo pródigo; v32, «que fazes? Pequei contra o céu e diante de ti»); a epígrafe, versículo citado, fica em «vós» como a linha francesa (v39). «si vous voulez bien» é «dignar-se».
+- **R-v81-02** (§3): «Mas olhemos essa humilhação com os olhos da fé: é uma coisa muito penosa trocar» → «Mas olhemos essa humilhação com os olhos da fé: não é uma coisa muito penosa trocar». «est-ce une chose bien pénible que de changer… !»: a pergunta positiva que 1883 fecha com «!» nega (R-v55-19); sem a pergunta e sem o «não», o português afirmava que a troca é penosa.
+- **R-v81-03** (§4): «ponde, por favor, uma guarda» → «ponde, se vos apraz, uma guarda». «s’il vous plaît» dito a Deus → «se vos apraz» (R-v50-05; 6.2). O «por favor» do §6, dito ao confessor, fica.
+- **R-v81-04** (§6): «e eu receio descobrir as chagas» → «e eu recearia descobrir as chagas». «et moi je craindrais»: o condicional do francês faz a pergunta indignada; o presente afirma um receio que o penitente tem.
+- **R-v81-05** (§6): «Se não vos sentis a coragem de declarar» → «Se não vos sentis com coragem de declarar». «si vous ne vous sentez pas le courage»: em português «sentir-se com coragem»; «sentir-se a coragem» é decalque.
+- **R-v81-06** (§7): «que não é preciso dar a conhecer os pecados dos outros sem necessidade» → «que não se devem dar a conhecer os pecados dos outros sem necessidade». «qu’il ne faut pas faire connaître»: proibição, não falta de necessidade (R-v42-10); a frase seguinte («às vezes é necessário») só se entende assim.
+- **R-v81-07** (§10): «falou mal diante de vários, cometeu um mais grave pecado do que aquele» → «falou mal diante de vários, cometeu um pecado maior do que aquele». G-09: «un plus grand péché» → «um pecado maior», na ordem do português («um pecado maior» já está nos sermões fechados, como no v33 e no v34); «mais grave pecado» antes do nome soa forçado.
+- **R-v81-08** (§10): «cometeu um mais grave pecado do que se não tivesse» → «cometeu um pecado maior do que se não tivesse». G-09: «un plus grand péché», como no anterior.
+- **R-v81-09** (§10): «num domingo é um mais grave pecado do que num dia de trabalho» → «num domingo é um pecado mais grave do que num dia de trabalho». G-09: «un plus gros péché» → «um pecado mais grave», com o adjetivo depois do nome. A ferramenta de fórmulas avisa, porque só reconhece «pecado grave» e «grave pecado»; o aviso fica registrado.
+- **R-v81-10** (§12): «“Não muitas, sempre às vezes.”» → «“Não muitas, em todo caso algumas vezes.”». «Pas souvent, toujours quelquefois»: o «toujours» popular é «em todo caso»; «sempre às vezes» diz coisa contraditória.
+- **R-v81-11** (§17): «Qual é a preparação de certos?» → «Qual é a preparação de alguns?». «de certains», pronome: em português «alguns»; «certos» sem nome fica truncado.
+- **R-v81-12** (§18): «não deveríamos relegá-los ao fundo» → «não deveríamos relegá-las ao fundo». «les reléguer»: são as moças que se vestem para dar lugar aos maus pensamentos (a frase anterior); o masculino as trocava pelos pensamentos.
+- **R-v81-13** (§20): «Espero que um dia vos falarei delas.» → «Espero falar-vos delas um dia.». «J’espère qu’un jour je vous en parlerai»: com o mesmo sujeito, o português usa o infinitivo; «espero que… falarei» fica entre o desejo e a certeza.
+- **R-v81-14** (nota 10 (1893)): «no 3º sermão para o décimo primeiro domingo depois de Pentecostes, t.II.» → «no 3º sermão para o 11º domingo depois de Pentecostes, t. II.». G-21: o ordinal romano «XIe» das notas passa a algarismo, como «Xe» → «10º» e «xviie» → «17º» nas notas já fechadas; «t. II.» com o espaço da edição.
+
+**Veredito:** APROVADO PARA FECHAMENTO.
+
+#### v82
+
+**Decisões G:**
+
+- G-01 «Vœ» e «Ai de nós»: confirmados (V19; «ai de» é a fórmula das Bíblias).
+- G-02 «(Lm 5,16)»: confirmado.
+- G-03 a G-05 «péché», os dois-pontos e «M.F.,» postos pelo sentido: confirmados.
+- G-06 «rezar-vos»: confirmado («orar-vos» já está nos sermões fechados; o pronome é o da oração a Deus).
+- G-07 e G-08 «lascivo» e «arrebatado»: confirmados.
+- G-09 o «tu» ao «malheureux» até o fim do parágrafo: confirmado.
+- G-10 «Amasias»: confirmado.
+- G-11 a aspa sem fechamento, como a edição: confirmado.
+- G-12 o rei ao profeta em «tu»: confirmado (não está entre as deferências de 6.2; o profeta ao rei também fica em «tu», R-v50-15).
+- G-13 e G-14 «Eliseu» e o «vós» aos soldados, plural: confirmados.
+- G-15 Natã a Davi em «tu»: confirmado (v34, v61).
+- G-16 «Sedecias» e «Anastácio»: confirmados.
+- G-17 «só lhe resta o inferno!»: confirmado («plus que l’enfer» é «plus rien que l’enfer»).
+- G-18 o ponto final acrescentado: confirmado.
+- G-19 «em que te tornaste?»: confirmado.
+- G-20 «meninos» e «Santa Regina»: confirmados (v33, v45, v61, v63; v45, v65).
+- G-21 o ponto acrescentado e a aspa sem fechamento: confirmados.
+- G-22 «responder-vos-á ele»: confirmado (é o narrador que fala aos ouvintes).
+- G-23 «idumeus», «Laquis» e os números como a edição dá: confirmados.
+- G-24 «Dotã»: confirmado.
+- G-25 «4Rs 6.»: confirmado (os Reis na numeração da Vulgata, como manda INSTRUCOES-SONNET.md).
+- G-26 Ribadeneira em francês: confirmado (ponto 8 do ciclo 8).
+- G-27 Limitação registrada.
+
+**Correções aplicadas pelo revisor (8):**
+
+- **R-v82-01** (§1): «ousarei eu entreprender falar-vos» → «ousarei eu empreender falar-vos». «entreprendre» é «empreender»; «entreprender» não existe em português.
+- **R-v82-02** (§1): «é querer entreprender destruir» → «é querer empreender destruir». O mesmo «entreprendre» → «empreender».
+- **R-v82-03** (§1): «poderíamos cometê-lo com prazer; e, depois de o ter cometido, poderíamos viver tranquilos!» → «não poderíamos cometê-lo com prazer; e, depois de o ter cometido, não poderíamos viver tranquilos!». «pourrions-nous le commettre… pourrions-nous vivre tranquilles !»: a pergunta positiva que 1883 fecha com «!» nega (R-v55-19); sem a inversão nem o «não», o português afirmava que se poderia pecar com prazer.
+- **R-v82-04** (§3): «Podemos, meus irmãos, imaginar uma malícia mais negra» → «Não podemos, meus irmãos, imaginar uma malícia mais negra». «Pouvons-nous… nous figurer une plus noire malice… !»: a pergunta positiva fechada com «!» nega (R-v55-19).
+- **R-v82-05** (§4): «É bem possível que uma vil criatura ouse revoltar-se» → «Será mesmo possível que uma vil criatura ouse revoltar-se». «Est-il bien possible qu’une vile créature ose…» fecha com ponto: a pergunta positiva sem interrogação nega (R-v55-19); «É bem possível» afirmava o contrário. O futuro de conjectura guarda o espanto sem pôr o «?» que a edição não traz.
+- **R-v82-06** (§18): «de tormentos a cometer um só» → «de tormentos do que cometer um só». «elle souffrirait plutôt tout… que d’en commettre un seul»: com «sofreria antes», o segundo termo pede «do que»; o «a» só serve com «preferir» (R-v45-11).
+- **R-v82-07** (§19): «escolheríamos mil vezes a morte antes que cometer um só» → «escolheríamos mil vezes a morte em vez de cometer um só». «plutôt que d’en commettre un seul»: «antes que + infinitivo» não se diz (R-v43-09).
+- **R-v82-08** (§20): «percamos tudo antes que tornar a cometer» → «percamos tudo em vez de tornar a cometer». «plutôt que de recommettre»: «antes que + infinitivo» não se diz (R-v43-09).
+
+**Veredito:** APROVADO PARA FECHAMENTO.
+
+#### v83
+
+**Decisões G:**
+
+- G-01 «(Ez 18,6)» como a edição dá: confirmado (a referência não se corrige; fica registrado que o texto está em Ez 18,4 e 18,20).
+- G-02 a fala de São Paulo sem aspas, como a edição: confirmado.
+- G-03 «horribilidade»: confirmado.
+- G-04 a frase sem verbo principal traduzida ao pé da letra: confirmado.
+- G-05 «comungante»: confirmado.
+- G-06 o «tu» de Jesus a Judas e ao comungante: confirmado.
+- G-07 «Santo Sepulcro»: confirmado.
+- G-08 «Hé !»: há precedente, «Eh!» no v17 → R-v83-02 e R-v83-07.
+- G-09 e G-10: confirmados.
+- G-11 «Quê!»: confirmado.
+- G-12 o «tu» aberto por «mon fils» e o «vós» devolvido pelos «ingrats»: confirmado.
+- G-13 confirmado; o «malheureux» de «Si vous êtes coupables» é plural → R-v83-08.
+- G-14 a G-18: confirmados.
+- G-19 o «tu» fica na fala do pecador ao demônio; os incisos do pregador voltam ao «vós» → R-v83-13 e R-v83-14.
+- G-20 a G-23: confirmados.
+- G-24 «Traço» e «t. II»: confirmados («Traço» no v72 e no v77).
+- G-25 e G-26: confirmados (o ponto final como na nota 11 do v82).
+- G-27 o título do v44: confirmado.
+- G-28 Limitação registrada.
+
+**Correções aplicadas pelo revisor (16):**
+
+- **R-v83-01** (§1): «se tivestes essa desgraça, meus irmãos,» → «se tivésseis tido essa desgraça, meus irmãos,». «si vous aviez eu ce malheur… de quels termes pourrais-je»: o mais-que-perfeito com o condicional é hipótese; o pretérito do indicativo fazia dela um fato.
+- **R-v83-02** (§5): «Ora! grande Deus! há alguma coisa comparável ao indigno comungante!» → «Eh! grande Deus! haverá alguma coisa comparável ao indigno comungante!». «Hé !» → «Eh!», como no v17 (G-08); e «y a-t-il… !»: a pergunta positiva fechada com «!» nega (R-v55-19); o futuro de conjectura guarda a pergunta, como no v82.
+- **R-v83-03** (§8): «vós que, pelo Batismo, tínheis vos tornado meus filhos» → «vós que, pelo Batismo, vos tínheis tornado meus filhos». Depois de «que», o pronome vai antes do auxiliar; «tínheis vos tornado» não se escreve.
+- **R-v83-04** (§9): «sendo Deus como é, jamais o fará» → «por mais Deus que seja, jamais o fará». «tout Dieu qu’il est» é concessivo: «por mais Deus que seja», como no v29 e no v31; «sendo Deus como é» lia-se como causa.
+- **R-v83-05** (§10): «isso só foi durante a sua vida mortal» → «isso ao menos só foi durante a sua vida mortal». «ce ne fut du moins que pendant»: faltava o «du moins», que faz o contraste com o que vem depois.
+- **R-v83-06** (§11): «mas onde pondes, pois, o vosso Deus?» → «mas onde poreis, pois, o vosso Deus?». «où mettrez-vous donc»: futuro.
+- **R-v83-07** (§11): «Ora! grande Deus, uma boca» → «Eh! grande Deus, uma boca». «Hé !» → «Eh!», como no v17 (G-08).
+- **R-v83-08** (§11): «Se sois culpados, infeliz, não avanceis» → «Se sois culpados, infelizes, não avanceis». «Si vous êtes coupables, malheureux»: o plural «coupables» faz plural o «malheureux», que não varia em francês.
+- **R-v83-09** (§11): «tremei que os raios do céu não venham precipitar-se» → «tremei de que os raios do céu venham precipitar-se». «tremblez que… ne viennent»: o «ne» expletivo não passa ao português, onde «não venham» diria o contrário (v08: «tremeria de que esta desgraça nos aconteça»).
+- **R-v83-10** (§13): «morreríamos mil vezes antes que cometê-lo» → «morreríamos mil vezes em vez de cometê-lo». «plutôt mille fois que de le commettre»: «antes que + infinitivo» não se diz (R-v43-09).
+- **R-v83-11** (§13): «Não seria preciso, pois, meus irmãos, ousar agir assim.» → «Não se deveria, pois, meus irmãos, ousar agir assim.». «Il ne faudrait donc point… oser»: é proibição (R-v42-10).
+- **R-v83-12** (§14): «Conta-se, por São Godofredo, que era bispo de Amiens, que tinha proibido» → «Conta São Godofredo, que era bispo de Amiens, que tinha proibido». «Il est rapporté par saint Godefroi»: com o autor do relato, «Conta X que», como no v30 («Conta o Papa Pio II que») e no v39 («Conta São João Clímaco que»).
+- **R-v83-13** (§15): «– Quê? diz-te o demônio» → «– Quê? vos diz o demônio». G-19: «vous dit le démon» e «lui dites-vous» são do pregador aos ouvintes, a quem acabou de falar no plural («lorsque vous êtes si aveugles et si téméraires»); o «tu» fica só na fala do pecador ao demônio («Prepara-te… vinga-te»).
+- **R-v83-14** (§15): «– É, lhe dizes, o meu coração.» → «– É, lhe dizeis, o meu coração.». A mesma razão da correção anterior.
+- **R-v83-15** (§15): «mas jamais se viu fazer os criminosos comerem a sua sentença de condenação e, dessa sorte, da sua condenação e deles mesmos não fazer senão uma só coisa.» → «mas já se viu alguma vez fazer os criminosos comerem a sua sentença de condenação e, dessa sorte, da sua condenação e deles mesmos não fazer senão uma só coisa?». «a-t-on jamais vu… ?»: 1883 dá a pergunta, com «?»; o rascunho fizera dela afirmação e trocara o sinal. «Já se viu alguma vez», como no v29.
+- **R-v83-16** (§15): «Meu Deus, é bem possível conhecer o seu estado» → «Meu Deus, será mesmo possível conhecer o seu estado». «est-il bien possible… sortir.» fecha com ponto: a pergunta positiva sem interrogação nega (R-v55-19); o futuro de conjectura guarda o espanto, como no v82.
+
+**Veredito:** APROVADO PARA FECHAMENTO.
+
+#### v84
+
+**Decisões G:**
+
+- G-01 «(Ef 6,6)» como a edição dá: confirmado (o texto citado está em Ef 6,4; fica registrado).
+- G-02 «patrões» e «criados»: confirmados.
+- G-03 → R-v84-01.
+- G-04 «Tomás de Vilanova»: confirmado (é a forma portuguesa do nome).
+- G-05 o rei ao oficial em «tu»: confirmado («mon ami» abre o «tu»; não é caso de deferência de 6.2).
+- G-06 a G-09: confirmados (as notas 7 e 8 explicam a palavra do texto, ponto 5 do ciclo 6).
+- G-10 o pregador ao pai de família em «vós»: confirmado.
+- G-11 o filho ao pai em «tu»: confirmado (R-v33-01).
+- G-12 a G-15: confirmados.
+- G-16 «juradores»: confirmado (o v34 tem «esses que juram», com o demonstrativo; aqui a série de adjetivos pede o nome).
+- G-17 confirmado.
+- G-18 o apóstolo ao bispo em «tu» e o bispo ao apóstolo em «o senhor»: confirmados (o bispo fala como o monge ao superior).
+- G-19 a G-22: confirmados (a menina ao homem e à vizinha não é caso da lista de 6.2).
+- G-23 → R-v84-09.
+- G-24 a G-29: confirmados.
+- G-30 Limitação registrada.
+
+**Correções aplicadas pelo revisor (11):**
+
+- **R-v84-01** (§1): «deixo-vos a pensar, meus irmãos,» → «deixo-vos considerar, meus irmãos,». G-03: «deixo-vos a pensar» decalca «je vous laisse à penser»; fica a alternativa do próprio tradutor.
+- **R-v84-02** (§1): «que não lhes prodigalizeis tantos afazeres, e que fareis muito melhor» → «que não lhes prodigalizeis tantas coisas, e que faríeis muito melhor». «ne pas tant leur prodiguer d’affaires»: «affaires» são as coisas que se dão aos filhos (como «les affaires» do penhor no v83 §6, «as coisas»), não «afazeres»; e «vous feriez beaucoup mieux» é condicional.
+- **R-v84-03** (§11): «é perdido, por causa» → «está perdido, por causa». «c’est perdu»: é o estado, «está perdido».
+- **R-v84-04** (§12): «repreendeis-os, e fazeis» → «repreendei-los, e fazeis». Depois da forma em «-s», o pronome é «-los» e o «s» cai.
+- **R-v84-05** (§16): «mata a gente para a roubar» → «degola as pessoas para as roubar». «égorge les gens»: «degola», como no v83 («degolavam-se uns aos outros»); «mata a gente» lê-se, no Brasil, «mata-nos».
+- **R-v84-06** (§18): «mostrar-vos-ia em filhos toda a iniquidade» → «mostrar-vos-ia em alguns filhos toda a iniquidade». «dans des enfants… et dans d’autres»: o «alguns» faz o par com «em outros».
+- **R-v84-07** (§18): «Meu Deus, perdoai-me, por favor.» → «Meu Deus, perdoai-me, se vos apraz.». «s’il vous plaît» dito a Deus → «se vos apraz» (R-v50-05).
+- **R-v84-08** (§18): «já não se ouviu queixar-se» → «já não a ouviram queixar-se». «on ne l’entendit plus se plaindre»: faltava o pronome da mulher.
+- **R-v84-09** (§19): «entre as equevilas[^12]» → «entre o cisco[^12]». G-23: «equevilas» não é português; o texto leva a palavra mais próxima e a nota 12 («As varreduras.») a explica, como no v62 («nabal», «vencilho»).
+- **R-v84-10** (§21): «que não cessam de vomitar-vos em cima!» → «que não cessam de vomitar-vos em cima.». 1883 fecha a frase com ponto; o «!» não está na edição.
+- **R-v84-11** (§22): «Tu mesmo deves pedir a Deus que abençoe a tua correção» → «Vós mesmos deveis pedir a Deus que abençoe a vossa correção». «Vous-mêmes, vous devez»: o plural «vous-mêmes» devolve ao «vós» (R-v27-01).
+
+**Veredito:** APROVADO PARA FECHAMENTO.
+
+#### v85
+
+**Decisões G:**
+
+- G-01 a chamada da nota 1 no cabeçalho, como a edição: confirmado.
+- G-02 a G-12: confirmados (G-09: a dupla negação diz o que a edição quer dizer, que da confissão não passaram mais de oito dias).
+- G-13 «1.º» → «1º», a forma dos sermões fechados → R-v85-02 a R-v85-13.
+- G-14 a G-28: confirmados.
+- G-29 e G-30 o título da obra em francês e «padre Collomb»: confirmados.
+- G-31 confirmado.
+- G-32 Limitação registrada.
+
+**Correções aplicadas pelo revisor (15):**
+
+- **R-v85-01** (§4): «Contudo há às vezes em que» → «Contudo há vezes em que». «il y a quelquefois que»: «há vezes em que»; «há às vezes em que» não se constrói.
+- **R-v85-02** (§7): «ganhamos 1.º as» → «ganhamos 1º as». G-13: «1°» → «1º», a forma das instruções e de todos os sermões fechados; não há nenhum «1.º» em `portugues/`.
+- **R-v85-03** (§7): «; 2.º» → «; 2º». A mesma razão (G-13).
+- **R-v85-04** (§7): «; 3.º» → «; 3º». A mesma razão (G-13).
+- **R-v85-05** (§7): «; 4.º» → «; 4º». A mesma razão (G-13).
+- **R-v85-06** (§7): «; 5.º» → «; 5º». A mesma razão (G-13).
+- **R-v85-07** (§7): «; 6.º» → «; 6º». A mesma razão (G-13).
+- **R-v85-08** (§7): «; 7.º» → «; 7º». A mesma razão (G-13).
+- **R-v85-09** (§7): «; 8.º» → «; 8º». A mesma razão (G-13).
+- **R-v85-10** (§7): «; 9.º» → «; 9º». A mesma razão (G-13).
+- **R-v85-11** (§7): «; 10.º» → «; 10º». A mesma razão (G-13).
+- **R-v85-12** (§7): «; 11.º» → «; 11º». A mesma razão (G-13).
+- **R-v85-13** (§7): «; 12.º» → «; 12º». A mesma razão (G-13).
+- **R-v85-14** (§9): «confessando-nos todos os oito dias» → «confessando-nos de oito em oito dias». «tous les huit jours»: «de oito em oito dias», como no v35.
+- **R-v85-15** (nota 2 (1893)): «entre os pecadores e as almas do purgatório: os primeiros» → «entre os pecadores e as almas do purgatório que os primeiros». «cette différence… que les premiers»: a edição não tem os dois-pontos; o «que» liga a diferença ao que ela é, como na nota 20 («Há esta diferença… que ela remete»).
 
 **Veredito:** APROVADO PARA FECHAMENTO.

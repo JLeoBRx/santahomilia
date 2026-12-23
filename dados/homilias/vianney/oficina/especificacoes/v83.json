@@ -1,5 +1,102 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 1",
+   "antes": "se tivestes essa desgraça, meus irmãos,",
+   "depois": "se tivésseis tido essa desgraça, meus irmãos,",
+   "motivo": "R-v83-01 (revisor): «si vous aviez eu ce malheur… de quels termes pourrais-je»: o mais-que-perfeito com o condicional é hipótese; o pretérito do indicativo fazia dela um fato."
+  },
+  {
+   "bloco": "paragrafo 5",
+   "antes": "Ora! grande Deus! há alguma coisa comparável ao indigno comungante!",
+   "depois": "Eh! grande Deus! haverá alguma coisa comparável ao indigno comungante!",
+   "motivo": "R-v83-02 (revisor): «Hé !» → «Eh!», como no v17 (G-08); e «y a-t-il… !»: a pergunta positiva fechada com «!» nega (R-v55-19); o futuro de conjectura guarda a pergunta, como no v82."
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "vós que, pelo Batismo, tínheis vos tornado meus filhos",
+   "depois": "vós que, pelo Batismo, vos tínheis tornado meus filhos",
+   "motivo": "R-v83-03 (revisor): Depois de «que», o pronome vai antes do auxiliar; «tínheis vos tornado» não se escreve."
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "sendo Deus como é, jamais o fará",
+   "depois": "por mais Deus que seja, jamais o fará",
+   "motivo": "R-v83-04 (revisor): «tout Dieu qu’il est» é concessivo: «por mais Deus que seja», como no v29 e no v31; «sendo Deus como é» lia-se como causa."
+  },
+  {
+   "bloco": "paragrafo 10",
+   "antes": "isso só foi durante a sua vida mortal",
+   "depois": "isso ao menos só foi durante a sua vida mortal",
+   "motivo": "R-v83-05 (revisor): «ce ne fut du moins que pendant»: faltava o «du moins», que faz o contraste com o que vem depois."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "mas onde pondes, pois, o vosso Deus?",
+   "depois": "mas onde poreis, pois, o vosso Deus?",
+   "motivo": "R-v83-06 (revisor): «où mettrez-vous donc»: futuro."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "Ora! grande Deus, uma boca",
+   "depois": "Eh! grande Deus, uma boca",
+   "motivo": "R-v83-07 (revisor): «Hé !» → «Eh!», como no v17 (G-08)."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "Se sois culpados, infeliz, não avanceis",
+   "depois": "Se sois culpados, infelizes, não avanceis",
+   "motivo": "R-v83-08 (revisor): «Si vous êtes coupables, malheureux»: o plural «coupables» faz plural o «malheureux», que não varia em francês."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "tremei que os raios do céu não venham precipitar-se",
+   "depois": "tremei de que os raios do céu venham precipitar-se",
+   "motivo": "R-v83-09 (revisor): «tremblez que… ne viennent»: o «ne» expletivo não passa ao português, onde «não venham» diria o contrário (v08: «tremeria de que esta desgraça nos aconteça»)."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "morreríamos mil vezes antes que cometê-lo",
+   "depois": "morreríamos mil vezes em vez de cometê-lo",
+   "motivo": "R-v83-10 (revisor): «plutôt mille fois que de le commettre»: «antes que + infinitivo» não se diz (R-v43-09)."
+  },
+  {
+   "bloco": "paragrafo 13",
+   "antes": "Não seria preciso, pois, meus irmãos, ousar agir assim.",
+   "depois": "Não se deveria, pois, meus irmãos, ousar agir assim.",
+   "motivo": "R-v83-11 (revisor): «Il ne faudrait donc point… oser»: é proibição (R-v42-10)."
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "Conta-se, por São Godofredo, que era bispo de Amiens, que tinha proibido",
+   "depois": "Conta São Godofredo, que era bispo de Amiens, que tinha proibido",
+   "motivo": "R-v83-12 (revisor): «Il est rapporté par saint Godefroi»: com o autor do relato, «Conta X que», como no v30 («Conta o Papa Pio II que») e no v39 («Conta São João Clímaco que»)."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "– Quê? diz-te o demônio",
+   "depois": "– Quê? vos diz o demônio",
+   "motivo": "R-v83-13 (revisor): G-19: «vous dit le démon» e «lui dites-vous» são do pregador aos ouvintes, a quem acabou de falar no plural («lorsque vous êtes si aveugles et si téméraires»); o «tu» fica só na fala do pecador ao demônio («Prepara-te… vinga-te»)."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "– É, lhe dizes, o meu coração.",
+   "depois": "– É, lhe dizeis, o meu coração.",
+   "motivo": "R-v83-14 (revisor): A mesma razão da correção anterior."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "mas jamais se viu fazer os criminosos comerem a sua sentença de condenação e, dessa sorte, da sua condenação e deles mesmos não fazer senão uma só coisa.",
+   "depois": "mas já se viu alguma vez fazer os criminosos comerem a sua sentença de condenação e, dessa sorte, da sua condenação e deles mesmos não fazer senão uma só coisa?",
+   "motivo": "R-v83-15 (revisor): «a-t-on jamais vu… ?»: 1883 dá a pergunta, com «?»; o rascunho fizera dela afirmação e trocara o sinal. «Já se viu alguma vez», como no v29."
+  },
+  {
+   "bloco": "paragrafo 15",
+   "antes": "Meu Deus, é bem possível conhecer o seu estado",
+   "depois": "Meu Deus, será mesmo possível conhecer o seu estado",
+   "motivo": "R-v83-16 (revisor): «est-il bien possible… sortir.» fecha com ponto: a pergunta positiva sem interrogação nega (R-v55-19); o futuro de conjectura guarda o espanto, como no v82."
+  }
+ ],
  "duvidas": [
   {
    "bloco": "epigrafe",
@@ -52,8 +149,8 @@
   {
    "bloco": "paragrafo 5",
    "frances": "Hé ! grand Dieu ! y a-t-il quelque chose de comparable avec l’indigne communiant !",
-   "traducao": "Ora! grande Deus! há alguma coisa comparável ao indigno comungante!",
-   "nota": "«Hé !»"
+   "traducao": "Eh! grande Deus! haverá alguma coisa comparável ao indigno comungante!",
+   "nota": "«Hé !» [«traducao» acertada por R-v83-02]"
   },
   {
    "bloco": "paragrafo 6",
@@ -106,20 +203,20 @@
   {
    "bloco": "paragrafo 11",
    "frances": "Si vous êtes coupables, malheureux, n’avancez pas : sinon, tremblez que les foudres du ciel ne viennent se précipiter sur votre tête criminelle",
-   "traducao": "Se sois culpados, infeliz, não avanceis: senão, tremei que os raios do céu não venham precipitar-se sobre a vossa cabeça criminosa",
-   "nota": "«vós»"
+   "traducao": "Se sois culpados, infelizes, não avanceis: senão, tremei de que os raios do céu venham precipitar-se sobre a vossa cabeça criminosa",
+   "nota": "«vós» [«traducao» acertada por R-v83-08, R-v83-09]"
   },
   {
    "bloco": "paragrafo 13",
    "frances": "elle donne au démon plein pouvoir de se saisir de lui après qu’il a communié, Il ne faudrait donc point, M.F., oser ainsi faire.",
-   "traducao": "dá ao demônio pleno poder de apoderar-se dele depois de ter comungado. Não seria preciso, pois, meus irmãos, ousar agir assim.",
-   "nota": "ponto"
+   "traducao": "dá ao demônio pleno poder de apoderar-se dele depois de ter comungado. Não se deveria, pois, meus irmãos, ousar agir assim.",
+   "nota": "ponto [«traducao» acertada por R-v83-11]"
   },
   {
    "bloco": "paragrafo 14",
    "frances": "II est rapporté par saint Godefroi, qui était évêque d’Amiens",
-   "traducao": "Conta-se, por São Godofredo, que era bispo de Amiens",
-   "nota": "«Godofredo»"
+   "traducao": "Conta São Godofredo, que era bispo de Amiens",
+   "nota": "«Godofredo» [«traducao» acertada por R-v83-12]"
   },
   {
    "bloco": "paragrafo 14",
@@ -136,8 +233,8 @@
   {
    "bloco": "paragrafo 15",
    "frances": "– Quoi ? vous dit le démon, tout étonné d’une telle proposition. – C’est, lui dites-vous, mon cœur. Tenez-vous prêt, je vais me saisir de lui ; il vous a précipité dans les enfers, vengez-vous à votre tour, égorgez-le sur cette croix.",
-   "traducao": "– Quê? diz-te o demônio, todo espantado com tal proposta. – É, lhe dizes, o meu coração. Prepara-te, vou apoderar-me dele; ele te precipitou nos infernos, vinga-te por tua vez, degola-o nesta cruz.",
-   "nota": "«tu»"
+   "traducao": "– Quê? vos diz o demônio, todo espantado com tal proposta. – É, lhe dizeis, o meu coração. Prepara-te, vou apoderar-me dele; ele te precipitou nos infernos, vinga-te por tua vez, degola-o nesta cruz.",
+   "nota": "«tu» [«traducao» acertada por R-v83-13, R-v83-14]"
   },
   {
    "bloco": "paragrafo 15",

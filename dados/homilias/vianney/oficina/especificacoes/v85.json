@@ -1,5 +1,96 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 4",
+   "antes": "Contudo há às vezes em que",
+   "depois": "Contudo há vezes em que",
+   "motivo": "R-v85-01 (revisor): «il y a quelquefois que»: «há vezes em que»; «há às vezes em que» não se constrói."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "ganhamos 1.º as",
+   "depois": "ganhamos 1º as",
+   "motivo": "R-v85-02 (revisor): G-13: «1°» → «1º», a forma das instruções e de todos os sermões fechados; não há nenhum «1.º» em `portugues/`."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "; 2.º",
+   "depois": "; 2º",
+   "motivo": "R-v85-03 (revisor): A mesma razão (G-13)."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "; 3.º",
+   "depois": "; 3º",
+   "motivo": "R-v85-04 (revisor): A mesma razão (G-13)."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "; 4.º",
+   "depois": "; 4º",
+   "motivo": "R-v85-05 (revisor): A mesma razão (G-13)."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "; 5.º",
+   "depois": "; 5º",
+   "motivo": "R-v85-06 (revisor): A mesma razão (G-13)."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "; 6.º",
+   "depois": "; 6º",
+   "motivo": "R-v85-07 (revisor): A mesma razão (G-13)."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "; 7.º",
+   "depois": "; 7º",
+   "motivo": "R-v85-08 (revisor): A mesma razão (G-13)."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "; 8.º",
+   "depois": "; 8º",
+   "motivo": "R-v85-09 (revisor): A mesma razão (G-13)."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "; 9.º",
+   "depois": "; 9º",
+   "motivo": "R-v85-10 (revisor): A mesma razão (G-13)."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "; 10.º",
+   "depois": "; 10º",
+   "motivo": "R-v85-11 (revisor): A mesma razão (G-13)."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "; 11.º",
+   "depois": "; 11º",
+   "motivo": "R-v85-12 (revisor): A mesma razão (G-13)."
+  },
+  {
+   "bloco": "paragrafo 7",
+   "antes": "; 12.º",
+   "depois": "; 12º",
+   "motivo": "R-v85-13 (revisor): A mesma razão (G-13)."
+  },
+  {
+   "bloco": "paragrafo 9",
+   "antes": "confessando-nos todos os oito dias",
+   "depois": "confessando-nos de oito em oito dias",
+   "motivo": "R-v85-14 (revisor): «tous les huit jours»: «de oito em oito dias», como no v35."
+  },
+  {
+   "bloco": "nota 2 1893",
+   "antes": "entre os pecadores e as almas do purgatório: os primeiros",
+   "depois": "entre os pecadores e as almas do purgatório que os primeiros",
+   "motivo": "R-v85-15 (revisor): «cette différence… que les premiers»: a edição não tem os dois-pontos; o «que» liga a diferença ao que ela é, como na nota 20 («Há esta diferença… que ela remete»)."
+  }
+ ],
  "duvidas": [
   {
    "bloco": "cabecalho",
@@ -76,20 +167,20 @@
   {
    "bloco": "paragrafo 7",
    "frances": "nous gagnons 1° les indulgences plénières que l’on gagne en visitant l’église de sainte Anne",
-   "traducao": "ganhamos 1.º as indulgências plenárias que se ganham visitando a igreja de Santa Ana",
-   "nota": "ordinais"
+   "traducao": "ganhamos 1º as indulgências plenárias que se ganham visitando a igreja de Santa Ana",
+   "nota": "ordinais [«traducao» acertada por R-v85-02]"
   },
   {
    "bloco": "paragrafo 7",
    "frances": "7° dans celui où il fut revêtu d’une robe blanche par dérision",
-   "traducao": "7.º naquele em que foi revestido de uma veste branca por escárnio",
-   "nota": "«veste»"
+   "traducao": "7º naquele em que foi revestido de uma veste branca por escárnio",
+   "nota": "«veste» [«traducao» acertada por R-v85-08]"
   },
   {
    "bloco": "paragrafo 7",
    "frances": "12° dans l’endroit du mont Thabor, ainsi que dans tous les lieux",
-   "traducao": "12.º no lugar do monte Tabor, bem como em todos os lugares",
-   "nota": "«Tabor»"
+   "traducao": "12º no lugar do monte Tabor, bem como em todos os lugares",
+   "nota": "«Tabor» [«traducao» acertada por R-v85-13]"
   },
   {
    "bloco": "paragrafo 8",

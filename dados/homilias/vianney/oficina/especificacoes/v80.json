@@ -1,5 +1,54 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 5",
+   "antes": "sem se censurar nem o seu adultério nem o seu homicídio",
+   "depois": "sem se censurar nem pelo seu adultério nem pelo seu homicídio",
+   "motivo": "R-v80-01 (revisor): «sans se reprocher ni son adultère, ni son homicide»: em português censura-se alguém «por» alguma coisa; sem a preposição, a frase não se constrói."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "Esse só pensamento deve fazer-nos",
+   "depois": "Só esse pensamento deve fazer-nos",
+   "motivo": "R-v80-02 (revisor): «Cette seule pensée»: «só» antes do demonstrativo (R-v63-03)."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "uma parte dos cristãos não vê os seus pecados",
+   "depois": "uma parte dos cristãos não veem os seus pecados",
+   "motivo": "R-v80-03 (revisor): O francês dá o plural («ne voient pas»), e os verbos seguintes da mesma frase já estão no plural («não velam», «não querem»); com o singular, a frase muda de número no meio."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "o tempo que Deus ainda quer nos dar",
+   "depois": "o tempo que Deus ainda se digna dar-nos",
+   "motivo": "R-v80-04 (revisor): «veut bien encore nous donner»: «vouloir bien» é «dignar-se», como no §1 do v79; «quer» perde a condescendência."
+  },
+  {
+   "bloco": "paragrafo 24",
+   "antes": "Esse só pensamento fazia tremer",
+   "depois": "Só esse pensamento fazia tremer",
+   "motivo": "R-v80-05 (revisor): «Cette seule pensée»: «só» antes do demonstrativo (R-v63-03)."
+  },
+  {
+   "bloco": "paragrafo 29",
+   "antes": "desde que tempo sois culpados",
+   "depois": "desde quando sois culpados",
+   "motivo": "R-v80-06 (revisor): «depuis quel temps»: em português, «desde quando»; «desde que» se lê como conjunção («contanto que» ou «a partir do momento em que»)."
+  },
+  {
+   "bloco": "paragrafo 32",
+   "antes": "não fizera senão banditismo",
+   "depois": "não fizera senão latrocínios",
+   "motivo": "R-v80-07 (revisor): G-20: «brigandages», no plural, são os roubos à mão armada; «latrocínios» guarda o plural e o sentido, e «banditismo» nomeia a condição, não os atos."
+  },
+  {
+   "bloco": "paragrafo 32",
+   "antes": "diante de todos todos os pecados",
+   "depois": "diante de toda a gente todos os pecados",
+   "motivo": "R-v80-08 (revisor): «devant tout le monde tous les péchés»: o «todos todos» seguido faz tropeçar; «toda a gente» é o «tout le monde» do francês."
+  }
+ ],
  "duvidas": [
   {
    "bloco": "epigrafe",
@@ -142,8 +191,8 @@
   {
    "bloco": "paragrafo 32",
    "frances": "pendant toute sa vie il n’avait fait que brigandages",
-   "traducao": "durante toda a sua vida não fizera senão banditismo",
-   "nota": "«banditismo»"
+   "traducao": "durante toda a sua vida não fizera senão latrocínios",
+   "nota": "«banditismo» [«traducao» acertada por R-v80-07]"
   },
   {
    "bloco": "nota 1 1893",

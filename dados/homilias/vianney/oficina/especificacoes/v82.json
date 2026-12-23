@@ -1,5 +1,54 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 1",
+   "antes": "ousarei eu entreprender falar-vos",
+   "depois": "ousarei eu empreender falar-vos",
+   "motivo": "R-v82-01 (revisor): «entreprendre» é «empreender»; «entreprender» não existe em português."
+  },
+  {
+   "bloco": "paragrafo 1",
+   "antes": "é querer entreprender destruir",
+   "depois": "é querer empreender destruir",
+   "motivo": "R-v82-02 (revisor): O mesmo «entreprendre» → «empreender»."
+  },
+  {
+   "bloco": "paragrafo 1",
+   "antes": "poderíamos cometê-lo com prazer; e, depois de o ter cometido, poderíamos viver tranquilos!",
+   "depois": "não poderíamos cometê-lo com prazer; e, depois de o ter cometido, não poderíamos viver tranquilos!",
+   "motivo": "R-v82-03 (revisor): «pourrions-nous le commettre… pourrions-nous vivre tranquilles !»: a pergunta positiva que 1883 fecha com «!» nega (R-v55-19); sem a inversão nem o «não», o português afirmava que se poderia pecar com prazer."
+  },
+  {
+   "bloco": "paragrafo 3",
+   "antes": "Podemos, meus irmãos, imaginar uma malícia mais negra",
+   "depois": "Não podemos, meus irmãos, imaginar uma malícia mais negra",
+   "motivo": "R-v82-04 (revisor): «Pouvons-nous… nous figurer une plus noire malice… !»: a pergunta positiva fechada com «!» nega (R-v55-19)."
+  },
+  {
+   "bloco": "paragrafo 4",
+   "antes": "É bem possível que uma vil criatura ouse revoltar-se",
+   "depois": "Será mesmo possível que uma vil criatura ouse revoltar-se",
+   "motivo": "R-v82-05 (revisor): «Est-il bien possible qu’une vile créature ose…» fecha com ponto: a pergunta positiva sem interrogação nega (R-v55-19); «É bem possível» afirmava o contrário. O futuro de conjectura guarda o espanto sem pôr o «?» que a edição não traz."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "de tormentos a cometer um só",
+   "depois": "de tormentos do que cometer um só",
+   "motivo": "R-v82-06 (revisor): «elle souffrirait plutôt tout… que d’en commettre un seul»: com «sofreria antes», o segundo termo pede «do que»; o «a» só serve com «preferir» (R-v45-11)."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "escolheríamos mil vezes a morte antes que cometer um só",
+   "depois": "escolheríamos mil vezes a morte em vez de cometer um só",
+   "motivo": "R-v82-07 (revisor): «plutôt que d’en commettre un seul»: «antes que + infinitivo» não se diz (R-v43-09)."
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "percamos tudo antes que tornar a cometer",
+   "depois": "percamos tudo em vez de tornar a cometer",
+   "motivo": "R-v82-08 (revisor): «plutôt que de recommettre»: «antes que + infinitivo» não se diz (R-v43-09)."
+  }
+ ],
  "duvidas": [
   {
    "bloco": "epigrafe",

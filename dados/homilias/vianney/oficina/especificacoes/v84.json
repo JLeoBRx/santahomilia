@@ -1,5 +1,72 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 1",
+   "antes": "deixo-vos a pensar, meus irmãos,",
+   "depois": "deixo-vos considerar, meus irmãos,",
+   "motivo": "R-v84-01 (revisor): G-03: «deixo-vos a pensar» decalca «je vous laisse à penser»; fica a alternativa do próprio tradutor."
+  },
+  {
+   "bloco": "paragrafo 1",
+   "antes": "que não lhes prodigalizeis tantos afazeres, e que fareis muito melhor",
+   "depois": "que não lhes prodigalizeis tantas coisas, e que faríeis muito melhor",
+   "motivo": "R-v84-02 (revisor): «ne pas tant leur prodiguer d’affaires»: «affaires» são as coisas que se dão aos filhos (como «les affaires» do penhor no v83 §6, «as coisas»), não «afazeres»; e «vous feriez beaucoup mieux» é condicional."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "é perdido, por causa",
+   "depois": "está perdido, por causa",
+   "motivo": "R-v84-03 (revisor): «c’est perdu»: é o estado, «está perdido»."
+  },
+  {
+   "bloco": "paragrafo 12",
+   "antes": "repreendeis-os, e fazeis",
+   "depois": "repreendei-los, e fazeis",
+   "motivo": "R-v84-04 (revisor): Depois da forma em «-s», o pronome é «-los» e o «s» cai."
+  },
+  {
+   "bloco": "paragrafo 16",
+   "antes": "mata a gente para a roubar",
+   "depois": "degola as pessoas para as roubar",
+   "motivo": "R-v84-05 (revisor): «égorge les gens»: «degola», como no v83 («degolavam-se uns aos outros»); «mata a gente» lê-se, no Brasil, «mata-nos»."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "mostrar-vos-ia em filhos toda a iniquidade",
+   "depois": "mostrar-vos-ia em alguns filhos toda a iniquidade",
+   "motivo": "R-v84-06 (revisor): «dans des enfants… et dans d’autres»: o «alguns» faz o par com «em outros»."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "Meu Deus, perdoai-me, por favor.",
+   "depois": "Meu Deus, perdoai-me, se vos apraz.",
+   "motivo": "R-v84-07 (revisor): «s’il vous plaît» dito a Deus → «se vos apraz» (R-v50-05)."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "já não se ouviu queixar-se",
+   "depois": "já não a ouviram queixar-se",
+   "motivo": "R-v84-08 (revisor): «on ne l’entendit plus se plaindre»: faltava o pronome da mulher."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "entre as equevilas[^12]",
+   "depois": "entre o cisco[^12]",
+   "motivo": "R-v84-09 (revisor): G-23: «equevilas» não é português; o texto leva a palavra mais próxima e a nota 12 («As varreduras.») a explica, como no v62 («nabal», «vencilho»)."
+  },
+  {
+   "bloco": "paragrafo 21",
+   "antes": "que não cessam de vomitar-vos em cima!",
+   "depois": "que não cessam de vomitar-vos em cima.",
+   "motivo": "R-v84-10 (revisor): 1883 fecha a frase com ponto; o «!» não está na edição."
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "Tu mesmo deves pedir a Deus que abençoe a tua correção",
+   "depois": "Vós mesmos deveis pedir a Deus que abençoe a vossa correção",
+   "motivo": "R-v84-11 (revisor): «Vous-mêmes, vous devez»: o plural «vous-mêmes» devolve ao «vós» (R-v27-01)."
+  }
+ ],
  "duvidas": [
   {
    "bloco": "epigrafe",
@@ -16,8 +83,8 @@
   {
    "bloco": "paragrafo 1",
    "frances": "je vous laisse à penser, M.F., quels doivent être les soins",
-   "traducao": "deixo-vos a pensar, meus irmãos, quais devem ser os cuidados",
-   "nota": "«deixo-vos a pensar»"
+   "traducao": "deixo-vos considerar, meus irmãos, quais devem ser os cuidados",
+   "nota": "«deixo-vos a pensar» [«traducao» acertada por R-v84-01]"
   },
   {
    "bloco": "paragrafo 2",
@@ -148,8 +215,8 @@
   {
    "bloco": "paragrafo 19",
    "frances": "parmi les équevilles[^12]",
-   "traducao": "entre as equevilas[^12]",
-   "nota": "nota 12"
+   "traducao": "entre o cisco[^12]",
+   "nota": "nota 12 [«traducao» acertada por R-v84-09]"
   },
   {
    "bloco": "paragrafo 20",

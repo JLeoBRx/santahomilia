@@ -1,5 +1,48 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "paragrafo 3",
+   "antes": "não como um castigo, mas como uma graça",
+   "depois": "não como uma punição, mas como uma graça",
+   "motivo": "R-v79-01 (revisor): «non comme une punition… la mort, non comme un châtiment»: o francês usa duas palavras; «punição» já está no v14, v35 e v44, e o segundo fica «castigo»."
+  },
+  {
+   "bloco": "paragrafo 8",
+   "antes": "o óleo de oliveira é ainda",
+   "depois": "o óleo de oliva é ainda",
+   "motivo": "R-v79-02 (revisor): «l’huile d’olives» é o óleo do fruto, «óleo de oliva»; «oliveira» é a árvore (o ramo de oliveira, mais adiante, fica)."
+  },
+  {
+   "bloco": "paragrafo 11",
+   "antes": "acharam-se melhores!",
+   "depois": "sentiram-se melhor!",
+   "motivo": "R-v79-03 (revisor): «se sont trouvés mieux»: sentir-se melhor de saúde; «melhores», adjetivo, diria que ficaram pessoas melhores."
+  },
+  {
+   "bloco": "paragrafo 20",
+   "antes": "Não é preciso, porém, deixar-se levar ao desespero, por mais miseráveis que sejamos;",
+   "depois": "Não devemos, porém, deixar-nos levar ao desespero, por mais miseráveis que sejamos;",
+   "motivo": "R-v79-04 (revisor): «Il ne faut pas cependant se laisser aller»: proibição, não falta de necessidade (R-v42-10, lição 4 do ciclo 4); o «sejamos» da mesma frase pede a primeira do plural."
+  },
+  {
+   "bloco": "paragrafo 24",
+   "antes": "e tantas curiosidades, por que o pecado entrou",
+   "depois": "e tantas curiosidades, pelos quais o pecado entrou",
+   "motivo": "R-v79-05 (revisor): «par lesquels»: o relativo «pelos quais»; «por que» se leria «por que motivo»."
+  },
+  {
+   "bloco": "paragrafo 27",
+   "antes": "para examinar todos os seus pregueados e dobras[^14]",
+   "depois": "para examinar todas as suas dobras e redobras[^14]",
+   "motivo": "R-v79-06 (revisor): «tous les plis et replis»: a locução portuguesa é «dobras e redobras»; «pregueados» é termo de costura."
+  },
+  {
+   "bloco": "paragrafo 28",
+   "antes": "e que trazia dois ou três fios de colares;",
+   "depois": "e que trazia essas duas ou três fileiras de golas;",
+   "motivo": "R-v79-07 (revisor): «ces deux ou trois rangs de collerettes»: a «collerette» é a gola de renda franzida, não o colar (as joias vêm antes, «de riches bijoux»); o «ces» fica."
+  }
+ ],
  "duvidas": [
   {
    "bloco": "epigrafe",
