@@ -61,6 +61,7 @@ imagem	pagina	topo	esquerda	texto
 356	340	4051	500	(9) Non est in Glossa quae nunc extat (Ex edit. P. Ni-
 356	340	4099	453	colat).
 356	340	4143	499	(6) Al, deest nimirum.
+356	340	4096	1819	(4) A7. unum se fortiorem. í | adea:
 356	340	4134	1819	(2) Al. utrobique legitur mysterium, ?tem ministerium.
 357	341	3872	103	(1) Velut ex hom. 12 in Matth. editio Antuerpiensis no-
 357	341	3919	58	tat, sed nihil ibi huc pertinens nisi columbam  1deo visam
@@ -252,11 +253,13 @@ imagem	pagina	topo	esquerda	texto
 375	359	3997	1412	(5) Al. ad cor. Legit P. Nicolai. Quia dum bonum desi-
 375	359	4043	1368	derium ad cor intrare.
 375	359	4089	1416	(6) AL. deest in, sicut etiam infra in triginta,
-376	360	4147	399	. deesl verbis.
 376	360	3870	285	(4) Al. ad tempora.
 376	360	3917	284	(2) AL. in trigesimo, sexagesimo.
 376	360	3965	403	. in obedientiam.
+376	360	4011	404	. BEDA.
 376	360	4056	399	. inspicient,
+376	360	4101	401	. TuEoenyracTUS.
+376	360	4147	399	. deesl verbis.
 376	360	3761	1597	(4) Hom. 45 in Matth. ut et Victor Antiochenus tom. 1
 376	360	3813	1552	Biblioth. PP. (Ex edit. P. Nicolai).
 376	360	3864	1599	(2) Al. effectum. :
@@ -692,6 +695,9 @@ imagem	pagina	topo	esquerda	texto
 410	394	4038	426	Antiocheni ubi supra (£x edit. P. Nicolai).
 410	394	4084	466	(5) Hane appendicem Vietor Antiochenus ubi supra non
 410	394	4130	420	habet; quanivis ex illo tantum cetera desumpta sint, sed
+410	394	3666	1727	alia serie; nec occurrit unde sit sub his verbis, licet ab eo-
+410	394	3708	1728	dem Victore ae Theophylacto aliquatenus indicetur (Ex edil.
+410	394	3766	1731	P. Nicolai). à ;
 410	394	3802	1773	(4) Partim ex illo in Matth. hom. 19, partim ex Victore
 410	394	3850	1727	Antiocheno super hunc locum, et ex Theophylacto super eum-
 410	394	3891	1727	dem colligitur, sed non iisdem verbis (Ex edit. P. Nicolai).
@@ -700,8 +706,6 @@ imagem	pagina	topo	esquerda	texto
 410	394	4031	1726	illud Ezech. aliis verbis (£x edit. P. Nicolai).
 410	394	4084	1774	(5) Al. conscientia.
 410	394	4123	1773	(4) Al.. deest ideo.
-410	394	3666	1727	alia serie; nec occurrit unde sit sub his verbis, licet ab eo-
-410	394	3708	1728	dem Victore ae Theophylacto aliquatenus indicetur (Ex edil.
 411	395	4035	179	(1) Quo ad posteriorem tantum partem, sed priorem, quam
 411	395	4085	135	el expresse Glossa ponit, praesupponens (Ex edit. P. Nicolai).
 412	396	4037	433	(|) Non expresse quod ad omuia, nec eodem tenore quo
@@ -754,9 +758,10 @@ imagem	pagina	topo	esquerda	texto
 416	400	4016	267	aequivalenter tantum (Kx edit. P. Nicolai).
 416	400	4062	315	(9) Colligitur ex hom. 66 in Matth. et ex "Theophylacto
 416	400	4107	268	super hunc loeum paulo aliis verbis (Ex edit. P. Nicolai).
-416	400	4106	1744	; quidam.
 416	400	3970	1778	fuit.
 416	400	4014	1775	ex communione.
+416	400	4061	1744	. invitus.
+416	400	4106	1744	; quidam.
 417	401	4086	176	(V) A/. notus est.
 417	401	4134	244	S. Th. Opera omnia. V. 41.
 417	401	4048	1472	(1) Quod autem subjungitur ex  Chrysostomo, est Victoris

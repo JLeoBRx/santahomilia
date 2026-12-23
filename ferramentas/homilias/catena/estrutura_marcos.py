@@ -45,7 +45,7 @@ ABREV = re.compile(r'^(cons|Evang|lib|cap|hom|homil|Matth|Marc|Mare|Mar|Luc|Joan
                    r'Gal|Ephes|Hebr|Jac|Petr|Apoc|Ps|Prov|Eccl|Sap|Eccli|Jer|Ezech|Dan|Os|Mich|Zach|Mal|Tim|Tit|'
                    r'Thess|Phil|Col|Reg|Paral|Esd|Num|Deut|Jos|Jud|Ruth|Tob|Judith|Esth|Job|Cant|Bar|Joel|Amos|'
                    r'Abd|Jon|Nah|Hab|Soph|Agg|Mach|Act|Joann|Moral|Dial|ep|n|c|v|tom|Opp|Bibl|Biblioth|PP|S|'
-                   r'civit|civ|Trin|vet|veter|testam|Quaest|nov|exempl|exemp|Hist|hist|Eccle|ordin|cir|Mor|imperf|'
+                   r'civit|civ|Civit|Civ|Trin|vet|veter|testam|Quaest|nov|exempl|exemp|Hist|hist|Eccle|ordin|cir|Mor|imperf|'
                    r'prin|ibid|ult|par|Com|conc)\.$')
 
 
@@ -365,8 +365,11 @@ def indicacao(ts, i):
         return '', j
     partes = []
     k = j
-    # «Gregorius 7 Moral.»: o número do livro antes da abreviatura da obra também abre a indicação
-    livro = k + 1 < len(ts) and numero(ts[k]) is not None and ABREV.match(ts[k + 1]['txt'])
+    # «Gregorius 7 Moral.», «Augustinus 21 de Civ. Dei»: o número do livro antes da abreviatura da obra (ou de
+    # «de» e da abreviatura) também abre a indicação
+    livro = k + 1 < len(ts) and numero(ts[k]) is not None and (
+        ABREV.match(ts[k + 1]['txt']) or (ts[k + 1]['nucleo'] == 'de' and k + 2 < len(ts) and
+                                          ABREV.match(ts[k + 2]['txt'])))
     if k < len(ts) and not ts[k]['txt'].startswith('(') and ts[k]['nucleo'].rstrip('.') not in INDICACAO_INICIO \
             and not ABREV.match(ts[k]['txt']) and not livro:
         return '', j
@@ -379,8 +382,9 @@ def indicacao(ts, i):
         if ts[k]['txt'].endswith('.') and ABREV.match(ts[k]['txt']) and k + 1 < len(ts) and len(partes) >= 2 and \
                 ts[k + 1]['nucleo'][:1].isupper() and not ts[k + 1]['txt'].startswith('(') and \
                 not ABREV.match(ts[k + 1]['txt']) and ts[k + 1]['nucleo'] not in INDICACAO_INICIO and \
-                numero(ts[k + 1]) is None and not ts[k + 1]['txt'].endswith('.'):
-            return ' '.join(partes), k + 1
+                numero(ts[k + 1]) is None and not ts[k + 1]['txt'].endswith('.') and \
+                not (ts[k]['nucleo'].lower() in ('civ', 'civit') and ts[k + 1]['nucleo'] == 'Dei'):
+            return ' '.join(partes), k + 1  # («de Civ. Dei» segue)
         if ts[k]['txt'].endswith('.') and not ABREV.match(ts[k]['txt']) and \
                 not (k + 1 < len(ts) and ts[k + 1]['nucleo'][:1].islower()) and \
                 not (any(')' in x['txt'] for x in adiante) and not any('(' in x['txt'] for x in adiante)):

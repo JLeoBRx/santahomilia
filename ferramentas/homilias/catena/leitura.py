@@ -66,6 +66,10 @@ def juntar_hifens(palavras):
     """une a palavra partida no fim da linha («baptiz-» + «abantur»)"""
     out = []
     for p in palavras:
+        # o «« » que Parma repete no começo da linha de uma citação fica entre as duas metades da palavra partida
+        # («ignis pro-» + «« babit. »»): sai, e a palavra se une
+        if out and out[-1].get('fim_de_linha') and out[-1]['txt'].endswith(('-', '¬')) and p['txt'].strip() == '«':
+            continue
         if out and out[-1].get('fim_de_linha') and out[-1]['txt'].endswith(('-', '¬')) and p['nucleo'] \
                 and p['nucleo'][0].isalpha() and len(out[-1]['nucleo']) >= 1:
             a = out[-1]
@@ -159,8 +163,11 @@ def linhas_da_imagem(n):
     for ws in linhas.values():
         ws.sort(key=lambda w: int(w['left']))
         caixa = [(int(w['left']), int(w['top']), int(w['width']), int(w['height'])) for w in ws]
+        # a altura da linha é a das palavras: as aspas e os sinais soltos são baixos, e numa linha curta de citação
+        # («« babit. »») a mediana com eles tomava a linha por ruído
+        alturas = [c[3] for w, c in zip(ws, caixa) if re.search(r'[A-Za-z0-9]', w['text'])] or [c[3] for c in caixa]
         out.append({'top': min(c[1] for c in caixa), 'left': min(c[0] for c in caixa),
-                    'right': max(c[0] + c[2] for c in caixa), 'h': statistics.median(c[3] for c in caixa),
+                    'right': max(c[0] + c[2] for c in caixa), 'h': statistics.median(alturas),
                     'texto': ' '.join(w['text'] for w in ws), 'ws': list(zip([w['text'] for w in ws], caixa))})
     return W, H, out
 

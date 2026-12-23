@@ -291,10 +291,8 @@ Spiritus quidem Angelus, et aer, et anima nuncupatur, et etiam Spiritus sanctus.
 @ligacao
 Deo, et quia omnibus immundis, et pravis operationibus se immiscet.
 
-@trecho Augustinus | de civit.
-Dei
-
-(lib. 9, cap. 20 et 21). Contra superbiam porro daemonum quantam virtutem habeat Dei humilitas, quae in forma servi apparuit, ipsi daemones ita sciunt ut eidem Domino infirmitate carnis induto haec exprimerent: sequitur enim: Et exclamavit dicens: Quid nobis, et tibi Jesu Nazarene? Venisti ante tempus perdere nos. Clarum est in his verbis quod in eis et scientia erat, et caritas non erat: poenam quippe suam formidabant ab illo, non in illo justitiam diligebant.
+@trecho Augustinus | de civit. Dei (lib. 9, cap. 20 et 21).
+Contra superbiam porro daemonum quantam virtutem habeat Dei humilitas, quae in forma servi apparuit, ipsi daemones ita sciunt ut eidem Domino infirmitate carnis induto haec exprimerent: sequitur enim: Et exclamavit dicens: Quid nobis, et tibi Jesu Nazarene? Venisti ante tempus perdere nos. Clarum est in his verbis quod in eis et scientia erat, et caritas non erat: poenam quippe suam formidabant ab illo, non in illo justitiam diligebant.
 
 @trecho Beda | (Marc. 1, cap. 7 secundum ord. Bedae).
 Daemones enim Dominum in terris cernentes, se continuo judicandos credebant.
