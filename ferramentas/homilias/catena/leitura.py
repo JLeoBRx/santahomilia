@@ -37,7 +37,11 @@ def vulgata():
     return bruto, bruto.replace('\x9c', 'œ').replace('\x8c', 'Œ')
 
 NOTA = re.compile(r'^\W{0,2}\(\s*[\w&]{1,2}\s*[\)\]j]')          # «(1) Al. ...», com as variantes do OCR
-CHAMADA = re.compile(r'^\(\s*[\w&]{1,2}\s*\)([\.,:;»]*)$')       # «(1)» dentro do texto
+CHAMADA = re.compile(r'^\(\s*[\w&]{1,2}\s*\)([\.,:;»?!]*)$')       # «(1)» dentro do texto
+# o título corrente como o OCR o lê no alto da página («CATENA. AUREA», «CXTENA», «IN MARCI EVANGELIUM CAP. IV.»)
+# e o número da página («536», «A18»)
+TITULO_CORRENTE = re.compile(r'\b[A-Z]{1,2}TENA\b|\bAUREA\b|EVANGEL\w*\s*,?\s+(CAP|PR)|^\W*[A\d]\d{1,3}\W*$|'
+                             r'^\W*\d{1,4}\s+\S+\W+AUREA')
 CABECALHO = re.compile(r'CATENA\s+AUR|EVANGEL\w*\s*,?\s+(CAP|PR)|Opera\s+omnia|^\W*\d{1,4}\W*$', re.I)
 
 
@@ -205,8 +209,10 @@ def ordem_de_leitura(W, H, linhas):
         letras = len(re.findall(r'[A-Za-z]', t))
         if l['h'] < 24 or boas < 0.6 * n or letras < 3 or (letras < 0.4 * n and not (n <= 15 and re.search(r'[A-Za-z]{3}', t))):
             continue  # ornamento ou ruído (fica uma linha curta como «Isa. 49, 6.»)
-        if l['top'] < H * 0.058:
-            continue  # cabeçalho da página (título corrente e número), numa linha só ou em pedaços
+        if l['top'] < H * 0.058 and (TITULO_CORRENTE.search(t) or l['top'] < H * 0.048):
+            # cabeçalho da página (título corrente e número), numa linha só ou em pedaços; nas páginas ímpares o
+            # cabeçalho fica mais alto, e a primeira linha do texto cai na faixa de cima: ela fica
+            continue
         if l['top'] > H * 0.88 and (CABECALHO.search(t) or len(t) < 6):
             continue  # número da página, assinatura do caderno
         out.append((tipo, l))

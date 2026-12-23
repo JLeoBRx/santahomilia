@@ -501,6 +501,19 @@ def votar(base, outras, lex, freq, decisoes):
     # do OCR do archive.org de Parma, nem é a de Vivès e Turim juntos; e a palavra que não aparece em Vivès nem em
     # Turim (nem no léxico)
     ja = {d['chave'] for d in duvidas}
+    # o número que nem Vivès nem Turim confirmam: os dois OCRs de Parma leem o 3 como 5 (às vezes como 9), e no empate
+    # de dois contra dois Parma ganharia; todos vão para as folhas de números
+    for pos, t in enumerate(texto):
+        if t.get('regra') == 'decisao' or not t.get('chave') or t['chave'] in ja or not re.search(r'\d', t['txt']):
+            continue
+        al = t.get('alinh', {})
+        if valor(t['txt']) in [valor(outras[k][al[k]]['txt']) for k in ('vives', 'turim') if k in al]:
+            continue
+        leituras = {'parma-tesseract': t['bruto']}
+        leituras.update({k: outras[k][j]['txt'] for k, j in al.items()})
+        duvidas.append({'chave': t['chave'], 'img': t['img'], 'caixa': t['caixa'], 'pos': pos, 'leituras': leituras,
+                        'proposta': t['txt'], 'motivo': 'número sem confirmação'})
+        ja.add(t['chave'])
     for pos, t in enumerate(texto):
         if t.get('regra') in ('pontuacao', 'decisao', 'autor', 'acrescentada') or not t['nucleo'] or \
                 t.get('titulo') or t['chave'] in ja or re.fullmatch(r'\d+', t['nucleo']):
@@ -680,6 +693,27 @@ def grafia_usual(q):
 
 def ordem_de_grafia(kk):
     return [k for k in ('parma-tesseract', 'parma-archive', 'vives', 'turim') if k in kk]
+
+
+def romano(s):
+    """o valor de um número romano («xiii», «lxiv»), ou None"""
+    v = {'i': 1, 'v': 5, 'x': 10, 'l': 50, 'c': 100}
+    s = s.lower()
+    if not re.fullmatch(r'[ivxlc]+', s):
+        return None
+    total = 0
+    for a, b in zip(s, s[1:] + ' '):
+        total += -v[a] if b != ' ' and v[b] > v[a] else v[a]
+    return total
+
+
+def valor(txt):
+    """o número de uma leitura: algarismos, ou romano como Vivès os escreve; None se não houver"""
+    m = re.search(r'\d+', txt)
+    if m:
+        return int(m.group())
+    m = re.fullmatch(r'\W*([ivxlcIVXLC]+)\W*', txt)
+    return romano(m.group(1)) if m else None
 
 
 def numero(q):
@@ -916,7 +950,8 @@ def recortes(capitulo, saida=None, por_folha=36):
         w, h = (caixa[2], caixa[3]) if caixa else (200, 45)
         # os números vão para folhas próprias, em tamanho natural: o 3 e o 5 de Parma só se distinguem de perto
         # (o 3 tem o alto reto e nenhuma haste; o 5 tem a haste vertical à esquerda)
-        e_num = all(re.fullmatch(r'\W*(\d+|[ivxlc]+)\W*', v.strip()) for v in leit.values())
+        e_num = motivo == 'número sem confirmação' or \
+            all(re.fullmatch(r'\W*(\d+|[ivxlc]+)\W*', v.strip()) for v in leit.values())
         lado, esc = (130, 1.0) if e_num else (330, 0.5)
         x0, x1 = max(0, x - lado), min(im.width, x + w + lado)
         y0, y1 = max(0, y - 22), min(im.height, y + h + 22)

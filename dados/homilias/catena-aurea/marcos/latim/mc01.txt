@@ -176,17 +176,17 @@ Moraliter et nos de volubilitate mundi, odore florum, et munditie tracti cum ado
 @evangelho
 Et statim Spiritus expulit eum in desertum. Et erat in deserto quadraginta diebus, et quadraginta noctibus, et tentabatur a satana; eratque cum bestiis, et Angeli ministrabant illi.
 
-@trecho Chrysostomus | (hom. 15 in Matth.).
+@trecho Chrysostomus | (hom. 13 in Matth.).
 Quia Christus omnia ad doctrinam nostram operabatur, et sustinebat, incepit post baptismum ab eremi habitatione, et pugnavit contra diabolum, ut unusquisque baptizatorum tentationes majores patienter sustineat post baptismum, nec turbetur tamquam praeter spem hoc contingente, sed omnia sustinens maneat triumphator. Etsi enim Deus permittat tentationes fieri multis aliis modis, ob hoc etiam permittit, ut cognoscas quod homo tentatus in majori honore constituitur: non enim accedit diabolus nisi ubi aliquem in majori honore viderit constitutum: et ideo dicitur: Et statim expulit eum Spiritus in desertum. Propter hoc autem non ostendit eum simpliciter euntem in desertum, sed expulsum, ut hoc intelligas fieri juxta divinae dispositionis verbum: per quod etiam innuit ne homo seipsum in tentationem ingerat, sed aliunde in tentationem quasi expulsos victores existere.
 
 @trecho Beda | (Marc. 1, cap. 5 secundum ord. Bedae).
 Verum ne cui veniret in dubium a quo cum spiritu expulsum diceret in desertum, consulte Lucas primo posuit cap. 4: quod Jesus plenus Spiritu sancto regressus est a Jordane:» ac deinde intulit: «Et agebatur a Spiritu in desertum:» ne quid contra eum valuisse spiritus putaretur immundus qui plenus Spiritu sancto, quo volebat digrediens, quae volebat agebat.
 
-@trecho Chrysostomus | (hom. 15 in Matth. non rem. a princ.).
+@trecho Chrysostomus | (hom. 13 in Matth. non rem. a princ.).
 Expulit autem eum Spiritus in desertum: quia enim diabolum ad tentandum provocare proponebat, non solum fame, sed etiam loco occasionem dedit: tunc enim maxime diabolus se ingerit, cum videt aliquos solitarios permanentes.
 
 @trecho Beda | (Marc. 1, cap. 6. secundum ord. Bedae).
-Secedit etiam in desertum, ut nos doceat relictis mundi illecebris, mandatis. Tentatur solus a diabolo, ut nobis insinuet, quia «omnes qui volunt pie vivere in Christo, persecutiones patiuntur:» 2, Tim. 3: unde sequitur: Et erat in deserto quadraginta diebus, et quadraginta noctibus, et tentabatur a satana. Tentatur autem quadraginta diebus, et quadraginta noctibus, ut indicet quia quamdiu hic viventes Domino servimus, sive prospera blandiantur, quod ad dies pertinet, seu adversa fiant, quod noctis figurae congruit, toto tempore adversarius adsit, qui iter nostrum tentando impedire non cessat: quadraginta enim dies et noctes totum hujus saeculi tempus insinuat: quia quadripartitus est mundus, in quo Domino famulamur; decem vero sunt praecepta per quorum observantiam contra hostem certamus; decem autem quater ducta, quadraginta fiunt.
+Secedit etiam in desertum, ut nos doceat relictis mundi illecebris, et societate pravorum, divinis per omnia servire mandatis. Tentatur solus a diabolo, ut nobis insinuet, quia «omnes qui volunt pie vivere in Christo, persecutiones patiuntur:» 2, Tim. 3: unde sequitur: Et erat in deserto quadraginta diebus, et quadraginta noctibus, et tentabatur a satana. Tentatur autem quadraginta diebus, et quadraginta noctibus, ut indicet quia quamdiu hic viventes Domino servimus, sive prospera blandiantur, quod ad dies pertinet, seu adversa fiant, quod noctis figurae congruit, toto tempore adversarius adsit, qui iter nostrum tentando impedire non cessat: quadraginta enim dies et noctes totum hujus saeculi tempus insinuat: quia quadripartitus est mundus, in quo Domino famulamur; decem vero sunt praecepta per quorum observantiam contra hostem certamus; decem autem quater ducta, quadraginta fiunt.
 
 @ligacao
 sequitur: Eratque cum bestiis.
@@ -347,7 +347,7 @@ Recessit enim, ut consuetudo erat in sabbato, circa vesperam ad edendum in disci
 Discipuli autem tamquam exinde utilitatem aliquam recepturi, non expectantes vespere, socrum) Petri sanari precabantur: unde sequitur: Qui statim dicunt ei de illa.
 
 @trecho Beda | (ubi supra)
-In Evangelio autem Lucae cap., scriptum est, quod «rogaverunt illum pro ea.» Modo enim Salvator rogatus, modo ultro curat aegrotos, ostendens se, contra vitiorum quoque passiones, et precibus semper annuere fidelium, et ea nonnunquam quae ipsi minime intelligunt, vel intelligenda dare, vel pie petentibus, etiam non intellecta, dimittere, juxta id quod Psalmista postulat Psal. 18, «Delicta quis intelligit (4)? Ab occultis meis munda me, Domine.» Unde et hic rogatus sanat: sequitur enim: Et accedens elevavit eam, apprehensa manu ejus.
+In Evangelio autem Lucae cap., scriptum est, quod «rogaverunt illum pro ea.» Modo enim Salvator rogatus, modo ultro curat aegrotos, ostendens se, contra vitiorum quoque passiones, et precibus semper annuere fidelium, et ea nonnunquam quae ipsi minime intelligunt, vel intelligenda dare, vel pie petentibus, etiam non intellecta, dimittere, juxta id quod Psalmista postulat Psal. 18, «Delicta quis intelligit? Ab occultis meis munda me, Domine.» Unde et hic rogatus sanat: sequitur enim: Et accedens elevavit eam, apprehensa manu ejus.
 
 @trecho Theophylactus | (Marc. 1, super Socrus Simonis).
 Per hoc significatur, quod si aliquis infirmetur, a Deo curabitur, si sanctis ministraverit ob Christi amorem.

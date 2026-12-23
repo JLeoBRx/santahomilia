@@ -1,16 +1,16 @@
 {
  "estatisticas": {
-  "so_a_base": 847,
-  "unanime": 75717,
-  "maioria": 15934,
-  "decisao": 203,
+  "so_a_base": 844,
+  "unanime": 75762,
+  "maioria": 15925,
+  "decisao": 268,
   "pontuacao": 2836,
   "lexico": 264,
-  "autor": 1411,
+  "autor": 1412,
   "parma_no_empate": 66,
   "erro_comum_de_parma": 147,
-  "duvida": 493,
-  "acrescentada": 15,
+  "acrescentada": 6,
+  "duvida": 464,
   "virgula": 128,
   "ponto_tirado": 51,
   "ponto_da_abreviatura": 1,
@@ -19,11 +19,11 @@
   "tirada": 393
  },
  "decisoes": {
-  "registradas": 203,
-  "aplicadas": 203,
+  "registradas": 268,
+  "aplicadas": 268,
   "sem_lugar": []
  },
- "duvidas_pendentes": 835,
+ "duvidas_pendentes": 845,
  "divisao": {
   "0": {
    "avisos": [
@@ -49,8 +49,7 @@
    "avisos": [
     "seção 3: no Evangelho o OCR lê «9.»",
     "seção 4: no Evangelho o OCR lê «Et»",
-    "seção 4: no comentário o OCR lê «evitentur.»",
-    "seção 5: no comentário o OCR lê «9.»"
+    "seção 4: no comentário o OCR lê «evitentur.»"
    ],
    "conferencia": [
     "seção 4: sem número correspondente em Vivès ou Turim"
@@ -170,13 +169,6 @@
   }
  },
  "nomes_pela_posicao": [
-  {
-   "chave": "l371:207:3511",
-   "lido": "Bzgpa",
-   "autor": "Beda",
-   "capitulo": 3,
-   "pagina": 355
-  },
   {
    "chave": "l389:218:2605",
    "lido": "TuEoenviicrus",
