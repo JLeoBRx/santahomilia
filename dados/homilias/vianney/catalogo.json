@@ -5293,7 +5293,10 @@
    "ressalva": "Sermão inédito da edição de 1893 (não está na de 1883): conferido só com transcrição (decisão V1). Se aparecer uma digitalização da edição de 1893 (ou de 1901, 1908, 1925), conferir e retirar esta ressalva.",
    "notas_por_origem": {
     "1893": 16
-   }
+   },
+   "correcoes_posteriores": [
+    "revisao-1883/correcao-hifen-v80.json"
+   ]
   },
   {
    "codigo": "v81",

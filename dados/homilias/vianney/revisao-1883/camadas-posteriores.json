@@ -50,6 +50,12 @@
    "registro": "revisao-1883/correcao-pos-etapa1.json",
    "data": "2026-12-23",
    "tarefa": "2-19: correção de v04, §22 («!OO jours» → «100 jours», leitura de 1883), achada na revisão da tradução"
+  },
+  {
+   "id": "3-04",
+   "registro": "revisao-1883/correcao-hifen-v80.json",
+   "data": "2026-12-23",
+   "tarefa": "3-04: correção de v80, epígrafe («conse-quetur» → «consequetur», hífen de corte de linha), achada na prévia do site"
   }
  ]
 }

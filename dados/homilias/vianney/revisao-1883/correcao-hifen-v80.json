@@ -1,0 +1,67 @@
+{
+ "_leia": [
+  "Tarefa 3-04: correção do texto francês de v80, epígrafe, «conse-quetur» → «consequetur» (hífen de corte de linha), depois da publicação dos sermões no site. Gerado por ferramentas/homilias/vianney/correcao_hifen_v80.py aplicar.",
+  "Um só caso, achado na prévia do site (tarefa 3-03) e autorizado pelo responsável. v80 é inédito da edição de 1893: não há imagem de 1883 («pagina_1883_pdf» e «leitura_1883» nulos). «antes», «texto» e «depois» localizam o caso, uma vez só, no texto da 2-19.",
+  "«variantes_1893»: a forma anterior, da camada de 1893 recebida, preservada como variante.",
+  "A Etapa 1 não é reaberta: a V19 e a 1C3-04 mantiveram o hífen por falta de imagem; o responsável autorizou a correção deste caso só («motivo_fora_da_etapa1»).",
+  "Camada posterior à V13 (revisao-1883/camadas-posteriores.json, id «3-04», depois da «2-19»): «itens» tem a troca com posicao_antes e posicao_depois; desfeita, volta o texto da 2-19."
+ ],
+ "tarefa": "3-04",
+ "fase": "aplicação",
+ "data": "2026-12-23",
+ "ponto_de_partida": "3ab38c8",
+ "autorizacao": "«Corrigir hífen v80» (responsável, 23/12/2026), em resposta à pergunta «Autoriza corrigir o hífen «conse-quetur» no v80, no francês e na tradução?», depois da publicação dos sermões no site (3-03).",
+ "resumo": {
+  "casos": 1,
+  "vistos_na_imagem": 0,
+  "sermoes_alterados": 1,
+  "trocas": 1
+ },
+ "palavras": {
+  "v80": {
+   "antes": 7529,
+   "depois": 7529
+  }
+ },
+ "decisoes": [
+  {
+   "id": "C01",
+   "sermao": "v80",
+   "tomo": 4,
+   "decisao": "3-04: correção pontual achada na prévia do site, depois da publicação",
+   "bloco": "@epigrafe",
+   "antes": "qui autem confessus fuerit et reliquerit ea, misericordiam ",
+   "texto": "conse-quetur",
+   "depois": ".",
+   "novo": "consequetur",
+   "forma_anterior": "conse-quetur",
+   "forma_adotada": "consequetur",
+   "pagina_1883_pdf": null,
+   "leitura_1883": null,
+   "evidencia": "O hífen é o do corte de linha da transcrição: no texto de trabalho, a epígrafe estava partida no @cabecalho em «CONSE-/QUETUR» (V19, «formacao_do_bloco»). A palavra é «consequetur» (Pr 28,13 na Vulgata). Muda só o hífen; o «ascondit» e a pontuação da epígrafe ficam como a transcrição dá (V19).",
+   "motivo_fora_da_etapa1": "A V19 e a 1C3-04 (V16) mantiveram o hífen por falta de imagem de 1883 para os inéditos (V1), à espera de uma digitalização da edição de 1893. O responsável autorizou a correção deste caso só, sem essa imagem; os outros 23 hífens dos inéditos ficam como estão."
+  }
+ ],
+ "variantes_1893": [
+  {
+   "sermao": "v80",
+   "bloco": "@epigrafe",
+   "forma_recebida": "misericordiam conse-quetur",
+   "forma_adotada": "misericordiam consequetur",
+   "leitura_1883": null,
+   "origem_da_forma_recebida": "camada de 1893 recebida (o texto de trabalho, transcrição da edição de 1893, com o corte de linha «CONSE-/QUETUR»); como não há digitalização da edição de 1893 (V1), não se afirma que ela imprima assim",
+   "decisao": "C01"
+  }
+ ],
+ "itens": [
+  {
+   "id": "v80-c001",
+   "codigo": "v80",
+   "decisao": "C01",
+   "posicao_antes": 627,
+   "posicao_depois": 627,
+   "antes": "-",
+   "depois": ""
+  }
+ ]
+}

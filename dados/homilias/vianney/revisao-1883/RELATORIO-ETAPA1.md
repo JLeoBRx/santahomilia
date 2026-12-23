@@ -431,3 +431,33 @@ na imagem de 1883 uma leitura que nenhuma tarefa da Etapa 1 tratava:
 
 O teste «2-19» confere a troca no lugar, a forma anterior registrada como
 variante e nenhum outro sermão mudado.
+
+## 16. Correção depois da publicação (tarefa 3-04)
+
+Esta seção foi acrescentada em 23/12/2026. As seções 1 a 15 ficam como
+estavam, e o relatório consolidado (`etapa1-consolidado.json`) também.
+
+Na prévia do site (tarefa 3-03), apareceu na epígrafe latina do v80 um hífen
+que a V19 e a 1C3-04 tinham mantido por falta de imagem:
+
+| Sermão | Lugar | Forma anterior | Forma adotada | Imagem de 1883 |
+|---|---|---|---|---|
+| v80 | epígrafe | «misericordiam conse-quetur» | «misericordiam consequetur» | não há (inédito de 1893, V1) |
+
+- **Leitura:** o hífen é o do corte de linha da transcrição: a epígrafe
+  estava partida no @cabecalho em «CONSE-/QUETUR» (V19). A palavra é
+  «consequetur» (Pr 28,13 na Vulgata).
+- **Por que ficou fora:** a V19 e a 1C3-04 (V16) mantiveram os hífens dos
+  inéditos à espera de uma digitalização da edição de 1893.
+- **Autorização:** «Corrigir hífen v80» (responsável, 23/12/2026), só para
+  este caso.
+- **Aplicação:** camada «3-04», depois da «2-19», em
+  `revisao-1883/correcao-hifen-v80.json`. A forma anterior fica em
+  «variantes_1893». Só o hífen sai; o «ascondit» da mesma epígrafe, os outros
+  23 hífens dos inéditos, os outros sermões, as notas e as chamadas ficam como
+  estavam. A tradução traz a mesma correção no latim da epígrafe, e a sua
+  conferência foi registrada de novo.
+- **Contagens:** «palavras» do catálogo conta só os parágrafos e não muda.
+
+O teste «3-04» confere a troca no lugar, a forma anterior registrada como
+variante e nenhum outro sermão mudado.

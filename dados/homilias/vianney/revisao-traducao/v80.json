@@ -5,8 +5,8 @@
  "data": "2026-12-23",
  "original": "frances/v80.txt",
  "traducao": "portugues/v80.txt",
- "sha256_original": "4cfce653c771448187efb4dc170d906ff3776b014d71322ebc604d418ab583ec",
- "sha256_traducao": "8bfb8be3119b5412d3ad7edf491f606578aaee6b189e61098a37bd6c6e660b89",
+ "sha256_original": "42fb5500ac2f040ade8b14b3fe54fde6ac4c8406ca430cf11d588bfef31d32e6",
+ "sha256_traducao": "c686dad5ac6930a4e36ba708716bd3871a03d3e41ae5896b2fe5965652471e83",
  "como": "Tradução e segunda leitura do projeto (inteligência artificial), parágrafo a parágrafo, ao lado do francês; verificação automática com traducao.py. Não substitui revisão humana independente.",
  "paragrafos_conferidos": [
   1,
@@ -117,7 +117,7 @@
    "bloco": "epigrafe",
    "frances": "Celui qui cache ses péchés se perdra ; mais celui qui les confesse et qui s’en retire obtiendra miséricorde.",
    "traducao": "Aquele que esconde os seus pecados se perderá; mas aquele que os confessa e que deles se afasta obterá misericórdia.",
-   "nota": "«se perderá»"
+   "nota": "«se perderá» [depois da tarefa 3-04 (2026-12-23), o latim da epígrafe traz «consequetur», sem o hífen de corte de linha, no francês e na tradução, e a conferência foi registrada de novo]"
   },
   {
    "bloco": "paragrafo 2",

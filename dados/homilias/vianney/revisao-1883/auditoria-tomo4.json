@@ -3769,6 +3769,127 @@
     }
    },
    "todos_iguais_ao_registro": true
+  },
+  {
+   "tarefa": "3-04",
+   "registro": "revisao-1883/correcao-hifen-v80.json",
+   "trocas": 1,
+   "sermoes_mudados": [
+    "v80"
+   ],
+   "sermoes": {
+    "v64": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v65": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v66": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v67": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v68": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v69": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v70": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v71": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v72": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v73": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v74": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v75": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v76": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v77": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v78": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v79": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v80": {
+     "mudou": true,
+     "trocas_registradas": 1,
+     "igual_ao_registro": true
+    },
+    "v81": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v82": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v83": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v84": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    },
+    "v85": {
+     "mudou": false,
+     "trocas_registradas": 0,
+     "igual_ao_registro": true
+    }
+   },
+   "todos_iguais_ao_registro": true
   }
  ],
  "sha256_atual": {
@@ -3788,7 +3909,7 @@
   "v77": "646cee2e69064a43c054909258a434c145e08cb7e1d483973a9c9886b8242efb",
   "v78": "7445358421e1d75da1e70d20f527f11090fd53bf23817061758b759bb8cdf748",
   "v79": "5f94f08366873ebe11e1f17d61623792bb320297d674b8437043f02b726b0a87",
-  "v80": "4cfce653c771448187efb4dc170d906ff3776b014d71322ebc604d418ab583ec",
+  "v80": "42fb5500ac2f040ade8b14b3fe54fde6ac4c8406ca430cf11d588bfef31d32e6",
   "v81": "a52539dc49eb538e1c2fa705c5bcfc137c24b0579e7bcca74232cd1b340d1ef4",
   "v82": "b7e66529801de04684d3f17d1bb90471e0c13f9bcc5fad188b203d2765c32e50",
   "v83": "0f76384711e00e585d2478dee26b3bbd1474742ab1c158dbb911454ce3ebe06c",
@@ -3868,6 +3989,12 @@
     "tarefa": "2-19",
     "trocas": 0,
     "sermoes_mudados": 0,
+    "todos_iguais_ao_registro": true
+   },
+   {
+    "tarefa": "3-04",
+    "trocas": 1,
+    "sermoes_mudados": 1,
     "todos_iguais_ao_registro": true
    }
   ],

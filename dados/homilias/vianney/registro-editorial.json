@@ -2782,6 +2782,19 @@
      "registro": "revisao-1883/correcao-pos-etapa1.json",
      "autorizacao": "«Corrigir para 100» (responsável, 2026-12-23), em resposta à pergunta «Corrijo «!OO jours» para «100 jours» no francês do v04 §22?», depois do relatório do fechamento do ciclo 9 (2-18).",
      "nota": "Correção pontual depois do encerramento, achada na revisão da tradução (Etapa 2). A Etapa 1 não é reaberta: o relatório consolidado e as decisões V1 a V24 ficam como no encerramento; RELATORIO-ETAPA1.md tem a seção 15."
+    },
+    {
+     "tarefa": "3-04",
+     "data": "2026-12-23",
+     "sermao": "v80",
+     "bloco": "@epigrafe",
+     "forma_anterior": "misericordiam conse-quetur",
+     "forma_adotada": "misericordiam consequetur",
+     "pagina_1883_pdf": null,
+     "camada": "3-04",
+     "registro": "revisao-1883/correcao-hifen-v80.json",
+     "autorizacao": "«Corrigir hífen v80» (responsável, 2026-12-23), em resposta à pergunta «Autoriza corrigir o hífen «conse-quetur» no v80, no francês e na tradução?», depois da publicação dos sermões no site (3-03).",
+     "nota": "Correção pontual depois da publicação, vista na prévia do site. v80 é inédito (V1): sem imagem de 1883. A Etapa 1 não é reaberta: a V19 e a 1C3-04 ficam como decididas, e este caso, autorizado só ele, sai dos hífens mantidos dos inéditos (os outros 23 ficam); RELATORIO-ETAPA1.md tem a seção 16."
     }
    ]
   },
@@ -4183,6 +4196,21 @@
       "data": "2026-12-23",
       "aprovacao": "«pode merger e publicar oficialmente» (responsável, 2026-12-23), depois do relatório da prévia (2-02 e 3-03) e das telas do site em prévia"
      }
+    },
+    {
+     "id": "3-04",
+     "nome": "Correção do texto francês e da tradução de v80, epígrafe: «conse-quetur» → «consequetur» (hífen de corte de linha)",
+     "descricao": "Caso visto na prévia do site (3-03): o latim da epígrafe de v80 trazia o hífen do corte de linha da transcrição («CONSE-/QUETUR», V19), mantido pela V19 e pela 1C3-04 (V16) porque v80 é inédito de 1893 e não há imagem para conferir (V1). A palavra é «consequetur» (Pr 28,13 na Vulgata). Correção feita como camada posterior à V13 (id «3-04», depois da «2-19») por ferramentas/homilias/vianney/correcao_hifen_v80.py, com a forma anterior preservada como variante de 1893. A Etapa 1 não é reaberta: o relatório consolidado e as decisões V1 a V24 ficam como estavam; os outros 23 hífens dos inéditos e o «ascondit» da mesma epígrafe ficam como estão.",
+     "autorizacao": "«Corrigir hífen v80» (responsável, 2026-12-23), em resposta à pergunta «Autoriza corrigir o hífen «conse-quetur» no v80, no francês e na tradução?», depois da publicação dos sermões no site (3-03).",
+     "registro": "revisao-1883/correcao-hifen-v80.json",
+     "resultado": {
+      "frances": "v80, epígrafe: «misericordiam conse-quetur.» → «misericordiam consequetur.» (uma troca, v80-c001); nenhum outro sermão mudado",
+      "registros": "camada «3-04» em revisao-1883/camadas-posteriores.json; v80 cita o registro no catálogo («correcoes_posteriores», porque inédito não tem revisao_1883); auditoria do tomo 4 refeita com a camada (1 troca em 1 sermão); RELATORIO-ETAPA1.md, seção 16, acrescentada sem mudar as anteriores",
+      "traducao": "portugues/v80.txt: a mesma troca no latim da epígrafe; conferência registrada de novo sobre os dois textos (revisao-traducao/v80.json); DIARIO-DA-TRADUCAO.md com a nota",
+      "site": "o site lê a tradução do arquivo: a página do v80 mostra a epígrafe corrigida depois do merge"
+     },
+     "situacao": "concluída em 2026-12-23",
+     "concluida_em": "2026-12-23"
     }
    ]
   }
@@ -4932,6 +4960,14 @@
     {
      "data": "2026-12-14",
      "texto": "aplicada na 1C2-06 (2026-12-14): 5 blocos @epigrafe, só maiúsculas e linhas; v85 sem epígrafe"
+    }
+   ],
+   "correcoes_posteriores": [
+    {
+     "tarefa": "3-04",
+     "data": "2026-12-23",
+     "o_que": "O hífen de «conse-quetur» (v80), mantido pela «formacao_do_bloco», saiu por autorização do responsável («Corrigir hífen v80»); a decisão fica como estava para o resto, e o «ascondit» continua como a transcrição dá.",
+     "registro": "revisao-1883/correcao-hifen-v80.json"
     }
    ]
   },
