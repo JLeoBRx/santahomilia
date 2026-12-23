@@ -5234,3 +5234,75 @@ de se confessar (§21–§24), das más confissões (§25–§29) e da confissã
   R-v80-03).
 - **Avisos.** Três de frases (§18, §24, §28) e um de razão de palavras
   (§17), com exame escrito. Nenhuma frase omitida.
+
+## v81 — Sermão sobre as qualidades da confissão
+
+Tarefa 2-17, 23/12/2026. Conferência: `revisao-traducao/v81.json`. Do lote
+de sete (v79 a v85) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo revisor e
+revisão em `oficina/revisaoopus.md`. Cerca de 6.300 palavras no francês
+(parágrafos e notas), em 22 parágrafos e 10 notas, todas de 1893. Do filho
+pródigo, que se levanta para ir ao pai (§1–§2), o sermão mostra a origem
+divina da confissão e as qualidades da boa confissão: humilde, simples,
+prudente e inteira, na espécie, no número e nas circunstâncias (§3–§14);
+depois, as maneiras de pecar contra essas disposições e o remédio (§15–§21);
+conclui no §22.
+
+- **Inédito.** Sermão inédito da edição de 1893, que não está na de 1883: o
+  francês de partida foi conferido só com a transcrição (decisão V1). O
+  cabeçalho da tradução diz isso em `@original` e traz a mesma `@ressalva`
+  de v14 e v17: se aparecer uma digitalização da edição de 1893, conferir o
+  francês e, se ele mudar, refazer a conferência da tradução. Sem parênteses
+  de 1883, porque o sermão não está nessa edição.
+- **Cabeçalho e epígrafe.** Duas linhas, como a edição: «SERMÃO» e «SOBRE AS
+  QUALIDADES DA CONFISSÃO». O latim letra por letra; a linha francesa
+  traduzida com o «vós» que ela dá, «pequei contra o céu e contra vós», como
+  no v39 (G-01); a referência → «(Lc 15,18)».
+- **Tratamento.** «Vós» ao auditório e em todas as orações. Na fala do filho
+  pródigo ao pai, dentro do sermão, o «vous» a uma só pessoa passa a «tu»,
+  «nem a ti como meu pai, pois te desprezei» (§1; R-v81-01, G-01), como no
+  R-v33-01 e no v32. Os quatro «mon ami» e as duas apóstrofes «pauvre âme»
+  abrem o «tu» (§2, §3, §19, §20; R-v27-01, R-L3-01; G-04, G-05), que volta
+  ao «vós» no plural marcado (G-14, G-15); o «mes amis» do §16 é plural. O
+  penitente ao confessor, «meu padre… o senhor» (§5, §6, §12, §13, §19;
+  G-07).
+- **O que ficou como a edição dá.** A aspa que abre a acusação do §12 e que
+  a edição não fecha (G-10); «é essa uma confissão humilde.», com o ponto da
+  edição, porque a inversão já faz a pergunta e a resposta vem logo (§4;
+  G-06); «Jo 20,22,23.» e «Sl 140,3,4.», com a vírgula entre os versículos,
+  e «Sess. XIV, cap. V.» (G-18 a G-20).
+- **Erros da edição lidos pelo sentido.** «parier» lido «parler» e o segundo
+  «3°» da lista lido «5°» (§2; G-02, G-03); «II» lido «Il» (§3); a pontuação
+  que falta, posta pelo sentido (§4, §14; G-12); «où» lido «ou» (§6); «les
+  détail» e «deshonnêtes» lidos «les détails» e «déshonnêtes» (§9); «vous y
+  avez tombé» lido «vous y êtes tombé» (§12); «Il.» lido «II.» (§15; G-13).
+- **Vocabulário.** «un plus grand péché» → «um pecado maior» e «un plus gros
+  péché» → «um pecado mais grave», com o adjetivo depois do nome (§10;
+  R-v81-07 a -09, G-09); «s’il vous plaît» dito a Deus → «se vos apraz» (§4;
+  R-v81-03; R-v50-05); «je craindrais» → «eu recearia», o condicional da
+  pergunta indignada (§6; R-v81-04); «si vous ne vous sentez pas le courage»
+  → «Se não vos sentis com coragem» (§6; R-v81-05); «toujours quelquefois» →
+  «em todo caso algumas vezes» (§12; R-v81-10); «de certains» → «de alguns»
+  (§17; R-v81-11); «J’espère qu’un jour je vous en parlerai» → «Espero
+  falar-vos delas um dia» (§20; R-v81-13); «Ananias» (G-16); «Assim que»
+  (G-23); «É o que vos desejo.», o fecho dos outros sermões (G-17); «Table
+  sainte» → «Mesa santa».
+- **Notas.** As referências no padrão brasileiro («Lc 18,38.», «Mt 18,18.»,
+  «Sl 31,5.», «1Cor 11,29.»); a nota 2, «A origem divina.», explica a
+  palavra do texto, que fica ao pé da letra (ponto 5 do ciclo 6); a nota 5,
+  longa, traduzida inteira; a nota 10, do Santo, com a remissão «no 3º
+  sermão para o 11º domingo depois de Pentecostes, t. II.», com o ordinal em
+  algarismo, como «10º» e «17º» nas notas já fechadas (R-v81-14, G-21). As
+  referências não foram conferidas contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; catorze correções do revisor, todas na conferência (14 mudanças,
+  25 dúvidas): as acima, mais a pergunta positiva que a edição fecha com
+  «!», que nega, «não é uma coisa muito penosa trocar…!» (§3; R-v81-02,
+  G-08; R-v55-19); «não se devem dar a conhecer os pecados dos outros», que
+  é proibição (§7; R-v81-06; R-v42-10); e «relegá-las», com o pronome das
+  moças da frase anterior (§18; R-v81-12).
+- **Avisos.** Três de frases (§3, §12, §20) e um de algarismos (§2), com
+  exame escrito; um de fórmula fixa (§10), pelo «mais» no meio de «um pecado
+  mais grave» (R-v81-09), com exame escrito pelo revisor. Nenhuma frase
+  omitida.
