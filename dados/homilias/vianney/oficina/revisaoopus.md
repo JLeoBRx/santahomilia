@@ -50,151 +50,190 @@ itens; as revisões desses ciclos, abaixo, seguem esse formato.
 | 5 | v49 a v58 (lote de 10, fluxo novo) | preparado e autorizado pelo responsável em 2026-12-22 («Claro, bom trabalho»); entregue pelo tradutor; revisão do lote (2026-12-22): APROVADO PARA FECHAMENTO, os dez, com 186 correções aplicadas pelo revisor; os dez fechados pelo revisor em 2026-12-22, um sermão por commit; aprovado pelo responsável em 2026-12-22 («Aprovar e seguir ciclo 6») |
 | 6 | v59 a v68 (lote de 10, fluxo novo) | preparado e autorizado pelo responsável em 2026-12-22 («Aprovar e seguir ciclo 6»); entregue pelo tradutor; revisão do lote (2026-12-22): APROVADO PARA FECHAMENTO, os dez, com 178 correções aplicadas pelo revisor; os dez fechados pelo revisor em 2026-12-22, um sermão por commit; aprovado pelo responsável em 2026-12-22 («Aprovar ciclo 7») |
 | 7 | v69 a v78 (lote de 10, fluxo novo) | preparado e autorizado pelo responsável em 2026-12-22 («Aprovar ciclo 7»); entregue pelo tradutor; revisão do lote (2026-12-22): APROVADO PARA FECHAMENTO, os dez, com 126 correções aplicadas pelo revisor; os dez fechados pelo revisor em 2026-12-22, um sermão por commit; aprovado pelo responsável em 2026-12-22 («Aprovar ciclo 8») |
-| 8 | v79 a v85 (lote de 7, fluxo novo) | preparado e autorizado pelo responsável em 2026-12-22 («Aprovar ciclo 8»); entregue pelo tradutor; revisão do lote (2026-12-23): APROVADO PARA FECHAMENTO, os sete, com 79 correções aplicadas pelo revisor; os sete fechados pelo revisor em 2026-12-23 (`portugues/`, `revisao-traducao/`, entradas no diário oficial), um sermão por commit; aguarda a avaliação do responsável |
+| 8 | v79 a v85 (lote de 7, fluxo novo) | preparado e autorizado pelo responsável em 2026-12-22 («Aprovar ciclo 8»); entregue pelo tradutor; revisão do lote (2026-12-23): APROVADO PARA FECHAMENTO, os sete, com 79 correções aplicadas pelo revisor; os sete fechados pelo revisor em 2026-12-23 (`portugues/`, `revisao-traducao/`, entradas no diário oficial), um sermão por commit; aprovado pelo responsável em 2026-12-23 («Aprovar ciclo 9») |
+| 9 | v01 a v04 e os dois textos de abertura da edição de 1893 (lote de 6, fluxo novo) | preparado e autorizado pelo responsável em 2026-12-23 («Aprovar ciclo 9»); com o tradutor |
 
 ## Próxima tarefa
 
-### Ciclo 8 — lote de sete sermões, v79 a v85 (fluxo novo)
+### Ciclo 9 — lote de seis textos: v01 a v04 e os dois textos de abertura da edição de 1893 (fluxo novo)
 
-**Autorizado pelo responsável em 2026-12-22** («Aprovar ciclo 8», em
-resposta à pergunta «O senhor aprova o lote v69 a v78 e autoriza o ciclo 8
-(v79 a v85)?»). Comece pelo v79.
+**Autorizado pelo responsável em 2026-12-23** («Aprovar ciclo 9», em
+resposta à pergunta «O senhor aprova o lote v79 a v85 e autoriza o ciclo 9
+(v01 a v04 e os dois textos de abertura)?»). Comece pelo v01 e traduza os
+quatro sermões na ordem; depois o prefácio (`v00-prefacio-1893`) e, por
+último, as aprovações (`v00-aprovacoes-1893`). Na edição os textos de
+abertura vêm antes, mas os sermões seguem o método de sempre e os textos de
+abertura pedem os pontos 6 a 10 abaixo.
 
-**Situação (2026-12-23):** entregue pelo tradutor, revisado e fechado: os
-sete estão em `portugues/`, com a conferência em `revisao-traducao/` e a
-entrada no diário oficial. A revisão está em «Revisão (lote v79 a v85)», no
-fim deste arquivo, com as lições para o ciclo 9. Com o v85 fecham os 22
-sermões do tomo 4. Faltam v01 a v04 e os dois textos de abertura da edição
-de 1893; o ciclo 9 depende da autorização do responsável.
-
-**Como nos ciclos 4 a 7** (instruções, seções 1, 2, 9 e 11): você traduz os
-sete, sermão por sermão, cada um com commit e push, e para no fim do lote. O
+**Como nos ciclos 4 a 8** (instruções, seções 1, 2, 9 e 11): você traduz os
+seis, um por um, cada um com commit e push, e para no fim do lote. O
 revisor decide as perguntas G, aplica as correções, anota as lições e fecha
-os sermões. Você não responde à revisão.
+os textos. Você não responde à revisão.
 
-- **Tarefa no registro editorial:** 2-17, registrada pelo revisor.
-- **Entregas:** para cada sermão, as mesmas dos ciclos 4 a 7 (rascunho,
+- **Tarefa no registro editorial:** 2-18, registrada pelo revisor.
+- **Entregas:** para cada texto, as mesmas dos ciclos 4 a 8 (rascunho,
   especificação, seção do diário com as partes A a H), com um commit por
-  sermão; `medir-rascunho` sem erro e sem aviso de fórmula, `verificar-espec`
-  e `verificar-diario` em 0, testes com `fail 0`.
-- **Fim do lote:** commit «Vianney 2-17 (oficina): lote v79 a v85 entregue
-  para revisão», push, e pare (instruções, seção 11.8).
+  texto; `medir-rascunho` sem erro e sem aviso de fórmula, `verificar-espec`
+  e `verificar-diario` em 0, testes com `fail 0`. Os dois textos de
+  abertura usam as mesmas ferramentas, com o código do arquivo no lugar do
+  número: `medir-rascunho v00-prefacio-1893`, e assim por diante.
+- **Fim do lote:** commit «Vianney 2-18 (oficina): lote v01 a v04 e textos
+  de abertura entregue para revisão», push, e pare (instruções, seção 11.8).
 
-**Os sete sermões** (fim do tomo 4: o último sermão revisto pela edição de
-1883 e os seis inéditos de 1893; dados contados nos arquivos: palavras dos
-parágrafos e das notas; parênteses dos parágrafos):
+**Os seis textos** (dados contados nos arquivos: palavras dos parágrafos e
+das notas; apóstrofes a um só ouvinte, contadas só onde são vocativo, e
+parênteses, nos parágrafos):
 
-| Sermão | Título | Palavras | § | Notas | «mon ami» | Parênteses |
+| Texto | Título | Palavras | § | Notas | Apóstrofes | Parênteses |
 |---|---|---|---|---|---|---|
-| v79 | Sermão sobre a Extrema-Unção | 5.929 | 29 | 14 (12 de 1893, 2 de 1883) | 2 | 7 |
-| v80 | Sermões inéditos — Sermão sobre o Exame de Consciência | 7.382 | 34 | 16 (1893) | 0 | 0 |
-| v81 | Sermão sobre as Qualidades da Confissão | 6.347 | 22 | 10 (1893) | 4 | 0 |
-| v82 | Sermão sobre o Pecado Mortal | 6.526 | 20 | 22 (1893) | 2 | 0 |
-| v83 | Sermão sobre a Comunhão Indigna | 6.892 | 16 | 14 (1893) | 9 | 0 |
-| v84 | Sermão sobre os Deveres dos Pais | 8.220 | 24 | 14 (1893) | 6 | 0 |
-| v85 | Sermão sobre as Indulgências (incompleto) | 3.548 | 15 | 20 (1893) | 0 | 0 |
+| v01 | Primeiro domingo do Advento, «Sobre o Juízo final» | 6.878 | 26 | 3 (1883) | «mon ami» 1, «mon cher ami» 1 | 17 |
+| v02 | Primeiro domingo do Advento, segundo sermão, «Sobre as verdades eternas» | 7.153 | 28 | 1 (1893) | «pauvre âme» 3 | 0 |
+| v03 | Segundo domingo do Advento, «Sobre o respeito humano» | 5.923 | 25 | 1 (1893) | «mon ami» 15 | 9 |
+| v04 | Quarto domingo do Advento, «Sobre a Satisfação» | 7.263 | 24 | 7 (5 de 1883, 2 de 1893) | 0 | 6 |
+| v00-prefacio-1893 | Prefácio da edição de 1893 | 900 | 11 | 2 (do editor) | 0 | 1 |
+| v00-aprovacoes-1893 | Imprimatur, aprovações e cartas episcopais | 2.532 | 86 | 0 | 0 (cartas: ponto 9) | 1 |
 
-**Lições do ciclo 7:** leia antes de começar as «Lições para o lote
-seguinte», na revisão do lote v69 a v78, no fim deste arquivo. Valem para os
-sete, com as dos ciclos 4 a 6. As que mais pesaram:
+**Lições do ciclo 8:** leia antes de começar as «Lições para o lote
+seguinte», na revisão do lote v79 a v85, no fim deste arquivo. Valem para
+os seis, com as dos ciclos 4 a 7. As que mais pesaram:
 
-1. **A apóstrofe a um só ouvinte abre o «tu»**, não só o «mon ami»: também
-   «ma sœur», «mon frère», «mon enfant», «pauvre âme», «jeune fille», «ma
-   fille», «mon fils». O «vous» do francês depois da apóstrofe vira «tu», até
-   o «M.F.», um plural ou um imperativo ao auditório, ou até o fim da fala.
-   Escapou oito vezes no ciclo 7. Este lote tem muitas: no corpo, v84 tem
-   dez «mon enfant», dois «ma fille» e oito «mon fils»; v83, nove «mon ami»
-   e cinco «mon fils»; v81, quatro «mon ami» e quatro «pauvre âme».
-   Confira cada uma: se o «mon fils» é de um pai num relato, é fala entre
-   personagens, também em «tu».
-2. **«empressement» é «empenho»**, nunca «pressa» (v79 duas vezes, v84).
-3. **«talvez» antes do verbo pede o subjuntivo** (R-v49-03). «peut-être»
-   aparece doze vezes no v81 e dez no v84.
-4. **«seul» e «só»** (R-v63-03): o «só» vai antes do artigo, do possessivo,
-   do demonstrativo ou do nome.
-5. **«en vous-mêmes» é «em vós mesmos»**, nunca «entre vós» (v81).
-6. **Tratamento:** o fiel ao padre, «o senhor» (R-v28-01); o «mon père» do
-   leigo ao padre, «meu padre»; «l’abbé» diante do nome, «o padre» (v77
-   G-07); «M. le curé», «o senhor pároco» (v79).
+1. **A pergunta positiva que a edição fecha com «!» ou com ponto nega**
+   (R-v55-19): ponha o «não» ou guarde a pergunta com o futuro de
+   conjectura («Será mesmo possível…»). Escapou seis vezes no ciclo 8.
+2. **«plutôt que de» + infinitivo é «em vez de»** (R-v43-09); com «sofrer
+   antes», o segundo termo é «do que».
+3. **«il ne faut pas» de proibição é «não se deve»** (R-v42-10).
+4. **Tratamento:** a apóstrofe a um só ouvinte abre o «tu» até o «M.F.»,
+   um plural ou o fim da fala (R-v27-01); os incisos do pregador ao
+   auditório ficam em «vós» dentro do diálogo em «tu» (v83 §15). Este lote
+   tem muitas: v03, quinze «mon ami»; v02, três «pauvre âme».
+5. **Palavras que não são português** («entreprender», «afazeres» por
+   «affaires») e **formas que têm precedente**: verifique com grep antes de
+   escrever «sem precedente» (lição 6 do ciclo 8).
+6. **Os sinais da edição não se trocam**, e o «du moins» não se perde.
 
 **Pontos que pedem atenção (conferidos nos arquivos):**
 
-1. **Os seis inéditos (v80 a v85).** Não estão na edição de 1883: o francês
-   foi conferido só com a transcrição (decisão V1). No cabeçalho de
-   metadados, copie de `portugues/v14.txt` (ou `v17.txt`) a linha
-   `@original` e a linha `@ressalva`, palavra por palavra, trocando só o
-   número do sermão; o resto segue o modelo de sempre (seção 5). Os seis
-   não têm parênteses nem notas de 1883. O que parece erro da transcrição e
-   se lê pelo sentido vai em «Erros da edição lidos pelo sentido», como no
-   v14 e no v17. O v79 é o último sermão revisto pela edição de 1883, com o
-   `@original` de sempre.
-2. **Cabeçalhos.** Uma linha portuguesa por linha francesa, em maiúsculas
-   como a edição:
-   - v79: «SERMÃO» e «SOBRE A EXTREMA-UNÇÃO»;
-   - v80: «SERMÕES INÉDITOS[^1]», «SERMÃO» e «SOBRE O EXAME DE CONSCIÊNCIA»;
-   - v81: «SERMÃO» e «SOBRE AS QUALIDADES DA CONFISSÃO»;
-   - v82: «SERMÃO» e «SOBRE O PECADO MORTAL»;
-   - v83: «SERMÃO» e «SOBRE A COMUNHÃO INDIGNA»;
-   - v84: «SERMÃO» e «SOBRE OS DEVERES DOS PAIS»;
-   - v85: «SERMÃO» e «SOBRE AS INDULGÊNCIAS[^1]».
-
-   A chamada de nota fica no cabeçalho, na mesma linha, como no v14 («Sobre
-   a Penitência[^1]») e no v17.
+1. **Os quatro sermões do Advento (v01 a v04)** são do tomo 1 (ordem 1 a
+   4) e foram revistos pela edição de 1883: `@original` de sempre, «(texto
+   francês revisto pela edição de 1883)», como no `portugues/v05.txt`. Os
+   parênteses de 1883 (v01 dezessete, v03 nove, v04 seis) ficam nos dois
+   lados, bloco por bloco (6.5).
+2. **Cabeçalhos.** Uma linha portuguesa por linha francesa, com a caixa da
+   edição:
+   - v01: «PRIMEIRO DOMINGO DO ADVENTO» e «Sobre o Juízo final»;
+   - v02: «PRIMEIRO DOMINGO DO ADVENTO», «(Segundo Sermão)» e «Sobre as
+     verdades eternas», como o v06 («(Segundo Sermão)[^1]»);
+   - v03: «SEGUNDO DOMINGO DO ADVENTO» e «Sobre o respeito humano»;
+   - v04: «QUARTO DOMINGO DO ADVENTO» e «Sobre a Satisfação», o título já
+     citado na nota 1 do v85.
 3. **Epígrafes.** O latim fica letra por letra; a linha portuguesa traduz a
-   linha francesa, com o tratamento que ela dá (ponto 2 do ciclo 7); os
-   salmos com a numeração da edição (Vulgata):
-   - v79, «(Ps. XL, 4.)» → «(Sl 40,4)»; «vous avez, ô Dieu, changé» é
-     oração a Deus, em «vós»;
-   - v80, «ascondit» e o hífen de «conse-quetur» ficam como estão: a
-     decisão V19 da Etapa 1 os manteve e registrou. Registre em «O que ficou
-     como a edição dá». «(Prov. XXVIII, 13.)» → «(Pr 28,13)»;
-   - v81, «(S. Luc, XV, 18.)» → «(Lc 15,18)»; «Mon père, j’ai péché contre
-     le ciel et contre vous» em «vós», como a linha francesa dá, como no v39;
-   - v82, «Vœ» fica (V19); «(Lament. V, 16.)» → «(Lm 5,16)»;
-   - v83, «(Ez. XVIII, 6.)» → «(Ez 18,6)», como a edição dá. O texto citado
-     é o de Ez 18,4 e 18,20, o que não foi conferido num texto bíblico:
-     registre em «O que ficou como a edição dá»;
-   - v84, «(Eph., VI, 6.)» → «(Ef 6,6)», como a edição dá. O texto citado é
-     o de Ef 6,4, o que também não foi conferido; «correctione» fica letra
-     por letra;
-   - v85 não tem epígrafe: o bloco não existe no francês e não existe no
-     português.
-4. **Notas do editor no cabeçalho** (1893), traduzidas inteiras:
-   - v80 nota 1: os dois sermões inéditos do tomo 1 vão com os títulos já
-     traduzidos, «Sobre a Penitência» (v14) e «Sobre a esmola» (v17);
-   - v85 nota 1: «Sur la Satisfaction, t. Ier, et Sur les Indulgences,
-     ibid.» → «Sobre a Satisfação, t. I, e Sobre as Indulgências, ibid.»
-     (v04 e v16, ambos do tomo 1).
-5. **Notas que remetem a outro sermão ou a outro tomo** (1893): v83 nota 3
-   («Trait déjà rapporté au t. II.»), nota 7 e nota 14 («le Sermon Sur les
-   Péchés cachés en confession, t.II»). Traduza; o sermão citado vai com o
-   título traduzido do v44, «Sobre os pecados escondidos na confissão», e o
-   «t.II» fica como a edição dá. «Trait» → «Traço», como no v72 e no v77.
-6. **Notas que explicam uma palavra do texto:** v79 nota 3 (1883,
-   «Épargné, évité.»), v80 notas 6, 13 e 14, v81 nota 2, v82 nota 5
-   («Dothan.»), v83 nota 12, v84 notas 4, 7, 8, 10 e 12, v85 notas 5, 10 e
-   18. Traduza a nota e deixe o texto ao pé da letra, como no ciclo 7 (v70
-   nota 10, v75 nota 15).
-7. **Notas longas do editor ou do Santo**, traduzidas inteiras: v79 notas
-   11 e 13 (com o latim do Ritual entre aspas, que fica), v79 nota 12
-   (1883); v82 notas 4 e 6, que corrigem o relato do Santo; v83 notas 1, 4
-   e 6; v84 nota 9; v85 notas 2, 8 e 20. A assinatura «(Note du Saint)»
-   (v80 notas 15 e 16, v81 nota 10, v84 nota 13) → «(Nota do Santo)», com o
-   ponto onde a edição o põe, como no v27 e no v64.
-8. **Notas de Ribadeneira.** v82 nota 21, «RIBADENARIA, à la fête de ces
-   saints.», é só de nome e ocasião: fica em francês, com a grafia da
-   edição, como as de nome e data (ponto 5 do ciclo 5). v84 nota 11, «Saint
-   Jean l’Evangéliste. RIBADENERIA, au 27 décembre.»: a frase se traduz e a
-   referência fica, como no v63 nota 12 e no v68 nota 11.
-9. **v85: o tratado de Collomb.** «Voir le Traité des Indulgences de M.
-   l’Abbé Collomb.» (nota 4): o título da obra fica como a edição dá, e
-   «M. l’Abbé Collomb» → «o padre Collomb» (v77 G-07); nas notas 6, 7, 17
-   e 19, «M. Collomb» é o mesmo autor e vai «o padre Collomb». O sermão é
-   incompleto (nota 1) e acaba como a edição o deixa.
-10. **Referências nas notas.** Normalizam-se no padrão brasileiro, com
-    «Ibid.» como no v65 nota 10, e o latim das notas fica letra por letra.
-    Uma tem forma estranha e fica como a edição dá, com a sua pergunta G:
-    v80 nota 2 («II Reg. XI, X 1.»).
+   linha francesa:
+   - v01 tem quatro linhas: o latim, duas linhas francesas (a segunda
+     continua a primeira) e a referência. Traduza cada linha francesa na
+     sua linha. O francês diz «le Fils de Dieu» onde o latim diz «Filium
+     hominis»: traduza o francês, «o Filho de Deus», e registre em «O que
+     ficou como a edição dá». «(S. Luc, XXI, 27.)» → «(Lc 21,27)»;
+   - v02: «(Eccli., VII, 40.)» → «(Eclo 7,40)»;
+   - v03 tem duas linhas: o latim e a linha francesa com a referência no
+     fim, na mesma linha, como a edição: «… escândalo. (Mt 11,6)».
+     «scandatizatus» fica letra por letra (a primeira linha não muda); não
+     há registro dessa grafia na Etapa 1: registre em «O que ficou como a
+     edição dá»;
+   - v04: a linha francesa não tem ponto final e fica sem ele, como a
+     edição; «(S. Luc, III, 8.)» → «(Lc 3,8)».
+4. **Notas dos sermões**, traduzidas inteiras; o latim das notas fica letra
+   por letra:
+   - v01 notas 1 a 3 (1883), do editor, com citações entre aspas;
+     «Jonas, c. II, v. 6.» → «Jn 2,6.»;
+   - v02 nota 1 (1893): «L’Échelle sainte, cinquième degré.»: o título da
+     obra fica como a edição dá, como «Vie des Pères du désert» (v79 nota 6)
+     e «Traité des Indulgences» (v85 nota 4), e o resto se traduz;
+   - v03 nota 1 (1893): «Conf. lib. II, c. II, 7.» fica como a edição dá,
+     como as outras remissões às Confissões nos sermões fechados;
+   - v04 notas 1, 2, 3, 6 e 7 (1883): a nota 3 explica a palavra «jeûne»
+     do texto (traduza a nota e deixe o texto ao pé da letra, ponto 6 do
+     ciclo 8); as notas 6 e 7, sobre as ladainhas e as suas indulgências,
+     com os nomes das ladainhas em português. Notas 4 e 5 (1893):
+     «Dan. IV, 24.» → «Dn 4,24.» e «Luc. VII, 47.» → «Lc 7,47.».
+5. **Tratamento nos sermões:** v03 tem quinze «mon ami», todos vocativos;
+   confira cada um, com o começo e o fim do trecho em «tu». No v01, «Mon
+   ami» e «mon cher ami» (este na fala de uma personagem a outra, «lui
+   disait-il») também abrem o «tu»; as duas «jeune fille» do v01 não são
+   vocativo. No v02, três das cinco «pauvre âme» são vocativo.
+6. **Os dois textos de abertura: cabeçalho de metadados.** Não são
+   sermões: o francês não tem `@tomo` nem `@ordem-no-tomo`, e o português
+   também não tem. As ferramentas e os testes valem para qualquer arquivo
+   de `portugues/` e exigem `@sermao` com o código do arquivo. Use, para o
+   prefácio (para as aprovações, troque o código e a descrição):
+
+   ```
+   @sermao v00-prefacio-1893
+   @lingua pt-BR
+   @original frances/v00-prefacio-1893.txt (prefácio da edição de 1893: texto francês da transcrição, sem revisão pela edição de 1883)
+   @traducao tradução do projeto Santa Homilia, feita do francês (Etapa 2, tarefa 2-18, AAAA-MM-DD); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+   @conferencia segunda leitura com o francês, parágrafo a parágrafo, e verificação automática: revisao-traducao/v00-prefacio-1893.json
+   @ressalva Texto da edição de 1893, conferido só com a transcrição. Se aparecer uma digitalização da edição de 1893, conferir o francês e, se ele mudar, refazer a conferência desta tradução.
+   ```
+
+   Em `AAAA-MM-DD`, a data do dia. Para as aprovações, a descrição do
+   `@original` é «imprimatur,
+   aprovações e cartas episcopais da edição de 1893». As notas do prefácio
+   são `@nota 1` e `@nota 2`, sem a origem: o português repete as chaves do
+   francês. A seção do diário começa com `## v00-prefacio-1893 — ` (e
+   `## v00-aprovacoes-1893 — `).
+7. **O prefácio.** O editor fala na 1ª pessoa do plural. «le Saint Curé
+   d’Ars» → «o Santo Cura d’Ars» (a verificação das fórmulas não pede
+   «pároco» em «curé d’Ars»); sem «d’Ars», «le saint Curé» → «o santo
+   Pároco», porque aí a fórmula «curé» → «pároco» vale (prefácio §8; nas
+   cartas, também); «le Saint» → «o Santo»; «serviteur de Dieu»
+   → «servo de Deus». «M.» ou «Monsieur» diante do nome de um padre →
+   «o padre», como «M. Collomb» → «o padre Collomb» (v85): «M. Vianney» →
+   «o padre Vianney»; «feu Monsieur Dubois, curé de Fareins» → «o falecido
+   padre Dubois, pároco de Fareins». «le R. P. Monnin» → «o R. P. Monnin»,
+   como «o R. P. Bouix» num sermão fechado. As citações de Monnin (§4) e
+   da Escritura (§10) ficam entre aspas, sem referência, como a edição. A
+   nota 1 tem o latim do processo, letra por letra, e «1er procès : Tém.»
+   se traduz com abreviatura portuguesa; a nota 2 se traduz inteira. No
+   §11, a data: «34ème anniversaire» → «34º aniversário».
+8. **As aprovações: estrutura.** São 86 parágrafos curtos: títulos, lugares
+   e datas, vocativos, o corpo das cartas e as assinaturas, cada um no seu
+   bloco, como a edição. O cabeçalho tem quatro linhas: «IMPRIMATUR.» e
+   «Lugduni, die 8 septembris 1893.» ficam em latim, letra por letra; «J.
+   DÉCHELETTE,» fica; «VIC. GÉN.» → «VIG. GER.». Os títulos em maiúsculas,
+   como a edição («APPROBATION» → «APROVAÇÃO»; «LETTRES ÉPISCOPALES.» →
+   «CARTAS EPISCOPAIS.»). As datas na forma portuguesa: «Lyon, le 26
+   septembre 1893.» → «Lyon, 26 de setembro de 1893.»; «le 1er décembre» →
+   «1º de dezembro». O que a transcrição traz errado e se lê pelo sentido
+   («ARCHEVÉCHÉ» por «ARCHEVÊCHÉ», «Gard. GUIBERT» por «Card. GUIBERT») vai
+   em «Erros da edição lidos pelo sentido».
+9. **As aprovações: tratamento.** Decisão do revisor para este lote: nas
+   cartas, o «vous» do autor ao destinatário é «vós», o tratamento de
+   cortesia da correspondência formal, também depois de «Mon cher ami» e
+   de «Cher confrère». A carta não é fala de relato, e a regra da
+   apóstrofe (R-v27-01) não se aplica. Os vocativos, com a caixa da edição:
+   «Monsieur et cher Archiprêtre» → «Senhor e caro Arcipreste»; «Monsieur
+   l’Archiprêtre» → «Senhor Arcipreste»; «Monsieur le Curé» → «Senhor
+   Pároco»; «Monsieur l’Abbé» → «Senhor Padre»; «Mon cher ami» → «Meu caro
+   amigo»; «Cher confrère» → «Caro confrade»; «Messieurs et bien chers
+   Confrères» → «Senhores e muito caros Confrades». «Monseigneur», dito do
+   bispo sem nome (§84), → «o senhor Bispo», como no v16.
+10. **As aprovações: nomes, cargos e lugares.** Os nomes das pessoas e as
+    assinaturas ficam como a edição os imprime, com os prenomes em francês
+    e os sobrenomes em maiúsculas («PIERRE,», «BENOIT-MARIE,», «L.
+    GUIOL.»). Os cargos se traduzem, com a abreviatura portuguesa quando a
+    edição abrevia: «Arch. de Lyon et de Vienne.» → «Arceb. de Lyon e de
+    Vienne.»; «Archevêque» → «Arcebispo»; «Évêque» → «Bispo»; «S. Ém. le
+    cardinal» → «S. Em.ª o cardeal»; «Mgr» → «Mons.», como «Mons. Bougaud»
+    e «Mons. de Ségur» nas notas fechadas; «M. ICARD» e «Monsieur le
+    chanoine TOCCANIER» seguem o ponto 7 («o padre ICARD», «o senhor
+    cônego TOCCANIER»). Lugares: a forma portuguesa quando já está nos
+    sermões fechados («Genebra», «Friburgo»); os outros como a edição
+    («Lyon», «Reims», «Nîmes», «Montpellier», «Lausanne», «Vienne»). «en
+    N.-S.» → «em N. S.»; «en Notre-Seigneur» → «em Nosso Senhor». Nos
+    parágrafos de uma ou duas linhas, os avisos de razão e de frases são
+    esperados: examine cada um, como sempre. O que não estiver aqui vai
+    para as perguntas G.
 
 ## Ciclos concluídos
 
@@ -831,6 +870,148 @@ dez, com as dos ciclos 4 e 5. As que mais pesaram:
    ficam como a edição dá, cada uma com a sua pergunta G: v70 nota 21
    («Ibid, 31. II, 9.») e v74 nota 6 («Ibid. XV.»), que segue uma nota de
    comentário com «II REG. XXIV» no meio.
+
+### Ciclo 8 (concluído) — lote de sete sermões, v79 a v85 (fluxo novo)
+
+**Autorizado pelo responsável em 2026-12-22** («Aprovar ciclo 8», em
+resposta à pergunta «O senhor aprova o lote v69 a v78 e autoriza o ciclo 8
+(v79 a v85)?»). Comece pelo v79.
+
+**Situação (2026-12-23):** entregue pelo tradutor, revisado e fechado: os
+sete estão em `portugues/`, com a conferência em `revisao-traducao/` e a
+entrada no diário oficial. A revisão está em «Revisão (lote v79 a v85)», no
+fim deste arquivo, com as lições para o ciclo 9. Com o v85 fecham os 22
+sermões do tomo 4. Faltam v01 a v04 e os dois textos de abertura da edição
+de 1893; o ciclo 9 depende da autorização do responsável.
+
+**Como nos ciclos 4 a 7** (instruções, seções 1, 2, 9 e 11): você traduz os
+sete, sermão por sermão, cada um com commit e push, e para no fim do lote. O
+revisor decide as perguntas G, aplica as correções, anota as lições e fecha
+os sermões. Você não responde à revisão.
+
+- **Tarefa no registro editorial:** 2-17, registrada pelo revisor.
+- **Entregas:** para cada sermão, as mesmas dos ciclos 4 a 7 (rascunho,
+  especificação, seção do diário com as partes A a H), com um commit por
+  sermão; `medir-rascunho` sem erro e sem aviso de fórmula, `verificar-espec`
+  e `verificar-diario` em 0, testes com `fail 0`.
+- **Fim do lote:** commit «Vianney 2-17 (oficina): lote v79 a v85 entregue
+  para revisão», push, e pare (instruções, seção 11.8).
+
+**Os sete sermões** (fim do tomo 4: o último sermão revisto pela edição de
+1883 e os seis inéditos de 1893; dados contados nos arquivos: palavras dos
+parágrafos e das notas; parênteses dos parágrafos):
+
+| Sermão | Título | Palavras | § | Notas | «mon ami» | Parênteses |
+|---|---|---|---|---|---|---|
+| v79 | Sermão sobre a Extrema-Unção | 5.929 | 29 | 14 (12 de 1893, 2 de 1883) | 2 | 7 |
+| v80 | Sermões inéditos — Sermão sobre o Exame de Consciência | 7.382 | 34 | 16 (1893) | 0 | 0 |
+| v81 | Sermão sobre as Qualidades da Confissão | 6.347 | 22 | 10 (1893) | 4 | 0 |
+| v82 | Sermão sobre o Pecado Mortal | 6.526 | 20 | 22 (1893) | 2 | 0 |
+| v83 | Sermão sobre a Comunhão Indigna | 6.892 | 16 | 14 (1893) | 9 | 0 |
+| v84 | Sermão sobre os Deveres dos Pais | 8.220 | 24 | 14 (1893) | 6 | 0 |
+| v85 | Sermão sobre as Indulgências (incompleto) | 3.548 | 15 | 20 (1893) | 0 | 0 |
+
+**Lições do ciclo 7:** leia antes de começar as «Lições para o lote
+seguinte», na revisão do lote v69 a v78, no fim deste arquivo. Valem para os
+sete, com as dos ciclos 4 a 6. As que mais pesaram:
+
+1. **A apóstrofe a um só ouvinte abre o «tu»**, não só o «mon ami»: também
+   «ma sœur», «mon frère», «mon enfant», «pauvre âme», «jeune fille», «ma
+   fille», «mon fils». O «vous» do francês depois da apóstrofe vira «tu», até
+   o «M.F.», um plural ou um imperativo ao auditório, ou até o fim da fala.
+   Escapou oito vezes no ciclo 7. Este lote tem muitas: no corpo, v84 tem
+   dez «mon enfant», dois «ma fille» e oito «mon fils»; v83, nove «mon ami»
+   e cinco «mon fils»; v81, quatro «mon ami» e quatro «pauvre âme».
+   Confira cada uma: se o «mon fils» é de um pai num relato, é fala entre
+   personagens, também em «tu».
+2. **«empressement» é «empenho»**, nunca «pressa» (v79 duas vezes, v84).
+3. **«talvez» antes do verbo pede o subjuntivo** (R-v49-03). «peut-être»
+   aparece doze vezes no v81 e dez no v84.
+4. **«seul» e «só»** (R-v63-03): o «só» vai antes do artigo, do possessivo,
+   do demonstrativo ou do nome.
+5. **«en vous-mêmes» é «em vós mesmos»**, nunca «entre vós» (v81).
+6. **Tratamento:** o fiel ao padre, «o senhor» (R-v28-01); o «mon père» do
+   leigo ao padre, «meu padre»; «l’abbé» diante do nome, «o padre» (v77
+   G-07); «M. le curé», «o senhor pároco» (v79).
+
+**Pontos que pedem atenção (conferidos nos arquivos):**
+
+1. **Os seis inéditos (v80 a v85).** Não estão na edição de 1883: o francês
+   foi conferido só com a transcrição (decisão V1). No cabeçalho de
+   metadados, copie de `portugues/v14.txt` (ou `v17.txt`) a linha
+   `@original` e a linha `@ressalva`, palavra por palavra, trocando só o
+   número do sermão; o resto segue o modelo de sempre (seção 5). Os seis
+   não têm parênteses nem notas de 1883. O que parece erro da transcrição e
+   se lê pelo sentido vai em «Erros da edição lidos pelo sentido», como no
+   v14 e no v17. O v79 é o último sermão revisto pela edição de 1883, com o
+   `@original` de sempre.
+2. **Cabeçalhos.** Uma linha portuguesa por linha francesa, em maiúsculas
+   como a edição:
+   - v79: «SERMÃO» e «SOBRE A EXTREMA-UNÇÃO»;
+   - v80: «SERMÕES INÉDITOS[^1]», «SERMÃO» e «SOBRE O EXAME DE CONSCIÊNCIA»;
+   - v81: «SERMÃO» e «SOBRE AS QUALIDADES DA CONFISSÃO»;
+   - v82: «SERMÃO» e «SOBRE O PECADO MORTAL»;
+   - v83: «SERMÃO» e «SOBRE A COMUNHÃO INDIGNA»;
+   - v84: «SERMÃO» e «SOBRE OS DEVERES DOS PAIS»;
+   - v85: «SERMÃO» e «SOBRE AS INDULGÊNCIAS[^1]».
+
+   A chamada de nota fica no cabeçalho, na mesma linha, como no v14 («Sobre
+   a Penitência[^1]») e no v17.
+3. **Epígrafes.** O latim fica letra por letra; a linha portuguesa traduz a
+   linha francesa, com o tratamento que ela dá (ponto 2 do ciclo 7); os
+   salmos com a numeração da edição (Vulgata):
+   - v79, «(Ps. XL, 4.)» → «(Sl 40,4)»; «vous avez, ô Dieu, changé» é
+     oração a Deus, em «vós»;
+   - v80, «ascondit» e o hífen de «conse-quetur» ficam como estão: a
+     decisão V19 da Etapa 1 os manteve e registrou. Registre em «O que ficou
+     como a edição dá». «(Prov. XXVIII, 13.)» → «(Pr 28,13)»;
+   - v81, «(S. Luc, XV, 18.)» → «(Lc 15,18)»; «Mon père, j’ai péché contre
+     le ciel et contre vous» em «vós», como a linha francesa dá, como no v39;
+   - v82, «Vœ» fica (V19); «(Lament. V, 16.)» → «(Lm 5,16)»;
+   - v83, «(Ez. XVIII, 6.)» → «(Ez 18,6)», como a edição dá. O texto citado
+     é o de Ez 18,4 e 18,20, o que não foi conferido num texto bíblico:
+     registre em «O que ficou como a edição dá»;
+   - v84, «(Eph., VI, 6.)» → «(Ef 6,6)», como a edição dá. O texto citado é
+     o de Ef 6,4, o que também não foi conferido; «correctione» fica letra
+     por letra;
+   - v85 não tem epígrafe: o bloco não existe no francês e não existe no
+     português.
+4. **Notas do editor no cabeçalho** (1893), traduzidas inteiras:
+   - v80 nota 1: os dois sermões inéditos do tomo 1 vão com os títulos já
+     traduzidos, «Sobre a Penitência» (v14) e «Sobre a esmola» (v17);
+   - v85 nota 1: «Sur la Satisfaction, t. Ier, et Sur les Indulgences,
+     ibid.» → «Sobre a Satisfação, t. I, e Sobre as Indulgências, ibid.»
+     (v04 e v16, ambos do tomo 1).
+5. **Notas que remetem a outro sermão ou a outro tomo** (1893): v83 nota 3
+   («Trait déjà rapporté au t. II.»), nota 7 e nota 14 («le Sermon Sur les
+   Péchés cachés en confession, t.II»). Traduza; o sermão citado vai com o
+   título traduzido do v44, «Sobre os pecados escondidos na confissão», e o
+   «t.II» fica como a edição dá. «Trait» → «Traço», como no v72 e no v77.
+6. **Notas que explicam uma palavra do texto:** v79 nota 3 (1883,
+   «Épargné, évité.»), v80 notas 6, 13 e 14, v81 nota 2, v82 nota 5
+   («Dothan.»), v83 nota 12, v84 notas 4, 7, 8, 10 e 12, v85 notas 5, 10 e
+   18. Traduza a nota e deixe o texto ao pé da letra, como no ciclo 7 (v70
+   nota 10, v75 nota 15).
+7. **Notas longas do editor ou do Santo**, traduzidas inteiras: v79 notas
+   11 e 13 (com o latim do Ritual entre aspas, que fica), v79 nota 12
+   (1883); v82 notas 4 e 6, que corrigem o relato do Santo; v83 notas 1, 4
+   e 6; v84 nota 9; v85 notas 2, 8 e 20. A assinatura «(Note du Saint)»
+   (v80 notas 15 e 16, v81 nota 10, v84 nota 13) → «(Nota do Santo)», com o
+   ponto onde a edição o põe, como no v27 e no v64.
+8. **Notas de Ribadeneira.** v82 nota 21, «RIBADENARIA, à la fête de ces
+   saints.», é só de nome e ocasião: fica em francês, com a grafia da
+   edição, como as de nome e data (ponto 5 do ciclo 5). v84 nota 11, «Saint
+   Jean l’Evangéliste. RIBADENERIA, au 27 décembre.»: a frase se traduz e a
+   referência fica, como no v63 nota 12 e no v68 nota 11.
+9. **v85: o tratado de Collomb.** «Voir le Traité des Indulgences de M.
+   l’Abbé Collomb.» (nota 4): o título da obra fica como a edição dá, e
+   «M. l’Abbé Collomb» → «o padre Collomb» (v77 G-07); nas notas 6, 7, 17
+   e 19, «M. Collomb» é o mesmo autor e vai «o padre Collomb». O sermão é
+   incompleto (nota 1) e acaba como a edição o deixa.
+10. **Referências nas notas.** Normalizam-se no padrão brasileiro, com
+    «Ibid.» como no v65 nota 10, e o latim das notas fica letra por letra.
+    Uma tem forma estranha e fica como a edição dá, com a sua pergunta G:
+    v80 nota 2 («II Reg. XI, X 1.»).
 
 ## Revisões
 
