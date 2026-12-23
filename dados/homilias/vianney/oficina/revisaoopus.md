@@ -4142,7 +4142,7 @@ sermões, contra 126 em dez. Doze das 15 do v85 são uma só decisão, a forma
 do ordinal «1º» (G-13). As lições do ciclo 7 pegaram: nenhuma correção de
 «empressement», de «en vous-mêmes» nem do «tout» advérbio. As correções se
 concentram em quatro pontos, que viram as lições abaixo: a pergunta
-positiva que 1883 fecha com «!» ou com ponto e que, em português, virou
+positiva que a edição fecha com «!» ou com ponto e que, em português, virou
 afirmação (seis correções, três no v82); o «plutôt que de» com
 infinitivo (quatro); o «il ne faut pas» de proibição vertido «não é preciso» (três); e
 os decalques e palavras que não são português («entreprender»,
@@ -4169,7 +4169,11 @@ antes da aplicação, e o v82 e o v85 ficam com o «de», como o v16. No
 motivo de R-v81-07, o precedente citado foi conferido com grep e acertado
 («um pecado maior» está no v33 e no v34). Na pergunta G-22 do v81, o
 tradutor diz ter reduzido a um os dois espaços da edição; o rascunho tem
-os dois, como a edição, e nada muda.
+os dois, como a edição, e nada muda. Depois do registro da revisão, o
+revisor acertou quatro motivos (R-v81-02, R-v82-03, R-v83-15, R-v84-10) e
+duas lições (1 e 9) que diziam «1883»: os sermões v80 a v85 são inéditos
+da edição de 1893 e não estão na de 1883, e a regra vale para a edição de
+que o sermão é traduzido.
 
 **O que ficou como a edição dá.** As epígrafes cujo texto está noutro
 versículo: v83 «(Ez 18,6)», com o texto em Ez 18,4 e 18,20; v84 «(Ef 6,6)»,
@@ -4186,7 +4190,7 @@ G de seu sermão.
 Valem para o ciclo 9, se o responsável o autorizar, e não substituem as dos
 ciclos 4 a 7. Os exemplos são deste lote.
 
-1. **A pergunta positiva que 1883 fecha com «!» ou com ponto nega**
+1. **A pergunta positiva que a edição fecha com «!» ou com ponto nega**
    (R-v55-19). Quando o português perde a forma de pergunta, a frase vira
    afirmação e diz o contrário: «poderíamos cometê-lo com prazer; … poderíamos
    viver tranquilos!» por «pourrions-nous le commettre avec plaisir ; …
@@ -4246,7 +4250,7 @@ ciclos 4 a 7. Os exemplos são deste lote.
    - com a forma em «-s», «repreendei-los», não «repreendeis-os» (v84
      §12);
    - «já não a ouviram queixar-se», com o pronome (v84 §18).
-9. **Os sinais de 1883 não se trocam:** a pergunta «a-t-on jamais vu… ?»
+9. **Os sinais da edição não se trocam:** a pergunta «a-t-on jamais vu… ?»
    fica pergunta, «já se viu alguma vez… ?» (v83 §15, como o v29), e não
    afirmação com ponto; o ponto da edição não vira «!» (v84 §21); a nota
    do editor não ganha dois-pontos que não tem (v85 nota 2).
@@ -4356,7 +4360,7 @@ ciclos 4 a 7. Os exemplos são deste lote.
 **Correções aplicadas pelo revisor (14):**
 
 - **R-v81-01** (§1): «nem a vós como meu pai, pois vos desprezei tão horrivelmente; mas serei feliz demais se quiserdes pôr-me no número dos vossos servos.» → «nem a ti como meu pai, pois te desprezei tão horrivelmente; mas serei feliz demais se te dignares pôr-me no número dos teus servos.». G-01: na fala do filho pródigo ao pai, dentro do sermão, o «vous» a uma só pessoa é «tu» (R-v33-01, o mesmo pródigo; v32, «que fazes? Pequei contra o céu e diante de ti»); a epígrafe, versículo citado, fica em «vós» como a linha francesa (v39). «si vous voulez bien» é «dignar-se».
-- **R-v81-02** (§3): «Mas olhemos essa humilhação com os olhos da fé: é uma coisa muito penosa trocar» → «Mas olhemos essa humilhação com os olhos da fé: não é uma coisa muito penosa trocar». «est-ce une chose bien pénible que de changer… !»: a pergunta positiva que 1883 fecha com «!» nega (R-v55-19); sem a pergunta e sem o «não», o português afirmava que a troca é penosa.
+- **R-v81-02** (§3): «Mas olhemos essa humilhação com os olhos da fé: é uma coisa muito penosa trocar» → «Mas olhemos essa humilhação com os olhos da fé: não é uma coisa muito penosa trocar». «est-ce une chose bien pénible que de changer… !»: a pergunta positiva que a edição fecha com «!» nega (R-v55-19); sem a pergunta e sem o «não», o português afirmava que a troca é penosa.
 - **R-v81-03** (§4): «ponde, por favor, uma guarda» → «ponde, se vos apraz, uma guarda». «s’il vous plaît» dito a Deus → «se vos apraz» (R-v50-05; 6.2). O «por favor» do §6, dito ao confessor, fica.
 - **R-v81-04** (§6): «e eu receio descobrir as chagas» → «e eu recearia descobrir as chagas». «et moi je craindrais»: o condicional do francês faz a pergunta indignada; o presente afirma um receio que o penitente tem.
 - **R-v81-05** (§6): «Se não vos sentis a coragem de declarar» → «Se não vos sentis com coragem de declarar». «si vous ne vous sentez pas le courage»: em português «sentir-se com coragem»; «sentir-se a coragem» é decalque.
@@ -4404,7 +4408,7 @@ ciclos 4 a 7. Os exemplos são deste lote.
 
 - **R-v82-01** (§1): «ousarei eu entreprender falar-vos» → «ousarei eu empreender falar-vos». «entreprendre» é «empreender»; «entreprender» não existe em português.
 - **R-v82-02** (§1): «é querer entreprender destruir» → «é querer empreender destruir». O mesmo «entreprendre» → «empreender».
-- **R-v82-03** (§1): «poderíamos cometê-lo com prazer; e, depois de o ter cometido, poderíamos viver tranquilos!» → «não poderíamos cometê-lo com prazer; e, depois de o ter cometido, não poderíamos viver tranquilos!». «pourrions-nous le commettre… pourrions-nous vivre tranquilles !»: a pergunta positiva que 1883 fecha com «!» nega (R-v55-19); sem a inversão nem o «não», o português afirmava que se poderia pecar com prazer.
+- **R-v82-03** (§1): «poderíamos cometê-lo com prazer; e, depois de o ter cometido, poderíamos viver tranquilos!» → «não poderíamos cometê-lo com prazer; e, depois de o ter cometido, não poderíamos viver tranquilos!». «pourrions-nous le commettre… pourrions-nous vivre tranquilles !»: a pergunta positiva que a edição fecha com «!» nega (R-v55-19); sem a inversão nem o «não», o português afirmava que se poderia pecar com prazer.
 - **R-v82-04** (§3): «Podemos, meus irmãos, imaginar uma malícia mais negra» → «Não podemos, meus irmãos, imaginar uma malícia mais negra». «Pouvons-nous… nous figurer une plus noire malice… !»: a pergunta positiva fechada com «!» nega (R-v55-19).
 - **R-v82-05** (§4): «É bem possível que uma vil criatura ouse revoltar-se» → «Será mesmo possível que uma vil criatura ouse revoltar-se». «Est-il bien possible qu’une vile créature ose…» fecha com ponto: a pergunta positiva sem interrogação nega (R-v55-19); «É bem possível» afirmava o contrário. O futuro de conjectura guarda o espanto sem pôr o «?» que a edição não traz.
 - **R-v82-06** (§18): «de tormentos a cometer um só» → «de tormentos do que cometer um só». «elle souffrirait plutôt tout… que d’en commettre un seul»: com «sofreria antes», o segundo termo pede «do que»; o «a» só serve com «preferir» (R-v45-11).
@@ -4453,7 +4457,7 @@ ciclos 4 a 7. Os exemplos são deste lote.
 - **R-v83-12** (§14): «Conta-se, por São Godofredo, que era bispo de Amiens, que tinha proibido» → «Conta São Godofredo, que era bispo de Amiens, que tinha proibido». «Il est rapporté par saint Godefroi»: com o autor do relato, «Conta X que», como no v30 («Conta o Papa Pio II que») e no v39 («Conta São João Clímaco que»).
 - **R-v83-13** (§15): «– Quê? diz-te o demônio» → «– Quê? vos diz o demônio». G-19: «vous dit le démon» e «lui dites-vous» são do pregador aos ouvintes, a quem acabou de falar no plural («lorsque vous êtes si aveugles et si téméraires»); o «tu» fica só na fala do pecador ao demônio («Prepara-te… vinga-te»).
 - **R-v83-14** (§15): «– É, lhe dizes, o meu coração.» → «– É, lhe dizeis, o meu coração.». A mesma razão da correção anterior.
-- **R-v83-15** (§15): «mas jamais se viu fazer os criminosos comerem a sua sentença de condenação e, dessa sorte, da sua condenação e deles mesmos não fazer senão uma só coisa.» → «mas já se viu alguma vez fazer os criminosos comerem a sua sentença de condenação e, dessa sorte, da sua condenação e deles mesmos não fazer senão uma só coisa?». «a-t-on jamais vu… ?»: 1883 dá a pergunta, com «?»; o rascunho fizera dela afirmação e trocara o sinal. «Já se viu alguma vez», como no v29.
+- **R-v83-15** (§15): «mas jamais se viu fazer os criminosos comerem a sua sentença de condenação e, dessa sorte, da sua condenação e deles mesmos não fazer senão uma só coisa.» → «mas já se viu alguma vez fazer os criminosos comerem a sua sentença de condenação e, dessa sorte, da sua condenação e deles mesmos não fazer senão uma só coisa?». «a-t-on jamais vu… ?»: a edição dá a pergunta, com «?»; o rascunho fizera dela afirmação e trocara o sinal. «Já se viu alguma vez», como no v29.
 - **R-v83-16** (§15): «Meu Deus, é bem possível conhecer o seu estado» → «Meu Deus, será mesmo possível conhecer o seu estado». «est-il bien possible… sortir.» fecha com ponto: a pergunta positiva sem interrogação nega (R-v55-19); o futuro de conjectura guarda o espanto, como no v82.
 
 **Veredito:** APROVADO PARA FECHAMENTO.
@@ -4490,7 +4494,7 @@ ciclos 4 a 7. Os exemplos são deste lote.
 - **R-v84-07** (§18): «Meu Deus, perdoai-me, por favor.» → «Meu Deus, perdoai-me, se vos apraz.». «s’il vous plaît» dito a Deus → «se vos apraz» (R-v50-05).
 - **R-v84-08** (§18): «já não se ouviu queixar-se» → «já não a ouviram queixar-se». «on ne l’entendit plus se plaindre»: faltava o pronome da mulher.
 - **R-v84-09** (§19): «entre as equevilas[^12]» → «entre o cisco[^12]». G-23: «equevilas» não é português; o texto leva a palavra mais próxima e a nota 12 («As varreduras.») a explica, como no v62 («nabal», «vencilho»).
-- **R-v84-10** (§21): «que não cessam de vomitar-vos em cima!» → «que não cessam de vomitar-vos em cima.». 1883 fecha a frase com ponto; o «!» não está na edição.
+- **R-v84-10** (§21): «que não cessam de vomitar-vos em cima!» → «que não cessam de vomitar-vos em cima.». A edição fecha a frase com ponto; o «!» não está nela.
 - **R-v84-11** (§22): «Tu mesmo deves pedir a Deus que abençoe a tua correção» → «Vós mesmos deveis pedir a Deus que abençoe a vossa correção». «Vous-mêmes, vous devez»: o plural «vous-mêmes» devolve ao «vós» (R-v27-01).
 
 **Veredito:** APROVADO PARA FECHAMENTO.
