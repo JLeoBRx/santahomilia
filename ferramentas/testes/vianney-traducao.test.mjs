@@ -47,7 +47,7 @@ const FORMULAS = [
   ['«Hélas» → «Ai,»', re('<hélas>'), re('<ai,')],
   ['«Eh bien» → «Pois bem,»', re('<eh bien>'), re('<pois bem,')],
   ['«Eh quoi» → «Como,»', re('<eh quoi>'), re('<como[,!]')],
-  ['«gros péché» → «pecado grave»', re('<gros(?:ses)? péchés?'), re('<pecados? (?:mortal |mortais )?graves?>|<graves? pecados?')],
+  ['«gros péché» → «pecado grave»', re('<gros(?:ses)? péchés?'), re('<pecados? (?:mortal |mortais |mais )?graves?>|<graves? pecados?')],
   ['«cabaret» → «taberna»', re('<cabarets?>'), re('<tabernas?>')],
   ['«curé» → «pároco»', re('<curés?>(?! d’Ars)'), re('<párocos?>')],
   ['«Il est rapporté» → «Conta-se»', re('<il est rapporté>'), re('<conta(?:-se)?>|<se conta>')],
@@ -122,6 +122,7 @@ describe('Vianney, Etapa 2: tradução portuguesa', () => {
     assert.deepEqual(formulas('paragrafo', 'Hélas ! Eh bien ! Eh quoi ! un gros péché mortel ; il est rapporté par le Pape ; le Vénérable curé d’Ars',
       'Ai, pois bem, Como! um pecado mortal grave; conta o Papa; o Venerável cura d’Ars'), []);
     assert.deepEqual(formulas('epigrafe', 'Hélas !', 'Ai!'), []);
+    assert.deepEqual(formulas('paragrafo', 'un plus gros péché', 'um pecado mais grave'), []); // comparativo (v81, G-09)
   });
 
   for (const cod of PT) {

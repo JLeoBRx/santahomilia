@@ -68,7 +68,7 @@ FORMULAS = (
     ('«Hélas» → «Ai,»', re.compile(r'\bhélas\b', re.I), re.compile(r'\bai,', re.I)),
     ('«Eh bien» → «Pois bem,»', re.compile(r'\beh bien\b', re.I), re.compile(r'\bpois bem,', re.I)),
     ('«Eh quoi» → «Como,»', re.compile(r'\beh quoi\b', re.I), re.compile(r'\bcomo[,!]', re.I)),
-    ('«gros péché» → «pecado grave»', re.compile(r'\bgros(?:ses)? péchés?', re.I), re.compile(r'\bpecados? (?:mortal |mortais )?graves?\b|\bgraves? pecados?', re.I)),
+    ('«gros péché» → «pecado grave»', re.compile(r'\bgros(?:ses)? péchés?', re.I), re.compile(r'\bpecados? (?:mortal |mortais |mais )?graves?\b|\bgraves? pecados?', re.I)),
     ('«cabaret» → «taberna»', re.compile(r'\bcabarets?\b', re.I), re.compile(r'\btabernas?\b', re.I)),
     ('«curé» → «pároco»', re.compile(r'\bcurés?\b(?! d’Ars)', re.I), re.compile(r'\bpárocos?\b', re.I)),
     ('«Il est rapporté» → «Conta-se»', re.compile(r'\bil est rapporté\b', re.I), re.compile(r'\bconta(?:-se)?\b|\bse conta\b', re.I)),

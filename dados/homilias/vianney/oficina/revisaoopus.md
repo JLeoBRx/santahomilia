@@ -4159,7 +4159,13 @@ a mesma anotação: v83 nº 20 (R-v83-12) e v85 nº 14 e 15 (R-v85-08, -13). Um
 exame de aviso foi acrescentado pelo revisor: no v81, «paragrafo 10:
 fórmula», porque o comparativo «um pecado mais grave» (R-v81-09) tem a forma
 fixa «pecado grave» com o «mais» no meio, que a busca não reconhece. Com
-isso, `medir-rascunho` sem erro e `verificar-espec` em 0 nos sete.
+isso, `medir-rascunho` sem erro e `verificar-espec` em 0 nos sete. No
+fechamento do v81, o teste oficial das fórmulas fixas acusou o mesmo
+comparativo, que o exame não cobria (os commits do v81 e do v82 foram
+feitos com esse teste falhando). A busca da ferramenta e a do teste
+passaram a aceitar «pecado mais grave», com um caso de teste, e o exame
+saiu da especificação e da conferência do v81, porque o aviso deixou de
+existir.
 
 **Correção antes da aplicação.** Na primeira redação, o revisor propôs no
 v82 §12 «abreviada em 40 anos» por «abreviada de 40 anos». Ao ler o v85,

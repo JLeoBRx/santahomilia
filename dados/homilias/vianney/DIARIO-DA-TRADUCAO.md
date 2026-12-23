@@ -5303,9 +5303,10 @@ conclui no §22.
   é proibição (§7; R-v81-06; R-v42-10); e «relegá-las», com o pronome das
   moças da frase anterior (§18; R-v81-12).
 - **Avisos.** Três de frases (§3, §12, §20) e um de algarismos (§2), com
-  exame escrito; um de fórmula fixa (§10), pelo «mais» no meio de «um pecado
-  mais grave» (R-v81-09), com exame escrito pelo revisor. Nenhuma frase
-  omitida.
+  exame escrito. Nenhuma frase omitida. O comparativo «um pecado mais grave»
+  (§10; R-v81-09) contém a forma fixa «pecado grave»; no fechamento, a
+  verificação das fórmulas fixas passou a aceitá-lo, e o aviso que ele dava
+  deixou de existir.
 
 ## v82 — Sermão sobre o pecado mortal
 

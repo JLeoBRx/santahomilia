@@ -283,10 +283,6 @@
   }
  ],
  "avisos_examinados": {
-  "paragrafo 10: fórmula": {
-   "aviso": "fórmulas fixas (6.3): «gros péché» → «pecado grave» (1 no francês, 0 na tradução)",
-   "exame": "O francês tem «est un plus gros péché qu’un jour d’œuvre»; o comparativo fica «é um pecado mais grave do que num dia de trabalho» (R-v81-09, do revisor). A forma fixa «pecado grave» está nele; a busca só não reconhece o «mais» do comparativo entre as duas palavras."
-  },
   "paragrafo 12: frases": {
    "aviso": "frases 17 no francês, 15 na tradução",
    "exame": "Contei as frases dos dois lados: o francês tem 17 e a tradução 15. A diferença vem dos dois «Hélas !» do parágrafo («Hélas ! M.F., combien de ceux…» e «Hélas ! que de damnés !»), que em português ficam «Ai, …» ligados à frase seguinte. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
