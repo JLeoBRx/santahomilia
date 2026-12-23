@@ -5376,3 +5376,74 @@ da paz, a escravidão ao demônio, a inimizade com Deus e a perda do céu
   a edição não põe (§4; R-v82-05).
 - **Avisos.** Três de frases (§1, §3, §8), com exame escrito. Nenhuma frase
   omitida.
+
+## v83 — Sermão sobre a comunhão indigna
+
+Tarefa 2-17, 23/12/2026. Conferência: `revisao-traducao/v83.json`. Do lote
+de sete (v79 a v85) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo revisor e
+revisão em `oficina/revisaoopus.md`. Cerca de 6.900 palavras no francês
+(parágrafos e notas), em 16 parágrafos e 14 notas, todas de 1893. Do
+sacrilégio, o maior dos crimes (§1), o sermão mostra a grandeza do
+sacrilégio, com o milagre de Bolsena, a traição de Judas e a censura de
+Jesus aos que o recebem indignamente (§2–§11), e os castigos que ele atrai
+(§12–§15); conclui no §16.
+
+- **Inédito.** Sermão inédito da edição de 1893, que não está na de 1883: o
+  francês de partida foi conferido só com a transcrição (decisão V1). O
+  cabeçalho da tradução diz isso em `@original` e traz a mesma `@ressalva`
+  de v14 e v17: se aparecer uma digitalização da edição de 1893, conferir o
+  francês e, se ele mudar, refazer a conferência da tradução. Sem parênteses
+  de 1883, porque o sermão não está nessa edição.
+- **Cabeçalho e epígrafe.** Duas linhas, como a edição: «SERMÃO» e «SOBRE A
+  COMUNHÃO INDIGNA». O latim letra por letra; a linha francesa → «A alma que
+  pecar, morrerá.»; a referência → «(Ez 18,6)», como a edição dá, embora a
+  frase seja a de Ez 18,4 e 18,20 (G-01).
+- **Tratamento.** «Vós» ao auditório. Os «mon ami», os «mon fils» e o «mon
+  âme» abrem o «tu» (R-v27-01): Jesus a Judas e ao comungante (§4, §8; G-06,
+  G-12), até os plurais marcados, «ingrats», «M.F.», que devolvem o «vós».
+  No §15 o «tu» fica na fala do pecador ao demônio, «Prepara-te… vinga-te»,
+  e os incisos do pregador aos ouvintes voltam ao «vós»: «vos diz o
+  demônio», «lhe dizeis» (R-v83-13, -14; G-19). O «malheureux» de «Si vous
+  êtes coupables, malheureux» é plural, «infelizes» (§11; R-v83-08, G-13).
+- **O que ficou como a edição dá.** A fala de São Paulo no §1 e a do profeta
+  no §9 sem aspas (G-02); a troca «huile»/«eau» do §6; os anacolutos do §4 e
+  do §10, com a frase sem verbo principal ao pé da letra (G-04); «contado
+  por um judeu» no §14; «Traço» e «t. II» nas notas 3 e 14 (G-24), como no
+  v72 e no v77.
+- **Erros da edição lidos pelo sentido.** «II» lido «Il» (§14); «Quoi ‘.»
+  lido «Quoi !» (§8; G-11); a vírgula antes de «Il ne faudrait donc point»,
+  lida como ponto (§13); «sans bien vous examiner ce que» lido «sans bien
+  examiner ce que» (§15); os hífens de fim de linha («Com-bien»,
+  «cru-cifié», «l’espé-rance»).
+- **Vocabulário.** «Hé !» → «Eh!», como no v17 (§5, §11; R-v83-02, -07;
+  G-08); «tout Dieu qu’il est» → «por mais Deus que seja», concessivo, como
+  no v29 e no v31 (§9; R-v83-04); «tremblez que… ne viennent» → «tremei de
+  que… venham», sem o «ne» expletivo, como no v08 (§11; R-v83-09); «Il est
+  rapporté par saint Godefroi» → «Conta São Godofredo», como no v30 e no v39
+  (§14; R-v83-12); «plutôt mille fois que de le commettre» → «em vez de
+  cometê-lo» (§13; R-v83-10; R-v43-09); «Il ne faudrait donc point… oser»,
+  proibição, → «Não se deveria» (§13; R-v83-11; R-v42-10); «horribilidade»
+  (G-03); «comungante» (G-05); «Santo Sepulcro» (G-07); «Quê!» (G-11); «Hé
+  quoi !» → «Como,»; «Fête-Dieu» → «Corpus Christi»; «Table sainte» → «Mesa
+  santa».
+- **Notas.** As referências no padrão brasileiro («Lc 22,48.», «Jo 10,32.»,
+  «1Cor 11,29.», «1Cor 2,8.», «1Cor 11.»); a nota 9 com o salmo em latim,
+  letra por letra; as notas 1, 4 e 6, do Santo, e as notas 2, 7 e 12, do
+  editor, traduzidas; a nota 14, que remete ao sermão «Sobre os pecados
+  escondidos na confissão», com o título do v44 (G-27); o ponto final das
+  notas como na nota 11 do v82 (G-25, G-26). As referências não foram
+  conferidas contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; dezesseis correções do revisor, todas na conferência (16
+  mudanças, 27 dúvidas): as acima, mais «se tivésseis tido», hipótese e não
+  fato (§1; R-v83-01); «vos tínheis tornado» (§8; R-v83-03); o «ao menos» de
+  «du moins» (§10; R-v83-05); o futuro «poreis» (§11; R-v83-06); a pergunta
+  «a-t-on jamais vu… ?», que a edição dá com «?», → «já se viu alguma vez…
+  ?», como no v29 (§15; R-v83-15); e as perguntas positivas que a edição
+  fecha com «!» ou com ponto e que negam, com o futuro de conjectura,
+  «haverá alguma coisa» (§5; R-v83-02) e «será mesmo possível» (§15;
+  R-v83-16; R-v55-19).
+- **Avisos.** Sete de frases (§1, §2, §5, §8, §11, §14, §15), com exame
+  escrito. Nenhuma frase omitida.
