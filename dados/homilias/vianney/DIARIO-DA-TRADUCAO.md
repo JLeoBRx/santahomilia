@@ -5106,3 +5106,66 @@ Espírito Santo (§12–§27); fecha com uma oração (§28).
   tradutor; quinze correções do revisor, todas na conferência (15 mudanças,
   24 dúvidas): as acima. Fecha o lote.
 - **Avisos.** Um de frases (§2), com exame escrito. Nenhuma frase omitida.
+
+## v79 — Sermão sobre a Extrema-Unção
+
+Tarefa 2-17, 23/12/2026. Conferência: `revisao-traducao/v79.json`. Do lote
+de sete (v79 a v85) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo revisor e
+revisão em `oficina/revisaoopus.md`. Cerca de 5.900 palavras no francês
+(parágrafos e notas), em 29 parágrafos e 14 notas (12 de 1893 e 2 de 1883).
+Do empenho de Deus em nos acompanhar com a sua misericórdia até a hora da
+morte (§1–§3), o sermão mostra as vantagens da Extrema-Unção (§4–§13), as
+faltas que se cometem a respeito dela (§14–§19) e as disposições para
+recebê-la: o estado de graça, a resignação e a paciência (§20–§29). É o
+último do tomo 4 revisto pela edição de 1883; os seis seguintes são os
+inéditos de 1893.
+
+- **Cabeçalho e epígrafe.** Duas linhas, como a edição: «SERMÃO» e «SOBRE A
+  EXTREMA-UNÇÃO». O latim letra por letra; a linha francesa traduzida, com a
+  oração a Deus em «vós», «vós, ó Deus, mudastes a sua cama» (G-01); a
+  referência → «(Sl 40,4)».
+- **Tratamento.** «Vós» ao auditório e em todas as orações. «Tu» nas falas
+  de relato a uma só pessoa: a menina ao pai (§18), porque a filha ao pai
+  não está entre as deferências de 6.2 (G-12); o moribundo, do «mon ami» até
+  o fim da fala, «não esperes… pede a Deus» (§23; R-v27-01, G-16); o
+  sacerdote ao moribundo (§24), o padre a um fiel, como no v63 e no v69
+  (G-17). «Monsieur le curé» → «o senhor pároco»; «mes enfants» e «mes amis»
+  são plurais, em «vós».
+- **Parênteses de 1883.** Sete, nos dois lados, bloco por bloco: «(dever)»
+  (§3), «(a Deus)» (§6), «(receber os)» e «(o doente)» (§18), «(mortal)»
+  (§20), «(venha)» (§22) e «(digamos)» (§24).
+- **O que ficou como a edição dá.** «Ecl 5.» na nota 1 (G-03) e «Ibid,
+  26,39.», com a vírgula, na nota 10 (G-21); «convalvit» no latim da nota 11
+  (V19; G-22); as aspas do §26 e do §27, que a edição abre sem fechar; a
+  vírgula e a maiúscula de «bem feita, Esses ouvidos» (§25); a nota 6 com o
+  título «Vie des Pères du désert».
+- **Erros da edição lidos pelo sentido.** «II veut bien» lido «Il veut bien»
+  (§1; G-02); «vous-mômes» lido «vous-mêmes» (§17; G-10); «laissons-là» lido
+  «laissons-la» (§25).
+- **Vocabulário.** «non comme une punition» → «não como uma punição», com
+  «castigo» para o «châtiment» que vem depois (§3; R-v79-01); «l’huile
+  d’olives» → «o óleo de oliva» (§8; R-v79-02); «se sont trouvés mieux» →
+  «sentiram-se melhor» (§11; R-v79-03); «par lesquels» → «pelos quais» (§24;
+  R-v79-05); «tous les plis et replis» → «todas as suas dobras e redobras»
+  (§27; R-v79-06); «ces deux ou trois rangs de collerettes» → «essas duas ou
+  três fileiras de golas» (§28; R-v79-07); «óleo santo» (G-06); «as suas
+  botas estão engraxadas», a expressão popular do doente já ungido (G-11);
+  «tocha» (G-20); «patrões e patroas» (G-09); «Hélas !» → «Ai,»; «Eh bien !»
+  → «Pois bem,».
+- **Notas.** As de 1893 com as referências no padrão brasileiro («Tg
+  5,14-15.», «Gn 8,11.», «1Pd 5,8.», «Mt 26,38.», «Ibid. 27,46.»); a nota 14
+  com o latim de Sofonias letra por letra e «Sf 1,12.» (G-23); as notas 11 e
+  13, longas, traduzidas inteiras, com o latim fora da tradução; as duas de
+  1883 traduzidas: a nota 3, «Poupado, evitado.», que explica a palavra do
+  §6, que fica ao pé da letra (G-05), e a nota 12, em que o editor diz ter
+  atenuado algumas expressões do Venerável. As referências não foram
+  conferidas contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; sete correções do revisor, todas na conferência (7 mudanças, 24
+  dúvidas): as acima, mais «Não devemos, porém, deixar-nos levar ao
+  desespero», porque «Il ne faut pas cependant se laisser aller» é proibição
+  (§20; R-v79-04; R-v42-10).
+- **Avisos.** Dois de frases (§6, §16) e um de palavra francesa (nota 6),
+  pelo título da obra, com exame escrito. Nenhuma frase omitida.
