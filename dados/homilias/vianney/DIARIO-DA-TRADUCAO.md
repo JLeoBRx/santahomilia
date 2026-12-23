@@ -5905,3 +5905,76 @@ Belley (§10); fecha com o lugar e a data, 4 de agosto de 1893 (§11).
   tradutor; cinco correções do revisor, todas na conferência (5 mudanças, 28
   dúvidas): as acima.
 - **Avisos.** A medição não deu aviso algum. Nenhuma frase omitida.
+
+## v00-aprovacoes-1893 — Imprimatur, aprovações e cartas episcopais da edição de 1893
+
+Tarefa 2-18, 23/12/2026. Conferência:
+`revisao-traducao/v00-aprovacoes-1893.json`. Do lote de seis (v01 a v04 e os
+dois textos de abertura da edição de 1893) da oficina de tradução
+(`oficina/`), no fluxo novo: primeira redação, especificação e diário de
+cada escolha do modelo tradutor (`oficina/diariologSonnet.md`); decisões,
+correções aplicadas pelo revisor e revisão em `oficina/revisaoopus.md`.
+Cerca de 2.500 palavras no francês (parágrafos e notas), em 86 parágrafos e
+nenhuma nota. Depois do imprimatur de Lyon (cabeçalho), o texto traz a
+aprovação do arcebispo de Lyon a esta edição, de 26 de setembro de 1893
+(§1–§9), a aprovação da primeira edição pelo cardeal Caverot, de 1882
+(§10–§15), e as cartas episcopais (§16–§86): dos cardeais Guibert,
+Langénieux e Mermillod, dos bispos Besson e de Cabrières, de Mons. Guiol, do
+padre Icard e do cônego Toccanier, pároco d’Ars.
+
+- **Texto de abertura.** Não é sermão: na edição de 1893 vem antes dos
+  sermões, e não está na de 1883. O francês de partida foi conferido só com
+  o texto de trabalho. O cabeçalho de metadados vai sem `@tomo` e sem
+  `@ordem-no-tomo`, com a ressalva do texto de 1893 (ponto 6 da preparação
+  do ciclo 9). Sem parênteses de 1883.
+- **Cabeçalho.** Quatro linhas: «IMPRIMATUR.» e «Lugduni, die 8 septembris
+  1893.» em latim, letra por letra; «J. DÉCHELETTE,»; «VIC. GÉN.» → «VIG.
+  GER.» (G-01). Sem epígrafe.
+- **Tratamento.** Cartas formais: o «vous» do autor ao destinatário vai em
+  «vós», também depois de «Mon cher ami» e «Cher confrère» (ponto 9 da
+  preparação); a fala de Montalembert a Chocarne, citada, também (§45;
+  G-13). Os vocativos com a caixa da edição: «SENHOR E CARO ARCIPRESTE,»,
+  «SENHOR PÁROCO,», «SENHOR PADRE,», «MEU CARO AMIGO,», «CARO CONFRADE,».
+  «Monsieur votre frère» → «o senhor vosso irmão» (G-20); «Monseigneur» → «o
+  senhor Bispo» (§84; G-23).
+- **Formas do Santo e dos cargos.** «le Saint Curé d’Ars» → «o Santo Cura
+  d’Ars» (G-04); «curé d’Ars», o cargo, → «pároco d’Ars» (G-05); «les
+  Sermons du Saint Monsieur Vianney» → «os Sermões do santo padre Vianney»,
+  com o nome logo depois (§28; G-07); «Archiprêtre» → «Arcipreste» (G-03);
+  «Mgr» → «Mons.» (G-11); «L’abbé TOCCANIER» → «O padre TOCCANIER» (G-24).
+- **Parênteses.** Um só, do original, no §48: «(não é dado a todos elevar-se
+  a esse grau de santidade)».
+- **O que ficou como a edição dá.** Os prenomes em francês e os sobrenomes
+  em maiúsculas nas assinaturas («PIERRE,», «BENOIT-MARIE,», «GASPARD,»,
+  «LOUIS,», «MARIE-ANATOLE,»); «R.-P. Monnin» (§47; G-16); a vírgula final
+  da data de Friburgo (§34); o fragmento «E muito caro em Nosso Senhor.»
+  como bloco à parte (§75; G-22); as datas sem o «le» (G-25); os nomes
+  próprios (G-26).
+- **Erros da edição lidos pelo sentido.** «ARCHEVÉCHÉ» do §2 lido
+  «ARCHEVÊCHÉ», como no §11, → «ARCEBISPADO» (G-02); «Gard. GUIBERT» lido
+  «Card. GUIBERT» (§23); o ponto indevido de «scrupuleuse. fidélité» (§47);
+  a vírgula depois de «Sermons», que não passa (§56; G-18); a pontuação que
+  falta antes de «c’est le motif», lida como «;» (§84; G-23).
+- **Vocabulário.** «l’assurance de mes sentiments» → «a certeza dos meus
+  sentimentos», a fórmula das cartas (§22, §38, §50, §70;
+  R-v00-aprovacoes-1893-02, -08, -11, -12); «félicitations» → «felicitações»
+  (§29, §37; -04, -06); «auditeurs étrangers» → «ouvintes de fora», os de
+  fora da paróquia (§29; -03); «Veuillez en agréer l’expression» → «Queirais
+  aceitar a expressão delas», que retoma as felicitações (§30; -05, G-08);
+  «y éclatent» → «aí resplandecem», nos volumes (§37; -07); «d’embraser nos
+  cœurs de l’amour» → «abrase os nossos corações do amor» (§6; -01); «par
+  défaut d’incapacité» → «por defeito de incapacidade», que guarda as
+  palavras da carta (§46; -10, G-14); «Vicente de Paulo» (G-10); «São
+  Sulpício» (G-21); «prédicas» (G-15); «Notre-Seigneur» → «Nosso Senhor»;
+  «S. Ém.» → «S. Em.ª».
+- **Tempo e modo.** «Je vous l’avouerai aussi» → «Confessar-vos-ei também»,
+  com o futuro do francês (§45; -09); o «on» na 3ª pessoa do plural (G-19).
+- **Notas.** Nenhuma. Nem o tradutor nem o revisor conferiram o latim de São
+  Bernardo (§37) com um texto aberto (G-28).
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; doze correções do revisor, todas na conferência (12 mudanças, 34
+  dúvidas): as acima. Com «a expressão delas», o aviso de razão de palavras
+  do §30 deixou de existir, e o exame saiu da especificação.
+- **Avisos.** Sete de razão de palavras (§10, §14, §27, §55, §57, §74, §86),
+  pelos parágrafos curtos, e um de palavra francesa (§37), com exame
+  escrito. Nenhuma frase omitida.

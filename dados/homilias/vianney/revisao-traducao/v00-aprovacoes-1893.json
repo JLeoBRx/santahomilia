@@ -1,0 +1,1792 @@
+{
+ "_leia": "Conferência da tradução de um sermão (Etapa 2): a segunda leitura com o francês, as mudanças que ela fez, as dúvidas de tradução e o exame de cada aviso da verificação automática (traducao.py). Os hashes amarram o registro aos dois textos: se um mudar, a conferência tem de ser refeita.",
+ "sermao": "v00-aprovacoes-1893",
+ "tarefa": "2-18",
+ "data": "2026-12-23",
+ "original": "frances/v00-aprovacoes-1893.txt",
+ "traducao": "portugues/v00-aprovacoes-1893.txt",
+ "sha256_original": "2ead34e1af181e0b5f550f5facf145d0cd7106ccac98d409a4e26b3988e1a62b",
+ "sha256_traducao": "8de95e2c2f7bddd8b124ffad4568ec571a402c674e9d80cac05aa7e1785aec63",
+ "como": "Tradução e segunda leitura do projeto (inteligência artificial), parágrafo a parágrafo, ao lado do francês; verificação automática com traducao.py. Não substitui revisão humana independente.",
+ "paragrafos_conferidos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  78,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  86
+ ],
+ "notas_conferidas": [],
+ "mudancas_na_segunda_leitura": [
+  {
+   "bloco": "paragrafo 6",
+   "antes": "que abrase os nossos corações no amor e na dedicação que animavam",
+   "depois": "que abrase os nossos corações do amor e da dedicação que animavam",
+   "motivo": "R-v00-aprovacoes-1893-01 (revisor): «d’embraser nos cœurs de l’amour et du dévouement»: «abrasar de», a regência do francês e a do português («abrasado de amor»)."
+  },
+  {
+   "bloco": "paragrafo 22",
+   "antes": "a segurança dos meus sentimentos",
+   "depois": "a certeza dos meus sentimentos",
+   "motivo": "R-v00-aprovacoes-1893-02 (revisor): «l’assurance de mes sentiments»: na fórmula de carta, «a certeza»; «segurança» não tem esse sentido."
+  },
+  {
+   "bloco": "paragrafo 29",
+   "antes": "e junto aos ouvintes estrangeiros que atraía",
+   "depois": "e junto aos ouvintes de fora que atraía",
+   "motivo": "R-v00-aprovacoes-1893-03 (revisor): «auditeurs étrangers»: os de fora da paróquia, atraídos pela fama do santo; «estrangeiros» diria de outro país."
+  },
+  {
+   "bloco": "paragrafo 29",
+   "antes": "e os nossos sinceros cumprimentos.",
+   "depois": "e as nossas sinceras felicitações.",
+   "motivo": "R-v00-aprovacoes-1893-04 (revisor): «nos sincères félicitations»: «felicitações»; «cumprimentos» são saudações."
+  },
+  {
+   "bloco": "paragrafo 30",
+   "antes": "Queirais aceitá-la, Senhor Pároco,",
+   "depois": "Queirais aceitar a expressão delas, Senhor Pároco,",
+   "motivo": "R-v00-aprovacoes-1893-05 (revisor): G-08: «Veuillez en agréer l’expression»: o «-la» não tinha a que se referir; «a expressão delas» retoma as felicitações do parágrafo anterior."
+  },
+  {
+   "bloco": "paragrafo 37",
+   "antes": "os meus agradecimentos e os meus cumprimentos",
+   "depois": "os meus agradecimentos e as minhas felicitações",
+   "motivo": "R-v00-aprovacoes-1893-06 (revisor): «mes félicitations»: «felicitações»."
+  },
+  {
+   "bloco": "paragrafo 37",
+   "antes": "As qualidades que reclamava São Bernardo nele resplandecem",
+   "depois": "As qualidades que reclamava São Bernardo aí resplandecem",
+   "motivo": "R-v00-aprovacoes-1893-07 (revisor): «Les qualités que réclamait saint Bernard y éclatent»: o «y» são os volumes (os sermões), não o santo."
+  },
+  {
+   "bloco": "paragrafo 38",
+   "antes": "a segurança dos meus sentimentos reconhecidos",
+   "depois": "a certeza dos meus sentimentos reconhecidos",
+   "motivo": "R-v00-aprovacoes-1893-08 (revisor): «l’assurance»: como no §22."
+  },
+  {
+   "bloco": "paragrafo 45",
+   "antes": "Confesso-vos também, Senhor Padre,",
+   "depois": "Confessar-vos-ei também, Senhor Padre,",
+   "motivo": "R-v00-aprovacoes-1893-09 (revisor): «Je vous l’avouerai aussi»: o futuro do francês (lição 7 do ciclo 8)."
+  },
+  {
+   "bloco": "paragrafo 46",
+   "antes": "por falta de capacidade",
+   "depois": "por defeito de incapacidade",
+   "motivo": "R-v00-aprovacoes-1893-10 (revisor): G-14: a alternativa guarda as palavras da carta e faz sentido em português («por defeito de», por causa da falha de); «falta de capacidade» emendava o texto do bispo."
+  },
+  {
+   "bloco": "paragrafo 50",
+   "antes": "a segurança dos meus sentimentos mais afetuosos",
+   "depois": "a certeza dos meus sentimentos mais afetuosos",
+   "motivo": "R-v00-aprovacoes-1893-11 (revisor): «l’assurance»: como no §22."
+  },
+  {
+   "bloco": "paragrafo 70",
+   "antes": "a nova segurança da minha muito afetuosa dedicação",
+   "depois": "a nova certeza da minha muito afetuosa dedicação",
+   "motivo": "R-v00-aprovacoes-1893-12 (revisor): «la nouvelle assurance»: como no §22."
+  }
+ ],
+ "duvidas_de_traducao": [
+  {
+   "bloco": "cabecalho",
+   "frances": "VIC. GÉN.",
+   "traducao": "VIG. GER.",
+   "nota": "«Vicaire général» abreviado; alternativa: «VIC. GER.»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "ARCHEVÉCHÉ de LYON",
+   "traducao": "ARCEBISPADO de LYON",
+   "nota": "«ARCHEVÉCHÉ» (transcrição) lido «ARCHEVÊCHÉ»; «Arcebispado» sem precedente; alternativa: «ARQUIDIOCESE de LYON»"
+  },
+  {
+   "bloco": "paragrafo 4",
+   "frances": "MONSIEUR ET CHER ARCHIPRÊTRE,",
+   "traducao": "SENHOR E CARO ARCIPRESTE,",
+   "nota": "«Arcipreste» sem precedente; alternativa: «Arcipreste» mantido em francês"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "du Saint Curé d’Ars",
+   "traducao": "do Santo Cura d’Ars",
+   "nota": "ponto 7; alternativa: «Santo Pároco d’Ars»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "l’expression de mes sentiments affectueux et dévoués en N.-S.",
+   "traducao": "a expressão dos meus sentimentos afetuosos e dedicados em N. S.",
+   "nota": "«N.-S.» → «N. S.»; alternativa: «em Nosso Senhor» por extenso"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "Arch. de Lyon et de Vienne.",
+   "traducao": "Arceb. de Lyon e de Vienne.",
+   "nota": "«Arch.» → «Arceb.»; alternativa: «Arcebispo de Lyon e de Vienne»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "curé d’Ars",
+   "traducao": "pároco d’Ars",
+   "nota": "«curé d’Ars» sem «Saint» → «pároco d’Ars»; alternativa: «cura d’Ars»"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "frances": "Mais on n’a jamais parlé de son éloquence.",
+   "traducao": "Mas nunca falaram da sua eloquência.",
+   "nota": "«on» → 3ª plural; alternativa: «nunca se falou»"
+  },
+  {
+   "bloco": "paragrafo 28",
+   "frances": "Sermons du Saint Monsieur Vianney",
+   "traducao": "Sermões do santo padre Vianney",
+   "nota": "«Saint Monsieur Vianney» → «santo padre Vianney»; alternativa: «Santo Vianney» (sem «padre», para não lembrar o Papa)"
+  },
+  {
+   "bloco": "paragrafo 29",
+   "frances": "le Vén. Curé d’Ars",
+   "traducao": "o Ven. Cura d’Ars",
+   "nota": "«Vén.» → «Ven.»; alternativa: «Venerável»"
+  },
+  {
+   "bloco": "paragrafo 30",
+   "frances": "Veuillez en agréer l’expression",
+   "traducao": "Queirais aceitar a expressão dela",
+   "nota": "«Queirais aceitá-la»; alternativa: «Dignai-vos aceitá-la» [«traducao» acertada por R-v00-aprovacoes-1893-05]"
+  },
+  {
+   "bloco": "paragrafo 33",
+   "frances": "évêque de Lausanne et Genève",
+   "traducao": "bispo de Lausanne e Genebra",
+   "nota": "«Genève» → «Genebra» (v68); «Lausanne» como a edição; alternativa: «Lausana»"
+  },
+  {
+   "bloco": "paragrafo 37",
+   "frances": "Lucere et ardere multum est",
+   "traducao": "Lucere et ardere multum est",
+   "nota": "latim letra por letra, sem tradução"
+  },
+  {
+   "bloco": "paragrafo 37",
+   "frances": "saint Vincent de Paul et de saint Alphonse Liguori",
+   "traducao": "São Vicente de Paulo e de Santo Afonso de Ligório",
+   "nota": "«Vicente de Paulo» sem precedente; «Afonso de Ligório» (v16, v33, v67); alternativa: «São Vicente»"
+  },
+  {
+   "bloco": "paragrafo 37",
+   "frances": "Sans préjuger en rien les décisions du Saint-Siège sur le Saint Monsieur Vianney",
+   "traducao": "Sem prejulgar em nada as decisões da Santa Sé sobre o santo padre Vianney",
+   "nota": "«Saint-Siège» → «Santa Sé»"
+  },
+  {
+   "bloco": "paragrafo 41",
+   "frances": "Lettre de Mgr BESSON, évêque de Nîmes.",
+   "traducao": "Carta de Mons. BESSON, bispo de Nîmes.",
+   "nota": "«Mgr» → «Mons.»; alternativa: «Dom»"
+  },
+  {
+   "bloco": "paragrafo 45",
+   "frances": "Monsieur le comte de Montalembert, faisant connaître au R. P. Chocarne son avis sur la Vie intime et religieuse du R. P. Lacordaire",
+   "traducao": "O senhor conde de Montalembert, dando a conhecer ao R. P. Chocarne o seu parecer sobre a Vida íntima e religiosa do R. P. Lacordaire",
+   "nota": "título da obra traduzido; alternativa: título em francês"
+  },
+  {
+   "bloco": "paragrafo 45",
+   "frances": "Vous m’avez montré tout un côté de la vie du grand Religieux",
+   "traducao": "Mostrastes-me todo um lado da vida do grande Religioso",
+   "nota": "a fala de Montalembert a Chocarne em «vós»; alternativa: «tu»"
+  },
+  {
+   "bloco": "paragrafo 46",
+   "frances": "pour défaut d’incapacité",
+   "traducao": "por defeito de incapacidade",
+   "nota": "«défaut d’incapacité» (dupla negação) lido pelo sentido; alternativa: «por defeito de incapacidade» [«traducao» acertada por R-v00-aprovacoes-1893-10]"
+  },
+  {
+   "bloco": "paragrafo 47",
+   "frances": "il emploie avec une scrupuleuse. fidélité",
+   "traducao": "emprega com escrupulosa fidelidade",
+   "nota": "o ponto indevido depois de «scrupuleuse» não passa para o português"
+  },
+  {
+   "bloco": "paragrafo 47",
+   "frances": "il compose ses prônes",
+   "traducao": "compõe as suas prédicas",
+   "nota": "«prônes» → «prédicas», como o prefácio; alternativa: «homilias»"
+  },
+  {
+   "bloco": "paragrafo 47",
+   "frances": "dit son biographe, le R.-P. Monnin",
+   "traducao": "diz o seu biógrafo, o R.-P. Monnin",
+   "nota": "«R.-P.» como a edição; alternativa: «R. P.»"
+  },
+  {
+   "bloco": "paragrafo 48",
+   "frances": "je ne dis pas autant de curés d’Ars",
+   "traducao": "não digo tantos curas d’Ars",
+   "nota": "plural genérico: «curas d’Ars»; alternativa: «párocos como o d’Ars»"
+  },
+  {
+   "bloco": "paragrafo 49",
+   "frances": "l’humilité du Saint curé d’Ars aurait voulu les condamner",
+   "traducao": "a humildade do santo Cura d’Ars os teria querido condenar",
+   "nota": "«Saint curé d’Ars» → «santo Cura d’Ars»"
+  },
+  {
+   "bloco": "paragrafo 56",
+   "frances": "Sermons, du Saint Curé d’Ars",
+   "traducao": "Sermões do Santo Cura d’Ars",
+   "nota": "a vírgula depois de «Sermons» não passa para o português"
+  },
+  {
+   "bloco": "paragrafo 60",
+   "frances": "peut-être apprendra-t-on à l’imiter",
+   "traducao": "talvez aprendam a imitá-lo",
+   "nota": "«on» → 3ª plural, sem «se» + oblíquo; alternativa: «talvez se aprenda a imitá-lo» (não aceita pelas instruções)"
+  },
+  {
+   "bloco": "paragrafo 62",
+   "frances": "faire agréer à Monsieur votre frère",
+   "traducao": "fazer aceitar ao senhor vosso irmão",
+   "nota": "«Monsieur votre frère» → «o senhor vosso irmão»; alternativa: «ao vosso irmão»"
+  },
+  {
+   "bloco": "paragrafo 65",
+   "frances": "Mgr GUIOL, recteur des Facultés catholiques de Lyon",
+   "traducao": "Mons. GUIOL, reitor das Faculdades católicas de Lyon",
+   "nota": "«recteur» → «reitor»; alternativa: «rector»"
+  },
+  {
+   "bloco": "paragrafo 67",
+   "frances": "MON CHER AMI,",
+   "traducao": "MEU CARO AMIGO,",
+   "nota": "vocativo; a carta segue em «vós», pela decisão do revisor"
+  },
+  {
+   "bloco": "paragrafo 72",
+   "frances": "M. ICARD, supérieur général de la Société de Saint-Sulpice",
+   "traducao": "o padre ICARD, superior geral da Sociedade de São Sulpício",
+   "nota": "«Saint-Sulpice» → «São Sulpício», sem precedente; alternativa: «Saint-Sulpice»"
+  },
+  {
+   "bloco": "paragrafo 75",
+   "frances": "Et bien cher en Notre-Seigneur.",
+   "traducao": "E muito caro em Nosso Senhor.",
+   "nota": "fragmento da edição, mantido como está; alternativa: unir ao vocativo anterior"
+  },
+  {
+   "bloco": "paragrafo 79",
+   "frances": "Monsieur le chanoine TOCCANIER, curé d’Ars",
+   "traducao": "o senhor cônego TOCCANIER, pároco d’Ars",
+   "nota": "ponto 10; alternativa: «o cônego TOCCANIER»"
+  },
+  {
+   "bloco": "paragrafo 84",
+   "frances": "Monseigneur s’occupe activement de la cause de béatification c’est le motif",
+   "traducao": "O senhor Bispo ocupa-se ativamente da causa de beatificação; é o motivo",
+   "nota": "«Monseigneur» → «o senhor Bispo» (ponto 9); o «;» é leitura do que falta na edição"
+  },
+  {
+   "bloco": "paragrafo 86",
+   "frances": "L’abbé TOCCANIER.",
+   "traducao": "O padre TOCCANIER.",
+   "nota": "«L’abbé» → «O padre»; alternativa: «O abade»"
+  }
+ ],
+ "avisos_examinados": {
+  "paragrafo 10: razao": {
+   "aviso": "palavras 5 no francês, 4 na tradução (razão 0.80)",
+   "exame": "Palavras 5 no francês e 4 na tradução (razão 0.80): título curto, «APPROBATION DE LA PREMIÈRE ÉDITION» → «APROVAÇÃO DA PRIMEIRA EDIÇÃO». O artigo «DE LA» vira «DA» em português. Conferi: nada foi omitido."
+  },
+  "paragrafo 14: razao": {
+   "aviso": "palavras 4 no francês, 6 na tradução (razão 1.50)",
+   "exame": "Palavras 4 no francês e 6 na tradução (razão 1.50): a data «Lyon, 20 août 1882.» vira «Lyon, 20 de agosto de 1882.», com os dois «de» da forma portuguesa. Conferi: nada foi acrescentado além da forma da data."
+  },
+  "paragrafo 27: razao": {
+   "aviso": "palavras 3 no francês, 2 na tradução (razão 0.67)",
+   "exame": "Palavras 3 no francês e 2 na tradução (razão 0.67): vocativo «MONSIEUR LE CURÉ,» → «SENHOR PÁROCO,» (sem artigo, como o ponto 9). Conferi: nada foi omitido."
+  },
+  "paragrafo 37: francês": {
+   "aviso": "palavras francesas na tradução: est",
+   "exame": "A palavra «est» que a ferramenta lê como francesa é do latim «Lucere et ardere multum est», que fica letra por letra (ponto 8). Conferi: o resto do parágrafo está em português."
+  },
+  "paragrafo 55: razao": {
+   "aviso": "palavras 3 no francês, 2 na tradução (razão 0.67)",
+   "exame": "Palavras 3 no francês e 2 na tradução (razão 0.67): vocativo «MONSIEUR LE CURÉ,» → «SENHOR PÁROCO,». Conferi: nada foi omitido."
+  },
+  "paragrafo 57: razao": {
+   "aviso": "palavras 42 no francês, 34 na tradução (razão 0.81)",
+   "exame": "Palavras 42 no francês e 34 na tradução (razão 0.81): o português é mais conciso («dont la vie a été remplie par un apostolat d’une admirable fécondité» → «cuja vida foi preenchida por um apostolado de admirável fecundidade»; «vous avez fait une œuvre utile et pieuse» → «fizestes uma obra útil e piedosa», sem o pronome sujeito). Conferi frase por frase: nenhuma oração foi omitida."
+  },
+  "paragrafo 74: razao": {
+   "aviso": "palavras 3 no francês, 2 na tradução (razão 0.67)",
+   "exame": "Palavras 3 no francês e 2 na tradução (razão 0.67): vocativo «MONSIEUR LE CURÉ,» → «SENHOR PÁROCO,». Conferi: nada foi omitido."
+  },
+  "paragrafo 86: razao": {
+   "aviso": "palavras 2 no francês, 3 na tradução (razão 1.50)",
+   "exame": "Palavras 2 no francês e 3 na tradução (razão 1.50): «L’abbé TOCCANIER.» → «O padre TOCCANIER.» («L’abbé» tem uma palavra para a ferramenta, «O padre» tem duas). Conferi: nada foi acrescentado."
+  }
+ },
+ "medidas": [
+  {
+   "bloco": "paragrafo 1",
+   "palavras": [
+    1,
+    1
+   ],
+   "razao": 1.0,
+   "frases": [
+    0,
+    0
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 2",
+   "palavras": [
+    3,
+    3
+   ],
+   "razao": 1.0,
+   "frases": [
+    0,
+    0
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 3",
+   "palavras": [
+    5,
+    6
+   ],
+   "razao": 1.2,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 4",
+   "palavras": [
+    4,
+    4
+   ],
+   "razao": 1.0,
+   "frases": [
+    0,
+    0
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 5",
+   "palavras": [
+    47,
+    45
+   ],
+   "razao": 0.96,
+   "frases": [
+    2,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 6",
+   "palavras": [
+    60,
+    61
+   ],
+   "razao": 1.02,
+   "frases": [
+    2,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 7",
+   "palavras": [
+    18,
+    18
+   ],
+   "razao": 1.0,
+   "frases": [
+    1,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 8",
+   "palavras": [
+    1,
+    1
+   ],
+   "razao": 1.0,
+   "frases": [
+    0,
+    0
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 9",
+   "palavras": [
+    6,
+    6
+   ],
+   "razao": 1.0,
+   "frases": [
+    2,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 10",
+   "palavras": [
+    5,
+    4
+   ],
+   "razao": 0.8,
+   "frases": [
+    0,
+    0
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 11",
+   "palavras": [
+    3,
+    3
+   ],
+   "razao": 1.0,
+   "frases": [
+    0,
+    0
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 12",
+   "palavras": [
+    31,
+    30
+   ],
+   "razao": 0.97,
+   "frases": [
+    2,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 13",
+   "palavras": [
+    32,
+    31
+   ],
+   "razao": 0.97,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 14",
+   "palavras": [
+    4,
+    6
+   ],
+   "razao": 1.5,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 15",
+   "palavras": [
+    7,
+    7
+   ],
+   "razao": 1.0,
+   "frases": [
+    4,
+    4
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 16",
+   "palavras": [
+    2,
+    2
+   ],
+   "razao": 1.0,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 17",
+   "palavras": [
+    10,
+    11
+   ],
+   "razao": 1.1,
+   "frases": [
+    3,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 18",
+   "palavras": [
+    5,
+    6
+   ],
+   "razao": 1.2,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 19",
+   "palavras": [
+    2,
+    2
+   ],
+   "razao": 1.0,
+   "frases": [
+    0,
+    0
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 20",
+   "palavras": [
+    126,
+    111
+   ],
+   "razao": 0.88,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 21",
+   "palavras": [
+    26,
+    24
+   ],
+   "razao": 0.92,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 22",
+   "palavras": [
+    14,
+    16
+   ],
+   "razao": 1.14,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 23",
+   "palavras": [
+    4,
+    4
+   ],
+   "razao": 1.0,
+   "frases": [
+    2,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 24",
+   "palavras": [
+    3,
+    3
+   ],
+   "razao": 1.0,
+   "frases": [
+    2,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 25",
+   "palavras": [
+    10,
+    11
+   ],
+   "razao": 1.1,
+   "frases": [
+    3,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 26",
+   "palavras": [
+    5,
+    6
+   ],
+   "razao": 1.2,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 27",
+   "palavras": [
+    3,
+    2
+   ],
+   "razao": 0.67,
+   "frases": [
+    0,
+    0
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 28",
+   "palavras": [
+    38,
+    33
+   ],
+   "razao": 0.87,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 29",
+   "palavras": [
+    218,
+    209
+   ],
+   "razao": 0.96,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 30",
+   "palavras": [
+    15,
+    15
+   ],
+   "razao": 1.0,
+   "frases": [
+    1,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 31",
+   "palavras": [
+    1,
+    1
+   ],
+   "razao": 1.0,
+   "frases": [
+    0,
+    0
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 32",
+   "palavras": [
+    3,
+    3
+   ],
+   "razao": 1.0,
+   "frases": [
+    2,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 33",
+   "palavras": [
+    12,
+    13
+   ],
+   "razao": 1.08,
+   "frases": [
+    3,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 34",
+   "palavras": [
+    5,
+    6
+   ],
+   "razao": 1.2,
+   "frases": [
+    0,
+    0
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 35",
+   "palavras": [
+    7,
+    6
+   ],
+   "razao": 0.86,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 36",
+   "palavras": [
+    2,
+    2
+   ],
+   "razao": 1.0,
+   "frases": [
+    0,
+    0
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 37",
+   "palavras": [
+    184,
+    194
+   ],
+   "razao": 1.05,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 38",
+   "palavras": [
+    13,
+    14
+   ],
+   "razao": 1.08,
+   "frases": [
+    1,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 39",
+   "palavras": [
+    1,
+    1
+   ],
+   "razao": 1.0,
+   "frases": [
+    0,
+    0
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 40",
+   "palavras": [
+    5,
+    5
+   ],
+   "razao": 1.0,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 41",
+   "palavras": [
+    7,
+    7
+   ],
+   "razao": 1.0,
+   "frases": [
+    1,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 42",
+   "palavras": [
+    5,
+    6
+   ],
+   "razao": 1.2,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 43",
+   "palavras": [
+    2,
+    2
+   ],
+   "razao": 1.0,
+   "frases": [
+    0,
+    0
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 44",
+   "palavras": [
+    56,
+    49
+   ],
+   "razao": 0.88,
+   "frases": [
+    2,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 45",
+   "palavras": [
+    152,
+    138
+   ],
+   "razao": 0.91,
+   "frases": [
+    11,
+    10
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 46",
+   "palavras": [
+    174,
+    164
+   ],
+   "razao": 0.94,
+   "frases": [
+    3,
+    3
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 47",
+   "palavras": [
+    247,
+    230
+   ],
+   "razao": 0.93,
+   "frases": [
+    8,
+    7
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 48",
+   "palavras": [
+    131,
+    122
+   ],
+   "razao": 0.93,
+   "frases": [
+    4,
+    4
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 49",
+   "palavras": [
+    118,
+    111
+   ],
+   "razao": 0.94,
+   "frases": [
+    2,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 50",
+   "palavras": [
+    16,
+    16
+   ],
+   "razao": 1.0,
+   "frases": [
+    1,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 51",
+   "palavras": [
+    1,
+    1
+   ],
+   "razao": 1.0,
+   "frases": [
+    0,
+    0
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 52",
+   "palavras": [
+    3,
+    3
+   ],
+   "razao": 1.0,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 53",
+   "palavras": [
+    8,
+    8
+   ],
+   "razao": 1.0,
+   "frases": [
+    1,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 54",
+   "palavras": [
+    5,
+    6
+   ],
+   "razao": 1.2,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 55",
+   "palavras": [
+    3,
+    2
+   ],
+   "razao": 0.67,
+   "frases": [
+    0,
+    0
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 56",
+   "palavras": [
+    18,
+    16
+   ],
+   "razao": 0.89,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 57",
+   "palavras": [
+    42,
+    34
+   ],
+   "razao": 0.81,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 58",
+   "palavras": [
+    55,
+    51
+   ],
+   "razao": 0.93,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 59",
+   "palavras": [
+    25,
+    22
+   ],
+   "razao": 0.88,
+   "frases": [
+    2,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 60",
+   "palavras": [
+    9,
+    10
+   ],
+   "razao": 1.11,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 61",
+   "palavras": [
+    20,
+    17
+   ],
+   "razao": 0.85,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 62",
+   "palavras": [
+    21,
+    21
+   ],
+   "razao": 1.0,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 63",
+   "palavras": [
+    1,
+    1
+   ],
+   "razao": 1.0,
+   "frases": [
+    0,
+    0
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 64",
+   "palavras": [
+    3,
+    3
+   ],
+   "razao": 1.0,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 65",
+   "palavras": [
+    10,
+    10
+   ],
+   "razao": 1.0,
+   "frases": [
+    1,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 66",
+   "palavras": [
+    5,
+    6
+   ],
+   "razao": 1.2,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 67",
+   "palavras": [
+    3,
+    3
+   ],
+   "razao": 1.0,
+   "frases": [
+    0,
+    0
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 68",
+   "palavras": [
+    45,
+    39
+   ],
+   "razao": 0.87,
+   "frases": [
+    2,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 69",
+   "palavras": [
+    113,
+    117
+   ],
+   "razao": 1.04,
+   "frases": [
+    4,
+    4
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 70",
+   "palavras": [
+    15,
+    15
+   ],
+   "razao": 1.0,
+   "frases": [
+    1,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 71",
+   "palavras": [
+    2,
+    2
+   ],
+   "razao": 1.0,
+   "frases": [
+    2,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 72",
+   "palavras": [
+    11,
+    11
+   ],
+   "razao": 1.0,
+   "frases": [
+    2,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 73",
+   "palavras": [
+    5,
+    6
+   ],
+   "razao": 1.2,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 74",
+   "palavras": [
+    3,
+    2
+   ],
+   "razao": 0.67,
+   "frases": [
+    0,
+    0
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 75",
+   "palavras": [
+    5,
+    6
+   ],
+   "razao": 1.2,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 76",
+   "palavras": [
+    99,
+    87
+   ],
+   "razao": 0.88,
+   "frases": [
+    4,
+    4
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 77",
+   "palavras": [
+    16,
+    19
+   ],
+   "razao": 1.19,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 78",
+   "palavras": [
+    2,
+    2
+   ],
+   "razao": 1.0,
+   "frases": [
+    2,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 79",
+   "palavras": [
+    8,
+    7
+   ],
+   "razao": 0.88,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 80",
+   "palavras": [
+    5,
+    6
+   ],
+   "razao": 1.2,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 81",
+   "palavras": [
+    2,
+    2
+   ],
+   "razao": 1.0,
+   "frases": [
+    0,
+    0
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 82",
+   "palavras": [
+    22,
+    24
+   ],
+   "razao": 1.09,
+   "frases": [
+    2,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 83",
+   "palavras": [
+    38,
+    38
+   ],
+   "razao": 1.0,
+   "frases": [
+    2,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 84",
+   "palavras": [
+    25,
+    27
+   ],
+   "razao": 1.08,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 85",
+   "palavras": [
+    10,
+    13
+   ],
+   "razao": 1.3,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 86",
+   "palavras": [
+    2,
+    3
+   ],
+   "razao": 1.5,
+   "frases": [
+    1,
+    1
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  }
+ ]
+}
