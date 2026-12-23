@@ -11,10 +11,10 @@ Licet matrem Dominus superius negligere videretur, tamen reveretur eam: proptere
 Si enim Evangelium Matthaei inspicimus, patet hanc doctrinam Domini ad mare eadem die qua superiorem in domo celebratum esse sermonem: terminato enim primo sermone continuo subjunxit Matthaeus cap. 13 dicens: «In illo die exiens de domo sedebat ad mare.»
 
 @trecho Hieronymus | (Marc. 4, in princ. Comment.).
-Coepit autem docere ad marc, ut locus docendi indicet auditores amaros fuisse et instabiles.
+Coepit autem docere ad mare, ut locus docendi indicet auditores amaros fuisse et instabiles.
 
 @trecho Beda | (cap. 18 ubi supra).
-Relicta etiam domo coepit docere ad marc: quia relicta synagoga ad colligendam per Apostolos populi gentilis multitudinem venit: unde sequitur: Et congregata est ad cum (turba multa, ita ut in navim ascendens sederet in mari.
+Relicta etiam domo coepit docere ad mare: quia relicta synagoga ad colligendam per Apostolos populi gentilis multitudinem venit: unde sequitur: Et congregata est ad eum turba multa, ita ut in navim ascendens sederet in mari.
 
 @trecho Chrysostomus
 Quod non sine causa factum oportet intelligi; sed ut post se neminem dimitteret, sed omnes auditores ante faciem haberet.
@@ -71,7 +71,7 @@ Sequitur: Et cum esset singularis interrogabant eum hi qui cum eo erant duodecim
 Quasi diceret: Vos qui estis digni omnia quae ad praedicationem sunt congrua edoceri, parabolarum manifestationem addiscetis. Ad istos autem parabolis usus sum, quia digni non sunt addiscere propter eorum malitiam: qui enim legis quam acceperant, obedientiam non tenebant, justum fuit ut novi sermonis participationem non haberent; sed ab utroque sint alieni. Ostendit enim per discipulorum obedientiam quod per contrarium indigni facti sunt reliqui mysticae doctrinae. Postea vero inductione vocis propheticae eorum confundit nequitiam tamquam a longe confutatam: unde sequitur: Ut videntes videant et non videant, et audientes audiant et non intelligant; quasi dicat: Ut prophetia impleatur quae hoc praedicit.
 
 @trecho Theophylactus | (hoc loco).
-Deus enim eos fecit videntes, idest intelligentes bonum; ipsi) vero non vident, voluntarie se fingentes non videre, ne convertantur, et corrigant se, tamquam suae saluti inviderent.
+Deus enim eos fecit videntes, idest intelligentes bonum; ipsi vero non vident, voluntarie se fingentes non videre, ne convertantur, et corrigant se, tamquam suae saluti inviderent.
 
 @ligacao
 Sequitur: Ne quando convertantur et dimittantur eis peccata.

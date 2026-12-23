@@ -176,8 +176,10 @@ def lexico(leituras):
                 w = w.lower().replace('æ', 'ae').replace('œ', 'oe')
                 GRAFIAS.setdefault(L.normalizar(w), collections.Counter())[w] += 1
     LEX_FRACO.clear()
-    LEX_FRACO.update(fraco - nomes_deformados(fraco, freq) - {L.normalizar(w) for w in LIXO})
-    return lex - {L.normalizar(w) for w in LIXO}, freq
+    # «eum» fica no léxico (fora dele, o «cum» que um OCR lê no lugar ganhava a votação); «mare» fica fora, para
+    # que «Marc.» das indicações vença o «Mare.» do OCR novo: o «mare» minúsculo volta depois da votação
+    LEX_FRACO.update(fraco - nomes_deformados(fraco, freq) - LIXO_N - {'mare'})
+    return lex - LIXO_N - {'mare'}, freq
 
 
 def baixa(w):
@@ -373,6 +375,15 @@ def votar(base, outras, lex, freq, decisoes):
                 escolha = lei
             else:
                 escolha = com_pontuacao(lei, p, leit)
+                # a palavra decidida porque o OCR novo a leu mal: o sinal que ele vê no começo («(ilii», ««b») ou um
+                # «)», «?», «!» no fim («ips)», «s?») costuma ser uma letra mal lida; só fica se outra leitura o traz
+                a, d = pontuacao(escolha)
+                outros_a = {pontuacao(q['txt'])[0] for q in leit.values() if q is not p}
+                outros_d = ''.join(pontuacao(q['txt'])[1] for q in leit.values() if q is not p)
+                if a and a not in outros_a:
+                    a = ''
+                d = ''.join(c for c in d if c in '.,;:' or c in outros_d)
+                escolha = a + lei + d
         elif not p['nucleo']:
             a, d = pontuacao(p['txt'])
             # o sinal solto da base contra o das outras: o que outra leitura traz solta no mesmo lugar, ou colado à
@@ -491,6 +502,29 @@ def votar(base, outras, lex, freq, decisoes):
                 and L.normalizar(t['nucleo'].lower()) in lex:
             t['txt'], t['nucleo'] = t['txt'].lower(), t['nucleo'].lower()
             est['caixa_no_meio'] += 1
+    # o fecho repetido: a palavra recebeu o «).» das outras leituras e o OCR novo leu o mesmo «).» à parte
+    # («Capharnaum). ).»)
+    for k, t in enumerate(texto):
+        if k and t['regra'] == 'pontuacao' and re.fullmatch(r'\)[.,;:]*', t['txt']) and \
+                re.search(r'\)[.,;:]*$', texto[k - 1]['txt']) and texto[k - 1]['nucleo']:
+            t['txt'] = ''
+            est['fecho_repetido'] += 1
+    # «mare» e «Marc.»: os OCRs trocam o «c» e o «e»; a minúscula é o mar («ad mare»), a maiúscula seguida de número
+    # ou com ponto é o Evangelho de Marcos nas indicações
+    for k, t in enumerate(texto):
+        if t['regra'] == 'decisao' or L.normalizar(t['nucleo']) not in ('mare', 'marc'):
+            continue
+        seguinte = texto[k + 1]['txt'] if k + 1 < len(texto) else ''
+        if t['nucleo'][:1].islower():
+            forma = 'mare'
+        elif re.search(r'[\.,]\W*$', t['txt']) or re.match(r'\W*\d', seguinte):
+            forma = 'Marc'
+        else:
+            continue
+        if forma != t['nucleo']:
+            t['txt'] = t['txt'].replace(t['nucleo'], forma, 1)
+            t['nucleo'] = forma
+            est['mare_marc'] += 1
     texto, tirados = tirar_sobras(texto, lex)
     texto, metades = tirar_metades(texto, lex)
     tirados += metades
@@ -514,6 +548,25 @@ def votar(base, outras, lex, freq, decisoes):
         duvidas.append({'chave': t['chave'], 'img': t['img'], 'caixa': t['caixa'], 'pos': pos, 'leituras': leituras,
                         'proposta': t['txt'], 'motivo': 'número sem confirmação'})
         ja.add(t['chave'])
+    # «cum» ou «eum»: os quatro OCRs trocam o «c» e o «e», e a votação não decide; com as duas formas entre as
+    # leituras, vai à imagem
+    for pos, t in enumerate(texto):
+        if t.get('regra') == 'decisao' or not t.get('chave') or t['chave'] in ja or \
+                L.normalizar(t['nucleo']) not in ('cum', 'eum'):
+            continue
+        al = t.get('alinh', {})
+        leit = {k: outras[k][j]['txt'] for k, j in al.items()}
+        formas = {L.normalizar(L.nucleo(v)) for v in list(leit.values()) + [t['bruto']]}
+        # o OCR novo lê muitas vezes «eum» onde está «cum»: as outras três (ao menos duas) concordes decidem
+        outras_formas = [L.normalizar(L.nucleo(v)) for v in leit.values()]
+        outras_formas = [f for f in outras_formas if f in ('cum', 'eum')]
+        concordes = len(outras_formas) >= 2 and len(set(outras_formas)) == 1 and \
+            outras_formas[0] == L.normalizar(t['nucleo'])
+        if {'cum', 'eum'} <= formas and not concordes:
+            duvidas.append({'chave': t['chave'], 'img': t['img'], 'caixa': t['caixa'], 'pos': pos,
+                            'leituras': dict({'parma-tesseract': t['bruto']}, **leit), 'proposta': t['txt'],
+                            'motivo': 'cum ou eum'})
+            ja.add(t['chave'])
     # a palavra que só o OCR novo leu, sem nenhuma outra leitura no lugar: sobra da margem («oom vm n»), metade de
     # palavra («Ve. Venisti») ou palavra que as outras perderam; todas vão à imagem
     for pos, t in enumerate(texto):
@@ -976,7 +1029,7 @@ def recortes(capitulo, saida=None, por_folha=36):
         w, h = (caixa[2], caixa[3]) if caixa else (200, 45)
         # os números vão para folhas próprias, em tamanho natural: o 3 e o 5 de Parma só se distinguem de perto
         # (o 3 tem o alto reto e nenhuma haste; o 5 tem a haste vertical à esquerda)
-        e_num = motivo == 'número sem confirmação' or \
+        e_num = motivo in ('número sem confirmação', 'cum ou eum') or \
             all(re.fullmatch(r'\W*(\d+|[ivxlc]+)\W*', v.strip()) for v in leit.values())
         lado, esc = (130, 1.0) if e_num else (330, 0.5)
         x0, x1 = max(0, x - lado), min(im.width, x + w + lado)

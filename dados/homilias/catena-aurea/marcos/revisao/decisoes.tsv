@@ -125,7 +125,7 @@ l361:1991:2257	concludere	imagem
 l361:2292:2655	=	imagem	erro de impressão de Parma; Turim «voluntatem»
 l361:2159:2882	=pradicatione	imagem	erro de impressão de Parma; Turim «praedicatione»
 l362:1475:877	∅	imagem	parêntese repetido pelo OCR; Parma: «cap. 19 ).»
-l362:942:2015	si	imagem	
+l362:942:2015	=si	imagem	o OCR novo leu «s?»; a imagem não tem sinal
 l362:1001:3154	1,	imagem	
 l362:1884:310	ab	imagem	
 l362:2258:309	=	imagem	erro de impressão de Parma; Vulgata e Turim «mundatus»
@@ -151,7 +151,7 @@ l359:2507:1416	).	imagem
 l359:1387:3228	(lib.	imagem	o ponto depois de «lib» quase não se vê
 l354:1750:2664	tuam	imagem	
 l355:666:2670	fidem,	imagem	o «f» lido como «(» pelos dois OCRs de Parma
-l359:368:570	in	imagem	
+l359:368:570	in	imagem	o OCR novo leu «(m»; a imagem não tem parêntese
 l360:2460:2683	socrum	imagem	
 l363:1460:1763	3.	imagem	
 l365:2136:1982	13:	imagem	
@@ -338,7 +338,7 @@ l379:730:3015	=).	imagem
 l380:392:365	convertebantur.	imagem	
 l380:1122:1503	=).	imagem	Parma: «dere ).»
 l380:1341:2473	Liquefacti	imagem	palavra dividida no fim da linha
-l380:810:3153	prodest	imagem	
+l380:810:3153	=prodest	imagem	o OCR novo leu «prodes!»; a imagem não tem sinal
 l381:667:2851	=idolatriae	imagem	assim em Parma; Vivès «idololatriae»
 l381:723:3472	5,	imagem	
 l381:2223:749	5,	imagem	
@@ -361,7 +361,7 @@ l380:660:1045	=Marc.,	imagem
 l380:951:3210	=Marc.,	imagem	
 l380:1570:2142	cap.	imagem	
 l381:190:3520	=).	imagem	
-l382:328:675	Marc.	imagem	
+l382:328:675	=(Marc.	imagem	o OCR novo leu «Mare.», sem o parêntese que a imagem tem
 l381:1757:1091	filiam	imagem	
 l382:1094:3127	tua.	imagem	
 l383:921:1412	turbamini	imagem	
@@ -453,7 +453,7 @@ l387:543:3502	frater	imagem
 l388:822:3262	quondam	imagem	
 l389:436:457	turbam	imagem	
 l390:1437:825	16	imagem	
-l389:1974:2561	autem	imagem	
+l389:1974:2561	=autem	imagem	o OCR novo leu «autem).»; a imagem não tem sinal
 l390:1810:1742	ante	imagem	
 l390:1817:3620	cap.	imagem	
 l362:1190:763	protoplastis:	imagem	
@@ -464,3 +464,127 @@ l389:162:2096	receditur	imagem
 l389:1970:3230	scaturiebat;	imagem	
 l390:658:1217	quiescat	imagem	
 l391:2440:872	sustinuerant,	imagem	palavra dividida no fim da linha
+l387:817:1088	=eum a	imagem	o OCR novo juntou «eum à»
+l356:1051:676	eum	imagem	cum ou eum: Parma «eum»
+l357:1450:1897	cum	imagem	cum ou eum: Parma «cum»
+l357:1796:3091	eum	imagem	cum ou eum: Parma «eum»
+l359:551:3858	cum	imagem	cum ou eum: Parma «cum»
+l360:460:2968	eum	imagem	cum ou eum: Parma «eum»
+l360:1317:3425	eum,	imagem	cum ou eum: Parma «eum»
+l363:1652:1592	cum	imagem	cum ou eum: Parma «cum»
+l363:1855:2685	cum	imagem	cum ou eum: Parma «cum»
+l363:1911:3478	=eum	imagem	cum ou eum: Parma «eum», sem ponto
+l364:861:1290	eum	imagem	cum ou eum: Parma «eum»
+l364:695:2545	cum	imagem	cum ou eum: Parma «cum»
+l365:99:1822	cum	imagem	cum ou eum: Parma «cum»
+l365:1581:2789	eum.	imagem	cum ou eum: Parma «eum»
+l368:1307:2482	eum,	imagem	cum ou eum: Parma «eum»
+l369:2074:2473	eum.	imagem	cum ou eum: Parma «eum»
+l370:490:3483	eum	imagem	cum ou eum: Parma «eum»
+l374:996:940	=eum	imagem	cum ou eum: Parma «eum», sem ponto
+l378:1818:3765	cum	imagem	cum ou eum: Parma «cum»
+l380:1053:662	eum,	imagem	cum ou eum: Parma «eum»
+l384:1977:3225	eum	imagem	cum ou eum: Parma «eum»
+l384:1985:3315	eum	imagem	cum ou eum: Parma «eum»
+l386:1523:3325	cum	imagem	cum ou eum: Parma «cum»
+l387:329:2555	eum	imagem	cum ou eum: Parma «eum»
+l387:113:3565	cum	imagem	cum ou eum: Parma «cum»
+l387:1693:686	eum	imagem	cum ou eum: Parma «eum»
+l387:2012:745	eum	imagem	cum ou eum: Parma «eum»
+l387:2486:1370	=cum	imagem	erro de impressão de Parma: «voluntas cum coegit»; Vivès e Turim «eum»
+l389:960:870	eum	imagem	cum ou eum: Parma «eum»
+l390:2077:610	eum	imagem	cum ou eum: Parma «eum»
+l391:1389:427	eum	imagem	cum ou eum: Parma «eum»
+l391:1615:2465	eum,	imagem	cum ou eum: Parma «eum»
+l359:594:574	=:	imagem	o OCR novo leu «;.»; a imagem tem dois-pontos
+l364:438:500	=eum	imagem	o OCR novo leu «eim.»; a imagem não tem sinal
+l391:399:3920	aeramentorum,	imagem	
+l391:1958:3786	irritum	imagem	
+l392:258:866	fornicationes,	imagem	
+l392:323:1047	3.	imagem	
+l392:2452:914	=Ephetha,	imagem	assim em Parma; Turim e a Vulgata «Ephphetha»
+l392:2631:1149	mutos	imagem	
+l392:704:2664	praecipiebant,	imagem	
+l392:580:3627	Et	imagem	
+l392:1766:1473	=).	imagem	
+l392:2262:3172	=).	imagem	
+l392:1784:3857	=Et	imagem	o OCR novo leu «//|»
+l393:919:1027	32	imagem	assim em Parma («hom. 32 in Matth.»); a indicação anterior, do mesmo capítulo de Mateus, diz «hom. 52»
+l393:395:1196	=offeret	imagem	assim em Parma; Turim «offerret»
+l393:361:1819	Hieronymus	imagem	
+l393:1075:2230	murmurantibus,	imagem	
+l393:1653:681	invocatio	imagem	
+l393:2491:1880	83,	imagem	
+l393:1878:1931	73	imagem	
+l393:2249:2116	commutamur.	imagem	
+l393:2192:3240	=violationi	imagem	erro de impressão de Parma; Vivès e Turim «violatione»
+l393:1150:2447	coinquinare;	imagem	a imagem tem «coin-quinare;», com a palavra partida no fim da linha
+l394:609:315	fornicationes,	imagem	
+l394:908:374	solutarum,	imagem	
+l394:235:1451	Hoc	imagem	
+l394:318:1679	3.	imagem	
+l394:333:2480	enim	imagem	
+l394:1352:2426	∅	imagem	primeira metade de «hu-jus», partida no fim da linha
+l394:962:2878	infirma	imagem	
+l394:461:3625	=).	imagem	
+l394:1831:1342	ejus.	imagem	
+l394:2231:1224	Phoenicis.	imagem	
+l394:1696:2309	Beda	imagem	
+l394:1984:2308	30,	imagem	
+l394:1758:2992	Theophylactus	imagem	
+l394:2370:3609	alienigenis	imagem	
+l394:1867:3671	patefacta	imagem	
+l395:273:842	Et	imagem	
+l395:92:1351	catechizandi	imagem	
+l395:496:1183	30	imagem	
+l395:244:1918	Theophylactus	imagem	
+l395:1107:2375	humilitatem	imagem	
+l395:364:2403	=catulos,	imagem	o OCR novo leu «condi»; a imagem tem «catulos,»
+l395:490:2442	∅	imagem	sobra do OCR novo; a imagem não tem «ad» aqui
+l395:835:2440	peccata	imagem	
+l395:1011:2440	nostra,	imagem	
+l395:100:2880	ad	imagem	
+l395:871:2885	=fines	imagem	a imagem não tem colchete
+l395:1016:2884	∅	imagem	primeira metade de «Decapoleos», lida duas vezes pelo OCR novo
+l395:103:2935	Beda	imagem	
+l395:384:2939	31,	imagem	
+l395:797:2941	∅	imagem	sobra do OCR novo antes de «Decapolis»
+l395:101:2830	iterum	imagem	
+l395:506:3517	eum	imagem	
+l395:1142:3508	∅	imagem	sobra do OCR novo (o nome «Theophylactus» partido entre as colunas)
+l395:1745:1066	7	imagem	
+l395:2479:1480	mutis	imagem	
+l395:2261:2089	31,	imagem	
+l395:2299:1352	∅	imagem	sobra do OCR novo
+l396:1084:882	Et	imagem	
+l396:871:1337	fluctuosa	imagem	
+l396:2754:543	31,	imagem	
+l396:1719:1115	8:	imagem	
+l396:2288:1349	gemere	imagem	
+l392:1605:3190	cap.	imagem	
+l392:2234:3739	tibi	imagem	
+l393:1166:1542	tuos	imagem	
+l393:112:3626	=(Marc.	imagem	o OCR novo leu «Marc.», sem o parêntese que a imagem tem
+l394:271:767	=(Marc.	imagem	o OCR novo leu «Mare.», sem o parêntese que a imagem tem
+l394:1216:3562	=(	imagem	
+l395:342:1186	=(	imagem	
+l395:958:1021	tua.	imagem	
+l395:2029:3053	=(in	imagem	
+l395:2062:3562	de	imagem	
+l396:1333:312	=(	imagem	parêntese no meio do texto: «sciebat eos ( sicut ille»
+l394:2284:2987	=7, a	imagem	o OCR novo leu «7,a.»; a imagem tem «Marc. 7, a med.»
+l395:881:1184	=fine	imagem	o OCR novo leu «(ine»; a imagem não tem parêntese
+l395:2150:3053	=fin.	imagem	o OCR novo leu «(fin.»; a imagem não tem parêntese
+l374:1097:2294	=(	imagem	o OCR novo leu «/»; a imagem tem o parêntese
+l396:448:317	=(lib.	imagem	o parêntese do começo da coluna, que o OCR novo não leu
+l396:545:318	=4	imagem	a imagem tem «lib. 4 cap. 4», sem vírgula
+l391:2159:4021	eum	imagem	cum ou eum: Parma «eum»
+l392:597:427	eum	imagem	cum ou eum: Parma «eum»
+l392:341:1822	=cum	imagem	erro de impressão de Parma: «ad cum Pharisaei» (Mc 7,1 «ad eum»); Turim «eum»
+l392:1021:3642	eum	imagem	cum ou eum: Parma «eum»
+l393:1019:2459	eum	imagem	cum ou eum: Parma «eum»
+l394:1330:2381	cum	imagem	cum ou eum: Parma «cum»
+l391:961:2568	=).	imagem	o OCR novo leu «)..»
+l393:1928:456	=jactantes,	imagem	o OCR novo leu «jectantes..»
+l393:2449:2551	∅	imagem	o ponto depois da chamada de nota «(6)», que já está em «hominem.»
+l393:1382:2611	=Glossa.	imagem	o OCR novo leu «Gross..»; a imagem tem «Glossa (7).», com a chamada de nota

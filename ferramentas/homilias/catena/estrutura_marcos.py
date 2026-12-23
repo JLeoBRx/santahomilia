@@ -46,7 +46,7 @@ ABREV = re.compile(r'^(cons|Evang|lib|cap|hom|homil|Matth|Marc|Mare|Mar|Luc|Joan
                    r'Thess|Phil|Col|Reg|Paral|Esd|Num|Deut|Jos|Jud|Ruth|Tob|Judith|Esth|Job|Cant|Bar|Joel|Amos|'
                    r'Abd|Jon|Nah|Hab|Soph|Agg|Mach|Act|Joann|Moral|Dial|ep|n|c|v|tom|Opp|Bibl|Biblioth|PP|S|'
                    r'civit|civ|Trin|vet|veter|testam|Quaest|nov|exempl|exemp|Hist|hist|Eccle|ordin|cir|Mor|imperf|'
-                   r'prin|ibid|ult|par|Com)\.$')
+                   r'prin|ibid|ult|par|Com|conc)\.$')
 
 
 def numero(t):
@@ -69,7 +69,7 @@ SUSPEITAS = []       # palavras das indicações de obra com sinal de erro de le
 ABREV_SEM_VIRGULA = {'comment', 'comm', 'commen', 'com', 'vet', 'veter', 'marc', 'mar', 'matth', 'luc', 'joan',
                      'cap', 'lib', 'hom', 'homil', 'quaest', 'evang', 'ord', 'ordin', 'princ', 'prin', 'med', 'circ',
                      'cir', 'testam', 'trin', 'civ', 'civit', 'tract', 'serm', 'epist', 'mor', 'par', 'ibid', 'ult',
-                     'cons', 'imperf', 'prope', 'init'}
+                     'cons', 'conc', 'imperf', 'prope', 'init'}
 
 
 def suspeitas_da_indicacao(ind_ts, texto_ind):

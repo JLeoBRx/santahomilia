@@ -23,7 +23,7 @@ Cum Matthaeus dicat duos fuisse, Marcus et Lucas unum commemorant, ut intelligas
 Vel videtur quod Marcus et Lucas illud quod erat miserabilius narraverunt; et propter hoc diffusius quod illi contigerat enarrant: sequitur enim: Et neque catenis jam quisquam poterat eum ligare. Dixerunt ergo simpliciter daemoniacum, numerum non quaerendo; vel ut virtutem majorem ostenderent operantis: nam qui unum talem curaverat, non erat ei impossibile multos alios curare. Nec tamen hic dissonantia demonstratur: non enim dixerunt, quod unus solus erat; quod si dixissent Matthaeo contradicere viderentur. Habitabant autem in monumentis daemones, erroneum dogma multis volentes immittere, quod decedentium animae in daemones convertebantur.
 
 @trecho Gregorius Nissenus
-Paraverat autem se coetus daemonum ad resistendum divinae potestati. Cum autem appropinquaret qui potestatem habet super omnia, exclamant eminentem ejus virtutem; unde sequitur: Videns autem Jesum a longe, cucurrit, et adoravit cum, et clamans voce magna dixit; Quid mihi, et tibi Jesus Fili Dei altissimi?
+Paraverat autem se coetus daemonum ad resistendum divinae potestati. Cum autem appropinquaret qui potestatem habet super omnia, exclamant eminentem ejus virtutem; unde sequitur: Videns autem Jesum a longe, cucurrit, et adoravit eum, et clamans voce magna dixit; Quid mihi, et tibi Jesus Fili Dei altissimi?
 
 @trecho Cyrillus
 Vide daemonem duplici passione divisum, audacia et timore: reluctatur, et orat: quasi quaestionem aliquam intentans, vult scire quid sibi, et Jesu commune; quasi dicat: Qua de causa ejicis me ab hominibus, cum sint mei?
@@ -50,7 +50,7 @@ Sequitur: Et interrogabat eum: Quod tibi nomen est?
 Interrogat quidem Dominus, non ut ipse sciret; sed ut ceteri sciant multitudinem. habitantium daemonum.
 
 @trecho Chrysostomus
-Ne si ipse diceret, quod multi sunt, incredibile fieret. Vult ergo quod ipsi confiteantur, quod multi erant: unde sequitur: Et dicit ei: Legio mihi nomen est, quia multi sumus. Non dicit determinatum numerum sed multitudinem: non enim prodest! ad scientiam exquisitio numeri.
+Ne si ipse diceret, quod multi sunt, incredibile fieret. Vult ergo quod ipsi confiteantur, quod multi erant: unde sequitur: Et dicit ei: Legio mihi nomen est, quia multi sumus. Non dicit determinatum numerum sed multitudinem: non enim prodest ad scientiam exquisitio numeri.
 
 @trecho Beda | (cap. 21 in Marc., ibidem).
 Confessa autem publice peste, quam furens tolerabat, virtus curantis gratior apparet. Sed et nostri temporis sacerdotes, qui per exorcismi gratiam ejicere norunt, solent dicere, patientes non aliter valere curari, nisi, quantum sapere possunt, omne quod ab immundis spiritibus visu, auditu, gustu, tactu, vel alio quolibet corporis, aut animi sensu vigilantes, dormientesve pertulerint, confitendo patenter exponant.
@@ -140,10 +140,10 @@ a Romano nunc regno Judaei convertuntur, qui in littera tantum pendent decalogi,
 Et cum ascendisset Jesus in navi rursus trans fretum, convenit turba multa ad eum, et erat circa mare. Et venit quidam de archisynagogis, nomine Jairus, et videns eum procidit ad pedes ejus, et deprecabatur eum multum, dicens: Quoniam filia mea in extremis est, veni impone manum tuam super eam, ut salva sit, et vivat. Et abiit cum illo, et sequebatur eum turba multa, et comprimebant eum. Et mulier quae erat in profluvio sanguinis annis duodecim, et fuerat multa perpessa a compluribus medicis, et erogaverat omnia sua, nec quicquam profecerat, sed magis deterius habebat, cum audisset de Jesu, venit in turba retro, et tetigit vestimentum ejus. Dicebat enim: Quia si vel vestimentum ejus tetigero, salva ero. Et confestim siccatus est fons sanguinis ejus, et sensit corpore quia sanata esset plaga. Et statim Jesus cognoscens in semetipso virtutem quae exierat de illo, conversus ad turbam ajebat: Quis tetigit vestimenta mea? Et dicebant ei discipuli sui: Vides turbam comprimentem te, et dicis: Quis me tetigit? Et circumspiciebat videre eam quae hoc fecerat. Mulier vero, timens, et tremens, sciens quod factum esset in se, venit, et procidit ante eum, et dixit omnem veritatem. Jesus autem dixit ei: Filia, fides tua te salvam fecit: vade in pace, et esto sana a plaga tua.
 
 @trecho Theophylactus | (Marc. 5, post med. Comm.).
-Post miraculum daemoniaci, aliud miraculum Dominus operatur, (filiam scilicet Archisynagogi resuscitans; ad cujus miraculi narrationem Evangelista accedens dicit: Et cum ascendisset Jesus in navi, rursus trans fretum.
+Post miraculum daemoniaci, aliud miraculum Dominus operatur, filiam scilicet Archisynagogi resuscitans; ad cujus miraculi narrationem Evangelista accedens dicit: Et cum ascendisset Jesus in navi, rursus trans fretum.
 
-@trecho Augustinus | de conc.
-Evang. (lib. 2, cap. 28). Intelligendum est autem quod de Archisynagogi filia subditur, factum esse cum ascendisset Jesus in navi rursus trans fretum; sed quantum post, non apparet: nisi enim fuisset intervallum, non esset quando fieret quod narrat Matthaeus de convivio domus suae; post quod factum nihil aliud continuo sequitur quam illud de Archisynagogi filia: sic enim ipse contexit, ut ipse transitus aperte indicet hoc consequenter narrari quod consequenter est factum.
+@trecho Augustinus | de conc. Evang. (lib. 2, cap. 28).
+Intelligendum est autem quod de Archisynagogi filia subditur, factum esse cum ascendisset Jesus in navi rursus trans fretum; sed quantum post, non apparet: nisi enim fuisset intervallum, non esset quando fieret quod narrat Matthaeus de convivio domus suae; post quod factum nihil aliud continuo sequitur quam illud de Archisynagogi filia: sic enim ipse contexit, ut ipse transitus aperte indicet hoc consequenter narrari quod consequenter est factum.
 
 @ligacao
 Sequitur: Et venit quidam de archisynagogis nomine Jairus.
@@ -151,8 +151,8 @@ Sequitur: Et venit quidam de archisynagogis nomine Jairus.
 @trecho Chrysostomus
 Nomen posuit propter Judaeos, qui tunc erant, ut nomen miraculi fieret ostensivum. Sequitur: Et videns eum procidit ad pedes ejus, et deprecabatur eum multum, dicens: Quoniam filia mea in extremis est. Et quidam Matthaeus narrat Archisynagogum puellam mortuam nuntiasse; Marcus vero graviter infirmatam sed postmodum Archisynagogo, cum quo Dominus ire debebat, nuntiatum fuisse puellam mortuam esse. Matthaeus ergo eamdem rem similiter significat, quod scilicet mortuam suscitaverit, brevitatis causa eam dicens obiisse, quam constat mortuam suscitatam fuisse.
 
-@trecho Augustinus | de conc.
-Evang. (lib. 2, cap. 28). Attendit enim non verba patris de filia, sed, quod est potissimum, voluntatem: ita enim desperaverat ut potius eum vellet reviviscere non credens vivam posse inveniri quam morientem reliquerat.
+@trecho Augustinus | de conc. Evang. (lib. 2, cap. 28).
+Attendit enim non verba patris de filia, sed, quod est potissimum, voluntatem: ita enim desperaverat ut potius eum vellet reviviscere non credens vivam posse inveniri quam morientem reliquerat.
 
 @trecho Theophylactus | (Marc. 5, a med. Comm.).
 Fuit autem hic vir ex parte fideli, inquantum cecidit ad pedes Jesu, inquantum vero deprecatur ut veniat, non quantum oportebat habere fidem, ostendit. Oportebat enim dicere: Dic verbo, et sanabitur filia mea.
@@ -209,8 +209,8 @@ Adhuc eo loquente, veniunt nuntii ad Archisynagogum dicentes: Quia filia tua mor
 @trecho Theophylactus | (Marc. 5, non proc. a fin.).
 Hi qui circa Archisynagogum erant, Christum unum ex Prophetis esse credebant, et propter hoc eum deprecandum putabant ut veniens super puellam oraret; quia vero jam expiraverat puella, putabant non esse precandum: et ideo dicitur: Adhuc eo loquente, veniunt ad Archisynagogum, dicentes: Quia filia tua mortua est, quid ultra vexat Magistrum? Sed ipse Dominus ad confitendum patrem inducit: sequitur enim: Noli timere: tantummodo crede.
 
-@trecho Augustinus | de conc.
-Evang. (lib. 2, cap. 28). Non legitur, quod suis nuntiantibus et prohibentibus, ne jam magister veniret, ille consenserit; ac per hoc quod Dominus dixit ei, Noli, timere, crede, non diffidentem reprehendit, sed credentem robustius confirmavit. Si autem Evangelista Archisynagogum commemorasset dixisse quod sui a domo venientes dixerunt, quod jam non vexaretur Jesus, repugnarent ejus cogitationi verba quae posuit Matthaeus, eum dixisse, quod scilicet puella mortua esset.
+@trecho Augustinus | de conc. Evang. (lib. 2, cap. 28).
+Non legitur, quod suis nuntiantibus et prohibentibus, ne jam magister veniret, ille consenserit; ac per hoc quod Dominus dixit ei, Noli, timere, crede, non diffidentem reprehendit, sed credentem robustius confirmavit. Si autem Evangelista Archisynagogum commemorasset dixisse quod sui a domo venientes dixerunt, quod jam non vexaretur Jesus, repugnarent ejus cogitationi verba quae posuit Matthaeus, eum dixisse, quod scilicet puella mortua esset.
 
 @ligacao
 Sequitur: Et non admittit quemquam sequi se, nisi Petrum et Jacobum et Joannem fratrem Jacobi.
@@ -222,7 +222,7 @@ Non enim humilis Christus ad ostentationem voluit aliquid operari.
 Sequitur: Et veniunt in domum Archisynagogi, et vident tumultum et flentes et ejulantes multum.
 
 @trecho Chrysostomus
-Ipse autem jubet non ululare, tamquam puella non sit mortua, sed dormiens: unde sequitur: Et ingressus ait: Quid (turbamini et ploratis?? Puella non est mortua, sed dormit.
+Ipse autem jubet non ululare, tamquam puella non sit mortua, sed dormiens: unde sequitur: Et ingressus ait: Quid turbamini et ploratis?? Puella non est mortua, sed dormit.
 
 @trecho Hieronymus | (Marc. 5 circ. fin. Comment.).
 Archisynagogo dicitur: Filia tua mortua est; Jesus autem dixit: Non est mortua, sed dormit. Utrumque verum est; quasi dicat: Mortua est vobis, mihi dormit.
