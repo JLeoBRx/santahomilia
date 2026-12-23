@@ -5854,3 +5854,54 @@ edição corta o sermão. Do tomo 1, revisto pela edição de 1883.
 - **Avisos.** Quatro de frases (§1, §9, §17, §19), dois de algarismos (§17,
   §22) e um de razão de palavras (§23), com exame escrito. Nenhuma frase
   omitida.
+
+## v00-prefacio-1893 — Prefácio da edição de 1893
+
+Tarefa 2-18, 23/12/2026. Conferência:
+`revisao-traducao/v00-prefacio-1893.json`. Do lote de seis (v01 a v04 e os
+dois textos de abertura da edição de 1893) da oficina de tradução
+(`oficina/`), no fluxo novo: primeira redação, especificação e diário de
+cada escolha do modelo tradutor (`oficina/diariologSonnet.md`); decisões,
+correções aplicadas pelo revisor e revisão em `oficina/revisaoopus.md`.
+Cerca de 900 palavras no francês (parágrafos e notas), em 11 parágrafos e 2
+notas, da própria edição. Da acolhida dada aos Sermões e dos sufrágios dos
+bispos (§1), o prefácio conta como o Santo compunha os seus sermões e onde
+os hauria (§2–§5), por que se fez a edição (§6), o que falta à coleção e o
+que ela mostra do Santo (§7–§9), e a Providência que preparou a diocese de
+Belley (§10); fecha com o lugar e a data, 4 de agosto de 1893 (§11).
+
+- **Texto de abertura.** Não é sermão: na edição de 1893 vem antes dos
+  sermões, e não está na de 1883. O francês de partida foi conferido só com
+  o texto de trabalho. O cabeçalho de metadados vai sem `@tomo` e sem
+  `@ordem-no-tomo`, com a ressalva do texto de 1893 (ponto 6 da preparação
+  do ciclo 9). Sem parênteses de 1883.
+- **Cabeçalho.** Uma linha, «PREFÁCIO» (G-01); sem epígrafe.
+- **Tratamento.** O editor fala na 1ª pessoa do plural (G-12); não há fala
+  direta a um ouvinte. «Sua Grandeza o Senhor Bispo de Belley» (G-03).
+- **Formas do Santo e dos cargos.** «le Saint Curé d’Ars» → «o Santo Cura
+  d’Ars» (G-02); «M. Vianney» → «o padre Vianney» (G-10); «feu Monsieur
+  Dubois, curé de Fareins» → «o falecido padre Dubois, pároco de Fareins»;
+  «Serviteur de Dieu», título do processo, com maiúscula no §1, e «santo
+  servo de Deus» em minúsculas na data, pela norma portuguesa (G-18);
+  «34ème» → «34º».
+- **O que ficou como a edição dá.** «Ribadeneyra», com a grafia da edição
+  (G-07); «Saint-Antoine (Isère)» e a data (G-17); a citação da Escritura
+  sem dois-pontos e sem referência (G-16); a pergunta com «?» (G-14); os
+  nomes próprios (G-22).
+- **Vocabulário e pontuação.** «où il puisa» → «em que hauriu», como o
+  «haurir» do §8 (§3; R-v00-prefacio-1893-01); «écrites de la main du Saint»
+  → «escritas pela mão do Santo» (§3; -02); «venus de haut» → «vindos de
+  cima», das autoridades da Igreja, não do céu (§5; -03); «sufrágios»
+  (G-04); «compêndios» (G-08); «prédicas» (G-09); «remetido» (G-11);
+  «Sagrada Congregação dos Ritos» por extenso (G-05). As vírgulas de 6.4: a
+  vírgula antes de «et» fica (§6; -04); a do sujeito ao verbo sai, mas a da
+  relativa explicativa «de um espírito, que era» fica (§9; -05, G-15); a que
+  separava o nome do seu complemento sai (G-21).
+- **Notas.** Duas: a 1 com o latim do processo letra por letra e «1º
+  processo: Test.» (G-19, G-20); a 2 traduzida inteira, na 1ª pessoa do
+  plural. Nem o tradutor nem o revisor conferiram a citação da Escritura nem
+  o latim do processo com um texto aberto (G-24).
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; cinco correções do revisor, todas na conferência (5 mudanças, 28
+  dúvidas): as acima.
+- **Avisos.** A medição não deu aviso algum. Nenhuma frase omitida.
