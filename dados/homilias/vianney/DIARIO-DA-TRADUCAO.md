@@ -5169,3 +5169,68 @@ inéditos de 1893.
   (§20; R-v79-04; R-v42-10).
 - **Avisos.** Dois de frases (§6, §16) e um de palavra francesa (nota 6),
   pelo título da obra, com exame escrito. Nenhuma frase omitida.
+
+## v80 — Sermão sobre o exame de consciência
+
+Tarefa 2-17, 23/12/2026. Conferência: `revisao-traducao/v80.json`. Do lote
+de sete (v79 a v85) da oficina de tradução (`oficina/`), no fluxo novo:
+primeira redação, especificação e diário de cada escolha do modelo tradutor
+(`oficina/diariologSonnet.md`); decisões, correções aplicadas pelo revisor e
+revisão em `oficina/revisaoopus.md`. Cerca de 7.400 palavras no francês
+(parágrafos e notas), em 34 parágrafos e 16 notas, todas de 1893. Da
+confissão mal feita por falta de exame (§1–§2), o sermão trata do exame de
+consciência, do modo de o fazer e da matéria a examinar (§3–§20), da maneira
+de se confessar (§21–§24), das más confissões (§25–§29) e da confissão geral
+(§30–§34).
+
+- **Inédito.** Sermão inédito da edição de 1893, que não está na de 1883: o
+  francês de partida foi conferido só com a transcrição (decisão V1). O
+  cabeçalho da tradução diz isso em `@original` e traz a mesma `@ressalva`
+  de v14 e v17: se aparecer uma digitalização da edição de 1893, conferir o
+  francês e, se ele mudar, refazer a conferência da tradução. Sem parênteses
+  de 1883, porque o sermão não está nessa edição.
+- **Cabeçalho e epígrafe.** Três linhas, como a edição: «SERMÕES
+  INÉDITOS[^1]», «SERMÃO» e «SOBRE O EXAME DE CONSCIÊNCIA», com a chamada da
+  nota 1 onde a edição a põe (G-01). A nota 1 diz que os dois primeiros
+  inéditos foram dados no tomo primeiro, «Sobre a penitência» e «Sobre a
+  esmola», e que os outros vêm aqui, no fim da obra. O latim letra por
+  letra, com «ascondit» e «conse-quetur» como a edição dá (V19; G-03); a
+  linha francesa traduzida, «Aquele que esconde os seus pecados se perderá»
+  (G-02); a referência → «(Pr 28,13)».
+- **Tratamento.** «Vós» ao auditório e em todas as orações. Jesus ao cego de
+  Jericó em «tu», como nas Bíblias, e o cego a Jesus em «vós» (§9; G-08). O
+  penitente ao confessor, o leigo ao padre, «meu padre… o senhor» (§22, §31;
+  G-14). Não há «mon ami» nem outra apóstrofe a um só ouvinte.
+- **O que ficou como a edição dá.** «2Rs 11, X 1.» na nota 2, forma estranha
+  que não se corrige por conjectura (os Reis na numeração da Vulgata; G-22);
+  a assinatura «(Nota do Santo)» das notas 11, 15 e 16, com o ponto onde a
+  edição o põe (G-23).
+- **Erros da edição lidos pelo sentido.** «l’étal» e «foules» lidos «l’état»
+  e «fautes» (§2; G-04); «Sain-Esprit» lido «Saint-Esprit» (§7; G-07);
+  «remplis» lido «remplies» e o travessão de «-Et comment ?» (§12; G-09,
+  G-10); «prenez-là» lido «prenez-en» (§21; G-13), com o ponto suprido
+  depois de «parlent» (G-12); os hífens de fim de linha («res-sentent»,
+  «cin-quante», «orgueil-leux» e outros).
+- **Vocabulário.** «sans se reprocher ni son adultère, ni son homicide» →
+  «sem se censurar nem pelo seu adultério nem pelo seu homicídio» (§5;
+  R-v80-01); «Cette seule pensée» → «Só esse pensamento» (§18, §24;
+  R-v80-02, -05; R-v63-03); «veut bien encore nous donner» → «ainda se digna
+  dar-nos» (§19; R-v80-04); «depuis quel temps» → «desde quando» (§29;
+  R-v80-06); «brigandages» → «latrocínios» (§32; R-v80-07, G-20); «devant
+  tout le monde tous les péchés» → «diante de toda a gente todos os pecados»
+  (§32; R-v80-08); «Urias» (G-05); «se atola» (G-06); «dia assinalado»
+  (G-21); «Confesse à Dieu» → «o Confesso a Deus», o nome da oração como no
+  v48 (G-15); «gros péché» → «pecado grave»; «veilles» → «serões»; «cabaret»
+  → «taberna».
+- **Notas.** As referências no padrão brasileiro («Lc 18,35-42.», «Sl
+  17,29.», «Jó 13,23.», «1Cor 11,31.», «Lc 18,13.», «Mt 26,41.»); as notas 7
+  e 8 com o latim da Vulgata letra por letra; as notas 6, 13 e 14 explicam
+  palavras do texto, que ficam ao pé da letra (ponto 5 do ciclo 6). As
+  referências não foram conferidas contra um texto bíblico.
+- **Segunda leitura e revisão.** Nenhuma mudança na segunda leitura do
+  tradutor; oito correções do revisor, todas na conferência (8 mudanças, 26
+  dúvidas): as acima, mais a concordância «uma parte dos cristãos não veem
+  os seus pecados», com o plural do francês e dos verbos seguintes (§18;
+  R-v80-03).
+- **Avisos.** Três de frases (§18, §24, §28) e um de razão de palavras
+  (§17), com exame escrito. Nenhuma frase omitida.

@@ -1,0 +1,837 @@
+{
+ "_leia": "Conferência da tradução de um sermão (Etapa 2): a segunda leitura com o francês, as mudanças que ela fez, as dúvidas de tradução e o exame de cada aviso da verificação automática (traducao.py). Os hashes amarram o registro aos dois textos: se um mudar, a conferência tem de ser refeita.",
+ "sermao": "v80",
+ "tarefa": "2-17",
+ "data": "2026-12-23",
+ "original": "frances/v80.txt",
+ "traducao": "portugues/v80.txt",
+ "sha256_original": "4cfce653c771448187efb4dc170d906ff3776b014d71322ebc604d418ab583ec",
+ "sha256_traducao": "8bfb8be3119b5412d3ad7edf491f606578aaee6b189e61098a37bd6c6e660b89",
+ "como": "Tradução e segunda leitura do projeto (inteligência artificial), parágrafo a parágrafo, ao lado do francês; verificação automática com traducao.py. Não substitui revisão humana independente.",
+ "paragrafos_conferidos": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34
+ ],
+ "notas_conferidas": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16
+ ],
+ "mudancas_na_segunda_leitura": [
+  {
+   "bloco": "paragrafo 5",
+   "antes": "sem se censurar nem o seu adultério nem o seu homicídio",
+   "depois": "sem se censurar nem pelo seu adultério nem pelo seu homicídio",
+   "motivo": "R-v80-01 (revisor): «sans se reprocher ni son adultère, ni son homicide»: em português censura-se alguém «por» alguma coisa; sem a preposição, a frase não se constrói."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "Esse só pensamento deve fazer-nos",
+   "depois": "Só esse pensamento deve fazer-nos",
+   "motivo": "R-v80-02 (revisor): «Cette seule pensée»: «só» antes do demonstrativo (R-v63-03)."
+  },
+  {
+   "bloco": "paragrafo 18",
+   "antes": "uma parte dos cristãos não vê os seus pecados",
+   "depois": "uma parte dos cristãos não veem os seus pecados",
+   "motivo": "R-v80-03 (revisor): O francês dá o plural («ne voient pas»), e os verbos seguintes da mesma frase já estão no plural («não velam», «não querem»); com o singular, a frase muda de número no meio."
+  },
+  {
+   "bloco": "paragrafo 19",
+   "antes": "o tempo que Deus ainda quer nos dar",
+   "depois": "o tempo que Deus ainda se digna dar-nos",
+   "motivo": "R-v80-04 (revisor): «veut bien encore nous donner»: «vouloir bien» é «dignar-se», como no §1 do v79; «quer» perde a condescendência."
+  },
+  {
+   "bloco": "paragrafo 24",
+   "antes": "Esse só pensamento fazia tremer",
+   "depois": "Só esse pensamento fazia tremer",
+   "motivo": "R-v80-05 (revisor): «Cette seule pensée»: «só» antes do demonstrativo (R-v63-03)."
+  },
+  {
+   "bloco": "paragrafo 29",
+   "antes": "desde que tempo sois culpados",
+   "depois": "desde quando sois culpados",
+   "motivo": "R-v80-06 (revisor): «depuis quel temps»: em português, «desde quando»; «desde que» se lê como conjunção («contanto que» ou «a partir do momento em que»)."
+  },
+  {
+   "bloco": "paragrafo 32",
+   "antes": "não fizera senão banditismo",
+   "depois": "não fizera senão latrocínios",
+   "motivo": "R-v80-07 (revisor): G-20: «brigandages», no plural, são os roubos à mão armada; «latrocínios» guarda o plural e o sentido, e «banditismo» nomeia a condição, não os atos."
+  },
+  {
+   "bloco": "paragrafo 32",
+   "antes": "diante de todos todos os pecados",
+   "depois": "diante de toda a gente todos os pecados",
+   "motivo": "R-v80-08 (revisor): «devant tout le monde tous les péchés»: o «todos todos» seguido faz tropeçar; «toda a gente» é o «tout le monde» do francês."
+  }
+ ],
+ "duvidas_de_traducao": [
+  {
+   "bloco": "epigrafe",
+   "frances": "Celui qui cache ses péchés se perdra ; mais celui qui les confesse et qui s’en retire obtiendra miséricorde.",
+   "traducao": "Aquele que esconde os seus pecados se perderá; mas aquele que os confessa e que deles se afasta obterá misericórdia.",
+   "nota": "«se perderá»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "qu’il ne voit point l’étal de son âme",
+   "traducao": "que não vê o estado da sua alma",
+   "nota": "«étal»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "on se contente de se rappeler quelques foules qui sont les plus ordinaires",
+   "traducao": "contenta-se em lembrar algumas faltas que são as mais ordinárias",
+   "nota": "«foules»"
+  },
+  {
+   "bloco": "paragrafo 5",
+   "frances": "Non content de déshonorer la femme d’Urie",
+   "traducao": "Não contente de desonrar a mulher de Urias",
+   "nota": "«Urias»"
+  },
+  {
+   "bloco": "paragrafo 6",
+   "frances": "Voilà une image terrible d’un pécheur qui croupit dans quelques péchés d’habitude",
+   "traducao": "Eis uma imagem terrível de um pecador que se atola em alguns pecados de hábito",
+   "nota": "«atola»"
+  },
+  {
+   "bloco": "paragrafo 7",
+   "frances": "nous avons bien besoin des lumières du Sain-Esprit",
+   "traducao": "temos grande necessidade das luzes do Espírito Santo",
+   "nota": "«Sain-Esprit»"
+  },
+  {
+   "bloco": "paragrafo 8",
+   "frances": "qui res-sentent encore une certaine satisfaction",
+   "traducao": "que sentem ainda uma certa satisfação",
+   "nota": "«res-sentent»"
+  },
+  {
+   "bloco": "paragrafo 9",
+   "frances": "“Que voulez-vous de moi ? ” – “ Mon Dieu, lui répond l’aveugle, faites que je voie. ” – “ Eh bien, lui dit ce bon Jésus, voyez ! ”",
+   "traducao": "“Que queres de mim?” – “Meu Deus, responde-lhe o cego, fazei que eu veja.” – “Pois bem, diz-lhe esse bom Jesus, vê!”",
+   "nota": "«tu»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "-Et comment ? Cela n’est pas bien difficile.",
+   "traducao": "– E como? Isso não é muito difícil.",
+   "nota": "travessão"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "Examinez-vous sur les devoirs de votre état, comment vous les avez remplis",
+   "traducao": "Examinai-vos sobre os deveres do vosso estado, como os cumpristes",
+   "nota": "«remplis»"
+  },
+  {
+   "bloco": "paragrafo 12",
+   "frances": "Ne leur avez-vous pas fait prier le bon Dieu sans prendre de l’eau bénite, sans leur dire pourquoi l’on prenait de l’eau bénite",
+   "traducao": "Não os fizestes rezar ao bom Deus sem tomar água benta, sem lhes dizer por que se tomava água benta",
+   "nota": "«se tomava»"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "il n’est pas douteux que ceux qui ne se confessent que rarement, il leur faut plus de temps qu’à ceux qui se confessent souvent",
+   "traducao": "é fora de dúvida que aos que só raramente se confessam é preciso mais tempo do que aos que se confessam com frequência",
+   "nota": "anacoluto"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "Il en est de même pour ceux qui mènent une vie lâche et sensuelle ; qui croient que c’est assez d’une messe ; encore Dieu seul sait comment ils l’entendent !",
+   "traducao": "O mesmo se dá com os que levam uma vida frouxa e sensual; que creem que basta uma missa; e ainda só Deus sabe como a ouvem!",
+   "nota": "«só Deus»"
+  },
+  {
+   "bloco": "paragrafo 19",
+   "frances": "les plus gros péchés de la semaine : en suivant cette marche vous ne perdrez[^6] jamais vos péchés pour les déclarer",
+   "traducao": "os mais graves pecados da semana: seguindo esse caminho nunca perdereis[^6] os vossos pecados para os declarar",
+   "nota": "nota 6"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "frances": "et ne pas faire comme les enfants qui tournent la tête, qui parfois rient et parlent Cela annoncerait que vous ne comprenez pas mieux qu’eux",
+   "traducao": "e não fazer como as crianças que viram a cabeça, que às vezes riem e falam. Isso anunciaria que não compreendeis melhor do que elas",
+   "nota": "ponto"
+  },
+  {
+   "bloco": "paragrafo 21",
+   "frances": "renouvelez votre contrition, prenez-là de bonnes résolutions",
+   "traducao": "renovai a vossa contrição, tomai boas resoluções",
+   "nota": "«prenez-là»"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "en disant : “ Mon Père, bénissez-moi parce que j’ai beaucoup péché ”",
+   "traducao": "dizendo: “Meu padre, abençoe-me porque pequei muito”",
+   "nota": "«o senhor»"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "vous dites Mon Père, je m’accuse de tous ces péchés et de tous ceux de ma vie, tous ceux dont je ne me souviens pas ; j’en demande bien pardon à Dieu de tout mon cœur et à vous la pénitence et l’absolution, si vous le jugez à propos[^11].",
+   "traducao": "dizeis: Meu padre, acuso-me de todos estes pecados e de todos os da minha vida, de todos aqueles de que não me lembro; peço muito perdão a Deus de todo o meu coração e ao senhor a penitência e a absolvição, se o senhor julgar oportuno[^11].",
+   "nota": "«o senhor»"
+  },
+  {
+   "bloco": "paragrafo 22",
+   "frances": "récitez votre Confesse à Dieu jusqu’à ces mots : C’est ma faute.",
+   "traducao": "recitai o vosso Confesso a Deus até estas palavras: É minha culpa.",
+   "nota": "«Confesso»"
+  },
+  {
+   "bloco": "paragrafo 24",
+   "frances": "Non. seulement nous sommes continuellement portés au mal",
+   "traducao": "Não só somos continuamente levados ao mal",
+   "nota": "«Non.»"
+  },
+  {
+   "bloco": "paragrafo 25",
+   "frances": "et les lumières de l’Esprit-Saint, à qui ils ont fermé la porte de leur cœur, ne leur montrera pas l’état épouvantable",
+   "traducao": "e as luzes do Espírito Santo, a quem fecharam a porta do seu coração, não lhes mostrarão o estado espantoso",
+   "nota": "concordância"
+  },
+  {
+   "bloco": "paragrafo 26",
+   "frances": "ceux qui vont confessera à un autre quelques gros péchés et reviennent au même dire leurs petits péchés",
+   "traducao": "os que vão confessar a outro alguns pecados graves e voltam ao mesmo para dizer os seus pequenos pecados",
+   "nota": "«confessera»"
+  },
+  {
+   "bloco": "paragrafo 27",
+   "frances": "qui ne connaissent leurs devoirs envers leurs enfants et leurs domestiques",
+   "traducao": "que não conhecem os seus deveres para com os seus filhos e os seus criados",
+   "nota": "«pas»"
+  },
+  {
+   "bloco": "paragrafo 32",
+   "frances": "pendant toute sa vie il n’avait fait que brigandages",
+   "traducao": "durante toda a sua vida não fizera senão latrocínios",
+   "nota": "«banditismo» [«traducao» acertada por R-v80-07]"
+  },
+  {
+   "bloco": "nota 1 1893",
+   "frances": "Nous avons déjà donné au tome premier deux sermons inédits : Sur la pénitence et sur l’aumône.",
+   "traducao": "Já demos no tomo primeiro dois sermões inéditos: Sobre a penitência e sobre a esmola.",
+   "nota": "tomo"
+  },
+  {
+   "bloco": "nota 2 1893",
+   "frances": "II Reg. XI, X 1.",
+   "traducao": "2Rs 11, X 1.",
+   "nota": "forma estranha"
+  }
+ ],
+ "avisos_examinados": {
+  "paragrafo 17: razao": {
+   "aviso": "palavras 93 no francês, 78 na tradução (razão 0.84)",
+   "exame": "Contei as palavras dos dois lados: o francês tem 93 e a tradução 78 (razão 0,84, a poucos décimos do limite). Reli o parágrafo ao lado do francês: nenhuma frase foi omitida; o português é mais enxuto porque «Pour savoir combien il faut de temps, il est bien difficile de le savoir» e o anacoluto «il n’est pas douteux que ceux qui… il leur faut» ficam em frases mais curtas."
+  },
+  "paragrafo 18: frases": {
+   "aviso": "frases 20 no francês, 16 na tradução",
+   "exame": "Contei as frases dos dois lados: o francês tem 20 e a tradução 16. A diferença vem dos quatro «Hélas !» do parágrafo, que em português ficam «Ai, …» ligados à frase seguinte. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  },
+  "paragrafo 24: frases": {
+   "aviso": "frases 24 no francês, 21 na tradução",
+   "exame": "Contei as frases dos dois lados: o francês tem 24 e a tradução 21. A diferença vem dos dois «Hélas !» do parágrafo, que em português ficam «Ai, …» ligados à frase seguinte, e do «Non. seulement» da edição, em que o ponto depois de «Non» conta como fim de frase no francês (lido «Não só», sem ponto). Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  },
+  "paragrafo 28: frases": {
+   "aviso": "frases 6 no francês, 4 na tradução",
+   "exame": "Contei as frases dos dois lados: o francês tem 6 e a tradução 4. A diferença vem do ponto da abreviatura «M.F.» em «Que conclure de cela, M.F. ?», que conta como fim de frase no francês e não na tradução, e do «Hélas !» do fim, que em português fica «Ai, quantos sacrilégios…» ligado à frase seguinte. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+  }
+ },
+ "medidas": [
+  {
+   "bloco": "paragrafo 1",
+   "palavras": [
+    150,
+    148
+   ],
+   "razao": 0.99,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 2",
+   "palavras": [
+    302,
+    289
+   ],
+   "razao": 0.96,
+   "frases": [
+    14,
+    14
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 3",
+   "palavras": [
+    137,
+    129
+   ],
+   "razao": 0.94,
+   "frases": [
+    6,
+    6
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 4",
+   "palavras": [
+    256,
+    259
+   ],
+   "razao": 1.01,
+   "frases": [
+    6,
+    6
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 5",
+   "palavras": [
+    107,
+    104
+   ],
+   "razao": 0.97,
+   "frases": [
+    4,
+    4
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 6",
+   "palavras": [
+    245,
+    230
+   ],
+   "razao": 0.94,
+   "frases": [
+    11,
+    10
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 7",
+   "palavras": [
+    60,
+    58
+   ],
+   "razao": 0.97,
+   "frases": [
+    2,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 8",
+   "palavras": [
+    83,
+    75
+   ],
+   "razao": 0.9,
+   "frases": [
+    3,
+    3
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 9",
+   "palavras": [
+    246,
+    239
+   ],
+   "razao": 0.97,
+   "frases": [
+    16,
+    15
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 10",
+   "palavras": [
+    106,
+    102
+   ],
+   "razao": 0.96,
+   "frases": [
+    3,
+    3
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 11",
+   "palavras": [
+    149,
+    141
+   ],
+   "razao": 0.95,
+   "frases": [
+    3,
+    3
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 12",
+   "palavras": [
+    322,
+    285
+   ],
+   "razao": 0.89,
+   "frases": [
+    23,
+    22
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 13",
+   "palavras": [
+    106,
+    92
+   ],
+   "razao": 0.87,
+   "frases": [
+    8,
+    8
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 14",
+   "palavras": [
+    98,
+    96
+   ],
+   "razao": 0.98,
+   "frases": [
+    4,
+    4
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 15",
+   "palavras": [
+    97,
+    89
+   ],
+   "razao": 0.92,
+   "frases": [
+    8,
+    8
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 16",
+   "palavras": [
+    172,
+    158
+   ],
+   "razao": 0.92,
+   "frases": [
+    5,
+    5
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 17",
+   "palavras": [
+    93,
+    78
+   ],
+   "razao": 0.84,
+   "frases": [
+    4,
+    4
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 18",
+   "palavras": [
+    318,
+    296
+   ],
+   "razao": 0.93,
+   "frases": [
+    20,
+    16
+   ],
+   "mf_irmaos": [
+    3,
+    3
+   ]
+  },
+  {
+   "bloco": "paragrafo 19",
+   "palavras": [
+    561,
+    530
+   ],
+   "razao": 0.94,
+   "frases": [
+    22,
+    21
+   ],
+   "mf_irmaos": [
+    6,
+    6
+   ]
+  },
+  {
+   "bloco": "paragrafo 20",
+   "palavras": [
+    47,
+    51
+   ],
+   "razao": 1.09,
+   "frases": [
+    3,
+    3
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 21",
+   "palavras": [
+    230,
+    218
+   ],
+   "razao": 0.95,
+   "frases": [
+    8,
+    9
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 22",
+   "palavras": [
+    295,
+    271
+   ],
+   "razao": 0.92,
+   "frases": [
+    4,
+    4
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 23",
+   "palavras": [
+    219,
+    208
+   ],
+   "razao": 0.95,
+   "frases": [
+    9,
+    9
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 24",
+   "palavras": [
+    418,
+    388
+   ],
+   "razao": 0.93,
+   "frases": [
+    24,
+    21
+   ],
+   "mf_irmaos": [
+    4,
+    4
+   ]
+  },
+  {
+   "bloco": "paragrafo 25",
+   "palavras": [
+    181,
+    169
+   ],
+   "razao": 0.93,
+   "frases": [
+    7,
+    7
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 26",
+   "palavras": [
+    472,
+    440
+   ],
+   "razao": 0.93,
+   "frases": [
+    15,
+    15
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 27",
+   "palavras": [
+    91,
+    88
+   ],
+   "razao": 0.97,
+   "frases": [
+    2,
+    2
+   ],
+   "mf_irmaos": [
+    0,
+    0
+   ]
+  },
+  {
+   "bloco": "paragrafo 28",
+   "palavras": [
+    111,
+    97
+   ],
+   "razao": 0.87,
+   "frases": [
+    6,
+    4
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 29",
+   "palavras": [
+    143,
+    131
+   ],
+   "razao": 0.92,
+   "frases": [
+    4,
+    4
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 30",
+   "palavras": [
+    220,
+    204
+   ],
+   "razao": 0.93,
+   "frases": [
+    10,
+    10
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 31",
+   "palavras": [
+    311,
+    281
+   ],
+   "razao": 0.9,
+   "frases": [
+    7,
+    6
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 32",
+   "palavras": [
+    449,
+    414
+   ],
+   "razao": 0.92,
+   "frases": [
+    23,
+    22
+   ],
+   "mf_irmaos": [
+    2,
+    2
+   ]
+  },
+  {
+   "bloco": "paragrafo 33",
+   "palavras": [
+    44,
+    43
+   ],
+   "razao": 0.98,
+   "frases": [
+    2,
+    2
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  },
+  {
+   "bloco": "paragrafo 34",
+   "palavras": [
+    197,
+    188
+   ],
+   "razao": 0.95,
+   "frases": [
+    8,
+    8
+   ],
+   "mf_irmaos": [
+    1,
+    1
+   ]
+  }
+ ]
+}
