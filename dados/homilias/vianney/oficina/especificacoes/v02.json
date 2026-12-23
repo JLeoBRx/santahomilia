@@ -1,0 +1,201 @@
+{
+ "mudancas": [
+  {
+   "bloco": "paragrafo 2",
+   "antes": "Se me perguntais por que",
+   "depois": "Se me perguntardes por que",
+   "motivo": "segunda leitura: «Si vous me demandez» pede o futuro do subjuntivo"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "antes": "Mas se me perguntais qual foi",
+   "depois": "Mas se me perguntardes qual foi",
+   "motivo": "segunda leitura: «si vous me demandez» pede o futuro do subjuntivo"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "antes": "assuntos temporais",
+   "depois": "negócios temporais",
+   "motivo": "segunda leitura: precedente «negócios temporais» (v05, v08, v12)"
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "epigrafe",
+   "frances": "Souvenez-vous de vos fins dernières, et vous ne pécherez jamais.",
+   "traducao": "Lembrai-vos dos vossos novíssimos, e jamais pecareis.",
+   "nota": "«fins dernières» → «novíssimos», como v08 e v26; alternativa «últimos fins»"
+  },
+  {
+   "bloco": "paragrafo 1",
+   "frances": "qui est celui qui pourrait s’attacher",
+   "traducao": "quem é aquele que poderia apegar-se",
+   "nota": "«qui est celui qui» e «quel est celui qui» ficam os dois «quem é aquele que»; alternativa: «qual é aquele que»"
+  },
+  {
+   "bloco": "paragrafo 2",
+   "frances": "si je disais mieux",
+   "traducao": "para dizer melhor",
+   "nota": "alternativa: «se eu dissesse melhor»; precedente «para dizer melhor» (v05, v28)"
+  },
+  {
+   "bloco": "paragrafo 3",
+   "frances": "si nous pensions bien à tout cela, en faudrait-il davantage",
+   "traducao": "se pensássemos bem em tudo isto, seria preciso mais alguma coisa",
+   "nota": "alternativa: «precisaríamos de mais?»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "II voit combien",
+   "traducao": "Vê quanto",
+   "nota": "«II» da edição lido «Il»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "Ah ! Ciel !",
+   "traducao": "Ah! Céu!",
+   "nota": "sem precedente; alternativa: «Ah! Meu Deus!»"
+  },
+  {
+   "bloco": "paragrafo 10",
+   "frances": "mes parterres et mes beaux jardins",
+   "traducao": "os meus canteiros e os meus belos jardins",
+   "nota": "«parterres» → «canteiros», sem precedente; alternativa: «os meus jardins de flores»"
+  },
+  {
+   "bloco": "paragrafo 11",
+   "frances": "mais il faudrait donc nous le montrer",
+   "traducao": "mas então seria preciso mostrar-no-lo",
+   "nota": "«mostrar-no-lo» (ênclise do infinitivo com «nos» + «o»); alternativa: «mostrá-lo a nós»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "vous voyant venir à l’église, il m’a commandé de vous fermer la porte",
+   "traducao": "vendo-te vir à igreja, mandou-me fechar-te a porta",
+   "nota": "Santo Ambrósio ao imperador (uma só pessoa em relato): «tu», pela R-L3-01; alternativa «o senhor»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "il arrache ses habits royaux en prend de pauvres et de déchirés",
+   "traducao": "arranca as suas vestes reais e toma outras pobres e rasgadas",
+   "nota": "falta um «et» na edição; lido «et en prend»"
+  },
+  {
+   "bloco": "paragrafo 14",
+   "frances": "Mais si vous me demandez quelle fut la cause de tant de larmes",
+   "traducao": "Mas se me perguntardes qual foi a causa de tantas lágrimas",
+   "nota": "«si vous me demandez» → futuro do subjuntivo; alternativa: «se me perguntais»"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "Qui est celui qui s’attacherait si fort à la vie en pensant que peut-être demain il n’y sera plus.",
+   "traducao": "Quem é aquele que se apegaria tanto à vida pensando que talvez amanhã já não esteja nela.",
+   "nota": "pergunta fechada com ponto, mantida como a edição; alternativa: «?»"
+  },
+  {
+   "bloco": "paragrafo 15",
+   "frances": "ne mettrait pas tous ses soins à mériter les biens que le bon Dieu prépare à ceux qui l’ont aimé.",
+   "traducao": "não poria todos os seus cuidados em merecer os bens que o bom Deus prepara aos que o amaram.",
+   "nota": "a negativa faz parte da pergunta («quem não poria»), com o ponto da edição; alternativa: «?»"
+  },
+  {
+   "bloco": "paragrafo 17",
+   "frances": "Pensez-vous, mes amis, que Dieu aura encore pitié",
+   "traducao": "Pensais, meus amigos, que Deus ainda terá piedade",
+   "nota": "«mes amis» (plural): «vós»; alternativa: «tu» não cabe"
+  },
+  {
+   "bloco": "paragrafo 18",
+   "frances": "tête couverte de cendre et de poussière",
+   "traducao": "cabeça coberta de cinza e de poeira",
+   "nota": "«cendre» (singular) → «cinza», como o francês"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "frances": "le séjour de pleurs et de larmes",
+   "traducao": "a morada de prantos e de lágrimas",
+   "nota": "«séjour» → «morada», sem precedente; alternativa: «a mansão»"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "frances": "couvert de cendre, étant couchés",
+   "traducao": "cobertos de cinza, deitados",
+   "nota": "«couvert» (singular) lido «couverts»"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "frances": "Eh bien ! mon père, me dit-il, avez-vous vu les travaux",
+   "traducao": "Pois bem, meu pai, disse-me, viste os trabalhos",
+   "nota": "o superior a uma só pessoa em relato, «tu»; alternativa: «vistes»"
+  },
+  {
+   "bloco": "paragrafo 20",
+   "frances": "leur mettre les fers au cou et aux mains et des entraves aux pieds",
+   "traducao": "lhes pusesse ferros no pescoço e nas mãos e grilhões nos pés",
+   "nota": "«entraves» → «grilhões», sem precedente; alternativa: «peias»"
+  },
+  {
+   "bloco": "paragrafo 24",
+   "frances": "nous soyons encore si tièdes, si lâches et si languissants",
+   "traducao": "estejamos ainda tão mornos, tão frouxos e tão languescentes",
+   "nota": "«tièdes» → «mornos» (v56); alternativa: «tíbios»"
+  },
+  {
+   "bloco": "paragrafo 24",
+   "frances": "le bon Dieu ne nous a-t-il pas poursuivi par des remords de conscience, des bonnes pensées",
+   "traducao": "o bom Deus não nos perseguiu com remorsos de consciência, com bons pensamentos",
+   "nota": "«des bonnes pensées» → «bons pensamentos»; alternativa: «boas inspirações»"
+  },
+  {
+   "bloco": "paragrafo 25",
+   "frances": "Eh bien ! misérable, rendez-moi compte de tout ce que ma miséricorde a fait pour vous !",
+   "traducao": "Pois bem, miseráveis, prestai-me contas de tudo o que a minha misericórdia fez por vós!",
+   "nota": "singular da edição levado ao plural do auditório; alternativa: «tu»"
+  },
+  {
+   "bloco": "paragrafo 25",
+   "frances": "aux affaires du temps, aux amusements et à des riens",
+   "traducao": "nos negócios do tempo, nos divertimentos e em ninharias",
+   "nota": "«affaires du temps» → «negócios do tempo» (sem precedente exato; «negócios temporais», v05); alternativa «negócios temporais»"
+  },
+  {
+   "bloco": "paragrafo 25",
+   "frances": "Ô temps perdu ! ô éternité oubliée ! ô quelle méprise !",
+   "traducao": "Ó tempo perdido! ó eternidade esquecida! ó que engano!",
+   "nota": "«méprise» → «engano»; alternativa: «equívoco»"
+  },
+  {
+   "bloco": "paragrafo 27",
+   "frances": "quand nous seront interrogés pour rendre compte de notre vie",
+   "traducao": "quando formos interrogados para prestar contas da nossa vida",
+   "nota": "«seront» lido «serons»"
+  },
+  {
+   "bloco": "paragrafo 28",
+   "frances": "Dites-moi, misérable, qui depuis tant d’années avez des péchés cachés",
+   "traducao": "Dizei-me, miseráveis, que há tantos anos tendes pecados escondidos",
+   "nota": "singular da edição levado ao plural; alternativa: «tu» (mas o verbo é «avez»)"
+  },
+  {
+   "bloco": "paragrafo 28",
+   "frances": "Ce que je vous souhaite...",
+   "traducao": "O que vos desejo...",
+   "nota": "o sermão acaba cortado, como a edição"
+  },
+  {
+   "bloco": "nota 1 1893",
+   "frances": "L’Échelle sainte, cinquième degré.",
+   "traducao": "L’Échelle sainte, quinto degrau.",
+   "nota": "título da obra em francês como a edição; «degré» → «degrau»; alternativa: «A Escada Santa»"
+  }
+ ],
+ "exames": {
+  "paragrafo 10: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 31 e o português 29. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 14: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 19 e o português 16. A diferença de 3 vem de: «Hélas !» (2), «Eh bien !» (1) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 16: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 12 e o português 8. A diferença de 4 vem de «Hélas !» (3), que viram «Ai,» juntado à frase seguinte, e de «M. F.» (1), escrito com espaço na edição, cujo ponto a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 19: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 9 e o português 7. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 20: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 41 e o português 37. A diferença de 4 vem de: «Hélas !» (3), «Eh bien !» (1) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 23: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 8 e o português 6. A diferença de 2 vem de: «Hélas !» (2), «Eh bien !» (0) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida.",
+  "paragrafo 25: frases": "Contado frase por frase com o critério da ferramenta: o francês tem 30 e o português 26. A diferença de 4 vem de: «Hélas !» (2), «Eh bien !» (2) e «Eh quoi !» (0), que viram «Ai,», «Pois bem,» e «Como,» juntados à frase seguinte (seção 6.4, «Interjeição juntada»); e do ponto final de «M.F.» (0) seguido de espaço, que a ferramenta conta como fim de frase no francês e que em português («meus irmãos») não existe. Reli o parágrafo ao lado do francês: nenhuma frase foi omitida."
+ }
+}
