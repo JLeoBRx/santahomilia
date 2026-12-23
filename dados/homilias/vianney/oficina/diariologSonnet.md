@@ -22958,7 +22958,7 @@ Correção posterior dentro do lote: nenhuma.
 - Rascunho: `oficina/rascunhos/v01.txt`. Especificação: `oficina/especificacoes/v01.json`.
 - Tamanho (só parágrafos): 26 parágrafos; francês 6677 palavras, português 6089 (razão 0.91). 14 «M.F.» no francês, 17 «meus irmãos» no português.
 - Notas: 3 (de 1883: 1, 2, 3).
-- «mon ami» (e variantes de apóstrofe a um só ouvinte) no francês: 0. Cada ocorrência tem linha de tratamento no log, com o começo e o fim de cada trecho em «tu» e a marca de singular.
+- «mon ami» (e variantes de apóstrofe a um só ouvinte) no francês: 2 («Mon ami» no §20 e «mon cher ami» no §24). Cada ocorrência tem linha de tratamento no log, com o começo e o fim de cada trecho em «tu» e a marca de singular.
 - Parênteses de 1883: 17 «(» no francês, o mesmo número no português (a ferramenta confere por bloco); cada um tem linha no log.
 - Cabeçalho: duas linhas, «PRIMEIRO DOMINGO DO ADVENTO» e «Sobre o Juízo final», sem chamada de nota. Epígrafe de quatro linhas: o latim letra por letra, duas linhas francesas (a segunda continua a primeira) e a referência «(S. Luc, XXI, 27.)» → «(Lc 21,27)». O francês diz «le Fils de Dieu» onde o latim diz «Filium hominis»; traduzi o francês.
 - Plano do sermão: §1–§5 introdução (o Juiz, as diferenças entre a criação e o fim do mundo); I. (§6–§9) os sinais que precedem o juízo (o dilúvio, Jerusalém, o fim do universo) e a ressurreição dos justos; §10–§12 a ressurreição dos justos e dos réprobos; §13–§16 o Juiz e a leitura dos pecados; §17–§21 as desculpas dos pecadores (ignorância, fraqueza); §20–§23 as ocasiões e os maus exemplos, o rei Bogoris; §24–§25 São Jerônimo, Santo Agostinho e Alípio, o solitário de São João Clímaco; §26 conclusão.
@@ -23862,7 +23862,7 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Rascunho: `oficina/rascunhos/v03.txt`. Especificação: `oficina/especificacoes/v03.json`.
 - Tamanho (só parágrafos): 25 parágrafos; francês 5917 palavras, português 5293 (razão 0.89). 34 «M.F.» no francês, 34 «meus irmãos» no português.
 - Notas: 1 (de 1893: 1).
-- «mon ami» (e variantes de apóstrofe a um só ouvinte) no francês: 13. Cada ocorrência tem linha de tratamento no log, com o começo e o fim de cada trecho em «tu» e a marca de singular.
+- «mon ami» (e variantes de apóstrofe a um só ouvinte) no francês: 15 (13 «mon ami» e 2 «Mon ami» com maiúscula). Cada ocorrência tem linha de tratamento no log, com o começo e o fim de cada trecho em «tu» e a marca de singular.
 - Parênteses de 1883: 9 «(» no francês, o mesmo número no português (a ferramenta confere por bloco); cada um tem linha no log.
 - Cabeçalho: duas linhas, «SEGUNDO DOMINGO DO ADVENTO» e «Sobre o respeito humano», sem chamada de nota. Epígrafe de duas linhas: o latim letra por letra («scandatizatus», como a edição) e a linha francesa com a referência «(S.Matth., XI, 6.)» no fim da mesma linha → «(Mt 11,6)».
 - Plano do sermão: §1 introdução e as duas partes; I. (§2–§17) o respeito humano ultraja o bom Deus (os ímpios de primeira classe, §2–§4; os maus cristãos, §5; quem são os que o cometem, §6–§12; seus efeitos, §13–§16; a inconstância, §17); II. (§18–§24) o espírito fraco de quem escarnece da piedade (hipócritas, §18; a própria piedade, §19; a inveja, §20–§23; a Cruz, §24); §25 conclusão.
@@ -25457,3 +25457,38 @@ Greps feitos em `portugues/` e em `oficina/rascunhos/`:
 - Limitações: os nomes de livros e versículos bíblicos das notas e da epígrafe não foram conferidos contra um texto bíblico; os termos sem precedente estão em E e em G.
 - Lote v01 a v04 e textos de abertura: este texto está entregue; os seguintes seguem sem interrupção.
 - Entregue para revisão.
+
+## Fecho do lote v01 a v04 e textos de abertura (tarefa 2-18)
+
+Os seis textos foram traduzidos em ordem, um por vez, cada um com rascunho, especificação, seção no diário (partes A a H) e as verificações em 0, e cada um com commit e envio próprios. Os dois textos de abertura (prefácio e aprovações da edição de 1893) não são sermões: o cabeçalho de metadados vai sem tomo e sem ordem, com a ressalva do texto de 1893. Commits de entrega de cada texto:
+
+| Texto | Commit |
+|---|---|
+| v01 | a67a228 |
+| v02 | c5f7688 |
+| v03 | 3eb31da |
+| v04 | f1c5aa9 |
+| v00-prefacio-1893 | f49f748 |
+| v00-aprovacoes-1893 | ee6d297 |
+
+Verificação final dos seis textos, rodada de uma vez antes do commit de fecho:
+
+- `medir-rascunho`: 0 erros nos seis, sem aviso de fórmula. Os avisos que restam são de contagem de frases, de razão de palavras, de algarismos e de palavras francesas (o latim do §37 das aprovações); todos têm exame escrito na especificação. O prefácio não deu aviso algum.
+- `verificar-espec` (com `dados/homilias/vianney/oficina/especificacoes/NN.json`): 0 problemas nos seis.
+- `verificar-diario`: 0 citações fora dos textos nos seis.
+- Testes (`node --test "ferramentas/testes/*.test.mjs"`): 801 aprovados, 0 falhas.
+
+Dúvidas para o revisor: estão na parte G de cada texto, sem interromper o lote. As que mais pedem decisão:
+
+- v01: «Mon ami» (§20) e «mon cher ami» (§24, de Santo Agostinho a Alípio) abrindo o «tu»; as falas de Cristo e das almas em «tu» só onde o francês já usa «tu».
+- v02: «fins dernières» → «novíssimos»; Santo Ambrósio a Teodósio e o superior ao penitente em «tu»; o vocativo singular «misérable» com verbo plural, que ficou no plural.
+- v03: os quinze «mon ami» e o «Pauvre aveugle» (§13) abrindo o «tu»; «scandatizatus» da epígrafe como a edição; Herodes ao carrasco em «tu».
+- v04: «quarta disposição» (sem precedente); «200 jours» no texto e «300 jours» na nota 6; «!OO jours» lido «300»; «via-sacra» e «denegrir» sem precedente.
+- v00-prefacio-1893: «Santo Cura d’Ars», «santo Pároco» e «servo de Deus» (ponto 7); «Ribadeneyra» com a grafia da edição; «prônes» → «prédicas»; «sufrágios» e «Fareins» sem precedente.
+- v00-aprovacoes-1893: «ARCEBISPADO» e «Arcipreste» sem precedente; «o santo padre Vianney» para «le Saint Monsieur Vianney»; «Mgr» → «Mons.»; «défaut d’incapacité» lido «falta de capacidade»; a pontuação que falta no §84 lida como «;»; a fala de Montalembert a Chocarne em «vós».
+
+Limitações comuns: as referências bíblicas das notas e das epígrafes não foram conferidas contra um texto bíblico; os nomes próprios e os termos sem precedente em `portugues/` estão marcados «NÃO achei precedente» na parte E de cada texto; os textos de abertura foram conferidos só com a transcrição da edição de 1893, como diz a ressalva do cabeçalho.
+
+Correção no próprio fecho: a contagem de «mon ami» na parte A de v01 (de 0 para 2) e de v03 (de 13 para 15) foi corrigida, porque a contagem automática não pegava o «Mon ami» com maiúscula; o log desses dois sermões já trazia as ocorrências.
+
+Correção posterior dentro do lote: nenhuma.
