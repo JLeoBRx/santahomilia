@@ -690,7 +690,10 @@ def grafia(ks, leit, lex, freq):
         # («accedimus» de Vivès contra «aceedimus», o mesmo «c» lido «e» nos dois OCRs de Parma)
         boas = [(w, kk) for w, kk in formas.items() if freq[w] > sum(1 for k in kk if k in ('vives', 'turim'))]
     if not boas:
-        w, kk = max(formas.items(), key=lambda x: len(x[1]))
+        tops = sorted(formas.items(), key=lambda x: -len(x[1]))
+        if len(tops) > 1 and len(tops[0][1]) == len(tops[1][1]):
+            return None  # duas formas desconhecidas empatadas («seaturiebat» e «scaturiebat»): fica para a imagem
+        w, kk = tops[0]
         return leit[ordem_de_grafia(kk)[0]] if len(kk) >= 2 else None
     boas.sort(key=lambda x: (-len(x[1]), -freq[x[0]]))
     return leit[ordem_de_grafia(boas[0][1])[0]]
