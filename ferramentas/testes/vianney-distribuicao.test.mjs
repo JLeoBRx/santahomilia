@@ -99,7 +99,7 @@ describe('Vianney, Etapa 3: estudo da distribuição (3-01)', { skip: !fs.exists
     // a prévia, antes da publicação, continua no histórico
     assert.match(E3.historico_do_estado.at(-1), /em prévia no site .*a publicação aguarda a autorização do responsável; nada publicado$/);
     assert.equal(E3.tarefas.find((t) => t.id === '3-01').estudo, 'ESTUDO-DISTRIBUICAO.md');
-    assert.deepEqual(E3.tarefas.map((t) => t.id), ['3-01', '3-02', '3-03']);
+    assert.deepEqual(E3.tarefas.map((t) => t.id).slice(0, 3), ['3-01', '3-02', '3-03']);
     assert.match(E3.historico_do_estado.at(-2), /aguarda a autorização do responsável; nada aplicado ao site$/);
     assert.match(E3.tarefas.find((t) => t.id === '3-03').publicacao.aprovacao, /^«pode merger e publicar oficialmente» \(responsável, 2026-12-23\)/);
   });

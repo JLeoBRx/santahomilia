@@ -795,7 +795,10 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
         const partes = texto(it.sermao).split('\n\n');
         const k = partes.findIndex((p) => p.startsWith('@cabecalho\n'));
         // a referência de v71 muda depois, na 1C2-07 (V12): só essa linha, e só ela
-        const depois = it.sermao === 'v71' && APLICADA_1C2_07() ? [...it.decisao.depois.slice(0, 2), '(Lévit., xix, 2.)'] : it.decisao.depois;
+        // e o hífen de corte de linha do latim de v80 sai depois, na 3-04 (só essa palavra)
+        const depois = it.sermao === 'v71' && APLICADA_1C2_07() ? [...it.decisao.depois.slice(0, 2), '(Lévit., xix, 2.)']
+          : it.sermao === 'v80' && CAMADAS.some((c) => c.id === '3-04') ? [it.decisao.depois[0].replace('conse-quetur', 'consequetur'), ...it.decisao.depois.slice(1)]
+          : it.decisao.depois;
         assert.deepEqual(partes[k + 1].split('\n'), ['@epigrafe', ...depois], `${it.sermao}: bloco @epigrafe`);
         assert.equal(partes.filter((p) => p.startsWith('@epigrafe\n')).length, 1, it.sermao);
         const cab = partes[k].split('\n').slice(1);
@@ -2613,7 +2616,7 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     assert.ok(agora.includes('il y a 200 jours d’indulgences[^6]'), '«200 jours» confirmado na imagem fica');
     for (const rx of [/^@.*$/gm, /\[\^\d+\]/g, /[()]/g]) assert.deepEqual(agora.match(rx), antes.match(rx), `v04: ${rx}`);
     // nenhum outro sermão muda; «!OO» não fica em nenhum
-    for (const s of CAT) if (s.codigo !== 'v04') assert.equal(texto(s.codigo), textoDepoisDe(s.codigo, '1C3-08'), `${s.codigo}: mudou na 2-19`);
+    for (const s of CAT) if (s.codigo !== 'v04') assert.equal(textoDepoisDe(s.codigo, '2-19'), textoDepoisDe(s.codigo, '1C3-08'), `${s.codigo}: mudou na 2-19`);
     assert.deepEqual(CAT.filter((s) => texto(s.codigo).includes('!OO')).map((s) => s.codigo), []);
     // catálogo: v04 cita o registro e conta as palavras do texto corrigido; o registro guarda a contagem de antes
     const c4 = CAT.find((s) => s.codigo === 'v04');
@@ -2637,5 +2640,42 @@ describe('Vianney, Etapa 1: sumário e conferência com 1883', () => {
     const RT = ler('revisao-traducao/v04.json');
     assert.equal(RT.sha256_original, crypto.createHash('sha256').update(agora, 'utf8').digest('hex'));
     assert.ok(!('paragrafo 22: algarismos' in RT.avisos_examinados));
+  });
+
+  test('3-04: correção do hífen de v80 na epígrafe («conse-quetur» → «consequetur»), depois da publicação, no francês e na tradução', () => {
+    const ids = CAMADAS.map((c) => c.id);
+    if (!ids.includes('3-04')) return;
+    assert.equal(ids.indexOf('3-04'), ids.indexOf('2-19') + 1, 'camada 3-04 logo depois da 2-19');
+    const R = ler('revisao-1883/correcao-hifen-v80.json');
+    assert.equal(R.tarefa, '3-04');
+    assert.match(R.autorizacao, /^«Corrigir hífen v80» \(responsável, 23\/12\/2026\)/);
+    assert.deepEqual(R.resumo, { casos: 1, vistos_na_imagem: 0, sermoes_alterados: 1, trocas: 1 });
+    const d = R.decisoes[0];
+    assert.deepEqual([R.decisoes.length, d.sermao, d.tomo, d.bloco, d.forma_anterior, d.forma_adotada, d.pagina_1883_pdf, d.leitura_1883],
+      [1, 'v80', 4, '@epigrafe', 'conse-quetur', 'consequetur', null, null]);
+    assert.match(d.evidencia, /«CONSE-\/QUETUR» \(V19/);
+    assert.deepEqual(R.variantes_1893.map((v) => [v.sermao, v.forma_recebida, v.forma_adotada]), [['v80', 'misericordiam conse-quetur', 'misericordiam consequetur']]);
+    // a troca: só o hífen, na epígrafe de v80; o texto de agora é o da 2-19 com só essa troca
+    const it = R.itens[0], antes = textoDepoisDe('v80', '2-19'), agora = texto('v80');
+    assert.deepEqual([R.itens.length, it.codigo, it.antes, it.depois], [1, 'v80', '-', '']);
+    assert.equal(agora, antes.slice(0, it.posicao_antes) + antes.slice(it.posicao_antes + 1));
+    assert.ok(antes.includes('misericordiam conse-quetur.') && agora.includes('@epigrafe\nQui ascondit scelera sua, non dirigetur : qui autem confessus fuerit et reliquerit ea, misericordiam consequetur.\n'));
+    for (const s of CAT) if (s.codigo !== 'v80') assert.equal(texto(s.codigo), textoDepoisDe(s.codigo, '2-19'), `${s.codigo}: mudou na 3-04`);
+    assert.deepEqual(CAT.filter((s) => texto(s.codigo).includes('conse-quetur')).map((s) => s.codigo), []);
+    // os outros hífens mantidos de v80 (1C3-04) continuam
+    for (const h of ['res-sentent', 'ou-vriront', 'com-pris']) assert.ok(agora.includes(h), h);
+    assert.deepEqual(CAT.find((s) => s.codigo === 'v80').correcoes_posteriores, ['revisao-1883/correcao-hifen-v80.json']);
+    // a tradução: a mesma troca no latim; a conferência refeita sobre os dois textos
+    const pt = fs.readFileSync(path.join(V, 'portugues', 'v80.txt'), 'utf8');
+    assert.ok(pt.includes('misericordiam consequetur.') && !pt.includes('conse-quetur') && pt.includes('Qui ascondit'));
+    const RT = ler('revisao-traducao/v80.json');
+    assert.equal(RT.sha256_original, crypto.createHash('sha256').update(agora, 'utf8').digest('hex'));
+    assert.equal(RT.sha256_traducao, crypto.createHash('sha256').update(pt, 'utf8').digest('hex'));
+    // a Etapa 1 não é reaberta; registro, relatório e decisão V19 com a nota
+    assert.deepEqual(REG.decisoes.map((x) => x.id), Array.from({ length: 24 }, (_, i) => `V${i + 1}`));
+    assert.equal(REG.decisoes.find((x) => x.id === 'V19').correcoes_posteriores[0].tarefa, '3-04');
+    assert.ok(fs.readFileSync(path.join(V, 'revisao-1883', 'RELATORIO-ETAPA1.md'), 'utf8').includes('## 16. Correção depois da publicação (tarefa 3-04)'));
+    assert.ok(REG.etapas.etapa_3.tarefas.some((x) => x.id === '3-04' && x.registro === 'revisao-1883/correcao-hifen-v80.json'));
+    assert.ok(REG.etapas.etapa_1.correcoes_depois_do_encerramento.some((x) => x.tarefa === '3-04'));
   });
 });

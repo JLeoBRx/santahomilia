@@ -5196,7 +5196,11 @@ de se confessar (§21–§24), das más confissões (§25–§29) e da confissã
   esmola», e que os outros vêm aqui, no fim da obra. O latim letra por
   letra, com «ascondit» e «conse-quetur» como a edição dá (V19; G-03); a
   linha francesa traduzida, «Aquele que esconde os seus pecados se perderá»
-  (G-02); a referência → «(Pr 28,13)».
+  (G-02); a referência → «(Pr 28,13)». Depois da publicação, o responsável
+  autorizou tirar o hífen («Corrigir hífen v80», 23/12/2026): o francês e a
+  tradução trazem agora «consequetur» (tarefa 3-04,
+  `revisao-1883/correcao-hifen-v80.json`), e a conferência foi registrada de
+  novo sobre os dois textos; o «ascondit» fica como a edição dá.
 - **Tratamento.** «Vós» ao auditório e em todas as orações. Jesus ao cego de
   Jericó em «tu», como nas Bíblias, e o cego a Jesus em «vós» (§9; G-08). O
   penitente ao confessor, o leigo ao padre, «meu padre… o senhor» (§22, §31;
