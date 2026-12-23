@@ -1,23 +1,26 @@
 {
  "estatisticas": {
   "so_a_base": 852,
-  "unanime": 75746,
-  "maioria": 15982,
-  "duvida": 547,
-  "pontuacao": 2844,
-  "lexico": 325,
-  "autor": 1409,
+  "unanime": 75740,
+  "maioria": 15971,
+  "decisao": 39,
+  "pontuacao": 2843,
+  "lexico": 265,
+  "autor": 1411,
   "parma_no_empate": 66,
   "erro_comum_de_parma": 147,
+  "duvida": 584,
   "acrescentada": 15,
+  "virgula": 133,
+  "ponto_tirado": 51,
   "tirada": 376
  },
  "decisoes": {
-  "registradas": 0,
-  "aplicadas": 0,
+  "registradas": 39,
+  "aplicadas": 39,
   "sem_lugar": []
  },
- "duvidas_pendentes": 712,
+ "duvidas_pendentes": 811,
  "divisao": {
   "0": {
    "avisos": [
@@ -197,7 +200,9 @@
    "pagina": 420
   }
  ],
- "indicacoes_sem_fim": [],
+ "indicacoes_sem_fim": [
+  "l422:1804:539"
+ ],
  "variantes": [
   {
    "chave": "l352:641:2524",
@@ -1119,7 +1124,7 @@
   },
   {
    "chave": "l458:1224:459",
-   "texto": "ans]",
+   "texto": "ans",
    "capitulo": null,
    "pagina": 442
   },
@@ -1233,7 +1238,7 @@
   },
   {
    "chave": "l458:883:910",
-   "texto": "I]",
+   "texto": "I",
    "capitulo": null,
    "pagina": 442
   },

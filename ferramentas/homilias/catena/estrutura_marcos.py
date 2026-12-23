@@ -319,7 +319,10 @@ def indicacao(ts, i):
     nome = ts[i]['nucleo']
     if j < len(ts) and ts[j]['nucleo'] in SEGUNDO_NOME:
         j += 1
-    if FIM_DE_FRASE.search(ts[j - 1]['txt']) and not (j < len(ts) and ts[j]['txt'].startswith('(')):
+    # o ponto depois do nome (mal lido) não fecha a frase se a palavra seguinte é minúscula («super Lucam»): o trecho
+    # nunca começa por minúscula
+    if FIM_DE_FRASE.search(ts[j - 1]['txt']) and not (j < len(ts) and (ts[j]['txt'].startswith('(') or
+                                                                        ts[j]['nucleo'][:1].islower())):
         return '', j
     partes = []
     k = j
@@ -329,7 +332,10 @@ def indicacao(ts, i):
     # palavras soltas («in Prologo», «de cons. Evang.»), depois os parênteses
     while k < len(ts) and len(partes) < 12 and not ts[k]['txt'].startswith('('):
         partes.append(ts[k]['txt'])
-        if ts[k]['txt'].endswith('.') and not ABREV.match(ts[k]['txt']):
+        adiante = ts[k + 1:k + 9]
+        if ts[k]['txt'].endswith('.') and not ABREV.match(ts[k]['txt']) and \
+                not (k + 1 < len(ts) and ts[k + 1]['nucleo'][:1].islower()) and \
+                not (any(')' in x['txt'] for x in adiante) and not any('(' in x['txt'] for x in adiante)):
             k += 1
             if not (k < len(ts) and ts[k]['txt'].startswith('(')):
                 return ' '.join(partes), k
@@ -340,7 +346,8 @@ def indicacao(ts, i):
         inicio = k
         while k < len(ts) and k - inicio < 30:
             t = ts[k]
-            if k > inicio and FECHO_LIDO_ERRADO.match(t['txt']):
+            if k > inicio and FECHO_LIDO_ERRADO.match(t['txt']) and t.get('regra') in ('so_a_base', 'duvida') and \
+                    not any(re.search(r'\d', v) for v in t.get('outras_leituras', ())):
                 # o «)» que o OCR leu como «j», «J», «]», «3»...: vale como «)» e sai do texto
                 partes.append(')' + ('.' if t['txt'].endswith('.') else ''))
                 k += 1
@@ -348,17 +355,19 @@ def indicacao(ts, i):
             partes.append(t['txt'])
             prof += t['txt'].count('(') - t['txt'].count(')')
             k += 1
-            if prof <= 0 or t.get('fecha'):
+            # o «)» que a base traz logo adiante vale mais que o fecho das outras leituras
+            fecha_adiante = any(')' in x['txt'] or x.get('fecha') for x in ts[k:k + 6])
+            if prof <= 0 or (t.get('fecha') and not fecha_adiante):
                 break
             if k < len(ts) and k - inicio >= 2 and re.search(r'[\.\?]$', t['txt']) and \
                     ts[k]['nucleo'][:1].isupper() and not ABREV.match(ts[k]['txt']) and \
-                    ts[k]['nucleo'] not in INDICACAO_INICIO and numero(ts[k]) is None:
+                    ts[k]['nucleo'] not in INDICACAO_INICIO and numero(ts[k]) is None and not fecha_adiante:
                 break  # fim de frase e palavra maiúscula: começa o trecho (o «)» se perdeu)
         else:
             avisos_indicacao.append(ts[inicio].get('chave'))
         # o «)» que só a base traz depois do fim da indicação (mal lido «3.», ou solto: «). Magnum»): sai do texto
         if k < len(ts) and partes and ((FECHO_LIDO_ERRADO.match(ts[k]['txt']) and ts[k].get('regra') == 'so_a_base')
-                                       or (not ts[k]['nucleo'] and ts[k]['txt'].startswith(')'))):
+                                       or (not ts[k]['nucleo'] and re.match(r'^[\)»]', ts[k]['txt']))):
             if ')' not in partes[-1]:
                 partes.append(')')
             if ts[k]['txt'].endswith('.') and not partes[-1].endswith('.'):
@@ -371,6 +380,9 @@ def indicacao(ts, i):
     return ' '.join(partes), k
 
 
+POSPOSITIVAS = {'uero', 'autem', 'enim', 'quidem', 'igitur', 'ergo', 'quoque', 'tamen', 'itaque'}
+
+
 def trechos(ts, comeca_com_autor=True):
     """divide uma seção do comentário (ou o prefácio) em [('trecho', autor, indicação, palavras),
     ('ligacao', None, '', palavras)]; as palavras levam a marca de parágrafo"""
@@ -380,6 +392,8 @@ def trechos(ts, comeca_com_autor=True):
     while i < len(ts):
         t = ts[i]
         a = eh_autor(t)
+        if a and i + 1 < len(ts) and L.normalizar(ts[i + 1]['nucleo']) in POSPOSITIVAS:
+            a = None  # «Petrus vero ut...»: o nome é do texto, não do autor do trecho
         ant = ts[i - 1]['txt'] if i > 0 else '.'
         abre = t.get('recuo', 0) > 35
         if a and (i == 0 or FIM_DE_FRASE.search(ant) or abre) and (t['nucleo'][:1].isupper()):

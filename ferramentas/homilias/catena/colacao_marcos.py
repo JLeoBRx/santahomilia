@@ -276,13 +276,14 @@ def com_pontuacao(forma, modelo, outros=None):
                 if sinal and n >= 2:
                     d = sinal
         elif set(d) <= SINAIS_TROCADOS:
-            # (só quando o OCR do archive.org leu a palavra inteira, sem engolir o sinal: «esfi» por «est?»)
             q1 = outros.get('parma-archive')
             s1 = sinais.get('parma-archive')
-            nuc = forma['n'] if isinstance(forma, dict) else L.normalizar(forma)
-            if s1 is not None and s1 != d and set(s1) <= SINAIS_TROCADOS and q1['n'] == nuc and \
+            if s1 is not None and s1 != d and set(s1) <= SINAIS_TROCADOS and \
                     any(v == s1 for k, v in sinais.items() if k != 'parma-archive'):
                 d = s1
+    if outros and ('[' in a + d or ']' in a + d) and not any('[' in q['txt'] or ']' in q['txt']
+                                                           for q in outros.values() if q is not modelo):
+        a, d = a.replace('[', ''), d.replace(']', '')  # colchete que só o OCR novo vê: mancha
     nuc = forma['nucleo'] if isinstance(forma, dict) else forma
     return a + nuc + d
 
@@ -342,7 +343,23 @@ def votar(base, outras, lex, freq, decisoes):
             a = autor_versalete(p['nucleo'])
             if a and pode_ser_autor(p, a, *vizinhas):
                 fortes = {a}
-        if not p['nucleo']:
+        if dec:
+            # a decisão tomada na imagem: «∅» tira a palavra, «=» fica a leitura da base como está, «=texto» vale
+            # exatamente como escrito, uma leitura com sinais ou espaços também, uma palavra só recebe a pontuação da
+            # base
+            regra = 'decisao'
+            lei = dec['leitura']
+            if lei == '∅':
+                escolha = ''
+            elif lei == '=':
+                escolha = p['txt']
+            elif lei.startswith('='):
+                escolha = lei[1:]
+            elif re.search(r'[^A-Za-zÀ-ÿæœÆŒ0-9]', lei):
+                escolha = lei
+            else:
+                escolha = com_pontuacao(lei, p, leit)
+        elif not p['nucleo']:
             a, d = pontuacao(p['txt'])
             # o sinal solto da base contra o das outras: o que outra leitura traz solta no mesmo lugar, ou colado à
             # palavra anterior (Turim lê «Pharisaei).» onde o OCR novo de Parma lê «».»); dois iguais vencem
@@ -357,19 +374,6 @@ def votar(base, outras, lex, freq, decisoes):
             if d and sinal and n >= 2 and sinal != d and ('»' in d) != ('»' in sinal):
                 d = sinal
             regra, escolha = 'pontuacao', (a + d if p['txt'].strip() not in ('—', '-') else '')
-        elif dec:
-            # a decisão tomada na imagem: «∅» tira a palavra, «=» fica a leitura da base como está, uma leitura com
-            # sinais ou espaços vale como está escrita, uma palavra só recebe a pontuação da base
-            regra = 'decisao'
-            lei = dec['leitura']
-            if lei == '∅':
-                escolha = ''
-            elif lei == '=':
-                escolha = p['txt']
-            elif re.search(r'[^A-Za-zÀ-ÿæœÆŒ0-9]', lei):
-                escolha = lei
-            else:
-                escolha = com_pontuacao(lei, p, leit)
         elif so_numeros and len(orden) > 1:
             pass  # números que divergem (o 3 de Parma sai 5 nos dois OCRs): sempre conferidos na imagem
         elif len(fortes) == 1 and not conhecida(p, lex) and (len(orden) > 1 or L.normalizar(p['nucleo']) !=
@@ -392,6 +396,13 @@ def votar(base, outras, lex, freq, decisoes):
                 regra = 'erro_comum_de_parma'
         else:
             validos = [g for g in orden if any(conhecida(leit[k], lex) for k in g[1])]
+            if len(validos) == 1 and len(validos[0][1]) == 1:
+                # uma leitura só, que não se parece com nenhuma das outras («num» de Vivès, desalinhado, contra
+                # «intantum»): fica para a imagem
+                q = leit[validos[0][1][0]]
+                if max((difflib.SequenceMatcher(None, q['n'], leit[k]['n']).ratio() for k in leit
+                        if k not in validos[0][1]), default=1) < 0.7:
+                    validos = []
             if len(validos) == 1:
                 orden = [validos[0]] + [g for g in orden if g is not validos[0]]
                 regra = 'lexico'
@@ -433,10 +444,27 @@ def votar(base, outras, lex, freq, decisoes):
         fecha = any(')' in q['txt'] for k, q in leit.items() if k != 'parma-tesseract') or any(
             ')' in outras[k][j]['txt'] and not outras[k][j]['nucleo'] for k in nomes for j in mapas[k][1].get(i + 1, [])[:2])
         texto.append({'txt': escolha, 'nucleo': L.nucleo(escolha), 'img': p['img'], 'caixa': p['caixa'], 'fecha': fecha,
+                      'outras_leituras': [q['txt'] for k, q in leit.items() if k != 'parma-tesseract'],
                       'linha': p['linha'], 'regra': regra, 'inicio_de_linha': p.get('inicio_de_linha'),
                       'titulo': p.get('titulo'), 'chave': chave_de(p), 'recuo': p.get('recuo', 0), 'bruto': p['txt'],
                       'alinh': {k: mapas[k][0][i] for k in nomes if i in mapas[k][0]},
                       'altura': p.get('altura')})
+    # o ponto seguido de minúscula é vírgula mal lida, quando outra leitura traz vírgula ali (e a palavra não é
+    # abreviatura: «cap.», «lib.», «Matth.»...)
+    for k, t in enumerate(texto[:-1]):
+        if t['regra'] not in ('decisao', 'pontuacao') and t['txt'].endswith('.') and not t['txt'].endswith('..') and \
+                texto[k + 1]['nucleo'][:1].islower() and L.normalizar(t['nucleo']) in lex and \
+                not ABREVIATURA.match(t['txt']) and \
+                any(v.endswith(',') for v in t.get('outras_leituras', ())):
+            t['txt'] = t['txt'][:-1] + ','
+            est['virgula'] += 1
+        elif t['regra'] not in ('decisao', 'pontuacao') and t['txt'].endswith('.') and \
+                not t['txt'].endswith('..') and texto[k + 1]['nucleo'][:1].islower() and \
+                L.normalizar(t['nucleo']) in lex and not ABREVIATURA.match(t['txt']) and \
+                len(t.get('outras_leituras', ())) >= 2 and not any(v.rstrip(')»').endswith(('.', ':', ';'))
+                                                                   for v in t['outras_leituras']):
+            t['txt'] = t['txt'][:-1]  # ponto que só o OCR novo vê, antes de minúscula: mancha
+            est['ponto_tirado'] += 1
     texto, tirados = tirar_sobras(texto, lex)
     TIRADAS[:] = tirados
     est['tirada'] = len(tirados)
@@ -459,16 +487,37 @@ def votar(base, outras, lex, freq, decisoes):
             motivo = 'palavra desconhecida'
         elif n in LIXO_N:
             motivo = 'forma de erro de OCR'
+        if not motivo and re.search(r'[£¢§¥©®°±µ¶·¿×ßðøþ^]', t['bruto']) and n == L.normalizar(t['bruto']):
+            motivo = 'sinal estranho no OCR'
+        if not motivo and t['txt'].startswith('«') and not any('«' in v or '"' in v or '„' in v
+                                                              for v in t.get('outras_leituras', ())):
+            motivo = 'aspas só no OCR novo'
         if motivo:
             leituras = {'parma-tesseract': t['bruto']}
             leituras.update({k: outras[k][j]['txt'] for k, j in al.items()})
             duvidas.append({'chave': t['chave'], 'img': t['img'], 'caixa': t['caixa'], 'pos': pos,
                             'leituras': leituras, 'proposta': t['txt'], 'motivo': motivo})
+    prof = 0
+    ja = {d['chave'] for d in duvidas}
+    for pos, t in enumerate(texto):
+        if t.get('titulo'):
+            prof = 0
+            continue
+        prof += t['txt'].count('(') - t['txt'].count(')')
+        if prof < 0:
+            prof = 0
+            if t.get('regra') not in ('decisao',) and t.get('chave') and t['chave'] not in ja:
+                al = t.get('alinh', {})
+                leituras = {'parma-tesseract': t['bruto']}
+                leituras.update({k: outras[k][j]['txt'] for k, j in al.items()})
+                duvidas.append({'chave': t['chave'], 'img': t['img'], 'caixa': t['caixa'], 'pos': pos,
+                                'leituras': leituras, 'proposta': t['txt'], 'motivo': 'parêntese sem abertura'})
     duvidas = [d for d in duvidas if d['chave'] not in {t['chave'] for t in tirados}]
     duvidas.sort(key=lambda d: d['pos'])
     return texto, duvidas, variantes, est
 
 
+ABREVIATURA = re.compile(r'^\W*(cap|lib|hom|homil|tract|serm|epist|Matth|Marc|Luc|Joan|Isa|Psal|Psalm|Gen|Exod|ult|circ|med|princ|prin|vers|ibid|art|quaest|qu|cons|Evang|Comm|Com|edit|tom|Ps|Rom|Cor|Corinth|Hebr|Ephes|Gal|Philip|Coloss|Thess|Tim|Tit|Apoc|Act|Reg|Paral|Prov|Eccle|Eccli|Cant|Sap|Jer|Ezech|Dan|Os|Joel|Mich|Zach|Malach|Mal|Hab|Num|Deut|Lev|Jud|Job|Bar|Tob|Mac|praef|Praefat|Prol|Glos)\.', re.I)
 TIRADAS = []  # as palavras que tirar_sobras tirou na última votação
 POUCO_CONHECIDAS = {'eum', 'mare'}  # tiradas do léxico (LIXO) por serem leituras erradas de «cum» e «Marc.», mas palavras
 RODAPE_SOBRA = re.compile(r'^(\(?\d{1,2}\)|A[lL]\.|\d{1,2})$')
@@ -545,13 +594,16 @@ def grafia(ks, leit, lex, freq):
 
 
 def grafia_usual(q):
-    """a forma tomada de Vivès ou Turim escrita com a grafia mais comum dos dois volumes para a mesma forma
-    normalizada (o OCR de um deles lê «predicabatur» onde a impressão traz «praedicabatur»); a inicial maiúscula
-    fica"""
+    """a forma tomada de Vivès ou Turim escrita com a grafia dos dois volumes para a mesma forma normalizada, com o
+    ditongo quando ele aparece (o OCR de um deles lê «predicabatur» onde a impressão traz «praedicabatur»); a
+    inicial maiúscula fica"""
     c = GRAFIAS.get(q['n'])
     if not c:
         return q
-    w = c.most_common(1)[0][0]
+    # o OCR de Turim lê o «æ» como «e» («que», «scripture»): entre as grafias que aparecem, vale a do ditongo
+    topo = c.most_common(1)[0][1]
+    boas = [(w, n) for w, n in c.items() if n >= max(1, 0.05 * topo)]
+    w = max(boas, key=lambda x: (x[0].count('ae') + x[0].count('oe'), x[1]))[0]
     if q['nucleo'][:1].isupper():
         w = w[:1].upper() + w[1:]
     if w == q['nucleo']:

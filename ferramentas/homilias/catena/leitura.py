@@ -346,7 +346,10 @@ def parma_tesseract(imagens):
                 p = palavra(re.sub(r'^(\W*)£', r'\1E', t), img=n, caixa=c, linha=nlin, titulo=(tipo == 'titulo'),
                             inicio_de_linha=(k == k0), altura=l['h'])
                 if k == k0 and tipo != 'titulo':
-                    p['recuo'] = c[0] - margem[tipo]  # o começo de parágrafo tem recuo de 60 a 90 pontos
+                    # o começo de parágrafo tem recuo de 60 a 90 pontos; as aspas que abrem cada linha de uma citação
+                    # («« ne abieritis») ficam na margem e não são recuo
+                    x = l['ws'][0][1][0] if k0 and all(re.fullmatch(r'[«»"“”„\']+', w) for w, _ in l['ws'][:k0]) else c[0]
+                    p['recuo'] = x - margem[tipo]
                 if k == len(l['ws']) - 1:
                     p['fim_de_linha'] = True
                 palavras.append(p)

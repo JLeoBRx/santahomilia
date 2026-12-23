@@ -91,7 +91,8 @@
     {
      "id": "1-03",
      "titulo": "Texto latino capítulo por capítulo (prefácio e capítulos 1 a 16), com as dúvidas conferidas na imagem",
-     "estado": "em andamento"
+     "estado": "em andamento",
+     "andamento": "Capítulo 0 (epístola dedicatória e prefácio): 39 decisões na imagem; durante a conferência a ferramenta passou a acertar sozinha a pontuação que só o OCR novo vê, as aspas do começo das linhas de citação, as indicações de obra com algarismos e o «Petrus vero» do texto tomado por nome de autor."
     },
     {
      "id": "1-04",

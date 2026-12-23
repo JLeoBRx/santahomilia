@@ -1,0 +1,45 @@
+# Decisões tomadas na imagem de Parma (tomo 11), uma por palavra. chave: l<imagem>:<x>:<y> da palavra no OCR novo
+# (a imagem n é a página impressa n − 16). leitura: a palavra como fica no texto; a pontuação vem da base, menos
+# quando a leitura traz sinais (vale como está escrita) ou começa por «=» (vale exatamente o que vem depois); «=»
+# sozinho mantém a leitura da base; «∅» tira a palavra. base: o que a decisão segue. nota: o que a imagem mostra,
+# quando diverge da leitura.
+chave	leitura	base	nota
+l351:74:1970	Basilicae	imagem	
+l351:707:2428	praefertur	imagem	
+l351:501:2596	degustare	Vivès e Turim	Parma imprime «degustar :», sem a vogal final; a forma de Vivès e Turim, infinitivo como «intueri».
+l351:1022:2654	accedimus	imagem	
+l351:299:2764	praeferatur	imagem	
+l351:951:3110	Praecellit	imagem	
+l351:1089:3281	saeculis	imagem	
+l351:1678:1913	absconditae,	imagem	
+l351:2092:2198	subtracto,	imagem; OCR do archive.org e Turim	o sinal depois da palavra não se distingue bem na imagem; vírgula pela sintaxe e pelas duas leituras
+l351:1561:2484	complerem,	imagem	
+l351:1613:2653	praedicta	imagem	
+l352:2673:872	6.	imagem	
+l352:898:1942	consolatus	imagem	
+l352:1430:2514	illuminationem;	imagem	palavra dividida no fim da linha («illumina-»)
+l352:1926:1320	commonitionem	imagem	
+l352:2028:1774	legendam	imagem	
+l352:2546:1770	=Ecclesiis	imagem	
+l352:2085:2058	Compendiosam	imagem	
+l352:2416:2228	30	imagem	
+l352:2803:2337	abbreviatorem	imagem	palavra dividida no fim da linha («abbre-»)
+l352:2753:2460	comitum	imagem	
+l352:1915:2693	socium	imagem	
+l352:2100:2689	obsequentem,	imagem	
+l352:2332:2743	Beda	imagem	nome em versalete
+l352:2837:2735	Com.	imagem	Turim traz «Comm.»
+l352:2418:3248	a	imagem	
+l352:1873:3544	=Praefatione	imagem	
+l351:1133:2882	intantum	imagem	palavra dividida no fim da linha («intan-»)
+l352:2591:874	49,	imagem	
+l352:1244:1428	Haec	imagem	
+l352:438:2056	mihi	imagem	
+l352:2595:3186	ejus cunctis	imagem	duas palavras quase juntas na impressão
+l351:1540:2256	Marci,	imagem; Turim	vírgula ou ponto, mal distintos na imagem; vírgula pela enumeração
+l351:1701:2368	relinqueret,	imagem; Turim	vírgula ou ponto, mal distintos na imagem; vírgula pela sintaxe
+l352:1543:1256	Isaiam	imagem	palavra dividida no fim da linha («Isa-»)
+l352:446:3713	Hist.	imagem	Parma não abre parêntese antes de «in Eccle.», mas fecha depois de «15»
+l352:892:2007	et	imagem	
+l352:642:2299	=meam	imagem	
+l352:971:3711	=	imagem	Parma fecha o parêntese sem o ter aberto («Eusebius in Eccle. Hist. lib. 2, cap. 15).»)

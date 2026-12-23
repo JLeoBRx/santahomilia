@@ -103,3 +103,48 @@ describe('Catena Aurea, Marcos, Etapa 1: fontes', { skip: !fs.existsSync(path.jo
     }
   });
 });
+
+describe('Catena Aurea, Marcos, Etapa 1: texto latino', { skip: !fs.existsSync(path.join(C, 'marcos/latim')) }, () => {
+  const LAT = path.join(C, 'marcos/latim');
+  const caps = fs.readdirSync(LAT).filter((a) => /^mc\d\d\.txt$/.test(a)).map((a) => Number(a.slice(2, 4)));
+  const tabela = ler('marcos/secoes.json').capitulos;
+  const duvidas = ler('marcos/revisao/duvidas.json');
+  const colacao = ler('marcos/revisao/colacao.json');
+  const linhas = fs.readFileSync(path.join(C, 'marcos/revisao/decisoes.tsv'), 'utf8').split('\n')
+    .filter((l) => l && !l.startsWith('#') && !l.startsWith('chave\t'));
+
+  test('as decisões têm chave de palavra, leitura e base, sem chave repetida, e todas acharam a palavra', () => {
+    const chaves = new Set();
+    for (const l of linhas) {
+      const c = l.split('\t');
+      assert.equal(c.length, 4, l);
+      assert.match(c[0], /^l\d{3}:\d+:\d+$/, l);
+      assert.ok(c[1] && c[2], l);
+      assert.ok(!chaves.has(c[0]), `chave repetida: ${c[0]}`);
+      chaves.add(c[0]);
+    }
+    assert.equal(colacao.decisoes.registradas, linhas.length);
+    assert.deepEqual(colacao.decisoes.sem_lugar, []);
+  });
+
+  for (const n of caps) {
+    const txt = fs.readFileSync(path.join(LAT, `mc${String(n).padStart(2, '0')}.txt`), 'utf8');
+    test(`capítulo ${n}: estrutura, sem notas dos editores e sem dúvida pendente`, () => {
+      assert.match(txt, new RegExp(`^@capitulo ${n} \\| Parma p\\. \\d+`));
+      if (n === 0) {
+        assert.match(txt, /^@parte Epistola dedicatoria \| Parma p\. 335$/m);
+        assert.match(txt, /^@parte Praefatio \| Parma p\. 336–337$/m);
+        assert.match(txt, /^@epigrafe$/m);
+      } else {
+        const secoes = [...txt.matchAll(/^@secao (\d+) \| Vulgata (Mc [\d,-]+) \|/gm)];
+        const tab = tabela.find((c) => c.capitulo === n).secoes;
+        assert.deepEqual(secoes.map((m) => Number(m[1])), tab.map((s) => s.secao));
+        assert.deepEqual(secoes.map((m) => m[2]), tab.map((s) => s.vulgata));
+        assert.equal((txt.match(/^@evangelho$/gm) || []).length, tab.length);
+      }
+      assert.ok((txt.match(/^@trecho /gm) || []).length > 0);
+      assert.doesNotMatch(txt, /Nicolai|\bAl\. |Ex edit|Opera omnia/);
+      assert.deepEqual(duvidas.filter((d) => d.capitulo === n).map((d) => d.chave), []);
+    });
+  }
+});
