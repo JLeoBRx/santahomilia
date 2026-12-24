@@ -1,0 +1,278 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "secao 1 evangelho",
+   "latim": "Bene irritum fecisti praeceptum Dei",
+   "traducao": "Bem anulastes o preceito de Deus",
+   "nota": "«fecisti» (singular) concorda mal com o «vós» do contexto («ut traditionem vestram servetis»); o Turim traz «fecistis»; traduzido «anulastes» (segunda pessoa do plural); ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 1",
+   "latim": "Et convenerunt ad cum Pharisaei",
+   "traducao": "E reuniram-se junto dele os fariseus",
+   "nota": "«cum» → «eum» (D5, l392:341:1822; o Evangelho traz «ad eum»): «junto dele»."
+  },
+  {
+   "bloco": "secao 1 trecho 1",
+   "latim": "et cum vidissent quasdam ex discipulis ejus communibus manibus, idest non lotis, manducare panes",
+   "traducao": "e, tendo visto alguns dos seus discípulos comerem pães com mãos comuns, isto é, não lavadas",
+   "nota": "«quasdam» (feminino; o Evangelho traz «quosdam») → «alguns»; Vivès traz «quasdam»; lido «quosdam»."
+  },
+  {
+   "bloco": "secao 1 trecho 3",
+   "latim": "Isai. 1: «Lavamini et mundi estote:»",
+   "traducao": "Is 1: “Lavai-vos e sede puros:”",
+   "nota": "«Isai. 1» → «Is 1»; a Escritura citada está entre aspas; referência não conferida contra um texto bíblico."
+  },
+  {
+   "bloco": "secao 1 trecho 3",
+   "latim": "ibid. 52: «Mundamini qui fertis vasa Domini,»",
+   "traducao": "no mesmo lugar, 52: “Purificai-vos, vós que levais os vasos do Senhor,”",
+   "nota": "«ibid.» → «no mesmo lugar»; a vírgula antes do fecho das aspas fica como no latim; referência não conferida."
+  },
+  {
+   "bloco": "secao 1 trecho 3",
+   "latim": "Sed necessarium est eos qui panem de caelo descendentem partecipare desiderant",
+   "traducao": "Mas é necessário que aqueles que desejam participar do pão que desce do céu",
+   "nota": "«partecipare» → «participare» (D5, l392:815:3061): «participar»."
+  },
+  {
+   "bloco": "secao 1 trecho 3",
+   "latim": "quamdiu contemnunt fonte abluit Salvatoris",
+   "traducao": "enquanto desprezam ser lavados na fonte do Salvador",
+   "nota": "«abluit» → «ablui» (D5, l392:955:3458; Vivès e Turim «ablui»), infinitivo passivo: «ser lavados»; ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 6",
+   "latim": "vos qui derelinquitis id quod interius curabile est, et justitiam colentes accusatis",
+   "traducao": "vós, que abandonais o que deve ser curado interiormente, acusais os que cultivam a justiça",
+   "nota": "«curabile» → «deve ser curado»; «colentes» concorda com os que são acusados (os discípulos)."
+  },
+  {
+   "bloco": "secao 1 trecho 7",
+   "latim": "abscindenda est et tradenda",
+   "traducao": "deve ser cortada e entregue",
+   "nota": "«tradenda» → «entregue»; Arquivo, Vivès e Tesseract trazem a mesma forma; ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 9",
+   "latim": "«Honora (inquit Apostolus 1 Tim. 5) viduas quae vere viduae sunt.»",
+   "traducao": "“Honra (diz o Apóstolo, 1Tm 5) as viúvas que são verdadeiramente viúvas.”",
+   "nota": "«1 Tim.» → «1Tm»; sem precedente em portugues/; referência não conferida contra um texto bíblico."
+  },
+  {
+   "bloco": "secao 1 trecho 10",
+   "latim": "Tali autem existente divina lege, ac talibus ministris transgredientibus illatis",
+   "traducao": "Sendo, porém, tal a Lei divina, e transgredindo tais ministros as coisas impostas",
+   "nota": "«illatis» e «ministris» estão assim no Tesseract; nenhuma outra testemunha foi achada nesta frase; ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 11",
+   "latim": "et ita haec non exquirerent, quasi. Domino oblata",
+   "traducao": "e assim não o exigissem, como se, oferecidas ao Senhor",
+   "nota": "o ponto depois de «quasi» (só o Tesseract o traz; Vivès e Turim trazem «quasi Domino oblata») sai; ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 11",
+   "latim": "Lt multa similia hujusmodi facitis",
+   "traducao": "E fazeis muitas coisas semelhantes a estas",
+   "nota": "«Lt» é «Et» (o Evangelho traz «Et similia hujusmodi multa facitis»); Turim e Tesseract trazem «Lt»."
+  },
+  {
+   "bloco": "secao 2 trecho 7",
+   "latim": "Nec etiam idolothytum, inquantum cibus, et Dei creatura est, sed daemonum invocatio hoc facit immundum",
+   "traducao": "Nem mesmo o idolotito, enquanto alimento e criatura de Deus, mas a invocação dos demônios o torna imundo",
+   "nota": "«idolothytum» → «idolotito»; a frase não tem verbo para «Nec … idolothytum»; ficou sem acrescentar palavra (ver G)."
+  },
+  {
+   "bloco": "secao 2 trecho 11",
+   "latim": "Et sic patet quod male cogitationes ad mentem pertinent",
+   "traducao": "E assim fica claro que os maus pensamentos pertencem à mente",
+   "nota": "«male» (advérbio) → «maus» (lido «malae»; o Evangelho traz «malae cogitationes»); nenhuma testemunha achada nesta frase."
+  },
+  {
+   "bloco": "secao 2 trecho 13",
+   "latim": "Adulteria, quae in violationi alieni tori consistunt",
+   "traducao": "Adultérios, que consistem na violação do leito alheio",
+   "nota": "«violationi» → «violatione» (D5, l393:2192:3240): «na violação»."
+  },
+  {
+   "bloco": "secao 2 trecho 14",
+   "latim": "et adulator non recto oculo videns quae sunt proximi, ad malum ipsum deducit",
+   "traducao": "e o adulador, não vendo com olho reto as coisas do próximo, conduz ao próprio mal",
+   "nota": "«ad malum ipsum» → «ao próprio mal»; Vivès e Turim trazem a mesma forma; o pronome pode retomar o próximo; ver G."
+  },
+  {
+   "bloco": "secao 2 trecho 14",
+   "latim": "dum scilicet quis bonum quod operatur, non Deo, sed suae virtuti ascribit",
+   "traducao": "a saber, quando alguém atribui o bem que opera, não a Deus, mas à sua virtude",
+   "nota": "«scilicet» → «a saber»; «virtuti» → «virtude» (a virtude própria da pessoa; ver G)."
+  },
+  {
+   "bloco": "secao 2 trecho 3",
+   "latim": "interrogabant eum discipali ejus parabolam",
+   "traducao": "interrogavam-no os seus discípulos sobre a parábola",
+   "nota": "«discipali» → «discipuli» (D5, l393:193:3514; Vivès e Turim «discipuli»): «os seus discípulos»."
+  },
+  {
+   "bloco": "secao 2 trecho 3",
+   "latim": "et propter hoc verbum Apostoli crediderunt",
+   "traducao": "e por causa desta palavra os apóstolos creram",
+   "nota": "«Apostoli» (Vivès traz a mesma forma) lido como nominativo plural: «os apóstolos»."
+  },
+  {
+   "bloco": "secao 3 evangelho",
+   "latim": "Qui dixit illi: Sine prius saturati filios",
+   "traducao": "Ele disse-lhe: Deixa primeiro saciarem-se os filhos",
+   "nota": "«saturati» (Vivès traz a mesma forma) → «saciarem-se»; o Comentário e a ligação trazem «saturari»; ver G."
+  },
+  {
+   "bloco": "secao 3 trecho 2",
+   "latim": "tamquam ad eos quibus nihil est commune ad patres, quibus promissio facta est",
+   "traducao": "como àqueles aos quais nada é comum com os pais, aos quais foi feita a promessa",
+   "nota": "«quibus» (o segundo) retoma «patres» → «aos quais»."
+  },
+  {
+   "bloco": "secao 3 trecho 6",
+   "latim": "prius subjecisset se Deo, Judacorum beneficium consecuta non esset",
+   "traducao": "se primeiro não se tivesse submetido a Deus, não teria alcançado o benefício dos judeus",
+   "nota": "«Judacorum» → «Judaeorum» (D5 provável, l394:2238:771; Vivès «Judaeorum»): «dos judeus»."
+  },
+  {
+   "bloco": "secao 3 trecho 8",
+   "latim": "«Dimitte illam, quoniam clamat post nos:»",
+   "traducao": "“Despede-a, porque grita atrás de nós:”",
+   "nota": "«« »» → «“ ”»; os dois-pontos dentro das aspas ficam como no latim."
+  },
+  {
+   "bloco": "secao 3 trecho 12",
+   "latim": "nam et catelli sub mensa de micis puerorum",
+   "traducao": "pois também os cachorrinhos debaixo da mesa das migalhas dos meninos",
+   "nota": "a citação do Evangelho no trecho de Crisóstomo não traz o verbo «comedunt» (o Evangelho o traz); Vivès, Turim e Tesseract trazem a mesma passagem sem «comedunt»; não acrescentei o verbo; ver G."
+  },
+  {
+   "bloco": "secao 4 trecho 13",
+   "latim": "Ex praedicatione autem salvatorum a Christo",
+   "traducao": "Da pregação, porém, dos que foram salvos por Cristo",
+   "nota": "«salvatorum» (Vivès e Tesseract trazem a mesma forma) → «dos que foram salvos»."
+  },
+  {
+   "bloco": "secao 4 trecho 4",
+   "latim": "ut ostenderet quod divina virtute ditatum erat corpus divinitati unitum», et operatio ejus",
+   "traducao": "para mostrar que estavam enriquecidos de poder divino o corpo unido à divindade”, e a sua operação",
+   "nota": "as aspas de fecho «»» sem abertura ficam sem abertura (”); «virtute» → «poder»."
+  },
+  {
+   "bloco": "secao 4 trecho 7",
+   "latim": "nostram causam Suscipiens in Seipso",
+   "traducao": "tomando em si mesmo a nossa causa",
+   "nota": "«Suscipiens» e «Seipso» têm maiúscula no latim (de Parma); em português vão com minúscula."
+  },
+  {
+   "bloco": "secao 4 trecho 6",
+   "latim": "cum vel pro nostri, vel pro nostrorum erratibus proximorum",
+   "traducao": "quando, pelos nossos erros, ou pelos dos nossos próximos",
+   "nota": "«nostri» (as quatro testemunhas trazem a mesma forma) lido «nostris»: «pelos nossos erros»; ver G."
+  },
+  {
+   "bloco": "secao 4 trecho 9",
+   "latim": "Per quod non in virtutibus gloriandum esse docuit",
+   "traducao": "Com isto ensinou que não se deve gloriar nos milagres",
+   "nota": "«virtutibus» → «milagres» (sentido de obras poderosas); gerundivo «gloriandum esse» → «não se deve gloriar»."
+  },
+  {
+   "bloco": "secao 4 trecho 13",
+   "latim": "Si autem sciebat eos (sicut ille qui notas habebat",
+   "traducao": "Se, porém, sabia que eles (como aquele que tinha conhecidas",
+   "nota": "o parêntese abre e não fecha, como em Parma (Turim e Tesseract trazem o parêntese; o Vivès traz vírgula); fica sem fecho; ver G."
+  },
+  {
+   "bloco": "secao 4 trecho 13",
+   "latim": "ut quid haec praecipiebat; nisi pigris volebat ostendere",
+   "traducao": "com que fim mandava isto; senão porque queria mostrar aos preguiçosos",
+   "nota": "«ut quid» → «com que fim»; «pigris» → «preguiçosos»."
+  },
+  {
+   "bloco": "secao 4 trecho 14",
+   "latim": "Isai. 28: «Coangustatum est stratum",
+   "traducao": "Is 28: “O leito foi estreitado",
+   "nota": "«Isai. 28» → «Is 28»; as aspas abrem e não fecham, como no latim; referência não conferida."
+  },
+  {
+   "bloco": "secao 4 trecho 14",
+   "latim": "enumeratur in protoplasto",
+   "traducao": "é enumerado no protoplasto",
+   "nota": "«protoplasto» (o primeiro homem) fica «protoplasto»; sem precedente."
+  },
+  {
+   "bloco": "secao 4 trecho 16",
+   "latim": "Exod. 8: «Digitus Dei est hic.»",
+   "traducao": "Ex 8: “Este é o dedo de Deus.”",
+   "nota": "«Exod.» → «Ex»; referência não conferida contra um texto bíblico."
+  },
+  {
+   "bloco": "secao 4 trecho 16",
+   "latim": "«Credo in Deum Patrem omnipotentem,» et reliqua",
+   "traducao": "“Creio em Deus Pai todo-poderoso,” e o resto",
+   "nota": "as aspas abrem e fecham; a vírgula fica dentro."
+  },
+  {
+   "bloco": "secao 4 trecho 16",
+   "latim": "quia per gemitum compunctionis intimae frivola laetitiae carnis purgatur",
+   "traducao": "porque pelo gemido da compunção íntima se purgam as frivolidades da alegria da carne",
+   "nota": "«frivola» → «frivolidades»; o verbo «purgatur» (singular, com sujeito plural) → «se purgam»."
+  }
+ ],
+ "erros_de_parma": [
+  {
+   "chave": "l392:341:1822",
+   "bloco": "secao 1 trecho 1",
+   "parma": "cum",
+   "le": "eum",
+   "traducao": "mas para provocar combates de questões: por isso se diz: E reuniram-se junto dele",
+   "nota": "«cum» → «eum» (D5): «junto dele»."
+  },
+  {
+   "chave": "l392:815:3061",
+   "bloco": "secao 1 trecho 3",
+   "parma": "partecipare",
+   "le": "participare",
+   "traducao": "que desejam participar do pão que desce do céu",
+   "nota": "«partecipare» → «participare» (D5): «participar»."
+  },
+  {
+   "chave": "l392:955:3458",
+   "bloco": "secao 1 trecho 3",
+   "parma": "abluit",
+   "le": "ablui",
+   "traducao": "desprezam ser lavados na fonte do Salvador",
+   "nota": "«abluit» → «ablui» (D5): «ser lavados»."
+  },
+  {
+   "chave": "l393:193:3514",
+   "bloco": "secao 2 trecho 3",
+   "parma": "discipali",
+   "le": "discipuli",
+   "traducao": "longe da multidão, interrogavam-no os seus discípulos sobre a parábola. Chamavam",
+   "nota": "«discipali» → «discipuli» (D5): «os seus discípulos»."
+  },
+  {
+   "chave": "l393:2192:3240",
+   "bloco": "secao 2 trecho 13",
+   "parma": "violationi",
+   "le": "violatione",
+   "traducao": "na violação do leito alheio",
+   "nota": "«violationi» → «violatione» (D5): «na violação»."
+  },
+  {
+   "chave": "l394:2238:771",
+   "bloco": "secao 3 trecho 6",
+   "parma": "Judacorum",
+   "le": "Judaeorum",
+   "traducao": "não teria alcançado o benefício dos judeus",
+   "nota": "«Judacorum» → «Judaeorum» (D5, provável): «dos judeus»."
+  }
+ ],
+ "exames": {}
+}
