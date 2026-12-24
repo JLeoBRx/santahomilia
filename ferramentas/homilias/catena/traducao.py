@@ -26,6 +26,8 @@ Uso (na raiz do repositório):
   registrar mcNN ESPEC.json TAREFA AAAA-MM-DD
                                   grava marcos/revisao-traducao/mcNN.json para marcos/portugues/mcNN.txt a partir da
                                   especificação; recusa se houver erro ou problema na especificação
+  verificar-diario mcNN           confere, letra por letra, cada trecho citado nos campos «LA:» e «PT:» das linhas de
+                                  decisão da seção «## mcNN» do diário do tradutor (marcos/oficina/diario-do-tradutor.md)
   conferir [mcNN ...]             confere os capítulos de marcos/portugues/ (todos, se nenhum for dado); erros: 0
 """
 import csv
@@ -349,8 +351,46 @@ def conferir(cod):
     return erros
 
 
+DIARIO_DO_TRADUTOR = os.path.join(M, 'oficina', 'diario-do-tradutor.md')
+
+
+def verificar_diario(cod):
+    """Citações das linhas de decisão do diário do tradutor que não estão nos textos (lista vazia: todas literais).
+
+    Linha de decisão: «- mcNN-…| categoria | LA: «…» | PT: «…» | …». Em cada campo, cada trecho entre « » tem de estar
+    no texto (latim de trabalho ou tradução, com os espaços juntados); « … » marca um corte."""
+    if not os.path.exists(DIARIO_DO_TRADUTOR):
+        return ['não há %s' % os.path.relpath(DIARIO_DO_TRADUTOR, RAIZ)]
+    m = re.search(r'^## %s\b.*?(?=^## |\Z)' % cod, ler(DIARIO_DO_TRADUTOR), re.M | re.S)
+    if not m:
+        return ['o diário não tem a seção «## %s»' % cod]
+    junta = lambda t: re.sub(r'\s+', ' ', t)
+    textos = {'LA': junta(ler(os.path.join(LA, cod + '.txt'))), 'PT': junta(ler(os.path.join(pasta_de(cod), cod + '.txt')))}
+    probs = []
+    for linha in m.group(0).split('\n'):
+        if not linha.startswith('- %s-' % cod):
+            continue
+        ident = linha.split('|')[0].strip(' -')
+        for campo, texto in textos.items():
+            c = re.search(r'\|\s*%s:\s*(.*?)\s*(?:\||$)' % campo, linha)
+            if not c:
+                continue
+            for q in re.findall(r'«([^«»]*)»', c.group(1)):
+                for trecho in re.split(r'\s*…\s*', q):
+                    trecho = trecho.strip()
+                    if trecho and trecho not in texto:
+                        probs.append('%s, %s: não está no texto: «%s»' % (ident, campo, trecho[:90]))
+    return probs
+
+
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else ''
+    if cmd == 'verificar-diario' and len(sys.argv) == 3:
+        probs = verificar_diario(sys.argv[2])
+        for p in probs:
+            print('PROBLEMA', p)
+        print('%s: diário com %d citação(ões) que não está(ão) nos textos' % (sys.argv[2], len(probs)))
+        sys.exit(1 if probs else 0)
     if cmd == 'verificar-espec' and len(sys.argv) == 4:
         probs = verificar_espec(sys.argv[2], json.load(open(sys.argv[3], encoding='utf-8')))
         for p in probs:

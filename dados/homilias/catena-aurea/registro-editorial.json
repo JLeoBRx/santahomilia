@@ -122,21 +122,24 @@
     {
      "id": "2-01",
      "titulo": "Critérios, formato, ferramenta de verificação e piloto (mc00 inteiro e mc01, seções 1 a 4)",
-     "estado": "concluída; aguarda a avaliação do responsável",
-     "resultado": "marcos/TRADUCAO.md (critérios), marcos/DIARIO-DA-TRADUCAO.md (escolhas do piloto), marcos/portugues/mc00.txt com a conferência em marcos/revisao-traducao/mc00.json (15 blocos, 39 escolhas registradas, 0 erros, 0 avisos), e marcos/oficina/rascunhos/mc01.txt (seções 1 a 4, 56 blocos, 75 escolhas e os 2 erros de Parma do trecho registrados em marcos/oficina/especificacoes/mc01.json). Achado: 19 formas do OCR ficaram no latim de trabalho sem decisão (a Etapa 1 contou as duas leituras de Parma como maioria); a tradução as lê pelo sentido e as registra, e o latim não muda."
+     "estado": "aprovada",
+     "resultado": "marcos/TRADUCAO.md (critérios), marcos/DIARIO-DA-TRADUCAO.md (escolhas do piloto), marcos/portugues/mc00.txt com a conferência em marcos/revisao-traducao/mc00.json (15 blocos, 39 escolhas registradas, 0 erros, 0 avisos), e marcos/oficina/rascunhos/mc01.txt (seções 1 a 4, 56 blocos, 75 escolhas e os 2 erros de Parma do trecho registrados em marcos/oficina/especificacoes/mc01.json). Achado: 19 formas do OCR ficaram no latim de trabalho sem decisão (a Etapa 1 contou as duas leituras de Parma como maioria); a tradução as lê pelo sentido e as registra, e o latim não muda.",
+     "aprovacao": "«Aprovar piloto Catena», resposta do responsável, em 24/12/2026 (UTC), à pergunta «Aprova os critérios e o piloto para eu preparar a oficina do tradutor (2-02)?». Os critérios de marcos/TRADUCAO.md passam a valer para todos os capítulos."
     },
     {
      "id": "2-02",
      "titulo": "Oficina do tradutor (instruções, diário do tradutor, revisão) e plano dos lotes",
-     "estado": "a fazer, depois da avaliação do piloto"
+     "estado": "concluída",
+     "resultado": "Oficina do tradutor em marcos/oficina/: INSTRUCOES-TRADUTOR.md (papéis, regras, método, especificação, diário em partes A a H, commits, lotes), diario-do-tradutor.md (o diário de trabalho do tradutor) e revisao.md (o caderno do revisor: plano dos lotes, lições do piloto, próxima tarefa). A ferramenta ganhou verificar-diario (as citações «LA:» e «PT:» do diário do tradutor conferidas letra por letra). Mesmo fluxo da oficina de Vianney desde o seu ciclo 4: o tradutor traduz o lote e para; o revisor revisa, aplica as correções e fecha cada capítulo."
     },
     {
      "id": "2-03",
-     "titulo": "Lotes de tradução (mc01 completo a mc16), com revisão e correções aplicadas pelo revisor",
-     "estado": "a fazer"
+     "titulo": "Lotes de tradução (mc01, seções 5 a 13, a mc16), com revisão e correções aplicadas pelo revisor",
+     "estado": "ciclo 1 preparado; aguarda a autorização do responsável",
+     "plano": "marcos/oficina/revisao.md, «Plano dos lotes»: ciclo 1, mc01 (seções 5 a 13) e mc02 (calibragem); ciclo 2, mc03 a mc06; ciclo 3, mc07 a mc10; ciclo 4, mc11 a mc14; ciclo 5, mc15 e mc16. Cada lote depende da autorização do responsável."
     }
    ],
-   "pendente_do_responsavel": "Avaliar o piloto e os critérios de TRADUCAO.md (nomes portugueses dos autores sob D3, indicações de forma curta, tratamento pelo número do latim, aspas só onde Parma as tem) antes da 2-02."
+   "pendente_do_responsavel": "Autorizar o ciclo 1 da 2-03 (mc01, seções 5 a 13, e mc02) e enviar o pedido ao tradutor."
   },
   "etapa_3": {
    "titulo": "Integração ao site e distribuição pelos versículos",

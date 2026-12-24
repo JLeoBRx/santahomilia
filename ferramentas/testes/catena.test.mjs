@@ -202,12 +202,15 @@ describe('Catena Aurea, Marcos, Etapa 2 (tradução)', { skip: !fs.existsSync(pa
   const D5 = erros.slice(1).map((l) => Object.fromEntries(l.split('\t').map((v, i) => [cab[i], v])));
   const caps = fs.readdirSync(path.join(M, 'portugues')).filter((f) => /^mc\d\d\.txt$/.test(f)).map((f) => f.slice(0, 4));
 
-  test('a Etapa 2 está registrada como autorizada pelo responsável, com o piloto à espera da avaliação', () => {
+  test('a Etapa 2 está registrada como autorizada pelo responsável, com o piloto aprovado e a oficina do tradutor montada', () => {
     const e = R.etapas.etapa_2;
     assert.equal(e.estado, 'em andamento');
     assert.match(e.aprovacao, /«Autorizar Etapa 2», resposta do responsável/);
     assert.equal(e.plano, 'marcos/TRADUCAO.md');
-    assert.equal(e.tarefas[0].id, '2-01');
+    assert.deepEqual(e.tarefas.map((t) => t.id), ['2-01', '2-02', '2-03']);
+    assert.equal(e.tarefas[0].estado, 'aprovada');
+    assert.match(e.tarefas[0].aprovacao, /«Aprovar piloto Catena», resposta do responsável/);
+    for (const f of ['INSTRUCOES-TRADUTOR.md', 'diario-do-tradutor.md', 'revisao.md']) assert.ok(fs.existsSync(path.join(M, 'oficina', f)), f);
     assert.ok(fs.existsSync(path.join(M, 'TRADUCAO.md')) && fs.existsSync(path.join(M, 'DIARIO-DA-TRADUCAO.md')));
   });
 

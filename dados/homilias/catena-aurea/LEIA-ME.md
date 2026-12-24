@@ -21,6 +21,7 @@ por Marcos, como piloto, com aprovação do responsável em 23/12/2026.
 
 Situação: Etapas 0 e 1 concluídas. Os erros de impressão de Parma ficam no
 texto latino como Parma os imprime (D5). A Etapa 2 (tradução) foi autorizada
-pelo responsável em 24/12/2026; o piloto (o prólogo e Mc 1,1-11) aguarda a sua
-avaliação. A tradução é do projeto, feita do latim, e o site precisará de
+pelo responsável em 24/12/2026, e o piloto (o prólogo e Mc 1,1-11), aprovado
+no mesmo dia; os capítulos seguintes vão em lotes pela oficina do tradutor
+(`marcos/oficina/`). A tradução é do projeto, feita do latim, e o site precisará de
 revisão humana.

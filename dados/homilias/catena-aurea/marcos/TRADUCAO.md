@@ -1,8 +1,8 @@
 # Tradução portuguesa da Catena Aurea sobre Marcos (Etapa 2)
 
 Critérios propostos na tarefa 2-01 (piloto: o prólogo, mc00, e as seções 1 a 4
-do capítulo 1, Mc 1,1-11), em 24/12/2026. **Aguardam a aprovação do
-responsável**, depois da leitura do piloto. Valem para os dezessete capítulos
+do capítulo 1, Mc 1,1-11), em 24/12/2026, e aprovados pelo responsável no
+mesmo dia, depois da leitura do piloto («Aprovar piloto Catena»). Valem para os dezessete capítulos
 (mc00 a mc16). As escolhas de cada capítulo, e o porquê, ficam no
 `DIARIO-DA-TRADUCAO.md`; a conferência de cada capítulo, em
 `revisao-traducao/mcNN.json`.
