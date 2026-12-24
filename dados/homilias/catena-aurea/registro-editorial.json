@@ -38,6 +38,14 @@
    "estado": "aprovada",
    "aprovacao": "«Aprovar piloto Marcos», resposta do responsável, em 23/12/2026, à pergunta «Aprova começar pela Catena de Marcos como piloto, com as recomendações do estudo?»",
    "origem": "ESTUDO-PRELIMINAR.md, seção 8 (item 4)"
+  },
+  {
+   "id": "D5",
+   "tema": "Erros de impressão de Parma no texto latino",
+   "decisao": "Nos 86 erros de impressão de Parma achados na Etapa 1 (71 certos e 15 prováveis), o texto latino de trabalho fica com a forma de Parma, a testemunha-base, e a nota de cada caso registra a leitura de Vivès, de Turim ou da Vulgata. A tradução (Etapa 2) traduz a leitura certa e registra o caso no diário. A tabela marcos/revisao/erros-de-parma.tsv dá, para cada caso, a chave da palavra, o capítulo, a página, o grau (certo ou provável), a forma de Parma, a leitura que a tradução segue, o contexto e a nota da decisão. Em dois casos prováveis («13» no capítulo 8 e «lib. 4, cap. 62» no 10) Vivès e Turim trazem o mesmo número e a tradução dá como está; em «contigereut», onde Vivès e Turim divergem, a tradução segue Vivès, a forma mais próxima das letras de Parma. Não entram nesta decisão as 58 grafias e variantes registradas com «assim em Parma», que ficam como estão, nem as quatro passagens de linha já corrigidas na Etapa 1.",
+   "estado": "aprovada",
+   "aprovacao": "«Podemos seguir A, é o caminho mais fiel a testemunha-base, mas documenta em nota com detalhes e mantendo a fidelidade deste projeto.», resposta do responsável, em 24/12/2026 (UTC), à pergunta «Nos 86 erros de impressão de Parma, o latim mantém a forma de Parma (A) ou é corrigido (B)?»",
+   "origem": "marcos/RELATORIO-ETAPA1.md, seção 6"
   }
  ],
  "etapas": {
@@ -71,7 +79,7 @@
   },
   "etapa_1": {
    "titulo": "Texto latino de trabalho de Marcos",
-   "estado": "concluída; aguarda a avaliação do responsável",
+   "estado": "concluída; o responsável decidiu os erros de impressão de Parma (D5)",
    "aprovacao": "«Autorizar Etapa 1», resposta do responsável, em 23/12/2026, à pergunta «Autoriza a Etapa 1 (texto latino de Marcos) conforme o plano?»",
    "plano": "marcos/INVENTARIO-ETAPA0.md, seção 8",
    "metodo": "Base: Parma, tomo 11 (D4). Além dos OCRs do archive.org de Parma, Vivès e Turim, entra uma quarta leitura: um OCR novo das imagens de Parma (Tesseract, latim), página por página, que dá a imagem e a posição de cada palavra. As quatro leituras são alinhadas palavra a palavra e votam; o que não se resolve pelas regras vai para a conferência na imagem de Parma, com a decisão registrada em marcos/revisao/. Ferramentas em ferramentas/homilias/catena/.",
@@ -102,7 +110,7 @@
     }
    ],
    "relatorio": "marcos/RELATORIO-ETAPA1.md",
-   "pendente_do_responsavel": "Avaliar a Etapa 1 e decidir os 86 erros de impressão de Parma (relatório, seção 6): A, fica a forma de Parma com a nota e a tradução traduz a palavra certa (recomendada); ou B, corrige-se o latim por Vivès ou Turim, com nota. A Etapa 2 (tradução) depende de autorização."
+   "pendente_do_responsavel": "A Etapa 2 (tradução) depende de autorização do responsável."
   },
   "etapa_2": {
    "titulo": "Tradução portuguesa de Marcos",

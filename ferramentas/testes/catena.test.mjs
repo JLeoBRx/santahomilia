@@ -24,10 +24,11 @@ describe('Catena Aurea, Marcos, Etapa 0', { skip: !fs.existsSync(C) }, () => {
   const S = ler('marcos/secoes.json');
 
   test('as quatro decisões do piloto estão registradas como aprovadas, com a resposta do responsável', () => {
-    assert.deepEqual(R.decisoes.map((d) => d.id), ['D1', 'D2', 'D3', 'D4']);
+    assert.deepEqual(R.decisoes.map((d) => d.id), ['D1', 'D2', 'D3', 'D4', 'D5']);
     for (const d of R.decisoes) {
       assert.equal(d.estado, 'aprovada', d.id);
-      assert.match(d.aprovacao, /«Aprovar piloto Marcos»/, d.id);
+      // D1 a D4 vieram da aprovação do piloto; D5 (os erros de impressão de Parma), da avaliação da Etapa 1
+      assert.match(d.aprovacao, d.id === 'D5' ? /«Podemos seguir A,/ : /«Aprovar piloto Marcos»/, d.id);
     }
     assert.match(R.etapas.etapa_1.estado, /em andamento|concluída/);
     assert.match(R.etapas.etapa_1.aprovacao, /Autorizar Etapa 1/);
@@ -131,6 +132,26 @@ describe('Catena Aurea, Marcos, Etapa 1: texto latino', { skip: !fs.existsSync(p
     // a única exceção conhecida: a seção 4 do capítulo 3 não tem número em Vivès nem em Turim
     for (const [c, d] of Object.entries(colacao.divisao)) {
       assert.deepEqual(d.conferencia, c === '3' ? ['seção 4: sem número correspondente em Vivès ou Turim'] : [], `capítulo ${c}`);
+    }
+  });
+
+  test('os erros de impressão de Parma (D5): ficam no texto como Parma os imprime, cada um com a leitura que a tradução segue', () => {
+    const erros = fs.readFileSync(path.join(C, 'marcos/revisao/erros-de-parma.tsv'), 'utf8').split('\n').filter((l) => l);
+    assert.equal(erros[0], 'chave\tcapitulo\tpagina\tgrau\tparma\ta_traducao_le\tcontexto\tnota_da_decisao\tobservacao');
+    const linhasErro = erros.slice(1).map((l) => l.split('\t'));
+    assert.equal(linhasErro.length, 86);
+    assert.equal(linhasErro.filter((c) => c[3] === 'certo').length, 71);
+    assert.equal(linhasErro.filter((c) => c[3] === 'provável').length, 15);
+    // as mesmas palavras que as decisões anotam como erro de impressão de Parma, com a mesma nota
+    const notas = new Map(linhas.map((l) => l.split('\t')).filter((c) => /erro de impressão de Parma/.test(c[3])).map((c) => [c[0], c[3]]));
+    assert.deepEqual(linhasErro.map((c) => c[0]).sort(), [...notas.keys()].sort());
+    for (const c of linhasErro) {
+      assert.equal(c.length, 9, c[0]);
+      assert.equal(c[7], notas.get(c[0]), c[0]);
+      assert.ok(c[5], `${c[0]}: falta a leitura que a tradução segue`);
+      // a forma de Parma está no texto do capítulo
+      const txt = fs.readFileSync(path.join(LAT, `mc${c[1].padStart(2, '0')}.txt`), 'utf8');
+      assert.ok(txt.includes(c[4]), `${c[0]}: «${c[4]}» não está em mc${c[1]}`);
     }
   });
 

@@ -157,6 +157,24 @@ Parma nesses 86 casos?
 - **B:** corrige-se o latim pela leitura de Vivès ou Turim, com nota
   «Parma imprime …». O latim fica mais limpo, mas deixa de ser só Parma.
 
+**Decisão do responsável (D5, 24/12/2026, UTC): A.** «Podemos seguir A, é o
+caminho mais fiel a testemunha-base, mas documenta em nota com detalhes e
+mantendo a fidelidade deste projeto.» O registro de cada caso está em
+[`revisao/erros-de-parma.tsv`](revisao/erros-de-parma.tsv), com os seguintes dados:
+
+- a chave da palavra;
+- o capítulo e a página;
+- o grau (certo ou provável);
+- a forma de Parma;
+- a leitura que a tradução segue;
+- o contexto;
+- a nota da decisão, e uma observação nos casos especiais.
+
+Em dois casos prováveis («13» no capítulo 8 e «lib. 4, cap. 62» no 10), Vivès
+e Turim trazem o mesmo número e a tradução dá como está. Em «contigereut»,
+onde Vivès e Turim divergem, a tradução segue Vivès, a forma mais próxima
+das letras de Parma.
+
 A decisão vale só para esta lista. Os casos abaixo não dependem dela.
 
 - **Ficam como Parma imprime, sem pergunta:** 58 grafias e variantes da
@@ -280,6 +298,6 @@ n − 16).
 ## 8. Próximo passo
 
 A Etapa 2 (tradução portuguesa, do latim, com diário das escolhas) depende
-de autorização do responsável. Também depende dela a decisão da seção 6. A
+de autorização do responsável. A decisão da seção 6 já foi tomada (D5). A
 Etapa 3 (o cartão do dia no site, D2) vem depois e também depende de
 autorização. Nada da Catena entrou no site; os testes conferem isso.
