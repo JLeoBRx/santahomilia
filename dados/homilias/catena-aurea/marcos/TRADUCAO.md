@@ -147,7 +147,7 @@ incompleto («Marc. 4, cap.») fica incompleto.
 | in prooemio | no prólogo |
 | in princ. | no início |
 | prope princ. | perto do início |
-| circa princ. | por volta do início |
+| circa princ. | por volta do início (mc01); perto do início (de mc03 em diante) |
 | parum a princ. | pouco depois do início |
 | quasi in princ. | quase no início |
 | circa med. | perto do meio |
@@ -190,6 +190,18 @@ incompleto («Marc. 4, cap.») fica incompleto.
 | aliq. ante finem | um tanto antes do fim |
 | hoc loco | neste lugar |
 | in primo Com. | no primeiro Comentário |
+| in lib. 83 Quaest. | Oitenta e três questões (a obra de Agostinho, e não o livro 83) |
+| al. ante med. | al., antes do meio («al.» como a edição o dá) |
+| ut supra | como acima |
+| ibid. | no mesmo lugar |
+| in Marcum | sobre Marcos |
+| tract. N in Matth. | tratado N sobre Mateus |
+| super Matth. | sobre Mateus |
+| par. ante fin. | pouco antes do fim |
+| inter. med. et fin. | entre o meio e o fim |
+| non mul. remote a fine | não muito longe do fim |
+| a medio illius | a partir do meio dele |
+| in fine Comm. | no fim do Comentário |
 
 O lema citado na indicação traduz-se como no Evangelho, mas fica como a edição
 o dá, ainda quando o abrevia ou o altera («super Cujus sum dignus» → «sobre: Do

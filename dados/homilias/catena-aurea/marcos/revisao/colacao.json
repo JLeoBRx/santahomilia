@@ -1,6 +1,6 @@
 {
  "segmentacao": {
-  "registradas": 22,
+  "registradas": 25,
   "aplicadas": [
    "S01",
    "S02",
@@ -23,7 +23,10 @@
    "S19",
    "S20",
    "S21",
-   "S22"
+   "S22",
+   "S23",
+   "S24",
+   "S25"
   ]
  },
  "palavras_repostas": {
@@ -56,13 +59,13 @@
  },
  "estatisticas": {
   "so_a_base": 840,
-  "decisao": 1632,
-  "pontuacao": 2774,
-  "unanime": 75497,
-  "maioria": 15601,
-  "lexico": 253,
+  "decisao": 1711,
+  "pontuacao": 2771,
+  "unanime": 75485,
+  "maioria": 15548,
+  "lexico": 251,
   "autor": 1408,
-  "parma_no_empate": 48,
+  "parma_no_empate": 39,
   "acrescentada": 6,
   "duvida": 34,
   "virgula": 114,
@@ -75,8 +78,8 @@
   "tirada": 478
  },
  "decisoes": {
-  "registradas": 1632,
-  "aplicadas": 1632,
+  "registradas": 1711,
+  "aplicadas": 1711,
   "sem_lugar": []
  },
  "duvidas_pendentes": 0,
@@ -332,61 +335,6 @@
    "pagina": 379
   },
   {
-   "chave": "l398:1979:423",
-   "texto": "e",
-   "outras": {
-    "vives": "ei:",
-    "turim": "ei:"
-   },
-   "regra": "parma_no_empate",
-   "capitulo": 8,
-   "pagina": 382
-  },
-  {
-   "chave": "l399:64:2348",
-   "texto": "per",
-   "outras": {
-    "vives": "ore",
-    "turim": "ore"
-   },
-   "regra": "parma_no_empate",
-   "capitulo": 8,
-   "pagina": 383
-  },
-  {
-   "chave": "l399:1733:1999",
-   "texto": "verba",
-   "outras": {
-    "vives": "verbo",
-    "turim": "verbo"
-   },
-   "regra": "parma_no_empate",
-   "capitulo": 8,
-   "pagina": 383
-  },
-  {
-   "chave": "l399:1518:2681",
-   "texto": "oculus",
-   "outras": {
-    "vives": "oculos",
-    "turim": "-oculos"
-   },
-   "regra": "parma_no_empate",
-   "capitulo": 8,
-   "pagina": 383
-  },
-  {
-   "chave": "l401:1862:2050",
-   "texto": "fine",
-   "outras": {
-    "vives": "sine",
-    "turim": "sine"
-   },
-   "regra": "parma_no_empate",
-   "capitulo": 8,
-   "pagina": 385
-  },
-  {
    "chave": "l401:1380:3139",
    "texto": "saepe",
    "outras": {
@@ -431,28 +379,6 @@
    "pagina": 388
   },
   {
-   "chave": "l407:53:3051",
-   "texto": "Lt",
-   "outras": {
-    "vives": "Et",
-    "turim": "Ht"
-   },
-   "regra": "parma_no_empate",
-   "capitulo": 9,
-   "pagina": 391
-  },
-  {
-   "chave": "l408:1757:2552",
-   "texto": "mine",
-   "outras": {
-    "vives": "nomine",
-    "turim": "nomine"
-   },
-   "regra": "parma_no_empate",
-   "capitulo": 9,
-   "pagina": 392
-  },
-  {
    "chave": "l411:424:3790",
    "texto": "Judaeae",
    "outras": {
@@ -473,28 +399,6 @@
    "regra": "parma_no_empate",
    "capitulo": 10,
    "pagina": 396
-  },
-  {
-   "chave": "l412:2213:598",
-   "texto": "dimittit",
-   "outras": {
-    "vives": "dimitti,",
-    "turim": "dimitti,"
-   },
-   "regra": "parma_no_empate",
-   "capitulo": 10,
-   "pagina": 396
-  },
-  {
-   "chave": "l413:665:976",
-   "texto": "ho",
-   "outras": {
-    "vives": "hoc",
-    "turim": "hoc"
-   },
-   "regra": "parma_no_empate",
-   "capitulo": 10,
-   "pagina": 397
   },
   {
    "chave": "l418:697:2778",

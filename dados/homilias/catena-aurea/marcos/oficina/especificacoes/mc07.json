@@ -1,5 +1,102 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "secao 1 trecho 3",
+   "antes": "com a insistência de bons pensamentos e de atos subsequentes",
+   "depois": "com a insistência subsequente de bons pensamentos e de atos",
+   "motivo": "R-mc07-01 (revisor): «subsequenti … instantia»: «subsequente» concorda com «insistência», e não com «atos»."
+  },
+  {
+   "bloco": "secao 1 trecho 4",
+   "antes": "Admirável é a estultícia",
+   "depois": "Espantosa é a estultícia",
+   "motivo": "R-mc07-02 (revisor): «Mira … stultitia»: em português, «admirável» soa como louvor; Beda censura os fariseus."
+  },
+  {
+   "bloco": "secao 1 trecho 5",
+   "antes": "A forquilha da razão embota, porém, o supérfluo latido dos fariseus",
+   "depois": "Com a forquilha da razão, porém, embota o supérfluo latido dos fariseus",
+   "motivo": "R-mc07-03 (revisor): «furca rationis» é ablativo (instrumento); o sujeito de «obtundit» é o Senhor, que responde a seguir."
+  },
+  {
+   "bloco": "secao 1 trecho 10",
+   "antes": "e transgredindo tais ministros as coisas impostas",
+   "depois": "e postos tais ministros contra os que a transgridem",
+   "motivo": "R-mc07-04 (revisor): «talibus ministris transgredientibus illatis» é ablativo absoluto: «ministris … illatis» (postos tais ministros), «transgredientibus» é dativo (contra os transgressores). As quatro testemunhas trazem «ministris»; «minis» (ameaças) daria sentido mais fácil, mas nenhuma o traz, e fica a forma de Parma (G-03)."
+  },
+  {
+   "bloco": "secao 1 trecho 11",
+   "antes": "e assim não o exigissem, como se, oferecidas ao Senhor,",
+   "depois": "e assim não as exigissem, como coisas oferecidas ao Senhor,",
+   "motivo": "R-mc07-05 (revisor): «haec non exquirerent, quasi Domino oblata»: o objeto é «haec» (estas coisas), e «oblata» concorda com ele; o «se» deixava a frase sem verbo (G-04)."
+  },
+  {
+   "bloco": "secao 2 trecho 7",
+   "antes": "mas a invocação dos demônios o torna imundo",
+   "depois": "mas a invocação dos demônios é que o torna imundo",
+   "motivo": "R-mc07-06 (revisor): «Nec idolothytum … sed daemonum invocatio hoc facit immundum»: a oposição fica clara em português com «é que», sem acrescentar ideia."
+  },
+  {
+   "bloco": "secao 2 trecho 9",
+   "antes": "Questões, liv. 83 (questão 73)",
+   "depois": "Oitenta e três questões (questão 73)",
+   "motivo": "R-mc07-07 (revisor): «in lib. 83 Quaest.» é o título da obra de Agostinho (De diversis quaestionibus LXXXIII), e não o livro 83 de uma obra «Questões»; entra no glossário de TRADUCAO.md (G-17)."
+  },
+  {
+   "bloco": "secao 2 trecho 14",
+   "antes": "conduz ao próprio mal",
+   "depois": "conduz-o ao próprio mal",
+   "motivo": "R-mc07-08 (revisor): «ad malum ipsum deducit»: o adulador conduz o próximo ao mal; sem o pronome, «próprio» lia-se como o mal do adulador (G-14)."
+  },
+  {
+   "bloco": "secao 2 trecho 15",
+   "antes": "Isto, com efeito, se imputa ao homem como culpa, o que está em seu poder.",
+   "depois": "Imputa-se, com efeito, como culpa ao homem aquilo que está em seu poder.",
+   "motivo": "R-mc07-09 (revisor): «Hoc … quod in sua potestate existit»: «hoc» antecipa a relativa; em português, «aquilo que»."
+  },
+  {
+   "bloco": "secao 3 trecho 5",
+   "antes": "o quanto possam",
+   "depois": "o quanto pudessem",
+   "motivo": "R-mc07-10 (revisor): «quantum possent»: imperfeito do subjuntivo, como os outros verbos da frase («revelassem», «aprendessem»). A frase, partida pela divisão do latim, foi juntada (S23) (G-20)."
+  },
+  {
+   "bloco": "secao 3 trecho 10",
+   "antes": "provocaria mais",
+   "depois": "causaria antes provocação",
+   "motivo": "R-mc07-11 (revisor): «provocationem magis operaretur»: «provocationem» é o objeto de «operaretur», e «magis» é «antes» (mais provocação do que benefício)."
+  },
+  {
+   "bloco": "secao 3 trecho 17",
+   "antes": "a fé dela fez do cão uma ovelha",
+   "depois": "cuja fé fez do cão uma ovelha",
+   "motivo": "R-mc07-12 (revisor): «cujus fides fecit de cane ovem»: relativo, como o latim; «dela» deixava ambíguo se a fé é da mãe ou da filha."
+  },
+  {
+   "bloco": "secao 4 evangelho",
+   "antes": "meteu os seus dedos nas suas orelhas, e, cuspindo",
+   "depois": "meteu os seus dedos na sua orelha, e, cuspindo",
+   "motivo": "R-mc07-13 (revisor): «misit digitos suos in auriculam ejus»: singular, como o latim (o trecho 4 também diz «in auriculam»)."
+  },
+  {
+   "bloco": "secao 4 ligacao 2",
+   "antes": "meteu os seus dedos nas suas orelhas.",
+   "depois": "meteu os seus dedos na sua orelha.",
+   "motivo": "R-mc07-14 (revisor): Como R-mc07-13: «in auriculam ejus»."
+  },
+  {
+   "bloco": "secao 4 trecho 4",
+   "antes": "para mostrar que estavam enriquecidos de poder divino o corpo unido à divindade”, e a sua operação.",
+   "depois": "para mostrar que o corpo unido à divindade, e a sua operação, estava enriquecido de poder divino.",
+   "motivo": "R-mc07-15 (revisor): «quod divina virtute ditatum erat corpus divinitati unitum, et operatio ejus»: o verbo está no singular, com «corpus». As aspas de fecho saíram: vinham do latim de trabalho («unitum»,»), que a imagem de Parma corrigiu (ver revisao/decisoes.tsv) (G-25)."
+  },
+  {
+   "bloco": "secao 4 trecho 14",
+   "antes": "“O leito foi estreitado; dela",
+   "depois": "“O leito foi estreitado;” dela",
+   "motivo": "R-mc07-16 (revisor): Parma fecha a citação de Isaías depois de «stratum;» (vista na imagem, p. 380); o latim de trabalho perdia as aspas de fecho e foi corrigido (G-29)."
+  }
+ ],
  "duvidas": [
   {
    "bloco": "secao 1 evangelho",
@@ -64,32 +161,32 @@
   {
    "bloco": "secao 1 trecho 10",
    "latim": "Tali autem existente divina lege, ac talibus ministris transgredientibus illatis",
-   "traducao": "Sendo, porém, tal a Lei divina, e transgredindo tais ministros as coisas impostas",
+   "traducao": "Sendo, porém, tal a Lei divina, e postos tais ministros contra os que a transgridem",
    "nota": "«illatis» e «ministris» estão assim no Tesseract; nenhuma outra testemunha foi achada nesta frase; ver G."
   },
   {
    "bloco": "secao 1 trecho 11",
-   "latim": "et ita haec non exquirerent, quasi. Domino oblata",
-   "traducao": "e assim não o exigissem, como se, oferecidas ao Senhor",
-   "nota": "o ponto depois de «quasi» (só o Tesseract o traz; Vivès e Turim trazem «quasi Domino oblata») sai; ver G."
+   "latim": "et ita haec non exquirerent, quasi Domino oblata",
+   "traducao": "e assim não as exigissem, como coisas oferecidas ao Senhor,",
+   "nota": "o ponto depois de «quasi» (só o Tesseract o traz; Vivès e Turim trazem «quasi Domino oblata») sai; ver G. Revisão (ciclo 3, regra D6): o latim de trabalho foi corrigido pela imagem de Parma: «quasi. Domino» → «quasi Domino» (revisao/decisoes.tsv)."
   },
   {
    "bloco": "secao 1 trecho 11",
-   "latim": "Lt multa similia hujusmodi facitis",
+   "latim": "Et multa similia hujusmodi facitis",
    "traducao": "E fazeis muitas coisas semelhantes a estas",
-   "nota": "«Lt» é «Et» (o Evangelho traz «Et similia hujusmodi multa facitis»); Turim e Tesseract trazem «Lt»."
+   "nota": "«Lt» é «Et» (o Evangelho traz «Et similia hujusmodi multa facitis»); Turim e Tesseract trazem «Lt». Revisão (ciclo 3, regra D6): o latim de trabalho foi corrigido pela imagem de Parma: «Lt multa» → «Et multa» (revisao/decisoes.tsv)."
   },
   {
    "bloco": "secao 2 trecho 7",
    "latim": "Nec etiam idolothytum, inquantum cibus, et Dei creatura est, sed daemonum invocatio hoc facit immundum",
-   "traducao": "Nem mesmo o idolotito, enquanto alimento e criatura de Deus, mas a invocação dos demônios o torna imundo",
+   "traducao": "Nem mesmo o idolotito, enquanto alimento e criatura de Deus, mas a invocação dos demônios é que o torna imundo",
    "nota": "«idolothytum» → «idolotito»; a frase não tem verbo para «Nec … idolothytum»; ficou sem acrescentar palavra (ver G)."
   },
   {
    "bloco": "secao 2 trecho 11",
-   "latim": "Et sic patet quod male cogitationes ad mentem pertinent",
+   "latim": "Et sic patet quod malae cogitationes ad mentem pertinent",
    "traducao": "E assim fica claro que os maus pensamentos pertencem à mente",
-   "nota": "«male» (advérbio) → «maus» (lido «malae»; o Evangelho traz «malae cogitationes»); nenhuma testemunha achada nesta frase."
+   "nota": "«male» (advérbio) → «maus» (lido «malae»; o Evangelho traz «malae cogitationes»); nenhuma testemunha achada nesta frase. Revisão (ciclo 3, regra D6): o latim de trabalho foi corrigido pela imagem de Parma: «male cogitationes» → «malae cogitationes» (revisao/decisoes.tsv)."
   },
   {
    "bloco": "secao 2 trecho 13",
@@ -100,7 +197,7 @@
   {
    "bloco": "secao 2 trecho 14",
    "latim": "et adulator non recto oculo videns quae sunt proximi, ad malum ipsum deducit",
-   "traducao": "e o adulador, não vendo com olho reto as coisas do próximo, conduz ao próprio mal",
+   "traducao": "e o adulador, não vendo com olho reto as coisas do próximo, conduz-o ao próprio mal",
    "nota": "«ad malum ipsum» → «ao próprio mal»; Vivès e Turim trazem a mesma forma; o pronome pode retomar o próximo; ver G."
   },
   {
@@ -159,9 +256,9 @@
   },
   {
    "bloco": "secao 4 trecho 4",
-   "latim": "ut ostenderet quod divina virtute ditatum erat corpus divinitati unitum», et operatio ejus",
-   "traducao": "para mostrar que estavam enriquecidos de poder divino o corpo unido à divindade”, e a sua operação",
-   "nota": "as aspas de fecho «»» sem abertura ficam sem abertura (”); «virtute» → «poder»."
+   "latim": "ut ostenderet quod divina virtute ditatum erat corpus divinitati unitum, et operatio ejus",
+   "traducao": "para mostrar que o corpo unido à divindade, e a sua operação, estava enriquecido de poder divino.",
+   "nota": "as aspas de fecho «»» sem abertura ficam sem abertura (”); «virtute» → «poder». Revisão (ciclo 3, regra D6): o latim de trabalho foi corrigido pela imagem de Parma: «divinitati unitum», et ope» → «divinitati unitum, et ope» (revisao/decisoes.tsv)."
   },
   {
    "bloco": "secao 4 trecho 7",
@@ -196,7 +293,7 @@
   {
    "bloco": "secao 4 trecho 14",
    "latim": "Isai. 28: «Coangustatum est stratum",
-   "traducao": "Is 28: “O leito foi estreitado",
+   "traducao": "Is 28: “O leito foi estreitado;” dela",
    "nota": "«Isai. 28» → «Is 28»; as aspas abrem e não fecham, como no latim; referência não conferida."
   },
   {
@@ -222,6 +319,18 @@
    "latim": "quia per gemitum compunctionis intimae frivola laetitiae carnis purgatur",
    "traducao": "porque pelo gemido da compunção íntima se purgam as frivolidades da alegria da carne",
    "nota": "«frivola» → «frivolidades»; o verbo «purgatur» (singular, com sujeito plural) → «se purgam»."
+  },
+  {
+   "bloco": "secao 3 trecho 5",
+   "latim": "gloriam quantum possent declinare",
+   "traducao": "a glória do favor humano o quanto pudessem",
+   "nota": "Revisão (ciclo 3, regra D6): Parma imprime a frase seguida, sem quebra de parágrafo (vista na imagem); a divisão do latim partiu o trecho no meio da frase, e a correção S23 de revisao/segmentacao.json o juntou. A tradução, que repetia a quebra, foi juntada numa linha só pelo revisor; nenhuma palavra mudou com a junção."
+  },
+  {
+   "bloco": "secao 3 trecho 18",
+   "latim": "immaculatorum mysteriorum Dei",
+   "traducao": "partícipes dos mistérios imaculados de Deus",
+   "nota": "Revisão (ciclo 3, regra D6): Parma imprime a frase seguida, sem quebra de parágrafo (vista na imagem); a divisão do latim partiu o trecho no meio da frase, e a correção S24 de revisao/segmentacao.json o juntou. A tradução, que repetia a quebra, foi juntada numa linha só pelo revisor; nenhuma palavra mudou com a junção."
   }
  ],
  "erros_de_parma": [
@@ -272,6 +381,38 @@
    "le": "Judaeorum",
    "traducao": "não teria alcançado o benefício dos judeus",
    "nota": "«Judacorum» → «Judaeorum» (D5, provável): «dos judeus»."
+  },
+  {
+   "chave": "l391:2113:3785",
+   "bloco": "secao 1 evangelho",
+   "parma": "fecisti",
+   "le": "fecistis",
+   "traducao": "Bem anulastes o preceito de Deus",
+   "nota": "Revisão (ciclo 3, regra D6): Parma imprime «fecisti» (visto na imagem, p. 375); a tradução segue «fecistis» (tabela D5, certo)."
+  },
+  {
+   "chave": "l391:1997:4011",
+   "bloco": "secao 1 evangelho",
+   "parma": "dimittis",
+   "le": "dimittitis",
+   "traducao": "e não o deixais fazer mais nada",
+   "nota": "Revisão (ciclo 3, regra D6): Parma imprime «dimittis» (visto na imagem, p. 375); a tradução segue «dimittitis» (tabela D5, certo)."
+  },
+  {
+   "chave": "l392:1060:1871",
+   "bloco": "secao 1 trecho 1",
+   "parma": "quasdam",
+   "le": "quosdam",
+   "traducao": "tendo visto alguns dos seus discípulos",
+   "nota": "Revisão (ciclo 3, regra D6): Parma imprime «quasdam» (visto na imagem, p. 376); a tradução segue «quosdam» (tabela D5, certo)."
+  },
+  {
+   "chave": "l392:1563:420",
+   "bloco": "secao 3 evangelho",
+   "parma": "saturati",
+   "le": "saturari",
+   "traducao": "Deixa primeiro saciarem-se os filhos",
+   "nota": "Revisão (ciclo 3, regra D6): Parma imprime «saturati» (visto na imagem, p. 376); a tradução segue «saturari» (tabela D5, certo)."
   }
  ],
  "exames": {}

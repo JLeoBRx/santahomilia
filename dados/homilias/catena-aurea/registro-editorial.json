@@ -48,7 +48,8 @@
    "origem": "marcos/RELATORIO-ETAPA1.md, seção 6",
    "alteracoes": [
     "Tarefa 1-07 (24/12/2026, com a autorização do responsável): a linha l385:351:3607 («ihi» → «ibi», capítulo 6, p. 369, grau «certo») saiu da tabela, porque a imagem mostra «ibi» (era leitura dos dois OCRs); entraram l387:2517:3167 («de mihi» → «des mihi») e l389:2210:3515 («vel sine» → «vel fine»), ambas «certo», no capítulo 6. A tabela tem 87 casos (72 certos e 15 prováveis); o texto da decisão acima fica como foi aprovado.",
-    "Tarefa 1-07, busca em mc01 a mc16 (24/12/2026, regra D6): entraram oito casos vistos na imagem de Parma: l354:2776:535 «faciam» → «faciem» (mc01, p. 338, certo), l354:2236:1735 «nomina» → «nomine» (mc01, p. 338, provável: Vivès também traz «nomina»), l358:2016:2838 «designat» → «desiderat» (mc01, p. 342, certo), l373:613:3645 «bi» → «hi» (mc04, p. 357, certo), l389:892:2442 «multa» → «multae» (mc06, p. 373, certo), l392:955:3458 «abluit» → «ablui» (mc07, p. 376, certo), l438:2720:1731 «cumque» → «eumque» (mc14, p. 422, certo) e l447:526:2807 «purpuram» → «purpura» (mc15, p. 431, certo). A tabela tem 95 casos (79 certos e 16 prováveis); o texto da decisão acima fica como foi aprovado."
+    "Tarefa 1-07, busca em mc01 a mc16 (24/12/2026, regra D6): entraram oito casos vistos na imagem de Parma: l354:2776:535 «faciam» → «faciem» (mc01, p. 338, certo), l354:2236:1735 «nomina» → «nomine» (mc01, p. 338, provável: Vivès também traz «nomina»), l358:2016:2838 «designat» → «desiderat» (mc01, p. 342, certo), l373:613:3645 «bi» → «hi» (mc04, p. 357, certo), l389:892:2442 «multa» → «multae» (mc06, p. 373, certo), l392:955:3458 «abluit» → «ablui» (mc07, p. 376, certo), l438:2720:1731 «cumque» → «eumque» (mc14, p. 422, certo) e l447:526:2807 «purpuram» → «purpura» (mc15, p. 431, certo). A tabela tem 95 casos (79 certos e 16 prováveis); o texto da decisão acima fica como foi aprovado.",
+    "Revisão do ciclo 3 da tradução (24/12/2026, regra D6): entraram 47 casos de mc07 a mc10 vistos na imagem de Parma (mc07 4, mc08 21, mc09 10, mc10 12; 39 certos e 8 prováveis: «pauci» → «paucis», «ponitus» → «potitus», «mundo» → «mando», «mitti» → «mittit», «respiscunt» → «desipiunt», «faciebat» → «faciebant», «Nolebant» → «Nolebat» e «retactus» → «refractus»). A tabela tem 142 casos (118 certos e 24 prováveis); o texto da decisão acima fica como foi aprovado."
    ]
   },
   {
@@ -59,7 +60,8 @@
    "aprovacao": "«Aprovar os três», resposta do responsável, em 24/12/2026 (UTC), à pergunta «Aprova o ciclo 2, a tarefa 1-07 com a regra permanente e o ciclo 3 (mc07 a mc10)?»",
    "origem": "marcos/oficina/revisao.md, revisão do ciclo 2, «Para o responsável (proposta de tarefa 1-07)»",
    "aplicacoes": [
-    "Tarefa 1-07, busca em mc01 a mc16 (24/12/2026): 14 palavras repostas e 54 leituras do OCR corrigidas, cada uma vista na imagem; relatadas em marcos/RELATORIO-ETAPA1.md, seção 11, e na revisão do ciclo 3."
+    "Tarefa 1-07, busca em mc01 a mc16 (24/12/2026): 14 palavras repostas e 54 leituras do OCR corrigidas, cada uma vista na imagem; relatadas em marcos/RELATORIO-ETAPA1.md, seção 11, e na revisão do ciclo 3.",
+    "Revisão do ciclo 3 da tradução, mc07 a mc10 (24/12/2026): 39 leituras do OCR corrigidas (decisoes.tsv), 47 erros de impressão de Parma na tabela D5 e três correções da divisão (S23 e S24, duas quebras de parágrafo no meio da frase em mc07; S25, o «est.» perdido no fim da seção 3 de mc10), cada uma vista na imagem; o «!» de «introibunt!» (mc10) não foi reposto, porque a correção S07 da tarefa 1-05 o deixou fora. Relatadas em marcos/oficina/revisao.md, revisão do ciclo 3."
    ]
   }
  ],
@@ -171,7 +173,7 @@
     {
      "id": "2-03",
      "titulo": "Lotes de tradução (mc01, seções 5 a 13, a mc16), com revisão e correções aplicadas pelo revisor",
-     "estado": "ciclos 1 e 2 concluídos e aprovados; ciclo 3 (mc07 a mc10) autorizado",
+     "estado": "ciclos 1 e 2 concluídos e aprovados; ciclo 3 (mc07 a mc10) concluído pelo revisor, aguarda a aprovação do responsável",
      "plano": "marcos/oficina/revisao.md, «Plano dos lotes»: ciclo 1, mc01 (seções 5 a 13) e mc02 (calibragem); ciclo 2, mc03 a mc06; ciclo 3, mc07 a mc10; ciclo 4, mc11 a mc14; ciclo 5, mc15 e mc16. Cada lote depende da autorização do responsável.",
      "ciclos": [
       {
@@ -236,14 +238,40 @@
       {
        "ciclo": 3,
        "capitulos": "mc07, mc08, mc09 e mc10",
-       "estado": "autorizado; o latim de mc07 a mc16 foi conferido na tarefa 1-07 (concluída em 24/12/2026); o lote está pronto para o tradutor, e a entrega é aguardada",
+       "estado": "concluído pelo revisor: mc07, mc08, mc09 e mc10 entregues, revistos e fechados; aguarda a aprovação do responsável",
        "autorizacao": "«Aprovar os três», resposta do responsável, em 24/12/2026 (UTC), à pergunta «Aprova o ciclo 2, a tarefa 1-07 com a regra permanente e o ciclo 3 (mc07 a mc10)?»",
-       "entregas": []
+       "entregas": [
+        {
+         "capitulo": "mc07",
+         "entregue": "2026-12-24, pelo tradutor da oficina (commit c85ca8c: rascunho, especificação e diário de trabalho em marcos/oficina/; lote fechado no commit 3abe034)",
+         "revisao": "2026-12-24, pelo revisor: APROVADO PARA FECHAMENTO com 16 correções (R-mc07-01 a R-mc07-16) aplicadas pelo revisor com «aplicar-revisao»; perguntas G-01 a G-33 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org) e falhas do latim corrigidas pela regra D6; lições do ciclo 3 para o ciclo 4 (marcos/oficina/revisao.md)",
+         "fechamento": "2026-12-24: marcos/portugues/mc07.txt; conferência em marcos/revisao-traducao/mc07.json (77 blocos, 0 erros, 0 aviso(s) examinado(s); 16 mudanças, 39 dúvidas, 10 erros de Parma); entrada completa no diário oficial (marcos/DIARIO-DA-TRADUCAO.md)"
+        },
+        {
+         "capitulo": "mc08",
+         "entregue": "2026-12-24, pelo tradutor da oficina (commit 5c968b8: rascunho, especificação e diário de trabalho em marcos/oficina/; lote fechado no commit 3abe034)",
+         "revisao": "2026-12-24, pelo revisor: APROVADO PARA FECHAMENTO com 17 correções (R-mc08-01 a R-mc08-17) aplicadas pelo revisor com «aplicar-revisao»; perguntas G-01 a G-34 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org) e falhas do latim corrigidas pela regra D6; lições do ciclo 3 para o ciclo 4 (marcos/oficina/revisao.md)",
+         "fechamento": "2026-12-24: marcos/portugues/mc08.txt; conferência em marcos/revisao-traducao/mc08.json (103 blocos, 0 erros, 3 aviso(s) examinado(s); 17 mudanças, 48 dúvidas, 30 erros de Parma); entrada completa no diário oficial (marcos/DIARIO-DA-TRADUCAO.md)"
+        },
+        {
+         "capitulo": "mc09",
+         "entregue": "2026-12-24, pelo tradutor da oficina (commit 3d7e4e3 (@parcial) e e2b2a6f: rascunho, especificação e diário de trabalho em marcos/oficina/; lote fechado no commit 3abe034)",
+         "revisao": "2026-12-24, pelo revisor: APROVADO PARA FECHAMENTO com 9 correções (R-mc09-01 a R-mc09-09) aplicadas pelo revisor com «aplicar-revisao»; perguntas G-01 a G-46 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org) e falhas do latim corrigidas pela regra D6; lições do ciclo 3 para o ciclo 4 (marcos/oficina/revisao.md)",
+         "fechamento": "2026-12-24: marcos/portugues/mc09.txt; conferência em marcos/revisao-traducao/mc09.json (146 blocos, 0 erros, 3 aviso(s) examinado(s); 9 mudanças, 56 dúvidas, 16 erros de Parma); entrada completa no diário oficial (marcos/DIARIO-DA-TRADUCAO.md)"
+        },
+        {
+         "capitulo": "mc10",
+         "entregue": "2026-12-24, pelo tradutor da oficina (commit 026d722 (@parcial) e 0f617d1: rascunho, especificação e diário de trabalho em marcos/oficina/; lote fechado no commit 3abe034)",
+         "revisao": "2026-12-24, pelo revisor: APROVADO PARA FECHAMENTO com 14 correções (R-mc10-01 a R-mc10-14) aplicadas pelo revisor com «aplicar-revisao»; perguntas G-01 a G-54 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org) e falhas do latim corrigidas pela regra D6; lições do ciclo 3 para o ciclo 4 (marcos/oficina/revisao.md)",
+         "fechamento": "2026-12-24: marcos/portugues/mc10.txt; conferência em marcos/revisao-traducao/mc10.json (125 blocos, 0 erros, 2 aviso(s) examinado(s); 14 mudanças, 89 dúvidas, 18 erros de Parma); entrada completa no diário oficial (marcos/DIARIO-DA-TRADUCAO.md)"
+        }
+       ],
+       "correcoes_do_latim": "Regra D6, na revisão do ciclo 3 (24/12/2026), cada caso visto na imagem de Parma: 39 decisões de leitura do OCR em marcos/revisao/decisoes.tsv (mc07 6, mc08 8, mc09 12, mc10 13; sete substituem no lugar uma decisão anterior, cuja nota fica dentro da nova), 47 erros de impressão de Parma na tabela D5 e as correções S23 a S25 da divisão (marcos/revisao/segmentacao.json). Relatadas em marcos/oficina/revisao.md, revisão do ciclo 3, e no diário oficial, capítulo a capítulo."
       }
      ]
     }
    ],
-   "pendente_do_responsavel": "Enviar ao tradutor o pedido do ciclo 3 (mc07 a mc10); depois da entrega, avaliar a revisão desse ciclo e autorizar o ciclo 4."
+   "pendente_do_responsavel": "Avaliar a revisão do ciclo 3 (mc07 a mc10, fechados pelo revisor, com as correções do latim pela regra D6) e aprová-lo; autorizar o ciclo 4 (mc11 a mc14)."
   },
   "etapa_3": {
    "titulo": "Integração ao site e distribuição pelos versículos",

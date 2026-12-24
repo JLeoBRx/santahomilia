@@ -1,5 +1,90 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "secao 1 trecho 7",
+   "antes": "Não queriam, porém, que a esposa fosse repudiada pelo marido, aquele que interpôs",
+   "depois": "Não queria, porém, que a esposa fosse repudiada pelo marido aquele que interpôs",
+   "motivo": "R-mc10-01 (revisor): Parma imprime «Nolebant» (vista na imagem, p. 396); o sujeito é «qui hanc interposuit moram» (o legislador), e a leitura «Nolebat» dá o verbo no singular (tabela D5, provável; G-07). Saiu a vírgula que separava o sujeito do verbo."
+  },
+  {
+   "bloco": "secao 1 trecho 9",
+   "antes": "pelo consórcio de um só cônjuge",
+   "depois": "pelo consórcio de um só matrimônio",
+   "motivo": "R-mc10-02 (revisor): Parma imprime «conjugi» (vista na imagem, p. 396); a leitura «conjugii» (genitivo de «conjugium») dá «de um só matrimônio» (tabela D5)."
+  },
+  {
+   "bloco": "secao 1 trecho 22",
+   "antes": "No Mateus, porém,",
+   "depois": "Em Mateus, porém,",
+   "motivo": "R-mc10-03 (revisor): «In Matthaeo»: em português não se usa artigo com o nome do evangelista citado como livro."
+  },
+  {
+   "bloco": "secao 3 trecho 8",
+   "antes": "Isto é dizer que, quanto ao primeiro, era digno de amor, porque observava as coisas da lei",
+   "depois": "Pode-se, porém, dizer isto: que, quanto às coisas primeiras, era digno de amor, porque observava as coisas da lei",
+   "motivo": "R-mc10-04 (revisor): «Est autem hoc dicere, quoniam quantum ad priora»: «est … dicere» é «pode-se dizer»; «priora» (neutro plural) são as coisas primeiras, opostas a «circa finem»."
+  },
+  {
+   "bloco": "secao 3 ligacao 2",
+   "antes": "os que têm dinheiro entrarão no reino de Deus\n",
+   "depois": "os que têm dinheiro entrarão no reino de Deus!\n",
+   "motivo": "R-mc10-05 (revisor): Parma imprime «introibunt!» (vista na imagem). O latim de trabalho não repõe o «!» (correção S07 de revisao/segmentacao.json, que o deixou de fora de propósito); a tradução o põe pelo sentido, como no evangelho da seção 3 (G-27)."
+  },
+  {
+   "bloco": "secao 3 trecho 22",
+   "antes": "Isto, com efeito, ridículo",
+   "depois": "Isto, com efeito, é ridículo.",
+   "motivo": "R-mc10-06 (revisor): Parma imprime «Hoc enim ridiculum est.» (vista na imagem, p. 399); a divisão do latim perdia «est.» no fim da seção, e a correção S25 a repôs (G-25)."
+  },
+  {
+   "bloco": "secao 6 trecho 12",
+   "antes": "hom. 66 sobre Mateus, um tanto antes do meio",
+   "depois": "hom. 66 sobre Mateus, al., antes do meio",
+   "motivo": "R-mc10-07 (revisor): «hom. 66 in Matth., al. ante med.»: «al.» não é «aliq.» (um tanto); fica como a edição o dá, pelo glossário de TRADUCAO.md («al. a princ.» → «al., a partir do início») (G-37)."
+  },
+  {
+   "bloco": "secao 6 trecho 12",
+   "antes": "pois inacessível, com efeito, a toda criatura",
+   "depois": "inacessível, com efeito, a toda criatura",
+   "motivo": "R-mc10-08 (revisor): «invius enim est»: só um conectivo; «pois» e «com efeito» traduziam ambos o «enim»."
+  },
+  {
+   "bloco": "secao 8 evangelho",
+   "antes": "que Jesus Nazareno é, começou",
+   "depois": "que era Jesus Nazareno, começou",
+   "motivo": "R-mc10-09 (revisor): «quia Jesus Nazarenus est»: discurso indireto; em português, «que era Jesus Nazareno» (o que passava)."
+  },
+  {
+   "bloco": "secao 8 ligacao 2",
+   "antes": "que Jesus Nazareno é, começou",
+   "depois": "que era Jesus Nazareno, começou",
+   "motivo": "R-mc10-10 (revisor): Como R-mc10-09."
+  },
+  {
+   "bloco": "secao 8 trecho 10",
+   "antes": "Filho? de Davi",
+   "depois": "Filho de Davi",
+   "motivo": "R-mc10-11 (revisor): O «?» era leitura do OCR; a imagem de Parma (p. 402) mostra «Fili David», e o latim de trabalho foi corrigido (G-44)."
+  },
+  {
+   "bloco": "secao 8 trecho 11",
+   "antes": "por quanto, tendo-se feito são,",
+   "depois": "em que, tendo-se feito são,",
+   "motivo": "R-mc10-12 (revisor): «in eo quod sanus effectus»: «em que» (no fato de que)."
+  },
+  {
+   "bloco": "secao 8 trecho 17",
+   "antes": "como a corça saltando",
+   "depois": "como o filhote de cervo saltando",
+   "motivo": "R-mc10-13 (revisor): «ut hinnulus saliens super montes» (cf. Ct 2,8-9): «hinnulus» é o filhote de cervo, masculino; «corça» é «cerva» (G-50)."
+  },
+  {
+   "bloco": "secao 8 trecho 20",
+   "antes": "às coisas árduas de Jerusalém e de Betânia",
+   "depois": "às alturas de Jerusalém e de Betânia",
+   "motivo": "R-mc10-14 (revisor): «ad ardua Jerosolyme»: «ardua» substantivado são os lugares altos, subidas (o caminho sobe a Jerusalém e ao monte das Oliveiras, nomeado a seguir; G-51)."
+  }
+ ],
  "duvidas": [
   {
    "bloco": "secao 1 trecho 1",
@@ -15,9 +100,9 @@
   },
   {
    "bloco": "secao 1 trecho 3",
-   "latim": "hac conveniunt ut doceantur, et sui sanentur infirmi",
+   "latim": "hae conveniunt ut doceantur, et sui sanentur infirmi",
    "traducao": "estas reúnem-se para serem ensinadas, e para que os seus enfermos sejam curados",
-   "nota": "«hac» lido «hae» (as multidões, em contraste com «illi» os fariseus); ver G."
+   "nota": "«hac» lido «hae» (as multidões, em contraste com «illi» os fariseus); ver G. Revisão (ciclo 3, regra D6): o latim de trabalho foi corrigido pela imagem de Parma: «hac conveniunt» → «hae conveniunt» (revisao/decisoes.tsv)."
   },
   {
    "bloco": "secao 1 trecho 5",
@@ -52,7 +137,7 @@
   {
    "bloco": "secao 1 trecho 7",
    "latim": "Nolebant autem dimitti uxorem a viro, qui hanc interposuit moram",
-   "traducao": "Não queriam, porém, que a esposa fosse repudiada pelo marido, aquele que interpôs esta demora",
+   "traducao": "Não queria, porém, que a esposa fosse repudiada pelo marido aquele que interpôs esta demora",
    "nota": "o sujeito de «Nolebant» não é expresso; traduzi como está."
   },
   {
@@ -88,7 +173,7 @@
   {
    "bloco": "secao 1 trecho 9",
    "latim": "ut unius conjugi consortio necterentur",
-   "traducao": "para que fossem ligados pelo consórcio de um só cônjuge",
+   "traducao": "para que fossem ligados pelo consórcio de um só matrimônio",
    "nota": "«necterentur» → «fossem ligados»; «consortio» → «consórcio»; «conjugi» (lido «conjugis»)."
   },
   {
@@ -141,9 +226,9 @@
   },
   {
    "bloco": "secao 1 trecho 21",
-   "latim": "sed Salvator ho: non manifestum, neque ab omnibus notum, naturae tamen contrarium",
+   "latim": "sed Salvator hoc non manifestum, neque ab omnibus notum, naturae tamen contrarium",
    "traducao": "mas o Salvador este, não manifesto, nem conhecido por todos, contrário, porém, à natureza",
-   "nota": "«ho:» (Parma) lido «hoc» (Turim traz «hoc»); falta o verbo («proibiu») no latim: traduzi sem completar; ver G."
+   "nota": "«ho:» (Parma) lido «hoc» (Turim traz «hoc»); falta o verbo («proibiu») no latim: traduzi sem completar; ver G. Revisão (ciclo 3, regra D6): o latim de trabalho foi corrigido pela imagem de Parma: «Salvator ho:» → «Salvator hoc» (revisao/decisoes.tsv)."
   },
   {
    "bloco": "secao 2 trecho 2",
@@ -165,9 +250,9 @@
   },
   {
    "bloco": "secao 2 trecho 7",
-   "latim": "hu. manum modum servabat tamquam verus homo factus",
+   "latim": "humanum modum servabat tamquam verus homo factus",
    "traducao": "guardava o modo humano como quem se fez verdadeiro homem",
-   "nota": "«hu. manum» lido «humanum»; o ponto e o espaço são do Parma."
+   "nota": "«hu. manum» lido «humanum»; o ponto e o espaço são do Parma. Revisão (ciclo 3, regra D6): o latim de trabalho foi corrigido pela imagem de Parma: «hu. manum» → «humanum» (revisao/decisoes.tsv)."
   },
   {
    "bloco": "secao 3 evangelho",
@@ -249,15 +334,15 @@
   },
   {
    "bloco": "secao 3 trecho 20",
-   "latim": "per aeum autem significat punctiones",
+   "latim": "per acum autem significat punctiones",
    "traducao": "por agulha, porém, significa as picadas",
-   "nota": "«aeum» lido «acum» (Turim traz «acum»; o Tesseract traz «aeum»)."
+   "nota": "«aeum» lido «acum» (Turim traz «acum»; o Tesseract traz «aeum»). Revisão (ciclo 3, regra D6): o latim de trabalho foi corrigido pela imagem de Parma: «per aeum» → «per acum» (revisao/decisoes.tsv)."
   },
   {
    "bloco": "secao 3 trecho 20",
-   "latim": "possibile est Deo vt a cupiditate et superbia",
+   "latim": "possibile est Deo ut a cupiditate et superbia",
    "traducao": "possível a Deus que da cobiça e da soberba",
-   "nota": "«vt» lido «ut»."
+   "nota": "«vt» lido «ut». Revisão (ciclo 3, regra D6): o latim de trabalho foi corrigido pela imagem de Parma: «Deo vt» → «Deo ut» (revisao/decisoes.tsv)."
   },
   {
    "bloco": "secao 3 trecho 22",
@@ -267,9 +352,9 @@
   },
   {
    "bloco": "secao 3 trecho 22",
-   "latim": "Omnia enim possibilia svnt apud Deum",
+   "latim": "Omnia enim possibilia sunt apud Deum",
    "traducao": "Pois todas as coisas são possíveis para Deus",
-   "nota": "«svnt» lido «sunt»."
+   "nota": "«svnt» lido «sunt». Revisão (ciclo 3, regra D6): o latim de trabalho foi corrigido pela imagem de Parma: «svnt» → «sunt» (revisao/decisoes.tsv)."
   },
   {
    "bloco": "secao 3 trecho 22",
@@ -280,7 +365,7 @@
   {
    "bloco": "secao 3 trecho 22",
    "latim": "Numquid potest Deus non esse Deus? Hoc enim ridiculum",
-   "traducao": "Por acaso pode Deus não ser Deus? Isto, com efeito, ridículo",
+   "traducao": "Por acaso pode Deus não ser Deus? Isto, com efeito, é ridículo.",
    "nota": "o bloco termina em «Hoc enim ridiculum», sem «est» (o Tesseract lê «ridiculum est»): não acrescentei o verbo; ver G."
   },
   {
@@ -381,9 +466,9 @@
   },
   {
    "bloco": "secao 6 trecho 9",
-   "latim": "Al illi dixerunt, Possumus",
+   "latim": "At illi dixerunt, Possumus",
    "traducao": "Eles disseram-lhe: Podemos",
-   "nota": "«Al» lido «At» (o Evangelho traz «At illi dixerunt ei, Possumus»)."
+   "nota": "«Al» lido «At» (o Evangelho traz «At illi dixerunt ei, Possumus»). Revisão (ciclo 3, regra D6): o latim de trabalho foi corrigido pela imagem de Parma: «Al illi» → «At illi» (revisao/decisoes.tsv)."
   },
   {
    "bloco": "secao 6 trecho 9",
@@ -453,9 +538,9 @@
   },
   {
    "bloco": "secao 8 trecho 1",
-   "latim": "Et veniunt Hiericho Jericho luna, sive anathema interpretatur",
+   "latim": "Et veniunt Hiericho. Hiericho luna, sive anathema interpretatur",
    "traducao": "E chegam a Jericó. Jericó interpreta-se lua, ou anátema",
-   "nota": "falta o ponto antes de «Jericho» (maiúscula): entra, como leitura pelo sentido; «anathema» → «anátema»."
+   "nota": "falta o ponto antes de «Jericho» (maiúscula): entra, como leitura pelo sentido; «anathema» → «anátema». Revisão (ciclo 3, regra D6): o latim de trabalho foi corrigido pela imagem de Parma: «Hiericho Jericho luna» → «Hiericho. Hiericho luna» (revisao/decisoes.tsv)."
   },
   {
    "bloco": "secao 8 trecho 1",
@@ -471,9 +556,9 @@
   },
   {
    "bloco": "secao 8 trecho 2",
-   "latim": "Intelligendum est ergo unum eorum fujsse potissimum",
+   "latim": "Intelligendum est ergo unum eorum fuisse potissimum",
    "traducao": "Deve-se, pois, entender que um deles foi o principal",
-   "nota": "«fujsse» lido «fuisse»; «potissimum» → «o principal»."
+   "nota": "«fujsse» lido «fuisse»; «potissimum» → «o principal». Revisão (ciclo 3, regra D6): o latim de trabalho foi corrigido pela imagem de Parma: «fujsse» → «fuisse» (revisao/decisoes.tsv)."
   },
   {
    "bloco": "secao 8 trecho 3",
@@ -501,9 +586,9 @@
   },
   {
    "bloco": "secao 8 trecho 10",
-   "latim": "Dignius autem est dicere Rabboni, vel, sicut in aliis dicitur, Domine, quam Fili? David",
-   "traducao": "É mais digno, porém, dizer Rabôni, ou, como em outros se diz, Senhor, do que Filho? de Davi",
-   "nota": "o «?» depois de «Fili» é solto: fica como a edição dá; ver G."
+   "latim": "Dignius autem est dicere Rabboni, vel, sicut in aliis dicitur, Domine, quam Fili David",
+   "traducao": "É mais digno, porém, dizer Rabôni, ou, como em outros se diz, Senhor, do que Filho de Davi",
+   "nota": "o «?» depois de «Fili» é solto: fica como a edição dá; ver G. Revisão (ciclo 3, regra D6): o latim de trabalho foi corrigido pela imagem de Parma: «Fili? David» → «Fili David» (revisao/decisoes.tsv)."
   },
   {
    "bloco": "secao 8 trecho 14",
@@ -525,14 +610,14 @@
   },
   {
    "bloco": "secao 8 trecho 16",
-   "latim": "quia haec actio temporalis est stare autem Dej est immutabiliter cuncta disponere",
+   "latim": "quia haec actio temporalis est stare autem Dei est immutabiliter cuncta disponere",
    "traducao": "porque esta ação é temporal; permanecer, porém, é de Deus, dispor imutavelmente todas as coisas",
-   "nota": "falta pontuação antes de «stare»: entra ponto e vírgula; «Dej» lido «Dei»."
+   "nota": "falta pontuação antes de «stare»: entra ponto e vírgula; «Dej» lido «Dei». Revisão (ciclo 3, regra D6): o latim de trabalho foi corrigido pela imagem de Parma: «Dej» → «Dei» (revisao/decisoes.tsv)."
   },
   {
    "bloco": "secao 8 trecho 17",
    "latim": "Venit etiam Judaicus populus exiliens nudus veteri homine, ut hinnulus saliens super montes",
-   "traducao": "O povo judeu também vem saltando, nu do homem velho, como a corça saltando sobre os montes",
+   "traducao": "O povo judeu também vem saltando, nu do homem velho, como o filhote de cervo saltando sobre os montes",
    "nota": "«hinnulus» → «corça» (cria do cervo)."
   }
  ],
@@ -584,6 +669,102 @@
    "le": "respondit",
    "traducao": "respondeu-lhes da própria lei",
    "nota": "«repondit» → «respondit» (D5): «respondeu»."
+  },
+  {
+   "chave": "l411:250:1844",
+   "bloco": "secao 3 evangelho",
+   "parma": "nostri",
+   "le": "nosti",
+   "traducao": "Conheces os preceitos?",
+   "nota": "Revisão (ciclo 3, regra D6): Parma imprime «nostri» (visto na imagem, p. 395); a tradução segue «nosti» (tabela D5, certo)."
+  },
+  {
+   "chave": "l412:1277:1679",
+   "bloco": "secao 1 trecho 6",
+   "parma": "ipse",
+   "le": "ipsa",
+   "traducao": "respondeu-lhes da própria lei",
+   "nota": "Revisão (ciclo 3, regra D6): Parma imprime «ipse» (visto na imagem, p. 396); a tradução segue «ipsa» (tabela D5, certo)."
+  },
+  {
+   "chave": "l412:650:2011",
+   "bloco": "secao 1 trecho 7",
+   "parma": "Nolebant",
+   "le": "Nolebat",
+   "traducao": "Não queria, porém, que a esposa fosse repudiada pelo marido aquele que interpôs",
+   "nota": "Revisão (ciclo 3, regra D6): Parma imprime «Nolebant» (visto na imagem, p. 396); a tradução segue «Nolebat» (tabela D5, provável)."
+  },
+  {
+   "chave": "l412:977:3099",
+   "bloco": "secao 1 trecho 7",
+   "parma": "vestris",
+   "le": "vestri",
+   "traducao": "Por causa da dureza do vosso coração escreveu-vos este preceito",
+   "nota": "Revisão (ciclo 3, regra D6): Parma imprime «vestris» (visto na imagem, p. 396); a tradução segue «vestri» (tabela D5, certo)."
+  },
+  {
+   "chave": "l412:919:3611",
+   "bloco": "secao 1 trecho 8",
+   "parma": "contigent",
+   "le": "contingent",
+   "traducao": "muitos males sobrevirão",
+   "nota": "Revisão (ciclo 3, regra D6): Parma imprime «contigent» (visto na imagem, p. 396); a tradução segue «contingent» (tabela D5, certo)."
+  },
+  {
+   "chave": "l412:2503:433",
+   "bloco": "secao 1 trecho 9",
+   "parma": "conjugi",
+   "le": "conjugii",
+   "traducao": "pelo consórcio de um só matrimônio",
+   "nota": "Revisão (ciclo 3, regra D6): Parma imprime «conjugi» (visto na imagem, p. 396); a tradução segue «conjugii» (tabela D5, certo)."
+  },
+  {
+   "chave": "l412:2213:598",
+   "bloco": "secao 1 trecho 10",
+   "parma": "dimittit,",
+   "le": "dimitti",
+   "traducao": "repudiar esta e introduzir outra",
+   "nota": "Revisão (ciclo 3, regra D6): Parma imprime «dimittit,» (visto na imagem, p. 396); a tradução segue «dimitti» (tabela D5, certo)."
+  },
+  {
+   "chave": "l412:2049:3213",
+   "bloco": "secao 1 trecho 19",
+   "parma": "conjugi:",
+   "le": "conjugii",
+   "traducao": "sobre o estado conjugal",
+   "nota": "Revisão (ciclo 3, regra D6): Parma imprime «conjugi:» (visto na imagem, p. 396); a tradução segue «conjugii» (tabela D5, certo)."
+  },
+  {
+   "chave": "l412:1231:2143",
+   "bloco": "secao 1 trecho 7",
+   "parma": "retactus",
+   "le": "refractus",
+   "traducao": "detido pela redação do libelo",
+   "nota": "Revisão (ciclo 3, regra D6): Parma imprime «retactus» (visto na imagem, p. 396); a tradução segue «refractus» (tabela D5, provável)."
+  },
+  {
+   "chave": "l413:2166:2276",
+   "bloco": "secao 3 trecho 1",
+   "parma": "quidem",
+   "le": "quidam",
+   "traducao": "correndo um certo",
+   "nota": "Revisão (ciclo 3, regra D6): Parma imprime «quidem» (visto na imagem, p. 397); a tradução segue «quidam» (tabela D5, certo)."
+  },
+  {
+   "chave": "l416:1961:2052",
+   "bloco": "secao 6 trecho 10",
+   "parma": "quidam",
+   "le": "quidem",
+   "traducao": "O cálice que eu bebo, de fato, bebereis",
+   "nota": "Revisão (ciclo 3, regra D6): Parma imprime «quidam» (visto na imagem, p. 400); a tradução segue «quidem» (tabela D5, certo)."
+  },
+  {
+   "chave": "l417:1389:692",
+   "bloco": "secao 8 trecho 2",
+   "parma": "vitam",
+   "le": "viam",
+   "traducao": "sentados junto ao caminho",
+   "nota": "Revisão (ciclo 3, regra D6): Parma imprime «vitam» (visto na imagem, p. 401); a tradução segue «viam» (tabela D5, certo)."
   }
  ],
  "exames": {

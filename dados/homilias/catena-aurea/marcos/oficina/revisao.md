@@ -80,14 +80,26 @@ responsável. As palavras são as do latim de trabalho (sem o cabeçalho).
 9. **Ordem portuguesa**: quando o latim antepõe o objeto ou parte a frase («Christum autem petentem deserta Gentium, multa fidelium catervae … sequuntur»; «dum a Romano nunc regno Judaei convertuntur, qui in littera tantum pendent decalogi»), reordene; a frase latina na ordem latina fica ambígua em português (R-mc05-10; R-mc06-13).
 10. **Rótulo do bloco** (lição 9 do mc02, de novo): várias perguntas G deste lote dão um número de trecho que não é o do `medir-rascunho` (mc03-G-01 diz «S3, trecho 12», e o bloco é a seção 3, trecho 19; mc05-G-06 diz «trecho 24», e é o trecho 18). Copie o rótulo da lista da ferramenta.
 
+## Lições do ciclo 3 (valem desde o ciclo 4)
+
+1. **Construção antes de vocabulário.** A maior parte das correções deste ciclo é de construção: ablativo absoluto («talibus ministris transgredientibus illatis» → «postos tais ministros contra os que a transgridem»), ablativo de instrumento («furca rationis … obtundit» → «com a forquilha da razão … embota»; o sujeito é o Senhor), genitivo dependente («ab initio sensus redditi» → «do início do sentido restituído»), relativo («cujus fides» → «cuja fé»), discurso indireto («quia Jesus Nazarenus est» → «que era Jesus Nazareno»), «est … dicere» → «pode-se dizer». Antes de traduzir uma frase difícil, diga a função de cada caso (R-mc07-03, 04, 12; R-mc08-07; R-mc10-04, 09).
+2. **A testemunha citada tem de ser a que a busca mostra** (lição 8 do mc02, de novo). mc09-G-44 dizia «só o Arquivo traz a frase», e Vivès e Turim a trazem; mc09-G-10 citava Arquivo, Vivès e Tesseract com «fidem» e não Turim, que traz «finem», a leitura certa. Rode a busca nas quatro e cite as quatro.
+3. **A tradução traduz a forma que a pergunta diz ler.** mc09-G-44 lia «resipiscunt» e traduzia «se afastam», que não é nem «resipiscunt» nem «respiscunt»; mc08-G-17 lia «mittit» e traduzia uma passiva («é enviado»); mc08-G-24 lia «penitus» e acrescentava «instruído». Se a forma de Parma não dá sentido e nenhuma testemunha resolve, traduza a leitura proposta ao pé da letra, com a pergunta, ou deixe a frase como o latim a deixa; não escreva uma terceira coisa.
+4. **Sentido invertido.** «omnes homines existimat se superiores» é «julga todos os homens superiores a si», e não «inferiores» (R-mc08-08); «Mira … stultitia», numa censura, é «espantosa», não «admirável» (R-mc07-02). Releia a frase portuguesa contra o argumento do trecho.
+5. **Concordância** (lição 6 do ciclo 2, de novo): «subsequenti … instantia» (a insistência subsequente), «quatuor virtutibus perfecti» (os quatro mil, aperfeiçoados), «in dictis Scripturarum imperitis» (os ditos incultos), «in auriculam» (singular), «Nolebat … qui hanc interposuit moram» (R-mc07-01, 13; R-mc08-02; R-mc09-02; R-mc10-01).
+6. **Abreviatura que a tabela não tem fica como a edição a dá.** «al. ante med.» não é «aliq. ante med.»: «al., antes do meio» (lição 5 do piloto; R-mc10-07). «in lib. 83 Quaest.» é o título da obra, «Oitenta e três questões» (R-mc07-07). As formas novas deste ciclo estão na tabela das indicações.
+7. **Um só conectivo para um «enim».** «pois inacessível, com efeito» traduzia «enim» duas vezes (R-mc10-08).
+8. **Defeito da divisão e parágrafo de Parma.** Perguntar sem mudar a estrutura continua certo (mc07-G-20, G-21): o revisor vê a imagem e corrige o latim pela regra D6. Mas nem toda quebra estranha é defeito: o parágrafo de mc09, seção 1, trecho 12 («habitantes.» / «Sequitur») é de Parma (mc09-G-08).
+9. **Rótulo do bloco** (lição 10 do ciclo 2, de novo): mc10-G-07 diz «secao 1 trecho 8» para «Nolebant», que está no trecho 7; mc10-G-05 diz «trecho 7» para «ipse lege», que está no trecho 6. Copie o rótulo da lista da ferramenta.
+
 ## Próxima tarefa
 
-**Ciclo 3 (tarefa 2-03): mc07, mc08, mc09 e mc10**, cerca de 25.300 palavras latinas. **Autorizado pelo responsável** em 24/12/2026 («Aprovar os três», com a aprovação do ciclo 2 e da tarefa 1-07). O latim de mc07 a mc16 foi conferido antes do lote (tarefa 1-07, `RELATORIO-ETAPA1.md`, seção 11): palavras repostas, leituras do OCR corrigidas na imagem e novos erros de impressão de Parma na tabela D5.
+**Ciclo 4 (tarefa 2-03): mc11, mc12, mc13 e mc14**, cerca de 25.800 palavras latinas; mc14 (a Paixão) é o maior capítulo. **Aguarda a autorização do responsável.** O latim de mc11 a mc16 foi conferido na tarefa 1-07 (`RELATORIO-ETAPA1.md`, seção 11).
 
-1. Leia as lições acima (piloto, ciclo 1, mc02 e ciclo 2); valem para todo o lote.
-2. Use o latim como está em `latim/`, já corrigido. Os erros de impressão de Parma destes capítulos estão em `revisao/erros-de-parma.tsv` (D5; em mc07, por exemplo, «fonte abluit» por «ablui»), e `verificar-espec` exige cada um na especificação. Se faltar uma palavra no latim, não a acrescente na tradução: registre a dúvida (lição 10 do ciclo 2).
+1. Leia as lições acima (piloto, ciclo 1, mc02, ciclo 2 e ciclo 3); valem para todo o lote.
+2. Use o latim como está em `latim/`. Os erros de impressão de Parma destes capítulos estão em `revisao/erros-de-parma.tsv` (D5), e `verificar-espec` exige cada um na especificação. Se faltar uma palavra no latim, ou se uma forma não der sentido, não a acrescente nem a invente na tradução: registre a dúvida com o que cada testemunha traz (lições 2 e 3 do ciclo 3).
 3. Traduza os quatro capítulos na ordem, cada um completo (rascunho, especificação, seção do diário com as partes A a H; verificações em 0; testes; commit e push), sem parar entre eles (INSTRUCOES-TRADUTOR.md, seção 11). Nos capítulos grandes, commits intermediários com `@parcial`.
-4. No fim: «Catena 2-03 (oficina): lote mc07 a mc10 entregue para revisão (ciclo 3)», push, e pare.
+4. No fim: «Catena 2-03 (oficina): lote mc11 a mc14 entregue para revisão (ciclo 4)», push, e pare.
 
 ## Revisões
 
@@ -504,3 +516,262 @@ A proposta: (1) corrigir as dezesseis no latim (`revisao/palavras-repostas.json`
 - R-mc06-20 (secao 7 trecho 4): «O que convém entender de Cristo segundo é homem» → «O que convém entender de Cristo enquanto é homem». G-30: «secundum quod est homo» é «enquanto é homem».
 - R-mc06-21 (secao 7 trecho 17): «de modo que se julgasse que Jesus quisera passar adiante dos discípulos, como fatigados no mar.» → «de modo que se julgasse que Jesus quisera como que passar adiante dos discípulos fatigados no mar.». «ut quasi laborantes in mari discipulos praeterire Jesus voluisse putaretur»: «quasi» vai com o verbo; «laborantes in mari» é atributo dos discípulos.
 - R-mc06-22 (secao 8 trecho 6): «E todos quantos o tocavam eram salvos cumprir-se-á quando fugirá a dor, e o gemido.» → «E todos quantos o tocavam eram salvos, cumprir-se-á quando fugir a dor, e o gemido.». A vírgula que fecha o lema; «quando fugiet» pede o futuro do subjuntivo.
+
+### Revisão do ciclo 3, mc07 a mc10 — 2026-12-24
+
+**Entrega.** O tradutor entregou os quatro capítulos em ordem, um commit por capítulo (c85ca8c mc07, 5c968b8 mc08, e2b2a6f mc09, 0f617d1 mc10, com os commits intermediários `@parcial` 3d7e4e3 e 026d722) e o commit de entrega do lote (3abe034), e parou como mandam as instruções. Só arquivos da oficina mudaram.
+
+**Verificações.** Na entrega, `medir-rascunho`: mc07 77 blocos, mc08 103, mc09 146, mc10 125; 0 erros nos quatro; avisos de fórmula em mc08 (3), mc09 (3) e mc10 (2), todos examinados na especificação. `verificar-espec`: 0 problemas nos quatro; `verificar-diario`: 0 citações fora dos textos.
+
+**Leitura.** Os quatro capítulos lidos ao lado do latim, bloco a bloco, com as leituras duvidosas conferidas na imagem de Parma (archive.org, p. 375 a 402). A tradução é completa: nenhuma frase omitida nem acrescentada; as lições anteriores foram aplicadas (Lei com maiúscula, «quidem» → «de fato», «Ou então,» para «Vel», indicações sem acréscimo, ponto antes da fala como dois-pontos, defeitos da divisão perguntados sem mudar a estrutura). O tradutor leu pelo sentido, com pergunta, a maior parte das formas impossíveis de Parma («pisciculos», «legis», «sancti», «leprosus», «istius», «neminem», «ego», «Surde»), e a imagem confirmou essas leituras. Os erros que ficaram são de dois tipos: frases traduzidas sem a construção latina (ablativo absoluto, ablativo de instrumento, genitivo, relativo, discurso indireto) e formas de Parma traduzidas por uma leitura que nenhuma testemunha traz, ou por uma que não é a forma anunciada na pergunta («ponitus» → «instruído inteiramente», «mitti» → passiva, «respiscunt» → «se afastam»).
+
+**Veredito: APROVADO PARA FECHAMENTO**, com 56 correções aplicadas pelo revisor (`aplicar-revisao`: mc07 16, mc08 17, mc09 9, mc10 14), 2 dúvidas novas (as junções de parágrafo de mc07), as notas de 22 dúvidas completadas com a correção do latim e 47 entradas novas de erros de Parma nas especificações. Os quatro capítulos fechados pelo revisor no mesmo dia: `portugues/mc07.txt` a `portugues/mc10.txt`, conferências registradas em `revisao-traducao/` (0 erros), entradas completas no diário oficial (`DIARIO-DA-TRADUCAO.md`).
+
+**Correções do latim de trabalho (regra D6).** Achadas na leitura ao lado da tradução e vistas na imagem de Parma, corrigidas pelo revisor sem nova pergunta (D6, aprovada pelo responsável em 24/12/2026, «Aprovar os três»):
+
+- 39 decisões de leitura do OCR em `revisao/decisoes.tsv` (mc07 6, mc08 8, mc09 12, mc10 13), três delas para tirar a metade solta de uma palavra partida no fim da linha («supponi i.», «no. mine», «hu. manum»). Sete dessas palavras já tinham decisão: a linha antiga foi substituída no lugar, e a nota nova traz a decisão e a nota anteriores.
+- 47 erros de impressão de Parma, vistos na imagem, que ficam no latim e entram na tabela D5 (`revisao/erros-de-parma.tsv`; mc07 4, mc08 21, mc09 10, mc10 12; 39 certos e 8 prováveis). A tabela tem agora 142 casos (118 certos e 24 prováveis). Os oito prováveis: «pauci» (paucis), «ponitus» (potitus), «mundo» (mando), «mitti» (mittit), «respiscunt» (desipiunt), «faciebat» (faciebant), «Nolebant» (Nolebat) e «retactus» (refractus).
+- 3 correções da divisão em `revisao/segmentacao.json`: S23 e S24 juntam duas frases de mc07 partidas por quebra de parágrafo que Parma não tem (p. 378 e 379); S25 repõe o «est.» que a divisão perdia no fim da seção 3 de mc10 (p. 399).
+- Não se repõe o «!» de «introibunt!» (mc10, seção 3, ligação 2), que Parma imprime: a correção S07, de 1-05, deixou-o fora de propósito, e a regra D6 não muda uma correção anterior. A tradução o põe pelo sentido (R-mc10-05).
+- Formas que a imagem mostra como Parma imprime e ficam: listadas no diário oficial, em «O que fica como Parma imprime», capítulo a capítulo.
+
+**Perguntas do tradutor (G).**
+
+*mc07*
+
+- mc07-G-01: aceita: erro de impressão de Parma «fecisti» → «fecistis» (visto na imagem, p. 375), que entra na tabela D5.
+- mc07-G-02: aceita: «ablui», tabela D5 (tarefa 1-07).
+- mc07-G-03: corrigida: ablativo absoluto, «e postos tais ministros contra os que a transgridem»; «ministris» fica, porque as quatro testemunhas o trazem (R-mc07-04).
+- mc07-G-04: corrigida: a imagem mostra «quasi Domino», sem ponto (p. 377), e o latim foi corrigido; «como coisas oferecidas ao Senhor» (R-mc07-05).
+- mc07-G-05: aceita: a imagem de Parma mostra «Et» (p. 377), e o latim de trabalho foi corrigido (regra D6).
+- mc07-G-06: aceita: literal; Parma imprime «tradenda» (vista na imagem).
+- mc07-G-07: aceita: erro de impressão de Parma «quasdam» → «quosdam» (visto na imagem, p. 376), que entra na tabela D5.
+- mc07-G-08: aceita.
+- mc07-G-09: aceita.
+- mc07-G-10: corrigida: «a invocação dos demônios é que o torna imundo», sem acrescentar ideia (R-mc07-06).
+- mc07-G-11: aceita.
+- mc07-G-12: aceita: «Apostoli», como Parma imprime (vista na imagem), lido como plural.
+- mc07-G-13: aceita: a imagem de Parma mostra «malae» (p. 377), e o latim de trabalho foi corrigido (regra D6).
+- mc07-G-14: corrigida: «conduz-o ao próprio mal» (R-mc07-08).
+- mc07-G-15: aceita: «virtude».
+- mc07-G-16: aceita: a imagem de Parma mostra «impudicitiae» (p. 376), e o latim de trabalho foi corrigido (regra D6).
+- mc07-G-17: corrigida: «Oitenta e três questões (questão 73)» (R-mc07-07); entra na tabela das indicações.
+- mc07-G-18: aceita: erro de impressão de Parma «saturati» → «saturari» (visto na imagem, p. 376), que entra na tabela D5.
+- mc07-G-19: aceita: sem «comedunt», como nas quatro testemunhas.
+- mc07-G-20: corrigida: Parma imprime a frase seguida (p. 378); a divisão do latim foi corrigida (S23), a tradução juntada numa linha, e «possam» passa a «pudessem» (R-mc07-10).
+- mc07-G-21: corrigida: Parma imprime a frase seguida (p. 379); a divisão do latim foi corrigida (S24), e a tradução juntada numa linha.
+- mc07-G-22: aceita.
+- mc07-G-23: aceita.
+- mc07-G-24: aceita: «Éfeta».
+- mc07-G-25: corrigida: a imagem mostra «unitum,» sem aspas (p. 379); o latim foi corrigido, as aspas saíram da tradução, e o verbo concorda com «o corpo» (R-mc07-15).
+- mc07-G-26: aceita: «nostri», como as quatro testemunhas e Parma (vista na imagem).
+- mc07-G-27: aceita: o parêntese sem par fica, como Parma imprime (vista na imagem; lição 4 do piloto).
+- mc07-G-28: aceita: sem o ponto, pela regra das indicações (TRADUCAO.md).
+- mc07-G-29: corrigida: Parma fecha as aspas depois de «stratum;» (p. 380); o latim foi corrigido, e a tradução fecha as aspas no mesmo lugar (R-mc07-16).
+- mc07-G-30: aceita.
+- mc07-G-31: aceita.
+- mc07-G-32: aceita.
+- mc07-G-33: aceita: como a edição dá, não conferido.
+
+*mc08*
+
+- mc08-G-01: aceita: erro de impressão de Parma «discipulos» → «pisciculos» (visto na imagem, p. 380), que entra na tabela D5.
+- mc08-G-02: aceita.
+- mc08-G-03: aceita.
+- mc08-G-04: aceita: «Êutiques».
+- mc08-G-05: corrigida: erros de impressão de Parma «legit,» → «legis» e «edoctis» → «edocti» (vistos na imagem, p. 381), na tabela D5: «que eram instruídos pelas letras da Lei e dos profetas» (R-mc08-01); «ex illo» fica «a partir dele».
+- mc08-G-06: aceita: erro de impressão de Parma «sanctis» → «sancti» (visto na imagem, p. 381), que entra na tabela D5, as duas vezes.
+- mc08-G-07: aceita: erro de impressão de Parma «benedictis» → «benedicti» (visto na imagem, p. 381), que entra na tabela D5.
+- mc08-G-08: aceita: «cap. 13», como a edição dá (D5, provável, com a forma de Parma).
+- mc08-G-09: corrigida: Parma imprime «pauci» (p. 382); tabela D5, provável, «paucis» (Turim): «mas se contentaram com pouco» (R-mc08-03).
+- mc08-G-10: corrigida: a imagem mostra só o «?» (p. 382); o latim foi corrigido, e a tradução também (R-mc08-05).
+- mc08-G-11: aceita.
+- mc08-G-12: aceita: literal.
+- mc08-G-13: aceita.
+- mc08-G-14: aceita: erro de impressão de Parma «veniant» → «veniunt» (visto na imagem, p. 383), que entra na tabela D5.
+- mc08-G-15: aceita: a imagem de Parma mostra «factae» (p. 383), e o latim de trabalho foi corrigido (regra D6).
+- mc08-G-16: aceita: erro de impressão de Parma «per» → «ore» (visto na imagem, p. 383), que entra na tabela D5 (Vivès e Turim «ex ore prolati»).
+- mc08-G-17: corrigida: Parma imprime «mitti» (p. 383), como Vivès; tabela D5, provável, «mittit» (Turim): «envia-o para casa» (R-mc08-09). A passiva da tradução não era nenhuma das formas.
+- mc08-G-18: aceita.
+- mc08-G-19: aceita.
+- mc08-G-20: aceita.
+- mc08-G-21: corrigida: «a um entendimento maior» (R-mc08-10).
+- mc08-G-22: aceita.
+- mc08-G-23: aceita: a imagem de Parma mostra «eum» (p. 384), e o latim de trabalho foi corrigido (regra D6).
+- mc08-G-24: corrigida: Parma imprime «ponitus» (p. 384), como Vivès; tabela D5, provável, «potitus» (conjectura pelo sentido): «que alcançara a revelação do Pai» (R-mc08-11). «penitus» deixava a frase sem verbo e fazia acrescentar «instruído».
+- mc08-G-25: aceita: «satanás», como em mc03 a mc06.
+- mc08-G-26: aceita.
+- mc08-G-27: aceita.
+- mc08-G-28: aceita: erro de impressão de Parma «quas;» → «quasi» (visto na imagem, p. 385), que entra na tabela D5.
+- mc08-G-29: aceita.
+- mc08-G-30: corrigida: Parma imprime «mundo» (p. 385), como Vivès; tabela D5, provável, «mando» (conjectura pelo sentido): «Isto vos mando, como quem vos poupa» (R-mc08-12).
+- mc08-G-31: corrigida: Parma imprime «femina» (p. 385), como Vivès; tabela D5, «semina» (Turim): «as sementes da impiedade» (R-mc08-13).
+- mc08-G-32: aceita.
+- mc08-G-33: aceita.
+- mc08-G-34: aceita: entram na tabela das indicações as que faltavam.
+
+*mc09*
+
+- mc09-G-01: aceita.
+- mc09-G-02: aceita.
+- mc09-G-03: aceita.
+- mc09-G-04: aceita.
+- mc09-G-05: aceita: «delectat», tabela D5.
+- mc09-G-06: aceita: «lavandeiro» e «lavagem».
+- mc09-G-07: aceita.
+- mc09-G-08: aceita: o parágrafo é de Parma (visto na imagem), e não defeito da divisão; a tradução o mantém.
+- mc09-G-09: aceita.
+- mc09-G-10: corrigida: Parma imprime «par. ante fidem» (p. 389), como Vivès; Turim «par. ante finem», a forma das outras indicações de Beda; tabela D5: «pouco antes do fim» (R-mc09-03). A pergunta não citava Turim, que traz a frase (lição 2 do ciclo 3).
+- mc09-G-11: aceita.
+- mc09-G-12: aceita: erro de impressão de Parma «ergo» → «ego» (visto na imagem, p. 386), que entra na tabela D5, e «Surge,» → «Surde» (p. 390).
+- mc09-G-13: aceita: erro de impressão de Parma «is ius» → «istius» (visto na imagem, p. 389), que entra na tabela D5 (Vivès e Turim «istius»).
+- mc09-G-14: aceita: erro de impressão de Parma «leprosos,» → «leprosus» (visto na imagem, p. 390), que entra na tabela D5.
+- mc09-G-15: aceita.
+- mc09-G-16: aceita: «referat» fica no latim, como Parma imprime (vista na imagem); o presente da tradução serve.
+- mc09-G-17: aceita.
+- mc09-G-18: aceita.
+- mc09-G-19: aceita.
+- mc09-G-20: aceita.
+- mc09-G-21: aceita.
+- mc09-G-22: aceita: «cap. 19», como a edição dá.
+- mc09-G-23: aceita.
+- mc09-G-24: aceita.
+- mc09-G-25: aceita: a imagem de Parma mostra «Et» (p. 391), e o latim de trabalho foi corrigido (regra D6).
+- mc09-G-26: aceita.
+- mc09-G-27: aceita: não conferido.
+- mc09-G-28: aceita.
+- mc09-G-29: corrigida: a imagem mostra «dicens ? Magister» (p. 392); o ponto saiu do latim, e o «?» de Parma, antes da fala, entra como dois-pontos, como em mc10-G-19: «dizendo: Mestre» (R-mc09-04).
+- mc09-G-30: aceita: erro de impressão de Parma «nominem» → «neminem» (visto na imagem, p. 392), que entra na tabela D5.
+- mc09-G-31: aceita: erro de impressão de Parma «faciebat;» → «faciebant» (visto na imagem, p. 392), que entra na tabela D5, provável.
+- mc09-G-32: aceita.
+- mc09-G-33: aceita.
+- mc09-G-34: aceita.
+- mc09-G-35: aceita: «Postea a Levitici», como Parma imprime, em parágrafo próprio (vista na imagem).
+- mc09-G-36: aceita: a imagem mostra «si» (p. 393), e o latim foi corrigido; os dois-pontos de «habere:» são de Parma e ficam no latim.
+- mc09-G-37: aceita.
+- mc09-G-38: aceita.
+- mc09-G-39: aceita: a imagem de Parma mostra «nasci carnis» (p. 394), e o latim de trabalho foi corrigido (regra D6).
+- mc09-G-40: aceita.
+- mc09-G-41: aceita: a imagem de Parma mostra «Victima» (p. 394), e o latim de trabalho foi corrigido (regra D6).
+- mc09-G-42: aceita.
+- mc09-G-43: aceita.
+- mc09-G-44: corrigida: Parma imprime «respiscunt» (p. 394), que não é palavra latina, como Vivès; Turim «resipiscunt», que inverte o sentido; tabela D5, provável, «desipiunt»: «tanto mais se tornam insensatos, longe da virtude da concórdia» (R-mc09-09). A pergunta dizia «só o Arquivo traz a frase», e Vivès e Turim a trazem; e «se afastam» não traduzia a forma que dizia ler (lições 2 e 3 do ciclo 3).
+- mc09-G-45: aceita.
+- mc09-G-46: aceita.
+
+*mc10*
+
+- mc10-G-01: aceita: «Hierosolymam», tabela D5.
+- mc10-G-02: aceita: a imagem de Parma mostra «hae» (p. 395), e o latim de trabalho foi corrigido (regra D6).
+- mc10-G-03: aceita.
+- mc10-G-04: aceita: «cap. 62», como a edição dá (D5, provável).
+- mc10-G-05: aceita: erro de impressão de Parma «ipse» → «ipsa» (visto na imagem, p. 396), que entra na tabela D5.
+- mc10-G-06: aceita.
+- mc10-G-07: corrigida: Parma imprime «Nolebant» (p. 396); tabela D5, provável, «Nolebat» (Turim), com o sujeito «qui hanc interposuit moram»: «Não queria, porém, … aquele que interpôs» (R-mc10-01); «vestris» → «vestri», também na tabela. O bloco é a seção 1, trecho 7.
+- mc10-G-08: aceita: tabela D5.
+- mc10-G-09: aceita: erro de impressão de Parma «dimittit,» → «dimitti» (visto na imagem, p. 396), que entra na tabela D5.
+- mc10-G-10: aceita.
+- mc10-G-11: aceita.
+- mc10-G-12: aceita: erro de impressão de Parma «conjugi:» → «conjugii» (visto na imagem, p. 396), que entra na tabela D5, como no trecho 9 (R-mc10-02).
+- mc10-G-13: aceita: «Eclo 24», não conferido.
+- mc10-G-14: aceita: a imagem de Parma mostra «hoc» (p. 397), e o latim de trabalho foi corrigido (regra D6).
+- mc10-G-15: aceita.
+- mc10-G-16: aceita: a imagem mostra «humanum» numa palavra (p. 397), e o latim foi corrigido.
+- mc10-G-17: aceita.
+- mc10-G-18: aceita.
+- mc10-G-19: aceita.
+- mc10-G-20: aceita.
+- mc10-G-21: aceita.
+- mc10-G-22: aceita: «hom. 6», como a edição dá (Vivès «hom. VI»).
+- mc10-G-23: aceita: «como acima»; entra na tabela das indicações.
+- mc10-G-24: aceita.
+- mc10-G-25: corrigida: Parma imprime «Hoc enim ridiculum est.» (p. 399); a palavra perdida no fim da seção foi reposta no latim (S25), e a tradução diz «é ridículo.» (R-mc10-06).
+- mc10-G-26: aceita.
+- mc10-G-27: corrigida: Parma imprime «introibunt!» (vista na imagem); a tradução põe o «!» (R-mc10-05). O latim fica sem ele pela correção S07 de `revisao/segmentacao.json`.
+- mc10-G-28: aceita.
+- mc10-G-29: aceita.
+- mc10-G-30: aceita.
+- mc10-G-31: aceita: «neste lugar», como na tabela.
+- mc10-G-32: aceita.
+- mc10-G-33: aceita.
+- mc10-G-34: aceita.
+- mc10-G-35: aceita: a imagem de Parma mostra «At» (p. 400), e o latim de trabalho foi corrigido (regra D6).
+- mc10-G-36: aceita: erro de impressão de Parma «quidam» → «quidem» (visto na imagem, p. 400), que entra na tabela D5.
+- mc10-G-37: corrigida: «al.» não é «aliq.»; fica como a edição o dá: «al., antes do meio» (R-mc10-07); entra na tabela das indicações.
+- mc10-G-38: aceita.
+- mc10-G-39: aceita: tabela D5.
+- mc10-G-40: aceita: a imagem mostra «Hiericho. Hiericho luna» (p. 401), e o latim foi corrigido.
+- mc10-G-41: aceita.
+- mc10-G-42: aceita.
+- mc10-G-43: aceita: entra na tabela das indicações.
+- mc10-G-44: corrigida: a imagem mostra «Fili David», sem «?» (p. 402); latim e tradução corrigidos (R-mc10-11).
+- mc10-G-45: aceita: «cap. 4», como a edição dá (Vivès «cap. iv»).
+- mc10-G-46: aceita: entra na tabela das indicações.
+- mc10-G-47: aceita: a imagem de Parma mostra «Dei» (p. 402), e o latim de trabalho foi corrigido (regra D6).
+- mc10-G-48: aceita.
+- mc10-G-49: aceita: erro de impressão de Parma «vitam» → «viam» (visto na imagem, p. 401), na tabela D5; a imagem mostra «fuisse», e o latim foi corrigido.
+- mc10-G-50: corrigida: «hinnulus» é o filhote de cervo: «como o filhote de cervo saltando» (R-mc10-13).
+- mc10-G-51: corrigida: «às alturas de Jerusalém e de Betânia» (R-mc10-14).
+- mc10-G-52: aceita.
+- mc10-G-53: aceita: entra na tabela das indicações.
+- mc10-G-54: aceita.
+
+**Correções aplicadas pelo revisor.**
+- R-mc07-01 (secao 1 trecho 3): «com a insistência de bons pensamentos e de atos subsequentes» → «com a insistência subsequente de bons pensamentos e de atos». «subsequenti … instantia»: «subsequente» concorda com «insistência», e não com «atos».
+- R-mc07-02 (secao 1 trecho 4): «Admirável é a estultícia» → «Espantosa é a estultícia». «Mira … stultitia»: em português, «admirável» soa como louvor; Beda censura os fariseus.
+- R-mc07-03 (secao 1 trecho 5): «A forquilha da razão embota, porém, o supérfluo latido dos fariseus» → «Com a forquilha da razão, porém, embota o supérfluo latido dos fariseus». «furca rationis» é ablativo (instrumento); o sujeito de «obtundit» é o Senhor, que responde a seguir.
+- R-mc07-04 (secao 1 trecho 10): «e transgredindo tais ministros as coisas impostas» → «e postos tais ministros contra os que a transgridem». «talibus ministris transgredientibus illatis» é ablativo absoluto: «ministris … illatis» (postos tais ministros), «transgredientibus» é dativo (contra os transgressores). As quatro testemunhas trazem «ministris»; «minis» (ameaças) daria sentido mais fácil, mas nenhuma o traz, e fica a forma de Parma (G-03).
+- R-mc07-05 (secao 1 trecho 11): «e assim não o exigissem, como se, oferecidas ao Senhor,» → «e assim não as exigissem, como coisas oferecidas ao Senhor,». «haec non exquirerent, quasi Domino oblata»: o objeto é «haec» (estas coisas), e «oblata» concorda com ele; o «se» deixava a frase sem verbo (G-04).
+- R-mc07-06 (secao 2 trecho 7): «mas a invocação dos demônios o torna imundo» → «mas a invocação dos demônios é que o torna imundo». «Nec idolothytum … sed daemonum invocatio hoc facit immundum»: a oposição fica clara em português com «é que», sem acrescentar ideia.
+- R-mc07-07 (secao 2 trecho 9): «Questões, liv. 83 (questão 73)» → «Oitenta e três questões (questão 73)». «in lib. 83 Quaest.» é o título da obra de Agostinho (De diversis quaestionibus LXXXIII), e não o livro 83 de uma obra «Questões»; entra no glossário de TRADUCAO.md (G-17).
+- R-mc07-08 (secao 2 trecho 14): «conduz ao próprio mal» → «conduz-o ao próprio mal». «ad malum ipsum deducit»: o adulador conduz o próximo ao mal; sem o pronome, «próprio» lia-se como o mal do adulador (G-14).
+- R-mc07-09 (secao 2 trecho 15): «Isto, com efeito, se imputa ao homem como culpa, o que está em seu poder.» → «Imputa-se, com efeito, como culpa ao homem aquilo que está em seu poder.». «Hoc … quod in sua potestate existit»: «hoc» antecipa a relativa; em português, «aquilo que».
+- R-mc07-10 (secao 3 trecho 5): «o quanto possam» → «o quanto pudessem». «quantum possent»: imperfeito do subjuntivo, como os outros verbos da frase («revelassem», «aprendessem»). A frase, partida pela divisão do latim, foi juntada (S23) (G-20).
+- R-mc07-11 (secao 3 trecho 10): «provocaria mais» → «causaria antes provocação». «provocationem magis operaretur»: «provocationem» é o objeto de «operaretur», e «magis» é «antes» (mais provocação do que benefício).
+- R-mc07-12 (secao 3 trecho 17): «a fé dela fez do cão uma ovelha» → «cuja fé fez do cão uma ovelha». «cujus fides fecit de cane ovem»: relativo, como o latim; «dela» deixava ambíguo se a fé é da mãe ou da filha.
+- R-mc07-13 (secao 4 evangelho): «meteu os seus dedos nas suas orelhas, e, cuspindo» → «meteu os seus dedos na sua orelha, e, cuspindo». «misit digitos suos in auriculam ejus»: singular, como o latim (o trecho 4 também diz «in auriculam»).
+- R-mc07-14 (secao 4 ligacao 2): «meteu os seus dedos nas suas orelhas.» → «meteu os seus dedos na sua orelha.». Como R-mc07-13: «in auriculam ejus».
+- R-mc07-15 (secao 4 trecho 4): «para mostrar que estavam enriquecidos de poder divino o corpo unido à divindade”, e a sua operação.» → «para mostrar que o corpo unido à divindade, e a sua operação, estava enriquecido de poder divino.». «quod divina virtute ditatum erat corpus divinitati unitum, et operatio ejus»: o verbo está no singular, com «corpus». As aspas de fecho saíram: vinham do latim de trabalho («unitum»,»), que a imagem de Parma corrigiu (ver revisao/decisoes.tsv) (G-25).
+- R-mc07-16 (secao 4 trecho 14): «“O leito foi estreitado; dela» → «“O leito foi estreitado;” dela». Parma fecha a citação de Isaías depois de «stratum;» (vista na imagem, p. 380); o latim de trabalho perdia as aspas de fecho e foi corrigido (G-29).
+- R-mc08-01 (secao 1 trecho 11): «que pela Lei e pelas letras dos profetas eram instruídos a partir dele» → «que eram instruídos pelas letras da Lei e dos profetas a partir dele». Parma imprime «legit, … edoctis» (erros de impressão, tabela D5); a leitura «qui legis et Prophetarum erant litteris edocti» dá «as letras da Lei e dos profetas» (G-05).
+- R-mc08-02 (secao 1 trecho 18): «isto é, por quatro virtudes perfeitas» → «isto é, aperfeiçoados pelas quatro virtudes». «quatuor virtutibus perfecti»: «perfecti» concorda com os quatro mil (os que comem), e não com as virtudes.
+- R-mc08-03 (secao 1 trecho 18): «mas poucos se contentaram» → «mas se contentaram com pouco». Parma imprime «pauci» (vista na imagem, p. 382), como Vivès; Turim «paucis», que o sentido pede: os cinco mil não puderam comer e contentaram-se com pouco (tabela D5, provável; G-09).
+- R-mc08-04 (secao 2 trecho 5): «ao saciar acima» → «estando para saciar acima». «refecturus»: particípio futuro (quando ia saciar a multidão, dava graças antes do milagre).
+- R-mc08-05 (secao 2 trecho 5): «um sinal?. Em verdade» → «um sinal? Em verdade». O ponto depois do «?» era leitura do OCR; a imagem de Parma (p. 382) mostra só o «?», e o latim de trabalho foi corrigido (G-10).
+- R-mc08-06 (secao 3 trecho 5): «sem poder discernir os traços nenhuns dos membros» → «sem poder discernir nenhum traço dos membros». «nulla membrorum lineamenta … discernere valens»: em português, a negação vai antes do nome.
+- R-mc08-07 (secao 3 trecho 7): «Conduz, porém, desde o início, o sentido restituído à apreensão da fé» → «Conduz-o, porém, do início do sentido restituído à apreensão da fé». «Deducit autem eum ab initio sensus redditi in fidei apprehensionem»: «eum» (o cego) é o objeto, e «sensus redditi» é genitivo de «initio».
+- R-mc08-08 (secao 3 trecho 13): «considera todos os homens a si inferiores» → «julga todos os homens superiores a si». «omnes homines existimat se superiores»: superiores a si (humildade de quem começa a ver); a tradução invertia o sentido.
+- R-mc08-09 (secao 3 trecho 14): «depois que o curou, é enviado para casa» → «depois que o curou, envia-o para casa». Parma imprime «mitti» (vista na imagem, p. 383), como Vivès; Turim «mittit», que dá o verbo principal da frase (tabela D5, provável; G-17). A tradução seguia uma passiva que nenhuma testemunha traz.
+- R-mc08-10 (secao 4 trecho 6): «leva-os a um sentimento maior» → «leva-os a um entendimento maior». «in majorem eos reducit sensum»: «sensus» é aqui o entendimento (G-21).
+- R-mc08-11 (secao 4 trecho 14): «que fora instruído inteiramente pela revelação do Pai» → «que alcançara a revelação do Pai». Parma imprime «ponitus» (vista na imagem, p. 384), como Vivès; «potitus erat» (alcançara, com ablativo) é conjectura pelo sentido (tabela D5, provável; G-24). «penitus» deixava a frase sem verbo e acrescentava «instruído».
+- R-mc08-12 (secao 5 trecho 9): «Isto para vós, para o mundo, como que vos poupando» → «Isto vos mando, como quem vos poupa». Parma imprime «mundo» (vista na imagem, p. 385), como Vivès; «Haec vobis mando» é conjectura pelo sentido, que dá o verbo à frase (tabela D5, provável; G-30).
+- R-mc08-13 (secao 5 trecho 14): «recebeu a mulher da impiedade» → «recebeu as sementes da impiedade». Parma imprime «femina» (vista na imagem, p. 385), como Vivès; Turim «semina» (tabela D5; G-31).
+- R-mc08-14 (secao 5 trecho 20): «Aos rudes» → «Aos discípulos rudes». Parma imprime «Discipuli … rudibus» (vista na imagem, p. 386); a leitura «Discipulis … rudibus» faz de «discípulos» o dativo (tabela D5).
+- R-mc08-15 (secao 4 evangelho): «nos povoados de Cesaréia» → «nos povoados de Cesareia». Grafia do acordo ortográfico vigente («Cesareia», como «ideia»); sem precedente em portugues/.
+- R-mc08-16 (secao 4 trecho 1): «no povoado de Cesaréia» → «no povoado de Cesareia». Como R-mc08-15.
+- R-mc08-17 (secao 4 trecho 2): «chamou Cesaréia» → «chamou Cesareia». Como R-mc08-15.
+- R-mc09-01 (secao 1 trecho 12): «e não descer lá, ao meio dos judeus, a saber.» → «e não descer lá, a saber, ao meio dos judeus.». «in medium scilicet Judaeorum»: «a saber» introduz a explicação de «lá», como no latim.
+- R-mc09-02 (secao 1 trecho 21): «nos ditos das Escrituras aos que as ignoram, as quais são desprezadas» → «nos ditos incultos das Escrituras, os quais são desprezados». «in dictis Scripturarum imperitis, quae a plurimis contemnuntur»: «imperitis» concorda com «dictis», e «quae» (neutro) retoma os ditos, desprezados por muitos por serem simples.
+- R-mc09-03 (secao 2 trecho 11): «cap. 37, pouco antes da fé» → «cap. 37, pouco antes do fim». Parma imprime «par. ante fidem» (vista na imagem, p. 389), como Vivès; Turim «finem», a forma de todas as outras indicações (tabela D5; G-10).
+- R-mc09-04 (secao 5 trecho 1): «dizendo?. Mestre» → «dizendo: Mestre». A imagem de Parma (p. 392) mostra «dicens ? Magister»: o ponto era leitura do OCR e saiu do latim; o «?» de Parma, antes da fala, entra como dois-pontos, como em G-19 de mc10 (G-29).
+- R-mc09-05 (secao 5 trecho 8): «devem, com efeito, proibir» → «deviam, com efeito, proibir». «illud enim prohibere debuerunt»: perfeito, o que os discípulos deviam ter proibido.
+- R-mc09-06 (secao 5 trecho 12): «Mostra, porém, que os discípulos devem ser recebidos, não só com a palavra, pela recompensa» → «Mostra, porém, com a palavra, que os discípulos devem ser recebidos, não só pela recompensa». «Non solum autem recipiendos discipulos verbo ostendit ex mercede … sed etiam quia»: «verbo» vai com «ostendit»; «não só … mas também» opõe a recompensa e o tormento.
+- R-mc09-07 (secao 6 trecho 7): «que se exerce exteriormente» → «que se enfurece exteriormente». «poena extrinsecus saeviens»: «saevire» é enfurecer-se, assolar.
+- R-mc09-08 (secao 6 trecho 14): «não purifica de toda» → «não purifique de toda». «nullum est opus bonum quod non … expurget»: subjuntivo na relativa depois de «não há».
+- R-mc09-09 (secao 6 trecho 20): «tanto mais se afastam da virtude da concórdia» → «tanto mais se tornam insensatos, longe da virtude da concórdia». Parma imprime «respiscunt» (vista na imagem, p. 394), que não é palavra latina, como Vivès; Turim «resipiscunt», que inverte o sentido. A leitura «desipiunt» é conjectura pelo sentido e pelo jogo «sapiunt … desipiunt» (tabela D5, provável; G-44). «se afastam» não traduzia nenhuma das formas.
+- R-mc10-01 (secao 1 trecho 7): «Não queriam, porém, que a esposa fosse repudiada pelo marido, aquele que interpôs» → «Não queria, porém, que a esposa fosse repudiada pelo marido aquele que interpôs». Parma imprime «Nolebant» (vista na imagem, p. 396); o sujeito é «qui hanc interposuit moram» (o legislador), e a leitura «Nolebat» dá o verbo no singular (tabela D5, provável; G-07). Saiu a vírgula que separava o sujeito do verbo.
+- R-mc10-02 (secao 1 trecho 9): «pelo consórcio de um só cônjuge» → «pelo consórcio de um só matrimônio». Parma imprime «conjugi» (vista na imagem, p. 396); a leitura «conjugii» (genitivo de «conjugium») dá «de um só matrimônio» (tabela D5).
+- R-mc10-03 (secao 1 trecho 22): «No Mateus, porém,» → «Em Mateus, porém,». «In Matthaeo»: em português não se usa artigo com o nome do evangelista citado como livro.
+- R-mc10-04 (secao 3 trecho 8): «Isto é dizer que, quanto ao primeiro, era digno de amor, porque observava as coisas da lei» → «Pode-se, porém, dizer isto: que, quanto às coisas primeiras, era digno de amor, porque observava as coisas da lei». «Est autem hoc dicere, quoniam quantum ad priora»: «est … dicere» é «pode-se dizer»; «priora» (neutro plural) são as coisas primeiras, opostas a «circa finem».
+- R-mc10-05 (secao 3 ligacao 2): «os que têm dinheiro entrarão no reino de Deus» → «os que têm dinheiro entrarão no reino de Deus!». Parma imprime «introibunt!» (vista na imagem). O latim de trabalho não repõe o «!» (correção S07 de revisao/segmentacao.json, que o deixou de fora de propósito); a tradução o põe pelo sentido, como no evangelho da seção 3 (G-27).
+- R-mc10-06 (secao 3 trecho 22): «Isto, com efeito, ridículo» → «Isto, com efeito, é ridículo.». Parma imprime «Hoc enim ridiculum est.» (vista na imagem, p. 399); a divisão do latim perdia «est.» no fim da seção, e a correção S25 a repôs (G-25).
+- R-mc10-07 (secao 6 trecho 12): «hom. 66 sobre Mateus, um tanto antes do meio» → «hom. 66 sobre Mateus, al., antes do meio». «hom. 66 in Matth., al. ante med.»: «al.» não é «aliq.» (um tanto); fica como a edição o dá, pelo glossário de TRADUCAO.md («al. a princ.» → «al., a partir do início») (G-37).
+- R-mc10-08 (secao 6 trecho 12): «pois inacessível, com efeito, a toda criatura» → «inacessível, com efeito, a toda criatura». «invius enim est»: só um conectivo; «pois» e «com efeito» traduziam ambos o «enim».
+- R-mc10-09 (secao 8 evangelho): «que Jesus Nazareno é, começou» → «que era Jesus Nazareno, começou». «quia Jesus Nazarenus est»: discurso indireto; em português, «que era Jesus Nazareno» (o que passava).
+- R-mc10-10 (secao 8 ligacao 2): «que Jesus Nazareno é, começou» → «que era Jesus Nazareno, começou». Como R-mc10-09.
+- R-mc10-11 (secao 8 trecho 10): «Filho? de Davi» → «Filho de Davi». O «?» era leitura do OCR; a imagem de Parma (p. 402) mostra «Fili David», e o latim de trabalho foi corrigido (G-44).
+- R-mc10-12 (secao 8 trecho 11): «por quanto, tendo-se feito são,» → «em que, tendo-se feito são,». «in eo quod sanus effectus»: «em que» (no fato de que).
+- R-mc10-13 (secao 8 trecho 17): «como a corça saltando» → «como o filhote de cervo saltando». «ut hinnulus saliens super montes» (cf. Ct 2,8-9): «hinnulus» é o filhote de cervo, masculino; «corça» é «cerva» (G-50).
+- R-mc10-14 (secao 8 trecho 20): «às coisas árduas de Jerusalém e de Betânia» → «às alturas de Jerusalém e de Betânia». «ad ardua Jerosolyme»: «ardua» substantivado são os lugares altos, subidas (o caminho sobe a Jerusalém e ao monte das Oliveiras, nomeado a seguir; G-51).
+
+**Para o responsável.** Nada pendente de decisão neste ciclo além da aprovação: as correções do latim seguiram a regra D6 e estão relatadas acima; nenhuma muda uma decisão do responsável.

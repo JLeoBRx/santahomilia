@@ -1,5 +1,5 @@
 {
- "_leia": "Correções da divisão em trechos do texto latino de trabalho, feitas depois do encerramento da Etapa 1 com a autorização do responsável («Corrigir os blocos agora», 24/12/2026; tarefa 1-05). colacao_marcos.py gerar aplica cada uma ao texto gerado (o «antes» tem de estar uma vez só no capítulo) antes de gravar latim/mcNN.txt. Nenhuma muda palavra do texto, salvo S01, S13 e S14, que repõem uma palavra que as edições trazem e a votação perdeu. As correções S16 a S22 vêm da tarefa 1-07 (24/12/2026, com a autorização do responsável, «Aprovar os três»): defeitos da divisão e duas palavras perdidas no fim de uma seção, achados pelo revisor na revisão do ciclo 2 da tradução e vistos na imagem de Parma; S16 e S22 repõem a palavra que a votação tinha e a divisão perdeu.",
+ "_leia": "Correções da divisão em trechos do texto latino de trabalho, feitas depois do encerramento da Etapa 1 com a autorização do responsável («Corrigir os blocos agora», 24/12/2026; tarefa 1-05). colacao_marcos.py gerar aplica cada uma ao texto gerado (o «antes» tem de estar uma vez só no capítulo) antes de gravar latim/mcNN.txt. Nenhuma muda palavra do texto, salvo S01, S13 e S14, que repõem uma palavra que as edições trazem e a votação perdeu. As correções S16 a S22 vêm da tarefa 1-07 (24/12/2026, com a autorização do responsável, «Aprovar os três»): defeitos da divisão e duas palavras perdidas no fim de uma seção, achados pelo revisor na revisão do ciclo 2 da tradução e vistos na imagem de Parma; S16 e S22 repõem a palavra que a votação tinha e a divisão perdeu. As correções S23 a S25 vêm da revisão do ciclo 3 da tradução (24/12/2026), pela regra permanente D6 (o responsável, «Aprovar os três»): duas quebras de parágrafo no meio da frase em mc07, a palavra «est.» perdida no fim da seção 3 de mc10, vistos na imagem de Parma.",
  "correcoes": [
   {
    "id": "S01",
@@ -176,6 +176,30 @@
    "antes": "reliquiae salvae\n\n@secao 7",
    "depois": "reliquiae salvae fient.\n\n@secao 7",
    "evidencia": "Parma, p. 374 (imagem 390 do archive.org), vista na imagem: a seção 6 termina em «quando ex Israel reliquiae salvae fient.». A votação tem a palavra, e a divisão a perdeu no fim da seção; o OCR do archive.org da mesma Parma e Turim «salvae fient.»."
+  },
+  {
+   "id": "S23",
+   "capitulo": 7,
+   "tipo": "juntar",
+   "antes": "gloriam quantum\n\npossent declinare",
+   "depois": "gloriam quantum possent declinare",
+   "evidencia": "Parma, p. 378 (imagem 394 do archive.org), vista na imagem: «gloriam quantum possent declinare» segue na mesma linha, sem quebra de parágrafo; a divisão partiu o trecho no meio da frase. Revisão do ciclo 3 da tradução (regra D6)."
+  },
+  {
+   "id": "S24",
+   "capitulo": 7,
+   "tipo": "juntar",
+   "antes": "immaculatorum mysteriorum\n\nDei. Si vero",
+   "depois": "immaculatorum mysteriorum Dei. Si vero",
+   "evidencia": "Parma, p. 379 (imagem 395 do archive.org), vista na imagem: «immaculatorum mysteriorum / Dei. Si vero» segue sem quebra de parágrafo; a divisão partiu o trecho no meio da frase. Revisão do ciclo 3 da tradução (regra D6)."
+  },
+  {
+   "id": "S25",
+   "capitulo": 10,
+   "tipo": "palavra",
+   "antes": "Hoc enim ridiculum\n\n@secao 4",
+   "depois": "Hoc enim ridiculum est.\n\n@secao 4",
+   "evidencia": "Parma, p. 399 (imagem 415 do archive.org), vista na imagem: a seção 3 termina em «Hoc enim ridiculum est.». A votação tem a palavra, e a divisão a perdeu no fim da seção; o OCR do archive.org da mesma Parma, Vivès e Turim «ridiculum est». Revisão do ciclo 3 da tradução (regra D6)."
   }
  ]
 }

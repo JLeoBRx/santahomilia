@@ -1,5 +1,60 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "secao 1 trecho 12",
+   "antes": "e não descer lá, ao meio dos judeus, a saber.",
+   "depois": "e não descer lá, a saber, ao meio dos judeus.",
+   "motivo": "R-mc09-01 (revisor): «in medium scilicet Judaeorum»: «a saber» introduz a explicação de «lá», como no latim."
+  },
+  {
+   "bloco": "secao 1 trecho 21",
+   "antes": "nos ditos das Escrituras aos que as ignoram, as quais são desprezadas",
+   "depois": "nos ditos incultos das Escrituras, os quais são desprezados",
+   "motivo": "R-mc09-02 (revisor): «in dictis Scripturarum imperitis, quae a plurimis contemnuntur»: «imperitis» concorda com «dictis», e «quae» (neutro) retoma os ditos, desprezados por muitos por serem simples."
+  },
+  {
+   "bloco": "secao 2 trecho 11",
+   "antes": "cap. 37, pouco antes da fé",
+   "depois": "cap. 37, pouco antes do fim",
+   "motivo": "R-mc09-03 (revisor): Parma imprime «par. ante fidem» (vista na imagem, p. 389), como Vivès; Turim «finem», a forma de todas as outras indicações (tabela D5; G-10)."
+  },
+  {
+   "bloco": "secao 5 trecho 1",
+   "antes": "dizendo?. Mestre",
+   "depois": "dizendo: Mestre",
+   "motivo": "R-mc09-04 (revisor): A imagem de Parma (p. 392) mostra «dicens ? Magister»: o ponto era leitura do OCR e saiu do latim; o «?» de Parma, antes da fala, entra como dois-pontos, como em G-19 de mc10 (G-29)."
+  },
+  {
+   "bloco": "secao 5 trecho 8",
+   "antes": "devem, com efeito, proibir",
+   "depois": "deviam, com efeito, proibir",
+   "motivo": "R-mc09-05 (revisor): «illud enim prohibere debuerunt»: perfeito, o que os discípulos deviam ter proibido."
+  },
+  {
+   "bloco": "secao 5 trecho 12",
+   "antes": "Mostra, porém, que os discípulos devem ser recebidos, não só com a palavra, pela recompensa",
+   "depois": "Mostra, porém, com a palavra, que os discípulos devem ser recebidos, não só pela recompensa",
+   "motivo": "R-mc09-06 (revisor): «Non solum autem recipiendos discipulos verbo ostendit ex mercede … sed etiam quia»: «verbo» vai com «ostendit»; «não só … mas também» opõe a recompensa e o tormento."
+  },
+  {
+   "bloco": "secao 6 trecho 7",
+   "antes": "que se exerce exteriormente",
+   "depois": "que se enfurece exteriormente",
+   "motivo": "R-mc09-07 (revisor): «poena extrinsecus saeviens»: «saevire» é enfurecer-se, assolar."
+  },
+  {
+   "bloco": "secao 6 trecho 14",
+   "antes": "não purifica de toda",
+   "depois": "não purifique de toda",
+   "motivo": "R-mc09-08 (revisor): «nullum est opus bonum quod non … expurget»: subjuntivo na relativa depois de «não há»."
+  },
+  {
+   "bloco": "secao 6 trecho 20",
+   "antes": "tanto mais se afastam da virtude da concórdia",
+   "depois": "tanto mais se tornam insensatos, longe da virtude da concórdia",
+   "motivo": "R-mc09-09 (revisor): Parma imprime «respiscunt» (vista na imagem, p. 394), que não é palavra latina, como Vivès; Turim «resipiscunt», que inverte o sentido. A leitura «desipiunt» é conjectura pelo sentido e pelo jogo «sapiunt … desipiunt» (tabela D5, provável; G-44). «se afastam» não traduzia nenhuma das formas."
+  }
+ ],
  "duvidas": [
   {
    "bloco": "secao 1 evangelho",
@@ -183,9 +238,9 @@
   },
   {
    "bloco": "secao 4 trecho 3",
-   "latim": "Lt occisus, tertia die resurget",
+   "latim": "Et occisus, tertia die resurget",
    "traducao": "E, morto, ressuscitará ao terceiro dia",
-   "nota": "«Lt» → «Et» (só o Arquivo traz a frase); lido «Et», como no Evangelho."
+   "nota": "«Lt» → «Et» (só o Arquivo traz a frase); lido «Et», como no Evangelho. Revisão (ciclo 3, regra D6): o latim de trabalho foi corrigido pela imagem de Parma: «Lt occisus» → «Et occisus» (revisao/decisoes.tsv)."
   },
   {
    "bloco": "secao 4 trecho 6",
@@ -219,9 +274,9 @@
   },
   {
    "bloco": "secao 5 trecho 1",
-   "latim": "Respondit illi Joannes dicens?. Magister",
-   "traducao": "Respondeu-lhe João, dizendo?. Mestre",
-   "nota": "«dicens?.» fica como a edição dá (ponto de interrogação solto); registrado em G."
+   "latim": "Respondit illi Joannes dicens? Magister",
+   "traducao": "Respondeu-lhe João, dizendo: Mestre",
+   "nota": "«dicens?.» fica como a edição dá (ponto de interrogação solto); registrado em G. Revisão (ciclo 3, regra D6): o latim de trabalho foi corrigido pela imagem de Parma: «dicens?. Magister» → «dicens? Magister» (revisao/decisoes.tsv)."
   },
   {
    "bloco": "secao 5 trecho 4",
@@ -267,14 +322,14 @@
   },
   {
    "bloco": "secao 6 trecho 3",
-   "latim": "ne sj cum perdito in hac vita partem habere: volumus",
+   "latim": "ne si cum perdito in hac vita partem habere: volumus",
    "traducao": "para que, se queremos ter parte com um perdido nesta vida",
-   "nota": "«sj» lido «si»; os dois-pontos depois de «habere» ficam como a edição dá (vírgula/pontuação irregular)."
+   "nota": "«sj» lido «si»; os dois-pontos depois de «habere» ficam como a edição dá (vírgula/pontuação irregular). Revisão (ciclo 3, regra D6): o latim de trabalho foi corrigido pela imagem de Parma: «ne sj cum» → «ne si cum» (revisao/decisoes.tsv)."
   },
   {
    "bloco": "secao 6 trecho 7",
    "latim": "Sicut autem vermis est dolor interius accusans, sic ignis est poena extrinsecus saeviens",
-   "traducao": "Assim como o verme é a dor que acusa interiormente, assim o fogo é a pena que se exerce exteriormente",
+   "traducao": "Assim como o verme é a dor que acusa interiormente, assim o fogo é a pena que se enfurece exteriormente",
    "nota": "«saeviens» → «que se exerce» (que se ensaia; alternativa «que se enfurece»)."
   },
   {
@@ -291,9 +346,9 @@
   },
   {
    "bloco": "secao 6 trecho 11",
-   "latim": "Foetor enim vermium de corruptione solet nasci? carnis et sanguinis",
+   "latim": "Foetor enim vermium de corruptione solet nasci carnis et sanguinis",
    "traducao": "O fedor dos vermes, com efeito, costuma nascer da corrupção da carne e do sangue",
-   "nota": "o ponto de interrogação depois de «nasci» é solto: tirado e registrado; «Foetor» → «fedor»."
+   "nota": "o ponto de interrogação depois de «nasci» é solto: tirado e registrado; «Foetor» → «fedor». Revisão (ciclo 3, regra D6): o latim de trabalho foi corrigido pela imagem de Parma: «nasci? carnis» → «nasci carnis» (revisao/decisoes.tsv)."
   },
   {
    "bloco": "secao 6 trecho 11",
@@ -309,9 +364,9 @@
   },
   {
    "bloco": "secao 6 trecho 13",
-   "latim": "Vietima Domini est genus humanum",
+   "latim": "Victima Domini est genus humanum",
    "traducao": "Vítima do Senhor é o gênero humano",
-   "nota": "«Vietima» lido «Victima»."
+   "nota": "«Vietima» lido «Victima». Revisão (ciclo 3, regra D6): o latim de trabalho foi corrigido pela imagem de Parma: «Vietima» → «Victima» (revisao/decisoes.tsv)."
   },
   {
    "bloco": "secao 6 trecho 13",
@@ -328,7 +383,7 @@
   {
    "bloco": "secao 6 trecho 20",
    "latim": "et quo plus sapiunt, eo a concordiae virtute respiscunt",
-   "traducao": "e quanto mais sabem, tanto mais se afastam da virtude da concórdia",
+   "traducao": "e quanto mais sabem, tanto mais se tornam insensatos, longe da virtude da concórdia",
    "nota": "«respiscunt» (só o Arquivo traz a frase; lido «resipiscunt», «se arrependem», e traduzido pelo sentido da frase «se afastam»); registrado em G."
   },
   {
@@ -386,6 +441,86 @@
    "le": "habemus",
    "traducao": "de cujo auxílio cotidiano temos necessidade",
    "nota": "«babemus» → «habemus» (D5): «temos necessidade»."
+  },
+  {
+   "chave": "l402:1484:4143",
+   "bloco": "secao 1 trecho 1",
+   "parma": "corum",
+   "le": "coram",
+   "traducao": "transfigurou-se diante deles",
+   "nota": "Revisão (ciclo 3, regra D6): Parma imprime «corum» (visto na imagem, p. 386); a tradução segue «coram» (tabela D5, certo)."
+  },
+  {
+   "chave": "l402:1343:3528",
+   "bloco": "secao 3 evangelho",
+   "parma": "ergo",
+   "le": "ego",
+   "traducao": "Espírito surdo e mudo, eu te ordeno",
+   "nota": "Revisão (ciclo 3, regra D6): Parma imprime «ergo» (visto na imagem, p. 386); a tradução segue «ego» (tabela D5, certo)."
+  },
+  {
+   "chave": "l404:2136:2915",
+   "bloco": "secao 2 trecho 8",
+   "parma": "afferit",
+   "le": "asserit",
+   "traducao": "O Senhor, porém, afirma que Elias é precursor da segunda vinda",
+   "nota": "Revisão (ciclo 3, regra D6): Parma imprime «afferit» (visto na imagem, p. 388); a tradução segue «asserit» (tabela D5, certo)."
+  },
+  {
+   "chave": "l405:745:849",
+   "bloco": "secao 2 trecho 10",
+   "parma": "fidem",
+   "le": "finem",
+   "traducao": "cap. 37, pouco antes do fim",
+   "nota": "Revisão (ciclo 3, regra D6): Parma imprime «fidem» (visto na imagem, p. 389); a tradução segue «finem» (tabela D5, certo)."
+  },
+  {
+   "chave": "l405:2351:1357",
+   "bloco": "secao 3 trecho 7",
+   "parma": "is ius",
+   "le": "istius",
+   "traducao": "a insensatez deste",
+   "nota": "Revisão (ciclo 3, regra D6): Parma imprime «is ius» (visto na imagem, p. 389); a tradução segue «istius» (tabela D5, certo)."
+  },
+  {
+   "chave": "l406:660:531",
+   "bloco": "secao 3 trecho 14",
+   "parma": "leprosos,",
+   "le": "leprosus",
+   "traducao": "o leproso, que clamava com fé",
+   "nota": "Revisão (ciclo 3, regra D6): Parma imprime «leprosos,» (visto na imagem, p. 390); a tradução segue «leprosus» (tabela D5, certo)."
+  },
+  {
+   "chave": "l406:1124:2233",
+   "bloco": "secao 3 trecho 17",
+   "parma": "Surge,",
+   "le": "Surde",
+   "traducao": "Espírito surdo e mudo",
+   "nota": "Revisão (ciclo 3, regra D6): Parma imprime «Surge,» (visto na imagem, p. 390); a tradução segue «Surde» (tabela D5, certo)."
+  },
+  {
+   "chave": "l408:986:2549",
+   "bloco": "secao 5 trecho 5",
+   "parma": "nominem",
+   "le": "neminem",
+   "traducao": "que ninguém deve ser afastado do bem",
+   "nota": "Revisão (ciclo 3, regra D6): Parma imprime «nominem» (visto na imagem, p. 392); a tradução segue «neminem» (tabela D5, certo)."
+  },
+  {
+   "chave": "l408:755:3061",
+   "bloco": "secao 5 trecho 6",
+   "parma": "faciebat;",
+   "le": "faciebant",
+   "traducao": "que nem faziam milagres em nome de Cristo",
+   "nota": "Revisão (ciclo 3, regra D6): Parma imprime «faciebat;» (visto na imagem, p. 392); a tradução segue «faciebant» (tabela D5, provável)."
+  },
+  {
+   "chave": "l410:2492:2358",
+   "bloco": "secao 6 trecho 20",
+   "parma": "respiscunt.",
+   "le": "desipiunt",
+   "traducao": "tanto mais se tornam insensatos, longe da virtude da concórdia",
+   "nota": "Revisão (ciclo 3, regra D6): Parma imprime «respiscunt.» (visto na imagem, p. 394); a tradução segue «desipiunt» (tabela D5, provável)."
   }
  ],
  "exames": {

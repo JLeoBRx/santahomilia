@@ -63,7 +63,7 @@ Vel quatuor millia sunt, idest quatuor virtutibus perfectis; et propter hoc velu
 
 @secao 2 | Vulgata Mc 8,10-21 | atual Mc 8,10-21 | Parma p. 380 (Evangelho), p. 382–383 (comentário)
 @evangelho
-Et statim ascendens navim cum discipulis suis, venit in partes Dalmanutha. Et exierunt Pharisaei, et coeperunt conquirere cum eo, quaerentes ab illo signum de caelo, tentantes eum. Et ingemiscens spiritu, ait: Quid generatio ista signum quaeri? Amen dico vobis, si dabitur generationi isti signum. Et dimittens eos, ascendit iterum navim, et abiit trans fretum. Et obliti sunt panem sumere, et nisi unum panem non habebant secum in navi. Et praecipiebat eis dicens: Videte et cavete a fermento Pharisaeorum et fermento Herodis. Et cogitabant ad alterutrum, dicentes, Quia panes non habemus. Quo cognito, ait illis Jesus: Quid cogitatis, quia panes non habetis? Nondum cognoscitis, nec intelligitis? Adhuc caecatum habetis cor vestrum? Oculos habentes non videtis, et aures habentes non auditis? Nec recordamini quando quinque panes fregi in quinque millia, et quot cophinos fragmentorum plenos sustulistis? Dicunt ei, Duodecim. Quando et septem panes in quatuor millia, quot sportas fragmentorum tulistis? Et dicunt ei, Septem. Et dicebat eis: Quomodo nondum intelligitis?
+Et statim ascendens navim cum discipulis suis, venit in partes Dalmanutha. Et exierunt Pharisaei, et coeperunt conquirere cum eo, quaerentes ab illo signum de caelo, tentantes eum. Et ingemiscens spiritu, ait: Quid generatio ista signum quaerit? Amen dico vobis, si dabitur generationi isti signum. Et dimittens eos, ascendit iterum navim, et abiit trans fretum. Et obliti sunt panem sumere, et nisi unum panem non habebant secum in navi. Et praecipiebat eis dicens: Videte et cavete a fermento Pharisaeorum et fermento Herodis. Et cogitabant ad alterutrum, dicentes, Quia panes non habemus. Quo cognito, ait illis Jesus: Quid cogitatis, quia panes non habetis? Nondum cognoscitis, nec intelligitis? Adhuc caecatum habetis cor vestrum? Oculos habentes non videtis, et aures habentes non auditis? Nec recordamini quando quinque panes fregi in quinque millia, et quot cophinos fragmentorum plenos sustulistis? Dicunt ei, Duodecim. Quando et septem panes in quatuor millia, quot sportas fragmentorum tulistis? Et dicunt ei, Septem. Et dicebat eis: Quomodo nondum intelligitis?
 
 @trecho Theophylactus | (sup. Et mos ingressus est in navim).
 Postquam Dominus operatus est miraculum panum, statim in alium secedit locum, ne propter miraculum, ipsum turbae caperent, ut facerent Regem: unde dicitur: Et statim ascendens navim cum discipulis suis, venit in partes Dalmanutha.
@@ -81,10 +81,10 @@ Pharisaei siquidem signum quaerunt de caelo, ut qui multa hominum millia secundo
 Vel quaerunt signum de caelo, scilicet ut solem et lunam sisteret, grandinem peteret, et aerem immutaret. Credebant enim quod de caelo signa facere non poterat, sed quod in Belzebub solum poterat facere signum in terra.
 
 @trecho Beda | (cap. 33).
-Sicut autem turbam supra credentem refecturus gratias agebat, ita nunc ob stultam pharisaeorum petitionem gemit: quia humanae naturae circumferens affectus, sicut de hominum salute laetatur, ita super eorum dolet erroribus: unde sequitur: Et ingemiscens spiritu ait: Quid generatio ista signum quaerit?. Amen dico vobis, si dabitur generationi isti signum; idest, non dabitur, juxta illud in Psalmo 88: «Semel juravi in sancto meo, si David mentiar» idest, non mentiar David.
+Sicut autem turbam supra credentem refecturus gratias agebat, ita nunc ob stultam pharisaeorum petitionem gemit: quia humanae naturae circumferens affectus, sicut de hominum salute laetatur, ita super eorum dolet erroribus: unde sequitur: Et ingemiscens spiritu ait: Quid generatio ista signum quaerit? Amen dico vobis, si dabitur generationi isti signum; idest, non dabitur, juxta illud in Psalmo 88: «Semel juravi in sancto meo, si David mentiar» idest, non mentiar David.
 
 @trecho Augustinus | de cons. Evang. (lib. 2, cap. 51).
-Non autem moveat quod Marcus non dicit responsum esse quaerentibus signum de caelo idem quod Matthaeus de Jona; sed ait Dominum respondisse, Signum non dabitur e: intelligendum est enim quale petebant, hoc est de caelo. Praetermisit autem dicere de Jona, quod Matthaeus commemoravit.
+Non autem moveat quod Marcus non dicit responsum esse quaerentibus signum de caelo idem quod Matthaeus de Jona; sed ait Dominum respondisse, Signum non dabitur ei: intelligendum est enim quale petebant, hoc est de caelo. Praetermisit autem dicere de Jona, quod Matthaeus commemoravit.
 
 @trecho Theophylactus | (ubi supra).
 Ideo autem eos Dominus non exaudit, quia aliud est tempus signorum caelestium, scilicet tempus adventus secundi, cum virtutes caelorum commovebuntur, et luna non dabit lumen suum. Tempore autem primi adventus non fiunt talia, sed omnia mansuetudine plena.
@@ -136,7 +136,7 @@ Scientes quia tactus Domini sicut leprosum mundare, ita caecum illuminare valere
 Sequitur: Et apprehensa manu caeci, eduxit eum extra vicum.
 
 @trecho Theophylactus | (parum ante med. Comm.).
-Videtur namque Bethsaida multa infidelitate fuisse infecta: unde Dominus exprobrat ei Matth. 11: «Vae tibi Bethsaida: quia si in Tyro, et Sidone factae essent virtutes quae faciae sunt in vobis, olim in cilicio et cinere poenitentiam egissent.» In hac ergo adductum caecum extra vicum educit: non enim erat vera adducentium fides.
+Videtur namque Bethsaida multa infidelitate fuisse infecta: unde Dominus exprobrat ei Matth. 11: «Vae tibi Bethsaida: quia si in Tyro, et Sidone factae essent virtutes quae factae sunt in vobis, olim in cilicio et cinere poenitentiam egissent.» In hac ergo adductum caecum extra vicum educit: non enim erat vera adducentium fides.
 
 @ligacao
 Sequitur: Et expuens in oculos ejus, impositis manibus suis, interrogavit eum si aliquid videret.
@@ -227,7 +227,7 @@ Vel ut scandalo crucis completo puram infigat fidem in mente eorum: prius enim p
 Postquam autem Dominus confessionem discipulorum acceptavit dicentium verum Deum, tunc ipsis revelat crucis mysterium: unde sequitur: Et coepit docere eos quoniam oportet Filium hominis multa pati, et reprobari a senioribus, et a summis sacerdotibus, et scribis, et occidi, et post tres dies resurgere et palam verbum loquebatur, scilicet de futura passione. Non autem intelligebant discipuli ordinem veritatis, neque resurrectionem comprehendere poterant; sed putabant esse melius quod non pateretur.
 
 @trecho Chrysostomus
-Praedixerat tamen hoc eis Dominus hac occasione, ut ostenderet quod oporteret post crucem, et resurrectionem Chistum a testibus praedicari. Rursus Petrus existens fervidus, solus de his sumit audaciam disputandi: unde sequitur: Et apprehendens cum Petrus, coepit increpare eum: Domine propitius esto tibi: nam hoc non erit.
+Praedixerat tamen hoc eis Dominus hac occasione, ut ostenderet quod oporteret post crucem, et resurrectionem Chistum a testibus praedicari. Rursus Petrus existens fervidus, solus de his sumit audaciam disputandi: unde sequitur: Et apprehendens eum Petrus, coepit increpare eum: Domine propitius esto tibi: nam hoc non erit.
 
 @trecho Beda | (cap. 35).
 Hoc autem amantis affectu, et optantis dixit; quasi diceret: Hoc non potest fieri, nec recipiunt aures meae ut Dei Filius occidendus sit.
@@ -285,7 +285,7 @@ Anima autem hoc loco intelligenda est vita praesens, non autem ipsa substantia a
 Quia ergo dixerat: Qui voluerit animam suam salvam facere, perdet eam: ne quis perditionem hanc, et salutem illam aestimet aequalem subjungit: Quid enim proderit homini, si lucratur totum mundum et detrimentum faciat animae suae? Aut quam commutationem dabit homo pro anima sua? quasi dicat: Ne dicas quoniam animam suam salvavit qui crucis effugit pericula: quando enim cum anima sua, idest vita ista, lucratur aliquis orbem terrae, quid amplius erit ei, anima pereunte? Numquid aliam habet animam pro anima dare? Pretium enim pro domo potest aliquis commutare: animam vero perdens, aliam animam dare non potest. Caute autem dicit: Aut quam commutationem dabit homo? Deus enim propter nostram salutem dedit commutationem pretiosum sanguinem Jesu Christi.
 
 @trecho Beda | (cap. 36, a med.).
-Vel hoc dicit, quia persecutionis tempore ponenda est anima; pacis autem tempore frangenda sunt desideria terrena: quod significat cum dicit: Quid enim proderit homini? etc. Plerumque autem verecundiae usu praepedimur. ut rectitudinem quam servamus in mente, non exprimere valeamus in voce; et ideo subditur: Qui enim me confessus fuerit, et verba mea in generatione ista adultera, et peccatrice, et Filius hominis confitebitur eum, cum venerit in gloria Patris sui cum Angelis sanctis.
+Vel hoc dicit, quia persecutionis tempore ponenda est anima; pacis autem tempore frangenda sunt desideria terrena: quod significat cum dicit: Quid enim proderit homini? etc. Plerumque autem verecundiae usu praepedimur, ut rectitudinem quam servamus in mente, non exprimere valeamus in voce; et ideo subditur: Qui enim me confessus fuerit, et verba mea in generatione ista adultera, et peccatrice, et Filius hominis confitebitur eum, cum venerit in gloria Patris sui cum Angelis sanctis.
 
 @trecho Theophylactus | (non procul a fin.).
 Non enim est sufficiens fides que solum in mente consistit, sed oris confessionem Dominus requirit: sanctificata enim per fidem anima, debet et corpus per confessionem sanctificari.
@@ -312,4 +312,4 @@ Non autem eorum qui ascensuri erant nomina declaravit, ne reliqui discipuli aliq
 Vel regnum Dei praesens Ecclesia vocatur. Aliqui autem ex discipulis usque adeo in Corpore victuri erant ut Ecclesiam constructam conspicerent, et contra mundi gloriam erectam. Discipuli enim rudibus de presenti vita aliquid promittendum fuit, ut possent robustius in futuro solidari.
 
 @trecho Chrysostomus
-Mystice autem vita Christus est, mors vero diabolus. Gustavit autem mortem, qui peccatis immoratur: adhuc omnis homo habens dogmata bona, aut prava, mortis, aut vitae panem degustat. Et quidem minus malum est videre mortem: malum autem est eam gustare, sed adhuc pejus eam sequi; pessimum autem ei supponi i.
+Mystice autem vita Christus est, mors vero diabolus. Gustavit autem mortem, qui peccatis immoratur: adhuc omnis homo habens dogmata bona, aut prava, mortis, aut vitae panem degustat. Et quidem minus malum est videre mortem: malum autem est eam gustare, sed adhuc pejus eam sequi; pessimum autem ei supponi.
