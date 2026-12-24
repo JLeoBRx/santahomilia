@@ -5415,19 +5415,55 @@ Entregue para revisão.
 - mc14-s4-18 | indicação | LA: «in serm. de Pass.» | PT: «no sermão da Paixão» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "no sermão da Paixão" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
 - mc14-s4-19 | indicação | LA: «(super Demonstrabit vobis coenaculum).» | PT: «sobre: Vos mostrará um cenáculo» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Vos mostrará um cenáculo" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
 
+#### Seção 5 (Mc 14,17-21)
+
+- mc14-s5-01 | vocabulário | LA: «intingit mecum manum in catino» | PT: «mete comigo a mão no prato» | «intingit» → «mete»; «catino» → «prato»; sem precedente em portugues/. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s5-02 | vocabulário | LA: «singillatim: Numquid ego?» | PT: «um por um: Porventura eu?» | «singillatim» → «um por um»; «Numquid ego?» → «Porventura eu?» (a mesma forma no Evangelho e em Jerônimo). | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s5-03 | vocabulário | LA: «Vespera autem diei, vesperam indicat mundi» | PT: «A tarde do dia indica, porém, a tarde do mundo» | «vespera» → «tarde»; o Evangelho traz «Vespere autem facto» → «Ao entardecer, porém». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s5-04 | vocabulário | LA: «ut fiat harmonia citharae» | PT: «para que se faça a harmonia da cítara» | «cithara» → «cítara». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s5-05 | leitura pelo sentido | LA: «contristrari, et dicere ei singillatim» | PT: «entristecer-se e a dizer-lhe um por um» | «contristrari» lido «contristari»; nenhuma testemunha foi achada com esta forma; ver G. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s5-06 | leitura pelo sentido | LA: «et pecuniae amore madefactus, dixit. «Numquid ego sum» | PT: «embebido do amor ao dinheiro, disse: “Porventura sou eu» | o ponto antes da fala entra como dois-pontos (lição do piloto); ver G. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s5-07 | indicação | LA: «(super Vespere autem facto).» | PT: «sobre: Ao entardecer, porém» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Ao entardecer, porém" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s5-08 | indicação | LA: «(super Et cum recumberent).» | PT: «sobre: E quando estavam reclinados» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: E quando estavam reclinados" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s5-09 | indicação | LA: «(super Vespere autem).» | PT: «sobre: Ao entardecer» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Ao entardecer" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s5-10 | indicação | LA: «(super Coeperunt esse moesti)» | PT: «sobre: Começaram a ficar tristes» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Começaram a ficar tristes" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s5-11 | indicação | LA: «(super Unus ex duodecim qui intingit).» | PT: «sobre: Um dos doze, que mete» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Um dos doze, que mete" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s5-12 | indicação | LA: «(super Filius hominis vadit).» | PT: «sobre: O Filho do homem vai» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: O Filho do homem vai" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s5-13 | indicação | LA: «(super Melius erat illi).» | PT: «sobre: Melhor lhe seria» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Melhor lhe seria" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+
+#### Seção 6 (Mc 14,22-25)
+
+- mc14-s6-01 | vocabulário | LA: «genimine vitis» | PT: «produto da videira» | «genimen vitis» → «produto da videira»; «fructu vitis» (indicação de Teofilato) → «fruto da videira»; sem precedente em portugues/. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s6-02 | vocabulário | LA: «Vinea Domini sabaoth» | PT: «A vinha do Senhor Sabaot» | «sabaoth» → «Sabaot» (não traduzido); «vinea» → «vinha» (portugues/mc00 a mc10). | precedente: portugues/mc00 a mc10 («vinha») | confiança: alta
+- mc14-s6-03 | vocabulário | LA: «benedicitur in numero» | PT: «é abençoada no número» | «in numero» → «no número»; o sentido é obscuro; traduzi literalmente. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s6-04 | vocabulário | LA: «sacrificium non emundat» | PT: «o sacrifício não purifica» | «emundat» → «purifica»; «coenosis crudelitatis foetoribus» → «lodosos fedores da crueldade»; sem precedente. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s6-05 | leitura pelo sentido | LA: «Hic est sanguinis meus» | PT: «Este é o meu sangue» | indicação de Beda: «sanguinis» lido «sanguis»; o Arquivo e o Tesseract trazem «sanguinis»; ver G. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s6-06 | leitura pelo sentido | LA: «in factum est» | PT: «assim foi feito» | indicação de Gregório: o Arquivo, o Vivès e o Tesseract trazem «in factum est», e o Turim «ita factum est»; li «ita»; ver G. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s6-07 | leitura pelo sentido | LA: «gratia enim et non meritis salvati sumus a Deo» | PT: «pela graça, com efeito, e não pelos méritos fomos salvos por Deus» | falta pontuação antes de «gratia»; entra «:» depois de «deu-lhes»; ver G. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s6-08 | indicação | LA: «(super illud, Manducantibus illis accepit Jesus).» | PT: «sobre o passo: Enquanto eles comiam, tomou Jesus» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre o passo: Enquanto eles comiam, tomou Jesus" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s6-09 | indicação | LA: «(Marc. 14, super illud, Gratias agens fregit).» | PT: «Mc 14, sobre o passo: Dando graças, partiu» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Mc 14, sobre o passo: Dando graças, partiu" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s6-10 | indicação | LA: «(super Hoc est corpus).» | PT: «sobre: Isto é o corpo» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Isto é o corpo" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s6-11 | indicação | LA: «2 Moral. (super illud: «Sicut Domino placuit, in factum est:» cap. 24 in nov. exemp.).» | PT: «Morais, liv. 2 (sobre o passo: “Como aprouve ao Senhor, assim foi feito:” cap. 24, nos exemplares novos)» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Morais, liv. 2 (sobre o passo: “Como aprouve ao Senhor, assim foi feito:” cap. 24, nos exemplares novos)" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s6-12 | indicação | LA: «(super Hic est sanguinis meus).» | PT: «sobre: Este é o meu sangue» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Este é o meu sangue" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s6-13 | indicação | LA: «(super Et biberunt ex eo omnes).» | PT: «sobre: E beberam dele todos» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: E beberam dele todos" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s6-14 | indicação | LA: «(super Non bibam de fructu vitis).» | PT: «sobre: Não beberei do fruto da videira» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Não beberei do fruto da videira" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s6-15 | indicação | LA: «(ibidem).» | PT: «no mesmo lugar» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: mc01 (conferido: grep -n "no mesmo lugar" portugues/mc01.txt → linha 57) | confiança: média
+
 ### C. Segunda leitura
 
 - Seção 1: 14 frases no latim, 14 na tradução.
 - Seção 2: 52 frases no latim, 52 na tradução.
 - Seção 3: 20 frases no latim, 21 na tradução.
 - Seção 4: 27 frases no latim, 27 na tradução.
+- Seção 5: 26 frases no latim, 25 na tradução.
+- Seção 6: 50 frases no latim, 50 na tradução.
 - Reli todos os blocos ao lado do latim, depois do rascunho completo. Nada foi omitido nem acrescentado; cada bloco tem o mesmo número de linhas.
 - Mudanças da segunda leitura: nenhuma além das já registradas no rascunho; os trechos das seções 1 a 3 foram relidos ao lado do latim depois da medida, e as indicações foram conferidas uma a uma no cabeçalho de cada bloco.
 
 ### D. Medida e avisos
 
 ```
-== mc14: 53 blocos de texto; erros 0; avisos 4
+== mc14: 93 blocos de texto; erros 0; avisos 4
 AVISO secao 3 evangelho: razao — palavras 31 no latim, 28 na tradução (razão 0.90)
 AVISO secao 3 evangelho: algarismos — algarismos ['4'] no latim, [] na tradução
 AVISO secao 4 trecho 10: razao — palavras 18 no latim, 32 na tradução (razão 1.78)
@@ -5441,6 +5477,12 @@ AVISO secao 4 trecho 11: razao — palavras 15 no latim, 28 na tradução (razã
 
 ### E. Precedentes conferidos
 
+- grep -n "prato" nos capítulos mc00 a mc13 → achado em portugues/mc06.txt linha 128
+- grep -n "Rabi" nos capítulos mc00 a mc13 → achado em portugues/mc09.txt linha 9
+- grep -n "Sabaot" nos capítulos mc00 a mc13 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "Melquisedec" nos capítulos mc00 a mc13 → achado em portugues/mc01.txt linha 510
+- grep -n "cítara" nos capítulos mc00 a mc13 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "mar Vermelho" nos capítulos mc00 a mc13 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
 - grep -n "Páscoa" nos capítulos mc00 a mc13 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
 - grep -n "ázimos" nos capítulos mc00 a mc13 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
 - grep -n "Betânia" nos capítulos mc00 a mc13 → achado em portugues/mc10.txt linha 12
@@ -5469,7 +5511,7 @@ AVISO secao 4 trecho 11: razao — palavras 15 no latim, 28 na tradução (razã
 
 ### F. Para o diário oficial
 
-Capítulo 14 da Catena Aurea sobre Marcos (Parma, p. 419–429), parte 1 (seções 1 a 4): o complô dos sumos sacerdotes (Mc 14,1-2), a unção em Betânia (14,3-9) e a traição de Judas (14,10-11) e o preparo da Páscoa (14,12-16).
+Capítulo 14 da Catena Aurea sobre Marcos (Parma, p. 419–429), parte 2 (seções 1 a 6): o complô dos sumos sacerdotes (Mc 14,1-2), a unção em Betânia (14,3-9) e a traição de Judas (14,10-11) o preparo da Páscoa (14,12-16), o anúncio da traição (14,17-21) e a instituição da Eucaristia (14,22-25).
 
 Leituras pelo sentido (com o que cada testemunha traz):
 - «kt» (S3, Evangelho): Turim «Et»; lido «Et».
@@ -5478,6 +5520,8 @@ Leituras pelo sentido (com o que cada testemunha traz):
 - «Evangehum» (S2, Teofilato): Tesseract «Evangelium»; lido «Evangelium».
 - «sacerdotos» (S3, Beda): Vivès e Turim «sacerdotes» (D5).
 - «petioso» (S2, Agostinho): Vivès e Turim «pretioso» (D5).
+- «in factum est» (S6, Gregório): Turim «ita factum est»; lido «ita».
+- «contristrari» (S5, Jerônimo): nenhuma testemunha foi achada; lido «contristari».
 
 Pontuação: sai o «?» depois de «Abiit»; entra o «:» antes de «officium» (S2).
 
@@ -5497,12 +5541,20 @@ Pontuação: sai o «?» depois de «Abiit»; entra o «:» antes de «officium�
 - mc14-G-12 | secao 4 trecho 9 e 10 (Jerônimo e Beda, sem indicação): os dois trechos são elípticos («homo occurrens populus primitivus est; amphora aquae lex litterae»); o português põe «é» e a vírgula no lugar do verbo omitido, só onde o latim o dispensa em frases paralelas; nada foi acrescentado.
 - mc14-G-13 | secao 4 trecho 13 (Beda, sobre: Vos mostrará um cenáculo): «cumque suae mentis hospitio suscipere quaerentibus» — D5, certo: «cumque» → «eumque» (Vivès «eumque»); traduzi «e que procuram recebê-lo na hospedagem da sua mente»; o Arquivo traz «cumque».
 - mc14-G-14 | indicações da seção 4 fora da tabela: «cap. 44, super Et prima die azymorum» → «cap. 44, sobre: E no primeiro dia dos ázimos»; «(super Quo vis eamus?)» → «sobre: Aonde queres que vamos?»; «in serm. Pass.» → «no sermão da Paixão»; «de cons. Evang. (lib. 2, cap. 80)» → «Harmonia dos evangelistas, liv. 2, cap. 80». Não achei precedente em portugues/.
+- mc14-G-15 | secao 5 trecho 4 (Jerônimo, sobre: Ao entardecer): «At illi coeperunt contristrari» — «contristrari» lido «contristari»; nenhuma testemunha foi achada com esta forma. «Unus autem remissus… dixit. «Numquid ego sum, Rabbi?» sicut in Matthaeo legitur cap. 27» — o ponto antes da fala entra como dois-pontos; a referência «cap. 27» (Mt 26,25) fica como o texto dá e não foi conferida.
+- mc14-G-16 | secao 6 trecho 7 (Jerônimo, no lugar citado): «Et accepto calice, gratias agens dedit eis gratia enim et non meritis salvati sumus a Deo» — falta pontuação entre «dedit eis» e «gratia»; entrou «:», sem tocar nas palavras. Pergunta: a citação de Ef 2,8 («gratia enim… salvati estis») é do próprio Jerônimo ou um acréscimo de Parma? A tradução traduz o que o latim traz.
+- mc14-G-17 | secao 6 trecho 8 (Gregório, Morais, liv. 2): a indicação traz «in factum est»; o Turim traz «ita factum est» e o Arquivo, o Vivès e o Tesseract «in factum est»; traduzi «assim foi feito» (lido «ita»), como a Vulgata de Jó 1,21; alternativa: «foi feito». O «in nov. exemp.» é da tabela («nos exemplares novos»).
+- mc14-G-18 | secao 6 trecho 9 (Beda, sobre: Este é o meu sangue): «Hic est sanguinis meus» na indicação — «sanguinis» lido «sanguis» (o Arquivo e o Tesseract trazem «sanguinis»). O trecho: «ne talis oblatio caput a membris secernendum esse significet, et vel Christum… pati potuisse, vel nos… salvari ac posse offerri contingat» — traduzi com infinitivos («nem aconteça poder Cristo padecer… ou sermos nós salvos e podermos ser oferecidos…»); alternativa mais literal: «e aconteça que Cristo pôde padecer…».
+- mc14-G-19 | secao 6 trecho 14 e 15 (Teofilato, no mesmo lugar; Crisóstomo): «Alii etiam dicunt, quod illi tradidit de illo mysterio» — «illi» é Judas; traduzi «lhe entregou daquele mistério». O trecho de Crisóstomo («si tamen impius existere noluisset») traduzi «se contudo não tivesse querido ser ímpio».
+- mc14-G-20 | secao 6 trecho 20 (Teofilato, sobre: Não beberei do fruto da videira): «genimen vitis mysteria et intellectus occultus; quem ipse generat qui docet hominem scientiam» — o antecedente de «quem» (genimen? intellectus?) não é claro; traduzi «o produto da videira, os mistérios e o intelecto oculto; que gera ele mesmo, o que ensina ao homem a ciência», com o relativo no neutro.
+- mc14-G-21 | secao 6 trecho 22 (Jerônimo, no mesmo lugar): «in undecima luna coenam Domini faciet» — «undecima luna» ficou «undécima lua» (o latim parece pedir outro número, mas não o corrigi); sem testemunha que o confirme (Arquivo, Vivès e Turim trazem «undecima»).
+- mc14-G-22 | indicações das seções 5 e 6 fora da tabela: «(super Vespere autem facto)» → «sobre: Ao entardecer, porém»; «(super Coeperunt esse moesti)» → «sobre: Começaram a ficar tristes»; «(super Melius erat illi)» → «sobre: Melhor lhe seria»; «(super Non bibam de fructu vitis)» → «sobre: Não beberei do fruto da videira»; «2 Moral. (… cap. 24 in nov. exemp.)» → «Morais, liv. 2 (… cap. 24, nos exemplares novos)». Não achei precedente em portugues/.
 
 ### H. Entrega
 
 - `medir-rascunho mc14`: 0 erros e 4 avisos (secao 3 evangelho: razao; secao 3 evangelho: algarismos; secao 4 trecho 10: razao; secao 4 trecho 11: razao), todos com exame na especificação.
-- `verificar-espec mc14`: 0 problemas (10 dúvidas, 3 erros de Parma, 0 mudanças da segunda leitura, 4 exames).
-- `verificar-diario mc14`: 0 citações fora dos textos (76 linhas de log).
+- `verificar-espec mc14`: 0 problemas (15 dúvidas, 3 erros de Parma, 0 mudanças da segunda leitura, 4 exames).
+- `verificar-diario mc14`: 0 citações fora dos textos (104 linhas de log).
 - Testes: `node --test "ferramentas/testes/*.test.mjs"` → 876 aprovados, 0 falhas.
 - Só escrevi em `oficina/` (rascunhos/mc14.txt, especificacoes/mc14.json e este diário). Não toquei em latim/, fontes/, portugues/, revisao/, revisao-traducao/ nem nos documentos do projeto.
 - Commit de entrega: ver a mensagem do commit «Catena 2-03 (oficina): mc14 entregue (ciclo 4)».

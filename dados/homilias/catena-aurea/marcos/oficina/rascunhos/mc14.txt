@@ -1,5 +1,5 @@
 @capitulo 14 | Parma p. 419–429
-@parcial secoes 1-4
+@parcial secoes 1-6
 @lingua pt-BR
 @original latim/mc14.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 4, 2026-12-24); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
@@ -167,3 +167,125 @@ Ou então, o cenáculo grande é espiritualmente a lei, que, saindo das estreite
 
 @trecho Teofilato
 Ou então, o senhor da casa é o intelecto, que mostra o cenáculo grande, isto é, a altura das inteligências; o qual, ainda que seja alto, contudo nada tem de vanglória e de orgulho: mas é arrumado, e torna-se plano pela humildade. Ali, porém, isto é, em tal mente, prepara-se a Páscoa para Cristo, por Pedro, a saber, e João, isto é, pela ação e pela contemplação.
+
+@secao 5 | Vulgata Mc 14,17-21 | atual Mc 14,17-21 | Parma p. 419 (Evangelho), p. 422–423 (comentário)
+@evangelho
+Ao entardecer, porém, veio com os doze. E estando eles reclinados à mesa e comendo, disse Jesus: Em verdade vos digo que um de vós me entregará, aquele que come comigo. Eles, porém, começaram a entristecer-se e a dizer-lhe um por um: Porventura eu? Ele lhes disse: Um dos doze, que mete comigo a mão no prato. E o Filho do homem, de fato, vai, como está escrito dele: ai, porém, daquele homem por quem o Filho do homem será entregue: bom lhe seria se não tivesse nascido aquele homem.
+
+@trecho Beda | sobre: Ao entardecer, porém
+O Senhor, que predissera a paixão, prediz também o traidor, dando lugar à penitência; para que, tendo entendido que se sabiam os seus pensamentos, se arrependesse do seu feito: por isso se diz: Ao entardecer, porém, veio com os doze: e estando eles reclinados à mesa e comendo, disse Jesus: Em verdade vos digo que um de vós me entregará, aquele que come comigo.
+
+@trecho Crisóstomo | no sermão da Paixão
+Onde se vê que não o publicava abertamente a todos, para não o fazer mais impudente; nem tampouco o passava inteiramente em silêncio, para que, julgando-se oculto, não se apressasse audaciosamente para a traição.
+
+@trecho Teofilato | sobre: E quando estavam reclinados
+Mas como ceavam reclinados, quando a lei preceituava que os eleitos deviam comer a Páscoa de pé? É provável, porém, que antes tenham cumprido a Páscoa legal, depois se tenham reclinado, começando ele a entregar a sua própria Páscoa.
+
+@trecho Jerônimo | sobre: Ao entardecer
+A tarde do dia indica, porém, a tarde do mundo: pela undécima hora, com efeito, vêm os últimos, que, primeiros, recebem o denário da vida eterna. Todos os discípulos, pois, são tocados pelo Senhor; para que se faça a harmonia da cítara, todas as cordas bem estendidas respondem com voz consonante; pois se segue: Eles, porém, começaram a entristecer-se e a dizer-lhe um por um: Porventura eu? Um, porém, remisso e embebido do amor ao dinheiro, disse: “Porventura sou eu, Rabi?” como se lê em Mateus, cap. 27.
+
+@trecho Teofilato | sobre: Começaram a ficar tristes
+Começaram, porém, os outros discípulos a entristecer-se pela palavra do Senhor: pois, ainda que estivessem fora desta paixão, creem contudo mais nele, que conhece os corações de todos, do que em si mesmos.
+
+@ligacao
+Segue-se: Ele lhes disse: Um dos doze, que mete comigo a mão no prato.
+
+@trecho Beda | sobre: Um dos doze, que mete
+Judas, a saber, que, entristecidos os outros e retirando a mão, mete a mão no prato com o mestre: e porque antes dissera, Um de vós me entregará, e o traidor persevera no mal, acusa mais manifestamente; e contudo não designa o nome próprio.
+
+@trecho Jerônimo | no lugar citado
+Diz, porém, Um dos doze, como separado deles: com efeito, o lobo separa à parte a ovelha que toma. A ovelha que sai do redil fica exposta às mordidas do lobo. Judas, porém, nem na primeira nem na segunda vez repreendido, não retira o pé da traição: por isso se prediz a pena; para que, a quem a vergonha não vencera, os suplícios anunciados corrijam: e é isto o que se acrescenta: E o Filho do homem, de fato, vai, como está escrito dele.
+
+@trecho Teofilato | sobre: O Filho do homem vai
+Por isto que se diz, Vai, mostra-se que a morte de Cristo foi voluntária, e não necessária.
+
+@trecho Jerônimo | no lugar citado
+Mas porque muitos, como Judas, fazem o bem, mas de modo algum lhes aproveita, acrescenta-se com razão: Ai, porém, daquele homem por quem o Filho do homem será entregue.
+
+@trecho Beda | no mesmo lugar
+Mas também hoje, para sempre, ai daquele homem que, maligno, se aproxima da mesa do Senhor. Com efeito, aquele entrega, como exemplo aos judeus, o Filho do homem, não de fato aos judeus pecadores, mas contudo aos membros pecadores dele.
+
+@ligacao
+Segue-se: Bom lhe seria se não tivesse nascido aquele homem.
+
+@trecho Jerônimo | sobre: Melhor lhe seria
+A saber, ficando oculto no útero materno: melhor é, com efeito, não ser do que ser para os tormentos.
+
+@trecho Teofilato
+Quanto, com efeito, ao fim, melhor lhe teria sido o que existisse, se não se tornasse traidor; pois Deus o faz para as boas obras; mas, depois que chegou a tão grande malícia, melhor lhe teria sido se não tivesse nascido.
+
+@secao 6 | Vulgata Mc 14,22-25 | atual Mc 14,22-25 | Parma p. 419 (Evangelho), p. 423–424 (comentário)
+@evangelho
+E, enquanto eles comiam, tomou Jesus o pão, e, abençoando-o, partiu-o, e deu-lhes, e disse: Tomai, isto é o meu corpo. E, tomado o cálice, dando graças, deu-lhes; e beberam dele todos. E disse-lhes: Este é o meu sangue do novo testamento, que será derramado por muitos. Em verdade vos digo que já não beberei deste produto da videira até aquele dia em que o beba novo no reino de Deus.
+
+@trecho Beda | sobre o passo: Enquanto eles comiam, tomou Jesus
+Terminadas as solenidades da antiga Páscoa, passou à nova, para substituir, a saber, em lugar da carne e do sangue do cordeiro, o sacramento do seu corpo e sangue: por isso se diz: E, enquanto eles comiam, tomou Jesus o pão: para mostrar, a saber, que ele mesmo é aquele a quem o Senhor jurou no Sl 109: “Tu és sacerdote para sempre segundo a ordem de Melquisedec.”
+
+@ligacao
+Segue-se: E, abençoando-o, partiu-o.
+
+@trecho Teofilato | Mc 14, sobre o passo: Dando graças, partiu
+Isto é, dando graças, partiu: o que também nós fazemos, acrescentando orações.
+
+@trecho Beda
+Parte também ele mesmo o pão que estende aos discípulos, para mostrar que a fração do seu corpo não se dará sem a sua própria vontade ou providência; o qual também abençoou, porque a natureza humana que, prestes a padecer, assumiu, ele mesmo, junto com o Pai e o Espírito Santo, encheu com a graça do poder divino. Abençoou o pão e o partiu: porque se dignou submeter à morte o homem assumido de tal modo que mostrasse que nele estava o poder da imortalidade divina; e por isso ensinasse que ele havia de ser mais rapidamente ressuscitado da morte.
+
+@ligacao
+Segue-se: E deu-lhes, e disse: Tomai: isto é o meu corpo.
+
+@trecho Teofilato | sobre: Isto é o corpo
+Isto, a saber, que agora dou, e que agora tomais. O pão, porém, não é só figura do corpo de Cristo, mas se transmuda no próprio corpo de Cristo: pois o Senhor diz em Jo 6: “O pão que eu darei é a minha carne:” mas contudo a carne de Cristo não se vê, por causa da nossa fraqueza: o pão e o vinho, com efeito, são do nosso costume; se víssemos, porém, a carne e o sangue, não suportaríamos tomá-los. Por isso o Senhor, condescendendo com a nossa fraqueza, conserva as espécies do pão e do vinho: mas converte o pão e o vinho na verdade da carne e do sangue.
+
+@trecho Crisóstomo | no sermão da Paixão
+E agora também aquele Cristo está presente: o que ornou aquela mesa, ele mesmo também consagra esta. Com efeito, não é um homem que faz das coisas postas o corpo e o sangue de Cristo; mas aquele que por nós foi crucificado, Cristo. Pela boca do sacerdote são proferidas as palavras, e pelo poder de Deus e pela graça são consagradas. Com esta palavra que diz, Isto é o meu corpo, as coisas postas são consagradas: e assim como aquela voz que diz em Gn 1: “Crescei e multiplicai-vos, e enchei,” foi dita uma só vez, mas em todo tempo sente o efeito para a geração, operando a natureza; assim também esta voz foi dita uma só vez, mas por todas as mesas da Igreja até o dia de hoje e até a sua vinda dá firmeza ao sacrifício.
+
+@trecho Jerônimo | no lugar citado
+Misticamente, porém, o Senhor transfigura em pão o seu corpo, que é a Igreja presente, a qual é recebida na fé, é abençoada no número, é partida nas paixões, é dada nos exemplos, é tomada nas doutrinas, é formada em seu sangue no cálice, misturado de vinho e água: para que por um sejamos purgados das culpas, por outro remidos das penas. Com efeito, pelo sangue do cordeiro as casas são guardadas do golpe do anjo, e pela água do mar Vermelho são extintos os inimigos; os quais são os mistérios da Igreja de Cristo: por isso se segue: E, tomado o cálice, dando graças, deu-lhes: pela graça, com efeito, e não pelos méritos fomos salvos por Deus.
+
+@trecho Gregório | Morais, liv. 2 (sobre o passo: “Como aprouve ao Senhor, assim foi feito:” cap. 24, nos exemplares novos)
+Quando também se aproximava da paixão, diz-se que, tomado o pão, deu graças. Deu graças, pois, aquele que tomou sobre si os flagelos da iniquidade alheia; e quem nada mostrou digno de açoite, humildemente bendiz na paixão, para mostrar daqui o que cada um deve fazer no flagelo da culpa, se ele mesmo suporta com ânimo igual os flagelos da culpa alheia: para mostrar daqui também o que faz na correção o súdito, se, posto no flagelo, deu graças ao Pai, o igual.
+
+@trecho Beda | sobre: Este é o meu sangue
+Porque devemos permanecer nós em Cristo, e Cristo em nós, o vinho do cálice do Senhor mistura-se com água. Atestando, com efeito, João, as águas são povos; e não é lícito a ninguém oferecer nem só a água nem só o vinho, para que tal oblação não signifique que a cabeça deva ser separada dos membros, e nem aconteça poder Cristo padecer sem o amor da nossa redenção, ou sermos nós salvos e podermos ser oferecidos sem a paixão dele.
+
+@ligacao
+Segue-se: E beberam dele todos.
+
+@trecho Jerônimo | sobre: E beberam dele todos
+Embriaguez feliz, saciedade salutar, que, quanto mais copiosamente se toma, tanto mais se digna dar sobriedade à mente.
+
+@trecho Teofilato | no mesmo lugar
+Alguns dizem, porém, que Judas não foi participante dos mistérios, mas que saiu antes que o Senhor distribuísse os mistérios. Outros dizem também que lhe entregou daquele mistério.
+
+@trecho Crisóstomo | no sermão da Paixão
+Cristo, com efeito, oferecia o seu sangue ao que o vendeu, para que tivesse a remissão dos pecados, se contudo não tivesse querido ser ímpio.
+
+@trecho Jerônimo | no lugar citado
+Bebe, pois, Judas, mas não se sacia; nem extingue a sede do fogo eterno, porque toma indignamente os mistérios de Cristo. Há, com efeito, na Igreja os que o sacrifício não purifica, mas o pensamento insensato os conduz às culpas, os quais se misturaram aos lodosos fedores da crueldade.
+
+@trecho Crisóstomo | no sermão da Paixão
+Ninguém, pois, seja Judas na mesa do Senhor. Este sacrifício é alimento espiritual: pois assim como o alimento corporal, quando encontra o ventre ocupado por humores adversos, faz mais dano; assim é também este alimento espiritual: se encontra alguém manchado de malignidade, perde-o mais, não por sua natureza, mas pelo vício de quem o recebe. Pura seja, pois, a mente em tudo, pura a cogitação, porque também o sacrifício é puro.
+
+@ligacao
+Segue-se: E disse-lhes: Este é o meu sangue do novo testamento.
+
+@trecho Beda | no lugar citado
+Isto diz respeito à distinção do antigo testamento, que foi dedicado com sangue de bodes e de novilhos, dizendo o legislador ao aspergir: “Este é o sangue do testamento que Deus mandou a vós.”
+
+@ligacao
+Segue-se: Que será derramado por muitos.
+
+@trecho Jerônimo | no lugar citado
+Com efeito, não purifica a todos.
+
+@ligacao
+Segue-se: Em verdade vos digo que já não beberei do produto da videira até aquele dia, em que o beba novo no reino de Deus.
+
+@trecho Teofilato | sobre: Não beberei do fruto da videira
+Como se dissesse: Não beberei do vinho até a ressurreição: com efeito, chama reino a ressurreição, como se então tivesse reinado contra a morte. Depois da ressurreição, porém, bebe e come com os discípulos, mostrando que era o mesmo que padeceu. Bebe aquele novo, porém, isto é, de um modo novo e alheio: com efeito, não tinha corpo passível, necessitado de alimento, mas imortal e incorruptível. Deve-se entender, porém, também assim. A videira é o próprio Senhor, o produto da videira, os mistérios e o intelecto oculto; que gera ele mesmo, o que ensina ao homem a ciência. No reino de Deus, porém, isto é, no século futuro, beberá com os seus discípulos os mistérios e a sabedoria, ensinando-nos certas coisas novas, e revelando o que agora oculta.
+
+@trecho Beda | no mesmo lugar
+Ou de outro modo. Que a videira, ou a vinha do Senhor, foi chamada a sinagoga, o testemunha Isaías, cap. 5, dizendo: “A vinha do Senhor Sabaot é a casa de Israel.” Prestes, pois, a ir à paixão, o Senhor diz: Já não beberei do produto da videira; como se dissesse abertamente: Não me deleitarei mais com as cerimônias carnais da sinagoga, nas quais também estes ritos do cordeiro pascal tiveram lugar principal. Virá, com efeito, o tempo da minha ressurreição; virá aquele dia em que, posto no reino de Deus, isto é, elevado à glória da vida imortal, serei inundado de alegria convosco, pela salvação do mesmo povo, regenerado na fonte da graça espiritual.
+
+@trecho Jerônimo | no mesmo lugar
+Deve-se considerar, porém, que aqui o Senhor muda só o sacrifício, mas não muda o tempo, para que nós nunca façamos a ceia do Senhor antes da décima quarta lua. Quem faz na décima quarta a ressurreição, na undécima lua fará a ceia do Senhor; o que nunca foi feito no testamento antigo nem no novo.

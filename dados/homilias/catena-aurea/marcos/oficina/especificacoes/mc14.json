@@ -60,6 +60,36 @@
    "latim": "cumque suae mentis hospitio suscipere",
    "traducao": "e que procuram recebê-lo na hospedagem da sua mente",
    "nota": "D5, certo: «cumque» → «eumque» (Vivès «eumque»; o Arquivo traz «cumque»); traduzi «recebê-lo»."
+  },
+  {
+   "bloco": "secao 5 trecho 4",
+   "latim": "contristrari, et dicere ei singillatim",
+   "traducao": "entristecer-se e a dizer-lhe um por um",
+   "nota": "«contristrari» lido «contristari»; nenhuma testemunha foi achada com esta forma; ver G."
+  },
+  {
+   "bloco": "secao 5 trecho 4",
+   "latim": "et pecuniae amore madefactus, dixit. «Numquid ego sum",
+   "traducao": "embebido do amor ao dinheiro, disse: “Porventura sou eu",
+   "nota": "o ponto antes da fala entra como dois-pontos (lição do piloto); ver G."
+  },
+  {
+   "bloco": "secao 6 trecho 8",
+   "latim": "Hic est sanguinis meus",
+   "traducao": "Este é o meu sangue",
+   "nota": "indicação de Beda: «sanguinis» lido «sanguis»; o Arquivo e o Tesseract trazem «sanguinis»; ver G."
+  },
+  {
+   "bloco": "secao 6 trecho 7",
+   "latim": "in factum est",
+   "traducao": "assim foi feito",
+   "nota": "indicação de Gregório: o Arquivo, o Vivès e o Tesseract trazem «in factum est», e o Turim «ita factum est»; li «ita»; ver G."
+  },
+  {
+   "bloco": "secao 6 trecho 6",
+   "latim": "gratia enim et non meritis salvati sumus a Deo",
+   "traducao": "pela graça, com efeito, e não pelos méritos fomos salvos por Deus",
+   "nota": "falta pontuação antes de «gratia»; entra «:» depois de «deu-lhes»; ver G."
   }
  ],
  "erros_de_parma": [
