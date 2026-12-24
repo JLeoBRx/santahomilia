@@ -143,6 +143,7 @@ incompleto («Marc. 4, cap.») fica incompleto.
 | Pastor. | Regra pastoral |
 | contra Faustum | Contra Fausto |
 | de Civ. Dei | A Cidade de Deus |
+| de Operibus Monachorum | O trabalho dos monges |
 | in prooemio | no prólogo |
 | in princ. | no início |
 | prope princ. | perto do início |
@@ -159,6 +160,15 @@ incompleto («Marc. 4, cap.») fica incompleto.
 | ante med. | antes do meio |
 | non rem. a princ. | não longe do início |
 | parum a fine | pouco antes do fim |
+| paulo a princ., paul. a princ. | pouco depois do início |
+| par. ante med. | pouco antes do meio |
+| post med. | depois do meio |
+| inter princ. et medium | entre o início e o meio |
+| circa finem, circ. finem, prope finem | perto do fim |
+| non remote a fine | não longe do fim |
+| in fin. | no fim |
+| in initio, in principio | no início |
+| Comment., Commen. | Comentário |
 | ibidem | no mesmo lugar |
 | ubi supra | no lugar citado |
 | super X | sobre: X |
@@ -225,6 +235,12 @@ qual sou digno»).
 | dogma, dogmata | doutrina(s) |
 | denuntiare | declarar, anunciar (não «denunciar») |
 | commemorare, commemorationem facere | mencionar, fazer menção |
+| quidem | de fato («com efeito» fica para «enim») |
+| dominus com genitivo, como predicado («dominus sabbati») | senhor, com minúscula («senhor do sábado»); «o Senhor», absoluto, com maiúscula |
+| telonium, teloneum | coletoria |
+| telonearii | coletores |
+| vectigal | tributo («vectigal» quando a frase fala da própria palavra latina) |
+| sordes | imundícies |
 
 As linhas acrescentadas às tabelas das indicações e do glossário depois do piloto
 vêm da revisão do ciclo 1 (`oficina/revisao.md`): formas que o tradutor fixou ou

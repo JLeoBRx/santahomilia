@@ -54,11 +54,22 @@ responsável. As palavras são as do latim de trabalho (sem o cabeçalho).
 9. **«sequitur» que não introduz lema** («Marcus … Matthaeum sequitur») se traduz «segue», com o exame do aviso de fórmula.
 10. **Defeito de segmentação** (um trecho que começa no meio de uma frase, uma atribuição dentro de outro trecho, como «Theophylactus (Marc. 2, a medio)» em mc02): traduza os blocos como estão e faça a pergunta na parte G. Não mude a estrutura.
 
+## Lições do mc02 (valem desde o ciclo 2)
+
+1. **«quidem» é «de fato»**; «com efeito» fica para «enim» («Non quidem dixit» → «Não disse, de fato»; R-mc02-01, 16, 33).
+2. **Tempo depois de verbo principal no passado**: imperfeito do subjuntivo nas finais («Curou primeiro … para que trouxesse»; R-mc02-05). E o futuro do indicativo latino é futuro: «ad Christum adducar, audiamque … et relinquentur» é a principal da frase, não mais um «se» (R-mc02-07).
+3. **Concordância antes do sentido aparente**: «plerasque … debilitates» são muitas das debilidades, não muitos homens; «novi … testamenti» pode ser «do novo testamento»; «permanentes publicani» diz como vêm os publicanos (R-mc02-06, 14, 20).
+4. **Palavra que a frase nomeia como palavra fica na língua da frase**: «latine vectigal nominatur» → «em latim se chama vectigal» (R-mc02-09).
+5. **Regência portuguesa no lugar do dativo latino**: «caluniar os discípulos», «não é dominado pela Lei» (R-mc02-26, 32).
+6. **«et … et» é um par** («tanto … como», ou dois membros com «e»), não «também» (R-mc02-02, 21).
+7. **«senhor do sábado» com minúscula**: «dominus» com genitivo, como predicado; «o Senhor», absoluto, com maiúscula. Vale para o Evangelho e para os trechos que o repetem (R-mc02-29 a 31).
+8. **A testemunha citada tem de ser a que a busca mostra.** Três notas de mc02 diziam que uma edição «não foi achada» ou trazia outra forma, e Turim trazia a frase («decet», «et nune Christus», «sicut nune»). Cite só a testemunha em que a frase foi achada, com a forma achada; o que não foi achado, diga «não achado».
+9. **Rótulo do bloco**: a pergunta G-10 dizia «S2 trecho 14», e o bloco é a seção 2, trecho 11. Confira o rótulo com a lista do `medir-rascunho` antes de escrever a parte G.
+10. **Palavra que falta no latim** (uma frase sem verbo, uma oração sem a conjunção que o sentido pede): procure nas testemunhas, como na lição 4 do ciclo 1, e faça a pergunta na parte G com o que cada uma traz. Não acrescente a palavra na tradução: o latim é corrigido pelo revisor, com autorização do responsável.
+
 ## Próxima tarefa
 
-**Ciclo 1, continuação (tarefa 2-03): mc02 inteiro.** Antes, ler as «Lições do ciclo 1» acima. Depois, mc02 com as partes A a H; entregar e parar («Catena 2-03 (oficina): mc02 entregue para revisão (ciclo 1)»).
-
-Autorizado pelo responsável em 24/12/2026 («Autorizar ciclo 1»), com o ciclo.
+**Ciclo 1 concluído** (mc01, seções 5 a 13, e mc02, fechados pelo revisor em 24/12/2026). O ciclo 2 (mc03 a mc06) depende da aprovação do ciclo 1 e da autorização do responsável; antes dele, o responsável decide a correção das palavras perdidas no latim (ver a revisão de mc02, «Para o responsável»), que toca mc05. Até lá, o tradutor não começa nada.
 
 ## Revisões
 
@@ -172,3 +183,85 @@ Autorizado pelo responsável em 24/12/2026 («Autorizar ciclo 1»), com o ciclo.
 **Para o responsável (decidido).** A leitura achou seis defeitos de segmentação no latim de trabalho de todo o Marcos (Etapa 1): duas ligações que são continuação do trecho anterior (mc01, seção 9, ligação 1; e uma em mc07) e quatro atribuições a outro autor que ficaram dentro de um trecho (mc01, seção 13, trecho 13, «Theophylactus (…)» dentro de Beda; mc02, mc10, mc15). As palavras estão certas; a divisão em blocos, não, e no site o texto de Teofilato apareceria sob o nome de Beda. A tradução segue os blocos como estão. A correção da estrutura (dividir ou juntar os blocos, sem mudar palavra) depende da autorização do responsável.
 
 Decisão do responsável em 24/12/2026: «Corrigir os blocos agora». Feito na tarefa 1-05 (Etapa 1): comparadas todas as fronteiras de bloco com as edições, os casos eram 15 (`revisao/segmentacao.json`; `RELATORIO-ETAPA1.md`, seção 9). mc01 foi ajustado aos blocos novos sem mudar palavra; os rótulos citados acima nas correções e nas perguntas são os do tempo da revisão (a partir da seção 13, trecho 14, os trechos passaram um número adiante; a seção 9 perdeu a ligação 1). Para mc02 e os capítulos seguintes, o tradutor recebe o latim já corrigido: em mc02, dois trechos de Beda que tinham dentro «Chrysostomus» e «Theophylactus (Marc. 2, a medio)» estão agora divididos (S03 e S04).
+
+### Revisão do ciclo 1, mc02 — 2026-12-24
+
+**Entrega.** O tradutor entregou mc02 inteiro, numa entrega só (commit 7738cb7), e parou como mandam as instruções.
+
+**Verificações.** `medir-rascunho`: 66 blocos (4 Evangelhos, 59 trechos, 3 ligações), 0 erros, 3 avisos, os três examinados na especificação; `verificar-espec`: 0 problemas; `verificar-diario`: 0 citações fora dos textos (antes das correções); testes da Catena: 32 aprovados. A divisão corrigida na tarefa 1-05 (S03 e S04) está respeitada.
+
+**Leitura.** As quatro seções lidas ao lado do latim, bloco a bloco. A tradução é fiel e completa: nenhuma frase omitida nem acrescentada; as 54 dúvidas e as 8 entradas dos erros de Parma estão certas. O tradutor aplicou bem as lições do ciclo 1 (nenhum «isto é, a saber», Lei com maiúscula, indicações sem acréscimo). Os erros achados são de outro tipo: modo e tempo dos verbos (R-mc02-05, 07, 13, 25), concordâncias lidas pelo sentido aparente (R-mc02-06, 14, 20), «quidem» traduzido como «enim» (R-mc02-01, 16, 33), regência (R-mc02-04, 26, 32) e algumas palavras (R-mc02-10, 17, 19, 34). Três notas citavam mal o que as testemunhas trazem; o revisor as completou.
+
+**Veredito: APROVADO PARA FECHAMENTO**, com 35 correções aplicadas pelo revisor (`aplicar-revisao`), 4 dúvidas novas e 5 notas completadas na especificação. mc02 fechado pelo revisor no mesmo dia: `portugues/mc02.txt`, conferência em `revisao-traducao/mc02.json` (66 blocos, 0 erros), entrada completa no diário oficial. Com ele, o ciclo 1 está concluído e vai à avaliação do responsável.
+
+**Perguntas do tradutor (G).**
+
+- G-01: aceitas todas as formas; entram na tabela das indicações de TRADUCAO.md, com «paulo a princ.» e «paul. a princ.» → «pouco depois do início», como «parum a princ.». «a medio» fica «a partir do meio» (tabela).
+- G-02: aceita: «Mc 2 cap., a partir do meio», na ordem da edição (lição 5 do piloto).
+- G-03: aceita.
+- G-04: aceita: «O trabalho dos monges», título em português como os outros; entra na tabela.
+- G-05: confirmado: nenhum defeito novo de divisão em trechos em mc02. O revisor achou outro defeito do latim, de palavras perdidas (ver G-10 e «Para o responsável»).
+- G-06: aceitas: «coletoria», «coletores», «tributo»; «vectigal» fica em latim onde a frase fala da palavra (R-mc02-09). Entram no glossário.
+- G-07: aceitas. Em «sed si haec sublevetur virtus» a tradução fica; a nota (7) dos editores de Parma (Nicolai: «si haec subleventur, virtus intellectus») fica registrada, não seguida (D4).
+- G-08: aceitas: «salvação» (o trecho de Jerônimo é místico) e «orbe da terra».
+- G-09: aceita: «discipuli» (Turim; o trecho 3, de Agostinho, cita «discipuli»); registrada nas leituras pelo sentido.
+- G-10: aceita por ora (o bloco é a seção 2, trecho 11): sem «mas». A palavra está em Parma («peccatores,sed» no OCR novo; «peccatores, sed» no do archive.org) e em Turim; perdeu-se na geração do latim de trabalho. Ver «Para o responsável».
+- G-11: aceita.
+- G-12: aceitas.
+- G-13: aceita.
+- G-14: aceita a minúscula do Evangelho, estendida aos trechos que repetem o versículo ou o comentam (R-mc02-29 a 31); entra no glossário.
+- G-15: aceita: «tipo do corpo»; Turim traz «torporis», registrado no diário oficial («O que ficou como a edição dá»).
+
+**Para o responsável.** Ao conferir G-10, o revisor comparou todo o latim de Marcos com as testemunhas, palavra por palavra, e achou nove palavras perdidas: palavras que o OCR novo de Parma colou à pontuação ou partiu no fim da linha («peraquam», «peccatores,sed», «per,hane», «semper ora-», «obtulerunt^ori») e que a geração do texto deixou cair. Em cada caso o OCR do archive.org da mesma Parma e ao menos uma das outras edições trazem a palavra:
+
+| Capítulo | Como fica com a palavra |
+|---|---|
+| mc01 | «Nos quoque vox eadem docuit per aquam ablutionis» |
+| mc02 | «non quidem ut maneant peccatores, sed ut ad poenitentiam» |
+| mc05 | «ut restaurari posse non credant: ideoque» |
+| mc10 | «quem per hanc occasionem» |
+| mc11 | «valeant gloriam ejus agnoscere» |
+| mc13 | «quid faceremus, si finem sciremus?» |
+| mc14 | «consuetudo illi semper orare, formam nobis tradens» |
+| mc15 | «morti addicitur, ex eo jam mortuus computatur» |
+| mc15 | «spongiam plenam aceto, obtulerunt ori ejus» |
+
+A proposta é corrigir o latim antes do ciclo 2 (tarefa 1-06, pelo mesmo caminho da 1-05), vendo cada caso na imagem de Parma. A tradução de mc02 recebe então «mas»; a de mc01 não muda (já diz «ensinou que pela água»). Até a decisão, o latim e as traduções ficam como estão.
+
+**Correções aplicadas pelo revisor.**
+
+- **R-mc02-01** (secao 1 trecho 3): «Não disse, com efeito, a fé do paralítico» → «Não disse, de fato, a fé do paralítico». «Non quidem dixit»: «quidem» é «de fato»; «com efeito» fica para «enim» (glossário).
+- **R-mc02-02** (secao 1 trecho 8): «embora creiam que Cristo é também Deus, e pode perdoar o pecado» → «embora creiam que o Cristo é Deus, e pode perdoar o pecado». «Christum et Deum esse, et peccatum dimittere posse»: «et … et» é «tanto … como», não «também»; «Christum» é o Cristo esperado, como na oração seguinte («que Jesus seja o Cristo»).
+- **R-mc02-03** (secao 1 trecho 8): «que, embora vencidos pelas palavras do Evangelho não ousem negar» → «que, embora, vencidos pelas palavras do Evangelho, não ousem negar». O particípio «Evangelii verbis devicti» fica entre vírgulas, para não se ler «do Evangelho não ousem» seguido.
+- **R-mc02-04** (secao 1 trecho 9): «e não teria refugiado no invisível» → «e não se teria refugiado no invisível». «ad invisibile refugisset»: em português o verbo é pronominal («refugiar-se»).
+- **R-mc02-05** (secao 1 trecho 13): «para que, quando os incrédulos tiverem duvidado, então traga a obra ao meio, para que a palavra seja confirmada pela obra, e pelo manifesto seja mostrado o oculto» → «para que, quando os incrédulos tivessem duvidado, então trouxesse a obra ao meio, para que a palavra fosse confirmada pela obra, e pelo manifesto fosse mostrado o oculto». O verbo principal é passado («Curou primeiro»): o português pede o imperfeito do subjuntivo nas finais e o mais-que-perfeito na temporal (lição de tempo e modo).
+- **R-mc02-06** (secao 1 trecho 14): «sobrevêm a muitos as debilidades dos corpos» → «sobrevêm muitas das debilidades dos corpos». «plerasque evenire corporum debilitates»: «plerasque» concorda com «debilitates»; não são «muitos» homens, são muitas das debilidades.
+- **R-mc02-07** (secao 1 trecho 18): «e for levantado pelos quatro evangelistas, for levado a Cristo, e ouvir então, Filho, e me forem deixados os pecados» → «e for levantado pelos quatro evangelistas, serei levado a Cristo, e ouvirei então, Filho, e me serão deixados os pecados». «ad Christum adducar, audiamque tunc … et relinquentur mihi peccata»: «relinquentur» é futuro do indicativo, e com ele «adducar» e «audiam» formam a principal; a frase ficava sem principal.
+- **R-mc02-08** (secao 2 evangelho): «estando ele à mesa em casa dele» → «estando à mesa em casa dele». «cum accumberet» não diz o sujeito; o Evangelho fica sem o acréscimo, e o trecho 8 o diz com «scilicet Jesus» («a saber, Jesus»).
+- **R-mc02-09** (secao 2 trecho 4): «em latim se chama tributo» → «em latim se chama vectigal». «latine vectigal nominatur»: a frase fala da palavra latina; traduzida, ficava falsa («em latim se chama tributo»). O sentido de «vectigal» já está dito antes («dos tributos»).
+- **R-mc02-10** (secao 2 trecho 6): «quem costumava tomar o alheio» → «quem costumava arrebatar o alheio». «rapere solebat aliena»: «rapere» é arrebatar, não só tomar.
+- **R-mc02-11** (secao 2 trecho 7): «Assim, Levi, que se interpreta» → «Assim, pois, Levi, que se interpreta». «Sic ergo Levi»: faltava o «ergo».
+- **R-mc02-12** (secao 2 trecho 9): «os lucros deste século, são chamados pelo mesmo nome» → «os lucros deste século são chamados pelo mesmo nome». Sem vírgula entre o sujeito e o verbo (lição do ciclo 1), embora o latim a tenha («sectantur, eodem vocabulo censentur»).
+- **R-mc02-13** (secao 2 trecho 9): «achou lugar de penitência» → «tinha achado lugar de penitência». «Viderant … locum invenisse poenitentiae»: o infinitivo perfeito depois do mais-que-perfeito é anterior a ele.
+- **R-mc02-14** (secao 2 trecho 9): «E os publicanos que permanecem nos antigos vícios não vêm a Jesus» → «E os publicanos não vêm a Jesus permanecendo nos antigos vícios». «Neque … in pristinis vitiis permanentes publicani veniunt ad Jesum … sed poenitentiam agentes»: «permanentes» e «agentes» dizem como vêm os publicanos; não são dois grupos de publicanos.
+- **R-mc02-15** (secao 2 trecho 9): «como o declara a palavra do evangelista que segue» → «como o indica o discurso do evangelista que segue». «ut sequens Evangelistae sermo designat»: «sermo» é «discurso» (glossário; «palavra» é «verbum»), e «designat» é «indica» («declarar» fica para «denuntiare»).
+- **R-mc02-16** (secao 2 trecho 11): «não, com efeito, para que permaneçam pecadores» → «não, de fato, para que permaneçam pecadores». «non quidem ut maneant»: «quidem» é «de fato» (glossário).
+- **R-mc02-17** (secao 3 evangelho): «Ninguém põe remendo de pano cru em veste velha» → «Ninguém cose remendo de pano cru em veste velha». «assuit» é coser; o trecho 15 já diz «coser pano novo» («novum pannum assuere»). «Põe» fica para «mittit» (o vinho).
+- **R-mc02-18** (secao 3 ligacao 2): «Ninguém põe remendo de pano cru, isto é, novo» → «Ninguém cose remendo de pano cru, isto é, novo». O mesmo lema, como no Evangelho (R-mc02-17).
+- **R-mc02-19** (secao 3 trecho 4): «mostrando-se zelosos de ciúme contra Cristo» → «mostrando-se ciumentos contra Cristo». «zelotype se habentes» é uma ideia só; «zelosos de ciúme» a dizia duas vezes.
+- **R-mc02-20** (secao 3 trecho 12): «Porque estes são novos pregadores do testamento» → «Porque estes são pregadores do novo testamento». «hi novi praedicatores testamenti»: «novi» lido com «testamenti» (genitivo), pela oposição que segue com as «leis velhas» e os «velhos costumes»; registrado em dúvida.
+- **R-mc02-21** (secao 3 trecho 15): «porque, se isto se faz, também a doutrina se rasga» → «porque, se isto se faz, a doutrina se rasga». «et doctrina scinditur, et non convenit»: o primeiro «et» abre o par «et … et», não é «também».
+- **R-mc02-22** (secao 4 trecho 2): «Lemos também nos seguintes que» → «Lemos também no que se segue que». «in sequentibus»: «nos seguintes» ficava sem substantivo.
+- **R-mc02-23** (secao 4 trecho 2): «nem sequer tinham espaço para comer» → «nem sequer tinham tempo para comer». «nec manducandi quidem spatium habebant» (Mc 6,31): «spatium» é aqui de tempo.
+- **R-mc02-24** (secao 4 trecho 4): «que ninguém tivesse por ladrão em seus campos» → «que ninguém detivesse como ladrão em seus campos». «furem nullus teneret»: «tenere furem» é deter o ladrão, como mostra o que segue («liberum, impunitumque abire sineret»).
+- **R-mc02-25** (secao 4 trecho 4): «deixava-o partir livre e impune» → «deixasse-o partir livre e impune». «abire sineret»: subjuntivo, ainda dentro do preceito («praeceptum est ut»), não um fato narrado.
+- **R-mc02-26** (secao 4 trecho 4): «por isso, aos discípulos do Senhor que colhiam espigas, os judeus caluniaram antes pelo sábado que pelo furto.» → «por isso também os judeus caluniaram os discípulos do Senhor que colhiam espigas antes pelo sábado que pelo furto.». «unde etiam»: faltava o «etiam»; e «caluniar» pede objeto direto (o dativo latino «vellentibus discipulis» não passa como «aos discípulos»).
+- **R-mc02-27** (secao 4 trecho 7): «Abimelec, a saber, príncipe dos sacerdotes, e Abiatar seu filho» → «a saber, Abimelec, príncipe dos sacerdotes, e Abiatar, seu filho». «Abimelech videlicet princeps sacerdotum, et Abiathar filius ejus»: «videlicet» explica «ambos», não «príncipe»; posto antes dos dois nomes.
+- **R-mc02-28** (secao 4 trecho 7): «Maior é, com efeito, o cuidado com a saúde e a vida do homem do que a guarda do sábado que se deve prestar» → «Maior é, com efeito, o cuidado que se deve prestar à saúde e à vida do homem do que à guarda do sábado». «Major enim est cura sanitati, et vitae hominis quam custodia sabbati adhibendae»: o gerundivo é o cuidado a prestar à saúde e à vida, mais que à guarda do sábado; «que se deve prestar» ficava solto no fim.
+- **R-mc02-29** (secao 4 trecho 7): «Portanto Senhor é o Filho do homem também do sábado» → «Portanto senhor é o Filho do homem também do sábado». O mesmo lema do Evangelho, que diz «senhor»: «dominus» com genitivo, como predicado («senhor do sábado»), fica em minúscula; «o Senhor» absoluto, em maiúscula (glossário).
+- **R-mc02-30** (secao 4 trecho 7): «verdadeiro rei e Sacerdote, e Senhor do sábado» → «verdadeiro rei e sacerdote, e senhor do sábado». Mesma regra de R-mc02-29; «sacerdote» em minúscula como «rei», ao lado dele.
+- **R-mc02-31** (secao 4 trecho 8): «Chama-se a si mesmo propriamente Senhor do sábado» → «Chama-se a si mesmo propriamente senhor do sábado». Mesma regra de R-mc02-29.
+- **R-mc02-32** (secao 4 trecho 8): «Ao legislador e senhor, porém, a Lei não domina» → «O legislador e senhor, porém, não é dominado pela Lei». «Legis autem latori, et domino lex non dominatur»: «dominar» é transitivo em português; o dativo latino não passa como «ao legislador».
+- **R-mc02-33** (secao 4 trecho 8): «A Lei é dada, com efeito, aos fracos» → «A Lei é dada, de fato, aos fracos». «Infirmis quidem datur lex»: «quidem» é «de fato» (glossário).
+- **R-mc02-34** (secao 4 trecho 9): «purificado das sórdidas dos vícios» → «purificado das imundícies dos vícios». «a sordibus vitiorum»: «sordes» é substantivo (imundícies); «sórdidas» é adjetivo.
+- **R-mc02-35** (secao 4 trecho 11): «Mas esta refeição das mentes desagrada aos insensatos, mas é aprovada pelo Senhor.» → «Esta refeição das mentes, porém, desagrada aos insensatos, mas é aprovada pelo Senhor.». «Verum … sed»: dois «mas» seguidos; o primeiro fica «porém».

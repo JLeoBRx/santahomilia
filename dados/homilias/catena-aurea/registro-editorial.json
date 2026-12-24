@@ -142,13 +142,13 @@
     {
      "id": "2-03",
      "titulo": "Lotes de tradução (mc01, seções 5 a 13, a mc16), com revisão e correções aplicadas pelo revisor",
-     "estado": "ciclo 1 em curso: mc01 fechado pelo revisor; mc02 com o tradutor",
+     "estado": "ciclo 1 concluído pelo revisor (mc01 e mc02 fechados); aguarda a aprovação do responsável",
      "plano": "marcos/oficina/revisao.md, «Plano dos lotes»: ciclo 1, mc01 (seções 5 a 13) e mc02 (calibragem); ciclo 2, mc03 a mc06; ciclo 3, mc07 a mc10; ciclo 4, mc11 a mc14; ciclo 5, mc15 e mc16. Cada lote depende da autorização do responsável.",
      "ciclos": [
       {
        "ciclo": 1,
        "capitulos": "mc01 (seções 5 a 13) e mc02",
-       "estado": "em curso: mc01 (seções 5 a 13) entregue, revisto e fechado; mc02 com o tradutor",
+       "estado": "concluído pelo revisor: mc01 (seções 5 a 13) e mc02 entregues, revistos e fechados; aguarda a aprovação do responsável",
        "autorizacao": "«Autorizar ciclo 1», resposta do responsável, em 24/12/2026 (UTC), à pergunta «Autoriza o ciclo 1 (mc01, seções 5 a 13, e mc02) e envia o prompt ao tradutor?»",
        "entregas": [
         {
@@ -158,13 +158,20 @@
          "fechamento": "2026-12-24: marcos/portugues/mc01.txt; conferência em marcos/revisao-traducao/mc01.json (165 blocos, 0 erros, 1 aviso examinado; 61 mudanças, 170 dúvidas, 11 erros de Parma); entrada completa no diário oficial (marcos/DIARIO-DA-TRADUCAO.md)",
          "para_o_responsavel": "Seis defeitos de segmentação achados no latim de trabalho (Etapa 1): duas ligações que continuam o trecho anterior (mc01, seção 9, ligação 1; uma em mc07) e quatro atribuições a outro autor dentro de um trecho (mc01, seção 13, trecho 13; mc02; mc10; mc15). As palavras estão certas; a divisão em blocos, não. A tradução segue os blocos como estão; a correção da estrutura depende de autorização do responsável. Decidido pelo responsável em 24/12/2026 («Corrigir os blocos agora»): corrigidos na tarefa 1-05 (15 casos ao todo, depois da comparação de todas as fronteiras com as edições).",
          "ajuste_depois_da_1_05": "mc01 ajustado aos blocos novos sem mudar palavra: a ligação 1 da seção 9 juntada ao trecho 2 de Crisóstomo; o trecho 13 da seção 13 dividido, com o novo trecho 14 de Teofilato (os trechos seguintes da seção 13 passam um número adiante). Especificação com os rótulos novos e duas mudanças da tarefa 1-05; conferência registrada de novo (165 blocos, 0 erros)."
+        },
+        {
+         "capitulo": "mc02",
+         "entregue": "2026-12-24, pelo tradutor da oficina (commit 7738cb7: rascunho, especificação e diário de trabalho em marcos/oficina/)",
+         "revisao": "2026-12-24, pelo revisor: APROVADO PARA FECHAMENTO com 35 correções (R-mc02-01 a R-mc02-35) aplicadas pelo revisor com «aplicar-revisao»; perguntas G-01 a G-15 decididas; 4 dúvidas novas e 5 notas completadas pelo revisor, das quais 3 corrigem a testemunha citada; lições do mc02 para o ciclo 2 (marcos/oficina/revisao.md)",
+         "fechamento": "2026-12-24: marcos/portugues/mc02.txt; conferência em marcos/revisao-traducao/mc02.json (66 blocos, 0 erros, 3 avisos examinados; 43 mudanças, 58 dúvidas, 8 erros de Parma); entrada completa no diário oficial (marcos/DIARIO-DA-TRADUCAO.md)",
+         "para_o_responsavel": "Nove palavras perdidas no latim de trabalho (Etapa 1), achadas pelo revisor ao conferir a pergunta G-10: palavras coladas à pontuação ou partidas no fim da linha no OCR novo de Parma («peraquam», «peccatores,sed», «per,hane», «semper ora-», «obtulerunt^ori») que a geração do texto deixou cair. Em cada caso o OCR do archive.org da mesma Parma e ao menos uma das outras edições (Vivès, Turim) trazem a palavra: mc01 «docuit per aquam»; mc02 «peccatores, sed ut»; mc05 «posse non credant»; mc10 «quem per hanc occasionem»; mc11 «gloriam ejus agnoscere»; mc13 «quid faceremus, si finem sciremus»; mc14 «illi semper orare»; mc15 «morti addicitur, ex eo jam»; mc15 «obtulerunt ori ejus». Proposta: corrigir o latim antes do ciclo 2 (tarefa 1-06, como a 1-05), com cada caso visto na imagem de Parma; a tradução de mc02 recebe então «mas», e a de mc01 não muda (já diz «pela água»). Depende de autorização do responsável."
         }
        ]
       }
      ]
     }
    ],
-   "pendente_do_responsavel": "Avaliar a revisão de mc01 (ciclo 1) e a correção da divisão em trechos (tarefa 1-05). O ciclo 1 continua com mc02 no tradutor, já autorizado."
+   "pendente_do_responsavel": "Avaliar a revisão do ciclo 1 (mc01 e mc02, fechados pelo revisor) e aprová-lo; decidir a correção das nove palavras perdidas no latim de trabalho (proposta de tarefa 1-06); autorizar o ciclo 2 (mc03 a mc06)."
   },
   "etapa_3": {
    "titulo": "Integração ao site e distribuição pelos versículos",
