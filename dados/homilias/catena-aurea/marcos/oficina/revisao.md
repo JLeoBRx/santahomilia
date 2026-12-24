@@ -69,7 +69,12 @@ responsável. As palavras são as do latim de trabalho (sem o cabeçalho).
 
 ## Próxima tarefa
 
-**Ciclo 1 concluído** (mc01, seções 5 a 13, e mc02, fechados pelo revisor em 24/12/2026). O ciclo 2 (mc03 a mc06) depende da aprovação do ciclo 1 e da autorização do responsável; antes dele, o responsável decide a correção das palavras perdidas no latim (ver a revisão de mc02, «Para o responsável»), que toca mc05. Até lá, o tradutor não começa nada.
+**Ciclo 2 (tarefa 2-03): mc03, mc04, mc05 e mc06**, cerca de 21.400 palavras latinas. Autorizado pelo responsável em 24/12/2026 («Aprovar os três»), com a aprovação do ciclo 1.
+
+1. Leia as «Lições do ciclo 1» e as «Lições do mc02» acima; valem para todo o lote.
+2. O latim de mc05 recebeu na tarefa 1-06 uma palavra que a votação tinha perdido («ut restaurari posse non credant: ideoque»; `revisao/palavras-repostas.json`). Use o latim como está em `latim/`.
+3. Traduza os quatro capítulos na ordem, cada um completo (rascunho, especificação, seção do diário com as partes A a H; verificações em 0; testes; commit e push), sem parar entre eles (INSTRUCOES-TRADUTOR.md, seção 11). Nos capítulos grandes, commits intermediários com `@parcial`.
+4. No fim: «Catena 2-03 (oficina): lote mc03 a mc06 entregue para revisão (ciclo 2)», push, e pare.
 
 ## Revisões
 
@@ -192,7 +197,7 @@ Decisão do responsável em 24/12/2026: «Corrigir os blocos agora». Feito na t
 
 **Leitura.** As quatro seções lidas ao lado do latim, bloco a bloco. A tradução é fiel e completa: nenhuma frase omitida nem acrescentada; as 54 dúvidas e as 8 entradas dos erros de Parma estão certas. O tradutor aplicou bem as lições do ciclo 1 (nenhum «isto é, a saber», Lei com maiúscula, indicações sem acréscimo). Os erros achados são de outro tipo: modo e tempo dos verbos (R-mc02-05, 07, 13, 25), concordâncias lidas pelo sentido aparente (R-mc02-06, 14, 20), «quidem» traduzido como «enim» (R-mc02-01, 16, 33), regência (R-mc02-04, 26, 32) e algumas palavras (R-mc02-10, 17, 19, 34). Três notas citavam mal o que as testemunhas trazem; o revisor as completou.
 
-**Veredito: APROVADO PARA FECHAMENTO**, com 35 correções aplicadas pelo revisor (`aplicar-revisao`), 4 dúvidas novas e 5 notas completadas na especificação. mc02 fechado pelo revisor no mesmo dia: `portugues/mc02.txt`, conferência em `revisao-traducao/mc02.json` (66 blocos, 0 erros), entrada completa no diário oficial. Com ele, o ciclo 1 está concluído e vai à avaliação do responsável.
+**Veredito: APROVADO PARA FECHAMENTO**, com 35 correções aplicadas pelo revisor (`aplicar-revisao`), 4 dúvidas novas e 5 notas completadas na especificação. mc02 fechado pelo revisor no mesmo dia: `portugues/mc02.txt`, conferência em `revisao-traducao/mc02.json` (66 blocos, 0 erros), entrada completa no diário oficial. Com ele, o ciclo 1 está concluído e vai à avaliação do responsável. Aprovado pelo responsável em 24/12/2026 («Aprovar os três»), com a correção do latim (tarefa 1-06) e o ciclo 2.
 
 **Perguntas do tradutor (G).**
 
@@ -205,14 +210,14 @@ Decisão do responsável em 24/12/2026: «Corrigir os blocos agora». Feito na t
 - G-07: aceitas. Em «sed si haec sublevetur virtus» a tradução fica; a nota (7) dos editores de Parma (Nicolai: «si haec subleventur, virtus intellectus») fica registrada, não seguida (D4).
 - G-08: aceitas: «salvação» (o trecho de Jerônimo é místico) e «orbe da terra».
 - G-09: aceita: «discipuli» (Turim; o trecho 3, de Agostinho, cita «discipuli»); registrada nas leituras pelo sentido.
-- G-10: aceita por ora (o bloco é a seção 2, trecho 11): sem «mas». A palavra está em Parma («peccatores,sed» no OCR novo; «peccatores, sed» no do archive.org) e em Turim; perdeu-se na geração do latim de trabalho. Ver «Para o responsável».
+- G-10: aceita por ora (o bloco é a seção 2, trecho 11): sem «mas». A palavra está em Parma («peccatores,sed» no OCR novo; «peccatores, sed» no do archive.org) e em Turim; perdeu-se na geração do latim de trabalho. Ver «Para o responsável». Depois da decisão do responsável, o «sed» foi reposto no latim (tarefa 1-06, P02) e a tradução recebeu «mas».
 - G-11: aceita.
 - G-12: aceitas.
 - G-13: aceita.
 - G-14: aceita a minúscula do Evangelho, estendida aos trechos que repetem o versículo ou o comentam (R-mc02-29 a 31); entra no glossário.
 - G-15: aceita: «tipo do corpo»; Turim traz «torporis», registrado no diário oficial («O que ficou como a edição dá»).
 
-**Para o responsável.** Ao conferir G-10, o revisor comparou todo o latim de Marcos com as testemunhas, palavra por palavra, e achou nove palavras perdidas: palavras que o OCR novo de Parma colou à pontuação ou partiu no fim da linha («peraquam», «peccatores,sed», «per,hane», «semper ora-», «obtulerunt^ori») e que a geração do texto deixou cair. Em cada caso o OCR do archive.org da mesma Parma e ao menos uma das outras edições trazem a palavra:
+**Para o responsável (decidido).** Ao conferir G-10, o revisor comparou todo o latim de Marcos com as testemunhas, palavra por palavra, e achou nove palavras perdidas: palavras que o OCR novo de Parma colou à pontuação ou partiu no fim da linha («peraquam», «peccatores,sed», «per,hane», «semper ora-», «obtulerunt^ori») e que a geração do texto deixou cair. Em cada caso o OCR do archive.org da mesma Parma e ao menos uma das outras edições trazem a palavra:
 
 | Capítulo | Como fica com a palavra |
 |---|---|
@@ -227,6 +232,8 @@ Decisão do responsável em 24/12/2026: «Corrigir os blocos agora». Feito na t
 | mc15 | «spongiam plenam aceto, obtulerunt ori ejus» |
 
 A proposta é corrigir o latim antes do ciclo 2 (tarefa 1-06, pelo mesmo caminho da 1-05), vendo cada caso na imagem de Parma. A tradução de mc02 recebe então «mas»; a de mc01 não muda (já diz «ensinou que pela água»). Até a decisão, o latim e as traduções ficam como estão.
+
+Decidido pelo responsável em 24/12/2026 («Aprovar os três»): as nove palavras foram vistas na imagem de Parma (em todas, a palavra está impressa) e repostas no latim na tarefa 1-06 (`revisao/palavras-repostas.json`, P01 a P09; RELATORIO-ETAPA1.md, seção 10). mc02 recebeu «mas»; mc01 não mudou. As duas conferências foram registradas de novo.
 
 **Correções aplicadas pelo revisor.**
 
