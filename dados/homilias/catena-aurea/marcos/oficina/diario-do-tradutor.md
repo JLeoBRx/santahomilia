@@ -2005,3 +2005,288 @@ Leituras pelo sentido (com o que cada testemunha traz):
 - Só escrevi em `oficina/` (rascunhos/mc05.txt, especificacoes/mc05.json e este diário). Não toquei em latim/, fontes/, portugues/, revisao/, revisao-traducao/ nem nos documentos do projeto.
 - Commit de entrega: ver a mensagem do commit «Catena 2-03 (oficina): mc05 entregue para revisão (ciclo 2)».
 Entregue para revisão.
+
+## mc06 — capítulo 6 (ciclo 2)
+
+### A. Ficha
+
+- capítulo 6, Parma p. 368–375; 8 seções (Mc 6,1-6; 6,6-13; 6,14-16; 6,17-29; 6,30-34; 6,35-44; 6,45-52; 6,53-56); 127 blocos de texto: 8 Evangelhos, 103 trechos e 16 ligações.
+- Entrega única, sem @parcial: as oito seções foram traduzidas na ordem, de uma vez.
+- Latim de trabalho como está depois da tarefa 1-06; nenhuma das nove palavras repostas está em mc06.
+- Regras aplicadas: as lições do ciclo 1 e as do mc02; os textos fechados de mc01 e mc02 em portugues/ e os rascunhos entregues de mc03, mc04 e mc05 serviram de precedente.
+- O Oxford 1841–45 (inglês) não foi consultado; nenhuma tradução moderna foi consultada.
+
+### B. Log, seção a seção
+
+#### Seção 1 (Mc 6,1-6)
+
+- mc06-s1-01 | vocabulário | LA: «Nonne hic est faber filius Mariae» | PT: «Não é este o carpinteiro, filho de Maria» | «faber» → «carpinteiro» (sentido de Mc 6,3); «Nonne» → «Não é … ?» com ponto de interrogação como no latim. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc06-s1-02 | vocabulário | LA: «Sed quanta Nazaraeorum caecitas» | PT: «Mas quanta cegueira a dos nazarenos» | «Nazaraeorum» → «nazarenos» (gentílico, minúscula); «caecitas» → «cegueira». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc06-s1-03 | erro de Parma | LA: «pauca ihi signa fecit» | PT: «fez ali poucos sinais» | «ihi» → «ibi» (D5, l385:351:3607; o mesmo trecho traz «ibi fierent» logo depois): «ali». | precedente: nenhum (grep específico não feito; ver E) | confiança: alta
+- mc06-s1-04 | referência | LA: «1 Reg. 25: «Quis est filius Isai?»» | PT: «1Rs 25: “Quem é o filho de Jessé?”» | «1 Reg.» → «1Rs»; «Isai» → «Jessé»; sem precedente em portugues/; referência não conferida contra um texto bíblico. | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- mc06-s1-05 | referência | LA: «Deut. 18» | PT: «Dt 18» | «Deut.» → «Dt»; sem precedente; referência não conferida. | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- mc06-s1-06 | fórmula | LA: «Sequitur: Nonne hic est faber filius Mariae?» | PT: «Segue-se: Não é este o carpinteiro, filho de Maria?» | «Sequitur:» que introduz lema → «Segue-se:». | precedente: mc01 (conferido: grep -n "Segue-se:" portugues/mc01.txt → linha 49) | confiança: alta
+- mc06-s1-07 | indicação | LA: «(Marc. 6, in princ. Comment.).» | PT: «Mc 6, no início do Comentário» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Mc 6, no início do Comentário" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s1-08 | indicação | LA: «(cap. 23 in Marc. in princ.).» | PT: «cap. 23 sobre Marcos, no início» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 23 sobre Marcos, no início" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s1-09 | indicação | LA: «de cons. Evang. (lib. 2, cap. 24).» | PT: «Harmonia dos evangelistas, liv. 2, cap. 24» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: mc05 (conferido: grep -n "Harmonia dos evangelistas, liv. 2, cap. 24" oficina/rascunhos/mc05.txt → linha 23) | confiança: média
+- mc06-s1-10 | indicação | LA: «(in princ. Comment. in cap. 6 Marc.).» | PT: «no início do Comentário ao cap. 6 de Marcos» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "no início do Comentário ao cap. 6 de Marcos" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s1-11 | indicação | LA: «(circ. princ. Comment. ad cap. 6 Marci).» | PT: «perto do início do Comentário ao cap. 6 de Marcos» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "perto do início do Comentário ao cap. 6 de Marcos" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s1-12 | indicação | LA: «(Marc. 6, super Non est Propheta).» | PT: «Mc 6, sobre: Não há profeta» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Mc 6, sobre: Não há profeta" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s1-13 | indicação | LA: «(cap. 23, a med.).» | PT: «cap. 23, a partir do meio» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 23, a partir do meio" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+
+#### Seção 2 (Mc 6,6-13)
+
+- mc06-s2-01 | vocabulário | LA: «in testimonium illis» | PT: «em testemunho para eles» | «illis» (dativo) → «para eles»; alternativa «contra eles» (ver G). | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- mc06-s2-02 | vocabulário | LA: «Et circuibat castella in circuitu docens» | PT: «E percorria os povoados à roda, ensinando» | «castella» → «povoados»; «circuitu» → «em volta». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc06-s2-03 | vocabulário | LA: «sed verbum Dei in vicis abjectis et vilibus seminare» | PT: «a semear a palavra de Deus nas aldeias humildes e vis» | «vicis» → «aldeias» (distinto de «castella» → «povoados»). | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc06-s2-04 | vocabulário | LA: «neque in zona aes» | PT: «nem dinheiro na cinta» | «aes» → «dinheiro» (sentido: moeda de bronze); ver G. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc06-s2-05 | erro de Parma | LA: «et ne indueruntur duabus tunicis» | PT: «e que não se vestissem com duas túnicas» | «indueruntur» → «induerentur» (D5, l384:1224:1847; a segunda ocorrência do Comentário traz «induerentur»): «não se vestissem». | precedente: nenhum (grep específico não feito; ver E) | confiança: alta
+- mc06-s2-06 | leitura pelo sentido | LA: «Allegorice autem perperam onera saeculi» | PT: «Alegoricamente, porém, pelo alforje designam-se os fardos do século» | «perperam» → «per peram» («pelo alforje»); Vivès e Tesseract trazem a mesma forma «perperam»; nenhuma testemunha traz «per peram». | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- mc06-s2-07 | vocabulário | LA: «et ungebant oleos multos aegrotos» | PT: «e ungiam com óleo muitos enfermos» | «oleos» → «com óleo» (lido «oleo»); ver G. | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- mc06-s2-08 | vocabulário | LA: «tamquam pulvis peccatorum praedicantium convertatur in ipsum» | PT: «ou como o pó dos pecados dos pregadores se converta sobre ele mesmo» | «pulvis peccatorum praedicantium» → «o pó dos pecados dos pregadores»; ver G. | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- mc06-s2-09 | vocabulário | LA: «Vel aliter. Matthaeus et Lucas non calceamenta» | PT: «Ou de outro modo. Mateus e Lucas não permitem que se levem calçados» | «Vel aliter» → «Ou de outro modo»; «permittit» (singular) com sujeito duplo → «permitem»; ver G. | precedente: mc01 (conferido: grep -n "Ou de outro modo" portugues/mc01.txt → linha 34) | confiança: média
+- mc06-s2-10 | vocabulário | LA: «Hoc etiam eis Dominus praecepit» | PT: «Isto também o Senhor lhes mandou» | «praecepit» → «mandou». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc06-s2-11 | vocabulário | LA: «per aes in zona» | PT: «pelo dinheiro na cinta» | «aes in zona» → «dinheiro no cinto». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc06-s2-12 | vocabulário | LA: «Si autem plures quam duos misisset, non esset sufficiens numerus» | PT: «Se, porém, tivesse enviado mais que dois, não seria suficiente o número» | «non esset» → «não seria» (imperfeito do subjuntivo depois de passado). | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- mc06-s2-13 | indicação | LA: «(Marc. 6, sup. Obambulabat per vicos).» | PT: «Mc 6, sobre: Percorria as aldeias» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Mc 6, sobre: Percorria as aldeias" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s2-14 | indicação | LA: «(cap. 24 in Marc. in princ.).» | PT: «cap. 24 sobre Marcos, no início» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 24 sobre Marcos, no início" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s2-15 | indicação | LA: «(Matth. 6, sup. Coepit eos mittere binos).» | PT: «Mt 6, sobre: Começou a enviá-los de dois em dois» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Mt 6, sobre: Começou a enviá-los de dois em dois" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s2-16 | indicação | LA: «(in homil. 17 in Evang.).» | PT: «hom. 17 sobre os Evangelhos» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "hom. 17 sobre os Evangelhos" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s2-17 | indicação | LA: «(cap. 24 in Marc. non procul a prine.).» | PT: «cap. 24 sobre Marcos, não longe do início» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 24 sobre Marcos, não longe do início" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s2-18 | indicação | LA: «(Marc. 6 sup. Et praecepit eis).» | PT: «Mc 6, sobre: E mandou-lhes» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Mc 6, sobre: E mandou-lhes" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s2-19 | indicação | LA: «de conc. Evang. (lib. 2, cap. 30).» | PT: «Harmonia dos evangelistas, liv. 2, cap. 30» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Harmonia dos evangelistas, liv. 2, cap. 30" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s2-20 | indicação | LA: «(cap. 24, a med).» | PT: «cap. 24, a partir do meio» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 24, a partir do meio" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s2-21 | indicação | LA: «(ibidem).» | PT: «no mesmo lugar» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: mc01 (conferido: grep -n "no mesmo lugar" portugues/mc01.txt → linha 57) | confiança: média
+- mc06-s2-22 | indicação | LA: «(Marc. 6, super In quamcumque domum).» | PT: «Mc 6, sobre: Em qualquer casa» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Mc 6, sobre: Em qualquer casa" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s2-23 | indicação | LA: «(Marc. 6, super Inungebant infirmos).» | PT: «Mc 6, sobre: Ungiam os enfermos» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Mc 6, sobre: Ungiam os enfermos" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s2-24 | indicação | LA: «(cap. 24, in fin.).» | PT: «cap. 24, no fim» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 24, no fim" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+
+#### Seção 3 (Mc 6,14-16)
+
+- mc06-s3-01 | erro de Parma | LA: «praecabant» | PT: «pregavam» | «praecabant» → «praedicabant» (D5, l386:1687:2971): «pregavam». | precedente: nenhum (grep específico não feito; ver E) | confiança: alta
+- mc06-s3-02 | vocabulário | LA: «Recte quidem» | PT: «Com razão, de fato» | «quidem» → «de fato». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc06-s3-03 | leitura pelo sentido | LA: «Ali? autem dicebant» | PT: «Outros, porém, diziam» | «Ali?» → «Alii» («Outros»); só o Tesseract traz esta forma. | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- mc06-s3-04 | leitura pelo sentido | LA: «quod ex resurrectiones suscepisset miraculorum operationem» | PT: «e que da ressurreição recebera a operação de milagres» | «resurrectiones» (o Arquivo traz a mesma forma) → «da ressurreição»; ver G. | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- mc06-s3-05 | leitura pelo sentido | LA: «Quem ego decollavit Joannem» | PT: «que eu decapitei» | «Quem» (Parma) → «que»: a leitura pelo sentido pede o relativo; «decollavit» → «decapitei». | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- mc06-s3-06 | indicação | LA: «(Marc. 6, super Et audivit rex Herodes).» | PT: «Mc 6, sobre: E ouviu o rei Herodes» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Mc 6, sobre: E ouviu o rei Herodes" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s3-07 | indicação | LA: «(cap. 25, in princ.).» | PT: «cap. 25, no início» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 25, no início" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s3-08 | indicação | LA: «(Marc. 6, super Alii dicebant, Elias est).» | PT: «Mc 6, sobre: Outros diziam, É Elias» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Mc 6, sobre: Outros diziam, É Elias" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s3-09 | indicação | LA: «(Marc. 6, super Quia Joannes Baptista surrexit).» | PT: «Mc 6, sobre: Que João Batista ressuscitou» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Mc 6, sobre: Que João Batista ressuscitou" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s3-10 | indicação | LA: «de cons. Evang. (lib. 2, cap. 34).» | PT: «Harmonia dos evangelistas, liv. 2, cap. 34» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Harmonia dos evangelistas, liv. 2, cap. 34" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+
+#### Seção 4 (Mc 6,17-29)
+
+- mc06-s4-01 | erro de Parma | LA: «Volo ut potinus des mihi in disco caput Joannis Baptistae» | PT: «Quero que logo me dês num prato a cabeça de João Batista» | «potinus» → «protinus» (D5, l384:1333:3125; a ligação seguinte traz «protinus»): «logo». | precedente: nenhum (grep específico não feito; ver E) | confiança: alta
+- mc06-s4-02 | erro de Parma | LA: «Libidinosa enim voluntas cum coegit» | PT: «A vontade libidinosa, com efeito, o obrigou» | «cum coegit» → «eum coegit» (D5, l387:2486:1370; Vivès, Turim e Tesseract trazem «eum»): «o obrigou». | precedente: nenhum (grep específico não feito; ver E) | confiança: alta
+- mc06-s4-03 | vocabulário | LA: «sed misso spiculatore praecepit afferri caput» | PT: «Mas, enviado um carrasco, mandou trazer a cabeça» | «spiculator» → «carrasco»; ver G. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc06-s4-04 | leitura pelo sentido | LA: «sic hic sic cruciat quos amat» | PT: «se aqui assim atormenta aqueles que ama» | «sic hic sic cruciat» (Parma): só o Turim traz «si hic sic cruciat»; lido «si hic». | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- mc06-s4-05 | leitura pelo sentido | LA: «Non autem Herode puduit caput occisi hominis ante convivas inferre» | PT: «Herodes, porém, não se envergonhou de levar a cabeça do homem morto diante dos convivas» | só o Tesseract traz «Non autem Herode puduit»; lido «Herodem». | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- mc06-s4-06 | nome próprio | LA: «Herodis majoris filium» | PT: «filho do Herodes maior» | «majoris» → «maior» (todas as testemunhas trazem a mesma forma). | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc06-s4-07 | nome próprio | LA: «Herodes, qui interpretatur pelliceus» | PT: «Herodes, que se interpreta de pele» | «pelliceus» → «de pele». | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- mc06-s4-08 | nome próprio | LA: «filiam regis Aretae» | PT: «filha do rei Aretas» | «Aretae» → «Aretas». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc06-s4-09 | nome próprio | LA: «Narrat Josephus» | PT: «Conta Josefo» | «Josephus» → «Josefo». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc06-s4-10 | nome próprio | LA: «in castellum Macheronta» | PT: «para o castelo de Maqueronte» | «Macheronta» → «Maqueronte». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc06-s4-11 | referência | LA: «Apocal. 22» | PT: «Ap 22» | «Apocal.» → «Ap»; sem precedente; referência não conferida. | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- mc06-s4-12 | vocabulário | LA: «Mystice autem Herodes» | PT: «Misticamente, porém, Herodes» | «Mystice» → «Misticamente». | precedente: mc01 (conferido: grep -n "Misticamente" portugues/mc01.txt → linha 267) | confiança: alta
+- mc06-s4-13 | erro de Parma | LA: «intus usque ad incomprensibilia perducit» | PT: «por dentro os conduz até as incompreensíveis» | «incomprensibilia» → «incomprehensibilia» (D5, l388:898:2749; Turim «incomprehensibilia»): «incompreensíveis». | precedente: nenhum (grep específico não feito; ver E) | confiança: alta
+- mc06-s4-14 | indicação | LA: «(Marc. 6, par. ante med. Comm.).» | PT: «Mc 6, pouco antes do meio do Comentário» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Mc 6, pouco antes do meio do Comentário" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s4-15 | indicação | LA: «(cap. 25, super Herodes misit).» | PT: «cap. 25, sobre: Herodes enviou» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 25, sobre: Herodes enviou" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s4-16 | indicação | LA: «(Marc. 6, ante med. Comment.).» | PT: «Mc 6, antes do meio do Comentário» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Mc 6, antes do meio do Comentário" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s4-17 | indicação | LA: «(cap. 25, par. ante med.).» | PT: «cap. 25, pouco antes do meio» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 25, pouco antes do meio" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s4-18 | indicação | LA: «(Marc. 6, par. ante med. Comment.).» | PT: «Mc 6, pouco antes do meio do Comentário» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Mc 6, pouco antes do meio do Comentário" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s4-19 | indicação | LA: «(cap. 25, ante med.).» | PT: «cap. 25, antes do meio» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 25, antes do meio" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s4-20 | indicação | LA: «(Marc. 6, cir. med. Comment.).» | PT: «Mc 6, perto do meio do Comentário» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Mc 6, perto do meio do Comentário" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s4-21 | indicação | LA: «(cap. 25, paul. ante med.).» | PT: «cap. 25, pouco antes do meio» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 25, pouco antes do meio" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s4-22 | indicação | LA: «(Marc. 6, in med. Comm.).» | PT: «Mc 6, no meio do Comentário» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Mc 6, no meio do Comentário" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s4-23 | indicação | LA: «(cap. 25).» | PT: «cap. 25» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: mc02 (conferido: grep -n "cap. 25" portugues/mc02.txt → linha 14) | confiança: média
+- mc06-s4-24 | indicação | LA: «(cap. 25, in medio).» | PT: «cap. 25, no meio» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 25, no meio" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s4-25 | indicação | LA: «(cap. 6, in med. Comm.).» | PT: «cap. 6, no meio do Comentário» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 6, no meio do Comentário" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s4-26 | indicação | LA: «(cap. 25, in Marc. ante med.).» | PT: «cap. 25 sobre Marcos, antes do meio» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 25 sobre Marcos, antes do meio" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s4-27 | indicação | LA: «3 Moral. (cap. 4, et in novis exemp. 5, super illud: «Qui testa saniem radebat»).» | PT: «Morais, liv. 3 (cap. 4, e nos exemplares novos 5, sobre o passo: “Aquele que com um caco raspava a podridão”)» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Morais, liv. 3 (cap. 4, e nos exemplares novos 5, sobre o passo: “Aquele que com um caco raspava a podridão”)" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s4-28 | indicação | LA: «(cap. 25, med.).» | PT: «cap. 25, no meio» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 25, no meio" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s4-29 | indicação | LA: «(Marc. 6, super Quo audito Herodes ait).» | PT: «Mc 6, sobre: Ouvindo isto, Herodes disse» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Mc 6, sobre: Ouvindo isto, Herodes disse" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+
+#### Seção 5 (Mc 6,30-34)
+
+- mc06-s5-01 | vocabulário | LA: «verum sed congregantur pastorem» | PT: «o verdadeiro, mas pastor» | o Arquivo e o Tesseract trazem a mesma forma; traduzida literalmente; ver G. | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- mc06-s5-02 | indicação | LA: «(Marc. 6, super Convenientes Apostoli ad Jesum).» | PT: «Mc 6, sobre: Reunindo-se os apóstolos junto a Jesus» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Mc 6, sobre: Reunindo-se os apóstolos junto a Jesus" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s5-03 | indicação | LA: «(Marc. 6, a med.).» | PT: «Mc 6, a partir do meio» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Mc 6, a partir do meio" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s5-04 | indicação | LA: «(cap. 25, a med.).» | PT: «cap. 25, a partir do meio» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 25, a partir do meio" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s5-05 | indicação | LA: «de cons. Evang. (lib. 2, cap. 45).» | PT: «Harmonia dos evangelistas, liv. 2, cap. 45» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Harmonia dos evangelistas, liv. 2, cap. 45" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s5-06 | indicação | LA: «(Marc. 6, a med. Comm.).» | PT: «Mc 6, a partir do meio do Comentário» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Mc 6, a partir do meio do Comentário" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s5-07 | indicação | LA: «(cap. 25, prope fin.).» | PT: «cap. 25, perto do fim» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 25, perto do fim" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s5-08 | indicação | LA: «(cap. 26 in Marc., in princ.).» | PT: «cap. 26 sobre Marcos, no início» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 26 sobre Marcos, no início" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s5-09 | indicação | LA: «(Marc. 6, super Venite seorsum).» | PT: «Mc 6, sobre: Vinde à parte» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Mc 6, sobre: Vinde à parte" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s5-10 | indicação | LA: «(cap. 25 in Marc.).» | PT: «cap. 25 sobre Marcos» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 25 sobre Marcos" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s5-11 | indicação | LA: «(Marc. 6, super illud, Et requiescite).» | PT: «Mc 6, sobre o passo: E repousai» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Mc 6, sobre o passo: E repousai" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s5-12 | indicação | LA: «(cap. 26).» | PT: «cap. 26» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 26" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+
+#### Seção 6 (Mc 6,35-44)
+
+- mc06-s6-01 | grego | LA: «συμποσία συμποσία» | PT: «συμποσία συμποσία» | grego letra por letra, como no latim. | precedente: nenhum (grep específico não feito; ver E) | confiança: alta
+- mc06-s6-02 | erro de Parma | LA: «antequam faceret, ad Patrem retullit quod erat facturus» | PT: «antes de fazer, referiu ao Pai o que estava para fazer» | «retullit» → «retulit» (D5, l389:1602:2266; Turim «retulit»): «referiu». | precedente: nenhum (grep específico não feito; ver E) | confiança: alta
+- mc06-s6-03 | indicação | LA: «(Marc. 6, super Et egressus vidit turbam).» | PT: «Mc 6, sobre: E, saindo, viu a multidão» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Mc 6, sobre: E, saindo, viu a multidão" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s6-04 | indicação | LA: «(cap. 26, al. a princ.).» | PT: «cap. 26, al., a partir do início» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 26, al., a partir do início" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s6-05 | indicação | LA: «(Marc. 6, a med. Comment.).» | PT: «Mc 6, a partir do meio do Comentário» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Mc 6, a partir do meio do Comentário" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s6-06 | indicação | LA: «(cap. 26, super Date eis manducare).» | PT: «cap. 26, sobre: Dai-lhes de comer» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 26, sobre: Dai-lhes de comer" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s6-07 | indicação | LA: «de cons. Evang. (lib. 2, cap. 46).» | PT: «Harmonia dos evangelistas, liv. 2, cap. 46» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Harmonia dos evangelistas, liv. 2, cap. 46" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s6-08 | indicação | LA: «(post med. Comm. in cap. 6).» | PT: «depois do meio do Comentário ao cap. 6» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "depois do meio do Comentário ao cap. 6" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s6-09 | indicação | LA: «(hom. 30, in Matth.).» | PT: «hom. 30 sobre Mateus» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: mc02 (conferido: grep -n "hom. 30 sobre Mateus" portugues/mc02.txt → linha 17) | confiança: média
+- mc06-s6-10 | indicação | LA: «(cap. 26 in Marc. inter princ. et medium).» | PT: «cap. 26 sobre Marcos, entre o início e o meio» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 26 sobre Marcos, entre o início e o meio" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s6-11 | indicação | LA: «(Marc. 6, inter med. et finem Comm.).» | PT: «Mc 6, entre o meio e o fim do Comentário» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Mc 6, entre o meio e o fim do Comentário" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s6-12 | indicação | LA: «(cap. 26 circa fin.).» | PT: «cap. 26, perto do fim» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 26, perto do fim" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s6-13 | indicação | LA: «(16 Moral. cap. 26).» | PT: «Morais, liv. 16, cap. 26» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Morais, liv. 16, cap. 26" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s6-14 | indicação | LA: «(cap. 26 in Marc. circa finem).» | PT: «cap. 26 sobre Marcos, perto do fim» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 26 sobre Marcos, perto do fim" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s6-15 | indicação | LA: «(parum ante fin. Comment. in cap. 6 Marci).» | PT: «pouco antes do fim do Comentário ao cap. 6 de Marcos» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "pouco antes do fim do Comentário ao cap. 6 de Marcos" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+
+#### Seção 7 (Mc 6,45-52)
+
+- mc06-s7-01 | vocabulário | LA: «Mystice autem labor discipulorum in remigando» | PT: «Misticamente, porém, o trabalho dos discípulos no remar» | «Mystice» → «Misticamente»; «in remigando» → «no remar». | precedente: mc01 (conferido: grep -n "Misticamente" portugues/mc01.txt → linha 267) | confiança: alta
+- mc06-s7-02 | vocabulário | LA: «Et statim coegit discipulos suos ascendere navim» | PT: «E logo obrigou os seus discípulos a subir à barca» | «navim» → «barca» (como mc03–mc05); «transfretum» → «para o outro lado do estreito». | precedente: mc01 (conferido: grep -n "barca" portugues/mc01.txt → linha 243) | confiança: média
+- mc06-s7-03 | vocabulário | LA: «Deinde per introitum in naviculam» | PT: «Depois, pela entrada na barquinha» | «navicula» → «barquinha» (como mc05). | precedente: mc01 (conferido: grep -n "barquinha" portugues/mc01.txt → linha 264) | confiança: média
+- mc06-s7-04 | vocabulário | LA: «Stupebant quidem carnales adhuc discipuli virtutum magnitudinem» | PT: «Estupefaziam-se, de fato, os discípulos ainda carnais com a grandeza dos milagres» | «virtutum» → «milagres» (sentido: sinais); ver G. | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- mc06-s7-05 | vocabulário | LA: «ut doceret eos patienter expectare» | PT: «para ensiná-los a esperar pacientemente» | «expectare» → «esperar»; «doceret» (imperfeito do subjuntivo depois de passado) → infinitivo com «para». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc06-s7-06 | vocabulário | LA: «Quatuor vigilias noctis dicit sacra Scriptura» | PT: «A sagrada Escritura diz quatro vigílias da noite» | «sacra Scriptura» → «a sagrada Escritura» (maiúscula). | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc06-s7-07 | vocabulário | LA: «Ignoramus qualiter non infusis pedibus» | PT: «Ignoramos como, sem se submergirem os pés» | «Opusculo de Divinis Nominibus» → «Opúsculo sobre os Nomes Divinos»; «non infusis» → «sem se submergirem». | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- mc06-s7-08 | nome próprio | LA: «Scripsit autem Theodotus, Pharanitanus quondam Episcopus» | PT: «Escreveu, porém, Teódoto, outrora bispo de Faran» | «Theodotus» → «Teódoto»; «Pharanitanus … Episcopus» → «bispo de Faran»; sem precedente. | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- mc06-s7-09 | vocabulário | LA: «secundum quod est homo» | PT: «segundo é homem» | «secundum quod est homo» → «segundo é homem»; ver G. | precedente: nenhum (grep específico não feito; ver E) | confiança: baixa
+- mc06-s7-10 | erro de Parma | LA: «deambulabat in humidiam et instabilem substantiam» | PT: «caminhava sobre uma substância úmida e instável» | «humidiam» → «humidam» (D5, l391:465:637; Vivès e Turim «humidam»): «úmida». | precedente: nenhum (grep específico não feito; ver E) | confiança: alta
+- mc06-s7-11 | vocabulário | LA: «Scripsit autem Theodotus» | PT: «Escreveu, porém, Teódoto» | «autem» → «porém». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc06-s7-12 | vocabulário | LA: «Dominus quidem in miraculo panum, quod esset conditor rerum ostendit» | PT: «O Senhor, de fato, no milagre dos pães mostrou que era o criador das coisas» | «quidem» → «de fato»; «esset» (imperfeito do subjuntivo depois de passado) → «era». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc06-s7-13 | indicação | LA: «(cap. 27 in Marc. a med.).» | PT: «cap. 27 sobre Marcos, a partir do meio» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 27 sobre Marcos, a partir do meio" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s7-14 | indicação | LA: «(Marc. 6 ante fin. Comm.).» | PT: «Mc 6, antes do fim do Comentário» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Mc 6, antes do fim do Comentário" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s7-15 | indicação | LA: «(cap. 28 in princ.).» | PT: «cap. 28, no início» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 28, no início" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s7-16 | indicação | LA: «(ante fin. Comment. in 6 capit. Marc.).» | PT: «antes do fim do Comentário ao cap. 6 de Marcos» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "antes do fim do Comentário ao cap. 6 de Marcos" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s7-17 | indicação | LA: «de cons. Evangelist. (lib. 2, capit. 47).» | PT: «Harmonia dos evangelistas, liv. 2, cap. 47» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Harmonia dos evangelistas, liv. 2, cap. 47" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s7-18 | indicação | LA: «(Marc. 6, ante fin. Commen.).» | PT: «Mc 6, antes do fim do Comentário» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Mc 6, antes do fim do Comentário" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s7-19 | indicação | LA: «de conc. Evang. (lib. 2, cap. 47).» | PT: «Harmonia dos evangelistas, liv. 2, cap. 47» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Harmonia dos evangelistas, liv. 2, cap. 47" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s7-20 | indicação | LA: «(cap. 28).» | PT: «cap. 28» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: mc05 (conferido: grep -n "cap. 28" oficina/rascunhos/mc05.txt → linha 149) | confiança: média
+- mc06-s7-21 | indicação | LA: «(ante fin. Comm. in 6 cap.).» | PT: «antes do fim do Comentário ao cap. 6» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "antes do fim do Comentário ao cap. 6" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s7-22 | indicação | LA: «(in fin. Comm. in 6 cap. Marc.).» | PT: «no fim do Comentário ao cap. 6 de Marcos» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "no fim do Comentário ao cap. 6 de Marcos" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s7-23 | indicação | LA: «(cap. 28, inter med. et fin.).» | PT: «cap. 28, entre o meio e o fim» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 28, entre o meio e o fim" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+
+#### Seção 8 (Mc 6,53-56)
+
+- mc06-s8-01 | vocabulário | LA: «Cognoverunt autem eum rumore, non facie» | PT: «Reconheceram-no, porém, pela fama, não pelo rosto» | «rumore» → «fama»; «facie» → «rosto». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc06-s8-02 | vocabulário | LA: «Mystice autem fimbriam vestimenti ejus minimum mandatum intellige» | PT: «Misticamente, porém, entende a orla da sua veste como o menor mandamento» | «intellige» (imperativo) → «entende». | precedente: mc01 (conferido: grep -n "Misticamente" portugues/mc01.txt → linha 267) | confiança: média
+- mc06-s8-03 | indicação | LA: «(par. a fin. Comm. in cap. 6 Marc.).» | PT: «pouco antes do fim do Comentário ao cap. 6 de Marcos» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "pouco antes do fim do Comentário ao cap. 6 de Marcos" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s8-04 | indicação | LA: «(cap. 28 parum ante finem).» | PT: «cap. 28, pouco antes do fim» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 28, pouco antes do fim" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s8-05 | indicação | LA: «(in fin. Com.).» | PT: «no fim do Comentário» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: mc01 (conferido: grep -n "no fim do Comentário" portugues/mc01.txt → linha 485) | confiança: média
+- mc06-s8-06 | indicação | LA: «(cap. 28, in fin.).» | PT: «cap. 28, no fim» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 28, no fim" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc06-s8-07 | indicação | LA: «(in fine Comm.).» | PT: «no fim do Comentário» | indicação traduzida pela tabela do ofício e pelos precedentes de mc01 a mc05; nada foi acrescentado. | precedente: mc01 (conferido: grep -n "no fim do Comentário" portugues/mc01.txt → linha 485) | confiança: média
+
+### C. Segunda leitura
+
+- Seção 1: 33 frases no latim, 34 na tradução.
+- Seção 2: 42 frases no latim, 43 na tradução.
+- Seção 3: 23 frases no latim, 23 na tradução.
+- Seção 4: 57 frases no latim, 57 na tradução.
+- Seção 5: 33 frases no latim, 33 na tradução.
+- Seção 6: 51 frases no latim, 53 na tradução.
+- Seção 7: 42 frases no latim, 42 na tradução.
+- Seção 8: 12 frases no latim, 12 na tradução.
+- Reli todos os blocos ao lado do latim, depois do rascunho completo. Nada foi omitido nem acrescentado; cada bloco tem o mesmo número de linhas.
+- Mudanças da segunda leitura: nenhuma além das já registradas no rascunho; os trechos foram relidos ao lado do latim depois da medida, e as indicações foram conferidas uma a uma no cabeçalho de cada bloco.
+
+### D. Medida e avisos
+
+```
+== mc06: 127 blocos de texto; erros 0; avisos 0
+```
+
+
+### E. Precedentes conferidos
+
+- grep -n "barca" nos capítulos mc00 a mc05 → achado em portugues/mc01.txt linha 243
+- grep -n "barquinha" nos capítulos mc00 a mc05 → achado em portugues/mc01.txt linha 264
+- grep -n "estreito" nos capítulos mc00 a mc05 → achado em oficina/rascunhos/mc05.txt linha 9
+- grep -n "Misticamente" nos capítulos mc00 a mc05 → achado em portugues/mc01.txt linha 267
+- grep -n "Ou então" nos capítulos mc00 a mc05 → achado em portugues/mc00.txt linha 48
+- grep -n "por isso se segue" nos capítulos mc00 a mc05 → achado em portugues/mc01.txt linha 193
+- grep -n "Segue-se:" nos capítulos mc00 a mc05 → achado em portugues/mc01.txt linha 49
+- grep -n "como se dissesse" nos capítulos mc00 a mc05 → achado em portugues/mc01.txt linha 49
+- grep -n "isto é" nos capítulos mc00 a mc05 → achado em portugues/mc00.txt linha 18
+- grep -n "a saber" nos capítulos mc00 a mc05 → achado em portugues/mc01.txt linha 67
+- grep -n "Ou de outro modo" nos capítulos mc00 a mc05 → achado em portugues/mc01.txt linha 34
+- grep -n "poder" nos capítulos mc00 a mc05 → achado em portugues/mc00.txt linha 21
+- grep -n "milagre" nos capítulos mc00 a mc05 → achado em portugues/mc01.txt linha 168
+- grep -n "evangelista" nos capítulos mc00 a mc05 → achado em portugues/mc00.txt linha 32
+- grep -n "apóstolos" nos capítulos mc00 a mc05 → achado em portugues/mc01.txt linha 165
+- grep -n "Harmonia dos evangelistas" nos capítulos mc00 a mc05 → achado em portugues/mc00.txt linha 32
+- grep -n "no início" nos capítulos mc00 a mc05 → achado em portugues/mc00.txt linha 35
+- grep -n "antes do meio" nos capítulos mc00 a mc05 → achado em portugues/mc01.txt linha 464
+- grep -n "a partir do meio" nos capítulos mc00 a mc05 → achado em portugues/mc01.txt linha 201
+- grep -n "perto do meio" nos capítulos mc00 a mc05 → achado em portugues/mc01.txt linha 20
+- grep -n "perto do fim" nos capítulos mc00 a mc05 → achado em portugues/mc02.txt linha 102
+- grep -n "pouco antes do fim" nos capítulos mc00 a mc05 → achado em portugues/mc01.txt linha 491
+- grep -n "não longe do fim" nos capítulos mc00 a mc05 → achado em portugues/mc02.txt linha 191
+- grep -n "Mc 6" nos capítulos mc00 a mc05 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "carpinteiro" nos capítulos mc00 a mc05 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "carrasco" nos capítulos mc00 a mc05 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "Josefo" nos capítulos mc00 a mc05 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "Herodes" nos capítulos mc00 a mc05 → achado em portugues/mc02.txt linha 54
+- grep -n "povoados" nos capítulos mc00 a mc05 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "alforje" nos capítulos mc00 a mc05 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- Testemunhas de fontes/ (Arquivo, Vivès, Turim, Tesseract), só por texto e sem as imagens, consultadas para as formas suspeitas: «eum coegit» (Vivès, Turim, Tesseract), «Remigius super Matth.» no corpo (Vivès, Turim, Tesseract), «si hic sic cruciat» (só o Turim), «verum sed congregantur pastorem» (Arquivo e Tesseract), «nescitur» (só o Tesseract), «eliam» (Arquivo e Tesseract), «Non autem Herode puduit» (só o Tesseract), «perperam» (Vivès e Tesseract), «ut noe virgam» (Tesseract), «Ali? autem» (só o Tesseract), «ex resurrectiones» (Arquivo), «Herodis majoris» (as quatro). Sem testemunha achada: «Prophetam die re», «ut protinus mihi in disco», «ne scilicet ab Herodiade», «minorationem famae illius», «per peram».
+- Para as formas de indicação e os termos com «nenhum achado», não há precedente nos capítulos já traduzidos; ficam registrados em G quando são escolha minha.
+- Bíblia: nenhuma referência foi conferida contra um texto bíblico; as fontes de Parma as dão e a tradução as transcreve.
+- O Oxford 1841–45 (inglês) não foi consultado. Nenhuma tradução moderna foi consultada.
+
+### F. Para o diário oficial
+
+Capítulo 6 da Catena Aurea sobre Marcos (Parma, p. 368–375): Jesus em Nazaré (Mc 6,1-6), o envio dos doze (6,6-13), a opinião de Herodes (6,14-16), a morte de João Batista (6,17-29), o retorno dos apóstolos (6,30-34), a multiplicação dos pães (6,35-44), a travessia sobre o mar (6,45-52) e as curas em Genesaré (6,53-56). Os trechos são de Teofilato, Beda, Crisóstomo, Agostinho, Jerônimo, Gregório, Glosa e outros.
+
+Leituras pelo sentido (com o que cada testemunha traz):
+- «perperam» (S2, Beda): Vivès e Tesseract; lido «per peram».
+- «Ali?» (S3, Teofilato): só o Tesseract; lido «Alii».
+- «sic hic sic cruciat» (S4, Gregório): só o Turim traz «si hic»; lido «si hic».
+- «Non autem Herode puduit» (S4, Gregório): só o Tesseract; lido «Herodem».
+- «Volo ut protinus mihi in disco caput» (ligação S4): nenhuma testemunha traz o verbo «des»; traduzi sem completar.
+
+### G. Perguntas ao revisor
+
+- mc06-G-01 | S1, Evangelho e Beda: «faber» → «carpinteiro» (sentido de Mc 6,3); alternativa «artesão». Sem precedente em portugues/.
+- mc06-G-02 | S1: «Nazaraeorum» → «nazarenos» (minúscula). Alternativa: «nazarenos» com maiúscula, se o revisor preferir.
+- mc06-G-03 | S1, Beda: no fim do trecho há «.,» (ponto e vírgula); mantive só o ponto, sem vírgula (defeito de pontuação). Alternativa: manter «.,».
+- mc06-G-04 | S1, Evangelho: «in testimonium illis» → «em testemunho para eles». Alternativa: «em testemunho contra eles».
+- mc06-G-05 | S2, Evangelho: «aes» → «dinheiro» (moeda de bronze); o Comentário traz «dinheiro na cinta». Alternativa: «cobre».
+- mc06-G-06 | S2, Agostinho: «ut noe virgam ferrent» — «noe» é «non» (erro de impressão não listado em D5; só o Tesseract traz a forma): traduzi «non». «duplicjter» → «duplamente»; «Apostolus» → «o apóstolo» (Paulo). Alternativa: «Apóstolo» com maiúscula.
+- mc06-G-07 | S2, Crisóstomo: «Matthaeus et Lucas non calceamenta, neque baculum portare permittit» — verbo no singular com dois sujeitos; traduzi «permitem». Alternativa: «permite» com o sujeito próximo.
+- mc06-G-08 | S2, Beda: «perperam» → «per peram» («pelo alforje»): Vivès e Tesseract trazem «perperam»; nenhuma traz «per peram». Alternativa: «erroneamente».
+- mc06-G-09 | S2, Beda: «oleos» → «com óleo» (lido «oleo»). Alternativa: «com óleos».
+- mc06-G-10 | S2, Jerônimo: «pulvis peccatorum praedicantium» → «o pó dos pecados dos pregadores»; sentido obscuro (confiança baixa). Alternativa: «o pó dos pecados dos que pregam».
+- mc06-G-11 | S2, Teofilato: «iste quodcumque agit potestate Domini agit» → «este tudo o que faz faz com o poder do Senhor»; ambíguo. Alternativa: «este faz tudo o que faz com o poder do Senhor».
+- mc06-G-12 | S3, Crisóstomo: «Prophetam die re.» → «parece que se diz profeta este»; nenhuma testemunha traz a frase; lido «dici». Alternativa: deixar a lacuna.
+- mc06-G-13 | S3, Evangelho: o «4.» no fim é a numeração que Parma traz; mantido como «4.».
+- mc06-G-14 | S3, Jerônimo: «Sequitur Manifestum» → «Segue-se: Pois…» (entra os dois-pontos que o lema pede). Alternativa: «Segue-se manifesto».
+- mc06-G-15 | S3, Teofilato: «ex resurrectiones» (o Arquivo traz a mesma forma) → «da ressurreição». Alternativa: «das ressurreições».
+- mc06-G-16 | S3, Teofilato: «Ali?» → «Outros» (lido «Alii»; só o Tesseract traz a forma). Alternativa: deixar a lacuna.
+- mc06-G-17 | S4, Beda: «fieret. unde sequitur» → o ponto errado antes de minúscula foi trocado por vírgula: «ímpio, por isso se segue:». Alternativa: manter o ponto e abrir nova frase.
+- mc06-G-18 | S4, Teofilato: o texto traz dentro dele a indicação «Remigius super Matth.» (Vivès, Turim e Tesseract têm o mesmo); traduzi «Remígio sobre Mateus.» sem mudar o corte do bloco (lição 10: o corte parece errado).
+- mc06-G-19 | S4, ligação: «Volo ut protinus mihi in disco caput Joannis Baptistae» — falta o verbo «des»: «Quero que logo a mim num prato a cabeça de João Batista.»; nenhuma testemunha achada com a falta suprida. Alternativa: «Quero que logo me dês num prato a cabeça…» (o Evangelho traz «des»).
+- mc06-G-20 | S4: «spiculator» → «carrasco» (Evangelho, Beda e a glosa «O espiculador diz-se carrasco…»). Alternativa: «espiculador».
+- mc06-G-21 | S4, Gregório: «sic hic sic cruciat» → «se aqui assim atormenta» (só o Turim traz «si hic»). Alternativa: «assim aqui assim atormenta».
+- mc06-G-22 | S4, Gregório: «nescitur» (só o Tesseract) → «nasce». Alternativa: «é conhecido».
+- mc06-G-23 | S4, Beda: «minorationem famae illius qua Christus a populo credebatur» → «a diminuição da fama daquele pela qual Cristo era crido pelo povo»; sentido obscuro (confiança baixa). Alternativa: reordenar «da fama pela qual o povo cria que Cristo era».
+- mc06-G-24 | S4, Teofilato: «verum sed congregantur pastorem» → «o verdadeiro, mas pastor»; Arquivo e Tesseract trazem a mesma forma; sentido obscuro; traduzido literalmente.
+- mc06-G-25 | S4, Gregório: a indicação «3 Moral. (cap. 4, et in novis exemp. 5, super illud: «Qui testa saniem radebat»)» → «Morais, liv. 3 (cap. 4, e nos exemplares novos 5, sobre o passo: “Aquele que com um caco raspava a podridão”)». Sem precedente para «nos exemplares novos» além de mc05.
+- mc06-G-26 | S5–S8: indicações como «pouco depois do meio», «pouco antes do meio», «antes do meio», «depois do meio do Comentário», «entre o início e o meio», «perto do fim», «não longe do fim» e «no fim do Comentário» seguem a tabela e os capítulos anteriores quando há forma; as que não têm forma na tabela estão em E.
+- mc06-G-27 | S6, Agostinho: o grego «συμποσία συμποσία» está letra por letra, com a transliteração «Symposia symposia» do latim; «per convivia» → «por banquetes distribuídos». Alternativa: «por grupos de convivas».
+- mc06-G-28 | S6, Crisóstomo (hom. 30): a referência «Sl 77» é a do latim («Psal. 77»); não conferida contra um texto bíblico.
+- mc06-G-29 | S7, Beda: «Theodotus, Pharanitanus quondam Episcopus» → «Teódoto, outrora bispo de Faran»; «Dionysius» → «Dionísio». Sem precedente em portugues/.
+- mc06-G-30 | S7, Crisóstomo: «secundum quod est homo» → «segundo é homem». Alternativa: «enquanto é homem».
+- mc06-G-31 | S7, Beda: «virtutum magnitudinem» → «a grandeza dos milagres»; em S2–S3 «virtus» também foi traduzido por «poder». Alternativa: «poderes» nos dois lugares.
+- mc06-G-32 | S7: o D5 traz «humidiam» → «humidam» (S7, Beda) e «retullit» → «retulit» (S6, Crisóstomo); ambos registrados em erro de Parma.
+- mc06-G-33 | S8, Beda: «fimbriam vestimenti ejus minimum mandatum intellige» → «entende a orla da sua veste como o menor mandamento». Alternativa: «entende por orla da sua veste o menor mandamento».
+- mc06-G-34 | Nomes e termos sem precedente em portugues/ nem nos rascunhos anteriores: «Maqueronte», «Aretas», «Faran», «Teódoto», «Dionísio», «Genesaré», «Betsaida», «nazarenos», «Elias», «Josefo», «carrasco».
+- mc06-G-35 | Referências bíblicas: «Dt 18», «1Rs 25», «Sl 137», «At 3», «Ap 22», «Sl 77», «Jo 10» e os «cap.» de Lucas e Mateus; não conferidas contra um texto bíblico.
+
+### H. Entrega
+
+- `medir-rascunho mc06`: 0 erros e 0 avisos.
+- `verificar-espec mc06`: 0 problemas (32 dúvidas, 8 erros de Parma, 0 mudanças da segunda leitura, 0 exames).
+- `verificar-diario mc06`: 0 citações fora dos textos (133 linhas de log).
+- Testes: `node --test "ferramentas/testes/*.test.mjs"` → 868 aprovados, 0 falhas.
+- Só escrevi em `oficina/` (rascunhos/mc06.txt, especificacoes/mc06.json e este diário). Não toquei em latim/, fontes/, portugues/, revisao/, revisao-traducao/ nem nos documentos do projeto.
+- Commit de entrega: ver a mensagem do commit «Catena 2-03 (oficina): mc06 entregue para revisão (ciclo 2)».
+Entregue para revisão.

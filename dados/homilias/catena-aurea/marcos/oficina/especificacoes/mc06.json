@@ -1,0 +1,264 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "secao 1 trecho 8",
+   "latim": "pauca ihi signa fecit",
+   "traducao": "fez ali poucos sinais",
+   "nota": "«ihi» → «ibi» (D5, l385:351:3607; o mesmo trecho traz «ibi fierent» logo depois): «ali»."
+  },
+  {
+   "bloco": "secao 1 trecho 6",
+   "latim": "1 Reg. 25: «Quis est filius Isai?»",
+   "traducao": "1Rs 25: “Quem é o filho de Jessé?”",
+   "nota": "«1 Reg.» → «1Rs»; «Isai» → «Jessé»; sem precedente em portugues/; referência não conferida contra um texto bíblico."
+  },
+  {
+   "bloco": "secao 1 trecho 5",
+   "latim": "Deut. 18",
+   "traducao": "Dt 18",
+   "nota": "«Deut.» → «Dt»; sem precedente; referência não conferida."
+  },
+  {
+   "bloco": "secao 2 evangelho",
+   "latim": "in testimonium illis",
+   "traducao": "em testemunho para eles",
+   "nota": "«illis» (dativo) → «para eles»; alternativa «contra eles» (ver G)."
+  },
+  {
+   "bloco": "secao 2 evangelho",
+   "latim": "et ne indueruntur duabus tunicis",
+   "traducao": "e que não se vestissem com duas túnicas",
+   "nota": "«indueruntur» → «induerentur» (D5, l384:1224:1847; a segunda ocorrência do Comentário traz «induerentur»): «não se vestissem»."
+  },
+  {
+   "bloco": "secao 2 trecho 11",
+   "latim": "Allegorice autem perperam onera saeculi",
+   "traducao": "Alegoricamente, porém, pelo alforje designam-se os fardos do século",
+   "nota": "«perperam» → «per peram» («pelo alforje»); Vivès e Tesseract trazem a mesma forma «perperam»; nenhuma testemunha traz «per peram»."
+  },
+  {
+   "bloco": "secao 2 trecho 13",
+   "latim": "et ungebant oleos multos aegrotos",
+   "traducao": "e ungiam com óleo muitos enfermos",
+   "nota": "«oleos» → «com óleo» (lido «oleo»); ver G."
+  },
+  {
+   "bloco": "secao 2 trecho 13",
+   "latim": "tamquam pulvis peccatorum praedicantium convertatur in ipsum",
+   "traducao": "ou como o pó dos pecados dos pregadores se converta sobre ele mesmo",
+   "nota": "«pulvis peccatorum praedicantium» → «o pó dos pecados dos pregadores»; ver G."
+  },
+  {
+   "bloco": "secao 2 trecho 3",
+   "latim": "Si autem plures quam duos misisset, non esset sufficiens numerus",
+   "traducao": "Se, porém, tivesse enviado mais que dois, não seria suficiente o número",
+   "nota": "«non esset» → «não seria» (imperfeito do subjuntivo depois de passado)."
+  },
+  {
+   "bloco": "secao 3 trecho 4",
+   "latim": "praecabant",
+   "traducao": "pregavam",
+   "nota": "«praecabant» → «praedicabant» (D5, l386:1687:2971): «pregavam»."
+  },
+  {
+   "bloco": "secao 3 ligacao 1",
+   "latim": "Ali? autem dicebant",
+   "traducao": "Outros, porém, diziam",
+   "nota": "«Ali?» → «Alii» («Outros»); só o Tesseract traz esta forma."
+  },
+  {
+   "bloco": "secao 3 trecho 7",
+   "latim": "quod ex resurrectiones suscepisset miraculorum operationem",
+   "traducao": "e que da ressurreição recebera a operação de milagres",
+   "nota": "«resurrectiones» (o Arquivo traz a mesma forma) → «da ressurreição»; ver G."
+  },
+  {
+   "bloco": "secao 3 trecho 8",
+   "latim": "Quem ego decollavit Joannem",
+   "traducao": "que eu decapitei",
+   "nota": "«Quem» (Parma) → «que»: a leitura pelo sentido pede o relativo; «decollavit» → «decapitei»."
+  },
+  {
+   "bloco": "secao 4 evangelho",
+   "latim": "Volo ut potinus des mihi in disco caput Joannis Baptistae",
+   "traducao": "Quero que logo me dês num prato a cabeça de João Batista",
+   "nota": "«potinus» → «protinus» (D5, l384:1333:3125; a ligação seguinte traz «protinus»): «logo»."
+  },
+  {
+   "bloco": "secao 4 trecho 6",
+   "latim": "Libidinosa enim voluntas cum coegit",
+   "traducao": "A vontade libidinosa, com efeito, o obrigou",
+   "nota": "«cum coegit» → «eum coegit» (D5, l387:2486:1370; Vivès, Turim e Tesseract trazem «eum»): «o obrigou»."
+  },
+  {
+   "bloco": "secao 4 trecho 16",
+   "latim": "sic hic sic cruciat quos amat",
+   "traducao": "se aqui assim atormenta aqueles que ama",
+   "nota": "«sic hic sic cruciat» (Parma): só o Turim traz «si hic sic cruciat»; lido «si hic»."
+  },
+  {
+   "bloco": "secao 4 trecho 15",
+   "latim": "Non autem Herode puduit caput occisi hominis ante convivas inferre",
+   "traducao": "Herodes, porém, não se envergonhou de levar a cabeça do homem morto diante dos convivas",
+   "nota": "só o Tesseract traz «Non autem Herode puduit»; lido «Herodem»."
+  },
+  {
+   "bloco": "secao 4 trecho 2",
+   "latim": "Herodis majoris filium",
+   "traducao": "filho do Herodes maior",
+   "nota": "«majoris» → «maior» (todas as testemunhas trazem a mesma forma)."
+  },
+  {
+   "bloco": "secao 4 trecho 18",
+   "latim": "Herodes, qui interpretatur pelliceus",
+   "traducao": "Herodes, que se interpreta de pele",
+   "nota": "«pelliceus» → «de pele»."
+  },
+  {
+   "bloco": "secao 4 trecho 2",
+   "latim": "filiam regis Aretae",
+   "traducao": "filha do rei Aretas",
+   "nota": "«Aretae» → «Aretas»."
+  },
+  {
+   "bloco": "secao 4 trecho 17",
+   "latim": "Narrat Josephus",
+   "traducao": "Conta Josefo",
+   "nota": "«Josephus» → «Josefo»."
+  },
+  {
+   "bloco": "secao 4 trecho 17",
+   "latim": "in castellum Macheronta",
+   "traducao": "para o castelo de Maqueronte",
+   "nota": "«Macheronta» → «Maqueronte»."
+  },
+  {
+   "bloco": "secao 4 trecho 6",
+   "latim": "Apocal. 22",
+   "traducao": "Ap 22",
+   "nota": "«Apocal.» → «Ap»; sem precedente; referência não conferida."
+  },
+  {
+   "bloco": "secao 4 trecho 16",
+   "latim": "intus usque ad incomprensibilia perducit",
+   "traducao": "por dentro os conduz até as incompreensíveis",
+   "nota": "«incomprensibilia» → «incomprehensibilia» (D5, l388:898:2749; Turim «incomprehensibilia»): «incompreensíveis»."
+  },
+  {
+   "bloco": "secao 5 trecho 8",
+   "latim": "verum sed congregantur pastorem",
+   "traducao": "o verdadeiro, mas pastor",
+   "nota": "o Arquivo e o Tesseract trazem a mesma forma; traduzida literalmente; ver G."
+  },
+  {
+   "bloco": "secao 6 trecho 7",
+   "latim": "συμποσία συμποσία",
+   "traducao": "συμποσία συμποσία",
+   "nota": "grego letra por letra, como no latim."
+  },
+  {
+   "bloco": "secao 6 trecho 8",
+   "latim": "antequam faceret, ad Patrem retullit quod erat facturus",
+   "traducao": "antes de fazer, referiu ao Pai o que estava para fazer",
+   "nota": "«retullit» → «retulit» (D5, l389:1602:2266; Turim «retulit»): «referiu»."
+  },
+  {
+   "bloco": "secao 7 trecho 15",
+   "latim": "Stupebant quidem carnales adhuc discipuli virtutum magnitudinem",
+   "traducao": "Estupefaziam-se, de fato, os discípulos ainda carnais com a grandeza dos milagres",
+   "nota": "«virtutum» → «milagres» (sentido: sinais); ver G."
+  },
+  {
+   "bloco": "secao 7 trecho 13",
+   "latim": "Ignoramus qualiter non infusis pedibus",
+   "traducao": "Ignoramos como, sem se submergirem os pés",
+   "nota": "«Opusculo de Divinis Nominibus» → «Opúsculo sobre os Nomes Divinos»; «non infusis» → «sem se submergirem»."
+  },
+  {
+   "bloco": "secao 7 trecho 13",
+   "latim": "Scripsit autem Theodotus, Pharanitanus quondam Episcopus",
+   "traducao": "Escreveu, porém, Teódoto, outrora bispo de Faran",
+   "nota": "«Theodotus» → «Teódoto»; «Pharanitanus … Episcopus» → «bispo de Faran»; sem precedente."
+  },
+  {
+   "bloco": "secao 7 trecho 4",
+   "latim": "secundum quod est homo",
+   "traducao": "segundo é homem",
+   "nota": "«secundum quod est homo» → «segundo é homem»; ver G."
+  },
+  {
+   "bloco": "secao 7 trecho 13",
+   "latim": "deambulabat in humidiam et instabilem substantiam",
+   "traducao": "caminhava sobre uma substância úmida e instável",
+   "nota": "«humidiam» → «humidam» (D5, l391:465:637; Vivès e Turim «humidam»): «úmida»."
+  }
+ ],
+ "erros_de_parma": [
+  {
+   "chave": "l384:1224:1847",
+   "bloco": "secao 2 evangelho",
+   "parma": "indueruntur",
+   "le": "induerentur",
+   "traducao": "não se vestissem",
+   "nota": "«indueruntur» → «induerentur» (D5): «não se vestissem»."
+  },
+  {
+   "chave": "l384:1333:3125",
+   "bloco": "secao 4 evangelho",
+   "parma": "potinus",
+   "le": "protinus",
+   "traducao": "Quero que logo",
+   "nota": "«potinus» → «protinus» (D5): «logo»."
+  },
+  {
+   "chave": "l385:351:3607",
+   "bloco": "secao 1 trecho 8",
+   "parma": "ihi",
+   "le": "ibi",
+   "traducao": "fez ali poucos sinais",
+   "nota": "«ihi» → «ibi» (D5): «ali»."
+  },
+  {
+   "chave": "l386:1687:2971",
+   "bloco": "secao 3 trecho 4",
+   "parma": "praecabant",
+   "le": "praedicabant",
+   "traducao": "pregavam",
+   "nota": "«praecabant» → «praedicabant» (D5): «pregavam»."
+  },
+  {
+   "chave": "l387:2486:1370",
+   "bloco": "secao 4 trecho 6",
+   "parma": "cum",
+   "le": "eum",
+   "traducao": "o obrigou",
+   "nota": "«cum coegit» → «eum coegit» (D5): «o obrigou»."
+  },
+  {
+   "chave": "l388:898:2749",
+   "bloco": "secao 4 trecho 16",
+   "parma": "incomprensibilia",
+   "le": "incomprehensibilia",
+   "traducao": "incompreensíveis",
+   "nota": "«incomprensibilia» → «incomprehensibilia» (D5): «incompreensíveis»."
+  },
+  {
+   "chave": "l389:1602:2266",
+   "bloco": "secao 6 trecho 8",
+   "parma": "retullit",
+   "le": "retulit",
+   "traducao": "referiu ao Pai",
+   "nota": "«retullit» → «retulit» (D5): «referiu»."
+  },
+  {
+   "chave": "l391:465:637",
+   "bloco": "secao 7 trecho 13",
+   "parma": "humidiam",
+   "le": "humidam",
+   "traducao": "úmida e instável",
+   "nota": "«humidiam» → «humidam» (D5): «úmida»."
+  }
+ ],
+ "exames": {}
+}
