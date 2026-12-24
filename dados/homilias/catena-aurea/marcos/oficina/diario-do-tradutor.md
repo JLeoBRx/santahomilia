@@ -2589,7 +2589,7 @@ Leituras pelo sentido (com o que cada testemunha traz):
 - `verificar-diario mc07`: 0 citações fora dos textos (152 linhas de log).
 - Testes: `node --test "ferramentas/testes/*.test.mjs"` → 872 aprovados, 0 falhas.
 - Só escrevi em `oficina/` (rascunhos/mc07.txt, especificacoes/mc07.json e este diário). Não toquei em latim/, fontes/, portugues/, revisao/, revisao-traducao/ nem nos documentos do projeto.
-- Commit de entrega: ver a mensagem do commit «Catena 2-03 (oficina): mc07 entregue para revisão (ciclo 2)».
+- Commit de entrega: ver a mensagem do commit «Catena 2-03 (oficina): mc07 entregue (ciclo 3)».
 Entregue para revisão.
 
 ## mc08 — capítulo 8 (ciclo 3)
@@ -2968,7 +2968,7 @@ Leituras pelo sentido (com o que cada testemunha traz):
 - `verificar-diario mc08`: 0 citações fora dos textos (232 linhas de log).
 - Testes: `node --test "ferramentas/testes/*.test.mjs"` → 872 aprovados, 0 falhas.
 - Só escrevi em `oficina/` (rascunhos/mc08.txt, especificacoes/mc08.json e este diário). Não toquei em latim/, fontes/, portugues/, revisao/, revisao-traducao/ nem nos documentos do projeto.
-- Commit de entrega: ver a mensagem do commit «Catena 2-03 (oficina): mc08 entregue para revisão (ciclo 2)».
+- Commit de entrega: ver a mensagem do commit «Catena 2-03 (oficina): mc08 entregue (ciclo 3)».
 Entregue para revisão.
 
 ## mc09 — capítulo 9 (ciclo 3)
@@ -3521,7 +3521,7 @@ Leituras pelo sentido (com o que cada testemunha traz):
 - `verificar-diario mc09`: 0 citações fora dos textos (392 linhas de log).
 - Testes: `node --test "ferramentas/testes/*.test.mjs"` → 872 aprovados, 0 falhas.
 - Só escrevi em `oficina/` (rascunhos/mc09.txt, especificacoes/mc09.json e este diário). Não toquei em latim/, fontes/, portugues/, revisao/, revisao-traducao/ nem nos documentos do projeto.
-- Commit de entrega: ver a mensagem do commit «Catena 2-03 (oficina): mc09 entregue para revisão (ciclo 2)».
+- Commit de entrega: ver a mensagem do commit «Catena 2-03 (oficina): mc09 entregue (ciclo 3)».
 Entregue para revisão.
 
 ## mc10 — capítulo 10 (ciclo 3)
@@ -4131,5 +4131,29 @@ Leituras pelo sentido (com o que cada testemunha traz):
 - `verificar-diario mc10`: 0 citações fora dos textos (444 linhas de log).
 - Testes: `node --test "ferramentas/testes/*.test.mjs"` → 872 aprovados, 0 falhas.
 - Só escrevi em `oficina/` (rascunhos/mc10.txt, especificacoes/mc10.json e este diário). Não toquei em latim/, fontes/, portugues/, revisao/, revisao-traducao/ nem nos documentos do projeto.
-- Commit de entrega: ver a mensagem do commit «Catena 2-03 (oficina): mc10 entregue para revisão (ciclo 2)».
+- Commit de entrega: ver a mensagem do commit «Catena 2-03 (oficina): mc10 entregue (ciclo 3)».
 Entregue para revisão.
+
+## Fecho do lote mc07 a mc10 (tarefa 2-03, ciclo 3)
+
+Commits de entrega:
+
+| Capítulo | Commit | Observação |
+|---|---|---|
+| mc07 | `c85ca8c` | entregue inteiro |
+| mc08 | `5c968b8` | entregue inteiro |
+| mc09 | `3d7e4e3` (parcial, seções 1-4), `e2b2a6f` (inteiro) | |
+| mc10 | `026d722` (parcial, seções 1-3), `0f617d1` (inteiro) | |
+
+Verificação final nos quatro capítulos:
+
+- `medir-rascunho`: 0 erros nos quatro; avisos que sobram: mc07 nenhum; mc08 3 (razão em S4 trecho 4 e S4 ligação 2, fórmula em S5 trecho 9); mc09 3 (fórmula em S3 trecho 27, S5 evangelho e S5 trecho 1); mc10 2 (fórmula em S3 trecho 13 e S8 trecho 18). Todos têm exame na especificação, e os de fórmula são «sequitur» verbo, não a fórmula de ligação.
+- `verificar-espec`: 0 problemas nos quatro (dúvidas: mc07 37, mc08 48, mc09 56, mc10 89; erros de Parma registrados: mc07 6, mc08 9, mc09 6, mc10 6).
+- `verificar-diario`: 0 citações fora dos textos nos quatro.
+- Testes: 872 aprovados, 0 falhas.
+
+Corrigi neste fecho a linha «Commit de entrega» das partes H do mc07 ao mc10, que citava «(ciclo 2)»: o ciclo é o 3, e a mensagem de cada commit é «mc0N entregue (ciclo 3)».
+
+Pontos que mais pedem decisão do revisor (todos na parte G de cada capítulo): o mc10 S3 trecho 26 termina em «Hoc enim ridiculum», sem verbo, e não acrescentei «é»; a indicação «hom. 6 in Matth.» (mc10 S3 trecho 11) e «cap. 4» (mc10 S8 trecho 12); «hac» lido «hae» (mc10 S1 trecho 4); «al. ante med.» (mc10 S6 trecho 12); e, no mc09, a ligação «Postea a Levitici cap. 2» (S6, ligação 2), com uma palavra que parece faltar, e as formas «nominem», «respiscunt» e «Vietima».
+
+Limitações: as referências bíblicas não foram conferidas contra um texto bíblico; as testemunhas de `fontes/` foram comparadas só por texto, sem as imagens; não consultei o Oxford nem tradução moderna; muitas linhas do log dizem «grep específico não feito; ver E», e os greps que rodei de fato estão na parte E de cada capítulo.
