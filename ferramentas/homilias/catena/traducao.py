@@ -28,6 +28,10 @@ Uso (na raiz do repositório):
                                   especificação; recusa se houver erro ou problema na especificação
   verificar-diario mcNN           confere, letra por letra, cada trecho citado nos campos «LA:» e «PT:» das linhas de
                                   decisão da seção «## mcNN» do diário do tradutor (marcos/oficina/diario-do-tradutor.md)
+  aplicar-revisao mcNN CORRECOES.json ESPEC.json
+                                  aplica as correções do revisor ao rascunho e à especificação de uma vez (ver
+                                  aplicar_revisao); nada é gravado se uma correção não se aplica ou se a especificação
+                                  deixa de passar, salvo os exames, que são informados
   conferir [mcNN ...]             confere os capítulos de marcos/portugues/ (todos, se nenhum for dado); erros: 0
 """
 import csv
@@ -383,8 +387,97 @@ def verificar_diario(cod):
     return probs
 
 
+def _ajusta(fragmento, antigo, p, q, depois):
+    """O fragmento citado (dúvida, erro de Parma, mudança) depois de trocar antigo[p:q] por «depois»: se ele não toca a
+    troca, fica como está; se a contém ou a corta, passa a cobrir a troca inteira, com o texto novo."""
+    for parte_ini in [m.start() for m in re.finditer(re.escape(fragmento), antigo)] if fragmento else []:
+        fim = parte_ini + len(fragmento)
+        if fim <= p or parte_ini >= q:
+            continue
+        a, b = min(parte_ini, p), max(fim, q)
+        return antigo[a:p] + depois + antigo[q:b]
+    return fragmento
+
+
+def aplicar_revisao(cod, correcoes, caminho_espec):
+    """Aplica as correções do revisor ao rascunho (marcos/oficina/rascunhos/mcNN.txt) e à especificação, de uma vez.
+
+    Cada correção é {"id", "bloco", "antes", "depois", "motivo"}: «antes» tem de aparecer uma única vez no bloco (a
+    linha @ do bloco, com o autor e a indicação, conta como parte dele) e, depois de todas as trocas, em nenhum outro
+    lugar do texto (para a mudança registrada poder ser conferida). Cada correção vira uma mudança da especificação,
+    com o motivo «id (revisor): …». As citações da especificação (dúvidas, erros de Parma e mudanças já registradas)
+    que tocam o trecho trocado passam a citar o texto novo, estendidas até cobrir a troca inteira. Se alguma correção
+    não se aplica, ou se a especificação deixa de passar por outro motivo que não os exames, nada é gravado.
+    Devolve (problemas, exames que faltam ou sobram)."""
+    caminho = os.path.join(RASCUNHOS, cod + '.txt')
+    if not os.path.exists(caminho):
+        return ['não há %s' % os.path.relpath(caminho, RAIZ)], []
+    original, espec_original = ler(caminho), ler(caminho_espec)
+    texto = original
+    espec = json.loads(espec_original)
+    probs = []
+    for c in correcoes:
+        linhas = texto.split('\n')
+        i = 0
+        while i < len(linhas) and linhas[i].strip():
+            i += 1
+        inicios = [k for k in range(i, len(linhas)) if linhas[k].startswith('@')]
+        _, blocos = analisar(texto)
+        faixas = {r: (a, b) for r, a, b in zip(rotular(blocos), inicios, inicios[1:] + [len(linhas)])}
+        if c.get('bloco') not in faixas:
+            probs.append('%s: bloco desconhecido %r' % (c.get('id'), c.get('bloco')))
+            continue
+        a, b = faixas[c['bloco']]
+        trecho = '\n'.join(linhas[a:b])
+        if trecho.count(c['antes']) != 1:
+            probs.append('%s: «antes» aparece %d vez(es) no bloco %s' % (c['id'], trecho.count(c['antes']), c['bloco']))
+            continue
+        p = len('\n'.join(linhas[:a])) + (1 if a else 0) + trecho.index(c['antes'])
+        q = p + len(c['antes'])
+        novo = texto[:p] + c['depois'] + texto[q:]
+        if novo.count('\n') != texto.count('\n'):
+            probs.append('%s: a correção muda o número de linhas' % c['id'])
+            continue
+        for d in espec.get('duvidas', []) + espec.get('erros_de_parma', []):
+            if d.get('traducao'):
+                d['traducao'] = ' … '.join(_ajusta(f, texto, p, q, c['depois']) for f in d['traducao'].split(' … '))
+        for m in espec.get('mudancas', []):
+            m['depois'] = _ajusta(m['depois'], texto, p, q, c['depois'])
+        espec.setdefault('mudancas', []).append({'bloco': c['bloco'], 'antes': c['antes'], 'depois': c['depois'],
+                                                 'motivo': '%s (revisor): %s' % (c['id'], c['motivo'])})
+        texto = novo
+    for c in correcoes:
+        if c['antes'] in texto:
+            probs.append('%s: «antes» continua no texto em outro lugar; use um trecho mais longo' % c['id'])
+    if probs:
+        return probs, []
+    with open(caminho, 'w', encoding='utf-8') as f:
+        f.write(texto)
+    with open(caminho_espec, 'w', encoding='utf-8') as f:
+        json.dump(espec, f, ensure_ascii=False, indent=1)
+        f.write('\n')
+    resto = verificar_espec(cod, espec)
+    exames = [x for x in resto if x.startswith('exames ')]
+    outros = [x for x in resto if not x.startswith('exames ')]
+    if outros:
+        with open(caminho, 'w', encoding='utf-8') as f:
+            f.write(original)
+        with open(caminho_espec, 'w', encoding='utf-8') as f:
+            f.write(espec_original)
+        return ['nada gravado: %s' % x for x in outros], exames
+    return [], exames
+
+
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else ''
+    if cmd == 'aplicar-revisao' and len(sys.argv) == 5:
+        probs, exames = aplicar_revisao(sys.argv[2], json.load(open(sys.argv[3], encoding='utf-8')), sys.argv[4])
+        for p in probs:
+            print('PROBLEMA', p)
+        for p in exames:
+            print('EXAMES', p)
+        print('%s: %s' % (sys.argv[2], 'correções aplicadas' if not probs else 'nada gravado'))
+        sys.exit(1 if probs else 0)
     if cmd == 'verificar-diario' and len(sys.argv) == 3:
         probs = verificar_diario(sys.argv[2])
         for p in probs:

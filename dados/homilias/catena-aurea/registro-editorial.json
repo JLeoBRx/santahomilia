@@ -135,19 +135,28 @@
     {
      "id": "2-03",
      "titulo": "Lotes de tradução (mc01, seções 5 a 13, a mc16), com revisão e correções aplicadas pelo revisor",
-     "estado": "ciclo 1 autorizado; com o tradutor",
+     "estado": "ciclo 1 em curso: mc01 fechado pelo revisor; mc02 com o tradutor",
      "plano": "marcos/oficina/revisao.md, «Plano dos lotes»: ciclo 1, mc01 (seções 5 a 13) e mc02 (calibragem); ciclo 2, mc03 a mc06; ciclo 3, mc07 a mc10; ciclo 4, mc11 a mc14; ciclo 5, mc15 e mc16. Cada lote depende da autorização do responsável.",
      "ciclos": [
       {
        "ciclo": 1,
        "capitulos": "mc01 (seções 5 a 13) e mc02",
-       "estado": "autorizado; com o tradutor",
-       "autorizacao": "«Autorizar ciclo 1», resposta do responsável, em 24/12/2026 (UTC), à pergunta «Autoriza o ciclo 1 (mc01, seções 5 a 13, e mc02) e envia o prompt ao tradutor?»"
+       "estado": "em curso: mc01 (seções 5 a 13) entregue, revisto e fechado; mc02 com o tradutor",
+       "autorizacao": "«Autorizar ciclo 1», resposta do responsável, em 24/12/2026 (UTC), à pergunta «Autoriza o ciclo 1 (mc01, seções 5 a 13, e mc02) e envia o prompt ao tradutor?»",
+       "entregas": [
+        {
+         "capitulo": "mc01, seções 5 a 13",
+         "entregue": "2026-12-24, pelo tradutor da oficina (rascunho, especificação e diário de trabalho em marcos/oficina/)",
+         "revisao": "2026-12-24, pelo revisor: APROVADO PARA FECHAMENTO com 60 correções (R-mc01-01 a R-mc01-60) aplicadas pelo revisor com «aplicar-revisao»; perguntas G-01 a G-31 decididas; lições do ciclo 1 para mc02 (marcos/oficina/revisao.md)",
+         "fechamento": "2026-12-24: marcos/portugues/mc01.txt; conferência em marcos/revisao-traducao/mc01.json (165 blocos, 0 erros, 1 aviso examinado; 61 mudanças, 170 dúvidas, 11 erros de Parma); entrada completa no diário oficial (marcos/DIARIO-DA-TRADUCAO.md)",
+         "para_o_responsavel": "Seis defeitos de segmentação achados no latim de trabalho (Etapa 1): duas ligações que continuam o trecho anterior (mc01, seção 9, ligação 1; uma em mc07) e quatro atribuições a outro autor dentro de um trecho (mc01, seção 13, trecho 13; mc02; mc10; mc15). As palavras estão certas; a divisão em blocos, não. A tradução segue os blocos como estão; a correção da estrutura depende de autorização do responsável."
+        }
+       ]
       }
      ]
     }
    ],
-   "pendente_do_responsavel": "Nada até a entrega do ciclo 1 pelo tradutor; depois, avaliar a revisão do lote."
+   "pendente_do_responsavel": "Avaliar a revisão de mc01 (ciclo 1) e decidir se os seis defeitos de segmentação do latim de trabalho (registrados na tarefa 2-03, ciclo 1) se corrigem agora (dividir ou juntar blocos, sem mudar palavra) ou na Etapa 3. O ciclo 1 continua com mc02 no tradutor, já autorizado."
   },
   "etapa_3": {
    "titulo": "Integração ao site e distribuição pelos versículos",

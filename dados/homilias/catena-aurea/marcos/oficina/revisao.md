@@ -41,10 +41,132 @@ responsável. As palavras são as do latim de trabalho (sem o cabeçalho).
    a edição dá, Salmos na numeração da Vulgata; o que não foi conferido diz-se
    «não conferido».
 
+## Lições do ciclo 1 (valem desde mc02)
+
+1. **«isto é» ou «a saber», nunca as duas.** O glossário trazia «isto é, a saber» como alternativas; agora diz isso com todas as letras.
+2. **A Lei de Moisés com maiúscula**, também em «sob a Lei», «acima da Lei», «o tempo da Lei». Os profetas como pessoas com minúscula; «os Profetas» só para a Escritura.
+3. **Nada se acrescenta à indicação**: nem «Mc N» que o latim não tem, nem o nome que a abreviatura não dá («secundum ord.» → «segundo a ordem»). «super X» → «sobre: X»; «super illud, X» → «sobre o passo: X». O lema da indicação fica no tempo e na forma da edição («Abit» → «Sai»). «parum a fine» → «pouco antes do fim».
+4. **Provérbio ou frase que não faz sentido: procure nas testemunhas.** «Qui enim designat nucleum, frangit nucem» é, em Vivès e Turim, «desiderat»; o procedimento de INSTRUCOES-TRADUTOR.md, 6.7, vale também para palavras que parecem certas mas tiram o sentido da frase.
+5. **Gerundivo concorda com o seu nome**: «eis terrendis» são os demônios que hão de ser aterrados, não Cristo «para ser temido».
+6. **Tempo e modo do latim**: «possunt» é «podem», não «poderão»; «quia putavit» (indicativo) é causa real, «por julgar».
+7. **Sem vírgula entre o sujeito e o verbo**, também quando o sujeito é uma oração («quem ler o Evangelho de João encontrará»).
+8. **«conversatio» é «modo de vida»** (ou «viver», como no piloto), não «conduta». **«denuntiare» é «declarar»**; «denunciar» é acusar. «dogma» → «doutrina»; «commemorare» → «mencionar».
+9. **«sequitur» que não introduz lema** («Marcus … Matthaeum sequitur») se traduz «segue», com o exame do aviso de fórmula.
+10. **Defeito de segmentação** (um trecho que começa no meio de uma frase, uma atribuição dentro de outro trecho, como «Theophylactus (Marc. 2, a medio)» em mc02): traduza os blocos como estão e faça a pergunta na parte G. Não mude a estrutura.
+
 ## Próxima tarefa
 
-**Ciclo 1 (tarefa 2-03): mc01, seções 5 a 13, e mc02.** Leitura obrigatória da
-seção 4 das instruções; depois, mc01 a partir da seção 5 (instruções, seção 11,
-item 8) e mc02 inteiro. Entregar o lote e parar.
+**Ciclo 1, continuação (tarefa 2-03): mc02 inteiro.** Antes, ler as «Lições do ciclo 1» acima. Depois, mc02 com as partes A a H; entregar e parar («Catena 2-03 (oficina): mc02 entregue para revisão (ciclo 1)»).
 
-Autorizado pelo responsável em 24/12/2026 («Autorizar ciclo 1»).
+Autorizado pelo responsável em 24/12/2026 («Autorizar ciclo 1»), com o ciclo.
+
+## Revisões
+
+### Revisão do ciclo 1, mc01 (seções 5 a 13) — 2026-12-24
+
+**Entrega.** O tradutor entregou mc01, seções 5 a 13 (commits 80fd45f e d359d6e), e parou antes de mc02 porque um teste do revisor (o do estado do piloto) reprovava por construção quando o rascunho ficava completo. A parada estava certa; o teste foi corrigido.
+
+**Verificações.** `medir-rascunho`: 165 blocos, 0 erros, 1 aviso examinado; `verificar-espec`: 0 problemas; `verificar-diario`: 0 citações fora dos textos (antes das correções); as seções 1 a 4 do piloto ficaram intactas (só mudaram as linhas `@traducao` e `@parcial`, como mandam as instruções).
+
+**Leitura.** Todas as seções 5 a 13 lidas ao lado do latim, bloco a bloco. A tradução é fiel e completa: nenhuma frase omitida; as 113 dúvidas novas e as 9 entradas dos erros de Parma estão certas e com a evidência das testemunhas. Os erros achados são de quatro tipos: um critério do glossário mal lido pelo tradutor por culpa da redação («isto é, a saber», que eram duas alternativas), maiúsculas («lei» de Moisés com minúscula, «Profetas» para pessoas), indicações com acréscimo («Mc 1», «de Beda») e algumas frases de sentido errado ou português forçado (gerundivo de «eis terrendis», «deleita o perigo», «Poderão» por «possunt», «designat» por «desiderat»).
+
+**Veredito: APROVADO PARA FECHAMENTO**, com 60 correções aplicadas pelo revisor (`aplicar-revisao`). Depois delas, `verificar-diario` acusa 39 citações do diário do tradutor que já não estão no texto: é o esperado (o diário registra o que foi entregue; a correção fica aqui e na especificação, com o antes literal). mc01 fechado pelo revisor no mesmo dia: `portugues/mc01.txt`, conferência em `revisao-traducao/mc01.json`, entrada completa no diário oficial.
+
+**Perguntas do tradutor (G).**
+
+- G-01: alternativa: «segue a Mateus na ordem» (R-mc01-03); o aviso de fórmula fica examinado.
+- G-02: aceita: tradução literal.
+- G-03: alternativa: sai a vírgula entre o sujeito e o verbo (R-mc01-07; também R-mc01-10).
+- G-04: aceitas as formas, salvo «parum a fine» → «pouco antes do fim» (G-25); entram na tabela das indicações de TRADUCAO.md.
+- G-05: aceitas: «protinus» → «imediatamente», «statim» → «logo», «continuo» → «sem demora»; entram no glossário.
+- G-06: alternativa: «modo de vida» (R-mc01-57 a R-mc01-60), em linha com o «viver interior» do piloto; entra no glossário.
+- G-07: corrigida a frase (R-mc01-01).
+- G-08: aceita: «tu», como o latim (TRADUCAO.md, tratamento).
+- G-09: aceita.
+- G-10: alternativa: «imediatamente antes do passo:» (R-mc01-15); entra na tabela.
+- G-11: aceita: Parma imprime a frase no Evangelho (a nota (1) dos editores de Parma na p. 337: «Quod sequitur quoniam etc. Nicolai omittit, nec est in Bibliis»); registrada no diário oficial.
+- G-12: aceita: «comunhão».
+- G-13: alternativa: «sobre: E dilacerando-o» (R-mc01-20), pela tabela («super X»).
+- G-14: aceita: «contorcendo-o».
+- G-15: aceita: «eam» fica absorvido em «Aquele que»; registrada nas leituras pelo sentido.
+- G-16: alternativa: sem «de Beda» (R-mc01-27): nada se acrescenta à indicação.
+- G-17: alternativa: «Sai para um lugar deserto» (R-mc01-28): o lema da indicação fica como a edição o dá.
+- G-18: aceita: «sermão» para o do monte, «discurso» nos outros lugares; entra no glossário.
+- G-19: aceita: «Que todos te procuram», o «quia» que introduz a fala, como nas outras falas do capítulo.
+- G-20: aceita.
+- G-21: aceita: «venit» em Parma e em Turim; «Não veio».
+- G-22: aceita: «imundície».
+- G-23: aceita «ligar»; «movet» refeito em «estranha que» (R-mc01-38).
+- G-24: aceitas.
+- G-25: «pouco antes do fim» (R-mc01-39). A atribuição dentro do trecho de Beda é defeito de segmentação da Etapa 1: ver «Para o responsável».
+- G-26: refeita a frase (R-mc01-40); «plataneis» fica, como em Parma, Vivès e Turim; a leitura «plateanis» de Nicolai, dada pela nota dos editores de Parma, fica registrada.
+- G-27: aceita: «Sacerdote», Cristo.
+- G-28: aceita: as aspas ficam como a edição dá.
+- G-29: aceita.
+- G-30: aceita.
+- G-31: o teste era do estado do piloto e foi corrigido pelo revisor: agora confere, para cada rascunho, a especificação e os erros de Parma, e que as seções 1 a 4 do piloto continuam como foram aprovadas. A parada do tradutor estava certa (instruções, seção 11, item 3).
+
+**Correções aplicadas.**
+
+- R-mc01-01 (secao 5 trecho 1): «mas que, por outra via, os que são como expulsos para a tentação existam vencedores.» → «mas que, como que expulsos por outrem para a tentação, se mostrem vencedores.». «aliunde … quasi expulsos victores existere»: o sujeito é «homo» (o que não se lança a si mesmo na tentação), e «existere» é «mostrar-se»; a frase anterior lia «os que são … existam», sem sentido em português. Responde a G-07.
+- R-mc01-02 (secao 5 trecho 2): «Lucas, com acerto, pôs primeiro» → «Lucas, avisadamente, pôs primeiro». «consulte» é «de propósito, avisadamente»; «com acerto» é a tradução fixada de «recte» (piloto) e apagaria a diferença.
+- R-mc01-03 (secao 6 trecho 1): «O evangelista Marcos segue-se a Mateus na ordem» → «O evangelista Marcos segue a Mateus na ordem». G-01, alternativa: «sequitur» aqui é verbo com objeto («vem depois de Mateus»), não a fórmula que introduz o lema; «segue-se a» força o português. O aviso de fórmula do bloco fica examinado na especificação.
+- R-mc01-04 (secao 6 trecho 3): «para se conservar à doutrina e às curas» → «para se conservar para a doutrina e para as curas». Regência: «conservar-se para»; «conservar-se à doutrina» não se diz.
+- R-mc01-05 (secao 6 trecho 7): «isto é, a saber, quando veio a plenitude» → «isto é, quando veio a plenitude». «scilicet» é «isto é» ou «a saber», uma das duas: o glossário dava as duas formas como alternativas (ver lições do ciclo 1).
+- R-mc01-06 (secao 6 trecho 7): «ainda que difira em razão» → «ainda que difira pela razão». Distinção escolástica «secundum substantiam … ratione»: «em razão» lê-se como «por causa de»; «pela razão» guarda o par com «segundo a substância».
+- R-mc01-07 (secao 6 trecho 9): «Pois quem designa o núcleo, quebra a noz.» → «Pois quem deseja o núcleo quebra a noz.». Leitura pelo sentido: «designat» nas duas leituras de Parma (fontes/parma-archive.txt e fontes/parma-tesseract/l358.txt); Vivès e Turim, «desiderat» (o provérbio: quem quer o miolo quebra a noz). Sai também a vírgula entre o sujeito e o verbo (G-03, alternativa; TRADUCAO.md, pontuação). Não conferido na imagem; o latim não muda.
+- R-mc01-08 (secao 6 trecho 9): «a esperança do lucro deleita o perigo do mar» → «a esperança do lucro torna deleitoso o perigo do mar». «periculum maris, spes lucri delectat»: a esperança do lucro faz que o perigo do mar agrade; «deleita o perigo» não tem sentido em português.
+- R-mc01-09 (secao 6 trecho 9): «Poderão, porém, narrar dignamente» → «Podem, porém, narrar dignamente». «possunt» é presente.
+- R-mc01-10 (secao 6 trecho 6): «Pois quem ler o Evangelho de João, encontrará» → «Pois quem ler o Evangelho de João encontrará». Vírgula entre o sujeito (a oração «quem ler…») e o verbo: o português não a admite (TRADUCAO.md, pontuação; G-03).
+- R-mc01-11 (secao 7 evangelho): «viu Tiago, de Zebedeu, e João» → «viu Tiago de Zebedeu, e João». «Jacobum Zebedaei»: «Tiago de Zebedeu», sem vírgula; com ela, «de Zebedeu» fica solto.
+- R-mc01-12 (secao 7 trecho 5): «viu Tiago, de Zebedeu. Deixaram» → «viu Tiago de Zebedeu. Deixaram». O mesmo que R-mc01-11, no lema repetido.
+- R-mc01-13 (secao 7 trecho 2): «depois disso, doloridos porque» → «depois disso, entristecidos porque». «dolentes» é a dor da alma; «doloridos» é a do corpo.
+- R-mc01-14 (secao 7 trecho 5): «Depois destes, pesca ainda Tiago e João» → «Depois destes, porém, pesca Tiago e João». «Post hos vero»: «vero» → «porém» (TRADUCAO.md); «ainda» não está no latim.
+- R-mc01-15 (secao 8 trecho 1): «imediatamente antes de: E entram em Cafarnaum» → «imediatamente antes do passo: E entram em Cafarnaum». G-10, alternativa: «ante illud, X» como «super illud, X» → «sobre o passo: X» da tabela das indicações.
+- R-mc01-16 (secao 9 trecho 7): «cada um dos Profetas» → «cada um dos profetas». Os profetas como pessoas, com minúscula (TRADUCAO.md); «Profetas» só para a Escritura («a Lei e os Profetas»).
+- R-mc01-17 (secao 9 trecho 7): «mas denuncia que ele é o único» → «mas declara que ele é o único». «denuntiare» é «declarar, anunciar»; «denunciar» tem em português o sentido de acusar.
+- R-mc01-18 (secao 9 trecho 8): «mas como devia ser dado a conhecer a eles, para ser temido, do poder tirânico dos quais havia de libertar os predestinados» → «mas como devia dar-se a conhecer a eles, que haviam de ser aterrados, de cujo poder tirânico havia de libertar os predestinados». «eis terrendis»: o gerundivo concorda com «eis» (os demônios, que haviam de ser aterrados), não com Cristo; «do poder tirânico dos quais» desfeito em «de cujo poder tirânico».
+- R-mc01-19 (secao 9 trecho 9): «nos é dado um dogma salutar» → «nos é dada uma doutrina salutar». «dogma» → «doutrina», como «divina dogmata» → «as doutrinas divinas» no piloto (mc01, seção 2, trecho 12).
+- R-mc01-20 (secao 9 trecho 10): «sobre o passo: E dilacerando-o» → «sobre: E dilacerando-o». G-13, alternativa: o latim tem «super X», sem «illud»: «sobre: X» (tabela das indicações).
+- R-mc01-21 (secao 9 trecho 11): «mostravam nas terras obras celestes» → «mostravam na terra obras celestes». «in terris»: «na terra».
+- R-mc01-22 (secao 9 trecho 11): «segundo o testemunho do Evangelista» → «segundo o testemunho do evangelista». «evangelista» com minúscula, como no piloto («O evangelista Marcos»).
+- R-mc01-23 (secao 10 trecho 4): «ou o perdoa piedosamente aos que o pedem, ainda que não entendido» → «ou o perdoa aos que pedem piedosamente, ainda que não entendido». «pie petentibus»: o advérbio é dos que pedem, não de quem perdoa.
+- R-mc01-24 (secao 11 trecho 3): «isto é, a saber, aqueles que tinham fé» → «isto é, aqueles que tinham fé». O mesmo que R-mc01-05.
+- R-mc01-25 (secao 11 trecho 4): «que os Profetas tinham dito» → «que os profetas tinham dito». O mesmo que R-mc01-16.
+- R-mc01-26 (secao 11 trecho 5): «Não, portanto, persuadiu os judeus a crucificá-lo porque julgasse que não era Filho de Deus» → «Não persuadiu, portanto, os judeus a crucificá-lo por julgar que não era Filho de Deus». Ordem e modo: a negação vai com o verbo, e «quia putavit» (indicativo) é causa real, não alegada.
+- R-mc01-27 (secao 11 trecho 8): «segundo a ordem de Beda, perto do meio» → «segundo a ordem, perto do meio». G-16, alternativa: nada se acrescenta à indicação (TRADUCAO.md); o latim tem «secundum ord.» sem nome.
+- R-mc01-28 (secao 12 trecho 3): «sobre: Saiu para um lugar deserto» → «sobre: Sai para um lugar deserto». G-17, alternativa: o lema da indicação fica como a edição o dá («Abit», presente), ainda que difira do Evangelho (TRADUCAO.md, indicações).
+- R-mc01-29 (secao 12 trecho 5): «Teofilato | Mc 1, sobre: Vamos às aldeias vizinhas» → «Teofilato | sobre: Vamos às aldeias vizinhas». O latim é «(super Eamus in proximos vicos)», sem «Marc. 1»: nada se acrescenta à indicação.
+- R-mc01-30 (secao 12 trecho 8): «Teofilato | Mc 1, sobre: Pregava nas sinagogas» → «Teofilato | sobre: Pregava nas sinagogas». O latim é «(super Praedicabat in synagogis)», sem «Marc. 1».
+- R-mc01-31 (secao 12 trecho 6): «isto é, a saber, quando afirma» → «isto é, quando afirma». O mesmo que R-mc01-05.
+- R-mc01-32 (secao 12 trecho 6): «denunciando a dispensação» → «declarando a dispensação». O mesmo que R-mc01-17.
+- R-mc01-33 (secao 12 trecho 7): «de que Mateus faz memória; o qual Marcos não rememorou de todo» → «de que Mateus faz menção; o qual Marcos não mencionou de todo». «commemorationem facit … non commemoravit»: «fazer menção … mencionar», o mesmo verbo dos dois lados; «rememorar» é recordar.
+- R-mc01-34 (secao 12 trecho 7): «não em contexto, mas esparsas» → «não seguidamente, mas esparsas». «non contextim, sed sparsim»: «contextim» é «em sequência, seguidamente».
+- R-mc01-35 (secao 13 trecho 1): «para que a própria ordem da restauração no Senhor fosse a ordem da queda nos protoplastos» → «para que a ordem da restauração no Senhor fosse a mesma que fora a ordem da queda nos protoplastos». «ut ipse esset ordo restaurationis … qui erat ordo casus»: «ipse … qui» é «o mesmo … que».
+- R-mc01-36 (secao 13 trecho 11): «Para que, isto é, a saber, o sacerdote» → «Para que, isto é, o sacerdote». O mesmo que R-mc01-05. Com ela, o aviso de razão do bloco desaparece.
+- R-mc01-37 (secao 13 trecho 14): «para que, isto é, a saber, os seus eleitos» → «para que, isto é, os seus eleitos». O mesmo que R-mc01-05 («videlicet»).
+- R-mc01-38 (secao 13 trecho 13): «Se alguém, porém, se inquieta como o Senhor parece aprovar» → «Se alguém, porém, estranha que o Senhor pareça aprovar». G-23: «si quem movet quomodo»: «se a alguém causa estranheza que»; «se inquieta como» não se diz.
+- R-mc01-39 (secao 13 trecho 13): «Teofilato (pouco depois do fim do Com.» → «Teofilato (pouco antes do fim do Com.». G-25: «parum a fine» é «pouco antes do fim», como «parum a princ.» é «pouco depois do início» (tabela das indicações).
+- R-mc01-40 (secao 13 trecho 19): «Jesus não foi manifestado a todos, aos que servem aos largos e plátanos louvores» → «Jesus não foi manifestado a todos os que servem aos louvores largos e de plátanos». G-26: «non omnibus … qui … serviunt»: o relativo restringe «todos», sem vírgula. «plataneis» está nas quatro leituras (as duas de Parma, Vivès e Turim) e fica traduzido literalmente («de plátanos»); a nota (4) dos editores de Parma na p. 347 (revisao/notas-tiradas.tsv) diz «P. Nicolai ponit plateanis» (de «platea», praça: os louvores das praças). A tradução segue a edição de Parma (D4); a leitura de Nicolai fica registrada aqui e no diário.
+- R-mc01-41 (secao 6 trecho 4): «Pois, cessando a lei, nasce» → «Pois, cessando a Lei, nasce». Lei com maiúscula quando é a Lei de Moisés (TRADUCAO.md, maiúsculas): todas as ocorrências das seções 5 a 13 o são.
+- R-mc01-42 (secao 6 trecho 5): «a lei na Judeia» → «a Lei na Judeia». Lei com maiúscula quando é a Lei de Moisés (TRADUCAO.md, maiúsculas): todas as ocorrências das seções 5 a 13 o são.
+- R-mc01-43 (secao 6 trecho 8): «o tempo da lei; como se dissesse: Até o tempo presente operava a lei;» → «o tempo da Lei; como se dissesse: Até o tempo presente operava a Lei;». Lei com maiúscula quando é a Lei de Moisés (TRADUCAO.md, maiúsculas): todas as ocorrências das seções 5 a 13 o são.
+- R-mc01-44 (secao 8 trecho 2): «pois a lei mandava» → «pois a Lei mandava». Lei com maiúscula quando é a Lei de Moisés (TRADUCAO.md, maiúsculas): todas as ocorrências das seções 5 a 13 o são.
+- R-mc01-45 (secao 8 trecho 3): «acrescentava à lei o que» → «acrescentava à Lei o que». Lei com maiúscula quando é a Lei de Moisés (TRADUCAO.md, maiúsculas): todas as ocorrências das seções 5 a 13 o são.
+- R-mc01-46 (secao 9 trecho 13): «pois sem a lei pecaram, sem a lei pereceram» → «pois sem a Lei pecaram, sem a Lei pereceram». Lei com maiúscula quando é a Lei de Moisés (TRADUCAO.md, maiúsculas): todas as ocorrências das seções 5 a 13 o são.
+- R-mc01-47 (secao 10 trecho 6): «não está sob a lei, mas acima da lei, e que» → «não está sob a Lei, mas acima da Lei, e que». Lei com maiúscula quando é a Lei de Moisés (TRADUCAO.md, maiúsculas): todas as ocorrências das seções 5 a 13 o são.
+- R-mc01-48 (secao 11 trecho 4): «prometido pela lei:» → «prometido pela Lei:». Lei com maiúscula quando é a Lei de Moisés (TRADUCAO.md, maiúsculas): todas as ocorrências das seções 5 a 13 o são.
+- R-mc01-49 (secao 13 trecho 3): «abolir a lei, mas cumpri-la” aquele que era excluído pela lei,» → «abolir a Lei, mas cumpri-la” aquele que era excluído pela Lei,». Lei com maiúscula quando é a Lei de Moisés (TRADUCAO.md, maiúsculas): todas as ocorrências das seções 5 a 13 o são.
+- R-mc01-50 (secao 13 trecho 3): «não vem da lei, mas está acima da lei.» → «não vem da Lei, mas está acima da Lei.». Lei com maiúscula quando é a Lei de Moisés (TRADUCAO.md, maiúsculas): todas as ocorrências das seções 5 a 13 o são.
+- R-mc01-51 (secao 13 trecho 6): «porque na lei foi dito» → «porque na Lei foi dito». Lei com maiúscula quando é a Lei de Moisés (TRADUCAO.md, maiúsculas): todas as ocorrências das seções 5 a 13 o são.
+- R-mc01-52 (secao 13 trecho 6): «e que a lei não fora posta» → «e que a Lei não fora posta». Lei com maiúscula quando é a Lei de Moisés (TRADUCAO.md, maiúsculas): todas as ocorrências das seções 5 a 13 o são.
+- R-mc01-53 (secao 13 trecho 6): «o Senhor da lei, e que» → «o Senhor da Lei, e que». Lei com maiúscula quando é a Lei de Moisés (TRADUCAO.md, maiúsculas): todas as ocorrências das seções 5 a 13 o são.
+- R-mc01-54 (secao 13 trecho 10): «o que é da lei, para tapar» → «o que é da Lei, para tapar». Lei com maiúscula quando é a Lei de Moisés (TRADUCAO.md, maiúsculas): todas as ocorrências das seções 5 a 13 o são.
+- R-mc01-55 (secao 13 trecho 11): «não pela ordem da lei, mas pela graça de Deus, acima da lei.» → «não pela ordem da Lei, mas pela graça de Deus, acima da Lei.». Lei com maiúscula quando é a Lei de Moisés (TRADUCAO.md, maiúsculas): todas as ocorrências das seções 5 a 13 o são.
+- R-mc01-56 (secao 13 trecho 12): «contra a lei, mas antes confirmava a lei, a tal ponto que ele mesmo operava os preceitos da lei.» → «contra a Lei, mas antes confirmava a Lei, a tal ponto que ele mesmo operava os preceitos da Lei.». Lei com maiúscula quando é a Lei de Moisés (TRADUCAO.md, maiúsculas): todas as ocorrências das seções 5 a 13 o são.
+- R-mc01-57 (secao 5 trecho 6): «no ermo da santa conduta» → «no ermo do santo modo de vida». G-06, alternativa: «conversatio» → «modo de vida», em linha com o piloto («internae conversationis» → «do seu viver interior», seção 3, trecho 11); «conduta» lê-se como comportamento exterior.
+- R-mc01-58 (secao 6 trecho 8): «que é a conduta segundo o Evangelho» → «que é o modo de vida segundo o Evangelho». G-06, alternativa: «conversatio» → «modo de vida», em linha com o piloto («internae conversationis» → «do seu viver interior», seção 3, trecho 11); «conduta» lê-se como comportamento exterior.
+- R-mc01-59 (secao 7 trecho 7): «a casa da conduta paterna» → «a casa do modo de vida paterno». G-06, alternativa: «conversatio» → «modo de vida», em linha com o piloto («internae conversationis» → «do seu viver interior», seção 3, trecho 11); «conduta» lê-se como comportamento exterior.
+- R-mc01-60 (secao 7 trecho 7): «a barca da antiga conduta» → «a barca do antigo modo de vida». G-06, alternativa: «conversatio» → «modo de vida», em linha com o piloto («internae conversationis» → «do seu viver interior», seção 3, trecho 11); «conduta» lê-se como comportamento exterior.
+
+**Para o responsável.** A leitura achou seis defeitos de segmentação no latim de trabalho de todo o Marcos (Etapa 1): duas ligações que são continuação do trecho anterior (mc01, seção 9, ligação 1; e uma em mc07) e quatro atribuições a outro autor que ficaram dentro de um trecho (mc01, seção 13, trecho 13, «Theophylactus (…)» dentro de Beda; mc02, mc10, mc15). As palavras estão certas; a divisão em blocos, não, e no site o texto de Teofilato apareceria sob o nome de Beda. A tradução segue os blocos como estão. A correção da estrutura (dividir ou juntar os blocos, sem mudar palavra) depende da autorização do responsável.

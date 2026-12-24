@@ -3,8 +3,368 @@
   {
    "bloco": "secao 10 trecho 5",
    "antes": "e que àquilo que eles mesmos de modo algum entendem, ou o dá a entender, ou o perdoa piedosamente aos que o pedem, ainda que não entendido,",
-   "depois": "e que, às vezes, aquilo que eles mesmos de modo algum entendem, ou o dá a entender, ou o perdoa piedosamente aos que o pedem, ainda que não entendido,",
+   "depois": "e que, às vezes, aquilo que eles mesmos de modo algum entendem, ou o dá a entender, ou o perdoa aos que pedem piedosamente, ainda que não entendido,",
    "motivo": "faltava «às vezes» (nonnunquam) na tradução de «et ea nonnunquam quae ipsi minime intelligunt»"
+  },
+  {
+   "bloco": "secao 5 trecho 1",
+   "antes": "mas que, por outra via, os que são como expulsos para a tentação existam vencedores.",
+   "depois": "mas que, como que expulsos por outrem para a tentação, se mostrem vencedores.",
+   "motivo": "R-mc01-01 (revisor): «aliunde … quasi expulsos victores existere»: o sujeito é «homo» (o que não se lança a si mesmo na tentação), e «existere» é «mostrar-se»; a frase anterior lia «os que são … existam», sem sentido em português. Responde a G-07."
+  },
+  {
+   "bloco": "secao 5 trecho 2",
+   "antes": "Lucas, com acerto, pôs primeiro",
+   "depois": "Lucas, avisadamente, pôs primeiro",
+   "motivo": "R-mc01-02 (revisor): «consulte» é «de propósito, avisadamente»; «com acerto» é a tradução fixada de «recte» (piloto) e apagaria a diferença."
+  },
+  {
+   "bloco": "secao 6 trecho 1",
+   "antes": "O evangelista Marcos segue-se a Mateus na ordem",
+   "depois": "O evangelista Marcos segue a Mateus na ordem",
+   "motivo": "R-mc01-03 (revisor): G-01, alternativa: «sequitur» aqui é verbo com objeto («vem depois de Mateus»), não a fórmula que introduz o lema; «segue-se a» força o português. O aviso de fórmula do bloco fica examinado na especificação."
+  },
+  {
+   "bloco": "secao 6 trecho 3",
+   "antes": "para se conservar à doutrina e às curas",
+   "depois": "para se conservar para a doutrina e para as curas",
+   "motivo": "R-mc01-04 (revisor): Regência: «conservar-se para»; «conservar-se à doutrina» não se diz."
+  },
+  {
+   "bloco": "secao 6 trecho 7",
+   "antes": "isto é, a saber, quando veio a plenitude",
+   "depois": "isto é, quando veio a plenitude",
+   "motivo": "R-mc01-05 (revisor): «scilicet» é «isto é» ou «a saber», uma das duas: o glossário dava as duas formas como alternativas (ver lições do ciclo 1)."
+  },
+  {
+   "bloco": "secao 6 trecho 7",
+   "antes": "ainda que difira em razão",
+   "depois": "ainda que difira pela razão",
+   "motivo": "R-mc01-06 (revisor): Distinção escolástica «secundum substantiam … ratione»: «em razão» lê-se como «por causa de»; «pela razão» guarda o par com «segundo a substância»."
+  },
+  {
+   "bloco": "secao 6 trecho 9",
+   "antes": "Pois quem designa o núcleo, quebra a noz.",
+   "depois": "Pois quem deseja o núcleo quebra a noz.",
+   "motivo": "R-mc01-07 (revisor): Leitura pelo sentido: «designat» nas duas leituras de Parma (fontes/parma-archive.txt e fontes/parma-tesseract/l358.txt); Vivès e Turim, «desiderat» (o provérbio: quem quer o miolo quebra a noz). Sai também a vírgula entre o sujeito e o verbo (G-03, alternativa; TRADUCAO.md, pontuação). Não conferido na imagem; o latim não muda."
+  },
+  {
+   "bloco": "secao 6 trecho 9",
+   "antes": "a esperança do lucro deleita o perigo do mar",
+   "depois": "a esperança do lucro torna deleitoso o perigo do mar",
+   "motivo": "R-mc01-08 (revisor): «periculum maris, spes lucri delectat»: a esperança do lucro faz que o perigo do mar agrade; «deleita o perigo» não tem sentido em português."
+  },
+  {
+   "bloco": "secao 6 trecho 9",
+   "antes": "Poderão, porém, narrar dignamente",
+   "depois": "Podem, porém, narrar dignamente",
+   "motivo": "R-mc01-09 (revisor): «possunt» é presente."
+  },
+  {
+   "bloco": "secao 6 trecho 6",
+   "antes": "Pois quem ler o Evangelho de João, encontrará",
+   "depois": "Pois quem ler o Evangelho de João encontrará",
+   "motivo": "R-mc01-10 (revisor): Vírgula entre o sujeito (a oração «quem ler…») e o verbo: o português não a admite (TRADUCAO.md, pontuação; G-03)."
+  },
+  {
+   "bloco": "secao 7 evangelho",
+   "antes": "viu Tiago, de Zebedeu, e João",
+   "depois": "viu Tiago de Zebedeu, e João",
+   "motivo": "R-mc01-11 (revisor): «Jacobum Zebedaei»: «Tiago de Zebedeu», sem vírgula; com ela, «de Zebedeu» fica solto."
+  },
+  {
+   "bloco": "secao 7 trecho 5",
+   "antes": "viu Tiago, de Zebedeu. Deixaram",
+   "depois": "viu Tiago de Zebedeu. Deixaram",
+   "motivo": "R-mc01-12 (revisor): O mesmo que R-mc01-11, no lema repetido."
+  },
+  {
+   "bloco": "secao 7 trecho 2",
+   "antes": "depois disso, doloridos porque",
+   "depois": "depois disso, entristecidos porque",
+   "motivo": "R-mc01-13 (revisor): «dolentes» é a dor da alma; «doloridos» é a do corpo."
+  },
+  {
+   "bloco": "secao 7 trecho 5",
+   "antes": "Depois destes, pesca ainda Tiago e João",
+   "depois": "Depois destes, porém, pesca Tiago e João",
+   "motivo": "R-mc01-14 (revisor): «Post hos vero»: «vero» → «porém» (TRADUCAO.md); «ainda» não está no latim."
+  },
+  {
+   "bloco": "secao 8 trecho 1",
+   "antes": "imediatamente antes de: E entram em Cafarnaum",
+   "depois": "imediatamente antes do passo: E entram em Cafarnaum",
+   "motivo": "R-mc01-15 (revisor): G-10, alternativa: «ante illud, X» como «super illud, X» → «sobre o passo: X» da tabela das indicações."
+  },
+  {
+   "bloco": "secao 9 trecho 7",
+   "antes": "cada um dos Profetas",
+   "depois": "cada um dos profetas",
+   "motivo": "R-mc01-16 (revisor): Os profetas como pessoas, com minúscula (TRADUCAO.md); «Profetas» só para a Escritura («a Lei e os Profetas»)."
+  },
+  {
+   "bloco": "secao 9 trecho 7",
+   "antes": "mas denuncia que ele é o único",
+   "depois": "mas declara que ele é o único",
+   "motivo": "R-mc01-17 (revisor): «denuntiare» é «declarar, anunciar»; «denunciar» tem em português o sentido de acusar."
+  },
+  {
+   "bloco": "secao 9 trecho 8",
+   "antes": "mas como devia ser dado a conhecer a eles, para ser temido, do poder tirânico dos quais havia de libertar os predestinados",
+   "depois": "mas como devia dar-se a conhecer a eles, que haviam de ser aterrados, de cujo poder tirânico havia de libertar os predestinados",
+   "motivo": "R-mc01-18 (revisor): «eis terrendis»: o gerundivo concorda com «eis» (os demônios, que haviam de ser aterrados), não com Cristo; «do poder tirânico dos quais» desfeito em «de cujo poder tirânico»."
+  },
+  {
+   "bloco": "secao 9 trecho 9",
+   "antes": "nos é dado um dogma salutar",
+   "depois": "nos é dada uma doutrina salutar",
+   "motivo": "R-mc01-19 (revisor): «dogma» → «doutrina», como «divina dogmata» → «as doutrinas divinas» no piloto (mc01, seção 2, trecho 12)."
+  },
+  {
+   "bloco": "secao 9 trecho 10",
+   "antes": "sobre o passo: E dilacerando-o",
+   "depois": "sobre: E dilacerando-o",
+   "motivo": "R-mc01-20 (revisor): G-13, alternativa: o latim tem «super X», sem «illud»: «sobre: X» (tabela das indicações)."
+  },
+  {
+   "bloco": "secao 9 trecho 11",
+   "antes": "mostravam nas terras obras celestes",
+   "depois": "mostravam na terra obras celestes",
+   "motivo": "R-mc01-21 (revisor): «in terris»: «na terra»."
+  },
+  {
+   "bloco": "secao 9 trecho 11",
+   "antes": "segundo o testemunho do Evangelista",
+   "depois": "segundo o testemunho do evangelista",
+   "motivo": "R-mc01-22 (revisor): «evangelista» com minúscula, como no piloto («O evangelista Marcos»)."
+  },
+  {
+   "bloco": "secao 10 trecho 4",
+   "antes": "ou o perdoa piedosamente aos que o pedem, ainda que não entendido",
+   "depois": "ou o perdoa aos que pedem piedosamente, ainda que não entendido",
+   "motivo": "R-mc01-23 (revisor): «pie petentibus»: o advérbio é dos que pedem, não de quem perdoa."
+  },
+  {
+   "bloco": "secao 11 trecho 3",
+   "antes": "isto é, a saber, aqueles que tinham fé",
+   "depois": "isto é, aqueles que tinham fé",
+   "motivo": "R-mc01-24 (revisor): O mesmo que R-mc01-05."
+  },
+  {
+   "bloco": "secao 11 trecho 4",
+   "antes": "que os Profetas tinham dito",
+   "depois": "que os profetas tinham dito",
+   "motivo": "R-mc01-25 (revisor): O mesmo que R-mc01-16."
+  },
+  {
+   "bloco": "secao 11 trecho 5",
+   "antes": "Não, portanto, persuadiu os judeus a crucificá-lo porque julgasse que não era Filho de Deus",
+   "depois": "Não persuadiu, portanto, os judeus a crucificá-lo por julgar que não era Filho de Deus",
+   "motivo": "R-mc01-26 (revisor): Ordem e modo: a negação vai com o verbo, e «quia putavit» (indicativo) é causa real, não alegada."
+  },
+  {
+   "bloco": "secao 11 trecho 8",
+   "antes": "segundo a ordem de Beda, perto do meio",
+   "depois": "segundo a ordem, perto do meio",
+   "motivo": "R-mc01-27 (revisor): G-16, alternativa: nada se acrescenta à indicação (TRADUCAO.md); o latim tem «secundum ord.» sem nome."
+  },
+  {
+   "bloco": "secao 12 trecho 3",
+   "antes": "sobre: Saiu para um lugar deserto",
+   "depois": "sobre: Sai para um lugar deserto",
+   "motivo": "R-mc01-28 (revisor): G-17, alternativa: o lema da indicação fica como a edição o dá («Abit», presente), ainda que difira do Evangelho (TRADUCAO.md, indicações)."
+  },
+  {
+   "bloco": "secao 12 trecho 5",
+   "antes": "Teofilato | Mc 1, sobre: Vamos às aldeias vizinhas",
+   "depois": "Teofilato | sobre: Vamos às aldeias vizinhas",
+   "motivo": "R-mc01-29 (revisor): O latim é «(super Eamus in proximos vicos)», sem «Marc. 1»: nada se acrescenta à indicação."
+  },
+  {
+   "bloco": "secao 12 trecho 8",
+   "antes": "Teofilato | Mc 1, sobre: Pregava nas sinagogas",
+   "depois": "Teofilato | sobre: Pregava nas sinagogas",
+   "motivo": "R-mc01-30 (revisor): O latim é «(super Praedicabat in synagogis)», sem «Marc. 1»."
+  },
+  {
+   "bloco": "secao 12 trecho 6",
+   "antes": "isto é, a saber, quando afirma",
+   "depois": "isto é, quando afirma",
+   "motivo": "R-mc01-31 (revisor): O mesmo que R-mc01-05."
+  },
+  {
+   "bloco": "secao 12 trecho 6",
+   "antes": "denunciando a dispensação",
+   "depois": "declarando a dispensação",
+   "motivo": "R-mc01-32 (revisor): O mesmo que R-mc01-17."
+  },
+  {
+   "bloco": "secao 12 trecho 7",
+   "antes": "de que Mateus faz memória; o qual Marcos não rememorou de todo",
+   "depois": "de que Mateus faz menção; o qual Marcos não mencionou de todo",
+   "motivo": "R-mc01-33 (revisor): «commemorationem facit … non commemoravit»: «fazer menção … mencionar», o mesmo verbo dos dois lados; «rememorar» é recordar."
+  },
+  {
+   "bloco": "secao 12 trecho 7",
+   "antes": "não em contexto, mas esparsas",
+   "depois": "não seguidamente, mas esparsas",
+   "motivo": "R-mc01-34 (revisor): «non contextim, sed sparsim»: «contextim» é «em sequência, seguidamente»."
+  },
+  {
+   "bloco": "secao 13 trecho 1",
+   "antes": "para que a própria ordem da restauração no Senhor fosse a ordem da queda nos protoplastos",
+   "depois": "para que a ordem da restauração no Senhor fosse a mesma que fora a ordem da queda nos protoplastos",
+   "motivo": "R-mc01-35 (revisor): «ut ipse esset ordo restaurationis … qui erat ordo casus»: «ipse … qui» é «o mesmo … que»."
+  },
+  {
+   "bloco": "secao 13 trecho 11",
+   "antes": "Para que, isto é, a saber, o sacerdote",
+   "depois": "Para que, isto é, o sacerdote",
+   "motivo": "R-mc01-36 (revisor): O mesmo que R-mc01-05. Com ela, o aviso de razão do bloco desaparece."
+  },
+  {
+   "bloco": "secao 13 trecho 14",
+   "antes": "para que, isto é, a saber, os seus eleitos",
+   "depois": "para que, isto é, os seus eleitos",
+   "motivo": "R-mc01-37 (revisor): O mesmo que R-mc01-05 («videlicet»)."
+  },
+  {
+   "bloco": "secao 13 trecho 13",
+   "antes": "Se alguém, porém, se inquieta como o Senhor parece aprovar",
+   "depois": "Se alguém, porém, estranha que o Senhor pareça aprovar",
+   "motivo": "R-mc01-38 (revisor): G-23: «si quem movet quomodo»: «se a alguém causa estranheza que»; «se inquieta como» não se diz."
+  },
+  {
+   "bloco": "secao 13 trecho 13",
+   "antes": "Teofilato (pouco depois do fim do Com.",
+   "depois": "Teofilato (pouco antes do fim do Com.",
+   "motivo": "R-mc01-39 (revisor): G-25: «parum a fine» é «pouco antes do fim», como «parum a princ.» é «pouco depois do início» (tabela das indicações)."
+  },
+  {
+   "bloco": "secao 13 trecho 19",
+   "antes": "Jesus não foi manifestado a todos, aos que servem aos largos e plátanos louvores",
+   "depois": "Jesus não foi manifestado a todos os que servem aos louvores largos e de plátanos",
+   "motivo": "R-mc01-40 (revisor): G-26: «non omnibus … qui … serviunt»: o relativo restringe «todos», sem vírgula. «plataneis» está nas quatro leituras (as duas de Parma, Vivès e Turim) e fica traduzido literalmente («de plátanos»); a nota (4) dos editores de Parma na p. 347 (revisao/notas-tiradas.tsv) diz «P. Nicolai ponit plateanis» (de «platea», praça: os louvores das praças). A tradução segue a edição de Parma (D4); a leitura de Nicolai fica registrada aqui e no diário."
+  },
+  {
+   "bloco": "secao 6 trecho 4",
+   "antes": "Pois, cessando a lei, nasce",
+   "depois": "Pois, cessando a Lei, nasce",
+   "motivo": "R-mc01-41 (revisor): Lei com maiúscula quando é a Lei de Moisés (TRADUCAO.md, maiúsculas): todas as ocorrências das seções 5 a 13 o são."
+  },
+  {
+   "bloco": "secao 6 trecho 5",
+   "antes": "a lei na Judeia",
+   "depois": "a Lei na Judeia",
+   "motivo": "R-mc01-42 (revisor): Lei com maiúscula quando é a Lei de Moisés (TRADUCAO.md, maiúsculas): todas as ocorrências das seções 5 a 13 o são."
+  },
+  {
+   "bloco": "secao 6 trecho 8",
+   "antes": "o tempo da lei; como se dissesse: Até o tempo presente operava a lei;",
+   "depois": "o tempo da Lei; como se dissesse: Até o tempo presente operava a Lei;",
+   "motivo": "R-mc01-43 (revisor): Lei com maiúscula quando é a Lei de Moisés (TRADUCAO.md, maiúsculas): todas as ocorrências das seções 5 a 13 o são."
+  },
+  {
+   "bloco": "secao 8 trecho 2",
+   "antes": "pois a lei mandava",
+   "depois": "pois a Lei mandava",
+   "motivo": "R-mc01-44 (revisor): Lei com maiúscula quando é a Lei de Moisés (TRADUCAO.md, maiúsculas): todas as ocorrências das seções 5 a 13 o são."
+  },
+  {
+   "bloco": "secao 8 trecho 3",
+   "antes": "acrescentava à lei o que",
+   "depois": "acrescentava à Lei o que",
+   "motivo": "R-mc01-45 (revisor): Lei com maiúscula quando é a Lei de Moisés (TRADUCAO.md, maiúsculas): todas as ocorrências das seções 5 a 13 o são."
+  },
+  {
+   "bloco": "secao 9 trecho 13",
+   "antes": "pois sem a lei pecaram, sem a lei pereceram",
+   "depois": "pois sem a Lei pecaram, sem a Lei pereceram",
+   "motivo": "R-mc01-46 (revisor): Lei com maiúscula quando é a Lei de Moisés (TRADUCAO.md, maiúsculas): todas as ocorrências das seções 5 a 13 o são."
+  },
+  {
+   "bloco": "secao 10 trecho 6",
+   "antes": "não está sob a lei, mas acima da lei, e que",
+   "depois": "não está sob a Lei, mas acima da Lei, e que",
+   "motivo": "R-mc01-47 (revisor): Lei com maiúscula quando é a Lei de Moisés (TRADUCAO.md, maiúsculas): todas as ocorrências das seções 5 a 13 o são."
+  },
+  {
+   "bloco": "secao 11 trecho 4",
+   "antes": "prometido pela lei:",
+   "depois": "prometido pela Lei:",
+   "motivo": "R-mc01-48 (revisor): Lei com maiúscula quando é a Lei de Moisés (TRADUCAO.md, maiúsculas): todas as ocorrências das seções 5 a 13 o são."
+  },
+  {
+   "bloco": "secao 13 trecho 3",
+   "antes": "abolir a lei, mas cumpri-la” aquele que era excluído pela lei,",
+   "depois": "abolir a Lei, mas cumpri-la” aquele que era excluído pela Lei,",
+   "motivo": "R-mc01-49 (revisor): Lei com maiúscula quando é a Lei de Moisés (TRADUCAO.md, maiúsculas): todas as ocorrências das seções 5 a 13 o são."
+  },
+  {
+   "bloco": "secao 13 trecho 3",
+   "antes": "não vem da lei, mas está acima da lei.",
+   "depois": "não vem da Lei, mas está acima da Lei.",
+   "motivo": "R-mc01-50 (revisor): Lei com maiúscula quando é a Lei de Moisés (TRADUCAO.md, maiúsculas): todas as ocorrências das seções 5 a 13 o são."
+  },
+  {
+   "bloco": "secao 13 trecho 6",
+   "antes": "porque na lei foi dito",
+   "depois": "porque na Lei foi dito",
+   "motivo": "R-mc01-51 (revisor): Lei com maiúscula quando é a Lei de Moisés (TRADUCAO.md, maiúsculas): todas as ocorrências das seções 5 a 13 o são."
+  },
+  {
+   "bloco": "secao 13 trecho 6",
+   "antes": "e que a lei não fora posta",
+   "depois": "e que a Lei não fora posta",
+   "motivo": "R-mc01-52 (revisor): Lei com maiúscula quando é a Lei de Moisés (TRADUCAO.md, maiúsculas): todas as ocorrências das seções 5 a 13 o são."
+  },
+  {
+   "bloco": "secao 13 trecho 6",
+   "antes": "o Senhor da lei, e que",
+   "depois": "o Senhor da Lei, e que",
+   "motivo": "R-mc01-53 (revisor): Lei com maiúscula quando é a Lei de Moisés (TRADUCAO.md, maiúsculas): todas as ocorrências das seções 5 a 13 o são."
+  },
+  {
+   "bloco": "secao 13 trecho 10",
+   "antes": "o que é da lei, para tapar",
+   "depois": "o que é da Lei, para tapar",
+   "motivo": "R-mc01-54 (revisor): Lei com maiúscula quando é a Lei de Moisés (TRADUCAO.md, maiúsculas): todas as ocorrências das seções 5 a 13 o são."
+  },
+  {
+   "bloco": "secao 13 trecho 11",
+   "antes": "não pela ordem da lei, mas pela graça de Deus, acima da lei.",
+   "depois": "não pela ordem da Lei, mas pela graça de Deus, acima da Lei.",
+   "motivo": "R-mc01-55 (revisor): Lei com maiúscula quando é a Lei de Moisés (TRADUCAO.md, maiúsculas): todas as ocorrências das seções 5 a 13 o são."
+  },
+  {
+   "bloco": "secao 13 trecho 12",
+   "antes": "contra a lei, mas antes confirmava a lei, a tal ponto que ele mesmo operava os preceitos da lei.",
+   "depois": "contra a Lei, mas antes confirmava a Lei, a tal ponto que ele mesmo operava os preceitos da Lei.",
+   "motivo": "R-mc01-56 (revisor): Lei com maiúscula quando é a Lei de Moisés (TRADUCAO.md, maiúsculas): todas as ocorrências das seções 5 a 13 o são."
+  },
+  {
+   "bloco": "secao 5 trecho 6",
+   "antes": "no ermo da santa conduta",
+   "depois": "no ermo do santo modo de vida",
+   "motivo": "R-mc01-57 (revisor): G-06, alternativa: «conversatio» → «modo de vida», em linha com o piloto («internae conversationis» → «do seu viver interior», seção 3, trecho 11); «conduta» lê-se como comportamento exterior."
+  },
+  {
+   "bloco": "secao 6 trecho 8",
+   "antes": "que é a conduta segundo o Evangelho",
+   "depois": "que é o modo de vida segundo o Evangelho",
+   "motivo": "R-mc01-58 (revisor): G-06, alternativa: «conversatio» → «modo de vida», em linha com o piloto («internae conversationis» → «do seu viver interior», seção 3, trecho 11); «conduta» lê-se como comportamento exterior."
+  },
+  {
+   "bloco": "secao 7 trecho 7",
+   "antes": "a casa da conduta paterna",
+   "depois": "a casa do modo de vida paterno",
+   "motivo": "R-mc01-59 (revisor): G-06, alternativa: «conversatio» → «modo de vida», em linha com o piloto («internae conversationis» → «do seu viver interior», seção 3, trecho 11); «conduta» lê-se como comportamento exterior."
+  },
+  {
+   "bloco": "secao 7 trecho 7",
+   "antes": "a barca da antiga conduta",
+   "depois": "a barca do antigo modo de vida",
+   "motivo": "R-mc01-60 (revisor): G-06, alternativa: «conversatio» → «modo de vida», em linha com o piloto («internae conversationis» → «do seu viver interior», seção 3, trecho 11); «conduta» lê-se como comportamento exterior."
   }
  ],
  "duvidas": [
@@ -479,7 +839,7 @@
   {
    "bloco": "secao 5 trecho 1",
    "latim": "sed aliunde in tentationem quasi expulsos victores existere",
-   "traducao": "mas que, por outra via, os que são como expulsos para a tentação existam vencedores",
+   "traducao": "mas que, como que expulsos por outrem para a tentação, se mostrem vencedores.",
    "nota": "frase obscura; traduzida como segunda completiva depois de «innuit», com acréscimos mínimos («que», «os que são», «por outra via»)."
   },
   {
@@ -515,7 +875,7 @@
   {
    "bloco": "secao 5 trecho 6",
    "latim": "in eremo sanctae conversationis",
-   "traducao": "no ermo da santa conduta",
+   "traducao": "no ermo do santo modo de vida",
    "nota": "«conversatio» → «conduta», sempre."
   },
   {
@@ -527,7 +887,7 @@
   {
    "bloco": "secao 5 trecho 1",
    "latim": "sed aliunde in tentationem quasi expulsos victores existere",
-   "traducao": "mas que, por outra via, os que são como expulsos para a tentação existam vencedores",
+   "traducao": "mas que, como que expulsos por outrem para a tentação, se mostrem vencedores.",
    "nota": "frase obscura: «innuit ne homo seipsum … ingerat, sed … existere». Traduzi o segundo membro como segunda completiva no subjuntivo («existam»), com os acréscimos «que», «os que são» e «por outra via» («aliunde»), que o português pede. Dúvida e pergunta G."
   },
   {
@@ -563,7 +923,7 @@
   {
    "bloco": "secao 6 trecho 1",
    "latim": "Marcus Evangelista Matthaeum jn ordine sequitur",
-   "traducao": "O evangelista Marcos segue-se a Mateus na ordem",
+   "traducao": "O evangelista Marcos segue a Mateus na ordem",
    "nota": "«jn ordine» é forma de OCR: «in ordine» no Arquivo, em Vives e em Turim; só a leitura nova de Parma traz «jn». Lida «in ordine». O verbo «sequitur» é o verbo da frase, não a fórmula de ligação; para que a medida da fórmula («segue-se») fique satisfeita sem mudar o sentido, escrevi «segue-se a Mateus» (= vem depois de Mateus). Pergunta G."
   },
   {
@@ -605,7 +965,7 @@
   {
    "bloco": "secao 6 trecho 9",
    "latim": "Qui enim designat nucleum, frangit nucem",
-   "traducao": "Pois quem designa o núcleo, quebra a noz",
+   "traducao": "Pois quem deseja o núcleo quebra a noz.",
    "nota": "«nucleus» → «núcleo» (a amêndoa dentro da noz); tradução literal; a vírgula entre sujeito e verbo é de Parma («Qui enim designat nucleum, frangit nucem»); o português a dispensaria, mas fica como a edição dá. Pergunta G."
   },
   {
@@ -623,7 +983,7 @@
   {
    "bloco": "secao 7 trecho 5",
    "latim": "Post hos vero piscatur Jacobum et Joannem",
-   "traducao": "Depois destes, pesca ainda Tiago e João",
+   "traducao": "Depois destes, porém, pesca Tiago e João",
    "nota": "«piscatur» (verbo «pescar», sem objeto de peixes) → «pesca»; «vero» → «ainda», para dar a continuação."
   },
   {
@@ -665,7 +1025,7 @@
   {
    "bloco": "secao 8 trecho 1",
    "latim": "Marc. 1, immediate ante illud, Et ingrediuntur Capharnaum",
-   "traducao": "Mc 1, imediatamente antes de: E entram em Cafarnaum",
+   "traducao": "Mc 1, imediatamente antes do passo: E entram em Cafarnaum",
    "nota": "«immediate ante illud, X» → «imediatamente antes de: X» (forma própria, fora da tabela, por analogia com «sobre o passo»); lema como o Evangelho. Pergunta G."
   },
   {
@@ -707,7 +1067,7 @@
   {
    "bloco": "secao 9 trecho 10",
    "latim": "super Et discerpens eum",
-   "traducao": "sobre o passo: E dilacerando-o",
+   "traducao": "sobre: E dilacerando-o",
    "nota": "«super illud» → «sobre o passo» (aqui a forma é «super X» sem «illud»; «sobre: E dilacerando-o» seria a forma simples). Escolhi «sobre o passo:» por clareza; pergunta G."
   },
   {
@@ -785,7 +1145,7 @@
   {
    "bloco": "secao 11 trecho 5",
    "latim": "eam nunc per signorum potentiam vel intellexit, vel potius suspicatus est esse Filium Dei Non igitur",
-   "traducao": "agora, pelo poder dos sinais, ou compreendeu, ou antes suspeitou que era Filho de Deus. Não, portanto",
+   "traducao": "agora, pelo poder dos sinais, ou compreendeu, ou antes suspeitou que era Filho de Deus. Não persuadiu, portanto, os judeus a crucificá-lo por julgar que não era Filho de Deus",
    "nota": "«eam nunc» (Arquivo e Vives trazem «eam») — a forma leva a pensar em «eum», mas não é erro de Parma da tabela; traduzi sem ela, dando a seu valor de «agora». Falta o ponto entre «Dei» e «Non» (maiúscula): entra o ponto (leitura pelo sentido). As testemunhas não foram achadas com a vizinhança «Dei Non»."
   },
   {
@@ -803,7 +1163,7 @@
   {
    "bloco": "secao 11 trecho 8",
    "latim": "cap. 8, secundum ord. cir. medium",
-   "traducao": "cap. 8, segundo a ordem de Beda, perto do meio",
+   "traducao": "cap. 8, segundo a ordem, perto do meio",
    "nota": "«secundum ord.» → «segundo a ordem de Beda» (o latim abrevia «ord.»; o nome de Beda é do autor do trecho); «cir. medium» → «perto do meio» (tabela «circa med.»). Pergunta G."
   },
   {
@@ -875,13 +1235,13 @@
   {
    "bloco": "secao 13 trecho 1",
    "latim": "qui erat ordo casus jn protoplastis",
-   "traducao": "fosse a ordem da queda nos protoplastos",
+   "traducao": "para que a ordem da restauração no Senhor fosse a mesma que fora a ordem da queda nos protoplastos",
    "nota": "«jn protoplastis» é OCR de «in protoplastis» (Turim: «in protoplastis»; a Parma nova traz «jn»): lido «in protoplastis». «protoplastis» → «protoplastos» (os primeiros formados), palavra sem precedente em portugues/."
   },
   {
    "bloco": "secao 13 trecho 3",
    "latim": "«Non venit solvere legem, sed adimplere» ille qui excludebatur a lege",
-   "traducao": "“Não veio abolir a lei, mas cumpri-la” aquele que era excluído pela lei",
+   "traducao": "“Não veio abolir a Lei, mas cumpri-la” aquele que era excluído pela Lei,",
    "nota": "aspas «» → “”; Parma não põe pontuação depois do fecho das aspas, e a tradução também não; o texto de trabalho traz «venit» (3.ª pessoa), e a tradução diz «veio»; não se emenda para «veni» (1.ª pessoa) e a discrepância com a Vulgata vai à pergunta G. «Matth. 5» → «Mt 5»."
   },
   {
@@ -953,7 +1313,7 @@
   {
    "bloco": "secao 13 trecho 12",
    "latim": "tamquam in hujusmodi testimonium quod non erat contra legem, sed magis legem confirmabat, intantum quod ipse legis operaretur praecepta",
-   "traducao": "como em testemunho de que isto não era contra a lei, mas antes confirmava a lei, a tal ponto que ele mesmo operava os preceitos da lei",
+   "traducao": "como em testemunho de que isto não era contra a Lei, mas antes confirmava a Lei, a tal ponto que ele mesmo operava os preceitos da Lei.",
    "nota": "«hujusmodi testimonium» → «testemunho deste gênero» simplificado em «em testemunho»; «intantum» → «a tal ponto»."
   },
   {
@@ -965,7 +1325,7 @@
   {
    "bloco": "secao 13 trecho 13",
    "latim": "Theophylactus (parum a fine Com. in 1 cap. Marc.).",
-   "traducao": "Teofilato (pouco depois do fim do Com. no cap. 1 de Marcos).",
+   "traducao": "Teofilato (pouco antes do fim do Com. no cap. 1 de Marcos).",
    "nota": "o autor aparece no meio do texto, com a indicação entre parênteses: o par «(» «)» fica no mesmo lugar, o ponto final depois do parêntese fica, como o latim; «parum a fine» → «pouco depois do fim» (forma de «parum a princ.»), e «Com.» fica abreviado («Comentário»). Pergunta G."
   },
   {
@@ -1007,7 +1367,7 @@
   {
    "bloco": "secao 13 trecho 19",
    "latim": "qui latis, atque plataneis serviunt laudibus, et propriis voluntatibus",
-   "traducao": "aos que servem aos largos e plátanos louvores, e às próprias vontades",
+   "traducao": "Jesus não foi manifestado a todos os que servem aos louvores largos e de plátanos, e às próprias vontades",
    "nota": "«latis, atque plataneis» (Arquivo, Vives, Turim e Parma nova a trazem): palavra obscura, provavelmente «plateis» (praças); traduzi literalmente «largos e plátanos» (de plátano) e registrei como dúvida: o sentido é «louvores largos e de praça». Pergunta G."
   },
   {
@@ -1120,6 +1480,6 @@
   }
  ],
  "exames": {
-  "secao 13 trecho 11: razao": "O latim tem 15 palavras e a tradução, 26 (razão 1,73, pouco acima de 1,70). O excesso vem de «Ut scilicet» → «Para que, isto é, a saber,» (fórmula fixa que acrescenta três palavras) e de «supra legem» → «acima da lei» com preposição composta. Nenhuma oração foi omitida nem acrescentada."
+  "secao 6 trecho 1: fórmula": "Exame do revisor (R-mc01-03): o único «sequitur» do bloco é verbo com objeto («Marcus Evangelista Matthaeum in ordine sequitur», Marcos vem depois de Mateus na ordem), não a fórmula que introduz o lema; traduzido «segue a Mateus na ordem». O bloco não tem lema introduzido por «Sequitur». Nenhuma frase omitida."
  }
 }

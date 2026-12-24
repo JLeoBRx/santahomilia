@@ -248,11 +248,28 @@ describe('Catena Aurea, Marcos, Etapa 2 (tradução)', { skip: !fs.existsSync(pa
     });
   }
 
-  test('o rascunho do piloto de mc01 (seções 1 a 4) está marcado como parcial e tem os dois erros de Parma registrados', () => {
-    const r = fs.readFileSync(path.join(M, 'oficina', 'rascunhos', 'mc01.txt'), 'utf8');
-    assert.match(r, /^@parcial secoes 1-4$/m);
-    const E = JSON.parse(fs.readFileSync(path.join(M, 'oficina', 'especificacoes', 'mc01.json'), 'utf8'));
-    assert.deepEqual(E.erros_de_parma.map((e) => e.le), ['nuntiaret', 'melle']);
-    for (const d of E.duvidas) assert.ok(r.includes(d.traducao.split(' … ')[0]), d.traducao);
+  test('cada rascunho da oficina tem especificação; completo, registra todos os erros de Parma do capítulo; o piloto de mc01 continua lá', () => {
+    const RD = path.join(M, 'oficina', 'rascunhos');
+    for (const f of fs.readdirSync(RD).filter((x) => /^mc\d\d\.txt$/.test(x))) {
+      const c = f.slice(0, 4);
+      const r = fs.readFileSync(path.join(RD, f), 'utf8');
+      assert.ok(!fs.existsSync(path.join(M, 'portugues', f)), `${c}: está no rascunho e na tradução conferida`);
+      const E = JSON.parse(fs.readFileSync(path.join(M, 'oficina', 'especificacoes', `${c}.json`), 'utf8'));
+      const d5 = D5.filter((e) => Number(e.capitulo) === Number(c.slice(2)));
+      const reg = E.erros_de_parma.map((e) => e.chave);
+      for (const k of reg) assert.ok(d5.some((e) => e.chave === k), `${c}: ${k} não é erro de Parma do capítulo`);
+      if (!/^@parcial/m.test(r)) assert.deepEqual([...reg].sort(), d5.map((e) => e.chave).sort(), c);
+      for (const e of E.erros_de_parma) assert.equal(e.le, d5.find((x) => x.chave === e.chave).a_traducao_le, `${c}: ${e.chave}`);
+    }
+    // as seções 1 a 4 de mc01 (piloto da 2-01, aprovado pelo responsável) continuam como foram aprovadas,
+    // no rascunho ou, depois do fechamento, na tradução conferida
+    const p1 = [path.join(RD, 'mc01.txt'), path.join(M, 'portugues', 'mc01.txt')].find((x) => fs.existsSync(x));
+    const r1 = fs.readFileSync(p1, 'utf8');
+    const E1 = JSON.parse(fs.readFileSync(path.join(M, 'oficina', 'especificacoes', 'mc01.json'), 'utf8'));
+    assert.match(r1, /seções 1 a 4 na tarefa 2-01, piloto, 2026-12-24/);
+    assert.deepEqual(E1.erros_de_parma.slice(0, 2).map((e) => e.le), ['nuntiaret', 'melle']);
+    for (const d of E1.duvidas.filter((x) => /^secao [1-4] /.test(x.bloco))) {
+      for (const t of d.traducao.split(' … ')) assert.ok(r1.includes(t), t);
+    }
   });
 });

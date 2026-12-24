@@ -153,10 +153,17 @@ incompleto («Marc. 4, cap.») fica incompleto.
 | par. a med. | pouco depois do meio |
 | ante fin. | antes do fim |
 | in fine | no fim |
+| a med., a medio | a partir do meio |
+| cir. medium | perto do meio |
+| in med. | no meio |
+| ante med. | antes do meio |
+| non rem. a princ. | não longe do início |
+| parum a fine | pouco antes do fim |
 | ibidem | no mesmo lugar |
 | ubi supra | no lugar citado |
 | super X | sobre: X |
 | super illud, X | sobre o passo: X |
+| immediate ante illud, X | imediatamente antes do passo: X |
 | Marc. 1 | Mc 1 |
 | secundum ord. Bedae / secundum Bedam | segundo a ordem de Beda / segundo Beda |
 | in nov. exempl. | nos exemplares novos |
@@ -209,18 +216,31 @@ qual sou digno»).
 | paranymphus | paraninfo |
 | Hierosolymitae universi | todos os de Jerusalém |
 | complacui | me comprazi |
+| lex (de Moisés) | a Lei |
+| protinus | imediatamente |
+| statim | logo |
+| continuo | sem demora |
+| conversatio | modo de vida; viver |
+| sermo | sermão (o do monte); discurso |
+| dogma, dogmata | doutrina(s) |
+| denuntiare | declarar, anunciar (não «denunciar») |
+| commemorare, commemorationem facere | mencionar, fazer menção |
+
+As linhas acrescentadas às tabelas das indicações e do glossário depois do piloto
+vêm da revisão do ciclo 1 (`oficina/revisao.md`): formas que o tradutor fixou ou
+que o revisor decidiu, dentro destes mesmos critérios.
 
 ## Fórmulas fixas
 
 | Latim | Português |
 |---|---|
-| Sequitur | Segue-se |
+| Sequitur (introduz o lema) | Segue-se (quando «sequitur» é verbo com objeto, «Marcus … Matthaeum sequitur», traduz-se «segue», e o aviso de fórmula se examina) |
 | Vel (no começo do trecho) | Ou então, |
 | Vel aliter | Ou de outro modo |
 | subditur, subdit, subjungit | acrescenta(-se) |
 | quasi diceret | como se dissesse |
 | idest | isto é |
-| scilicet | isto é, a saber |
+| scilicet, videlicet | isto é (ou «a saber», conforme a frase; nunca as duas juntas) |
 | Ecce | Eis |
 | Amen dico vobis | Em verdade vos digo |
 | unde | por isso |
