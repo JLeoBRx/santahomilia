@@ -216,6 +216,126 @@
    "latim": "super Satuit cum in medio",
    "traducao": "sobre: Colocou-o no meio",
    "nota": "«Satuit» → «Statuit» (D5, l407:2268:3407) e «cum» → «eum» (D5, l407:2423:3425, provável; o lema é «Statuit eum in medio»): «Colocou-o no meio»; indicação traduzida pelo lema do Evangelho."
+  },
+  {
+   "bloco": "secao 5 trecho 1",
+   "latim": "Respondit illi Joannes dicens?. Magister",
+   "traducao": "Respondeu-lhe João, dizendo?. Mestre",
+   "nota": "«dicens?.» fica como a edição dá (ponto de interrogação solto); registrado em G."
+  },
+  {
+   "bloco": "secao 5 trecho 4",
+   "latim": "ipsosmet per hanc ineffabilem gratiam inducit ut fiant meliores",
+   "traducao": "por esta graça inefável os leva a se tornarem melhores",
+   "nota": "«inducit ut fiant» → «leva a se tornarem»; «ipsosmet» → «os» (ênfase não repetida)."
+  },
+  {
+   "bloco": "secao 5 trecho 6",
+   "latim": "neque enim illi in nomine Christi miracula faciebat; sed deceptionibus quibusdam facere videbantur",
+   "traducao": "que nem faziam milagres em nome de Cristo; mas pareciam fazê-los por certos enganos",
+   "nota": "«faciebat» (singular, com sujeito plural «illi») → «faziam»; registrado em G."
+  },
+  {
+   "bloco": "secao 5 trecho 8",
+   "latim": "An hoc interesse aliquis dicet, quia hic discipulis ait",
+   "traducao": "Ou alguém dirá que isto importa, porque aqui diz aos discípulos",
+   "nota": "«An» → «Ou»; «interesse» → «importa»."
+  },
+  {
+   "bloco": "secao 5 trecho 12",
+   "latim": "Et ne quis paupertatem alleget, ponit illud quo non contingit egere",
+   "traducao": "E para que ninguém alegue pobreza, põe aquilo de que ninguém precisa carecer",
+   "nota": "«quo non contingit egere» → «de que ninguém precisa carecer» (sentido: coisa que a ninguém falta)."
+  },
+  {
+   "bloco": "secao 5 trecho 12",
+   "latim": "quasi dicat: Si qui vos propter me honorant; mercedem habent",
+   "traducao": "como se dissesse: Se alguns vos honram por mim; têm recompensa",
+   "nota": "pontuação da edição mantida (ponto e vírgula depois de «honorant»); o «quasi dicat» sem pontuação antes é como a edição dá."
+  },
+  {
+   "bloco": "secao 5 trecho 12",
+   "latim": "Ex manifestis autem nobis tormentum describit intolerabile",
+   "traducao": "Pelas coisas manifestas, porém, descreve-nos um tormento intolerável",
+   "nota": "«Ex manifestis» → «Pelas coisas manifestas»."
+  },
+  {
+   "bloco": "secao 6 trecho 3",
+   "latim": "cujus auxilio quotidiano opus babemus",
+   "traducao": "de cujo auxílio cotidiano temos necessidade",
+   "nota": "«babemus» → «habemus» (D5, l409:613:3681); o Arquivo e o Tesseract trazem «babemus»."
+  },
+  {
+   "bloco": "secao 6 trecho 3",
+   "latim": "ne sj cum perdito in hac vita partem habere: volumus",
+   "traducao": "para que, se queremos ter parte com um perdido nesta vida",
+   "nota": "«sj» lido «si»; os dois-pontos depois de «habere» ficam como a edição dá (vírgula/pontuação irregular)."
+  },
+  {
+   "bloco": "secao 6 trecho 7",
+   "latim": "Sicut autem vermis est dolor interius accusans, sic ignis est poena extrinsecus saeviens",
+   "traducao": "Assim como o verme é a dor que acusa interiormente, assim o fogo é a pena que se exerce exteriormente",
+   "nota": "«saeviens» → «que se exerce» (que se ensaia; alternativa «que se enfurece»)."
+  },
+  {
+   "bloco": "secao 6 trecho 7",
+   "latim": "Vel in verme putredinem gehennae, sicut in ignem ardorem designat",
+   "traducao": "Ou designa no verme a podridão da geena, como no fogo o ardor",
+   "nota": "«Vel» → «Ou»; frase curta sem «então»: «Vel in verme» (trecho em continuação)."
+  },
+  {
+   "bloco": "secao 6 trecho 8",
+   "latim": "hoc proprie, illud tropice",
+   "traducao": "isto propriamente, aquilo em figura",
+   "nota": "«tropice» → «em figura»."
+  },
+  {
+   "bloco": "secao 6 trecho 11",
+   "latim": "Foetor enim vermium de corruptione solet nasci? carnis et sanguinis",
+   "traducao": "O fedor dos vermes, com efeito, costuma nascer da corrupção da carne e do sangue",
+   "nota": "o ponto de interrogação depois de «nasci» é solto: tirado e registrado; «Foetor» → «fedor»."
+  },
+  {
+   "bloco": "secao 6 trecho 11",
+   "latim": "poenam luxuriosis generat aeternam cujus foetorem quisquis vitare desiderat",
+   "traducao": "gera aos luxuriosos a pena eterna, cujo fedor, quem quer que deseje evitar",
+   "nota": "falta pontuação antes de «cujus» no latim; a tradução mantém sem vírgula antes de «cujo» como a edição, e a vírgula depois de «fedor» entra pelo português."
+  },
+  {
+   "bloco": "secao 6 trecho 11",
+   "latim": "Vel ignis est tribulationis, quo patientia fidelium, ut perfectum opus habere possit, exercetur",
+   "traducao": "Ou o fogo é o da tribulação, pelo qual se exerce a paciência dos fiéis, para que possa ter obra perfeita",
+   "nota": "a tradução lê «Vel ignis est tribulationis» como «Ou o fogo é o da tribulação» (frase de continuação, sem «então»)."
+  },
+  {
+   "bloco": "secao 6 trecho 13",
+   "latim": "Vietima Domini est genus humanum",
+   "traducao": "Vítima do Senhor é o gênero humano",
+   "nota": "«Vietima» lido «Victima»."
+  },
+  {
+   "bloco": "secao 6 trecho 13",
+   "latim": "quod hic ratione sapientiae salitur, dum corruptio sanguinis, custodia putredinis et mater vermium, consumetur",
+   "traducao": "que aqui é salgado pela razão da sabedoria, enquanto a corrupção do sangue, custódia da podridão e mãe dos vermes, for consumida",
+   "nota": "«consumetur» (futuro) → «for consumida» (futuro do subjuntivo, depois de «dum» e do futuro «examinabitur»)."
+  },
+  {
+   "bloco": "secao 6 trecho 19",
+   "latim": "Sal insulsum est qui amat principatum et increpare non audet unde sequitur",
+   "traducao": "Sal insípido é quem ama o principado e não ousa repreender; por isso se segue",
+   "nota": "falta pontuação antes de «unde» no latim: entra ponto e vírgula (leitura pelo sentido)."
+  },
+  {
+   "bloco": "secao 6 trecho 20",
+   "latim": "et quo plus sapiunt, eo a concordiae virtute respiscunt",
+   "traducao": "e quanto mais sabem, tanto mais se afastam da virtude da concórdia",
+   "nota": "«respiscunt» (só o Arquivo traz a frase; lido «resipiscunt», «se arrependem», e traduzido pelo sentido da frase «se afastam»); registrado em G."
+  },
+  {
+   "bloco": "secao 6 trecho 23",
+   "latim": "Haec Marcus Dominum locutum fuisse contextim commemorat",
+   "traducao": "Marcos recorda que o Senhor disse estas coisas em contexto",
+   "nota": "«contextim» → «em contexto» (de seguida)."
   }
  ],
  "erros_de_parma": [
@@ -258,9 +378,19 @@
    "le": "eum",
    "traducao": "sobre: Colocou-o no meio",
    "nota": "«cum» → «eum» (D5, provável): «Colocou-o»; o lema é «Statuit eum in medio»."
+  },
+  {
+   "chave": "l409:613:3681",
+   "bloco": "secao 6 trecho 3",
+   "parma": "babemus",
+   "le": "habemus",
+   "traducao": "de cujo auxílio cotidiano temos necessidade",
+   "nota": "«babemus» → «habemus» (D5): «temos necessidade»."
   }
  ],
  "exames": {
-  "secao 3 trecho 27: fórmula": "«Sequitur» aparece no latim em «eum qui carnalia bona non sequitur» (Gregório, Morais, liv. 10): é verbo transitivo, «não segue os bens carnais», e não a fórmula de ligação «Segue-se»; por isso o aviso conta 1 no latim e 0 como fórmula na tradução."
+  "secao 3 trecho 27: fórmula": "«Sequitur» aparece no latim em «eum qui carnalia bona non sequitur» (Gregório, Morais, liv. 10): é verbo transitivo, «não segue os bens carnais», e não a fórmula de ligação «Segue-se»; por isso o aviso conta 1 no latim e 0 como fórmula na tradução.",
+  "secao 5 evangelho: fórmula": "«sequitur» aparece no latim em «qui non sequitur nos» (Marcos 9,37 da Vulgata): é verbo, «que não nos segue», e não a fórmula de ligação «Segue-se»; por isso o aviso conta 1 no latim e 0 como fórmula na tradução.",
+  "secao 5 trecho 1: fórmula": "«sequitur» aparece no latim em «qui non sequitur nos» (Beda, cap. 39): é verbo, «que não nos segue», e não a fórmula de ligação «Segue-se»; por isso o aviso conta 1 no latim e 0 como fórmula na tradução."
  }
 }

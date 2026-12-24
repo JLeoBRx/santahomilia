@@ -1,5 +1,4 @@
 @capitulo 9 | Parma p. 386–394
-@parcial secoes 1-4
 @lingua pt-BR
 @original latim/mc09.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 3, 2026-12-24); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
@@ -316,3 +315,137 @@ Nisto mostra ou, simplesmente, que os pobres de Cristo devem ser recebidos, por 
 
 @trecho Teofilato | a partir do meio do Comentário
 Vê quanto vale a humildade: merece, com efeito, a inabitação do Pai e do Filho, e também do Espírito Santo.
+
+@secao 5 | Vulgata Mc 9,37-41 | atual Mc 9,38-42 | Parma p. 386 (Evangelho), p. 392–393 (comentário)
+@evangelho
+Respondeu-lhe João, dizendo: Mestre, vimos um que, em teu nome, expulsava demônios, e que não nos segue, e proibimo-lo. Jesus, porém, disse: Não o proibais: pois não há ninguém que faça um milagre em meu nome, e possa logo falar mal de mim: pois quem não é contra vós, é por vós. Quem quer que, com efeito, vos tiver dado a beber um cálice de água fria em meu nome, porque sois de Cristo, em verdade vos digo que não perderá a sua recompensa; e quem quer que tiver escandalizado um destes pequeninos que creem em mim, é-lhe melhor que lhe fosse posta ao pescoço uma mó de asno, e fosse lançado ao mar.
+
+@trecho Beda | cap. 39, sobre: Mestre, vimos
+João, amando o Senhor com devoção singular, julgou que devia ser excluído do benefício aquele que não usa retamente do ofício: por isso se diz: Respondeu-lhe João, dizendo?. Mestre, vimos um que, em teu nome, expulsava demônios, e que não nos segue, e proibimo-lo.
+
+@trecho Crisóstomo
+Muitos, com efeito, dos que creram receberam carismas, e contudo não estavam com Cristo; tal era este que expulsava demônios: não se comportavam, com efeito, todos ordenadamente em tudo: uns eram de vida pura, mas não tinham a fé tão perfeita: outros, ao contrário.
+
+@trecho Teofilato | entre o meio e o fim do Comentário
+Ou então, até alguns incrédulos, vendo o nome de Jesus poderoso, diziam também eles esse nome, e faziam sinais, embora fossem indignos da graça divina: queria, com efeito, o Senhor ampliar o seu nome até por meio de indignos.
+
+@trecho Crisóstomo
+João, porém, não proibia por zelo ou movido por inveja aquele que expulsava demônios; mas queria que todos os que invocavam o nome do Senhor seguissem a Cristo, e fossem um só com os discípulos. Mas o Senhor, por meio destes que fazem milagres, embora sejam indignos, provoca outros à fé, e por esta graça inefável os leva a se tornarem melhores: por isso se segue: Jesus, porém, disse: Não o proibais.
+
+@trecho Beda | cap. 39 sobre Marcos
+No que ensina que ninguém deve ser afastado do bem que em parte tem; mas deve ser antes provocado ao que ainda não tem.
+
+@trecho Crisóstomo
+Mostra convenientemente que ele não deve ser proibido, dizendo em seguida: Pois não há ninguém que faça milagres em meu nome, e possa logo falar mal de mim. Diz isto, porém, por causa dos que caíram em heresia, como eram Simão, Menandro e Cerinto, que nem faziam milagres em nome de Cristo; mas pareciam fazê-los por certos enganos. Estes, porém, embora não nos sigam, não poderão contudo dizer firmemente algo contra nós, porque honram, ao operar milagres, o meu nome.
+
+@trecho Teofilato | sobre: Não o proibais
+De que modo, com efeito, fala mal de mim quem tem do meu nome ocasião de glória, e opera milagres pelo fato de que o invoca?
+
+@ligacao
+Segue-se: Pois quem não é contra vós, é por vós.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 4, cap. 5, pouco depois do início
+Deve-se ver que isto não pareça contrário àquela sentença do Senhor, em que diz (Lc 11): “Quem não está comigo, está contra mim.” Ou alguém dirá que isto importa, porque aqui diz aos discípulos, Quem não é contra vós, é por vós; ali, porém, falou de si mesmo, “Quem não está comigo, está contra mim?” como se não pudesse não estar com ele quem se associa aos seus discípulos como a membros dele. Aliás, como será verdadeiro: “Quem vos recebeu, recebeu-me?” Mt 10. Ou pode também não estar contra ele quem tiver estado contra os seus discípulos? Pois onde estará aquilo: “Quem vos despreza, despreza-me?” Lc 10. Mas sem dúvida quer que se entenda que alguém não está com ele na medida em que está contra ele; e não está contra ele na medida em que está com ele: por exemplo, como este que fazia milagres em nome de Cristo, e não estava na sociedade dos discípulos, na medida em que operava milagres naquele nome, estava com eles, e não estava contra eles; na medida, porém, em que não aderia à sociedade deles, não estava com eles, e estava contra eles. Mas porque eles lhe proibiram fazer isto em que estava com eles, o Senhor disse-lhes: Não o proibais: devem, com efeito, proibir aquilo que estava fora da sociedade deles, para que lhe persuadissem a unidade da Igreja, e não aquilo em que estava com eles, recomendando, a saber, o nome do Mestre e Senhor deles na expulsão dos demônios, como faz a Igreja católica, não reprovando nos hereges os sacramentos comuns, mas a divisão, ou alguma sentença adversa à paz e à verdade: nisto, com efeito, são contra nós.
+
+@trecho Crisóstomo
+Ou de outro modo. Isto se diz dos que creem nele, mas não o seguem por frouxidão de vida. Aquilo, porém, diz-se dos demônios, que se esforçam por separar de Deus a todos, e por dispersar a sua congregação.
+
+@ligacao
+Segue-se: Quem quer que, com efeito, vos tiver dado a beber um cálice de água fria em meu nome, porque sois de Cristo, em verdade vos digo, não perderá a sua recompensa.
+
+@trecho Teofilato | sobre: Quem quer que vos der a beber
+Como se dissesse: Não só não proíbo este que em meu nome opera milagres: mas também quem quer que vos tiver dado algo mínimo por causa do meu nome, e vos tiver recebido por mim, e não por graça humana e mundana, não perderá a sua recompensa.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 4, cap. 6, perto do meio
+Daí mostra que aquele de quem João tinha informado não estava tão separado da sociedade dos discípulos que a reprovasse como herege; mas como costumam os homens não ousar ainda receber os sacramentos de Cristo, e contudo favorecer o nome cristão, de modo que acolhem também os cristãos, e não prestam obséquio por outra razão senão porque são cristãos; dos quais diz que não perderão a sua recompensa: não porque já devam parecer a si mesmos seguros e a salvo por esta benevolência que têm para com os cristãos, ainda que não sejam lavados pelo batismo de Cristo, nem se incorporem à sua unidade; mas porque são já de tal modo governados pela misericórdia de Deus que cheguem também a isso, e assim, seguros, partam deste século.
+
+@trecho Crisóstomo
+E para que ninguém alegue pobreza, põe aquilo de que ninguém precisa carecer, a saber, um cálice de água fria; pelo qual também alcançará recompensa. Não é, com efeito, o preço do dado, mas a dignidade dos que recebem e o afeto dos que dão que faz a obra digna de recompensa. Mostra, porém, que os discípulos devem ser recebidos, não só com a palavra, pela recompensa que alguém alcança, mas também porque se é afastado do tormento. Segue-se: E quem tiver escandalizado um destes pequeninos que creem em mim, é-lhe melhor que lhe fosse posta ao pescoço uma mó de asno, e fosse lançado ao mar como se dissesse: Se alguns vos honram por mim; têm recompensa; assim também os que desonram, isto é, escandalizam, receberão o último castigo. Pelas coisas manifestas, porém, descreve-nos um tormento intolerável, fazendo menção da mó e da submersão: e não diz, Suspenda-se uma mó ao pescoço, mas É-lhe bom suportar isto, mostrando que o espera um mal mais grave. Chama, porém, pequeninos que creem nele os que invocam o seu nome, não só os que o seguem; também os que oferecem o cálice frio, e não operam outras coisas maiores. Quer, porém, que nenhum deles seja escandalizado, nem suplantado: isto é, com efeito, proibir de invocar o seu nome.
+
+@trecho Beda | cap. 39 sobre Marcos
+Com razão, porém, chama-se pequenino o que pode ser escandalizado: o que, com efeito, é grande, qualquer coisa que tenha padecido, não se desvia da fé; o que, porém, é pequeno e acanhado de ânimo, procura ocasiões em que seja escandalizado. Por isso convém sobretudo que cuidemos dos que são pequenos na fé, para que, por ocasião de nós, não se ofendam e se afastem da fé, e decaiam da salvação.
+
+@trecho Gregório | sobre Ezequiel (hom. 7)
+Deve-se notar, contudo, que na nossa boa obra, por vezes se deve evitar o escândalo do próximo, por vezes, porém, desprezá-lo como nada. Na medida em que, com efeito, podemos sem pecado evitar o escândalo do próximo, devemos; se, porém, o escândalo se levanta por causa da verdade, é mais útil permitir que nasça o escândalo, do que abandonar-se a verdade.
+
+@trecho Gregório | Pastoral (parte 1, cap. 2)
+Misticamente, porém, pela mó de asno exprime-se o círculo e o labor da vida secular, e pela profundeza do mar designa-se a condenação extrema. Quem, pois, levado à aparência de santidade, destrói os demais ou com a palavra ou com o exemplo; melhor seria sem dúvida que as ações terrenas o constrangessem à morte sob o hábito exterior, do que os ofícios sagrados o mostrassem, na culpa, imitável pelos demais: porque, sem dúvida, se caísse sozinho, a pena do inferno o atormentaria de algum modo mais tolerável.
+
+@secao 6 | Vulgata Mc 9,42-49 | atual Mc 9,43-50 | Parma p. 386 (Evangelho), p. 393–394 (comentário)
+@evangelho
+E se a tua mão te escandalizar, corta-a. Melhor te é entrar aleijado na vida, do que, tendo duas mãos, ir para a geena, para o fogo inextinguível, onde o verme deles não morre, e o fogo não se apaga. E se o teu pé te escandalizar, corta-o. Melhor te é entrar manco na vida eterna, do que, tendo dois pés, ser lançado na geena do fogo inextinguível, onde o verme deles não morre, e o fogo não se apaga. E se o teu olho te escandalizar, arranca-o. Melhor te é entrar caolho no reino de Deus, do que, tendo dois olhos, ser lançado na geena do fogo, onde o verme deles não morre, e o fogo não se apaga. Pois todo será salgado pelo fogo, e toda vítima será salgada com sal. Bom é o sal. Mas se o sal se tornar insípido, com que o temperareis? Tende em vós sal, e tende paz entre vós.
+
+@trecho Beda | cap. 39 sobre Marcos
+Porque acima o Senhor tinha ensinado que não escandalizássemos os que creem nele, agora, em seguida, adverte quanto devemos acautelar-nos dos que se esforçam por nos escandalizar, isto é, por nos impelir à ruína do pecado com a palavra ou com o seu exemplo; por isso se diz: E se a tua mão te escandalizar, corta-a.
+
+@trecho Crisóstomo
+Não diz isto dos membros, mas dos amigos próximos, que, quanto ao necessário, temos na ordem dos membros: nada, com efeito, é tão nocivo como a sociedade perniciosa.
+
+@trecho Beda | cap. 39
+Chama, pois, mão nossa o amigo necessário, de cujo auxílio cotidiano temos necessidade; mas se tal, por causa da alma, quiser prejudicar-nos, deve ser excluído da nossa sociedade, para que, se queremos ter parte com um perdido nesta vida, não pereçamos juntamente com ele no futuro; por isso se segue: Melhor te é entrar aleijado na vida, do que, tendo duas mãos, ir para a geena, para o fogo inextinguível.
+
+@trecho Glosa
+Chama aleijado quem está privado do auxílio de algum amigo: é melhor, com efeito, ir à vida sem amigo, do que ir com ele à geena.
+
+@trecho Jerônimo | sobre: Melhor te é
+Ou de outro modo. Melhor te é entrar aleijado na vida; isto é, sem o principado desejado, do que tendo duas mãos. As duas mãos do principado são a humildade e a soberba. Corta a soberba, tendo um principado humilde.
+
+@trecho Crisóstomo
+Depois, aduz o testemunho profético do profeta Isaías, dizendo: Onde o verme deles não morre, e o fogo não se apaga. Não diz isto do verme sensível, mas chama verme à consciência que morde a alma, por não ter operado o bem. Cada um, com efeito, tornar-se-á acusador de si mesmo, recordando o que fez na vida mortal, e assim o verme deles permanece imortal.
+
+@trecho Beda | cap. 39
+Assim como o verme é a dor que acusa interiormente, assim o fogo é a pena que se exerce exteriormente. Ou designa no verme a podridão da geena, como no fogo o ardor.
+
+@trecho Agostinho | A Cidade de Deus, liv. 21, cap. 9
+Ambas estas coisas, porém, a saber, o fogo e o verme, os que querem que pertençam às penas da alma, e não às do corpo, dizem também que os que tiverem sido separados do reino de Deus são queimados pela dor da alma, tardia e infrutuosamente penitente; e por isso sustentam que o fogo pode, não sem propriedade, ser posto pela dor que queima, segundo aquilo do Apóstolo, 2Cor 11: “Quem é escandalizado, e eu não ardo?” A mesma dor também julgam que se deve entender como o verme, segundo aquilo de Pr 25: “Como a traça ao vestido e o verme à madeira, assim a tristeza atormenta o coração do homem.” Os que, porém, não duvidam que haverá penas da alma e do corpo naquele suplício, afirmam que o corpo é queimado pelo fogo, e a alma, de certo modo, roída pelo verme da tristeza; o que, embora se diga de modo mais crível, porque é decerto absurdo que lá falte a dor ou do corpo ou da alma, eu contudo julgo mais fácil dizer que uma e outra pertencem ao corpo, do que nenhuma: e por isso a dor do ânimo é calada nestas palavras da divina Escritura, porque se entende como consequência que, doendo o corpo, também o ânimo seja atormentado. Escolha, pois, cada um o que lhe agrada: ou atribuir o fogo ao corpo, o verme à alma, isto propriamente, aquilo em figura; ou ambos propriamente ao corpo. Podem, com efeito, animais viver também nos fogos, na queima sem consumição, na dor sem morte, por milagre do potentíssimo criador.
+
+@ligacao
+Segue-se: E se o teu pé te escandalizar.
+
+@trecho Beda | cap. 39 sobre Marcos, a partir do meio
+O pé diz-se amigo por causa do serviço de correr, como acomodado aos nossos usos. Segue-se: E se o teu olho te escandalizar. O olho diz-se amigo útil e solícito e agudo para perscrutar.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 4, cap. 6, a partir do meio
+Aqui, sem dúvida, aparece que os que são devotos ao nome de Cristo, mesmo antes de serem associados ao número dos cristãos, são mais úteis do que os que, já se chamando cristãos e imbuídos dos sacramentos cristãos, persuadem tais coisas, e arrastam consigo à pena eterna aqueles a quem as tiverem persuadido: os quais, pelo nome de membros corporais, como a mão ou o olho que escandaliza, manda arrancar do corpo, isto é, da própria sociedade da unidade; para que, sem eles, se venha antes à vida, do que com eles se vá à geena. Por isto mesmo, porém, são separados aqueles dos quais são separados, porque não consentem nos que lhes persuadem coisas más, isto é, os escandalizam. E se de fato aos bons, com os quais têm sociedade, se tornarem conhecidos por esta perversidade, sejam separados de toda sociedade e da própria participação dos sacramentos divinos. Se, porém, são assim conhecidos por alguns, e a muitos é desconhecida a perversidade deles, devem ser tolerados de modo que nem se consinta com eles na comunhão da iniquidade, nem a sociedade dos bons seja abandonada por causa deles.
+
+@trecho Beda | cap. 39, a partir do meio dele
+Porque, porém, o Senhor tinha feito menção do verme e do fogo pela terceira vez, para que possamos evitar este tormento, acrescenta: Pois todo será salgado pelo fogo. O fedor dos vermes, com efeito, costuma nascer da corrupção da carne e do sangue; e por isso a carne fresca é temperada com sal, para que, seco o humor sanguíneo, não possa criar vermes. E de fato o que é salgado com sal afasta a podridão dos vermes; o que, porém, é salgado com fogo, isto é, guardado com sal espalhado pelos fogos, não só expele os vermes, mas consome também a própria carne. A carne e o sangue, pois, criam vermes: porque o deleite carnal, a que o condimento da continência não resiste, gera aos luxuriosos a pena eterna, cujo fedor, quem quer que deseje evitar, esforce-se por purificar o corpo com o sal da continência, e a mente com o condimento da sabedoria, da mancha do erro e dos vícios. O sal, com efeito, designa a doçura da sabedoria, o fogo a graça do Espírito Santo. Diz, pois: Todo será salgado pelo fogo: porque todo eleito deve ser purgado da corrupção da concupiscência carnal pela sabedoria espiritual. Ou o fogo é o da tribulação, pelo qual se exerce a paciência dos fiéis, para que possa ter obra perfeita.
+
+@trecho Crisóstomo
+Semelhante é a isto o que diz o Apóstolo em 1Cor 3: “Qual seja a obra de cada um, o fogo o provará.”
+
+@ligacao
+Depois aduz, do Levítico, cap. 2, o testemunho, dizendo: E toda vítima será salgada.
+
+@trecho Jerônimo | sobre o passo: E toda vítima
+Vítima do Senhor é o gênero humano, que aqui é salgado pela razão da sabedoria, enquanto a corrupção do sangue, custódia da podridão e mãe dos vermes, for consumida, e ali será examinado no fogo purgatório.
+
+@trecho Beda | cap. 39, um tanto antes do fim
+Podemos também entender assim: que o altar de Deus seja o coração dos eleitos; e as hóstias e sacrifícios a serem oferecidos neste altar são as boas obras dos fiéis. Em todos os sacrifícios, porém, deve oferecer-se sal: porque não há obra boa que o sal da sabedoria não purifica de toda corrupção de vã louvação e dos demais pensamentos maus ou supérfluos.
+
+@trecho Crisóstomo
+Ou então isto se diz porque todo dom da nossa vítima, que se faz segundo a oração e o socorro do próximo, é salgado pelo fogo divino, do qual se diz, Lc 12, Vim lançar fogo à terra: do qual se acrescenta: Bom é o sal, isto é, o fogo da dileção. Mas se o sal se tornar insípido, isto é, privado de si mesmo, e da qualidade própria pela qual se diz bom, com que o temperareis? Há, com efeito, sais que têm sal, os que, a saber, têm a plenitude da graça; e há sais que não têm sal: os que, com efeito, não são pacíficos, são sal insípido.
+
+@trecho Beda | cap. 39, pouco antes do fim
+Ou então bom é o sal: é bom ouvir com frequência a palavra de Deus e temperar com o sal da sabedoria espiritual os arcanos do coração.
+
+@trecho Teofilato | perto do fim do Comentário
+Assim como, com efeito, o sal conserva as carnes, e não deixa que gerem vermes; assim também o discurso do doutor, se for dessecativo, constrange os homens carnais e neles não deixa gerar-se o verme inextinguível: se, porém, for insípido, isto é, se não tiver a virtude dessecativa e conservativa, com que será temperado?
+
+@trecho Crisóstomo
+Ou então, segundo Mateus, os discípulos de Cristo são o sal, que conservam o orbe todo, resistindo à podridão, que vem da idolatria e da fornicação dos pecados. Pode também entender-se que cada um de nós tenha tanto sal quanto é capaz das graças de Deus: por isso também o Apóstolo une a graça ao sal, dizendo em Cl 4: “O vosso discurso seja temperado com sal, na graça.” Sal é também o Senhor Jesus Cristo, que foi suficiente para conservar toda a terra e fez muitos sais na terra: dos quais se algum se estragar (é possível, com efeito, que também os bons se transmutem em podridão) é digno que seja lançado fora.
+
+@trecho Jerônimo | sobre o passo: Bom é o sal
+Ou de outro modo. Sal insípido é quem ama o principado e não ousa repreender; por isso se segue: Tende em vós sal, e tende paz entre vós: para que, a saber, o amor do próximo tempere a salsidão da correção, e o sal da justiça condimente a dileção do próximo.
+
+@trecho Gregório | sobre Ezequiel, no lugar citado
+Ou então isto se diz contra alguns, a quem, enquanto maior ciência exalta, separa da sociedade dos demais; e quanto mais sabem, tanto mais se afastam da virtude da concórdia.
+
+@trecho Gregório | Pastoral (parte 2, cap. 4)
+Quem também se esforça por falar sabiamente, tema muito que, pela sua eloquência, a unidade dos ouvintes se confunda; que, enquanto deseja parecer sábio, não corte insensatamente a trama da unidade.
+
+@trecho Teofilato
+Ou então quem se constringe ao próximo com o vínculo da dileção, este tem sal, e daí a paz com o seu irmão.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 4, cap. 6
+Marcos recorda que o Senhor disse estas coisas em contexto; e pôs algumas que nenhum outro dos evangelistas pôs, outras, porém, que Mateus também pôs, e algumas que Mateus e Lucas: mas eles por outras ocasiões e em outra ordem das coisas; por isso parece-me que também neste lugar o Senhor disse o que disse noutros lugares, porque pertenciam bastante a esta sua mesma sentença, pela qual proibiu que se proibissem os milagres feitos em seu nome, mesmo por aquele que não o seguia com os discípulos.
