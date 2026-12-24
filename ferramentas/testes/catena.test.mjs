@@ -183,3 +183,73 @@ describe('Catena Aurea, Marcos, Etapa 1: texto latino', { skip: !fs.existsSync(p
     });
   }
 });
+
+describe('Catena Aurea, Marcos, Etapa 2 (tradução)', { skip: !fs.existsSync(path.join(C, 'marcos', 'portugues')) }, () => {
+  const M = path.join(C, 'marcos');
+  const R = ler('registro-editorial.json');
+  const sha = (t) => crypto.createHash('sha256').update(t, 'utf8').digest('hex');
+  // D3: o nome português de cada autor, sem mudar a atribuição (TRADUCAO.md)
+  const AUTORES = {
+    Ambrosius: 'Ambrósio', Augustinus: 'Agostinho', Beda: 'Beda', Chrysostomus: 'Crisóstomo', Cyrillus: 'Cirilo',
+    Eusebius: 'Eusébio', Glossa: 'Glosa', Gregorius: 'Gregório', 'Gregorius Nissenus': 'Gregório de Nissa',
+    Hieronymus: 'Jerônimo', Hilarius: 'Hilário', 'Leo Papa': 'Leão Papa', Origenes: 'Orígenes', Remigius: 'Remígio',
+    Severianus: 'Severiano', Theophylactus: 'Teofilato', Titus: 'Tito',
+  };
+  const blocos = (txt) => txt.split('\n').filter((l) => /^@(parte|epigrafe|secao|evangelho|trecho|ligacao)\b/.test(l));
+  const autor = (l) => (l.match(/^@trecho ([^|]+?)\s*(\||$)/) || [])[1];
+  const erros = fs.readFileSync(path.join(M, 'revisao', 'erros-de-parma.tsv'), 'utf8').trim().split('\n');
+  const cab = erros[0].split('\t');
+  const D5 = erros.slice(1).map((l) => Object.fromEntries(l.split('\t').map((v, i) => [cab[i], v])));
+  const caps = fs.readdirSync(path.join(M, 'portugues')).filter((f) => /^mc\d\d\.txt$/.test(f)).map((f) => f.slice(0, 4));
+
+  test('a Etapa 2 está registrada como autorizada pelo responsável, com o piloto à espera da avaliação', () => {
+    const e = R.etapas.etapa_2;
+    assert.equal(e.estado, 'em andamento');
+    assert.match(e.aprovacao, /«Autorizar Etapa 2», resposta do responsável/);
+    assert.equal(e.plano, 'marcos/TRADUCAO.md');
+    assert.equal(e.tarefas[0].id, '2-01');
+    assert.ok(fs.existsSync(path.join(M, 'TRADUCAO.md')) && fs.existsSync(path.join(M, 'DIARIO-DA-TRADUCAO.md')));
+  });
+
+  test('há tradução conferida, e só dos capítulos que têm conferência gravada', () => {
+    assert.ok(caps.includes('mc00'));
+    assert.deepEqual(caps, fs.readdirSync(path.join(M, 'revisao-traducao')).filter((f) => /^mc\d\d\.json$/.test(f)).map((f) => f.slice(0, 4)));
+  });
+
+  for (const c of caps) {
+    test(`${c}: a conferência está presa aos dois textos, e a tradução tem os mesmos blocos e os autores da tabela`, () => {
+      const la = fs.readFileSync(path.join(M, 'latim', `${c}.txt`), 'utf8');
+      const pt = fs.readFileSync(path.join(M, 'portugues', `${c}.txt`), 'utf8');
+      const RT = JSON.parse(fs.readFileSync(path.join(M, 'revisao-traducao', `${c}.json`), 'utf8'));
+      assert.equal(RT.capitulo, c);
+      assert.equal(RT.sha256_original, sha(la));
+      assert.equal(RT.sha256_traducao, sha(pt));
+      assert.match(pt, /^@capitulo \d+ \| Parma p\. [\d–]+\n@lingua pt-BR\n@original latim\/mc\d\d\.txt/);
+      assert.doesNotMatch(pt, /^@parcial/m);
+      assert.doesNotMatch(pt, /[«»]/);
+      const bl = blocos(la);
+      const bp = blocos(pt);
+      assert.equal(bp.length, bl.length);
+      bl.forEach((l, i) => {
+        const tipo = l.match(/^@(\w+)/)[1];
+        assert.equal(bp[i].match(/^@(\w+)/)[1], tipo, `${c} bloco ${i}`);
+        if (tipo === 'secao') assert.equal(bp[i], l);
+        if (tipo === 'trecho') assert.equal(autor(bp[i]), AUTORES[autor(l)], `${c} bloco ${i}: ${l}`);
+      });
+      // todos os blocos de texto foram conferidos, e cada erro de Parma (D5) do capítulo está registrado
+      assert.ok(RT.blocos_conferidos.length > 0);
+      assert.equal(RT.blocos_conferidos.length, RT.medidas.length);
+      const n = Number(c.slice(2));
+      const d5 = D5.filter((e) => Number(e.capitulo) === n).map((e) => e.chave).sort();
+      assert.deepEqual(RT.erros_de_parma.map((e) => e.chave).sort(), d5);
+    });
+  }
+
+  test('o rascunho do piloto de mc01 (seções 1 a 4) está marcado como parcial e tem os dois erros de Parma registrados', () => {
+    const r = fs.readFileSync(path.join(M, 'oficina', 'rascunhos', 'mc01.txt'), 'utf8');
+    assert.match(r, /^@parcial secoes 1-4$/m);
+    const E = JSON.parse(fs.readFileSync(path.join(M, 'oficina', 'especificacoes', 'mc01.json'), 'utf8'));
+    assert.deepEqual(E.erros_de_parma.map((e) => e.le), ['nuntiaret', 'melle']);
+    for (const d of E.duvidas) assert.ok(r.includes(d.traducao.split(' … ')[0]), d.traducao);
+  });
+});

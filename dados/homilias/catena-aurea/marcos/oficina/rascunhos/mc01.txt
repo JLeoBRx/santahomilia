@@ -1,0 +1,178 @@
+@capitulo 1 | Parma p. 337–347
+@lingua pt-BR
+@original latim/mc01.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-01, piloto das seções 1 a 4, 2026-12-24); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/mc01.json
+@parcial secoes 1-4
+
+@secao 1 | Vulgata Mc 1,1-1 | atual Mc 1,1-1 | Parma p. 337 (Evangelho), p. 337–338 (comentário)
+@evangelho
+Início do Evangelho de Jesus Cristo, Filho de Deus.
+
+@trecho Jerônimo | no prólogo
+O evangelista Marcos, exercendo o sacerdócio em Israel, levita segundo a carne, convertido ao Senhor, escreveu o Evangelho na Itália, mostrando nele o que Cristo devia também à sua estirpe. Pois, pondo o início do Evangelho na voz da exclamação profética, mostra a ordem da eleição levítica, pregando João, filho de Zacarias, enviado na voz do anjo, dizendo: Início do Evangelho de Jesus Cristo, Filho de Deus.
+
+@trecho Jerônimo | no início do Comentário a Marcos
+ἐυαγγελιον, Evangelion, diz-se em grego, em latim chama-se boa-nova, o que pertence propriamente ao reino de Deus, e à remissão dos pecados: pois Evangelho é aquilo pelo qual vem a redenção dos fiéis, e a bem-aventurança dos santos. Os quatro Evangelhos, porém, são um, e o um é quatro. Em hebraico diz-se Jehosua, em grego σωτηρ Soter, em latim Salvador. Diz-se Masciach em hebraico, χριστος, Christos em grego, Ungido em latim, isto é, rei, e sacerdote.
+
+@trecho Beda | no início do Comentário a Marcos
+Deve-se, porém, comparar este princípio do Evangelho com o princípio de Mateus, em que diz: “Livro da geração de Jesus Cristo, filho de Davi, filho de Abraão:” aqui, porém, se diz, Filho de Deus: pois de um e de outro se há de entender o único Senhor Jesus Cristo, filho de Deus, e do homem. E com acerto o primeiro evangelista o nomeia Filho do homem, o segundo, Filho de Deus, para que o nosso entendimento se elevasse pouco a pouco das coisas menores às maiores, e, pela fé e pelos mistérios da humanidade assumida, subisse ao conhecimento da eternidade divina. Com acerto também aquele que havia de descrever a geração humana começou pelo filho do homem, isto é, de Davi, ou de Abraão: com acerto também aquele que começava o seu livro pelo início da pregação evangélica preferiu chamar a Jesus Cristo Filho de Deus, porque era da natureza humana receber da descendência dos patriarcas a verdade da carne, e foi do poder divino pregar o Evangelho ao mundo.
+
+@trecho Hilário | A Trindade, liv. 2, perto do meio
+Não só pelo nome, porém, declarou Cristo Filho de Deus, mas também pela propriedade. Nós (somos filhos de Deus; mas não é tal este Filho: pois este é Filho verdadeiro e próprio por origem, não por adoção; por verdade, não por denominação; por nascimento, não por criação.
+
+@secao 2 | Vulgata Mc 1,2-3 | atual Mc 1,2-3 | Parma p. 337 (Evangelho), p. 338–339 (comentário)
+@evangelho
+Como está escrito no profeta Isaías: Eis que envio o meu anjo diante da tua face, que preparará o teu caminho diante de ti. Voz do que clama no deserto: Preparai o caminho do Senhor, fazei retas as suas veredas.
+
+@trecho Beda | perto do início do Comentário
+Marcos, ao escrever o Evangelho, põe convenientemente em primeiro lugar os testemunhos dos profetas, para assim dar a entender a todos que deviam ser recebidas sem escrúpulo de dúvida as coisas que escrevia, por mostrar que elas tinham sido antes preditas pelos profetas. E ao mesmo tempo, com um só e mesmo princípio do seu Evangelho, instrui os judeus que tinham recebido a Lei, e os Profetas, a receber a graça do Evangelho, e os mistérios que os seus profetas tinham predito; e incita os gentios, que tinham vindo ao Senhor pelos anúncios do Evangelho, a receber, e a venerar, também a autoridade da Lei e dos Profetas: por isso diz: Como está escrito no profeta Isaías: Eis que eu envio o meu anjo diante da tua face.
+
+@trecho Jerônimo | O melhor modo de traduzir, cap. 3
+Isto, porém, não está escrito em Isaías; mas em Malaquias, o último dos doze profetas.
+
+@trecho Crisóstomo | sobre Marcos, hom. 1
+Pode-se, porém, dizer que é falha do escritor. Ou de outro modo se dirá que, reunindo numa só duas profecias ditas em lugares diversos por dois profetas, as pôs. Pois no profeta Isaías, depois da história de Ezequias, escreve-se, Voz do que clama no deserto; e em Malaquias, Eis que envio o meu anjo. O segundo evangelista, pois, pôs as duas profecias como ditas por Isaías, também referindo isto a uma só leitura, mas calando por quem se diz, Eis que envio o anjo.
+
+@trecho Agostinho | Questões do Novo e do Antigo Testamento, questão 58
+Sabendo, pois, que tudo se deve referir ao autor, reconduziu estas palavras a Isaías, que antes tinha dado a entender esse sentido. Enfim, logo depois das palavras de Malaquias acrescentou, dizendo: Voz do que clama no deserto: para juntar as palavras de um e de outro profeta, que pertenciam a um só sentido, sob a pessoa do profeta anterior.
+
+@trecho Beda | Mc 1, sobre: Eis que envio
+Ou de outro modo se deve entender: porque, embora estas palavras não se encontrem em Isaías, o sentido delas, contudo, encontra-se em muitos outros lugares; e mais manifestamente no que acrescentou: Voz do que clama no deserto. Pois o que Malaquias disse, que havia de ser enviado um anjo diante da face do Senhor, que lhe preparasse os caminhos, é o que Isaías disse, que se havia de ouvir a voz do que clama no deserto, a qual dissesse: Preparai o caminho do Senhor. Em ambas as sentenças, porém, se prega igualmente que se há de preparar o caminho do Senhor. Pode, porém, ter acontecido que ao espírito de Marcos, quando escrevia o Evangelho, ocorresse Isaías em lugar de Malaquias, como costuma acontecer; o que, contudo, sem dúvida nenhuma ele emendaria, ao menos avisado por outros, que puderam lê-lo estando ele ainda vivo na carne; se não pensasse que não em vão ocorrera à sua lembrança, que era regida pelo Espírito Santo, um nome de profeta por outro. Pois assim se insinua que tudo o que o Espírito Santo disse pelos profetas, cada coisa é de todos, e tudo é de cada um.
+
+@trecho Jerônimo | pouco depois do início do Comentário a Marcos
+A voz do πνευματος ἁγίου pneumatos agiu soa por Malaquias ao Pai a respeito do Filho, que é a face do Pai, donde foi conhecido.
+
+@trecho Beda | Mc 1, no lugar citado
+João, porém, é chamado anjo, não por comunhão de natureza, segundo a heresia de Orígenes, mas pela dignidade do ofício. Pois anjo, em grego, diz-se em latim mensageiro: com este nome pôde com razão ser chamado aquele homem que foi enviado por Deus para dar testemunho da luz, e anunciar ao mundo o Senhor que vinha na carne: pois consta que todos os que exercem o sacerdócio podem ser chamados anjos por causa do ofício de evangelizar, dizendo o profeta Malaquias, no cap. 2: “Os lábios do sacerdote guardam a ciência; e da sua boca buscam a lei, porque é anjo do Senhor dos exércitos.”
+
+@trecho Teofilato | por volta do início do Comentário a Marcos
+O Precursor de Cristo, pois, é chamado anjo por causa da vida angélica e da reverência excelsa. E o que se diz, Diante da tua face, significa isto, como se dissesse, junto de ti está o teu mensageiro: por isso se mostra a proximidade do Precursor a Cristo: pois junto dos reis andam os que lhes são mais próximos. Segue-se: Que preparará o teu caminho diante de ti: pois pelo batismo preparou as almas dos judeus, para que recebessem a Cristo.
+
+@trecho Jerônimo | no início do Comentário
+Ou então, o caminho do Senhor, pelo qual ele vem aos homens, é a penitência, pela qual Deus desce a nós, e nós subimos a ele: daí, porém, o início da pregação de João foi, Fazei penitência.
+
+@trecho Beda | sobre: Eis que eu envio
+Assim como, porém, João pôde ser chamado anjo porque, evangelizando, precedeu a face do Senhor; assim também pôde com razão ser chamado voz, porque, ressoando, ia adiante do Verbo de Deus: por isso segue-se; Voz do que clama no deserto. Pois consta que o Filho unigênito se chama Verbo do Pai; e pela nossa própria fala conhecemos que primeiro soa a voz, para que depois se possa ouvir o verbo.
+
+@trecho Jerônimo | no mesmo lugar
+Diz-se, porém, voz do que clama, porque o clamor costuma fazer-se para os surdos, e para os que estão longe, ou com indignação; coisas que, é certo, aconteceram ao povo judeu, enquanto a salvação está longe dos pecadores: e taparam os seus ouvidos como as áspides surdas; e mereceram ouvir de Cristo a indignação, e a ira, e a tribulação.
+
+@trecho Crisóstomo
+Pelo que se diz, porém, No deserto, a profecia mostra manifestamente que as doutrinas divinas não se dão em Jerusalém, mas no deserto. O que se cumpria à letra quando João Batista pregava, no deserto do Jordão, a aparição salutar do Verbo de Deus. A palavra profética mostra também que, além do deserto que foi mostrado por Moisés, onde fazia veredas, há outro deserto, no qual pregava estar presente a salvação de Cristo.
+
+@trecho Jerônimo | no mesmo lugar
+Ou então, no deserto se faz a voz, e o clamor, porque estavam desertos do espírito de Deus, como casa vazia, e varrida; desertos também de profeta, de rei e de sacerdote.
+
+@trecho Beda
+O que ele clamava, porém, se mostra quando se acrescenta: Preparai o caminho do Senhor, fazei retas as suas veredas. Pois todo aquele que prega a fé reta, e as boas obras, que outra coisa faz senão preparar o caminho ao Senhor que vem aos corações dos que ouvem, para que, a saber, a força da graça penetre esses corações, e a luz da verdade os ilumine? E faz retas as veredas quando, pela palavra da pregação, forma na alma pensamentos puros.
+
+@trecho Jerônimo | no mesmo lugar
+Ou de outro modo. Preparai o caminho do Senhor; isto é, fazei penitência, e pregai: fazei retas as suas veredas, para que, andando pelo caminho real, amemos os nossos próximos como a nós, e a nós mesmos como aos próximos: pois quem ama a si mesmo, e não ama o próximo, desvia-se para a direita: porque muitos agem bem, mas não corrigem bem, como foi Heli: e quem, odiando a si mesmo, ama o próximo, desvia-se para a esquerda: pois muitos corrigem bem, mas não agem bem, como foram os escribas e os fariseus. As veredas, porém, vêm depois do caminho, porque os mandamentos morais se explicam depois da penitência.
+
+@trecho Teofilato | no mesmo lugar
+Ou então, o caminho é o novo testamento, e as veredas, o antigo, como que gasto: pois era necessário preparar-se para o caminho, isto é, para o novo testamento; e convinha que as veredas do antigo testamento se tornassem retas.
+
+@secao 3 | Vulgata Mc 1,4-8 | atual Mc 1,4-8 | Parma p. 337 (Evangelho), p. 339–340 (comentário)
+@evangelho
+Esteve João no deserto batizando, e pregando o batismo de penitência para remissão dos pecados. E saía até ele toda a região da Judeia, e todos os de Jerusalém, e eram batizados por ele no rio Jordão, confessando os seus pecados. E estava João vestido de pelos de camelo, e com um cinto de couro em volta dos seus rins, e comia gafanhotos, e mel silvestre, e pregava, dizendo: Virá depois de mim um mais forte do que eu, do qual não sou digno de, inclinando-me, desatar a correia do seu calçado. Eu vos batizo com água, ele, porém, vos batizará com o Espírito Santo.
+
+@trecho Jerônimo | sobre: Preparai o caminho do Senhor
+Segundo a profecia de Isaías acima posta, o caminho do Senhor é preparado por João pela fé, e pelo batismo, e pela penitência; as veredas se fazem retas pelos sinais austeros da veste de cilício, e do cinto de couro, e do alimento de gafanhotos, e do mel silvestre, e da voz humílima: por isso se diz: Esteve João no deserto. Pois João e Jesus buscam o que se perdeu no deserto; onde o diabo venceu, ali é vencido, onde o homem caiu, ali se levanta. João, porém, interpreta-se graça de Deus; e pela graça começa a narração; pois segue-se, Batizando: pois pelo batismo se dá a graça, pela qual os pecados se perdoam gratuitamente. E o que se consuma pelo esposo inicia-se pelo paraninfo: por isso os catecúmenos, isto é, os instruídos, começam pelo sacerdote, e são crismados pelo bispo; e para designar isto acrescenta-se: E pregando o batismo de penitência para remissão dos pecados.
+
+@trecho Beda | cap. 3, segundo a ordem de Beda
+É claro que João não só pregou o batismo de penitência, mas também o deu a alguns; mas não pôde dar o batismo para remissão dos pecados; pois a remissão dos pecados só nos é concedida no batismo de Cristo. Diz-se, pois: Pregando o batismo de penitência para remissão dos pecados: porque pregava o batismo que desatasse os pecados, já que não o podia dar: para que, assim como precedia o Verbo encarnado do Pai com o verbo da pregação, assim precedesse com o seu batismo, pelo qual os pecados não podem ser desatados, o batismo de penitência pelo qual os pecados se desatam.
+
+@trecho Teofilato | pouco depois do início do Comentário a Marcos
+O batismo de João não tinha a remissão dos pecados, mas trazia aos homens só a penitência: pregava, pois, o batismo de penitência, isto é, aquilo a que levaria o batismo de penitência, a saber, à remissão dos pecados, para que os que, fazendo penitência, recebessem a Cristo, recebessem a remissão dos pecados.
+
+@trecho Jerônimo | sobre: Esteve no deserto João
+Por João, porém, como pelo amigo do esposo, a esposa é conduzida a Cristo, como Rebeca a Isaac pelo servo: por isso segue-se: E saía até ele toda a região da Judeia, e todos os de Jerusalém, e eram batizados por ele no rio Jordão: “pois a confissão, e a formosura na sua presença,” isto é, do esposo: Sl 95. Pois a esposa salta do camelo, quando a Igreja agora se humilha ao ver o varão Isaac, isto é, Jesus Cristo. O Jordão, porém, interpreta-se descida alheia, onde os pecados são lavados. Pois nós, outrora alienados de Deus pela soberba, humilhados pelo símbolo do batismo, somos erguidos às alturas.
+
+@trecho Beda | cap. 3
+Daqui, porém, se toma o exemplo de confessar os pecados, e de prometer vida melhor, para os que desejam o batismo, pelo que se acrescenta: Confessando os seus pecados.
+
+@trecho Crisóstomo | hom. 10 sobre Mateus
+Como, porém, João pregava a penitência, trazia os sinais da penitência na veste e no alimento: por isso segue-se: E estava João vestido de pelos de camelo.
+
+@trecho Beda | cap. 3, sobre o cap. 1 de Marcos
+De pelos, diz, vestido, não de lã. Uma coisa é sinal de veste austera, outra é de luxo mais delicado. E o cinto de couro, com que estava cingido, como Elias, é sinal de mortificação. Ademais, o que se segue: E comia gafanhotos e mel silvestre, é conveniente a quem habita a solidão, para que satisfizesse não as delícias dos alimentos, mas a necessidade da carne humana.
+
+@trecho Jerônimo | sobre: E João vestido de pelos
+A veste de João, porém, e o alimento e a bebida significam toda a vida austera dos que pregam, e que os futuros gentios haviam de ser unidos à graça de Deus, que é João, por dentro, e por fora: pois com os pelos do camelo são significados os ricos dos gentios, e com o cinto de couro os pobres mortos para o mundo, e com os gafanhotos errantes os sábios deste mundo; os quais, deixando aos judeus as palhas secas, puxam em carros os trigos místicos, e no calor da fé dão saltos para o alto, e com o mel silvestre os fiéis inspirados são nutridos da selva inculta.
+
+@trecho Teofilato | Mc 1, sobre: Vestido de pelos de camelo
+Ou de outro modo. A veste de pelos de camelo era indicativa da dor, dando João a entender que o penitente deve doer-se. Pois o saco significa a dor, e o cinto de couro significa a mortificação do povo judeu; e o alimento de João não só denota a abstinência, mas é também sinal do alimento espiritual de que então o povo se nutria, sem entender nada de alto, mas saltando, contudo, para o alto, e de novo se abaixando: pois tal é o gafanhoto, que salta para o alto, e de novo cai. Assim, pois, o povo se nutria também de mel, que nascia das abelhas, isto é, dos profetas, não, porém, doméstico, mas silvestre, pois os hebreus tinham as Escrituras, como um mel; mas não as entendiam bem.
+
+@trecho Gregório | Morais, liv. 31, cap. 19, sobre o passo de Jó 39: “Porventura o levantarás como os gafanhotos?”, cap. 12 nos exemplares novos
+Ou então, pela própria espécie dos alimentos designou o Senhor, a quem precedia, o qual, porque tomou a doçura da gentilidade infrutuosa, come mel silvestre; e, porque converteu em parte, no seu corpo, a plebe dos judeus, recebeu por alimento gafanhotos, que, dando saltos de repente, logo caem por terra. Pois os judeus davam saltos quando prometiam cumprir os preceitos do Senhor; mas caíam por terra quando, pelas más obras, negavam tê-lo ouvido. Tinham, pois, o salto pela voz e a queda pela ação.
+
+@trecho Beda | Mc 1, cap. 3
+Pois o hábito, e o sustento de João podem exprimir a qualidade do seu viver interior: pois usava vestes mais austeras, porque não acalentou com afagos a vida dos que pecam, mas a repreendeu com o vigor de uma invectiva áspera: tinha um cinto de couro em volta dos rins, porque crucificou a sua carne com os vícios e as concupiscências; comia gafanhotos e mel silvestre, porque a sua pregação sabia a algo doce às multidões, pensando o povo que talvez fosse ele o Cristo; mas antes teve fim, entendendo os seus ouvintes que ele não era o Cristo, mas o Precursor, e o profeta de Cristo. Pois no mel está a doçura, nos gafanhotos o voo ligeiro: por isso segue-se: E pregava, dizendo: Virá depois de mim um mais forte do que eu.
+
+@trecho Glosa
+Dizia isto para afastar a opinião da multidão, que cria que ele era o Cristo; e anuncia que o mais forte é Cristo, que havia de perdoar os pecados, o que ele mesmo não podia fazer.
+
+@trecho Jerônimo | sobre: E pregava, dizendo
+Quem é ainda mais forte que a graça pela qual se lavam os pecados, a qual João significa? Sem dúvida aquele que perdoa os pecados sete vezes e setenta vezes. A graça, na verdade, é anterior, mas perdoa os pecados uma só vez pelo batismo; a misericórdia, porém, chega de Adão até Cristo por setenta e sete gerações, e até cento e quarenta e quatro mil.
+
+@trecho Crisóstomo | hom. 11 sobre Mateus
+E, para que não se julgasse que dizia isto segundo a comparação de si com Cristo, acrescenta: Do qual não sou digno de, inclinando-me, desatar a correia do seu calçado. Não é, porém, o mesmo desatar a correia do seu calçado, o que aqui diz Marcos, e levar o calçado, o que diz Mateus. E, na verdade, os evangelistas, seguindo a ordem da narração, e sem se enganarem em nada, dizem que João disse uma e outra coisa segundo outro sentido; os que comentam, porém, expuseram a respeito disto cada coisa de modo diferente: pois chamam correia o laço do calçado. Diz isto, pois, para exaltar a excelência do poder de Cristo, e a grandeza da divindade; como se dissesse: Nem sou suficiente para ser contado na ordem de ministro. Pois é grande coisa, nas coisas que são do corpo de Cristo, como que inclinando-se, olhar para baixo, e ver em baixo a imagem das coisas do alto, e desatar cada uma das coisas inexplicáveis que estão em torno do mistério da encarnação.
+
+@trecho Jerônimo | Mc 1, sobre este lugar
+Pois o calçado está na extremidade do corpo: pois no fim o Salvador encarnou-se para a justiça: por isso pelo profeta se diz em Sl 9: “Até a Idumeia estenderei o meu calçado.”
+
+@trecho Gregório | hom. 7 sobre os Evangelhos, pouco depois do meio
+O calçado também se faz de animais mortos. O Senhor, pois, vindo encarnado, apareceu como que calçado, ele que na sua divindade assumiu as carnes mortas da nossa corrupção. Ou de outro modo. Era costume entre os antigos que, se alguém não quisesse tomar por esposa aquela que lhe competia, lhe desatasse o calçado aquele que viesse a ela como esposo por direito de parentesco: com razão, pois, declara ser indigno de desatar a correia do seu calçado; como se dissesse abertamente: Eu não posso descobrir os pés do Redentor, porque não usurpo para mim, sem merecimento, o nome de esposo.
+
+@trecho Teofilato | Mc 1, sobre: Do qual sou digno
+Entende-se, porém, também assim. Todos os que vinham, e eram batizados por João, eram desatados pela penitência do laço dos pecados, crendo em Cristo. Assim, pois, João desatava a correia de todos os outros, isto é, o vínculo dos pecados: mas de Jesus não pôde desatar a correia, porque não achou nele pecado.
+
+@trecho Beda | Mc 1, cap. 3, segundo a ordem de Beda
+Assim, pois, João prega o Senhor ainda não manifestamente como Senhor, ou Filho de Deus, mas só como varão mais forte do que ele. Pois os ouvintes, ainda rudes, não compreendiam os arcanos de tão grande mistério, que o Filho de Deus eterno, tendo assumido o homem da Virgem, nascera de novo no mundo: mas tinham de ser introduzidos pouco a pouco, pelo conhecimento da humildade glorificada, na fé da eternidade divina: aos quais, porém, declarando veladamente que este é o verdadeiro Deus, acrescenta: Eu vos batizo na água; ele, porém, vos batizará no Espírito Santo. Pois a quem é duvidoso que nenhum outro senão Deus pode dar a graça do Espírito Santo?
+
+@trecho Jerônimo | sobre: Eu vos batizo
+Pois que diferença há entre a água e o Espírito Santo, que se movia sobre as águas? A água é ministério do homem, o espírito, porém, é mistério de Deus.
+
+@trecho Beda | Mc 1, cap. 3, segundo Beda
+Somos batizados, porém, pelo Senhor no Espírito Santo, não só quando, no dia do batismo, somos lavados na fonte da vida para remissão dos pecados, mas também cada dia, pela graça do mesmo Espírito, somos inflamados para fazer o que agrada a Deus.
+
+@secao 4 | Vulgata Mc 1,9-11 | atual Mc 1,9-11 | Parma p. 337 (Evangelho), p. 340–341 (comentário)
+@evangelho
+E aconteceu naqueles dias que veio Jesus de Nazaré da Galileia, e foi batizado por João no Jordão. E logo, subindo da água, viu os céus abertos, e o Espírito Santo descendo como pomba, e permanecendo nele: e fez-se uma voz dos céus: Tu és o meu Filho amado, em ti me comprazi.
+
+@trecho Jerônimo | sobre: Aconteceu naqueles dias
+O evangelista Marcos, como o cervo que deseja as fontes das águas, dá saltos nos lugares planos, e nos íngremes, e, como a abelha que faz mel, prova sumariamente as flores, por isso narrou Jesus vindo de Nazaré, dizendo: E aconteceu naqueles dias que veio Jesus de Nazaré da Galileia, e foi batizado por João no Jordão.
+
+@trecho Crisóstomo
+Pois, ordenando outro batismo, vem ao batismo de João; o qual, em relação ao seu batismo, era incompleto, mas alheio ao batismo judaico, estando como que no meio de ambos, para mostrar, pela natureza do batismo, que não é batizado para remissão do pecado, ou como quem precisa de receber o Espírito Santo: pois o batismo de João carecia destas duas coisas. Foi batizado, porém, para se tornar conhecido de todos, e para que cressem nele; e para cumprir toda a justiça, que é a observância dos mandamentos: pois era mandamento para os homens receber o batismo do profeta.
+
+@trecho Beda | Mc 4, cap., segundo Beda
+Foi batizado, e para que com o seu batismo fosse aprovado o batismo de João, e para que, santificando a água do Jordão, mostrasse, pela descida da pomba, a vinda do Espírito Santo no lavacro dos que creem: por isso segue-se: E logo, subindo da água, viu os céus abertos, e o Espírito Santo descendo como pomba, e permanecendo nele. Abrem-se, porém, os céus não por se descerrarem os elementos, mas aos olhos espirituais, com os quais Ezequiel, no princípio do seu volume, lembra que eles foram abertos. Isto, porém, de ter visto os céus abertos depois do batismo, aconteceu certamente por causa de nós, a quem pelo lavacro da regeneração se abre a porta do reino celeste.
+
+@trecho Crisóstomo | hom. 12 sobre Mateus
+Ou então, para que dos céus se conceda aos homens a santificação, e as coisas terrenas se unam às celestes. E diz-se que o Espírito Santo desceu sobre ele, não como se então pela primeira vez se aproximasse dele (pois nunca tinha sido abandonado por ele) mas para mostrar Cristo, que era pregado por João, como apontado a todos por um como dedo da fé.
+
+@trecho Beda | no lugar citado
+Ter sido visto também o Espírito Santo descer no batismo era sinal da graça espiritual que nos havia de ser conferida no batismo.
+
+@trecho Jerônimo | Mc 1, sobre: Eu vos batizei com água
+Esta é a unção de Cristo segundo a carne, isto é, o Espírito Santo, da qual se diz em Sl 44, Ungiu-te Deus, o teu Deus, com o óleo da alegria, acima dos teus companheiros.”
+
+@trecho Beda | Mc 1, cap. 4, segundo a ordem de Beda
+Bem, porém, desceu o Espírito Santo em forma de pomba, que é animal muito simples, e alheio à malícia do fel, para nos insinuar em figura que busca os corações simples, e não se digna habitar nas mentes ímpias.
+
+@trecho Jerônimo | Mc 1, sobre: Do qual não sou digno etc.
+Também em forma de pomba desceu o Espírito Santo, porque no Cântico cap. 2, se canta da Igreja: “Esposa minha amiga minha, amada minha, pomba minha.” Esposa nos patriarcas, amiga nos profetas, próxima em José, e minha amada em João Batista, pomba em Cristo e nos apóstolos, aos quais se diz em Mt 10, “Sede prudentes como as serpentes, e simples como as pombas.”
+
+@trecho Beda | no lugar citado
+Pousou, porém, a pomba sobre a cabeça de Jesus, para que ninguém pensasse que a voz do Pai fora dirigida a João, e não ao Senhor. Bem acrescentou, porém, Permanecendo nele: pois é próprio de Cristo que o Espírito Santo, uma vez que o enche, nunca se retire. Pois aos seus fiéis a graça do Espírito ora é conferida, ora é tirada, para fazer sinais de poder, e milagres; mas a graça do Espírito nunca lhes falta para a prática da piedade e da justiça, para conservar o amor de Deus, e do próximo. E a voz do Pai ensinou que aquele mesmo que veio a João para ser batizado com os outros é o verdadeiro Filho de Deus, que quer batizar no Espírito Santo: por isso segue-se: E fez-se uma voz dos céus: Tu és o meu Filho amado, em ti me comprazi. Por isto, porém, não é ensinado o próprio Filho no que ele não sabia; mas a nós se mostra o que devemos crer.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 14, perto do meio
+Por isso Mateus, no cap. 17, diz que se disse: “Meu Filho amado:” porque quis mostrar que isso valia o mesmo que o que se disse, “Este é o meu Filho,” para que antes se indicasse aos que ouviam que ele mesmo era o Filho de Deus. Se, porém, perguntas qual destas coisas soou naquela voz; aceita qualquer delas, contanto que entendas que os que não referiram a mesma locução referiram a mesma sentença. E que Deus se comprouve no Filho, somos advertidos pelo que se disse, Em ti me comprazi.
+
+@trecho Beda | Mc 1 e cap. 3, segundo Beda
+A nós também a mesma voz ensinou que pela água da ablução, e pelo Espírito da santificação, nos podemos tornar filhos de Deus: no batismo se mostra também o mistério da Trindade. O Filho é batizado, o Espírito desce em forma de pomba, ouve-se a voz do Pai que dá testemunho do Filho.
+
+@trecho Jerônimo | sobre: Aconteceu naqueles dias
+Em sentido moral, também nós, tirados da volubilidade do mundo, pelo odor das flores, e pela pureza, corremos com as donzelas atrás do esposo, e, pelo sacramento do batismo, somos lavados pela graça da remissão nas duas fontes do amor de Deus e do próximo, e, subindo pela esperança, contemplamos com os olhos do coração puro os segredos celestes. Depois, com espírito contrito e humilhado, com coração simples, recebemos o Espírito Santo que desce sobre os mansos, e que permanece com a caridade que nunca cai. E a voz do Senhor dos céus é dirigida a nós, amados de Deus: “Bem-aventurados os pacíficos, porque serão chamados filhos de Deus:” Mt 5, então se compraz em nós o Pai com o Filho, e o Espírito Santo, quando nos tornamos um só espírito com Deus.

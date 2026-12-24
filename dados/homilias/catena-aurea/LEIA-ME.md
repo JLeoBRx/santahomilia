@@ -13,9 +13,14 @@ por Marcos, como piloto, com aprovação do responsável em 23/12/2026.
 | [`marcos/fontes/`](marcos/fontes/) | as fontes do texto latino (Etapa 1): a parte de Marcos dos OCRs do archive.org de Parma, Vivès e Turim, sem mudança, e o OCR novo das imagens de Parma, página por página; procedência e sha256 em `fontes.json` |
 | [`marcos/latim/`](marcos/latim/) | o texto latino de trabalho (Etapa 1): `mc00.txt` (epístola dedicatória e prefácio) e `mc01.txt` a `mc16.txt`, com as seções, o Evangelho e os trechos com autor e indicação |
 | [`marcos/revisao/`](marcos/revisao/) | a revisão do texto latino: as decisões tomadas na imagem de Parma (`decisoes.tsv`), os 86 erros de impressão de Parma mantidos no texto, com a leitura que a tradução segue (`erros-de-parma.tsv`, decisão D5), as notas dos editores tiradas (`notas-tiradas.tsv`), as dúvidas (`duvidas.json`) e o relatório da colação (`colacao.json`) |
+| [`marcos/TRADUCAO.md`](marcos/TRADUCAO.md) | os critérios da tradução portuguesa (Etapa 2): base, pontuação, referências, autores, indicações, glossário e verificação |
+| [`marcos/DIARIO-DA-TRADUCAO.md`](marcos/DIARIO-DA-TRADUCAO.md) | as escolhas de tradução de cada capítulo, com o porquê, e as formas do latim lidas pelo sentido |
+| [`marcos/portugues/`](marcos/portugues/) | a tradução conferida, capítulo por capítulo; a conferência de cada um em [`marcos/revisao-traducao/`](marcos/revisao-traducao/) |
+| [`marcos/oficina/`](marcos/oficina/) | os rascunhos e as especificações da conferência, antes de o capítulo ficar completo |
 | [`marcos/RELATORIO-ETAPA1.md`](marcos/RELATORIO-ETAPA1.md) | o relatório da Etapa 1: como o texto foi feito, o que o garante, os limites e a lista dos erros de impressão de Parma para a decisão do responsável |
 
 Situação: Etapas 0 e 1 concluídas. Os erros de impressão de Parma ficam no
-texto latino como Parma os imprime (D5). A Etapa 2 (tradução) depende de
-autorização do responsável. A tradução será do projeto, feita do latim, e o
-site precisará de revisão humana.
+texto latino como Parma os imprime (D5). A Etapa 2 (tradução) foi autorizada
+pelo responsável em 24/12/2026; o piloto (o prólogo e Mc 1,1-11) aguarda a sua
+avaliação. A tradução é do projeto, feita do latim, e o site precisará de
+revisão humana.

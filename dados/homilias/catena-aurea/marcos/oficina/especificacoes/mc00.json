@@ -1,0 +1,241 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "parte 1",
+   "latim": "Frater Thomas de Aquino Ordinis Fratrum Praedicatorum se totum",
+   "traducao": "Frei Tomás de Aquino, da Ordem dos Frades Pregadores, todo seu",
+   "nota": "Fórmula de saudação: «se totum» (entrega-se todo). A saudação está na terceira pessoa («Reverendo … Patri … Domino Hannibaldo»), por isso «todo seu». Vírgula antes de «da Ordem», que o aposto pede."
+  },
+  {
+   "bloco": "parte 1",
+   "latim": "Domino Hannibaldo",
+   "traducao": "o senhor Anibaldo",
+   "nota": "O nome do cardeal fica na forma portuguesa mais próxima do latim; não se acrescenta identificação. «Dominus» diante do nome, título de cortesia: «o senhor»."
+  },
+  {
+   "bloco": "parte 1",
+   "latim": "Rerum opifex Deus solo suae bonitatis intuitu cuncta in esse producens naturalem boni amorem",
+   "traducao": "Deus, artífice das coisas, trazendo tudo ao ser só em vista da sua bondade, infundiu",
+   "nota": "Parma não tem vírgulas; o português pede as do aposto («artífice das coisas») e as do gerúndio intercalado entre o sujeito e o verbo."
+  },
+  {
+   "bloco": "parte 1",
+   "latim": "viam possideant sempiternam",
+   "traducao": "possuam a vida eterna",
+   "nota": "Erro lido pelo sentido. As duas leituras de Parma (o OCR novo e o do archive.org) dão «viam» (caminho); Turim dá «vitam» (vida), na colação da Etapa 1 (regra da maioria). «Viam … sempiternam» não faz sentido com «possideant»; a tradução segue «vitam». Não conferido na imagem de Parma. O latim de trabalho não muda."
+  },
+  {
+   "bloco": "parte 1",
+   "latim": "felicis recordationis Urbani Papae quarti mandatum",
+   "traducao": "o mandado do Papa Urbano quarto, de feliz memória",
+   "nota": "O número do papa fica por extenso, como em Parma (o algarismo romano seria forma que o latim não dá). «Felicis recordationis»: «de feliz memória», fórmula usual."
+  },
+  {
+   "bloco": "parte 1",
+   "latim": "quam in lucem produxit Dei sapientia incarnata",
+   "traducao": "que a Sabedoria de Deus encarnada trouxe à luz",
+   "nota": "Maiúscula em «Sabedoria»: é título de Cristo (a Sabedoria encarnada). Parma tem minúscula."
+  },
+  {
+   "bloco": "parte 1",
+   "latim": "ne opus quod obedientia inceperat, negligentia imperfectum relinqueret",
+   "traducao": "para que a negligência não deixasse imperfeita a obra que a obediência começara",
+   "nota": "Ordem portuguesa (sujeito antes do verbo). Sai a vírgula que, na ordem latina, separava o objeto («opus quod obedientia inceperat») do sujeito («negligentia»)."
+  },
+  {
+   "bloco": "parte 1",
+   "latim": "eadem in omnibus forma servata in ponendis Sanctorum auctoritatibus et eorum nominibus praescribendis",
+   "traducao": "guardada em todos a mesma forma ao pôr as autoridades dos santos e ao antepor os seus nomes",
+   "nota": "«Sanctorum» com minúscula (uso português); «Doutores» fica com maiúscula, como título dos Padres. «Praescribere nomina»: escrever os nomes à frente, «antepor»."
+  },
+  {
+   "bloco": "parte 1",
+   "latim": "tria Evangelia, Marci, Lucae et Joannis exponenda restabant",
+   "traducao": "restavam por expor três Evangelhos, de Marcos, de Lucas e de João",
+   "nota": "Acrescenta-se o «de» repetido, que o português pede na enumeração."
+  },
+  {
+   "bloco": "parte 1",
+   "latim": "et antiqua dilectio, amoris affectum in offerentis munere comprehendat",
+   "traducao": "e a antiga dileção compreenda, no presente de quem oferece, o afeto do amor",
+   "nota": "«Dilectio»: «dileção» (amor, afeição), para não repetir «afeto», que traduz «affectum». A vírgula de Parma depois de «dilectio» separava sujeito e verbo; na ordem portuguesa as vírgulas cercam o adjunto «no presente de quem oferece»."
+  },
+  {
+   "bloco": "parte 2 epigrafe",
+   "latim": "et faeces Israel convertendas",
+   "traducao": "e converter as borras de Israel",
+   "nota": "«Faeces»: as borras, o sedimento que fica no fundo; «fezes» hoje tem outro sentido. Jerônimo (trecho 2) explica «ad faeces, sive reliquias»: «as borras, ou os restos». A vírgula de Parma antes de «et» fica."
+  },
+  {
+   "bloco": "parte 2 epigrafe",
+   "latim": "Dedi te in lucem Gentium",
+   "traducao": "Dei-te para luz dos gentios",
+   "nota": "«Gentes» (os povos pagãos, em oposição a Israel): «gentios», como em todo o texto. Em «Docete omnes gentes» (trecho 3), «todas as nações»."
+  },
+  {
+   "bloco": "parte 2 epigrafe",
+   "latim": "usque ad extremum terrae. Isa. 49, 6.",
+   "traducao": "até o extremo da terra. Is 49,6.",
+   "nota": "Referência na forma brasileira; capítulo e versículo como a edição dá."
+  },
+  {
+   "bloco": "parte 2 trecho 1",
+   "latim": "Glossa | (super illud, Formans me).",
+   "traducao": "Glosa | sobre o passo: Que me forma",
+   "nota": "Autor na forma portuguesa (D3). Indicação de forma curta: sem os parênteses e sem o ponto; «super illud, X» → «sobre o passo: X», com o lema traduzido como no trecho seguinte («formans me ex utero» → «que me forma desde o ventre»)."
+  },
+  {
+   "bloco": "parte 2 trecho 2",
+   "latim": "Hieronymus | super Isaiam (lib. 13).",
+   "traducao": "Jerônimo | sobre Isaías, liv. 13",
+   "nota": "Forma curta: obra e livro na mesma linha, sem parênteses; «lib.» → «liv.»."
+  },
+  {
+   "bloco": "parte 2 trecho 2",
+   "latim": "qui et consolatus est me. super abjectione populi mei",
+   "traducao": "o qual também me consolou a respeito da rejeição do meu povo",
+   "nota": "Parma imprime um ponto depois de «me», dentro da frase (seguido de minúscula); Turim não o tem (colação da Etapa 1). Ponto fora de lugar, lido pelo sentido: sai."
+  },
+  {
+   "bloco": "parte 2 trecho 2",
+   "latim": "ad discipulos loquitur Matth. 10:",
+   "traducao": "fala deles aos discípulos em Mt 10:",
+   "nota": "Referência dentro do texto: livro na forma brasileira, capítulo como a edição dá; acrescenta-se «em», que o português pede."
+  },
+  {
+   "bloco": "parte 2 trecho 2",
+   "latim": "pessimi vinitores",
+   "traducao": "os péssimos vinhateiros",
+   "nota": "«Vinitor»: vinhateiro, o que cultiva a vinha (a parábola dos vinhateiros)."
+  },
+  {
+   "bloco": "parte 2 trecho 3",
+   "latim": "ut Apostolus 1 ad Corinth. 5, dicit:",
+   "traducao": "como diz o Apóstolo em 1Cor 5:",
+   "nota": "Referência como a edição dá (1Cor 5); a frase citada não foi conferida na Vulgata. «O Apóstolo» (Paulo) com maiúscula. Sai a vírgula de Parma entre a referência e o verbo, que a ordem portuguesa desfaz."
+  },
+  {
+   "bloco": "parte 2 trecho 3",
+   "latim": "dicens Matth. ult. «Docete omnes gentes:»",
+   "traducao": "dizendo em Mt, último capítulo: “Ensinai todas as nações:”",
+   "nota": "«Ult.» (o último capítulo) por extenso: «último capítulo»; não se põe o número, que a edição não dá. «Omnes gentes»: «todas as nações». Aspas de Parma («») em “”."
+  },
+  {
+   "bloco": "parte 2 trecho 3",
+   "latim": "«sed etiam scribi propter futuros, eadem distinctio",
+   "traducao": "“mas também escrito por causa dos futuros, a mesma distinção",
+   "nota": "Parma abre as aspas e não as fecha. Ficam como a edição dá: “ sem ”."
+  },
+  {
+   "bloco": "parte 2 trecho 3",
+   "latim": "duo possumus colligere: quorum primum est divina virtus, quae fuit in Christo",
+   "traducao": "podemos, pois, colher duas coisas: a primeira delas é o poder divino, que havia em Cristo",
+   "nota": "«Virtus» de Deus: «poder» (TRADUCAO.md); é o mesmo que «fortitudo» do versículo citado."
+  },
+  {
+   "bloco": "parte 2 trecho 3",
+   "latim": "per Christum completa quia dicitur",
+   "traducao": "cumprida por Cristo por disposição do Pai, porque se diz",
+   "nota": "Vírgula antes de «porque», que o português pede; Parma não a tem."
+  },
+  {
+   "bloco": "parte 2 trecho 3",
+   "latim": "Marcus autem primus Evangelium scripsit in Gentibus.",
+   "traducao": "Marcos, porém, foi o primeiro a escrever o Evangelho entre os gentios.",
+   "nota": "«Primus» predicativo: «foi o primeiro a escrever». «Primeiro escreveu» seria ambíguo."
+  },
+  {
+   "bloco": "parte 2 trecho 4",
+   "latim": "Eusebius | in Eccle. Hist. lib. 2, cap. 15).",
+   "traducao": "Eusébio | História eclesiástica, liv. 2, cap. 15",
+   "nota": "Parma fecha um parêntese que não abriu; a forma curta não leva parênteses. Título da obra em português."
+  },
+  {
+   "bloco": "parte 2 trecho 4",
+   "latim": "religioso se comperit furto spoliatum",
+   "traducao": "que fora despojado por um furto piedoso",
+   "nota": "«Religiosum furtum»: o furto feito por piedade (os ouvintes que tiraram de Pedro a pregação para escrevê-la)."
+  },
+  {
+   "bloco": "parte 2 trecho 5",
+   "latim": "Principium autem a perfectioris aetatis Christi praedicatione inchoat",
+   "traducao": "Começa, porém, o princípio pela pregação de Cristo na idade mais perfeita",
+   "nota": "O sujeito (Marcos) fica implícito, como no latim; não se acrescenta o nome."
+  },
+  {
+   "bloco": "parte 2 trecho 6",
+   "latim": "Compendiosam autem brevem narrationem facit",
+   "traducao": "Faz, porém, uma narração compendiosa e breve",
+   "nota": "Acrescenta-se o «e» entre os dois adjetivos, que o latim junta sem conjunção."
+  },
+  {
+   "bloco": "parte 2 trecho 7",
+   "latim": "Unde Matthaeus qui regiam Christi personam narrandam susceperat",
+   "traducao": "Por isso Mateus, que tomara a seu cargo narrar a pessoa régia de Cristo",
+   "nota": "Vírgula da relativa explicativa depois de nome próprio; Parma não a tem."
+  },
+  {
+   "bloco": "parte 2 trecho 7",
+   "latim": "Sacerdos autem quoniam in sancta sanctorum solus intrabat, propterea Lucas",
+   "traducao": "Mas o sacerdote, porque entrava sozinho no santo dos santos, por isso Lucas",
+   "nota": "Anacoluto do latim (o sujeito «Sacerdos» fica sem verbo): fica como a edição dá."
+  },
+  {
+   "bloco": "parte 2 trecho 7",
+   "latim": "non habuit tamquam socium obsequentem, qui suam narrationem quodammodo breviaret",
+   "traducao": "não teve, como companheiro que o servisse, alguém que de certo modo abreviasse a sua narração",
+   "nota": "Acrescenta-se «alguém», antecedente que o «qui» latino traz em si."
+  },
+  {
+   "bloco": "parte 2 trecho 8",
+   "latim": "seriem. suae narrationis perduxit",
+   "traducao": "conduziu a série da sua narração",
+   "nota": "Ponto solto de Parma dentro da frase; Turim não o tem (colação da Etapa 1). Lido pelo sentido: sai."
+  },
+  {
+   "bloco": "parte 2 trecho 8",
+   "latim": "Matthaeus namque a nativitate dominica exordium sumens",
+   "traducao": "Pois Mateus, tomando o exórdio do nascimento do Senhor",
+   "nota": "«Dominicus» (adjetivo): «do Senhor». «Exordium» → «exórdio»; «primordium» → «começo»; «principium» → «princípio»; «initium» → «início»."
+  },
+  {
+   "bloco": "parte 2 trecho 8",
+   "latim": "Lucas autem a nativitate praecursoris inchoans Evangelium, terminavit",
+   "traducao": "Lucas, porém, começando o Evangelho pelo nascimento do Precursor, terminou",
+   "nota": "«Precursor» com maiúscula: título de João Batista (TRADUCAO.md)."
+  },
+  {
+   "bloco": "parte 2 trecho 9",
+   "latim": "recte sub Leonis imagine figuratur",
+   "traducao": "com razão é figurado sob a imagem do leão",
+   "nota": "Os animais que figuram os evangelistas (leão, novilho, homem, águia) com minúscula, pelo uso português; Parma lhes dá maiúscula."
+  },
+  {
+   "bloco": "parte 2 trecho 10",
+   "latim": "dicens cap. 1: Vox clamantis in deserto.",
+   "traducao": "dizendo no cap. 1: Voz do que clama no deserto.",
+   "nota": "Acrescenta-se «no» antes da referência."
+  },
+  {
+   "bloco": "parte 2 trecho 11",
+   "latim": "Marcus enim qui neque stirpem regiam ut Matthaeus",
+   "traducao": "Pois Marcos, que não quis narrar nem a estirpe régia, como Mateus",
+   "nota": "O verbo («narrare voluit», no fim da oração latina) sobe para o começo, para a frase se entender; «vel … vel» depois de «neque» dá «nem … nem». Vírgulas antes de «como Mateus» e «como Lucas». O resto da frase segue o anacoluto do latim («e todavia se mostra … parece significado»)."
+  },
+  {
+   "bloco": "parte 2 trecho 11",
+   "latim": "signatus per vitulum",
+   "traducao": "significado pelo novilho",
+   "nota": "«Vitulus»: novilho. «Signatus» e «significatus» → «significado»."
+  },
+  {
+   "bloco": "parte 2 trecho 12",
+   "latim": "Vel Evangelium secundum Marcum Aquila innuit",
+   "traducao": "Ou então, a águia indica o Evangelho segundo Marcos",
+   "nota": "«Vel» no começo do trecho (outra exposição): «Ou então,» (TRADUCAO.md)."
+  }
+ ],
+ "erros_de_parma": [],
+ "exames": {}
+}
