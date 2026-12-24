@@ -1,0 +1,66 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "secao 1 trecho 6",
+   "latim": "fructus vinea obedientia est",
+   "traducao": "o fruto da vinha é a obediência",
+   "nota": "«vinea» lido «vineae» (genitivo): o Vivès traz «fructus vineae» e o Tesseract «vinea»; Arquivo e Turim: não achado; ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 12",
+   "latim": "Hanc occisione ejus mali coloni praeripere moliebantur",
+   "traducao": "Esta, pela morte dele, os maus colonos pretendiam arrebatar",
+   "nota": "«occisione» (ablativo) traduzido como está, «pela morte dele»; o aparelho de Parma e do Vivès traz a variante «occisionem»; ver G."
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "latim": "doces Licet tributum dari Caesari",
+   "traducao": "ensinas o caminho de Deus. É lícito dar tributo a César",
+   "nota": "falta um ponto antes de «Licet» (maiúscula); entra o ponto; ver G."
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "latim": "Quid me tentatis?. Afferte",
+   "traducao": "Por que me tentais? Trazei-me",
+   "nota": "o ponto depois de «?» sai; Vivès, Turim e Tesseract trazem «tentatis? Afferte» sem ponto; ver G."
+  },
+  {
+   "bloco": "secao 3 trecho 5",
+   "latim": "neque nvbent neque nubentur",
+   "traducao": "nem se casarão nem se darão em casamento",
+   "nota": "«nvbent» lido «nubent»; Vivès e Turim trazem «nubent» no Evangelho, e o Tesseract traz «nvbent» aqui; Arquivo: não achado nesta forma; ver G."
+  },
+  {
+   "bloco": "secao 4 evangelho",
+   "latim": "et ex tota virtute tua: hoc est primum mandatum",
+   "traducao": "e de toda a tua virtude: este é o primeiro mandamento",
+   "nota": "«virtute» → «virtude» (capacidade; G:virtus), igual no trecho de Jerônimo e no de Teofilato."
+  },
+  {
+   "bloco": "secao 4 trecho 3",
+   "latim": "Est enim virtus animae animalis, quam expedit in dicendo, Ex tota anima tua",
+   "traducao": "Há, com efeito, a virtude da alma animal, que ele expõe ao dizer: De toda a tua alma",
+   "nota": "«virtus» → «virtude» (G:virtus); «expedit» → «expõe» (verbo expedire, não «convém»); ver G."
+  },
+  {
+   "bloco": "secao 5 trecho 5",
+   "latim": "in Spiritu sancte",
+   "traducao": "no Espírito Santo",
+   "nota": "«sancte» → «sancto» (D5, provável; Vivès e Turim «sancto»)."
+  }
+ ],
+ "erros_de_parma": [
+  {
+   "chave": "l428:1420:2149",
+   "bloco": "secao 5 trecho 5",
+   "parma": "sancte",
+   "le": "sancto",
+   "traducao": "no Espírito Santo",
+   "nota": "«sancte» → «sancto» (D5, provável; Vivès «sancto», Turim «saneto», Tesseract «sanete»): «no Espírito Santo»."
+  }
+ ],
+ "exames": {
+  "secao 2 trecho 7: razao": "O trecho é curto (20 palavras latinas): a tradução traz a mesma frase, e o português precisa de preposições, artigos e do relativo («Date quod imaginem habet imaginato» → «Dai o que tem a imagem ao que é figurado»; «Deo propria offerre» → «oferecer a Deus o que lhe é próprio»); nada foi acrescentado além do que a construção exige, e o trecho foi relido ao lado do latim."
+ }
+}

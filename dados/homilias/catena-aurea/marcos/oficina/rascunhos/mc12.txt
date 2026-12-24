@@ -1,0 +1,282 @@
+@capitulo 12 | Parma p. 408–413
+@lingua pt-BR
+@original latim/mc12.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 4, 2026-12-24); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/mc12.json
+
+@secao 1 | Vulgata Mc 12,1-12 | atual Mc 12,1-12 | Parma p. 408 (Evangelho), p. 408–409 (comentário)
+@evangelho
+E começou a falar-lhes em parábolas. Um homem plantou uma vinha, e pôs ao redor uma sebe, e cavou um lagar, e edificou uma torre, e a arrendou a lavradores, e partiu para longe. E enviou aos lavradores, a seu tempo, um servo, para receber dos lavradores do fruto da vinha: eles, tendo-o agarrado, espancaram-no, e o despediram vazio. E de novo enviou a eles outro servo; e a este feriram na cabeça, e o afrontaram com injúrias. E de novo enviou outro; e a este mataram, e a muitos outros, espancando alguns, matando outros. Tendo, pois, ainda um filho caríssimo, enviou-o também a eles por último, dizendo: Respeitarão a meu filho. Os colonos, porém, disseram entre si: Este é o herdeiro: vinde, matemo-lo, e nossa será a herança. E, tendo-o agarrado, mataram-no, e lançaram-no fora da vinha. Que fará, pois, o senhor da vinha? Virá e destruirá os colonos e dará a outros. Nem lestes esta Escritura: A pedra que rejeitaram os que edificavam, esta se fez cabeça de ângulo? Pelo Senhor foi feito isto, e é admirável aos nossos olhos? E procuravam prendê-lo, e temeram a multidão. Conheceram, com efeito, que a eles dissera esta parábola: e, deixando-o, foram-se.
+
+@trecho Glosa
+Depois que o Senhor, com prudente interrogação, tinha fechado a boca dos tentadores, mostra em seguida, em parábola, a malícia deles: por isso se diz: E começou a falar-lhes em parábolas. Um homem plantou uma vinha.
+
+@trecho Jerônimo
+Deus Pai é chamado homem por afeto humano; a vinha é a casa de Israel; a sebe é a guarda dos anjos; o lagar é a Lei; a torre, o templo; os lavradores, os sacerdotes.
+
+@trecho Beda | no início do Comentário ao cap. 12
+Ou então, a sebe é o muro da cidade, o lagar ou prensa é o altar, ou aqueles lagares de cujo título três Salmos vêm assinalados.
+
+@trecho Teofilato
+Ou então, a sebe é a Lei, que os proíbe de se misturar com os estrangeiros.
+
+@ligacao
+Segue-se: E partiu para longe.
+
+@trecho Beda | no início do Comentário ao cap. 12 de Marcos
+Não por mudança de lugar; mas parece afastar-se da vinha, para deixar aos vinhateiros livre arbítrio de operar.
+
+@ligacao
+Segue-se: E enviou aos lavradores, a seu tempo, um servo, para receber dos lavradores do fruto da vinha.
+
+@trecho Jerônimo
+Os servos enviados são os Profetas, o fruto da vinha é a obediência. Dos Profetas, uns foram espancados, outros feridos, outros mortos: por isso se segue: Eles, tendo-o agarrado, espancaram-no e o despediram vazio.
+
+@trecho Beda | no lugar citado
+O servo que foi enviado primeiro entende-se que é o próprio Moisés, legislador. Mas espancado, despediram-no vazio: com efeito, irritaram a Moisés nos acampamentos. Segue-se: E de novo enviou a eles outro servo, e a este feriram na cabeça e o afrontaram com injúrias. O outro servo significa o rei Davi e os demais Salmistas; mas a este, afrontado com injúrias, feriram na cabeça, porque, tendo em pouco os cânticos dos Salmistas, rejeitaram o próprio Davi, dizendo em 3Rs 12: “Que parte temos nós com Davi?” Segue-se: E de novo enviou outro, e a este mataram, e a muitos outros, espancando alguns, matando outros. Entende o terceiro servo, com seus companheiros, como o coro dos Profetas; mas a qual dos Profetas não perseguiram? Que nestes três graus de servos, sem dúvida, pode compreender-se a figura de todos os doutores sob a Lei, o Senhor o declara noutro lugar, dizendo em Lc 24: “Porque é necessário que se cumpra tudo o que está escrito na Lei e nos Profetas e nos Salmos a meu respeito.”
+
+@trecho Teofilato | Mc 12, não longe do início
+Ou de outro modo. Pelo primeiro servo entende os Profetas que viveram por volta do tempo de Elias: porque Sedecias, falso profeta, golpeou a Micaías: pelo segundo servo, porém, a quem feriram na cabeça, isto é, afrontaram com injúria, entende os Profetas que viveram por volta do tempo de Oseias e de Isaías: o terceiro servo, porém, entende os Profetas que viveram por volta do tempo de Daniel e de Ezequiel.
+
+@ligacao
+Segue-se: Tendo, pois, ainda um filho caríssimo, enviou-o também a eles por último, dizendo: Porventura respeitarão a meu filho.
+
+@trecho Jerônimo | não longe do início do Comentário
+O filho caríssimo e último é o Unigênito. O que, porém, diz: Respeitarão a meu filho, diz-se por ironia.
+
+@trecho Beda | cap. 42
+Ou de outro modo. O que diz: Porventura respeitarão a meu filho, não vem de ignorância; mas diz-se que Deus hesita, para que se reserve ao homem a livre vontade.
+
+@trecho Teofilato | não longe do início
+Ou de outro modo. Não ignorando o que havia de ser, disse isto; mas mostrando o que era decente e conveniente que eles fizessem. Os colonos, porém, disseram entre si: Este é o herdeiro: vinde, matemo-lo; e nossa será a herança.
+
+@trecho Beda | sobre: Este é o herdeiro
+O Senhor prova manifestissimamente que os príncipes dos judeus crucificaram o Filho de Deus não por ignorância, mas por inveja. Com efeito, entenderam que este era aquele a quem foi dito no Sl 2: “Dar-te-ei as nações por tua herança.” Esta, pela morte dele, os maus colonos pretendiam arrebatar, quando os judeus, crucificando-o, procuravam extinguir a fé que é por ele, e antes preferir a sua justiça, que é da Lei, e inseri-la entre os gentios que haviam de ser instruídos.
+
+@ligacao
+Segue-se: E, tendo-o agarrado, mataram-no e lançaram-no fora da vinha.
+
+@trecho Teofilato | no lugar citado
+A saber, fora de Jerusalém: com efeito, fora da cidade foi crucificado o Senhor.
+
+@trecho Jerônimo | pouco depois do início do Comentário ao cap. 12
+Ou então, lançaram-no fora da vinha, isto é, fora do povo, dizendo em Jo 8: “Samaritano és e tens demônio.” Ou porque, quanto estava neles, excluindo-o dos seus confins, o deram aos gentios para ser acolhido.
+
+@ligacao
+Segue-se: Que fará, pois, o senhor da vinha? Virá e destruirá os colonos e dará a vinha a outros.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 70
+E de fato Mateus, no cap. 21, acrescenta que eles responderam e disseram: “Destruirá mal os maus”, o que Marcos aqui não relata como respondido por eles: mas que o Senhor, depois da sua interrogação, de certo modo respondeu a si mesmo. Mas facilmente se pode entender ou que a voz deles foi assim acrescentada, de modo que não se interpusesse eles responderam ou eles disseram, mas contudo se subentendesse: ou que por isso essa resposta foi atribuída antes ao Senhor, porque, quando disseram a verdade, ele próprio, que é a verdade, respondeu também isto a respeito deles.
+
+@trecho Teofilato | Mc 12, não longe do início
+O senhor da vinha, pois, é o Pai do Filho morto, e o próprio Filho morto, que destruirá os colonos, entregando-os aos romanos; e dará o povo a outros colonos, isto é, aos Apóstolos. Se percorreres os Atos dos Apóstolos, acharás três mil e cinco mil que de repente creem e dão fruto para Deus.
+
+@trecho Jerônimo | no lugar citado
+Ou então, a vinha é dada a outros, isto é, aos que vêm do oriente e do ocidente e do sul e do norte, e se recostam com Abraão, Isaac e Jacó no reino de Deus.
+
+@trecho Beda | sobre: Virá e destruirá os colonos
+Isto, porém, que foi assim divinamente providenciado, afirmou-o logo com exemplo profético, acrescentando: Nem lestes esta Escritura: A pedra que rejeitaram os que edificavam, esta se fez cabeça de ângulo? como se dissesse: Como se cumprirá esta profecia, senão porque Cristo, por vós rejeitado e morto, foi entregue aos gentios para ser pregado, a fim de que, como pedra angular, una dois povos em si mesmo, e de ambos os povos edifique para si uma só cidade de fiéis, um só templo? Com efeito, aos mesmos mestres da sinagoga que antes chamara colonos, chama agora os que edificam: porque pareciam cultivar como vinha o povo a eles sujeito, para produzir os frutos da vida; eles próprios também eram incumbidos de construir e ornar, como casa, este mesmo povo digno de Deus como habitante.
+
+@trecho Teofilato | Mc 12, sobre: A pedra que rejeitaram
+A pedra, pois, que rejeitaram os doutores, esta se fez cabeça de ângulo, isto é, cabeça da Igreja: o ângulo, com efeito, é a Igreja, como que ligando judeus e gentios: este ângulo, a saber, a Igreja, foi feito pelo Senhor, e é admirável aos nossos olhos, a saber, dos fiéis: pois os milagres são depreciados pelos infiéis. De fato, a Igreja é admirável, como que consistindo em milagres, cooperando o Senhor com os Apóstolos, e confirmando o discurso com os sinais que o seguiam: e é isto o que se diz: Pelo Senhor foi feito isto, e é admirável aos nossos olhos.
+
+@trecho Jerônimo | um tanto depois do início do Comentário
+Ou de outro modo. Esta pedra rejeitada, que o ângulo sustenta, unindo na ceia o cordeiro com o pão, terminando o antigo testamento, iniciando o novo, oferece maravilhas aos nossos olhos, como o topázio.
+
+@trecho Beda | sobre: Procuravam prendê-lo
+Os príncipes dos sacerdotes, porém, mostravam serem verdadeiras as coisas que o Senhor dissera; o que é patente pelo que se acrescenta: E procuravam prendê-lo. Ele, com efeito, é o herdeiro cuja injusta morte dizia dever ser vingada pelo Pai. Moralmente, porém, quando a cada um dos fiéis é confiado o mistério do batismo, é arrendado como uma vinha para que a cultive. Mas o servo enviado, afrontado com injúrias ou espancado, é lançado fora, quando o discurso ouvido é desprezado ou, o que é pior, blasfemado. Além disso, mata o herdeiro enviado, quanto está em si, quem calcou aos pés o Filho de Deus. Destruído o mau cultor, a vinha é dada a outro, quando, pelo dom da graça que o soberbo desprezou, todo humilde será enriquecido. Mas o fato de os príncipes dos sacerdotes, procurando lançar a mão em Jesus, serem retidos pelo temor da multidão, realiza-se todos os dias na Igreja, quando alguém, que é irmão só de nome, ou se envergonha ou teme combater aquela unidade da fé e da paz eclesiástica, que não ama, por causa da multidão dos bons irmãos que com ela convivem.
+
+@secao 2 | Vulgata Mc 12,13-17 | atual Mc 12,13-17 | Parma p. 408 (Evangelho), p. 409–410 (comentário)
+@evangelho
+E enviam-lhe alguns dos fariseus e dos herodianos, para o apanharem em palavra. Estes, vindo, dizem-lhe: Mestre, sabemos que és verdadeiro, e não te importas com ninguém. Com efeito, não olhas para o rosto dos homens, mas em verdade ensinas o caminho de Deus. É lícito dar tributo a César, ou não daremos? Ele, conhecendo a astúcia deles, disse-lhes: Por que me tentais? Trazei-me um denário, para que eu veja. Eles, porém, o trouxeram. E disse-lhes: De quem é esta imagem e inscrição? Dizem-lhe: De César. Respondendo, porém, Jesus disse-lhes: Dai, pois, o que é de César a César, e o que é de Deus a Deus. E admiravam-se dele.
+
+@trecho Beda | cap. 42, sobre: Enviam-lhe alguns
+Procurando os sumos sacerdotes prender o Senhor, temeram a multidão: e por isso o que por si não puderam, tentavam efetuar por meio de poderes terrenos, para que ao menos eles mesmos parecessem isentos da morte dele: e por isso se diz: E enviam-lhe alguns dos fariseus e dos herodianos, para o apanharem em palavra.
+
+@trecho Teofilato | no mesmo lugar
+Dissemos noutro lugar, sobre os herodianos, que era uma heresia nova, a dos que diziam que Cristo era Herodes, porque tinham faltado as sucessões do reino dos judeus. Outros, porém, dizem que os herodianos foram soldados de Herodes, que os fariseus induziam como testemunhas das coisas que eram ditas por Cristo, para o apanharem e conduzirem. Vê, porém, a malícia deles, como com adulação queriam enganar Cristo: com efeito, segue-se: Estes, vindo, dizem-lhe: Mestre, sabemos.
+
+@trecho Jerônimo | sobre: Para o apanharem
+Com efeito, interrogavam-no com palavras de mel, e o rodeavam, como abelhas que trazem mel na boca e o ferrão nas costas.
+
+@trecho Beda | sobre: Mestre, sabemos
+A interrogação lisonjeira e fraudulenta, porém, incita o que responde a que tema mais a Deus que a César, e diga que não se devem pagar tributos, para que os herodianos, ouvindo-o logo, tenham um autor de sedição contra os romanos: e por isso acrescentam: E não te importas com ninguém; com efeito, não olhas para o rosto dos homens.
+
+@trecho Teofilato | sobre: E não olhas
+De modo que não honras a César, a saber, contra a verdade. Por isso acrescentam: Mas em verdade ensinas o caminho de Deus. É lícito dar tributo a César, ou não daremos? Todo o artifício deles, com efeito, tinha precipício por toda parte: de modo que, se dissesse que é lícito dar o censo a César, provoquem contra ele o povo, como se reduzisse à servidão o próprio povo; se, porém, dissesse que não é lícito dar, assim o acusassem como quem excitasse o povo contra César. Mas a fonte da sabedoria fugiu dos ardis deles: por isso se segue: Ele, conhecendo a astúcia deles, disse-lhes: Por que me tentais? Trazei-me um denário, para que eu veja. Eles, porém, o trouxeram.
+
+@trecho Beda | cap. 42 sobre Marcos, sobre: Trazei-me um denário
+O denário é uma espécie de moeda que se contava por dez moedas, e tinha a imagem de César: por isso se segue: E disse-lhes: De quem é esta imagem e inscrição? Dizem-lhe: De César. Os que pensam que a interrogação do Salvador era ignorância, e não dispensação, aprendam daqui que podia saber de quem era a imagem, mas interroga, para responder convenientemente ao discurso deles: por isso se segue: Respondendo, porém, Jesus disse-lhes: Dai, pois, o que é de César a César, e o que é de Deus a Deus.
+
+@trecho Teofilato | sobre: Dai o que é de César a César
+Como se dissesse: Dai o que tem a imagem ao que é figurado, isto é, o denário a César: podeis, com efeito, dar o censo a César e oferecer a Deus o que lhe é próprio.
+
+@trecho Beda | no mesmo lugar
+Isto é, os dízimos e as primícias e as oblações e as vítimas, como ele mesmo também deu o que é de Deus, fazendo a vontade do Pai.
+
+@trecho Jerônimo | sobre: Mestre, sabemos
+Ou de outro modo. A moeda que tem a imagem de César dai, forçada, a César; a vós mesmos dai de boa vontade a Deus. “Com efeito, foi assinalada sobre nós a luz do teu rosto, Senhor,” Sl 4, não a de César.
+
+@trecho Teofilato | no lugar citado
+Como que é também César a necessidade inevitável de cada um dos nossos corpos. Ordena, pois, o Senhor que se dê ao corpo o alimento próprio e o vestuário, e o que é de Deus a Deus. Segue-se: E admiravam-se dele. Os que deviam crer, admiraram-se de tamanha sabedoria, porque a astúcia deles não achara lugar.
+
+@secao 3 | Vulgata Mc 12,18-27 | atual Mc 12,18-27 | Parma p. 408 (Evangelho), p. 410–411 (comentário)
+@evangelho
+E vieram a ele saduceus, que dizem não haver ressurreição, e interrogavam-no, dizendo: Mestre, Moisés escreveu-nos que, se o irmão de alguém tiver morrido, e tiver deixado a mulher e não tiver deixado filhos, tome o irmão dele a mulher dele, e suscite descendência a seu irmão. Eram, pois, sete irmãos, e o primeiro tomou mulher, e morreu, sem deixar descendência: e o segundo tomou-a, e morreu, e nem este deixou descendência: e o terceiro, da mesma maneira: e tomaram-na do mesmo modo os sete, e não deixaram descendência. Por último de todos, morreu também a mulher. Na ressurreição, pois, quando ressuscitarem, de qual deles será mulher? Pois os sete a tiveram por mulher. E, respondendo, Jesus disse-lhes: Não errais, porventura, por isso, não conhecendo as Escrituras nem o poder de Deus? Pois, quando ressuscitarem dos mortos, nem se casarão nem se darão em casamento, mas serão como os Anjos de Deus nos céus. Quanto aos mortos, porém, que ressuscitem, não lestes no livro de Moisés, sobre a sarça, como Deus lhe falou, dizendo: Eu sou o Deus de Abraão, e o Deus de Isaac, e o Deus de Jacó? Não é Deus de mortos, mas de vivos. Vós errais, pois, muito.
+
+@trecho Glosa
+Depois que o Senhor evitou sabiamente a astuta tentação dos fariseus, mostra-se como confunde também os saduceus que o tentam: por isso se diz: E vieram a ele saduceus, que dizem não haver ressurreição.
+
+@trecho Teofilato | Mc 12, sobre: E vêm a ele os saduceus
+Era uma certa heresia dos judeus, a dos que se chamavam saduceus, e estes negavam a ressurreição, e diziam que não há anjo nem espírito. Estes, pois, aproximando-se de Jesus, dolosamente inquiriram uma certa narração, pela qual mostrassem que a ressurreição não existe nem foi feita nem será feita. E por isso se acrescenta: E interrogavam-no, dizendo: Mestre. Nesta narração, de fato, põem sete que tinham tomado a mulher, para que mais afastem da ressurreição.
+
+@trecho Beda | sobre: Moisés escreveu-nos
+Com efeito, convenientemente fingem tal fábula, que convença de delírio os que afirmam a ressurreição dos corpos. Pode acontecer, porém, que de fato isto tenha ocorrido alguma vez entre o povo deles.
+
+@trecho Jerônimo | sobre: Os sete a tiveram por mulher
+Misticamente, porém, a mulher estéril, que não deixa descendência dos sete irmãos, morrendo por último, que outra coisa significa senão a sinagoga judaica, abandonada pelo Espírito setiforme, que encheu os sete Patriarcas, os quais não lhe deixaram a descendência de Abraão, que é Jesus Cristo? Embora, com efeito, o menino tenha nascido para eles, a nós, porém, gentios, foi dado, a qual mulher estava morta para Cristo, e a nenhum dos sete Patriarcas será unida na ressurreição. Com efeito, pelo número sete significa-se a universalidade dos perfeitos, como em sentido inverso se diz por Isaías, cap. 4: “Sete mulheres agarrarão um só homem:” isto é, as sete Igrejas, que o Senhor ama, repreende e castiga, quando o adoram com uma só fé: por isso se segue: E, respondendo, Jesus disse-lhes: Não errais, porventura, por isso, não conhecendo as Escrituras nem o poder de Deus?
+
+@trecho Teofilato | Mc 12, pouco antes do fim do Comentário
+Como se dissesse: Vós não entendeis que ressurreição a Escritura anuncia. Credes, com efeito, que a restauração dos corpos será de tais como agora são; não será, porém, assim. Assim, pois, ignorais a Escritura, mas também ignorais o poder divino. Vós, com efeito, considerais como difícil, dizendo: Como puderam os membros dissolvidos juntar-se e unir-se às almas? Isto, com efeito, em relação ao poder divino é como nada. Segue-se: Pois, quando ressuscitarem dos mortos, nem se casarão nem se darão em casamento, mas serão como os Anjos de Deus nos céus: como se dissesse: Haverá uma certa restauração divina e angélica da vida, quando já não nos corromperemos, mas permaneceremos do mesmo modo; e por isso as núpcias serão abolidas. Pois as núpcias existem agora por causa da corrupção, para que subsistamos pela sucessão do gênero e não desapareçamos: então, porém, seremos como os Anjos, que não têm sucessão nupcial e nunca cessam.
+
+@trecho Beda | sobre: Nem se casarão nem se darão em casamento
+Deve-se considerar aqui que o costume latino aqui não corresponde ao idioma grego. Com efeito, as mulheres dizem-se propriamente nubere, e os homens uxores ducere; mas entendamos simplesmente o que foi dito, de modo que nubere esteja escrito dos homens e nubi das esposas.
+
+@trecho Jerônimo | sobre: Não errais, porventura, por isso
+Assim, pois, erram os que não entendem as Escrituras, porque na ressurreição os homens serão como os Anjos de Deus; isto é, ninguém ali morre, ninguém ali nasce; nem ali há criança nem velho.
+
+@trecho Teofilato | Mc 12, a partir do meio do Comentário
+E de outro modo também se enganam os que não entendem as Escrituras. Se, com efeito, as tivessem entendido, entenderiam como pelas Escrituras pode provar-se a ressurreição dos mortos: por isso acrescenta: Quanto aos mortos, porém, que ressuscitem, não lestes no livro de Moisés, sobre a sarça, como Deus lhe falou, dizendo: Eu sou o Deus de Abraão e o Deus de Isaac e o Deus de Jacó?
+
+@trecho Jerônimo | sobre: Quanto aos mortos, porém, que ressuscitem
+Digo, porém: Sobre a sarça, na qual está a vossa semelhança, na qual o fogo ardia, mas não consumia os seus espinhos; assim vos inflama a minha palavra, e não destrói os vossos espinhos, germinados sob maldição.
+
+@trecho Teofilato | Mc 12, a partir do meio do mesmo
+Digo, porém: Eu sou o Deus de Abraão, o Deus de Isaac e o Deus de Jacó; como se dissesse, Deus dos vivos: por isso acrescenta: Não é Deus de mortos, mas de vivos. Não disse, com efeito, Eu fui, mas Eu sou, como se eles existissem presentes. Mas porventura alguém dirá que Deus disse isto só da alma de Abraão, não do corpo. Ao que dizemos que Abraão implica ambos, a saber, o corpo e a alma; de modo que ele seja também Deus do corpo, e o corpo viva junto de Deus, isto é, na ordenação de Deus.
+
+@trecho Beda | sobre: Eu sou o Deus de Abraão
+Ou porque, quando provou que as almas permanecem depois da morte (pois não podia acontecer que fosse Deus daqueles que de modo algum subsistiriam); em consequência introduzir-se-ia também a ressurreição dos corpos, que com as almas praticaram bens e males.
+
+@trecho Jerônimo | sobre: Quanto aos mortos, porém, não lestes
+Quando, porém, diz: Deus de Abraão, Deus de Isaac e Deus de Jacó: nomeando três vezes Deus, deu a entender a Trindade. Quando, porém, diz: Não é Deus de mortos, repetindo um só Deus, significou uma só substância. Vivem, porém, os que reivindicam a porção que escolheram; mortos, porém, são os que perderam o que tinham reivindicado.
+
+@ligacao
+Vós errais, pois, muito.
+
+@trecho Glosa
+Porque, a saber, contradiziam as Escrituras e diminuíam o poder de Deus.
+
+@secao 4 | Vulgata Mc 12,28-34 | atual Mc 12,28-34 | Parma p. 408 (Evangelho), p. 411 (comentário)
+@evangelho
+E aproximou-se um dos escribas, que os ouvira disputando; e, vendo que lhes respondera bem, interrogou-o sobre qual era o primeiro de todos os mandamentos. Jesus, porém, respondeu-lhe: O primeiro de todos os mandamentos é: Ouve, Israel: O Senhor teu Deus é um só Deus: e amarás o Senhor teu Deus de todo o teu coração, e de toda a tua alma, e de toda a tua virtude: este é o primeiro mandamento. O segundo, porém, é semelhante a este: Amarás o teu próximo como a ti mesmo. Maior que estes não há outro mandamento. E disse-lhe o escriba: Bem, mestre, em verdade disseste que há um só Deus, e que não há outro além dele: e que seja amado de todo o entendimento, e de toda a alma, e de toda a fortaleza; e amar o próximo como a si mesmo, é maior que todos os holocaustos e sacrifícios. Jesus, porém, vendo que respondera sabiamente, disse-lhe: Não estás longe do reino de Deus. E ninguém já ousava interrogá-lo.
+
+@trecho Glosa
+Depois que o Senhor confundiu os fariseus e os saduceus que o tentavam, mostra-se aqui como satisfez o escriba que perguntava: por isso se diz: E aproximou-se um dos escribas, que os ouvira disputando, e, vendo que lhes respondera bem, interrogou-o sobre qual era o primeiro de todos os mandamentos.
+
+@trecho Jerônimo | sobre: Qual é o primeiro mandamento na Lei
+Que questão é esta de problema, comum a todos os peritos na Lei, senão que no Êxodo, no Levítico e no Deuteronômio se ordenam mandamentos diversos? Por isso não propôs um só mandamento, mas dois, com os quais, como de dois seios elevados sobre o peito da esposa, se alimenta a nossa infância; e por isso se acrescenta: O primeiro de todos os mandamentos é: Ouve, Israel, o Senhor teu Deus é um só Deus. Diz o primeiro de todos o máximo mandamento; isto é, que antes de tudo devemos, cada um, colocar no coração, como único fundamento da piedade, o conhecimento e a confissão da unidade divina, com a execução da boa operação, que se aperfeiçoa no amor de Deus e do próximo: por isso acrescenta: E amarás o Senhor teu Deus de todo o teu coração e de toda a tua alma e de toda a tua mente e de toda a tua virtude: este é o primeiro mandamento.
+
+@trecho Teofilato | Mc 12, a partir do meio do Comentário
+Atenta como enumerou todas as forças da alma. Há, com efeito, a virtude da alma animal, que ele expõe ao dizer: De toda a tua alma, à qual pertencem a ira e o desejo; as quais coisas todas quer que se atribuam ao amor divino. Há também outra força, que se diz natural, à qual pertencem a nutritiva e a aumentativa; e esta também deve ser dada toda ao Senhor, por isso diz: De todo o coração. Há também outra força racional, que chama mente; e esta também deve ser dada toda a Deus.
+
+@trecho Glosa
+O que, porém, acrescenta: E de toda a fortaleza, pode referir-se às forças corporais.
+
+@ligacao
+Segue-se: O segundo, porém, é semelhante a este: Amarás o teu próximo como a ti mesmo.
+
+@trecho Teofilato | a partir do meio do Comentário
+Por isso diz que é semelhante, porque estes dois mandamentos são mutuamente concordes, e se convertem reciprocamente: pois quem ama a Deus ama também a sua criatura. O principal das suas obras, porém, é o homem: por isso quem ama a Deus deve amar todos os homens; quem, porém, ama o próximo, que muitas vezes dá motivo de escândalo, muito mais deve amar aquele que sempre presta benefícios: e por isso, por causa da coesão destes mandamentos, acrescenta: Maior que estes não há outro mandamento.
+
+@ligacao
+Segue-se: E disse-lhe o escriba: Bem, Mestre, em verdade disseste.
+
+@trecho Beda | sobre: Bem, Mestre, em verdade
+Mostra, por isto que diz: É maior que todos os holocaustos e sacrifícios, que muitas vezes houve entre os escribas e fariseus uma grave questão, sobre qual seria o mandamento primeiro ou máximo da lei divina, louvando alguns as vítimas e os sacrifícios; outros, porém, preferindo as obras da fé e do amor: porque muitíssimos dos pais, antes da Lei, agradavam a Deus só pela fé, que opera pelo amor. Nesta sentença este escriba declara que esteve.
+
+@ligacao
+Segue-se: Jesus, porém, vendo que respondera sabiamente, disse-lhe: Não estás longe do reino de Deus.
+
+@trecho Teofilato | Mc 12, a partir do meio do Comentário
+Nisto atesta que ele não é perfeito: não disse, com efeito: Estás dentro do reino dos céus; mas Não estás longe do reino de Deus.
+
+@trecho Beda | sobre: Não estás longe do reino de Deus
+Por isso, porém, não esteve longe do reino de Deus, porque se mostrou ter sido favorecedor daquela sentença que é própria do novo testamento e da perfeição evangélica.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 73
+Nem comova que Mateus diga que tentava aquele por quem o Senhor foi interrogado: pode, com efeito, acontecer que, embora tenha vindo tentando, tenha contudo sido corrigido pela resposta do Senhor: ou, pelo menos, não tomemos a mesma tentação como má, como de inimigo que quer enganar, mas antes como cautelosa, como de um desconhecido que é capaz de experimentar mais.
+
+@trecho Jerônimo | sobre: E disse-lhe o escriba
+Ou então, não está longe quem vem com astúcia: pois a ignorância é mais longa do reino de Deus que a ciência: por isso acima, aos saduceus, diz: Errais, não conhecendo a Escritura nem o poder de Deus. Segue-se: E ninguém já ousava interrogá-lo. Porque, com efeito, foram confundidos em seus discursos, não interrogam mais, mas o entregam, preso muito abertamente, ao poder romano. Disto entendemos que os venenos da inveja podem de fato ser vencidos, mas dificilmente aquietam-se.
+
+@secao 5 | Vulgata Mc 12,35-37 | atual Mc 12,35-37 | Parma p. 408 (Evangelho), p. 411–412 (comentário)
+@evangelho
+Respondendo, Jesus dizia, ensinando no templo: Como dizem os escribas que o Cristo é filho de Davi? O próprio Davi diz, com efeito, no Espírito Santo: Disse o Senhor ao meu Senhor: Senta-te à minha direita, até que eu ponha os teus inimigos por escabelo dos teus pés. O próprio Davi, pois, chama-o Senhor, e como é seu filho? E a grande multidão o ouvia de bom grado.
+
+@trecho Teofilato | Mc 12, entre o meio e o fim do Comentário
+Porque Cristo ia chegar à paixão, corrige a falsa opinião dos judeus, que diziam que Cristo era filho de Davi, e não seu Senhor: por isso se diz: E, respondendo, Jesus disse, ensinando no templo.
+
+@trecho Jerônimo | no lugar citado
+Isto é, fala-lhes às claras de si mesmo, para que fiquem sem desculpa: segue-se, com efeito: Como dizem os escribas que o Cristo é filho de Davi?
+
+@trecho Teofilato | entre o meio e o fim do Comentário
+Cristo mostra, porém, que ele é o Senhor pelas palavras de Davi; pois se segue: O próprio Davi, porém, dizia no Espírito Santo: Disse o Senhor ao meu Senhor: Senta-te à minha direita; como se dissesse: Não podeis dizer-me que Davi disse isto sem a graça do Espírito Santo; mas no Espírito Santo o chamou Senhor. E que é Senhor, mostra-o por isto que acrescenta: Até que eu ponha os teus inimigos por escabelo dos teus pés. Eram, com efeito, seus inimigos aqueles que Deus Pai pôs por escabelo de Cristo. O fato, porém, de que pelo Pai lhe são sujeitados os inimigos, não significa a fraqueza do Filho, mas a unidade da natureza, pela qual um opera no outro. Pois também o Filho sujeita os inimigos ao Pai, porque glorifica o Pai sobre a terra.
+
+@trecho Glosa
+Assim, pois, o Senhor conclui das coisas ditas a questão duvidosa: pois, das palavras de Davi antes citadas, se tem que Cristo é Senhor de Davi; pelo dito dos escribas, porém, se tem que é seu filho: e é isto o que se acrescenta: O próprio Davi, pois, chama-o Senhor; e como é seu filho?
+
+@trecho Beda | sobre: Como dizem os escribas?
+A interrogação de Jesus nos tem sido útil até hoje contra os judeus: também estes, com efeito, que confessam que o Cristo há de vir, afirmam ser ele homem simples e varão santo da linhagem de Davi. Interroguemo-los, pois, instruídos pelo Senhor: se é homem simples e somente filho de Davi, como o chama Davi seu Senhor no Espírito Santo? Não são repreendidos, porém, por dizerem que é filho de Davi, mas por não crerem que é Filho de Deus.
+
+@ligacao
+Segue-se: E a grande multidão o ouvia de bom grado.
+
+@trecho Glosa
+Porque, a saber, o viam respondendo e interrogando sabiamente.
+
+@secao 6 | Vulgata Mc 12,38-40 | atual Mc 12,38-40 | Parma p. 408 (Evangelho), p. 412 (comentário)
+@evangelho
+E dizia-lhes na sua doutrina: Guardai-vos dos escribas, que querem andar com estolas, e ser saudados na praça, e sentar-se nas primeiras cadeiras nas sinagogas, e nos primeiros lugares à mesa nas ceias; que devoram as casas das viúvas sob pretexto de longa oração: estes receberão mais prolixo juízo.
+
+@trecho Jerônimo | Mc 12, sobre: Disse-lhe o escriba
+Confundidos os escribas e fariseus, como o fogo incendeia os exemplos secos deles: por isso se diz: E dizia-lhes na sua doutrina: Guardai-vos dos escribas, que querem andar com estolas.
+
+@trecho Beda | sobre: Guardai-vos dos escribas
+Andar com estolas significa sair em público vestidos de roupas mais cuidadas: nisto, entre outras coisas, descreve-se que pecou aquele rico que banqueteava cada dia esplendidamente.
+
+@trecho Teofilato | um tanto antes do fim do Comentário
+Andavam, porém, com estolas veneráveis, querendo por isso ser honrados de antemão, e do mesmo modo desejavam outras coisas que redundam em glória: pois se segue: E ser saudados na praça, e sentar-se nas primeiras cadeiras nas sinagogas, e nos primeiros lugares à mesa nas ceias, a saber, querem.
+
+@trecho Beda | no lugar citado
+Deve-se notar, porém, que não proíbe ser saudado na praça, nem sentar-se ou recostar-se nos primeiros lugares àqueles a quem isso compete pela ordem do ofício; mas ensina que os que amam indevidamente estas coisas, tenham-nas ou não, devem ser evitados pelos fiéis como maus, repreendendo, a saber, o ânimo, e não o grau; embora não careça de culpa, se os mesmos que desejam ser chamados mestres da sinagoga na cátedra de Moisés tomassem parte em litígios na praça. Por dupla razão, sem dúvida, somos mandados a acautelar-nos dos cobiçosos da vã glória: para que, a saber, não sejamos seduzidos por sua simulação, julgando serem boas as coisas que fazem; ou não nos inflamemos de emulação, alegrando-nos em vão de ser louvados nos bens que simulam.
+
+@trecho Teofilato | um tanto antes do fim
+Ensina também especialmente aos Apóstolos que não tenham nenhum trato com os escribas, mas imitem o próprio Cristo; e, ordenando-os mestres nas coisas que se referem a como se deve conduzir a vida, submete outros a eles.
+
+@trecho Beda | sobre: Que devoram
+Não buscam, porém, só os louvores dos homens, mas também dinheiro: por isso se segue: Que devoram as casas das viúvas sob pretexto de longa oração. Há, com efeito, os que, simulando-se justos, perturbados pela consciência dos seus pecados, como futuros patronos delas em juízo, não duvidam em receber dinheiro: e, como a mão estendida ao pobre costuma ajudar as preces, eles, por isso sobretudo, passam a noite em preces, para tirar a moeda ao pobre.
+
+@trecho Teofilato | Mc 12, um tanto antes do fim
+Aproximavam-se, porém, os escribas destas mulheres, que ficavam sem a proteção de marido, como se se tornassem protetores delas; e com simulação de oração, e com hábito de reverência, e com hipocrisia enganavam as viúvas, e assim devoravam também as casas dos ricos. Segue-se: Estes receberão mais prolixo juízo, a saber, que os demais dos judeus que pecam.
+
+@secao 7 | Vulgata Mc 12,41-44 | atual Mc 12,41-44 | Parma p. 408 (Evangelho), p. 412–413 (comentário)
+@evangelho
+E, sentando-se Jesus defronte do gazofilácio, olhava como a multidão lançava dinheiro no gazofilácio, e muitos ricos lançavam muito. Tendo, porém, vindo uma pobre viúva, lançou duas moedinhas, que é um quadrante. E, chamando os seus discípulos, disse-lhes: Em verdade vos digo que esta pobre viúva lançou mais que todos os que lançaram no gazofilácio. Todos, com efeito, lançaram do que lhes abundava; esta, porém, da sua penúria lançou tudo o que tinha, todo o seu sustento.
+
+@trecho Beda | sobre: E, sentando-se defronte do gazofilácio
+O Senhor, que advertira que se devem evitar a ambição dos primeiros lugares e a vã glória, discerne também com exame certo os dons dos que os levam à casa do Senhor: por isso se diz: E, sentando-se Jesus defronte do gazofilácio, olhava como a multidão lançava dinheiro no gazofilácio. Em língua grega, philaxa diz-se guardar, e gaza, em língua persa, chamam-se riquezas: por isso gazofilácio costuma chamar-se o lugar em que se guardam riquezas; com este nome também se chamavam a arca em que se reuniam as ofertas do povo para os usos necessários do templo, e os pórticos em que eram guardadas. Tens exemplo dos pórticos no Evangelho: “Estas palavras (diz Jo 8) falou no gazofilácio, ensinando no templo.” Tens também, da arca, no livro dos Reis 4, cap. 12: “E o pontífice Joiada trouxe um gazofilácio.”
+
+@trecho Teofilato | Mc 12, pouco antes do fim do Comentário
+Havia, porém, entre os judeus um louvável costume, a saber, de os que tinham e queriam pôr alguma coisa no gazofilácio, para que fosse para os sacerdotes e os pobres e as viúvas, para que daí fossem alimentados: por isso se acrescenta: E muitos ricos lançavam muito. Fazendo muitos isto, veio também a viúva, mostrando o afeto na oferta do dinheiro segundo o seu próprio poder: por isso se acrescenta: Tendo, porém, vindo uma pobre viúva, lançou duas moedinhas, que é um quadrante.
+
+@trecho Beda | não longe do fim
+Os calculadores chamam quadrante a quarta parte de qualquer coisa, a saber, ou de lugar, ou de tempo, ou de dinheiro. Talvez, portanto, signifique neste lugar a quarta parte do siclo, isto é, cinco óbolos. Segue-se: E, chamando os seus discípulos, disse-lhes: Em verdade vos digo que esta pobre viúva lançou mais que todos os que lançaram no gazofilácio. Deus, com efeito, pesa não a substância dos que oferecem, mas a consciência; nem considera quanto há no seu sacrifício, mas de quanto se oferece: por isso acrescenta: Todos, com efeito, lançaram do que lhes abundava; esta, porém, da sua penúria lançou tudo o que tinha, todo o seu sustento.
+
+@trecho Jerônimo
+Misticamente, porém, são ricos os que tiram do tesouro do seu coração coisas novas e velhas; as quais são as coisas incertas e ocultas da sabedoria divina de um e outro testamento; a pobrezinha, porém, que é senão eu, e os semelhantes a mim, que lanço o que posso, e desejo o que não posso explicar-vos? Pois não quanto vós ouvistes, mas de quanto Deus considera. Cada um, porém, pode oferecer um quadrante, que é a vontade pronta; a qual se chama quadrante porque consiste em três, a saber, pensamento, palavra e ação. O que se diz: Lançou todo o seu sustento, significa isto, que toda a vontade do corpo consiste no sustento: por isso se diz em Ecl 6: “Todo o trabalho do homem é para a sua boca.”
+
+@trecho Teofilato | perto do fim do Comentário
+Ou de outro modo. Esta viúva é a alma do homem, que deixa Satanás, a quem estivera unida; a qual lança no tesouro do templo duas moedinhas, a saber, a carne e a mente: a carne pela abstinência, a mente, porém, pela humildade: para que assim possa ouvir que pôs todo o seu sustento, e fez sagrado, nada deixando de seu para o mundo.
+
+@trecho Beda | perto do fim
+Alegoricamente, porém, os ricos, que lançavam ofertas no gazofilácio, designam os judeus ensoberbecidos da justiça da Lei. A pobre viúva designa a simplicidade da Igreja: pobre, de fato, porque rejeitou o espírito de soberba e as concupiscências das coisas temporais; viúva, porém, porque Jesus, seu marido, suportou por ela a morte. Esta lança no gazofilácio duas moedinhas: porque leva a dileção de Deus e do próximo, ou os dons da fé e da oração, que se consideram miúdos pela fragilidade própria, mas, pelo mérito da piedosa intenção, aceitos, superam todas as obras dos judeus que se ensoberbecem. Do que lhe abunda, o judeu lança nos dons de Deus quem presume da sua justiça. Todo o seu sustento lança nos dons de Deus a Igreja, porque entende que tudo o que vive é, não de seu mérito, mas de dom divino.
