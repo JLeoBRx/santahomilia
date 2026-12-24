@@ -1,5 +1,4 @@
 @capitulo 10 | Parma p. 395–402
-@parcial secoes 1-3
 @lingua pt-BR
 @original latim/mc10.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 3, 2026-12-24); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
@@ -190,3 +189,200 @@ Por isso, porém, disse que isto é obra de Deus, para mostrar que é preciso mu
 
 @trecho Teofilato | sobre o passo: Para os homens é impossível
 Ou então deve-se entender o que diz, Para os homens é impossível, mas não para Deus, porque, quando ouvimos a Deus, isto se faz possível; quando, porém, sentimos as coisas humanas, impossível. Segue-se: Pois todas as coisas são possíveis para Deus. Quando diz todas as coisas, subentendas os entes: o pecado não é ente: é, com efeito, o pecado uma coisa sem essência e hipóstase. Ou de outro modo. O pecado não é do poder, mas da fraqueza; e por isso o pecado, assim como a fraqueza, é impossível para Deus. Mas por acaso pode Deus fazer que o que foi feito não tenha sido feito? A isto se responde que Deus é a suma verdade; fazer, porém, que o que foi feito não tenha sido feito, é falso. De que modo, pois, a verdade fará o falso? Destruirá, portanto, primeiro a própria natureza, como dizem alguns. Por acaso pode Deus não ser Deus? Isto, com efeito, ridículo
+
+@secao 4 | Vulgata Mc 10,28-31 | atual Mc 10,28-31 | Parma p. 395 (Evangelho), p. 399 (comentário)
+@evangelho
+E depois disto Pedro começou a dizer-lhe: Eis que nós deixamos tudo, e te seguimos. Respondendo, Jesus disse: Em verdade vos digo: ninguém há que tenha deixado casa, ou irmãos, ou irmãs, ou pai, ou mãe, ou filhos, ou campos, por mim e pelo Evangelho, que não receba cem vezes tanto: agora, neste tempo, casas, e irmãos, e irmãs, e mães, e filhos, e campos, com perseguições, e no século futuro a vida eterna. Muitos, porém, primeiros serão últimos, e os últimos primeiros.
+
+@trecho Glosa
+Porque o jovem, ouvido o conselho do Salvador sobre o abandono das coisas, se retirara triste, os discípulos de Cristo, porém, já tinham cumprido o conselho antes proposto; começaram a preocupar-se com o prêmio, julgando ter feito algo grande, quando o jovem que cumprira os preceitos da lei nem isto pudera ouvir sem tristeza: por isso Pedro interroga o Senhor por si e pelos outros: e é isto que se diz: E Pedro começou a dizer-lhe: Eis que nós deixamos tudo e te seguimos.
+
+@trecho Teofilato | a partir do meio do Comentário
+Pedro, embora tenha deixado poucas coisas, chama-as contudo todas: pois também as poucas coisas têm o vínculo da paixão; de modo que é beatificado aquele que deixa poucas coisas.
+
+@trecho Beda | cap. 40
+E porque não basta só deixar, acrescenta o que é perfeito, E te seguimos; como se dissesse: Fizemos o que mandaste; que prêmio, pois, nos darás? Interrogando, porém, Pedro só sobre os discípulos, o Senhor dá uma resposta universal: por isso se segue: Respondendo, Jesus disse: Em verdade vos digo, ninguém há que tenha deixado casa ou irmãos. Dizendo isto, porém, não insinua que deixemos os pais, não os ajudando, nem que nos separemos das esposas, mas ensina-nos a preferir a honra de Deus às coisas seculares.
+
+@trecho Crisóstomo | hom. 65 sobre Mateus
+A mim, porém, parece que nisto pretendia anunciar ocultamente as perseguições futuras: porque haveria de acontecer que muitos pais levassem os filhos à impiedade, e as esposas os maridos. Não difere, porém, dizer, Por causa do meu nome ou do Evangelho, como diz Marcos, ou “Por causa do reino de Deus,” como diz Lucas, cap. 18: com efeito, o nome de Cristo é o poder do Evangelho e do reino: o Evangelho, com efeito, é recebido no nome de Jesus Cristo, e o reino de Deus é conhecido pelo seu nome, e vem.
+
+@trecho Beda | cap. 40, sobre o passo: Quem tiver deixado casa
+Alguns, porém, por ocasião desta sentença em que se diz, Receberá cem vezes tanto, agora neste tempo etc., ensinam como doutrina a fábula judaica dos mil anos depois da ressurreição dos justos, quando tudo o que deixamos por Deus há de ser restituído com juro multiplicado, e ainda por cima dada a vida eterna. E não veem que, embora nas demais coisas seja digna a promessa, nas esposas, porém, centuplicadas, segundo os outros evangelistas, aparece a torpeza, sobretudo quando o Senhor atesta que na ressurreição não se casará, e assegura que o que for deixado por ele se há de receber neste tempo com perseguições: as quais afirmam estar ausentes nos seus mil anos.
+
+@trecho Crisóstomo
+É, pois, de fato, cem vezes tanto a recompensa segundo a comunicação, e não segundo a posse: isto, com efeito, o Senhor lhes cumpriu não corporalmente, mas de outro modo.
+
+@trecho Jerônimo | neste lugar
+A esposa, com efeito, na casa, trata do alimento e das vestes do marido. Vê, pois, isto também nos apóstolos: muitas mulheres, com efeito, eram solícitas do alimento e das vestes deles, e serviam-nos. Semelhantemente, também os apóstolos tiveram muitíssimos pais e mães, a saber, os que os amavam; mas também Pedro, deixando uma só casa, teve depois as casas de todos os discípulos. E é maior ainda, porque com perseguições possuirão os santos todas estas coisas, se tiverem padecido perseguição e angústia: por isso se segue: Muitos, porém, primeiros serão últimos, e os últimos primeiros; os fariseus, com efeito, sendo primeiros, tornaram-se últimos; os que, porém, deixaram tudo e seguiram a Cristo, foram últimos neste século por meio de angústias e perseguições; mas serão primeiros pela esperança que está em Deus.
+
+@trecho Beda | cap. 40, no mesmo lugar
+Pode, sem dúvida, entender-se mais altamente isto que diz, Receberá cem vezes tanto. O número cem, com efeito, transferido da esquerda para a direita, embora pareça ter, na flexão dos dedos, a mesma figura que tinha o dez na esquerda, cresce contudo para o alto pela grandeza da quantidade: porque, a saber, todos os que, por causa do reino de Deus, desprezaram as coisas temporais, e nesta vida, pleníssima de perseguições, saboreiam com fé certa a alegria do mesmo reino, e na expectativa da pátria celeste, que se significa na direita, gozam o deleite de todos os eleitos. Mas porque muitos não consumam com a mesma intenção de piedade com que começam os esforços das virtudes, logo se acrescenta: Muitos, porém, serão etc. Cada dia, com efeito, vemos muitos, constituídos em hábito leigo, excelentes por grandes méritos de vida; e outros, fervorosos desde a primeira idade no zelo espiritual, afrouxar por fim no ócio entorpecente, e consumar na carne, por inerte estultícia, o que começaram no espírito.
+
+@secao 5 | Vulgata Mc 10,32-34 | atual Mc 10,32-34 | Parma p. 395 (Evangelho), p. 399–400 (comentário)
+@evangelho
+Estavam, porém, a caminho, subindo a Jerusalém, e Jesus ia adiante deles: e estupefaziam-se, e os que seguiam temiam. E, tomando de novo consigo os doze, começou a dizer-lhes o que lhes havia de acontecer. Porque eis que subimos a Jerusalém, e o Filho do homem será entregue aos príncipes dos sacerdotes e aos escribas e aos anciãos e o condenarão à morte, e o entregarão aos gentios, e zombarão dele, e cuspirão nele e o flagelarão e o matarão, e ao terceiro dia ressuscitará.
+
+@trecho Beda | cap. 40, a partir do meio
+Lembravam-se os discípulos do discurso com que o Senhor predissera que havia de padecer muitas coisas da parte dos sumos sacerdotes e dos escribas: e por isso, dirigindo-se a Jerusalém, estupefaziam-se: e é isto que se diz: Estavam, porém, a caminho, subindo a Jerusalém, e Jesus ia adiante deles.
+
+@trecho Teofilato | neste lugar
+Para mostrar que corre adiante para a paixão, e que não foge da morte pela nossa salvação.
+
+@ligacao
+E estupefaziam-se e os que seguiam temiam.
+
+@trecho Beda | no lugar citado
+Para que ou eles mesmos não fossem mortos com ele, ou ao menos aquele, de cuja vida e magistério se alegravam, não sucumbisse às mãos dos inimigos. Prevendo, porém, o Senhor que os ânimos dos discípulos haviam de se perturbar com a sua paixão, prediz-lhes tanto a pena da paixão como a glória da sua ressurreição: por isso se segue: E, tomando de novo consigo os doze, começou a dizer-lhes o que lhe havia de acontecer.
+
+@trecho Teofilato | no lugar citado
+Para, a saber, confirmar os corações dos discípulos, para que, ouvindo estas coisas de antemão, as suportassem depois mais levemente, e não se apavorassem nos imprevistos, e também para mostrar que padecia voluntariamente. Quem, com efeito, sabe de antemão, e pode fugir e não foge, é manifesto que se entrega voluntariamente às paixões. À parte, porém, toma consigo os discípulos; pois era conveniente revelar o mistério da paixão aos mais próximos de si.
+
+@trecho Crisóstomo | hom. 66 sobre Mateus
+Recorda, porém, cada coisa que havia de padecer, para que, se alguma coisa ficasse omitida, vendo-a depois não se perturbassem de repente: por isso acrescenta: Porque eis que subimos a Jerusalém.
+
+@trecho Glosa
+A quem, a saber, pertence padecer: pois a divindade não pode padecer. Será entregue, a saber, por Judas, aos príncipes dos sacerdotes e aos escribas e aos anciãos, e o condenarão à morte, julgando-o réu de morte. E o entregarão aos gentios, a saber, a Pilatos gentio; e zombarão dele os seus soldados; e cuspirão nele, e o flagelarão, e o matarão.
+
+@trecho Crisóstomo | hom. 66 sobre Mateus
+Para que, porém, quando se tiverem entristecido por causa da paixão e da morte, então esperem também a ressurreição, acrescenta: E ao terceiro dia ressuscitará: pois, como não ocultou as tristezas e os opróbrios que aconteceram, era conveniente que nele cressem também quanto ao restante.
+
+@secao 6 | Vulgata Mc 10,35-40 | atual Mc 10,35-40 | Parma p. 395 (Evangelho), p. 400–401 (comentário)
+@evangelho
+E aproximam-se dele Tiago e João, filhos de Zebedeu, dizendo: Mestre, queremos que nos faças o que quer que pedirmos. Ele disse-lhes: Que quereis que vos faça? E disseram: Concede-nos que um à tua direita e outro à tua esquerda nos sentemos na tua glória. Jesus, porém, disse-lhes: Não sabeis o que pedis. Podeis beber o cálice que eu bebo, ou ser batizados com o batismo com que eu sou batizado? Eles disseram-lhe: Podemos. Jesus, porém, disse-lhes: O cálice que eu bebo, de fato, bebereis, e com o batismo com que eu sou batizado sereis batizados; sentar-se, porém, à minha direita ou à minha esquerda, não me cabe dá-lo a vós, mas àqueles para quem está preparado.
+
+@trecho Crisóstomo
+Ouvindo os discípulos que Cristo falava com frequência do seu reino, julgavam que este reino não seria depois da sua morte; e por isso agora, anunciada de antemão a morte de Cristo, aproximaram-se dele para se tornarem logo dignos das honras do reino: por isso se diz: E aproximam-se dele Tiago e João, filhos de Zebedeu, dizendo: Mestre, queremos que nos faças o que quer que pedirmos. Envergonhando-se, com efeito, de terem sofrido algo humano, aproximaram-se de Cristo, tomando-o à parte dos discípulos. O Salvador, porém, não ignorando o que deviam pedir, mas induzindo-os a responder, acrescenta a interrogação: Ele disse-lhes: Que quereis que vos faça?
+
+@trecho Teofilato | sobre: Aproximam-se dele
+Julgavam, porém, os discípulos ditos que por isso subia a Jerusalém para reinar, e depois padecer o que predissera que havia de padecer; e pensando isto desejavam o assento à direita e à esquerda: por isso se segue: E disseram: Concede-nos que um à tua direita e outro à tua esquerda se sente na tua glória.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 64
+Mateus exprimiu que isto foi dito por eles não por si mesmos, mas por meio da mãe, quando ela levou a vontade deles ao Senhor: por isso Marcos deu a entender brevemente que foram mais eles do que ela que disseram o que foi dito.
+
+@trecho Crisóstomo | hom. 66 sobre Mateus
+Ou então pode dizer-se convenientemente que ambas as coisas se fizeram. Vendo-se, com efeito, honrados mais do que os outros, julgavam alcançar a petição dita, e para obtê-la mais facilmente, tomaram consigo a mãe, para que com ela rogassem juntamente a Cristo.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 64
+Enfim, também o Senhor, tanto segundo Marcos como segundo Mateus, respondeu antes a eles do que à mãe; pois se segue: Jesus, porém, disse-lhes: Não sabeis o que pedis.
+
+@trecho Teofilato | sobre: Não sabeis o que pedis
+Como se dissesse: Não é isto o que credes, que eu vá reinar temporalmente em Jerusalém; mas todas estas coisas, que a saber pertencem ao meu reino, estão acima do entendimento. Com efeito, sentar-se à minha direita é algo tão grande que excede as ordens dos anjos.
+
+@trecho Beda | cap. 40, no mesmo lugar
+Ou então não sabem o que pedem os que pedem ao Senhor o assento da glória, que ainda não mereciam.
+
+@trecho Crisóstomo | hom. 66 sobre Mateus, sobre: “Podeis beber o cálice?”
+Ou então diz, Não sabeis o que pedis, como se dissesse: Vós falais de honra; eu, porém, discorro sobre combates e suores: não é este, com efeito, o tempo dos prêmios, mas da imolação, dos combates e dos perigos: por isso acrescenta: Podeis beber o cálice que eu hei de beber, ou ser batizados com o batismo com que eu sou batizado? Por modo de interrogação atrai-os, para que, pela comunhão que têm com ele, se tornassem mais ávidos.
+
+@trecho Teofilato | Mc 10, no mesmo lugar
+Chama, porém, cruz ao cálice e ao batismo: cálice, de fato, como bebida docemente aceita por ele, e batismo como o que faz a purificação dos nossos pecados. Eles, não entendendo o que dissera, responderam: por isso se segue: Eles disseram-lhe: Podemos. Julgavam, com efeito, que falava do cálice sensível e do batismo com que os judeus costumavam banhar-se, lavando-se, a saber, antes de comer.
+
+@trecho Crisóstomo | hom. 66 sobre Mateus
+Responderam, porém, tão prontamente, esperando ser atendidos no que pediram. Segue-se: Jesus, porém, disse-lhes: O cálice que eu bebo, de fato, bebereis, e com o batismo com que eu sou batizado sereis batizados, isto é, sereis dignos do martírio, e padecereis, como também eu.
+
+@trecho Beda | cap. 40, sobre: O meu cálice, de fato, bebereis
+Pergunta-se, porém, de que modo Tiago e João beberam o cálice do martírio, ou de que modo foram batizados com o batismo do Senhor; enquanto a Escritura narra que só o apóstolo Tiago foi decapitado por Herodes, e João terminou a vida com morte própria? Mas se lermos as Histórias eclesiásticas, nas quais se refere que ele mesmo, por causa do martírio, foi lançado num tonel de óleo fervente, e logo relegado à ilha de Patmos; assim veremos que o martírio não faltou ao ânimo; e que João bebeu o cálice da confissão, que também os três meninos beberam na fornalha de fogo, embora o perseguidor não tenha derramado o sangue.
+
+@ligacao
+Segue-se: Sentar-se, porém, à minha direita ou à esquerda, não me cabe dá-lo a vós, mas àqueles para quem está preparado.
+
+@trecho Crisóstomo | hom. 66 sobre Mateus, um tanto antes do meio
+Onde se procuram duas coisas: uma é se está preparado para alguém sentar-se à sua direita: a outra, porém, se o Senhor de todos não tem poder de dá-lo àqueles para quem está preparado. Ao primeiro, pois, dizemos que ninguém se senta à direita nem à esquerda, pois inacessível, com efeito, a toda criatura é aquele trono. De que modo, pois, disse: Sentar-se à minha direita ou à esquerda, não me cabe dá-lo a vós? como se alguns houvessem de sentar-se. À suspeita, de fato, dos que interrogavam respondeu, condescendendo com a intenção deles: não conheciam, com efeito, aquele trono excelso, e a cátedra que está à direita do Pai; mas só uma coisa pediam, a saber, apoderar-se da primazia, e presidir aos outros. Porque, com efeito, tinham ouvido dito dos apóstolos que sobre doze tronos haviam de sentar-se, ignorando o que significava o que foi dito, pediram a primazia entre os demais. Ao segundo deve-se dizer que tal dom não ultrapassa o poder do Filho de Deus, e que o que se diz em Mateus, cap. 20: “Está preparado por meu Pai,” é o mesmo que se dissesse, por mim: por isso também Marcos não disse aqui, Por meu Pai. O que, pois, Cristo diz aqui é isto. Morrereis, diz, por mim; isto, porém, não basta para que obtenhais a primeira ordem. Se, com efeito, algum outro vier com o martírio, possuindo toda outra virtude, possuirá muito maiores coisas do que vós: para estes, com efeito, está preparada a primazia, que pelas obras podem tornar-se primeiros. Assim, pois, o Senhor com a sua resposta os instruiu para que não se molestem vã e inutilmente por primazias; ao mesmo tempo, porém, não quis que se entristecessem.
+
+@trecho Beda | cap. 40, sobre: Não me cabe dá-lo
+Ou então não me cabe dá-lo a vós, isto é, soberbos: isto, com efeito, ainda eram. Para outros está preparado; e sede vós outros, isto é, humildes, e para vós está preparado.
+
+@secao 7 | Vulgata Mc 10,41-45 | atual Mc 10,41-45 | Parma p. 395 (Evangelho), p. 401 (comentário)
+@evangelho
+E, ouvindo isto, os dez indignaram-se contra Tiago e João. Jesus, porém, chamando-os, disse-lhes: Sabeis que os que parecem governar as nações dominam-nas; e os seus príncipes têm poder sobre elas. Entre vós, porém, não é assim: mas quem quiser fazer-se maior, será vosso servidor; e quem quiser ser o primeiro entre vós, será servo de todos: pois também o Filho do homem não veio para ser servido, mas para servir, e dar a sua vida em resgate por muitos.
+
+@trecho Teofilato | Mc 10, sobre: E, tendo ouvido
+Porque os demais apóstolos veem Tiago e João pedir honra, não podem suportá-lo com paciência: por isso se diz: E, ouvindo isto, os dez indignaram-se contra Tiago e João. Sofrendo, com efeito, as coisas humanas, eram movidos pela inveja; mas então primeiro se indignaram, quando viram que eles não tinham sido aceitos pelo Senhor: não se indignavam, porém, antes, porque os viam preferidos aos outros. Então, pois, os apóstolos se comportavam assim imperfeitamente; mas depois cediam-se uns aos outros nas primazias. Cristo, porém, os sara, primeiro, de fato, para consolação deles, trazendo-os para junto de si; e isto se significa quando se diz, Jesus, porém, chamando-os: depois, mostrando que usurpar a honra e desejar a primazia é próprio dos gentios: por isso se segue: Disse-lhes: Sabeis que os que parecem governar os gentios, dominam-nos, e os seus príncipes têm poder sobre eles. Os príncipes dos gentios ingerem-se no principado tirânica e dominadoramente.
+
+@ligacao
+Segue-se: Entre vós, porém, não é assim.
+
+@trecho Beda | cap. 40, sobre o passo: Os reis das nações
+No que ensina que é maior aquele que for menor, e que se faz senhor aquele que se faz servo de todos. Em vão, pois, ou eles tinham pedido coisas imoderadas, ou estes se doem do desejo dos maiores, quando ao cume das virtudes se chega não pelo poder, mas pela humildade. Depois propõe o exemplo; para que, se tivessem em pouca conta as palavras, se envergonhassem diante das obras: e diz: Pois também o Filho do homem não veio para ser servido, mas para servir, e dar a sua vida em resgate por muitos.
+
+@trecho Teofilato | Mc 10, não longe do fim
+O que é maior do que servir. Quando, com efeito, alguém morre por aquele a quem serve, que pode haver maior e mais admirável do que isto? Mas contudo este serviço e o abaixamento da humildade eram a glória dele e de todos: antes, com efeito, de se fazer homem, só era conhecido pelos anjos; quando, porém, se fez homem e foi crucificado, não só ele tem a glória, mas tomou também outros em participação da sua glória, e dominou por meio da fé o orbe da terra.
+
+@trecho Beda | cap. 40 sobre Marcos
+Não disse, porém, Dar a sua vida em resgate por todos, mas por muitos, isto é, os que quiserem crer.
+
+@secao 8 | Vulgata Mc 10,46-52 | atual Mc 10,46-52 | Parma p. 395 (Evangelho), p. 401–402 (comentário)
+@evangelho
+E chegam a Jericó: e, partindo ele de Jericó, e os seus discípulos, e uma multidão muito grande, o filho de Timeu, Bartimeu, cego, estava sentado junto ao caminho, mendigando. Ele, tendo ouvido que Jesus Nazareno é, começou a clamar e a dizer: Jesus, filho de Davi, tem piedade de mim. E muitos o ameaçavam para que se calasse; mas ele clamava muito mais: Filho de Davi, tem piedade de mim. E Jesus, parando, mandou que o chamassem. E chamam o cego, dizendo-lhe: Tem bom ânimo: levanta-te, chama-te. Ele, lançando fora o seu manto, saltando, veio a ele. E, respondendo, Jesus disse-lhe: Que queres que te faça? O cego, porém, disse-lhe: Rabôni, que eu veja. Jesus, porém, disse-lhe: Vai: a tua fé te salvou. E logo viu, e seguia-o pelo caminho.
+
+@trecho Jerônimo
+Ao aproximar-se da paixão do Senhor, o nome da cidade corresponde: diz-se, com efeito: E chegam a Jericó. Jericó interpreta-se lua, ou anátema. O declínio, porém, da carne de Cristo é a preparação da Jerusalém celeste.
+
+@ligacao
+Segue-se: E, partindo ele de Jericó, e os seus discípulos, e uma multidão muito grande, o filho de Timeu, Bartimeu, cego, estava sentado junto ao caminho, mendigando.
+
+@trecho Beda | cap. 40 sobre Marcos
+Mateus diz que dois cegos, sentados junto ao caminho e clamando ao Senhor, foram iluminados: Lucas, porém, diz que, quando se aproximava de Jericó, foi por ele iluminado um cego, na mesma ordem: onde ninguém, ao menos sábio, julgue que os evangelistas escrevem coisas contrárias entre si, mas que um escreve mais plenamente o que o outro omitiu. Deve-se, pois, entender que um deles foi o principal; o que se evidencia disto, que Marcos recordou o seu nome e o nome do seu pai.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 65
+Daí é, pois, que Marcos quis recordar só aquele cuja iluminação procurou a este milagre fama tão clara quanto era notória a calamidade. Lucas, porém, embora feito de todo do mesmo modo, deve contudo ser entendido como recordando, em outro cego, um milagre semelhante, e semelhante o modo do mesmo milagre.
+
+@ligacao
+Segue-se: Ele, tendo ouvido que Jesus Nazareno é, começou a clamar e a dizer: Jesus, Filho de Davi, tem piedade de mim.
+
+@trecho Crisóstomo
+O cego chama o Senhor Filho de Davi, ouvindo o louvor da multidão que passava, e certificado, cumprida a expectação dos profetas.
+
+@ligacao
+Segue-se: E muitos o ameaçavam para que se calasse.
+
+@trecho Orígenes | tratado 13 sobre Mateus, pouco antes do meio e perto do fim
+Como se dissesse: Os que tinham crido primeiro repreendiam-no, quando clamava, Filho de Davi, para que se calasse, e não o chamasse com nome desprezível, mas dissesse, Filho de Deus, tem piedade de mim. Ele, porém, não desistiu: por isso se segue: Ele, porém, clamava mais: Filho de Davi, tem piedade de mim: cujo clamor o Senhor ouviu: por isso se segue: E Jesus, parando, mandou que o chamassem. Vê, porém, que é inferior o cego de que Lucas fala: pois nem Jesus o chamou, como Mateus diz, nem mandou que o chamassem, como aqui se diz, mas mandou que o trouxessem a ele, como quem não podia vir por si mesmo. Este cego, porém, é chamado por ordem do Senhor: por isso se segue: E chamam-no, dizendo-lhe: Tem bom ânimo: levanta-te, chama-te. Ele, porém, lançando fora o manto, veio a ele. Segue-se: Ele, lançando fora o seu manto, veio a ele. Talvez se entenda por manto do cego e mendigo o véu da cegueira e da mendicidade, de que estivera cercado; e, lançando-o fora, veio a Jesus: ao qual, aproximando-se, o Senhor interroga: por isso se segue: E, respondendo, Jesus disse-lhe: Que queres que te faça?
+
+@trecho Beda | cap. 40, não muito longe do fim
+Porventura aquele que podia restituir a luz ignorava o que queria o cego? Pergunta, pois, para que se peça; pergunta para que excite o coração à oração.
+
+@trecho Crisóstomo | hom. 67 sobre Mateus
+Ou então pergunta para que ninguém julgasse que, a quem queria receber uma coisa, dava outra. Com efeito, era seu costume tornar manifesta a todos a vontade dos que haviam de ser curados, e então aplicar o remédio, para levar os outros ao zelo, e para mostrar que aquele que havia de ser curado se apossava dignamente do dom da graça.
+
+@ligacao
+Segue-se: O cego, porém, disse-lhe: Rabôni, que eu veja.
+
+@trecho Beda | no lugar citado
+Tem em pouca conta, com efeito, o cego procurar algo fora da luz; porque, ainda que o cego possa ter qualquer coisa, sem luz não pode ver o que tem.
+
+@trecho Jerônimo | perto do fim do Comentário ao cap. 10
+Jesus, porém, considerando a vontade pronta, recompensa-a com o cumprimento do desejo.
+
+@trecho Orígenes | sobre Mateus (como acima)
+É mais digno, porém, dizer Rabôni, ou, como em outros se diz, Senhor, do que Filho? de Davi: por isso não lhe concedeu a saúde por aquilo que disse, Filho de Davi; mas por isto que diz, Rabôni: por isso se segue: Jesus, porém, disse-lhe: Vai: a tua fé te salvou. E logo viu, e seguia-o pelo caminho.
+
+@trecho Teofilato | pouco antes do fim
+Grata, com efeito, é a alma do cego, por quanto, tendo-se feito são, não deixa Jesus, mas o seguiu.
+
+@trecho Beda | cap. 4
+Misticamente, porém, Jericó, que se diz interpretar-se lua, designa o declínio da nossa mutabilidade. Aproximando-se de Jericó, o Senhor restituiu a luz ao cego: porque, vindo na carne e aproximando-se da paixão, levou muitos à fé. Não nos primeiros tempos, com efeito, da sua encarnação, mas poucos anos antes de padecer, manifestou ao mundo o mistério do Verbo.
+
+@trecho Jerônimo | sobre: E, partindo
+A cegueira também, em parte sobrevinda aos judeus, será iluminada no fim, quando lhes enviar o profeta Elias.
+
+@trecho Beda | cap. 40, entre o meio e o fim
+O fato, porém, de que, aproximando-se de Jericó, iluminou um, e, partindo de Jericó, dois, isto o insinuou: que antes da sua paixão pregou a um só povo, o dos judeus; depois da ressurreição, porém, e da sua ascensão, por meio dos apóstolos manifestou aos judeus e aos gentios os arcanos da sua divindade e humanidade. Que Marcos, porém, escreva que um foi iluminado, olha para a salvação dos gentios, para que a figura condissesse com a salvação daqueles a quem instruía na fé. Mateus, porém, que escrevia o seu Evangelho aos que criam dentre os hebreus, e que havia de chegar também ao conhecimento dos gentios, diz com razão que dois foram iluminados, para ensinar que a graça da fé pertence a ambos os povos. Partindo, pois, o Senhor de Jericó, e os seus discípulos, e uma multidão muito grande, o cego estava sentado junto ao caminho, mendigando: porque, subindo o Senhor aos céus, e seguindo-o muitos dos fiéis, ou antes, entrando juntamente com ele pela porta do reino celeste todos os eleitos desde o princípio do mundo, logo o povo dos gentios começou a ter esperança da sua iluminação: o que mendiga sentado junto ao caminho, porque, não entrando ainda no caminho da verdade, se esforça por chegar a ela.
+
+@trecho Jerônimo | no lugar citado
+O povo dos judeus também, que conserva a Escritura e não a cumpre, mendigando junto ao caminho, tem fome. Clama, porém, Filho de Davi, tem piedade de mim: porque o povo judeu é iluminado pelos méritos dos patriarcas. Ameaçam-no, porém, muitos para que se cale, porque os pecados e os demônios reprimem o clamor do pobre; mas ele clamava mais, porque, agravando-se o combate, as mãos devem ser levantadas com clamor à pedra do auxílio, isto é, a Jesus Nazareno.
+
+@trecho Beda | sobre o passo: Começou a clamar, Filho de Davi, tem piedade de mim
+O povo dos gentios também, conhecida a fama do nome de Cristo, procurava tornar-se participante dele: ao qual muitos contradiziam, primeiro os judeus, depois também os gentios, para que o mundo a ser iluminado não invocasse a Cristo: nem contudo o furor dos que combatiam podia privar da salvação os que estavam preordenados para a vida. Ouviu, porém, ao passar, o cego que clamava: porque, pela sua humanidade, compadeceu-se aquele que, pelo poder da divindade, excluiu as trevas da nossa mente: pois que Jesus tenha nascido e padecido por nós, é como que passar, porque esta ação é temporal; permanecer, porém, é de Deus, dispor imutavelmente todas as coisas. O Senhor, porém, chama o cego que clama, quando envia ao povo dos gentios, por meio dos pregadores, a palavra da fé: os quais, chamando o cego, mandam que tenha bom ânimo e se levante e venha ao Senhor, quando, pregando aos ignorantes, os mandam ter esperança de salvação e levantar-se do torpor dos vícios e cingir-se para o zelo das virtudes. Lançado fora o manto, porém, salta aquele que, rejeitados os laços do mundo, com passo expedito da mente se apressa para o dispensador da luz eterna.
+
+@trecho Jerônimo | sobre o passo: Ele, lançando fora o manto
+O povo judeu também vem saltando, nu do homem velho, como a corça saltando sobre os montes: porque, depondo a moleza, considerando nas alturas os patriarcas, os profetas, os apóstolos, estende-se para as coisas do alto. Quão conveniente, porém, é a ordem da salvação! Ouvimos primeiro pelos profetas, depois clamamos pela fé, depois somos chamados pelos apóstolos, levantamo-nos pela penitência, somos despojados pelo batismo, somos interrogados pela vontade. O cego, porém, interrogado, pede isto: que veja a vontade do Senhor.
+
+@trecho Beda | pouco antes do fim
+Imitemo-lo, pois, também nós: não peçamos riquezas, nem bens terrenos, nem honras ao Senhor, mas a luz, que podemos ver só com os anjos, para a qual o caminho é a fé: por isso também ao cego se responde: A tua fé te salvou. Vê, porém, e segue aquele que opera o bem que entende: segue, com efeito, a Jesus aquele que opera o bem que entende, que imita aquele que não quis prosperar neste mundo e suportou opróbrios e escárnios. E porque pelo deleite das coisas corporais caímos da alegria interior, mostra com que amargura se volta para lá.
+
+@trecho Teofilato | no fim do Comentário ao cap. 10 de Marcos
+Diz, porém, que seguiu o Senhor pelo caminho, a saber, nesta vida: porque depois desta são excluídos todos os que aqui não o seguem operando os seus mandamentos.
+
+@trecho Jerônimo | no fim do Comentário
+Ou então este caminho é aquele de que disse, Jo 14: “Eu sou o caminho, a verdade e a vida.” Este é o caminho estreito que conduz às coisas árduas de Jerusalém e de Betânia, ao monte das Oliveiras, que é o monte da luz e da consolação.

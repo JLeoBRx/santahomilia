@@ -282,6 +282,258 @@
    "latim": "Numquid potest Deus non esse Deus? Hoc enim ridiculum",
    "traducao": "Por acaso pode Deus não ser Deus? Isto, com efeito, ridículo",
    "nota": "o bloco termina em «Hoc enim ridiculum», sem «est» (o Tesseract lê «ridiculum est»): não acrescentei o verbo; ver G."
+  },
+  {
+   "bloco": "secao 4 trecho 1",
+   "latim": "solicitare coeperunt de praemio, aestimantes se magnum aliquid fecisse",
+   "traducao": "começaram a preocupar-se com o prêmio, julgando ter feito algo grande",
+   "nota": "«solicitare» → «preocupar-se»; «praemio» → «prêmio» (sem precedente em portugues/)."
+  },
+  {
+   "bloco": "secao 4 trecho 2",
+   "latim": "nam et pauca habent vinculum passionis; ita ut beatificetur ille qui pauca relinquit",
+   "traducao": "pois também as poucas coisas têm o vínculo da paixão; de modo que é beatificado aquele que deixa poucas coisas",
+   "nota": "«beatificetur» → «é beatificado» (subjuntivo consecutivo traduzido no indicativo)."
+  },
+  {
+   "bloco": "secao 4 trecho 3",
+   "latim": "Petro autem de discipulis tantum interrogante, Dominus universalem responsionem facit",
+   "traducao": "Interrogando, porém, Pedro só sobre os discípulos, o Senhor dá uma resposta universal",
+   "nota": "«de discipulis tantum» → «só sobre os discípulos» (sentido: só em nome deles)."
+  },
+  {
+   "bloco": "secao 4 trecho 3",
+   "latim": "non innuit ut patres relinquamus, non adjuvantes eos, neque ut ab uxoribus separemur sed nos instruit praeferre honorem Dei saecularibus rebus",
+   "traducao": "não insinua que deixemos os pais, não os ajudando, nem que nos separemos das esposas, mas ensina-nos a preferir a honra de Deus às coisas seculares",
+   "nota": "falta vírgula antes de «sed»: entra pelo português."
+  },
+  {
+   "bloco": "secao 4 trecho 5",
+   "latim": "Judaicam mille annorum fabulam post resurrectionem justorum dogmatizant",
+   "traducao": "ensinam como doutrina a fábula judaica dos mil anos depois da ressurreição dos justos",
+   "nota": "«dogmatizant» → «ensinam como doutrina» (glossário: dogma → doutrina)."
+  },
+  {
+   "bloco": "secao 4 trecho 5",
+   "latim": "multiplici sunt foenore reddenda, insuper et vita aeterna donanda",
+   "traducao": "há de ser restituído com juro multiplicado, e ainda por cima dada a vida eterna",
+   "nota": "«reddenda», «donanda» (gerundivos) → «há de ser restituído», «dada»; «foenore» → «juro»."
+  },
+  {
+   "bloco": "secao 4 trecho 5",
+   "latim": "in uxoribus tamen centenis, Juxta alios Evangelistas, apparet turpitudo? praesertim cum Dominus",
+   "traducao": "nas esposas, porém, centuplicadas, segundo os outros evangelistas, aparece a torpeza, sobretudo quando o Senhor",
+   "nota": "«centenis» → «centuplicadas»; o «?» solto antes de «praesertim» (minúscula) sai e é registrado; «Juxta» (maiúscula) → «segundo» minúscula."
+  },
+  {
+   "bloco": "secao 4 trecho 7",
+   "latim": "Uxor enim in domo circa viri cibum negotiatur et vestimenta",
+   "traducao": "A esposa, com efeito, na casa, trata do alimento e das vestes do marido",
+   "nota": "«negotiatur» → «trata de»."
+  },
+  {
+   "bloco": "secao 4 trecho 8",
+   "latim": "licet eamdem in flexu digitorum videatur habere figuram quam habuerat denarius in laeva",
+   "traducao": "embora pareça ter, na flexão dos dedos, a mesma figura que tinha o dez na esquerda",
+   "nota": "«denarius» → «o dez» (numeral)."
+  },
+  {
+   "bloco": "secao 4 trecho 8",
+   "latim": "Verum quia multi virtutum studia non eadem qua incipiunt intentione pietatis consummant, mox subinfertur",
+   "traducao": "Mas porque muitos não consumam com a mesma intenção de piedade com que começam os esforços das virtudes, logo se acrescenta",
+   "nota": "«virtutum» → «virtudes»; «consummant» (indicativo) → «consumam» (indicativo)."
+  },
+  {
+   "bloco": "secao 5 evangelho",
+   "latim": "Quia ecce ascendimus Jerosolymam, et Filius hominis tradetur principibus sacerdotum",
+   "traducao": "Porque eis que subimos a Jerusalém, e o Filho do homem será entregue aos príncipes dos sacerdotes",
+   "nota": "«Quia» recitativo → «Porque» (tradução literal); «Jerosolymam» → «Jerusalém»."
+  },
+  {
+   "bloco": "secao 5 evangelho",
+   "latim": "et tradent eum Gentibus. et illudent ei",
+   "traducao": "e o entregarão aos gentios, e zombarão dele",
+   "nota": "o ponto antes de «et illudent» (minúscula) sai; «Gentibus» → «aos gentios» (minúscula)."
+  },
+  {
+   "bloco": "secao 5 trecho 6",
+   "latim": "Ad quem scilicet pertinet pati: nam divinitas pati non potest",
+   "traducao": "A quem, a saber, pertence padecer: pois a divindade não pode padecer",
+   "nota": "«Ad quem» refere-se ao Filho do homem (frase sem verbo antes)."
+  },
+  {
+   "bloco": "secao 5 trecho 6",
+   "latim": "Et tradent eum Gentibus, scilicet Pilato gentili; et illudent ei milites ejus",
+   "traducao": "E o entregarão aos gentios, a saber, a Pilatos gentio; e zombarão dele os seus soldados",
+   "nota": "«Pilato» → «Pilatos» (precedente?: nenhum achado); «milites» → «soldados»."
+  },
+  {
+   "bloco": "secao 6 trecho 2",
+   "latim": "Credebant autem praedicti discipuli quod propter hoc Hierosolymam ascenderet ut regnaret, et postmodum pateretur",
+   "traducao": "Julgavam, porém, os discípulos ditos que por isso subia a Jerusalém para reinar, e depois padecer",
+   "nota": "«ascenderet», «regnaret», «pateretur» (imperfeitos do subjuntivo) → «subia», «reinar», «padecer»."
+  },
+  {
+   "bloco": "secao 6 trecho 8",
+   "latim": "non enim est hoc praemiorum tempus, sed occisionis, praeliorum et periculorum",
+   "traducao": "não é este, com efeito, o tempo dos prêmios, mas da imolação, dos combates e dos perigos",
+   "nota": "«occisionis» → «imolação» (morte violenta)."
+  },
+  {
+   "bloco": "secao 6 trecho 9",
+   "latim": "Al illi dixerunt, Possumus",
+   "traducao": "Eles disseram-lhe: Podemos",
+   "nota": "«Al» lido «At» (o Evangelho traz «At illi dixerunt ei, Possumus»)."
+  },
+  {
+   "bloco": "secao 6 trecho 9",
+   "latim": "Credebant enim quod de calice sensibili et baptismo quo Judaei baptizari solebant lavantes scilicet se antequam comederent, loqueretur",
+   "traducao": "Julgavam, com efeito, que falava do cálice sensível e do batismo com que os judeus costumavam banhar-se, lavando-se, a saber, antes de comer",
+   "nota": "«baptizari» → «banhar-se» (o rito de lavar-se)."
+  },
+  {
+   "bloco": "secao 6 trecho 10",
+   "latim": "Calicem quidam quem ego bibo, bibetis",
+   "traducao": "O cálice que eu bebo, de fato, bebereis",
+   "nota": "«quidam» lido «quidem» (o Evangelho traz «quidem»)."
+  },
+  {
+   "bloco": "secao 6 trecho 11",
+   "latim": "cum Scriptura narret Jacobum tantum Apostolum ab Herode capite truncatum, Joannes autem propria morte finivit vitam?",
+   "traducao": "enquanto a Escritura narra que só o apóstolo Tiago foi decapitado por Herodes, e João terminou a vida com morte própria?",
+   "nota": "«cum» → «enquanto»; «capite truncatum» → «decapitado»; o «?» final fica como a edição dá."
+  },
+  {
+   "bloco": "secao 6 trecho 11",
+   "latim": "in ferventis olei dolium missus sit, statimque relegatus in Pathmos insulam",
+   "traducao": "foi lançado num tonel de óleo fervente, e logo relegado à ilha de Patmos",
+   "nota": "«dolium» → «tonel»; «Pathmos» → «Patmos» (sem precedente em portugues/)."
+  },
+  {
+   "bloco": "secao 6 trecho 12",
+   "latim": "quasi quibusdam sessuris",
+   "traducao": "como se alguns houvessem de sentar-se",
+   "nota": "«sessuris» → «houvessem de sentar-se»."
+  },
+  {
+   "bloco": "secao 7 trecho 1",
+   "latim": "Patientes enim humana, invidia movebantur",
+   "traducao": "Sofrendo, com efeito, as coisas humanas, eram movidos pela inveja",
+   "nota": "«Patientes… humana» → «Sofrendo as coisas humanas» (sujeitos às paixões humanas)."
+  },
+  {
+   "bloco": "secao 7 trecho 1",
+   "latim": "non autem prius indignabantur, quia videbant ipsos aliis praehonorari",
+   "traducao": "não se indignavam, porém, antes, porque os viam preferidos aos outros",
+   "nota": "«praehonorari» → «preferidos»."
+  },
+  {
+   "bloco": "secao 7 trecho 1",
+   "latim": "Gentilium principes tyrannice et dominabiliter ad principatum se Ingerunt",
+   "traducao": "Os príncipes dos gentios ingerem-se no principado tirânica e dominadoramente",
+   "nota": "«dominabiliter» → «dominadoramente» (advérbio calcado); «Ingerunt» (maiúscula no latim) → «ingerem» minúscula."
+  },
+  {
+   "bloco": "secao 7 trecho 2",
+   "latim": "ut si dicta parvipenderent, erubescerent ad opera",
+   "traducao": "para que, se tivessem em pouca conta as palavras, se envergonhassem diante das obras",
+   "nota": "«parvipenderent» → «tivessem em pouca conta»."
+  },
+  {
+   "bloco": "secao 8 evangelho",
+   "latim": "filius Timaei, Bartimaeus caecus, sedebat juxta viam, mendicans",
+   "traducao": "o filho de Timeu, Bartimeu, cego, estava sentado junto ao caminho, mendigando",
+   "nota": "«Timaei», «Bartimaeus» → «Timeu», «Bartimeu» (sem precedente em portugues/)."
+  },
+  {
+   "bloco": "secao 8 evangelho",
+   "latim": "Qui projecto vestimento suo, exiliens venit ad cum",
+   "traducao": "Ele, lançando fora o seu manto, saltando, veio a ele",
+   "nota": "«cum» → «eum» (D5, l411:2095:2539, provável; a Vulgata traz «venit ad eum»): «a ele»."
+  },
+  {
+   "bloco": "secao 8 trecho 1",
+   "latim": "Et veniunt Hiericho Jericho luna, sive anathema interpretatur",
+   "traducao": "E chegam a Jericó. Jericó interpreta-se lua, ou anátema",
+   "nota": "falta o ponto antes de «Jericho» (maiúscula): entra, como leitura pelo sentido; «anathema» → «anátema»."
+  },
+  {
+   "bloco": "secao 8 trecho 1",
+   "latim": "Defectus autem carnis Christi praeparatio est Hierusalem caelestis",
+   "traducao": "O declínio, porém, da carne de Cristo é a preparação da Jerusalém celeste",
+   "nota": "«Defectus» → «declínio» (como o da lua)."
+  },
+  {
+   "bloco": "secao 8 trecho 2",
+   "latim": "Matthaeus duos juxta vitam sedentes, et ad Dominum clamantes, caecos dicit esse illuminatos",
+   "traducao": "Mateus diz que dois cegos, sentados junto ao caminho e clamando ao Senhor, foram iluminados",
+   "nota": "«vitam» (Parma) lido «viam»; «dicit esse illuminatos» → «diz que foram iluminados»."
+  },
+  {
+   "bloco": "secao 8 trecho 2",
+   "latim": "Intelligendum est ergo unum eorum fujsse potissimum",
+   "traducao": "Deve-se, pois, entender que um deles foi o principal",
+   "nota": "«fujsse» lido «fuisse»; «potissimum» → «o principal»."
+  },
+  {
+   "bloco": "secao 8 trecho 3",
+   "latim": "Hinc est ergo quod ipsum solum voluit commemorare Marcus cujus illuminatio tam claram famam huic miraculo comparavit quam erat nota calamitas",
+   "traducao": "Daí é, pois, que Marcos quis recordar só aquele cuja iluminação procurou a este milagre fama tão clara quanto era notória a calamidade",
+   "nota": "«comparavit» → «procurou» (granjeou)."
+  },
+  {
+   "bloco": "secao 8 trecho 3",
+   "latim": "Lucas vero quamvis omnino eodem modo factum, tamen in alio caeco intelligendus est par commemorare miraculum",
+   "traducao": "Lucas, porém, embora feito de todo do mesmo modo, deve contudo ser entendido como recordando, em outro cego, um milagre semelhante",
+   "nota": "a frase não tem verbo para «factum»; traduzi como está; ver G."
+  },
+  {
+   "bloco": "secao 8 trecho 4",
+   "latim": "Filium David vocat caecus Dominum, praetereuntis turbae laudem audiens, ac Prophetarum expectatione completa certificatus",
+   "traducao": "O cego chama o Senhor Filho de Davi, ouvindo o louvor da multidão que passava, e certificado, cumprida a expectação dos profetas",
+   "nota": "«certificatus» → «certificado»; «Prophetarum» → «profetas» (minúscula)."
+  },
+  {
+   "bloco": "secao 8 trecho 8",
+   "latim": "Parvipendit enim extra lucem caecus aliquid quaerere",
+   "traducao": "Tem em pouca conta, com efeito, o cego procurar algo fora da luz",
+   "nota": "«Parvipendit» → «Tem em pouca conta»."
+  },
+  {
+   "bloco": "secao 8 trecho 10",
+   "latim": "Dignius autem est dicere Rabboni, vel, sicut in aliis dicitur, Domine, quam Fili? David",
+   "traducao": "É mais digno, porém, dizer Rabôni, ou, como em outros se diz, Senhor, do que Filho? de Davi",
+   "nota": "o «?» depois de «Fili» é solto: fica como a edição dá; ver G."
+  },
+  {
+   "bloco": "secao 8 trecho 14",
+   "latim": "Quod autem appropinquans Hiericho unum illuminavit, ac proficiscens de Hiericho duos",
+   "traducao": "O fato, porém, de que, aproximando-se de Jericó, iluminou um, e, partindo de Jericó, dois",
+   "nota": "«Quod autem» → «O fato, porém, de que»."
+  },
+  {
+   "bloco": "secao 8 trecho 14",
+   "latim": "Quod vero Marcus unum illuminatum scribit, ad Gentium salutem respicit, ut eorum quos instruebat ad fidem, salvationi figura congrueret",
+   "traducao": "Que Marcos, porém, escreva que um foi iluminado, olha para a salvação dos gentios, para que a figura condissesse com a salvação daqueles a quem instruía na fé",
+   "nota": "«congrueret» → «condissesse»."
+  },
+  {
+   "bloco": "secao 8 trecho 14",
+   "latim": "qui mendicat juxta viam sedens, quia necdum Iter veritatis ingrediens ad hoc pervenire contendit",
+   "traducao": "o que mendiga sentado junto ao caminho, porque, não entrando ainda no caminho da verdade, se esforça por chegar a ela",
+   "nota": "«Iter» (maiúscula) → «caminho» (minúscula)."
+  },
+  {
+   "bloco": "secao 8 trecho 16",
+   "latim": "quia haec actio temporalis est stare autem Dej est immutabiliter cuncta disponere",
+   "traducao": "porque esta ação é temporal; permanecer, porém, é de Deus, dispor imutavelmente todas as coisas",
+   "nota": "falta pontuação antes de «stare»: entra ponto e vírgula; «Dej» lido «Dei»."
+  },
+  {
+   "bloco": "secao 8 trecho 17",
+   "latim": "Venit etiam Judaicus populus exiliens nudus veteri homine, ut hinnulus saliens super montes",
+   "traducao": "O povo judeu também vem saltando, nu do homem velho, como a corça saltando sobre os montes",
+   "nota": "«hinnulus» → «corça» (cria do cervo)."
   }
  ],
  "erros_de_parma": [
@@ -319,11 +571,11 @@
   },
   {
    "chave": "l411:2095:2539",
-   "bloco": "secao 1 evangelho",
+   "bloco": "secao 8 evangelho",
    "parma": "cum",
    "le": "eum",
-   "traducao": "e de novo se reúnem as multidões junto dele; e, como costumava",
-   "nota": "«cum» → «eum» (D5, provável; contexto «exiliens venit ad cum», Mc 10,50): o erro pertence à seção 8 (ainda não traduzida neste parcial); a ferramenta o atribui provisoriamente a este bloco por causa da forma «cum»; será registrado no bloco certo na entrega da seção 8."
+   "traducao": "saltando, veio a ele",
+   "nota": "«cum» → «eum» (D5, provável): «a ele»; a Vulgata traz «venit ad eum»."
   },
   {
    "chave": "l412:910:1675",
@@ -335,6 +587,7 @@
   }
  ],
  "exames": {
-  "secao 3 trecho 13: fórmula": "«Sequitur» aparece no latim em «Sequitur enim Dominum qui imitator ejus est» (Beda, cap. 40): é verbo («segue o Senhor quem é imitador dele»), e não a fórmula de ligação «Segue-se»; por isso o aviso conta 1 no latim e 0 como fórmula na tradução."
+  "secao 3 trecho 13: fórmula": "«Sequitur» aparece no latim em «Sequitur enim Dominum qui imitator ejus est» (Beda, cap. 40): é verbo («segue o Senhor quem é imitador dele»), e não a fórmula de ligação «Segue-se»; por isso o aviso conta 1 no latim e 0 como fórmula na tradução.",
+  "secao 8 trecho 18: fórmula": "«sequitur» aparece duas vezes no latim em «Videt autem, et sequitur qui bonum quod intelligit operatur: Jesum enim sequitur qui bonum quod intelligit operatur» (Beda): é verbo, «segue» (aquele que opera o bem segue a Jesus), e não a fórmula de ligação «Segue-se»; por isso o aviso conta 2 no latim e 0 como fórmula na tradução."
  }
 }
