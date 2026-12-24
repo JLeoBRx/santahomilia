@@ -144,9 +144,91 @@
    "latim": "pavere et taedere et contristar, naturaliter",
    "traducao": "ter pavor, angustiar-se e entristecer-se, naturalmente",
    "nota": "«contristar» lido «contristari»: o Vivès traz «contristari», o Tesseract «contristar»; ver G."
+  },
+  {
+   "bloco": "secao 9 evangelho",
+   "latim": "educens gradium percussit servum",
+   "traducao": "puxando a espada, feriu o servo",
+   "nota": "D5, certo: «gradium» → «gladium» (Turim «gladium»): «espada»."
+  },
+  {
+   "bloco": "secao 9 trecho 9",
+   "latim": "Innuit autem Petrus ex hoc quod",
+   "traducao": "Dá a entender, porém, Pedro, por isto, que",
+   "nota": "«Petrus» fica como está (Vivès e Turim trazem a mesma forma); o sentido é obscuro; ver G."
+  },
+  {
+   "bloco": "secao 10 ligacao 1",
+   "latim": "et. seniores",
+   "traducao": "e anciãos",
+   "nota": "o ponto depois de «et» sai (só o Tesseract traz «et. seniores»); ver G."
+  },
+  {
+   "bloco": "secao 11 trecho 13",
+   "latim": "Ex autem sacerdotium Judaeorum scindendum erat",
+   "traducao": "Daí, porém, havia de ser rasgado o sacerdócio dos judeus",
+   "nota": "«Ex autem» está incompleto; nenhuma testemunha foi achada com esta frase; ver G."
+  },
+  {
+   "bloco": "secao 11 trecho 2",
+   "latim": "Taciturnitas Christi apologiam idest excusationem Adae absolvit",
+   "traducao": "O silêncio de Cristo absolve a apologia, isto é, a escusa de Adão",
+   "nota": "«absolvit» → «absolve» (Vivès e Tesseract trazem a mesma forma); ver G."
+  },
+  {
+   "bloco": "secao 11 trecho 9",
+   "latim": "et Deus in homine sit",
+   "traducao": "e Deus no homem",
+   "nota": "o ponto depois de «homo» sai (Arquivo, Vivès e Turim não trazem ponto; o Tesseract traz «homo .»); ver G."
+  },
+  {
+   "bloco": "secao 11 evangelho",
+   "latim": "Quid adhuc desideramus testes",
+   "traducao": "Por que ainda desejamos testemunhas",
+   "nota": "«Quid» → «Por que» (Vivès e Turim trazem a mesma frase); ver G."
+  },
+  {
+   "bloco": "secao 11 trecho 14",
+   "latim": "ut reatu suo reatum nostrum solveret",
+   "traducao": "para que com o seu reato solvesse o nosso reato",
+   "nota": "«reatus» → «reato»; ver G."
+  },
+  {
+   "bloco": "secao 12 trecho 5",
+   "latim": "sicut et multa alia alii silentio praetcreunt",
+   "traducao": "como também outros passam em silêncio muitas outras coisas",
+   "nota": "D5, provável: «praetcreunt» → «praetereunt»; nenhuma testemunha foi achada com esta forma."
+  },
+  {
+   "bloco": "secao 12 trecho 7",
+   "latim": "unaquaequae provincia et regio",
+   "traducao": "cada província e região",
+   "nota": "«unaquaequae» lido «unaquaeque» (Arquivo e Tesseract trazem «unaquaequae»); ver G."
+  },
+  {
+   "bloco": "secao 12 trecho 11",
+   "latim": "tertius vir, actus est",
+   "traducao": "o terceiro, homem, é o ato",
+   "nota": "«tertius vir» fica como está (Vivès, Turim e Tesseract trazem «tertius vir»); ver G."
   }
  ],
  "erros_de_parma": [
+  {
+   "chave": "l435:2031:1378",
+   "bloco": "secao 9 evangelho",
+   "parma": "gradium",
+   "le": "gladium",
+   "traducao": "puxando a espada",
+   "nota": "«gradium» → «gladium» (D5, certo; Turim «gladium»): «Um dos circunstantes, porém, puxando a espada»."
+  },
+  {
+   "chave": "l444:2601:3826",
+   "bloco": "secao 12 trecho 5",
+   "parma": "praetcreunt",
+   "le": "praetereunt",
+   "traducao": "passam em silêncio muitas outras coisas",
+   "nota": "«praetcreunt» → «praetereunt» (D5, provável; nenhuma testemunha foi achada com a forma de Parma): «como também outros passam em silêncio muitas outras coisas que outros narram»."
+  },
   {
    "chave": "l441:1126:1100",
    "bloco": "secao 7 trecho 15",
@@ -197,6 +279,8 @@
   }
  ],
  "exames": {
+  "secao 9 ligacao 2: razao": "A ligação traz a mesma frase do Evangelho («Et cum eo turba multa cum gladiis et lignis, missi a summis sacerdotibus et scribis et senioribus»), em 15 palavras latinas; em português a tradução tem 12 porque o artigo e a preposição substituem repetições do latim («a summis sacerdotibus et scribis et senioribus» → «pelos sumos sacerdotes, e escribas, e anciãos»); nada foi omitido, e a frase foi relida ao lado do Evangelho.",
+  "secao 12 trecho 4: razao": "O trecho de Teofilato tem 23 palavras latinas; o português precisa de «para que», dos artigos e do pronome em «como instruído por si mesmo no evento da fraqueza humana» e em «para que, a saber, não se exaltasse»; nada foi acrescentado além da construção, e o trecho foi relido ao lado do latim.",
   "secao 4 trecho 10: razao": "O trecho de Jerônimo é elíptico (sem verbo nas duas últimas orações): o português põe o verbo ser («a cidade é a Igreja», «o homem que vem ao encontro é o povo primitivo») e artigos que o latim dispensa; nada foi acrescentado além disso.",
   "secao 4 trecho 11: razao": "O trecho de Beda é curto (15 palavras latinas): «Vel aqua lavacrum gratiae; lagena fragilitatem designat…» ganha «Ou então», o verbo ser e os artigos que o português exige; nada foi acrescentado além da construção.",
   "secao 3 evangelho: razao": "O Evangelho de Mc 14,10-11 vem com o resíduo «kt» (lido «Et») e o «4» no fim; a tradução traz as mesmas orações, e a razão baixa (0,90) vem do português, que dispensa o artigo e o pronome repetidos em «ut proderet eum illis» («para entregá-lo a eles»); nada foi omitido além do «4».",
