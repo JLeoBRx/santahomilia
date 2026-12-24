@@ -1,0 +1,97 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "secao 2 trecho 16",
+   "latim": "quod Evangehum praedicabitur",
+   "traducao": "que o Evangelho será pregado",
+   "nota": "«Evangehum» lido «Evangelium»; o Tesseract traz «Evangelium»; ver G."
+  },
+  {
+   "bloco": "secao 2 trecho 15",
+   "latim": "Vos putatis perditionem esse unguenti officium sepulturae est",
+   "traducao": "Vós pensais que é perda de unguento: é ofício de sepultura",
+   "nota": "falta pontuação antes de «officium» (Arquivo e Vivès dão «:», Turim «;», Tesseract «:»); entra «:» como o Arquivo, o Vivès e o Tesseract; ver G."
+  },
+  {
+   "bloco": "secao 2 trecho 8",
+   "latim": "de illo petioso unguento",
+   "traducao": "daquele unguento precioso",
+   "nota": "D5, certo: «petioso» → «pretioso» (Vivès e Turim «pretioso»)."
+  },
+  {
+   "bloco": "secao 3 evangelho",
+   "latim": "kt Judas Iscariotes unus de duodecim",
+   "traducao": "E Judas Iscariotes, um dos doze",
+   "nota": "«kt» é resíduo de impressão (Parma, numeral do versículo e «Et»); o Turim traz «Et Judas Iscariotes unus de duodecim abiit ad summos»; li «Et»; ver G."
+  },
+  {
+   "bloco": "secao 3 trecho 4",
+   "latim": "Quod autem dixit, Abiit?, ostendit",
+   "traducao": "O que, porém, disse, Foi, mostra",
+   "nota": "o «?» depois de «Abiit» é fora de lugar; o Vivès traz «Abiit,» sem «?»; ele sai; ver G."
+  },
+  {
+   "bloco": "secao 3 trecho 8",
+   "latim": "hic aut illie",
+   "traducao": "aqui ou ali",
+   "nota": "«illie» lido «illic»; só o Arquivo traz a forma «illie»; Vivès, Turim e Tesseract: não achado nesta frase; ver G."
+  },
+  {
+   "bloco": "secao 3 trecho 1",
+   "latim": "summos sacerdotos, ut proderet",
+   "traducao": "aos sumos sacerdotes, para entregá-lo",
+   "nota": "D5, certo: «sacerdotos» → «sacerdotes» (Vivès e Turim «sacerdotes»)."
+  },
+  {
+   "bloco": "secao 4 trecho 9",
+   "latim": "et sic fecit eum requiescere",
+   "traducao": "e assim o fez descansar",
+   "nota": "«eum» (masculino) refere-se à lei (feminino); as três testemunhas (Arquivo, Vivès, Tesseract) trazem «eum»; traduzi «o», sem corrigir; ver G."
+  },
+  {
+   "bloco": "secao 4 trecho 9",
+   "latim": "jpse prius eam complevit",
+   "traducao": "ele mesmo antes a cumpriu",
+   "nota": "«jpse» lido «ipse»; o Arquivo e o Vivès trazem «ipse», o Tesseract traz «jpse»; ver G."
+  },
+  {
+   "bloco": "secao 4 trecho 14",
+   "latim": "cumque suae mentis hospitio suscipere",
+   "traducao": "e que procuram recebê-lo na hospedagem da sua mente",
+   "nota": "D5, certo: «cumque» → «eumque» (Vivès «eumque»; o Arquivo traz «cumque»); traduzi «recebê-lo»."
+  }
+ ],
+ "erros_de_parma": [
+  {
+   "chave": "l438:2720:1731",
+   "bloco": "secao 4 trecho 14",
+   "parma": "cumque",
+   "le": "eumque",
+   "traducao": "e que procuram recebê-lo na hospedagem da sua mente",
+   "nota": "«cumque» → «eumque» (D5, certo; Vivès «eumque»): «e que procuram recebê-lo na hospedagem da sua mente»."
+  },
+  {
+   "chave": "l437:1670:1846",
+   "bloco": "secao 3 trecho 1",
+   "parma": "sacerdotos",
+   "le": "sacerdotes",
+   "traducao": "aos sumos sacerdotes, para entregá-lo",
+   "nota": "«sacerdotos» → «sacerdotes» (D5, certo; Vivès e Turim «sacerdotes»): «foi aos sumos sacerdotes, para entregá-lo a eles»."
+  },
+  {
+   "chave": "l436:1975:3598",
+   "bloco": "secao 2 trecho 8",
+   "parma": "petioso",
+   "le": "pretioso",
+   "traducao": "daquele unguento precioso",
+   "nota": "«petioso» → «pretioso» (D5, certo; Vivès e Turim «pretioso»): «onde se fala daquele unguento precioso»."
+  }
+ ],
+ "exames": {
+  "secao 4 trecho 10: razao": "O trecho de Jerônimo é elíptico (sem verbo nas duas últimas orações): o português põe o verbo ser («a cidade é a Igreja», «o homem que vem ao encontro é o povo primitivo») e artigos que o latim dispensa; nada foi acrescentado além disso.",
+  "secao 4 trecho 11: razao": "O trecho de Beda é curto (15 palavras latinas): «Vel aqua lavacrum gratiae; lagena fragilitatem designat…» ganha «Ou então», o verbo ser e os artigos que o português exige; nada foi acrescentado além da construção.",
+  "secao 3 evangelho: razao": "O Evangelho de Mc 14,10-11 vem com o resíduo «kt» (lido «Et») e o «4» no fim; a tradução traz as mesmas orações, e a razão baixa (0,90) vem do português, que dispensa o artigo e o pronome repetidos em «ut proderet eum illis» («para entregá-lo a eles»); nada foi omitido além do «4».",
+  "secao 3 evangelho: algarismos": "O «4» do fim do Evangelho é numeral solto (resíduo de impressão, provavelmente do versículo); não há algarismo no texto traduzido porque o numeral não é palavra; registrado em G."
+ }
+}

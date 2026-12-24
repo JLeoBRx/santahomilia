@@ -1,0 +1,169 @@
+@capitulo 14 | Parma p. 419–429
+@parcial secoes 1-4
+@lingua pt-BR
+@original latim/mc14.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 4, 2026-12-24); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/mc14.json
+
+@secao 1 | Vulgata Mc 14,1-2 | atual Mc 14,1-2 | Parma p. 419 (Evangelho), p. 419–420 (comentário)
+@evangelho
+Era, porém, a Páscoa e os ázimos dois dias depois; e os sumos sacerdotes e os escribas procuravam como o prenderiam com dolo e o matariam. Diziam, com efeito: Não no dia da festa, para que porventura não houvesse tumulto no povo.
+
+@trecho Jerônimo | no início do Comentário ao cap. 14
+Aspergiamos agora o nosso livro com o sangue e os umbrais das casas, e cinjamos com fio escarlate a casa da nossa oração, e o escarlate em nossa mão para ligarmos Zara, para podermos narrar a vaca ruiva imolada no vale. Com efeito, prestes a narrar a morte de Cristo, o evangelista antepõe: Era, porém, a Páscoa e os ázimos dois dias depois.
+
+@trecho Beda | no início do Comentário ao cap. 14 de Marcos
+A Páscoa, que em hebraico se diz fase, nomeia-se não pela paixão, como muitos pensam, mas pela passagem: porque o exterminador, vendo o sangue nas portas dos israelitas, passou além e não os feriu; ou porque o próprio Senhor, prestando auxílio ao seu povo, caminhou por cima.
+
+@trecho Jerônimo | pouco depois do início do Comentário ao cap. 14
+Ou então, fase interpreta-se passagem, e Páscoa, imolação. Na imolação do cordeiro e na passagem do povo pelo mar ou pelo Egito prefigura-se a paixão de Cristo e a redenção do povo tirado do inferno, quando nos visita dois dias depois, isto é, na lua cheia, na idade perfeita de Cristo: para que não comamos, com alguma parte tenebrosa, as carnes do cordeiro imaculado, que tira os pecados do mundo, numa só casa, que é a Igreja católica, calçados de caridade e armados de virtude.
+
+@trecho Beda | cap. 63 sobre Marcos
+Isto, porém, segundo a Escritura do Antigo Testamento, distingue a Páscoa dos ázimos: que a Páscoa se chama só aquele dia em que o cordeiro era imolado ao entardecer, isto é, na décima quarta lua do primeiro mês; na décima quinta lua, porém, quando saiu do Egito, sucedia a festividade dos ázimos, que durante sete dias, isto é, até o vigésimo primeiro dia do mesmo mês, ao entardecer, é solenidade estabelecida. Os evangelistas, porém, costumam indiferentemente pôr tanto o dia dos ázimos pela Páscoa como pelos dias dos ázimos a Páscoa: por isso também Marcos diz aqui: Era, porém, a Páscoa, e os ázimos dois dias depois: porque, como o dia da Páscoa foi ordenado celebrar-se com pães ázimos, também nós, fazendo como que uma Páscoa perpétua, somos mandados a passar sempre deste mundo.
+
+@trecho Jerônimo | sobre: E os sumos sacerdotes procuravam
+Dos príncipes, porém, saiu a iniquidade em Babilônia, que deviam purificar o templo, os vasos e a si mesmos segundo a lei para o consumo do cordeiro: por isso se segue: E os sumos sacerdotes e os escribas procuravam como o prenderiam com dolo e o matariam. Morta, porém, a cabeça, todo o corpo fica sem força: por isso os miseráveis fazem com que a cabeça morra. Evitam, porém, o dia da festa, o que lhes convém: com efeito, não há festividade para os que perderam a vida e a misericórdia: por isso se segue: Diziam, porém: Não no dia da festa, para que porventura não houvesse tumulto no povo.
+
+@trecho Beda | sobre: Não no dia da festa
+Não temendo, de fato, a sedição, como mostra o discurso simples; mas cuidando que não lhes fosse tirado das mãos pelo auxílio do povo.
+
+@trecho Teofilato | no início do Comentário
+O próprio Cristo, contudo, tinha fixado para si o tempo da paixão: quis, com efeito, ser crucificado na Páscoa, porque ele mesmo era a verdadeira Páscoa.
+
+@secao 2 | Vulgata Mc 14,3-9 | atual Mc 14,3-9 | Parma p. 419 (Evangelho), p. 420–421 (comentário)
+@evangelho
+E, estando em Betânia, em casa de Simão, o leproso, e estando ele reclinado à mesa, veio uma mulher com um alabastro de unguento de nardo genuíno, precioso; e, quebrado o alabastro, derramou-o sobre a cabeça dele. Havia, porém, alguns que levavam a mal, dizendo entre si: Para que esta perda de unguento? Podia, com efeito, este unguento vender-se por mais de trezentos denários, e dar-se aos pobres. E fremiam contra ela. Jesus, porém, disse: Deixai-a: por que lhe sois molestos? Fez uma boa obra para comigo. Com efeito, sempre tendes convosco os pobres, e, quando quiserdes, podeis fazer-lhes bem; a mim, porém, nem sempre me tereis. O que ela pôde, fez; antecipou-se a ungir o meu corpo para a sepultura. Em verdade vos digo: onde quer que for pregado este Evangelho em todo o mundo, também o que ela fez será narrado em memória dela.
+
+@trecho Beda | sobre: E, estando em Betânia
+Prestes a padecer pelo mundo inteiro e a remir todas as nações com o seu sangue, o Senhor demora-se em Betânia, isto é, na casa da obediência: por isso se diz: E, estando em Betânia, em casa de Simão, o leproso, e estando ele reclinado à mesa, veio uma mulher.
+
+@trecho Jerônimo | sobre: Procuravam os sumos sacerdotes
+Com efeito, o cervo novo volta sempre ao seu leito, isto é, o Filho do Pai, obediente até a morte, pede-nos obediência.
+
+@trecho Beda | cap. 43, sobre: Em casa de Simão
+Diz, porém, Simão, o leproso, não porque permanecesse leproso naquele tempo, mas porque, antes leproso, foi depois limpo pelo Salvador, permanecendo o nome antigo, para que apareça o poder de quem cura.
+
+@trecho Teofilato | pouco depois do início do Comentário
+Embora, porém, os quatro evangelistas recordem o unguento da mulher, não é, contudo, uma só, mas duas: uma, de fato, a que é descrita por João, que é irmã de Lázaro, que, a saber, seis dias antes da Páscoa ungiu os pés de Jesus; outra, porém, a que é descrita pelos outros três evangelistas. Ainda mais, se atenderes, acharás que são três. Com efeito, uma é descrita por João, outra por Lucas, e outra pelos dois restantes. Aquela, com efeito, que é descrita por Lucas diz-se ser uma meretriz que veio a Jesus no meio do tempo da pregação. Esta, porém, que é descrita por Mateus e Marcos diz-se que veio no tempo da paixão, não se confessando pecadora.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 75
+Eu, porém, não julgo que se deva entender senão que não foi outra a mulher que, pecadora, então se aproximou dos pés de Jesus, mas que a mesma Maria fez isto duas vezes: uma vez, a saber, o que Lucas narrou, quando, aproximando-se primeiro com humildade e lágrimas, mereceu a remissão dos pecados: com efeito, também João o recordou, quando começara a falar da ressurreição de Lázaro, antes que viesse a Betânia, dizendo no cap. 11: “Maria era aquela que ungiu o Senhor com unguento, e lhe enxugou os pés com os seus cabelos, cujo irmão Lázaro estava enfermo.” O que, porém, fez de novo em Betânia, é outra coisa, que não pertence à narração de Lucas; mas é narrada igualmente pelos outros três. O que, pois, Mateus e Marcos dizem, que a cabeça do Senhor foi banhada com aquele unguento, e João, os pés, entendamos que a mulher banhou não só a cabeça, mas também os pés do Senhor: a não ser porventura que, porque Marcos recorda a cabeça banhada depois de quebrado o alabastro, haja alguém tão caluniador que negue que no vaso quebrado pudesse ter restado algo com que banhasse também os pés do Senhor. Mas mais religiosamente sustentará alguém que não foi quebrado de modo a derramar tudo; ou então aceite que os pés foram banhados antes que aquele fosse quebrado, de modo que ficasse íntegro com que se banhasse também a cabeça.
+
+@trecho Beda | sobre o passo: E trouxe um alabastro
+O alabastro, porém, é um gênero de mármore branco, matizado de várias cores, que costumam escavar para vasos de unguentos, porque se diz que conserva muito bem incorruptas as coisas. O nardo, porém, é um arbusto aromático de raiz grande, como dizem, e grossa, mas curta, escura e frágil. Embora, porém, seja gordo, cheira como o cipreste, de sabor áspero, de folha pequena e densa, cujos cimos se espalham em espigas, e por isso os perfumistas celebram por dupla dote as espigas e as folhas do nardo. E é isto o que diz Marcos, Unguento de nardo genuíno, precioso: porque, a saber, o unguento que Maria trouxe ao Senhor não só foi feito da raiz do nardo, mas também, para ser mais precioso, a graça do seu odor e poder estava acumulada pela adição das espigas e das folhas dele.
+
+@trecho Teofilato | não muito longe do início
+Ou então, como se diz em grego, de nardo genuíno, isto é, fiel, porque o unguento de nardo foi feito sem dolo, com fidelidade.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 78
+Pode, porém, parecer contrário que Mateus e Marcos, depois de dizerem a Páscoa e os dois dias, recordaram em seguida que Jesus estava em Betânia, onde se fala daquele unguento precioso; João, porém, diz que Jesus veio a Betânia seis dias antes da Páscoa, para narrar o mesmo unguento. Mas os que assim se movem não entendem que Mateus e Marcos puseram, recapitulando, o que em Betânia fora feito do unguento, não depois daquela predição dos dois dias, mas quando ainda faltavam seis dias para a Páscoa.
+
+@trecho Jerônimo | no lugar citado
+Misticamente, porém, Simão, o leproso, significa o mundo primeiro infiel e depois fiel; a mulher com o alabastro, a fé da Igreja, que diz em Ct 1: “O meu nardo deu o seu odor.” Nardo genuíno diz-se, isto é, fiel e precioso. A casa cheia de odor é o céu e a terra. O alabastro quebrado é o desejo carnal; que se quebra na cabeça, da qual todo o corpo está compaginado; estando ele reclinado, isto é, humilhando-se, para que a fé da pecadora o tocasse, que dos pés sobe à cabeça, e da cabeça desce aos pés pela fé, isto é, a Cristo e aos seus membros. Segue-se: Havia, porém, alguns que levavam a mal, dizendo entre si: Para que esta perda? Por sinédoque diz-se um por muitos, e muitos por um. Com efeito, o perdido Judas achou perdição na salvação, e na videira frutífera nasce o laço da morte. Sob pretexto de avareza, porém, fala o mistério da fé: pois a nossa fé é comprada por trezentos denários, nos dez sentidos, interiores a saber e exteriores, triplicados pelo corpo, pela alma e pelo espírito.
+
+@trecho Beda | sobre: E fremiam contra ela
+O que, porém, diz, E fremeram contra ela, de modo algum devemos crer que se disse dos apóstolos que amavam a Cristo, mas antes de Judas, sob o número plural.
+
+@trecho Teofilato | um tanto depois do início do Comentário
+Ou então, convenientemente parece insinuar-se que vários discípulos repreenderam a mulher, porque tinham ouvido muitas vezes Cristo ensinar sobre a esmola. Judas, porém, não levou a mal com a mesma intenção, mas por amor ao dinheiro e ao lucro torpe: por isso também João só a ele recorda, como repreendendo a mulher com intenção fraudulenta. Diz, porém: E fremeram contra ele; isto é, eram-lhe molestos, censurando-o e infligindo-lhe injúrias. O Senhor repreende, porém, os discípulos, porque impedem o desejo da mulher: por isso se segue: Jesus, porém, disse: Deixai-a: por que lhe sois molestos? Pois, depois que ela oferecera o presente, pervertiam-na com opróbrios.
+
+@trecho Orígenes | sobre Mateus (tratado 25)
+Doeram-se, com efeito, da perda do unguento, que podia vender-se por grande preço e dar-se aos pobres; contudo, isto não devia fazer-se, porque era conveniente que sobre a cabeça de Cristo se derramasse com santa e decente infusão: por isso se segue: Fez uma boa obra para comigo. Tão eficaz é o louvor desta boa obra que nos exorta a todos a encher a cabeça do Senhor de obras odoríferas e preciosas, para que de nós se diga que fizemos uma boa obra sobre a cabeça de Cristo: porque sempre, de fato, enquanto estamos nesta vida, temos conosco os pobres, que precisam do cuidado dos que progrediram na palavra e se tornaram ricos na sabedoria de Deus; não podem, porém, bastar para ter sempre consigo, de dia e de noite, o Filho de Deus, isto é, o Verbo e a Sabedoria de Deus: segue-se, com efeito: Com efeito, sempre tendes convosco os pobres, e, quando quiserdes, podeis fazer-lhes bem: a mim, porém, nem sempre me tereis.
+
+@trecho Beda | sobre: A mim, porém, nem sempre me tereis
+A mim, de fato, parece que neste lugar falou da presença corporal, porque de modo algum estará com eles depois da ressurreição como então, em toda convivência e familiaridade.
+
+@trecho Jerônimo | Mc 14, sobre: Fez uma boa obra
+Diz também: Fez uma boa obra para comigo: porque quem crê em Deus, é-lhe reputado como justiça. Uma coisa é, com efeito, crer nele, e outra, nele; isto é, lançar-se todo nele.
+
+@ligacao
+Segue-se: O que ela pôde, fez: antecipou-se a ungir o meu corpo para a sepultura.
+
+@trecho Beda | no mesmo lugar
+Como se dissesse: Vós pensais que é perda de unguento: é ofício de sepultura.
+
+@trecho Teofilato | no mesmo lugar
+Antecipou-se, com efeito, como que conduzida por Deus, a ungir o meu corpo, em sinal de sepultura; com o que confunde o traidor, como se lhe dissesse: Com que consciência confundes a mulher, que unge para a sepultura o meu corpo; e a ti mesmo não confundes, tu que me entregarás à morte? O Senhor profetiza, porém, em seguida duas profecias: a saber, que o Evangelho será pregado em todo o mundo, e que a obra da mulher será louvada: por isso se segue: Em verdade vos digo: onde quer que for pregado, etc.
+
+@trecho Beda | sobre: Onde quer que for pregado o Evangelho
+Deve-se notar, porém, que, assim como Maria alcançou glória em todo o orbe pelo obséquio que prestou ao Senhor, assim, ao contrário, aquele que não temeu depreciar o obséquio dela foi infamado longe e largamente: mas o Senhor, remunerando o bem digno de louvor, passou em silêncio as futuras injúrias do ímpio.
+
+@secao 3 | Vulgata Mc 14,10-11 | atual Mc 14,10-11 | Parma p. 419 (Evangelho), p. 421–422 (comentário)
+@evangelho
+E Judas Iscariotes, um dos doze, foi aos sumos sacerdotes, para entregá-lo a eles: os quais, ouvindo-o, alegraram-se, e prometeram dar-lhe dinheiro. E procurava como o entregaria oportunamente.
+
+@trecho Beda | sobre: Judas Iscariotes
+O infeliz Judas quer compensar com o preço do mestre o dano que cria ter feito pela efusão do unguento: por isso se diz: E Judas Iscariotes, um dos doze, foi aos sumos sacerdotes, para entregá-lo a eles.
+
+@trecho Crisóstomo | no sermão da Paixão
+Que me falas da sua pátria? Oxalá nos fosse lícito ignorá-lo também. Mas havia outro discípulo, que se chamava Judas de Tiago, zelota: e para que, pela denominação do sobrenome, não haja confusão de pessoas, por isso o separou daquele. Não disse, porém, Judas, o traidor, para ensinar a ignorar as detrações e a evitar as acusações. O que, porém, diz, Um dos doze, aumenta a detestabilidade do traidor: pois havia também outros discípulos, que eram em número de setenta: mas aqueles não foram associados como íntimos, nem com tanta confiança; estes, porém, os doze, foram aprovados: esta era a caterva legal, da qual saiu o traidor maligno.
+
+@trecho Jerônimo | sobre: Antecipou-se a ungir o corpo
+Era, contudo, um do número dos doze, não um pelo mérito; um pelo corpo, não um pelo ânimo. Foi, porém, aos príncipes depois que saiu, e entrou nele satanás: cada animal junta-se ao que lhe é semelhante.
+
+@trecho Beda | sobre: Judas Iscariotes
+O que, porém, disse, Foi, mostra que ele não foi convidado pelos príncipes, nem constrangido por nenhuma necessidade; mas que, por vontade própria, de mente criminosa, entrou no desígnio.
+
+@trecho Teofilato | sobre: Para entregá-lo a eles
+Diz, porém, Para entregá-lo a eles; isto é, para lhes anunciar quando estivesse sozinho. Temiam, porém, lançar-se contra ele quando ensinava, por causa da multidão.
+
+@trecho Jerônimo
+Promete, porém, entregá-lo, como seu mestre, o diabo, dizia antes em Lc 4: “Dar-te-ei todo este poder.” Segue-se: Os quais, ouvindo-o, alegraram-se, e prometeram dar-lhe dinheiro. Prometem, de fato, dinheiro, e perdem a vida, que ele recebe quando perde a vida.
+
+@trecho Crisóstomo | no sermão da Paixão
+Ó demência, antes cupidez do traidor! A cupidez gerou, com efeito, todos os males: pois a cupidez retém as almas, e as constringe atadas com todos os nós, e impõe o esquecimento das coisas, e mostra a alienação da mente. Por esta insânia da cupidez Judas esqueceu-se da convivência, da mesa, do discipulado, da advertência, da persuasão: pois se segue: E procurava como o entregaria oportunamente.
+
+@trecho Jerônimo
+Mas a oportunidade do dolo nunca se encontra de modo que não seja vingada aqui ou ali.
+
+@trecho Beda | sobre: Os quais, ouvindo-o, alegraram-se
+Muitos hoje abominam o crime de Judas, que vendeu por dinheiro o Senhor, Mestre e seu Deus, como imenso e nefando, e contudo não se guardam: pois, quando por presentes desprezam os direitos da caridade e da verdade, entregam a Deus, que é caridade e verdade.
+
+@secao 4 | Vulgata Mc 14,12-16 | atual Mc 14,12-16 | Parma p. 419 (Evangelho), p. 422 (comentário)
+@evangelho
+E no primeiro dia dos ázimos, quando imolavam a Páscoa, dizem-lhe os discípulos: Aonde queres que vamos, e preparemos para que comas a Páscoa? E envia dois dos seus discípulos, e diz-lhes: Ide à cidade, e virá ao vosso encontro um homem levando um jarro de água: segui-o; e onde quer que entrar, dizei ao senhor da casa: O Mestre diz: Onde está a minha refeição, onde coma a Páscoa com os meus discípulos? E ele vos mostrará um grande cenáculo arrumado, e ali preparai para nós. E foram os seus discípulos, e vieram à cidade, e acharam como lhes dissera, e prepararam a Páscoa.
+
+@trecho Crisóstomo | no sermão da Paixão
+Quando Judas tratava da traição, os outros discípulos estão solícitos com o preparo da Páscoa: por isso se diz: E no primeiro dia dos ázimos, quando imolavam a Páscoa, dizem-lhe os discípulos: Aonde queres que vamos e preparemos para ti comer a Páscoa?
+
+@trecho Beda | cap. 44, sobre: E no primeiro dia dos ázimos
+Chama primeiro dia dos ázimos o décimo quarto dia do primeiro mês, quando, lançado fora o fermento, costumavam imolar, isto é, matar o cordeiro, ao entardecer; o que expondo, o Apóstolo diz em Cl 3: “Cristo, nossa Páscoa, foi imolado:” o qual, embora tenha sido crucificado no dia seguinte, isto é, na décima quinta lua, contudo, na noite em que o cordeiro era imolado, entregando também os mistérios do seu corpo e sangue para serem celebrados, e preso e atado pelos judeus, consagrou o início da própria imolação, isto é, da sua paixão.
+
+@trecho Jerônimo | no mesmo lugar
+Os ázimos, porém, que se comem com amargura, isto é, com alfaces silvestres, são a nossa redenção; a amargura, porém, é a paixão do Senhor.
+
+@trecho Teofilato | sobre: Aonde queres que vamos?
+Por isto, porém, que dizem os discípulos, Aonde queres que vamos?, vê-se manifestamente que Cristo não tinha nenhuma hospedagem; mas nem os discípulos casas próprias: se as tivessem, tê-lo-iam levado a elas.
+
+@trecho Jerônimo
+Dizem também, Aonde queres que vamos?, para que com a vontade de Deus dirijamos os nossos passos. O Senhor indica, porém, com quem come a Páscoa; e, a seu modo, envia dois, o que expusemos acima: por isso se segue: E envia dois dos seus discípulos, e diz-lhes, Ide à cidade.
+
+@trecho Teofilato
+Envia, de fato, dos seus discípulos, Pedro, a saber, e João, como diz Lucas, a um homem desconhecido, dando a entender com isto que podia não padecer. Pois quem moveu a mente do desconhecido para que os recebesse, que não operaria nos outros? Dá-lhes também um sinal, para que, a saber, achassem a casa, quando acrescenta: E virá ao vosso encontro um homem levando um jarro de água.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 80
+Marcos diz jarro, que Lucas ânfora: aquele significou o gênero do vaso, este a medida; ambos guardaram a verdade da sentença.
+
+@trecho Beda | sobre: E envia dois
+É indício, porém, da presença da divindade que, falando com os discípulos, soube o que haveria de ser em outro lugar: por isso se segue: E foram os seus discípulos, e vieram à cidade, e acharam como lhes dissera, e prepararam a Páscoa.
+
+@trecho Crisóstomo | no sermão da Paixão
+Não aquilo que é nosso, mas por ora dos judeus; aquilo, porém, que é nosso não só o instituiu, mas ele mesmo se fez Páscoa. Mas por que também comeu aquela? Porque “foi feito sob a lei, para remir os que estavam sob a lei” (Gl 4), e para que ele mesmo desse repouso à lei: e para que ninguém diga que por isso a anulou, porque não pôde cumpri-la, como molesta e árdua, ele mesmo antes a cumpriu, e assim o fez descansar.
+
+@trecho Jerônimo
+Misticamente, porém, a cidade é a Igreja, que é cingida pelo muro da fé: o homem que vem ao encontro é o povo primitivo; a ânfora de água, a lei da letra.
+
+@trecho Beda
+Ou então, a água é o lavacro da graça; o jarro designa a fragilidade daqueles por meio dos quais a mesma graça havia de ser mostrada ao mundo.
+
+@trecho Teofilato
+Leva o jarro de água quem foi batizado; quem, porém, carrega o batismo, chega ao repouso vivendo segundo a razão, e, como numa casa, goza de repouso: por isso acrescenta: Segui-o.
+
+@trecho Jerônimo
+Aquele, a saber, que conduz ao alto, onde está a refeição de Cristo. O senhor da casa é Pedro Apóstolo, a quem o Senhor confiou a sua casa, para que haja uma só fé sob um só pastor; o cenáculo grande é a Igreja grande, na qual se narra o nome do Senhor, arrumada com a variedade das virtudes e das línguas.
+
+@trecho Beda | sobre: Vos mostrará um cenáculo
+Ou então, o cenáculo grande é espiritualmente a lei, que, saindo das estreitezas da letra, e em lugar sublime, isto é, no alto terraço da mente, recebe o Salvador. Foram, porém, de propósito omitidos os nomes, seja do carregador de água, seja do senhor da casa, para que se signifique que deve ser dada faculdade a todos os que querem celebrar a verdadeira Páscoa, isto é, ser imbuídos dos sacramentos de Cristo, e que procuram recebê-lo na hospedagem da sua mente.
+
+@trecho Teofilato
+Ou então, o senhor da casa é o intelecto, que mostra o cenáculo grande, isto é, a altura das inteligências; o qual, ainda que seja alto, contudo nada tem de vanglória e de orgulho: mas é arrumado, e torna-se plano pela humildade. Ali, porém, isto é, em tal mente, prepara-se a Páscoa para Cristo, por Pedro, a saber, e João, isto é, pela ação e pela contemplação.

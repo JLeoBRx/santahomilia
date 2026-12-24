@@ -5314,3 +5314,196 @@ Pontuação: sai o ponto antes de «quia» (minúscula) em S3, Glosa; as vírgul
 - Só escrevi em `oficina/` (rascunhos/mc13.txt, especificacoes/mc13.json e este diário). Não toquei em latim/, fontes/, portugues/, revisao/, revisao-traducao/ nem nos documentos do projeto.
 - Commit de entrega: ver a mensagem do commit «Catena 2-03 (oficina): mc13 entregue (ciclo 4)».
 Entregue para revisão.
+
+## mc14 — capítulo 14 (ciclo 4)
+
+### A. Ficha
+
+- capítulo 14, Parma p. 419–429; 12 seções (Mc 14,1-2; 14,3-9; 14,10-11; 14,12-16; 14,17-21; 14,22-25; 14,26-31; 14,32-42; 14,43-52; 14,53-59; 14,60-65; 14,66-72); 204 blocos de texto: 12 Evangelhos, 167 trechos e 25 ligações.
+- Entrega em partes, com @parcial: a primeira parte vai até a seção 3; a entrega completa traz as doze seções na ordem.
+- Latim de trabalho como está depois da tarefa 1-07; os erros de impressão de Parma do capítulo estão em revisao/erros-de-parma.tsv (D5) e são registrados na especificação e no log.
+- Regras aplicadas: as lições do piloto, do ciclo 1, do mc02, do ciclo 2 e do ciclo 3; os textos fechados de mc00 a mc10 em portugues/ serviram de precedente.
+- O Oxford 1841–45 (inglês) não foi consultado; nenhuma tradução moderna foi consultada.
+
+### B. Log, seção a seção
+
+#### Seção 1 (Mc 14,1-2)
+
+- mc14-s1-01 | vocabulário | LA: «Erat autem pascha et azyma post biduum» | PT: «Era, porém, a Páscoa e os ázimos dois dias depois» | «pascha» → «Páscoa»; «azyma» → «ázimos»; «post biduum» → «dois dias depois». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s1-02 | vocabulário | LA: «summi sacerdotes et scribae» | PT: «os sumos sacerdotes e os escribas» | «summi sacerdotes» → «sumos sacerdotes» (lição do ciclo 1). | precedente: portugues/mc10 («sumos sacerdotes») | confiança: alta
+- mc14-s1-03 | vocabulário | LA: «quomodo eum dolo tenerent» | PT: «como o prenderiam com dolo» | «dolo» → «com dolo»; «tenerent» → «prenderiam» (interrogativa indireta; o imperfeito do subjuntivo latino em português é o futuro do pretérito). | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s1-04 | vocabulário | LA: «ne forte tumultus fieret in populo» | PT: «para que porventura não houvesse tumulto no povo» | «forte» → «porventura», com o subjuntivo (lição do ciclo 1). | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s1-05 | vocabulário | LA: «et limina domorum» | PT: «e os umbrais das casas» | «limina» → «umbrais»; sem precedente em portugues/. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s1-06 | vocabulário | LA: «vaccam rufam in valle occisam» | PT: «a vaca ruiva imolada no vale» | «vaccam rufam» → «vaca ruiva»; «occisam» → «imolada»; sem precedente em portugues/. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s1-07 | vocabulário | LA: «funem coccineum» | PT: «fio escarlate» | «funem coccineum» → «fio escarlate»; «coccum» → «o escarlate»; sem precedente. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s1-08 | vocabulário | LA: «exterminator videns sanguinem» | PT: «o exterminador, vendo o sangue» | «exterminator» → «exterminador». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s1-09 | vocabulário | LA: «quando nos post biduum visitat» | PT: «quando nos visita dois dias depois» | «post biduum» → «dois dias depois»; o mesmo do Evangelho. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s1-10 | vocabulário | LA: «decima quinta autem luna» | PT: «na décima quinta lua» | «quartadecima luna» → «décima quarta lua»; «decima quinta luna» → «décima quinta lua». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s1-11 | vocabulário | LA: «Verum Evangelistae indifferenter» | PT: «Os evangelistas, porém, costumam indiferentemente» | «Verum» → «porém»; «evangelistas» com minúscula (TRADUCAO.md); «indifferenter» → «indiferentemente». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s1-12 | indicação | LA: «(in princ. Comm. in cap. 14).» | PT: «no início do Comentário ao cap. 14» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "no início do Comentário ao cap. 14" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s1-13 | indicação | LA: «(in princ. Comm. 14 cap. Marc.).» | PT: «no início do Comentário ao cap. 14 de Marcos» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "no início do Comentário ao cap. 14 de Marcos" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s1-14 | indicação | LA: «(paul. a princ. Comm. in 14, cap.).» | PT: «pouco depois do início do Comentário ao cap. 14» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "pouco depois do início do Comentário ao cap. 14" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s1-15 | indicação | LA: «(cap. 63 in Marc.).» | PT: «cap. 63 sobre Marcos» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 63 sobre Marcos" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s1-16 | indicação | LA: «(super Et quaerebant summi sacerdotes).» | PT: «sobre: E os sumos sacerdotes procuravam» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: E os sumos sacerdotes procuravam" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s1-17 | indicação | LA: «(super Non in die festo).» | PT: «sobre: Não no dia da festa» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Não no dia da festa" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s1-18 | indicação | LA: «(in princ. Comment.).» | PT: «no início do Comentário» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: mc00 (conferido: grep -n "no início do Comentário" portugues/mc00.txt → linha 35) | confiança: média
+
+#### Seção 2 (Mc 14,3-9)
+
+- mc14-s2-01 | vocabulário | LA: «nardi pistici pretiosi» | PT: «de nardo genuíno, precioso» | «nardi pistici» → «de nardo genuíno» (Teofilato diz «fidelis», «fiel», no trecho seguinte); sem precedente em portugues/. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s2-02 | vocabulário | LA: «alabastrum» | PT: «alabastro» | «alabastrum» → «alabastro»; sem precedente em portugues/. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s2-03 | vocabulário | LA: «Et fremebant in eam» | PT: «E fremiam contra ela» | «fremebant» → «fremiam»; «fremuerunt» → «fremeram». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s2-04 | vocabulário | LA: «trecentis denariis» | PT: «por mais de trezentos denários» | «denariis» → «denários»; portugues/mc06 e mc08 («denário»). | precedente: portugues/mc06 e mc08 («denário») | confiança: alta
+- mc14-s2-05 | vocabulário | LA: «Hinnulus enim cervorum» | PT: «o cervo novo» | «hinnulus cervorum» → «cervo novo». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s2-06 | vocabulário | LA: «virtus curantis» | PT: «o poder de quem cura» | «virtus» → «poder» (G:virtus). | precedente: nenhum (conferido: grep -n "virtus" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s2-07 | vocabulário | LA: «Per synecdochen dicitur» | PT: «Por sinédoque diz-se» | «synecdochen» → «sinédoque»; sem precedente. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s2-08 | leitura pelo sentido | LA: «quod Evangehum praedicabitur» | PT: «que o Evangelho será pregado» | «Evangehum» lido «Evangelium»; o Tesseract traz «Evangelium»; ver G. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s2-09 | leitura pelo sentido | LA: «Vos putatis perditionem esse unguenti officium sepulturae est» | PT: «Vós pensais que é perda de unguento: é ofício de sepultura» | falta pontuação antes de «officium» (Arquivo e Vivès dão «:», Turim «;», Tesseract «:»); entra «:» como o Arquivo, o Vivès e o Tesseract; ver G. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s2-10 | leitura pelo sentido | LA: «de illo petioso unguento» | PT: «daquele unguento precioso» | D5, certo: «petioso» → «pretioso» (Vivès e Turim «pretioso»). | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s2-11 | indicação | LA: «(super Et cum esset Bethaniae).» | PT: «sobre: E, estando em Betânia» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: E, estando em Betânia" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s2-12 | indicação | LA: «(super Quaerebant summi sacerdotes).» | PT: «sobre: Procuravam os sumos sacerdotes» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Procuravam os sumos sacerdotes" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s2-13 | indicação | LA: «(cap. 43, super In domo Simonis).» | PT: «cap. 43, sobre: Em casa de Simão» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 43, sobre: Em casa de Simão" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s2-14 | indicação | LA: «(paulo post princ. Comment.).» | PT: «pouco depois do início do Comentário» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: mc01 (conferido: grep -n "pouco depois do início do Comentário" portugues/mc01.txt → linha 42) | confiança: média
+- mc14-s2-15 | indicação | LA: «de cons. Evang. (lib. 2, cap. 75).» | PT: «Harmonia dos evangelistas, liv. 2, cap. 75» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Harmonia dos evangelistas, liv. 2, cap. 75" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s2-16 | indicação | LA: «(super illud, Et attulit alabastrum).» | PT: «sobre o passo: E trouxe um alabastro» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre o passo: E trouxe um alabastro" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s2-17 | indicação | LA: «(non mul. remote a princ.).» | PT: «não muito longe do início» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "não muito longe do início" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s2-18 | indicação | LA: «de cons. Evang. (lib. 2, cap. 78).» | PT: «Harmonia dos evangelistas, liv. 2, cap. 78» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: mc13 (conferido: grep -n "Harmonia dos evangelistas, liv. 2, cap. 78" oficina/rascunhos/mc13.txt → linha 61) | confiança: média
+- mc14-s2-19 | indicação | LA: «(ubi supra).» | PT: «no lugar citado» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: mc01 (conferido: grep -n "no lugar citado" portugues/mc01.txt → linha 45) | confiança: média
+- mc14-s2-20 | indicação | LA: «(super Et fremebant in eam).» | PT: «sobre: E fremiam contra ela» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: E fremiam contra ela" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s2-21 | indicação | LA: «(aliq. a princ. Comment.).» | PT: «um tanto depois do início do Comentário» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: mc08 (conferido: grep -n "um tanto depois do início do Comentário" portugues/mc08.txt → linha 47) | confiança: média
+- mc14-s2-22 | indicação | LA: «super Matth. (tract. 25).» | PT: «sobre Mateus (tratado 25)» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre Mateus (tratado 25)" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s2-23 | indicação | LA: «(super Me autem non semper habebitis).» | PT: «sobre: A mim, porém, nem sempre me tereis» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: A mim, porém, nem sempre me tereis" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s2-24 | indicação | LA: «(Marc. 14, super Bonum opus operata est).» | PT: «Mc 14, sobre: Fez uma boa obra» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Mc 14, sobre: Fez uma boa obra" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s2-25 | indicação | LA: «(ibid.).» | PT: «no mesmo lugar» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: mc01 (conferido: grep -n "no mesmo lugar" portugues/mc01.txt → linha 57) | confiança: média
+- mc14-s2-26 | indicação | LA: «(ibid.)» | PT: «no mesmo lugar» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: mc01 (conferido: grep -n "no mesmo lugar" portugues/mc01.txt → linha 57) | confiança: média
+- mc14-s2-27 | indicação | LA: «(super Ubicumque fuerit praedicatum Evangelium).» | PT: «sobre: Onde quer que for pregado o Evangelho» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Onde quer que for pregado o Evangelho" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+
+#### Seção 3 (Mc 14,10-11)
+
+- mc14-s3-01 | vocabulário | LA: «Judas Jacobi zelotes» | PT: «Judas de Tiago, zelota» | «zelotes» → «zelota»; sem precedente. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s3-02 | vocabulário | LA: «caterva legalis» | PT: «caterva legal» | «caterva» → «caterva». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s3-03 | vocabulário | LA: «ut magister ejus diabolus» | PT: «como seu mestre, o diabo» | «magister» → «mestre»; a vírgula antes de «o diabo» (aposto) entra. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s3-04 | leitura pelo sentido | LA: «kt Judas Iscariotes unus de duodecim» | PT: «E Judas Iscariotes, um dos doze» | «kt» é resíduo de impressão (Parma, numeral do versículo e «Et»); o Turim traz «Et Judas Iscariotes unus de duodecim abiit ad summos»; li «Et»; ver G. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s3-05 | leitura pelo sentido | LA: «Quod autem dixit, Abiit?, ostendit» | PT: «O que, porém, disse, Foi, mostra» | o «?» depois de «Abiit» é fora de lugar; o Vivès traz «Abiit,» sem «?»; ele sai; ver G. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s3-06 | leitura pelo sentido | LA: «hic aut illie» | PT: «aqui ou ali» | «illie» lido «illic»; só o Arquivo traz a forma «illie»; Vivès, Turim e Tesseract: não achado nesta frase; ver G. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s3-07 | leitura pelo sentido | LA: «summos sacerdotos, ut proderet» | PT: «aos sumos sacerdotes, para entregá-lo» | D5, certo: «sacerdotos» → «sacerdotes» (Vivès e Turim «sacerdotes»). | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s3-08 | indicação | LA: «(super Judas Iscariotes).» | PT: «sobre: Judas Iscariotes» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Judas Iscariotes" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s3-09 | indicação | LA: «in ser. de Pass.» | PT: «no sermão da Paixão» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "no sermão da Paixão" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s3-10 | indicação | LA: «(super Praevenit ungere corpus).» | PT: «sobre: Antecipou-se a ungir o corpo» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Antecipou-se a ungir o corpo" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s3-11 | indicação | LA: «(super Ut traderet illum eis).» | PT: «sobre: Para entregá-lo a eles» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Para entregá-lo a eles" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s3-12 | indicação | LA: «(super Qui audientes gavisi sunt).» | PT: «sobre: Os quais, ouvindo-o, alegraram-se» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Os quais, ouvindo-o, alegraram-se" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+
+#### Seção 4 (Mc 14,12-16)
+
+- mc14-s4-01 | vocabulário | LA: «Quo vis eamus, et paremus tibi ut manduces pascha» | PT: «Aonde queres que vamos, e preparemos para que comas a Páscoa» | «Quo» → «Aonde»; «vis eamus» → «queres que vamos»; «ut manduces» → «para que comas». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s4-02 | vocabulário | LA: «homo lagenam aquae bajulans» | PT: «um homem levando um jarro de água» | «lagena» → «jarro»; «amphora» (Agostinho) → «ânfora»; sem precedente em portugues/. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s4-03 | vocabulário | LA: «Ubi est refectio mea» | PT: «Onde está a minha refeição» | «refectio» → «refeição»; ver G. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s4-04 | vocabulário | LA: «coenaculum grande stratum» | PT: «um grande cenáculo arrumado» | «coenaculum» → «cenáculo»; «stratum» → «arrumado»; sem precedente em portugues/. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s4-05 | vocabulário | LA: «dicite domino domus, quia Magister dicit» | PT: «dizei ao senhor da casa: O Mestre diz» | «domino domus» → «ao senhor da casa»; o «quia» recitativo não é traduzido (alternativa: «que o Mestre diz»). | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s4-06 | vocabulário | LA: «Primum diem azymorum quartumdecimum diem» | PT: «Chama primeiro dia dos ázimos o décimo quarto dia» | «quartumdecimum diem» → «décimo quarto dia». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s4-07 | vocabulário | LA: «lactucis agrestibus» | PT: «alfaces silvestres» | «lactucis agrestibus» → «alfaces silvestres»; sem precedente. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s4-08 | vocabulário | LA: «amphora aquae lex litterae» | PT: «a ânfora de água, a lei da letra» | trecho elíptico, sem verbo: o português põe «é» uma vez e usa a vírgula no resto; ver G. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s4-09 | vocabulário | LA: «in alto mentis solario» | PT: «no alto terraço da mente» | «solarium» → «terraço»; sem precedente. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s4-10 | leitura pelo sentido | LA: «et sic fecit eum requiescere» | PT: «e assim o fez descansar» | «eum» (masculino) refere-se à lei (feminino); as três testemunhas (Arquivo, Vivès, Tesseract) trazem «eum»; traduzi «o», sem corrigir; ver G. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s4-11 | leitura pelo sentido | LA: «jpse prius eam complevit» | PT: «ele mesmo antes a cumpriu» | «jpse» lido «ipse»; o Arquivo e o Vivès trazem «ipse», o Tesseract traz «jpse»; ver G. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s4-12 | leitura pelo sentido | LA: «cumque suae mentis hospitio suscipere» | PT: «e que procuram recebê-lo na hospedagem da sua mente» | D5, certo: «cumque» → «eumque» (Vivès «eumque»; o Arquivo traz «cumque»); traduzi «recebê-lo». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc14-s4-13 | indicação | LA: «in serm. Pass.» | PT: «no sermão da Paixão» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "no sermão da Paixão" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s4-14 | indicação | LA: «(cap. 44, super Et prima die azymorum).» | PT: «cap. 44, sobre: E no primeiro dia dos ázimos» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 44, sobre: E no primeiro dia dos ázimos" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s4-15 | indicação | LA: «(super Quo vis eamus?)» | PT: «sobre: Aonde queres que vamos?» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Aonde queres que vamos?" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s4-16 | indicação | LA: «de cons. Evang. (lib. 2, cap. 80).» | PT: «Harmonia dos evangelistas, liv. 2, cap. 80» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Harmonia dos evangelistas, liv. 2, cap. 80" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s4-17 | indicação | LA: «(Super Et mittit duos).» | PT: «sobre: E envia dois» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: E envia dois" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s4-18 | indicação | LA: «in serm. de Pass.» | PT: «no sermão da Paixão» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "no sermão da Paixão" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc14-s4-19 | indicação | LA: «(super Demonstrabit vobis coenaculum).» | PT: «sobre: Vos mostrará um cenáculo» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Vos mostrará um cenáculo" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+
+### C. Segunda leitura
+
+- Seção 1: 14 frases no latim, 14 na tradução.
+- Seção 2: 52 frases no latim, 52 na tradução.
+- Seção 3: 20 frases no latim, 21 na tradução.
+- Seção 4: 27 frases no latim, 27 na tradução.
+- Reli todos os blocos ao lado do latim, depois do rascunho completo. Nada foi omitido nem acrescentado; cada bloco tem o mesmo número de linhas.
+- Mudanças da segunda leitura: nenhuma além das já registradas no rascunho; os trechos das seções 1 a 3 foram relidos ao lado do latim depois da medida, e as indicações foram conferidas uma a uma no cabeçalho de cada bloco.
+
+### D. Medida e avisos
+
+```
+== mc14: 53 blocos de texto; erros 0; avisos 4
+AVISO secao 3 evangelho: razao — palavras 31 no latim, 28 na tradução (razão 0.90)
+AVISO secao 3 evangelho: algarismos — algarismos ['4'] no latim, [] na tradução
+AVISO secao 4 trecho 10: razao — palavras 18 no latim, 32 na tradução (razão 1.78)
+AVISO secao 4 trecho 11: razao — palavras 15 no latim, 28 na tradução (razão 1.87)
+```
+
+- secao 4 trecho 10: razao: O trecho de Jerônimo é elíptico (sem verbo nas duas últimas orações): o português põe o verbo ser («a cidade é a Igreja», «o homem que vem ao encontro é o povo primitivo») e artigos que o latim dispensa; nada foi acrescentado além disso.
+- secao 4 trecho 11: razao: O trecho de Beda é curto (15 palavras latinas): «Vel aqua lavacrum gratiae; lagena fragilitatem designat…» ganha «Ou então», o verbo ser e os artigos que o português exige; nada foi acrescentado além da construção.
+- secao 3 evangelho: razao: O Evangelho de Mc 14,10-11 vem com o resíduo «kt» (lido «Et») e o «4» no fim; a tradução traz as mesmas orações, e a razão baixa (0,90) vem do português, que dispensa o artigo e o pronome repetidos em «ut proderet eum illis» («para entregá-lo a eles»); nada foi omitido além do «4».
+- secao 3 evangelho: algarismos: O «4» do fim do Evangelho é numeral solto (resíduo de impressão, provavelmente do versículo); não há algarismo no texto traduzido porque o numeral não é palavra; registrado em G.
+
+### E. Precedentes conferidos
+
+- grep -n "Páscoa" nos capítulos mc00 a mc13 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "ázimos" nos capítulos mc00 a mc13 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "Betânia" nos capítulos mc00 a mc13 → achado em portugues/mc10.txt linha 12
+- grep -n "cenáculo" nos capítulos mc00 a mc13 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "ânfora" nos capítulos mc00 a mc13 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "jarro" nos capítulos mc00 a mc13 → achado em portugues/mc07.txt linha 9
+- grep -n "Simão" nos capítulos mc00 a mc13 → achado em portugues/mc01.txt linha 243
+- grep -n "Lázaro" nos capítulos mc00 a mc13 → achado em portugues/mc02.txt linha 54
+- grep -n "Maria" nos capítulos mc00 a mc13 → achado em portugues/mc02.txt linha 54
+- grep -n "Judas" nos capítulos mc00 a mc13 → achado em portugues/mc03.txt linha 74
+- grep -n "alabastro" nos capítulos mc00 a mc13 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "nardo" nos capítulos mc00 a mc13 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "denários" nos capítulos mc00 a mc13 → achado em portugues/mc06.txt linha 259
+- grep -n "sinédoque" nos capítulos mc00 a mc13 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "zelota" nos capítulos mc00 a mc13 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "Mateus" nos capítulos mc00 a mc13 → achado em portugues/mc00.txt linha 21
+- grep -n "Lucas" nos capítulos mc00 a mc13 → achado em portugues/mc00.txt linha 8
+- grep -n "João" nos capítulos mc00 a mc13 → achado em portugues/mc00.txt linha 8
+- grep -n "Orígenes" nos capítulos mc00 a mc13 → achado em portugues/mc01.txt linha 46
+- grep -n "Babilônia" nos capítulos mc00 a mc13 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "umbrais" nos capítulos mc00 a mc13 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- Testemunhas de fontes/ (Arquivo, Vivès, Turim, Tesseract), só por texto e sem as imagens, consultadas para as formas suspeitas: «Et Judas Iscariotes unus de duodecim abiit ad summos» (Turim), «Quod autem dixit, Abiit» (Vivès), «hic aut illie» (só o Arquivo), «quod Evangelium praedicabitur» (Tesseract), «Vos putatis perditionem esse» (as quatro), «Nunc aspergamus librum» (Arquivo, Vivès, Tesseract), «ut Zaram ligemus» (Turim), «Pistica nardus» (Vivès), «Mariam bis hoc fecisse» (Arquivo e Turim), «sub numero plurali» (Vivès, Turim, Tesseract), «pertransierit» (Arquivo, Vivès, Turim). As outras frases das seções 1 a 3 não foram pesquisadas nas testemunhas.
+- Para as formas de indicação e os termos com «nenhum achado», não há precedente nos capítulos já traduzidos; ficam registrados em G quando são escolha minha.
+- Bíblia: nenhuma referência foi conferida contra um texto bíblico; as fontes de Parma as dão e a tradução as transcreve.
+- O Oxford 1841–45 (inglês) não foi consultado. Nenhuma tradução moderna foi consultada.
+
+### F. Para o diário oficial
+
+Capítulo 14 da Catena Aurea sobre Marcos (Parma, p. 419–429), parte 1 (seções 1 a 4): o complô dos sumos sacerdotes (Mc 14,1-2), a unção em Betânia (14,3-9) e a traição de Judas (14,10-11) e o preparo da Páscoa (14,12-16).
+
+Leituras pelo sentido (com o que cada testemunha traz):
+- «kt» (S3, Evangelho): Turim «Et»; lido «Et».
+- «Abiit?,» (S3, Beda): Vivès «Abiit,»; o «?» sai.
+- «illie» (S3, Jerônimo): só o Arquivo; lido «illic».
+- «Evangehum» (S2, Teofilato): Tesseract «Evangelium»; lido «Evangelium».
+- «sacerdotos» (S3, Beda): Vivès e Turim «sacerdotes» (D5).
+- «petioso» (S2, Agostinho): Vivès e Turim «pretioso» (D5).
+
+Pontuação: sai o «?» depois de «Abiit»; entra o «:» antes de «officium» (S2).
+
+### G. Perguntas ao revisor
+
+- mc14-G-01 | secao 1 trecho 1 (Jerônimo, no início do Comentário ao cap. 14): «coccum in manu nostra ut Zaram ligemus» — o latim não tem verbo para «coccum»; traduzi «e o escarlate em nossa mão para ligarmos Zara», sem verbo. «Nunc aspergamus» é subjuntivo exortativo: «Aspergiamos» (alternativa: «Aspergimos»).
+- mc14-G-02 | secao 1 trecho 3 (Jerônimo, pouco depois do início do Comentário ao cap. 14): «nos post biduum visitat, idest plenissima luna, aetate Christi perfecta» — o sentido é obscuro («post biduum» do Evangelho); traduzi literalmente.
+- mc14-G-03 | secao 2 trecho 4 (Teofilato, pouco depois do início do Comentário): «Adhuc autem si attendas, invenies has tres esse» — traduzi «Ainda mais, se atenderes, acharás que são três»; «Ainda mais» para «Adhuc autem»; alternativa: «Ademais».
+- mc14-G-04 | secao 3 evangelho: «kt Judas Iscariotes» e o «4» no fim — «kt» é resíduo de impressão, lido «Et» (o Turim traz «Et Judas Iscariotes unus de duodecim abiit ad summos»; Arquivo, Vivès e Tesseract: não achado nesta frase); traduzi «E Judas Iscariotes». O «4» no fim (numeral solto, do versículo seguinte) fica de fora; o medidor avisa «algarismos» (exame em D).
+- mc14-G-05 | secao 3 trecho 5 (Beda, sobre: Judas Iscariotes): «Quod autem dixit, Abiit?, ostendit» — o «?» depois de «Abiit» sai (fora de lugar); o Vivès traz «Abiit,»; Arquivo, Turim e Tesseract: não achado nesta frase.
+- mc14-G-06 | secao 3 trecho 9 (Jerônimo, sem indicação): «ut non vindicetur hic aut illie» — «illie» lido «illic»; só o Arquivo traz a frase; traduzi «aqui ou ali».
+- mc14-G-07 | secao 2 trecho 14 (Teofilato, ibid.): «Quasi diceret… officium sepulturae est» e «Evangehum» — o ponto e vírgula/dois-pontos antes de «officium» (Parma) → «:»; «Evangehum» lido «Evangelium» (Tesseract).
+- mc14-G-08 | indicações fora da tabela (formas que escolhi): «in princ. Comm. in cap. 14» → «no início do Comentário ao cap. 14»; «in princ. Comm. 14 cap. Marc.» → «no início do Comentário ao cap. 14 de Marcos»; «paul. a princ. Comm. in 14, cap.» → «pouco depois do início do Comentário ao cap. 14»; «paulo post princ. Comment.» → «pouco depois do início do Comentário»; «aliq. a princ. Comment.» → «um tanto depois do início do Comentário»; «non mul. remote a princ.» → «não muito longe do início»; «in ser. de Pass.» → «no sermão da Paixão»; «(tract. 25)» → «(tratado 25)»; «cap. 63 in Marc.» → «cap. 63 sobre Marcos». Não achei precedente em portugues/ para nenhuma dessas formas.
+- mc14-G-09 | secao 4 evangelho e trecho 1 (Evangelho; Crisóstomo): «Ubi est refectio mea» — «refectio» é «refeição» (e não «sala»); alternativa: «sala de refeição», que o latim não traz. «dicite domino domus, quia Magister dicit» — «quia» recitativo não traduzido (alternativa: «que o Mestre diz»).
+- mc14-G-10 | secao 4 trecho 8 (Crisóstomo, no sermão da Paixão): «et sic fecit eum requiescere» — «eum» (masculino) refere-se a «legi»/«eam» (a lei, feminino); o Arquivo, o Vivès e o Tesseract trazem «eum»; traduzi «o fez descansar» sem corrigir. «jpse prius eam complevit» — «jpse» lido «ipse» (Arquivo e Vivès «ipse»).
+- mc14-G-11 | secao 4 trecho 8 (Crisóstomo): «Non illud quod nostrum, sed interim Judaeorum; illud autem quod nostrum est…» — elíptico e sem sujeito explícito; traduzi «Não aquilo que é nosso, mas por ora dos judeus; aquilo, porém, que é nosso…» sem acrescentar o substantivo (a Páscoa).
+- mc14-G-12 | secao 4 trecho 9 e 10 (Jerônimo e Beda, sem indicação): os dois trechos são elípticos («homo occurrens populus primitivus est; amphora aquae lex litterae»); o português põe «é» e a vírgula no lugar do verbo omitido, só onde o latim o dispensa em frases paralelas; nada foi acrescentado.
+- mc14-G-13 | secao 4 trecho 13 (Beda, sobre: Vos mostrará um cenáculo): «cumque suae mentis hospitio suscipere quaerentibus» — D5, certo: «cumque» → «eumque» (Vivès «eumque»); traduzi «e que procuram recebê-lo na hospedagem da sua mente»; o Arquivo traz «cumque».
+- mc14-G-14 | indicações da seção 4 fora da tabela: «cap. 44, super Et prima die azymorum» → «cap. 44, sobre: E no primeiro dia dos ázimos»; «(super Quo vis eamus?)» → «sobre: Aonde queres que vamos?»; «in serm. Pass.» → «no sermão da Paixão»; «de cons. Evang. (lib. 2, cap. 80)» → «Harmonia dos evangelistas, liv. 2, cap. 80». Não achei precedente em portugues/.
+
+### H. Entrega
+
+- `medir-rascunho mc14`: 0 erros e 4 avisos (secao 3 evangelho: razao; secao 3 evangelho: algarismos; secao 4 trecho 10: razao; secao 4 trecho 11: razao), todos com exame na especificação.
+- `verificar-espec mc14`: 0 problemas (10 dúvidas, 3 erros de Parma, 0 mudanças da segunda leitura, 4 exames).
+- `verificar-diario mc14`: 0 citações fora dos textos (76 linhas de log).
+- Testes: `node --test "ferramentas/testes/*.test.mjs"` → 876 aprovados, 0 falhas.
+- Só escrevi em `oficina/` (rascunhos/mc14.txt, especificacoes/mc14.json e este diário). Não toquei em latim/, fontes/, portugues/, revisao/, revisao-traducao/ nem nos documentos do projeto.
+- Commit de entrega: ver a mensagem do commit «Catena 2-03 (oficina): mc14 entregue (ciclo 4)».
+Entregue para revisão.
