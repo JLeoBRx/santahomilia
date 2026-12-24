@@ -5112,3 +5112,205 @@ Pontuação: entram na tradução o ponto antes de «Licet» (S2) e o ponto ante
 - Só escrevi em `oficina/` (rascunhos/mc12.txt, especificacoes/mc12.json e este diário). Não toquei em latim/, fontes/, portugues/, revisao/, revisao-traducao/ nem nos documentos do projeto.
 - Commit de entrega: ver a mensagem do commit «Catena 2-03 (oficina): mc12 entregue (ciclo 4)».
 Entregue para revisão.
+
+## mc13 — capítulo 13 (ciclo 4)
+
+### A. Ficha
+
+- capítulo 13, Parma p. 413–418; 7 seções (Mc 13,1-2; 13,3-8; 13,9-13; 13,14-20; 13,21-27; 13,28-31; 13,32-37); 90 blocos de texto: 7 Evangelhos, 77 trechos e 6 ligações.
+- Entrega completa: as sete seções foram traduzidas na ordem, em um só commit.
+- Latim de trabalho como está depois da tarefa 1-07; o erro de impressão de Parma do capítulo está em revisao/erros-de-parma.tsv (D5) e é registrado na especificação e no log.
+- Regras aplicadas: as lições do piloto, do ciclo 1, do mc02, do ciclo 2 e do ciclo 3; os textos fechados de mc00 a mc10 em portugues/ serviram de precedente.
+- O Oxford 1841–45 (inglês) não foi consultado; nenhuma tradução moderna foi consultada.
+
+### B. Log, seção a seção
+
+#### Seção 1 (Mc 13,1-2)
+
+- mc13-s1-01 | vocabulário | LA: «quales lapides, et quales structurae» | PT: «que pedras e que construções» | «structurae» → «construções»; «lapides» → «pedras». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc13-s1-02 | vocabulário | LA: «Vides has magnas aedificationes» | PT: «Vês estes grandes edifícios» | «aedificationes» → «edifícios». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc13-s1-03 | vocabulário | LA: «orbe» | PT: «orbe» | «orbis» → «orbe» (portugues/mc01 a mc09). | precedente: portugues/mc01 a mc09 («orbe») | confiança: alta
+- mc13-s1-04 | vocabulário | LA: «quod Elius Adrianus» | PT: «Élio Adriano» | «Elius Adrianus» → «Élio Adriano»; sem precedente em portugues/. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc13-s1-05 | indicação | LA: «(capit. 43, in Marc.).» | PT: «cap. 43 sobre Marcos» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 43 sobre Marcos" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s1-06 | indicação | LA: «(in princ. Commen. in 12, cap.).» | PT: «no início do Comentário ao cap. 12» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: mc12 (conferido: grep -n "no início do Comentário ao cap. 12" oficina/rascunhos/mc12.txt → linha 17) | confiança: média
+- mc13-s1-07 | indicação | LA: «(ubi supra).» | PT: «no lugar citado» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: mc01 (conferido: grep -n "no lugar citado" portugues/mc01.txt → linha 45) | confiança: média
+- mc13-s1-08 | indicação | LA: «(Marc. 13, in princ. Comm.).» | PT: «Mc 13, no início do Comentário» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Mc 13, no início do Comentário" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+
+#### Seção 2 (Mc 13,3-8)
+
+- mc13-s2-01 | vocabulário | LA: «excidium» | PT: «excídio» | «excidium» → «excídio» (lição do ciclo 1); sem precedente em portugues/. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc13-s2-02 | vocabulário | LA: «opiniones bellorum» | PT: «rumores de guerras» | «opiniones» → «rumores»; o Evangelho e o trecho de Beda usam a mesma palavra. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc13-s2-03 | vocabulário | LA: «virtus Dei» | PT: «poder de Deus» | Simão Mago: «virtus Dei» → «poder de Deus» (G:virtus); o mesmo em «virtutes» angélicas (S5), onde fica «virtudes». | precedente: nenhum (conferido: grep -n "virtus" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s2-04 | leitura pelo sentido | LA: «nec hostium, nec seditiones civium cessaverunt» | PT: «não cessaram nem as dos inimigos nem as sedições dos cidadãos» | «hostium» está sem substantivo; traduzi «as dos inimigos» (retomando as guerras do contexto) e não acrescentei nenhuma palavra; ver G. Só o Turim traz esta frase; Arquivo, Vivès e Tesseract: não achado. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc13-s2-05 | leitura pelo sentido | LA: «Initium dolorum haec» | PT: «Estas coisas são o princípio das dores» | o latim não tem verbo; o «são» é exigido pelo português; ver G. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc13-s2-06 | indicação | LA: «(non remote a princ. cap. 13).» | PT: «não longe do início do cap. 13» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "não longe do início do cap. 13" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s2-07 | indicação | LA: «(epist. 80 ad Hesychium par. ante med.).» | PT: «Carta 80, a Hesíquio, pouco antes do meio» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Carta 80, a Hesíquio, pouco antes do meio" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s2-08 | indicação | LA: «(cap. 13 in Marc. prope princ.).» | PT: «cap. 13 sobre Marcos, perto do início» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "cap. 13 sobre Marcos, perto do início" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s2-09 | indicação | LA: «(super Videte ne quis vos seducat).» | PT: «sobre: Vede que ninguém vos seduza» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Vede que ninguém vos seduza" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s2-10 | indicação | LA: «(super Multi venient in nomine meo).» | PT: «sobre: Muitos virão em meu nome» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Muitos virão em meu nome" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s2-11 | indicação | LA: «(super Exurget gens contra gentem).» | PT: «sobre: Levantar-se-á nação contra nação» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Levantar-se-á nação contra nação" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+
+#### Seção 3 (Mc 13,9-13)
+
+- mc13-s3-01 | leitura pelo sentido | LA: «oriri. quia enim audierant» | PT: «porque tinham ouvido, com efeito» | o ponto antes de «quia» (minúscula) sai; o Arquivo e o Tesseract trazem a mesma pontuação; ver G. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc13-s3-02 | indicação | LA: «(super Videte vosmetipsos).» | PT: «sobre: Olhai por vós mesmos» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Olhai por vós mesmos" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s3-03 | indicação | LA: «(super Cavete vobis).» | PT: «sobre: Guardai-vos» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: mc08 (conferido: grep -n "sobre: Guardai-vos" portugues/mc08.txt → linha 117) | confiança: média
+- mc13-s3-04 | indicação | LA: «de cons. Evang. (lib. 2, cap. 78).» | PT: «Harmonia dos evangelistas, liv. 2, cap. 78» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Harmonia dos evangelistas, liv. 2, cap. 78" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s3-05 | indicação | LA: «(super illud, In omnes gentes primum oportet praedicari).» | PT: «sobre o passo: A todas as nações é preciso primeiro que se pregue» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre o passo: A todas as nações é preciso primeiro que se pregue" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s3-06 | indicação | LA: «(super Cum duxerint vos, tradentes.).» | PT: «sobre: Quando vos levarem, entregando-vos» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Quando vos levarem, entregando-vos" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s3-07 | indicação | LA: «super Traditurus est frater fratrem in mortem).» | PT: «sobre: Entregará o irmão o irmão à morte» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Entregará o irmão o irmão à morte" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s3-08 | indicação | LA: «(ibidem).» | PT: «no mesmo lugar» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: mc01 (conferido: grep -n "no mesmo lugar" portugues/mc01.txt → linha 57) | confiança: média
+
+#### Seção 4 (Mc 13,14-20)
+
+- mc13-s4-01 | vocabulário | LA: «virtutum culmen» | PT: «cume das virtudes» | «virtutum» → «virtudes» (as virtudes que se praticam). | precedente: nenhum (conferido: grep -n "virtus" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s4-02 | leitura pelo sentido | LA: «contigereut» | PT: «haviam de acontecer» | D5, provável: «contigereut» → «contigerent» (Vivès «contigerent», Turim «contigerunt»); o Arquivo e o Tesseract: não achado nesta frase; ver G. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc13-s4-03 | vocabulário | LA: «Quarum scilicet uteri» | PT: «Daquelas, a saber, cujo ventre» | «Quarum» genitivo relativo; Arquivo, Vivès e Tesseract trazem a mesma frase. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc13-s4-04 | indicação | LA: «de cons. Evang. (lib. 2, cap. 67).» | PT: «Harmonia dos evangelistas, liv. 2, cap. 67» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: mc11 (conferido: grep -n "Harmonia dos evangelistas, liv. 2, cap. 67" oficina/rascunhos/mc11.txt → linha 184) | confiança: média
+- mc13-s4-05 | indicação | LA: «(super Cum videritis abominationem).» | PT: «sobre: Quando virdes a abominação» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Quando virdes a abominação" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s4-06 | indicação | LA: «ad Hesychium (epist. 2, quae est 80).» | PT: «a Hesíquio (carta 2, que é a 80)» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "a Hesíquio (carta 2, que é a 80)" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s4-07 | indicação | LA: «(super Tunc qui in Judaea sunt).» | PT: «sobre: Então os que estão na Judeia» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Então os que estão na Judeia" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s4-08 | indicação | LA: «(ibid.).» | PT: «no mesmo lugar» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: mc01 (conferido: grep -n "no mesmo lugar" portugues/mc01.txt → linha 57) | confiança: média
+- mc13-s4-09 | indicação | LA: «(super Vae autem praegnantibus).» | PT: «sobre: Ai, porém, das grávidas» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Ai, porém, das grávidas" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s4-10 | indicação | LA: «ad Hesychium (epist. 2. ubi supra).» | PT: «a Hesíquio (carta 2, no lugar citado)» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "a Hesíquio (carta 2, no lugar citado)" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s4-11 | indicação | LA: «(super Et nisi breviasset Dominus dies).» | PT: «sobre: E se o Senhor não tivesse abreviado os dias» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: E se o Senhor não tivesse abreviado os dias" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s4-12 | indicação | LA: «ad Hesychium (epist. 2, ubi supra).» | PT: «a Hesíquio (carta 2, no lugar citado)» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "a Hesíquio (carta 2, no lugar citado)" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s4-13 | indicação | LA: «(super Erunt dies illi tribulationis).» | PT: «sobre: Serão aqueles dias de tribulação» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Serão aqueles dias de tribulação" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s4-14 | indicação | LA: «(non procul a princ. Comm. in 13 cap. Marc.).» | PT: «não longe do início do Comentário ao cap. 13 de Marcos» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "não longe do início do Comentário ao cap. 13 de Marcos" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s4-15 | indicação | LA: «(super Orate ne fuga vestra fiat).» | PT: «sobre: Orai para que a vossa fuga não aconteça» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Orai para que a vossa fuga não aconteça" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+
+#### Seção 5 (Mc 13,21-27)
+
+- mc13-s5-01 | leitura pelo sentido | LA: «indeterminate vel indistinete» | PT: «indeterminado ou indistinto» | «indistinete» lido «indistincte»; o Turim e o Tesseract trazem «indistinete»; Arquivo e Vivès: não achado; ver G. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc13-s5-02 | leitura pelo sentido | LA: «secundum id qvod in forma Dei» | PT: «segundo o que está na forma de Deus» | «qvod» lido «quod»; nenhuma testemunha foi achada com esta frase; ver G. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc13-s5-03 | vocabulário | LA: «Egrediuntur namque Angeli» | PT: «Saem, com efeito, os anjos» | «Angeli» → «anjos» minúsculo (TRADUCAO.md); o Vivès traz a frase. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc13-s5-04 | vocabulário | LA: «Quid virgula deserti patitur» | PT: «Que sofre a varinha do deserto» | «virgula» → «varinha»; «tabulae» → «tábuas»; sem precedente em portugues/. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc13-s5-05 | indicação | LA: «(super Tunc si quis vobis dixerit).» | PT: «sobre: E então, se alguém vos disser» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: E então, se alguém vos disser" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s5-06 | indicação | LA: «20 de Civit. Dei (cap. 19).» | PT: «20 da Cidade de Deus (cap. 19)» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "20 da Cidade de Deus (cap. 19)" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s5-07 | indicação | LA: «super Ezech. (homil. 9).» | PT: «sobre Ezequiel (hom. 9)» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre Ezequiel (hom. 9)" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s5-08 | indicação | LA: «(super Si quis vobis dixerit).» | PT: «sobre: Se alguém vos disser» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Se alguém vos disser" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s5-09 | indicação | LA: «ad plebem Hippon. (epist. 137).» | PT: «ao povo de Hipona (carta 137)» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "ao povo de Hipona (carta 137)" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s5-10 | indicação | LA: «(super Tunc sol obscurabitur).» | PT: «sobre: Então o sol se obscurecerá» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Então o sol se obscurecerá" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s5-11 | indicação | LA: «(super iisdem verbis).» | PT: «sobre as mesmas palavras» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: mc11 (conferido: grep -n "sobre as mesmas palavras" oficina/rascunhos/mc11.txt → linha 233) | confiança: média
+- mc13-s5-12 | indicação | LA: «(super Tunc virtutes quae sunt in caelo).» | PT: «sobre: Então as virtudes que estão no céu» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Então as virtudes que estão no céu" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s5-13 | indicação | LA: «ad Hesychium (epist. 80, in ord. epist.).» | PT: «a Hesíquio (carta 80, na ordem das cartas)» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "a Hesíquio (carta 80, na ordem das cartas)" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s5-14 | indicação | LA: «(super Tunc videbunt Filium hominis).» | PT: «sobre: Então verão o Filho do homem» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Então verão o Filho do homem" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s5-15 | indicação | LA: «de Trinit. (cap. 13).» | PT: «A Trindade (cap. 13)» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "A Trindade (cap. 13)" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s5-16 | indicação | LA: «(super Tunc mittet Angelos suos.).» | PT: «sobre: Então enviará os seus anjos» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Então enviará os seus anjos" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+
+#### Seção 6 (Mc 13,28-31)
+
+- mc13-s6-01 | vocabulário | LA: «Nomine generationis» | PT: «Com o nome de geração» | «generatio» → «geração» (portugues/mc08, mc09). | precedente: portugues/mc08 e mc09 («geração») | confiança: média
+- mc13-s6-02 | indicação | LA: «(super A ficu discite parabolam).» | PT: «sobre: Da figueira aprendei a parábola» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Da figueira aprendei a parábola" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s6-03 | indicação | LA: «ad Hesychium (epist. 2, in ord. est 53).» | PT: «a Hesíquio (carta 2, na ordem é a 53)» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "a Hesíquio (carta 2, na ordem é a 53)" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s6-04 | indicação | LA: «(Marc. 13 a medio Comment.).» | PT: «Mc 13, a partir do meio do Comentário» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Mc 13, a partir do meio do Comentário" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s6-05 | indicação | LA: «(super Non transibit generatio haec).» | PT: «sobre: Não passará esta geração» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Não passará esta geração" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+
+#### Seção 7 (Mc 13,32-37)
+
+- mc13-s7-01 | leitura pelo sentido | LA: «Nune vero sapientius egit» | PT: «Agora, porém, agiu mais sabiamente» | «Nune» lido «Nunc»; só o Tesseract traz esta frase; ver G. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc13-s7-02 | leitura pelo sentido | LA: «Humanae naturae quod agere definiunt» | PT: «Da natureza humana, o que determinam fazer» | a frase é elíptica; o Arquivo e o Tesseract trazem esta forma; ver G. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc13-s7-03 | vocabulário | LA: «Ignoratio autem diei» | PT: «A ignorância do dia» | «Ignoratio» (nominativo, no Turim «Ignoratio») → «ignorância». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc13-s7-04 | vocabulário | LA: «non longe a fine» | PT: «não longe do fim» | «non longe a fine» → «não longe do fim» (forma de «non remote a fine» na tabela do TRADUCAO.md). | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc13-s7-05 | vocabulário | LA: «imbaptizatus pertranseat» | PT: «que passe sem batismo» | «imbaptizatus» → «sem batismo»; sem precedente. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc13-s7-06 | indicação | LA: «(super De die autem illa nemo scit).» | PT: «sobre: Daquele dia, porém, ninguém sabe» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Daquele dia, porém, ninguém sabe" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s7-07 | indicação | LA: «lib. 9. de Trinitate (non longe a fine).» | PT: «A Trindade, liv. 9 (não longe do fim)» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "A Trindade, liv. 9 (não longe do fim)" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s7-08 | indicação | LA: «(super Vigilate et orate).» | PT: «sobre: Vigiai e orai» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Vigiai e orai" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s7-09 | indicação | LA: «(par. ante finem Comm.)» | PT: «pouco antes do fim do Comentário» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: mc01 (conferido: grep -n "pouco antes do fim do Comentário" portugues/mc01.txt → linha 491) | confiança: média
+- mc13-s7-10 | indicação | LA: «(ante finem Comm.).» | PT: «antes do fim do Comentário» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: mc01 (conferido: grep -n "antes do fim do Comentário" portugues/mc01.txt → linha 491) | confiança: média
+- mc13-s7-11 | indicação | LA: «in hom. (9 in Evang.).» | PT: «nas homilias (9 sobre os Evangelhos)» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "nas homilias (9 sobre os Evangelhos)" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s7-12 | indicação | LA: «(par. a fine Comment.).» | PT: «pouco antes do fim do Comentário» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: mc01 (conferido: grep -n "pouco antes do fim do Comentário" portugues/mc01.txt → linha 491) | confiança: média
+- mc13-s7-13 | indicação | LA: «(in fine Comm. in 13 cap. Marc.).» | PT: «no fim do Comentário ao cap. 13 de Marcos» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "no fim do Comentário ao cap. 13 de Marcos" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc13-s7-14 | indicação | LA: «ad Hesychium (epist. 80).» | PT: «a Hesíquio (carta 80)» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "a Hesíquio (carta 80)" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+
+### C. Segunda leitura
+
+- Seção 1: 12 frases no latim, 12 na tradução.
+- Seção 2: 23 frases no latim, 23 na tradução.
+- Seção 3: 27 frases no latim, 27 na tradução.
+- Seção 4: 44 frases no latim, 44 na tradução.
+- Seção 5: 41 frases no latim, 41 na tradução.
+- Seção 6: 30 frases no latim, 30 na tradução.
+- Seção 7: 46 frases no latim, 47 na tradução.
+- Reli todos os blocos ao lado do latim, depois do rascunho completo. Nada foi omitido nem acrescentado; cada bloco tem o mesmo número de linhas.
+- Mudanças da segunda leitura: nenhuma além das já registradas no rascunho; os trechos das sete seções foram relidos ao lado do latim depois da medida, e as indicações foram conferidas uma a uma no cabeçalho de cada bloco.
+
+### D. Medida e avisos
+
+```
+== mc13: 90 blocos de texto; erros 0; avisos 1
+AVISO secao 7 trecho 2: fórmula — «Sequitur» → «Segue-se» (1 no latim, 0 na tradução)
+```
+
+- secao 7 trecho 2: fórmula: «sequitur» não é fórmula de ligação aqui: é o verbo da frase de Hilário («et sequitur gerendi cognitio voluntatem agendi»), traduzido «a ciência de executar segue a vontade de agir».
+
+### E. Precedentes conferidos
+
+- grep -n "Jerusalém" nos capítulos mc00 a mc12 → achado em portugues/mc01.txt linha 61
+- grep -n "monte das Oliveiras" nos capítulos mc00 a mc12 → achado em portugues/mc10.txt linha 388
+- grep -n "excídio" nos capítulos mc00 a mc12 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "orbe" nos capítulos mc00 a mc12 → achado em portugues/mc01.txt linha 394
+- grep -n "Macabeus" nos capítulos mc00 a mc12 → achado em portugues/mc02.txt linha 195
+- grep -n "Esdras" nos capítulos mc00 a mc12 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "Zorobabel" nos capítulos mc00 a mc12 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "Josefo" nos capítulos mc00 a mc12 → achado em portugues/mc06.txt linha 203
+- grep -n "Simão Mago" nos capítulos mc00 a mc12 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "Samaria" nos capítulos mc00 a mc12 → achado em portugues/mc06.txt linha 203
+- grep -n "Atos dos Apóstolos" nos capítulos mc00 a mc12 → achado em portugues/mc03.txt linha 134
+- grep -n "abominação" nos capítulos mc00 a mc12 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "Anticristo" nos capítulos mc00 a mc12 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "figueira" nos capítulos mc00 a mc12 → achado em oficina/rascunhos/mc11.txt linha 118
+- grep -n "Pela" nos capítulos mc00 a mc12 → achado em portugues/mc02.txt linha 170
+- grep -n "Agripa" nos capítulos mc00 a mc12 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "Gedeão" nos capítulos mc00 a mc12 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "Daniel" nos capítulos mc00 a mc12 → achado em oficina/rascunhos/mc12.txt linha 39
+- grep -n "Apocalipse" nos capítulos mc00 a mc12 → achado em portugues/mc04.txt linha 69
+- grep -n "Hesíquio" nos capítulos mc00 a mc12 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "Hipona" nos capítulos mc00 a mc12 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "romanos" nos capítulos mc00 a mc12 → achado em portugues/mc06.txt linha 101
+- grep -n "heresiarcas" nos capítulos mc00 a mc12 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "judaísmo" nos capítulos mc00 a mc12 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- Testemunhas de fontes/ (Arquivo, Vivès, Turim, Tesseract), só por texto e sem as imagens, consultadas para as formas suspeitas: «nec hostium, nec seditiones civium cessaverunt» (só o Turim), «indeterminate vel indistinete» (Turim e Tesseract), «Ita ut etiam fideles seducant» (Tesseract), «secundum id qvod in forma» (nenhuma testemunha foi achada), «Transient autem caelum et terra» (Arquivo e Tesseract), «Nune vero sapientius» (Tesseract), «contigereut» (nenhuma testemunha foi achada nesta forma; as edições do aparelho do D5 trazem «contigerent» e «contigerunt»), «oriri. quia enim» (Arquivo e Tesseract), «Quarum scilicet uteri» (Arquivo, Vivès e Tesseract), «Egrediuntur namque» (Vivès), «Humanae naturae quod agere» (Arquivo e Tesseract), «Ignoratio autem diei» (Turim), «Nomine generationis» (Vivès e Turim), «quorum primus est Simon Magus» (Arquivo e Tesseract), «retorquebant» (Arquivo, Vivès e Tesseract). As outras frases do capítulo não foram pesquisadas nas testemunhas.
+- Para as formas de indicação e os termos com «nenhum achado», não há precedente nos capítulos já traduzidos; ficam registrados em G quando são escolha minha.
+- Bíblia: nenhuma referência foi conferida contra um texto bíblico; as fontes de Parma as dão e a tradução as transcreve.
+- O Oxford 1841–45 (inglês) não foi consultado. Nenhuma tradução moderna foi consultada.
+
+### F. Para o diário oficial
+
+Capítulo 13 da Catena Aurea sobre Marcos (Parma, p. 413–418): a destruição do templo (Mc 13,1-2), os sinais do fim (13,3-8), as perseguições (13,9-13), a abominação da desolação e a grande tribulação (13,14-20), os falsos cristos e a vinda do Filho do homem (13,21-27), a figueira (13,28-31) e a vigilância (13,32-37). Os trechos são de Jerônimo, Beda, Teofilato, Agostinho, Hilário, Gregório e a Glosa.
+
+Leituras pelo sentido (com o que cada testemunha traz):
+- «contigereut» (S4, Glosa): Vivès «contigerent», Turim «contigerunt»; lido «contigerent» (D5).
+- «indistinete» (S5, Teofilato): Turim e Tesseract; lido «indistincte».
+- «qvod» (S5, Agostinho): nenhuma testemunha foi achada; lido «quod».
+- «Nune» (S7, Teofilato): Tesseract; lido «Nunc».
+
+Pontuação: sai o ponto antes de «quia» (minúscula) em S3, Glosa; as vírgulas entre sujeito e verbo ficaram fora.
+
+### G. Perguntas ao revisor
+
+- mc13-G-01 | secao 1 trecho 2 (Teofilato, no início do Comentário ao cap. 12): a indicação latina «in princ. Commen. in 12, cap.» traz «12» dentro do capítulo 13; traduzi «no início do Comentário ao cap. 12» como está, sem corrigir. Pergunta: «12» é erro de impressão para «13»? Nenhuma testemunha foi consultada para a indicação.
+- mc13-G-02 | secao 2 trecho 4 (Beda, sobre: Vede que ninguém vos seduza): «nec hostium, nec seditiones civium cessaverunt» — «hostium» (genitivo plural) não tem substantivo; traduzi «nem as dos inimigos nem as sedições dos cidadãos», sem acrescentar substantivo. Só o Turim traz a frase («nec hostium, nec seditiones civium cessaverunt»); Arquivo, Vivès e Tesseract: não achado. Alternativa: «nem as [guerras] dos inimigos», se o revisor admitir a palavra entre colchetes; não a pus.
+- mc13-G-03 | secao 2 evangelho e trecho 6 (Beda): «Initium dolorum haec» — o latim não tem verbo; o português pede «são»; traduzi «Estas coisas são o princípio das dores». Alternativa: «Princípio das dores, estas coisas.»
+- mc13-G-04 | secao 2 trecho 8 (Beda, sobre: Muitos virão em meu nome): «Haec est virtus Dei quae vocatur magna» (Atos 8) — «virtus» → «poder» (o sentido de «dynamis» em At 8,10; G:virtus). Alternativa: «virtude de Deus».
+- mc13-G-05 | secao 5 trecho 1 (Teofilato, sobre: E então, se alguém vos disser): «indeterminate vel indistinete» — «indistinete» lido «indistincte». Turim «indistinete» e Tesseract «indistinete» (Arquivo e Vivès: não achado); traduzi «indistinto».
+- mc13-G-06 | secao 5 trecho 2 (Agostinho, 20 da Cidade de Deus, cap. 19): a indicação é «20 de Civit. Dei (cap. 19)»; fora da tabela exatamente, escolhi «20 da Cidade de Deus (cap. 19)» com «20» como o livro. Pergunta: prefere «A Cidade de Deus, liv. 20, cap. 19»? Mantive a forma curta do latim.
+- mc13-G-07 | secao 5 trecho 13 (Agostinho, A Trindade, cap. 13): «secundum id qvod in forma Dei» — «qvod» lido «quod»; nenhuma testemunha (Arquivo, Vivès, Turim, Tesseract) foi achada com esta frase; o latim do arquivo guarda «qvod».
+- mc13-G-08 | secao 7 trecho 1 (Teofilato, sobre: Daquele dia, porém, ninguém sabe): «Nune vero sapientius egit» — «Nune» lido «Nunc»; só o Tesseract traz a frase; Arquivo, Vivès e Turim: não achado.
+- mc13-G-09 | secao 7 trecho 2 (Hilário, A Trindade, liv. 9, não longe do fim): o trecho é muito longo e elíptico; «Humanae naturae quod agere definiunt» traduzi «Da natureza humana, o que determinam fazer»; «Ignoratio» (e não «Ignorantia») ficou «ignorância». Lido ao lado do latim; passagens obscuras ficaram literais.
+- mc13-G-10 | secao 4 trecho 1 (Glosa): «quae circa ipsam civitatis destructionem contigereut» — D5, provável: «contigereut» → «contigerent»; Vivès «contigerent», Turim «contigerunt»; a tradução usa «haviam de acontecer», que traduz «contigerent»; alternativa com «contigerunt»: «aconteceram».
+- mc13-G-11 | secao 4 trecho 8 (Beda, sobre: Então os que estão na Judeia): «sub tutela Agrippae regis Judaeorum» — Pella → «Pela» (sem precedente); o nome do rei, «Agrippae» → «Agripa». Alternativa: «Pella».
+- mc13-G-12 | secao 4 trechos 2 e 9 (Beda): «Quarum scilicet uteri vel manus filiorum sarcina praegravatae, fugae necessitatem non minime impediant» — «non minime» (duplo) lido como «não minimamente»; Arquivo, Vivès e Tesseract trazem a frase. Alternativa: «não menos».
+- mc13-G-13 | secao 3 trecho 5 (Glosa): «oriri. quia enim audierant» — o ponto antes de «quia» (minúscula) fica fora; Arquivo e Tesseract trazem o mesmo ponto; traduzi «porque tinham ouvido, com efeito».
+- mc13-G-14 | indicações fora da tabela (formas que escolhi): «in princ. Commen. in 12, cap.» → «no início do Comentário ao cap. 12»; «Marc. 13 in princ. Comm.» → «Mc 13, no início do Comentário»; «non remote a princ. cap. 13» → «não longe do início do cap. 13»; «par. ante med.» → «pouco antes do meio»; «par. ante finem Comm.» → «pouco antes do fim do Comentário»; «ante finem Comm.» → «antes do fim do Comentário»; «in fine Comm. in 13 cap. Marc.» → «no fim do Comentário ao cap. 13 de Marcos»; «non procul a princ. Comm. in 13 cap. Marc.» → «não longe do início do Comentário ao cap. 13 de Marcos»; «ad plebem Hippon.» → «ao povo de Hipona»; «ad Hesychium (epist. …)» → «a Hesíquio (carta …)». Não achei precedente em portugues/ para nenhuma dessas formas.
+- mc13-G-15 | maiúsculas (lição do TRADUCAO.md): «anjos», «apóstolos», «profetas» e «cristos» ficaram com minúscula; «Anticristo» com maiúscula (nome do ser, sem precedente em portugues/); «Igreja» e «Evangelho» com maiúscula.
+
+### H. Entrega
+
+- `medir-rascunho mc13`: 0 erros e 1 avisos (secao 7 trecho 2: fórmula), todos com exame na especificação.
+- `verificar-espec mc13`: 0 problemas (8 dúvidas, 1 erros de Parma, 0 mudanças da segunda leitura, 1 exames).
+- `verificar-diario mc13`: 0 citações fora dos textos (77 linhas de log).
+- Testes: `node --test "ferramentas/testes/*.test.mjs"` → 876 aprovados, 0 falhas.
+- Só escrevi em `oficina/` (rascunhos/mc13.txt, especificacoes/mc13.json e este diário). Não toquei em latim/, fontes/, portugues/, revisao/, revisao-traducao/ nem nos documentos do projeto.
+- Commit de entrega: ver a mensagem do commit «Catena 2-03 (oficina): mc13 entregue (ciclo 4)».
+Entregue para revisão.

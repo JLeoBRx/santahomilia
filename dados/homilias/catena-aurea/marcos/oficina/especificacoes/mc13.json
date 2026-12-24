@@ -1,0 +1,66 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "secao 2 trecho 4",
+   "latim": "nec hostium, nec seditiones civium cessaverunt",
+   "traducao": "não cessaram nem as dos inimigos nem as sedições dos cidadãos",
+   "nota": "«hostium» está sem substantivo; traduzi «as dos inimigos» (retomando as guerras do contexto) e não acrescentei nenhuma palavra; ver G. Só o Turim traz esta frase; Arquivo, Vivès e Tesseract: não achado."
+  },
+  {
+   "bloco": "secao 2 evangelho",
+   "latim": "Initium dolorum haec",
+   "traducao": "Estas coisas são o princípio das dores",
+   "nota": "o latim não tem verbo; o «são» é exigido pelo português; ver G."
+  },
+  {
+   "bloco": "secao 3 trecho 5",
+   "latim": "oriri. quia enim audierant",
+   "traducao": "porque tinham ouvido, com efeito",
+   "nota": "o ponto antes de «quia» (minúscula) sai; o Arquivo e o Tesseract trazem a mesma pontuação; ver G."
+  },
+  {
+   "bloco": "secao 4 trecho 1",
+   "latim": "contigereut",
+   "traducao": "haviam de acontecer",
+   "nota": "D5, provável: «contigereut» → «contigerent» (Vivès «contigerent», Turim «contigerunt»); o Arquivo e o Tesseract: não achado nesta frase; ver G."
+  },
+  {
+   "bloco": "secao 5 trecho 1",
+   "latim": "indeterminate vel indistinete",
+   "traducao": "indeterminado ou indistinto",
+   "nota": "«indistinete» lido «indistincte»; o Turim e o Tesseract trazem «indistinete»; Arquivo e Vivès: não achado; ver G."
+  },
+  {
+   "bloco": "secao 5 trecho 13",
+   "latim": "secundum id qvod in forma Dei",
+   "traducao": "segundo o que está na forma de Deus",
+   "nota": "«qvod» lido «quod»; nenhuma testemunha foi achada com esta frase; ver G."
+  },
+  {
+   "bloco": "secao 7 trecho 1",
+   "latim": "Nune vero sapientius egit",
+   "traducao": "Agora, porém, agiu mais sabiamente",
+   "nota": "«Nune» lido «Nunc»; só o Tesseract traz esta frase; ver G."
+  },
+  {
+   "bloco": "secao 7 trecho 2",
+   "latim": "Humanae naturae quod agere definiunt",
+   "traducao": "Da natureza humana, o que determinam fazer",
+   "nota": "a frase é elíptica; o Arquivo e o Tesseract trazem esta forma; ver G."
+  }
+ ],
+ "erros_de_parma": [
+  {
+   "chave": "l431:1141:2345",
+   "bloco": "secao 4 trecho 1",
+   "parma": "contigereut",
+   "le": "contigerent",
+   "traducao": "em torno da própria destruição da cidade",
+   "nota": "«contigereut» → «contigerent» (D5, provável; Vivès «contigerent», Turim «contigerunt»): «as que haviam de acontecer em torno da própria destruição da cidade»."
+  }
+ ],
+ "exames": {
+  "secao 7 trecho 2: fórmula": "«sequitur» não é fórmula de ligação aqui: é o verbo da frase de Hilário («et sequitur gerendi cognitio voluntatem agendi»), traduzido «a ciência de executar segue a vontade de agir»."
+ }
+}
