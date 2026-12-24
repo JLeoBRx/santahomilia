@@ -5,7 +5,7 @@
  "data": "2026-12-24",
  "original": "latim/mc01.txt",
  "traducao": "portugues/mc01.txt",
- "sha256_original": "a1634a49fb5a1ea0c1730faaf7aa6196d89d60c134e18824e06abc17235f8d0b",
+ "sha256_original": "79c8662e2ab6301729d2751e3fc58a2ddf705a553916891797fcfe80f26fedf7",
  "sha256_traducao": "7c67c8fe71b279f9eb19736a509e4467418cf853b42404305e4b3e556d377a1f",
  "blocos_conferidos": [
   "secao 1 evangelho",
@@ -995,9 +995,9 @@
   },
   {
    "bloco": "secao 4 trecho 11",
-   "latim": "Nos quoque vox eadem docuit aquam ablutionis, et Spiritum sanctificationis Dei posse filios effici",
+   "latim": "Nos quoque vox eadem docuit per aquam ablutionis, et Spiritum sanctificationis Dei posse filios effici",
    "traducao": "A nós também a mesma voz ensinou que pela água da ablução, e pelo Espírito da santificação, nos podemos tornar filhos de Deus",
-   "nota": "Os acusativos «aquam … Spiritum» lidos como instrumento («pela … pelo»), pelo sentido; a frase latina não tem preposição."
+   "nota": "Os acusativos «aquam … Spiritum» lidos como instrumento («pela … pelo»), pelo sentido; a frase latina não tem preposição. Na tarefa 1-06 (24/12/2026) repôs-se no latim a preposição «per», que Parma imprime (p. 341) e a votação tinha perdido (revisao/palavras-repostas.json, P01): «per aquam … et Spiritum», como a tradução já lia. A tradução não muda."
   },
   {
    "bloco": "secao 4 trecho 12",
@@ -2324,10 +2324,10 @@
   {
    "bloco": "secao 4 trecho 11",
    "palavras": [
-    33,
+    34,
     53
    ],
-   "razao": 1.61,
+   "razao": 1.56,
    "frases": [
     2,
     2

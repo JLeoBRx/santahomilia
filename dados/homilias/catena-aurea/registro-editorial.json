@@ -79,7 +79,7 @@
   },
   "etapa_1": {
    "titulo": "Texto latino de trabalho de Marcos",
-   "estado": "concluída; o responsável decidiu os erros de impressão de Parma (D5); divisão em trechos corrigida depois do encerramento (1-05)",
+   "estado": "concluída; o responsável decidiu os erros de impressão de Parma (D5); divisão em trechos corrigida (1-05) e nove palavras repostas (1-06) depois do encerramento",
    "aprovacao": "«Autorizar Etapa 1», resposta do responsável, em 23/12/2026, à pergunta «Autoriza a Etapa 1 (texto latino de Marcos) conforme o plano?»",
    "plano": "marcos/INVENTARIO-ETAPA0.md, seção 8",
    "metodo": "Base: Parma, tomo 11 (D4). Além dos OCRs do archive.org de Parma, Vivès e Turim, entra uma quarta leitura: um OCR novo das imagens de Parma (Tesseract, latim), página por página, que dá a imagem e a posição de cada palavra. As quatro leituras são alinhadas palavra a palavra e votam; o que não se resolve pelas regras vai para a conferência na imagem de Parma, com a decisão registrada em marcos/revisao/. Ferramentas em ferramentas/homilias/catena/.",
@@ -114,6 +114,13 @@
      "estado": "concluída",
      "autorizacao": "«Corrigir os blocos agora», resposta do responsável, em 24/12/2026, à pergunta «Corrijo agora os seis cortes de blocos no latim (sem mudar palavra) ou deixo para a Etapa 3?»",
      "resultado": "Todas as fronteiras de bloco de Marcos foram comparadas com Vivès, Turim e o OCR do archive.org de Parma. Os seis casos achados na revisão de mc01 eram 15: oito atribuições no meio de um bloco, três ligações que continuavam a frase anterior, três palavras perdidas na fronteira (S01, S13, S14, repostas com a leitura das edições; a preposição «à»/«À» de Parma tinha caído na votação) e uma indicação que ficou no texto. As correções estão em marcos/revisao/segmentacao.json e são aplicadas por colacao_marcos.py gerar; o texto foi gerado de novo, e a diferença é só a delas. Ficaram 1455 trechos e 192 ligações (antes, 1447 e 194). Relatório: marcos/RELATORIO-ETAPA1.md, seção 9. A tradução fechada de mc01 foi ajustada aos blocos novos (tarefa 2-03)."
+    },
+    {
+     "id": "1-06",
+     "titulo": "Palavras perdidas na votação repostas, depois do encerramento",
+     "estado": "concluída",
+     "autorizacao": "«Aprovar os três», resposta do responsável, em 24/12/2026, à pergunta «Aprova o ciclo 1, a correção das 9 palavras no latim (1-06) e o ciclo 2?»",
+     "resultado": "Todo o latim de Marcos foi comparado com as edições, palavra por palavra (palavra que o OCR do archive.org de Parma e ao menos uma das outras edições trazem entre as mesmas vizinhas e que falta no texto de trabalho). Ficaram nove casos, em oito capítulos, todos da mesma causa: o OCR novo de Parma colou a palavra à pontuação, juntou duas palavras ou partiu a palavra no fim da linha, e a votação a deixou cair. Os nove foram vistos na imagem de Parma (a palavra está impressa) e estão em marcos/revisao/palavras-repostas.json (P01 a P09), aplicados por colacao_marcos.py gerar depois de segmentacao.json; o texto foi gerado de novo, e a diferença é só das nove palavras. A mesma comparação, refeita, não acha outra. Relatório: marcos/RELATORIO-ETAPA1.md, seção 10. Das traduções fechadas, mc02 recebeu «mas» (P02) e mc01 não mudou (P01); as duas conferências foram registradas de novo."
     }
    ],
    "relatorio": "marcos/RELATORIO-ETAPA1.md",
@@ -142,13 +149,13 @@
     {
      "id": "2-03",
      "titulo": "Lotes de tradução (mc01, seções 5 a 13, a mc16), com revisão e correções aplicadas pelo revisor",
-     "estado": "ciclo 1 concluído pelo revisor (mc01 e mc02 fechados); aguarda a aprovação do responsável",
+     "estado": "ciclo 1 concluído e aprovado; ciclo 2 (mc03 a mc06) autorizado, com o tradutor",
      "plano": "marcos/oficina/revisao.md, «Plano dos lotes»: ciclo 1, mc01 (seções 5 a 13) e mc02 (calibragem); ciclo 2, mc03 a mc06; ciclo 3, mc07 a mc10; ciclo 4, mc11 a mc14; ciclo 5, mc15 e mc16. Cada lote depende da autorização do responsável.",
      "ciclos": [
       {
        "ciclo": 1,
        "capitulos": "mc01 (seções 5 a 13) e mc02",
-       "estado": "concluído pelo revisor: mc01 (seções 5 a 13) e mc02 entregues, revistos e fechados; aguarda a aprovação do responsável",
+       "estado": "concluído e aprovado pelo responsável: mc01 (seções 5 a 13) e mc02 entregues, revistos e fechados",
        "autorizacao": "«Autorizar ciclo 1», resposta do responsável, em 24/12/2026 (UTC), à pergunta «Autoriza o ciclo 1 (mc01, seções 5 a 13, e mc02) e envia o prompt ao tradutor?»",
        "entregas": [
         {
@@ -164,14 +171,23 @@
          "entregue": "2026-12-24, pelo tradutor da oficina (commit 7738cb7: rascunho, especificação e diário de trabalho em marcos/oficina/)",
          "revisao": "2026-12-24, pelo revisor: APROVADO PARA FECHAMENTO com 35 correções (R-mc02-01 a R-mc02-35) aplicadas pelo revisor com «aplicar-revisao»; perguntas G-01 a G-15 decididas; 4 dúvidas novas e 5 notas completadas pelo revisor, das quais 3 corrigem a testemunha citada; lições do mc02 para o ciclo 2 (marcos/oficina/revisao.md)",
          "fechamento": "2026-12-24: marcos/portugues/mc02.txt; conferência em marcos/revisao-traducao/mc02.json (66 blocos, 0 erros, 3 avisos examinados; 43 mudanças, 58 dúvidas, 8 erros de Parma); entrada completa no diário oficial (marcos/DIARIO-DA-TRADUCAO.md)",
-         "para_o_responsavel": "Nove palavras perdidas no latim de trabalho (Etapa 1), achadas pelo revisor ao conferir a pergunta G-10: palavras coladas à pontuação ou partidas no fim da linha no OCR novo de Parma («peraquam», «peccatores,sed», «per,hane», «semper ora-», «obtulerunt^ori») que a geração do texto deixou cair. Em cada caso o OCR do archive.org da mesma Parma e ao menos uma das outras edições (Vivès, Turim) trazem a palavra: mc01 «docuit per aquam»; mc02 «peccatores, sed ut»; mc05 «posse non credant»; mc10 «quem per hanc occasionem»; mc11 «gloriam ejus agnoscere»; mc13 «quid faceremus, si finem sciremus»; mc14 «illi semper orare»; mc15 «morti addicitur, ex eo jam»; mc15 «obtulerunt ori ejus». Proposta: corrigir o latim antes do ciclo 2 (tarefa 1-06, como a 1-05), com cada caso visto na imagem de Parma; a tradução de mc02 recebe então «mas», e a de mc01 não muda (já diz «pela água»). Depende de autorização do responsável."
+         "para_o_responsavel": "Nove palavras perdidas no latim de trabalho (Etapa 1), achadas pelo revisor ao conferir a pergunta G-10: palavras coladas à pontuação ou partidas no fim da linha no OCR novo de Parma («peraquam», «peccatores,sed», «per,hane», «semper ora-», «obtulerunt^ori») que a geração do texto deixou cair. Em cada caso o OCR do archive.org da mesma Parma e ao menos uma das outras edições (Vivès, Turim) trazem a palavra: mc01 «docuit per aquam»; mc02 «peccatores, sed ut»; mc05 «posse non credant»; mc10 «quem per hanc occasionem»; mc11 «gloriam ejus agnoscere»; mc13 «quid faceremus, si finem sciremus»; mc14 «illi semper orare»; mc15 «morti addicitur, ex eo jam»; mc15 «obtulerunt ori ejus». Proposta: corrigir o latim antes do ciclo 2 (tarefa 1-06, como a 1-05), com cada caso visto na imagem de Parma; a tradução de mc02 recebe então «mas», e a de mc01 não muda (já diz «pela água»). Depende de autorização do responsável. Decidido pelo responsável em 24/12/2026 («Aprovar os três»): corrigidas na tarefa 1-06.",
+         "ajuste_depois_da_1_06": "mc02 recebeu «mas» no trecho 11 da seção 2 («não, de fato, para que permaneçam pecadores, mas para que se convertam à penitência»), com a mudança registrada na especificação e a dúvida do latim atualizada; mc01 não mudou de palavra (a dúvida do trecho 11 da seção 4 foi atualizada para «docuit per aquam»). As duas conferências foram registradas de novo (mc01: 165 blocos; mc02: 66 blocos; 0 erros)."
         }
-       ]
+       ],
+       "aprovacao": "«Aprovar os três», resposta do responsável, em 24/12/2026 (UTC), à pergunta «Aprova o ciclo 1, a correção das 9 palavras no latim (1-06) e o ciclo 2?»"
+      },
+      {
+       "ciclo": 2,
+       "capitulos": "mc03, mc04, mc05 e mc06",
+       "estado": "autorizado; com o tradutor",
+       "autorizacao": "«Aprovar os três», resposta do responsável, em 24/12/2026 (UTC), à pergunta «Aprova o ciclo 1, a correção das 9 palavras no latim (1-06) e o ciclo 2?»; o ciclo começa depois da tarefa 1-06, que repôs uma palavra em mc05",
+       "entregas": []
       }
      ]
     }
    ],
-   "pendente_do_responsavel": "Avaliar a revisão do ciclo 1 (mc01 e mc02, fechados pelo revisor) e aprová-lo; decidir a correção das nove palavras perdidas no latim de trabalho (proposta de tarefa 1-06); autorizar o ciclo 2 (mc03 a mc06)."
+   "pendente_do_responsavel": "Nada até a entrega do ciclo 2 (mc03 a mc06), que está com o tradutor; depois, avaliar a revisão desse ciclo e autorizar o ciclo 3."
   },
   "etapa_3": {
    "titulo": "Integração ao site e distribuição pelos versículos",

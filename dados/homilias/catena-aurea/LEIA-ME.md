@@ -12,7 +12,7 @@ por Marcos, como piloto, com aprovação do responsável em 23/12/2026.
 | [`marcos/secoes.json`](marcos/secoes.json) | a tabela das 105 seções de Marcos, com os versículos na Vulgata e na numeração atual; feita na Etapa 0 e confirmada pelo texto na Etapa 1 |
 | [`marcos/fontes/`](marcos/fontes/) | as fontes do texto latino (Etapa 1): a parte de Marcos dos OCRs do archive.org de Parma, Vivès e Turim, sem mudança, e o OCR novo das imagens de Parma, página por página; procedência e sha256 em `fontes.json` |
 | [`marcos/latim/`](marcos/latim/) | o texto latino de trabalho (Etapa 1): `mc00.txt` (epístola dedicatória e prefácio) e `mc01.txt` a `mc16.txt`, com as seções, o Evangelho e os trechos com autor e indicação |
-| [`marcos/revisao/`](marcos/revisao/) | a revisão do texto latino: as decisões tomadas na imagem de Parma (`decisoes.tsv`), os 86 erros de impressão de Parma mantidos no texto, com a leitura que a tradução segue (`erros-de-parma.tsv`, decisão D5), as notas dos editores tiradas (`notas-tiradas.tsv`), as dúvidas (`duvidas.json`), o relatório da colação (`colacao.json`) e as correções da divisão em trechos feitas depois do encerramento (`segmentacao.json`, tarefa 1-05) |
+| [`marcos/revisao/`](marcos/revisao/) | a revisão do texto latino: as decisões tomadas na imagem de Parma (`decisoes.tsv`), os 86 erros de impressão de Parma mantidos no texto, com a leitura que a tradução segue (`erros-de-parma.tsv`, decisão D5), as notas dos editores tiradas (`notas-tiradas.tsv`), as dúvidas (`duvidas.json`), o relatório da colação (`colacao.json`), as correções da divisão em trechos feitas depois do encerramento (`segmentacao.json`, tarefa 1-05) e as palavras perdidas na votação, repostas depois dele (`palavras-repostas.json`, tarefa 1-06) |
 | [`marcos/TRADUCAO.md`](marcos/TRADUCAO.md) | os critérios da tradução portuguesa (Etapa 2): base, pontuação, referências, autores, indicações, glossário e verificação |
 | [`marcos/DIARIO-DA-TRADUCAO.md`](marcos/DIARIO-DA-TRADUCAO.md) | as escolhas de tradução de cada capítulo, com o porquê, e as formas do latim lidas pelo sentido |
 | [`marcos/portugues/`](marcos/portugues/) | a tradução conferida, capítulo por capítulo; a conferência de cada um em [`marcos/revisao-traducao/`](marcos/revisao-traducao/) |
@@ -21,9 +21,10 @@ por Marcos, como piloto, com aprovação do responsável em 23/12/2026.
 
 Situação: Etapas 0 e 1 concluídas. Os erros de impressão de Parma ficam no
 texto latino como Parma os imprime (D5). A divisão em trechos foi corrigida
-depois do encerramento, com autorização do responsável (tarefa 1-05). A Etapa 2 (tradução) foi autorizada
+depois do encerramento, com autorização do responsável (tarefa 1-05), e nove palavras
+perdidas na votação foram repostas, vistas na imagem de Parma (tarefa 1-06). A Etapa 2 (tradução) foi autorizada
 pelo responsável em 24/12/2026, e o piloto (o prólogo e Mc 1,1-11), aprovado
 no mesmo dia; os capítulos seguintes vão em lotes pela oficina do tradutor
-(`marcos/oficina/`); o ciclo 1 (o resto de Mc 1 e Mc 2) está traduzido e
-revisto e aguarda a aprovação do responsável. A tradução é do projeto, feita do latim, e o site precisará de
+(`marcos/oficina/`); o ciclo 1 (o resto de Mc 1 e Mc 2) está traduzido,
+revisto e aprovado, e o ciclo 2 (Mc 3 a 6) está com o tradutor. A tradução é do projeto, feita do latim, e o site precisará de
 revisão humana.

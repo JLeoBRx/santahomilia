@@ -344,3 +344,50 @@ nenhuma palavra falta.
 A tradução de Mc 1, já fechada, foi ajustada aos blocos novos sem mudar
 palavra: a ligação juntada e o trecho de Teofilato separado. Ver o diário da
 tradução, mc01.
+
+## 10. Palavras repostas, depois do encerramento (tarefa 1-06)
+
+Na revisão da tradução de Mc 2 (Etapa 2, ciclo 1), o tradutor perguntou por
+uma conjunção que faltava numa frase de Beda («non quidem ut maneant
+peccatores, ut ad poenitentiam convertantur»). O revisor comparou então todo
+o latim de Marcos com as edições, palavra por palavra. Procurou toda palavra
+que o OCR do archive.org de Parma e ao menos uma das outras edições (Vivès,
+Turim) trazem entre as mesmas vizinhas e que falta no texto de trabalho.
+Depois de tirados os casos que não são perda (as indicações «ibidem», que
+ficam no cabeçalho do trecho, e um lema que o texto já dá como Turim), ficaram
+nove palavras, em oito capítulos.
+
+Todas têm a mesma causa. O OCR novo de Parma colou a palavra à pontuação
+(«peccatores,sed», «per,hane», «faeeremus.si», «addieitur,.ex»), juntou duas
+palavras («peraquam», «ejuaiggnoscere») ou partiu a palavra no fim da linha
+sem ler o resto («ora-»; «eredant» no começo da linha seguinte). A votação
+deixou a palavra cair. O responsável autorizou a correção em 24/12/2026
+(«Aprovar os três»), e cada caso foi visto na imagem de Parma: nos nove, a
+palavra está impressa.
+
+| | Capítulo | Parma | Como fica |
+|---|---|---|---|
+| P01 | mc01 | p. 341 | «vox eadem docuit per aquam ablutionis» |
+| P02 | mc02 | p. 350 | «ut maneant peccatores, sed ut ad poenitentiam» |
+| P03 | mc05 | p. 367 | «ut restaurari posse non credant: ideoque» |
+| P04 | mc10 | p. 396 | «quem per hanc occasionem» |
+| P05 | mc11 | p. 403 | «valeant gloriam ejus agnoscere» |
+| P06 | mc13 | p. 418 | «quid faceremus, si finem sciremus?» |
+| P07 | mc14 | p. 425 | «illi semper orare, formam nobis tradens» |
+| P08 | mc15 | p. 433 | «morti addicitur, ex eo jam mortuus» |
+| P09 | mc15 | p. 434 | «aceto, obtulerunt ori ejus.» |
+
+As correções estão em [`revisao/palavras-repostas.json`](revisao/palavras-repostas.json),
+com a evidência de cada uma. `colacao_marcos.py gerar` as aplica depois das
+de `segmentacao.json`, e o texto foi gerado de novo. A diferença é só das
+nove palavras. A pontuação fica como estava: em P06, Parma imprime um ponto
+antes de «si» (minúscula), e o texto de trabalho já tinha a vírgula de Vivès
+e Turim. Os números de trechos e de ligações não mudam. A mesma comparação,
+feita de novo no texto corrigido, não acha outra palavra perdida.
+
+Um teste novo confere que as nove palavras estão no texto e que cada
+evidência cita a página de Parma vista na imagem.
+
+Das traduções já fechadas, mc02 recebeu «mas» no trecho de Beda, e mc01 não
+muda, porque já lia «pela água». As duas conferências foram registradas de
+novo, porque o texto latino mudou.

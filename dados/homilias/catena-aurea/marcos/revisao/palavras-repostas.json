@@ -1,0 +1,77 @@
+{
+ "_leia": "Palavras repostas no texto latino de trabalho depois do encerramento da Etapa 1, com a autorização do responsável («Aprovar os três», 24/12/2026; tarefa 1-06). São palavras que o OCR novo de Parma colou à pontuação ou partiu no fim da linha e que a votação deixou cair; o OCR do archive.org da mesma Parma e as outras edições as trazem, e cada uma foi vista na imagem de Parma. colacao_marcos.py gerar aplica cada uma ao texto gerado, depois das correções de segmentacao.json (o «antes» tem de estar uma vez só no capítulo), antes de gravar latim/mcNN.txt. Nenhuma muda outra palavra nem a pontuação.",
+ "correcoes": [
+  {
+   "id": "P01",
+   "capitulo": 1,
+   "tipo": "palavra",
+   "antes": "vox eadem docuit aquam ablutionis",
+   "depois": "vox eadem docuit per aquam ablutionis",
+   "evidencia": "Parma, p. 341 (imagem 357 do archive.org), vista na imagem: a palavra está impressa. O OCR novo de Parma traz «docuit peraquam ablutionis» (as duas palavras juntas), e a votação a deixou cair; o OCR do archive.org da mesma Parma traz «eadem docuit per aquam ablutionis»; Turim, «docuit per aquam ablutionis»."
+  },
+  {
+   "id": "P02",
+   "capitulo": 2,
+   "tipo": "palavra",
+   "antes": "ut maneant peccatores, ut ad poenitentiam",
+   "depois": "ut maneant peccatores, sed ut ad poenitentiam",
+   "evidencia": "Parma, p. 350 (imagem 366 do archive.org), vista na imagem: a palavra está impressa. O OCR novo de Parma traz «peccatores,sed ut ad poe-» (a conjunção colada à vírgula), e a votação a deixou cair; o OCR do archive.org da mesma Parma traz «maneant peccatores, sed ut ad poenitentiam»; Turim, «peccatores, sed ut ad pcenitentiam»."
+  },
+  {
+   "id": "P03",
+   "capitulo": 5,
+   "tipo": "palavra",
+   "antes": "ut restaurari posse non ideoque",
+   "depois": "ut restaurari posse non credant: ideoque",
+   "evidencia": "Parma, p. 367 (imagem 383 do archive.org), vista na imagem: a palavra está impressa. O OCR novo de Parma traz «posse non» no fim da linha e «eredant:ideoque» no começo da seguinte, e a votação a deixou cair; o OCR do archive.org da mesma Parma traz «posse non credant: ideoque»; Vivès, «posse non credant : ideoque»; Turim, «posse non credant: ideoque»."
+  },
+  {
+   "id": "P04",
+   "capitulo": 10,
+   "tipo": "palavra",
+   "antes": "quem per occasionem",
+   "depois": "quem per hanc occasionem",
+   "evidencia": "Parma, p. 396 (imagem 412 do archive.org), vista na imagem: a palavra está impressa. O OCR novo de Parma traz «quem per,hane occa-» (o pronome colado à vírgula), e a votação a deixou cair; o OCR do archive.org da mesma Parma traz «quem per hanc occasionem»; Vivès, «quem per hanc occasionem»; Turim, «per hance occasionem»."
+  },
+  {
+   "id": "P05",
+   "capitulo": 11,
+   "tipo": "palavra",
+   "antes": "valeant gloriam agnoscere",
+   "depois": "valeant gloriam ejus agnoscere",
+   "evidencia": "Parma, p. 403 (imagem 419 do archive.org), vista na imagem: a palavra está impressa. O OCR novo de Parma traz «gloriam ejuaiggnoscere,» (as duas palavras juntas), e a votação a deixou cair; o OCR do archive.org da mesma Parma traz «valeant gloriam ejus agnoscere»; Vivès, «gloriamejus agnoscere»; Turim, «gloriam ejus agnoscere»."
+  },
+  {
+   "id": "P06",
+   "capitulo": 13,
+   "tipo": "palavra",
+   "antes": "quid faceremus, finem sciremus?",
+   "depois": "quid faceremus, si finem sciremus?",
+   "evidencia": "Parma, p. 418 (imagem 434 do archive.org), vista na imagem: a palavra está impressa. O OCR novo de Parma traz «quid faeeremus.si finem sciremus?» (a conjunção colada ao ponto), e a votação a deixou cair; o OCR do archive.org da mesma Parma traz «quid faceremus. si finem sciremus?»; Vivès e Turim, «quid faceremus, si finem sciremus?». Parma imprime um ponto antes de «si» (minúscula); o texto de trabalho já tinha a vírgula de Vivès e Turim, e ela fica."
+  },
+  {
+   "id": "P07",
+   "capitulo": 14,
+   "tipo": "palavra",
+   "antes": "illi semper formam nobis tradens",
+   "depois": "illi semper orare, formam nobis tradens",
+   "evidencia": "Parma, p. 425 (imagem 441 do archive.org), vista na imagem: a palavra está impressa. O OCR novo de Parma traz «illi semper ora-» no fim da linha; o começo da seguinte («re,») não foi lido, e a votação a deixou cair; o OCR do archive.org da mesma Parma traz «illi semper orare, formam nobis iradens»; Vivès e Turim, «illi semper orare, formam nobis tradens»."
+  },
+  {
+   "id": "P08",
+   "capitulo": 15,
+   "tipo": "palavra",
+   "antes": "morti addicitur, eo jam mortuus",
+   "depois": "morti addicitur, ex eo jam mortuus",
+   "evidencia": "Parma, p. 433 (imagem 449 do archive.org), vista na imagem: a palavra está impressa. O OCR novo de Parma traz «qui morti addieitur,.ex eo jam» (a preposição colada à pontuação), e a votação a deixou cair; o OCR do archive.org da mesma Parma traz «morti addicitur, ex eo jam mortuus»; Vivès e Turim, «morti addicitur, ex eo jam mortuus»."
+  },
+  {
+   "id": "P09",
+   "capitulo": 15,
+   "tipo": "palavra",
+   "antes": "aceto, obtulerunt ejus.",
+   "depois": "aceto, obtulerunt ori ejus.",
+   "evidencia": "Parma, p. 434 (imagem 450 do archive.org), vista na imagem: a palavra está impressa. O OCR novo de Parma traz «obtulerunt^ori ejus» (um sinal entre as palavras), e a votação a deixou cair; o OCR do archive.org da mesma Parma traz «aceto, obtulerunt ori ejus»; Vivès e Turim, «aceto, obtulerunt ori ejus»."
+  }
+ ]
+}

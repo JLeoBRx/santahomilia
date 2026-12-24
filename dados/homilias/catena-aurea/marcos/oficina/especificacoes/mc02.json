@@ -257,6 +257,12 @@
    "antes": "Mas esta refeição das mentes desagrada aos insensatos, mas é aprovada pelo Senhor.",
    "depois": "Esta refeição das mentes, porém, desagrada aos insensatos, mas é aprovada pelo Senhor.",
    "motivo": "R-mc02-35 (revisor): «Verum … sed»: dois «mas» seguidos; o primeiro fica «porém»."
+  },
+  {
+   "bloco": "secao 2 trecho 11",
+   "antes": "não, de fato, para que permaneçam pecadores, para que se convertam",
+   "depois": "não, de fato, para que permaneçam pecadores, mas para que se convertam",
+   "motivo": "Tarefa 1-06 (revisor): o latim recebeu o «sed» que Parma imprime e a votação tinha perdido («peccatores, sed ut ad poenitentiam»; revisao/palavras-repostas.json, P02); a tradução o traduz. Responde a G-10."
   }
  ],
  "duvidas": [
@@ -454,9 +460,9 @@
   },
   {
    "bloco": "secao 2 trecho 11",
-   "latim": "non quidem ut maneant peccatores, ut ad poenitentiam convertantur",
-   "traducao": "não, de fato, para que permaneçam pecadores, para que se convertam à penitência",
-   "nota": "Falta uma palavra de ligação no latim entre «peccatores» e «ut»; a tradução não a acrescenta (vírgula como o latim); ver G. Revisor: as duas leituras de Parma (o OCR do Arquivo, «peccatores, sed ut», e o OCR novo, «peccatores,sed ut») e Turim trazem «sed»: a palavra se perdeu na geração do latim, colada à vírgula. Fica proposta ao responsável a correção do latim, como na tarefa 1-05; até lá a tradução segue o latim, sem «mas»."
+   "latim": "non quidem ut maneant peccatores, sed ut ad poenitentiam convertantur",
+   "traducao": "não, de fato, para que permaneçam pecadores, mas para que se convertam à penitência",
+   "nota": "Falta uma palavra de ligação no latim entre «peccatores» e «ut»; a tradução não a acrescenta (vírgula como o latim); ver G. Revisor: as duas leituras de Parma (o OCR do Arquivo, «peccatores, sed ut», e o OCR novo, «peccatores,sed ut») e Turim trazem «sed»: a palavra se perdeu na geração do latim, colada à vírgula. Fica proposta ao responsável a correção do latim, como na tarefa 1-05; até lá a tradução segue o latim, sem «mas». Decidido pelo responsável em 24/12/2026 («Aprovar os três»): o «sed» foi reposto no latim na tarefa 1-06 (revisao/palavras-repostas.json, P02, visto na imagem de Parma, p. 350), e a tradução recebeu «mas»."
   },
   {
    "bloco": "secao 3 evangelho",

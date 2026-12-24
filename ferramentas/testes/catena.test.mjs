@@ -182,6 +182,22 @@ describe('Catena Aurea, Marcos, Etapa 1: texto latino', { skip: !fs.existsSync(p
     }
   });
 
+  test('as palavras repostas (tarefa 1-06) estão todas no texto, cada uma vista na imagem de Parma', () => {
+    const rep = ler('marcos/revisao/palavras-repostas.json');
+    assert.equal(rep.correcoes.length, 9);
+    assert.deepEqual(colacao.palavras_repostas.aplicadas, rep.correcoes.map((c) => c.id));
+    for (const c of rep.correcoes) {
+      const txt = fs.readFileSync(path.join(LAT, `mc${String(c.capitulo).padStart(2, '0')}.txt`), 'utf8');
+      assert.equal(txt.split(c.depois).length - 1, 1, c.id);
+      assert.ok(!txt.includes(c.antes), c.id);
+      // só se acrescenta: o «antes» é o «depois» sem a palavra reposta
+      const a = c.antes.split(' '), d = c.depois.split(' ');
+      assert.ok(d.length > a.length && a.every((w) => d.includes(w) || d.some((x) => x.startsWith(w))), c.id);
+      assert.match(c.evidencia, /^Parma, p\. \d+ \(imagem \d+ do archive\.org\), vista na imagem/, c.id);
+      assert.match(c.evidencia, /Vivès|Turim/, c.id);
+    }
+  });
+
   for (const n of caps) {
     const txt = fs.readFileSync(path.join(LAT, `mc${String(n).padStart(2, '0')}.txt`), 'utf8');
     test(`capítulo ${n}: estrutura, sem notas dos editores e sem dúvida pendente`, () => {

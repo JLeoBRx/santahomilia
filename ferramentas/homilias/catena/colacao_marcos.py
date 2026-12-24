@@ -21,6 +21,8 @@ Depois da divisão, as correções de revisao/segmentacao.json (tarefa 1-05, dep
 aplicadas ao texto de cada capítulo, antes de gravá-lo: trechos que a ferramenta não abriu (nome de autor sem fim de
 frase antes), ligações que são continuação do trecho anterior, palavras perdidas na fronteira de dois blocos e uma
 indicação que ficou no texto. Cada «antes» tem de estar uma vez só no capítulo.
+Depois delas, as de revisao/palavras-repostas.json (tarefa 1-06): palavras que o OCR novo de Parma colou à
+pontuação ou partiu no fim da linha e que a votação deixou cair; cada uma foi vista na imagem de Parma.
 
 Uso:
   python3 colacao_marcos.py gerar          # gera latim/mcNN.txt, revisao/duvidas.json e revisao/colacao.json
@@ -958,23 +960,34 @@ def imagem(n):
 
 
 SEGMENTACAO = os.path.join(REV, 'segmentacao.json')
+PALAVRAS_REPOSTAS = os.path.join(REV, 'palavras-repostas.json')
 
 
-def aplicar_segmentacao(textos):
-    """aplica as correções da divisão (revisao/segmentacao.json) ao texto de cada capítulo; para se uma não se aplica"""
-    if not os.path.exists(SEGMENTACAO):
+def aplicar_correcoes(textos, arquivo, nome):
+    """aplica ao texto de cada capítulo as correções de um arquivo da revisão (antes → depois); para se uma não se aplica"""
+    if not os.path.exists(arquivo):
         return {'registradas': 0, 'aplicadas': []}
-    with open(SEGMENTACAO, encoding='utf-8') as f:
+    with open(arquivo, encoding='utf-8') as f:
         correcoes = json.load(f)['correcoes']
     feitas = []
     for c in correcoes:
         txt, av, pr = textos[c['capitulo']]
         if txt.count(c['antes']) != 1:
-            raise SystemExit('segmentação %s: «antes» aparece %d vez(es) no capítulo %d'
-                             % (c['id'], txt.count(c['antes']), c['capitulo']))
+            raise SystemExit('%s %s: «antes» aparece %d vez(es) no capítulo %d'
+                             % (nome, c['id'], txt.count(c['antes']), c['capitulo']))
         textos[c['capitulo']] = (txt.replace(c['antes'], c['depois']), av, pr)
         feitas.append(c['id'])
     return {'registradas': len(correcoes), 'aplicadas': feitas}
+
+
+def aplicar_segmentacao(textos):
+    """aplica as correções da divisão (revisao/segmentacao.json, tarefa 1-05)"""
+    return aplicar_correcoes(textos, SEGMENTACAO, 'segmentação')
+
+
+def aplicar_palavras_repostas(textos):
+    """repõe as palavras perdidas na votação (revisao/palavras-repostas.json, tarefa 1-06)"""
+    return aplicar_correcoes(textos, PALAVRAS_REPOSTAS, 'palavra reposta')
 
 
 def gerar(capitulos=None):
@@ -987,6 +1000,7 @@ def gerar(capitulos=None):
     E.LEX = lex
     textos, cap_de = E.gerar_textos(texto, outras)
     seg = aplicar_segmentacao(textos)
+    rep = aplicar_palavras_repostas(textos)
     os.makedirs(LAT, exist_ok=True)
     os.makedirs(REV, exist_ok=True)
     for c, (txt, _, _) in textos.items():
@@ -1012,6 +1026,7 @@ def gerar(capitulos=None):
     usadas = {t.get('chave') for t in texto if t.get('regra') == 'decisao'}
     colacao = {
         'segmentacao': seg,
+        'palavras_repostas': rep,
         'estatisticas': dict(est),
         'decisoes': {'registradas': len(decisoes), 'aplicadas': len(usadas & set(decisoes)),
                      'sem_lugar': sorted(set(decisoes) - usadas)},
