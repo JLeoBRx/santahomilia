@@ -1,0 +1,415 @@
+{
+ "mudancas": [
+  {
+   "bloco": "secao 2 trecho 1",
+   "antes": "ressuscitando a filha do chefe da sinagoga",
+   "depois": "ressuscitando, a saber, a filha do chefe da sinagoga",
+   "motivo": "o rascunho omitiu «scilicet»; entra «a saber»."
+  },
+  {
+   "bloco": "secao 1 trecho 3",
+   "antes": "mas dos gergesenos: Gadara, com efeito",
+   "depois": "mas dos gergesenos. Gadara, com efeito",
+   "motivo": "falta o ponto antes de «Gadara» (maiúscula); entra o ponto, e não os dois-pontos."
+  },
+  {
+   "bloco": "secao 1 trecho 30",
+   "antes": "pelas palavras de durissima infidelidade",
+   "depois": "pelas palavras de duríssima infidelidade",
+   "motivo": "o superlativo «durissimae» foi deixado em latim por engano."
+  },
+  {
+   "bloco": "secao 3 evangelho",
+   "antes": "levanta-te E logo se levantou a menina, e andava.",
+   "depois": "levanta-te. E logo se levantou a menina, e andava.",
+   "motivo": "falta o ponto antes de «Et» (maiúscula): entra o ponto (lição de pontuação)."
+  },
+  {
+   "bloco": "secao 3 trecho 6",
+   "antes": "Por isso prevaleceu entre os cristãos o costume",
+   "depois": "Daí prevaleceu entre os cristãos o costume",
+   "motivo": "«Unde» → «Daí»: baixa a razão de palavras (latim 32, tradução 55 → 54) a menos de 1,70, sem omitir nada."
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "secao 1 evangelho",
+   "latim": "catenis vintus dirupisset catenas",
+   "traducao": "atado com grilhões e cadeias, rompera as cadeias",
+   "nota": "«vintus» → «vinctus» (D5, l379:877:1098; Vivès e Turim «vinctus»): «atado»."
+  },
+  {
+   "bloco": "secao 1 evangelho",
+   "latim": "erat clamens, et concidens se lapidibus",
+   "traducao": "estava gritando e cortando-se com pedras",
+   "nota": "«clamens» → «clamans» (D5, l379:209:1232): «gritando»."
+  },
+  {
+   "bloco": "secao 1 evangelho",
+   "latim": "grex porcorum magnum pascens in agris",
+   "traducao": "uma grande manada de porcos pastando nos campos",
+   "nota": "«magnum» (neutro) concorda mal com «grex» (a ligação traz «magnus»): lido «magnus»; nenhuma testemunha foi achada com esta frase."
+  },
+  {
+   "bloco": "secao 1 evangelho",
+   "latim": "Et rogare coeperunt eum ut discedere de finibus eorum",
+   "traducao": "E começaram a rogar-lhe que se retirasse dos seus limites",
+   "nota": "«discedere» está assim no Vivès e no Tesseract (o Arquivo e o Turim não foram achados nesta frase), e o trecho de Teofilato desta seção traz «discederet»: lido «discederet» → «se retirasse» (imperfeito do subjuntivo depois de passado)."
+  },
+  {
+   "bloco": "secao 1 trecho 2",
+   "latim": "Geraza est urbs insignis Arabiae trans Jordanem",
+   "traducao": "Gerasa é uma cidade insigne da Arábia, além do Jordão",
+   "nota": "«Geraza» → «Gerasa»; «Arabiae» → «Arábia»; «Jordanem» → «Jordão»."
+  },
+  {
+   "bloco": "secao 1 trecho 2",
+   "latim": "juxta montem Galaad, quam tenuit tribus Manasse",
+   "traducao": "junto ao monte Galaad, que ocupou a tribo de Manassés",
+   "nota": "«Galaad» e «Manasse» → «Galaad» e «Manassés» (grafia portuguesa de Manassés); «stagno» → «lago»."
+  },
+  {
+   "bloco": "secao 1 trecho 3",
+   "latim": "neque Gadaronnorum neque Gerazenorum",
+   "traducao": "não traz nem dos gadarenos nem dos gerasenos",
+   "nota": "«Gadaronnorum» → «Gadarenorum» (D5, l379:415:3237; Turim «Gadarenorum»): «gadarenos»."
+  },
+  {
+   "bloco": "secao 1 trecho 3",
+   "latim": "sed Gergesenorum Gadara enim civitas est Judaeae",
+   "traducao": "mas dos gergesenos. Gadara, com efeito, é uma cidade da Judeia",
+   "nota": "falta o ponto antes de «Gadara» (maiúscula): entra, pela regra da pontuação; o trecho não foi achado nas testemunhas com esta frase."
+  },
+  {
+   "bloco": "secao 1 trecho 5",
+   "latim": "vel ut virtutem majorem ostenderent operantis",
+   "traducao": "ou para mostrarem o maior poder de quem operava",
+   "nota": "«virtutem» → «poder» (a capacidade de operar o milagre); ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 10",
+   "latim": "(homil. 29 in Matth., super Venisti ante tempus perdere).",
+   "traducao": "hom. 29 sobre Mateus, sobre: Vieste antes do tempo para perder",
+   "nota": "«homil.» → «hom.»; o lema «Venisti ante tempus perdere» → «Vieste antes do tempo para perder»; o «para» é da construção portuguesa do infinitivo."
+  },
+  {
+   "bloco": "secao 1 trecho 10",
+   "latim": "firmissime cognoscebant",
+   "traducao": "conheciam-no firmissimamente",
+   "nota": "«firmissime» → «firmissimamente»."
+  },
+  {
+   "bloco": "secao 1 trecho 12",
+   "latim": "«Liquefacti sunt montes a facie Dei,»",
+   "traducao": "“Os montes derreteram-se diante da face de Deus,”",
+   "nota": "«« »» → «“ ”»; a vírgula do latim fica dentro das aspas."
+  },
+  {
+   "bloco": "secao 1 trecho 13",
+   "latim": "Marc. 4, super Quod tidi nomen",
+   "traducao": "Mc 4, sobre: Qual é o teu nome?",
+   "nota": "«tidi» → «tibi» (D5, l380:1230:2701), na indicação; «Marc. 4» fica «Mc 4» como a edição dá, embora o trecho seja do Comentário a Mc 5."
+  },
+  {
+   "bloco": "secao 1 trecho 13",
+   "latim": "sed ut ceteri sciant multitudinem. habitantium daemonum",
+   "traducao": "mas para que os demais conheçam a multidão dos demônios que habitam",
+   "nota": "o ponto depois de «multitudinem», antes de minúscula, sai; o Vivès traz «multitudinem habitantium» sem o ponto (as outras testemunhas não foram achadas nesta frase)."
+  },
+  {
+   "bloco": "secao 1 trecho 15",
+   "latim": "virtus curantis gratior apparet",
+   "traducao": "o poder de quem cura aparece mais grato",
+   "nota": "«virtus» → «poder»; «gratior» → «mais grato»."
+  },
+  {
+   "bloco": "secao 1 trecho 18",
+   "latim": "de Concor.",
+   "traducao": "Harmonia",
+   "nota": "a indicação do latim vem cortada: «de Concor.» fica no argumento e «Evangel. (lib. 2, capit. 24).» abre o texto; traduzi «Harmonia» na indicação e «dos evangelistas (liv. 2, cap. 24).» no início do texto; ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 22",
+   "latim": "qui continuo nudus erat",
+   "traducao": "que continuamente estava nu",
+   "nota": "«continuo» → «continuamente» (em mc01 e mc04, «continuo» ligado a ação foi «logo»; aqui o sentido é o de sempre, depois de «antea»); ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 30",
+   "latim": "(cap. 21, a princ.).",
+   "traducao": "cap. 21, a partir do início",
+   "nota": "«a princ.» → «a partir do início» (por «a med.»); sem precedente em portugues/; ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 31",
+   "latim": "ad modum porcorum viventes, et volutabro voluptatum se involventes",
+   "traducao": "que vivem à maneira dos porcos e se revolvem no lodaçal dos prazeres",
+   "nota": "«volutabro» → «lodaçal»; «ad modum» → «à maneira»."
+  },
+  {
+   "bloco": "secao 1 trecho 32",
+   "latim": "quia flagellato stulto, sapiens prudentior sit",
+   "traducao": "porque, açoitado o tolo, o sábio seja mais prudente",
+   "nota": "«flagellato stulto» → «açoitado o tolo» (ablativo absoluto); «sit» (subjuntivo) → «seja»."
+  },
+  {
+   "bloco": "secao 1 trecho 35",
+   "latim": "Homo autem sanatus praedicabat in Decapoli, dum",
+   "traducao": "O homem curado, porém, pregava na Decápole, enquanto",
+   "nota": "o bloco termina em «dum» e a linha seguinte começa em «a Romano nunc regno Judaei convertuntur…»: traduzi cada linha como está; o Arquivo traz «Homano» em vez de «Romano», e o Vivès e o Turim trazem «Romano»; lição 10, ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 35",
+   "latim": "a Romano nunc regno Judaei convertuntur, qui in littera tantum pendent decalogi,",
+   "traducao": "do reino romano agora os judeus se convertem, os que da letra apenas do decálogo dependem,",
+   "nota": "«a Romano … regno» → «do reino romano»; a linha fica como o latim a dá, sem completar o sentido."
+  },
+  {
+   "bloco": "secao 2 trecho 3",
+   "latim": "Nomen posuit propter Judaeos, qui tunc erant, ut nomen miraculi fieret ostensivum",
+   "traducao": "Pôs o nome por causa dos judeus que então havia, para que o nome se tornasse demonstrativo do milagre",
+   "nota": "«ostensivum» → «demonstrativo»."
+  },
+  {
+   "bloco": "secao 2 trecho 3",
+   "latim": "Et quidam Matthaeus narrat Archisynagogum puellam mortuam nuntiasse",
+   "traducao": "E de fato, Mateus narra que o chefe da sinagoga anunciou que a menina morrera",
+   "nota": "«quidam» é pouco provável diante de «Matthaeus»: lido «quidem» → «de fato», como o par «quidem … vero» que segue («Marcus vero»); nenhuma testemunha foi achada com esta frase; ver G."
+  },
+  {
+   "bloco": "secao 2 trecho 4",
+   "latim": "ita enim desperaverat ut potius eum vellet reviviscere non credens vivam posse inveniri",
+   "traducao": "desesperara de tal modo que antes queria que ela revivesse, não crendo que pudesse ser encontrada viva",
+   "nota": "«eum» (Arquivo e Tesseract trazem «eum») concorda mal com «filiam»: lido «eam» (Turim «eam»): «que ela revivesse»."
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "latim": "Dic verbo, et sanabitur filia mea",
+   "traducao": "Dize uma palavra, e minha filha será curada",
+   "nota": "«Dic verbo» → «Dize uma palavra» (alusão ao centurião; sem acrescentar referência)."
+  },
+  {
+   "bloco": "secao 2 trecho 6",
+   "latim": "sed vestimentorum fimbriam. Non autem fimbria sed ejus cogitatio eam salvam fecit",
+   "traducao": "mas a orla das vestes. Não foi, porém, a orla, mas o pensamento dela que a fez salva",
+   "nota": "«fimbriam» → «orla»; «cogitatio» → «pensamento»."
+  },
+  {
+   "bloco": "secao 2 trecho 8",
+   "latim": "His autem qui fide tangunt Christum, virtutes cum sua voluntate donantur",
+   "traducao": "Aos que tocam Cristo com fé, os poderes são dados com a sua vontade",
+   "nota": "«virtutes» → «poderes»; ver G."
+  },
+  {
+   "bloco": "secao 2 trecho 10",
+   "latim": "(cap. 22 in Marc. ante par med.).",
+   "traducao": "cap. 22 sobre Marcos, pouco antes do meio",
+   "nota": "«ante par med.» (a edição inverte «par.» e «ante») → «pouco antes do meio»; ver G."
+  },
+  {
+   "bloco": "secao 2 trecho 12",
+   "latim": "quia hucusque fuisti in angustis et turbationibus",
+   "traducao": "porque até agora estiveste em angústias e perturbações",
+   "nota": "«angustis» → «angustiis» (D5, l382:1779:449; Vivès e Turim «angustiis»): «angústias»."
+  },
+  {
+   "bloco": "secao 2 trecho 14",
+   "latim": "Mistice autem post praedicta venit Jairus archisynagogus",
+   "traducao": "Misticamente, porém, depois do que foi dito vem Jairo, chefe da sinagoga",
+   "nota": "«Mistice» → «Mystice» (D5, l382:1584:790; Vivès e Turim «Mystice»): «Misticamente»."
+  },
+  {
+   "bloco": "secao 2 trecho 14",
+   "latim": "«cum intraverit plenitudo Gentium, tunc omnis Israel salvus fiet:» Rom. 11",
+   "traducao": "“quando tiver entrado a plenitude dos gentios, então todo Israel será salvo:” Rm 11",
+   "nota": "«« »» → «“ ”»; os dois-pontos ficam dentro das aspas, como no latim; «Rom. 11» → «Rm 11» (referência não conferida contra um texto bíblico)."
+  },
+  {
+   "bloco": "secao 2 trecho 14",
+   "latim": "Jairus, sive illuminans, sive illuminatus interpretatur",
+   "traducao": "Jairo interpreta-se que ilumina, ou iluminado",
+   "nota": "«illuminans» → «que ilumina»; «illuminatus» → «iluminado»."
+  },
+  {
+   "bloco": "secao 2 trecho 15",
+   "latim": "plebs Gentium paratam promissamque aliis praeripuit spe certa salutem",
+   "traducao": "o povo dos gentios, com esperança certa, tomou antecipadamente a salvação preparada e prometida a outros",
+   "nota": "«praeripuit» → «tomou antecipadamente»."
+  },
+  {
+   "bloco": "secao 2 trecho 17",
+   "latim": "sive perversibus moribus gravatur",
+   "traducao": "ou por costumes perversos",
+   "nota": "«perversibus» → «perversis» (D5, l382:1983:2719; Turim «perversis»): «perversos»."
+  },
+  {
+   "bloco": "secao 2 trecho 17",
+   "latim": "fontem suis sanguinis siccavit",
+   "traducao": "secou a fonte do seu sangue",
+   "nota": "«suis» (Arquivo, Vivès e Tesseract trazem a mesma forma) concorda mal com «sanguinis»: lido «sui» → «do seu sangue»; ver G."
+  },
+  {
+   "bloco": "secao 2 trecho 17",
+   "latim": "praesentem in carne Dominum non videns, peractis jam sacramentis incarnationis illius",
+   "traducao": "não vendo o Senhor presente na carne, cumpridos já os mistérios da sua encarnação",
+   "nota": "«peractis» → «cumpridos»; «sacramentis» → «mistérios» (sentido: o plano da encarnação; ver G)."
+  },
+  {
+   "bloco": "secao 3 evangelho",
+   "latim": "Et ingressus ait illis. Quid turbamini et ploratis; Puella non est mortua, sed dormit.",
+   "traducao": "E, entrando, disse-lhes. Por que vos perturbais e chorais; A menina não está morta, mas dorme.",
+   "nota": "o ponto depois de «illis» e o ponto e vírgula depois de «ploratis» ficam como Parma (Arquivo e Tesseract trazem o mesmo; o Vivès traz «:» depois de «illis» e «;» depois de «ploratis»; o Turim traz «:» e «?»)."
+  },
+  {
+   "bloco": "secao 3 evangelho",
+   "latim": "Thabitha cumi; quod est interpretatum, Puella, tibi dico, surge Et confestim surrexit puella",
+   "traducao": "Thabitha cumi; que é interpretado, Menina, eu te digo, levanta-te. E logo se levantou a menina",
+   "nota": "falta o ponto antes de «Et» (maiúscula): entra; o Tesseract traz a mesma passagem sem o ponto."
+  },
+  {
+   "bloco": "secao 3 trecho 4",
+   "latim": "Ipse autem jubet non ululare, tamquam puella non sit mortua, sed dormiens",
+   "traducao": "Ele, porém, manda não lamentar aos gritos, como se a menina não estivesse morta, mas dormindo",
+   "nota": "«ululare» → «lamentar aos gritos»; «tamquam … sit» → «como se … estivesse»."
+  },
+  {
+   "bloco": "secao 3 trecho 7",
+   "latim": "et ideo miraculosum erit, si suscitaverit eam",
+   "traducao": "e por isso será miraculoso, se a ressuscitar",
+   "nota": "«miraculosum» → «miraculoso»; o futuro e o futuro perfeito («erit», «suscitaverit») ficam."
+  },
+  {
+   "bloco": "secao 3 trecho 9",
+   "latim": "Hi tenens manum puellae ait illi",
+   "traducao": "E, tomando a mão da menina, disse-lhe",
+   "nota": "«Hi» (só o Turim traz «Hi» nesta frase; as outras testemunhas não a trazem): lido «Et», como no Evangelho: «E, tomando»."
+  },
+  {
+   "bloco": "secao 3 trecho 9",
+   "latim": "Manus enim Jesu vivificativa existens, mortuum corpus vivificat, vox autem Jacentem excitat",
+   "traducao": "A mão de Jesus, com efeito, sendo vivificadora, vivifica o corpo morto, a voz, porém, desperta a que jaz",
+   "nota": "«vivificativa» → «vivificadora»; «Jacentem» (capital de Parma) → «a que jaz»."
+  },
+  {
+   "bloco": "secao 3 trecho 10",
+   "latim": "de optimo genere interpret. (aliq. ante med.).",
+   "traducao": "Do melhor gênero de interpretar (um tanto antes do meio)",
+   "nota": "a indicação traz o título da obra, não o livro e o capítulo: «de optimo genere interpret.» → «Do melhor gênero de interpretar»; «aliq. ante med.» → «um tanto antes do meio», entre parênteses como o latim os dá; ver G."
+  },
+  {
+   "bloco": "secao 3 trecho 10",
+   "latim": "Sed ut emphaticoteron ceret",
+   "traducao": "Mas, para que o tornasse mais enfático",
+   "nota": "«emphaticoteron ceret» tem uma palavra truncada: o Vivès, o Turim e o Tesseract trazem «emphaticoteron»; o Tesseract mostra «faceret»: lido «faceret» → «tornasse»."
+  },
+  {
+   "bloco": "secao 3 trecho 10",
+   "latim": "emphaticoteron",
+   "traducao": "mais enfático",
+   "nota": "«emphaticoteron» (grego transliterado) → «mais enfático»."
+  },
+  {
+   "bloco": "secao 3 trecho 13",
+   "latim": "ut restaurari posse non credant: ideoque pro resuscitatione illius",
+   "traducao": "de modo que não creem que possa ser restaurado: e por isso julgam",
+   "nota": "a frase foi reposta pela tarefa 1-06 (Vivès e Turim trazem «ut restaurari posse non credant: ideoque»); traduzida como está no latim de trabalho."
+  },
+  {
+   "bloco": "secao 3 trecho 13",
+   "latim": "Gen. 15: «Credidit Abraham Deo, et reputatum est ei ad justitiam.»",
+   "traducao": "Gn 15: “Abraão creu em Deus, e foi-lhe imputado como justiça.”",
+   "nota": "«Gen. 15» → «Gn 15»; «Gn» é a sigla do Gênesis; sem precedente em portugues/; referência não conferida contra um texto bíblico."
+  },
+  {
+   "bloco": "secao 3 trecho 14",
+   "latim": "4 Moral. cap. 29 (super illud, «Quare exceptus genibus, lactatus uberibus?» cap. 25 in nov. exemp.).",
+   "traducao": "Morais, liv. 4, cap. 29 (sobre o passo: “Por que fui recebido nos joelhos, amamentado nos seios?” cap. 25 nos exemplares novos)",
+   "nota": "«N Moral.» → «Morais, liv. N»; «super illud, X» → «sobre o passo: X»; «in nov. exemp.» → «nos exemplares novos»; as «« »» dentro do parêntese → «“ ”»; sem precedente para «exemp.»; ver G."
+  },
+  {
+   "bloco": "secao 3 trecho 14",
+   "latim": "sepulturae vero aggere premitur qui perpetratione nequitiae etiam usu consuetudinis pressus gravatur",
+   "traducao": "é premido, porém, pelo montão da sepultura aquele que, pela perpetração da maldade, mesmo pelo uso do costume, é oprimido e agravado",
+   "nota": "«aggere» → «montão»; «pressus gravatur» → «é oprimido e agravado»."
+  },
+  {
+   "bloco": "secao 3 trecho 15",
+   "latim": "(cap. 22, aliq. ante finem).",
+   "traducao": "cap. 22, um tanto antes do fim",
+   "nota": "«aliq. ante finem» → «um tanto antes do fim»; sem forma na tabela; ver G."
+  },
+  {
+   "bloco": "secao 3 trecho 15",
+   "latim": "anima a peccatis resuscitata. non solum a sordibus scelerum exurgere",
+   "traducao": "a alma ressuscitada dos pecados não só levantar-se das imundícies dos crimes",
+   "nota": "o ponto depois de «resuscitata», antes de minúscula, sai (Arquivo e Tesseract trazem o ponto); «sordibus» → «imundícies» (glossário)."
+  },
+  {
+   "bloco": "secao 3 trecho 15",
+   "latim": "sed et in bonis proficere «debet operibus, et mox necesse est ut caelesti pane satietur",
+   "traducao": "mas também progredir “deve nas boas obras, e logo é necessário que se sacie com o pão celeste",
+   "nota": "as aspas de abertura «« »» sem fecho ficam sem fecho (“); a ordem «debet operibus» é a do latim; ver G."
+  }
+ ],
+ "erros_de_parma": [
+  {
+   "chave": "l379:209:1232",
+   "bloco": "secao 1 evangelho",
+   "parma": "clamens",
+   "le": "clamans",
+   "traducao": "estava gritando e cortando-se com pedras",
+   "nota": "«clamens» → «clamans» (D5): «gritando»."
+  },
+  {
+   "chave": "l379:415:3237",
+   "bloco": "secao 1 trecho 3",
+   "parma": "Gadaronnorum",
+   "le": "Gadarenorum",
+   "traducao": "não traz nem dos gadarenos nem dos gerasenos",
+   "nota": "«Gadaronnorum» → «Gadarenorum» (D5): «gadarenos»."
+  },
+  {
+   "chave": "l379:877:1098",
+   "bloco": "secao 1 evangelho",
+   "parma": "vintus",
+   "le": "vinctus",
+   "traducao": "atado com grilhões e cadeias, rompera as cadeias",
+   "nota": "«vintus» → «vinctus» (D5): «atado»."
+  },
+  {
+   "chave": "l380:1230:2701",
+   "bloco": "secao 3 trecho 15",
+   "parma": "tidi",
+   "le": "tibi",
+   "traducao": "Mc 4, sobre: Qual é o teu nome?",
+   "nota": "«tidi» → «tibi» (D5), na indicação do trecho de Teofilato: «teu»."
+  },
+  {
+   "chave": "l382:1584:790",
+   "bloco": "secao 2 trecho 14",
+   "parma": "Mistice",
+   "le": "Mystice",
+   "traducao": "Misticamente, porém, depois do que foi dito vem Jairo",
+   "nota": "«Mistice» → «Mystice» (D5): «Misticamente»."
+  },
+  {
+   "chave": "l382:1779:449",
+   "bloco": "secao 2 trecho 12",
+   "parma": "angustis",
+   "le": "angustiis",
+   "traducao": "em angústias e perturbações",
+   "nota": "«angustis» → «angustiis» (D5): «angústias»."
+  },
+  {
+   "chave": "l382:1983:2719",
+   "bloco": "secao 2 trecho 17",
+   "parma": "perversibus",
+   "le": "perversis",
+   "traducao": "ou por costumes perversos",
+   "nota": "«perversibus» → «perversis» (D5): «perversos»."
+  }
+ ],
+ "exames": {
+  "secao 2 trecho 14: fórmula": "«et sequitur Jesus preces eorum» (Jerônimo, S2, Mc 5,22): «sequitur» é verbo com sujeito («Jesus») e objeto («preces»), não fórmula de lema; traduzido «e Jesus segue as suas preces» (lição 9). Não há lema nem «Segue-se:» a perder."
+ }
+}
