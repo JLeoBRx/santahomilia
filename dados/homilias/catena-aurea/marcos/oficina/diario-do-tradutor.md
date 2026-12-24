@@ -2290,3 +2290,21 @@ Leituras pelo sentido (com o que cada testemunha traz):
 - Só escrevi em `oficina/` (rascunhos/mc06.txt, especificacoes/mc06.json e este diário). Não toquei em latim/, fontes/, portugues/, revisao/, revisao-traducao/ nem nos documentos do projeto.
 - Commit de entrega: ver a mensagem do commit «Catena 2-03 (oficina): mc06 entregue para revisão (ciclo 2)».
 Entregue para revisão.
+
+## Fecho do lote mc03 a mc06 (tarefa 2-03, ciclo 2)
+
+| Capítulo | Commit de entrega |
+|---|---|
+| mc03 | `897c91d` |
+| mc04 | `6d1e8f5` |
+| mc05 | `348ba1b` |
+| mc06 | `22fc784` |
+
+Verificação final, rodada no ramo depois da entrega do mc06:
+
+- `medir-rascunho` nos quatro capítulos: 0 erros; os avisos que restam (mc05, seção 2, trecho 14, fórmula) têm exame na especificação.
+- `verificar-espec` e `verificar-diario` nos quatro capítulos: 0.
+- Testes: `node --test "ferramentas/testes/*.test.mjs"` → 868 aprovados, 0 falhas.
+- Só escrevi em `oficina/` (rascunhos, especificações e este diário). Não toquei em latim/, fontes/, portugues/, revisao/, revisao-traducao/, nem em mc01 e mc02.
+- Limitações: referências bíblicas não conferidas contra um texto bíblico; testemunhas de fontes/ comparadas só por texto, sem as imagens; Oxford e traduções modernas não consultados.
+- As dúvidas estão na parte G de cada capítulo; não apliquei revisão nem fechei capítulos.
