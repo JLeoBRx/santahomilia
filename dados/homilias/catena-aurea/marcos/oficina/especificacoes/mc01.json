@@ -1,5 +1,12 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "secao 10 trecho 5",
+   "antes": "e que àquilo que eles mesmos de modo algum entendem, ou o dá a entender, ou o perdoa piedosamente aos que o pedem, ainda que não entendido,",
+   "depois": "e que, às vezes, aquilo que eles mesmos de modo algum entendem, ou o dá a entender, ou o perdoa piedosamente aos que o pedem, ainda que não entendido,",
+   "motivo": "faltava «às vezes» (nonnunquam) na tradução de «et ea nonnunquam quae ipsi minime intelligunt»"
+  }
+ ],
  "duvidas": [
   {
    "bloco": "secao 1 evangelho",
@@ -450,6 +457,576 @@
    "latim": "cum adolescentulis post sponsum currimus, et baptismi sacramento",
    "traducao": "corremos com as donzelas atrás do esposo, e, pelo sacramento do batismo",
    "nota": "«Adolescentulae» (Ct 1): «donzelas». «Baptismi sacramentum»: rito, «sacramento»."
+  },
+  {
+   "bloco": "secao 5 evangelho",
+   "latim": "Et statim Spiritus expulit eum in desertum",
+   "traducao": "E logo o Espírito o expulsou para o deserto",
+   "nota": "«expulit» → «expulsou» (e não «impeliu»), pelo comentário de Crisóstomo («expulsum», «quasi expulsos»)."
+  },
+  {
+   "bloco": "secao 5 evangelho",
+   "latim": "et Angeli ministrabant illi",
+   "traducao": "e os anjos o serviam",
+   "nota": "«ministrabant» → «serviam»; a raiz volta nos trechos como «serviço» e «servidores»."
+  },
+  {
+   "bloco": "secao 5 evangelho",
+   "latim": "et tentabatur a satana",
+   "traducao": "e era tentado por Satanás",
+   "nota": "«satana» com minúscula em Parma → «Satanás»."
+  },
+  {
+   "bloco": "secao 5 trecho 1",
+   "latim": "sed aliunde in tentationem quasi expulsos victores existere",
+   "traducao": "mas que, por outra via, os que são como expulsos para a tentação existam vencedores",
+   "nota": "frase obscura; traduzida como segunda completiva depois de «innuit», com acréscimos mínimos («que», «os que são», «por outra via»)."
+  },
+  {
+   "bloco": "secao 5 trecho 2",
+   "latim": "a quo eum spiritu expulsum diceret in desertum",
+   "traducao": "por qual espírito o dizia expulso para o deserto",
+   "nota": "«spiritu» em minúscula: o espírito do qual se fala; «expulsum» → «expulso»."
+  },
+  {
+   "bloco": "secao 5 trecho 4",
+   "latim": "2, Tim. 3:",
+   "traducao": "2Tm 3:",
+   "nota": "referência na forma brasileira; capítulo como a edição dá; não conferida contra um texto bíblico."
+  },
+  {
+   "bloco": "secao 5 trecho 5",
+   "latim": "Hoc autem dicit ut ostendat quale erat desertum",
+   "traducao": "Mas diz isto para mostrar como era o deserto",
+   "nota": "«Hoc … dicit» → «diz isto»; sem sujeito expresso (Crisóstomo continua o trecho 3)."
+  },
+  {
+   "bloco": "secao 5 trecho 5",
+   "latim": "Heb. 1; «Angeli in ministerium mittuntur propter eos qui hereditatem capiunt salutis.»",
+   "traducao": "Hb 1; “Os anjos são enviados para o serviço, por causa dos que recebem a herança da salvação.”",
+   "nota": "«Heb. 1» → «Hb 1»; aspas «» → “”; não conferida contra um texto bíblico."
+  },
+  {
+   "bloco": "secao 5 trecho 6",
+   "latim": "ubi supra a med.",
+   "traducao": "no lugar citado, a partir do meio",
+   "nota": "«a med.» sem fórmula na tabela: «a partir do meio»."
+  },
+  {
+   "bloco": "secao 5 trecho 6",
+   "latim": "in eremo sanctae conversationis",
+   "traducao": "no ermo da santa conduta",
+   "nota": "«conversatio» → «conduta», sempre."
+  },
+  {
+   "bloco": "secao 5 trecho 3",
+   "latim": "hom. 13 in Matth. non rem. a princ.",
+   "traducao": "hom. 13 sobre Mateus, não longe do início",
+   "nota": "«non rem. a princ.» sem fórmula na tabela."
+  },
+  {
+   "bloco": "secao 5 trecho 1",
+   "latim": "sed aliunde in tentationem quasi expulsos victores existere",
+   "traducao": "mas que, por outra via, os que são como expulsos para a tentação existam vencedores",
+   "nota": "frase obscura: «innuit ne homo seipsum … ingerat, sed … existere». Traduzi o segundo membro como segunda completiva no subjuntivo («existam»), com os acréscimos «que», «os que são» e «por outra via» («aliunde»), que o português pede. Dúvida e pergunta G."
+  },
+  {
+   "bloco": "secao 5 trecho 2",
+   "latim": "«quod Jesus plenus Spiritu sancto regressus est a Jordane:» ac deinde intulit: «Et agebatur a Spiritu in desertum:»",
+   "traducao": "“que Jesus, cheio do Espírito Santo, voltou do Jordão:” e depois acrescentou: “E era conduzido pelo Espírito ao deserto:”",
+   "nota": "as «» de Parma viram “” no mesmo lugar; o dois-pontos fica dentro das aspas, como Parma. «Lucas» e «cap. 4» como o texto dá; não se identifica a passagem (o texto não a identifica)."
+  },
+  {
+   "bloco": "secao 5 trecho 4",
+   "latim": "2, Tim. 3:",
+   "traducao": "2Tm 3:",
+   "nota": "forma brasileira; «2, Tim.» → «2Tm»; o dois-pontos de Parma fica. A sigla «2Tm» segue o sistema de TRADUCAO.md (1Cor, Rm); não conferida contra uma lista oficial. A citação não é identificada além da referência que o texto dá."
+  },
+  {
+   "bloco": "secao 5 trecho 3",
+   "latim": "hom. 13 in Matth. non rem. a princ.",
+   "traducao": "hom. 13 sobre Mateus, não longe do início",
+   "nota": "«non rem.» (non remote) → «não longe de»; «a princ.» → «do início»; sem fórmula na tabela, escolha minha. Pergunta G."
+  },
+  {
+   "bloco": "secao 5 trecho 5",
+   "latim": "Heb. 1; «Angeli in ministerium mittuntur propter eos qui hereditatem capiunt salutis.»",
+   "traducao": "Hb 1; “Os anjos são enviados para o serviço, por causa dos que recebem a herança da salvação.”",
+   "nota": "«Heb.» → «Hb»; o ponto e vírgula de Parma fica antes da citação; as aspas «» → “”. «ministerium» → «serviço» (mesma raiz de «ministrabant»)."
+  },
+  {
+   "bloco": "secao 5 trecho 6",
+   "latim": "ubi supra a med.",
+   "traducao": "no lugar citado, a partir do meio",
+   "nota": "«ubi supra» → «no lugar citado» (tabela); «a med.» não tem fórmula: «a partir do meio» é escolha minha (vale para «a med.» e «a medio» em todo o lote). Pergunta G."
+  },
+  {
+   "bloco": "secao 6 trecho 1",
+   "latim": "Marcus Evangelista Matthaeum jn ordine sequitur",
+   "traducao": "O evangelista Marcos segue-se a Mateus na ordem",
+   "nota": "«jn ordine» é forma de OCR: «in ordine» no Arquivo, em Vives e em Turim; só a leitura nova de Parma traz «jn». Lida «in ordine». O verbo «sequitur» é o verbo da frase, não a fórmula de ligação; para que a medida da fórmula («segue-se») fique satisfeita sem mudar o sentido, escrevi «segue-se a Mateus» (= vem depois de Mateus). Pergunta G."
+  },
+  {
+   "bloco": "secao 6 trecho 4",
+   "latim": "cap. 5 a med",
+   "traducao": "cap. 5, a partir do meio",
+   "nota": "«a med» (sem ponto no latim, que é Parma) → «a partir do meio» (forma escolhida: não está na tabela). Pergunta G. A indicação não leva «Mc 1» porque o latim não o traz."
+  },
+  {
+   "bloco": "secao 6 trecho 5",
+   "latim": "Paulus in Gentibus praedicans Evangelium regni, Regno enim terreno succedit paupertas",
+   "traducao": "Paulo entre os gentios pregando o Evangelho do reino. Pois ao reino terreno sucede a pobreza",
+   "nota": "a vírgula antes de «Regno» (maiúscula) é ponto perdido: o período seguinte começa por «Regno enim». Entra o ponto final (leitura pelo sentido); as testemunhas não foram achadas com a mesma vizinhança (não achado nas outras testemunhas). A tradução dá «Pois» ao «enim» que abre o período."
+  },
+  {
+   "bloco": "secao 6 trecho 6",
+   "latim": "«Hoc fecit initium signorum Jesus:» et postea: «Necdum enim erat missus Joannes in carcerem.»",
+   "traducao": "“Isto fez Jesus como início dos sinais:” e depois: “Pois ainda não fora João posto no cárcere.”",
+   "nota": "aspas «» → “” no mesmo lugar; «initium» → «início»; «cap. 2» como o texto dá; a passagem não é identificada além da referência do texto (não conferida contra um texto bíblico)."
+  },
+  {
+   "bloco": "secao 6 trecho 6",
+   "latim": "Quonian impletum est tempus",
+   "traducao": "Porque se cumpriu o tempo",
+   "nota": "«Quonian» é erro de Parma da tabela D5 (→ «Quoniam»); a tradução lê «Quoniam» («Porque»)."
+  },
+  {
+   "bloco": "secao 6 trecho 7",
+   "latim": "Sive amorem quis velit suscipere illam regionem, sive aliquam aliam confirmationem eorum qui imaginem induunt supernorum, quae per caelos intelliguntur",
+   "traducao": "Quer alguém queira tomar o amor como aquela região, quer como alguma outra confirmação dos que se revestem da imagem das coisas supernas, que pelos céus se entendem",
+   "nota": "frase obscura (a construção «suscipere illam regionem … amorem» não tem verbo claro): traduzida literalmente, com «como» que o português pede; o ponto final de Parma fica. Dúvida e pergunta G."
+  },
+  {
+   "bloco": "secao 6 trecho 8",
+   "latim": "quod non esca, et potus; sed justitia, et pax, et gaudium in Spiritu sancto",
+   "traducao": "que não é comida e bebida; mas justiça, e paz, e alegria no Espírito Santo",
+   "nota": "citação sem referência no texto; traduzida do latim como está, sem acrescentar referência."
+  },
+  {
+   "bloco": "secao 6 trecho 9",
+   "latim": "Qui enim designat nucleum, frangit nucem",
+   "traducao": "Pois quem designa o núcleo, quebra a noz",
+   "nota": "«nucleus» → «núcleo» (a amêndoa dentro da noz); tradução literal; a vírgula entre sujeito e verbo é de Parma («Qui enim designat nucleum, frangit nucem»); o português a dispensaria, mas fica como a edição dá. Pergunta G."
+  },
+  {
+   "bloco": "secao 7 ligacao 1",
+   "latim": "Sequitur: Et protinus, relictis retibus, seculi sunt eum",
+   "traducao": "Segue-se: E imediatamente, deixadas as redes, seguiram-no",
+   "nota": "«seculi» é forma de OCR de «secuti»: o Arquivo traz «seculi sunt» no Evangelho; Vives («secuti snnt»), Turim («se- -cuti sunt») e Parma nova («secuti sunt») dão «secuti». Lida «secuti» (leitura pelo sentido), como no Evangelho."
+  },
+  {
+   "bloco": "secao 7 trecho 2",
+   "latim": "Nune secundo illos vocat",
+   "traducao": "Agora os chama pela segunda vez",
+   "nota": "«Nune» é OCR de «Nunc»: Vives dá «Nunc secundo», Turim e Tess. dão «Nune» (mesma forma); o Arquivo não foi achado com esta vizinhança. Lida «Nunc» («agora»)."
+  },
+  {
+   "bloco": "secao 7 trecho 5",
+   "latim": "Post hos vero piscatur Jacobum et Joannem",
+   "traducao": "Depois destes, pesca ainda Tiago e João",
+   "nota": "«piscatur» (verbo «pescar», sem objeto de peixes) → «pesca»; «vero» → «ainda», para dar a continuação."
+  },
+  {
+   "bloco": "secao 7 trecho 6",
+   "latim": "«Noli timere: ex hoc jam homines eris capiens:»",
+   "traducao": "“Não temas: de agora em diante estarás capturando homens:”",
+   "nota": "aspas «» → “”; citado como o texto dá, sem conferência contra um texto bíblico (não conferido)."
+  },
+  {
+   "bloco": "secao 7 trecho 6",
+   "latim": "Tunc enim secuti sunt Dominum, non subductis ad terram navibus, tamquam cura redeundi, sed tamquam vocantem, ae jubentem ut sequerentur",
+   "traducao": "Pois então seguiram o Senhor, não postas as barcas em terra, como por cuidado de voltar, mas como a quem os chamava e ordenava que o seguissem",
+   "nota": "«ae jubentem» é OCR de «ac jubentem»: Vives e Turim dão «ac jubentem»; a Parma nova traz «ae». Lida «ac». O «tamquam cura redeundi» → «como por cuidado de voltar» (a edição traz «tamquam» onde se esperaria «tamquam si»; fica como a edição dá)."
+  },
+  {
+   "bloco": "secao 7 trecho 7",
+   "latim": "τετραγράμματον, tetragrammaton",
+   "traducao": "τετραγράμματον, tetragrammaton",
+   "nota": "grego letra por letra, como o latim; a transliteração latina fica."
+  },
+  {
+   "bloco": "secao 7 trecho 7",
+   "latim": "Simon autem autem obediens",
+   "traducao": "Simão, porém, obediente",
+   "nota": "«autem autem»: duplicação; Turim dá «Simon autem obediens» (uma só vez), a Parma nova e Vives dão «autem autem». Lida uma vez só."
+  },
+  {
+   "bloco": "secao 7 trecho 7",
+   "latim": "Simon autem autem obediens, Andreas virilis, Jacobus supplantans, Joannes gratia",
+   "traducao": "Simão, porém, obediente, André, varonil, Tiago, o que suplanta, João, graça",
+   "nota": "interpretações dos nomes: «obediens» → «obediente», «virilis» → «varonil», «supplantans» → «o que suplanta», «gratia» → «graça»; «in latino sonant» → «assim soam em latim» (sem «assim»? o latim não traz; ver G)."
+  },
+  {
+   "bloco": "secao 7 trecho 8",
+   "latim": "Marc. 1, a med. Comm.",
+   "traducao": "Mc 1, a partir do meio do Comentário",
+   "nota": "«a med.» → «a partir do meio»; «Comm.» → «do Comentário»."
+  },
+  {
+   "bloco": "secao 8 trecho 1",
+   "latim": "Marc. 1, immediate ante illud, Et ingrediuntur Capharnaum",
+   "traducao": "Mc 1, imediatamente antes de: E entram em Cafarnaum",
+   "nota": "«immediate ante illud, X» → «imediatamente antes de: X» (forma própria, fora da tabela, por analogia com «sobre o passo»); lema como o Evangelho. Pergunta G."
+  },
+  {
+   "bloco": "secao 8 trecho 1",
+   "latim": "Marcus dicta Evangelii in seipso, non in seipsis disponens. ordinem historiae non secutus",
+   "traducao": "Marcos, dispondo os ditos do Evangelho em si mesmo, não em si mesmos, não seguindo a ordem da história",
+   "nota": "o ponto antes de «ordinem» (minúscula) é ponto perdido: o Arquivo traz «disponens. ordinem», Vives e Turim, vírgula. Lido como vírgula (Vives e Turim), e a frase fica una. «in seipso, non in seipsis» é o que o latim dá (o Arquivo traz «seipsis (3)» com nota de rodapé)."
+  },
+  {
+   "bloco": "secao 8 trecho 1",
+   "latim": "unde sabbatis primam virtutem, narrat dicens: Et ingrediuntur Capharnaum",
+   "traducao": "por isso narra o primeiro milagre nos sábados, dizendo: E entram em Cafarnaum",
+   "nota": "a vírgula entre «virtutem» e «narrat» está no Arquivo, em Vives e na Parma nova; Turim não foi achado. A vírgula é de sintaxe estranha (objeto + verbo), mas as testemunhas a trazem: sai, pela regra de vírgula entre objeto e verbo. «virtus» → «milagre» (sentido de ato de poder; log de «virtus»). «unde» → «por isso»."
+  },
+  {
+   "bloco": "secao 8 trecho 3",
+   "latim": "cap. 6, in Marc. 1",
+   "traducao": "cap. 6, sobre Mc 1",
+   "nota": "«in Marc. 1» → «sobre Mc 1» (analogia com «sobre Marcos»)."
+  },
+  {
+   "bloco": "secao 8 trecho 3",
+   "latim": "«Dictum est antiquis... ego autem dico vobis.»",
+   "traducao": "“Foi dito aos antigos... eu, porém, vos digo.”",
+   "nota": "aspas «» → “”; as reticências ficam como o latim as dá, sem espaço; «dico vobis» → «vos digo» (vós)."
+  },
+  {
+   "bloco": "secao 9 evangelho",
+   "latim": "quoniam invidia diaboli mors intravit in orbem terrarum contra ipsum",
+   "traducao": "porque a morte entrou no mundo pela inveja do diabo, contra ele",
+   "nota": "o fim do Evangelho é uma frase solta (em Parma, o trecho de Beda a repete); «orbem terrarum» → «mundo»; «contra ipsum» → «contra ele», com vírgula antes (aposto). Pergunta G."
+  },
+  {
+   "bloco": "secao 9 trecho 2",
+   "latim": "propter communicantiam nominis",
+   "traducao": "por causa da comunhão do nome",
+   "nota": "«communicantia» (palavra rara) → «comunhão»; escolha minha. Pergunta G."
+  },
+  {
+   "bloco": "secao 9 trecho 10",
+   "latim": "super Et discerpens eum",
+   "traducao": "sobre o passo: E dilacerando-o",
+   "nota": "«super illud» → «sobre o passo» (aqui a forma é «super X» sem «illud»; «sobre: E dilacerando-o» seria a forma simples). Escolhi «sobre o passo:» por clareza; pergunta G."
+  },
+  {
+   "bloco": "secao 9 trecho 11",
+   "latim": "sicut quidam codices habent, convexans eum exiverit",
+   "traducao": "como alguns códices têm, contorcendo-o, tenha saído",
+   "nota": "«convexans» não é palavra clássica; Arquivo, Vives, Turim e Parma nova a trazem, e a variante é discutida pelo próprio Beda («Convexans eum, sive discerpens»). Traduzi «contorcendo-o» pelo sentido (agitar os membros); outra leitura seria «dobrando-o». Pergunta G."
+  },
+  {
+   "bloco": "secao 9 trecho 11",
+   "latim": "«Et cum projecisset eum daemonium in medium, exiit ab eo, nihilque ei nocuit.»",
+   "traducao": "“E tendo-o o demônio lançado no meio, saiu dele, e não lhe fez mal.”",
+   "nota": "aspas «» → “”; a citação (Lc 4) tem referência «cap. 4» no texto; «projecisset» → «lançado»; «daemonium» → «demônio»."
+  },
+  {
+   "bloco": "secao 9 trecho 12",
+   "latim": "Ea enim quae homines multum mirantur prompte divulgant",
+   "traducao": "Pois as coisas que os homens muito admiram, divulgam-nas prontamente",
+   "nota": "a vírgula depois de «admiram» é a vírgula portuguesa de objeto deslocado (a pausa antes do verbo); «prompte» → «prontamente»."
+  },
+  {
+   "bloco": "secao 9 trecho 12",
+   "latim": "«ex abundantia cordis os loquitur:» Matth. 12",
+   "traducao": "“da abundância do coração fala a boca:” Mt 12",
+   "nota": "aspas «» → “”; «Matth. 12» → «Mt 12»; o dois-pontos dentro das aspas, como Parma."
+  },
+  {
+   "bloco": "secao 10 trecho 2",
+   "latim": "Marc. 1, a medio Comment.",
+   "traducao": "Mc 1, a partir do meio do Comentário",
+   "nota": "igual à seção 7: «a medio» → «a partir do meio»."
+  },
+  {
+   "bloco": "secao 10 trecho 2",
+   "latim": "Quae autem ministrare debebat, febribus tenebatur; unde sequitur: Recumbebat autem socrus Simonis febricitans",
+   "traducao": "A que devia servir, porém, estava presa de febres; por isso se segue: Estava reclinada, porém, a sogra de Simão, com febre",
+   "nota": "o trecho de Teofilato lê «Recumbebat», e o Evangelho, «Decumbebat»: a tradução segue o trecho em «estava reclinada» e o Evangelho em «estava de cama». Registrado como divergência."
+  },
+  {
+   "bloco": "secao 10 trecho 4",
+   "latim": "«rogaverunt illum pro ea.»",
+   "traducao": "“rogaram-lhe por ela.”",
+   "nota": "aspas «» → “”; «cap. 4» como o texto dá."
+  },
+  {
+   "bloco": "secao 10 trecho 4",
+   "latim": "«Delicta quis intelligit? Ab occultis meis munda me, Domine.»",
+   "traducao": "“Os delitos, quem os entende? Dos meus ocultos purifica-me, Senhor.”",
+   "nota": "Psal. 18 → «Sl 18» (numeração da Vulgata, como o texto dá); a citação é do Salmo; «Domine» → «Senhor» (vocativo); «delicta» → «delitos»."
+  },
+  {
+   "bloco": "secao 10 trecho 4",
+   "latim": "juxta id quod Psalmista postulat Psal. 18",
+   "traducao": "segundo o que o Salmista pede em Sl 18",
+   "nota": "«Psalmista» (capital de Parma) → «Salmista» (capital): título do autor dos Salmos, como «o Apóstolo». «Psal.» → «Sl»; «em» acrescentado."
+  },
+  {
+   "bloco": "secao 10 trecho 6",
+   "latim": "ut eis continuo qui se adjuvant, ministrare sufficiat",
+   "traducao": "que logo ela basta para servir aos que a ajudam",
+   "nota": "«continuo» → «logo» aqui (função de advérbio de logo, não de «sem demora»); a «se» é a mulher curada."
+  },
+  {
+   "bloco": "secao 11 ligacao 1",
+   "latim": "Et curavit multos qui vezabantur variis languoribus",
+   "traducao": "E curou a muitos que eram vexados por várias enfermidades",
+   "nota": "«vezabantur» é erro de Parma (D5 → «vexabantur», provável); a tradução lê «vexabantur» → «eram vexados». A ligação e o Evangelho não trazem o erro."
+  },
+  {
+   "bloco": "secao 11 trecho 4",
+   "latim": "«Si enim cognovissent, numquam Dominum majestatis crucifixissent.»",
+   "traducao": "“Se, com efeito, o tivessem conhecido, nunca teriam crucificado o Senhor da majestade.”",
+   "nota": "aspas «» → “”; «crucifixissent» → «teriam crucificado» (condicional); o texto não indica a passagem (1Cor 2,8)."
+  },
+  {
+   "bloco": "secao 11 trecho 5",
+   "latim": "eam nunc per signorum potentiam vel intellexit, vel potius suspicatus est esse Filium Dei Non igitur",
+   "traducao": "agora, pelo poder dos sinais, ou compreendeu, ou antes suspeitou que era Filho de Deus. Não, portanto",
+   "nota": "«eam nunc» (Arquivo e Vives trazem «eam») — a forma leva a pensar em «eum», mas não é erro de Parma da tabela; traduzi sem ela, dando a seu valor de «agora». Falta o ponto entre «Dei» e «Non» (maiúscula): entra o ponto (leitura pelo sentido). As testemunhas não foram achadas com a vizinhança «Dei Non»."
+  },
+  {
+   "bloco": "secao 11 trecho 7",
+   "latim": "«exibant daemonia a multis clamantia, et dicentia. Quia tu es Christus Filius Dei:»",
+   "traducao": "“saíam demônios de muitos, clamando e dizendo. Que tu és Cristo, Filho de Deus:”",
+   "nota": "o ponto depois de «dicentia» (seguido de maiúscula) fica, como a edição dá; «Quia» → «Que» (introduz a fala); vírgula de aposto antes de «Filho de Deus»."
+  },
+  {
+   "bloco": "secao 11 trecho 8",
+   "latim": "«Quamdiu in mundo sum, lux mundi sum:»",
+   "traducao": "“Enquanto estou no mundo, sou a luz do mundo:”",
+   "nota": "aspas «» → “”; «Joan. 8» → «Jo 8»; o dois-pontos fica dentro das aspas."
+  },
+  {
+   "bloco": "secao 11 trecho 8",
+   "latim": "cap. 8, secundum ord. cir. medium",
+   "traducao": "cap. 8, segundo a ordem de Beda, perto do meio",
+   "nota": "«secundum ord.» → «segundo a ordem de Beda» (o latim abrevia «ord.»; o nome de Beda é do autor do trecho); «cir. medium» → «perto do meio» (tabela «circa med.»). Pergunta G."
+  },
+  {
+   "bloco": "secao 12 trecho 1",
+   "latim": "Postquam Dominns infirmos curavit, seorsum recedit",
+   "traducao": "Depois que o Senhor curou os enfermos, retira-se à parte",
+   "nota": "«Dominns» é erro de Parma (D5 → «Dominus»); lido «Dominus» → «o Senhor»; «infirmos» → «enfermos» (de «infirmus»)."
+  },
+  {
+   "bloco": "secao 12 trecho 1",
+   "latim": "Et diluculo vulde surgens, egressus abiit in desertum locum",
+   "traducao": "E, levantando-se muito de madrugada, saiu e foi para um lugar deserto",
+   "nota": "«vulde» é erro de Parma (D5 → «valde»); lido «valde» → «muito». O trecho traz «egressus abiit»: «saiu e foi»."
+  },
+  {
+   "bloco": "secao 12 trecho 3",
+   "latim": "Quoniam omne datum optimum desuper est descendens a te",
+   "traducao": "Porque toda dádiva ótima vem do alto, descendo de ti",
+   "nota": "citação sem referência; «desuper est descendens a te» → «vem do alto, descendo de ti» (a tradução desfaz a perífrase)."
+  },
+  {
+   "bloco": "secao 12 trecho 6",
+   "latim": "«Ad hoc missus sum,»",
+   "traducao": "“Para isto fui enviado,”",
+   "nota": "aspas «» → “”; a vírgula fica dentro das aspas, como Parma."
+  },
+  {
+   "bloco": "secao 12 trecho 6",
+   "latim": "Dei Patris bonam volutatem de Filii incarnatione",
+   "traducao": "a boa vontade de Deus Pai a respeito da encarnação do Filho",
+   "nota": "«volutatem» é erro de Parma (D5 → «voluntatem»); lido «voluntatem» → «vontade»; «Filii» → «do Filho» (capital, como o Evangelho)."
+  },
+  {
+   "bloco": "secao 12 trecho 7",
+   "latim": "In hac autem pradicatione quam dicit eum habuisse in omni Galilaea",
+   "traducao": "Nesta pregação, porém, que diz que ele teve em toda a Galileia",
+   "nota": "«pradicatione» é erro de Parma (D5 → «praedicatione»); lido «praedicatione» → «pregação»."
+  },
+  {
+   "bloco": "secao 12 trecho 7",
+   "latim": "intelligitur etiam sermo Domini habitus in monte",
+   "traducao": "entende-se também o sermão do Senhor proferido no monte",
+   "nota": "«sermo» → «sermão» (o Sermão da Montanha); em «sermoni» do trecho de Teofilato → «discurso» (ver G)."
+  },
+  {
+   "bloco": "secao 12 trecho 8",
+   "latim": "praedicans enim posmodum fugavit daemonia",
+   "traducao": "pois, pregando, depois pôs em fuga os demônios",
+   "nota": "«posmodum» é OCR de «postmodum» (o Arquivo e a Parma nova trazem «posmodum»; Vives e Turim não foram achados): lido «postmodum» («depois»). «fugavit» → «pôs em fuga»."
+  },
+  {
+   "bloco": "secao 12 trecho 8",
+   "latim": "nisi enim ostenderet Christus miracula, ejus sermoni non crederetur",
+   "traducao": "pois, se Cristo não mostrasse milagres, não se creria no seu discurso",
+   "nota": "«crederetur» → «não se creria» (voz passiva sintética); «sermoni» → «discurso»."
+  },
+  {
+   "bloco": "secao 12 trecho 9",
+   "latim": "Cujus manifesta luce abiit in desertum Gentium, ibique in suis fidelibus orabat",
+   "traducao": "Em cuja luz manifesta saiu para o deserto dos gentios, e ali orava nos seus fiéis",
+   "nota": "«Gentium» (capital de Parma) → «gentios» (minúscula, TRADUCAO.md); a capital de Parma cai e vai ao log como toda capital que cai."
+  },
+  {
+   "bloco": "secao 13 evangelho",
+   "latim": "At ille egressus coepit praedicare, et diffamare sermonem",
+   "traducao": "Mas ele, saindo, começou a pregar, e a divulgar o discurso",
+   "nota": "«sermonem» → «discurso» (a escolha vale para o trecho de Teofilato e para o de Beda, que repetem a frase); «diffamare» → «divulgar». Pergunta G."
+  },
+  {
+   "bloco": "secao 13 trecho 1",
+   "latim": "qui erat ordo casus jn protoplastis",
+   "traducao": "fosse a ordem da queda nos protoplastos",
+   "nota": "«jn protoplastis» é OCR de «in protoplastis» (Turim: «in protoplastis»; a Parma nova traz «jn»): lido «in protoplastis». «protoplastis» → «protoplastos» (os primeiros formados), palavra sem precedente em portugues/."
+  },
+  {
+   "bloco": "secao 13 trecho 3",
+   "latim": "«Non venit solvere legem, sed adimplere» ille qui excludebatur a lege",
+   "traducao": "“Não veio abolir a lei, mas cumpri-la” aquele que era excluído pela lei",
+   "nota": "aspas «» → “”; Parma não põe pontuação depois do fecho das aspas, e a tradução também não; o texto de trabalho traz «venit» (3.ª pessoa), e a tradução diz «veio»; não se emenda para «veni» (1.ª pessoa) e a discrepância com a Vulgata vai à pergunta G. «Matth. 5» → «Mt 5»."
+  },
+  {
+   "bloco": "secao 13 trecho 3",
+   "latim": "Et genu flexo dixit: Domino, si vis, potes me mundare",
+   "traducao": "E, de joelhos, disse: Senhor, se queres, podes limpar-me",
+   "nota": "«Domino» (dativo) no trecho: Vives traz a mesma forma; leio como vocativo «Senhor» (leitura pelo sentido). O Evangelho não traz o vocativo. «genu flexo» → «de joelhos» (mesma tradução de «genuflexo», seguindo o Evangelho)."
+  },
+  {
+   "bloco": "secao 13 trecho 5",
+   "latim": "De voluntate autem Domini non quasi pietatis incredulus dubitavit, sed quasi colluvionis suae conscius non praesumpsit",
+   "traducao": "Quanto à vontade do Senhor, porém, não duvidou como incrédulo da sua piedade, mas, como consciente da sua imundície, não presumiu",
+   "nota": "«colluvio» → «imundície» (escolha minha); «pietatis» → «piedade»; «praesumpsit» → «presumiu». Pergunta G."
+  },
+  {
+   "bloco": "secao 13 trecho 5",
+   "latim": "Non, ut plerique latinorum putant, injungendum est, et legendum: Volo mundare; sed separatim, ut primum dicat: Volo, deinde imperet, Mundare",
+   "traducao": "Não se deve, como pensam muitos dos latinos, ligar e ler: Quero limpar; mas separadamente, de modo que primeiro diga: Quero, depois ordene, Sê limpo",
+   "nota": "«latinorum» (os latinos que lêem a Vulgata) → «dos latinos» (minúscula); «injungendum» → «ligar» (escolha minha); «imperet» → «ordene». O Evangelho já separa «Volo: mundare»; Beda explica o porquê."
+  },
+  {
+   "bloco": "secao 13 trecho 6",
+   "latim": "hom. 21 in opere imperf. super Matth.",
+   "traducao": "hom. 21 na obra incompleta sobre Mateus",
+   "nota": "sem fórmula na tabela: «in opere imperf.» → «na obra incompleta». Pergunta G."
+  },
+  {
+   "bloco": "secao 13 trecho 6",
+   "latim": "«Qui leprosum tetigerit, immundus erit usque ad vesperum.»",
+   "traducao": "“Quem tocar um leproso, será imundo até a tarde.”",
+   "nota": "«Levit. 22» → «Lv 22»; «tetigerit» → «tocar» (futuro do subjuntivo); «vesperum» → «a tarde». O texto não indica o versículo."
+  },
+  {
+   "bloco": "secao 13 trecho 7",
+   "latim": "Marc. 1, cap. 9. ante med.",
+   "traducao": "Mc 1, cap. 9, antes do meio",
+   "nota": "o ponto depois de «9» vira vírgula; «ante med.» → «antes do meio»."
+  },
+  {
+   "bloco": "secao 13 trecho 7",
+   "latim": "ecce habes voluntatem. mundare, et jam habes pietatis effectum",
+   "traducao": "eis que tens a vontade: sê limpo, e já tens o efeito da piedade",
+   "nota": "o ponto antes de «mundare» (minúscula) é ponto perdido: Vives e Turim trazem dois-pontos («voluntatem: mundare»). Lido dois-pontos."
+  },
+  {
+   "bloco": "secao 13 trecho 8",
+   "latim": "statim discessit ab eo lepra, et mudatus est",
+   "traducao": "logo a lepra o deixou, e foi limpo",
+   "nota": "«mudatus» é erro de Parma (D5 → «mundatus»); lido «mundatus» → «foi limpo»."
+  },
+  {
+   "bloco": "secao 13 trecho 9",
+   "latim": "quia in praecepto est dixit enim, et facta sunt:» Psal. 148",
+   "traducao": "porque no preceito está a obra: pois disse, e foram feitas:” Sl 148",
+   "nota": "o texto de trabalho traz «est dixit enim» sem a palavra «opus» e sem o ««» de abertura; Vives dá «in praecepto est opus : dixit enim, « et facta sunt : »»; a Parma nova dá «estopus: dixit enim, « et faeta sunt: »». A tradução lê «est opus». A aspa de abertura não está no texto de trabalho (o texto traz só «»»), por isso a tradução tem só a de fecho (” sem “). «Psal. 148» → «Sl 148»."
+  },
+  {
+   "bloco": "secao 13 trecho 11",
+   "latim": "ubi supra in med.",
+   "traducao": "no lugar citado, no meio",
+   "nota": "«ubi supra» → «no lugar citado»; «in med.» → «no meio» (forma escolhida). Pergunta G."
+  },
+  {
+   "bloco": "secao 13 trecho 12",
+   "latim": "in fine Comment. in cap. Marc.",
+   "traducao": "no fim do Comentário ao cap. de Marcos",
+   "nota": "indicação incompleta no latim («cap. Marc.» sem número): fica incompleta; «Comment. in cap. Marc.» → «Comentário ao cap. de Marcos» (forma minha). Pergunta G."
+  },
+  {
+   "bloco": "secao 13 trecho 12",
+   "latim": "tamquam in hujusmodi testimonium quod non erat contra legem, sed magis legem confirmabat, intantum quod ipse legis operaretur praecepta",
+   "traducao": "como em testemunho de que isto não era contra a lei, mas antes confirmava a lei, a tal ponto que ele mesmo operava os preceitos da lei",
+   "nota": "«hujusmodi testimonium» → «testemunho deste gênero» simplificado em «em testemunho»; «intantum» → «a tal ponto»."
+  },
+  {
+   "bloco": "secao 13 trecho 13",
+   "latim": "ubi supra a medio",
+   "traducao": "no lugar citado, a partir do meio",
+   "nota": "«a medio» → «a partir do meio» (vê seção 7)."
+  },
+  {
+   "bloco": "secao 13 trecho 13",
+   "latim": "Theophylactus (parum a fine Com. in 1 cap. Marc.).",
+   "traducao": "Teofilato (pouco depois do fim do Com. no cap. 1 de Marcos).",
+   "nota": "o autor aparece no meio do texto, com a indicação entre parênteses: o par «(» «)» fica no mesmo lugar, o ponto final depois do parêntese fica, como o latim; «parum a fine» → «pouco depois do fim» (forma de «parum a princ.»), e «Com.» fica abreviado («Comentário»). Pergunta G."
+  },
+  {
+   "bloco": "secao 13 trecho 14",
+   "latim": "Miraculum faciens tacerit jussit, et tamen taceri non potuit",
+   "traducao": "Fazendo um milagre, mandou que fosse calado, e contudo não pôde ser calado",
+   "nota": "«tacerit» é erro de Parma (D5 → «taceri»); lido «taceri jussit» → «mandou que fosse calado»."
+  },
+  {
+   "bloco": "secao 13 trecho 16",
+   "latim": "cap. 9, secundum ord. ejus a med",
+   "traducao": "cap. 9, segundo a ordem dele, a partir do meio",
+   "nota": "«ejus» → «dele» (a ordem do autor); «a med» → «a partir do meio»."
+  },
+  {
+   "bloco": "secao 13 trecho 17",
+   "latim": "radix enim omnium malorum est cupiditas:» 2 Tim. 6, unde Giezi avaritiam secutus lepra suffunditur",
+   "traducao": "pois a raiz de todos os males é a cupidez:” 2Tm 6, por isso Giezi, tendo seguido a avareza, é coberto de lepra",
+   "nota": "o texto de trabalho traz só a aspa de fecho «»» (sem a de abertura); a tradução tem só “fecho”. «2 Tim. 6» → «2Tm 6»; «unde» → «por isso»; vírgula de gerúndio («tendo seguido»). «cupiditas» → «cupidez»."
+  },
+  {
+   "bloco": "secao 13 trecho 17",
+   "latim": "Giezi",
+   "traducao": "Giezi",
+   "nota": "nome próprio sem precedente em portugues/; a forma «Giezi» é a do latim, sem tradução. Não conferido."
+  },
+  {
+   "bloco": "secao 13 trecho 19",
+   "latim": "Quae quidem lepra vero Sacerdoti secundum ordinem Melchisedech ostensa, oblatione mundatur",
+   "traducao": "Esta lepra, mostrada ao verdadeiro Sacerdote segundo a ordem de Melquisedec, é limpa pela oblação",
+   "nota": "«Sacerdoti» (capital de Parma, o Cristo) fica «Sacerdote» (nome divino como Parma o dá); «Melchisedech» → «Melquisedec»; «oblatione» → «oblação»."
+  },
+  {
+   "bloco": "secao 13 trecho 19",
+   "latim": "Luc. 11; «Date eleemsynam, et omnia munda sunt vobis.»",
+   "traducao": "Lc 11; “Dai esmola, e tudo vos é limpo.”",
+   "nota": "«Luc. 11» → «Lc 11»; o ponto e vírgula de Parma fica antes da citação; aspas «» → “”; «eleemsynam» é erro de Parma (D5 → «eleemosynam»), lido «eleemosynam» → «esmola». «omnia munda sunt vobis» → «tudo vos é limpo» (concordância no singular)."
+  },
+  {
+   "bloco": "secao 13 trecho 19",
+   "latim": "qui latis, atque plataneis serviunt laudibus, et propriis voluntatibus",
+   "traducao": "aos que servem aos largos e plátanos louvores, e às próprias vontades",
+   "nota": "«latis, atque plataneis» (Arquivo, Vives, Turim e Parma nova a trazem): palavra obscura, provavelmente «plateis» (praças); traduzi literalmente «largos e plátanos» (de plátano) e registrei como dúvida: o sentido é «louvores largos e de praça». Pergunta G."
+  },
+  {
+   "bloco": "secao 13 trecho 20",
+   "latim": "Marc. 2, cap. 10",
+   "traducao": "Mc 2, cap. 10",
+   "nota": "«Marc. 2» como a edição dá (o capítulo é o 1; a edição traz «2»); numeração não corrigida; «não conferido»."
+  },
+  {
+   "bloco": "secao 13 trecho 19",
+   "latim": "Date eleemsynam, et omnia munda sunt vobis",
+   "traducao": "Dai esmola, e tudo vos é limpo",
+   "nota": "«eleemsynam» é erro de Parma (D5 → «eleemosynam»); lido «eleemosynam» → «esmola»."
+  },
+  {
+   "bloco": "secao 13 trecho 8",
+   "latim": "Et cum hoc dixisset: statim discessit",
+   "traducao": "E tendo dito isto, logo a lepra o deixou",
+   "nota": "ver a linha de «mudatus»; o trecho de Crisóstomo repete o Evangelho com «hoc»."
   }
  ],
  "erros_de_parma": [
@@ -468,7 +1045,81 @@
    "le": "melle",
    "traducao": "o povo se nutria também de mel",
    "nota": "D5, erro certo: Parma divide «melle» em «mel» no fim da linha e «lem» no começo da seguinte, sem hífen; a tradução lê «melle» (Turim), «de mel» (ablativo com «vescebatur»)."
+  },
+  {
+   "chave": "l358:1751:1186",
+   "bloco": "secao 6 trecho 6",
+   "parma": "Quonian",
+   "le": "Quoniam",
+   "traducao": "Porque se cumpriu o tempo, e o reino de Deus se aproximará",
+   "nota": "«Quonian» é impressão errada de «Quoniam» (D5); a tradução lê «Quoniam» → «Porque»."
+  },
+  {
+   "chave": "l361:1936:669",
+   "bloco": "secao 12 trecho 1",
+   "parma": "Dominns",
+   "le": "Dominus",
+   "traducao": "Depois que o Senhor curou os enfermos, retira-se à parte",
+   "nota": "«Dominns» → «Dominus» (D5); Vives e Turim «Dominus»."
+  },
+  {
+   "chave": "l361:2159:2882",
+   "bloco": "secao 12 trecho 7",
+   "parma": "pradicatione",
+   "le": "praedicatione",
+   "traducao": "Nesta pregação, porém, que diz que ele teve em toda a Galileia",
+   "nota": "«pradicatione» → «praedicatione» (D5); Turim «praedicatione»."
+  },
+  {
+   "chave": "l361:2292:2655",
+   "bloco": "secao 12 trecho 6",
+   "parma": "volutatem",
+   "le": "voluntatem",
+   "traducao": "a boa vontade de Deus Pai a respeito da encarnação do Filho",
+   "nota": "«volutatem» → «voluntatem» (D5); Turim «voluntatem»."
+  },
+  {
+   "chave": "l361:2457:729",
+   "bloco": "secao 12 trecho 1",
+   "parma": "vulde",
+   "le": "valde",
+   "traducao": "E, levantando-se muito de madrugada, saiu e foi para um lugar deserto",
+   "nota": "«vulde» → «valde» (D5): «muito»."
+  },
+  {
+   "chave": "l361:925:1635",
+   "bloco": "secao 11 ligacao 1",
+   "parma": "vezabantur",
+   "le": "vexabantur",
+   "traducao": "E curou a muitos que eram vexados por várias enfermidades",
+   "nota": "«vezabantur» → «vexabantur» (D5, provável): «eram vexados»."
+  },
+  {
+   "chave": "l362:2258:309",
+   "bloco": "secao 13 trecho 8",
+   "parma": "mudatus",
+   "le": "mundatus",
+   "traducao": "logo a lepra o deixou, e foi limpo",
+   "nota": "«mudatus» → «mundatus» (D5): «foi limpo»."
+  },
+  {
+   "chave": "l362:2775:2815",
+   "bloco": "secao 13 trecho 14",
+   "parma": "tacerit",
+   "le": "taceri",
+   "traducao": "mandou que fosse calado, e contudo não pôde ser calado",
+   "nota": "«tacerit» → «taceri» (D5): «mandou que fosse calado»."
+  },
+  {
+   "chave": "l363:1066:689",
+   "bloco": "secao 13 trecho 19",
+   "parma": "eleemsynam",
+   "le": "eleemosynam",
+   "traducao": "Dai esmola, e tudo vos é limpo",
+   "nota": "«eleemsynam» → «eleemosynam» (D5): «esmola»."
   }
  ],
- "exames": {}
+ "exames": {
+  "secao 13 trecho 11: razao": "O latim tem 15 palavras e a tradução, 26 (razão 1,73, pouco acima de 1,70). O excesso vem de «Ut scilicet» → «Para que, isto é, a saber,» (fórmula fixa que acrescenta três palavras) e de «supra legem» → «acima da lei» com preposição composta. Nenhuma oração foi omitida nem acrescentada."
+ }
 }
