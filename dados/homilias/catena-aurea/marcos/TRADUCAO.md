@@ -180,6 +180,16 @@ incompleto («Marc. 4, cap.») fica incompleto.
 | lib. | liv. |
 | homil. | hom. |
 | quaest. | questão |
+| in opere imperfecto, in opere imper. | na obra incompleta |
+| de Verbis Domini | Sobre as palavras do Senhor |
+| de Quaest. Evang. | Questões sobre os Evangelhos |
+| ad finem Comment. | ao fim do Comentário |
+| a princ. | a partir do início |
+| al. a princ. | al., a partir do início («al.» como a edição o dá) |
+| aliq. ante med. | um tanto antes do meio |
+| aliq. ante finem | um tanto antes do fim |
+| hoc loco | neste lugar |
+| in primo Com. | no primeiro Comentário |
 
 O lema citado na indicação traduz-se como no Evangelho, mas fica como a edição
 o dá, ainda quando o abrevia ou o altera («super Cujus sum dignus» → «sobre: Do
@@ -241,9 +251,16 @@ qual sou digno»).
 | telonearii | coletores |
 | vectigal | tributo («vectigal» quando a frase fala da própria palavra latina) |
 | sordes | imundícies |
+| ad quod narrandum accedens, ad cujus narrationem accedit | passando a narrar isto / passa à narração disto (não «aproximando-se») |
+| sive (no começo de outra razão) | ou se |
+| petere (um lugar, a solidão) | buscar |
+| secundum quod est homo | enquanto é homem |
+| existens, com predicado | sendo |
+| spiculator | carrasco |
+| faber (Mc 6,3) | carpinteiro |
 
 As linhas acrescentadas às tabelas das indicações e do glossário depois do piloto
-vêm da revisão do ciclo 1 (`oficina/revisao.md`): formas que o tradutor fixou ou
+vêm das revisões dos ciclos 1 e 2 (`oficina/revisao.md`): formas que o tradutor fixou ou
 que o revisor decidiu, dentro destes mesmos critérios.
 
 ## Fórmulas fixas

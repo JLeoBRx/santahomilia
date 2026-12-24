@@ -11,13 +11,115 @@
    "antes": "cegueira do coração deles, convém",
    "depois": "cegueira do coração deles convém",
    "motivo": "sem vírgula entre o sujeito oracional e o verbo (lição 7 do ciclo 1)."
+  },
+  {
+   "bloco": "secao 1 evangelho",
+   "antes": "Salvar uma vida, ou perdê-la?",
+   "depois": "Salvar a alma, ou perdê-la?",
+   "motivo": "R-mc03-01 (revisor): «Animam salvam facere»: Beda (trecho 4) pergunta por que o Senhor falou da salvação da alma; o lema manda (lição 2 do piloto)."
+  },
+  {
+   "bloco": "secao 1 trecho 4",
+   "antes": "Salvar uma vida, ou perdê-la?",
+   "depois": "Salvar a alma, ou perdê-la?",
+   "motivo": "R-mc03-02 (revisor): O mesmo versículo, repetido por Beda, que em seguida comenta «de animae salvatione»."
+  },
+  {
+   "bloco": "secao 1 trecho 4",
+   "antes": "está posta pelo homem",
+   "depois": "está posta em lugar do homem",
+   "motivo": "R-mc03-03 (revisor): «pro homine positam»: a alma posta em lugar do homem, segundo o modo das Escrituras."
+  },
+  {
+   "bloco": "secao 2 trecho 1",
+   "antes": "fizeram da voz do Salvador um conselho",
+   "depois": "fizeram conselho sobre a voz do Salvador",
+   "motivo": "R-mc03-04 (revisor): «de voce Salvatoris fecerunt consilium»: o conselho foi sobre a palavra do Salvador, não feito dela."
+  },
+  {
+   "bloco": "secao 2 trecho 4",
+   "antes": "que se aproximassem de barquinha",
+   "depois": "que se aproximassem da barquinha",
+   "motivo": "R-mc03-05 (revisor): G-04: a alternativa do tradutor; o português pede o artigo."
+  },
+  {
+   "bloco": "secao 2 trecho 6",
+   "antes": "para que a multidão não o louvasse",
+   "depois": "para que a multidão não o ferisse",
+   "motivo": "R-mc03-06 (revisor): «ne lauderet»: Parma imprime «lauderet», que não é forma latina; Turim traz «lederet» (laederet), e a frase termina em «conservetur illaesus». Registrado como erro de Parma na especificação."
+  },
+  {
+   "bloco": "secao 2 trecho 7",
+   "antes": "Por que tu enarras as minhas justiças?",
+   "depois": "Por que tu narras as minhas justiças?",
+   "motivo": "R-mc03-07 (revisor): G-13: «enarras» não é português corrente; «enarrare» é narrar."
+  },
+  {
+   "bloco": "secao 3 trecho 6",
+   "antes": "e de três em três e de quatro em quatro foram enviados a pregar os apóstolos",
+   "depois": "e três vezes quatro foram os apóstolos enviados a pregar",
+   "motivo": "R-mc03-08 (revisor): «ter quaterni» é três grupos de quatro (a frase anterior: «Ter autem quatuor duodecim faciunt»), não «trini et quaterni» do trecho 5."
+  },
+  {
+   "bloco": "secao 3 trecho 12",
+   "antes": "que tem derrubados todos os desejos da carne",
+   "depois": "que tem suplantados todos os desejos da carne",
+   "motivo": "R-mc03-09 (revisor): «supplantata»: Jerônimo joga com o nome de Jacó/Tiago, o suplantador."
+  },
+  {
+   "bloco": "secao 3 trecho 16",
+   "antes": "pois muitos, conhecendo coisas profundas, as proferem em nome de Deus",
+   "depois": "pois, conhecendo muitas coisas profundas, proferem-nas em nome de Deus",
+   "motivo": "R-mc03-10 (revisor): Concordância: «multa profunda scientes» é neutro plural, objeto de «scientes»; o sujeito de «proferunt» fica implícito (lição 3 do mc02)."
+  },
+  {
+   "bloco": "secao 4 trecho 3",
+   "antes": "nem sequer a hora de comer ficasse livre",
+   "depois": "nem sequer a hora de comer ficava livre",
+   "motivo": "R-mc03-11 (revisor): «ut … maneret» é consecutiva; em português, indicativo."
+  },
+  {
+   "bloco": "secao 4 trecho 3",
+   "antes": "como que em sentido alheio",
+   "depois": "como que fora de si",
+   "motivo": "R-mc03-12 (revisor): G-07: «in alieno sensu» é fora do juízo, e o lema seguinte diz «in furorem versus est»."
+  },
+  {
+   "bloco": "secao 5 trecho 4",
+   "antes": "passados embora os volumes dos séculos",
+   "depois": "passadas embora as voltas dos séculos",
+   "motivo": "R-mc03-13 (revisor): «saeculorum voluminibus»: «volumen» aqui é a volta, a revolução dos séculos; «volumes» seria livro ou massa."
+  },
+  {
+   "bloco": "secao 5 trecho 5",
+   "antes": "A blasfêmia, porém, contra o Espírito Santo seja contra Deus.",
+   "depois": "A blasfêmia, porém, contra o Espírito Santo é contra Deus.",
+   "motivo": "R-mc03-14 (revisor): Parma imprime «contra Deum sit» (vista na imagem, p. 356), como Vivès; Turim «fit». Em oração principal, «seja» não diz nada em português; «é» serve à leitura de Parma sem tomar a de Turim. Dúvida registrada."
+  },
+  {
+   "bloco": "secao 5 trecho 8",
+   "antes": "são retidos pelo crime de blasfêmia irremissível",
+   "depois": "incorrem no crime de blasfêmia irremissível",
+   "motivo": "R-mc03-15 (revisor): «crimine tenentur»: ser réu de um crime."
+  },
+  {
+   "bloco": "secao 6 trecho 2",
+   "antes": "Disto, porém, seja manifesto",
+   "depois": "Disto, porém, fique manifesto",
+   "motivo": "R-mc03-16 (revisor): Parma imprime «manifestum sit» (vista na imagem, p. 356), como Vivès; Turim «fit». O subjuntivo de Parma é jussivo: «fique manifesto». Dúvida registrada."
+  },
+  {
+   "bloco": "secao 2 trecho 2",
+   "antes": "Estes, pois, quando os fariseus procuravam matar o Cristo.",
+   "depois": "Estes, pois, com os fariseus, procuravam matar o Cristo.",
+   "motivo": "R-mc03-17 (revisor): G-03: Parma imprime «cum Pharisaei» (vista na imagem, p. 353); Turim «cum Phariseis». «cum» é preposição e «Pharisaei» está por «Pharisaeis»: leitura pelo sentido, como em mc01 R-07. Dúvida registrada."
   }
  ],
  "duvidas": [
   {
    "bloco": "secao 1 evangelho",
    "latim": "Animam salvam facere, an perdere?",
-   "traducao": "Salvar uma vida, ou perdê-la?",
+   "traducao": "Salvar a alma, ou perdê-la?",
    "nota": "«animam» → «uma vida» (o trecho de Beda discute: a alma pelo homem, «Animam» posto pelo homem); a pergunta fica com «?»."
   },
   {
@@ -95,19 +197,19 @@
   {
    "bloco": "secao 2 trecho 1",
    "latim": "de voce Salvatoris fecerunt consilium",
-   "traducao": "fizeram da voz do Salvador um conselho",
+   "traducao": "fizeram conselho sobre a voz do Salvador",
    "nota": "«voce» → «voz» (literal); a tradução diz «um conselho» como o latim: «consilium»."
   },
   {
    "bloco": "secao 2 trecho 2",
    "latim": "Isti ergo cum Pharisaei Christum interficere conabantur.",
-   "traducao": "Estes, pois, quando os fariseus procuravam matar o Cristo.",
-   "nota": "A frase não tem oração principal: a tradução fica sem principal, como o latim (nada se acrescenta); pergunta em G."
+   "traducao": "Estes, pois, com os fariseus, procuravam matar o Cristo.",
+   "nota": "A frase não tem oração principal: a tradução fica sem principal, como o latim (nada se acrescenta); pergunta em G. Revisão (ciclo 2): Parma imprime «cum Pharisaei» (vista na imagem de Parma, p. 353); Turim «cum Phariseis». «cum» é preposição e «Pharisaei» está por «Pharisaeis»: leitura pelo sentido, que dá a oração principal (R-mc03-17)."
   },
   {
    "bloco": "secao 2 trecho 4",
    "latim": "(Marc. 3, super Jussit discipulos ut appellerent in naviculam)",
-   "traducao": "Mc 3, sobre: Mandou aos discípulos que se aproximassem de barquinha",
+   "traducao": "Mc 3, sobre: Mandou aos discípulos que se aproximassem da barquinha",
    "nota": "O lema da indicação fica como a edição o cita («Jussit … appellerent in naviculam», diferente do Evangelho, que traz «Et dixit … ut in navicula sibi deservirent»): traduzido literalmente; o «de barquinha» tira o «in» de lugar; ver G."
   },
   {
@@ -119,7 +221,7 @@
   {
    "bloco": "secao 2 trecho 7",
    "latim": "«Peccatori enim dixit Deus: Quare tu enarras justitias meas?» Psal. 49.",
-   "traducao": "“Ao pecador, com efeito, disse Deus: Por que tu enarras as minhas justiças?” Sl 49.",
+   "traducao": "“Ao pecador, com efeito, disse Deus: Por que tu narras as minhas justiças?” Sl 49.",
    "nota": "«Psal.» → «Sl» (Vulgata); «enim» → «com efeito»; «enarras» → «enarras» (verbo latino mantido, sem equivalente corrente no português: ver G); referência não conferida."
   },
   {
@@ -167,7 +269,7 @@
   {
    "bloco": "secao 3 trecho 12",
    "latim": "qui supplantata habet tota desideria carnis et Joannem, qui gratia accepit quod alii per laborem tenent.!",
-   "traducao": "que tem derrubados todos os desejos da carne, e João, que recebeu por graça o que outros têm por trabalho.",
+   "traducao": "que tem suplantados todos os desejos da carne, e João, que recebeu por graça o que outros têm por trabalho.",
    "nota": "O «!» depois do ponto é ruído do OCR: Arquivo e Vivès trazem «tenent. Sequitur», sem «!»; o Tesseract traz «tenent. ! Sequitur»; a tradução termina em ponto. «supplantata» tem a mesma forma em todas as testemunhas: lido «derrubados»."
   },
   {
@@ -203,7 +305,7 @@
   {
    "bloco": "secao 3 trecho 16",
    "latim": "Et Thomam, qui est abyssus: multa enim profunda scientes Dei nomine proferunt",
-   "traducao": "E a Tomé, que é abismo: pois muitos, conhecendo coisas profundas, as proferem em nome de Deus",
+   "traducao": "E a Tomé, que é abismo: pois, conhecendo muitas coisas profundas, proferem-nas em nome de Deus",
    "nota": "«abyssus» → «abismo»; «multa profunda scientes» → «muitos, conhecendo coisas profundas»."
   },
   {
@@ -227,7 +329,7 @@
   {
    "bloco": "secao 4 trecho 3",
    "latim": "quasi in alieno eum sensu locutum esse credebant",
-   "traducao": "julgavam que ele tinha falado como que em sentido alheio",
+   "traducao": "julgavam que ele tinha falado como que fora de si",
    "nota": "«in alieno sensu» → «em sentido alheio» (literal); alternativa: «fora de si», ver G."
   },
   {
@@ -287,7 +389,7 @@
   {
    "bloco": "secao 5 trecho 4",
    "latim": "post judicium universale transactis licet saeculorum voluminibus",
-   "traducao": "depois do juízo universal, passados embora os volumes dos séculos",
+   "traducao": "depois do juízo universal, passadas embora as voltas dos séculos",
    "nota": "«transactis licet» → «passados embora»; «voluminibus» → «volumes»."
   },
   {
@@ -299,8 +401,8 @@
   {
    "bloco": "secao 5 trecho 5",
    "latim": "sed injuria Dei remissionem non habet. blasphemia autem in Spiritum sanctum contra Deum sit.",
-   "traducao": "mas a injúria a Deus não tem remissão. A blasfêmia, porém, contra o Espírito Santo seja contra Deus.",
-   "nota": "«blasphemia» minúscula depois de ponto: Arquivo e Turim trazem «Blasphemia», com maiúscula, e o Tesseract «blasphemia»; o ponto é verdadeiro: a tradução abre frase nova. «sit» (subjuntivo) fica «seja»; ver G."
+   "traducao": "mas a injúria a Deus não tem remissão. A blasfêmia, porém, contra o Espírito Santo é contra Deus.",
+   "nota": "«blasphemia» minúscula depois de ponto: Arquivo e Turim trazem «Blasphemia», com maiúscula, e o Tesseract «blasphemia»; o ponto é verdadeiro: a tradução abre frase nova. «sit» (subjuntivo) fica «seja»; ver G. Revisão (ciclo 2): Parma imprime «contra Deum sit» (vista na imagem de Parma, p. 356), como Vivès; Turim «fit». «é contra Deus» serve à leitura de Parma sem tomar a de Turim (R-mc03-14)."
   },
   {
    "bloco": "secao 5 trecho 5",
@@ -379,6 +481,18 @@
    "latim": "Praeoccupans autem turba ingreditur, quia differente Judaea, gentilitas fluxit ad Christum",
    "traducao": "A multidão, porém, antecipando-se, entra, porque, tardando a Judeia, a gentilidade correu para Cristo",
    "nota": "«Praeoccupans» → «antecipando-se»; «differente Judaea» → «tardando a Judeia» (ablativo absoluto)."
+  },
+  {
+   "bloco": "secao 2 trecho 6",
+   "latim": "etenim ne lauderet eum turba",
+   "traducao": "para que a multidão não o ferisse",
+   "nota": "Revisão (ciclo 2): Parma imprime «lauderet» (vista na imagem de Parma, p. 353), que não é forma latina; Turim «lederet» (laederet), e a frase termina em «conservetur illaesus»: leitura pelo sentido (R-mc03-06)."
+  },
+  {
+   "bloco": "secao 6 trecho 2",
+   "latim": "Ex hoc autem manifestum sit quod",
+   "traducao": "Disto, porém, fique manifesto",
+   "nota": "Revisão (ciclo 2): Parma imprime «manifestum sit» (vista na imagem de Parma, p. 356), como Vivès; Turim «fit». O subjuntivo de Parma é jussivo (R-mc03-16)."
   }
  ],
  "erros_de_parma": [

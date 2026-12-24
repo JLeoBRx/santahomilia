@@ -1,11 +1,144 @@
 {
- "mudancas": [],
+ "mudancas": [
+  {
+   "bloco": "secao 1 trecho 7",
+   "antes": "Ainda que o profeta tenha parentes ilustres",
+   "depois": "Ou também, se o profeta tiver parentes ilustres",
+   "motivo": "R-mc06-01 (revisor): «Sive etiam … habeat»: «sive» é «ou se», outra razão ao lado da anterior; não é concessiva."
+  },
+  {
+   "bloco": "secao 2 trecho 8",
+   "antes": "de outro modo o apóstolo teria agido contra este preceito, o qual ganhava o sustento com o trabalho das suas mãos;",
+   "depois": "de outro modo o apóstolo, que ganhava o sustento com o trabalho das suas mãos, teria agido contra este preceito;",
+   "motivo": "R-mc06-02 (revisor): «qui» retoma «Apostolus», não «praeceptum»; em português o relativo vai junto do apóstolo."
+  },
+  {
+   "bloco": "secao 2 trecho 13",
+   "antes": "O óleo, com efeito, cura também as fadigas, e é causa",
+   "depois": "O óleo, com efeito, cura as fadigas, e é causa",
+   "motivo": "R-mc06-03 (revisor): «et … et» é um par, não «também» (lição 6 do mc02)."
+  },
+  {
+   "bloco": "secao 3 trecho 5",
+   "antes": "quando diziam Mt 3:",
+   "depois": "quando dizia Mt 3:",
+   "motivo": "R-mc06-04 (revisor): Parma imprime «quando dicebant» (vista na imagem, p. 371), como Vivès; Turim «dicebat». Quem diz «Raça de víboras» é João: leitura pelo sentido. Dúvida registrada."
+  },
+  {
+   "bloco": "secao 3 trecho 6",
+   "antes": "A mim, de fato, parece que se diz profeta este de quem Moisés disse",
+   "depois": "A mim, de fato, parece que se referem a este profeta de quem Moisés disse",
+   "motivo": "R-mc06-05 (revisor): G-12: Parma imprime «dicere» (vista na imagem, p. 371: o segundo «e» quase não imprimiu, e o OCR leu «die re.»), como Vivès e Turim; «hunc Prophetam dicere» é «referir-se a este profeta»."
+  },
+  {
+   "bloco": "secao 4 evangelho",
+   "antes": "Ela, tendo saído, disse à sua mãe. Que hei de pedir?",
+   "depois": "Ela, tendo saído, disse à sua mãe: Que hei de pedir?",
+   "motivo": "R-mc06-06 (revisor): O ponto antes da fala não é admitido pelo português (como em mc04 G-16); a ligação do trecho 9 traz a vírgula."
+  },
+  {
+   "bloco": "secao 4 trecho 7",
+   "antes": "Só entre os mortais Herodes e o Faraó leem-se ter celebrado com alegrias festivas o dia do seu natalício",
+   "depois": "De todos os mortais, só de Herodes e do Faraó se lê que celebraram com alegrias festivas o dia do seu natalício",
+   "motivo": "R-mc06-07 (revisor): «Soli mortalium … leguntur … celebrasse»: o nominativo com infinitivo passa a «se lê que»; «leem-se ter celebrado» não é português."
+  },
+  {
+   "bloco": "secao 4 trecho 15",
+   "antes": "O Faraó, porém, não se lê que tenha cometido nada de tal loucura.",
+   "depois": "Do Faraó, porém, não se lê que tenha cometido nada de tal loucura.",
+   "motivo": "R-mc06-08 (revisor): O mesmo nominativo com infinitivo («Pharao … commisisse legitur»)."
+  },
+  {
+   "bloco": "secao 4 trecho 15",
+   "antes": "e os eleitos passam pela morte do mundo ao repouso",
+   "depois": "e os eleitos, pela morte, passam do mundo ao repouso",
+   "motivo": "R-mc06-09 (revisor): «per mortem transeunt e mundo»: «pela morte do mundo» juntava as duas expressões. G-22 aceita: Parma imprime «nescitur» (vista na imagem, p. 372), lido «nascitur» (Jó 5,7)."
+  },
+  {
+   "bloco": "secao 4 trecho 17",
+   "antes": "insinua a diminuição da fama dele, pela qual Cristo era crido pelo povo",
+   "depois": "insinua a diminuição daquela fama pela qual Cristo era crido pelo povo",
+   "motivo": "R-mc06-10 (revisor): G-23: «illius» concorda com «famae» («daquela fama»), e «qua» retoma a fama."
+  },
+  {
+   "bloco": "secao 5 trecho 7",
+   "antes": "pedindo, com efeito, a solidão",
+   "depois": "buscando, com efeito, a solidão",
+   "motivo": "R-mc06-11 (revisor): «petendo solitudinem»: «petere» é buscar, ir a, como no mesmo trecho «locum petiere desertum» («buscaram um lugar deserto»)."
+  },
+  {
+   "bloco": "secao 5 trecho 8",
+   "antes": "por isso se congregam junto a Cristo, o verdadeiro, mas pastor; o qual: entregou-lhes alimento espiritual",
+   "depois": "por isso se congregam junto a Cristo, verdadeiro pastor; o qual lhes entregou alimento espiritual",
+   "motivo": "R-mc06-12 (revisor): G-24: Parma imprime «verum sed congregantur pastorem; qui: tradidit» (vista na imagem, p. 373); Vivès e Turim, «verum congregantur pastorem; qui tradidit». O «sed» e os dois-pontos são erro de impressão: leitura pelo sentido. Dúvida registrada."
+  },
+  {
+   "bloco": "secao 5 trecho 13",
+   "antes": "Cristo, porém, que busca os desertos dos gentios, muitas multidões de fiéis seguem, deixadas as muralhas do antigo modo de vida.",
+   "depois": "Muitas multidões de fiéis, porém, deixadas as muralhas do antigo modo de vida, seguem Cristo, que busca os desertos dos gentios.",
+   "motivo": "R-mc06-13 (revisor): Ordem portuguesa: o objeto anteposto («Christum … sequuntur») deixava a frase ambígua."
+  },
+  {
+   "bloco": "secao 6 trecho 1",
+   "antes": "para narrar isto o evangelista aproxima-se, dizendo",
+   "depois": "o evangelista passa à narração disto, dizendo",
+   "motivo": "R-mc06-14 (revisor): «ad cujus narrationem Evangelista accedit»: passar a narrar, como em mc05 (R-mc05-01)."
+  },
+  {
+   "bloco": "secao 6 trecho 3",
+   "antes": "por isso se segue: E, respondendo, disse-lhes: Dai-lhes vós de comer.",
+   "depois": "por isso se segue: E, respondendo, disse-lhes: Dai-lhes de comer.",
+   "motivo": "R-mc06-15 (revisor): O lema do trecho é «Date eis manducare», sem «vos»: o lema segue o latim do trecho (lição 2 do piloto)."
+  },
+  {
+   "bloco": "secao 6 trecho 6",
+   "antes": "Isto ter sido feito pelo Senhor os demais evangelistas omitiram.",
+   "depois": "Que isto foi feito pelo Senhor, os demais evangelistas omitiram.",
+   "motivo": "R-mc06-16 (revisor): O infinitivo sujeito («Hoc a Domino factum esse … praetermiserunt») passa a oração com «que»."
+  },
+  {
+   "bloco": "secao 6 trecho 6",
+   "antes": "por isso não perturba, porque um diz a parte",
+   "depois": "isto não perturba, porque um diz a parte",
+   "motivo": "R-mc06-17 (revisor): «ideo non hoc movet, quia»: «ideo … quia» é correlativo («não perturba por isto: porque»), não «por isso»."
+  },
+  {
+   "bloco": "secao 6 trecho 14",
+   "antes": "porque, vindo na carne, prega nada além do que foi pregado",
+   "depois": "porque, vindo na carne, não prega outra coisa além do que foi pregado",
+   "motivo": "R-mc06-18 (revisor): «non alia quam quae praedicata sunt praedicat»: a negação cai no português."
+  },
+  {
+   "bloco": "secao 7 trecho 1",
+   "antes": "para que o precedessem: para o outro lado do estreito, a Betsaida",
+   "depois": "para que o precedessem para o outro lado do estreito, a Betsaida",
+   "motivo": "R-mc06-19 (revisor): Os dois-pontos depois de «praecederent» são de Parma e cortam a frase; o lema do Evangelho não os tem."
+  },
+  {
+   "bloco": "secao 7 trecho 4",
+   "antes": "O que convém entender de Cristo segundo é homem",
+   "depois": "O que convém entender de Cristo enquanto é homem",
+   "motivo": "R-mc06-20 (revisor): G-30: «secundum quod est homo» é «enquanto é homem»."
+  },
+  {
+   "bloco": "secao 7 trecho 17",
+   "antes": "de modo que se julgasse que Jesus quisera passar adiante dos discípulos, como fatigados no mar.",
+   "depois": "de modo que se julgasse que Jesus quisera como que passar adiante dos discípulos fatigados no mar.",
+   "motivo": "R-mc06-21 (revisor): «ut quasi laborantes in mari discipulos praeterire Jesus voluisse putaretur»: «quasi» vai com o verbo; «laborantes in mari» é atributo dos discípulos."
+  },
+  {
+   "bloco": "secao 8 trecho 6",
+   "antes": "E todos quantos o tocavam eram salvos cumprir-se-á quando fugirá a dor, e o gemido.",
+   "depois": "E todos quantos o tocavam eram salvos, cumprir-se-á quando fugir a dor, e o gemido.",
+   "motivo": "R-mc06-22 (revisor): A vírgula que fecha o lema; «quando fugiet» pede o futuro do subjuntivo."
+  }
+ ],
  "duvidas": [
   {
    "bloco": "secao 1 trecho 8",
    "latim": "pauca ihi signa fecit",
    "traducao": "fez ali poucos sinais",
-   "nota": "«ihi» → «ibi» (D5, l385:351:3607; o mesmo trecho traz «ibi fierent» logo depois): «ali»."
+   "nota": "«ihi» → «ibi» (D5, l385:351:3607; o mesmo trecho traz «ibi fierent» logo depois): «ali». Revisão (ciclo 2): Parma imprime «ibi» (vista na imagem de Parma, p. 369): «ihi» é leitura dos dois OCRs, e a linha 42 da tabela erros-de-parma.tsv (D5) não se confirma. A tradução não muda; a tabela e o latim ficam para a proposta 1-07."
   },
   {
    "bloco": "secao 1 trecho 6",
@@ -35,7 +168,7 @@
    "bloco": "secao 2 trecho 11",
    "latim": "Allegorice autem perperam onera saeculi",
    "traducao": "Alegoricamente, porém, pelo alforje designam-se os fardos do século",
-   "nota": "«perperam» → «per peram» («pelo alforje»); Vivès e Tesseract trazem a mesma forma «perperam»; nenhuma testemunha traz «per peram»."
+   "nota": "«perperam» → «per peram» («pelo alforje»); Vivès e Tesseract trazem a mesma forma «perperam»; nenhuma testemunha traz «per peram». Revisão (ciclo 2): Parma imprime «perperam» (vista na imagem de Parma, p. 370); Turim «per peram». O paralelo «per panem … per aes» pede «per peram»: leitura pelo sentido (G-08 aceita)."
   },
   {
    "bloco": "secao 2 trecho 13",
@@ -65,7 +198,7 @@
    "bloco": "secao 3 ligacao 1",
    "latim": "Ali? autem dicebant",
    "traducao": "Outros, porém, diziam",
-   "nota": "«Ali?» → «Alii» («Outros»); só o Tesseract traz esta forma."
+   "nota": "«Ali?» → «Alii» («Outros»); só o Tesseract traz esta forma. Revisão (ciclo 2): Parma imprime «Alii» (vista na imagem de Parma, p. 370): «Ali?» é leitura do OCR. O latim de trabalho fica para a proposta 1-07."
   },
   {
    "bloco": "secao 3 trecho 7",
@@ -95,7 +228,7 @@
    "bloco": "secao 4 trecho 16",
    "latim": "sic hic sic cruciat quos amat",
    "traducao": "se aqui assim atormenta aqueles que ama",
-   "nota": "«sic hic sic cruciat» (Parma): só o Turim traz «si hic sic cruciat»; lido «si hic»."
+   "nota": "«sic hic sic cruciat» (Parma): só o Turim traz «si hic sic cruciat»; lido «si hic». Revisão (ciclo 2): Parma imprime «sic hic sic» (vista na imagem de Parma, p. 372), como Vivès: leitura pelo sentido «si hic» mantida (G-21 aceita)."
   },
   {
    "bloco": "secao 4 trecho 15",
@@ -148,8 +281,8 @@
   {
    "bloco": "secao 5 trecho 8",
    "latim": "verum sed congregantur pastorem",
-   "traducao": "o verdadeiro, mas pastor",
-   "nota": "o Arquivo e o Tesseract trazem a mesma forma; traduzida literalmente; ver G."
+   "traducao": "por isso se congregam junto a Cristo, verdadeiro pastor; o qual lhes entregou alimento espiritual",
+   "nota": "o Arquivo e o Tesseract trazem a mesma forma; traduzida literalmente; ver G. Revisão (ciclo 2): Parma imprime «verum sed congregantur pastorem; qui: tradidit» (vista na imagem de Parma, p. 373); Vivès e Turim, «verum congregantur pastorem; qui tradidit». O «sed» e os dois-pontos são erro de impressão: leitura pelo sentido (R-mc06-12)."
   },
   {
    "bloco": "secao 6 trecho 7",
@@ -184,7 +317,7 @@
   {
    "bloco": "secao 7 trecho 4",
    "latim": "secundum quod est homo",
-   "traducao": "segundo é homem",
+   "traducao": "O que convém entender de Cristo enquanto é homem",
    "nota": "«secundum quod est homo» → «segundo é homem»; ver G."
   },
   {
@@ -192,6 +325,30 @@
    "latim": "deambulabat in humidiam et instabilem substantiam",
    "traducao": "caminhava sobre uma substância úmida e instável",
    "nota": "«humidiam» → «humidam» (D5, l391:465:637; Vivès e Turim «humidam»): «úmida»."
+  },
+  {
+   "bloco": "secao 3 trecho 5",
+   "latim": "Joannes quando dicebant Matth. 3",
+   "traducao": "quando dizia Mt 3",
+   "nota": "Revisão (ciclo 2): Parma imprime «quando dicebant» (vista na imagem de Parma, p. 371), como Vivès; Turim «dicebat». Quem diz «Raça de víboras» é João: leitura pelo sentido (R-mc06-04)."
+  },
+  {
+   "bloco": "secao 3 trecho 6",
+   "latim": "Mihi quidem videtur hunc Prophetam die re.",
+   "traducao": "parece que se referem a este profeta",
+   "nota": "Revisão (ciclo 2): Parma imprime «dicere» (vista na imagem de Parma, p. 371): o segundo «e» quase não imprimiu, e o OCR leu «die re.»; Vivès e Turim, «dicere». «hunc Prophetam dicere» é «referir-se a este profeta» (R-mc06-05, G-12). O latim de trabalho fica para a proposta 1-07."
+  },
+  {
+   "bloco": "secao 4 trecho 15",
+   "latim": "Homo enim ad laborem nescitur in mundo",
+   "traducao": "O homem, com efeito, nasce para o trabalho no mundo",
+   "nota": "Revisão (ciclo 2): Parma imprime «nescitur» (vista na imagem de Parma, p. 372), como as outras testemunhas; lido «nascitur» (Jó 5,7), G-22 aceita."
+  },
+  {
+   "bloco": "secao 2 trecho 8",
+   "latim": "ut noe virgam ferrent",
+   "traducao": "que não levassem bastão",
+   "nota": "Revisão (ciclo 2): Parma imprime «noe» ou «noc» (vista na imagem de Parma, p. 369), por «non»; erro de impressão que não está na tabela D5: leitura pelo sentido (G-06 aceita)."
   }
  ],
  "erros_de_parma": [

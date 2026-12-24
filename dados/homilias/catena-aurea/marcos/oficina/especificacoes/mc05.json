@@ -29,6 +29,138 @@
    "antes": "Por isso prevaleceu entre os cristãos o costume",
    "depois": "Daí prevaleceu entre os cristãos o costume",
    "motivo": "«Unde» → «Daí»: baixa a razão de palavras (latim 32, tradução 55 → 54) a menos de 1,70, sem omitir nada."
+  },
+  {
+   "bloco": "secao 1 trecho 1",
+   "antes": "para narrar isto, o evangelista, aproximando-se, diz",
+   "depois": "passando a narrar isto, o evangelista diz",
+   "motivo": "R-mc05-01 (revisor): «ad quod narrandum … accedens»: «accedere ad» é passar a (narrar), não aproximar-se."
+  },
+  {
+   "bloco": "secao 1 trecho 4",
+   "antes": "que um deles era de alguma pessoa mais ilustre",
+   "depois": "que um deles era alguma pessoa mais ilustre",
+   "motivo": "R-mc05-02 (revisor): «personae alicujus clarioris» é genitivo de qualidade: um deles era pessoa mais ilustre."
+  },
+  {
+   "bloco": "secao 1 trecho 19",
+   "antes": "trazia a espécie humana",
+   "depois": "trazia a forma humana",
+   "motivo": "R-mc05-03 (revisor): «humanam speciem»: a forma, a aparência humana."
+  },
+  {
+   "bloco": "secao 1 trecho 20",
+   "antes": "Permitiu, de fato, que pela morte dos porcos",
+   "depois": "Permitiu-o, de fato, para que pela morte dos porcos",
+   "motivo": "R-mc05-04 (revisor): «Ideo quidem permisit ut…»: «ut» é final, anunciada por «ideo»."
+  },
+  {
+   "bloco": "secao 1 trecho 28",
+   "antes": "interpreta-se que expulsa o colono",
+   "depois": "interpreta-se o que expulsa o colono",
+   "motivo": "R-mc05-05 (revisor): As duas interpretações em paralelo («colonum ejiciens, sive advena appropinquans»)."
+  },
+  {
+   "bloco": "secao 1 trecho 28",
+   "antes": "repeliu também do coração o inimigo",
+   "depois": "repeliu do coração o inimigo",
+   "motivo": "R-mc05-06 (revisor): «et … et» é um par, não «também» (lição 6 do mc02)."
+  },
+  {
+   "bloco": "secao 1 trecho 30",
+   "antes": "Aquele que habitava nos sepulcros, porque se deleitava",
+   "depois": "Habitava nos sepulcros, porque se deleitava",
+   "motivo": "R-mc05-07 (revisor): «Qui» é relativo de ligação; a frase ficava sem verbo principal."
+  },
+  {
+   "bloco": "secao 1 trecho 32",
+   "antes": "o sábio seja mais prudente",
+   "depois": "o sábio fica mais prudente",
+   "motivo": "R-mc05-08 (revisor): Parma imprime «prudentior sit» (vista na imagem, p. 365), como Vivès; Turim «fit». Depois de «quia», o subjuntivo não tem sentido em português; «fica» serve à leitura de Parma sem tomar a de Turim. Dúvida registrada."
+  },
+  {
+   "bloco": "secao 1 trecho 34",
+   "antes": "percebemos quanto quer que seja, por pouco que seja, do conhecimento divino,",
+   "depois": "percebemos algo do conhecimento divino, por pouco que seja,",
+   "motivo": "R-mc05-09 (revisor): «quantumlibet parum»: por pouco que seja; a dupla concessiva repetia a ideia."
+  },
+  {
+   "bloco": "secao 1 trecho 35",
+   "antes": "do reino romano agora os judeus se convertem, os que da letra apenas do decálogo dependem,",
+   "depois": "agora os judeus se convertem do reino romano, os que dependem apenas da letra do decálogo,",
+   "motivo": "R-mc05-10 (revisor): Ordem portuguesa da frase."
+  },
+  {
+   "bloco": "secao 2 trecho 1",
+   "antes": "para narrar esse milagre o evangelista, aproximando-se, diz",
+   "depois": "passando à narração desse milagre, o evangelista diz",
+   "motivo": "R-mc05-11 (revisor): «ad cujus miraculi narrationem … accedens», como no trecho 1 da seção 1."
+  },
+  {
+   "bloco": "secao 2 trecho 2",
+   "antes": "que isto é narrado consequentemente porque consequentemente aconteceu",
+   "depois": "que se narra em seguida o que em seguida aconteceu",
+   "motivo": "R-mc05-12 (revisor): «hoc consequenter narrari quod consequenter est factum»: «quod» é relativo, não causal."
+  },
+  {
+   "bloco": "secao 2 trecho 10",
+   "antes": "da súbita crueldade e da cura",
+   "depois": "da súbita credulidade e da cura",
+   "motivo": "R-mc05-13 (revisor): Parma imprime «crudelitatis» (os dois OCRs); Vivès e Turim trazem «credulitatis», que o sentido pede (a fé súbita, depois da longa infidelidade). Registrado como erro de Parma na especificação."
+  },
+  {
+   "bloco": "secao 2 trecho 17",
+   "antes": "porque quem é sobrecarregado por diversas heresias ou por costumes perversos venera só com o coração da Igreja católica fielmente",
+   "depois": "porque aquele que é sobrecarregado por diversas heresias ou por costumes perversos só pelo coração da Igreja católica é venerado fielmente",
+   "motivo": "R-mc05-14 (revisor): «veneratur» é passivo, e o sujeito é o Senhor, apertado pela multidão: o Senhor, oprimido pelas heresias, só é venerado fielmente pelo coração da Igreja."
+  },
+  {
+   "bloco": "secao 3 evangelho",
+   "antes": "Por que vos perturbais e chorais; A menina",
+   "depois": "E, entrando, disse-lhes: Por que vos perturbais e chorais? A menina",
+   "motivo": "R-mc05-15 (revisor): O ponto e vírgula de Parma não fecha a pergunta em português; o trecho 4 dá «?» (G-16)."
+  },
+  {
+   "bloco": "secao 3 trecho 2",
+   "antes": "e por isso o que o Senhor lhe disse, Não temas, crê, não repreendeu",
+   "depois": "e por isso, pelo que o Senhor lhe disse, Não temas, crê, não repreendeu",
+   "motivo": "R-mc05-16 (revisor): «per hoc quod Dominus dixit»: o sujeito de «reprehendit» é o Senhor."
+  },
+  {
+   "bloco": "secao 3 trecho 9",
+   "antes": "escolheu três dos discípulos principais",
+   "depois": "escolheu os três principais dos discípulos",
+   "motivo": "R-mc05-17 (revisor): «tres praecipuos ex discipulis»."
+  },
+  {
+   "bloco": "secao 3 trecho 13",
+   "antes": "por eles hoje se diz dos que veem",
+   "depois": "hoje é dito por aqueles que veem",
+   "motivo": "R-mc05-18 (revisor): «per eos … dicitur qui…»: «per eos» é o agente; «dos que» duplicava o sujeito."
+  },
+  {
+   "bloco": "secao 3 trecho 15",
+   "antes": "por isso, jazendo no aposento, o Senhor ressuscita a menina com voz facílima",
+   "depois": "por isso o Senhor ressuscita com voz facílima a menina que jazia no aposento",
+   "motivo": "R-mc05-19 (revisor): «jacentem» concorda com «puellam», não com o Senhor."
+  },
+  {
+   "bloco": "secao 3 trecho 15",
+   "antes": "não só levantar-se das imundícies dos crimes, mas também progredir “deve nas boas obras",
+   "depois": "não só deve levantar-se das imundícies dos crimes, mas também progredir “nas boas obras",
+   "motivo": "R-mc05-20 (revisor): G-23: a frase não tinha verbo legível; «debet» passa ao seu lugar português, e a aspa de Parma fica antes da palavra seguinte."
+  },
+  {
+   "bloco": "secao 3 evangelho",
+   "antes": "E, entrando, disse-lhes. Por que vos perturbais",
+   "depois": "E, entrando, disse-lhes: Por que vos perturbais",
+   "motivo": "R-mc05-21 (revisor): O ponto antes da fala não é admitido pelo português (como em mc04 G-16 e mc06 R-mc06-06)."
+  },
+  {
+   "bloco": "secao 3 trecho 10",
+   "antes": "Jerônimo | Do melhor gênero de interpretar (um tanto antes do meio)",
+   "depois": "Jerônimo | O melhor modo de traduzir, um tanto antes do meio",
+   "motivo": "R-mc05-22 (revisor): G-19: a obra tem forma na tabela das indicações (TRADUCAO.md: «de optimo genere interpretandi» → «O melhor modo de traduzir», como em mc01); a posição vem depois da obra, sem os parênteses."
   }
  ],
  "duvidas": [
@@ -149,8 +281,8 @@
   {
    "bloco": "secao 1 trecho 32",
    "latim": "quia flagellato stulto, sapiens prudentior sit",
-   "traducao": "porque, açoitado o tolo, o sábio seja mais prudente",
-   "nota": "«flagellato stulto» → «açoitado o tolo» (ablativo absoluto); «sit» (subjuntivo) → «seja»."
+   "traducao": "porque, açoitado o tolo, o sábio fica mais prudente",
+   "nota": "«flagellato stulto» → «açoitado o tolo» (ablativo absoluto); «sit» (subjuntivo) → «seja». Revisão (ciclo 2): Parma imprime «sit» (vista na imagem de Parma, p. 365), como Vivès; Turim «fit». Depois de «quia», o subjuntivo não tem sentido em português; «fica» serve à leitura de Parma (R-mc05-08)."
   },
   {
    "bloco": "secao 1 trecho 35",
@@ -161,7 +293,7 @@
   {
    "bloco": "secao 1 trecho 35",
    "latim": "a Romano nunc regno Judaei convertuntur, qui in littera tantum pendent decalogi,",
-   "traducao": "do reino romano agora os judeus se convertem, os que da letra apenas do decálogo dependem,",
+   "traducao": "agora os judeus se convertem do reino romano, os que dependem apenas da letra do decálogo,",
    "nota": "«a Romano … regno» → «do reino romano»; a linha fica como o latim a dá, sem completar o sentido."
   },
   {
@@ -174,7 +306,7 @@
    "bloco": "secao 2 trecho 3",
    "latim": "Et quidam Matthaeus narrat Archisynagogum puellam mortuam nuntiasse",
    "traducao": "E de fato, Mateus narra que o chefe da sinagoga anunciou que a menina morrera",
-   "nota": "«quidam» é pouco provável diante de «Matthaeus»: lido «quidem» → «de fato», como o par «quidem … vero» que segue («Marcus vero»); nenhuma testemunha foi achada com esta frase; ver G."
+   "nota": "«quidam» é pouco provável diante de «Matthaeus»: lido «quidem» → «de fato», como o par «quidem … vero» que segue («Marcus vero»); nenhuma testemunha foi achada com esta frase; ver G. Revisão (ciclo 2): Parma imprime «Et qui-|dam» (vista na imagem de Parma, p. 365): a forma é de Parma; leitura pelo sentido mantida (G-10 aceita)."
   },
   {
    "bloco": "secao 2 trecho 4",
@@ -239,7 +371,7 @@
   {
    "bloco": "secao 2 trecho 17",
    "latim": "sive perversibus moribus gravatur",
-   "traducao": "ou por costumes perversos",
+   "traducao": "porque aquele que é sobrecarregado por diversas heresias ou por costumes perversos só pelo coração da Igreja católica é venerado fielmente",
    "nota": "«perversibus» → «perversis» (D5, l382:1983:2719; Turim «perversis»): «perversos»."
   },
   {
@@ -257,7 +389,7 @@
   {
    "bloco": "secao 3 evangelho",
    "latim": "Et ingressus ait illis. Quid turbamini et ploratis; Puella non est mortua, sed dormit.",
-   "traducao": "E, entrando, disse-lhes. Por que vos perturbais e chorais; A menina não está morta, mas dorme.",
+   "traducao": "E, entrando, disse-lhes: Por que vos perturbais e chorais? A menina não está morta, mas dorme.",
    "nota": "o ponto depois de «illis» e o ponto e vírgula depois de «ploratis» ficam como Parma (Arquivo e Tesseract trazem o mesmo; o Vivès traz «:» depois de «illis» e «;» depois de «ploratis»; o Turim traz «:» e «?»)."
   },
   {
@@ -282,7 +414,7 @@
    "bloco": "secao 3 trecho 9",
    "latim": "Hi tenens manum puellae ait illi",
    "traducao": "E, tomando a mão da menina, disse-lhe",
-   "nota": "«Hi» (só o Turim traz «Hi» nesta frase; as outras testemunhas não a trazem): lido «Et», como no Evangelho: «E, tomando»."
+   "nota": "«Hi» (só o Turim traz «Hi» nesta frase; as outras testemunhas não a trazem): lido «Et», como no Evangelho: «E, tomando». Revisão (ciclo 2): Parma imprime «Et tenens» (vista na imagem de Parma, p. 367): «Hi» é leitura do OCR. O latim de trabalho fica para a proposta 1-07."
   },
   {
    "bloco": "secao 3 trecho 9",
@@ -293,14 +425,14 @@
   {
    "bloco": "secao 3 trecho 10",
    "latim": "de optimo genere interpret. (aliq. ante med.).",
-   "traducao": "Do melhor gênero de interpretar (um tanto antes do meio)",
+   "traducao": "Jerônimo | O melhor modo de traduzir, um tanto antes do meio",
    "nota": "a indicação traz o título da obra, não o livro e o capítulo: «de optimo genere interpret.» → «Do melhor gênero de interpretar»; «aliq. ante med.» → «um tanto antes do meio», entre parênteses como o latim os dá; ver G."
   },
   {
    "bloco": "secao 3 trecho 10",
    "latim": "Sed ut emphaticoteron ceret",
    "traducao": "Mas, para que o tornasse mais enfático",
-   "nota": "«emphaticoteron ceret» tem uma palavra truncada: o Vivès, o Turim e o Tesseract trazem «emphaticoteron»; o Tesseract mostra «faceret»: lido «faceret» → «tornasse»."
+   "nota": "«emphaticoteron ceret» tem uma palavra truncada: o Vivès, o Turim e o Tesseract trazem «emphaticoteron»; o Tesseract mostra «faceret»: lido «faceret» → «tornasse». Revisão (ciclo 2): Parma imprime «faceret» inteiro (vista na imagem de Parma, p. 367): a sílaba «fa» perdeu-se na geração do latim. O latim de trabalho fica para a proposta 1-07."
   },
   {
    "bloco": "secao 3 trecho 10",
@@ -341,14 +473,20 @@
   {
    "bloco": "secao 3 trecho 15",
    "latim": "anima a peccatis resuscitata. non solum a sordibus scelerum exurgere",
-   "traducao": "a alma ressuscitada dos pecados não só levantar-se das imundícies dos crimes",
+   "traducao": "a alma ressuscitada dos pecados não só deve levantar-se das imundícies dos crimes, mas também progredir “nas boas obras",
    "nota": "o ponto depois de «resuscitata», antes de minúscula, sai (Arquivo e Tesseract trazem o ponto); «sordibus» → «imundícies» (glossário)."
   },
   {
    "bloco": "secao 3 trecho 15",
    "latim": "sed et in bonis proficere «debet operibus, et mox necesse est ut caelesti pane satietur",
-   "traducao": "mas também progredir “deve nas boas obras, e logo é necessário que se sacie com o pão celeste",
+   "traducao": "não só deve levantar-se das imundícies dos crimes, mas também progredir “nas boas obras, e logo é necessário que se sacie com o pão celeste",
    "nota": "as aspas de abertura «« »» sem fecho ficam sem fecho (“); a ordem «debet operibus» é a do latim; ver G."
+  },
+  {
+   "bloco": "secao 2 trecho 10",
+   "latim": "diuturnae infidelitatis, subitae crudelitatis et sanationis",
+   "traducao": "da súbita credulidade e da cura",
+   "nota": "Revisão (ciclo 2): Parma imprime «crudelitatis» (vista na imagem de Parma, p. 366); Vivès e Turim, «credulitatis», que o sentido pede (a fé súbita, depois da longa infidelidade): leitura pelo sentido (R-mc05-13)."
   }
  ],
  "erros_de_parma": [
@@ -405,7 +543,7 @@
    "bloco": "secao 2 trecho 17",
    "parma": "perversibus",
    "le": "perversis",
-   "traducao": "ou por costumes perversos",
+   "traducao": "porque aquele que é sobrecarregado por diversas heresias ou por costumes perversos só pelo coração da Igreja católica é venerado fielmente",
    "nota": "«perversibus» → «perversis» (D5): «perversos»."
   }
  ],

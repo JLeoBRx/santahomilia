@@ -29,6 +29,144 @@
    "antes": "cobiçando as demais coisas, não pode chegar",
    "depois": "cobiçando as demais coisas não pode chegar",
    "motivo": "sem vírgula entre o sujeito relativo e o verbo."
+  },
+  {
+   "bloco": "secao 1 trecho 5",
+   "antes": "O que convém entender não ter sido feito sem causa;",
+   "depois": "Convém entender que isto não foi feito sem causa;",
+   "motivo": "R-mc04-01 (revisor): G-04: a alternativa do tradutor; o relativo de ligação «Quod» passa a «isto»."
+  },
+  {
+   "bloco": "secao 1 trecho 7",
+   "antes": "quando comparamos o veloz, aos ventos, ou às aves",
+   "depois": "quando comparamos o veloz aos ventos ou às aves",
+   "motivo": "R-mc04-02 (revisor): G-05: a vírgula entre o verbo e o complemento não é admitida pelo português (TRADUCAO.md, pontuação)."
+  },
+  {
+   "bloco": "secao 1 trecho 10",
+   "antes": "Não saiu, porém, em lugar aquele que está presente a todos, e enche; mas na aparência e na dispensação",
+   "depois": "Não saiu, porém, quanto ao lugar, aquele que está presente a todos, e enche; mas quanto ao hábito e à dispensação",
+   "motivo": "R-mc04-03 (revisor): G-07: «loco … habitu» são ablativos de relação; «na aparência» sugeriria que a carne foi só aparência, e «habitus» é o de Fl 2,7 («habitu inventus ut homo»)."
+  },
+  {
+   "bloco": "secao 1 trecho 10",
+   "antes": "Não inculca, porém, o mesmo discurso no que diz",
+   "depois": "Não repete, porém, a mesma palavra no que diz",
+   "motivo": "R-mc04-04 (revisor): «inculcat sermonem eumdem»: repetir a mesma palavra («seminans ad seminandum»); «inculcar» em português é incutir."
+  },
+  {
+   "bloco": "secao 1 trecho 10",
+   "antes": "ou para fazer um campo de pousio",
+   "depois": "ou para lavrar um campo novo",
+   "motivo": "R-mc04-05 (revisor): «ut faciat novale»: abrir a terra nova; «fazer um campo de pousio» diria o contrário (deixar a terra descansar)."
+  },
+  {
+   "bloco": "secao 1 trecho 14",
+   "antes": "ou porque são celestes e espirituais por natureza",
+   "depois": "ou porque são de natureza celeste e espiritual",
+   "motivo": "R-mc04-06 (revisor): G-08: genitivo de qualidade («caelestis spiritualis… sunt naturae»)."
+  },
+  {
+   "bloco": "secao 1 trecho 14",
+   "antes": "a dureza da mente protérvia",
+   "depois": "a dureza da mente proterva",
+   "motivo": "R-mc04-07 (revisor): «protérvia» é o substantivo; o adjetivo é «proterva»."
+  },
+  {
+   "bloco": "secao 1 trecho 14",
+   "antes": "são aqueles peitos que",
+   "depois": "são aqueles corações que",
+   "motivo": "R-mc04-08 (revisor): G-09: «praecordia» como sede do afeto; «peitos» soa físico."
+  },
+  {
+   "bloco": "secao 1 trecho 14",
+   "antes": "se deleitam por uma hora",
+   "depois": "se deleitam por um tempo",
+   "motivo": "R-mc04-09 (revisor): «ad horam»: por algum tempo, não uma hora medida."
+  },
+  {
+   "bloco": "secao 1 trecho 24",
+   "antes": "Ou então por isto se entende que mereceram, por seus pecados, não entender",
+   "depois": "Ou então entende-se que eles mereceram isto por seus pecados: não entender",
+   "motivo": "R-mc04-10 (revisor): «hoc … meruisse»: «hoc» é objeto de «meruisse», explicado por «ut non intelligerent»."
+  },
+  {
+   "bloco": "secao 3 trecho 1",
+   "antes": "a parábola das três sementes, perdidas de diversos modos e uma salva",
+   "depois": "a parábola das três sementes perdidas de diversos modos e de uma salva",
+   "motivo": "R-mc04-11 (revisor): «de tribus seminibus diversimode perditis et uno salvato»: os dois membros dependem de «de»."
+  },
+  {
+   "bloco": "secao 3 trecho 7",
+   "antes": "O que, porém, diz. Enquanto ele não sabe é uma locução trópica",
+   "depois": "O que, porém, diz: Enquanto ele não sabe, é uma locução trópica",
+   "motivo": "R-mc04-12 (revisor): G-16: o ponto antes do lema não é admitido pelo português; dois-pontos, e a vírgula que separa o lema do predicado."
+  },
+  {
+   "bloco": "secao 3 trecho 13",
+   "antes": "enquanto ele não sabe, quem ainda não consegue medir",
+   "depois": "enquanto ele não sabe, ele que ainda não consegue medir",
+   "motivo": "R-mc04-13 (revisor): «dum ille nescit qui…»: «qui» retoma «ille»."
+  },
+  {
+   "bloco": "secao 4 evangelho",
+   "antes": "sobe a árvore",
+   "depois": "ergue-se em árvore",
+   "motivo": "R-mc04-14 (revisor): «ascendit in arborem»: cresce até ser árvore; «sobe a árvore» seria trepar nela."
+  },
+  {
+   "bloco": "secao 5 evangelho",
+   "antes": "e a onda lançava na barca",
+   "depois": "e lançava as ondas na barca",
+   "motivo": "R-mc04-15 (revisor): «et fluctus mittebat in navim»: «fluctus» é o objeto (a tempestade lançava as ondas)."
+  },
+  {
+   "bloco": "secao 5 trecho 3",
+   "antes": "O Senhor tomou consigo os discípulos",
+   "depois": "O Senhor tomou, de fato, consigo os discípulos",
+   "motivo": "R-mc04-16 (revisor): G-19: «quidem» é «de fato» (lição 1 do mc02), também no par «quidem … sed»."
+  },
+  {
+   "bloco": "secao 5 trecho 7",
+   "antes": "existindo rei de toda a criatura",
+   "depois": "sendo rei de toda a criatura",
+   "motivo": "R-mc04-17 (revisor): «existens» com predicado é «sendo», como em mc03 («sendo estrangeiro»)."
+  },
+  {
+   "bloco": "secao 5 trecho 9",
+   "antes": "ou a teórica depois da vida ativa",
+   "depois": "ou a vida teórica depois da vida ativa",
+   "motivo": "R-mc04-18 (revisor): «theorica» é a vida teórica, em par com «vitam activam»."
+  },
+  {
+   "bloco": "secao 5 trecho 10",
+   "antes": "para que o ocaso do verdadeiro sol o signifique não só o dormir do Senhor",
+   "depois": "para que signifique o ocaso do verdadeiro sol não só o dormir do Senhor",
+   "motivo": "R-mc04-19 (revisor): O pronome «o» repetia o objeto já expresso."
+  },
+  {
+   "bloco": "secao 5 trecho 10",
+   "antes": "porque, cuja morte tinham visto, com grandíssimos votos buscavam a ressurreição",
+   "depois": "porque buscavam com grandíssimos votos a ressurreição daquele cuja morte tinham visto",
+   "motivo": "R-mc04-20 (revisor): «cujus mortem viderant» é relativa sem antecedente; em português, «daquele cuja»."
+  },
+  {
+   "bloco": "secao 5 trecho 10",
+   "antes": "dispomo-nos a deixar o século",
+   "depois": "nos dispomos a deixar o século",
+   "motivo": "R-mc04-21 (revisor): Próclise depois de «quando»."
+  },
+  {
+   "bloco": "secao 5 trecho 10",
+   "antes": "logo compescerá a tempestade",
+   "depois": "logo refreará a tempestade",
+   "motivo": "R-mc04-22 (revisor): G-22: «compescere» é «refrear», como no trecho 9 («quando refreia os editos»)."
+  },
+  {
+   "bloco": "secao 1 trecho 31",
+   "antes": "os que de fato são iguais",
+   "depois": "os que, de fato, são pequenos",
+   "motivo": "R-mc04-23 (revisor): G-11: Parma imprime «parvi» (vista na imagem, p. 359; o «v» saiu fraco), como Vivès e Turim; «pari» é leitura do OCR. O latim de trabalho será corrigido na proposta 1-07."
   }
  ],
  "duvidas": [
@@ -59,7 +197,7 @@
   {
    "bloco": "secao 1 trecho 5",
    "latim": "Quod non sine causa factum oportet intelligi",
-   "traducao": "O que convém entender não ter sido feito sem causa",
+   "traducao": "Convém entender que isto não foi feito sem causa;",
    "nota": "o trecho abre por «Quod» (relativo de ligação) e não tem verbo principal para ele: «O que convém entender não ter sido feito sem causa»; pergunta em G."
   },
   {
@@ -71,7 +209,7 @@
   {
    "bloco": "secao 1 trecho 7",
    "latim": "cum velocem, ventis, aut avibus comparamus",
-   "traducao": "quando comparamos o veloz, aos ventos, ou às aves",
+   "traducao": "quando comparamos o veloz aos ventos ou às aves",
    "nota": "as vírgulas de Parma ficam, apesar de separarem o objeto do complemento; ver G."
   },
   {
@@ -83,13 +221,13 @@
   {
    "bloco": "secao 1 trecho 10",
    "latim": "sed habitu, et dispensatione, quia nobis factus est propinquior per carnis amictum",
-   "traducao": "mas na aparência e na dispensação, porque se tornou mais próximo de nós pelo manto da carne",
+   "traducao": "Não saiu, porém, quanto ao lugar, aquele que está presente a todos, e enche; mas quanto ao hábito e à dispensação, porque se tornou mais próximo de nós pelo manto da carne",
    "nota": "«habitu» → «na aparência» (o hábito, o modo de aparecer); «amictum» → «manto»."
   },
   {
    "bloco": "secao 1 trecho 10",
    "latim": "exit enim aliquando seminans, aut ut faciat novale",
-   "traducao": "sai às vezes o semeador, ou para fazer um campo de pousio",
+   "traducao": "sai às vezes o semeador, ou para lavrar um campo novo",
    "nota": "«novale» → «campo de pousio»; «aliquando» → «às vezes»."
   },
   {
@@ -107,13 +245,13 @@
   {
    "bloco": "secao 1 trecho 14",
    "latim": "sive quia caelestis spiritualis, que sunt naturae",
-   "traducao": "porque são celestes e espirituais por natureza",
+   "traducao": "ou porque são de natureza celeste e espiritual",
    "nota": "a forma «caelestis spiritualis, que sunt naturae» está assim no Tesseract; Vivès traz «spirituahs, quoe sunt naturae»; lido «spiritualisque sunt naturae» → «são celestes e espirituais por natureza»; ver G."
   },
   {
    "bloco": "secao 1 trecho 14",
    "latim": "Petrosa autem loca, quae vim radicis suscipiendae non habent, illa sunt praecordia",
-   "traducao": "Os lugares pedregosos, porém, que não têm a força de receber a raiz, são aqueles peitos",
+   "traducao": "Os lugares pedregosos, porém, que não têm a força de receber a raiz, são aqueles corações que",
    "nota": "gerundivo «suscipiendae» → «de receber a raiz» (lição 5); «praecordia» → «peitos»."
   },
   {
@@ -174,7 +312,7 @@
    "bloco": "secao 1 trecho 30",
    "latim": "de quorum primis dicitur: Et hi sunt similiter qui supra pretiosa",
    "traducao": "dos primeiros deles se diz: E estes são semelhantemente os que estão sobre os pedregais",
-   "nota": "«supra pretiosa» (Arquivo e Tesseract) cita o Evangelho, que traz «super petrosa»; lido «petrosa» → «pedregais»."
+   "nota": "«supra pretiosa» (Arquivo e Tesseract) cita o Evangelho, que traz «super petrosa»; lido «petrosa» → «pedregais». Revisão (ciclo 2): Parma imprime «pretiosa» (vista na imagem de Parma, p. 359); Turim «petrosa». Leitura pelo sentido mantida."
   },
   {
    "bloco": "secao 1 trecho 30",
@@ -209,8 +347,8 @@
   {
    "bloco": "secao 1 trecho 31",
    "latim": "qui pari quidem sunt secundum propriam virtutem fructum ferentes",
-   "traducao": "os que de fato são iguais, produzindo fruto segundo a sua própria virtude",
-   "nota": "«pari quidem sunt» → «de fato são iguais» (a forma «pari» falta o nome; ver G); «virtutem» → «virtude» (modo próprio de agir)."
+   "traducao": "os que, de fato, são pequenos, produzindo fruto segundo a sua própria virtude",
+   "nota": "«pari quidem sunt» → «de fato são iguais» (a forma «pari» falta o nome; ver G); «virtutem» → «virtude» (modo próprio de agir). Revisão (ciclo 2): Parma imprime «parvi» (vista na imagem de Parma, p. 359; o «v» saiu fraco), como Vivès e Turim: «pari» é leitura do OCR, e a tradução passa a «pequenos» (R-mc04-23). O latim de trabalho fica para a proposta 1-07."
   },
   {
    "bloco": "secao 1 trecho 32",
@@ -305,7 +443,7 @@
   {
    "bloco": "secao 5 evangelho",
    "latim": "et fluctus mittebat in navim, ita ut impleretur navis",
-   "traducao": "e a onda lançava na barca, de modo que a barca se enchia",
+   "traducao": "e lançava as ondas na barca, de modo que a barca se enchia",
    "nota": "«fluctus mittebat» → «a onda lançava» (sem objeto, como o latim)."
   },
   {
@@ -335,7 +473,7 @@
   {
    "bloco": "secao 5 trecho 3",
    "latim": "Discipulos quidem assumpsit Dominus, ut visores fierent futuri miraculi",
-   "traducao": "O Senhor tomou consigo os discípulos, para que fossem espectadores do milagre futuro",
+   "traducao": "O Senhor tomou, de fato, consigo os discípulos, para que fossem espectadores do milagre futuro",
    "nota": "«quidem» sem ênfase na primeira oração (o par «sed solum»): omitido? não: «quidem» → «de fato» fica fora porque o período abre por «O Senhor tomou consigo»; ver G; «visores» → «espectadores»."
   },
   {
@@ -348,7 +486,7 @@
    "bloco": "secao 5 trecho 4",
    "latim": "Dormiebant autem super cervical navis, ligneum siquidem",
    "traducao": "Dormia, porém, sobre o travesseiro da barca, pois era de madeira",
-   "nota": "«Dormiebant» (plural) está assim: o sujeito é «ele» (o Senhor): lido «dormiebat» → «dormia»; ver G; «siquidem» → «pois»."
+   "nota": "«Dormiebant» (plural) está assim: o sujeito é «ele» (o Senhor): lido «dormiebat» → «dormia»; ver G; «siquidem» → «pois». Revisão (ciclo 2): Parma imprime «Dormiebant» (vista na imagem de Parma, p. 362), como Vivès; Turim «Dormiebat». Leitura pelo sentido mantida (G-20 aceita)."
   },
   {
    "bloco": "secao 5 trecho 5",
@@ -377,7 +515,7 @@
   {
    "bloco": "secao 5 trecho 9",
    "latim": "Tranquillitas magna est pax Ecclesiae post pressuram, sive theorica post vitam activam",
-   "traducao": "A grande calma é a paz da Igreja depois da pressão, ou a teórica depois da vida ativa",
+   "traducao": "A grande calma é a paz da Igreja depois da pressão, ou a vida teórica depois da vida ativa",
    "nota": "«pressuram» → «pressão»; «theorica» → «a teórica»."
   },
   {
@@ -395,7 +533,7 @@
   {
    "bloco": "secao 5 trecho 10",
    "latim": "mox tempestatem compescet, refundet tranquillitatem, portum salutis indulgebit",
-   "traducao": "logo compescerá a tempestade, restituirá a tranquilidade, concederá o porto da salvação",
+   "traducao": "logo refreará a tempestade, restituirá a tranquilidade, concederá o porto da salvação",
    "nota": "«compescet» → «compescerá» (verbo mantido: sem equivalente corrente); «refundet» → «restituirá»; ver G."
   }
  ],

@@ -149,7 +149,7 @@
     {
      "id": "2-03",
      "titulo": "Lotes de tradução (mc01, seções 5 a 13, a mc16), com revisão e correções aplicadas pelo revisor",
-     "estado": "ciclo 1 concluído e aprovado; ciclo 2 (mc03 a mc06) autorizado, com o tradutor",
+     "estado": "ciclo 1 concluído e aprovado; ciclo 2 (mc03 a mc06) concluído pelo revisor, aguarda a aprovação do responsável",
      "plano": "marcos/oficina/revisao.md, «Plano dos lotes»: ciclo 1, mc01 (seções 5 a 13) e mc02 (calibragem); ciclo 2, mc03 a mc06; ciclo 3, mc07 a mc10; ciclo 4, mc11 a mc14; ciclo 5, mc15 e mc16. Cada lote depende da autorização do responsável.",
      "ciclos": [
       {
@@ -180,14 +180,40 @@
       {
        "ciclo": 2,
        "capitulos": "mc03, mc04, mc05 e mc06",
-       "estado": "autorizado; com o tradutor",
+       "estado": "concluído pelo revisor: mc03, mc04, mc05 e mc06 entregues, revistos e fechados; aguarda a aprovação do responsável",
        "autorizacao": "«Aprovar os três», resposta do responsável, em 24/12/2026 (UTC), à pergunta «Aprova o ciclo 1, a correção das 9 palavras no latim (1-06) e o ciclo 2?»; o ciclo começa depois da tarefa 1-06, que repôs uma palavra em mc05",
-       "entregas": []
+       "entregas": [
+        {
+         "capitulo": "mc03",
+         "entregue": "2026-12-24, pelo tradutor da oficina (commit 897c91d: rascunho, especificação e diário de trabalho em marcos/oficina/; lote fechado no commit 0773246)",
+         "revisao": "2026-12-24, pelo revisor: APROVADO PARA FECHAMENTO com 17 correções (R-mc03-01 a R-mc03-17) aplicadas pelo revisor com «aplicar-revisao»; perguntas G-01 a G-16 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org); lições do ciclo 2 para o ciclo 3 (marcos/oficina/revisao.md)",
+         "fechamento": "2026-12-24: marcos/portugues/mc03.txt; conferência em marcos/revisao-traducao/mc03.json (72 blocos, 0 erros, 0 aviso(s) examinado(s); 19 mudanças, 63 dúvidas, 5 erros de Parma); entrada completa no diário oficial (marcos/DIARIO-DA-TRADUCAO.md)"
+        },
+        {
+         "capitulo": "mc04",
+         "entregue": "2026-12-24, pelo tradutor da oficina (commit 6d1e8f5: rascunho, especificação e diário de trabalho em marcos/oficina/; lote fechado no commit 0773246)",
+         "revisao": "2026-12-24, pelo revisor: APROVADO PARA FECHAMENTO com 23 correções (R-mc04-01 a R-mc04-23) aplicadas pelo revisor com «aplicar-revisao»; perguntas G-01 a G-24 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org); lições do ciclo 2 para o ciclo 3 (marcos/oficina/revisao.md)",
+         "fechamento": "2026-12-24: marcos/portugues/mc04.txt; conferência em marcos/revisao-traducao/mc04.json (92 blocos, 0 erros, 0 aviso(s) examinado(s); 28 mudanças, 61 dúvidas, 7 erros de Parma); entrada completa no diário oficial (marcos/DIARIO-DA-TRADUCAO.md)"
+        },
+        {
+         "capitulo": "mc05",
+         "entregue": "2026-12-24, pelo tradutor da oficina (commit 348ba1b: rascunho, especificação e diário de trabalho em marcos/oficina/; lote fechado no commit 0773246)",
+         "revisao": "2026-12-24, pelo revisor: APROVADO PARA FECHAMENTO com 22 correções (R-mc05-01 a R-mc05-22) aplicadas pelo revisor com «aplicar-revisao»; perguntas G-01 a G-25 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org); lições do ciclo 2 para o ciclo 3 (marcos/oficina/revisao.md)",
+         "fechamento": "2026-12-24: marcos/portugues/mc05.txt; conferência em marcos/revisao-traducao/mc05.json (87 blocos, 0 erros, 1 aviso(s) examinado(s); 27 mudanças, 54 dúvidas, 7 erros de Parma); entrada completa no diário oficial (marcos/DIARIO-DA-TRADUCAO.md)"
+        },
+        {
+         "capitulo": "mc06",
+         "entregue": "2026-12-24, pelo tradutor da oficina (commit 22fc784: rascunho, especificação e diário de trabalho em marcos/oficina/; lote fechado no commit 0773246)",
+         "revisao": "2026-12-24, pelo revisor: APROVADO PARA FECHAMENTO com 22 correções (R-mc06-01 a R-mc06-22) aplicadas pelo revisor com «aplicar-revisao»; perguntas G-01 a G-35 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org); lições do ciclo 2 para o ciclo 3 (marcos/oficina/revisao.md)",
+         "fechamento": "2026-12-24: marcos/portugues/mc06.txt; conferência em marcos/revisao-traducao/mc06.json (127 blocos, 0 erros, 0 aviso(s) examinado(s); 22 mudanças, 36 dúvidas, 8 erros de Parma); entrada completa no diário oficial (marcos/DIARIO-DA-TRADUCAO.md)"
+        }
+       ],
+       "para_o_responsavel": "Dezesseis falhas do latim de trabalho (Etapa 1) em mc03 a mc06, vistas pelo revisor na imagem de Parma: cinco palavras ou sílabas perdidas (mc03 «evitentur.»; mc05 «fa» de «faceret»; mc06 «de-» por «des», «sine» por «fine», «fient.»), seis leituras do OCR («pari» por «parvi», «Hi» por «Et», «ihi» por «ibi», «Ali?» por «Alii», «die re.» por «dicere», o «!» depois de «tenent.») e cinco defeitos da divisão em trechos (a indicação vazia de mc03 S5 t5, a indicação partida de mc05 S1 t18, a quebra de parágrafo de mc05 S1 t35, o «4.» no Evangelho de mc06 S3, o Remígio dentro de um trecho de Teofilato em mc06 S4 t6). A linha 42 da tabela D5 («ihi», grau «certo») não se confirma na imagem. Proposta de tarefa 1-07: corrigir as dezesseis no latim, rever a linha 42 da D5 e ajustar a tradução; procurar as mesmas classes em mc07 a mc16 antes do ciclo 3; e, daqui em diante, o revisor corrige e registra as falhas destas classes vistas na imagem sem nova pergunta a cada caso, relatando-as na revisão do ciclo. Depende de autorização do responsável; nada foi aplicado (marcos/oficina/revisao.md, revisão do ciclo 2)."
       }
      ]
     }
    ],
-   "pendente_do_responsavel": "Nada até a entrega do ciclo 2 (mc03 a mc06), que está com o tradutor; depois, avaliar a revisão desse ciclo e autorizar o ciclo 3."
+   "pendente_do_responsavel": "Avaliar a revisão do ciclo 2 (mc03 a mc06, fechados pelo revisor) e aprová-lo; decidir a proposta de tarefa 1-07 (falhas do latim de trabalho vistas na imagem de Parma); autorizar o ciclo 3 (mc07 a mc10)."
   },
   "etapa_3": {
    "titulo": "Integração ao site e distribuição pelos versículos",

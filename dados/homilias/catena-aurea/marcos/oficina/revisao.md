@@ -67,14 +67,29 @@ responsável. As palavras são as do latim de trabalho (sem o cabeçalho).
 9. **Rótulo do bloco**: a pergunta G-10 dizia «S2 trecho 14», e o bloco é a seção 2, trecho 11. Confira o rótulo com a lista do `medir-rascunho` antes de escrever a parte G.
 10. **Palavra que falta no latim** (uma frase sem verbo, uma oração sem a conjunção que o sentido pede): procure nas testemunhas, como na lição 4 do ciclo 1, e faça a pergunta na parte G com o que cada uma traz. Não acrescente a palavra na tradução: o latim é corrigido pelo revisor, com autorização do responsável.
 
+## Lições do ciclo 2 (valem desde o ciclo 3)
+
+1. **Forma impossível em Parma não se traduz ao pé da letra.** «ne lauderet eum turba», «cum Pharisaei … conabantur», «quando dicebant» (quem fala é João), «verum sed congregantur pastorem; qui: tradidit»: traduzidas literalmente, dão frase sem sentido ou sem oração principal («o verdadeiro, mas pastor»). Faça a pergunta na parte G com o que cada testemunha traz e proponha a leitura pelo sentido; o revisor confere na imagem e decide (R-mc03-06, 17; R-mc06-04, 12).
+2. **O OCR do archive.org e o Tesseract leem a mesma imagem.** Quando os dois concordam numa forma estranha, isso não prova que Parma a imprime: «ihi», «Ali?», «die re.», «pari», «Hi tenens» são leituras do OCR, e Parma imprime «ibi», «Alii», «dicere», «parvi», «Et tenens». Diga na parte G o que cada OCR traz; não escreva «Parma traz» sem a imagem.
+3. **«sit» de Parma, «fit» de Turim.** O revisor viu na imagem três casos (mc03 S5 e S6, mc05 S1): Parma imprime «sit». Traduza de modo que sirva à leitura de Parma, sem tomar a de Turim (D4): «é», «fica», ou o jussivo «fique», e registre a dúvida.
+4. **Construções que o português não admite ao pé da letra**: nominativo com infinitivo («Herodes … leguntur celebrasse» → «só de Herodes … se lê que celebraram»); infinitivo sujeito («Hoc factum esse … praetermiserunt» → «Que isto foi feito …, omitiram»); «ideo … quia» correlativo («isto não perturba, porque»), não «por isso»; relativo de ligação no começo do trecho («Quod non sine causa …» → «Convém entender que isto …»; «Qui in monumentis habitabat» → «Habitava nos sepulcros») (R-mc04-01; R-mc05-07; R-mc06-07, 16, 17).
+5. **Fórmulas que voltam**: «ad quod narrandum Evangelista accedens» / «ad cujus narrationem accedit» → «passando a narrar isto, o evangelista diz» (não «aproximando-se»); «sive» → «ou se»; «petere locum, solitudinem» → «buscar»; «secundum quod est homo» → «enquanto é homem»; «existens» com predicado → «sendo». Entram no glossário.
+6. **Concordância**: genitivo de qualidade («caelestis spiritualisque sunt naturae» → «de natureza celeste e espiritual»; «personae alicujus clarioris» → «alguma pessoa mais ilustre»); o particípio concorda com o seu nome («jacentem» é a menina); o relativo retoma o nome certo («qui victum … transigebat» é o apóstolo, não o preceito).
+7. **Ponto antes da fala**: «disse à sua mãe. Que hei de pedir?», «disse-lhes. Por que», «diz. Enquanto»: em português, dois-pontos (R-mc04-12; R-mc05-21; R-mc06-06).
+8. **O lema segue o latim do trecho, não o do Evangelho**: «Date eis manducare» no trecho → «Dai-lhes de comer», sem o «vós» do Evangelho (R-mc06-15).
+9. **Ordem portuguesa**: quando o latim antepõe o objeto ou parte a frase («Christum autem petentem deserta Gentium, multa fidelium catervae … sequuntur»; «dum a Romano nunc regno Judaei convertuntur, qui in littera tantum pendent decalogi»), reordene; a frase latina na ordem latina fica ambígua em português (R-mc05-10; R-mc06-13).
+10. **Rótulo do bloco** (lição 9 do mc02, de novo): várias perguntas G deste lote dão um número de trecho que não é o do `medir-rascunho` (mc03-G-01 diz «S3, trecho 12», e o bloco é a seção 3, trecho 19; mc05-G-06 diz «trecho 24», e é o trecho 18). Copie o rótulo da lista da ferramenta.
+
 ## Próxima tarefa
 
-**Ciclo 2 (tarefa 2-03): mc03, mc04, mc05 e mc06**, cerca de 21.400 palavras latinas. Autorizado pelo responsável em 24/12/2026 («Aprovar os três»), com a aprovação do ciclo 1.
+**Ciclo 3 (tarefa 2-03): mc07, mc08, mc09 e mc10**, cerca de 25.300 palavras latinas. **Aguarda a autorização do responsável**, com a avaliação do ciclo 2 e a decisão sobre a proposta de tarefa 1-07 (falhas do latim de trabalho; ver a revisão do ciclo 2, «Para o responsável»). Se a 1-07 for autorizada, o latim de mc07 a mc10 é conferido antes de o lote ir ao tradutor.
 
-1. Leia as «Lições do ciclo 1» e as «Lições do mc02» acima; valem para todo o lote.
-2. O latim de mc05 recebeu na tarefa 1-06 uma palavra que a votação tinha perdido («ut restaurari posse non credant: ideoque»; `revisao/palavras-repostas.json`). Use o latim como está em `latim/`.
+Quando autorizado:
+
+1. Leia as lições acima (piloto, ciclo 1, mc02 e ciclo 2); valem para todo o lote.
+2. Use o latim como está em `latim/`.
 3. Traduza os quatro capítulos na ordem, cada um completo (rascunho, especificação, seção do diário com as partes A a H; verificações em 0; testes; commit e push), sem parar entre eles (INSTRUCOES-TRADUTOR.md, seção 11). Nos capítulos grandes, commits intermediários com `@parcial`.
-4. No fim: «Catena 2-03 (oficina): lote mc03 a mc06 entregue para revisão (ciclo 2)», push, e pare.
+4. No fim: «Catena 2-03 (oficina): lote mc07 a mc10 entregue para revisão (ciclo 3)», push, e pare.
 
 ## Revisões
 
@@ -272,3 +287,222 @@ Decidido pelo responsável em 24/12/2026 («Aprovar os três»): as nove palavra
 - **R-mc02-33** (secao 4 trecho 8): «A Lei é dada, com efeito, aos fracos» → «A Lei é dada, de fato, aos fracos». «Infirmis quidem datur lex»: «quidem» é «de fato» (glossário).
 - **R-mc02-34** (secao 4 trecho 9): «purificado das sórdidas dos vícios» → «purificado das imundícies dos vícios». «a sordibus vitiorum»: «sordes» é substantivo (imundícies); «sórdidas» é adjetivo.
 - **R-mc02-35** (secao 4 trecho 11): «Mas esta refeição das mentes desagrada aos insensatos, mas é aprovada pelo Senhor.» → «Esta refeição das mentes, porém, desagrada aos insensatos, mas é aprovada pelo Senhor.». «Verum … sed»: dois «mas» seguidos; o primeiro fica «porém».
+
+### Revisão do ciclo 2, mc03 a mc06 — 2026-12-24
+
+**Entrega.** O tradutor entregou os quatro capítulos em ordem, um commit por capítulo (897c91d mc03, 6d1e8f5 mc04, 348ba1b mc05, 22fc784 mc06) e o commit de entrega do lote (0773246), e parou como mandam as instruções. Só arquivos da oficina mudaram.
+
+**Verificações.** `medir-rascunho`: mc03 72 blocos, mc04 92, mc05 87, mc06 127; 0 erros nos quatro; um aviso em mc05 (seção 2, trecho 14: fórmula), examinado na especificação. `verificar-espec`: 0 problemas nos quatro; `verificar-diario`: 0 citações fora dos textos (antes das correções; depois delas, as citações do diário de trabalho que tocam os trechos corrigidos deixam de bater, como no ciclo 1). Testes: 868 aprovados na entrega; 872 depois do fechamento.
+
+**Leitura.** Os quatro capítulos lidos ao lado do latim, bloco a bloco. A tradução é fiel e completa: nenhuma frase omitida nem acrescentada; as lições do ciclo 1 e do mc02 foram aplicadas (Lei com maiúscula, «quidem» → «de fato» quase sempre, «Ou então,» para «Vel», indicações sem acréscimo, nenhuma palavra posta onde o latim a perdeu). Os erros achados são de três tipos: construções latinas traduzidas ao pé da letra (nominativo com infinitivo, infinitivo sujeito, relativo de ligação, «ideo … quia»), concordâncias e regências, e formas corrompidas de Parma traduzidas literalmente em vez de perguntadas. As leituras duvidosas foram conferidas na imagem de Parma (archive.org), linha a linha, pelo revisor: 31 pontos, nas p. 353 a 374.
+
+**Veredito: APROVADO PARA FECHAMENTO**, com 84 correções aplicadas pelo revisor (`aplicar-revisao`: mc03 17, mc04 23, mc05 22, mc06 22), 7 dúvidas novas e 14 notas completadas com o que a imagem mostra. Os quatro capítulos fechados pelo revisor no mesmo dia: `portugues/mc03.txt` a `portugues/mc06.txt`, conferências em `revisao-traducao/` (0 erros), entradas completas no diário oficial. Com eles, o ciclo 2 está concluído e vai à avaliação do responsável.
+
+**Perguntas do tradutor (G).**
+
+*mc03*
+
+- mc03-G-01: aceita por ora (o bloco é a seção 3, trecho 19): a tradução termina em «para que». Parma imprime «evitentur.» (p. 355), perdido no fim da seção; ver «Para o responsável» (proposta 1-07).
+- mc03-G-02: aceita por ora: «indicação vazia no latim». Parma imprime «Chrysostomus (6) (hom. 42 in Matth. a med.).» (p. 356): a chamada de nota «(6)» foi tirada e deixou «()»; proposta 1-07.
+- mc03-G-03: corrigida: Parma imprime «cum Pharisaei» (p. 353), por «Pharisaeis» (Turim «Phariseis»): «Estes, pois, com os fariseus, procuravam matar o Cristo» (R-mc03-17; lição 1 do ciclo 2).
+- mc03-G-04: corrigida: «da barquinha» (R-mc03-05).
+- mc03-G-05: aceita: «Mc 9», como a edição dá.
+- mc03-G-06: aceita: «À palavra».
+- mc03-G-07: corrigida: «como que fora de si» (R-mc03-12).
+- mc03-G-08: aceita.
+- mc03-G-09: aceita: literal.
+- mc03-G-10: aceita: «dizia» e «diziam», como a edição dá.
+- mc03-G-11: aceitas; entram na tabela das indicações.
+- mc03-G-12: aceita: «mistério».
+- mc03-G-13: corrigida: «narras» (R-mc03-07).
+- mc03-G-14: aceita.
+- mc03-G-15: aceitas.
+- mc03-G-16: aceita: como a edição dá, não conferido.
+
+*mc04*
+
+- mc04-G-01: aceita.
+- mc04-G-02: aceita: «um trinta, um sessenta, um cem».
+- mc04-G-03: aceita.
+- mc04-G-04: corrigida: a alternativa do tradutor (R-mc04-01).
+- mc04-G-05: corrigida: sem as vírgulas (R-mc04-02).
+- mc04-G-06: aceita.
+- mc04-G-07: corrigidas: «quanto ao lugar … quanto ao hábito» e «lavrar um campo novo» (R-mc04-03, 05).
+- mc04-G-08: corrigida: «de natureza celeste e espiritual» (R-mc04-06).
+- mc04-G-09: corrigida: «corações» (R-mc04-08).
+- mc04-G-10: aceita.
+- mc04-G-11: «Mc 1» fica como a edição dá. «pari»: Parma imprime «parvi» (p. 359): «os que, de fato, são pequenos» (R-mc04-23); o latim fica para a proposta 1-07.
+- mc04-G-12: aceita.
+- mc04-G-13: aceitas; entram na tabela das indicações.
+- mc04-G-14: aceita.
+- mc04-G-15: aceita.
+- mc04-G-16: corrigida: dois-pontos no lugar do ponto (R-mc04-12).
+- mc04-G-17: aceita.
+- mc04-G-18: aceita.
+- mc04-G-19: corrigida: «de fato» também no par «quidem … sed» (R-mc04-16; lição 1 do mc02).
+- mc04-G-20: aceita: Parma imprime «Dormiebant» (p. 362); lido no singular, «Dormia».
+- mc04-G-21: aceita: «Josué».
+- mc04-G-22: aceita.
+- mc04-G-23: aceitos.
+- mc04-G-24: aceita: como a edição dá, não conferido.
+
+*mc05*
+
+- mc05-G-01: aceita.
+- mc05-G-02: aceita.
+- mc05-G-03: aceita.
+- mc05-G-04: aceita: «poder».
+- mc05-G-05: aceita.
+- mc05-G-06: aceita por ora: Parma imprime «de Concor. Evangel. (lib. 2, capit. 24).» na mesma linha (p. 364); o corte fica para a proposta 1-07.
+- mc05-G-07: aceita.
+- mc05-G-08: aceita; entra na tabela das indicações.
+- mc05-G-09: aceita: Parma não tem a quebra (p. 365); nada se perde; proposta 1-07.
+- mc05-G-10: aceita: Parma imprime «qui-|dam» (p. 365); «de fato».
+- mc05-G-11: aceita: «eam».
+- mc05-G-12: aceita: «poderes».
+- mc05-G-13: aceita.
+- mc05-G-14: aceita: «do seu sangue».
+- mc05-G-15: aceita.
+- mc05-G-16: corrigida: «?» depois de «chorais», e dois-pontos antes da fala (R-mc05-15, 21).
+- mc05-G-17: aceita: Parma imprime «Et tenens» (p. 367); proposta 1-07 para o latim.
+- mc05-G-18: aceita: Parma imprime «faceret» (p. 367); proposta 1-07 para o latim.
+- mc05-G-19: corrigida: a obra tem forma na tabela, «O melhor modo de traduzir, um tanto antes do meio» (R-mc05-22).
+- mc05-G-20: aceita: «curada».
+- mc05-G-21: aceita.
+- mc05-G-22: aceita.
+- mc05-G-23: corrigida: «deve» no lugar português (R-mc05-20).
+- mc05-G-24: aceitos.
+- mc05-G-25: aceita: como a edição dá, não conferido.
+
+*mc06*
+
+- mc06-G-01: aceita: «carpinteiro».
+- mc06-G-02: aceita: minúscula.
+- mc06-G-03: aceita.
+- mc06-G-04: aceita.
+- mc06-G-05: aceita.
+- mc06-G-06: aceita: Parma imprime «noe» (ou «noc», p. 369), por «non»; registrada como leitura pelo sentido.
+- mc06-G-07: aceita.
+- mc06-G-08: aceita: Parma imprime «perperam» (p. 370); o paralelo «per panem … per aes» pede «per peram» (Turim): «pelo alforje».
+- mc06-G-09: aceita.
+- mc06-G-10: aceita.
+- mc06-G-11: aceita.
+- mc06-G-12: corrigida: Parma imprime «dicere» (p. 371): «parece que se referem a este profeta» (R-mc06-05); o latim fica para a proposta 1-07.
+- mc06-G-13: aceita por ora: o «4.» é o número da seção 4 (Parma, p. 368); proposta 1-07.
+- mc06-G-14: aceita.
+- mc06-G-15: aceita.
+- mc06-G-16: aceita: Parma imprime «Alii» (p. 370); proposta 1-07 para o latim.
+- mc06-G-17: aceita.
+- mc06-G-18: aceita por ora: Parma imprime «REMIGIUS super Matth.» em versalete (p. 371), atribuição de um trecho novo; proposta 1-07.
+- mc06-G-19: aceita por ora: Parma imprime «protinus de-» no fim da linha e «mihi» na seguinte (p. 371); proposta 1-07.
+- mc06-G-20: aceita: «carrasco».
+- mc06-G-21: aceita: Parma imprime «sic hic sic» (p. 372); «se aqui assim».
+- mc06-G-22: aceita: Parma imprime «nescitur» (p. 372); «nasce».
+- mc06-G-23: corrigida: «daquela fama pela qual» (R-mc06-10).
+- mc06-G-24: corrigida: Parma imprime «verum sed congregantur pastorem; qui: tradidit» (p. 373); leitura pelo sentido com Vivès e Turim (R-mc06-12; lição 1 do ciclo 2).
+- mc06-G-25: aceita.
+- mc06-G-26: aceitas; entram na tabela das indicações.
+- mc06-G-27: aceita.
+- mc06-G-28: aceita: não conferido.
+- mc06-G-29: aceitos.
+- mc06-G-30: corrigida: «enquanto é homem» (R-mc06-20).
+- mc06-G-31: aceita.
+- mc06-G-32: aceita.
+- mc06-G-33: aceita.
+- mc06-G-34: aceitos.
+- mc06-G-35: aceita: não conferido.
+
+**Para o responsável (proposta de tarefa 1-07).** Ao conferir as perguntas do tradutor e as leituras duvidosas, o revisor viu na imagem de Parma dezesseis falhas do latim de trabalho em mc03 a mc06, que a votação da Etapa 1 e a busca da tarefa 1-06 não pegaram. São de três classes:
+
+- *Palavras ou sílabas perdidas* (Parma as imprime): «evitentur.» no fim da seção 3 de mc03 (p. 355); «fa» de «faceret» (mc05, p. 367); «de-» (por «des») partido no fim da linha (mc06, p. 371); «sine» (por «fine», erro de impressão; mc06, p. 373); «fient.» no fim da seção 6 de mc06 (p. 374). A busca da 1-06 comparava palavras inteiras dentro da seção; estas estão no fim da seção, partidas ou coladas a outra.
+- *Leituras do OCR* (os dois OCRs leem a mesma imagem e erraram juntos): «pari» por «parvi» (mc04, p. 359); «Hi tenens» por «Et tenens» (mc05, p. 367); «ihi» por «ibi» (mc06, p. 369); «Ali?» por «Alii» (mc06, p. 370); «die re.» por «dicere» (mc06, p. 371); o «!» depois de «tenent.» (mc03, p. 354). O caso «ihi» está na tabela `revisao/erros-de-parma.tsv` (D5, linha 42, grau «certo») como erro de impressão, e a imagem mostra «ibi»: a linha tem de ser revista (sai da tabela, ou fica marcada como não confirmada, com a evidência).
+- *Divisão em trechos* (a classe da tarefa 1-05): a indicação de Crisóstomo vazia, «()», em mc03 (p. 356); a indicação de Agostinho partida em mc05 («de Concor.» / «Evangel. (lib. 2, capit. 24).», p. 364); uma quebra de parágrafo que Parma não tem em mc05 (p. 365); o «4.» da seção 4 deixado no fim do Evangelho da seção 3 de mc06 (p. 368); e «REMIGIUS super Matth.», atribuição de um trecho novo, dentro de um trecho de Teofilato em mc06 (p. 371).
+
+A proposta: (1) corrigir as dezesseis no latim (`revisao/palavras-repostas.json` e `revisao/segmentacao.json`, com a evidência da imagem, como na 1-05 e na 1-06), rever a linha 42 da tabela D5 e ajustar a tradução onde ela ficou sem a palavra (mc03 S3 t19, mc06 S4 ligação 4, S6 t10 e t15) ou repete o defeito (o «4.», o Remígio e as duas indicações); (2) procurar as mesmas classes em mc07 a mc16 antes do ciclo 3, conferindo cada achado na imagem; (3) daqui em diante, o revisor corrige e registra as falhas destas classes vistas na imagem de Parma sem nova pergunta a cada caso, e as relata na revisão do ciclo. A decisão é do responsável; nada disso foi aplicado.
+
+**Correções aplicadas pelo revisor.**
+
+- R-mc03-01 (secao 1 evangelho): «Salvar uma vida, ou perdê-la?» → «Salvar a alma, ou perdê-la?». «Animam salvam facere»: Beda (trecho 4) pergunta por que o Senhor falou da salvação da alma; o lema manda (lição 2 do piloto).
+- R-mc03-02 (secao 1 trecho 4): «Salvar uma vida, ou perdê-la?» → «Salvar a alma, ou perdê-la?». O mesmo versículo, repetido por Beda, que em seguida comenta «de animae salvatione».
+- R-mc03-03 (secao 1 trecho 4): «está posta pelo homem» → «está posta em lugar do homem». «pro homine positam»: a alma posta em lugar do homem, segundo o modo das Escrituras.
+- R-mc03-04 (secao 2 trecho 1): «fizeram da voz do Salvador um conselho» → «fizeram conselho sobre a voz do Salvador». «de voce Salvatoris fecerunt consilium»: o conselho foi sobre a palavra do Salvador, não feito dela.
+- R-mc03-05 (secao 2 trecho 4): «que se aproximassem de barquinha» → «que se aproximassem da barquinha». G-04: a alternativa do tradutor; o português pede o artigo.
+- R-mc03-06 (secao 2 trecho 6): «para que a multidão não o louvasse» → «para que a multidão não o ferisse». «ne lauderet»: Parma imprime «lauderet», que não é forma latina; Turim traz «lederet» (laederet), e a frase termina em «conservetur illaesus». Registrado como erro de Parma na especificação.
+- R-mc03-07 (secao 2 trecho 7): «Por que tu enarras as minhas justiças?» → «Por que tu narras as minhas justiças?». G-13: «enarras» não é português corrente; «enarrare» é narrar.
+- R-mc03-08 (secao 3 trecho 6): «e de três em três e de quatro em quatro foram enviados a pregar os apóstolos» → «e três vezes quatro foram os apóstolos enviados a pregar». «ter quaterni» é três grupos de quatro (a frase anterior: «Ter autem quatuor duodecim faciunt»), não «trini et quaterni» do trecho 5.
+- R-mc03-09 (secao 3 trecho 12): «que tem derrubados todos os desejos da carne» → «que tem suplantados todos os desejos da carne». «supplantata»: Jerônimo joga com o nome de Jacó/Tiago, o suplantador.
+- R-mc03-10 (secao 3 trecho 16): «pois muitos, conhecendo coisas profundas, as proferem em nome de Deus» → «pois, conhecendo muitas coisas profundas, proferem-nas em nome de Deus». Concordância: «multa profunda scientes» é neutro plural, objeto de «scientes»; o sujeito de «proferunt» fica implícito (lição 3 do mc02).
+- R-mc03-11 (secao 4 trecho 3): «nem sequer a hora de comer ficasse livre» → «nem sequer a hora de comer ficava livre». «ut … maneret» é consecutiva; em português, indicativo.
+- R-mc03-12 (secao 4 trecho 3): «como que em sentido alheio» → «como que fora de si». G-07: «in alieno sensu» é fora do juízo, e o lema seguinte diz «in furorem versus est».
+- R-mc03-13 (secao 5 trecho 4): «passados embora os volumes dos séculos» → «passadas embora as voltas dos séculos». «saeculorum voluminibus»: «volumen» aqui é a volta, a revolução dos séculos; «volumes» seria livro ou massa.
+- R-mc03-14 (secao 5 trecho 5): «A blasfêmia, porém, contra o Espírito Santo seja contra Deus.» → «A blasfêmia, porém, contra o Espírito Santo é contra Deus.». Parma imprime «contra Deum sit» (vista na imagem, p. 356), como Vivès; Turim «fit». Em oração principal, «seja» não diz nada em português; «é» serve à leitura de Parma sem tomar a de Turim. Dúvida registrada.
+- R-mc03-15 (secao 5 trecho 8): «são retidos pelo crime de blasfêmia irremissível» → «incorrem no crime de blasfêmia irremissível». «crimine tenentur»: ser réu de um crime.
+- R-mc03-16 (secao 6 trecho 2): «Disto, porém, seja manifesto» → «Disto, porém, fique manifesto». Parma imprime «manifestum sit» (vista na imagem, p. 356), como Vivès; Turim «fit». O subjuntivo de Parma é jussivo: «fique manifesto». Dúvida registrada.
+- R-mc03-17 (secao 2 trecho 2): «Estes, pois, quando os fariseus procuravam matar o Cristo.» → «Estes, pois, com os fariseus, procuravam matar o Cristo.». G-03: Parma imprime «cum Pharisaei» (vista na imagem, p. 353); Turim «cum Phariseis». «cum» é preposição e «Pharisaei» está por «Pharisaeis»: leitura pelo sentido, como em mc01 R-07. Dúvida registrada.
+- R-mc04-01 (secao 1 trecho 5): «O que convém entender não ter sido feito sem causa;» → «Convém entender que isto não foi feito sem causa;». G-04: a alternativa do tradutor; o relativo de ligação «Quod» passa a «isto».
+- R-mc04-02 (secao 1 trecho 7): «quando comparamos o veloz, aos ventos, ou às aves» → «quando comparamos o veloz aos ventos ou às aves». G-05: a vírgula entre o verbo e o complemento não é admitida pelo português (TRADUCAO.md, pontuação).
+- R-mc04-03 (secao 1 trecho 10): «Não saiu, porém, em lugar aquele que está presente a todos, e enche; mas na aparência e na dispensação» → «Não saiu, porém, quanto ao lugar, aquele que está presente a todos, e enche; mas quanto ao hábito e à dispensação». G-07: «loco … habitu» são ablativos de relação; «na aparência» sugeriria que a carne foi só aparência, e «habitus» é o de Fl 2,7 («habitu inventus ut homo»).
+- R-mc04-04 (secao 1 trecho 10): «Não inculca, porém, o mesmo discurso no que diz» → «Não repete, porém, a mesma palavra no que diz». «inculcat sermonem eumdem»: repetir a mesma palavra («seminans ad seminandum»); «inculcar» em português é incutir.
+- R-mc04-05 (secao 1 trecho 10): «ou para fazer um campo de pousio» → «ou para lavrar um campo novo». «ut faciat novale»: abrir a terra nova; «fazer um campo de pousio» diria o contrário (deixar a terra descansar).
+- R-mc04-06 (secao 1 trecho 14): «ou porque são celestes e espirituais por natureza» → «ou porque são de natureza celeste e espiritual». G-08: genitivo de qualidade («caelestis spiritualis… sunt naturae»).
+- R-mc04-07 (secao 1 trecho 14): «a dureza da mente protérvia» → «a dureza da mente proterva». «protérvia» é o substantivo; o adjetivo é «proterva».
+- R-mc04-08 (secao 1 trecho 14): «são aqueles peitos que» → «são aqueles corações que». G-09: «praecordia» como sede do afeto; «peitos» soa físico.
+- R-mc04-09 (secao 1 trecho 14): «se deleitam por uma hora» → «se deleitam por um tempo». «ad horam»: por algum tempo, não uma hora medida.
+- R-mc04-10 (secao 1 trecho 24): «Ou então por isto se entende que mereceram, por seus pecados, não entender» → «Ou então entende-se que eles mereceram isto por seus pecados: não entender». «hoc … meruisse»: «hoc» é objeto de «meruisse», explicado por «ut non intelligerent».
+- R-mc04-11 (secao 3 trecho 1): «a parábola das três sementes, perdidas de diversos modos e uma salva» → «a parábola das três sementes perdidas de diversos modos e de uma salva». «de tribus seminibus diversimode perditis et uno salvato»: os dois membros dependem de «de».
+- R-mc04-12 (secao 3 trecho 7): «O que, porém, diz. Enquanto ele não sabe é uma locução trópica» → «O que, porém, diz: Enquanto ele não sabe, é uma locução trópica». G-16: o ponto antes do lema não é admitido pelo português; dois-pontos, e a vírgula que separa o lema do predicado.
+- R-mc04-13 (secao 3 trecho 13): «enquanto ele não sabe, quem ainda não consegue medir» → «enquanto ele não sabe, ele que ainda não consegue medir». «dum ille nescit qui…»: «qui» retoma «ille».
+- R-mc04-14 (secao 4 evangelho): «sobe a árvore» → «ergue-se em árvore». «ascendit in arborem»: cresce até ser árvore; «sobe a árvore» seria trepar nela.
+- R-mc04-15 (secao 5 evangelho): «e a onda lançava na barca» → «e lançava as ondas na barca». «et fluctus mittebat in navim»: «fluctus» é o objeto (a tempestade lançava as ondas).
+- R-mc04-16 (secao 5 trecho 3): «O Senhor tomou consigo os discípulos» → «O Senhor tomou, de fato, consigo os discípulos». G-19: «quidem» é «de fato» (lição 1 do mc02), também no par «quidem … sed».
+- R-mc04-17 (secao 5 trecho 7): «existindo rei de toda a criatura» → «sendo rei de toda a criatura». «existens» com predicado é «sendo», como em mc03 («sendo estrangeiro»).
+- R-mc04-18 (secao 5 trecho 9): «ou a teórica depois da vida ativa» → «ou a vida teórica depois da vida ativa». «theorica» é a vida teórica, em par com «vitam activam».
+- R-mc04-19 (secao 5 trecho 10): «para que o ocaso do verdadeiro sol o signifique não só o dormir do Senhor» → «para que signifique o ocaso do verdadeiro sol não só o dormir do Senhor». O pronome «o» repetia o objeto já expresso.
+- R-mc04-20 (secao 5 trecho 10): «porque, cuja morte tinham visto, com grandíssimos votos buscavam a ressurreição» → «porque buscavam com grandíssimos votos a ressurreição daquele cuja morte tinham visto». «cujus mortem viderant» é relativa sem antecedente; em português, «daquele cuja».
+- R-mc04-21 (secao 5 trecho 10): «dispomo-nos a deixar o século» → «nos dispomos a deixar o século». Próclise depois de «quando».
+- R-mc04-22 (secao 5 trecho 10): «logo compescerá a tempestade» → «logo refreará a tempestade». G-22: «compescere» é «refrear», como no trecho 9 («quando refreia os editos»).
+- R-mc04-23 (secao 1 trecho 31): «os que de fato são iguais» → «os que, de fato, são pequenos». G-11: Parma imprime «parvi» (vista na imagem, p. 359; o «v» saiu fraco), como Vivès e Turim; «pari» é leitura do OCR. O latim de trabalho será corrigido na proposta 1-07.
+- R-mc05-01 (secao 1 trecho 1): «para narrar isto, o evangelista, aproximando-se, diz» → «passando a narrar isto, o evangelista diz». «ad quod narrandum … accedens»: «accedere ad» é passar a (narrar), não aproximar-se.
+- R-mc05-02 (secao 1 trecho 4): «que um deles era de alguma pessoa mais ilustre» → «que um deles era alguma pessoa mais ilustre». «personae alicujus clarioris» é genitivo de qualidade: um deles era pessoa mais ilustre.
+- R-mc05-03 (secao 1 trecho 19): «trazia a espécie humana» → «trazia a forma humana». «humanam speciem»: a forma, a aparência humana.
+- R-mc05-04 (secao 1 trecho 20): «Permitiu, de fato, que pela morte dos porcos» → «Permitiu-o, de fato, para que pela morte dos porcos». «Ideo quidem permisit ut…»: «ut» é final, anunciada por «ideo».
+- R-mc05-05 (secao 1 trecho 28): «interpreta-se que expulsa o colono» → «interpreta-se o que expulsa o colono». As duas interpretações em paralelo («colonum ejiciens, sive advena appropinquans»).
+- R-mc05-06 (secao 1 trecho 28): «repeliu também do coração o inimigo» → «repeliu do coração o inimigo». «et … et» é um par, não «também» (lição 6 do mc02).
+- R-mc05-07 (secao 1 trecho 30): «Aquele que habitava nos sepulcros, porque se deleitava» → «Habitava nos sepulcros, porque se deleitava». «Qui» é relativo de ligação; a frase ficava sem verbo principal.
+- R-mc05-08 (secao 1 trecho 32): «o sábio seja mais prudente» → «o sábio fica mais prudente». Parma imprime «prudentior sit» (vista na imagem, p. 365), como Vivès; Turim «fit». Depois de «quia», o subjuntivo não tem sentido em português; «fica» serve à leitura de Parma sem tomar a de Turim. Dúvida registrada.
+- R-mc05-09 (secao 1 trecho 34): «percebemos quanto quer que seja, por pouco que seja, do conhecimento divino,» → «percebemos algo do conhecimento divino, por pouco que seja,». «quantumlibet parum»: por pouco que seja; a dupla concessiva repetia a ideia.
+- R-mc05-10 (secao 1 trecho 35): «do reino romano agora os judeus se convertem, os que da letra apenas do decálogo dependem,» → «agora os judeus se convertem do reino romano, os que dependem apenas da letra do decálogo,». Ordem portuguesa da frase.
+- R-mc05-11 (secao 2 trecho 1): «para narrar esse milagre o evangelista, aproximando-se, diz» → «passando à narração desse milagre, o evangelista diz». «ad cujus miraculi narrationem … accedens», como no trecho 1 da seção 1.
+- R-mc05-12 (secao 2 trecho 2): «que isto é narrado consequentemente porque consequentemente aconteceu» → «que se narra em seguida o que em seguida aconteceu». «hoc consequenter narrari quod consequenter est factum»: «quod» é relativo, não causal.
+- R-mc05-13 (secao 2 trecho 10): «da súbita crueldade e da cura» → «da súbita credulidade e da cura». Parma imprime «crudelitatis» (os dois OCRs); Vivès e Turim trazem «credulitatis», que o sentido pede (a fé súbita, depois da longa infidelidade). Registrado como erro de Parma na especificação.
+- R-mc05-14 (secao 2 trecho 17): «porque quem é sobrecarregado por diversas heresias ou por costumes perversos venera só com o coração da Igreja católica fielmente» → «porque aquele que é sobrecarregado por diversas heresias ou por costumes perversos só pelo coração da Igreja católica é venerado fielmente». «veneratur» é passivo, e o sujeito é o Senhor, apertado pela multidão: o Senhor, oprimido pelas heresias, só é venerado fielmente pelo coração da Igreja.
+- R-mc05-15 (secao 3 evangelho): «Por que vos perturbais e chorais; A menina» → «E, entrando, disse-lhes: Por que vos perturbais e chorais? A menina». O ponto e vírgula de Parma não fecha a pergunta em português; o trecho 4 dá «?» (G-16).
+- R-mc05-16 (secao 3 trecho 2): «e por isso o que o Senhor lhe disse, Não temas, crê, não repreendeu» → «e por isso, pelo que o Senhor lhe disse, Não temas, crê, não repreendeu». «per hoc quod Dominus dixit»: o sujeito de «reprehendit» é o Senhor.
+- R-mc05-17 (secao 3 trecho 9): «escolheu três dos discípulos principais» → «escolheu os três principais dos discípulos». «tres praecipuos ex discipulis».
+- R-mc05-18 (secao 3 trecho 13): «por eles hoje se diz dos que veem» → «hoje é dito por aqueles que veem». «per eos … dicitur qui…»: «per eos» é o agente; «dos que» duplicava o sujeito.
+- R-mc05-19 (secao 3 trecho 15): «por isso, jazendo no aposento, o Senhor ressuscita a menina com voz facílima» → «por isso o Senhor ressuscita com voz facílima a menina que jazia no aposento». «jacentem» concorda com «puellam», não com o Senhor.
+- R-mc05-20 (secao 3 trecho 15): «não só levantar-se das imundícies dos crimes, mas também progredir “deve nas boas obras» → «não só deve levantar-se das imundícies dos crimes, mas também progredir “nas boas obras». G-23: a frase não tinha verbo legível; «debet» passa ao seu lugar português, e a aspa de Parma fica antes da palavra seguinte.
+- R-mc05-21 (secao 3 evangelho): «E, entrando, disse-lhes. Por que vos perturbais» → «E, entrando, disse-lhes: Por que vos perturbais». O ponto antes da fala não é admitido pelo português (como em mc04 G-16 e mc06 R-mc06-06).
+- R-mc05-22 (secao 3 trecho 10): «Jerônimo | Do melhor gênero de interpretar (um tanto antes do meio)» → «Jerônimo | O melhor modo de traduzir, um tanto antes do meio». G-19: a obra tem forma na tabela das indicações (TRADUCAO.md: «de optimo genere interpretandi» → «O melhor modo de traduzir», como em mc01); a posição vem depois da obra, sem os parênteses.
+- R-mc06-01 (secao 1 trecho 7): «Ainda que o profeta tenha parentes ilustres» → «Ou também, se o profeta tiver parentes ilustres». «Sive etiam … habeat»: «sive» é «ou se», outra razão ao lado da anterior; não é concessiva.
+- R-mc06-02 (secao 2 trecho 8): «de outro modo o apóstolo teria agido contra este preceito, o qual ganhava o sustento com o trabalho das suas mãos;» → «de outro modo o apóstolo, que ganhava o sustento com o trabalho das suas mãos, teria agido contra este preceito;». «qui» retoma «Apostolus», não «praeceptum»; em português o relativo vai junto do apóstolo.
+- R-mc06-03 (secao 2 trecho 13): «O óleo, com efeito, cura também as fadigas, e é causa» → «O óleo, com efeito, cura as fadigas, e é causa». «et … et» é um par, não «também» (lição 6 do mc02).
+- R-mc06-04 (secao 3 trecho 5): «quando diziam Mt 3:» → «quando dizia Mt 3:». Parma imprime «quando dicebant» (vista na imagem, p. 371), como Vivès; Turim «dicebat». Quem diz «Raça de víboras» é João: leitura pelo sentido. Dúvida registrada.
+- R-mc06-05 (secao 3 trecho 6): «A mim, de fato, parece que se diz profeta este de quem Moisés disse» → «A mim, de fato, parece que se referem a este profeta de quem Moisés disse». G-12: Parma imprime «dicere» (vista na imagem, p. 371: o segundo «e» quase não imprimiu, e o OCR leu «die re.»), como Vivès e Turim; «hunc Prophetam dicere» é «referir-se a este profeta».
+- R-mc06-06 (secao 4 evangelho): «Ela, tendo saído, disse à sua mãe. Que hei de pedir?» → «Ela, tendo saído, disse à sua mãe: Que hei de pedir?». O ponto antes da fala não é admitido pelo português (como em mc04 G-16); a ligação do trecho 9 traz a vírgula.
+- R-mc06-07 (secao 4 trecho 7): «Só entre os mortais Herodes e o Faraó leem-se ter celebrado com alegrias festivas o dia do seu natalício» → «De todos os mortais, só de Herodes e do Faraó se lê que celebraram com alegrias festivas o dia do seu natalício». «Soli mortalium … leguntur … celebrasse»: o nominativo com infinitivo passa a «se lê que»; «leem-se ter celebrado» não é português.
+- R-mc06-08 (secao 4 trecho 15): «O Faraó, porém, não se lê que tenha cometido nada de tal loucura.» → «Do Faraó, porém, não se lê que tenha cometido nada de tal loucura.». O mesmo nominativo com infinitivo («Pharao … commisisse legitur»).
+- R-mc06-09 (secao 4 trecho 15): «e os eleitos passam pela morte do mundo ao repouso» → «e os eleitos, pela morte, passam do mundo ao repouso». «per mortem transeunt e mundo»: «pela morte do mundo» juntava as duas expressões. G-22 aceita: Parma imprime «nescitur» (vista na imagem, p. 372), lido «nascitur» (Jó 5,7).
+- R-mc06-10 (secao 4 trecho 17): «insinua a diminuição da fama dele, pela qual Cristo era crido pelo povo» → «insinua a diminuição daquela fama pela qual Cristo era crido pelo povo». G-23: «illius» concorda com «famae» («daquela fama»), e «qua» retoma a fama.
+- R-mc06-11 (secao 5 trecho 7): «pedindo, com efeito, a solidão» → «buscando, com efeito, a solidão». «petendo solitudinem»: «petere» é buscar, ir a, como no mesmo trecho «locum petiere desertum» («buscaram um lugar deserto»).
+- R-mc06-12 (secao 5 trecho 8): «por isso se congregam junto a Cristo, o verdadeiro, mas pastor; o qual: entregou-lhes alimento espiritual» → «por isso se congregam junto a Cristo, verdadeiro pastor; o qual lhes entregou alimento espiritual». G-24: Parma imprime «verum sed congregantur pastorem; qui: tradidit» (vista na imagem, p. 373); Vivès e Turim, «verum congregantur pastorem; qui tradidit». O «sed» e os dois-pontos são erro de impressão: leitura pelo sentido. Dúvida registrada.
+- R-mc06-13 (secao 5 trecho 13): «Cristo, porém, que busca os desertos dos gentios, muitas multidões de fiéis seguem, deixadas as muralhas do antigo modo de vida.» → «Muitas multidões de fiéis, porém, deixadas as muralhas do antigo modo de vida, seguem Cristo, que busca os desertos dos gentios.». Ordem portuguesa: o objeto anteposto («Christum … sequuntur») deixava a frase ambígua.
+- R-mc06-14 (secao 6 trecho 1): «para narrar isto o evangelista aproxima-se, dizendo» → «o evangelista passa à narração disto, dizendo». «ad cujus narrationem Evangelista accedit»: passar a narrar, como em mc05 (R-mc05-01).
+- R-mc06-15 (secao 6 trecho 3): «por isso se segue: E, respondendo, disse-lhes: Dai-lhes vós de comer.» → «por isso se segue: E, respondendo, disse-lhes: Dai-lhes de comer.». O lema do trecho é «Date eis manducare», sem «vos»: o lema segue o latim do trecho (lição 2 do piloto).
+- R-mc06-16 (secao 6 trecho 6): «Isto ter sido feito pelo Senhor os demais evangelistas omitiram.» → «Que isto foi feito pelo Senhor, os demais evangelistas omitiram.». O infinitivo sujeito («Hoc a Domino factum esse … praetermiserunt») passa a oração com «que».
+- R-mc06-17 (secao 6 trecho 6): «por isso não perturba, porque um diz a parte» → «isto não perturba, porque um diz a parte». «ideo non hoc movet, quia»: «ideo … quia» é correlativo («não perturba por isto: porque»), não «por isso».
+- R-mc06-18 (secao 6 trecho 14): «porque, vindo na carne, prega nada além do que foi pregado» → «porque, vindo na carne, não prega outra coisa além do que foi pregado». «non alia quam quae praedicata sunt praedicat»: a negação cai no português.
+- R-mc06-19 (secao 7 trecho 1): «para que o precedessem: para o outro lado do estreito, a Betsaida» → «para que o precedessem para o outro lado do estreito, a Betsaida». Os dois-pontos depois de «praecederent» são de Parma e cortam a frase; o lema do Evangelho não os tem.
+- R-mc06-20 (secao 7 trecho 4): «O que convém entender de Cristo segundo é homem» → «O que convém entender de Cristo enquanto é homem». G-30: «secundum quod est homo» é «enquanto é homem».
+- R-mc06-21 (secao 7 trecho 17): «de modo que se julgasse que Jesus quisera passar adiante dos discípulos, como fatigados no mar.» → «de modo que se julgasse que Jesus quisera como que passar adiante dos discípulos fatigados no mar.». «ut quasi laborantes in mari discipulos praeterire Jesus voluisse putaretur»: «quasi» vai com o verbo; «laborantes in mari» é atributo dos discípulos.
+- R-mc06-22 (secao 8 trecho 6): «E todos quantos o tocavam eram salvos cumprir-se-á quando fugirá a dor, e o gemido.» → «E todos quantos o tocavam eram salvos, cumprir-se-á quando fugir a dor, e o gemido.». A vírgula que fecha o lema; «quando fugiet» pede o futuro do subjuntivo.
