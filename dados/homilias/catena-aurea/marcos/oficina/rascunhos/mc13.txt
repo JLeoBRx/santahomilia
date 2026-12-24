@@ -1,0 +1,282 @@
+@capitulo 13 | Parma p. 413–418
+@lingua pt-BR
+@original latim/mc13.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 4, 2026-12-24); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/mc13.json
+
+@secao 1 | Vulgata Mc 13,1-2 | atual Mc 13,1-2 | Parma p. 413 (Evangelho), p. 413–414 (comentário)
+@evangelho
+E, saindo ele do templo, disse-lhe um dos seus discípulos: Mestre, olha que pedras e que construções. E, respondendo, Jesus disse-lhe: Vês estes grandes edifícios? Não ficará pedra sobre pedra que não seja destruída.
+
+@trecho Beda | cap. 43 sobre Marcos
+Porque, fundada a Igreja de Cristo, a Judeia havia de pagar penas dignas da sua perfídia, o Senhor, oportunamente, depois de louvada na pobre viúva a devoção da Igreja, sai do templo, e predisse a sua ruína futura, e que os edifícios agora admiráveis, não muito depois, haviam de ser desprezados: por isso se diz: E, saindo ele do templo, disse-lhe um dos seus discípulos: Mestre, olha que pedras e que construções.
+
+@trecho Teofilato | no início do Comentário ao cap. 12
+Porque, com efeito, o Senhor tinha falado muitas coisas acerca da destruição de Jerusalém, os seus discípulos admiravam-se de que edifícios tão grandes e belos devessem ser destruídos; e por isso lhe mostram a beleza do templo; o qual não só disse que estas coisas seriam destruídas, mas também que nelas não ficaria pedra sobre pedra: por isso se segue: E, respondendo, Jesus disse-lhe: Vês estes grandes edifícios? Não ficará pedra sobre pedra que não seja destruída. Mas alguns diriam que muitos restos permaneceram, para se esforçarem por mostrar Cristo mentiroso. Mas de modo algum é assim; ainda que, com efeito, alguns restos tivessem permanecido, contudo, até a consumação universal, não ficará pedra sobre pedra. Além disso, narra-se que Élio Adriano arrasou desde os alicerces a cidade e o templo; de modo que a palavra do Senhor, que aqui se diz, foi cumprida.
+
+@trecho Beda | no lugar citado
+Por providência divina, porém, aconteceu que, divulgada pelo orbe a graça da fé evangélica, o próprio templo, com as cerimônias, fosse suprimido: para que alguém, porventura pequenino na fé, vendo permanecer aquelas coisas que foram instituídas por Deus, não escorregasse aos poucos da sinceridade da fé que está em Cristo Jesus para o judaísmo carnal.
+
+@trecho Jerônimo | Mc 13, no início do Comentário
+Nisto também enumera o Senhor aos discípulos a calamidade do tempo último, isto é, a destruição do templo com o seu povo e a sua letra; da qual não ficará pedra sobre pedra, isto é, os testemunhos dos profetas sobre aqueles contra os quais os judeus os voltavam, como contra Esdras, Zorobabel e os Macabeus.
+
+@trecho Beda | no lugar citado
+Afastando-se também o Senhor do templo, todos os edifícios da Lei e a composição dos mandamentos foram de tal modo destruídos que nada pode ser cumprido pelos judeus; e, tirada a cabeça, todos os membros combatem entre si.
+
+@secao 2 | Vulgata Mc 13,3-8 | atual Mc 13,3-8 | Parma p. 413 (Evangelho), p. 414 (comentário)
+@evangelho
+E, estando ele sentado no monte das Oliveiras, defronte do templo, interrogavam-no em particular Pedro e Tiago e João e André: Dize-nos quando acontecerão estas coisas, e que sinal haverá quando todas estas coisas começarem a consumar-se? E, respondendo, Jesus começou a dizer-lhes: Vede que ninguém vos seduza. Muitos, com efeito, virão em meu nome, dizendo: Eu sou; e seduzirão a muitos. Quando, porém, ouvirdes guerras e rumores de guerras, não temais. É preciso, com efeito, que isto aconteça, mas ainda não é o fim. Levantar-se-á, com efeito, nação contra nação, e reino contra reino, e haverá terremotos em vários lugares, e fome. Estas coisas são o princípio das dores.
+
+@trecho Beda | não longe do início do cap. 13
+Porque, louvando alguns os edifícios do templo, o Senhor respondera abertamente que todas estas coisas seriam destruídas, os discípulos perguntam em segredo o tempo e os sinais da predita destruição: por isso se diz: E, estando ele sentado no monte das Oliveiras, defronte do templo, interrogavam-no. Senta-se o Senhor no monte das Oliveiras, defronte do templo, quando discorre sobre a ruína e o excídio do templo, para que também pela própria posição do seu corpo concorde com as palavras que diz; designando misticamente que, permanecendo tranquilo nos santos, detesta a demência dos soberbos. Com efeito, o monte das Oliveiras designa a altura frutuosa da santa Igreja.
+
+@trecho Agostinho | Carta 80, a Hesíquio, pouco antes do meio
+Aos discípulos que o interrogavam, respondeu o Senhor aquelas coisas que já desde aquele tempo haviam de seguir-se, ou sobre o excídio de Jerusalém, donde nasceu a ocasião da própria interrogação; ou sobre a sua vinda pela Igreja, na qual não cessa de vir até o fim: pois, vindo nos seus, é reconhecido, enquanto os seus membros nascem cada dia; ou sobre o próprio fim, em que aparecerá para julgar os vivos e os mortos.
+
+@trecho Teofilato | cap. 13 sobre Marcos, perto do início
+Mas, antes de lhes responder ao que perguntaram, confirma-lhes a mente, para que não sejam seduzidos: por isso se segue: E, respondendo, Jesus começou a dizer-lhes: Vede que ninguém vos seduza. Diz isto, porém, porque, começando os sofrimentos em torno da Judeia, levantaram-se alguns que diziam ser doutores: por isso se segue: Muitos, com efeito, virão em meu nome, dizendo: Eu sou.
+
+@trecho Beda | sobre: Vede que ninguém vos seduza
+Muitos, com efeito, quando era iminente o excídio de Jerusalém, surgiram dizendo que eles eram os cristos e que o tempo da liberdade já se aproximava: muitos também na Igreja, mesmo nos tempos dos apóstolos, apareceram como heresiarcas: muitos também vieram em nome de Cristo como anticristos, dos quais o primeiro é Simão Mago, a quem, como lemos nos Atos dos Apóstolos, cap. 8, davam ouvidos os que estavam em Samaria, dizendo: “Este é o poder de Deus que se chama grande;” por isso aqui também se acrescenta: E seduzirão a muitos. Desde o tempo, porém, da paixão do Senhor, no povo dos judeus, que escolheram um ladrão sedicioso e rejeitaram Cristo salvador, não cessaram nem as dos inimigos nem as sedições dos cidadãos: por isso se segue: Quando, porém, ouvirdes guerras e rumores de guerras, não temais. Mas, vindo estas coisas, os apóstolos são advertidos a não se aterrorizar, a não abandonar Jerusalém e a Judeia: porque, a saber, não é logo o fim; antes, deve ser adiado para o quadragésimo ano: e é isto o que se acrescenta: É preciso, com efeito, que isto aconteça; mas ainda não é o fim, isto é, a desolação da província e a última destruição da cidade e do templo.
+
+@ligacao
+Segue-se: Levantar-se-á, porém, nação contra nação, e reino contra reino.
+
+@trecho Teofilato | sobre: Muitos virão em meu nome
+Isto é, os romanos contra os judeus; o que Josefo narra ter acontecido antes da destruição de Jerusalém. Com efeito, como a nação dos judeus não pagava o tributo, os romanos vieram perturbados. Mas, como naquele tempo os romanos eram misericordiosos, teriam de fato tomado os seus despojos, não teria havido contudo a destruição de Jerusalém. Mas que Deus combatia contra os judeus, mostra-se pelo que se acrescenta: E haverá terremotos em vários lugares e fome.
+
+@trecho Beda | sobre: Levantar-se-á nação contra nação
+Consta, porém, que isto aconteceu à letra neste tempo da sedição judaica. Podem, porém, entender-se mais nos hereges o reino contra reino e a pestilência daqueles cujo discurso se alastra como câncer, e a fome de ouvir a palavra de Deus, e a comoção de toda a terra, e a separação da fé verdadeira, os quais, combatendo-se uns aos outros, fazem a vitória da Igreja.
+
+@secao 3 | Vulgata Mc 13,9-13 | atual Mc 13,9-13 | Parma p. 413 (Evangelho), p. 414–415 (comentário)
+@evangelho
+Olhai, porém, por vós mesmos: entregar-vos-ão, com efeito, em conselhos, e nas sinagogas sereis açoitados, e diante de governadores e reis estareis por minha causa, em testemunho para eles. E a todas as nações é preciso primeiro que se pregue o Evangelho. E, quando vos levarem entregando-vos, não penseis de antemão no que haveis de falar; mas o que vos for dado naquela hora, isso falai. Com efeito, não sois vós os que falais; mas o Espírito Santo. Entregará, porém, o irmão ao irmão à morte, e o pai ao filho; e os filhos se levantarão contra os pais, e os farão morrer. E sereis odiados de todos os homens por causa do meu nome. Aquele, porém, que tiver suportado até o fim, esse será salvo.
+
+@trecho Beda | sobre: Olhai por vós mesmos
+Por que mérito tantas adversidades haviam de ser infligidas a Jerusalém e a toda a província dos judeus, o Senhor manifesta quando diz: Olhai, porém, por vós mesmos: entregar-vos-ão, com efeito, em conselhos, e nas sinagogas sereis açoitados. Esta era, com efeito, a máxima causa do excídio para a gente judaica: que, depois da morte do Salvador, afligiam com ímpia crueldade também os pregoeiros do seu nome e da sua fé.
+
+@trecho Teofilato | sobre: Guardai-vos
+Convenientemente, porém, propôs a narração das coisas que aconteciam aos apóstolos, para que, nas próprias tribulações, tivessem alguma consolação das tribulações e sofrimentos comuns: segue-se, com efeito: E diante de reis e governadores estareis por minha causa, em testemunho para eles. Diz reis e governadores como Agripa, Nero e Herodes. O que, porém, diz: Diante de reis e governadores estareis por mim, deu-lhes não pequena consolação, porque, a saber, haviam de padecer por causa dele. O que, porém, diz: Em testemunho para eles, entende-se assim, isto é, em prejuízo deles, para que, a saber, ficassem sem desculpa; porque, a saber, trabalhando os apóstolos, aqueles não puderam unir-se à verdade. Depois, para que não cressem que por causa das tribulações e perigos a pregação seria impedida, acrescenta-se: E a todas as nações é preciso primeiro que se pregue o Evangelho.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 78
+Mateus acrescenta, no cap. 24: “E então virá a consumação.” Mas o que Marcos diz, Primeiro, indica certamente antes que venha a consumação.
+
+@trecho Beda | sobre o passo: A todas as nações é preciso primeiro que se pregue
+Que isto assim se cumpriu, atestam-no as histórias eclesiásticas, nas quais se refere que todos os apóstolos, muito antes do excídio da província da Judeia, foram dispersos pelo orbe inteiro para pregar o Evangelho, exceto Tiago de Zebedeu e Tiago irmão do Senhor, que na Judeia, pela palavra do Senhor, tinham antes derramado o sangue. Como, pois, o Senhor sabia que os corações dos discípulos haviam de se entristecer pelo excídio e perdição da sua gente, alivia-os com esta consolação, para que soubessem que, mesmo rejeitados os judeus, não faltavam a eles companheiros da alegria e do reino celeste, antes, muito mais numerosos do que os que pereceriam da Judeia, haviam de ser reunidos dentre os homens de todo o orbe.
+
+@trecho Glosa
+Podia também surgir outra solicitude no coração dos discípulos, porque tinham ouvido, com efeito, que seriam levados diante de reis e governadores; para que não duvidassem de ser suficientes para responder, por falta de ciência e facúndia próprias, o Senhor os consola quando acrescenta: E, quando vos levarem, entregando-vos, não penseis de antemão no que haveis de falar; mas o que vos for dado naquela hora, isso falai.
+
+@trecho Beda | sobre: Quando vos levarem, entregando-vos
+Quando, com efeito, somos levados a juízes por causa de Cristo, devemos oferecer só a nossa vontade por Cristo. De resto, o próprio Cristo, que habita em nós, fala; e a graça do Espírito Santo será dada para responder: por isso se segue: Não sois vós os que falais, mas o Espírito Santo.
+
+@trecho Teofilato | sobre: Entregará o irmão o irmão à morte
+Prediz-lhes também o que era mais grave, a saber, que dos parentes sofrerão perseguição: por isso se segue: Entregará, porém, o irmão ao irmão à morte, e o pai ao filho; e os filhos se levantarão contra os pais, e os farão morrer.
+
+@trecho Beda | no mesmo lugar
+Vimos que isto acontece com frequência nas perseguições; e não há afeto fiel entre aqueles cuja fé é diversa.
+
+@trecho Teofilato | no lugar citado
+Diz isto, porém, para que, ouvindo-o, se preparem para suportar com mais paciência as perseguições e os males. Depois introduz a consolação, dizendo: E sereis odiados de todos por causa do meu nome. Pois ser tidos em ódio por causa de Cristo é causa suficiente para suportar pacientemente as perseguições: com efeito, não é a pena que faz o mártir, mas a causa. Mas também no que se segue, Aquele, porém, que tiver suportado até o fim, esse será salvo, parece haver não pequena consolação entre as perseguições.
+
+@secao 4 | Vulgata Mc 13,14-20 | atual Mc 13,14-20 | Parma p. 413 (Evangelho), p. 415–416 (comentário)
+@evangelho
+Quando, porém, virdes a abominação da desolação estando onde não deve (quem lê entenda), então os que estão na Judeia fujam para os montes; e o que estiver sobre o telhado, não desça à casa, nem entre para tirar algo da sua casa; e o que estiver no campo, não volte para tirar o seu manto. Ai, porém, das grávidas e das que amamentam naqueles dias. Orai, pois, para que não aconteçam no inverno. Serão, com efeito, aqueles dias de tribulação tais como não houve desde o princípio da criação que Deus criou, até agora, nem virão a ser. E, se o Senhor não tivesse abreviado os dias, não se teria salvado toda carne. Mas, por causa dos eleitos que escolheu, abreviou os dias.
+
+@trecho Glosa
+Expostas estas coisas que haviam de ser antes do excídio da cidade, o Senhor prediz agora as que haviam de acontecer em torno da própria destruição da cidade, dizendo: Quando, porém, virdes a abominação da desolação estando onde não deve, quem lê entenda.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 67
+Mateus, no cap. 24, diz: “Estando no lugar santo:” nesta mudança de palavra, porém, Marcos expôs a mesma sentença: com efeito, disse Onde não deve porque no lugar santo não deve.
+
+@trecho Beda | sobre: Quando virdes a abominação
+Quando, porém, somos chamados à inteligência, mostra-se que o que foi dito é místico. Pode, contudo, ser entendido simplesmente ou do Anticristo, ou da imagem de César, que Pilatos pôs no templo, ou da estátua equestre de Adriano, que no próprio lugar do santo dos santos esteve por muito tempo. Abominação também se chama, segundo a antiga Escritura, o ídolo: e por isso acrescentou Da desolação, porque no templo desolado e deserto tenha sido posto um ídolo.
+
+@trecho Teofilato
+Ou então, a abominação da desolação diz a entrada dos inimigos na cidade com violência.
+
+@trecho Agostinho | a Hesíquio (carta 2, que é a 80)
+Lucas, porém, para mostrar que a abominação da desolação foi então feita, quando Jerusalém foi tomada, neste mesmo lugar recorda as palavras do Senhor: “Quando virdes Jerusalém cercada por um exército, sabei então que se aproximou a sua desolação:” Lc 21.
+
+@ligacao
+Segue-se: Então os que estão na Judeia fujam para os montes.
+
+@trecho Beda | sobre: Então os que estão na Judeia
+Consta que isto se fez à letra, quando, aproximando-se a guerra romana e o extermínio da gente judaica, todos os cristãos que estavam na província, advertidos por um oráculo, partiram para mais longe, como narra a História eclesiástica, e, retirando-se para além do Jordão, permaneciam por algum tempo na cidade de Pela, sob a tutela de Agripa, rei dos judeus, de quem há menção nos Atos dos Apóstolos, o qual, com aquela parte dos judeus que queria obedecer-lhe, vivia sempre sujeito ao império dos romanos.
+
+@trecho Teofilato | no mesmo lugar
+Bem, porém, disse: Os que estão na Judeia; porque os apóstolos ainda não estavam na Judeia, mas antes da guerra foram expulsos de Jerusalém.
+
+@trecho Glosa
+Ou então, eles mesmos antes saíram, conduzidos pelo Espírito divino. Segue-se: E o que estiver sobre o telhado, não desça à casa, nem entre para tirar algo da sua casa: será desejável, com efeito, salvar-se de tão grande tribulação mesmo com o corpo nu.
+
+@ligacao
+Segue-se: Ai, porém, das grávidas e das que amamentam naqueles dias.
+
+@trecho Beda | sobre: Ai, porém, das grávidas
+Daquelas, a saber, cujo ventre ou cujas mãos, sobrecarregados pelo peso dos filhos, impeçam não minimamente a necessidade da fuga.
+
+@trecho Teofilato | no mesmo lugar
+A mim, porém, parece que mostra o comer os filhos nestes: pois, afligidos pela fome e pela pestilência, lançaram as mãos aos filhos.
+
+@trecho Glosa
+Depois que fizera menção do duplo impedimento da fuga, a saber, que podia provir da cobiça das coisas a serem levadas ou do transporte dos filhos nascidos, toca o terceiro impedimento, que é da parte do tempo, dizendo: Orai, pois, para que não aconteçam no inverno.
+
+@trecho Teofilato | no lugar citado
+Para que, a saber, não sejam impedidos pela dificuldade do tempo os que desejam fugir. Convenientemente, porém, indica a causa de tão grande necessidade de fugir, quando diz: Serão, com efeito, naqueles dias tribulações tais como não houve desde o princípio da criação que Deus criou, até agora, nem virão a ser.
+
+@trecho Agostinho | a Hesíquio (carta 2, no lugar citado)
+Josefo, com efeito, que escreveu as Histórias judaicas, diz que tais males aconteceram àquele povo naquele tempo, que mal parecem críveis. Por isso não sem razão se disse que tal tribulação nem houve desde o princípio da criação, nem haverá. Mas, ainda que no tempo do Anticristo talvez seja igual ou maior, deve-se entender dito daquele povo que tal tribulação não será mais para eles. Se, com efeito, aqueles primeiros e principais hão de receber o Anticristo, esse povo fará então a tribulação, mais do que a sofrerá.
+
+@trecho Beda | sobre: E se o Senhor não tivesse abreviado os dias
+Este é, porém, o único refúgio em tão grandes males: que Deus, que dá a virtude de padecer, abrevie o poder de perseguir: por isso se segue: E se o Senhor não tivesse abreviado os dias.
+
+@trecho Teofilato
+Isto é, se a guerra dos romanos não tivesse sido em breve espaço, não se teria salvado toda carne; isto é, nenhum judeu teria escapado; mas, por causa dos eleitos, que escolheu, isto é, por causa dos judeus que creram ou haviam de crer no futuro, abreviou os dias; isto é, a guerra terminou depressa: pois Deus previa que muitos dos judeus creriam depois da desolação da cidade: por causa disso não permitiu que a sua raça fosse destruída de todo.
+
+@trecho Agostinho | a Hesíquio (carta 2, no lugar citado)
+Alguns, porém, parecem-me ter entendido mais convenientemente que os próprios males foram significados pelo nome de dias, como se chamam dias maus em outros lugares da divina Escritura: com efeito, os dias mesmos não são maus, mas as coisas que neles acontecem. Foram, pois, ditos abreviar-se, para que, doando Deus a tolerância, sentissem menos, e assim o que era grande se tornasse breve.
+
+@trecho Beda | sobre: Serão aqueles dias de tribulação
+Ou de outro modo. Estas coisas que diz a partir daquele lugar, Serão dias de tribulação, convêm propriamente aos tempos do Anticristo, quando não só tormentos mais frequentes e mais acerbos do que antes costumavam hão de ser infligidos aos fiéis; mas, o que é mais grave, também a operação de sinais acompanhará os que infligem os tormentos. Esta tribulação, porém, quanto mais grave foi do que as outras, que a precederam, pelo peso das pressões, tanto mais será moderada pela brevidade do tempo. Com efeito, por três anos e meio, quanto se pode conjeturar pela Profecia de Daniel e pelo Apocalipse de João, crê-se que a Igreja será combatida pelo orbe. Segundo os sentidos espirituais, porém, quando virmos a abominação da desolação estar onde não deve; isto é, as heresias e os crimes reinar entre os que pareciam consagrados aos mistérios celestes; então todos nós que permanecemos na Judeia, isto é, na confissão da fé verdadeira, devemos subir ao cume das virtudes tanto mais alto quanto mais vemos muitos seguir os largos caminhos dos vícios.
+
+@trecho Jerônimo | não longe do início do Comentário ao cap. 13 de Marcos
+A fuga para os montes, com efeito, é para que não desça ao fundo quem sobe às alturas.
+
+@trecho Beda
+Então o que está sobre o telhado, isto é, o que, excedendo com o ânimo as obras carnais, como em ar livre, vive espiritualmente, não desça aos atos fracos do seu antigo modo de vida, nem retome aquelas coisas, desejos do mundo ou da carne, que tiver deixado. A nossa casa, com efeito, deve entender-se ou este mundo, ou aquela mesma em que habitamos, a nossa carne.
+
+@trecho Jerônimo | no mesmo lugar
+Diz, com efeito: Orai, para que a vossa fuga não aconteça no inverno ou no sábado; isto é, que os frutos da nossa obra não terminem com o fim do tempo: no inverno, com efeito, termina o fruto, no sábado, porém, o tempo.
+
+@trecho Beda | sobre: Orai para que a vossa fuga não aconteça
+Se, porém, se entende da consumação do mundo, isto prescreve, para que não esfrie a nossa fé e a caridade em Cristo, e para que, ociosos na obra de Deus, não nos entorpeçamos no sábado das virtudes.
+
+@trecho Teofilato
+Convém também que fujamos do pecado com fervor, e não com frieza e quietude.
+
+@trecho Jerônimo | no mesmo lugar
+A tribulação, porém, será enorme, e os dias breves por causa dos eleitos, para que a malícia deste tempo não mude o seu entendimento.
+
+@secao 5 | Vulgata Mc 13,21-27 | atual Mc 13,21-27 | Parma p. 413 (Evangelho), p. 416–417 (comentário)
+@evangelho
+E então, se alguém vos disser: Eis aqui está o Cristo, eis ali; não creiais: surgirão, com efeito, falsos cristos e falsos profetas, e darão sinais e prodígios para seduzirem, se for possível, também os eleitos. Vós, pois, vede: eis que vos predisse tudo. Mas naqueles dias, depois daquela tribulação, o sol escurecerá, e a lua não dará o seu esplendor, e as estrelas do céu estarão caindo, e as virtudes que estão nos céus serão abaladas. E então verão o Filho do homem vindo nas nuvens com muito poder e glória. E então enviará os seus anjos, e congregará os seus eleitos desde os quatro ventos, desde o extremo da terra até o extremo do céu.
+
+@trecho Teofilato | sobre: E então, se alguém vos disser
+Depois que o Senhor completou as coisas que pertenciam a Jerusalém, fala agora da vinda do Anticristo, dizendo: E então, se alguém vos disser: Eis aqui está o Cristo, eis ali, não creiais. O que, porém, diz, Então, não o entendas assim, isto é, logo que se cumpram as coisas ditas acima acerca de Jerusalém: como também Mateus, depois da geração de Cristo, diz no cap. 3: “Naqueles dias veio João:” porventura imediatamente depois da natividade de Cristo? não, mas de modo indeterminado ou indistinto. Assim também neste lugar pode tomar-se Então, não a saber quando Jerusalém for desolada, mas por volta do tempo da vinda do Anticristo. Segue-se: Surgirão, com efeito, falsos cristos e falsos profetas, e darão sinais e prodígios para seduzirem, se for possível, também os eleitos. Muitos, com efeito, tomarão o nome de Cristo de modo que seduzam também os fiéis.
+
+@trecho Agostinho | 20 da Cidade de Deus (cap. 19)
+Será solto então Satanás, e pelo Anticristo operará, com todo o seu poder, admiravelmente de fato, mas mentirosamente. Costuma-se, porém, duvidar se foram chamados pelo Apóstolo sinais e prodígios de mentira porque ele enganará os sentidos mortais por fantasmas, de modo que pareça fazer o que não faz; ou porque aquelas mesmas coisas, ainda que sejam verdadeiros prodígios, levarão à mentira os que haviam de crer que elas não puderam ser feitas senão por Deus, ignorando o poder do diabo, sobretudo quando tiver recebido tão grande poder como nunca teve. Mas, por qualquer destas razões que se diga, serão seduzidos por tais sinais e prodígios os que merecerem ser seduzidos.
+
+@trecho Gregório | sobre Ezequiel (hom. 9)
+Por que, então, se diz com dúvida, Se for possível, quando o Senhor prevê o que haverá de ser? Mas uma das duas coisas é: porque, se são eleitos, não é possível; se, porém, não é possível, não são eleitos. Esta dúvida, pois, do discurso do Senhor exprime nos eleitos o temor da mente; os quais também chama eleitos, porque vê que hão de perseverar na fé e na boa obra: porque os que são eleitos para perseverar serão tentados, pelos sinais dos pregadores do Anticristo, a cair.
+
+@trecho Beda | sobre: Se alguém vos disser
+Alguns, porém, referem isto ao tempo do cativeiro judaico, em que muitos, dizendo serem cristos, arrastavam atrás de si turbas enganadas do povo; mas naquele cerco da cidade não havia nenhum fiel a quem se devesse fazer a exortação divina para que não seguisse falsos mestres: por isso é melhor entender-se dos hereges, que, vindo contra a Igreja, mentiriam ser cristos; dos quais o primeiro foi Simão Mago, e o último é aquele Anticristo, maior que os outros.
+
+@ligacao
+Segue-se: Vós, pois, vede: eis que vos predisse tudo.
+
+@trecho Agostinho | ao povo de Hipona (carta 137)
+Com efeito, não só os bens que haverá de dar aos seus santos e fiéis, mas também os males de que este mundo havia de abundar, predisse antes, para que esperássemos mais certos os bens que se seguirão ao fim do século, quando sentíssemos precedendo, do mesmo modo, os males preanunciados antes do fim do século.
+
+@trecho Teofilato | sobre: Então o sol se obscurecerá
+Depois da vinda do Anticristo, porém, será alterada e mudada a máquina do mundo, obscurecidos os astros pela abundância da claridade de Cristo: por isso se segue: Mas naqueles dias, depois daquela tribulação, o sol escurecerá, e a lua não dará o seu esplendor, e as estrelas do céu estarão caindo.
+
+@trecho Beda | sobre as mesmas palavras
+Os astros, com efeito, no dia do juízo parecerão obscuros, não por diminuição da sua luz, mas por sobrevir a claridade da luz verdadeira, isto é, do sumo juiz; embora nada impeça entender-se com verdade que então o sol e a lua com os demais astros por algum tempo são privados da sua luz, como consta ter acontecido com o sol no tempo da paixão do Senhor. De resto, concluído o dia do juízo, quando houver céu novo e terra nova, então se fará o que Isaías diz em 66: “A luz da lua será como a luz do sol, e a luz do sol, setuplicada.”
+
+@ligacao
+Segue-se: E as virtudes que estão no céu serão abaladas.
+
+@trecho Teofilato | no lugar citado
+Isto é, as virtudes angélicas ficarão estupefatas, vendo acontecer tão grandes maravilhas e serem julgados os seus conservos.
+
+@trecho Beda | no mesmo lugar
+Que há de admirar que os homens se perturbem com este juízo, cujo aspecto as próprias potestades angélicas tremem? Que fazem ali as tábuas, quando as colunas tremem? Que sofre a varinha do deserto, quando o cedro do paraíso é abalado?
+
+@trecho Jerônimo | sobre: Então as virtudes que estão no céu
+Ou de outro modo. O sol escurecerá para os corações gelados, como no inverno; e a lua não dará o seu esplendor, serena depois da tempestade das dissensões; e as estrelas do céu estarão caindo na luz, quando quase faltar a descendência de Abraão, a que foram comparadas; e as virtudes que estão nos céus serão movidas para a ira da vingança, quando forem enviadas pelo Filho do homem que vem; da vinda do qual se acrescenta: E então verão o Filho do homem vindo nas nuvens com muito poder, o qual, a saber, desceu primeiro como chuva no velo de Gedeão, com humildade.
+
+@trecho Agostinho | a Hesíquio (carta 80, na ordem das cartas)
+Porque, com efeito, foi dito aos apóstolos pelos anjos, At 1: “Assim virá como o vistes ir para o céu;”; com razão deve crer-se que virá não só no mesmo corpo, mas também em nuvem; porque assim virá como partiu, e uma nuvem o recebeu quando partia.
+
+@trecho Teofilato | sobre: Então verão o Filho do homem
+Verão, porém, o Senhor como Filho do homem, a saber, no corpo: o que se vê, com efeito, é o corpo.
+
+@trecho Agostinho | A Trindade (cap. 13)
+A visão do Filho do homem é concedida também aos maus: pois a visão da forma de Deus, só aos puros, porque eles verão a Deus. E porque o Filho de Deus, segundo o que está na forma de Deus, igual ao Pai, os iníquos não podem vê-lo; convém, porém, que o juiz dos vivos e dos mortos, diante do qual serão julgados, tanto os justos como os iníquos vejam; por isso convinha que o Filho do homem recebesse o poder judiciário; de cuja execução logo se acrescenta: E então enviará os seus anjos.
+
+@trecho Teofilato | sobre: Então enviará os seus anjos
+Vê que Cristo Jesus envia anjos, como também o Pai. Onde estão, pois, os que dizem que não é igual ao Pai? Saem, com efeito, os anjos a congregar os fiéis eleitos, para que, arrebatados ao ar, encontrem Jesus Cristo: por isso se segue: E congregará os seus eleitos desde os quatro ventos.
+
+@trecho Jerônimo
+Como o trigo ventilado da eira de toda a terra.
+
+@trecho Beda | no mesmo lugar
+Desde os quatro ventos, porém, diz desde as quatro partes do mundo, oriente, ocidente, norte e sul. E para que ninguém pensasse que só desde as quatro regiões da terra, e não antes desde todos os seus confins, e também das regiões do interior, os eleitos hão de ser congregados, acrescentou oportunamente: Desde o extremo da terra até o extremo do céu; isto é, desde os últimos confins da terra até os últimos limites dela, onde, para os que olham de longe, o círculo do céu parece assentar-se nos confins da terra. Nenhum eleito, pois, ficará naquele dia que não venha ao ar ao encontro do Senhor que vem para o juízo. Vêm ao juízo também os réprobos, para que, acabado o juízo, sejam dissipados e pereçam diante da face de Deus.
+
+@secao 6 | Vulgata Mc 13,28-31 | atual Mc 13,28-31 | Parma p. 413 (Evangelho), p. 417–418 (comentário)
+@evangelho
+Da figueira, porém, aprendei a parábola. Quando já o seu ramo estiver tenro, e tiverem nascido as folhas, sabeis que o verão está próximo. Assim também vós, quando virdes que isto acontece, sabei que está perto, às portas. Em verdade vos digo que não passará esta geração até que todas estas coisas aconteçam. O céu e a terra passarão; mas as minhas palavras não passarão.
+
+@trecho Beda | sobre: Da figueira aprendei a parábola
+Sob o exemplo da árvore ensinou o Senhor o exemplo da consumação, dizendo: Da figueira, porém, aprendei a parábola. Quando já o seu ramo estiver tenro e tiverem nascido as folhas, sabeis que o verão está próximo: assim também vós, quando virdes que isto acontece, sabei que está perto, às portas.
+
+@trecho Teofilato | no mesmo lugar
+Como se dissesse: Assim como, quando nascem as folhas à figueira, logo é verão; assim também, depois das angústias do Anticristo, logo, sem nenhum meio que se interponha, será a vinda de Cristo; que será verão para os justos, depois do inverno, e inverno para os pecadores, depois do verão.
+
+@trecho Agostinho | a Hesíquio (carta 2, na ordem é a 53)
+Ou de outro modo. Todas as coisas ditas pelos três evangelistas sobre a vinda do Senhor, comparadas e discutidas mais diligentemente entre si, acham-se talvez pertencer a que ele vem cada dia no seu corpo, que é a Igreja, exceto naqueles lugares onde aquela última vinda é de tal modo prometida que se diz estar próxima; como no último discurso segundo Mateus a própria vinda é evidentemente expressa, onde se diz no cap. 25: “Quando vier o Filho do homem na sua majestade.” Que é, com efeito, Quando virdes que isto acontece? senão as coisas que acima disse, entre as quais está também o que diz: E então verão o Filho do homem vindo nas nuvens. Não será então, portanto, o fim, mas então estará próximo. Ou deve-se dizer que não todas as coisas acima recordadas se devem entender, mas algumas delas, exceto o que foi dito: E então verão o Filho do homem que vem? Ele próprio, com efeito, será o fim, não então estará próximo. Mas Mateus mostrou que se deve tomar sem nenhuma exceção, dizendo: “Quando virdes todas estas coisas, sabei que está perto, às portas.” Entende-se, pois, o que foi dito acima assim. E enviará os seus anjos desde as quatro partes do mundo, isto é, de todo o orbe das terras congregará os seus eleitos; o que faz toda a hora última, vindo nos seus membros como nas nuvens.
+
+@trecho Beda | no lugar citado
+Pode, porém, entender-se misticamente esta frutificação da figueira sobre o estado da sinagoga que, vindo a ela o Senhor, porque não tinha fruto de justiça naqueles que então eram incrédulos, foi condenada à esterilidade eterna. Mas, como disse o Apóstolo em Rm 10, que “quando tiver entrado a plenitude dos gentios, todo o Israel será salvo:” que é isto senão que a árvore da figueira, por muito tempo estéril, dará o fruto que tinha negado? O qual quando se tiver dado, não duvidarás que o verão da verdadeira paz está próximo.
+
+@trecho Jerônimo | Mc 13, a partir do meio do Comentário
+Ou então, as folhas nascidas da figueira são as palavras da presença; o verão próximo é o dia do juízo: no qual cada árvore manifestará o que teve dentro, seca para queimar, ou verde para plantar com o lenho da vida.
+
+@ligacao
+Segue-se: Em verdade vos digo que não passará esta geração, até que todas estas coisas aconteçam.
+
+@trecho Beda | sobre: Não passará esta geração
+Com o nome de geração significa ou todo o gênero dos homens, ou, especialmente, o dos judeus.
+
+@trecho Teofilato | no mesmo lugar
+Ou de outro modo. Não passará esta geração, a saber, dos cristãos, até que aconteçam todas as coisas ditas acerca de Jerusalém e da vinda do Anticristo. Não diz, com efeito, a geração dos apóstolos, porque a maior parte dos apóstolos não chegou até a consumação de Jerusalém. Diz isto, porém, da geração dos cristãos, querendo consolar os discípulos, para que não cressem que naqueles tempos a fé falharia: antes, com efeito, falharão os elementos imóveis do que as palavras de Cristo: por isso se acrescenta: O céu e a terra passarão; mas as minhas palavras não passarão.
+
+@trecho Beda | no mesmo lugar
+O céu que passará, devemos entendê-lo não etéreo ou sideral, mas aéreo. Por onde pôde chegar a água do dilúvio, até ali, segundo a sentença do bem-aventurado Pedro, chegará o fogo do juízo. Passarão, porém, o céu e a terra pela imagem que agora têm, mas subsistirão sem fim pela essência.
+
+@secao 7 | Vulgata Mc 13,32-37 | atual Mc 13,32-37 | Parma p. 413 (Evangelho), p. 418 (comentário)
+@evangelho
+Daquele dia, porém, ou hora ninguém sabe, nem os anjos no céu, nem o Filho, senão o Pai. Olhai, vigiai e orai: não sabeis, com efeito, quando é o tempo. Como um homem que, partindo para longe, deixou a sua casa, e deu aos seus servos poder sobre cada obra, e ao porteiro mandou que vigiasse. Vigiai, pois (não sabeis, com efeito, quando venha o senhor da casa; se à tarde, ou à meia-noite, ou ao canto do galo, ou de manhã); para que, vindo de repente, não vos ache dormindo. O que, porém, vos digo, a todos o digo. Vigiai.
+
+@trecho Teofilato | sobre: Daquele dia, porém, ninguém sabe
+Querendo o Senhor impedir os discípulos de interrogar sobre aquele dia e hora, disse: Daquele dia, porém, e hora ninguém sabe, nem os anjos no céu, nem o Filho, senão o Pai. Se, com efeito, tivesse dito: Eu sei, mas não quero revelar-vos; tê-los-ia contristado não pouco. Agora, porém, agiu mais sabiamente, e os excluiu de tal interrogação, para que não lhe fossem molestos, ao dizer: Nem os anjos sabem, nem eu.
+
+@trecho Hilário | A Trindade, liv. 9 (não longe do fim)
+A ignorância do dia e da hora é atribuída ao Unigênito de Deus, como se Deus nascido de Deus não estivesse naquela perfeição de natureza em que é Deus. Mas primeiro deve-se julgar, pelo senso comum do juízo, se é crível que alguma coisa de todas ignore aquele que é autor de todas as coisas quanto ao que são e hão de ser. Como, com efeito, estaria fora da ciência da sua natureza aquilo por meio de que e em que está contido o que há de ser feito? Ele, porém, ignora este dia, que é o dia da sua vinda? Da natureza humana, o que determinam fazer, preveem-no, quanto está neles, e a ciência de executar segue a vontade de agir. Como, pois, o Senhor da glória, ignorado o dia da sua vinda, é tido por natureza imperfeita, que tenha a necessidade de vir e não tenha alcançado a ciência da sua vinda? Já agora, quanta ocasião de impiedade se duplica, se ao Deus Pai se atribuir um afeto de indignidade, se tirar a ele o conhecimento da bem-aventurança, a quem tiver introduzido a presciência da morte? Mas se nele estão todos os tesouros da ciência, ele não ignora este dia. Mas convém recordar que nele estão ocultos os tesouros da ciência. A ignorância dele é, portanto, segundo o modo como nele jazem ocultos os tesouros da ciência. Em todas as coisas, com efeito, que Deus diz ignorar, não é retido pela ignorância; mas ou é tempo de não falar, ou dispensação de não agir. Se, porém, se diz que Deus então conheceu que Abraão o amou, quando não o ocultou a Abraão; é necessário que também o Pai se diga saber o dia por isso, porque não o ocultou ao Filho. Se, portanto, o Filho não sabe o dia, é sacramento para que cale; ao contrário, mostra-se que o Pai sozinho sabe, porque não cala. Longe esteja, porém, que se pensem novidades de mudanças corporais no Pai e no Filho. Por fim, para que não se diga que ignora por enfermidade, sem demora acrescentou: Olhai, vigiai e orai: não sabeis, com efeito, quando é o tempo.
+
+@trecho Jerônimo | sobre: Vigiai e orai
+A vigília, com efeito, é obra da mente antes da morte do corpo.
+
+@trecho Teofilato | pouco antes do fim do Comentário
+Ensina, porém, a vigiar e a orar, duas coisas: muitos, com efeito, vigiamos, mas passando as noites em perversidades. Para isto, porém, introduz em seguida uma comparação, dizendo: Como um homem que, partindo para longe, deixou a sua casa, e deu aos seus servos poder sobre cada obra, e ao porteiro mandou que vigiasse.
+
+@trecho Beda | antes do fim do Comentário
+O homem que, partindo para longe, deixou a sua casa, é Cristo, que, subindo vitorioso ao Pai depois da ressurreição, deixou corporalmente a Igreja, a qual, contudo, nunca privou do auxílio da presença divina.
+
+@trecho Gregório | nas homilias (9 sobre os Evangelhos)
+O lugar da carne é propriamente a terra, a qual foi como que levada a peregrinar, quando foi colocada nos céus por nosso Redentor. Deu, porém, aos seus servos poder sobre cada obra, porque, concedida aos seus fiéis a graça do Espírito Santo, deu-lhes a faculdade de servir às boas obras. Ao porteiro também mandou que vigiasse: porque ordena à ordem dos pastores que dedique cuidado à Igreja a si confiada. Não só, porém, os governantes da Igreja, mas todos somos mandados a vigiar, guardando as portas dos corações, para que a má sugestão do antigo inimigo não entre, para que o Senhor não nos ache dormindo. Donde, concluindo desta comparação, acrescenta: Vigiai, pois: não sabeis, com efeito, quando venha o senhor da casa; se à tarde, ou à meia-noite; ou ao canto do galo, ou de manhã: para que, vindo, não vos ache dormindo.
+
+@trecho Jerônimo | pouco antes do fim do Comentário
+Pois quem dorme não atende a corpos verdadeiros, mas a fantasmas, e vela vazio das coisas que vira. Assim, sem dúvida, são aqueles que o amor do mundo arrebata na vida, os quais abandonam depois da vida o que sonhavam como certo.
+
+@trecho Teofilato
+Vê, porém, que não disse, Não sei quando será o tempo, mas Não sabeis. Por isso, com efeito, o ocultou, porque nos convinha: pois se agora, ignorando o fim, não nos preocupamos, que faríamos se soubéssemos o fim? Adiaríamos, com efeito, as nossas malícias até o último. Atentemos também nas palavras: à tarde, com efeito, o fim existe quando alguém morre na velhice: à meia-noite, quando alguém morre no meio da juventude; ao canto do galo, porém, quando a razão se completa em nós. Quando, com efeito, o menino começa a viver segundo a razão, então o galo canta nele, despertando-o do sono da sensualidade: de manhã, porém, é a idade pueril. Convém, com efeito, que todos estes conheçam de antemão o fim: pois também ao menino se deve evitar que passe sem batismo.
+
+@trecho Jerônimo | no fim do Comentário ao cap. 13 de Marcos
+Conclui, porém, o discurso com este fim, para que o preceito comum a todos os últimos ouçam por meio dos primeiros: por isso acrescenta: O que, porém, vos digo, a todos o digo: vigiai.
+
+@trecho Agostinho | a Hesíquio (carta 80)
+Não o disse, com efeito, só àqueles a quem então falava ouvindo, mas também aos que foram depois deles antes de nós, e a nós mesmos, e aos que serão depois de nós até a sua última vinda. Porventura, porém, aquele dia há de achar todos nesta vida, ou alguém dirá que pertence também aos defuntos o que diz: Vigiai, para que, vindo de repente, não vos ache dormindo? Por que, pois, diz a todos o que pertence só àqueles que então estarão, senão porque pertence a todos, como disse? Com efeito, então virá para cada um aquele dia, quando vier o seu dia, para que dali saia tal qual há de ser julgado naquele dia; e por isso deve vigiar todo cristão, para que a vinda do Senhor não o ache despreparado. Achará, porém, despreparado aquele dia aquele a quem o último dia desta sua vida achar despreparado.
