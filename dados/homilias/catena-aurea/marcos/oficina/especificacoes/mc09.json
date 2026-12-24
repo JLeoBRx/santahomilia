@@ -1,0 +1,266 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "secao 1 evangelho",
+   "latim": "qualia fullo non potest super terram candida facere",
+   "traducao": "tais como nenhum lavandeiro pode fazer brancas sobre a terra",
+   "nota": "«fullo» → «lavandeiro» (o que lava e alveja panos; sem precedente em portugues/; ver E e G)."
+  },
+  {
+   "bloco": "secao 1 trecho 1",
+   "latim": "et transfiguratus est corum ipsis",
+   "traducao": "e transfigurou-se diante deles",
+   "nota": "«corum» (só o Arquivo traz a forma) → «coram» do Evangelho: «diante deles»."
+  },
+  {
+   "bloco": "secao 1 trecho 3",
+   "latim": "Jacobum vero tamquam altivocum et Theologum",
+   "traducao": "Tiago, porém, como o de voz alta e Teólogo",
+   "nota": "«altivocum» → «o de voz alta»; «Theologum» → «Teólogo» com maiúscula (título); ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 9",
+   "latim": "de transgressione legis Judaei Christum accusabant",
+   "traducao": "acusavam Cristo de transgressão da Lei",
+   "nota": "«legis» → «da Lei» (a Lei de Moisés, com maiúscula, lição 2 do ciclo 1)."
+  },
+  {
+   "bloco": "secao 1 trecho 9",
+   "latim": "etenim Moyses legem dedit, et Elias gloriae Dei zelator fuit",
+   "traducao": "pois Moisés deu a Lei, e Elias foi zeloso da glória de Deus",
+   "nota": "«legem» → «a Lei» (maiúscula)."
+  },
+  {
+   "bloco": "secao 1 trecho 9",
+   "latim": "Item per hoc significavit quod doctrinae legis Christi Prophetarum doctrina paedagogus fuit",
+   "traducao": "Também por isso significou que a doutrina dos profetas foi pedagogo da doutrina da lei de Cristo",
+   "nota": "«legis Christi» é a lei do Evangelho, e não a Lei de Moisés: fica «lei» minúsculo; «paedagogus» → «pedagogo»; ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 10",
+   "latim": "sanctorum ad punctum visa deletat",
+   "traducao": "vistas por um instante, deleitam a tal ponto",
+   "nota": "«deletat» → «delectat» (D5, l403:513:3620): «deleitam»; «ad punctum» → «por um instante»; ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 13",
+   "latim": "ipse operans etiam hic seductorie vult evellere Christum sub colore boni",
+   "traducao": "operando ele próprio também aqui, queira seduzi-lo sob a aparência de bem",
+   "nota": "«seductorie» → «seduzi-lo» (advérbio) → verbo; «evellere» → «arrancar a Cristo»: traduzi «queira seduzi-lo»; ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 15",
+   "latim": "quod, salva filiatione quantum ad omnia cum eo qui genuit unam esset",
+   "traducao": "de modo que, salva a filiação, quanto a tudo fosse um só com aquele que gerou",
+   "nota": "«unam» (Arquivo e Tesseract; Vivès e Turim trazem «unum») → «um só»."
+  },
+  {
+   "bloco": "secao 1 trecho 18",
+   "latim": "Psal. 50: «Amplius lava me ab iniquitate mea",
+   "traducao": "Sl 50: “Lava-me mais da minha iniquidade",
+   "nota": "«Psal. 50» → «Sl 50» (precedente mc00–mc06: «Sl 18», «Sl 44»); referência não conferida contra um texto bíblico."
+  },
+  {
+   "bloco": "secao 1 trecho 21",
+   "latim": "et dogmata falsa fullonicatione ingenii sui",
+   "traducao": "e doutrinas falsas com a lavagem do seu engenho",
+   "nota": "«dogmata» → «doutrinas» (lição do ciclo 1); «fullonicatione» → «lavagem»; ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 23",
+   "latim": "Vel hoc significat, quia in gloria videbimus et legem et Prophetas cum ipso loquentes",
+   "traducao": "Ou então isto significa que, na glória, veremos a Lei e os profetas falando com ele",
+   "nota": "«legem» → «a Lei» (maiúscula); «Prophetas» → «profetas» minúsculo."
+  },
+  {
+   "bloco": "secao 1 trecho 24",
+   "latim": "cum manifestaverit ipsum electus",
+   "traducao": "quando o eleito o tiver manifestado",
+   "nota": "«electus» (singular; o sujeito coletivo, «os eleitos») → «o eleito»; traduzi como está; ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 10",
+   "latim": "quisquis legi, Prophetis et Evangelio tria tabernacula facere cupit",
+   "traducao": "quem quer fazer três tendas para a Lei, os profetas e o Evangelho",
+   "nota": "«legi» → «a Lei» (maiúscula); «Prophetis» → «os profetas»."
+  },
+  {
+   "bloco": "secao 2 trecho 6",
+   "latim": "Nos quidem Eliam tecum vidimus, et prius te vidimus quam Eliam",
+   "traducao": "Nós vimos Elias contigo, e vimos-te antes que Elias",
+   "nota": "«quidem» → «de fato» omitido por não ser contrastivo aqui; ver G."
+  },
+  {
+   "bloco": "secao 2 trecho 7",
+   "latim": "Maxime quia Eliam viderant recesisse",
+   "traducao": "Sobretudo porque tinham visto Elias retirar-se",
+   "nota": "«recesisse» → «recessisse» (D5, l404:2194:2460, provável): «retirar-se»."
+  },
+  {
+   "bloco": "secao 2 trecho 9",
+   "latim": "Malachias ostendit dicens cap. 4: «Ecce ego mittam vobis Eliam prophetam",
+   "traducao": "Malaquias mostra, dizendo no cap. 4: “Eis que eu vos enviarei o profeta Elias",
+   "nota": "«cap. 4» (de Malaquias): referência não conferida contra um texto bíblico; «Malachias» → «Malaquias»."
+  },
+  {
+   "bloco": "secao 2 trecho 14",
+   "latim": "Nefario vero ludo eum occiderunt, caput illius amputantes",
+   "traducao": "Com um jogo nefando, porém, o mataram, cortando-lhe a cabeça",
+   "nota": "«ludo» → «jogo»; «nefario» → «nefando»; ver G."
+  },
+  {
+   "bloco": "secao 3 evangelho",
+   "latim": "et factus est. sicut mortuus",
+   "traducao": "e ficou como morto",
+   "nota": "o ponto depois de «factus est» é solto (antes de minúscula): tirado e registrado."
+  },
+  {
+   "bloco": "secao 3 evangelho",
+   "latim": "Surde et mute spiritus, ergo praecipio tibi",
+   "traducao": "Espírito surdo e mudo, eu te ordeno",
+   "nota": "«ergo» → «ego» (a citação de Jerônimo traz «ego»; pelo sentido, o pronome): «eu te ordeno»; «Surde» («Surge» na citação) → «surdo»; ver G."
+  },
+  {
+   "bloco": "secao 3 trecho 6",
+   "latim": "sanare daemoniacum qui in medio erat positus, non, possent",
+   "traducao": "curar o endemoninhado que estava posto no meio",
+   "nota": "a vírgula entre «non» e «possent» não entra na tradução (vírgula solta)."
+  },
+  {
+   "bloco": "secao 3 trecho 7",
+   "latim": "Vide autem is ius insipientiam",
+   "traducao": "Vê, porém, a insensatez deste",
+   "nota": "«is ius» (nenhuma testemunha achada) lido «istius»: «deste»."
+  },
+  {
+   "bloco": "secao 3 trecho 11",
+   "latim": "Erubescat Julianus, qui dicere audet omnes homines absque peccati contagione nasci in carne",
+   "traducao": "Enrubesça Juliano, que ousa dizer que todos os homens nascem na carne sem o contágio do pecado",
+   "nota": "«Julianus» → «Juliano» (sem precedente em portugues/; ver E)."
+  },
+  {
+   "bloco": "secao 3 trecho 14",
+   "latim": "At contra leprosos, qui fideliter clamabat Matth. 8",
+   "traducao": "Ao contrário, o leproso, que clamava com fé em Mt 8",
+   "nota": "«leprosos» (acusativo plural) não concorda com «clamabat» (singular): li «leprosus»; ver G."
+  },
+  {
+   "bloco": "secao 3 trecho 15",
+   "latim": "Hic autem incipiens credere, Salvatorem deprecabatur ut apponeret reliquum ad suam virtutem",
+   "traducao": "Este, porém, começando a crer, rogava ao Salvador que acrescentasse o que faltava à sua virtude",
+   "nota": "«suam virtutem» → «à sua virtude» (a do pai); alternativa «poder»; ver G."
+  },
+  {
+   "bloco": "secao 3 trecho 20",
+   "latim": "Negat namque Manichaeus insanus, veraciter eum carne indutum fuisse",
+   "traducao": "Nega, com efeito, o insano Maniqueu que ele tenha estado verdadeiramente revestido de carne",
+   "nota": "«Manichaeus» → «Maniqueu» (sem precedente em portugues/; ver E)."
+  },
+  {
+   "bloco": "secao 3 trecho 23",
+   "latim": "Mystice autem Dominus sursum discipulis mysteria regni referat, deorsum turbis peccata infidelitatis exprobrat",
+   "traducao": "Misticamente, porém, o Senhor refere em cima aos discípulos os mistérios do reino, em baixo repreende às multidões os pecados de infidelidade",
+   "nota": "«referat» (subjuntivo; só o Vivès traz a frase) lido «refert», para concordar com «exprobrat» e «expellit»; ver G."
+  },
+  {
+   "bloco": "secao 3 trecho 30",
+   "latim": "si homo cor suum seraverit clavibus humilitatis et caritatis, et ostium obtinuerit immunitatis",
+   "traducao": "se o homem tiver trancado o seu coração com as chaves da humildade e da caridade, e tiver conservado a porta da imunidade",
+   "nota": "«seraverit» → «tiver trancado»; «obtinuerit» → «tiver conservado»; ver G."
+  },
+  {
+   "bloco": "secao 3 trecho 30",
+   "latim": "Coloss. 3, «Mortui estis, et vita vestra abscondita est cum Christo in Deo.»",
+   "traducao": "Cl 3: “Mortos estais, e a vossa vida está escondida com Cristo em Deus.”",
+   "nota": "«Coloss. 3» → «Cl 3»; abreviatura sem precedente em portugues/; referência não conferida contra um texto bíblico."
+  },
+  {
+   "bloco": "secao 3 trecho 32",
+   "latim": "1 Thessalonic. 5, «Sine intermissione orate.»",
+   "traducao": "1Ts 5: “Orai sem cessar.”",
+   "nota": "«1 Thessalonic. 5» → «1Ts 5» (abreviatura sem precedente em portugues/); referência não conferida contra um texto bíblico."
+  },
+  {
+   "bloco": "secao 4 trecho 3",
+   "latim": "Lt occisus, tertia die resurget",
+   "traducao": "E, morto, ressuscitará ao terceiro dia",
+   "nota": "«Lt» → «Et» (só o Arquivo traz a frase); lido «Et», como no Evangelho."
+  },
+  {
+   "bloco": "secao 4 trecho 6",
+   "latim": "Matthaeus autem dicit cap. 19, quod accesserunt ad Jesum discipuli dicentes: «Quis putas major est in regno caelorum?»",
+   "traducao": "Mateus, porém, diz no cap. 19 que se aproximaram de Jesus os discípulos, dizendo: “Quem julgas que é o maior no reino dos céus?”",
+   "nota": "«cap. 19» como o latim dá (a passagem está em Mt 18,1); referência não conferida contra um texto bíblico; ver G."
+  },
+  {
+   "bloco": "secao 4 trecho 6",
+   "latim": "Non enim ab initio narrationem incepit, sed tacuit de intelligentia Salvatoris circa discipulorum cogitationes; et dicta",
+   "traducao": "Não começou, com efeito, a narração desde o princípio, mas calou o conhecimento do Salvador a respeito dos pensamentos dos discípulos; e as coisas ditas",
+   "nota": "«intelligentia» → «conhecimento»; «dicta» → «as coisas ditas» (sem verbo; sem acrescentar)."
+  },
+  {
+   "bloco": "secao 4 trecho 6",
+   "latim": "Lucas autem dicit cap. 9, quod «cogitatio intravit in discipulos, quis esset illorum major.»",
+   "traducao": "Lucas, porém, diz no cap. 9 que “um pensamento entrou nos discípulos, qual deles era o maior.”",
+   "nota": "referência não conferida contra um texto bíblico."
+  },
+  {
+   "bloco": "secao 4 trecho 13",
+   "latim": "vel malitia parvulos ipscs esse suadet",
+   "traducao": "ou persuade que eles próprios sejam pequeninos na malícia",
+   "nota": "«ipscs» → «ipsos» (D5, l407:2296:3579, provável; Vivès, Turim e Tesseract «ipsos»; o Tesseract traz «ipscs (4)»): «eles próprios»."
+  },
+  {
+   "bloco": "secao 4 trecho 13",
+   "latim": "super Satuit cum in medio",
+   "traducao": "sobre: Colocou-o no meio",
+   "nota": "«Satuit» → «Statuit» (D5, l407:2268:3407) e «cum» → «eum» (D5, l407:2423:3425, provável; o lema é «Statuit eum in medio»): «Colocou-o no meio»; indicação traduzida pelo lema do Evangelho."
+  }
+ ],
+ "erros_de_parma": [
+  {
+   "chave": "l403:513:3620",
+   "bloco": "secao 1 trecho 10",
+   "parma": "deletat",
+   "le": "delectat",
+   "traducao": "vistas por um instante, deleitam a tal ponto",
+   "nota": "«deletat» → «delectat» (D5): «deleitam»."
+  },
+  {
+   "chave": "l404:2194:2460",
+   "bloco": "secao 2 trecho 7",
+   "parma": "recesisse",
+   "le": "recessisse",
+   "traducao": "Sobretudo porque tinham visto Elias retirar-se",
+   "nota": "«recesisse» → «recessisse» (D5, provável): «retirar-se»."
+  },
+  {
+   "chave": "l407:2268:3407",
+   "bloco": null,
+   "parma": "Satuit",
+   "le": "Statuit",
+   "traducao": "sobre: Colocou-o no meio",
+   "nota": "«Satuit» → «Statuit» (D5): «Colocou-o» (indicação traduzida pelo lema do Evangelho)."
+  },
+  {
+   "chave": "l407:2296:3579",
+   "bloco": "secao 4 trecho 13",
+   "parma": "ipscs",
+   "le": "ipsos",
+   "traducao": "ou persuade que eles próprios sejam pequeninos",
+   "nota": "«ipscs» → «ipsos» (D5, provável): «eles próprios»."
+  },
+  {
+   "chave": "l407:2423:3425",
+   "bloco": "secao 3 trecho 7",
+   "parma": "cum",
+   "le": "eum",
+   "traducao": "sobre: Colocou-o no meio",
+   "nota": "«cum» → «eum» (D5, provável): «Colocou-o»; o lema é «Statuit eum in medio»."
+  }
+ ],
+ "exames": {
+  "secao 3 trecho 27: fórmula": "«Sequitur» aparece no latim em «eum qui carnalia bona non sequitur» (Gregório, Morais, liv. 10): é verbo transitivo, «não segue os bens carnais», e não a fórmula de ligação «Segue-se»; por isso o aviso conta 1 no latim e 0 como fórmula na tradução."
+ }
+}

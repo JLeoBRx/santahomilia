@@ -1,0 +1,318 @@
+@capitulo 9 | Parma p. 386–394
+@parcial secoes 1-4
+@lingua pt-BR
+@original latim/mc09.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 3, 2026-12-24); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/mc09.json
+
+@secao 1 | Vulgata Mc 9,1-7 | atual Mc 9,2-8 | Parma p. 386 (Evangelho), p. 386–388 (comentário)
+@evangelho
+E depois de seis dias, Jesus tomou consigo Pedro, e Tiago, e João, e levou-os a um monte alto, à parte, sós, e transfigurou-se diante deles. E as suas vestes tornaram-se resplandecentes e brancas em excesso, como a neve, tais como nenhum lavandeiro pode fazer brancas sobre a terra. E apareceu-lhes Elias com Moisés, e estavam falando com Jesus. E, respondendo, Pedro disse a Jesus: Rabi, é bom estarmos aqui: e façamos aqui três tendas, uma para ti, uma para Moisés, e uma para Elias. Pois não sabia o que dizia: estavam, com efeito, aterrados de temor. E fez-se uma nuvem que os cobria com sombra, e veio uma voz da nuvem, dizendo: Este é o meu Filho muito amado; ouvi-o. E, olhando logo em volta, não viram mais ninguém, senão só Jesus consigo.
+
+@trecho Jerônimo | Mc 9, no início do Comentário
+Depois da consumação da cruz, mostra-se a glória da ressurreição, para que não temessem os opróbrios da cruz os que haviam de ver com os seus olhos a glória da ressurreição futura: por isso se diz: E depois de seis dias, Jesus tomou consigo Pedro, e Tiago, e João, e levou-os a um monte alto, sós, e transfigurou-se diante deles.
+
+@trecho Crisóstomo | hom. 10 sobre Marcos e hom. 57 sobre Mateus
+Quanto ao que Lucas diz, depois de oito dias, não contradiz isto: Lucas, com efeito, contou tanto o dia em que Cristo tinha dito o predito, como o dia em que os tomou consigo. Por isso, porém, os tomou depois de seis dias, para que, cheios de desejo mais veemente, no espaço destes dias, com a mente vigilante e solícita, atendessem ao que viam.
+
+@trecho Teofilato | perto do início do Comentário
+Toma consigo, porém, três cumes dos apóstolos: Pedro, como que confessante e amante, João, como o amado, Tiago, porém, como o de voz alta e Teólogo. Era, com efeito, a tal ponto pesado aos judeus, que Herodes, querendo agradar aos judeus, o matou.
+
+@trecho Crisóstomo
+Não mostra, porém, em casa a sua glória; mas leva-os a um monte alto: porque a altura do monte era conveniente para mostrar a altura da glória.
+
+@trecho Teofilato | pouco depois do início do Comentário ao cap. 9
+Leva-os, porém, à parte, porque devia revelar-lhes mistérios. A transfiguração, porém, convém entender não como mudança de figura, mas que, permanecendo a figura como era antes, se fez uma adição de certa claridade inenarrável.
+
+@trecho Crisóstomo
+Portanto, não convém que haja no reino de Deus alguma transformação de figura, nem no próprio Salvador, nem nos que lhe serão assemelhados, mas uma adição de claridade.
+
+@trecho Beda | cap. 37, sobre: E transfigurou-se
+Transfigurado, pois, o Salvador, não perdeu a substância da verdadeira carne, mas mostrou a glória da futura ressurreição, quer sua, quer nossa: tal qual então apareceu aos apóstolos, tal aparecerá depois do juízo a todos os eleitos.
+
+@ligacao
+Segue-se: E as suas vestes tornaram-se resplandecentes.
+
+@trecho Gregório | Morais, liv. 32
+Porque no cume da claridade celeste os que resplandecem pela justiça de vida ficarão unidos a ele: pelo nome de vestes, com efeito, insinua os justos que une a si.
+
+@ligacao
+Segue-se: E apareceu-lhes Elias com Moisés, e estavam falando com Jesus.
+
+@trecho Crisóstomo | hom. 57 sobre Mateus, sobre: E transfigurou-se
+Introduz Moisés e Elias no meio: primeiro, de fato, porque as multidões diziam que Cristo era Elias, ou um dos profetas, mostrou-se aos apóstolos com eles, para que vissem a diferença entre os servos e o Senhor: e também porque os judeus acusavam Cristo de transgressão da Lei, e o tinham por blasfemo, como quem atribui a si a glória do Pai, conduz ao meio os que brilharam em ambos: pois Moisés deu a Lei, e Elias foi zeloso da glória de Deus: por isso não o assistiriam, se ele fosse contrário a Deus e à sua Lei. E para que soubessem que tem o poder da vida e da morte, por isso introduz no meio tanto Moisés, que morrera, como Elias, que ainda não sofrera a morte. Também por isso significou que a doutrina dos profetas foi pedagogo da doutrina da lei de Cristo. Significa também a união do novo e do antigo testamento, e que na ressurreição os apóstolos se unirão aos profetas, e haverá um só encontro com o rei comum.
+
+@ligacao
+Segue-se: E, respondendo, Pedro disse a Jesus: Rabi, é bom estarmos aqui: e façamos aqui três tendas, uma para ti, uma para Moisés, e uma para Elias.
+
+@trecho Beda | cap. 37, a partir do meio
+Se a humanidade de Cristo transfigurada e a companhia dos dois santos, vistas por um instante, deleitam a tal ponto que Pedro queira, até com obséquio, detê-las para que não se afastem; quão grande será a felicidade de estar presente perpetuamente à visão da divindade entre os coros dos anjos? Segue-se: Pois não sabia o que dizia. Embora, com efeito, Pedro, por estupor da fragilidade humana, não saiba o que diz, dá contudo indício do afeto que lhe é inato: não sabia, com efeito, o que dizia, porque esqueceu que o reino fora prometido aos santos pelo Senhor não em algum lugar da terra, mas nos céus; nem se lembrou de que ele e os seus coapóstolos, ainda cercados de carne mortal, não podiam entrar no estado da vida imortal; a quem também saíra da mente que, na casa do Pai, que está nos céus, não é necessária uma casa feita por mãos. Mas até agora é notado de imperícia quem quer fazer três tendas para a Lei, os profetas e o Evangelho, quando estes de modo nenhum podem separar-se uns dos outros.
+
+@trecho Crisóstomo
+Pedro não entendeu também que o Senhor operou a transfiguração para demonstração da verdadeira glória, nem que o fazia por causa da doutrina dos homens: pois muitos haviam de deixar a multidão, habitando no ermo.
+
+Segue-se: Estavam, com efeito, aterrados de temor. Era, porém, este o temor segundo o qual, de uma mente comum, eram elevados a um estado melhor: o que, com efeito, se via nas coisas exteriores era Moisés e Elias. A alma, porém, era levada a certo afeto divino, como que arrebatada, por uma visão divina, do sentido humano.
+
+@trecho Teofilato | sobre: É bom estarmos aqui
+Ou de outro modo. Pedro, temendo descer do monte, porque já pressentira que Cristo devia ser crucificado, disse: É bom estarmos aqui; e não descer lá, ao meio dos judeus, a saber. Se, porém, vierem aqui furiosos contra ti, temos Moisés, que debelou os egípcios, temos também Elias, que fez descer fogo do céu e destruiu os grupos de cinquenta.
+
+@trecho Orígenes | sobre Mateus (tratado 3, perto do meio)
+Marcos, porém, diz em pessoa própria: Pois não sabia o que dizia. Onde se deve considerar que talvez falasse isto por excesso de mente, movido por um espírito alheio, a saber, que talvez aquele espírito que quis, quanto dependia de si, escandalizar Cristo, para que se afastasse da paixão salutar a todos os homens, operando ele próprio também aqui, queira seduzi-lo sob a aparência de bem, para que não condescenda com os homens, nem venha a eles, nem sofra a morte por eles.
+
+@trecho Beda | cap. 37, sobre: Fez-se uma nuvem
+Porque Pedro, porém, buscou uma tenda material, recebeu o abrigo de uma nuvem: para que aprenda que, na ressurreição, não pelo abrigo de casas, mas pela glória do Espírito Santo, hão de ser protegidos: por isso se segue: E fez-se uma nuvem que os cobria com sombra. Porque, porém, interrogaram imprudentemente, por isso não merecem a resposta do Senhor; mas o Pai responde pelo Filho: por isso se segue: E veio uma voz da nuvem, dizendo: Este é o meu Filho muito amado: ouvi-o.
+
+@trecho Crisóstomo | hom. 57 sobre Mateus
+De uma nuvem, de fato, emite-se a voz, na qual Deus costuma aparecer, para que cressem que aquela voz era trazida por Deus. No que diz, Este é o meu Filho muito amado, protesta uma só vontade do Pai e do Filho, de modo que, salva a filiação, quanto a tudo fosse um só com aquele que gerou.
+
+@trecho Beda | cap. 37, a partir do meio
+Aquele, porém, que Moisés predisse que, quando viesse na carne, devia ser ouvido por toda alma que quisesse salvar-se, a este, já vindo na carne, Deus Pai mostra aos discípulos que se deve ouvir. Segue-se: E, olhando logo em volta, não viram mais ninguém, senão só Jesus consigo. Onde, com efeito, começou a ser designado o Filho, logo os servos se retiraram, para que não se julgasse que a voz paterna fora emitida para eles.
+
+@trecho Teofilato | entre o início e o meio do Comentário
+Misticamente, porém, depois da consumação deste século, que foi feito em seis dias, Jesus tomará consigo a nós, se formos seus discípulos, num monte alto, isto é, no céu; e então veremos a sua glória singular.
+
+@trecho Beda | cap. 37, sobre: Transfigurou-se
+As vestes do Senhor, porém, entendem-se retamente os seus santos, que resplandecerão com novo candor. O lavandeiro, porém, deve entender-se aquele a quem fala o Salmista, Sl 50: “Lava-me mais da minha iniquidade, e purifica-me do meu delito:” que não pode dar aos seus fiéis a claridade na terra, a qual lhes permanece guardada nos céus.
+
+@trecho Remígio | sobre Mateus
+Ou então, pelo lavandeiro designam-se os pregadores e purificadores das almas; dos quais nenhum nesta vida pode viver de modo a não se obscurecer com as manchas de algum pecado; na ressurreição futura, porém, os santos serão purificados de toda mancha de pecado. Tais, pois, os fará o Senhor, quais nem eles próprios castigando os seus membros, nem nenhum dos pregadores pode fazer, com o seu exemplo ou com a sua doutrina.
+
+@trecho Crisóstomo | hom. 10 sobre Marcos, a partir do meio
+Ou então as vestes brancas são as Escrituras evangélicas e apostólicas, as mais claras de todas, às quais nenhum dos expositores pode fazer semelhantes.
+
+@trecho Orígenes | sobre Mateus (tratado 3, pouco antes do meio)
+Ou então talvez possamos considerar moralmente lavandeiros sobre a terra os sábios deste século, que se julga que adornam até entendimentos torpes e doutrinas falsas com a lavagem do seu engenho; mas a sua arte de lavandeiro pode fazer algo semelhante ao discurso, que mostra o esplendor dos entendimentos espirituais nos ditos das Escrituras aos que as ignoram, as quais são desprezadas por muitos.
+
+@trecho Beda | cap. 37, sobre: Apareceram Moisés
+Moisés e Elias, dos quais lemos que um morreu e o outro foi arrebatado aos céus, significam a glória futura de todos os santos, os quais, a saber, no tempo do juízo, ou serão encontrados vivos na carne, ou ressuscitarão, tendo provado outrora a morte, e igualmente reinarão com ele.
+
+@trecho Teofilato | no lugar citado
+Ou então isto significa que, na glória, veremos a Lei e os profetas falando com ele; isto é, o que foi dito por meio dele por Moisés e pelos outros profetas, então veremos que é consoante com as coisas, e então ouviremos a voz paterna, revelando-nos, a saber, o Filho do Pai, e dizendo que este é o meu Filho, cobrindo-nos com sombra a nuvem, isto é, o Espírito Santo, que é fonte da sabedoria.
+
+@trecho Beda | cap. 37, a partir do meio
+E deve-se notar que, assim como, batizado o Senhor no Jordão, assim também, glorificado no monte, se declara o mistério de toda a santa Trindade: porque a glória dele, que no batismo, crendo, confessamos, na ressurreição, vendo, louvaremos. Nem sem motivo o Espírito Santo apareceu aqui em nuvem luminosa, ali em pomba: porque quem agora, com coração simples, guarda a fé que recebeu, então contemplará, com a luz da visão aberta, o que tinha crido. Quando, porém, se fez a voz sobre o Filho, foi achado ele só: porque, quando o eleito o tiver manifestado, Deus será tudo em todos: antes, Cristo, com os seus, em tudo, a cabeça com o corpo resplandecerá.
+
+@secao 2 | Vulgata Mc 9,8-12 | atual Mc 9,9-13 | Parma p. 386 (Evangelho), p. 388–389 (comentário)
+@evangelho
+E, descendo eles do monte, ordenou-lhes que a ninguém narrassem o que tinham visto, senão quando o Filho do homem tivesse ressuscitado dos mortos: e guardaram a palavra entre si, perguntando-se o que seria: Quando tiver ressuscitado dos mortos. E interrogavam-no, dizendo: Que dizem, então, os fariseus e os escribas, que é preciso que Elias venha primeiro? Ele, respondendo, disse-lhes: Elias, quando vier primeiro, restabelecerá tudo: e como está escrito do Filho do homem, que padeça muito e seja desprezado. Mas digo-vos que também Elias veio, e fizeram-lhe tudo o que quiseram, como está escrito dele.
+
+@trecho Orígenes | sobre Mateus (tratado 3, a partir do meio)
+Depois do mistério mostrado no monte, descendo do monte os discípulos, ordenou que a sua transfiguração não fosse manifestada antes da glória da sua paixão e ressurreição: por isso se diz: E, descendo eles do monte, ordenou-lhes que a ninguém narrassem o que tinham visto, senão quando o Filho do homem tivesse ressuscitado dos mortos.
+
+@trecho Crisóstomo | hom. 52 sobre Mateus, antes do meio
+Onde não manda simplesmente calar; mas, insinuando a paixão, insinua a causa pela qual deverão calar.
+
+@trecho Teofilato | sobre: Ordenou-lhes que a ninguém dissessem
+A saber, para que os homens não se escandalizassem, ouvindo tais glórias de Cristo, eles que haviam de vê-lo crucificado. Não era, pois, conveniente dizer tais coisas de Cristo antes que padecesse; depois da ressurreição, porém, parecia digno de crédito.
+
+@trecho Crisóstomo
+Eles, porém, ignorando o mistério da ressurreição, retendo, de fato, a palavra, disputavam entre si: por isso se segue: E guardaram a palavra entre si, perguntando-se o que seria, quando tivesse ressuscitado dos mortos.
+
+@trecho Jerônimo | perto do início do Comentário ao cap. 9
+Isto que é próprio de Marcos, significa que, quando a morte tiver sido absorvida na vitória, não haverá memória das coisas anteriores.
+
+@ligacao
+Segue-se: E interrogavam-no, dizendo: Que dizem, então, os fariseus e os escribas, que é preciso que Elias venha primeiro?
+
+@trecho Crisóstomo
+A intenção dos discípulos, de fato, nesta interrogação parece-me ser esta: Nós vimos Elias contigo, e vimos-te antes que Elias; os escribas, porém, ensinam que Elias vem primeiro: cremos, portanto, que proferiram mentira.
+
+@trecho Beda | cap. 36, sobre: Que dizem os fariseus e os escribas?
+Ou então os discípulos julgavam que esta era a transformação da glória que tinham visto no monte, e dizem: Se já vieste em glória, como não aparece o teu precursor? Sobretudo porque tinham visto Elias retirar-se.
+
+@trecho Crisóstomo | hom. 58 sobre Mateus
+O que Cristo respondeu a isto, porém, aparece pelo que se acrescenta: Ele, respondendo, disse: Elias, quando vier primeiro, restabelecerá tudo. No que mostra que Elias virá antes da segunda vinda. As Escrituras, com efeito, anunciam duas vindas de Cristo; uma, a saber, que se fez, e outra que há de vir. O Senhor, porém, afirma que Elias é precursor da segunda vinda.
+
+@trecho Beda | cap. 37, pouco antes do fim
+Restabelecerá, porém, tudo, decerto aquilo que Malaquias mostra, dizendo no cap. 4: “Eis que eu vos enviarei o profeta Elias, para que converta o coração dos pais aos filhos, e o coração dos filhos a seus pais.” Restabelecerá também o que deve à morte, e adiou vivendo por muito tempo.
+
+@trecho Teofilato | sobre: Elias restabelecerá tudo
+O Senhor propõe isto, porém, para resistir à opinião dos fariseus: que sustentavam que Elias era precursor da primeira vinda; como que conduzindo ao inconveniente: por isso acrescenta: E como está escrito do Filho do homem, que padeça muito e seja desprezado; como se dissesse: Elias, o Tesbita, quando vier, pacificará os judeus, e os conduzirá à fé, de modo que seja precursor da segunda vinda. Se, pois, Elias é precursor da primeira vinda, como está escrito que o Filho do homem deve padecer? Destas duas coisas, pois, uma será: ou que Elias não seja precursor da primeira vinda, e as Escrituras serão verdadeiras; ou que seja precursor da primeira vinda e as Escrituras não serão verdadeiras, que dizem que convém que Cristo padeça, quando Elias deve restabelecer tudo, e não deve haver judeu algum incrédulo; mas todos devem crer à pregação dele, quantos o ouvirem.
+
+@trecho Beda | cap. 37, pouco antes da fé
+Ou então, assim: E como está escrito? isto é, como os profetas escreveram muitas coisas, de muitos modos, sobre a paixão de Cristo. Mas também Elias, quando vier, haverá de padecer muito, e de ser desprezado pelos ímpios.
+
+@trecho Crisóstomo | hom. 58 sobre Mateus, pouco depois do início
+Assim como, porém, o Senhor afirmou que Elias é precursor da segunda vinda, assim também, em seguida, afirma que João é precursor da primeira vinda: por isso acrescenta: Mas digo-vos que também Elias veio.
+
+@trecho Glosa
+Chama João de Elias, não porque Elias estivesse em pessoa, mas porque cumpria o ministério de Elias: assim como, com efeito, aquele será precursor da segunda vinda, assim este se fez da primeira.
+
+@trecho Teofilato | sobre o passo: Elias veio
+João era também repreensor, e zeloso, e eremita como Elias; contudo não o ouviram como ouvirão a Elias. Com um jogo nefando, porém, o mataram, cortando-lhe a cabeça: por isso se segue: E fizeram-lhe tudo o que quiseram, como está escrito dele.
+
+@trecho Crisóstomo
+Ou de outro modo. Os discípulos interrogavam Jesus: Como está escrito que o Filho do homem padeça? A isto, porém, como que respondendo, diz: Assim como, à semelhança de Elias, João veio, e lhe fizeram males, assim, segundo as Escrituras, convém que o Filho do homem padeça.
+
+@secao 3 | Vulgata Mc 9,13-28 | atual Mc 9,14-29 | Parma p. 386 (Evangelho), p. 389–391 (comentário)
+@evangelho
+E, vindo aos seus discípulos, viu uma grande multidão ao redor deles, e escribas discutindo com eles. E logo todo o povo, vendo Jesus, ficou estupefato, e espantaram-se, e, acorrendo, saudavam-no. E interrogou-os: Que discutis entre vós? E, respondendo, um da multidão disse: Mestre, trouxe-te o meu filho, que tem um espírito mudo, que onde quer que o apanhe, o arremessa, e ele espuma, e range os dentes, e definha. E disse aos teus discípulos que o expulsassem; e não puderam. Ele, respondendo-lhes, disse: Ó geração incrédula, até quando estarei convosco; até quando vos suportarei? Trazei-o a mim. E trouxeram-no. E, tendo-o visto, logo o espírito o perturbou; e, lançado por terra, rolava espumando. E interrogou o pai dele: Quanto tempo faz que lhe aconteceu isto? Ele disse: Desde a infância: e muitas vezes o lançou no fogo e na água, para o fazer perecer. Mas, se algo podes, ajuda-nos, compadecido de nós. Jesus, porém, disse-lhe: Se podes crer, todas as coisas são possíveis ao que crê. E logo, exclamando, o pai do menino dizia com lágrimas: Creio, Senhor: ajuda a minha incredulidade. E, tendo visto Jesus que a multidão acorria, ameaçou o espírito imundo, dizendo-lhe: Espírito surdo e mudo, eu te ordeno, sai dele, e não entres mais nele. E, gritando e dilacerando-o muito, saiu dele, e ficou como morto; de modo que muitos diziam que estava morto. Jesus, porém, tomando-lhe a mão, levantou-o; e ele se ergueu. E, tendo entrado em casa, os seus discípulos interrogavam-no em segredo: Por que não pudemos nós expulsá-lo? E disse-lhes: Esta espécie não pode sair por nada, senão pela oração e pelo jejum.
+
+@trecho Teofilato | sobre: E, tendo chegado aos discípulos
+Depois que mostrou a sua glória a três discípulos no monte, volta aos outros discípulos que não tinham subido com ele ao monte: por isso se diz: E, vindo aos seus discípulos, viu uma grande multidão ao redor deles, e escribas discutindo com eles. Os fariseus, com efeito, aproveitando a hora em que Cristo não se achava presente, aproximaram-se para os atrair a si.
+
+@trecho Jerônimo | no lugar citado
+Não há, porém, para o homem repouso sob o sol: sempre a inveja mata os pequeninos; os raios ferem os altos montes: uns, aprendendo com fé, como a multidão; outros, invejando com orgulho, como os escribas, vêm à Igreja.
+
+@ligacao
+Segue-se: E logo todo o povo, vendo Jesus, ficou estupefato, e espantaram-se.
+
+@trecho Beda | cap. 38, no início
+Deve-se notar em todos os lugares a distância entre a mente dos escribas e a da multidão: os escribas, com efeito, não se narra que lhe tenham mostrado nada de devoção, fé, humildade e reverência; mas, vindo o Senhor, logo toda a multidão, estupefata, se espantou, e, saudando-o, acorreu: por isso se segue: E, correndo, saudou-o:
+
+@trecho Teofilato | perto do meio do Comentário
+Desejavam, com efeito, as multidões vê-lo, de modo que o saudavam quando vinha de longe. Alguns dizem, porém, que o seu aspecto, tornado mais belo pela transfiguração, atraía a multidão à sua saudação.
+
+@trecho Jerônimo
+O povo, porém, vendo-o, ficou estupefato e espantou-se, não os discípulos: porque não há temor na caridade: o temor é dos servos, o estupor, dos tolos. Segue-se: E interrogou-os: Que discutis entre vós? Por que, a saber, o Senhor interroga? Para que a confissão gere salvação, e o murmúrio do nosso coração se dissolva em discursos piedosos.
+
+@trecho Beda | cap. 38, pouco depois do início
+Pode, porém, se não me engano, entender-se que se levantara uma questão a respeito disto: por que eles, sendo discípulos do Salvador, não podiam curar o endemoninhado que estava posto no meio; o que se pode provar pelo que se segue, quando se diz: E, respondendo, um da multidão disse: Mestre, trouxe-te o meu filho, que tem um espírito mudo.
+
+@trecho Crisóstomo | hom. 58, um tanto antes do meio
+Esta Escritura mostra este homem fraco na fé por isto que Cristo diz, Ó geração incrédula, e por isto que acrescenta, Se pode crer. Mas, embora a infidelidade dele tenha sido ocasião de não se expulsar o demônio, acusa contudo os discípulos: por isso se acrescenta: E disse aos teus discípulos que o expulsassem; e não puderam. Vê, porém, a insensatez deste: invoca Jesus no meio das multidões, acusando os discípulos: por isso o Senhor, diante do povo, lho imputa muito mais, não visando só a acusação na pessoa dele, mas na pessoa de todos os judeus: é provável, com efeito, que muitos dos presentes, escandalizados, pensassem dos discípulos coisas que não convinham: por isso se segue: Ele, respondendo-lhes, disse: Ó geração incrédula, até quando vos suportarei? No que mostra tanto que deseja a morte, como que lhe é penoso conviver com eles.
+
+@trecho Beda
+Tanto, porém, não se irou contra o homem, mas contra o vício, que logo acrescentou: Trazei-o a mim. E trouxeram-no. E, tendo-o visto, logo o espírito o perturbou; e, lançado por terra, rolava espumando.
+
+@trecho Crisóstomo | hom. 58 sobre Mateus
+O Senhor permitiu isto por causa do pai do menino, para que, vendo o demônio que o vexava, fosse levado à fé pelo milagre futuro.
+
+@trecho Teofilato | a partir do meio do Comentário
+Permite também que o menino seja vexado, para que por isso soubéssemos a impiedade do demônio, que o teria matado, se não tivesse sido ajudado pelo Senhor.
+
+@ligacao
+Segue-se: E interrogou o pai dele: Quanto tempo faz que lhe aconteceu isto? Ele disse: Desde a infância: e muitas vezes o lançou no fogo e na água, para o fazer perecer.
+
+@trecho Beda | cap. 38, pouco antes do meio
+Enrubesça Juliano, que ousa dizer que todos os homens nascem na carne sem o contágio do pecado, como inocentes em tudo, como Adão quando foi criado. Que tinha, com efeito, este menino, para ser vexado desde a infância por um demônio acerbíssimo, se não estava preso por nenhum vínculo do pecado original: porque consta que ele ainda não podia ter pecado próprio?
+
+@trecho Glosa
+Exprime, porém, nas palavras do seu pedido, a falta de fé: por isso acrescenta: Mas, se algo podes, ajuda-nos, compadecido de nós. Quando, com efeito, diz, Se algo pode, manifesta que duvida do poder dele: porque tinha visto que o seu filho não fora curado pelos discípulos de Cristo. Diz, porém, Compadecido de nós, para designar a miséria do filho que padecia, e do pai que se compadecia.
+
+@ligacao
+Segue-se: Jesus, porém, disse-lhe: Se podes crer, todas as coisas são possíveis ao que crê.
+
+@trecho Jerônimo | sobre: E Jesus lhe disse
+Isto indica a liberdade do arbítrio, que diz: Se podes. Quais são, porém, todas as coisas que são possíveis ao que crê, senão as que se pedem com lágrimas em nome de Jesus, isto é, da salvação?
+
+@trecho Beda | cap. 39, a partir do meio
+O Senhor deu, porém, uma resposta adequada ao que pedia: ele próprio, com efeito, disse, Se algo podes, ajuda-nos; e o Senhor: Se podes, diz, crer. Ao contrário, o leproso, que clamava com fé em Mt 8: “Senhor, se queres, podes limpar-me,” recebeu resposta conveniente à sua fé: “Quero: sê limpo.”
+
+@trecho Crisóstomo | hom. 58 sobre Mateus, pouco antes do meio
+O que diz é isto: Tão grande é em mim a superabundância de poder, que não só eu possa isto; mas faça que outros o façam: por isso, se creres como convém, tanto tu mesmo poderás curar este, como a muitos outros. Assim, pois, o reconduzia à fé, ele que ainda fala de infidelidade: por isso se segue: E logo, exclamando, o pai do menino dizia com lágrimas: Senhor, ajuda a minha incredulidade. Mas, se tinha crido ao dizer, Creio, como acrescenta, Ajuda a minha incredulidade? Digamos, pois, que múltipla é a fé, a saber, introdutória e perfeita. Este, porém, começando a crer, rogava ao Salvador que acrescentasse o que faltava à sua virtude.
+
+@trecho Beda | cap. 38
+Ninguém, com efeito, torna-se de repente o maior, mas, em bom modo de vida, cada um começa pelos menores, para chegar às coisas grandes. Uma coisa são, com efeito, os inícios da virtude, outra o progresso, outra a perfeição. Porque, pois, por oculta inspiração da graça, a fé cresce pelos graus dos seus méritos, no mesmo e único tempo aquele que ainda não tinha crido perfeitamente, ao mesmo tempo cria e era incrédulo.
+
+@trecho Jerônimo | sobre: Todas as coisas são possíveis ao que crê
+Por isso também se mostra que a nossa credulidade é fraca, se não subsistir apoiada no auxílio do socorro de Deus. A fé, porém, com lágrimas, alcança os votos desejados: por isso se segue: E, tendo visto Jesus que a multidão acorria, ameaçou o espírito imundo, dizendo-lhe: Espírito surdo e mudo, eu te ordeno, sai dele, e não entres mais nele.
+
+@trecho Teofilato | perto do meio do Comentário
+Por isso, porém, ao ver que a multidão acorria, ameaçou o espírito imundo, porque não queria curar diante da multidão, para ensinar a fugir da ostentação.
+
+@trecho Crisóstomo
+Que ameaça, porém, e diz, Eu te ordeno, atribui-se ao poder divino: que diga, porém, não só, Sai dele, mas, E não entres mais nele, mostra que estava pronto a reentrar, porque aquele ainda não era perfeito na fé, mas a ordem do Senhor o impedia. Segue-se: E, gritando e dilacerando-o muito, saiu dele, e ficou como morto, de modo que muitos diziam que estava morto. Não pôde, com efeito, o diabo impor a morte, por causa da vinda da verdadeira vida.
+
+@trecho Beda | cap. 38, no fim
+Aquele, porém, que o inimigo ímpio tornou semelhante à morte, a este o piedoso Salvador salvou com o toque da piedosa destra: por isso se segue: Jesus, porém, tomando-lhe a mão, levantou-o; e ele se ergueu. Do que, assim como ensinou ser verdadeiro Deus pelo poder de salvar, assim também declarou ter tido a verdadeira natureza da carne pelo modo do toque humano. Nega, com efeito, o insano Maniqueu que ele tenha estado verdadeiramente revestido de carne; mas ele próprio, ao levantar tantos enfermos com o seu toque, limpou, iluminou, condenou a heresia dele, antes que nascesse.
+
+@ligacao
+Segue-se: E, tendo entrado em casa, os seus discípulos interrogavam-no em segredo: Por que não pudemos nós expulsá-lo?
+
+@trecho Crisóstomo | hom. 58 sobre Mateus, perto do meio
+Temiam, com efeito, que porventura tivessem perdido a graça que lhes fora conferida: tinham recebido, com efeito, o poder já sobre os espíritos imundos.
+
+@ligacao
+Segue-se: E disse-lhes: Esta espécie não pode sair por nada, senão pela oração e pelo jejum.
+
+@trecho Teofilato | sobre: Esta espécie de demônios
+A saber, dos lunáticos, ou simplesmente a espécie de todos os demônios: convém, com efeito, jejuar tanto o que deve ser curado como aquele que cura. Assim, com efeito, a verdadeira oração se realiza, quando à oração se une o jejum, quando não se sobrecarrega quem ora com a ingestão de alimentos, mas está sóbrio.
+
+@trecho Beda
+Misticamente, porém, o Senhor refere em cima aos discípulos os mistérios do reino, em baixo repreende às multidões os pecados de infidelidade, e expulsa os espíritos maus dos que são vexados: pois conforta, ensina, castiga os ainda carnais e insensatos: e instrui mais livremente os perfeitos sobre as coisas eternas.
+
+@trecho Teofilato | a partir do meio do Comentário ao cap. 9
+Este demônio, porém, é surdo e mudo: surdo, enquanto não quer ouvir os discursos de Deus; mudo, enquanto não quer ensinar a outros o que convém.
+
+@trecho Jerônimo | sobre: E interrogou
+O pecador, porém, espuma pela estultícia, range pela ira, definha pela indolência. O espírito dilacera, porém, os que se aproximam da salvação: e do mesmo modo dilacera, por terrores e danos, os que deseja arrastar para o seu ventre, como fez com Jó.
+
+@trecho Beda | cap. 38, sobre o passo: Trazei-o a mim
+Muitas vezes, com efeito, enquanto nos esforçamos por converter-nos a Deus depois dos pecados, somos assaltados por maiores e novas ciladas do antigo inimigo: o que ele faz para incutir o ódio da virtude, ou para vingar a injúria da sua expulsão.
+
+@trecho Gregório | Morais, liv. 10 (cap. 27, sobre o passo de Jó 12, “Lâmpada desprezada:” cap. 17, nos exemplares novos)
+Mostra-se, porém, como morto aquele que é libertado do poder do espírito maligno: porque quem quer que já tenha subjugado os desejos terrenos, extingue em si a vida do modo de vida carnal, e aparece morto para o mundo: ao qual muitos dizem morto, porque os que não sabem viver espiritualmente julgam extinto de todo aquele que não segue os bens carnais.
+
+@trecho Jerônimo | sobre: Ele disse: Desde a infância
+Por ter sido vexado desde a infância, porém, significa-se o povo gentio, em que desde o nascimento cresceu o culto inútil dos ídolos, a ponto de imolar insensatamente os seus filhos aos demônios: por isso se diz que o lançou no fogo e na água: uns, com efeito, entre os gentios veneravam o fogo, outros a água.
+
+@trecho Beda | cap. 38, sobre: Desde a infância
+Ou então, neste endemoninhado significa-se que os que vêm ao mundo sujeitos à culpa do pecado original devem ser salvos pela graça de Cristo. O fogo, porém, deve referir-se ao ardor da ira, a água às volúpias da carne, que costumam dissolver a mente pelos deleites. Não ameaçou, porém, o menino, que sofria a violência, mas o demônio, que a infligia: porque quem deseja emendar o que peca deve exterminar, decerto, o vício, repreendendo-o e execrando-o, mas reanimar o homem, amando-o.
+
+@trecho Jerônimo | sobre: Espírito surdo e mudo
+O Senhor imputa, porém, ao espírito o que concede ao homem, dizendo: Espírito surdo e mudo, porque aquele nunca ouvirá nem falará o que o pecador penitente ouve e fala. O demônio, ao sair do homem, nunca volta, se o homem tiver trancado o seu coração com as chaves da humildade e da caridade, e tiver conservado a porta da imunidade. Tornou-se o homem curado como morto; aos curados, com efeito, diz-se em Cl 3: “Mortos estais, e a vossa vida está escondida com Cristo em Deus.”
+
+@trecho Teofilato | a partir do meio do Comentário
+Mas se Jesus, isto é, o discurso evangélico, tiver a mão, isto é, a virtude ativa; então seremos libertados do demônio. Vê também que primeiro Deus nos ajuda, depois se requer de nós que operemos o bem: por isso se diz que Jesus o levantou, no que se mostra o auxílio de Deus: e ele se ergueu, no que se mostra o esforço do homem.
+
+@trecho Beda | cap. 38
+Enquanto o Senhor ensina, porém, aos apóstolos como o demônio péssimo deve ser expulso, instrui a todos para a vida; para que, a saber, saibamos que as tentações mais graves, quer dos espíritos imundos, quer dos homens, devem ser vencidas pelos jejuns e orações: e que também a ira do Senhor, quando for acesa em vingança dos nossos crimes, pode ser aplacada por este remédio singular. O jejum, porém, é geral, não só abster-se dos alimentos, mas de todos os atrativos carnais, antes, de todas as paixões dos vícios. Assim também a oração geral não está só nas palavras com que invocamos a divina clemência, mas também em tudo quanto, por devoção da fé, fazemos em obséquio do nosso criador, testemunhando o Apóstolo que diz em 1Ts 5: “Orai sem cessar.”
+
+@trecho Jerônimo | sobre: Esta espécie de demônios
+Ou então, a estultícia, que pertence à luxúria da carne, é curada; a ira e a indolência são afastadas pela oração. A medicina de cada ferida deve ser aplicada a ela. Não cura o olho o que se aplica ao calcanhar. Pelo jejum as paixões do corpo e pela oração as pestes da mente devem ser curadas.
+
+@secao 4 | Vulgata Mc 9,29-36 | atual Mc 9,30-37 | Parma p. 386 (Evangelho), p. 391–392 (comentário)
+@evangelho
+E, partindo dali, atravessavam a Galileia: e não queria que ninguém o soubesse; ensinava, porém, os seus discípulos, e dizia-lhes que o Filho do homem será entregue nas mãos dos homens, e o matarão; e, morto, ressuscitará ao terceiro dia. Eles, porém, ignoravam a palavra, e temiam interrogá-lo. E vieram a Cafarnaum. E, estando eles em casa, interrogava-os: Que tratáveis no caminho? Eles, porém, calavam-se: porque, no caminho, tinham disputado entre si qual deles era o maior. E, sentando-se, chamou os doze, e disse-lhes: Se alguém quer ser o primeiro, será o último de todos, e o servo de todos. E, tomando um menino, colocou-o no meio deles; e, tendo-o abraçado, disse-lhes: Quem quer que tiver recebido um destes meninos em meu nome, recebe-me a mim; e quem quer que me tiver acolhido, não me acolhe a mim, mas àquele que me enviou.
+
+@trecho Teofilato | Mc 9, a partir do meio do Comentário
+Depois dos milagres, o Senhor interpõe o discurso sobre a paixão, para que não se julgasse que padecera involuntariamente; por isso se diz: E, partindo dali, atravessavam a Galileia: e não queria que ninguém o soubesse, isto é, que ele estava ali. Ensinava, porém, também os seus discípulos, e dizia-lhes: que o Filho do homem será entregue nas mãos dos homens; e o matarão.
+
+@trecho Beda | cap. 39, no início
+Mistura sempre as tristezas às coisas prósperas, para que, quando vierem de repente, não aterrem os apóstolos; mas as suportem com ânimo previamente meditado.
+
+@trecho Teofilato | a partir do meio do Comentário
+Depois, porém, que dissera o que era triste, então acrescenta o que deve alegrar: por isso se segue: E, morto, ressuscitará ao terceiro dia: para que aprendêssemos disto que, depois das angústias, seguem-se as alegrias.
+
+@ligacao
+Segue-se: Eles, porém, ignoravam a palavra, e temiam interrogá-lo.
+
+@trecho Beda | cap. 39
+Esta ignorância dos discípulos nasce não tanto da lentidão do engenho, como do amor ao Salvador, porque, ainda carnais e ignorantes do mistério da cruz, não podiam crer morto aquele que tinham conhecido como Deus verdadeiro; e porque costumavam ouvi-lo falar muitas vezes por figura, horrorizados com o desfecho da sua morte, queriam que também nas coisas que dizia abertamente sobre a sua entrega e paixão, algo se significasse figuradamente.
+
+@ligacao
+Segue-se: E vieram a Cafarnaum.
+
+@trecho Jerônimo | sobre: E vieram a Cafarnaum
+Cafarnaum diz-se aldeia da consolação: e a interpretação convém à sentença predita, em que dissera: E, morto, ressuscitará ao terceiro dia.
+
+@ligacao
+Segue-se: Estando eles em casa, interrogava-os: Que tratáveis no caminho? Eles, porém, calavam-se.
+
+@trecho Crisóstomo
+Mateus, porém, diz no cap. 19 que se aproximaram de Jesus os discípulos, dizendo: “Quem julgas que é o maior no reino dos céus?” Não começou, com efeito, a narração desde o princípio, mas calou o conhecimento do Salvador a respeito dos pensamentos dos discípulos; e as coisas ditas; embora se possa entender que também o que pensavam à parte, ou diziam, diziam-no a ele, porque todas as coisas lhe eram tão conhecidas como se lhe tivessem sido ditas. Segue-se: Porque, no caminho, tinham disputado entre si qual deles era o maior. Lucas, porém, diz no cap. 9 que “um pensamento entrou nos discípulos, qual deles era o maior.” O Senhor, com efeito, manifestou o pensamento e a intenção deles pelas palavras deles, segundo a história evangélica.
+
+@trecho Jerônimo | sobre: Estando eles em casa
+Com razão, porém, tratavam no caminho do principado. Semelhante é, com efeito, esta discussão ao lugar. O principado, com efeito, assim como entra, assim é levado embora, e enquanto se tem, escorrega, e é incerto em qual pousada, isto é, em qual dia, termina.
+
+@trecho Beda | cap. 39, não longe do início
+Daí, porém, parece ter nascido a disputa dos discípulos sobre a primazia, porque tinham visto Pedro, Tiago e João levados à parte ao monte, e que algo secreto ali lhes fora confiado; mas também que a Pedro, segundo Mateus, tinham sido prometidas as chaves do reino dos céus. Vendo, porém, o Senhor os pensamentos dos discípulos, procura sanar o desejo de glória com a humildade e adverte primeiro, com o simples mandamento de humildade, que a primazia não deve ser buscada: por isso se segue: E, sentando-se, chamou os doze, e disse-lhes: Se alguém quer ser o primeiro, será o último de todos, e o servo de todos,
+
+@trecho Jerônimo
+Onde se deve notar que eles, andando, disputavam sobre o principado, ele, sentado, ensina a humildade. Os príncipes, com efeito, trabalham, os humildes descansam.
+
+@trecho Crisóstomo
+Os discípulos desejavam, de fato, ter honra da parte do Senhor; havia neles também o desejo de serem engrandecidos por Cristo: quanto maior, com efeito, é alguém, tanto mais é digno de maiores honras: por isso não impediu o desejo deles, mas introduziu a humildade.
+
+@trecho Teofilato | sobre: Se alguém quer ser o primeiro
+Não quer, com efeito, que usurpemos para nós primazias, mas que alcancemos a altura pela humildade. Logo, porém, adverte-os com o exemplo da inocência pueril: por isso se segue: E, tomando um menino, colocou-o no meio deles.
+
+@trecho Crisóstomo | hom. 59 sobre Mateus, antes do meio
+Persuadindo-lhes com a própria vista a serem humildes e simples: o menino, com efeito, é puro de inveja e vanglória e do desejo da primazia. Não só diz, porém, Se vos tornardes tais, recebereis grande recompensa; mas também se honrardes a outros tais por mim: por isso se segue: E, tendo-o abraçado, disse-lhes: Quem quer que tiver recebido um destes meninos em meu nome, recebe-me a mim.
+
+@trecho Beda | cap. 39, sobre: Colocou-o no meio
+Nisto mostra ou, simplesmente, que os pobres de Cristo devem ser recebidos, por honra dele, pelos que querem ser maiores: ou persuade que eles próprios sejam pequeninos na malícia, para que conservem a simplicidade sem arrogância, a caridade sem inveja e a devoção sem ira. Que abrace o menino, porém, significa que os humildes são dignos do seu abraço e dileção. Acrescentou, porém, Em meu nome, para que a forma de virtude que o menino observa, guiado pela natureza, eles próprios a sigam pelo nome de Cristo com a indústria da razão. Mas porque ensinava que nos meninos era recebido, para que não se julgasse que isto era só o que parecia, acrescentou: E quem quer que me tiver acolhido, não me acolhe a mim, mas àquele que me enviou: querendo que o creiam tal e tão grande como é o Pai.
+
+@trecho Teofilato | a partir do meio do Comentário
+Vê quanto vale a humildade: merece, com efeito, a inabitação do Pai e do Filho, e também do Espírito Santo.
