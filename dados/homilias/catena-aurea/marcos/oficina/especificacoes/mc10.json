@@ -1,0 +1,340 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "secao 1 trecho 1",
+   "latim": "ad distinctionem Samariae, Galilaeae, Decapolis et ceterarum in eadem provincia regionum",
+   "traducao": "em distinção da Samaria, da Galileia, da Decápolis e das demais regiões da mesma província",
+   "nota": "«Decapolis» → «Decápolis» (sem precedente em portugues/)."
+  },
+  {
+   "bloco": "secao 1 trecho 2",
+   "latim": "non tamen ascendit tunc Hierorolymam, sed Judaeae confinia",
+   "traducao": "não subiu, contudo, então a Jerusalém, mas aos confins da Judeia",
+   "nota": "«Hierorolymam» → «Hierosolymam» (D5, l411:1127:3741, certo): «Jerusalém»."
+  },
+  {
+   "bloco": "secao 1 trecho 3",
+   "latim": "hac conveniunt ut doceantur, et sui sanentur infirmi",
+   "traducao": "estas reúnem-se para serem ensinadas, e para que os seus enfermos sejam curados",
+   "nota": "«hac» lido «hae» (as multidões, em contraste com «illi» os fariseus); ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 5",
+   "latim": "non statim respondit, Non licet, ne tumultuentur",
+   "traducao": "não respondeu logo, Não é lícito, para que não se tumultuassem",
+   "nota": "«ne tumultuentur» → «para que não se tumultuassem» (a edição traz o presente; a tradução segue o tempo da frase em passado: ver G)."
+  },
+  {
+   "bloco": "secao 1 trecho 6",
+   "latim": "nam et voluntas ejus ita se habebat ut non eis redderet rationem cur illud Moyses permiserit, nisi prius ipsi hoc commemorassent",
+   "traducao": "pois a vontade dele também se dispunha de modo a não lhes dar a razão por que Moisés o permitiu, senão depois de eles mesmos o terem lembrado",
+   "nota": "«se habebat ut» → «se dispunha de modo a»."
+  },
+  {
+   "bloco": "secao 1 trecho 6",
+   "latim": "repondit eis de ipse lege per Moysen data",
+   "traducao": "respondeu-lhes da própria lei dada por Moisés",
+   "nota": "«repondit» → «respondit» (D5, l412:910:1675, certo): «respondeu»; «de ipse lege» (lido «de ipsa lege») → «da própria lei»."
+  },
+  {
+   "bloco": "secao 1 trecho 6",
+   "latim": "de ipse lege per Moysen data",
+   "traducao": "da própria lei dada por Moisés",
+   "nota": "«ipse» (Parma) lido «ipsa», para concordar com «lege»; a forma não está no D5."
+  },
+  {
+   "bloco": "secao 1 trecho 6",
+   "latim": "illi id quod ei primo interroganti responderant, repetierunt",
+   "traducao": "eles repetiram o que lhe tinham respondido quando ele primeiro os interrogava",
+   "nota": "«primo interroganti» → «quando ele primeiro os interrogava»."
+  },
+  {
+   "bloco": "secao 1 trecho 7",
+   "latim": "Nolebant autem dimitti uxorem a viro, qui hanc interposuit moram",
+   "traducao": "Não queriam, porém, que a esposa fosse repudiada pelo marido, aquele que interpôs esta demora",
+   "nota": "o sujeito de «Nolebant» não é expresso; traduzi como está."
+  },
+  {
+   "bloco": "secao 1 trecho 7",
+   "latim": "ut in dissidium animus praeceps, libelli conscriptione retactus absisteret",
+   "traducao": "para que o ânimo precipitado ao dissídio, detido pela redação do libelo, desistisse",
+   "nota": "«retactus» → «detido»; «conscriptione» → «redação»."
+  },
+  {
+   "bloco": "secao 1 trecho 7",
+   "latim": "quodammodo in manus suas bono consilio regerent",
+   "traducao": "de certo modo às suas mãos, com bom conselho o dirigissem",
+   "nota": "«regerent» → «dirigissem»."
+  },
+  {
+   "bloco": "secao 1 trecho 7",
+   "latim": "Ad duritiam cordis vestris scripsit vobis praeceptum istud",
+   "traducao": "Por causa da dureza do vosso coração escreveu-vos este preceito",
+   "nota": "«vestris» (Parma, lema) lido «vestri», como o Evangelho; a forma não está no D5."
+  },
+  {
+   "bloco": "secao 1 trecho 8",
+   "latim": "si anima fuerit purgata desideris, et ira: possibile est mulierem nequissimam tolerare",
+   "traducao": "se a alma tiver sido purificada dos desejos e da ira: é possível suportar a mulher péssima",
+   "nota": "«desideris» → «desideriis» (D5, l412:1467:3447, provável): «dos desejos»; «nequissimam» → «péssima»."
+  },
+  {
+   "bloco": "secao 1 trecho 8",
+   "latim": "statim ad antiquam legem sermonem reduoit",
+   "traducao": "logo reconduz o discurso à lei antiga",
+   "nota": "«reduoit» → «reducit» (D5, l412:1401:3844, provável): «reconduz»; «sermonem» → «discurso» (glossário)."
+  },
+  {
+   "bloco": "secao 1 trecho 9",
+   "latim": "ut unius conjugi consortio necterentur",
+   "traducao": "para que fossem ligados pelo consórcio de um só cônjuge",
+   "nota": "«necterentur» → «fossem ligados»; «consortio» → «consórcio»; «conjugi» (lido «conjugis»)."
+  },
+  {
+   "bloco": "secao 1 trecho 9",
+   "latim": "Non ait, Masculum et feminas, quod ex priorum repudio quaerebatur",
+   "traducao": "Não disse, Homem e mulheres, como se procurava do repúdio das primeiras",
+   "nota": "«priorum» → «das primeiras» (esposas); «quaerebatur» → «procurava-se»."
+  },
+  {
+   "bloco": "secao 1 trecho 10",
+   "latim": "Si autem voluisset hanc quidem dimittit, et alteram introduci",
+   "traducao": "Se tivesse querido, porém, repudiar esta e introduzir outra",
+   "nota": "«dimittit» lido «dimitti» (Turim traz «dimitti»); «voluisset» → «tivesse querido»."
+  },
+  {
+   "bloco": "secao 1 trecho 13",
+   "latim": "Primum igitur nuptiarum est ex duabus unam carnem fieri",
+   "traducao": "O primeiro das núpcias, pois, é que de duas se faça uma só carne",
+   "nota": "«Primum… est… fieri» → «o primeiro… é que… se faça»."
+  },
+  {
+   "bloco": "secao 1 trecho 15",
+   "latim": "quod Manichaei negando damnantur",
+   "traducao": "o que os maniqueus, negando, são condenados",
+   "nota": "«Manichaei» → «maniqueus» (precedente neste lote: «Maniqueu», mc09); o texto latino tem «quod» (relativo): «o que» como objeto de «negando»."
+  },
+  {
+   "bloco": "secao 1 trecho 18",
+   "latim": "Quia vero scandalizabantur discipuli, tamquam ex praedictis non plene eis fuerit satisfactum, an propter hoc eum iterum interrogant",
+   "traducao": "Porque, porém, os discípulos se escandalizavam, como se pelo que foi dito não lhes tivesse sido plenamente satisfeito, ou por isso o interrogam de novo",
+   "nota": "«an» → «ou» (a frase não tem verbo principal antes de «interrogant»; ver G); «fuerit satisfactum» (perfeito do subjuntivo) → «tivesse sido satisfeito»."
+  },
+  {
+   "bloco": "secao 1 trecho 19",
+   "latim": "idest de conjugi: statu: et hoc proprie dicit Marcus",
+   "traducao": "isto é, sobre o estado conjugal: e isto diz propriamente Marcos",
+   "nota": "«conjugi: statu» lido «conjugii statu»; os dois-pontos depois de «conjugi» são soltos e saem; os de depois de «statu» ficam."
+  },
+  {
+   "bloco": "secao 1 trecho 20",
+   "latim": "Meliflua enim sapientiae eloquia gustata, diligentibus multimodum saporem reddunt",
+   "traducao": "As palavras melifluas da sabedoria, com efeito, provadas, dão aos que as amam um sabor multiforme",
+   "nota": "«multimodum» → «multiforme»."
+  },
+  {
+   "bloco": "secao 1 trecho 21",
+   "latim": "Adulterium vocat non cum sua simul esse",
+   "traducao": "Chama adultério o não estar junto com a sua",
+   "nota": "«non cum sua simul esse» → «o não estar junto com a sua»."
+  },
+  {
+   "bloco": "secao 1 trecho 21",
+   "latim": "sed Salvator ho: non manifestum, neque ab omnibus notum, naturae tamen contrarium",
+   "traducao": "mas o Salvador este, não manifesto, nem conhecido por todos, contrário, porém, à natureza",
+   "nota": "«ho:» (Parma) lido «hoc» (Turim traz «hoc»); falta o verbo («proibiu») no latim: traduzi sem completar; ver G."
+  },
+  {
+   "bloco": "secao 2 trecho 2",
+   "latim": "Salvator autem erudiens discipulos sapere moderata et tumorem conculcare mundanum",
+   "traducao": "O Salvador, porém, ensinando os discípulos a ter sentimentos moderados e a calcar o orgulho mundano",
+   "nota": "«sapere moderata» → «ter sentimentos moderados»; «tumorem» → «orgulho»."
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "latim": "sed etsi eum vilibus induat vestimentis, praefert ea regalibus indumentis sic et ille",
+   "traducao": "mas, ainda que ela o vista com vestes vis, prefere-as às vestes régias, assim também aquele",
+   "nota": "falta sinal antes de «sic» no latim: a vírgula entra pelo português (leitura pelo sentido); o sujeito «ela» (a mãe) é subentendido."
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "latim": "nihil huic praehonorat, neque etiam reginam multorum voluptatem",
+   "traducao": "nada prefere a esta, nem sequer a volúpia, rainha de muitos",
+   "nota": "«praehonorat» → «prefere» (honra antes); «reginam multorum» → «rainha de muitos»."
+  },
+  {
+   "bloco": "secao 2 trecho 7",
+   "latim": "hu. manum modum servabat tamquam verus homo factus",
+   "traducao": "guardava o modo humano como quem se fez verdadeiro homem",
+   "nota": "«hu. manum» lido «humanum»; o ponto e o espaço são do Parma."
+  },
+  {
+   "bloco": "secao 3 evangelho",
+   "latim": "Praecepta nostri? Ne adulteres",
+   "traducao": "Conheces os preceitos? Não adulteres",
+   "nota": "«nostri» lido «nosti» (a edição repete «nosti» nos comentários); «Praecepta nosti?» → «Conheces os preceitos?»."
+  },
+  {
+   "bloco": "secao 3 evangelho",
+   "latim": "haec omnia observavi a juventute mea Jesus autem intuitus eum",
+   "traducao": "todas estas coisas observei desde a minha juventude. Jesus, porém, fitando-o",
+   "nota": "falta o ponto antes de «Jesus» (maiúscula): entra, como leitura pelo sentido."
+  },
+  {
+   "bloco": "secao 3 trecho 1",
+   "latim": "procurrens quidem genu flexo ante eum",
+   "traducao": "correndo um certo, de joelhos diante dele",
+   "nota": "«quidem» lido «quidam» (o Evangelho do bloco traz «quidam»); «genu flexo» → «de joelhos»."
+  },
+  {
+   "bloco": "secao 3 trecho 3",
+   "latim": "Jesus autem dixit ei? Quid me dicis bonum?",
+   "traducao": "Jesus, porém, disse-lhe: Por que me chamas bom?",
+   "nota": "o «?» depois de «dixit ei» é solto: lido como dois-pontos (ponto antes da fala → dois-pontos)."
+  },
+  {
+   "bloco": "secao 3 trecho 5",
+   "latim": "ut quando debes conferre cum aliquo, non adulando cum eo conferas, sed respicias radicem bonitatis et fontem Deum, et ei praestes honorem",
+   "traducao": "que, quando deves tratar com alguém, não trates com ele adulando, mas olha a raiz da bondade e a fonte, Deus, e presta-lhe honra",
+   "nota": "as formas latinas na 2.ª pessoa do singular (genérica) → «tu»; «conferre» → «tratar»."
+  },
+  {
+   "bloco": "secao 3 trecho 6",
+   "latim": "non solum bona terrae, verum etiam suis electoribus vitam conferebat",
+   "traducao": "conferia aos seus eleitores não só os bens da terra, mas também a vida",
+   "nota": "«electoribus» → «eleitores»; ver G."
+  },
+  {
+   "bloco": "secao 3 trecho 6",
+   "latim": "Non est putandus homo iste vel voto tentantis, ut quidam putaverunt, Dominum interrogasse",
+   "traducao": "Não se deve julgar que este homem ou interrogou o Senhor com o desejo de quem tenta, como alguns julgaram",
+   "nota": "«voto tentantis» → «com o desejo de quem tenta»."
+  },
+  {
+   "bloco": "secao 3 trecho 8",
+   "latim": "circa finem vero neque diminutionem prioris dilectionis consecutus est, sicut neque perfectionem suscepit",
+   "traducao": "quanto ao fim, porém, não obteve diminuição do amor anterior, assim como não recebeu a perfeição",
+   "nota": "«circa finem» → «quanto ao fim»."
+  },
+  {
+   "bloco": "secao 3 trecho 9",
+   "latim": "sed nihilominus quae in lege minus fuerat his qui perfecti esse desiderant ostendit",
+   "traducao": "mas mostra, contudo, aos que desejam ser perfeitos o que fora de menos na lei",
+   "nota": "«minus fuerat» → «fora de menos» (faltara); ver G."
+  },
+  {
+   "bloco": "secao 3 trecho 15",
+   "latim": "sed eis in necessariis uti, et in servitio hominis esse",
+   "traducao": "mas usar delas nas necessidades, e estar a serviço do homem",
+   "nota": "«in servitio hominis esse» → «estar a serviço do homem» (as riquezas)."
+  },
+  {
+   "bloco": "secao 3 trecho 16",
+   "latim": "et quasi excusando eis respondens, pro eo quod nihil eos habere concesserat",
+   "traducao": "e como que respondendo para os escusar, pelo fato de ter concedido que nada tivessem",
+   "nota": "«concesserat» → «tinha concedido»; a frase é obscura (ver G)."
+  },
+  {
+   "bloco": "secao 3 trecho 20",
+   "latim": "Domino inspirante. didicerunt",
+   "traducao": "por inspiração do Senhor, aprenderam",
+   "nota": "o ponto antes de «didicerunt» (minúscula) sai; a frase é lida como uma só («quia… didicerunt»)."
+  },
+  {
+   "bloco": "secao 3 trecho 20",
+   "latim": "Altiore autem sensu, facilius est Christum pati pro dilectoribus suis, quam dilectores saeculi ad Christum posse converti",
+   "traducao": "Em sentido mais elevado, porém, é mais fácil Cristo padecer pelos que o amam, do que os amadores do século poderem converter-se a Cristo",
+   "nota": "«dilectoribus» → «os que o amam»; «dilectores saeculi» → «amadores do século»."
+  },
+  {
+   "bloco": "secao 3 trecho 20",
+   "latim": "per aeum autem significat punctiones",
+   "traducao": "por agulha, porém, significa as picadas",
+   "nota": "«aeum» lido «acum» (Turim traz «acum»; o Tesseract traz «aeum»)."
+  },
+  {
+   "bloco": "secao 3 trecho 20",
+   "latim": "possibile est Deo vt a cupiditate et superbia",
+   "traducao": "possível a Deus que da cobiça e da soberba",
+   "nota": "«vt» lido «ut»."
+  },
+  {
+   "bloco": "secao 3 trecho 22",
+   "latim": "cum vero humana sapimus, impossibile",
+   "traducao": "quando, porém, sentimos as coisas humanas, impossível",
+   "nota": "«sapimus» → «sentimos»."
+  },
+  {
+   "bloco": "secao 3 trecho 22",
+   "latim": "Omnia enim possibilia svnt apud Deum",
+   "traducao": "Pois todas as coisas são possíveis para Deus",
+   "nota": "«svnt» lido «sunt»."
+  },
+  {
+   "bloco": "secao 3 trecho 22",
+   "latim": "Cum omnia dicit, entia subintelligas: peccatum non est ens: est enim res absque essentia et hypostasi peccatum",
+   "traducao": "Quando diz todas as coisas, subentendas os entes: o pecado não é ente: é, com efeito, o pecado uma coisa sem essência e hipóstase",
+   "nota": "«subintelligas» → «subentendas»; «hypostasi» → «hipóstase»."
+  },
+  {
+   "bloco": "secao 3 trecho 22",
+   "latim": "Numquid potest Deus non esse Deus? Hoc enim ridiculum",
+   "traducao": "Por acaso pode Deus não ser Deus? Isto, com efeito, ridículo",
+   "nota": "o bloco termina em «Hoc enim ridiculum», sem «est» (o Tesseract lê «ridiculum est»): não acrescentei o verbo; ver G."
+  }
+ ],
+ "erros_de_parma": [
+  {
+   "chave": "l411:1127:3741",
+   "bloco": "secao 1 trecho 2",
+   "parma": "Hierorolymam",
+   "le": "Hierosolymam",
+   "traducao": "não subiu, contudo, então a Jerusalém",
+   "nota": "«Hierorolymam» → «Hierosolymam» (D5): «Jerusalém»."
+  },
+  {
+   "chave": "l412:1033:709",
+   "bloco": null,
+   "parma": "62",
+   "le": "62",
+   "traducao": "liv. 4, cap. 62",
+   "nota": "«62» (D5, provável): o número fica como a edição dá; o Turim e o Vivès trazem o mesmo."
+  },
+  {
+   "chave": "l412:1401:3844",
+   "bloco": "secao 1 trecho 8",
+   "parma": "reduoit",
+   "le": "reducit",
+   "traducao": "logo reconduz o discurso à lei antiga",
+   "nota": "«reduoit» → «reducit» (D5, provável): «reconduz»."
+  },
+  {
+   "chave": "l412:1467:3447",
+   "bloco": "secao 1 trecho 8",
+   "parma": "desideris",
+   "le": "desideriis",
+   "traducao": "dos desejos e da ira",
+   "nota": "«desideris» → «desideriis» (D5, provável): «dos desejos»."
+  },
+  {
+   "chave": "l411:2095:2539",
+   "bloco": "secao 1 evangelho",
+   "parma": "cum",
+   "le": "eum",
+   "traducao": "e de novo se reúnem as multidões junto dele; e, como costumava",
+   "nota": "«cum» → «eum» (D5, provável; contexto «exiliens venit ad cum», Mc 10,50): o erro pertence à seção 8 (ainda não traduzida neste parcial); a ferramenta o atribui provisoriamente a este bloco por causa da forma «cum»; será registrado no bloco certo na entrega da seção 8."
+  },
+  {
+   "chave": "l412:910:1675",
+   "bloco": "secao 1 trecho 6",
+   "parma": "repondit",
+   "le": "respondit",
+   "traducao": "respondeu-lhes da própria lei",
+   "nota": "«repondit» → «respondit» (D5): «respondeu»."
+  }
+ ],
+ "exames": {
+  "secao 3 trecho 13: fórmula": "«Sequitur» aparece no latim em «Sequitur enim Dominum qui imitator ejus est» (Beda, cap. 40): é verbo («segue o Senhor quem é imitador dele»), e não a fórmula de ligação «Segue-se»; por isso o aviso conta 1 no latim e 0 como fórmula na tradução."
+ }
+}

@@ -1,0 +1,192 @@
+@capitulo 10 | Parma p. 395–402
+@parcial secoes 1-3
+@lingua pt-BR
+@original latim/mc10.txt (texto latino de trabalho, Parma, Etapa 1)
+@traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 3, 2026-12-24); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
+@conferencia segunda leitura com o latim, bloco a bloco, e verificação automática: revisao-traducao/mc10.json
+
+@secao 1 | Vulgata Mc 10,1-12 | atual Mc 10,1-12 | Parma p. 395 (Evangelho), p. 395–397 (comentário)
+@evangelho
+E, levantando-se dali, veio aos confins da Judeia, além do Jordão; e de novo se reúnem as multidões junto dele; e, como costumava, de novo as ensinava. E, aproximando-se os fariseus, interrogavam-no se é lícito ao marido repudiar a esposa, tentando-o. Ele, porém, respondendo, disse-lhes: Que vos ordenou Moisés? Eles disseram: Moisés permitiu escrever um libelo de repúdio e repudiar. Jesus, respondendo-lhes, disse: Por causa da dureza do vosso coração escreveu-vos este preceito. Mas desde o princípio da criação, Deus os fez homem e mulher. Por isso deixará o homem o seu pai e a sua mãe, e se unirá à sua esposa, e serão dois numa só carne. Assim, já não são dois, mas uma só carne. O que, pois, Deus uniu, o homem não o separe. E em casa, de novo os seus discípulos o interrogaram sobre o mesmo. E disse-lhes: Quem quer que repudiar a sua esposa e tomar outra, comete adultério contra ela; e se a esposa repudiar o seu marido e casar com outro, comete adultério.
+
+@trecho Beda | cap. 40 sobre Marcos, no início
+Até aqui Marcos narrou do Senhor o que fez e ensinou na Galileia; aqui começa a narrar o que fez e ensinou na Judeia, ou o que padeceu: e primeiro, de fato, além do Jordão, ao oriente; e é isto que se diz: E, levantando-se dali, veio aos confins da Judeia, além do Jordão. Depois também junto ao Jordão, quando veio a Jericó, a Betânia e a Jerusalém. E embora toda a província dos judeus se tenha chamado Judeia em geral, em distinção das outras nações, mais especialmente, contudo, a sua região meridional se chamava Judeia, em distinção da Samaria, da Galileia, da Decápolis e das demais regiões da mesma província.
+
+@trecho Teofilato | Mc 10, no início do Comentário
+Visita, porém, a região da Judeia, que muitas vezes tinha deixado por causa da inveja dos judeus: porque nela haveria de ser a paixão: não subiu, contudo, então a Jerusalém, mas aos confins da Judeia, para que as multidões não maliciosas aproveitassem: Jerusalém, com efeito, era operadora de toda iniquidade, por causa da malícia dos judeus: por isso se segue: E de novo se reúnem as multidões junto dele: e, como costumava, de novo as ensinava.
+
+@trecho Beda | cap. 40, pouco depois do início
+Deve-se notar a distância dos ânimos entre as multidões e os fariseus: estas reúnem-se para serem ensinadas, e para que os seus enfermos sejam curados, como Mateus recorda; aqueles aproximam-se para enganar o Salvador tentando-o: por isso se segue: E, aproximando-se os fariseus, interrogavam-no se é lícito ao marido repudiar a esposa, tentando-o.
+
+@trecho Teofilato | cap. 10, perto do início do Comentário
+Aproximam-se, de fato, sem o deixar, para que as multidões não cressem nele; mas, aproximando-se continuamente, julgavam levá-lo à dúvida, e confundi-lo com perguntas. Propuseram-lhe, porém, uma questão que tem precipício de ambos os lados: para que, se dissesse que é lícito ao marido repudiar a esposa, ou que não é lícito, o acusassem, contradizendo-o a partir das doutrinas de Moisés. Cristo, pois, a própria Sabedoria, respondeu-lhes com uma resposta que fugia dos laços deles.
+
+@trecho Crisóstomo | hom. 63 sobre Mateus, um tanto depois do início
+Interrogado, com efeito, se é lícito, não respondeu logo, Não é lícito, para que não se tumultuassem; mas primeiro quis que respondessem a sentença da lei, para que o que convinha que ele dissesse, isto o respondessem eles: por isso se segue: Ele, porém, respondendo, disse: Que vos ordenou Moisés? Segue-se: Eles disseram: Moisés permitiu escrever um libelo de repúdio e repudiar. Apresentam, de fato, que Moisés disse isto, ou por causa da interrogação do Salvador, ou querendo incitar contra ele a multidão dos varões. Com efeito, isto era indiferente aos judeus, e todos o praticavam como coisa permitida pela lei.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 4, cap. 62
+Nada importa, porém, para a verdade do fato, se ao Senhor, que proibia a separação e firmava a sua sentença sobre a lei, as próprias multidões, como Mateus narra, levantaram a questão do libelo de repúdio permitido a eles pelo mesmo Moisés, ou se isto, de fato, lhe responderam, a ele que as interrogava sobre o preceito de Moisés, como Marcos aqui diz: pois a vontade dele também se dispunha de modo a não lhes dar a razão por que Moisés o permitiu, senão depois de eles mesmos o terem lembrado. Como, pois, a vontade dos que falam, a quem devem servir as palavras, foi mostrada por ambos os evangelistas, nada importa já, embora tenha sido diverso entre os dois o modo de narrar. Pode também entender-se isto: que, como diz Marcos, interrogando-o eles primeiro sobre repudiar a esposa, o Senhor, por sua vez, interrogou o que lhes ordenou Moisés; e, tendo eles respondido que Moisés permitiu escrever um libelo de repúdio e repudiar, respondeu-lhes da própria lei dada por Moisés, de que modo Deus instituiu o matrimônio do varão e da mulher, dizendo o que Mateus põe; ouvido o qual, eles repetiram o que lhe tinham respondido quando ele primeiro os interrogava, dizendo: Que ordenou, pois, Moisés?
+
+@trecho Agostinho | Contra Fausto, liv. 19, cap. 26
+Não queriam, porém, que a esposa fosse repudiada pelo marido, aquele que interpôs esta demora, para que o ânimo precipitado ao dissídio, detido pela redação do libelo, desistisse, sobretudo porque, como afirmam, entre os hebreus não era lícito a ninguém escrever letras hebraicas, senão só aos escribas. A estes, pois, que convinha serem prudentes intérpretes da lei e justos dissuasores do dissídio, a lei quis enviar aquele a quem mandou dar o libelo de repúdio, se repudiasse a esposa. Não podia, com efeito, escrever-se-lhe o libelo, senão por eles, os quais, por esta ocasião e necessidade que vinha de certo modo às suas mãos, com bom conselho o dirigissem, e, agindo pacificamente entre ele e a esposa, lhes persuadissem a dileção e a concórdia. Mas se interviesse tamanho ódio que não pudesse ser extinto e emendado, então sem dúvida se escreveria o libelo: porque em vão não repudiaria aquela a quem tivesse odiado a tal ponto que por nenhuma persuasão dos prudentes fosse chamado de volta à caridade devida ao matrimônio: por isso se acrescenta: Jesus, respondendo-lhes, disse: Por causa da dureza do vosso coração escreveu-vos este preceito. Grande era, com efeito, a dureza, que nem pela interposição do libelo, onde se dava lugar aos justos e prudentes para dissuadir, podia ser dissolvida ou dobrada para receber ou chamar de volta a caridade do matrimônio.
+
+@trecho Crisóstomo
+Ou então diz-se, Por causa da dureza do vosso coração, porque, se a alma tiver sido purificada dos desejos e da ira: é possível suportar a mulher péssima. Multiplicadas, porém, na alma as paixões ditas, muitos males sobrevirão a respeito do conúbio odioso. Assim, pois, livra Moisés, que dera a lei, da acusação deles, e volta tudo sobre a cabeça deles. Mas porque era grave o que foi dito, logo reconduz o discurso à lei antiga, dizendo: Mas desde o princípio da criação, Deus os fez homem e mulher.
+
+@trecho Beda | cap. 40, sobre: Homem e mulher
+Não disse, Homem e mulheres, como se procurava do repúdio das primeiras; mas Homem e mulher, para que fossem ligados pelo consórcio de um só cônjuge.
+
+@trecho Crisóstomo | hom. 63 sobre Mateus, sobre: “Serão dois numa só carne”
+Se tivesse querido, porém, repudiar esta e introduzir outra, teria criado muitas mulheres. Nem só uniu Deus a mulher ao homem; mas mandou também deixar os pais e aderir à mulher: por isso se segue: E disse, a saber, Deus por Adão: Por isso deixará o homem o seu pai e a sua mãe, e se unirá à sua esposa: mostrando, pelo próprio modo de falar, a inseparabilidade do matrimônio, porque diz, Unir-se-á.
+
+@trecho Beda | sobre: Unir-se-á à esposa
+E semelhantemente porque diz, Unir-se-á à sua esposa, e não às esposas.
+
+@ligacao
+Segue-se: E serão dois numa só carne.
+
+@trecho Crisóstomo | hom. 63, no lugar citado
+Isto é, feitos de uma só raiz, convirão num só corpo.
+
+@ligacao
+Segue-se: Assim, já não são dois, mas uma só carne.
+
+@trecho Beda | cap. 40
+O primeiro das núpcias, pois, é que de duas se faça uma só carne. A castidade unida ao espírito torna-se um só espírito.
+
+@trecho Crisóstomo | hom. 63 sobre Mateus, no mesmo lugar
+Depois, fazendo este terrível argumento, não disse, Não separeis, mas concluiu: O que, pois, Deus uniu: o homem não o separe.
+
+@trecho Agostinho | Contra Fausto, liv. 19, cap. 29
+Eis que os judeus são convencidos pelos livros de Moisés de que não se deve repudiar a esposa, eles que julgavam fazê-lo, quando repudiavam, segundo a vontade da lei de Moisés. Semelhantemente, também daqui conhecemos, pelo testemunho do próprio Cristo, que Deus fez e uniu o varão e a mulher; o que os maniqueus, negando, são condenados, resistindo já não aos livros de Moisés, mas ao Evangelho de Cristo.
+
+@trecho Beda | cap. 40
+O que, pois, Deus uniu, fazendo uma só carne do varão e da mulher, isto o homem não pode separar, mas só Deus. O homem separa quando, pelo desejo de uma segunda esposa, repudiamos a primeira; Deus separa quando, de comum acordo, pelo serviço de Deus, temos esposas como quem não as tem.
+
+@trecho Crisóstomo
+Se, porém, os dois que Deus uniu não devem ser separados; muito mais não convém separar dele a Igreja, que Deus uniu a Cristo.
+
+@trecho Teofilato | Mc 10, sobre: E em casa
+Porque, porém, os discípulos se escandalizavam, como se pelo que foi dito não lhes tivesse sido plenamente satisfeito, ou por isso o interrogam de novo: por isso se segue: E em casa, de novo os seus discípulos o interrogaram sobre o mesmo.
+
+@trecho Jerônimo | no início do Comentário ao cap. 10
+Uma segunda interrogação foi de novo feita pelos apóstolos: porque sobre a mesma coisa, sobre a qual os fariseus o interrogaram, isto é, sobre o estado conjugal: e isto diz propriamente Marcos.
+
+@trecho Glosa
+Repetida, com efeito, a sentença do Verbo, não causa fastio, mas fome e sede: por isso “os que me comem, ainda terão fome: e os que me bebem, ainda terão sede:” Eclo 24. As palavras melifluas da sabedoria, com efeito, provadas, dão aos que as amam um sabor multiforme: por isso o Senhor instrui de novo os discípulos: pois se segue: E disse-lhes: Quem quer que repudiar a sua esposa e tomar outra, comete adultério contra ela.
+
+@trecho Crisóstomo
+Chama adultério o não estar junto com a sua: não é, com efeito, sua a que recebeu, abandonada a primeira; e por isso comete adultério contra ela, isto é, contra a segunda que introduz. O mesmo é, porém, da mulher: por isso se segue: E se a esposa repudiar o seu marido e casar com outro, comete adultério. Não pode, com efeito, unir-se a outro como a marido próprio, se abandona o próprio. E de fato a lei proibiu o adultério manifesto; mas o Salvador este, não manifesto, nem conhecido por todos, contrário, porém, à natureza.
+
+@trecho Beda | cap. 40, sobre: Quem quer que repudiar
+No Mateus, porém, cap. 19, está escrito mais plenamente: “Quem quer que repudiar a sua esposa, a não ser por fornicação.” Uma só é, pois, a causa carnal, a fornicação; uma só a espiritual, o temor de Deus, para que a esposa seja repudiada, como se lê que muitos o fizeram por causa da religião. Nenhuma causa, porém, está prescrita pela lei de Deus, para que, vivendo aquela que foi deixada, se leve outra.
+
+@trecho Crisóstomo
+O que, porém, Mateus diz, que disse estas palavras aos fariseus, e Marcos, porém, aos discípulos, não é contrário: acontece, com efeito, que estas coisas foram ditas tanto a estes como àqueles.
+
+@secao 2 | Vulgata Mc 10,13-16 | atual Mc 10,13-16 | Parma p. 395 (Evangelho), p. 397 (comentário)
+@evangelho
+E ofereciam-lhe meninos, para que os tocasse. Os discípulos, porém, ameaçavam os que os ofereciam. Vendo-os, Jesus levou-o a mal, e disse-lhes: Deixai vir a mim os meninos, e não os proibais: pois dos tais é o reino de Deus. Em verdade vos digo: quem quer que não tiver recebido o reino de Deus como um menino, não entrará nele. E, abraçando-os, e impondo as mãos sobre eles, abençoava-os.
+
+@trecho Teofilato | Mc 10, sobre: E trouxeram
+Mostrada acima a iniquidade dos fariseus que tentavam a Cristo, mostra-se agora a muita fé das multidões, que julgavam que Cristo abençoava os meninos que lhe ofereciam apenas com a imposição das mãos: por isso se diz: E ofereciam-lhe meninos, para que os tocasse.
+
+@trecho Crisóstomo | hom. 63 sobre Mateus
+Mas os discípulos proibiam os que ofereciam, por causa da dignidade de Cristo; e é isto que se acrescenta: Os discípulos, porém, ameaçavam os que os ofereciam. O Salvador, porém, ensinando os discípulos a ter sentimentos moderados e a calcar o orgulho mundano, toma meninos, e anuncia-lhes o reino de Deus: por isso se segue: E disse-lhes: Deixai vir a mim os meninos, e não os proibais.
+
+@trecho Orígenes | tratado 7 sobre Mateus, antes do fim
+Se, pois, algum dos que professam a doutrina eclesiástica vir alguém oferecendo alguns loucos do mundo, e ignóbeis e fracos, que por isso foram chamados meninos e crianças, não proíba, como quem age sem juízo, aquele que oferece tais ao Salvador. Depois disto exorta os seus discípulos, já constituídos varões, a condescender com as utilidades dos meninos, para que se façam aos meninos como meninos, para ganhar meninos. Pois também ele mesmo, sendo na forma de Deus, humilhando-se, fez-se menino: por isso acrescenta: Pois dos tais é o reino de Deus.
+
+@trecho Crisóstomo | hom. 63, no mesmo lugar
+Com efeito, a alma do menino é pura de todas as paixões; por isso convém que façamos de vontade estas coisas que os meninos têm por natureza.
+
+@trecho Teofilato | sobre: Dos tais é o reino dos céus
+Por isso não disse, Destes é o reino de Deus, mas Dos tais, a saber, dos que têm, por esforço e trabalho, a inocência e a simplicidade que os meninos têm por natureza. O menino, com efeito, não odeia, nem opera algo com malícia, nem, batido pela mãe, se afasta: mas, ainda que ela o vista com vestes vis, prefere-as às vestes régias, assim também aquele que vive segundo a virtude da Igreja sua mãe, nada prefere a esta, nem sequer a volúpia, rainha de muitos: por isso também o Senhor acrescenta: Em verdade vos digo: Quem quer que não tiver recebido o reino de Deus como um menino, não entrará nele.
+
+@trecho Beda | cap. 40
+Isto é, se não tiverdes tal inocência e pureza de ânimo como tem o menino, não podereis entrar no reino dos céus. De outro modo. Somos mandados a receber o reino de Deus, isto é, a doutrina do Evangelho, como um menino: porque, assim como o menino, ao aprender, não contradiz os doutores, nem compõe razões e palavras resistindo-lhes; mas recebe fielmente o que ensinam, e obedece com temor, e aprende, assim também nós devemos receber a Palavra do Senhor, obedecendo simplesmente e sem nenhuma contradição.
+
+@ligacao
+Segue-se: E, abraçando-os, e impondo as mãos sobre eles, abençoava-os.
+
+@trecho Crisóstomo
+Bem, porém, os abraça para a bênção, como que elevando-os ao seu próprio seio, tornando-se propício à sua criatura que caíra dele desde o início, e dividida. Impõe, porém, as mãos aos meninos, ensinando a operação do poder divino. E de fato impõe as mãos segundo o costume dos outros; mas não opera segundo o costume: sendo Deus, com efeito, guardava o modo humano como quem se fez verdadeiro homem.
+
+@trecho Beda | no mesmo lugar, sobre: E, abraçando-os
+Abraçando-os, abençoou também os meninos, para significar que os humildes de espírito são dignos da sua bênção, e da graça e dileção.
+
+@secao 3 | Vulgata Mc 10,17-27 | atual Mc 10,17-27 | Parma p. 395 (Evangelho), p. 397–399 (comentário)
+@evangelho
+E, tendo ele saído para o caminho, correndo um, de joelhos diante dele, rogava-lhe, dizendo: Bom Mestre, que farei para alcançar a vida eterna? Jesus, porém, disse-lhe: Por que me chamas bom? Ninguém é bom, senão um só, Deus. Conheces os preceitos? Não adulteres, não mates, não furtes, não digas falso testemunho, não faças fraude: honra teu pai e tua mãe. Ele, respondendo, disse-lhe: Mestre, todas estas coisas observei desde a minha juventude. Jesus, porém, fitando-o, amou-o, e disse-lhe: Uma coisa te falta. Vai, vende tudo o que tens, e dá aos pobres, e terás um tesouro no céu; e vem, segue-me. Ele, contristado com a palavra, foi-se embora triste: pois tinha muitas posses. E Jesus, olhando em redor, disse aos seus discípulos: Quão dificilmente os que têm dinheiro entrarão no reino de Deus! Os discípulos, porém, estupefaziam-se com as suas palavras. Mas Jesus, de novo respondendo, disse-lhes: Filhinhos, quão difícil é entrar no reino de Deus aos que confiam no dinheiro! É mais fácil um camelo passar pelo buraco de uma agulha, do que um rico entrar no reino de Deus. Eles admiravam-se ainda mais, dizendo entre si: E quem pode salvar-se? E Jesus, fitando-os, disse: Para os homens é impossível, mas não para Deus; pois todas as coisas são possíveis para Deus.
+
+@trecho Beda | cap. 40, sobre: Quando tinha entrado
+Um certo homem ouvira do Senhor que só os que querem ser semelhantes aos meninos são dignos da entrada do reino dos céus, e por isso pede que lhe sejam expostos, não em parábolas, mas abertamente, por que méritos de obras possa alcançar a vida eterna: por isso se diz: E, tendo ele saído para o caminho, correndo um certo, de joelhos diante dele, rogava-lhe, dizendo: Bom Mestre, que farei para alcançar a vida eterna?
+
+@trecho Teofilato | sobre: Que fazendo alcançarei a vida eterna?
+Admiro-me deste jovem que, aproximando-se de Cristo todos os outros por causa de enfermidades, este pede a posse da vida eterna, sendo maligna a paixão da avareza, por causa da qual depois se contristou.
+
+@trecho Crisóstomo | hom. 64 sobre Mateus
+Porque, porém, tinha-se aproximado de Cristo como de um homem, e de um dos doutores dos judeus; Cristo, como homem, respondeu-lhe: por isso se segue: Jesus, porém, disse-lhe: Por que me chamas bom? Ninguém é bom, senão um só, Deus. Dizendo isto, porém, não exclui os homens da bondade, mas da comparação com a bondade divina.
+
+@trecho Beda | cap. 40, sobre o passo: Ninguém é bom
+Um só Deus bom, porém, não se deve entender só o Pai, mas também o Filho, que diz em Jo 10: “Eu sou o bom pastor;” mas também o Espírito Santo, porque se diz em Lc 11: “O Pai do céu dará o Espírito bom aos que lho pedem.” A mesma única e indivisa Trindade, Pai, Filho e Espírito Santo, é o único e um só Deus bom. Não nega, pois, o Senhor que é bom, mas significa que é Deus; não que ele não seja mestre bom, mas atesta que nenhum mestre sem Deus é bom.
+
+@trecho Teofilato | sobre: Vai, e vende tudo o que tens
+Quis, pois, o Senhor, com estas palavras, elevar a mente do jovem, para que o conhecesse como Deus. Mas também outra coisa insinua nestas palavras: que, quando deves tratar com alguém, não trates com ele adulando, mas olha a raiz da bondade e a fonte, Deus, e presta-lhe honra.
+
+@trecho Beda | cap. 40, sobre: Conheces os preceitos
+Deve-se notar, porém, que a justiça da lei, guardada no seu tempo, conferia aos seus eleitores não só os bens da terra, mas também a vida: por isso o Senhor disse em seguida ao que perguntava sobre a vida eterna: Conheces os preceitos? Não adulteres, não mates, etc. Esta é, com efeito, a inocência pueril, que nos é proposta para ser imitada, se queremos entrar no reino de Deus: por isso se segue: Ele, respondendo, disse: Mestre, todas estas coisas observei desde a minha juventude. Não se deve julgar que este homem ou interrogou o Senhor com o desejo de quem tenta, como alguns julgaram, ou mentiu sobre a sua vida; mas simplesmente confessou como vivera: o que se evidencia do que se acrescenta: Jesus, porém, fitando-o, amou-o, e disse-lhe. Se fosse tido réu da culpa ou de mentira ou de simulação, de modo algum se diria que Jesus, tendo perscrutado os arcanos do seu coração, o amou.
+
+@trecho Orígenes | sobre Mateus (tratado 8, antes do meio)
+Nisto, com efeito, que o amou ou o beijou, parece ter confirmado a profissão daquele que disse ter cumprido todas essas coisas. Pois, fixando nele a mente, viu um homem que confessava com boa consciência.
+
+@trecho Crisóstomo
+É digno, contudo, indagar de que modo amou este, que não o tinha seguido. Isto é dizer que, quanto ao primeiro, era digno de amor, porque observava as coisas da lei desde a juventude; quanto ao fim, porém, não obteve diminuição do amor anterior, assim como não recebeu a perfeição. Ainda que, com efeito, não tivesse excedido a medida humana, não seguindo a perfeição de Cristo; contudo não era réu de nenhum crime, observando a lei segundo a possibilidade do homem; e nesta observância Cristo o amou.
+
+@trecho Beda | cap. 40, sobre: Todas estas coisas observei desde a minha juventude
+Ama, com efeito, o Senhor os que guardam os mandamentos da lei, embora menores; mas mostra, contudo, aos que desejam ser perfeitos o que fora de menos na lei: porque não veio dissolver a lei, mas cumpri-la: por isso se segue: E disse: Uma coisa te falta. Vai, vende tudo o que tens, e dá aos pobres, e terás um tesouro no céu, e vem, segue-me. Quem quer, com efeito, que queira ser perfeito, deve vender o que tem, não em parte, como fizeram Ananias e Safira, mas tudo.
+
+@trecho Teofilato | no lugar citado
+E, depois de ter vendido, dar aos pobres, e não aos histriões e luxuriosos.
+
+@trecho Crisóstomo | hom. 6 sobre Mateus, entre o início e o meio
+Bem, porém, não fez menção da vida eterna, mas do tesouro, dizendo: E terás tesouros no céu. Porque, com efeito, o discurso era sobre dinheiro e sobre a renúncia de tudo, mostra que restitui mais do que o que mandou deixar, quanto é maior o céu do que a terra.
+
+@trecho Teofilato | como acima
+Mas porque muitos são os pobres não humildes, mas ébrios, ou que têm alguma outra malícia; por isso diz: E vem, segue-me.
+
+@trecho Beda | cap. 40, no mesmo lugar
+Segue, com efeito, o Senhor quem é imitador dele, e caminha pelos seus passos.
+
+@ligacao
+Segue-se: Ele, contristado com a palavra, foi-se embora triste.
+
+@trecho Crisóstomo | hom. 64 sobre Mateus, antes do meio
+E o Evangelista acrescenta a causa da tristeza, dizendo: Pois tinha muitas posses. Não são, com efeito, afetados do mesmo modo os que têm pouco e os que têm muito. O acréscimo, com efeito, das riquezas adquiridas acende maior chama de cobiça.
+
+@ligacao
+Segue-se: E Jesus, olhando em redor, disse aos seus discípulos: Quão dificilmente os que têm dinheiro entrarão no reino de Deus
+
+@trecho Teofilato | sobre: É difícil que os ricos entrem
+Não diz isto porque as riquezas sejam más, mas os que as têm para guardá-las: convém, com efeito, não tê-las, isto é, retê-las e guardá-las, mas usar delas nas necessidades, e estar a serviço do homem.
+
+@trecho Crisóstomo | hom. 64 sobre Mateus
+Disse, porém, isto o Senhor aos discípulos, que eram pobres e nada possuíam, ensinando-os a não se envergonhar da penúria; e como que respondendo para os escusar, pelo fato de ter concedido que nada tivessem. Segue-se: Os discípulos, porém, estupefizeram-se com as suas palavras. É manifesto, com efeito, que, sendo pobres, sofriam pela salvação dos outros.
+
+@trecho Beda | no mesmo lugar
+Mas porque entre ter dinheiro e amá-lo há muita distância: por isso também Salomão, Ecl 5, não disse, Quem tem, mas “Quem ama as riquezas, não colhe fruto delas:” por isso o Senhor, estupefatos os discípulos, expõe as palavras da sentença anterior: por isso se segue: Mas Jesus, de novo respondendo, disse-lhes: Filhinhos, quão difícil é entrar no reino de Deus aos que confiam no dinheiro? Onde se deve notar que não disse, quão impossível é; mas Quão difícil é: o que, com efeito, é impossível, não pode de modo algum fazer-se; o que é difícil, pode-se com trabalho.
+
+@trecho Crisóstomo | hom. 64 sobre Mateus
+Ou então, dizendo difícil, mostra que é impossível, e não simplesmente, mas com certa intenção; e mostra-o com um exemplo, dizendo: É mais fácil um camelo passar pelo buraco de uma agulha do que um rico entrar no reino de Deus.
+
+@trecho Teofilato | Mc 10, sobre o passo: É mais fácil
+Por camelo, de fato, convém entender ou o próprio animal, ou aquela corda grossa de que se servem as naves grandes.
+
+@trecho Beda | cap. 40 sobre Marcos
+Como, pois, tanto no Evangelho Mateus e José, como no Antigo Testamento muitíssimos ricos entraram no reino de Deus? A não ser, porventura, porque, por inspiração do Senhor, aprenderam ou a ter as riquezas por nada ou a deixá-las de todo. Em sentido mais elevado, porém, é mais fácil Cristo padecer pelos que o amam, do que os amadores do século poderem converter-se a Cristo. Pelo nome de camelo, com efeito, quis ser entendido porque tomou sobre si os fardos da nossa fraqueza: por agulha, porém, significa as picadas, isto é, as dores recebidas na paixão. O buraco de uma agulha, pois, diz as angústias da paixão, porque se dignou, de certo modo, remendar como que as vestes rasgadas da nossa natureza. Segue-se: Eles admiravam-se ainda mais, dizendo entre si: E quem pode salvar-se? Embora seja incomparavelmente maior a multidão dos pobres, que, perdidos os ricos, pode salvar-se; entenderam, contudo, que todos os que amam as riquezas, ainda que não possam alcançá-las, são contados no número dos ricos. Segue-se: E Jesus, fitando-os, disse: Para os homens é impossível; mas não para Deus. O que não se deve entender como se os cobiçosos e soberbos fossem entrar no reino dos céus com a cobiça e a soberba: mas é possível a Deus que da cobiça e da soberba se convertam à caridade e à humildade.
+
+@trecho Crisóstomo | hom. 64, como acima, pouco antes do meio
+Por isso, porém, disse que isto é obra de Deus, para mostrar que é preciso muita graça àquele que para isto é dirigido por Deus: daí se mostra que não é pequena a recompensa para os ricos que querem seguir a filosofia de Cristo.
+
+@trecho Teofilato | sobre o passo: Para os homens é impossível
+Ou então deve-se entender o que diz, Para os homens é impossível, mas não para Deus, porque, quando ouvimos a Deus, isto se faz possível; quando, porém, sentimos as coisas humanas, impossível. Segue-se: Pois todas as coisas são possíveis para Deus. Quando diz todas as coisas, subentendas os entes: o pecado não é ente: é, com efeito, o pecado uma coisa sem essência e hipóstase. Ou de outro modo. O pecado não é do poder, mas da fraqueza; e por isso o pecado, assim como a fraqueza, é impossível para Deus. Mas por acaso pode Deus fazer que o que foi feito não tenha sido feito? A isto se responde que Deus é a suma verdade; fazer, porém, que o que foi feito não tenha sido feito, é falso. De que modo, pois, a verdade fará o falso? Destruirá, portanto, primeiro a própria natureza, como dizem alguns. Por acaso pode Deus não ser Deus? Isto, com efeito, ridículo
