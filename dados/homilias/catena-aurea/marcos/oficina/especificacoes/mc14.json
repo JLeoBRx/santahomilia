@@ -90,9 +90,87 @@
    "latim": "gratia enim et non meritis salvati sumus a Deo",
    "traducao": "pela graça, com efeito, e não pelos méritos fomos salvos por Deus",
    "nota": "falta pontuação antes de «gratia»; entra «:» depois de «deu-lhes»; ver G."
+  },
+  {
+   "bloco": "secao 7 trecho 18",
+   "latim": "Et si oportuoerit me simul commori tibi",
+   "traducao": "Ainda que me seja necessário morrer junto contigo",
+   "nota": "«oportuoerit» lido «oportuerit»; nenhuma testemunha foi achada com esta forma; ver G."
+  },
+  {
+   "bloco": "secao 7 trecho 15",
+   "latim": "negaturuss es",
+   "traducao": "hás de negar-me três vezes",
+   "nota": "D5, certo: «negaturuss» → «negaturus» (Vivès e Turim «negaturus»)."
+  },
+  {
+   "bloco": "secao 8 evangelho",
+   "latim": "et coepit pavere et laederet Et ait illis",
+   "traducao": "e começou a ter pavor e a angustiar-se. E disse-lhes",
+   "nota": "«laederet» lido «taedere»: o Arquivo e o Tesseract trazem «laederet»; o Vivès traz «taedere» na citação de Teofilato («Et coepit pavere et taedere»); o ponto entra antes de «Et» (maiúscula); ver G."
+  },
+  {
+   "bloco": "secao 8 trecho 3",
+   "latim": "hic donc orem",
+   "traducao": "enquanto eu oro",
+   "nota": "D5, certo: «donc» → «donec» (Vivès e Turim «donec»)."
+  },
+  {
+   "bloco": "secao 8 evangelho",
+   "latim": "procidi super terram",
+   "traducao": "prostrou-se sobre a terra",
+   "nota": "D5, certo: «procidi» → «procidit» (Turim «procidit»)."
+  },
+  {
+   "bloco": "secao 8 trecho 10",
+   "latim": "SI moritur mors me non moriente",
+   "traducao": "Se morre a morte, não morrendo eu segundo a carne",
+   "nota": "«SI» lido «Si»: o Arquivo e o Turim trazem «Si», o Tesseract «SI»; ver G."
+  },
+  {
+   "bloco": "secao 8 trecho 9",
+   "latim": "in quo salis ostendit",
+   "traducao": "no que mostra bastante",
+   "nota": "«salis» lido «satis»: o Arquivo e o Tesseract trazem «salis»; ver G."
+  },
+  {
+   "bloco": "secao 8 trecho 9",
+   "latim": "se illam tristis personam in persona sui corporis",
+   "traducao": "aquela pessoa triste na pessoa do seu corpo",
+   "nota": "«tristis personam» fica como está (Turim e Tesseract trazem a mesma forma); o sentido é obscuro; ver G."
+  },
+  {
+   "bloco": "secao 8 trecho 4",
+   "latim": "pavere et taedere et contristar, naturaliter",
+   "traducao": "ter pavor, angustiar-se e entristecer-se, naturalmente",
+   "nota": "«contristar» lido «contristari»: o Vivès traz «contristari», o Tesseract «contristar»; ver G."
   }
  ],
  "erros_de_parma": [
+  {
+   "chave": "l441:1126:1100",
+   "bloco": "secao 7 trecho 15",
+   "parma": "negaturuss",
+   "le": "negaturus",
+   "traducao": "hás de negar-me três vezes",
+   "nota": "«negaturuss» → «negaturus» (D5, certo; Vivès e Turim «negaturus»): «antes que o galo dê a voz duas vezes, hás de negar-me três vezes»."
+  },
+  {
+   "chave": "l441:451:3635",
+   "bloco": "secao 8 trecho 3",
+   "parma": "donc",
+   "le": "donec",
+   "traducao": "Sentai-vos aqui enquanto eu oro",
+   "nota": "«donc» → «donec» (D5, certo; Vivès e Turim «donec»): «Sentai-vos aqui enquanto eu oro»."
+  },
+  {
+   "chave": "l435:1235:3324",
+   "bloco": "secao 8 evangelho",
+   "parma": "procidi",
+   "le": "procidit",
+   "traducao": "prostrou-se sobre a terra",
+   "nota": "«procidi» → «procidit» (D5, certo; Turim «procidit»): «prostrou-se sobre a terra»."
+  },
   {
    "chave": "l438:2720:1731",
    "bloco": "secao 4 trecho 14",

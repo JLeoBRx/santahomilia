@@ -1,5 +1,5 @@
 @capitulo 14 | Parma p. 419–429
-@parcial secoes 1-6
+@parcial secoes 1-8
 @lingua pt-BR
 @original latim/mc14.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 4, 2026-12-24); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
@@ -289,3 +289,134 @@ Ou de outro modo. Que a videira, ou a vinha do Senhor, foi chamada a sinagoga, o
 
 @trecho Jerônimo | no mesmo lugar
 Deve-se considerar, porém, que aqui o Senhor muda só o sacrifício, mas não muda o tempo, para que nós nunca façamos a ceia do Senhor antes da décima quarta lua. Quem faz na décima quarta a ressurreição, na undécima lua fará a ceia do Senhor; o que nunca foi feito no testamento antigo nem no novo.
+
+@secao 7 | Vulgata Mc 14,26-31 | atual Mc 14,26-31 | Parma p. 419 (Evangelho), p. 424–425 (comentário)
+@evangelho
+E, cantado o hino, saíram para o monte das Oliveiras. E Jesus lhes disse: Todos vos escandalizareis em mim nesta noite: porque está escrito: Ferirei o pastor, e as ovelhas se dispersarão. Mas, depois que eu tiver ressuscitado, preceder-vos-ei na Galileia. Pedro, porém, disse-lhe: Ainda que todos se tenham escandalizado, não eu. E Jesus lhe disse: Em verdade te digo que tu, hoje, nesta noite, antes que o galo dê a voz duas vezes, hás de negar-me três vezes. Ele, porém, falava ainda mais: Ainda que me seja necessário morrer junto contigo, não te negarei. Do mesmo modo, porém, todos diziam também.
+
+@trecho Hilário
+Assim como deram graças antes de beberem, assim também dão graças depois de terem bebido: por isso se diz: E, cantado o hino, saíram para o monte das Oliveiras: para que aprendas a render ações de graças tanto antes como depois da comida.
+
+@trecho Jerônimo
+Hino, com efeito, diz o louvor do Senhor, como está no Sl 21: “Comerão os pobres e serão saciados, e louvarão ao Senhor os que o buscam: e adoraram e comeram todos os gordos da terra.”
+
+@trecho Teofilato | sobre: E, cantado o hino
+Mostra também aqui, ao mesmo tempo, que lhe era digno de ser abraçado morrer por nós: porque, quando ia ser entregue, se dignou louvar a Deus. Ensina-nos também, quando caímos em angústias pela salvação de muitos, a não nos entristecermos, mas a dar graças a Deus, que na nossa tribulação opera a salvação de muitos.
+
+@trecho Beda | no mesmo lugar
+Pode também entender-se aquele hino que o Senhor, segundo João, cantava dando graças ao Pai; no qual rogava, de olhos levantados para o alto, por si mesmo, pelos discípulos e por aqueles que haviam de crer pela palavra deles.
+
+@trecho Teofilato | sobre: Saíram para o monte
+Saiu, porém, para o monte, para que, vindo a ele, que estava solitário, o prendessem sem tumulto. Se, com efeito, tivessem vindo quando permanecia na cidade, porventura a multidão do povo teria sido perturbada; e então os inimigos pareceriam, manifestamente, aproveitando a ocasião, matá-lo justamente como quem agita o povo.
+
+@trecho Beda | no mesmo lugar
+Belamente também o Senhor leva os discípulos, imbuídos dos sacramentos, ao monte das Oliveiras, para designar tipicamente que nós, pela recepção dos sacramentos, devemos subir aos dons mais altos das virtudes e aos carismas do Espírito Santo, com os quais sejamos ungidos no coração.
+
+@trecho Jerônimo
+No monte das Oliveiras também Jesus é preso, donde sobe aos céus; para que saibamos que subimos aos céus dali de onde vigiamos e oramos, e somos atados, e não resistimos na terra.
+
+@trecho Beda | no lugar citado
+O Senhor prediz, porém, aos discípulos o que hão de padecer; para que, quando tiverem padecido, não desesperem da salvação, mas, fazendo penitência, sejam libertados: por isso se segue: E Jesus lhes disse: Todos vos escandalizareis em mim nesta noite.
+
+@trecho Jerônimo | sobre: Todos vos escandalizareis
+Todos, de fato, caem, mas nem todos jazem. Porventura, com efeito, o que dorme não tornará a levantar-se? É carnal cair, mas é diabólico jazer.
+
+@trecho Teofilato | no lugar citado
+Permitiu, porém, o Senhor que caíssem, para que não confiem em si mesmos; e para que não parecesse que o que predissera o predissera por algum argumento aparente, introduz o testemunho do profeta Zacarias: por isso se segue: Ferirei o pastor, e as ovelhas do rebanho se dispersarão.
+
+@trecho Beda | sobre: Ferirei o pastor
+Isto está escrito com outras palavras no profeta Zacarias, cap. 13, e é dito em pessoa do profeta ao Senhor: “Fere o pastor, e as ovelhas se dispersarão.” O profeta, com efeito, pede a paixão do Senhor; o Pai responde: Ferirei o pastor, pelas preces dos inferiores. O Filho é enviado pelo Pai, e é ferido; isto é, encarna-se e padece.
+
+@trecho Teofilato | Mc 14, perto do meio
+Diz, porém, o Pai, Ferirei o pastor, porque deixou que ele fosse ferido. Chama ovelhas os discípulos, como inocentes e como sem malícia. Por fim, introduz a consolação, dizendo: Mas, depois que eu tiver ressuscitado, preceder-vos-ei na Galileia.
+
+@trecho Jerônimo | sobre: Saíram para o monte das Oliveiras
+No qual se promete a verdadeira ressurreição, para que não se extinga a esperança. Segue-se: Pedro, porém, disse-lhe: Ainda que todos se tenham escandalizado, não eu. Eis que a ave sem penas se esforça por voar ao alto: mas o corpo agrava a alma, para que pelo temor da morte humana seja superado o temor do Senhor.
+
+@trecho Beda | sobre: Em verdade te digo
+E Pedro, pois, prometia pelo ardor da fé, e o Salvador, como Deus, conhecia o futuro: por isso se segue: E Jesus lhe disse: Em verdade te digo que tu, hoje, nesta noite, antes que o galo dê a voz duas vezes, hás de negar-me três vezes.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. cap. 2
+Dizendo todos os evangelistas que o Senhor predisse que Pedro o negaria antes que o galo cantasse; Marcos só isto narrou mais expressamente: por isso a alguns parece não concordar com os demais, porque pouco atendem. Toda a negação de Pedro é, com efeito, tríplice: a qual, se toda ela começasse depois do primeiro canto do galo, pareceriam os outros três evangelistas ter dito falso: que, a saber, antes que o galo cantasse, o negaria três vezes. De novo, se antes tivesse realizado toda a tríplice negação antes que o galo começasse a cantar, Marcos teria dito supérfluo, em pessoa do Senhor: Antes que o galo dê a voz duas vezes, hás de negar-me três vezes. Mas, porque antes do primeiro canto do galo foi começada aquela tríplice negação, aqueles três atenderam não a quando Pedro a completaria, mas a quanta haveria de ser, isto é, tríplice, e a quando começaria, isto é, antes do canto do galo: embora no ânimo dele toda ela tenha sido concebida também antes do primeiro canto do galo. Marcos, porém, falou mais claramente do intervalo das mesmas vozes.
+
+@trecho Teofilato | Mc 14, perto do meio do Comentário
+O que assim se entende. Pedro negou uma vez; depois o galo cantou; negando ele, porém, com outras duas negações, então o galo emitiu a voz pela segunda vez.
+
+@trecho Jerônimo | sobre: Antes que o galo
+O galo, mensageiro da luz, quem é senão o Espírito Santo? Por cuja voz, na profecia e nos apóstolos, somos despertados da tríplice negação para os choros amaríssimos depois da queda, nós que pensamos mal de Deus, e falamos mal aos próximos, e agimos mal para conosco mesmos.
+
+@trecho Beda | sobre: Ainda que todos se escandalizem
+A fé do apóstolo Pedro e o afeto ardente ao Senhor mostram-se em seguida: segue-se, com efeito: Ele, porém, falava ainda mais: Ainda que me seja necessário morrer junto contigo, não te negarei.
+
+@trecho Teofilato | no lugar citado
+Também os outros discípulos mostraram fervor intrépido: pois se segue: Do mesmo modo, porém, todos diziam também: mas contudo resistiam à verdade, que Cristo predissera.
+
+@secao 8 | Vulgata Mc 14,32-42 | atual Mc 14,32-42 | Parma p. 419 (Evangelho), p. 425–426 (comentário)
+@evangelho
+E vão a uma propriedade, cujo nome é Getsêmani; e disse aos seus discípulos: Sentai-vos aqui enquanto eu oro. E toma consigo Pedro, Tiago e João; e começou a ter pavor e a angustiar-se. E disse-lhes: Triste está a minha alma até a morte. Esperai aqui e vigiai. E, tendo-se adiantado um pouco, prostrou-se sobre a terra, e orava para que, se fosse possível, passasse dele a hora: e disse: Abba, Pai, todas as coisas te são possíveis: afasta de mim este cálice. Mas não o que eu quero, mas o que tu. E vem, e acha-os dormindo; e diz a Pedro: Simão, dormes? Não pudestes vigiar uma hora comigo? Vigiai e orai, para que não entreis em tentação. O espírito, de fato, está pronto, mas a carne é fraca. E, afastando-se de novo, orou, dizendo o mesmo discurso. E, voltando de novo, achou-os dormindo: estavam, com efeito, os seus olhos pesados, e não sabiam o que lhe responder. E vem pela terceira vez, e diz-lhes: Dormi já e repousai. Basta. Veio a hora, eis que o Filho do homem será entregue nas mãos dos pecadores. Levantai-vos, vamos. Eis que está perto o que me entregará.
+
+@trecho Glosa
+Depois que o Senhor predissera o escândalo dos discípulos, o evangelista narra agora a oração dele, na qual se crê que orou pelos discípulos: e, descrevendo primeiro o lugar da oração, diz: E vão a uma propriedade cujo nome é Getsêmani.
+
+@trecho Beda | sobre: Vão ao lugar cujo nome é Getsêmani
+Mostra-se até hoje o lugar de Getsêmani, onde o Senhor orou, ao pé do monte das Oliveiras. Interpreta-se, porém, Getsêmani vale dos gordos, ou das gorduras. Quando o Senhor ora no monte, ensina-nos que se devem buscar coisas sublimes orando. Mas, quando ora no vale da gordura, insinua-nos que a humildade deve ser guardada sempre nas orações, e a gordura do amor interior. Ele mesmo também, pelo vale da humildade e pela gordura da caridade, sofreu por nós a morte.
+
+@trecho Jerônimo | sobre: Sentai-vos aqui
+No vale das gorduras também os touros gordos o cercaram. Segue-se: E disse aos seus discípulos: Sentai-vos aqui enquanto eu oro. Separam-se na oração os que se separam na paixão: porque ele ora, eles dormem, oprimidos pela preguiça do coração.
+
+@trecho Teofilato | no mesmo lugar
+Era também singularmente costume dele orar sempre, dando-nos a forma de procurarmos o silêncio e a solidão nas orações. Segue-se: E toma consigo Pedro, Tiago e João. Só estes três toma, que tinham sido espectadores da sua glória no monte Tabor, para que os que tinham visto as coisas gloriosas vissem também as tristes, e aprendessem que era verdadeiro homem nisto que se entristece: por isso se segue: E começou a ter pavor e a angustiar-se. Porque, com efeito, assumira o homem inteiro, assumiu também as propriedades naturais do homem, ter pavor, angustiar-se e entristecer-se, naturalmente; pois os homens naturalmente vão contra a vontade à morte: por isso se segue: E disse-lhes: Triste está a minha alma até a morte.
+
+@trecho Beda | sobre: Triste está
+Como Deus, expõe no corpo a fragilidade da carne, para que fosse excluída a impiedade dos que censuram o sacramento da encarnação; pois quem assumiu o corpo devia assumir todas as coisas que são do corpo, para ter fome, ter sede, angustiar-se, entristecer-se: a divindade, com efeito, não sabe ser mudada por estes afetos.
+
+@trecho Teofilato | no mesmo lugar
+Alguns entenderam isto, porém, como se dissesse: Entristeço-me, com efeito, não porque devo morrer, mas porque os israelitas, meus parentes, hão de crucificar-me, e por isso devem ser excluídos do reino de Deus.
+
+@trecho Jerônimo | sobre: Começou a ter pavor
+Nisto também somos ensinados a temer e a entristecer-nos antes do juízo da morte, o que não podemos dizer por nós, mas por ele: “Vem o príncipe deste mundo, e em mim nada tem:” Jo 14.
+
+@ligacao
+Segue-se: Esperai aqui, e vigiai.
+
+@trecho Beda | sobre: Esperai e vigiai
+Não os proíbe do sono da dormição, cujo tempo não havia, estando iminente o perigo, mas do sono da infidelidade e do torpor da mente. Avançando, porém, um pouco, caiu sobre o seu rosto, e mostra a humildade da mente pela atitude da carne: por isso se segue: E, tendo-se adiantado um pouco, prostrou-se sobre a terra, e orava para que, se fosse possível, passasse dele a hora.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 3, cap. 4, a partir do meio
+Não disse, Se pudesse fazer, mas Se fosse possível; pois é possível o que ele quiser. Assim, pois, foi dito, Se é possível, como se fosse dito: Se quisesse. E para que ninguém pensasse que ele diminuiu o poder do Pai, manifestou em que sentido deve ser aceito o que foi dito: pois se segue: E disse: Abba, Pai, todas as coisas te são possíveis: no que mostra bastante que foi dito, Se é possível, não por impossibilidade, mas pela vontade do Pai. Quanto a Marcos recordar que ele disse não só Pai, mas Abba, Pai; isto é, Abba em hebraico, que em latim é Pai. E talvez o Senhor tenha dito ambos por algum sacramento, querendo mostrar que assumira aquela pessoa triste na pessoa do seu corpo, isto é, da Igreja, para a qual se fez pedra angular, vindo a ele em parte dos hebreus, a quem pertence o que diz Abba, em parte dos gentios, a quem pertence o que diz Pai.
+
+@trecho Beda | sobre: Não como eu quero
+Ora, porém, para que passe o cálice, para mostrar verdadeiramente que era homem: por isso acrescenta: Afasta de mim este cálice. Lembrando-se, porém, também para que foi enviado, cumpre a dispensação para a qual foi enviado, e clama: Mas não o que eu quero, mas o que tu; como se dissesse: Se morre a morte, não morrendo eu segundo a carne, passe o cálice; mas, porque isto não se fará de outro modo, não o que eu quero, mas o que tu. Muitos ainda se entristecem com a morte futura, mas tenham o coração reto, evitem a morte que podem; mas, se não podem, digam o que o Senhor disse por nós.
+
+@trecho Jerônimo | Mc 14, sobre o passo: Se é possível
+Daí também, até o fim, não cessa de nos ensinar a obedecer aos pais e a antepor a vontade deles à nossa vontade. Segue-se: E vem, e acha-os dormindo. Assim como dormem na mente, assim também no corpo. Depois da oração, porém, o Senhor, vindo e vendo os discípulos dormindo, repreende só Pedro: por isso se segue: E diz a Pedro: Simão, dormes? Não pudeste vigiar uma hora comigo? como se dissesse: Tu que não pudeste vigiar uma hora comigo, como desprezarás a morte, tu que prometes morrer comigo?
+
+@ligacao
+Segue-se: Vigiai e orai, para que não entreis em tentação, a saber, de me negar.
+
+@trecho Beda | sobre: Orai para que não entreis em tentação
+Não diz, Orai para não serdes tentados, porque é impossível que a alma humana não seja tentada; mas para que não entreis em tentação; isto é, para que a tentação não vos supere.
+
+@trecho Jerônimo | sobre: Vigiai e orai
+Diz-se que entra em tentação aquele que negligencia orar.
+
+@ligacao
+Segue-se: O espírito, de fato, está pronto, mas a carne é fraca.
+
+@trecho Teofilato | Mc 14, a partir do meio do Comentário
+Como se dissesse: O vosso espírito, de fato, está pronto para não me negar, e por isso o prometeis; mas a vossa carne é de tal modo fraca que, se o Senhor não der pela oração poder à carne, entrareis em tentação.
+
+@trecho Beda | sobre: O espírito está pronto
+Reprime aqui os temerários, que, o que quer que tenham crido, julgam poder conseguir. Mas, quanto confiamos pelo ardor da mente, tanto tememos pela fragilidade da carne. Este lugar também vale contra os que dizem que houve no Senhor uma só operação e uma só vontade. Mostra, com efeito, duas vontades: a humana, a saber, que por causa da fraqueza da carne recusa a paixão; e a divina, que é prontíssima.
+
+@ligacao
+Segue-se: E, afastando-se de novo, orou, dizendo o mesmo discurso.
+
+@trecho Teofilato | no lugar citado
+Para afirmar, a saber, pela segunda oração, que era verdadeiro homem. Segue-se, E, voltando de novo, achou-os dormindo; contudo não os repreende com veemência: Estavam, com efeito, os seus olhos pesados, a saber, de sono, e não sabiam o que lhe responder. Por isto aprendas a fraqueza humana, para que, a saber, pesados de sono, não prometamos aquilo que nos é impossível. Por isso foi pela terceira vez orar, pela razão dita: por isso se segue: E vem pela terceira vez, e diz-lhes: Dormi já e repousai. Não se perturba contra eles, embora depois da repreensão tenham feito pior; mas diz-lhes ironicamente: Dormi já, e repousai: porque já sabia que o traidor se aproximava. E que o disse ironicamente, aparece por isto que se acrescenta: Basta. Veio a hora: eis que o Filho do homem será entregue nas mãos dos pecadores. Dizia isto zombando do sono deles: como se dissesse: Agora é tempo de dormirdes, quando o inimigo se aproxima. Depois acrescenta: Levantai-vos, vamos: eis que está perto o que me entregará. Não diz isto para que fugissem, mas para que fossem ao encontro dos inimigos.
+
+@trecho Agostinho | Harmonia dos evangelistas, liv. 3, cap. 4
+Ou de outro modo. Por isto que, tendo dito, Dormi já e repousai, acrescenta, Basta, e depois infere, Veio a hora, eis que será entregue o Filho do homem; deve-se entender certamente que depois daquele Dormi e repousai, o Senhor se calou por algum tempo, para que se fizesse o que antepusera; e então inferiu, Veio a hora; e por isso interpõe, Basta, a saber, que repousastes.
+
+@trecho Jerônimo | no lugar citado
+A tríplice dormição dos discípulos significa os três mortos que o Senhor ressuscitou: o primeiro na casa, o segundo junto ao sepulcro, o terceiro do sepulcro. A tríplice vigília do Senhor, porém, ensina-nos a pedir, orando, perdão pelas coisas passadas, futuras e presentes.
