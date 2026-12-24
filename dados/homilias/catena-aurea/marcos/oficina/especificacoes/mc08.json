@@ -1,0 +1,372 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "secao 1 evangelho",
+   "latim": "nec babent quod manducent",
+   "traducao": "e não têm o que comer. E se os despedir em jejum",
+   "nota": "«babent» → «habent» (D5, l396:497:2381; o Evangelho traz «nec haberent» logo antes): «não têm o que comer»."
+  },
+  {
+   "bloco": "secao 1 evangelho",
+   "latim": "Unde illos quis poterit hic saturare panibus in solitudine",
+   "traducao": "De onde poderá alguém saciá-los de pães aqui no deserto",
+   "nota": "«solitudine» → «deserto», lugar despovoado (o mesmo lugar é «in deserto» no Evangelho de João citado em S2); em mc00–mc06 «solidão» é a condição de quem vive só, outro sentido; ver G."
+  },
+  {
+   "bloco": "secao 1 evangelho",
+   "latim": "Et habebant discipulos paucos",
+   "traducao": "E tinham poucos peixinhos",
+   "nota": "o Evangelho traz «discipulos paucos»; Arquivo, Vivès e Tesseract trazem a mesma forma; Teofilato e Remígio, logo adiante, citam «habebat pisciculos paucos»; li «pisciculos»; ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 1",
+   "latim": "adducit simile miraculum operari",
+   "traducao": "leva a operar um milagre semelhante",
+   "nota": "«adducit» sem objeto expresso: o sujeito é o Senhor; traduzi «leva a operar», sem acrescentar objeto; ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 5",
+   "latim": "Euthychetis error, qui unam tantum in Christo operationem dogmatizare praesumit",
+   "traducao": "o erro de Êutiques, que presume ensinar como doutrina uma só operação em Cristo",
+   "nota": "«Euthyches» → «Êutiques» (sem precedente em portugues/; ver E); «dogmatizare» → «ensinar como doutrina» (dogma → doutrina, lição do ciclo 1)."
+  },
+  {
+   "bloco": "secao 1 trecho 5",
+   "latim": "procul a chistianis finibus expellendus",
+   "traducao": "erro que deve ser expulso para longe das regiões cristãs",
+   "nota": "«chistianis» → «christianis» (D5, l397:84:2771): «cristãs»; «expellendus» (gerundivo, concorda com «error») → «que deve ser expulso»."
+  },
+  {
+   "bloco": "secao 1 trecho 11",
+   "latim": "Judaei vero de prope, qui legit, et Prophetarum erant litteris edoctis ex illo",
+   "traducao": "os judeus, porém, de perto, que pela Lei e pelas letras dos profetas eram instruídos a partir dele",
+   "nota": "só o Tesseract traz a frase; o sentido obscuro («qui legit», «ex illo»): traduzi «que pela Lei e pelas letras dos profetas eram instruídos a partir dele», lendo «qui lege» e sem acrescentar palavra; ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 11",
+   "latim": "per Scripturam legis desideria carnis comprimere jubemur",
+   "traducao": "pela Escritura da Lei somos mandados a reprimir os desejos da carne",
+   "nota": "«legis» → «da Lei» (a Lei de Moisés, com maiúscula, lição 2 do ciclo 1)."
+  },
+  {
+   "bloco": "secao 1 trecho 15",
+   "latim": "Pisciculi benedictis, libri sunt novi testamenti quoniam piscis assi partem Dominus resurgens postulat",
+   "traducao": "Os peixinhos abençoados são os livros do novo testamento, pois o Senhor ressuscitando pede uma parte de peixe assado",
+   "nota": "«benedictis» (ablativo) não concorda com «pisciculi»; li «benedicti», «abençoados»; nenhuma testemunha foi achada para esta frase; ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 15",
+   "latim": "qui e turbulentis hujus saeculi refectionem fluctibus erepti, nobis internam exemplo suo praebuerunt",
+   "traducao": "os quais, arrancados às ondas turbulentas deste século, deram-nos, com o seu exemplo, uma refeição interior",
+   "nota": "a ordem do latim («refectionem … internam») separa o adjetivo do nome; reordenei: «uma refeição interior»."
+  },
+  {
+   "bloco": "secao 1 trecho 17",
+   "latim": "Septem autem sportae, septem Ecclesiae, Quatuor millia, annus est novi testamenti",
+   "traducao": "As sete cestas, porém, são as sete Igrejas, os quatro mil são o ano do novo testamento",
+   "nota": "a indicação deste trecho traz «in 13 cap. Marc.» (D5, l398:693:817, provável; a indicação não foi achada nas testemunhas): o número «13» fica como a edição dá, «cap. 13 de Marcos», e o capítulo comentado é o 8; ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 3",
+   "latim": "Et responderunt ei discipuli sui: Unde istos quis poterit",
+   "traducao": "E os seus discípulos responderam-lhe: De onde poderá alguém saciá-los",
+   "nota": "o Evangelho traz «illos»; a citação de Teofilato traz «istos»; os dois traduzidos «-los»; sem diferença em português."
+  },
+  {
+   "bloco": "secao 2 evangelho",
+   "latim": "venit in partes Dalmanutha",
+   "traducao": "veio às partes de Dalmanuta",
+   "nota": "«Dalmanutha» → «Dalmanuta»; sem precedente em portugues/."
+  },
+  {
+   "bloco": "secao 2 trecho 1",
+   "latim": "Et mos ingressus est in navim",
+   "traducao": "E logo entrou na barca",
+   "nota": "«mos» → «mox» (D5, l398:962:1682, provável; só o Tesseract traz a frase): «logo»; a indicação traduzida «sobre: E logo entrou na barca»."
+  },
+  {
+   "bloco": "secao 2 trecho 2",
+   "latim": "venit in fines Magedam",
+   "traducao": "veio às regiões de Magedã",
+   "nota": "sem precedente em portugues/; as aspas de fecho depois dos dois-pontos ficam como no latim."
+  },
+  {
+   "bloco": "secao 2 trecho 3",
+   "latim": "et per omnia passim disperso. populum omnem in ultimo tempore reficiat",
+   "traducao": "e disperso por toda parte, reanime todo o povo no último tempo",
+   "nota": "«disperso.» com ponto antes de minúscula: ponto solto, tirado (lição do ciclo 1); a frase segue."
+  },
+  {
+   "bloco": "secao 2 trecho 3",
+   "latim": "Joannis quaerunt dicentes cap. 6",
+   "traducao": "o que perguntam no Evangelho de João, dizendo no cap. 6",
+   "nota": "referência não conferida contra um texto bíblico."
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "latim": "idest, non dabitur, juxta illud in Psalmo 88",
+   "traducao": "isto é, não se dará, segundo aquilo do Salmo 88",
+   "nota": "«Psalmo 88» → «Salmo 88»; referência não conferida contra um texto bíblico."
+  },
+  {
+   "bloco": "secao 2 trecho 4",
+   "latim": "quod in Belzebub solum poterat facere signum in terra",
+   "traducao": "que só em Belzebu podia fazer sinal na terra",
+   "nota": "«Belzebub» → «Belzebu»."
+  },
+  {
+   "bloco": "secao 2 trecho 12",
+   "latim": "Tres ergo Pharisaeos nominant, quasi principales",
+   "traducao": "Três, pois, nomeiam os fariseus, como principais",
+   "nota": "o latim nomeia três evangelistas; a frase é obscura; traduzi como está (ver G)."
+  },
+  {
+   "bloco": "secao 2 trecho 15",
+   "latim": "Quia panes non babemus. Hoc autem dicebant",
+   "traducao": "Que não temos pães. Isto, porém, diziam",
+   "nota": "«babemus» → «habemus» (D5, l399:183:355): «temos»."
+  },
+  {
+   "bloco": "secao 3 evangelho",
+   "latim": "Et veniunt Bethsaidam, et adducunt ei caecum",
+   "traducao": "E vêm a Betsaida, e trazem-lhe um cego",
+   "nota": "«Bethsaidam» → «Betsaida» (precedente mc03–mc06)."
+  },
+  {
+   "bloco": "secao 3 trecho 1",
+   "latim": "Et veniant Bethsaidam et adducunt ei caecum",
+   "traducao": "E vêm a Betsaida e trazem-lhe um cego",
+   "nota": "«veniant» (Glosa; só o Vivès traz a forma) → «veniunt» do Evangelho: «vêm»."
+  },
+  {
+   "bloco": "secao 3 trecho 3",
+   "latim": "Matth. 11: «Vae tibi Bethsaida",
+   "traducao": "Mt 11: “Ai de ti, Betsaida",
+   "nota": "«Matth. 11» → «Mt 11»; referência não conferida contra um texto bíblico."
+  },
+  {
+   "bloco": "secao 3 trecho 4",
+   "latim": "Manus enim operationis est ostensiva, sputum vero sermonis ex per prolati",
+   "traducao": "A mão, com efeito, é demonstrativa da operação, a saliva, porém, do discurso proferido pela boca",
+   "nota": "«sermonis» → «discurso» (glossário); «ex per prolati» → «proferido pela boca», lendo «ex ore prolati»; nenhuma testemunha foi achada para esta frase; ver G."
+  },
+  {
+   "bloco": "secao 3 trecho 7",
+   "latim": "sensus scilicet, et intellectu perfectae curatus",
+   "traducao": "curado, a saber, no sentido e no entendimento perfeitamente",
+   "nota": "«perfectae» lido como «perfecte»; o sujeito do particípio é o cego."
+  },
+  {
+   "bloco": "secao 3 trecho 13",
+   "latim": "Misit eum in domum suam, idest in cor suum, ut videret in quod ante non vidit",
+   "traducao": "Enviou-o para a sua casa, isto é, para o seu coração, para que visse o que antes não viu",
+   "nota": "«in quod» → «o que»; li «quod ante non vidit» como objeto direto de «videret»."
+  },
+  {
+   "bloco": "secao 3 trecho 14",
+   "latim": "Vel postquam sanavit, mitti in domum",
+   "traducao": "Ou então, depois que o curou, é enviado para casa",
+   "nota": "«mitti» (infinitivo) lido como «mittit» pelo sentido (Vivès e Tesseract trazem «mitti»); traduzi «é enviado»; ver G."
+  },
+  {
+   "bloco": "secao 3 trecho 15",
+   "latim": "vicinis caecitatem tuam semper enarra, non virtutem",
+   "traducao": "aos vizinhos narra sempre a tua cegueira, não o poder",
+   "nota": "«virtutem» → «poder» (o poder do milagre); alternativa «milagre»; ver G."
+  },
+  {
+   "bloco": "secao 4 evangelho",
+   "latim": "castella Caesareae Philippi",
+   "traducao": "nos povoados de Cesaréia de Filipe",
+   "nota": "«castella» → «povoados»; «Caesareae Philippi» → «Cesaréia de Filipe»; sem precedente em portugues/."
+  },
+  {
+   "bloco": "secao 4 trecho 2",
+   "latim": "qui in honorem Tiberii Caesaris Caesaream Philippi, quae nunc Paneas dicitur, appellavit",
+   "traducao": "que, em honra de Tibério César, chamou Cesaréia de Filipe, que agora se chama Paneas",
+   "nota": "«Tiberii Caesaris» → «Tibério César»; «Paneas» como está."
+  },
+  {
+   "bloco": "secao 4 trecho 5",
+   "latim": "Postquam vero ab eis sciscitaturus est aliorum suspicionem",
+   "traducao": "Depois, porém, que vai investigar deles a suspeita dos outros",
+   "nota": "«sciscitaturus est» (perifrástico do futuro) → «vai investigar», como o latim; nenhuma testemunha foi achada para esta frase; ver G."
+  },
+  {
+   "bloco": "secao 4 trecho 6",
+   "latim": "Ex ipso autem interrogationis modo, in majorem eos reducit sensum",
+   "traducao": "Pelo próprio modo da interrogação, leva-os a um sentimento maior",
+   "nota": "«sensum» → «sentimento»; ver G."
+  },
+  {
+   "bloco": "secao 4 trecho 10",
+   "latim": "Matth. 28: «Euntes docete omnes gentes.»",
+   "traducao": "Mt 28: “Ide, ensinai todas as gentes.”",
+   "nota": "«gentes» minúscula; referência não conferida contra um texto bíblico."
+  },
+  {
+   "bloco": "secao 4 trecho 12",
+   "latim": "ut ostenderet quod oporteret post crucem, et resurrectionem Chistum a testibus praedicari",
+   "traducao": "convinha que Cristo fosse pregado por testemunhas",
+   "nota": "«Chistum» → «Christum» (D5, l400:2673:944): «Cristo»."
+  },
+  {
+   "bloco": "secao 4 trecho 12",
+   "latim": "Et apprehendens cum Petrus, coepit increpare eum",
+   "traducao": "E Pedro, tomando-o, começou a repreendê-lo",
+   "nota": "«cum» → «eum» (a forma não está na tabela D5; o Evangelho traz «apprehendens eum»; nenhuma testemunha foi achada para esta frase); li «eum»; ver G."
+  },
+  {
+   "bloco": "secao 4 trecho 14",
+   "latim": "qui revelatione Patris ponitus erat, sic velociter cecidit",
+   "traducao": "que fora instruído inteiramente pela revelação do Pai, tenha caído tão depressa",
+   "nota": "«ponitus» (só o Tesseract traz a frase) lido «penitus»: «inteiramente»; ver G."
+  },
+  {
+   "bloco": "secao 4 trecho 14",
+   "latim": "Ipse vero ostendens quod oporteret eum ad passionem verire",
+   "traducao": "mostrando que lhe convinha ir à paixão",
+   "nota": "«verire» → «venire» (D5, l400:2632:1911): «ir»."
+  },
+  {
+   "bloco": "secao 5 evangelho",
+   "latim": "Qui enim me confessus fuerit, et verba mea in generatione ista adultera, et peccatrice, et Filius hominis confitebitur eum",
+   "traducao": "Pois quem me tiver confessado, e as minhas palavras, nesta geração adúltera e pecadora, e o Filho do homem o confessará",
+   "nota": "o latim traz «confessus» (as quatro testemunhas trazem a mesma forma) e a frase não tem a oração negativa; traduzi literalmente, sem acrescentar; ver G."
+  },
+  {
+   "bloco": "secao 5 trecho 4",
+   "latim": "quod amplius est quod abneget semetipsum, quas; nihil commune ad se habeat",
+   "traducao": "o que é mais, que renegue a si mesmo, como se nada tivesse de comum consigo",
+   "nota": "«quas;» (Arquivo e Tesseract trazem a mesma forma) lido «quasi»: «como se»."
+  },
+  {
+   "bloco": "secao 5 trecho 4",
+   "latim": "quia patres tunc liberis suis ignoscunt, cum tradentes eos doctoribus illis jubent non parci",
+   "traducao": "porque os pais então perdoam aos seus filhos, quando, entregando-os aos mestres, lhes mandam não os poupar",
+   "nota": "«ignoscunt» → «perdoam» (o sentido é «poupam»); ver G."
+  },
+  {
+   "bloco": "secao 5 trecho 6",
+   "latim": "Sicut gubernatur peritus tempestatem in tranquillitate praecavens",
+   "traducao": "Assim como o piloto perito, prevendo a tempestade na bonança",
+   "nota": "«gubernatur» → «gubernator» (D5, l401:71:1821; Turim «gubernator»): «o piloto»."
+  },
+  {
+   "bloco": "secao 5 trecho 9",
+   "latim": "Haec vobis mundo quasi vobis parcens",
+   "traducao": "Isto para vós, para o mundo, como que vos poupando",
+   "nota": "Arquivo e Vivès trazem a mesma forma; a frase não tem verbo; traduzi literalmente, sem acrescentar; ver G."
+  },
+  {
+   "bloco": "secao 5 trecho 14",
+   "latim": "sed daemonibus prostrata, femina impietatis suscepit, propter quod et peccatrix dicitur",
+   "traducao": "mas, prostrada aos demônios, recebeu a mulher da impiedade, por isso também se diz pecadora",
+   "nota": "«femina impietatis» → «a mulher da impiedade»; sem diferença entre «fêmea» e «mulher» no contexto; ver G."
+  },
+  {
+   "bloco": "secao 5 trecho 14",
+   "latim": "Matth. 7: «Non novi vos.»",
+   "traducao": "Mt 7: “Não vos conheço.”",
+   "nota": "referência não conferida contra um texto bíblico."
+  },
+  {
+   "bloco": "secao 5 trecho 16",
+   "latim": "erubessimus priores satisfacere",
+   "traducao": "enrubescemos de dar satisfação primeiro",
+   "nota": "«erubessimus» → «erubescimus» (D5, l401:1380:3239): «enrubescemos»."
+  },
+  {
+   "bloco": "secao 5 trecho 21",
+   "latim": "Mystice autem vita Christus est, mors vero diabolus",
+   "traducao": "Misticamente, porém, a vida é Cristo, a morte, porém, o diabo",
+   "nota": "«diabolus» → «diabo» minúsculo; «Mystice» → «Misticamente»."
+  },
+  {
+   "bloco": "secao 5 trecho 21",
+   "latim": "pessimum autem ei supponi i.",
+   "traducao": "o pior, porém, é ser submetido a ela",
+   "nota": "«i.» no fim (o Vivès traz «supponi. *»; o Turim «supponi, ;»): resto de marca de nota, ponto final; sem tradução."
+  }
+ ],
+ "erros_de_parma": [
+  {
+   "chave": "l396:497:2381",
+   "bloco": "secao 1 evangelho",
+   "parma": "babent",
+   "le": "habent",
+   "traducao": "me aguardam, e não têm o que comer. E se os despedir",
+   "nota": "«babent» → «habent» (D5): «não têm»."
+  },
+  {
+   "chave": "l397:84:2771",
+   "bloco": "secao 1 trecho 5",
+   "parma": "chistianis",
+   "le": "christianis",
+   "traducao": "para longe das regiões cristãs",
+   "nota": "«chistianis» → «christianis» (D5): «cristãs»."
+  },
+  {
+   "chave": "l398:693:817",
+   "bloco": null,
+   "parma": "13",
+   "le": "13",
+   "traducao": "Comentário ao cap. 13 de Marcos",
+   "nota": "«13» (D5, provável): o número fica como a edição dá; o capítulo comentado é o 8; ver G."
+  },
+  {
+   "chave": "l398:962:1682",
+   "bloco": "secao 1 trecho 2",
+   "parma": "mos",
+   "le": "mox",
+   "traducao": "sobre: E logo entrou na barca",
+   "nota": "«mos» → «mox» (D5, provável): «logo»."
+  },
+  {
+   "chave": "l399:183:355",
+   "bloco": "secao 2 trecho 15",
+   "parma": "babemus",
+   "le": "habemus",
+   "traducao": "Que não temos pães. Isto, porém, diziam",
+   "nota": "«babemus» → «habemus» (D5): «temos»."
+  },
+  {
+   "chave": "l400:2632:1911",
+   "bloco": "secao 4 trecho 14",
+   "parma": "verire",
+   "le": "venire",
+   "traducao": "mostrando que lhe convinha ir à paixão",
+   "nota": "«verire» → «venire» (D5): «ir»."
+  },
+  {
+   "chave": "l400:2673:944",
+   "bloco": "secao 4 trecho 12",
+   "parma": "Chistum",
+   "le": "Christum",
+   "traducao": "convinha que Cristo fosse pregado por testemunhas",
+   "nota": "«Chistum» → «Christum» (D5): «Cristo»."
+  },
+  {
+   "chave": "l401:1380:3239",
+   "bloco": "secao 5 trecho 16",
+   "parma": "erubessimus",
+   "le": "erubescimus",
+   "traducao": "enrubescemos de dar satisfação primeiro",
+   "nota": "«erubessimus» → «erubescimus» (D5): «enrubescemos»."
+  },
+  {
+   "chave": "l401:71:1821",
+   "bloco": "secao 5 trecho 6",
+   "parma": "gubernatur",
+   "le": "gubernator",
+   "traducao": "Assim como o piloto perito",
+   "nota": "«gubernatur» → «gubernator» (D5): «o piloto»."
+  }
+ ],
+ "exames": {
+  "secao 4 trecho 4: razao": "Trecho curto de Beda («Unde primum hominum sententiam interrogat…»): o latim tem 15 palavras e o português 28, razão 1,87, por causa dos artigos e preposições que o português exige («a opinião dos homens», «a fé dos discípulos», «pela opinião do vulgo») e do particípio futuro «exploraturus», que pede «a fim de explorar». Reli ao lado do latim: nada foi acrescentado nem omitido.",
+  "secao 4 ligacao 2: razao": "Ligação de 16 palavras no latim e 15 na tradução (razão 0,94): a diferença vem de «responderunt illi», que o português escreve numa só palavra com o pronome enclítico («responderam-lhe»), e de «Qui», que vira «Eles». Nada foi omitido: «quasi» está em «como um dos profetas».",
+  "secao 5 trecho 9: fórmula": "«Sequitur» aparece duas vezes no latim: na primeira («Sequitur: Qui enim voluerit animam suam…»), introduz o lema, e vai «Segue-se:»; na segunda («sequitur enim Christum qui post eum ambulat») é verbo transitivo («segue a Cristo quem anda atrás dele»), e vai «segue, com efeito, a Cristo». Não é a fórmula de ligação; o aviso conta as duas."
+ }
+}
