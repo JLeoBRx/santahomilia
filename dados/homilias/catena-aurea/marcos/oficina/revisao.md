@@ -47,4 +47,4 @@ responsável. As palavras são as do latim de trabalho (sem o cabeçalho).
 seção 4 das instruções; depois, mc01 a partir da seção 5 (instruções, seção 11,
 item 8) e mc02 inteiro. Entregar o lote e parar.
 
-Depende da autorização do responsável para o ciclo 1.
+Autorizado pelo responsável em 24/12/2026 («Autorizar ciclo 1»).

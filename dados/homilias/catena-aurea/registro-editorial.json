@@ -135,11 +135,19 @@
     {
      "id": "2-03",
      "titulo": "Lotes de tradução (mc01, seções 5 a 13, a mc16), com revisão e correções aplicadas pelo revisor",
-     "estado": "ciclo 1 preparado; aguarda a autorização do responsável",
-     "plano": "marcos/oficina/revisao.md, «Plano dos lotes»: ciclo 1, mc01 (seções 5 a 13) e mc02 (calibragem); ciclo 2, mc03 a mc06; ciclo 3, mc07 a mc10; ciclo 4, mc11 a mc14; ciclo 5, mc15 e mc16. Cada lote depende da autorização do responsável."
+     "estado": "ciclo 1 autorizado; com o tradutor",
+     "plano": "marcos/oficina/revisao.md, «Plano dos lotes»: ciclo 1, mc01 (seções 5 a 13) e mc02 (calibragem); ciclo 2, mc03 a mc06; ciclo 3, mc07 a mc10; ciclo 4, mc11 a mc14; ciclo 5, mc15 e mc16. Cada lote depende da autorização do responsável.",
+     "ciclos": [
+      {
+       "ciclo": 1,
+       "capitulos": "mc01 (seções 5 a 13) e mc02",
+       "estado": "autorizado; com o tradutor",
+       "autorizacao": "«Autorizar ciclo 1», resposta do responsável, em 24/12/2026 (UTC), à pergunta «Autoriza o ciclo 1 (mc01, seções 5 a 13, e mc02) e envia o prompt ao tradutor?»"
+      }
+     ]
     }
    ],
-   "pendente_do_responsavel": "Autorizar o ciclo 1 da 2-03 (mc01, seções 5 a 13, e mc02) e enviar o pedido ao tradutor."
+   "pendente_do_responsavel": "Nada até a entrega do ciclo 1 pelo tradutor; depois, avaliar a revisão do lote."
   },
   "etapa_3": {
    "titulo": "Integração ao site e distribuição pelos versículos",
