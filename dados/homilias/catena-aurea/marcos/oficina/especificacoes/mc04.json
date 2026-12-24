@@ -1,0 +1,461 @@
+{
+ "mudancas": [
+  {
+   "bloco": "secao 5 trecho 10",
+   "antes": "dos nossos próprios pensamentos, a chama do amor esfria o ímpeto.",
+   "depois": "dos nossos próprios pensamentos, a chama do amor esfria.",
+   "motivo": "o «o ímpeto» foi escrito por engano: «impetus» é complemento de «inter» no latim e não objeto de «refrigescit»."
+  },
+  {
+   "bloco": "secao 1 trecho 22",
+   "antes": "mas que vejam e não entendam, acontece-lhes",
+   "depois": "mas que vejam e não entendam acontece-lhes",
+   "motivo": "sem vírgula entre o sujeito oracional e o verbo (lição 7)."
+  },
+  {
+   "bloco": "secao 1 trecho 26",
+   "antes": "deixava de falar, demonstra que",
+   "depois": "deixava de falar demonstra que",
+   "motivo": "sem vírgula entre o sujeito oracional e o verbo (lição 7)."
+  },
+  {
+   "bloco": "secao 2 evangelho",
+   "antes": "e o que lhe acontece ter da Lei escrita, será tirado dele.",
+   "depois": "e o que lhe acontece ter da Lei escrita será tirado dele.",
+   "motivo": "sem vírgula entre o sujeito relativo e o verbo."
+  },
+  {
+   "bloco": "secao 1 trecho 30",
+   "antes": "cobiçando as demais coisas, não pode chegar",
+   "depois": "cobiçando as demais coisas não pode chegar",
+   "motivo": "sem vírgula entre o sujeito relativo e o verbo."
+  }
+ ],
+ "duvidas": [
+  {
+   "bloco": "secao 1 evangelho",
+   "latim": "aliud cecidit circa viam",
+   "traducao": "uma parte caiu junto ao caminho",
+   "nota": "«aliud» (neutro, sem nome no latim) → «uma parte»; nas ocorrências seguintes «outra parte» e «outra»; ver G."
+  },
+  {
+   "bloco": "secao 1 evangelho",
+   "latim": "et afferebat unum tricesimum, et unum sexagesimum, et unum centesimum",
+   "traducao": "e trazia um trinta, e um sessenta, e um cem",
+   "nota": "«unum tricesimum» → «um trinta», literal, sem acrescentar «por»; ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 2",
+   "latim": "patet hanc doctrinam Domini ad mare eadem die qua superiorem in domo celebratum esse sermonem",
+   "traducao": "é patente que esta doutrina do Senhor junto ao mar foi no mesmo dia em que o discurso anterior foi celebrado na casa",
+   "nota": "«celebratum esse» concorda com «sermonem»; o verbo «esse» liga «doctrinam» ao dia: «foi no mesmo dia»; nada se acrescenta; ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 2",
+   "latim": "«In illo die exiens de domo sedebat ad mare.»",
+   "traducao": "“Naquele dia, saindo da casa, sentava-se junto ao mar.”",
+   "nota": "a referência «cap. 13» (Mt 13) fica como o latim a dá; não conferida."
+  },
+  {
+   "bloco": "secao 1 trecho 5",
+   "latim": "Quod non sine causa factum oportet intelligi",
+   "traducao": "O que convém entender não ter sido feito sem causa",
+   "nota": "o trecho abre por «Quod» (relativo de ligação) e não tem verbo principal para ele: «O que convém entender não ter sido feito sem causa»; pergunta em G."
+  },
+  {
+   "bloco": "secao 1 trecho 7",
+   "latim": "παραβολὴ paravoli enim graeco vocabulo dicitur similitudo",
+   "traducao": "παραβολὴ paravoli, com efeito, em vocábulo grego diz-se semelhança",
+   "nota": "o grego copiado letra por letra; a palavra que a frase nomeia fica na língua da frase (lição); «enim» → «com efeito»."
+  },
+  {
+   "bloco": "secao 1 trecho 7",
+   "latim": "cum velocem, ventis, aut avibus comparamus",
+   "traducao": "quando comparamos o veloz, aos ventos, ou às aves",
+   "nota": "as vírgulas de Parma ficam, apesar de separarem o objeto do complemento; ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 8",
+   "latim": "ut manifestiorem sermonem faceret, res, visui ostendens",
+   "traducao": "para tornar mais manifesto o discurso, mostrando as coisas à vista",
+   "nota": "«res, visui» → «as coisas à vista»: a vírgula de Parma entre «res» e «visui» não passa para o português (separa o objeto do complemento)."
+  },
+  {
+   "bloco": "secao 1 trecho 10",
+   "latim": "sed habitu, et dispensatione, quia nobis factus est propinquior per carnis amictum",
+   "traducao": "mas na aparência e na dispensação, porque se tornou mais próximo de nós pelo manto da carne",
+   "nota": "«habitu» → «na aparência» (o hábito, o modo de aparecer); «amictum» → «manto»."
+  },
+  {
+   "bloco": "secao 1 trecho 10",
+   "latim": "exit enim aliquando seminans, aut ut faciat novale",
+   "traducao": "sai às vezes o semeador, ou para fazer um campo de pousio",
+   "nota": "«novale» → «campo de pousio»; «aliquando» → «às vezes»."
+  },
+  {
+   "bloco": "secao 1 trecho 12",
+   "latim": "Ed dum seminat, aliud cecidit circa viam",
+   "traducao": "E enquanto semeia, uma parte caiu junto ao caminho",
+   "nota": "«Ed» é impressão errada de «Et» (só o Tesseract traz esta forma; as outras testemunhas não foram achadas nesta frase); lido «Et»."
+  },
+  {
+   "bloco": "secao 1 trecho 14",
+   "latim": "Et ideo quiquid boni seminis vicinia talis viae contigerit",
+   "traducao": "E por isso, tudo o que de boa semente tocar a vizinhança de tal caminho",
+   "nota": "«quiquid» é «quidquid»: Vivès e o Tesseract trazem a mesma forma «quiquid»; lido «quidquid» → «tudo o que»."
+  },
+  {
+   "bloco": "secao 1 trecho 14",
+   "latim": "sive quia caelestis spiritualis, que sunt naturae",
+   "traducao": "porque são celestes e espirituais por natureza",
+   "nota": "a forma «caelestis spiritualis, que sunt naturae» está assim no Tesseract; Vivès traz «spirituahs, quoe sunt naturae»; lido «spiritualisque sunt naturae» → «são celestes e espirituais por natureza»; ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 14",
+   "latim": "Petrosa autem loca, quae vim radicis suscipiendae non habent, illa sunt praecordia",
+   "traducao": "Os lugares pedregosos, porém, que não têm a força de receber a raiz, são aqueles peitos",
+   "nota": "gerundivo «suscipiendae» → «de receber a raiz» (lição 5); «praecordia» → «peitos»."
+  },
+  {
+   "bloco": "secao 1 trecho 16",
+   "latim": "quoniam et primos commoneat, et secundos non rejicit, et tertiis tribuit locum",
+   "traducao": "porquanto adverte os primeiros, e não rejeita os segundos, e concede lugar aos terceiros",
+   "nota": "«commoneat» (subjuntivo) está assim em Arquivo, Vivès e Tesseract; o Turim traz «commendat»; o subjuntivo causal do latim passa a indicativo."
+  },
+  {
+   "bloco": "secao 1 trecho 17",
+   "latim": "(hoc loco).",
+   "traducao": "neste lugar",
+   "nota": "«hoc loco» → «neste lugar» (forma própria, por «ubi supra» → «no lugar citado»); ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 19",
+   "latim": "mysticum hoc quod dicitur, atque ad audiendum, discendumque insinuatur",
+   "traducao": "insinua-se que é místico isto que se diz, e que é para ser ouvido e aprendido",
+   "nota": "«ad audiendum, discendumque» → «para ser ouvido e aprendido» (gerúndio de necessidade)."
+  },
+  {
+   "bloco": "secao 1 ligacao 2",
+   "latim": "Sequitur: Et cum esset singularis interrogabant eum hi qui cum eo erant duodecim parabolam exponere.",
+   "traducao": "Segue-se: E quando esteve a sós, interrogavam-no os doze que estavam com ele sobre expor a parábola.",
+   "nota": "«parabolam exponere» → «sobre expor a parábola» (sem acrescentar «que»)."
+  },
+  {
+   "bloco": "secao 1 trecho 20",
+   "latim": "qui enim legis quam acceperant, obedientiam non tenebant, justum fuit ut novi sermonis participationem non haberent; sed ab utroque sint alieni",
+   "traducao": "pois os que não guardavam a obediência da Lei que tinham recebido, foi justo que não tivessem participação no novo discurso; mas sejam alheios a ambos",
+   "nota": "«legis» → «da Lei» (maiúscula, Lei de Moisés); «sermonis» → «discurso»; «utroque» → «ambos»; a frase começa com um sujeito pendente («os que… foi justo que»), como o latim."
+  },
+  {
+   "bloco": "secao 1 trecho 22",
+   "latim": "neque dictis aequiescunt",
+   "traducao": "não assentem ao que se diz",
+   "nota": "«aequiescunt» → «acquiescunt» (D5, l375:322:1987): «assentem»."
+  },
+  {
+   "bloco": "secao 1 trecho 23",
+   "latim": "ne in majorem redargutionem sit eis, quod cum intelligerent, noluerunt facere quae oportet",
+   "traducao": "para que não lhes seja para maior repreensão o fato de que, quando entendiam, não quiseram fazer o que convém",
+   "nota": "«redargutionem» → «repreensão»; «cum intelligerent» → «quando entendiam»."
+  },
+  {
+   "bloco": "secao 1 trecho 24",
+   "latim": "de Quaest. Evang.",
+   "traducao": "Questões sobre os Evangelhos",
+   "nota": "«de Quaest. Evang.» não está na tabela; por «Questões do Novo e do Antigo Testamento» → «Questões sobre os Evangelhos»; ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 27",
+   "latim": "(Marc. 4, in primo Com.).",
+   "traducao": "Mc 4, no primeiro Comentário",
+   "nota": "«in primo Com.» → «no primeiro Comentário», literal; a forma não está na tabela; ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 30",
+   "latim": "de quorum primis dicitur: Et hi sunt similiter qui supra pretiosa",
+   "traducao": "dos primeiros deles se diz: E estes são semelhantemente os que estão sobre os pedregais",
+   "nota": "«supra pretiosa» (Arquivo e Tesseract) cita o Evangelho, que traz «super petrosa»; lido «petrosa» → «pedregais»."
+  },
+  {
+   "bloco": "secao 1 trecho 30",
+   "latim": "quasi inflictio vulnere cruentant",
+   "traducao": "como que a ensanguentam com uma ferida infligida",
+   "nota": "«inflictio» → «inflicto» (D5, l375:2471:2105): «infligida»."
+  },
+  {
+   "bloco": "secao 1 trecho 30",
+   "latim": "quia bonum desiderium, ad quod intrare non sinunt, quasi aditum flatus vitalis necant",
+   "traducao": "porque, como que a entrada do sopro vital, matam o bom desejo, ao qual não permitem entrar",
+   "nota": "a ordem das palavras foi mudada para o português («como que a entrada do sopro vital, matam o bom desejo»): o latim põe «quasi aditum flatus vitalis» no fim; nada foi acrescentado; ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 30",
+   "latim": "Excipiuntur autein ab his hominum differentiis Gentiles",
+   "traducao": "Excluem-se, porém, destas diferenças de homens os gentios",
+   "nota": "«autein» é «autem» (Turim e Tesseract trazem a mesma forma); «Gentiles» → «gentios»."
+  },
+  {
+   "bloco": "secao 1 trecho 31",
+   "latim": "(Marc. 1, parum ante med. Com.).",
+   "traducao": "Mc 1, pouco antes do meio do Comentário",
+   "nota": "a edição traz «Marc. 1» (o comentário é de Mc 4): mantido como a edição dá; ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 31",
+   "latim": "et qui. in coenobio sunt",
+   "traducao": "e os que estão no cenóbio",
+   "nota": "o ponto antes de «in» (minúscula) é ponto perdido (só o Tesseract mostra a frase); sai."
+  },
+  {
+   "bloco": "secao 1 trecho 31",
+   "latim": "qui pari quidem sunt secundum propriam virtutem fructum ferentes",
+   "traducao": "os que de fato são iguais, produzindo fruto segundo a sua própria virtude",
+   "nota": "«pari quidem sunt» → «de fato são iguais» (a forma «pari» falta o nome; ver G); «virtutem» → «virtude» (modo próprio de agir)."
+  },
+  {
+   "bloco": "secao 1 trecho 32",
+   "latim": "centum namque computando in dexteram transferuntur: unde recte in significatione ponuntur: perpetuae beatitudinis",
+   "traducao": "pois os cem, contando, são transferidos para a mão direita: por isso são postos com razão na significação: da bem-aventurança perpétua",
+   "nota": "o plural «transferuntur», «ponuntur» concorda com «centum» entendido como os cem; os dois-pontos de Parma ficam (Vivès e Turim mostram «centum namque computando»)."
+  },
+  {
+   "bloco": "secao 1 trecho 32",
+   "latim": "quae omnibus praedictis tribus terris contraria facit",
+   "traducao": "que faz o contrário de todas as três terras ditas",
+   "nota": "«contraria facit» → «faz o contrário de»; «praedictis» → «ditas»."
+  },
+  {
+   "bloco": "secao 1 trecho 33",
+   "latim": "(Marc. 4, al. a princ. Com.).",
+   "traducao": "Mc 4, al., a partir do início do Comentário",
+   "nota": "«al.» fica como a edição dá (abreviatura não resolvida); «a princ.» → «a partir do início», por «a med.»; ver G."
+  },
+  {
+   "bloco": "secao 2 trecho 4",
+   "latim": "Qui ergo amore vitae temporalis et illecebrarem carnalium occultat verbum Dei",
+   "traducao": "Quem, pois, por amor da vida temporal e das seduções carnais esconde a palavra de Deus",
+   "nota": "«illecebrarem» → «illecebrarum» (D5, l376:794:3058): «das seduções»."
+  },
+  {
+   "bloco": "secao 2 trecho 4",
+   "latim": "tunc enim et vos laus, et adversarios poena manet aeterna",
+   "traducao": "pois então a vós aguarda louvor, e aos adversários, pena eterna",
+   "nota": "«manet» → «aguarda» (o verbo serve a dois dativos); «tunc enim» → «pois então»."
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "latim": "Si vos cum diligentia vitam duxeritis. accusationes lucernam vestram non poterunt obumbrare",
+   "traducao": "Se vós conduzirdes a vida com diligência, as acusações não poderão obscurecer a vossa lâmpada",
+   "nota": "o ponto antes de «accusationes» (minúscula) é ponto perdido; as testemunhas não foram achadas nesta frase; o ponto sai e entra vírgula antes da oração principal."
+  },
+  {
+   "bloco": "secao 2 trecho 6",
+   "latim": "Unusquisque enim nostrum seu bonum aliquid, seu malum in praeterito fecerit, manifestantur in praesenti",
+   "traducao": "Cada um de nós, com efeito, quer algo bom, quer algo mau tenha feito no passado, manifestam-se no presente",
+   "nota": "o verbo «manifestantur» está no plural, mas o sujeito «unusquisque» é singular; o plural refere-se às coisas feitas, sem sujeito expresso: «manifestam-se»; ver G."
+  },
+  {
+   "bloco": "secao 3 trecho 2",
+   "latim": "Regnum Dei Ecclesia est, quae regitur a Deo, et ipsa regit homines et contrarias virtutes, et vitia calcat",
+   "traducao": "O reino de Deus é a Igreja, que é regida por Deus, e ela mesma rege os homens e os poderes contrários, e calca os vícios",
+   "nota": "«contrarias virtutes» → «poderes contrários» (as potências adversas, por contraste com «vitia»); ver G."
+  },
+  {
+   "bloco": "secao 1 trecho 17",
+   "latim": "(hoc loco).",
+   "traducao": "neste lugar",
+   "nota": "«hoc loco» → «neste lugar» (como em S1)."
+  },
+  {
+   "bloco": "secao 3 trecho 9",
+   "latim": "«initium enim sapientiae timor Domini:» Psal. 110.",
+   "traducao": "“pois o princípio da sabedoria é o temor do Senhor:” Sl 110.",
+   "nota": "«Psal.» → «Sl» (Vulgata); referência não conferida."
+  },
+  {
+   "bloco": "secao 3 trecho 9",
+   "latim": "«plenitudo enim legis est caritas:» Rom. 12.",
+   "traducao": "“pois a plenitude da Lei é a caridade:” Rm 12.",
+   "nota": "«Rom.» → «Rm»; «legis» → «da Lei» maiúscula; o capítulo é o da edição (12); não conferido."
+  },
+  {
+   "bloco": "secao 3 trecho 10",
+   "latim": "et quasi arudinis spicas erectos persistere",
+   "traducao": "como espigas de caniço permanecer eretos",
+   "nota": "«arudinis» → «arundinis» (D5, l377:927:2831): «de caniço»."
+  },
+  {
+   "bloco": "secao 4 evangelho",
+   "latim": "Sicut granum sinapis, quod cum seminatum fuerit in terra",
+   "traducao": "É como o grão de mostarda, que, quando for semeado na terra",
+   "nota": "a oração «Sicut granum sinapis» não tem verbo no latim: o português leva «É como»; ver G."
+  },
+  {
+   "bloco": "secao 4 trecho 8",
+   "latim": "Quoniam enim turbae erant indoctae, a commestibilibus, et consuetis nominibus instruit eas",
+   "traducao": "Porque as multidões eram indoutas, instrui-as a partir de coisas comestíveis e de nomes habituais",
+   "nota": "«commestibilibus» → «coisas comestíveis»; «consuetis» → «habituais»."
+  },
+  {
+   "bloco": "secao 4 trecho 9",
+   "latim": "(super Seorsum autem discipuli).",
+   "traducao": "sobre: Em particular, porém, os discípulos",
+   "nota": "«super X» → «sobre: X»; o lema «discipuli» (nominativo) vai como o latim dá, não como o Evangelho («discipulis suis»)."
+  },
+  {
+   "bloco": "secao 5 evangelho",
+   "latim": "et fluctus mittebat in navim, ita ut impleretur navis",
+   "traducao": "e a onda lançava na barca, de modo que a barca se enchia",
+   "nota": "«fluctus mittebat» → «a onda lançava» (sem objeto, como o latim)."
+  },
+  {
+   "bloco": "secao 5 evangelho",
+   "latim": "Et erat ipse in poppi super cervical dormiens",
+   "traducao": "E ele mesmo estava na popa, dormindo sobre o travesseiro",
+   "nota": "«poppi» → «puppi» (D5, l373:2035:3423): «na popa»."
+  },
+  {
+   "bloco": "secao 5 evangelho",
+   "latim": "Magister, non ad te pertinet quia perimus?",
+   "traducao": "Mestre, não te diz respeito que pereçamos?",
+   "nota": "«non ad te pertinet» → «não te diz respeito»; «quia perimus» → «que pereçamos»."
+  },
+  {
+   "bloco": "secao 5 evangelho",
+   "latim": "Quid timidi estis? Necdum habetis finem?",
+   "traducao": "Por que sois tímidos? Ainda não tendes fé?",
+   "nota": "«finem» → «fidem» (D5, l373:1648:3650): «fé»; a ligação de Teofilato traz «fidem»."
+  },
+  {
+   "bloco": "secao 5 evangelho",
+   "latim": "Quis putas est iste, quia mare, et venti obediunt ei?",
+   "traducao": "Quem pensas que é este, que o mar e os ventos lhe obedecem?",
+   "nota": "«putas» → «pensas»; «quia» → «que»."
+  },
+  {
+   "bloco": "secao 5 trecho 3",
+   "latim": "Discipulos quidem assumpsit Dominus, ut visores fierent futuri miraculi",
+   "traducao": "O Senhor tomou consigo os discípulos, para que fossem espectadores do milagre futuro",
+   "nota": "«quidem» sem ênfase na primeira oração (o par «sed solum»): omitido? não: «quidem» → «de fato» fica fora porque o período abre por «O Senhor tomou consigo»; ver G; «visores» → «espectadores»."
+  },
+  {
+   "bloco": "secao 5 trecho 3",
+   "latim": "Et erat in ipse in puppi super cervical dormiens",
+   "traducao": "E ele mesmo estava na popa, dormindo sobre o travesseiro",
+   "nota": "«in ipse» tem «in» a mais: lido «ipse» (como o Evangelho); nenhuma testemunha foi achada com esta frase."
+  },
+  {
+   "bloco": "secao 5 trecho 4",
+   "latim": "Dormiebant autem super cervical navis, ligneum siquidem",
+   "traducao": "Dormia, porém, sobre o travesseiro da barca, pois era de madeira",
+   "nota": "«Dormiebant» (plural) está assim: o sujeito é «ele» (o Senhor): lido «dormiebat» → «dormia»; ver G; «siquidem» → «pois»."
+  },
+  {
+   "bloco": "secao 5 trecho 5",
+   "latim": "Ostendens suam humilitatem, et ex hoc multam sapientiam docens",
+   "traducao": "Mostrando a sua humildade, e daí ensinando muita sabedoria",
+   "nota": "o trecho começa por um particípio sem verbo principal; traduzido como o latim."
+  },
+  {
+   "bloco": "secao 5 trecho 6",
+   "latim": "Ipse autem exurgens, comminatur primo quidem vento",
+   "traducao": "Ele, porém, levantando-se, ameaça primeiro o vento",
+   "nota": "«primo quidem» → «primeiro» (sem «de fato»: a correlação «deinde» a seguir)."
+  },
+  {
+   "bloco": "secao 5 trecho 7",
+   "latim": "sub quadam metaphora tranquillitatem imperat taciturnitatis vocabulo",
+   "traducao": "sob certa metáfora, manda a tranquilidade com o vocábulo de taciturnidade",
+   "nota": "«taciturnitatis vocabulo» → «com o vocábulo de taciturnidade»."
+  },
+  {
+   "bloco": "secao 5 trecho 8",
+   "latim": "non baculo, ut Moyses, non precibus, ut Eliseus Jordanem, neque arca, ut Jesu Nave",
+   "traducao": "não com um bastão, como Moisés, não com preces, como Eliseu o Jordão, nem com a arca, como Josué",
+   "nota": "«Jesu Nave» → «Josué» (o nome da Vulgata é «Jesus Nave»; escolha minha, ver G); «Moyses» → «Moisés»."
+  },
+  {
+   "bloco": "secao 5 trecho 9",
+   "latim": "Tranquillitas magna est pax Ecclesiae post pressuram, sive theorica post vitam activam",
+   "traducao": "A grande calma é a paz da Igreja depois da pressão, ou a teórica depois da vida ativa",
+   "nota": "«pressuram» → «pressão»; «theorica» → «a teórica»."
+  },
+  {
+   "bloco": "secao 5 trecho 10",
+   "latim": "sed nobis navigantibus inter aequoris fremitus abdormit",
+   "traducao": "mas, enquanto navegamos, entre os frêmitos do mar ele adormece",
+   "nota": "«abdormit» → «obdormit» (D5, l378:1726:3865): «adormece»."
+  },
+  {
+   "bloco": "secao 5 trecho 10",
+   "latim": "amoris flamma refrigescit",
+   "traducao": "a chama do amor esfria",
+   "nota": "a construção «inter medios virtutum usus, vel … impetus» liga-se ao verbo «refrigescit»: o português leva «em meio aos usos das virtudes, ou aos ímpetos»; ver G."
+  },
+  {
+   "bloco": "secao 5 trecho 10",
+   "latim": "mox tempestatem compescet, refundet tranquillitatem, portum salutis indulgebit",
+   "traducao": "logo compescerá a tempestade, restituirá a tranquilidade, concederá o porto da salvação",
+   "nota": "«compescet» → «compescerá» (verbo mantido: sem equivalente corrente); «refundet» → «restituirá»; ver G."
+  }
+ ],
+ "erros_de_parma": [
+  {
+   "chave": "l375:322:1987",
+   "bloco": "secao 1 trecho 22",
+   "parma": "aequiescunt",
+   "le": "acquiescunt",
+   "traducao": "não assentem ao que se diz",
+   "nota": "«aequiescunt» → «acquiescunt» (D5): «assentem»."
+  },
+  {
+   "chave": "l375:2471:2105",
+   "bloco": "secao 1 trecho 30",
+   "parma": "inflictio",
+   "le": "inflicto",
+   "traducao": "com uma ferida infligida",
+   "nota": "«inflictio» → «inflicto» (D5): «infligida»."
+  },
+  {
+   "chave": "l376:794:3058",
+   "bloco": "secao 2 trecho 4",
+   "parma": "illecebrarem",
+   "le": "illecebrarum",
+   "traducao": "das seduções carnais",
+   "nota": "«illecebrarem» → «illecebrarum» (D5): «das seduções»."
+  },
+  {
+   "chave": "l377:927:2831",
+   "bloco": "secao 3 trecho 10",
+   "parma": "arudinis",
+   "le": "arundinis",
+   "traducao": "de caniço",
+   "nota": "«arudinis» → «arundinis» (D5): «de caniço»."
+  },
+  {
+   "chave": "l373:2035:3423",
+   "bloco": "secao 5 evangelho",
+   "parma": "poppi",
+   "le": "puppi",
+   "traducao": "na popa, dormindo sobre o travesseiro",
+   "nota": "«poppi» → «puppi» (D5): «na popa»."
+  },
+  {
+   "chave": "l373:1648:3650",
+   "bloco": "secao 5 evangelho",
+   "parma": "finem",
+   "le": "fidem",
+   "traducao": "Ainda não tendes fé?",
+   "nota": "«finem» → «fidem» (D5): «fé»."
+  },
+  {
+   "chave": "l378:1726:3865",
+   "bloco": "secao 5 trecho 10",
+   "parma": "abdormit",
+   "le": "obdormit",
+   "traducao": "ele adormece",
+   "nota": "«abdormit» → «obdormit» (D5): «adormece»."
+  }
+ ],
+ "exames": {}
+}
