@@ -27,5 +27,5 @@ achadas na tradução e numa busca em todo o Marcos foram vistas na imagem e cor
 pelo responsável em 24/12/2026, e o piloto (o prólogo e Mc 1,1-11), aprovado
 no mesmo dia; os capítulos seguintes vão em lotes pela oficina do tradutor
 (`marcos/oficina/`); o ciclo 1 (o resto de Mc 1 e Mc 2) está traduzido,
-revisto e aprovado, assim como o ciclo 2 (Mc 3 a 6); o ciclo 3 (Mc 7 a 10) está traduzido e revisto, e aguarda a aprovação do responsável. A tradução é do projeto, feita do latim, e o site precisará de
+revisto e aprovado, assim como os ciclos 2 (Mc 3 a 6) e 3 (Mc 7 a 10); o ciclo 4 (Mc 11 a 14) está autorizado e vai ao tradutor. A tradução é do projeto, feita do latim, e o site precisará de
 revisão humana.
