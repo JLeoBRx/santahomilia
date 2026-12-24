@@ -19,8 +19,8 @@ Sequitur: Et interrogabant eum Pharisaei et Scribae: Quare discipuli tui non amb
 @trecho Hieronymus | super Matth. (cap. 15).
 Mira Pharisaeorum scribarumque stultitia. Dei Filium arguunt quare traditiones hominum et praecepta non servet. Commune autem hic pro immundo ponitur: populus enim Judaeorum, partem Dei se esse jactitans, communes cibos vocat quibus omnes utuntur.
 
-@trecho Hieronymus
-ibidem). Pharisaeorum autem superfluum latratum furca rationis obtundit, idest Moysi et Isaiae interpretatione, ut nos adversantes haereticos verbo Scripturae vincamus: unde sequitur: At ille respondens ait: Bene prophetavit Isaias de vobis, hypocritae, sicut scriptum est. Populus hic labiis me honorat; cor autem eorum longe est a me.
+@trecho Hieronymus | (ibidem).
+Pharisaeorum autem superfluum latratum furca rationis obtundit, idest Moysi et Isaiae interpretatione, ut nos adversantes haereticos verbo Scripturae vincamus: unde sequitur: At ille respondens ait: Bene prophetavit Isaias de vobis, hypocritae, sicut scriptum est. Populus hic labiis me honorat; cor autem eorum longe est a me.
 
 @trecho Chrysostomus | (hom. 52 in Matth.).
 Quia enim non de legis transgressione, sed seniorum, discipulos accusabant, injuriose ipsos confundit, hypocritas vocans, quasi commendantes cum reverentia quadam id quod non conveniebat. Superaddit autem Isaiae Prophetae verbum, quasi de eis dictum; ac si diceret: Sicut hi de quibus dicitur, quod Deum labiis honorant, cor autem eorum ab eo longe est, in vanum pietatem custodire se dicunt, doctrinas hominum honorantes; ita et vos qui derelinquitis id quod interius curabile est, et justitiam colentes accusatis.
@@ -115,15 +115,12 @@ Vel ideo clam ingreditur, ne occasionem Judaei sumerent contra eum, tamquam ad i
 Sequitur: Et non potuit latere.
 
 @trecho Augustinus | de quaest. nov. et vet. testam. (cap. 77).
-autem voluit, et non potuit, infirma voluntas ejus esse videtur. Impossibile est autem ut Salvatoris voluntas non impleatur, nec potest velle quod scit fieri non debere; idcirco quod factum est, hoc voluisse dicendus est. Advertendum est autem, quod istud in finibus gestum est Gentilium, quibus adhuc tempus praedicandi non erat; ultro tamen venientes ad fidem non suscipere invidiae erat. Sic ergo factum est ut Salvator a discipulis proditus non esset, ab aliis tamen qui ingredientem domum viderant, proditus est, et incepit sciri quod esset in domo. A suis ergo noluit praedicari; requiri autem se voluit; et ita factum est.
+Si autem voluit, et non potuit, infirma voluntas ejus esse videtur. Impossibile est autem ut Salvatoris voluntas non impleatur, nec potest velle quod scit fieri non debere; idcirco quod factum est, hoc voluisse dicendus est. Advertendum est autem, quod istud in finibus gestum est Gentilium, quibus adhuc tempus praedicandi non erat; ultro tamen venientes ad fidem non suscipere invidiae erat. Sic ergo factum est ut Salvator a discipulis proditus non esset, ab aliis tamen qui ingredientem domum viderant, proditus est, et incepit sciri quod esset in domo. A suis ergo noluit praedicari; requiri autem se voluit; et ita factum est.
 
 @trecho Beda | (cap. 30 in Marc.).
 Ingressus etiam domum praecepit discipulis ne se cuiquam in regione ignota quis esset aperirent, ut exemplo ejus discerent, quibus sanandi infirmos gratiam conferret, in exhibitione miraculorum humani favoris gloriam quantum
 
-possent declinare, nec tamen a pio virtutis opere
-
-@ligacao
-cessare, quando hoc fieri vel fides bonorum juste mereretur, vel infidelitas pravorum necessario cogeret. Ipse enim suum illo introitum gentili feminae, et quibuscumque voluit publicavit.
+possent declinare, nec tamen a pio virtutis opere cessare, quando hoc fieri vel fides bonorum juste mereretur, vel infidelitas pravorum necessario cogeret. Ipse enim suum illo introitum gentili feminae, et quibuscumque voluit publicavit.
 
 @trecho Augustinus | de quaest. nov. et vet. testam. (quaest. 77).
 Denique mulier Chananaea audiens de illo intravit ad eum; quae nisi prius subjecisset se Deo, Judacorum beneficium consecuta non esset: de qua sequitur: Mulier enim statim ut audivit de eo, cujus filia habebat spiritum immundum, intravit, et procidit ad pedes ejus.

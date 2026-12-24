@@ -292,7 +292,10 @@ Matthaeus autem dicit cap. 19, quod accesserunt ad Jesum discipuli dicentes: «Q
 Recte autem in via tractabant de principatu. Similis enim est haec tractatio loco. Principatus enim sicut ingreditur, sic deferitur, et quamdiu tenetur, labitur et incertum est in qua mansione, idest in qua die, finiatur.
 
 @trecho Beda | (cap. 39, non remote a princ.)
-Inde autem videtur orta disputatio discipulorum de primatu, quia viderant Petrum, Jacobum et Joannem seorsum ductos in montem, secretumque eis ibi aliquid esse creditum; sed et Petro, secundum Matthaeum, claves regni caelorum esse promissas. Videns autem discipulorum cogitationes Dominus, curat desiderium gloriae humilitate sanare et primatum non esse quaerendum, prius simplici humilitatis commonet imperio: unde sequitur: Et residens vocavit duodecim, et ait illis: Si quis vult primus esse, erit omnium novissimus, et omnium minister, Hieronymus. Ubi notandum, quod illi euntes disputabant de principatu, ipse sedens docet humilitatem. Principes enim laborant, humiles quiescunt.
+Inde autem videtur orta disputatio discipulorum de primatu, quia viderant Petrum, Jacobum et Joannem seorsum ductos in montem, secretumque eis ibi aliquid esse creditum; sed et Petro, secundum Matthaeum, claves regni caelorum esse promissas. Videns autem discipulorum cogitationes Dominus, curat desiderium gloriae humilitate sanare et primatum non esse quaerendum, prius simplici humilitatis commonet imperio: unde sequitur: Et residens vocavit duodecim, et ait illis: Si quis vult primus esse, erit omnium novissimus, et omnium minister,
+
+@trecho Hieronymus
+Ubi notandum, quod illi euntes disputabant de principatu, ipse sedens docet humilitatem. Principes enim laborant, humiles quiescunt.
 
 @trecho Chrysostomus
 Appetebant quidem discipuli honorem habere a Domino; desiderium etiam eis inerat ut magnificarentur a Christo: quanto enim quis major est, tanto majoribus honoribus dignus existit: propter hoc non eorum desiderium impedivit, sed humilitatem introduxit.

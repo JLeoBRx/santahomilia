@@ -155,6 +155,33 @@ describe('Catena Aurea, Marcos, Etapa 1: texto latino', { skip: !fs.existsSync(p
     }
   });
 
+  test('as correções da divisão em trechos (tarefa 1-05) estão todas no texto, e nenhuma atribuição ficou no meio de um bloco', () => {
+    const seg = ler('marcos/revisao/segmentacao.json');
+    assert.equal(seg.correcoes.length, 15);
+    assert.deepEqual(colacao.segmentacao.aplicadas, seg.correcoes.map((c) => c.id));
+    for (const c of seg.correcoes) {
+      const txt = fs.readFileSync(path.join(LAT, `mc${String(c.capitulo).padStart(2, '0')}.txt`), 'utf8');
+      assert.ok(txt.includes(c.depois), c.id);
+      assert.ok(!txt.includes(c.antes), c.id);
+      assert.ok(c.evidencia && /Vivès|Turim|archive|Parma/.test(c.evidencia), c.id);
+    }
+    const autores = 'Alcuinus|Ambrosius|Anselmus|Athanasius|Augustinus|Basilius|Beda|Chrysologus|Chrysostomus|Cyprianus|Cyrillus|Damascenus|Didymus|Dionysius|Eusebius|Gelasius|Glossa|Gregorius|Haymo|Hieronymus|Hilarius|Isidorus|Leo|Origenes|Rabanus|Remigius|Severianus|Theophylactus|Titus|Victor';
+    const meio = new RegExp(`[^.!?:»] (${autores})(?: \\(|\\. [A-Z])`);
+    for (const n of caps) {
+      const txt = fs.readFileSync(path.join(LAT, `mc${String(n).padStart(2, '0')}.txt`), 'utf8');
+      for (const b of txt.split(/\n(?=@)/)) {
+        const [cab, ...resto] = b.split('\n');
+        const corpo = resto.join(' ');
+        if (/^@(trecho|ligacao)/.test(cab)) {
+          assert.doesNotMatch(corpo, meio, `capítulo ${n}: atribuição no meio de «${cab}»: ${corpo.slice(0, 80)}`);
+          assert.doesNotMatch(corpo, /^\s*[a-z][^ ]* ?[^ ]*\)/, `capítulo ${n}: indicação no texto de «${cab}»`);
+        }
+        // ligação que começa por minúscula só com «sequitur»
+        if (/^@ligacao/.test(cab)) assert.match(corpo.trim(), /^(?:[A-Z«]|sequitur)/, `capítulo ${n}: ligação «${corpo.slice(0, 40)}»`);
+      }
+    }
+  });
+
   for (const n of caps) {
     const txt = fs.readFileSync(path.join(LAT, `mc${String(n).padStart(2, '0')}.txt`), 'utf8');
     test(`capítulo ${n}: estrutura, sem notas dos editores e sem dúvida pendente`, () => {

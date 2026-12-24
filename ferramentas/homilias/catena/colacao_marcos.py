@@ -17,6 +17,11 @@ Léxico: as formas que aparecem ao menos três vezes em cada uma de duas leitura
 OCRs do archive.org e no OCR novo de Marcos), mais as da Vulgata de Marcos que estiverem no cache, menos uma lista
 de erros de OCR frequentes.
 
+Depois da divisão, as correções de revisao/segmentacao.json (tarefa 1-05, depois do encerramento da Etapa 1) são
+aplicadas ao texto de cada capítulo, antes de gravá-lo: trechos que a ferramenta não abriu (nome de autor sem fim de
+frase antes), ligações que são continuação do trecho anterior, palavras perdidas na fronteira de dois blocos e uma
+indicação que ficou no texto. Cada «antes» tem de estar uma vez só no capítulo.
+
 Uso:
   python3 colacao_marcos.py gerar          # gera latim/mcNN.txt, revisao/duvidas.json e revisao/colacao.json
   python3 colacao_marcos.py recortes CAP   # monta as imagens das dúvidas do capítulo CAP (no cache)
@@ -952,6 +957,26 @@ def imagem(n):
     return Image.open(arq)
 
 
+SEGMENTACAO = os.path.join(REV, 'segmentacao.json')
+
+
+def aplicar_segmentacao(textos):
+    """aplica as correções da divisão (revisao/segmentacao.json) ao texto de cada capítulo; para se uma não se aplica"""
+    if not os.path.exists(SEGMENTACAO):
+        return {'registradas': 0, 'aplicadas': []}
+    with open(SEGMENTACAO, encoding='utf-8') as f:
+        correcoes = json.load(f)['correcoes']
+    feitas = []
+    for c in correcoes:
+        txt, av, pr = textos[c['capitulo']]
+        if txt.count(c['antes']) != 1:
+            raise SystemExit('segmentação %s: «antes» aparece %d vez(es) no capítulo %d'
+                             % (c['id'], txt.count(c['antes']), c['capitulo']))
+        textos[c['capitulo']] = (txt.replace(c['antes'], c['depois']), av, pr)
+        feitas.append(c['id'])
+    return {'registradas': len(correcoes), 'aplicadas': feitas}
+
+
 def gerar(capitulos=None):
     """vota, divide e grava latim/mcNN.txt (todos, ou só os capítulos pedidos) e os dados da revisão"""
     import estrutura_marcos as E
@@ -961,6 +986,7 @@ def gerar(capitulos=None):
     texto, duvidas, variantes, est = votar(base, outras, lex, freq, decisoes)
     E.LEX = lex
     textos, cap_de = E.gerar_textos(texto, outras)
+    seg = aplicar_segmentacao(textos)
     os.makedirs(LAT, exist_ok=True)
     os.makedirs(REV, exist_ok=True)
     for c, (txt, _, _) in textos.items():
@@ -985,6 +1011,7 @@ def gerar(capitulos=None):
         d.pop('pos', None)
     usadas = {t.get('chave') for t in texto if t.get('regra') == 'decisao'}
     colacao = {
+        'segmentacao': seg,
         'estatisticas': dict(est),
         'decisoes': {'registradas': len(decisoes), 'aplicadas': len(usadas & set(decisoes)),
                      'sem_lugar': sorted(set(decisoes) - usadas)},

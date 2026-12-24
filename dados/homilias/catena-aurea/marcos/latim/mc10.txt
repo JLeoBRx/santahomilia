@@ -159,7 +159,11 @@ Sequitur: Qui contristatus in verbo abiit moerens.
 @trecho Chrysostomus | (homil. 64 in Matth. ante med.).
 Et causam tristitiae subdit Evangelista dicens: Erat enim possessiones habens multas. Non enim eodem modo afficiuntur qui pauca habent, et qui multa. Adjectio enim acquisitarum divitiarum majorem flammam cupiditatis accendit.
 
-Sequitur: Et circumspiciens Jesus, ait discipulis suis: Quam difficile qui pecuniam habent, in regnum Dei introibunt Theophylactus (super Difficile est divites intrare). Non hoc dicit quod divitiae malae sint, sed habentes ipsas ut custodiant: decet enim non ipsas habere, idest retinere et custodire, sed eis in necessariis uti, et in servitio hominis esse.
+@ligacao
+Sequitur: Et circumspiciens Jesus, ait discipulis suis: Quam difficile qui pecuniam habent, in regnum Dei introibunt
+
+@trecho Theophylactus | (super Difficile est divites intrare).
+Non hoc dicit quod divitiae malae sint, sed habentes ipsas ut custodiant: decet enim non ipsas habere, idest retinere et custodire, sed eis in necessariis uti, et in servitio hominis esse.
 
 @trecho Chrysostomus | (homil. 64 in Matth.).
 Dixit autem hoc Dominus discipulis pauperibus existentibus et nihil possidentibus, instruens eos inopiam non erubescere; et quasi excusando eis respondens, pro eo quod nihil eos habere concesserat. Sequitur: Discipuli autem obstupuerunt in verbis ejus. Manifestum est enim quoniam inopes existentes pro aliorum salute dolebant.

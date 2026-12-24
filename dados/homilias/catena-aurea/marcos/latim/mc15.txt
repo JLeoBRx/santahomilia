@@ -241,7 +241,10 @@ Addit autem Lucas, unde factae sunt tenebrae, idest solem obscuratum.
 Si tempus eclipsis fuisset, posset quis dicere quod naturalis fuisset haec passio; sed tunc decima quarta erat luna, cum naturalis eclipsis fieri nequit.
 
 @ligacao
-Sequitur: Et hora nona exclamavit Jesus voce magna dicens, Eli, Eli Hieronymus (super Et hora nona). Nona hora invenitur, eversa domo, decima dragma quae perierat.
+Sequitur: Et hora nona exclamavit Jesus voce magna dicens, Eli, Eli
+
+@trecho Hieronymus | (super Et hora nona).
+Nona hora invenitur, eversa domo, decima dragma quae perierat.
 
 @trecho Beda
 Nam et Adam peccante, scriptum est quod audiverit vocem Domini Dei ambulantis in Paradiso ad auram post meridiem; et qua hora primus Adam peccando mortem huic mundo invexit, eadem hora secundus Adam mortem moriendo destruxit. Et notandum, quod recedente a centro mundi sole, crucifixus est Dominus; oriente autem sole, resurrectionis suae mysteria celebravit: quia «mortuus est propter peccata nostra, et resurrexit propter justificationem nostram:» Rom. 4. Nec mireris verborum humilitatem, querimonias derelicti, eum formam servi scias, scandalum crucis videas. Sicut enim esurire et sitire et fatigari, non erant propria deitatis, sed corporales passiones; ita quod dicitur, Ut quid dereliquisti me? corporalis vocis erat proprium: quia solet secundum naturam corpus nullatenus velle a sibi conjuncta vita fraudari. Licet enim ipse Salvator dicebat hoc; sed proprie ostendebat corporis fragilitatem: ut homo ergo loquitur in eos circumferens motus, quod in periculis positi a Domino deseri nos putemus.
@@ -275,7 +278,10 @@ Et velum templi scissum est in duo, a summo usque deorsum. Videns autem Centurio
 Postquam narravit Evangelista passionem et mortem Christi, nune prosequitur de his quae post mortem Domini contigerunt: unde dicitur: Et velum templi scissum est in duo, a summo usque deorsum.
 
 @trecho Hieronymus | (super Velum).
-Velum templi scinditur, idest caelum aperitur, Theophylactus. Scissum est etiam velum, innuente Deo quod Spiritus sancti gratia a templo recedit, et scinditur ut sancta sanctorum ab omnibus videnda essent, et quod templum lugebit in Judaeis, cum calamitates deplorabunt, et vestimenta scindent. Hoc etiam et templum animatum, scilicet corpus Christi, ostendit, in cujus passione vestimentum ejus laceratum est, scilicet caro. Et aliud etiam significat: caro namque velum est nostri templi, scilicet mentis nostrae; virtus autem carnis scissa est in Christi passionibus a summo usque deorsum, scilicet ab Adam usque ad ultimos homines: nam et Adam effectus est sanus per passionem Christi, et ejus caro non manet sub maledicto, neque digna est corruptione: sed omnes incorruptione honorati sumus. Videns autem Centurio. Centurio dicitur qui centum est militum princeps. Videns autem quod ita potestative et dominabiliter expirasset, miratus est, et confessus est.
+Velum templi scinditur, idest caelum aperitur,
+
+@trecho Theophylactus
+Scissum est etiam velum, innuente Deo quod Spiritus sancti gratia a templo recedit, et scinditur ut sancta sanctorum ab omnibus videnda essent, et quod templum lugebit in Judaeis, cum calamitates deplorabunt, et vestimenta scindent. Hoc etiam et templum animatum, scilicet corpus Christi, ostendit, in cujus passione vestimentum ejus laceratum est, scilicet caro. Et aliud etiam significat: caro namque velum est nostri templi, scilicet mentis nostrae; virtus autem carnis scissa est in Christi passionibus a summo usque deorsum, scilicet ab Adam usque ad ultimos homines: nam et Adam effectus est sanus per passionem Christi, et ejus caro non manet sub maledicto, neque digna est corruptione: sed omnes incorruptione honorati sumus. Videns autem Centurio. Centurio dicitur qui centum est militum princeps. Videns autem quod ita potestative et dominabiliter expirasset, miratus est, et confessus est.
 
 @trecho Beda | (super Videns autem Centurio quod sic expirasset).
 Manifesta autem causa miraculi Centurionis exponitur, quod videns Dominum sic expirasse, idest spiritum emisisse, dixerit: Vere homo hic Filius Dei erat: nullus enim habet potestatem mittendi spiritum nisi qui animarum conditor est.

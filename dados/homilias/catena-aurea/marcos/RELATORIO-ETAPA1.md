@@ -301,3 +301,46 @@ A Etapa 2 (tradução portuguesa, do latim, com diário das escolhas) depende
 de autorização do responsável. A decisão da seção 6 já foi tomada (D5). A
 Etapa 3 (o cartão do dia no site, D2) vem depois e também depende de
 autorização. Nada da Catena entrou no site; os testes conferem isso.
+
+## 9. Correção da divisão em trechos, depois do encerramento (tarefa 1-05)
+
+Na revisão da tradução de Mc 1 (Etapa 2, ciclo 1), o revisor achou trechos
+mal divididos no latim. O responsável autorizou a correção em 24/12/2026
+(«Corrigir os blocos agora»). Antes de corrigir, todas as fronteiras de bloco
+de Marcos foram comparadas com Vivès, Turim e o OCR do archive.org de Parma.
+Acharam-se 15 casos, de quatro tipos:
+
+- **oito atribuições no meio de um bloco**: o nome do autor vem depois de
+  vírgula ou sem sinal, e a ferramenta só abre trecho depois de fim de frase.
+  Assim, o texto de Teofilato, Crisóstomo ou Jerônimo ficava sob o nome do
+  autor anterior (mc01, mc02 duas vezes, mc06, mc09, mc10, mc15 duas vezes);
+- **três ligações que eram continuação** da frase do trecho anterior,
+  cortadas num recuo do meio da frase (mc01, mc07, mc12);
+- **três palavras perdidas na fronteira**: a preposição que Parma imprime
+  com acento («à Deo», «À principibus»), que a votação tirou, e o «Si» que
+  abre um trecho de Agostinho (mc01, mc14, mc07);
+- **uma indicação que ficou no texto** do trecho, «ibidem).» (mc07).
+
+As correções estão em [`revisao/segmentacao.json`](revisao/segmentacao.json),
+com a evidência das edições em cada uma. `colacao_marcos.py gerar` as aplica
+ao texto gerado antes de gravá-lo, e o texto foi gerado de novo. A diferença
+é só a das 15 correções: a pontuação fica como estava, e nenhuma outra
+palavra muda.
+
+Depois da correção há 1455 trechos (Teofilato 362, Jerônimo 239,
+Crisóstomo 204; os outros autores sem mudança) e 192 ligações. Os números da
+seção 1 ficam como foram dados no encerramento.
+
+Um teste novo confere que as 15 correções estão no texto e que nenhum bloco
+tem atribuição no meio, indicação no texto ou ligação começada por
+minúscula, salvo «sequitur». A mesma regra, aplicada ao texto antigo, acha 11
+dos 15 casos; os quatro restantes são palavras perdidas, que só a comparação
+com as edições acha.
+
+Não foram mexidos os blocos que começam por minúscula onde Vivès e Turim têm
+maiúscula («simile», «invenerunt», «in hoc»): ali só a caixa difere, e
+nenhuma palavra falta.
+
+A tradução de Mc 1, já fechada, foi ajustada aos blocos novos sem mudar
+palavra: a ligação juntada e o trecho de Teofilato separado. Ver o diário da
+tradução, mc01.

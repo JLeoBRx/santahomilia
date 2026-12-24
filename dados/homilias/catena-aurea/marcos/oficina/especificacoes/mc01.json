@@ -1,7 +1,7 @@
 {
  "mudancas": [
   {
-   "bloco": "secao 10 trecho 5",
+   "bloco": "secao 10 trecho 4",
    "antes": "e que àquilo que eles mesmos de modo algum entendem, ou o dá a entender, ou o perdoa piedosamente aos que o pedem, ainda que não entendido,",
    "depois": "e que, às vezes, aquilo que eles mesmos de modo algum entendem, ou o dá a entender, ou o perdoa aos que pedem piedosamente, ainda que não entendido,",
    "motivo": "faltava «às vezes» (nonnunquam) na tradução de «et ea nonnunquam quae ipsi minime intelligunt»"
@@ -223,7 +223,7 @@
    "motivo": "R-mc01-36 (revisor): O mesmo que R-mc01-05. Com ela, o aviso de razão do bloco desaparece."
   },
   {
-   "bloco": "secao 13 trecho 14",
+   "bloco": "secao 13 trecho 15",
    "antes": "para que, isto é, a saber, os seus eleitos",
    "depois": "para que, isto é, os seus eleitos",
    "motivo": "R-mc01-37 (revisor): O mesmo que R-mc01-05 («videlicet»)."
@@ -237,11 +237,11 @@
   {
    "bloco": "secao 13 trecho 13",
    "antes": "Teofilato (pouco depois do fim do Com.",
-   "depois": "Teofilato (pouco antes do fim do Com.",
-   "motivo": "R-mc01-39 (revisor): G-25: «parum a fine» é «pouco antes do fim», como «parum a princ.» é «pouco depois do início» (tabela das indicações)."
+   "depois": "Teofilato | pouco antes do fim do Comentário ao cap. 1 de Marcos",
+   "motivo": "R-mc01-39 (revisor): G-25: «parum a fine» é «pouco antes do fim», como «parum a princ.» é «pouco depois do início» (tabela das indicações). Na tarefa 1-05 a atribuição passou a ser o cabeçalho do novo trecho de Teofilato (revisao/segmentacao.json, S02), e o «depois» registrado aqui passou a ser o do cabeçalho."
   },
   {
-   "bloco": "secao 13 trecho 19",
+   "bloco": "secao 13 trecho 20",
    "antes": "Jesus não foi manifestado a todos, aos que servem aos largos e plátanos louvores",
    "depois": "Jesus não foi manifestado a todos os que servem aos louvores largos e de plátanos",
    "motivo": "R-mc01-40 (revisor): G-26: «non omnibus … qui … serviunt»: o relativo restringe «todos», sem vírgula. «plataneis» está nas quatro leituras (as duas de Parma, Vivès e Turim) e fica traduzido literalmente («de plátanos»); a nota (4) dos editores de Parma na p. 347 (revisao/notas-tiradas.tsv) diz «P. Nicolai ponit plateanis» (de «platea», praça: os louvores das praças). A tradução segue a edição de Parma (D4); a leitura de Nicolai fica registrada aqui e no diário."
@@ -365,6 +365,18 @@
    "antes": "a barca da antiga conduta",
    "depois": "a barca do antigo modo de vida",
    "motivo": "R-mc01-60 (revisor): G-06, alternativa: «conversatio» → «modo de vida», em linha com o piloto («internae conversationis» → «do seu viver interior», seção 3, trecho 11); «conduta» lê-se como comportamento exterior."
+  },
+  {
+   "bloco": "secao 9 trecho 2",
+   "antes": "e do afastamento\n\n@ligacao\nde Deus, e porque",
+   "depois": "e do afastamento de Deus, e porque",
+   "motivo": "Tarefa 1-05 (revisor): a ligação 1 da seção 9 era a continuação da frase de Crisóstomo («ac elongationem a Deo», com a preposição reposta; revisao/segmentacao.json, S01); no latim o bloco foi juntado ao trecho anterior, e a tradução, que já dizia «do afastamento de Deus», junta os dois blocos sem mudar palavra."
+  },
+  {
+   "bloco": "secao 13 trecho 14",
+   "antes": "e pela fé dos povos que criam, Teofilato (pouco antes do fim do Com. no cap. 1 de Marcos). O leproso, porém,",
+   "depois": "e pela fé dos povos que criam.\n\n@trecho Teofilato | pouco antes do fim do Comentário ao cap. 1 de Marcos\nO leproso, porém,",
+   "motivo": "Tarefa 1-05 (revisor): «Theophylactus (parum a fine Com. in 1 cap. Marc.)» era a atribuição de um trecho de Teofilato dentro do trecho de Beda (revisao/segmentacao.json, S02). O trecho foi dividido; a indicação vai para o cabeçalho, na forma das outras («Com.» → «Comentário»). O latim de Parma termina o trecho de Beda com vírgula («populorum,»); a tradução põe ponto."
   }
  ],
  "duvidas": [
@@ -1323,61 +1335,61 @@
    "nota": "«a medio» → «a partir do meio» (vê seção 7)."
   },
   {
-   "bloco": "secao 13 trecho 13",
-   "latim": "Theophylactus (parum a fine Com. in 1 cap. Marc.).",
-   "traducao": "Teofilato (pouco antes do fim do Com. no cap. 1 de Marcos).",
-   "nota": "o autor aparece no meio do texto, com a indicação entre parênteses: o par «(» «)» fica no mesmo lugar, o ponto final depois do parêntese fica, como o latim; «parum a fine» → «pouco depois do fim» (forma de «parum a princ.»), e «Com.» fica abreviado («Comentário»). Pergunta G."
+   "bloco": "secao 13 trecho 14",
+   "latim": "Theophylactus | (parum a fine Com. in 1 cap. Marc.).",
+   "traducao": "Teofilato | pouco antes do fim do Comentário ao cap. 1 de Marcos",
+   "nota": "o autor aparece no meio do texto, com a indicação entre parênteses: o par «(» «)» fica no mesmo lugar, o ponto final depois do parêntese fica, como o latim; «parum a fine» → «pouco depois do fim» (forma de «parum a princ.»), e «Com.» fica abreviado («Comentário»). Pergunta G. Tarefa 1-05: a atribuição passou a ser o cabeçalho do novo trecho de Teofilato (revisao/segmentacao.json, S02), traduzida como as outras indicações do capítulo: «Com. in 1 cap. Marc.» → «Comentário ao cap. 1 de Marcos»."
   },
   {
-   "bloco": "secao 13 trecho 14",
+   "bloco": "secao 13 trecho 15",
    "latim": "Miraculum faciens tacerit jussit, et tamen taceri non potuit",
    "traducao": "Fazendo um milagre, mandou que fosse calado, e contudo não pôde ser calado",
    "nota": "«tacerit» é erro de Parma (D5 → «taceri»); lido «taceri jussit» → «mandou que fosse calado»."
   },
   {
-   "bloco": "secao 13 trecho 16",
+   "bloco": "secao 13 trecho 17",
    "latim": "cap. 9, secundum ord. ejus a med",
    "traducao": "cap. 9, segundo a ordem dele, a partir do meio",
    "nota": "«ejus» → «dele» (a ordem do autor); «a med» → «a partir do meio»."
   },
   {
-   "bloco": "secao 13 trecho 17",
+   "bloco": "secao 13 trecho 18",
    "latim": "radix enim omnium malorum est cupiditas:» 2 Tim. 6, unde Giezi avaritiam secutus lepra suffunditur",
    "traducao": "pois a raiz de todos os males é a cupidez:” 2Tm 6, por isso Giezi, tendo seguido a avareza, é coberto de lepra",
    "nota": "o texto de trabalho traz só a aspa de fecho «»» (sem a de abertura); a tradução tem só “fecho”. «2 Tim. 6» → «2Tm 6»; «unde» → «por isso»; vírgula de gerúndio («tendo seguido»). «cupiditas» → «cupidez»."
   },
   {
-   "bloco": "secao 13 trecho 17",
+   "bloco": "secao 13 trecho 18",
    "latim": "Giezi",
    "traducao": "Giezi",
    "nota": "nome próprio sem precedente em portugues/; a forma «Giezi» é a do latim, sem tradução. Não conferido."
   },
   {
-   "bloco": "secao 13 trecho 19",
+   "bloco": "secao 13 trecho 20",
    "latim": "Quae quidem lepra vero Sacerdoti secundum ordinem Melchisedech ostensa, oblatione mundatur",
    "traducao": "Esta lepra, mostrada ao verdadeiro Sacerdote segundo a ordem de Melquisedec, é limpa pela oblação",
    "nota": "«Sacerdoti» (capital de Parma, o Cristo) fica «Sacerdote» (nome divino como Parma o dá); «Melchisedech» → «Melquisedec»; «oblatione» → «oblação»."
   },
   {
-   "bloco": "secao 13 trecho 19",
+   "bloco": "secao 13 trecho 20",
    "latim": "Luc. 11; «Date eleemsynam, et omnia munda sunt vobis.»",
    "traducao": "Lc 11; “Dai esmola, e tudo vos é limpo.”",
    "nota": "«Luc. 11» → «Lc 11»; o ponto e vírgula de Parma fica antes da citação; aspas «» → “”; «eleemsynam» é erro de Parma (D5 → «eleemosynam»), lido «eleemosynam» → «esmola». «omnia munda sunt vobis» → «tudo vos é limpo» (concordância no singular)."
   },
   {
-   "bloco": "secao 13 trecho 19",
+   "bloco": "secao 13 trecho 20",
    "latim": "qui latis, atque plataneis serviunt laudibus, et propriis voluntatibus",
    "traducao": "Jesus não foi manifestado a todos os que servem aos louvores largos e de plátanos, e às próprias vontades",
    "nota": "«latis, atque plataneis» (Arquivo, Vives, Turim e Parma nova a trazem): palavra obscura, provavelmente «plateis» (praças); traduzi literalmente «largos e plátanos» (de plátano) e registrei como dúvida: o sentido é «louvores largos e de praça». Pergunta G."
   },
   {
-   "bloco": "secao 13 trecho 20",
+   "bloco": "secao 13 trecho 21",
    "latim": "Marc. 2, cap. 10",
    "traducao": "Mc 2, cap. 10",
    "nota": "«Marc. 2» como a edição dá (o capítulo é o 1; a edição traz «2»); numeração não corrigida; «não conferido»."
   },
   {
-   "bloco": "secao 13 trecho 19",
+   "bloco": "secao 13 trecho 20",
    "latim": "Date eleemsynam, et omnia munda sunt vobis",
    "traducao": "Dai esmola, e tudo vos é limpo",
    "nota": "«eleemsynam» é erro de Parma (D5 → «eleemosynam»); lido «eleemosynam» → «esmola»."
@@ -1464,7 +1476,7 @@
   },
   {
    "chave": "l362:2775:2815",
-   "bloco": "secao 13 trecho 14",
+   "bloco": "secao 13 trecho 15",
    "parma": "tacerit",
    "le": "taceri",
    "traducao": "mandou que fosse calado, e contudo não pôde ser calado",
@@ -1472,7 +1484,7 @@
   },
   {
    "chave": "l363:1066:689",
-   "bloco": "secao 13 trecho 19",
+   "bloco": "secao 13 trecho 20",
    "parma": "eleemsynam",
    "le": "eleemosynam",
    "traducao": "Dai esmola, e tudo vos é limpo",

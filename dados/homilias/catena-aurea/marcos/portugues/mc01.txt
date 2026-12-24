@@ -290,10 +290,7 @@ E havia na sinagoga deles um homem com espírito imundo, e exclamou, dizendo: Qu
 Porque a morte entrou no mundo pela inveja do diabo, por isso contra o próprio autor da morte devia operar primeiro o remédio da salvação; e por isso se diz: E havia na sinagoga deles um homem com espírito imundo.
 
 @trecho Crisóstomo
-Espírito, com efeito, chamam-se o anjo, e o ar, e a alma, e também o Espírito Santo. Para que, pois, por causa da comunhão do nome, não caiamos em erro, acrescenta, Imundo: imundo, porém, diz-se por causa da impiedade e do afastamento
-
-@ligacao
-de Deus, e porque se imiscui em todas as operações imundas e perversas.
+Espírito, com efeito, chamam-se o anjo, e o ar, e a alma, e também o Espírito Santo. Para que, pois, por causa da comunhão do nome, não caiamos em erro, acrescenta, Imundo: imundo, porém, diz-se por causa da impiedade e do afastamento de Deus, e porque se imiscui em todas as operações imundas e perversas.
 
 @trecho Agostinho | A Cidade de Deus, liv. 9, cap. 20 e 21
 Contra a soberba dos demônios, porém, quão grande poder tenha a humildade de Deus, que apareceu em forma de servo, os próprios demônios o sabem, a ponto de exprimirem estas palavras ao mesmo Senhor revestido da fraqueza da carne: pois se segue: E exclamou, dizendo: Que há entre nós e ti, Jesus Nazareno? Vieste antes do tempo perder-nos. Claro está nestas palavras que neles havia ciência, e não havia caridade: pois temiam dele a sua pena, e não amavam nele a justiça.
@@ -489,7 +486,10 @@ Segue-se: E oferece pela tua purificação o que Moisés ordenou, em testemunho 
 Mandou, com efeito, oferecer o dom que tinham por costume oferecer os que eram purificados, como em testemunho de que isto não era contra a Lei, mas antes confirmava a Lei, a tal ponto que ele mesmo operava os preceitos da Lei.
 
 @trecho Beda | no lugar citado, a partir do meio
-Se alguém, porém, estranha que o Senhor pareça aprovar o sacrifício judaico, quando a Igreja não o recebe, lembre-se de que ainda não oferecera na paixão o seu holocausto. Não convinha, porém, que fossem tirados os sacrifícios que significavam, antes que aquilo que era significado fosse confirmado pelo testemunho dos apóstolos que pregavam, e pela fé dos povos que criam, Teofilato (pouco antes do fim do Com. no cap. 1 de Marcos). O leproso, porém, embora o Senhor o tivesse proibido, tornou público o benefício: por isso se segue: Mas ele, saindo, começou a pregar, e a divulgar o discurso. Convém, com efeito, que o beneficiado seja grato, e dê graças, ainda que o benfeitor não precise.
+Se alguém, porém, estranha que o Senhor pareça aprovar o sacrifício judaico, quando a Igreja não o recebe, lembre-se de que ainda não oferecera na paixão o seu holocausto. Não convinha, porém, que fossem tirados os sacrifícios que significavam, antes que aquilo que era significado fosse confirmado pelo testemunho dos apóstolos que pregavam, e pela fé dos povos que criam.
+
+@trecho Teofilato | pouco antes do fim do Comentário ao cap. 1 de Marcos
+O leproso, porém, embora o Senhor o tivesse proibido, tornou público o benefício: por isso se segue: Mas ele, saindo, começou a pregar, e a divulgar o discurso. Convém, com efeito, que o beneficiado seja grato, e dê graças, ainda que o benfeitor não precise.
 
 @trecho Gregório | Morais, liv. 19, cap. 18
 Com razão, porém, se pergunta o que seja que o Senhor mandou ocultar o que fez, e nem por uma hora puderam ser ocultadas? Mas deve-se notar. Fazendo um milagre, mandou que fosse calado, e contudo não pôde ser calado, para que, isto é, os seus eleitos, seguindo os exemplos da sua doutrina, nas grandes coisas que fazem tenham por vontade ocultar-se, mas, para que aproveitem aos outros, sejam revelados contra a vontade. Não quis, pois, que algo se fizesse, e de modo algum pôde; mas deu, pelo magistério da doutrina, o exemplo do que os seus membros devem querer e do que se faça deles mesmo não querendo.

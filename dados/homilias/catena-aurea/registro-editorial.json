@@ -79,7 +79,7 @@
   },
   "etapa_1": {
    "titulo": "Texto latino de trabalho de Marcos",
-   "estado": "concluída; o responsável decidiu os erros de impressão de Parma (D5)",
+   "estado": "concluída; o responsável decidiu os erros de impressão de Parma (D5); divisão em trechos corrigida depois do encerramento (1-05)",
    "aprovacao": "«Autorizar Etapa 1», resposta do responsável, em 23/12/2026, à pergunta «Autoriza a Etapa 1 (texto latino de Marcos) conforme o plano?»",
    "plano": "marcos/INVENTARIO-ETAPA0.md, seção 8",
    "metodo": "Base: Parma, tomo 11 (D4). Além dos OCRs do archive.org de Parma, Vivès e Turim, entra uma quarta leitura: um OCR novo das imagens de Parma (Tesseract, latim), página por página, que dá a imagem e a posição de cada palavra. As quatro leituras são alinhadas palavra a palavra e votam; o que não se resolve pelas regras vai para a conferência na imagem de Parma, com a decisão registrada em marcos/revisao/. Ferramentas em ferramentas/homilias/catena/.",
@@ -107,6 +107,13 @@
      "titulo": "Tabela de seções confirmada pelo texto, testes e relatório da Etapa 1",
      "estado": "concluída",
      "resultado": "A tabela das seções (marcos/secoes.json) ficou confirmada pelo texto estabelecido, sem mudança de alcance. A conferência da divisão (estrutura_marcos.py, conferir_divisao) passou a ver também o fim do Evangelho de cada seção: acaba pelo último versículo do alcance, salvo os versículos partidos Mc 6,6 e 15,20. Ela achou a linha perdida «mitteretur.» (Mc 9,41): numa linha de uma palavra só com sujeira ao lado, os pontos baixavam a altura da linha e ela passava por ruído; vale agora também a altura das palavras de três letras ou mais (nenhuma outra linha mudou nos 17 arquivos). Em Mc 1,28 Parma acrescenta «quoniam invidia diaboli mors intravit in orbem terrarum contra ipsum», com a nota dos editores de que Nicolai omite e de que não está na Bíblia (Turim traz o mesmo): fica no texto, registrado na decisão e em FIM_DIFERENTE. Nos cabeçalhos das seções, as páginas do Evangelho (no começo do capítulo) e as do comentário vão à parte. Testes novos: a conferência da divisão sem problema (só a exceção conhecida da seção 4 do capítulo 3), as páginas nos cabeçalhos das seções e nenhuma linha de texto começando por sinal; 859 testes passam. Relatório da Etapa 1 em marcos/RELATORIO-ETAPA1.md, com os 86 erros de impressão de Parma mantidos (71 certos e 15 prováveis) para a decisão do responsável; LEIA-ME atualizado."
+    },
+    {
+     "id": "1-05",
+     "titulo": "Correção da divisão em trechos, depois do encerramento",
+     "estado": "concluída",
+     "autorizacao": "«Corrigir os blocos agora», resposta do responsável, em 24/12/2026, à pergunta «Corrijo agora os seis cortes de blocos no latim (sem mudar palavra) ou deixo para a Etapa 3?»",
+     "resultado": "Todas as fronteiras de bloco de Marcos foram comparadas com Vivès, Turim e o OCR do archive.org de Parma. Os seis casos achados na revisão de mc01 eram 15: oito atribuições no meio de um bloco, três ligações que continuavam a frase anterior, três palavras perdidas na fronteira (S01, S13, S14, repostas com a leitura das edições; a preposição «à»/«À» de Parma tinha caído na votação) e uma indicação que ficou no texto. As correções estão em marcos/revisao/segmentacao.json e são aplicadas por colacao_marcos.py gerar; o texto foi gerado de novo, e a diferença é só a delas. Ficaram 1455 trechos e 192 ligações (antes, 1447 e 194). Relatório: marcos/RELATORIO-ETAPA1.md, seção 9. A tradução fechada de mc01 foi ajustada aos blocos novos (tarefa 2-03)."
     }
    ],
    "relatorio": "marcos/RELATORIO-ETAPA1.md",
@@ -149,14 +156,15 @@
          "entregue": "2026-12-24, pelo tradutor da oficina (rascunho, especificação e diário de trabalho em marcos/oficina/)",
          "revisao": "2026-12-24, pelo revisor: APROVADO PARA FECHAMENTO com 60 correções (R-mc01-01 a R-mc01-60) aplicadas pelo revisor com «aplicar-revisao»; perguntas G-01 a G-31 decididas; lições do ciclo 1 para mc02 (marcos/oficina/revisao.md)",
          "fechamento": "2026-12-24: marcos/portugues/mc01.txt; conferência em marcos/revisao-traducao/mc01.json (165 blocos, 0 erros, 1 aviso examinado; 61 mudanças, 170 dúvidas, 11 erros de Parma); entrada completa no diário oficial (marcos/DIARIO-DA-TRADUCAO.md)",
-         "para_o_responsavel": "Seis defeitos de segmentação achados no latim de trabalho (Etapa 1): duas ligações que continuam o trecho anterior (mc01, seção 9, ligação 1; uma em mc07) e quatro atribuições a outro autor dentro de um trecho (mc01, seção 13, trecho 13; mc02; mc10; mc15). As palavras estão certas; a divisão em blocos, não. A tradução segue os blocos como estão; a correção da estrutura depende de autorização do responsável."
+         "para_o_responsavel": "Seis defeitos de segmentação achados no latim de trabalho (Etapa 1): duas ligações que continuam o trecho anterior (mc01, seção 9, ligação 1; uma em mc07) e quatro atribuições a outro autor dentro de um trecho (mc01, seção 13, trecho 13; mc02; mc10; mc15). As palavras estão certas; a divisão em blocos, não. A tradução segue os blocos como estão; a correção da estrutura depende de autorização do responsável. Decidido pelo responsável em 24/12/2026 («Corrigir os blocos agora»): corrigidos na tarefa 1-05 (15 casos ao todo, depois da comparação de todas as fronteiras com as edições).",
+         "ajuste_depois_da_1_05": "mc01 ajustado aos blocos novos sem mudar palavra: a ligação 1 da seção 9 juntada ao trecho 2 de Crisóstomo; o trecho 13 da seção 13 dividido, com o novo trecho 14 de Teofilato (os trechos seguintes da seção 13 passam um número adiante). Especificação com os rótulos novos e duas mudanças da tarefa 1-05; conferência registrada de novo (165 blocos, 0 erros)."
         }
        ]
       }
      ]
     }
    ],
-   "pendente_do_responsavel": "Avaliar a revisão de mc01 (ciclo 1) e decidir se os seis defeitos de segmentação do latim de trabalho (registrados na tarefa 2-03, ciclo 1) se corrigem agora (dividir ou juntar blocos, sem mudar palavra) ou na Etapa 3. O ciclo 1 continua com mc02 no tradutor, já autorizado."
+   "pendente_do_responsavel": "Avaliar a revisão de mc01 (ciclo 1) e a correção da divisão em trechos (tarefa 1-05). O ciclo 1 continua com mc02 no tradutor, já autorizado."
   },
   "etapa_3": {
    "titulo": "Integração ao site e distribuição pelos versículos",

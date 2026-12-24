@@ -108,7 +108,10 @@ Sequitur: Ali? autem dicebant, quia Elias est.
 @trecho Theophylactus | (Marc. 6, super Alii dicebant, Elias est).
 Confutabat enim multos homines Joannes quando dicebant Matth. 3: «Genimina viperarum.»
 
-Sequitur: Alii autem dicebant, quia Propheta est, quasi unus ex Prophetis, Chrysostomus. Mihi quidem videtur hunc Prophetam die re. de quo Moyses dixit Deut. 18: «Prophetam suscitabit vobis Deus de fratribus vestris.». Recte quidem; sed quia manifeste dicere trepidabant, Hic est Christus, Moysi utebantur voce, propriam suspicionem velantes, praepositorum suorum timore. Sequitur: Quo audito, Herodes ait: Quem ego decollavi Joannem, hic a mortuis resurrexit. Per ironiam hoc Herodes expresse pronuntiat.
+Sequitur: Alii autem dicebant, quia Propheta est, quasi unus ex Prophetis,
+
+@trecho Chrysostomus
+Mihi quidem videtur hunc Prophetam die re. de quo Moyses dixit Deut. 18: «Prophetam suscitabit vobis Deus de fratribus vestris.». Recte quidem; sed quia manifeste dicere trepidabant, Hic est Christus, Moysi utebantur voce, propriam suspicionem velantes, praepositorum suorum timore. Sequitur: Quo audito, Herodes ait: Quem ego decollavi Joannem, hic a mortuis resurrexit. Per ironiam hoc Herodes expresse pronuntiat.
 
 @trecho Theophylactus | (Marc. 6, super Quia Joannes Baptista surrexit).
 Vel aliter. Sciens Herodes quod Joannem justum existentem sine causa occiderat, credebat eum a mortuis resurrexisse, et quod ex resurrectiones suscepisset miraculorum operationem.
