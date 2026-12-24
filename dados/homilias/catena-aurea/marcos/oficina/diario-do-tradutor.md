@@ -5742,3 +5742,40 @@ Pontuação: sai o «?» depois de «Abiit»; entra o «:» antes de «officium�
 - Só escrevi em `oficina/` (rascunhos/mc14.txt, especificacoes/mc14.json e este diário). Não toquei em latim/, fontes/, portugues/, revisao/, revisao-traducao/ nem nos documentos do projeto.
 - Commit de entrega: ver a mensagem do commit «Catena 2-03 (oficina): mc14 entregue (ciclo 4)».
 Entregue para revisão.
+
+## Fecho do lote mc11 a mc14 (tarefa 2-03, ciclo 4)
+
+### Commits de entrega
+
+| Capítulo | Commit |
+|---|---|
+| mc11 | `2da2ff4` |
+| mc12 | `cf56e23` (correção posterior das maiúsculas em `8186248`) |
+| mc13 | `72bf248` |
+| mc14 | `0236387` (parcial, seções 1-4), `1e300cf` (parcial, seções 1-6), `562998f` (parcial, seções 1-8), `ba5998e` (inteiro) |
+
+### Verificação final
+
+| Capítulo | Blocos | medir-rascunho | verificar-espec | verificar-diario |
+|---|---|---|---|---|
+| mc11 | 87 | 0 erros, 1 aviso (razão), com exame | 0 | 0 |
+| mc12 | 90 | 0 erros, 1 aviso (razão), com exame | 0 | 0 |
+| mc13 | 90 | 0 erros, 1 aviso (fórmula), com exame | 0 | 0 |
+| mc14 | 204 | 0 erros, 6 avisos (4 de razão, 1 de algarismos, 1 de razão na ligação), todos com exame | 0 | 0 |
+
+- Testes: `node --test "ferramentas/testes/*.test.mjs"` → 876 aprovados, 0 falhas.
+- Nenhum aviso de fórmula além do exame do mc13 (seção 7, trecho 2: «sequitur» é verbo, e não fórmula de ligação).
+
+### Duas notas de honestidade sobre o lote
+
+- O commit `8186248` (correção do mc12) levou também, por engano, o rascunho do mc13 ainda sem especificação; nesse commit o teste de «cada rascunho tem especificação» falhava. O commit seguinte (`72bf248`) trouxe a especificação e o diário do mc13, e os testes voltaram a 876/0.
+- No mc14, as partes 1 a 3 foram feitas com a seção 4 incluída na primeira parcial, porque o erro de Parma de «cumque/eumque» (página 422) pertence à seção 4 mas cai na faixa de páginas da seção 3; a ferramenta o exigiria registrado num parcial que terminasse na seção 3.
+
+### Limitações do lote
+
+- As referências bíblicas (por exemplo «Mt 26,25» dado como «cap. 27», «Ef 2,8» na citação de Jerônimo, «Is 66», «Sl 109», «Sl 119») não foram conferidas contra um texto bíblico.
+- As testemunhas de `fontes/` foram comparadas só por texto, sem as imagens; a parte E de cada capítulo traz as buscas que rodei de fato, e a frase «nenhuma testemunha foi achada» significa que a busca por texto não achou a frase.
+- Não consultei o Oxford nem tradução moderna.
+- Muitas linhas do log dizem «grep específico não feito; ver E»: o grep de precedente só foi feito para os termos listados na parte E.
+
+Entregue para revisão.
