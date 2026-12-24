@@ -489,5 +489,5 @@ Resultados (comandos rodados na raiz do repositório):
 - `verificar-espec mc01 dados/homilias/catena-aurea/marcos/oficina/especificacoes/mc01.json`: 0 problemas.
 - `verificar-diario mc01`: 0 citações fora dos textos.
 - `node --test "ferramentas/testes/*.test.mjs"`: 863 aprovados e 1 reprovado. O que reprova é o teste do estado do piloto de mc01 (catena.test.mjs, linha 251), que exige `@parcial secoes 1-4` e só dois erros de Parma; o item 8 da seção 11 manda tirar `@parcial` e acrescentar os erros das seções 5 a 13, e por isso ele reprova. Motivo registrado, como manda a seção 11, item 3; não alterei `ferramentas/`. Ver G (última pergunta).
-Hash do commit de entrega: registrado em linha própria depois do envio.
+Hash do commit de entrega: 80fd45f (mc01, seções 5 a 13); enviado ao ramo `claude/catena-aurea-etapa0`, depois de um `git merge` da ponta remota (`a4bafc2`, que só autorizava o ciclo 1 em `revisao.md` e no registro editorial).
 Entregue para revisão (mc01, seções 5 a 13). mc02 não começado: parada pela exceção do item 3 da seção 11, à espera do revisor sobre o teste.
