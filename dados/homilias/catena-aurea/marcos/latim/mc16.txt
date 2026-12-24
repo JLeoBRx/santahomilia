@@ -65,7 +65,7 @@ Aut intelligamus Matthaeum tacuisse de illo Angelo quem intrantes viderunt, Marc
 Quidam autem dicunt, quod aliae fuerunt mulieres quae dicuntur a Matthaeo, aliae quae a Marco; sed Maria Magdalena sequebatur omnes fervidam festinationem habens et ardentem affectum.
 
 @trecho Severianus
-Introierunt ergo mulieres ad sepulcrum, u! consepultae Christo, Christo consurgerent de sepulcro: vident juvenem, ut cernerent nostrae resurrectionis aetatem: quia nescit resurrectio senectutem; et ubi nasci morique homo nescit, ibi aetas nec admittit detrimenta nec indiget incrementis: unde juvenem non senem, non infantem. sed jucundam aetatem viderunt.
+Introierunt ergo mulieres ad sepulcrum, ut consepultae Christo, Christo consurgerent de sepulcro: vident juvenem, ut cernerent nostrae resurrectionis aetatem: quia nescit resurrectio senectutem; et ubi nasci morique homo nescit, ibi aetas nec admittit detrimenta nec indiget incrementis: unde juvenem non senem, non infantem. sed jucundam aetatem viderunt.
 
 @trecho Beda | (super Viderunt juvenem sedentem).
 Viderunt autem juvenem sedentem in dextris, idest ad meridianam partem loci illius ubi positum erat: corpus enim quod supinum jacens, caput habebat ad occasum, dextram necesse erat habere ad austrum.
@@ -80,7 +80,7 @@ Vident etiam juvenem sedentem a dextris, quia resurrectio recipit nil sinistram.
 Vel stola candida coopertus apparuit, quia festivitatis nostrae gaudia nuntiavit: candor etenim vestis, splendorem nostrae denuntiat solemnitatis.
 
 @trecho Hieronymus | (super Erat quippe magnus).
-Vestis eliam candida vera laetitia est, hoste depulso regnoque adepto, rege pacis quaesito et invento, et nunquam dimisso. Hic igitur juvenis formam resurrectionis timentibus mortem ostendit. Quod autem obstupuerunt, id est «quod oculus non vidit nec auris audivit nec in cor hominis ascendit, quae praeparavit Deus diligentibus se:» Isai. 64.
+Vestis etiam candida vera laetitia est, hoste depulso regnoque adepto, rege pacis quaesito et invento, et nunquam dimisso. Hic igitur juvenis formam resurrectionis timentibus mortem ostendit. Quod autem obstupuerunt, id est «quod oculus non vidit nec auris audivit nec in cor hominis ascendit, quae praeparavit Deus diligentibus se:» Isai. 64.
 
 @ligacao
 Sequitur: Qui dicit illis, Nolite expavescere.
@@ -171,7 +171,7 @@ Septem ergo daemonia Maria habuit, quae universis vitiis plena fuit. Aut septem 
 Ei autem de qua ejecerat septem daemonia, primo ostenditur: quia meretrices et publicani praecedent synagogam in regnum Dei, ut latro praecessit Apostolos.
 
 @trecho Beda | (ubi supra).
-In principio etiam mulier inductrix culpae viro fuit; nunc quae mortem primo gustavit, resurrectionem primo videt, ne perpetui reatus apud viros opprobrium sustineret: et quae viro culpam transfuderat, transfudit et gratiam: nam sequitur Illa vadens nuntiavit his qui cum co fuerant, lugentibus et flentibus.
+In principio etiam mulier inductrix culpae viro fuit; nunc quae mortem primo gustavit, resurrectionem primo videt, ne perpetui reatus apud viros opprobrium sustineret: et quae viro culpam transfuderat, transfudit et gratiam: nam sequitur Illa vadens nuntiavit his qui cum eo fuerant, lugentibus et flentibus.
 
 @trecho Hieronymus | (ubi supra).
 Flent et lugent qui nondum viderunt; sed non post multum consolabuntur: «Beati enim qui lugent nunc, quoniam ipsi consolabuntur:» Matth. 5.
@@ -269,7 +269,7 @@ In quo satis videtur ostendere novissimum cum illis in terra praemissum habuisse
 In veteri testamento cognovimus quod Elias sit raptus in caelum. Sed aliud est caelum aethereum, aliud caelum aereum. Caelum quippe aereum terrae est proximum. In caelum itaque aereum Elias sublevatus est, ut in secretam quamdam regionem terrae repente duceretur, ubi in magna jam carnis et spiritus quiete viveret, quo ad usque ad finem mundi redeat, et mortis debitum solvat. Notandum quoque est, quod Elias in curru legitur ascendisse, ut videlicet aperte illis demonstraretur quia homo purus adjutorio indigebat alieno. Redemptor autem noster non curru, non Angelis sublevatus legitur: quia qui fecerat omnia, super omnia sua virtute ferebatur. Considerandum vero nobis est, quod Marcus subdit, Et sedet a dextris Dei; cum Stephanus dicat Act. 7: «Video caelos apertos, et Filium hominis stantem a dextris Dei.» Sed sedere judicantis est, stare vero pugnantis vel adjuvantis. Stephanus ergo in laboris certamine positus stantem vidit, quem adjutorem habuit; sed hunc post assumptionem Marcus sedere describit: quia post assumptionis suae gloriam judex in fine videbitur.
 
 @trecho Augustinus | de Symbolo.
-Sessionem igitur istam non accipiamus quasi sit in humanis membris positus; tamquam Pater sedeat in sinistra, et Filius sedeat a dextris; sed ipsam dexteram intelligimus potestatem quam accepit ille homo a Deo, ut veniat judicaturus qui primo venerat judicandus. Sedere enim, habitare intelligitur; quomodo dicitur de quocumque homine, In illa patria sedit per tres annos: ergo credite habitare Christum in dextera Dei Patris. Beatus enim est, et habitat in beatitudine, quae dextera Patris vocatur: ibi enim omnis dextera est, quia nulla est ibi miseria.
+Sessionem igitur istam non accipiamus quasi sit in humanis membris positus; tamquam Pater sedeat in sinistra, et Filius sedeat a dextris; sed ipsam dexteram intelligimus potestatem quam accepit ille homo a Deo, ut veniat judicaturus qui primo venerat judicandus. Sedere enim, habitare intelligitur; quomodo dicitur de quocumque homine, In illa patria sedit per tres annos: sic ergo credite habitare Christum in dextera Dei Patris. Beatus enim est, et habitat in beatitudine, quae dextera Patris vocatur: ibi enim omnis dextera est, quia nulla est ibi miseria.
 
 @ligacao
 Sequitur: Illi autem profecti praedicaverunt ubique, Domino cooperante, et. sermonem confirmante sequentibus signis.

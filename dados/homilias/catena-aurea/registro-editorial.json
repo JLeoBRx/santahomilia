@@ -47,7 +47,8 @@
    "aprovacao": "«Podemos seguir A, é o caminho mais fiel a testemunha-base, mas documenta em nota com detalhes e mantendo a fidelidade deste projeto.», resposta do responsável, em 24/12/2026 (UTC), à pergunta «Nos 86 erros de impressão de Parma, o latim mantém a forma de Parma (A) ou é corrigido (B)?»",
    "origem": "marcos/RELATORIO-ETAPA1.md, seção 6",
    "alteracoes": [
-    "Tarefa 1-07 (24/12/2026, com a autorização do responsável): a linha l385:351:3607 («ihi» → «ibi», capítulo 6, p. 369, grau «certo») saiu da tabela, porque a imagem mostra «ibi» (era leitura dos dois OCRs); entraram l387:2517:3167 («de mihi» → «des mihi») e l389:2210:3515 («vel sine» → «vel fine»), ambas «certo», no capítulo 6. A tabela tem 87 casos (72 certos e 15 prováveis); o texto da decisão acima fica como foi aprovado."
+    "Tarefa 1-07 (24/12/2026, com a autorização do responsável): a linha l385:351:3607 («ihi» → «ibi», capítulo 6, p. 369, grau «certo») saiu da tabela, porque a imagem mostra «ibi» (era leitura dos dois OCRs); entraram l387:2517:3167 («de mihi» → «des mihi») e l389:2210:3515 («vel sine» → «vel fine»), ambas «certo», no capítulo 6. A tabela tem 87 casos (72 certos e 15 prováveis); o texto da decisão acima fica como foi aprovado.",
+    "Tarefa 1-07, busca em mc01 a mc16 (24/12/2026, regra D6): entraram oito casos vistos na imagem de Parma: l354:2776:535 «faciam» → «faciem» (mc01, p. 338, certo), l354:2236:1735 «nomina» → «nomine» (mc01, p. 338, provável: Vivès também traz «nomina»), l358:2016:2838 «designat» → «desiderat» (mc01, p. 342, certo), l373:613:3645 «bi» → «hi» (mc04, p. 357, certo), l389:892:2442 «multa» → «multae» (mc06, p. 373, certo), l392:955:3458 «abluit» → «ablui» (mc07, p. 376, certo), l438:2720:1731 «cumque» → «eumque» (mc14, p. 422, certo) e l447:526:2807 «purpuram» → «purpura» (mc15, p. 431, certo). A tabela tem 95 casos (79 certos e 16 prováveis); o texto da decisão acima fica como foi aprovado."
    ]
   },
   {
@@ -56,7 +57,10 @@
    "decisao": "Palavras perdidas (que Parma imprime e o texto de trabalho não tem), leituras erradas dos OCRs (onde Parma imprime a forma certa) e defeitos da divisão em trechos, achados pelo revisor e confirmados na imagem de Parma, são corrigidos pelo revisor no latim (decisoes.tsv, segmentacao.json ou palavras-repostas.json, com a evidência da imagem), sem nova pergunta a cada caso; a tradução é ajustada, e cada correção é relatada na revisão do ciclo. Um erro de impressão de Parma achado assim entra na tabela D5 e segue a D5. O que a imagem não resolve, ou que mude uma decisão do responsável, volta a ele.",
    "estado": "aprovada",
    "aprovacao": "«Aprovar os três», resposta do responsável, em 24/12/2026 (UTC), à pergunta «Aprova o ciclo 2, a tarefa 1-07 com a regra permanente e o ciclo 3 (mc07 a mc10)?»",
-   "origem": "marcos/oficina/revisao.md, revisão do ciclo 2, «Para o responsável (proposta de tarefa 1-07)»"
+   "origem": "marcos/oficina/revisao.md, revisão do ciclo 2, «Para o responsável (proposta de tarefa 1-07)»",
+   "aplicacoes": [
+    "Tarefa 1-07, busca em mc01 a mc16 (24/12/2026): 14 palavras repostas e 54 leituras do OCR corrigidas, cada uma vista na imagem; relatadas em marcos/RELATORIO-ETAPA1.md, seção 11, e na revisão do ciclo 3."
+   ]
   }
  ],
  "etapas": {
@@ -136,9 +140,9 @@
     {
      "id": "1-07",
      "titulo": "Falhas do latim de trabalho vistas na imagem de Parma (palavras perdidas, leituras do OCR, divisão), depois do encerramento",
-     "estado": "em andamento: mc03 a mc06 corrigidos; a busca das mesmas classes em mc07 a mc16 segue, antes do ciclo 3",
+     "estado": "concluída",
      "autorizacao": "«Aprovar os três», resposta do responsável, em 24/12/2026 (UTC), à pergunta «Aprova o ciclo 2, a tarefa 1-07 com a regra permanente e o ciclo 3 (mc07 a mc10)?»",
-     "resultado": "mc03 a mc06: as dezesseis falhas achadas na revisão do ciclo 2 da tradução, cada uma vista na imagem de Parma, foram corrigidas. Leituras dos dois OCRs (que leem a mesma imagem e erraram juntos), em marcos/revisao/decisoes.tsv, no bloco «Tarefa 1-07»: o «!» depois de «tenent.» (mc03), «pari» → «parvi» (mc04), «Hi» → «Et» e «ceret» → «faceret» (mc05), «Ali?» → «Alii» e «die re.» → «dicere» (mc06); e a decisão l385:351:3607, que lia «ihi» e o dava como erro de impressão, foi revista para «ibi» (a imagem, p. 369, mostra «ibi»), com a decisão anterior descrita na nota. Dois erros de impressão que a votação tinha deixado cair entraram no texto e na tabela D5: «protinus de mihi» (Parma «de-» no fim da linha, por «des») e «vel sine» (por «fine»), ambos em mc06. Divisão e palavras perdidas no fim da seção, em marcos/revisao/segmentacao.json, S16 a S22: «evitentur.» (mc03, fim da seção 3), a indicação de Crisóstomo vazia (mc03), a indicação de Agostinho partida e a quebra de parágrafo depois de «dum» (mc05), o «4.» no fim do Evangelho da seção 3, o trecho de Remígio dentro do de Teofilato e «fient.» (mc06, fim da seção 6). O latim foi gerado de novo (colacao_marcos.py gerar); a diferença é só destes pontos (mc03 a mc06). A tabela erros-de-parma.tsv passou de 86 a 87 casos (72 certos e 15 prováveis). As traduções fechadas de mc03 a mc06 foram ajustadas nos blocos atingidos (9 mudanças com o motivo «Tarefa 1-07 (revisor)»; em mc06 a seção 4 ganhou o trecho de Remígio, e os rótulos dos blocos seguintes foram renumerados nas especificações), e as quatro conferências foram registradas de novo (0 erros)."
+     "resultado": "mc03 a mc06: as dezesseis falhas achadas na revisão do ciclo 2 da tradução, cada uma vista na imagem de Parma, foram corrigidas. Leituras dos dois OCRs (que leem a mesma imagem e erraram juntos), em marcos/revisao/decisoes.tsv, no bloco «Tarefa 1-07»: o «!» depois de «tenent.» (mc03), «pari» → «parvi» (mc04), «Hi» → «Et» e «ceret» → «faceret» (mc05), «Ali?» → «Alii» e «die re.» → «dicere» (mc06); e a decisão l385:351:3607, que lia «ihi» e o dava como erro de impressão, foi revista para «ibi» (a imagem, p. 369, mostra «ibi»), com a decisão anterior descrita na nota. Dois erros de impressão que a votação tinha deixado cair entraram no texto e na tabela D5: «protinus de mihi» (Parma «de-» no fim da linha, por «des») e «vel sine» (por «fine»), ambos em mc06. Divisão e palavras perdidas no fim da seção, em marcos/revisao/segmentacao.json, S16 a S22: «evitentur.» (mc03, fim da seção 3), a indicação de Crisóstomo vazia (mc03), a indicação de Agostinho partida e a quebra de parágrafo depois de «dum» (mc05), o «4.» no fim do Evangelho da seção 3, o trecho de Remígio dentro do de Teofilato e «fient.» (mc06, fim da seção 6). O latim foi gerado de novo (colacao_marcos.py gerar); a diferença é só destes pontos (mc03 a mc06). A tabela erros-de-parma.tsv passou de 86 a 87 casos (72 certos e 15 prováveis). As traduções fechadas de mc03 a mc06 foram ajustadas nos blocos atingidos (9 mudanças com o motivo «Tarefa 1-07 (revisor)»; em mc06 a seção 4 ganhou o trecho de Remígio, e os rótulos dos blocos seguintes foram renumerados nas especificações), e as quatro conferências foram registradas de novo (0 erros). Busca das mesmas classes em mc01 a mc16 (24/12/2026, pela regra D6): o revisor comparou o texto com cada edição (palavras que faltam entre as mesmas vizinhas; formas em que Vivès e Turim concordam contra o texto; formas que nenhuma das duas traz; as confusões típicas do OCR) e viu cada candidato na imagem de Parma. Entraram catorze palavras repostas (P10 a P23 em marcos/revisao/palavras-repostas.json: mc01 três, mc02, mc03, mc04, mc07, mc08, mc09, mc11, mc13, mc14, mc15 e mc16 uma cada), 54 decisões de leitura em marcos/revisao/decisoes.tsv, no bloco «Tarefa 1-07, continuação» (letras trocadas, acentos inventados pelo OCR, o «Æ» ligado, letras quebradas lidas «!», «de cet» → «decet»), e oito erros de impressão de Parma na tabela D5 («faciam», «nomina» e «designat» em mc01; «bi» em mc04; «multa» em mc06; «abluit» em mc07; «cumque» em mc14; «purpuram» em mc15). Ficaram como Parma imprime, por fazerem sentido, «sit» (mc03), «fiant» (mc14), «sacrae» (mc15), «Ei autem» (mc16) e «etiam» sem «sed» (mc06). O latim foi gerado de novo; a diferença é só destes pontos. As traduções fechadas mudaram em cinco lugares (mc01 dois, mc02 um, mc04 dois), com o motivo «Tarefa 1-07 (revisor)»; as citações latinas das dúvidas foram atualizadas; as seis conferências foram registradas de novo (0 erros). Relatório: marcos/RELATORIO-ETAPA1.md, seção 11."
     }
    ],
    "relatorio": "marcos/RELATORIO-ETAPA1.md",
@@ -232,14 +236,14 @@
       {
        "ciclo": 3,
        "capitulos": "mc07, mc08, mc09 e mc10",
-       "estado": "autorizado; o latim de mc07 a mc16 é conferido (tarefa 1-07) antes de o lote ir ao tradutor",
+       "estado": "autorizado; o latim de mc07 a mc16 foi conferido na tarefa 1-07 (concluída em 24/12/2026); o lote está pronto para o tradutor, e a entrega é aguardada",
        "autorizacao": "«Aprovar os três», resposta do responsável, em 24/12/2026 (UTC), à pergunta «Aprova o ciclo 2, a tarefa 1-07 com a regra permanente e o ciclo 3 (mc07 a mc10)?»",
        "entregas": []
       }
      ]
     }
    ],
-   "pendente_do_responsavel": "Nada até a entrega do ciclo 3 (mc07 a mc10); depois, avaliar a revisão desse ciclo e autorizar o ciclo 4."
+   "pendente_do_responsavel": "Enviar ao tradutor o pedido do ciclo 3 (mc07 a mc10); depois da entrega, avaliar a revisão desse ciclo e autorizar o ciclo 4."
   },
   "etapa_3": {
    "titulo": "Integração ao site e distribuição pelos versículos",

@@ -279,8 +279,8 @@
   {
    "bloco": "secao 9 trecho 13",
    "antes": "pois sem a lei pecaram, sem a lei pereceram",
-   "depois": "pois sem a Lei pecaram, sem a Lei pereceram",
-   "motivo": "R-mc01-46 (revisor): Lei com maiúscula quando é a Lei de Moisés (TRADUCAO.md, maiúsculas): todas as ocorrências das seções 5 a 13 o são."
+   "depois": "pois sem a Lei pecaram, e sem a Lei pereceram",
+   "motivo": "R-mc01-46 (revisor): Lei com maiúscula quando é a Lei de Moisés (TRADUCAO.md, maiúsculas): todas as ocorrências das seções 5 a 13 o são. (Tarefa 1-07: o «depois» passa a registrar o texto atual, que recebeu também o «e» reposto na mudança seguinte; o texto deixado por esta revisão era «pois sem a Lei pecaram, sem a Lei pereceram».)"
   },
   {
    "bloco": "secao 10 trecho 6",
@@ -377,6 +377,18 @@
    "antes": "e pela fé dos povos que criam, Teofilato (pouco antes do fim do Com. no cap. 1 de Marcos). O leproso, porém,",
    "depois": "e pela fé dos povos que criam.\n\n@trecho Teofilato | pouco antes do fim do Comentário ao cap. 1 de Marcos\nO leproso, porém,",
    "motivo": "Tarefa 1-05 (revisor): «Theophylactus (parum a fine Com. in 1 cap. Marc.)» era a atribuição de um trecho de Teofilato dentro do trecho de Beda (revisao/segmentacao.json, S02). O trecho foi dividido; a indicação vai para o cabeçalho, na forma das outras («Com.» → «Comentário»). O latim de Parma termina o trecho de Beda com vírgula («populorum,»); a tradução põe ponto."
+  },
+  {
+   "bloco": "secao 3 trecho 17",
+   "antes": "Mc 1, sobre: Do qual sou digno",
+   "depois": "Mc 1, sobre: Do qual não sou digno",
+   "motivo": "Tarefa 1-07 (revisor): a imagem de Parma (p. 340) mostra «super Cujus non sum dignus»; o «non», que a votação deixara cair (o OCR novo o une a «Cujus» por um ponto), foi reposto no latim (revisao/palavras-repostas.json), e a indicação o traduz."
+  },
+  {
+   "bloco": "secao 9 trecho 13",
+   "antes": "pecaram, sem a Lei pereceram.",
+   "depois": "pecaram, e sem a Lei pereceram.",
+   "motivo": "Tarefa 1-07 (revisor): a imagem de Parma (p. 344) mostra «peccaverunt, et sine lege perierunt»; o «et», que a votação deixara cair, foi reposto no latim, e a tradução o traduz."
   }
  ],
  "duvidas": [
@@ -526,9 +538,9 @@
   },
   {
    "bloco": "secao 2 trecho 7",
-   "latim": "sed officii dignitate Angelus enim graece, latine nuntius dieitur: quo nomina recte appellari potuit",
+   "latim": "sed officii dignitate Angelus enim graece, latine nuntius dicitur: quo nomina recte appellari potuit",
    "traducao": "mas pela dignidade do ofício. Pois anjo, em grego, diz-se em latim mensageiro: com este nome pôde com razão ser chamado",
-   "nota": "Falta o ponto antes de «Angelus enim» (a frase seguinte começa com maiúscula; Turim tem aí dois-pontos, «dignitate:»): a tradução o põe. «Dieitur» (o OCR novo de Parma e Turim; o do archive.org, «dicilur») lê-se «dicitur», e «nomina», «nomine» (Turim «nomine»): trocas de letra do OCR ou da impressão, não conferidas na imagem. «Nuntius» → «mensageiro». O latim não muda."
+   "nota": "Falta o ponto antes de «Angelus enim» (a frase seguinte começa com maiúscula; Turim tem aí dois-pontos, «dignitate:»): a tradução o põe. «Dieitur» (o OCR novo de Parma e Turim; o do archive.org, «dicilur») lê-se «dicitur», e «nomina», «nomine» (Turim «nomine»): trocas de letra do OCR ou da impressão, não conferidas na imagem. «Nuntius» → «mensageiro». O latim não muda. Tarefa 1-07 (revisor): a imagem de Parma (p. 338) mostra «dicitur»; o revisor corrigiu no latim a leitura errada da votação («dieitur:»)."
   },
   {
    "bloco": "secao 2 trecho 7",
@@ -664,9 +676,9 @@
   },
   {
    "bloco": "secao 3 trecho 4",
-   "latim": "cum humiliat se nune Ecclesia",
+   "latim": "cum humiliat se nunc Ecclesia",
    "traducao": "quando a Igreja agora se humilha",
-   "nota": "«Nune» (o OCR novo de Parma e Turim; o do archive.org, «nuue») lê-se «nunc», como Vivès; troca de c por e, não conferida na imagem."
+   "nota": "«Nune» (o OCR novo de Parma e Turim; o do archive.org, «nuue») lê-se «nunc», como Vivès; troca de c por e, não conferida na imagem. Tarefa 1-07 (revisor): a imagem de Parma (p. 339) mostra «nunc»; o revisor corrigiu no latim a leitura errada da votação («nune Ecclesia»)."
   },
   {
    "bloco": "secao 3 trecho 7",
@@ -688,9 +700,9 @@
   },
   {
    "bloco": "secao 3 trecho 11",
-   "latim": "qualitatem internàe conversationis ejus exprimere: namque austerioribus utebantur indumentis",
+   "latim": "qualitatem internae conversationis ejus exprimere: namque austerioribus utebantur indumentis",
    "traducao": "exprimir a qualidade do seu viver interior: pois usava vestes mais austeras",
-   "nota": "«Internàe» lê-se «internae» (assim o OCR do archive.org; o acento é resto do OCR). «Utebantur» (as duas leituras de Parma e Vivès; Turim «utebatur») lido no singular, pelo sentido: o sujeito é João. O latim não muda."
+   "nota": "«Internàe» lê-se «internae» (assim o OCR do archive.org; o acento é resto do OCR). «Utebantur» (as duas leituras de Parma e Vivès; Turim «utebatur») lido no singular, pelo sentido: o sujeito é João. O latim não muda. Tarefa 1-07 (revisor): a imagem de Parma (p. 340) mostra «internae»; o revisor corrigiu no latim a leitura errada da votação («internàe»)."
   },
   {
    "bloco": "secao 3 trecho 11",
@@ -742,9 +754,9 @@
   },
   {
    "bloco": "secao 3 trecho 17",
-   "latim": "Theophylactus | (Marc. 1 super Cujus sum dignus).",
-   "traducao": "Teofilato | Mc 1, sobre: Do qual sou digno",
-   "nota": "O lema da indicação fica como a edição dá, sem o «non» do versículo."
+   "latim": "Theophylactus | (Marc. 1 super Cujus non sum dignus).",
+   "traducao": "Teofilato | Mc 1, sobre: Do qual não sou digno",
+   "nota": "Tarefa 1-07 (revisor): a imagem de Parma (p. 340) mostra «Cujus non sum dignus»; o «non», que a votação deixara cair, foi reposto no latim, e a indicação passa a «Do qual não sou digno». (Nota anterior, de quando o latim não tinha o «non»: «O lema da indicação fica como a edição dá, sem o «non» do versículo.»)"
   },
   {
    "bloco": "secao 3 trecho 18",
@@ -778,9 +790,9 @@
   },
   {
    "bloco": "secao 4 trecho 3",
-   "latim": "unde sequitur: Ht statim ascendens de aqua",
+   "latim": "unde sequitur: Et statim ascendens de aqua",
    "traducao": "por isso segue-se: E logo, subindo da água",
-   "nota": "«Ht» lê-se «Et» (o OCR do archive.org leu «El»; resto de OCR ou de impressão, não conferido na imagem)."
+   "nota": "«Ht» lê-se «Et» (o OCR do archive.org leu «El»; resto de OCR ou de impressão, não conferido na imagem). Tarefa 1-07 (revisor): a imagem de Parma (p. 341) mostra «Et»; o revisor corrigiu no latim a leitura errada da votação («Ht statim»)."
   },
   {
    "bloco": "secao 4 trecho 3",
@@ -802,9 +814,9 @@
   },
   {
    "bloco": "secao 4 trecho 8",
-   "latim": "quia in Cantico cap. 2, de Eeclesia canitur: «Sponsa mea amica mea, dilecta mea, columba mea.»",
+   "latim": "quia in Cantico cap. 2, de Ecclesia canitur: «Sponsa mea amica mea, dilecta mea, columba mea.»",
    "traducao": "porque no Cântico cap. 2, se canta da Igreja: “Esposa minha amiga minha, amada minha, pomba minha.”",
-   "nota": "«Eeclesia» (Turim «Heclesia») lê-se «Ecclesia», troca de c por e. A falta de vírgula entre «Sponsa mea» e «amica mea» fica como a edição dá."
+   "nota": "«Eeclesia» (Turim «Heclesia») lê-se «Ecclesia», troca de c por e. A falta de vírgula entre «Sponsa mea» e «amica mea» fica como a edição dá. Tarefa 1-07 (revisor): a imagem de Parma (p. 341) mostra «Ecclesia»; o revisor corrigiu no latim a leitura errada da votação («Eeclesia»)."
   },
   {
    "bloco": "secao 4 trecho 10",
@@ -1006,9 +1018,9 @@
   },
   {
    "bloco": "secao 7 trecho 6",
-   "latim": "Tunc enim secuti sunt Dominum, non subductis ad terram navibus, tamquam cura redeundi, sed tamquam vocantem, ae jubentem ut sequerentur",
+   "latim": "Tunc enim secuti sunt Dominum, non subductis ad terram navibus, tamquam cura redeundi, sed tamquam vocantem, ac jubentem ut sequerentur",
    "traducao": "Pois então seguiram o Senhor, não postas as barcas em terra, como por cuidado de voltar, mas como a quem os chamava e ordenava que o seguissem",
-   "nota": "«ae jubentem» é OCR de «ac jubentem»: Vives e Turim dão «ac jubentem»; a Parma nova traz «ae». Lida «ac». O «tamquam cura redeundi» → «como por cuidado de voltar» (a edição traz «tamquam» onde se esperaria «tamquam si»; fica como a edição dá)."
+   "nota": "«ae jubentem» é OCR de «ac jubentem»: Vives e Turim dão «ac jubentem»; a Parma nova traz «ae». Lida «ac». O «tamquam cura redeundi» → «como por cuidado de voltar» (a edição traz «tamquam» onde se esperaria «tamquam si»; fica como a edição dá). Tarefa 1-07 (revisor): a imagem de Parma (p. 343) mostra «ac»; o revisor corrigiu no latim a leitura errada da votação («vocantem, ae»)."
   },
   {
    "bloco": "secao 7 trecho 7",
@@ -1306,9 +1318,9 @@
   },
   {
    "bloco": "secao 13 trecho 9",
-   "latim": "quia in praecepto est dixit enim, et facta sunt:» Psal. 148",
+   "latim": "quia in praecepto est opus: dixit enim, et facta sunt:» Psal. 148",
    "traducao": "porque no preceito está a obra: pois disse, e foram feitas:” Sl 148",
-   "nota": "o texto de trabalho traz «est dixit enim» sem a palavra «opus» e sem o ««» de abertura; Vives dá «in praecepto est opus : dixit enim, « et facta sunt : »»; a Parma nova dá «estopus: dixit enim, « et faeta sunt: »». A tradução lê «est opus». A aspa de abertura não está no texto de trabalho (o texto traz só «»»), por isso a tradução tem só a de fecho (” sem “). «Psal. 148» → «Sl 148»."
+   "nota": "o texto de trabalho traz «est dixit enim» sem a palavra «opus» e sem o ««» de abertura; Vives dá «in praecepto est opus : dixit enim, « et facta sunt : »»; a Parma nova dá «estopus: dixit enim, « et faeta sunt: »». A tradução lê «est opus». A aspa de abertura não está no texto de trabalho (o texto traz só «»»), por isso a tradução tem só a de fecho (” sem “). «Psal. 148» → «Sl 148». Tarefa 1-07 (revisor): a imagem de Parma (p. 346) mostra «opus:»; o revisor repôs no latim a palavra, que a votação deixara cair."
   },
   {
    "bloco": "secao 13 trecho 11",
@@ -1489,6 +1501,30 @@
    "le": "eleemosynam",
    "traducao": "Dai esmola, e tudo vos é limpo",
    "nota": "«eleemsynam» → «eleemosynam» (D5): «esmola»."
+  },
+  {
+   "chave": "l354:2776:535",
+   "bloco": "secao 2 trecho 5",
+   "parma": "faciam",
+   "le": "faciem",
+   "traducao": "diante da face do Senhor",
+   "nota": "«faciam» → «faciem» (D5): «face». Tarefa 1-07: a imagem (p. 338) confirma que Parma imprime «faciam»; a tradução já lia «faciem», pelo sentido e por Turim (dúvida da seção 2, trecho 5)."
+  },
+  {
+   "chave": "l354:2236:1735",
+   "bloco": "secao 2 trecho 7",
+   "parma": "nomina",
+   "le": "nomine",
+   "traducao": "com este nome",
+   "nota": "«nomina» → «nomine» (D5, provável: Vivès também traz «nomina»; Turim, «nomine»): «com este nome». Tarefa 1-07: a imagem (p. 338) confirma que Parma imprime «nomina»."
+  },
+  {
+   "chave": "l358:2016:2838",
+   "bloco": "secao 6 trecho 9",
+   "parma": "designat",
+   "le": "desiderat",
+   "traducao": "quem deseja o núcleo",
+   "nota": "«designat» → «desiderat» (D5): «deseja». Tarefa 1-07: a imagem (p. 342) confirma que Parma imprime «designat»; a tradução já lia «desiderat» (R-mc01-07)."
   }
  ],
  "exames": {

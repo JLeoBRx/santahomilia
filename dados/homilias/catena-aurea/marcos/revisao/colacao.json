@@ -27,7 +27,7 @@
   ]
  },
  "palavras_repostas": {
-  "registradas": 9,
+  "registradas": 23,
   "aplicadas": [
    "P01",
    "P02",
@@ -37,18 +37,32 @@
    "P06",
    "P07",
    "P08",
-   "P09"
+   "P09",
+   "P10",
+   "P11",
+   "P12",
+   "P13",
+   "P14",
+   "P15",
+   "P16",
+   "P17",
+   "P18",
+   "P19",
+   "P20",
+   "P21",
+   "P22",
+   "P23"
   ]
  },
  "estatisticas": {
   "so_a_base": 840,
-  "decisao": 1570,
+  "decisao": 1632,
   "pontuacao": 2774,
-  "unanime": 75534,
-  "maioria": 15615,
+  "unanime": 75497,
+  "maioria": 15601,
   "lexico": 253,
   "autor": 1408,
-  "parma_no_empate": 59,
+  "parma_no_empate": 48,
   "acrescentada": 6,
   "duvida": 34,
   "virgula": 114,
@@ -61,8 +75,8 @@
   "tirada": 478
  },
  "decisoes": {
-  "registradas": 1570,
-  "aplicadas": 1570,
+  "registradas": 1632,
+  "aplicadas": 1632,
   "sem_lugar": []
  },
  "duvidas_pendentes": 0,
@@ -219,17 +233,6 @@
    "pagina": 342
   },
   {
-   "chave": "l358:2016:2838",
-   "texto": "designat",
-   "outras": {
-    "vives": "desiderat",
-    "turim": "desiderat"
-   },
-   "regra": "parma_no_empate",
-   "capitulo": 1,
-   "pagina": 342
-  },
-  {
    "chave": "l365:2125:1729",
    "texto": "Sic",
    "outras": {
@@ -250,17 +253,6 @@
    "regra": "parma_no_empate",
    "capitulo": 2,
    "pagina": 352
-  },
-  {
-   "chave": "l371:2438:1362",
-   "texto": "ve",
-   "outras": {
-    "vives": "vel",
-    "turim": "vel"
-   },
-   "regra": "parma_no_empate",
-   "capitulo": 3,
-   "pagina": 355
   },
   {
    "chave": "l372:2143:497",
@@ -290,17 +282,6 @@
    "outras": {
     "vives": "ccepit",
     "turim": "ccepit"
-   },
-   "regra": "parma_no_empate",
-   "capitulo": 4,
-   "pagina": 357
-  },
-  {
-   "chave": "l373:613:3645",
-   "texto": "bi",
-   "outras": {
-    "vives": "hi",
-    "turim": "hi"
    },
    "regra": "parma_no_empate",
    "capitulo": 4,
@@ -338,17 +319,6 @@
    "regra": "parma_no_empate",
    "capitulo": 6,
    "pagina": 369
-  },
-  {
-   "chave": "l389:892:2442",
-   "texto": "multa",
-   "outras": {
-    "vives": "multae",
-    "turim": "multe"
-   },
-   "regra": "parma_no_empate",
-   "capitulo": 6,
-   "pagina": 373
   },
   {
    "chave": "l395:2278:799",
@@ -461,17 +431,6 @@
    "pagina": 388
   },
   {
-   "chave": "l404:2616:2302",
-   "texto": "quain",
-   "outras": {
-    "vives": "quam",
-    "turim": "quam"
-   },
-   "regra": "parma_no_empate",
-   "capitulo": 9,
-   "pagina": 388
-  },
-  {
    "chave": "l407:53:3051",
    "texto": "Lt",
    "outras": {
@@ -560,17 +519,6 @@
    "pagina": 405
   },
   {
-   "chave": "l422:2659:3765",
-   "texto": "idem",
-   "outras": {
-    "vives": "fidem",
-    "turim": "fidem"
-   },
-   "regra": "parma_no_empate",
-   "capitulo": 11,
-   "pagina": 406
-  },
-  {
    "chave": "l436:1183:2746",
    "texto": "Bethaniae",
    "outras": {
@@ -593,39 +541,6 @@
    "pagina": 428
   },
   {
-   "chave": "l444:2659:1611",
-   "texto": "u",
-   "outras": {
-    "vives": "ut",
-    "turim": "ut"
-   },
-   "regra": "parma_no_empate",
-   "capitulo": 14,
-   "pagina": 428
-  },
-  {
-   "chave": "l447:526:2807",
-   "texto": "purpuram",
-   "outras": {
-    "vives": "purpura",
-    "turim": "purpura"
-   },
-   "regra": "parma_no_empate",
-   "capitulo": 15,
-   "pagina": 431
-  },
-  {
-   "chave": "l447:2447:926",
-   "texto": "Ve",
-   "outras": {
-    "vives": "Vel",
-    "turim": "Vel"
-   },
-   "regra": "parma_no_empate",
-   "capitulo": 15,
-   "pagina": 431
-  },
-  {
    "chave": "l447:2103:1844",
    "texto": "sacrae",
    "outras": {
@@ -646,17 +561,6 @@
    "regra": "parma_no_empate",
    "capitulo": 15,
    "pagina": 433
-  },
-  {
-   "chave": "l453:2300:3566",
-   "texto": "u",
-   "outras": {
-    "vives": "ut",
-    "turim": "ut"
-   },
-   "regra": "parma_no_empate",
-   "capitulo": 16,
-   "pagina": 437
   },
   {
    "chave": "l455:642:1119",

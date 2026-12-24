@@ -5,7 +5,7 @@
 Et egressus inde, abiit in patriam suam: et sequebantur eum discipuli sui. Et facto sabbato, coepit in synagoga docere: et multi audientes admirabantur in doctrina ejus, dicentes: Unde huic haec omnia; et quae est sapientia quae data est illi, et virtutes tales quae per manus ejus efficiuntur? Nonne hic est faber filius Mariae, frater Jacobi, et Joseph, et Judae, et Simonis? Nonne et sorores ejus hic nobiscum sunt? Et scandalizabantur in illo. Et dicebat illis Jesus, quia non est Propheta sine honore, nisi in patria sua, et in domo sua, et in cognatione sua. Et non poterat ibi virtutem ullam facere; nisi paucos infirmos impositis manibus curavit; et mirabatur propter incredulitatem eorum.
 
 @trecho Theophylactus | (Marc. 6, in princ. Comment.).
-Post praemissa miracula Dominus in patriam suam revertitur, non ignorans quoniam spernerent eum; sed ut occasionem non haberent ulterius dicendi, Quia si venisses, credidissemus tibi: unde dicitur: Ei egressus inde abiit in patriam suam; et sequebantur eum discipuli sui.
+Post praemissa miracula Dominus in patriam suam revertitur, non ignorans quoniam spernerent eum; sed ut occasionem non haberent ulterius dicendi, Quia si venisses, credidissemus tibi: unde dicitur: Et egressus inde abiit in patriam suam; et sequebantur eum discipuli sui.
 
 @trecho Beda | (cap. 23 in Marc. in princ.).
 Patriam ejus Nazareth dicit, in qua erat nutritus. Sed quanta Nazaraeorum caecitas, qui eum quem verbis, factisque illius Christum cognoscere poterant, ob solam gentis notitiam contemnunt? Sequitur: Et facto sabbato coepit in synagoga docere: et multi audientes admirabantur in doctrina ejus, dicentes: Unde huic haec omnia; et quae est sapientia quae data est illi, et virtutes tales quae per manus ejus efficiuntur? Sapientiam ad doctrinam, virtutes referunt ad sanitates et miracula quae faciebat.,
@@ -127,7 +127,7 @@ Ipse enim Herodes misit, ac tenuit Joannem, et vinxit eum in carcere propter Her
 Ex praemissis Marcus Evangelista occasionem sumens, hic de morte commemorat Praecursoris, dicens: Ipse enim Herodes misit, ac tenuit Joannem, et vinxit eum in carcere, propter Herodiadem uxorem fratris sui, quia duxerat eam.
 
 @trecho Beda | (cap. 25, super Herodes misit).
-Vetus narrat historia, Philippum Herodis majoris filium, sub quo Dominus fugit in Egyptum, fratrem hujus Herodis, sub quo passus est Christus, duxisse Herodiadem uxorem filiam regis Aretae, postea vero socerum ejus, exortis quibusdam contra generum simultatibus, tulisse filiam suam, et in dolorem mariti prioris, Herodis inimici ejus nuptiis copulasse. Ergo Joannes Baptista arguit Herodem et Herodiadem, quod illicitas nuptias fecerint, et non liceat, fratre vivente germano, illius uxorem ducere.
+Vetus narrat historia, Philippum Herodis majoris filium, sub quo Dominus fugit in Aegyptum, fratrem hujus Herodis, sub quo passus est Christus, duxisse Herodiadem uxorem filiam regis Aretae, postea vero socerum ejus, exortis quibusdam contra generum simultatibus, tulisse filiam suam, et in dolorem mariti prioris, Herodis inimici ejus nuptiis copulasse. Ergo Joannes Baptista arguit Herodem et Herodiadem, quod illicitas nuptias fecerint, et non liceat, fratre vivente germano, illius uxorem ducere.
 
 @trecho Theophylactus | (Marc. 6, ante med. Comment.).
 Alii autem dicunt, quod Philippus jam mortuus reliquerit ex se filiam: quapropter non debebat Herodes fratris, quamvis defuncti, uxorem ducere. Lex enim praecipiebat quod frater uxorem fratris acciperet, cum defunctus prolem non haberet; illi autem erat filia, propter quod erant nuptiae sceleratae.
@@ -209,7 +209,7 @@ Vel aliter. Caput legis, quod est Christus, de corpore abscinditur proprio, ides
 Et convenientes Apostoli ad Jesum, renuntiaverunt ei omnia quae egerant et docuerant. Et ait illis: Venite seorsum in desertum locum, et requiescite pusillum: erant enim qui veniebant, et redibant multi, et nec spatium manducandi habebant. Et ascendentes in navim, abierunt in desertum locum seorsum. Et viderunt eos abeuntes, et cognoverunt multi; et pedestres de omnibus civitatibus cucurrerunt illuc, et praevenerunt eos. Et exiens vidit turbam multam Jesus, et misertus est super eos, quia erant sicut oves non habentes pastorem, et coepit illos docere multa.
 
 @trecho Glossa
-Postquam Evangelista narravit mortem Joannis, narrat ea quae Christus cum suis discipulis post mortem Joannis egerit, dicens: Ei convenientes Apostoli ad Jesum, renuntiaverunt ei omnia quae egerant et docuerant.
+Postquam Evangelista narravit mortem Joannis, narrat ea quae Christus cum suis discipulis post mortem Joannis egerit, dicens: Et convenientes Apostoli ad Jesum, renuntiaverunt ei omnia quae egerant et docuerant.
 
 @trecho Hieronymus | (Marc. 6, super Convenientes Apostoli ad Jesum).
 Ad locum enim unde exeunt flumina, revertuntur. Deo semper referunt gratias missi super his quae acceperant.
@@ -218,7 +218,7 @@ Ad locum enim unde exeunt flumina, revertuntur. Deo semper referunt gratias miss
 Discamus autem et nos cum in ministerium aliquod mittimur, non elongari, et ultra commissum officium non efferri; sed mittentem visitare et renuntiare ei omnia quae egimus, et docuimus.
 
 @trecho Beda | (cap. 25, a med.).
-Non enim solum oportet docere, sed facere. Non solum autem quae ipsi egerant et docuerant, Apostoli Domino renuntiant; eliam quae Joannes, eis in docendo occupatis, sit passus, et sui, et Joannis discipuli Domino renuntiant, sicut Matthaeus describit.
+Non enim solum oportet docere, sed facere. Non solum autem quae ipsi egerant et docuerant, Apostoli Domino renuntiant; etiam quae Joannes, eis in docendo occupatis, sit passus, et sui, et Joannis discipuli Domino renuntiant, sicut Matthaeus describit.
 
 @ligacao
 Sequitur: Et ait illis: Venite seorsum in desertum locum, et requiescite pusillum.

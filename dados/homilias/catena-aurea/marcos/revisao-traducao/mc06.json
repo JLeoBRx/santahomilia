@@ -5,7 +5,7 @@
  "data": "2026-12-24",
  "original": "latim/mc06.txt",
  "traducao": "portugues/mc06.txt",
- "sha256_original": "126b086d19d2269bd667223e7f4ac48850d587d0618b519ee177563b29ab7c39",
+ "sha256_original": "f07481e23eb2e1f9fa6463b1cf5bb41fdfa7e83d5ac75f52b8b45f9cf3287b24",
  "sha256_traducao": "28ee626f1bfae19a740bde91c5e1834497a349be9c205a953ca6b91ea4b14cc6",
  "blocos_conferidos": [
   "secao 1 evangelho",
@@ -591,6 +591,14 @@
    "le": "vel fine",
    "traducao": "ou aproximando-se o fim dos séculos",
    "nota": "«vel sine» → «vel fine» (D5; Vivès e Turim «fine»): «ou aproximando-se o fim dos séculos». Tarefa 1-07."
+  },
+  {
+   "chave": "l389:892:2442",
+   "bloco": "secao 5 trecho 13",
+   "parma": "multa",
+   "le": "multae",
+   "traducao": "Muitas multidões de fiéis",
+   "nota": "«multa» → «multae» (D5): «Muitas multidões». Tarefa 1-07: a imagem (p. 373) confirma que Parma imprime «multa»; Vivès, «multae»; a tradução já lia «multae», que concorda com «catervae»."
   }
  ],
  "avisos_examinados": {},

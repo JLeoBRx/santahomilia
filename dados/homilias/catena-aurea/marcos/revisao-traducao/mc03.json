@@ -5,7 +5,7 @@
  "data": "2026-12-24",
  "original": "latim/mc03.txt",
  "traducao": "portugues/mc03.txt",
- "sha256_original": "cafe41b7cf7eccb210f762d6b44ce569f1814d0733abda1310fd41f6dfd525ae",
+ "sha256_original": "218a9d436c110ca25499032b78a7eefab02194dfc2165683a39f40e93ba1299f",
  "sha256_traducao": "3f5cfb961ce3986fff3edde27262579aac668a42fb418304ec989a8882491684",
  "blocos_conferidos": [
   "secao 1 evangelho",
@@ -428,9 +428,9 @@
   },
   {
    "bloco": "secao 4 trecho 4",
-   "latim": "Et quidem sui hoc volebant, idest propinqui, forte compatriotae ejus, ve! fratres ejus.",
+   "latim": "Et quidem sui hoc volebant, idest propinqui, forte compatriotae ejus, vel fratres ejus.",
    "traducao": "E isto, de fato, queriam os seus, isto é, os parentes, talvez conterrâneos dele, ou irmãos dele.",
-   "nota": "«ve!» é impressão errada de «vel» (Tesseract traz «ve!» também; lido «vel» → «ou»); «forte» → «talvez» (sem verbo, não pede subjuntivo); «compatriotae» → «conterrâneos». Não conferido na imagem."
+   "nota": "«ve!» é impressão errada de «vel» (Tesseract traz «ve!» também; lido «vel» → «ou»); «forte» → «talvez» (sem verbo, não pede subjuntivo); «compatriotae» → «conterrâneos». Não conferido na imagem. Tarefa 1-07 (revisor): a imagem de Parma (p. 355) mostra «vel»; o revisor corrigiu no latim a leitura errada da votação («ejus, ve!»)."
   },
   {
    "bloco": "secao 4 trecho 4",
@@ -1308,10 +1308,10 @@
   {
    "bloco": "secao 5 trecho 4",
    "palavras": [
-    164,
+    165,
     226
    ],
-   "razao": 1.38,
+   "razao": 1.37,
    "frases": [
     4,
     4

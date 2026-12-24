@@ -82,12 +82,10 @@ responsável. As palavras são as do latim de trabalho (sem o cabeçalho).
 
 ## Próxima tarefa
 
-**Ciclo 3 (tarefa 2-03): mc07, mc08, mc09 e mc10**, cerca de 25.300 palavras latinas. **Aguarda a autorização do responsável**, com a avaliação do ciclo 2 e a decisão sobre a proposta de tarefa 1-07 (falhas do latim de trabalho; ver a revisão do ciclo 2, «Para o responsável»). Se a 1-07 for autorizada, o latim de mc07 a mc10 é conferido antes de o lote ir ao tradutor.
-
-Quando autorizado:
+**Ciclo 3 (tarefa 2-03): mc07, mc08, mc09 e mc10**, cerca de 25.300 palavras latinas. **Autorizado pelo responsável** em 24/12/2026 («Aprovar os três», com a aprovação do ciclo 2 e da tarefa 1-07). O latim de mc07 a mc16 foi conferido antes do lote (tarefa 1-07, `RELATORIO-ETAPA1.md`, seção 11): palavras repostas, leituras do OCR corrigidas na imagem e novos erros de impressão de Parma na tabela D5.
 
 1. Leia as lições acima (piloto, ciclo 1, mc02 e ciclo 2); valem para todo o lote.
-2. Use o latim como está em `latim/`.
+2. Use o latim como está em `latim/`, já corrigido. Os erros de impressão de Parma destes capítulos estão em `revisao/erros-de-parma.tsv` (D5; em mc07, por exemplo, «fonte abluit» por «ablui»), e `verificar-espec` exige cada um na especificação. Se faltar uma palavra no latim, não a acrescente na tradução: registre a dúvida (lição 10 do ciclo 2).
 3. Traduza os quatro capítulos na ordem, cada um completo (rascunho, especificação, seção do diário com as partes A a H; verificações em 0; testes; commit e push), sem parar entre eles (INSTRUCOES-TRADUTOR.md, seção 11). Nos capítulos grandes, commits intermediários com `@parcial`.
 4. No fim: «Catena 2-03 (oficina): lote mc07 a mc10 entregue para revisão (ciclo 3)», push, e pare.
 

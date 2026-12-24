@@ -263,6 +263,12 @@
    "antes": "não, de fato, para que permaneçam pecadores, para que se convertam",
    "depois": "não, de fato, para que permaneçam pecadores, mas para que se convertam",
    "motivo": "Tarefa 1-06 (revisor): o latim recebeu o «sed» que Parma imprime e a votação tinha perdido («peccatores, sed ut ad poenitentiam»; revisao/palavras-repostas.json, P02); a tradução o traduz. Responde a G-10."
+  },
+  {
+   "bloco": "secao 2 trecho 4",
+   "antes": "Assim, Levi é o mesmo que Mateus:",
+   "depois": "Assim também Levi é o mesmo que Mateus:",
+   "motivo": "Tarefa 1-07 (revisor): a imagem de Parma (p. 349) mostra «Sic et idem est Levi»; o «et», que a votação deixara cair, foi reposto no latim, e a tradução o traduz («Sic et»: «Assim também»)."
   }
  ],
  "duvidas": [
@@ -316,9 +322,9 @@
   },
   {
    "bloco": "secao 1 trecho 15",
-   "latim": "Mystice autem est, et nune Christus in Capharnaum",
+   "latim": "Mystice autem est, et nunc Christus in Capharnaum",
    "traducao": "Misticamente, porém, Cristo está também agora em Cafarnaum",
-   "nota": "«nune» é impressão errada de «nunc» (o Arquivo não traz a frase; Vivès, Turim e Tesseract não foram achados). Lido «nunc» → «agora». Não conferido na imagem. Revisor: Turim traz «et nune Christus», como a base; lido «nunc»."
+   "nota": "«nune» é impressão errada de «nunc» (o Arquivo não traz a frase; Vivès, Turim e Tesseract não foram achados). Lido «nunc» → «agora». Não conferido na imagem. Revisor: Turim traz «et nune Christus», como a base; lido «nunc». Tarefa 1-07 (revisor): a imagem de Parma (p. 349) mostra «nunc»; o revisor corrigiu no latim a leitura errada da votação («et nune Christus»)."
   },
   {
    "bloco": "secao 1 trecho 18",
@@ -346,9 +352,9 @@
   },
   {
    "bloco": "secao 1 trecho 20",
-   "latim": "non enim de cet extolli de hoc quod intellectus est exoneratus",
+   "latim": "non enim decet extolli de hoc quod intellectus est exoneratus",
    "traducao": "pois não convém ensoberbecer-se por o intelecto ter sido aliviado",
-   "nota": "«de cet» → «decet» (impressão errada em Parma: «cet» separado); lido «decet» → «convém»; o Arquivo traz a mesma forma; outras testemunhas não foram achadas. Não conferido na imagem. Revisor: Turim traz «decet», junto."
+   "nota": "«de cet» → «decet» (impressão errada em Parma: «cet» separado); lido «decet» → «convém»; o Arquivo traz a mesma forma; outras testemunhas não foram achadas. Não conferido na imagem. Revisor: Turim traz «decet», junto. Tarefa 1-07 (revisor): a imagem de Parma (p. 349) mostra «decet»; o revisor corrigiu no latim a leitura errada da votação («de cet»)."
   },
   {
    "bloco": "secao 1 trecho 20",
@@ -358,9 +364,9 @@
   },
   {
    "bloco": "secao 1 trecho 22",
-   "latim": "sicut nune a paralysi curati",
+   "latim": "sicut nunc a paralysi curati",
    "traducao": "como agora curados da paralisia",
-   "nota": "«nune» → «nunc» (impressão errada); o Arquivo traz «nunc», Turim e Tesseract «nune»; lido «nunc» → «agora». Revisor: na busca do revisor só Turim foi achada neste ponto, com «nune»; as outras leituras citadas não foram achadas."
+   "nota": "«nune» → «nunc» (impressão errada); o Arquivo traz «nunc», Turim e Tesseract «nune»; lido «nunc» → «agora». Revisor: na busca do revisor só Turim foi achada neste ponto, com «nune»; as outras leituras citadas não foram achadas. Tarefa 1-07 (revisor): a imagem de Parma (p. 349) mostra «nunc»; o revisor corrigiu no latim a leitura errada da votação («sicut nune»)."
   },
   {
    "bloco": "secao 2 evangelho",

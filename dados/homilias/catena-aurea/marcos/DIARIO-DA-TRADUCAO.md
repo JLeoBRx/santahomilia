@@ -376,6 +376,13 @@ Seções 5 a 13 (levantadas pelo tradutor, com o que traz cada testemunha; a úl
 
 - **secao 6 trecho 1: fórmula** — Exame do revisor (R-mc01-03): o único «sequitur» do bloco é verbo com objeto («Marcus Evangelista Matthaeum in ordine sequitur», Marcos vem depois de Mateus na ordem), não a fórmula que introduz o lema; traduzido «segue a Mateus na ordem». O bloco não tem lema introduzido por «Sequitur». Nenhuma frase omitida.
 
+### Tarefa 1-07: correções do latim achadas na busca em mc01 a mc16
+
+Na busca da tarefa 1-07 (regra permanente D6, aprovada pelo responsável em 24/12/2026), o revisor conferiu na imagem de Parma (página impressa = imagem − 16) cada candidato a falha do latim de trabalho e corrigiu o latim. O que isso mudou neste capítulo:
+
+- Leituras do OCR corrigidas no latim (`revisao/decisoes.tsv`): «dieitur» → «dicitur» (p. 338), «nune» → «nunc» (p. 339), «internàe» → «internae» (p. 340), «Ht» → «Et» (p. 341), «Eeclesia» → «Ecclesia» (p. 341), «ae» → «ac» (p. 343). A tradução já as lia assim; mudaram só as citações latinas das dúvidas, que agora trazem a forma da imagem.
+- Palavras repostas no latim (`revisao/palavras-repostas.json`): «non» na indicação de Teofilato, «super Cujus non sum dignus» (p. 340), e a indicação traduzida passa a «Do qual não sou digno» (antes «Do qual sou digno», que seguia o latim sem o «non»); «et» em «peccaverunt, et sine lege perierunt» (p. 344), e a tradução passa a «pois sem a Lei pecaram, e sem a Lei pereceram»; «opus:» em «in praecepto est opus: dixit enim» (p. 346), que a tradução já trazia («no preceito está a obra»).
+- Erros de impressão de Parma que entram na tabela D5 (`revisao/erros-de-parma.tsv`), o latim fica como Parma imprime: «ante faciam Domini» (p. 338, certo; Turim «faciem»), «quo nomina» (p. 338, provável: Vivès também traz «nomina»; Turim «nomine») e «Qui enim designat nucleum» (p. 342, certo; Vivès e Turim «desiderat»). A tradução já lia «faciem», «nomine» e «desiderat»: «diante da face do Senhor», «com este nome», «quem deseja o núcleo».
 
 ## mc02 — Capítulo 2 (Mc 2,1-28; Parma p. 347–352)
 
@@ -533,6 +540,13 @@ Levantadas pelo tradutor; o que cada testemunha traz foi refeito pelo revisor, e
 - **secao 3 trecho 11: fórmula** — «et qui traditiones sequitur hominum»: «sequitur» é verbo com objeto («traditiones»), não fórmula de lema; traduzido «segue as tradições dos homens» (lição 9). Não há lema a introduzir.
 - **secao 3 trecho 7: razao** — O latim tem 21 palavras e a tradução, 36 (razão 1,71, no limite de 1,70). O excesso vem de «Sponsum ergo seipsum vocat» → «Chama-se, pois, a si mesmo esposo» (pronome reflexivo e verbo com «se») e de «tamquam Ecclesiam desponsaturus» → «como quem havia de desposar a Igreja» (particípio futuro desdobrado). Nenhuma oração foi omitida nem acrescentada.
 
+### Tarefa 1-07: correções do latim achadas na busca em mc01 a mc16
+
+Na busca da tarefa 1-07 (regra permanente D6, aprovada pelo responsável em 24/12/2026), o revisor conferiu na imagem de Parma (página impressa = imagem − 16) cada candidato a falha do latim de trabalho e corrigiu o latim. O que isso mudou neste capítulo:
+
+- Leituras do OCR corrigidas no latim: «nune» → «nunc», duas vezes (p. 349), e «de cet» → «decet» (p. 349: Parma divide «de-» no fim da linha e «cet» no começo da seguinte). A tradução já as lia assim («agora», «não convém»).
+- Palavra reposta no latim: «et» em «Sic et idem est Levi» (p. 349); a tradução passa a «Assim também Levi é o mesmo que Mateus» (antes «Assim, Levi …»).
+
 ## mc03 — Capítulo 3 (Mc 3,1-35; Parma p. 352–357)
 
 Tarefa 2-03, ciclo 2: traduzido pelo tradutor da oficina (diário de trabalho em `oficina/diario-do-tradutor.md`, seção mc03) e revisto pelo revisor no mesmo dia, com as correções `R-mc03-01` a `R-mc03-17` (`oficina/revisao.md`). Conferência em `revisao-traducao/mc03.json` (72 blocos, 0 erros; 0 aviso(s) examinado(s)).
@@ -660,6 +674,13 @@ E, de fato,». Tarefa 1-07 (revisor): a indicação voltou ao cabeçalho do trec
 - **secao 2 trecho 6** — «etenim ne lauderet eum turba» → «para que a multidão não o ferisse». Revisão (ciclo 2): Parma imprime «lauderet» (vista na imagem de Parma, p. 353), que não é forma latina; Turim «lederet» (laederet), e a frase termina em «conservetur illaesus»: leitura pelo sentido (R-mc03-06).
 - **secao 6 trecho 2** — «Ex hoc autem manifestum sit quod» → «Disto, porém, fique manifesto». Revisão (ciclo 2): Parma imprime «manifestum sit» (vista na imagem de Parma, p. 356), como Vivès; Turim «fit». O subjuntivo de Parma é jussivo (R-mc03-16).
 
+### Tarefa 1-07: correções do latim achadas na busca em mc01 a mc16
+
+Na busca da tarefa 1-07 (regra permanente D6, aprovada pelo responsável em 24/12/2026), o revisor conferiu na imagem de Parma (página impressa = imagem − 16) cada candidato a falha do latim de trabalho e corrigiu o latim. O que isso mudou neste capítulo:
+
+- Leitura do OCR corrigida no latim: «ve!» → «vel» (p. 355: o l de Parma sai quebrado e parece «!»). A tradução já lia «ou».
+- Palavra reposta no latim: «in» em «ingressus in domum» (p. 356). A tradução já trazia «entrando na casa».
+
 ## mc04 — Capítulo 4 (Mc 4,1-40; Parma p. 357–363)
 
 Tarefa 2-03, ciclo 2: traduzido pelo tradutor da oficina (diário de trabalho em `oficina/diario-do-tradutor.md`, seção mc04) e revisto pelo revisor no mesmo dia, com as correções `R-mc04-01` a `R-mc04-23` (`oficina/revisao.md`). Conferência em `revisao-traducao/mc04.json` (92 blocos, 0 erros; 0 aviso(s) examinado(s)).
@@ -786,6 +807,14 @@ Decidido pelo responsável em 24/12/2026 («Aprovar os três»): as falhas foram
 - **secao 5 trecho 10** — «sed nobis navigantibus inter aequoris fremitus abdormit» → «mas, enquanto navegamos, entre os frêmitos do mar ele adormece». «abdormit» → «obdormit» (D5, l378:1726:3865): «adormece».
 - **secao 5 trecho 10** — «amoris flamma refrigescit» → «a chama do amor esfria». a construção «inter medios virtutum usus, vel … impetus» liga-se ao verbo «refrigescit»: o português leva «em meio aos usos das virtudes, ou aos ímpetos»; ver G.
 - **secao 5 trecho 10** — «mox tempestatem compescet, refundet tranquillitatem, portum salutis indulgebit» → «logo refreará a tempestade, restituirá a tranquilidade, concederá o porto da salvação». «compescet» → «compescerá» (verbo mantido: sem equivalente corrente); «refundet» → «restituirá»; ver G.
+
+### Tarefa 1-07: correções do latim achadas na busca em mc01 a mc16
+
+Na busca da tarefa 1-07 (regra permanente D6, aprovada pelo responsável em 24/12/2026), o revisor conferiu na imagem de Parma (página impressa = imagem − 16) cada candidato a falha do latim de trabalho e corrigiu o latim. O que isso mudou neste capítulo:
+
+- Leitura do OCR corrigida no latim: «alii» → «alti» (p. 361: «contemplativi homines, et alti intellectu, et cognitione», como Vivès e Turim); a tradução passa a «e elevados pelo intelecto e pelo conhecimento» (antes «e outros», que seguia o «alii» da votação).
+- Palavra reposta no latim: «scilicet» em «ut scilicet moverentur» (p. 361); a tradução passa a «para que, a saber, fossem movidas».
+- Erro de impressão de Parma que entra na tabela D5: «et bi sunt» (p. 357, certo: a imagem mostra o b de olho fechado; Vivès e Turim «hi»). A tradução já lia «hi» («e estes são os que»).
 
 ## mc05 — Capítulo 5 (Mc 5,1-43; Parma p. 363–368)
 
@@ -1032,3 +1061,12 @@ A vontade libidinosa». Tarefa 1-07 (revisor): «REMIGIUS super Matth.» é a at
 - **secao 3 trecho 6** — «Mihi quidem videtur hunc Prophetam dicere» → «parece que se referem a este profeta». Revisão (ciclo 2): Parma imprime «dicere» (vista na imagem de Parma, p. 371): o segundo «e» quase não imprimiu, e o OCR leu «die re.»; Vivès e Turim, «dicere». «hunc Prophetam dicere» é «referir-se a este profeta» (R-mc06-05, G-12). O latim de trabalho fica para a proposta 1-07. Tarefa 1-07: o latim passou a «dicere» (decisoes.tsv, l387:922:453 e l387:1010:464).
 - **secao 4 trecho 16** — «Homo enim ad laborem nescitur in mundo» → «O homem, com efeito, nasce para o trabalho no mundo». Revisão (ciclo 2): Parma imprime «nescitur» (vista na imagem de Parma, p. 372), como as outras testemunhas; lido «nascitur» (Jó 5,7), G-22 aceita.
 - **secao 2 trecho 8** — «ut noe virgam ferrent» → «que não levassem bastão». Revisão (ciclo 2): Parma imprime «noe» ou «noc» (vista na imagem de Parma, p. 369), por «non»; erro de impressão que não está na tabela D5: leitura pelo sentido (G-06 aceita).
+
+### Tarefa 1-07: correções do latim achadas na busca em mc01 a mc16
+
+Na busca da tarefa 1-07 (regra permanente D6, aprovada pelo responsável em 24/12/2026), o revisor conferiu na imagem de Parma (página impressa = imagem − 16) cada candidato a falha do latim de trabalho e corrigiu o latim. O que isso mudou neste capítulo:
+
+- Leituras do OCR corrigidas no latim: «Ei» → «Et», duas vezes (p. 368 e 372), «Egyptum» → «Aegyptum» (p. 371, o «Æ» ligado de Parma) e «eliam» → «etiam» (p. 372). A tradução já as lia assim.
+- Parma não imprime «sed» antes de «etiam» em «Apostoli Domino renuntiant; etiam quae Joannes» (p. 372); Turim o traz. O latim fica sem ele; o «mas também» da tradução é a forma portuguesa de «non solum … etiam», não uma palavra acrescentada ao latim.
+- Erro de impressão de Parma que entra na tabela D5: «multa fidelium catervae» (p. 373, certo; Vivès «multae»). A tradução já lia «multae» («Muitas multidões de fiéis»).
+

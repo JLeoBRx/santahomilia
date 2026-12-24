@@ -1,5 +1,5 @@
 {
- "_leia": "Palavras repostas no texto latino de trabalho depois do encerramento da Etapa 1, com a autorização do responsável («Aprovar os três», 24/12/2026; tarefa 1-06). São palavras que o OCR novo de Parma colou à pontuação ou partiu no fim da linha e que a votação deixou cair; o OCR do archive.org da mesma Parma e as outras edições as trazem, e cada uma foi vista na imagem de Parma. colacao_marcos.py gerar aplica cada uma ao texto gerado, depois das correções de segmentacao.json (o «antes» tem de estar uma vez só no capítulo), antes de gravar latim/mcNN.txt. Nenhuma muda outra palavra nem a pontuação.",
+ "_leia": "Palavras repostas no texto latino de trabalho depois do encerramento da Etapa 1, com a autorização do responsável («Aprovar os três», 24/12/2026; tarefa 1-06). São palavras que o OCR novo de Parma colou à pontuação ou partiu no fim da linha e que a votação deixou cair; o OCR do archive.org da mesma Parma e as outras edições as trazem, e cada uma foi vista na imagem de Parma. colacao_marcos.py gerar aplica cada uma ao texto gerado, depois das correções de segmentacao.json (o «antes» tem de estar uma vez só no capítulo), antes de gravar latim/mcNN.txt. Nenhuma muda outra palavra nem a pontuação. Na tarefa 1-07 (regra permanente D6, aprovada pelo responsável em 24/12/2026) entraram P10 a P23, achadas na busca das mesmas classes de falha em mc01 a mc16; «opus:» (P12) e «sunt,» (P16) voltam com a pontuação que Parma imprime junto delas.",
  "correcoes": [
   {
    "id": "P01",
@@ -72,6 +72,118 @@
    "antes": "aceto, obtulerunt ejus.",
    "depois": "aceto, obtulerunt ori ejus.",
    "evidencia": "Parma, p. 434 (imagem 450 do archive.org), vista na imagem: a palavra está impressa. O OCR novo de Parma traz «obtulerunt^ori ejus» (um sinal entre as palavras), e a votação a deixou cair; o OCR do archive.org da mesma Parma traz «aceto, obtulerunt ori ejus»; Vivès e Turim, «aceto, obtulerunt ori ejus»."
+  },
+  {
+   "id": "P10",
+   "capitulo": 1,
+   "tipo": "palavra",
+   "antes": "Marc. 1 super Cujus sum dignus)",
+   "depois": "Marc. 1 super Cujus non sum dignus)",
+   "evidencia": "Parma, p. 340 (imagem 356 do archive.org), vista na imagem: «non» está impresso. Tarefa 1-07 (regra D6): o OCR novo de Parma lê «Cujus.non» (as duas palavras unidas por um ponto) e a votação deixou cair «non»; Vivès traz «super Cujus non sum dignus» (o seu OCR lê «Cujusno7i»)."
+  },
+  {
+   "id": "P11",
+   "capitulo": 1,
+   "tipo": "palavra",
+   "antes": "peccaverunt, sine lege perierunt",
+   "depois": "peccaverunt, et sine lege perierunt",
+   "evidencia": "Parma, p. 344 (imagem 360 do archive.org), vista na imagem: «et» está impresso. Tarefa 1-07 (regra D6): a votação deixou cair «et»; Vivès e Turim trazem «peccaverunt, et sine lege perierunt»."
+  },
+  {
+   "id": "P12",
+   "capitulo": 1,
+   "tipo": "palavra",
+   "antes": "in praecepto est dixit enim",
+   "depois": "in praecepto est opus: dixit enim",
+   "evidencia": "Parma, p. 346 (imagem 362 do archive.org), vista na imagem: «opus:» está impresso. Tarefa 1-07 (regra D6): o OCR novo de Parma lê «estopus:» (as duas palavras juntas) e a votação deixou cair «opus:», com os seus dois-pontos; Vivès traz «in praecepto est opus : dixit enim»."
+  },
+  {
+   "id": "P13",
+   "capitulo": 2,
+   "tipo": "palavra",
+   "antes": "Sic idem est Levi",
+   "depois": "Sic et idem est Levi",
+   "evidencia": "Parma, p. 349 (imagem 365 do archive.org), vista na imagem: «et» está impresso. Tarefa 1-07 (regra D6): a votação deixou cair «et»; Vivès e Turim trazem «Sic et idem est Levi»."
+  },
+  {
+   "id": "P14",
+   "capitulo": 3,
+   "tipo": "palavra",
+   "antes": "et ingressus domum, idest",
+   "depois": "et ingressus in domum, idest",
+   "evidencia": "Parma, p. 356 (imagem 372 do archive.org), vista na imagem: «in» está impresso. Tarefa 1-07 (regra D6): o OCR novo de Parma lê «ingressussin» e a votação deixou cair «in»; Vivès e Turim trazem «et ingressus in domum, idest»."
+  },
+  {
+   "id": "P15",
+   "capitulo": 4,
+   "tipo": "palavra",
+   "antes": "eis, ut moverentur ad",
+   "depois": "eis, ut scilicet moverentur ad",
+   "evidencia": "Parma, p. 361 (imagem 377 do archive.org), vista na imagem: «scilicet» está impresso. Tarefa 1-07 (regra D6): o OCR novo de Parma lê «seilicet.moverentur» e a votação deixou cair «scilicet»; Turim traz «ut scilicet moverentur»."
+  },
+  {
+   "id": "P16",
+   "capitulo": 7,
+   "tipo": "palavra",
+   "antes": "quae Christi intra hominem",
+   "depois": "quae Christi sunt, intra hominem",
+   "evidencia": "Parma, p. 377 (imagem 393 do archive.org), vista na imagem: «sunt,» está impresso. Tarefa 1-07 (regra D6): a votação deixou cair «sunt,», com a sua vírgula; Vivès e Turim trazem «quae Christi sunt, intra hominem»."
+  },
+  {
+   "id": "P17",
+   "capitulo": 8,
+   "tipo": "palavra",
+   "antes": "paratus est mortem",
+   "depois": "paratus est ad mortem",
+   "evidencia": "Parma, p. 385 (imagem 401 do archive.org), vista na imagem: «ad» está impresso. Tarefa 1-07 (regra D6): a votação deixou cair «ad»; Vivès e Turim trazem «paratus est ad mortem»."
+  },
+  {
+   "id": "P18",
+   "capitulo": 9,
+   "tipo": "palavra",
+   "antes": "ita jam misericordia",
+   "depois": "ita jam Dei misericordia",
+   "evidencia": "Parma, p. 392 (imagem 408 do archive.org), vista na imagem: «Dei» está impresso. Tarefa 1-07 (regra D6): o OCR novo de Parma lê «Dei-misericordia» e a votação deixou cair «Dei»; Turim traz «ita jam Dei misericordia»."
+  },
+  {
+   "id": "P19",
+   "capitulo": 11,
+   "tipo": "palavra",
+   "antes": "et dimiserunt duxerunt pullum",
+   "depois": "et dimiserunt eis et duxerunt pullum",
+   "evidencia": "Parma, p. 403 (imagem 419 do archive.org), vista na imagem: «eis et» está impresso. Tarefa 1-07 (regra D6): Parma divide «dimise-|runt» no fim da linha; a votação deixou cair «eis et», do começo da linha seguinte; Vivès traz «et dimiserunt eis et duxerunt pullum»; Turim, «dimiserunt eis, Et duxerunt»."
+  },
+  {
+   "id": "P20",
+   "capitulo": 13,
+   "tipo": "palavra",
+   "antes": "operatio eos tormenta",
+   "depois": "operatio eos qui tormenta",
+   "evidencia": "Parma, p. 416 (imagem 432 do archive.org), vista na imagem: «qui» está impresso. Tarefa 1-07 (regra D6): a votação deixou cair «qui»; Vivès e Turim trazem «operatio eos qui tormenta»."
+  },
+  {
+   "id": "P21",
+   "capitulo": 14,
+   "tipo": "palavra",
+   "antes": "Rursus totam trinam",
+   "depois": "Rursus si totam trinam",
+   "evidencia": "Parma, p. 425 (imagem 441 do archive.org), vista na imagem: «si» está impresso. Tarefa 1-07 (regra D6): a votação deixou cair «si»; Vivès e Turim também o trazem."
+  },
+  {
+   "id": "P22",
+   "capitulo": 15,
+   "tipo": "palavra",
+   "antes": "loca sunt quibus truncantur",
+   "depois": "loca sunt in quibus truncantur",
+   "evidencia": "Parma, p. 432 (imagem 448 do archive.org), vista na imagem: «in» está impresso. Tarefa 1-07 (regra D6): a votação deixou cair «in»; Vivès e Turim também o trazem."
+  },
+  {
+   "id": "P23",
+   "capitulo": 16,
+   "tipo": "palavra",
+   "antes": "annos: ergo credite",
+   "depois": "annos: sic ergo credite",
+   "evidencia": "Parma, p. 441 (imagem 457 do archive.org), vista na imagem: «sic» está impresso. Tarefa 1-07 (regra D6): a votação deixou cair «sic»; Turim traz «annos: sic ergo credite»."
   }
  ]
 }

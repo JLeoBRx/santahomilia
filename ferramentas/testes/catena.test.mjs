@@ -141,9 +141,9 @@ describe('Catena Aurea, Marcos, Etapa 1: texto latino', { skip: !fs.existsSync(p
     const erros = fs.readFileSync(path.join(C, 'marcos/revisao/erros-de-parma.tsv'), 'utf8').split('\n').filter((l) => l);
     assert.equal(erros[0], 'chave\tcapitulo\tpagina\tgrau\tparma\ta_traducao_le\tcontexto\tnota_da_decisao\tobservacao');
     const linhasErro = erros.slice(1).map((l) => l.split('\t'));
-    assert.equal(linhasErro.length, 87);
-    assert.equal(linhasErro.filter((c) => c[3] === 'certo').length, 72);
-    assert.equal(linhasErro.filter((c) => c[3] === 'provável').length, 15);
+    assert.equal(linhasErro.length, 95);
+    assert.equal(linhasErro.filter((c) => c[3] === 'certo').length, 79);
+    assert.equal(linhasErro.filter((c) => c[3] === 'provável').length, 16);
     // as mesmas palavras que as decisões anotam como erro de impressão de Parma, com a mesma nota
     const notas = new Map(linhas.map((l) => l.split('\t')).filter((c) => /erro de impressão de Parma/.test(c[3])).map((c) => [c[0], c[3]]));
     assert.deepEqual(linhasErro.map((c) => c[0]).sort(), [...notas.keys()].sort());
@@ -184,9 +184,9 @@ describe('Catena Aurea, Marcos, Etapa 1: texto latino', { skip: !fs.existsSync(p
     }
   });
 
-  test('as palavras repostas (tarefa 1-06) estão todas no texto, cada uma vista na imagem de Parma', () => {
+  test('as palavras repostas (tarefas 1-06 e 1-07) estão todas no texto, cada uma vista na imagem de Parma', () => {
     const rep = ler('marcos/revisao/palavras-repostas.json');
-    assert.equal(rep.correcoes.length, 9);
+    assert.equal(rep.correcoes.length, 23);
     assert.deepEqual(colacao.palavras_repostas.aplicadas, rep.correcoes.map((c) => c.id));
     for (const c of rep.correcoes) {
       const txt = fs.readFileSync(path.join(LAT, `mc${String(c.capitulo).padStart(2, '0')}.txt`), 'utf8');

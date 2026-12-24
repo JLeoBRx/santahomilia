@@ -167,6 +167,18 @@
    "antes": "os que de fato são iguais",
    "depois": "os que, de fato, são pequenos",
    "motivo": "R-mc04-23 (revisor): G-11: Parma imprime «parvi» (vista na imagem, p. 359; o «v» saiu fraco), como Vivès e Turim; «pari» é leitura do OCR. O latim de trabalho será corrigido na proposta 1-07."
+  },
+  {
+   "bloco": "secao 4 trecho 2",
+   "antes": "e outros pelo intelecto e pelo conhecimento",
+   "depois": "e elevados pelo intelecto e pelo conhecimento",
+   "motivo": "Tarefa 1-07 (revisor): a imagem de Parma (p. 361) mostra «et alti intellectu», como Vivès e Turim; a votação ficara com «alii» («outros»), corrigido no latim; «alti» → «elevados»."
+  },
+  {
+   "bloco": "secao 4 trecho 8",
+   "antes": "para que fossem movidas a aproximar-se",
+   "depois": "para que, a saber, fossem movidas a aproximar-se",
+   "motivo": "Tarefa 1-07 (revisor): a imagem de Parma (p. 361) mostra «ut scilicet moverentur»; o «scilicet», que a votação deixara cair (o OCR novo o une a «moverentur» por um ponto), foi reposto no latim; «scilicet» → «a saber» (TRADUCAO.md)."
   }
  ],
  "duvidas": [
@@ -593,6 +605,14 @@
    "le": "obdormit",
    "traducao": "ele adormece",
    "nota": "«abdormit» → «obdormit» (D5): «adormece»."
+  },
+  {
+   "chave": "l373:613:3645",
+   "bloco": "secao 1 evangelho",
+   "parma": "bi",
+   "le": "hi",
+   "traducao": "e estes são os que",
+   "nota": "«bi» → «hi» (D5): «estes». Tarefa 1-07: a imagem (p. 357) mostra «bi», com o olho do b fechado; Vivès e Turim, «hi»; a tradução já lia «hi»."
   }
  ],
  "exames": {}

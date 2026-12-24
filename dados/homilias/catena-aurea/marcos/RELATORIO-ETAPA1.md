@@ -391,3 +391,124 @@ evidência cita a página de Parma vista na imagem.
 Das traduções já fechadas, mc02 recebeu «mas» no trecho de Beda, e mc01 não
 muda, porque já lia «pela água». As duas conferências foram registradas de
 novo, porque o texto latino mudou.
+
+
+## 11. Falhas do latim vistas na imagem, depois do encerramento (tarefa 1-07)
+
+Na revisão do ciclo 2 da tradução (Mc 3 a 6), o revisor achou dezesseis falhas
+do latim de trabalho: palavras que a votação deixou cair, leituras em que os
+dois OCRs de Parma, que leem a mesma imagem, erraram juntos, e pedaços de
+texto que a divisão em trechos perdeu no fim de uma seção. O responsável
+autorizou a correção em 24/12/2026 («Aprovar os três»), com uma regra
+permanente (D6): o revisor corrige e registra as falhas dessas classes que a
+imagem de Parma confirma, sem pedir autorização caso a caso, e as relata na
+revisão do ciclo. A mesma resposta mandou procurar as mesmas classes em mc07
+a mc16 antes do ciclo 3. Os erros de impressão do próprio Parma continuam na
+regra D5: ficam no latim, e a tradução segue a leitura certa.
+
+**Mc 3 a 6.** As dezesseis falhas foram corrigidas: seis leituras do OCR em
+`revisao/decisoes.tsv`, sete correções da divisão em `revisao/segmentacao.json`
+(S16 a S22), dois erros de impressão que a votação tinha deixado cair («des
+mihi» impresso «de mihi» e «vel fine» impresso «vel sine», ambos em mc06,
+agora no texto e na tabela D5), e a revisão da decisão que dava «ihi» como
+erro de impressão: a imagem (p. 369) mostra «ibi», e o caso saiu da tabela.
+
+**A busca em mc01 a mc16.** O revisor fez três comparações do texto de
+trabalho com as edições e uma busca das confusões típicas do OCR:
+
+- palavras que uma das edições (o OCR do archive.org de Parma, Vivès ou Turim)
+  traz entre as mesmas vizinhas e que faltam no texto, com o texto alinhado a
+  cada edição separadamente (a comparação da tarefa 1-06 exigia a palavra no
+  OCR do archive.org; esta não);
+- palavras do texto que diferem de uma forma em que Vivès e Turim concordam;
+- palavras do texto que não aparecem nem em Vivès nem em Turim;
+- formas como «eliam», «nune», «Ht», «Ei», «ae» e o «!» no lugar de uma letra.
+
+Cada candidato foi visto na imagem de Parma (página impressa = imagem − 16).
+O que a imagem confirmou foi corrigido:
+
+| | Capítulo | Parma | Como fica |
+|---|---|---|---|
+| P10 | mc01 | p. 340 | «(Marc. 1 super Cujus non sum dignus)» |
+| P11 | mc01 | p. 344 | «peccaverunt, et sine lege perierunt» |
+| P12 | mc01 | p. 346 | «in praecepto est opus: dixit enim» |
+| P13 | mc02 | p. 349 | «Sic et idem est Levi» |
+| P14 | mc03 | p. 356 | «et ingressus in domum» |
+| P15 | mc04 | p. 361 | «ut scilicet moverentur» |
+| P16 | mc07 | p. 377 | «quae Christi sunt, intra hominem» |
+| P17 | mc08 | p. 385 | «paratus est ad mortem» |
+| P18 | mc09 | p. 392 | «ita jam Dei misericordia» |
+| P19 | mc11 | p. 403 | «et dimiserunt eis et duxerunt pullum» |
+| P20 | mc13 | p. 416 | «operatio eos qui tormenta» |
+| P21 | mc14 | p. 425 | «Rursus si totam trinam negationem» |
+| P22 | mc15 | p. 432 | «loca sunt in quibus truncantur» |
+| P23 | mc16 | p. 441 | «annos: sic ergo credite» |
+
+Estas catorze palavras estão em `revisao/palavras-repostas.json`, cada uma
+com a evidência. Em P12 e P16 a palavra volta com a pontuação que Parma
+imprime junto dela («opus:», «sunt,»).
+
+Leituras do OCR, em `revisao/decisoes.tsv`, no bloco «Tarefa 1-07,
+continuação»: 54 decisões (53 palavras e a segunda metade de «decet»).
+Por classe:
+
+- letras trocadas: «eliam» → «etiam» (sete vezes), «nune» → «nunc» (seis),
+  «Ei» e «Ht» → «Et» (sete), «ae» → «ac» (três), «co» → «eo», «iude» →
+  «inde», «AL» → «At», «idem» → «fidem», «Ilaec» → «Haec», «Hex» → «Rex»,
+  «voeo» → «voco», «quain» → «quam», «dieitur» → «dicitur», «Eeclesia» →
+  «Ecclesia», «conjugali» → «conjugati», «alii» → «alti»;
+- acentos que o OCR inventou: «certüificatus», «aestüimabant»,
+  «punitüivae», «fructüiferam», «pseudochristài», «internàe», «humaànae»,
+  «poenitentüibus», «ÀAmputavit», «Judaàicam»;
+- o «Æ» ligado de Parma, que o OCR lê «E»: «Aegyptum» (duas vezes),
+  «Aestimo»;
+- letras quebradas que o OCR lê «!»: «ve!» → «vel» (duas vezes, o l) e
+  «u!» → «ut» (duas vezes, o t), como nos casos já registrados com «o X de
+  Parma sai quebrado»;
+- uma palavra partida no fim da linha: «de cet» → «decet» (mc02).
+
+Erros de impressão de Parma achados na busca. Entram na tabela D5, e o latim
+fica como Parma os imprime:
+
+| Capítulo | Parma | Parma imprime | A tradução lê | Grau |
+|---|---|---|---|---|
+| mc01 | p. 338 | «ante faciam Domini» | «faciem» (Turim; Ml 3,1) | certo |
+| mc01 | p. 338 | «quo nomina recte» | «nomine» (Turim; Vivès também «nomina») | provável |
+| mc01 | p. 342 | «Qui enim designat nucleum» | «desiderat» (Vivès e Turim) | certo |
+| mc04 | p. 357 | «et bi sunt» | «hi» (Vivès e Turim) | certo |
+| mc06 | p. 373 | «multa fidelium catervae» | «multae» (Vivès) | certo |
+| mc07 | p. 376 | «fonte abluit Salvatoris» | «ablui» (Vivès e Turim) | certo |
+| mc14 | p. 422 | «cumque suae mentis» | «eumque» (Vivès e Turim) | certo |
+| mc15 | p. 431 | «quaedam purpuram cocco» | «purpura» (Vivès e Turim) | certo |
+
+A tabela `revisao/erros-de-parma.tsv` tem agora 95 casos (79 certos e 16
+prováveis).
+
+Ficam como estão, porque a imagem mostra que Parma imprime assim e a forma
+faz sentido: «remissio quae sit» (mc03; Vivès e Turim «fit»), «inexcusabiles
+fiant» (mc14; «sint»), «auctoritate sacrae Scripturae» (mc15; «sacra»), «Ei
+autem» (mc16) e «renuntiant; etiam» sem «sed» (mc06; Turim traz «sed»). Dois
+números que a comparação dava como perdidos («homil. 63», mc10; «cap. 23»,
+mc15) estão no texto.
+
+O latim foi gerado de novo. A diferença é só destes pontos, e não há dúvida
+pendente nem decisão sem lugar.
+
+Das traduções já fechadas, mudaram:
+
+- mc01: a indicação de Teofilato («Do qual não sou digno») e «e sem a Lei
+  pereceram»;
+- mc02: «Assim também Levi»;
+- mc04: «e elevados pelo intelecto» e «para que, a saber, fossem movidas».
+
+As outras correções a tradução já lia pelo sentido; nelas mudaram só as
+citações latinas das dúvidas nas especificações. As especificações de mc01,
+mc04 e mc06 receberam os novos erros de Parma desses capítulos, e as seis
+conferências foram registradas de novo (0 erros). mc07 a mc16 ainda não têm
+tradução: o tradutor recebe o latim já corrigido. Os testes conferem as 23
+palavras repostas e os 95 erros de Parma.
+
+**Limite.** A busca acha as falhas que alguma edição denuncia. Uma falha que
+as três edições repetem, ou que nenhuma comparação revela, pode ficar. A
+leitura do tradutor e a do revisor, bloco a bloco ao lado do latim, continuam
+como a outra rede: foi assim que as dezesseis do ciclo 2 apareceram.

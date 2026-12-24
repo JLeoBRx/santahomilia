@@ -1,7 +1,10 @@
 chave	capitulo	pagina	grau	parma	a_traducao_le	contexto	nota_da_decisao	observacao
 l354:2112:1908	1	338	certo	nutiaret	nuntiaret	in carne Dominum mundo nutiaret: cum constet omnes qui	erro de impressão de Parma; Turim «nuntiaret»	
+l354:2776:535	1	338	certo	faciam	faciem	quod dixit Malachias mittendum Angelum ante faciam Domini, qui praepararet vias ejus,	erro de impressão de Parma (Turim «faciem»; a Vulgata (Ml 3,1) «ante faciem»); tarefa 1-07, visto na imagem (p. 338)	
+l354:2236:1735	1	338	provável	nomina	nomine	graece, latine nuntius dicitur: quo nomina recte appellari potuit homo ille qui	possível erro de impressão de Parma (Vivès também «nomina»; Turim «nomine»); tarefa 1-07, visto na imagem (p. 338)	
 l356:421:379	1	340	certo	mel lem	melle	Sic igitur et mel lem quidem vescebatur populus quod	erro de impressão de Parma: «mel» no fim da linha e «lem» no começo da seguinte, sem hífen; Turim «melle»	Parma divide a palavra em «mel» no fim da linha e «lem» no começo da seguinte, sem hífen
 l358:1751:1186	1	342	certo	Quonian	Quoniam	Evangelium regni, subjungit dicens: Quonian impletum est tempus, et	erro de impressão de Parma (Vivès e Turim «Quoniam»)	
+l358:2016:2838	1	342	certo	designat	desiderat	scilicet regno Dei, adhaerere. Qui enim designat nucleum, frangit nucem. Amaritudinem radicis,	erro de impressão de Parma (Vivès e Turim «desiderat»); tarefa 1-07, visto na imagem (p. 342)	
 l361:1936:669	1	345	certo	Dominns	Dominus	mane diluculo ). Postquam Dominns infirmos curavit, seorsum recedit:	erro de impressão de Parma (Vivès e Turim «Dominus»)	
 l361:2159:2882	1	345	certo	pradicatione	praedicatione	19). In hac autem pradicatione quam dicit eum habuisse	erro de impressão de Parma; Turim «praedicatione»	
 l361:2292:2655	1	345	certo	volutatem	voluntatem	et Dei Patris bonam volutatem de Filii incarnatione. Sequitur:	erro de impressão de Parma; Turim «voluntatem»	
@@ -25,6 +28,7 @@ l372:1643:3622	3	356	certo	tuae	tua	dicunt ei: Ecce mater tuae, et fratres tui f
 l373:515:1058	3	357	certo	ossequium	obsequium	egredi, non maternae refutans ossequium pietatis; sed paternis se	erro de impressão de Parma (Vivès e Turim «obsequium»)	
 l373:1648:3650	4	357	certo	finem	fidem	timidi estis? Necdum habetis finem ? Et timuerunt timore	erro de impressão de Parma; Turim e a Vulgata «fidem»	Mc 4,40 na Vulgata: «necdum habetis fidem?»
 l373:2035:3423	4	357	certo	poppi	puppi	Et erat ipse in poppi super cervical dormiens; et	erro de impressão de Parma; Turim e a Vulgata «puppi» (Parma traz «puppi» mais adiante)	
+l373:613:3645	4	357	certo	bi	hi	et sine fructu efficitur: et bi sunt qui super terram bonam seminati	erro de impressão de Parma (Vivès e Turim «hi»); tarefa 1-07, visto na imagem (p. 357)	
 l375:2471:2105	4	359	certo	inflictio	inflicto	ad peccatum pertrahunt, quasi inflictio vulnere cruentant. Dicit autem:	erro de impressão de Parma; Vivès e Turim «inflicto»	
 l375:322:1987	4	359	certo	aequiescunt	acquiescunt	non videre, neque dictis aequiescunt; et sic a peccatis	erro de impressão de Parma; Turim «acquiescunt»	
 l376:794:3058	4	360	certo	illecebrarem	illecebrarum	amore vitae temporalis et illecebrarem carnalium occultat verbum Dei,	erro de impressão de Parma; Turim «illecebrarum»	
@@ -45,9 +49,11 @@ l387:2517:3167	6	371	certo	de mihi	des mihi	petivit dicens: Volo ut protinus de 
 l388:898:2749	6	372	certo	incomprensibilia	incomprehensibilia	quia intus usque ad incomprensibilia perducit. Hinc ergo unusquisque	erro de impressão de Parma; Turim «incomprehensibilia»	
 l389:1602:2266	6	373	certo	retullit	retulit	antequam faceret, ad Patrem retullit quod erat facturus. Theophylactus.	erro de impressão de Parma; Turim «retulit»	
 l389:2210:3515	6	373	certo	vel sine	vel fine	Salvator reficit: quia vel sine saeculorum propinquante, vel cum	erro de impressão de Parma: «sine» por «fine»; Vivès e Turim «vel fine saeculorum propinquante» (tarefa 1-07: o OCR novo lê «velsine», e a votação deixara só «vel»)	incluída na tarefa 1-07
+l389:892:2442	6	373	certo	multa	multae	Christum autem petentem deserta Gentium, multa fidelium catervae relictis moenibus priscae conversationis	erro de impressão de Parma (Vivès «multae», Turim «multe»); tarefa 1-07, visto na imagem (p. 373)	
 l391:465:637	6	375	certo	humidiam	humidam	materiale onus, deambulabat in humidiam et instabilem substantiam?	erro de impressão de Parma (Vivès e Turim «humidam»)	
 l392:341:1822	7	376	certo	cum	eum	dicitur: Et convenerunt ad cum Pharisaei, et quidam de	erro de impressão de Parma: «ad cum Pharisaei» (Mc 7,1 «ad eum»); Turim «eum»	
 l392:815:3061	7	376	certo	partecipare	participare	panem de caelo descendentem partecipare desiderant, crebro eleemosynis, lacrymis	erro de impressão de Parma (Vivès e Turim «participare»)	
+l392:955:3458	7	376	certo	abluit	ablui	foro baptizantur, quamdiu contemnunt fonte abluit Salvatoris: in vanum baptisma servant vasorum	erro de impressão de Parma (Vivès e Turim «ablui»); tarefa 1-07, visto na imagem (p. 376)	
 l393:193:3514	7	377	certo	discipali	discipuli	a turba, interrogabant eum discipali ejus parabolam. Parabolam	erro de impressão de Parma (Vivès e Turim «discipuli»)	
 l393:2192:3240	7	377	certo	violationi	violatione	subdit: Adulteria, quae in violationi alieni tori consistunt, fornicationes,	erro de impressão de Parma; Vivès e Turim «violatione»	
 l394:2238:771	7	378	provável	Judacorum	Judaeorum	prius subjecisset se Deo, Judacorum beneficium consecuta non esset:	possível erro de impressão de Parma (Vivès «Judaeorum»)	
@@ -80,9 +86,11 @@ l435:1235:3324	14	419	certo	procidi	procidit	Et cum processisset paululum, proci
 l435:2031:1378	14	419	certo	gradium	gladium	autem de circumstantibus educens gradium percussit servum summi sacerdotis,	erro de impressão de Parma (Turim «gladium»)	
 l436:1975:3598	14	420	certo	petioso	pretioso	Bethania, ubi de illo petioso unguento dicitur; Joannes autem	erro de impressão de Parma (Vivès e Turim «pretioso»)	
 l437:1670:1846	14	421	certo	sacerdotos	sacerdotes	duodecim abiit ad summos sacerdotos, ut proderet eum	erro de impressão de Parma (Vivès e Turim «sacerdotes»)	
+l438:2720:1731	14	422	certo	cumque	eumque	hoc est Christi sacramentis imbui, cumque suae mentis hospitio suscipere quaerentibus, facultas	erro de impressão de Parma (Vivès e Turim «eumque»); tarefa 1-07, visto na imagem (p. 422)	
 l441:1126:1100	14	425	certo	negaturuss	negaturus	vocem dederit, ter me negaturuss es. Sed quia ante	erro de impressão de Parma (Vivès e Turim «negaturus»)	
 l441:451:3635	14	425	certo	donc	donec	discipulis suis: Sedete hic donc orem. Separantur in oratione	erro de impressão de Parma (Vivès «donec»)	
 l444:2601:3826	14	428	provável	praetcreunt	praetereunt	multa alia alii silentio praetcreunt quae alii narrant.	possível erro de impressão de Parma (Vivès e Turim «praetereunt»)	
 l445:425:3573	15	429	certo	illis	illi	enim mali fecit? At illis magis clamabant, Crucifige eum.	erro de impressão de Parma (Turim «illi»)	Mc 15,14 na Vulgata: «At illi magis clamabant»
+l447:526:2807	15	431	certo	purpuram	purpura	erat; et est rubra quaedam purpuram cocco simillima. Potest etiam fieri ut	erro de impressão de Parma (Vivès e Turim «purpura»); tarefa 1-07, visto na imagem (p. 431)	
 l450:2562:2841	15	434	provável	outem	autem	auxilium deprecetur. Sequitur: Currens outem unus, et implens spongiam	possível erro de impressão de Parma, ou a de tipo gasto (Vivès e Turim «autem»)	
 l455:436:1387	16	439	certo	exiernnt	exierunt	dicat Matthaeus: « Et exiernnt cito de monumento cum	erro de impressão de Parma (Vivès e Turim «exierunt»)	
