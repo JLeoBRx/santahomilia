@@ -67,8 +67,8 @@ Et ut nobiscum pugnantes, nos peritiores constituant.
 @ligacao
 Sequitur: Erat autem ibi circa montem grex porcorum magnus pascens.
 
-@trecho Augustinus | de Concor.
-Evangel. (lib. 2, capit. 24). Quod hic dicit Marcus circa montes fuisse gregem, Lucas autem in monte, nihil repugnat: grex enim porcorum tam magnus fuit ut aliquid ejus esset in monte, et aliquid circa montem.
+@trecho Augustinus | de Concor. Evangel. (lib. 2, capit. 24).
+Quod hic dicit Marcus circa montes fuisse gregem, Lucas autem in monte, nihil repugnat: grex enim porcorum tam magnus fuit ut aliquid ejus esset in monte, et aliquid circa montem.
 
 @ligacao
 Sequitur: Et deprecabantur eum spiritus, dicentes: Mitte nos in porcos, ut in eos introeamus.
@@ -131,9 +131,7 @@ Quod autem Dominus volentem esse cum illo non admisit, significat quod quisque i
 Cum enim quantumlibet parum de divina cognitione percepimus, redire jam ad humana nolumus, quietem contemplationis quaerentes; sed Dominus praecipit, ut mens prius exsudet in opere, et postmodum refici debeat per contemplationem.
 
 @trecho Hieronymus | (Marc. 5, ubi supra).
-Homo autem sanatus praedicabat in Decapoli, dum
-
-a Romano nunc regno Judaei convertuntur, qui in littera tantum pendent decalogi,
+Homo autem sanatus praedicabat in Decapoli, dum a Romano nunc regno Judaei convertuntur, qui in littera tantum pendent decalogi,
 
 @secao 2 | Vulgata Mc 5,21-34 | atual Mc 5,21-34 | Parma p. 363 (Evangelho), p. 365–366 (comentário)
 @evangelho
@@ -240,10 +238,10 @@ Derident autem eum tamquam ulterius non posset aliquid facere; sed ipsemet contr
 Quia ergo verbum resuscitantis irridere quam credere malebant, merito foras excluduntur, utpote indigni qui potentiam resuscitantis, ac resurgentis mysterium viderent: unde sequitur: Ipse vero, ejectis omnibus, assumit secum patrem, et matrem puellae etc.
 
 @trecho Chrysostomus
-Vel ut ostentationem auferret, propter hoc non omnes secum esse sinit; ut vero testes postmodum haberet divinae virtutis, tres praecipuos ex discipulis elegit, et patrem et matrem puellae, tamquam prae omnibus magis necessarios. Manu vero et verbo puellam vivificat: unde sequitur: Hi tenens manum puellae ait illi; Thabitha cumi, quod est interpretatum, Puella, tibi dico, surge. Manus enim Jesu vivificativa existens, mortuum corpus vivificat, vox autem Jacentem excitat: unde sequitur: Et confestim surrexit puella et ambulavit.
+Vel ut ostentationem auferret, propter hoc non omnes secum esse sinit; ut vero testes postmodum haberet divinae virtutis, tres praecipuos ex discipulis elegit, et patrem et matrem puellae, tamquam prae omnibus magis necessarios. Manu vero et verbo puellam vivificat: unde sequitur: Et tenens manum puellae ait illi; Thabitha cumi, quod est interpretatum, Puella, tibi dico, surge. Manus enim Jesu vivificativa existens, mortuum corpus vivificat, vox autem Jacentem excitat: unde sequitur: Et confestim surrexit puella et ambulavit.
 
 @trecho Hieronymus | de optimo genere interpret. (aliq. ante med.).
-Arguat aliquis Evangelistam mendacii, quare exponendo addiderit, Tibi dico; cum in Hebraico Thabitha cumi tantum significet Puella surge. Sed ut emphaticoteron ceret, et vocantis sensum et imperantis exprimeret, addit: Tibi dico, surge.
+Arguat aliquis Evangelistam mendacii, quare exponendo addiderit, Tibi dico; cum in Hebraico Thabitha cumi tantum significet Puella surge. Sed ut emphaticoteron faceret, et vocantis sensum et imperantis exprimeret, addit: Tibi dico, surge.
 
 @ligacao
 Sequitur: Erat autem annorum duodecim.

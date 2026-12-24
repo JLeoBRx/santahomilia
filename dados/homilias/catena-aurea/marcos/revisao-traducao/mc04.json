@@ -5,7 +5,7 @@
  "data": "2026-12-24",
  "original": "latim/mc04.txt",
  "traducao": "portugues/mc04.txt",
- "sha256_original": "5e9e71ac2de7c11470c136c552e2af48cdccc1f348e4914a6067f83dbdffbe7f",
+ "sha256_original": "1b85307201d2ee5fdeafd4dfd4cf0680273e453537e4d741d4f0beab8f9a4290",
  "sha256_traducao": "dcfa06b7d0d666f32689cf9ad84a7c765a4b097f53403fdd6bc117d71852abcc",
  "blocos_conferidos": [
   "secao 1 evangelho",
@@ -448,9 +448,9 @@
   },
   {
    "bloco": "secao 1 trecho 31",
-   "latim": "qui pari quidem sunt secundum propriam virtutem fructum ferentes",
+   "latim": "qui parvi quidem sunt secundum propriam virtutem fructum ferentes",
    "traducao": "os que, de fato, são pequenos, produzindo fruto segundo a sua própria virtude",
-   "nota": "«pari quidem sunt» → «de fato são iguais» (a forma «pari» falta o nome; ver G); «virtutem» → «virtude» (modo próprio de agir). Revisão (ciclo 2): Parma imprime «parvi» (vista na imagem de Parma, p. 359; o «v» saiu fraco), como Vivès e Turim: «pari» é leitura do OCR, e a tradução passa a «pequenos» (R-mc04-23). O latim de trabalho fica para a proposta 1-07."
+   "nota": "«pari quidem sunt» → «de fato são iguais» (a forma «pari» falta o nome; ver G); «virtutem» → «virtude» (modo próprio de agir). Revisão (ciclo 2): Parma imprime «parvi» (vista na imagem de Parma, p. 359; o «v» saiu fraco), como Vivès e Turim: «pari» é leitura do OCR, e a tradução passa a «pequenos» (R-mc04-23). O latim de trabalho fica para a proposta 1-07. Tarefa 1-07: o latim passou a «parvi» (decisoes.tsv, l375:1898:3290)."
   },
   {
    "bloco": "secao 1 trecho 32",

@@ -92,7 +92,7 @@ Donde se vê que pelos próprios apóstolos foi transmitido este costume da sant
 
 @secao 3 | Vulgata Mc 6,14-16 | atual Mc 6,14-16 | Parma p. 368 (Evangelho), p. 370–371 (comentário)
 @evangelho
-E ouviu o rei Herodes: pois o seu nome se tornara manifesto: e diziam que João Batista ressuscitou dos mortos, e por isso operam-se nele poderes; outros, porém, diziam que é Elias; outros, porém, diziam que é profeta, como um dos profetas. Ouvindo isto, Herodes disse: Aquele João que eu decapitei, este ressuscitou dos mortos. 4.
+E ouviu o rei Herodes: pois o seu nome se tornara manifesto: e diziam que João Batista ressuscitou dos mortos, e por isso operam-se nele poderes; outros, porém, diziam que é Elias; outros, porém, diziam que é profeta, como um dos profetas. Ouvindo isto, Herodes disse: Aquele João que eu decapitei, este ressuscitou dos mortos.
 
 @trecho Glosa
 Depois da pregação dos discípulos de Cristo e da operação dos milagres, o evangelista acrescenta convenientemente a respeito da fama que surgia no povo: por isso diz: E ouviu o rei Herodes.
@@ -149,7 +149,10 @@ Segue-se: Herodes, porém, temia a João, porque sabia que era varão justo e sa
 Temia-o, digo, com reverência; sabia, com efeito, que era justo, quanto aos homens, e santo, quanto a Deus: e guardava-o, a saber, para que não fosse morto por Herodíades: e, ouvido ele, fazia muitas coisas: porque julgou que ele falava pelo Espírito de Deus; e de bom grado o ouvia: porque considerava úteis as coisas que ele dizia.
 
 @trecho Teofilato | Mc 6, pouco antes do meio do Comentário
-Vê, porém, quanto opera a raiva da concupiscência: porque, tendo Herodes tanta reverência e temor a João, esquece-se disto, para atender à sua fornicação, Remígio sobre Mateus. A vontade libidinosa, com efeito, o obrigou a lançar mão contra aquele que sabia justo e santo. E por isso se dá a entender que o pecado menor lhe foi feito causa de pecado maior: segundo aquilo de Ap 22: “Quem está nas imundícies, torne-se ainda mais imundo.”
+Vê, porém, quanto opera a raiva da concupiscência: porque, tendo Herodes tanta reverência e temor a João, esquece-se disto, para atender à sua fornicação,
+
+@trecho Remígio | sobre Mateus
+A vontade libidinosa, com efeito, o obrigou a lançar mão contra aquele que sabia justo e santo. E por isso se dá a entender que o pecado menor lhe foi feito causa de pecado maior: segundo aquilo de Ap 22: “Quem está nas imundícies, torne-se ainda mais imundo.”
 
 @ligacao
 Segue-se: E, chegado um dia oportuno, Herodes fez no seu aniversário um banquete aos príncipes, e aos tribunos, e aos principais da Galileia.
@@ -164,7 +167,7 @@ Enquanto, com efeito, se faz o banquete, satanás dança pela menina, e cumpre-s
 Não se escusa do homicídio pelo juramento: com efeito, talvez tenha jurado por isso, para encontrar ocasião de matar; e se tivesse pedido a morte do pai, ou da mãe, Herodes certamente não a teria concedido. Segue-se: Ela, tendo saído, disse à sua mãe, Que hei de pedir? Mas ela disse, A cabeça de João Batista. À digna obra da dança, pede-se digno prêmio de sangue.
 
 @ligacao
-Segue-se: E, tendo entrado logo com pressa ao rei, pediu dizendo: Quero que logo a mim num prato a cabeça de João Batista.
+Segue-se: E, tendo entrado logo com pressa ao rei, pediu dizendo: Quero que logo me dês num prato a cabeça de João Batista.
 
 @trecho Teofilato | Mc 6, no meio do Comentário
 A mulher maligna pede que lhe seja dada logo a cabeça de João, isto é, imediatamente naquela hora: temia, com efeito, que Herodes se arrependesse.
@@ -286,7 +289,7 @@ Convenientemente, porém, olhou para o céu: porque, no deserto, os judeus, rece
 Olha também para o céu, para nos instruir a pedir o alimento a Deus, e não ao diabo, como fazem aqueles que se nutrem injustamente de trabalhos alheios. Com isto também deu a entender então às multidões que não era contrário a Deus, mas invocava a Deus. Dá, porém, o pão aos discípulos para ser posto diante das multidões, para que, ao manejar-se o pão, se visse não uma dúvida, mas um milagre. Segue-se: E comeram todos, e ficaram saciados. E levantaram as sobras dos pedaços, doze cestos. Doze cestos superabundam de pedaços, para que, levando cada um dos apóstolos um cesto sobre o ombro, se visse um milagre inefável. Era, com efeito, de poder superabundante não só alimentar tantos homens, mas também deixar tamanha superabundância de pedaços: Moisés, com efeito, embora desse o maná, distribuía-o segundo a necessidade de cada um, o supérfluo, porém, fervilhava de vermes; Elias também, alimentando a viúva, dava quanto lhe era suficiente; Jesus, porém, como Senhor, operava superabundantemente.
 
 @trecho Beda | cap. 26 sobre Marcos, entre o início e o meio
-Misticamente, porém, declinando o dia, o Salvador reanima as multidões famintas: porque, ou aproximando-se dos séculos, ou quando o sol de justiça se pôs por nós, fomos salvos da podridão da fome espiritual. Provoca os apóstolos à fração do pão, insinuando que por eles devem ser apascentados diariamente os nossos corações jejuns, a saber, com as suas letras e exemplos: pelos cinco pães, os cinco livros da Lei mosaica; pelos dois peixes, são figurados os Salmos e os profetas.
+Misticamente, porém, declinando o dia, o Salvador reanima as multidões famintas: porque, ou aproximando-se o fim dos séculos, ou quando o sol de justiça se pôs por nós, fomos salvos da podridão da fome espiritual. Provoca os apóstolos à fração do pão, insinuando que por eles devem ser apascentados diariamente os nossos corações jejuns, a saber, com as suas letras e exemplos: pelos cinco pães, os cinco livros da Lei mosaica; pelos dois peixes, são figurados os Salmos e os profetas.
 
 @trecho Teofilato | Mc 6, entre o meio e o fim do Comentário
 Ou então os dois peixes são os discursos dos pescadores, a saber, as Epístolas e o Evangelho.
@@ -301,7 +304,7 @@ Os diversos assentos dos convivas designam as distinções das Igrejas, que faze
 Os que, porém, se assentam sobre a erva são alimentados com os alimentos do Senhor, os quais, pela continência, calcadas as concupiscências, dedicam esforço a ouvir e a cumprir as palavras de Deus. O Salvador, porém, não cria alimentos novos: porque, vindo na carne, não prega outra coisa além do que foi pregado; mas demonstra quão grávidos de mistérios da graça são os escritos da Lei e dos profetas. Olha para o céu, para ensinar que ali se deve buscar a luz. Parte, e distribui aos discípulos o que deve ser posto diante das multidões: porque revelou os sacramentos da profecia aos santos doutores, que os preguem por todo o mundo. O que sobra às multidões é recolhido pelos discípulos: porque os mistérios mais secretos, que não podem ser captados pelos rudes, não devem ser omitidos negligentemente, mas devem ser investigados pelos perfeitos. Pois pelos doze cestos são figurados os apóstolos e os doutores seguintes, por fora, de fato, desprezados pelos homens, mas por dentro cumulados com as sobras do alimento salutar. Consta, com efeito, que nos cestos costumam fazer-se obras servis.
 
 @trecho Jerônimo | pouco antes do fim do Comentário ao cap. 6 de Marcos
-Ou então doze cestos cheios de pedaços são recolhidos, quando se sentam sobre tronos julgando as doze tribos de Israel, os quais são os pedaços de Abraão, Isaac e Jacó, quando de Israel os remanescentes salvos
+Ou então doze cestos cheios de pedaços são recolhidos, quando se sentam sobre tronos julgando as doze tribos de Israel, os quais são os pedaços de Abraão, Isaac e Jacó, quando os remanescentes de Israel forem salvos.
 
 @secao 7 | Vulgata Mc 6,45-52 | atual Mc 6,45-52 | Parma p. 368 (Evangelho), p. 374–375 (comentário)
 @evangelho

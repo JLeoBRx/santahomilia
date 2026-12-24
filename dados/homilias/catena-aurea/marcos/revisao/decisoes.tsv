@@ -1109,7 +1109,7 @@ l381:1618:525	divina	imagem
 l382:1779:449	angustis	imagem	erro de impressão de Parma (Vivès e Turim «angustiis»)
 l382:1584:790	Mistice	imagem	erro de impressão de Parma (Vivès e Turim «Mystice»)
 l384:971:4145	sabbato	imagem	
-l385:351:3607	ihi	imagem	erro de impressão de Parma (Vivès e Turim «ibi»)
+l385:351:3607	ibi	imagem	revista na tarefa 1-07 (24/12/2026): a imagem (p. 369) mostra «ibi»; o OCR novo e o do archive.org leem «ihi», e a decisão da Etapa 1 lia «ihi» e o anotava como erro de impressão (tabela D5); Vivès e Turim «ibi»
 l385:2251:3340	non	imagem	
 l386:2073:756	oleos	imagem	assim em Parma (Vivès e Turim «oleo»)
 l388:1010:1497	nescitur	imagem	assim em Parma (Vivès e Turim «nascitur»)
@@ -1565,3 +1565,14 @@ l383:1108:2709	∅	imagem	ponto do nome do autor
 l426:224:2533	∅	imagem	Parma repete «sunt» na passagem da linha (Vivès e Turim uma vez)
 l402:2819:2954	∅	imagem	sujeira ao lado de «mitteretur.»
 l353:2018:1833	quoniam	imagem	assim em Parma e Turim: Parma acrescenta a Mc 1,28 «quoniam invidia diaboli mors intravit in orbem terrarum contra ipsum», com a nota dos editores de que Nicolai omite e de que não está na Bíblia
+# Tarefa 1-07 (24/12/2026), com a autorização do responsável («Aprovar os três»): leituras dos dois OCRs de Parma, que
+# leem a mesma imagem e erraram juntos, corrigidas na imagem pelo revisor; e duas palavras que o OCR novo colou a outra.
+l370:2524:3394	∅	imagem	tarefa 1-07: o OCR novo lê um «!» depois de «tenent.»; a imagem (p. 354) não o tem
+l375:1898:3290	parvi	imagem	tarefa 1-07: o OCR novo lê «pari» e o do archive.org «par».i»; a imagem (p. 359) mostra «parvi», como Vivès e Turim
+l383:985:3056	Et	imagem	tarefa 1-07: o OCR novo lê «E4», o do archive.org «El» e Turim «Hi»; a imagem (p. 367) mostra «Et»
+l383:410:3613	faceret	imagem	tarefa 1-07: o OCR novo lê «faeeret,» e o do archive.org «foceret,»; a votação ficou com «ceret,»; a imagem (p. 367) mostra «faceret,», como Turim
+l386:1840:3367	Alii	imagem	tarefa 1-07: o OCR novo lê «Ali?» e o do archive.org «AUi»; a imagem (p. 370) mostra «Alii», como Vivès
+l387:922:453	=dicere	imagem	tarefa 1-07: o OCR novo lê «die re.» e o do archive.org «dic re», em duas palavras; a imagem (p. 371) mostra «dicere», com o segundo «e» mal impresso, como Vivès e Turim
+l387:1010:464	∅	imagem	tarefa 1-07: a segunda metade de «dicere» (ver a decisão anterior)
+l387:2517:3167	=de mihi	imagem	erro de impressão de Parma: «de-» no fim da linha, com hífen, e «mihi» no começo da seguinte, por «des mihi»; Vivès e Turim «des mihi» (tarefa 1-07: a votação deixara só «mihi»)
+l389:2210:3515	=vel sine	imagem	erro de impressão de Parma: «sine» por «fine»; Vivès e Turim «vel fine saeculorum propinquante» (tarefa 1-07: o OCR novo lê «velsine», e a votação deixara só «vel»)

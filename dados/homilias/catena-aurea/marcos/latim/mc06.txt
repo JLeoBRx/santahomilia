@@ -32,7 +32,7 @@ Sive etiam praeclaros consanguineos Propheta habeat, cives odiunt eos, et propte
 Sequitur: Et mirabatur propter incredulitatem illorum.
 
 @trecho Beda | (cap. 23, a med.).
-Non quasi inopinata et improvisa miratur qui novit omnia antequam fiant; sed qui novit occulta cordis, quod mirandum intimare vult hominibus, mirari se coram hominibus ostendit: Judaeorum enim miranda notatur caecitas, qui nec Prophetis suis credere de Christo, nec ipsi inter se nato voluerunt credere Christo. Mystice autem Jesus despicitur in domo, et in patria sua, hoc est in populo Judaeorum; et ideo pauca ihi signa fecit, ne penitus excusabiles ibi fierent. Majora autem signa quotidie in Gentium populo facit, non tam in sanitate corporum quam in animarum salute.
+Non quasi inopinata et improvisa miratur qui novit omnia antequam fiant; sed qui novit occulta cordis, quod mirandum intimare vult hominibus, mirari se coram hominibus ostendit: Judaeorum enim miranda notatur caecitas, qui nec Prophetis suis credere de Christo, nec ipsi inter se nato voluerunt credere Christo. Mystice autem Jesus despicitur in domo, et in patria sua, hoc est in populo Judaeorum; et ideo pauca ibi signa fecit, ne penitus excusabiles ibi fierent. Majora autem signa quotidie in Gentium populo facit, non tam in sanitate corporum quam in animarum salute.
 
 @secao 2 | Vulgata Mc 6,6-13 | atual Mc 6,6-13 | Parma p. 368 (Evangelho), p. 369–370 (comentário)
 @evangelho
@@ -88,7 +88,7 @@ Unde patet ab ipsis Apostolis hunc sanctae Ecclesiae morem esse traditum, ut ene
 
 @secao 3 | Vulgata Mc 6,14-16 | atual Mc 6,14-16 | Parma p. 368 (Evangelho), p. 370–371 (comentário)
 @evangelho
-Et audivit Herodes rex: manifestum enim factum est nomen ejus: et dicebant, quia Joannes Baptista resurrexit a mortuis, et propterea operantur virtutes in illo; alii autem dicebant, quia Elias est; alii vero dicebant, quia Propheta est, quasi unus ex Prophetis. Quo audito, Herodes ait: Quem ego decollavi Joannem, hic a mortuis resurrexit. 4.
+Et audivit Herodes rex: manifestum enim factum est nomen ejus: et dicebant, quia Joannes Baptista resurrexit a mortuis, et propterea operantur virtutes in illo; alii autem dicebant, quia Elias est; alii vero dicebant, quia Propheta est, quasi unus ex Prophetis. Quo audito, Herodes ait: Quem ego decollavi Joannem, hic a mortuis resurrexit.
 
 @trecho Glossa
 Post praedicationem discipulorum Christi, et miraculorum operationem convenienter Evangelista subjungit de fama quae consurgebat in populo: unde dicit: Et audivit Herodes rex.
@@ -103,7 +103,7 @@ Sequitur Manifestum enim factum est nomen ejus: lucernam enim sub modio abscondi
 Quanta enim fuit Judaeorum invidia docemur: ecce enim Joannem, de quo dictum est Joan. 10, quia «signum fecit nullum.» a mortuis potuisse resurgere, nullo attestante credebant; Jesum autem approbatum a Deo virtutibus et signis, cujus resurrectionem Angeli, Apostoli, viri ac feminae praecabant, non resurrexisse, sed furtim esse ablatum credere maluerunt: qui cum dicerent Joannem resurrexisse a mortuis, et propterea virtutes operatas esse in illo, bene de virtute resurrectionis senserunt, quod majoris potentiae futuri sunt sancti, cum a mortuis resurrexerint, quam fuerunt cum carnis adhuc infirmitate gravarentur.
 
 @ligacao
-Sequitur: Ali? autem dicebant, quia Elias est.
+Sequitur: Alii autem dicebant, quia Elias est.
 
 @trecho Theophylactus | (Marc. 6, super Alii dicebant, Elias est).
 Confutabat enim multos homines Joannes quando dicebant Matth. 3: «Genimina viperarum.»
@@ -111,7 +111,7 @@ Confutabat enim multos homines Joannes quando dicebant Matth. 3: «Genimina vipe
 Sequitur: Alii autem dicebant, quia Propheta est, quasi unus ex Prophetis,
 
 @trecho Chrysostomus
-Mihi quidem videtur hunc Prophetam die re. de quo Moyses dixit Deut. 18: «Prophetam suscitabit vobis Deus de fratribus vestris.». Recte quidem; sed quia manifeste dicere trepidabant, Hic est Christus, Moysi utebantur voce, propriam suspicionem velantes, praepositorum suorum timore. Sequitur: Quo audito, Herodes ait: Quem ego decollavi Joannem, hic a mortuis resurrexit. Per ironiam hoc Herodes expresse pronuntiat.
+Mihi quidem videtur hunc Prophetam dicere de quo Moyses dixit Deut. 18: «Prophetam suscitabit vobis Deus de fratribus vestris.». Recte quidem; sed quia manifeste dicere trepidabant, Hic est Christus, Moysi utebantur voce, propriam suspicionem velantes, praepositorum suorum timore. Sequitur: Quo audito, Herodes ait: Quem ego decollavi Joannem, hic a mortuis resurrexit. Per ironiam hoc Herodes expresse pronuntiat.
 
 @trecho Theophylactus | (Marc. 6, super Quia Joannes Baptista surrexit).
 Vel aliter. Sciens Herodes quod Joannem justum existentem sine causa occiderat, credebat eum a mortuis resurrexisse, et quod ex resurrectiones suscepisset miraculorum operationem.
@@ -145,7 +145,10 @@ Sequitur: Herodes autem metuebat Joannem, quia sciebat eum virum justum et sanct
 Timebat, inquam, eum reverendo, sciebat enim eum esse justum, quo ad homines, et sanctum, quo ad Deum: et custodiebat eum, ne scilicet ab Herodiade interficeretur: et audito eo multa faciebat: quia putavit eum spiritu Dei loqui; et libenter eum audiebat: quia reputabat utilia quae ab eo dicebantur.
 
 @trecho Theophylactus | (Marc. 6, par. ante med. Comment.).
-Vide autem quantum operatur concupiscentiae rabies: quia cum Herodes tantam circa Joannem habebat reverentiam, et timorem, horum fit immemor, ut suae fornicationi provideret, Remigius super Matth. Libidinosa enim voluntas cum coegit in illum manum mittere quem sciebat justum et sanctum. Ac per hoc datur intelligi quia minus peccatum factum est ei causa majoris peccati: secundum illud Apocal. 22: «Qui in sordibus est, sordescat adhuc.»
+Vide autem quantum operatur concupiscentiae rabies: quia cum Herodes tantam circa Joannem habebat reverentiam, et timorem, horum fit immemor, ut suae fornicationi provideret,
+
+@trecho Remigius | super Matth.
+Libidinosa enim voluntas cum coegit in illum manum mittere quem sciebat justum et sanctum. Ac per hoc datur intelligi quia minus peccatum factum est ei causa majoris peccati: secundum illud Apocal. 22: «Qui in sordibus est, sordescat adhuc.»
 
 @ligacao
 Sequitur: Et cum dies opportunus accidisset, Herodes natalis sui coenam fecit principibus, et tribunis, et primis Galilaeae.
@@ -160,7 +163,7 @@ Dum enim convivium fit, satanas per puellam saltat, et jusjurandum perficitur sc
 Non excusatur ab homicidio per juramentum: ideo enim forte juravit, ut occasionem inveniret occidendi; et si patris, aut matris interitum postulasset, non utique concessisset Herodes. Sequitur: Quae cum exisset, dixit matri suae, Quid petam? At illa dixit, Caput Joannis Baptistae. Digno operi saltationis, dignum postulatur sanguinis praemium.
 
 @ligacao
-Sequitur: Cumque introisset statim cum festinatione ad regem, petivit dicens: Volo ut protinus mihi in disco caput Joannis Baptistae.
+Sequitur: Cumque introisset statim cum festinatione ad regem, petivit dicens: Volo ut protinus de mihi in disco caput Joannis Baptistae.
 
 @trecho Theophylactus | (Marc. 6, in med. Comm.).
 Maligna mulier protinus sibi caput Joannis dari petit, idest statim in illa hora: timebat enim ne Herodes resipisceret.
@@ -282,7 +285,7 @@ Decenter autem in caelum aspexit: quia in deserto manna accipientes Judaei, de D
 Intuetur etiam in caelum, ut nos instrueret a Deo petere escam, et non a diabolo, sicut faciunt illi qui alienis injuste laboribus nutriuntur. Ex hoc etiam turbis tunc innuit quod non esset Deo contrarius, sed Deum invocaret. Dat autem panem discipulis apponendum turbis, ut tractando panem non dubium, sed miraculum videatur. Sequitur: Et manducaverunt omnes, et saturati sunt. Et sustulerunt reliquias fragmentorum duodecim cophinos. Duodecim cophini superabundant fragmentorum, ut quolibet Apostolorum unum cophinum super humerum apportante, ineffabile miraculum videatur. Superabundantis enim virtutis erat non solum tot homines pascere sed et tantam superabundantiam relinquere fragmentorum: Moyses enim etsi manna dabat, secundum uniuscujusque necessitatem illud largiebatur, superfluum vero vermibus scaturiebat; Elias etiam viduam pascens, quantum ei erat sufficiens tribuebat; Jesus vero tamquam Dominus superabundanter operabatur.
 
 @trecho Beda | (cap. 26 in Marc. inter princ. et medium).
-Mystice autem die declinata turbas esurientes Salvator reficit: quia vel saeculorum propinquante, vel cum sol justitiae pro nobis occubuit, a spiritualis inediae sumus tabe salvati. Provocat Apostolos ad fractionem panis, insinuans quod quotidie per eos jejuna sunt corda nostra pascenda, eorum scilicet litteris et exemplis per quinque panes, quinque Mosaicae legis libri; per duos pisces, Psalmi sunt et Prophetae figurati.
+Mystice autem die declinata turbas esurientes Salvator reficit: quia vel sine saeculorum propinquante, vel cum sol justitiae pro nobis occubuit, a spiritualis inediae sumus tabe salvati. Provocat Apostolos ad fractionem panis, insinuans quod quotidie per eos jejuna sunt corda nostra pascenda, eorum scilicet litteris et exemplis per quinque panes, quinque Mosaicae legis libri; per duos pisces, Psalmi sunt et Prophetae figurati.
 
 @trecho Theophylactus | (Marc. 6, inter med. et finem Comm.).
 Vel duo pisces sunt piscatorum sermones, scilicet Epistolae et Evangelium.
@@ -297,7 +300,7 @@ Diversi convivantium discubitus distinctiones Ecclesiarum, quae unam catholicam 
 Super fenum autem discumbentes dominicis pascuntur alimentis. qui per continentiam calcatis concupiscentiis, audiendis implendisque Dei verbis operam impendunt. Salvator autem non nova creat cibaria: quia veniens in carne non alia quam quae praedicata sunt praedicat; sed legis, et Prophetarum scripta quam gravida sint mysteriis gratiae demonstrat. Intuetur in caelum, ut ibi lucem doceat esse quaerendam. Frangit, et ante turbas ponenda distribuit discipulis: quia sacramenta prophetiae sanctis doctoribus, qui haec toto orbe praedicent, patefecit. Quod turbis superest a discipulis tollitur: quia secretiora mysteria, quae a rudibus capi nequeunt, non negligenter omittenda, sed sunt inquirenda perfectis. Nam per cophinos duodecim Apostoli, et sequentes doctores figurantur, foris quidem hominibus despecti, sed intus salutaris cibi reliquiis cumulati. Constat enim cophinis opera servilia geri solere.
 
 @trecho Hieronymus | (parum ante fin. Comment. in cap. 6 Marci).
-Vel duodecim cophini pleni fragmentis colliguntur, cum sedent super thronos judicantes duodecim tribus Israel, qui sunt fragmenta Abraham, Isaac et Jacob, quando ex Israel reliquiae salvae
+Vel duodecim cophini pleni fragmentis colliguntur, cum sedent super thronos judicantes duodecim tribus Israel, qui sunt fragmenta Abraham, Isaac et Jacob, quando ex Israel reliquiae salvae fient.
 
 @secao 7 | Vulgata Mc 6,45-52 | atual Mc 6,45-52 | Parma p. 368 (Evangelho), p. 374–375 (comentário)
 @evangelho

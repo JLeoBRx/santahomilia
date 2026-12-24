@@ -71,8 +71,8 @@ E para que, combatendo conosco, nos façam mais peritos.
 @ligacao
 Segue-se: Havia ali, porém, junto ao monte, uma grande manada de porcos pastando.
 
-@trecho Agostinho | Harmonia
-dos evangelistas (liv. 2, cap. 24). O que aqui diz Marcos, que a manada estava em torno dos montes, e Lucas, porém, no monte, em nada repugna: pois a manada de porcos foi tão grande que parte dela estava no monte, e parte em torno do monte.
+@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 24
+O que aqui diz Marcos, que a manada estava em torno dos montes, e Lucas, porém, no monte, em nada repugna: pois a manada de porcos foi tão grande que parte dela estava no monte, e parte em torno do monte.
 
 @ligacao
 Segue-se: E rogavam-lhe os espíritos, dizendo: Manda-nos aos porcos, para que entremos neles.
@@ -135,9 +135,7 @@ O fato, porém, de o Senhor não ter admitido quem queria estar com ele signific
 Quando, com efeito, percebemos algo do conhecimento divino, por pouco que seja, já não queremos voltar às coisas humanas, buscando a quietude da contemplação; mas o Senhor manda que a mente primeiro sue na obra, e depois deva ser refeita pela contemplação.
 
 @trecho Jerônimo | Mc 5, no lugar citado
-O homem curado, porém, pregava na Decápole, enquanto
-
-agora os judeus se convertem do reino romano, os que dependem apenas da letra do decálogo,
+O homem curado, porém, pregava na Decápole, enquanto agora os judeus se convertem do reino romano, os que dependem apenas da letra do decálogo,
 
 @secao 2 | Vulgata Mc 5,21-34 | atual Mc 5,21-34 | Parma p. 363 (Evangelho), p. 365–366 (comentário)
 @evangelho

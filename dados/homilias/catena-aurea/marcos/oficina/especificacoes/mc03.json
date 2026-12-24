@@ -113,6 +113,18 @@
    "antes": "Estes, pois, quando os fariseus procuravam matar o Cristo.",
    "depois": "Estes, pois, com os fariseus, procuravam matar o Cristo.",
    "motivo": "R-mc03-17 (revisor): G-03: Parma imprime «cum Pharisaei» (vista na imagem, p. 353); Turim «cum Phariseis». «cum» é preposição e «Pharisaei» está por «Pharisaeis»: leitura pelo sentido, como em mc01 R-07. Dúvida registrada."
+  },
+  {
+   "bloco": "secao 3 trecho 19",
+   "antes": "cuja memória mortal é por isso celebrada na Igreja, para que\n\n@secao 4",
+   "depois": "cuja memória mortal é por isso celebrada na Igreja, para que sejam evitados.",
+   "motivo": "Tarefa 1-07 (revisor): o latim recebeu o «evitentur.» que Parma imprime no fim da seção e a divisão tinha perdido (revisao/segmentacao.json, S16); a tradução o traduz. Responde a G-01."
+  },
+  {
+   "bloco": "secao 5 trecho 5",
+   "antes": "@trecho Crisóstomo | indicação vazia no latim\n(hom. 42 sobre Mateus, a partir do meio). E, de fato,",
+   "depois": "@trecho Crisóstomo | hom. 42 sobre Mateus, a partir do meio\nE, de fato,",
+   "motivo": "Tarefa 1-07 (revisor): a indicação voltou ao cabeçalho do trecho no latim (revisao/segmentacao.json, S17: Parma «Chrysostomus (6) (hom. 42 in Matth. a med.).», com a chamada de nota tirada); a tradução a dá na forma curta e tira «indicação vazia no latim». Responde a G-02."
   }
  ],
  "duvidas": [
@@ -268,9 +280,9 @@
   },
   {
    "bloco": "secao 3 trecho 12",
-   "latim": "qui supplantata habet tota desideria carnis et Joannem, qui gratia accepit quod alii per laborem tenent.!",
+   "latim": "qui supplantata habet tota desideria carnis et Joannem, qui gratia accepit quod alii per laborem tenent.",
    "traducao": "que tem suplantados todos os desejos da carne, e João, que recebeu por graça o que outros têm por trabalho.",
-   "nota": "O «!» depois do ponto é ruído do OCR: Arquivo e Vivès trazem «tenent. Sequitur», sem «!»; o Tesseract traz «tenent. ! Sequitur»; a tradução termina em ponto. «supplantata» tem a mesma forma em todas as testemunhas: lido «derrubados»."
+   "nota": "O «!» depois do ponto é ruído do OCR: Arquivo e Vivès trazem «tenent. Sequitur», sem «!»; o Tesseract traz «tenent. ! Sequitur»; a tradução termina em ponto. «supplantata» tem a mesma forma em todas as testemunhas: lido «derrubados». Tarefa 1-07: o «!» saiu do latim (decisoes.tsv, l370:2524:3394: a imagem de Parma, p. 354, não o tem)."
   },
   {
    "bloco": "secao 3 trecho 14",
@@ -394,9 +406,9 @@
   },
   {
    "bloco": "secao 5 trecho 5",
-   "latim": "Chrysostomus | ()",
-   "traducao": "indicação vazia no latim",
-   "nota": "O latim tem a indicação «()», vazia; a verdadeira, «(hom. 42 in Matth. a med.)», abre o texto. A ferramenta exige indicação sem parênteses; a tradução põe «indicação vazia no latim» e traduz a do texto, entre parênteses. Pergunta em G (lição 10)."
+   "latim": "Chrysostomus | (hom. 42 in Matth. a med.).",
+   "traducao": "Crisóstomo | hom. 42 sobre Mateus, a partir do meio",
+   "nota": "O latim tem a indicação «()», vazia; a verdadeira, «(hom. 42 in Matth. a med.)», abre o texto. A ferramenta exige indicação sem parênteses; a tradução põe «indicação vazia no latim» e traduz a do texto, entre parênteses. Pergunta em G (lição 10). Tarefa 1-07: a indicação voltou ao cabeçalho no latim (segmentacao.json, S17; Parma, p. 356: «Chrysostomus (6) (hom. 42 in Matth. a med.).», com a chamada de nota tirada), e a tradução a dá na forma curta, sem «indicação vazia no latim»."
   },
   {
    "bloco": "secao 5 trecho 5",

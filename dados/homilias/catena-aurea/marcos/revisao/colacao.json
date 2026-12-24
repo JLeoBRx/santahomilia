@@ -1,6 +1,6 @@
 {
  "segmentacao": {
-  "registradas": 15,
+  "registradas": 22,
   "aplicadas": [
    "S01",
    "S02",
@@ -16,7 +16,14 @@
    "S12",
    "S13",
    "S14",
-   "S15"
+   "S15",
+   "S16",
+   "S17",
+   "S18",
+   "S19",
+   "S20",
+   "S21",
+   "S22"
   ]
  },
  "palavras_repostas": {
@@ -35,13 +42,13 @@
  },
  "estatisticas": {
   "so_a_base": 840,
-  "decisao": 1561,
-  "pontuacao": 2775,
-  "unanime": 75535,
-  "maioria": 15618,
-  "lexico": 255,
+  "decisao": 1570,
+  "pontuacao": 2774,
+  "unanime": 75534,
+  "maioria": 15615,
+  "lexico": 253,
   "autor": 1408,
-  "parma_no_empate": 61,
+  "parma_no_empate": 59,
   "acrescentada": 6,
   "duvida": 34,
   "virgula": 114,
@@ -54,8 +61,8 @@
   "tirada": 478
  },
  "decisoes": {
-  "registradas": 1561,
-  "aplicadas": 1561,
+  "registradas": 1570,
+  "aplicadas": 1570,
   "sem_lugar": []
  },
  "duvidas_pendentes": 0,
@@ -311,17 +318,6 @@
    "pagina": 358
   },
   {
-   "chave": "l375:1898:3290",
-   "texto": "pari",
-   "outras": {
-    "vives": "parvi",
-    "turim": "parvi"
-   },
-   "regra": "parma_no_empate",
-   "capitulo": 4,
-   "pagina": 359
-  },
-  {
    "chave": "l382:291:2944",
    "texto": "crudelitatis",
    "outras": {
@@ -342,17 +338,6 @@
    "regra": "parma_no_empate",
    "capitulo": 6,
    "pagina": 369
-  },
-  {
-   "chave": "l387:922:453",
-   "texto": "die",
-   "outras": {
-    "vives": "dicere",
-    "turim": "dicere"
-   },
-   "regra": "parma_no_empate",
-   "capitulo": 6,
-   "pagina": 371
   },
   {
    "chave": "l389:892:2442",

@@ -24,11 +24,13 @@ describe('Catena Aurea, Marcos, Etapa 0', { skip: !fs.existsSync(C) }, () => {
   const S = ler('marcos/secoes.json');
 
   test('as quatro decisões do piloto estão registradas como aprovadas, com a resposta do responsável', () => {
-    assert.deepEqual(R.decisoes.map((d) => d.id), ['D1', 'D2', 'D3', 'D4', 'D5']);
+    assert.deepEqual(R.decisoes.map((d) => d.id), ['D1', 'D2', 'D3', 'D4', 'D5', 'D6']);
     for (const d of R.decisoes) {
       assert.equal(d.estado, 'aprovada', d.id);
-      // D1 a D4 vieram da aprovação do piloto; D5 (os erros de impressão de Parma), da avaliação da Etapa 1
-      assert.match(d.aprovacao, d.id === 'D5' ? /«Podemos seguir A,/ : /«Aprovar piloto Marcos»/, d.id);
+      // D1 a D4 vieram da aprovação do piloto; D5 (os erros de impressão de Parma), da avaliação da Etapa 1;
+      // D6 (as falhas do latim vistas na imagem), da avaliação do ciclo 2 da tradução (tarefa 1-07)
+      const resposta = { D5: /«Podemos seguir A,/, D6: /«Aprovar os três», resposta do responsável, em 24\/12\/2026 \(UTC\), à pergunta «Aprova o ciclo 2/ };
+      assert.match(d.aprovacao, resposta[d.id] || /«Aprovar piloto Marcos»/, d.id);
     }
     assert.match(R.etapas.etapa_1.estado, /em andamento|concluída/);
     assert.match(R.etapas.etapa_1.aprovacao, /Autorizar Etapa 1/);
@@ -139,8 +141,8 @@ describe('Catena Aurea, Marcos, Etapa 1: texto latino', { skip: !fs.existsSync(p
     const erros = fs.readFileSync(path.join(C, 'marcos/revisao/erros-de-parma.tsv'), 'utf8').split('\n').filter((l) => l);
     assert.equal(erros[0], 'chave\tcapitulo\tpagina\tgrau\tparma\ta_traducao_le\tcontexto\tnota_da_decisao\tobservacao');
     const linhasErro = erros.slice(1).map((l) => l.split('\t'));
-    assert.equal(linhasErro.length, 86);
-    assert.equal(linhasErro.filter((c) => c[3] === 'certo').length, 71);
+    assert.equal(linhasErro.length, 87);
+    assert.equal(linhasErro.filter((c) => c[3] === 'certo').length, 72);
     assert.equal(linhasErro.filter((c) => c[3] === 'provável').length, 15);
     // as mesmas palavras que as decisões anotam como erro de impressão de Parma, com a mesma nota
     const notas = new Map(linhas.map((l) => l.split('\t')).filter((c) => /erro de impressão de Parma/.test(c[3])).map((c) => [c[0], c[3]]));
@@ -157,7 +159,7 @@ describe('Catena Aurea, Marcos, Etapa 1: texto latino', { skip: !fs.existsSync(p
 
   test('as correções da divisão em trechos (tarefa 1-05) estão todas no texto, e nenhuma atribuição ficou no meio de um bloco', () => {
     const seg = ler('marcos/revisao/segmentacao.json');
-    assert.equal(seg.correcoes.length, 15);
+    assert.equal(seg.correcoes.length, 22);
     assert.deepEqual(colacao.segmentacao.aplicadas, seg.correcoes.map((c) => c.id));
     for (const c of seg.correcoes) {
       const txt = fs.readFileSync(path.join(LAT, `mc${String(c.capitulo).padStart(2, '0')}.txt`), 'utf8');

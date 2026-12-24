@@ -548,13 +548,15 @@ Conferidas pelo revisor na imagem de Parma (archive.org), página a página; o l
 - seção 5, trecho 5: «contra Deum sit» (Parma, p. 356, e Vivès; Turim «fit»): «é contra Deus», que serve à leitura de Parma (R-mc03-14).
 - seção 6, trecho 2: «manifestum sit» (Parma, p. 356, e Vivès; Turim «fit»): subjuntivo jussivo, «fique manifesto» (R-mc03-16).
 
-### Falhas do latim de trabalho (proposta de tarefa 1-07)
+### Falhas do latim de trabalho (corrigidas na tarefa 1-07)
 
-Achadas na revisão e vistas na imagem de Parma. O latim não foi mudado; a tradução segue o latim como está, sem acrescentar o que falta (lição 10 do mc02), até a decisão do responsável.
+Achadas na revisão e vistas na imagem de Parma. Na revisão, o latim não foi mudado, e a tradução seguiu o latim como estava, sem acrescentar o que faltava (lição 10 do mc02), até a decisão do responsável. O que segue é a descrição feita então:
 
 - seção 3, trecho 19 (Jerônimo): o trecho termina em «celebratur, ut»; Parma imprime a palavra seguinte, «evitentur.» (p. 355), que a geração do latim perdeu no fim da seção. A tradução termina em «para que», sem nada acrescentar (lição 10 do mc02); a palavra fica para a proposta de tarefa 1-07.
 - seção 5, trecho 5 (Crisóstomo): a indicação ficou vazia, «()», e a verdadeira, «(hom. 42 in Matth. a med.)», abre o texto; Parma imprime «Chrysostomus (6) (hom. 42 in Matth. a med.).» (p. 356), e a chamada de nota «(6)» foi tirada deixando os parênteses. A tradução segue o latim como está; o corte fica para a proposta 1-07.
 - seção 3, trecho 12: o «!» depois de «tenent.» é sujeira do OCR (Parma, p. 354, imprime só «tenent.»); não passa à tradução e fica para a proposta 1-07.
+
+Decidido pelo responsável em 24/12/2026 («Aprovar os três»): as falhas foram corrigidas no latim na tarefa 1-07 (leituras do OCR em `revisao/decisoes.tsv`; divisão e palavras perdidas no fim da seção em `revisao/segmentacao.json`, S16 a S22; os erros de impressão «de mihi» e «vel sine» entraram na tabela D5, e a linha «ihi» saiu dela, porque a imagem mostra «ibi»). A tradução foi ajustada nos blocos atingidos; as mudanças estão abaixo, com o motivo «Tarefa 1-07 (revisor)», e as notas das escolhas foram completadas.
 
 ### Erros de impressão de Parma (D5)
 
@@ -585,6 +587,12 @@ Achadas na revisão e vistas na imagem de Parma. O latim não foi mudado; a trad
 - **secao 5 trecho 8** — «são retidos pelo crime de blasfêmia irremissível» → «incorrem no crime de blasfêmia irremissível». R-mc03-15 (revisor): «crimine tenentur»: ser réu de um crime.
 - **secao 6 trecho 2** — «Disto, porém, seja manifesto» → «Disto, porém, fique manifesto». R-mc03-16 (revisor): Parma imprime «manifestum sit» (vista na imagem, p. 356), como Vivès; Turim «fit». O subjuntivo de Parma é jussivo: «fique manifesto». Dúvida registrada.
 - **secao 2 trecho 2** — «Estes, pois, quando os fariseus procuravam matar o Cristo.» → «Estes, pois, com os fariseus, procuravam matar o Cristo.». R-mc03-17 (revisor): G-03: Parma imprime «cum Pharisaei» (vista na imagem, p. 353); Turim «cum Phariseis». «cum» é preposição e «Pharisaei» está por «Pharisaeis»: leitura pelo sentido, como em mc01 R-07. Dúvida registrada.
+- **secao 3 trecho 19** — «cuja memória mortal é por isso celebrada na Igreja, para que
+
+@secao 4» → «cuja memória mortal é por isso celebrada na Igreja, para que sejam evitados.». Tarefa 1-07 (revisor): o latim recebeu o «evitentur.» que Parma imprime no fim da seção e a divisão tinha perdido (revisao/segmentacao.json, S16); a tradução o traduz. Responde a G-01.
+- **secao 5 trecho 5** — «@trecho Crisóstomo | indicação vazia no latim
+(hom. 42 sobre Mateus, a partir do meio). E, de fato,» → «@trecho Crisóstomo | hom. 42 sobre Mateus, a partir do meio
+E, de fato,». Tarefa 1-07 (revisor): a indicação voltou ao cabeçalho do trecho no latim (revisao/segmentacao.json, S17: Parma «Chrysostomus (6) (hom. 42 in Matth. a med.).», com a chamada de nota tirada); a tradução a dá na forma curta e tira «indicação vazia no latim». Responde a G-02.
 
 ### Escolhas, bloco a bloco
 
@@ -613,7 +621,7 @@ Achadas na revisão e vistas na imagem de Parma. O latim não foi mudado; a trad
 - **secao 3 trecho 8** — «longe ante dictum esse illi commemorat cap. 1 «Tu vocaberis Cephas, quod interpretatur Petrus.»» → «muito antes, no cap. 1: “Tu serás chamado Cefas, que se interpreta Pedro.”». «commemorat» → «refere» (lição 8: «mencionar» só para commemorare, mas aqui o sentido é o de referir); a edição não põe dois-pontos depois de «cap. 1»; a tradução põe «no cap. 1:» como o latim «cap. 1 «…»»: dois-pontos de leitura; referência não conferida.
 - **secao 3 trecho 9** — «de qua Paulus ait 1 Cor. 1: «Petra autem erat Christus»» → «da qual diz Paulo em 1Cor 1: “A pedra, porém, era Cristo”». «1 Cor.» → «1Cor» (forma brasileira); a referência é a da edição; não conferida (o versículo citado não está em 1Cor 1).
 - **secao 3 trecho 9** — «qui credebat in Petram Christus Petrae largitus est nomen» → «que cria na Pedra, Cristo concedeu o nome de Pedra». «Petram» (Cristo) e «Petrae» com maiúscula: o latim as pôs assim; «petra» minúscula nas outras ocorrências.
-- **secao 3 trecho 12** — «qui supplantata habet tota desideria carnis et Joannem, qui gratia accepit quod alii per laborem tenent.!» → «que tem suplantados todos os desejos da carne, e João, que recebeu por graça o que outros têm por trabalho.». O «!» depois do ponto é ruído do OCR: Arquivo e Vivès trazem «tenent. Sequitur», sem «!»; o Tesseract traz «tenent. ! Sequitur»; a tradução termina em ponto. «supplantata» tem a mesma forma em todas as testemunhas: lido «derrubados».
+- **secao 3 trecho 12** — «qui supplantata habet tota desideria carnis et Joannem, qui gratia accepit quod alii per laborem tenent.» → «que tem suplantados todos os desejos da carne, e João, que recebeu por graça o que outros têm por trabalho.». O «!» depois do ponto é ruído do OCR: Arquivo e Vivès trazem «tenent. Sequitur», sem «!»; o Tesseract traz «tenent. ! Sequitur»; a tradução termina em ponto. «supplantata» tem a mesma forma em todas as testemunhas: lido «derrubados». Tarefa 1-07: o «!» saiu do latim (decisoes.tsv, l370:2524:3394: a imagem de Parma, p. 354, não o tem).
 - **secao 3 trecho 14** — «tonitruum Patris per nubem de Filio tonantis, Matth. 17: «Hic est Filius meus dilectus:»» → «o trovão do Pai que troveja do Filho por meio da nuvem, Mt 17: “Este é o meu Filho amado:”». «Matth.» → «Mt»; «tonantis» → «que troveja»; referência não conferida.
 - **secao 3 trecho 15** — «ab Ἀνδρος, Andros, quod est vir» → «de Ἀνδρος, Andros, que é varão». O grego copiado letra por letra (alfa, nu, delta, rô, ômicron, sigma final); a palavra transliterada fica.
 - **secao 3 trecho 16** — «Scimus hunc modum locutionis proprium esse divinarum Scripturarum, quod Hebraea nomina ad aliquod mysterium significationis sunt posita» → «Sabemos que este modo de falar é próprio das divinas Escrituras: que os nomes hebraicos são postos em vista de algum mistério de significação». «mysterium» → «mistério»; os dois-pontos que liga «quod» à frase anterior marcam a explicação.
@@ -634,7 +642,7 @@ Achadas na revisão e vistas na imagem de Parma. O latim não foi mudado; a trad
 - **secao 5 trecho 4** — «qui dignam pro erroribus suis in hac vita poenitentiam ederint» → «que, por seus erros, tiverem feito nesta vida a devida penitência». «ederint» → «egerint» (D5, l372:1130:2424): «tiverem feito».
 - **secao 5 trecho 4** — «neque ullum habet locum vel Novatus, qui poenitentibus qui in martyrio lapsi sunt, veniam neget esse tribuendam; vel Origenes» → «não tem lugar nem Novato, que nega que se deva conceder perdão aos penitentes que caíram no martírio, nem Orígenes». «Novatus» → «Novato»; «tribuendam» → «que se deva conceder» (lição 5); «Origenes» → «Orígenes».
 - **secao 5 trecho 4** — «post judicium universale transactis licet saeculorum voluminibus» → «depois do juízo universal, passadas embora as voltas dos séculos». «transactis licet» → «passados embora»; «voluminibus» → «volumes».
-- **secao 5 trecho 5** — «Chrysostomus | ()» → «indicação vazia no latim». O latim tem a indicação «()», vazia; a verdadeira, «(hom. 42 in Matth. a med.)», abre o texto. A ferramenta exige indicação sem parênteses; a tradução põe «indicação vazia no latim» e traduz a do texto, entre parênteses. Pergunta em G (lição 10).
+- **secao 5 trecho 5** — «Chrysostomus | (hom. 42 in Matth. a med.).» → «Crisóstomo | hom. 42 sobre Mateus, a partir do meio». O latim tem a indicação «()», vazia; a verdadeira, «(hom. 42 in Matth. a med.)», abre o texto. A ferramenta exige indicação sem parênteses; a tradução põe «indicação vazia no latim» e traduz a do texto, entre parênteses. Pergunta em G (lição 10). Tarefa 1-07: a indicação voltou ao cabeçalho no latim (segmentacao.json, S17; Parma, p. 356: «Chrysostomus (6) (hom. 42 in Matth. a med.).», com a chamada de nota tirada), e a tradução a dá na forma curta, sem «indicação vazia no latim».
 - **secao 5 trecho 5** — «sed injuria Dei remissionem non habet. blasphemia autem in Spiritum sanctum contra Deum sit.» → «mas a injúria a Deus não tem remissão. A blasfêmia, porém, contra o Espírito Santo é contra Deus.». «blasphemia» minúscula depois de ponto: Arquivo e Turim trazem «Blasphemia», com maiúscula, e o Tesseract «blasphemia»; o ponto é verdadeiro: a tradução abre frase nova. «sit» (subjuntivo) fica «seja»; ver G. Revisão (ciclo 2): Parma imprime «contra Deum sit» (vista na imagem de Parma, p. 356), como Vivès; Turim «fit». «é contra Deus» serve à leitura de Parma sem tomar a de Turim (R-mc03-14).
 - **secao 5 trecho 5** — «in hoc legis secundae excusationem non habet» → «neste da Lei segunda não tem desculpa». «legis secundae» está assim em Vivès e no Tesseract; a frase é obscura (a segunda Lei?); traduzida literalmente; ver G.
 - **secao 5 trecho 6** — «(Marc. 3, ad finem Comment.)» → «Mc 3, ao fim do Comentário». «ad finem» não está na tabela: «ao fim do Comentário» (forma própria, por «in fin.» → «no fim»); ver G.
@@ -666,11 +674,13 @@ Conferidas pelo revisor na imagem de Parma (archive.org), página a página; o l
 - seção 1, trecho 31: «qui pari quidem sunt»: Parma imprime «parvi» (p. 359; o «v» saiu fraco), como Vivès e Turim; «pari» é leitura do OCR. A tradução passa a «os que, de fato, são pequenos» (R-mc04-23); o latim fica para a proposta 1-07.
 - seção 5, trecho 4: «Dormiebant» (Parma, p. 362, e Vivès; Turim «Dormiebat») lido no singular: o sujeito é o Senhor, «Dormia».
 
-### Falhas do latim de trabalho (proposta de tarefa 1-07)
+### Falhas do latim de trabalho (corrigidas na tarefa 1-07)
 
-Achadas na revisão e vistas na imagem de Parma. O latim não foi mudado; a tradução segue o latim como está, sem acrescentar o que falta (lição 10 do mc02), até a decisão do responsável.
+Achadas na revisão e vistas na imagem de Parma. Na revisão, o latim não foi mudado, e a tradução seguiu o latim como estava, sem acrescentar o que faltava (lição 10 do mc02), até a decisão do responsável. O que segue é a descrição feita então:
 
 - seção 1, trecho 31: «pari» no latim de trabalho, por «parvi» (ver acima), para a proposta 1-07.
+
+Decidido pelo responsável em 24/12/2026 («Aprovar os três»): as falhas foram corrigidas no latim na tarefa 1-07 (leituras do OCR em `revisao/decisoes.tsv`; divisão e palavras perdidas no fim da seção em `revisao/segmentacao.json`, S16 a S22; os erros de impressão «de mihi» e «vel sine» entraram na tabela D5, e a linha «ihi» saiu dela, porque a imagem mostra «ibi»). A tradução foi ajustada nos blocos atingidos; as mudanças estão abaixo, com o motivo «Tarefa 1-07 (revisor)», e as notas das escolhas foram completadas.
 
 ### Erros de impressão de Parma (D5)
 
@@ -744,7 +754,7 @@ Achadas na revisão e vistas na imagem de Parma. O latim não foi mudado; a trad
 - **secao 1 trecho 30** — «Excipiuntur autein ab his hominum differentiis Gentiles» → «Excluem-se, porém, destas diferenças de homens os gentios». «autein» é «autem» (Turim e Tesseract trazem a mesma forma); «Gentiles» → «gentios».
 - **secao 1 trecho 31** — «(Marc. 1, parum ante med. Com.).» → «Mc 1, pouco antes do meio do Comentário». a edição traz «Marc. 1» (o comentário é de Mc 4): mantido como a edição dá; ver G.
 - **secao 1 trecho 31** — «et qui. in coenobio sunt» → «e os que estão no cenóbio». o ponto antes de «in» (minúscula) é ponto perdido (só o Tesseract mostra a frase); sai.
-- **secao 1 trecho 31** — «qui pari quidem sunt secundum propriam virtutem fructum ferentes» → «os que, de fato, são pequenos, produzindo fruto segundo a sua própria virtude». «pari quidem sunt» → «de fato são iguais» (a forma «pari» falta o nome; ver G); «virtutem» → «virtude» (modo próprio de agir). Revisão (ciclo 2): Parma imprime «parvi» (vista na imagem de Parma, p. 359; o «v» saiu fraco), como Vivès e Turim: «pari» é leitura do OCR, e a tradução passa a «pequenos» (R-mc04-23). O latim de trabalho fica para a proposta 1-07.
+- **secao 1 trecho 31** — «qui parvi quidem sunt secundum propriam virtutem fructum ferentes» → «os que, de fato, são pequenos, produzindo fruto segundo a sua própria virtude». «pari quidem sunt» → «de fato são iguais» (a forma «pari» falta o nome; ver G); «virtutem» → «virtude» (modo próprio de agir). Revisão (ciclo 2): Parma imprime «parvi» (vista na imagem de Parma, p. 359; o «v» saiu fraco), como Vivès e Turim: «pari» é leitura do OCR, e a tradução passa a «pequenos» (R-mc04-23). O latim de trabalho fica para a proposta 1-07. Tarefa 1-07: o latim passou a «parvi» (decisoes.tsv, l375:1898:3290).
 - **secao 1 trecho 32** — «centum namque computando in dexteram transferuntur: unde recte in significatione ponuntur: perpetuae beatitudinis» → «pois os cem, contando, são transferidos para a mão direita: por isso são postos com razão na significação: da bem-aventurança perpétua». o plural «transferuntur», «ponuntur» concorda com «centum» entendido como os cem; os dois-pontos de Parma ficam (Vivès e Turim mostram «centum namque computando»).
 - **secao 1 trecho 32** — «quae omnibus praedictis tribus terris contraria facit» → «que faz o contrário de todas as três terras ditas». «contraria facit» → «faz o contrário de»; «praedictis» → «ditas».
 - **secao 1 trecho 33** — «(Marc. 4, al. a princ. Com.).» → «Mc 4, al., a partir do início do Comentário». «al.» fica como a edição dá (abreviatura não resolvida); «a princ.» → «a partir do início», por «a med.»; ver G.
@@ -793,12 +803,14 @@ Conferidas pelo revisor na imagem de Parma (archive.org), página a página; o l
 - seção 3, trecho 9: «Hi tenens»: Parma imprime «Et tenens» (p. 367); «Hi» é leitura do OCR. A tradução, «E, tomando», já seguia Parma; o latim fica para a proposta 1-07.
 - seção 3, trecho 10: «emphaticoteron ceret»: Parma imprime «faceret» inteiro (p. 367); a sílaba «fa» perdeu-se na geração do latim. A tradução, «para que o tornasse mais enfático», já lia a palavra inteira; o latim fica para a proposta 1-07.
 
-### Falhas do latim de trabalho (proposta de tarefa 1-07)
+### Falhas do latim de trabalho (corrigidas na tarefa 1-07)
 
-Achadas na revisão e vistas na imagem de Parma. O latim não foi mudado; a tradução segue o latim como está, sem acrescentar o que falta (lição 10 do mc02), até a decisão do responsável.
+Achadas na revisão e vistas na imagem de Parma. Na revisão, o latim não foi mudado, e a tradução seguiu o latim como estava, sem acrescentar o que faltava (lição 10 do mc02), até a decisão do responsável. O que segue é a descrição feita então:
 
 - seção 1, trecho 18 (Agostinho): a indicação ficou «de Concor.», e «Evangel. (lib. 2, capit. 24).» abre o texto; Parma imprime «de Concor. Evangel. (lib. 2, capit. 24).» na mesma linha da atribuição (p. 364). A tradução segue o latim como está («Harmonia» na indicação, «dos evangelistas (liv. 2, cap. 24).» no texto); o corte fica para a proposta 1-07.
 - seção 1, trecho 35 (Jerônimo): o bloco tem uma quebra de parágrafo depois de «dum» que Parma não tem (p. 365: «dum / a Romano» seguido); nada se perde, e a quebra fica para a proposta 1-07.
+
+Decidido pelo responsável em 24/12/2026 («Aprovar os três»): as falhas foram corrigidas no latim na tarefa 1-07 (leituras do OCR em `revisao/decisoes.tsv`; divisão e palavras perdidas no fim da seção em `revisao/segmentacao.json`, S16 a S22; os erros de impressão «de mihi» e «vel sine» entraram na tabela D5, e a linha «ihi» saiu dela, porque a imagem mostra «ibi»). A tradução foi ajustada nos blocos atingidos; as mudanças estão abaixo, com o motivo «Tarefa 1-07 (revisor)», e as notas das escolhas foram completadas.
 
 ### Erros de impressão de Parma (D5)
 
@@ -839,6 +851,10 @@ Achadas na revisão e vistas na imagem de Parma. O latim não foi mudado; a trad
 - **secao 3 trecho 15** — «não só levantar-se das imundícies dos crimes, mas também progredir “deve nas boas obras» → «não só deve levantar-se das imundícies dos crimes, mas também progredir “nas boas obras». R-mc05-20 (revisor): G-23: a frase não tinha verbo legível; «debet» passa ao seu lugar português, e a aspa de Parma fica antes da palavra seguinte.
 - **secao 3 evangelho** — «E, entrando, disse-lhes. Por que vos perturbais» → «E, entrando, disse-lhes: Por que vos perturbais». R-mc05-21 (revisor): O ponto antes da fala não é admitido pelo português (como em mc04 G-16 e mc06 R-mc06-06).
 - **secao 3 trecho 10** — «Jerônimo | Do melhor gênero de interpretar (um tanto antes do meio)» → «Jerônimo | O melhor modo de traduzir, um tanto antes do meio». R-mc05-22 (revisor): G-19: a obra tem forma na tabela das indicações (TRADUCAO.md: «de optimo genere interpretandi» → «O melhor modo de traduzir», como em mc01); a posição vem depois da obra, sem os parênteses.
+- **secao 1 trecho 18** — «@trecho Agostinho | Harmonia
+dos evangelistas (liv. 2, cap. 24). O que aqui» → «@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 24
+O que aqui». Tarefa 1-07 (revisor): a indicação, partida entre o cabeçalho e o texto, foi reunida no latim (revisao/segmentacao.json, S18); a tradução a dá inteira no cabeçalho, na forma curta. Responde a G-06.
+- **secao 1 trecho 35** — «pregava na Decápole, enquanto [quebra de parágrafo] agora os judeus» → «pregava na Decápole, enquanto agora os judeus». Tarefa 1-07 (revisor): a quebra de parágrafo que Parma não tem foi tirada do latim (revisao/segmentacao.json, S19); a tradução segue. Responde a G-09.
 
 ### Escolhas, bloco a bloco
 
@@ -883,10 +899,10 @@ Achadas na revisão e vistas na imagem de Parma. O latim não foi mudado; a trad
 - **secao 3 evangelho** — «Thabitha cumi; quod est interpretatum, Puella, tibi dico, surge Et confestim surrexit puella» → «Thabitha cumi; que é interpretado, Menina, eu te digo, levanta-te. E logo se levantou a menina». falta o ponto antes de «Et» (maiúscula): entra; o Tesseract traz a mesma passagem sem o ponto.
 - **secao 3 trecho 4** — «Ipse autem jubet non ululare, tamquam puella non sit mortua, sed dormiens» → «Ele, porém, manda não lamentar aos gritos, como se a menina não estivesse morta, mas dormindo». «ululare» → «lamentar aos gritos»; «tamquam … sit» → «como se … estivesse».
 - **secao 3 trecho 7** — «et ideo miraculosum erit, si suscitaverit eam» → «e por isso será miraculoso, se a ressuscitar». «miraculosum» → «miraculoso»; o futuro e o futuro perfeito («erit», «suscitaverit») ficam.
-- **secao 3 trecho 9** — «Hi tenens manum puellae ait illi» → «E, tomando a mão da menina, disse-lhe». «Hi» (só o Turim traz «Hi» nesta frase; as outras testemunhas não a trazem): lido «Et», como no Evangelho: «E, tomando». Revisão (ciclo 2): Parma imprime «Et tenens» (vista na imagem de Parma, p. 367): «Hi» é leitura do OCR. O latim de trabalho fica para a proposta 1-07.
+- **secao 3 trecho 9** — «Et tenens manum puellae ait illi» → «E, tomando a mão da menina, disse-lhe». «Hi» (só o Turim traz «Hi» nesta frase; as outras testemunhas não a trazem): lido «Et», como no Evangelho: «E, tomando». Revisão (ciclo 2): Parma imprime «Et tenens» (vista na imagem de Parma, p. 367): «Hi» é leitura do OCR. O latim de trabalho fica para a proposta 1-07. Tarefa 1-07: o latim passou a «Et tenens» (decisoes.tsv, l383:985:3056).
 - **secao 3 trecho 9** — «Manus enim Jesu vivificativa existens, mortuum corpus vivificat, vox autem Jacentem excitat» → «A mão de Jesus, com efeito, sendo vivificadora, vivifica o corpo morto, a voz, porém, desperta a que jaz». «vivificativa» → «vivificadora»; «Jacentem» (capital de Parma) → «a que jaz».
 - **secao 3 trecho 10** — «de optimo genere interpret. (aliq. ante med.).» → «Jerônimo | O melhor modo de traduzir, um tanto antes do meio». a indicação traz o título da obra, não o livro e o capítulo: «de optimo genere interpret.» → «Do melhor gênero de interpretar»; «aliq. ante med.» → «um tanto antes do meio», entre parênteses como o latim os dá; ver G.
-- **secao 3 trecho 10** — «Sed ut emphaticoteron ceret» → «Mas, para que o tornasse mais enfático». «emphaticoteron ceret» tem uma palavra truncada: o Vivès, o Turim e o Tesseract trazem «emphaticoteron»; o Tesseract mostra «faceret»: lido «faceret» → «tornasse». Revisão (ciclo 2): Parma imprime «faceret» inteiro (vista na imagem de Parma, p. 367): a sílaba «fa» perdeu-se na geração do latim. O latim de trabalho fica para a proposta 1-07.
+- **secao 3 trecho 10** — «Sed ut emphaticoteron faceret» → «Mas, para que o tornasse mais enfático». «emphaticoteron ceret» tem uma palavra truncada: o Vivès, o Turim e o Tesseract trazem «emphaticoteron»; o Tesseract mostra «faceret»: lido «faceret» → «tornasse». Revisão (ciclo 2): Parma imprime «faceret» inteiro (vista na imagem de Parma, p. 367): a sílaba «fa» perdeu-se na geração do latim. O latim de trabalho fica para a proposta 1-07. Tarefa 1-07: o latim passou a «faceret» (decisoes.tsv, l383:410:3613).
 - **secao 3 trecho 10** — «emphaticoteron» → «mais enfático». «emphaticoteron» (grego transliterado) → «mais enfático».
 - **secao 3 trecho 13** — «ut restaurari posse non credant: ideoque pro resuscitatione illius» → «de modo que não creem que possa ser restaurado: e por isso julgam». a frase foi reposta pela tarefa 1-06 (Vivès e Turim trazem «ut restaurari posse non credant: ideoque»); traduzida como está no latim de trabalho.
 - **secao 3 trecho 13** — «Gen. 15: «Credidit Abraham Deo, et reputatum est ei ad justitiam.»» → «Gn 15: “Abraão creu em Deus, e foi-lhe imputado como justiça.”». «Gen. 15» → «Gn 15»; «Gn» é a sigla do Gênesis; sem precedente em portugues/; referência não conferida contra um texto bíblico.
@@ -903,7 +919,7 @@ Achadas na revisão e vistas na imagem de Parma. O latim não foi mudado; a trad
 
 ## mc06 — Capítulo 6 (Mc 6,1-56; Parma p. 368–375)
 
-Tarefa 2-03, ciclo 2: traduzido pelo tradutor da oficina (diário de trabalho em `oficina/diario-do-tradutor.md`, seção mc06) e revisto pelo revisor no mesmo dia, com as correções `R-mc06-01` a `R-mc06-22` (`oficina/revisao.md`). Conferência em `revisao-traducao/mc06.json` (127 blocos, 0 erros; 0 aviso(s) examinado(s)).
+Tarefa 2-03, ciclo 2: traduzido pelo tradutor da oficina (diário de trabalho em `oficina/diario-do-tradutor.md`, seção mc06) e revisto pelo revisor no mesmo dia, com as correções `R-mc06-01` a `R-mc06-22` (`oficina/revisao.md`). Conferência em `revisao-traducao/mc06.json` (128 blocos, 0 erros; 0 aviso(s) examinado(s)).
 
 O capítulo contém Jesus desprezado em Nazaré (Mc 6,1-6), a missão dos Doze (6,7-13), Herodes e a morte de João Batista (6,14-29), a volta dos apóstolos e a multiplicação dos pães (6,30-44), Jesus andando sobre o mar (6,45-52) e as curas em Genesaré (6,53-56). Os trechos são de Beda, Teofilato, Crisóstomo, Jerônimo, Agostinho e Gregório, e da Glosa.
 
@@ -921,9 +937,9 @@ Conferidas pelo revisor na imagem de Parma (archive.org), página a página; o l
 - seção 4, trecho 16: «sic hic sic cruciat» (Parma, p. 372, e Vivès; Turim «si hic sic») lido «si hic»: «se aqui assim atormenta».
 - seção 5, trecho 8: «ad Christum verum sed congregantur pastorem; qui: tradidit» (Parma, p. 373); Vivès e Turim sem «sed» e sem os dois-pontos: «se congregam junto a Cristo, verdadeiro pastor; o qual lhes entregou» (R-mc06-12).
 
-### Falhas do latim de trabalho (proposta de tarefa 1-07)
+### Falhas do latim de trabalho (corrigidas na tarefa 1-07)
 
-Achadas na revisão e vistas na imagem de Parma. O latim não foi mudado; a tradução segue o latim como está, sem acrescentar o que falta (lição 10 do mc02), até a decisão do responsável.
+Achadas na revisão e vistas na imagem de Parma. Na revisão, o latim não foi mudado, e a tradução seguiu o latim como estava, sem acrescentar o que faltava (lição 10 do mc02), até a decisão do responsável. O que segue é a descrição feita então:
 
 - seção 3, evangelho: o «4.» que fecha o Evangelho é o número da seção 4 (Parma, p. 368: «4. Ipse enim Herodes…», no começo do parágrafo seguinte), que a geração do latim deixou na seção 3. A tradução repete o «4.» do latim (G-13); o corte fica para a proposta 1-07.
 - seção 4, trecho 6 (Teofilato): «Remigius super Matth.» está dentro do bloco; Parma imprime «REMIGIUS super Matth.» em versalete (p. 371), como as outras atribuições: é um trecho novo de Remígio. A tradução segue o latim como está («Remígio sobre Mateus.», G-18); o corte fica para a proposta 1-07.
@@ -931,16 +947,19 @@ Achadas na revisão e vistas na imagem de Parma. O latim não foi mudado; a trad
 - seção 6, trecho 10 (Beda): Parma imprime «quia vel sine saeculorum propinquante» (p. 373), erro de impressão por «fine»; a geração do latim perdeu o «sine». A tradução fica «ou aproximando-se dos séculos», sem nada acrescentar; para a proposta 1-07.
 - seção 6, trecho 15 (Jerônimo): Parma imprime «quando ex Israel reliquiae salvae fient.» (p. 374); o «fient.» perdeu-se no fim da seção. A tradução termina em «os remanescentes salvos», sem nada acrescentar; para a proposta 1-07.
 
+Decidido pelo responsável em 24/12/2026 («Aprovar os três»): as falhas foram corrigidas no latim na tarefa 1-07 (leituras do OCR em `revisao/decisoes.tsv`; divisão e palavras perdidas no fim da seção em `revisao/segmentacao.json`, S16 a S22; os erros de impressão «de mihi» e «vel sine» entraram na tabela D5, e a linha «ihi» saiu dela, porque a imagem mostra «ibi»). A tradução foi ajustada nos blocos atingidos; as mudanças estão abaixo, com o motivo «Tarefa 1-07 (revisor)», e as notas das escolhas foram completadas.
+
 ### Erros de impressão de Parma (D5)
 
 - **secao 2 evangelho** — Parma «indueruntur», lê-se «induerentur»: «não se vestissem». «indueruntur» → «induerentur» (D5): «não se vestissem».
 - **secao 4 evangelho** — Parma «potinus», lê-se «protinus»: «Quero que logo». «potinus» → «protinus» (D5): «logo».
-- **secao 1 trecho 8** — Parma «ihi», lê-se «ibi»: «fez ali poucos sinais». «ihi» → «ibi» (D5): «ali».
 - **secao 3 trecho 4** — Parma «praecabant», lê-se «praedicabant»: «pregavam». «praecabant» → «praedicabant» (D5): «pregavam».
-- **secao 4 trecho 6** — Parma «cum», lê-se «eum»: «o obrigou». «cum coegit» → «eum coegit» (D5): «o obrigou».
-- **secao 4 trecho 16** — Parma «incomprensibilia», lê-se «incomprehensibilia»: «incompreensíveis». «incomprensibilia» → «incomprehensibilia» (D5): «incompreensíveis».
+- **secao 4 trecho 7** — Parma «cum», lê-se «eum»: «o obrigou». «cum coegit» → «eum coegit» (D5): «o obrigou».
+- **secao 4 trecho 17** — Parma «incomprensibilia», lê-se «incomprehensibilia»: «incompreensíveis». «incomprensibilia» → «incomprehensibilia» (D5): «incompreensíveis».
 - **secao 6 trecho 8** — Parma «retullit», lê-se «retulit»: «referiu ao Pai». «retullit» → «retulit» (D5): «referiu».
 - **secao 7 trecho 13** — Parma «humidiam», lê-se «humidam»: «úmida e instável». «humidiam» → «humidam» (D5): «úmida».
+- **secao 4 ligacao 4** — Parma «de mihi», lê-se «des mihi»: «Quero que logo me dês num prato». «de mihi» → «des mihi» (D5; Parma imprime «de-» no fim da linha, com hífen, e «mihi» na seguinte; Vivès e Turim «des mihi», como o Evangelho da seção): «me dês». Tarefa 1-07.
+- **secao 6 trecho 10** — Parma «vel sine», lê-se «vel fine»: «ou aproximando-se o fim dos séculos». «vel sine» → «vel fine» (D5; Vivès e Turim «fine»): «ou aproximando-se o fim dos séculos». Tarefa 1-07.
 
 ### Mudanças da segunda leitura e correções da revisão
 
@@ -950,10 +969,10 @@ Achadas na revisão e vistas na imagem de Parma. O latim não foi mudado; a trad
 - **secao 3 trecho 5** — «quando diziam Mt 3:» → «quando dizia Mt 3:». R-mc06-04 (revisor): Parma imprime «quando dicebant» (vista na imagem, p. 371), como Vivès; Turim «dicebat». Quem diz «Raça de víboras» é João: leitura pelo sentido. Dúvida registrada.
 - **secao 3 trecho 6** — «A mim, de fato, parece que se diz profeta este de quem Moisés disse» → «A mim, de fato, parece que se referem a este profeta de quem Moisés disse». R-mc06-05 (revisor): G-12: Parma imprime «dicere» (vista na imagem, p. 371: o segundo «e» quase não imprimiu, e o OCR leu «die re.»), como Vivès e Turim; «hunc Prophetam dicere» é «referir-se a este profeta».
 - **secao 4 evangelho** — «Ela, tendo saído, disse à sua mãe. Que hei de pedir?» → «Ela, tendo saído, disse à sua mãe: Que hei de pedir?». R-mc06-06 (revisor): O ponto antes da fala não é admitido pelo português (como em mc04 G-16); a ligação do trecho 9 traz a vírgula.
-- **secao 4 trecho 7** — «Só entre os mortais Herodes e o Faraó leem-se ter celebrado com alegrias festivas o dia do seu natalício» → «De todos os mortais, só de Herodes e do Faraó se lê que celebraram com alegrias festivas o dia do seu natalício». R-mc06-07 (revisor): «Soli mortalium … leguntur … celebrasse»: o nominativo com infinitivo passa a «se lê que»; «leem-se ter celebrado» não é português.
-- **secao 4 trecho 15** — «O Faraó, porém, não se lê que tenha cometido nada de tal loucura.» → «Do Faraó, porém, não se lê que tenha cometido nada de tal loucura.». R-mc06-08 (revisor): O mesmo nominativo com infinitivo («Pharao … commisisse legitur»).
-- **secao 4 trecho 15** — «e os eleitos passam pela morte do mundo ao repouso» → «e os eleitos, pela morte, passam do mundo ao repouso». R-mc06-09 (revisor): «per mortem transeunt e mundo»: «pela morte do mundo» juntava as duas expressões. G-22 aceita: Parma imprime «nescitur» (vista na imagem, p. 372), lido «nascitur» (Jó 5,7).
-- **secao 4 trecho 17** — «insinua a diminuição da fama dele, pela qual Cristo era crido pelo povo» → «insinua a diminuição daquela fama pela qual Cristo era crido pelo povo». R-mc06-10 (revisor): G-23: «illius» concorda com «famae» («daquela fama»), e «qua» retoma a fama.
+- **secao 4 trecho 8** — «Só entre os mortais Herodes e o Faraó leem-se ter celebrado com alegrias festivas o dia do seu natalício» → «De todos os mortais, só de Herodes e do Faraó se lê que celebraram com alegrias festivas o dia do seu natalício». R-mc06-07 (revisor): «Soli mortalium … leguntur … celebrasse»: o nominativo com infinitivo passa a «se lê que»; «leem-se ter celebrado» não é português.
+- **secao 4 trecho 16** — «O Faraó, porém, não se lê que tenha cometido nada de tal loucura.» → «Do Faraó, porém, não se lê que tenha cometido nada de tal loucura.». R-mc06-08 (revisor): O mesmo nominativo com infinitivo («Pharao … commisisse legitur»).
+- **secao 4 trecho 16** — «e os eleitos passam pela morte do mundo ao repouso» → «e os eleitos, pela morte, passam do mundo ao repouso». R-mc06-09 (revisor): «per mortem transeunt e mundo»: «pela morte do mundo» juntava as duas expressões. G-22 aceita: Parma imprime «nescitur» (vista na imagem, p. 372), lido «nascitur» (Jó 5,7).
+- **secao 4 trecho 18** — «insinua a diminuição da fama dele, pela qual Cristo era crido pelo povo» → «insinua a diminuição daquela fama pela qual Cristo era crido pelo povo». R-mc06-10 (revisor): G-23: «illius» concorda com «famae» («daquela fama»), e «qua» retoma a fama.
 - **secao 5 trecho 7** — «pedindo, com efeito, a solidão» → «buscando, com efeito, a solidão». R-mc06-11 (revisor): «petendo solitudinem»: «petere» é buscar, ir a, como no mesmo trecho «locum petiere desertum» («buscaram um lugar deserto»).
 - **secao 5 trecho 8** — «por isso se congregam junto a Cristo, o verdadeiro, mas pastor; o qual: entregou-lhes alimento espiritual» → «por isso se congregam junto a Cristo, verdadeiro pastor; o qual lhes entregou alimento espiritual». R-mc06-12 (revisor): G-24: Parma imprime «verum sed congregantur pastorem; qui: tradidit» (vista na imagem, p. 373); Vivès e Turim, «verum congregantur pastorem; qui tradidit». O «sed» e os dois-pontos são erro de impressão: leitura pelo sentido. Dúvida registrada.
 - **secao 5 trecho 13** — «Cristo, porém, que busca os desertos dos gentios, muitas multidões de fiéis seguem, deixadas as muralhas do antigo modo de vida.» → «Muitas multidões de fiéis, porém, deixadas as muralhas do antigo modo de vida, seguem Cristo, que busca os desertos dos gentios.». R-mc06-13 (revisor): Ordem portuguesa: o objeto anteposto («Christum … sequuntur») deixava a frase ambígua.
@@ -966,10 +985,18 @@ Achadas na revisão e vistas na imagem de Parma. O latim não foi mudado; a trad
 - **secao 7 trecho 4** — «O que convém entender de Cristo segundo é homem» → «O que convém entender de Cristo enquanto é homem». R-mc06-20 (revisor): G-30: «secundum quod est homo» é «enquanto é homem».
 - **secao 7 trecho 17** — «de modo que se julgasse que Jesus quisera passar adiante dos discípulos, como fatigados no mar.» → «de modo que se julgasse que Jesus quisera como que passar adiante dos discípulos fatigados no mar.». R-mc06-21 (revisor): «ut quasi laborantes in mari discipulos praeterire Jesus voluisse putaretur»: «quasi» vai com o verbo; «laborantes in mari» é atributo dos discípulos.
 - **secao 8 trecho 6** — «E todos quantos o tocavam eram salvos cumprir-se-á quando fugirá a dor, e o gemido.» → «E todos quantos o tocavam eram salvos, cumprir-se-á quando fugir a dor, e o gemido.». R-mc06-22 (revisor): A vírgula que fecha o lema; «quando fugiet» pede o futuro do subjuntivo.
+- **secao 3 evangelho** — «este ressuscitou dos mortos. 4.» → «este ressuscitou dos mortos.». Tarefa 1-07 (revisor): o «4.», número da seção 4, saiu do fim do Evangelho da seção 3 no latim (revisao/segmentacao.json, S20); a tradução o tira. Responde a G-13.
+- **secao 4 trecho 6** — «para atender à sua fornicação, Remígio sobre Mateus. A vontade libidinosa» → «para atender à sua fornicação,
+
+@trecho Remígio | sobre Mateus
+A vontade libidinosa». Tarefa 1-07 (revisor): «REMIGIUS super Matth.» é a atribuição de um trecho novo (Parma p. 371, em versalete); o latim foi dividido (revisao/segmentacao.json, S21), e a tradução também: o trecho de Teofilato termina em «para atender à sua fornicação,», e o de Remígio começa em «A vontade libidinosa». Responde a G-18.
+- **secao 4 ligacao 4** — «Quero que logo a mim num prato» → «Quero que logo me dês num prato». Tarefa 1-07 (revisor): o latim recebeu o «de-» que Parma imprime no fim da linha, erro de impressão por «des» («protinus de mihi»; decisoes.tsv e tabela D5, l387:2517:3167); a tradução segue a leitura de Vivès e Turim, «des mihi», como no Evangelho da seção. Responde a G-19.
+- **secao 6 trecho 10** — «porque, ou aproximando-se dos séculos,» → «porque, ou aproximando-se o fim dos séculos,». Tarefa 1-07 (revisor): o latim recebeu o «sine» que Parma imprime, erro de impressão por «fine» («vel sine saeculorum propinquante»; decisoes.tsv e tabela D5, l389:2210:3515); a tradução segue Vivès e Turim, «fine».
+- **secao 6 trecho 15** — «quando de Israel os remanescentes salvos» → «quando os remanescentes de Israel forem salvos.». Tarefa 1-07 (revisor): o latim recebeu o «fient.» que Parma imprime no fim da seção e a divisão tinha perdido (revisao/segmentacao.json, S22); a tradução o traduz («reliquiae salvae fient»: «os remanescentes forem salvos»).
 
 ### Escolhas, bloco a bloco
 
-- **secao 1 trecho 8** — «pauca ihi signa fecit» → «fez ali poucos sinais». «ihi» → «ibi» (D5, l385:351:3607; o mesmo trecho traz «ibi fierent» logo depois): «ali». Revisão (ciclo 2): Parma imprime «ibi» (vista na imagem de Parma, p. 369): «ihi» é leitura dos dois OCRs, e a linha 42 da tabela erros-de-parma.tsv (D5) não se confirma. A tradução não muda; a tabela e o latim ficam para a proposta 1-07.
+- **secao 1 trecho 8** — «pauca ibi signa fecit» → «fez ali poucos sinais». «ihi» → «ibi» (D5, l385:351:3607; o mesmo trecho traz «ibi fierent» logo depois): «ali». Revisão (ciclo 2): Parma imprime «ibi» (vista na imagem de Parma, p. 369): «ihi» é leitura dos dois OCRs, e a linha 42 da tabela erros-de-parma.tsv (D5) não se confirma. A tradução não muda; a tabela e o latim ficam para a proposta 1-07. Tarefa 1-07: o latim passou a «ibi» (decisoes.tsv, l385:351:3607, revista), e a linha da tabela D5 saiu; a tradução não muda.
 - **secao 1 trecho 6** — «1 Reg. 25: «Quis est filius Isai?»» → «1Rs 25: “Quem é o filho de Jessé?”». «1 Reg.» → «1Rs»; «Isai» → «Jessé»; sem precedente em portugues/; referência não conferida contra um texto bíblico.
 - **secao 1 trecho 5** — «Deut. 18» → «Dt 18». «Deut.» → «Dt»; sem precedente; referência não conferida.
 - **secao 2 evangelho** — «in testimonium illis» → «em testemunho para eles». «illis» (dativo) → «para eles»; alternativa «contra eles» (ver G).
@@ -979,20 +1006,20 @@ Achadas na revisão e vistas na imagem de Parma. O latim não foi mudado; a trad
 - **secao 2 trecho 13** — «tamquam pulvis peccatorum praedicantium convertatur in ipsum» → «ou como o pó dos pecados dos pregadores se converta sobre ele mesmo». «pulvis peccatorum praedicantium» → «o pó dos pecados dos pregadores»; ver G.
 - **secao 2 trecho 3** — «Si autem plures quam duos misisset, non esset sufficiens numerus» → «Se, porém, tivesse enviado mais que dois, não seria suficiente o número». «non esset» → «não seria» (imperfeito do subjuntivo depois de passado).
 - **secao 3 trecho 4** — «praecabant» → «pregavam». «praecabant» → «praedicabant» (D5, l386:1687:2971): «pregavam».
-- **secao 3 ligacao 1** — «Ali? autem dicebant» → «Outros, porém, diziam». «Ali?» → «Alii» («Outros»); só o Tesseract traz esta forma. Revisão (ciclo 2): Parma imprime «Alii» (vista na imagem de Parma, p. 370): «Ali?» é leitura do OCR. O latim de trabalho fica para a proposta 1-07.
+- **secao 3 ligacao 1** — «Alii autem dicebant» → «Outros, porém, diziam». «Ali?» → «Alii» («Outros»); só o Tesseract traz esta forma. Revisão (ciclo 2): Parma imprime «Alii» (vista na imagem de Parma, p. 370): «Ali?» é leitura do OCR. O latim de trabalho fica para a proposta 1-07. Tarefa 1-07: o latim passou a «Alii» (decisoes.tsv, l386:1840:3367).
 - **secao 3 trecho 7** — «quod ex resurrectiones suscepisset miraculorum operationem» → «e que da ressurreição recebera a operação de milagres». «resurrectiones» (o Arquivo traz a mesma forma) → «da ressurreição»; ver G.
 - **secao 3 trecho 8** — «Quem ego decollavit Joannem» → «que eu decapitei». «Quem» (Parma) → «que»: a leitura pelo sentido pede o relativo; «decollavit» → «decapitei».
 - **secao 4 evangelho** — «Volo ut potinus des mihi in disco caput Joannis Baptistae» → «Quero que logo me dês num prato a cabeça de João Batista». «potinus» → «protinus» (D5, l384:1333:3125; a ligação seguinte traz «protinus»): «logo».
-- **secao 4 trecho 6** — «Libidinosa enim voluntas cum coegit» → «A vontade libidinosa, com efeito, o obrigou». «cum coegit» → «eum coegit» (D5, l387:2486:1370; Vivès, Turim e Tesseract trazem «eum»): «o obrigou».
-- **secao 4 trecho 16** — «sic hic sic cruciat quos amat» → «se aqui assim atormenta aqueles que ama». «sic hic sic cruciat» (Parma): só o Turim traz «si hic sic cruciat»; lido «si hic». Revisão (ciclo 2): Parma imprime «sic hic sic» (vista na imagem de Parma, p. 372), como Vivès: leitura pelo sentido «si hic» mantida (G-21 aceita).
-- **secao 4 trecho 15** — «Non autem Herode puduit caput occisi hominis ante convivas inferre» → «Herodes, porém, não se envergonhou de levar a cabeça do homem morto diante dos convivas». só o Tesseract traz «Non autem Herode puduit»; lido «Herodem».
+- **secao 4 trecho 7** — «Libidinosa enim voluntas cum coegit» → «A vontade libidinosa, com efeito, o obrigou». «cum coegit» → «eum coegit» (D5, l387:2486:1370; Vivès, Turim e Tesseract trazem «eum»): «o obrigou».
+- **secao 4 trecho 17** — «sic hic sic cruciat quos amat» → «se aqui assim atormenta aqueles que ama». «sic hic sic cruciat» (Parma): só o Turim traz «si hic sic cruciat»; lido «si hic». Revisão (ciclo 2): Parma imprime «sic hic sic» (vista na imagem de Parma, p. 372), como Vivès: leitura pelo sentido «si hic» mantida (G-21 aceita).
+- **secao 4 trecho 16** — «Non autem Herode puduit caput occisi hominis ante convivas inferre» → «Herodes, porém, não se envergonhou de levar a cabeça do homem morto diante dos convivas». só o Tesseract traz «Non autem Herode puduit»; lido «Herodem».
 - **secao 4 trecho 2** — «Herodis majoris filium» → «filho do Herodes maior». «majoris» → «maior» (todas as testemunhas trazem a mesma forma).
-- **secao 4 trecho 18** — «Herodes, qui interpretatur pelliceus» → «Herodes, que se interpreta de pele». «pelliceus» → «de pele».
+- **secao 4 trecho 19** — «Herodes, qui interpretatur pelliceus» → «Herodes, que se interpreta de pele». «pelliceus» → «de pele».
 - **secao 4 trecho 2** — «filiam regis Aretae» → «filha do rei Aretas». «Aretae» → «Aretas».
-- **secao 4 trecho 17** — «Narrat Josephus» → «Conta Josefo». «Josephus» → «Josefo».
-- **secao 4 trecho 17** — «in castellum Macheronta» → «para o castelo de Maqueronte». «Macheronta» → «Maqueronte».
-- **secao 4 trecho 6** — «Apocal. 22» → «Ap 22». «Apocal.» → «Ap»; sem precedente; referência não conferida.
-- **secao 4 trecho 16** — «intus usque ad incomprensibilia perducit» → «por dentro os conduz até as incompreensíveis». «incomprensibilia» → «incomprehensibilia» (D5, l388:898:2749; Turim «incomprehensibilia»): «incompreensíveis».
+- **secao 4 trecho 18** — «Narrat Josephus» → «Conta Josefo». «Josephus» → «Josefo».
+- **secao 4 trecho 18** — «in castellum Macheronta» → «para o castelo de Maqueronte». «Macheronta» → «Maqueronte».
+- **secao 4 trecho 7** — «Apocal. 22» → «Ap 22». «Apocal.» → «Ap»; sem precedente; referência não conferida.
+- **secao 4 trecho 17** — «intus usque ad incomprensibilia perducit» → «por dentro os conduz até as incompreensíveis». «incomprensibilia» → «incomprehensibilia» (D5, l388:898:2749; Turim «incomprehensibilia»): «incompreensíveis».
 - **secao 5 trecho 8** — «verum sed congregantur pastorem» → «por isso se congregam junto a Cristo, verdadeiro pastor; o qual lhes entregou alimento espiritual». o Arquivo e o Tesseract trazem a mesma forma; traduzida literalmente; ver G. Revisão (ciclo 2): Parma imprime «verum sed congregantur pastorem; qui: tradidit» (vista na imagem de Parma, p. 373); Vivès e Turim, «verum congregantur pastorem; qui tradidit». O «sed» e os dois-pontos são erro de impressão: leitura pelo sentido (R-mc06-12).
 - **secao 6 trecho 7** — «συμποσία συμποσία» → «συμποσία συμποσία». grego letra por letra, como no latim.
 - **secao 6 trecho 8** — «antequam faceret, ad Patrem retullit quod erat facturus» → «antes de fazer, referiu ao Pai o que estava para fazer». «retullit» → «retulit» (D5, l389:1602:2266; Turim «retulit»): «referiu».
@@ -1002,6 +1029,6 @@ Achadas na revisão e vistas na imagem de Parma. O latim não foi mudado; a trad
 - **secao 7 trecho 4** — «secundum quod est homo» → «O que convém entender de Cristo enquanto é homem». «secundum quod est homo» → «segundo é homem»; ver G.
 - **secao 7 trecho 13** — «deambulabat in humidiam et instabilem substantiam» → «caminhava sobre uma substância úmida e instável». «humidiam» → «humidam» (D5, l391:465:637; Vivès e Turim «humidam»): «úmida».
 - **secao 3 trecho 5** — «Joannes quando dicebant Matth. 3» → «quando dizia Mt 3». Revisão (ciclo 2): Parma imprime «quando dicebant» (vista na imagem de Parma, p. 371), como Vivès; Turim «dicebat». Quem diz «Raça de víboras» é João: leitura pelo sentido (R-mc06-04).
-- **secao 3 trecho 6** — «Mihi quidem videtur hunc Prophetam die re.» → «parece que se referem a este profeta». Revisão (ciclo 2): Parma imprime «dicere» (vista na imagem de Parma, p. 371): o segundo «e» quase não imprimiu, e o OCR leu «die re.»; Vivès e Turim, «dicere». «hunc Prophetam dicere» é «referir-se a este profeta» (R-mc06-05, G-12). O latim de trabalho fica para a proposta 1-07.
-- **secao 4 trecho 15** — «Homo enim ad laborem nescitur in mundo» → «O homem, com efeito, nasce para o trabalho no mundo». Revisão (ciclo 2): Parma imprime «nescitur» (vista na imagem de Parma, p. 372), como as outras testemunhas; lido «nascitur» (Jó 5,7), G-22 aceita.
+- **secao 3 trecho 6** — «Mihi quidem videtur hunc Prophetam dicere» → «parece que se referem a este profeta». Revisão (ciclo 2): Parma imprime «dicere» (vista na imagem de Parma, p. 371): o segundo «e» quase não imprimiu, e o OCR leu «die re.»; Vivès e Turim, «dicere». «hunc Prophetam dicere» é «referir-se a este profeta» (R-mc06-05, G-12). O latim de trabalho fica para a proposta 1-07. Tarefa 1-07: o latim passou a «dicere» (decisoes.tsv, l387:922:453 e l387:1010:464).
+- **secao 4 trecho 16** — «Homo enim ad laborem nescitur in mundo» → «O homem, com efeito, nasce para o trabalho no mundo». Revisão (ciclo 2): Parma imprime «nescitur» (vista na imagem de Parma, p. 372), como as outras testemunhas; lido «nascitur» (Jó 5,7), G-22 aceita.
 - **secao 2 trecho 8** — «ut noe virgam ferrent» → «que não levassem bastão». Revisão (ciclo 2): Parma imprime «noe» ou «noc» (vista na imagem de Parma, p. 369), por «non»; erro de impressão que não está na tabela D5: leitura pelo sentido (G-06 aceita).

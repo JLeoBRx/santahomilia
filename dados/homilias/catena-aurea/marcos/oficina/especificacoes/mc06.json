@@ -37,25 +37,25 @@
    "motivo": "R-mc06-06 (revisor): O ponto antes da fala não é admitido pelo português (como em mc04 G-16); a ligação do trecho 9 traz a vírgula."
   },
   {
-   "bloco": "secao 4 trecho 7",
+   "bloco": "secao 4 trecho 8",
    "antes": "Só entre os mortais Herodes e o Faraó leem-se ter celebrado com alegrias festivas o dia do seu natalício",
    "depois": "De todos os mortais, só de Herodes e do Faraó se lê que celebraram com alegrias festivas o dia do seu natalício",
    "motivo": "R-mc06-07 (revisor): «Soli mortalium … leguntur … celebrasse»: o nominativo com infinitivo passa a «se lê que»; «leem-se ter celebrado» não é português."
   },
   {
-   "bloco": "secao 4 trecho 15",
+   "bloco": "secao 4 trecho 16",
    "antes": "O Faraó, porém, não se lê que tenha cometido nada de tal loucura.",
    "depois": "Do Faraó, porém, não se lê que tenha cometido nada de tal loucura.",
    "motivo": "R-mc06-08 (revisor): O mesmo nominativo com infinitivo («Pharao … commisisse legitur»)."
   },
   {
-   "bloco": "secao 4 trecho 15",
+   "bloco": "secao 4 trecho 16",
    "antes": "e os eleitos passam pela morte do mundo ao repouso",
    "depois": "e os eleitos, pela morte, passam do mundo ao repouso",
    "motivo": "R-mc06-09 (revisor): «per mortem transeunt e mundo»: «pela morte do mundo» juntava as duas expressões. G-22 aceita: Parma imprime «nescitur» (vista na imagem, p. 372), lido «nascitur» (Jó 5,7)."
   },
   {
-   "bloco": "secao 4 trecho 17",
+   "bloco": "secao 4 trecho 18",
    "antes": "insinua a diminuição da fama dele, pela qual Cristo era crido pelo povo",
    "depois": "insinua a diminuição daquela fama pela qual Cristo era crido pelo povo",
    "motivo": "R-mc06-10 (revisor): G-23: «illius» concorda com «famae» («daquela fama»), e «qua» retoma a fama."
@@ -131,14 +131,44 @@
    "antes": "E todos quantos o tocavam eram salvos cumprir-se-á quando fugirá a dor, e o gemido.",
    "depois": "E todos quantos o tocavam eram salvos, cumprir-se-á quando fugir a dor, e o gemido.",
    "motivo": "R-mc06-22 (revisor): A vírgula que fecha o lema; «quando fugiet» pede o futuro do subjuntivo."
+  },
+  {
+   "bloco": "secao 3 evangelho",
+   "antes": "este ressuscitou dos mortos. 4.",
+   "depois": "este ressuscitou dos mortos.",
+   "motivo": "Tarefa 1-07 (revisor): o «4.», número da seção 4, saiu do fim do Evangelho da seção 3 no latim (revisao/segmentacao.json, S20); a tradução o tira. Responde a G-13."
+  },
+  {
+   "bloco": "secao 4 trecho 6",
+   "antes": "para atender à sua fornicação, Remígio sobre Mateus. A vontade libidinosa",
+   "depois": "para atender à sua fornicação,\n\n@trecho Remígio | sobre Mateus\nA vontade libidinosa",
+   "motivo": "Tarefa 1-07 (revisor): «REMIGIUS super Matth.» é a atribuição de um trecho novo (Parma p. 371, em versalete); o latim foi dividido (revisao/segmentacao.json, S21), e a tradução também: o trecho de Teofilato termina em «para atender à sua fornicação,», e o de Remígio começa em «A vontade libidinosa». Responde a G-18."
+  },
+  {
+   "bloco": "secao 4 ligacao 4",
+   "antes": "Quero que logo a mim num prato",
+   "depois": "Quero que logo me dês num prato",
+   "motivo": "Tarefa 1-07 (revisor): o latim recebeu o «de-» que Parma imprime no fim da linha, erro de impressão por «des» («protinus de mihi»; decisoes.tsv e tabela D5, l387:2517:3167); a tradução segue a leitura de Vivès e Turim, «des mihi», como no Evangelho da seção. Responde a G-19."
+  },
+  {
+   "bloco": "secao 6 trecho 10",
+   "antes": "porque, ou aproximando-se dos séculos,",
+   "depois": "porque, ou aproximando-se o fim dos séculos,",
+   "motivo": "Tarefa 1-07 (revisor): o latim recebeu o «sine» que Parma imprime, erro de impressão por «fine» («vel sine saeculorum propinquante»; decisoes.tsv e tabela D5, l389:2210:3515); a tradução segue Vivès e Turim, «fine»."
+  },
+  {
+   "bloco": "secao 6 trecho 15",
+   "antes": "quando de Israel os remanescentes salvos",
+   "depois": "quando os remanescentes de Israel forem salvos.",
+   "motivo": "Tarefa 1-07 (revisor): o latim recebeu o «fient.» que Parma imprime no fim da seção e a divisão tinha perdido (revisao/segmentacao.json, S22); a tradução o traduz («reliquiae salvae fient»: «os remanescentes forem salvos»)."
   }
  ],
  "duvidas": [
   {
    "bloco": "secao 1 trecho 8",
-   "latim": "pauca ihi signa fecit",
+   "latim": "pauca ibi signa fecit",
    "traducao": "fez ali poucos sinais",
-   "nota": "«ihi» → «ibi» (D5, l385:351:3607; o mesmo trecho traz «ibi fierent» logo depois): «ali». Revisão (ciclo 2): Parma imprime «ibi» (vista na imagem de Parma, p. 369): «ihi» é leitura dos dois OCRs, e a linha 42 da tabela erros-de-parma.tsv (D5) não se confirma. A tradução não muda; a tabela e o latim ficam para a proposta 1-07."
+   "nota": "«ihi» → «ibi» (D5, l385:351:3607; o mesmo trecho traz «ibi fierent» logo depois): «ali». Revisão (ciclo 2): Parma imprime «ibi» (vista na imagem de Parma, p. 369): «ihi» é leitura dos dois OCRs, e a linha 42 da tabela erros-de-parma.tsv (D5) não se confirma. A tradução não muda; a tabela e o latim ficam para a proposta 1-07. Tarefa 1-07: o latim passou a «ibi» (decisoes.tsv, l385:351:3607, revista), e a linha da tabela D5 saiu; a tradução não muda."
   },
   {
    "bloco": "secao 1 trecho 6",
@@ -196,9 +226,9 @@
   },
   {
    "bloco": "secao 3 ligacao 1",
-   "latim": "Ali? autem dicebant",
+   "latim": "Alii autem dicebant",
    "traducao": "Outros, porém, diziam",
-   "nota": "«Ali?» → «Alii» («Outros»); só o Tesseract traz esta forma. Revisão (ciclo 2): Parma imprime «Alii» (vista na imagem de Parma, p. 370): «Ali?» é leitura do OCR. O latim de trabalho fica para a proposta 1-07."
+   "nota": "«Ali?» → «Alii» («Outros»); só o Tesseract traz esta forma. Revisão (ciclo 2): Parma imprime «Alii» (vista na imagem de Parma, p. 370): «Ali?» é leitura do OCR. O latim de trabalho fica para a proposta 1-07. Tarefa 1-07: o latim passou a «Alii» (decisoes.tsv, l386:1840:3367)."
   },
   {
    "bloco": "secao 3 trecho 7",
@@ -219,19 +249,19 @@
    "nota": "«potinus» → «protinus» (D5, l384:1333:3125; a ligação seguinte traz «protinus»): «logo»."
   },
   {
-   "bloco": "secao 4 trecho 6",
+   "bloco": "secao 4 trecho 7",
    "latim": "Libidinosa enim voluntas cum coegit",
    "traducao": "A vontade libidinosa, com efeito, o obrigou",
    "nota": "«cum coegit» → «eum coegit» (D5, l387:2486:1370; Vivès, Turim e Tesseract trazem «eum»): «o obrigou»."
   },
   {
-   "bloco": "secao 4 trecho 16",
+   "bloco": "secao 4 trecho 17",
    "latim": "sic hic sic cruciat quos amat",
    "traducao": "se aqui assim atormenta aqueles que ama",
    "nota": "«sic hic sic cruciat» (Parma): só o Turim traz «si hic sic cruciat»; lido «si hic». Revisão (ciclo 2): Parma imprime «sic hic sic» (vista na imagem de Parma, p. 372), como Vivès: leitura pelo sentido «si hic» mantida (G-21 aceita)."
   },
   {
-   "bloco": "secao 4 trecho 15",
+   "bloco": "secao 4 trecho 16",
    "latim": "Non autem Herode puduit caput occisi hominis ante convivas inferre",
    "traducao": "Herodes, porém, não se envergonhou de levar a cabeça do homem morto diante dos convivas",
    "nota": "só o Tesseract traz «Non autem Herode puduit»; lido «Herodem»."
@@ -243,7 +273,7 @@
    "nota": "«majoris» → «maior» (todas as testemunhas trazem a mesma forma)."
   },
   {
-   "bloco": "secao 4 trecho 18",
+   "bloco": "secao 4 trecho 19",
    "latim": "Herodes, qui interpretatur pelliceus",
    "traducao": "Herodes, que se interpreta de pele",
    "nota": "«pelliceus» → «de pele»."
@@ -255,25 +285,25 @@
    "nota": "«Aretae» → «Aretas»."
   },
   {
-   "bloco": "secao 4 trecho 17",
+   "bloco": "secao 4 trecho 18",
    "latim": "Narrat Josephus",
    "traducao": "Conta Josefo",
    "nota": "«Josephus» → «Josefo»."
   },
   {
-   "bloco": "secao 4 trecho 17",
+   "bloco": "secao 4 trecho 18",
    "latim": "in castellum Macheronta",
    "traducao": "para o castelo de Maqueronte",
    "nota": "«Macheronta» → «Maqueronte»."
   },
   {
-   "bloco": "secao 4 trecho 6",
+   "bloco": "secao 4 trecho 7",
    "latim": "Apocal. 22",
    "traducao": "Ap 22",
    "nota": "«Apocal.» → «Ap»; sem precedente; referência não conferida."
   },
   {
-   "bloco": "secao 4 trecho 16",
+   "bloco": "secao 4 trecho 17",
    "latim": "intus usque ad incomprensibilia perducit",
    "traducao": "por dentro os conduz até as incompreensíveis",
    "nota": "«incomprensibilia» → «incomprehensibilia» (D5, l388:898:2749; Turim «incomprehensibilia»): «incompreensíveis»."
@@ -334,12 +364,12 @@
   },
   {
    "bloco": "secao 3 trecho 6",
-   "latim": "Mihi quidem videtur hunc Prophetam die re.",
+   "latim": "Mihi quidem videtur hunc Prophetam dicere",
    "traducao": "parece que se referem a este profeta",
-   "nota": "Revisão (ciclo 2): Parma imprime «dicere» (vista na imagem de Parma, p. 371): o segundo «e» quase não imprimiu, e o OCR leu «die re.»; Vivès e Turim, «dicere». «hunc Prophetam dicere» é «referir-se a este profeta» (R-mc06-05, G-12). O latim de trabalho fica para a proposta 1-07."
+   "nota": "Revisão (ciclo 2): Parma imprime «dicere» (vista na imagem de Parma, p. 371): o segundo «e» quase não imprimiu, e o OCR leu «die re.»; Vivès e Turim, «dicere». «hunc Prophetam dicere» é «referir-se a este profeta» (R-mc06-05, G-12). O latim de trabalho fica para a proposta 1-07. Tarefa 1-07: o latim passou a «dicere» (decisoes.tsv, l387:922:453 e l387:1010:464)."
   },
   {
-   "bloco": "secao 4 trecho 15",
+   "bloco": "secao 4 trecho 16",
    "latim": "Homo enim ad laborem nescitur in mundo",
    "traducao": "O homem, com efeito, nasce para o trabalho no mundo",
    "nota": "Revisão (ciclo 2): Parma imprime «nescitur» (vista na imagem de Parma, p. 372), como as outras testemunhas; lido «nascitur» (Jó 5,7), G-22 aceita."
@@ -369,14 +399,6 @@
    "nota": "«potinus» → «protinus» (D5): «logo»."
   },
   {
-   "chave": "l385:351:3607",
-   "bloco": "secao 1 trecho 8",
-   "parma": "ihi",
-   "le": "ibi",
-   "traducao": "fez ali poucos sinais",
-   "nota": "«ihi» → «ibi» (D5): «ali»."
-  },
-  {
    "chave": "l386:1687:2971",
    "bloco": "secao 3 trecho 4",
    "parma": "praecabant",
@@ -386,7 +408,7 @@
   },
   {
    "chave": "l387:2486:1370",
-   "bloco": "secao 4 trecho 6",
+   "bloco": "secao 4 trecho 7",
    "parma": "cum",
    "le": "eum",
    "traducao": "o obrigou",
@@ -394,7 +416,7 @@
   },
   {
    "chave": "l388:898:2749",
-   "bloco": "secao 4 trecho 16",
+   "bloco": "secao 4 trecho 17",
    "parma": "incomprensibilia",
    "le": "incomprehensibilia",
    "traducao": "incompreensíveis",
@@ -415,6 +437,22 @@
    "le": "humidam",
    "traducao": "úmida e instável",
    "nota": "«humidiam» → «humidam» (D5): «úmida»."
+  },
+  {
+   "chave": "l387:2517:3167",
+   "bloco": "secao 4 ligacao 4",
+   "parma": "de mihi",
+   "le": "des mihi",
+   "traducao": "Quero que logo me dês num prato",
+   "nota": "«de mihi» → «des mihi» (D5; Parma imprime «de-» no fim da linha, com hífen, e «mihi» na seguinte; Vivès e Turim «des mihi», como o Evangelho da seção): «me dês». Tarefa 1-07."
+  },
+  {
+   "chave": "l389:2210:3515",
+   "bloco": "secao 6 trecho 10",
+   "parma": "vel sine",
+   "le": "vel fine",
+   "traducao": "ou aproximando-se o fim dos séculos",
+   "nota": "«vel sine» → «vel fine» (D5; Vivès e Turim «fine»): «ou aproximando-se o fim dos séculos». Tarefa 1-07."
   }
  ],
  "exames": {}

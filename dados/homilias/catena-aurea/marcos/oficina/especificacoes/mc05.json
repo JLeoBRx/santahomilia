@@ -161,6 +161,18 @@
    "antes": "Jerônimo | Do melhor gênero de interpretar (um tanto antes do meio)",
    "depois": "Jerônimo | O melhor modo de traduzir, um tanto antes do meio",
    "motivo": "R-mc05-22 (revisor): G-19: a obra tem forma na tabela das indicações (TRADUCAO.md: «de optimo genere interpretandi» → «O melhor modo de traduzir», como em mc01); a posição vem depois da obra, sem os parênteses."
+  },
+  {
+   "bloco": "secao 1 trecho 18",
+   "antes": "@trecho Agostinho | Harmonia\ndos evangelistas (liv. 2, cap. 24). O que aqui",
+   "depois": "@trecho Agostinho | Harmonia dos evangelistas, liv. 2, cap. 24\nO que aqui",
+   "motivo": "Tarefa 1-07 (revisor): a indicação, partida entre o cabeçalho e o texto, foi reunida no latim (revisao/segmentacao.json, S18); a tradução a dá inteira no cabeçalho, na forma curta. Responde a G-06."
+  },
+  {
+   "bloco": "secao 1 trecho 35",
+   "antes": "pregava na Decápole, enquanto [quebra de parágrafo] agora os judeus",
+   "depois": "pregava na Decápole, enquanto agora os judeus",
+   "motivo": "Tarefa 1-07 (revisor): a quebra de parágrafo que Parma não tem foi tirada do latim (revisao/segmentacao.json, S19); a tradução segue. Responde a G-09."
   }
  ],
  "duvidas": [
@@ -412,9 +424,9 @@
   },
   {
    "bloco": "secao 3 trecho 9",
-   "latim": "Hi tenens manum puellae ait illi",
+   "latim": "Et tenens manum puellae ait illi",
    "traducao": "E, tomando a mão da menina, disse-lhe",
-   "nota": "«Hi» (só o Turim traz «Hi» nesta frase; as outras testemunhas não a trazem): lido «Et», como no Evangelho: «E, tomando». Revisão (ciclo 2): Parma imprime «Et tenens» (vista na imagem de Parma, p. 367): «Hi» é leitura do OCR. O latim de trabalho fica para a proposta 1-07."
+   "nota": "«Hi» (só o Turim traz «Hi» nesta frase; as outras testemunhas não a trazem): lido «Et», como no Evangelho: «E, tomando». Revisão (ciclo 2): Parma imprime «Et tenens» (vista na imagem de Parma, p. 367): «Hi» é leitura do OCR. O latim de trabalho fica para a proposta 1-07. Tarefa 1-07: o latim passou a «Et tenens» (decisoes.tsv, l383:985:3056)."
   },
   {
    "bloco": "secao 3 trecho 9",
@@ -430,9 +442,9 @@
   },
   {
    "bloco": "secao 3 trecho 10",
-   "latim": "Sed ut emphaticoteron ceret",
+   "latim": "Sed ut emphaticoteron faceret",
    "traducao": "Mas, para que o tornasse mais enfático",
-   "nota": "«emphaticoteron ceret» tem uma palavra truncada: o Vivès, o Turim e o Tesseract trazem «emphaticoteron»; o Tesseract mostra «faceret»: lido «faceret» → «tornasse». Revisão (ciclo 2): Parma imprime «faceret» inteiro (vista na imagem de Parma, p. 367): a sílaba «fa» perdeu-se na geração do latim. O latim de trabalho fica para a proposta 1-07."
+   "nota": "«emphaticoteron ceret» tem uma palavra truncada: o Vivès, o Turim e o Tesseract trazem «emphaticoteron»; o Tesseract mostra «faceret»: lido «faceret» → «tornasse». Revisão (ciclo 2): Parma imprime «faceret» inteiro (vista na imagem de Parma, p. 367): a sílaba «fa» perdeu-se na geração do latim. O latim de trabalho fica para a proposta 1-07. Tarefa 1-07: o latim passou a «faceret» (decisoes.tsv, l383:410:3613)."
   },
   {
    "bloco": "secao 3 trecho 10",

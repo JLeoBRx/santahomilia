@@ -346,9 +346,9 @@
   },
   {
    "bloco": "secao 1 trecho 31",
-   "latim": "qui pari quidem sunt secundum propriam virtutem fructum ferentes",
+   "latim": "qui parvi quidem sunt secundum propriam virtutem fructum ferentes",
    "traducao": "os que, de fato, são pequenos, produzindo fruto segundo a sua própria virtude",
-   "nota": "«pari quidem sunt» → «de fato são iguais» (a forma «pari» falta o nome; ver G); «virtutem» → «virtude» (modo próprio de agir). Revisão (ciclo 2): Parma imprime «parvi» (vista na imagem de Parma, p. 359; o «v» saiu fraco), como Vivès e Turim: «pari» é leitura do OCR, e a tradução passa a «pequenos» (R-mc04-23). O latim de trabalho fica para a proposta 1-07."
+   "nota": "«pari quidem sunt» → «de fato são iguais» (a forma «pari» falta o nome; ver G); «virtutem» → «virtude» (modo próprio de agir). Revisão (ciclo 2): Parma imprime «parvi» (vista na imagem de Parma, p. 359; o «v» saiu fraco), como Vivès e Turim: «pari» é leitura do OCR, e a tradução passa a «pequenos» (R-mc04-23). O latim de trabalho fica para a proposta 1-07. Tarefa 1-07: o latim passou a «parvi» (decisoes.tsv, l375:1898:3290)."
   },
   {
    "bloco": "secao 1 trecho 32",

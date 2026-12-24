@@ -1,5 +1,5 @@
 {
- "_leia": "Correções da divisão em trechos do texto latino de trabalho, feitas depois do encerramento da Etapa 1 com a autorização do responsável («Corrigir os blocos agora», 24/12/2026; tarefa 1-05). colacao_marcos.py gerar aplica cada uma ao texto gerado (o «antes» tem de estar uma vez só no capítulo) antes de gravar latim/mcNN.txt. Nenhuma muda palavra do texto, salvo S01, S13 e S14, que repõem uma palavra que as edições trazem e a votação perdeu.",
+ "_leia": "Correções da divisão em trechos do texto latino de trabalho, feitas depois do encerramento da Etapa 1 com a autorização do responsável («Corrigir os blocos agora», 24/12/2026; tarefa 1-05). colacao_marcos.py gerar aplica cada uma ao texto gerado (o «antes» tem de estar uma vez só no capítulo) antes de gravar latim/mcNN.txt. Nenhuma muda palavra do texto, salvo S01, S13 e S14, que repõem uma palavra que as edições trazem e a votação perdeu. As correções S16 a S22 vêm da tarefa 1-07 (24/12/2026, com a autorização do responsável, «Aprovar os três»): defeitos da divisão e duas palavras perdidas no fim de uma seção, achados pelo revisor na revisão do ciclo 2 da tradução e vistos na imagem de Parma; S16 e S22 repõem a palavra que a votação tinha e a divisão perdeu.",
  "correcoes": [
   {
    "id": "S01",
@@ -120,6 +120,62 @@
    "antes": "@trecho Hieronymus\nibidem). Pharisaeorum",
    "depois": "@trecho Hieronymus | (ibidem).\nPharisaeorum",
    "evidencia": "A indicação «(ibidem)» ficou no texto do trecho, sem o parêntese de abertura (OCR do archive.org: «Hieronymus ( ibidem ). Pharisaeorum»; Turim: «Hieronymus (ibidem). Phariseorum»)."
+  },
+  {
+   "id": "S16",
+   "capitulo": 3,
+   "tipo": "palavra",
+   "antes": "celebratur, ut\n\n@secao 4",
+   "depois": "celebratur, ut evitentur.\n\n@secao 4",
+   "evidencia": "Parma, p. 355 (imagem 371 do archive.org), vista na imagem: a seção 3 termina em «ideo in Ecclesia celebratur, ut evitentur.». A votação tem a palavra (as quatro leituras concordam), e a divisão a perdeu no fim da seção; Vivès e Turim «celebratur, ut evitentur.»."
+  },
+  {
+   "id": "S17",
+   "capitulo": 3,
+   "tipo": "indicação",
+   "antes": "@trecho Chrysostomus | ()\n(hom. 42 in Matth. a med.). Et quidem",
+   "depois": "@trecho Chrysostomus | (hom. 42 in Matth. a med.).\nEt quidem",
+   "evidencia": "Parma, p. 356 (imagem 372 do archive.org), vista na imagem: «Chrysostomus (6) (hom. 42 in Matth. a med.).». A chamada de nota «(6)» foi tirada e deixou «()» no lugar da indicação, que ficou no começo do texto do trecho."
+  },
+  {
+   "id": "S18",
+   "capitulo": 5,
+   "tipo": "indicação",
+   "antes": "@trecho Augustinus | de Concor.\nEvangel. (lib. 2, capit. 24). Quod hic",
+   "depois": "@trecho Augustinus | de Concor. Evangel. (lib. 2, capit. 24).\nQuod hic",
+   "evidencia": "Parma, p. 364 (imagem 380 do archive.org), vista na imagem: «Augustinus de Concor. Evangel. (lib. 2, capit. 24).», na mesma linha; a indicação ficou partida entre o cabeçalho e o texto do trecho."
+  },
+  {
+   "id": "S19",
+   "capitulo": 5,
+   "tipo": "juntar",
+   "antes": "in Decapoli, dum\n\na Romano nunc",
+   "depois": "in Decapoli, dum a Romano nunc",
+   "evidencia": "Parma, p. 365 (imagem 381 do archive.org), vista na imagem: «dum a Romano nunc regno Judaei convertuntur» segue na mesma frase, sem quebra de parágrafo; Turim também."
+  },
+  {
+   "id": "S20",
+   "capitulo": 6,
+   "tipo": "número da seção",
+   "antes": "hic a mortuis resurrexit. 4.",
+   "depois": "hic a mortuis resurrexit.",
+   "evidencia": "Parma, p. 368 (imagem 384 do archive.org), vista na imagem: o «4.» é o número da seção 4, que começa a seguir («4. Quod cum audisset Herodes…»); ficou no fim do Evangelho da seção 3. Vivès e Turim trazem o número no começo da seção seguinte."
+  },
+  {
+   "id": "S21",
+   "capitulo": 6,
+   "tipo": "dividir",
+   "antes": "ut suae fornicationi provideret, Remigius super Matth. Libidinosa",
+   "depois": "ut suae fornicationi provideret,\n\n@trecho Remigius | super Matth.\nLibidinosa",
+   "evidencia": "Parma, p. 371 (imagem 387 do archive.org), vista na imagem: «REMIGIUS super Matth.» em versalete, a atribuição de um trecho novo («Libidinosa enim voluntas…»); Vivès «Remigius, Super Matth.» e Turim «Remigius super Matth.» também a trazem."
+  },
+  {
+   "id": "S22",
+   "capitulo": 6,
+   "tipo": "palavra",
+   "antes": "reliquiae salvae\n\n@secao 7",
+   "depois": "reliquiae salvae fient.\n\n@secao 7",
+   "evidencia": "Parma, p. 374 (imagem 390 do archive.org), vista na imagem: a seção 6 termina em «quando ex Israel reliquiae salvae fient.». A votação tem a palavra, e a divisão a perdeu no fim da seção; o OCR do archive.org da mesma Parma e Turim «salvae fient.»."
   }
  ]
 }
