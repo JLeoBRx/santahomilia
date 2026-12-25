@@ -8,17 +8,18 @@
   "aplicadas": []
  },
  "estatisticas": {
-  "so_a_base": 1497,
-  "unanime": 148264,
-  "duvida": 3793,
-  "maioria": 32469,
-  "consenso_das_tres": 985,
-  "consenso_de_letras": 1225,
-  "lexico": 5599,
+  "so_a_base": 1491,
+  "unanime": 148260,
+  "decisao": 22,
+  "maioria": 32456,
+  "consenso_das_tres": 970,
+  "consenso_de_letras": 1210,
+  "lexico": 5692,
   "autor": 2503,
   "pontuacao": 5642,
-  "frequencia": 126,
-  "erro_comum_de_parma": 351,
+  "frequencia": 78,
+  "duvida": 3752,
+  "erro_comum_de_parma": 356,
   "acrescentada": 4,
   "virgula": 280,
   "ponto_tirado": 12,
@@ -26,15 +27,15 @@
   "caixa_no_meio": 17,
   "fecho_repetido": 1,
   "mare_marc": 3,
-  "metade_tirada": 25,
-  "tirada": 253
+  "metade_tirada": 23,
+  "tirada": 251
  },
  "decisoes": {
-  "registradas": 0,
-  "aplicadas": 0,
+  "registradas": 22,
+  "aplicadas": 22,
   "sem_lugar": []
  },
- "duvidas_pendentes": 8973,
+ "duvidas_pendentes": 8356,
  "divisao": {
   "0": {
    "avisos": [
@@ -590,26 +591,6 @@
    "pagina": 258
   },
   {
-   "chave": "l270:381:1729",
-   "texto": "In",
-   "outras": {
-    "vives": "Iii"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 258
-  },
-  {
-   "chave": "l271:927:773",
-   "texto": "nihil",
-   "outras": {
-    "vives": "nibil"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 259
-  },
-  {
    "chave": "l271:634:3054",
    "texto": "quae",
    "outras": {
@@ -624,16 +605,6 @@
    "texto": "praecepta",
    "outras": {
     "vives": "pracepta"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 259
-  },
-  {
-   "chave": "l271:1650:488",
-   "texto": "illi",
-   "outras": {
-    "vives": "ilh"
    },
    "regra": "maioria",
    "capitulo": 1,
@@ -714,16 +685,6 @@
    "texto": "sapientiae",
    "outras": {
     "vives": "sapientia;"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 260
-  },
-  {
-   "chave": "l272:551:1278",
-   "texto": "est",
-   "outras": {
-    "vives": "ost;"
    },
    "regra": "maioria",
    "capitulo": 1,
@@ -880,16 +841,6 @@
    "pagina": 261
   },
   {
-   "chave": "l273:2521:1753",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 261
-  },
-  {
    "chave": "l273:2411:2946",
    "texto": "haec",
    "outras": {
@@ -1000,16 +951,6 @@
    "pagina": 262
   },
   {
-   "chave": "l274:2240:2989",
-   "texto": "ab",
-   "outras": {
-    "vives": "ah"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 262
-  },
-  {
    "chave": "l274:2073:3047",
    "texto": "Hebraeos",
    "outras": {
@@ -1050,40 +991,10 @@
    "pagina": 263
   },
   {
-   "chave": "l275:1077:2947",
-   "texto": "ab",
-   "outras": {
-    "vives": "ah"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 263
-  },
-  {
    "chave": "l275:610:3124",
    "texto": "quae",
    "outras": {
     "vives": "qua?"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 263
-  },
-  {
-   "chave": "l275:960:3115",
-   "texto": "ab",
-   "outras": {
-    "vives": "ah"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 263
-  },
-  {
-   "chave": "l275:415:3165",
-   "texto": "ab",
-   "outras": {
-    "vives": "ah"
    },
    "regra": "maioria",
    "capitulo": 1,
@@ -1200,30 +1111,10 @@
    "pagina": 265
   },
   {
-   "chave": "l277:2335:2785",
-   "texto": "et",
-   "outras": {
-    "vives": "ot"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 265
-  },
-  {
    "chave": "l277:2100:3175",
    "texto": "tenebrae",
    "outras": {
     "vives": "tenebra:'."
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 265
-  },
-  {
-   "chave": "l277:1858:3629",
-   "texto": "sed",
-   "outras": {
-    "vives": "sod"
    },
    "regra": "maioria",
    "capitulo": 1,
@@ -1260,40 +1151,10 @@
    "pagina": 266
   },
   {
-   "chave": "l278:1937:1860",
-   "texto": "ex",
-   "outras": {
-    "vives": "ox"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 266
-  },
-  {
    "chave": "l278:2163:2314",
    "texto": "quae",
    "outras": {
     "vives": "qua?"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 266
-  },
-  {
-   "chave": "l278:1825:2419",
-   "texto": "hoc",
-   "outras": {
-    "vives": "boc"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 266
-  },
-  {
-   "chave": "l278:1919:2700",
-   "texto": "homil",
-   "outras": {
-    "vives": "bomil."
    },
    "regra": "maioria",
    "capitulo": 1,
@@ -1320,16 +1181,6 @@
    "pagina": 267
   },
   {
-   "chave": "l279:1035:3729",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 267
-  },
-  {
    "chave": "l279:1644:613",
    "texto": "qui",
    "outras": {
@@ -1344,16 +1195,6 @@
    "texto": "quae",
    "outras": {
     "vives": "qua^"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 267
-  },
-  {
-   "chave": "l279:2205:2493",
-   "texto": "et",
-   "outras": {
-    "vives": "ot"
    },
    "regra": "maioria",
    "capitulo": 1,
@@ -1390,16 +1231,6 @@
    "pagina": 268
   },
   {
-   "chave": "l280:866:2815",
-   "texto": "ut",
-   "outras": {
-    "vives": "Lit"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 268
-  },
-  {
    "chave": "l280:2135:545",
    "texto": "quae",
    "outras": {
@@ -1420,16 +1251,6 @@
    "pagina": 268
   },
   {
-   "chave": "l280:2534:3709",
-   "texto": "hom",
-   "outras": {
-    "vives": "bom."
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 268
-  },
-  {
    "chave": "l281:496:1415",
    "texto": "quaedam",
    "outras": {
@@ -1444,46 +1265,6 @@
    "texto": "quae",
    "outras": {
     "vives": "quai"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 269
-  },
-  {
-   "chave": "l281:296:1982",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 269
-  },
-  {
-   "chave": "l281:1210:2157",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 269
-  },
-  {
-   "chave": "l281:320:2842",
-   "texto": "esse",
-   "outras": {
-    "vives": "osse"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 269
-  },
-  {
-   "chave": "l281:1472:296",
-   "texto": "ex",
-   "outras": {
-    "vives": "ox"
    },
    "regra": "maioria",
    "capitulo": 1,
@@ -1630,16 +1411,6 @@
    "pagina": 270
   },
   {
-   "chave": "l283:1063:2381",
-   "texto": "ab",
-   "outras": {
-    "vives": "ah"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 271
-  },
-  {
    "chave": "l283:1663:2163",
    "texto": "puta",
    "outras": {
@@ -1674,16 +1445,6 @@
    "texto": "figurae",
    "outras": {
     "vives": "figura^."
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 272
-  },
-  {
-   "chave": "l284:432:2251",
-   "texto": "hoc",
-   "outras": {
-    "vives": "boc"
    },
    "regra": "maioria",
    "capitulo": 1,
@@ -1730,60 +1491,10 @@
    "pagina": 272
   },
   {
-   "chave": "l284:1557:2365",
-   "texto": "Vero",
-   "outras": {
-    "vives": "voro"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 272
-  },
-  {
    "chave": "l284:2301:2718",
    "texto": "super",
    "outras": {
     "vives": "Suph^"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 272
-  },
-  {
-   "chave": "l284:2113:2885",
-   "texto": "et",
-   "outras": {
-    "vives": "ot"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 272
-  },
-  {
-   "chave": "l284:1775:3687",
-   "texto": "nemo",
-   "outras": {
-    "vives": "nomo,"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 272
-  },
-  {
-   "chave": "l284:1616:3971",
-   "texto": "eorum",
-   "outras": {
-    "vives": "oorum"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 272
-  },
-  {
-   "chave": "l284:2478:4020",
-   "texto": "quem",
-   "outras": {
-    "vives": "quom"
    },
    "regra": "maioria",
    "capitulo": 1,
@@ -1810,26 +1521,6 @@
    "pagina": 273
   },
   {
-   "chave": "l285:298:1468",
-   "texto": "Patrem",
-   "outras": {
-    "vives": "Patrom"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 273
-  },
-  {
-   "chave": "l285:780:1478",
-   "texto": "et",
-   "outras": {
-    "vives": "ot"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 273
-  },
-  {
    "chave": "l285:627:1535",
    "texto": "naturae",
    "outras": {
@@ -1844,26 +1535,6 @@
    "texto": "Naturae",
    "outras": {
     "vives": "Natura^"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 273
-  },
-  {
-   "chave": "l285:774:2546",
-   "texto": "habet",
-   "outras": {
-    "vives": "habot;"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 273
-  },
-  {
-   "chave": "l285:334:3333",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
    },
    "regra": "maioria",
    "capitulo": 1,
@@ -1910,26 +1581,6 @@
    "pagina": 273
   },
   {
-   "chave": "l286:1682:1839",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 274
-  },
-  {
-   "chave": "l286:1777:3660",
-   "texto": "alium",
-   "outras": {
-    "vives": "aUum"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 274
-  },
-  {
    "chave": "l286:2048:3716",
    "texto": "ille",
    "outras": {
@@ -1970,16 +1621,6 @@
    "pagina": 275
   },
   {
-   "chave": "l288:1376:191",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 276
-  },
-  {
    "chave": "l288:666:360",
    "texto": "de",
    "outras": {
@@ -1990,30 +1631,10 @@
    "pagina": 276
   },
   {
-   "chave": "l288:1159:1041",
-   "texto": "ab",
-   "outras": {
-    "vives": "ah"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 276
-  },
-  {
    "chave": "l288:1966:769",
    "texto": "quae",
    "outras": {
     "vives": "qua?"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 276
-  },
-  {
-   "chave": "l288:1940:985",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
    },
    "regra": "maioria",
    "capitulo": 1,
@@ -2090,16 +1711,6 @@
    "pagina": 277
   },
   {
-   "chave": "l289:368:2891",
-   "texto": "et",
-   "outras": {
-    "vives": "ot"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 277
-  },
-  {
    "chave": "l289:2043:575",
    "texto": "quae",
    "outras": {
@@ -2160,16 +1771,6 @@
    "pagina": 278
   },
   {
-   "chave": "l290:2169:937",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 278
-  },
-  {
    "chave": "l290:1880:2131",
    "texto": "linguae",
    "outras": {
@@ -2208,16 +1809,6 @@
    "regra": "maioria",
    "capitulo": 1,
    "pagina": 278
-  },
-  {
-   "chave": "l291:1070:453",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 279
   },
   {
    "chave": "l291:2515:1542",
@@ -2280,26 +1871,6 @@
    "pagina": 280
   },
   {
-   "chave": "l292:2122:2536",
-   "texto": "hom",
-   "outras": {
-    "vives": "bom."
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 280
-  },
-  {
-   "chave": "l293:684:502",
-   "texto": "hoc",
-   "outras": {
-    "vives": "boc"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 281
-  },
-  {
    "chave": "l293:479:2366",
    "texto": "in",
    "outras": {
@@ -2314,16 +1885,6 @@
    "texto": "quae",
    "outras": {
     "vives": "qua*"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 281
-  },
-  {
-   "chave": "l293:482:2706",
-   "texto": "legis",
-   "outras": {
-    "vives": "Soquitur"
    },
    "regra": "maioria",
    "capitulo": 1,
@@ -2410,16 +1971,6 @@
    "pagina": 281
   },
   {
-   "chave": "l294:248:1723",
-   "texto": "illi",
-   "outras": {
-    "vives": "ilh"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 282
-  },
-  {
    "chave": "l294:1386:2919",
    "texto": "in",
    "outras": {
@@ -2428,16 +1979,6 @@
    "regra": "maioria",
    "capitulo": 1,
    "pagina": 282
-  },
-  {
-   "chave": "l295:883:511",
-   "texto": "hem",
-   "outras": {
-    "vives": "hom."
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 283
   },
   {
    "chave": "l295:706:1983",
@@ -2450,40 +1991,10 @@
    "pagina": 283
   },
   {
-   "chave": "l295:1277:2155",
-   "texto": "illi",
-   "outras": {
-    "vives": "ilh"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 283
-  },
-  {
    "chave": "l295:161:3280",
    "texto": "soli",
    "outras": {
     "vives": "soh"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 283
-  },
-  {
-   "chave": "l295:2207:1536",
-   "texto": "tu",
-   "outras": {
-    "vives": "t?i"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 283
-  },
-  {
-   "chave": "l295:2337:2333",
-   "texto": "autem",
-   "outras": {
-    "vives": "autein"
    },
    "regra": "maioria",
    "capitulo": 1,
@@ -2610,16 +2121,6 @@
    "pagina": 285
   },
   {
-   "chave": "l297:2328:3400",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 2,
-   "pagina": 285
-  },
-  {
    "chave": "l297:2419:3794",
    "texto": "horae",
    "outras": {
@@ -2700,16 +2201,6 @@
    "pagina": 286
   },
   {
-   "chave": "l298:1578:1284",
-   "texto": "testimonium",
-   "outras": {
-    "vives": "tostimonium"
-   },
-   "regra": "maioria",
-   "capitulo": 2,
-   "pagina": 286
-  },
-  {
    "chave": "l298:2145:1639",
    "texto": "quae",
    "outras": {
@@ -2724,16 +2215,6 @@
    "texto": "coeperat",
    "outras": {
     "vives": "cceperat"
-   },
-   "regra": "maioria",
-   "capitulo": 2,
-   "pagina": 287
-  },
-  {
-   "chave": "l299:736:2265",
-   "texto": "ab",
-   "outras": {
-    "vives": "ad"
    },
    "regra": "maioria",
    "capitulo": 2,
@@ -2760,16 +2241,6 @@
    "pagina": 287
   },
   {
-   "chave": "l299:1744:3522",
-   "texto": "tamen",
-   "outras": {
-    "vives": "tamon"
-   },
-   "regra": "maioria",
-   "capitulo": 2,
-   "pagina": 287
-  },
-  {
    "chave": "l299:2325:3511",
    "texto": "maxime",
    "outras": {
@@ -2790,50 +2261,10 @@
    "pagina": 287
   },
   {
-   "chave": "l300:1046:1508",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 2,
-   "pagina": 288
-  },
-  {
-   "chave": "l300:755:2076",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 2,
-   "pagina": 288
-  },
-  {
    "chave": "l300:2034:725",
    "texto": "quae",
    "outras": {
     "vives": "qua?"
-   },
-   "regra": "maioria",
-   "capitulo": 2,
-   "pagina": 288
-  },
-  {
-   "chave": "l300:2351:780",
-   "texto": "eorum",
-   "outras": {
-    "vives": "eornm"
-   },
-   "regra": "maioria",
-   "capitulo": 2,
-   "pagina": 288
-  },
-  {
-   "chave": "l300:2496:1901",
-   "texto": "Dei",
-   "outras": {
-    "vives": "I)ei"
    },
    "regra": "maioria",
    "capitulo": 2,
@@ -2860,26 +2291,6 @@
    "pagina": 289
   },
   {
-   "chave": "l301:664:1030",
-   "texto": "Sed",
-   "outras": {
-    "vives": "Sod"
-   },
-   "regra": "maioria",
-   "capitulo": 2,
-   "pagina": 289
-  },
-  {
-   "chave": "l301:230:1215",
-   "texto": "esse",
-   "outras": {
-    "vives": "esso"
-   },
-   "regra": "maioria",
-   "capitulo": 2,
-   "pagina": 289
-  },
-  {
    "chave": "l301:738:2173",
    "texto": "tua",
    "outras": {
@@ -2890,40 +2301,10 @@
    "pagina": 289
   },
   {
-   "chave": "l301:2491:3028",
-   "texto": "autein",
-   "outras": {
-    "vives": "autem"
-   },
-   "regra": "maioria",
-   "capitulo": 2,
-   "pagina": 289
-  },
-  {
    "chave": "l302:1314:950",
    "texto": "aera",
    "outras": {
     "vives": "sera,"
-   },
-   "regra": "maioria",
-   "capitulo": 2,
-   "pagina": 290
-  },
-  {
-   "chave": "l302:1392:3276",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 2,
-   "pagina": 290
-  },
-  {
-   "chave": "l302:2414:442",
-   "texto": "autem",
-   "outras": {
-    "vives": "autein"
    },
    "regra": "maioria",
    "capitulo": 2,
@@ -2980,16 +2361,6 @@
    "pagina": 291
   },
   {
-   "chave": "l303:1870:1807",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 2,
-   "pagina": 291
-  },
-  {
    "chave": "l303:1451:3002",
    "texto": "in",
    "outras": {
@@ -3040,16 +2411,6 @@
    "pagina": 292
   },
   {
-   "chave": "l304:1634:3680",
-   "texto": "me",
-   "outras": {
-    "vives": "nie,"
-   },
-   "regra": "maioria",
-   "capitulo": 3,
-   "pagina": 292
-  },
-  {
    "chave": "l305:783:501",
    "texto": "caelorum",
    "outras": {
@@ -3074,16 +2435,6 @@
    "texto": "quomodo",
    "outras": {
     "vives": "quo'"
-   },
-   "regra": "maioria",
-   "capitulo": 3,
-   "pagina": 293
-  },
-  {
-   "chave": "l305:942:1918",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
    },
    "regra": "maioria",
    "capitulo": 3,
@@ -3160,16 +2511,6 @@
    "pagina": 294
   },
   {
-   "chave": "l306:1911:3091",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 3,
-   "pagina": 294
-  },
-  {
    "chave": "l307:1204:642",
    "texto": "quae",
    "outras": {
@@ -3208,26 +2549,6 @@
    "regra": "maioria",
    "capitulo": 3,
    "pagina": 295
-  },
-  {
-   "chave": "l307:1558:2390",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 3,
-   "pagina": 295
-  },
-  {
-   "chave": "l308:743:1807",
-   "texto": "bom",
-   "outras": {
-    "vives": "hom."
-   },
-   "regra": "maioria",
-   "capitulo": 3,
-   "pagina": 296
   },
   {
    "chave": "l308:408:2846",
@@ -3314,16 +2635,6 @@
    "texto": "in",
    "outras": {
     "vives": "i?i"
-   },
-   "regra": "maioria",
-   "capitulo": 3,
-   "pagina": 297
-  },
-  {
-   "chave": "l309:1871:384",
-   "texto": "horum",
-   "outras": {
-    "vives": "liorum"
    },
    "regra": "maioria",
    "capitulo": 3,
@@ -3460,56 +2771,6 @@
    "pagina": 298
   },
   {
-   "chave": "l310:1563:3666",
-   "texto": "unde",
-   "outras": {
-    "vives": "undo"
-   },
-   "regra": "maioria",
-   "capitulo": 3,
-   "pagina": 298
-  },
-  {
-   "chave": "l311:143:392",
-   "texto": "Joannes",
-   "outras": {
-    "vives": "Joannos,"
-   },
-   "regra": "maioria",
-   "capitulo": 3,
-   "pagina": 299
-  },
-  {
-   "chave": "l311:1164:450",
-   "texto": "sed",
-   "outras": {
-    "vives": "sod"
-   },
-   "regra": "maioria",
-   "capitulo": 3,
-   "pagina": 299
-  },
-  {
-   "chave": "l311:619:508",
-   "texto": "eis",
-   "outras": {
-    "vives": "ois"
-   },
-   "regra": "maioria",
-   "capitulo": 3,
-   "pagina": 299
-  },
-  {
-   "chave": "l311:145:789",
-   "texto": "Deus",
-   "outras": {
-    "vives": "Dous"
-   },
-   "regra": "maioria",
-   "capitulo": 3,
-   "pagina": 299
-  },
-  {
    "chave": "l311:284:1083",
    "texto": "erat",
    "outras": {
@@ -3520,50 +2781,10 @@
    "pagina": 299
   },
   {
-   "chave": "l311:643:1995",
-   "texto": "ea",
-   "outras": {
-    "vives": "oa"
-   },
-   "regra": "maioria",
-   "capitulo": 3,
-   "pagina": 299
-  },
-  {
-   "chave": "l311:1099:2039",
-   "texto": "sed",
-   "outras": {
-    "vives": "sod"
-   },
-   "regra": "maioria",
-   "capitulo": 3,
-   "pagina": 299
-  },
-  {
-   "chave": "l311:1118:2503",
-   "texto": "est",
-   "outras": {
-    "vives": "ost"
-   },
-   "regra": "maioria",
-   "capitulo": 3,
-   "pagina": 299
-  },
-  {
    "chave": "l311:321:2550",
    "texto": "mentis",
    "outras": {
     "vives": "montis,"
-   },
-   "regra": "maioria",
-   "capitulo": 3,
-   "pagina": 299
-  },
-  {
-   "chave": "l311:278:2603",
-   "texto": "fidei",
-   "outras": {
-    "vives": "fidoi,"
    },
    "regra": "maioria",
    "capitulo": 3,
@@ -3680,16 +2901,6 @@
    "pagina": 300
   },
   {
-   "chave": "l312:2354:775",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 3,
-   "pagina": 300
-  },
-  {
    "chave": "l312:2530:1698",
    "texto": "quae",
    "outras": {
@@ -3724,16 +2935,6 @@
    "texto": "Filius",
    "outras": {
     "vives": "Fihus"
-   },
-   "regra": "maioria",
-   "capitulo": 3,
-   "pagina": 300
-  },
-  {
-   "chave": "l312:1721:3008",
-   "texto": "esse",
-   "outras": {
-    "vives": "esso"
    },
    "regra": "maioria",
    "capitulo": 3,
@@ -3800,16 +3001,6 @@
    "pagina": 301
   },
   {
-   "chave": "l314:396:3223",
-   "texto": "lioe",
-   "outras": {
-    "vives": "hoc"
-   },
-   "regra": "maioria",
-   "capitulo": 4,
-   "pagina": 302
-  },
-  {
    "chave": "l315:1248:462",
    "texto": "in",
    "outras": {
@@ -3850,16 +3041,6 @@
    "pagina": 303
   },
   {
-   "chave": "l315:1419:1537",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 4,
-   "pagina": 303
-  },
-  {
    "chave": "l315:1422:1877",
    "texto": "Patriarchae",
    "outras": {
@@ -3870,30 +3051,10 @@
    "pagina": 303
   },
   {
-   "chave": "l315:1428:2277",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 4,
-   "pagina": 303
-  },
-  {
    "chave": "l315:2294:3027",
    "texto": "aetas",
    "outras": {
     "vives": "«tas"
-   },
-   "regra": "maioria",
-   "capitulo": 4,
-   "pagina": 303
-  },
-  {
-   "chave": "l315:1652:3301",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
    },
    "regra": "maioria",
    "capitulo": 4,
@@ -3990,16 +3151,6 @@
    "pagina": 305
   },
   {
-   "chave": "l317:2550:1821",
-   "texto": "autem",
-   "outras": {
-    "vives": "autom"
-   },
-   "regra": "maioria",
-   "capitulo": 4,
-   "pagina": 305
-  },
-  {
    "chave": "l317:1733:2674",
    "texto": "quae",
    "outras": {
@@ -4018,36 +3169,6 @@
    "regra": "maioria",
    "capitulo": 4,
    "pagina": 305
-  },
-  {
-   "chave": "l317:2150:3621",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 4,
-   "pagina": 305
-  },
-  {
-   "chave": "l317:2141:3790",
-   "texto": "Sed",
-   "outras": {
-    "vives": "Sod"
-   },
-   "regra": "maioria",
-   "capitulo": 4,
-   "pagina": 305
-  },
-  {
-   "chave": "l318:269:1560",
-   "texto": "Jesus",
-   "outras": {
-    "vives": "Josus"
-   },
-   "regra": "maioria",
-   "capitulo": 4,
-   "pagina": 306
   },
   {
    "chave": "l318:1589:2925",
@@ -4160,40 +3281,10 @@
    "pagina": 308
   },
   {
-   "chave": "l321:850:3734",
-   "texto": "ob",
-   "outras": {
-    "vives": "oh"
-   },
-   "regra": "maioria",
-   "capitulo": 4,
-   "pagina": 309
-  },
-  {
    "chave": "l321:1569:571",
    "texto": "quae",
    "outras": {
     "vives": "qua\""
-   },
-   "regra": "maioria",
-   "capitulo": 4,
-   "pagina": 309
-  },
-  {
-   "chave": "l321:1620:1137",
-   "texto": "ergo",
-   "outras": {
-    "vives": "orgo"
-   },
-   "regra": "maioria",
-   "capitulo": 4,
-   "pagina": 309
-  },
-  {
-   "chave": "l321:1787:1991",
-   "texto": "ac",
-   "outras": {
-    "vives": "se"
    },
    "regra": "maioria",
    "capitulo": 4,
@@ -4360,16 +3451,6 @@
    "pagina": 313
   },
   {
-   "chave": "l325:1838:987",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 4,
-   "pagina": 313
-  },
-  {
    "chave": "l325:1597:3314",
    "texto": "filius",
    "outras": {
@@ -4450,26 +3531,6 @@
    "pagina": 316
   },
   {
-   "chave": "l328:1852:2460",
-   "texto": "nibil",
-   "outras": {
-    "vives": "nihil"
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 316
-  },
-  {
-   "chave": "l329:948:605",
-   "texto": "me",
-   "outras": {
-    "vives": "nie"
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 317
-  },
-  {
    "chave": "l329:433:873",
    "texto": "Judaeorum",
    "outras": {
@@ -4520,136 +3581,6 @@
    "pagina": 317
   },
   {
-   "chave": "l329:2454:1452",
-   "texto": "me",
-   "outras": {
-    "vives": "mo"
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 317
-  },
-  {
-   "chave": "l329:2534:1439",
-   "texto": "fecit",
-   "outras": {
-    "vives": "focit"
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 317
-  },
-  {
-   "chave": "l329:1827:1553",
-   "texto": "quidem",
-   "outras": {
-    "vives": "quidom"
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 317
-  },
-  {
-   "chave": "l329:1683:1724",
-   "texto": "Patrem",
-   "outras": {
-    "vives": "Patrom"
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 317
-  },
-  {
-   "chave": "l329:2487:1724",
-   "texto": "etiam",
-   "outras": {
-    "vives": "otiam,"
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 317
-  },
-  {
-   "chave": "l329:1440:1836",
-   "texto": "Deus",
-   "outras": {
-    "vives": "Dous"
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 317
-  },
-  {
-   "chave": "l329:1801:1895",
-   "texto": "enim",
-   "outras": {
-    "vives": "onim"
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 317
-  },
-  {
-   "chave": "l329:2211:2008",
-   "texto": "ostendit",
-   "outras": {
-    "vives": "ostondit,"
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 317
-  },
-  {
-   "chave": "l329:2105:2121",
-   "texto": "illi",
-   "outras": {
-    "vives": "ilh,"
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 317
-  },
-  {
-   "chave": "l329:1802:2462",
-   "texto": "Pater",
-   "outras": {
-    "vives": "Pator"
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 317
-  },
-  {
-   "chave": "l329:1757:2641",
-   "texto": "patrem",
-   "outras": {
-    "vives": "patrom"
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 317
-  },
-  {
-   "chave": "l329:1994:2690",
-   "texto": "homines",
-   "outras": {
-    "vives": "hominos,"
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 317
-  },
-  {
-   "chave": "l329:2092:2915",
-   "texto": "Pater",
-   "outras": {
-    "vives": "Pator"
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 317
-  },
-  {
    "chave": "l329:2497:2917",
    "texto": "Filius",
    "outras": {
@@ -4670,26 +3601,6 @@
    "pagina": 317
   },
   {
-   "chave": "l329:1801:3152",
-   "texto": "esset",
-   "outras": {
-    "vives": "osset."
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 317
-  },
-  {
-   "chave": "l329:1771:3323",
-   "texto": "est",
-   "outras": {
-    "vives": "ost"
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 317
-  },
-  {
    "chave": "l329:2542:3477",
    "texto": "Judaei",
    "outras": {
@@ -4698,36 +3609,6 @@
    "regra": "maioria",
    "capitulo": 5,
    "pagina": 317
-  },
-  {
-   "chave": "l330:516:434",
-   "texto": "et",
-   "outras": {
-    "vives": "ot"
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 318
-  },
-  {
-   "chave": "l330:857:594",
-   "texto": "med",
-   "outras": {
-    "vives": "mod."
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 318
-  },
-  {
-   "chave": "l330:1375:765",
-   "texto": "sed",
-   "outras": {
-    "vives": "sod"
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 318
   },
   {
    "chave": "l330:791:1106",
@@ -4754,26 +3635,6 @@
    "texto": "aequalem",
    "outras": {
     "vives": "sequalem,"
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 318
-  },
-  {
-   "chave": "l330:916:1802",
-   "texto": "eam",
-   "outras": {
-    "vives": "oam"
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 318
-  },
-  {
-   "chave": "l330:270:1843",
-   "texto": "Deo",
-   "outras": {
-    "vives": "Doo"
    },
    "regra": "maioria",
    "capitulo": 5,
@@ -4860,16 +3721,6 @@
    "pagina": 318
   },
   {
-   "chave": "l330:1797:2644",
-   "texto": "Pater",
-   "outras": {
-    "vives": "Pator"
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 318
-  },
-  {
    "chave": "l330:1586:2757",
    "texto": "Filium",
    "outras": {
@@ -4878,26 +3729,6 @@
    "regra": "maioria",
    "capitulo": 5,
    "pagina": 318
-  },
-  {
-   "chave": "l330:1941:3493",
-   "texto": "nihil",
-   "outras": {
-    "vives": "nibil"
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 318
-  },
-  {
-   "chave": "l331:567:372",
-   "texto": "est",
-   "outras": {
-    "vives": "ost"
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 319
   },
   {
    "chave": "l331:643:887",
@@ -5090,36 +3921,6 @@
    "pagina": 321
   },
   {
-   "chave": "l334:936:252",
-   "texto": "quippe",
-   "outras": {
-    "vives": "quippo"
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 322
-  },
-  {
-   "chave": "l334:1236:2351",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 322
-  },
-  {
-   "chave": "l334:406:2824",
-   "texto": "neque",
-   "outras": {
-    "vives": "noque"
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 322
-  },
-  {
    "chave": "l334:2511:1274",
    "texto": "Filius",
    "outras": {
@@ -5170,30 +3971,10 @@
    "pagina": 323
   },
   {
-   "chave": "l335:1188:1943",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 323
-  },
-  {
    "chave": "l335:583:2863",
    "texto": "quae",
    "outras": {
     "vives": "quaj"
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 323
-  },
-  {
-   "chave": "l335:2252:1655",
-   "texto": "ho",
-   "outras": {
-    "vives": "hom."
    },
    "regra": "maioria",
    "capitulo": 5,
@@ -5250,30 +4031,10 @@
    "pagina": 323
   },
   {
-   "chave": "l336:1357:1045",
-   "texto": "me",
-   "outras": {
-    "vives": "mo"
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 324
-  },
-  {
    "chave": "l336:344:2056",
    "texto": "de",
    "outras": {
     "vives": "do"
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 324
-  },
-  {
-   "chave": "l336:1882:2288",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
    },
    "regra": "maioria",
    "capitulo": 5,
@@ -5290,16 +4051,6 @@
    "pagina": 325
   },
   {
-   "chave": "l337:401:3643",
-   "texto": "ab",
-   "outras": {
-    "vives": "ah"
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 325
-  },
-  {
    "chave": "l337:254:3768",
    "texto": "quae",
    "outras": {
@@ -5310,30 +4061,10 @@
    "pagina": 325
   },
   {
-   "chave": "l337:1779:303",
-   "texto": "ab",
-   "outras": {
-    "vives": "ah"
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 325
-  },
-  {
    "chave": "l337:1931:868",
    "texto": "ipse",
    "outras": {
     "vives": "ipso"
-   },
-   "regra": "maioria",
-   "capitulo": 5,
-   "pagina": 325
-  },
-  {
-   "chave": "l337:1433:3040",
-   "texto": "eorum",
-   "outras": {
-    "vives": "oorum"
    },
    "regra": "maioria",
    "capitulo": 5,
@@ -5530,16 +4261,6 @@
    "pagina": 331
   },
   {
-   "chave": "l343:1445:707",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 6,
-   "pagina": 331
-  },
-  {
    "chave": "l343:2354:2007",
    "texto": "turbae",
    "outras": {
@@ -5564,16 +4285,6 @@
    "texto": "Filius",
    "outras": {
     "vives": "Fihus"
-   },
-   "regra": "maioria",
-   "capitulo": 6,
-   "pagina": 331
-  },
-  {
-   "chave": "l343:1592:3610",
-   "texto": "eorum",
-   "outras": {
-    "vives": "eornm"
    },
    "regra": "maioria",
    "capitulo": 6,
@@ -5720,26 +4431,6 @@
    "pagina": 336
   },
   {
-   "chave": "l348:622:1907",
-   "texto": "orat",
-   "outras": {
-    "vives": "erat"
-   },
-   "regra": "maioria",
-   "capitulo": 6,
-   "pagina": 336
-  },
-  {
-   "chave": "l348:942:1901",
-   "texto": "secundum",
-   "outras": {
-    "vives": "seoundum"
-   },
-   "regra": "maioria",
-   "capitulo": 6,
-   "pagina": 336
-  },
-  {
    "chave": "l348:1196:1913",
    "texto": "praeceptum",
    "outras": {
@@ -5830,16 +4521,6 @@
    "pagina": 338
   },
   {
-   "chave": "l350:2495:352",
-   "texto": "illi",
-   "outras": {
-    "vives": "ilH"
-   },
-   "regra": "maioria",
-   "capitulo": 6,
-   "pagina": 338
-  },
-  {
    "chave": "l350:2115:1371",
    "texto": "Filius",
    "outras": {
@@ -5874,36 +4555,6 @@
    "texto": "aeternum",
    "outras": {
     "vives": "«\".ternum,"
-   },
-   "regra": "maioria",
-   "capitulo": 6,
-   "pagina": 339
-  },
-  {
-   "chave": "l351:535:1789",
-   "texto": "in",
-   "outras": {
-    "vives": "iti"
-   },
-   "regra": "maioria",
-   "capitulo": 6,
-   "pagina": 339
-  },
-  {
-   "chave": "l351:550:3829",
-   "texto": "unde",
-   "outras": {
-    "vives": "une"
-   },
-   "regra": "maioria",
-   "capitulo": 6,
-   "pagina": 339
-  },
-  {
-   "chave": "l351:2465:830",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
    },
    "regra": "maioria",
    "capitulo": 6,
@@ -5970,16 +4621,6 @@
    "pagina": 340
   },
   {
-   "chave": "l352:2453:1509",
-   "texto": "et",
-   "outras": {
-    "vives": "ot"
-   },
-   "regra": "maioria",
-   "capitulo": 6,
-   "pagina": 340
-  },
-  {
    "chave": "l352:1574:3099",
    "texto": "amicitiae",
    "outras": {
@@ -6008,16 +4649,6 @@
    "regra": "maioria",
    "capitulo": 6,
    "pagina": 340
-  },
-  {
-   "chave": "l353:2472:1502",
-   "texto": "sic",
-   "outras": {
-    "vives": "sio"
-   },
-   "regra": "maioria",
-   "capitulo": 6,
-   "pagina": 341
   },
   {
    "chave": "l353:381:2147",
@@ -6150,26 +4781,6 @@
    "pagina": 344
   },
   {
-   "chave": "l356:1398:3094",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 7,
-   "pagina": 344
-  },
-  {
-   "chave": "l356:1065:3331",
-   "texto": "autem",
-   "outras": {
-    "vives": "autom"
-   },
-   "regra": "maioria",
-   "capitulo": 7,
-   "pagina": 344
-  },
-  {
    "chave": "l356:485:3489",
    "texto": "Quae",
    "outras": {
@@ -6188,26 +4799,6 @@
    "regra": "maioria",
    "capitulo": 7,
    "pagina": 345
-  },
-  {
-   "chave": "l358:2270:3486",
-   "texto": "unde",
-   "outras": {
-    "vives": "undo"
-   },
-   "regra": "maioria",
-   "capitulo": 7,
-   "pagina": 346
-  },
-  {
-   "chave": "l359:329:2803",
-   "texto": "ad",
-   "outras": {
-    "vives": "af\"."
-   },
-   "regra": "maioria",
-   "capitulo": 7,
-   "pagina": 347
   },
   {
    "chave": "l359:2224:1569",
@@ -6230,16 +4821,6 @@
    "pagina": 347
   },
   {
-   "chave": "l360:713:2123",
-   "texto": "autem",
-   "outras": {
-    "vives": "autom"
-   },
-   "regra": "maioria",
-   "capitulo": 7,
-   "pagina": 348
-  },
-  {
    "chave": "l360:1368:2642",
    "texto": "gratiae",
    "outras": {
@@ -6250,30 +4831,10 @@
    "pagina": 348
   },
   {
-   "chave": "l360:2499:352",
-   "texto": "sed",
-   "outras": {
-    "vives": "',ed"
-   },
-   "regra": "maioria",
-   "capitulo": 7,
-   "pagina": 348
-  },
-  {
    "chave": "l360:1677:633",
    "texto": "haec",
    "outras": {
     "vives": "hac"
-   },
-   "regra": "maioria",
-   "capitulo": 7,
-   "pagina": 348
-  },
-  {
-   "chave": "l360:2704:633",
-   "texto": "de",
-   "outras": {
-    "vives": "be"
    },
    "regra": "maioria",
    "capitulo": 7,
@@ -6310,26 +4871,6 @@
    "pagina": 349
   },
   {
-   "chave": "l361:2076:1852",
-   "texto": "illi",
-   "outras": {
-    "vives": "ilH,"
-   },
-   "regra": "maioria",
-   "capitulo": 7,
-   "pagina": 349
-  },
-  {
-   "chave": "l362:1015:964",
-   "texto": "et",
-   "outras": {
-    "vives": "ot"
-   },
-   "regra": "maioria",
-   "capitulo": 8,
-   "pagina": 350
-  },
-  {
    "chave": "l362:1370:1326",
    "texto": "haec",
    "outras": {
@@ -6354,16 +4895,6 @@
    "texto": "coepit",
    "outras": {
     "vives": "ccepit"
-   },
-   "regra": "maioria",
-   "capitulo": 8,
-   "pagina": 351
-  },
-  {
-   "chave": "l363:1283:876",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
    },
    "regra": "maioria",
    "capitulo": 8,
@@ -6418,16 +4949,6 @@
    "regra": "maioria",
    "capitulo": 8,
    "pagina": 352
-  },
-  {
-   "chave": "l365:711:2921",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 8,
-   "pagina": 353
   },
   {
    "chave": "l366:1056:1151",
@@ -6590,16 +5111,6 @@
    "pagina": 356
   },
   {
-   "chave": "l368:1924:3202",
-   "texto": "Patre",
-   "outras": {
-    "vives": "Patro"
-   },
-   "regra": "maioria",
-   "capitulo": 8,
-   "pagina": 356
-  },
-  {
    "chave": "l369:378:2643",
    "texto": "Quae",
    "outras": {
@@ -6700,16 +5211,6 @@
    "pagina": 359
   },
   {
-   "chave": "l371:2064:1960",
-   "texto": "autem",
-   "outras": {
-    "vives": "autein"
-   },
-   "regra": "maioria",
-   "capitulo": 8,
-   "pagina": 359
-  },
-  {
    "chave": "l371:2231:2462",
    "texto": "Filium",
    "outras": {
@@ -6780,30 +5281,10 @@
    "pagina": 361
   },
   {
-   "chave": "l373:1610:1098",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 8,
-   "pagina": 361
-  },
-  {
    "chave": "l373:1835:1550",
    "texto": "alio",
    "outras": {
     "vives": "aho"
-   },
-   "regra": "maioria",
-   "capitulo": 8,
-   "pagina": 361
-  },
-  {
-   "chave": "l373:1454:3873",
-   "texto": "aliam",
-   "outras": {
-    "vives": "aUam"
    },
    "regra": "maioria",
    "capitulo": 8,
@@ -6970,26 +5451,6 @@
    "pagina": 366
   },
   {
-   "chave": "l378:2074:1261",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 9,
-   "pagina": 366
-  },
-  {
-   "chave": "l378:1581:1787",
-   "texto": "eum",
-   "outras": {
-    "vives": "oum"
-   },
-   "regra": "maioria",
-   "capitulo": 9,
-   "pagina": 366
-  },
-  {
    "chave": "l378:2516:3476",
    "texto": "haec",
    "outras": {
@@ -7014,16 +5475,6 @@
    "texto": "ille",
    "outras": {
     "vives": "ihe"
-   },
-   "regra": "maioria",
-   "capitulo": 9,
-   "pagina": 367
-  },
-  {
-   "chave": "l379:161:3158",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
    },
    "regra": "maioria",
    "capitulo": 9,
@@ -7160,16 +5611,6 @@
    "pagina": 371
   },
   {
-   "chave": "l383:1796:2922",
-   "texto": "ostendit",
-   "outras": {
-    "vives": "ostondit"
-   },
-   "regra": "maioria",
-   "capitulo": 10,
-   "pagina": 371
-  },
-  {
    "chave": "l384:2668:307",
    "texto": "es",
    "outras": {
@@ -7190,110 +5631,10 @@
    "pagina": 372
   },
   {
-   "chave": "l384:2189:2977",
-   "texto": "et",
-   "outras": {
-    "vives": "ot"
-   },
-   "regra": "maioria",
-   "capitulo": 10,
-   "pagina": 372
-  },
-  {
-   "chave": "l384:2429:3204",
-   "texto": "ergo",
-   "outras": {
-    "vives": "orgo"
-   },
-   "regra": "maioria",
-   "capitulo": 10,
-   "pagina": 372
-  },
-  {
-   "chave": "l384:1569:3495",
-   "texto": "est",
-   "outras": {
-    "vives": "ost"
-   },
-   "regra": "maioria",
-   "capitulo": 10,
-   "pagina": 372
-  },
-  {
    "chave": "l385:1015:423",
    "texto": "ipse",
    "outras": {
     "vives": "ipso"
-   },
-   "regra": "maioria",
-   "capitulo": 10,
-   "pagina": 373
-  },
-  {
-   "chave": "l385:925:940",
-   "texto": "et",
-   "outras": {
-    "vives": "ot"
-   },
-   "regra": "maioria",
-   "capitulo": 10,
-   "pagina": 373
-  },
-  {
-   "chave": "l385:555:1451",
-   "texto": "et",
-   "outras": {
-    "vives": "ot"
-   },
-   "regra": "maioria",
-   "capitulo": 10,
-   "pagina": 373
-  },
-  {
-   "chave": "l385:571:1669",
-   "texto": "Fecit",
-   "outras": {
-    "vives": "Focit"
-   },
-   "regra": "maioria",
-   "capitulo": 10,
-   "pagina": 373
-  },
-  {
-   "chave": "l385:1040:1671",
-   "texto": "ostendit",
-   "outras": {
-    "vives": "ostondit"
-   },
-   "regra": "maioria",
-   "capitulo": 10,
-   "pagina": 373
-  },
-  {
-   "chave": "l385:1043:2352",
-   "texto": "fecit",
-   "outras": {
-    "vives": "focit;"
-   },
-   "regra": "maioria",
-   "capitulo": 10,
-   "pagina": 373
-  },
-  {
-   "chave": "l385:937:3089",
-   "texto": "sed",
-   "outras": {
-    "vives": "sod"
-   },
-   "regra": "maioria",
-   "capitulo": 10,
-   "pagina": 373
-  },
-  {
-   "chave": "l385:441:3144",
-   "texto": "enim",
-   "outras": {
-    "vives": "onim"
    },
    "regra": "maioria",
    "capitulo": 10,
@@ -7330,16 +5671,6 @@
    "pagina": 373
   },
   {
-   "chave": "l386:485:297",
-   "texto": "alios",
-   "outras": {
-    "vives": "aUos"
-   },
-   "regra": "maioria",
-   "capitulo": 10,
-   "pagina": 374
-  },
-  {
    "chave": "l386:1667:2691",
    "texto": "Filium",
    "outras": {
@@ -7350,16 +5681,6 @@
    "pagina": 374
   },
   {
-   "chave": "l387:172:669",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 10,
-   "pagina": 375
-  },
-  {
    "chave": "l387:175:3555",
    "texto": "daemonium",
    "outras": {
@@ -7368,26 +5689,6 @@
    "regra": "maioria",
    "capitulo": 10,
    "pagina": 375
-  },
-  {
-   "chave": "l388:270:653",
-   "texto": "illi",
-   "outras": {
-    "vives": "ilh"
-   },
-   "regra": "maioria",
-   "capitulo": 10,
-   "pagina": 376
-  },
-  {
-   "chave": "l388:1127:1111",
-   "texto": "vobis",
-   "outras": {
-    "vives": "vodis,"
-   },
-   "regra": "maioria",
-   "capitulo": 10,
-   "pagina": 376
   },
   {
    "chave": "l388:367:1279",
@@ -7420,30 +5721,10 @@
    "pagina": 376
   },
   {
-   "chave": "l389:849:2133",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 10,
-   "pagina": 377
-  },
-  {
    "chave": "l389:1627:545",
    "texto": "Filius",
    "outras": {
     "vives": "Fihus"
-   },
-   "regra": "maioria",
-   "capitulo": 10,
-   "pagina": 377
-  },
-  {
-   "chave": "l389:2521:1911",
-   "texto": "autem",
-   "outras": {
-    "vives": "autom"
    },
    "regra": "maioria",
    "capitulo": 10,
@@ -7520,26 +5801,6 @@
    "pagina": 379
   },
   {
-   "chave": "l391:494:2624",
-   "texto": "dicere",
-   "outras": {
-    "vives": "dicore,"
-   },
-   "regra": "maioria",
-   "capitulo": 11,
-   "pagina": 379
-  },
-  {
-   "chave": "l391:1003:3305",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 11,
-   "pagina": 379
-  },
-  {
    "chave": "l391:1833:243",
    "texto": "Filius",
    "outras": {
@@ -7570,30 +5831,10 @@
    "pagina": 379
   },
   {
-   "chave": "l392:646:1709",
-   "texto": "ubi",
-   "outras": {
-    "vives": "udi"
-   },
-   "regra": "maioria",
-   "capitulo": 11,
-   "pagina": 380
-  },
-  {
    "chave": "l392:743:3600",
    "texto": "vestrae",
    "outras": {
     "vives": "vestra^;"
-   },
-   "regra": "maioria",
-   "capitulo": 11,
-   "pagina": 380
-  },
-  {
-   "chave": "l392:1703:2289",
-   "texto": "autein",
-   "outras": {
-    "vives": "autem"
    },
    "regra": "maioria",
    "capitulo": 11,
@@ -7614,16 +5855,6 @@
    "texto": "in",
    "outras": {
     "vives": "m"
-   },
-   "regra": "maioria",
-   "capitulo": 11,
-   "pagina": 381
-  },
-  {
-   "chave": "l393:827:3153",
-   "texto": "sed",
-   "outras": {
-    "vives": "sod"
    },
    "regra": "maioria",
    "capitulo": 11,
@@ -7680,50 +5911,10 @@
    "pagina": 381
   },
   {
-   "chave": "l394:1299:1666",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 11,
-   "pagina": 382
-  },
-  {
-   "chave": "l394:2097:1830",
-   "texto": "de",
-   "outras": {
-    "vives": "Be"
-   },
-   "regra": "maioria",
-   "capitulo": 11,
-   "pagina": 382
-  },
-  {
    "chave": "l395:1144:1063",
    "texto": "ad",
    "outras": {
     "vives": "adsum"
-   },
-   "regra": "maioria",
-   "capitulo": 11,
-   "pagina": 383
-  },
-  {
-   "chave": "l395:448:1573",
-   "texto": "Patre",
-   "outras": {
-    "vives": "Patro;"
-   },
-   "regra": "maioria",
-   "capitulo": 11,
-   "pagina": 383
-  },
-  {
-   "chave": "l395:555:3168",
-   "texto": "tamquam",
-   "outras": {
-    "vives": "tainquam"
    },
    "regra": "maioria",
    "capitulo": 11,
@@ -7780,16 +5971,6 @@
    "pagina": 383
   },
   {
-   "chave": "l395:2475:1755",
-   "texto": "neque",
-   "outras": {
-    "vives": "noque"
-   },
-   "regra": "maioria",
-   "capitulo": 11,
-   "pagina": 383
-  },
-  {
    "chave": "l396:1073:2234",
    "texto": "de",
    "outras": {
@@ -7840,16 +6021,6 @@
    "pagina": 386
   },
   {
-   "chave": "l398:716:1555",
-   "texto": "Ille",
-   "outras": {
-    "vives": "Dle"
-   },
-   "regra": "maioria",
-   "capitulo": 11,
-   "pagina": 386
-  },
-  {
    "chave": "l398:1282:1727",
    "texto": "Judaei",
    "outras": {
@@ -7874,16 +6045,6 @@
    "texto": "ut",
    "outras": {
     "vives": "rt"
-   },
-   "regra": "maioria",
-   "capitulo": 11,
-   "pagina": 386
-  },
-  {
-   "chave": "l398:2416:759",
-   "texto": "Hi",
-   "outras": {
-    "vives": "lli"
    },
    "regra": "maioria",
    "capitulo": 11,
@@ -8050,30 +6211,10 @@
    "pagina": 391
   },
   {
-   "chave": "l404:1139:424",
-   "texto": "in",
-   "outras": {
-    "vives": "iji"
-   },
-   "regra": "maioria",
-   "capitulo": 12,
-   "pagina": 392
-  },
-  {
    "chave": "l404:248:2236",
    "texto": "in",
    "outras": {
     "vives": "i?i"
-   },
-   "regra": "maioria",
-   "capitulo": 12,
-   "pagina": 392
-  },
-  {
-   "chave": "l404:1564:200",
-   "texto": "ah",
-   "outras": {
-    "vives": "ab"
    },
    "regra": "maioria",
    "capitulo": 12,
@@ -8230,16 +6371,6 @@
    "pagina": 396
   },
   {
-   "chave": "l408:1147:2977",
-   "texto": "alios",
-   "outras": {
-    "vives": "aUos"
-   },
-   "regra": "maioria",
-   "capitulo": 13,
-   "pagina": 396
-  },
-  {
    "chave": "l408:1871:1413",
    "texto": "Judae",
    "outras": {
@@ -8264,16 +6395,6 @@
    "texto": "haec",
    "outras": {
     "vives": "ha?c"
-   },
-   "regra": "maioria",
-   "capitulo": 13,
-   "pagina": 397
-  },
-  {
-   "chave": "l409:1989:3889",
-   "texto": "vobis",
-   "outras": {
-    "vives": "vodis,"
    },
    "regra": "maioria",
    "capitulo": 13,
@@ -8360,36 +6481,6 @@
    "pagina": 400
   },
   {
-   "chave": "l413:974:609",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 13,
-   "pagina": 401
-  },
-  {
-   "chave": "l413:761:1464",
-   "texto": "est",
-   "outras": {
-    "vives": "e^it"
-   },
-   "regra": "maioria",
-   "capitulo": 13,
-   "pagina": 401
-  },
-  {
-   "chave": "l413:1007:1854",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 13,
-   "pagina": 401
-  },
-  {
    "chave": "l413:939:3734",
    "texto": "quae",
    "outras": {
@@ -8440,16 +6531,6 @@
    "pagina": 402
   },
   {
-   "chave": "l415:164:215",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 13,
-   "pagina": 403
-  },
-  {
    "chave": "l415:1150:1573",
    "texto": "quaedam",
    "outras": {
@@ -8474,16 +6555,6 @@
    "texto": "quae",
    "outras": {
     "vives": "quai"
-   },
-   "regra": "maioria",
-   "capitulo": 13,
-   "pagina": 403
-  },
-  {
-   "chave": "l415:1636:327",
-   "texto": "lioe",
-   "outras": {
-    "vives": "hoc"
    },
    "regra": "maioria",
    "capitulo": 13,
@@ -8517,16 +6588,6 @@
    },
    "regra": "maioria",
    "capitulo": 13,
-   "pagina": 404
-  },
-  {
-   "chave": "l416:679:1876",
-   "texto": "me",
-   "outras": {
-    "vives": "nie"
-   },
-   "regra": "maioria",
-   "capitulo": 14,
    "pagina": 404
   },
   {
@@ -8610,16 +6671,6 @@
    "pagina": 406
   },
   {
-   "chave": "l419:1300:1064",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 14,
-   "pagina": 407
-  },
-  {
    "chave": "l419:566:2257",
    "texto": "ipse",
    "outras": {
@@ -8684,26 +6735,6 @@
    "texto": "hom",
    "outras": {
     "vives": "/tom."
-   },
-   "regra": "maioria",
-   "capitulo": 14,
-   "pagina": 408
-  },
-  {
-   "chave": "l420:2147:374",
-   "texto": "autem",
-   "outras": {
-    "vives": "autein"
-   },
-   "regra": "maioria",
-   "capitulo": 14,
-   "pagina": 408
-  },
-  {
-   "chave": "l420:1577:2358",
-   "texto": "alium",
-   "outras": {
-    "vives": "aUum"
    },
    "regra": "maioria",
    "capitulo": 14,
@@ -8880,36 +6911,6 @@
    "pagina": 412
   },
   {
-   "chave": "l425:1982:502",
-   "texto": "Patre",
-   "outras": {
-    "vives": "Patro."
-   },
-   "regra": "maioria",
-   "capitulo": 14,
-   "pagina": 413
-  },
-  {
-   "chave": "l425:443:1910",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 15,
-   "pagina": 413
-  },
-  {
-   "chave": "l425:1090:3798",
-   "texto": "autein",
-   "outras": {
-    "vives": "autem"
-   },
-   "regra": "maioria",
-   "capitulo": 15,
-   "pagina": 413
-  },
-  {
    "chave": "l425:2227:3793",
    "texto": "ille",
    "outras": {
@@ -8970,16 +6971,6 @@
    "pagina": 415
   },
   {
-   "chave": "l427:2410:984",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 15,
-   "pagina": 415
-  },
-  {
    "chave": "l427:1879:1452",
    "texto": "quae",
    "outras": {
@@ -9000,26 +6991,6 @@
    "pagina": 416
   },
   {
-   "chave": "l428:1002:1309",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 15,
-   "pagina": 416
-  },
-  {
-   "chave": "l428:1421:2678",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 15,
-   "pagina": 416
-  },
-  {
    "chave": "l428:934:3486",
    "texto": "quaecumque",
    "outras": {
@@ -9034,16 +7005,6 @@
    "texto": "tr",
    "outras": {
     "vives": "tract."
-   },
-   "regra": "maioria",
-   "capitulo": 15,
-   "pagina": 416
-  },
-  {
-   "chave": "l428:1746:2447",
-   "texto": "de",
-   "outras": {
-    "vives": "Be"
    },
    "regra": "maioria",
    "capitulo": 15,
@@ -9104,16 +7065,6 @@
    "texto": "quae",
    "outras": {
     "vives": "qua^,"
-   },
-   "regra": "maioria",
-   "capitulo": 15,
-   "pagina": 417
-  },
-  {
-   "chave": "l429:2515:3439",
-   "texto": "ab",
-   "outras": {
-    "vives": "ah"
    },
    "regra": "maioria",
    "capitulo": 15,
@@ -9250,26 +7201,6 @@
    "pagina": 419
   },
   {
-   "chave": "l431:1801:485",
-   "texto": "Dei",
-   "outras": {
-    "vives": "I)ei"
-   },
-   "regra": "maioria",
-   "capitulo": 15,
-   "pagina": 419
-  },
-  {
-   "chave": "l431:2350:1448",
-   "texto": "nihil",
-   "outras": {
-    "vives": "nibil"
-   },
-   "regra": "maioria",
-   "capitulo": 15,
-   "pagina": 419
-  },
-  {
    "chave": "l431:1750:2470",
    "texto": "Spiritus",
    "outras": {
@@ -9330,16 +7261,6 @@
    "pagina": 421
   },
   {
-   "chave": "l433:1223:3583",
-   "texto": "quae",
-   "outras": {
-    "vives": "qus"
-   },
-   "regra": "maioria",
-   "capitulo": 16,
-   "pagina": 421
-  },
-  {
    "chave": "l433:1469:781",
    "texto": "tristitiae",
    "outras": {
@@ -9354,16 +7275,6 @@
    "texto": "quae",
    "outras": {
     "vives": "quai"
-   },
-   "regra": "maioria",
-   "capitulo": 16,
-   "pagina": 421
-  },
-  {
-   "chave": "l433:2030:1236",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
    },
    "regra": "maioria",
    "capitulo": 16,
@@ -9480,16 +7391,6 @@
    "pagina": 423
   },
   {
-   "chave": "l435:2156:847",
-   "texto": "autem",
-   "outras": {
-    "vives": "autom"
-   },
-   "regra": "maioria",
-   "capitulo": 16,
-   "pagina": 423
-  },
-  {
    "chave": "l435:1592:1860",
    "texto": "Filius",
    "outras": {
@@ -9530,16 +7431,6 @@
    "pagina": 423
   },
   {
-   "chave": "l435:1532:3567",
-   "texto": "de",
-   "outras": {
-    "vives": "Be"
-   },
-   "regra": "maioria",
-   "capitulo": 16,
-   "pagina": 423
-  },
-  {
    "chave": "l436:251:261",
    "texto": "enim",
    "outras": {
@@ -9574,26 +7465,6 @@
    "texto": "quae",
    "outras": {
     "vives": "quai"
-   },
-   "regra": "maioria",
-   "capitulo": 16,
-   "pagina": 424
-  },
-  {
-   "chave": "l436:1405:1614",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 16,
-   "pagina": 424
-  },
-  {
-   "chave": "l436:553:1784",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
    },
    "regra": "maioria",
    "capitulo": 16,
@@ -9700,50 +7571,10 @@
    "pagina": 425
   },
   {
-   "chave": "l437:2363:677",
-   "texto": "et",
-   "outras": {
-    "vives": "ot"
-   },
-   "regra": "maioria",
-   "capitulo": 16,
-   "pagina": 425
-  },
-  {
-   "chave": "l437:2445:681",
-   "texto": "eum",
-   "outras": {
-    "vives": "oum"
-   },
-   "regra": "maioria",
-   "capitulo": 16,
-   "pagina": 425
-  },
-  {
-   "chave": "l437:2177:1461",
-   "texto": "sine",
-   "outras": {
-    "vives": "sino"
-   },
-   "regra": "maioria",
-   "capitulo": 16,
-   "pagina": 425
-  },
-  {
    "chave": "l437:1846:1687",
    "texto": "de",
    "outras": {
     "vives": "do"
-   },
-   "regra": "maioria",
-   "capitulo": 16,
-   "pagina": 425
-  },
-  {
-   "chave": "l437:2117:2994",
-   "texto": "hoc",
-   "outras": {
-    "vives": "boc"
    },
    "regra": "maioria",
    "capitulo": 16,
@@ -9800,16 +7631,6 @@
    "pagina": 426
   },
   {
-   "chave": "l438:1578:1955",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 16,
-   "pagina": 426
-  },
-  {
    "chave": "l438:2024:3436",
    "texto": "tr",
    "outras": {
@@ -9854,16 +7675,6 @@
    "texto": "A",
    "outras": {
     "vives": ".1"
-   },
-   "regra": "maioria",
-   "capitulo": 16,
-   "pagina": 427
-  },
-  {
-   "chave": "l439:1467:1783",
-   "texto": "unde",
-   "outras": {
-    "vives": "undo"
    },
    "regra": "maioria",
    "capitulo": 16,
@@ -9970,16 +7781,6 @@
    "pagina": 431
   },
   {
-   "chave": "l444:350:2072",
-   "texto": "eorum",
-   "outras": {
-    "vives": "eornm"
-   },
-   "regra": "maioria",
-   "capitulo": 17,
-   "pagina": 432
-  },
-  {
    "chave": "l444:594:2185",
    "texto": "tr",
    "outras": {
@@ -10008,56 +7809,6 @@
    "regra": "maioria",
    "capitulo": 17,
    "pagina": 432
-  },
-  {
-   "chave": "l445:1059:1438",
-   "texto": "verbum",
-   "outras": {
-    "vives": "vorbum"
-   },
-   "regra": "maioria",
-   "capitulo": 17,
-   "pagina": 433
-  },
-  {
-   "chave": "l445:1273:3140",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 17,
-   "pagina": 433
-  },
-  {
-   "chave": "l445:2260:376",
-   "texto": "neque",
-   "outras": {
-    "vives": "nequo"
-   },
-   "regra": "maioria",
-   "capitulo": 17,
-   "pagina": 433
-  },
-  {
-   "chave": "l445:1446:2969",
-   "texto": "vobis",
-   "outras": {
-    "vives": "vodis,"
-   },
-   "regra": "maioria",
-   "capitulo": 17,
-   "pagina": 433
-  },
-  {
-   "chave": "l446:942:632",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 17,
-   "pagina": 434
   },
   {
    "chave": "l446:435:1886",
@@ -10190,20 +7941,20 @@
    "pagina": 438
   },
   {
-   "chave": "l450:2493:576",
-   "texto": "in",
+   "chave": "l450:2075:1497",
+   "texto": "quae",
    "outras": {
-    "vives": "iii"
+    "vives": "qua?"
    },
    "regra": "maioria",
    "capitulo": 18,
    "pagina": 438
   },
   {
-   "chave": "l450:2075:1497",
-   "texto": "quae",
+   "chave": "l450:2701:1990",
+   "texto": "ille",
    "outras": {
-    "vives": "qua?"
+    "vives": "iUe"
    },
    "regra": "maioria",
    "capitulo": 18,
@@ -10290,40 +8041,10 @@
    "pagina": 440
   },
   {
-   "chave": "l452:2194:2459",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 18,
-   "pagina": 440
-  },
-  {
    "chave": "l453:932:790",
    "texto": "quae",
    "outras": {
     "vives": "quai"
-   },
-   "regra": "maioria",
-   "capitulo": 18,
-   "pagina": 441
-  },
-  {
-   "chave": "l453:585:1914",
-   "texto": "nibil",
-   "outras": {
-    "vives": "nihil"
-   },
-   "regra": "maioria",
-   "capitulo": 18,
-   "pagina": 441
-  },
-  {
-   "chave": "l453:1663:3463",
-   "texto": "quem",
-   "outras": {
-    "vives": "([uem"
    },
    "regra": "maioria",
    "capitulo": 18,
@@ -10420,16 +8141,6 @@
    "pagina": 445
   },
   {
-   "chave": "l457:2372:3575",
-   "texto": "et",
-   "outras": {
-    "vives": "ot"
-   },
-   "regra": "maioria",
-   "capitulo": 19,
-   "pagina": 445
-  },
-  {
    "chave": "l458:563:358",
    "texto": "quae",
    "outras": {
@@ -10450,16 +8161,6 @@
    "pagina": 446
   },
   {
-   "chave": "l458:1867:2576",
-   "texto": "de",
-   "outras": {
-    "vives": "Be"
-   },
-   "regra": "maioria",
-   "capitulo": 19,
-   "pagina": 446
-  },
-  {
    "chave": "l458:2218:3328",
    "texto": "quae",
    "outras": {
@@ -10468,26 +8169,6 @@
    "regra": "maioria",
    "capitulo": 19,
    "pagina": 446
-  },
-  {
-   "chave": "l459:960:1530",
-   "texto": "alios",
-   "outras": {
-    "vives": "aUos"
-   },
-   "regra": "maioria",
-   "capitulo": 19,
-   "pagina": 447
-  },
-  {
-   "chave": "l459:460:1588",
-   "texto": "alios",
-   "outras": {
-    "vives": "aUos"
-   },
-   "regra": "maioria",
-   "capitulo": 19,
-   "pagina": 447
   },
   {
    "chave": "l459:279:1985",
@@ -10504,16 +8185,6 @@
    "texto": "Jesus",
    "outras": {
     "vives": "Jesua"
-   },
-   "regra": "maioria",
-   "capitulo": 19,
-   "pagina": 447
-  },
-  {
-   "chave": "l459:566:2157",
-   "texto": "In",
-   "outras": {
-    "vives": "Iii"
    },
    "regra": "maioria",
    "capitulo": 19,
@@ -10548,16 +8219,6 @@
    "regra": "maioria",
    "capitulo": 19,
    "pagina": 448
-  },
-  {
-   "chave": "l461:276:1965",
-   "texto": "Matthaeus",
-   "outras": {
-    "vives": "OATENA"
-   },
-   "regra": "maioria",
-   "capitulo": 19,
-   "pagina": 449
   },
   {
    "chave": "l461:265:2486",
@@ -10598,36 +8259,6 @@
    "regra": "maioria",
    "capitulo": 19,
    "pagina": 449
-  },
-  {
-   "chave": "l461:1569:3277",
-   "texto": "quippe",
-   "outras": {
-    "vives": "quippo"
-   },
-   "regra": "maioria",
-   "capitulo": 19,
-   "pagina": 449
-  },
-  {
-   "chave": "l462:2058:3206",
-   "texto": "Et",
-   "outras": {
-    "vives": "Eit"
-   },
-   "regra": "maioria",
-   "capitulo": 19,
-   "pagina": 450
-  },
-  {
-   "chave": "l463:146:823",
-   "texto": "unde",
-   "outras": {
-    "vives": "undo"
-   },
-   "regra": "maioria",
-   "capitulo": 19,
-   "pagina": 451
   },
   {
    "chave": "l463:1044:2091",
@@ -10904,26 +8535,6 @@
    "texto": "vitae",
    "outras": {
     "vives": "vita?"
-   },
-   "regra": "maioria",
-   "capitulo": 21,
-   "pagina": 461
-  },
-  {
-   "chave": "l473:1649:253",
-   "texto": "in",
-   "outras": {
-    "vives": "iii"
-   },
-   "regra": "maioria",
-   "capitulo": 21,
-   "pagina": 461
-  },
-  {
-   "chave": "l473:2013:1453",
-   "texto": "terrena",
-   "outras": {
-    "vives": "torrena"
    },
    "regra": "maioria",
    "capitulo": 21,
@@ -11565,7 +9176,7 @@
   },
   {
    "chave": "l377:168:1514",
-   "texto": "Eh",
+   "texto": "H",
    "capitulo": null,
    "pagina": 365
   },
@@ -11679,7 +9290,7 @@
   },
   {
    "chave": "l377:1566:1525",
-   "texto": "oum",
+   "texto": "hom",
    "capitulo": null,
    "pagina": 365
   },
@@ -12470,12 +10081,6 @@
    "pagina": 372
   },
   {
-   "chave": "l402:1552:1264",
-   "texto": "ti",
-   "capitulo": null,
-   "pagina": 390
-  },
-  {
    "chave": "l413:1462:1694",
    "texto": "nem,",
    "capitulo": null,
@@ -12522,12 +10127,6 @@
    "texto": "num",
    "capitulo": null,
    "pagina": 460
-  },
-  {
-   "chave": "l473:1453:938",
-   "texto": "to",
-   "capitulo": null,
-   "pagina": 461
   }
  ]
 }

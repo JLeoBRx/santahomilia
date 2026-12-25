@@ -1,0 +1,29 @@
+# Decisões tomadas na imagem de Parma (tomo 12), uma por palavra. chave: l<imagem>:<x>:<y> da palavra no OCR novo
+# (a imagem n é a página impressa n − 12). leitura: a palavra como fica no texto; a pontuação vem da base, menos
+# quando a leitura traz sinais (vale como está escrita) ou começa por «=» (vale exatamente o que vem depois); «=»
+# sozinho mantém a leitura da base; «∅» tira a palavra. base: o que a decisão segue. nota: o que a imagem mostra,
+# quando diverge da leitura. Três leituras (OCR novo e OCR do archive.org de Parma, OCR de Vivès): as palavras
+# em que divergem, ou que nenhuma regra decide, vêm para cá (INVENTARIO-ETAPA0.md, seção 8).
+chave	leitura	base	nota
+l269:984:1517	PRAEFATIO	imagem	título em letras espaçadas
+l269:2303:1858	=	imagem	
+l269:2392:1855	6,	imagem	
+l269:2452:1857	1.	imagem	o 1 de Parma, com o traço do alto, sai «4» no OCR novo; Isa. 6, 1 é o versículo da epígrafe
+l269:260:2043	Glossa.	imagem	nome em versalete, seguido da chamada «(1)» da nota do editor, tirada como as outras notas
+l269:1178:2038	illustratus	imagem	palavra dividida no fim da linha («illustra-»)
+l269:2232:2323	informandos	imagem	
+l269:2287:2390	prosecutos,	imagem	
+l269:2144:2504	narrantem.	imagem	ponto, não vírgula, depois da palavra (como está em Parma)
+l269:2570:2608	uberius	imagem	palavra dividida no fim da linha («ube-»)
+l269:1596:2664	conscribentem,	imagem	
+l269:2171:2721	praedicationemque	imagem	
+l269:1988:3119	nubila	imagem	
+l270:1119:325	replebant	imagem	itálico; o OCR lê o «t» final como «!»
+l270:536:378	dicit,	imagem	
+l270:781:380	1:	imagem	
+l270:381:492	gratiae	imagem	itálico
+l270:740:890	perfectionibus	imagem	
+l270:2496:219	sacramentis	imagem	o «s» final sai acima da linha, no fim da linha
+l270:2569:276	fidelibus	imagem	o «s» final sai acima da linha, no fim da linha
+l270:2171:389	indisciplinatus	imagem	
+l270:726:776	ab	imagem	os dois OCRs do archive.org (Parma e Vivès) leem «ah»

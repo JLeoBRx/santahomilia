@@ -221,6 +221,11 @@ def lexico(leituras):
                 (w in base or not any(v in base and conts['vives'][v] + novo[v] > 3 * (c + novo[w])
                                       for v in vizinhos_de_ocr(w)))}
         lex.update(vulg)
+        # e, fora da Vulgata, as formas a uma troca de OCR de palavra vinte vezes mais frequente: erros que os OCRs de
+        # Vivès e de Turim também repetem («autein», «boc», «dietum», «nibil»; «ah» por «ab»), que vão à imagem
+        vs = set(vulg)
+        lex -= {w for w in lex - vs if len(w) >= 2 and
+                any(v in lex and freq[v] > 20 * max(freq[w], 1) for v in vizinhos_de_ocr(w))}
         arquivo = collections.Counter()
         with open(os.path.join(L.F, 'parma-archive.txt'), encoding='utf-8') as f:
             arquivo.update(L.normalizar(w) for w in re.findall(r'[A-Za-zæœÆŒ]+', re.sub(r'-\s*\n\s*', '', f.read())))
@@ -485,6 +490,15 @@ def votar(base, outras, lex, freq, decisoes):
                 kp = next(k for k in ('parma-tesseract', 'parma-archive') if conhecida(leit[k], lex))
                 if conhecida(leit['vives'], lex) and outra_palavra_de_vives(leit[kp], leit['vives']):
                     motivo_duvida = 'Parma e Vivès diferem'  # duas palavras latinas: decide a imagem de Parma
+                elif conhecida(leit['vives'], lex) and leit['vives']['n'] in SEGURAS and \
+                        freq[leit['vives']['n']] > 3 * freq[leit[kp]['n']] and \
+                        not re.search(r'[^\w.,;:()]', leit['vives']['txt']) and \
+                        leve(leit[kp]['nucleo']).replace('ae', 'a') != leve(leit['vives']['nucleo']) and \
+                        explicada_por_ocr(leve(leit[kp]['nucleo']), leve(leit['vives']['nucleo'])):
+                    # (não o «æ» de Vivès lido «a^», «a?», «a»»: «gratiae» contra «gratia^»)
+                    # a troca de OCR pode ser dos dois OCRs de Parma (a mesma imagem, a mesma letra): quando a forma de
+                    # Vivès é muito mais frequente («ab» contra o «ah» de Parma), a imagem decide
+                    motivo_duvida = 'Parma lê palavra rara onde Vivès lê a comum'
                 else:
                     regra = 'maioria'
             elif conhecida(leit['vives'], lex):
@@ -735,7 +749,7 @@ def votar(base, outras, lex, freq, decisoes):
             # de Parma e o de Vivès erram muitas vezes do mesmo modo
             motivo = 'a uma troca de OCR de palavra conhecida'
         elif TRES_LEITURAS and not conhecida({'n': n}, lex) and \
-                sum(1 for q in [L.normalizar(t['bruto'])] + vt if q == n) < 2:
+                sum(1 for q in [L.normalizar(t['bruto'])] + [outras[k][j]['n'] for k, j in al.items()] if q == n) < 2:
             # João: fora do léxico, e menos de duas leituras trazem exatamente a forma escolhida («educalionem»,
             # consenso das letras de três leituras diferentes)
             motivo = 'palavra fora do léxico sem duas leituras iguais'
@@ -1335,7 +1349,9 @@ def recortes(capitulo, saida=None, por_folha=36):
         t.paste(r, (46, 2))
         ImageDraw.Draw(t).text((2, r.height // 2 - 6), str(k), fill=(0, 0, 200))
         (tiras_num if e_num else tiras).append(t)
-        print(f'{k}\t{chave}\tp.{n - LIVRO["deslocamento"]}\t{motivo}\t{prop}\t' + ' | '.join(f'{a[:2]}={b}' for a, b in leit.items()))
+        sigla = {'parma-tesseract': 'pt', 'parma-archive': 'pa', 'vives': 'vi', 'turim': 'tu'}
+        print(f'{k}\t{chave}\tp.{n - LIVRO["deslocamento"]}\t{motivo}\t{prop}\t' +
+              ' | '.join(f'{sigla.get(a, a[:2])}={b}' for a, b in leit.items()))
     pre = LIVRO['prefixo']
     folhas += montar(tiras_num, por_folha, 3, os.path.join(saida, f'{pre}{capitulo:02}-num'))
     folhas += montar(tiras, por_folha, 2, os.path.join(saida, f'{pre}{capitulo:02}'))
