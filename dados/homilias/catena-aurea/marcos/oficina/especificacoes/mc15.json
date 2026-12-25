@@ -1,0 +1,66 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "secao 1 ligacao 1",
+   "latim": "Tv es rex",
+   "traducao": "Tu és o rei",
+   "nota": "«Tv» lido «Tu»; nenhuma testemunha foi achada com esta forma; não conferi na imagem; ver G."
+  },
+  {
+   "bloco": "secao 2 trecho 10",
+   "latim": "Judoei mortem",
+   "traducao": "os judeus … a morte",
+   "nota": "«Judoei» lido «Judaei»; só o Tesseract traz «Judoei»; não conferi na imagem; ver G."
+  },
+  {
+   "bloco": "secao 2 trecho 3",
+   "latim": "Christum autem interest sententiae",
+   "traducao": "Cristo; interessa, porém, ao sentido",
+   "nota": "o latim traz «Christum autem interest» sem «Nihil» e sem ponto; Vivès e Tesseract trazem «Christum. Nihil autem interest»; traduzi a forma de Parma ao pé da letra; ver G."
+  },
+  {
+   "bloco": "secao 2 ligacao 3",
+   "latim": "dimisit illi Barabbam",
+   "traducao": "soltou-lhe Barrabás",
+   "nota": "a ligação traz «illi» (singular, concorda com «populo»); o Evangelho traz «illis»; traduzi cada forma como está; ver G."
+  },
+  {
+   "bloco": "secao 2 evangelho",
+   "latim": "At illis magis clamabant",
+   "traducao": "Eles, porém, gritavam ainda mais",
+   "nota": "D5, certo: «illis» → «illi» (nominativo, os judeus); só o Tesseract foi achado com a frase, e traz «illis»; não conferi na imagem."
+  },
+  {
+   "bloco": "secao 3 trecho 3",
+   "latim": "et est rubra quaedam purpuram cocco simillima",
+   "traducao": "é uma certa púrpura vermelha muito semelhante ao escarlate",
+   "nota": "D5, certo: «purpuram» → «purpura» (concorda com «quaedam»); Arquivo e Tesseract trazem «purpuram»; não conferi na imagem."
+  },
+  {
+   "bloco": "secao 3 trecho 7",
+   "latim": "Item ea exutus in fine scandalizante",
+   "traducao": "Do mesmo modo, despido dela no fim, escandalizando-se ela",
+   "nota": "construção obscura; ver G."
+  }
+ ],
+ "erros_de_parma": [
+  {
+   "chave": "l445:425:3573",
+   "bloco": "secao 2 evangelho",
+   "parma": "illis",
+   "le": "illi",
+   "traducao": "gritavam ainda mais",
+   "nota": "«illis» → «illi» (D5, certo): «Eles, porém, gritavam ainda mais: Crucifica-o. Pilatos, porém, querendo satisfazer o povo»; só o Tesseract foi achado com a frase."
+  },
+  {
+   "chave": "l447:526:2807",
+   "bloco": "secao 3 trecho 3",
+   "parma": "purpuram",
+   "le": "purpura",
+   "traducao": "certa púrpura vermelha",
+   "nota": "«purpuram» → «purpura» (D5, certo): «é uma certa púrpura vermelha muito semelhante ao escarlate»; Arquivo e Tesseract trazem «purpuram»."
+  }
+ ],
+ "exames": {}
+}

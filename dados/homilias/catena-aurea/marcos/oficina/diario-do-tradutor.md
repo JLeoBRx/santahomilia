@@ -5779,3 +5779,188 @@ Entregue para revisão.
 - Muitas linhas do log dizem «grep específico não feito; ver E»: o grep de precedente só foi feito para os termos listados na parte E.
 
 Entregue para revisão.
+
+## mc15 — capítulo 15 (ciclo 5)
+
+### A. Ficha
+
+- capítulo 15, Parma p. 429–436; 8 seções (Mc 15,1-5; 15,6-15; 15,16-20; 15,20-28; 15,29-32; 15,33-37; 15,38-41; 15,42-47); 115 blocos de texto: 8 Evangelhos, 90 trechos e 17 ligações.
+- Entrega em partes, com @parcial: a primeira parte vai até a seção 3 (Mc 15,1-20); a entrega final traz as oito seções na ordem.
+- Latim de trabalho como está depois da tarefa 1-07; os erros de impressão de Parma do capítulo estão em revisao/erros-de-parma.tsv (D5) e são registrados na especificação e no log.
+- Regras aplicadas: as lições do piloto, do ciclo 1, do mc02, do ciclo 2, do ciclo 3 e do ciclo 4; os textos fechados de mc00 a mc14 em portugues/ serviram de precedente.
+- O Oxford 1841–45 (inglês) não foi consultado; nenhuma tradução moderna foi consultada.
+
+### B. Log, seção a seção
+
+#### Seção 1 (Mc 15,1-5)
+
+- mc15-s1-01 | vocabulário | LA: «vincientes Jesum, duxerunt et tradiderunt Pilato» | PT: «atando Jesus, levaram-no e entregaram-no a Pilatos» | particípio «vincientes» (nominativo, os sumos sacerdotes) → gerúndio; «Pilato» (dativo) → «a Pilatos». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s1-02 | vocabulário | LA: «quem adjudicassent morti, ligatum judici traderent» | PT: «o que tivessem condenado à morte, entregavam atado ao juiz» | «quem» (acusativo, objeto de «adjudicassent») é o preso; «ligatum» concorda com ele; «judici» é dativo. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s1-03 | vocabulário | LA: «Tu dicis» | PT: «Tu o dizes» | «dicis» → «dizes»; o «o» é exigido pelo português; o grep de «Tu o dizes» em portugues/ não achou precedente. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s1-04 | vocabulário | LA: «Pilato nihil aliud criminis interrogante nisi utrum rex Judaeorum sit» | PT: «Não interrogando Pilatos nenhum outro crime senão se é rei dos judeus» | ablativo absoluto («Pilato … interrogante»): sujeito Pilatos, objeto «nihil aliud criminis» (nada de outro crime); «utrum … sit» → «se é». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s1-05 | vocabulário | LA: «nec falso quidem invenire potuerint quod objicerent Salvatori» | PT: «nem sequer falsamente puderam achar o que objetar ao Salvador» | «potuerint» é o sujeito «os judeus»; «quod objicerent» é relativa (o que objetar); «Salvatori» é dativo. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s1-06 | vocabulário | LA: «sermo ejus calumniae non pateret» | PT: «o seu discurso não ficasse exposto à calúnia» | «sermo» → «discurso» (lição do ciclo 1); «calumniae» é dativo; «pateret» → «ficasse exposto». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s1-07 | vocabulário | LA: «Dubiam enim responsionem emisit» | PT: «Emitiu, com efeito, uma resposta duvidosa» | «enim» → «com efeito»; sujeito: Jesus (o do trecho anterior), objeto «responsionem»; a ordem foi reordenada para o português. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s1-08 | vocabulário | LA: «Et nota, quod Pilato, qui invitus fert sententiam, aliqua in parte responderit» | PT: «E nota que a Pilatos, que contra a vontade profere a sentença, respondeu em alguma parte» | «Pilato» é dativo (a quem respondeu); «qui invitus fert» é relativa de Pilatos; «responderit» é o verbo da completiva (sujeito: Jesus). | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s1-09 | vocabulário | LA: «sacerdotibus autem et principibus respondere noluerit» | PT: «aos sacerdotes e príncipes, porém, não quis responder» | «noluerit» → «não quis»; sujeito Jesus. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s1-10 | vocabulário | LA: «indignosque sermone suo judicaverit» | PT: «e julgou-os indignos do seu discurso» | «indignos» é o objeto (os sacerdotes e príncipes); «sermone suo» ablativo de «indignos». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s1-11 | vocabulário | LA: «Lucas etiam ista crimina quae falso objecerunt aperuit» | PT: «Lucas também revelou aqueles crimes que falsamente objetaram» | «quae» é o objeto de «objecerunt» (sujeito implícito: os judeus); o sujeito de «aperuit» é Lucas. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s1-12 | vocabulário | LA: «Ethnicus quidem est qui condemnat Jesum» | PT: «É pagão, de fato, quem condena Jesus» | «quidem» → «de fato» (lição 1 do mc02); «ethnicus» → «pagão». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s1-13 | vocabulário | LA: «ne crimen diluens dimitteretur a praeside» | PT: «para que, desfazendo o crime, não fosse dispensado pelo governador» | «diluens» (particípio) tem por sujeito Jesus; «a praeside» → «pelo governador» (portugues/: «governador» já usado para «praeses»). | precedente: portugues/ («governador», 5 ocorrências) | confiança: média
+- mc15-s1-14 | vocabulário | LA: «legis doctor» | PT: «doutor da lei» | «legis doctor» → «doutor da lei»; o trecho fala de Pilatos, e não da Lei de Moisés, por isso «lei» com minúscula; sem precedente em portugues/ para «doutor da lei». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s1-15 | vocabulário | LA: «responsione sua eorum accusationes infringere» | PT: «desfazer com a sua resposta as acusações deles» | «infringere» → «desfazer»; «eorum accusationes» é o objeto. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s1-16 | leitura pelo sentido | LA: «Tv es rex» | PT: «Tu és o rei» | «Tv» lido «Tu»; nenhuma testemunha foi achada com esta forma; não conferi na imagem; ver G. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s1-17 | indicação | LA: «(Marc. 15, circ. princ. Comm.)» | PT: «Mc 15, perto do início do Comentário» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Mc 15, perto do início do Comentário" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc15-s1-18 | indicação | LA: «(ibid.).» | PT: «no mesmo lugar» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: mc01 (conferido: grep -n "no mesmo lugar" portugues/mc01.txt → linha 57) | confiança: média
+- mc15-s1-19 | indicação | LA: «(super Tu es rex Judaeorum?).» | PT: «sobre: Tu és o rei dos judeus?» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Tu és o rei dos judeus?" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc15-s1-20 | indicação | LA: «(par. a princ. Comment. in cap. 15).» | PT: «pouco depois do início do Comentário ao cap. 15» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "pouco depois do início do Comentário ao cap. 15" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc15-s1-21 | indicação | LA: «de cons. Evang. (lib. 3, cap. 8, a med.).» | PT: «Harmonia dos evangelistas, liv. 3, cap. 8, a partir do meio» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Harmonia dos evangelistas, liv. 3, cap. 8, a partir do meio" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc15-s1-22 | indicação | LA: «(super Rursus Pilatus).» | PT: «sobre: De novo, Pilatos» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: De novo, Pilatos" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc15-s1-23 | indicação | LA: «(non procul a princ. Comm.).» | PT: «não longe do início do Comentário» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: mc11 (conferido: grep -n "não longe do início do Comentário" portugues/mc11.txt → linha 68) | confiança: média
+
+#### Seção 2 (Mc 15,6-15)
+
+- mc15-s2-01 | vocabulário | LA: «seditiosis» | PT: «sediciosos» | «seditiosis» → «sediciosos». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s2-02 | vocabulário | LA: «Quid enim mali fecit» | PT: «Que mal, com efeito, fez» | «enim» → «com efeito». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s2-03 | vocabulário | LA: «Pilatus autem volens populo satisfacere» | PT: «Pilatos, porém, querendo satisfazer o povo» | «satisfacere» com dativo («populo») → «satisfazer o povo» (regência portuguesa, lição 5 do mc02). | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s2-04 | vocabulário | LA: «flagellis caesum» | PT: «flagelado» | «caesum» (acusativo, concorda com «Jesum») → «flagelado». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s2-05 | vocabulário | LA: «Quod quidem solitus erat facere ut gratiam populi captaret» | PT: «O que, de fato, costumava fazer para captar o favor do povo» | «quod» é objeto de «facere» (o que fazia); «captaret» → «para captar»; «quidem» → «de fato». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s2-06 | vocabulário | LA: «Hierosolymam confluebat» | PT: «afluía a Jerusalém» | «Hierosolymam» (acusativo de direção) → «a Jerusalém» (portugues/ usa «Jerusalém»). | precedente: portugues/ («Jerusalém», 59 ocorrências) | confiança: alta
+- mc15-s2-07 | vocabulário | LA: «enormitas culpae latronis» | PT: «a enormidade da culpa do ladrão» | «latronis» → «do ladrão»; «enormitas» → «enormidade». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s2-08 | vocabulário | LA: «Nulla quaestio est quod Matthaeus tacet» | PT: «Não há dúvida de que Mateus cala» | «Nulla quaestio est» → «Não há dúvida»; «quod tacet» é a completiva. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s2-09 | vocabulário | LA: «quandoquidem in eorum responsione satis et ipse ostendit quem sibi dimitti voluerint» | PT: «visto que na resposta deles ele mesmo mostra bastante a quem queriam que se lhes soltasse» | «quem … dimitti voluerint» é interrogativa indireta; «ipse» é Marcos. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s2-10 | vocabulário | LA: «Haeret Judaeis usque hodie sua petitio» | PT: «Aos judeus fica até hoje o seu pedido» | «haeret» → «fica»; «Judaeis» é dativo. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s2-11 | vocabulário | LA: «data sibi optione pro Jesu latronem, pro Salvatore interfectorem elegerunt» | PT: «dada a opção, escolheram um ladrão em lugar de Jesus, um assassino em lugar do Salvador» | ablativo absoluto («data … optione»); «sibi» é dativo; «pro Jesu» → «em lugar de Jesus». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s2-12 | vocabulário | LA: «libertatem, corpus et animam nunquam receperint» | PT: «nunca recuperaram a liberdade, o corpo e a alma» | o sujeito é «os judeus»; «receperint» → «recuperaram». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s2-13 | vocabulário | LA: «Vide autem Judaeorum pravitatem, et Pilati commensurationem» | PT: «Vê, porém, a perversidade dos judeus, e a moderação de Pilatos» | «commensuratio» → «moderação»; sem precedente em portugues/. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s2-14 | vocabulário | LA: «hic tentat humiliter ab illo praejudicio eruere Jesum» | PT: «este tenta com humildade livrar Jesus daquele pré-julgamento» | «hic» é Pilatos; «illo praejudicio» é o pré-julgamento dos judeus. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s2-15 | vocabulário | LA: «Hic duo hirci adsunt» | PT: «Aqui há dois bodes» | «hirci» → «bodes» (portugues/ tem «bode»). | precedente: portugues/ («bode», 2 ocorrências) | confiança: média
+- mc15-s2-16 | vocabulário | LA: «apompaeos, idest emissarius» | PT: «apompaeos, isto é, emissário» | «apompaeos» fica em grego transliterado, como o latim; «emissarius» → «emissário». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s2-17 | vocabulário | LA: «in desertum inferni absolutus dimittitur» | PT: «é solto e despedido ao deserto do inferno» | «absolutus dimittitur» → «é solto e despedido». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s2-18 | vocabulário | LA: «in tartarum praecipitatur» | PT: «é precipitada no tártaro» | «tartarum» → «tártaro»; sem precedente em portugues/. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s2-19 | vocabulário | LA: «ut satiati poenis ac opprobriis ejus, Judoei mortem ultra sitire desisterent» | PT: «para que, saciados com as penas e opróbrios dele, os judeus deixassem de ter sede da morte» | «Judoei» lido «Judaei»; «sitire» → «ter sede». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s2-20 | leitura pelo sentido | LA: «Judoei mortem» | PT: «os judeus … a morte» | «Judoei» lido «Judaei»; só o Tesseract traz «Judoei»; não conferi na imagem; ver G. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s2-21 | leitura pelo sentido | LA: «Christum autem interest sententiae» | PT: «Cristo; interessa, porém, ao sentido» | o latim traz «Christum autem interest» sem «Nihil» e sem ponto; Vivès e Tesseract trazem «Christum. Nihil autem interest»; traduzi a forma de Parma ao pé da letra; ver G. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s2-22 | leitura pelo sentido | LA: «dimisit illi Barabbam» | PT: «soltou-lhe Barrabás» | a ligação traz «illi» (singular, concorda com «populo»); o Evangelho traz «illis»; traduzi cada forma como está; ver G. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s2-23 | leitura pelo sentido | LA: «At illis magis clamabant» | PT: «Eles, porém, gritavam ainda mais» | D5, certo: «illis» → «illi» (nominativo, os judeus); só o Tesseract foi achado com a frase, e traz «illis»; não conferi na imagem. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s2-24 | indicação | LA: «(super Quid vultis ut faciam?).» | PT: «sobre: Que quereis que eu faça?» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Que quereis que eu faça?" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc15-s2-25 | indicação | LA: «de cons. Evang. (lib. 3, cap. 8).» | PT: «Harmonia dos evangelistas, liv. 3, cap. 8» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Harmonia dos evangelistas, liv. 3, cap. 8" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc15-s2-26 | indicação | LA: «(super Pontifices concitaverunt turbam)» | PT: «sobre: Os pontífices incitaram a multidão» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Os pontífices incitaram a multidão" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc15-s2-27 | indicação | LA: «de conc. Evang. (lib. 3, cap. 8).» | PT: «Harmonia dos evangelistas, liv. 3, cap. 8» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Harmonia dos evangelistas, liv. 3, cap. 8" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc15-s2-28 | indicação | LA: «(non remote a princip Comment.).» | PT: «não longe do início do Comentário» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: mc11 (conferido: grep -n "não longe do início do Comentário" portugues/mc11.txt → linha 68) | confiança: média
+- mc15-s2-29 | indicação | LA: «(super At illi magis clamabant).» | PT: «sobre: Eles, porém, gritavam ainda mais» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Eles, porém, gritavam ainda mais" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc15-s2-30 | indicação | LA: «(super Volens turbae satisfacere).» | PT: «sobre: Querendo satisfazer a multidão» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Querendo satisfazer a multidão" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc15-s2-31 | indicação | LA: «(super Pilatus tradidit Jesum flagellatum).» | PT: «sobre: Pilatos entregou Jesus flagelado» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Pilatos entregou Jesus flagelado" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+
+#### Seção 3 (Mc 15,16-20)
+
+- mc15-s3-01 | vocabulário | LA: «in atrium praetorii» | PT: «ao átrio do pretório» | «praetorii» → «pretório»; sem precedente em portugues/. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s3-02 | vocabulário | LA: «convocant totam cohortem» | PT: «convocam toda a coorte» | «cohortem» → «coorte»; sem precedente em portugues/. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s3-03 | vocabulário | LA: «induunt eum purpura» | PT: «vestem-no de púrpura» | «purpura» (ablativo) → «de púrpura»; sem precedente em portugues/. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s3-04 | vocabulário | LA: «plectentes spineam coronam» | PT: «põem-lhe, entrelaçando, uma coroa de espinhos» | «plectentes» (particípio, sujeito os soldados) → «entrelaçando». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s3-05 | vocabulário | LA: «arundine» | PT: «com uma cana» | «arundine» (ablativo de instrumento) → «com uma cana»; o trecho de Beda diz «calamum» → «caniço» (portugues/ tem «caniço»). | precedente: portugues/ («caniço», 1 ocorrência) | confiança: média
+- mc15-s3-06 | vocabulário | LA: «Chlamydem coccineam circumdederunt ei» | PT: «Puseram-lhe em volta uma clâmide escarlate» | «chlamys» → «clâmide»; «coccineam» → «escarlate»; sem precedente em portugues/. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s3-07 | vocabulário | LA: «Pro sceptro autem regali dant calamum» | PT: «Em lugar de cetro régio dão um caniço» | «sceptro» → «cetro»; «calamum» → «caniço». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s3-08 | vocabulário | LA: «diademate» | PT: «diadema» | «diadema» → «diadema». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s3-09 | vocabulário | LA: «vulneribus ejus sumus sanati» | PT: «pelas suas feridas fomos sanados» | «vulneribus» (ablativo de causa) → «pelas feridas». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s3-10 | vocabulário | LA: «gentili Ecclesia, quae de scopulis collecta est» | PT: «da Igreja gentia, que foi colhida dos rochedos» | «gentili» → «gentia»; «scopulis» → «rochedos». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s3-11 | vocabulário | LA: «Induamus et nos purpuram stolam regalem» | PT: «Vistamos também nós a púrpura, estola régia» | «stolam regalem» é aposto de «purpuram»; «Induamus» → «Vistamos» (exortativo). | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s3-12 | vocabulário | LA: «suppeditantes peccatum» | PT: «pisando o pecado» | «suppeditantes» → «pisando». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s3-13 | vocabulário | LA: «uncti» | PT: «ungidos» | «uncti» → «ungidos». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s3-14 | vocabulário | LA: «vita arcta» | PT: «vida estreita» | «arcta» → «estreita». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s3-15 | vocabulário | LA: «Spuunt in faciem ejus qui gratiae praesentiam verbis execrandis respuunt» | PT: «Cospem no rosto dele os que repelem com palavras execrandas a presença da graça» | «qui … respuunt» é o sujeito («os que»); «execrandis» é gerundivo → «execrandas». | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s3-16 | vocabulário | LA: «Sicut autem Caiphas nescius dixit» | PT: «Assim como Caifás, sem saber, disse» | «nescius» concorda com Caifás. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s3-17 | leitura pelo sentido | LA: «et est rubra quaedam purpuram cocco simillima» | PT: «é uma certa púrpura vermelha muito semelhante ao escarlate» | D5, certo: «purpuram» → «purpura» (concorda com «quaedam»); Arquivo e Tesseract trazem «purpuram»; não conferi na imagem. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s3-18 | leitura pelo sentido | LA: «Item ea exutus in fine scandalizante» | PT: «Do mesmo modo, despido dela no fim, escandalizando-se ela» | construção obscura; ver G. | precedente: nenhum (grep específico não feito; ver E) | confiança: média
+- mc15-s3-19 | indicação | LA: «(super Milites introduxerunt eum).» | PT: «sobre: Os soldados o introduziram» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Os soldados o introduziram" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc15-s3-20 | indicação | LA: «(super Convocant cohortem).» | PT: «sobre: Convocam a coorte» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Convocam a coorte" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc15-s3-21 | indicação | LA: «de cons. Evang. (lib. 3, cap. 9).» | PT: «Harmonia dos evangelistas, liv. 3, cap. 9» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Harmonia dos evangelistas, liv. 3, cap. 9" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc15-s3-22 | indicação | LA: «(super Induunt eum purpura).» | PT: «sobre: Vestem-no de púrpura» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Vestem-no de púrpura" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc15-s3-23 | indicação | LA: «(super Imponunt ei spineam coronam).» | PT: «sobre: Põem-lhe uma coroa de espinhos» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Põem-lhe uma coroa de espinhos" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc15-s3-24 | indicação | LA: «de conc. Evang. (lib. 3, cap. 9).» | PT: «Harmonia dos evangelistas, liv. 3, cap. 9» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "Harmonia dos evangelistas, liv. 3, cap. 9" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+- mc15-s3-25 | indicação | LA: «(ibidem).» | PT: «no mesmo lugar» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: mc01 (conferido: grep -n "no mesmo lugar" portugues/mc01.txt → linha 57) | confiança: média
+- mc15-s3-26 | indicação | LA: «(super Percutiebant caput ejus).» | PT: «sobre: Feriam-lhe a cabeça» | indicação traduzida pela tabela do ofício e pelos precedentes dos capítulos anteriores; nada foi acrescentado. | precedente: nenhum (conferido: grep -n "sobre: Feriam-lhe a cabeça" em portugues/ e oficina/rascunhos/ → nenhum achado) | confiança: média
+
+### C. Segunda leitura
+
+- Seção 1: 24 frases no latim, 24 na tradução.
+- Seção 2: 36 frases no latim, 36 na tradução.
+- Seção 3: 24 frases no latim, 24 na tradução.
+- Reli todos os blocos ao lado do latim, depois do rascunho completo. Nada foi omitido nem acrescentado; cada bloco tem o mesmo número de linhas.
+- Mudanças da segunda leitura: nenhuma além das já registradas no rascunho; as indicações foram conferidas uma a uma no cabeçalho de cada bloco e as ligações curtas foram relidas palavra por palavra ao lado do Evangelho (lição 3 do ciclo 4).
+
+### D. Medida e avisos
+
+```
+== mc15: 36 blocos de texto; erros 0; avisos 0
+```
+
+
+### E. Precedentes conferidos
+
+- grep -n "Pilatos" nos capítulos mc00 a mc14 → achado em portugues/mc10.txt linha 244
+- grep -n "Barrabás" nos capítulos mc00 a mc14 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "pretório" nos capítulos mc00 a mc14 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "coorte" nos capítulos mc00 a mc14 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "púrpura" nos capítulos mc00 a mc14 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "coroa de espinhos" nos capítulos mc00 a mc14 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "clâmide" nos capítulos mc00 a mc14 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "cetro" nos capítulos mc00 a mc14 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "diadema" nos capítulos mc00 a mc14 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "tártaro" nos capítulos mc00 a mc14 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- grep -n "caniço" nos capítulos mc00 a mc14 → achado em portugues/mc04.txt linha 206
+- grep -n "bode" nos capítulos mc00 a mc14 → achado em portugues/mc11.txt linha 179
+- grep -n "Caifás" nos capítulos mc00 a mc14 → achado em portugues/mc14.txt linha 495
+- grep -n "Jerusalém" nos capítulos mc00 a mc14 → achado em portugues/mc01.txt linha 61
+- grep -n "governador" nos capítulos mc00 a mc14 → achado em portugues/mc13.txt linha 53
+- grep -n "pagão" nos capítulos mc00 a mc14 → achado em portugues/mc14.txt linha 559
+- grep -n "estola" nos capítulos mc00 a mc14 → achado em portugues/mc11.txt linha 99
+- grep -n "flagelado" nos capítulos mc00 a mc14 → achado em portugues/mc08.txt linha 262
+- grep -n "sediciosos" nos capítulos mc00 a mc14 → nenhum achado nos capítulos anteriores (portugues/ e oficina/rascunhos/)
+- Testemunhas de fontes/ (Arquivo, Vivès, Turim, Tesseract), só por texto e sem as imagens, consultadas para as formas suspeitas das seções 1 a 3: «Tv es rex Judaeorum» (nenhuma testemunha foi achada), «Judoei mortem» (Tesseract), «Item ea exutus in fine scandalizante» (nenhuma testemunha foi achada), «Quaeri potest quae verba» (Arquivo e Tesseract), «autem interest sententiae» (Vivès e Tesseract, com «Nihil»), «et est rubra quaedam purpuram» (Arquivo e Tesseract), «At illis magis clamabant» (Tesseract), «Sicut autem Caiphas nescius» (Arquivo e Turim), «de conc. Evang.» (Arquivo, Vivès, Turim e Tesseract, em outros capítulos). As outras frases das seções 1 a 3 não foram pesquisadas nas testemunhas.
+- Para as formas de indicação e os termos com «nenhum achado», não há precedente nos capítulos já traduzidos; ficam registrados em G quando são escolha minha.
+- Bíblia: nenhuma referência foi conferida contra um texto bíblico; as fontes de Parma as dão e a tradução as transcreve.
+- O Oxford 1841–45 (inglês) não foi consultado. Nenhuma tradução moderna foi consultada.
+
+### F. Para o diário oficial
+
+Capítulo 15 da Catena Aurea sobre Marcos (Parma, p. 429–436), parte 1 (seções 1 a 3): Jesus diante de Pilatos (Mc 15,1-5), Barrabás e a condenação (15,6-15) e a coroação de espinhos (15,16-20). Os trechos são de Beda, Teofilato, Agostinho, Jerônimo e a Glosa.
+
+Leituras pelo sentido (com o que cada testemunha traz):
+- «Tv» (S1, ligação): nenhuma testemunha foi achada; lido «Tu».
+- «Judoei» (S2, Beda): Tesseract; lido «Judaei».
+- «illis» (S2, Evangelho): Tesseract; D5, lido «illi».
+- «purpuram» (S3, Agostinho): Arquivo e Tesseract; D5, lido «purpura».
+
+Pontuação: «Christum autem interest» (S2, Agostinho) fica sem o ponto, porque a palavra seguinte é minúscula; as vírgulas entre sujeito e verbo ficaram fora.
+
+### G. Perguntas ao revisor
+
+- mc15-G-01 | secao 1 ligacao 1: «Tv es rex Judaeorum?» — «Tv» lido «Tu». Nenhuma testemunha foi achada com esta frase (Arquivo, Vivès, Turim e Tesseract: não achado); não conferi na imagem. Traduzi «Tu és o rei dos judeus?» (a mesma frase do Evangelho).
+- mc15-G-02 | secao 1 trecho 5 (Beda, sobre: Tu és o rei dos judeus?): «Tu dicis» → «Tu o dizes». O português exige o «o»; o grep em portugues/ não achou precedente de «Tu o dizes». Alternativa: «Tu o dizes» é a forma corrente; «Dizes tu» seria mais literal.
+- mc15-G-03 | secao 1 trecho 6 (Beda, sobre: De novo, Pilatos): «Ethnicus quidem est qui condemnat Jesum» — «Ethnicus» → «pagão» (gentio é «gentes»); «quidem» → «de fato» (lição 1 do mc02). Alternativa: «gentio».
+- mc15-G-04 | secao 1 trecho 7 (Teofilato, não longe do início do Comentário): «cum legis doctor esset» → «sendo doutor da lei». O trecho fala de Pilatos e não da Lei de Moisés, por isso «lei» com minúscula (lição 2 do ciclo 1). Sem precedente em portugues/ para «doutor da lei». Alternativa: «jurisperito».
+- mc15-G-05 | secao 2 ligação 3: o latim da ligação traz «dimisit illi Barabbam» (singular), e o Evangelho traz «dimisit illis» (plural). Traduzi cada forma como está: «soltou-lhe Barrabás» na ligação e «soltou-lhes Barrabás» no Evangelho. Pergunta: «illi» é erro de impressão para «illis»? Não conferi na imagem; as testemunhas não foram pesquisadas nesta frase.
+- mc15-G-06 | secao 2 trecho 3 (Agostinho, Harmonia dos evangelistas, liv. 3, cap. 8): o latim traz «idest Christum autem interest sententiae quod hic tacuit Marcus de Barabba»: falta a palavra «Nihil» e o ponto depois de «Christum». Vivès («Christum. Nihil autem interest sententiae») e Tesseract («Christum.Nihil autem interest sententiae») trazem «Nihil»; Arquivo e Turim: não achado nesta frase. Não acrescentei a palavra: traduzi a forma de Parma ao pé da letra, «isto é, Cristo; interessa, porém, ao sentido que aqui Marcos tenha calado sobre Barrabás», que diz o contrário do que o argumento pede («nada importa»). Não conferi na imagem. Alternativa, se o revisor repuser «Nihil»: «Nada importa, porém, ao sentido que aqui Marcos tenha calado sobre Barrabás».
+- mc15-G-07 | secao 2 trecho 3 (Agostinho): «Nulla quaestio est quod Matthaeus tacet» → «Não há dúvida de que Mateus cala»; alternativa literal: «Não há questão em que Mateus cala». Escolhi «dúvida» pelo sentido da frase; sem precedente em portugues/.
+- mc15-G-08 | secao 2 trecho 5 e secao 3 trecho 6 (Agostinho): a indicação latina traz «de conc. Evang.» (e não «de cons. Evang.» da tabela). Traduzi «Harmonia dos evangelistas», como a tabela dá para «de cons. Evang.». Arquivo, Vivès, Turim e Tesseract trazem «de conc. Evang.» em outros capítulos (busca por texto); não conferi na imagem. Pergunta: «conc.» é erro de impressão ou leitura do OCR?
+- mc15-G-09 | secao 2 trecho 6 (Teofilato): «Pilati commensurationem» → «moderação de Pilatos»; sem precedente em portugues/. Alternativa: «proporção».
+- mc15-G-10 | secao 2 trecho 9 (Jerônimo, sem indicação): «pars diaboli, qui est magister eorum quod sonat Barabbas, effrenata in tartarum praecipitatur» — sujeito «a parte do diabo» (pars), que «effrenata» qualifica; «qui est magister eorum» retoma «diaboli» («que é o mestre deles»); «quod sonat Barabbas» é relativa neutra («o que soa Barrabás»). Traduzi «A parte do diabo, que é o mestre deles, o que soa Barrabás, desenfreada é precipitada no tártaro», sem vírgula depois de «desenfreada». «apompaeos» fica em grego transliterado; «tartarum» → «tártaro» (sem precedente em portugues/).
+- mc15-G-11 | secao 2 trecho 10 (Beda, sobre: Pilatos entregou Jesus flagelado): «ut satiati poenis ac opprobriis ejus, Judoei mortem ultra sitire desisterent» — «Judoei» lido «Judaei». Só o Tesseract traz «Judoei» (a frase também está no Arquivo e no Vivès, com leitura que o OCR não resolve nesta palavra); não conferi na imagem. Traduzi «os judeus».
+- mc15-G-12 | secao 3 trecho 3 (Agostinho, Harmonia dos evangelistas, liv. 3, cap. 9): «et est rubra quaedam purpuram cocco simillima» — D5, certo: «purpuram» → «purpura» (nominativo, concorda com «quaedam»). Arquivo e Tesseract trazem «purpuram»; Vivès e Turim: não achado nesta frase; não conferi na imagem. Traduzi a leitura certa: «é uma certa púrpura vermelha muito semelhante ao escarlate».
+- mc15-G-13 | secao 2 evangelho: «At illis magis clamabant» — D5, certo: «illis» → «illi» (nominativo: os judeus). Só o Tesseract foi achado com a frase, e traz «illis» (Arquivo, Vivès e Turim: não achado); não conferi na imagem. Traduzi «Eles, porém, gritavam ainda mais», que traduz «illi».
+- mc15-G-14 | secao 3 trecho 7 (Jerônimo, sobre: Vestem-no de púrpura): «Item ea exutus in fine scandalizante, Judaica rursum induitur plebe» — construção: «ea exutus» é Jesus «despido dela» (ablativo, a púrpura = Igreja gentia); «in fine scandalizante» é um ablativo absoluto sem sujeito expresso (concordaria com «ea», a Igreja gentia, ou com o fim dos tempos); «Judaica plebe» é ablativo de «induitur» (veste-se do povo judeu). Traduzi «despido dela no fim, escandalizando-se ela, veste-se de novo do povo judeu», com «ela» = a Igreja gentia. Nenhuma testemunha foi achada com esta frase. Alternativa: «escandalizando-se o fim».
+- mc15-G-15 | secao 3 trecho 9 (Teofilato, no mesmo lugar): «Christiani namque dicimur, idest uncti, sicut et tunc reges uncti dicebantur» — «uncti» → «ungidos»; o trocadilho «cristão/ungido» fica na própria palavra «cristãos».
+- mc15-G-16 | secao 3 trecho 10 (Beda): «Et quia per arundinem scriptura solet confici» → «E porque a escritura costuma fazer-se com cana»; «scriptura» aqui é o ato de escrever (a cana é o instrumento de escrever), por isso «escritura» com minúscula, e não «a Escritura». Alternativa: «a escrita».
+- mc15-G-17 | indicações das seções 1 a 3: «circ. princ. Comm.» → «perto do início do Comentário» (tabela: «circa princ.»; a abreviatura «circ.» e o «Comm.» não estão na tabela, e o grep em portugues/ não foi refeito para a forma completa); «par. a princ. Comment. in cap. 15» → «pouco depois do início do Comentário ao cap. 15»; «non procul a princ. Comm.» e «non remote a princip Comment.» → «não longe do início do Comentário»; «a med.» → «a partir do meio». Todas seguem a tabela de TRADUCAO.md, com «Comm.» e «Comment.» lidos «Comentário».
+- mc15-G-18 | Referências bíblicas das seções 1 a 3 (Sl 27, Lc 23, Mt 27, Jr 12, Jo 19, Mt 27, Rm 11, Jo 11): ficam como a edição dá; não foram conferidas contra um texto bíblico.
+
+### H. Entrega
+
+- `medir-rascunho mc15`: 0 erros e 0 avisos.
+- `verificar-espec mc15`: 0 problemas (7 dúvidas, 2 erros de Parma, 0 mudanças da segunda leitura, 0 exames).
+- `verificar-diario mc15`: 0 citações fora dos textos (80 linhas de log).
+- Testes: `node --test "ferramentas/testes/*.test.mjs"` → 876 aprovados, 0 falhas.
+- Só escrevi em `oficina/` (rascunhos/mc15.txt, especificacoes/mc15.json e este diário). Não toquei em latim/, fontes/, portugues/, revisao/, revisao-traducao/ nem nos documentos do projeto.
+- Commit de entrega: ver a mensagem do commit «Catena 2-03 (oficina): mc15 entregue (ciclo 5)».
+Entregue para revisão.
