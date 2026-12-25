@@ -202,7 +202,7 @@ Cada linha foi recalculada pelo script a partir do índice das leituras; uma cor
 | sd11 | Jo 6,1-15 | Sexta-feira da 2ª semana da Páscoa (`PAS-2-sexta`) | Evangelho: Jo 6,1-15 | Jo 6,1-15 (15) | 100% | 100% | (a) ao menos 90% do trecho comentado é lido no dia | plena: aceita |
 | sd11 | Jo 6,1-15 | 17º Domingo do Tempo Comum, Ano B (`TC-17-domingo-B`) | Evangelho: Jo 6,1-15 | Jo 6,1-15 (15) | 100% | 100% | (a) ao menos 90% do trecho comentado é lido no dia | plena: aceita |
 | sd12 | Jo 8,46-59 | Quinta-feira da 5ª semana da Quaresma (`QUA-5-quinta`) | Evangelho: Jo 8,51-59 | Jo 8,51-59 (9) | 64% | 100% | (b) ao menos 90% da leitura do dia está no trecho comentado, e ela tem 5 versículos ou mais | plena: aceita |
-| sd13 | Mt 21,1-9 | ramos-A (`ramos-A`) | Evangelho: Mt 21,1-11 | Mt 21,1-9 (9) | 100% | 82% | (a) ao menos 90% do trecho comentado é lido no dia | plena: aceita |
+| sd13 | Mt 21,1-9 | ramos-A (`ramos-A`) | Evangelho: Mt 21,1-11 (o arquivo traz mais 1) | Mt 21,1-9 (9) | 100% | 82% | (a) ao menos 90% do trecho comentado é lido no dia | plena: aceita |
 | sd14 | Jo 13,4-8 | ceiadosenhor (`ceiadosenhor`) | Evangelho: Jo 13,1-15 (o arquivo traz mais 1) | Jo 13,4-8 (5) | 100% | 33% | (a) ao menos 90% do trecho comentado é lido no dia | plena: aceita |
 | sd15 | Mc 16,1-7 | Vigília Pascal, Ano B (`vigilia-pascal-B`) | Evangelho: Mc 16,1-7 | Mc 16,1-7 (7) | 100% | 100% | (a) ao menos 90% do trecho comentado é lido no dia | plena: aceita |
 | sd17 | Jo 20,19-31 | 2º Domingo da Páscoa, Ano A (`divinamisericordia-A`) | Evangelho: Jo 20,19-31 | Jo 20,19-31 (13) | 100% | 100% | (a) ao menos 90% do trecho comentado é lido no dia | plena: aceita |

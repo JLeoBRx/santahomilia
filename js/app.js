@@ -131,7 +131,7 @@ function blocoLeituras(res, chaveAtual) {
   const lista = (g) => `<dl class="lista-leituras">${g.map(([secao, ref]) => `<div><dt>${esc(secao)}</dt><dd>${esc(ref || 'referência não indicada')}</dd></div>`).join('')}</dl>`;
   const corpo = !conjuntos ? `<div class="lacuna">${ICONE_INFO}<span>As referências das leituras deste dia não estão no nosso índice.</span></div>`
     : conjuntos.length === 1 ? lista(conjuntos[0])
-      : `<p class="nota-leituras">Há mais de um conjunto de leituras para este dia (por exemplo, missa da vigília e missa do dia, ou leituras à escolha). Confira na CNBB qual se usa em cada missa.</p>
+      : `<p class="nota-leituras">Há mais de um conjunto de leituras para este dia (por exemplo, missa da vigília e missa do dia, leituras à escolha, ou, no Domingo de Ramos, o Evangelho da procissão e a missa). Confira na CNBB qual se usa em cada missa.</p>
         ${conjuntos.map((g, i) => `<p class="conjunto-titulo">Conjunto ${i + 1}</p>${lista(g)}`).join('')}`;
   return `<section class="bloco-indicacoes" id="leituras">
     <h3 class="secao">Leituras da Missa</h3>

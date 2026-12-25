@@ -1050,8 +1050,8 @@
         "Quarta-feira da 7ª semana do Tempo Comum, Ano I",
         "Quarta-feira da 7ª semana do Tempo Comum, Ano II",
         "26º Domingo do Tempo Comum, Ano B",
-        "Quinta-feira da 7ª semana do Tempo Comum, Ano II",
-        "Quinta-feira da 7ª semana do Tempo Comum, Ano I"
+        "Quinta-feira da 7ª semana do Tempo Comum, Ano I",
+        "Quinta-feira da 7ª semana do Tempo Comum, Ano II"
        ]
       },
       {
@@ -1070,8 +1070,8 @@
        "trechos": 23,
        "dias": [
         "26º Domingo do Tempo Comum, Ano B",
-        "Quinta-feira da 7ª semana do Tempo Comum, Ano II",
-        "Quinta-feira da 7ª semana do Tempo Comum, Ano I"
+        "Quinta-feira da 7ª semana do Tempo Comum, Ano I",
+        "Quinta-feira da 7ª semana do Tempo Comum, Ano II"
        ]
       }
      ],
@@ -1241,7 +1241,9 @@
         "Ambrósio"
        ],
        "trechos": 33,
-       "dias": []
+       "dias": [
+        "Domingo de Ramos, Ano B"
+       ]
       },
       {
        "n": 2,
@@ -1557,7 +1559,9 @@
         "Teofilato"
        ],
        "trechos": 7,
-       "dias": []
+       "dias": [
+        "Domingo de Ramos, Ano B"
+       ]
       },
       {
        "n": 2,
@@ -1571,7 +1575,9 @@
         "Orígenes"
        ],
        "trechos": 17,
-       "dias": []
+       "dias": [
+        "Domingo de Ramos, Ano B"
+       ]
       },
       {
        "n": 3,
@@ -1584,7 +1590,9 @@
         "Teofilato"
        ],
        "trechos": 9,
-       "dias": []
+       "dias": [
+        "Domingo de Ramos, Ano B"
+       ]
       },
       {
        "n": 4,
@@ -1599,8 +1607,8 @@
        ],
        "trechos": 15,
        "dias": [
-        "Corpo e Sangue de Cristo, Ano B",
-        "Domingo de Ramos, Ano B"
+        "Domingo de Ramos, Ano B",
+        "Corpo e Sangue de Cristo, Ano B"
        ]
       },
       {
@@ -1614,7 +1622,9 @@
         "Jerônimo"
        ],
        "trechos": 12,
-       "dias": []
+       "dias": [
+        "Domingo de Ramos, Ano B"
+       ]
       },
       {
        "n": 6,
@@ -1629,8 +1639,8 @@
        ],
        "trechos": 18,
        "dias": [
-        "Corpo e Sangue de Cristo, Ano B",
-        "Domingo de Ramos, Ano B"
+        "Domingo de Ramos, Ano B",
+        "Corpo e Sangue de Cristo, Ano B"
        ]
       },
       {
@@ -1646,8 +1656,8 @@
        ],
        "trechos": 19,
        "dias": [
-        "Corpo e Sangue de Cristo, Ano B",
-        "Domingo de Ramos, Ano B"
+        "Domingo de Ramos, Ano B",
+        "Corpo e Sangue de Cristo, Ano B"
        ]
       },
       {
@@ -1662,7 +1672,9 @@
         "Agostinho"
        ],
        "trechos": 18,
-       "dias": []
+       "dias": [
+        "Domingo de Ramos, Ano B"
+       ]
       },
       {
        "n": 9,
@@ -1675,7 +1687,9 @@
         "Gregório"
        ],
        "trechos": 15,
-       "dias": []
+       "dias": [
+        "Domingo de Ramos, Ano B"
+       ]
       },
       {
        "n": 10,
@@ -1688,7 +1702,9 @@
         "Teofilato"
        ],
        "trechos": 10,
-       "dias": []
+       "dias": [
+        "Domingo de Ramos, Ano B"
+       ]
       },
       {
        "n": 11,
@@ -1702,7 +1718,9 @@
         "Leão Papa"
        ],
        "trechos": 16,
-       "dias": []
+       "dias": [
+        "Domingo de Ramos, Ano B"
+       ]
       },
       {
        "n": 12,
@@ -1715,7 +1733,9 @@
         "Teofilato"
        ],
        "trechos": 11,
-       "dias": []
+       "dias": [
+        "Domingo de Ramos, Ano B"
+       ]
       }
      ],
      "partes": []
@@ -1735,7 +1755,9 @@
         "Agostinho"
        ],
        "trechos": 7,
-       "dias": []
+       "dias": [
+        "Domingo de Ramos, Ano B"
+       ]
       },
       {
        "n": 2,
@@ -1749,7 +1771,9 @@
         "Jerônimo"
        ],
        "trechos": 10,
-       "dias": []
+       "dias": [
+        "Domingo de Ramos, Ano B"
+       ]
       },
       {
        "n": 3,
@@ -1762,7 +1786,9 @@
         "Jerônimo"
        ],
        "trechos": 10,
-       "dias": []
+       "dias": [
+        "Domingo de Ramos, Ano B"
+       ]
       },
       {
        "n": 4,
@@ -1776,7 +1802,9 @@
         "Agostinho"
        ],
        "trechos": 25,
-       "dias": []
+       "dias": [
+        "Domingo de Ramos, Ano B"
+       ]
       },
       {
        "n": 5,
@@ -1789,7 +1817,9 @@
         "Agostinho"
        ],
        "trechos": 6,
-       "dias": []
+       "dias": [
+        "Domingo de Ramos, Ano B"
+       ]
       },
       {
        "n": 6,
@@ -1802,7 +1832,9 @@
         "Jerônimo"
        ],
        "trechos": 11,
-       "dias": []
+       "dias": [
+        "Domingo de Ramos, Ano B"
+       ]
       },
       {
        "n": 7,
@@ -1817,7 +1849,9 @@
         "Orígenes"
        ],
        "trechos": 10,
-       "dias": []
+       "dias": [
+        "Domingo de Ramos, Ano B"
+       ]
       },
       {
        "n": 8,
@@ -1830,7 +1864,9 @@
         "Teofilato"
        ],
        "trechos": 11,
-       "dias": []
+       "dias": [
+        "Domingo de Ramos, Ano B"
+       ]
       }
      ],
      "partes": []
@@ -2737,23 +2773,6 @@
     "26º Domingo do Tempo Comum, Ano B"
    ]
   },
-  "Mc 9,41-43.45-56.47-50": {
-   "livro": "marcos",
-   "secoes": [
-    [
-     9,
-     5
-    ],
-    [
-     9,
-     6
-    ]
-   ],
-   "alem": true,
-   "dias": [
-    "Quinta-feira da 7ª semana do Tempo Comum, Ano II"
-   ]
-  },
   "Mc 9,41-50": {
    "livro": "marcos",
    "secoes": [
@@ -2768,7 +2787,8 @@
    ],
    "alem": true,
    "dias": [
-    "Quinta-feira da 7ª semana do Tempo Comum, Ano I"
+    "Quinta-feira da 7ª semana do Tempo Comum, Ano I",
+    "Quinta-feira da 7ª semana do Tempo Comum, Ano II"
    ]
   },
   "Mc 10,1-12": {
@@ -2913,6 +2933,19 @@
     "30º Domingo do Tempo Comum, Ano B",
     "Quinta-feira da 8ª semana do Tempo Comum, Ano I",
     "Quinta-feira da 8ª semana do Tempo Comum, Ano II"
+   ]
+  },
+  "Mc 11,1-10": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     11,
+     1
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Domingo de Ramos, Ano B"
    ]
   },
   "Mc 11,11-26": {
@@ -3076,6 +3109,95 @@
     "1º Domingo do Advento, Ano B"
    ]
   },
+  "Mc 14,1-15,47": {
+   "livro": "marcos",
+   "secoes": [
+    [
+     14,
+     1
+    ],
+    [
+     14,
+     2
+    ],
+    [
+     14,
+     3
+    ],
+    [
+     14,
+     4
+    ],
+    [
+     14,
+     5
+    ],
+    [
+     14,
+     6
+    ],
+    [
+     14,
+     7
+    ],
+    [
+     14,
+     8
+    ],
+    [
+     14,
+     9
+    ],
+    [
+     14,
+     10
+    ],
+    [
+     14,
+     11
+    ],
+    [
+     14,
+     12
+    ],
+    [
+     15,
+     1
+    ],
+    [
+     15,
+     2
+    ],
+    [
+     15,
+     3
+    ],
+    [
+     15,
+     4
+    ],
+    [
+     15,
+     5
+    ],
+    [
+     15,
+     6
+    ],
+    [
+     15,
+     7
+    ],
+    [
+     15,
+     8
+    ]
+   ],
+   "alem": false,
+   "dias": [
+    "Domingo de Ramos, Ano B"
+   ]
+  },
   "Mc 14,12-16.22-26": {
    "livro": "marcos",
    "secoes": [
@@ -3094,8 +3216,7 @@
    ],
    "alem": true,
    "dias": [
-    "Corpo e Sangue de Cristo, Ano B",
-    "Domingo de Ramos, Ano B"
+    "Corpo e Sangue de Cristo, Ano B"
    ]
   },
   "Mc 16,1-7": {

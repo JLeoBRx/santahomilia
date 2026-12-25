@@ -373,7 +373,8 @@
       "A correspondência segue o índice das leituras do site tal como está. Nele, o Domingo de Ramos do Ano B (ramos-B) traz as leituras de Corpus Christi B (Ex 24; Hb 9; Mc 14,12-16.22-26), sem a Paixão nem o Evangelho da procissão, e Ramos A e C estão incompletos; a quinta-feira da 7ª semana do Tempo Comum, Ano II, traz «Mc 9,41-43.45-56.47-50», erro de digitação. A Catena mostra o que o índice indica; a correção do índice das leituras é outra tarefa e cabe ao responsável.",
       "22 das 105 seções não são lidas em nenhum dia do índice das leituras (quase todas da Paixão, que o índice não traz) e ficam só no catálogo."
      ],
-     "aprovacao": "«Aprovar e publicar», resposta do responsável, em 25/12/2026 (UTC), à pergunta «Aprova a prévia de Marcos e autoriza publicar (merge em main)?»."
+     "aprovacao": "«Aprovar e publicar», resposta do responsável, em 25/12/2026 (UTC), à pergunta «Aprova a prévia de Marcos e autoriza publicar (merge em main)?».",
+     "nota_posterior": "Em 25/12/2026, a pedido do responsável («poderia analisar, especialmente online, e corrigir?»), o índice das leituras do site foi corrigido no Domingo de Ramos (A, B e C) e na quinta-feira da 7ª semana do Tempo Comum, Ano II, com as fontes registradas em dados/leituras/indice.json («corrigidas»). Com isso, o segundo limite acima deixou de valer: o Domingo de Ramos do Ano B mostra a Catena do Evangelho da procissão (Mc 11,1-10) e da Paixão (Mc 14,1-15,47). O terceiro limite mudou: em vez de 22, só 4 das 105 seções ficam sem dia (Mc 13,1-20, que não é lido na Missa). O índice da Catena foi gerado de novo; nenhum texto da Catena mudou. Os limites acima ficam como foram escritos, para o histórico."
     },
     {
      "id": "3-02",
@@ -391,7 +392,7 @@
      ]
     }
    ],
-   "pendente_do_responsavel": "Decidir se o índice das leituras do site deve ser corrigido no Domingo de Ramos (A, B e C) e na quinta-feira da 7ª semana do Tempo Comum, Ano II (ver os limites da tarefa 3-01; é outra tarefa, fora da Catena). Depois de Marcos, pela D7, João começa pela Etapa 0 (levantamento), com autorização do responsável."
+   "pendente_do_responsavel": "Depois de Marcos, pela D7, João começa pela Etapa 0 (levantamento), com autorização do responsável."
   }
  },
  "observacoes_fora_do_escopo": [
@@ -399,13 +400,15 @@
    "id": "O1",
    "assunto": "Leituras do Domingo de Ramos no índice das leituras do site",
    "observacao": "Em dados/leituras/indice.json, a chave ramos-B traz as leituras de Corpus Christi do ano B (Ex 24,3-8; Hb 9,11-15; Mc 14,12-16.22-26), e as chaves ramos-A e ramos-C trazem só o Evangelho da procissão, o salmo e a segunda leitura, sem a Paixão. Por isso as seções da Paixão de Marcos (Mc 14–15) e Mc 11,1-10 não caem em nenhum dia. Não foi corrigido: fica para decisão do responsável.",
-   "estado": "registrada; não corrigida"
+   "estado": "corrigida em 25/12/2026, a pedido do responsável",
+   "correcao": "Ver dados/leituras/indice.json, «corrigidas», e a nota_posterior da tarefa 3-01: ramos-A, ramos-B e ramos-C têm agora o Evangelho da procissão e a missa com a Paixão."
   },
   {
    "id": "O2",
    "assunto": "Referência de TC-7-quinta-II",
    "observacao": "Em dados/leituras/indice.json, a chave TC-7-quinta-II traz «Mc 9,41-43.45-56.47-50»; Marcos 9 tem 50 versículos, e a referência parece ser Mc 9,41-50. Não foi corrigido: fica para decisão do responsável.",
-   "estado": "registrada; não corrigida"
+   "estado": "corrigida em 25/12/2026, a pedido do responsável",
+   "correcao": "Ver dados/leituras/indice.json, «corrigidas», e a nota_posterior da tarefa 3-01: TC-7-quinta-II lê Mc 9,41-50, como o Ano I."
   }
  ]
 }

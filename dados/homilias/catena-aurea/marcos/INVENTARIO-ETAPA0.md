@@ -82,6 +82,10 @@ corresponde a Mc 9,1-9 na Vulgata (seções 1 e 2 do capítulo 9).
   correção (não é deste trabalho). Uma segunda observação, O2, registra a
   referência «Mc 9,41-43.45-56.47-50» de `TC-7-quinta-II`.
 
+  *Nota posterior (25/12/2026):* o responsável pediu a correção, e as duas
+  observações foram corrigidas no índice das leituras, com as fontes
+  registradas lá. Agora só as 4 seções de Mc 13,1-20 ficam sem dia.
+
 ## 5. Autores citados
 
 Contagem aproximada das atribuições no OCR de Vivès, cujos nomes são os mais
