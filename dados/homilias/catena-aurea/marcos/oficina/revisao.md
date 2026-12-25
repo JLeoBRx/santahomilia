@@ -110,9 +110,15 @@ responsável. As palavras são as do latim de trabalho (sem o cabeçalho).
 4. **Precedentes antes de escolher.** «gentio» (mc10), «jumentinho» (mc11), «em alta voz» (mc01, mc05) e as indicações da tabela («a med.» → «a partir do meio») já estavam fixados; o grep em `portugues/` e na tabela de TRADUCAO.md vem antes da escolha (R-mc15-02, 26, 28, 30; R-mc16-14).
 5. **A citação do Evangelho dentro do comentário.** Quando um autor cita o Evangelho do capítulo, compare a citação com o Evangelho: «Qui vero crediderit, condemnabitur», sem «non» nas três edições, é a citação de Mc 16,16 (D5; R-mc16-18). As perguntas deste ciclo sobre palavras perdidas («Galilaeam», «Nihil») foram bem postas: a imagem as resolveu, e nada foi inventado.
 
+## Lições do fecho da Etapa 2 (valem para os próximos livros)
+
+1. **O glossário se confere em cada ciclo, palavra latina por palavra latina.** O fecho achou 26 lugares em que «commemorare» era «recordar», «lembrar» ou «narrar», 7 em que «dilectio» era «amor» e 26 ocorrências da Lei de Moisés com minúscula (quase todas em mc10 e mc14), embora a regra estivesse escrita desde o ciclo 1. Na revisão de cada ciclo, procure no latim do lote cada palavra do glossário e veja o português de todas as ocorrências, e não só das que a leitura encontra.
+2. **A vírgula da fórmula fixa também é a fórmula.** «Ou então,» estava sem a vírgula em 70 trechos de 124, e as revisões não a cobraram. Para João, a verificação automática deve avisar das fórmulas do começo do trecho («Ou então,», «Segue-se:», «por isso se segue»), como faz com «Segue-se».
+3. **O Evangelho segue o glossário à letra; o comentário, pelo sentido, com registro.** «protinus», «continuo» e «statim» no Evangelho e na sua repetição são «imediatamente», «sem demora» e «logo»; no comentário, «logo» por «continuo» ficou onde o diário registrou o motivo (mc01, seção 10, trecho 6). Uma escolha diferente do glossário sem registro no diário é correção; com registro, é escolha, e fica.
+
 ## Próxima tarefa
 
-**Fecho da Etapa 2 de Marcos: aguarda a autorização do responsável.** Os cinco ciclos de tradução estão revistos, fechados e aprovados (o ciclo 5 em 25/12/2026, «Aprovar ciclo 5»): os 17 textos de Marcos (o prólogo, `mc00`, e os 16 capítulos) estão em `portugues/`, com conferência em `revisao-traducao/` (0 erros) e entrada no diário oficial. Pelo plano aprovado (D7), o fecho da Etapa 2 harmoniza os 17 textos (fórmulas fixas, vocabulário e indicações; por exemplo, as seis de «por isso segue-se» nas seções 1 a 4 do piloto, mc01, que ficaram como foram aprovadas), e depois vêm a Etapa 3 (o cartão da Catena no site, D2) e a publicação; cada passo pede autorização própria. Depois de Marcos, João, pelo mesmo processo (D7).
+**Etapa 3 de Marcos: aguarda a autorização do responsável.** A Etapa 2 está fechada (tarefa 2-04, 25/12/2026): os 17 textos de Marcos estão em `portugues/`, uniformizados e com a conferência refeita (0 erros); o relatório é `RELATORIO-ETAPA2.md`. A Etapa 3 põe a Catena no site, num cartão separado (D2), e a publicação pede autorização própria. Depois de Marcos, João, pelo mesmo processo (D7).
 
 ## Revisões
 
@@ -1228,3 +1234,14 @@ A proposta: (1) corrigir as dezesseis no latim (`revisao/palavras-repostas.json`
 - R-mc16-22 (secao 4 trecho 5): «sobre: aquilo, Cooperando o Senhor» → «sobre o passo: Cooperando o Senhor». G-26: «super illud» como «immediate ante illud» → «imediatamente antes do passo».
 
 **Para o responsável.** Nada pendente de decisão neste ciclo além da aprovação: as correções do latim seguiram a regra D6 e estão relatadas acima; nenhuma muda uma decisão do responsável. A falta de «non» comum às três edições entrou na tabela D5 com a nota própria («erro de impressão de Parma, comum às três edições»), porque a citação é do próprio Evangelho do capítulo. Com este ciclo acabam os lotes de tradução de Marcos; o fecho da Etapa 2 (a harmonização dos 17 textos) e a Etapa 3 (o site) pedem autorização própria.
+
+### Fecho da Etapa 2 — uniformização dos 17 textos (tarefa 2-04), 2026-12-25
+
+**Autorização.** «Autorizar fecho Etapa 2», resposta do responsável em 25/12/2026, à proposta: uniformizar os 17 textos só onde a regra já foi decidida; o que não tiver regra volta ao responsável; relatório, registro, testes e commit.
+
+**Como.** Varredura dos 17 textos, bloco a bloco ao lado do latim: as fórmulas fixas, o glossário palavra latina por palavra latina, os autores (D3), as indicações (a mesma indicação latina com a mesma forma portuguesa) e os precedentes das lições. Autores e indicações já estavam uniformes. Cada desvio foi lido no contexto e comparado com o diário: o que tinha motivo registrado ficou; o resto foi corrigido.
+
+**Resultado.** 141 mudanças em 15 capítulos (`H-mcNN-NN`): 6 de «por isso se segue» (as do piloto), 71 de «Ou então,», 23 da Lei com maiúscula (26 ocorrências), 26 de «mencionar», 7 de «dileção», 7 dos advérbios do Evangelho e 1 de «declarar». Aplicadas com `aplicar-revisao` sobre a tradução conferida; a conferência de cada capítulo foi refeita (`registrar`, com a tarefa e a data do fechamento do capítulo e a lista «fecho_da_etapa_2»), e `conferir` dá 17 capítulos, 0 erros. A lista completa, com o antes e o depois, e o que ficou como estava, com o porquê, estão no diário oficial, «Fecho da Etapa 2».
+
+**Para o responsável.** Nenhuma forma sem regra decidida apareceu que pedisse decisão: as variações sem regra (o «castelo» de Maqueronte, «trato» e «convivência» para «conversatio», «emitida uma grande voz») são escolhas de sentido, registradas. As mudanças nas seções 1 a 4 do piloto (as seis «por isso se segue», «menciona» em S4 t3 e «dileção» em S4 t12) entram pela autorização do fecho.
+

@@ -2198,3 +2198,157 @@ Conferido na imagem; sem mudança no latim:
 
 - **secao 1 trecho 9: razao** — O trecho de Teofilato tem 17 palavras latinas; «Una sabbatorum» (2 palavras) pede «No primeiro dos sábados» (4 palavras), e o português precisa de artigos e de «se chamam» para «nuncupantur» e «dicitur»; nada foi acrescentado além da construção, e o trecho foi relido ao lado do latim.
 - **secao 3 trecho 6: razao** — O trecho de Jerônimo tem 16 palavras latinas e é elíptico: o português exige «a incredulidade», «a dureza do coração de pedra», «para que lhe suceda» (duas vezes) e «o coração de carne cheio de caridade», com artigos e preposições que o latim dispensa; nada foi acrescentado além da construção, e o trecho foi relido ao lado do latim.
+
+## Fecho da Etapa 2 — uniformização dos 17 textos (tarefa 2-04, 25/12/2026)
+
+Feita pelo revisor, com autorização do responsável («Autorizar fecho Etapa 2», 25/12/2026). Entraram só formas que já tinham regra decidida (TRADUCAO.md e lições das revisões em `oficina/revisao.md`) e que se afastavam dela sem motivo registrado neste diário. Cada mudança tem um número `H-mcNN-NN` e está gravada na conferência do capítulo (`revisao-traducao/mcNN.json`, em «mudancas_na_segunda_leitura», com o motivo, e na lista «fecho_da_etapa_2»); a conferência foi refeita sobre o texto novo, com 0 erros. As citações das entradas acima, de antes do fecho, ficam como foram escritas.
+
+**Regras aplicadas** (141 mudanças em 15 capítulos; mc00 e mc02 não mudaram):
+
+1. **«por isso se segue»** para «unde sequitur» (6): as seis «por isso segue-se» das seções 1 a 4 do piloto (mc01), que a lição 4 do ciclo 4 deixou para o fecho.
+2. **«Ou então,»** para «Vel» no começo do trecho (71): a fórmula fixa tem a vírgula, e 70 trechos estavam sem ela; um (mc12, seção 3, trecho 11) dizia «Ou porque», e os outros seis «Vel quia» são «Ou então, porque».
+3. **A Lei de Moisés com maiúscula** (23 mudanças, 26 ocorrências; lição 2 do ciclo 1): mc10 (a questão do repúdio e o jovem rico), mc12 («mandamento … da Lei divina»), mc14 (a pureza da Páscoa, Gl 4,4 «sob a Lei», «a Lei da letra», «espiritualmente a Lei», «quando a Lei preceituava») e mc15 («a Lei escrita» dada aos judeus).
+4. **«commemorare» → «mencionar»** (26 mudanças; glossário e lição 8 do ciclo 1): onde a tradução dizia «recordar», «lembrar», «narrar» ou «relatar» para «commemorare».
+5. **«dilectio» → «dileção»** (7; glossário): onde a tradução dizia «amor»; Gl 5,6 fica igual nos dois lugares («a fé, que opera pela dileção», mc11 e mc12).
+6. **Advérbios do Evangelho** (7; glossário, G-05 do piloto): «protinus» → «imediatamente», «continuo» → «sem demora», no Evangelho e na repetição dele pelo comentário (mc06, seções 4 e 8; mc09, seção 3). Em mc06, seção 4, trecho 11, a glosa «protinus …, idest statim» ficou «imediatamente …, isto é, logo».
+7. **«denuntiare» → «declarar»** (1; lição 8 do ciclo 1): «a brancura da veste declara o esplendor da nossa solenidade» (mc16).
+
+**O que ficou como estava, e por quê:**
+
+- «lei» com minúscula quando não é a de Moisés: a lei natural ou da natureza (mc04, seção 3, trecho 10; mc05, seção 1, trecho 29; mc15, seção 4, trecho 25), a lei de Cristo (mc09, seção 1, trecho 9), a «lei de Deus» dita em geral (mc05, seção 1, trecho 29; mc10, seção 1, trecho 22) e Ml 2,7 no piloto (mc01, seção 2, trecho 7: «da sua boca buscam a lei», o ensino do sacerdote).
+- «commemorat» → «refere» em mc03, seção 3, trecho 8: o motivo está registrado na entrada do capítulo.
+- «continuo» e «protinus» no comentário, fora da repetição do Evangelho, traduzidos «logo» pelo sentido (entrada do mc01, seção 10, trecho 6), e «continuamente» em mc05, seção 1, trecho 22, onde o sentido é o de sempre. «confestim» (mc09, seção 3, Evangelho) fica «logo»: o glossário não o fixa.
+- «castelo de Maqueronte» (mc06, seção 4, trecho 18): é a fortaleza de que fala Josefo, e não o povoado do Evangelho; «povoado» (mc08, G-19) vale para o «castellum» do Evangelho.
+- «emitida uma grande voz, expirou» (mc15, seção 6): «emissa voce magna» é particípio, decidido no ciclo 5; «em alta voz» é a forma de «clamare voce magna».
+- «conversatio» como «trato» (mc12, seção 6, trecho 5) e «convivência» (mc14, seção 3, trecho 7): ali é o convívio com alguém, e não o modo de vida.
+- «gentilidade» para «gentilitas» (mc01, seção 3, trecho 10), o abstrato de «gentio».
+
+**Mudanças, capítulo a capítulo.** «Ou então,» vai em lista, por trecho; as outras, com o antes e o depois.
+
+### mc01
+
+- «Ou então,» (H-mc01-07 a H-mc01-09): S6 t8, S9 t5, S11 t3.
+- H-mc01-01 (secao 2 trecho 10, «por isso se segue»): «diante do Verbo de Deus: por isso segue-se» → «diante do Verbo de Deus: por isso se segue».
+- H-mc01-02 (secao 3 trecho 4, «por isso se segue»): «beca a Isaac pelo servo: por isso segue-se» → «beca a Isaac pelo servo: por isso se segue».
+- H-mc01-03 (secao 3 trecho 6, «por isso se segue»): «na veste e no alimento: por isso segue-se» → «na veste e no alimento: por isso se segue».
+- H-mc01-04 (secao 3 trecho 11, «por isso se segue»): «afanhotos o voo ligeiro: por isso segue-se» → «afanhotos o voo ligeiro: por isso se segue».
+- H-mc01-05 (secao 4 trecho 3, «por isso se segue»): «o lavacro dos que creem: por isso segue-se» → «o lavacro dos que creem: por isso se segue».
+- H-mc01-06 (secao 4 trecho 9, «por isso se segue»): «tizar no Espírito Santo: por isso segue-se» → «tizar no Espírito Santo: por isso se segue».
+- H-mc01-10 (secao 4 trecho 3, «commemorare» → «mencionar»): «lembra que eles foram abertos» → «menciona que eles foram abertos».
+- H-mc01-11 (secao 13 trecho 2, «commemorare» → «mencionar»): «Mateus lembra ter sido limpo» → «Mateus menciona ter sido limpo».
+- H-mc01-12 (secao 4 trecho 12, «dilectio» → «dileção»): «nas duas fontes do amor de Deus e do próximo» → «nas duas fontes da dileção de Deus e do próximo».
+
+### mc03
+
+- «Ou então,» (H-mc03-01 a H-mc03-06): S1 t8, S1 t9, S2 t3, S3 t14, S5 t7, S5 t9.
+
+### mc04
+
+- «Ou então,» (H-mc04-01 a H-mc04-15): S1 t11, S1 t14, S1 t15, S1 t23, S1 t24, S1 t32, S1 t33, S2 t2, S2 t3, S3 t3, S3 t5, S3 t8, S3 t10, S4 t5, S5 t10.
+
+### mc05
+
+- «Ou então,» (H-mc05-01 a H-mc05-05): S1 t5, S1 t31, S1 t32, S2 t13, S2 t16.
+
+### mc06
+
+- «Ou então,» (H-mc06-01 a H-mc06-03): S6 t11, S6 t15, S7 t16.
+- H-mc06-04 (secao 4 trecho 1, «commemorare» → «mencionar»): «narra aqui a morte do Precursor» → «menciona aqui a morte do Precursor».
+- H-mc06-05 (secao 4 evangelho, advérbios do Evangelho): «Quero que logo me dês num prato» → «Quero que imediatamente me dês num prato».
+- H-mc06-06 (secao 4 ligacao 4, advérbios do Evangelho): «Quero que logo me dês num prato» → «Quero que imediatamente me dês num prato».
+- H-mc06-07 (secao 4 trecho 11, advérbios do Evangelho): «pede que lhe seja dada logo a cabeça de João, isto é, imediatamente naquela hora» → «pede que lhe seja dada imediatamente a cabeça de João, isto é, logo naquela hora».
+- H-mc06-08 (secao 8 evangelho, advérbios do Evangelho): «logo o reconheceram» → «sem demora o reconheceram».
+- H-mc06-09 (secao 8 trecho 2, advérbios do Evangelho): «logo o reconheceram» → «sem demora o reconheceram».
+
+### mc07
+
+- «Ou então,» (H-mc07-01 a H-mc07-03): S1 t12, S2 t15, S3 t3.
+- H-mc07-04 (secao 3 trecho 9, «dilectio» → «dileção»): «pelo mérito do antigo amor» → «pelo mérito da antiga dileção».
+
+### mc08
+
+- «Ou então,» (H-mc08-01 a H-mc08-07): S1 t18, S2 t4, S2 t14, S3 t9, S3 t13, S5 t12, S5 t20.
+
+### mc09
+
+- «Ou então,» (H-mc09-01 a H-mc09-08): S1 t20, S1 t21, S1 t23, S2 t7, S6 t15, S6 t16, S6 t20, S6 t22.
+- H-mc09-09 (secao 6 trecho 23, «commemorare» → «mencionar»): «Marcos recorda que o Senhor disse» → «Marcos menciona que o Senhor disse».
+- H-mc09-10 (secao 3 evangelho, advérbios do Evangelho): «E logo, exclamando, o pai» → «E sem demora, exclamando, o pai».
+- H-mc09-11 (secao 3 trecho 15, advérbios do Evangelho): «E logo, exclamando, o pai» → «E sem demora, exclamando, o pai».
+
+### mc10
+
+- «Ou então,» (H-mc10-01 a H-mc10-08): S1 t8, S3 t22, S6 t4, S6 t7, S6 t8, S6 t13, S8 t7, S8 t20.
+- H-mc10-09 (secao 1 trecho 5, Lei com maiúscula): «respondessem a sentença da lei,» → «respondessem a sentença da Lei,».
+- H-mc10-10 (secao 1 trecho 5, Lei com maiúscula): «como coisa permitida pela lei.» → «como coisa permitida pela Lei.».
+- H-mc10-11 (secao 1 trecho 6, Lei com maiúscula): «firmava a sua sentença sobre a lei,» → «firmava a sua sentença sobre a Lei,».
+- H-mc10-12 (secao 1 trecho 6, Lei com maiúscula): «da própria lei dada por Moisés» → «da própria Lei dada por Moisés».
+- H-mc10-13 (secao 1 trecho 7, Lei com maiúscula): «prudentes intérpretes da lei e» → «prudentes intérpretes da Lei e».
+- H-mc10-14 (secao 1 trecho 7, Lei com maiúscula): «do dissídio, a lei quis enviar» → «do dissídio, a Lei quis enviar».
+- H-mc10-15 (secao 1 trecho 8, Lei com maiúscula): «que dera a lei, da acusação» → «que dera a Lei, da acusação».
+- H-mc10-16 (secao 1 trecho 8, Lei com maiúscula): «o discurso à lei antiga» → «o discurso à Lei antiga».
+- H-mc10-17 (secao 1 trecho 15, Lei com maiúscula): «segundo a vontade da lei de Moisés» → «segundo a vontade da Lei de Moisés».
+- H-mc10-18 (secao 1 trecho 21, Lei com maiúscula): «E de fato a lei proibiu» → «E de fato a Lei proibiu».
+- H-mc10-19 (secao 3 trecho 8, Lei com maiúscula): «as coisas da lei desde a juventude» → «as coisas da Lei desde a juventude».
+- H-mc10-20 (secao 3 trecho 8, Lei com maiúscula): «observando a lei segundo a possibilidade» → «observando a Lei segundo a possibilidade».
+- H-mc10-21 (secao 3 trecho 9, Lei com maiúscula): «os mandamentos da lei, embora menores» → «os mandamentos da Lei, embora menores».
+- H-mc10-22 (secao 3 trecho 9, Lei com maiúscula): «de menos na lei: porque não veio dissolver a lei, mas» → «de menos na Lei: porque não veio dissolver a Lei, mas».
+- H-mc10-23 (secao 4 trecho 1, Lei com maiúscula): «os preceitos da lei nem isto» → «os preceitos da Lei nem isto».
+- H-mc10-24 (secao 1 trecho 3, «commemorare» → «mencionar»): «como Mateus recorda;» → «como Mateus menciona;».
+- H-mc10-25 (secao 1 trecho 6, «commemorare» → «mencionar»): «o terem lembrado» → «o terem mencionado».
+- H-mc10-26 (secao 5 trecho 5, «commemorare» → «mencionar»): «Recorda, porém, cada coisa» → «Menciona, porém, cada coisa».
+- H-mc10-27 (secao 8 trecho 2, «commemorare» → «mencionar»): «Marcos recordou o seu nome» → «Marcos mencionou o seu nome».
+- H-mc10-28 (secao 8 trecho 3, «commemorare» → «mencionar»): «quis recordar só aquele» → «quis mencionar só aquele».
+- H-mc10-29 (secao 8 trecho 3, «commemorare» → «mencionar»): «como recordando, em outro cego» → «como mencionando, em outro cego».
+- H-mc10-30 (secao 3 trecho 8, «dilectio» → «dileção»): «diminuição do amor anterior» → «diminuição da dileção anterior».
+- H-mc10-31 (secao 3 trecho 6, Lei com maiúscula): «que a justiça da lei, guardada» → «que a justiça da Lei, guardada».
+
+### mc11
+
+- «Ou então,» (H-mc11-01 a H-mc11-10): S1 t15, S1 t21, S1 t22, S1 t23, S1 t24, S1 t26, S1 t27, S1 t28, S1 t29, S4 t12.
+
+### mc12
+
+- «Ou então,» (H-mc12-06): S3 t11.
+- H-mc12-01 (secao 4 trecho 6, Lei com maiúscula): «máximo da lei divina» → «máximo da Lei divina».
+- H-mc12-02 (secao 1 trecho 15, «commemorare» → «mencionar»): «Marcos aqui não relata como respondido» → «Marcos aqui não menciona como respondido».
+- H-mc12-03 (secao 4 trecho 2, «dilectio» → «dileção»): «no amor de Deus e do próximo» → «na dileção de Deus e do próximo».
+- H-mc12-04 (secao 4 trecho 6, «dilectio» → «dileção»): «obras da fé e do amor» → «obras da fé e da dileção».
+- H-mc12-05 (secao 4 trecho 6, «dilectio» → «dileção»): «que opera pelo amor» → «que opera pela dileção».
+
+### mc13
+
+- H-mc13-01 (secao 4 trecho 5, «commemorare» → «mencionar»): «mesmo lugar recorda as palavras do Senhor» → «mesmo lugar menciona as palavras do Senhor».
+- H-mc13-02 (secao 6 trecho 3, «commemorare» → «mencionar»): «acima recordadas» → «acima mencionadas».
+
+### mc14
+
+- H-mc14-01 (secao 1 trecho 5, Lei com maiúscula): «a si mesmos segundo a lei para» → «a si mesmos segundo a Lei para».
+- H-mc14-02 (secao 4 trecho 9, Lei com maiúscula): «“foi feito sob a lei, para remir os que estavam sob a lei” (Gl 4), e para que ele mesmo desse repouso à lei:» → «“foi feito sob a Lei, para remir os que estavam sob a Lei” (Gl 4), e para que ele mesmo desse repouso à Lei:».
+- H-mc14-03 (secao 4 trecho 10, Lei com maiúscula): «a ânfora de água, a lei da letra.» → «a ânfora de água, a Lei da letra.».
+- H-mc14-04 (secao 4 trecho 14, Lei com maiúscula): «é espiritualmente a lei, que, saindo» → «é espiritualmente a Lei, que, saindo».
+- H-mc14-05 (secao 5 trecho 3, Lei com maiúscula): «quando a lei preceituava» → «quando a Lei preceituava».
+- H-mc14-06 (secao 2 trecho 4, «commemorare» → «mencionar»): «evangelistas recordem o unguento» → «evangelistas mencionem o unguento».
+- H-mc14-07 (secao 2 trecho 5, «commemorare» → «mencionar»): «também João o recordou» → «também João o mencionou».
+- H-mc14-08 (secao 2 trecho 5, «commemorare» → «mencionar»): «Marcos recorda a cabeça» → «Marcos menciona a cabeça».
+- H-mc14-09 (secao 2 trecho 8, «commemorare» → «mencionar»): «recordaram em seguida» → «mencionaram em seguida».
+- H-mc14-10 (secao 2 trecho 11, «commemorare» → «mencionar»): «só a ele recorda» → «só a ele menciona».
+- H-mc14-11 (secao 8 trecho 9, «commemorare» → «mencionar»): «Marcos recordar que ele disse» → «Marcos mencionar que ele disse».
+- H-mc14-12 (secao 9 trecho 15, «commemorare» → «mencionar»): «ele mesmo recorda no seu Evangelho» → «ele mesmo menciona no seu Evangelho».
+- H-mc14-13 (secao 12 trecho 1, «commemorare» → «mencionar»): «Marcos, porém, recordam primeiro» → «Marcos, porém, mencionam primeiro».
+- H-mc14-14 (secao 12 trecho 6, «commemorare» → «mencionar»): «que recordam Mateus e Marcos, e por outro que recorda Lucas» → «que mencionam Mateus e Marcos, e por outro que menciona Lucas».
+- H-mc14-15 (secao 12 trecho 6, «commemorare» → «mencionar»): «que recordaram que» → «que mencionaram que».
+- H-mc14-16 (secao 8 trecho 2, «dilectio» → «dileção»): «a gordura do amor interior» → «a gordura da dileção interior».
+
+### mc15
+
+- «Ou então,» (H-mc15-01): S4 t9.
+- H-mc15-02 (secao 4 trecho 25, Lei com maiúscula): «o judaico, porém, a lei escrita» → «o judaico, porém, a Lei escrita».
+- H-mc15-03 (secao 4 trecho 20, «commemorare» → «mencionar»): «toda língua recordasse a perfídia» → «toda língua mencionasse a perfídia».
+
+### mc16
+
+- «Ou então,» (H-mc16-01): S1 t22.
+- H-mc16-02 (secao 3 trecho 1, «commemorare» → «mencionar»): «recorda a última das aparições» → «menciona a última das aparições».
+- H-mc16-03 (secao 4 trecho 2, «commemorare» → «mencionar»): «que se recordam nos Atos» → «que se mencionam nos Atos».
+- H-mc16-04 (secao 1 trecho 22, «denuntiare» → «declarar»): «da veste denuncia o esplendor» → «da veste declara o esplendor».

@@ -6,7 +6,7 @@
  "original": "latim/mc05.txt",
  "traducao": "portugues/mc05.txt",
  "sha256_original": "9899d45b8b864ca53ff8ca64bb0389139ba0cb281178fb9af3e655f755eabbac",
- "sha256_traducao": "2db3d4422e73cea21fe214c0bdab7839c497ba1735eefbed156cda346f2a0f8c",
+ "sha256_traducao": "0d695be4acbfaf0a9db0737fb42a3f84ba79a1a2308e7648090e077924abe6ac",
  "blocos_conferidos": [
   "secao 1 evangelho",
   "secao 1 trecho 1",
@@ -270,6 +270,36 @@
    "antes": "pregava na Decápole, enquanto [quebra de parágrafo] agora os judeus",
    "depois": "pregava na Decápole, enquanto agora os judeus",
    "motivo": "Tarefa 1-07 (revisor): a quebra de parágrafo que Parma não tem foi tirada do latim (revisao/segmentacao.json, S19); a tradução segue. Responde a G-09."
+  },
+  {
+   "bloco": "secao 1 trecho 5",
+   "antes": "\nOu então parece que Marcos e",
+   "depois": "\nOu então, parece que Marcos e",
+   "motivo": "H-mc05-01 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 1 trecho 31",
+   "antes": "\nOu então por isto se significa",
+   "depois": "\nOu então, por isto se significa",
+   "motivo": "H-mc05-02 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 1 trecho 32",
+   "antes": "\nOu então são sufocados no inferno",
+   "depois": "\nOu então, são sufocados no inferno",
+   "motivo": "H-mc05-03 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 2 trecho 13",
+   "antes": "\nOu então diz: Vai em paz,",
+   "depois": "\nOu então, diz: Vai em paz,",
+   "motivo": "H-mc05-04 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 2 trecho 16",
+   "antes": "\nOu então pela mulher, que era",
+   "depois": "\nOu então, pela mulher, que era",
+   "motivo": "H-mc05-05 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
   }
  ],
  "duvidas_de_traducao": [
@@ -1707,5 +1737,17 @@
     5
    ]
   }
- ]
+ ],
+ "fecho_da_etapa_2": {
+  "tarefa": "2-04",
+  "data": "2026-12-25",
+  "mudancas": [
+   "H-mc05-01",
+   "H-mc05-02",
+   "H-mc05-03",
+   "H-mc05-04",
+   "H-mc05-05"
+  ],
+  "nota": "Uniformização dos 17 textos no fecho da Etapa 2, pelo revisor, com autorização do responsável: só formas com regra já decidida (TRADUCAO.md e lições das revisões) e sem motivo registrado em contrário. Cada mudança está em «mudancas_na_segunda_leitura», com o motivo; a conferência foi refeita sobre o texto novo, e «tarefa» e «data» continuam as do fechamento do capítulo."
+ }
 }

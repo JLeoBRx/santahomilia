@@ -173,6 +173,36 @@
    "antes": "pregava na Decápole, enquanto [quebra de parágrafo] agora os judeus",
    "depois": "pregava na Decápole, enquanto agora os judeus",
    "motivo": "Tarefa 1-07 (revisor): a quebra de parágrafo que Parma não tem foi tirada do latim (revisao/segmentacao.json, S19); a tradução segue. Responde a G-09."
+  },
+  {
+   "bloco": "secao 1 trecho 5",
+   "antes": "\nOu então parece que Marcos e",
+   "depois": "\nOu então, parece que Marcos e",
+   "motivo": "H-mc05-01 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 1 trecho 31",
+   "antes": "\nOu então por isto se significa",
+   "depois": "\nOu então, por isto se significa",
+   "motivo": "H-mc05-02 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 1 trecho 32",
+   "antes": "\nOu então são sufocados no inferno",
+   "depois": "\nOu então, são sufocados no inferno",
+   "motivo": "H-mc05-03 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 2 trecho 13",
+   "antes": "\nOu então diz: Vai em paz,",
+   "depois": "\nOu então, diz: Vai em paz,",
+   "motivo": "H-mc05-04 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 2 trecho 16",
+   "antes": "\nOu então pela mulher, que era",
+   "depois": "\nOu então, pela mulher, que era",
+   "motivo": "H-mc05-05 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
   }
  ],
  "duvidas": [

@@ -6,7 +6,7 @@
  "original": "latim/mc04.txt",
  "traducao": "portugues/mc04.txt",
  "sha256_original": "1d2a4bd6854eda0271fab0ccdfe5ea82f7828ed9e0b8842bba24609813befac9",
- "sha256_traducao": "f73594700c2f6a41642d4cca0fec9c3e220f8659454b3f5e92aafebcaf21e7c7",
+ "sha256_traducao": "26a66bf725a413907dff34a6c29393005e6617ef444f20f60789e8da6829fee8",
  "blocos_conferidos": [
   "secao 1 evangelho",
   "secao 1 trecho 1",
@@ -189,7 +189,7 @@
   {
    "bloco": "secao 1 trecho 24",
    "antes": "Ou então por isto se entende que mereceram, por seus pecados, não entender",
-   "depois": "Ou então entende-se que eles mereceram isto por seus pecados: não entender",
+   "depois": "\nOu então, entende-se que eles mereceram isto por seus pecados: não entender",
    "motivo": "R-mc04-10 (revisor): «hoc … meruisse»: «hoc» é objeto de «meruisse», explicado por «ut non intelligerent»."
   },
   {
@@ -281,6 +281,96 @@
    "antes": "para que fossem movidas a aproximar-se",
    "depois": "para que, a saber, fossem movidas a aproximar-se",
    "motivo": "Tarefa 1-07 (revisor): a imagem de Parma (p. 361) mostra «ut scilicet moverentur»; o «scilicet», que a votação deixara cair (o OCR novo o une a «moverentur» por um ponto), foi reposto no latim; «scilicet» → «a saber» (TRADUCAO.md)."
+  },
+  {
+   "bloco": "secao 1 trecho 11",
+   "antes": "\nOu então saiu a semear, quando,",
+   "depois": "\nOu então, saiu a semear, quando,",
+   "motivo": "H-mc04-01 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 1 trecho 14",
+   "antes": "\nOu então o caminho é a",
+   "depois": "\nOu então, o caminho é a",
+   "motivo": "H-mc04-02 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 1 trecho 15",
+   "antes": "\nOu então pedregosos são os que,",
+   "depois": "\nOu então, pedregosos são os que,",
+   "motivo": "H-mc04-03 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 1 trecho 23",
+   "antes": "\nOu então pode-se entender de outro",
+   "depois": "\nOu então, pode-se entender de outro",
+   "motivo": "H-mc04-04 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 1 trecho 24",
+   "antes": "\nOu então entende-se que eles mereceram",
+   "depois": "\nOu então, entende-se que eles mereceram",
+   "motivo": "H-mc04-05 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 1 trecho 32",
+   "antes": "\nOu então frutifica em trinta, quando",
+   "depois": "\nOu então, frutifica em trinta, quando",
+   "motivo": "H-mc04-06 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 1 trecho 33",
+   "antes": "\nOu então o fruto da terra",
+   "depois": "\nOu então, o fruto da terra",
+   "motivo": "H-mc04-07 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 2 trecho 2",
+   "antes": "\nOu então a lâmpada é a",
+   "depois": "\nOu então, a lâmpada é a",
+   "motivo": "H-mc04-08 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 2 trecho 3",
+   "antes": "\nOu então aqui o Senhor adverte",
+   "depois": "\nOu então, aqui o Senhor adverte",
+   "motivo": "H-mc04-09 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 3 trecho 3",
+   "antes": "\nOu então chama reino de Deus",
+   "depois": "\nOu então, chama reino de Deus",
+   "motivo": "H-mc04-10 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 3 trecho 5",
+   "antes": "\nOu então levanta-se o próprio Cristo,",
+   "depois": "\nOu então, levanta-se o próprio Cristo,",
+   "motivo": "H-mc04-11 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 3 trecho 8",
+   "antes": "\nOu então diz: Não sabe ele,",
+   "depois": "\nOu então, diz: Não sabe ele,",
+   "motivo": "H-mc04-12 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 3 trecho 10",
+   "antes": "\nOu então primeiro frutifica a erva",
+   "depois": "\nOu então, primeiro frutifica a erva",
+   "motivo": "H-mc04-13 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 4 trecho 5",
+   "antes": "\nOu então esta semente é mínima",
+   "depois": "\nOu então, esta semente é mínima",
+   "motivo": "H-mc04-14 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 5 trecho 10",
+   "antes": "\nOu então a barquinha em que",
+   "depois": "\nOu então, a barquinha em que",
+   "motivo": "H-mc04-15 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
   }
  ],
  "duvidas_de_traducao": [
@@ -1823,5 +1913,27 @@
     10
    ]
   }
- ]
+ ],
+ "fecho_da_etapa_2": {
+  "tarefa": "2-04",
+  "data": "2026-12-25",
+  "mudancas": [
+   "H-mc04-01",
+   "H-mc04-02",
+   "H-mc04-03",
+   "H-mc04-04",
+   "H-mc04-05",
+   "H-mc04-06",
+   "H-mc04-07",
+   "H-mc04-08",
+   "H-mc04-09",
+   "H-mc04-10",
+   "H-mc04-11",
+   "H-mc04-12",
+   "H-mc04-13",
+   "H-mc04-14",
+   "H-mc04-15"
+  ],
+  "nota": "Uniformização dos 17 textos no fecho da Etapa 2, pelo revisor, com autorização do responsável: só formas com regra já decidida (TRADUCAO.md e lições das revisões) e sem motivo registrado em contrário. Cada mudança está em «mudancas_na_segunda_leitura», com o motivo; a conferência foi refeita sobre o texto novo, e «tarefa» e «data» continuam as do fechamento do capítulo."
+ }
 }

@@ -250,10 +250,11 @@ describe('Catena Aurea, Marcos, Etapa 2 (tradução)', { skip: !fs.existsSync(pa
 
   test('a Etapa 2 está registrada como autorizada pelo responsável, com o piloto aprovado e a oficina do tradutor montada', () => {
     const e = R.etapas.etapa_2;
-    assert.equal(e.estado, 'em andamento');
+    assert.equal(e.estado, 'concluída; aguarda a avaliação do responsável');
     assert.match(e.aprovacao, /«Autorizar Etapa 2», resposta do responsável/);
     assert.equal(e.plano, 'marcos/TRADUCAO.md');
-    assert.deepEqual(e.tarefas.map((t) => t.id), ['2-01', '2-02', '2-03']);
+    assert.deepEqual(e.tarefas.map((t) => t.id), ['2-01', '2-02', '2-03', '2-04']);
+    assert.match(e.tarefas[3].autorizacao, /«Autorizar fecho Etapa 2», resposta do responsável/);
     assert.equal(e.tarefas[0].estado, 'aprovada');
     assert.match(e.tarefas[0].aprovacao, /«Aprovar piloto Catena», resposta do responsável/);
     for (const f of ['INSTRUCOES-TRADUTOR.md', 'diario-do-tradutor.md', 'revisao.md']) assert.ok(fs.existsSync(path.join(M, 'oficina', f)), f);
@@ -293,6 +294,24 @@ describe('Catena Aurea, Marcos, Etapa 2 (tradução)', { skip: !fs.existsSync(pa
       assert.deepEqual(RT.erros_de_parma.map((e) => e.chave).sort(), d5);
     });
   }
+
+  test('fecho da Etapa 2 (2-04): as fórmulas fixas valem nos 17 textos, e cada mudança do fecho está na conferência do capítulo', () => {
+    let mudancas = 0;
+    for (const c of caps) {
+      const txt = fs.readFileSync(path.join(M, 'portugues', `${c}.txt`), 'utf8');
+      // «por isso se segue» (unde sequitur) e «Ou então,» (Vel no começo do trecho), sem as formas antigas
+      assert.doesNotMatch(txt, /por isso segue-se/, c);
+      assert.doesNotMatch(txt, /^Ou então (?!,)/m, c);
+      const RT = JSON.parse(fs.readFileSync(path.join(M, 'revisao-traducao', `${c}.json`), 'utf8'));
+      if (!RT.fecho_da_etapa_2) continue;
+      assert.equal(RT.fecho_da_etapa_2.tarefa, '2-04', c);
+      const ids = RT.mudancas_na_segunda_leitura.filter((m) => /^H-mc\d\d-\d\d \(revisor\): Fecho da Etapa 2 \(2-04\)/.test(m.motivo)).map((m) => m.motivo.slice(0, 9));
+      assert.deepEqual(ids, RT.fecho_da_etapa_2.mudancas, c);
+      for (const m of RT.mudancas_na_segunda_leitura.filter((x) => x.motivo.startsWith('H-'))) assert.ok(txt.includes(m.depois.trim()), `${c}: ${m.motivo.slice(0, 9)}`);
+      mudancas += ids.length;
+    }
+    assert.equal(mudancas, 141);
+  });
 
   test('cada rascunho da oficina tem especificação; completo, registra todos os erros de Parma do capítulo; o piloto de mc01 continua lá', () => {
     const RD = path.join(M, 'oficina', 'rascunhos');

@@ -6,7 +6,7 @@
  "original": "latim/mc09.txt",
  "traducao": "portugues/mc09.txt",
  "sha256_original": "cf5264b8137e73203571839fd605b32c0c9cd10c39e3af40ff92e964c7468e41",
- "sha256_traducao": "a0ce5fd79980f2f6ab06aa1546c05c1154c2428249e73e3eb87d10bffe4806c9",
+ "sha256_traducao": "674de2f552e063fba33fba53b4bfed093ca319426671c94e036a0c46affca342",
  "blocos_conferidos": [
   "secao 1 evangelho",
   "secao 1 trecho 1",
@@ -209,6 +209,72 @@
    "antes": "tanto mais se afastam da virtude da concórdia",
    "depois": "tanto mais se tornam insensatos, longe da virtude da concórdia",
    "motivo": "R-mc09-09 (revisor): Parma imprime «respiscunt» (vista na imagem, p. 394), que não é palavra latina, como Vivès; Turim «resipiscunt», que inverte o sentido. A leitura «desipiunt» é conjectura pelo sentido e pelo jogo «sapiunt … desipiunt» (tabela D5, provável; G-44). «se afastam» não traduzia nenhuma das formas."
+  },
+  {
+   "bloco": "secao 1 trecho 20",
+   "antes": "\nOu então as vestes brancas são",
+   "depois": "\nOu então, as vestes brancas são",
+   "motivo": "H-mc09-01 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 1 trecho 21",
+   "antes": "\nOu então talvez possamos considerar moralmente",
+   "depois": "\nOu então, talvez possamos considerar moralmente",
+   "motivo": "H-mc09-02 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 1 trecho 23",
+   "antes": "\nOu então isto significa que, na",
+   "depois": "\nOu então, isto significa que, na",
+   "motivo": "H-mc09-03 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 2 trecho 7",
+   "antes": "\nOu então os discípulos julgavam que",
+   "depois": "\nOu então, os discípulos julgavam que",
+   "motivo": "H-mc09-04 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 6 trecho 15",
+   "antes": "\nOu então isto se diz porque",
+   "depois": "\nOu então, isto se diz porque",
+   "motivo": "H-mc09-05 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 6 trecho 16",
+   "antes": "\nOu então bom é o sal:",
+   "depois": "\nOu então, bom é o sal:",
+   "motivo": "H-mc09-06 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 6 trecho 20",
+   "antes": "\nOu então isto se diz contra",
+   "depois": "\nOu então, isto se diz contra",
+   "motivo": "H-mc09-07 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 6 trecho 22",
+   "antes": "\nOu então quem se constringe ao",
+   "depois": "\nOu então, quem se constringe ao",
+   "motivo": "H-mc09-08 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 6 trecho 23",
+   "antes": "Marcos recorda que o Senhor disse",
+   "depois": "Marcos menciona que o Senhor disse",
+   "motivo": "H-mc09-09 (revisor): Fecho da Etapa 2 (2-04): «commemorare» → «mencionar» (glossário; lição 8 do ciclo 1)."
+  },
+  {
+   "bloco": "secao 3 evangelho",
+   "antes": "E logo, exclamando, o pai",
+   "depois": "E sem demora, exclamando, o pai",
+   "motivo": "H-mc09-10 (revisor): Fecho da Etapa 2 (2-04): no Evangelho e na sua repetição pelo comentário, «protinus» → «imediatamente» e «continuo» → «sem demora» (glossário; G-05 do piloto); «statim» → «logo»."
+  },
+  {
+   "bloco": "secao 3 trecho 15",
+   "antes": "E logo, exclamando, o pai",
+   "depois": "E sem demora, exclamando, o pai",
+   "motivo": "H-mc09-11 (revisor): Fecho da Etapa 2 (2-04): no Evangelho e na sua repetição pelo comentário, «protinus» → «imediatamente» e «continuo» → «sem demora» (glossário; G-05 do piloto); «statim» → «logo»."
   }
  ],
  "duvidas_de_traducao": [
@@ -281,7 +347,7 @@
   {
    "bloco": "secao 1 trecho 23",
    "latim": "Vel hoc significat, quia in gloria videbimus et legem et Prophetas cum ipso loquentes",
-   "traducao": "Ou então isto significa que, na glória, veremos a Lei e os profetas falando com ele",
+   "traducao": "\nOu então, isto significa que, na glória, veremos a Lei e os profetas falando com ele",
    "nota": "«legem» → «a Lei» (maiúscula); «Prophetas» → «profetas» minúsculo."
   },
   {
@@ -545,7 +611,7 @@
   {
    "bloco": "secao 6 trecho 23",
    "latim": "Haec Marcus Dominum locutum fuisse contextim commemorat",
-   "traducao": "Marcos recorda que o Senhor disse estas coisas em contexto",
+   "traducao": "Marcos menciona que o Senhor disse estas coisas em contexto",
    "nota": "«contextim» → «em contexto» (de seguida)."
   }
  ],
@@ -1238,9 +1304,9 @@
    "bloco": "secao 3 evangelho",
    "palavras": [
     257,
-    271
+    272
    ],
-   "razao": 1.05,
+   "razao": 1.06,
    "frases": [
     20,
     19
@@ -1454,9 +1520,9 @@
    "bloco": "secao 3 trecho 15",
    "palavras": [
     92,
-    114
+    115
    ],
-   "razao": 1.24,
+   "razao": 1.25,
    "frases": [
     6,
     5
@@ -2446,5 +2512,23 @@
     1
    ]
   }
- ]
+ ],
+ "fecho_da_etapa_2": {
+  "tarefa": "2-04",
+  "data": "2026-12-25",
+  "mudancas": [
+   "H-mc09-01",
+   "H-mc09-02",
+   "H-mc09-03",
+   "H-mc09-04",
+   "H-mc09-05",
+   "H-mc09-06",
+   "H-mc09-07",
+   "H-mc09-08",
+   "H-mc09-09",
+   "H-mc09-10",
+   "H-mc09-11"
+  ],
+  "nota": "Uniformização dos 17 textos no fecho da Etapa 2, pelo revisor, com autorização do responsável: só formas com regra já decidida (TRADUCAO.md e lições das revisões) e sem motivo registrado em contrário. Cada mudança está em «mudancas_na_segunda_leitura», com o motivo; a conferência foi refeita sobre o texto novo, e «tarefa» e «data» continuam as do fechamento do capítulo."
+ }
 }

@@ -251,6 +251,24 @@
    "antes": "e envolve com coração limpo e morto aos pecados, estabelecido com o amparo da fé e fecha com o opérculo",
    "depois": "e, com coração limpo e morto aos pecados, envolve-o, estabelecido com o amparo da fé, e fecha-o com o opérculo",
    "motivo": "R-mc15-42 (revisor): «et … involvit … stabilitum … et … claudit»: o objeto é o sacrifício, e «stabilitum» concorda com ele."
+  },
+  {
+   "bloco": "secao 4 trecho 9",
+   "antes": "\nOu então vinho com mirra, isto",
+   "depois": "\nOu então, vinho com mirra, isto",
+   "motivo": "H-mc15-01 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 4 trecho 25",
+   "antes": "o judaico, porém, a lei escrita",
+   "depois": "o judaico, porém, a Lei escrita",
+   "motivo": "H-mc15-02 (revisor): Fecho da Etapa 2 (2-04): a Lei de Moisés com maiúscula (lição 2 do ciclo 1; glossário, «lex (de Moisés)»)."
+  },
+  {
+   "bloco": "secao 4 trecho 20",
+   "antes": "toda língua recordasse a perfídia",
+   "depois": "toda língua mencionasse a perfídia",
+   "motivo": "H-mc15-03 (revisor): Fecho da Etapa 2 (2-04): «commemorare» → «mencionar» (glossário; lição 8 do ciclo 1)."
   }
  ],
  "duvidas": [

@@ -125,6 +125,42 @@
    "antes": "@trecho Crisóstomo | indicação vazia no latim\n(hom. 42 sobre Mateus, a partir do meio). E, de fato,",
    "depois": "@trecho Crisóstomo | hom. 42 sobre Mateus, a partir do meio\nE, de fato,",
    "motivo": "Tarefa 1-07 (revisor): a indicação voltou ao cabeçalho do trecho no latim (revisao/segmentacao.json, S17: Parma «Chrysostomus (6) (hom. 42 in Matth. a med.).», com a chamada de nota tirada); a tradução a dá na forma curta e tira «indicação vazia no latim». Responde a G-02."
+  },
+  {
+   "bloco": "secao 1 trecho 8",
+   "antes": "\nOu então significa os avaros, que,",
+   "depois": "\nOu então, significa os avaros, que,",
+   "motivo": "H-mc03-01 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 1 trecho 9",
+   "antes": "\nOu então tem a mão direita",
+   "depois": "\nOu então, tem a mão direita",
+   "motivo": "H-mc03-02 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 2 trecho 3",
+   "antes": "\nOu então chama herodianos os ministros",
+   "depois": "\nOu então, chama herodianos os ministros",
+   "motivo": "H-mc03-03 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 3 trecho 14",
+   "antes": "\nOu então por isto se mostra",
+   "depois": "\nOu então, por isto se mostra",
+   "motivo": "H-mc03-04 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 5 trecho 7",
+   "antes": "\nOu então diz isto; porque não",
+   "depois": "\nOu então, diz isto; porque não",
+   "motivo": "H-mc03-05 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 5 trecho 9",
+   "antes": "\nOu então a própria impenitência é",
+   "depois": "\nOu então, a própria impenitência é",
+   "motivo": "H-mc03-06 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
   }
  ],
  "duvidas": [

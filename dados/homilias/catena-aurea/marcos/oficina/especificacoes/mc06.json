@@ -147,7 +147,7 @@
   {
    "bloco": "secao 4 ligacao 4",
    "antes": "Quero que logo a mim num prato",
-   "depois": "Quero que logo me dês num prato",
+   "depois": "Quero que imediatamente me dês num prato",
    "motivo": "Tarefa 1-07 (revisor): o latim recebeu o «de-» que Parma imprime no fim da linha, erro de impressão por «des» («protinus de mihi»; decisoes.tsv e tabela D5, l387:2517:3167); a tradução segue a leitura de Vivès e Turim, «des mihi», como no Evangelho da seção. Responde a G-19."
   },
   {
@@ -161,6 +161,60 @@
    "antes": "quando de Israel os remanescentes salvos",
    "depois": "quando os remanescentes de Israel forem salvos.",
    "motivo": "Tarefa 1-07 (revisor): o latim recebeu o «fient.» que Parma imprime no fim da seção e a divisão tinha perdido (revisao/segmentacao.json, S22); a tradução o traduz («reliquiae salvae fient»: «os remanescentes forem salvos»)."
+  },
+  {
+   "bloco": "secao 6 trecho 11",
+   "antes": "\nOu então os dois peixes são",
+   "depois": "\nOu então, os dois peixes são",
+   "motivo": "H-mc06-01 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 6 trecho 15",
+   "antes": "\nOu então doze cestos cheios de",
+   "depois": "\nOu então, doze cestos cheios de",
+   "motivo": "H-mc06-02 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 7 trecho 16",
+   "antes": "\nOu então a primeira vigília é",
+   "depois": "\nOu então, a primeira vigília é",
+   "motivo": "H-mc06-03 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 4 trecho 1",
+   "antes": "narra aqui a morte do Precursor",
+   "depois": "menciona aqui a morte do Precursor",
+   "motivo": "H-mc06-04 (revisor): Fecho da Etapa 2 (2-04): «commemorare» → «mencionar» (glossário; lição 8 do ciclo 1)."
+  },
+  {
+   "bloco": "secao 4 evangelho",
+   "antes": "Quero que logo me dês num prato",
+   "depois": "Quero que imediatamente me dês num prato",
+   "motivo": "H-mc06-05 (revisor): Fecho da Etapa 2 (2-04): no Evangelho e na sua repetição pelo comentário, «protinus» → «imediatamente» e «continuo» → «sem demora» (glossário; G-05 do piloto); «statim» → «logo»."
+  },
+  {
+   "bloco": "secao 4 ligacao 4",
+   "antes": "Quero que logo me dês num prato",
+   "depois": "Quero que imediatamente me dês num prato",
+   "motivo": "H-mc06-06 (revisor): Fecho da Etapa 2 (2-04): no Evangelho e na sua repetição pelo comentário, «protinus» → «imediatamente» e «continuo» → «sem demora» (glossário; G-05 do piloto); «statim» → «logo»."
+  },
+  {
+   "bloco": "secao 4 trecho 11",
+   "antes": "pede que lhe seja dada logo a cabeça de João, isto é, imediatamente naquela hora",
+   "depois": "pede que lhe seja dada imediatamente a cabeça de João, isto é, logo naquela hora",
+   "motivo": "H-mc06-07 (revisor): Fecho da Etapa 2 (2-04): no Evangelho e na sua repetição pelo comentário, «protinus» → «imediatamente» e «continuo» → «sem demora» (glossário; G-05 do piloto); «statim» → «logo»."
+  },
+  {
+   "bloco": "secao 8 evangelho",
+   "antes": "logo o reconheceram",
+   "depois": "sem demora o reconheceram",
+   "motivo": "H-mc06-08 (revisor): Fecho da Etapa 2 (2-04): no Evangelho e na sua repetição pelo comentário, «protinus» → «imediatamente» e «continuo» → «sem demora» (glossário; G-05 do piloto); «statim» → «logo»."
+  },
+  {
+   "bloco": "secao 8 trecho 2",
+   "antes": "logo o reconheceram",
+   "depois": "sem demora o reconheceram",
+   "motivo": "H-mc06-09 (revisor): Fecho da Etapa 2 (2-04): no Evangelho e na sua repetição pelo comentário, «protinus» → «imediatamente» e «continuo» → «sem demora» (glossário; G-05 do piloto); «statim» → «logo»."
   }
  ],
  "duvidas": [
@@ -245,7 +299,7 @@
   {
    "bloco": "secao 4 evangelho",
    "latim": "Volo ut potinus des mihi in disco caput Joannis Baptistae",
-   "traducao": "Quero que logo me dês num prato a cabeça de João Batista",
+   "traducao": "Quero que imediatamente me dês num prato a cabeça de João Batista",
    "nota": "«potinus» → «protinus» (D5, l384:1333:3125; a ligação seguinte traz «protinus»): «logo»."
   },
   {
@@ -395,7 +449,7 @@
    "bloco": "secao 4 evangelho",
    "parma": "potinus",
    "le": "protinus",
-   "traducao": "Quero que logo",
+   "traducao": "Quero que imediatamente me dês num prato",
    "nota": "«potinus» → «protinus» (D5): «logo»."
   },
   {
@@ -443,7 +497,7 @@
    "bloco": "secao 4 ligacao 4",
    "parma": "de mihi",
    "le": "des mihi",
-   "traducao": "Quero que logo me dês num prato",
+   "traducao": "Quero que imediatamente me dês num prato",
    "nota": "«de mihi» → «des mihi» (D5; Parma imprime «de-» no fim da linha, com hífen, e «mihi» na seguinte; Vivès e Turim «des mihi», como o Evangelho da seção): «me dês». Tarefa 1-07."
   },
   {

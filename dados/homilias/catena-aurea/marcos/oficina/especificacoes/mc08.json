@@ -9,7 +9,7 @@
   {
    "bloco": "secao 1 trecho 18",
    "antes": "isto é, por quatro virtudes perfeitas",
-   "depois": "isto é, aperfeiçoados pelas quatro virtudes",
+   "depois": "\nOu então, são quatro mil, isto é, aperfeiçoados pelas quatro virtudes",
    "motivo": "R-mc08-02 (revisor): «quatuor virtutibus perfecti»: «perfecti» concorda com os quatro mil (os que comem), e não com as virtudes."
   },
   {
@@ -101,6 +101,48 @@
    "antes": "chamou Cesaréia",
    "depois": "chamou Cesareia",
    "motivo": "R-mc08-17 (revisor): Como R-mc08-15."
+  },
+  {
+   "bloco": "secao 1 trecho 18",
+   "antes": "\nOu então são quatro mil, isto",
+   "depois": "\nOu então, são quatro mil, isto",
+   "motivo": "H-mc08-01 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 2 trecho 4",
+   "antes": "\nOu então pedem um sinal do",
+   "depois": "\nOu então, pedem um sinal do",
+   "motivo": "H-mc08-02 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 2 trecho 14",
+   "antes": "\nOu então o fermento dos fariseus",
+   "depois": "\nOu então, o fermento dos fariseus",
+   "motivo": "H-mc08-03 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 3 trecho 9",
+   "antes": "\nOu então deu exemplo aos seus",
+   "depois": "\nOu então, deu exemplo aos seus",
+   "motivo": "H-mc08-04 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 3 trecho 13",
+   "antes": "\nOu então vê os homens como",
+   "depois": "\nOu então, vê os homens como",
+   "motivo": "H-mc08-05 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 5 trecho 12",
+   "antes": "\nOu então diz isto porque, no",
+   "depois": "\nOu então, diz isto porque, no",
+   "motivo": "H-mc08-06 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 5 trecho 20",
+   "antes": "\nOu então o reino de Deus",
+   "depois": "\nOu então, o reino de Deus",
+   "motivo": "H-mc08-07 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
   }
  ],
  "duvidas": [

@@ -131,6 +131,30 @@
    "antes": "sobre: aquilo, Cooperando o Senhor",
    "depois": "sobre o passo: Cooperando o Senhor",
    "motivo": "R-mc16-22 (revisor): G-26: «super illud» como «immediate ante illud» → «imediatamente antes do passo»."
+  },
+  {
+   "bloco": "secao 1 trecho 22",
+   "antes": "\nOu então apareceu coberto com estola",
+   "depois": "\nOu então, apareceu coberto com estola",
+   "motivo": "H-mc16-01 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 3 trecho 1",
+   "antes": "recorda a última das aparições",
+   "depois": "menciona a última das aparições",
+   "motivo": "H-mc16-02 (revisor): Fecho da Etapa 2 (2-04): «commemorare» → «mencionar» (glossário; lição 8 do ciclo 1)."
+  },
+  {
+   "bloco": "secao 4 trecho 2",
+   "antes": "que se recordam nos Atos",
+   "depois": "que se mencionam nos Atos",
+   "motivo": "H-mc16-03 (revisor): Fecho da Etapa 2 (2-04): «commemorare» → «mencionar» (glossário; lição 8 do ciclo 1)."
+  },
+  {
+   "bloco": "secao 1 trecho 22",
+   "antes": "da veste denuncia o esplendor",
+   "depois": "da veste declara o esplendor",
+   "motivo": "H-mc16-04 (revisor): Fecho da Etapa 2 (2-04): «denuntiare» → «declarar»; «denunciar» é acusar (lição 8 do ciclo 1)."
   }
  ],
  "duvidas": [

@@ -6,7 +6,7 @@
  "original": "latim/mc01.txt",
  "traducao": "portugues/mc01.txt",
  "sha256_original": "568bd3ab569a618ebafa22dd584d8aadf3814cd460442030721ccdb9e1b7b000",
- "sha256_traducao": "f512954d6e5325602571da131cedd054d54f9519c437cdf763cf7ce6e9047ede",
+ "sha256_traducao": "97ac0e596cfe660d7a3c32d318aa86bd473d20f66ac1adfc923355243b19b23e",
  "blocos_conferidos": [
   "secao 1 evangelho",
   "secao 1 trecho 1",
@@ -564,6 +564,78 @@
    "antes": "pecaram, sem a Lei pereceram.",
    "depois": "pecaram, e sem a Lei pereceram.",
    "motivo": "Tarefa 1-07 (revisor): a imagem de Parma (p. 344) mostra «peccaverunt, et sine lege perierunt»; o «et», que a votação deixara cair, foi reposto no latim, e a tradução o traduz."
+  },
+  {
+   "bloco": "secao 2 trecho 10",
+   "antes": "diante do Verbo de Deus: por isso segue-se",
+   "depois": "diante do Verbo de Deus: por isso se segue",
+   "motivo": "H-mc01-01 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «por isso se segue» para «unde sequitur», como nos outros textos (TRADUCAO.md, «Fórmulas fixas»; lição 4 do ciclo 4, que deixou estas seis para o fecho)."
+  },
+  {
+   "bloco": "secao 3 trecho 4",
+   "antes": "beca a Isaac pelo servo: por isso segue-se",
+   "depois": "beca a Isaac pelo servo: por isso se segue",
+   "motivo": "H-mc01-02 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «por isso se segue» para «unde sequitur», como nos outros textos (TRADUCAO.md, «Fórmulas fixas»; lição 4 do ciclo 4, que deixou estas seis para o fecho)."
+  },
+  {
+   "bloco": "secao 3 trecho 6",
+   "antes": " na veste e no alimento: por isso segue-se",
+   "depois": " na veste e no alimento: por isso se segue",
+   "motivo": "H-mc01-03 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «por isso se segue» para «unde sequitur», como nos outros textos (TRADUCAO.md, «Fórmulas fixas»; lição 4 do ciclo 4, que deixou estas seis para o fecho)."
+  },
+  {
+   "bloco": "secao 3 trecho 11",
+   "antes": "afanhotos o voo ligeiro: por isso segue-se",
+   "depois": "afanhotos o voo ligeiro: por isso se segue",
+   "motivo": "H-mc01-04 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «por isso se segue» para «unde sequitur», como nos outros textos (TRADUCAO.md, «Fórmulas fixas»; lição 4 do ciclo 4, que deixou estas seis para o fecho)."
+  },
+  {
+   "bloco": "secao 4 trecho 3",
+   "antes": "o lavacro dos que creem: por isso segue-se",
+   "depois": "o lavacro dos que creem: por isso se segue",
+   "motivo": "H-mc01-05 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «por isso se segue» para «unde sequitur», como nos outros textos (TRADUCAO.md, «Fórmulas fixas»; lição 4 do ciclo 4, que deixou estas seis para o fecho)."
+  },
+  {
+   "bloco": "secao 4 trecho 9",
+   "antes": "tizar no Espírito Santo: por isso segue-se",
+   "depois": "tizar no Espírito Santo: por isso se segue",
+   "motivo": "H-mc01-06 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «por isso se segue» para «unde sequitur», como nos outros textos (TRADUCAO.md, «Fórmulas fixas»; lição 4 do ciclo 4, que deixou estas seis para o fecho)."
+  },
+  {
+   "bloco": "secao 6 trecho 8",
+   "antes": "\nOu então o Senhor diz que",
+   "depois": "\nOu então, o Senhor diz que",
+   "motivo": "H-mc01-07 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 9 trecho 5",
+   "antes": "\nOu então diz isto como se",
+   "depois": "\nOu então, diz isto como se",
+   "motivo": "H-mc01-08 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 11 trecho 3",
+   "antes": "\nOu então diz muitos: pois havia",
+   "depois": "\nOu então, diz muitos: pois havia",
+   "motivo": "H-mc01-09 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 4 trecho 3",
+   "antes": "lembra que eles foram abertos",
+   "depois": "menciona que eles foram abertos",
+   "motivo": "H-mc01-10 (revisor): Fecho da Etapa 2 (2-04): «commemorare» → «mencionar» (glossário; lição 8 do ciclo 1)."
+  },
+  {
+   "bloco": "secao 13 trecho 2",
+   "antes": "Mateus lembra ter sido limpo",
+   "depois": "Mateus menciona ter sido limpo",
+   "motivo": "H-mc01-11 (revisor): Fecho da Etapa 2 (2-04): «commemorare» → «mencionar» (glossário; lição 8 do ciclo 1)."
+  },
+  {
+   "bloco": "secao 4 trecho 12",
+   "antes": "nas duas fontes do amor de Deus e do próximo",
+   "depois": "nas duas fontes da dileção de Deus e do próximo",
+   "motivo": "H-mc01-12 (revisor): Fecho da Etapa 2 (2-04): «dilectio» → «dileção» (glossário)."
   }
  ],
  "duvidas_de_traducao": [
@@ -738,7 +810,7 @@
   {
    "bloco": "secao 2 trecho 10",
    "latim": "unde sequitur; Vox clamantis in deserto.",
-   "traducao": "por isso segue-se; Voz do que clama no deserto.",
+   "traducao": "diante do Verbo de Deus: por isso se segue; Voz do que clama no deserto.",
    "nota": "«Sequitur» → «segue-se»; o ponto e vírgula de Parma fica."
   },
   {
@@ -840,7 +912,7 @@
   {
    "bloco": "secao 3 trecho 4",
    "latim": "sicut per puerum Rebecca ad Isaac",
-   "traducao": "como Rebeca a Isaac pelo servo",
+   "traducao": "como Rebeca a Isaac pelo servo: por isso se segue",
    "nota": "«Puer»: «servo» (o servo de Abraão que levou Rebeca a Isaac)."
   },
   {
@@ -966,7 +1038,7 @@
   {
    "bloco": "secao 4 trecho 3",
    "latim": "unde sequitur: Et statim ascendens de aqua",
-   "traducao": "por isso segue-se: E logo, subindo da água",
+   "traducao": "o lavacro dos que creem: por isso se segue: E logo, subindo da água",
    "nota": "«Ht» lê-se «Et» (o OCR do archive.org leu «El»; resto de OCR ou de impressão, não conferido na imagem). Tarefa 1-07 (revisor): a imagem de Parma (p. 341) mostra «Et»; o revisor corrigiu no latim a leitura errada da votação («Ht statim»)."
   },
   {
@@ -978,7 +1050,7 @@
   {
    "bloco": "secao 4 trecho 3",
    "latim": "Spiritus sancti in lavacro credentium monstraret adventum",
-   "traducao": "a vinda do Espírito Santo no lavacro dos que creem",
+   "traducao": "a vinda do Espírito Santo no lavacro dos que creem: por isso se segue",
    "nota": "«Lavacrum»: «lavacro» (o lavacro da regeneração, Tt 3,5), termo da tradição."
   },
   {
@@ -1893,9 +1965,9 @@
    "bloco": "secao 2 trecho 10",
    "palavras": [
     53,
-    70
+    71
    ],
-   "razao": 1.32,
+   "razao": 1.34,
    "frases": [
     2,
     2
@@ -2025,9 +2097,9 @@
    "bloco": "secao 3 trecho 4",
    "palavras": [
     86,
-    109
+    110
    ],
-   "razao": 1.27,
+   "razao": 1.28,
    "frases": [
     4,
     4
@@ -2049,9 +2121,9 @@
    "bloco": "secao 3 trecho 6",
    "palavras": [
     20,
-    27
+    28
    ],
-   "razao": 1.35,
+   "razao": 1.4,
    "frases": [
     1,
     1
@@ -2109,9 +2181,9 @@
    "bloco": "secao 3 trecho 11",
    "palavras": [
     94,
-    134
+    135
    ],
-   "razao": 1.43,
+   "razao": 1.44,
    "frases": [
     2,
     2
@@ -2265,9 +2337,9 @@
    "bloco": "secao 4 trecho 3",
    "palavras": [
     84,
-    118
+    119
    ],
-   "razao": 1.4,
+   "razao": 1.42,
    "frases": [
     3,
     3
@@ -2337,9 +2409,9 @@
    "bloco": "secao 4 trecho 9",
    "palavras": [
     120,
-    167
+    168
    ],
-   "razao": 1.39,
+   "razao": 1.4,
    "frases": [
     5,
     5
@@ -3689,5 +3761,24 @@
     1
    ]
   }
- ]
+ ],
+ "fecho_da_etapa_2": {
+  "tarefa": "2-04",
+  "data": "2026-12-25",
+  "mudancas": [
+   "H-mc01-01",
+   "H-mc01-02",
+   "H-mc01-03",
+   "H-mc01-04",
+   "H-mc01-05",
+   "H-mc01-06",
+   "H-mc01-07",
+   "H-mc01-08",
+   "H-mc01-09",
+   "H-mc01-10",
+   "H-mc01-11",
+   "H-mc01-12"
+  ],
+  "nota": "Uniformização dos 17 textos no fecho da Etapa 2, pelo revisor, com autorização do responsável: só formas com regra já decidida (TRADUCAO.md e lições das revisões) e sem motivo registrado em contrário. Cada mudança está em «mudancas_na_segunda_leitura», com o motivo; a conferência foi refeita sobre o texto novo, e «tarefa» e «data» continuam as do fechamento do capítulo."
+ }
 }

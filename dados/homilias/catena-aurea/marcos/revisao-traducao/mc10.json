@@ -6,7 +6,7 @@
  "original": "latim/mc10.txt",
  "traducao": "portugues/mc10.txt",
  "sha256_original": "ad80b7dbfffd3276aed1831791e523ca0aae2fe034764758d7a26c052f4380e7",
- "sha256_traducao": "545a5d8346ac37d235bafed6196103a5d838f22a99e6bcd10ee809c4a8cdc39f",
+ "sha256_traducao": "f38de558a79987c9812abea6f242e67a346c29753042d0ccd4c588a6a5a5b9d3",
  "blocos_conferidos": [
   "secao 1 evangelho",
   "secao 1 trecho 1",
@@ -156,7 +156,7 @@
   {
    "bloco": "secao 3 trecho 8",
    "antes": "Isto é dizer que, quanto ao primeiro, era digno de amor, porque observava as coisas da lei",
-   "depois": "Pode-se, porém, dizer isto: que, quanto às coisas primeiras, era digno de amor, porque observava as coisas da lei",
+   "depois": "Pode-se, porém, dizer isto: que, quanto às coisas primeiras, era digno de amor, porque observava as coisas da Lei desde a juventude",
    "motivo": "R-mc10-04 (revisor): «Est autem hoc dicere, quoniam quantum ad priora»: «est … dicere» é «pode-se dizer»; «priora» (neutro plural) são as coisas primeiras, opostas a «circa finem»."
   },
   {
@@ -218,6 +218,192 @@
    "antes": "às coisas árduas de Jerusalém e de Betânia",
    "depois": "às alturas de Jerusalém e de Betânia",
    "motivo": "R-mc10-14 (revisor): «ad ardua Jerosolyme»: «ardua» substantivado são os lugares altos, subidas (o caminho sobe a Jerusalém e ao monte das Oliveiras, nomeado a seguir; G-51)."
+  },
+  {
+   "bloco": "secao 1 trecho 8",
+   "antes": "\nOu então diz-se, Por causa da",
+   "depois": "\nOu então, diz-se, Por causa da",
+   "motivo": "H-mc10-01 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 3 trecho 22",
+   "antes": "\nOu então deve-se entender o que",
+   "depois": "\nOu então, deve-se entender o que",
+   "motivo": "H-mc10-02 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 6 trecho 4",
+   "antes": "\nOu então pode dizer-se convenientemente que",
+   "depois": "\nOu então, pode dizer-se convenientemente que",
+   "motivo": "H-mc10-03 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 6 trecho 7",
+   "antes": "\nOu então não sabem o que",
+   "depois": "\nOu então, não sabem o que",
+   "motivo": "H-mc10-04 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 6 trecho 8",
+   "antes": "\nOu então diz, Não sabeis o",
+   "depois": "\nOu então, diz, Não sabeis o",
+   "motivo": "H-mc10-05 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 6 trecho 13",
+   "antes": "\nOu então não me cabe dá-lo",
+   "depois": "\nOu então, não me cabe dá-lo",
+   "motivo": "H-mc10-06 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 8 trecho 7",
+   "antes": "\nOu então pergunta para que ninguém",
+   "depois": "\nOu então, pergunta para que ninguém",
+   "motivo": "H-mc10-07 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 8 trecho 20",
+   "antes": "\nOu então este caminho é aquele",
+   "depois": "\nOu então, este caminho é aquele",
+   "motivo": "H-mc10-08 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 1 trecho 5",
+   "antes": "respondessem a sentença da lei,",
+   "depois": "respondessem a sentença da Lei,",
+   "motivo": "H-mc10-09 (revisor): Fecho da Etapa 2 (2-04): a Lei de Moisés com maiúscula (lição 2 do ciclo 1; glossário, «lex (de Moisés)»)."
+  },
+  {
+   "bloco": "secao 1 trecho 5",
+   "antes": "como coisa permitida pela lei.",
+   "depois": "como coisa permitida pela Lei.",
+   "motivo": "H-mc10-10 (revisor): Fecho da Etapa 2 (2-04): a Lei de Moisés com maiúscula (lição 2 do ciclo 1; glossário, «lex (de Moisés)»)."
+  },
+  {
+   "bloco": "secao 1 trecho 6",
+   "antes": "firmava a sua sentença sobre a lei,",
+   "depois": "firmava a sua sentença sobre a Lei,",
+   "motivo": "H-mc10-11 (revisor): Fecho da Etapa 2 (2-04): a Lei de Moisés com maiúscula (lição 2 do ciclo 1; glossário, «lex (de Moisés)»)."
+  },
+  {
+   "bloco": "secao 1 trecho 6",
+   "antes": "da própria lei dada por Moisés",
+   "depois": "da própria Lei dada por Moisés",
+   "motivo": "H-mc10-12 (revisor): Fecho da Etapa 2 (2-04): a Lei de Moisés com maiúscula (lição 2 do ciclo 1; glossário, «lex (de Moisés)»)."
+  },
+  {
+   "bloco": "secao 1 trecho 7",
+   "antes": "prudentes intérpretes da lei e",
+   "depois": "prudentes intérpretes da Lei e",
+   "motivo": "H-mc10-13 (revisor): Fecho da Etapa 2 (2-04): a Lei de Moisés com maiúscula (lição 2 do ciclo 1; glossário, «lex (de Moisés)»)."
+  },
+  {
+   "bloco": "secao 1 trecho 7",
+   "antes": "do dissídio, a lei quis enviar",
+   "depois": "do dissídio, a Lei quis enviar",
+   "motivo": "H-mc10-14 (revisor): Fecho da Etapa 2 (2-04): a Lei de Moisés com maiúscula (lição 2 do ciclo 1; glossário, «lex (de Moisés)»)."
+  },
+  {
+   "bloco": "secao 1 trecho 8",
+   "antes": "que dera a lei, da acusação",
+   "depois": "que dera a Lei, da acusação",
+   "motivo": "H-mc10-15 (revisor): Fecho da Etapa 2 (2-04): a Lei de Moisés com maiúscula (lição 2 do ciclo 1; glossário, «lex (de Moisés)»)."
+  },
+  {
+   "bloco": "secao 1 trecho 8",
+   "antes": "o discurso à lei antiga",
+   "depois": "o discurso à Lei antiga",
+   "motivo": "H-mc10-16 (revisor): Fecho da Etapa 2 (2-04): a Lei de Moisés com maiúscula (lição 2 do ciclo 1; glossário, «lex (de Moisés)»)."
+  },
+  {
+   "bloco": "secao 1 trecho 15",
+   "antes": "segundo a vontade da lei de Moisés",
+   "depois": "segundo a vontade da Lei de Moisés",
+   "motivo": "H-mc10-17 (revisor): Fecho da Etapa 2 (2-04): a Lei de Moisés com maiúscula (lição 2 do ciclo 1; glossário, «lex (de Moisés)»)."
+  },
+  {
+   "bloco": "secao 1 trecho 21",
+   "antes": "E de fato a lei proibiu",
+   "depois": "E de fato a Lei proibiu",
+   "motivo": "H-mc10-18 (revisor): Fecho da Etapa 2 (2-04): a Lei de Moisés com maiúscula (lição 2 do ciclo 1; glossário, «lex (de Moisés)»)."
+  },
+  {
+   "bloco": "secao 3 trecho 8",
+   "antes": "as coisas da lei desde a juventude",
+   "depois": "as coisas da Lei desde a juventude",
+   "motivo": "H-mc10-19 (revisor): Fecho da Etapa 2 (2-04): a Lei de Moisés com maiúscula (lição 2 do ciclo 1; glossário, «lex (de Moisés)»)."
+  },
+  {
+   "bloco": "secao 3 trecho 8",
+   "antes": "observando a lei segundo a possibilidade",
+   "depois": "observando a Lei segundo a possibilidade",
+   "motivo": "H-mc10-20 (revisor): Fecho da Etapa 2 (2-04): a Lei de Moisés com maiúscula (lição 2 do ciclo 1; glossário, «lex (de Moisés)»)."
+  },
+  {
+   "bloco": "secao 3 trecho 9",
+   "antes": "os mandamentos da lei, embora menores",
+   "depois": "os mandamentos da Lei, embora menores",
+   "motivo": "H-mc10-21 (revisor): Fecho da Etapa 2 (2-04): a Lei de Moisés com maiúscula (lição 2 do ciclo 1; glossário, «lex (de Moisés)»)."
+  },
+  {
+   "bloco": "secao 3 trecho 9",
+   "antes": "de menos na lei: porque não veio dissolver a lei, mas",
+   "depois": "de menos na Lei: porque não veio dissolver a Lei, mas",
+   "motivo": "H-mc10-22 (revisor): Fecho da Etapa 2 (2-04): a Lei de Moisés com maiúscula (lição 2 do ciclo 1; glossário, «lex (de Moisés)»)."
+  },
+  {
+   "bloco": "secao 4 trecho 1",
+   "antes": "os preceitos da lei nem isto",
+   "depois": "os preceitos da Lei nem isto",
+   "motivo": "H-mc10-23 (revisor): Fecho da Etapa 2 (2-04): a Lei de Moisés com maiúscula (lição 2 do ciclo 1; glossário, «lex (de Moisés)»)."
+  },
+  {
+   "bloco": "secao 1 trecho 3",
+   "antes": "como Mateus recorda;",
+   "depois": "como Mateus menciona;",
+   "motivo": "H-mc10-24 (revisor): Fecho da Etapa 2 (2-04): «commemorare» → «mencionar» (glossário; lição 8 do ciclo 1)."
+  },
+  {
+   "bloco": "secao 1 trecho 6",
+   "antes": "o terem lembrado",
+   "depois": "o terem mencionado",
+   "motivo": "H-mc10-25 (revisor): Fecho da Etapa 2 (2-04): «commemorare» → «mencionar» (glossário; lição 8 do ciclo 1)."
+  },
+  {
+   "bloco": "secao 5 trecho 5",
+   "antes": "Recorda, porém, cada coisa",
+   "depois": "Menciona, porém, cada coisa",
+   "motivo": "H-mc10-26 (revisor): Fecho da Etapa 2 (2-04): «commemorare» → «mencionar» (glossário; lição 8 do ciclo 1)."
+  },
+  {
+   "bloco": "secao 8 trecho 2",
+   "antes": "Marcos recordou o seu nome",
+   "depois": "Marcos mencionou o seu nome",
+   "motivo": "H-mc10-27 (revisor): Fecho da Etapa 2 (2-04): «commemorare» → «mencionar» (glossário; lição 8 do ciclo 1)."
+  },
+  {
+   "bloco": "secao 8 trecho 3",
+   "antes": "quis recordar só aquele",
+   "depois": "quis mencionar só aquele",
+   "motivo": "H-mc10-28 (revisor): Fecho da Etapa 2 (2-04): «commemorare» → «mencionar» (glossário; lição 8 do ciclo 1)."
+  },
+  {
+   "bloco": "secao 8 trecho 3",
+   "antes": "como recordando, em outro cego",
+   "depois": "como mencionando, em outro cego",
+   "motivo": "H-mc10-29 (revisor): Fecho da Etapa 2 (2-04): «commemorare» → «mencionar» (glossário; lição 8 do ciclo 1)."
+  },
+  {
+   "bloco": "secao 3 trecho 8",
+   "antes": "diminuição do amor anterior",
+   "depois": "diminuição da dileção anterior",
+   "motivo": "H-mc10-30 (revisor): Fecho da Etapa 2 (2-04): «dilectio» → «dileção» (glossário)."
+  },
+  {
+   "bloco": "secao 3 trecho 6",
+   "antes": "que a justiça da lei, guardada",
+   "depois": "que a justiça da Lei, guardada",
+   "motivo": "H-mc10-31 (revisor): Fecho da Etapa 2 (2-04): a Lei de Moisés com maiúscula (lição 2 do ciclo 1; glossário, «lex (de Moisés)»)."
   }
  ],
  "duvidas_de_traducao": [
@@ -248,19 +434,19 @@
   {
    "bloco": "secao 1 trecho 6",
    "latim": "nam et voluntas ejus ita se habebat ut non eis redderet rationem cur illud Moyses permiserit, nisi prius ipsi hoc commemorassent",
-   "traducao": "pois a vontade dele também se dispunha de modo a não lhes dar a razão por que Moisés o permitiu, senão depois de eles mesmos o terem lembrado",
+   "traducao": "pois a vontade dele também se dispunha de modo a não lhes dar a razão por que Moisés o permitiu, senão depois de eles mesmos o terem mencionado",
    "nota": "«se habebat ut» → «se dispunha de modo a»."
   },
   {
    "bloco": "secao 1 trecho 6",
    "latim": "repondit eis de ipse lege per Moysen data",
-   "traducao": "respondeu-lhes da própria lei dada por Moisés",
+   "traducao": "respondeu-lhes da própria Lei dada por Moisés",
    "nota": "«repondit» → «respondit» (D5, l412:910:1675, certo): «respondeu»; «de ipse lege» (lido «de ipsa lege») → «da própria lei»."
   },
   {
    "bloco": "secao 1 trecho 6",
    "latim": "de ipse lege per Moysen data",
-   "traducao": "da própria lei dada por Moisés",
+   "traducao": "da própria Lei dada por Moisés",
    "nota": "«ipse» (Parma) lido «ipsa», para concordar com «lege»; a forma não está no D5."
   },
   {
@@ -302,7 +488,7 @@
   {
    "bloco": "secao 1 trecho 8",
    "latim": "statim ad antiquam legem sermonem reduoit",
-   "traducao": "logo reconduz o discurso à lei antiga",
+   "traducao": "logo reconduz o discurso à Lei antiga",
    "nota": "«reduoit» → «reducit» (D5, l412:1401:3844, provável): «reconduz»; «sermonem» → «discurso» (glossário)."
   },
   {
@@ -434,13 +620,13 @@
   {
    "bloco": "secao 3 trecho 8",
    "latim": "circa finem vero neque diminutionem prioris dilectionis consecutus est, sicut neque perfectionem suscepit",
-   "traducao": "quanto ao fim, porém, não obteve diminuição do amor anterior, assim como não recebeu a perfeição",
+   "traducao": "quanto ao fim, porém, não obteve diminuição da dileção anterior, assim como não recebeu a perfeição",
    "nota": "«circa finem» → «quanto ao fim»."
   },
   {
    "bloco": "secao 3 trecho 9",
    "latim": "sed nihilominus quae in lege minus fuerat his qui perfecti esse desiderant ostendit",
-   "traducao": "mas mostra, contudo, aos que desejam ser perfeitos o que fora de menos na lei",
+   "traducao": "mas mostra, contudo, aos que desejam ser perfeitos o que fora de menos na Lei: porque não veio dissolver a Lei, mas",
    "nota": "«minus fuerat» → «fora de menos» (faltara); ver G."
   },
   {
@@ -698,13 +884,13 @@
   {
    "bloco": "secao 8 trecho 3",
    "latim": "Hinc est ergo quod ipsum solum voluit commemorare Marcus cujus illuminatio tam claram famam huic miraculo comparavit quam erat nota calamitas",
-   "traducao": "Daí é, pois, que Marcos quis recordar só aquele cuja iluminação procurou a este milagre fama tão clara quanto era notória a calamidade",
+   "traducao": "Daí é, pois, que Marcos quis mencionar só aquele cuja iluminação procurou a este milagre fama tão clara quanto era notória a calamidade",
    "nota": "«comparavit» → «procurou» (granjeou)."
   },
   {
    "bloco": "secao 8 trecho 3",
    "latim": "Lucas vero quamvis omnino eodem modo factum, tamen in alio caeco intelligendus est par commemorare miraculum",
-   "traducao": "Lucas, porém, embora feito de todo do mesmo modo, deve contudo ser entendido como recordando, em outro cego, um milagre semelhante",
+   "traducao": "Lucas, porém, embora feito de todo do mesmo modo, deve contudo ser entendido como mencionando, em outro cego, um milagre semelhante",
    "nota": "a frase não tem verbo para «factum»; traduzi como está; ver G."
   },
   {
@@ -778,7 +964,7 @@
    "bloco": "secao 1 trecho 8",
    "parma": "reduoit",
    "le": "reducit",
-   "traducao": "logo reconduz o discurso à lei antiga",
+   "traducao": "logo reconduz o discurso à Lei antiga",
    "nota": "«reduoit» → «reducit» (D5, provável): «reconduz»."
   },
   {
@@ -802,7 +988,7 @@
    "bloco": "secao 1 trecho 6",
    "parma": "repondit",
    "le": "respondit",
-   "traducao": "respondeu-lhes da própria lei",
+   "traducao": "respondeu-lhes da própria Lei dada por Moisés",
    "nota": "«repondit» → «respondit» (D5): «respondeu»."
   },
   {
@@ -818,7 +1004,7 @@
    "bloco": "secao 1 trecho 6",
    "parma": "ipse",
    "le": "ipsa",
-   "traducao": "respondeu-lhes da própria lei",
+   "traducao": "respondeu-lhes da própria Lei dada por Moisés",
    "nota": "Revisão (ciclo 3, regra D6): Parma imprime «ipse» (visto na imagem, p. 396); a tradução segue «ipsa» (tabela D5, certo)."
   },
   {
@@ -2413,5 +2599,43 @@
     2
    ]
   }
- ]
+ ],
+ "fecho_da_etapa_2": {
+  "tarefa": "2-04",
+  "data": "2026-12-25",
+  "mudancas": [
+   "H-mc10-01",
+   "H-mc10-02",
+   "H-mc10-03",
+   "H-mc10-04",
+   "H-mc10-05",
+   "H-mc10-06",
+   "H-mc10-07",
+   "H-mc10-08",
+   "H-mc10-09",
+   "H-mc10-10",
+   "H-mc10-11",
+   "H-mc10-12",
+   "H-mc10-13",
+   "H-mc10-14",
+   "H-mc10-15",
+   "H-mc10-16",
+   "H-mc10-17",
+   "H-mc10-18",
+   "H-mc10-19",
+   "H-mc10-20",
+   "H-mc10-21",
+   "H-mc10-22",
+   "H-mc10-23",
+   "H-mc10-24",
+   "H-mc10-25",
+   "H-mc10-26",
+   "H-mc10-27",
+   "H-mc10-28",
+   "H-mc10-29",
+   "H-mc10-30",
+   "H-mc10-31"
+  ],
+  "nota": "Uniformização dos 17 textos no fecho da Etapa 2, pelo revisor, com autorização do responsável: só formas com regra já decidida (TRADUCAO.md e lições das revisões) e sem motivo registrado em contrário. Cada mudança está em «mudancas_na_segunda_leitura», com o motivo; a conferência foi refeita sobre o texto novo, e «tarefa» e «data» continuam as do fechamento do capítulo."
+ }
 }

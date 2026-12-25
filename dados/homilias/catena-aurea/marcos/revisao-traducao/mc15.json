@@ -6,7 +6,7 @@
  "original": "latim/mc15.txt",
  "traducao": "portugues/mc15.txt",
  "sha256_original": "00502b706e3f42dee904f3bca6d1d79342effe6c0089499a7074dd9693eaee75",
- "sha256_traducao": "44b8aad67c9b94113f09b3eef5607323e17acefbf0710a35f94bdea4b20a5312",
+ "sha256_traducao": "468f505759105381223b85cddab96829518fa77617dc534ed76a6ce953768798",
  "blocos_conferidos": [
   "secao 1 evangelho",
   "secao 1 trecho 1",
@@ -376,6 +376,24 @@
    "antes": "e envolve com coração limpo e morto aos pecados, estabelecido com o amparo da fé e fecha com o opérculo",
    "depois": "e, com coração limpo e morto aos pecados, envolve-o, estabelecido com o amparo da fé, e fecha-o com o opérculo",
    "motivo": "R-mc15-42 (revisor): «et … involvit … stabilitum … et … claudit»: o objeto é o sacrifício, e «stabilitum» concorda com ele."
+  },
+  {
+   "bloco": "secao 4 trecho 9",
+   "antes": "\nOu então vinho com mirra, isto",
+   "depois": "\nOu então, vinho com mirra, isto",
+   "motivo": "H-mc15-01 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 4 trecho 25",
+   "antes": "o judaico, porém, a lei escrita",
+   "depois": "o judaico, porém, a Lei escrita",
+   "motivo": "H-mc15-02 (revisor): Fecho da Etapa 2 (2-04): a Lei de Moisés com maiúscula (lição 2 do ciclo 1; glossário, «lex (de Moisés)»)."
+  },
+  {
+   "bloco": "secao 4 trecho 20",
+   "antes": "toda língua recordasse a perfídia",
+   "depois": "toda língua mencionasse a perfídia",
+   "motivo": "H-mc15-03 (revisor): Fecho da Etapa 2 (2-04): «commemorare» → «mencionar» (glossário; lição 8 do ciclo 1)."
   }
  ],
  "duvidas_de_traducao": [
@@ -1918,5 +1936,15 @@
     1
    ]
   }
- ]
+ ],
+ "fecho_da_etapa_2": {
+  "tarefa": "2-04",
+  "data": "2026-12-25",
+  "mudancas": [
+   "H-mc15-01",
+   "H-mc15-02",
+   "H-mc15-03"
+  ],
+  "nota": "Uniformização dos 17 textos no fecho da Etapa 2, pelo revisor, com autorização do responsável: só formas com regra já decidida (TRADUCAO.md e lições das revisões) e sem motivo registrado em contrário. Cada mudança está em «mudancas_na_segunda_leitura», com o motivo; a conferência foi refeita sobre o texto novo, e «tarefa» e «data» continuam as do fechamento do capítulo."
+ }
 }

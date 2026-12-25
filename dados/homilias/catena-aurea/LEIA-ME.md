@@ -18,6 +18,7 @@ por Marcos, como piloto, com aprovação do responsável em 23/12/2026.
 | [`marcos/portugues/`](marcos/portugues/) | a tradução conferida, capítulo por capítulo; a conferência de cada um em [`marcos/revisao-traducao/`](marcos/revisao-traducao/) |
 | [`marcos/oficina/`](marcos/oficina/) | os rascunhos e as especificações da conferência, antes de o capítulo ficar completo |
 | [`marcos/RELATORIO-ETAPA1.md`](marcos/RELATORIO-ETAPA1.md) | o relatório da Etapa 1: como o texto foi feito, o que o garante, os limites e a lista dos erros de impressão de Parma para a decisão do responsável |
+| [`marcos/RELATORIO-ETAPA2.md`](marcos/RELATORIO-ETAPA2.md) | o relatório da Etapa 2: como a tradução foi feita, o que a garante, o latim corrigido durante a tradução, a uniformização do fecho e os limites |
 
 Situação: Etapas 0 e 1 concluídas. Os erros de impressão de Parma ficam no
 texto latino como Parma os imprime (D5). A divisão em trechos foi corrigida
@@ -27,5 +28,5 @@ achadas na tradução e numa busca em todo o Marcos foram vistas na imagem e cor
 pelo responsável em 24/12/2026, e o piloto (o prólogo e Mc 1,1-11), aprovado
 no mesmo dia; os capítulos seguintes vão em lotes pela oficina do tradutor
 (`marcos/oficina/`); o ciclo 1 (o resto de Mc 1 e Mc 2) está traduzido,
-revisto e aprovado, assim como os ciclos 2 (Mc 3 a 6), 3 (Mc 7 a 10) e 4 (Mc 11 a 14); o ciclo 5 (Mc 15 e 16), o último, também foi aprovado. Com ele, os 17 textos de Marcos estão traduzidos e conferidos; o fecho da Etapa 2 (a harmonização dos 17 textos) e a Etapa 3 (o site) pedem autorização própria. A tradução é do projeto, feita do latim, e o site precisará de
+revisto e aprovado, assim como os ciclos 2 (Mc 3 a 6), 3 (Mc 7 a 10) e 4 (Mc 11 a 14); o ciclo 5 (Mc 15 e 16), o último, também foi aprovado. Com ele, os 17 textos de Marcos estão traduzidos e conferidos. O fecho da Etapa 2 (tarefa 2-04, autorizado pelo responsável) os uniformizou: 141 mudanças, só onde a regra já estava decidida, com a conferência refeita (`marcos/RELATORIO-ETAPA2.md`); aguarda a avaliação do responsável. A Etapa 3 (o site) pede autorização própria. A tradução é do projeto, feita do latim, e o site precisará de
 revisão humana.

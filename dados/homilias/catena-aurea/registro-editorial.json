@@ -164,7 +164,7 @@
   },
   "etapa_2": {
    "titulo": "Tradução portuguesa de Marcos",
-   "estado": "em andamento",
+   "estado": "concluída; aguarda a avaliação do responsável",
    "aprovacao": "«Autorizar Etapa 2», resposta do responsável, em 24/12/2026 (UTC), à proposta da Etapa 2 (a tradução portuguesa, no fluxo da oficina de Vianney: o tradutor traduz em lotes e o revisor confere e aplica as correções, com diário).",
    "plano": "marcos/TRADUCAO.md",
    "metodo": "Tradução do latim de trabalho (Etapa 1), integral e fiel, com os mesmos blocos e linhas; os erros de impressão de Parma seguem a leitura de revisao/erros-de-parma.tsv (D5); as outras formas evidentemente erradas lêem-se pelo sentido, com a evidência das testemunhas, e ficam registradas. Cada capítulo passa pela verificação automática (ferramentas/homilias/catena/traducao.py) e pela segunda leitura com o latim, gravada em marcos/revisao-traducao/mcNN.json; as escolhas ficam em marcos/DIARIO-DA-TRADUCAO.md.",
@@ -338,9 +338,16 @@
        "aprovacao": "«Aprovar ciclo 5», resposta do responsável, em 25/12/2026 (UTC), à pergunta «Aprova o ciclo 5 (mc15 e mc16)?»"
       }
      ]
+    },
+    {
+     "id": "2-04",
+     "titulo": "Fecho da Etapa 2: uniformização dos 17 textos e relatório",
+     "estado": "concluída; aguarda a avaliação do responsável",
+     "autorizacao": "«Autorizar fecho Etapa 2», resposta do responsável, em 25/12/2026 (UTC), à pergunta «Autoriza o fecho da Etapa 2 de Marcos nesses termos?»: uniformizar os 17 textos só onde a regra já foi decidida (fórmulas fixas, vocabulário fixado, indicações e autores), devolver ao responsável o que não tiver regra, e fechar com relatório, registro, testes e commit.",
+     "resultado": "141 mudanças em 15 capítulos (H-mcNN-NN; mc00 e mc02 sem mudança): 6 «por isso se segue» (as seis do piloto, mc01), 71 «Ou então,» para «Vel», 23 da Lei de Moisés com maiúscula (26 ocorrências), 26 «commemorare» → «mencionar», 7 «dilectio» → «dileção», 7 advérbios do Evangelho («protinus» → «imediatamente», «continuo» → «sem demora») e 1 «denuntiare» → «declarar». Autores e indicações já estavam uniformes. O que tinha motivo registrado no diário ficou, com o porquê. Aplicadas sobre a tradução conferida; a conferência de cada capítulo foi refeita (marcos/revisao-traducao/mcNN.json, com a lista «fecho_da_etapa_2»), e conferir dá 17 capítulos, 0 erros. Registradas no diário oficial (marcos/DIARIO-DA-TRADUCAO.md, «Fecho da Etapa 2») e em marcos/oficina/revisao.md (fecho e lições para os próximos livros). Relatório: marcos/RELATORIO-ETAPA2.md. Nenhum caso sem regra decidida pediu decisão do responsável."
     }
    ],
-   "pendente_do_responsavel": "Autorizar o fecho da Etapa 2 de Marcos (a harmonização dos 17 textos e o relatório da etapa). A Etapa 3 (o site) e a publicação pedem autorização própria."
+   "pendente_do_responsavel": "Avaliar o fecho da Etapa 2 (marcos/RELATORIO-ETAPA2.md) e autorizar a Etapa 3 de Marcos (o site, D2). A publicação pede autorização própria."
   },
   "etapa_3": {
    "titulo": "Integração ao site e distribuição pelos versículos",

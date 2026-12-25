@@ -6,7 +6,7 @@
  "original": "latim/mc11.txt",
  "traducao": "portugues/mc11.txt",
  "sha256_original": "9d50bf321e8b1a5483409c11412a3fff15c729059475bfc7d64753a19cd3be3c",
- "sha256_traducao": "d465aa90a1a1dcf026531f28a45bddcc76675a3785164982bb35fbb555c413a1",
+ "sha256_traducao": "db4b5261da994f4b0709510e61cb3f6b55e0a47978c172bb36888c94bb5517ed",
  "blocos_conferidos": [
   "secao 1 evangelho",
   "secao 1 trecho 1",
@@ -172,7 +172,7 @@
   {
    "bloco": "secao 1 trecho 26",
    "antes": "eram os demônios, a quem os apóstolos foram mais fortes.",
-   "depois": "são os demônios, e os apóstolos foram mais fortes do que eles.",
+   "depois": "\nOu então, os que proibiam são os demônios, e os apóstolos foram mais fortes do que eles.",
    "motivo": "R-mc11-13 (revisor): «Vel prohibentes sunt daemones, quibus fuerunt Apostoli fortiores»: «quibus» é o segundo termo da comparação («mais fortes do que eles»), e o verbo da primeira oração é presente («sunt»)."
   },
   {
@@ -234,6 +234,66 @@
    "antes": "Segue-se: E, respondendo, Jesus disse-lhes:",
    "depois": "Segue-se: Respondendo Jesus, disse-lhes:",
    "motivo": "R-mc11-23 (revisor): «Sequitur: Respondens Jesus, ait illis»: a ligação não tem «Et», que é do Evangelho da seção."
+  },
+  {
+   "bloco": "secao 1 trecho 15",
+   "antes": "\nOu então hosana, isto é, salva,",
+   "depois": "\nOu então, hosana, isto é, salva,",
+   "motivo": "H-mc11-01 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 1 trecho 21",
+   "antes": "\nOu então o acharam atado diante",
+   "depois": "\nOu então, o acharam atado diante",
+   "motivo": "H-mc11-02 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 1 trecho 22",
+   "antes": "\nOu então com razão estava na",
+   "depois": "\nOu então, com razão estava na",
+   "motivo": "H-mc11-03 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 1 trecho 23",
+   "antes": "\nOu então na encruzilhada, isto é,",
+   "depois": "\nOu então, na encruzilhada, isto é,",
+   "motivo": "H-mc11-04 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 1 trecho 24",
+   "antes": "\nOu então na encruzilhada, isto é,",
+   "depois": "\nOu então, na encruzilhada, isto é,",
+   "motivo": "H-mc11-05 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 1 trecho 26",
+   "antes": "\nOu então os que proibiam são",
+   "depois": "\nOu então, os que proibiam são",
+   "motivo": "H-mc11-06 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 1 trecho 27",
+   "antes": "\nOu então os mestres dos erros,",
+   "depois": "\nOu então, os mestres dos erros,",
+   "motivo": "H-mc11-07 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 1 trecho 28",
+   "antes": "\nOu então põem as suas vestes;",
+   "depois": "\nOu então, põem as suas vestes;",
+   "motivo": "H-mc11-08 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 1 trecho 29",
+   "antes": "\nOu então muitos estendem as suas",
+   "depois": "\nOu então, muitos estendem as suas",
+   "motivo": "H-mc11-09 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 4 trecho 12",
+   "antes": "\nOu então porque pelo nome de",
+   "depois": "\nOu então, porque pelo nome de",
+   "motivo": "H-mc11-10 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
   }
  ],
  "duvidas_de_traducao": [
@@ -1609,5 +1669,22 @@
     2
    ]
   }
- ]
+ ],
+ "fecho_da_etapa_2": {
+  "tarefa": "2-04",
+  "data": "2026-12-25",
+  "mudancas": [
+   "H-mc11-01",
+   "H-mc11-02",
+   "H-mc11-03",
+   "H-mc11-04",
+   "H-mc11-05",
+   "H-mc11-06",
+   "H-mc11-07",
+   "H-mc11-08",
+   "H-mc11-09",
+   "H-mc11-10"
+  ],
+  "nota": "Uniformização dos 17 textos no fecho da Etapa 2, pelo revisor, com autorização do responsável: só formas com regra já decidida (TRADUCAO.md e lições das revisões) e sem motivo registrado em contrário. Cada mudança está em «mudancas_na_segunda_leitura», com o motivo; a conferência foi refeita sobre o texto novo, e «tarefa» e «data» continuam as do fechamento do capítulo."
+ }
 }

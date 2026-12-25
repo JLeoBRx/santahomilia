@@ -95,6 +95,30 @@
    "antes": "“O leito foi estreitado; dela",
    "depois": "“O leito foi estreitado;” dela",
    "motivo": "R-mc07-16 (revisor): Parma fecha a citação de Isaías depois de «stratum;» (vista na imagem, p. 380); o latim de trabalho perdia as aspas de fecho e foi corrigido (G-29)."
+  },
+  {
+   "bloco": "secao 1 trecho 12",
+   "antes": "\nOu então pode dizer-se que os",
+   "depois": "\nOu então, pode dizer-se que os",
+   "motivo": "H-mc07-01 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 2 trecho 15",
+   "antes": "\nOu então a estultícia é quando",
+   "depois": "\nOu então, a estultícia é quando",
+   "motivo": "H-mc07-02 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 3 trecho 3",
+   "antes": "\nOu então entra às ocultas, para",
+   "depois": "\nOu então, entra às ocultas, para",
+   "motivo": "H-mc07-03 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 3 trecho 9",
+   "antes": "pelo mérito do antigo amor",
+   "depois": "pelo mérito da antiga dileção",
+   "motivo": "H-mc07-04 (revisor): Fecho da Etapa 2 (2-04): «dilectio» → «dileção» (glossário)."
   }
  ],
  "duvidas": [

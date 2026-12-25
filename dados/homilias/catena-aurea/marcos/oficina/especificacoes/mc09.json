@@ -53,6 +53,72 @@
    "antes": "tanto mais se afastam da virtude da concórdia",
    "depois": "tanto mais se tornam insensatos, longe da virtude da concórdia",
    "motivo": "R-mc09-09 (revisor): Parma imprime «respiscunt» (vista na imagem, p. 394), que não é palavra latina, como Vivès; Turim «resipiscunt», que inverte o sentido. A leitura «desipiunt» é conjectura pelo sentido e pelo jogo «sapiunt … desipiunt» (tabela D5, provável; G-44). «se afastam» não traduzia nenhuma das formas."
+  },
+  {
+   "bloco": "secao 1 trecho 20",
+   "antes": "\nOu então as vestes brancas são",
+   "depois": "\nOu então, as vestes brancas são",
+   "motivo": "H-mc09-01 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 1 trecho 21",
+   "antes": "\nOu então talvez possamos considerar moralmente",
+   "depois": "\nOu então, talvez possamos considerar moralmente",
+   "motivo": "H-mc09-02 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 1 trecho 23",
+   "antes": "\nOu então isto significa que, na",
+   "depois": "\nOu então, isto significa que, na",
+   "motivo": "H-mc09-03 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 2 trecho 7",
+   "antes": "\nOu então os discípulos julgavam que",
+   "depois": "\nOu então, os discípulos julgavam que",
+   "motivo": "H-mc09-04 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 6 trecho 15",
+   "antes": "\nOu então isto se diz porque",
+   "depois": "\nOu então, isto se diz porque",
+   "motivo": "H-mc09-05 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 6 trecho 16",
+   "antes": "\nOu então bom é o sal:",
+   "depois": "\nOu então, bom é o sal:",
+   "motivo": "H-mc09-06 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 6 trecho 20",
+   "antes": "\nOu então isto se diz contra",
+   "depois": "\nOu então, isto se diz contra",
+   "motivo": "H-mc09-07 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 6 trecho 22",
+   "antes": "\nOu então quem se constringe ao",
+   "depois": "\nOu então, quem se constringe ao",
+   "motivo": "H-mc09-08 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 6 trecho 23",
+   "antes": "Marcos recorda que o Senhor disse",
+   "depois": "Marcos menciona que o Senhor disse",
+   "motivo": "H-mc09-09 (revisor): Fecho da Etapa 2 (2-04): «commemorare» → «mencionar» (glossário; lição 8 do ciclo 1)."
+  },
+  {
+   "bloco": "secao 3 evangelho",
+   "antes": "E logo, exclamando, o pai",
+   "depois": "E sem demora, exclamando, o pai",
+   "motivo": "H-mc09-10 (revisor): Fecho da Etapa 2 (2-04): no Evangelho e na sua repetição pelo comentário, «protinus» → «imediatamente» e «continuo» → «sem demora» (glossário; G-05 do piloto); «statim» → «logo»."
+  },
+  {
+   "bloco": "secao 3 trecho 15",
+   "antes": "E logo, exclamando, o pai",
+   "depois": "E sem demora, exclamando, o pai",
+   "motivo": "H-mc09-11 (revisor): Fecho da Etapa 2 (2-04): no Evangelho e na sua repetição pelo comentário, «protinus» → «imediatamente» e «continuo» → «sem demora» (glossário; G-05 do piloto); «statim» → «logo»."
   }
  ],
  "duvidas": [
@@ -125,7 +191,7 @@
   {
    "bloco": "secao 1 trecho 23",
    "latim": "Vel hoc significat, quia in gloria videbimus et legem et Prophetas cum ipso loquentes",
-   "traducao": "Ou então isto significa que, na glória, veremos a Lei e os profetas falando com ele",
+   "traducao": "\nOu então, isto significa que, na glória, veremos a Lei e os profetas falando com ele",
    "nota": "«legem» → «a Lei» (maiúscula); «Prophetas» → «profetas» minúsculo."
   },
   {
@@ -389,7 +455,7 @@
   {
    "bloco": "secao 6 trecho 23",
    "latim": "Haec Marcus Dominum locutum fuisse contextim commemorat",
-   "traducao": "Marcos recorda que o Senhor disse estas coisas em contexto",
+   "traducao": "Marcos menciona que o Senhor disse estas coisas em contexto",
    "nota": "«contextim» → «em contexto» (de seguida)."
   }
  ],

@@ -6,7 +6,7 @@
  "original": "latim/mc16.txt",
  "traducao": "portugues/mc16.txt",
  "sha256_original": "51ffefda86a7afac8fcabafb542709e6c1df21f9057744dccf09c2fa689ee7b3",
- "sha256_traducao": "13367333160d528cb77f458719180005f6ebc09600dff8842097c8473120518c",
+ "sha256_traducao": "65b21366b33efda7bd0b3b9e58ac62c073902bf2b6649aa434c603d97cc9010b",
  "blocos_conferidos": [
   "secao 1 evangelho",
   "secao 1 trecho 1",
@@ -235,6 +235,30 @@
    "antes": "sobre: aquilo, Cooperando o Senhor",
    "depois": "sobre o passo: Cooperando o Senhor",
    "motivo": "R-mc16-22 (revisor): G-26: «super illud» como «immediate ante illud» → «imediatamente antes do passo»."
+  },
+  {
+   "bloco": "secao 1 trecho 22",
+   "antes": "\nOu então apareceu coberto com estola",
+   "depois": "\nOu então, apareceu coberto com estola",
+   "motivo": "H-mc16-01 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
+  },
+  {
+   "bloco": "secao 3 trecho 1",
+   "antes": "recorda a última das aparições",
+   "depois": "menciona a última das aparições",
+   "motivo": "H-mc16-02 (revisor): Fecho da Etapa 2 (2-04): «commemorare» → «mencionar» (glossário; lição 8 do ciclo 1)."
+  },
+  {
+   "bloco": "secao 4 trecho 2",
+   "antes": "que se recordam nos Atos",
+   "depois": "que se mencionam nos Atos",
+   "motivo": "H-mc16-03 (revisor): Fecho da Etapa 2 (2-04): «commemorare» → «mencionar» (glossário; lição 8 do ciclo 1)."
+  },
+  {
+   "bloco": "secao 1 trecho 22",
+   "antes": "da veste denuncia o esplendor",
+   "depois": "da veste declara o esplendor",
+   "motivo": "H-mc16-04 (revisor): Fecho da Etapa 2 (2-04): «denuntiare» → «declarar»; «denunciar» é acusar (lição 8 do ciclo 1)."
   }
  ],
  "duvidas_de_traducao": [
@@ -1488,5 +1512,16 @@
     3
    ]
   }
- ]
+ ],
+ "fecho_da_etapa_2": {
+  "tarefa": "2-04",
+  "data": "2026-12-25",
+  "mudancas": [
+   "H-mc16-01",
+   "H-mc16-02",
+   "H-mc16-03",
+   "H-mc16-04"
+  ],
+  "nota": "Uniformização dos 17 textos no fecho da Etapa 2, pelo revisor, com autorização do responsável: só formas com regra já decidida (TRADUCAO.md e lições das revisões) e sem motivo registrado em contrário. Cada mudança está em «mudancas_na_segunda_leitura», com o motivo; a conferência foi refeita sobre o texto novo, e «tarefa» e «data» continuam as do fechamento do capítulo."
+ }
 }

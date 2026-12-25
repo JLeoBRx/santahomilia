@@ -131,6 +131,42 @@
    "antes": "@trecho Teofilato | Mc 12, a partir do meio do mesmo",
    "depois": "@trecho Teofilato | Mc 12, a partir do meio dele",
    "motivo": "R-mc12-22 (revisor): Indicação: «a med. illius» é «a partir do meio dele» na tabela das indicações (TRADUCAO.md) e em mc08 («Mc 8, a partir do meio dele»)."
+  },
+  {
+   "bloco": "secao 4 trecho 6",
+   "antes": "máximo da lei divina",
+   "depois": "máximo da Lei divina",
+   "motivo": "H-mc12-01 (revisor): Fecho da Etapa 2 (2-04): a Lei de Moisés com maiúscula (lição 2 do ciclo 1; glossário, «lex (de Moisés)»)."
+  },
+  {
+   "bloco": "secao 1 trecho 15",
+   "antes": "Marcos aqui não relata como respondido",
+   "depois": "Marcos aqui não menciona como respondido",
+   "motivo": "H-mc12-02 (revisor): Fecho da Etapa 2 (2-04): «commemorare» → «mencionar» (glossário; lição 8 do ciclo 1)."
+  },
+  {
+   "bloco": "secao 4 trecho 2",
+   "antes": "no amor de Deus e do próximo",
+   "depois": "na dileção de Deus e do próximo",
+   "motivo": "H-mc12-03 (revisor): Fecho da Etapa 2 (2-04): «dilectio» → «dileção» (glossário)."
+  },
+  {
+   "bloco": "secao 4 trecho 6",
+   "antes": "obras da fé e do amor",
+   "depois": "obras da fé e da dileção",
+   "motivo": "H-mc12-04 (revisor): Fecho da Etapa 2 (2-04): «dilectio» → «dileção» (glossário)."
+  },
+  {
+   "bloco": "secao 4 trecho 6",
+   "antes": "que opera pelo amor",
+   "depois": "que opera pela dileção",
+   "motivo": "H-mc12-05 (revisor): Fecho da Etapa 2 (2-04): «dilectio» → «dileção» (glossário)."
+  },
+  {
+   "bloco": "secao 3 trecho 11",
+   "antes": "\nOu porque, quando provou",
+   "depois": "\nOu então, porque, quando provou",
+   "motivo": "H-mc12-06 (revisor): Fecho da Etapa 2 (2-04): fórmula fixa «Ou então,» para «Vel» no começo do trecho (TRADUCAO.md, «Fórmulas fixas»)."
   }
  ],
  "duvidas": [
