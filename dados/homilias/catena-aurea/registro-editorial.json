@@ -402,7 +402,7 @@
   "etapas": {
    "etapa_0": {
     "titulo": "Inventário de João e plano da Etapa 1",
-    "estado": "concluída; aguarda a avaliação do responsável",
+    "estado": "concluída; avaliada pelo responsável, que autorizou a Etapa 1",
     "autorizacao": "«Autorizar João Etapa 0», resposta do responsável, em 25/12/2026 (UTC), à pergunta «Autoriza começar a Etapa 0 (levantamento) da Catena de João?», depois da publicação de Marcos e da correção do índice das leituras.",
     "tarefas": [
      {
@@ -431,6 +431,37 @@
      }
     ],
     "relatorio": "joao/INVENTARIO-ETAPA0.md"
+   },
+   "etapa_1": {
+    "titulo": "Texto latino de trabalho de João",
+    "estado": "em andamento",
+    "aprovacao": "«Autorizar Etapa 1 João», resposta do responsável, em 25/12/2026 (UTC), à pergunta «Autoriza a Etapa 1 de João com o OCR novo de Parma no lugar de Turim?»",
+    "plano": "joao/INVENTARIO-ETAPA0.md, seção 8",
+    "metodo": "Base: Parma, tomo 12 (D4). Três leituras: o OCR do archive.org de Parma, um OCR novo das imagens de Parma (Tesseract, latim), página por página, que dá a imagem e a posição de cada palavra, e o OCR do archive.org de Vivès, tomo 17. Turim 1902 não tem o volume de João no archive.org. As duas primeiras leituras são da mesma edição: a concordância delas contra Vivès não basta, e cada diferença entre palavras latinas válidas de Parma e de Vivès vai para a conferência na imagem de Parma. As leituras são alinhadas palavra a palavra e votam; o que as regras não resolvem também vai para a imagem, com a decisão registrada em joao/revisao/. As ferramentas são as de Marcos (ferramentas/homilias/catena/), adaptadas a João sem mudar o resultado de Marcos.",
+    "tarefas": [
+     {
+      "id": "1-01",
+      "titulo": "Fontes: a parte de João dos OCRs de Parma e Vivès e o OCR novo das imagens de Parma",
+      "estado": "pendente"
+     },
+     {
+      "id": "1-02",
+      "titulo": "Ferramentas de colação e divisão adaptadas a João (três leituras)",
+      "estado": "pendente"
+     },
+     {
+      "id": "1-03",
+      "titulo": "Texto latino capítulo por capítulo (prefácio e capítulos 1 a 21), com as dúvidas conferidas na imagem",
+      "estado": "pendente"
+     },
+     {
+      "id": "1-04",
+      "titulo": "Tabela de seções confirmada pelo texto, testes e relatório da Etapa 1",
+      "estado": "pendente"
+     }
+    ],
+    "relatorio": "joao/RELATORIO-ETAPA1.md",
+    "pendente_do_responsavel": "A Etapa 2 (tradução) depende de autorização do responsável."
    }
   }
  },

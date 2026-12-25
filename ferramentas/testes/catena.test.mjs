@@ -497,14 +497,18 @@ describe('Catena Aurea, João, Etapa 0', { skip: !fs.existsSync(path.join(C, 'jo
   const VULG_JO = [51, 25, 36, 54, 47, 72, 53, 59, 41, 42, 56, 50, 38, 31, 27, 33, 26, 40, 42, 31, 25];
   const ATUAL_JO = [51, 25, 36, 54, 47, 71, 53, 59, 41, 42, 57, 50, 38, 31, 27, 33, 26, 40, 42, 31, 25];
 
-  test('o registro de João guarda a autorização e as quatro tarefas, sem mudar as etapas de Marcos', () => {
+  test('o registro de João guarda as autorizações das Etapas 0 e 1, sem mudar as etapas de Marcos', () => {
     const e0 = R.joao.etapas.etapa_0;
     assert.match(e0.autorizacao, /«Autorizar João Etapa 0»/);
     assert.deepEqual(e0.tarefas.map((t) => t.id), ['0-01', '0-02', '0-03', '0-04']);
     assert.ok(e0.tarefas.every((t) => t.estado === 'concluída' && t.resultado));
-    assert.equal(e0.estado, 'concluída; aguarda a avaliação do responsável');
+    assert.equal(e0.estado, 'concluída; avaliada pelo responsável, que autorizou a Etapa 1');
     assert.ok(fs.existsSync(path.join(C, e0.relatorio)));
-    assert.ok(!R.joao.etapas.etapa_1, 'a Etapa 1 de João depende de autorização');
+    // a Etapa 1 foi autorizada depois; a Etapa 2 continua dependendo de autorização
+    const e1 = R.joao.etapas.etapa_1;
+    assert.match(e1.aprovacao, /«Autorizar Etapa 1 João»/);
+    assert.deepEqual(e1.tarefas.map((t) => t.id), ['1-01', '1-02', '1-03', '1-04']);
+    assert.ok(!R.joao.etapas.etapa_2, 'a Etapa 2 de João depende de autorização');
     assert.equal(R.etapas.etapa_0.relatorio, 'marcos/INVENTARIO-ETAPA0.md');
   });
 

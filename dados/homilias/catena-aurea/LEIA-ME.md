@@ -5,8 +5,10 @@ compilado por Santo Tomás de Aquino. **Marcos está publicado no site** desde
 25/12/2026, com autorização expressa do responsável. O trabalho começou por
 Marcos, como piloto, com aprovação do responsável em 23/12/2026.
 O segundo livro é João (decisão D7): a Etapa 0 (levantamento) foi autorizada
-pelo responsável em 25/12/2026 e está feita, à espera da avaliação dele; os
-arquivos ficam em `joao/`.
+pelo responsável em 25/12/2026 e está feita. Ele a avaliou e autorizou, no
+mesmo dia, a Etapa 1 (o texto latino), com o OCR novo de Parma no lugar de
+Turim, que não tem o volume de João; ela está em andamento. Os arquivos ficam
+em `joao/`.
 
 | Arquivo | O que é |
 |---|---|
