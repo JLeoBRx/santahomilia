@@ -1,0 +1,103 @@
+{
+ "mudancas": [],
+ "duvidas": [
+  {
+   "bloco": "secao 1 trecho 7",
+   "latim": "salus humani generis provenit",
+   "traducao": "a salvação do gênero humano surgiu",
+   "nota": "«provenit» (perfeito, ou presente de «provenire») → «surgiu»; frase de Jerônimo muito densa, registrada em G."
+  },
+  {
+   "bloco": "secao 1 trecho 7",
+   "latim": "Ecclesia, quando genus humanum exemplo suae resurrectionis animavit",
+   "traducao": "toda a Igreja cantasse os louvores de Cristo, segundo o exemplo das mulheres, quando animou o gênero humano pelo exemplo da sua ressurreição",
+   "nota": "«Ecclesia» é o sujeito de «caneret» (oração final); «quando … animavit» é subordinada temporal; registrado em G."
+  },
+  {
+   "bloco": "secao 1 trecho 13",
+   "latim": "Et plus jam magnus merito quam forma",
+   "traducao": "E mais grande já por mérito que por forma",
+   "nota": "«plus jam magnus» ao pé da letra («mais já grande»); a ordem das palavras do latim foi mantida; registrado em G."
+  },
+  {
+   "bloco": "secao 1 trecho 16",
+   "latim": "in aliqua septa maceriae debemus accipere, qua communitum locum tunc fuisse credibile est",
+   "traducao": "em alguns cercados de muro, pela qual é crível que o lugar estava então fortificado",
+   "nota": "«qua» é feminino singular e retoma «maceriae»; o plural «septa» fica «cercados»."
+  },
+  {
+   "bloco": "secao 1 trecho 21",
+   "latim": "non est ex mortali vellere, sed ex virtute vitali splendens caelesti lumine",
+   "traducao": "não é de lã mortal, mas de poder vital, resplandecendo com luz celeste",
+   "nota": "«vellere» → «lã»; «virtute» → «poder» (registrado em G:virtus); «splendens» concorda com «Stola»."
+  },
+  {
+   "bloco": "secao 1 trecho 26",
+   "latim": "nec tamen substantialiter, sed nuncupative",
+   "traducao": "não contudo substancialmente, mas por nome",
+   "nota": "«nuncupative» → «por nome» (literal: «nuncupativamente»)."
+  },
+  {
+   "bloco": "secao 1 trecho 38",
+   "latim": "Sepulcrum, qui mori non potest, timere nescit",
+   "traducao": "Quem não pode morrer não sabe temer o sepulcro",
+   "nota": "«Sepulcrum» é o objeto de «timere» (Arquivo e Vivès trazem a mesma forma); «qui mori non potest» é o sujeito (o anjo). Registrado em G."
+  },
+  {
+   "bloco": "secao 1 trecho 31",
+   "latim": "quia praecedet vos in Mulieribus dicitur ut nuntient Apostolis",
+   "traducao": "que vos precederá em Às mulheres se diz que anunciem aos apóstolos",
+   "nota": "falta «Galilaeam.» depois de «in» (o Tesseract a traz); não acrescentei a palavra; «Mulieribus» dativo → «às mulheres»; registrado em G."
+  },
+  {
+   "bloco": "secao 1 trecho 21",
+   "latim": "quia resurrectio recipit nil sinistram",
+   "traducao": "porque a ressurreição nada recebe da esquerda",
+   "nota": "«nil sinistram» (as testemunhas trazem a mesma forma) → «nada da esquerda»; registrado em G."
+  },
+  {
+   "bloco": "secao 2 trecho 3",
+   "latim": "ibi puncta: deinde dicas",
+   "traducao": "aí pontua: depois dize",
+   "nota": "«puncta» imperativo, «dicas» subjuntivo jussivo; registrado em G."
+  },
+  {
+   "bloco": "secao 2 trecho 5",
+   "latim": "Aut septem daemonia septem virtutibus spiritus contrarios dicit",
+   "traducao": "Ou diz sete demônios contrários às sete virtudes do espírito",
+   "nota": "sujeito de «dicit» (Marcos) não dito; «spiritus» genitivo singular → «do espírito»; registrado em G."
+  },
+  {
+   "bloco": "secao 3 trecho 4",
+   "latim": "Qui vero crediderit, condemnabitur",
+   "traducao": "Quem, porém, crer, será condenado",
+   "nota": "o latim traz «crediderit» onde o Evangelho traz «non crediderit»; traduzido como está; registrado em G."
+  },
+  {
+   "bloco": "secao 3 trecho 11",
+   "latim": "Hoc est, dispergent intellectuales",
+   "traducao": "Isto é, dispersarão os intelectuais",
+   "nota": "«intellectuales» sem substantivo; nenhuma palavra acrescentada; registrado em G."
+  },
+  {
+   "bloco": "secao 4 trecho 3",
+   "latim": "quo ad usque ad finem mundi redeat",
+   "traducao": "até que volte no fim do mundo",
+   "nota": "«quo ad usque ad» estranho (as testemunhas trazem a mesma forma); «redeat» subjuntivo → «volte»; registrado em G."
+  }
+ ],
+ "erros_de_parma": [
+  {
+   "chave": "l455:436:1387",
+   "bloco": "secao 1 trecho 41",
+   "parma": "exiernnt",
+   "le": "exierunt",
+   "traducao": "saíram depressa do monumento",
+   "nota": "«exiernnt» → «exierunt» (D5, certo; Vivès e Turim «exierunt»): «E saíram depressa do monumento com temor e grande alegria»."
+  }
+ ],
+ "exames": {
+  "secao 1 trecho 9: razao": "O trecho de Teofilato tem 17 palavras latinas; «Una sabbatorum» (2 palavras) pede «No primeiro dos sábados» (4 palavras), e o português precisa de artigos e de «se chamam» para «nuncupantur» e «dicitur»; nada foi acrescentado além da construção, e o trecho foi relido ao lado do latim.",
+  "secao 3 trecho 6: razao": "O trecho de Jerônimo tem 16 palavras latinas e é elíptico: o português exige «a incredulidade», «a dureza do coração de pedra», «para que lhe suceda» (duas vezes) e «o coração de carne cheio de caridade», com artigos e preposições que o latim dispensa; nada foi acrescentado além da construção, e o trecho foi relido ao lado do latim."
+ }
+}
