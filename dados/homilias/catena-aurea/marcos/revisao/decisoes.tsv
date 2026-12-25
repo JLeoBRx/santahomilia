@@ -1463,7 +1463,7 @@ l450:406:2554	declinaverunt,	imagem
 l450:353:2612	13:	imagem	
 l450:655:3637	3,	imagem	
 l450:2088:1020	=4.	imagem	
-l450:2375:1088	eum	imagem	
+l450:2375:1088	=eum	imagem	erro de impressão de Parma («cum formam servi scias»; Turim «cum»); revisão do ciclo 5, visto na imagem (p. 434); a decisão anterior, «eum» (sem nota), passa a erro de impressão
 l450:1879:2794	eum	imagem	
 l450:2572:2776	quod	imagem	
 l450:2562:2841	outem	imagem	possível erro de impressão de Parma, ou a de tipo gasto (Vivès e Turim «autem»)
@@ -1780,3 +1780,20 @@ l438:2363:483	=eum	imagem	erro de impressão de Parma (o objeto é a lei («eam 
 l439:124:1714	=Judaeis	imagem	erro de impressão de Parma (Turim «Jude» (Judae); «non quidem Judaeis peccatoribus» vem logo depois); revisão do ciclo 4, visto na imagem (p. 423)
 l440:1145:612	=spiritualibus	imagem	erro de impressão de Parma (Turim «spiritualis»; o paralelo «corporalis cibus»); revisão do ciclo 4, visto na imagem (p. 424)
 l445:781:1925	=unaquaequae	imagem	erro de impressão de Parma (a forma latina é «unaquaeque»); revisão do ciclo 4, visto na imagem (p. 429)
+
+# Revisão do ciclo 5 da tradução (mc15 e mc16, 25/12/2026), pela regra permanente D6 (o responsável, «Aprovar os três»): leituras do OCR que a votação errou e erros de impressão de Parma, achados na leitura ao lado da tradução e vistos na imagem de Parma (archive.org). Os erros de impressão ficam no latim, como Parma os imprime, e entram na tabela erros-de-parma.tsv (D5); a falta de «non» em mc16 é comum às três edições e entra na mesma tabela. Uma decisão anterior, que dava a forma de Parma («eum», mc15) como leitura sem nota, foi trocada no lugar (a nota guarda a decisão anterior).
+l446:1434:1496	=Tu	imagem	revisão do ciclo 5: a votação ficou com «Tv»; a imagem mostra «Tu» (p. 430)
+l446:2247:2236	=Christum.	imagem	revisão do ciclo 5: o OCR novo colou «Christum.Nihil» e a votação ficou com «Christum», sem o ponto e sem a palavra seguinte (reposta em P26); a imagem mostra «Christum. Nihil» (p. 430)
+l447:1161:1720	=Judaei	imagem	revisão do ciclo 5: a votação ficou com «Judoei»; a imagem mostra «Judaei» (p. 431)
+l448:555:2271	=idest,	imagem	revisão do ciclo 5: a votação ficou com «Idest,»; a imagem mostra «idest,», com minúscula (p. 432)
+l452:398:594	=si	imagem	revisão do ciclo 5: a votação ficou com «sj»; a imagem mostra «si» (p. 436)
+l448:438:2215	=loca	imagem	erro de impressão de Parma («in hoc montis loco»; Turim «loco»); revisão do ciclo 5, visto na imagem (p. 432)
+l448:653:2557	=sed	imagem	erro de impressão de Parma (Agostinho, depois de «cum felle mixtum»: «fel quippe pro amaritudine posuit»; Turim «fel»); revisão do ciclo 5, visto na imagem (p. 432)
+l450:915:2510	=quem	imagem	erro de impressão de Parma (o comparativo «signis multo fortioribus quam petistis»; Turim «quam»); revisão do ciclo 5, visto na imagem (p. 434)
+l451:2481:1523	=spiritulia,	imagem	erro de impressão de Parma (Parma imprime «spiritu-» no fim da linha e «lia» na seguinte; Turim «spiritualia»); revisão do ciclo 5, visto na imagem (p. 435)
+l452:2562:3573	=crediderunt.	imagem	revisão do ciclo 5: a votação ficou com «crediderunt,»; a imagem mostra «crediderunt.» (Evangelho da seção 3, no começo do capítulo) (p. 436)
+l454:2018:3537	=Christi	imagem	revisão do ciclo 5: a votação ficou com «Cbristi»; a imagem mostra «Christi» (p. 438)
+l455:366:2929	=»	imagem	revisão do ciclo 5: a votação ficou com «».»; a imagem mostra «laetitia. »» sem ponto depois das aspas (p. 439)
+l457:2015:1963	=et	imagem	revisão do ciclo 5: a votação ficou com «et.»; a imagem mostra «et sermonem», sem ponto (p. 441)
+l454:1285:1270	=sinistram.	imagem	erro de impressão de Parma (Turim «sinistrum»; Vivès também «sinistram»; a frase pede «nil … sinistrum», «nada de sinistro»); revisão do ciclo 5, visto na imagem (p. 438)
+l456:2647:1131	=crediderit,	imagem	erro de impressão de Parma, comum às três edições (falta «non» em Parma, e também em Vivès e Turim; é a citação de Mc 16,16 («et infra»), que o Evangelho do capítulo traz com «non crediderit»); revisão do ciclo 5, visto na imagem (p. 440)

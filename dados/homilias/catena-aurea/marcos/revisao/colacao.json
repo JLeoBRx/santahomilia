@@ -31,7 +31,7 @@
   ]
  },
  "palavras_repostas": {
-  "registradas": 25,
+  "registradas": 27,
   "aplicadas": [
    "P01",
    "P02",
@@ -57,16 +57,18 @@
    "P22",
    "P23",
    "P24",
-   "P25"
+   "P25",
+   "P26",
+   "P27"
   ]
  },
  "estatisticas": {
   "so_a_base": 840,
-  "decisao": 1768,
-  "pontuacao": 2762,
-  "unanime": 75471,
-  "maioria": 15519,
-  "lexico": 247,
+  "decisao": 1783,
+  "pontuacao": 2761,
+  "unanime": 75467,
+  "maioria": 15510,
+  "lexico": 246,
   "autor": 1408,
   "parma_no_empate": 38,
   "acrescentada": 6,
@@ -81,8 +83,8 @@
   "tirada": 478
  },
  "decisoes": {
-  "registradas": 1768,
-  "aplicadas": 1768,
+  "registradas": 1783,
+  "aplicadas": 1783,
   "sem_lugar": []
  },
  "duvidas_pendentes": 0,

@@ -11,7 +11,7 @@ Habebant Judaei hunc morem ut quem adjudicassent morti, ligatum judici traderent
 Tradiderunt itaque Jesum Romanis; sed et ipsi a Deo traditi fuerunt in manibus Romanorum, ut adimplerentur Scripturae dicentes Psal. 27: «Secundum opera manuum eorum retribue illis.»
 
 @ligacao
-Sequitur: Et interrogavit eum Pilatus: Tv es rex Judaeorum?
+Sequitur: Et interrogavit eum Pilatus: Tu es rex Judaeorum?
 
 @trecho Beda | (super Tu es rex Judaeorum?).
 Pilato nihil aliud criminis interrogante nisi utrum rex Judaeorum sit, arguuntur impietatis Judaei, quod nec falso quidem invenire potuerint quod objicerent Salvatori. Sequitur: At ille respondens ait illi, Tu dicis. Sic respondet, ut verum diceret, et sermo ejus calumniae non pateret.
@@ -48,7 +48,7 @@ Quod quidem solitus erat facere ut gratiam populi captaret, et praecipue in die 
 Sequitur: Et cum ascendisset turba, coepit rogare sicut semper faciebat illis.
 
 @trecho Augustinus | de cons. Evang. (lib. 3, cap. 8).
-Nulla quaestio est quod Matthaeus tacet ipsos petiisse ut aliquis eis dimitteretur, quod Marcus hic dicit. Nihil enim interest si alius aliud tacet, quod alius commemorat. Sequitur: Pilatus ergo respondit, et dixit: Vultis dimittam vobis regem Judaeorum? Sciebat enim quod per invidiam tradidissent eum summi sacerdotes. Quaeri potest quae verba Pilatus dixerit, utrum quae a Matthaeo, an quae a Marco referuntur? Aliud enim videtur esse: «Quem vultis dimittam vobis: Barabbam, an Jesum qui dicitur Christus?» ut Matthaeus refert cap. 27; aliud, Vultis vobis dimittam regem Judaeorum? ut hic dicitur. Sed quia Christos reges dicebant, et qui dixit, Illum an illum, manifestum est eum quaesisse an vellent dimitti regem Judaeorum, idest Christum autem interest sententiae quod hic tacuit Marcus de Barabba, hoc solum volens dicere quod ad Dominum pertinebat; quandoquidem in eorum responsione satis et ipse ostendit quem sibi dimitti voluerint: nam sequitur: Pontifices autem concitaverunt turbam, ut magis Barabbam dimitteret eis.
+Nulla quaestio est quod Matthaeus tacet ipsos petiisse ut aliquis eis dimitteretur, quod Marcus hic dicit. Nihil enim interest si alius aliud tacet, quod alius commemorat. Sequitur: Pilatus ergo respondit, et dixit: Vultis dimittam vobis regem Judaeorum? Sciebat enim quod per invidiam tradidissent eum summi sacerdotes. Quaeri potest quae verba Pilatus dixerit, utrum quae a Matthaeo, an quae a Marco referuntur? Aliud enim videtur esse: «Quem vultis dimittam vobis: Barabbam, an Jesum qui dicitur Christus?» ut Matthaeus refert cap. 27; aliud, Vultis vobis dimittam regem Judaeorum? ut hic dicitur. Sed quia Christos reges dicebant, et qui dixit, Illum an illum, manifestum est eum quaesisse an vellent dimitti regem Judaeorum, idest Christum. Nihil autem interest sententiae quod hic tacuit Marcus de Barabba, hoc solum volens dicere quod ad Dominum pertinebat; quandoquidem in eorum responsione satis et ipse ostendit quem sibi dimitti voluerint: nam sequitur: Pontifices autem concitaverunt turbam, ut magis Barabbam dimitteret eis.
 
 @trecho Beda | (super Pontifices concitaverunt turbam)
 Haeret Judaeis usque hodie sua petitio, quam tanto labore impetrarunt: quia enim data sibi optione pro Jesu latronem, pro Salvatore interfectorem elegerunt, merito salutem perdiderunt et vitam, et latrociniis ac seditionibus se intantum subdiderunt ut patriam regnumque suum, quod plus Christo amaverunt, perdiderint; et libertatem, corpus et animam nunquam receperint. Deinde aliam occasionem dat Pilatus liberandi Salvatorem, cum sequitur: Pilatus autem respondens ait illis: Quid ergo vultis faciam regi Judaeorum?
@@ -75,7 +75,7 @@ Volebat quidem satisfacere populo, idest eorum facere voluntatem, et non quod er
 Hic duo hirci adsunt: unus apompaeos, idest emissarius, cum peccato populi in desertum inferni absolutus dimittitur; alter pro peccatis absolutorum ut agnus occiditur. Pars Domini semper mactatur; pars diaboli, qui est magister eorum quod sonat Barabbas, effrenata in tartarum praecipitatur.
 
 @trecho Beda | (super Pilatus tradidit Jesum flagellatum).
-Jesus autem flagellatus non ab alio quam ab ipso Pilato intelligendus est: scribit namque Joannes cap. 19: «Apprehendit Pilatus Jesum, et flagellavit:» quod quidem ideo fecisse credendus est, ut satiati poenis ac opprobriis ejus, Judoei mortem ultra sitire desisterent.
+Jesus autem flagellatus non ab alio quam ab ipso Pilato intelligendus est: scribit namque Joannes cap. 19: «Apprehendit Pilatus Jesum, et flagellavit:» quod quidem ideo fecisse credendus est, ut satiati poenis ac opprobriis ejus, Judaei mortem ultra sitire desisterent.
 
 @secao 3 | Vulgata Mc 15,16-20 | atual Mc 15,16-20 | Parma p. 429 (Evangelho), p. 431 (comentário)
 @evangelho
@@ -134,7 +134,7 @@ Cum autem alii per merita patrum suorum commemorentur, alii per merita filiorum 
 Vel quia Simon iste non Hierosolymita, sed Cyrenaeus esse perhibetur (Cyrene enim Lybiae civitas est); recte per eum populi Gentium designantur, qui quondam peregrini et hospites testamentorum, nunc obediendo heredes sunt Dei, coheredes autem Christi. Unde apte Simon obediens, Cyrene heres interpretatur. De villa autem venisse refertur: villa enim graece pagus dicitur: unde Paganos appellamus eos quos a civitate Dei alienos videmus. De pago igitur egrediens Simon crucem portat post Jesum, cum populus nationum paganis ritibus derelictis vestigia dominicae passionis obedienter amplectitur. Sequitur: Et perduxerunt eum in Golgotha locum, quod est interpretatum Calvariae locus. Extra urbem et foris portam loca sunt in quibus truncantur capita damnatorum; et Calvariae, idest decollatorum, sumpsere nomen. Propterea autem ibi crucifixus est Dominus, ut ubi prius erat area damnatorum, ibi erigerentur vexilla martyrii.
 
 @trecho Hieronymus | (super Crucifixerunt).
-Tradunt autem Judaei quod in hoc montis loca immolatus est aries pro Isaac; et ibi decalvatur; Idest, a carne sua, carnali videlicet Judaea, separatur.
+Tradunt autem Judaei quod in hoc montis loca immolatus est aries pro Isaac; et ibi decalvatur; idest, a carne sua, carnali videlicet Judaea, separatur.
 
 @ligacao
 Sequitur: Et dabant ei bibere myrrhatum vinum.
@@ -321,7 +321,7 @@ Quae interpretatur deponens, de qua fuit Joseph, qui venit ad deponendum corpus 
 Sequitur: Et audacter introivit ad Pilatum, et petiit corpus Jesu.
 
 @trecho Theophylactus | (super Joseph ab Arimathaea).
-Audet ausum laudabilem: non enim excogitavit: A divitiis decidam, et expellar a Judaeis, si corpus petam ejus qui est blasphemus condemnatus. Sequitur. Pilatus autem mirabatur sj jam obiisset. Putabat enim quod diu viveret in cruce, sicut et latrones in patibulo vivebant diu. Sequitur: Et accersito Centurione, interrogavit eum si jam mortuus esset, scilicet ante horam qua ceteri mori consueverunt.
+Audet ausum laudabilem: non enim excogitavit: A divitiis decidam, et expellar a Judaeis, si corpus petam ejus qui est blasphemus condemnatus. Sequitur. Pilatus autem mirabatur si jam obiisset. Putabat enim quod diu viveret in cruce, sicut et latrones in patibulo vivebant diu. Sequitur: Et accersito Centurione, interrogavit eum si jam mortuus esset, scilicet ante horam qua ceteri mori consueverunt.
 
 @ligacao
 Sequitur: Et cum cognovisset a Centurione, scilicet quod mortuus esset, donavit corpus Joseph.

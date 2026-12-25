@@ -216,6 +216,18 @@ incompleto («Marc. 4, cap.») fica incompleto.
 | tract. N | tratado N |
 | ad plebem Hippon. | ao povo de Hipona |
 | ad Hesychium (epist. N) | a Hesíquio (carta N) |
+| de conc. Evang., de conc. Evangelist., de cons. Evangel., de cons. Evangelist., de consen. Evang. | Harmonia dos evangelistas (a mesma obra) |
+| de quaest. vet. et nov. testamen. | Questões do Antigo e do Novo Testamento (na ordem que a edição dá) |
+| N de Trin. | N da Trindade |
+| de Symbolo | O Símbolo |
+| circ. princ., cir. princ. | perto do início |
+| par. a princ. | pouco depois do início |
+| non remote a princip | não longe do início |
+| Marc. ult., Marc. ultim. | Mc, último |
+| Matth. ult. | Mt, último |
+| cap. ult. | último cap. |
+| Comm., Com. | Comentário |
+| super illud, X | sobre o passo: X |
 
 O lema citado na indicação traduz-se como no Evangelho, mas fica como a edição
 o dá, ainda quando o abrevia ou o altera («super Cujus sum dignus» → «sobre: Do

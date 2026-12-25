@@ -102,14 +102,17 @@ responsável. As palavras são as do latim de trabalho (sem o cabeçalho).
 6. **Ordem e tempos do português.** «ante … quam» é uma só conjunção («antes que»; R-mc14-19); «tantum … timeamus» é exortativo («temamos»; R-mc14-22); «Per hoc … addiscas» pede o imperativo (R-mc14-23); «provocent … accusarent» se harmoniza no português (R-mc12-05). E em português, «testemunha» é feminino, mesmo dita de um homem (R-mc14-27, 28).
 7. **Documentação proporcional ao capítulo.** mc11 trouxe 28 perguntas para 87 blocos; mc13, 15 para 90, e mc14, 47 para 204. Muitas correções caem em frases sem pergunta: mc13, seção 3 («Tradet autem frater fratrem»), seção 4, trecho 16, e seção 6, trecho 3 (Agostinho, quatro correções); mc14, seção 2, trechos 5 e 8, e seção 9, trechos 12 e 14. Num trecho longo e elíptico, registre a construção que escolheu, mesmo quando está seguro dela.
 
+## Lições do ciclo 5 (valem para os próximos livros)
+
+1. **A concordância decide a construção.** Antes de cortar a frase, procure com que palavra concorda cada particípio e cada adjetivo: «in fine scandalizante» é o fim que escandaliza (R-mc15-15); «stabilitum» é o sacrifício (R-mc15-42); «venena … munita» são os venenos assinalados (R-mc16-20); «detentae» são as mulheres, e não a visão (R-mc16-11); «spiritus contrarios» é o objeto de «dicit» (R-mc16-13); «qui … sufficit» retoma a pedra, e o português diz «a qual» (R-mc16-05).
+2. **Onde acaba a frase.** «non eis nocebit. Qui, quoties …» são duas frases, e o relativo abre a segunda (R-mc16-21); «Nulla quaestio est quod» é «não há dificuldade em que» (R-mc15-08); «qua nondum finita» é ablativo absoluto temporal (R-mc15-22). Leia a frase latina inteira antes de traduzir a primeira oração.
+3. **Duas coisas com a mesma palavra portuguesa.** Quando a mesma frase tem «petra» e «lapis», o português precisa distinguir a rocha da pedra (R-mc16-06); «scriptura» do ato de escrever é «a escrita» (R-mc15-16); a lei de Moisés é «Lei», também quando a frase fala de Jesus (R-mc15-04, R-mc16-04).
+4. **Precedentes antes de escolher.** «gentio» (mc10), «jumentinho» (mc11), «em alta voz» (mc01, mc05) e as indicações da tabela («a med.» → «a partir do meio») já estavam fixados; o grep em `portugues/` e na tabela de TRADUCAO.md vem antes da escolha (R-mc15-02, 26, 28, 30; R-mc16-14).
+5. **A citação do Evangelho dentro do comentário.** Quando um autor cita o Evangelho do capítulo, compare a citação com o Evangelho: «Qui vero crediderit, condemnabitur», sem «non» nas três edições, é a citação de Mc 16,16 (D5; R-mc16-18). As perguntas deste ciclo sobre palavras perdidas («Galilaeam», «Nihil») foram bem postas: a imagem as resolveu, e nada foi inventado.
+
 ## Próxima tarefa
 
-**Ciclo 5 (tarefa 2-03): mc15 e mc16**, cerca de 11.600 palavras latinas, os dois últimos capítulos de Marcos. **Autorizado pelo responsável** em 25/12/2026 («Aprovar e autorizar», com a aprovação do ciclo 4). O latim de mc11 a mc16 foi conferido na tarefa 1-07 (`RELATORIO-ETAPA1.md`, seção 11).
-
-1. Leia as lições acima (piloto, ciclo 1, mc02, ciclo 2, ciclo 3 e ciclo 4); valem para todo o lote.
-2. Use o latim como está em `latim/`. Os erros de impressão de Parma destes capítulos estão em `revisao/erros-de-parma.tsv` (D5), e `verificar-espec` exige cada um na especificação. Se faltar uma palavra no latim, ou se uma forma não der sentido, não a acrescente nem a invente na tradução: registre a dúvida com o que cada testemunha traz (lições 2 e 3 do ciclo 3; lição 5 do ciclo 4).
-3. Traduza os dois capítulos na ordem, cada um completo (rascunho, especificação, seção do diário com as partes A a H; verificações em 0; testes; commit e push), sem parar entre eles (INSTRUCOES-TRADUTOR.md, seção 11). Nos capítulos grandes, commits intermediários com `@parcial`.
-4. No fim: «Catena 2-03 (oficina): lote mc15 e mc16 entregue para revisão (ciclo 5)», push, e pare.
+**Fecho da Etapa 2 de Marcos: aguarda a autorização do responsável.** Os cinco ciclos de tradução estão revistos e fechados: os 17 textos de Marcos (o prólogo, `mc00`, e os 16 capítulos) estão em `portugues/`, com conferência em `revisao-traducao/` (0 erros) e entrada no diário oficial. Pelo plano aprovado (D7), o fecho da Etapa 2 harmoniza os 17 textos (fórmulas fixas, vocabulário e indicações; por exemplo, as seis de «por isso segue-se» nas seções 1 a 4 do piloto, mc01, que ficaram como foram aprovadas), e depois vêm a Etapa 3 (o cartão da Catena no site, D2) e a publicação; cada passo pede autorização própria. Depois de Marcos, João, pelo mesmo processo (D7).
 
 ## Revisões
 
@@ -1038,3 +1041,190 @@ A proposta: (1) corrigir as dezesseis no latim (`revisao/palavras-repostas.json`
 - R-mc14-31 (secao 12 trecho 1): «entre as predictas injúrias» → «entre as preditas injúrias». Ortografia: «preditas» (particípio de «predizer»).
 
 **Para o responsável.** Nada pendente de decisão neste ciclo além da aprovação: as correções do latim seguiram a regra D6 e estão relatadas acima; nenhuma muda uma decisão do responsável. Uma pergunta do tradutor fica sem resposta, com a limitação registrada: se a citação de Ef 2,8 em mc14 (seção 6, trecho 6) é do próprio Jerônimo (mc14-G-16).
+
+### Revisão do ciclo 5, mc15 e mc16 — 2026-12-25
+
+**Entrega.** O tradutor entregou os dois capítulos em ordem, em 25/12/2026: mc15 com três commits intermediários `parcial` (f0e6f3d, bd36273, 427a6f9) e o commit do capítulo inteiro (0eb603c), mc16 num commit (2e75a9d), e o commit de entrega do lote (da29a23); parou como mandam as instruções. No meio do mc15 o remoto avançou com um commit do revisor (a decisão D7), e o tradutor fez `git merge`, sem rebase. Só arquivos da oficina mudaram.
+
+**Verificações.** Na entrega, `medir-rascunho`: mc15 115 blocos, mc16 94; 0 erros nos dois; 2 avisos em mc16 (razão, secao 1 trecho 9 e secao 3 trecho 6), examinados na especificação. `verificar-espec`: 0 problemas; `verificar-diario`: 0 citações fora dos textos; testes: 880 aprovados.
+
+**Leitura.** Os dois capítulos lidos ao lado do latim, bloco a bloco, com as leituras duvidosas conferidas na imagem de Parma (archive.org, p. 429 a 441). A tradução é completa, e o tradutor aplicou as lições anteriores: perguntou as formas suspeitas, com o que cada testemunha traz (61 perguntas em mc15, 33 em mc16), e não acrescentou nem inventou palavra onde o latim falhava («Mulieribus» sem «Galilaeam», «Christum autem» sem «Nihil»). Os erros que ficaram são sobretudo de construção: concordâncias que decidem o sentido e não foram seguidas («in fine scandalizante», «stabilitum», «munita», «detentae», «spiritus contrarios», «qui … sufficit»); ablativos absolutos e relativos («qua nondum finita», «quod sonat»); objetos trocados («non ut viventi fidem, sed ut mortuo unguenta»); duas frases mal cortadas (Gregório, «non eis nocebit. Qui …»; Agostinho, «Nihil autem interest»); e precedentes esquecidos («gentio», «jumentinho», «em alta voz», «a partir do meio»).
+
+**Veredito: APROVADO PARA FECHAMENTO**, com 64 correções aplicadas pelo revisor (`aplicar-revisao`: mc15 42, mc16 22), as notas de 5 dúvidas completadas com a correção do latim e 7 entradas novas de erros de Parma nas especificações. Os dois capítulos fechados pelo revisor: `portugues/mc15.txt` e `portugues/mc16.txt`, conferências registradas em `revisao-traducao/` (0 erros), entradas completas no diário oficial (`DIARIO-DA-TRADUCAO.md`). Com eles, os 17 textos de Marcos (o prólogo e os 16 capítulos) estão traduzidos e conferidos. Depois das correções, `verificar-diario` acusa 42 citações do diário do tradutor que já não estão no texto (mc15 28, mc16 14): é o esperado (o diário do tradutor registra o que foi entregue; o diário oficial, o que ficou).
+
+**Correções do latim de trabalho (regra D6).** Achadas na leitura ao lado da tradução e vistas na imagem de Parma, corrigidas pelo revisor sem nova pergunta (D6, aprovada pelo responsável em 24/12/2026, «Aprovar os três»):
+
+- 9 decisões de leitura do OCR em `revisao/decisoes.tsv` (mc15 5, mc16 4): letras trocadas («Tv», «Judoei», «sj», «Cbristi»), a caixa de «Idest», e pontos que Parma não imprime («et.», «».») ou que a votação perdeu («crediderunt.»), além do ponto de «Christum.».
+- 7 erros de impressão, vistos na imagem, que ficam no latim e entram na tabela D5 (`revisao/erros-de-parma.tsv`; mc15 5, mc16 2; todos certos): «loca» (loco), «sed» (fel), «quem» (quam), «eum» (cum), «spiritulia» (spiritualia), «sinistram» (sinistrum) e a falta de «non» em «Qui vero crediderit, condemnabitur», que é comum às três edições e entra na tabela como erro do texto impresso (a citação de Mc 16,16, que o Evangelho do capítulo traz com «non»). Um deles («eum», mc15) já tinha decisão sem nota: a linha antiga foi substituída no lugar, e a nota nova traz a decisão anterior. A tabela tem agora 162 casos (137 certos e 25 prováveis).
+- 2 palavras que a votação deixou cair, repostas em `revisao/palavras-repostas.json`: P26 «Christum. Nihil autem interest» (mc15, p. 430) e P27 «in Galilaeam. Mulieribus» (mc16, p. 438).
+- Formas que a imagem mostra como Parma imprime e ficam: listadas no diário oficial, em «O que fica como Parma imprime», capítulo a capítulo. Uma delas fica com a limitação registrada: «quam demonstrationem nunc ipse Marcus commemoravit» (mc16, secao 1 trecho 33), em que o argumento parece pedir uma negação que nenhuma edição traz; a tradução segue o latim.
+
+**Perguntas do tradutor (G).**
+
+*mc15*
+
+- mc15-G-01: aceita: a imagem de Parma mostra «Tu es rex» (p. 430), e o latim de trabalho foi corrigido (regra D6).
+- mc15-G-02: aceita.
+- mc15-G-03: corrigida: «gentio», como em mc10 («a Pilatos gentio»); «pagão» não é usado na tradução (R-mc15-02).
+- mc15-G-04: corrigida: o sujeito de «cum legis doctor esset» é Jesus, e a lei é a de Moisés: «doutor da Lei» (R-mc15-04).
+- mc15-G-05: aceita: Parma imprime «dimisit illi Barabbam» na ligação (vista na imagem); «illi» retoma «populo» («volens populo satisfacere»): sem D5, e a tradução fica.
+- mc15-G-06: aceita: a imagem mostra «Christum. Nihil autem interest» (p. 430); a palavra foi reposta (P26), e a tradução diz «Nada importa, porém» (R-mc15-11).
+- mc15-G-07: corrigida: «Não há dificuldade em que Mateus cale» (R-mc15-08); na mesma frase, «cristos aos reis» (R-mc15-10).
+- mc15-G-08: aceita: é a mesma obra; as formas entram na tabela das indicações (TRADUCAO.md).
+- mc15-G-09: aceita.
+- mc15-G-10: aceita quanto ao sujeito; corrigida a forma: «o que Barrabás significa, é precipitada, desenfreada, no tártaro» (R-mc15-13).
+- mc15-G-11: aceita: a imagem de Parma mostra «Judaei» (p. 431), e o latim de trabalho foi corrigido (regra D6).
+- mc15-G-12: aceita: a decisão da Etapa 1 (D5, certo) fica.
+- mc15-G-13: aceita: a decisão da Etapa 1 (D5, certo) fica.
+- mc15-G-14: corrigida: «in fine scandalizante» concorda com «fine»: «despido dela no fim que escandaliza» (R-mc15-15).
+- mc15-G-15: aceita.
+- mc15-G-16: corrigida: «a escrita» (R-mc15-16).
+- mc15-G-17: aceita: as formas entram na tabela das indicações (TRADUCAO.md).
+- mc15-G-18: aceita: a limitação fica registrada.
+- mc15-G-19: aceita: Parma imprime «Ruffi» (vista na imagem); é grafia da edição, sem D5, e a tradução diz «Rufo» nos dois.
+- mc15-G-20: aceita.
+- mc15-G-21: aceita: Parma imprime «portatus hic adest» sem sinal, e «lignum idest,» (vistos na imagem); a tradução fica.
+- mc15-G-22: aceita.
+- mc15-G-23: aceita: Parma imprime «decalvatur; idest», sem «Christus» (vista na imagem, p. 432); o «Idest» com maiúscula era leitura do OCR, e o latim ficou «idest» (regra D6). A tradução fica, sem acrescentar o sujeito.
+- mc15-G-24: (a) corrigida: «o norte ocupa a direita; o sul fica à esquerda» (R-mc15-20); (b) aceita.
+- mc15-G-25: aceita.
+- mc15-G-26: aceita, com três correções de construção no mesmo trecho (R-mc15-21 a R-mc15-23).
+- mc15-G-27: aceita: a ordem da edição («vet. et nov.») fica no título; a forma entra na tabela das indicações.
+- mc15-G-28: aceita; no mesmo trecho, «algum momento» e «sogro de Caifás» (R-mc15-24, R-mc15-25).
+- mc15-G-29: aceita.
+- mc15-G-30: aceita.
+- mc15-G-31: aceita.
+- mc15-G-32: aceita: as formas entram na tabela das indicações (TRADUCAO.md).
+- mc15-G-33: aceita: a limitação fica registrada.
+- mc15-G-34: corrigida: «jumentinho», como em mc11 (R-mc15-26). «Judaeae» é a forma impressa (vista na imagem); a nota (1) dos editores, «Al. Malchus Judaeorum», foi tirada na Etapa 1 e não entra na tradução.
+- mc15-G-35: aceita: erro de impressão de Parma «quem» → «quam» (visto na imagem, p. 434), que entra na tabela D5 (Turim «quam»): «do que os que pedistes» (R-mc15-27).
+- mc15-G-36: aceita.
+- mc15-G-37: aceita.
+- mc15-G-38: (a) aceita: erro de impressão de Parma «eum» → «cum» (visto na imagem, p. 434), que entra na tabela D5 (Turim «cum»); a decisão anterior, que dava «eum» sem nota, passa a erro de impressão; a tradução já lia «quando sabes». (b) aceita. A chamada de nota (3) depois de «in eos» («P. Nicolai ponit meos. Forte nostros.») foi tirada na Etapa 1; a tradução segue «in eos».
+- mc15-G-39: aceita.
+- mc15-G-40: aceita quanto aos dois-pontos; Parma não põe ponto em «expiravit» (vista na imagem), mas a tradução fecha a frase (R-mc15-29). «em alta voz», como em mc01 e mc05 (R-mc15-28, R-mc15-30).
+- mc15-G-41: aceita.
+- mc15-G-42: aceita: as formas entram na tabela das indicações (TRADUCAO.md).
+- mc15-G-43: aceita: Parma imprime «missa» na indicação (vista na imagem); fica.
+- mc15-G-44: aceita; em secao 7 trecho 3, «sic» é «assim»: «que assim expirara, com poder e senhorio» (R-mc15-35).
+- mc15-G-45: aceita: a imagem mostra «outem» impresso (p. 434); a decisão da Etapa 1 (D5, provável) fica.
+- mc15-G-46: aceita: as formas entram na tabela das indicações (TRADUCAO.md).
+- mc15-G-47: aceita: a limitação fica registrada.
+- mc15-G-48: aceita: Parma imprime «ministrabant ei. et aliae multae» (vista na imagem); a tradução marca a pausa com ponto e vírgula (R-mc15-32).
+- mc15-G-49: aceita: Parma imprime a vírgula e segue o rótulo de Teofilato (vista na imagem); não falta nada. A tradução fecha a frase com ponto (R-mc15-33).
+- mc15-G-50: aceita; no mesmo trecho, «Isto mostra-o também o templo animado» e «com poder e senhorio» (R-mc15-34, R-mc15-35), e no trecho seguinte «da admiração do centurião» (R-mc15-36).
+- mc15-G-51: aceita.
+- mc15-G-52: aceita.
+- mc15-G-53: (a) aceita: erro de impressão de Parma «spiritulia,» → «spiritualia» (visto na imagem, p. 435), que entra na tabela D5 (Parma imprime «spiritu-» no fim da linha e «lia» na seguinte; Turim «spiritualia»). No mesmo trecho, «não se tinha por culpa» (R-mc15-38).
+- mc15-G-54: corrigida: os dois genitivos vão juntos, «do mistério da cruz e da ressurreição a ciência» (R-mc15-39).
+- mc15-G-55: aceita.
+- mc15-G-56: aceita.
+- mc15-G-57: (a) aceita: a imagem de Parma mostra «si» (p. 436), e o latim de trabalho foi corrigido (regra D6). (b) e (c) aceitas.
+- mc15-G-58: aceita.
+- mc15-G-59: corrigida: o objeto de «involvit» e «concludit» é o sacrifício, e «stabilitum» concorda com ele (R-mc15-42). Parma imprime «stabilitum. et» (vista na imagem); o ponto fica no latim, e a tradução põe vírgula.
+- mc15-G-60: aceita: as formas entram na tabela das indicações (TRADUCAO.md).
+- mc15-G-61: aceita: a limitação fica registrada.
+
+*mc16*
+
+- mc16-G-01: aceita: a imagem mostra «praecedet vos in Galilaeam. Mulieribus» (p. 438); a palavra foi reposta (P27), e a tradução diz «à Galileia. Às mulheres» (R-mc16-10).
+- mc16-G-02: aceita: a decisão da Etapa 1 (D5, certo) fica.
+- mc16-G-03: corrigida: «E já maior pelo mérito que pela forma, a qual basta» (R-mc16-05); «plus … magnus» é o comparativo, e «qui» retoma a pedra.
+- mc16-G-04: corrigida: erro de impressão de Parma «sinistram.» → «sinistrum.» (visto na imagem, p. 438), que entra na tabela D5 (Turim «sinistrum»). A tradução diz «nada recebe de sinistro», que conserva o jogo entre esquerda e sinistro (R-mc16-07).
+- mc16-G-05: aceita: Parma imprime «infantem. sed» (vista na imagem, p. 438); a tradução lê a vírgula.
+- mc16-G-06: aceita: Parma imprime «Magdalenae....», com quatro pontos (vista na imagem, p. 438); as reticências e «Maria Magdalenae» ficam. No mesmo trecho, Parma imprime «nunc ipse Marcus commemoravit» (vista na imagem), como Vivès e Turim; o fio do argumento parece pedir uma negação, que nenhuma edição traz: a tradução segue «nunc», e a limitação fica registrada.
+- mc16-G-07: corrigida: «petram» é aqui a rocha de que se talhou o sepulcro, distinta da pedra que o fechava («lapidem»), na mesma frase: «rocha»; «qua» retoma «maceriae», o muro: «com o qual» (R-mc16-06).
+- mc16-G-08: aceita.
+- mc16-G-09: aceita.
+- mc16-G-10: aceita: «Marc. ult.» → «Mc, último» (a tabela já dá «ult.» → «último»), «cir. princ.» como «circa princ.»; as formas entram na tabela das indicações (TRADUCAO.md).
+- mc16-G-11: aceita: é a mesma obra; as formas entram na tabela das indicações (TRADUCAO.md).
+- mc16-G-12: aceita.
+- mc16-G-13: corrigida: «spiritus contrarios» é o objeto de «dicit»: «Ou chama sete demônios aos espíritos contrários às sete virtudes» (R-mc16-13).
+- mc16-G-14: aceita.
+- mc16-G-15: aceita.
+- mc16-G-16: corrigida: «a med.» está na tabela das indicações, «a partir do meio» (R-mc16-14).
+- mc16-G-17: aceita.
+- mc16-G-18: aceita, com três correções no trecho: «mencionar» (R-mc16-16), «sub-rogado» (R-mc16-17) e a citação «Qui vero crediderit, condemnabitur», que Parma imprime sem «non» (vista na imagem, p. 440), como Vivès e Turim: é a citação de Mc 16,16, e entra na tabela D5 como erro de impressão de Parma, comum às três edições; a tradução diz «Quem, porém, não crer, será condenado» (R-mc16-18).
+- mc16-G-19: corrigida: «intellectuales» refere-se às serpentes do lema; o feminino o mostra sem acrescentar palavra, «dispersarão as intelectuais» (R-mc16-19). Na mesma frase, «munita» concorda com «venena» (R-mc16-20).
+- mc16-G-20: corrigida: «non eis nocebit» fecha a frase dos que bebem, e «qui, quoties … imponunt» abre outra, paralela a «qui … serpentes tollunt»: «mas não lhes fará mal; os quais, sempre que veem» (R-mc16-21).
+- mc16-G-21: aceita.
+- mc16-G-22: aceita.
+- mc16-G-23: aceita.
+- mc16-G-24: aceita: «quo ad usque ad» é a forma das testemunhas (Arquivo, Turim e o OCR novo); a tradução «até que volte no fim do mundo» fica.
+- mc16-G-25: aceita: a forma entra na tabela das indicações (TRADUCAO.md).
+- mc16-G-26: corrigida: «sobre o passo: Cooperando o Senhor», como «immediate ante illud» (R-mc16-22).
+- mc16-G-27: aceita: a imagem de Parma mostra «et sermonem» (p. 441), e o latim de trabalho foi corrigido (regra D6), sem ponto.
+- mc16-G-28: aceita.
+- mc16-G-29: aceita.
+- mc16-G-30: aceita.
+- mc16-G-31: aceita.
+- mc16-G-32: aceita.
+- mc16-G-33: aceita.
+
+**Correções aplicadas pelo revisor.**
+- R-mc15-01 (secao 1 trecho 1): «o que tivessem condenado à morte, entregavam atado ao juiz» → «entregar atado ao juiz aquele que tivessem condenado à morte». a oração de «ut» explica o «costume»: «entregar … aquele que tivessem condenado»; a forma do rascunho deixava a frase sem regência.
+- R-mc15-02 (secao 1 trecho 6): «É pagão, de fato,» → «É gentio, de fato,». G-03: «gentilis» → «gentio», como em mc10 («a Pilatos gentio»); «pagão» não é usado na tradução.
+- R-mc15-03 (secao 1 trecho 6): «desfazendo o crime, não fosse dispensado pelo governador» → «desfazendo a acusação, não fosse solto pelo governador». «crimine diluto»: o que se desfaz é a acusação; «dimitteretur» é «fosse solto», como «dimittere» em toda a seção 2.
+- R-mc15-04 (secao 1 trecho 7): «sendo doutor da lei e eloquente» → «sendo doutor da Lei e eloquente». G-04: o sujeito é Jesus, e a lei é a de Moisés: «Lei» com maiúscula, regra da tradução.
+- R-mc15-05 (secao 2 evangelho): «como sempre fazia por eles» → «como sempre lhes fazia». «sicut semper faciebat illis»: o dativo é «lhes», não «por eles».
+- R-mc15-06 (secao 2 ligacao 1): «como sempre fazia por eles» → «como sempre lhes fazia». a mesma correção do Evangelho da seção.
+- R-mc15-07 (secao 2 trecho 2): «no que se mostra, tanto pela gravidade da culpa notável, que cometera homicídio; como» → «no que se mostra notável, tanto pela gravidade da culpa, porque cometera homicídio, como». «in quo notabilis ostenditur … tum … tum»: «notável» é predicativo do ladrão, e «quia homicidium fecerat» é causal.
+- R-mc15-08 (secao 2 trecho 3): «Não há dúvida de que Mateus cala» → «Não há dificuldade em que Mateus cale». G-07: «Nulla quaestio est quod»: não há questão, isto é, nenhuma dificuldade de harmonia, em que Mateus cale.
+- R-mc15-09 (secao 2 trecho 3): «se um cala outra coisa que outro menciona» → «se um cala alguma coisa que outro menciona». «si aliquid alius tacet quod alius commemorat»: «aliquid» é «alguma coisa».
+- R-mc15-10 (secao 2 trecho 3): «porque chamavam reis aos cristos, e quem disse» → «porque chamavam cristos aos reis, também quem disse». «quia reges christos appellabant»: eram os reis que se chamavam ungidos; «et qui dixit» é «também quem disse».
+- R-mc15-11 (secao 2 trecho 3): «isto é, Cristo; interessa, porém, ao sentido» → «isto é, Cristo. Nada importa, porém, ao sentido». G-06: o latim foi corrigido pela imagem de Parma («Christum. Nihil autem interest», P26): «Nada importa, porém».
+- R-mc15-12 (secao 2 trecho 6): «Quis, pois, tomar daí ocasião» → «Queria, com efeito, tomar daí ocasião». «volebat enim»: imperfeito e conectivo explicativo.
+- R-mc15-13 (secao 2 trecho 9): «o que soa Barrabás, desenfreada é precipitada no tártaro» → «o que Barrabás significa, é precipitada, desenfreada, no tártaro». «quod sonat Barabbas»: o que o nome significa; «effrenata» é predicativo, entre vírgulas.
+- R-mc15-14 (secao 2 trecho 10): «deixassem de ter sede da morte» → «deixassem de ter mais sede da morte dele». «mortem ejus sitire desisterent»: falta «dele» («ejus»); «mais» marca o «deixar de».
+- R-mc15-15 (secao 3 trecho 7): «despido dela no fim, escandalizando-se ela, veste-se» → «despido dela no fim que escandaliza, veste-se». G-14: «in fine scandalizante»: o particípio concorda com «fine», dentro do «in».
+- R-mc15-16 (secao 3 trecho 10): «a escritura costuma» → «a escrita costuma». G-16: fala-se do ato de escrever com cana («scriptura … calamo fieri»), não da Escritura.
+- R-mc15-17 (secao 4 trecho 3): «de fato, houve uma e outra coisa: ele mesmo, com efeito, primeiro» → «houve, com efeito, uma e outra coisa: pois ele mesmo, de fato, primeiro». a ordem dos conectivos segue o latim («utrumque enim factum est: ipse enim primo»).
+- R-mc15-18 (secao 4 trecho 5): «a eira dos condenados» → «a área dos condenados». «area damnatorum»: o terreno das execuções, não a eira de trigo.
+- R-mc15-19 (secao 4 trecho 7): «misturado com fel: mas, com efeito, pôs pela amargura» → «misturado com fel: o fel, com efeito, pôs pela amargura». D5: Parma imprime «sed quippe», erro por «fel quippe» (Turim «fel»; o próprio Agostinho), visto na imagem (p. 432); a tradução lê «fel».
+- R-mc15-20 (secao 4 trecho 12): «o norte a direita tem; o austro assenta à esquerda» → «o norte ocupa a direita; o sul fica à esquerda». «dexteram tenet aquilo; auster sinistram»: português corrente; «austro» → «sul».
+- R-mc15-21 (secao 4 trecho 16): «donde se pudesse tirar ou o erro desse gênero, ou refutar a mentira» → «donde se pudesse ou tirar um erro desse gênero, ou refutar a mentira». o «vel … vel» liga os dois infinitivos («vel auferri … vel refelli»).
+- R-mc15-22 (secao 4 trecho 16): «, sem ainda terminada a qual se fizeram as coisas» → «, a qual ainda não terminara quando se fizeram as coisas». «qua nondum finita»: ablativo absoluto, com sentido temporal.
+- R-mc15-23 (secao 4 trecho 16): «em que lugar oportuno Marcos pôs» → «em quão oportuno lugar Marcos pôs». «quam opportuno loco»: exclamativo de grau.
+- R-mc15-24 (secao 4 trecho 18): «algum ponto» → «algum momento». «articulus» de tempo: momento.
+- R-mc15-25 (secao 4 trecho 18): «à casa do sogro Caifás» → «à casa do sogro de Caifás». «ad domum soceri Caiphae»: o sogro de Caifás é Anás (Jo 18,13).
+- R-mc15-26 (secao 5 trecho 1): «Atado o potro da Judeia à vinha» → «Atado o jumentinho da Judeia à vinha». «pullus»: «jumentinho», como em mc11 (o «pullus» da entrada em Jerusalém).
+- R-mc15-27 (secao 5 trecho 4): «por sinais muito mais fortes aquele que pedistes» → «por sinais muito mais fortes do que os que pedistes». D5: Parma imprime «quem», erro por «quam» (Turim «quam»), visto na imagem (p. 434); é o comparativo de «multo fortioribus».
+- R-mc15-28 (secao 6 evangelho): «exclamou Jesus em voz alta» → «exclamou Jesus em alta voz». «voce magna»: «em alta voz», como em mc01 e mc05.
+- R-mc15-29 (secao 6 evangelho): «emitida uma grande voz, expirou» → «emitida uma grande voz, expirou.». Parma não põe ponto em «expiravit» (segue o número do parágrafo); a tradução fecha a frase.
+- R-mc15-30 (secao 6 ligacao 1): «exclamou Jesus em voz alta» → «exclamou Jesus em alta voz». a mesma correção do Evangelho da seção.
+- R-mc15-31 (secao 6 trecho 7): «Eles, porém, tendo enchido de vinagre uma esponja, a aplicaram à sua boca» → «Eles, porém, ofereceram à sua boca uma esponja cheia de vinagre». «Illi autem spongiam plenam aceto, obtulerunt ori ejus»: não há «encher» no latim; «obtulerunt» é «ofereceram».
+- R-mc15-32 (secao 7 evangelho): «e serviam-no e outras muitas» → «e serviam-no; e outras muitas». Parma imprime «ministrabant ei. et aliae multae» (visto na imagem): a pausa forte fica.
+- R-mc15-33 (secao 7 trecho 2): «abre-se o céu,» → «abre-se o céu.». G-49: Parma imprime vírgula e segue o rótulo de Teofilato; não falta nada (visto na imagem). A tradução fecha a frase.
+- R-mc15-34 (secao 7 trecho 3): «Isto também mostra o templo animado» → «Isto mostra-o também o templo animado». «Hoc et templum animatum ostendit»: «templum» é o sujeito.
+- R-mc15-35 (secao 7 trecho 3): «que tão poderosamente e senhorilmente expirara» → «que assim expirara, com poder e senhorio». G-44: «quod sic potenter et dominative»: «sic» é «assim»; «com poder», como em secao 6 trecho 11.
+- R-mc15-36 (secao 7 trecho 4): «a causa manifesta do milagre do centurião» → «a causa manifesta da admiração do centurião». «miraculi centurionis»: o centurião admirou-se (o trecho anterior, «admiratus»); é a admiração dele.
+- R-mc15-37 (secao 7 trecho 5): «E isto admirou-se sobretudo, que» → «E disto se admirou sobretudo: que». «Et hoc maxime miratus est, quod»: «disto se admirou», com a explicação depois dos dois-pontos.
+- R-mc15-38 (secao 7 trecho 9): «e não se levava a culpa, por antigo uso da gente,» → «e, por antigo uso da nação, não se tinha por culpa,». «nec ducebatur in culpam, more antiquo gentis»: «não se tinha por culpa»; «gentis» é a nação judaica.
+- R-mc15-39 (secao 7 trecho 10): «do mistério da cruz a ciência e da ressurreição» → «do mistério da cruz e da ressurreição a ciência». «a mysterio crucis et resurrectionis scientia»: os dois genitivos vão juntos.
+- R-mc15-40 (secao 8 trecho 2): «pudesse obter a faculdade de o servir» → «pudesse obter a faculdade de o prestar». «obsequium praestandi»: o «o» retoma «ministério» e «obsequium»; «prestar» é o verbo do latim.
+- R-mc15-41 (secao 8 trecho 7): «em linho de terra» → «em linho terreno». «in lineo terreno»: adjetivo.
+- R-mc15-42 (secao 8 trecho 11): «e envolve com coração limpo e morto aos pecados, estabelecido com o amparo da fé e fecha com o opérculo» → «e, com coração limpo e morto aos pecados, envolve-o, estabelecido com o amparo da fé, e fecha-o com o opérculo». «et … involvit … stabilitum … et … claudit»: o objeto é o sacrifício, e «stabilitum» concorda com ele.
+- R-mc16-01 (secao 1 trecho 3): «as quais levam ao sepulcro unguentos não por fé, como a um vivo, mas como a um morto» → «as quais levam ao sepulcro não fé, como a um vivo, mas unguentos, como a um morto». «quae non ut viventi fidem, sed ut mortuo unguenta deferunt»: os dois objetos se opõem, fé ao vivo, unguentos ao morto.
+- R-mc16-02 (secao 1 trecho 6): «Muito cedo, nascido já o sol, isto é» → «Muito cedo, nascendo já o sol, isto é». Agostinho cita aqui «Valde mane oriente jam sole» (particípio presente: o sol que está nascendo, a aurora); só a segunda citação traz «orto».
+- R-mc16-03 (secao 1 trecho 12): «Esta revolução da pedra» → «Este revolvimento da pedra». «revolutio lapidis»: o ato de revolver a pedra; «revolução» dá ideia alheia.
+- R-mc16-04 (secao 1 trecho 12): «a lei, com efeito, foi escrita em pedra» → «a Lei, com efeito, foi escrita em pedra». a Lei de Moisés: maiúscula, regra da tradução.
+- R-mc16-05 (secao 1 trecho 13): «E mais grande já por mérito que por forma, o qual basta» → «E já maior pelo mérito que pela forma, a qual basta». G-03: «plus … magnus» é o comparativo «maior»; «qui … sufficit» refere-se à pedra («lapis»), daí «a qual».
+- R-mc16-06 (secao 1 trecho 16): «devemos entender que, ao entrar no monumento, entraram em alguns cercados de muro, pela qual é crível que o lugar estava então fortificado em algum espaço diante da pedra» → «devemos entender o entrar no monumento como entrar em algum recinto de muro, com o qual é crível que o lugar estivesse então cercado, em algum espaço diante da rocha». G-07: «intrantes in monumentum in aliqua septa maceriae debemus accipere»: é a leitura do «entrando no monumento»; «qua» retoma «maceriae» (o muro); «petram» é aqui a rocha de que se talhou o sepulcro («qua excisa»), distinta da pedra que o fechava («lapidem»), que aparece na mesma frase.
+- R-mc16-07 (secao 1 trecho 21): «nada recebe da esquerda» → «nada recebe de sinistro». G-04 e D5: Parma imprime «nil sinistram» (visto na imagem, p. 438), erro por «nil sinistrum» (Turim): «nada de sinistro», com o jogo entre esquerda e sinistro que o português conserva.
+- R-mc16-08 (secao 1 trecho 27): «nela, com efeito, está» → «pois nela está». «enim … namque»: dois conectivos seguidos; o segundo fica «pois».
+- R-mc16-09 (secao 1 trecho 29): «ele que contudo nunca faltava» → «ele que contudo em parte alguma faltava». «nusquam» é de lugar: «em parte alguma».
+- R-mc16-10 (secao 1 trecho 31): «que vos precederá em Às mulheres» → «que vos precederá à Galileia. Às mulheres». G-01: «Galilaeam.» está impresso em Parma (visto na imagem, p. 438) e foi reposto no latim (P27).
+- R-mc16-11 (secao 1 trecho 40): «Ou por causa dos judeus ou pelo temor da visão retida, calavam» → «Retidas ou por causa dos judeus ou pelo temor da visão, calavam». «detentae» é nominativo plural (as mulheres), não genitivo de «visionis»: «retidas … calavam».
+- R-mc16-12 (secao 2 trecho 2): «e de manhã a alegria.”.» → «e de manhã a alegria.”». o latim foi corrigido pela imagem de Parma («laetitia. »», sem o ponto depois das aspas).
+- R-mc16-13 (secao 2 trecho 5): «Ou diz sete demônios contrários às sete virtudes do espírito, como espírito sem temor» → «Ou chama sete demônios aos espíritos contrários às sete virtudes, como o espírito sem temor». G-13: «spiritus contrarios» é acusativo plural, objeto de «dicit», com «septem daemonia» como predicativo: «chama sete demônios aos espíritos contrários».
+- R-mc16-14 (secao 2 trecho 14): «depois do meio do Comentário ao cap. 16» → «a partir do meio do Comentário ao cap. 16». G-16: «a med.» está na tabela de TRADUCAO.md: «a partir do meio».
+- R-mc16-15 (secao 3 evangelho): «ressuscitado, E disse-lhes» → «ressuscitado. E disse-lhes». o latim foi corrigido pela imagem de Parma («crediderunt. Et dixit»).
+- R-mc16-16 (secao 3 trecho 4): «Marcos quis agora comemorar brevemente» → «Marcos quis agora mencionar brevemente». «commemorare»: «mencionar», como no resto da tradução.
+- R-mc16-17 (secao 3 trecho 4): «subrogado» → «sub-rogado». grafia: «sub-rogar».
+- R-mc16-18 (secao 3 trecho 4): «Quem, porém, crer, será condenado» → «Quem, porém, não crer, será condenado». G-18 e D5: Parma imprime «Qui vero crediderit, condemnabitur» (visto na imagem, p. 440), sem «non», como Vivès e Turim; é a citação de Mc 16,16, e a tradução lê «non crediderit».
+- R-mc16-19 (secao 3 trecho 11): «Isto é, dispersarão os intelectuais» → «Isto é, dispersarão as intelectuais». G-19: «intellectuales» refere-se às serpentes do lema («serpentes tollent»), como o «intellectualiter» seguinte; o feminino o mostra sem acrescentar palavra.
+- R-mc16-20 (secao 3 trecho 11): «os venenos bebidos não podiam prejudicar a muitos, munidos do selo de Cristo» → «os venenos bebidos, munidos do selo de Cristo, não podiam prejudicar a muitos». «venena bibita Christi munita signaculo»: «munita» concorda com «venena».
+- R-mc16-21 (secao 3 trecho 12): «mas não fará mal aos que, sempre que veem» → «mas não lhes fará mal; os quais, sempre que veem». G-20: «non eis nocebit» fecha a frase dos que bebem; «qui, quoties … super aegros manus imponunt» é nova frase, paralela a «qui … serpentes tollunt».
+- R-mc16-22 (secao 4 trecho 5): «sobre: aquilo, Cooperando o Senhor» → «sobre o passo: Cooperando o Senhor». G-26: «super illud» como «immediate ante illud» → «imediatamente antes do passo».
+
+**Para o responsável.** Nada pendente de decisão neste ciclo além da aprovação: as correções do latim seguiram a regra D6 e estão relatadas acima; nenhuma muda uma decisão do responsável. A falta de «non» comum às três edições entrou na tabela D5 com a nota própria («erro de impressão de Parma, comum às três edições»), porque a citação é do próprio Evangelho do capítulo. Com este ciclo acabam os lotes de tradução de Marcos; o fecho da Etapa 2 (a harmonização dos 17 textos) e a Etapa 3 (o site) pedem autorização própria.

@@ -200,6 +200,22 @@
    "antes": "Ex autem sacerdotium",
    "depois": "Ex eo autem sacerdotium",
    "evidencia": "Parma, p. 428 (imagem 444 do archive.org), vista na imagem: «eo» está impresso («Ex eo autem sacerdotium»); a votação deixou cair a palavra. Vivès também «Ex eo autem sacerdotium», e o OCR do archive.org também lê «eo». Revisão do ciclo 4 da tradução (regra D6)."
+  },
+  {
+   "id": "P26",
+   "capitulo": 15,
+   "tipo": "palavra",
+   "antes": "idest Christum. autem interest",
+   "depois": "idest Christum. Nihil autem interest",
+   "evidencia": "Parma, p. 430 (imagem 446 do archive.org), vista na imagem: «Nihil» está impresso («Christum. Nihil autem interest»); o OCR novo colou «Christum.Nihil» e a votação deixou cair a palavra. Vivès também traz «Christum. Nihil autem interest». Revisão do ciclo 5 da tradução (regra D6)."
+  },
+  {
+   "id": "P27",
+   "capitulo": 16,
+   "tipo": "palavra",
+   "antes": "praecedet vos in Mulieribus dicitur",
+   "depois": "praecedet vos in Galilaeam. Mulieribus dicitur",
+   "evidencia": "Parma, p. 438 (imagem 454 do archive.org), vista na imagem: «Galilaeam.» está impresso («praecedet vos in Galilaeam. Mulieribus dicitur»); a votação deixou cair a palavra (o OCR novo colou «Galilaeam.Mulieribus», e o OCR do archive.org lê «Galilaeam.»). Vivès e Turim também trazem «Galilaeam.» (os OCRs leem «Galilseam.» e «Ga_Vilwam.»). Revisão do ciclo 5 da tradução (regra D6)."
   }
  ]
 }

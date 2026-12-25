@@ -50,7 +50,8 @@
     "Tarefa 1-07 (24/12/2026, com a autorização do responsável): a linha l385:351:3607 («ihi» → «ibi», capítulo 6, p. 369, grau «certo») saiu da tabela, porque a imagem mostra «ibi» (era leitura dos dois OCRs); entraram l387:2517:3167 («de mihi» → «des mihi») e l389:2210:3515 («vel sine» → «vel fine»), ambas «certo», no capítulo 6. A tabela tem 87 casos (72 certos e 15 prováveis); o texto da decisão acima fica como foi aprovado.",
     "Tarefa 1-07, busca em mc01 a mc16 (24/12/2026, regra D6): entraram oito casos vistos na imagem de Parma: l354:2776:535 «faciam» → «faciem» (mc01, p. 338, certo), l354:2236:1735 «nomina» → «nomine» (mc01, p. 338, provável: Vivès também traz «nomina»), l358:2016:2838 «designat» → «desiderat» (mc01, p. 342, certo), l373:613:3645 «bi» → «hi» (mc04, p. 357, certo), l389:892:2442 «multa» → «multae» (mc06, p. 373, certo), l392:955:3458 «abluit» → «ablui» (mc07, p. 376, certo), l438:2720:1731 «cumque» → «eumque» (mc14, p. 422, certo) e l447:526:2807 «purpuram» → «purpura» (mc15, p. 431, certo). A tabela tem 95 casos (79 certos e 16 prováveis); o texto da decisão acima fica como foi aprovado.",
     "Revisão do ciclo 3 da tradução (24/12/2026, regra D6): entraram 47 casos de mc07 a mc10 vistos na imagem de Parma (mc07 4, mc08 21, mc09 10, mc10 12; 39 certos e 8 prováveis: «pauci» → «paucis», «ponitus» → «potitus», «mundo» → «mando», «mitti» → «mittit», «respiscunt» → «desipiunt», «faciebat» → «faciebant», «Nolebant» → «Nolebat» e «retactus» → «refractus»). A tabela tem 142 casos (118 certos e 24 prováveis); o texto da decisão acima fica como foi aprovado.",
-    "Revisão do ciclo 4 da tradução (25/12/2026, regra D6): entraram 13 casos de mc11 a mc14 vistos na imagem de Parma (mc11 4, mc12 2, mc14 7; 12 certos e 1 provável, «ita» → «in» em mc11); dois deles («eum» → «cum» em mc11 e «contristar,» → «contristari» em mc14) já tinham decisão, substituída no lugar, com a nota anterior dentro da nova. Dois erros de impressão vistos na imagem ficam fora da tabela, porque estão na indicação do autor: «in factum est» (por «ita») e «Hic est sanguinis meus» (por «sanguis»), em mc14; as decisões da Etapa 1 ficam. A tabela tem 155 casos (130 certos e 25 prováveis); o texto da decisão acima fica como foi aprovado."
+    "Revisão do ciclo 4 da tradução (25/12/2026, regra D6): entraram 13 casos de mc11 a mc14 vistos na imagem de Parma (mc11 4, mc12 2, mc14 7; 12 certos e 1 provável, «ita» → «in» em mc11); dois deles («eum» → «cum» em mc11 e «contristar,» → «contristari» em mc14) já tinham decisão, substituída no lugar, com a nota anterior dentro da nova. Dois erros de impressão vistos na imagem ficam fora da tabela, porque estão na indicação do autor: «in factum est» (por «ita») e «Hic est sanguinis meus» (por «sanguis»), em mc14; as decisões da Etapa 1 ficam. A tabela tem 155 casos (130 certos e 25 prováveis); o texto da decisão acima fica como foi aprovado.",
+    "Revisão do ciclo 5 da tradução (25/12/2026, regra D6): entraram 7 casos de mc15 e mc16 vistos na imagem de Parma (mc15 5, mc16 2; todos certos): «loca» → «loco», «sed» → «fel», «quem» → «quam», «eum» → «cum» e «spiritulia» → «spiritualia» em mc15; «sinistram» → «sinistrum» e «crediderit» → «non crediderit» em mc16. O último é uma falta comum às três edições (Parma, Vivès e Turim), na citação de Mc 16,16, que o Evangelho do capítulo traz com «non»; entra na tabela com a nota «erro de impressão de Parma, comum às três edições». Um deles («eum» → «cum», mc15) já tinha decisão sem nota, substituída no lugar, com a nota anterior dentro da nova. A tabela tem 162 casos (137 certos e 25 prováveis); o texto da decisão acima fica como foi aprovado."
    ]
   },
   {
@@ -63,7 +64,8 @@
    "aplicacoes": [
     "Tarefa 1-07, busca em mc01 a mc16 (24/12/2026): 14 palavras repostas e 54 leituras do OCR corrigidas, cada uma vista na imagem; relatadas em marcos/RELATORIO-ETAPA1.md, seção 11, e na revisão do ciclo 3.",
     "Revisão do ciclo 3 da tradução, mc07 a mc10 (24/12/2026): 39 leituras do OCR corrigidas (decisoes.tsv), 47 erros de impressão de Parma na tabela D5 e três correções da divisão (S23 e S24, duas quebras de parágrafo no meio da frase em mc07; S25, o «est.» perdido no fim da seção 3 de mc10), cada uma vista na imagem; o «!» de «introibunt!» (mc10) não foi reposto, porque a correção S07 da tarefa 1-05 o deixou fora. Relatadas em marcos/oficina/revisao.md, revisão do ciclo 3.",
-    "Revisão do ciclo 4 da tradução, mc11 a mc14 (25/12/2026): 46 leituras do OCR corrigidas (decisoes.tsv), 13 erros de impressão de Parma na tabela D5, uma correção da divisão (S26, o «4» do lema seguinte no fim do Evangelho da seção 3 de mc14) e duas palavras repostas (P24 «in via», mc11; P25 «eo», mc14), cada uma vista na imagem. Relatadas em marcos/oficina/revisao.md, revisão do ciclo 4."
+    "Revisão do ciclo 4 da tradução, mc11 a mc14 (25/12/2026): 46 leituras do OCR corrigidas (decisoes.tsv), 13 erros de impressão de Parma na tabela D5, uma correção da divisão (S26, o «4» do lema seguinte no fim do Evangelho da seção 3 de mc14) e duas palavras repostas (P24 «in via», mc11; P25 «eo», mc14), cada uma vista na imagem. Relatadas em marcos/oficina/revisao.md, revisão do ciclo 4.",
+    "Revisão do ciclo 5 da tradução, mc15 e mc16 (25/12/2026): 9 leituras do OCR corrigidas (decisoes.tsv), 7 erros de impressão na tabela D5 e duas palavras repostas (P26 «Nihil», mc15; P27 «Galilaeam.», mc16), cada uma vista na imagem. Relatadas em marcos/oficina/revisao.md, revisão do ciclo 5."
    ]
   },
   {
@@ -183,7 +185,7 @@
     {
      "id": "2-03",
      "titulo": "Lotes de tradução (mc01, seções 5 a 13, a mc16), com revisão e correções aplicadas pelo revisor",
-     "estado": "ciclos 1, 2, 3 e 4 concluídos e aprovados; ciclo 5 (mc15 e mc16) autorizado",
+     "estado": "ciclos 1, 2, 3 e 4 concluídos e aprovados; ciclo 5 (mc15 e mc16), o último de Marcos, revisto e fechado, aguarda a aprovação do responsável",
      "plano": "marcos/oficina/revisao.md, «Plano dos lotes»: ciclo 1, mc01 (seções 5 a 13) e mc02 (calibragem); ciclo 2, mc03 a mc06; ciclo 3, mc07 a mc10; ciclo 4, mc11 a mc14; ciclo 5, mc15 e mc16. Cada lote depende da autorização do responsável.",
      "ciclos": [
       {
@@ -316,14 +318,28 @@
       {
        "ciclo": 5,
        "capitulos": "mc15 e mc16",
-       "estado": "autorizado; com o tradutor",
+       "estado": "concluído: mc15 e mc16 entregues, revistos e fechados; aguarda a aprovação do responsável",
        "autorizacao": "«Aprovar e autorizar», resposta do responsável, em 25/12/2026 (UTC), à pergunta «Aprova o ciclo 4 (mc11 a mc14) e autoriza o ciclo 5 (mc15 e mc16)?»",
-       "entregas": []
+       "entregas": [
+        {
+         "capitulo": "mc15",
+         "entregue": "2026-12-25, pelo tradutor da oficina (commits f0e6f3d, bd36273 e 427a6f9, parciais, e 0eb603c: rascunho, especificação e diário de trabalho em marcos/oficina/; lote fechado no commit da29a23)",
+         "revisao": "2026-12-25, pelo revisor: APROVADO PARA FECHAMENTO com 42 correções (R-mc15-01 a R-mc15-42) aplicadas pelo revisor com «aplicar-revisao»; perguntas G-01 a G-61 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org) e falhas do latim corrigidas pela regra D6; lições do ciclo 5 para os próximos livros (marcos/oficina/revisao.md)",
+         "fechamento": "2026-12-25: marcos/portugues/mc15.txt; conferência em marcos/revisao-traducao/mc15.json (115 blocos, 0 erros, 0 aviso(s) examinado(s); 42 mudanças, 15 dúvidas, 8 erros de Parma); entrada completa no diário oficial (marcos/DIARIO-DA-TRADUCAO.md)"
+        },
+        {
+         "capitulo": "mc16",
+         "entregue": "2026-12-25, pelo tradutor da oficina (commit 2e75a9d: rascunho, especificação e diário de trabalho em marcos/oficina/; lote fechado no commit da29a23)",
+         "revisao": "2026-12-25, pelo revisor: APROVADO PARA FECHAMENTO com 22 correções (R-mc16-01 a R-mc16-22) aplicadas pelo revisor com «aplicar-revisao»; perguntas G-01 a G-33 decididas; leituras duvidosas conferidas na imagem de Parma (archive.org) e falhas do latim corrigidas pela regra D6; lições do ciclo 5 para os próximos livros (marcos/oficina/revisao.md)",
+         "fechamento": "2026-12-25: marcos/portugues/mc16.txt; conferência em marcos/revisao-traducao/mc16.json (94 blocos, 0 erros, 2 aviso(s) examinado(s); 22 mudanças, 14 dúvidas, 3 erros de Parma); entrada completa no diário oficial (marcos/DIARIO-DA-TRADUCAO.md)"
+        }
+       ],
+       "correcoes_do_latim": "Regra D6, na revisão do ciclo 5 (25/12/2026), cada caso visto na imagem de Parma: 9 decisões de leitura do OCR em marcos/revisao/decisoes.tsv (mc15 5, mc16 4), 7 erros de impressão na tabela D5 (mc15 5, mc16 2; um substitui no lugar uma decisão anterior, cuja nota fica dentro da nova; a falta de «non» em mc16 é comum às três edições e entra na tabela com nota própria) e as palavras repostas P26 e P27 (marcos/revisao/palavras-repostas.json). Relatadas em marcos/oficina/revisao.md, revisão do ciclo 5, e no diário oficial, capítulo a capítulo."
       }
      ]
     }
    ],
-   "pendente_do_responsavel": "Enviar ao tradutor o pedido do ciclo 5 (mc15 e mc16); depois da entrega, avaliar a revisão desse ciclo, o último de Marcos. O fecho da Etapa 2 e a Etapa 3 (o site) pedem autorização própria."
+   "pendente_do_responsavel": "Avaliar a revisão do ciclo 5 (mc15 e mc16), o último de Marcos (marcos/oficina/revisao.md, revisão do ciclo 5). O fecho da Etapa 2 (a harmonização dos 17 textos) e a Etapa 3 (o site) pedem autorização própria."
   },
   "etapa_3": {
    "titulo": "Integração ao site e distribuição pelos versículos",
