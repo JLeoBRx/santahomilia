@@ -8,20 +8,20 @@
   "aplicadas": []
  },
  "estatisticas": {
-  "so_a_base": 1491,
-  "unanime": 148260,
-  "decisao": 22,
-  "maioria": 32456,
-  "consenso_das_tres": 970,
-  "consenso_de_letras": 1210,
-  "lexico": 5692,
+  "so_a_base": 1453,
+  "unanime": 148004,
+  "decisao": 950,
+  "maioria": 32313,
+  "consenso_das_tres": 894,
+  "consenso_de_letras": 1106,
+  "lexico": 5674,
   "autor": 2503,
-  "pontuacao": 5642,
+  "pontuacao": 5626,
   "frequencia": 78,
-  "duvida": 3752,
-  "erro_comum_de_parma": 356,
+  "erro_comum_de_parma": 322,
+  "duvida": 3405,
   "acrescentada": 4,
-  "virgula": 280,
+  "virgula": 278,
   "ponto_tirado": 12,
   "ponto_da_abreviatura": 7,
   "caixa_no_meio": 17,
@@ -31,11 +31,13 @@
   "tirada": 251
  },
  "decisoes": {
-  "registradas": 22,
-  "aplicadas": 22,
-  "sem_lugar": []
+  "registradas": 951,
+  "aplicadas": 950,
+  "sem_lugar": [
+   "l273:246:205"
+  ]
  },
- "duvidas_pendentes": 8356,
+ "duvidas_pendentes": 7502,
  "divisao": {
   "0": {
    "avisos": [
@@ -48,25 +50,20 @@
     "seção 1: no Evangelho o OCR lê «4.»",
     "seção 2: no Evangelho o OCR lê «9,»",
     "seção 3: no Evangelho o OCR lê «9.»",
-    "seção 3: no comentário o OCR lê «9.»",
     "seção 4: no Evangelho o OCR lê «Hoc»",
     "seção 5: no Evangelho o OCR lê «Omnia»",
-    "seção 5: no comentário o OCR lê «9.»",
     "seção 6: no Evangelho o OCR lê «Et»",
     "seção 7: no Evangelho o OCR lê «Quod»",
     "seção 11: no Evangelho o OCR lê «14.»",
     "seção 13: no Evangelho o OCR lê «15.»",
-    "seção 13: no comentário o OCR lê «15.»",
     "seção 21: no Evangelho o OCR lê «91.»",
     "seção 23: no Evangelho o OCR lê «25.»",
     "seção 24: no Evangelho o OCR lê «254.»",
-    "seção 25: no comentário o OCR lê «29.»",
     "seção 26: no Evangelho o OCR lê «.96.»",
     "seção 27: no Evangelho o OCR lê «97.»"
    ],
    "conferencia": [
     "seção 2: sem número correspondente em Vivès ou Turim",
-    "seção 4: o Evangelho não acaba como Jo 1,2 («… in principio apud Deum. LneG»)",
     "seção 11: sem número correspondente em Vivès ou Turim",
     "seção 12: no começo do comentário, vives traz o número 42",
     "seção 13: sem número correspondente em Vivès ou Turim",
@@ -414,13 +411,6 @@
   }
  },
  "nomes_pela_posicao": [
-  {
-   "chave": "l284:432:2193",
-   "lido": "OnicEvss",
-   "autor": "Origenes",
-   "capitulo": 1,
-   "pagina": 272
-  },
   {
    "chave": "l323:272:233",
    "lido": "OnicEevEs",
@@ -1691,16 +1681,6 @@
    "pagina": 276
   },
   {
-   "chave": "l288:2511:3483",
-   "texto": "proficisci",
-   "outras": {
-    "vives": "proficiscitur,"
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 276
-  },
-  {
    "chave": "l289:149:1467",
    "texto": "poenitentiam",
    "outras": {
@@ -2009,16 +1989,6 @@
    "regra": "maioria",
    "capitulo": 1,
    "pagina": 283
-  },
-  {
-   "chave": "l296:2631:426",
-   "texto": "dan",
-   "outras": {
-    "vives": "dandum."
-   },
-   "regra": "maioria",
-   "capitulo": 1,
-   "pagina": 284
   },
   {
    "chave": "l296:1246:2010",

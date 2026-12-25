@@ -139,9 +139,13 @@ describe('Catena Aurea, João, Etapa 1: colação e divisão (1-02)', { skip: !f
     const motivos = new Set(D.map((d) => d.motivo));
     assert.ok(motivos.has('a uma troca de OCR de palavra conhecida'));
     assert.ok(motivos.has('palavra fora do léxico sem duas leituras iguais'));
-    // «sieut» (por «sicut») e «educalionem» (por «educationem»), que o OCR de Vivès também lê assim
+    // «sieut» (por «sicut») e «educalionem» (por «educationem»), que o OCR de Vivès também lê assim: a dúvida fica
+    // pendente ou já tem a decisão tomada na imagem (o capítulo 1, conferido na 1-03)
+    const dec = new Map(fs.readFileSync(path.join(C, 'joao/revisao/decisoes.tsv'), 'utf8').split('\n')
+      .filter(Boolean).map((l) => l.split('\t')).map(([k, v, b]) => [k, { v, b }]));
     assert.ok(D.some((d) => d.leituras['parma-tesseract'].startsWith('sieut')));
-    assert.ok(D.some((d) => /^educ?a?lionem/.test(d.proposta || '') || /eduealionem/.test(d.leituras['parma-tesseract'])));
+    assert.ok(D.some((d) => /^educ?a?lionem/.test(d.proposta || '') || /eduealionem/.test(d.leituras['parma-tesseract'])) ||
+      (dec.get('l271:1217:319')?.v === 'educationem' && dec.get('l271:1217:319')?.b === 'imagem'));
   });
 });
 
