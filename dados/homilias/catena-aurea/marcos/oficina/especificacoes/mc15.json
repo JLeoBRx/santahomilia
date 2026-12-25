@@ -66,6 +66,30 @@
    "latim": "Currens outem unus",
    "traducao": "Correndo, porém, um",
    "nota": "D5, provável: «outem» → «autem»; Tesseract traz «outem», Vivès traz «autem»; Arquivo e Turim: não achado; não conferi na imagem."
+  },
+  {
+   "bloco": "secao 7 evangelho",
+   "latim": "ministrabant ei. et aliae multae",
+   "traducao": "serviam-no e outras muitas",
+   "nota": "o ponto antes de «et aliae» (minúscula) sai (só o Tesseract foi achado com esta frase, e traz o ponto); ver G."
+  },
+  {
+   "bloco": "secao 7 trecho 9",
+   "latim": "ut meteret earum carnalia, cujus illae metebant spiritulia",
+   "traducao": "para que ceifasse as coisas carnais delas aquele de quem elas ceifavam as espirituais",
+   "nota": "«spiritulia» lido «spiritualia»; Vivès traz «spiritulia» e Turim traz «spiritua- lia»; Arquivo e Tesseract: não achado; não conferi na imagem; ver G."
+  },
+  {
+   "bloco": "secao 8 trecho 4",
+   "latim": "Pilatus autem mirabatur sj jam obiisset",
+   "traducao": "Pilatos, porém, admirava-se de que já tivesse morrido",
+   "nota": "«sj» lido «si»; o Tesseract traz «sj» e o Vivès traz «si»; não conferi na imagem; ver G."
+  },
+  {
+   "bloco": "secao 8 trecho 11",
+   "latim": "involvit munimine fidei stabilitum. et operculo spei",
+   "traducao": "envolve com coração limpo e morto aos pecados, estabelecido com o amparo da fé e fecha com o opérculo da esperança",
+   "nota": "o ponto antes de «et operculo» (minúscula) sai; só o Tesseract foi achado com esta frase; construção obscura; ver G."
   }
  ],
  "erros_de_parma": [

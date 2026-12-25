@@ -1,5 +1,4 @@
 @capitulo 15 | Parma p. 429–436
-@parcial secoes 1-6
 @lingua pt-BR
 @original latim/mc15.txt (texto latino de trabalho, Parma, Etapa 1)
 @traducao tradução do projeto Santa Homilia, feita do latim (Etapa 2, tarefa 2-03, ciclo 5, 2026-12-25); critérios em TRADUCAO.md; escolhas em DIARIO-DA-TRADUCAO.md
@@ -274,3 +273,86 @@ Enfraquecida a carne, a voz divina prevaleceu, que diz: “Abri-me as portas da 
 
 @trecho Teofilato | no mesmo lugar
 E o que domina a morte e lhe ordena, como Senhor expira com poder. Qual, porém, tenha sido esta voz, Lucas declara cap. 23: “Pai (diz) nas tuas mãos encomendo o meu Espírito.” Cristo, com efeito, quis desde então declarar-nos por isto que as almas dos santos sobem às mãos de Deus: pois antes as almas de todos eram retidas pelos infernos, até que veio aquele que pregou aos cativos a remissão.
+
+@secao 7 | Vulgata Mc 15,38-41 | atual Mc 15,38-41 | Parma p. 429–430 (Evangelho), p. 435 (comentário)
+@evangelho
+E o véu do templo rasgou-se em duas partes, de alto a baixo. Vendo, porém, o centurião, que estava defronte, que assim clamando expirara, disse: Verdadeiramente este homem era Filho de Deus. Havia também mulheres que olhavam de longe, entre as quais estava Maria Madalena e Maria, mãe de Tiago o menor e de José, e Salomé; e quando estava na Galileia, seguiam-no, e serviam-no e outras muitas, que tinham subido com ele a Jerusalém.
+
+@trecho Glosa
+Depois que o evangelista narrou a paixão e a morte de Cristo, passa agora ao que aconteceu depois da morte do Senhor: por isso se diz: E o véu do templo rasgou-se em duas partes, de alto a baixo.
+
+@trecho Jerônimo | sobre: O véu
+O véu do templo rasga-se, isto é, abre-se o céu,
+
+@trecho Teofilato
+Rasgou-se também o véu, dando a entender Deus que a graça do Espírito Santo se retira do templo, e rasga-se para que o santo dos santos houvesse de ser visto por todos, e que o templo estará de luto nos judeus, quando deplorarem calamidades e rasgarem as vestes. Isto também mostra o templo animado, a saber, o corpo de Cristo, em cuja paixão foi dilacerada a sua veste, a saber, a carne. E significa também outra coisa: a carne, com efeito, é o véu do nosso templo, a saber, da nossa mente; o poder, porém, da carne foi rasgado nas paixões de Cristo de alto a baixo, a saber, de Adão até os últimos homens: pois também Adão foi tornado são pela paixão de Cristo, e a sua carne não permanece sob maldição, nem é digna de corrupção: mas todos fomos honrados com a incorrupção. Vendo, porém, o centurião. Centurião diz-se o que é príncipe de cem soldados. Vendo, porém, que tão poderosamente e senhorilmente expirara, admirou-se e confessou.
+
+@trecho Beda | sobre: Vendo, porém, o centurião que assim expirara
+Expõe-se, porém, a causa manifesta do milagre do centurião: que, vendo que o Senhor assim expirara, isto é, emitira o espírito, disse: Verdadeiramente este homem era Filho de Deus: ninguém, com efeito, tem poder de emitir o espírito senão quem é o criador das almas.
+
+@trecho Agostinho | 4 da Trindade (cap. 13)
+E isto admirou-se sobretudo, que depois daquela voz, na qual proferiu a figura do nosso pecado, logo entregou o espírito: demonstrou, com efeito, o espírito do Mediador que nenhuma pena do pecado chegou até a morte da sua carne: porque não a deixou contra a vontade, mas como quis, porquanto unido ao Verbo de Deus na unidade da pessoa.
+
+@trecho Jerônimo | sobre: Emitida uma grande voz
+Os últimos, porém, tornam-se agora os primeiros. O povo gentio confessa, a Judeia cega nega, para que o erro deles se torne pior que o primeiro.
+
+@trecho Teofilato | sobre: Verdadeiramente era Filho de Deus
+E assim se inverte a ordem, enquanto os judeus matam e o gentio confessa; os discípulos fogem, e as mulheres esperam: segue-se, com efeito: Havia também mulheres que olhavam de longe, entre as quais estava Maria Madalena, e Maria, mãe de Tiago o menor e de José, e Salomé. Salomé diz-se mãe dos filhos de Zebedeu.
+
+@trecho Orígenes | tratado 35 sobre Mateus
+Julguei, porém, vendo isto em Mateus e Marcos, que aqui são nomeadas três mulheres principais: e duas, de fato, ambos os evangelistas expõem, Maria Madalena e Maria de Tiago; a terceira, porém, é dita por Mateus mãe dos filhos de Zebedeu; por Marcos, porém, aquela terceira é chamada Salomé.
+
+@trecho Beda | sobre: Maria Madalena e Maria de Tiago
+Chama Tiago o menor ao Tiago de Alfeu, que também era chamado irmão do Senhor, por ser filho de Maria, tia materna do Senhor, da qual João faz menção dizendo cap. 19: “Estavam junto à cruz de Jesus sua mãe, e a irmã de sua mãe Maria de Cléofas, e Maria Madalena.” Parece, porém, dizer Maria de Cléofas por parte do pai, ou por parentesco. Chamava-se, porém, Tiago o menor para distinção do maior Tiago, a saber, filho de Zebedeu, que entre os primeiros apóstolos foi chamado pelo Senhor. Foi costume, porém, judaico, e não se levava a culpa, por antigo uso da gente, que as mulheres da sua fazenda provessem sustento e vestuário aos mestres: por isso se segue: E quando estava na Galileia, seguiam-no e serviam-no. Serviam ao Senhor, de fato, da sua fazenda: para que ceifasse as coisas carnais delas aquele de quem elas ceifavam as espirituais, e para mostrar o tipo dos mestres, que deviam contentar-se com sustento e vestuário dos discípulos. Mas vejamos que companheiras teve: segue-se: E outras muitas, que tinham subido com ele a Jerusalém.
+
+@trecho Jerônimo | sobre: Havia também mulheres de longe
+Assim como o sexo feminino não é excluído da salvação por Maria Virgem; assim também não é repelida do mistério da cruz a ciência e da ressurreição pela viúva Maria Madalena e pelas outras mães.
+
+@secao 8 | Vulgata Mc 15,42-47 | atual Mc 15,42-47 | Parma p. 430 (Evangelho), p. 435–436 (comentário)
+@evangelho
+E, já sendo feita tarde, porque era a parasceve, que é antes do sábado, veio José de Arimateia, nobre decurião, que também ele esperava o reino de Deus. E entrou ousadamente a Pilatos, e pediu o corpo de Jesus. Pilatos, porém, admirava-se de que já tivesse morrido. E, chamado o centurião, perguntou-lhe se já estava morto. E, tendo sabido do centurião, doou o corpo a José. José, porém, comprando um lençol, e descendo-o, envolveu-o no lençol, e pô-lo num monumento que estava talhado da pedra, e rolou uma pedra à porta do monumento. Maria Madalena e Maria de José olhavam onde era posto.
+
+@trecho Glosa
+Depois da paixão e da morte de Cristo, o evangelista narra a sepultura dele, dizendo: E, já sendo feita tarde, porque era a parasceve, que é antes do sábado, veio José de Arimateia.
+
+@trecho Beda | sobre: Era a parasceve
+Parasceve em grego, em latim se diz preparação: nome com que os judeus que moravam entre os gregos chamavam a sexta do sábado, porque nela costumavam preparar as coisas que seriam necessárias ao repouso do sábado. Porque, pois, no sexto dia foi feito o homem, e no sétimo dia o criador descansou de toda a sua obra; com razão o Salvador, crucificado no sexto dia, cumpriu o segredo da restauração humana. Repousando, porém, no sábado no sepulcro, esperava o acontecimento da ressurreição, que havia de vir no oitavo dia. Assim também nós, nesta idade do século, de fato, é necessário ser crucificados para o mundo; no sétimo dia, porém, isto é, quando alguém paga a dívida da morte, convém que os corpos repousem nos túmulos, e as almas em paz secreta com o Senhor depois das boas obras, até que, na oitava idade, também os próprios corpos, glorificados pela ressurreição, recebam a incorrupção com as almas. Convinha, porém, que fosse tal o que sepultasse o corpo do Senhor, que também pela justiça dos méritos fosse digno de tal ministério, e pela nobreza do poder secular pudesse obter a faculdade de o servir; e por isso se diz que era nobre decurião, esperando o reino de Deus. Chama-se decurião porque é da ordem da cúria, e administrava o ofício da cúria, o qual costuma também ser chamado curial, de procurar os encargos civis. Arimateia, porém, é a própria Ramataim, cidade de Elcana e de Samuel.
+
+@trecho Jerônimo | no lugar citado
+A qual se interpreta o que depõe, da qual foi José, que veio depor o corpo de Cristo da cruz.
+
+@ligacao
+Segue-se: E entrou ousadamente a Pilatos, e pediu o corpo de Jesus.
+
+@trecho Teofilato | sobre: José de Arimateia
+Ousa uma ousadia louvável: não pensou, com efeito: Decairei das riquezas, e serei expulso pelos judeus, se pedir o corpo daquele que foi condenado como blasfemo. Segue-se: Pilatos, porém, admirava-se de que já tivesse morrido. Julgava, com efeito, que vivia muito tempo na cruz, como também os ladrões viviam muito tempo no patíbulo. Segue-se: E, chamado o centurião, perguntou-lhe se já estava morto, a saber, antes da hora em que os outros costumam morrer.
+
+@ligacao
+Segue-se: E, tendo sabido do centurião, a saber, que estava morto, doou o corpo a José.
+
+@trecho Beda | no mesmo lugar
+Não podia, porém, qualquer desconhecido ou medíocre aproximar-se do governador e obter o corpo do crucificado.
+
+@ligacao
+Segue-se: José, porém, comprando um lençol, e descendo-o, envolveu-o no lençol.
+
+@trecho Teofilato | pouco antes do fim do Comentário
+Sepultando preciosamente o corpo precioso: sendo, com efeito, discípulo do Senhor, sabia como devia ser honrado o corpo do Senhor.
+
+@trecho Beda | sobre: Comprou um lençol
+Podemos, porém, segundo a inteligência espiritual, sentir isto: que o corpo do Senhor não deve ser envolvido em ouro, nem em gemas e seda, mas em linho puro: daí prevaleceu o costume da Igreja de que o sacrifício do altar se celebre não em seda nem em pano tingido, mas em linho de terra, como o corpo do Senhor foi sepultado em lençol limpo: segundo o que lemos nos Atos Pontificais ter sido estabelecido pelo bem-aventurado Silvestre; embora também isto signifique que envolve Jesus em lençol limpo aquele que o tiver recebido com mente pura. Segue-se: E pô-lo num monumento que estava talhado na pedra, e rolou uma pedra à porta do monumento. Diz-se que o monumento do Senhor foi uma casa redonda, talhada da rocha subjacente, de tal altura que um homem de pé mal podia, com a mão estendida, alcançar o cume: e tem entrada pelo oriente, à qual foi rolada e posta uma grande pedra na sua parte setentrional. O próprio sepulcro, isto é, o lugar do corpo do Senhor, foi feito da mesma pedra, tendo sete pés de comprimento; elevando-se mais alto do pavimento a medida de três palmos, lugar que não é aberto por cima, mas pelo lado meridional por inteiro, por onde o corpo era introduzido. A cor do monumento e do nicho diz-se ser mistura de branco e vermelho.
+
+@trecho Jerônimo | pouco antes do fim do Comentário
+Pela sepultura ressuscitamos, pela descida dele aos infernos subimos aos céus. Aqui se encontra mel na boca do leão morto.
+
+@trecho Teofilato | no mesmo lugar
+Imitemos também nós José, recebendo o corpo de Cristo pela unidade, e ponhamo-lo no monumento talhado da pedra, isto é, na alma que recorda e não esquece Deus: aquela alma, com efeito, é talhada da pedra, isto é, de Cristo, que é a pedra, porque contém a firmeza. Devemos também envolvê-lo em lençol, isto é, recebê-lo em corpo puro: o lençol, com efeito, é o corpo, que é a veste da alma. Ensina, com efeito, receber o corpo de Cristo não só com a alma pura, mas em corpo puro. Convém, porém, envolver, mas não cobrir: pois o secreto é fechado e oculto.
+
+@ligacao
+Segue-se: Maria Madalena e Maria de José olhavam onde era posto.
+
+@trecho Beda | sobre: As mulheres olhavam
+Em Lucas lemos que estavam de longe os conhecidos dele, e as mulheres que o tinham seguido. Voltando, pois, estes conhecidos de Jesus para casa depois de depositado o corpo dele, só as mulheres, que mais estreitamente amavam, seguindo o funeral, cuidavam de olhar como era posto, para poderem, em tempo oportuno, oferecer o dom da devoção. No dia da parasceve, as santas mulheres, isto é, as almas humildes, fazem o mesmo, quando, fervorosas de amor do Salvador, seguem diligentemente os vestígios da sua paixão neste século, em que se há de preparar o repouso futuro; e, se porventura possam imitar, ponderam com piedosa curiosidade em que ordem se cumpriu a sua paixão.
+
+@trecho Jerônimo | no lugar citado
+Isto também convém ao povo judaico que crê no fim, que é enobrecido pela fé, para ser filho de Abraão; depõe o desespero; espera o reino de Deus; entra aos cristãos para ser batizado; o que significa o nome de Pilatos, isto é, do martelador, isto é, o que doma as gentes de ferro, para as reger com vara de ferro; e pede o sacrifício, que se dá aos penitentes no fim como viático, e envolve com coração limpo e morto aos pecados, estabelecido com o amparo da fé e fecha com o opérculo da esperança pelas obras da caridade (“o fim, com efeito, do preceito é a caridade:” 1 Tm 1,) olhando de longe os eleitos, que são as estrelas do mar, porque, se é possível, serão escandalizados também os eleitos.
