@@ -415,7 +415,7 @@ describe('Catena Aurea, Marcos, Etapa 3: o site (índice próprio, cartão no di
   test('cada Evangelho de Marcos do índice das leituras tem as suas seções (escritas à mão)', () => {
     const leit = JSON.parse(fs.readFileSync(path.join(RAIZ, 'dados', 'leituras', 'indice.json'), 'utf8'));
     const refs = new Set(Object.values(leit.conjuntos).flat(2).filter(([sec, ref]) => sec === 'Evangelho' && /^Mc /.test(ref || '')).map(([, ref]) => ref));
-    assert.equal(refs.size, 77);
+    assert.equal(refs.size, 78);
     assert.deepEqual(Object.keys(I.evangelhos).sort(), [...refs].sort());
     const E = (r) => I.evangelhos[r].secoes;
     assert.deepEqual(E('Mc 1,14-20'), [[1, 6], [1, 7]]);
@@ -433,6 +433,16 @@ describe('Catena Aurea, Marcos, Etapa 3: o site (índice próprio, cartão no di
     assert.equal(I.evangelhos['Mc 6,1-6'].alem, false);
     assert.equal(I.evangelhos['Mc 9,2-10'].alem, true);
     assert.deepEqual(I.evangelhos['Mc 1,14-20'].dias.sort(), ['3º Domingo do Tempo Comum, Ano B', 'Segunda-feira da 1ª semana do Tempo Comum, Ano I', 'Segunda-feira da 1ª semana do Tempo Comum, Ano II']);
+    // Domingo de Ramos, Ano B, depois da correção do índice das leituras (25/12/2026): a procissão e a Paixão
+    assert.deepEqual(E('Mc 11,1-10'), [[11, 1]]);
+    assert.deepEqual(E('Mc 14,1-15,47'), [...Array.from({ length: 12 }, (_, i) => [14, i + 1]), ...Array.from({ length: 8 }, (_, i) => [15, i + 1])]);
+    assert.equal(I.evangelhos['Mc 14,1-15,47'].alem, false);
+    assert.deepEqual(I.evangelhos['Mc 11,1-10'].dias, ['Domingo de Ramos, Ano B']);
+    assert.deepEqual(I.evangelhos['Mc 14,1-15,47'].dias, ['Domingo de Ramos, Ano B']);
+    assert.deepEqual(I.evangelhos['Mc 14,12-16.22-26'].dias, ['Corpo e Sangue de Cristo, Ano B']);
+    // a referência impossível da quinta-feira da 7ª semana, Ano II, saiu; o dia lê Mc 9,41-50, como o Ano I
+    assert.ok(!I.evangelhos['Mc 9,41-43.45-56.47-50']);
+    assert.deepEqual(I.evangelhos['Mc 9,41-50'].dias.sort(), ['Quinta-feira da 7ª semana do Tempo Comum, Ano I', 'Quinta-feira da 7ª semana do Tempo Comum, Ano II']);
   });
 
   test('o cartão aparece nos dias com Evangelho de Marcos, em prévia (dias escritos à mão)', () => {
@@ -444,6 +454,8 @@ describe('Catena Aurea, Marcos, Etapa 3: o site (índice próprio, cartão no di
     assert.deepEqual(doDia('2027-02-10'), []); // Quarta-feira de Cinzas: Mateus
     assert.deepEqual(doDia('2026-12-25'), []); // Natal: João e Lucas
     assert.deepEqual(doDia('2028-04-25'), [['Mc 16,15-20', [[16, 3], [16, 4]]]]); // São Marcos (festa, numa terça-feira do Tempo Pascal)
+    // Domingo de Ramos, Ano B: o Evangelho da procissão e a Paixão (João, à escolha na procissão, não entra)
+    assert.deepEqual(doDia('2027-03-21').map(([r, s]) => [r, s.length]), [['Mc 11,1-10', 1], ['Mc 14,1-15,47', 20]]);
   });
 
   test('num dia cujas leituras próprias faltam no acervo, a Catena não aparece (como as homilias)', () => {

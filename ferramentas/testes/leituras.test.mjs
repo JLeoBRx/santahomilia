@@ -105,6 +105,25 @@ describe('Leituras de cada dia (2025–2031)', () => {
     assert.match(IND.corrigidas['TC-30-sexta-I e TC-30-sabado-I (conjuntos inteiros)'], /O ano II .* não foi alterado/);
   });
 
+  test('Domingo de Ramos (A, B e C) e quinta-feira da 7ª semana, Ano II: corrigidos em 25/12/2026, com as fontes registradas', () => {
+    const missa = (paixao) => [['Primeira leitura', 'Is 50,4-7'], ['Salmo responsorial', 'Sl 21(22),8-9.17-18a.19-20.23-24'], ['Segunda leitura', 'Fl 2,6-11'], ['Evangelho', paixao]];
+    assert.deepEqual(IND.conjuntos['ramos-A'], [[['Evangelho', 'Mt 21,1-11']], missa('Mt 26,14-27,66')]);
+    assert.deepEqual(IND.conjuntos['ramos-B'], [[['Evangelho', 'Mc 11,1-10']], [['Evangelho', 'Jo 12,12-16']], missa('Mc 14,1-15,47')]);
+    assert.deepEqual(IND.conjuntos['ramos-C'], [[['Evangelho', 'Lc 19,28-40']], missa('Lc 22,14-23,56')]);
+    // Corpus Christi, Ano B, que o índice anterior repetia no Ramos B, não mudou
+    assert.deepEqual(IND.conjuntos['corpuschristi-B'][0].map(([, r]) => r), ['Ex 24,3-8', 'Sl 115(116),12-13.15.16bc.17-18', 'Hb 9,11-15', 'Mc 14,12-16.22-26']);
+    assert.deepEqual(IND.conjuntos['TC-7-quinta-II'], [[['Primeira leitura', 'Tg 5,1-6'], ['Salmo responsorial', 'Sl 48(49),14-15ab.15cd-16.17-18.19-20'], ['Evangelho', 'Mc 9,41-50']]]);
+    assert.equal(IND.conjuntos['TC-7-quinta-I'][0][2][1], 'Mc 9,41-50');
+    const ev = (iso) => LT.resolver(cal.dia(iso), null).conjuntos.flat().filter(([s]) => s === 'Evangelho').map(([, r]) => r);
+    assert.deepEqual(ev('2026-03-29'), ['Mt 21,1-11', 'Mt 26,14-27,66']); // Ramos, Ano A
+    assert.deepEqual(ev('2027-03-21'), ['Mc 11,1-10', 'Jo 12,12-16', 'Mc 14,1-15,47']); // Ramos, Ano B
+    assert.deepEqual(ev('2028-04-09'), ['Lc 19,28-40', 'Lc 22,14-23,56']); // Ramos, Ano C
+    assert.deepEqual(ev('2028-02-24'), ['Mc 9,41-50']); // quinta-feira da 7ª semana, Ano II
+    assert.deepEqual(ev('2025-02-27'), ['Mc 9,41-50']); // quinta-feira da 7ª semana, Ano I
+    assert.match(IND.corrigidas['ramos-A, ramos-B e ramos-C (conjuntos inteiros)'], /Vatican News.*24\/03\/2024.*Liturgia Diária da CNBB não pôde ser aberta/s);
+    assert.match(IND.corrigidas['TC-7-quinta-II / Evangelho'], /9,41-43\.45-56\.47-50/);
+  });
+
   test('salmos de 29 e 30/10/2027 (decisão 1.5 do encerramento, 29/11/2026): referências confirmadas e fontes registradas', () => {
     const salmo = (k) => IND.conjuntos[k][0].find(([s]) => s === 'Salmo responsorial')[1];
     assert.equal(salmo('TC-30-sexta-I'), 'Sl 147(147B),12-13.14-15.19-20');

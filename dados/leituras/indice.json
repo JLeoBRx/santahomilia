@@ -2,7 +2,7 @@
  "_leia": [
   "Referências bíblicas das leituras da Missa de cada dia litúrgico, só como fato: qual é a leitura (livro, capítulo e versículos). Nenhum texto das leituras, refrões, títulos ou orações está aqui; para ler as leituras, o site indica a Liturgia Diária da CNBB.",
   "Chaves: TC-24-segunda-II = segunda-feira da 24ª semana do Tempo Comum, Ano II; TC-24-domingo-A = 24º domingo, Ano A; santo:<id> = celebração do santoral (dados/calendario/santoral.json). As chaves são resolvidas por js/leituras.js.",
-  "Cada chave tem uma lista de conjuntos; quase sempre um só. Quando há mais de um (por exemplo, missa da vigília e missa do dia, ou leituras à escolha), o site mostra todos e remete à CNBB para saber qual se usa em cada missa.",
+  "Cada chave tem uma lista de conjuntos; quase sempre um só. Quando há mais de um (por exemplo, missa da vigília e missa do dia, leituras à escolha, ou, no Domingo de Ramos, o Evangelho da procissão e a missa), o site mostra todos e remete à CNBB para saber qual se usa em cada missa.",
   "Numeração dos salmos como no Lecionário brasileiro: grega e, entre parênteses, a hebraica (ex.: Sl 121(122)).",
   "Origem: extraídas em 25/11/2026 do índice anterior do projeto, só a indicação bíblica de cada leitura. As poucas que o índice anterior não trazia foram indicadas à mão e estão listadas em 'indicadas_a_mao'. Os três domingos que o índice anterior não tinha (TC-7-domingo-B, TC-8-domingo-B e TC-9-domingo-A) foram indicados à mão segundo o Ordo Lectionum Missae.",
   "Natal: o índice anterior juntava num só conjunto a missa da aurora com a do dia (natal-dia) e as missas da vigília e da noite com a manhã do dia 24 (ADV-dez24). Aqui cada missa tem a sua chave: natal-vigilia, natal-noite, natal-aurora e natal-dia. Grafia de dois salmos uniformizada (Sl 96(97),1.6.11-12; Sl 95(96),1-2a.2b-3.11-12.13).",
@@ -27,7 +27,9 @@
  },
  "corrigidas": {
   "TC-30-sexta-I e TC-30-sabado-I (conjuntos inteiros)": "Trocados entre si em 28/11/2026 (decisão D8 da Etapa 2 de Santo Antônio, como correção independente). O índice anterior trazia na sexta Rm 11,1-2a.11-12.25-29; Sl 93; Lc 14,1.7-11 e no sábado Rm 9,1-5; Sl 147(147B),12-13.14-15.19-20; Lc 14,1-6; a ordem correta é sexta Rm 9,1-5; Sl 147(147B),12-13.14-15.19-20; Lc 14,1-6 e sábado Rm 11,1-2a.11-12.25-29; Sl 93; Lc 14,1.7-11. Causa: o gerador do índice anterior escolhia o arquivo de cada dia pelo primeiro versículo do Evangelho, e a sexta e o sábado começam ambos em Lc 14,1. Ordem conferida pelo responsável na Liturgia Diária de 29 e 30/10/2027 (Lírio Católico, que a publica com autorização da CNBB) e no índice do Lecionário dos dias de semana, Ano I; coincide com a sequência das leituras contínuas (Rm 8,31b-39, Rm 9,1-5, Rm 11,1-2a.11-12.25-29, Rm 11,29-36; Lc 13,31-35, Lc 14,1-6, Lc 14,1.7-11, Lc 14,12-14). Cada salmo continua com a sua primeira leitura. O ano II (TC-30-sexta-II e TC-30-sabado-II) não foi alterado.",
-  "TC-30-sabado-I / Salmo responsorial": "Sl 93(94),12-13a.14-15.17-18 (refrão: v. 14a), em 29/11/2026; o índice anterior trazia só “Sl 93”, sem versículos. Na mesma conferência, o salmo da sexta (TC-30-sexta-I) foi confirmado como estava: Sl 147(147B),12-13.14-15.19-20 (refrão: v. 12a). Fontes: (1) decisão do responsável, que deu as duas referências como confirmadas (29/11/2026); (2) o lecionário do acervo do projeto anterior (LiturgiadasHoras, uso interno de consulta), arquivos dados/liturgia-diaria/leituras/Rm915Lc1416.txt (cabeçalho “Salmo responsorial | Sl 147(147B),12-13.14-15.19-20 (R. 12a)”) e dados/liturgia-diaria/leituras/Rm1112a11122529Lc141711.txt (cabeçalho “Salmo responsorial | Sl 93 (94),12-13a. 14-15. 17-18 (R. 14a)”), conferidos em 29/11/2026. Limitação: a página da Liturgia Diária usada pelo responsável para conferir as leituras de 29 e 30/10/2027 (Lírio Católico) não pôde ser aberta neste ambiente, por isso não foi conferida aqui. Este índice só guarda a referência de cada leitura; o refrão fica registrado aqui. Nenhum outro salmo foi alterado."
+  "TC-30-sabado-I / Salmo responsorial": "Sl 93(94),12-13a.14-15.17-18 (refrão: v. 14a), em 29/11/2026; o índice anterior trazia só “Sl 93”, sem versículos. Na mesma conferência, o salmo da sexta (TC-30-sexta-I) foi confirmado como estava: Sl 147(147B),12-13.14-15.19-20 (refrão: v. 12a). Fontes: (1) decisão do responsável, que deu as duas referências como confirmadas (29/11/2026); (2) o lecionário do acervo do projeto anterior (LiturgiadasHoras, uso interno de consulta), arquivos dados/liturgia-diaria/leituras/Rm915Lc1416.txt (cabeçalho “Salmo responsorial | Sl 147(147B),12-13.14-15.19-20 (R. 12a)”) e dados/liturgia-diaria/leituras/Rm1112a11122529Lc141711.txt (cabeçalho “Salmo responsorial | Sl 93 (94),12-13a. 14-15. 17-18 (R. 14a)”), conferidos em 29/11/2026. Limitação: a página da Liturgia Diária usada pelo responsável para conferir as leituras de 29 e 30/10/2027 (Lírio Católico) não pôde ser aberta neste ambiente, por isso não foi conferida aqui. Este índice só guarda a referência de cada leitura; o refrão fica registrado aqui. Nenhum outro salmo foi alterado.",
+  "ramos-A, ramos-B e ramos-C (conjuntos inteiros)": "Corrigidos em 25/12/2026, a pedido do responsável. O índice anterior trazia: ramos-A [[[\"Evangelho\", \"Mt 21,1-11\"], [\"Salmo responsorial\", \"Sl 21(22),8-9.17-18a.19-20.23-24\"], [\"Segunda leitura\", \"Fl 2,6-11\"]]]; ramos-B [[[\"Primeira leitura\", \"Ex 24,3-8\"], [\"Salmo responsorial\", \"Sl 115(116),12-13.15.16bc.17-18\"], [\"Segunda leitura\", \"Hb 9,11-15\"], [\"Evangelho\", \"Mc 14,12-16.22-26\"]]] (as leituras de Corpus Christi, Ano B, iguais às de corpuschristi-B); ramos-C [[[\"Evangelho\", \"Lc 19,28-40\"], [\"Salmo responsorial\", \"Sl 21(22),8-9.17-18a.19-20.23-24\"]]]. Agora cada ano tem dois conjuntos: o Evangelho da procissão de ramos (A: Mt 21,1-11; B: Mc 11,1-10 ou, à escolha, Jo 12,12-16, em dois conjuntos; C: Lc 19,28-40) e a missa, igual nos três anos menos a Paixão: Is 50,4-7; Sl 21(22),8-9.17-18a.19-20.23-24 (refrão: v. 2a); Fl 2,6-11; Paixão segundo Mateus (A: Mt 26,14-27,66), Marcos (B: Mc 14,1-15,47) ou Lucas (C: Lc 22,14-23,56). Este índice guarda só a forma longa da Paixão, como nos outros Evangelhos com forma breve; a forma breve, nos arquivos do acervo, é Mt 27,11-54 (A) e Lc 23,1-49 (C); o arquivo do Ano B não traz forma breve, e ela não foi conferida aqui. Fontes: (1) o lecionário do acervo do projeto anterior (LiturgiadasHoras, uso interno de consulta), arquivos dados/liturgia-diaria/leituras/Is5047Fl2611Mt26142766.txt (A), Is5047Fl2611Mc1411547.txt (B) e Is5047Fl2611Lc22142356.txt (C), conferidos em 25/12/2026: trazem a procissão, a primeira leitura, o salmo, a segunda leitura e a Paixão com essas referências. Causa provável dos erros: nesses arquivos a primeira leitura (A e C), a segunda leitura (C) e a Paixão (os três) estão sob títulos sem a marca de seção que o índice anterior lia, e o Ano B foi ligado ao arquivo de Corpus Christi B (Ex2438Hb91115Mc1412162226.txt). (2) Vatican News, Palavra do Dia (que publica as leituras na tradução brasileira), páginas de 24/03/2024 (Ano B), 13/04/2025 (Ano C) e 29/03/2026 (Ano A), abertas em 25/12/2026: Is 50,4-7 e Fl 2,6-11 nos três; a Paixão é Mc 14,1-15,47 no Ano B e, na forma breve, Lc 23,1-49 no Ano C e Mt 27,11-54 no Ano A; essas páginas não trazem o salmo nem o Evangelho da procissão. (3) Busca na web em 25/12/2026, que traz as mesmas referências: subsídios do Instituto Humanitas Unisinos para o Ano B (Is 50,4-7; Fl 2,6-11; Mc 14,1-15,47; Mc 11,1-10 na procissão), folheto em português do VIRC de Viena para o Ano A (Mt 21,1-11 na procissão; Mt 26,14-27,66), publicação das Paulinas para o Ano C (Is 50,4-7; Sl 21; Fl 2,6-11; Lc 22,14-23,56; Lc 19,28-40 antes da procissão). Limitações: da busca (3) só os resumos foram lidos; a Liturgia Diária da CNBB não pôde ser aberta neste ambiente (o endereço liturgiadiaria.cnbb.org.br recusou a conexão segura, e a página www.cnbb.org.br/liturgia-diaria/ carrega as leituras de outro endereço), por isso não foi conferida aqui; o salmo e o Evangelho da procissão foram conferidos só no acervo (1) e na busca (3). Nenhuma outra chave foi alterada.",
+  "TC-7-quinta-II / Evangelho": "Mc 9,41-50, em 25/12/2026, a pedido do responsável; o índice anterior trazia \"Mc 9,41-43.45-56.47-50\", referência impossível (o capítulo 9 de Marcos tem 50 versículos). O Evangelho dos dias de semana é o mesmo nos anos I e II, e o do ano I (TC-7-quinta-I) já é Mc 9,41-50. Fontes: (1) o lecionário do acervo do projeto anterior (LiturgiadasHoras, uso interno de consulta), arquivos dados/liturgia-diaria/leituras/Tg516Mc94150.txt (ano II; o nome do arquivo é Mc94150, mas o cabeçalho traz o mesmo erro) e Eclo5110Mc94150.txt (ano I, cabeçalho {9,41-50}), conferidos em 25/12/2026: os dois leem exatamente os mesmos versículos, 41-43, 45 e 47-50 (os versículos 44 e 46 não estão no texto, como na Nova Vulgata), de modo que \"Mc 9,41-43.45.47-50\" descreveria a mesma leitura. (2) Vatican News, Palavra do Dia, páginas abertas em 25/12/2026: a de 27/02/2025 (ano I) traz Marcos 9,41-50; a de 23/05/2024 (ano II) traz a mesma grafia errada, \"9,41-43.45-56.47-50\", que deve vir da mesma origem. Limitação: a Liturgia Diária da CNBB não pôde ser aberta neste ambiente. A primeira leitura e o salmo não foram alterados."
  },
  "conjuntos": {
   "ADV-1-domingo-A": [
@@ -10550,7 +10552,7 @@
     ],
     [
      "Evangelho",
-     "Mc 9,41-43.45-56.47-50"
+     "Mc 9,41-50"
     ]
    ]
   ],
@@ -11859,6 +11861,12 @@
     [
      "Evangelho",
      "Mt 21,1-11"
+    ]
+   ],
+   [
+    [
+     "Primeira leitura",
+     "Is 50,4-7"
     ],
     [
      "Salmo responsorial",
@@ -11867,26 +11875,42 @@
     [
      "Segunda leitura",
      "Fl 2,6-11"
+    ],
+    [
+     "Evangelho",
+     "Mt 26,14-27,66"
     ]
    ]
   ],
   "ramos-B": [
    [
     [
+     "Evangelho",
+     "Mc 11,1-10"
+    ]
+   ],
+   [
+    [
+     "Evangelho",
+     "Jo 12,12-16"
+    ]
+   ],
+   [
+    [
      "Primeira leitura",
-     "Ex 24,3-8"
+     "Is 50,4-7"
     ],
     [
      "Salmo responsorial",
-     "Sl 115(116),12-13.15.16bc.17-18"
+     "Sl 21(22),8-9.17-18a.19-20.23-24"
     ],
     [
      "Segunda leitura",
-     "Hb 9,11-15"
+     "Fl 2,6-11"
     ],
     [
      "Evangelho",
-     "Mc 14,12-16.22-26"
+     "Mc 14,1-15,47"
     ]
    ]
   ],
@@ -11895,10 +11919,24 @@
     [
      "Evangelho",
      "Lc 19,28-40"
+    ]
+   ],
+   [
+    [
+     "Primeira leitura",
+     "Is 50,4-7"
     ],
     [
      "Salmo responsorial",
      "Sl 21(22),8-9.17-18a.19-20.23-24"
+    ],
+    [
+     "Segunda leitura",
+     "Fl 2,6-11"
+    ],
+    [
+     "Evangelho",
+     "Lc 22,14-23,56"
     ]
    ]
   ],
