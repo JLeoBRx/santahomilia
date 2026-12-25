@@ -264,7 +264,7 @@ def ordem_de_leitura(W, H, linhas):
         letras = len(re.findall(r'[A-Za-z]', t))
         if l['h'] < 24 or boas < 0.6 * n or letras < 3 or (letras < 0.4 * n and not (n <= 15 and re.search(r'[A-Za-z]{3}', t))):
             continue  # ornamento ou ruído (fica uma linha curta como «Isa. 49, 6.»)
-        if l['top'] < H * 0.058 and (TITULO_CORRENTE.search(t) or l['top'] < H * 0.048):
+        if l['top'] < H * 0.058 and (TITULO_CORRENTE.search(t) or l['top'] < H * LIVRO['cabecalho_ate']):
             # cabeçalho da página (título corrente e número), numa linha só ou em pedaços; nas páginas ímpares o
             # cabeçalho fica mais alto, e a primeira linha do texto cai na faixa de cima: ela fica
             continue

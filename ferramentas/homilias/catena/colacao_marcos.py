@@ -163,6 +163,10 @@ def contar(palavras):
 
 
 LEX_FRACO = set()
+# João: as formas que valem como palavra latina de Vivès contra Parma (da Vulgata, ou lidas também pelos dois OCRs de
+# Parma) e os trigramas da Vulgata inteira (palavras normalizadas), para a palavra que só o OCR novo leu
+SEGURAS = set()
+TRIGRAMAS_DA_VULGATA = set()
 GRAFIAS = {}  # forma normalizada -> Counter das grafias (minúsculas) em Vivès e Turim
 
 
@@ -208,9 +212,22 @@ def lexico(leituras):
             with open(os.path.join(pasta, arq), encoding='utf-8') as f:
                 t = re.sub(r'-\s*\n\s*', '', f.read())
             novo.update(L.normalizar(w) for w in re.findall(r'[A-Za-zæœÆŒ]+', t))
-        lex |= {w for w, c in conts['vives'].items() if c >= 2 and novo[w] >= 2}
         # e as formas da Vulgata inteira (texto limpo, sem erros de OCR)
-        lex.update(L.normalizar(w) for w in re.findall(r'[A-Za-zæœÆŒ]+', L.vulgata_inteira()[1]))
+        vulg = [L.normalizar(w) for w in re.findall(r'[A-Za-zæœÆŒ]+', L.vulgata_inteira()[1])]
+        base = lex | set(vulg)
+        # mas não as que ficam a uma troca de OCR de palavra do léxico de base muito mais frequente: são erros que os
+        # dois programas repetem («scd», «autcm», «cst», «eral»)
+        lex |= {w for w, c in conts['vives'].items() if c >= 2 and novo[w] >= 2 and
+                (w in base or not any(v in base and conts['vives'][v] + novo[v] > 3 * (c + novo[w])
+                                      for v in vizinhos_de_ocr(w)))}
+        lex.update(vulg)
+        arquivo = collections.Counter()
+        with open(os.path.join(L.F, 'parma-archive.txt'), encoding='utf-8') as f:
+            arquivo.update(L.normalizar(w) for w in re.findall(r'[A-Za-zæœÆŒ]+', re.sub(r'-\s*\n\s*', '', f.read())))
+        SEGURAS.clear()
+        SEGURAS.update(set(vulg) | {w for w in lex if arquivo[w] >= 1 and novo[w] >= 1})
+        TRIGRAMAS_DA_VULGATA.clear()
+        TRIGRAMAS_DA_VULGATA.update(zip(vulg, vulg[1:], vulg[2:]))
     lex -= nomes_deformados(lex, freq)
     lex.update(L.normalizar(w) for w in re.findall(r'[A-Za-zæœÆŒ]+', L.vulgata()[1]))
     # as formas que aparecem ao menos uma vez em cada um dos dois volumes (impressões e OCRs diferentes): servem só
@@ -461,10 +478,12 @@ def votar(base, outras, lex, freq, decisoes):
             escolha = com_pontuacao(fortes.pop(), p)
         elif len(orden) == 1:
             regra = 'unanime' if len(leit) > 1 else 'so_a_base'
-        elif TRES_LEITURAS and len(orden) == 2 and set(orden[0][1]) == set(parma) and orden[1][1] == ['vives']:
-            # João: as duas leituras de Parma (a mesma edição) contra Vivès
+        elif TRES_LEITURAS and len(parma) == 2 and len(orden) == 2 and set(orden[0][1]) == set(parma) and \
+                orden[1][1] == ['vives']:
+            # João: as duas leituras de Parma (a mesma edição, dois programas de OCR) contra Vivès
             if any(conhecida(leit[k], lex) for k in parma):
-                if conhecida(leit['vives'], lex):
+                kp = next(k for k in ('parma-tesseract', 'parma-archive') if conhecida(leit[k], lex))
+                if conhecida(leit['vives'], lex) and outra_palavra_de_vives(leit[kp], leit['vives']):
                     motivo_duvida = 'Parma e Vivès diferem'  # duas palavras latinas: decide a imagem de Parma
                 else:
                     regra = 'maioria'
@@ -506,6 +525,23 @@ def votar(base, outras, lex, freq, decisoes):
                 forma = p
             if forma is None:
                 regra = None
+        if regra is None and TRES_LEITURAS and not motivo_duvida and len(leit) == 3 and not so_numeros:
+            ordem = ['parma-tesseract', 'parma-archive', 'vives']
+            r = consenso_de_tres([leit[k]['nucleo'] for k in ordem]) if set(leit) == set(ordem) else None
+            if r and (L.normalizar(r) in lex or not any(conhecida(q, lex) for q in leit.values())):
+                regra = 'consenso_de_letras'
+                forma = dict(p, nucleo=r, n=L.normalizar(r))
+                est['consenso_das_tres'] += 1
+        if regra is None and TRES_LEITURAS and not motivo_duvida and len(leit) >= 2 and not so_numeros:
+            # João: uma das leituras é forma muito mais frequente (vinte vezes ou mais) nos volumes do léxico, e as
+            # outras diferem dela só por trocas de OCR («Joannes» contra «Joanues» e «Joaniies»)
+            fs = sorted(((freq[q['n']], k) for k, q in leit.items()), reverse=True)
+            k0 = fs[0][1]
+            if fs[0][0] >= 20 and conhecida(leit[k0], lex) and \
+                    all(f * 20 <= fs[0][0] and explicada_por_ocr(leit[k0]['n'], leit[k]['n']) for f, k in fs[1:]):
+                orden = [g for g in orden if k0 in g[1]] + [g for g in orden if k0 not in g[1]]
+                regra = 'frequencia'
+                forma = grafia(orden[0][1], leit, lex, freq) or leit[k0]
         if regra is None:
             regra = 'duvida'
             duvidas.append({'chave': chave_de(p), 'img': p['img'], 'caixa': p['caixa'], 'pos': len(texto),
@@ -639,8 +675,21 @@ def votar(base, outras, lex, freq, decisoes):
             ja.add(t['chave'])
     # a palavra que só o OCR novo leu, sem nenhuma outra leitura no lugar: sobra da margem («oom vm n»), metade de
     # palavra («Ve. Venisti») ou palavra que as outras perderam; todas vão à imagem
+    vizinhas = {}
+    if TRES_LEITURAS:
+        # João: o bloco do Evangelho que os OCRs do archive.org não leram (a imagem 314): a palavra que só o OCR novo
+        # leu vale quando, com as duas vizinhas, forma três palavras seguidas da Vulgata («quando neque in»); a que não
+        # forma (um erro de leitura, «hoe» por «hoc», ou o texto de Parma diferente da Vulgata) vai à imagem
+        pal = [k for k, t in enumerate(texto) if re.search(r'[A-Za-z]', t.get('nucleo') or '')]
+        ns = [L.normalizar(texto[k]['nucleo']) for k in pal]
+        for i, k in enumerate(pal):
+            vizinhas[k] = any(tuple(ns[j:j + 3]) in TRIGRAMAS_DA_VULGATA for j in range(max(0, i - 2), i + 1)
+                              if j + 3 <= len(ns))
     for pos, t in enumerate(texto):
         if t.get('regra') != 'so_a_base' or t.get('titulo') or not t.get('chave') or t['chave'] in ja:
+            continue
+        if vizinhas.get(pos):
+            texto[pos] = dict(t, regra='vulgata')
             continue
         duvidas.append({'chave': t['chave'], 'img': t['img'], 'caixa': t['caixa'], 'pos': pos,
                         'leituras': {'parma-tesseract': t['bruto']}, 'proposta': t['txt'],
@@ -681,6 +730,15 @@ def votar(base, outras, lex, freq, decisoes):
         elif t.get('regra') in ('unanime', 'maioria', 'parma_no_empate') and n not in lex and \
                 any(v in lex and a_uma_troca(n, v) for v in vt):
             motivo = 'erro dos dois OCRs de Parma?'
+        elif TRES_LEITURAS and not conhecida({'n': n}, lex) and any(v in lex for v in vizinhos_de_ocr(n)):
+            # João: fora do léxico e a uma troca de OCR de palavra conhecida («sieut», «dieitur», «graliae»): os OCRs
+            # de Parma e o de Vivès erram muitas vezes do mesmo modo
+            motivo = 'a uma troca de OCR de palavra conhecida'
+        elif TRES_LEITURAS and not conhecida({'n': n}, lex) and \
+                sum(1 for q in [L.normalizar(t['bruto'])] + vt if q == n) < 2:
+            # João: fora do léxico, e menos de duas leituras trazem exatamente a forma escolhida («educalionem»,
+            # consenso das letras de três leituras diferentes)
+            motivo = 'palavra fora do léxico sem duas leituras iguais'
         elif re.match(r'^\W*J[bcdfghklmnpqrstvwxz]', t['txt']):
             motivo = 'J antes de consoante'
         elif re.match(r'^\W*[a-zà-ÿ]', t['txt']) and re.search(r'[a-zà-ÿ][A-Z]', t['nucleo']):
@@ -831,6 +889,106 @@ def grafia(ks, leit, lex, freq):
     return leit[ordem_de_grafia(boas[0][1])[0]]
 
 
+ROMANO_VALIDO = re.compile(r'(?=[ivxlc])c{0,3}(xc|xl|l?x{0,3})(ix|iv|v?i{0,3})')
+# o sinal que não é letra nem pontuação, numa leitura («qua^», «|uod», «i?i»): erro de OCR
+SINAL_DE_OCR = re.compile(r'[^A-Za-zÀ-ÿæœÆŒ0-9\s.,;:?!()\[\]«»—-]|[A-Za-z][?!][A-Za-z]')
+
+
+def leve(s):
+    """a forma para comparar duas leituras letra a letra: minúsculas, sem o que não é letra, j e v como i e u, os
+    ditongos escritos por extenso"""
+    s = s.lower().replace('æ', 'ae').replace('œ', 'oe')
+    return re.sub(r'[^a-z]', '', s).replace('j', 'i').replace('v', 'u')
+
+
+# as trocas que os OCRs fazem (formas normalizadas, minúsculas, sem ditongos): uma leitura de Vivès que difere da de
+# Parma só por elas é erro de leitura, e não outra palavra («Fihus» por «Filius», «lioc» por «hoc», «iUe» por «ille»)
+CONFUSOES = {frozenset(x) for x in [('h', 'li'), ('h', 'b'), ('h', 'l'), ('c', 'e'), ('e', 'o'), ('n', 'u'), ('u', 'ii'),
+                                    ('n', 'ii'), ('i', 'l'), ('l', 't'), ('i', 't'), ('f', 't'), ('ll', 'u'), ('m', 'rn'),
+                                    ('m', 'in'), ('in', 'iii'), ('in', 'hi'), ('in', 'm'), ('e', 's'), ('e', 'se'),
+                                    ('e', 'ai'), ('u', 'ii'), ('ui', 'm'), ('c', 'o'), ('r', 'i'), ('b', 'li'),
+                                    ('a', 's'), ('m', 'ni'), ('d', 'b'), ('li', 'u')]}
+
+
+def vizinhos_de_ocr(w):
+    """as formas que saem de w por uma troca de OCR (CONFUSOES), num lugar só"""
+    for par in CONFUSOES:
+        x, y = tuple(par)
+        for de, para in ((x, y), (y, x)):
+            i = w.find(de)
+            while i >= 0:
+                yield w[:i] + para + w[i + len(de):]
+                i = w.find(de, i + 1)
+
+
+def explicada_por_ocr(a, b):
+    """True se as formas normalizadas a e b diferem só por trocas de CONFUSOES"""
+    if a == b or frozenset((a, b)) in CONFUSOES:
+        return True
+    # o «æ» de Vivès que o OCR perde («qua» por «quae», «natura» por «naturae»)
+    if b == a.replace('ae', 'a') or b == a.replace('oe', 'o') or a == b.replace('ae', 'a'):
+        return True
+    for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
+        if op != 'equal' and frozenset((a[i1:i2], b[j1:j2])) not in CONFUSOES:
+            return False
+    return True
+
+
+def outra_palavra_de_vives(pq, vq):
+    """João: a leitura de Vivès vq é outra palavra latina, diferente da que os dois OCRs de Parma leem (pq)? Não, se
+    traz sinal no meio («qua^»), se a forma não é segura (SEGURAS), se difere só por trocas de OCR, se é o mesmo número
+    (o «14» de Parma e o «XIV» de Vivès) ou se é a abreviatura de Parma por extenso («tr.» e «tract.»)"""
+    if numero(pq):
+        return numero(vq) != numero(pq)  # o número de Parma, em algarismos, contra o de Vivès
+    if re.search(r'\d', vq['txt']) or SINAL_DE_OCR.search(vq['txt']):
+        return False
+    a, b = leve(pq['nucleo']), leve(vq['nucleo'])
+    if vq['n'] not in SEGURAS or explicada_por_ocr(a, b):
+        return False
+    if pq['txt'].rstrip().endswith('.') and b.startswith(a):
+        return False
+    return True
+
+
+def consenso_de_tres(nucs):
+    """João: as três leituras de uma palavra, quando nenhuma das três concorda com outra («conseribentem»,
+    «conscribenlem», «conscriijentem»): parte da primeira (o OCR novo de Parma) e aplica cada mudança que as outras
+    duas trazem iguais; vale se cada letra do resultado tem duas leituras a favor («conscribentem»). None se em algum
+    trecho as três discordam"""
+    if len(nucs) != 3 or any(not x or re.search(r'\d', x) for x in nucs):
+        return None
+    base, o1, o2 = nucs
+    def mudancas(o):
+        ms = []
+        for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, base, o, autojunk=False).get_opcodes():
+            if op == 'replace' and i2 - i1 == j2 - j1:
+                # a troca de várias letras por outras tantas vale letra a letra («ee» por «cc»)
+                ms += [(i1 + d, i1 + d + 1, o[j1 + d]) for d in range(i2 - i1) if base[i1 + d] != o[j1 + d]]
+            elif op != 'equal':
+                ms.append((i1, i2, o[j1:j2]))
+        return ms
+    m1, m2 = mudancas(o1), mudancas(o2)
+    comuns = [m for m in m1 if m in m2]
+    def toca(m, n):
+        if m[0] == m[1] and n[0] == n[1]:
+            return m[0] == n[0]
+        if m[0] == m[1]:
+            return n[0] < m[0] < n[1]
+        if n[0] == n[1]:
+            return m[0] < n[0] < m[1]
+        return max(m[0], n[0]) < min(m[1], n[1])
+    for m in m1:
+        if m not in comuns and any(toca(m, n) for n in m2):
+            return None
+    for n in m2:
+        if n not in comuns and any(toca(n, m) for m in m1):
+            return None
+    r = base
+    for i1, i2, t in sorted(comuns, reverse=True):
+        r = r[:i1] + t + r[i2:]
+    return r
+
+
 def consenso(qs):
     """João: as três leituras do mesmo grupo, do mesmo tamanho, cada uma com um erro diferente («Seriptura»,
     «Scriplura», «Scriptnra»): letra a letra, a que duas trazem iguais («Scriptura»); None se em alguma posição não há
@@ -895,6 +1053,9 @@ def numero(q):
     """o número que a palavra representa (algarismos, ou romano em minúsculas como Vivès os escreve), ou None"""
     if re.fullmatch(r'\d+', q['nucleo']):
         return q['nucleo']
+    if TRES_LEITURAS and ROMANO_VALIDO.fullmatch(q['nucleo'].lower()):
+        # João: Vivès escreve as indicações em romanos, em minúsculas ou maiúsculas («xxiv», «XIV»)
+        return str(romano(q['nucleo']))
     return ROMANOS.get(q['nucleo'])
 
 

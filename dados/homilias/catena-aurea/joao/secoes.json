@@ -1,8 +1,8 @@
 {
  "_leia": "Tabela PROVISÓRIA das seções da Catena Aurea sobre João, feita na Etapa 0: o começo de cada seção em versículos da Vulgata Clementina e na numeração atual das leituras do site. Achada pelo alinhamento automático com a Vulgata das linhas numeradas do bloco do Evangelho de Parma (OCR novo das páginas de abertura dos capítulos e OCR do archive.org) e dos lemas de Vivès; o capítulo 1 foi lido no bloco de Parma. Os números do OCR não são de confiança, e em vários capítulos faltam seções ou sobram começos vizinhos; a tabela será conferida e completada na Etapa 1 pelo texto latino estabelecido, como a de Marcos (tarefa 1-04). Serve, por ora, só para a estimativa das leituras do site.",
  "numeracao": "A Vulgata Clementina numera Jo 6,51-52 o que hoje é Jo 6,51, e por isso Jo 6,53-72 o que hoje é Jo 6,52-71; e numera Jo 11,56 o que hoje é Jo 11,56-57. Nos outros capítulos a numeração é a mesma (conferido pelo número de versículos de cada capítulo e, nos dois casos, no texto do lecionário do acervo).",
- "situacao": "provisória (Etapa 0)",
- "total_de_secoes_achadas": 195,
+ "situacao": "revista na Etapa 1 (tarefa 1-02) pelos parágrafos numerados do bloco do Evangelho de Parma no texto votado, conferidos com o número de seções do comentário; a conferir na imagem com o texto estabelecido (tarefa 1-04). A tabela provisória da Etapa 0 fica guardada, sem mudança, em revisao/secoes-provisorias-etapa0.json",
+ "total_de_secoes_achadas": 192,
  "capitulos": [
   {
    "capitulo": 1,
@@ -212,15 +212,15 @@
     },
     {
      "secao": 5,
-     "vulgata": "Jo 2,18-21",
-     "referencia_atual": "Jo 2,18-21",
+     "vulgata": "Jo 2,18-22",
+     "referencia_atual": "Jo 2,18-22",
      "fonte_do_alcance": "OCR de Parma (archive.org)"
     },
     {
      "secao": 6,
-     "vulgata": "Jo 2,22-25",
-     "referencia_atual": "Jo 2,22-25",
-     "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès"
+     "vulgata": "Jo 2,23-25",
+     "referencia_atual": "Jo 2,23-25",
+     "fonte_do_alcance": "parágrafo numerado do bloco do Evangelho de Parma no texto da Etapa 1, conferido com o número de seções do comentário"
     }
    ]
   },
@@ -286,15 +286,16 @@
     },
     {
      "secao": 10,
-     "vulgata": "Jo 3,31-31",
-     "referencia_atual": "Jo 3,31-31",
+     "vulgata": "Jo 3,31-32",
+     "referencia_atual": "Jo 3,31-32",
      "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès, OCR novo de Parma"
     },
     {
      "secao": 11,
      "vulgata": "Jo 3,32-36",
      "referencia_atual": "Jo 3,32-36",
-     "fonte_do_alcance": "OCR de Parma (archive.org), OCR novo de Parma"
+     "fonte_do_alcance": "parágrafo numerado do bloco do Evangelho de Parma no texto da Etapa 1, conferido com o número de seções do comentário",
+     "comeca_no_meio_do_versiculo": true
     }
    ]
   },
@@ -306,15 +307,15 @@
    "secoes": [
     {
      "secao": 1,
-     "vulgata": "Jo 4,1-5",
-     "referencia_atual": "Jo 4,1-5",
+     "vulgata": "Jo 4,1-6",
+     "referencia_atual": "Jo 4,1-6",
      "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès, OCR novo de Parma"
     },
     {
      "secao": 2,
-     "vulgata": "Jo 4,6-12",
-     "referencia_atual": "Jo 4,6-12",
-     "fonte_do_alcance": "OCR de Parma (archive.org), OCR novo de Parma"
+     "vulgata": "Jo 4,7-12",
+     "referencia_atual": "Jo 4,7-12",
+     "fonte_do_alcance": "parágrafo numerado do bloco do Evangelho de Parma no texto da Etapa 1, conferido com o número de seções do comentário"
     },
     {
      "secao": 3,
@@ -336,15 +337,15 @@
     },
     {
      "secao": 6,
-     "vulgata": "Jo 4,27-29",
-     "referencia_atual": "Jo 4,27-29",
+     "vulgata": "Jo 4,27-30",
+     "referencia_atual": "Jo 4,27-30",
      "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès, OCR novo de Parma"
     },
     {
      "secao": 7,
-     "vulgata": "Jo 4,30-34",
-     "referencia_atual": "Jo 4,30-34",
-     "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès, OCR novo de Parma"
+     "vulgata": "Jo 4,31-34",
+     "referencia_atual": "Jo 4,31-34",
+     "fonte_do_alcance": "parágrafo numerado do bloco do Evangelho de Parma no texto da Etapa 1, conferido com o número de seções do comentário"
     },
     {
      "secao": 8,
@@ -386,15 +387,15 @@
     },
     {
      "secao": 2,
-     "vulgata": "Jo 5,14-17",
-     "referencia_atual": "Jo 5,14-17",
+     "vulgata": "Jo 5,14-18",
+     "referencia_atual": "Jo 5,14-18",
      "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès, OCR novo de Parma"
     },
     {
      "secao": 3,
-     "vulgata": "Jo 5,18-20",
-     "referencia_atual": "Jo 5,18-20",
-     "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès, OCR novo de Parma"
+     "vulgata": "Jo 5,19-20",
+     "referencia_atual": "Jo 5,19-20",
+     "fonte_do_alcance": "parágrafo numerado do bloco do Evangelho de Parma no texto da Etapa 1, conferido com o número de seções do comentário"
     },
     {
      "secao": 4,
@@ -484,7 +485,7 @@
     },
     {
      "secao": 7,
-     "vulgata": "Jo 6,47-51",
+     "vulgata": "Jo 6,47-52",
      "referencia_atual": "Jo 6,47-51",
      "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès, OCR novo de Parma"
     },
@@ -492,7 +493,8 @@
      "secao": 8,
      "vulgata": "Jo 6,52-52",
      "referencia_atual": "Jo 6,51-51",
-     "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès, OCR novo de Parma"
+     "fonte_do_alcance": "parágrafo numerado do bloco do Evangelho de Parma no texto da Etapa 1, conferido com o número de seções do comentário",
+     "comeca_no_meio_do_versiculo": true
     },
     {
      "secao": 9,
@@ -540,15 +542,15 @@
     },
     {
      "secao": 4,
-     "vulgata": "Jo 7,19-23",
-     "referencia_atual": "Jo 7,19-23",
+     "vulgata": "Jo 7,19-24",
+     "referencia_atual": "Jo 7,19-24",
      "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès, OCR novo de Parma"
     },
     {
      "secao": 5,
-     "vulgata": "Jo 7,24-30",
-     "referencia_atual": "Jo 7,24-30",
-     "fonte_do_alcance": "OCR novo de Parma"
+     "vulgata": "Jo 7,25-30",
+     "referencia_atual": "Jo 7,25-30",
+     "fonte_do_alcance": "parágrafo numerado do bloco do Evangelho de Parma no texto da Etapa 1, conferido com o número de seções do comentário"
     },
     {
      "secao": 6,
@@ -558,18 +560,12 @@
     },
     {
      "secao": 7,
-     "vulgata": "Jo 7,37-38",
-     "referencia_atual": "Jo 7,37-38",
+     "vulgata": "Jo 7,37-39",
+     "referencia_atual": "Jo 7,37-39",
      "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès, OCR novo de Parma"
     },
     {
      "secao": 8,
-     "vulgata": "Jo 7,39-39",
-     "referencia_atual": "Jo 7,39-39",
-     "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès"
-    },
-    {
-     "secao": 9,
      "vulgata": "Jo 7,40-53",
      "referencia_atual": "Jo 7,40-53",
      "fonte_do_alcance": "OCR de Parma (archive.org), OCR novo de Parma"
@@ -632,15 +628,16 @@
     },
     {
      "secao": 9,
-     "vulgata": "Jo 8,37-40",
-     "referencia_atual": "Jo 8,37-40",
+     "vulgata": "Jo 8,37-41",
+     "referencia_atual": "Jo 8,37-41",
      "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès, OCR novo de Parma"
     },
     {
      "secao": 10,
      "vulgata": "Jo 8,41-43",
      "referencia_atual": "Jo 8,41-43",
-     "fonte_do_alcance": "OCR de Parma (archive.org), OCR novo de Parma"
+     "fonte_do_alcance": "parágrafo numerado do bloco do Evangelho de Parma no texto da Etapa 1, conferido com o número de seções do comentário",
+     "comeca_no_meio_do_versiculo": true
     },
     {
      "secao": 11,
@@ -732,30 +729,24 @@
     },
     {
      "secao": 4,
-     "vulgata": "Jo 10,14-20",
-     "referencia_atual": "Jo 10,14-20",
+     "vulgata": "Jo 10,14-21",
+     "referencia_atual": "Jo 10,14-21",
      "fonte_do_alcance": "OCR de Parma (archive.org)"
     },
     {
      "secao": 5,
-     "vulgata": "Jo 10,21-30",
-     "referencia_atual": "Jo 10,21-30",
-     "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès, OCR novo de Parma"
+     "vulgata": "Jo 10,22-30",
+     "referencia_atual": "Jo 10,22-30",
+     "fonte_do_alcance": "parágrafo numerado do bloco do Evangelho de Parma no texto da Etapa 1, conferido com o número de seções do comentário"
     },
     {
      "secao": 6,
-     "vulgata": "Jo 10,31-37",
-     "referencia_atual": "Jo 10,31-37",
+     "vulgata": "Jo 10,31-38",
+     "referencia_atual": "Jo 10,31-38",
      "fonte_do_alcance": "OCR de Parma (archive.org), OCR novo de Parma"
     },
     {
      "secao": 7,
-     "vulgata": "Jo 10,38-38",
-     "referencia_atual": "Jo 10,38-38",
-     "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès"
-    },
-    {
-     "secao": 8,
      "vulgata": "Jo 10,39-42",
      "referencia_atual": "Jo 10,39-42",
      "fonte_do_alcance": "OCR de Parma (archive.org), OCR novo de Parma"
@@ -776,27 +767,27 @@
     },
     {
      "secao": 2,
-     "vulgata": "Jo 11,6-9",
-     "referencia_atual": "Jo 11,6-9",
+     "vulgata": "Jo 11,6-10",
+     "referencia_atual": "Jo 11,6-10",
      "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès, OCR novo de Parma"
     },
     {
      "secao": 3,
-     "vulgata": "Jo 11,10-10",
-     "referencia_atual": "Jo 11,10-10",
-     "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès"
-    },
-    {
-     "secao": 4,
-     "vulgata": "Jo 11,11-15",
-     "referencia_atual": "Jo 11,11-15",
+     "vulgata": "Jo 11,11-16",
+     "referencia_atual": "Jo 11,11-16",
      "fonte_do_alcance": "OCR de Parma (archive.org), OCR novo de Parma"
     },
     {
+     "secao": 4,
+     "vulgata": "Jo 11,17-27",
+     "referencia_atual": "Jo 11,17-27",
+     "fonte_do_alcance": "parágrafo numerado do bloco do Evangelho de Parma no texto da Etapa 1, conferido com o número de seções do comentário"
+    },
+    {
      "secao": 5,
-     "vulgata": "Jo 11,16-32",
-     "referencia_atual": "Jo 11,16-32",
-     "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès"
+     "vulgata": "Jo 11,28-32",
+     "referencia_atual": "Jo 11,28-32",
+     "fonte_do_alcance": "parágrafo numerado do bloco do Evangelho de Parma no texto da Etapa 1, conferido com o número de seções do comentário"
     },
     {
      "secao": 6,
@@ -856,15 +847,21 @@
     },
     {
      "secao": 5,
-     "vulgata": "Jo 12,34-42",
-     "referencia_atual": "Jo 12,34-42",
+     "vulgata": "Jo 12,34-36",
+     "referencia_atual": "Jo 12,34-36",
      "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès, OCR novo de Parma"
     },
     {
      "secao": 6,
-     "vulgata": "Jo 12,43-50",
-     "referencia_atual": "Jo 12,43-50",
-     "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès"
+     "vulgata": "Jo 12,37-43",
+     "referencia_atual": "Jo 12,37-43",
+     "fonte_do_alcance": "parágrafo numerado do bloco do Evangelho de Parma no texto da Etapa 1, conferido com o número de seções do comentário"
+    },
+    {
+     "secao": 7,
+     "vulgata": "Jo 12,44-50",
+     "referencia_atual": "Jo 12,44-50",
+     "fonte_do_alcance": "parágrafo numerado do bloco do Evangelho de Parma no texto da Etapa 1, conferido com o número de seções do comentário"
     }
    ]
   },
@@ -944,39 +941,34 @@
     },
     {
      "secao": 4,
-     "vulgata": "Jo 14,12-12",
-     "referencia_atual": "Jo 14,12-12",
+     "vulgata": "Jo 14,12-14",
+     "referencia_atual": "Jo 14,12-14",
      "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès"
     },
     {
      "secao": 5,
-     "vulgata": "Jo 14,13-14",
-     "referencia_atual": "Jo 14,13-14",
-     "fonte_do_alcance": "OCR novo de Parma"
-    },
-    {
-     "secao": 6,
      "vulgata": "Jo 14,15-17",
      "referencia_atual": "Jo 14,15-17",
      "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès, OCR novo de Parma"
     },
     {
-     "secao": 7,
+     "secao": 6,
      "vulgata": "Jo 14,18-21",
      "referencia_atual": "Jo 14,18-21",
      "fonte_do_alcance": "OCR novo de Parma"
     },
     {
-     "secao": 8,
-     "vulgata": "Jo 14,22-26",
-     "referencia_atual": "Jo 14,22-26",
+     "secao": 7,
+     "vulgata": "Jo 14,22-27",
+     "referencia_atual": "Jo 14,22-27",
      "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès, OCR novo de Parma"
     },
     {
-     "secao": 9,
+     "secao": 8,
      "vulgata": "Jo 14,27-31",
      "referencia_atual": "Jo 14,27-31",
-     "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès, OCR novo de Parma"
+     "fonte_do_alcance": "parágrafo numerado do bloco do Evangelho de Parma no texto da Etapa 1, conferido com o número de seções do comentário",
+     "comeca_no_meio_do_versiculo": true
     }
    ]
   },
@@ -1012,24 +1004,18 @@
     },
     {
      "secao": 5,
-     "vulgata": "Jo 15,17-20",
-     "referencia_atual": "Jo 15,17-20",
+     "vulgata": "Jo 15,17-21",
+     "referencia_atual": "Jo 15,17-21",
      "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès, OCR novo de Parma"
     },
     {
      "secao": 6,
-     "vulgata": "Jo 15,21-21",
-     "referencia_atual": "Jo 15,21-21",
-     "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès"
-    },
-    {
-     "secao": 7,
      "vulgata": "Jo 15,22-25",
      "referencia_atual": "Jo 15,22-25",
      "fonte_do_alcance": "OCR de Parma (archive.org), OCR novo de Parma"
     },
     {
-     "secao": 8,
+     "secao": 7,
      "vulgata": "Jo 15,26-27",
      "referencia_atual": "Jo 15,26-27",
      "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès, OCR novo de Parma"
@@ -1062,15 +1048,15 @@
     },
     {
      "secao": 4,
-     "vulgata": "Jo 16,16-21",
-     "referencia_atual": "Jo 16,16-21",
+     "vulgata": "Jo 16,16-22",
+     "referencia_atual": "Jo 16,16-22",
      "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès, OCR novo de Parma"
     },
     {
      "secao": 5,
-     "vulgata": "Jo 16,22-28",
-     "referencia_atual": "Jo 16,22-28",
-     "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès, OCR novo de Parma"
+     "vulgata": "Jo 16,23-28",
+     "referencia_atual": "Jo 16,23-28",
+     "fonte_do_alcance": "parágrafo numerado do bloco do Evangelho de Parma no texto da Etapa 1, conferido com o número de seções do comentário"
     },
     {
      "secao": 6,
@@ -1100,33 +1086,27 @@
     },
     {
      "secao": 3,
-     "vulgata": "Jo 17,9-10",
-     "referencia_atual": "Jo 17,9-10",
+     "vulgata": "Jo 17,9-13",
+     "referencia_atual": "Jo 17,9-13",
      "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès, OCR novo de Parma"
     },
     {
      "secao": 4,
-     "vulgata": "Jo 17,11-13",
-     "referencia_atual": "Jo 17,11-13",
-     "fonte_do_alcance": "OCR de Parma (archive.org)"
-    },
-    {
-     "secao": 5,
      "vulgata": "Jo 17,14-19",
      "referencia_atual": "Jo 17,14-19",
      "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès"
     },
     {
-     "secao": 6,
-     "vulgata": "Jo 17,20-22",
-     "referencia_atual": "Jo 17,20-22",
+     "secao": 5,
+     "vulgata": "Jo 17,20-23",
+     "referencia_atual": "Jo 17,20-23",
      "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès"
     },
     {
-     "secao": 7,
-     "vulgata": "Jo 17,23-26",
-     "referencia_atual": "Jo 17,23-26",
-     "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès"
+     "secao": 6,
+     "vulgata": "Jo 17,24-26",
+     "referencia_atual": "Jo 17,24-26",
+     "fonte_do_alcance": "parágrafo numerado do bloco do Evangelho de Parma no texto da Etapa 1, conferido com o número de seções do comentário"
     }
    ]
   },
@@ -1150,15 +1130,15 @@
     },
     {
      "secao": 3,
-     "vulgata": "Jo 18,10-10",
-     "referencia_atual": "Jo 18,10-10",
+     "vulgata": "Jo 18,10-11",
+     "referencia_atual": "Jo 18,10-11",
      "fonte_do_alcance": "OCR de Vivès, OCR novo de Parma"
     },
     {
      "secao": 4,
-     "vulgata": "Jo 18,11-14",
-     "referencia_atual": "Jo 18,11-14",
-     "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès, OCR novo de Parma"
+     "vulgata": "Jo 18,12-14",
+     "referencia_atual": "Jo 18,12-14",
+     "fonte_do_alcance": "parágrafo numerado do bloco do Evangelho de Parma no texto da Etapa 1, conferido com o número de seções do comentário"
     },
     {
      "secao": 5,
@@ -1180,27 +1160,28 @@
     },
     {
      "secao": 8,
-     "vulgata": "Jo 18,25-26",
-     "referencia_atual": "Jo 18,25-26",
+     "vulgata": "Jo 18,25-27",
+     "referencia_atual": "Jo 18,25-27",
      "fonte_do_alcance": "OCR de Vivès, OCR novo de Parma"
     },
     {
      "secao": 9,
-     "vulgata": "Jo 18,27-32",
-     "referencia_atual": "Jo 18,27-32",
-     "fonte_do_alcance": "OCR de Parma (archive.org), OCR novo de Parma"
+     "vulgata": "Jo 18,28-32",
+     "referencia_atual": "Jo 18,28-32",
+     "fonte_do_alcance": "parágrafo numerado do bloco do Evangelho de Parma no texto da Etapa 1, conferido com o número de seções do comentário"
     },
     {
      "secao": 10,
-     "vulgata": "Jo 18,33-37",
-     "referencia_atual": "Jo 18,33-37",
+     "vulgata": "Jo 18,33-38",
+     "referencia_atual": "Jo 18,33-38",
      "fonte_do_alcance": "OCR de Parma (archive.org), OCR novo de Parma"
     },
     {
      "secao": 11,
      "vulgata": "Jo 18,38-40",
      "referencia_atual": "Jo 18,38-40",
-     "fonte_do_alcance": "OCR de Vivès, OCR novo de Parma"
+     "fonte_do_alcance": "parágrafo numerado do bloco do Evangelho de Parma no texto da Etapa 1, conferido com o número de seções do comentário",
+     "comeca_no_meio_do_versiculo": true
     }
    ]
   },
@@ -1298,9 +1279,15 @@
     },
     {
      "secao": 3,
-     "vulgata": "Jo 20,19-31",
-     "referencia_atual": "Jo 20,19-31",
+     "vulgata": "Jo 20,19-25",
+     "referencia_atual": "Jo 20,19-25",
      "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès"
+    },
+    {
+     "secao": 4,
+     "vulgata": "Jo 20,26-31",
+     "referencia_atual": "Jo 20,26-31",
+     "fonte_do_alcance": "parágrafo numerado do bloco do Evangelho de Parma no texto da Etapa 1, conferido com o número de seções do comentário"
     }
    ]
   },
@@ -1324,21 +1311,22 @@
     },
     {
      "secao": 3,
-     "vulgata": "Jo 21,15-16",
-     "referencia_atual": "Jo 21,15-16",
+     "vulgata": "Jo 21,15-17",
+     "referencia_atual": "Jo 21,15-17",
      "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès, OCR novo de Parma"
     },
     {
      "secao": 4,
-     "vulgata": "Jo 21,17-18",
-     "referencia_atual": "Jo 21,17-18",
-     "fonte_do_alcance": "OCR de Parma (archive.org), OCR novo de Parma"
+     "vulgata": "Jo 21,18-19",
+     "referencia_atual": "Jo 21,18-19",
+     "fonte_do_alcance": "parágrafo numerado do bloco do Evangelho de Parma no texto da Etapa 1, conferido com o número de seções do comentário"
     },
     {
      "secao": 5,
      "vulgata": "Jo 21,19-23",
      "referencia_atual": "Jo 21,19-23",
-     "fonte_do_alcance": "OCR de Parma (archive.org), OCR de Vivès, OCR novo de Parma"
+     "fonte_do_alcance": "parágrafo numerado do bloco do Evangelho de Parma no texto da Etapa 1, conferido com o número de seções do comentário",
+     "comeca_no_meio_do_versiculo": true
     },
     {
      "secao": 6,

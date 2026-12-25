@@ -174,15 +174,36 @@ def linhas_de_titulo(texto):
     return out
 
 
+# a outra ordem dos ordinais compostos, que Parma também usa em João («CAPUT TERTIUMDECIMUM», ao lado de
+# «CAPUT DECIMUMQUARTUM»): só para reconhecer o título
+ORDINAIS_INVERTIDOS = ['TERTIUMDECIMUM', 'QUARTUMDECIMUM', 'QUINTUMDECIMUM', 'SEXTUMDECIMUM', 'SEPTIMUMDECIMUM',
+                       'OCTAVUMDECIMUM', 'NONUMDECIMUM']
+
+
 def titulos_de_capitulo(texto):
     caps = []
+    ordinais = ORDINAIS + (ORDINAIS_INVERTIDOS if NOME == 'joao' else [])
     for i, j, s in linhas_de_titulo(texto):
         u = re.sub(r'[^A-Z]', '', s.upper())
         if any(x in u for x in LIVRO['titulo_do_livro']):
             continue
-        if 'CAPUT' in u or any(difflib.SequenceMatcher(None, o, u.replace('CAPUT', '')).ratio() > 0.8
-                               for o in ORDINAIS):
+        # em João, o «C» de «CAPUT» que o OCR perde («APUT TEATIUMDECIMUM», a imagem 406)
+        if 'CAPUT' in u or (NOME == 'joao' and 'APUT' in u) or \
+                any(difflib.SequenceMatcher(None, o, u.replace('CAPUT', '')).ratio() > 0.8 for o in ordinais):
             caps.append((i, j, s))
+    if NOME == 'joao' and len(caps) < LIVRO['capitulos']:
+        # João: o título que o OCR novo não leu como linha de título (as imagens 377, «CAPUT NONUM», e 470, «CAPUT
+        # VIG IMUMPRIMUM») e que a votação trouxe no meio do texto: «CAPUT» em maiúsculas seguido de um ordinal
+        for k, t in enumerate(texto):
+            if t.get('nucleo') != 'CAPUT' or any(i <= k < j for i, j, _ in caps):
+                continue
+            j = k + 1
+            while j < len(texto) and j - k <= 3 and re.fullmatch(r'[A-Z]{2,}', texto[j].get('nucleo') or ''):
+                j += 1
+            u = ''.join(x['nucleo'] for x in texto[k + 1:j])
+            if u and any(difflib.SequenceMatcher(None, o, u).ratio() > 0.8 for o in ordinais):
+                caps.append((k, j, ' '.join(x['bruto'] for x in texto[k:j])))
+        caps.sort()
     return caps
 
 
@@ -293,7 +314,9 @@ def dividir_capitulo(ts, n, secoes=None):
     bloco, com = ts[:ini_com], ts[ini_com:]
     # seções do Evangelho: no bloco, cada parágrafo é uma seção (o número pode faltar ou vir colado à palavra);
     # se um começo de parágrafo se perdeu, acha-se o começo do versículo inicial da seção (Vulgata)
-    ev = [i for i, t in enumerate(bloco) if t.get('recuo', 0) > 35]
+    # (em João, sem a «palavra» alta demais para ser texto, que é ornamento ou capitular lida pelo OCR: «LneG», 169
+    # pixels de altura, no capítulo 1)
+    ev = [i for i, t in enumerate(bloco) if t.get('recuo', 0) > 35 and not (NOME == 'joao' and (t.get('altura') or 0) > 80)]
     if len(ev) != n and secoes is not None:
         achados = []
         for k, sec in enumerate(secoes):
@@ -328,8 +351,22 @@ def dividir_capitulo(ts, n, secoes=None):
             if t.get('recuo', 0) > 35 and eh_autor(t, True, com[i + 1]):
                 cands.append((i - 1, True, None))
                 vals.append(None)
+            # em João, o número lido como letra («A.» pelo 4, no capítulo 1), com recuo grande e o autor depois
+            elif NOME == 'joao' and t.get('recuo', 0) > 35 and re.fullmatch(r'\W?\w{1,2}[.,]', t['txt']) and \
+                    eh_autor(com[i + 1], True, com[i + 2]):
+                cands.append((i, True, None))
+                vals.append(None)
             continue
-        if numero(t) > n + 8 or not eh_autor(com[i + 1], True, com[i + 2]):
+        if NOME == 'joao' and numero(t) > n + 8 and t.get('recuo', 0) > 35 and eh_autor(com[i + 1], True, com[i + 2]):
+            # em João, o número de seção lido errado demais para valer («59.» pelo 5, no capítulo 19), com recuo e o
+            # autor depois: candidata sem número
+            cands.append((i, True, None))
+            vals.append(None)
+            continue
+        if numero(t) > n + 8 or not (eh_autor(com[i + 1], True, com[i + 2]) or
+                                      (NOME == 'joao' and t.get('recuo', 0) > 35)):
+            # (em João vale também o parágrafo com recuo que abre com número de seção, quando o nome do autor depois
+            # dele saiu ilegível no OCR: «16. factus», «17. omnes», no capítulo 1; «9. majus», pelo 5, no 10)
             continue
         ant = com[i - 1]['txt'] if i > 0 else '.'
         if i == 0 or FIM_DE_FRASE.search(ant) or t.get('recuo', 0) > 35:
@@ -687,11 +724,21 @@ def capitulo_zero(ts):
 def prefacio_sem_epistola(ts):
     """o prefácio de João: depois da linha de título «PRAEFATIO» (as linhas de título de antes, «Sancti Thomae
     Aquinatis Catena super Joannis Evangelium», ficam fora), com a epígrafe em letra menor no começo"""
-    pref = max(k for k, t in enumerate(ts) if t.get('titulo') and L.normalizar(t['nucleo']).startswith(('praefat', 'prefat')))
+    # a palavra do título que se parece com «PRAEFATIO» (o OCR novo lê «P-h'AVEFATIO»; a dúvida vai à imagem)
+    pref = max(k for k, t in enumerate(ts) if t.get('titulo') and
+               difflib.SequenceMatcher(None, 'praefatio', t['nucleo'].lower()).ratio() > 0.6)
     resto = sem_vazias([t for t in ts[pref:] if not t.get('titulo')])
-    k = 0
-    while k < len(resto) and (resto[k].get('altura') or 40) < 36:
-        k += 1
+    # a epígrafe acaba na linha da indicação «Isa. 6, 1.»: a altura das letras não serve, porque as linhas da
+    # epígrafe com «p», «j», «q» saem tão altas quanto as do texto
+    isa = next((k for k, t in enumerate(resto[:80]) if re.match(r'(?i)isa', t['nucleo'])), None)
+    if isa is not None:
+        k = isa
+        while k < len(resto) and resto[k]['img'] == resto[isa]['img'] and resto[k].get('linha') == resto[isa].get('linha'):
+            k += 1
+    else:
+        k = 0
+        while k < len(resto) and (resto[k].get('altura') or 40) < 36:
+            k += 1
     epigrafe, prefacio = resto[:k], resto[k:]
     linhas = [f'@capitulo 0 | Parma {paginas(resto)}', '',
               f'@parte Praefatio | Parma {paginas(resto)}', '@epigrafe', frase([dict(t, recuo=0) for t in epigrafe]), '']

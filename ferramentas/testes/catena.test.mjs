@@ -109,6 +109,42 @@ describe('Catena Aurea, Marcos, Etapa 1: fontes', { skip: !fs.existsSync(path.jo
   });
 });
 
+describe('Catena Aurea, João, Etapa 1: colação e divisão (1-02)', { skip: !fs.existsSync(path.join(C, 'joao/revisao/colacao.json')) }, () => {
+  const S = ler('joao/secoes.json');
+  const P = ler('joao/revisao/secoes-provisorias-etapa0.json');
+  const K = ler('joao/revisao/colacao.json');
+  const D = ler('joao/revisao/duvidas.json');
+
+  test('a tabela revista tem as seções que o bloco do Evangelho e o comentário de Parma numeram', () => {
+    assert.match(S.situacao, /^revista na Etapa 1 \(tarefa 1-02\)/);
+    assert.deepEqual(S.capitulos.map((c) => c.secoes.length),
+      [27, 6, 11, 11, 10, 11, 8, 14, 5, 7, 9, 7, 7, 8, 7, 6, 6, 11, 11, 4, 6]);
+    assert.equal(S.total_de_secoes_achadas, 192);
+    // os capítulos sem mudança ficam como na tabela provisória
+    for (const c of [1, 9, 13, 19]) assert.deepEqual(S.capitulos[c - 1].secoes, P.capitulos[c - 1].secoes);
+  });
+
+  test('a divisão achou o prefácio e os 21 capítulos, e cada dúvida tem lugar na imagem de Parma', () => {
+    assert.deepEqual(Object.keys(K.divisao).map(Number).sort((a, b) => a - b), Array.from({ length: 22 }, (_, i) => i));
+    assert.equal(K.duvidas_pendentes, D.length);
+    for (const d of D) {
+      assert.match(d.chave, /^l\d{3}:\d+:\d+$/);
+      const img = Number(d.chave.slice(1, 4));
+      assert.ok(img >= 269 && img <= 476, d.chave);
+      assert.ok(d.leituras['parma-tesseract'] !== undefined, d.chave);
+    }
+  });
+
+  test('os erros de OCR que os dois programas repetem não passam sem ir à imagem', () => {
+    const motivos = new Set(D.map((d) => d.motivo));
+    assert.ok(motivos.has('a uma troca de OCR de palavra conhecida'));
+    assert.ok(motivos.has('palavra fora do léxico sem duas leituras iguais'));
+    // «sieut» (por «sicut») e «educalionem» (por «educationem»), que o OCR de Vivès também lê assim
+    assert.ok(D.some((d) => d.leituras['parma-tesseract'].startsWith('sieut')));
+    assert.ok(D.some((d) => /^educ?a?lionem/.test(d.proposta || '') || /eduealionem/.test(d.leituras['parma-tesseract'])));
+  });
+});
+
 describe('Catena Aurea, João, Etapa 1: fontes', { skip: !fs.existsSync(path.join(C, 'joao/fontes/fontes.json')) }, () => {
   const F = ler('joao/fontes/fontes.json');
   const sha = (arq) => crypto.createHash('sha256').update(fs.readFileSync(arq, 'utf8'), 'utf8').digest('hex');
@@ -548,7 +584,19 @@ describe('Catena Aurea, João, Etapa 0', { skip: !fs.existsSync(path.join(C, 'jo
   });
 
   test('a tabela provisória cobre os 21 capítulos, em ordem, do primeiro ao último versículo', () => {
-    assert.equal(S.situacao, 'provisória (Etapa 0)');
+    // revista na Etapa 1 (1-02), a tabela provisória fica guardada sem mudança em revisao/
+    const guardada = 'joao/revisao/secoes-provisorias-etapa0.json';
+    const P = fs.existsSync(path.join(C, guardada)) ? ler(guardada) : S;
+    assert.equal(P.situacao, 'provisória (Etapa 0)');
+    assert.equal(cobreOsCapitulos(P), P.total_de_secoes_achadas);
+    assert.equal(P.capitulos[0].secoes.length, 27);
+  });
+
+  test('a tabela em uso cobre os 21 capítulos, em ordem, do primeiro ao último versículo', () => {
+    assert.equal(cobreOsCapitulos(S), S.total_de_secoes_achadas);
+  });
+
+  function cobreOsCapitulos(S) {
     assert.deepEqual(S.capitulos.map((c) => c.capitulo), Array.from({ length: 21 }, (_, i) => i + 1));
     let total = 0;
     for (const c of S.capitulos) {
@@ -566,9 +614,8 @@ describe('Catena Aurea, João, Etapa 0', { skip: !fs.existsSync(path.join(C, 'jo
       assert.equal(fimAnterior, c.versiculos_vulgata, `capítulo ${c.capitulo}`);
       total += c.secoes.length;
     }
-    assert.equal(total, S.total_de_secoes_achadas);
-    assert.equal(S.capitulos[0].secoes.length, 27);
-  });
+    return total;
+  }
 
   test('a numeração atual segue a da Vulgata, salvo em Jo 6,51-72 e Jo 11,56', () => {
     for (const c of S.capitulos) {

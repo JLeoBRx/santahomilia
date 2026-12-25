@@ -45,6 +45,9 @@ LIVROS = {
         # linhas de título que não são de capítulo (o título do Evangelho)
         'titulo_do_livro': ('EVANGEL', 'MARC'),
         'pasta_do_cache': '',
+        # a linha que começa acima desta fração da altura da imagem é sempre cabeçalho (título corrente, número da
+        # página), mesmo sem o texto do título corrente; entre ela e 5,8% da altura, só a que traz o título corrente
+        'cabecalho_ate': 0.048,
         'autores_a_mais': [],
     },
     'joao': {
@@ -76,6 +79,9 @@ LIVROS = {
         'fim_no_ocr': r'EXPLICIT\s+VOLUMEN|FINIS\s+VOLUMINIS|^\s*INDEX\s*$',
         'titulo_do_livro': ('EVANGEL', 'JOANN'),
         'pasta_do_cache': 'joao',
+        # em João (tomo 12) o cabeçalho fica entre 1,9% e 3,5% da altura, e a primeira linha de texto de cada coluna
+        # começa já a 3,7%: com o limite de Marcos (4,8%), ela se perdia em quase todas as páginas
+        'cabecalho_ate': 0.036,
         'autores_a_mais': [],
     },
 }
