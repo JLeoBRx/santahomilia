@@ -1,10 +1,9 @@
 # Catena Aurea de Santo Tomás de Aquino
 
 Comentário contínuo aos quatro Evangelhos, feito de trechos dos Padres,
-compilado por Santo Tomás de Aquino. **Ainda não está publicado:** Marcos está
-no site só em prévia (endereço `?previa`), aguardando a avaliação do
-responsável. O trabalho começou por Marcos, como piloto, com aprovação do
-responsável em 23/12/2026.
+compilado por Santo Tomás de Aquino. **Marcos está publicado no site** desde
+25/12/2026, com autorização expressa do responsável. O trabalho começou por
+Marcos, como piloto, com aprovação do responsável em 23/12/2026.
 
 | Arquivo | O que é |
 |---|---|
@@ -21,7 +20,7 @@ responsável em 23/12/2026.
 | [`marcos/oficina/`](marcos/oficina/) | os rascunhos e as especificações da conferência, antes de o capítulo ficar completo |
 | [`marcos/RELATORIO-ETAPA1.md`](marcos/RELATORIO-ETAPA1.md) | o relatório da Etapa 1: como o texto foi feito, o que o garante, os limites e a lista dos erros de impressão de Parma para a decisão do responsável |
 | [`marcos/RELATORIO-ETAPA2.md`](marcos/RELATORIO-ETAPA2.md) | o relatório da Etapa 2: como a tradução foi feita, o que a garante, o latim corrigido durante a tradução, a uniformização do fecho e os limites |
-| [`indice.json`](indice.json) | o índice próprio que o site lê (Etapa 3, decisão D2), separado do índice das homilias: as seções com os autores e os dias, e os Evangelhos de Marcos do índice das leituras com as seções que leem ao menos um versículo deles. **Gerado:** não edite à mão; rode `node ferramentas/homilias/catena/indice_site.mjs gerar` (os testes falham se estiver desatualizado). O estado de cada livro (`previa` ou `publicada`) fica em `ESTADO`, no começo da ferramenta |
+| [`indice.json`](indice.json) | o índice próprio que o site lê (Etapa 3, decisão D2), separado do índice das homilias: as seções com os autores e os dias, e os Evangelhos de Marcos do índice das leituras com as seções que leem ao menos um versículo deles. **Gerado:** não edite à mão; rode `node ferramentas/homilias/catena/indice_site.mjs gerar` (os testes falham se estiver desatualizado). O estado de cada livro (`previa` ou `publicada`) fica em `ESTADO`, no começo da ferramenta; Marcos está `publicada` |
 
 Situação: Etapas 0 e 1 concluídas. Os erros de impressão de Parma ficam no
 texto latino como Parma os imprime (D5). A divisão em trechos foi corrigida
@@ -31,5 +30,5 @@ achadas na tradução e numa busca em todo o Marcos foram vistas na imagem e cor
 pelo responsável em 24/12/2026, e o piloto (o prólogo e Mc 1,1-11), aprovado
 no mesmo dia; os capítulos seguintes vão em lotes pela oficina do tradutor
 (`marcos/oficina/`); o ciclo 1 (o resto de Mc 1 e Mc 2) está traduzido,
-revisto e aprovado, assim como os ciclos 2 (Mc 3 a 6), 3 (Mc 7 a 10) e 4 (Mc 11 a 14); o ciclo 5 (Mc 15 e 16), o último, também foi aprovado. Com ele, os 17 textos de Marcos estão traduzidos e conferidos. O fecho da Etapa 2 (tarefa 2-04, autorizado pelo responsável) os uniformizou: 141 mudanças, só onde a regra já estava decidida, com a conferência refeita (`marcos/RELATORIO-ETAPA2.md`), e o responsável o aprovou em 25/12/2026, autorizando a Etapa 3. Na Etapa 3 (tarefa 3-01), Marcos entrou no site em prévia: um cartão «Catena Aurea» em todo dia cujo Evangelho é de Marcos, separado das homilias, que abre os trechos das seções que leem ao menos um versículo do Evangelho do dia; no catálogo das homilias, Marcos por capítulo; a nota sobre o método e a autoria (D3) na fonte de cada página. Aguarda a avaliação do responsável; a publicação (merge em main) pede autorização própria. A tradução é do projeto, feita do latim, e o site precisará de
+revisto e aprovado, assim como os ciclos 2 (Mc 3 a 6), 3 (Mc 7 a 10) e 4 (Mc 11 a 14); o ciclo 5 (Mc 15 e 16), o último, também foi aprovado. Com ele, os 17 textos de Marcos estão traduzidos e conferidos. O fecho da Etapa 2 (tarefa 2-04, autorizado pelo responsável) os uniformizou: 141 mudanças, só onde a regra já estava decidida, com a conferência refeita (`marcos/RELATORIO-ETAPA2.md`), e o responsável o aprovou em 25/12/2026, autorizando a Etapa 3. Na Etapa 3 (tarefa 3-01), Marcos entrou no site em prévia: um cartão «Catena Aurea» em todo dia cujo Evangelho é de Marcos, separado das homilias, que abre os trechos das seções que leem ao menos um versículo do Evangelho do dia; no catálogo das homilias, Marcos por capítulo; a nota sobre o método e a autoria (D3) na fonte de cada página. O responsável aprovou a prévia e autorizou a publicação em 25/12/2026 (tarefa 3-02). Pela decisão D7, o próximo livro é João, a começar pela Etapa 0, com autorização do responsável. A tradução é do projeto, feita do latim, e o site precisará de
 revisão humana.

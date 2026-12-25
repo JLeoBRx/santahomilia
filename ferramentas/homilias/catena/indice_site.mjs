@@ -28,7 +28,7 @@ const C = path.join(DADOS, 'homilias', 'catena-aurea');
 export const ARQ = path.join(C, 'indice.json');
 
 /** Estado de cada livro no site: 'previa' (só com ?previa) ou 'publicada'. */
-export const ESTADO = { marcos: 'previa' };
+export const ESTADO = { marcos: 'publicada' };
 
 const OBRA = {
   titulo: 'Catena Aurea',

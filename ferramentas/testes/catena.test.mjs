@@ -363,13 +363,15 @@ describe('Catena Aurea, Marcos, Etapa 3: o site (índice próprio, cartão no di
     return r;
   };
 
-  test('a Etapa 3 está registrada como autorizada pelo responsável, e a publicação ainda não', () => {
+  test('a Etapa 3 está registrada como autorizada pelo responsável, e a publicação com autorização própria', () => {
     const e = R.etapas.etapa_3;
     assert.match(e.autorizacao, /^«Aprovar e autorizar», resposta do responsável, em 25\/12\/2026 \(UTC\)/);
     assert.match(e.autorizacao, /A publicação \(merge em main\) pede autorização própria/);
-    assert.deepEqual(e.tarefas.map((t) => t.id), ['3-01']);
-    assert.equal(e.tarefas[0].estado, 'concluída; aguarda a avaliação do responsável');
-    assert.match(e.pendente_do_responsavel, /autorizar, à parte, a publicação/);
+    assert.deepEqual(e.tarefas.map((t) => t.id), ['3-01', '3-02']);
+    assert.equal(e.tarefas[0].estado, 'concluída e aprovada pelo responsável');
+    assert.match(e.tarefas[0].aprovacao, /^«Aprovar e publicar», resposta do responsável, em 25\/12\/2026 \(UTC\)/);
+    assert.match(e.tarefas[1].autorizacao, /^«Aprovar e publicar», resposta do responsável/);
+    assert.equal(e.estado, 'Marcos publicado no site em 25/12/2026, com autorização expressa do responsável');
   });
 
   test('o índice está em dia com a tradução e o índice das leituras (indice_site.mjs)', () => {
@@ -377,10 +379,12 @@ describe('Catena Aurea, Marcos, Etapa 3: o site (índice próprio, cartão no di
     assert.equal(fs.readFileSync(path.join(C, 'indice.json'), 'utf8'), M.json, 'rode: node ferramentas/homilias/catena/indice_site.mjs gerar');
   });
 
-  test('Marcos está em prévia: sem ?previa, o site não mostra a Catena', () => {
-    assert.equal(I.livros.marcos.estado, 'previa');
-    assert.deepEqual(doDia('2027-01-24', false), []);
-    assert.deepEqual(CT.livros(), []);
+  test('Marcos está publicado (autorização expressa do responsável): o site mostra a Catena sem ?previa', () => {
+    assert.equal(I.livros.marcos.estado, 'publicada');
+    assert.deepEqual(doDia('2027-01-24', false), [['Mc 1,14-20', [[1, 6], [1, 7]]]]);
+    HM.definirPrevia(false);
+    assert.deepEqual(CT.livros().map((l) => l.id), ['marcos']);
+    assert.equal(CT.temPrevia(), false);
   });
 
   test('as 105 seções, com os autores e os trechos contados da tradução', () => {

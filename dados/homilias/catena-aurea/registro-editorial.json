@@ -352,14 +352,14 @@
   },
   "etapa_3": {
    "titulo": "Integração ao site e distribuição pelos versículos",
-   "estado": "em andamento: Marcos no site em prévia; aguarda a avaliação do responsável",
+   "estado": "Marcos publicado no site em 25/12/2026, com autorização expressa do responsável",
    "autorizacao": "«Aprovar e autorizar», resposta do responsável, em 25/12/2026 (UTC), à pergunta «Aprova o fecho da Etapa 2 e autoriza a Etapa 3 (o site) de Marcos?». A publicação (merge em main) pede autorização própria.",
    "decisoes_aplicadas": "D2 (cartão da Catena em todo dia cujo Evangelho seja de Marcos, separado das homilias; página com os trechos das seções correspondentes, na ordem do Evangelho, com o nome do autor; no catálogo, Marcos por capítulo; índice próprio, separado do índice das homilias) e D3 (nomes dos autores como a Catena os dá, com nota geral sobre o método e as atribuições, sem investigar trecho por trecho).",
    "tarefas": [
     {
      "id": "3-01",
      "titulo": "Marcos no site, em prévia: índice próprio, cartão no dia, página dos trechos, catálogo por capítulo",
-     "estado": "concluída; aguarda a avaliação do responsável",
+     "estado": "concluída e aprovada pelo responsável",
      "resultado": [
       "Índice próprio dados/homilias/catena-aurea/indice.json, gerado por ferramentas/homilias/catena/indice_site.mjs a partir da tradução (marcos/portugues/) e do índice das leituras: as 105 seções (alcance na numeração atual e na da Vulgata, autores, número de trechos, dias em que aparecem) e os 77 Evangelhos de Marcos do índice das leituras, cada um com as suas seções. O índice das homilias não mudou.",
       "Correspondência pelos versículos, mecânica: uma seção aparece no dia cujo Evangelho lê ao menos um versículo dela, na numeração atual. Nos versículos partidos (Mc 6,6 e 15,20), a seção que começa pela segunda metade não conta esse versículo; assim o Evangelho Mc 6,1-6 (14º domingo do Tempo Comum, Ano B) mostra só a seção de Nazaré, e Mc 6,7-13 só a da missão dos Doze. Em 26 dos 77 Evangelhos as seções, inteiras, vão além do Evangelho do dia, e a página o diz.",
@@ -372,10 +372,25 @@
       "Os dois casos concretos de autoria que o inventário da Etapa 0 anotou (o comentário de «Jerônimo» sobre Marcos, hoje tido como de outro autor; parte do «Crisóstomo» sobre Marcos, da cadeia grega atribuída a Vítor de Antioquia) não entraram na nota do site, porque não foram conferidos numa fonte do projeto, como o inventário exige. A nota fala só de atribuições contestadas em geral.",
       "A correspondência segue o índice das leituras do site tal como está. Nele, o Domingo de Ramos do Ano B (ramos-B) traz as leituras de Corpus Christi B (Ex 24; Hb 9; Mc 14,12-16.22-26), sem a Paixão nem o Evangelho da procissão, e Ramos A e C estão incompletos; a quinta-feira da 7ª semana do Tempo Comum, Ano II, traz «Mc 9,41-43.45-56.47-50», erro de digitação. A Catena mostra o que o índice indica; a correção do índice das leituras é outra tarefa e cabe ao responsável.",
       "22 das 105 seções não são lidas em nenhum dia do índice das leituras (quase todas da Paixão, que o índice não traz) e ficam só no catálogo."
+     ],
+     "aprovacao": "«Aprovar e publicar», resposta do responsável, em 25/12/2026 (UTC), à pergunta «Aprova a prévia de Marcos e autoriza publicar (merge em main)?»."
+    },
+    {
+     "id": "3-02",
+     "titulo": "Publicação de Marcos no site (merge em main)",
+     "estado": "concluída",
+     "autorizacao": "«Aprovar e publicar», resposta do responsável, em 25/12/2026 (UTC), à pergunta «Aprova a prévia de Marcos e autoriza publicar (merge em main)?».",
+     "resultado": [
+      "Estado de Marcos mudado de «previa» para «publicada» (ESTADO em ferramentas/homilias/catena/indice_site.mjs; dados/homilias/catena-aurea/indice.json gerado de novo). Nenhum outro dado mudou: as seções, os Evangelhos e os dias são os da prévia aprovada.",
+      "O cartão da Catena, as páginas dos trechos e dos capítulos, a seção do catálogo e o parágrafo da página Sobre passam a aparecer sem o endereço ?previa, sem o selo de prévia.",
+      "Testes ajustados (Marcos publicado: o cartão aparece sem ?previa) e o site visto de novo no navegador. Merge do ramo claude/catena-aurea-etapa0 em main por pull request, como nas publicações anteriores; o GitHub Pages serve main."
+     ],
+     "limites": [
+      "A tradução ainda precisa de revisão humana independente, como diz a fonte de cada página."
      ]
     }
    ],
-   "pendente_do_responsavel": "Avaliar a prévia de Marcos (tarefa 3-01) e autorizar, à parte, a publicação (merge em main). Decidir se o índice das leituras deve ser corrigido no Domingo de Ramos (A, B e C) e na quinta-feira da 7ª semana do Tempo Comum, Ano II."
+   "pendente_do_responsavel": "Decidir se o índice das leituras do site deve ser corrigido no Domingo de Ramos (A, B e C) e na quinta-feira da 7ª semana do Tempo Comum, Ano II (ver os limites da tarefa 3-01; é outra tarefa, fora da Catena). Depois de Marcos, pela D7, João começa pela Etapa 0 (levantamento), com autorização do responsável."
   }
  },
  "observacoes_fora_do_escopo": [
