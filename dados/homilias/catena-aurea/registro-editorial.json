@@ -402,7 +402,7 @@
   "etapas": {
    "etapa_0": {
     "titulo": "Inventário de João e plano da Etapa 1",
-    "estado": "em andamento",
+    "estado": "concluída; aguarda a avaliação do responsável",
     "autorizacao": "«Autorizar João Etapa 0», resposta do responsável, em 25/12/2026 (UTC), à pergunta «Autoriza começar a Etapa 0 (levantamento) da Catena de João?», depois da publicação de Marcos e da correção do índice das leituras.",
     "tarefas": [
      {
@@ -410,8 +410,27 @@
       "titulo": "Registrar a autorização e abrir os registros de João",
       "estado": "concluída",
       "resultado": "Autorização registrada; chave «joao» criada neste registro, sem mudar os registros de Marcos; pasta joao/ prevista no LEIA-ME."
+     },
+     {
+      "id": "0-02",
+      "titulo": "Localizar João nas testemunhas, procurar a terceira e testar as imagens",
+      "estado": "concluída",
+      "resultado": "João está em Parma, tomo 12 (sanctithomaeaqui12thom; prefácio na p. 257, capítulo 1 na p. 258; imagem = página + 12) e em Vivès, tomo 17 (doctorisangelici17thom; p. 381 ao fim do tomo; imagem = página + 10). Turim 1902 não tem o volume 2 no archive.org; Turim 1953 é só para empréstimo e não é de domínio público. Edições antigas achadas (1611, 1520, incunábulos) ficam de consulta; o OCR da de 1611 não serve. As imagens das duas edições foram lidas pelo iiif.archive.org. Inventário, seções 1 e 7."
+     },
+     {
+      "id": "0-03",
+      "titulo": "Inventário: seções, numeração, leituras do site, autores e amostra de colação",
+      "estado": "concluída",
+      "resultado": "Tabela provisória de 195 começos de seção em joao/secoes.json (capítulo 1 lido no bloco de Parma, 27 seções; os demais por alinhamento automático, a conferir na Etapa 1). Numeração: Jo 6,51-52 da Vulgata = Jo 6,51 atual, Jo 6,53-72 = Jo 6,52-71, Jo 11,56 = Jo 11,56-57, conferido no lecionário do acervo. 100 Evangelhos de João no índice das leituras, 81 dias no próximo ano litúrgico; cerca de 1.500 trechos, quase dois terços de Agostinho e Crisóstomo. Amostra Jo 1,35-42: três leituras (dois OCRs de Parma e o de Vivès), 53% de posições iguais nas três, nenhuma diferença real entre edições isolada. Inventário, seções 2 a 6."
+     },
+     {
+      "id": "0-04",
+      "titulo": "Plano da Etapa 1",
+      "estado": "concluída",
+      "resultado": "Proposta no inventário, seção 8: o processo de Marcos, com um OCR novo de todas as páginas de João em Parma no lugar de Turim (a diferença entre Parma e Vivès vai sempre à imagem de Parma), e o latim na ordem do livro. Depende de autorização do responsável; a ordem da tradução fica para o plano dos lotes (D7)."
      }
-    ]
+    ],
+    "relatorio": "joao/INVENTARIO-ETAPA0.md"
    }
   }
  },

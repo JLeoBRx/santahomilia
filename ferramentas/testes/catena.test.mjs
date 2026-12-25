@@ -489,3 +489,58 @@ describe('Catena Aurea, Marcos, Etapa 3: o site (índice próprio, cartão no di
     assert.match(I.obra.traducao.revisao_humana, /revisão humana independente/);
   });
 });
+
+describe('Catena Aurea, João, Etapa 0', { skip: !fs.existsSync(path.join(C, 'joao/secoes.json')) }, () => {
+  const R = ler('registro-editorial.json');
+  const S = ler('joao/secoes.json');
+  // versículos por capítulo na Vulgata Clementina (Jo 6 e Jo 11 diferem da numeração atual)
+  const VULG_JO = [51, 25, 36, 54, 47, 72, 53, 59, 41, 42, 56, 50, 38, 31, 27, 33, 26, 40, 42, 31, 25];
+  const ATUAL_JO = [51, 25, 36, 54, 47, 71, 53, 59, 41, 42, 57, 50, 38, 31, 27, 33, 26, 40, 42, 31, 25];
+
+  test('o registro de João guarda a autorização e as quatro tarefas, sem mudar as etapas de Marcos', () => {
+    const e0 = R.joao.etapas.etapa_0;
+    assert.match(e0.autorizacao, /«Autorizar João Etapa 0»/);
+    assert.deepEqual(e0.tarefas.map((t) => t.id), ['0-01', '0-02', '0-03', '0-04']);
+    assert.ok(e0.tarefas.every((t) => t.estado === 'concluída' && t.resultado));
+    assert.equal(e0.estado, 'concluída; aguarda a avaliação do responsável');
+    assert.ok(fs.existsSync(path.join(C, e0.relatorio)));
+    assert.ok(!R.joao.etapas.etapa_1, 'a Etapa 1 de João depende de autorização');
+    assert.equal(R.etapas.etapa_0.relatorio, 'marcos/INVENTARIO-ETAPA0.md');
+  });
+
+  test('a tabela provisória cobre os 21 capítulos, em ordem, do primeiro ao último versículo', () => {
+    assert.equal(S.situacao, 'provisória (Etapa 0)');
+    assert.deepEqual(S.capitulos.map((c) => c.capitulo), Array.from({ length: 21 }, (_, i) => i + 1));
+    let total = 0;
+    for (const c of S.capitulos) {
+      assert.equal(c.versiculos_vulgata, VULG_JO[c.capitulo - 1]);
+      let fimAnterior = 0;
+      c.secoes.forEach((s, k) => {
+        assert.equal(s.secao, k + 1);
+        const [, cap, a, b] = s.vulgata.match(/^Jo (\d+),(\d+)-(\d+)$/).map(Number);
+        assert.equal(cap, c.capitulo);
+        assert.ok(a <= b && b <= c.versiculos_vulgata, s.vulgata);
+        // contíguas; a seção que começa no meio de um versículo repete o versículo da anterior
+        assert.equal(a, s.comeca_no_meio_do_versiculo ? fimAnterior : fimAnterior + 1, `${s.vulgata} depois de ${fimAnterior}`);
+        fimAnterior = b;
+      });
+      assert.equal(fimAnterior, c.versiculos_vulgata, `capítulo ${c.capitulo}`);
+      total += c.secoes.length;
+    }
+    assert.equal(total, S.total_de_secoes_achadas);
+    assert.equal(S.capitulos[0].secoes.length, 27);
+  });
+
+  test('a numeração atual segue a da Vulgata, salvo em Jo 6,51-72 e Jo 11,56', () => {
+    for (const c of S.capitulos) {
+      for (const s of c.secoes) {
+        const [, , a, b] = s.vulgata.match(/^Jo (\d+),(\d+)-(\d+)$/).map(Number);
+        const [, , x, y] = s.referencia_atual.match(/^Jo (\d+),(\d+)-(\d+)$/).map(Number);
+        const conv = (v, fim) => (c.capitulo === 6 && v >= 52 ? v - 1 : c.capitulo === 11 && v === 56 && fim ? 57 : v);
+        assert.deepEqual([x, y], [conv(a, false), conv(b, true)], s.vulgata);
+      }
+      assert.ok(Number(c.secoes.at(-1).referencia_atual.split('-')[1]) === ATUAL_JO[c.capitulo - 1]);
+    }
+    assert.match(S.numeracao, /Jo 6,51-52 o que hoje é Jo 6,51/);
+  });
+});

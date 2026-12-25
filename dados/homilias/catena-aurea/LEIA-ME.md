@@ -5,7 +5,8 @@ compilado por Santo Tomás de Aquino. **Marcos está publicado no site** desde
 25/12/2026, com autorização expressa do responsável. O trabalho começou por
 Marcos, como piloto, com aprovação do responsável em 23/12/2026.
 O segundo livro é João (decisão D7): a Etapa 0 (levantamento) foi autorizada
-pelo responsável em 25/12/2026, e os arquivos ficam em `joao/`.
+pelo responsável em 25/12/2026 e está feita, à espera da avaliação dele; os
+arquivos ficam em `joao/`.
 
 | Arquivo | O que é |
 |---|---|
@@ -22,6 +23,8 @@ pelo responsável em 25/12/2026, e os arquivos ficam em `joao/`.
 | [`marcos/oficina/`](marcos/oficina/) | os rascunhos e as especificações da conferência, antes de o capítulo ficar completo |
 | [`marcos/RELATORIO-ETAPA1.md`](marcos/RELATORIO-ETAPA1.md) | o relatório da Etapa 1: como o texto foi feito, o que o garante, os limites e a lista dos erros de impressão de Parma para a decisão do responsável |
 | [`marcos/RELATORIO-ETAPA2.md`](marcos/RELATORIO-ETAPA2.md) | o relatório da Etapa 2: como a tradução foi feita, o que a garante, o latim corrigido durante a tradução, a uniformização do fecho e os limites |
+| [`joao/INVENTARIO-ETAPA0.md`](joao/INVENTARIO-ETAPA0.md) | o inventário de João (Etapa 0) e o plano proposto para a Etapa 1 |
+| [`joao/secoes.json`](joao/secoes.json) | a tabela provisória das seções de João, com os versículos na Vulgata e na numeração atual; feita na Etapa 0, a conferir na Etapa 1 |
 | [`indice.json`](indice.json) | o índice próprio que o site lê (Etapa 3, decisão D2), separado do índice das homilias: as seções com os autores e os dias, e os Evangelhos de Marcos do índice das leituras com as seções que leem ao menos um versículo deles. **Gerado:** não edite à mão; rode `node ferramentas/homilias/catena/indice_site.mjs gerar` (os testes falham se estiver desatualizado). O estado de cada livro (`previa` ou `publicada`) fica em `ESTADO`, no começo da ferramenta; Marcos está `publicada` |
 
 Situação: Etapas 0 e 1 concluídas. Os erros de impressão de Parma ficam no
