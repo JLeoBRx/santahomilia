@@ -65,6 +65,14 @@
     "Revisão do ciclo 3 da tradução, mc07 a mc10 (24/12/2026): 39 leituras do OCR corrigidas (decisoes.tsv), 47 erros de impressão de Parma na tabela D5 e três correções da divisão (S23 e S24, duas quebras de parágrafo no meio da frase em mc07; S25, o «est.» perdido no fim da seção 3 de mc10), cada uma vista na imagem; o «!» de «introibunt!» (mc10) não foi reposto, porque a correção S07 da tarefa 1-05 o deixou fora. Relatadas em marcos/oficina/revisao.md, revisão do ciclo 3.",
     "Revisão do ciclo 4 da tradução, mc11 a mc14 (25/12/2026): 46 leituras do OCR corrigidas (decisoes.tsv), 13 erros de impressão de Parma na tabela D5, uma correção da divisão (S26, o «4» do lema seguinte no fim do Evangelho da seção 3 de mc14) e duas palavras repostas (P24 «in via», mc11; P25 «eo», mc14), cada uma vista na imagem. Relatadas em marcos/oficina/revisao.md, revisão do ciclo 4."
    ]
+  },
+  {
+   "id": "D7",
+   "tema": "Ordem dos livros depois de Marcos",
+   "decisao": "Fechar Marcos pelo plano atual (revisão e fechamento do ciclo 5, fecho da Etapa 2, Etapa 3 do site, merge e publicação, cada passo com a autorização do responsável); depois, João, com o mesmo processo de Marcos: levantamento (Etapa 0), texto latino (Etapa 1), tradução em ciclos com revisão (Etapa 2) e site (Etapa 3). Lucas e Mateus ficam para depois de João. Razão: o ano litúrgico iniciado no Advento de 2026 é o Ano B, que lê Marcos e completa os domingos com João; o Ano C (Lucas) começa no Advento de 2027. A ordem dos capítulos na tradução de João (a do livro ou a do calendário) fica para decidir no plano dos lotes de João.",
+   "estado": "aprovada",
+   "aprovacao": "«Certo, vamos manter o plano, revisar, fechar, como vc já determinou. E depois Joao em levantamento, Etapa ) e mesmo processo.», resposta do responsável, em 25/12/2026 (UTC), à recomendação do revisor de seguir com João depois de Marcos, depois Lucas e por último Mateus.",
+   "origem": "conversa com o responsável, 25/12/2026, depois da autorização do ciclo 5 de Marcos"
   }
  ],
  "etapas": {
